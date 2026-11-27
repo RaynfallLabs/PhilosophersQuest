@@ -348,9 +348,10 @@ def test_regeneration_mends_a_share_of_a_large_body():
         p._hp_regen_acc = 0
         before = p.hp
         src = open(os.path.join(ROOT, 'src', 'status_effects.py'), encoding='utf-8').read()
-        # (A Ring of Regeneration mends more by its tier: rings.regen_share.)
+        # (A Ring of Regeneration mends more by its tier, at a price in food:
+        # rings.regen_mend, tests/test_ring_names_and_regeneration_price.py.)
         assert 'player.restore_hp(max(1, int(player.max_hp * share)))' in src
-        assert 'share = max(REGEN_SHARE, rings.regen_share(player))' in src
+        assert 'share, charged = rings.regen_mend(player, REGEN_SHARE)' in src
         assert max(1, int(max_hp * status_effects.REGEN_SHARE)) == want
         assert before == 10
 

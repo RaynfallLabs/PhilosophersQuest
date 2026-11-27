@@ -1270,13 +1270,19 @@ def tick_all(player, dungeon=None) -> list[tuple[str, str]]:
                 # A share of the body it mends: one point for a small one, and
                 # REGEN_SHARE of a large one (one flat point was nothing at
                 # 1,500 health, where the Crown of Brahma grants this).
-                # A Ring of Regeneration mends more by its tier (rings.py).
+                # A Ring of Regeneration mends more by its tier, and its
+                # mending costs food: the hunger clock runs on by what rest
+                # would take to mend as much (rings.regen_mend; on an empty
+                # belly it cannot mend).
                 try:
                     import rings
-                    share = max(REGEN_SHARE, rings.regen_share(player))
+                    share, charged = rings.regen_mend(player, REGEN_SHARE)
                 except ImportError:
-                    share = REGEN_SHARE
-                player.restore_hp(max(1, int(player.max_hp * share)))
+                    rings, share, charged = None, REGEN_SHARE, 0.0
+                if share > 0:
+                    got = player.restore_hp(max(1, int(player.max_hp * share)))
+                    if rings is not None and charged > 0:
+                        rings.owe_regen_hunger(player, int(got or 0), share, charged)
 
         elif effect == 'petrifying' and val > 0:
             lethal = effect_rules.is_lethal(player)
