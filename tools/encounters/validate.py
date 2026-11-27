@@ -13,6 +13,12 @@ hero's own recorded wrong (a ``wrong.*`` or ``broke.*`` deed in requires).
 An encounter may name its ``authority`` ({"who", "just"}); before an unjust
 one, a ``submit`` choice never pays and walking away or resisting never costs.
 
+The encounter review (Brandon, 2026-11-27): a gold price quoted on an option
+must be one its label pays (``quoted_cost``; a trap's toll is a ``loss``);
+every fight says how it begins (``fight_start``); ``truths`` and ``by_truth``
+are sound and the scene and options never read by truth (``truth``); and
+looking harder is never punished more than the naive road (``harsher``).
+
 Today's content predates the schema, so its known breaches are listed in
 tests/encounter_legacy_allow.json (tag -> codes). That list must shrink to
 empty by the end of Phase 3a; the test also fails on a stale entry.
@@ -49,6 +55,9 @@ ENC_KEYS = {
     # J10: who sits in judgement in this scene, and whether that judgement is
     # honest: {"who": "...", "just": true|false} (Brandon, 2026-10-18).
     'authority',
+    # 2026-11-27: a lure that is sometimes true ({name: weight}; rolled once a
+    # run, encounter_schema.roll_truth).
+    'truths',
 }
 OUTCOME_KEYS = {
     'outcome', 'outcome_variants', 'karma', 'karma_kind', 'virtue', 'reward',
@@ -60,6 +69,10 @@ OUTCOME_KEYS = {
     # room's door turning to wall, the floor giving the hero up, and the
     # per-person lines table (The Gate).
     'oath_lapse', 'people', 'last_line', 'seal_door', 'expel_up', 'people_lines',
+    # 2026-11-27 (the encounter review): what the outcome takes, never quoted
+    # (``loss``); how its fight begins (``fight_start``); its reading in each
+    # of the scene's truths (``by_truth``).
+    'loss', 'fight_start', 'by_truth',
 }
 OPTION_ONLY_KEYS = {
     'label', 'quiz', 'pass', 'fail', 'requires', 'forbids', 'hidden', 'hidden_group',
@@ -277,7 +290,7 @@ def cost_value(cost, table: dict) -> float:
 def option_value(opt: dict, table: dict, enc: dict | None = None) -> float:
     """An option's material worth: the best branch it can lead to (an
     escort's arrival reward included), net of what the option costs."""
-    from encounter_schema import option_branches
+    from encounter_schema import option_branches, source_branch
     vals = []
     deed_prices = table.get('deeds') if isinstance(table.get('deeds'), dict) else {}
     for b in option_branches(opt):
@@ -289,8 +302,10 @@ def option_value(opt: dict, table: dict, enc: dict | None = None) -> float:
             spec = (((enc or {}).get('escorts') or {}).get(esc['$ref'])
                     if '$ref' in esc else esc)
             v += reward_value(((spec or {}).get('on_arrive') or {}).get('reward'), table)
-        if b is not opt and b.get('cost'):
+        if source_branch(b) is not opt and b.get('cost'):
             v -= cost_value(b['cost'], table)
+        # What the outcome takes, quoted or not, is still taken.
+        v -= cost_value(b.get('loss'), table)
         vals.append(v)
     return max(vals, default=0.0) - cost_value(opt.get('cost'), table)
 
@@ -338,7 +353,8 @@ def _road_lint(road: dict, label: str) -> list:
 def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
     import deeds
     from encounter_schema import (MAX_VISIBLE, QUIZ_MODES, ROLES, STAKES,
-                                  has_naive_sibling, is_quiz, max_karma, option_branches)
+                                  has_naive_sibling, is_quiz, max_karma, option_branches,
+                                  source_branch, truths_of)
     import karma
     tag = str(enc.get('tag', '?'))
     out = []
@@ -382,7 +398,7 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
         return out
 
     # ---- conditions
-    def cond_ok(cond, where):
+    def cond_ok(cond, where, *, truth_ok=False):
         if cond is None:
             return
         if not isinstance(cond, dict):
@@ -391,9 +407,18 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
         for k, v in cond.items():
             if k not in deeds.CONDITION_KEYS:
                 err('condition', f'{where}: unknown key {k!r}')
+            if k == 'truth':
+                # The scene and the menu read the same in every truth: only
+                # what happens may read by it (outcome_variants).
+                if not truth_ok:
+                    err('truth', f'{where}: a truth condition only in outcome_variants '
+                                 '(the scene and its options read the same in every truth)')
+                names = v if isinstance(v, (list, tuple)) else [v]
+                if any(n not in truths_of(enc) for n in names):
+                    err('truth', f'{where}: truth {v!r} is not one of the scene\'s truths')
             if k == 'any':
                 for sub in v or ():
-                    cond_ok(sub, where)
+                    cond_ok(sub, where, truth_ok=truth_ok)
 
     cond_ok(enc.get('requires'), 'requires')
     cond_ok(enc.get('forbids'), 'forbids')
@@ -423,7 +448,8 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
             ungrouped_cond += 1
         else:
             unconditional += 1
-        if not conditional and not o.get('cost') and not is_quiz(o) and not o.get('fight') \
+        if not conditional and not o.get('cost') and not is_quiz(o) \
+                and not any(b.get('fight') or b.get('loss') for b in option_branches(o)) \
                 and o.get('hidden_group') is None:
             free_exit = True
         if o.get('hidden') and not conditional:
@@ -446,7 +472,8 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
         if o.get('cost') is not None:
             _check_cost(err, where, o['cost'], stakes)
         for b in option_branches(o):
-            if b is not o:
+            src = source_branch(b)
+            if src is not o:
                 for k in b:
                     if k not in OUTCOME_KEYS:
                         err('unknown_key', f'{where}: outcome key {k!r}')
@@ -461,16 +488,16 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
             for rk in ('reward', 'bonus_reward'):
                 if b.get(rk) is not None:
                     _check_reward(err, where, b[rk])
-            if b is not o and b.get('cost') is not None:
+            if src is not o and b.get('cost') is not None:
                 # A fail branch (or a fail read by rounds won) may carry a loss
                 # at high stakes, or where it lands the very trap a naive
                 # sibling walks into (a failed look at the crying girl ends
                 # where following her does).
                 _fails = [o.get('fail')] + list((o.get('fail_by_correct') or {}).values())
-                fail_ok = any(b is f for f in _fails) and (stakes == 'high'
+                fail_ok = any(src is f for f in _fails) and (stakes == 'high'
                                                            or has_naive_sibling(enc, o))
                 # A price paid only on success ("half fare, if he agrees").
-                if not fail_ok and b is not o.get('pass') and not o.get('naive'):
+                if not fail_ok and src is not o.get('pass') and not o.get('naive'):
                     err('stakes', f'{where}: an outcome cost only in a pass, a high-stakes '
                                   'fail, a fail beside a naive sibling, or a naive option')
                 _check_cost(err, where, b['cost'], stakes)
@@ -482,7 +509,7 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
                 if any(str(t).startswith('virtue:') for t in tags):
                     err('virtue', f'{where}: virtue tags are engine-only')
             for v in b.get('outcome_variants') or ():
-                cond_ok(v.get('when'), where)
+                cond_ok(v.get('when'), where, truth_ok=True)
                 for vk in v:
                     if vk not in ('when', 'outcome', 'chronicle'):
                         err('unknown_key', f'{where}: outcome_variants key {vk!r}')
@@ -563,7 +590,7 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
             if k > 0 and kind == 'forgo':
                 _check_forgo(err, where, o, opts, table, enc)
             if k > 0 and kind == 'judgment':
-                in_pass = b is o.get('pass') and has_naive_sibling(enc, o)
+                in_pass = source_branch(b) is o.get('pass') and has_naive_sibling(enc, o)
                 if not in_pass and not _after_a_pass(enc, o)                         and not _unlocked_by_judged_pass(enc, o):
                     err('judgment', f'{where}: judgment +1 only in a quiz pass with a '
                                     'naive sibling, or on a follow-up only that pass reveals')
@@ -593,7 +620,7 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
                 if v == 'forgo':
                     _check_forgo(err, where, o, opts, table, enc)
                 elif v == 'judged':
-                    if b is not o.get('pass') or not has_naive_sibling(enc, o):
+                    if source_branch(b) is not o.get('pass') or not has_naive_sibling(enc, o):
                         err('virtue', f'{where}: judged only in a quiz pass with a naive sibling')
                 else:
                     err('virtue', f'{where}: virtue {v!r} is engine-only')
@@ -603,7 +630,7 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
                 err('stakes', f'{where}: an oath is kept or broken only at medium or higher')
             rw = b.get('reward') or {}
             if _gives_stat(rw) or _gives_stat(b.get('bonus_reward') or {}):
-                if b is not o.get('pass'):
+                if source_branch(b) is not o.get('pass'):
                     err('stat_reward', f'{where}: a permanent stat only inside a quiz pass (P12)')
                 if stakes == 'light':
                     err('stat_reward', f'{where}: a permanent stat never at light stakes')
@@ -623,6 +650,10 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
         if not right or not wrong or not min(right) > max(wrong):
             err('stance', "stance: every 'right' option must outscore every 'wrong' one (P10)")
     _check_authority(err, enc, opts)
+    _check_truths(err, enc, opts)
+    _check_losses_and_starts(err, enc, opts, stakes)
+    _check_quoted_costs(err, enc, opts)
+    _check_not_harsher(err, enc, opts, table)
     if tag == 'deadite_woman':
         if any(max_karma(o) or min(int(b.get('karma', 0) or 0) for b in option_branches(o))
                for o in opts):
@@ -651,6 +682,187 @@ def validate_encounter(source: str, enc: dict, ctx: dict) -> list:
                     if pid and did == f'saved.{pid}':
                         err('tragedy', 'an unsavable tragedy saves its person')
     return out
+
+
+# ------------------------------------------------------------------ the encounter review
+# (Brandon, 2026-11-27: the crying girl gave her trap away twice, in the scene
+# and in the price on the option, and seeing through her set three bandits on
+# him who all struck first.) Options are actions, never results; a scene may
+# hold more than one truth; a fight begins as the story says; the right
+# choice is never punished more than the wrong one.
+
+# Words that say an option pays: a gold price quoted in its label is honest
+# only when the label is about paying it.
+_PAYING = re.compile(
+    r"\b(pay|pays|paid|purse|coins?|gold|silver|copper|fee|fees|price|toll|tolls|buy|"
+    r"bribe|tip|donat\w*|offer\w*|hire|fare|wages?|alms|ransom|tribute|debt|"
+    r"settle|sweeten|tithe|bid|bet|wager|stake|lend|loan|share|haggle|haggling|repay|"
+    r"bargain)\b", re.I)
+
+# Truth names: words, as deed ids are.
+_TRUTH_NAME = re.compile(r'[a-z][a-z0-9_]*')
+
+
+def _outcome_objects(o: dict) -> list:
+    """The outcome objects an option holds, without their truth readings:
+    the option itself (no quiz), or its pass, fail and fail_by_correct."""
+    from encounter_schema import is_quiz
+    if not is_quiz(o):
+        return [o]
+    return [b for b in [o.get('pass'), o.get('fail')]
+            + list((o.get('fail_by_correct') or {}).values()) if isinstance(b, dict)]
+
+
+def _check_truths(err, enc: dict, opts: list):
+    """``truths`` {name: weight} and every ``by_truth`` reading."""
+    from encounter_schema import is_quiz, truths_of
+    raw = enc.get('truths')
+    names = truths_of(enc)
+    if raw is not None:
+        if not isinstance(raw, dict) or len(names) != len(raw) or len(names) < 2:
+            err('truth', 'truths is {name: weight} with two or more names, weights '
+                         'whole numbers above 0')
+        for n in names:
+            if not _TRUTH_NAME.fullmatch(n):
+                err('truth', f'truth name {n!r} must be [a-z][a-z0-9_]*')
+    readings = 0
+    for i, o in enumerate(opts):
+        where = f'option {i + 1}'
+        if is_quiz(o) and 'by_truth' in o:
+            err('truth', f'{where}: a quiz option reads by truth in its pass and fail, '
+                         'not on itself')
+        for b in _outcome_objects(o):
+            bt = b.get('by_truth')
+            if bt is None:
+                continue
+            if not isinstance(bt, dict) or not bt:
+                err('truth', f'{where}: by_truth is {{truth: overrides}}')
+                continue
+            for t, over in bt.items():
+                readings += 1
+                if t not in names:
+                    err('truth', f'{where}: by_truth names {t!r}, not one of the scene\'s '
+                                 'truths')
+                if not isinstance(over, dict):
+                    err('truth', f'{where}: by_truth.{t} is an object of outcome keys')
+                    continue
+                for k in over:
+                    if k not in OUTCOME_KEYS or k == 'by_truth':
+                        err('truth', f'{where}: by_truth.{t} cannot set {k!r} (only what '
+                                     'happens differs by truth)')
+                if b is o and 'cost' in over:
+                    err('truth', f'{where}: by_truth.{t} sets the option\'s cost; the price '
+                                 'is quoted and the same in every truth (use loss)')
+    if names and not readings and not any(
+            'truth' in ((v or {}).get('when') or {})
+            for o in opts for b in _outcome_objects(o)
+            for v in b.get('outcome_variants') or ()):
+        err('truth', 'the scene has truths but nothing reads by them')
+
+
+def _check_losses_and_starts(err, enc: dict, opts: list, stakes):
+    """Every ``loss`` is a known cost; every fight says how it begins."""
+    from encounter_schema import FIGHT_STARTS, option_branches
+    for i, o in enumerate(opts):
+        where = f'option {i + 1}'
+        for b in option_branches(o):
+            if b.get('loss') is not None:
+                _check_cost(err, where, b['loss'], stakes)
+            fs = b.get('fight_start')
+            if b.get('fight'):
+                if fs is None:
+                    err('fight_start', f'{where}: a fight says how it begins (fight_start: '
+                                       f"{' | '.join(FIGHT_STARTS)})")
+                elif fs not in FIGHT_STARTS:
+                    err('fight_start', f'{where}: fight_start {fs!r}')
+            elif fs is not None:
+                err('fight_start', f'{where}: fight_start without a fight')
+
+
+def _gold_cost(cost) -> bool:
+    if not isinstance(cost, dict):
+        return False
+    if cost.get('type') == 'multi':
+        return any(_gold_cost(c) for c in cost.get('costs') or ())
+    return cost.get('type') in ('gold', 'gold_pct')
+
+
+def _check_quoted_costs(err, enc: dict, opts: list):
+    """A gold price is quoted on its option (economy.price_encounter,
+    npc_encounters.gold_pct_label): the label must be about paying it, or the
+    price gives away what the choice leads to ("Go with her to help her da
+    (480 Gold)"). What an outcome takes is its ``loss``, never quoted."""
+    from encounter_schema import is_quiz
+    for i, o in enumerate(opts):
+        c = o.get('cost')
+        if not _gold_cost(c) or _PAYING.search(str(o.get('label') or '')):
+            continue
+        # A vendor's price (a trader's rate) or a purchase (the option buys
+        # something good with it) is an honest price, however it is worded.
+        if isinstance(c, dict) and (c.get('service') or c.get('share')):
+            continue
+        rw = o.get('reward')
+        if not is_quiz(o) and not o.get('naive') and isinstance(rw, dict)                 and not _harmful_reward(rw):
+            continue
+        err('quoted_cost', f"option {i + 1}: {o.get('label')!r} quotes a gold price but "
+                           'is not about paying it (an outcome\'s toll is its loss)')
+
+
+def _fight_count(b) -> int:
+    from encounter_schema import fight_entries
+    return sum(n for _m, n in fight_entries(b.get('fight'))) if b.get('fight') else 0
+
+
+def _toll(b, table) -> float:
+    """What a branch takes from the hero, on the reward_value scale."""
+    return cost_value(b.get('loss'), table) + cost_value(b.get('cost'), table)
+
+
+def _check_not_harsher(err, enc: dict, opts: list, table):
+    """Looking harder is never punished more than not looking (Brandon,
+    2026-11-27). In every truth, a quiz option's pass is no harsher than any
+    naive sibling's road: no more foes (unless the hero has caught them
+    unready), no ambush the naive road does not also walk into, and no
+    greater toll. A failed look may end where the naive road does, never
+    worse."""
+    from encounter_schema import fight_start, is_quiz, resolve_truth, truths_of
+    naive = [o for o in opts if o.get('naive')]
+    if not naive:
+        return
+    truths = sorted(truths_of(enc)) or [None]
+    for i, o in enumerate(opts):
+        if not is_quiz(o):
+            continue
+        where = f'option {i + 1}'
+        for key in ('pass', 'fail'):
+            base = o.get(key)
+            if not isinstance(base, dict):
+                continue
+            for t in truths:
+                b = resolve_truth(base, t)
+                mine_toll = _toll(b, table) + cost_value(o.get('cost'), table)
+                for n in naive:
+                    if n is o:
+                        continue
+                    if is_quiz(n):
+                        # A naive gamble with a quiz: its fail is the careless road.
+                        nb = resolve_truth(n.get('fail') or {}, t)
+                        their_toll = _toll(nb, table) + cost_value(n.get('cost'), table)
+                    else:
+                        nb = resolve_truth(n, t)       # its cost is the quoted price
+                        their_toll = _toll(nb, table)
+                    tw = f" ({t})" if t else ''
+                    mine, theirs = _fight_count(b), _fight_count(nb)
+                    if mine and fight_start(b) != 'caught' and mine > theirs:
+                        err('harsher', f'{where} {key}{tw}: {mine} foes against the naive '
+                                       f"road's {theirs} (looking harder is never punished "
+                                       'more; catch them unready or send fewer)')
+                    if mine and fight_start(b) == 'ambush' and not (
+                            theirs and fight_start(nb) == 'ambush'):
+                        err('harsher', f'{where} {key}{tw}: an ambush the naive road does '
+                                       'not walk into')
+                    if mine_toll > their_toll + 1e-9:
+                        err('harsher', f'{where} {key}{tw}: takes more than the naive road')
 
 
 # ------------------------------------------------------------------ owning up
@@ -750,7 +962,7 @@ def _pass_only_deeds(enc: dict) -> set:
     """Deed ids that only a quiz PASS writes in this encounter, from a quiz
     option with a naive sibling on screen (nothing else in the encounter
     writes them)."""
-    from encounter_schema import has_naive_sibling, is_quiz, option_branches
+    from encounter_schema import has_naive_sibling, is_quiz, option_branches, source_branch
 
     def ids(b):
         out = set()
@@ -764,9 +976,9 @@ def _pass_only_deeds(enc: dict) -> set:
         if is_quiz(o):
             elsewhere |= ids(o)
             for b in option_branches(o):
-                if b is o.get('pass') and has_naive_sibling(enc, o):
+                if source_branch(b) is o.get('pass') and has_naive_sibling(enc, o):
                     from_pass |= ids(b)
-                elif b is not o.get('pass'):
+                elif source_branch(b) is not o.get('pass'):
                     elsewhere |= ids(b)
         else:
             elsewhere |= ids(o)
@@ -1053,7 +1265,7 @@ def _unlocked_by_judged_pass(enc: dict, opt: dict) -> bool:
     its ``requires`` names deeds that only a quiz pass in this encounter
     records, on an option with a naive sibling (A24: leave the poisoner to
     his sentence once his wall has been read)."""
-    from encounter_schema import has_naive_sibling, is_quiz, option_branches
+    from encounter_schema import has_naive_sibling, is_quiz, option_branches, source_branch
     req = opt.get('requires') or {}
     wanted = set(req.get('deeds_all') or ()) | set(req.get('deeds_any') or ())
     if not wanted:
@@ -1064,7 +1276,7 @@ def _unlocked_by_judged_pass(enc: dict, opt: dict) -> bool:
         elsewhere = set()
         for x in enc.get('options') or ():
             for b in option_branches(x) + ([x] if is_quiz(x) else []):
-                if b is not o.get('pass'):
+                if source_branch(b) is not o.get('pass'):
                     elsewhere |= _deed_ids(b)
         if not wanted & elsewhere:
             return True
@@ -1085,7 +1297,8 @@ def _has_consequence(o: dict) -> bool:
     if o.get('cost'):
         return True
     for b in option_branches(o):
-        if b.get('cost') or b.get('fight') or b.get('schedule') or b.get('expel_up'):
+        if b.get('cost') or b.get('loss') or b.get('fight') or b.get('schedule') \
+                or b.get('expel_up'):
             return True
         if _harmful_reward(b.get('reward')):
             return True
@@ -1337,8 +1550,8 @@ def validate_all(encounters=None) -> list:
     closes = []
     for _src, enc in encs:
         for o in enc.get('options') or ():
-            for b in [o, o.get('pass') or {}, o.get('fail') or {}] + \
-                    [x for x in (o.get('fail_by_correct') or {}).values() if isinstance(x, dict)]:
+            # Every outcome, each truth's reading included (_branches).
+            for b in _branches(o):
                 if isinstance(b.get('oath'), dict):
                     made.add(b['oath'].get('id'))
                 for k in ('oath_keep', 'oath_break', 'oath_release', 'oath_lapse'):
@@ -1401,8 +1614,10 @@ def _other_karma_sources(rules: dict) -> list:
 
 
 def _branches(o: dict) -> list:
-    return [o, o.get('pass') or {}, o.get('fail') or {}] + \
+    from encounter_schema import truth_variants
+    out = [o, o.get('pass') or {}, o.get('fail') or {}] + \
         [x for x in (o.get('fail_by_correct') or {}).values() if isinstance(x, dict)]
+    return out + [v for b in out for v in truth_variants(b)]
 
 
 def _oath_due_vs_callback(encs, seen) -> list:
