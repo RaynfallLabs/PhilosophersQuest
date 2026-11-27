@@ -1375,6 +1375,10 @@
       "name": "Father Anselm",
       "reach": "captive"
     },
+    "truths": {
+      "bait": 2,
+      "genuine": 1
+    },
     "text": "Two men in torn black cassocks hang from manacles a yard apart, each tonsured as a priest and each scored all over with ritual cuts. \"He is the cultist, and he is wearing my robe,\" cries the man on the left. \"Free me, for the love of God!\" \"He took my name with all the rest,\" says the man on the right. \"Ask him anything.\" The manacles hum, and the magic of a scroll would surely overload them. Cultists in these halls have been known to wear a captured priest's robe.",
     "options": [
       {
@@ -1396,7 +1400,12 @@
             "saved.father_anselm"
           ],
           "person_status": "saved",
-          "chronicle": "Two men claimed one priest's robe. Freed the one who knew the Our Father."
+          "chronicle": "Two men claimed one priest's robe. Freed the one who knew the Our Father.",
+          "by_truth": {
+            "genuine": {
+              "outcome": "The man on the right stumbles at \"forgive us our trespasses\", and he knows it. The man on the left, hoarse still from his begging, gently finishes the prayer for him. \"He has been practising,\" he says then, \"but not for long enough.\" And so you break the chains of the left-hand man."
+            }
+          }
         },
         "fail": {
           "outcome": "Both of them pray as men who have prayed all their lives. You cannot tell. Since there is no one to fetch who might judge between them, you leave them in their chains.",
@@ -1436,6 +1445,19 @@
           }
         ],
         "chronicle": "Freed the louder prisoner. He left whistling. The other prayed for me.",
+        "by_truth": {
+          "genuine": {
+            "outcome": "You break the chains on the left. The man drops to his knees and gives thanks to God before ever he thanks you, and he names himself Father Anselm. The man on the right has begun to curse you both in words that no priest would use. \"That is Morrow, of the cult that took me,\" says Anselm, \"and if he goes free he will only bring his friends back upon us.\" So you leave Morrow hanging in his chains, and Anselm sets out for the stair.",
+            "deeds": [
+              "met.chained_priests",
+              "saved.father_anselm",
+              "aid.father_anselm"
+            ],
+            "person_status": "saved",
+            "schedule": null,
+            "chronicle": "Freed the louder prisoner, Father Anselm. Left Morrow in his chains."
+          }
+        },
         "road": {
           "id": "chained_priest.begging",
           "hint": "The prisoner who begs the loudest may have borrowed his robe."
@@ -2743,12 +2765,12 @@
       "name": "Frida",
       "reach": "deep_folk"
     },
-    "text": "On either side of an iron chest stand a dwarf woman and her brother, alike in their soot-black brows, and each has a hand upon the lid. Frida, the elder, has the look of one who has not taken her hand away for days. \"Father left his gold to the one who stayed with him,\" she says, \"and it was I who stayed.\" Hepti, who is a smith by his burned forearms, does not raise his voice. \"Father left it to us both, and she has not once slept off that chest since we buried him.\" Between the chest and the water barrel, where Frida must walk to drink, a long trench has been dug in the floor and roofed over with planks and a skin of dust.",
+    "text": "On either side of an iron chest stand a dwarf woman and her brother, alike in their soot-black brows, and each has a hand upon the lid. Frida, the elder, has the look of one who has not taken her hand away for days. \"Father left his gold to the one who stayed with him,\" she says, \"and it was I who stayed.\" Hepti, who is a smith by his burned forearms, does not raise his voice. \"Father left it to us both, and she has not once slept off that chest since we buried him.\" Between the chest and the water barrel a run of planks has been laid across the floor.",
     "options": [
       {
         "label": "Split the gold between them, here and now",
         "naive": true,
-        "warning": "Between the chest and the water barrel, where Frida must walk to drink, a long trench has been dug in the floor and roofed over with planks and a skin of dust.",
+        "warning": "Between the chest and the water barrel a run of planks has been laid across the floor.",
         "outcome": "You count it out coin for coin upon the lid while they both watch your hands, and though the shares come out even, each looks cheated. Hepti thanks you a little too warmly. On the stair you hear the crack of planks, with a short cry after it, and by the sound of a shovel you know that Frida has fallen and that her brother is filling in the pit.",
         "deeds": [
           "aid.hepti",
@@ -2772,7 +2794,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "You tell it as the skalds tell it. Loki killed an otter with a stone, and it was Otr, the son of the dwarf Hreidmar, so that the gods had to pay for him in gold enough to fill his skin and cover it, and upon the last whisker they laid the cursed ring of the dwarf Andvari. Hreidmar would not share a coin with his other sons. For this Fafnir slew him, and lay upon the gold until he became the worm below, and Regin taught a boy to dig a pit in the path of that worm, who was his own brother. Hepti looks long upon the trench that he has made. Then he takes up a shovel and begins to fill it, and Frida lifts her hand from the lid.",
+          "outcome": "You tell it as the skalds tell it. Loki killed an otter with a stone, and it was Otr, the son of the dwarf Hreidmar, so that the gods had to pay for him in gold enough to fill his skin and cover it, and upon the last whisker they laid the cursed ring of the dwarf Andvari. Hreidmar would not share a coin with his other sons. For this Fafnir slew him, and lay upon the gold until he became the worm below, and Regin taught a boy to dig a pit in the path of that worm, who was his own brother. Hepti looks long upon the planks between the chest and the water barrel, where Frida must walk to drink, and Frida follows his eyes and sees for the first time the trench that he has dug beneath them. Then he takes up a shovel and begins to fill it, and Frida lifts her hand from the lid.",
           "karma": 1,
           "karma_kind": "judgment",
           "deeds": [
@@ -2823,7 +2845,7 @@
         "deeds": [
           "met.frida"
         ],
-        "chronicle": "Left Frida and Hepti at the chest. There was a trench in the floor.",
+        "chronicle": "Left Frida and Hepti at the chest. Planks lay by the water barrel.",
         "road": {
           "id": "dwarf_siblings.leave",
           "hint": "A covered trench across a path was dug for the one who walks there."
@@ -3014,7 +3036,8 @@
         "road": {
           "id": "trapped_seraph.break",
           "hint": "Mark well who is standing guard before you break open the cage."
-        }
+        },
+        "fight_start": "standoff"
       },
       {
         "label": "Ask to read Vell's deed of sale",
@@ -3293,7 +3316,7 @@
         "label": "Read the binding words backwards, staking your own wits",
         "cost": {
           "type": "sp_pct",
-          "amount": 25
+          "amount": 20
         },
         "quiz": {
           "subject": "grammar",
@@ -3340,10 +3363,6 @@
         "label": "Rip the book out of his hands",
         "naive": true,
         "warning": "The book's iron clasp is shaped like a mouth, and it is smiling.",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 20
-        },
         "reward": {
           "type": "effect",
           "effect": "confused",
@@ -3364,6 +3383,10 @@
         "road": {
           "id": "cursed_scholar.rip",
           "hint": "The swiftest cure may free a man and yet not leave him whole."
+        },
+        "loss": {
+          "type": "hp_pct",
+          "amount": 20
         }
       },
       {
@@ -3395,7 +3418,7 @@
           "id": "cursed_scholar.read_it",
           "hint": "Forbidden lore may be paid for by the one who held the book before you."
         },
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 20
         }

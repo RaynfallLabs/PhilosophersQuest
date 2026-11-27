@@ -452,7 +452,7 @@ def _price_outcome(o: dict) -> None:
     every outcome nested in it: a quiz option's ``pass`` / ``fail``, its
     ``delayed`` rewards, and an inline ``escort``'s arrival and failure."""
     changed: list = []
-    for key in ('cost', 'reward', 'fail_reward'):
+    for key in ('cost', 'loss', 'reward', 'fail_reward'):
         if isinstance(o.get(key), dict):
             _scale_gold_dict(o[key], changed)
     for d in o.get('delayed') or []:
@@ -465,6 +465,10 @@ def _price_outcome(o: dict) -> None:
     for key in ('pass', 'fail'):
         if isinstance(o.get(key), dict):
             _price_outcome(o[key])
+    # Each truth's own reading of this outcome (encounter_schema.by_truth).
+    for v in (o.get('by_truth') or {}).values():
+        if isinstance(v, dict):
+            _price_outcome(v)
     if isinstance(o.get('escort'), dict):
         _price_escort(o['escort'])
 

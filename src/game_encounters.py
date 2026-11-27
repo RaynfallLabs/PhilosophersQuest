@@ -1025,7 +1025,68 @@ class EncountersMixin:
         worn.discard(None)
         return {'reg': self._deeds_reg(), 'karma': int(getattr(self, 'karma', 0) or 0),
                 'stats': stats, 'floor': floor, 'deepest': deepest, 'items': items,
-                'worn': worn}
+                'worn': worn, 'truth': self._encounter_truth()}
+
+    def _encounter_truth(self, enc=None):
+        """Which truth holds in this run for ``enc`` (default: the open
+        scene), or None for a scene with one truth. Rolled from the Road's
+        seed and the tag (encounter_schema.roll_truth), so a save, a reload
+        or walking away and back never changes it."""
+        if enc is None:
+            enc = getattr(self, '_npc_encounter_active', None)
+        if not isinstance(enc, dict) or not enc.get('truths'):
+            return None
+        qa = self.__dict__.get('_qa_truths') or {}
+        if enc.get('tag') in qa:
+            return qa[enc['tag']]              # the QA key's pick (_qa_lures)
+        from encounter_schema import roll_truth
+        st = self._road_state() if hasattr(self, '_road_state') else {}
+        return roll_truth(enc, (st or {}).get('seed', 0))
+
+    def _qa_lures(self) -> None:
+        """Titivillus QA build (Shift+J): the next lure, an encounter with a
+        blind-help option or more than one truth, set down beside the hero,
+        the Crying Girl first. A lure with truths comes once in each, that
+        truth forced for it (``_qa_truths``), so every road can be played."""
+        if not getattr(self.player, 'qa_tools', False):
+            return
+        steps = self._qa_lure_steps()
+        if not steps:
+            return
+        i = int(getattr(self, '_qa_lure_step', 0) or 0) % len(steps)
+        self._qa_lure_step = i + 1
+        tag, truth = steps[i]
+        if truth:
+            self.__dict__.setdefault('_qa_truths', {})[tag] = truth
+        if self._qa_encounter_beside(tag):
+            what = f" (truth: {truth})" if truth else ''
+            self.add_message(f"[QA] Lure {i + 1} of {len(steps)}: {tag}{what} beside you. "
+                             "Shift+J again for the next.", 'info')
+        else:
+            self.add_message(f"[QA] No room to set {tag} down here.", 'warning')
+
+    @staticmethod
+    def _qa_lure_steps() -> list:
+        """[(tag, truth or None)] for the QA key, the Crying Girl first,
+        each lure's likeliest truth before the others."""
+        import flavor_encounters
+        import npc_encounters
+        from encounter_schema import truths_of
+        encs = list(flavor_encounters.FLAVOR_ENCOUNTERS) + list(npc_encounters.ENCOUNTERS)
+        lures = [e for e in encs if truths_of(e)
+                 or any(o.get('naive') for o in e.get('options') or ())]
+        lures.sort(key=lambda e: e.get('tag') != 'flv_crying_bait')
+        out = []
+        for e in lures:
+            w = truths_of(e)
+            names = sorted(w, key=lambda n: (-w[n], n)) or [None]
+            out += [(e['tag'], n) for n in names]
+        return out
+
+    def _truth_branch(self, branch):
+        """``branch`` as it reads in the open scene's truth."""
+        from encounter_schema import resolve_truth
+        return resolve_truth(branch, self._encounter_truth())
 
     def _record_deeds(self, entries, source: str):
         """Record an outcome's ``deeds`` list (ids, or {id, tags, payload,
@@ -1147,7 +1208,9 @@ class EncountersMixin:
             self._record_deeds(opt.get('deeds'), enc.get('tag', ''))
             self._npc_start_option_quiz(opt)
             return
-        self._apply_outcome(opt, is_option=True)
+        # What happens may differ by the scene's truth (by_truth); the price
+        # paid above never does (it was quoted).
+        self._apply_outcome(self._truth_branch(opt), is_option=True)
 
     def _npc_mark_spent(self):
         # The encounter is spent the moment its choice is made, not when the
@@ -1236,6 +1299,7 @@ class EncountersMixin:
             alt = by.get(str(int(getattr(result, 'correct', 0) or 0)))
             if isinstance(alt, dict):
                 branch = alt
+        branch = self._truth_branch(branch)
         if passed:
             tag = enc.get('tag', 'encounter')
             # Judgment counts only where the careless road was open, and
@@ -1269,7 +1333,12 @@ class EncountersMixin:
         # An extra loss authored in the outcome itself: a fail branch at high
         # stakes. (An option that is its own outcome paid its cost at commit.)
         if o.get('cost') and not is_option:
-            self._npc_pay_cost(o['cost'], None)
+            self._npc_take_loss(o['cost'])
+        # What the outcome takes (a purse cut, a trap's toll): never quoted
+        # on the option and never checked against the purse, since saying so
+        # would give the trap away. It is taken now, and the log says what.
+        if o.get('loss'):
+            self._npc_take_loss(o['loss'])
 
         # Forgoing gold is a sacrifice only when the gold was real against
         # the purse the hero carries (D6, economy.forgo_is_real): turning
@@ -1543,7 +1612,8 @@ class EncountersMixin:
             if spec is not None:
                 self._spawn_escort(spec, source=tag, person=person if pid else None)
         if o.get('fight'):
-            self._spawn_outcome_fight(o['fight'])
+            from encounter_schema import fight_start
+            self._spawn_outcome_fight(o['fight'], start=fight_start(o))
         # Things that happen once the outcome page is closed, so the page the
         # player is reading does not change under them: the tomb door turns
         # to wall, the floor gives the hero up to the floor above.
@@ -1587,19 +1657,29 @@ class EncountersMixin:
             deeds.close_thread(reg, o['thread'])
         return True
 
-    def _spawn_outcome_fight(self, spec):
+    def _spawn_outcome_fight(self, spec, start: str = 'ambush'):
         """An outcome's ``fight``: hostiles around the hero. Returns the
         list spawned.
 
         ``spec`` is a monster id, ``{monster_id, count}``, or a list of
-        those (two trolls; Neferkaptah and six mummies). Each lands on the
-        nearest free tile the hero can walk to by four-way steps (the
-        reachability rule every encounter spawn follows, DEEDS 6.4), never
-        on the hero, a monster, a pet or an escort."""
-        from encounter_schema import fight_entries
+        those (two trolls; Neferkaptah and six mummies). Each lands on a
+        free tile the hero can walk to by four-way steps (the reachability
+        rule every encounter spawn follows, DEEDS 6.4), never on the hero, a
+        monster, a pet or an escort.
+
+        ``start`` (encounter_schema.FIGHT_STARTS) is how the story says the
+        fight begins. An ambush sets them on the nearest tiles, and the turn
+        the scene closes on is theirs. A standoff sets them a few steps off,
+        in sight where it can, and they wait out that turn: no free blow
+        either way. Caught, they are a few steps off and unready, and the
+        hero's first action is his too (``_encounter_held_until``: the turn
+        count up to which a foe takes no turn, CombatMixin._do_monster_turns)."""
+        from encounter_schema import FIGHT_START_HOLD, FIGHT_START_RANGE, fight_entries
         from monster import Monster
         from game_magic import _monster_defn
         from geom import all_occupied_tiles
+        start = start if start in FIGHT_START_RANGE else 'ambush'
+        lo, hi = FIGHT_START_RANGE[start]
         busy = set(all_occupied_tiles(self.monsters)) | self._occupants()
         px, py = self.player.x, self.player.y
         try:
@@ -1611,14 +1691,32 @@ class EncountersMixin:
                  if t != (px, py) and t not in busy and d.in_bounds(*t) and d.is_walkable(*t)]
         if not spots:
             # No flood (a test map, a pocket): the old ring search.
-            spots = [(px + dx, py + dy) for r in (1, 2, 3)
+            spots = [(px + dx, py + dy) for r in range(1, hi + 1 if hi < 99 else 4)
                      for dx in range(-r, r + 1) for dy in range(-r, r + 1)
                      if max(abs(dx), abs(dy)) == r
                      and d.in_bounds(px + dx, py + dy) and d.is_walkable(px + dx, py + dy)
                      and (px + dx, py + dy) not in busy]
-        # Nearest first: four-way neighbours, then the diagonals, then out.
-        spots.sort(key=lambda t: (max(abs(t[0] - px), abs(t[1] - py)),
-                                  abs(t[0] - px) + abs(t[1] - py), t))
+        seen = getattr(self, 'visible', None) or set()
+
+        def rank(t):
+            far = max(abs(t[0] - px), abs(t[1] - py))
+            near = abs(t[0] - px) + abs(t[1] - py)
+            if start == 'ambush':
+                # Nearest first: four-way neighbours, then the diagonals, then out.
+                return (0, far, near, t)
+            in_sight = t in seen
+            if lo <= far <= hi:
+                tier = 0 if in_sight else 1
+            elif far > hi:
+                tier = 2 if in_sight else 3
+            else:
+                # Closer than the story allows: the farthest of those first.
+                return (4, -far, -near, t)
+            return (tier, far, near, t)
+
+        spots.sort(key=rank)
+        hold = FIGHT_START_HOLD.get(start, 0)
+        held_until = int(getattr(self, 'turn_count', 0) or 0) + hold if hold else None
         out = []
         for mid, n in fight_entries(spec):
             try:
@@ -1633,6 +1731,8 @@ class EncountersMixin:
                 t = spots.pop(0)
                 m = Monster(defn, *t)
                 m._aware = True
+                if held_until is not None:
+                    m._encounter_held_until = held_until
                 self.monsters.append(m)
                 out.append(m)
                 if getattr(m, 'is_mini_boss', False):
@@ -1642,6 +1742,8 @@ class EncountersMixin:
                     placed = getattr(getattr(self, 'level_mgr', None), '_placed_mini_bosses', None)
                     if isinstance(placed, set):
                         placed.add(mid)
+        if out and start == 'caught':
+            self.add_message("They are caught unready: the first move is yours.", 'success')
         return out
 
     def _npc_remove_item_by_id(self, item_id: str) -> bool:
@@ -1868,6 +1970,16 @@ class EncountersMixin:
                 if amount:
                     self.player.apply_stat_bonus(stat, -amount)
                     self.add_message(f"-{amount} {stat}.", 'danger')
+
+    def _npc_take_loss(self, cost) -> None:
+        """An outcome's loss (or a branch's extra cost): paid as a loss that
+        lands (no floor, never checked first), and the gold it took said in
+        the log once the outcome is known."""
+        before = int(getattr(self, 'player_gold', 0) or 0)
+        self._npc_pay_cost(cost, None)
+        lost = before - int(getattr(self, 'player_gold', 0) or 0)
+        if lost > 0:
+            self.add_message(f"You are {lost:,} gold the poorer.", 'danger')
 
     def _npc_payer_name(self) -> str:
         """The person in the open encounter who is paying, if there is one

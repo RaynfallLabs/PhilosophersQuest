@@ -1156,6 +1156,37 @@ a gear offer may be `{"gear": "shield", "template": ...}`.
   demands): before `just: false` a `submit` never pays. The full schema is DEEDS_KARMA_DESIGN.md
   section 4; `tools/encounters/validate.py` (`--all`, `--budget`)
   checks it. The old `chain_after` key is retired.
+- **The encounter review (2026-11-27)**, after the Crying Girl gave her trap
+  away twice and punished the hero who saw through her:
+  - An option's `cost` is a price the hero knowingly pays: the menu quotes it
+    (`economy.price_encounter`, `npc_encounters.gold_pct_label`), so its label
+    must be about paying (validator `quoted_cost`). What an outcome takes (a
+    purse cut, a trap's toll, a fine) is its **`loss`**: any cost shape, taken
+    when the outcome lands, never quoted, never checked against the purse; the
+    log reports the gold it took.
+  - Every `fight` says how it begins with **`fight_start`**
+    (`encounter_schema.FIGHT_STARTS`): `ambush` (the nearest tiles; the turn
+    the scene closes on is theirs), `standoff` (three to five steps off, in
+    sight; they wait out that turn) or `caught` (two or three steps off and
+    unready; they wait out the close and the hero's first action too). The
+    wait is `Monster._encounter_held_until`, read by
+    `CombatMixin._do_monster_turns`. Default `standoff`; the validator wants
+    it written (`fight_start`).
+  - A lure may hold several **`truths`** (`{"bait": 2, "genuine": 1}`),
+    rolled once a run from the Road's seed and the tag
+    (`encounter_schema.roll_truth`), so a reload or walking away never
+    changes it. The scene and the options read the same in every truth; an
+    outcome object (a non-quiz option, `pass`, `fail`, a `fail_by_correct`
+    entry) reads differently through **`by_truth`** (`{truth: overrides}`,
+    a key set to null removed; never `label`, `quiz`, `requires` or a quoted
+    `cost`). The condition key `truth` is read only in `outcome_variants`.
+  - Looking harder is never punished more than not looking (validator
+    `harsher`): in every truth a quiz option's `pass`, and its `fail`, has no
+    more foes than a naive sibling's road unless they are `caught`, no
+    ambush the naive road does not also walk into, and no greater toll.
+  - QA key: Shift+J (Titivillus only) sets the next lure beside the hero,
+    the Crying Girl first, once in each of its truths
+    (`EncountersMixin._qa_lures`).
 
 ---
 
