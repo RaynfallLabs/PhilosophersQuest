@@ -940,13 +940,16 @@ class CombatMixin:
         return name
 
     def _nearest_visible_monster(self):
-        """Return the closest alive monster the hero can see and strike, or
-        None (an invisible or hidden one is not offered: src/unseen.py; nor,
-        to a swallowed hero, one outside the gut: holds.strikable)."""
+        """Return the closest alive monster the hero can aim at, or None (an
+        invisible or hidden one is not offered: src/unseen.py; nor one only
+        sensed through a wall: Game._can_aim_at; nor, to a swallowed hero,
+        one outside the gut: holds.strikable). The wands that fly at the
+        nearest foe aim here."""
         px, py = self.player.x, self.player.y
         best, best_dist = None, float('inf')
+        _aim = getattr(self, '_can_aim_at', None) or self._sees_monster
         for m in holds.strikable(self.player, self.monsters):
-            if self._sees_monster(m):
+            if _aim(m):
                 d = abs(m.x - px) + abs(m.y - py)
                 if d < best_dist:
                     best, best_dist = m, d
@@ -1857,10 +1860,12 @@ class CombatMixin:
                 )
                 return
 
-        # Build candidate list: alive monsters within weapon reach + ammo
-        # (visibility NOT required as of 2026-05-30 — projectile traces and
-        # hits first obstacle in path, so unseen monsters in corridors are
-        # legitimate targets and walls absorb mis-fires).
+        # Build candidate list: alive monsters within weapon reach + ammo.
+        # The list itself holds only creatures the hero SEES (the
+        # _target_candidates setter, 2026-11-27: it had offered creatures
+        # behind walls and to a blinded hero). A shot needs no line of sight
+        # (2026-05-30): the cursor may still go to any tile in reach and the
+        # arrow flies into the dark until it hits the first thing in its path.
         px, py = self.player.x, self.player.y
         from combat import can_ranged_attack
         candidates = [
@@ -4216,7 +4221,10 @@ class CombatMixin:
             for m in self.monsters:
                 if not m.alive:
                     continue
-                if (m.x, m.y) not in self.visible:
+                # What the hero's eyes see in a clear line, never a creature
+                # only sensed through a wall (Game._can_aim_at; a wave takes
+                # an invisible one standing in it).
+                if not self._can_aim_at(m, conceal=False):
                     continue
                 dmg = max(1, int(base_dmg * dmg_mult * self._rally_mult(pet)))
                 pre_max = m.max_hp
@@ -4362,7 +4370,7 @@ class CombatMixin:
                 if m.alive and not getattr(m, 'is_allied', False)
                 and not getattr(m, 'is_boss', False)
                 and tuple(getattr(m, 'footprint', (1, 1))) == (1, 1)
-                and (m.x, m.y) in self.visible
+                and self._can_aim_at(m, conceal=False)
                 and 1 < max(abs(m.x - pet.x), abs(m.y - pet.y)) <= radius]
         foes.sort(key=lambda m: max(abs(m.x - pet.x), abs(m.y - pet.y)))
         for m in foes:
