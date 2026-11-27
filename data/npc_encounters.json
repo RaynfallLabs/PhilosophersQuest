@@ -2624,7 +2624,7 @@
       "name": "Jory Pell",
       "reach": "exceptional"
     },
-    "text": "In the darkness beside the way sits a young soldier of the Legion with his tabard torn, and upon a cord at his neck hangs a captain's heavy signet, too great for any finger of his. He trembles as he lifts his face to you. \"We came down a hundred strong,\" he says, \"and something rose against us out of the dark, and I fled from it. Sergeant Ormond brought some of the men into the old granary below, and I heard the bar fall across the door as I ran. Give me only food enough to reach the sunlight, and I will trouble no one again.\" You see that there is no blood upon his sword or upon his tabard. It is plain to you that he struck no blow before he fled.",
+    "text": "In the darkness beside the way sits a young soldier of the Legion with his tabard torn, and upon a cord at his neck hangs a captain's heavy signet, too great for any finger of his. He trembles as he lifts his face to you. \"We came down a hundred strong,\" he says, \"and something rose against us out of the dark, and I fled from it. Sergeant Ormond brought some of the men into the old granary below, and I heard the bar fall across the door as I ran. Give me only food enough to reach the sunlight, and I will trouble no one again.\" You see that there is no blood upon his sword or upon his tabard.",
     "options": [
       {
         "label": "Give him food for the climb",
@@ -3710,7 +3710,7 @@
       "name": "Silas Mordaunt",
       "reach": "captive"
     },
-    "text": "The cell is ancient, its bars are more rust than iron, and within it sits a white-haired man as pleasant as a grandfather. \"Forty-three years I have been here, and for a debt, if you can believe it,\" he says. He talks of chains, and of how iron is the weaker sort, since the one that holds the great wolf is as soft as a ribbon. \"The lock is of dwarven make, and gold in the works will trip it.\" The wall behind him is covered in scratches, but these were not made to tally the days. They're too long, and each has a little cross after it. Beneath his cot, within reach of the bars, one flagstone stands a little proud of the rest.",
+    "text": "The cell is ancient, its bars are more rust than iron, and within it sits a white-haired man as pleasant as a grandfather. \"Forty-three years I have been here, and for a debt, if you can believe it,\" he says. He talks of chains, and of how iron is the weaker sort, since the one that holds the great wolf is as soft as a ribbon. \"The lock is of dwarven make, and gold in the works will trip it.\" The wall behind him is covered in scratches, each with a little cross after it. Beneath his cot, within reach of the bars, one flagstone stands a little proud of the rest.",
     "options": [
       {
         "label": "Feed your gold into the lock",
@@ -3721,7 +3721,7 @@
           ]
         },
         "hidden_group": "free_him",
-        "warning": "They're too long, and each has a little cross after it.",
+        "warning": "The wall behind him is covered in scratches, each with a little cross after it.",
         "cost": {
           "type": "gold_pct",
           "amount": 15
@@ -3812,7 +3812,7 @@
         }
       },
       {
-        "label": "Free him anyway, knowing",
+        "label": "Feed your gold into the lock anyway, knowing what he is",
         "requires": {
           "deeds_all": [
             "noticed.silas_poisoner"
@@ -4032,7 +4032,7 @@
         "old stitch-scars round her mouth"
       ]
     },
-    "text": "The tables groan in a frost giant's hall, where Thrym, lord of the rime-giants, sits beside a veiled bride as tall as a door. \"It is Freyja herself!\" he booms. \"I hid the Thunderer's hammer eight leagues under the earth, and she was the price of it.\" The bride has just eaten an ox, eight salmon and every dainty that was meant for the women, and has washed them down with three casks of mead. Beneath the veil her eyes burn like coals. Her bridesmaid, a lean red-haired girl with old stitch-scars round her mouth, catches your eye and does not blink. Thrym turns to you, a little troubled in his mind. \"Stranger,\" he says, \"did you ever see a bride eat like that?\"",
+    "text": "The tables groan in a frost giant's hall, where Thrym, lord of the rime-giants, sits beside a veiled bride as tall as a door. \"It is Freyja herself!\" he booms. \"I hid the Thunderer's hammer eight leagues under the earth, and she was the price of it.\" The bride has just eaten an ox, eight salmon and every dainty that was meant for the women, and has washed them down with three casks of mead. Her bridesmaid, a lean red-haired girl with old stitch-scars round her mouth, catches your eye and does not blink. Thrym turns to you, a little troubled in his mind. \"Stranger,\" he says, \"did you ever see a bride eat like that?\"",
     "options": [
       {
         "label": "Tell Thrym the truth: that is no bride",
@@ -4065,7 +4065,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "\"She has eaten nothing for eight nights,\" you say, \"so eager was she for the land of the giants.\" The bridesmaid raises her eyebrows. Thrym roars with relief and lifts the veil for a kiss, but he lets it fall again in haste. \"Her eyes!\" he cries. \"She has not slept for eight nights either,\" says the bridesmaid smoothly. \"Bring in the hammer to hallow the bride!\" calls Thrym, and they lay it in her lap, and the bride laughs aloud. What follows is soon over and is as loud as thunder, and when it is done Thor himself, in red beard and wedding veil, claps you so hard upon the shoulder that your arm sings for a week.",
+          "outcome": "\"She has eaten nothing for eight nights,\" you say, \"so eager was she for the land of the giants.\" The bridesmaid raises her eyebrows. Thrym roars with relief and lifts the veil for a kiss, but he lets it fall again in haste, for beneath it her eyes burn like coals. \"Her eyes!\" he cries. \"She has not slept for eight nights either,\" says the bridesmaid smoothly. \"Bring in the hammer to hallow the bride!\" calls Thrym, and they lay it in her lap, and the bride laughs aloud. What follows is soon over and is as loud as thunder, and when it is done Thor himself, in red beard and wedding veil, claps you so hard upon the shoulder that your arm sings for a week.",
           "reward": {
             "type": "effect",
             "effect": "heroism",
@@ -4636,12 +4636,12 @@
       "name": "Dives",
       "reach": "damned_demon"
     },
-    "text": "At the lip of a chasm that has no bottom kneels a man in the burnt rags of purple and fine linen, and his lips are cracked with thirst. Far over the gulf, beyond the reach of any shout, a beggar covered with sores takes his rest in a light that does not come to this side, and dogs lie at his feet. \"That is Lazarus,\" the man whispers. \"Every day of my life he lay at my gate, and never once did I give him the crumbs from my table. Now I cannot cease from seeing him.\" Men call him Dives, which means only the rich man, for his name was not remembered. He holds out a purse that is heavy still. \"Carry word up to my five brothers, lest they come to this place, or else do no more than wet my tongue.\" The heat that comes up out of the gulf would boil a cup of water long before it crossed.",
+    "text": "At the lip of a chasm that has no bottom kneels a man in the burnt rags of purple and fine linen, and his lips are cracked with thirst. Far over the gulf, beyond the reach of any shout, a beggar covered with sores takes his rest in a light that does not come to this side, and dogs lie at his feet. \"That is Lazarus,\" the man whispers. \"Every day of my life he lay at my gate, and never once did I give him the crumbs from my table. Now I cannot cease from seeing him.\" Men call him Dives, which means only the rich man, for his name was not remembered. He holds out a purse that is heavy still. \"Carry word up to my five brothers, lest they come to this place, or else do no more than wet my tongue.\" A heat comes up out of the gulf that you can feel upon your face.",
     "options": [
       {
         "label": "Pour water across the gulf to him",
         "naive": true,
-        "warning": "The heat that comes up out of the gulf would boil a cup of water long before it crossed.",
+        "warning": "A heat comes up out of the gulf that you can feel upon your face.",
         "cost": {
           "type": "potion"
         },
@@ -4744,12 +4744,12 @@
       "name": "The Four at the River",
       "reach": "saint_angel"
     },
-    "text": "A great river runs black and slow across the floor of the Abyss, and four winged figures stand bound in it to the waist, chained wing to wing, with faces both beautiful and patient. \"Long ago we were bound at the great river,\" says the first, \"and long have we waited. Strike the chains. It is a small thing that we ask of you.\" \"Loose us,\" says the second, \"and the strength of four shall be yours.\" You see that the chains are bright and new. Someone has stamped each of the four great links with a word: AN HOUR. A DAY. A MONTH. A YEAR. Nowhere is it written whose hand is meant to loose them.",
+    "text": "A great river runs black and slow across the floor of the Abyss, and four winged figures stand bound in it to the waist, chained wing to wing, with faces both beautiful and patient. \"Long ago we were bound at the great river,\" says the first, \"and long have we waited. Strike the chains. It is a small thing that we ask of you.\" \"Loose us,\" says the second, \"and the strength of four shall be yours.\" You see that the chains are bright and new.",
     "options": [
       {
         "label": "Strike the chains. It is a small thing",
         "naive": true,
-        "warning": "Someone has stamped each of the four great links with a word: AN HOUR. A DAY. A MONTH. A YEAR.",
+        "warning": "You see that the chains are bright and new.",
         "reward": {
           "type": "effect",
           "effect": "weakened",
@@ -4763,7 +4763,7 @@
         "chronicle": "Freed four bound angels as asked. They flew up to the world. Cold ever since.",
         "road": {
           "id": "euphrates_four.strike",
-          "hint": "Read what the four links say before you strike them."
+          "hint": "Ask the four what they were bound for before you strike their chains."
         }
       },
       {
@@ -4807,7 +4807,7 @@
           "duration": 0,
           "floors": 3
         },
-        "outcome": "You strike the chains at the price they named, and they pay it to the last ounce, so that the strength of four runs like fire into your arms. Then they rise from the water and fly up toward the world above, and when you read the links once more, an hour, a day, a month and a year, you understand what it is that you have sold.",
+        "outcome": "You strike the chains at the price they named, and they pay it to the last ounce, so that the strength of four runs like fire into your arms. Then they rise from the water and fly up toward the world above, and when you look down at the broken links you see that a word is stamped upon each, an hour, a day, a month and a year, and you understand what it is that you have sold.",
         "deeds": [
           "wrong.loosed_the_four",
           "lost.the_four"
