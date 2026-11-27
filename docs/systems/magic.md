@@ -1027,8 +1027,26 @@ resolved runtime values.
 
 The player's known spells live in `player.known_spells`, a
 `dict[spell_id -> mp_cost]`. The m-menu (opened via the `m` key, see
-`game_input.InputMixin`) iterates this dict, looks up each entry in
-`LEARNABLE_SPELLS`, and renders the cast menu. Pressing a letter runs
+`game_input.InputMixin`) is the quick picker (ui §19.2), ordered and
+keyed by `spell_groups.py` (2026-11-27 play-test):
+
+- **Groups** by what a spell does: Attack, Hinder, Protect and Heal,
+  Find and Know, Move (`data/spell_groups.json`: every `spell_family`,
+  plus a group for one spell of a mixed family such as the Witcher's
+  signs). Within a group: family (the order of `LEARNABLE_SPELLS`),
+  tier, name. Tab jumps to the next group, Shift+Tab back.
+- **Letters for the run:** `player.spell_letters` gives each spell a
+  letter in the order learned, a-z then A-Z (52), and keeps it, so a
+  spell is always on the same key. Old saves get theirs on the first
+  opening, in the same order the old a-z menu used.
+- **Last cast:** `_invoke_spell` sets `player.last_spell_cast` once the
+  cost is met; the menu opens on it, so M then Enter casts it again.
+- Each row shows the letter, the book's art, the name, the reach (aimed
+  spells), the tier and the cost in MP (red when it cannot be paid);
+  the pane shows the cost (with any metal-armour tax), reach, the
+  science question's tier and what the spell does.
+
+Pressing a spell's letter (Shift for A-Z) or Enter runs
 `_invoke_spell(spell_id)`.
 
 Lifecycle:
@@ -1046,6 +1064,9 @@ Lifecycle:
 ## 12. Save-state surface
 
 - `player.known_spells` — dict of learned spells; persists across save.
+- `player.spell_letters`, `player.last_spell_cast` — the spell menu's
+  letters and the spell it opens on (§11); old saves default to empty
+  and None in `Player.__setstate__`.
 - `player.known_item_ids` — set of identified item ids; mapping which
   specific spellbook/wand/scroll was identified lives here.
 - `player.recall_lore_cooldown` — Recall Lore (trivia-escalator; see

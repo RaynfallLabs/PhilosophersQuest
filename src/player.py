@@ -231,6 +231,11 @@ class Player:
         self.lockpick_charges: int = 0             # charges from collected lockpicks
         # Spells learned from spellbooks: spell_id -> mp_cost
         self.known_spells: dict[str, int] = {}
+        # The spell menu (spell_groups.py): each spell's letter for the run,
+        # a-z then A-Z in the order learned, and the spell last cast (the
+        # menu opens on it). Old saves get both on first use.
+        self.spell_letters: dict[str, str] = {}
+        self.last_spell_cast: str | None = None
 
         # Quirk system
         self.quirk_progress: dict  = {}    # event counters for quirk triggers
@@ -1049,6 +1054,13 @@ class Player:
             self.known_forms = set()
         if not hasattr(self, 'known_materials'):
             self.known_materials = set()
+        # Saves from before the grouped spell menu (2026-11-27): letters are
+        # given in the order learned on the menu's first opening (the a-z the
+        # old menu showed), and no spell has been cast yet.
+        if not hasattr(self, 'spell_letters'):
+            self.spell_letters = {}
+        if not hasattr(self, 'last_spell_cast'):
+            self.last_spell_cast = None
         # Saves from before coin weight and treasure (2026-10-18): nothing
         # held yet, nothing valued; the purse mirror is set by the Game.
         if not hasattr(self, 'seen_item_ids'):

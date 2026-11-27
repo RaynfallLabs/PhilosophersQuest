@@ -81,6 +81,7 @@ added_files = [
     ('data/ring_kinds.json',        'data'),   # the ring and amulet kinds (rings.py)
     ('data/affinity_lines.json',    'data'),   # weakness / resistance hit lines (affinity.py)
     ('data/hunger.json',            'data'),   # Hungry, Weak and Starving (hunger.py)
+    ('data/spell_groups.json',      'data'),   # the spell menu's groups (spell_groups.py)
     ('data/affinity_rules.json',    'data'),   # the weak / resisted / shrugs-off steps (affinity.py)
     ('data/family_affinity.json',   'data'),   # the groups a family's habit line asks first (affinity.habit)
     ('data/monster_blood.json',     'data'),   # which creatures can bleed (monster.kind_can_bleed)

@@ -250,7 +250,8 @@ Rule: `wrap_lines` for content, `truncate_label` for chrome. Using
 - `draw_divider` — thin gold line.
 - `draw_shadow_text`, `draw_glow_text` — the welcome banner uses
   these for the hum / vortex effect.
-- `draw_choice_button` — the 2×2 quiz choice card with the
+- `draw_choice_button` — the quiz choice card (any width: a quarter
+  of the row for maths, the panel's width in a column) with the
   `[N] text` layout; `correct=True` turns green, `incorrect=True`
   turns red.
 - `draw_filigree_bar`, `draw_rune_circle`, `draw_candle_glow` —
@@ -642,7 +643,16 @@ is no longer painted over the bar's fill.
 except in combat, where the sum is centred in a fixed two-line band
 and leads with `get_font('body', 34, bold=True)`.
 
-**Choice cards:** 2×2 grid via `draw_choice_button`. Each card has a
+**Choice cards:** ONE line in the order of the number keys, via
+`draw_choice_button` (2026-11-27 play-test: the old 2×2 grid folded the
+key row 1-4 into a square and players lost the order). Maths stands in
+one row, left to right like the keys; every other subject in one
+column, 1 to 4 from the top, so an answer has the panel's whole width
+(about 75 characters a line; a quarter card holds about 12). The rule
+goes by subject (`_quiz_layout`'s `as_row`); a maths answer too wide for
+its quarter falls back to the column. A fifth (Hallucinating) card
+extends the line; a Blinded hero's arrows step the light one card
+(`quiz_sight.move_light`). Each card has a
 `[N]` key badge and wrapped text. Case-EXACT comparison for correct
 match (not `.lower()`) — pre-2026-06-01 the lowered comparison would
 mark all four grammar-capitalization choices green. In the RESULT
@@ -1291,8 +1301,8 @@ primitives handle most lists:
 
 ### 19.1 `_draw_decision_menu_variant_a(...)` L2883-3007
 
-Used by: cook, identify, scroll, equip (new path), wand, pet feed,
-pet heal, pet specials.
+Used by: cook, identify, scroll, equip (new path), pet feed,
+pet heal.
 
 Takes `entries` (name, detail, key, icon, name_color, detail_color,
 badge, badge_color, details), `selected` index, `context_lines`
@@ -1307,20 +1317,30 @@ strip beside the rows (2026-10-18). The pet feed and heal pickers use
 this menu since 2026-10-18 (they were quick two-column pickers, where a
 pack of more than eight foods seemed to stop at the eighth).
 
-### 19.2 `_draw_fast_picker_variant_b(...)` L3008-3122
+### 19.2 `_draw_fast_picker(...)`: the quick picker
 
-Used by: power menu, discoveries, hero-special pickers.
+Used by: Cast (M), Zap, Quaff, Eat, Throw, Coat, Active Powers (V), the
+pet specials.
 
-Simpler — no sprite, no detail subpanel. Compact badge + description.
-Good for terse `[READY | CD 5t | x3 USES]` lists. In two columns
-(wand, spell, eat, quaff, throw, powers, pet specials) a long list
-turns a whole page (`game_render._picker_scroll`): rows run down the
-left column then the right, so scrolling one row at a time shuffled
-every item across the columns. "9-16 of 20" in the footer.
+One line per entry on the left, the highlighted entry in a Detail pane
+on the right (2026-11-27 play-test: it was two columns of three-line
+cards, eight a page). A row is the kit's row art with the key badge, the
+entry's art, its name, any short `cols` (cells are strings or
+(text, colour)) and its `badge` chip; nothing wraps. The pane shows the
+entry's art, name and chip, then its `details` lines, or its
+`full_detail` / `detail` cut at each " | " (`picker_rows.detail_lines`).
+An entry's `group` draws a header row where the group begins
+(`picker_rows.display_rows`); headers are never chosen. About 18 rows
+show at 1600x900; the list scrolls a row at a time
+(`picker_rows.window`), with "1-15 of 30" in the footer and a scroll bar.
+The panel's height is laid out top-down from the numbers the draw uses
+and holds still as the selection moves (the pane is sized for the
+longest detail in the list).
 
 ### 19.3 Helpers
 
-- `_menu_letter(i)` — maps index 0-25 to a-z key label
+- `_menu_letter(i)` — maps index 0-25 to a-z key label (the spell
+  menu instead keeps each spell's own letter: `spell_groups.py`)
 - `_menu_clamp_selection('_name_sel', len(entries))` — persistent
   per-menu cursor
 - `_menu_item_detail_lines(item, action)` — standard "action phrase +

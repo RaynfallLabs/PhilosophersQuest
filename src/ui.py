@@ -553,9 +553,29 @@ class Sidebar:
             (f"Spells {spell_count}", FP.MP_BLUE_TEXT),
         ]
         metric_w = (self.w - self.PAD * 2) // 2
-        for i, (label, color) in enumerate(metrics):
-            cell_x = self.x + self.PAD + (i % 2) * metric_w
-            ay = y + (i // 2) * S(22)
+        icon_w = self._icon_size() + S(4) if self._STAT_ICONS else 0
+
+        def _shown(label):
+            word = label.split(' ')[0]
+            if word in self._ICON_IS_LABEL and self._STAT_ICONS.get(word):
+                return label[len(word) + 1:]
+            return label
+
+        def _wide(label):
+            # A cell whose words do not fit half the rail (a hero of ten
+            # spells or more: "Spells 30" beside its icon was cut to
+            # "Spells ...") takes the whole row, after the cells that pair up.
+            return self._fsm.size(_shown(label))[0] > metric_w - S(8) - icon_w
+        metrics = ([m for m in metrics if not _wide(m[0])]
+                   + [m for m in metrics if _wide(m[0])])
+        slot = 0
+        for label, color in metrics:
+            wide = _wide(label)
+            if wide and slot % 2:
+                slot += 1
+            cell_x = self.x + self.PAD + (slot % 2) * metric_w
+            ay = y + (slot // 2) * S(22)
+            cell_w = 2 * metric_w if wide else metric_w
             word = label.split(' ')[0]
             ax = self._icon(self._STAT_ICONS.get(word, ''), cell_x, ay,
                             self._fsm.get_height())
@@ -564,9 +584,10 @@ class Sidebar:
                 # ("1,234", "12s"), so the cell never truncates
                 label = label[len(word) + 1:]
             self.screen.blit(self._fsm.render(
-                self._fit(self._fsm, label, metric_w - S(8) - (ax - cell_x)),
+                self._fit(self._fsm, label, cell_w - S(8) - (ax - cell_x)),
                 True, color), (ax, ay))
-        y += ((len(metrics) + 1) // 2) * S(22)
+            slot += 2 if wide else 1
+        y += ((slot + 1) // 2) * S(22)
         y = self._nimble(player, y)
         y = self._purse(gold, y)
         y = self._carrying(player, y)

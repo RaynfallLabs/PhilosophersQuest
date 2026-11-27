@@ -167,6 +167,7 @@ src/
   armor_procs.py      - Flat-armour proc registry and per-floor charges
   hero_specials.py    - One special ability per Secret Build
   spells.py           - Spellbook spell definitions (tiered families)
+  spell_groups.py     - The spell menu's order and keys (data/spell_groups.json): groups by what a spell does, a letter kept for the run (a-z, A-Z), the last cast
   prayers.py          - The prayer list and what each grants
   altar.py            - The altar's offering: curses lifted, then blessings; what a blessing changes
   rededication.py     - The altar's rededication: give a stat point back to take another, once per altar
@@ -235,6 +236,7 @@ src/
   ui_theme.py         - The UI art kit (painted panels and pieces)
   ui_scale.py         - The one UI scale factor
   text_layout.py      - Text fitting and containment helpers
+  picker_rows.py      - The quick picker's rows, pure: group headers, the scroll window, Tab's group stops, the detail pane's lines
   hud_context.py      - Pure HUD row builders
   lore_art.py         - The subject's art on lore pages
   welcome_screen.py   - Title screen and Secret Build definitions
@@ -278,6 +280,7 @@ data/
   songs.json        - Songs the hero plays: the track, its length, its power, its lines (from Brandon's lyrics)
   pet_tactics.json  - How a companion fights beside the hero: the commands' reach, the natures (fierce, steady, timid), each kind's voice, the cry's words
   manifest.json     - Manifest: what the sketchbook can draw, the bite-type map, the quiz, INT + 5 turns a right answer, the cooldown
+  spell_groups.json - The spell menu's groups (Attack, Hinder, Protect and Heal, Find and Know, Move): every spell family, and the spells of a mixed family
   (data/ holds only runtime JSON; the old generator/migration scripts were moved out)
 
 assets/
