@@ -3251,6 +3251,11 @@ def _clan_floor(g, fam, level, observe=True):
                 d.explored.add((x, y))
     g.zoom_mode = 'medium'
     g._refresh_fov()
+    # The log shows the clan's own lines: its clue, the Hunter's find, and
+    # Observe on a sign (not the floor's other arrival lines).
+    g.msg_log.clear()
+    if d.clan_sign:
+        g.add_message(d.clan_sign, 'info')
     g._clan_marks_turn()
     if observe:
         sign = sorted(p for p in clan_marks.marks_of(d) if p in g.visible
