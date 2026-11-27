@@ -5497,169 +5497,6 @@ class RenderMixin:
                 detail_body, default_font=self.font_sm)
         self._ui_footer(panel, hint)
 
-    def _draw_fast_picker_kit(self, *, title, entries, selected, hint, border,
-                              subtitle, tabs, active_tab, tab_counts):
-        """``_draw_fast_picker`` in the Midnight Codex kit.
-
-        Centred on the window over the same full dim as every other menu
-        (VISUAL_REVIEW minor 2: anchored to the bottom over a light dim, a
-        half log line peeked under it and the log beside it stayed bright).
-        Each row shows its detail wrapped onto up to three lines (the
-        Fireball row was cut to "5d6 fire damag"). The note above the rows
-        appears only for what the rows do NOT say: an entry's ``full_detail``
-        beyond its ``detail``, or the whole of it for the selected row where
-        the row had to cut it (bug bash 3.6.0 h3-08: Dionysus's Vine ended
-        "...and for 12 tu..."). It is plain text, not a boxed card, so it
-        never looks like a choice (VISUAL_REVIEW_2).
-
-        The panel height is laid out top-down from the SAME numbers the draw
-        uses (header, the subtitle's own line when it cannot sit beside the
-        title, tabs, note, rows), and the footer is added below the rows with
-        the divider ornament's full reach plus the ``md`` step (12 px) clear
-        of the last row. It used to be a sum that missed the subtitle's own
-        line, so on quaff and pet specials the divider ornament sat on the
-        last row (VISUAL_REVIEW_2 must-fix 1). A single-column picker is
-        capped at 760 px (scaled) so a short name does not sit ~1000 px from
-        its tag."""
-        draw_overlay(self.screen, 190)
-        bw = min(S(1180), layout.WINDOW_W - S(48))
-        cols = 2 if bw >= S(900) and len(entries) > 3 else 1
-        if cols == 1:
-            bw = min(bw, S(760))
-        max_rows_visible = 4 if cols == 2 else 6
-        needed_rows = (max(1, len(entries)) + cols - 1) // cols
-        rows_visible = max(1, min(max_rows_visible, needed_rows))
-        selected = max(0, min(selected, max(0, len(entries) - 1)))
-        b = panel_band('panel', pygame.Rect(0, 0, bw, S(400)))
-        side = b + S(14)
-        col_gap = S(12)
-        col_w = (bw - 2 * side - col_gap * (cols - 1)) // cols
-        name_font, detail_font = self.font_sm, get_font('body', 16)
-        key_font = get_font('body', 18, bold=True)
-        text_w = self._menu_row_text_w(col_w, entries)
-        details = [display_text(str(e.get('detail', '') or '')) for e in entries]
-        detail_lines = 1
-        for d in details:
-            if d:
-                detail_lines = max(detail_lines,
-                                   min(3, len(self._ui_cached_lines(d, detail_font, text_w))))
-        # The rows that will cut their detail, at each row's own width.
-        cut = {i for i, (e, d) in enumerate(zip(entries, details))
-               if d and len(self._ui_cached_lines(
-                   d, detail_font, self._menu_row_own_w(col_w, e))) > detail_lines}
-        name_sizes, name_lines = self._menu_name_sizes(entries, text_w)
-        row_gap = S(6)
-        row_h = max(S(54), get_font('body', name_sizes[0]).get_height() * name_lines + S(3)
-                    + detail_lines * (detail_font.get_height() + S(1)) + S(16))
-
-        # The note: only what the rows do not already say.
-        def _extra(x):
-            full = str(x.get('full_detail') or '')
-            det = str(x.get('detail') or '')
-            if not full or full == det:
-                return ''
-            return full[len(det):].strip() if full.startswith(det) else full
-        notes = []
-        for i, e in enumerate(entries):
-            note = _extra(e)
-            if i in cut:
-                # What its row cannot hold is said here, whole.
-                det, full = str(e['detail']), str(e.get('full_detail') or '')
-                note = full if full.startswith(det) else f"{det}   {note}".strip()
-            notes.append(display_text(note))
-        note_text = notes[selected] if entries else ''
-        note_font = get_font('body', 16)
-        note_w = bw - 2 * side - 2 * S(12)
-        note_line_h = note_font.get_height() + S(3)
-        note_h = 0
-        if note_text or cut:
-            # As tall as the longest, so the rows stay put as the selection moves.
-            n_lines = max([len(self._ui_cached_lines(n, note_font, note_w))
-                           for n in notes if n] or [1])
-            note_h = max(1, n_lines) * note_line_h
-
-        # Header: the title plaque, and the subtitle beside it or on its own line.
-        head_h = S(44)
-        hf = get_font('heading', 24, bold=True)
-        title_w = hf.size(display_title(title))[0]
-        sub_s = None
-        sub_beside = False
-        if subtitle:
-            sub_s = get_font('body', 16).render(subtitle, True, KT.TEXT_DIM)
-            sub_beside = (bw - 2 * b) // 2 - title_w // 2 > sub_s.get_width() + S(58)
-        tabs_h = S(42) if tabs else 0       # what ``_draw_action_tabs_kit`` advances
-
-        top_to_rows = b + head_h + S(12) - S(2)
-        if sub_s is not None and not sub_beside:
-            top_to_rows += sub_s.get_height()
-        top_to_rows += tabs_h
-        if note_h:
-            top_to_rows += note_h + S(10)
-        reach = divider_reach()
-        kh = key_hints_height()
-        # Last row's bottom edge -> panel bottom: the md gap, the divider's
-        # reach above its line, then exactly what ``_ui_footer_metrics`` puts
-        # under the line (16 + key row + 8 + frame band).
-        below_rows = S(12) + reach + S(16) + kh + S(8) + b
-        max_h = layout.WINDOW_H - S(40)
-        while True:
-            bh = top_to_rows + rows_visible * row_h - row_gap + below_rows
-            if bh <= max_h or rows_visible <= 1:
-                break
-            rows_visible -= 1
-        visible = max(1, rows_visible * cols)
-        scroll = _picker_scroll(selected, len(entries), visible, cols)
-
-        bx = _centre_x(bw)
-        by = _centre_y(bh)
-        panel = pygame.Rect(bx, by, bw, bh)
-        draw_dark_panel(self.screen, panel, border_color=border)
-        y = self._ui_header(panel, title, border_color=border, h=44, font=hf,
-                            right_reserve=0)
-        hr = header_rect(panel, head_h)
-        if sub_s is not None:
-            if sub_beside:
-                # At the plaque's right end, clear of its scroll-roll.
-                self.screen.blit(sub_s, (hr.right - S(48) - sub_s.get_width(),
-                                         hr.y + (hr.h - S(4) - sub_s.get_height()) // 2))
-            else:
-                # No room beside the title: a line of its own under the plaque.
-                self.screen.blit(sub_s, (panel.centerx - sub_s.get_width() // 2, y - S(4)))
-                y += sub_s.get_height()
-        y -= S(2)
-        if tabs:
-            y = self._draw_action_tabs(tabs, active_tab, tab_counts, bx + side, y,
-                                       bw - 2 * side)
-        if note_h:
-            # Plain dim text on the interior, centred: information, not a choice.
-            col = readable(KT.TEXT_DIM, KT.INTERIOR)
-            ly = y + S(2)
-            for ln in self._ui_cached_lines(note_text, note_font, note_w) if note_text else ():
-                ls = note_font.render(ln, True, col)
-                self.screen.blit(ls, (panel.centerx - ls.get_width() // 2, ly))
-                ly += note_line_h
-            y += note_h + S(10)
-
-        div_y, keys, _body_bottom = self._ui_footer_metrics(panel)
-        for vi, entry in enumerate(entries[scroll:scroll + visible]):
-            absolute = scroll + vi
-            col, row = vi // rows_visible, vi % rows_visible
-            rect = pygame.Rect(bx + side + col * (col_w + col_gap), y + row * row_h,
-                               col_w, row_h - row_gap)
-            self._menu_row_kit(rect, entry, selected=(absolute == selected),
-                               name_font=name_font, detail_font=detail_font,
-                               key_font=key_font, detail_lines=detail_lines,
-                               name_sizes=name_sizes, name_lines=name_lines)
-
-        draw_divider(self.screen, bx + b + S(28), div_y, bw - 2 * (b + S(28)))
-        tag_w = 0
-        if len(entries) > visible:
-            tag = f"{scroll + 1}-{min(scroll + visible, len(entries))} of {len(entries)}"
-            ts = get_font('body', 16).render(tag, True, KT.TEXT_DIM)
-            self.screen.blit(ts, (keys.x, keys.centery - ts.get_height() // 2))
-            tag_w = ts.get_width() + S(16)
-        draw_key_hints(self.screen, keys.inflate(-2 * tag_w, 0), hint)
-
     def _draw_decision_menu(self, *, title: str, entries: list,
                                       selected: int, context_lines: list,
                                       hint: str, border_color=None, tabs=None,
@@ -5807,126 +5644,326 @@ class RenderMixin:
         hs = self.font_sm.render(hint, True, FP.HINT_TEXT)
         self.screen.blit(hs, (bx + (bw - hs.get_width()) // 2, by + bh - footer_h + S(4)))
 
-    def _draw_fast_picker(self, *, title: str, entries: list,
-                                    selected: int, hint: str, border_color=None,
-                                    subtitle: str = '', tabs=None,
-                                    active_tab: int = 0, tab_counts=None):
-        border = border_color or FP.ARCANE_BRIGHT
-        if kit_on():
-            return self._draw_fast_picker_kit(
-                title=title, entries=entries, selected=selected, hint=hint,
-                border=border, subtitle=subtitle, tabs=tabs,
-                active_tab=active_tab, tab_counts=tab_counts)
-        draw_overlay(self.screen, 95)
-        bw = min(S(1180), _modal_budget_w() - S(80))
-        cols = 2 if bw >= S(900) and len(entries) > 3 else 1
-        max_rows_visible = 4 if cols == 2 else 6
-        needed_rows = (max(1, len(entries)) + cols - 1) // cols
-        rows_visible = max(1, min(max_rows_visible, needed_rows))
-        visible = max(1, rows_visible * cols)
-        selected = max(0, min(selected, max(0, len(entries) - 1)))
-        selected_note = ''
-        if entries:
-            selected_note = str(entries[selected].get('full_detail')
-                                or entries[selected].get('detail') or '')
-        selected_note_h = S(58) if selected_note else 0
-        scroll = _picker_scroll(selected, len(entries), visible, cols)
-        header_h = S(42) + (S(30) if tabs else 0)
-        row_h = S(52)
-        footer_h = S(28)
-        bh = header_h + selected_note_h + rows_visible * row_h + footer_h + S(26)
-        # Bottom-anchored by design (a quick picker over a lightly dimmed
-        # map), centred horizontally on the window (SCALE_PLAN.md 3).
-        bx = _centre_x(bw)
-        by = layout.WINDOW_H - bh - S(30)
-        draw_dark_panel(self.screen, (bx, by, bw, bh), border_color=border)
-        draw_header_bar(self.screen, (bx, by, bw, S(40)), text=title,
-                        font=self.font_md, text_color=FP.GOLD_BRIGHT,
-                        accent=border, frame=((bx, by, bw, bh), border))
-        if subtitle:
-            ss = get_font('small', 14).render(subtitle, True, FP.FADED_TEXT)
-            title_w = self.font_md.size(title)[0]
-            title_right = bx + (bw + title_w) // 2
-            subtitle_x = bx + bw - ss.get_width() - S(16)
-            if subtitle_x > title_right + S(24):
-                self.screen.blit(ss, (subtitle_x, by + S(12)))
-        y = by + S(48)
-        if tabs:
-            y = self._draw_action_tabs(tabs, active_tab, tab_counts, bx + S(14), y,
-                                       bw - 2 * S(14))
-        if selected_note:
-            note_rect = pygame.Rect(bx + S(16), y, bw - 2 * S(16), selected_note_h - S(8))
-            pygame.draw.rect(self.screen, FP.MIDNIGHT, note_rect, border_radius=5)
-            pygame.draw.rect(self.screen, FP.GOLD_DARK, note_rect, 1, border_radius=5)
-            self._menu_draw_wrapped(
-                selected_note,
-                get_font('small', 14),
-                entries[selected].get('detail_color', FP.BODY_TEXT),
-                pygame.Rect(note_rect.x + S(10), note_rect.y + S(7),
-                            note_rect.w - 2 * S(10), note_rect.h - S(12)),
-                max_lines=3,
-            )
-            y += selected_note_h
+    # The quick picker's row and pitch (UI-scale-1 px): one line per entry.
+    _PICKER_ROW_H = 34
+    _PICKER_PITCH = 37
 
-        body = pygame.Rect(bx + S(16), y, bw - 2 * S(16), rows_visible * row_h)
-        col_gap = S(12)
-        col_w = (body.w - col_gap * (cols - 1)) // cols
-        visible_entries = entries[scroll:scroll + visible]
-        for vi, entry in enumerate(visible_entries):
-            absolute = scroll + vi
-            col = vi // rows_visible
-            row = vi % rows_visible
-            rx = body.x + col * (col_w + col_gap)
-            ry = body.y + row * row_h
-            rect = pygame.Rect(rx, ry, col_w, row_h - S(6))
-            is_sel = absolute == selected
-            pygame.draw.rect(self.screen, (40, 44, 82) if is_sel else FP.MIDNIGHT,
-                             rect, border_radius=5)
-            pygame.draw.rect(self.screen, border if is_sel else FP.GOLD_DARK,
-                             rect, 1, border_radius=5)
-            key = entry.get('key', '')
-            key_rect = pygame.Rect(rect.x + S(8), rect.y + S(10), S(30), S(30))
-            pygame.draw.rect(self.screen, FP.MIDNIGHT_MID, key_rect, border_radius=4)
-            pygame.draw.rect(self.screen, FP.GOLD if key else FP.GOLD_DARK,
-                             key_rect, 1, border_radius=4)
-            if key:
-                ks = get_font('small', 14).render(key, True, entry.get('key_color', FP.GOLD_BRIGHT))
-                self.screen.blit(ks, (key_rect.centerx - ks.get_width() // 2,
-                                      key_rect.centery - ks.get_height() // 2))
-            badge = entry.get('badge', '')
-            badge_w = 0
+    def _draw_fast_picker(self, *, title: str, entries: list,
+                          selected: int, hint, border_color=None,
+                          subtitle: str = '', tabs=None,
+                          active_tab: int = 0, tab_counts=None):
+        """The quick picker (Cast, Zap, Quaff, Eat, Throw, Coat, Active Powers,
+        the pet specials): ONE line per entry on the left, the highlighted
+        entry's detail in a pane on the right (2026-11-27 play-test: the old
+        two-column cards held eight entries a page, each three lines tall, so
+        a spellbook of thirty was four pages to leaf through).
+
+        A row is the kit's row art with the entry's key badge, its art (item
+        art is the item), its name, any short ``cols`` (the spell menu's
+        reach and tier) and its tag chip; nothing wraps. The pane says the
+        rest: the entry's ``details`` lines if it has them, else its
+        ``full_detail`` / ``detail`` cut at each " | " (picker_rows). An entry
+        with a ``group`` gets a header row where its group begins (the spell
+        menu's Attack, Hinder...); headers are drawn, never chosen.
+
+        The panel is centred on the window over the full dim, with the same
+        plaque, divider and key-hint footer as every kit menu. Its height is
+        laid out top-down from the numbers the draw uses, and it stays put as
+        the selection moves: the pane is sized for the longest detail in the
+        list. The list scrolls a row at a time ("9-24 of 30" in the footer,
+        a scroll bar beside the rows). Without the art kit the same layout is
+        drawn with the procedural pieces."""
+        import picker_rows as _pr
+        border = border_color or FP.ARCANE_BRIGHT
+        kit = kit_on()
+        draw_overlay(self.screen, 190)
+        bw = min(S(1100), layout.WINDOW_W - S(48))
+        selected = max(0, min(selected, max(0, len(entries) - 1)))
+        b = panel_band('panel', pygame.Rect(0, 0, bw, S(400)))
+        side = b + S(14)
+        gap = S(14)
+        inner_w = bw - 2 * side
+        list_w = max(S(340), int(inner_w * 0.56))
+        detail_w = inner_w - list_w - gap
+        pitch, row_h = S(self._PICKER_PITCH), S(self._PICKER_ROW_H)
+        rows = _pr.display_rows(entries)
+
+        # -- Header: the plaque, the subtitle beside it or on its own line.
+        head_h = S(44)
+        hf = get_font('heading', 24, bold=True)
+        title_w = hf.size(display_title(title))[0]
+        sub_s = None
+        sub_beside = False
+        if subtitle:
+            sub_s = get_font('body', 16).render(
+                subtitle, True, KT.TEXT_DIM if kit else FP.FADED_TEXT)
+            sub_beside = (bw - 2 * b) // 2 - title_w // 2 > sub_s.get_width() + S(58)
+        tabs_h = S(42) if tabs else 0       # what ``_draw_action_tabs_kit`` advances
+        if kit and ui_theme.has('header'):
+            top_to_body = b + head_h + S(12) - S(2)
+        else:
+            top_to_body = head_h + S(22) - S(2)
+        if sub_s is not None and not sub_beside:
+            top_to_body += sub_s.get_height()
+        top_to_body += tabs_h
+        if kit:
+            below = S(12) + divider_reach() + S(16) + key_hints_height() + S(8) + b
+        else:
+            below = S(60)
+
+        # -- The pane: sized for the longest detail, so it never jumps.
+        pane_text_w = detail_w - 2 * S(12) - S(4)
+        detail_font = get_font('body', 18)
+        pane_need = S(42) + S(12) + max(
+            [self._picker_detail_height(e, pane_text_w, detail_font) for e in entries] or [0])
+
+        max_body = layout.WINDOW_H - S(40) - top_to_body - below
+        want = max(len(rows) * pitch, pane_need, 4 * pitch)
+        body_h = max(pitch, min(want, max_body))
+        visible = max(1, body_h // pitch)
+        body_h = max(body_h, visible * pitch)
+        bh = top_to_body + body_h + below
+
+        tops = self.__dict__.setdefault('_picker_tops', {})
+        top = _pr.window(rows, selected, visible, tops.get(title, 0))
+        tops[title] = top
+
+        bx = _centre_x(bw)
+        by = _centre_y(bh)
+        panel = pygame.Rect(bx, by, bw, bh)
+        draw_dark_panel(self.screen, panel, border_color=border)
+        y = self._ui_header(panel, title, border_color=border, h=44, font=hf,
+                            right_reserve=0)
+        hr = header_rect(panel, head_h)
+        if sub_s is not None:
+            if sub_beside:
+                # At the plaque's right end, clear of its scroll-roll.
+                self.screen.blit(sub_s, (hr.right - S(48) - sub_s.get_width(),
+                                         hr.y + (hr.h - S(4) - sub_s.get_height()) // 2))
+            else:
+                self.screen.blit(sub_s, (panel.centerx - sub_s.get_width() // 2, y - S(4)))
+                y += sub_s.get_height()
+        y -= S(2)
+        if tabs:
+            y = self._draw_action_tabs(tabs, active_tab, tab_counts, bx + side, y,
+                                       bw - 2 * side)
+        body_top = y
+
+        # -- The list.
+        scroll_bar = len(rows) > visible
+        list_rect = pygame.Rect(bx + side, body_top, list_w, visible * pitch)
+        row_w = list_w - (S(14) if scroll_bar else 0)
+        shown = rows[top:top + visible]
+        key_font = get_font('body', 16, bold=True)
+        name_font = get_font('body', 18)
+        col_font = get_font('body', 16)
+        widths = self._picker_col_widths(entries, col_font)
+        badge_font = get_font('body', 16, bold=True)
+        badge_w = max([badge_font.size(str(e.get('badge')))[0] + S(18)
+                       for e in entries if e.get('badge')] or [0])
+        for k, (kind, val) in enumerate(shown):
+            rect = pygame.Rect(list_rect.x, list_rect.y + k * pitch, row_w, row_h)
+            if kind == 'group':
+                self._picker_group_row(rect, str(val))
+                continue
+            self._picker_row(rect, entries[val], selected=(val == selected),
+                             key_font=key_font, name_font=name_font, col_font=col_font,
+                             col_widths=widths, badge_font=badge_font, badge_w=badge_w)
+        if scroll_bar:
+            self._ui_scrollbar(pygame.Rect(list_rect.x + row_w, list_rect.y, S(14),
+                                           visible * pitch - (pitch - row_h)),
+                               top, len(rows), visible, color=border)
+
+        # -- The pane.
+        detail_rect = pygame.Rect(list_rect.right + gap, body_top, detail_w, body_h)
+        pane = self._ui_subpanel(detail_rect, "Detail", border_color=border)
+        if entries:
+            self._picker_pane(pane, entries[selected], detail_font)
+
+        # -- The footer: divider, "9-24 of 30", the key hints.
+        div_y, keys, _bottom = self._ui_footer_metrics(panel)
+        tag_w = 0
+        shown_entries = [v for kind, v in shown if kind == 'entry']
+        tag = ''
+        if len(rows) > visible and shown_entries:
+            tag = f"{shown_entries[0] + 1}-{shown_entries[-1] + 1} of {len(entries)}"
+        if kit:
+            draw_divider(self.screen, bx + b + S(28), div_y, bw - 2 * (b + S(28)))
+            if tag:
+                ts = get_font('body', 16).render(tag, True, KT.TEXT_DIM)
+                self.screen.blit(ts, (keys.x, keys.centery - ts.get_height() // 2))
+                tag_w = ts.get_width() + S(16)
+            draw_key_hints(self.screen, keys.inflate(-2 * tag_w, 0), hint)
+        else:
+            self._ui_footer(panel, hint)
+            if tag:
+                ts = get_font('small', 14).render(tag, True, FP.FADED_TEXT)
+                self.screen.blit(ts, (bx + S(20), keys.y))
+
+    @staticmethod
+    def _picker_cell(cell, default_color):
+        """(text, colour) of a short column's cell: a string, or a
+        (text, colour) pair for a cell with a colour of its own."""
+        if isinstance(cell, tuple):
+            return str(cell[0] or ''), (cell[1] if len(cell) > 1 and cell[1] else default_color)
+        return str(cell or ''), default_color
+
+    def _picker_col_widths(self, entries, font) -> list:
+        """Each short column's width: its widest cell in the list."""
+        widths: list = []
+        for e in entries:
+            for i, cell in enumerate(e.get('cols') or ()):
+                c, _col = self._picker_cell(cell, None)
+                w = font.size(c)[0] if c else 0
+                if i >= len(widths):
+                    widths.append(w)
+                else:
+                    widths[i] = max(widths[i], w)
+        return widths
+
+    def _picker_group_row(self, rect, label) -> None:
+        """A group's header row: its name in the heading face, a rule after."""
+        f = get_font('heading', 17, bold=True)
+        col = KT.TEXT_HEAD if kit_on() else FP.GOLD_BRIGHT
+        ts = f.render(display_title(label), True, col)
+        ty = rect.centery - ts.get_height() // 2 + S(2)
+        self.screen.blit(ts, (rect.x + S(6), ty))
+        lx = rect.x + S(6) + ts.get_width() + S(12)
+        if lx < rect.right - S(6):
+            pygame.draw.line(self.screen, KT.LINE if kit_on() else FP.GOLD_DARK,
+                             (lx, rect.centery + S(2)), (rect.right - S(6), rect.centery + S(2)))
+
+    def _picker_row(self, rect, entry, *, selected, key_font, name_font, col_font,
+                    col_widths, badge_font, badge_w) -> None:
+        """One entry's line: row art, key badge, art, name, short columns, tag."""
+        self._ui_row(rect, selected, fill=(40, 44, 82) if selected else FP.MIDNIGHT,
+                     border=FP.GOLD if selected else FP.GOLD_DARK)
+        bg = KT.SELECTED if selected else KT.RAISED
+        x = rect.x + S(6)
+        key = entry.get('key', '')
+        if key:
+            ks = S(26)
+            draw_key_badge(self.screen, (x, rect.centery - ks // 2, ks, ks), key, key_font,
+                           color=entry.get('key_color'))
+            x += ks + S(8)
+        icon = entry.get('icon')
+        if icon is not None:
+            isz = self.MENU_ICON_SIZE
+            self._draw_menu_icon(icon, x, rect.centery - isz // 2)
+            x += isz + S(8)
+        right = rect.right - S(8)
+        badge = entry.get('badge', '')
+        if badge_w:
             if badge:
-                bs = get_font('small', 14).render(str(badge), True, entry.get('badge_color', FP.FADED_TEXT))
-                badge_w = bs.get_width() + S(18)
-                brect = pygame.Rect(rect.right - badge_w - S(8), rect.y + S(13),
-                                    badge_w, S(24))
-                pygame.draw.rect(self.screen, FP.MIDNIGHT_MID, brect, border_radius=4)
-                pygame.draw.rect(self.screen, entry.get('badge_color', border),
-                                 brect, 1, border_radius=4)
+                label = str(badge)
+                w = badge_font.size(label)[0] + S(18)
+                brect = pygame.Rect(right - w, rect.centery - S(12), w, S(24))
+                if not ui_theme.draw_piece(self.screen, 'chip', brect):
+                    pygame.draw.rect(self.screen, FP.MIDNIGHT_MID, brect, border_radius=4)
+                    pygame.draw.rect(self.screen, entry.get('badge_color', FP.GOLD_DARK),
+                                     brect, 1, border_radius=4)
+                c = self._ui_row_text(entry.get('badge_color', FP.FADED_TEXT), selected)
+                bs = badge_font.render(label, True, c)
                 self.screen.blit(bs, (brect.centerx - bs.get_width() // 2,
                                       brect.centery - bs.get_height() // 2))
-            tx = key_rect.right + S(8)
-            icon = entry.get('icon')
-            if icon:
-                self._draw_menu_icon(icon, tx, rect.y + S(9))
-                tx += self.MENU_ICON_SIZE + S(8)
-            text_w = rect.right - tx - badge_w - S(14)
-            self._menu_draw_line(entry.get('name', ''), self.font_sm,
-                                 entry.get('name_color', FP.BODY_TEXT),
-                                 pygame.Rect(tx, rect.y + S(7), text_w, S(22)))
-            self._menu_draw_line(entry.get('detail', ''), get_font('small', 14),
-                                 entry.get('detail_color', FP.FADED_TEXT),
-                                 pygame.Rect(tx, rect.y + S(30), text_w, S(18)))
+            right -= badge_w + S(10)
+        cols = list(entry.get('cols') or ())
+        for i in range(len(col_widths) - 1, -1, -1):
+            w = col_widths[i]
+            if not w:
+                continue
+            c, ccol = self._picker_cell(cols[i] if i < len(cols) else '',
+                                        entry.get('detail_color', FP.FADED_TEXT))
+            if c:
+                cs = col_font.render(c, True, self._ui_row_text(ccol, selected))
+                self.screen.blit(cs, (right - cs.get_width(),
+                                      rect.centery - cs.get_height() // 2))
+            right -= w + S(14)
+        name = display_text(str(entry.get('name', '')))
+        ncol = self._ui_row_text(entry.get('name_color', FP.BODY_TEXT), selected)
+        if kit_on('row'):
+            ncol = readable(entry.get('name_color', FP.BODY_TEXT), bg)
+        avail = max(S(40), right - x)
+        nf, fitted = self._fit_line(name, avail, (18, 16, 14))
+        ns = nf.render(fitted, True, ncol)
+        self.screen.blit(ns, (x, rect.centery - ns.get_height() // 2))
 
-        draw_divider(self.screen, bx + S(16), by + bh - footer_h - S(6), bw - 2 * S(16))
-        if len(entries) > visible:
-            tag = f"{scroll + 1}-{min(scroll + visible, len(entries))} of {len(entries)}"
-            ts = get_font('small', 14).render(tag, True, FP.FADED_TEXT)
-            self.screen.blit(ts, (bx + S(20), by + bh - footer_h + S(3)))
-        from fantasy_ui import fit_text
-        hf = get_font('small', 14)
-        hs = hf.render(fit_text(hint, hf, bw - 2 * S(24)), True, FP.HINT_TEXT)
-        self.screen.blit(hs, (bx + (bw - hs.get_width()) // 2, by + bh - footer_h + S(3)))
+    def _picker_detail_block(self, entry, font) -> list:
+        """The pane's lines under the entry's name: its own ``details`` if it
+        has them, else its detail cut at each " | " (the last piece, what it
+        does, in the body colour; the short facts before it dimmer)."""
+        own = entry.get('details')
+        if own:
+            return list(own)
+        import picker_rows as _pr
+        pieces = _pr.detail_lines(entry)
+        if not pieces:
+            return []
+        dim = get_font('body', 16)
+        out = [(p, FP.FADED_TEXT, dim) for p in pieces[:-1]]
+        if out:
+            out.append('')
+        out.append((pieces[-1], entry.get('detail_color', FP.BODY_TEXT)
+                    if len(pieces) == 1 else FP.BODY_TEXT, font))
+        return out
+
+    def _picker_detail_height(self, entry, width, font) -> int:
+        """Height the pane needs for ``entry`` (name line, art, its lines)."""
+        cache = self.__dict__.setdefault('_picker_dh_cache', {})
+        lines = self._picker_detail_block(entry, font)
+        key = (str(entry.get('name')), repr(lines), width, bool(entry.get('icon')))
+        h = cache.get(key)
+        if h is None:
+            if len(cache) > 2048:
+                cache.clear()
+            head = max(S(40) if entry.get('icon') is not None else 0,
+                       get_font('body', 20, bold=True).get_height() + S(4))
+            h = cache[key] = head + S(10) + self._menu_block_height(
+                lines, width, FP.BODY_TEXT, font)
+        return h
+
+    def _picker_pane(self, pane, entry, font) -> None:
+        """The highlighted entry in the pane: its art and name, its tag, then
+        what it does."""
+        x, y = pane.x + S(2), pane.y
+        icon = entry.get('icon')
+        if icon is not None:
+            isz = self.MENU_ICON_SIZE
+            well = pygame.Rect(x, y, isz + S(8), isz + S(8))
+            self._ui_well(well)
+            self._draw_menu_icon(icon, well.x + S(4), well.y + S(4))
+            x = well.right + S(10)
+        nf = get_font('body', 20, bold=True)
+        name = display_text(str(entry.get('name', '')))
+        badge = str(entry.get('badge', '') or '')
+        bf = get_font('body', 16, bold=True)
+        bwid = bf.size(badge)[0] + S(18) if badge else 0
+        avail = pane.right - x - (bwid + S(10) if badge else 0)
+        nfit, fitted = self._fit_line(name, avail, (20, 18, 16))
+        ncol = readable(entry.get('name_color', FP.BODY_TEXT), KT.RAISED) if kit_on() \
+            else entry.get('name_color', FP.BODY_TEXT)
+        head_h = max(S(40) if icon is not None else 0, nf.get_height() + S(4))
+        ns = nfit.render(fitted, True, ncol)
+        self.screen.blit(ns, (x, y + (head_h - ns.get_height()) // 2))
+        if badge:
+            brect = pygame.Rect(pane.right - bwid, y + (head_h - S(24)) // 2, bwid, S(24))
+            if not ui_theme.draw_piece(self.screen, 'chip', brect):
+                pygame.draw.rect(self.screen, FP.MIDNIGHT_MID, brect, border_radius=4)
+                pygame.draw.rect(self.screen, FP.GOLD_DARK, brect, 1, border_radius=4)
+            c = readable(entry.get('badge_color', FP.FADED_TEXT), KT.RAISED) if kit_on() \
+                else entry.get('badge_color', FP.FADED_TEXT)
+            bs = bf.render(badge, True, c)
+            self.screen.blit(bs, (brect.centerx - bs.get_width() // 2,
+                                  brect.centery - bs.get_height() // 2))
+        top = y + head_h + S(10)
+        lines = self._picker_detail_block(entry, font)
+        if kit_on():
+            lines = [(t[0], readable(t[1], KT.RAISED), *t[2:]) if isinstance(t, tuple)
+                     and len(t) > 1 and t[1] is not None and t[0] != '__key__' else t
+                     for t in lines]
+        self._menu_draw_text_block(lines, pygame.Rect(pane.x + S(2), top, pane.w - S(4),
+                                                      max(0, pane.bottom - top)),
+                                   default_font=font)
 
     def _draw_equip_menu(self):
         tab_items = self._get_equip_tab_items()
@@ -7377,12 +7414,18 @@ class RenderMixin:
         )
 
     def _draw_spell_menu(self):
+        """M: the known spells in groups by what they do, one line each (its
+        letter for the run, its book, name, reach, tier and cost), the
+        highlighted one in full in the pane (spell_groups.py, picker_rows.py)."""
+        import spell_groups
         entries = []
+        letters = spell_groups.sync_letters(self.player)
         # What the body armour does to a spell's cost (gear.casting_mult): said
-        # once on every row, so the number that is charged is the one shown.
+        # in the pane, so the number that is charged is the one shown.
         import gear as _ap_sp
         _tax = _ap_sp.casting_mult(self.player)
         _tax_note = f" (x{_tax:g} in metal armour)" if _tax > 1.0 else ""
+        dim = get_font('body', 16)
         for i, spell_id in enumerate(self.spell_menu_items):
             spell = LEARNABLE_SPELLS.get(spell_id, {})
             mp_cost = spell.get('mp_cost', '?')
@@ -7409,16 +7452,24 @@ class RenderMixin:
             spellbook_id = f"spellbook_{spell_id.replace('_spell', '')}"
             # An aimed spell says how far it goes (spells.SPELL_REACH).
             from spells import reach_words, spell_reach
-            reach = (f" | Reach: {reach_words(spell_reach(spell))}"
-                     if spell.get('needs_target') else "")
+            reach_w = reach_words(spell_reach(spell)) if spell.get('needs_target') else ''
+            reach = f" | Reach: {reach_w}" if reach_w else ""
+            details = [(f"Cost: {mp_cost} MP{_tax_note}", FP.BODY_TEXT if can_cast
+                        else FP.DANGER_TEXT_LIGHT, dim)]
+            if reach_w:
+                details.append((f"Reach: {reach_w}", FP.FADED_TEXT, dim))
+            details += [(f"Science question: tier {tier}", tier_color, dim), '',
+                        (spell.get('desc', ''), FP.BODY_TEXT, None), '',
+                        # Intelligence lengthens effects (and widens Light); it
+                        # never lengthened how far an aimed spell goes.
+                        ("Effects last longer with Intelligence.", FP.FADED_TEXT, dim)]
             entries.append({
                 'name': spell.get('name', '?'),
                 'detail': f"Tier {tier} | {mp_cost} MP{_tax_note}{reach} | {spell.get('desc', '')}",
-                # Intelligence lengthens effects (and widens Light); it never
-                # lengthened how far an aimed spell goes, as this once said.
-                'full_detail': (f"Tier {tier} | {mp_cost} MP{_tax_note}{reach} | {spell.get('desc', '')}   "
-                                "(Effects last longer with Intelligence.)"),
-                'key': self._menu_letter(i),
+                'details': details,
+                'group': spell_groups.group_of(spell_id, spell),
+                'cols': [(reach_w, FP.FADED_TEXT), (f"T{tier}", tier_color)],
+                'key': letters.get(spell_id, ''),
                 'icon': _SpellIcon(spellbook_id, tier_color),
                 'name_color': FP.BODY_TEXT if can_cast else FP.DANGER_TEXT_LIGHT,
                 'detail_color': tier_color,
@@ -7431,7 +7482,8 @@ class RenderMixin:
             entries=entries,
             selected=selected,
             subtitle=f"MP: {self.player.mp}/{self.player.max_mp}",
-            hint="Up/Down: move   Enter or a-z: cast   ESC: cancel",
+            hint=("Up/Down: move   Tab: next group   Enter or letter: cast   ESC: cancel"
+                  if len(entries) > 1 else "Enter or letter: cast   ESC: cancel"),
             border_color=FP.ARCANE_BRIGHT,
         )
 

@@ -988,35 +988,59 @@ class MenuMixin:
         self._invoke_wand(self.wand_menu_items[idx])
 
     # ------------------------------------------------------------------
-    # Spell menu  (Z key)
+    # Spell menu  (M key)
     # ------------------------------------------------------------------
 
     def _open_spell_menu(self):
+        """Known spells in groups by what they do (spell_groups.py), each on
+        the letter it has kept since it was learned, the cursor on the spell
+        last cast (M then Enter casts it again)."""
         if self.player.has_effect('silenced'):
             self.add_message("You are silenced and cannot cast spells!", 'warning')
             return
         if not self.player.known_spells:
             self.add_message("You have not learned any spells.", 'warning')
             return
-        self.spell_menu_items = list(self.player.known_spells.keys())
-        self._spell_sel = 0
+        import spell_groups
+        spell_groups.sync_letters(self.player)
+        self.spell_menu_items = spell_groups.ordered(list(self.player.known_spells.keys()))
+        last = getattr(self.player, 'last_spell_cast', None)
+        self._spell_sel = (self.spell_menu_items.index(last)
+                           if last in self.spell_menu_items else 0)
         self.state = STATE_SPELL_MENU
 
     def _spell_menu_input(self, key: int):
         if key == pygame.K_ESCAPE:
             self.state = STATE_PLAYER
             return
+        shift = bool(pygame.key.get_mods() & pygame.KMOD_SHIFT)
         if key in self._MENU_CURSOR_KEYS:
             self._spell_sel = self._move_menu_cursor(
                 getattr(self, '_spell_sel', 0), key, len(self.spell_menu_items))
             return
+        if key == pygame.K_TAB:
+            # Tab: the first spell of the next group (Shift+Tab: the one before).
+            import picker_rows
+            import spell_groups
+            rows = [{'group': spell_groups.group_of(s)} for s in self.spell_menu_items]
+            self._spell_sel = picker_rows.next_group(
+                rows, getattr(self, '_spell_sel', 0), -1 if shift else 1)
+            return
         idx = None
         if key in (pygame.K_RETURN, pygame.K_KP_ENTER):
             idx = getattr(self, '_spell_sel', 0)
-        elif pygame.K_a <= key <= pygame.K_z:
-            idx = key - pygame.K_a
+        else:
+            import spell_groups
+            letter = spell_groups.letter_for_key(key, shift)
+            if letter is not None:
+                letters = getattr(self.player, 'spell_letters', None) or {}
+                for i, sid in enumerate(self.spell_menu_items):
+                    if letters.get(sid) == letter:
+                        idx = i
+                        break
         if idx is None or idx >= len(self.spell_menu_items):
             return
+        self._spell_sel = idx
         self._invoke_spell(self.spell_menu_items[idx])
 
     # ------------------------------------------------------------------

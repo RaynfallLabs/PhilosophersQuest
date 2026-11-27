@@ -165,6 +165,7 @@ src/
   armor_procs.py      - Flat-armour proc registry and per-floor charges
   hero_specials.py    - One special ability per Secret Build
   spells.py           - Spellbook spell definitions (tiered families)
+  spell_groups.py     - The spell menu's order and keys (data/spell_groups.json): groups by what a spell does, a letter kept for the run (a-z, A-Z), the last cast
   prayers.py          - The prayer list and what each grants
   altar.py            - The altar's offering: curses lifted, then blessings; what a blessing changes
   rededication.py     - The altar's rededication: give a stat point back to take another, once per altar
@@ -233,6 +234,7 @@ src/
   ui_theme.py         - The UI art kit (painted panels and pieces)
   ui_scale.py         - The one UI scale factor
   text_layout.py      - Text fitting and containment helpers
+  picker_rows.py      - The quick picker's rows, pure: group headers, the scroll window, Tab's group stops, the detail pane's lines
   hud_context.py      - Pure HUD row builders
   lore_art.py         - The subject's art on lore pages
   welcome_screen.py   - Title screen and Secret Build definitions

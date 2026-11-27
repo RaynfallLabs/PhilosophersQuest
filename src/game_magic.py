@@ -1671,6 +1671,9 @@ class MagicMixin(MagicWardsMixin):
             self.state = STATE_PLAYER
             return
 
+        # The spell menu opens on this one next time (spell_groups.py).
+        self.player.last_spell_cast = spell_id
+
         # A spell aimed at a tile (Shrink the Earth: game_wards.py)
         if spell.get('needs_tile'):
             self._begin_tile_spell(spell, spell_id, mp_cost, _free_cast)

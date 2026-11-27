@@ -60,16 +60,29 @@ def wrap_lines(text: str, max_width: int, font) -> list[str]:
             if line:
                 out.append(line)
                 line = ''
-            # Word itself may be wider than max_width — break by characters
+            # Word itself may be wider than max_width: break it after a slash
+            # where it has them ("confused/charmed/feared/..." keeps each word
+            # whole: the spell picker's pane, 2026-11-27), else by characters.
             if font.size(w)[0] > max_width:
                 buf = ''
-                for ch in w:
-                    if font.size(buf + ch)[0] <= max_width:
-                        buf += ch
-                    else:
-                        if buf:
-                            out.append(buf)
-                        buf = ch
+                pieces = [p for p in w.replace('/', '/\0').split('\0') if p]
+                for piece in pieces:
+                    if font.size(buf + piece)[0] <= max_width:
+                        buf += piece
+                        continue
+                    if buf:
+                        out.append(buf)
+                        buf = ''
+                    if font.size(piece)[0] <= max_width:
+                        buf = piece
+                        continue
+                    for ch in piece:
+                        if font.size(buf + ch)[0] <= max_width:
+                            buf += ch
+                        else:
+                            if buf:
+                                out.append(buf)
+                            buf = ch
                 line = buf
             else:
                 line = w
