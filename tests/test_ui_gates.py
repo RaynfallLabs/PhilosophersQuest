@@ -776,28 +776,33 @@ def test_title_wheel_captions_never_collide(size):
 ALL_SIZES = [MIN_SIZE, (1920, 1080), (2560, 1440), (3440, 1440)] + SMALL_SIZES
 
 
-def _rows_and_dividers(names, size):
+def _rows_and_dividers(names, size, panes=None):
     """{scene: (row rects, divider bands)} for ``names`` at ``size``. A row is
     every ``_ui_row`` the screen draws (list rows of every picker and menu);
     a divider band is the full box a ``draw_divider`` covers, its centre
-    ornament's reach above and below the line included."""
+    ornament's reach above and below the line included. ``panes``, a dict,
+    gets each scene's ``_ui_subpanel`` rects (the quick picker's Detail)."""
     import game_render
     import fantasy_ui
     out = {}
-    rows, divs = [], []
+    rows, divs, subs = [], [], []
     R = game_render.RenderMixin
-    real_row, real_div = R._ui_row, game_render.draw_divider
+    real_row, real_div, real_sub = R._ui_row, game_render.draw_divider, R._ui_subpanel
 
     def row(self, rect, *a, **k):
         rows.append(pygame.Rect(rect))
         return real_row(self, rect, *a, **k)
+
+    def sub(self, rect, *a, **k):
+        subs.append(pygame.Rect(rect))
+        return real_sub(self, rect, *a, **k)
 
     def div(surf, x, y, w, *a, **k):
         r = fantasy_ui.divider_reach()
         divs.append(pygame.Rect(x, y - r, w, 2 * r))
         return real_div(surf, x, y, w, *a, **k)
 
-    R._ui_row, game_render.draw_divider = row, div
+    R._ui_row, game_render.draw_divider, R._ui_subpanel = row, div, sub
     try:
         with capture.harness():
             for sc in capture.SCENES:
@@ -805,14 +810,18 @@ def _rows_and_dividers(names, size):
                     continue
                 rows.clear()
                 divs.clear()
+                subs.clear()
                 capture.render_scene(sc, size)
                 out[sc.name] = (list(rows), list(divs))
+                if panes is not None:
+                    panes[sc.name] = list(subs)
     finally:
-        R._ui_row, game_render.draw_divider = real_row, real_div
+        R._ui_row, game_render.draw_divider, R._ui_subpanel = real_row, real_div, real_sub
     return out
 
 
-# The quick two-column pickers. Pet feed and heal left them on 2026-10-18 for
+# The quick pickers: one line per entry beside a Detail pane since 2026-11-27
+# (two columns of cards before). Pet feed and heal left them on 2026-10-18 for
 # the Kit / shop's scrolling list beside a detail pane (a pack of more than
 # eight foods seemed to stop at the eighth); the overlap check above still
 # covers them with every other menu.
@@ -823,14 +832,16 @@ PICKER_SCENES = ('menu_quaff', 'menu_throw', 'menu_powers', 'menu_spell', 'menu_
 @pytest.mark.parametrize('size', ALL_SIZES, ids=lambda z: f"{z[0]}x{z[1]}")
 def test_no_list_row_touches_a_divider(size):
     """On every menu and picker, no list row overlaps a divider or its centre
-    ornament, and on the quick pickers every last row leaves the same gap
-    (at least the ``md`` step) above the footer divider's ornament. The
+    ornament, and on the quick pickers the body (the last row, or the Detail
+    pane beside the rows where it reaches lower) leaves the same gap (at
+    least the ``md`` step) above the footer divider's ornament. The
     ornament used to sit on the last row of seven pickers, touching
     "(2 turns)." on pet specials."""
     import ui_scale
     names = {s.name for s in capture.SCENES
              if s.name.startswith(('menu_', 'shop', 'lore_'))}
-    got = _rows_and_dividers(names, size)
+    panes = {}
+    got = _rows_and_dividers(names, size, panes)
     bad = []
     for name, (rows, divs) in sorted(got.items()):
         for r in rows:
@@ -846,7 +857,7 @@ def test_no_list_row_touches_a_divider(size):
         rows, divs = got[name]
         assert rows and divs, name
         footer = max(divs, key=lambda d: d.y)
-        last = max(r.bottom for r in rows)
+        last = max([r.bottom for r in rows] + [p.bottom for p in panes.get(name, ())])
         gaps[name] = footer.top - last
     assert all(g >= md for g in gaps.values()), (size, gaps)
     assert len(set(gaps.values())) == 1, (size, gaps)
