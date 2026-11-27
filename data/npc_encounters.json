@@ -3710,6 +3710,10 @@
       "name": "Silas Mordaunt",
       "reach": "captive"
     },
+    "truths": {
+      "poisoner": 2,
+      "debtor": 1
+    },
     "text": "The cell is ancient, its bars are more rust than iron, and within it sits a white-haired man as pleasant as a grandfather. \"Forty-three years I have been here, and for a debt, if you can believe it,\" he says. He talks of chains, and of how iron is the weaker sort, since the one that holds the great wolf is as soft as a ribbon. \"The lock is of dwarven make, and gold in the works will trip it.\" The wall behind him is covered in scratches, each with a little cross after it. Beneath his cot, within reach of the bars, one flagstone stands a little proud of the rest.",
     "options": [
       {
@@ -3762,6 +3766,23 @@
         "road": {
           "id": "forgotten_prisoner.feed_lock",
           "hint": "Read a prisoner's wall before you open his door."
+        },
+        "by_truth": {
+          "debtor": {
+            "outcome": "The lock groans and swings open. He stands for the first time in forty-three years, and when his knees buckle you catch him, and he weeps a little upon your shoulder. Then he presses a little stoppered flask into your hand, the last of the stock of the shop of simples that he kept before the debt took it. \"It is for the road,\" he says, \"for you have been so very kind,\" and he sets out very slowly for the stair.",
+            "reward": {
+              "type": "specific_item",
+              "item_type": "potion",
+              "item_id": "potion_of_healing",
+              "no_auto_identify": true
+            },
+            "deeds": [
+              "aid.silas",
+              "saved.silas"
+            ],
+            "person_status": "saved",
+            "delayed": null
+          }
         }
       },
       {
@@ -3780,7 +3801,16 @@
             "noticed.silas_poisoner"
           ],
           "chronicle": "Prisoner's wall bears eleven names, eleven crosses. He called it a debt.",
-          "then": "options"
+          "then": "options",
+          "by_truth": {
+            "debtor": {
+              "outcome": "They are names and no count of days: eleven men who have lain in the cells along this row in his time, the first a smuggler and the last a boy taken for poaching, and by each a little cross for the day on which he died. \"Somebody ought to remember them,\" he says, as he watches you read, \"and there was nobody else left to do it. The debt was my brother's, and I put my name to it, and he has been dead these thirty years.\"",
+              "deeds": [
+                "met.silas"
+              ],
+              "chronicle": "Prisoner's wall names eleven dead cellmates. His debt was a brother's."
+            }
+          }
         },
         "fail": {
           "outcome": "The scratches mean nothing to you. He watches you and smiles as kindly as any grandfather.",
@@ -3791,7 +3821,7 @@
         },
         "road": {
           "id": "forgotten_prisoner.read_wall",
-          "hint": "Forty-three years cannot undo what is written on a prisoner's wall."
+          "hint": "A prisoner's wall may tell you why he is held, if you can read it."
         }
       },
       {
@@ -3858,6 +3888,11 @@
         "road": {
           "id": "forgotten_prisoner.cannot_afford",
           "hint": "It may be cheaper to leave an old lock shut."
+        },
+        "by_truth": {
+          "debtor": {
+            "chronicle": "Could not pay the old prisoner's lock. He waits for the next one."
+          }
         }
       },
       {
@@ -3890,7 +3925,27 @@
         "chronicle": "Robbed the old prisoner's cache. Beware those coins, my fingers itch.",
         "road": {
           "id": "forgotten_prisoner.rob_cache",
-          "hint": "An old poisoner will have tended his savings as he did his wine."
+          "hint": "An old prisoner's savings are best left beneath his flagstone."
+        },
+        "by_truth": {
+          "debtor": {
+            "reward": {
+              "type": "multi",
+              "rewards": [
+                {
+                  "type": "gold",
+                  "min": 200,
+                  "max": 300,
+                  "purse_pct": 15
+                },
+                {
+                  "type": "random_accessory"
+                }
+              ]
+            },
+            "outcome": "\"That is all I have,\" he says very quietly, and he watches your hand go with it and says no more. When you look back he has turned his face to the wall, where the little crosses are.",
+            "chronicle": "Robbed an old prisoner of his savings. All he had, he said."
+          }
         }
       }
     ]

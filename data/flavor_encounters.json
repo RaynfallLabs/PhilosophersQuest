@@ -8242,6 +8242,10 @@
     "max_level": 29,
     "role": "story",
     "stakes": "medium",
+    "truths": {
+      "pretender": 2,
+      "mother": 1
+    },
     "text": "In the mud of a mining camp two women stand, and each has a hand upon the same baby. \"He's mine,\" says one of them, weeping, and \"He's mine,\" says the other, and weeps the louder. The men of the camp hang back with folded arms and look to you, for you bear a weapon and they want no part in such a judgement. You notice that one of the women never once looks at the baby, but only at you.",
     "options": [
       {
@@ -8256,6 +8260,15 @@
         "road": {
           "id": "flv_two_mothers.loudest",
           "hint": "One of the women had no eyes for the baby."
+        },
+        "by_truth": {
+          "mother": {
+            "outcome": "The louder woman takes him and hushes him against her, weeping on into his hair, and the other, who never once looked at him, slips away between the huts before anyone thinks to stop her.",
+            "deeds": [
+              "saved.true_mother"
+            ],
+            "chronicle": "Gave the baby to the louder woman. She was his mother; the other fled."
+          }
         }
       },
       {
@@ -9364,6 +9377,10 @@
       "id": "snerk",
       "name": "Snerk Ledgerscale"
     },
+    "truths": {
+      "skim": 2,
+      "honest": 1
+    },
     "text": "At a desk made from a dragon's toenail sits a kobold in tiny spectacles, writing in two ledgers at once, while beyond the arch some vast creature breathes in its sleep and gold shifts beneath it. \"Snerk Ledgerscale, accountant to the Great Glaurveth. Shh!\" he whispers. He taps the first book. \"Her hoard,\" he says, and then he taps the smaller. \"And the villages she took it from. It goes back where it came from, a coin at a time. Will you help me carry?\" You see that the smaller ledger is ruled in three columns.",
     "options": [
       {
@@ -9387,6 +9404,22 @@
         "road": {
           "id": "flv_dragons_accountant.carry",
           "hint": "The kobold's books were worth reading before his sacks were carried."
+        },
+        "by_truth": {
+          "honest": {
+            "loss": null,
+            "outcome": "When you are halfway to the arch the dragon's tail twitches, and Snerk catches at your sleeve and draws you round the tip of it by a way that he has plainly gone many times before. Beyond the arch an old woman from the villages waits with a handcart and a lantern, and Snerk counts the coins into her hands one at a time, every one of them. Then he pays you a carrier's wage out of his own column, and he writes that down as well.",
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "deeds": [
+              "met.snerk",
+              "aid.snerk"
+            ],
+            "chronicle": "Carried the dragon's gold home to the villages with Snerk."
+          }
         }
       },
       {
@@ -9412,7 +9445,17 @@
             "saved.glaurveth_villages",
             "noticed.snerk_skim"
           ],
-          "chronicle": "Audited the dragon's kobold. All he takes now goes back to the villages."
+          "chronicle": "Audited the dragon's kobold. All he takes now goes back to the villages.",
+          "by_truth": {
+            "honest": {
+              "outcome": "All three columns add up truly, and the third is headed in tiny letters with the word ME. Into it goes one coin in every hundred, which is the fee that the village elders agreed with him, for their marks stand at the foot of the page. \"Handling fees,\" he says a little stiffly, \"and honestly come by.\" So you carry with him with an easy mind, and he leads you round the dragon's tail by a way that he knows, and at the arch he pays you an auditor's fee out of his own column and writes that down too.",
+              "deeds": [
+                "met.snerk",
+                "aid.snerk"
+              ],
+              "chronicle": "Audited the dragon's kobold. His books are honest; helped him carry."
+            }
+          }
         },
         "fail": {
           "outcome": "The columns swim before your eyes. \"All in order,\" says Snerk, closing the books a little hastily, and you help him to carry. When you are halfway to the arch the dragon's tail twitches and lays you flat. By the time that you rise Snerk has gone out the other way with the sack marked ME, leaving you the sack marked VILLAGES, and an enormous eye is opening upon you, so that you drop it and run.",
@@ -9420,6 +9463,22 @@
           "loss": {
             "type": "hp_pct",
             "amount": 20
+          },
+          "by_truth": {
+            "honest": {
+              "loss": null,
+              "outcome": "The columns swim before your eyes. \"All in order,\" says Snerk, and he closes the books, and you help him to carry. When the dragon's tail twitches he draws you round the tip of it by a way that he knows, and beyond the arch he counts every coin into the hands of an old woman from the villages, and then he pays you a carrier's wage out of his own column.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                "met.snerk",
+                "aid.snerk"
+              ],
+              "chronicle": "Could not follow Snerk's books. Carried for him; all went home."
+            }
           }
         },
         "road": {
@@ -9444,7 +9503,13 @@
         "chronicle": "Took a cut from the dragon's skimming kobold. I'm in his books now.",
         "road": {
           "id": "flv_dragons_accountant.cut",
-          "hint": "The kobold would gladly rule one more column for you."
+          "hint": "The kobold would rule one more column for you, if you asked him."
+        },
+        "by_truth": {
+          "honest": {
+            "outcome": "Snerk goes pale beneath his green, for every coin that you take is a coin the villages will never see. But he looks from you to the sleeping dragon, and with a trembling hand he rules a fourth column and heads it YOU.",
+            "chronicle": "Made the dragon's kobold pay me out of the villages' share."
+          }
         }
       },
       {
@@ -12649,6 +12714,10 @@
     "max_level": 98,
     "role": "story",
     "stakes": "medium",
+    "truths": {
+      "spy": 2,
+      "turned": 1
+    },
     "text": "In the middle of the corridor kneels a man in the black and yellow of the Locust's heralds, his banner cast down and his hands held high. \"Give me sanctuary,\" he begs, \"for I have done with them. I know where the Destroyer is weak, and I will tell you all of it if only you will hide me.\" As he speaks he glances often back along the way.",
     "options": [
       {
@@ -12671,7 +12740,24 @@
         "chronicle": "Sheltered a Locust herald. He knifed me and fetched his friends.",
         "road": {
           "id": "flv_defector.hide",
-          "hint": "A herald who glances back so often may be watching for his friends."
+          "hint": "A herald who glances back so often may fear pursuers, or be watching for his friends."
+        },
+        "by_truth": {
+          "turned": {
+            "loss": null,
+            "fight": null,
+            "fight_start": null,
+            "outcome": "He thanks you with tears, and from the dark of the side passage you watch three soldiers of the Locust go hurrying by with their torches, and not one of them looks in. When they are gone he tells you in a whisper where the pickets stand upon the roads below, and that fire, frost and venom are the Destroyer's own, though what is holy wounds him most of all. Then he leaves his black and yellow tabard lying in the dust and climbs away by the road that you came.",
+            "reward": {
+              "type": "effect",
+              "effect": "clairvoyant",
+              "duration": 50
+            },
+            "deeds": [
+              "aid.turned_herald"
+            ],
+            "chronicle": "Hid a Locust herald from his own men. He named their pickets."
+          }
         }
       },
       {
@@ -12696,7 +12782,16 @@
           "deeds": [
             "noticed.false_herald"
           ],
-          "chronicle": "Caught a herald in three stories. Have the orders he dropped."
+          "chronicle": "Caught a herald in three stories. Have the orders he dropped.",
+          "by_truth": {
+            "turned": {
+              "outcome": "Three times he tells it, and three times it is the same: the eastern pickets at dusk, at the changing of the watch, with his banner wrapped about him and a sentry coughing over the fire, so that you believe him, for a true tale does not change in the telling. As he rises to follow you, his shadow falls as any man's does, away from the torch. So you hide him in the side passage until three soldiers of the Locust have gone hurrying by, and then he draws the pickets of the roads below for you in the dust, and tells you that what is holy wounds the Destroyer most of all. At the last he leaves his black and yellow tabard where he knelt and climbs away by the road that you came.",
+              "deeds": [
+                "aid.turned_herald"
+              ],
+              "chronicle": "A Locust herald's tale held true. Hid him; he named the pickets."
+            }
+          }
         },
         "fail": {
           "outcome": "His tale holds together as far as you can follow it, so that you do not see the knife until he has struck, and then he runs to bring his friends to you.",
@@ -12709,6 +12804,23 @@
           "loss": {
             "type": "hp_pct",
             "amount": 25
+          },
+          "by_truth": {
+            "turned": {
+              "loss": null,
+              "fight": null,
+              "fight_start": null,
+              "outcome": "His tale holds together as far as you can follow it, though whether that is because it is true you cannot tell, and so you hide him all the same. Three soldiers of the Locust go hurrying by without a glance into the side passage, and when they are gone he tells you in a whisper where the pickets stand upon the roads below. Then he leaves his tabard lying in the dust and climbs away by the road that you came.",
+              "reward": {
+                "type": "effect",
+                "effect": "clairvoyant",
+                "duration": 50
+              },
+              "deeds": [
+                "aid.turned_herald"
+              ],
+              "chronicle": "Could not fault a herald's tale. Hid him; he named the pickets."
+            }
           }
         },
         "road": {
@@ -12726,6 +12838,15 @@
         "road": {
           "id": "flv_defector.turn_away",
           "hint": "A man who flees for his life will seldom walk at ease."
+        },
+        "by_truth": {
+          "turned": {
+            "outcome": "He gets to his feet and leaves his banner lying where it fell, and he goes on up the corridor alone, looking back at every step. A little while afterward three soldiers of the Locust go hurrying by in the way that he went.",
+            "deeds": [
+              "lost.turned_herald"
+            ],
+            "chronicle": "Refused sanctuary to a Locust herald. Soldiers went after him."
+          }
         }
       },
       {
@@ -12741,7 +12862,16 @@
         "chronicle": "Struck down a kneeling herald mid-tale. Too quick to be a penitent.",
         "road": {
           "id": "flv_defector.strike",
-          "hint": "A blow would find the traitor out only by luck."
+          "hint": "A blow struck at a kneeling man cannot show whether his tale was true."
+        },
+        "by_truth": {
+          "turned": {
+            "outcome": "Before your stroke can land he is on his feet with a knife in his hand, for no herald of the Locust goes unarmed, and he fights you for his life, crying all the while that he came to you in good faith.",
+            "deeds": [
+              "lost.turned_herald"
+            ],
+            "chronicle": "Struck at a kneeling herald. He fought, swearing he had truly turned."
+          }
         }
       }
     ]
