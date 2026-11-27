@@ -93,7 +93,7 @@ def test_stepping_over_a_helm_names_both_enchantments():
     f = _Fake(p)
     f._enchant_shown = lambda it: True
     f._show_item_comparison(_helm('telepathy', 6))
-    assert f.messages and 'Greater Telepathy III' in f.messages[0] and 'Iron Will II' in f.messages[0]
+    assert f.messages and 'Telepathy III+' in f.messages[0] and 'Iron Will II' in f.messages[0]
 
 
 def test_the_guard_line_reads_as_english():

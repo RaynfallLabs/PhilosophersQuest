@@ -5,10 +5,11 @@ Spell Turning, Regeneration, Invisibility, Sustenance, Wizardry; amulets of
 Life Saving, Wisdom, Intellect, Constitution) at an enchantment level 1-10
 rolled when it is found, on the same bells as armour (gear.roll_level):
 tier = ceil(level / 2) is its quiz tier and its ladder's step, so a ring
-found deep is a stronger ring. Odd levels are a tier's lesser form, even
-levels the greater ("Ring of Greater Protection II"), as for the minor-slot
-enchantments (enchantments.level_value); a blessed ring works a level
-higher, a cursed one a level lower. No ring or amulet gives AC.
+found deep is a stronger ring. Odd levels are a tier's plain form ("Ring
+of Protection II"), even levels its stronger half ("Ring of Protection
+II+"), as for the minor-slot enchantments (enchantments.level_value,
+tier_mark); a blessed ring works a level higher, a cursed one a level lower.
+No ring or amulet gives AC.
 
 The level is fixed when the ring is made (LORE NOT FLOOR); `relevel` is
 what an Enchant Ring scroll or a save repair calls. The hooks read what
@@ -46,31 +47,137 @@ def kind_of(item) -> dict | None:
 
 
 def value(kind: dict, level: int) -> float:
-    """The kind's ladder at level 1-10 (lesser and greater forms)."""
+    """The kind's ladder at level 1-10 (each tier's plain and plus forms)."""
     v = _ench.level_value(kind, level)
     return float(round(v)) if kind.get('whole') else v
 
 
 def first_level(kind: dict) -> int:
-    """The lowest level the kind is made at (its first tier's lesser form)."""
+    """The lowest level the kind is made at (its first tier's plain form)."""
     return 2 * int(kind.get('from_tier', 1) or 1) - 1
+
+
+# ---------------------------------------------------- Regeneration's price
+# Mending is hungry work (2026-11-27). Each share of health the Ring of
+# Regeneration mends runs the hunger clock on by the turns rest would take to
+# mend it (the kind's 'hunger_turns_per_bar'), so the ring mends sooner than
+# rest, never on less food. Game._tick_sp turns the owed clock into points of
+# stamina through the same pace as all hunger (Sustained, a Ring of
+# Sustenance), and on an empty belly the ring cannot mend.
+
+_PACE_WORDS = {1.5: 'half again', 2.0: 'about twice', 2.5: 'about two and a half times',
+               3.0: 'about three times', 3.5: 'about three and a half times',
+               4.0: 'about four times', 4.5: 'about four and a half times',
+               5.0: 'about five times'}
+
+
+def hunger_pace(kind: dict, v: float) -> float:
+    """How many times as fast hunger comes while a ring of this kind mends
+    at share `v` a tick (1.0 for a kind with no price)."""
+    tpb = float(kind.get('hunger_turns_per_bar', 0) or 0)
+    if tpb <= 0 or v <= 0:
+        return 1.0
+    from status_effects import REGEN_PERIOD
+    return 1.0 + v * tpb / REGEN_PERIOD
+
+
+def _pace_words(pace: float) -> str:
+    half = max(1.5, min(5.0, round(pace * 2) / 2))
+    return _PACE_WORDS.get(half, f"about {half:g} times")
+
+
+def regen_mend(player, base_share: float) -> tuple:
+    """(share of max health this regeneration tick mends, the share of it the
+    Ring of Regeneration charges food for). Without the ring: the status's
+    own `base_share`, free. With it: its ladder's share, or nothing at all on
+    an empty belly unless something else worn lends the mending (the Crown of
+    Brahma), whose own share stays free."""
+    ring, v = best(player, 'regeneration')
+    if ring is None or v <= 0:
+        return base_share, 0.0
+    other = _other_regen(player)
+    if float(getattr(player, 'sp', 1) or 0) <= 0:
+        return (base_share if other else 0.0), 0.0
+    share = max(base_share, v)
+    return share, max(0.0, share - (base_share if other else 0.0))
+
+
+def _other_regen(player) -> bool:
+    """Does something worn other than a Ring of Regeneration lend the
+    mending (a second ring of the kind is the same price, not a free one)?
+    The same places Player._still_granted looks."""
+    worn = [getattr(player, a, None) for a in
+            ('shield', 'amulet_slot', 'belt_slot')]
+    worn.extend(getattr(player, 'armor_slots', None) or ())
+    worn.extend(getattr(player, 'accessory_slots', None) or ())
+    try:
+        from chain_equip import grants_chain_status
+    except ImportError:
+        def grants_chain_status(_p, it, st):
+            return st in (getattr(it, '_chain_statuses', None) or ())
+    from items import worn_statuses
+    for it in worn:
+        if it is None or getattr(it, 'kind', '') == 'regeneration':
+            continue
+        if getattr(it, 'on_equip_status', '') == 'regenerating':
+            return True
+        try:
+            if grants_chain_status(player, it, 'regenerating'):
+                return True
+        except Exception:
+            pass
+        fx = getattr(it, 'effects', None) or {}
+        if isinstance(fx, dict) and 'effect_chance' not in fx                 and 'regenerating' in worn_statuses(fx):
+            return True
+    for it in (getattr(player, 'weapon', None), getattr(player, 'ranged_weapon', None)):
+        if it is not None and (getattr(it, 'on_equip_status', '') == 'regenerating'
+                               or 'regenerating' in (getattr(it, '_chain_statuses', None) or ())):
+            return True
+    quirks = (getattr(player, 'quirk_progress', None) or {}).get('quirk_statuses') or ()
+    return 'regenerating' in quirks
+
+
+def owe_regen_hunger(player, mended: int, share: float, charged: float) -> None:
+    """The ring mended `mended` health of a tick worth `share`, `charged` of
+    which is its own: the hunger clock it owes for that (Game._tick_sp)."""
+    if mended <= 0 or charged <= 0 or share <= 0:
+        return
+    kind = get('regeneration') or {}
+    tpb = float(kind.get('hunger_turns_per_bar', 0) or 0)
+    mx = max(1, int(getattr(player, 'max_hp', 1) or 1))
+    if tpb > 0:
+        owed = (mended / mx) * (charged / share) * tpb
+        player._regen_hunger = float(getattr(player, '_regen_hunger', 0.0) or 0.0) + owed
+
+
+def regen_hunger_due(player, interval: float) -> int:
+    """Whole points of stamina the ring's mending owes at this hunger pace
+    (`interval` turns a point, the one Game._tick_sp uses); the rest waits.
+    Nothing is owed on an empty belly (the ring cannot mend there)."""
+    owed = float(getattr(player, '_regen_hunger', 0.0) or 0.0)
+    if owed <= 0:
+        return 0
+    if float(getattr(player, 'sp', 0) or 0) <= 0:
+        player._regen_hunger = 0.0
+        return 0
+    n = int(owed // max(1.0, float(interval)))
+    player._regen_hunger = owed - n * max(1.0, float(interval))
+    return n
 
 
 # ------------------------------------------------------------------ making
 
 def display_name(item, kind: dict, level: int) -> str:
-    """'Ring of Protection II' / 'Amulet of Greater Wisdom IV'."""
+    """'Ring of Protection II' / 'Amulet of Wisdom IV+' (enchantments.tier_mark)."""
     noun = 'Amulet' if kind.get('slot') == 'amulet' else 'Ring'
-    t = _ench.tier_of(level)
-    greater = 'Greater ' if level % 2 == 0 else ''
-    return f"{noun} of {greater}{kind['name']} {ROMAN[t - 1]}"
+    return f"{noun} of {kind['name']} {_ench.tier_mark(level)}"
 
 
 def describe(kind: dict, level: int) -> str:
     v = value(kind, level)
     pct = f"{round(100 * v * float(kind.get('show', 1.0)))}%"
     text = str(kind.get('text', '')).format(
-        pct=pct, n=int(v), stat=_ench.tier_of(level))
+        pct=pct, n=int(v), stat=_ench.tier_of(level), pace=_pace_words(hunger_pace(kind, v)))
     return text[:1].upper() + text[1:] + '.'
 
 
@@ -172,7 +279,10 @@ def guard_parts(player):
 
 def regen_share(player) -> float:
     """Share of max health a Ring of Regeneration mends each regeneration
-    tick (status_effects.REGEN_PERIOD turns); 0 without one."""
+    tick (status_effects.REGEN_PERIOD turns); 0 without one, and 0 on an
+    empty belly (its price: regen_mend)."""
+    if float(getattr(player, 'sp', 1) or 0) <= 0:
+        return 0.0
     return best(player, 'regeneration')[1]
 
 

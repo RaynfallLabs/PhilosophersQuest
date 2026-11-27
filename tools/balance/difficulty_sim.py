@@ -3105,9 +3105,16 @@ class Run(_MMMagicSim):
         if hunger_mod.blocks_regen(p):
             gain = 0                                     # Weak or Starving: no mending
         reg = p.status_effects.get('regenerating', 0)
+        status_gain, share, charged = 0.0, 0.0, 0.0
         if reg:
             dur = n if reg < 0 else min(n, reg)
-            gain += dur / status_effects_mod.REGEN_PERIOD
+            # status_effects 'regenerating': a share of the bar a tick, a Ring
+            # of Regeneration's by its ladder (rings.regen_mend; nothing on an
+            # empty belly), up to full health: rest's REST_MENDS_TO does not
+            # stop it.
+            share, charged = rings_mod.regen_mend(p, status_effects_mod.REGEN_SHARE)
+            if share > 0:
+                status_gain = (dur / status_effects_mod.REGEN_PERIOD) * max(1, int(p.max_hp * share))
             if reg > 0:
                 left = reg - dur
                 if left > 0:
@@ -3122,6 +3129,15 @@ class Run(_MMMagicSim):
             got = p.heal(whole)
             self._healed('regen', got)
             self.fs['heal_free'] += got
+        self.status_regen_carry = getattr(self, 'status_regen_carry', 0.0) + status_gain
+        whole = int(self.status_regen_carry)
+        if whole:
+            self.status_regen_carry -= whole
+            got = p.heal(min(whole, max(0, p.max_hp - p.hp)))
+            self._healed('regen', got)
+            self.fs['heal_free'] += got
+            # The ring's mending owes its hunger (paid in _sp_need below).
+            rings_mod.owe_regen_hunger(p, int(got or 0), share, charged)
         p.prayer_cooldown = max(0, p.prayer_cooldown - n)
         if resting:
             p.meditate(int(n * self.knobs['mp_rest']), self.floor)    # game_input: meditation
@@ -3204,13 +3220,17 @@ class Run(_MMMagicSim):
     def _sp_need(self, n: int) -> float:
         """SP that n turns of walking or waiting cost (main._tick_sp): one
         point every floor_curve.HUNGER_EVERY turns, twice as long while
-        Sustained, longer with a Ring of Sustenance (rings.hunger_interval)."""
+        Sustained, longer with a Ring of Sustenance (rings.hunger_interval),
+        and what a Ring of Regeneration's mending owes."""
         p = self.p
         every = float(rings_mod.hunger_interval(p, floor_curve_mod.HUNGER_EVERY))
         sus = int(p.status_effects.get('sustained', 0) or 0)
         covered = n if sus < 0 else min(n, max(0, sus))
         slow = float(rings_mod.hunger_interval(p, 2 * floor_curve_mod.HUNGER_EVERY))
-        return (n - covered) / max(1.0, every) + covered / max(1.0, slow)
+        # A Ring of Regeneration's mending owes its hunger at the pace now
+        # (rings.regen_hunger_due, as main._tick_sp drains it).
+        ring = rings_mod.regen_hunger_due(p, slow if sus else every)
+        return (n - covered) / max(1.0, every) + covered / max(1.0, slow) + ring
 
     def _age_statuses(self, n: int) -> None:
         """n turns pass outside a fight: every timed status runs down by n

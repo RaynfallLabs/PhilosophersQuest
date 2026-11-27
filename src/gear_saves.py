@@ -12,10 +12,13 @@ AC and level from its template. This finishes the job, once per load:
   effects, saving throws), keeping what is the hero's own: its blessing,
   what he knows of it, its wear, an Enchant Armour scroll's plus, an
   attunement's tier;
-- a common ring or amulet of a kind (rings.py) takes its effects from
-  today's data and its kind's ladder at its own level: the Ring of
-  Sustenance lent Sustained for good from its old data, on top of its
-  kind's hunger ladder (2026-11-22);
+- a common ring or amulet of a kind (rings.py) takes its effects, name and
+  line from today's data and its kind's ladder at its own level: the Ring
+  of Sustenance lent Sustained for good from its old data, on top of its
+  kind's hunger ladder (2026-11-22); a "Ring of Greater Regeneration I" is
+  a "Ring of Regeneration I+" (2026-11-27), and its line says its price;
+- an enchanted piece named before 2026-11-27 ("Helm of Greater Iron Will
+  II") takes today's name ("Helm of Iron Will II+");
 - what the hero wears lends what it lends now: a status it no longer
   grants comes off (unless something else still grants it), a new one goes
   on, and the worn stats re-sync.
@@ -74,6 +77,8 @@ def enchant_common(item) -> None:
     if not ench_id:
         rng = random.Random(f"{getattr(item, 'id', '')}:{level}")
         ench_id = enchantments.roll(slot, level, rng)
+    if ench_id:
+        _strip_old_name(item, enchantments.get(ench_id), level)
     if ench_id and not str(getattr(item, 'name', '')).endswith(
             enchantments.display_name(enchantments.get(ench_id), level)):
         enchantments.apply_to(item, ench_id)
@@ -86,6 +91,31 @@ def enchant_common(item) -> None:
         item.special = enchantments.describe(ench, level)
         item.ench_line = item.special
         _retire_status(item, ench_id, None)
+
+
+def legacy_display_name(ench: dict, level: int) -> str:
+    """The enchantment's name as pieces made before 2026-11-27 carry it:
+    'of Greater Iron Will II' for an even level, 'of the Greater Hair Shirt
+    III' for a title (enchantments.tier_mark is today's 'II+')."""
+    import enchantments
+    name = str(ench.get('name', ''))
+    if int(level) % 2 == 0:
+        name = (f"the Greater {name[4:]}" if name.lower().startswith('the ')
+                else f"Greater {name}")
+    return f"of {name} {enchantments.ROMAN[enchantments.tier_of(level) - 1]}"
+
+
+def _strip_old_name(item, ench, level: int) -> None:
+    """Take an old-style enchantment name off the end of a piece's name, so
+    the one written next is today's (a common piece the recompose does not
+    rebuild kept "Cloak of Greater Iron Will II" whole, and would have
+    grown a second name after it)."""
+    if not ench or level % 2:
+        return
+    name = str(getattr(item, 'name', '') or '')
+    old = ' ' + legacy_display_name(ench, level)
+    if name.endswith(old):
+        item.name = name[:-len(old)]
 
 
 def _retire_status(item, ench_id: str, fresh) -> None:
@@ -197,7 +227,12 @@ def refresh_kind(item) -> bool:
     item.effects = dict(getattr(fresh, 'effects', None) or {})
     lv = int(getattr(item, 'ench_level', 0) or 0)
     if lv > 0:
-        item.effects = rings.level_fields(item, lv).get('effects', item.effects)
+        made = rings.level_fields(item, lv)
+        item.effects = made.get('effects', item.effects)
+        # Today's name and line ("Ring of Regeneration I+", what it costs).
+        for f in ('name', 'special'):
+            if made.get(f):
+                setattr(item, f, made[f])
     return True
 
 

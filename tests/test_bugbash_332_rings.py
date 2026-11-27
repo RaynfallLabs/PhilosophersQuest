@@ -123,7 +123,7 @@ def test_a_ring_found_deeper_is_stronger():
 
 def test_relevel_names_and_grants():
     a = _ring('wisdom', 6)
-    assert a.name == 'Amulet of Greater Wisdom III'
+    assert a.name == 'Amulet of Wisdom III+'
     assert a.effects == {'stat': 'WIS', 'amount': 3}
     assert a.quiz_tier == 3 and a.equip_threshold == gear.accessory_threshold('amulet', 6)
     r = _ring('protection', 3)

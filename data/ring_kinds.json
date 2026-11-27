@@ -3,15 +3,22 @@
     "The common ring and amulet kinds (bug bash 3.3.2, armour plan section 8; src/rings.py).",
     "A common ring or amulet is one of these kinds at an enchantment level 1-10 rolled when it is",
     "found (gear.roll_level, the same bells as armour): tier = ceil(level / 2) is its quiz tier and",
-    "sets its ladder; odd levels are the tier's lesser form, even levels the greater, as for the",
-    "minor-slot enchantments. A blessed ring works a level higher, a cursed one a level lower.",
+    "sets its ladder; odd levels are the tier's plain form ('II'), even levels its stronger half",
+    "('II+'), as for the minor-slot enchantments. A blessed ring works a level higher, a cursed one",
+    "a level lower.",
     "No ring or amulet gives AC (section 8: a +1 AC ring outclasses every other ring).",
     "Protection and Spell Turning are priced by tools/balance/armor_model.py (section 8: each",
     "ladder is fitted to the same per-tier budget as a slot enchantment, 0.39-0.59 AC points).",
     "The rest are not harm guards, so the model cannot price them; their ladders rise by tier",
     "on the hook each already had (regeneration, hunger, spell cost, life saving, a stat).",
     "The powers armour now owns left the rings: telepathy, sight, haste, levitation,",
-    "displacement, warning, searching, STR / DEX / PER, the elements (data/enchantments.json)."
+    "displacement, warning, searching, STR / DEX / PER, the elements (data/enchantments.json).",
+    "Regeneration's price (2026-11-27, Brandon approved food): mending is hungry work. Each share",
+    "of health the ring mends runs the hunger clock on by the turns rest would take to mend that",
+    "share ('hunger_turns_per_bar': rest mends a fiftieth of the bar every 20 turns, main.",
+    "_tick_hp_regen at CON 12 or less, so a whole bar is 1,000 turns), so the ring mends sooner",
+    "than rest, never on less food. Whatever slows hunger slows it too (Sustained, a Ring of",
+    "Sustenance beside it); on an empty belly it cannot mend (rings.regen_share)."
   ],
   "kinds": {
     "protection": {
@@ -29,7 +36,8 @@
     "regeneration": {
       "slot": "ring", "name": "Regeneration", "lane": "body",
       "tiers": [0.0033, 0.005, 0.0067, 0.0083, 0.01], "show": 33.33,
-      "text": "mends about {pct} of your health every hundred turns"
+      "hunger_turns_per_bar": 1000,
+      "text": "mends about {pct} of your health every hundred turns; while it mends, you grow hungry {pace} as fast, and it cannot mend on an empty belly"
     },
     "invisibility": {
       "slot": "ring", "name": "Invisibility", "lane": "body",
