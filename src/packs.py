@@ -869,7 +869,7 @@ def adjacent_turn(m, player, dungeon, all_monsters, extra_occupied=None):
         if left > 0 and (hurt or random.random() < float(tr.get('withdraw_chance', 0.5))):
             here = (m.x, m.y)
             step = _back_off_tile(m, player, dungeon, occ)
-            if step is not None and lay_trap(dungeon, here, random) is not None:
+            if step is not None and lay_trap(dungeon, here, random, maker=m) is not None:
                 m.x, m.y = step
                 m._traps_left = left - 1
                 m._laid_at = here               # the Game shows it if he saw it laid
@@ -907,9 +907,12 @@ def trap_spec(name: str) -> dict:
     return dict((trick('traps').get('kinds') or {}).get(name) or {})
 
 
-def lay_trap(dungeon, tile, rng=random, kind: str | None = None):
+def lay_trap(dungeon, tile, rng=random, kind: str | None = None, maker=None):
     """A kobold's snare or caltrops on ``tile`` (hidden), or None when the
-    tile cannot hold one (not bare floor, a trap there already)."""
+    tile cannot hold one (not bare floor, a trap there already). ``maker``
+    is the creature that laid it: its family is kept on the trap
+    (``made_by``), so the hero's Hunter tier of that family shows it
+    (src/clan_marks.py)."""
     from dungeon import FLOOR
     x, y = tile
     traps = getattr(dungeon, 'traps', None)
@@ -925,6 +928,11 @@ def lay_trap(dungeon, tile, rng=random, kind: str | None = None):
     t['color'] = tuple(t.get('color') or (160, 160, 160))
     t['revealed'] = False
     t['_laid_by_pack'] = True
+    if maker is not None:
+        import family_lore
+        fam = family_lore.family_of(maker)
+        if fam:
+            t['made_by'] = fam
     traps[tile] = t
     return t
 
@@ -956,7 +964,7 @@ def den_traps(dungeon, members, rng) -> list:
     for tile in tiles:
         if len(laid) >= n:
             break
-        if lay_trap(dungeon, tile, rng) is not None:
+        if lay_trap(dungeon, tile, rng, maker=members[0]) is not None:
             laid.append(tile)
     return laid
 

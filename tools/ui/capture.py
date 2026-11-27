@@ -3219,6 +3219,86 @@ def _(g):
     _black_knight(g, 5)
 
 
+def _clan_floor(g, fam, level, observe=True):
+    """A floor held by one clan (Clan Marks), built by the game's own path for
+    the QA key Shift+X (game_clan_marks._qa_clan_marks: the family forced as
+    the floor's clan), the hero in the clan's seat as its Hunter (tier 4), so
+    its traps in sight are found, and Observe read on one of its signs (the
+    family named, its traps told)."""
+    import clan_marks
+    lm = g.level_mgr
+    lm._qa_force_clan = fam
+    lm._qa_rebuild = level
+    g._change_level(level, enter_from_top=True, via='warp')
+    d = g.dungeon
+    seat = clan_marks.sign_rooms(d)[0]
+    cx, cy = seat.center
+    occ = {(m.x, m.y) for m in g.monsters if m.alive}
+    spots = sorted(((x, y) for x in range(seat.x + 1, seat.x + seat.width - 1)
+                    for y in range(seat.y + 1, seat.y + seat.height - 1)
+                    if d.is_walkable(x, y) and (x, y) not in occ and (x, y) not in d.traps),
+                   key=lambda t: (max(abs(t[0] - cx), abs(t[1] - cy)), t))
+    g.player.x, g.player.y = spots[min(2, len(spots) - 1)]
+    for p in g.pets:
+        p.x, p.y = g.player.x, g.player.y
+        g._riding_place_beside(p)
+    g.player.family_lore_grants = dict(getattr(g.player, 'family_lore_grants', {}) or {}, **{fam: 4})
+    # The seat and the ways round it remembered (as if walked), so the
+    # whole camp shows, dimmed where the hero's sight does not reach.
+    for x in range(seat.x - 4, seat.x + seat.width + 4):
+        for y in range(seat.y - 4, seat.y + seat.height + 4):
+            if d.in_bounds(x, y):
+                d.explored.add((x, y))
+    g.zoom_mode = 'medium'
+    g._refresh_fov()
+    g._clan_marks_turn()
+    if observe:
+        sign = sorted(p for p in clan_marks.marks_of(d) if p in g.visible
+                      and clan_marks.mark_at(d, *p))
+        if sign:
+            import decor
+            g.add_message(decor.look_line(d, *sign[0]), 'info')
+            for line in g._clan_observe_lines(*sign[0]):
+                g.add_message(line, 'info')
+
+
+@scene('clan_goblin_camp', 'Encounters',
+       'Clan Marks: a floor goblins hold, their war camp (fire, bedrolls, banner, gong), the hero '
+       'their Hunter (Trap-Wise shows their snares).', expect='player')
+def _(g):
+    _clan_floor(g, 'goblinkin', 7)
+
+
+@scene('clan_spider_nest', 'Encounters',
+       'Clan Marks: a floor vermin hold, webs across the doorways of their nest.', expect='player')
+def _(g):
+    _clan_floor(g, 'vermin', 13)
+
+
+@scene('clan_dragon_hoard', 'Encounters',
+       "Clan Marks: a floor a dragon holds, its hoard, burned bones and scorch marks.", expect='player')
+def _(g):
+    _clan_floor(g, 'dragons', 45)
+
+
+@scene('clan_risen_dead', 'Encounters',
+       'Clan Marks: a floor the restless dead hold, their open graves and bones.', expect='player')
+def _(g):
+    _clan_floor(g, 'restless_dead', 25)
+
+
+@scene('clan_fairy_court', 'Encounters',
+       'Clan Marks: a floor the Fair Folk hold, their court and its little lights.', expect='player')
+def _(g):
+    _clan_floor(g, 'fair_folk', 33)
+
+
+@scene('clan_ooze_sump', 'Encounters',
+       'Clan Marks: a floor oozes hold, slime trails and picked bones.', expect='player')
+def _(g):
+    _clan_floor(g, 'oozes', 5)
+
+
 @scene('mystery_approach', 'Encounters', 'Step onto a mystery altar (the Sphinx).', expect='mystery_approach')
 def _(g):
     from mystery_system import MysteryAltar

@@ -20,7 +20,10 @@ from game_states import STATE_DEAD
 
 class HazardsMixin:
 
-    def _hazard_hit_hero(self, h: dict) -> None:
+    def _hazard_hit_hero(self, h: dict, pos=None) -> None:
+        """``pos``: where it caught him. A clan's own mark (a web, slime, a
+        puffball: src/clan_marks.py) meets his ward against that family, as a
+        blow of theirs would."""
         from dice import roll as _dice_roll
         from floor_curve import hazard as _hazard
         _thrown = getattr(self, '_riding_set_down', None)
@@ -48,7 +51,11 @@ class HazardsMixin:
                 self.add_message(_gear.ward_line(self.player, *_flame_ward), 'success')
             elif h.get('save'):
                 from status_effects import apply_debuff_with_save
-                _ok, _msg = apply_debuff_with_save(self.player, name, random.randint(lo, hi), 14)
+                import clan_marks
+                _fam = (self.dungeon.__dict__.get('clan_marks') or {}).get(tuple(pos)) if pos else None
+                _src = clan_marks.maker({'made_by': _fam}, pos) if _fam else None
+                _ok, _msg = apply_debuff_with_save(self.player, name, random.randint(lo, hi), 14,
+                                                   source=_src)
                 if _ok and h.get('hero'):
                     self.add_message(h['hero'], 'danger')   # held: only now is it said
                 if _msg:
@@ -96,7 +103,7 @@ class HazardsMixin:
         # A snare he may save against says it holds him once it does.
         if h.get('hero') and not (h.get('save') and h.get('status')):
             self.add_message(h['hero'], 'danger')
-        self._hazard_hit_hero(h)
+        self._hazard_hit_hero(h, (x, y))
         hazards.spend(self.dungeon, (x, y), h)
         self._make_noise('struck', x, y)
 
@@ -143,6 +150,10 @@ class HazardsMixin:
         if not hit:
             return
         fid, h = hit
+        # A spider walks its own web, an ooze its own slime (Clan Marks:
+        # data/hazards.json 'spares').
+        if getattr(m, 'family', None) in (h.get('spares') or ()):
+            return
         # A great beast is heavy (thin ice, crumbling floors); a bird, a bat
         # or a ghost does not touch the ground (audit G10).
         if not hazards.step_fires(h, heavy=hazards.is_heavy(m), levitating=hazards.floats(m),

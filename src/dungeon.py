@@ -122,6 +122,12 @@ class Dungeon:
     domain = None
     clan = None                     # the family that holds the floor (hazards.py)
     clan_sign = ''                  # its clue, said on arrival (FamilyMixin._family_arrival)
+    # Clan Marks (src/clan_marks.py): the clan's seat rooms, whether it really
+    # holds the floor once peopled, where its signs and stash were laid.
+    clan_holds = False
+    clan_seats = ()
+    clan_sign_rooms = ()
+    clan_stash = None
 
     def __init__(self, tiles: List[List[int]], rooms: List[Room],
                  width: int, height: int, level: int):
@@ -1642,7 +1648,18 @@ def populate_floor(rooms: List[Room], level: int, dungeon: Dungeon,
     if occupancy is None:
         occupancy = min(FLOOR_DENSITY_BASE + level / 130, 0.95)
     per_room_p = max(0.45, min(0.92, occupancy))
+    # The clan's seat (src/clan_marks.py): one or two big rooms where its own
+    # kinds live, the first never empty. Who is there, not how many: a seat
+    # rolls its room like any other, from the clan's kinds only.
+    import clan_marks
+    seats = clan_marks.pick_seats(dungeon, spawn_rooms, rng) if getattr(dungeon, 'clan', None) else []
+    seat_pool = clan_marks.seat_pool(eligible, dungeon.clan) if seats else {}
+    _always = bool(clan_marks.rules().get('seat_always_peopled', True))
     for room in spawn_rooms:
+        if seat_pool and room in seats:
+            if (_always and room is seats[0]) or rng.random() < per_room_p:
+                _spawn_one_in_room(room, seat_pool, dungeon, monsters, rng)
+            continue
         if rng.random() < per_room_p:
             _spawn_one_in_room(room, eligible, dungeon, monsters, rng)
     # A floor with only a handful of rooms (the maze floors 10, 30, 50, 70
@@ -2015,11 +2032,16 @@ def spawn_items(rooms: List[Room], level: int, dungeon: Dungeon,
     _used_special_rooms: set = set()
     _used_special_types: set = set()
     _SPECIAL_ROOM_CHANCES = (0.40, 0.25)
+    # A clan's seat is kept for the clan (src/clan_marks.py): no other special
+    # room takes it, and the clan's own room leans to it (below).
+    import clan_marks
+    _seat_xy = {(r.x, r.y) for r in clan_marks.seat_rooms(dungeon)}
     for _attempt_idx, _attempt_chance in enumerate(_SPECIAL_ROOM_CHANCES):
         if rng.random() >= _attempt_chance or len(rooms) <= 3:
             continue
         _available_rooms = [r for r in rooms[2:]
-                            if (r.x, r.y) not in _used_special_rooms]
+                            if (r.x, r.y) not in _used_special_rooms
+                            and (r.x, r.y) not in _seat_xy]
         if not _available_rooms:
             continue
         special_room = rng.choice(_available_rooms)
@@ -2045,6 +2067,18 @@ def spawn_items(rooms: List[Room], level: int, dungeon: Dungeon,
             continue
 
         room_type = rng.choice(candidates)
+        # The clan's own room (orcs a barracks, the dead a graveyard), set in
+        # its seat when one is free (src/clan_marks.py).
+        _lean = clan_marks.lean_room(dungeon, candidates, rng) if getattr(
+            dungeon, 'clan', None) else None
+        if _lean:
+            room_type = _lean
+            _seat = clan_marks.free_seat(dungeon, _used_special_rooms)
+            if _seat is not None:
+                _used_special_rooms.discard((special_room.x, special_room.y))
+                special_room = _seat
+                _used_special_rooms.add((_seat.x, _seat.y))
+                cx, cy = special_room.center
         _used_special_types.add(room_type)
         dungeon.special_rooms[(cx, cy)] = room_type
 

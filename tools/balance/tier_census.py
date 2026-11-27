@@ -294,6 +294,37 @@ def _rows(path: str) -> list:
     return [dict(v, _key=k) for k, v in d.items() if isinstance(v, dict) and not k.startswith('_')]
 
 
+def clan_reach() -> dict:
+    """{family: [floors where it can hold the floor]} for every family with
+    Clan Marks: hazards.pick_clan's test (not `never`, at least `min_kinds`
+    ordinary kinds in the floor's spawn pool), on every ordinary floor."""
+    if _p('src') not in sys.path:
+        sys.path.insert(0, _p('src'))
+    import clan_marks
+    import decor
+    from dungeon import _build_spawn_pool, _BOSS_LEVELS
+    cfg = decor.config().get('clans') or {}
+    never = set(cfg.get('never') or ())
+    least = int(cfg.get('min_kinds', 4))
+    marked = set(clan_marks.families())
+    out = collections.defaultdict(list)
+    for f in range(1, 100):
+        if f in _BOSS_LEVELS:
+            continue
+        counts = collections.Counter(v.get('family') for v in _build_spawn_pool(f).values()
+                                     if not v.get('is_boss') and not v.get('is_mini_boss'))
+        for fam, n in counts.items():
+            if fam in marked and fam not in never and n >= least:
+                out[fam].append(f)
+    return dict(out)
+
+
+def clan_tiers() -> list:
+    """One tier per (family, tier) where the family can hold a floor."""
+    return [t for fam, floors in sorted(clan_reach().items())
+            for t in sorted({band(f) for f in floors})]
+
+
 def verdict(counts: list) -> str:
     """'ok', or why not: 'empty', 'gap' (a tier with none), 'lopsided'."""
     n = sum(counts)
@@ -430,6 +461,11 @@ def census() -> dict:
         add(f'Dishes: Stat {st}', by_stat[st], group='stat')
     add('Dishes: Reflex Ward', [K.dish_tier(r) for r in K.book()
                                 if K.dish_power(r) == 'save_guard_DEX'], group='special')
+
+    # Clan Marks (data/clan_marks.json): each family with marks counted once
+    # in every tier where it can hold a floor (hazards.pick_clan's own test:
+    # at least `min_kinds` of its kinds in that floor's spawn pool).
+    add('Clan marks (families holding floors)', clan_tiers())
 
     # Encounters.
     for fname, cat in (('npc_encounters.json', 'NPC encounters'),

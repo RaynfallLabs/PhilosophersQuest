@@ -2280,6 +2280,12 @@ class CombatMixin:
         if _fx_line:
             self.add_message(_fx_line, 'info')
             found = True
+        # A trap he has found, and one of a clan's signs: what it is and
+        # does, and as far as he knows the family, whose it is (Clan Marks,
+        # game_clan_marks.py).
+        for _cl in self._clan_observe_lines(cx, cy):
+            self.add_message(_cl, 'info')
+            found = True
 
         # Tile features
         tile = self.dungeon.tiles[cy][cx]

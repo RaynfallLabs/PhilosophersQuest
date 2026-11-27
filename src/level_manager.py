@@ -114,7 +114,13 @@ class LevelManager:
         self._saved[level_num] = (dungeon, list(monsters), list(ground_items))
 
     def load(self, level_num: int):
-        """Return (dungeon, monsters, items) for a saved level, or None."""
+        """Return (dungeon, monsters, items) for a saved level, or None.
+        A floor the QA key Shift+X asks to build again (``_qa_rebuild``) is
+        built afresh once (game_clan_marks._qa_clan_marks)."""
+        if self.__dict__.get('_qa_rebuild') == level_num:
+            self.__dict__.pop('_qa_rebuild', None)
+            self._saved.pop(level_num, None)
+            return None
         return self._saved.get(level_num)
 
     def _bind_uniques(self) -> None:
@@ -222,6 +228,13 @@ class LevelManager:
         # While the floor is first peopled a kobold pack lays its den's traps
         # (src/packs.py); a newcomer later in the run brings none.
         dungeon._dens_open = True
+        # The Titivillus QA key Shift+X builds a floor held by one clan
+        # (game_clan_marks._qa_clan_marks): that family is the floor's clan.
+        _forced = self.__dict__.pop('_qa_force_clan', None)
+        if _forced:
+            dungeon.clan = _forced
+            dungeon._clan_rolled = True
+            dungeon._qa_hold = True
 
         # Monster spread scales with depth (2026-05-19 density rebuild;
         # 2026-06-06 per-room pass). `density` is the PER-ROOM probability of
@@ -256,14 +269,15 @@ class LevelManager:
         # it is peopled (audit G6: it named families with no one there). It
         # is said on arrival by FamilyMixin._family_arrival, which knows the
         # hero: never to one Forewarned of the family, whose own line names it.
+        # The same rule says whether the clan leaves its marks on the floor
+        # (src/clan_marks.py: its signs, traps and stash, laid with the
+        # dressing below).
         import hazards
+        import clan_marks
         _clan = getattr(dungeon, 'clan', None)
-        if _clan:
-            _foes = [m for m in monsters if getattr(m, 'alive', True)
-                     and not getattr(m, 'is_allied', False) and getattr(m, 'family', None)]
-            _share = (sum(1 for m in _foes if m.family == _clan) / len(_foes)) if _foes else 0.0
+        if _clan and clan_marks.judge_hold(dungeon, monsters):
             _line = hazards.clan_line(_clan)
-            if _line and _share >= 0.25:
+            if _line:
                 dungeon.clan_sign = _line
 
         # Bones: chance to spawn a ghost from a previous player's death
@@ -555,6 +569,14 @@ def _spawn_monster_den_extras(dungeon, monsters: list, level_num: int):
         if den_room is None:
             continue
 
+        import clan_marks
+        if clan_marks.is_seat(dungeon, den_room):
+            # The clan's own den (src/clan_marks.py): its own kinds.
+            from dungeon import spawn_themed
+            extras = spawn_themed(den_room, level_num, dungeon, families=(dungeon.clan,),
+                                  count=(3, 5), existing=monsters)
+            monsters.extend(extras)
+            continue
         # spawn_monsters skips rooms[0], so pass [dummy, den_room]
         extras = spawn_monsters([den_room, den_room], level_num, dungeon,
                                 min_count=3, max_count=5, existing=monsters)

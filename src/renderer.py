@@ -657,9 +657,22 @@ class Renderer:
         return (self.view_origin_x + wx * self.map_tile_size + self.map_offset_x,
                 self.view_origin_y + wy * self.map_tile_size + self.map_offset_y)
 
-    def _get_env_sprite(self, name: str) -> 'pygame.Surface | None':
-        if name in self._env_sprite_cache:
-            return self._env_sprite_cache[name]
+    def _get_env_sprite(self, name: str, tint=None) -> 'pygame.Surface | None':
+        """An environment picture (assets/tiles/env/<name>.png), fitted to the
+        map tile. ``tint``: a colour laid over it, so a Clan Mark reuses a
+        picture the game already has (honey turned to green slime, candles
+        burning blue: data/fixtures.json, data/clan_marks.json)."""
+        key = name if not tint else f"{name}#{tuple(int(c) for c in tint)}"
+        if key in self._env_sprite_cache:
+            return self._env_sprite_cache[key]
+        if tint:
+            base = self._get_env_sprite(name)
+            surf = None
+            if base is not None:
+                surf = base.copy()
+                surf.fill(tuple(int(c) for c in tint[:3]) + (255,), special_flags=pygame.BLEND_RGBA_MULT)
+            self._env_sprite_cache[key] = surf
+            return surf
         path = os.path.join(_ENV_SPRITE_DIR, f"{name}.png")
         if os.path.exists(path):
             raw  = pygame.image.load(path).convert_alpha()
@@ -827,12 +840,18 @@ class Renderer:
                 sx, sy = self.world_to_screen(tx, ty)
                 trap_type = trap.get('type', '')
                 rewired = trap.get('safe_for_player', False)
-                sprite_key = f'trap_{trap_type}_rewired' if rewired else f'trap_{trap_type}'
-                sprite = self._get_env_sprite(sprite_key)
+                # A clan's trap names the picture it reuses (data/clan_marks.json
+                # 'art', with a 'tint' laid over it).
+                _art = trap.get('art') or f'trap_{trap_type}'
+                _tint = trap.get('tint')
+                sprite_key = f'{_art}_rewired' if rewired else _art
+                sprite = (self._get_env_sprite(sprite_key, _tint) if (_tint and not rewired)
+                          else self._get_env_sprite(sprite_key))
                 if not sprite and rewired:
                     # No picture of its own: the trap's ordinary picture in a
                     # cyan frame (it used to fall to a bare "^").
-                    sprite = self._get_env_sprite(f'trap_{trap_type}')
+                    sprite = (self._get_env_sprite(_art, _tint) if _tint
+                              else self._get_env_sprite(_art))
                     if sprite:
                         self.screen.blit(sprite, (sx, sy))
                         pygame.draw.rect(self.screen, (80, 230, 255), (sx, sy, T, T), max(1, T // 16))
@@ -921,7 +940,12 @@ class Renderer:
                 # A vent the prayer shut: the crack stopped, and no smoke.
                 sprite = self._get_env_sprite(f'fixtures/{fid}_sealed')
             if sprite is None:
-                sprite = self._get_env_sprite(f'fixtures/{fid}')
+                # A fixture may name the picture it reuses ('art') and a colour
+                # laid over it ('tint'): the Clan Marks (data/fixtures.json).
+                _fd = decor.fixture_def(fid)
+                _pic = _fd.get('art') or f'fixtures/{fid}'
+                sprite = (self._get_env_sprite(_pic, _fd['tint']) if _fd.get('tint')
+                          else self._get_env_sprite(_pic))
             if sprite is None:
                 defn = decor.fixture_def(fid)
                 if not defn.get('blocks'):

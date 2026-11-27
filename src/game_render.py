@@ -11327,6 +11327,14 @@ class RenderMixin:
             for a in entry.get('abilities', ()) or ():
                 lines.append((f"{a.get('name', '')}: {a.get('text', '')}",
                               FP.BODY_TEXT if done else FP.FADED_TEXT, sm))
+        # What the family leaves on a floor it holds (Clan Marks,
+        # data/clan_marks.json): told once the hero can recognise them.
+        import clan_marks
+        _marks = clan_marks.bestiary_line(fid)
+        if _marks and t >= 1:
+            lines.append(("", FP.BODY_TEXT, get_font('body', 10)))
+            lines.append(("On Their Floors", FP.GOLD_BRIGHT, sm))
+            lines.append((_marks, FP.BODY_TEXT, sm))
         notes = family_lore.field_notes(fid, t)
         if notes:
             lines.append(("", FP.BODY_TEXT, get_font('body', 10)))

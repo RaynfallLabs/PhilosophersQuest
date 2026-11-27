@@ -146,10 +146,10 @@ long enough: knowledge unlocks the technique, performance lands it.
 ## The five tiers
 | Tier | Name | What it does |
 |---|---|---|
-| 1 | Recognise | Every member of the family the hero sees gets its Bestiary page, O opens it, and the look line names the family. He is told what each member can do (its tells at KIN, src/tells.py), but not how to beat it: its weaknesses and resistances stay hidden until the kind is studied or the family reaches Lore (2026-11-12, `family_lore.knowledge`). Does NOT pre-identify corpses. |
-| 2 | Forewarned | On reaching a floor, the family's line, if a member the hero could see is here (never an invisible creature, an un-sprung ambusher, a disguised mimic or the Hellmouth's stair, or an ally). At most three lines; past that two and one combined line. |
+| 1 | Recognise | Every member of the family the hero sees gets its Bestiary page, O opens it, and the look line names the family. Observe on one of the family's Clan Marks names it too ([world](world.md) §3.13). He is told what each member can do (its tells at KIN, src/tells.py), but not how to beat it: its weaknesses and resistances stay hidden until the kind is studied or the family reaches Lore (2026-11-12, `family_lore.knowledge`). Does NOT pre-identify corpses. |
+| 2 | Forewarned | On reaching a floor, the family's line, if a member the hero could see is here (never an invisible creature, an un-sprung ambusher, a disguised mimic or the Hellmouth's stair, or an ally). At most three lines; past that two and one combined line. Observe on one of its Clan Marks says what traps it sets and where. |
 | 3 | Lore | The folk defence (wards, mostly), and every member is fully known: its tells with what to do, and its weaknesses on its page (`full_lore_tier`). |
-| 4 | Hunter | How a hunter takes them, and **Kit Sense** (`src/kit_sense.py`, winning-build plan 3.1): on first sight of a group of the family (a kind out of sight for more than `gap` turns, `data/kit_sense.json`), one line naming the best tool he carries for it ("Your Silver Mace would serve here."); nothing when his best is in his hand already. A weapon counts its form always, the silver or cold iron a smith worked into it and a coating on it always (the hero's own work: `kit_sense.own_work_mult`), and its metal and blessing once he knows the weapon; a bow needs arrows. The tools come from `kit_sense.PROVIDERS`, a list the arsenal's coatings and flasks plug into. |
+| 4 | Hunter | How a hunter takes them, and **Kit Sense** (`src/kit_sense.py`, winning-build plan 3.1): on first sight of a group of the family (a kind out of sight for more than `gap` turns, `data/kit_sense.json`), one line naming the best tool he carries for it ("Your Silver Mace would serve here."); nothing when his best is in his hand already. A weapon counts its form always, the silver or cold iron a smith worked into it and a coating on it always (the hero's own work: `kit_sense.own_work_mult`), and its metal and blessing once he knows the weapon; a bow needs arrows. The tools come from `kit_sense.PROVIDERS`, a list the arsenal's coatings and flasks plug into. And each family's Hunter ability has a `clan_traps` part: the traps the family makes on a floor it holds show as soon as they come into sight (Clan Marks, [world](world.md) §3.13), so goblinkin's Trap-Wise shows their snares. |
 | 5 | Bane | The signature capstone. |
 
 The per-family techniques are in `data/monster_families.json` and the v2 design (section 4).
@@ -183,6 +183,7 @@ The per-family techniques are in `data/monster_families.json` and the v2 design 
 | `drain_heal_block` | | `Monster._resolve_blow` (`drain_heals_self`) |
 | `stun_on_hit` | `chain_min`, `turns` | `after_blow` |
 | `sight_bonus` | `amount` | `Player.get_sight_radius` (circle) |
+| `clan_traps` | | `clan_marks.reveal_in_sight` from `ClanMarksMixin._clan_marks_turn`: the family's traps (`made_by`) found as they come into sight |
 
 The rails: a technique works only on its own family and only on a creature the hero can
 recognise (not concealed). Named foes (bosses, mini-bosses, seal demons) are never
@@ -221,8 +222,9 @@ the Journal and the high-score table (`title`) show it.
   family, "Not yet studied", the progress line) and no stats, attacks or lore. A full page
   carries "Family: ... (studied)" or "(known by its family, not yet studied)". Tab switches
   to Families: tier, blurb, kinds studied and seen, progress ("6 of 9 to Hunter"), all five
-  tiers (learned, or their kinds needed as a goal), written Field Notes of learned tiers,
-  members seen. Unseen members and a family's size are never shown.
+  tiers (learned, or their kinds needed as a goal), "On Their Floors" from Recognise on
+  (what the family leaves on a floor it holds: `data/clan_marks.json` `bestiary`), written
+  Field Notes of learned tiers, members seen. Unseen members and a family's size are never shown.
 - Corpse page: "Family: ... (studied)" with the progress line, or "Not yet studied: Restless
   Dead 2 of 4 to Recognise".
 - News: tiers 1 and 2 a gold line; tiers 3 to 5 a popup ("LORE OF THE RESTLESS DEAD") with

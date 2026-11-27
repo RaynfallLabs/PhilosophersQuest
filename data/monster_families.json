@@ -1,5 +1,5 @@
 {
-  "_about": "Monster families (MONSTER_FAMILIES_DESIGN.md, docs/systems/monster_families_v2_design.md). Each monster's `family` is in monsters.json; this file holds every number the system uses. Tier N needs the Nth number in `thresholds` of DIFFERENT kinds studied; a keystone (a boss, a mini-boss, a seal demon, a monster with proper_noun, or one in the family's `keystones`) counts `keystone_weight` kinds. Abilities are data: `effect` is a primitive in src/family_edges.py and `params` its numbers; `also` adds more parts to one technique. Nothing here scales by floor. `field_note`: one fact-checked piece of folklore per tier (sources: docs/systems/monster_family_field_notes_sources.md); an empty note is hidden.",
+  "_about": "Monster families (MONSTER_FAMILIES_DESIGN.md, docs/systems/monster_families_v2_design.md). Each monster's `family` is in monsters.json; this file holds every number the system uses. Tier N needs the Nth number in `thresholds` of DIFFERENT kinds studied; a keystone (a boss, a mini-boss, a seal demon, a monster with proper_noun, or one in the family's `keystones`) counts `keystone_weight` kinds. Abilities are data: `effect` is a primitive in src/family_edges.py and `params` its numbers; `also` adds more parts to one technique. Nothing here scales by floor. `field_note`: one fact-checked piece of folklore per tier (sources: docs/systems/monster_family_field_notes_sources.md); an empty note is hidden. A Hunter ability's `clan_traps` part shows the traps the family makes on a floor it holds as they come into sight (src/clan_marks.py, data/clan_marks.json: Clan Marks).",
   "tier_names": [
     "Recognise",
     "Forewarned",
@@ -127,12 +127,18 @@
             {
               "id": "restless_dead_bonebreaker",
               "name": "Bonebreaker",
-              "text": "Your blows hit 6% harder when they strike what the dead fear: the weaknesses on their page.",
+              "text": "Your blows hit 6% harder when they strike what the dead fear: the weaknesses on their page. On a floor they hold, you see their grasping hands and sunken graves as soon as they come into sight.",
               "trigger_msg": "Bonebreaker! You know where the dead are brittle, and there your blow falls. {The} cracks and splinters beneath it!",
               "effect": "weakness_amp",
               "params": {
                 "mult": 1.06
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -233,7 +239,7 @@
             {
               "id": "ghosts_second_sight",
               "name": "Second Sight",
-              "text": "Invisible ghosts within 3 tiles show to you as a faint shimmer you can strike.",
+              "text": "Invisible ghosts within 3 tiles show to you as a faint shimmer you can strike. On a floor they hold, you see their cold spots and groaning boards as soon as they come into sight.",
               "trigger_msg": "Second Sight: the air {where} grows suddenly cold and your skin prickles, for you see what the living cannot: {true_a}, drifting toward you!",
               "effect": "sense_hidden",
               "params": {
@@ -241,7 +247,13 @@
                   "invisible"
                 ],
                 "radius": 3
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -343,12 +355,18 @@
             {
               "id": "vampires_liches_hunters_patience",
               "name": "Hunter's Patience",
-              "text": "You get 1 more second on the maths clock when you attack them.",
+              "text": "You get 1 more second on the maths clock when you attack them. On a floor they hold, you see their glyphs of sleep and warding glyphs as soon as they come into sight.",
               "trigger_msg": "Hunter's Patience: you have hunted this kind before, and so you breathe slowly and take your time. You have longer to answer in this fight.",
               "effect": "extra_seconds",
               "params": {
                 "seconds": 1
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -456,12 +474,18 @@
             {
               "id": "demons_true_names",
               "name": "True Names",
-              "text": "Your weapon hits them 5% harder.",
+              "text": "Your weapon hits them 5% harder. On a floor they hold, you see their fire sigils and binding circles as soon as they come into sight.",
               "trigger_msg": "True Names: you call {the} by {his} true name. {He} flinches as if struck, and your blow lands the harder.",
               "effect": "damage_mult",
               "params": {
                 "mult": 1.05
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -571,12 +595,18 @@
             {
               "id": "dragons_soft_belly",
               "name": "The Soft Belly",
-              "text": "Your weapon hits them 5% harder: Sigurd struck Fafnir from below.",
+              "text": "Your weapon hits them 5% harder: Sigurd struck Fafnir from below. On a floor they hold, you see their smouldering cracks and gold-baited pits as soon as they come into sight.",
               "trigger_msg": "The Soft Belly! You stoop low and strike up into the soft scales of {the}'s belly.",
               "effect": "damage_mult",
               "params": {
                 "mult": 1.05
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -666,12 +696,18 @@
             {
               "id": "giants_fire_and_dawn",
               "name": "Fire and Dawn",
-              "text": "Your blows stop their regeneration for 3 turns.",
+              "text": "Your blows stop their regeneration for 3 turns. On a floor they hold, you see their giant mantraps and pitfalls as soon as they come into sight.",
               "trigger_msg": "Fire and Dawn: you sear {the}'s wound with fire, so that it stops closing.",
               "effect": "block_regen",
               "params": {
                 "turns": 3
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -764,7 +800,7 @@
             {
               "id": "goblinkin_trap_wise",
               "name": "Trap-Wise",
-              "text": "You get +1 on saving throws against their fear and bleeding, and their ambushers never catch you unawares.",
+              "text": "You get +1 on saving throws against their fear and bleeding, their ambushers never catch you unawares, and on a floor they hold you see their snares, tripwires and arrow traps as soon as they come into sight.",
               "trigger_msg": "Trap-Wise: you perceive the goblins' trick a moment before it springs, and step clear in good time.",
               "effect": "save_bonus",
               "params": {
@@ -777,6 +813,10 @@
               "also": [
                 {
                   "effect": "no_ambush",
+                  "params": {}
+                },
+                {
+                  "effect": "clan_traps",
                   "params": {}
                 }
               ]
@@ -867,12 +907,18 @@
             {
               "id": "mortals_steady_hand",
               "name": "Steady Hand",
-              "text": "You get 1 more second on the maths clock when you attack them.",
+              "text": "You get 1 more second on the maths clock when you attack them. On a floor they hold, you see their mantraps, bell wires and crossbow traps as soon as they come into sight.",
               "trigger_msg": "Steady Hand: you have fought such foes before, and you know their tricks of old. You have longer to answer in this fight.",
               "effect": "extra_seconds",
               "params": {
                 "seconds": 1
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -968,7 +1014,7 @@
             {
               "id": "fair_folk_cold_iron",
               "name": "Cold Iron",
-              "text": "Your weapon hits them 5% harder, and 10% harder if it is iron or cold iron.",
+              "text": "Your weapon hits them 5% harder, and 10% harder if it is iron or cold iron. On a floor they hold, you see their fairy rings as soon as they come into sight.",
               "trigger_msg": "Cold Iron! {The} shrieks as the iron bites, for the Fair Folk cannot bear its touch.",
               "effect": "damage_mult",
               "params": {
@@ -977,7 +1023,13 @@
                   "iron"
                 ],
                 "weapon_mult": 1.1
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -1081,12 +1133,18 @@
             {
               "id": "great_beasts_steady_hand",
               "name": "Steady Hand",
-              "text": "You get 1 more second on the maths clock when you attack them.",
+              "text": "You get 1 more second on the maths clock when you attack them. On a floor they hold, you see their beds of brittle bones as soon as they come into sight.",
               "trigger_msg": "Steady Hand: you watch the beast's shoulders and read its next move before it is made. You have longer to answer in this fight.",
               "effect": "extra_seconds",
               "params": {
                 "seconds": 1
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -1195,7 +1253,7 @@
             {
               "id": "vermin_tremor_sense",
               "name": "Tremor-Sense",
-              "text": "Vermin and spiders waiting in ambush within 4 tiles are revealed to you.",
+              "text": "Vermin and spiders waiting in ambush within 4 tiles are revealed to you. On a floor they hold, you see their hidden webs and burrows as soon as they come into sight.",
               "trigger_msg": "Tremor-Sense: you feel the faintest tremor through the soles of your boots, for something is shifting in the rock {where}: {true_a}, lying in wait!",
               "effect": "sense_hidden",
               "params": {
@@ -1219,6 +1277,12 @@
                     "piercer"
                   ],
                   "msg": "Tremor-Sense: a fine trickle of grit falls from the ceiling {where}. You look up and see {true_a} clinging there, waiting to drop on you!"
+                }
+              ],
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
                 }
               ]
             }
@@ -1326,12 +1390,18 @@
             {
               "id": "serpents_mongoose",
               "name": "Mongoose",
-              "text": "Your first blow in a fight against one starts at chain 2.",
+              "text": "Your first blow in a fight against one starts at chain 2. On a floor they hold, you see their adders' nests and sucking mud as soon as they come into sight.",
               "trigger_msg": "Mongoose! You are swifter than {the}, and strike before {he} can.",
               "effect": "opening_chain",
               "params": {
                 "chain": 2
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -1426,7 +1496,7 @@
             {
               "id": "birds_falconers_eye",
               "name": "Falconer's Eye",
-              "text": "Your bow and your thrown weapons hit them 5% harder.",
+              "text": "Your bow and your thrown weapons hit them 5% harder. On a floor they hold, you see their loose ledges as soon as they come into sight.",
               "trigger_msg": "Falconer's Eye! You read {the}'s flight as a falconer would, lead your aim, and strike {him} hard.",
               "effect": "damage_mult",
               "params": {
@@ -1435,7 +1505,13 @@
                   "ranged",
                   "thrown"
                 ]
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -1530,12 +1606,18 @@
             {
               "id": "gorgons_perseus_shield",
               "name": "Perseus' Shield",
-              "text": "While you carry a shield, their gaze cannot take you at all.",
+              "text": "While you carry a shield, their gaze cannot take you at all. On a floor they hold, you see their drifts of grey dust as soon as they come into sight.",
               "trigger_msg": "Perseus' Shield: you watch {the} only in the polished face of your shield, and {his} deadly gaze cannot reach you.",
               "effect": "gaze_immune",
               "params": {
                 "requires": "shield"
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -1744,7 +1826,7 @@
             {
               "id": "shapeshifters_silvered",
               "name": "Silvered",
-              "text": "Your weapon hits them 3% harder, and 10% harder if it is silver.",
+              "text": "Your weapon hits them 3% harder, and 10% harder if it is silver. On a floor they hold, you see their fox-fires and snares as soon as they come into sight.",
               "trigger_msg": "Silvered! {The} howls as the silver burns, for the shape {he} wears cannot endure it.",
               "effect": "damage_mult",
               "params": {
@@ -1753,7 +1835,13 @@
                   "silver"
                 ],
                 "weapon_mult": 1.1
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -1843,12 +1931,18 @@
             {
               "id": "constructs_find_the_seam",
               "name": "Find the Seam",
-              "text": "At chain 8 or more, your blows ignore their resistances, as Medea pulled the nail from Talos's ankle.",
+              "text": "At chain 8 or more, your blows ignore their resistances, as Medea pulled the nail from Talos's ankle. On a floor they hold, you see their dart plates, warding plates and trapdoors as soon as they come into sight.",
               "trigger_msg": "Find the Seam! You find the seam where {the}'s plates meet, and drive your blow home within it.",
               "effect": "pierce_resist",
               "params": {
                 "chain_min": 8
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -1946,7 +2040,7 @@
             {
               "id": "elementals_opposing_element",
               "name": "Opposing Element",
-              "text": "Your blows hit 6% harder when they strike what the elemental is weak to.",
+              "text": "Your blows hit 6% harder when they strike what the elemental is weak to. On a floor they hold, you see their fire cracks, floods, whirlwinds and sinkholes as soon as they come into sight.",
               "trigger_msg": "Opposing Element! You answer {the} with the one element that {he} cannot bear, and {he} reels.",
               "effect": "weakness_amp",
               "params": {
@@ -1957,7 +2051,13 @@
                   "lightning",
                   "acid"
                 ]
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },
@@ -2079,7 +2179,7 @@
             {
               "id": "oozes_strike_true",
               "name": "Strike True",
-              "text": "Your blows never split them, and your weapon hits them 5% harder.",
+              "text": "Your blows never split them, and your weapon hits them 5% harder. On a floor they hold, you see their ooze puddles and sticky jelly as soon as they come into sight.",
               "trigger_msg": "Strike True! You strike so cleanly that {the} cannot split in two.",
               "effect": "prevent_split",
               "params": {},
@@ -2089,6 +2189,10 @@
                   "params": {
                     "mult": 1.05
                   }
+                },
+                {
+                  "effect": "clan_traps",
+                  "params": {}
                 }
               ]
             }
@@ -2201,7 +2305,7 @@
             {
               "id": "aberrations_mimic_sense",
               "name": "Mimic-Sense",
-              "text": "A disguised mimic within 2 tiles gives itself away to you.",
+              "text": "A disguised mimic within 2 tiles gives itself away to you. On a floor they hold, you see their warps and folds in the air as soon as they come into sight.",
               "trigger_msg": "Mimic-Sense: a shadow {where} does not move as shadows should. You look more closely: {true_a} is lying in wait!",
               "effect": "sense_hidden",
               "params": {
@@ -2224,6 +2328,12 @@
                     "trapper"
                   ],
                   "msg": "Mimic-Sense: the stone {where} is too smooth and too even, as if it were stretched over something. It is {true_a}, waiting for you to step onto it!"
+                }
+              ],
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
                 }
               ]
             }
@@ -2336,12 +2446,18 @@
             {
               "id": "plants_herbalist",
               "name": "Herbalist",
-              "text": "Harvesting them gives one extra portion.",
+              "text": "Harvesting them gives one extra portion. On a floor they hold, you see their sleeping puffballs and strangling roots as soon as they come into sight.",
               "trigger_msg": "Herbalist: you know which parts of a plant are worth the keeping, and gather more than most would.",
               "effect": "harvest_bonus",
               "params": {
                 "portions": 1
-              }
+              },
+              "also": [
+                {
+                  "effect": "clan_traps",
+                  "params": {}
+                }
+              ]
             }
           ]
         },

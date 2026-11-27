@@ -96,6 +96,7 @@ from game_families import FamilyMixin
 from game_seeker import SeekerMixin
 from game_popups import PopupMixin
 from game_hazards import HazardsMixin
+from game_clan_marks import ClanMarksMixin    # Clan Marks (2026-11-27)
 from game_lore_fixtures import LoreFixturesMixin
 from game_dressing import DressingMixin
 from game_arsenal import ArsenalMixin
@@ -135,6 +136,13 @@ def _trap_noun(trap_type: str) -> str:
     "bear" trap, not a "bear trap" trap (JNL-11)."""
     name = str(trap_type or '').replace('_', ' ').strip()
     return name[:-5].strip() if name.endswith(' trap') else name
+
+
+def _trap_label(trap: dict) -> str:
+    """What a trap is called in a sentence: its own name for a clan's trap
+    ("fairy ring", "snare": src/clan_marks.py), else "<kind> trap"."""
+    import clan_marks
+    return clan_marks.trap_label(trap)
 
 
 # Innate saving-throw affinity by build archetype — the gradient-defense identity
@@ -281,7 +289,7 @@ DEEP_SLEEP = 10 ** 6           # a zoo, graveyard or barracks sleeper: until wok
 class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMixin, EncountersMixin,
            EmberpupMixin, BloomleafMixin, BlackKnightMixin, StrayKidsMixin, ItemActionsMixin, RoadMixin, EscortMixin,
            SetneMixin, TraderMixin, PurseMixin, FamilyMixin, SeekerMixin, PopupMixin,
-           HazardsMixin, LoreFixturesMixin, DressingMixin, ArsenalMixin, LightsMixin,
+           HazardsMixin, ClanMarksMixin, LoreFixturesMixin, DressingMixin, ArsenalMixin, LightsMixin,
            MoobleMixin, MoobleDanceMixin,
            BocochoMixin, RaceMixin, RidingMixin, BocochoRenderMixin, SongsMixin,
            ManifestMixin, HornsMixin, BehaviourMixin,
@@ -3818,6 +3826,9 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
             # The Stray Kids idol: what it is, then touch it (game_stray_kids.py).
             if self._stray_kids_idol_bump(nx, ny):
                 return
+            # The war camp's gong: walking into it lifts it down (Clan Marks).
+            if self._clan_mark_bump(nx, ny):
+                return
             _hint = self._lore_fixture_hint(nx, ny)
             if _hint:
                 self.add_message(_hint, 'info')
@@ -5620,6 +5631,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
                     break
             _hero_at = self._fov_follows(_hero_at)   # (a pull, a shove, the world's last turn)
             self._family_turn()            # families that flee on sight; hidden things shown
+            self._clan_marks_turn()        # a Hunter of a clan sees its traps (game_clan_marks)
             # Whose blows these are, for the Seeker's damage achievements
             # (game_seeker.py): everything outside this block is the hero's.
             self._damage_by = 'monster'
@@ -5871,13 +5883,17 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         if not forced and _rng_trap.random() < avoid_chance:
             trap['revealed'] = True
             self.add_message(
-                f"You notice {self._a_or_an(_trap_noun(trap['type']))} trap just in time "
+                f"You notice {self._a_or_an(_trap_label(trap))} just in time "
                 f"and sidestep it!", 'success')
             return
         # Trap fires -- remove it from the floor
         del self.dungeon.traps[(x, y)]
         self._riding_set_down('trap')      # a rider is thrown (game_riding.py)
         trap_type = trap['type']
+        # A trap a clan made meets the hero's ward against that family, as a
+        # blow of theirs would (Clan Marks: Antivenom against an adder's
+        # nest, Coat Turned Inside Out against a fairy ring).
+        _maker = self._clan_trap_source(trap, (x, y))
         _snd.play('trap')
         self.add_message(trap['message'], 'danger')
         dmg_str = str(trap.get('damage', '0'))
@@ -5925,12 +5941,14 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
             else:
                 from status_effects import apply_debuff_with_save
                 _dc = min(18, 12 + self.dungeon_level // 7)
-                _ok, _smsg = apply_debuff_with_save(self.player, 'sleeping', random.randint(3, 8), _dc)
+                _ok, _smsg = apply_debuff_with_save(self.player, 'sleeping', random.randint(3, 8), _dc,
+                                                    source=_maker)
                 self.add_message(_smsg or "You fall asleep!", 'danger' if _ok else 'success')
         elif trap_type == 'bear_trap':
             from status_effects import apply_debuff_with_save
             _dc = min(18, 12 + self.dungeon_level // 7)
-            _ok, _smsg = apply_debuff_with_save(self.player, 'immobilized', random.randint(2, 4), _dc)
+            _ok, _smsg = apply_debuff_with_save(self.player, 'immobilized', random.randint(2, 4), _dc,
+                                                source=_maker)
             self.add_message(_smsg or "You're stuck! Struggle to break free!",
                              'danger' if _ok else 'success')
         elif trap_type == 'squeaky_board':
@@ -5955,7 +5973,8 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
             _dc = min(18, 12 + self.dungeon_level // 7)
             _lo, _hi = (list(trap.get('effect_turns') or [2, 3]) + [3])[:2]
             _ok, _smsg = apply_debuff_with_save(self.player, str(trap['effect']),
-                                                random.randint(int(_lo), int(_hi)), _dc)
+                                                random.randint(int(_lo), int(_hi)), _dc,
+                                                source=_maker)
             if _smsg:
                 self.add_message(_smsg, 'danger' if _ok else 'success')
         elif trap_type == 'polymorph':
@@ -6003,7 +6022,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         if not getattr(self, '_chronicle_first_trap', False):
             self._chronicle_first_trap = True
             self._chron('milestone',
-                        f"Stepped on {self._a_or_an(_trap_noun(trap_type))} trap. It clicked first. Watch the floor.",
+                        f"Stepped on {self._a_or_an(_trap_label(trap))}. It clicked first. Watch the floor.",
                         once='first_trap')
         if self.player.is_dead():
             self.add_message("You have died!", 'danger')
@@ -6221,7 +6240,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
                     if trap and not trap.get('revealed'):
                         trap['revealed'] = True
                         self.add_message(
-                            f"Searching reveals {self._a_or_an(_trap_noun(trap['type']))} trap!", 'success')
+                            f"Searching reveals {self._a_or_an(_trap_label(trap))}!", 'success')
         # Also reveal adjacent ambush monsters (radius same as tile-reveal above)
         for m in self.monsters:
             if (m.alive and m.ai_pattern == 'ambush'
@@ -6295,8 +6314,8 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
                     continue
                 if not self._gate('work'):
                     return True
-                trap_name = _trap_noun(trap['type'])
-                self.quiz_title = f"DISARMING {trap_name.upper()} TRAP  --  AI"
+                trap_name = _trap_label(trap)
+                self.quiz_title = f"DISARMING {trap_name.upper()}  --  AI"
                 self.state = STATE_QUIZ
                 _trap_pos = (nx, ny)
 
@@ -6334,7 +6353,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         if chain == 0:
             # Catastrophic fumble: trap fires on you and you burn an extra turn.
             self.add_message(
-                f"You panic with the {tname} trap! It snaps as you flinch back.", 'warning')
+                f"You panic with the {tname}! It snaps as you flinch back.", 'warning')
             self._check_floor_trap(px, py, forced=True)
             self._advance_turn()   # extra turn cost (the fumble)
             self._advance_turn()   # normal turn for the action
@@ -6343,7 +6362,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         if chain == 1:
             # Botched but contained: trap fires, but no extra turn lost.
             self.add_message(
-                f"You fumble the {tname} trap — it triggers on you.", 'warning')
+                f"You fumble the {tname} — it triggers on you.", 'warning')
             self._check_floor_trap(px, py, forced=True)
             self._advance_turn()
             return
@@ -6351,7 +6370,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         if chain == 2:
             # No change: trap untouched, no trigger, but you burned a turn.
             self.add_message(
-                f"You hesitate over the {tname} trap. It remains armed.", 'warning')
+                f"You hesitate over the {tname}. It remains armed.", 'warning')
             self._advance_turn()
             return
 
@@ -6359,7 +6378,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
             # Clean disarm.
             del self.dungeon.traps[pos]
             self.add_message(
-                f"You carefully disarm the {tname} trap.", 'success')
+                f"You carefully disarm the {tname}.", 'success')
             if not getattr(self, '_chronicle_first_disarm', False):
                 self._chronicle_first_disarm = True
                 self._chron(
@@ -6375,7 +6394,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         if trap.get('type') in ('teleport', 'rust', 'polymorph'):
             del self.dungeon.traps[pos]
             self.add_message(
-                f"You take the {tname} trap apart. Its magic would only ever work on you.",
+                f"You take the {tname} apart. Its magic would only ever work on you.",
                 'success')
             if chain >= 5:
                 hint = self._random_hint_for_disarm()
@@ -6392,13 +6411,13 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         trap['rewired'] = True
         trap['safe_for_player'] = True
         self.add_message(
-            f"You rewire the {tname} trap! It will trigger on the next monster to cross it.",
+            f"You rewire the {tname}! It will trigger on the next monster to cross it.",
             'success')
         if not getattr(self, '_chronicle_first_rewire', False):
             self._chronicle_first_rewire = True
             self._chron(
                 'milestone',
-                f"Rewired {self._a_or_an(tname)} trap to fire on monsters instead.", once='first_rewire')
+                f"Rewired {self._a_or_an(tname)} to fire on monsters instead.", once='first_rewire')
 
         # Chain 5 bonus: pull a random hint from the lore pool.
         if chain >= 5:
@@ -6421,7 +6440,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         _snd.play('trap')
         if pos in self.visible:
             self.add_message(
-                f"The rewired {_trap_noun(trap_type)} trap snaps on {the_name(monster, lower=True)}!",
+                f"The rewired {_trap_label(trap)} snaps on {the_name(monster, lower=True)}!",
                 'success')
 
         # Apply damage (some traps have damage 0; those are status-only).
@@ -6511,7 +6530,7 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
                     if _rng.random() < chance:
                         trap['revealed'] = True
                         self.add_message(
-                            f"You spot {self._a_or_an(_trap_noun(trap['type']))} trap nearby!", 'warning')
+                            f"You spot {self._a_or_an(_trap_label(trap))} nearby!", 'warning')
 
     def _do_passive_ambush_detection(self):
         """Passive PER-based detection of hidden ambush monsters within sight."""

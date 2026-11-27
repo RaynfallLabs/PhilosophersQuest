@@ -1,0 +1,478 @@
+{
+  "_doc": "Clan Marks (Brandon, 2026-11-27: 'when floors are generated, do we do enough with changing the DUNGEON?'). The monster family that holds a floor (dungeon.clan, src/hazards.py pick_clan) leaves marks on it that the hero can see, read and learn: src/clan_marks.py lays them, src/game_clan_marks.py is the Game's side. Every number here is lore, never the floor number (CLAUDE.md, LORE NOT FLOOR). 'rules': 'seats' [min, max] rooms are the clan's seat, picked when the floor is peopled among rooms of at least 'seat_min_inner' free tiles (never the arrival room or the down stair's room); the seat's baseline creature is drawn from the clan's own kinds, and the first seat is never empty ('seat_always_peopled'). The clan HOLDS the floor when it is at least 'hold_share' of the creatures once the floor is peopled (the arrival line's rule, audit G6); only then are the marks laid. 'room_lean': when the floor makes a special room, the chance that it is the clan's own 'room' (if the floor's depth allows that room at all), set in a seat. 'traps' [min, max] extra hidden traps of the clan's own make, on top of the usual roll; the share 'approach' of them lies at the ways into a seat, the rest anywhere. 'gong': the war camp's alarm (src/alarm.py); 'reach' is how near the gong a creature of its 'families' must be to beat it when it first sees the hero, 'radius' how far its boom carries (senses.sound_map). Per family: 'seat_name' (what its seat is called), 'seat' (pieces laid in each seat: 'at' centre, ring, cluster, wall, stand, open, patch or doorway, 'count' [min, max]), 'about' (marks laid elsewhere on the floor: 'where' doorway, corridor_run, scatter or rooms), 'traps' (weights on the kinds in the 'trap_kinds' table), 'room' (the special room it leans to, or null), 'stash' (what it keeps in its seat: 'coin' a share of the floor's income as economy.roll_share, 'treasure' {chance, pieces, kinds}, 'gear', 'food', 'scrolls' [min, max], 'bed' a fixture under the coin), 'named' (Observe on one of its marks at tier 1, Recognise), 'warn' (Observe at tier 2, Forewarned: where its traps lie), 'trap_words' (its traps in a few words: the Hunter tier's text and Observe), 'hunter_line' (said the first time on a floor that the Hunter tier shows one of its traps), 'bestiary' (the family's page, 'On Their Floors'), 'journal' (the Journal note the first time the hero reads one of its marks). 'trap_kinds': 'type' is the trap's working in Game._check_floor_trap (pit, arrow, alarm, acid, teleport, fire, sleep_gas, bear_trap, squeaky_board, rust, polymorph, or any other with an 'effect'), 'name' what it is called, 'look' what Observe says of it once found, 'message' when it springs, 'damage' dice against a 60-point health bar (floor_curve.hazard), 'effect' and 'effect_turns' a status through the saving throw, 'art' the picture (assets/tiles/env/<art>.png) and 'tint' a colour laid over it.",
+  "rules": {
+    "seats": [1, 2],
+    "seat_min_inner": 12,
+    "seat_always_peopled": true,
+    "hold_share": 0.25,
+    "room_lean": 0.6,
+    "traps": [1, 2],
+    "approach": 0.5,
+    "approach_radius": 2,
+    "gong": {
+      "fixture": "alarm_gong",
+      "families": ["goblinkin"],
+      "reach": 8,
+      "radius": 24,
+      "line": "{The} beats the camp's gong, and its boom rolls away through the halls!",
+      "line_unseen": "Somewhere a gong booms, again and again, and feet come running.",
+      "silence": "You catch the gong before it can swing, wrap it in a bedroll and lay it face down in the dirt. It will not wake the camp now.",
+      "rung": "The gong has been beaten already, and the camp is roused."
+    }
+  },
+  "families": {
+    "goblinkin": {
+      "seat_name": "a war camp",
+      "seat": [
+        {"id": "campfire", "at": "centre"},
+        {"id": "cook_pot", "at": "stand"},
+        {"id": "banner_goblin", "at": "stand"},
+        {"id": "alarm_gong", "at": "stand"},
+        {"id": "bedroll", "at": "ring", "count": [2, 3]},
+        {"id": "broken_pot", "at": "cluster", "count": [2, 3]}
+      ],
+      "about": [],
+      "traps": {"goblin_snare": 2, "goblin_tripwire": 1.5, "goblin_arrow": 1},
+      "room": "barracks",
+      "stash": {"coin": [0.08, 0.2], "gear": [1, 1]},
+      "named": "It is the mark of goblins and orcs, who have made their war camp on this floor.",
+      "warn": "Goblins guard a camp with snares, tripwires and arrow traps at the ways in, and a gong to rouse the camp. Lift it down before they see you.",
+      "trap_words": "snares, tripwires and arrow traps",
+      "hunter_line": "Trap-Wise: you know the goblins' tricks, and their trap stands out to you as plain as day.",
+      "bestiary": "They make a war camp: a cookfire, bedrolls, a banner and an alarm gong. They lay snares, tripwires and arrow traps at the ways in, and keep a stash of stolen coin and gear.",
+      "journal": "Found a goblin war camp. Mind the snares, and the gong."
+    },
+    "mortals": {
+      "seat_name": "a bandits' camp",
+      "seat": [
+        {"id": "campfire", "at": "centre"},
+        {"id": "banner_bandit", "at": "stand"},
+        {"id": "gamblers_table", "at": "stand"},
+        {"id": "weapon_rack", "at": "stand"},
+        {"id": "bedroll", "at": "ring", "count": [2, 3]}
+      ],
+      "about": [],
+      "traps": {"mantrap": 2, "bell_wire": 1.5, "crossbow_trap": 1},
+      "room": "barracks",
+      "stash": {"coin": [0.08, 0.2], "treasure": {"chance": 0.5, "pieces": [1, 1], "kinds": ["jewellery", "coins"]}},
+      "named": "It is the mark of mortal foes, bandits and worse, who have made their camp on this floor.",
+      "warn": "Bandits set mantraps, bell wires and crossbow traps on the ways into their camp.",
+      "trap_words": "mantraps, bell wires and crossbow traps",
+      "hunter_line": "Steady Hand: you have walked into enough bandits' camps to know where they hide their iron.",
+      "bestiary": "They make a camp with a fire, a standard and a gaming table. They lay mantraps, bell wires and crossbow traps, and keep their takings in the camp.",
+      "journal": "Found a bandits' camp. Their takings are there."
+    },
+    "restless_dead": {
+      "seat_name": "a burial ground",
+      "seat": [
+        {"id": "open_grave", "at": "open", "count": [2, 3]},
+        {"id": "grave_marker", "at": "stand", "count": [1, 2]},
+        {"id": "bone_pile", "at": "cluster", "count": [2, 3]}
+      ],
+      "about": [
+        {"id": "open_grave", "where": "rooms", "rooms": [1, 2], "count": [1, 1]}
+      ],
+      "traps": {"grasping_hand": 2, "sunken_grave": 1},
+      "room": "graveyard",
+      "stash": {"coin": [0.02, 0.08], "treasure": {"chance": 0.6, "pieces": [1, 1], "kinds": ["jewellery", "coins"]}},
+      "named": "It is the mark of the restless dead, who climbed out of these graves.",
+      "warn": "Where the dead have risen, more of them wait under the floor: a hand may grip your ankle, or an old grave give way under you.",
+      "trap_words": "grasping hands and sunken graves",
+      "hunter_line": "Bonebreaker: you know where the dead lie shallow, and you step round the place.",
+      "bestiary": "They leave open graves, grave markers and bones where they rose. Dead hands wait under the floor to grip an ankle, and sunken graves give way. What they were buried wearing lies among the bones.",
+      "journal": "The dead rose here. Graves open, hands under the floor."
+    },
+    "ghosts": {
+      "seat_name": "a haunted room",
+      "seat": [
+        {"id": "memorial_stone", "at": "stand"},
+        {"id": "cold_candles", "at": "cluster", "count": [2, 3]},
+        {"id": "ghost_frost", "at": "open", "count": [2, 3]}
+      ],
+      "about": [
+        {"id": "ghost_frost", "where": "scatter", "count": [2, 4]}
+      ],
+      "traps": {"cold_spot": 2, "groaning_board": 1},
+      "room": "graveyard",
+      "stash": {"treasure": {"chance": 0.5, "pieces": [1, 1], "kinds": ["jewellery"]}},
+      "named": "It is the mark of ghosts and shades, who walk this floor.",
+      "warn": "Where the dead walk unseen there are cold spots that slow the living, and boards that groan to wake the floor.",
+      "trap_words": "cold spots and groaning boards",
+      "hunter_line": "Second Sight: you feel the cold gather on the stones before you tread on it.",
+      "bestiary": "They haunt a room with a memorial stone and candles that burn blue, and leave frost in the shape of footprints. Cold spots slow the living, and boards groan to wake the floor. A keepsake of the dead may lie by the stone.",
+      "journal": "A haunted room. Cold spots, blue candles."
+    },
+    "vampires_liches": {
+      "seat_name": "a crypt",
+      "seat": [
+        {"id": "banner_dead", "at": "stand"},
+        {"id": "hanging_chains", "at": "wall", "count": [1, 2]},
+        {"id": "candles", "at": "cluster", "count": [2, 2]},
+        {"id": "bone_pile", "at": "cluster", "count": [1, 2]}
+      ],
+      "about": [],
+      "traps": {"glyph_of_sleep": 2, "warding_glyph": 1},
+      "room": "library",
+      "stash": {"coin": [0.02, 0.08], "treasure": {"chance": 0.8, "pieces": [1, 1], "kinds": ["jewellery", "art"]}},
+      "named": "It is the mark of vampires and liches, who keep their crypt on this floor.",
+      "warn": "The undead masters ward their crypts with glyphs: one brings a deathly sleep, another shrieks to wake the floor.",
+      "trap_words": "glyphs of sleep and warding glyphs",
+      "hunter_line": "Hunter's Patience: you read the glyph drawn on the floor before you set foot on it.",
+      "bestiary": "They keep a crypt with a necromancer's standard, chains and candles. They ward it with glyphs of sleep and shrieking glyphs, and an old heirloom lies among their things.",
+      "journal": "Found a crypt. Glyphs on the floor. Watch your feet."
+    },
+    "demons": {
+      "seat_name": "a summoning place",
+      "seat": [
+        {"id": "bone_spire", "at": "stand"},
+        {"id": "brimstone", "at": "patch", "count": [2, 3]},
+        {"id": "smoke_vent", "at": "open", "count": [1, 2]}
+      ],
+      "about": [
+        {"id": "smoke_vent", "where": "scatter", "count": [1, 3]}
+      ],
+      "traps": {"fire_sigil": 2, "binding_circle": 1},
+      "room": "throne_room",
+      "stash": {"coin": [0.02, 0.08], "treasure": {"chance": 0.6, "pieces": [1, 1], "kinds": ["gem"]}},
+      "named": "It is the mark of demons and devils, who were called up on this floor.",
+      "warn": "Demons draw fire sigils and binding circles on the floors they hold, where the unwary will tread.",
+      "trap_words": "fire sigils and binding circles",
+      "hunter_line": "True Names: you know the shape of a demon's sigil, and you see it drawn on the floor.",
+      "bestiary": "They leave a summoning place of brimstone and fused bones, and smoke rises from the cracks. They draw fire sigils and binding circles on the floor, and keep a gem or two, the price of a soul.",
+      "journal": "Demons were called up here. Sigils on the floor."
+    },
+    "dragons": {
+      "seat_name": "a hoard",
+      "seat": [
+        {"id": "dragon_hoard", "at": "patch", "count": [3, 5]},
+        {"id": "slayer_bones", "at": "cluster", "count": [1, 2]},
+        {"id": "scorch_mark", "at": "open", "count": [1, 2]}
+      ],
+      "about": [
+        {"id": "scorch_mark", "where": "scatter", "count": [3, 6]}
+      ],
+      "traps": {"smouldering_crack": 2, "gold_pit": 1},
+      "room": "treasury",
+      "stash": {"coin": [0.2, 0.4], "treasure": {"chance": 1.0, "pieces": [1, 2], "kinds": ["gem", "jewellery", "art"]}, "bed": "dragon_hoard"},
+      "named": "It is the mark of a dragon, and the gold it lay on is its hoard.",
+      "warn": "A dragon's lair has cracks that breathe its heat, and coins heaped over pits to catch a thief.",
+      "trap_words": "smouldering cracks and gold-baited pits",
+      "hunter_line": "The Soft Belly: you know how a wyrm's lair is laid, and you see the trap in it.",
+      "bestiary": "A dragon lies on a hoard of coin and plate, among the burned bones of those who came for it, and scorches the floors about. Its lair has cracks that breathe its heat and pits baited with gold. The hoard is real.",
+      "journal": "A dragon's hoard. Burned bones round it."
+    },
+    "giants": {
+      "seat_name": "a giant's lair",
+      "seat": [
+        {"id": "banner_giant", "at": "stand"},
+        {"id": "boulders", "at": "stand", "count": [1, 2]},
+        {"id": "cook_pot", "at": "centre"},
+        {"id": "giant_bones", "at": "cluster", "count": [2, 3]}
+      ],
+      "about": [
+        {"id": "giant_bones", "where": "rooms", "rooms": [1, 1], "count": [1, 2]}
+      ],
+      "traps": {"giant_mantrap": 2, "pitfall": 1},
+      "room": "monster_den",
+      "stash": {"coin": [0.08, 0.2], "food": [1, 2]},
+      "named": "It is the mark of giants and trolls, who have their lair on this floor.",
+      "warn": "Giants set mantraps as wide as a cartwheel and dig pitfalls for men, as men dig them for beasts.",
+      "trap_words": "giant mantraps and pitfalls",
+      "hunter_line": "Fire and Dawn: you know a giant's trap by its size, and this one is not hidden from you.",
+      "bestiary": "They keep a lair with a standard of a whole tree, a cauldron, boulders to throw and the bones of oxen. They set great mantraps and dig pitfalls, and keep a sack of coin and food.",
+      "journal": "A giant's lair. Big traps, big bones."
+    },
+    "great_beasts": {
+      "seat_name": "a den",
+      "seat": [
+        {"id": "straw", "at": "open", "count": [2, 4]},
+        {"id": "gnawed_bones", "at": "cluster", "count": [2, 3]}
+      ],
+      "about": [
+        {"id": "gnawed_bones", "where": "rooms", "rooms": [1, 1], "count": [1, 2]}
+      ],
+      "traps": {"brittle_bones": 1},
+      "room": "monster_den",
+      "stash": {"coin": [0.08, 0.2], "treasure": {"chance": 0.3, "pieces": [1, 1], "kinds": ["jewellery", "coins"]}},
+      "named": "It is the mark of great beasts, who drag their kills back to a den on this floor.",
+      "warn": "A beast's den is strewn with dry bones that clatter underfoot and wake it.",
+      "trap_words": "beds of brittle bones",
+      "hunter_line": "Steady Hand: you know how a den is strewn, and where the dry bones lie.",
+      "bestiary": "They drag their kills back to a den of trampled straw and gnawed bones. Dry bones lie about it to clatter underfoot and wake them, and what their victims carried lies in the den.",
+      "journal": "A beast's den. Bones of the last ones who came."
+    },
+    "vermin": {
+      "seat_name": "a nest",
+      "seat": [
+        {"id": "web_strand", "at": "doorway", "count": [1, 2]},
+        {"id": "cobweb", "at": "wall", "count": [1, 2]},
+        {"id": "broken_pot", "at": "cluster", "count": [2, 3]},
+        {"id": "bone_pile", "at": "cluster", "count": [1, 1]}
+      ],
+      "about": [
+        {"id": "web_strand", "where": "doorway", "count": [2, 3]}
+      ],
+      "traps": {"hidden_web": 2, "spider_burrow": 1},
+      "room": "beehive",
+      "stash": {"coin": [0.015, 0.04], "treasure": {"chance": 0.3, "pieces": [1, 1], "kinds": ["coins", "jewellery"]}},
+      "named": "It is the mark of vermin and spiders, who nest on this floor.",
+      "warn": "Spiders string webs across the doorways and dig burrows with lids of silk, and rats gnaw what they find.",
+      "trap_words": "hidden webs and burrows",
+      "hunter_line": "Tremor-Sense: you feel the web quiver before you walk into it.",
+      "bestiary": "They nest among gnawed grain jars and bones, and string webs across the doorways that hold whoever walks into them. They hide more webs in the dark and dig burrows with lids of silk, and their nest hides a few coins and shiny things.",
+      "journal": "Vermin nest here. Webs across the doors."
+    },
+    "serpents": {
+      "seat_name": "a nest of serpents",
+      "seat": [
+        {"id": "reeds", "at": "open", "count": [2, 4]},
+        {"id": "snake_skin", "at": "cluster", "count": [2, 3]}
+      ],
+      "about": [
+        {"id": "snake_skin", "where": "rooms", "rooms": [1, 2], "count": [1, 1]}
+      ],
+      "traps": {"adders_nest": 2, "sucking_mud": 1},
+      "room": "swamp",
+      "stash": {"coin": [0.015, 0.04], "treasure": {"chance": 0.4, "pieces": [1, 1], "kinds": ["gem", "jewellery"]}},
+      "named": "It is the mark of serpents and swamp-kin, who nest on this floor.",
+      "warn": "Where serpents nest, an adder may lie coiled out of sight, and the floor turns to sucking mud.",
+      "trap_words": "adders' nests and sucking mud",
+      "hunter_line": "Mongoose: you see the coil in the shadow before it strikes.",
+      "bestiary": "They nest among reeds and shed skins. Adders lie coiled out of sight, the floor turns to sucking mud, and serpents keep what glitters.",
+      "journal": "Serpents nest here. Adders in the reeds."
+    },
+    "birds": {
+      "seat_name": "a roost",
+      "seat": [
+        {"id": "nest", "at": "open", "count": [2, 3]},
+        {"id": "bone_pile", "at": "cluster", "count": [1, 2]}
+      ],
+      "about": [],
+      "traps": {"loose_ledge": 1},
+      "room": "monster_den",
+      "stash": {"treasure": {"chance": 0.8, "pieces": [1, 1], "kinds": ["gem"]}},
+      "named": "It is the mark of birds and winged hunters, who roost on this floor.",
+      "warn": "Winged hunters roost on high ledges, and the stones they loosen fall on whoever passes beneath.",
+      "trap_words": "loose ledges",
+      "hunter_line": "Falconer's Eye: you see the loose stone on the ledge above before it falls.",
+      "bestiary": "They roost in great nests of sticks and bones. Stones they loosen from their ledges fall on whoever passes under, and they keep a bright stone in the nest, as the Roc did in the Valley of Diamonds.",
+      "journal": "A roost. Watch the ledges. A bright stone in the nest."
+    },
+    "gorgons": {
+      "seat_name": "a garden of statues",
+      "seat": [
+        {"id": "statue_shield", "at": "stand"},
+        {"id": "statue_kneel", "at": "stand"},
+        {"id": "statue_reach", "at": "stand"},
+        {"id": "statue_rubble", "at": "cluster", "count": [2, 3]}
+      ],
+      "about": [],
+      "traps": {"grey_dust": 1},
+      "room": "shrine",
+      "stash": {"gear": [1, 2]},
+      "named": "It is the mark of gorgons and basilisks: every statue here was once alive.",
+      "warn": "Grey dust lies where a basilisk has passed, and it stiffens the legs of whoever treads in it.",
+      "trap_words": "drifts of grey dust",
+      "hunter_line": "Perseus' Shield: you see the grey dust on the floor and step round it.",
+      "bestiary": "They leave a garden of statues that were once heroes, and the heroes' gear lies at their feet. Grey dust lies where a basilisk passed, and it stiffens the legs.",
+      "journal": "A garden of statues. Their gear lies at their feet."
+    },
+    "shapeshifters": {
+      "seat_name": "a lair",
+      "seat": [
+        {"id": "torn_bedroll", "at": "ring", "count": [1, 2]},
+        {"id": "gnawed_bones", "at": "cluster", "count": [2, 3]},
+        {"id": "straw", "at": "open", "count": [1, 2]}
+      ],
+      "about": [],
+      "traps": {"fox_fire": 2, "snare": 1},
+      "room": "monster_den",
+      "stash": {"coin": [0.08, 0.2], "treasure": {"chance": 0.3, "pieces": [1, 1], "kinds": ["jewellery"]}},
+      "named": "It is the mark of shapeshifters, who drag travellers back to their lair on this floor.",
+      "warn": "Shapeshifters lead the unwary astray with fox-fire, and set snares like the hunters they once were.",
+      "trap_words": "fox-fires and snares",
+      "hunter_line": "Silvered: you know a fox-fire for what it is, and you do not follow it.",
+      "bestiary": "They drag travellers back to a lair of torn bedrolls and gnawed bones. Fox-fire leads the unwary astray, and they set snares. What the travellers carried lies in the lair.",
+      "journal": "A shapeshifter's lair. Torn packs, gnawed bones."
+    },
+    "constructs": {
+      "seat_name": "a maker's workshop",
+      "seat": [
+        {"id": "alchemist_bench", "at": "stand"},
+        {"id": "gears", "at": "cluster", "count": [2, 3]},
+        {"id": "gears", "at": "open", "count": [1, 2]}
+      ],
+      "about": [],
+      "traps": {"dart_plate": 2, "warding_plate": 1, "trapdoor": 1},
+      "room": "treasury",
+      "stash": {"coin": [0.08, 0.2], "treasure": {"chance": 0.6, "pieces": [1, 1], "kinds": ["art", "gem"]}},
+      "named": "It is the mark of golems and constructs: here they were made, and here they guard.",
+      "warn": "Constructs guard with plates that loose darts, plates that wake the guardians, and trapdoors.",
+      "trap_words": "dart plates, warding plates and trapdoors",
+      "hunter_line": "Find the Seam: you see the seam of the plate set into the floor.",
+      "bestiary": "They are made in a workshop strewn with gears and stone dust, and they guard what they were made to guard. Dart plates, warding plates and trapdoors lie on the ways.",
+      "journal": "A maker's workshop. Plates set in the floor."
+    },
+    "elementals": {
+      "seat_name": "a place where the elements meet",
+      "seat": [
+        {"id": "crystal_cluster", "at": "stand", "count": [1, 2]},
+        {"id": "ember_crack", "at": "open", "count": [1, 2]},
+        {"id": "snow_drift", "at": "open", "count": [1, 2]}
+      ],
+      "about": [
+        {"id": "ember_crack", "where": "scatter", "count": [1, 2]},
+        {"id": "snow_drift", "where": "scatter", "count": [1, 2]}
+      ],
+      "traps": {"fire_crack": 1, "flood_crack": 1, "whirlwind": 1, "sinkhole": 1},
+      "room": null,
+      "stash": {"treasure": {"chance": 1.0, "pieces": [1, 1], "kinds": ["gem"]}},
+      "named": "It is the mark of elementals: fire, ice and stone meet here as they meet nowhere else.",
+      "warn": "Where elementals are, the floor itself may burst into flame, flood, whirl you away or open under you.",
+      "trap_words": "fire cracks, floods, whirlwinds and sinkholes",
+      "hunter_line": "Opposing Element: you see the element gathering in the floor before it breaks loose.",
+      "bestiary": "They leave crystals, glowing cracks and drifts of snow side by side. The floor bursts into fire, floods, whirls or opens under the unwary, and crystals grow where they gather.",
+      "journal": "The elements meet here. The floor is not to be trusted."
+    },
+    "oozes": {
+      "seat_name": "a sump",
+      "seat": [
+        {"id": "slime_trail", "at": "patch", "count": [3, 5]},
+        {"id": "picked_bones", "at": "cluster", "count": [2, 3]}
+      ],
+      "about": [
+        {"id": "slime_trail", "where": "corridor_run", "count": [1, 2], "run": [3, 5]}
+      ],
+      "traps": {"ooze_puddle": 2, "sticky_jelly": 1},
+      "room": null,
+      "stash": {"coin": [0.015, 0.04], "gear": [1, 1]},
+      "named": "It is the mark of oozes and slimes, which slide about this floor.",
+      "warn": "Oozes leave slime that slows whoever walks in it, puddles that eat at boots, and jelly that holds feet fast.",
+      "trap_words": "ooze puddles and sticky jelly",
+      "hunter_line": "Strike True: you see the gleam of the puddle before you step in it.",
+      "bestiary": "They leave slime trails that slow the living, and bones picked perfectly clean. Puddles of ooze eat at boots and jelly holds feet fast, and what they could not digest lies in their sump.",
+      "journal": "Oozes here. Slime trails, clean bones."
+    },
+    "aberrations": {
+      "seat_name": "a lair of strange things",
+      "seat": [
+        {"id": "cage", "at": "stand", "count": [1, 2]},
+        {"id": "emptied_skulls", "at": "cluster", "count": [2, 3]},
+        {"id": "strange_glow", "at": "open", "count": [1, 2]}
+      ],
+      "about": [
+        {"id": "strange_glow", "where": "scatter", "count": [1, 2]}
+      ],
+      "traps": {"warp": 1, "fold": 1},
+      "room": "library",
+      "stash": {"scrolls": [1, 2]},
+      "named": "It is the mark of aberrations, things that have no shape a living thing should have.",
+      "warn": "Where aberrations dwell the world itself is bent: a warp may change what you carry, and a fold may carry you off.",
+      "trap_words": "warps and folds in the air",
+      "hunter_line": "Mimic-Sense: you see the air bend before you walk into the bend.",
+      "bestiary": "They keep cages for their thralls and leave skulls opened from above, and a light of no colour shines from the cracks. The world is bent where they dwell: warps change what you carry and folds carry you off. Forbidden writings lie in their lair.",
+      "journal": "Strange things lair here. Cages, emptied skulls."
+    },
+    "fair_folk": {
+      "seat_name": "a fairy court",
+      "seat": [
+        {"id": "banner_fae", "at": "stand"},
+        {"id": "fairy_lights", "at": "cluster", "count": [2, 3]},
+        {"id": "roots", "at": "open", "count": [1, 2]}
+      ],
+      "about": [
+        {"id": "fairy_lights", "where": "rooms", "rooms": [1, 1], "count": [1, 1]}
+      ],
+      "traps": {"fairy_ring_sleep": 1, "fairy_ring_away": 1},
+      "room": "throne_room",
+      "stash": {"coin": [0.08, 0.2]},
+      "named": "It is the mark of the Fair Folk, who hold their court on this floor.",
+      "warn": "The Fair Folk grow rings of toadstools, and whoever steps into one sleeps, or is carried away.",
+      "trap_words": "fairy rings",
+      "hunter_line": "Cold Iron: you know a fairy ring when you see one, and you do not step inside.",
+      "bestiary": "They hold a court under a silver-green pennant, and little lights burn there with no candle under them. Their fairy rings put the unwary to sleep or carry them off, and fairy gold lies in the court.",
+      "journal": "A fairy court. Never step into a ring."
+    },
+    "plants": {
+      "seat_name": "an overgrown room",
+      "seat": [
+        {"id": "strangler_vine", "at": "patch", "count": [2, 4]},
+        {"id": "puffball", "at": "open", "count": [1, 2]},
+        {"id": "roots", "at": "open", "count": [1, 2]},
+        {"id": "ivy", "at": "wall", "count": [1, 2]}
+      ],
+      "about": [
+        {"id": "puffball", "where": "rooms", "rooms": [1, 2], "count": [1, 1]}
+      ],
+      "traps": {"sleep_puffball": 2, "strangling_root": 1},
+      "room": "swamp",
+      "stash": {"food": [2, 3]},
+      "named": "It is the mark of plants and fungi, which have overgrown this floor.",
+      "warn": "Where plants and fungi have taken a floor, puffballs burst under the foot, vines hold, and roots whip up out of the stone.",
+      "trap_words": "sleeping puffballs and strangling roots",
+      "hunter_line": "Herbalist: you know the puffball in the shadow for what it is.",
+      "bestiary": "They overgrow a room with vines, roots and ivy, and puffballs that burst into stinging spores. More puffballs hide in the dark to put the unwary to sleep, and roots whip up to bind them. Good things to eat grow among them.",
+      "journal": "Overgrown room. Puffballs and vines."
+    }
+  },
+  "trap_kinds": {
+    "goblin_snare": {"type": "snare", "name": "snare", "look": "A noose of cord lies hidden in the dirt, pegged down to catch a foot.", "message": "A noose of cord jerks tight round your ankle!", "damage": "0", "damage_type": "none", "effect": "immobilized", "effect_turns": [1, 2], "art": "trap_snare", "color": [170, 140, 90]},
+    "goblin_tripwire": {"type": "alarm", "name": "tripwire", "look": "A cord is strung low across the way, hung with stolen bells and bones to wake the camp.", "message": "Your foot catches a cord hung with bells and bones, and they clatter like a fall of crockery!", "damage": "0", "damage_type": "none", "art": "trap_alarm", "color": [200, 50, 50]},
+    "goblin_arrow": {"type": "arrow", "name": "arrow trap", "look": "A tripwire runs to a crossbow hidden in a crack of the wall.", "message": "A crossbow hidden in the wall looses its bolt at you!", "damage": "1d6+2", "damage_type": "pierce", "art": "trap_arrow", "color": [180, 140, 80]},
+    "mantrap": {"type": "bear_trap", "name": "mantrap", "look": "The iron jaws of a poacher's mantrap lie open under a scatter of straw.", "message": "Iron jaws hidden under straw snap shut on your leg!", "damage": "1d4", "damage_type": "physical", "art": "trap_bear_trap", "color": [160, 160, 160]},
+    "bell_wire": {"type": "alarm", "name": "bell wire", "look": "A wire is strung across the way, hung with little bells.", "message": "You catch a wire strung with little bells, and they ring out down the passage!", "damage": "0", "damage_type": "none", "art": "trap_alarm", "color": [200, 50, 50]},
+    "crossbow_trap": {"type": "arrow", "name": "crossbow trap", "look": "A cord runs from a loose flagstone to a crossbow wedged in the wall.", "message": "A crossbow wedged in the wall looses its bolt at you!", "damage": "1d6+2", "damage_type": "pierce", "art": "trap_arrow", "color": [180, 140, 80]},
+    "grasping_hand": {"type": "grasping_hand", "name": "grasping hand", "look": "The earth here is loose and freshly turned, and something lies close under it.", "message": "A dead hand bursts up out of the earth and grips your ankle!", "damage": "0", "damage_type": "none", "effect": "immobilized", "effect_turns": [1, 2], "art": "grave", "color": [140, 120, 90]},
+    "sunken_grave": {"type": "pit", "name": "sunken grave", "look": "An old grave lies under the floor here, and the flagstones over it sag.", "message": "The floor gives way, and you fall into an old grave!", "damage": "2d6", "damage_type": "physical", "art": "trap_pit", "color": [150, 75, 0]},
+    "cold_spot": {"type": "cold_spot", "name": "cold spot", "look": "The air here is as cold as a grave, and frost lies on the stones although nothing else is frozen.", "message": "A cold like the grave's seizes you as you pass, and your limbs go slow and heavy!", "damage": "0", "damage_type": "none", "effect": "slowed", "effect_turns": [2, 3], "art": "trap_sleep_gas", "tint": [150, 190, 255], "color": [150, 190, 255]},
+    "groaning_board": {"type": "squeaky_board", "name": "groaning board", "look": "A floorboard here groans like a man in pain whenever anything treads on it.", "message": "A floorboard groans under you like a man in pain, and the whole floor hears it!", "damage": "0", "damage_type": "none", "art": "trap_squeaky_board", "color": [180, 140, 60]},
+    "glyph_of_sleep": {"type": "sleep_gas", "name": "glyph of sleep", "look": "A glyph is drawn in ash upon the floor, and it brings a deathly sleep on whoever treads on it.", "message": "A glyph flares under your foot, and a deathly sleep comes over you!", "damage": "0", "damage_type": "none", "art": "trap_sleep_gas", "color": [150, 200, 150]},
+    "warding_glyph": {"type": "alarm", "name": "warding glyph", "look": "A glyph is drawn in ash upon the floor, set to cry out when anything living treads on it.", "message": "A glyph flares under your foot and shrieks in a voice like a dying man's!", "damage": "0", "damage_type": "none", "art": "trap_alarm", "color": [200, 50, 50]},
+    "fire_sigil": {"type": "fire", "name": "fire sigil", "look": "A sigil is burned into the floor, and it waits for a foot to wake its fire.", "message": "A sigil flares under your feet, and fire leaps up out of it!", "damage": "2d4+2", "damage_type": "fire", "art": "trap_fire", "color": [255, 100, 30]},
+    "binding_circle": {"type": "binding_circle", "name": "binding circle", "look": "A circle is drawn here in old blood, and it holds fast whatever steps inside it.", "message": "You step into a circle drawn in blood, and it holds your feet fast!", "damage": "0", "damage_type": "none", "effect": "immobilized", "effect_turns": [1, 2], "art": "trap_teleport", "tint": [255, 110, 110], "color": [200, 40, 40]},
+    "smouldering_crack": {"type": "fire", "name": "smouldering crack", "look": "A crack in the floor breathes out heat from the wyrm's lair below.", "message": "The crack under your foot breathes out the wyrm's heat!", "damage": "2d4+2", "damage_type": "fire", "art": "trap_fire", "color": [255, 100, 30]},
+    "gold_pit": {"type": "pit", "name": "gold-baited pit", "look": "Coins are heaped here over a pit, to catch a thief.", "message": "Coins slide away under your feet into a pit, and you go with them!", "damage": "2d6", "damage_type": "physical", "art": "trap_pit", "color": [200, 170, 60]},
+    "giant_mantrap": {"type": "bear_trap", "name": "giant's mantrap", "look": "The iron jaws of a giant's mantrap lie open here, as wide as a cartwheel.", "message": "Iron jaws as wide as a cartwheel snap shut on your leg!", "damage": "2d4", "damage_type": "physical", "art": "trap_bear_trap", "color": [160, 160, 160]},
+    "pitfall": {"type": "pit", "name": "pitfall", "look": "Hides and earth are laid over a pit here, the way giants dig them for men.", "message": "The floor here is only hides and earth laid over a pit, and you fall through!", "damage": "2d6", "damage_type": "physical", "art": "trap_pit", "color": [150, 75, 0]},
+    "brittle_bones": {"type": "squeaky_board", "name": "brittle bones", "look": "Dry bones lie strewn here, and they would crack and clatter under any foot.", "message": "Dry bones crack and clatter under your feet, loud enough to wake the den!", "damage": "0", "damage_type": "none", "art": "trap_squeaky_board", "color": [220, 210, 180]},
+    "hidden_web": {"type": "hidden_web", "name": "hidden web", "look": "A web is strung across the way, so fine that you would never see it in the dark.", "message": "You walk into a web strung across the dark, and it holds you fast!", "damage": "0", "damage_type": "none", "effect": "immobilized", "effect_turns": [1, 2], "art": "fixtures/cobweb", "color": [200, 200, 210]},
+    "spider_burrow": {"type": "pit", "name": "spider's burrow", "look": "A lid of silk and earth covers a spider's burrow here.", "message": "A lid of silk and earth gives way under you, into a spider's burrow!", "damage": "2d6", "damage_type": "physical", "art": "trap_pit", "color": [150, 75, 0]},
+    "adders_nest": {"type": "adders_nest", "name": "adder's nest", "look": "An adder lies coiled in a hollow here, out of sight of anyone who does not look for it.", "message": "A snake coiled out of sight strikes at your leg!", "damage": "1d4", "damage_type": "pierce", "effect": "poisoned", "effect_turns": [3, 5], "art": "fixtures/snake_skin", "color": [120, 160, 80]},
+    "sucking_mud": {"type": "sucking_mud", "name": "sucking mud", "look": "The floor here is soft, sucking mud under a crust of dry earth.", "message": "Your foot sinks into sucking mud, and you drag it out slowly!", "damage": "0", "damage_type": "none", "effect": "slowed", "effect_turns": [2, 3], "art": "trap_acid", "tint": [170, 120, 80], "color": [120, 90, 60]},
+    "loose_ledge": {"type": "loose_ledge", "name": "loose ledge", "look": "A stone sits loose on a high roost above, ready to fall on whoever passes under.", "message": "A stone dropped from a high roost strikes you!", "damage": "2d4", "damage_type": "physical", "art": "fixtures/rubble", "color": [150, 140, 120]},
+    "grey_dust": {"type": "grey_dust", "name": "grey dust", "look": "Grey dust lies here where a basilisk passed, and it stiffens the legs of whoever treads in it.", "message": "Grey dust puffs up round your feet, and your legs stiffen like stone!", "damage": "0", "damage_type": "none", "effect": "slowed", "effect_turns": [2, 3], "art": "fixtures/ash_drift", "color": [170, 170, 170]},
+    "fox_fire": {"type": "teleport", "name": "fox-fire", "look": "A pale fox-fire dances here, and whoever follows it is led astray.", "message": "A pale fox-fire dances ahead, and you follow it without meaning to and find yourself elsewhere!", "damage": "0", "damage_type": "none", "art": "trap_teleport", "tint": [255, 210, 140], "color": [255, 200, 120]},
+    "snare": {"type": "snare", "name": "snare", "look": "A noose of cord lies hidden here, pegged down to catch a foot.", "message": "A noose of cord jerks tight round your ankle!", "damage": "0", "damage_type": "none", "effect": "immobilized", "effect_turns": [1, 2], "art": "trap_snare", "color": [170, 140, 90]},
+    "dart_plate": {"type": "arrow", "name": "dart plate", "look": "A plate is set into the floor here, and a row of holes in the wall waits for it.", "message": "A plate sinks under your foot, and darts fly from holes in the wall!", "damage": "1d6+2", "damage_type": "pierce", "art": "trap_arrow", "color": [180, 140, 80]},
+    "warding_plate": {"type": "alarm", "name": "warding plate", "look": "A plate is set into the floor here, and it wakes the guardians when it is trodden on.", "message": "A plate clicks under your foot, and somewhere a great bell tolls to wake the guardians!", "damage": "0", "damage_type": "none", "art": "trap_alarm", "color": [200, 50, 50]},
+    "trapdoor": {"type": "pit", "name": "trapdoor", "look": "A stone trapdoor is set into the floor here, balanced to tip.", "message": "A stone trapdoor tips open under you!", "damage": "2d6", "damage_type": "physical", "art": "trap_pit", "color": [150, 75, 0]},
+    "fire_crack": {"type": "fire", "name": "fire crack", "look": "A crack in the floor glows, and fire waits beneath it.", "message": "Fire bursts up out of a crack beneath you!", "damage": "2d4+2", "damage_type": "fire", "art": "trap_fire", "color": [255, 100, 30]},
+    "flood_crack": {"type": "rust", "name": "flood crack", "look": "A crack in the floor is wet, and water presses up beneath it.", "message": "Water bursts up out of a crack in the floor and drenches you!", "damage": "0", "damage_type": "none", "art": "trap_rust", "color": [80, 130, 200]},
+    "whirlwind": {"type": "teleport", "name": "whirlwind", "look": "The dust here turns in a little circle, though no wind blows.", "message": "A whirlwind lifts you off your feet and sets you down elsewhere!", "damage": "0", "damage_type": "none", "art": "trap_teleport", "color": [100, 100, 220]},
+    "sinkhole": {"type": "pit", "name": "sinkhole", "look": "The floor here has sunk a little, and the earth beneath it is hollow.", "message": "The earth opens under you!", "damage": "2d6", "damage_type": "physical", "art": "trap_pit", "color": [150, 75, 0]},
+    "warp": {"type": "polymorph", "name": "warp in the world", "look": "The air here bends like the air over a fire, though it is cold.", "message": "The air folds round you, and what you carry is not quite what it was!", "damage": "0", "damage_type": "none", "art": "trap_polymorph", "color": [200, 50, 200]},
+    "fold": {"type": "teleport", "name": "fold in the air", "look": "The air here is folded on itself, and whoever steps into it comes out somewhere else.", "message": "You step into a fold of the air and come out of it somewhere else!", "damage": "0", "damage_type": "none", "art": "trap_teleport", "color": [100, 100, 220]},
+    "ooze_puddle": {"type": "acid", "name": "ooze puddle", "look": "A puddle of ooze lies here, and it eats at whatever it touches.", "message": "You step in a puddle of ooze, and it eats at your boots!", "damage": "2d4", "damage_type": "acid", "art": "trap_acid", "color": [100, 200, 50]},
+    "sticky_jelly": {"type": "sticky_jelly", "name": "sticky jelly", "look": "A clear jelly lies over the floor here, and it holds fast whatever treads in it.", "message": "Your feet sink into a slick of jelly and stick fast!", "damage": "0", "damage_type": "none", "effect": "immobilized", "effect_turns": [1, 2], "art": "trap_acid", "tint": [140, 210, 255], "color": [140, 210, 255]},
+    "sleep_puffball": {"type": "sleep_gas", "name": "puffball", "look": "A puffball hides here in the shadow, and its spores bring sleep.", "message": "A puffball bursts under your foot in a cloud of drowsy spores!", "damage": "0", "damage_type": "none", "art": "trap_sleep_gas", "color": [150, 200, 150]},
+    "strangling_root": {"type": "strangling_root", "name": "strangling root", "look": "A root lies coiled just under the earth here, ready to whip up and bind.", "message": "A root whips up out of the floor and binds your ankle!", "damage": "0", "damage_type": "none", "effect": "immobilized", "effect_turns": [1, 2], "art": "fixtures/roots", "color": [140, 110, 70]},
+    "fairy_ring_sleep": {"type": "sleep_gas", "name": "fairy ring", "look": "A ring of pale toadstools grows here, and nobody who knows the old tales would step inside it.", "message": "You step into a ring of toadstools, and music you cannot hear with your ears lulls you to sleep!", "damage": "0", "damage_type": "none", "art": "trap_teleport", "tint": [200, 255, 200], "color": [200, 230, 200]},
+    "fairy_ring_away": {"type": "teleport", "name": "fairy ring", "look": "A ring of pale toadstools grows here, and nobody who knows the old tales would step inside it.", "message": "You step into a ring of toadstools, and the world turns once about you and sets you down elsewhere!", "damage": "0", "damage_type": "none", "art": "trap_teleport", "tint": [200, 255, 200], "color": [200, 230, 200]}
+  },
+  "base_trap_looks": {
+    "_doc": "What Observe says of an ordinary floor trap once it is found (dungeon.TRAP_TYPES, the kobolds' snares and caltrops in data/packs.json).",
+    "pit": "The floor here is a lid over a pit.",
+    "arrow": "A pressure plate here is linked to an arrow slit in the wall.",
+    "alarm": "A pressure plate here is wired to an alarm.",
+    "acid": "A nozzle in the floor here sprays acid on whoever treads on it.",
+    "teleport": "Runes are carved into the floor here, and they carry whoever treads on them elsewhere.",
+    "fire": "A grate in the floor here hides a jet of flame.",
+    "sleep_gas": "A vent in the floor here breathes out sleeping gas.",
+    "bear_trap": "The iron jaws of a bear trap lie open here.",
+    "squeaky_board": "A board here squeals loudly when it is trodden on.",
+    "rust": "A pipe in the ceiling here sprays water that rusts iron.",
+    "polymorph": "Strange energies hang over the floor here, and they change what you carry.",
+    "snare": "A noose of cord lies hidden here, pegged down to catch a foot.",
+    "caltrop": "Iron caltrops lie scattered here, points up."
+  }
+}

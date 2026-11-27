@@ -90,6 +90,7 @@ SCOPED_DYNAMIC = {
              'src/black_knight.py:_black_knight_events': 'black_knight.json draw chronicles (data)',
              'src/game_families.py:_family_news': ('monster_families.json tier_chronicle, '
                                                    'circle and loremaster chronicles (data)')},
+    'note': {'src/game_clan_marks.py:_clan_observe_lines': 'clan_marks.json journal (data)'},
 }
 
 # Data keys that hold a Journal line without "chronicle" in their name.

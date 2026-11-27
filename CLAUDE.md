@@ -111,6 +111,8 @@ src/
   decor.py            - The five domains (themes) and the fixture layer: what stands in a floor
   hazards.py          - Domain hazards (data), trap lean, kin weights and the floor's resident clan
   game_hazards.py     - HazardsMixin: hazards at work on the hero and the monsters; fire vents breathe
+  clan_marks.py       - Clan Marks (pure): the floor's clan leaves its seat, signs, traps of its own make and stash; Observe by tier, the Hunter tier shows its traps, the war camp's gong
+  game_clan_marks.py  - ClanMarksMixin: the Hunter reveal each turn, Observe lines, lifting the gong down, the QA key Shift+X
   game_lore_fixtures.py - LoreFixturesMixin: Worth a Closer Look, one question at a lore fixture (D)
   false_stairs.py     - Hellmouth mimics that pose as the down stair
   splitting.py        - Creatures that split when struck the wrong way
@@ -265,6 +267,7 @@ data/
   lights.json       - Carried lights and the Light spell: status sight, spell turns, the oil, lines, card and HUD words
   gear_rules.json   - Armour and ring rules: thresholds, donning turns, load tiers, the light / heavy trade
   packs.json        - Packs: the hunt's numbers, the lore packs and their tricks, the herds that do not hunt as one
+  clan_marks.json   - Clan Marks: each family's seat, signs, traps of its own make, room, stash and Observe lines; the trap kinds
   monster_ai.json   - Monster behaviour (AI-1, AI-3): healers, summoners, breath, morale... casters, holds, auras, home ground, kits, the coward, the lurker: numbers and lines
   minds.json        - The Tactical Mind: which kinds think and how (cunning, soldier, trickster, caster), lines, Bestiary sentences, the captains' orders, each missile's reach and the archers' lanes
   traders.json      - The named traders: stock, services, stall counters, the smiths' inlays and linings

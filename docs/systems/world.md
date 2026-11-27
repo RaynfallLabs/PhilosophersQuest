@@ -217,7 +217,8 @@ How they fire:
 
 **Clans.**
 - `populate_floor` rolls the floor's resident family once (`dungeon.clan`). The `clans` settings: 60% of floors get one, chosen among families with at least 4 eligible kinds, with the domain's kin first. The clan weighs 3 times more.
-- Its `clan_lines` entry is a clue, never the family's name ("Shed skins in every corner."). `LevelManager.generate` keeps it as `dungeon.clan_sign` once the floor is peopled and the clan holds at least a quarter of it. `FamilyMixin._family_arrival` says it on the first visit, unless the hero is Forewarned (tier 2) of that family, whose own line names it (2026-11-12).
+- Its `clan_lines` entry is a clue, never the family's name ("Shed skins in every corner."). `LevelManager.generate` keeps it as `dungeon.clan_sign` once the floor is peopled and the clan holds at least a quarter of it (`clan_marks.judge_hold`, which also sets `dungeon.clan_holds`). `FamilyMixin._family_arrival` says it on the first visit, unless the hero is Forewarned (tier 2) of that family, whose own line names it (2026-11-12).
+- A clan that holds its floor leaves its marks on it: §3.13.
 - Arrival lines are said on the first visit only (G4): `dungeon._atmosphere_said`.
 
 Tests: `tests/test_hazards.py`.
@@ -286,6 +287,36 @@ Tests: `tests/test_rooms_and_lore.py`.
 - Fenrir, at three rage stacks: a lit brazier gutters out and has to be lit again.
 
 Tests: `tests/test_boss_floors.py`.
+
+### 3.13 Clan Marks (2026-11-27)
+Brandon, play-testing 3.7.0: "does a level with them on it at generation actually add more traps? opportunity to make the dungeon feel more alive." Before this a clan only weighed the spawn pool and named itself on arrival. Now the family that holds a floor leaves marks on it that the hero can see, read and learn. Data: `data/clan_marks.json`; the pure side `src/clan_marks.py`; the Game's side `src/game_clan_marks.py` (`ClanMarksMixin`). Every number is lore, never the floor number.
+
+**The seat.**
+- `populate_floor` picks one or two of the bigger rooms as the clan's seat (`clan_marks.pick_seats`, `rules.seats`, at least `seat_min_inner` free tiles, never the arrival room or a stair's room), kept as `dungeon.clan_seats`.
+- A seat rolls its room like any other room, but from the clan's own kinds (`seat_pool`), and the first seat is never empty (`seat_always_peopled`). Who is there changes, not how many.
+- No other special room, and no war-band, takes a seat (`spawn_items`, `war_bands._band_room`).
+- When the floor makes a special room, it is the clan's own (`room`: goblins and bandits a barracks, the dead and ghosts a graveyard, a dragon or a maker's constructs a treasury, beasts, giants, birds and shapeshifters a den, the Fair Folk and demons a throne room, serpents and plants a swamp, vermin a beehive, gorgons a shrine, vampires and aberrations a library; elementals and oozes none) with chance `room_lean` (0.6), if the floor's depth allows that room, and it is set in a seat (`lean_room`, `free_seat`). A clan's den draws its extras from the clan (`_spawn_monster_den_extras`).
+
+**Holding the floor.**
+- Once the floor is peopled, `clan_marks.judge_hold` sets `dungeon.clan_holds` when the clan is at least `hold_share` (a quarter) of the creatures, the arrival line's own rule (audit G6). Only then are the marks laid. With the seats, about half the floors that roll a clan are held (about three in ten of all ordinary floors); before the seats it was about a third.
+
+**The marks** (`clan_marks.lay`, called by `decor.dress_floor` after the special rooms and the band's camp and before the lore fixtures and the domain's dressing; the seat is then left to the clan, as a camp is, through `decor._skip_rooms`):
+- **Signs in the seat** (`seat`: `at` centre, ring, cluster, wall, stand, open, patch or doorway) and **about the floor** (`about`: doorways, corridor runs, scattered marks, other rooms), on the fixture and hazard layers. Every sign is recorded in `dungeon.clan_marks` ({pos: family}). Three are new hazards (`data/hazards.json`): `web_strand` (held a turn, with a save), `slime_trail` (slowed 2-3), `puffball` (blinded 2-3). A hazard's `spares` lists the families it never catches: a spider walks its own web, an ooze its slime, a plant its vines, a demon its brimstone.
+- **Traps of their own make** (`traps`, weights on `trap_kinds`): `rules.traps` (1-2) hidden traps on top of the floor's own roll, the `approach` share of them within `approach_radius` of a way into a seat, the rest anywhere (never in the arrival room or beside a stair). Each carries `made_by` (its family), `clan_trap` (its kind), its own `name` and `look`, and the picture it reuses (`art`, `tint`).
+- **The stash** (`stash`) in the first seat: coin as a share of the floor's income (`economy.roll_share`, as a lair's), treasure of the family's kinds, ordinary gear, food or writings; a dragon's coin lies on its `bed` (the hoard).
+- **The war camp's gong** (`rules.gong`): a goblin within `reach` of a gong still hanging that first sees the hero (`senses.notice`, after `alarm.shout`) beats it, and every goblin and orc the boom reaches (`senses.sound_map`, `radius` 24) is roused to him. Once. Walking into the gong lifts it down first (`_clan_mark_bump`, one turn).
+- Pictures: every mark reuses art the game already has. A fixture or a trap names it (`art`, a path under `assets/tiles/env`) and may lay a colour over it (`tint`, drawn by `Renderer._get_env_sprite`).
+
+**What study pays.**
+- **Recognise** (tier 1): Observe (O) on a mark names the family (`named`); on a found trap, who set it.
+- **Forewarned** (tier 2): Observe on a mark says what traps the family sets and where (`warn`).
+- **Hunter** (tier 4): each family's Hunter ability has a `clan_traps` part (`family_edges.PRIMITIVES`), so its traps show as they come into sight (`clan_marks.reveal_in_sight`, each turn after `_family_turn`), with the family's `hunter_line` the first time on a floor. Goblinkin's Trap-Wise keeps its save bonus and its "no ambush" part and now shows their snares, tripwires and arrow traps, a kobold pack's snares and caltrops included (`packs.lay_trap` keeps the layer's family).
+- A clan's trap or sign meets the hero's ward against its family as a blow of theirs would (`clan_marks.maker`, `source=` in `_check_floor_trap` and `_hazard_hit_hero`): Grave-Salt against a grasping hand, Antivenom against an adder's nest, Coat Turned Inside Out against a fairy ring.
+- The Bestiary's family page says what the family leaves on a floor ("On Their Floors", `bestiary`) from Recognise on. The first time the hero reads a family's mark, the Journal keeps its `journal` note.
+
+**Elsewhere.** The help screen's Monsters and Their Ways page has a section, "The floor's clan". The census (`tools/balance/tier_census.py`) counts the families that can hold a floor in each tier ("Clan marks (families holding floors)"). The simulator does not model floor traps or hazards, so it is unchanged. QA: Shift+X (`_qa_clan_marks`) builds the floor again held by the next family with marks (those that can hold a floor this deep first) and shows the map; Shift+F raises the hero's tier in a family. Capture scenes: `clan_*` in `tools/ui/capture.py`.
+
+Tests: `tests/test_clan_marks.py`.
 
 ### 3.8 Fountains, graves, thrones (interactive tiles)
 `FOUNTAIN`, `GRAVE`, `THRONE`, `ALTAR` are all walkable and transparent. They're placed either by the generic altar/fountain passes above, or by special-room spawns (§4.4 — `graveyard` paints `GRAVE` tiles, `throne_room` paints a single `THRONE`), or by scripted quest hooks (see §7 and [quests_mysteries](quests_mysteries.md)).
@@ -464,7 +495,7 @@ A **side floor** is reached by an easter egg (or a scene) and left by its own po
 | rust           | 0          | Rusts equipped rustables                        |
 | polymorph      | 0          | Polymorphs the player                           |
 
-Kobolds lay two more kinds of their own (`data/packs.json` `traps.kinds`; [monsters](monsters.md) "Packs"): round a kobold den as the floor is peopled, and as a kobold backs away from the hero. They are never among the floor's random traps.
+Kobolds lay two more kinds of their own (`data/packs.json` `traps.kinds`; [monsters](monsters.md) "Packs"): round a kobold den as the floor is peopled, and as a kobold backs away from the hero. They are never among the floor's random traps. A clan that holds a floor lays one or two traps of its own make on top (§3.13: snares, fairy rings, fire sigils, webs...), each with its own name and look.
 
 | Type     | Damage     | Side effect                                         |
 |----------|------------|-----------------------------------------------------|
@@ -487,6 +518,9 @@ Traps start hidden. They are revealed by:
 - The `Search` action, which `_search_adjacent_traps` scans and flips `revealed=True`.
 - `_try_disarm_trap` (AI escalator-chain quiz) — chain ≥ 3 rewires the trap to be safe for the player (`safe_for_player=True`); chain < 3 fires it.
 - The Ethereal Unicorn pet's passive `trap`-detect scan — see [pets.md](pets.md) §3.4.
+- The Hunter tier of the family that made it (`made_by`): it shows as soon as it comes into sight (§3.13).
+
+Observe (O) on a found trap says what it is and does (a clan's trap its own `look`, a plain one `base_trap_looks` in `data/clan_marks.json`) and, at Recognise of its maker's family, who set it.
 
 ---
 

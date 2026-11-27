@@ -1,5 +1,5 @@
 {
-  "_doc": "Fixtures: things that stand in or on a tile without changing what the tile is (src/decor.py; Dungeon Alive 2026-11-12). The picture is assets/tiles/env/fixtures/<id>.png, drawn over the tile; without one, a blocking fixture is drawn as a plain block in 'color' and a decal is not drawn. 'layer': floor (a flat decal on a walkable tile), stand (an object on a floor tile), wall (hung on or cut into a wall tile). 'blocks': nothing can walk through it. 'opaque': it blocks sight like a pillar. 'look': what Observe (O) says. 'name': what a bump says stands in the way. 'spent_look': what Observe says once a lore fixture is spent, when it differs. 'sealed_look': the same, for a vent that the prayer did shut (drawn as <id>_sealed.png). 'flat': a mark lying flat on the floor (a scorch, a crack, ash, snow, leaves): it may lie anywhere, out in a room or in a corridor. Every other loose floor piece is an object, and objects lie against a wall, in a small group (src/decor.py _place_cluster; Brandon's play-test 2026-11-12: \"big empty rooms with random stuff on the floor\").",
+  "_doc": "Fixtures: things that stand in or on a tile without changing what the tile is (src/decor.py; Dungeon Alive 2026-11-12). The picture is assets/tiles/env/fixtures/<id>.png, drawn over the tile; without one, a blocking fixture is drawn as a plain block in 'color' and a decal is not drawn. 'layer': floor (a flat decal on a walkable tile), stand (an object on a floor tile), wall (hung on or cut into a wall tile). 'blocks': nothing can walk through it. 'opaque': it blocks sight like a pillar. 'look': what Observe (O) says. 'name': what a bump says stands in the way. 'spent_look': what Observe says once a lore fixture is spent, when it differs. 'sealed_look': the same, for a vent that the prayer did shut (drawn as <id>_sealed.png). 'flat': a mark lying flat on the floor (a scorch, a crack, ash, snow, leaves): it may lie anywhere, out in a room or in a corridor. Every other loose floor piece is an object, and objects lie against a wall, in a small group (src/decor.py _place_cluster; Brandon's play-test 2026-11-12: \"big empty rooms with random stuff on the floor\"). 'art': the picture to draw instead of fixtures/<id>.png, as a path under assets/tiles/env (a Clan Mark reuses a picture the game already has: data/clan_marks.json); 'tint': a colour laid over the picture (src/renderer.py).",
   "fixtures": {
     "labrys_mark": {
       "name": "a double-axe carving",
@@ -829,6 +829,177 @@
       "name": "grapevine and ivy",
       "layer": "floor",
       "look": "Grapevine and ivy have grown up out of the stone in a moment and are moving still. Whatever walks through them is held, but they will not last."
+    },
+    "alarm_gong": {
+      "name": "a gong",
+      "layer": "stand",
+      "blocks": true,
+      "art": "fixtures/shield_wall",
+      "color": [
+        150,
+        110,
+        60
+      ],
+      "look": "A dented round shield hangs from a pole with a thighbone beside it to beat it with, for this is the camp's alarm. Walk into it to lift it down before anyone sees you.",
+      "spent_look": "The camp's gong hangs silent now."
+    },
+    "open_grave": {
+      "name": "an open grave",
+      "layer": "floor",
+      "art": "grave",
+      "look": "An old grave lies open, and its earth is thrown up from below, for whoever lay in it has climbed out."
+    },
+    "cold_candles": {
+      "name": "candles",
+      "layer": "floor",
+      "art": "fixtures/candles",
+      "tint": [
+        150,
+        180,
+        255
+      ],
+      "look": "Candles burn here with a blue flame that gives no warmth, and no living hand lit them."
+    },
+    "ghost_frost": {
+      "name": "frost",
+      "layer": "floor",
+      "flat": true,
+      "art": "fixtures/snow_drift",
+      "tint": [
+        185,
+        205,
+        255
+      ],
+      "look": "Frost lies on the stones in the shape of footprints, though the air is not cold enough to freeze anything."
+    },
+    "dragon_hoard": {
+      "name": "a bed of gold",
+      "layer": "floor",
+      "flat": true,
+      "art": "themes/deep/hoard",
+      "look": "Coins and broken plate lie heaped into a bed, pressed flat where something huge has lain on them. Most of it is fused to the stone by the heat, but not all of it."
+    },
+    "boulders": {
+      "name": "boulders",
+      "layer": "stand",
+      "blocks": true,
+      "art": "fixtures/rubble",
+      "color": [
+        120,
+        110,
+        100
+      ],
+      "look": "Boulders lie heaped against the wall, each too heavy for any man to lift, for a giant gathers such stones to throw."
+    },
+    "giant_bones": {
+      "name": "huge bones",
+      "layer": "floor",
+      "art": "fixtures/bone_pile",
+      "look": "These are the bones of oxen, cracked open for the marrow by a hand far bigger than yours."
+    },
+    "gnawed_bones": {
+      "name": "gnawed bones",
+      "layer": "floor",
+      "art": "fixtures/bone_pile",
+      "look": "Bones lie here gnawed and cracked, and among them is a man's skull, for something big drags its kills back here to eat."
+    },
+    "web_strand": {
+      "name": "a web",
+      "layer": "floor",
+      "art": "fixtures/cobweb",
+      "look": "Strands of web as thick as rope are strung low across the way. Whatever walks into them is held fast a moment, though a spider walks them freely."
+    },
+    "nest": {
+      "name": "a nest",
+      "layer": "floor",
+      "flat": true,
+      "art": "fixtures/straw",
+      "look": "Sticks, straw and bones are woven into a great nest, and something with talons has nested here."
+    },
+    "torn_bedroll": {
+      "name": "a torn bedroll",
+      "layer": "floor",
+      "art": "fixtures/bedroll",
+      "look": "A traveller's bedroll and pack lie here, clawed open, and the traveller is nowhere to be seen."
+    },
+    "gears": {
+      "name": "gears",
+      "layer": "floor",
+      "art": "fixtures/rubble",
+      "tint": [
+        215,
+        170,
+        95
+      ],
+      "look": "Bronze gears and pins lie scattered among stone dust, the leavings of things that were made and not born."
+    },
+    "picked_bones": {
+      "name": "clean bones",
+      "layer": "floor",
+      "art": "fixtures/bone_pile",
+      "tint": [
+        235,
+        245,
+        235
+      ],
+      "look": "Bones lie here picked perfectly clean and white, for an ooze took everything else."
+    },
+    "slime_trail": {
+      "name": "slime",
+      "layer": "floor",
+      "flat": true,
+      "art": "fixtures/honey_drip",
+      "tint": [
+        140,
+        235,
+        110
+      ],
+      "look": "A trail of grey-green slime glistens on the stone. It clings to the feet, so that whatever walks through it goes slowly for a while, though an ooze slides along it freely."
+    },
+    "emptied_skulls": {
+      "name": "skulls",
+      "layer": "floor",
+      "art": "fixtures/bone_pile",
+      "tint": [
+        215,
+        195,
+        235
+      ],
+      "look": "Skulls lie here, and each one was opened neatly at the crown and emptied."
+    },
+    "strange_glow": {
+      "name": "a strange glow",
+      "layer": "floor",
+      "flat": true,
+      "art": "fixtures/glow_fissure",
+      "tint": [
+        190,
+        120,
+        255
+      ],
+      "look": "A crack in the stone glows with a light of no colour you have a name for."
+    },
+    "fairy_lights": {
+      "name": "little lights",
+      "layer": "floor",
+      "art": "fixtures/candles",
+      "tint": [
+        210,
+        255,
+        210
+      ],
+      "look": "Little lights burn here with no candle under them, and they drift away when you come near."
+    },
+    "puffball": {
+      "name": "a puffball",
+      "layer": "floor",
+      "art": "fixtures/ash_drift",
+      "tint": [
+        235,
+        225,
+        140
+      ],
+      "look": "A swollen puffball as big as a man's head sits on the stone. Tread on it and it bursts in a cloud of spores that sting the eyes, though plants and fungi pass it unharmed."
     }
   }
 }

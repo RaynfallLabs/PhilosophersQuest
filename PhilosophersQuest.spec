@@ -41,6 +41,7 @@ added_files = [
     ('data/domains.json',           'data'),   # the five domains (decor.py)
     ('data/fixtures.json',          'data'),   # fixtures (decor.py)
     ('data/hazards.json',           'data'),   # domain hazards (hazards.py)
+    ('data/clan_marks.json',        'data'),   # Clan Marks: the floor's clan's signs, traps, stash (clan_marks.py)
     ('data/room_dressing.json',     'data'),   # special-room furniture (decor.py)
     ('data/lore_fixtures.json',     'data'),   # lore fixtures (game_lore_fixtures.py)
     ('data/war_bands.json',         'data'),   # war-bands (war_bands.py)

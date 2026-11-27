@@ -261,6 +261,9 @@ def _skip_rooms(dungeon) -> list:
     band_room = _band_room_of(dungeon)
     if band_room is not None:
         out.append(band_room)
+    # The holding clan's seat, where its own signs stand (src/clan_marks.py).
+    import clan_marks
+    out += clan_marks.sign_rooms(dungeon)
     return [r for r in out if r is not None]
 
 
@@ -1149,13 +1152,18 @@ def dress_floor(dungeon, level: int, monsters=(), items=(), rng=None) -> int:
         return 0
     decor = dom.get('decor') or {}
     taken = _taken_tiles(dungeon, monsters, items)
-    skip = {id(r) for r in _skip_rooms(dungeon)}
     before = _reachable_count(dungeon)
     placed_blocks = []
     # A seal demon's floor: the red wax across the stair (slice 6, E0).
     place_barrier(dungeon)
     n = furnish_special_rooms(dungeon, taken, placed_blocks, rng)
     n += furnish_band_camp(dungeon, taken, placed_blocks, rng)
+    # The clan that holds the floor leaves its marks (src/clan_marks.py): its
+    # signs in its seat and about the floor, its traps and its stash. Its
+    # seat is then left to it, as a band's camp is (_skip_rooms).
+    import clan_marks
+    n += clan_marks.lay(dungeon, level, monsters, items, taken, placed_blocks, rng)
+    skip = {id(r) for r in _skip_rooms(dungeon)}
     n += place_lore_fixtures(dungeon, level, taken, placed_blocks, rng)
     rooms = [r for r in dungeon.rooms if id(r) not in skip]
     for room in rooms:

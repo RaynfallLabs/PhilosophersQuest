@@ -69,6 +69,9 @@ PRIMITIVES = {
     'drain_heal_block': {},
     'stun_on_hit':     {'chain_min': int, 'turns': int},
     'sight_bonus':     {'amount': int},
+    # The traps this family makes on a floor it holds show to the hero as
+    # they come into sight (src/clan_marks.py, Clan Marks 2026-11-27).
+    'clan_traps':      {},
 }
 
 # Allowed values for the enumerated params.

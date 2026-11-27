@@ -1,5 +1,5 @@
 {
-  "_note": "The 'Monsters and Their Ways' page of the help screen (? then Tab three times). Same shape as how_quizzes_work.json. Keep it true to the code and data: src/breath.py, src/morale.py, src/life_drain.py, src/grave_rot.py, src/light_shy.py, src/gone_again.py, src/alarm.py, src/death_throes.py, src/relurk.py, src/shove.py, src/faction.py and src/summoning.py, src/action_gate.py and data/effects.json (what their effects stop), their numbers in data/monster_ai.json (monster behaviour, first wave, AI-1). Observe (O) shows a creature's own ways as its tells.",
+  "_note": "The 'Monsters and Their Ways' page of the help screen (? then Tab three times). Same shape as how_quizzes_work.json. Keep it true to the code and data: src/breath.py, src/morale.py, src/life_drain.py, src/grave_rot.py, src/light_shy.py, src/gone_again.py, src/alarm.py, src/death_throes.py, src/relurk.py, src/shove.py, src/faction.py and src/summoning.py, src/action_gate.py and data/effects.json (what their effects stop), their numbers in data/monster_ai.json (monster behaviour, first wave, AI-1). Observe (O) shows a creature's own ways as its tells. 'The floor's clan' is Clan Marks: src/clan_marks.py and data/clan_marks.json.",
   "title": "Monsters and Their Ways",
   "sections": [
     {
@@ -89,6 +89,14 @@
         ["Summoners", "A necromancer chants for a turn before his dead come. Strike him while he chants and the chant breaks."],
         ["Bursting", "A fire beetle or a plague zombie that swells or glows is about to burst. Step back, or finish it from afar."],
         ["Shoves", "A giant's or an ogre's blow can throw you back a step, and a clever giant throws you into what hurts. Keep your back to a wall."]
+      ]
+    },
+    {
+      "heading": "The floor's clan",
+      "paragraphs": [
+        "Many floors are held by one family of creatures, and a family that holds a floor leaves its marks on it. Goblins make a war camp with a cookfire, bedrolls and an alarm gong; the dead leave open graves; spiders string webs across the doorways; a dragon lies on its hoard, and so on for every family. Look at a mark (O) to see what it is and what it does.",
+        "The more you know of a family, the more its marks tell you. Once you can recognise the family, a mark names it. Once you are Forewarned of it, a mark tells you what traps the family sets and where. Once you are its Hunter, you see its traps as soon as they come into sight.",
+        "Every family sets traps of its own make on a floor it holds, most of them at the ways into its seat: snares and tripwires, fairy rings, fire sigils, webs and sunken graves. Its seat holds what it keeps, from stolen coin to a dragon's hoard. A goblin that sees you near its camp beats the gong and the whole camp comes, unless you walk into the gong first and lift it down."
       ]
     },
     {

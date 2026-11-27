@@ -472,6 +472,12 @@ class InputMixin:
                 # that tier earns its trait (philosophy_mastery.py).
                 self._qa_philosophy_tier()
                 return True
+            if uni == 'X' and getattr(self.player, 'qa_tools', False):
+                # Titivillus QA build: this floor built again, held by the
+                # next family that has Clan Marks (its seat, signs, traps and
+                # stash), the map shown (game_clan_marks._qa_clan_marks).
+                self._qa_clan_marks()
+                return True
             if uni == 'A' and getattr(self.player, 'qa_tools', False):
                 # Titivillus QA build: Dungeon Alive at a glance on this floor
                 # (its domain, clan, band, hazards and lore fixtures, the map

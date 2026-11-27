@@ -1,5 +1,5 @@
 {
-  "_doc": "Domain hazards (src/hazards.py, src/game_hazards.py; Dungeon Alive slice 3). A hazard is a fixture (data/fixtures.json) that does something, and you can see it before it does: Observe (O) says what it is and what it does. 'trigger' is 'step' (something walks onto it) or 'cycle' (a fire vent breathes every 'period' turns, glowing the turn before). 'chance' is per step; 'heavy' replaces it for a hero with a heavy pack. 'levitate' false means levitating does not help (an icicle falls from above). 'damage' dice are written against a 60-point health bar and taken as that share of the victim's own health (floor_curve.hazard / wound, never more than 30%). 'status' [name, min turns, max turns] is applied with a save when 'save' is true. 'mp' drains magic. 'pit' leaves a pit the hero must climb out of. 'once': the hazard is spent when it fires ('after' is the fixture left behind, or nothing). Lines: 'hero' when it gets the hero, 'monster' when it gets a creature the hero can see, 'seen' when a cycle hazard fires in sight, 'warn' the turn before. 'arrival': said on arrival on a floor that has it (D1: the danger is told at once).",
+  "_doc": "Domain hazards (src/hazards.py, src/game_hazards.py; Dungeon Alive slice 3). A hazard is a fixture (data/fixtures.json) that does something, and you can see it before it does: Observe (O) says what it is and what it does. 'trigger' is 'step' (something walks onto it) or 'cycle' (a fire vent breathes every 'period' turns, glowing the turn before). 'chance' is per step; 'heavy' replaces it for a hero with a heavy pack. 'levitate' false means levitating does not help (an icicle falls from above). 'damage' dice are written against a 60-point health bar and taken as that share of the victim's own health (floor_curve.hazard / wound, never more than 30%). 'status' [name, min turns, max turns] is applied with a save when 'save' is true. 'mp' drains magic. 'pit' leaves a pit the hero must climb out of. 'once': the hazard is spent when it fires ('after' is the fixture left behind, or nothing). Lines: 'hero' when it gets the hero, 'monster' when it gets a creature the hero can see, 'seen' when a cycle hazard fires in sight, 'warn' the turn before. 'arrival': said on arrival on a floor that has it (D1: the danger is told at once). 'spares': families whose creatures walk it freely (a spider on its web, an ooze in its slime, a demon in brimstone): a Clan Mark never catches its own clan (data/clan_marks.json).",
   "hazards": {
     "crumbling_floor": {
       "trigger": "step",
@@ -25,7 +25,10 @@
       "save": true,
       "hero": "Thorny vines whip round your legs and hold you fast!",
       "monster": "The vines snare {the}!",
-      "arrival": "Something green and thorny has grown across the floors here."
+      "arrival": "Something green and thorny has grown across the floors here.",
+      "spares": [
+        "plants"
+      ]
     },
     "fire_vent": {
       "trigger": "cycle",
@@ -82,7 +85,10 @@
       ],
       "hero": "Your feet sink into burning brimstone!",
       "monster": "{The} wades into burning brimstone!",
-      "arrival": "The reek of brimstone hangs over this floor."
+      "arrival": "The reek of brimstone hangs over this floor.",
+      "spares": [
+        "demons"
+      ]
     },
     "soul_sigil": {
       "trigger": "step",
@@ -105,6 +111,55 @@
       "hero": "The god's vines wind round your legs and hold you fast!",
       "monster": "The vines wind round {the} and hold {him} fast!",
       "arrival": "Vines and ivy have grown up out of the stone here."
+    },
+    "web_strand": {
+      "trigger": "step",
+      "chance": 1.0,
+      "status": [
+        "immobilized",
+        1,
+        1
+      ],
+      "save": true,
+      "once": true,
+      "after": "",
+      "spares": [
+        "vermin"
+      ],
+      "hero": "You walk into a strand of web as thick as a rope, and it holds you fast!",
+      "monster": "{The} blunders into the web and is held fast!"
+    },
+    "slime_trail": {
+      "trigger": "step",
+      "chance": 0.6,
+      "status": [
+        "slowed",
+        2,
+        3
+      ],
+      "save": true,
+      "spares": [
+        "oozes"
+      ],
+      "hero": "Your foot skids in slime that clings to your boots, and you go slowly!",
+      "monster": "{The} skids in the slime!"
+    },
+    "puffball": {
+      "trigger": "step",
+      "chance": 1.0,
+      "status": [
+        "blinded",
+        2,
+        3
+      ],
+      "save": true,
+      "once": true,
+      "after": "",
+      "spares": [
+        "plants"
+      ],
+      "hero": "A puffball bursts under your foot in a cloud of stinging spores, and your eyes stream so that you can hardly see!",
+      "monster": "A puffball bursts under {the} in a cloud of spores!"
     }
   }
 }

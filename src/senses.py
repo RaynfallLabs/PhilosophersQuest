@@ -812,6 +812,9 @@ def notice(m, player, dungeon, all_monsters, extra_occupied) -> bool:
             # A lookout shouts (src/alarm.py, AI-1): its side is roused.
             import alarm
             alarm.shout(m, all_monsters, player, dungeon)
+            # A war camp's gong, if one hangs near (src/clan_marks.py).
+            import clan_marks
+            clan_marks.beat_gong(m, all_monsters, player, dungeon)
         m._aware = True
         m._tracking = True
         m._sensed_by = how

@@ -94,7 +94,7 @@ Notation: "+4 saves vs X" applies when a member of this family inflicts X. "Chai
 ### Goblins and Orcs (Large)
 - **T2:** "Crude marks are scored upon the stair, for a goblin warband holds this floor."
 - **T3 Break Their Nerve:** when you kill one, every lesser goblin or orc that saw it may lose its nerve and flee for 4 turns.
-- **T4 Trap-Wise:** +4 saves vs their fear and bleeding, and their ambushers never catch you unawares.
+- **T4 Trap-Wise:** +4 saves vs their fear and bleeding, and their ambushers never catch you unawares. (2026-11-27, Clan Marks: and on a floor they hold, their snares, tripwires and arrow traps show as soon as they come into sight; every family's Hunter tier has the same part: docs/systems/world.md §3.13.)
 - **T5 Your Name Is Known:** lesser goblins and orcs flee from you on sight. By the time you earn this they are no threat, so it removes the tedium.
 
 ### Mortal Foes (Large)

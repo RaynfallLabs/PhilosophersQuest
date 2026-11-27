@@ -210,7 +210,13 @@ def test_every_fixture_and_theme_has_its_pictures():
     core tiles of every theme; a missing one would fall back, but none is
     missing."""
     env = os.path.join(ROOT, 'assets', 'tiles', 'env')
-    for fid in decor.fixture_defs():
+    for fid, defn in decor.fixture_defs().items():
+        # A Clan Mark reuses a picture the game already has ('art', a path
+        # under assets/tiles/env: data/clan_marks.json); it must be there.
+        art = defn.get('art')
+        if art:
+            assert os.path.exists(os.path.join(env, art + '.png')), (fid, art)
+            continue
         assert os.path.exists(os.path.join(env, 'fixtures', fid + '.png')), fid
     for d in decor.domains():
         theme = d.get('theme')

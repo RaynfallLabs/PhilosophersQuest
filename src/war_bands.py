@@ -112,10 +112,13 @@ def _band_room(dungeon, rng, monsters=()):
         return any(dungeon.tiles[y][x] == STAIRS_DOWN
                    for y in range(max(0, r.y), min(dungeon.height, r.y + r.height))
                    for x in range(max(0, r.x), min(dungeon.width, r.x + r.width)))
+    # Nor the floor's clan's seat (src/clan_marks.py): the clan lives there.
+    import clan_marks
+    seats = {id(r) for r in clan_marks.seat_rooms(dungeon)}
     rooms = [r for r in dungeon.rooms
              if r is not first and tuple(r.center) not in special
              and (r.width - 2) * (r.height - 2) >= 30 and not holds_protected(r)
-             and not holds_down_stair(r)]
+             and not holds_down_stair(r) and id(r) not in seats]
     if not rooms:
         return None
     rooms.sort(key=lambda r: -(r.width * r.height))
