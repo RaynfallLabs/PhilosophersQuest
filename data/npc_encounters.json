@@ -2509,7 +2509,8 @@
         "fight": {
           "monster_id": "bandit_kingpin"
         },
-        "outcome": "Rusk reaches for the axe at his belt, and while he is drawing it you strike through the coffle chain, with Theodoros to help you. The two sisters run off without a word, as well they may. The goatherd boy takes Rusk's hat, and Theodoros takes the boy's hand. \"I can read the signs upon the stair,\" he says, \"and we shall go up together, but look to yourself now, for Rusk is upon you.\"",
+        "fight_start": "standoff",
+        "outcome": "Rusk reaches for the axe at his belt, and while he is drawing it you strike through the coffle chain, with Theodoros to help you. The two sisters run off without a word, as well they may. The goatherd boy takes Rusk's hat, and Theodoros takes the boy's hand. \"I can read the signs upon the stair,\" he says, \"and we shall go up together, but look to yourself now, for Rusk has his axe out and is coming for you.\"",
         "deeds": [
           "saved.theodoros",
           "saved.rusk_captives",
@@ -3368,6 +3369,7 @@
           "fight": {
             "monster_id": "war_troll"
           },
+          "fight_start": "standoff",
           "deeds": [
             "met.lawrence"
           ],

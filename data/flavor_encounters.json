@@ -6688,10 +6688,6 @@
       },
       {
         "label": "Wake the old nurse and wrestle her",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 20
-        },
         "quiz": {
           "subject": "history",
           "tier": 3,
@@ -6702,6 +6698,10 @@
         },
         "pass": {
           "outcome": "She puts you down upon one knee, as gently as one sets down a parcel. \"Elli is Old Age,\" says the giant, \"and none overcomes her, but most do not last so long as you did.\"",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 20
+          },
           "reward": {
             "type": "stat",
             "stat": "WIS",
@@ -6711,6 +6711,10 @@
         },
         "fail": {
           "outcome": "She puts you down at once. \"Elli is Old Age,\" says the giant, \"and you will meet with her again.\"",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 20
+          },
           "chronicle": "Wrestled Old Age and lost at once."
         },
         "road": {
