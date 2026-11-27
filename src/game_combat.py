@@ -3582,6 +3582,11 @@ class CombatMixin:
             # "Something unseen" in its messages while the hero cannot see it.
             if getattr(m, 'invisible', False) or m.__dict__.get('_dark_hidden'):
                 m._unseen = unseen.unseen(m, self.player)
+            # A scene's foes squaring up, or caught unready (an encounter's
+            # fight_start, EncountersMixin._spawn_outcome_fight): no turn
+            # until the hero has had his.
+            if m.__dict__.get('_encounter_held_until', -1) >= self.turn_count:
+                continue
             # The Locust cult's charm: the swarms take the wearer for one of
             # their own and leave them alone until struck.
             if self._locust_calmed(m):

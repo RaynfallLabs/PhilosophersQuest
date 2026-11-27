@@ -8,6 +8,13 @@ content behaving exactly as before: every new field is absent, meaning off.
 One option is one outcome. An option without ``quiz`` is its own outcome
 object; an option with ``quiz`` has ``pass`` and ``fail`` outcome objects.
 
+An option's ``cost`` is a price the hero knowingly pays: it is quoted in the
+label and checked against the purse before the choice. What an outcome takes
+from the hero (a purse cut, a trap's toll) is its ``loss``: never quoted,
+never checked, taken when the outcome lands. A scene with more than one
+``truths`` reads the same in every truth; its branches differ by
+``by_truth``. An outcome's ``fight`` begins as its ``fight_start`` says.
+
 The full validator (karma rules P5-P12, stakes table, references, lint)
 lives in ``tools/encounters/validate.py``.
 """
@@ -144,15 +151,136 @@ def quiz_passed(spec: dict, result) -> bool:
 
 
 def option_branches(opt: dict) -> list:
-    """The outcome objects an option can lead to: itself, or pass and fail."""
+    """The outcome objects an option can lead to: itself, or pass and fail.
+    A branch that reads differently by the scene's truth (``by_truth``) is
+    followed by each truth's reading, a ``TruthVariant`` whose ``source`` is
+    the branch it was made from."""
     if is_quiz(opt):
         out = [b for b in (opt.get('pass'), opt.get('fail')) if isinstance(b, dict)]
         # A fail that reads by how many rounds were won (senet): each is an
         # outcome too.
         out += [b for _k, b in sorted((opt.get('fail_by_correct') or {}).items())
                 if isinstance(b, dict)]
-        return out
-    return [opt]
+    else:
+        out = [opt]
+    return out + [v for b in out for v in truth_variants(b)]
+
+
+# ---------------------------------------------------------------- truths
+#
+# A lure need not always be a lie (Brandon, 2026-11-27: "Path needs some real
+# review and work"). An encounter may hold more than one truth: the crying
+# girl's father is really hurt, or the men with clubs are waiting. The truth
+# is rolled once a run from the Road's seed and the encounter's tag, so it
+# holds across a save and a reload and when the hero walks away and comes
+# back. The scene and the menu read the same in every truth; only what
+# happens differs, and looking harder (the quiz) is how the hero tells.
+
+class TruthVariant(dict):
+    """One branch as it reads in one truth: the branch with that truth's
+    ``by_truth`` overrides laid over it. ``source`` is the branch it was made
+    from, ``truth`` the truth's name."""
+    __slots__ = ('source', 'truth')
+
+
+def truths_of(enc) -> dict:
+    """An encounter's truths as ``{name: weight}``, weights positive ints.
+    Empty for an encounter with one truth (every encounter but a lure)."""
+    raw = (enc or {}).get('truths') if isinstance(enc, dict) else None
+    if not isinstance(raw, dict):
+        return {}
+    out = {}
+    for name, w in raw.items():
+        try:
+            w = int(w)
+        except (TypeError, ValueError):
+            continue
+        if isinstance(name, str) and name and w > 0:
+            out[name] = w
+    return out
+
+
+def roll_truth(enc, seed) -> str | None:
+    """Which truth holds for this encounter in this run: a weighted draw on a
+    private generator keyed by the run's seed and the encounter's tag. Never
+    touches the shared ``random`` stream; the same seed and tag always give
+    the same truth. None for an encounter with one truth."""
+    weights = truths_of(enc)
+    if not weights:
+        return None
+    import random
+    import zlib
+    key = f"truth:{(enc or {}).get('tag', '')}".encode('utf-8')
+    rng = random.Random((int(seed or 0) ^ zlib.crc32(key)) & 0xFFFFFFFFFFFFFFFF)
+    names = sorted(weights)
+    r = rng.random() * sum(weights.values())
+    for name in names:
+        r -= weights[name]
+        if r < 0:
+            return name
+    return names[-1]
+
+
+def resolve_truth(branch, truth):
+    """The branch as it reads in ``truth``: its ``by_truth[truth]`` keys laid
+    over the rest (a key set to null is taken away). A branch with no reading
+    for that truth, or no truth at all, is returned as it is."""
+    if not isinstance(branch, dict):
+        return branch
+    over = (branch.get('by_truth') or {}).get(truth) if truth else None
+    if not isinstance(over, dict):
+        return branch
+    out = TruthVariant({k: v for k, v in branch.items() if k != 'by_truth'})
+    for k, v in over.items():
+        if v is None:
+            out.pop(k, None)
+        else:
+            out[k] = v
+    out.source = branch
+    out.truth = truth
+    return out
+
+
+def truth_variants(branch) -> list:
+    """Every truth's own reading of ``branch`` (those its ``by_truth`` names)."""
+    if not isinstance(branch, dict) or not isinstance(branch.get('by_truth'), dict):
+        return []
+    return [resolve_truth(branch, t) for t in sorted(branch['by_truth'])
+            if isinstance(branch['by_truth'].get(t), dict)]
+
+
+def source_branch(b):
+    """The branch a truth's reading was made from (the branch itself when it
+    is not a reading)."""
+    return getattr(b, 'source', None) or b
+
+
+# ---------------------------------------------------------------- fights
+#
+# How an outcome's fight begins (Brandon, 2026-11-27: seeing through the
+# crying girl's trap set three bandits on him who all struck before he could
+# move). The story says who has the jump on whom, and the fight starts so:
+#   ambush   - they are on the hero and strike first (the nearest tiles; the
+#              turn the scene closes on is theirs);
+#   standoff - they are in sight a few steps off and square up: no free blow
+#              either way, the hero moves first;
+#   caught   - the hero has the jump on them: a few steps off and unready,
+#              they lose the turn the scene closes on and the hero's first
+#              action too.
+FIGHT_STARTS = ('ambush', 'standoff', 'caught')
+DEFAULT_FIGHT_START = 'standoff'
+# Chebyshev distance from the hero each start places its foes at (best
+# first; the nearest free reachable tile outside it when none is free).
+FIGHT_START_RANGE = {'ambush': (1, 99), 'standoff': (3, 5), 'caught': (2, 3)}
+# Hero actions the foes wait out before their first turn: the scene's close
+# counts as one.
+FIGHT_START_HOLD = {'ambush': 0, 'standoff': 1, 'caught': 2}
+
+
+def fight_start(o) -> str:
+    """An outcome's ``fight_start``, or the default (a standoff)."""
+    s = (o or {}).get('fight_start') if isinstance(o, dict) else None
+    return s if s in FIGHT_STARTS else DEFAULT_FIGHT_START
 
 
 MAX_FIGHT_COUNT = 8      # one entry's count; a crowd bigger than this is a level

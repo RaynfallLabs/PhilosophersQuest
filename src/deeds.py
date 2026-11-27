@@ -48,6 +48,8 @@ CONDITION_KEYS = frozenset({
     'deeds_all', 'deeds_any', 'deeds_none', 'oath_status', 'karma_min', 'karma_max',
     'stat_min', 'items_any', 'items_none', 'tags_count_min', 'floor_min', 'floor_max',
     'any', 'worn_any', 'worn_none',
+    # The open scene's truth (encounter_schema.roll_truth): a name or a list.
+    'truth',
 })
 
 
@@ -445,7 +447,7 @@ def check(cond, ctx: dict) -> bool:
     condition is true.
 
     ``ctx = {"reg", "karma", "stats": {"WIS": 12, ...}, "floor", "deepest",
-    "items": set(ids)}``.
+    "items": set(ids), "truth": name of the open scene's truth or None}``.
     """
     if not cond:
         return True
@@ -506,6 +508,10 @@ def check(cond, ctx: dict) -> bool:
                 return False
         elif key == 'any':
             if not any(check(sub, ctx) for sub in val):
+                return False
+        elif key == 'truth':
+            wants = val if isinstance(val, (list, tuple)) else [val]
+            if ctx.get('truth') not in wants:
                 return False
         else:
             raise ValueError(f'unknown condition key: {key!r}')

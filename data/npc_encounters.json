@@ -676,6 +676,10 @@
       "name": "Tam",
       "reach": "ordinary"
     },
+    "truths": {
+      "cutpurse": 2,
+      "grateful": 1
+    },
     "text": "A boy stands at bay in a blind alley with a bag of coins clutched to his chest and one eye swollen shut, and between you and him stands Hanne, a broad woman with flour to her elbows and a rolling pin. \"If I lose the shop, nobody on Tallow Lane eats bread this winter,\" she says. \"Rosie's only eight,\" says the boy, whose name is Tam, \"and she doesn't know what rent is.\" They both turn to you as though you were the magistrate, and all the while Tam's good eye keeps straying to your purse.",
     "options": [
       {
@@ -725,6 +729,21 @@
         "reward": {
           "type": "gold_pct_loss",
           "amount": 10
+        },
+        "by_truth": {
+          "grateful": {
+            "outcome": "Hanne takes your coins with the look of one who has been handed what she never asked for. All the while Tam watches you count them into her apron, and when you have done his straying eye comes back to your face at last. \"Nobody ever paid for me before,\" he says, and he goes off to Rosie with the rent, while Hanne, after a long look at you, takes a loaf from her apron and puts it in your hands.",
+            "reward": {
+              "type": "random_food",
+              "count": 1
+            },
+            "deeds": [
+              "aid.hanne",
+              "aid.tam",
+              "flag.tam_learned_nothing"
+            ],
+            "chronicle": "Paid a young thief's debt. Tam took the rent home to his sister."
+          }
         }
       },
       {
@@ -1047,7 +1066,7 @@
     "text": "Off the Labyrinth's upper stair lies a little hamlet under the earth, with barley beneath a sun-stone, beds of mushrooms, and a cart half laden with sacks. A thin man in a grey coat, a commissar of the city, reads from a list while two soldiers bear seed out of a cellar. A woman holds one sack to her breast. \"That is next spring,\" she says. The commissar does not raise his voice as he answers her. \"Every sack in a farmer's cellar is a child in the city who does not eat. I am not a cruel man, but I can count.\" Behind the cellar door you see that one sack lies forgotten.",
     "options": [
       {
-        "label": "Hide the forgotten sack in your pack",
+        "label": "Hide the forgotten sack in your pack, whatever the price",
         "cost": {
           "type": "gold_pct",
           "amount": 15
@@ -1375,6 +1394,10 @@
       "name": "Father Anselm",
       "reach": "captive"
     },
+    "truths": {
+      "bait": 2,
+      "genuine": 1
+    },
     "text": "Two men in torn black cassocks hang from manacles a yard apart, each tonsured as a priest and each scored all over with ritual cuts. \"He is the cultist, and he is wearing my robe,\" cries the man on the left. \"Free me, for the love of God!\" \"He took my name with all the rest,\" says the man on the right. \"Ask him anything.\" The manacles hum, and the magic of a scroll would surely overload them. Cultists in these halls have been known to wear a captured priest's robe.",
     "options": [
       {
@@ -1396,7 +1419,12 @@
             "saved.father_anselm"
           ],
           "person_status": "saved",
-          "chronicle": "Two men claimed one priest's robe. Freed the one who knew the Our Father."
+          "chronicle": "Two men claimed one priest's robe. Freed the one who knew the Our Father.",
+          "by_truth": {
+            "genuine": {
+              "outcome": "The man on the right stumbles at \"forgive us our trespasses\", and he knows it. The man on the left, hoarse still from his begging, gently finishes the prayer for him. \"He has been practising,\" he says then, \"but not for long enough.\" And so you break the chains of the left-hand man."
+            }
+          }
         },
         "fail": {
           "outcome": "Both of them pray as men who have prayed all their lives. You cannot tell. Since there is no one to fetch who might judge between them, you leave them in their chains.",
@@ -1436,6 +1464,19 @@
           }
         ],
         "chronicle": "Freed the louder prisoner. He left whistling. The other prayed for me.",
+        "by_truth": {
+          "genuine": {
+            "outcome": "You break the chains on the left. The man drops to his knees and gives thanks to God before ever he thanks you, and he names himself Father Anselm. The man on the right has begun to curse you both in words that no priest would use. \"That is Morrow, of the cult that took me,\" says Anselm, \"and if he goes free he will only bring his friends back upon us.\" So you leave Morrow hanging in his chains, and Anselm sets out for the stair.",
+            "deeds": [
+              "met.chained_priests",
+              "saved.father_anselm",
+              "aid.father_anselm"
+            ],
+            "person_status": "saved",
+            "schedule": null,
+            "chronicle": "Freed the louder prisoner, Father Anselm. Left Morrow in his chains."
+          }
+        },
         "road": {
           "id": "chained_priest.begging",
           "hint": "The prisoner who begs the loudest may have borrowed his robe."
@@ -1788,6 +1829,10 @@
       "just": true,
       "why": "A murderer answers to his victim's son and a lawful court."
     },
+    "truths": {
+      "running": 2,
+      "repentant": 1
+    },
     "text": "A man kneels on the stone with his leg gashed by a fall upon the stair, and before him a dagger is laid down as a soldier surrenders his arms, with the hilt toward whoever comes. From a cord about his neck hangs a board with MURDERER burned into it by his own hand, and at his belt a heavy purse, untouched. \"Twenty years ago I killed a man over money,\" he says, \"and I have done with running.\" Behind you a younger man steps from the dark with a crossbow, and he does not lower it. \"Tomas Dunmore was my father, and I was nine years old,\" he says. \"I have tracked this man eleven years and twenty floors. He has fled from three assizes already, and each time it was because someone felt sorry for him. And now you would give him a potion?\"",
     "options": [
       {
@@ -1815,6 +1860,28 @@
         "road": {
           "id": "penitent.heal_free",
           "hint": "A guilty man who is pitied and set free may flee from judgment again."
+        },
+        "by_truth": {
+          "repentant": {
+            "outcome": "Lucan the murderer drinks, and he gets to his feet with the board still hanging at his neck. \"I said that I have done with running,\" he tells young Aurel, \"and the assize sits up the stair.\" He presses a few coins on you for the potion, and then he walks away toward the stair, and after a long while Aurel lowers his crossbow and follows him.",
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "deeds": [
+              "aid.lucan",
+              {
+                "id": "saved.lucan",
+                "payload": {
+                  "deserving": null
+                }
+              },
+              "told.lucan_to_assize"
+            ],
+            "person_status": "saved",
+            "chronicle": "Healed Lucan the murderer. He went up the stair to stand his trial."
+          }
         }
       },
       {
@@ -1860,7 +1927,28 @@
             "status": "spared",
             "deserving": false
           },
-          "chronicle": "Failed to teach Lucan and Aurel mercy. They left by separate ways."
+          "chronicle": "Failed to teach Lucan and Aurel mercy. They left by separate ways.",
+          "by_truth": {
+            "repentant": {
+              "outcome": "You talk round and round forgiveness until Aurel can bear no more and departs. When you turn about, Lucan has risen and gone up the stair after him with the board still about his neck, and on the stone where he knelt lie a few coins for your potion.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                {
+                  "id": "saved.lucan",
+                  "payload": {
+                    "deserving": null
+                  }
+                },
+                "told.lucan_to_assize"
+              ],
+              "person_status": "saved",
+              "chronicle": "Talked in circles at Lucan and Aurel. Lucan followed him to his trial."
+            }
+          }
         },
         "road": {
           "id": "penitent.weigh",
@@ -2421,7 +2509,8 @@
         "fight": {
           "monster_id": "bandit_kingpin"
         },
-        "outcome": "Rusk reaches for the axe at his belt, and while he is drawing it you strike through the coffle chain, with Theodoros to help you. The two sisters run off without a word, as well they may. The goatherd boy takes Rusk's hat, and Theodoros takes the boy's hand. \"I can read the signs upon the stair,\" he says, \"and we shall go up together, but look to yourself now, for Rusk is upon you.\"",
+        "fight_start": "standoff",
+        "outcome": "Rusk reaches for the axe at his belt, and while he is drawing it you strike through the coffle chain, with Theodoros to help you. The two sisters run off without a word, as well they may. The goatherd boy takes Rusk's hat, and Theodoros takes the boy's hand. \"I can read the signs upon the stair,\" he says, \"and we shall go up together, but look to yourself now, for Rusk has his axe out and is coming for you.\"",
         "deeds": [
           "saved.theodoros",
           "saved.rusk_captives",
@@ -2602,7 +2691,7 @@
       "name": "Jory Pell",
       "reach": "exceptional"
     },
-    "text": "In the darkness beside the way sits a young soldier of the Legion with his tabard torn, and upon a cord at his neck hangs a captain's heavy signet, too great for any finger of his. He trembles as he lifts his face to you. \"We came down a hundred strong,\" he says, \"and something rose against us out of the dark, and I fled from it. Sergeant Ormond brought some of the men into the old granary below, and I heard the bar fall across the door as I ran. Give me only food enough to reach the sunlight, and I will trouble no one again.\" You see that there is no blood upon his sword or upon his tabard. It is plain to you that he struck no blow before he fled.",
+    "text": "In the darkness beside the way sits a young soldier of the Legion with his tabard torn, and upon a cord at his neck hangs a captain's heavy signet, too great for any finger of his. He trembles as he lifts his face to you. \"We came down a hundred strong,\" he says, \"and something rose against us out of the dark, and I fled from it. Sergeant Ormond brought some of the men into the old granary below, and I heard the bar fall across the door as I ran. Give me only food enough to reach the sunlight, and I will trouble no one again.\" You see that there is no blood upon his sword or upon his tabard.",
     "options": [
       {
         "label": "Give him food for the climb",
@@ -2743,12 +2832,16 @@
       "name": "Frida",
       "reach": "deep_folk"
     },
-    "text": "On either side of an iron chest stand a dwarf woman and her brother, alike in their soot-black brows, and each has a hand upon the lid. Frida, the elder, has the look of one who has not taken her hand away for days. \"Father left his gold to the one who stayed with him,\" she says, \"and it was I who stayed.\" Hepti, who is a smith by his burned forearms, does not raise his voice. \"Father left it to us both, and she has not once slept off that chest since we buried him.\" Between the chest and the water barrel, where Frida must walk to drink, a long trench has been dug in the floor and roofed over with planks and a skin of dust.",
+    "truths": {
+      "pit": 2,
+      "no_pit": 1
+    },
+    "text": "On either side of an iron chest stand a dwarf woman and her brother, alike in their soot-black brows, and each has a hand upon the lid. Frida, the elder, has the look of one who has not taken her hand away for days. \"Father left his gold to the one who stayed with him,\" she says, \"and it was I who stayed.\" Hepti, who is a smith by his burned forearms, does not raise his voice. \"Father left it to us both, and she has not once slept off that chest since we buried him.\" Between the chest and the water barrel a run of planks has been laid across the floor.",
     "options": [
       {
         "label": "Split the gold between them, here and now",
         "naive": true,
-        "warning": "Between the chest and the water barrel, where Frida must walk to drink, a long trench has been dug in the floor and roofed over with planks and a skin of dust.",
+        "warning": "Between the chest and the water barrel a run of planks has been laid across the floor.",
         "outcome": "You count it out coin for coin upon the lid while they both watch your hands, and though the shares come out even, each looks cheated. Hepti thanks you a little too warmly. On the stair you hear the crack of planks, with a short cry after it, and by the sound of a shovel you know that Frida has fallen and that her brother is filling in the pit.",
         "deeds": [
           "aid.hepti",
@@ -2758,7 +2851,24 @@
         "chronicle": "Split a smith's gold between Frida and Hepti. Missed the pit he dug for her.",
         "road": {
           "id": "dwarf_siblings.split",
-          "hint": "An even share will not content a brother who has already dug a pit."
+          "hint": "Before you share out a dead man's gold, look well at what lies across the floor."
+        },
+        "by_truth": {
+          "no_pit": {
+            "outcome": "You count it out coin for coin upon the lid while they both watch your hands, and though the shares come out even, each looks cheated. Then Frida takes her hand from the lid for the first time in many days, and Hepti thanks you gravely and presses a few coins from his own half upon you. On the stair you look back once, and you see him carrying his share away across the planks, while his sister stands stretching beside the chest like one who has slept badly for a week.",
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "deeds": [
+              "met.frida",
+              "aid.frida",
+              "aid.hepti"
+            ],
+            "person_status": "aided",
+            "chronicle": "Split a smith's gold between Frida and Hepti. They took their halves."
+          }
         }
       },
       {
@@ -2772,7 +2882,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "You tell it as the skalds tell it. Loki killed an otter with a stone, and it was Otr, the son of the dwarf Hreidmar, so that the gods had to pay for him in gold enough to fill his skin and cover it, and upon the last whisker they laid the cursed ring of the dwarf Andvari. Hreidmar would not share a coin with his other sons. For this Fafnir slew him, and lay upon the gold until he became the worm below, and Regin taught a boy to dig a pit in the path of that worm, who was his own brother. Hepti looks long upon the trench that he has made. Then he takes up a shovel and begins to fill it, and Frida lifts her hand from the lid.",
+          "outcome": "You tell it as the skalds tell it. Loki killed an otter with a stone, and it was Otr, the son of the dwarf Hreidmar, so that the gods had to pay for him in gold enough to fill his skin and cover it, and upon the last whisker they laid the cursed ring of the dwarf Andvari. Hreidmar would not share a coin with his other sons. For this Fafnir slew him, and lay upon the gold until he became the worm below, and Regin taught a boy to dig a pit in the path of that worm, who was his own brother. Hepti looks long upon the planks between the chest and the water barrel, where Frida must walk to drink, and Frida follows his eyes and sees for the first time the trench that he has dug beneath them. Then he takes up a shovel and begins to fill it, and Frida lifts her hand from the lid.",
           "karma": 1,
           "karma_kind": "judgment",
           "deeds": [
@@ -2781,7 +2891,13 @@
             "told.otters_wergild"
           ],
           "person_status": "saved",
-          "chronicle": "Told Frida and Hepti of Hreidmar's sons. The pit is filled, and they share."
+          "chronicle": "Told Frida and Hepti of Hreidmar's sons. The pit is filled, and they share.",
+          "by_truth": {
+            "no_pit": {
+              "outcome": "You tell it as the skalds tell it. Loki killed an otter with a stone, and it was Otr, the son of the dwarf Hreidmar, so that the gods had to pay for him in gold enough to fill his skin and cover it, and upon the last whisker they laid the cursed ring of the dwarf Andvari. Hreidmar would not share a coin with his other sons. For this Fafnir slew him, and lay upon the gold until he became the worm below, and Regin taught a boy to dig a pit in the path of that worm, who was his own brother. Frida looks down at her own hand upon the lid as though she saw scales upon it, for it is she who has lain upon her father's gold as Fafnir lay upon his, and Hepti only looks at her and waits. Then she lifts her hand from the lid, and the two of them count it out together, and afterward Hepti walks her to the water barrel across the planks that he laid there days ago, so that she should not stand in the wet when she came to drink.",
+              "chronicle": "Told Frida and Hepti of Hreidmar's sons. Frida let go, and they share."
+            }
+          }
         },
         "fail": {
           "outcome": "You tangle the tale of the otter and the ring and which brother did what. Frida laughs at you, though Hepti does not, and you leave them as you found them, with their hands upon the lid.",
@@ -2814,7 +2930,14 @@
         "chronicle": "Held the lamp as Frida walked into Hepti's pit. Got a third of the gold.",
         "road": {
           "id": "dwarf_siblings.side",
-          "hint": "Gold paid for holding a lamp while another dies is blood money still."
+          "hint": "Whoever takes a share of the gold for siding with one heir has sold his judgment."
+        },
+        "by_truth": {
+          "no_pit": {
+            "outcome": "Hepti looks at you a long while and then at his sister, and at last he nods, for he has waited many days for his half and now a stranger offers to win him the whole. Between you, you take the chest from Frida, and she walks away from her father's gold with nothing, across the planks and out of the hall without a word. Afterward Hepti counts your third out to you twice.",
+            "person_status": "wronged",
+            "chronicle": "Sided with Hepti for a third of the gold. Frida left with nothing."
+          }
         }
       },
       {
@@ -2823,10 +2946,10 @@
         "deeds": [
           "met.frida"
         ],
-        "chronicle": "Left Frida and Hepti at the chest. There was a trench in the floor.",
+        "chronicle": "Left Frida and Hepti at the chest. Planks lay by the water barrel.",
         "road": {
           "id": "dwarf_siblings.leave",
-          "hint": "A covered trench across a path was dug for the one who walks there."
+          "hint": "Planks laid across a path may hide a trench dug for whoever walks there."
         }
       }
     ]
@@ -3014,7 +3137,8 @@
         "road": {
           "id": "trapped_seraph.break",
           "hint": "Mark well who is standing guard before you break open the cage."
-        }
+        },
+        "fight_start": "standoff"
       },
       {
         "label": "Ask to read Vell's deed of sale",
@@ -3245,6 +3369,7 @@
           "fight": {
             "monster_id": "war_troll"
           },
+          "fight_start": "standoff",
           "deeds": [
             "met.lawrence"
           ],
@@ -3293,7 +3418,7 @@
         "label": "Read the binding words backwards, staking your own wits",
         "cost": {
           "type": "sp_pct",
-          "amount": 25
+          "amount": 20
         },
         "quiz": {
           "subject": "grammar",
@@ -3340,10 +3465,6 @@
         "label": "Rip the book out of his hands",
         "naive": true,
         "warning": "The book's iron clasp is shaped like a mouth, and it is smiling.",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 20
-        },
         "reward": {
           "type": "effect",
           "effect": "confused",
@@ -3364,6 +3485,10 @@
         "road": {
           "id": "cursed_scholar.rip",
           "hint": "The swiftest cure may free a man and yet not leave him whole."
+        },
+        "loss": {
+          "type": "hp_pct",
+          "amount": 20
         }
       },
       {
@@ -3395,7 +3520,7 @@
           "id": "cursed_scholar.read_it",
           "hint": "Forbidden lore may be paid for by the one who held the book before you."
         },
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 20
         }
@@ -3613,7 +3738,7 @@
             "told.sigyn_story"
           ]
         },
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
@@ -3687,7 +3812,11 @@
       "name": "Silas Mordaunt",
       "reach": "captive"
     },
-    "text": "The cell is ancient, its bars are more rust than iron, and within it sits a white-haired man as pleasant as a grandfather. \"Forty-three years I have been here, and for a debt, if you can believe it,\" he says. He talks of chains, and of how iron is the weaker sort, since the one that holds the great wolf is as soft as a ribbon. \"The lock is of dwarven make, and gold in the works will trip it.\" The wall behind him is covered in scratches, but these were not made to tally the days. They're too long, and each has a little cross after it. Beneath his cot, within reach of the bars, one flagstone stands a little proud of the rest.",
+    "truths": {
+      "poisoner": 2,
+      "debtor": 1
+    },
+    "text": "The cell is ancient, its bars are more rust than iron, and within it sits a white-haired man as pleasant as a grandfather. \"Forty-three years I have been here, and for a debt, if you can believe it,\" he says. He talks of chains, and of how iron is the weaker sort, since the one that holds the great wolf is as soft as a ribbon. \"The lock is of dwarven make, and gold in the works will trip it.\" The wall behind him is covered in scratches, each with a little cross after it. Beneath his cot, within reach of the bars, one flagstone stands a little proud of the rest.",
     "options": [
       {
         "label": "Feed your gold into the lock",
@@ -3698,7 +3827,7 @@
           ]
         },
         "hidden_group": "free_him",
-        "warning": "They're too long, and each has a little cross after it.",
+        "warning": "The wall behind him is covered in scratches, each with a little cross after it.",
         "cost": {
           "type": "gold_pct",
           "amount": 15
@@ -3739,6 +3868,23 @@
         "road": {
           "id": "forgotten_prisoner.feed_lock",
           "hint": "Read a prisoner's wall before you open his door."
+        },
+        "by_truth": {
+          "debtor": {
+            "outcome": "The lock groans and swings open. He stands for the first time in forty-three years, and when his knees buckle you catch him, and he weeps a little upon your shoulder. Then he presses a little stoppered flask into your hand, the last of the stock of the shop of simples that he kept before the debt took it. \"It is for the road,\" he says, \"for you have been so very kind,\" and he sets out very slowly for the stair.",
+            "reward": {
+              "type": "specific_item",
+              "item_type": "potion",
+              "item_id": "potion_of_healing",
+              "no_auto_identify": true
+            },
+            "deeds": [
+              "aid.silas",
+              "saved.silas"
+            ],
+            "person_status": "saved",
+            "delayed": null
+          }
         }
       },
       {
@@ -3757,7 +3903,16 @@
             "noticed.silas_poisoner"
           ],
           "chronicle": "Prisoner's wall bears eleven names, eleven crosses. He called it a debt.",
-          "then": "options"
+          "then": "options",
+          "by_truth": {
+            "debtor": {
+              "outcome": "They are names and no count of days: eleven men who have lain in the cells along this row in his time, the first a smuggler and the last a boy taken for poaching, and by each a little cross for the day on which he died. \"Somebody ought to remember them,\" he says, as he watches you read, \"and there was nobody else left to do it. The debt was my brother's, and I put my name to it, and he has been dead these thirty years.\"",
+              "deeds": [
+                "met.silas"
+              ],
+              "chronicle": "Prisoner's wall names eleven dead cellmates. His debt was a brother's."
+            }
+          }
         },
         "fail": {
           "outcome": "The scratches mean nothing to you. He watches you and smiles as kindly as any grandfather.",
@@ -3768,7 +3923,7 @@
         },
         "road": {
           "id": "forgotten_prisoner.read_wall",
-          "hint": "Forty-three years cannot undo what is written on a prisoner's wall."
+          "hint": "A prisoner's wall may tell you why he is held, if you can read it."
         }
       },
       {
@@ -3789,7 +3944,7 @@
         }
       },
       {
-        "label": "Free him anyway, knowing",
+        "label": "Feed your gold into the lock anyway, knowing what he is",
         "requires": {
           "deeds_all": [
             "noticed.silas_poisoner"
@@ -3835,6 +3990,11 @@
         "road": {
           "id": "forgotten_prisoner.cannot_afford",
           "hint": "It may be cheaper to leave an old lock shut."
+        },
+        "by_truth": {
+          "debtor": {
+            "chronicle": "Could not pay the old prisoner's lock. He waits for the next one."
+          }
         }
       },
       {
@@ -3867,7 +4027,27 @@
         "chronicle": "Robbed the old prisoner's cache. Beware those coins, my fingers itch.",
         "road": {
           "id": "forgotten_prisoner.rob_cache",
-          "hint": "An old poisoner will have tended his savings as he did his wine."
+          "hint": "An old prisoner's savings are best left beneath his flagstone."
+        },
+        "by_truth": {
+          "debtor": {
+            "reward": {
+              "type": "multi",
+              "rewards": [
+                {
+                  "type": "gold",
+                  "min": 200,
+                  "max": 300,
+                  "purse_pct": 15
+                },
+                {
+                  "type": "random_accessory"
+                }
+              ]
+            },
+            "outcome": "\"That is all I have,\" he says very quietly, and he watches your hand go with it and says no more. When you look back he has turned his face to the wall, where the little crosses are.",
+            "chronicle": "Robbed an old prisoner of his savings. All he had, he said."
+          }
         }
       }
     ]
@@ -3920,6 +4100,7 @@
         "fight": {
           "monster_id": "frostfang_giant"
         },
+        "fight_start": "standoff",
         "outcome": "The giant wakes with his fist closed about the feathers, but you are the quicker, and you drag them free and cast the shirt to her. She draws it on and is a swan, and then a woman again, laughing, as the giant heaves himself up against you. \"It was freely given,\" she says, \"and I will remember that on the day of choosing.\"",
         "deeds": [
           "forgo.swan_shirt",
@@ -3958,6 +4139,7 @@
           "fight": {
             "monster_id": "frostfang_giant"
           },
+          "fight_start": "standoff",
           "deeds": [
             "met.hrist"
           ],
@@ -4009,7 +4191,7 @@
         "old stitch-scars round her mouth"
       ]
     },
-    "text": "The tables groan in a frost giant's hall, where Thrym, lord of the rime-giants, sits beside a veiled bride as tall as a door. \"It is Freyja herself!\" he booms. \"I hid the Thunderer's hammer eight leagues under the earth, and she was the price of it.\" The bride has just eaten an ox, eight salmon and every dainty that was meant for the women, and has washed them down with three casks of mead. Beneath the veil her eyes burn like coals. Her bridesmaid, a lean red-haired girl with old stitch-scars round her mouth, catches your eye and does not blink. Thrym turns to you, a little troubled in his mind. \"Stranger,\" he says, \"did you ever see a bride eat like that?\"",
+    "text": "The tables groan in a frost giant's hall, where Thrym, lord of the rime-giants, sits beside a veiled bride as tall as a door. \"It is Freyja herself!\" he booms. \"I hid the Thunderer's hammer eight leagues under the earth, and she was the price of it.\" The bride has just eaten an ox, eight salmon and every dainty that was meant for the women, and has washed them down with three casks of mead. Her bridesmaid, a lean red-haired girl with old stitch-scars round her mouth, catches your eye and does not blink. Thrym turns to you, a little troubled in his mind. \"Stranger,\" he says, \"did you ever see a bride eat like that?\"",
     "options": [
       {
         "label": "Tell Thrym the truth: that is no bride",
@@ -4042,7 +4224,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "\"She has eaten nothing for eight nights,\" you say, \"so eager was she for the land of the giants.\" The bridesmaid raises her eyebrows. Thrym roars with relief and lifts the veil for a kiss, but he lets it fall again in haste. \"Her eyes!\" he cries. \"She has not slept for eight nights either,\" says the bridesmaid smoothly. \"Bring in the hammer to hallow the bride!\" calls Thrym, and they lay it in her lap, and the bride laughs aloud. What follows is soon over and is as loud as thunder, and when it is done Thor himself, in red beard and wedding veil, claps you so hard upon the shoulder that your arm sings for a week.",
+          "outcome": "\"She has eaten nothing for eight nights,\" you say, \"so eager was she for the land of the giants.\" The bridesmaid raises her eyebrows. Thrym roars with relief and lifts the veil for a kiss, but he lets it fall again in haste, for beneath it her eyes burn like coals. \"Her eyes!\" he cries. \"She has not slept for eight nights either,\" says the bridesmaid smoothly. \"Bring in the hammer to hallow the bride!\" calls Thrym, and they lay it in her lap, and the bride laughs aloud. What follows is soon over and is as loud as thunder, and when it is done Thor himself, in red beard and wedding veil, claps you so hard upon the shoulder that your arm sings for a week.",
           "reward": {
             "type": "effect",
             "effect": "heroism",
@@ -4295,6 +4477,7 @@
           "fight": {
             "monster_id": "azarael"
           },
+          "fight_start": "standoff",
           "deeds": [
             "forgo.azarael_bargain"
           ],
@@ -4413,6 +4596,7 @@
           "monster_id": "locust_cultist",
           "count": 3
         },
+        "fight_start": "standoff",
         "outcome": "\"No,\" you answer. The captain sighs, as if you had made her day the longer, and the black shields come round upon you.",
         "deeds": [
           "met.mirela",
@@ -4433,6 +4617,7 @@
           "monster_id": "locust_cultist",
           "count": 3
         },
+        "fight_start": "standoff",
         "reward": {
           "type": "random_armor"
         },
@@ -4613,12 +4798,12 @@
       "name": "Dives",
       "reach": "damned_demon"
     },
-    "text": "At the lip of a chasm that has no bottom kneels a man in the burnt rags of purple and fine linen, and his lips are cracked with thirst. Far over the gulf, beyond the reach of any shout, a beggar covered with sores takes his rest in a light that does not come to this side, and dogs lie at his feet. \"That is Lazarus,\" the man whispers. \"Every day of my life he lay at my gate, and never once did I give him the crumbs from my table. Now I cannot cease from seeing him.\" Men call him Dives, which means only the rich man, for his name was not remembered. He holds out a purse that is heavy still. \"Carry word up to my five brothers, lest they come to this place, or else do no more than wet my tongue.\" The heat that comes up out of the gulf would boil a cup of water long before it crossed.",
+    "text": "At the lip of a chasm that has no bottom kneels a man in the burnt rags of purple and fine linen, and his lips are cracked with thirst. Far over the gulf, beyond the reach of any shout, a beggar covered with sores takes his rest in a light that does not come to this side, and dogs lie at his feet. \"That is Lazarus,\" the man whispers. \"Every day of my life he lay at my gate, and never once did I give him the crumbs from my table. Now I cannot cease from seeing him.\" Men call him Dives, which means only the rich man, for his name was not remembered. He holds out a purse that is heavy still. \"Carry word up to my five brothers, lest they come to this place, or else do no more than wet my tongue.\" A heat comes up out of the gulf that you can feel upon your face.",
     "options": [
       {
         "label": "Pour water across the gulf to him",
         "naive": true,
-        "warning": "The heat that comes up out of the gulf would boil a cup of water long before it crossed.",
+        "warning": "A heat comes up out of the gulf that you can feel upon your face.",
         "cost": {
           "type": "potion"
         },
@@ -4721,12 +4906,12 @@
       "name": "The Four at the River",
       "reach": "saint_angel"
     },
-    "text": "A great river runs black and slow across the floor of the Abyss, and four winged figures stand bound in it to the waist, chained wing to wing, with faces both beautiful and patient. \"Long ago we were bound at the great river,\" says the first, \"and long have we waited. Strike the chains. It is a small thing that we ask of you.\" \"Loose us,\" says the second, \"and the strength of four shall be yours.\" You see that the chains are bright and new. Someone has stamped each of the four great links with a word: AN HOUR. A DAY. A MONTH. A YEAR. Nowhere is it written whose hand is meant to loose them.",
+    "text": "A great river runs black and slow across the floor of the Abyss, and four winged figures stand bound in it to the waist, chained wing to wing, with faces both beautiful and patient. \"Long ago we were bound at the great river,\" says the first, \"and long have we waited. Strike the chains. It is a small thing that we ask of you.\" \"Loose us,\" says the second, \"and the strength of four shall be yours.\" You see that the chains are bright and new.",
     "options": [
       {
         "label": "Strike the chains. It is a small thing",
         "naive": true,
-        "warning": "Someone has stamped each of the four great links with a word: AN HOUR. A DAY. A MONTH. A YEAR.",
+        "warning": "You see that the chains are bright and new.",
         "reward": {
           "type": "effect",
           "effect": "weakened",
@@ -4740,7 +4925,7 @@
         "chronicle": "Freed four bound angels as asked. They flew up to the world. Cold ever since.",
         "road": {
           "id": "euphrates_four.strike",
-          "hint": "Read what the four links say before you strike them."
+          "hint": "Ask the four what they were bound for before you strike their chains."
         }
       },
       {
@@ -4784,7 +4969,7 @@
           "duration": 0,
           "floors": 3
         },
-        "outcome": "You strike the chains at the price they named, and they pay it to the last ounce, so that the strength of four runs like fire into your arms. Then they rise from the water and fly up toward the world above, and when you read the links once more, an hour, a day, a month and a year, you understand what it is that you have sold.",
+        "outcome": "You strike the chains at the price they named, and they pay it to the last ounce, so that the strength of four runs like fire into your arms. Then they rise from the water and fly up toward the world above, and when you look down at the broken links you see that a word is stamped upon each, an hour, a day, a month and a year, and you understand what it is that you have sold.",
         "deeds": [
           "wrong.loosed_the_four",
           "lost.the_four"

@@ -211,12 +211,12 @@ def test_a_doubled_enchantment_name_is_said_once():
     from items import load_items
     helm = next(a for a in load_items('armor') if a.id == 'helm_of_hades')
     line = enchantments.card_line(helm)
-    assert line.startswith('Greater Night Eyes V: ') and 'Night Eyes V: Night' not in line
+    assert line.startswith('Night Eyes V+: ') and 'Night Eyes V+: Night' not in line
     assert line.count('Night Eyes') == 1
 
 
 def test_a_title_enchantment_keeps_its_article_first():
     import enchantments
     ench = enchantments.get('the_hair_shirt')
-    assert enchantments.display_name(ench, 6) == 'of the Greater Hair Shirt III'
+    assert enchantments.display_name(ench, 6) == 'of the Hair Shirt III+'
     assert enchantments.display_name(ench, 5) == 'of the Hair Shirt III'

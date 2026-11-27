@@ -6555,7 +6555,8 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
     def _tick_sp(self):
         # Base SP drain: 1 per floor_curve.HUNGER_EVERY moves. The sustained
         # status halves it (twice as many moves a point); a Ring of
-        # Sustenance slows it by its tier, a third to three quarters (rings.py).
+        # Sustenance slows it by its tier, a third to three quarters, and a
+        # Ring of Regeneration's mending adds its price (rings.py).
         from floor_curve import HUNGER_EVERY as _hunger_every
         self._sp_drain_tick = getattr(self, '_sp_drain_tick', 0) + 1
         drain_interval = _hunger_every * (2 if self.player.has_effect('sustained') else 1)
@@ -6578,15 +6579,20 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
                 drain_interval = max(2, int(round(drain_interval * (1.0 + hs))))
         except ImportError:
             pass
-        if self._sp_drain_tick % drain_interval != 0:
+        # A Ring of Regeneration's mending is hungry work: what it mended runs
+        # the hunger clock on by what rest would have taken (rings.py), at
+        # this same pace, so whatever slows hunger slows its price too.
+        _ring_points = _rings.regen_hunger_due(self.player, drain_interval)
+        if self._sp_drain_tick % drain_interval != 0 and not _ring_points:
             return
+        _points = (int(self._sp_drain_tick % drain_interval == 0) + _ring_points) * _per_tick
         import hunger as _hunger
         if self.player.sp > 0:
-            self.player.sp = max(0, self.player.sp - _per_tick)
+            self.player.sp = max(0, self.player.sp - _points)
             # Hungry, Weak, Starving (src/hunger.py): said as he gets hungrier.
             for _ln in _hunger.sync(self.player):
                 self.add_message(_ln, 'danger' if self.player.sp <= 0 else 'warning')
-        else:
+        elif self._sp_drain_tick % drain_interval == 0:
             for _ln in _hunger.sync(self.player):        # (a hero already at 0)
                 self.add_message(_ln, 'danger')
             from floor_curve import of_health as _of_health

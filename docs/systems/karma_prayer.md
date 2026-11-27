@@ -222,6 +222,16 @@ choice hands someone to the encounter's `authority`, `{"who", "just", "why"}`, o
 it demands).
 Naive kindness carries 0 and a real consequence; light encounters carry 0 throughout.
 
+**The encounter review (2026-11-27).** An option's `cost` is a price the hero knowingly
+pays and is quoted; a trap's toll is the outcome's `loss`, never quoted or checked first.
+Every `fight` carries a `fight_start` (`ambush`, `standoff`, `caught`). A lure may hold
+several `truths`, rolled once a run (`encounter_schema.roll_truth`), with outcomes that
+differ by `by_truth`: in a genuine truth blind help may earn a modest material reward and
+an `aid.*` deed, never karma, and `judgment` still pays only in a quiz pass with a naive
+sibling (in every truth, since seeing true is judgment either way). A pass or a fail is
+never harsher than the naive road (validator `harsher`). Details in
+[data_schemas §15](data_schemas.md).
+
 Cost types: `food`, `healing_potion`, `potion`, `scroll`, `weapon`,
 `gold`, `hp_percent`, `max_hp`, `sp`, `hp`, `mp`, `random_item`,
 `triggered_item`, `accept_item`, `spawn_deadite_ambush`, and (new, all a

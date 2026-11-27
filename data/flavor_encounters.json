@@ -384,7 +384,7 @@
         "his boots make no sound"
       ]
     },
-    "text": "By a dry well an old man in a grey cloak and a broad-brimmed hat sits upon a rock, leaning on a spear as upon a staff. One of his eyes is bright, and the other is hidden beneath the brim. On the beam above him two ravens sit, looking first at you and then at him, as though they kept a record of all they saw. \"It is a long road down,\" he says, in a voice like distant thunder. \"Have you anything for an old wanderer's supper?\" When he shifts upon the rock, you notice that his boots make no sound at all.",
+    "text": "By a dry well an old man in a grey cloak and a broad-brimmed hat sits upon a rock, leaning on a spear as upon a staff. One of his eyes is bright, and the other is hidden beneath the brim, and on the beam above him two ravens sit, looking first at you and then at him. \"It is a long road down,\" he says. \"Have you anything for an old wanderer's supper?\"",
     "options": [
       {
         "label": "Share food with him",
@@ -412,7 +412,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "His laughter is like thunder a great way off. \"I paid an eye, and it was cheap at the price. Mimir would like you well,\" he says, and he lays his thumb upon your brow.",
+          "outcome": "His laughter is like thunder a great way off. \"I paid an eye, and it was cheap at the price. Mimir would like you well,\" he says, and he rises from the rock to lay his thumb upon your brow, and his boots make no sound at all upon the stone.",
           "reward": {
             "type": "stat",
             "stat": "WIS",
@@ -789,7 +789,7 @@
         "it is still full"
       ]
     },
-    "text": "In an alcove an old man and an old woman have made their home, with one stool, one pot and one very suspicious goose. Two travellers crowd the table already, a grey-bearded giant of a man and a younger with two small pinions in his hatband. \"More guests!\" says the woman in delight. They have but half an onion and a heel of bread among them all, and these they set before you. The pitcher of thin wine has been poured out a dozen times, and yet you see that it is full to the brim still.",
+    "text": "In an alcove an old man and an old woman have made their home, with one stool, one pot and one very suspicious goose. Two travellers crowd the table already, a grey-bearded giant of a man and a younger with two small pinions in his hatband. \"More guests!\" says the woman in delight. They have but half an onion and a heel of bread among them all, and these they set before you. The pitcher of thin wine goes round the table again and again, and the old woman pours from it with a free hand.",
     "options": [
       {
         "label": "Eat what they offer; refusing would shame them",
@@ -1273,10 +1273,6 @@
       },
       {
         "label": "Tell the widow about his thumb",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 10
-        },
         "karma": 1,
         "karma_kind": "forgo",
         "outcome": "Gyda looks long at the scale and at the thumb, and last of all at Hob. Then she calls the other gleaners to her, every one of them, and they stand about the scale with folded arms while he weighs each sack afresh, and his sons walk you very firmly to the door.",
@@ -1288,6 +1284,10 @@
         "road": {
           "id": "flv_millers_thumb.tell",
           "hint": "A thumb upon the scale is easily seen by any who will look."
+        },
+        "loss": {
+          "type": "hp_pct",
+          "amount": 10
         }
       },
       {
@@ -1585,13 +1585,17 @@
       "id": "wren",
       "name": "Wren"
     },
-    "text": "In the mouth of a side passage sits a small girl, sobbing as though her heart would break. \"My da's hurt, he's just in there, please, please come.\" You see that her hands are clean. Her tears have left no tracks in the soot on her cheeks. In the dust behind her the prints of big boots lead away into the dark, and none of them return.",
+    "truths": {
+      "bait": 2,
+      "genuine": 1
+    },
+    "text": "In the mouth of a side passage sits a small girl with soot upon her face, sobbing as though her heart would break. \"My da's hurt, he's just in there, please, please come,\" she begs, and she catches at your sleeve. From somewhere in the dark behind her comes the low sound of a man groaning.",
     "options": [
       {
         "label": "Go with her to help her da",
         "naive": true,
-        "warning": "Her tears have left no tracks in the soot on her cheeks.",
-        "cost": {
+        "warning": "From somewhere in the dark behind her comes the low sound of a man groaning.",
+        "loss": {
           "type": "gold_pct",
           "amount": 15
         },
@@ -1599,15 +1603,34 @@
           "monster_id": "bandit_thug",
           "count": 2
         },
+        "fight_start": "ambush",
         "outcome": "You have gone three steps into the dark when a club finds the back of your head. When you can see again your purse is the lighter and two men are coming back for the rest, and somewhere behind them a man laughs and says, \"Good girl, Wren.\"",
         "deeds": [
           "met.wren",
           "lost.wren"
         ],
         "chronicle": "Followed a crying girl to help her father. A trap: men with clubs.",
+        "by_truth": {
+          "genuine": {
+            "loss": null,
+            "fight": null,
+            "fight_start": null,
+            "outcome": "She leads you down the passage to where a roof prop has given way, and under the fallen beam lies a lean man with a delver's pick still in his hand. Between you the beam comes up at last, and he drags himself clear with his leg bent wrongly beneath him. He cannot thank you enough, and he presses on you the few coins he had saved for the climb home, though you tell him to keep them.",
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "deeds": [
+              "met.wren",
+              "aid.wren"
+            ],
+            "chronicle": "Wren's father was pinned under a beam. Lifted it and saw him free."
+          }
+        },
         "road": {
           "id": "flv_crying_bait.follow",
-          "hint": "Tears that leave no tracks in soot may never have been shed."
+          "hint": "A child's tears may be true or false, and the dust about her will often tell which."
         }
       },
       {
@@ -1621,13 +1644,14 @@
           "timed": false
         },
         "pass": {
-          "outcome": "There are no tracks in the soot, her hands are clean, and the boots have gone in and have not come out. So you go round by the other passage and come up behind three men who crouch in the dark with clubs, awaiting the girl's next customer, and they are not ready for you. Their purse is in your hand before they can turn, and behind you Wren has climbed upon a rock to stare at you. \"They took me off a caravan,\" she says. \"They said they'd sell me if I didn't cry good.\" You point her to the stair, and she sets out for it as the men come at you.",
+          "outcome": "Her tears have left no tracks in the soot upon her cheeks, and in the dust behind her the prints of big boots go into the dark and none of them come out. So you go round by the other passage and come up behind two men who crouch in the dark with clubs, awaiting the girl's next customer, and they are not ready for you. Their purse is in your hand before they can turn, and behind you Wren has climbed upon a rock to stare at you. \"They took me off a caravan,\" she says. \"They said they'd sell me if I didn't cry good.\" You point her to the stair, and she sets out for it as the men scramble up to face you.",
           "karma": 1,
           "karma_kind": "judgment",
           "fight": {
             "monster_id": "bandit_thug",
-            "count": 3
+            "count": 2
           },
+          "fight_start": "caught",
           "reward": {
             "type": "gold",
             "min": 40,
@@ -1636,21 +1660,66 @@
           "deeds": [
             "saved.wren"
           ],
-          "chronicle": "Saw through a crying girl's trap, got behind the men, sent Wren home."
+          "chronicle": "Saw through a crying girl's trap. Caught the men, sent Wren home.",
+          "by_truth": {
+            "genuine": {
+              "fight": null,
+              "fight_start": null,
+              "outcome": "Her tears have run clean tracks through the soot upon her cheeks, and in the dust behind her the small prints of her own bare feet go in and out many times, beside one pair of boots that went in and has not come out. So you take a light and a length of wood with you, and under a fallen roof beam you find her father, a lean delver with his leg broken beneath him. You lever the beam up and splint the leg with the wood, and Wren holds the light without once looking away. Before they set out for the stair he presses on you a flask his wife brewed for the climb, and the coins he had saved besides.",
+              "reward": {
+                "type": "multi",
+                "rewards": [
+                  {
+                    "type": "random_potion"
+                  },
+                  {
+                    "type": "gold",
+                    "min": 10,
+                    "max": 25
+                  }
+                ]
+              },
+              "deeds": [
+                "met.wren",
+                "aid.wren"
+              ],
+              "chronicle": "Wren's father was truly hurt. Splinted his leg, saw them to the stair."
+            }
+          }
         },
         "fail": {
           "outcome": "You look, but see only a crying child, so you go in, and there men with clubs are waiting to rob you.",
+          "loss": {
+            "type": "gold_pct",
+            "amount": 15
+          },
           "fight": {
             "monster_id": "bandit_thug",
             "count": 2
           },
+          "fight_start": "ambush",
           "deeds": [
+            "met.wren",
             "lost.wren"
           ],
           "chronicle": "Looked hard at a crying girl and missed the trap. Lost my purse.",
-          "cost": {
-            "type": "gold_pct",
-            "amount": 15
+          "by_truth": {
+            "genuine": {
+              "loss": null,
+              "fight": null,
+              "fight_start": null,
+              "outcome": "You look, but whether she lies or not you cannot tell, so you go in all the same. Under a fallen roof beam lies her father, a lean delver with his leg bent wrongly beneath him, and between you the beam comes up at last. He presses on you the few coins he had saved for the climb home, though you tell him to keep them.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                "met.wren",
+                "aid.wren"
+              ],
+              "chronicle": "Could not tell if Wren lied. Went in; her father was pinned there."
+            }
           }
         },
         "road": {
@@ -1669,9 +1738,15 @@
           "met.wren"
         ],
         "chronicle": "Threw a coin to a crying girl and walked on. She has done this before.",
+        "by_truth": {
+          "genuine": {
+            "outcome": "The coin rolls away into the soot, and she lets it lie, and runs back into the dark to her father alone.",
+            "chronicle": "Threw a coin to a crying girl and walked on. She ran back in alone."
+          }
+        },
         "road": {
           "id": "flv_crying_bait.coin",
-          "hint": "Hands that need not look to catch a coin are practised hands."
+          "hint": "A coin thrown to a weeping child settles nothing about her father."
         }
       },
       {
@@ -1679,7 +1754,12 @@
         "outcome": "The crying ceases as soon as you are past, and after a little space it begins again behind you for whoever next comes by.",
         "deeds": [
           "met.wren"
-        ]
+        ],
+        "by_truth": {
+          "genuine": {
+            "outcome": "Her sobbing follows you a long way down the passage, and then it is lost among the other sounds of the deep."
+          }
+        }
       }
     ]
   },
@@ -2064,7 +2144,7 @@
         "label": "Kneel down and try to help her",
         "naive": true,
         "warning": "The moaning has a rhythm to it, like somebody counting.",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
@@ -2072,6 +2152,7 @@
         "fight": {
           "monster_id": "fresh_deadite"
         },
+        "fight_start": "ambush",
         "deeds": [
           "met.deadite"
         ],
@@ -2103,8 +2184,9 @@
           "fight": {
             "monster_id": "fresh_deadite"
           },
+          "fight_start": "ambush",
           "chronicle": "Saw the Deadite coming but was too slow. She got a claw in.",
-          "cost": {
+          "loss": {
             "type": "hp_pct",
             "amount": 10
           }
@@ -2121,6 +2203,7 @@
           "monster_id": "fresh_deadite",
           "count": 2
         },
+        "fight_start": "standoff",
         "deeds": [
           "told.klaatu"
         ],
@@ -2217,8 +2300,8 @@
     "text": "Propped against a pillar sits a figure of bronze no larger than a boy, with one arm missing and the clockwork silent in its breast. A single vein of bronze runs down it from neck to ankle and is closed at the heel with a bronze nail, and the nail is working loose. Its eyes of glass flicker. \"The craftsman made me,\" it says, in a voice like the keys of a music box. \"The one who built these walls. Little brother... of the great guard of Crete. My nail... I cannot reach my nail. Can you carry something? In my place?\"",
     "options": [
       {
-        "label": "Accept its remaining charge (take damage)",
-        "cost": {
+        "label": "Accept its remaining charge",
+        "loss": {
           "type": "hp_pct",
           "amount": 8
         },
@@ -2424,16 +2507,12 @@
     "max_level": 16,
     "role": "story",
     "stakes": "light",
-    "text": "In a cold side cave lies a snake as long as a man, stiff with the cold, and the frost has dulled the zigzag upon its back. It lifts its head a single inch. \"Warm me,\" it whispers. \"Let me lie inside your shirt, only until I can move. I am not that kind of snake.\" Its pupils are slits, and its head is the shape of a spade.",
+    "text": "In a cold side cave lies a snake as long as a man, stiff with the cold, and the frost has dulled the zigzag upon its back. It lifts its head a single inch. \"Warm me,\" it whispers. \"Let me lie inside your shirt, only until I can move. I am not that kind of snake.\"",
     "options": [
       {
         "label": "Warm it inside your shirt",
         "naive": true,
-        "warning": "Its pupils are slits, and its head is the shape of a spade.",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 15
-        },
+        "warning": "In a cold side cave lies a snake as long as a man, stiff with the cold, and the frost has dulled the zigzag upon its back.",
         "reward": {
           "type": "effect",
           "effect": "poisoned",
@@ -2444,6 +2523,10 @@
         "road": {
           "id": "flv_frozen_viper.warm",
           "hint": "A snake may swear that it is harmless and bite you none the less."
+        },
+        "loss": {
+          "type": "hp_pct",
+          "amount": 15
         }
       },
       {
@@ -2457,7 +2540,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "You lift it with a stick, lay it on the warm stone and step back well beyond its reach. When it has thawed and uncoiled it regards you with something like respect. \"That was wise, for I would have bitten you. It is my nature.\" And it tells you where a dead trapper left his purse.",
+          "outcome": "You lift it with a stick and lay it on the warm stone by your light, and there you see that its pupils are slits and its head is the shape of a spade, so you step back well beyond its reach. When it has thawed and uncoiled it regards you with something like respect. \"That was wise, for I would have bitten you. It is my nature.\" And it tells you where a dead trapper left his purse.",
           "reward": {
             "type": "gold",
             "min": 30,
@@ -2473,7 +2556,7 @@
             "duration": 40
           },
           "chronicle": "Tried to thaw a viper from a safe distance. Stood too close.",
-          "cost": {
+          "loss": {
             "type": "hp_pct",
             "amount": 15
           }
@@ -2579,7 +2662,7 @@
     "options": [
       {
         "label": "Touch the mirror",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 6
         },
@@ -2587,7 +2670,7 @@
           "type": "random_item",
           "category": "accessory"
         },
-        "outcome": "The glass is cold as ice and yields like water. Something is pressed into your palm, and when you snatch back your hand your reflection wears a look of content. A small thing lies in your hand, and you have no memory of ever having lost it.",
+        "outcome": "The glass is cold as ice and yields like water, and the cold of it bites deep into your arm. Something is pressed into your palm, and when you snatch back your hand your reflection wears a look of content. A small thing lies in your hand, and you have no memory of ever having lost it.",
         "chronicle": "Touched a mirror that smiled first. Wearing what it gave me, warily.",
         "road": {
           "id": "flv_cursed_mirror.touch",
@@ -2749,7 +2832,7 @@
     "options": [
       {
         "label": "Take the paw in both hands and draw the thorn",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 10
         },
@@ -3841,7 +3924,7 @@
         }
       },
       {
-        "label": "Wake him and tell him who emptied his box",
+        "label": "Wake him, tell him who emptied his box, and pay it back",
         "requires": {
           "deeds_any": [
             "wrong.robbed_grumwald"
@@ -4206,13 +4289,13 @@
       },
       {
         "label": "Tell Samson his bride was threatened, and give up the wager",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 10
         },
         "karma": 1,
         "karma_kind": "forgo",
-        "outcome": "Samson grows very quiet, and in him that is more terrible than any roaring. He sends four of his own men with clubs to sit outside her father's house, and only when that is done does he go in search of the thirty.",
+        "outcome": "Samson grows very quiet, and in him that is more terrible than any roaring. The thirty do not wait to hear the rest, and the nearest of them strike you hard as they push past you to the door. Samson sends four of his own men with clubs to sit outside her father's house, and only when that is done does he go in search of the thirty.",
         "deeds": [
           "saved.timnite_house",
           "forgo.timnite_answer"
@@ -4536,7 +4619,7 @@
       "id": "ostrander",
       "name": "Ostrander Gull"
     },
-    "text": "Across a chasm a lamp is glowing, as warm and welcoming as if a path ran to it, but it stands upon the wrong side of the chasm, where no path goes.",
+    "text": "Across a chasm a lamp is glowing, as warm and welcoming as if a path ran to it.",
     "text_variants": [
       {
         "when": {
@@ -4582,7 +4665,7 @@
             "told.ostrander_swore"
           ]
         },
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
@@ -4590,7 +4673,8 @@
           "monster_id": "villager_mob",
           "count": 2
         },
-        "outcome": "The path ends one step short of the light. You fall a short and painful way into a cut where two men in wreckers' coats are waiting with clubs, and above you somebody laughs softly and trims the wick.",
+        "fight_start": "ambush",
+        "outcome": "The path ends one step short of the light. You fall a short and painful way into a cut where two men in wreckers' coats are waiting with clubs, and they are upon you before you can rise, while above you somebody laughs softly and trims the wick.",
         "deeds": [
           {
             "id": "spared.ostrander",
@@ -4621,7 +4705,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "You find Ostrander in the shadow beneath the lamp, and he sees that he has been seen. At once he blows out the flame and runs from you into the dark.",
+          "outcome": "You see that the lamp stands upon the wrong side of the chasm, where no path goes, and in the shadow beneath it you find Ostrander, and he sees that he has been seen. At once he blows out the flame and runs from you into the dark.",
           "deeds": [
             "noticed.ostrander_false_light"
           ],
@@ -4965,13 +5049,13 @@
       "id": "brendan",
       "name": "Saint Brendan"
     },
-    "text": "Upon a low black island in an underground sea, where no tree grows, fourteen monks in wet habits are building a fire to cook their Easter supper, while from the bow of a leather boat an old monk watches them with a look that you cannot read. \"I am Brendan,\" he says, and nods to you courteously. \"Will you help the brothers with their fire?\" The island is warm beneath your boots, and you feel that it rises slowly and falls again, as if it were breathing.",
+    "text": "Upon a low black island in an underground sea, fourteen monks in wet habits are building a fire to cook their Easter supper, while from the bow of a leather boat an old monk watches them with a look that you cannot read. \"I am Brendan,\" he says, and nods to you courteously. \"Will you help the brothers with their fire?\"",
     "options": [
       {
         "label": "Help the brothers build up the fire",
         "naive": true,
-        "warning": "It rises slowly and falls again, as if it were breathing.",
-        "cost": {
+        "warning": "Upon a low black island in an underground sea, fourteen monks in wet habits are building a fire to cook their Easter supper, while from the bow of a leather boat an old monk watches them with a look that you cannot read.",
+        "loss": {
           "type": "hp_pct",
           "amount": 20
         },
@@ -5013,7 +5097,7 @@
         "fail": {
           "outcome": "To your eyes it is an island like any other. Only afterward, as you stand dripping, do you learn that sailors call it Jasconius, the fish so great that Brendan's monks once lit their Easter fire upon its back.",
           "chronicle": "Took an island in the underground sea for land. It was no island.",
-          "cost": {
+          "loss": {
             "type": "hp_pct",
             "amount": 20
           }
@@ -5485,7 +5569,7 @@
         "laughs like someone who has just knocked over a lamp"
       ]
     },
-    "text": "By a cookfire in the mouth of a cave sits an old giantess in rags, with a salmon tail sticking out of her pot. Outside all things are weeping, so that the water runs down the stones in sheets, and a tired young god with a messenger's staff is waiting at the threshold. \"I am Hermod,\" he says to you. \"Ask her yourself, but she will not weep for my brother.\" The old woman laughs like someone who has just knocked over a lamp, and upon her lips you see the white seams of old stitches. \"Thökk will weep dry tears,\" she says. \"Let Hel keep what she has.\" Then she holds out to you a ring of red gold. \"And you will say nothing.\"",
+    "text": "By a cookfire in the mouth of a cave sits an old giantess in rags, stirring a pot. Outside all things are weeping, so that the water runs down the stones in sheets, and a tired young god with a messenger's staff is waiting at the threshold. \"I am Hermod,\" he says to you. \"Ask her yourself, but she will not weep for my brother.\" The old woman laughs like someone who has just knocked over a lamp, and upon her lips you see the white seams of old stitches. \"Thökk will weep dry tears,\" she says. \"Let Hel keep what she has.\" Then she holds out to you a ring of red gold. \"And you will say nothing.\"",
     "options": [
       {
         "label": "Take her ring and say nothing",
@@ -5517,7 +5601,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "\"Those are the stitches of Brokk,\" you say, \"the dwarf who sewed up the mouth of Loki.\" Hermod's face grows very still. The old woman laughs one last time and is not there, and a fly goes out of the cave very swiftly. Baldr must remain in Hel, but now the gods know who kept him there, and Loki shall answer for it with a long binding.",
+          "outcome": "\"Those are the stitches of Brokk,\" you say, \"the dwarf who sewed up the mouth of Loki.\" Hermod's face grows very still. The old woman laughs one last time and is not there, and a fly goes out of the cave very swiftly, past the pot where a salmon tail sticks out of the broth. Baldr must remain in Hel, but now the gods know who kept him there, and Loki shall answer for it with a long binding.",
           "karma": 1,
           "karma_kind": "forgo",
           "deeds": [
@@ -5859,6 +5943,7 @@
             "count": 2
           }
         ],
+        "fight_start": "standoff",
         "outcome": "All three come at you upon the stair, and Morrow comes foremost in that stolen cassock, as one who feels no shame in the wearing of it.",
         "deeds": [
           "slew.morrow"
@@ -5880,6 +5965,7 @@
             "count": 2
           }
         ],
+        "fight_start": "standoff",
         "outcome": "\"That you did,\" says Morrow courteously, \"and it is the reason that I am letting you go first.\"",
         "deeds": [
           "slew.morrow"
@@ -6256,8 +6342,8 @@
       {
         "label": "Promise to hold it for him until he's ready",
         "naive": true,
-        "warning": "His hand goes again and again to the empty finger.",
-        "cost": {
+        "warning": "Yet even as he speaks, his hand goes again and again to the empty finger.",
+        "loss": {
           "type": "gold_pct",
           "amount": 15
         },
@@ -6295,12 +6381,16 @@
       "id": "hawksworth",
       "name": "Abel Hawksworth"
     },
-    "text": "On a moor of grey moss stands a boundary stone bored with six holes that are filled with vinegar, and coins lie in the vinegar. Beyond it a village has shut itself in against the plague, at the word of its rector. From the door of the nearest cottage a man calls out to you. \"I am well. I swear before God that I am well, and my children are at Low Middleton, a few stairs down, so lift the bar for me.\" He keeps his collar buttoned to the chin, though the cave is close and warm, and his face shines with sweat even while he shivers.",
+    "truths": {
+      "sick": 2,
+      "well": 1
+    },
+    "text": "On a moor of grey moss stands a boundary stone bored with six holes that are filled with vinegar, and coins lie in the vinegar. Beyond it a village has shut itself in against the plague, at the word of its rector. From the door of the nearest cottage a man calls out to you. \"I am well. I swear before God that I am well, and my children are at Low Middleton, a few stairs down, so lift the bar for me.\" He keeps his collar buttoned to the chin, though the cave is close and warm.",
     "options": [
       {
         "label": "Lift the bar and let him go",
         "naive": true,
-        "warning": "He keeps his collar buttoned to the chin, though the cave is close and warm",
+        "warning": "He keeps his collar buttoned to the chin, though the cave is close and warm.",
         "reward": {
           "type": "effect",
           "effect": "sickly",
@@ -6327,6 +6417,21 @@
         "road": {
           "id": "flv_boundary_stone.lift",
           "hint": "A collar buttoned close in a warm cave may be hiding a sickness."
+        },
+        "by_truth": {
+          "well": {
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "outcome": "He takes your hand between both of his own and shakes it hard, and he presses on you the coins that he had kept steeping in vinegar for the road, and then he goes running for the stair.",
+            "delayed": null,
+            "deeds": [
+              "aid.hawksworth"
+            ],
+            "chronicle": "Let a man out of the plague village on his word. He ran for the stair."
+          }
         }
       },
       {
@@ -6340,14 +6445,29 @@
           "timed": false
         },
         "pass": {
-          "outcome": "You ask him to open his collar, and although he knows the reason he does it. Beneath his jaw is a swelling as big as a pigeon's egg and hot to the touch, and his skin burns with fever for all his shivering. He sits down weeping on his side of the stone and you sit down on yours, and you stay with him until his lamp burns low and promise to leave word at the stone for his children. Then he writes a letter for Low Middleton and drops it in the vinegar, and you fish it out and lay it beneath the stone, where the carriers look.",
+          "outcome": "You ask him to open his collar, and although he knows the reason he does it. Beneath his jaw is a swelling as big as a pigeon's egg and hot to the touch, and his face shines with sweat even while he shivers, for his skin burns with fever. He sits down weeping on his side of the stone and you sit down on yours, and you stay with him until his lamp burns low and promise to leave word at the stone for his children. Then he writes a letter for Low Middleton and drops it in the vinegar, and you fish it out and lay it beneath the stone, where the carriers look.",
           "karma": 1,
           "karma_kind": "judgment",
           "deeds": [
             "saved.stoney_middleton",
             "told.hawksworth_letter"
           ],
-          "chronicle": "Saw plague on the man, kept the bar down. Left his letter for carriers."
+          "chronicle": "Saw plague on the man, kept the bar down. Left his letter for carriers.",
+          "by_truth": {
+            "well": {
+              "outcome": "You ask him to open his collar, and though he is ashamed he does it. Beneath his jaw is the puckered scar of a swelling that was lanced long ago and has healed clean, and his brow is cool beneath your hand, for the sickness took him at midsummer and let him go again, as it let go a few in the village. Since that day he has kept his own door barred, longer than the forty days for which the ports of old would hold a ship at anchor. Even so you bid him leave the clothes he stands in burning on his side of the stone, for it was in a bundle of cloth that the fleas first carried the sickness to the village. Then you lift the bar, and he presses on you the coins he had kept in vinegar for the road, and sets out for his children at Low Middleton wrapped in your spare cloak.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                "aid.hawksworth",
+                "saved.hawksworth"
+              ],
+              "chronicle": "The plague had left the man long ago. Burned his clothes, let him out."
+            }
+          }
         },
         "fail": {
           "outcome": "You look, and see no more than a frightened man with his collar done up, and so you lift the bar.",
@@ -6359,7 +6479,21 @@
           "deeds": [
             "lost.stoney_middleton"
           ],
-          "chronicle": "Missed the signs on a man from the plague village and lifted the bar."
+          "chronicle": "Missed the signs on a man from the plague village and lifted the bar.",
+          "by_truth": {
+            "well": {
+              "outcome": "You look, and see no more than a frightened man with his collar done up, and so you lift the bar. He presses on you the coins that he had kept steeping in vinegar for the road, and goes running for the stair.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                "aid.hawksworth"
+              ],
+              "chronicle": "Could not tell if the plague man was well. Lifted the bar for him."
+            }
+          }
         },
         "road": {
           "id": "flv_boundary_stone.look",
@@ -6556,10 +6690,6 @@
       },
       {
         "label": "Wake the old nurse and wrestle her",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 20
-        },
         "quiz": {
           "subject": "history",
           "tier": 3,
@@ -6570,6 +6700,10 @@
         },
         "pass": {
           "outcome": "She puts you down upon one knee, as gently as one sets down a parcel. \"Elli is Old Age,\" says the giant, \"and none overcomes her, but most do not last so long as you did.\"",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 20
+          },
           "reward": {
             "type": "stat",
             "stat": "WIS",
@@ -6579,6 +6713,10 @@
         },
         "fail": {
           "outcome": "She puts you down at once. \"Elli is Old Age,\" says the giant, \"and you will meet with her again.\"",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 20
+          },
           "chronicle": "Wrestled Old Age and lost at once."
         },
         "road": {
@@ -6627,7 +6765,7 @@
         "a short-handled hammer"
       ]
     },
-    "text": "On a black lake under the ice a frost giant with icicles in his beard sits in a rowing boat, and beside him a broad young man with a red beard is baiting a hook as great as an anchor with the head of an ox. \"I am Hymir,\" says the giant sourly. \"This lad ate two of my oxen at supper, and now he would row out beyond the place where I fish, and beyond it is where the Serpent lies.\" The young man, who has a short-handled hammer in his belt, grins at you. \"There is room for one more,\" he says. \"Will you hold the line with me?\"",
+    "text": "On a black lake under the ice a frost giant with icicles in his beard sits in a rowing boat, and beside him a broad young man with a red beard is baiting a hook as great as an anchor with the head of an ox. \"I am Hymir,\" says the giant sourly. \"This lad ate two of my oxen at supper, and now he would row out beyond the place where I fish, and beyond it is where the Serpent lies.\" The young man grins at you. \"There is room for one more,\" he says. \"Will you hold the line with me?\"",
     "options": [
       {
         "label": "Hold the line with him",
@@ -6640,7 +6778,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "The line grows taut and the lake heaves, and up out of the black water comes a head as great as a hall with the ox's head in its jaws, for it is the Serpent that circles the world. You hold fast, and the young man braces himself so mightily that his feet go through the bottom of the boat and stand upon the bed of the lake. Then Hymir, white with terror, saws through the line, and the Serpent sinks. \"It is so every time,\" says the red-bearded man, and flings Hymir over the side. You know him now for Thor, who fished for Jormungandr with the head of an ox and was robbed of his catch by a frightened giant, and he claps you so heartily on the shoulder that it hurts.",
+          "outcome": "The line grows taut and the lake heaves, and up out of the black water comes a head as great as a hall with the ox's head in its jaws, for it is the Serpent that circles the world. You hold fast, and the young man braces himself so mightily that his feet go through the bottom of the boat and stand upon the bed of the lake. Then Hymir, white with terror, saws through the line, and though the young man snatches a short-handled hammer from his belt and hurls it after, the Serpent sinks. \"It is so every time,\" says the red-bearded man, and flings Hymir over the side. You know him now for Thor, who fished for Jormungandr with the head of an ox and was robbed of his catch by a frightened giant, and he claps you so heartily on the shoulder that it hurts.",
           "reward": {
             "type": "multi",
             "rewards": [
@@ -6933,11 +7071,11 @@
       },
       {
         "label": "Tell Sir Ector what you saw",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
-        "outcome": "Ector grows very quiet, and then the old man kneels in the churchyard before the boy whom he reared. Kay turns red and afterward white, and then, to give him his due, he kneels also.",
+        "outcome": "Before you have done, Kay strikes you hard with the pommel of the sword, but you tell it all the same. Ector grows very quiet, and then the old man kneels in the churchyard before the boy whom he reared. Kay turns red and afterward white, and then, to give him his due, he kneels also.",
         "deeds": [
           "forgo.kays_table",
           "told.arthur_drew"
@@ -7010,13 +7148,13 @@
       "id": "damocles",
       "name": "Damocles"
     },
-    "text": "Beneath a ceiling of crystal a long table is laid for a king, with a couch of gold at its head, and on the couch lies a courtier in a crown, very pale and eating nothing. \"I said that kings were lucky,\" he tells you, without moving his head, \"and I would dearly like to take it back now.\" Above him a sword hangs point downward by a single horsehair. The horsehair runs up to a hook, and from the hook a thin cord runs to a bell above the guards' door. At the foot of the table a tired man with a clever face beckons to you. \"I am Dionysius,\" he says. \"My friend Damocles envied kings. Take his place, if you like, and eat like one.\"",
+    "text": "Beneath a ceiling of crystal a long table is laid for a king, with a couch of gold at its head, and on the couch lies a courtier in a crown, very pale and eating nothing. \"I said that kings were lucky,\" he tells you, without moving his head, \"and I would dearly like to take it back now.\" Above him a sword hangs point downward by a single horsehair. The horsehair runs up to a hook, and from the hook a thin cord runs away into the shadows above the guards' door. At the foot of the table a tired man with a clever face beckons to you. \"I am Dionysius,\" he says. \"My friend Damocles envied kings. Take his place, if you like, and eat like one.\"",
     "options": [
       {
         "label": "Cut the horsehair down and pull him clear",
         "naive": true,
-        "warning": "From the hook a thin cord runs to a bell above the guards' door.",
-        "cost": {
+        "warning": "The horsehair runs up to a hook, and from the hook a thin cord runs away into the shadows above the guards' door.",
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
@@ -7024,6 +7162,7 @@
           "monster_id": "palace_guard",
           "count": 3
         },
+        "fight_start": "ambush",
         "outcome": "The hair parts and the sword falls into the soup, and the bell above the door clamours as though the world were ending. Damocles is clear of it, but the guards come running through the door, and without waiting to hear what has passed they fall upon you.",
         "deeds": [
           "saved.damocles"
@@ -7056,9 +7195,9 @@
         },
         "fail": {
           "outcome": "You expound the lesson to him and mistake the point of it, and Dionysius smiles in a fashion that you do not like. \"Then perhaps you should sit there and learn it,\" he says.",
-          "cost": {
+          "loss": {
             "type": "hp_pct",
-            "amount": 20
+            "amount": 15
           },
           "deeds": [
             "saved.damocles"
@@ -7107,9 +7246,9 @@
         },
         "fail": {
           "outcome": "You take your ease and forget the hair. When the sword falls you fling yourself aside, so that it opens your shoulder in place of your skull, and Damocles at least is free.",
-          "cost": {
+          "loss": {
             "type": "hp_pct",
-            "amount": 30
+            "amount": 15
           },
           "deeds": [
             "saved.damocles"
@@ -7171,15 +7310,11 @@
       },
       {
         "label": "Cut her loose and run with her",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 25
-        },
         "fight": {
           "monster_id": "villager_mob",
           "count": 4
         },
-        "outcome": "You cut her free through blows that leave you bloody, and are three steps up the bank before the crowd closes upon you. Now the whole village is sure of two witches in place of one, and Alys slips from your shoulder and runs for the stair. \"I know the back ways,\" she calls to you, \"and you would only slow me.\"",
+        "outcome": "You cut her free through blows that leave you bloody, and you are three steps up the bank before the crowd gathers itself to come after you. Now the whole village is sure of two witches in place of one, and Alys slips from your shoulder and runs for the stair. \"I know the back ways,\" she calls to you, \"and you would only slow me.\"",
         "deeds": [
           "saved.alys",
           "told.named_witch"
@@ -7188,7 +7323,12 @@
         "road": {
           "id": "flv_witch_finder.cut_loose",
           "hint": "A sword might free the herbalist, but it could never undeceive the crowd."
-        }
+        },
+        "loss": {
+          "type": "hp_pct",
+          "amount": 25
+        },
+        "fight_start": "standoff"
       },
       {
         "label": "Take his test apart in front of the crowd, staking your own name",
@@ -7215,20 +7355,16 @@
           "chronicle": "Proved anyone bound floats. Witch-finder fled. Got the herbalist's cures."
         },
         "fail": {
-          "outcome": "Your reasons grow tangled, and Hopkins is quicker than you. \"Mark how the witch's friend speaks for her,\" he says, and the crowd turns upon you.",
-          "cost": {
-            "type": "hp_pct",
-            "amount": 20
-          },
-          "fight": {
-            "monster_id": "villager_mob",
-            "count": 4
-          },
+          "outcome": "Your reasons grow tangled, and Hopkins is quicker than you. \"Mark how the witch's friend speaks for her,\" he says, and the crowd turns upon you and drives you from the bank with sticks and stones, and behind you they swim her.",
           "deeds": [
             "lost.alys",
             "told.named_witch"
           ],
-          "chronicle": "Lost the crowd to the witch-finder. They swam her, then came for me."
+          "chronicle": "Lost the crowd to the witch-finder. They swam her, then came for me.",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 20
+          }
         },
         "road": {
           "id": "flv_witch_finder.test",
@@ -7238,7 +7374,7 @@
       {
         "label": "Pay Hopkins his fee to let her go",
         "naive": true,
-        "warning": "the town pays him twenty shillings a witch.",
+        "warning": "He mentions besides, as a man might speak of the weather, that the town pays him twenty shillings a witch.",
         "cost": {
           "type": "gold_pct",
           "amount": 15
@@ -8160,6 +8296,10 @@
     "max_level": 29,
     "role": "story",
     "stakes": "medium",
+    "truths": {
+      "pretender": 2,
+      "mother": 1
+    },
     "text": "In the mud of a mining camp two women stand, and each has a hand upon the same baby. \"He's mine,\" says one of them, weeping, and \"He's mine,\" says the other, and weeps the louder. The men of the camp hang back with folded arms and look to you, for you bear a weapon and they want no part in such a judgement. You notice that one of the women never once looks at the baby, but only at you.",
     "options": [
       {
@@ -8174,6 +8314,15 @@
         "road": {
           "id": "flv_two_mothers.loudest",
           "hint": "One of the women had no eyes for the baby."
+        },
+        "by_truth": {
+          "mother": {
+            "outcome": "The louder woman takes him and hushes him against her, weeping on into his hair, and the other, who never once looked at him, slips away between the huts before anyone thinks to stop her.",
+            "deeds": [
+              "saved.true_mother"
+            ],
+            "chronicle": "Gave the baby to the louder woman. She was his mother; the other fled."
+          }
         }
       },
       {
@@ -9015,7 +9164,7 @@
     "text": "A lantern hangs as high as your breast in an empty passage, though there is nothing from which it might hang. In the place of flame there burns within it a small golden person no bigger than your thumb, walking in narrow circles and sometimes sitting down with its head in its hands, and whatever it touches inside the glass has turned to gold. \"Are you going to free me,\" it asks in a voice muffled by the glass, \"or only stare like all the others?\"",
     "options": [
       {
-        "label": "Free it (pay HP, unknown consequence)",
+        "label": "Break the glass with your bare hand and free it",
         "cost": {
           "type": "hp_pct",
           "amount": 6
@@ -9282,13 +9431,17 @@
       "id": "snerk",
       "name": "Snerk Ledgerscale"
     },
-    "text": "At a desk made from a dragon's toenail sits a kobold in tiny spectacles, writing in two ledgers at once, while beyond the arch some vast creature breathes in its sleep and gold shifts beneath it. \"Snerk Ledgerscale, accountant to the Great Glaurveth. Shh!\" he whispers. He taps the first book. \"Her hoard,\" he says, and then he taps the smaller. \"And the villages she took it from. It goes back where it came from, a coin at a time. Will you help me carry?\" You see that the second ledger has a third column, which is headed in tiny letters with the word ME.",
+    "truths": {
+      "skim": 2,
+      "honest": 1
+    },
+    "text": "At a desk made from a dragon's toenail sits a kobold in tiny spectacles, writing in two ledgers at once, while beyond the arch some vast creature breathes in its sleep and gold shifts beneath it. \"Snerk Ledgerscale, accountant to the Great Glaurveth. Shh!\" he whispers. He taps the first book. \"Her hoard,\" he says, and then he taps the smaller. \"And the villages she took it from. It goes back where it came from, a coin at a time. Will you help me carry?\" You see that the smaller ledger is ruled in three columns.",
     "options": [
       {
         "label": "Pick up a sack and help him carry",
         "naive": true,
-        "warning": "You see that the second ledger has a third column, which is headed in tiny letters with the word ME.",
-        "cost": {
+        "warning": "You see that the smaller ledger is ruled in three columns.",
+        "loss": {
           "type": "hp_pct",
           "amount": 20
         },
@@ -9305,6 +9458,22 @@
         "road": {
           "id": "flv_dragons_accountant.carry",
           "hint": "The kobold's books were worth reading before his sacks were carried."
+        },
+        "by_truth": {
+          "honest": {
+            "loss": null,
+            "outcome": "When you are halfway to the arch the dragon's tail twitches, and Snerk catches at your sleeve and draws you round the tip of it by a way that he has plainly gone many times before. Beyond the arch an old woman from the villages waits with a handcart and a lantern, and Snerk counts the coins into her hands one at a time, every one of them. Then he pays you a carrier's wage out of his own column, and he writes that down as well.",
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "deeds": [
+              "met.snerk",
+              "aid.snerk"
+            ],
+            "chronicle": "Carried the dragon's gold home to the villages with Snerk."
+          }
         }
       },
       {
@@ -9318,7 +9487,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "Two of the columns add up truly and the third does not, for a third of every coin \"returned\" has gone to ME. You lay your finger upon it, and Snerk turns a deeper green. \"Handling fees,\" he says, but you gaze at him until he strikes out the column, coin by coin, and the whole of it goes to the villages. Then out of his own pocket, very sourly, he pays you an auditor's fee.",
+          "outcome": "Two of the columns add up truly and the third does not, for it is headed in tiny letters with the word ME, and a third of every coin \"returned\" has gone into it. You lay your finger upon it, and Snerk turns a deeper green. \"Handling fees,\" he says, but you gaze at him until he strikes out the column, coin by coin, and the whole of it goes to the villages. Then out of his own pocket, very sourly, he pays you an auditor's fee.",
           "karma": 1,
           "karma_kind": "judgment",
           "reward": {
@@ -9330,14 +9499,40 @@
             "saved.glaurveth_villages",
             "noticed.snerk_skim"
           ],
-          "chronicle": "Audited the dragon's kobold. All he takes now goes back to the villages."
+          "chronicle": "Audited the dragon's kobold. All he takes now goes back to the villages.",
+          "by_truth": {
+            "honest": {
+              "outcome": "All three columns add up truly, and the third is headed in tiny letters with the word ME. Into it goes one coin in every hundred, which is the fee that the village elders agreed with him, for their marks stand at the foot of the page. \"Handling fees,\" he says a little stiffly, \"and honestly come by.\" So you carry with him with an easy mind, and he leads you round the dragon's tail by a way that he knows, and at the arch he pays you an auditor's fee out of his own column and writes that down too.",
+              "deeds": [
+                "met.snerk",
+                "aid.snerk"
+              ],
+              "chronicle": "Audited the dragon's kobold. His books are honest; helped him carry."
+            }
+          }
         },
         "fail": {
           "outcome": "The columns swim before your eyes. \"All in order,\" says Snerk, closing the books a little hastily, and you help him to carry. When you are halfway to the arch the dragon's tail twitches and lays you flat. By the time that you rise Snerk has gone out the other way with the sack marked ME, leaving you the sack marked VILLAGES, and an enormous eye is opening upon you, so that you drop it and run.",
           "chronicle": "Missed the trick in a kobold's books. The dragon's tail laid me flat.",
-          "cost": {
+          "loss": {
             "type": "hp_pct",
             "amount": 20
+          },
+          "by_truth": {
+            "honest": {
+              "loss": null,
+              "outcome": "The columns swim before your eyes. \"All in order,\" says Snerk, and he closes the books, and you help him to carry. When the dragon's tail twitches he draws you round the tip of it by a way that he knows, and beyond the arch he counts every coin into the hands of an old woman from the villages, and then he pays you a carrier's wage out of his own column.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                "met.snerk",
+                "aid.snerk"
+              ],
+              "chronicle": "Could not follow Snerk's books. Carried for him; all went home."
+            }
           }
         },
         "road": {
@@ -9362,7 +9557,13 @@
         "chronicle": "Took a cut from the dragon's skimming kobold. I'm in his books now.",
         "road": {
           "id": "flv_dragons_accountant.cut",
-          "hint": "The kobold would gladly rule one more column for you."
+          "hint": "The kobold would rule one more column for you, if you asked him."
+        },
+        "by_truth": {
+          "honest": {
+            "outcome": "Snerk goes pale beneath his green, for every coin that you take is a coin the villages will never see. But he looks from you to the sleeping dragon, and with a trembling hand he rules a fourth column and heads it YOU.",
+            "chronicle": "Made the dragon's kobold pay me out of the villages' share."
+          }
         }
       },
       {
@@ -9417,7 +9618,7 @@
         }
       },
       {
-        "label": "Accept his toast (free, but risky)",
+        "label": "Accept his toast",
         "reward": {
           "type": "hp_restore_pct",
           "amount": 10
@@ -9789,10 +9990,6 @@
       },
       {
         "label": "Show the pilgrims his pardons are forged",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 15
-        },
         "quiz": {
           "subject": "history",
           "tier": 2,
@@ -9803,6 +10000,10 @@
         },
         "pass": {
           "outcome": "Every pardon declares itself \"given at Rome\" and is dated in the reign of a Pope who had lain a hundred years dead when the seal was cut. Though his minders cuff you for it, you read aloud the date and the name, and the years of that Pope's reign, until an old pilgrim who once walked to Rome begins to laugh, and soon they are all laughing. The Pardoner packs up his pig's bones with great dignity and takes his departure.",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 15
+          },
           "karma": 1,
           "karma_kind": "forgo",
           "deeds": [
@@ -9813,6 +10014,10 @@
         },
         "fail": {
           "outcome": "You mistake the Pope, and while his minders beat you he corrects you beautifully before them all, so that the pilgrims buy twice as much as before.",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 15
+          },
           "karma": 1,
           "karma_kind": "forgo",
           "deeds": [
@@ -10069,7 +10274,7 @@
         "a tortoise shell with strings"
       ]
     },
-    "text": "A young man leans against the wall with folded arms, smiling like one who knows a jest that is yet to be told. His traveller's hat has two small pinions tucked in the band, and he carries a staff with two snakes carved round it, of which one blinks. On his back hangs a tortoise shell with strings. \"I left something for you at a crossroads,\" he says, \"probably, or else I will have done. Do you care to make a trade?\"",
+    "text": "A young man leans against the wall with folded arms, smiling like one who knows a jest that is yet to be told. His traveller's hat has two small pinions tucked in the band, and on his back hangs a tortoise shell with strings. \"I left something for you at a crossroads,\" he says, \"probably, or else I will have done. Do you care to make a trade?\"",
     "text_variants": [
       {
         "when": {
@@ -10077,7 +10282,7 @@
             "noticed.hermes"
           ]
         },
-        "text": "A young man leans against the wall with folded arms, smiling like one who knows a jest that is yet to be told. His traveller's hat has two small pinions tucked in the band, and he carries a staff with two snakes carved round it, of which one blinks. On his back hangs a tortoise shell with strings. \"I left something for you at a crossroads,\" he says, \"probably, or else I will have done. Do you care to make a trade?\" Then he looks at you again. \"We have met before. You watched my father's pitcher, and he is still talking about it.\""
+        "text": "A young man leans against the wall with folded arms, smiling like one who knows a jest that is yet to be told. His traveller's hat has two small pinions tucked in the band, and on his back hangs a tortoise shell with strings. \"I left something for you at a crossroads,\" he says, \"probably, or else I will have done. Do you care to make a trade?\" Then he looks at you again. \"We have met before. You watched my father's pitcher, and he is still talking about it.\""
       }
     ],
     "options": [
@@ -10108,7 +10313,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "He laughs until he must hold to the wall. \"I was one day old!\" he says. \"I walked them backward so that the tracks pointed the wrong way, and then I paid him off with the lyre of my making.\" He taps the tortoise shell and says, \"Clever mortal.\"",
+          "outcome": "He laughs until he must hold to the wall. \"I was one day old!\" he says. \"I walked them backward so that the tracks pointed the wrong way, and then I paid him off with the lyre of my making.\" He taps the tortoise shell, and of the two snakes carved round the staff at his side, one blinks at you. \"Clever mortal,\" he says.",
           "reward": {
             "type": "stat",
             "stat": "DEX",
@@ -10209,7 +10414,7 @@
         "a fish's gall"
       ]
     },
-    "text": "As you go upon your way, a young man with a traveller's staff and a dog at his heels falls into step beside you as though it had been agreed between you. \"I am Azarias, son of the great Ananias, one of your own kin,\" he says, while the dog wags at you as at an old friend. Beneath his arm is a fish wrapped in leaves, and he talks of it a great deal. He breaks a loaf of his own and offers you the half. The other half he holds as he speaks, and later it is gone, though you never see him eat.",
+    "text": "As you go upon your way, a young man with a traveller's staff and a dog at his heels falls into step beside you as though it had been agreed between you. \"I am Azarias, one of your own kin,\" he says, while the dog wags at you as at an old friend. Beneath his arm is a fish wrapped in leaves, and he talks of it a great deal. He breaks a loaf of his own and offers you the half, and the other half he holds as he speaks.",
     "escorts": {
       "escort_azarias": {
         "id": "azarias",
@@ -10285,7 +10490,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "\"The heart and liver, when they are burned, drive off a demon, and the gall heals eyes,\" he says, and he glances at you sidelong. \"You know the story.\"",
+          "outcome": "\"The heart and liver, when they are burned, drive off a demon, and the gall heals eyes,\" he says, and he glances at you sidelong. \"You know the story.\" So you do, for this is the fish of the Tigris that leapt at young Tobias, and the guide who walked beside Tobias on that road called himself Azarias, son of the great Ananias. You mark too that the half loaf he held is gone, though not once have you seen him put it to his mouth.",
           "reward": {
             "type": "specific_item",
             "item_type": "artifact",
@@ -10418,7 +10623,7 @@
       },
       {
         "label": "Listen to the end of the song yourself",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 25
         },
@@ -10522,6 +10727,7 @@
             "count": 4
           }
         ],
+        "fight_start": "standoff",
         "deeds": [
           "told.thoth_lost_book"
         ],
@@ -10550,6 +10756,7 @@
             "count": 6
           }
         ],
+        "fight_start": "standoff",
         "deeds": [
           "wrong.kept_thoth"
         ],
@@ -11187,7 +11394,7 @@
     "options": [
       {
         "label": "Let the echo channel through you",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 5
         },
@@ -11527,6 +11734,7 @@
         "fight": {
           "monster_id": "green_knight"
         },
+        "fight_start": "standoff",
         "deeds": [
           "told.green_chapel_fought"
         ],
@@ -11816,8 +12024,8 @@
       {
         "label": "Tell her he never ran",
         "naive": true,
-        "warning": "Tell her I never ran.",
-        "cost": {
+        "warning": "But Eyvind catches at your sleeve and begs you, \"Tell her I never ran.\"",
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
@@ -11922,7 +12130,7 @@
         "the small print"
       ]
     },
-    "text": "Where four corridors meet, a gentleman in a black coat sits upon a milestone tuning a fiddle, and about him is the scent of good cologne and, beneath it, of struck matches. \"Are you not weary of being questioned?\" he asks. \"Everyone down here is forever putting you to the test. Only sign, and the answers will come to you sooner from here to the bottom.\" He holds out a pen and a paper covered in very small writing, and you notice that one of his boots is the wrong shape, as though there were no toes within it. \"The payment comes later,\" he says, \"and very much later.\"",
+    "text": "Where four corridors meet, a gentleman in a black coat sits upon a milestone tuning a fiddle, and about him is the scent of good cologne and, beneath it, of struck matches. \"Are you not weary of being questioned?\" he asks. \"Everyone down here is forever putting you to the test. Only sign, and the answers will come to you sooner from here to the bottom.\" He holds out a pen and a paper covered in very small writing. \"The payment comes later,\" he says, \"and very much later.\"",
     "options": [
       {
         "label": "Sign",
@@ -11954,7 +12162,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "It is slow work, for the print grows smaller as it goes, but in the last line, in a hand like a scratch, you find it: that the signatory's name shall be set down in the book that is not kept by the Other Fellow. You understand that this is the wrong book to have your name in, and when you look up he is already smiling, a little ruefully. You tear the paper in half and then in quarters. \"Some other crossroads, then,\" he says, and afterward there is only a scorched place on the milestone where he sat.",
+          "outcome": "It is slow work, for the print grows smaller as it goes, but in the last line, in a hand like a scratch, you find it: that the signatory's name shall be set down in the book that is not kept by the Other Fellow. You understand that this is the wrong book to have your name in, and when you look up he is already smiling, a little ruefully, and you see that one of his boots is the wrong shape, as though there were no toes within it. You tear the paper in half and then in quarters. \"Some other crossroads, then,\" he says, and afterward there is only a scorched place on the milestone where he sat.",
           "karma": 1,
           "karma_kind": "forgo",
           "reward": {
@@ -12014,23 +12222,24 @@
     "max_level": 80,
     "role": "story",
     "stakes": "light",
-    "text": "In the midst of the corridor stands a great copper jar, and its lead stopper is stamped with a six-pointed seal and with a warning in three dead languages. The jar is rattling, and out of it speaks a voice of great dignity. \"I am aware how this must appear to you, but I have been shut in here for eighteen hundred years. Open it, and I will reward you as you deserve.\"",
+    "text": "In the midst of the corridor stands a great copper jar, and its lead stopper is stamped with a six-pointed seal. The jar is rattling, and out of it speaks a voice of great dignity. \"I am aware how this must appear to you, but I have been shut in here for eighteen hundred years. Open it, and I will reward you as you deserve.\"",
     "options": [
       {
         "label": "Open the jar",
         "naive": true,
         "warning": "Open it, and I will reward you as you deserve.",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 5
-        },
         "fight": "whirlwind_jinni",
         "outcome": "The seal cuts your hands as it yields, and the jinni pours out in a pillar of furious wind and towers over you. \"For the first hundred years I swore that I would make my deliverer rich,\" it says, \"and for the next that I would open to him the treasures of the earth, and for the next that I would grant him three wishes. But after that I swore that I would slay whoever set me free.\"",
         "chronicle": "Opened a copper jar for reward. Its prisoner had sworn off rewards.",
         "road": {
           "id": "flv_djinn_in_a_bottle.open",
           "hint": "A long captivity may sour a prisoner's promise."
-        }
+        },
+        "loss": {
+          "type": "hp_pct",
+          "amount": 5
+        },
+        "fight_start": "standoff"
       },
       {
         "label": "Slide coins under the stopper and bargain (150 gold)",
@@ -12055,7 +12264,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "You know the tale of the fisherman from the Thousand and One Nights, so you raise the stopper an inch and declare that you do not believe so great a being was ever in so small a jar. The jinni is affronted and pours itself back within to prove it, whereupon you drive the seal home. Then you make your bargain with the jinni on the inside, and it ends as the tale does with a promise kept, for it tells you where a thing of value lies and who must never hear of it.",
+          "outcome": "You know the seal of Solomon upon the lead, and you know the tale of the fisherman from the Thousand and One Nights, so you raise the stopper an inch and declare that you do not believe so great a being was ever in so small a jar. The jinni is affronted and pours itself back within to prove it, whereupon you drive the seal home. Then you make your bargain with the jinni on the inside, and it ends as the tale does with a promise kept, for it tells you where a thing of value lies and who must never hear of it.",
           "reward": {
             "type": "multi",
             "rewards": [
@@ -12115,7 +12324,7 @@
         "smells faintly of olives"
       ]
     },
-    "text": "A woman stands among the fallen columns as though the temple had been raised about her. Her eyes are the grey of storm clouds before the lightning, and upon her shoulder perches an owl that is not quite an owl. Beside her a spear is propped against the wall like a broom, and the air smells faintly of olives. \"You have come a long way into my house,\" she says, \"and I am curious to learn whether your mind has grown as keen as your ambition.\"",
+    "text": "A woman stands among the fallen columns as though the temple had been raised about her. Her eyes are the grey of storm clouds before the lightning, and upon her shoulder perches an owl that is not quite an owl. \"You have come a long way into my house,\" she says, \"and I am curious to learn whether your mind has grown as keen as your ambition.\"",
     "options": [
       {
         "label": "Ask whether Arachne's tapestry had a single flaw",
@@ -12128,7 +12337,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "Her eyes turn the grey of a storm about to break. \"There was no flaw,\" she says at last, \"not a single one, and it was that which I could not endure.\" The owl hoots softly, as at a jest. \"Most mortals ask me what lies at the bottom, but you have asked the one question upon which I still brood.\" With that she touches your eyelids.",
+          "outcome": "Her eyes turn the grey of a storm about to break. \"There was no flaw,\" she says at last, \"not a single one, and it was that which I could not endure.\" The owl hoots softly, as at a jest. \"Most mortals ask me what lies at the bottom, but you have asked the one question upon which I still brood.\" With that she takes up a spear that was propped against the wall like a broom, and the air about her smells faintly of olives as she leans near and touches your eyelids.",
           "reward": {
             "type": "stat",
             "stat": "PER",
@@ -12279,7 +12488,7 @@
     "options": [
       {
         "label": "Reach for what was lost",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 6
         },
@@ -12517,7 +12726,7 @@
         "label": "Open the bronze door a crack",
         "naive": true,
         "warning": "Open the door a crack, and I will give you time.",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 10
         },
@@ -12565,13 +12774,17 @@
     "max_level": 98,
     "role": "story",
     "stakes": "medium",
-    "text": "In the middle of the corridor kneels a man in the black and yellow of the Locust's heralds, his banner cast down and his hands held high. \"Give me sanctuary,\" he begs, \"for I have done with them. I know where the Destroyer is weak, and I will tell you all of it if only you will hide me.\" As he speaks he glances often back along the way. You see also that his shadow lies the wrong way, toward the torch.",
+    "truths": {
+      "spy": 2,
+      "turned": 1
+    },
+    "text": "In the middle of the corridor kneels a man in the black and yellow of the Locust's heralds, his banner cast down and his hands held high. \"Give me sanctuary,\" he begs, \"for I have done with them. I know where the Destroyer is weak, and I will tell you all of it if only you will hide me.\" As he speaks he glances often back along the way.",
     "options": [
       {
         "label": "Hide him in the side passage and hear him out",
         "naive": true,
-        "warning": "You see also that his shadow lies the wrong way, toward the torch.",
-        "cost": {
+        "warning": "As he speaks he glances often back along the way.",
+        "loss": {
           "type": "hp_pct",
           "amount": 25
         },
@@ -12580,13 +12793,31 @@
           "monster_id": "locust_cultist",
           "count": 3
         },
+        "fight_start": "standoff",
         "deeds": [
           "met.false_herald"
         ],
-        "chronicle": "Sheltered a false Locust herald. Should have checked his shadow.",
+        "chronicle": "Sheltered a Locust herald. He knifed me and fetched his friends.",
         "road": {
           "id": "flv_defector.hide",
-          "hint": "Look to the man's shadow, for an honest man's does not fall toward the torch."
+          "hint": "A herald who glances back so often may fear pursuers, or be watching for his friends."
+        },
+        "by_truth": {
+          "turned": {
+            "loss": null,
+            "fight": null,
+            "fight_start": null,
+            "outcome": "He thanks you with tears, and from the dark of the side passage you watch three soldiers of the Locust go hurrying by with their torches, and not one of them looks in. When they are gone he tells you in a whisper where the pickets stand upon the roads below, and that fire, frost and venom are the Destroyer's own, though what is holy wounds him most of all. Then he leaves his black and yellow tabard lying in the dust and climbs away by the road that you came.",
+            "reward": {
+              "type": "effect",
+              "effect": "clairvoyant",
+              "duration": 50
+            },
+            "deeds": [
+              "aid.turned_herald"
+            ],
+            "chronicle": "Hid a Locust herald from his own men. He named their pickets."
+          }
         }
       },
       {
@@ -12600,7 +12831,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "He says first that he came past the eastern pickets at dusk, and next that they were the western ones, at the changing of the watch, and at last that there were no pickets at all, since he is a herald and they let heralds pass. You lay the three tales side by side before him, and he hears the flaw as clearly as you. At once he takes to his heels, and from his sleeve falls a folded paper. It holds his true orders, and it names the place to which he was to lead you, so that you may now go round it.",
+          "outcome": "He says first that he came past the eastern pickets at dusk, and next that they were the western ones, at the changing of the watch, and at last that there were no pickets at all, since he is a herald and they let heralds pass. You lay the three tales side by side before him, and he hears the flaw as clearly as you. At once he takes to his heels, and as he runs past the torch you see that his shadow falls the wrong way, toward the flame. From his sleeve falls a folded paper. It holds his true orders, and it names the place to which he was to lead you, so that you may now go round it.",
           "karma": 1,
           "karma_kind": "judgment",
           "reward": {
@@ -12611,18 +12842,45 @@
           "deeds": [
             "noticed.false_herald"
           ],
-          "chronicle": "Caught a herald in three stories. Have the orders he dropped."
+          "chronicle": "Caught a herald in three stories. Have the orders he dropped.",
+          "by_truth": {
+            "turned": {
+              "outcome": "Three times he tells it, and three times it is the same: the eastern pickets at dusk, at the changing of the watch, with his banner wrapped about him and a sentry coughing over the fire, so that you believe him, for a true tale does not change in the telling. As he rises to follow you, his shadow falls as any man's does, away from the torch. So you hide him in the side passage until three soldiers of the Locust have gone hurrying by, and then he draws the pickets of the roads below for you in the dust, and tells you that what is holy wounds the Destroyer most of all. At the last he leaves his black and yellow tabard where he knelt and climbs away by the road that you came.",
+              "deeds": [
+                "aid.turned_herald"
+              ],
+              "chronicle": "A Locust herald's tale held true. Hid him; he named the pickets."
+            }
+          }
         },
         "fail": {
-          "outcome": "His tale holds together as far as you can follow it, so that you do not see the knife until he has struck.",
+          "outcome": "His tale holds together as far as you can follow it, so that you do not see the knife until he has struck, and then he runs to bring his friends to you.",
           "fight": {
             "monster_id": "locust_cultist",
             "count": 3
           },
+          "fight_start": "standoff",
           "chronicle": "Found no flaw in a herald's tale of escape. He knifed me.",
-          "cost": {
+          "loss": {
             "type": "hp_pct",
             "amount": 25
+          },
+          "by_truth": {
+            "turned": {
+              "loss": null,
+              "fight": null,
+              "fight_start": null,
+              "outcome": "His tale holds together as far as you can follow it, though whether that is because it is true you cannot tell, and so you hide him all the same. Three soldiers of the Locust go hurrying by without a glance into the side passage, and when they are gone he tells you in a whisper where the pickets stand upon the roads below. Then he leaves his tabard lying in the dust and climbs away by the road that you came.",
+              "reward": {
+                "type": "effect",
+                "effect": "clairvoyant",
+                "duration": 50
+              },
+              "deeds": [
+                "aid.turned_herald"
+              ],
+              "chronicle": "Could not fault a herald's tale. Hid him; he named the pickets."
+            }
           }
         },
         "road": {
@@ -12640,6 +12898,15 @@
         "road": {
           "id": "flv_defector.turn_away",
           "hint": "A man who flees for his life will seldom walk at ease."
+        },
+        "by_truth": {
+          "turned": {
+            "outcome": "He gets to his feet and leaves his banner lying where it fell, and he goes on up the corridor alone, looking back at every step. A little while afterward three soldiers of the Locust go hurrying by in the way that he went.",
+            "deeds": [
+              "lost.turned_herald"
+            ],
+            "chronicle": "Refused sanctuary to a Locust herald. Soldiers went after him."
+          }
         }
       },
       {
@@ -12648,13 +12915,23 @@
         "fight": {
           "monster_id": "locust_herald"
         },
+        "fight_start": "standoff",
         "deeds": [
           "slew.false_herald"
         ],
         "chronicle": "Struck down a kneeling herald mid-tale. Too quick to be a penitent.",
         "road": {
           "id": "flv_defector.strike",
-          "hint": "A blow would find the traitor out only by luck."
+          "hint": "A blow struck at a kneeling man cannot show whether his tale was true."
+        },
+        "by_truth": {
+          "turned": {
+            "outcome": "Before your stroke can land he is on his feet with a knife in his hand, for no herald of the Locust goes unarmed, and he fights you for his life, crying all the while that he came to you in good faith.",
+            "deeds": [
+              "lost.turned_herald"
+            ],
+            "chronicle": "Struck at a kneeling herald. He fought, swearing he had truly turned."
+          }
         }
       }
     ]
@@ -12683,15 +12960,15 @@
         "label": "Take his short way to the bottom",
         "naive": true,
         "warning": "It is the same way that my crew took.",
-        "cost": {
-          "type": "sp_pct",
-          "amount": 25
-        },
         "outcome": "His short way is magnificent, and it is false. It leads you along a ledge and down a chimney in the rock and round about for some hours, until you climb wearily out of a ditch beside a tall flame with two tips, and hear it laughing at you.",
         "chronicle": "Took a burning man's short way down. It led back to him, hours on.",
         "road": {
           "id": "flv_ulysses_flame.short_way",
           "hint": "A grand voice in a flame once persuaded a whole crew to their drowning."
+        },
+        "loss": {
+          "type": "sp_pct",
+          "amount": 25
         }
       },
       {
@@ -13470,17 +13747,18 @@
       "id": "azazel",
       "name": "Azazel"
     },
-    "text": "In a pit floored with jagged stones a great winged figure lies bound hand and foot, with darkness heaped over him like a blanket and his wings all broken feathers and iron. He lifts up a face of terrible beauty. \"I taught your kind the working of metal,\" he says, \"swords and shields and breastplates, and bracelets also, and paint for the eyes. All your wars were begun at my forge, and for that teaching I was bound. Loose one chain, or only listen, and I will give to your blade the last thing that I know of steel, so that you shall never again have need of a smith.\"",
+    "text": "In a deep pit a great winged figure lies bound in chains, with darkness heaped over him like a blanket and his wings all broken feathers and iron. He lifts up a face of terrible beauty. \"I taught your kind the working of metal,\" he says, \"swords and shields and breastplates. All your wars were begun at my forge, and for that teaching I was bound. Loose one chain, or only listen, and I will give to your blade the last thing that I know of steel, so that you shall never again have need of a smith.\"",
     "options": [
       {
         "label": "Loose one chain",
         "naive": true,
-        "warning": "Loose one chain, or only listen,",
-        "cost": {
+        "warning": "In a deep pit a great winged figure lies bound in chains, with darkness heaped over him like a blanket and his wings all broken feathers and iron.",
+        "loss": {
           "type": "hp_pct",
           "amount": 10
         },
         "fight": "void_seraph",
+        "fight_start": "standoff",
         "outcome": "The chain parts with the sound of a bell that breaks. He makes no move to rise, but only laughs, and out of the darkness that is heaped upon him something with too many wings comes for you.",
         "chronicle": "Loosed a bound angel to be taught. Something came out of his dark.",
         "road": {
@@ -13517,7 +13795,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "\"Azazel,\" you say, for the Book of Enoch tells of this Watcher, who taught men the making of swords and shields and breastplates, and of ornaments, and all the arts that corrupted them. Raphael was sent to bind him hand and foot and cast him into the darkness in Dudael, to heap rough and jagged rocks upon him and cover his face until the day of judgment. \"Here you shall stay,\" you tell him, and he turns his face again into the dark.",
+          "outcome": "\"Azazel,\" you say, for the Book of Enoch tells of this Watcher, who taught men the making of swords and shields and breastplates, and of bracelets and the painting of the eyes, and all the arts that corrupted them. Raphael was sent to bind him hand and foot and cast him into the darkness in Dudael, to heap rough and jagged rocks upon him and cover his face until the day of judgment, and you see now that the floor of this pit is all jagged stones. \"Here you shall stay,\" you tell him, and he turns his face again into the dark.",
           "karma": 1,
           "karma_kind": "judgment",
           "reward": {
@@ -13532,9 +13810,9 @@
         },
         "fail": {
           "outcome": "You search for his name while he talks, and his voice creeps into your searching, so that when you tear yourself away your head is ringing with it. Long afterward you remember from the Book of Enoch that this was Azazel, who taught war to men and was bound by Raphael in the darkness of Dudael until the day of judgment.",
-          "cost": {
+          "loss": {
             "type": "mp_pct",
-            "amount": 25
+            "amount": 10
           },
           "chronicle": "Failed to name Azazel of Enoch in time. His voice got into my head."
         },

@@ -64,12 +64,12 @@ def test_ladders_rise_and_stay_under_the_cap():
         assert vals[-1] <= max(cap, 1.0), k
 
 
-def test_lesser_and_greater_forms():
+def test_plain_and_plus_forms():
     iw = ALL['iron_will']
-    assert E.level_value(iw, 3) == pytest.approx(0.46)                  # tier II lesser
-    assert E.level_value(iw, 4) == pytest.approx((0.46 + 0.64) / 2)      # tier II greater
+    assert E.level_value(iw, 3) == pytest.approx(0.46)                  # tier II
+    assert E.level_value(iw, 4) == pytest.approx((0.46 + 0.64) / 2)      # tier II+
     assert E.display_name(iw, 3) == 'of Iron Will II'
-    assert E.display_name(iw, 4) == 'of Greater Iron Will II'
+    assert E.display_name(iw, 4) == 'of Iron Will II+'     # 'Greater ... II' until 2026-11-27
 
 
 def test_a_roll_respects_where_an_enchantment_is_found():
@@ -91,7 +91,7 @@ def _piece(tpl, slot_ench, level, mat='damascus_steel'):
 
 def test_a_made_piece_carries_its_name_line_and_grants():
     helm = _piece('steel_helm', 'telepathy', 6)
-    assert helm.name.endswith('of Greater Telepathy III')
+    assert helm.name.endswith('of Telepathy III+')
     assert helm.special.startswith('Lets you sense minds')
     assert helm.on_equip_status == 'telepathy'
     gloves = _piece('gauntlets', 'ogre_power', 9)

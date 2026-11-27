@@ -56,8 +56,9 @@ A common piece is **template x material x enchantment level**:
 - the **enchantment level** 0-10 (0 = plain) is rolled when the piece is
   found (`gear.roll_level`, bells by floor in `gear_rules.json` `levels`).
   Its **tier** is `ceil(level / 2)`: the quiz tier, and on body armour and
-  shields the plus (`gear.plus_for_level`). Odd levels are a tier's lesser
-  form, even levels its greater ("of Greater Iron Will II").
+  shields the plus (`gear.plus_for_level`). Odd levels are a tier's plain
+  form ("of Iron Will II"), even levels its stronger half ("of Iron Will II+";
+  it read "of Greater Iron Will II" until 2026-11-27).
 - **How much magic a material holds** (2026-11-19, Brandon: "lore caps;
   some materials hold magic better, even if they're not inherently
   stronger"). A common body armour or shield holds at most its material's
@@ -506,7 +507,7 @@ level on the same bells, so a ring found deep is a stronger ring:
 |---|---|---|
 | Protection | ring | a saving throw: shrugs off 16 / 19 / 24 / 28 / 28% of any attack's rider |
 | Spell Turning | ring | takes 30 / 46 / 52 / 52 / 52% off the damage of magic, shadow and psionic attacks |
-| Regeneration | ring | mends 11-33% of the health bar per hundred turns |
+| Regeneration | ring | mends 11-36% of the health bar per hundred turns; its mending runs the hunger clock on by what rest would take (twice to four and a half times as hungry while it mends), and it cannot mend on an empty belly |
 | Invisibility | ring | invisible; the veil slips when you strike and settles after 10 .. 2 quiet turns (from tier II) |
 | Sustenance | ring | hunger comes on 33-75% more slowly |
 | Wizardry | ring | spells cost 10-30% less mana |
@@ -533,7 +534,7 @@ counts and the question stays open (`quiz_engine.daimonion_hook`,
 
 `tools/content/unique_armor_ladder_2026_11.py`: a named piece's tier is a
 step above the commons of its depth (never under its authored tier; start
-kits and quest pieces keep theirs), its level that tier's greater form. A
+kits and quest pieces keep theirs), its level that tier's plus form (II+). A
 named body armour or shield has base + plus AC (a chain-equip one keeps its
 tier ladder's AC). One found by depth has at least `gear.named_ac_floor` of
 its peak floor: the common par there plus 2 for body armour, 1 for a shield

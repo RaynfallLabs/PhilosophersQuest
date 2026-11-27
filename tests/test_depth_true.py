@@ -112,7 +112,7 @@ def test_the_new_deep_anchors_teach_with_one_question_and_keep_the_karma_rules()
     """Each new deep anchor asks one question (threshold 1 of 1) where
     knowing decides the outcome, records deeds, and uses an existing sprite;
     a judgment point sits only in a quiz pass beside a naive choice."""
-    from encounter_schema import has_naive_sibling, is_quiz, option_branches
+    from encounter_schema import has_naive_sibling, is_quiz, option_branches, source_branch
     new = ('dwarf_siblings', 'lawrence_gridiron', 'sigyn_bowl', 'swan_shirt', 'thrym_wedding',
            'rich_man_gulf', 'euphrates_four')
     by_tag = {e['tag']: e for e in npc_encounters.ENCOUNTERS}
@@ -130,7 +130,7 @@ def test_the_new_deep_anchors_teach_with_one_question_and_keep_the_karma_rules()
             for b in option_branches(o):
                 assert b.get('deeds'), (tag, o['label'])
                 if b.get('karma_kind') == 'judgment' and int(b.get('karma', 0)) > 0:
-                    assert b is o.get('pass') and has_naive_sibling(e, o), (tag, o['label'])
+                    assert source_branch(b) is o.get('pass') and has_naive_sibling(e, o),                         (tag, o['label'])
     # Geography is asked somewhere in the anchors now (it was asked nowhere).
     assert any(o.get('quiz', {}).get('subject') == 'geography'
                for e in npc_encounters.ENCOUNTERS for o in e['options'])

@@ -57,9 +57,10 @@ def for_slot(slot: str) -> dict:
 # ------------------------------------------------------------------ levels
 
 def level_value(ench: dict, level: int) -> float:
-    """The ladder's value at level 1-10: a tier's lesser form (odd level)
-    takes the tier's value, its greater form (even) the halfway point to
-    the next tier (tier V's greater form goes on by half the last step)."""
+    """The ladder's value at level 1-10: a tier's plain form (odd level,
+    "II") takes the tier's value, its plus form (even, "II+") the halfway
+    point to the next tier (tier V's plus form goes on by half the last
+    step)."""
     tiers = ench.get('tiers') or []
     if not tiers or level <= 0:
         return 0.0
@@ -72,7 +73,7 @@ def level_value(ench: dict, level: int) -> float:
         elif t > 0:
             v = v + max(0.0, (v - float(tiers[t - 1])) / 2)
             if ench.get('lane') == 'guard' or ench.get('guards'):
-                # Tier V's greater form goes on by half the last step, never
+                # Tier V's plus form goes on by half the last step, never
                 # past the model's 80% cap on any guard (LADDER_CAP).
                 v = min(v, GUARD_CAP)
     return v
@@ -141,20 +142,23 @@ def _ordinal(n: int) -> str:
     return f"{n}{suffix}"
 
 
+def tier_mark(level: int) -> str:
+    """The tier a level 1-10 is, as a name shows it: 'II' for a tier's plain
+    form (odd level), 'II+' for its stronger half (even). It said "Greater"
+    before the name until 2026-11-27 (Brandon: "Greater and a numeric
+    modifier? and it's just tier 1, too!")."""
+    lv = int(level)
+    return f"{ROMAN[tier_of(lv) - 1]}{'+' if lv > 0 and lv % 2 == 0 else ''}"
+
+
 def display_name(ench: dict, level: int) -> str:
-    """'of Iron Will II' or 'of Greater Iron Will II'; a name that is a
-    title keeps its article first: 'of the Greater Scholar II' (it read
-    'of Greater the Scholar II')."""
-    t = tier_of(level)
-    name = str(ench['name'])
-    if level % 2 == 0:
-        name = (f"the Greater {name[4:]}" if name.lower().startswith('the ')
-                else f"Greater {name}")
-    return f"of {name} {ROMAN[t - 1]}"
+    """'of Iron Will II' or 'of Iron Will II+'; a name that is a title keeps
+    its article: 'of the Hair Shirt III+'."""
+    return f"of {ench['name']} {tier_mark(level)}"
 
 
 def label(piece) -> str:
-    """'Iron Will II' / 'Greater Iron Will II' for a piece's enchantment
+    """'Iron Will II' / 'Iron Will II+' for a piece's enchantment
     ('' if it has none)."""
     ench = get(getattr(piece, 'ench_id', ''))
     level = int(getattr(piece, 'ench_level', 0) or 0)
@@ -192,10 +196,11 @@ def working_line(piece, buc_known: bool = False) -> str:
 
 def card_line(piece, buc_known: bool = False) -> str:
     """The enchantment as a card says it: its full name, then what it does
-    ("Greater Night Eyes V: Lets you see in the dark..."). A named piece's
-    ``ench_line`` begins with the plain name ("Night Eyes V: ..."), and the
-    cards printed both ("Greater Night Eyes V: Night Eyes V: ..."). ''
-    when the piece has none. What it does is said as this copy works
+    ("Night Eyes V+: Lets you see in the dark..."). A named piece's
+    ``ench_line`` begins with the name too ("Night Eyes V+: ..."; one made
+    before 2026-11-27 with the bare tier, "Night Eyes V: ..."), and the cards
+    printed both ("Night Eyes V+: Night Eyes V: ..."). '' when the piece
+    has none. What it does is said as this copy works
     (``working_line``)."""
     el = working_line(piece, buc_known)
     lab = label(piece)
@@ -203,7 +208,7 @@ def card_line(piece, buc_known: bool = False) -> str:
         return el
     ench = get(getattr(piece, 'ench_id', '')) or {}
     level = int(getattr(piece, 'ench_level', 0) or 0)
-    plain = f"{ench.get('name', '')} {ROMAN[tier_of(level) - 1]}" if ench else ''
+    plain = f"{ench.get('name', '')} {ROMAN[tier_of(level) - 1]}" if ench else ''   # (an older line)
     for head in (lab, plain):
         if head and el.lower().startswith(head.lower()):
             el = el[len(head):].lstrip(' :').strip()
@@ -236,7 +241,7 @@ def apply_named(piece) -> None:
     if not ench:
         return
     level = int(getattr(piece, 'ench_level', 0) or 0)
-    piece.ench_line = f"{ench['name']} {ROMAN[tier_of(level) - 1]}: {describe(ench, level)}"
+    piece.ench_line = f"{ench['name']} {tier_mark(level)}: {describe(ench, level)}"
     _grant(piece, ench, level)
 
 

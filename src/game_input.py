@@ -518,6 +518,12 @@ class InputMixin:
                 # pack, ready (lowercase h harvests; game_horns._qa_horns).
                 self._qa_horns()
                 return True
+            if uni == 'J' and getattr(self.player, 'qa_tools', False):
+                # Titivillus QA build: the next lure beside the hero, the
+                # Crying Girl first, once in each of its truths
+                # (game_encounters._qa_lures; the encounter review).
+                self._qa_lures()
+                return True
             if uni == 'Y' and getattr(self.player, 'qa_tools', False):
                 # Titivillus QA build: the next of the MONSTERS AND MAGIC kinds
                 # (2026-11-19) set down beside the hero (game_lore_powers).

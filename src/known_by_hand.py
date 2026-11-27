@@ -15,8 +15,8 @@ kind and asks its own quiz.
     known kind asks its own quiz"). The hero remembers the highest tier he
     has put on (Player.by_hand_ring_tiers): a ring of that tier or lower
     goes on with no quiz, a higher one asks its own once. The tier is the
-    one its quiz is set at (gear.tier_for_level: a lesser and a greater
-    form share one), so a Ring of Greater Protection V on floor 95 asks
+    one its quiz is set at (gear.tier_for_level: a tier's plain and plus
+    forms share one), so a Ring of Protection V+ on floor 95 asks
     though a Ring of Protection I was worn on floor 2. Belts have no kinds
     today: each is a named one, one quiz.
   * A chain-equip legend (chain_equip.py) remembers the BEST chain reached
@@ -85,7 +85,7 @@ def levelled(item) -> bool:
 
 def ring_tier(item) -> int:
     """The tier of a kind ring's level, the tier its quiz is set at (a
-    lesser and a greater form share one)."""
+    plain and a plus form share one: II and II+)."""
     import gear
     return gear.tier_for_level(int(getattr(item, 'ench_level', 0) or 0))
 
