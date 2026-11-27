@@ -2662,7 +2662,7 @@
     "options": [
       {
         "label": "Touch the mirror",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 6
         },
@@ -2670,7 +2670,7 @@
           "type": "random_item",
           "category": "accessory"
         },
-        "outcome": "The glass is cold as ice and yields like water. Something is pressed into your palm, and when you snatch back your hand your reflection wears a look of content. A small thing lies in your hand, and you have no memory of ever having lost it.",
+        "outcome": "The glass is cold as ice and yields like water, and the cold of it bites deep into your arm. Something is pressed into your palm, and when you snatch back your hand your reflection wears a look of content. A small thing lies in your hand, and you have no memory of ever having lost it.",
         "chronicle": "Touched a mirror that smiled first. Wearing what it gave me, warily.",
         "road": {
           "id": "flv_cursed_mirror.touch",
@@ -2832,7 +2832,7 @@
     "options": [
       {
         "label": "Take the paw in both hands and draw the thorn",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 10
         },
@@ -5943,6 +5943,7 @@
             "count": 2
           }
         ],
+        "fight_start": "standoff",
         "outcome": "All three come at you upon the stair, and Morrow comes foremost in that stolen cassock, as one who feels no shame in the wearing of it.",
         "deeds": [
           "slew.morrow"
@@ -5964,6 +5965,7 @@
             "count": 2
           }
         ],
+        "fight_start": "standoff",
         "outcome": "\"That you did,\" says Morrow courteously, \"and it is the reason that I am letting you go first.\"",
         "deeds": [
           "slew.morrow"
@@ -7069,11 +7071,11 @@
       },
       {
         "label": "Tell Sir Ector what you saw",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
-        "outcome": "Ector grows very quiet, and then the old man kneels in the churchyard before the boy whom he reared. Kay turns red and afterward white, and then, to give him his due, he kneels also.",
+        "outcome": "Before you have done, Kay strikes you hard with the pommel of the sword, but you tell it all the same. Ector grows very quiet, and then the old man kneels in the churchyard before the boy whom he reared. Kay turns red and afterward white, and then, to give him his due, he kneels also.",
         "deeds": [
           "forgo.kays_table",
           "told.arthur_drew"
@@ -9988,10 +9990,6 @@
       },
       {
         "label": "Show the pilgrims his pardons are forged",
-        "cost": {
-          "type": "hp_pct",
-          "amount": 15
-        },
         "quiz": {
           "subject": "history",
           "tier": 2,
@@ -10002,6 +10000,10 @@
         },
         "pass": {
           "outcome": "Every pardon declares itself \"given at Rome\" and is dated in the reign of a Pope who had lain a hundred years dead when the seal was cut. Though his minders cuff you for it, you read aloud the date and the name, and the years of that Pope's reign, until an old pilgrim who once walked to Rome begins to laugh, and soon they are all laughing. The Pardoner packs up his pig's bones with great dignity and takes his departure.",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 15
+          },
           "karma": 1,
           "karma_kind": "forgo",
           "deeds": [
@@ -10012,6 +10014,10 @@
         },
         "fail": {
           "outcome": "You mistake the Pope, and while his minders beat you he corrects you beautifully before them all, so that the pilgrims buy twice as much as before.",
+          "loss": {
+            "type": "hp_pct",
+            "amount": 15
+          },
           "karma": 1,
           "karma_kind": "forgo",
           "deeds": [

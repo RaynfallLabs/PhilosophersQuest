@@ -1066,7 +1066,7 @@
     "text": "Off the Labyrinth's upper stair lies a little hamlet under the earth, with barley beneath a sun-stone, beds of mushrooms, and a cart half laden with sacks. A thin man in a grey coat, a commissar of the city, reads from a list while two soldiers bear seed out of a cellar. A woman holds one sack to her breast. \"That is next spring,\" she says. The commissar does not raise his voice as he answers her. \"Every sack in a farmer's cellar is a child in the city who does not eat. I am not a cruel man, but I can count.\" Behind the cellar door you see that one sack lies forgotten.",
     "options": [
       {
-        "label": "Hide the forgotten sack in your pack",
+        "label": "Hide the forgotten sack in your pack, whatever the price",
         "cost": {
           "type": "gold_pct",
           "amount": 15
@@ -3738,7 +3738,7 @@
             "told.sigyn_story"
           ]
         },
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
@@ -4100,6 +4100,7 @@
         "fight": {
           "monster_id": "frostfang_giant"
         },
+        "fight_start": "standoff",
         "outcome": "The giant wakes with his fist closed about the feathers, but you are the quicker, and you drag them free and cast the shirt to her. She draws it on and is a swan, and then a woman again, laughing, as the giant heaves himself up against you. \"It was freely given,\" she says, \"and I will remember that on the day of choosing.\"",
         "deeds": [
           "forgo.swan_shirt",
@@ -4138,6 +4139,7 @@
           "fight": {
             "monster_id": "frostfang_giant"
           },
+          "fight_start": "standoff",
           "deeds": [
             "met.hrist"
           ],
@@ -4594,6 +4596,7 @@
           "monster_id": "locust_cultist",
           "count": 3
         },
+        "fight_start": "standoff",
         "outcome": "\"No,\" you answer. The captain sighs, as if you had made her day the longer, and the black shields come round upon you.",
         "deeds": [
           "met.mirela",
@@ -4614,6 +4617,7 @@
           "monster_id": "locust_cultist",
           "count": 3
         },
+        "fight_start": "standoff",
         "reward": {
           "type": "random_armor"
         },
