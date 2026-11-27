@@ -2024,7 +2024,10 @@ class MenuMixin:
             _tags = set(getattr(m, 'tags', None) or ())
             if not (_tags & BRIBE_TAGS) or (_tags & {'boss', 'legendary'}):
                 continue
-            if (m.x, m.y) not in self.visible:
+            # One he sees, in a clear line: never through a wall (a bare
+            # stand-in without Game._can_aim_at asks the tile).
+            _aim = getattr(self, '_can_aim_at', None)
+            if not (_aim(m) if _aim is not None else (m.x, m.y) in self.visible):
                 continue
             # Too proud to be bought: a mini-boss or a seal demon.
             _rc = getattr(m, 'resists_control', None)
