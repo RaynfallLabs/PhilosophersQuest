@@ -243,12 +243,13 @@ def real_index(shown: int, phantom):
 # ---------------------------------------------------------------------------
 
 def move_light(at: int, dx: int, dy: int, n: int, skip=None) -> int:
-    """The light moved over ``n`` answer cards in two columns: left and
-    right by one, up and down by a row, round the ends, never resting on
-    ``skip`` (a false answer that has faded)."""
+    """The light moved over ``n`` answer cards standing in one line (a row
+    for maths, a column otherwise: game_render._quiz_layout): any arrow
+    moves it one card, left or up back, right or down on, round the ends,
+    never resting on ``skip`` (a false answer that has faded)."""
     if n <= 0:
         return 0
-    step = dx if dx else 2 * dy
+    step = dx if dx else dy
     if not step:
         return at
     new = (at + step) % n

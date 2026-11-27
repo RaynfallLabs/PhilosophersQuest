@@ -2987,9 +2987,10 @@ class RenderMixin:
         # card's last stretch empty (VISUAL_REVIEW_2 minor 2).
         PAD = S(16)
         GAP = S(14)
+        # Between the cards of a column: a tighter step, so four rows cost
+        # little more height than the old two did.
+        ROW_GAP = S(8)
         inset = band + PAD
-        cw = (bw - inset * 2 - GAP) // 2
-        c_text_w = cw - sum(choice_text_insets())
 
         # Fixed chrome heights (header + timer + status + combat HUD are
         # measured off ``get_height`` of the fonts they actually use, so
@@ -3035,13 +3036,33 @@ class RenderMixin:
         if _ph:
             display_choices = quiz_sight.with_phantom(display_choices, _ph, display_text(_ph['text']))
             choice_answers = quiz_sight.with_phantom(choice_answers, _ph, quiz_sight.NOT_AN_ANSWER)
-        # Two columns; every bank question has four choices (two rows), but
-        # a malformed question with more extends the grid downward (and the
-        # shrink-then-scroll ladder below copes with the extra height)
-        # instead of raising (GROUNDWORK_REVIEW 6). Keys 1-4 answer the
-        # first four; the cards are always laid out for at least four.
+        # The answers stand in ONE line, in the order of the number keys
+        # (2026-11-27 play-test: the old 2 x 2 grid folded the key row 1-4
+        # into a square and players lost the order). Maths stands in one
+        # row, left to right like the keys themselves: its answers are a few
+        # digits. Every other subject stands in one column, 1 to 4 from the
+        # top, so each answer has the panel's whole width (about 75
+        # characters a line, where a quarter card holds about 12). The rule
+        # goes by subject, so a subject never changes layout mid-run; a maths
+        # answer too wide for its quarter (none in the bank) falls back to the
+        # column. A malformed question with more than four choices extends the
+        # line (the shrink-then-scroll ladder copes with the extra height)
+        # instead of raising (GROUNDWORK_REVIEW 6); the cards are always laid
+        # out for at least four.
         n_cards = max(4, len(display_choices))
-        n_rows = (n_cards + 1) // 2
+        full_w = bw - inset * 2
+        text_inset = sum(choice_text_insets())
+        row_cw = (full_w - GAP * (n_cards - 1)) // n_cards
+        as_row = False
+        if getattr(qe, 'subject', '') == 'math':
+            _row_font = self.font_md if is_combat else self.font_sm
+            as_row = all(_row_font.size(str(ch))[0] <= row_cw - text_inset
+                         for ch in display_choices)
+        if as_row:
+            cw, n_rows, card_gap = row_cw, 1, GAP
+        else:
+            cw, n_rows, card_gap = full_w, n_cards, ROW_GAP
+        c_text_w = cw - text_inset
 
         # -- Candidate font tiers (base, mid, small) -------------------
         # ``self.font_md`` is get_font('body', 26); ``self.font_sm`` is
@@ -3078,7 +3099,7 @@ class RenderMixin:
             max_c_lines = max((len(w) for w in c_wrapped), default=1)
             ch_height = max(S(52), max_c_lines * c_line_h + S(20))
             scrollable_h = (q_height + section_gap * 2
-                            + ch_height * n_rows + GAP * (n_rows - 1))
+                            + ch_height * n_rows + card_gap * (n_rows - 1))
             total_h = band + header_h + timer_h + section_gap + scrollable_h + tail_h
             return {
                 'q_lines': q_lines, 'q_line_h': q_line_h, 'q_height': q_height,
@@ -3126,10 +3147,12 @@ class RenderMixin:
         choices_top = q_y + measurement['q_height'] + section_gap * 2
         choice_rects = []
         for i in range(n_cards):
-            col = i % 2
-            row = i // 2
-            cx_ = bx + inset + col * (cw + GAP)
-            cy_ = choices_top + row * (measurement['ch_height'] + GAP)
+            if as_row:
+                cx_ = bx + inset + i * (cw + card_gap)
+                cy_ = choices_top
+            else:
+                cx_ = bx + inset
+                cy_ = choices_top + i * (measurement['ch_height'] + card_gap)
             choice_rects.append(pygame.Rect(cx_, cy_, cw, measurement['ch_height']))
 
         # The scroll region bounds the question + the rows of choices.
@@ -3179,7 +3202,8 @@ class RenderMixin:
             'display_choices': display_choices,
             'choice_answers': choice_answers,
             'bw': bw, 'bx': bx, 'by': by, 'bh': bh,
-            'cw': cw, 'PAD': PAD, 'GAP': GAP, 'band': band, 'inset': inset,
+            'cw': cw, 'PAD': PAD, 'GAP': card_gap, 'band': band, 'inset': inset,
+            'as_row': as_row,
             'header_h': header_h, 'timer_h': timer_h,
             'status_h': status_h, 'combat_h': combat_h,
             'section_gap': section_gap,
@@ -3581,7 +3605,8 @@ class RenderMixin:
         pygame.draw.line(self.screen, KT.LINE if kit else accent_dim,
                          (bx + inset, sep_y), (bx + bw - inset, sep_y))
 
-        # -- Choice cards (2 x 2 grid) — grimoire chrome via draw_choice_button --
+        # -- Choice cards (one row for maths, one column otherwise; see
+        #    _quiz_layout) — grimoire chrome via draw_choice_button --
         from fantasy_ui import draw_choice_button
         # Case-EXACT comparison (bug bash 2026-06-01) — mirrors the engine
         # fix in quiz_engine.answer(). With .lower(), grammar capitalization
