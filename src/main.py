@@ -3213,9 +3213,36 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         """The monster on (x, y) if the hero can see it there, else None."""
         return unseen.seen_monster_at(self.monsters, x, y, self.player)
 
+    def _eye_view(self):
+        """The tiles the hero's own eyes see this turn: the field of view and
+        a lit hall (_refresh_fov keeps it as ``in_view``), without what his
+        senses add to ``visible`` through walls (the Crown of Brahma, tremor
+        sense, the Erlking Mantle, Huginn and Muninn, Detect Monsters). Where
+        ``visible`` was set by other hands since (a test, a bare Game), it is
+        ``visible`` itself."""
+        vis = getattr(self, 'visible', None)
+        view = self.__dict__.get('in_view')
+        if view is None or self.__dict__.get('_in_view_of') is not vis:
+            return vis
+        return view
+
+    def _can_aim_at(self, m, *, conceal: bool = True) -> bool:
+        """The hero can aim at this creature: unseen.aimable on his own view
+        (every aim list, wand, spell, prayer, power and special asks here)."""
+        return unseen.aimable(m, self._eye_view(), self.player,
+                              getattr(self, 'dungeon', None), conceal=conceal)
+
     # Target lists (melee, ranged, throw, wand, spell, power, observe) never
     # offer a creature the hero cannot see: whatever builds the list, it is
     # filtered here as it is set. Aiming at the tile by hand still works.
+    # "Cannot see" is BOTH out of his eyes' view (behind a wall, beyond the
+    # light, the hero blinded, a creature only sensed through stone) and
+    # concealed on a tile in view (invisible, a lurker, a disguise):
+    # Game._can_aim_at. Until 2026-11-27 only the second was filtered, so F's
+    # list (built from every creature in the bow's reach) and its Tab cycled
+    # to creatures behind walls and showed a blinded hero where they stood
+    # (Brandon's play-test). With no field of view yet (``visible`` None: a
+    # bare test Game) only concealment filters, as before.
     @property
     def _target_candidates(self) -> list:
         return self.__dict__.setdefault('_target_candidates_list', [])
@@ -3223,9 +3250,12 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
     @_target_candidates.setter
     def _target_candidates(self, value):
         player = getattr(self, 'player', None)
+        vis = getattr(self, 'visible', None)
         import holds as _holds              # inside a creature, it is all he can reach (AI-3)
         self.__dict__['_target_candidates_list'] = [
-            m for m in (value or []) if not unseen.concealed(m, player)
+            m for m in (value or [])
+            if not unseen.concealed(m, player)
+            and (vis is None or self._can_aim_at(m))
             and not (player is not None and _holds.shields(player, m))]
 
     def _feel_something_there(self, m) -> bool:
@@ -3254,6 +3284,10 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         self._stray_kids_light_the_stage(_sight)
         # The Underway Run is lit by its lanterns (game_race.py).
         self._underway_light(_sight)
+        # What his own eyes see, kept before the senses below add tiles
+        # through walls: what he may aim at (Game._eye_view, _can_aim_at).
+        self.in_view = set(self.visible)
+        self._in_view_of = self.visible
         self._sync_unseen()
         # Chain-equip passive: four_faces_360_fov (Crown of Brahma T4).
         # Add all tiles within radius PER*1.5 (ignoring wall occlusion) to FOV.
@@ -3575,6 +3609,12 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
                     (vx, vy) for vx, vy in self.visible
                     if abs(vx - px) <= dark_radius and abs(vy - py) <= dark_radius
                 }
+                # His eyes' own view shrinks with it (Game._eye_view).
+                self.in_view = {
+                    (vx, vy) for vx, vy in (self.__dict__.get('in_view') or ())
+                    if abs(vx - px) <= dark_radius and abs(vy - py) <= dark_radius
+                }
+                self._in_view_of = self.visible
 
     # ------------------------------------------------------------------
     # Event handling

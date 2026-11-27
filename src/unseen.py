@@ -135,6 +135,38 @@ def seen(m, visible, player) -> bool:
     return in_sight and not concealed(m, player)
 
 
+def aimable(m, view, player, dungeon, *, conceal: bool = True) -> bool:
+    """The hero can AIM at this creature (Brandon, 2026-11-27: "make sure you
+    check the filter for ALL ranged effects, like magic and powers").
+
+    ``view`` is what his own EYES see this turn (Game._eye_view: the field of
+    view and a lit hall), never what his senses add through walls (the Crown
+    of Brahma, tremor sense, the Erlking Mantle, Huginn and Muninn, Detect
+    Monsters): a creature felt or shown through stone is known, not a target.
+    Aimable: alive, some tile of it in that view with a clear line from him
+    (beside him, always), and, with ``conceal``, not hidden on its tile
+    (invisible, a lurker, a disguise). A wave that catches whatever stands in
+    sight passes ``conceal=False``: it takes an invisible thing there too.
+    Blinded, his view is his own tile, so nothing is aimable."""
+    if not getattr(m, 'alive', False) or view is None:
+        return False
+    if conceal and concealed(m, player):
+        return False
+    from geom import occupied_tiles
+    px, py = player.x, player.y
+    for tx, ty in occupied_tiles(m):
+        if (tx, ty) not in view:
+            continue
+        if max(abs(tx - px), abs(ty - py)) <= 1:
+            return True
+        if dungeon is None:
+            return True
+        from combat import _line_of_sight
+        if _line_of_sight(px, py, tx, ty, dungeon):
+            return True
+    return False
+
+
 def seen_monster_at(monsters, x, y, player):
     """The creature on (x, y) if the hero can see it there, else None."""
     m = monster_at_tile(monsters, x, y)

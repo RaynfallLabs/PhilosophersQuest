@@ -54,6 +54,32 @@ def _in_reach(game):
     return holds.strikable(game.player, game.monsters)
 
 
+def _aims(game, m) -> bool:
+    """The power can be aimed at ``m``: the hero's own eyes see it, in a clear
+    line, not hidden (Game._can_aim_at). A bare test stand-in that lacks it
+    asks ``_sees_monster``. Until 2026-11-27 the powers asked only whether
+    its tile showed, and the Crown of Brahma, tremor sense or Detect Monsters
+    showed tiles through walls."""
+    aim = getattr(game, '_can_aim_at', None)
+    return aim(m) if aim is not None else game._sees_monster(m)
+
+
+def _clear_line(game, m) -> bool:
+    """A burst round the hero reaches ``m``: a clear line from him to some
+    tile of it (beside him, always). Not sight: blinded, the flame still
+    burns what stands round him; never through a wall."""
+    from geom import occupied_tiles
+    px, py = game.player.x, game.player.y
+    dungeon = getattr(game, 'dungeon', None)
+    for tx, ty in occupied_tiles(m):
+        if max(abs(tx - px), abs(ty - py)) <= 1 or dungeon is None:
+            return True
+        from combat import _line_of_sight
+        if _line_of_sight(px, py, tx, ty, dungeon):
+            return True
+    return False
+
+
 def _is_foe(monster) -> bool:
     """Something a hero power should be spent on: not the cow, an encounter
     NPC, the unicorn, or a creature already charmed to the player's side."""
@@ -592,7 +618,7 @@ def _eff_confuse_visible(game, special, tier, chain):
     if cnt == 0:
         game.add_message("Your question rings hollow.", 'warning')
         return
-    targets = [m for m in _in_reach(game) if game._sees_monster(m)
+    targets = [m for m in _in_reach(game) if _aims(game, m)
                and 'humanoid' in getattr(m, 'tags', [])
                and not is_boss_or_huge(m) and _can_hold(m, 'confused')]
     if not targets:
@@ -651,7 +677,8 @@ def _eff_self_aoe_fire(game, special, tier, chain):
     for m in list(_in_reach(game)):
         if not m.alive or not _is_foe(m):
             continue          # (encounter NPCs, the unicorn and allies are not caught)
-        if max(abs(m.x - px), abs(m.y - py)) <= radius:
+        # The flame spreads round him, never through a wall (it did).
+        if max(abs(m.x - px), abs(m.y - py)) <= radius and _clear_line(game, m):
             # A share of the creature's own health (floor_curve.power_share).
             dmg = _wound(_power_share(roll(dice)), m.max_hp, _named_or_huge(m))
             # Stolen flame is fire (round 3): typed, so a creature weak to
@@ -699,7 +726,7 @@ def _eff_fear_visible(game, special, tier, chain):
     if cnt == 0:
         game.add_message("No one cowers.", 'warning')
         return
-    targets = [m for m in _in_reach(game) if game._sees_monster(m)
+    targets = [m for m in _in_reach(game) if _aims(game, m)
                and not is_boss_or_huge(m) and _can_hold(m, 'feared')]
     if not targets:
         game.add_message("No one in sight to cower.", 'info')
@@ -806,7 +833,7 @@ def _eff_charm_visible(game, special, tier, chain):
     if cnt == 0:
         game.add_message("None are persuaded.", 'warning')
         return
-    targets = [m for m in _in_reach(game) if game._sees_monster(m)
+    targets = [m for m in _in_reach(game) if _aims(game, m)
                and not is_boss_or_huge(m) and _can_hold(m, 'charmed')]
     if not targets:
         game.add_message("No one in sight to persuade.", 'info')
@@ -829,7 +856,7 @@ def _eff_damage_single(game, special, tier, chain):
     # otherwise nearest visible enemy. For simplicity in v1, pick nearest visible.
     reach = int(tier.get('range', 0) or 0)
     targets = [m for m in _in_reach(game)
-               if game._sees_monster(m) and _is_foe(m)
+               if _aims(game, m) and _is_foe(m)
                and (not reach or max(abs(m.x - game.player.x), abs(m.y - game.player.y)) <= reach)]
     if not targets:
         game.add_message("No target in sight.", 'warning')
@@ -853,7 +880,7 @@ def _eff_drain_attractive(game, special, tier, chain):
         game.add_message("She isn't having it.", 'warning')
         return
     px, py = game.player.x, game.player.y
-    adj = [m for m in _in_reach(game) if game._sees_monster(m)
+    adj = [m for m in _in_reach(game) if _aims(game, m)
            and max(abs(m.x - px), abs(m.y - py)) <= 1
            and 'female_attractive' in getattr(m, 'tags', [])]
     if not adj:
@@ -956,7 +983,7 @@ def _eff_paralyze_target(game, special, tier, chain):
     if par == 0:
         game.add_message("The calculation diverges.", 'warning')
         return
-    targets = [m for m in _in_reach(game) if game._sees_monster(m)
+    targets = [m for m in _in_reach(game) if _aims(game, m)
                and not is_boss_or_huge(m) and _can_hold(m, 'paralyzed')]
     if not targets:
         game.add_message("No tractable target.", 'warning')

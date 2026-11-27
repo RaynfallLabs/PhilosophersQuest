@@ -1611,10 +1611,18 @@ class MagicMixin(MagicWardsMixin):
 
     def _in_hero_reach(self, m) -> bool:
         """A creature a wand, a scroll or a spell's wave can catch: on a tile
-        the hero sees. Swallowed, only the creature round him: nothing
-        outside its gut is in his reach, as nothing outside reaches him
-        (holds.shields, AI-3)."""
-        if (m.x, m.y) not in self.visible:
+        the hero's own eyes see, in a clear line from him (Game._can_aim_at
+        without concealment: a wave takes an invisible thing standing in it).
+        A creature only sensed through a wall (the Crown of Brahma, tremor
+        sense, Detect Monsters) is not in reach: until 2026-11-27 a sensed
+        tile counted as seen, and every wand wave struck through stone.
+        Swallowed, only the creature round him: nothing outside its gut is in
+        his reach, as nothing outside reaches him (holds.shields, AI-3)."""
+        aim = getattr(self, '_can_aim_at', None)
+        if aim is not None:
+            if not aim(m, conceal=False):
+                return False
+        elif (m.x, m.y) not in self.visible:
             return False
         import effect_rules
         import holds
@@ -1636,7 +1644,10 @@ class MagicMixin(MagicWardsMixin):
         from combat import _line_of_sight
         from geom import occupied_tiles
         px, py = self.player.x, self.player.y
-        visible = self.visible
+        # His eyes' own view (Game._eye_view), not what his senses add.
+        _ev = getattr(self, '_eye_view', None)
+        visible = _ev() if _ev is not None else self.visible
+        visible = visible if visible is not None else ()
         return any((tx, ty) in visible and _line_of_sight(px, py, tx, ty, self.dungeon)
                    for tx, ty in occupied_tiles(m))
 
