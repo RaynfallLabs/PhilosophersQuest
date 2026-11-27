@@ -676,6 +676,10 @@
       "name": "Tam",
       "reach": "ordinary"
     },
+    "truths": {
+      "cutpurse": 2,
+      "grateful": 1
+    },
     "text": "A boy stands at bay in a blind alley with a bag of coins clutched to his chest and one eye swollen shut, and between you and him stands Hanne, a broad woman with flour to her elbows and a rolling pin. \"If I lose the shop, nobody on Tallow Lane eats bread this winter,\" she says. \"Rosie's only eight,\" says the boy, whose name is Tam, \"and she doesn't know what rent is.\" They both turn to you as though you were the magistrate, and all the while Tam's good eye keeps straying to your purse.",
     "options": [
       {
@@ -725,6 +729,21 @@
         "reward": {
           "type": "gold_pct_loss",
           "amount": 10
+        },
+        "by_truth": {
+          "grateful": {
+            "outcome": "Hanne takes your coins with the look of one who has been handed what she never asked for. All the while Tam watches you count them into her apron, and when you have done his straying eye comes back to your face at last. \"Nobody ever paid for me before,\" he says, and he goes off to Rosie with the rent, while Hanne, after a long look at you, takes a loaf from her apron and puts it in your hands.",
+            "reward": {
+              "type": "random_food",
+              "count": 1
+            },
+            "deeds": [
+              "aid.hanne",
+              "aid.tam",
+              "flag.tam_learned_nothing"
+            ],
+            "chronicle": "Paid a young thief's debt. Tam took the rent home to his sister."
+          }
         }
       },
       {
@@ -1810,6 +1829,10 @@
       "just": true,
       "why": "A murderer answers to his victim's son and a lawful court."
     },
+    "truths": {
+      "running": 2,
+      "repentant": 1
+    },
     "text": "A man kneels on the stone with his leg gashed by a fall upon the stair, and before him a dagger is laid down as a soldier surrenders his arms, with the hilt toward whoever comes. From a cord about his neck hangs a board with MURDERER burned into it by his own hand, and at his belt a heavy purse, untouched. \"Twenty years ago I killed a man over money,\" he says, \"and I have done with running.\" Behind you a younger man steps from the dark with a crossbow, and he does not lower it. \"Tomas Dunmore was my father, and I was nine years old,\" he says. \"I have tracked this man eleven years and twenty floors. He has fled from three assizes already, and each time it was because someone felt sorry for him. And now you would give him a potion?\"",
     "options": [
       {
@@ -1837,6 +1860,28 @@
         "road": {
           "id": "penitent.heal_free",
           "hint": "A guilty man who is pitied and set free may flee from judgment again."
+        },
+        "by_truth": {
+          "repentant": {
+            "outcome": "Lucan the murderer drinks, and he gets to his feet with the board still hanging at his neck. \"I said that I have done with running,\" he tells young Aurel, \"and the assize sits up the stair.\" He presses a few coins on you for the potion, and then he walks away toward the stair, and after a long while Aurel lowers his crossbow and follows him.",
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "deeds": [
+              "aid.lucan",
+              {
+                "id": "saved.lucan",
+                "payload": {
+                  "deserving": null
+                }
+              },
+              "told.lucan_to_assize"
+            ],
+            "person_status": "saved",
+            "chronicle": "Healed Lucan the murderer. He went up the stair to stand his trial."
+          }
         }
       },
       {
@@ -1882,7 +1927,28 @@
             "status": "spared",
             "deserving": false
           },
-          "chronicle": "Failed to teach Lucan and Aurel mercy. They left by separate ways."
+          "chronicle": "Failed to teach Lucan and Aurel mercy. They left by separate ways.",
+          "by_truth": {
+            "repentant": {
+              "outcome": "You talk round and round forgiveness until Aurel can bear no more and departs. When you turn about, Lucan has risen and gone up the stair after him with the board still about his neck, and on the stone where he knelt lie a few coins for your potion.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                {
+                  "id": "saved.lucan",
+                  "payload": {
+                    "deserving": null
+                  }
+                },
+                "told.lucan_to_assize"
+              ],
+              "person_status": "saved",
+              "chronicle": "Talked in circles at Lucan and Aurel. Lucan followed him to his trial."
+            }
+          }
         },
         "road": {
           "id": "penitent.weigh",
@@ -2765,6 +2831,10 @@
       "name": "Frida",
       "reach": "deep_folk"
     },
+    "truths": {
+      "pit": 2,
+      "no_pit": 1
+    },
     "text": "On either side of an iron chest stand a dwarf woman and her brother, alike in their soot-black brows, and each has a hand upon the lid. Frida, the elder, has the look of one who has not taken her hand away for days. \"Father left his gold to the one who stayed with him,\" she says, \"and it was I who stayed.\" Hepti, who is a smith by his burned forearms, does not raise his voice. \"Father left it to us both, and she has not once slept off that chest since we buried him.\" Between the chest and the water barrel a run of planks has been laid across the floor.",
     "options": [
       {
@@ -2780,7 +2850,24 @@
         "chronicle": "Split a smith's gold between Frida and Hepti. Missed the pit he dug for her.",
         "road": {
           "id": "dwarf_siblings.split",
-          "hint": "An even share will not content a brother who has already dug a pit."
+          "hint": "Before you share out a dead man's gold, look well at what lies across the floor."
+        },
+        "by_truth": {
+          "no_pit": {
+            "outcome": "You count it out coin for coin upon the lid while they both watch your hands, and though the shares come out even, each looks cheated. Then Frida takes her hand from the lid for the first time in many days, and Hepti thanks you gravely and presses a few coins from his own half upon you. On the stair you look back once, and you see him carrying his share away across the planks, while his sister stands stretching beside the chest like one who has slept badly for a week.",
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "deeds": [
+              "met.frida",
+              "aid.frida",
+              "aid.hepti"
+            ],
+            "person_status": "aided",
+            "chronicle": "Split a smith's gold between Frida and Hepti. They took their halves."
+          }
         }
       },
       {
@@ -2803,7 +2890,13 @@
             "told.otters_wergild"
           ],
           "person_status": "saved",
-          "chronicle": "Told Frida and Hepti of Hreidmar's sons. The pit is filled, and they share."
+          "chronicle": "Told Frida and Hepti of Hreidmar's sons. The pit is filled, and they share.",
+          "by_truth": {
+            "no_pit": {
+              "outcome": "You tell it as the skalds tell it. Loki killed an otter with a stone, and it was Otr, the son of the dwarf Hreidmar, so that the gods had to pay for him in gold enough to fill his skin and cover it, and upon the last whisker they laid the cursed ring of the dwarf Andvari. Hreidmar would not share a coin with his other sons. For this Fafnir slew him, and lay upon the gold until he became the worm below, and Regin taught a boy to dig a pit in the path of that worm, who was his own brother. Frida looks down at her own hand upon the lid as though she saw scales upon it, for it is she who has lain upon her father's gold as Fafnir lay upon his, and Hepti only looks at her and waits. Then she lifts her hand from the lid, and the two of them count it out together, and afterward Hepti walks her to the water barrel across the planks that he laid there days ago, so that she should not stand in the wet when she came to drink.",
+              "chronicle": "Told Frida and Hepti of Hreidmar's sons. Frida let go, and they share."
+            }
+          }
         },
         "fail": {
           "outcome": "You tangle the tale of the otter and the ring and which brother did what. Frida laughs at you, though Hepti does not, and you leave them as you found them, with their hands upon the lid.",
@@ -2836,7 +2929,14 @@
         "chronicle": "Held the lamp as Frida walked into Hepti's pit. Got a third of the gold.",
         "road": {
           "id": "dwarf_siblings.side",
-          "hint": "Gold paid for holding a lamp while another dies is blood money still."
+          "hint": "Whoever takes a share of the gold for siding with one heir has sold his judgment."
+        },
+        "by_truth": {
+          "no_pit": {
+            "outcome": "Hepti looks at you a long while and then at his sister, and at last he nods, for he has waited many days for his half and now a stranger offers to win him the whole. Between you, you take the chest from Frida, and she walks away from her father's gold with nothing, across the planks and out of the hall without a word. Afterward Hepti counts your third out to you twice.",
+            "person_status": "wronged",
+            "chronicle": "Sided with Hepti for a third of the gold. Frida left with nothing."
+          }
         }
       },
       {
@@ -2848,7 +2948,7 @@
         "chronicle": "Left Frida and Hepti at the chest. Planks lay by the water barrel.",
         "road": {
           "id": "dwarf_siblings.leave",
-          "hint": "A covered trench across a path was dug for the one who walks there."
+          "hint": "Planks laid across a path may hide a trench dug for whoever walks there."
         }
       }
     ]

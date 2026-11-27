@@ -6379,6 +6379,10 @@
       "id": "hawksworth",
       "name": "Abel Hawksworth"
     },
+    "truths": {
+      "sick": 2,
+      "well": 1
+    },
     "text": "On a moor of grey moss stands a boundary stone bored with six holes that are filled with vinegar, and coins lie in the vinegar. Beyond it a village has shut itself in against the plague, at the word of its rector. From the door of the nearest cottage a man calls out to you. \"I am well. I swear before God that I am well, and my children are at Low Middleton, a few stairs down, so lift the bar for me.\" He keeps his collar buttoned to the chin, though the cave is close and warm.",
     "options": [
       {
@@ -6411,6 +6415,21 @@
         "road": {
           "id": "flv_boundary_stone.lift",
           "hint": "A collar buttoned close in a warm cave may be hiding a sickness."
+        },
+        "by_truth": {
+          "well": {
+            "reward": {
+              "type": "gold",
+              "min": 10,
+              "max": 25
+            },
+            "outcome": "He takes your hand between both of his own and shakes it hard, and he presses on you the coins that he had kept steeping in vinegar for the road, and then he goes running for the stair.",
+            "delayed": null,
+            "deeds": [
+              "aid.hawksworth"
+            ],
+            "chronicle": "Let a man out of the plague village on his word. He ran for the stair."
+          }
         }
       },
       {
@@ -6431,7 +6450,22 @@
             "saved.stoney_middleton",
             "told.hawksworth_letter"
           ],
-          "chronicle": "Saw plague on the man, kept the bar down. Left his letter for carriers."
+          "chronicle": "Saw plague on the man, kept the bar down. Left his letter for carriers.",
+          "by_truth": {
+            "well": {
+              "outcome": "You ask him to open his collar, and though he is ashamed he does it. Beneath his jaw is the puckered scar of a swelling that was lanced long ago and has healed clean, and his brow is cool beneath your hand, for the sickness took him at midsummer and let him go again, as it let go a few in the village. Since that day he has kept his own door barred, longer than the forty days for which the ports of old would hold a ship at anchor. Even so you bid him leave the clothes he stands in burning on his side of the stone, for it was in a bundle of cloth that the fleas first carried the sickness to the village. Then you lift the bar, and he presses on you the coins he had kept in vinegar for the road, and sets out for his children at Low Middleton wrapped in your spare cloak.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                "aid.hawksworth",
+                "saved.hawksworth"
+              ],
+              "chronicle": "The plague had left the man long ago. Burned his clothes, let him out."
+            }
+          }
         },
         "fail": {
           "outcome": "You look, and see no more than a frightened man with his collar done up, and so you lift the bar.",
@@ -6443,7 +6477,21 @@
           "deeds": [
             "lost.stoney_middleton"
           ],
-          "chronicle": "Missed the signs on a man from the plague village and lifted the bar."
+          "chronicle": "Missed the signs on a man from the plague village and lifted the bar.",
+          "by_truth": {
+            "well": {
+              "outcome": "You look, and see no more than a frightened man with his collar done up, and so you lift the bar. He presses on you the coins that he had kept steeping in vinegar for the road, and goes running for the stair.",
+              "reward": {
+                "type": "gold",
+                "min": 10,
+                "max": 25
+              },
+              "deeds": [
+                "aid.hawksworth"
+              ],
+              "chronicle": "Could not tell if the plague man was well. Lifted the bar for him."
+            }
+          }
         },
         "road": {
           "id": "flv_boundary_stone.look",

@@ -354,11 +354,14 @@ def test_shipped_anchor_options_apply_exactly_as_before(gate_off):
                 # A modest purse: forgoing gold is judged against it (D6,
                 # economy.forgo_is_real; test_economy covers the rich hero).
                 g.player_gold = 500
-                want = _old_apply(g, opt)
+                # A scene with more than one truth reads its outcome in this
+                # run's truth (encounter_schema.by_truth, the encounter review).
+                from encounter_schema import resolve_outcome, resolve_truth
+                read = resolve_truth(opt, g._encounter_truth(enc))
+                want = _old_apply(g, read)
                 # The words shown: the option's own, or the variant its state
                 # picks (Edric dead after a failed draught, continuity audit M1).
-                from encounter_schema import resolve_outcome
-                said = resolve_outcome(opt, g._deed_ctx())
+                said = resolve_outcome(read, g._deed_ctx())
                 g._apply_npc_choice(opt)
                 assert g.karma == want, (enc['tag'], i, k)
                 assert g._npc_outcome_text == said
