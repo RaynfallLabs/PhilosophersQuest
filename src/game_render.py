@@ -160,21 +160,6 @@ def _quiz_mode_phrase(mode, threshold=None) -> str:
     return mode.replace('_', ' ')
 
 
-def _picker_scroll(selected: int, total: int, visible: int, cols: int) -> int:
-    """First entry shown by a quick picker. One column scrolls a row at a
-    time, keeping the cursor in view. Two columns turn a whole page: rows
-    are laid down the left column then the right, so scrolling by one row
-    shuffled every item across the columns and a pack with more than eight
-    foods looked as if it stopped at the eighth (Brandon, 2026-10-18). Now
-    Down from the last item of a page shows the next eight, "9-16 of 20"."""
-    if total <= visible or visible <= 0:
-        return 0
-    if cols > 1:
-        return (max(0, selected) // visible) * visible
-    return max(0, min(selected - visible + 1 if selected >= visible else 0,
-                      max(0, total - visible)))
-
-
 def _identify_status_label(id_level: int) -> str:
     """Map an item's visible id level (``_kit_visible_level``: 5 once this
     copy is identified or its kind known, else 0) to a status word. One

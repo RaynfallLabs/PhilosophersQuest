@@ -277,6 +277,7 @@ data/
   songs.json        - Songs the hero plays: the track, its length, its power, its lines (from Brandon's lyrics)
   pet_tactics.json  - How a companion fights beside the hero: the commands' reach, the natures (fierce, steady, timid), each kind's voice, the cry's words
   manifest.json     - Manifest: what the sketchbook can draw, the bite-type map, the quiz, INT + 5 turns a right answer, the cooldown
+  spell_groups.json - The spell menu's groups (Attack, Hinder, Protect and Heal, Find and Know, Move): every spell family, and the spells of a mixed family
   (data/ holds only runtime JSON; the old generator/migration scripts were moved out)
 
 assets/

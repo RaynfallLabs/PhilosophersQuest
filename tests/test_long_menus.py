@@ -3,8 +3,9 @@ many food items, you can only see and select the first 8").
 
 The pet feed and heal pickers are now the Kit / shop's scrolling list with a
 detail pane (a scroll bar and "9-16 of 20" when the list is long). The quick
-two-column pickers (wand, spell, eat, quaff, throw, powers, pet specials)
-turn a whole page instead of shuffling every row across the columns.
+pickers (wand, spell, eat, quaff, throw, powers, pet specials) are one line
+per entry since 2026-11-27 and scroll a row at a time, the cursor always in
+view (picker_rows.window).
 
 These drive a real headless Game through the real keys.
 """
@@ -182,24 +183,21 @@ def test_the_heal_picker_scrolls_the_same_way(monkeypatch):
     assert len(seen['entries']) == n and seen['selected'] == n - 1
 
 
-def test_two_column_pickers_turn_a_page_and_show_every_item():
-    from game_render import _picker_scroll
-    total, visible = 20, 8
-    for sel in range(total):
-        top = _picker_scroll(sel, total, visible, cols=2)
-        assert top <= sel < top + visible                 # always on screen
-        assert top % visible == 0                         # whole pages only
-    assert _picker_scroll(7, total, visible, 2) == 0
-    assert _picker_scroll(8, total, visible, 2) == 8      # Down past the 8th: page 2
-    assert _picker_scroll(19, total, visible, 2) == 16
-    # One column still scrolls a row at a time.
-    assert _picker_scroll(6, 20, 6, 1) == 1
-    assert _picker_scroll(3, 5, 8, 2) == 0
+def test_the_quick_picker_scrolls_a_row_at_a_time_and_shows_every_item():
+    import picker_rows
+    entries = [{'name': str(i)} for i in range(20)]
+    rows = picker_rows.display_rows(entries)
+    visible, top = 8, 0
+    for sel in list(range(20)) + list(range(19, -1, -1)):
+        new = picker_rows.window(rows, sel, visible, top)
+        assert new <= sel < new + visible                 # always on screen
+        assert abs(new - top) <= 1                        # one row at a time
+        top = new
+    assert picker_rows.window(rows, 3, 30, 0) == 0        # all fit: no scroll
 
 
 def test_the_eat_menu_reaches_its_ninth_food(monkeypatch):
-    """A quick two-column picker: the ninth food shows on the second page and
-    is eaten when picked."""
+    """A quick picker: the ninth food is reachable and is eaten when picked."""
     from game_states import STATE_PLAYER
     g, _pet = _game()
     foods = _twenty_foods(g)

@@ -1645,6 +1645,23 @@ for _name, _key, _uni, _state, _desc, _iskey in (
     SCENES.append(Scene(_name, 'Menus', _desc, _mk(), 'game', _state, '', _iskey))
 
 
+@scene('menu_spell_long', 'Menus',
+       'M with thirty spells known, Down x9: one line each in its group (Attack, Hinder...), '
+       'the scroll bar and "1-15 of 30", the tenth spell in the Detail pane.',
+       expect='spell_menu')
+def _(g):
+    from spells import LEARNABLE_SPELLS
+    p = g.player
+    p.known_spells.clear()
+    sids = [s for s, d in LEARNABLE_SPELLS.items() if int(d.get('quiz_tier', 1) or 1) <= 3]
+    for sid in sids[:30]:
+        p.known_spells[sid] = LEARNABLE_SPELLS[sid]['mp_cost']
+    p.max_mp, p.mp = max(p.max_mp, 60), 14
+    press(g, pygame.K_m, 'm')
+    for _ in range(9):
+        press(g, pygame.K_DOWN)
+
+
 # -- The cook menu (the kitchen rebuild, K2) -------------------------------------
 
 # One part of each nature and a ration or two: every tab has dishes ready and
