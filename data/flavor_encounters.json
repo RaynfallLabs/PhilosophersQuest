@@ -2300,8 +2300,8 @@
     "text": "Propped against a pillar sits a figure of bronze no larger than a boy, with one arm missing and the clockwork silent in its breast. A single vein of bronze runs down it from neck to ankle and is closed at the heel with a bronze nail, and the nail is working loose. Its eyes of glass flicker. \"The craftsman made me,\" it says, in a voice like the keys of a music box. \"The one who built these walls. Little brother... of the great guard of Crete. My nail... I cannot reach my nail. Can you carry something? In my place?\"",
     "options": [
       {
-        "label": "Accept its remaining charge (take damage)",
-        "cost": {
+        "label": "Accept its remaining charge",
+        "loss": {
           "type": "hp_pct",
           "amount": 8
         },
@@ -4289,13 +4289,13 @@
       },
       {
         "label": "Tell Samson his bride was threatened, and give up the wager",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 10
         },
         "karma": 1,
         "karma_kind": "forgo",
-        "outcome": "Samson grows very quiet, and in him that is more terrible than any roaring. He sends four of his own men with clubs to sit outside her father's house, and only when that is done does he go in search of the thirty.",
+        "outcome": "Samson grows very quiet, and in him that is more terrible than any roaring. The thirty do not wait to hear the rest, and the nearest of them strike you hard as they push past you to the door. Samson sends four of his own men with clubs to sit outside her father's house, and only when that is done does he go in search of the thirty.",
         "deeds": [
           "saved.timnite_house",
           "forgo.timnite_answer"
@@ -10717,6 +10717,7 @@
             "count": 4
           }
         ],
+        "fight_start": "standoff",
         "deeds": [
           "told.thoth_lost_book"
         ],
@@ -10745,6 +10746,7 @@
             "count": 6
           }
         ],
+        "fight_start": "standoff",
         "deeds": [
           "wrong.kept_thoth"
         ],
@@ -11382,7 +11384,7 @@
     "options": [
       {
         "label": "Let the echo channel through you",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 5
         },
@@ -12476,7 +12478,7 @@
     "options": [
       {
         "label": "Reach for what was lost",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 6
         },
