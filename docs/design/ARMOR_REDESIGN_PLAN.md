@@ -105,8 +105,8 @@ AC bounded, the 30% floor drops to the natural 20 for ordinary monsters
 
 ## 5. Enchantment levels through the game
 
-Ten levels, two per tier (a lesser and a greater form: "Helm of Iron Will II",
-"Helm of Greater Iron Will II"), drawn by depth bells; the plain share falls
+Ten levels, two per tier (a plain and a plus form: "Helm of Iron Will II",
+"Helm of Iron Will II+"; the plus form read "Greater" until 2026-11-27), drawn by depth bells; the plain share falls
 from 40% on floor 1 to 15%. Pace, from the model (minor slots pooled):
 
 | First floor a slot holds tier | I | II | III | IV | V |
@@ -202,7 +202,7 @@ fit lands outside 0.67-1.5x budget is one the enchantment does not roll at:
 | (2026-11-12: Striking halved to +4 / +4 / +5 / +5 / +6%, see below) | | | | | |
 | **Parrying** (arms: a landed melee blow parried) | 5% | 5% | 6% | 6% | 7% |
 
-(Lesser and greater forms of a tier take the tier's value and the halfway
+(The plain and plus forms of a tier take the tier's value and the halfway
 point to the next.) Absolute protection rises much faster than the budget:
 one AC point turns aside 2.0% of the health bar per fight on floor 86 and 0.5%
 on floor 6, so the same budget protects about four times as much of a far

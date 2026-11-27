@@ -176,8 +176,8 @@ def test_a_unique_asks_once(game):
 
 def test_rings_are_known_by_kind_and_tier(game):
     """Brandon, 2026-11-16: a deeper level of a known kind asks its own
-    quiz (it used to be the kind at every level, so a Ring of Greater
-    Protection V asked nothing once any Protection ring was worn). A lower
+    quiz (it used to be the kind at every level, so a Ring of Protection
+    V+ asked nothing once any Protection ring was worn). A lower
     or same-tier one goes on freely."""
     import rings
     p = game.player
@@ -188,7 +188,7 @@ def test_rings_are_known_by_kind_and_tier(game):
     _pass_quiz(game)
     assert r1 in p.accessory_slots
     r2 = items.make_item_by_id('accessory', 'ring_of_protection')
-    rings.relevel(r2, 2)                                # Greater I: the same tier
+    rings.relevel(r2, 2)                                # I+: the same tier
     assert kbh.knows(p, r2)
     r9 = items.make_item_by_id('accessory', 'ring_of_protection')
     rings.relevel(r9, 9)

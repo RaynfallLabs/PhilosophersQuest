@@ -86,7 +86,7 @@ def test_a_pre_ladder_minor_piece_gets_one_enchantment_for_good():
     p.inventory.append(helm)
     _migrate(p)
     first = (helm.ench_id, helm.name)
-    assert helm.ench_id and helm.name.endswith(' II')
+    assert helm.ench_id and helm.name.endswith(' II+')                 # level 4: tier II's plus form
     _migrate(p)
     assert (helm.ench_id, helm.name) == first                       # same roll, no doubled name
 
