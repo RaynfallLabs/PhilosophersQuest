@@ -4619,7 +4619,7 @@
       "id": "ostrander",
       "name": "Ostrander Gull"
     },
-    "text": "Across a chasm a lamp is glowing, as warm and welcoming as if a path ran to it, but it stands upon the wrong side of the chasm, where no path goes.",
+    "text": "Across a chasm a lamp is glowing, as warm and welcoming as if a path ran to it.",
     "text_variants": [
       {
         "when": {
@@ -4665,7 +4665,7 @@
             "told.ostrander_swore"
           ]
         },
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 15
         },
@@ -4673,7 +4673,8 @@
           "monster_id": "villager_mob",
           "count": 2
         },
-        "outcome": "The path ends one step short of the light. You fall a short and painful way into a cut where two men in wreckers' coats are waiting with clubs, and above you somebody laughs softly and trims the wick.",
+        "fight_start": "ambush",
+        "outcome": "The path ends one step short of the light. You fall a short and painful way into a cut where two men in wreckers' coats are waiting with clubs, and they are upon you before you can rise, while above you somebody laughs softly and trims the wick.",
         "deeds": [
           {
             "id": "spared.ostrander",
@@ -4704,7 +4705,7 @@
           "timed": false
         },
         "pass": {
-          "outcome": "You find Ostrander in the shadow beneath the lamp, and he sees that he has been seen. At once he blows out the flame and runs from you into the dark.",
+          "outcome": "You see that the lamp stands upon the wrong side of the chasm, where no path goes, and in the shadow beneath it you find Ostrander, and he sees that he has been seen. At once he blows out the flame and runs from you into the dark.",
           "deeds": [
             "noticed.ostrander_false_light"
           ],
@@ -9096,7 +9097,7 @@
     "text": "A lantern hangs as high as your breast in an empty passage, though there is nothing from which it might hang. In the place of flame there burns within it a small golden person no bigger than your thumb, walking in narrow circles and sometimes sitting down with its head in its hands, and whatever it touches inside the glass has turned to gold. \"Are you going to free me,\" it asks in a voice muffled by the glass, \"or only stare like all the others?\"",
     "options": [
       {
-        "label": "Free it (pay HP, unknown consequence)",
+        "label": "Break the glass with your bare hand and free it",
         "cost": {
           "type": "hp_pct",
           "amount": 6
