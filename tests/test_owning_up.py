@@ -47,7 +47,7 @@ OWNING = {
         'wrong.robbed_marta',
     ('flv_ysolde_gate', 'Tell her you took the pendant from her girl, and give it back'):
         'wrong.kept_pendant',
-    ('flv_grumwald_second_bridge', 'Wake him and tell him who emptied his box'):
+    ('flv_grumwald_second_bridge', 'Wake him, tell him who emptied his box, and pay it back'):
         'wrong.robbed_grumwald',
     ('flv_aldric_cairn', 'Tell him it was you who drank it, and ask to carry the stone'):
         'wrong.took_cordial',
@@ -341,7 +341,7 @@ def test_robbing_grumwald_then_owning_up_at_his_next_bridge():
     import economy
     g.player_gold = 1000
     price = economy.pct_cost(1000, 10, g.dungeon_level)        # a tenth, with its floor
-    labels = _choose_label(g, bridge, 'Wake him and tell him who emptied his box')
+    labels = _choose_label(g, bridge, 'Wake him, tell him who emptied his box, and pay it back')
     assert 'Pay the toll' in labels and 'Cross' in labels      # the quiet ways stay open
     assert price >= 100 and g.player_gold == 1000 - price       # the price was paid
     assert g.karma == k0                                        # the point back, not more
@@ -364,7 +364,7 @@ def test_aldrics_stone_after_the_truth_and_the_honest_rule(monkeypatch):
     deeds.record(reg, 'wrong.took_cordial', floor=14, block=2, turn=0, source='sir_aldric')
     g.player_gold = 1000
     bridge = _meet(g, 18, 'flv_grumwald_second_bridge')
-    _choose_label(g, bridge, 'Wake him and tell him who emptied his box')
+    _choose_label(g, bridge, 'Wake him, tell him who emptied his box, and pay it back')
     k1 = g.karma
     knight = _meet(g, 25, 'flv_aldric_cairn')
     labels = _choose_label(g, knight, 'Tell him it was you who drank it, and ask to carry the stone')
@@ -394,6 +394,6 @@ def test_a_confession_in_a_block_already_filled_pays_nothing_but_still_counts():
     karma.adjust(g, 1, kind='forgo', source='flv_three_purses')    # block 2's point, taken
     k = g.karma
     bridge = _meet(g, 19, 'flv_grumwald_second_bridge')
-    _choose_label(g, bridge, 'Wake him and tell him who emptied his box')
+    _choose_label(g, bridge, 'Wake him, tell him who emptied his box, and pay it back')
     assert g.karma == k                                         # absorbed: one point a block
     assert deeds.count(g._deeds, tag='virtue:owned') == 1       # the act still counts

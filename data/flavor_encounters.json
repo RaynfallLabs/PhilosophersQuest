@@ -3924,7 +3924,7 @@
         }
       },
       {
-        "label": "Wake him and tell him who emptied his box",
+        "label": "Wake him, tell him who emptied his box, and pay it back",
         "requires": {
           "deeds_any": [
             "wrong.robbed_grumwald"
@@ -10499,7 +10499,7 @@
       },
       {
         "label": "Listen to the end of the song yourself",
-        "cost": {
+        "loss": {
           "type": "hp_pct",
           "amount": 25
         },
@@ -11608,6 +11608,7 @@
         "fight": {
           "monster_id": "green_knight"
         },
+        "fight_start": "standoff",
         "deeds": [
           "told.green_chapel_fought"
         ],
