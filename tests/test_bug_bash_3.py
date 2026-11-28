@@ -338,8 +338,10 @@ def test_every_recipe_has_a_picture_under_the_name_the_menu_asks_for():
     for rid, r in recipes.items():
         assert r['art'].startswith(('dish_', 'feast_', 'recipe_trophy_', 'song_')), rid
         assert os.path.exists(os.path.join(tiles, f"{r['art']}.png")), rid
+    # The cook menu's Detail pane asks for it (its rows have had no picture
+    # since 2026-11-27: _cook_detail_plan reads the recipe's own art).
     src = open(os.path.join(ROOT, 'src', 'game_render.py'), encoding='utf-8').read()
-    assert "recipe.get('art')" in src
+    assert "art = rec.get('art')" in src
 
 
 def test_the_art_tool_for_the_tiles_is_not_hidden_from_git():

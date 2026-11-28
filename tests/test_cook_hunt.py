@@ -97,8 +97,8 @@ def test_h_hunts_a_dish_being_built_toward_and_h_again_stops():
     _press(g, pygame.K_h, 'h')
     row = g._cook_tab_rows()[g._cook_sel]
     assert row['hunted'] and kitchen.is_hunted(g.player, 'dish_221')
-    assert cook_menu.row_line(row, g._cook_counts) == \
-        "Hunting: Locust Swarmlord Drumstick, Hard Cheese"
+    # The row's one line says it: its chip reads "Hunting: 2 of 4".
+    assert cook_menu.chip_text(row) == "Hunting: 2 of 4"
     assert cook_menu.footer_hint(row) == cook_menu.HINT_STOP
     texts = [str(e[0]) for e in g.msg_log.entries[-2:]]
     assert any('You are hunting for' in t for t in texts)
