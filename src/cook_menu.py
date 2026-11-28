@@ -7,9 +7,9 @@ says, and picks the rows a long list shows:
 
 - why the menu opened on its tab ("Opened on HP: you are hurt, 12 of 40 HP");
 - a row's chip: the main thing a ready dish does ("+45 HP", "DEX +1"), or how
-  close a dish being built toward is ("2 of 4");
-- a row's second line: what a ready dish uses, with how many the pack holds,
-  or what a dish still needs ("Needs: Wyvern Tail, Hard Cheese");
+  close a dish being built toward is ("2 of 4", "Hunting: 2 of 4"). A row is
+  one line, its name and its chip (2026-11-27); what a dish uses or still
+  needs is in the Detail pane;
 - where a missing part comes from ("Hunt it", "Forage or buy it");
 - the list's sections (Ready to Cook, Building Toward, Legendary Feasts) and
   the line an empty tab shows, naming the tab that has something;
@@ -103,53 +103,21 @@ def main_effect(row: dict) -> str:
 
 
 def chip_text(row: dict) -> str:
-    """The chip at a row's right: what a ready dish does, or "2 of 4"."""
-    return main_effect(row) if row['ready'] else row['progress']
+    """The chip at a row's right: what a ready dish does, or "2 of 4"; a dish
+    the hero is hunting for (H) says so: "Hunting: 2 of 4" (the row's one
+    line has no room for the old "Hunting:" line under it)."""
+    if row['ready']:
+        return main_effect(row)
+    return f"Hunting: {row['progress']}" if row.get('hunted') else row['progress']
 
 
 def _part_label(name: str, n: int) -> str:
     return f"{name} x{n}" if n > 1 else name
 
 
-def uses_parts(row: dict, counts) -> list:
-    """What a ready dish uses, with how many the pack holds where it holds
-    more than the dish takes (what is left to cook again, or to save):
-    "Goblin Gristle (2 in pack)", "River Salt x2 (3 in pack)", "Wild
-    Mushroom" (exactly enough: the detail pane says "Have 1")."""
-    out = []
-    for part in row['have'] + row['missing']:
-        held = int(counts.get(part['id'], 0) or 0)
-        label = _part_label(part['name'], part['need'])
-        out.append(f"{label} ({held} in pack)" if held > part['need'] else label)
-    return out
-
-
 def missing_parts(row: dict) -> list:
     """What a dish still needs, by name: "Wyvern Tail", "Hard Cheese x2"."""
     return [_part_label(m['name'], m['need'] - m['have']) for m in row['missing']]
-
-
-def fit_list(lead: str, names: list, fits) -> str:
-    """``lead`` + the names, as many as ``fits(text)`` allows, the rest
-    counted ("Needs: Wyvern Tail and 2 more") rather than cut off."""
-    names = list(names)
-    full = lead + ', '.join(names)
-    if fits(full) or len(names) <= 1:
-        return full
-    for k in range(len(names) - 1, 0, -1):
-        text = f"{lead}{', '.join(names[:k])} and {len(names) - k} more"
-        if fits(text):
-            return text
-    return f"{lead}{names[0]} and {len(names) - 1} more"
-
-
-def row_line(row: dict, counts, fits=lambda _t: True) -> str:
-    """A row's second line: a ready dish's ingredients and what the pack
-    holds of each; else "Needs: " and what is missing, or "Hunting: " for a
-    dish the hero is hunting for (H)."""
-    if row['ready']:
-        return fit_list('', uses_parts(row, counts), fits)
-    return fit_list('Hunting: ' if row.get('hunted') else 'Needs: ', missing_parts(row), fits)
 
 
 # The footer's keys: for a dish ready to cook, and for one still missing

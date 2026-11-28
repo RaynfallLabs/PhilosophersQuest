@@ -7920,27 +7920,6 @@ class RenderMixin:
         """A text colour readable on the cook menu's panes (KT.RAISED)."""
         return readable(color, KT.RAISED) if kit_on() else color
 
-    def _cook_dish_icon(self, recipe, dim=False):
-        """A dish's small picture for its row: its own art (recipes.json
-        ``art``), else its first ingredient's that has art; None when none
-        does (never a letter glyph). ``dim``: faded, for a dish not ready."""
-        import kitchen
-        key = ('cook_dish', recipe.get('id'), int(self.MENU_ICON_SIZE), bool(dim))
-        cache = self._menu_sprite_cache
-        if key in cache:
-            return cache[key]
-        spr = None
-        for sid in [recipe.get('art')] + kitchen.parts(recipe):
-            if sid:
-                spr = self._get_menu_sprite(sid)
-                if spr is not None:
-                    break
-        if spr is not None and dim:
-            spr = spr.copy()
-            spr.set_alpha(120)
-        cache[key] = spr
-        return spr
-
     def _draw_cook_menu(self):
         """The cook menu: HP / SP / MP / Stat / Special tabs, the tab it
         opened on marked and why beside it; in each tab, Ready to Cook,
@@ -8026,11 +8005,20 @@ class RenderMixin:
             ], detail_body)
         self._ui_footer(panel, cm.footer_hint(chosen))
 
+    # A dish's row (UI-scale-1 px): one line, and the step between rows.
+    _COOK_ROW_H = 34
+    _COOK_ROW_GAP = 4
+
     def _cook_list_layout(self, rows, tab, note, width, height):
-        """How the list is drawn in ``width`` x ``height``: the names'
-        size (20, 18, then 16 px, the largest at which every row fits),
-        each item's height, the words of each row, whether it scrolls. Cached
-        until the menu is opened again: nothing in it changes while open."""
+        """How the list is drawn in ``width`` x ``height``: ONE line per dish
+        (2026-11-27 play-test: the list "gets huge"; it was a picture and two
+        lines a dish, five to a page), its name and its chip; the Detail pane
+        beside it keeps the dish's picture, what it needs and what it does.
+        The names' size is the largest of 20, 18 and 16 px at which every name
+        fits its line (a name that fits none wraps, its row taller); the
+        list scrolls when the rows do not all fit. Returns each item's height,
+        the words of each row and whether it scrolls. Cached until the menu is
+        opened again: nothing in it changes while open."""
         import cook_menu as cm
         key = (tab, int(width), int(height), note)
         cache = getattr(self, '_cook_layout_cache', None)
@@ -8038,13 +8026,16 @@ class RenderMixin:
             cache = self._cook_layout_cache = {}
         if key in cache:
             return cache[key]
-        counts = getattr(self, '_cook_counts', None) or {}
         items = cm.list_items(rows, note)
         detail_f = get_font('body', 16)
         head_f = get_font('heading', 17, bold=True)
         chip_f = get_font('body', 16, bold=True)
-        well = int(self.MENU_ICON_SIZE) + S(8)
-        text_x = S(8) + well + S(10)
+        text_x = S(10)
+        row_h, gap = S(self._COOK_ROW_H), S(self._COOK_ROW_GAP)
+
+        def name_room(row_w, row):
+            chip_w = chip_f.size(cm.chip_text(row))[0] + S(18)
+            return row_w - text_x - chip_w - S(20)
 
         def measure(row_w, size):
             name_f = get_font('body', size)
@@ -8062,31 +8053,28 @@ class RenderMixin:
                 row = rows[it['index']]
                 chip = cm.chip_text(row)
                 chip_w = chip_f.size(chip)[0] + S(18)
-                name_w = row_w - text_x - chip_w - S(20)
-                names = self._wrap_text(display_text(row['name']), name_f, name_w) or ['']
-                det_w = row_w - text_x - S(12)
-
-                def fits(text, _w=det_w):
-                    return len(self._wrap_text(display_text(text), detail_f, _w)) <= 2
-                det = self._wrap_text(display_text(cm.row_line(row, counts, fits)),
-                                      detail_f, det_w)[:2]
-                # The second line starts under the chip (it spans the row).
-                body = (max(len(names) * name_f.get_height() + S(4), S(28))
-                        + len(det) * (detail_f.get_height() + S(1)))
-                hs.append(max(body + S(16), well + S(14)) + S(6))
-                words.append((chip, chip_w, names, det, name_f))
+                names = self._wrap_text(display_text(row['name']), name_f,
+                                        name_room(row_w, row)) or ['']
+                hs.append(max(row_h, len(names) * name_f.get_height() + S(10)) + gap)
+                words.append((chip, chip_w, names, name_f))
             return hs, words
 
+        def size_for(row_w):
+            names = [(display_text(r['name']), name_room(row_w, r)) for r in rows]
+            for size in (20, 18):
+                f = get_font('body', size)
+                if all(f.size(n)[0] <= w for n, w in names):
+                    return size
+            return 16
+
         scroll = False
-        for size in (20, 18, 16):
-            hs, words = measure(width, size)
-            if sum(hs) <= height:
-                break
-        else:
-            # Shrunk as far as it goes: the list scrolls, a strip at the
-            # right for the bar and a line at the foot for "4-9 of 20".
+        hs, words = measure(width, size_for(width))
+        if sum(hs) > height:
+            # The list scrolls: a strip at the right for the bar and a line
+            # at the foot for "4-19 of 57".
             scroll = True
-            hs, words = measure(width - S(14), 16)
+            narrow = width - S(14)
+            hs, words = measure(narrow, size_for(narrow))
         out = {'items': items, 'heights': hs, 'words': words, 'scroll': scroll,
                'row_w': width - (S(14) if scroll else 0),
                'avail': height - (S(28) if scroll else 0)}
@@ -8116,7 +8104,8 @@ class RenderMixin:
                 self._cook_draw_head(rect, it['group'], words[i])
             else:
                 row = rows[it['index']]
-                self._cook_draw_row(pygame.Rect(rect.x, rect.y, rect.w, rect.h - S(6)), row,
+                self._cook_draw_row(pygame.Rect(rect.x, rect.y, rect.w,
+                                                rect.h - S(self._COOK_ROW_GAP)), row,
                                     words[i], it['index'] == sel, tab)
             y += hs[i]
         if lay['scroll']:
@@ -8146,56 +8135,44 @@ class RenderMixin:
                              (lx, rect.centery), (rect.right - S(6), rect.centery), 1)
 
     def _cook_draw_row(self, rect, row, words, selected, tab):
-        """One dish: its picture, its name, a chip (what a ready dish does,
-        or "2 of 4"), and what it uses or still needs. A dish not ready is
-        greyed (its picture faded); a legendary feast has a gold frame."""
-        chip, chip_w, names, det, name_f = words
+        """One dish on one line: its name and a chip (what a ready dish does,
+        "2 of 4", or "Hunting: 2 of 4" in gold for a dish hunted with H). A
+        dish not ready is greyed; a legendary feast has a gold frame. Its
+        picture and what it needs are in the Detail pane beside the list."""
+        chip, chip_w, names, name_f = words
         legendary = row['group'] == 'legendary'
         ready = row['ready']
+        hunting = row.get('hunted') and not ready
         self._ui_row(rect, selected, fill=(34, 43, 84) if selected else (18, 22, 40),
                      border=FP.GOLD if selected else FP.GOLD_DARK)
         if legendary:
             pygame.draw.rect(self.screen, KT.GOLD_HI if selected else KT.GOLD, rect, 2,
                              border_radius=6)
-        isz = int(self.MENU_ICON_SIZE)
-        well = pygame.Rect(rect.x + S(8), rect.y + (rect.h - isz - S(8)) // 2,
-                           isz + S(8), isz + S(8))
-        self._ui_well(well)
-        icon = self._cook_dish_icon(row['recipe'], dim=not ready)
-        if icon is not None:
-            self.screen.blit(icon, (well.x + S(4), well.y + S(4)))
         # The chip.
-        cr = pygame.Rect(rect.right - chip_w - S(10), rect.y + S(8), chip_w, S(26))
+        cr = pygame.Rect(rect.right - chip_w - S(10), rect.centery - S(12), chip_w, S(24))
         if not ui_theme.draw_piece(self.screen, 'chip', cr):
             pygame.draw.rect(self.screen, FP.MIDNIGHT, cr, border_radius=4)
             pygame.draw.rect(self.screen, FP.GOLD_DARK, cr, 1, border_radius=4)
         if ready:
             ccol = self._COOK_TAB_COLORS.get(tab, FP.BODY_TEXT)
+        elif hunting:
+            ccol = FP.GOLD_BRIGHT
         else:
             ccol = KT.GOLD_HI if legendary else FP.FADED_TEXT
         cf = get_font('body', 16, bold=True)
         cs = cf.render(chip, True, readable(ccol, KT.RAISED))
         self.screen.blit(cs, (cr.centerx - cs.get_width() // 2, cr.centery - cs.get_height() // 2))
-        # The name, then what it uses (ready) or still needs.
-        tx = well.right + S(10)
+        # The name.
+        tx = rect.x + S(10)
         if legendary:
             ncol = FP.GOLD_BRIGHT
         else:
             ncol = FP.GOLD_PALE if ready else FP.FADED_TEXT
         ncol = self._ui_row_text(ncol, selected)
-        # A dish being hunted (H): its "Hunting:" line in gold.
-        hunting = row.get('hunted') and not ready
-        dcol = self._ui_row_text(KT.TEXT_DIM if ready else
-                                 (FP.GOLD_BRIGHT if hunting else FP.AMBER_ACCENT), selected)
-        df = get_font('body', 16)
-        ty = rect.y + S(8)
+        ty = rect.centery - len(names) * name_f.get_height() // 2
         for ln in names:
             self.screen.blit(name_f.render(ln, True, ncol), (tx, ty))
             ty += name_f.get_height()
-        ty = max(ty + S(4), cr.bottom + S(2))
-        for ln in det:
-            self.screen.blit(df.render(ln, True, dcol), (tx, ty))
-            ty += df.get_height() + S(1)
 
     def _cook_part_icon(self, pid, size):
         """An ingredient's own picture at ``size`` px (the map's resolver);
@@ -8256,9 +8233,12 @@ class RenderMixin:
             y += h
         return y
 
+    # The last rung (no picture) is only for a pane that would otherwise cut
+    # an ingredient off at a small window: the list's rows are one line since
+    # 2026-11-27 and no longer name what a dish still needs, so the pane must.
     _COOK_DETAIL_LADDER = ((192, 18, True), (192, 16, True), (192, 16, False),
                            (128, 18, True), (128, 16, True), (128, 16, False),
-                           (64, 16, False))
+                           (64, 16, False), (0, 16, False))
 
     def _cook_detail_plan(self, rect, row):
         """How the chosen dish's pane is laid out in ``rect``: the largest
@@ -8312,7 +8292,8 @@ class RenderMixin:
             good = ([("For Good", self._cook_ink(KT.GOLD_HI), fb)]
                     + [(keep(e), self._cook_ink(FP.GOLD_PALE), f) for e in lasting]) if lasting else []
             flav = [(flavour, self._cook_ink(FP.LORE_BLUE_BODY), f)] if flavour and with_flav else []
-            plate = lore_art.plate('item', art, min(S(want), int(rect.w * 0.52))) if art else None
+            plate = (lore_art.plate('item', art, min(S(want), int(rect.w * 0.52)))
+                     if art and want else None)
             ph = plate.get_height() + 2 * pad if plate is not None else 0
             bw = rect.w - (plate.get_width() + 2 * pad + gap if plate is not None else 0)
             beside, good_below, flav_below = list(core), [], []

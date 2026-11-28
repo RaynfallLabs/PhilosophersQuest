@@ -899,18 +899,17 @@ there is no room) says why: "Opened on HP: you are hurt, 7 of 30 HP"
 until the menu opens again): an optional note ("Nothing ready in Special
 yet. Try SP: 3 dishes ready."), then each section's header and its rows
 (`cook_menu.list_items`): Ready to Cook, Building Toward, Legendary
-Feasts (gold). A row: the dish's own small picture (faded when not
-ready; never a glyph: `_cook_dish_icon` falls back to the first
-ingredient's art, else nothing), its name, a chip (a ready dish's main
-effect in its tab's colour: "+45 HP", "DEX +1", "Dark Vision"; else
-"2 of 4"), and a second line under the chip: what a ready dish uses and
-how many the pack holds, or "Needs: Wyvern Tail, Hard Cheese"
-(`cook_menu.row_line`; what does not fit in two lines is counted, "and 2
-more", never cut). A legendary row has a 2 px gold frame. Shrink then
-scroll: names at 20, 18, then 16 px, the largest at which every row
-fits; still too many, the list scrolls (`cook_menu.window`: the focus
-in view, a section's header with its first row), with a bar and
-"6-9 of 12".
+Feasts (gold). A row is ONE line (2026-11-27 play-test: the list "gets
+huge"; a row was a small picture and two lines, five to a page): the
+dish's name and a chip (a ready dish's main effect in its tab's colour:
+"+45 HP", "DEX +1", "Dark Vision"; else "2 of 4"; a dish hunted with H
+"Hunting: 2 of 4" in gold). No picture on the row: the Detail pane has
+the large one, and what a dish uses or still needs. A legendary row has a
+2 px gold frame. Names at 20, 18, then 16 px, the largest at which every
+name fits its line (one that fits none wraps, its row taller); too many
+rows, the list scrolls (`cook_menu.window`: the focus in view, a
+section's header with its first row), with a bar and "47-57 of 57".
+About 11 rows show at 1600x900.
 
 **Detail** (`_cook_draw_detail`, planned by `_cook_detail_plan`): the
 name; the dish's picture LARGE (`lore_art.plate('item', recipe['art'])`,
@@ -919,7 +918,10 @@ the Bestiary's loader and framed well, `_draw_plate_well`; a gold
 beside it the status ("Ready to Cook", "Building Toward: 2 of 4",
 "Legendary Feast: 4 of 5"), the cooking question's tier and What It
 Does Now (`kitchen.dish_effects` less `kitchen.dish_lasting`); For Good
-(the lasting lines); each ingredient with its own 24 px picture, what to
+(the lasting lines; the ladder `_COOK_DETAIL_LADDER` shrinks the picture
+and type until all fits, its last rung, no picture, only for a pane that
+would otherwise cut an ingredient off at a small window); each ingredient
+with its own 24 px picture, what to
 do about a missing one ("Hunt Wyvern Tail", "Find or buy Hard Cheese",
 "Boss trophy: ...") and "Have 2" / "0 of 1"; Enter's action; the
 flavour line. Numbers keep their units on one line

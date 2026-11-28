@@ -143,8 +143,10 @@ def test_a_building_row_names_what_is_missing_and_enter_does_no_harm():
     _select(g, 'dish_221')
     row = g._cook_tab_rows()[g._cook_sel]
     assert row['group'] == 'building' and row['progress'] == '2 of 4'
-    assert cook_menu.row_line(row, g._cook_counts) == \
-        "Needs: Locust Swarmlord Drumstick, Hard Cheese"
+    # The row is one line, its name and "2 of 4"; what it needs is in the
+    # Detail pane (2026-11-27).
+    assert cook_menu.chip_text(row) == '2 of 4'
+    assert cook_menu.missing_parts(row) == ['Locust Swarmlord Drumstick', 'Hard Cheese']
     before = kitchen.held_counts(g.player.inventory)
     _press(g, pygame.K_RETURN)
     assert g.state == STATE_COOK_MENU
@@ -269,12 +271,6 @@ def test_no_art_means_no_picture_never_a_glyph():
     none = dict(plain, id='__none__', recipe=dict(plain['recipe'], id='__none__',
                                                    art='__no_such_art__'))
     assert g._cook_detail_plan(pygame.Rect(0, 0, 400, 600), none)['plate'] is None
-    # The row's small icon falls back to the first ingredient's own art...
-    icon = g._cook_dish_icon(none['recipe'])
-    assert icon is not None
-    # ...and with none anywhere it is left empty.
-    bare = dict(none['recipe'], id='__bare__', ingredients=['__nothing__'])
-    assert g._cook_dish_icon(bare) is None
 
 
 # ---------------------------------------------------------------------------
@@ -291,15 +287,6 @@ def test_window_keeps_the_focus_in_view():
     # A header (item 3) never waits alone at the foot, its rows below.
     assert cook_menu.window(hs, 0, 40, heads={3}) == (0, 3)
     assert cook_menu.window(hs, 0, 40, heads={2}) == (0, 4)
-
-
-def test_fit_list_counts_what_does_not_fit_rather_than_cutting_it():
-    names = ['Wyvern Tail', 'Hard Cheese', 'River Salt']
-    assert cook_menu.fit_list('Needs: ', names, lambda t: True) == \
-        'Needs: Wyvern Tail, Hard Cheese, River Salt'
-    assert cook_menu.fit_list('Needs: ', names, lambda t: len(t) <= 36) == \
-        'Needs: Wyvern Tail and 2 more'
-    assert '...' not in cook_menu.fit_list('Needs: ', names, lambda t: False)
 
 
 def test_chip_says_what_a_ready_dish_does_or_how_close_one_is():
@@ -414,3 +401,62 @@ def test_the_help_page_describes_the_tabbed_menu():
         text = json.dumps(json.load(f))
     assert 'The cook menu (C) has a tab for each' in text
     assert 'building toward' in text and 'legendary feasts' in text.lower()
+
+
+# ---------------------------------------------------------------------------
+# One line a dish (2026-11-27 play-test: "the list gets huge")
+# ---------------------------------------------------------------------------
+
+def test_a_dish_is_one_line_with_no_picture_beside_the_unchanged_pane(monkeypatch):
+    from ui_scale import px as S
+    g = _game((1600, 900))
+    _pack(g, EVERY_TAB)
+    _press(g, pygame.K_c, 'c')
+    while g._cook_tab_slug() != 'sp':
+        _press(g, pygame.K_RIGHT)
+    rows = g._cook_tab_rows()
+    lay = g._cook_list_layout(rows, 'sp', '', S(520), S(560))
+    pitch = S(g._COOK_ROW_H) + S(g._COOK_ROW_GAP)
+    row_hs = [h for it, h in zip(lay['items'], lay['heights']) if it['kind'] == 'row']
+    one_line = [h for it, h, w in zip(lay['items'], lay['heights'], lay['words'])
+                if it['kind'] == 'row' and len(w[2]) == 1]
+    assert row_hs and one_line and all(h == pitch for h in one_line)
+    # No picture on a row: the well and the art are the pane's alone.
+    drawn = []
+    monkeypatch.setattr(g, '_ui_well', lambda r: drawn.append(('well', tuple(r))))
+    g._cook_draw_list(pygame.Rect(0, 0, S(520), S(560)), rows, 0, 'sp', '', (0, 0, 0))
+    assert drawn == []
+    # A hunted dish says so on its one line.
+    hunted = dict(rows[0], ready=False, hunted=True, progress='2 of 4')
+    assert cook_menu.chip_text(hunted) == 'Hunting: 2 of 4'
+
+
+def test_the_pane_names_every_ingredient_at_a_small_window():
+    """The row no longer says what a dish still needs, so the pane must,
+    even at 1280x720 for a dish with many effects (its last rung drops the
+    picture rather than an ingredient)."""
+    from ui_scale import px as S
+    g = _game((1280, 720))
+    _pack(g, EVERY_TAB)
+    _press(g, pygame.K_c, 'c')
+    while g._cook_tab_slug() != 'sp':
+        _press(g, pygame.K_RIGHT)
+    _select(g, 'dish_221')
+    row = g._cook_tab_rows()[g._cook_sel]
+    seen = []
+    real = g._cook_draw_parts
+
+    def spy(parts, x, y, width, font, bottom, hunting=False):
+        out = real(parts, x, y, width, font, bottom, hunting)
+        shown = 0
+        yy = y
+        for p in parts:
+            if yy + p[4] - S(3) > bottom:
+                break
+            shown += 1
+            yy += p[4]
+        seen.append((shown, len(parts)))
+        return out
+    g._cook_draw_parts = spy
+    g.render()
+    assert seen and seen[-1][0] == seen[-1][1] == len(row['have']) + len(row['missing'])
