@@ -420,13 +420,12 @@ Sight radius: `Player.get_sight_radius()` returns `max(3, PER // 2)` baseline, w
 ### 5.2 Dark rooms
 Any non-start, non-boss BSP room at L5+ can be marked dark. Chance scales with depth: `min(0.6, 0.1 + level * 0.005)`. Dark rooms are stored as a set of **room center tuples** on `dungeon.dark_rooms`. The start room is never darkened; `_assign_dark_rooms` is skipped on boss levels and on L<5.
 
-Main-loop consumer (`main.py:_refresh_fov`): for each room whose center is in `dark_rooms`, if the player is inside the room's bounding box, their FOV is clipped to a small radius around themselves:
+What the dark hides (`src/darkness.py`, numbers in `data/lights.json` 'dark'; `Game._apply_darkness`, called in `_refresh_fov` on the eyes' view before the other senses add tiles). 2026-11-27 play-test: it clipped the view only while the hero stood inside, so a dark room was seen whole from its corridor, and only `see_invisible` lifted it; dark vision and lights did nothing. Now:
 
-```python
-dark_radius = 1 + max(0, (self.player.PER - 10) // 5)
-```
-
-So PER 10 → radius 1, PER 15 → radius 2, PER 20 → radius 3. `see_invisible` status bypasses the clip. The player's `_in_dark_room` flag is set each FOV refresh so the `stealth_in_dark` chain-equip passive can read it.
+- A dark room's **floor** (`Room.inner_tiles`; the wall ring and its doors are not dark) is seen only within the hero's **reach in the dark**, from any side: in the room, at its door or down the corridor. Standing in a dark room he sees out of it as ever.
+- Reach = 1 + one step per 5 PER over 10 + his brightest light's sight (`Player.light_sight`: a torch 2, a lantern 3 or 4, the Light spell 3, an escort's lamp). PER 10 in the dark → 1; with a torch → 3. A light is a pool about him, not a lit room.
+- Dark vision, true sight (the statuses in the data's `senses`) or a worn Hand of Glory (`passive_dark_vision`) is not stopped by the dark. `see_invisible` no longer lifts it.
+- `player._in_dark_room`: he stands on a dark floor tile (the `stealth_in_dark` passive reads it).
 
 ### 5.3 Extra FOV layers
 Beyond the base shadowcast, `_refresh_fov` folds in several accessory/passive expansions:

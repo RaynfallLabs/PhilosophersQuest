@@ -3292,6 +3292,10 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         self._stray_kids_light_the_stage(_sight)
         # The Underway Run is lit by its lanterns (game_race.py).
         self._underway_light(_sight)
+        # The dark (darkness.py): a dark room's floor is seen only within
+        # his reach in the dark, from inside or out; his lights widen it,
+        # dark vision or true sight see through it.
+        self._apply_darkness()
         # What his own eyes see, kept before the senses below add tiles
         # through walls: what he may aim at (Game._eye_view, _can_aim_at).
         self.in_view = set(self.visible)
@@ -3597,32 +3601,24 @@ class Game(InputMixin, MenuMixin, RenderMixin, MagicMixin, CombatMixin, DivineMi
         # (Used here via the encyclopedia menu / observe key; this stamp just
         # lets the renderer know to draw scouted monsters.)
 
-        # Dark rooms: restrict visibility to 1 tile radius
-        dark_centers = getattr(self.dungeon, 'dark_rooms', set())
-        self.player._in_dark_room = False  # default; updated below
-        if dark_centers:
-            px, py = self.player.x, self.player.y
-            in_dark = False
-            for room in self.dungeon.rooms:
-                cx, cy = room.center
-                if (cx, cy) in dark_centers:
-                    if (room.x <= px < room.x + room.width and
-                            room.y <= py < room.y + room.height):
-                        in_dark = True
-                        break
-            self.player._in_dark_room = in_dark
-            if in_dark and not self.player.has_effect('see_invisible'):
-                dark_radius = 1 + max(0, (self.player.PER - 10) // 5)
-                self.visible = {
-                    (vx, vy) for vx, vy in self.visible
-                    if abs(vx - px) <= dark_radius and abs(vy - py) <= dark_radius
-                }
-                # His eyes' own view shrinks with it (Game._eye_view).
-                self.in_view = {
-                    (vx, vy) for vx, vy in (self.__dict__.get('in_view') or ())
-                    if abs(vx - px) <= dark_radius and abs(vy - py) <= dark_radius
-                }
-                self._in_view_of = self.visible
+    def _apply_darkness(self):
+        """The dark rooms on his eyes' view (darkness.py). It hid a dark
+        room only while he stood in it, so a dark room was seen whole from
+        its corridor, and only See Invisible (which sees what is invisible,
+        not what is dark) lifted it; dark vision and lights did nothing
+        (2026-11-27 play-test). Now the room's floor is hidden from every
+        side beyond his reach in the dark (Perception and his brightest
+        light); dark vision or true sight is not stopped by it.
+        ``player._in_dark_room``: he stands on a dark room's floor (the
+        stealth_in_dark passive reads it)."""
+        import darkness
+        dark = darkness.dark_tiles(self.dungeon)
+        p = self.player
+        p._in_dark_room = (p.x, p.y) in dark
+        if not dark or darkness.sees_in_dark(p):
+            return
+        light = p.light_sight(extra_light=self._escort_sight_bonus())
+        self.visible = darkness.hide(self.visible, dark, p.x, p.y, darkness.reach(p, light))
 
     # ------------------------------------------------------------------
     # Event handling

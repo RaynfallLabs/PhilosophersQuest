@@ -953,7 +953,8 @@ def _try_place_vault(dungeon: 'Dungeon', level: int, rng: random.Random):
 # ---------------------------------------------------------------------------
 
 def _assign_dark_rooms(dungeon: 'Dungeon', level: int, rng: random.Random):
-    """Mark some rooms as dark — FOV will be limited to 1 tile inside them."""
+    """Mark some rooms as dark: their floor is seen only near the hero
+    (darkness.py: his reach in the dark, from inside or out)."""
     if level < 5:
         return
     chance = min(0.6, 0.1 + level * 0.005)

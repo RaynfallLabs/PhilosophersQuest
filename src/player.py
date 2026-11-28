@@ -1352,6 +1352,19 @@ class Player:
         import rings
         return gear.spell_cost(self, rings.spell_cost(self, base))
 
+    def light_sight(self, extra_light: int = 0) -> int:
+        """The sight the hero's lights give: the brightest one only
+        (lights.light_bonus). Engine wave 3's equipped_light_aura on a
+        wielded weapon (the Prometheus Torch) is one of them: a torch held as
+        a weapon. ``extra_light``: a lamp carried beside him (an escort's).
+        It widens his sight, and in a dark room it is how far his pool of
+        light reaches (darkness.py)."""
+        import lights
+        _aura = max([int(getattr(_slot, 'equipped_light_aura', 0) or 0)
+                     for _slot in (self.weapon, getattr(self, 'ranged_weapon', None))
+                     if _slot is not None] or [0])
+        return lights.light_bonus(self, extra=extra_light, aura=_aura)
+
     def get_sight_radius(self, extra_light: int = 0) -> int:
         """Sight radius in tiles. Blindfold = 0 (total darkness), blindness = 1.
 
@@ -1381,14 +1394,7 @@ class Player:
                 if getattr(_acc, 'passive_dark_vision', False):
                     radius += 4
                     break
-        # The lights: the brightest one only (lights.light_bonus). Engine
-        # wave 3's equipped_light_aura on a wielded weapon (the Prometheus
-        # Torch) is one of them: a torch held as a weapon.
-        import lights
-        _aura = max([int(getattr(_slot, 'equipped_light_aura', 0) or 0)
-                     for _slot in (self.weapon, getattr(self, 'ranged_weapon', None))
-                     if _slot is not None] or [0])
-        radius += lights.light_bonus(self, extra=extra_light, aura=_aura)
+        radius += self.light_sight(extra_light)
         # The Wild Road circle of monster lore (Ranger's Instinct).
         try:
             import family_edges
