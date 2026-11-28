@@ -58,7 +58,9 @@ def test_cook_menu_marks_trophy_and_legendary_dishes(monkeypatch):
             frames.append(tuple(color)[:3])
         return real(surf, color, rect, width, *a, **k)
     monkeypatch.setattr(pygame.draw, 'rect', spy)
-    words = ('2 of 5', 60, ['A Dish'], ['Needs: a part'], pygame.font.Font(None, 20))
+    # A row's words since the one-line rows (2026-11-27): chip, its width,
+    # the name's lines, the name's font.
+    words = ('2 of 5', 60, ['A Dish'], pygame.font.Font(None, 20))
     for row in rows:
         frames.clear()
         g._cook_draw_row(pygame.Rect(10, 10, 400, 60), row, words, False, 'hp')
