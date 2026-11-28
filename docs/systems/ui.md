@@ -909,7 +909,7 @@ the large one, and what a dish uses or still needs. A legendary row has a
 name fits its line (one that fits none wraps, its row taller); too many
 rows, the list scrolls (`cook_menu.window`: the focus in view, a
 section's header with its first row), with a bar and "47-57 of 57".
-About 11 rows show at 1600x900.
+About 13 rows show at 1600x900.
 
 **Detail** (`_cook_draw_detail`, planned by `_cook_detail_plan`): the
 name; the dish's picture LARGE (`lore_art.plate('item', recipe['art'])`,
@@ -1326,13 +1326,15 @@ pet specials.
 
 One line per entry on the left, the highlighted entry in a Detail pane
 on the right (2026-11-27 play-test: it was two columns of three-line
-cards, eight a page). A row is the kit's row art with the key badge, the
-entry's art, its name, any short `cols` (cells are strings or
-(text, colour)) and its `badge` chip; nothing wraps. The pane shows the
+cards, eight a page). A row is the kit's row art with the key badge, its
+name, any short `cols` (cells are strings or (text, colour)) and its
+`badge` chip; nothing wraps, and no picture: the entry's art is in the
+pane (2026-11-27: "we don't need the icon on the left ... it still shows
+on the right"), so a row is a text line's height. The pane shows the
 entry's art, name and chip, then its `details` lines, or its
 `full_detail` / `detail` cut at each " | " (`picker_rows.detail_lines`).
 An entry's `group` draws a header row where the group begins
-(`picker_rows.display_rows`); headers are never chosen. About 18 rows
+(`picker_rows.display_rows`); headers are never chosen. About 20 rows
 show at 1600x900; the list scrolls a row at a time
 (`picker_rows.window`), with "1-15 of 30" in the footer and a scroll bar.
 The panel's height is laid out top-down from the numbers the draw uses

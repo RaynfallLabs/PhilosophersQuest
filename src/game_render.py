@@ -5629,9 +5629,11 @@ class RenderMixin:
         hs = self.font_sm.render(hint, True, FP.HINT_TEXT)
         self.screen.blit(hs, (bx + (bw - hs.get_width()) // 2, by + bh - footer_h + S(4)))
 
-    # The quick picker's row and pitch (UI-scale-1 px): one line per entry.
-    _PICKER_ROW_H = 34
-    _PICKER_PITCH = 37
+    # The quick picker's row and pitch (UI-scale-1 px): one line per entry,
+    # no picture on the row (the pane has it), so a row is a text line's
+    # height (2026-11-27 play-test: "we don't need the icon on the left").
+    _PICKER_ROW_H = 30
+    _PICKER_PITCH = 33
 
     def _draw_fast_picker(self, *, title: str, entries: list,
                           selected: int, hint, border_color=None,
@@ -5643,10 +5645,13 @@ class RenderMixin:
         two-column cards held eight entries a page, each three lines tall, so
         a spellbook of thirty was four pages to leaf through).
 
-        A row is the kit's row art with the entry's key badge, its art (item
-        art is the item), its name, any short ``cols`` (the spell menu's
-        reach and tier) and its tag chip; nothing wraps. The pane says the
-        rest: the entry's ``details`` lines if it has them, else its
+        A row is the kit's row art with the entry's key badge, its name, any
+        short ``cols`` (the spell menu's reach and tier) and its tag chip;
+        nothing wraps. The entry's art (item art is the item) is in the pane,
+        large in its well, not on the row (2026-11-27 play-test: "we don't
+        need the icon on the left taking up so much space ... it still shows
+        on the right"). The pane says the rest: the entry's ``details`` lines
+        if it has them, else its
         ``full_detail`` / ``detail`` cut at each " | " (picker_rows). An entry
         with a ``group`` gets a header row where its group begins (the spell
         menu's Attack, Hinder...); headers are drawn, never chosen.
@@ -5820,22 +5825,18 @@ class RenderMixin:
 
     def _picker_row(self, rect, entry, *, selected, key_font, name_font, col_font,
                     col_widths, badge_font, badge_w) -> None:
-        """One entry's line: row art, key badge, art, name, short columns, tag."""
+        """One entry's line: row art, key badge, name, short columns, tag (its
+        picture is in the pane, not here)."""
         self._ui_row(rect, selected, fill=(40, 44, 82) if selected else FP.MIDNIGHT,
                      border=FP.GOLD if selected else FP.GOLD_DARK)
         bg = KT.SELECTED if selected else KT.RAISED
         x = rect.x + S(6)
         key = entry.get('key', '')
         if key:
-            ks = S(26)
+            ks = S(24)
             draw_key_badge(self.screen, (x, rect.centery - ks // 2, ks, ks), key, key_font,
                            color=entry.get('key_color'))
-            x += ks + S(8)
-        icon = entry.get('icon')
-        if icon is not None:
-            isz = self.MENU_ICON_SIZE
-            self._draw_menu_icon(icon, x, rect.centery - isz // 2)
-            x += isz + S(8)
+            x += ks + S(10)
         right = rect.right - S(8)
         badge = entry.get('badge', '')
         if badge_w:
@@ -8006,8 +8007,8 @@ class RenderMixin:
         self._ui_footer(panel, cm.footer_hint(chosen))
 
     # A dish's row (UI-scale-1 px): one line, and the step between rows.
-    _COOK_ROW_H = 34
-    _COOK_ROW_GAP = 4
+    _COOK_ROW_H = 30
+    _COOK_ROW_GAP = 3
 
     def _cook_list_layout(self, rows, tab, note, width, height):
         """How the list is drawn in ``width`` x ``height``: ONE line per dish
@@ -8055,7 +8056,7 @@ class RenderMixin:
                 chip_w = chip_f.size(chip)[0] + S(18)
                 names = self._wrap_text(display_text(row['name']), name_f,
                                         name_room(row_w, row)) or ['']
-                hs.append(max(row_h, len(names) * name_f.get_height() + S(10)) + gap)
+                hs.append(max(row_h, len(names) * name_f.get_height() + S(4)) + gap)
                 words.append((chip, chip_w, names, name_f))
             return hs, words
 
