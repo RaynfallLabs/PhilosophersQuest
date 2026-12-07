@@ -155,40 +155,44 @@
    "tier": 4,
    "topic": "hobbes-locke-and-rousseau",
    "strand": "lives",
-   "question": "Thomas Hobbes left England late in 1640, as civil war drew near, fearing punishment for his defence of absolute royal power. He wrote Leviathan in exile. In which city did he write it?",
-   "answer": "Paris",
+   "question": "Thomas Hobbes fled from England to Paris late in 1640, as the quarrel between King Charles I and Parliament slid toward civil war, and he wrote Leviathan there in exile. What did he say in the book had led the English people into that war?",
+   "answer": "The belief that power was split among king, Lords and Commons",
    "choices": [
-    "Paris",
-    "Amsterdam",
-    "Florence",
-    "Rome"
+    "The king's tyranny, which gave the people a right to resist him",
+    "Taxes the king had raised without the consent of Parliament",
+    "The belief that power was split among king, Lords and Commons",
+    "A shift of land from the great lords into the hands of the people"
    ],
-   "context": "Hobbes lived in Paris for about eleven years, taught mathematics to the exiled Prince of Wales, the future Charles II, and published Leviathan in London in 1651, the year he came home. Amsterdam is where John Locke hid in his own exile in the 1680s.",
+   "context": "In Leviathan, chapter 18, Hobbes wrote that if most of England had not first believed that these powers 'were divided between the King, and the Lords, and the House of Commons, the people had never been divided, and fallen into this civil war'. John Milton defended resisting a tyrant king in 1649, James Harrington argued in Oceana (1656) that the war came after land passed from the great lords to the people, and Parliament's leaders had protested taxes such as ship money, raised without their consent.",
    "facts": [
     "F2",
-    "F9"
+    "F38",
+    "F39",
+    "F40",
+    "F41"
    ],
-   "grade_note": "The when-and-where fact: Hobbes wrote in exile from a land at civil war, the setting 8th-grade lessons use to explain his call for one strong sovereign."
+   "grade_note": "8th-grade US history sets Hobbes in the English Civil War; knowing that he blamed the war he fled on divided power explains why Leviathan insists on one sovereign, and the wrong choices are the rival explanations of his own age."
   },
   {
    "tier": 4,
    "topic": "hobbes-locke-and-rousseau",
    "strand": "lives",
-   "question": "Jean-Jacques Rousseau lived and worked in many cities, but the title page of The Social Contract named him a citizen of the city where he was born. Which city was it?",
+   "question": "In the short note that begins Book I of The Social Contract, before its famous first chapter, Jean-Jacques Rousseau wrote that he had been born a citizen of a free state, with a vote on its public affairs, and that this vote made it his duty to study politics. The citizens of that republic met together as its sovereign assembly, and he signed the book as one of them. Which city was it?",
    "answer": "Geneva",
    "choices": [
-    "Geneva",
-    "Paris",
     "Venice",
-    "Turin"
+    "Geneva",
+    "Bern",
+    "Amsterdam"
    ],
-   "context": "Rousseau was born in Geneva in 1712, then a small independent Protestant republic, and the 1762 title page reads 'citoyen de Genève', citizen of Geneva. He lived for years in Paris, served the French ambassador in Venice and lived briefly in Turin as a teenager.",
+   "context": "Rousseau was born in 1712 in Geneva, then an independent Calvinist city-state whose citizens formed its nominally sovereign assembly, and the 1762 title page reads 'citoyen de Genève', citizen of Geneva; he idealized its republican traditions and held that in small republics like it the people should take part directly. He worked in Venice for the French ambassador in the 1740s, The Social Contract was printed in Amsterdam, and in 1765 the republic of Bern ordered him to leave its lands.",
    "facts": [
     "F16",
     "F17",
-    "F36"
+    "F42",
+    "F43"
    ],
-   "grade_note": "Placing Rousseau in the republic of Geneva rather than France is the where-fact 8th graders most often get wrong."
+   "grade_note": "8th-grade civics compares direct and representative government; the citizen assembly of Geneva, where Rousseau was born with a vote, is the setting behind his insistence that a people make its laws itself."
   },
   {
    "tier": 4,
@@ -253,6 +257,14 @@
   "51b5bbf6cc": {
    "old_hash": "51b5bbf6cc",
    "why": "Judge low: Montaigne wrote French prose and the line is English rhyming verse, so a student who met him at T3 could strike him. William Shakespeare, an English verse writer whose Gonzalo in The Tempest borrows Montaigne's praise of a people living by nature (F35), replaces him. Stem and key unchanged."
+  },
+  "459b7d4e01": {
+   "old_hash": "84607ba7e7",
+   "why": "lives rule 2026-12-07: the bare 'In which city did he write it?' (Paris) is now the exile in Paris and the coming civil war set in the stem, and the question asks what the war convinced him of: it came from the belief that power was divided between King, Lords and Commons (Leviathan ch. 18, F38). Not the fear of violent death, which 0ef0518b50's stem prints, nor 'protection', which history T4 keys. The wrong choices are the war's other real explanations: Milton's tyrant king (F39), Harrington's land balance (F40) and Parliament's ship-money grievance (F41)."
+  },
+  "501649e775": {
+   "old_hash": "3f3b63d539",
+   "why": "lives rule 2026-12-07: the bare 'Which city was he born in?' is now tied to his book in the stem: his own opening lines say that his vote as a citizen of a free state made it his duty to study politics (Social Contract I, Cole, F42), and the stem sets beside it the republic's sovereign assembly of citizens (SEP, F42). It does not say what that assembly taught him, which would print 8396b6c134's key (the general will). The wrong choices are now republics the clue fits, each with a tie to his life: Venice (F16), Amsterdam (F17), Bern (F43); Paris and Turin, which the 'free state' clue ruled out, are gone."
   }
  },
  "added": {
@@ -263,6 +275,14 @@
    "old_hash": "c09c183639",
    "question": "Thomas Hobbes, John Locke and Jean-Jacques Rousseau quarrelled over almost everything in politics, yet all three gave the same answer to one old question. Where does a government's rightful power come from, in the view of all three?",
    "why": "Judge medium: the key, 'An agreement among the people it rules', is the Declaration's consent of the governed, so an 8th grader picks it from civics alone, and Plato's wise few is a dead choice for three thinkers of the 1600s and 1700s. Keeping the fact means making the wrong choices rival civics creeds (resistance, divided power), which repeats Q3's choice set; the slot goes instead to the scope's never-keyed core line, Rousseau's 'Man is born free', asked as what he set out to answer, whose context teaches the same social-contract fact."
+  }
+ ],
+ "lead_edits": [
+  {
+   "hash": "501649e775",
+   "old_hash": "a2e8b4c2d2",
+   "field": "question",
+   "what": "re-checker's fix: 'opened' clashed with the unit's 'Man is born free' opening line"
   }
  ]
 }

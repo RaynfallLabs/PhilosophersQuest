@@ -157,3 +157,29 @@ F42. Hedge on F34 (Pythagoras and meat): the ancient reports conflict. Eudoxus s
 
 F43. Epicurus and Epictetus, the near-twin names of F38(a): Epicurus was born in 341 BC (F30); Epictetus about AD 50-55 (F5), some 390 years later, so "nearly 400 years later". Epicurus's school in Athens (the Garden, about 306 BC) and Zeno's Stoa were rival schools (F30, SEP "competed with"); Epictetus was himself a Stoic (F5, F6).
    From F5, F30.
+
+## Added in the lives rework (2026-12-07)
+
+F44. Seneca's On Mercy (De Clementia), written in AD 55-56, early in Nero's reign, addressed to Nero to "encourage the aspiring emperor to likewise show clemency" (Wikipedia). Aubrey Stewart's translation: "I have determined to write a book upon clemency, Nero Caesar, in order that I may as it were serve as a mirror to you" (1.1); "Clemency, then, makes princes safer as well as more respected" (1.11); "such a prince is loved, protected, and worshipped by his whole empire" (1.13). Seneca quotes the tyrant's line "Why, let them hate me, if they fear me too!" (1.12) and "Let them hate me, provided that they fear me" (2.2) as an odious saying, to condemn it.
+   https://en.wikipedia.org/wiki/De_Clementia ; https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart/text/on-clemency
+
+F45. "Oderint dum metuant", "let them hate, so long as they fear", is attributed to the Roman tragic poet Lucius Accius and was the "favorite saying of Caligula" (Wikipedia); Suetonius, Caligula 30 (Rolfe): Caligula often quoted the tragic poet's line, "Let them hate me, so they but fear me."
+   https://en.wikipedia.org/wiki/Oderint_dum_metuant ; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Caligula*.html
+
+F46. Bread and games: Juvenal, Satire 10.80-81 (about AD 100): the people "long for just two things: bread and circuses" (panem et circenses); emperors gave subsidized grain and paid for chariot races and gladiator games to keep the crowd content (Grokipedia).
+   https://grokipedia.com/page/Bread_and_circuses
+
+F47. Thrasymachus of Chalcedon, a sophist active about 430-400 BC, "declares that justice is nothing else than the advantage of the stronger" in Plato's Republic, Book I (Grokipedia).
+   https://grokipedia.com/page/Thrasymachus
+
+F48. The Meditations were "composed between approximately 170 and 180 CE", in Marcus's last years, partly at frontier bases such as Carnuntum, Books 2 and 3 "on the River Gran, among the Quadi", on the Danube frontier; the Antonine Plague "ravaged the empire from 165 CE onward"; his losses, among them at least six of his fourteen children, "infused the writings with meditations on mortality and resilience"; the work stresses "the impermanence of life" and "dismisses the pursuit of fame as fleeting and vain" (Grokipedia). Long's text: Book I ends "Among the Quadi at the Granua"; Book II ends "This in Carnuntum".
+   https://grokipedia.com/page/Meditations ; https://www.gutenberg.org/cache/epub/15877/pg15877-images.html
+
+F49. QUOTATIONS. Meditations (George Long): 3.10, "Short then is the time which every man lives ... and short too the longest posthumous fame"; 4.19, "He who has a vehement desire for posthumous fame does not consider that every one of those who remember him will himself also die very soon"; 4.33, "For all things soon pass away and become a mere tale, and complete oblivion soon buries them." In plain words: life is short, and even great fame is soon forgotten.
+   https://www.gutenberg.org/cache/epub/15877/pg15877-images.html ; http://classics.mit.edu/Antoninus/meditations.4.four.html ; http://classics.mit.edu/Antoninus/meditations.3.three.html
+
+F50. Achilles in Homer's Iliad chose an early death at Troy for undying glory over a long, quiet life at home: "I will have a glory [kleos] that is imperishable [aphthiton]" (Iliad 9.413, as Grokipedia quotes it). In plain words: glory won in battle makes a man's name live forever.
+   https://grokipedia.com/page/Kleos
+
+F51. Epicurus urged "withdrawal from public life to evade the turmoil of fame and authority", "live unknown" (lathe biosas), and held that of the means to happiness "by far the most important is the acquisition of friendship" (Principal Doctrines, as Grokipedia quotes it). In plain words: the wise live quietly among friends, far from public life.
+   https://grokipedia.com/page/Epicurus

@@ -84,3 +84,17 @@ from config `framing`.
   on the same thinkers at lower tiers.
 - The thought-experiment registry: each famous thought experiment is owned by
   ONE unit (its scope names it). A judge flags any other unit that asks it.
+
+## The full build (Brandon's yes, 2026-12-07): how the lead runs it
+- **Briefs:** `py -m bankbuild.philosophy_refresh.brief <step> <ids|batch>` writes the brief to `_briefs/` (untracked)
+  and prints its path; the agent's prompt is only "Read your brief and follow it exactly: <path>. Do NOT spawn
+  sub-agents or workflows." Steps: research (1 unit), factcheck (1 unit), judge / revise / recheck (up to 3 units,
+  comma-separated), card (a batch number), reader (batch numbers, comma-separated).
+- **Waiting:** `_briefs/wait.ps1` returns when a step file changes or after 9 minutes; agent completion notices
+  arrive at the next tool round.
+- **Every launch:** `status --launch <step> <ids> [--batch N]`; every finish: `status --done <label>`, then the
+  lead's script for that step (above).
+- **Pilot rework (2026-12-07):** 11 pilot `lives` questions rewritten under the life-facts rule (`revised` entries
+  with "lives rule 2026-12-07"). Their re-check writes `recheck2.json` (merge into `recheck.json`, then
+  `finalize`), then the five cards are rewritten from their saved card.json (new packets), read, and saved.
+- **Commit** finished units now and then: `git add bankbuild/philosophy_refresh` only (never `_cards/`).

@@ -15,3 +15,4 @@ Rulings the lead passes to every later research and judge brief.
 - **Length:** stems need not be short; full, clear sentences (untimed).
 - Refills: Descartes at T1 (`descartes-who-doubted-everything`, owns the plain cogito and the Cartesian grid; T3 keeps the method); Montaigne and Bacon split (T3); Montesquieu and the Federalist split (T4); Hume II (T4, the fork, miracles and ought); Kant II (T5, what can we know); Foot's trolley under `rawls-and-nozick`.
 - Bacon's "knowledge is power" and Descartes's grid are in philosophy now (the overlap rule allows core facts); some not_here lines still say "(history bank)" from before the ruling: ignore those for core facts.
+- **Mill's crisis at twenty** (Wordsworth, the cultivation of the feelings) belongs to the pilot kant-bentham-and-mill; mills-on-liberty says so.

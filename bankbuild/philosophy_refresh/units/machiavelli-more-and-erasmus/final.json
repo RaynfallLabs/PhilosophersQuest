@@ -169,44 +169,44 @@
    "tier": 3,
    "topic": "machiavelli-more-and-erasmus",
    "strand": "lives",
-   "question": "The Praise of Folly, The Prince and Utopia were all written within about seven years of one another. In which century were they written?",
-   "answer": "The 1500s",
+   "question": "Utopia was written early in the 1500s, within a few years of The Prince and The Praise of Folly, while printed letters about voyages to lands across the Atlantic were being read all over Europe. The book drew on them: its storyteller says he found Utopia on travels that began with a real explorer's voyages. Which explorer?",
+   "answer": "Amerigo Vespucci",
    "choices": [
-    "The 1500s",
-    "The 1400s",
-    "The 1300s",
-    "The 1600s"
+    "Christopher Columbus",
+    "John Cabot",
+    "Amerigo Vespucci",
+    "Ferdinand Magellan"
    ],
-   "context": "Erasmus wrote The Praise of Folly in 1509, Machiavelli The Prince in 1513 and More Utopia in 1515 and 1516, about 500 years ago. All three men were born in the 1400s, which makes that century the tempting wrong answer, but their famous books belong to the 1500s.",
+   "context": "In Book I of Thomas More's Utopia (printed 1516), the traveller Raphael Hythloday is said to have sailed on three of Amerigo Vespucci's four voyages, to have stayed behind at the farthest point of the last, and to have travelled on until he found Utopia, placed somewhere in the New World. Vespucci's printed letters ran through many editions across Europe, and in 1507 two mapmakers named the new continent America after him; Columbus had first crossed the Atlantic in 1492 and John Cabot reached Newfoundland for England's king in 1497, while Magellan's fleet did not sail until 1519.",
    "facts": [
     "F6",
-    "F2",
     "F16",
-    "F22"
+    "F39",
+    "F40",
+    "F41"
    ],
-   "grade_note": "Placing the three together in one age, the early 1500s, is the 'when' a 7th grader needs to see them as neighbours who wrote at the same time."
+   "grade_note": "7th-grade world history teaches the Renaissance and the Age of Exploration in the same year; Utopia's traveller who sailed with Vespucci shows how the voyages and printed news of the early 1500s shaped one of the age's great books."
   },
   {
    "tier": 3,
    "topic": "machiavelli-more-and-erasmus",
    "strand": "lives",
-   "question": "Desiderius Erasmus, the leading scholar of the Northern Renaissance, lived and worked in Paris, Cambridge, London and Basel. Yet in the letter that opens The Praise of Folly he named himself after the town where he was born, in the Low Countries. Which town?",
-   "answer": "Rotterdam",
+   "question": "Desiderius Erasmus signed himself 'Erasmus of Rotterdam', after the town in the Low Countries where he was born, but he lived and worked in Paris, Cambridge, London and Basel. Which language did he write his books in, and why?",
+   "answer": "Latin, which the educated could read in every country",
    "choices": [
-    "Rotterdam",
-    "Antwerp",
-    "Amsterdam",
-    "Bruges"
+    "Dutch, the language of his boyhood in Holland",
+    "Latin, which the educated could read in every country",
+    "Greek, the language of the New Testament he edited",
+    "French, which he heard every day as a student in Paris"
    ],
-   "context": "The letter is headed 'Erasmus of Rotterdam to his friend Thomas More,' and Erasmus of Rotterdam is how Europe knew him. He was born there in the late 1460s (the exact year is uncertain) and died in Basel in 1536; Antwerp is where More sets his meeting with Utopia's traveller, Raphael Hythloday.",
+   "context": "Erasmus wrote all his books in Latin, the language every educated person of his day could read, so one scholar born in Rotterdam was read from England to Italy; he was called his generation's finest Latin stylist, and several of his books were soon translated into other tongues. A native of the Netherlands, he studied in Paris and in 1516 published the first printed Greek New Testament, but his own works he wrote in Latin.",
    "facts": [
-    "F5",
     "F4",
+    "F5",
     "F37",
-    "F16",
-    "F38"
+    "F42"
    ],
-   "grade_note": "The where fact for Erasmus: his birthplace is part of his name, and it sets him in the northern Renaissance of the Low Countries that 7th-grade history contrasts with Italy's."
+   "grade_note": "7th-grade lessons on the northern Renaissance meet Erasmus as the scholar of all Europe; knowing that he wrote in Latin, not the Dutch of his birthplace, explains how a man from Rotterdam was read everywhere."
   }
  ],
  "revised": {
@@ -233,6 +233,14 @@
   "9027f1e0e2": {
    "old_hash": "4300eb540a",
    "why": "Fact-check error: Utopia's story begins at Bruges (itself a choice), not Antwerp; the context now says Antwerp is where More meets Hythloday (F38). Judge low: \"Paris, England, Italy and Basel\" mixed cities and countries; now four cities he lived and worked in (F37)."
+  },
+  "b6d260c76d": {
+   "old_hash": "8a613c388d",
+   "why": "lives rule 2026-12-07: the bare 'In which century?' (the 1500s) is now the age set in the stem (early in the 1500s, within a few years of The Prince and The Praise of Folly, when printed voyage letters were read across Europe) and the question asks how that age entered the book: Utopia's storyteller sailed with Amerigo Vespucci and found Utopia on the travels that followed (Utopia Book I, F39; Vespucci's widely printed letters, F40). Wrong choices are three other Atlantic explorers (F41). The stem names no author, so it prints neither 74175b8e20's key nor ec5e9774c9's."
+  },
+  "08f01b5d65": {
+   "old_hash": "9027f1e0e2",
+   "why": "lives rule 2026-12-07: the bare 'Which town?' (Rotterdam) is now the birthplace and the many cities of his working life set in the stem, and the question asks the language he wrote in and why: Latin, which educated people in every country could read (SEP 2009, F42), so the Rotterdam-born scholar was read across Europe. Each wrong choice pairs a language with its real tie to his life (the Dutch of his boyhood, the Greek of his New Testament, the French of Paris)."
   }
  },
  "added": {},

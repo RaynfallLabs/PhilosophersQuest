@@ -67,28 +67,6 @@
   {
    "tier": 2,
    "topic": "the-stoics-what-is-up-to-us",
-   "strand": "lives",
-   "question": "A Stoic philosopher tutored the boy Nero and then advised him in his first years as emperor of Rome. Who was he?",
-   "answer": "Seneca",
-   "choices": [
-    "Seneca",
-    "Epictetus",
-    "Marcus Aurelius",
-    "Zeno of Citium"
-   ],
-   "context": "Seneca, born in Corduba in Spain, was called back from exile in AD 49 to teach the young Nero, and he was one of Nero's chief advisers after Nero took the throne in 54. Epictetus was born about then, a slave whose master later served at Nero's court; Zeno had lived some 350 years earlier, and Marcus Aurelius was born about 55 years after Seneca died.",
-   "facts": [
-    "F7",
-    "F12",
-    "F5",
-    "F1",
-    "F9"
-   ],
-   "grade_note": "6th-grade units on the Roman Empire meet Nero, and placing each Stoic before, beside or after him is the timeline work that grade practises."
-  },
-  {
-   "tier": 2,
-   "topic": "the-stoics-what-is-up-to-us",
    "strand": "words",
    "question": "Seneca, a Roman statesman, wrote letters to his friend Lucilius about how to live, and 124 of them survive. Which line comes from those letters?",
    "answer": "When a man does not know what harbour he is making for, no wind is the right wind.",
@@ -132,22 +110,25 @@
    "tier": 2,
    "topic": "the-stoics-what-is-up-to-us",
    "strand": "lives",
-   "question": "Marcus Aurelius ruled the Roman Empire and spent his last years with his armies on its northern frontier. About how long ago did he live?",
-   "answer": "About 1,850 years ago",
+   "question": "Marcus Aurelius, emperor of Rome about 1,850 years ago, spent his last years in army camps on the empire's northern frontier, at war beyond the Danube while a deadly plague swept the empire. Parts of his Meditations were written in those camps. Which thought do they return to again and again?",
+   "answer": "Life is short, and even great fame is soon forgotten",
    "choices": [
-    "About 2,300 years ago",
-    "About 1,850 years ago",
-    "About 1,000 years ago",
-    "About 500 years ago"
+    "Glory won in battle makes a man's name live forever",
+    "Life is short, and even great fame is soon forgotten",
+    "The soul is born again into a new body after death",
+    "The wise live quietly among friends, far from public life"
    ],
-   "context": "Marcus Aurelius was emperor from AD 161 to 180, about 1,850 years ago, nearly 500 years after Zeno began teaching in Athens about 2,300 years ago. About 1,000 years ago Avicenna was writing in Persia, and about 500 years ago Machiavelli wrote The Prince on his farm outside Florence.",
+   "context": "Book 1 of the Meditations ends 'Among the Quadi at the Granua' and Book 2 'This in Carnuntum', camps on the Danube front, and the notes keep coming back to how short life is: 'Short then is the time which every man lives ... and short too the longest posthumous fame' (3.10). Achilles in Homer's Iliad chose an early death for glory that would never perish, Pythagoras taught that souls are reborn, and Epicurus advised living quietly among friends.",
    "facts": [
     "F9",
-    "F12",
-    "F13",
-    "F41"
+    "F10",
+    "F48",
+    "F49",
+    "F50",
+    "F34",
+    "F51"
    ],
-   "grade_note": "Placing Rome's emperors on a BC and AD timeline in 'years ago' is core 6th-grade history, and the wrong choices are Zeno's age and two later ages the bank teaches."
+   "grade_note": "6th-grade world history meets Marcus Aurelius as the philosopher emperor of Rome; his notes, written in war camps while a plague raged, show how the hardship around him turned his thoughts to death and the emptiness of fame."
   },
   {
    "tier": 2,
@@ -245,6 +226,14 @@
   "77414f60ec": {
    "old_hash": "e57c81ae8a",
    "why": "Fact-check uncertain: the Pythagorean meatless diet was told as plain fact; the context now gives it as a report of ancient writers about some followers (F42). Judge lows: the stem no longer prints 1840bde3af's key (Zeno and the Painted Porch), and the key no longer ends on a dangling \"made to\". Same fact."
+  },
+  "10d144f3c4": {
+   "old_hash": "3a99f5e31e",
+   "why": "lives rule 2026-12-07: the bare role ('Who tutored Nero?', keyed Seneca) is now the tutorship set in the stem and the question asks what it led Seneca to write: On Mercy (De Clementia, about AD 55-56), urging the young emperor to be merciful, since mercy makes a prince loved and safe (F44). The wrong choices are the tyrant's 'let them hate, so long as they fear' that Seneca condemned in the same book (Caligula's motto, F45), Juvenal's bread and games (F46) and Thrasymachus's advantage of the stronger (F47)."
+  },
+  "aeb339f52f": {
+   "old_hash": "8eb955d51f",
+   "why": "lives rule 2026-12-07: the bare 'about how long ago?' is now the age and the place set in the stem (about 1,850 years ago; army camps on the Danube frontier, at war, during the Antonine Plague) and the question asks what that hardship shaped in his notes: life is short and fame soon forgotten (Meditations 3.10, 4.19, 4.33; Grokipedia ties his losses and the plague to the work's meditations on mortality; F48, F49). The wrong choices are Achilles's undying glory (F50), Pythagoras's rebirth (F34) and Epicurus's quiet life among friends (F51)."
   }
  },
  "added": {
@@ -255,6 +244,11 @@
    "old_hash": "cad0ff3d58",
    "question": "A school of Greek philosophy gave English its word for a person who bears pain and hard luck calmly, without complaint. Which word is it?",
    "why": "Judge unit note: it tested an English word more than a thinker, while the scope's Stoic-against-Epicurean contrast (left to this pilot by epicurus-and-the-cynics) was keyed nowhere; its slot goes to Epicurus's goal (added). Its judge medium (two adjectives for \"a word for a person\") goes with it. The English word \"stoic\" (F29) is now taught in the Zeno question's context."
+  },
+  {
+   "old_hash": "10d144f3c4",
+   "question": "Seneca, a Stoic philosopher, tutored the boy Nero and became one of his chief advisers when Nero was made emperor of Rome. Early in the reign Seneca wrote the young emperor a book on how a good ruler should govern. What did it urge?",
+   "why": "failed the re-check: Knowledge tell. The stem calls the book 'a book on how a good ruler should govern', and the key is the only choice that describes good rule: the other three are a tyrant's motto (hated so long as feared), a cynical device to keep the crowd quiet (bread and games) and naked self-interest (justice serves the stronger). A 6th grader who knows nothing of Seneca picks Mercy from 'good ruler' (and 'a Stoic philosopher') alone. The facts all check (De Clementia, AD 55-56, Stewart 1.1, 1.11, 1.13; Seneca quotes 'let them hate me, if they fear me' in 1.12 as 'that odious verse' to condemn it; Suetonius, Caligula 30; Juvenal 10.81; Thrasymachus, Republic I). Fix: drop 'good' and make the wrong choices sincere counsel a ruler might be urged to follow (for example strict severity that punishes every offence, the very opposite On Mercy weighs), so the answer turns on knowing the book."
   }
  ]
 }

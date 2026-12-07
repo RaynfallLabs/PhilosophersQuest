@@ -125,7 +125,7 @@ def main() -> None:
                 'revise': 'REVISE', 'recheck': 'RECHECK'}[step]
         what = {'research': 'You research and author ONE unit of the rebuilt philosophy quiz bank.',
                 'judge': 'You are the adversarial judge for these units of the rebuilt philosophy quiz bank.',
-                'factcheck': 'You fact-check ONE unit of the rebuilt philosophy quiz bank.',
+                'factcheck': ('You fact-check ONE unit of the rebuilt philosophy quiz bank.' if len(ids) == 1 else "You fact-check these units of the rebuilt philosophy quiz bank, one after the other, writing each unit's factcheck.json before you start the next."),
                 'revise': 'You do the ONE revision round for these units of the rebuilt philosophy quiz bank.',
                 'recheck': 'You are the fresh, hostile re-checker for these units of the rebuilt philosophy quiz bank.'}[step]
         lines += [what, '',

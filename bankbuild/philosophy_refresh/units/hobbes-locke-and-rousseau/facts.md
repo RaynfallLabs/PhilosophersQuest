@@ -141,3 +141,23 @@ F36. Rousseau in Turin: Mme de Warens arranged for him to travel to Turin, where
 
 F37. Rousseau's natural man in the Discourse on Inequality is solitary: SEP says humans "live almost entirely solitary lives in the original state of the human race", and their only goodness is the absence of evil (F22).
     https://plato.stanford.edu/entries/rousseau/
+
+## Added in the lives rework (2026-12-07)
+
+F38. QUOTATION. Leviathan, ch. 18, "These Rights Are Indivisible": "A kingdome divided in it selfe cannot stand: For unlesse this division precede, division into opposite Armies can never happen. If there had not first been an opinion received of the greatest part of England, that these Powers were divided between the King, and the Lords, and the House of Commons, the people had never been divided, and fallen into this Civill Warre". Modernized in the context: "were divided between the King, and the Lords, and the House of Commons, the people had never been divided, and fallen into this civil war". So Hobbes blamed the war he fled on the belief that power was divided among king, Lords and Commons.
+   https://www.gutenberg.org/files/3207/3207-h/3207-h.htm (ch. XVIII)
+
+F39. John Milton's The Tenure of Kings and Magistrates (February 1649, about two weeks after Charles I's execution) argued that it is "lawful ... for any, who has the Power, to call to account a Tyrant", who may be deposed and put to death, since a king's power is "derivative, transferr'd and committed to them in trust from the People" (Wikipedia). In plain words: the king's tyranny gave the people a right to resist him.
+   https://en.wikipedia.org/wiki/The_Tenure_of_Kings_and_Magistrates
+
+F40. James Harrington (1611-1677), The Commonwealth of Oceana (1656): "the distribution of property in a state determines its form of government" (Austin Woolrych, Oxford Companion to British History); in England the old order ended "when Tudor legislation reduced the nobility and put the balance of property into the hands of the people. This had made the old order impossible and had brought about the Civil War" (Judith N. Shklar). In plain words: a shift of land from the great lords to the people.
+   https://www.encyclopedia.com/people/social-sciences-and-law/political-science-biographies/james-harrington ; https://en.wikipedia.org/wiki/James_Harrington_(author)
+
+F41. Ship money: Charles I revived the levy in 1634, "demanding annual payments without parliamentary consent during peacetime"; John Hampden refused to pay (judged 7-5 for the Crown, 1637); the Long Parliament declared it "unlawfull and void" in 1641. Grokipedia calls it "one fiscal irritant among religious tensions" on the road to war. In plain words: taxes the king raised without the consent of Parliament, Parliament's grievance, not Hobbes's explanation.
+   https://grokipedia.com/page/Ship_money
+
+F42. QUOTATION. The Social Contract, Book I, opening (G. D. H. Cole's translation): "As I was born a citizen of a free State, and a member of the Sovereign, I feel that, however feeble the influence my voice can have on public affairs, the right of voting on them makes it my duty to study them: and I am happy, when I reflect upon governments, to find my inquiries always furnish me with new reasons for loving that of my own country." Geneva's citizens formed "the city's nominally sovereign assembly" (SEP). Grokipedia: Rousseau "maintained the ideas aligned with Genevan republican traditions he idealized", and "For small republics like Geneva or ancient city-states, he advocated direct participation."
+   https://www.gutenberg.org/files/46333/46333-h/46333-h.htm (Book I) ; https://plato.stanford.edu/entries/rousseau/ ; https://grokipedia.com/page/Jean-Jacques_Rousseau
+
+F43. Rousseau and Bern: in 1765 Rousseau, living on the island of St Peter in Lake Biel, received through the bailiff of Nidau an order from "their excellencies" of Berne "to quit the island and their states", every territory of "the republic of Berne", within twenty-four hours (Confessions, Book XII). Bern was a republic; with Venice (where he worked, F16) and Amsterdam (where The Social Contract was printed, F17), it gives three republics tied to his life, as wrong choices beside Geneva.
+   https://www.gutenberg.org/cache/epub/3912/pg3912.html
