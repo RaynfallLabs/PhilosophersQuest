@@ -1,0 +1,374 @@
+{
+ "unit": "the-stoics-what-is-up-to-us",
+ "questions": {
+  "1840bde3af": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Zeno of Citium, from Citium on Cyprus, founded the Stoics",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zeno_of_Citium",
+     "note": "Grokipedia: born in Citium on Cyprus, c. 334-c. 262 BC; Diogenes Laertius 7.1: 'a native of Citium in Cyprus'."
+    },
+    {
+     "claim": "Merchant shipwrecked near Athens, then stayed to study philosophy (told as 'the story goes')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": "DL 7.2: 'shipwrecked on a voyage from Phoenicia to Peiraeus with a cargo of purple'; Grokipedia: wreck 'off the Attic coast' around 304 BC. DL 7.5 gives a variant (he sold his cargo in Athens), so framing it as a story is right."
+    },
+    {
+     "claim": "Began teaching around 300 BC in the painted porch (Stoa Poikile) on the Athenian marketplace (Agora); followers named Stoics after it",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "SEP: founded 'around 300 BCE by Zeno of Citium'; 'the porch (stoa poikile) in the Agora at Athens'. DL 7.5: 'known as men of the Stoa, or Stoics ... formerly ... Zenonians'. Grokipedia: around 301 BC in the Stoa Poikile in the Agora."
+    },
+    {
+     "claim": "Wrong choice Epicurus: not a Cypriot merchant; opened the Garden in Athens at about the same time (context)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": "Grokipedia: born 341 BC on Samos to Athenian parents; Garden founded c. 307/306 BC. SEP: the Stoa 'competed with the school founded only a little before in Athens by Epicurus'."
+    },
+    {
+     "claim": "Wrong choice Diogenes of Sinope: from Sinope, died before c. 300 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Diogenes",
+     "note": "Grokipedia: c. 404-323 BC, died in Corinth."
+    },
+    {
+     "claim": "Wrong choice Aristotle: from Stagira, died before c. 300 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aristotle",
+     "note": "Grokipedia: born 384 BC at Stagira, died 322 BC at Chalcis."
+    }
+   ]
+  },
+  "6c03a874a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: the Handbook opens 'Some things are in our control and others not.'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epictetus/epicench.html",
+     "note": "Enchiridion 1, Elizabeth Carter's translation (named on the page), first sentence verbatim. Higginson (Gutenberg 45109): 'There are things which are within our power, and there are things which are beyond our power.'"
+    },
+    {
+     "claim": "Key: Epictetus's teaching (Handbook = Enchiridion, drawn by his student Arrian from his talks)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epictetus",
+     "note": "Grokipedia: 'Epictetus authored no texts himself'; Arrian recorded the Discourses and compiled the Enchiridion."
+    },
+    {
+     "claim": "Context: born a slave about AD 50; taught at Nicopolis in Greece; wrote nothing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epictetus",
+     "note": "Grokipedia: born around AD 50-55 in Hierapolis, Phrygia, into slavery; moved to Nicopolis in Epirus, Greece after Domitian's banishment (AD 89 there; SEP gives 93). The context gives no banishment date, so the disagreement does not touch it."
+    },
+    {
+     "claim": "Wrong choices Seneca, Marcus Aurelius: wrote their own books, not the Handbook",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "SEP names Seneca, Epictetus (via Arrian) and Marcus as the Imperial Stoics whose works survive; neither Seneca nor Marcus is linked to the Enchiridion."
+    },
+    {
+     "claim": "Wrong choice Zeno: his books are lost",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zeno_of_Citium",
+     "note": "Grokipedia: 'None of Zeno of Citium's original writings survive intact.'"
+    }
+   ]
+  },
+  "dabee256be": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: up to us are our own judgements and choices",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epictetus/epicench.html",
+     "note": "Enchiridion 1 (Carter): in our control are 'opinion', 'pursuit', 'desire', 'aversion', 'whatever are our own actions'. 'Judgements and choices' is a fair 6th-grade rendering of opinion and pursuit (impulse); IEP renders eph' hemin as 'up to us'."
+    },
+    {
+     "claim": "Wrong choices body/health, money/property, good name: listed as NOT up to us",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epictetus/epicench.html",
+     "note": "Carter: not in our control are 'body', 'property', 'reputation', 'command'. Higginson: 'body, property, reputation, office'."
+    },
+    {
+     "claim": "Context: opinions, choices, desires, dislikes up to us; body, property, reputation, office not; what is up to us is by nature free and unhindered",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epictetus/epicench.html",
+     "note": "Carter: things in our control are 'by nature free, unrestrained, unhindered'."
+    },
+    {
+     "claim": "Context: Epictetus was born a slave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epictetus",
+     "note": "Grokipedia: born into slavery, owned by Epaphroditus."
+    }
+   ]
+  },
+  "3a99f5e31e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Seneca tutored the boy Nero and advised him in his first years as emperor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seneca_the_Younger",
+     "note": "Grokipedia: recalled in AD 49 by Agrippina to tutor Nero; after Nero's accession in 54 advised him alongside Burrus. SEP Seneca: Nero's 'tutor' in his adolescence and among his advisers after his accession in 54."
+    },
+    {
+     "claim": "Context: born in Corduba in Spain; called back from exile in AD 49",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/seneca/",
+     "note": "Both Grokipedia and SEP: born in Corduba; exiled to Corsica in 41, returned 49. (Birth year differs: Grokipedia c. 4 BC, SEP c. 1 BC; the question gives no birth year.)"
+    },
+    {
+     "claim": "Context: Epictetus born about then (c. 49), a slave whose master later served at Nero's court",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epaphroditus_(freedman_of_Nero)",
+     "note": "Epictetus born c. AD 50-55 (Grokipedia). His master Epaphroditus was Nero's freedman and secretary (a libellis), active in 65 and 68, i.e. during Nero's reign (54-68)."
+    },
+    {
+     "claim": "Context: Zeno lived some 350 years earlier",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "Zeno taught from c. 300 BC; to AD 49 is about 350 years."
+    },
+    {
+     "claim": "Context: Marcus Aurelius born about 55 years after Seneca died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Aurelius",
+     "note": "Seneca died AD 65; Marcus born 26 April 121: 56 years."
+    },
+    {
+     "claim": "Wrong choices Epictetus, Marcus Aurelius, Zeno: none tutored Nero",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seneca_the_Younger",
+     "note": "Epictetus was a child slave in Nero's time; Marcus born 121; Zeno died c. 262 BC."
+    }
+   ]
+  },
+  "d9c2c1b5b7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Seneca 'wrote 124 letters' to Lucilius",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium",
+     "note": "124 is the number that SURVIVE, not the number he wrote: 'a letter collection of 124 extant letters ... the collection is not complete. Aulus Gellius (mid-2nd century) quotes an extract from the twenty-second book, so some letters are missing' (the 124 fill twenty books). Grokipedia's 'a collection of 124 letters' is about the collection. Fix: 'Seneca, a Roman statesman, wrote letters to his friend Lucilius about how to live; 124 of them survive. Which line comes from those letters?'"
+    },
+    {
+     "claim": "Key quotation: 'When a man does not know what harbour he is making for, no wind is the right wind.' (Letter 71)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71",
+     "note": "Verbatim in Gummere's translation, Letter 71 section 3, after 'Our plans miscarry because they have no aim.' The context's paraphrase (no wind helps one who has not chosen his goal) is fair."
+    },
+    {
+     "claim": "Wrong choice: 'He does not know my other faults, else he would not have mentioned only these.' is Epictetus (Handbook), not Seneca",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epictetus/epicench.html",
+     "note": "Enchiridion 33 (Carter), the reply to 'If anyone tells you that such a person speaks ill of you'. No parallel in Seneca's letters found."
+    },
+    {
+     "claim": "Wrong choice: 'two ears and only one mouth' is Zeno, reported by Diogenes Laertius, not Seneca",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": "DL 7.23 (Hicks): 'To a stripling who was talking nonsense his words were, The reason why we have two ears and only one mouth is that we may listen the more and talk the less.' The context rightly says 'Zeno is reported to have said'. Stobaeus 3.36.19 also gives it to Zeno; the Epictetus attribution comes only from a spurious fragment in George Long's 1890 translation (https://sententiaeantiquae.com/2015/11/21/listen-twice-speak-once-and-cite-your-sources-epictetus-and-socrates-didnt-have-two-ears-one-mouth/). Not Seneca's."
+    },
+    {
+     "claim": "Wrong choice: 'Begin the morning by saying to thyself...' is Marcus Aurelius, Meditations 2.1, not Seneca",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+     "note": "George Long's translation, opening of Book 2, verbatim. The context's 'opened a book of his notes' is right."
+    },
+    {
+     "claim": "Context: Seneca a Roman statesman; the line is in his 71st letter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seneca_the_Younger",
+     "note": "Grokipedia cites Letter 71 for the line; Seneca was Nero's adviser (statesman)."
+    }
+   ]
+  },
+  "78ce3a66ca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'No longer talk at all about the kind of man that a good man ought to be, but be such.' (Meditations, book 10)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/15877/pg15877-images.html",
+     "note": "George Long's translation, Book X section 16, verbatim (also https://classics.mit.edu/Antoninus/meditations.10.ten.html)."
+    },
+    {
+     "claim": "Key: Marcus Aurelius, Roman emperor, wrote private notes in Greek (the Meditations)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Aurelius",
+     "note": "Grokipedia: written in Koine Greek during his campaigns, c. 170-180, as private notes; twelve books; title 'Ta eis heauton' applied later."
+    },
+    {
+     "claim": "Wrong choice Augustus: wrote an account of his own deeds, no Stoic notebook",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Res_Gestae_Divi_Augusti",
+     "note": "Res Gestae: 'first-person monumental inscription composed by the Roman emperor Augustus', AD 14."
+    },
+    {
+     "claim": "Wrong choice Hadrian: wrote poems, no Stoic notebook",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animula_vagula_blandula",
+     "note": "Hadrian 'actively composed poetry himself, primarily in Greek'; Animula vagula blandula attributed to him by the Historia Augusta."
+    },
+    {
+     "claim": "Wrong choice Constantine: wrote letters and speeches, no Stoic notebook",
+     "result": "ok",
+     "source": "https://bkv.unifr.ch/en/works/cpg-3497/versions/the-oration-of-the-emperor-constantine/divisions",
+     "note": "Constantine's Oration to the Saints (preserved with Eusebius's Life of Constantine) and many letters and edicts survive; authenticity of the Oration is debated but the context only says he wrote letters and speeches."
+    }
+   ]
+  },
+  "3a1cbac852": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Marcus ruled 161-180, about 1,850 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Aurelius",
+     "note": "Grokipedia: reigned 161-180; 2026 minus 161-180 = 1,846-1,865 years."
+    },
+    {
+     "claim": "Stem: spent his last years with his armies on the northern frontier, writing notes to himself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Aurelius",
+     "note": "Grokipedia: left Rome in 168 for the Danube (Marcomannic Wars), based at Carnuntum for much of the following decade; died on campaign 17 March 180 (Vindobona or Sirmium); Meditations written during the campaigns."
+    },
+    {
+     "claim": "Wrong choice / context: Zeno began teaching about 2,300 years ago; Marcus nearly 500 years later",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "c. 300 BC = about 2,325 years ago; 300 BC to AD 161-180 = 460-480 years."
+    },
+    {
+     "claim": "Wrong choice / context: about 1,000 years ago Avicenna was writing in Persia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Avicenna",
+     "note": "c. 980-1037; born near Bukhara; wrote in Jurjan, Hamadan and Isfahan (Persia); died at Hamadan."
+    },
+    {
+     "claim": "Context: about 500 years ago Machiavelli wrote The Prince in Florence",
+     "result": "error",
+     "source": "https://plato.stanford.edu/entries/machiavelli/",
+     "note": "Date right (1513), place wrong. After losing office and prison, Machiavelli retired to 'his family farm outside of Florence' (SEP) at Sant'Andrea in Percussina and wrote The Prince there, July-December 1513, 'during his exile from Florence', 'banned from entering Florence without permission' (https://grokipedia.com/page/Niccol%C3%B2_Machiavelli). Fix: 'about 500 years ago Machiavelli wrote The Prince on his farm near Florence.' (The fact sheet's F13 carries the same slip.)"
+    }
+   ]
+  },
+  "89af517008": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'That which is honourable is the only good.' (Seneca to Lucilius, Letter 71)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71",
+     "note": "Gummere, Letter 71 section 4: 'that which is honourable is the only good'; section 5: 'there is nothing good except that which is honourable'."
+    },
+    {
+     "claim": "Key: being a good person is all that counts, not money or health (virtue the only good; health, wealth, fame indifferent)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "SEP: 'only virtue benefits a human being and makes our lives go well, so only virtue is good'; health, wealth, reputation are indifferents (some 'preferred', but they do not affect happiness). SEP Seneca: Seneca endorses 'only virtue is good'. DL 7.102 lists life, health, pleasure, wealth, fair fame as 'morally indifferent'. Fair 6th-grade simplification."
+    },
+    {
+     "claim": "Wrong choice / context: Aristotle held a happy life also needs friends and riches",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "NE 1.8 (Ross): 'it needs the external goods as well'; 'In many actions we use friends and riches and political power as instruments'. Stoics deny it (virtue suffices), so truly wrong for Seneca."
+    },
+    {
+     "claim": "Wrong choice / context: Protagoras held whatever a city thinks right is right for it",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/protagoras/",
+     "note": "Theaetetus 167c (Fowler): 'whatever seems right and honorable to a state is really right and honorable to it' (https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0172:text=Theaet.:section=167c), spoken by Socrates in Protagoras's name; DK 80A21a. SEP: the 'Apology of Protagoras' 'is not a fragment but it probably conveys some of his views'. Stated as a held view, not a quotation, so acceptable; 'Protagoras, as Plato tells it,' would be safer but is not required."
+    },
+    {
+     "claim": "Wrong choice: winning honour and fame is the best thing in life",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": "DL 7.102: 'fair fame' is among the morally indifferent; the misreading of 'honourable' is clearly wrong."
+    }
+   ]
+  },
+  "e57c81ae8a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Zeno and his followers named the goal of life 'in agreement with nature' (Zeno-or-Cleanthes)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "DL 7.87: 'Zeno was the first (in his treatise On the Nature of Man) to designate as the end life in agreement with nature'; SEP/Stobaeus: Zeno said 'living in agreement' and 'Cleanthes, [Zeno's] first successor, added with nature'. Crediting 'Zeno and his followers' is true under both reports."
+    },
+    {
+     "claim": "Key: living by reason and virtue, as human beings are made to",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": "DL 7.86: for rational beings 'life according to reason rightly becomes the natural life'; 7.87: life in agreement with nature 'is the same as a virtuous life'."
+    },
+    {
+     "claim": "Wrong choice / context: Epicurus argued pleasure is the goal because every animal seeks it from birth",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": "DL 10.137 (Hicks): 'as proof that pleasure is the end he adduces the fact that living things, so soon as they are born, are well content with pleasure and are at enmity with pain, by the prompting of nature'. The Stoics explicitly denied this (DL 7.85-86: first impulse is self-preservation; the pleasure claim 'is shown by the Stoics to be false'), so truly wrong."
+    },
+    {
+     "claim": "Wrong choice / context: Callicles in Plato's Gorgias called satisfying every desire natural justice",
+     "result": "ok",
+     "source": "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-gorgias-2.asp?pg=18",
+     "note": "Jowett: 'he who would truly live ought to allow his desires to wax to the uttermost', 'satisfy all his longings', 'this I affirm to be natural justice and nobility' (Gorgias 491e-492a). Framed as Callicles in Plato's dialogue: correct."
+    },
+    {
+     "claim": "Wrong choice: eating no meat since animals have souls like people (truly wrong for the Stoics)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": "DL 7.129: the Stoics held 'there can be no question of right as between man and the lower animals' (Chrysippus, Posidonius). Seneca's youthful vegetarianism (Letter 108) came from Pythagorean teachers, not Stoic doctrine, so the choice is not defensible as the Stoic meaning."
+    },
+    {
+     "claim": "Context: 'Pythagoras's followers ate no meat because they believed souls are reborn in animals' (told as fact)",
+     "result": "uncertain",
+     "source": "https://plato.stanford.edu/entries/pythagoras/",
+     "note": "Grokipedia Pythagoras supports a vegetarian rule tied to transmigration (with 'occasional sacrificial meat'), but SEP says the ancient reports conflict (Eudoxus: abstained; Aristoxenus: ate most meats except plough oxen and rams; Aristotle: Pythagoreans avoided only certain parts), that 'there is no unambiguous evidence connecting the Pythagorean way of life with metempsychosis', and that it is 'most prudent' to assume Pythagoras did not forbid all animal food. Fix: 'and some of Pythagoras's followers, ancient writers report, ate no meat because they believed souls are reborn in animals.'"
+    }
+   ]
+  },
+  "cad0ff3d58": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: English 'stoic' = a person who bears pain calmly; from the Stoa (Painted Porch) where Zeno taught",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/stoic",
+     "note": "Wiktionary: Latin stoicus from Greek Stoikos, from Poikile Stoa, 'the portico in Athens where Zeno of Citium was teaching'; noun 'A person indifferent to pleasure or pain', adjective 'Not affected by pain or distress'."
+    },
+    {
+     "claim": "Context: the Stoics taught that pain and bad luck are not truly evil",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": "DL 7.102: health, pleasure, wealth and their opposites are not goods or evils but 'morally indifferent'."
+    },
+    {
+     "claim": "Wrong choice 'Epicurean': means fond of pleasure and fine food; from the Epicureans",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/epicurean",
+     "note": "Wiktionary: from 'Epicurean', follower of Epicureanism; 'pursuing pleasure', especially food or comfort."
+    },
+    {
+     "claim": "Wrong choice 'Cynical': means distrustful of motives; from the Cynics",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/cynical",
+     "note": "Wiktionary: from Latin cynicus ('Cynic'), Greek kunikos 'doglike'; 'Doubting the honesty, sincerity, or motives of others'. Wiktionary 'cynic' adds the Cynic school's home, the Kynosarges, and the later dog reading."
+    },
+    {
+     "claim": "Wrong choice 'Sceptical': means doubting; from the Sceptics",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/skepticism-ancient/",
+     "note": "SEP: 'The Greek word skepsis means investigation. Literally, a skeptic is an inquirer.' Wiktionary 'skeptic': Late Latin scepticus, first as the plural name of 'the sect of Skeptics'; English sense one who doubts."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions checked on the web (Grokipedia, SEP, IEP, Wikisource Hicks/Gummere, MIT Classics Carter/Long, Gutenberg Long, Perseus). All quotations verbatim in the stated translations and places (Ench. 1, 33; Letters 71.3, 71.4; Med. 2.1, 10.16; DL 7.23, 7.87, 10.137; Gorgias 491e-492a; Theaetetus 167c; NE 1.8). Zeno two-ears line is rightly given to Zeno as reported (DL 7.23, Stobaeus 3.36.19); the Epictetus attribution comes from a spurious Long fragment. Agreement-with-nature stem says Zeno and his followers, safe under DL and Stobaeus. Seneca birth (c. 4 vs c. 1 BC) and Epictetus banishment (89 vs 93) differ between sources but neither date appears in a question. Fact sheet F13 says Machiavelli wrote The Prince in Florence; it was on his farm outside the city, and the Machiavelli unit may carry the same slip."
+}

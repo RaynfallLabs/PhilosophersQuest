@@ -1,0 +1,93 @@
+{
+ "unit": "three-teachers-of-athens",
+ "questions": {
+  "969f552e06": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6e7e207a0a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "medium",
+     "what": "The context says the line about the stream is 'by Heraclitus' with no word that it is Plato's report of him (Cratylus 402a). The config's quote rule names this very line as one to be told as reported, and F21 records it so; the bare attribution teaches a 10-year-old the wrong provenance.",
+     "fix": "Context: '...\"Man is the measure of all things\" was said by Protagoras, the line about the stream is how Plato reported Heraclitus, and the line about the unexamined life is Socrates's.'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Aristotle, Plato's student' prints the key of e3d9b2bb12 (who taught Aristotle), and this question does not need it.",
+     "fix": "Aristotle opened one of his books with a famous line. Which line was it?"
+    }
+   ]
+  },
+  "d06b1b7c83": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Staying alive for one's children matters more than anything' contradicts the quoted words on their face (Socrates puts 'living' second), so any reader strikes it; Callicles's line does not fit the living / living-well contrast either, so only the key and Epicurus's line stay live.",
+     "fix": "Replace it with Diogenes's real idea (F27), a live misreading of 'living well': 'Owning little and living simply matters more than comfort.' Context: '...and owning little and living simply was the way of Diogenes, a generation later.'"
+    }
+   ]
+  },
+  "e3d9b2bb12": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "95b7a5f3d8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a328be8c24": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "934b0d19fd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only 'Love of wisdom' has anything to do with what philosophers are known for. A 5th grader who knows no Greek still links philosophy with wise men and picks it, since honour, money and mankind have nothing to do with thinking: the stem word itself points to the key.",
+     "fix": "Make every choice something a thinker might love, all real Greek 'philo-' words: 'Love of wisdom' / 'Love of words' (philologia, which gave 'philology') / 'Love of beauty' (philokalia) / 'Love of honour' (philotimia, F19). Source the two new words in facts.md and adjust the context."
+    }
+   ]
+  },
+  "13941905b2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Keeps new students silent for years' cannot be a method that 'teachers still use', as the stem says, so it is dead on reading and only three choices stay live.",
+     "fix": "Replace it with a classroom method a reader could believe: 'Tells the answer and has students repeat it' (the recitation of Athenian schools, F24); move the Pythagorean silence to the context or drop it."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The first sentence ('in the agora, the busy marketplace of Athens') restates the puzzle and the key of 95b7a5f3d8 (Socrates questioned people in this city's marketplace: Athens); the method question does not need it.",
+     "fix": "Teachers still use a way of teaching named after Socrates, the Socratic method. What does a teacher using it do?"
+    }
+   ]
+  },
+  "40d87d4e48": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Aristotle's range of study (animals, plants, the heavens, poetry, government) is the whole subject of the T1 unit aristotle-who-studied-everything ('Aristotle's life and the range of his study ... he wrote on the heavens, weather, plants, poetry, speech-making, government'), whose not_here hands this pilot only Alexander and the Lyceum. Both scopes claim the fact, so the bank will ask it twice at T1 unless one unit gives it up.",
+     "fix": "Either the lead strikes 'the range of his study' from aristotle-who-studied-everything's scope, or this slot becomes a question on Plato's own work, which plato-the-athenian's not_here leaves to this pilot and nothing here keys: 'Plato wrote down his teacher's ideas in a special kind of book, with Socrates doing most of the talking. What kind of book was it?' (Conversations set down like little plays / Long poems about gods and heroes / Speeches written for the law courts / Histories of the wars of the Greeks). Key the form, not 'Socrates', so it does not copy history T4's dialogue card."
+    }
+   ]
+  },
+  "6a3cd45255": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions, strands words 2 / ideas 4 / lives 4; when-and-where met (95b7a5f3d8 Athens, a328be8c24 the age); no answer keyed twice; voice clean; every quotation matches F6, F8, F16, F20 or F21. (1) Plato is thin: he is keyed only as the chain's middle link (e3d9b2bb12), and nothing asks what he did, though plato-the-athenian's not_here leaves 'the Academy's founding and name ... and that he wrote dialogues' to this pilot; as drafted those scope facts are keyed nowhere in the bank. The swap proposed on 40d87d4e48 fixes this and the lane clash together. (2) Words is light (2 of 10 against T1's target of about a third) and Plato has no line at all; a plain Plato saying would help if a slot opens. (3) Cross-question leaks: 'Athens' is printed in the stems of 969f552e06, d06b1b7c83, a328be8c24, 13941905b2 and 6a3cd45255, so 95b7a5f3d8 is the easiest card in the unit; 13941905b2's first sentence restates 95b7a5f3d8's puzzle; 6e7e207a0a's 'Plato's student' prints e3d9b2bb12's key; 969f552e06's line is a wrong choice in 6e7e207a0a. Harmless when cards come singly, but trim where the fixes say. (4) Neighbours repeat: Pythagoras is a choice in 969f552e06, e3d9b2bb12 and 40d87d4e48 and his brotherhood's silence a choice in 13941905b2; Diogenes appears twice. Xenophon, Protagoras, Heraclitus or Thales would vary them. (5) Lane: a328be8c24 asks 'about how long ago' of Socrates while great-teachers-of-the-same-age's scope keys 'about 2,500 years' for the same age; the lead should make the figures agree (2,400 is right for the three together) or keep Socrates out of that unit's age key. Alexander appears only as a stem clue (history T3 keys him), which is fine. 969f552e06 is history T3's trial card reversed, the core attribution the lead allowed; nothing else near-copies a history stem."
+}

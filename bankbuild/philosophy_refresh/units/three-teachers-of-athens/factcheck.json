@@ -1,0 +1,123 @@
+{
+ "unit": "three-teachers-of-athens",
+ "questions": {
+  "969f552e06": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Socrates told the jury 'the unexamined life is not worth living' (Plato, Apology 38a)", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg002.perseus-eng2:38/xml", "note": "Fowler: 'the unexamined life is not worth living'; Jowett (classics.mit.edu/Plato/apology.html): 'the life which is unexamined is not worth living'."},
+    {"claim": "Said after the guilty verdict (penalty phase)", "result": "ok", "source": "https://classics.mit.edu/Plato/apology.html", "note": "The line falls in Socrates' proposal for his sentence, after 'The jury finds Socrates guilty'."},
+    {"claim": "'An old philosopher on trial for his life': Socrates about 70, tried in 399 BC, death sentence", "result": "ok", "source": "https://grokipedia.com/page/Socrates", "note": ""},
+    {"claim": "Wrong choices Plato, Aristotle, Pythagoras: none was on trial for his life before an Athenian jury or spoke this line", "result": "ok", "source": "https://grokipedia.com/page/Socrates", "note": "Plato wrote the Apology but the stem's speaker on trial can only be Socrates."},
+    {"claim": "Context: 399 BC, about 2,400 years ago", "result": "ok", "source": "https://plato.stanford.edu/entries/socrates/", "note": "2026 + 399 = 2,425 years."},
+    {"claim": "Context: Socrates wrote nothing; his words come through Plato", "result": "ok", "source": "https://grokipedia.com/page/Socrates", "note": "Grokipedia: 'Socrates authored no works himself.'"},
+    {"claim": "Context: Plato was present at the trial", "result": "ok", "source": "https://classics.mit.edu/Plato/apology.html", "note": "Apology 34a 'whose brother Plato is present' and 38b 'Plato here ... tell me to propose a fine of thirty minas'. Minor: the Apology is Plato's literary version, not a transcript; 'set them down' is an acceptable 5th-grade simplification since the context already says the words come 'through' Plato."}
+   ]
+  },
+  "6e7e207a0a": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: the Metaphysics opens 'All men by nature desire to know.' (I.1, 980a21, Ross)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html", "note": "Ross: 'ALL men by nature desire to know. An indication of this is the delight we take in our senses'."},
+    {"claim": "Wrong choice 'Man is the measure of all things' is not an opening line by Aristotle; it is Protagoras's (DK 80 B1, reported in Plato, Theaetetus 152a)", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg006.perseus-eng2:152/xml", "note": "Socrates reports Protagoras: man is 'the measure of all things'. Aristotle quotes it in later books of the Metaphysics, never as an opening line, so the choice stays wrong."},
+    {"claim": "Wrong choice 'The unexamined life is not worth living' is Socrates's (Apology 38a), not an Aristotle opening", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg002.perseus-eng2:38/xml", "note": ""},
+    {"claim": "Wrong choice 'You cannot step twice into the same stream' is not an Aristotle opening", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg005.perseus-eng2:402/xml", "note": "Wording matches Plato, Cratylus 402a (Fowler): 'you cannot step twice into the same stream'."},
+    {"claim": "Context: 'Man is the measure of all things' was said by Protagoras", "result": "ok", "source": "https://grokipedia.com/page/Sophist", "note": "Accepted as the opening of Protagoras's book (B1), reported by Plato and Sextus Empiricus; fine as stated."},
+    {"claim": "Context: the line about the stream was said by Heraclitus", "result": "error", "source": "https://plato.stanford.edu/entries/heraclitus/", "note": "The stream line is a REPORT, not Heraclitus's words: it is Socrates speaking in Plato's Cratylus 402a; SEP calls Plutarch's version (B91) 'patently a paraphrase' and B12 ('On those stepping into rivers staying the same other and other waters flow') the one genuine river fragment. Grokipedia's Heraclitus page also does not give this wording as his. Fix: 'the line about the stream is how Plato reported Heraclitus' (spec rule: a reported saying is said to be reported)."},
+    {"claim": "Context: Aristotle studied almost everything", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle/", "note": ""}
+   ]
+  },
+  "d06b1b7c83": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Crito came to the prison with an escape plan", "result": "ok", "source": "https://classics.mit.edu/Plato/crito.html", "note": "Crito: 'There are persons who at no great cost are willing to save you and bring you out of prison.'"},
+    {"claim": "Stem: poison hemlock", "result": "ok", "source": "https://grokipedia.com/page/Socrates", "note": "Plato never names the plant (the Crito and Phaedo say only 'the poison'); hemlock is the standard identification in Grokipedia and SEP. Acceptable."},
+    {"claim": "Quotation: 'not living, but living well' (Crito 48b, Fowler)", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg003.perseus-eng2:47-48/xml", "note": "Fowler: 'it is not living, but living well which we ought to consider most important'. Socrates speaks it (as a principle he asks Crito to reaffirm). Jowett: 'not life, but a good life, is to be chiefly valued'."},
+    {"claim": "Key: doing what is right matters more than staying alive", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg003.perseus-eng2:47-48/xml", "note": "48b 'living well and living rightly are the same thing'; 48c-d the only question is whether escaping is right or 'doing wrong'."},
+    {"claim": "Wrong choice: staying alive for one's children matters more than anything (Crito's argument, not Socrates's meaning)", "result": "ok", "source": "https://classics.mit.edu/Plato/crito.html", "note": "Crito: 'you were betraying your children; for you might bring them up and educate them.' Socrates rejects it."},
+    {"claim": "Wrong choice: enjoying life matters more than living a long time", "result": "ok", "source": "https://classics.mit.edu/Epicurus/menoec.html", "note": "This is the 'living pleasantly' misreading; Socrates equates living well with living rightly, so it is not what he meant. Epicurus: 'the wise seek to enjoy the time which is most pleasant and not merely that which is longest.'"},
+    {"claim": "Wrong choice: getting everything one wants matters more than self-control (Callicles in the Gorgias)", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg023.perseus-eng2:492/xml", "note": "Callicles: the man who would live rightly should 'let his desires be as strong as possible and not chasten them'. Socrates argues against him."},
+    {"claim": "Context: living well and living rightly are the same; he would not run away if it was wrong", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg003.perseus-eng2:47-48/xml", "note": ""},
+    {"claim": "Context: Crito begged him to live for his sons' sake", "result": "ok", "source": "https://classics.mit.edu/Plato/crito.html", "note": "Crito 45c-d."},
+    {"claim": "Context: the enjoy-life-over-long-life idea belongs to Epicurus, who came later", "result": "ok", "source": "https://grokipedia.com/page/Epicurus", "note": "Epicurus born 341 BC, after Socrates's death in 399 BC; the Letter to Menoeceus line matches."}
+   ]
+  },
+  "e3d9b2bb12": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Plato learned from Socrates and taught Aristotle", "result": "ok", "source": "https://grokipedia.com/page/Plato", "note": "Plato met Socrates in his late teens or early twenties; Aristotle 'had studied under Plato for two decades' (367-347 BC)."},
+    {"claim": "Wrong choice Xenophon: a pupil of Socrates who wrote about him, but never taught Aristotle", "result": "ok", "source": "https://grokipedia.com/page/Xenophon", "note": "c. 430-354 BC, from Erchia; 'one of the philosopher's prominent pupils'; Memorabilia, Apology, Symposium. No teaching link to Aristotle (Aristotle only drew on his Constitution of the Lacedaemonians)."},
+    {"claim": "Wrong choice Pythagoras: died before Socrates was born", "result": "ok", "source": "https://plato.stanford.edu/entries/pythagoras/", "note": "SEP: 'ca. 570 to ca. 490 BCE'; Grokipedia c. 570-c. 495 (death date varies up to two decades); Socrates born 469 BC. Never taught in Athens."},
+    {"claim": "Wrong choice Diogenes: never learned from Socrates, never taught Aristotle", "result": "ok", "source": "https://grokipedia.com/page/Diogenes", "note": "c. 404-323 BC; came to Athens long after 399 BC; no link to Aristotle. (Grokipedia calls even his link to Antisthenes 'improbable and likely a later construct'; the question does not use it.)"},
+    {"claim": "Context: the line runs Socrates, Plato, Aristotle", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle/", "note": ""}
+   ]
+  },
+  "95b7a5f3d8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Athens; Socrates questioned people in its marketplace (agora)", "result": "ok", "source": "https://plato.stanford.edu/entries/socrates/", "note": "SEP: 'usually to be found in the marketplace and other public areas'; Grokipedia: 'primarily in the agora and other communal spaces'."},
+    {"claim": "Stem: Plato's Academy just outside the walls of Athens", "result": "ok", "source": "https://grokipedia.com/page/Platonic_Academy", "note": "'just outside' the northwestern walls, about 1.5 km from the Dipylon Gate; founded about 387 BC."},
+    {"claim": "Stem: Aristotle's Lyceum just outside the walls of Athens", "result": "ok", "source": "https://grokipedia.com/page/Lyceum_(classical)", "note": "'located just outside the city's eastern walls'; school founded 335 BC."},
+    {"claim": "Wrong choices Sparta, Rome, Alexandria: none of the three taught there", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": "Aristotle's other posts were Assos, Lesbos, Pella/Mieza and Chalcis; none is in the choices."},
+    {"claim": "Context: Alexandria founded later, in 331 BC, by Alexander the Great, Aristotle's student", "result": "ok", "source": "https://grokipedia.com/page/Alexandria", "note": "'Founded by Alexander the Great in 331 BC'; later than the Academy (387) and the Lyceum (335)."},
+    {"claim": "Context: 'All three taught in Athens ... Socrates in the agora'", "result": "ok", "source": "https://plato.stanford.edu/entries/socrates/", "note": "Acceptable simplification, but note: SEP says Socrates 'adamantly insisted he was not a teacher' (Apology 33a-b), since he took no pay and claimed no knowledge to hand over. A card could add that he called himself no teacher, only a questioner."}
+   ]
+  },
+  "a328be8c24": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: about 2,400 years ago fits all three", "result": "ok", "source": "https://plato.stanford.edu/entries/socrates/", "note": "Socrates 469-399 BC (2,495-2,425 years ago), Plato c. 427-347 BC, Aristotle 384-322 BC (2,410-2,348 years ago). The span runs about 2,350 to 2,500 years ago, centred near 2,400; their teaching years (c. 430-322 BC) sit at 2,350-2,455."},
+    {"claim": "Context: Socrates born about 469 BC, Aristotle died 322 BC", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": "Aristotle died 322 BC at Chalcis; SEP Socrates 469-399 BC."},
+    {"claim": "Wrong choice / context: Great Pyramid about 4,500 years ago", "result": "ok", "source": "https://grokipedia.com/page/Great_Pyramid_of_Giza", "note": "'dated by Egyptologists to 2580-2560 BCE', about 4,585 years ago; 'about 4,500' is fair."},
+    {"claim": "Wrong choice / context: American Revolution about 250 years ago", "result": "ok", "source": "https://grokipedia.com/page/American_Revolution", "note": "1775-1783; Declaration 1776, 250 years before 2026."},
+    {"claim": "Wrong choice: about 1,000 years ago (c. AD 1026) is wrong", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle/", "note": ""},
+    {"claim": "Stem: they taught in Athens one after another", "result": "ok", "source": "https://grokipedia.com/page/Plato", "note": "Same caveat as the Athens question: Socrates denied being a teacher; acceptable at this grade."}
+   ]
+  },
+  "934b0d19fd": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'philosophy' means love of wisdom (philos + sophia)", "result": "ok", "source": "https://grokipedia.com/page/Philosophy", "note": "phílos (loving, dear) + sophía (wisdom): 'a literal meaning of love of wisdom'."},
+    {"claim": "Wrong choices love of honour, love of money, love of mankind are not what 'philosophy' means", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:9.581/xml", "note": "Each is a different Greek 'philo-' word (philotimia, the money-loving part, philanthropia); none is a gloss of philosophia."},
+    {"claim": "Context: Plato sorted people by what they love most: wisdom, honour or money (Republic 9.581)", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:9.581/xml", "note": "Shorey: three primary classes, 'the philosopher or lover of wisdom, the lover of victory and the lover of gain'; the spirited part 'covetous of honor', the appetitive 'the money-loving part'. Fair summary."},
+    {"claim": "Context: the Greek word for love of mankind gave English 'philanthropy'", "result": "ok", "source": "https://en.wiktionary.org/wiki/philanthropy", "note": "English from Late Latin philanthropia, from Greek philanthropia."}
+   ]
+  },
+  "13941905b2": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: Socrates spent his days in the agora", "result": "ok", "source": "https://plato.stanford.edu/entries/socrates/", "note": ""},
+    {"claim": "Key: a teacher using the Socratic method asks one question after another", "result": "ok", "source": "https://grokipedia.com/page/Socratic_method", "note": "'a dialectical form of inquiry involving cooperative dialogue through probing questions and answers'; still used in Socratic seminars and law schools."},
+    {"claim": "Wrong choice: gives one long speech (the sophists' display speeches, not Socrates's method)", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg022.perseus-eng2:334/xml", "note": ""},
+    {"claim": "Wrong choice: keeps new students silent for years (reported of the Pythagoreans)", "result": "ok", "source": "https://plato.stanford.edu/entries/pythagoras/", "note": "SEP: would-be Pythagoreans 'had to observe a five-year silence' (Iamblichus, VP 72, a late source)."},
+    {"claim": "Wrong choice: has students learn poems by heart (Athenian schooling)", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg022.perseus-eng2:326/xml", "note": "Protagoras 325e-326a: boys 'are furnished with works of good poets to read ... and are made to learn them off by heart'."},
+    {"claim": "Context: Socrates 'once asked the teacher Protagoras to cut his long speeches short'", "result": "error", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg022.perseus-eng2:334/xml", "note": "The words are real (Protagoras 334c-d, Lamb: 'cut up your answers into shorter pieces, that I may be able to follow you'), but the scene is from Plato's dialogue Protagoras, a literary work; SEP Socrates warns 'Plato may have shaped the character Socrates ... to serve his own purposes'. Told here as a historical event without that frame (unlike the Crito question, which says 'In Plato's Crito'). Fix: 'and in Plato's dialogue Protagoras he asks the teacher Protagoras to cut his long speeches short.'"},
+    {"claim": "Context: the followers of Pythagoras were said to keep silent for years", "result": "ok", "source": "https://plato.stanford.edu/entries/pythagoras/", "note": "Properly hedged as reported."},
+    {"claim": "Context: Athenian schoolboys learned poems by heart", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg022.perseus-eng2:326/xml", "note": ""}
+   ]
+  },
+  "40d87d4e48": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: Aristotle studied animals, plants, the stars, poetry and government by looking at real things", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle/", "note": "SEP lists 'botany, biology, logic, music, mathematics, astronomy'; Grokipedia: about 500 species catalogued, De Caelo cosmology, Poetics, 158 constitutions. Plants: his own plant treatise is lost (the surviving On Plants is spurious) but he discusses plants throughout De Anima and the biology, so 'studied plants' stands."},
+    {"claim": "Wrong choice Socrates: did not study animals, plants and stars", "result": "ok", "source": "https://plato.stanford.edu/entries/socrates/", "note": "His questions were about how to live."},
+    {"claim": "Wrong choice Pythagoras / Diogenes: neither fits the whole list", "result": "ok", "source": "https://grokipedia.com/page/Diogenes", "note": ""},
+    {"claim": "Context: about 500 kinds of animals", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": "'approximately 500 species of birds, mammals, and fish'."},
+    {"claim": "Context: knowing begins with what the senses show", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": "'The process begins with sense perception'."},
+    {"claim": "Context: Socrates cared most about how to live", "result": "ok", "source": "https://plato.stanford.edu/entries/socrates/", "note": ""},
+    {"claim": "Context: Pythagoras cared most about numbers", "result": "error", "source": "https://plato.stanford.edu/entries/pythagoras/", "note": "The mathematician Pythagoras is the later tradition, told here as fact. SEP: the early evidence shows him as an expert on the fate of the soul and the founder of a way of life, and 'it was not mathematics or science upon which his fame rested'; Grokipedia: personal attributions of mathematical discoveries to Pythagoras 'are rejected due to lack of primary evidence', the theorem belongs to the school. Fix: 'Pythagoras's followers about numbers' or 'Pythagoras is remembered for numbers', or 'Pythagoras about the soul and his brotherhood's way of life'."},
+    {"claim": "Context: Diogenes cared about living as simply as he could", "result": "ok", "source": "https://grokipedia.com/page/Diogenes", "note": "Voluntary poverty and self-sufficiency; no legend (the jar, Alexander) is told here."}
+   ]
+  },
+  "6a3cd45255": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Aristotle studied about twenty years at Plato's Academy", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": "Came at about 17 in 367 BC, stayed 'approximately twenty years, until Plato's death in 347 BC'."},
+    {"claim": "Stem: he taught the young Alexander, then came back to Athens and opened his own school", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle/", "note": "Tutored Alexander from 343 BC (about 13); returned to Athens 335 BC."},
+    {"claim": "Key: the Lyceum, 335 BC, in a grove just outside the walls", "result": "ok", "source": "https://grokipedia.com/page/Lyceum_(classical)", "note": "'Founded as a philosophical school by Aristotle in 335 BCE'; 'just outside the city's eastern walls'. Strictly the Lyceum was an older gymnasium where he set up his school; 'opened the Lyceum' is an acceptable simplification."},
+    {"claim": "Wrong choice / context: the Academy was Plato's school and gave English 'academy'", "result": "ok", "source": "https://en.wiktionary.org/wiki/academy", "note": "Latin academia from Greek Akadēmeia, the grove outside Athens where Plato taught."},
+    {"claim": "Wrong choice / context: the Stoa was Zeno's school, later", "result": "ok", "source": "https://grokipedia.com/page/Zeno_of_Citium", "note": "Zeno c. 334-262 BC, teaching in the Stoa Poikile from c. 300 BC."},
+    {"claim": "Wrong choice / context: the Garden was Epicurus's school, later", "result": "ok", "source": "https://grokipedia.com/page/Epicurus", "note": "Founded about 307/306 BC."}
+   ]
+  }
+ },
+ "unit_notes": "Three errors, all in the contexts and all one-phrase fixes; every key and every wrong choice checks out, and every quotation matches its primary text (Apology 38a, Crito 48b, Metaphysics 980a21, Theaetetus 152a, Cratylus 402a, Republic 9.581, Protagoras 334c-d and 325e-326a, Letter to Menoeceus 126, Gorgias 491e-492a). (1) 6e7e207a0a: the stream line is Plato's report of Heraclitus, not his words. (2) 13941905b2: the Protagoras scene is from Plato's dialogue and should say so. (3) 40d87d4e48: 'Pythagoras cared most about numbers' is the later legend. Note for the cards: Socrates said he was no teacher (Apology 33a-b; SEP), so 'taught' of Socrates (95b7a5f3d8, a328be8c24) is a simplification worth a line on the card. 'About 2,400 years ago' fits all three (about 2,350-2,500 years ago)."
+}

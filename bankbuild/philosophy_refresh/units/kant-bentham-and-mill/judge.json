@@ -1,0 +1,117 @@
+{
+ "unit": "kant-bentham-and-mill",
+ "questions": {
+  "35b43c2695": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The line is Gregor's wording with 'treat' in place of Gregor's 'use'. facts.md says the SEP prints it this way, but if the cited SEP page (persons-means) does not have exactly these words, the line is a blend of two translations.",
+     "fix": "The fact-checker should confirm it word for word on the SEP page. If it differs, print one translation verbatim (Gregor: 'So act that you use humanity...', or Paton's or Ellington's 'treat' version) and name that translation in facts.md."
+    }
+   ]
+  },
+  "a6bcd1ae68": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9455562d7d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3ed8a76a63": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "facts.md lists the mix-up 'Kant taught in Berlin', but Berlin is not among the choices. Heidelberg is a weaker choice.",
+     "fix": "Swap Heidelberg for Berlin, Prussia's capital and the city whose journal printed Kant's essays."
+    }
+   ]
+  },
+  "4bf6cd6b71": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two of the wrong lines are other T4 units' facts: the crooked timber (G8.E11, kant-mendelssohn-and-lessing) and Emile's first line (G8.E15, rousseaus-other-books). That unit's scope prints Emile's line in Bloom's wording ('Everything is good as it leaves the hands of the Author of things...'), while this question uses Foxley's, so the bank would carry one line in two translations. Using them as wrong choices is allowed.",
+     "fix": "Use the same English wording of Emile's first line as rousseaus-other-books, or record both translations in facts.md and name them."
+    },
+    {
+     "axis": "how",
+     "severity": "low",
+     "what": "The context does not say that Bentham did not coin the phrase (Hutcheson had a version in the 1720s and Beccaria wrote it in 1764, F15). That honesty is the T5 'how we know' point.",
+     "fix": "Add to the context: 'The phrase was older (Beccaria had it in 1764), but Bentham made it his axiom.'"
+    }
+   ]
+  },
+  "ffad1cb249": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bffc8a1434": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Bentham's choice, 'Every pleasure is worth the same, if there is as much of it', is awkward, and a 9th grader may misread 'if there is as much of it'.",
+     "fix": "'Pleasures differ only in how much of each there is'."
+    }
+   ]
+  },
+  "d96564a53e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "'His own words' may overstate the case. The English Rationale of Reward (1825) was put together by Richard Smith partly from Dumont's French version (1811) and partly from Bentham's manuscripts, so the push-pin sentence may be a translation of Dumont rather than Bentham's own English. This is a how-we-know question, so the wording matters.",
+     "fix": "The fact-checker should confirm where the sentence comes from. If it is not from Bentham's manuscript, write: 'The Rationale of Reward, printed under his name, said that push-pin ... is of equal value...'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'who disagreed with him' may lead a student who knows Mill was raised as Bentham's follower to rule Mill out, although Mill disagreed with Bentham on exactly this point.",
+     "fix": "'Which writer, who disagreed with him on this point, gave the line its famous short form?'"
+    }
+   ]
+  },
+  "08b2684407": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "In 'a close ally of Jeremy Bentham who meant to raise the boy', the 'who' can attach to Bentham rather than to James Mill.",
+     "fix": "'...was taught at home by his father, James Mill, who meant to raise him as a defender of the ideas of his friend Jeremy Bentham.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context teaches the breakdown at twenty and Wordsworth's poems, which the map line G9.N2 (mills-on-liberty) lists as its own fact.",
+     "fix": "End the context after Latin, or point it toward Utilitarianism instead of the crisis."
+    }
+   ]
+  },
+  "5f64c00af4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "65d4d39935": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'carved at his tomb': facts.md (Grokipedia, Guyer) says only 'inscribed on his tombstone', and the line is often described as a plaque beside the tomb.",
+     "fix": "'with a sentence that was later inscribed at his tomb'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A strong unit with no high or medium issues. It covers the whole scope: the greatest happiness (Q5), the measure of pleasure (Q10), the auto-icon (Q6), Greek at three (Q9), the higher pleasures and Socrates dissatisfied (Q7), Königsberg and Kant's habits (Q4), both forms of the categorical imperative (Q1, and Q2 through the false promise), the lie to the murderer (Q3, rightly with no 'door') and the starry heavens (Q11). Each thinker is keyed once (Q1 Kant, Q8 Mill, Q10 Bentham). The strands are 3 words, 4 ideas, 3 lives and 1 how. The NEUTRAL framing holds: every question asks who held what, the duty and consequences choices are each attributed, and no context marks a camp right. 'Dare to know' and the harm principle are absent, as required. Two points to note: (1) Kant is the subject of 5 of the 11 questions, against 3 each for Bentham and Mill. That is acceptable, but no question places Bentham or Mill in time; their dates and London appear only in passing, and the order Kant, Bentham, Mill (F6: Kant was not answering Bentham) is a fresh 'when' fact if a later edit wants one. (2) Lanes: the wrong choices in Q5 reuse T4 units' lines (the crooked timber, Emile's first line), and Q9's context teaches G9.N2's Wordsworth crisis. These are allowed, but keep the contexts from pre-teaching other units' keys. The answer is the first choice in every draft; confirm the merge shuffles the choices. Verdicts: 'ok' means no high or medium issue; any low issues listed are optional polish."
+}

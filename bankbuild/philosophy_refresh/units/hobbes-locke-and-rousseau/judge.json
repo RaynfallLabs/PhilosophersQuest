@@ -1,0 +1,137 @@
+{
+ "unit": "hobbes-locke-and-rousseau",
+ "questions": {
+  "30988b8384": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "aeb4d99696": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "Two choices are cut from longer sentences and printed as whole lines: Locke's sect. 202 sentence goes on 'if the law be transgressed to another's harm', and Paine's line begins mid-sentence ('Society in every state is a blessing, but government...'). The context then says Locke 'wrote it' as if it were the whole sentence.",
+     "fix": "Keep the short forms as choices, but let the context say so: 'Locke opened a longer sentence with it in the Second Treatise (1689), chapter 18, Of Tyranny: a ruler who goes beyond the law to harm his people...'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem lists the four writers in date order (Hobbes, Locke, Rousseau, Paine), and Q7's stem does the same, so the unit's own stems rehearse the key of Q10 (the order of the three books).",
+     "fix": "Scramble the names: 'Jean-Jacques Rousseau, Thomas Paine, John Locke and Thomas Hobbes each wrote a famous line about power and the people.'"
+    }
+   ]
+  },
+  "0ef0518b50": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T4 already prints this key in its setup ('Exiled in Paris ... every man would give up his right to govern himself ... and all would hand it to a single ruler'; key 'Protection'). Hobbes's remedy is the scope's core fact, asked here as his idea and not as a near-copy, so it is allowed.",
+     "fix": "No change needed. If the lead wants fresher ground, key Hobbes's refusal to divide the sovereign's power ('powers divided mutually destroy each other', Leviathan ch. 29, F8) instead."
+    }
+   ]
+  },
+  "9e0555eefc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "high",
+     "what": "This re-asks a lower tier's fact. Locke's rights of life, liberty and property, set beside Jefferson's Declaration, belong to the T1 unit locke-jefferson-and-the-declaration (map line G5.E1). The stem's quotation itself prints 'lives, liberties and estates ... property', so any student who has done T1 gets Locke at once, and the Jefferson choice and the context replay T1's Declaration fact. History T4 also keys the same triad ('three things: life, liberty and one more' -> Property, with Jefferson's swap). A T4 question on Locke's rights must go a grade deeper.",
+     "fix": "Key what is new at 8th grade, that Locke's 'property' is the general name for all three. Stem: \"John Locke wrote that 'the great and chief end' of men uniting under government 'is the preservation of their property.' What did Locke mean by property there?\" Answer: 'Their lives, liberties and estates together'. Wrong choices: 'Only the land and goods a man owns' (the everyday sense), 'Whatever the sovereign's laws let a man keep' (Hobbes, Leviathan ch. 24: property is made by the commonwealth), 'Whatever share the community grants each citizen' (Rousseau, Social Contract I.9). Add Second Treatise sect. 124, Leviathan ch. 24 and Social Contract I.9 to facts.md, and keep sect. 123's 'general name, property' for the context. Or replace the question with one keyed on Rousseau's headline line (see unit_notes)."
+    }
+   ]
+  },
+  "452de4eb2f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two wrong choices carry the word 'peace', and 8th-grade lessons use that word to sum up Locke (sect. 19 itself calls his state of nature 'a state of peace, good will, mutual assistance and preservation'). Rousseau's choice says 'Peaceful and innocent' and Montesquieu's says 'peace was the first law of nature', so a student taught 'Locke: peaceful' meets two half-Lockean wrong choices. The key is still the only right one.",
+     "fix": "Rousseau: 'Solitary and innocent, until society made men wicked'. Montesquieu: 'Weak and timid, each man feeling inferior to the rest' (Spirit of the Laws I.2, F25)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Another unit's scope names the same fact: natural-rights-from-aquinas-to-the-declaration (T4, G8.E3) lists 'Locke's Second Treatise: in the state of nature all are free and equal, and reason teaches that no one ought to harm another'. History T4 also quotes the sect. 6 'no one ought to harm another' passage (key 'They exist before any government').",
+     "fix": "Keep it here, since G8.E3's not_here gives 'the Two Treatises' argument against Hobbes' to this pilot and this question is that comparison. Strike the line from G8.E3's scope so that unit does not key it a second time."
+    }
+   ]
+  },
+  "8396b6c134": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c09c183639": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A student can get this from 8th-grade civics alone. 'An agreement among the people it rules' is the Declaration's 'consent of the governed', which every 8th grader knows, so he can pick it knowing nothing of Hobbes or Rousseau. 'The wisdom of the few best fit to rule' (Plato) is not a live answer for three thinkers of the 1600s and 1700s, so the real choice is only agreement against divine right. The misconception the question is built to test (Hobbes resting power on divine right) is diluted.",
+     "fix": "Replace Plato's choice with a rival answer of the same age: 'Long custom, unbroken since time out of mind' (Edmund Burke: a 'prescriptive constitution ... whose sole authority is, that it has existed time out of mind', Speech on the Reform of the Representation of the Commons, 1782; add it to facts.md). Keep 'A grant from God to the king alone' and 'The strength of whoever can seize it', which tempts a student who links Hobbes to force. Also scramble the order of the names in the stem (see Q10)."
+    }
+   ]
+  },
+  "84607ba7e7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T4's stem opens 'Exiled in Paris, with King Charles I newly beheaded ... Thomas Hobbes wrote Leviathan', so it prints this key. Asking it here is allowed (it is the scope's when-and-where fact and not a near-copy), but a history player already holds the answer.",
+     "fix": "Acceptable as it stands."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Florence and Rome are weak choices for the exile of an English Protestant royalist. Amsterdam (Locke's exile) is the only strong one.",
+     "fix": "Optionally swap Rome for 'The Hague', where the exiled Charles II kept court in 1649, once it is sourced in facts.md."
+    }
+   ]
+  },
+  "3f3b63d539": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T3's stem says 'the council of Geneva, his own birthplace', which prints this key. Asking it here is allowed, since it is the core where-fact and the misconception that Rousseau was French.",
+     "fix": "Acceptable as it stands."
+    }
+   ]
+  },
+  "18a4d311a2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is also the stock classroom listing 'Hobbes, Locke and Rousseau', and the unit's own stems (Q2, Q7) give the names in that order, so a student can pick the familiar order without knowing any dates.",
+     "fix": "Keep this stem's scrambled order, and scramble the names in the Q2 and Q7 stems too."
+    }
+   ]
+  },
+  "51b5bbf6cc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Montaigne wrote French prose essays, and the line is English rhyming verse. A student who met Montaigne at T3 can strike him off, which leaves three live choices.",
+     "fix": "Swap Montaigne for William Shakespeare. Gonzalo's ideal-commonwealth speech in The Tempest (II.1) borrows from Montaigne's 'Of Cannibals', so Shakespeare is an English verse writer on the same idea; add him to facts.md."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "8th-grade US history does not teach any of the four writers, so the question rests entirely on the card. It is the map line's named how-fact, so it is acceptable.",
+     "fix": "Make sure the card teaches Dryden and the play in story form."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two questions need revising: Q4 (9e0555eefc, high) and Q7 (c09c183639, medium). Each of the three thinkers and Dryden is keyed once (Q1 Hobbes, Q4 Locke, Q6 Rousseau, Q11 Dryden). The strands are 3 words, 4 ideas, 3 lives and 1 how, and the when-and-where rule is met (Paris, Geneva, the order of the books). The framing stays neutral throughout. (1) One core fact of the scope is never keyed: 'Man is born free, and everywhere he is in chains' appears only as a wrong choice in Q2. rousseaus-other-books cedes 'born free' to this pilot, so as drafted the philosophy bank never asks its most famous Rousseau line. History T3 asks it as a completion, and the rule allows it again in attribution or meaning form, for example 'Rousseau opened The Social Contract with it, then said he did not know how the change came about. What did he say he could answer?' (what can make the chains legitimate, Cole, I.1). The lead should decide; replacing Q4 with this question is one way to do it. (2) Scope collision: G8.E3 (natural-rights-from-aquinas-to-the-declaration) lists Locke's free-and-equal state of nature, which Q5 keys. Strike it there. (3) History stems already print three of this unit's keys: Paris (Q8), Geneva (Q9) and Hobbes's single ruler (Q3). These are allowed as core facts, but the unit leans on them. (4) Montesquieu, whom another T4 unit owns, is a wrong choice or a wrong idea in Q1, Q3, Q5 and Q6, and the contexts teach his views. Keep those context lines short so they do not pre-teach the Montesquieu unit's keys. (5) Every draft has the answer as the first choice; confirm the merge shuffles the choices. Verdicts: 'ok' means no high or medium issue; any low issues listed are optional polish."
+}

@@ -1,0 +1,101 @@
+{
+ "unit": "the-stoics-what-is-up-to-us",
+ "questions": {
+  "1840bde3af": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The second sentence mirrors history T5's Zeno card point for point (around 300 BC, the marketplace of Athens, his followers taking their name from the painted porch), so a player who has met that card sees it flipped. The core attribution is allowed, but the shipwreck and Cyprus (F1, F2), which history does not ask, can carry the question alone.",
+     "fix": "A merchant from Cyprus, the story goes, lost his ship and cargo near Athens, stayed to study philosophy, and later said he had made a prosperous voyage when he suffered shipwreck. He went on to found the Stoic school. Who was he? (The porch and the name stay in the context and in cad0ff3d58's.)"
+    }
+   ]
+  },
+  "6c03a874a1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Two questions on one passage: dabee256be's stem says outright that Epictetus sorted life into what is up to us and what is not, which is this question's whole content ('Some things are in our control and others not'), so a player who meets that card first gets this one free. Meanwhile Epictetus's birth as a slave and Arrian's notes, both in the scope and the map line, are keyed nowhere.",
+     "fix": "Key Epictetus by his life (lives strand): 'A Stoic teacher had been born a slave in Phrygia and was later freed. He wrote nothing; his student Arrian wrote down his talks, and the short Handbook was drawn from them. Who was he?' (Epictetus / Seneca / Marcus Aurelius / Zeno of Citium). Move the Handbook's first line into dabee256be's context. If the words strand must keep this slot, key Enchiridion 33 instead ('He does not know my other faults...') and give d9c2c1b5b7 a different Epictetus line as its wrong choice."
+    }
+   ]
+  },
+  "dabee256be": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only inner thing among three outer ones, and 'choices' nearly restates 'up to us', so a student who has never heard of Epictetus picks it. The surprise the question means to test (that body, money and good name are NOT up to us) is never forced.",
+     "fix": "Pair the items so every choice mixes the two lists and the student must know where Epictetus put body and property: 'Our opinions and our desires' (key) / 'Our opinions and our body' / 'Our desires and our property' / 'Our body and our good name'."
+    }
+   ]
+  },
+  "3a99f5e31e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d9c2c1b5b7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "78ce3a66ca": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3a1cbac852": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'writing notes to himself about how to live' prints the key of 78ce3a66ca (the emperor who wrote to himself in a private notebook) and echoes history T5's army-tent card; the age question needs neither.",
+     "fix": "Marcus Aurelius ruled the Roman Empire and spent his last years with his armies on its northern frontier. About how long ago did he live?"
+    }
+   ]
+  },
+  "89af517008": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A good life needs a good character, and friends and money too' contradicts the quoted 'only' on its face, so it is dead for any careful reader; and the key stands out as the only choice with a contrast clause ('not money or health').",
+     "fix": "Replace the Aristotle choice with the Stoics' rival, whose contrast the scope asks for and epicurus-and-the-cynics leaves to this unit: 'Freedom from pain and worry is all that counts, not money or fame.' (Epicurus, F30). The key and the new choice then share the same shape."
+    }
+   ]
+  },
+  "e57c81ae8a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Zeno and his followers argued under the Painted Porch' prints the key of 1840bde3af (who taught in the painted porch and founded the Stoics).",
+     "fix": "The Stoics named the goal of life: to live \"in agreement with nature.\" What did they mean?"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The key ends on a dangling 'as human beings are made to', which reads as unfinished.",
+     "fix": "Living by reason and virtue, as human beings are made to live"
+    }
+   ]
+  },
+  "cad0ff3d58": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem asks for 'a word for a person', but 'Cynical' and 'Sceptical' are adjectives that can never name a person, so grammar alone leaves a coin toss between Stoic and Epicurean.",
+     "fix": "Use the nouns: 'Stoic' / 'Epicurean' / 'Cynic' / 'Sceptic', and in the context 'a cynic' distrusts people's motives, 'a sceptic' doubts."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions, strands words 3 / ideas 4 / lives 3; when-and-where met (1840bde3af Cyprus and Athens about 300 BC, 3a1cbac852 Marcus's age); each Stoic keyed once; voice clean; every quotation matches F14, F17, F18, F19, F21, F22 or F24, and Zeno's two-ears line is rightly told as reported. (1) Two questions sit on Enchiridion 1 (6c03a874a1, dabee256be) while Epictetus's birth as a slave and Arrian's notes, both in the scope and the map line, are keyed nowhere: see the fix on 6c03a874a1. (2) The Stoic-Epicurean contrast is in the scope, and epicurus-and-the-cynics's not_here leaves 'the Epicurean goal stated as the Stoics' rival view' to this pilot, yet Epicurus's pleasure appears only as a wrong choice (e57c81ae8a; his name in 1840bde3af). The fix on 89af517008 adds it as a second wrong choice; better still, key it once, for example in place of cad0ff3d58, which tests an English word more than a thinker: 'Which school, the Stoics' great rival in Athens, taught that pleasure, meaning freedom from pain and fear, is the goal of life?' (The Epicureans / The Cynics / The Sceptics / The Pythagoreans). (3) Cross-question leaks: e57c81ae8a's stem prints 1840bde3af's key, 3a1cbac852's prints 78ce3a66ca's, and dabee256be's prints 6c03a874a1's. (4) Lane: 1840bde3af reverses history T5's Zeno card and 3a1cbac852 echoes its army-tent card; the core attributions are allowed and the fixes trim the copied scenes. Grade: Zeno and Epictetus sit at the edge of 6th-grade world history, as the map's placement note concedes; the stems teach enough to be fair."
+}

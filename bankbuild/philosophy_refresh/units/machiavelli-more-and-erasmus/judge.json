@@ -1,0 +1,94 @@
+{
+ "unit": "machiavelli-more-and-erasmus",
+ "questions": {
+  "cb9e79d4d5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'for a prince' echoes the title The Prince, a second road to the key for a student who knows only the book's name (the config's own T3 example carries the same word, so this is polish, not a block).",
+     "fix": "One Renaissance writer weighed whether it is better for a ruler to be loved or feared. ..."
+    }
+   ]
+  },
+  "975a047738": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ec5e9774c9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "74175b8e20": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The unit's lane note says More's execution is 'told in one line', but no context in the unit carries it, so More leaves the unit with no life fact at all; this context is the natural place.",
+     "fix": "Add to the context: 'More, a London lawyer who became Henry VIII's Lord Chancellor, was beheaded in 1535 for refusing the oath that made the king head of the English church.'"
+    }
+   ]
+  },
+  "567fd451be": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two wrong choices come from thinkers a century and more later (Hobbes 1651, Rousseau 1762), whom a 7th grader has not met (they are T4); the config wants wrong choices from the same neighbourhood, the rival ideas a thinker really met, and T3 has its own.",
+     "fix": "Swap in T3 rivals: 'A sovereign makes the law and is not bound by his own laws.' (Jean Bodin, la-boetie-and-bodin) and 'The power to make law belongs to the whole body of citizens.' (Marsilius of Padua, pope-or-emperor). Source both in facts.md and update the context."
+    }
+   ]
+  },
+  "72e27e18e7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "86dff4802f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c15ed070aa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the Medici family returned to power' hands Florence to any 7th grader who knows the Medici (California 7.8.2 teaches them with Florence), with no knowledge of Machiavelli at all; the clue tests the Medici's city, not his.",
+     "fix": "Niccolò Machiavelli served the government of his home city for fourteen years as a secretary and diplomat, until the republic he served fell and its new rulers dismissed him. He wrote The Prince the next year on his farm outside the city. Which city was it? (Venice, also a republic, becomes a stronger wrong choice.)"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'in 1512 ... the next year' dates The Prince to 1513 and so prints the key of 030e10d2cc (the 1500s).",
+     "fix": "Drop the year, as in the stem above."
+    }
+   ]
+  },
+  "030e10d2cc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem names the author of each book, which is the key of ec5e9774c9 (Erasmus wrote The Praise of Folly) and half of 74175b8e20's; the century question does not need the authors.",
+     "fix": "The Praise of Folly, The Prince and Utopia were all written within about seven years of one another. In which century were they written?"
+    }
+   ]
+  },
+  "4300eb540a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Paris, England, Italy and Basel' mixes two cities with two countries, an awkward list.",
+     "fix": "...lived and worked in Paris, Cambridge, London and Basel. (all four in the map line's 'worked' list)"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions, strands words 3 / ideas 3 / how 1 / lives 3; when-and-where met (c15ed070aa Florence, 030e10d2cc the century, 4300eb540a Rotterdam); each thinker keyed once; voice clean; quotations match F7, F10, F11, F12, F14, F17, F23, F24 and F28, and the slogan is taught honestly as a later summary (86dff4802f). The strongest of the three pilots. (1) More has no life fact anywhere: the lane note promises his execution 'told in one line', but no context carries it (fix on 74175b8e20). (2) Humanism's 'to the sources' from the scope is not asked; history T1 keys ad fontes and the-renaissance-humanists covers humanism, so leaving it out is defensible. (3) Cross-question leaks: 030e10d2cc's stem names the author of each book (ec5e9774c9's key), c15ed070aa's '1512 ... the next year' dates The Prince (030e10d2cc's key), and cb9e79d4d5's context states 567fd451be's answer almost word for word (acceptable in a context, but the pair then teaches one contrast twice). (4) Lane: 86dff4802f re-teaches history T5's fact that the slogan is not in The Prince, in philosophy's own 'how' form, and who-really-said-it leaves it to this pilot, so it stays; the fox and the lion (history T2) appear only as a wrong choice; Utopia's 'no place' (theology T1) and the Folly pun (history T2, theology T3) are rightly left to the contexts. (5) Style: this unit quotes with single marks inside stems, the other two pilots with double; the lead should fix one house style before the bank grows."
+}
