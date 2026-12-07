@@ -1,0 +1,123 @@
+{
+ "unit": "diogenes-the-dog",
+ "questions": {
+  "f1df6be6e2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The lamp is told as plain fact; F12 records that it may be symbol rather than event, and the unit's other old stories are hedged ('An old story says', 'The old stories say').",
+     "fix": "'By an old report, one philosopher walked through the streets of Athens in broad daylight carrying a lit lamp, ...'"
+    }
+   ]
+  },
+  "b7f85651d3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Show that a wise man could grow rich if he chose' and 'Charge a fee for every lesson in wisdom' are about money but are not readings of 'deface the currency' at all, and 'Keep making false coins wherever he went' is the literal reading no one takes for a philosopher's life calling. Only the key reads the phrase as a figure of speech, so a careful 10-year-old gets it without knowing Diogenes.",
+     "fix": "Make the wrong choices other Greeks' real ideas that a reader could take the phrase to mean: 'Forbid the city's rulers ever to touch gold or silver' (Plato, Republic III 416e-417a, the guardians) and 'Make the city's coins of iron, so no one would hoard them' (Lycurgus of Sparta, Plutarch, Lycurgus 9); add both to facts.md. Keep 'Keep making false coins wherever he went' (the literal misreading the oracle story records)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'A scandal over spoiled coins drove Diogenes from home' prints af29f37d36's key (exile made him a philosopher).",
+     "fix": "End at the scandal: '... where his father, a banker, looked after the city's money, and a scandal broke out over spoiled coins.' Leave the exile to the context."
+    }
+   ]
+  },
+  "66d3cf055b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'He was a stranger in every land' is partly true of Diogenes: Diogenes Laertius (6.38) says he claimed every curse of tragedy for himself, 'homeless, citiless, deprived of country, a beggar and a wanderer', so a student who knows the Lives can defend it. F21 records that the line is Aristippus's but not this near-match. (Fact-checker: please confirm 6.38.)",
+     "fix": "Replace it with a real line about one's homeland that Diogenes never held: 'His homeland was wherever he was well off' (Pacuvius's Teucer, 'patria est ubicumque est bene', quoted by Cicero, Tusculan Disputations 5.108, the passage F34(c) already cites); add it to facts.md."
+    }
+   ]
+  },
+  "091215525a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices belong to the pilot three-teachers-of-athens: 'All men by nature desire to know.' is its key, and 'Not life, but a good life, is to be chiefly valued.' is the Crito line its question is built on; 'Man is the measure of all things.' is the stock line the Thales judge already flagged. A T1 player who has met the pilot strikes them and picks the one unfamiliar line without knowing Diogenes (the lead's 2026-12-07 rule allows at most one such line).",
+     "fix": "Use real lines on plain living that no unit keys, so the player must know the cup: keep the key; 'How many things I can do without' (Socrates looking at the wares in the market, Diogenes Laertius 2.25, in Hicks's exact words) / 'Send me a little pot of cheese, that, when I like, I may fare sumptuously.' (Epicurus, Diogenes Laertius 10.11) / at most one familiar line (e.g. keep 'Man is the measure of all things.'). Add the two to facts.md."
+    }
+   ]
+  },
+  "728c46ce26": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f3f7080996": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "All three wrong choices are ideas other units will key (Plato's cave at T2, Epicurus's fears of the gods and of death in epicurus-and-the-cynics, Socrates's thinking he knows at T5); the lead's rule allows one.",
+     "fix": "Keep Epicurus's fears (the nearest neighbour) and swap the cave for a sourced idea no unit keys about what spoils an easy life, e.g. 'Their envy of what other people have' (Democritus on envy and contentment, fragment B191; source it)."
+    }
+   ]
+  },
+  "327ed09464": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem quotes the line that answers it: 'lions are not the slaves of those who feed them' already says a fed captive stays free, and the key restates it ('stays free, whoever owns him'). 'A man owes obedience to those who raised and fed him' is its plain opposite, and 'Some people are slaves by nature' runs against it too, so a careful reader needs no knowledge of Diogenes.",
+     "fix": "Stop the stem before the line and ask his reason, keyed on the half of Diogenes Laertius 6.75 the stem does not print: '... When friends offered to pay his price and set him free, Diogenes called them simpletons. What reason did he give?' Key: 'Fear, not being sold, is what makes a man a slave'. Wrong: 'Whoever takes money from others makes himself their slave' (Socrates, who called men who took pay for their company enslavers of themselves, Xenophon, Memorabilia 1.2.6; Diogenes himself asked friends for money, Diogenes Laertius 6.46) / keep Callicles / keep Aristotle. The lion line moves to the context."
+    }
+   ]
+  },
+  "24becbf0c5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'argued with the people of Athens' marks Diogenes as the man against common opinion, and the key is the only choice an Athenian crowd would reject, so a guesser picks the shocking one.",
+     "fix": "Open neutrally: 'Diogenes of Sinope had his own view of what is shameful and what is not. What did he hold?'"
+    }
+   ]
+  },
+  "6b0843ea93": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "232cb4e5c7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'that teacher's habit of questioning, in public, anyone who claimed to be wise' is the pilot's key fact about Socrates ('Questioning anyone he met in the marketplace'), so a T1 player names Socrates from that clue alone and never needs this question's own fact (the chain through Antisthenes).",
+     "fix": "Soften the clue: '... Antisthenes had himself learned from a famous teacher, and Diogenes carried that teacher's way into the streets of Athens in a far rougher way. Who was the teacher?' Keep the questioning and 'a Socrates gone mad' in the context."
+    }
+   ]
+  },
+  "648c8bf77e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "af29f37d36": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is told before it is asked: b7f85651d3's stem says the coin scandal 'drove Diogenes from home' and became his calling, and 66d3cf055b's says he lived far from Sinope. And two of the three wrong choices are other units' keys: Zeno's shipwreck (the-stoics-what-is-up-to-us keys Zeno from it) and Plato burning his poems (plato-the-athenian keys 'The poems and plays he had written'); the lead's rule allows one.",
+     "fix": "Take the exile out of b7f85651d3's stem (see there). Keep Polemo and one of the two keyed turning points, and replace the other with a real humble start no unit keys, e.g. 'Carrying loads of wood as a porter' (Protagoras, whom Democritus saw binding wood and took as a pupil, Aulus Gellius, Attic Nights 5.3); add it to facts.md."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The lives strand is the unit's strength: the coin scandal turned into a calling (b7f85651d3, also the when-and-where question: Sinope on the Black Sea, about 2,400 years ago), the jar and the hardening (648c8bf77e), the name Cynic (6b0843ea93), exile as the turning point (af29f37d36); each ties the life to the thought. Two of those overlap: b7f85651d3's stem tells the exile that af29f37d36 keys, so take it out of the stem. Wrong choices lean on the pilot's lines and keys (091215525a; the Socrates clue in 232cb4e5c7), and the lead's one-keyed-line rule is broken in 091215525a and af29f37d36. Hedging is uneven: the pirates and the teacher are 'old stories', but the lamp and the oracle-born motto are told flat; a light 'by an old report' where the fact sheet records doubt (lamp, pirates, oracle) is honest. Alexander and the plucked chicken rightly stay with history; Diogenes and Socrates are each keyed once; no question asks a fact how-the-ancients-reached-us owns. 0 high, 5 medium (b7f85651d3, 66d3cf055b, 091215525a, 327ed09464, af29f37d36)."
+}

@@ -183,7 +183,10 @@ def main() -> None:
     else:
         raise SystemExit(__doc__)
     lines += ['', RULES, '', 'Your final message is as your spec says (keep it under 150 words).']
-    name = f"{step}_{arg.replace(',', '+')[:80]}.md"
+    name = f"{step}_{arg.replace(',', '+')}.md"
+    if len(name) > 150:
+        import hashlib
+        name = f"{step}_{arg.split(',')[0]}+{len(arg.split(','))-1}more_{hashlib.sha1(arg.encode()).hexdigest()[:6]}.md"
     p = BRIEFS / name
     p.write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print(p.relative_to(ROOT).as_posix())

@@ -161,3 +161,35 @@ F42. (a) "Plato's Academy lasted 900 years without a break": no; Sulla wrecked i
 ## Overlap (checked with the brief's overlap list)
 
 The history bank asks of Plato: Aristotle as a foreigner at the Lyceum, Plethon and Cosimo's Academy, the plucked chicken, his broad shoulders (wrestling), the Academy's grove, Socrates as his dialogues' speaker, Atlantis, the cave, the philosopher-king, the metals, Popper's closed society, the Form of the Good, the age of 50 for rulers, the flute-girl at his death (Herculaneum scroll), Raphael's School of Athens, and Ficino. The pilot three-teachers-of-athens keys his teacher, his student, the Academy's name and his dialogues. This unit keys none of these. It asks his turn from politics, the burned poems, the Pythagorean friends and mathematics, the sale into slavery, why he went back to Syracuse, a line of the Laws, the Laws on supreme power, the Seventh Letter's flame, the reported thanks for the time of Socrates, and how long Platonist teaching lasted in Athens.
+
+## Added in the revision round (2026-12-07)
+
+F43. Critias, leader of the Thirty and Plato's kinsman, admired Sparta: Grokipedia calls him "the de facto leader of the Thirty Tyrants installed by Sparta in 404 BCE"; he "admired the Spartan oligarchic model for its stability and discipline", and his prose fragments praise Lycurgus' laws in a work on the Spartan constitution; "A second cousin of Plato" (Grokipedia's kinship terms vary). The Thirty "established an oligarchic government in Athens in late 404 BC." (Wrong choice "That Sparta's strict laws made it the best city".)
+   https://grokipedia.com/page/Critias
+
+F44. QUOTATION. Pericles's funeral oration, Thucydides 2.37 (Crawley): "Our constitution does not copy the laws of neighbouring states; we are rather a pattern to others than imitators ourselves. Its administration favours the many instead of the few; this is why it is called a democracy." And (2.41) "as a city we are the school of Hellas". (Wrong choice "That Athens's democracy was a model for Greece".)
+   https://classics.mit.edu/Thucydides/pelopwar.2.second.html
+
+F45. The Thirty, "installed by the Spartan general Lysander after Sparta's victory in the Peloponnesian War", were to "limit citizenship to 3,000 propertied men"; ancient accounts give "over 1,500 deaths to arbitrary violence and property seizures" (Grokipedia, Thirty Tyrants). Aristotle defines the rule of the few rich (Politics III.8, Jowett): "oligarchy is when men of property have the government in their hands". (Wrong choice "That only men of property should rule the city"; the key is the Seventh Letter's "one and all misgoverned", F6.)
+   https://grokipedia.com/page/Thirty_Tyrants ; https://classics.mit.edu/Aristotle/politics.3.three.html
+
+F46. Diogenes Laertius "flourished" in the "early 3rd century CE"; the Lives is dated "approximately 210-220 CE" (Grokipedia). Plato met Socrates at about twenty, about 408 BC, so Diogenes wrote some 600 years after the story he tells.
+   https://grokipedia.com/page/Diogenes_Laertius
+
+F47. The burning of Protagoras's books (Diogenes Laertius 9.52, F41) is doubted: Grokipedia: "Scholarly analysis questions the trial's historicity", and the story of the flight and the burning "relies solely on late biographical traditions without independent verification." Told only as "a later story, which scholars doubt".
+   https://grokipedia.com/page/Protagoras
+
+F48. Plato and Archytas (SEP, Huffman): Plato sought Archytas out as "an expert in the mathematical sciences, in which Plato had developed a deep interest"; he "undoubtedly learned a considerable amount of mathematics from Archytas". Archytas was "elected general seven consecutive times" and "sent a ship to rescue Plato from the clutches of the tyrant of Syracuse, Dionysius II, in 361"; some scholars have called him "the archetype of Plato's philosopher-king" (Guthrie), though the relationship was "considerably more complicated".
+   https://plato.stanford.edu/entries/archytas/
+
+F49. QUOTATION. Cicero, Tusculan Disputations 5.57 and 5.61-62 (Yonge): "Dionysius exercised his tyranny over the Syracusans thirty-eight years" (so Dionysius I, who ruled 405-367 BC); "Damocles, one of his flatterers," praised his power and wealth, and Dionysius set him in his place at a feast and "ordered a bright sword to be let down from the ceiling, suspended by a single horsehair, so as to hang over the head of that happy man"; Damocles begged to leave, since "now he had no desire to be happy." (Wrong choice "He sat him under a sword hung by one hair": the same ruler's act, done to Damocles, not Plato.)
+   https://www.attalus.org/cicero/tusc5A.html
+
+F50. Plutarch, Dion 5 (Perrin): "Plato set forth that tyrants least of all men had this quality" (manliness, courage), and "the life of the just was blessed, while that of the unjust was wretched"; Dionysius "got exceedingly angry"; Dion "sent him away upon a trireme, which was conveying Pollis the Spartan to Greece" (5.5); "Pollis, therefore, as we are told, carried Plato to Aegina and there sold him" (5.7). Dion 14.7: Dionysius II put Dion "on board a small boat" and "commanded the sailors in it to set him ashore in Italy" (why that choice was NOT used: Plato too was sent off on a ship).
+   https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Dion*.html
+
+F51. QUOTATION. Cicero, On the Nature of the Gods 1.10 (Loeb 1933): "In discussion it is not so much weight of authority as force of argument that should be demanded"; the Pythagoreans "are said to have been accustomed to reply 'He himself said so,' 'he himself' being Pythagoras." In plain words (a wrong choice for the Seventh Letter's flame): understanding comes from taking a great teacher's word for it. The phrase itself is pythagoras-number-and-music's key and is not used.
+   https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/1A*.html
+
+F52. Diogenes Laertius 3.37 (Hicks) hedges the wax tablets: "Some say that Philippus of Opus copied out the Laws, which were left upon waxen tablets." Told as "by an ancient report". Diogenes Laertius 3.18 (Hicks): "He made three voyages to Sicily, the first time to see the island and the craters of Etna" (wrong choice for why he sailed to Dionysius II).
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III

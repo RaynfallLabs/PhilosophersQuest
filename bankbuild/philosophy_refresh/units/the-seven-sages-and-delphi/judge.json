@@ -1,0 +1,97 @@
+{
+ "unit": "the-seven-sages-and-delphi",
+ "questions": {
+  "32df336cb6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem prints 'Know thyself' as one of the two sayings carved at Apollo's temple at Delphi, which is exactly what e6d9337be7 keys; see the medium there.",
+     "fix": "Ask for one of the two without naming 'Know thyself': 'Plato wrote that the Seven Sages of Greece once came together at Apollo's temple at Delphi and carved there, as the first fruits of their wisdom, two sayings that were \"on every tongue.\" Which saying was one of the two?' Keep the four choices and the context."
+    }
+   ]
+  },
+  "586fc30d31": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'That death is nothing for him to fear' is partly true of Socrates himself: in Plato's Apology (29a) he says that fearing death is thinking oneself wise without being so, a lesson in knowing one's own ignorance, and he tells the judges to be of good cheer about death. A student who knows Socrates can defend it, and the context's 'was Epicurus's' hides that (the fact-check marked it uncertain). And 'That he is made of atoms and empty space' says nothing about a self, so a 10-year-old drops it at once, leaving two live choices.",
+     "fix": "Replace the death choice with 'That pleasure is the goal of his life' (Epicurus, Letter to Menoeceus 128, F34), and turn the atoms choice toward the self: 'That his soul is made of tiny atoms' (Democritus, F33). Change the context's last clause to match."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'on Apollo's temple at Delphi' prints e6d9337be7's key.",
+     "fix": "'Socrates once asked a young man named Euthydemus about the old saying \"Know thyself,\" and then explained what it asked of a person. Socrates's student Xenophon told the story. What, Socrates said, does a man who knows himself know?'"
+    }
+   ]
+  },
+  "e63215da33": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "200efb50f7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d299c410b1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f88a4c21f9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says 'in every telling no sage would call himself the wisest, and the prize went to the god'. Not so: Diogenes Laertius (1.29-30) also gives versions in which the cup or tripod ends with Chilon (the fact-check's error), and F19 repeats the overstatement.",
+     "fix": "'... but in the best-known tellings no sage would call himself the wisest, and the prize went to the god Apollo.' Correct F19 the same way."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem tells of a prize for the wisest passed from sage to sage, so 'Threw it into the sea, saying gold brings only war' fits nothing in the pattern and 'Kept it' breaks it; a guesser is left with Athens or the god. 'Golden' is Plutarch's word, not Diogenes Laertius's, in a stem that names Diogenes's telling.",
+     "fix": "Swap the sea choice for a real humble move from another telling: 'Passed it back to Thales, the first sage to hold it' (in Plutarch, Solon 4, it comes back to Thales; the stem pins Diogenes's version, where Solon sends it to Delphi). Write 'a tripod' in the stem, or credit 'golden' to Plutarch."
+    }
+   ]
+  },
+  "c67cba1ead": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8750595bc8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e6d9337be7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Its key is printed in two other stems of this unit: 32df336cb6 says the sages carved 'Know thyself' at Apollo's temple at Delphi, and 586fc30d31 has Socrates ask whether Euthydemus saw 'Know thyself' on Apollo's temple at Delphi. A player who has met either answers this from the other stem, not from knowing where the saying stood (it is also the only temple among the choices).",
+     "fix": "Keep this question (the Socrates mix-up is worth teaching) and take the Delphi and 'Know thyself' pairing out of the other two stems, as worded in their entries: 32df336cb6 asks 'Which saying was one of the two?' without naming 'Know thyself', and 586fc30d31 drops 'on Apollo's temple at Delphi'."
+    }
+   ]
+  },
+  "52d9cca3fc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "Told as plain fact, though Cicero himself hedges ('Bias, I believe') and Seneca gives a like saying to Stilpo; the unit's other sage stories say 'the story goes'.",
+     "fix": "Open 'By a story Cicero told, an enemy army captured the home city of one of the Seven Sages, ...'."
+    }
+   ]
+  },
+  "3266675b50": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Good coverage of the scope: Plato's two Delphic sayings (32df336cb6), Xenophon's meaning of 'Know thyself' (586fc30d31), where it stood and the Socrates mix-up (e6d9337be7), the tripod (f88a4c21f9), Solon and Croesus (200efb50f7), and four sages each with a life tied to a saying or idea (Thales, Pittacus, Bias, Chilon). When and where: d299c410b1 (Athens near civil war about 2,600 years ago, which shaped the shield poem) and 3266675b50 (before the word 'philosopher'; their wisdom was a statesman's). Thales is keyed once (e63215da33) on a fact neither thales-the-first-philosopher nor great-teachers-of-the-same-age asks; Solon carries three questions (Croesus, the shield, the tripod), fair for a scope thinker, and the history keys (the debt slaves, the voyage, Croesus's cry on the pyre) stay in context. One structural leak: 'Know thyself' at Delphi is printed in two stems before e6d9337be7 asks it (fix there). 8750595bc8 and 3266675b50 share two wrong-choice ideas (Homer's long poems, the paid teachers of argument); vary one if convenient. Plato's list of the seven is not asked as such, which is fine. Both fact-check points are folded in (f88a4c21f9 context, 586fc30d31 death choice). 0 high, 3 medium (586fc30d31, f88a4c21f9, e6d9337be7)."
+}

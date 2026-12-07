@@ -123,3 +123,23 @@ F32. Common mix-ups: (a) that Greek philosophy began in Athens (it began in Ioni
 ## Overlap (checked with the overlap brief and data/questions/history.json)
 
 The history bank asks nothing on the Ionian origin of Greek philosophy, Herodotus 1.170, Cicero's "down from the heavens", Analects 18.6, Daodejing 30, the shramanas as such, or Mahavira as the Buddha's contemporary; it keys Laozi's meeting with Confucius ("A dragon", T4), Confucius's wandering ("A ruler who would put his ideas into practice", T3), and Mahavira's white-robed followers (T5): none is keyed here. Within the bank: Thales's water, eclipse, olive presses, pyramid and "first philosopher" (thales-the-first-philosopher), Pythagoras's move to Croton and brotherhood (pythagoras-number-and-music), the Buddha's renunciation (the-buddha-the-awakened-one) and Laozi's archive post, buffalo and named lines 8, 56, 64 (laozi-the-old-master) appear only as setting or wrong choices. The meaning of Analects 18.6 and Daodejing 30 is asked because each line shows what its teacher's warring age led him to say (life fact tied to thought); neither line is in any other unit's scope.
+
+## Added in the revision round (2026-12-07)
+
+F33. SAMOS: Grokipedia: "a Greek island situated in the eastern Aegean Sea", "approximately 1.2 km from the Anatolian coast of Turkey", first settled by "Ionian Greeks"; part of Greece since 1912 (North Aegean region); Pythagoras was born there about 570 BC and later left for Croton. So Ionia was the coast of what is now Turkey AND the islands just off it: Miletus on the coast, Samos by it (key "In Ionia, by the coast of what is now Turkey").
+   https://grokipedia.com/page/Samos
+
+F34. QUOTATION. Mencius 7A26 (Book VII Part I, Jin Xin I, ch. 26; Legge): "The principle of the philosopher Yang was 'Each one for himself.' Though he might have benefited the whole kingdom by plucking out a single hair, he would not have done it." Yang Zhu is "traditionally dated to circa 440-360 BCE" (Grokipedia), the century after Confucius; Grokipedia notes some scholars think Mencius exaggerated his view. In plain words (a wrong choice for Analects 18.6): each man should look to himself and not give a hair for the world.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13 ; https://grokipedia.com/page/Yang_Zhu
+
+F35. THE BRAHMIN PRIESTS' FIRE SACRIFICES: yajna is the "consecration of substances, such as ghee, grains, or herbs, into a sacred fire (Agni) while reciting mantras"; its officiating priests were "exclusively Brahmins by caste" (Grokipedia, Yajna). The shramanas, the Buddha and Mahavira among them, were "repudiating the Vedic sacrificial system (yajña) and the hierarchical authority of Brahmin priests", and lived by "begging alms daily from lay households" (Grokipedia, Śramaṇa).
+   https://grokipedia.com/page/Yajna ; https://grokipedia.com/page/Śramaṇa
+
+F36. THE VEDIC STUDENT: brahmacharya, the student stage, meant "residing with a guru (teacher) to master the Vedas", "memorizing scriptures", with daily "Vedic recitation" (Grokipedia). (Wrong choice "Studying the old hymns with a Brahmin teacher".)
+   https://grokipedia.com/page/Brahmacharya
+
+F37. THE KING'S MINISTER: the Mahaparinibbana Sutta (Digha Nikaya 16, 1.2, Vajira and Story's translation) opens: "And Ajatasattu, the king of Magadha, addressed his chief minister, the brahman Vassakara". A minister at the court of the Buddha's own Magadha (wrong choice "Advising a king as ministers at his court").
+   https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html
+
+F38. THE BUDDHA'S DATES AND THE SEEKERS' WAY: Grokipedia gives the traditional birth "around 563 BCE", with "a traditional long chronology placing it around 563 BCE and a short chronology around 480 BCE" and "some revising dates to 480-400 BCE" (so the newer dates run most of a century later). He is "traditionally recognized as a prince of the Shakya clan", his father Suddhodana "the elected leader (rajan) of the Shakya clan"; leaving home at about 29 "to pursue asceticism", he joined a wider pattern of elites "joining wandering mendicants (shramanas)". Mahavira "renounced his royal life at age 30" (F9).
+   https://grokipedia.com/page/The_Buddha

@@ -1,0 +1,107 @@
+{
+ "unit": "plato-the-athenian",
+ "questions": {
+  "e28acdef8e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice that touches Plato's own life: Socrates was his teacher (the pilot's fact), while the Persian burning, the plague and Macedon's conquest are big events with no tie to him, so any reader who knows who taught Plato picks it. It is also the only two-part choice.",
+     "fix": "Ask what the experience led him to think, which keeps the life fact in the stem and puts its result in the key: 'Plato was born to a noble family in Athens about 428 BC, while his city was fighting a long war against Sparta, and as a young man he meant to help govern it. Then a band of cruel rulers that counted two of his relatives seized the city, and later the restored democracy put Socrates to death. By a letter that comes down under his name, what did Plato decide about the cities of his day?' (That none of them was well governed / That Sparta's strict laws made it the best / That Athens's democracy made it the best / That a great king like Persia's ruled best), each wrong view sourced to men who held it (Critias, Pericles in Thucydides 2.37, Xenophon's Cyropaedia)."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The turn from politics rests on the Seventh Letter, whose authorship is disputed (the facts.md warning); the stem states it as plain fact, unlike 0bea16443c and f1e3ba4cf3.",
+     "fix": "Hedge it in the stem: 'By a letter that comes down under his name ...'."
+    }
+   ]
+  },
+  "81af0af6f2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'a line from Homer' points to poetry, and so to the key, for a reader who knows nothing of the story.",
+     "fix": "...Then he fed something to the fire, calling out an old line with his own name put in: 'Come hither, O fire-god, Plato now has need of thee.' What did he burn? (Homer stays in the context.)"
+    }
+   ]
+  },
+  "85f9194cb4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "959b3fee29": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'He made him drink poison hemlock' is dead: it is Socrates's famous death, and Plato plainly lived on (he went back to Syracuse twice and wrote the Laws in old age), so only three choices stay live.",
+     "fix": "Replace it with a real Syracusan act: 'He put him on a small boat and set him ashore in Italy' (what Dionysius II did to Dion, Plutarch, Dion 14.7, F21)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'a ruler who serves only his own interest is not the best of men unless he is also good' is a tangled reading of Diogenes Laertius 3.18 that a 10-year-old will not parse.",
+     "fix": "...told its ruler, Dionysius I, to his face that a ruler's own gain is not the best aim unless the ruler is also a good man. Or Plutarch's version (Dion 5, F15): 'that tyrants are the least brave of men and only the just are happy'."
+    }
+   ]
+  },
+  "0bea16443c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He hoped to stage his own plays in Sicily' runs against 81af0af6f2's story that he burned his plays to follow Socrates, and 'to grow rich' is easy to strike for a philosopher, so the key is the only motive about his philosophy.",
+     "fix": "Replace the plays with the real reason Diogenes Laertius gives for the FIRST voyage (F14, F42f): 'He wanted to see the island and the craters of Etna', an honest mix-up of the two voyages."
+    }
+   ]
+  },
+  "75be57c142": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9c897feb44": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The saying itself is never tested: Solon, Homer and Pythagoras all died long before Plato was born, so 'born in the time of' fits only Socrates, and Socrates is Plato's teacher, which the pilot owns (not_here: 'his teacher and student'). A reader who knows either fact gets it. Contemporaries cannot replace them, since being born in a contemporary's time would also be true.",
+     "fix": "Replace with a scope fact the unit does not yet ask, tied to his hopes for rulers, e.g. the end of the Sicilian voyages (F22): 'On Plato's last visit to Syracuse the young ruler kept him there against his will, until a friend sent a ship and brought him home. Who sent it?' (Archytas of Tarentum / Dion of Syracuse / Speusippus / Aristotle), the context hedged to the Seventh Letter; or the refuge at Megara with Euclides after Socrates's death (F10). The deathbed thanks can go on the card."
+    }
+   ]
+  },
+  "a9c5c025d9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What did he write happens ...': Plato also wrote 'the tyrant is happiest' and 'the stronger rightly take more' (for Thrasymachus and Callicles, as the context says), so 'he wrote' invites a quibble. It is also the same argument as 75be57c142 (Laws IV 713c leads straight to 715d), and its context states that question's idea ('so he set the law above every ruler').",
+     "fix": "What does the book say happens to any human being who is given supreme power over others? Cut 'and so he set the law above every ruler' from the context, or swap one of the two Laws questions for an unasked scope fact (unit notes)."
+    }
+   ]
+  },
+  "f1e3ba4cf3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'a flame that leaps to it from another' is restated by the key ('shared with a teacher'), the only choice with another person in it; and 'It can never be known for sure by anyone' is dead, since the stem says such understanding is lit in the soul.",
+     "fix": "Replace Pyrrho's line with a live misreading of 'from another': 'It comes from taking a great teacher's word for it' (the Pythagoreans' 'He himself said it', Cicero, On the Nature of the Gods 1.10, as in what-is-philosophy F36), and key 'It grows from long talk and study shared over years', so the choice is between shared study and a master's word."
+    }
+   ]
+  },
+  "5cb40cc2c8": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions: lives 6 / words 2 / ideas 2. When-and-where is met (e28acdef8e: Athens, about 428 BC, the war with Sparta, tied to his turn to philosophy). Quotations match their facts (Diogenes Laertius 3.5, Laws 715d and 713c, Plutarch Marius 46.1, Seventh Letter 328c and 341c-d); the disputed Seventh Letter is hedged in 0bea16443c and f1e3ba4cf3 but not in e28acdef8e's stem. No singular they; no answer keyed twice; nothing near-copies a history stem (the wrestling, the flute-girl and the philosopher-king are left alone), and the pilot's Academy and dialogues are not asked. (1) Syracuse fills four questions (959b3fee29, 0bea16443c, f1e3ba4cf3, and 75be57c142's stem) and the Laws two on one argument (a9c5c025d9, 75be57c142). Unasked scope facts are there to spread it: the refuge at Megara with Euclides after Socrates's death (F10) and the third voyage and Archytas's rescue ship (F22), one of them offered as 9c897feb44's replacement. (2) 75be57c142's context says Xenophon 'wrote a dialogue with a ruler of Syracuse'; it means a dialogue about one (Hiero and the poet Simonides): reword. (3) 'He never married' in the scope is a bare habit and rightly unasked."
+}

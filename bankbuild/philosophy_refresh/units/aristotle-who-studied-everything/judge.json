@@ -1,0 +1,98 @@
+{
+ "unit": "aristotle-who-studied-everything",
+ "questions": {
+  "e0b29d27e6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Socrates, the great questioner of Athens' is dead: a questioner has nothing to do with cutting animals open (and he died fifteen years before Aristotle was born), so only three choices are live. The stem's 'one person in his life' then leans to the only family member, since Hippocrates and Socrates read as outsiders; 'doctor' plus 'in his life' picks the key without the fact.",
+     "fix": "Drop 'in his life' ('Many scholars trace this way of studying bodies back to one person. Who was it?') and replace Socrates with the relative who raised the orphaned boy (F4), so two choices are family and two are famous men: 'His father, doctor to the king of Macedon' / 'His guardian Proxenus, who raised him' / 'Hippocrates, the famous doctor of Cos' / 'Plato, his teacher at the Academy in Athens'. (The rewording of the key also mends the clumsy 'the king of Macedon's doctor'.)"
+    }
+   ]
+  },
+  "ffa8f77d85": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "79814771ca": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "dee1543327": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "730e8f5213": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice with a number and the only one that sounds like a research project ('the constitutions of 158 cities to compare them'); beside 'with his students' it stands out by specificity, and a reader who knows nothing picks it.",
+     "fix": "Take the number out of the choice and teach it in the context: 'Gathered the constitutions of many cities, to compare them' / 'Pictured a perfect city, ruled by philosophers, in a book' / 'Questioned the citizens of Athens about what justice is' / 'Sailed to Crete to study how its cities were governed'. The context can add Aristotle's own aim from Nicomachean Ethics X.9 (1181b, Ross): to study from the collected constitutions 'what sorts of influence preserve and destroy states' (add to facts.md)."
+    }
+   ]
+  },
+  "df09244166": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The opening 'Aristotle wrote books about the earth and its weather, and another' is padding, and it names the book db18d92c40 asks about (the Meteorology), so the two stems echo each other.",
+     "fix": "'Aristotle wrote a book about the sky, called On the Heavens. What did he teach that the stars and planets are made of?'"
+    }
+   ]
+  },
+  "db18d92c40": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4c7889e45f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e03859fd47": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only natural, sense-based answer, so a reader who knows Aristotle only as the observer who trusted the senses (e6124508b0's lesson) picks it without knowing his account of dreams. And 'From a private world that each sleeper enters alone' stretches Heraclitus's fragment (sleepers turn aside each into a world of his own) into a theory of where dreams come from, which Heraclitus did not give.",
+     "fix": "Replace the Heraclitus choice with the other natural theory that Aristotle himself answered: Democritus's images and emanations (On Prophesying by Dreams 2, 464a, Beare): 'From thin images that stream off things into the sleeper'. Add the line to facts.md; Heraclitus can stay in the context."
+    }
+   ]
+  },
+  "e307d8b851": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "'Orator' is never taught (the stem says 'speech-making' and 'speakers'), so a 10-year-old may pass over the Cato choice, which is the strongest lure.",
+     "fix": "Teach the word in the stem: 'Aristotle wrote a whole book on speech-making, the Rhetoric. Which line about speakers, or orators, did he write in it?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Gorgias choice is the only clipped line ('... achieves the most divine works'); the ellipsis makes it look unlike the three whole sentences.",
+     "fix": "Use the whole opening clause of Encomium of Helen 8 without a cut: 'Speech is a powerful lord.'"
+    }
+   ]
+  },
+  "e6124508b0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Plato's 'Knowledge which is acquired under compulsion obtains no hold on the mind' is about forcing lessons on pupils, not about how to find out the truth about nature, so it is dead against the stem's clue and only three choices stay live.",
+     "fix": "Replace it with a real line about finding the truth that runs against Aristotle's trust in observation: Democritus, 'Of a truth we know nothing, for truth is in a well.' (Diogenes Laertius 9.72, Hicks; to be verified and added to facts.md). It pairs with Socrates's 'I neither know nor think that I know' as a lure on the stem's 'no one yet knew', while Heraclitus's eyes line stays the lure on observation."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strong under the 2026-12-07 rule: e0b29d27e6 (the doctor father behind his study of bodies) and ffa8f77d85 (the move to Assos and Lesbos after Plato's death, where his study of sea creatures began) tie the life to the work, and ffa8f77d85 is the when-and-where question (Stagira, Athens, about 2,400 years ago). Aristotle is keyed once (79814771ca); no key repeats the pilot's (his first line of the Metaphysics, the Lyceum) or the history bank's. Three medium (e0b29d27e6, 730e8f5213, e6124508b0), four low. Low, unit-wide: six stems open the same way, 'Aristotle wrote a (whole) book about X, called Y. What did he ...?' (dee1543327, df09244166, db18d92c40, 4c7889e45f, e03859fd47, e307d8b851); vary a few openings, from the question he asked or from a scene. Two scope facts go unasked, both for good reason: the name Peripatetics (Grokipedia's two pages disagree, walking habit or covered walkway, and the history bank keys the walking habit, so a key on the walkway would contradict it; leave it unless the lead rules) and his leaving Athens in 323 BC when Alexander died (history T5 keys the flight with 'sin twice against philosophy'). The Earth-on-water and Earth-on-air lures of db18d92c40 reappear almost word for word in pythagoras-number-and-music acbb5f243e: vary one of the two sets."
+}

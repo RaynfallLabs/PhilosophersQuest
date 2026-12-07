@@ -1,0 +1,95 @@
+{
+ "unit": "thales-the-first-philosopher",
+ "questions": {
+  "c70d7e3e2d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "32332e554d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0b9836a661": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three of the four choices are copied from the pilot three-teachers-of-athens question on Aristotle's first line: 'Man is the measure of all things.', 'You cannot step twice into the same stream.' and that question's own key, 'All men by nature desire to know.' A T1 player who has met it sees one new line and picks it without knowing anything of Thales.",
+     "fix": "Give it a fresh set of real early-Greek lines in the same 'all things' shape, so the player must know which is Thales's: 'All things are full of gods.' / 'All things are an exchange for fire.' (Heraclitus B90, already F10) / 'In everything there is a portion of everything.' (Anaxagoras, Burnet fr. 11; add to facts.md) / keep 'Man is the measure of all things.' (Protagoras) as the one familiar line."
+    }
+   ]
+  },
+  "3ead5652fb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'He travelled to Egypt himself and spent time with its priests' is told as fact, but it is a late report (Diogenes Laertius 1.27) that scholars doubt (F5); the stem hedges only the pyramid.",
+     "fix": "'He is said to have travelled to Egypt and spent time with its priests, and there, the story goes, he found the height of a pyramid without climbing it.'"
+    }
+   ]
+  },
+  "834ad19d16": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem tells the whole moral: a poor man, mocked because his philosophy is 'of no use', makes a fortune on purpose, so 'could grow rich if he wished, but seeks other things' follows from the story itself. Two wrong choices do not fit the story at all (owning nothing clashes with renting every press for profit; fees for teaching play no part in it), which leaves only the 'grow as rich as he can' misreading live, and the key is the only balanced two-part choice ('..., but ...').",
+     "fix": "Put Aristotle's moral in the stem and ask what Thales DID, with four real money-making deeds of philosophers, none touching stars or olives: 'Thales was poor, and people mocked him, saying his philosophy was of no use. Aristotle tells a story of how Thales showed them that a philosopher could easily grow rich if he wished, though his ambition was for other things. What did Thales do, by the story?' Choices: 'Rented every olive press before a great harvest' / 'Bought up all the iron from the mines, then sold it dear' (the man of Sicily, in the same chapter, Politics I.11, 1259a) / 'Charged each pupil a fee of a hundred minas' (Protagoras, Diogenes Laertius 9.52) / 'Sold his three books to a rich buyer for a great sum' (Philolaus, Diogenes Laertius 8.15). The stars and the harvest go to the context. This also meets the fact-check's call to tell it as Aristotle's story."
+    }
+   ]
+  },
+  "45bf51c066": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice with water in it, and c70d7e3e2d keys water as Thales's one stuff, so anyone who knows that one fact picks it without knowing his account of earthquakes. With 9ae06f641e, the unit has three questions that fall to 'Thales = water'.",
+     "fix": "Make two of the wrong choices water-based too, from real ancient accounts, so the player must know the floating earth: 'Water floods the hollows under the ground and pushes on their walls' (Democritus, Seneca, Natural Questions VI.20; add to facts.md) / 'Rain soaks the earth until pieces break off and fall' (Anaximenes: the earth breaks up when it grows wet or dry, Meteorology II.7, F13) / keep Aristotle's 'Winds shut up under the ground struggle to get out'."
+    }
+   ]
+  },
+  "ffe9d9c502": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "985e8c840b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Teach that the Earth is round like a ball, not flat' is copied word for word from the pilot three-teachers-of-athens choices, and 'Turn philosophy from the stars to how people should live' restates that pilot's key; a T1 player who met it finds the key as the one unfamiliar line once the two known 'firsts' (Socrates's, Pythagoras's) are struck.",
+     "fix": "Keep the two other units' 'firsts' (a fair test) and replace the round Earth with another real early-Greek first: 'Draw a map of all the lands and seas' (Anaximander, the first to draw the outline of land and sea, Diogenes Laertius 2.2; add to facts.md)."
+    }
+   ]
+  },
+  "254e2fde84": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "The Little Bear is outside the unit's scope and a fact no 5th grader meets (a line of Callimachus quoted by Diogenes Laertius), while the scope's own magnet fact ('the magnet has a soul because it moves iron', On the Soul 405a, F15) is never asked. And a child who knows that sailors steer by the North Star, at the end of the Little Dipper's handle, can answer with no knowledge of Thales; 'the Little Bear' is not glossed as the Little Dipper either.",
+     "fix": "Replace it with the magnet, tied to his thought: 'Thales saw that a lodestone, a magnet stone, can move iron, though it is only a stone. What did he conclude, by Aristotle's report?' Key: 'That the stone has a soul, since it can move things'. Wrong choices from real ancient accounts of the magnet, each sourced in facts.md: 'That tiny streams flow from it into the pores of the iron' (Empedocles, reported by Alexander of Aphrodisias) / 'That it does not pull at all; air pushed around it drives the iron' (Plato, Timaeus 80c) / 'That its atoms clear away the air, and the iron rushes into the gap' (Lucretius VI). If the Little Bear is kept instead, write 'the Little Bear (the Little Dipper)'."
+    }
+   ]
+  },
+  "9ae06f641e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "As in 45bf51c066, the key is the only choice about water: the three wrong choices are reasons for other men's stuffs (air, fire, number), so the question falls to c70d7e3e2d's fact and never tests its own, Aristotle's guess about why Thales chose water.",
+     "fix": "Make every choice a reason someone gave for WATER: the key (Metaphysics I.3, 983b) / 'He learned it from the Egyptians, as Homer had' (Plutarch, On Isis and Osiris 34) / 'Water can be ice, liquid or mist, so it can become anything' (the common modern guess; source it, or drop it) / one more sourced reason. Avoid the Ocean-and-Tethys line (Aristotle mentions it in the same passage, so it could be defended) and the earth resting on water (Aristotle gives it as a result, not a reason). If three sourced water-reasons cannot be found, recast the question."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three questions fall to the one fact 'Thales = water': c70d7e3e2d keys it, and in 45bf51c066 and 9ae06f641e the key is the only water choice; fix those two so each tests its own fact. The scope's magnet ('the magnet has a soul because it moves iron') goes unasked while the Little Bear, outside the scope, is asked (254e2fde84): swap them. 0b9836a661 recycles the pilot's stock lines. The when-and-where question is 3ead5652fb (Miletus, a port trading with Egypt, about 2,600 years ago, tied to his geometry), good once its Egypt journey is hedged. 'About 2,600 years ago' here and 'about 2,500 years ago' in great-teachers-of-the-same-age (the age of Thales, Confucius and the Buddha together) are both fair; the card should say Thales was the earliest of them. Neither of great-teachers' Thales keys (Ionia; the council at Teos) is repeated, and Thales is keyed once (32332e554d). Five medium (0b9836a661, 834ad19d16, 45bf51c066, 254e2fde84, 9ae06f641e), two low (3ead5652fb, 985e8c840b)."
+}

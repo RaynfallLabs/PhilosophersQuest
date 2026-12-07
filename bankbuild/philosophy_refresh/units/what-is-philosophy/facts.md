@@ -156,3 +156,17 @@ F40. (a) Thales is "the first philosopher" in Aristotle's account, but the old s
 ## Overlap with the other banks (checked with bankbuild.philosophy_refresh.overlap)
 
 The history bank asks five Pythagoras questions (the new follower's silence, the expulsion tombstone, the bean field, the golden thigh, Plimpton 322) and the rope-stretchers' right angle; none is asked here. History T4 keys the Rigveda's Hymn of Creation, so this unit takes India's question from the Nyaya school instead. History T3 and T5 ask Cicero and Archimedes's tomb (*Tusculan Disputations* 5.64-66), not 5.8-10. This unit keys facts no other bank asks: who first called himself a philosopher, why, the festival of life, philosophy beginning in wonder, Socrates bringing philosophy down from the heavens, three branches tied to real thinkers' questions (Greece, China, India), Confucius on knowledge, Aristotle's truth above friends, Aristotle's flutes and Socrates's guide in the *Crito*.
+
+## Added in the revision round (2026-12-07)
+
+F41. Heraclitus of Ephesus, an Ionian Greek city on the coast of Asia Minor: Grokipedia gives his floruit as "fl. c. 500 BCE", placed by Apollodorus in the 69th Olympiad (504-501 BC), "which implies a lifespan of roughly c. 540-480 BCE"; he "was a native of Ephesus". So he was a younger man than Pythagoras (born about 570 BC), of the next generation, and a real Greek of about 2,500 years ago (wrong choice in the Leon question).
+   https://grokipedia.com/page/Heraclitus
+
+F42. Ethics: Grokipedia: "Ethics, also termed moral philosophy, constitutes the branch of philosophy dedicated to the systematic examination of moral values, principles, and norms that differentiate right from wrong conduct and good from bad character"; it asks "what individuals and communities ought to do"; the Greek ēthos means "character, disposition, or habitual conduct". In plain words: ethics asks how a person should live and what is right and wrong.
+   https://grokipedia.com/page/Ethics
+
+F43. QUOTATION. Aristotle, Politics III.9 (Jowett), the oligarchs' rule of fair shares: "if men met and associated out of regard to wealth only, their share in the state would be proportioned to their property, and the oligarchical doctrine would then seem to carry the day." In plain words: the rich claimed shares to match what they had paid in (wrong choice "Those who paid the most toward them"). Politics III.12 (same translation) for the flutes: "When a number of flute players are equal in their art, there is no reason why those of them who are better born should have better flutes given to them ... the superior instrument should be reserved for him who is the superior artist."
+   https://classics.mit.edu/Aristotle/politics.3.three.html
+
+F44. QUOTATION. Aristotle, Politics VI.2 (Jowett), the democrats' rules: "The basis of a democratic state is liberty"; "One principle of liberty is for all to rule and be ruled in turn"; and "the appointment to all offices, or to all but those which require experience and skill, should be made by lot." (Wrong choices "Every player in the city, taking turns" and "Whoever wins them by drawing lots"; with F39.) The rule of the flutes (F38) is Aristotle's own answer, not these.
+   https://classics.mit.edu/Aristotle/politics.6.six.html

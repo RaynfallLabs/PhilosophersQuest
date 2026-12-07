@@ -1,0 +1,409 @@
+{
+ "unit": "great-teachers-of-the-same-age",
+ "questions": {
+  "8fa6fdc2f8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Thales, Confucius and the Buddha lived about 2,500 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thales_of_Miletus",
+     "note": "Thales c. 624-546 BC; Confucius trad. 551-479 BC (plato.stanford.edu/entries/confucius/); the Buddha trad. born c. 563 BC (grokipedia.com/page/The_Buddha). All about 2,500-2,600 years ago."
+    },
+    {
+     "claim": "Stem: they never heard of one another, and taught at nearly the same time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Axial_Age",
+     "note": "Wikipedia: 'a striking parallel development, without any obvious admixture between these disparate cultures'. No record links them."
+    },
+    {
+     "claim": "Wrong choices 500, 1,500 and 5,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "None fits any of the three."
+    },
+    {
+     "claim": "Context: Thales taught in Miletus about 600 BC; Confucius 551-479 BC",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/confucius/",
+     "note": "SEP: 'trad. 551-479 BCE'."
+    },
+    {
+     "claim": "Context: the Buddha in the same years by the old dates, 'many scholars now put him a few decades later'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/The_Buddha",
+     "note": "Grokipedia: traditional birth about 563 BC, 'with some revising dates to 480-400 BCE', which is about eighty years later; scholarly estimates run into the 4th century BC. 'A few decades' understates it. Fix: 'many scholars now put him most of a century later'. The key (about 2,500 years) still holds."
+    },
+    {
+     "claim": "Context: Columbus about 530 years ago; Rome's western empire fell about 1,550 years ago; first writing in Sumer about 5,200 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuneiform",
+     "note": "1492 (534 years), 476 (1,550 years), cuneiform at Uruk about 3200 BC (about 5,200 years)."
+    }
+   ]
+  },
+  "d9404ebfea": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Thales, then Pythagoras, then Socrates",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pre-Socratic_philosophy",
+     "note": "Thales c. 624-546 BC; Pythagoras born c. 570 BC on Samos; Socrates born c. 470/469 BC (plato.stanford.edu/entries/socrates/)."
+    },
+    {
+     "claim": "Wrong choices: the three other orders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pre-Socratic_philosophy",
+     "note": "All wrong."
+    },
+    {
+     "claim": "Stem: in Metaphysics I Aristotle told the earlier Greek thinkers 'in the order they lived'",
+     "result": "error",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Aristotle's survey (Met. I.3-7) is arranged by the causes each thinker recognised, not strictly by date, and his own text says so twice: Anaxagoras, 'though older than Empedocles, was later in his philosophical activity' (I.3), and the Pythagoreans come after the atomists as 'Contemporaneously with these philosophers and before them, the so-called Pythagoreans' (I.5). Fix: 'In the first book of his Metaphysics, Aristotle looked back over the Greek thinkers who came before him, from Thales on, showing how each took up and changed the questions of earlier ones. In what order did Socrates, Thales and Pythagoras live?'"
+    },
+    {
+     "claim": "Context: Aristotle called Thales the founder of this kind of philosophy; the Pythagoreans the first to take up mathematics; Socrates turned to ethics and left nature aside",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Ross: 'Thales, the founder of this type of philosophy' (I.3); 'the so-called Pythagoreans, who were the first to take up mathematics' (I.5); 'Socrates, however, was busying himself about ethical matters and neglecting the world of nature as a whole' (I.6)."
+    },
+    {
+     "claim": "Context: Thales in Miletus about 600 BC; Pythagoras born on Samos about 570 BC; Socrates born in Athens about 470 BC",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/pythagoras/",
+     "note": "SEP: Pythagoras 'ca. 570 to ca. 490 BCE'."
+    }
+   ]
+  },
+  "7a19b2f9d7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: Cicero, Socrates 'brought down philosophy from the heavens, placed it in cities, introduced it into families' (Tusculan Disputations 5.10, Yonge)",
+     "result": "ok",
+     "source": "https://www.attalus.org/cicero/tusc5A.html",
+     "note": "Exact Yonge wording; the sentence goes on 'and obliged it to examine into life and morals, and good and evil'."
+    },
+    {
+     "claim": "Key: he turned philosophy from the sky to how to live",
+     "result": "ok",
+     "source": "https://www.attalus.org/cicero/tusc5A.html",
+     "note": "Cicero: before Socrates 'numbers and motions, and the beginning and end of all things, were the subjects of the ancient philosophy'."
+    },
+    {
+     "claim": "Wrong choice 'the sun is a stone, not a god': Anaxagoras's claim, which Socrates's accusers pinned on him",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": "Apology 26d: Meletus says Socrates says 'the sun is stone, and the moon earth'; Socrates: 'Friend Meletus, you think that you are accusing Anaxagoras'. Socrates also says 'I have nothing to do with these studies'."
+    },
+    {
+     "claim": "Wrong choice 'the planets make music as they move': a Pythagorean idea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Musica_universalis",
+     "note": "Grokipedia: the planets 'generate inaudible tones' (Pythagorean origins)."
+    },
+    {
+     "claim": "Wrong choice 'one stuff makes up all of nature': the Milesians, from Thales",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pre-Socratic_philosophy",
+     "note": "'water for Thales, the boundless apeiron for Anaximander, and air for Anaximenes'."
+    },
+    {
+     "claim": "Context: written about 45 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tusculanae_Disputationes",
+     "note": "'largely agreed that Cicero wrote the Tusculan Disputations in the summer and/or autumn of 45 BC'."
+    }
+   ]
+  },
+  "35368d2b81": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Thales and Pythagoras grew up in rich Greek trading ports that brought learning from Egypt and Babylon; Greek philosophy began there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pre-Socratic_philosophy",
+     "note": "Grokipedia: 'Pre-Socratic philosophy originated in Ionia'; 'trade routes facilitated the transmission of knowledge from regions like Babylonia and Egypt'; Miletus, Ephesus and Samos 'thrived as prosperous ports, where affluent merchant classes supported intellectual pursuits'."
+    },
+    {
+     "claim": "Key: 'In Ionia, on the coast of what is now Turkey'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Mycale_Strait",
+     "note": "Right for Thales's Miletus, but Pythagoras's Samos is an island, today part of Greece (North Aegean region), lying off the Turkish coast across the 1.6 km Mycale Strait. The context already says 'the coast of what is now Turkey and its islands'. Fix the key: 'In Ionia, on and off the coast of what is now Turkey'."
+    },
+    {
+     "claim": "Wrong choices: Attica; southern Italy; northern Greece near Macedon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pre-Socratic_philosophy",
+     "note": "Philosophy spread to Magna Graecia and Athens only later; Pythagoras moved to Croton as a grown man (about 40, SEP), so 'grew up' excludes southern Italy."
+    },
+    {
+     "claim": "Context: later spread west to southern Italy (where Pythagoras moved) and to Athens; Aristotle came from Stagira in northern Greece",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/aristotle/",
+     "note": "SEP: 'Born in 384 B.C.E. in the Macedonian region of northeastern Greece in the small city of Stagira'."
+    }
+   ]
+  },
+  "9e528e6e31": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Confucius lived while the Zhou kings' power faded and the states fought",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/confucius/",
+     "note": "SEP: 'the influence of the Zhou polity was declining', regional domains becoming independent states."
+    },
+    {
+     "claim": "Quotation: 'If right principles prevailed through the empire, there would be no use for me to change its state.' (Analects 18.6, Legge)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/4094/4094-h/4094-h.htm",
+     "note": "Exact Legge wording."
+    },
+    {
+     "claim": "Key: the world had lost the right way, so he must work to set it right",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/4094/4094-h/4094-h.htm",
+     "note": "Said in reply to the hermit Chieh-ni's 'had you not better follow those who have withdrawn from the world altogether?', after 'It is impossible to associate with birds and beasts'."
+    },
+    {
+     "claim": "Wrong choice 'best to leave it' is the hermits' view, not his",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/4094/4094-h/4094-h.htm",
+     "note": "Chieh-ni: 'Disorder, like a swelling flood, spreads over the whole empire, and who is he that will change its state for you?'"
+    },
+    {
+     "claim": "Wrong choice 'forces nothing and lets things take their own course' is the Daodejing's",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+     "note": "Legge ch. 57: 'I will do nothing (of purpose), and the people will be transformed of themselves'; ch. 37 likewise."
+    },
+    {
+     "claim": "Wrong choice 'care for strangers as much as for kin' is Mozi's; context: Mozi born about when Confucius died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mozi",
+     "note": "Grokipedia: jian ai, 'extending care and benefit to all individuals without distinctions of kinship'; 'traditionally born around 470 BCE' (Confucius died 479)."
+    }
+   ]
+  },
+  "13bd52fbcd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Buddhist scriptures name Mahavira (Nigantha Nataputta), argue against his teaching and tell of debates with his followers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samaññaphala_Sutta",
+     "note": "Nigantha Nataputta is 'the Pali Canon's appellation for the Jain's seminal leader, Mahavira'. In MN 56 (dhammatalks.org/suttas/MN/MN56.html) his followers Digha Tapassi and Upali debate the Buddha himself; 'the Buddha's' in the stem reads fine as the Buddha's side."
+    },
+    {
+     "claim": "Key: he taught at the same time and in the same kingdoms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mahavira",
+     "note": "The Buddha was 'a (slightly later) contemporary of Mahavira'; both lived 'during the reigns of the kings Bimbisara and Ajatashatru of Magadha'."
+    },
+    {
+     "claim": "Wrong choice 'taught the young Buddha': his teachers were Alara Kalama and Uddaka Ramaputta",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Buddha",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'the Buddha's monk who broke away': that was Devadatta",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Devadatta",
+     "note": "'a first cousin of Siddhartha Gautama' and 'an ordained monk'; led about 500 monks to Gayasisa."
+    },
+    {
+     "claim": "Wrong choice 'began two hundred years after the Buddha'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mahavira",
+     "note": "False on every chronology."
+    },
+    {
+     "claim": "Context: both taught on the Ganges plain in Magadha and nearby lands, under Bimbisara and Ajatashatru",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Buddha",
+     "note": "The Buddha taught mainly in Magadha and Kosala; Bimbisara gave the Bamboo Grove."
+    }
+   ]
+  },
+  "198d90ed7e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: both left home to wander as homeless seekers (the shramana way), a common life in northern India then",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Śramaṇa",
+     "note": "'ancient Indian wandering ascetics who renounced domestic life and material pursuits'; arose around the 6th century BC in Greater Magadha; 'directly birthed enduring religions such as Jainism' and Buddhism. The Buddha's Great Renunciation at about 29 (grokipedia.com/page/The_Buddha); Mahavira left royal life at about 30 (en.wikipedia.org/wiki/Mahavira)."
+    },
+    {
+     "claim": "Wrong choice 'teaching rich young men to speak, for a fee': the Greek sophists",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sophist",
+     "note": "'itinerant professional teachers ... who flourished in ancient Greece', teaching public speaking for a fee."
+    },
+    {
+     "claim": "Wrong choice 'serving a ruler as adviser at court': what Confucius sought",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/confucius/",
+     "note": "Sima Qian: he travelled 'in search of an incorrupt ruler'. Neither the Buddha nor Mahavira was a court adviser."
+    },
+    {
+     "claim": "Wrong choice 'questioning people in the city marketplace': Socrates",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": "Apology 17c: his way of speaking was heard 'in the agora, and at the tables of the money-changers'."
+    },
+    {
+     "claim": "Context: they sought freedom from suffering and rebirth; their followers became Buddhists and Jains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Śramaṇa",
+     "note": "Goal: to 'transcend the cycle of rebirth (samsara) and attain ultimate release (moksha)'."
+    }
+   ]
+  },
+  "0f99a13865": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: by Chinese tradition Laozi was an older contemporary of Confucius",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: in Sima Qian's Shiji Laozi kept the archives at the Zhou court and Confucius consulted him on ritual; 'This establishes the traditional claim that Laozi was a senior contemporary of Confucius.' The stem frames it as tradition ('said to be')."
+    },
+    {
+     "claim": "Wrong choices Mencius, Mozi, Han Feizi: all later than Confucius",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mencius",
+     "note": "Mencius c. 372-289 BC (Grokipedia); Mozi c. 470-391 BC (grokipedia.com/page/Mozi); Han Fei c. 280-233 BC (grokipedia.com/page/Han_Fei)."
+    },
+    {
+     "claim": "Context: Sima Qian, about 100 BC, made Laozi keeper of the royal archives of Zhou whom Confucius asked about ceremonies; many scholars doubt he was one real man",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: 'According to some modern scholars, however, Laozi is entirely legendary; there was never a historical Laozi.'"
+    },
+    {
+     "claim": "Context: Mozi born about when Confucius died, Mencius about a century after that, Han Feizi later still",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mozi",
+     "note": "Mozi 'traditionally born around 470 BCE'; Confucius died 479; Mencius born c. 372."
+    }
+   ]
+  },
+  "04c8ffe6cd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Socrates, born about ten years after Confucius died",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/socrates/",
+     "note": "SEP: Socrates '469-399 B.C.E.'; Confucius died 479 BC (plato.stanford.edu/entries/confucius/): about ten years."
+    },
+    {
+     "claim": "Stem: spent his life talking with young men about how to be good",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/socrates/",
+     "note": "SEP: 'youths of the city kept company with him'; he questioned people 'about what matters most, e.g., courage, love, reverence, moderation'."
+    },
+    {
+     "claim": "Wrong choices Pythagoras (born c. 570 BC), Plato (born c. 428/427 BC), Aristotle (born 384 BC)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/pythagoras/",
+     "note": "None born about 469 BC."
+    },
+    {
+     "claim": "Context: Pythagoras born about a century before Socrates; Plato Socrates's student; Aristotle Plato's",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/aristotle/",
+     "note": "Aristotle studied in Plato's Academy until 347 (SEP)."
+    }
+   ]
+  },
+  "9476e45a21": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Thales advised the Ionians to have one seat of government at Teos, the centre of Ionia (Herodotus 1.170)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2707/2707-h/2707-h.htm",
+     "note": "Macaulay: 'a good counsel too was given before the ruin of Ionia by Thales a man of Miletos'; 'to have one single seat of government'; 'at Teos (for Teos, he said, was in the centre of Ionia)'; the other cities 'accounted just as if they were demes'."
+    },
+    {
+     "claim": "Wrong choices Solon, Pythagoras, Socrates",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Solon",
+     "note": "Herodotus credits the Teos plan to Thales alone (the other counsel in 1.170 is Bias of Priene's)."
+    },
+    {
+     "claim": "Context: they did not take the advice; Persia conquered Ionia after 546 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thales_of_Miletus",
+     "note": "Grokipedia: 'the proposal was ultimately rejected'; after Cyrus took Lydia in 546 BC the Ionian cities came under Persian rule."
+    },
+    {
+     "claim": "Context: Solon had died by then",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Solon",
+     "note": "Solon c. 630-c. 560 BC."
+    },
+    {
+     "claim": "Context: Pythagoras was still a young man on Samos; Socrates not yet born",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/pythagoras/",
+     "note": "Born ca. 570 BC, he was about 24 in 546 and left Samos for Croton at about forty (ca. 530 BC). Late legends send him to Egypt in his youth, so 'still a young man of Samos' would be safer, but it is not wrong."
+    }
+   ]
+  },
+  "5f9675c36e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Daodejing, the book tradition gives to Laozi, took its final shape in an age of war between China's states",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: 'By the middle of the third century B.C.E., the Laozi probably had reached a relatively stable form', inside the Warring States period (475-221 BC, grokipedia.com/page/Han_Fei)."
+    },
+    {
+     "claim": "Quotation: 'Wherever a host is stationed, briars and thorns spring up' (ch. 30, Legge)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+     "note": "Exact Legge wording; the next line is 'In the sequence of great armies there are sure to be bad years.'"
+    },
+    {
+     "claim": "Key: war leaves ruin behind it, long after the fighting",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'the best general wins without having to fight': Sun Tzu, Art of War III.2",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/17405/pg17405.txt",
+     "note": "Giles: 'supreme excellence consists in breaking the enemy's resistance without fighting.' Daodejing ch. 68 holds a kindred thought ('He ne'er contends, / And therein is his might', Legge), but the question asks what the ch. 30 line means, so the choice stays wrong."
+    },
+    {
+     "claim": "Wrong choice 'war is the father and king of all things': Heraclitus B53",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Heraclitus",
+     "note": "'War is father of all and king of all; some it produced as gods, some as men...'"
+    },
+    {
+     "claim": "Wrong choice 'hardship makes a person strong for great tasks': Mencius 6B.15",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12",
+     "note": "Legge (Gaozi II): 'when Heaven is about to confer a great office on any man, it first exercises his mind with suffering, and his sinews and bones with toil'."
+    },
+    {
+     "claim": "Context: ch. 30 says a wise adviser does not rule by force of arms",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+     "note": "Legge: 'He who would assist a lord of men in harmony with the Tao will not assert his mastery in the kingdom by force of arms.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 2 errors, 1 uncertain. Every quotation matches its primary text: Cicero Tusc. 5.10 (Yonge), Apology 17c, 26d (Jowett), Metaphysics I.3, I.5, I.6 (Ross), Analects 18.6 (Legge), Daodejing 30, 37, 57 (Legge), Herodotus 1.170 (Macaulay), Art of War III.2 (Giles), Heraclitus B53, Mencius 6B.15 (Legge). Errors: (1) d9404ebfea, Aristotle did not set out his predecessors in the order they lived (he says Anaxagoras was older than Empedocles but later in his work, and puts the Pythagoreans after the atomists); (2) 35368d2b81, the key puts Samos on the coast of Turkey; it is a Greek island off it: on and off the coast. Uncertain: 8fa6fdc2f8, the revised dates for the Buddha are about eighty years later, not a few decades. Overlap for the lead (not a fact error): 7a19b2f9d7 keys the meaning of Cicero's down from the heavens line, which the pilot three-teachers-of-athens already keys as Ask how to live, instead of studying the stars (listed in this brief as the pilot's fact); what-is-philosophy 4b6ca8d71a also leans on it. One of the two new ones should go or change its fact."
+}

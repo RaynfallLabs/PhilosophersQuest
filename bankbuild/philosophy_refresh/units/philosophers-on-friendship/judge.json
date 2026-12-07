@@ -1,0 +1,105 @@
+{
+ "unit": "philosophers-on-friendship",
+ "questions": {
+  "c5f8ef4115": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The words were an old Greek proverb that Aristotle himself lists among the sayings about friends (Nicomachean Ethics IX.8, 'a single soul', F7); the context gives only Diogenes Laertius's report.",
+     "fix": "Add to the context: 'Aristotle himself listed \"a single soul\" among the old sayings about friends.'"
+    }
+   ]
+  },
+  "8a4dc24fd0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key shares 'together' with the proverb in the stem ('eaten salt together' / 'spent together'), and two wrong choices (Zengzi's daily self-check, Thales's 'remember friends near or far') have nothing to do with eating salt, so only the key and the meal choice are live. Both of those choices are reused elsewhere in the unit (112e102ecf, 1037c8c5ce).",
+     "fix": "Key: 'Real friendship takes a long time to grow'. Make all four readings of a saying about eating together: keep 'A meal without a friend is fit only for a wild beast' (Epicurus, via Seneca); add 'Friends should never break the bread they share' (Pythagoras: do not break bread, for friends once met over one loaf, Diogenes Laertius 8.35) and 'Whoever has shared a man's table must never harm him' (the Greek law of guest-friendship, xenia; source it). Add both to facts.md."
+    }
+   ]
+  },
+  "9b8cd3ba8a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f25cf64b04": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "112e102ecf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'when Rome was torn by the ambitions of great men and the friends who followed them' states the problem the key answers (friends led into wrong by the men they follow). Of the wrong choices only Aristotle's touches it; Zengzi's daily check reads as loyalty, and Pythagoras's shared goods is off the point (and already told in f25cf64b04's stem). Zengzi's line is also 8a4dc24fd0's wrong choice.",
+     "fix": "Trim to 'when Rome was torn by the ambitions of great men' and make the wrong choices other real answers to a city torn by faction: 'Do good to friends and harm to enemies' (Polemarchus in Plato's Republic I, 332d) and 'Keep out of public life, and live quietly among friends' (Epicurus's 'live unnoticed'; source it), keeping Aristotle's reported golden-rule answer. Add both to facts.md."
+    }
+   ]
+  },
+  "9399e4306a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "112e102ecf's stem says Cicero wrote 'his book On Friendship', so 'one Roman writer ... in a book about friendship' is answered by that stem; and among a general and two poets, Cicero is the one Roman who wrote philosophy. The idea itself (only good men can be true friends) is never tested.",
+     "fix": "Name Cicero and ask the idea, with other thinkers' real views of who can be friends: 'In his book On Friendship, Cicero wrote about who can be true friends. What did he say?' Key 'Only good men can be true friends'; wrong: 'Even bad men can be friends, for pleasure or for use' (Aristotle, NE VIII.4, F12) / 'Friendship begins because people need one another' (Epicurus, Diogenes Laertius 10.120, F16; Cicero rejects it, On Friendship 26-32) / 'Have no friends who are not equal to yourself' (Confucius, Analects 1.8, F25)."
+    }
+   ]
+  },
+  "5e21aac586": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1037c8c5ce": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a3f672b73e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "98cef21622's stem tells the same friendship with the names (Montaigne and La Boétie, judges in Bordeaux, La Boétie dead at 32), so 'a writer of the 1500s who lost his dearest friend, a young judge' is answered by it. Also, no one asked Montaigne: he wrote that if anyone pressed him for a reason, he could answer only so.",
+     "fix": "Name Montaigne and test the line's meaning: 'Michel de Montaigne wrote that if anyone pressed him to say why he had loved his friend Étienne de La Boétie, he could answer only, \"Because it was he, because it was I.\" What did he mean?' Key 'Their friendship had no reason beyond who the two of them were'; wrong, other real grounds of friendship: 'Each loved the goodness he saw in the other' (Cicero: virtue makes and keeps friendship, On Friendship 100, F19-F20) / 'Each needed the other to live safely' (Epicurus, Principal Doctrines 28, F14) / 'They wanted the same things and disliked the same things' (Sallust, Catiline 20.4, 'idem velle atque idem nolle'; source it). Then drop his line from 832704a42b's choices."
+    }
+   ]
+  },
+  "98cef21622": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice on the people's side: Machiavelli's fear, James VI's God-given kingship and Bodin's undivided power all favour the ruler, so a child who guesses that a beloved friend's essay argued for freedom gets it.",
+     "fix": "Replace James VI and Bodin with real freedom-side views that are not La Boétie's: 'The people may take up arms and kill a tyrant' (Juan de Mariana, On the King, 1599; F41(j) already names this misreading) and 'A king must keep the laws, or the people's leaders may resist him' (Vindiciae contra tyrannos, 1579). Keep Machiavelli. Source both in facts.md."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The essay's thesis lies outside the unit's scope (which names only the friendship and 'because it was he') and is a political idea of the T3-T4 kind; at 61 words and three names the stem is the unit's heaviest for a 10-year-old.",
+     "fix": "Keep it only if the lead wants La Boétie's idea at T1; otherwise give the slot to a friendship fact of the scope, e.g. Cicero setting his book as Laelius's talk about his dead friend Scipio."
+    }
+   ]
+  },
+  "832704a42b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices are struck by the unit's own questions: 'Because it was he, because it was I.' is a3f672b73e's key (and half the length of the others), and the lion-or-wolf dinner is told in 9b8cd3ba8a's context and is 8a4dc24fd0's wrong choice. Only Confucius's three friendships stays live.",
+     "fix": "Replace both with real friendship lines used nowhere else in the unit, of like length: 'When friendship is settled, you must trust; before friendship is formed, you must pass judgment.' (Seneca, Moral Letters 3.2, F35) and 'Friendship adds a brighter radiance to prosperity and lessens the burden of adversity.' (Cicero, On Friendship 22, F20, cut at 'adversity')."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A good spread of the scope's voices (Aristotle, Epicurus, Cicero, Confucius, Montaigne), with when and where in f25cf64b04 (Epicurus's Garden in Athens, about 2,300 years ago), 112e102ecf (Cicero's Rome in the year of Caesar's murder) and the Montaigne pair (the 1500s, Bordeaux). The unit's chief weakness is recycling within itself, so a player who has met one question strikes choices in another by memory: Epicurus's lion-or-wolf dinner (8a4dc24fd0 choice, 9b8cd3ba8a context, 832704a42b choice), Zengzi's daily check (8a4dc24fd0, 112e102ecf), Thales's 'remember friends' (8a4dc24fd0, 1037c8c5ce), Pythagoras's common store (f25cf64b04 stem, 112e102ecf choice), Montaigne's line (a3f672b73e key, 832704a42b choice); and two stems give away other questions' keys (112e102ecf names Cicero's book for 9399e4306a; 98cef21622 tells the Montaigne and La Boétie friendship for a3f672b73e). After the fixes, no line should appear in more than one question's choices. Aristotle carries three questions (c5f8ef4115, 8a4dc24fd0, 832704a42b), the others two each: acceptable. Leaving 'another self' to the context (Zeno and Cicero said it too) is the right call. No question repeats a key of three-teachers-of-athens, what-is-philosophy (Aristotle's 'truth above friends' unused) or pythagoras-number-and-music. 98cef21622 reaches beyond the scope into La Boétie's politics. 0 high, 6 medium (8a4dc24fd0, 112e102ecf, 9399e4306a, a3f672b73e, 98cef21622, 832704a42b)."
+}

@@ -1,0 +1,88 @@
+{
+ "unit": "pythagoras-number-and-music",
+ "questions": {
+  "d479c8c10b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "medium",
+     "what": "'Plato wrote that Pythagoras was loved above all for one thing he left behind' is not what the fact sheet's source says: Jowett's Republic 600a-b (F11) has Pythagoras 'so greatly beloved for his wisdom' and his followers 'celebrated for the order which was named after him', and the context quotes that very line, so stem and context disagree. (Shorey's 'especially honored for this', that is for handing down a way of life, would support the stem, but F11 records Jowett.)",
+     "fix": "Keep to Jowett: '... More than a century later, Plato wrote that Pythagoras had left behind something that still made his followers famous in Plato's own day. What was it?' Or record Shorey's 600a-b in facts.md and quote it in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Born ... about 2,500 years ago': born about 570 BC is about 2,600 years ago. 'About 2,500 years ago' fits his life (what-is-philosophy and great-teachers-of-the-same-age use it for when he lived), not his birth.",
+     "fix": "'Pythagoras lived about 2,500 years ago. He was born on the Greek island of Samos, and when a tyrant seized power there, he sailed west to Croton ...'"
+    }
+   ]
+  },
+  "13681cdda6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e9a5ff13e4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0568142bc3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "256ff8e2be": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key says 'the piper', but the stem never mentions a piper, so the definite article hints that music was already in the scene; and the key is the only musical cure, so a reader who knows only that Pythagoras is linked with music picks it.",
+     "fix": "'He had a piper play a slow, steady tune'. The context keeps the full story (a wild Phrygian tune had stirred the youth; Pythagoras had it changed for a slow one). If a sourced musical calming told of another man can be found that does not echo Pythagoras's own lyre cures (Porphyry 30), use it in place of the alphabet."
+    }
+   ]
+  },
+  "eb9f5f83bb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a95568c206": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "acbb5f243e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context's 'Anaxagoras, who agreed with him about the Earth' has no clear 'him' (it means Anaximenes). And the two Earth lures repeat aristotle-who-studied-everything db18d92c40's lures almost word for word.",
+     "fix": "Context: '... and Anaxagoras, who also held that the Earth rides on air, called the Sun a red-hot stone.' Vary one Earth lure with another view Aristotle reports in On the Heavens II.13: Xenophanes's earth that has 'pushed its roots to infinity' ('The Earth has roots that reach down forever'; add to facts.md)."
+    }
+   ]
+  },
+  "2353912db6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8056a15f29": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'His followers lived it out every day' fits only a saying a community can practise, and the key is the only one about a group. Two wrong choices are the T1 stock lines ('Man is the measure of all things.' is a lure in three-teachers-of-athens and in thales 0b9836a661; 'The unexamined life is not worth living.' is the pilot's own key), so a T1 player knows them and is left with two.",
+     "fix": "Move the shared store to the context and ask: 'The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying. Which was it?' Use lures that are also about friends or a way of living: 'A friend is a single soul dwelling in two bodies.' (Aristotle, reported by Diogenes Laertius 5.20) and 'Nothing in excess.' (the Delphic saying), keeping 'Know thyself.'; add both to facts.md."
+    }
+   ]
+  },
+  "c07e8eff57": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e1352f01dc": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Good coverage of the scope: Samos to Croton (d479c8c10b, the when-and-where question, tied to the way of life he founded), Cylon and the fire, Theano, the hammers, the octave, all things are numbers, the music of the spheres, kosmos, the shared property, 'He himself said so' and the akousma on harmony. None of the history bank's keys (the silence, the tombstone, the beans, the golden thigh, the tetractys, Hippasus, Plimpton 322) or what-is-philosophy's (the word 'philosopher') is repeated, and Pythagoras is keyed once (c07e8eff57). e1352f01dc is a model: all four choices are real akousmata, and 'Number' turns the unit's own lesson into the lure. Two medium (d479c8c10b, 8056a15f29), three low. In 256ff8e2be and acbb5f243e the key is the only musical choice, so 'Pythagoras = music' alone answers them; acceptable at T1 as recognition, since the music of the spheres is itself the scope's fact, but a sourced musical lure is better where one exists that is not partly true. Across the T1 units the stock lines ('Man is the measure of all things', 'The unexamined life is not worth living', 'All men by nature desire to know', 'You cannot step twice into the same stream') now recur as lures in several units; a lead's ruling to rest them as lures would stop the 'pick the new line' tell."
+}

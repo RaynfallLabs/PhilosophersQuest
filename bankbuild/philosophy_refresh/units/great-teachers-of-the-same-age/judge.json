@@ -1,0 +1,116 @@
+{
+ "unit": "great-teachers-of-the-same-age",
+ "questions": {
+  "8fa6fdc2f8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d9404ebfea": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong orders are single swaps of the key and the third is its reverse, so the key is the one order that agrees with the most choices in every place (Thales first twice, Pythagoras in the middle twice, Socrates last twice): a test-wise player picks it with no knowledge.",
+     "fix": "Use orders that do not centre on the key: 'Thales, then Pythagoras, then Socrates' / 'Pythagoras, then Thales, then Socrates' / 'Socrates, then Thales, then Pythagoras' / 'Pythagoras, then Socrates, then Thales'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'In the first book of his Metaphysics' names a title a 5th grader cannot place and the question does not need it.",
+     "fix": "Aristotle told the story of the Greek thinkers who came before him in the order they lived, showing how each took up and changed the questions of those before. In what order did Socrates, Thales and Pythagoras live?"
+    }
+   ]
+  },
+  "7a19b2f9d7": {
+   "verdict": "drop",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The quotation answers itself: philosophy 'brought down from the heavens, placed it in cities, introduced it into families' is restated by the key ('from the sky to how to live'), and the three wrong choices are all ideas about the heavens and nature, which the quotation says he left behind.",
+     "fix": "Drop; see the lane issue for the replacement."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The fact is the pilot's: three-teachers-of-athens e0182ae11c keys Cicero's line as 'Ask how to live, instead of studying the stars', and what-is-philosophy 4b6ca8d71a asks it again. This unit's not_here also gives each teacher's ideas to his own unit and keys only order, age and land.",
+     "fix": "Replace with an order-and-age question on a teacher the unit has not keyed by name, tied to what the age did to his teaching, e.g. 'Pythagoras taught at Croton in southern Italy and wrote no book; his followers kept his sayings. Which other great teacher, who also wrote no book and whose students wrote down his sayings after he died, was teaching in those same years?' (Confucius / Socrates / Mozi / Thales; never the Buddha or Laozi, who fit the same years). Source each choice's dates and books in facts.md (F3-F6, F15)."
+    }
+   ]
+  },
+  "35368d2b81": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'In Attica, the countryside around Athens' contradicts the stem's 'rich Greek trading ports', so it is dead on reading; and 'learning from older lands such as Egypt and Babylon' points a map-reader east, to the only choice on the Asian shore.",
+     "fix": "Choice: 'In Attica, around the port city of Athens' (the common mix-up, F32a). Stem: '...whose ships brought home learning from older lands such as Egypt.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Pythagoras grew up on Samos, an island that is Greek today, so 'on the coast of what is now Turkey' is not quite true of both ports.",
+     "fix": "Key: 'In Ionia, across the Aegean Sea from Athens' (true of Miletus and Samos alike); the context can still say 'now the coast of Turkey and its islands'."
+    }
+   ]
+  },
+  "9e528e6e31": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'People should care for strangers as much as for their kin' (Mozi) has nothing to do with the line, so only three choices stay live. And the stem's 'the states of the land fought one another' sets 'state' as a country one sentence before the quotation's 'change its state' (its condition): a double sense in Legge's old English that will trip a 10-year-old.",
+     "fix": "Stem: 'Confucius lived while the power of China's old kings was fading and the lords of the land fought one another. He once said ...'. Replace Mozi's line with a real refusal to act that a reader could take from 'no use for me to change its state', e.g. Yang Zhu's 'No one should give up a single hair to set the world right' (Mencius 7A26; source it), or recast the Daodejing choice as 'A wise ruler changes nothing, and the people set themselves right' (ch. 57, F22)."
+    }
+   ]
+  },
+  "13bd52fbcd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "198d90ed7e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'before they began to teach' rules out the two teaching choices ('Teaching rich young men to speak, for a fee'; 'Questioning people in the city marketplace'), and both are Greek ways that a stem set 'in northern India' does not fit, so only the key and the court adviser stay live.",
+     "fix": "Give the choices Indian ways of the same age: 'Wandering as a homeless seeker' / 'Serving as a priest at the fire sacrifices' (F23) / 'Advising a king at his court' / 'Trading in the new market towns' (F23)."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The key is the renunciation itself, which the-buddha-the-awakened-one keys ('at 29 he left his wife, his son and the palace to seek an end to suffering') and kindness-to-all-living-things keys for Mahavira ('a prince who left home at 30'); the grade note says as much. The stem also states no link to what the wandering led to.",
+     "fix": "Either the lead gives the custom-of-the-age angle to this unit and those two units key only the personal story, or this slot asks something no other unit owns. If kept, carry the link in the stem: 'In the Buddha's day many people in northern India gave up home and goods to search for an end to suffering, and both the Buddha and Mahavira lived that way before they found what they would teach. What way of life was it?'"
+    }
+   ]
+  },
+  "0f99a13865": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "Only Confucius's answer to the troubled age is stated; the other teacher's is not, so the 'two different answers' link to thought is half there and the question reads as a bare 'who lived at the same time'.",
+     "fix": "...Confucius, who taught duty and the old ceremonies, and an older teacher who, by tradition, taught that the wise follow the Way and force nothing. Who was the older teacher?"
+    }
+   ]
+  },
+  "04c8ffe6cd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9476e45a21": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5f9675c36e": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Eleven questions: lives 8 / ideas 3. Age (8fa6fdc2f8), order (d9404ebfea), land (35368d2b81) and same-time pairs (13bd52fbcd, 0f99a13865, 04c8ffe6cd) are all met, each with a tie to the thought; 'about 2,500 years' is kept for the wide age, never Socrates alone, as the lead ruled. Quotations match their facts (Herodotus 1.170, Analects 18.6, Daodejing 30, Metaphysics I, Tusculan 5.10); no singular they; no answer keyed twice. (1) 7a19b2f9d7 must go: it repeats the pilot's Cicero key, which what-is-philosophy 4b6ca8d71a repeats too. (2) The unit never keys the Buddha, Confucius or Pythagoras by name and never asks India's or China's land (the scope's 'which land each came from'): the replacement for 7a19b2f9d7 is the place for one of them. (3) 9e528e6e31 and 5f9675c36e key the meanings of Analects 18.6 and Daodejing 30, which this unit's not_here gives to each teacher's own unit; each ties the line to its warring age, as the 2026-12-07 ruling wants, and no other unit claims either line, so the lead should confirm and add both lines to confucius-teacher-of-lu's and laozi-the-old-master's not_here. (4) Ownership for the lead to settle: 198d90ed7e (the renunciation; see its issue). 13bd52fbcd's 'Mahavira taught in the Buddha's time' also sits in kindness-to-all-living-things's scope ('a man of the Buddha's own time'), and 0f99a13865's 'Laozi, older than Confucius' sits beside laozi-the-old-master's meeting legend: those units must not key them again. (5) 9476e45a21's four choices are exactly what-is-philosophy 2823cb34e9's (Pythagoras, Thales, Socrates, Solon), and Thales, Pythagoras and Socrates are choices in four questions here; vary the Greek neighbours (Heraclitus, Solon, Anaximander)."
+}

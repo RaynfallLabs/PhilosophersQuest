@@ -1,0 +1,105 @@
+{
+ "unit": "what-is-philosophy",
+ "questions": {
+  "2823cb34e9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'asked ... what his art was' and 'he had no art at all' use 'art' in Cicero's old sense of a trade or skill; a 10-year-old reads 'art' as painting and may miss the point of the scene.",
+     "fix": "By an old story, Leon, the ruler of the Greek city of Phlius, asked a visiting teacher what his trade or skill was. The teacher said he had none at all: he was a 'philosopher'. The name was new to Leon, and thinkers have carried it ever since. Who was the teacher?"
+    }
+   ]
+  },
+  "67fba6de89": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "384224facf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The stem rightly calls it 'an old story', but the context states it as plain fact ('Pythagoras said that some come to the games...'), though F6 records that scholars think the story was made up after his time.",
+     "fix": "Context: 'In the story Cicero tells in his Tusculan Disputations, and Diogenes Laertius tells too, Pythagoras said that some come to the games for glory and some for gain, but the best come only to watch; so in life some chase fame and money, while the philosopher looks into the nature of things and seeks the truth.'"
+    }
+   ]
+  },
+  "12f4c9aa99": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The scene picks the key: a puzzle that 'made his head swim' fits wonder (and at a stretch doubt) but not faith or suffering, so for a reader who knows nothing of the Theaetetus only two choices stay live.",
+     "fix": "Socrates, in Plato's Theaetetus, and Aristotle, in his Metaphysics, both said that philosophy begins in the same place. Where? (keep the four choices; the head-swimming scene can stay in the context). Or keep the scene without the puzzle: 'Socrates told young Theaetetus, a gifted student of mathematics, that he showed the true mark of a philosopher, because he already felt the thing in which philosophy begins. Where did Socrates say philosophy begins?'"
+    }
+   ]
+  },
+  "4b6ca8d71a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The fact is the pilot's: three-teachers-of-athens keys Cicero's 'brought down philosophy from the heavens' (final question e0182ae11c, key 'Ask how to live, instead of studying the stars'), and great-teachers-of-the-same-age 7a19b2f9d7 asks the same line again. Keying its branch name 'Ethics' is the same fact a third time in T1.",
+     "fix": "Reverse the form so the slot teaches the branch's own question without the Socrates scene: 'Ethics is one of the main branches of philosophy. Which big question does it ask?' (How should a person live? / When does a reason prove its point? / What makes a thing beautiful? / What is truly real?). Context: 'Ethics asks how a person should live and what is right; logic asks when reasoning proves its point, aesthetics what beauty is, and metaphysics what is truly real.' This was the unit's only age-and-place question, so carry the when-and-where in another stem (unit notes)."
+    }
+   ]
+  },
+  "2e6443d748": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "522a5746dc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8a937a5984": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "40fd9243a0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'studied for about twenty years under a teacher he loved' is Aristotle's schooling, printed in the pilot's Lyceum stem and owned by aristotle-who-studied-everything, so a player who knows it never needs the quotation; and beside Xenophon, Diogenes and Zeno of Elea only Aristotle is a household name for a 5th grader. 'Piety' is also a word a 10-year-old will not know.",
+     "fix": "One Greek philosopher had to argue against an idea that friends of his own had brought into philosophy, and he explained himself in writing: 'while both are dear, piety requires us to honour truth above our friends.' The dearest of those friends was his own teacher. Who wrote it? Context glosses piety as 'a sacred duty'."
+    }
+   ]
+  },
+  "7f81ecbb82": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the answer any 10-year-old gives from his own sense of fairness (the best player gets the best flute), so the question tests no knowledge of Aristotle; 'The richest citizens' and 'The best-born citizens' are dead to a modern child, and 'best-born' is a word a 5th grader cannot parse. 'tested what makes a share fair' is also abstract for the grade.",
+     "fix": "Turn it to the big question the flutes answer, which the scope wants in plain words: 'Aristotle argued that a city's finest flutes should go to its best flute player, not to its richest or noblest citizen, and that a city's offices should be given out by the same rule. Which big question of philosophy was he answering?' (What is fair? / What is truly real? / How can anyone know anything? / What makes a thing beautiful?). The flutes keep the beauty choice live. Do not offer 'Who should rule?', which the offices also answer."
+    }
+   ]
+  },
+  "51cb6bf894": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'many reasons to take it' shares its root with the key 'The reasoning that seems best', and in a unit whose point is that philosophers answer with reasons the key is the one choice that sounds like philosophy: a reader who knows nothing of the Crito picks it.",
+     "fix": "Socrates's old friend Crito came to the prison with a plan of escape and begged him to take it. Socrates answered that, now as always, he followed one guide alone. What was it? Choices, parallel: 'Whatever argument looks best after careful thought' / 'Whatever most of his fellow citizens would think' / 'Whatever a famous teacher had once said' / 'Whatever the strongest men of the city want'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The Crito escape scene is also the pilot's (d06b1b7c83, 'not living, but living well') and history T5's (the Laws); this asks a different fact (46b), which is allowed, but the scene is now in three cards.",
+     "fix": "No change needed if the stem stays short; the context may name the Laws speech as the pilot's and history's, not this card's."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Eleven questions: words 2 / ideas 6 / lives 3. Quotations match F2-F38 (Cicero, Tusculan 5.8-10; Diogenes Laertius 1.12 and 8.8; Theaetetus 155d; Analects 3.25 and 2.17; Nicomachean Ethics 1096a; Politics III.12; Crito 46b); voice clean, no singular they; no answer keyed twice; the translation 'love of wisdom' is never keyed, as the not_here asks. (1) 4b6ca8d71a repeats the pilot's keyed Cicero fact, which great-teachers-of-the-same-age 7a19b2f9d7 also asks: three questions on one line. Recast, the unit loses its only question placing a thinker in his age and land; carry it in 2823cb34e9 ('Leon, the ruler of the Greek city of Phlius about 2,500 years ago, asked ...', so the word is born in an age and a land) or in 8a937a5984 (Confucius teaching in Lu about 2,500 years ago, when China too asked how we know). (2) The branches: ethics, aesthetics and logic are all keyed by one form (a scene, then the branch's name) with nearly the same four choices; metaphysics (what is real) and political philosophy are never keyed, and 'what is fair' and 'who should rule' are reached only through the flutes. The fixes for 4b6ca8d71a and 7f81ecbb82 key the big questions in plain words, which varies the form. 522a5746dc (logic) is near-free for anyone who knows the everyday word 'logical': acceptable at T1, but the easiest card here. (3) Words is light (2 of 11 against T1's target of about a third). (4) 2823cb34e9's four choices (Pythagoras, Thales, Socrates, Solon) are exactly great-teachers 9476e45a21's; vary one set. (5) Three questions come from the one Leon story (2823cb34e9, 67fba6de89, 384224facf); each asks a different scope fact and none prints another's key, so they stand. Socrates is in three stems and Confucius in two, harmless when cards come singly."
+}
