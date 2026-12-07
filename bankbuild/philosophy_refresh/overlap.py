@@ -35,7 +35,8 @@ def pattern(name: str) -> re.Pattern:
 
 
 def main() -> None:
-    sys.stdout.reconfigure(encoding='utf-8')
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
     units = {u['id']: u for u in load_units()}
     banks = {b: json.loads((QDIR / f'{b}.json').read_text(encoding='utf-8')) for b in OTHER_BANKS}
     for uid in sys.argv[1:]:

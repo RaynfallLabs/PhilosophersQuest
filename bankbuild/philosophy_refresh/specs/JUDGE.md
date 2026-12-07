@@ -45,7 +45,8 @@ its grade, thinkers and scope.
    how we know)? Too advanced is a failure; too babyish for the grade is a
    failure too. A story is fine when its fact is the grade's content.
 3. **Clarity.** Would a student of this grade understand what is asked, the
-   first time? Exactly one defensible answer? Is a term used before it is
+   first time? (Stems need not be short: identification is untimed, and
+   Brandon wants full, clear sentences; flag only what is unclear or padded.) Exactly one defensible answer? Is a term used before it is
    taught? Is anything ambiguous, double-barrelled or misleading?
 4. **Quotations and attributions.** Does each quotation match what the fact
    sheet records from its source (work and passage named)? Is a paraphrase
@@ -53,7 +54,16 @@ its grade, thinkers and scope.
    own writing? Is a famous misattribution keyed to the wrong person? (A
    fresh fact-checker with the web checks every quotation separately, so
    FLAG what looks wrong; do not research.)
-5. **Lanes and overlaps.** Does a question belong to another bank (history's
+5. **Factoids (Brandon, 2026-12-07).** A `lives` question (or any question)
+   that asks a bare place, date, language, habit or oddity with no link to
+   what the thinker went on to think or do is a MEDIUM issue: "where did he
+   grow up?", "what language did he learn?", "where is his body today?". The
+   link must be in the question itself (the stem sets it up or the answer
+   states it). Suggest the stronger question in `fix`. In a fallacy unit,
+   flag any question that is a scenario puzzle to diagnose rather than an
+   explanation of the fallacy (medium), and any current political example
+   (high).
+6. **Lanes and overlaps.** Does a question belong to another bank (history's
    events, economics' Smith/Hayek/Marx's economics, theology's scripture,
    science's scientists, the AI bank's Turing test)? Does it repeat a fact
    another unit with a `final.json` asks (your brief may list them), or
@@ -90,11 +100,11 @@ Write `bankbuild/philosophy_refresh/units/<id>/judge.json` for each unit:
 ```json
 {"unit": "<id>",
  "questions": {"<hash>": {"verdict": "ok" | "revise" | "drop",
-                          "issues": [{"axis": "tell|grade|clarity|quote|fact|lane|voice|stance|other",
+                          "issues": [{"axis": "tell|grade|clarity|quote|fact|factoid|lane|voice|stance|other",
                                       "severity": "high|medium|low",
                                       "what": "<the problem, specifically>",
                                       "fix": "<a concrete fix: new wording or a new choice>"}]}},
- "unit_notes": "<the unit as a whole: a core fact of the scope missing, two questions on one fact, a thinker keyed twice, no question placing a thinker in time and place, a strand missing, a question that belongs to another grade's unit>"}
+ "unit_notes": "<the unit as a whole: a core fact of the scope missing, two questions on one fact, a thinker keyed twice, no question placing a thinker in time and place (with its link to his thought), a strand missing, a question that belongs to another grade's unit>"}
 ```
 The hash is the first 10 hex characters of the SHA-1 of the stem; it is the
 key in `gates.json`'s `questions` map, so copy it from there. Use `"drop"`

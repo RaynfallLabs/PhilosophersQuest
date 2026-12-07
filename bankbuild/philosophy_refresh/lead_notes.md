@@ -8,3 +8,10 @@ Rulings the lead passes to every later research and judge brief.
 - **"About how long ago"** for the three Athenians is about 2,400 years; `great-teachers-who-lived-at-the-same-time` keys the wider age (Thales to Socrates, Confucius, the Buddha) as about 2,500 years. Keep the two figures distinct: never key Socrates alone at 2,500.
 - **Locke's three rights** (life, liberty and property behind the Declaration) belong to `locke-jefferson-and-the-declaration` (T1). A T4 question on Locke keys his ARGUMENT (consent, the state of nature, the right to resist), not the three rights.
 - **Locke's state of nature** (free and equal under a law of nature), his "pole-cats, or foxes ... lions" line (Second Treatise s. 93) and Rousseau's "Man is born free" belong to the T4 pilot `hobbes-locke-and-rousseau`; `natural-rights-from-aquinas-to-the-declaration` says so in its not_here.
+
+## 2026-12-07 (Brandon's yes, and two more rulings)
+- Yes to all four: trim the 12 minor-figure units (kept in units.json `trimmed_2026_12_07`); fallacies taught as explanations in four units (T2 tricks-that-fool-us, T3 how-bad-arguments-work, T4 who-named-the-fallacies, T5 fallacies-about-big-ideas), never drills; the history-overlap rule above is now ruled; philosophy mastery unchanged.
+- **Life facts must matter:** no bare place, date, language, habit or oddity; the question ties the life fact to what it led to in the thought. Applied to the pilot's weak lives questions too.
+- **Length:** stems need not be short; full, clear sentences (untimed).
+- Refills: Descartes at T1 (`descartes-who-doubted-everything`, owns the plain cogito and the Cartesian grid; T3 keeps the method); Montaigne and Bacon split (T3); Montesquieu and the Federalist split (T4); Hume II (T4, the fork, miracles and ought); Kant II (T5, what can we know); Foot's trolley under `rawls-and-nozick`.
+- Bacon's "knowledge is power" and Descartes's grid are in philosophy now (the overlap rule allows core facts); some not_here lines still say "(history bank)" from before the ruling: ignore those for core facts.

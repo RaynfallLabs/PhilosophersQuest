@@ -26,7 +26,9 @@ the sources.
    words, a clue in the stem that only the answer fits, the answer's own
    words inside the quotation, a standout answer), the fact is this grade's
    content, the question is clear to this grade, exactly one defensible
-   answer, no thinker keyed twice in the unit, the Chronicler voice (no
+   answer, no thinker keyed twice in the unit, no bare life factoid (a
+   place, date, language or habit must be tied in the question to what the
+   thinker went on to think or do; Brandon, 2026-12-07), the Chronicler voice (no
    "you" outside a quotation or "Suppose you", no date first, no
    exclamation), no singular "they".
 

@@ -1,5 +1,5 @@
 {
- "note": "The philosophy refresh's unit list (2026-12-06). One unit = one group of thinkers (a thinker and his circle, a school, a rivalry, the teachers of one age and land, or one theme across thinkers) at ONE tier, naming lines of its own grade in curriculum_map.json. Pilot units carry pilot: true and are unchanged except for map_lines. Each question carries a strand (words, ideas, lives, how). Each tier's target_q sums to about 230, so the pick keeps the best 200. A unit's scope lists the facts, quotations (with their works) and places it teaches; not_here names what another unit owns, so no two units teach the same fact and each famous thought experiment has one owner. Stance units (framing_note starting 'STANCE') sit at T4-T5 only and are built last. lane_note lists what the history, theology and economics banks already ask about the same thinkers, so a writer keys a different fact. quarry (T2-T5) names old-bank topics in data/questions/philosophy.json on the same thinkers that a writer may mine.",
+ "note": "The philosophy refresh's unit list (2026-12-06). One unit = one group of thinkers (a thinker and his circle, a school, a rivalry, the teachers of one age and land, or one theme across thinkers) at ONE tier, naming lines of its own grade in curriculum_map.json. Pilot units carry pilot: true and are unchanged except for map_lines. Each question carries a strand (words, ideas, lives, how). Each tier's target_q sums to about 230, so the pick keeps the best 200. A unit's scope lists the facts, quotations (with their works) and places it teaches; not_here names what another unit owns, so no two units teach the same fact and each famous thought experiment has one owner. Stance units (framing_note starting 'STANCE') sit at T4-T5 only and are built last. lane_note lists what the history, theology and economics banks already ask about the same thinkers, so a writer keys a different fact. quarry (T2-T5) names old-bank topics in data/questions/philosophy.json on the same thinkers that a writer may mine. Rulings of 2026-12-07 applied: 12 minor-figure units trimmed (kept in trimmed_2026_12_07), Montaigne/Bacon and Montesquieu/Federalist split, Descartes at T1, Hume II at T4, Kant II at T5, the trolley under Rawls and Nozick, four fallacy units (T2-T5).",
  "units": [
   {
    "id": "three-teachers-of-athens",
@@ -138,10 +138,11 @@
    ],
    "scope": "Pythagoras, born on the island of Samos about 570 BC, left it (by tradition to escape the tyrant Polycrates) for Croton in southern Italy, where he founded a brotherhood that shared its property, ate simply and admitted women; Theano, by tradition his wife, taught in the school; the members called their teacher's words 'He himself said it' (autos epha); the Pythagoreans taught that number is the key to everything (as Aristotle reports, 'all things are numbers'); the story that he found pleasing musical intervals go with whole-number ratios (an octave 2:1, a fifth 3:2) and the later legend of the blacksmith's hammers (Nicomachus); the 'music of the spheres', the planets sounding as they move; the brotherhood's meeting-house was burned and the school scattered; he died at Metapontum.",
    "not_here": "The theorem (maths bank). The souls reborn and the puppy: kindness-to-all-living-things. That he coined 'philosopher': what-is-philosophy.",
-   "target_q": 11,
+   "target_q": 12,
    "lane_note": "The history bank already asks 5 question(s) naming these thinkers (keys include: \"Total silence — no speaking at all\"; \"Built a tombstone as if the member had died\"; \"He stopped at the edge and was killed there\"; \"His thigh\"; \"It was written over a thousand years before he lived\"): check data/questions/history.json and key a different fact.",
    "framing_note": "",
-   "quarry": []
+   "quarry": [],
+   "bumped_2026_12_07": true
   },
   {
    "id": "the-seven-sages-and-delphi",
@@ -158,10 +159,11 @@
    ],
    "scope": "The sayings carved at the temple of Apollo at Delphi: 'Know thyself' and 'Nothing in excess' (Plato, Protagoras 343b, says the Seven Sages dedicated them); Plato's list of the Seven Sages of Greece (Protagoras 343a): Thales of Miletus, Pittacus of Mytilene, Bias of Priene, Solon of Athens, Cleobulus of Lindus, Myson of Chen and Chilon of Sparta, each known for a short saying; the golden tripod pulled from the sea by fishermen and sent by the oracle's word to the wisest man, passed from sage to sage until it was given to Apollo (Diogenes Laertius 1.27-33); Solon the lawgiver telling the rich King Croesus of Lydia that no one should be called happy until his life has ended well (Herodotus 1.30-32), and Croesus remembering it on the pyre.",
    "not_here": "Thales's water, eclipse and well: thales-the-first-philosopher. Socrates and the oracle's answer to Chaerephon: the history bank asks it.",
-   "target_q": 10,
+   "target_q": 11,
    "lane_note": "Theology keeps Apollo and the oracle as religion; history keeps Croesus's war with Persia. The history bank already asks 4 question(s) naming these thinkers (keys include: \"Set them free and banned loans secured on a person\"; \"Freed the black earth\"; \"Sailed away on a long voyage\"; \"Solon\"): check data/questions/history.json and key a different fact.",
    "framing_note": "",
-   "quarry": []
+   "quarry": [],
+   "bumped_2026_12_07": true
   },
   {
    "id": "diogenes-the-dog",
@@ -177,10 +179,11 @@
    ],
    "scope": "Diogenes of Sinope, a Greek city on the Black Sea (now Sinop, Turkey), about 2,350 years ago: exiled after a scandal over 'defacing the currency' at the mint his father ran (Diogenes Laertius 6.20), a phrase he made his life's motto; lived in Athens in a large clay storage jar (pithos); owned almost nothing and threw away his cup when he saw a boy drinking from his hands (6.37); walked with a lamp in broad daylight, saying he was looking for a man (6.41); when asked where he came from, said 'I am a citizen of the world' (6.63); captured by pirates and put up for sale in Crete, he said he could govern men and asked to be sold to a man who needed a master, and Xeniades of Corinth bought him (6.74); 'Cynic' comes from the Greek kynikos, dog-like, and he was nicknamed 'the Dog'; he died at Corinth.",
    "not_here": "Alexander's visit and the plucked chicken (history bank). The Cynic school (Antisthenes, Crates, Hipparchia): epicurus-and-the-cynics (T2).",
-   "target_q": 11,
+   "target_q": 12,
    "lane_note": "The history bank already asks 2 question(s) naming these thinkers (keys include: \"That he stand a little out of his sunshine\"; \"A plucked chicken, calling out 'Behold, Plato's man!'\"): check data/questions/history.json and key a different fact.",
    "framing_note": "",
-   "quarry": []
+   "quarry": [],
+   "bumped_2026_12_07": true
   },
   {
    "id": "philosophers-on-friendship",
@@ -220,10 +223,11 @@
    ],
    "scope": "Confucius (Kong Qiu; Kongzi, 'Master Kong'): born in 551 BC in the small state of Lu (near Qufu, Shandong, China), about 2,500 years ago; poor in his youth, he worked as a keeper of granaries and herds; became a teacher who took students rich or poor (tradition says three thousand, of whom seventy-two mastered his teaching); his students wrote his sayings down after his death in the Analects (Lunyu); he taught respect for parents and elders (filial piety, xiao); he taught that a ruler leads by example: the good ruler is like the wind and the people like grass, which bends when the wind blows over it (Analects 12.19); he loved music and old rituals; he died in 479 BC; his family temple, home and tomb at Qufu; his birthday (28 September) is kept as Teachers' Day in Taiwan.",
    "not_here": "The Golden Rule: the-golden-rule-around-the-world. Sayings on learning: philosophers-on-learning. Ren, li, the gentleman and the rectification of names: confucius-teachings (T2).",
-   "target_q": 11,
+   "target_q": 12,
    "lane_note": "The history bank already asks 14 question(s) naming these thinkers (keys include: \"European Jesuit missionaries\"; \"\"The Master said\"\"; \"Never do to others what one would hate done to oneself\"; \"A bamboo dish of rice and a gourd of water\"; \"That Heaven itself was destroying him\"; \"A ruler who would put his ideas into practice\"): check data/questions/history.json and key a different fact.",
    "framing_note": "",
-   "quarry": []
+   "quarry": [],
+   "bumped_2026_12_07": true
   },
   {
    "id": "laozi-the-old-master",
@@ -239,10 +243,11 @@
    ],
    "scope": "Laozi, a legendary teacher of ancient China, by tradition of the 500s BC: Sima Qian's Records of the Grand Historian (about 100 BC) tells of a keeper of the archives at the Zhou court who, seeing the kingdom decline, rode west on a water buffalo, and at the border pass the gatekeeper Yinxi asked him to leave his teaching in writing; the Daodejing (Tao Te Ching), about 5,000 Chinese characters in 81 short chapters; the Dao, 'the Way', the nameless source of all things; 'the highest good is like water', which helps everything and does not compete (ch. 8); 'a journey of a thousand li begins with a single step' (ch. 64); 'those who know do not speak; those who speak do not know' (ch. 56); the legend that the young Confucius met him; the honest fact that most scholars doubt one man wrote the book and date it to the 300s or 200s BC.",
    "not_here": "Wu wei, the uncarved block and Zhuangzi: zhuangzi-and-the-daoist-way (T2).",
-   "target_q": 10,
+   "target_q": 11,
    "lane_note": "The history bank already asks 14 question(s) naming these thinkers (keys include: \"Old Master\"; \"Keeper of the royal archives\"; \"He wrote the whole Tao Te Ching on the spot, then rode on\"; \"A single step\"; \"Water\"; \"Effortless action that flows with the moment, never forcing\"): check data/questions/history.json and key a different fact.",
    "framing_note": "",
-   "quarry": []
+   "quarry": [],
+   "bumped_2026_12_07": true
   },
   {
    "id": "chinese-teaching-tales",
@@ -303,10 +308,11 @@
    ],
    "scope": "Siddhartha Gautama, a prince of the Shakya people, born at Lumbini (now in Nepal), traditionally about 563 BC (many scholars now say about 480 BC); his father kept him inside the palace; the four sights outside it (an old man, a sick man, a dead man and a wandering holy man); at 29 he left his wife, his son and the palace to seek an end to suffering; he nearly starved himself with other seekers, then chose the Middle Way between pleasure and self-torment; he sat under a fig tree (the Bodhi tree) at Bodh Gaya and awoke to the truth; 'Buddha' means 'awakened one'; he first taught five companions in the deer park at Sarnath near Varanasi; he taught for about 45 years across northern India and died at Kushinagar at about 80; the Dhammapada's 'Hatred is never ended by hatred; by love alone is it ended' (verse 5).",
    "not_here": "His teaching stories: the-buddhas-teaching-stories. The Four Noble Truths and the Eightfold Path: the-buddhas-teaching (T2). His Golden Rule verse: the-golden-rule-around-the-world.",
-   "target_q": 11,
+   "target_q": 12,
    "lane_note": "The history bank already asks 15 question(s) naming these thinkers (keys include: \"A seated stone Buddha\"; \"A flame being blown out\"; \"A second arrow, shot right after the first\"; \"He had lived as a pampered prince and then nearly starved hi\"; \"Thirst\"; \"A mirror-like polish that still shines\"): check data/questions/history.json and key a different fact.",
    "framing_note": "",
-   "quarry": []
+   "quarry": [],
+   "bumped_2026_12_07": true
   },
   {
    "id": "the-buddhas-teaching-stories",
@@ -349,28 +355,6 @@
    "quarry": []
   },
   {
-   "id": "the-house-of-wisdom",
-   "title": "The House of Wisdom: How Greek Books Were Saved",
-   "tier": 1,
-   "grade": 5,
-   "era": "M",
-   "thinkers": [
-    "Hunayn ibn Ishaq",
-    "al-Kindi",
-    "Avicenna",
-    "Gerard of Cremona"
-   ],
-   "map_lines": [
-    "G5.M1"
-   ],
-   "scope": "How the Greek philosophers' books survived and came back to Europe: in Baghdad, under the Abbasid caliphs (especially al-Ma'mun, who ruled 813-833), scholars at the House of Wisdom translated Aristotle, Plato, Galen and Euclid from Greek and Syriac into Arabic; Hunayn ibn Ishaq, a Christian doctor, was the greatest translator and searched far for old manuscripts; al-Kindi, 'the philosopher of the Arabs', worked among them; paper, learned from China, made books cheaper; Avicenna (Ibn Sina) as a boy near Bukhara knew the Quran by heart at ten, was treating patients by sixteen, cured the Samanid ruler and was allowed into the royal library; later, at Toledo in Spain, translators such as Gerard of Cremona (who translated dozens of books) turned the Arabic books into Latin, so Aristotle's works came back to the schools of western Europe.",
-   "not_here": "Al-Kindi's, al-Farabi's and Avicenna's ideas (the floating man): the-philosophers-of-the-caliphate (T3). Averroes: T3.",
-   "target_q": 11,
-   "lane_note": "History keeps the Abbasid caliphate; science keeps Avicenna's Canon of Medicine. The history bank already asks 8 question(s) naming these thinkers (keys include: \"A medical bible\"; \"The entire Quran\"; \"About 600 years\"; \"That the world is eternal, that God knows only universals, a\"; \"The book's exact weight in gold\"; \"His oath as a physician bound him to heal, never to harm\"): check data/questions/history.json and key a different fact.",
-   "framing_note": "",
-   "quarry": []
-  },
-  {
    "id": "locke-jefferson-and-the-declaration",
    "title": "Locke, Jefferson and the Declaration",
    "tier": 1,
@@ -408,27 +392,6 @@
    "not_here": "Montesquieu's Spirit of the Laws and the Federalist: montesquieu-and-the-federalist (T4). Paine's Rights of Man and Age of Reason: burke-and-paine (T4).",
    "target_q": 11,
    "lane_note": "The history bank already asks 72 question(s) naming these thinkers (keys include: \"Alexander Hamilton\"; \"a barrel tapped at both ends\"; \"With a roll under each arm, eating the third\"; \"Poor Richard Saunders\"; \"JOIN, or DIE\"; \"Bifocals\"): check data/questions/history.json and key a different fact. The economics bank already asks 15 question(s) naming these thinkers (keys include: \"Firms take bigger risks, expecting a rescue loan if they get\"; \"The first president had run big spending and price-support p\"; \"The Export-Import Bank of the United States\"; \"Buyers bid more for each pound of a smaller supply\"; \"Temporary programs turn permanent once a group depends on th\"; \"So it could print paper money with no gold limit\"): check data/questions/economics.json and key a different fact.",
-   "framing_note": "",
-   "quarry": []
-  },
-  {
-   "id": "philosophers-on-learning",
-   "title": "Philosophers on Learning",
-   "tier": 1,
-   "grade": 5,
-   "era": "E",
-   "thinkers": [
-    "Confucius",
-    "John Amos Comenius",
-    "John Locke"
-   ],
-   "map_lines": [
-    "G5.E3"
-   ],
-   "scope": "What great thinkers said about learning and school, each tied to its speaker: Confucius: 'Is it not a pleasure to learn, and to practise what you have learned?' (Analects 1.1); 'Learning without thinking is wasted; thinking without learning is dangerous' (2.15); 'When three of us walk together, one of the others is sure to be my teacher' (7.22); John Amos Comenius (born in Moravia, now the Czech Republic, 1592; died in Amsterdam, 1670), a teacher driven from his homeland by war, wrote that all children, girls as well as boys, rich and poor, should go to school, and made Orbis Pictus (The World in Pictures, 1658), one of the first picture books for children; John Locke's Some Thoughts Concerning Education (1693), written as letters to a friend about his son: begin with 'a sound mind in a sound body', let children learn letters through play (letters pasted on dice), and teach by example and praise rather than beating.",
-   "not_here": "Confucius's life and his Golden Rule: their own T1 units. Locke's blank slate (the Essay): T4 and the history bank. Rousseau's Emile: rousseaus-other-books (T4).",
-   "target_q": 11,
-   "lane_note": "The history bank already asks 38 question(s) naming these thinkers (keys include: \"the medieval Catholic natural-law tradition\"; \"Rolled up and carried in past the guards inside a bed-sack\"; \"European Jesuit missionaries\"; \"\"The Master said\"\"; \"Never do to others what one would hate done to oneself\"; \"A bamboo dish of rice and a gourd of water\"): check data/questions/history.json and key a different fact. The economics bank already asks 4 question(s) naming these thinkers (keys include: \"No such consent ever happened; real states began in conquest\"; \"The Ethics of Liberty\"; \"Natural rights\"; \"Ludwig von Mises, Friedrich Hayek, Isaiah Berlin, and Robert\"): check data/questions/economics.json and key a different fact.",
    "framing_note": "",
    "quarry": []
   },
@@ -706,30 +669,6 @@
     "antisthenes-and-the-birth-of-cynicism",
     "crates-and-hipparchia",
     "the-cynic-idea-live-according-to-nature"
-   ]
-  },
-  {
-   "id": "when-greece-met-india",
-   "title": "When Greece Met India: Pyrrho and King Milinda",
-   "tier": 2,
-   "grade": 6,
-   "era": "A",
-   "thinkers": [
-    "Pyrrho",
-    "Calanus",
-    "Menander I",
-    "Nagasena"
-   ],
-   "map_lines": [
-    "G6.A11"
-   ],
-   "scope": "Philosophers who crossed between Greece and India: Pyrrho of Elis went east with Alexander's army (about 330 BC) and met the 'naked wise men' (gymnosophists) of India; home in Elis, he taught that we cannot know how things really are, so we should suspend judgement on every question and so find calm (ataraxia) (Diogenes Laertius 9.61-62); in a storm at sea he pointed to a pig calmly eating on board as the model of a wise man's calm (9.68); the later story that his friends had to save him from carts and cliffs; he wrote nothing and was honoured by Elis; Calanus, an Indian sage who joined Alexander and, falling ill, ended his life on a pyre in Persia (Arrian, Anabasis 7.3); the Questions of King Milinda (Milindapanha): the Greek king Menander, ruling from Sagala (now Sialkot, Pakistan) about 150 BC, questions the Buddhist monk Nagasena, who shows him that a chariot is only its pole, axle, wheels and body put together, and so is a person: no lasting self (anatta).",
-   "not_here": "The Buddha's teaching of the three marks: the-buddhas-teaching. Personal identity in Locke, Reid and Hume: who-am-i-over-time (T5).",
-   "target_q": 9,
-   "lane_note": "The history bank already asks 2 question(s) naming these thinkers (keys include: \"Conquered more tribes than Alexander the Great\"; \"They divided the ashes and raised monuments over them\"): check data/questions/history.json and key a different fact.",
-   "framing_note": "",
-   "quarry": [
-    "anatta-and-the-chariot-no-self"
    ]
   },
   {
@@ -1112,27 +1051,6 @@
    ]
   },
   {
-   "id": "pope-or-emperor",
-   "title": "Pope or Emperor? John of Salisbury, Dante and Marsilius",
-   "tier": 3,
-   "grade": 7,
-   "era": "M",
-   "thinkers": [
-    "John of Salisbury",
-    "Dante",
-    "Marsilius of Padua"
-   ],
-   "map_lines": [
-    "G7.M6"
-   ],
-   "scope": "Who holds power, and from where, in medieval thought: John of Salisbury (born near Salisbury, England), secretary to two archbishops of Canterbury, wrote the Policraticus (1159), picturing the commonwealth as a body whose head is the prince, whose soul is the clergy, and whose feet are the farmers and workers; a true king rules by law, a tyrant by force, and it is lawful, even right, to kill a tyrant; he was in Canterbury Cathedral when Thomas Becket was murdered (1170) and became Bishop of Chartres; Dante Alighieri of Florence, exiled in 1302, argued in On Monarchy (Monarchia) that the emperor and the pope each receive authority directly from God for their own sphere, and in the Inferno placed the great pagan philosophers in Limbo, calling Aristotle 'the master of those who know' (Inferno IV.131); Marsilius of Padua, once rector of the University of Paris, argued in The Defender of the Peace (1324) that the authority to make law belongs to the whole body of citizens, and that the Church has no power to coerce; condemned by the pope, he fled to Louis of Bavaria at Munich.",
-   "not_here": "Machiavelli: the pilot machiavelli-more-and-erasmus. Aquinas on unjust law: aquinas-and-the-schoolmen.",
-   "target_q": 10,
-   "lane_note": "History keeps the investiture struggle, Becket's murder and the Divine Comedy as literature. The history bank already asks 6 question(s) naming these thinkers (keys include: \"'Abandon all hope, you who enter here.'\"; \"Judas Iscariot\"; \"the Father of the Italian Language\"; \"human reason\"; \"'Are you standing there already, Boniface?'\"; \"Dante\"): check data/questions/history.json and key a different fact.",
-   "framing_note": "",
-   "quarry": []
-  },
-  {
    "id": "women-of-medieval-learning",
    "title": "Women of Medieval Learning: Heloise, Hildegard and Christine",
    "tier": 3,
@@ -1357,31 +1275,6 @@
    "quarry": []
   },
   {
-   "id": "montaigne-and-bacon",
-   "title": "Montaigne and Bacon: Doubt and Experiment",
-   "tier": 3,
-   "grade": 7,
-   "era": "R",
-   "thinkers": [
-    "Montaigne",
-    "Francis Bacon"
-   ],
-   "map_lines": [
-    "G7.R3",
-    "G7.R8"
-   ],
-   "scope": "Two great writers of the late Renaissance: Michel de Montaigne (1533-1592), born at the Château de Montaigne near Bordeaux, raised speaking Latin before French; a judge and later mayor of Bordeaux; at 38 he retired to his tower library, where he had sayings painted on the ceiling beams, and wrote the Essays (1580), a new kind of writing: essai means 'attempt' or 'trial'; his motto 'What do I know?' (Que sais-je?) on a medal with a balance; 'When I play with my cat, who knows whether she is not passing the time with me more than I with her?' (Apology for Raymond Sebond); 'On Cannibals', after meeting Tupinamba men from Brazil at Rouen: 'each man calls barbarism whatever is not his own custom'; Francis Bacon (1561-1626), born in London, Lord Chancellor of England; the Novum Organum ('New Instrument', 1620): knowledge should be built up slowly from many careful observations and experiments, not from old authorities; the four idols that mislead the mind: of the Tribe (human nature), the Cave (one's own habits), the Marketplace (words) and the Theatre (philosophical systems); New Atlantis (1627), a tale of an island with Salomon's House, a college for research; The Advancement of Learning (1605).",
-   "not_here": "Montaigne's friendship with La Boétie: philosophers-on-friendship (T1). Descartes: descartes-and-elisabeth. Bacon's death, his ant-spider-bee and 'knowledge is power' (history bank).",
-   "target_q": 10,
-   "lane_note": "The history bank already asks 9 question(s) naming these thinkers (keys include: \"The Diamond Sutra\"; \"make windows into men's hearts\"; \"The bee\"; \"Stuffed a chicken with snow\"; \"The New Instrument\"; \"The Idols of the Marketplace\"): check data/questions/history.json and key a different fact.",
-   "framing_note": "",
-   "quarry": [
-    "bacons-four-idols-of-the-mind",
-    "knowledge-is-power-and-the-experimental-method",
-    "bacons-death-by-snow"
-   ]
-  },
-  {
    "id": "descartes-and-elisabeth",
    "title": "Descartes and Elisabeth: I Think, Therefore I Am",
    "tier": 3,
@@ -1395,8 +1288,8 @@
     "G7.R4",
     "G7.R8"
    ],
-   "scope": "René Descartes (1596-1650), born at La Haye in Touraine (the town is now named Descartes), schooled by the Jesuits at La Flèche, a gentleman-soldier, then twenty years a writer in the Dutch Republic; his method: accept nothing as true that is not clear and distinct; in the Meditations (1641) he doubts the senses (they sometimes deceive), waking life (he might be dreaming) and even mathematics, in case an all-powerful evil demon is deceiving him; one thing survives the doubt: while he doubts, he thinks, so he exists, written first in French as 'je pense, donc je suis' (Discourse on Method, 1637) and later in Latin as 'cogito, ergo sum' (Principles of Philosophy, 1644); the piece of beeswax that loses its scent, shape and hardness by the fire yet is still wax, known by the mind, not the senses (Meditation 2); mind (thinking, without extension) and body (extension, without thought) are two different things, joined, he thought, at the pineal gland; animals as complex machines; Princess Elisabeth of Bohemia (1618-1680), living in exile at The Hague, asked him in 1643 how a mind that takes up no space could move a body, and their letters continued until his death; invited by Queen Christina of Sweden, he gave her lessons at five in the morning and died of pneumonia in Stockholm in 1650.",
-   "not_here": "Avicenna's floating man: the-philosophers-of-the-caliphate. The fly on the ceiling and coordinates (history bank; maths). His three dreams of 1619 (history bank).",
+   "scope": "René Descartes (1596-1650), born at La Haye in Touraine (the town is now named Descartes), schooled by the Jesuits at La Flèche, a gentleman-soldier, then twenty years a writer in the Dutch Republic; his method: accept nothing as true that is not clear and distinct; in the Meditations (1641) he doubts the senses (they sometimes deceive), waking life (he might be dreaming) and even mathematics, in case an all-powerful evil demon is deceiving him; why the one certainty that survives the doubt was first written in French ('je pense, donc je suis', Discourse on Method, 1637) and only later in Latin ('cogito, ergo sum', Principles of Philosophy, 1644), and why the evil demon cannot touch it; the piece of beeswax that loses its scent, shape and hardness by the fire yet is still wax, known by the mind, not the senses (Meditation 2); mind (thinking, without extension) and body (extension, without thought) are two different things, joined, he thought, at the pineal gland; animals as complex machines; Princess Elisabeth of Bohemia (1618-1680), living in exile at The Hague, asked him in 1643 how a mind that takes up no space could move a body, and their letters continued until his death; invited by Queen Christina of Sweden, he gave her lessons at five in the morning and died of pneumonia in Stockholm in 1650.",
+   "not_here": "Avicenna's floating man: the-philosophers-of-the-caliphate. The fly on the ceiling and coordinates (history bank; maths). His three dreams of 1619 (history bank). The plain line 'I think, therefore I am', his doubting of the senses and dreams in plain words, the coordinate grid named after him and his years in the Dutch Republic: T1 descartes-who-doubted-everything.",
    "target_q": 11,
    "lane_note": "The history bank already asks 6 question(s) naming these thinkers (keys include: \"That he was thinking, so he must exist\"; \"The graph and its x and y axes\"; \"Cartesian coordinates\"; \"Three vivid dreams\"; \"Quietly suppressed it and refused to publish it\"; \"By doubting everything, then rebuilding from a few certainti\"): check data/questions/history.json and key a different fact.",
    "framing_note": "NEUTRAL (moral_vision 3.10): mind and body is an open question; ask what Descartes and Elisabeth argued, never who was right.",
@@ -1452,45 +1345,6 @@
    "quarry": []
   },
   {
-   "id": "grotius-and-the-law-of-nations",
-   "title": "Grotius and the Law of Nations",
-   "tier": 3,
-   "grade": 7,
-   "era": "R",
-   "thinkers": [
-    "Hugo Grotius"
-   ],
-   "map_lines": [
-    "G7.R7"
-   ],
-   "scope": "Hugo Grotius (1583-1645), born at Delft in Holland, a child prodigy who entered the University of Leiden at 11; in The Free Sea (Mare Liberum, 1609) he argued that the oceans belong to no nation and are open to all; caught up in a religious and political quarrel, he was sentenced to life imprisonment in Loevestein castle (1619); in 1621 he escaped hidden in a large chest that brought him books, a plan of his wife Maria van Reigersberch, who stayed behind in his place; in exile in Paris he wrote On the Law of War and Peace (1625): there is a natural law, known by reason, binding on all nations in war and peace, which would hold 'even if we were to grant what cannot be granted without the greatest wickedness, that there is no God' (Prologue 11); the conditions for a just war and its limits; he later served Sweden as ambassador in Paris; shipwrecked on the Baltic, he died at Rostock (1645); 'the father of international law'.",
-   "not_here": "Aquinas's natural law: aquinas-and-the-schoolmen. Locke and the natural-rights chain: natural-rights-from-aquinas-to-the-declaration (T4).",
-   "target_q": 8,
-   "lane_note": "History keeps the Dutch Revolt and the Thirty Years' War. The history bank already asks 1 question(s) naming these thinkers (keys include: \"the medieval Catholic natural-law tradition\"): check data/questions/history.json and key a different fact.",
-   "framing_note": "",
-   "quarry": []
-  },
-  {
-   "id": "la-boetie-and-bodin",
-   "title": "La Boétie and Bodin: Free Peoples and Sovereign Kings",
-   "tier": 3,
-   "grade": 7,
-   "era": "R",
-   "thinkers": [
-    "Étienne de La Boétie",
-    "Jean Bodin"
-   ],
-   "map_lines": [
-    "G7.R9"
-   ],
-   "scope": "Two French thinkers of the 1500s on the power of rulers: Étienne de La Boétie (1530-1563), born at Sarlat in Perigord, a judge in the Parlement of Bordeaux, wrote as a young law student (about 1548) the Discourse on Voluntary Servitude: how can one man rule millions? only because they consent to serve him; 'Resolve to serve no more, and you are at once freed'; you need not strike the tyrant, only stop supporting him, and he will fall like a great colossus whose pedestal has been pulled away; habit (custom) is the first reason people serve willingly, then a chain of favourites who profit from the tyrant; the essay was printed by Protestant rebels in the 1570s after his death; Jean Bodin (1530-1596), born at Angers, a lawyer of the Parlement of Paris, wrote the Six Books of the Commonwealth (1576) during France's wars of religion: sovereignty, a word he made central, is 'the absolute and perpetual power of a commonwealth'; the sovereign makes law and is not bound by his own laws, though he is bound by the laws of God and of nature and by his promises; peoples differ by climate (an idea Montesquieu took up); he also argued for religious toleration in his Colloquium of the Seven.",
-   "not_here": "La Boétie's friendship with Montaigne: philosophers-on-friendship (T1). Hobbes's sovereign: the pilot hobbes-locke-and-rousseau (T4). Machiavelli: the pilot machiavelli-more-and-erasmus.",
-   "target_q": 10,
-   "lane_note": "History keeps the French Wars of Religion; economics keeps Bodin's ideas on money and prices. The history bank already asks 1 question(s) naming these thinkers (keys include: \"The loudest man-made sound in history to that point\"): check data/questions/history.json and key a different fact.",
-   "framing_note": "",
-   "quarry": []
-  },
-  {
    "id": "hobbes-locke-and-rousseau",
    "title": "Hobbes, Locke and Rousseau: Three Social Contracts",
    "tier": 4,
@@ -1511,31 +1365,6 @@
    "framing_note": "Locke's natural rights are negative rights (life, liberty and estate): never key a positive right to a good or service. Otherwise neutral: a question asks who held what, never which of the three was right.",
    "quarry": [],
    "pilot": true
-  },
-  {
-   "id": "montesquieu-and-the-federalist",
-   "title": "Montesquieu and the Federalist: Dividing Power",
-   "tier": 4,
-   "grade": 8,
-   "era": "E",
-   "thinkers": [
-    "Montesquieu",
-    "James Madison",
-    "Alexander Hamilton",
-    "John Jay"
-   ],
-   "map_lines": [
-    "G8.E2"
-   ],
-   "scope": "How the founders divided power, and where they found the idea: Montesquieu (Charles-Louis de Secondat, baron de La Brede et de Montesquieu, born near Bordeaux in 1689), after two years in England (1729-31), wrote The Spirit of the Laws (1748), holding up England's constitution as a model of political liberty: liberty survives only where the legislative, executive and judicial powers are in different hands, so that power checks power; laws should fit a people's climate, customs and religion; the Federalist Papers, 85 essays published in New York newspapers (1787-88) under the name 'Publius' to win ratification, written by James Madison, Alexander Hamilton and John Jay (Hamilton wrote most, Jay five); Federalist 10 (Madison): faction, people united by a passion or interest against others' rights, is sown in human nature; a large republic, with many interests, keeps any one faction from ruling; Federalist 51 (Madison): 'If men were angels, no government would be necessary'; 'Ambition must be made to counteract ambition'; Federalist 78 (Hamilton): the judiciary, having neither force nor will but only judgement, is 'the least dangerous' branch; Federalist 1 (Hamilton): whether societies can establish good government 'from reflection and choice' or must depend on 'accident and force'.",
-   "not_here": "The three branches in plain words: thinkers-behind-a-new-nation (T1). Federalist 47's tyranny line and 'the oracle' (history bank).",
-   "target_q": 11,
-   "lane_note": "The history bank already asks 44 question(s) naming these thinkers (keys include: \"Alexander Hamilton\"; \"He wrote a vivid published account of the hurricane\"; \"The permanent national capital, built on the Potomac\"; \"Aaron Burr, the sitting Vice President\"; \"Congress holds implied powers, so it may charter a bank\"; \"Religion, speech, press, assembly, and petition\"): check data/questions/history.json and key a different fact. The economics bank already asks 5 question(s) naming these thinkers (keys include: \"Bills of credit\"; \"Even unpopular ideas can survive if some people value them\"; \"His personal library at 219 Madison Avenue\"; \"About $25 million in 15 minutes\"; \"Trust Company of America\"): check data/questions/economics.json and key a different fact.",
-   "framing_note": "",
-   "quarry": [
-    "montesquieu-and-the-separation-of-powers",
-    "the-american-founding-as-applied-contract"
-   ]
   },
   {
    "id": "natural-rights-from-aquinas-to-the-declaration",
@@ -1738,8 +1567,8 @@
    "map_lines": [
     "G8.E10"
    ],
-   "scope": "David Hume (1711-1776) of Edinburgh, told plainly: he wrote A Treatise of Human Nature (1739-40) at La Flèche in France, where Descartes had gone to school, and said it 'fell dead-born from the press'; reason is, and ought only to be, the slave of the passions (Treatise 2.3.3): reason tells us how to get what we want, but our feelings set what we want; cause and effect: we never see one billiard ball make another move, only one event following another, and the habit (custom) of seeing them together makes us expect the second; so our belief that the sun will rise tomorrow rests on custom, not proof (the problem of induction); Hume's fork: all knowledge concerns either relations of ideas (as in mathematics) or matters of fact (learned by experience); a book containing neither should be committed 'to the flames' (Enquiry 12.3); you cannot reason from how things are to how they ought to be (Treatise 3.1.1); on miracles: 'a wise man proportions his belief to the evidence' (Enquiry 10); his History of England made him famous; Adam Smith and James Boswell described his cheerful calm as he died (1776).",
-   "not_here": "Hume's Dialogues on design and evil: paleys-watch-and-the-problem-of-evil. Hume's bundle self: who-am-i-over-time (T5). Russell's chicken: bertrand-russell (T5). Kant woken by Hume: the T5 pilot is on Kant's ethics; not taught.",
+   "scope": "David Hume (1711-1776) of Edinburgh, told plainly: he wrote A Treatise of Human Nature (1739-40) at La Flèche in France, where Descartes had gone to school, and said it 'fell dead-born from the press'; reason is, and ought only to be, the slave of the passions (Treatise 2.3.3): reason tells us how to get what we want, but our feelings set what we want; cause and effect: we never see one billiard ball make another move, only one event following another, and the habit (custom) of seeing them together makes us expect the second; so our belief that the sun will rise tomorrow rests on custom, not proof (the problem of induction); his History of England made him famous; Adam Smith and James Boswell described his cheerful calm as he died (1776).",
+   "not_here": "Hume's Dialogues on design and evil: paleys-watch-and-the-problem-of-evil. Hume's bundle self: who-am-i-over-time (T5). Russell's chicken: bertrand-russell (T5). Kant woken by Hume: the T5 pilot is on Kant's ethics; not taught. The fork, miracles and 'is' and 'ought': hume-the-fork-miracles-and-ought.",
    "target_q": 10,
    "lane_note": "Economics keeps Hume's essays on money and trade. The history bank already asks 2 question(s) naming these thinkers (keys include: \"He published a public letter praising Hume's serene, godless\"; \"A watch is something people have seen craftsmen make, but no\"): check data/questions/history.json and key a different fact. The economics bank already asks 1 question(s) naming these thinkers (keys include: \"Long-tested traditions can be wiser than any single clever p\"): check data/questions/economics.json and key a different fact.",
    "framing_note": "NEUTRAL (moral_vision 3.10) on miracles: ask what Hume argued, never whether miracles happen.",
@@ -1821,28 +1650,6 @@
    "quarry": [
     "wollstonecraft-and-equity-feminism"
    ]
-  },
-  {
-   "id": "women-of-the-age-of-reason",
-   "title": "Women Philosophers of the Age of Reason",
-   "tier": 4,
-   "grade": 8,
-   "era": "E",
-   "thinkers": [
-    "Margaret Cavendish",
-    "Anne Conway",
-    "Mary Astell",
-    "Damaris Masham"
-   ],
-   "map_lines": [
-    "G8.E14"
-   ],
-   "scope": "Four English women philosophers of the 1600s and early 1700s: Margaret Cavendish, Duchess of Newcastle (born at Colchester, 1623), who spent the English Civil War in exile in Paris and Antwerp, wrote books of natural philosophy arguing that all matter thinks and moves itself, and The Description of a New World, Called the Blazing World (1666), an early tale of another world reached through the North Pole; in 1667 she became the first woman to attend a meeting of the Royal Society; Anne Conway (born in London, 1631), who suffered lifelong headaches and studied at Ragley Hall in Warwickshire; her Principles of the Most Ancient and Modern Philosophy, published in Latin after her death (1690), argued against Descartes and Hobbes that the world is made of living, spiritual substance, and Leibniz praised it; Mary Astell (born at Newcastle upon Tyne, 1666), who lived in Chelsea, proposed a college for women in A Serious Proposal to the Ladies (1694) and asked, in the preface to Some Reflections upon Marriage (1706), 'If all men are born free, how is it that all women are born slaves?'; Damaris Masham (born at Cambridge, 1659), daughter of the philosopher Ralph Cudworth, wrote A Discourse Concerning the Love of God (1696), corresponded with Leibniz, and gave John Locke a home at Oates in Essex, where he died in 1704.",
-   "not_here": "Wollstonecraft and de Gouges: wollstonecraft-and-the-rights-of-woman. Elisabeth of Bohemia: descartes-and-elisabeth (T3). Émilie du Châtelet: the-encyclopedists.",
-   "target_q": 9,
-   "lane_note": "Science keeps the Royal Society's experiments.",
-   "framing_note": "",
-   "quarry": []
   },
   {
    "id": "rousseaus-other-books",
@@ -1930,50 +1737,6 @@
    ]
   },
   {
-   "id": "europe-meets-confucius",
-   "title": "Europe Meets Confucius",
-   "tier": 4,
-   "grade": 8,
-   "era": "C",
-   "thinkers": [
-    "Matteo Ricci",
-    "Leibniz",
-    "Christian Wolff",
-    "Voltaire",
-    "François Quesnay"
-   ],
-   "map_lines": [
-    "G8.C1"
-   ],
-   "scope": "How the Enlightenment read Confucius: Matteo Ricci (born at Macerata, Italy, 1552), a Jesuit who reached Beijing in 1601, dressed as a Confucian scholar, studied the classics and wrote in Chinese; the Jesuits' Confucius Sinarum Philosophus ('Confucius, Philosopher of the Chinese', Paris, 1687), the first large Latin translation of the Confucian classics; Leibniz's Novissima Sinica ('News from China', 1697) urged Europe to learn China's practical ethics; in letters with the Jesuit Joachim Bouvet (1701) he found that the hexagrams of the I Ching matched his binary numbers; Christian Wolff's lecture on the practical philosophy of the Chinese at the University of Halle (1721) praised a morality founded on reason without revelation, and King Frederick William I expelled him from Prussia on pain of hanging (1723); he returned in triumph under Frederick the Great (1740); Voltaire hung a portrait of Confucius in his study and praised China's government by scholars; François Quesnay, physician at Versailles, was called 'the Confucius of Europe' and urged the French king to copy the Chinese emperor's spring ploughing ceremony.",
-   "not_here": "Confucius's own teachings: confucius-teachings (T2). Leibniz's philosophy: leibniz. Voltaire's own works: voltaire-candide-and-tolerance. That the Jesuits gave Confucius his Latin name (history bank).",
-   "target_q": 9,
-   "lane_note": "Economics keeps Quesnay's economics; maths keeps binary arithmetic. The history bank already asks 7 question(s) naming these thinkers (keys include: \"He said one squeezes the orange and throws away the peel\"; \"He wrote the committee's verdict himself\"; \"A clock\"; \"The Republic of Letters\"; \"into the Bastille prison\"; \"his English biographer wrote it in a book on him\"): check data/questions/history.json and key a different fact. The economics bank already asks 3 question(s) naming these thinkers (keys include: \"Tableau economique\"; \"Laissez faire, laissez passer\"; \"Agriculture\"): check data/questions/economics.json and key a different fact.",
-   "framing_note": "",
-   "quarry": []
-  },
-  {
-   "id": "the-enlightenment-carried-abroad",
-   "title": "The Enlightenment Carried Abroad: Bolívar, Roy and Fukuzawa",
-   "tier": 4,
-   "grade": 8,
-   "era": "E",
-   "thinkers": [
-    "Simón Bolívar",
-    "Ram Mohan Roy",
-    "Fukuzawa Yukichi"
-   ],
-   "map_lines": [
-    "G8.E17"
-   ],
-   "scope": "Three men who carried Enlightenment ideas to their own lands: Simón Bolívar (born at Caracas, 1783), taught as a boy by Simon Rodriguez, who raised him on Rousseau's Emile; in Rome in 1805, on the Monte Sacro, he swore not to rest until South America was free of Spain; in the Jamaica Letter (1815) and the Angostura Address (1819) he set out his ideas of republics, warning that peoples long kept from self-government needed strong institutions, and urged the abolition of slavery; Ram Mohan Roy (born at Radhanagar, Bengal, 1772), who knew Persian, Arabic, Sanskrit and English, campaigned against sati, the burning of widows (banned in Bengal in 1829), founded the Brahmo Sabha (1828), argued for modern schools teaching science and for freedom of the press, and died at Bristol, England (1833); Fukuzawa Yukichi (born at Osaka, 1835), who learned Dutch and English and travelled to America and Europe, wrote An Encouragement of Learning (1872), which opens 'Heaven does not create one man above another man, nor one man below another man', founded Keio, Japan's first private university, and appears on the 10,000-yen note.",
-   "not_here": "Rousseau's Emile itself: rousseaus-other-books. Modern Asian philosophers (Tagore, Vivekananda): philosophers-of-modern-asia (T5).",
-   "target_q": 9,
-   "lane_note": "History keeps Bolívar's wars, British India and the Meiji reforms. The history bank already asks 3 question(s) naming these thinkers (keys include: \"The Liberator\"; \"Constitutional monarchies under a European prince\"; \"'He who serves a revolution is plowing the sea'\"): check data/questions/history.json and key a different fact.",
-   "framing_note": "",
-   "quarry": []
-  },
-  {
    "id": "paleys-watch-and-the-problem-of-evil",
    "title": "Paley's Watch and the Problem of Evil",
    "tier": 4,
@@ -1999,27 +1762,6 @@
     "the-problem-of-evil",
     "theodicy-the-free-will-and-soul-making-defenses"
    ]
-  },
-  {
-   "id": "chinas-critics-of-despotism",
-   "title": "China's Critics of Despotism: Huang Zongxi, Gu Yanwu and Wang Fuzhi",
-   "tier": 4,
-   "grade": 8,
-   "era": "C",
-   "thinkers": [
-    "Huang Zongxi",
-    "Gu Yanwu",
-    "Wang Fuzhi"
-   ],
-   "map_lines": [
-    "G8.C2"
-   ],
-   "scope": "Three Chinese philosophers who, in the same decades as Hobbes and Locke, asked what a ruler is for: when the Ming dynasty fell and the Manchu Qing took China (1644), each fought or refused to serve the conquerors and turned to writing; Huang Zongxi (born at Yuyao, Zhejiang, 1610), whose father died in a Ming prison, wrote Waiting for the Dawn: A Plan for the Prince (1663): in ancient times the people of the realm were the host and the ruler was the guest; now the ruler is the host and treats the realm as his private property, so 'the great harm of the world is the ruler'; ministers serve the people, not the ruler's family; law should serve all under heaven; the schools should be places where government is openly criticised; Gu Yanwu (born at Kunshan, Jiangsu, 1613) travelled north China studying geography, history and the land for practical learning; in his Record of Daily Knowledge he distinguished the fall of a dynasty, which concerns its rulers and ministers, from the fall of 'all under heaven' (civilisation itself), for which even the humblest commoner is responsible, an idea later condensed (by Liang Qichao, about 1915) into the famous saying 'the rise and fall of the realm is every man's responsibility'; Wang Fuzhi (born at Hengyang, Hunan, 1619) hid for some forty years near Mount Chuanshan, writing on history and the classics; his works were printed only in the 1800s.",
-   "not_here": "Confucius's and Mencius's views of the ruler: confucius-teachings and mencius-and-xunzi (T2). Locke's answer: the pilot hobbes-locke-and-rousseau.",
-   "target_q": 9,
-   "lane_note": "History keeps the Ming-Qing transition.",
-   "framing_note": "",
-   "quarry": []
   },
   {
    "id": "kant-bentham-and-mill",
@@ -2365,22 +2107,23 @@
   },
   {
    "id": "rawls-and-nozick",
-   "title": "Rawls and Nozick: What Is a Fair Society?",
+   "title": "Rawls, Nozick and Foot: Fairness, Freedom and the Trolley",
    "tier": 5,
    "grade": 9,
    "era": "T",
    "thinkers": [
     "John Rawls",
-    "Robert Nozick"
+    "Robert Nozick",
+    "Philippa Foot"
    ],
    "map_lines": [
     "G9.T9"
    ],
-   "scope": "Two Harvard colleagues and their rival answers: John Rawls (born at Baltimore, 1921), who served in the Pacific in the Second World War, wrote A Theory of Justice (1971): imagine choosing the rules of your society from an 'original position' behind a 'veil of ignorance', not knowing whether you will be rich or poor, talented or not, of which race, sex or faith; he argued we would choose two principles: equal basic liberties for all, and social and economic inequalities only if they work to the benefit of the least advantaged (the difference principle) and come with fair equality of opportunity; 'justice as fairness'; Robert Nozick (born in Brooklyn, 1938) answered in Anarchy, State, and Utopia (1974): only a minimal state, protecting against force, theft and fraud and enforcing contracts, is justified; justice depends on how holdings came about (the entitlement theory), not on any pattern; the Wilt Chamberlain argument: if a million fans each freely pay 25 cents to watch the basketball star play, he becomes rich through free choices, so keeping any fixed pattern means constantly interfering with liberty; the experience machine: would you plug into a machine giving you any experiences you wished for the rest of your life? If not, something besides pleasant experience matters.",
+   "scope": "Two Harvard colleagues and their rival answers: John Rawls (born at Baltimore, 1921), who served in the Pacific in the Second World War, wrote A Theory of Justice (1971): imagine choosing the rules of your society from an 'original position' behind a 'veil of ignorance', not knowing whether you will be rich or poor, talented or not, of which race, sex or faith; he argued we would choose two principles: equal basic liberties for all, and social and economic inequalities only if they work to the benefit of the least advantaged (the difference principle) and come with fair equality of opportunity; 'justice as fairness'; Robert Nozick (born in Brooklyn, 1938) answered in Anarchy, State, and Utopia (1974): only a minimal state, protecting against force, theft and fraud and enforcing contracts, is justified; justice depends on how holdings came about (the entitlement theory), not on any pattern; the Wilt Chamberlain argument: if a million fans each freely pay 25 cents to watch the basketball star play, he becomes rich through free choices, so keeping any fixed pattern means constantly interfering with liberty; the experience machine: would you plug into a machine giving you any experiences you wished for the rest of your life? If not, something besides pleasant experience matters. And the thought experiment of the same years: Philippa Foot (born at Owston Ferry, Lincolnshire, 1920; taught at Oxford) posed the trolley problem in 'The Problem of Abortion and the Doctrine of the Double Effect' (1967): a driver of a runaway tram can steer onto a track where it will kill one man instead of five; she used it to ask why killing and letting die seem to differ; Judith Jarvis Thomson gave it the name 'the trolley problem' (1976, 1985) and added the footbridge case. Asked ONCE in the bank, as what Foot built it to show, never which choice is right.",
    "not_here": "Utilitarianism: the pilot kant-bentham-and-mill. Rand: ayn-rand-and-objectivism.",
-   "target_q": 10,
+   "target_q": 11,
    "lane_note": "Economics keeps the economics of distribution. The economics bank already asks 5 question(s) naming these thinkers (keys include: \"No such consent ever happened; real states began in conquest\"; \"Natural rights\"; \"Ludwig von Mises, Friedrich Hayek, Isaiah Berlin, and Robert\"; \"A Theory of Justice by John Rawls\"; \"A veil of ignorance\"): check data/questions/economics.json and key a different fact.",
-   "framing_note": "NEUTRAL (moral_vision 3.10): Rawls against Nozick (distributive justice) is a genuinely open question; a competent thinker on either side is never marked wrong; ask who held what and what it means.",
+   "framing_note": "NEUTRAL (moral_vision 3.10): Rawls against Nozick (distributive justice) is a genuinely open question; a competent thinker on either side is never marked wrong; ask who held what and what it means. NEUTRAL (moral_vision 3.10): Rawls against Nozick and the trolley are genuinely open; ask who held what and what a case was built to show.",
    "quarry": [
     "rawls-and-the-veil-of-ignorance",
     "rawls-vs-nozick-fairness-or-liberty",
@@ -2405,52 +2148,6 @@
    "target_q": 9,
    "lane_note": "Economics keeps laissez-faire economics. The economics bank already asks 2 question(s) naming these thinkers (keys include: \"Gold and Economic Freedom\"; \"Ayn Rand's\"): check data/questions/economics.json and key a different fact.",
    "framing_note": "Rand and Objectivism are a REAL position (config framing): taught plainly and attributed, never strawmanned and never in a smug voice for or against; her critics' objections may be named only as attributed claims.",
-   "quarry": []
-  },
-  {
-   "id": "four-oxford-women",
-   "title": "Anscombe, Foot, Murdoch and Midgley",
-   "tier": 5,
-   "grade": 9,
-   "era": "T",
-   "thinkers": [
-    "Elizabeth Anscombe",
-    "Philippa Foot",
-    "Iris Murdoch",
-    "Mary Midgley"
-   ],
-   "map_lines": [
-    "G9.T11"
-   ],
-   "scope": "Four women who studied at Oxford during the Second World War, when many men were away, and changed moral philosophy: Elizabeth Anscombe (born at Limerick, 1919), Wittgenstein's student and translator, protested in 1956 when Oxford gave an honorary degree to President Truman, calling the atomic bombing of Hiroshima and Nagasaki the murder of innocents; her paper 'Modern Moral Philosophy' (1958) argued for a return to Aristotle's virtues and gave the word 'consequentialism'; Philippa Foot (born at Owston Ferry, Lincolnshire, 1920) introduced the trolley problem in 'The Problem of Abortion and the Doctrine of the Double Effect' (1967): the driver of a runaway tram can steer from a track with five men on it to a track with one; is that different from a judge framing one innocent man to stop a riot?; Natural Goodness (2001): moral goodness as a kind of natural goodness, like a healthy plant's; Iris Murdoch (born in Dublin, 1919), novelist (The Sea, the Sea won the Booker Prize, 1978) and philosopher: The Sovereignty of Good (1970): moral life is a matter of attention; looking at a hovering kestrel, her anxious self-absorption vanishes; Mary Midgley (born in London, 1919), who did not publish her first book until she was 59: Beast and Man (1978): human beings are animals with a nature; she attacked 'scientism' and the language of 'the selfish gene'.",
-   "not_here": "Aquinas's doctrine of double effect itself: aquinas-and-the-schoolmen (T3). A self-driving-car trolley (AI bank).",
-   "target_q": 10,
-   "lane_note": "",
-   "framing_note": "NEUTRAL (moral_vision 3.10): the trolley is an open question; ask who posed it and what it was built to show, never which choice is right.",
-   "quarry": [
-    "the-trolley-problem"
-   ]
-  },
-  {
-   "id": "philosophers-of-modern-asia",
-   "title": "Philosophers of Modern Asia",
-   "tier": 5,
-   "grade": 9,
-   "era": "T",
-   "thinkers": [
-    "Vivekananda",
-    "Rabindranath Tagore",
-    "Nishida Kitarō",
-    "Sarvepalli Radhakrishnan"
-   ],
-   "map_lines": [
-    "G9.T12"
-   ],
-   "scope": "Four philosophers who carried Asian thought into the modern world: Swami Vivekananda (born Narendranath Datta in Calcutta, 1863), a disciple of the mystic Ramakrishna, opened his speech at the Parliament of the World's Religions in Chicago (11 September 1893) with 'Sisters and brothers of America', taught Vedanta in America and Britain, and founded the Ramakrishna Mission; Rabindranath Tagore (born in Calcutta, 1861), poet, composer and thinker, the first non-European to win the Nobel Prize in Literature (1913, for Gitanjali), founded a school (1901) and then a university at Santiniketan, wrote the national anthems of India and Bangladesh, and talked with Einstein in Berlin (1930) about whether truth exists apart from human minds; Nishida Kitarō (born at Unoke, Ishikawa, 1870), founder of the Kyoto School, joined Zen experience and Western philosophy in An Inquiry into the Good (1911), on 'pure experience'; the canal-side Philosopher's Path in Kyoto is named for his daily walks; Sarvepalli Radhakrishnan (born at Tiruttani, 1888), professor of Eastern religions at Oxford, interpreter of Indian philosophy to the West, and President of India (1962-67); when students asked to celebrate his birthday he asked that 5 September be kept as Teachers' Day instead.",
-   "not_here": "Gandhi: nonviolence-tolstoy-gandhi-and-king. Fukuzawa and Ram Mohan Roy: the-enlightenment-carried-abroad (T4). Shankara's Vedanta: nagarjuna-and-shankara (T3).",
-   "target_q": 9,
-   "lane_note": "Theology keeps religious doctrine.",
-   "framing_note": "",
    "quarry": []
   },
   {
@@ -2579,6 +2276,533 @@
     "locke-on-personal-identity-the-prince-and-the-cobbler",
     "humes-bundle-theory-of-the-self",
     "personal-identity-over-time"
+   ]
+  },
+  {
+   "lane_note": "Plotting points is maths; ask only what the grid tells about Descartes (that he joined algebra and geometry).",
+   "framing_note": "",
+   "quarry": [],
+   "id": "descartes-who-doubted-everything",
+   "title": "Descartes, the Man Who Doubted Everything",
+   "tier": 1,
+   "grade": 5,
+   "era": "R",
+   "thinkers": [
+    "Rene Descartes"
+   ],
+   "map_lines": [
+    "G5.R1"
+   ],
+   "target_q": 11,
+   "scope": "Rene Descartes (1596-1650), told for a 10-year-old: born in France about 400 years ago, he decided to throw out every belief he could possibly doubt and start again from one thing that was certain. He doubted the senses (a straight stick looks bent in water; a tower that looks round from far off is square up close) and even whether he was awake, since dreams feel real. One thing he could not doubt: while he was doubting, he was thinking, so he must exist. 'I think, therefore I am.' He wrote it in his Discourse on the Method (1637), a short book in French, not Latin, so that ordinary readers could follow it; he opened it by saying good sense is the most fairly shared thing in the world. The x-and-y grid used to plot points in maths is called the Cartesian plane after him: he joined algebra and geometry, so a curve could be written as an equation. He moved to the Dutch Republic, where a writer had more freedom, and did nearly all his writing there; he died in Stockholm, where Queen Christina had invited him to teach her. Because he started philosophy again from the thinking self, he is often called the father of modern philosophy. A story says he got the grid idea watching a fly on his ceiling: told only as a story.",
+   "not_here": "The evil demon, the wax, mind and body, Princess Elisabeth's question and the French and Latin versions of the cogito: T3 descartes-and-elisabeth."
+  },
+  {
+   "lane_note": "",
+   "framing_note": "NEUTRAL: 'On Cannibals' is taught as Montaigne's own point about custom and judging others, attributed to him; the bank is not relativist (moral_vision 3.10), so never key 'there is no real barbarism' as the bank's view.",
+   "quarry": [],
+   "id": "montaigne-what-do-i-know",
+   "title": "Montaigne: What Do I Know?",
+   "tier": 3,
+   "grade": 7,
+   "era": "R",
+   "thinkers": [
+    "Michel de Montaigne"
+   ],
+   "map_lines": [
+    "G7.R3"
+   ],
+   "target_q": 10,
+   "scope": "Michel de Montaigne (1533-1592), born at the Chateau de Montaigne near Bordeaux; his father had him raised speaking Latin before French, so Latin authors were his first companions; a judge and later mayor of Bordeaux in the wars of religion; at 38 he withdrew to the tower library of his chateau, where he had Latin and Greek sayings painted on the ceiling beams, and wrote the Essays (1580, enlarged until his death), a new kind of book: 'essai' means 'attempt' or 'trial', a mind trying itself on any subject; 'I am myself the matter of my book'; his motto 'What do I know?' (Que sais-je?) on a medal with a balance, the scepticism of the ancient Pyrrhonists brought into French; 'When I play with my cat, who knows whether she is not passing the time with me more than I with her?' (Apology for Raymond Sebond); 'On Cannibals', written after he met Tupinamba men from Brazil at Rouen: each man calls barbarism whatever is not his own custom; 'To philosophize is to learn to die'; his influence on Shakespeare (The Tempest borrows from 'On Cannibals'), Pascal and Descartes.",
+   "not_here": "Montaigne's friendship with La Boetie: philosophers-on-friendship (T1). Bacon: francis-bacon-knowledge-is-power."
+  },
+  {
+   "lane_note": "",
+   "framing_note": "",
+   "quarry": [],
+   "id": "francis-bacon-knowledge-is-power",
+   "title": "Francis Bacon: Knowledge Is Power",
+   "tier": 3,
+   "grade": 7,
+   "era": "R",
+   "thinkers": [
+    "Francis Bacon"
+   ],
+   "map_lines": [
+    "G7.R3",
+    "G7.R8"
+   ],
+   "target_q": 10,
+   "scope": "Francis Bacon (1561-1626), born in London, lawyer and Lord Chancellor of England under James I, until he was convicted of taking bribes (1621) and turned to writing; 'knowledge itself is power' (ipsa scientia potestas est, Meditationes Sacrae, 1597); the Novum Organum ('New Instrument', 1620), named against Aristotle's Organon: knowledge should be built up step by step from many careful observations and experiments (induction), not argued down from old authorities; the four idols that mislead the mind: of the Tribe (human nature, such as seeing patterns that are not there), the Cave (one's own habits and upbringing), the Marketplace (words) and the Theatre (philosophical systems, like stage plays); the ant (which only collects), the spider (which spins webs from itself) and the bee (which gathers and transforms), as the empiric, the rationalist and the true philosopher; New Atlantis (1627), an island with Salomon's House, a college for research that inspired the Royal Society; the story that he died after stuffing a chicken with snow to see whether cold would preserve it, told as a story.",
+   "not_here": "Montaigne: montaigne-what-do-i-know. Descartes: descartes-and-elisabeth."
+  },
+  {
+   "lane_note": "",
+   "framing_note": "",
+   "quarry": [],
+   "id": "montesquieu-the-spirit-of-the-laws",
+   "title": "Montesquieu: The Spirit of the Laws",
+   "tier": 4,
+   "grade": 8,
+   "era": "E",
+   "thinkers": [
+    "Montesquieu"
+   ],
+   "map_lines": [
+    "G8.E2"
+   ],
+   "target_q": 10,
+   "scope": "Charles-Louis de Secondat, baron de La Brede et de Montesquieu (1689-1755), born near Bordeaux, a judge of the Bordeaux parlement; the Persian Letters (1721), a satire of French society told in the letters of two Persian travellers in Paris, published without his name; his two years in England (1729-31); The Spirit of the Laws (1748), twenty years in the writing: liberty survives only where the legislative, executive and judicial powers are in different hands, so that 'power should be a check to power'; England's constitution as his model of political liberty; three kinds of government, each with its own spring (a republic runs on virtue, a monarchy on honour, a despotism on fear); laws must fit a people's climate, soil, customs and religion; the book was placed on the Catholic Church's Index of banned books (1751); the American founders quoted him more than any writer but the Bible's; Madison called him 'the oracle' (Federalist 47).",
+   "not_here": "The three branches in plain words: thinkers-behind-a-new-nation (T1). The Federalist's own arguments: the-federalist-if-men-were-angels."
+  },
+  {
+   "lane_note": "The Convention and ratification are history's events; here the essays' arguments, and who wrote them.",
+   "framing_note": "",
+   "quarry": [],
+   "id": "the-federalist-if-men-were-angels",
+   "title": "The Federalist: If Men Were Angels",
+   "tier": 4,
+   "grade": 8,
+   "era": "E",
+   "thinkers": [
+    "James Madison",
+    "Alexander Hamilton",
+    "John Jay"
+   ],
+   "map_lines": [
+    "G8.E2"
+   ],
+   "target_q": 10,
+   "scope": "The Federalist Papers: 85 essays published in New York newspapers (1787-88) under the shared pen name 'Publius' (after Publius Valerius, a founder of the Roman republic) to win New York's ratification of the Constitution, written by Alexander Hamilton (most of them), James Madison and John Jay (five; he fell ill); Federalist 1 (Hamilton): whether societies can set up good government 'from reflection and choice' or must depend 'on accident and force'; Federalist 10 (Madison): faction, people united by a passion or interest against others' rights, is sown in human nature, so its causes cannot be removed, only its effects controlled; a large republic, with many interests, keeps any one faction from ruling; Federalist 51 (Madison): 'If men were angels, no government would be necessary'; 'Ambition must be made to counteract ambition'; Federalist 78 (Hamilton): the judiciary, having neither force nor will but merely judgement, is 'the least dangerous' branch; the Anti-Federalists ('Brutus', 'Cato') who answered them, and the Bill of Rights that followed.",
+   "not_here": "Montesquieu himself: montesquieu-the-spirit-of-the-laws. The Constitution's events: the history bank."
+  },
+  {
+   "lane_note": "",
+   "framing_note": "NEUTRAL (moral_vision 3.10): 'Of Miracles' is Hume's argument, attributed; never key that miracles do not happen; the theology bank's symmetric voice applies (no smug sceptic voice).",
+   "quarry": [],
+   "id": "hume-the-fork-miracles-and-ought",
+   "title": "Hume's Fork, Miracles and 'Ought'",
+   "tier": 4,
+   "grade": 8,
+   "era": "E",
+   "thinkers": [
+    "David Hume"
+   ],
+   "map_lines": [
+    "G8.E10"
+   ],
+   "target_q": 10,
+   "scope": "David Hume's sharpest tools, each tied to what he used it for: Hume's fork: all knowledge concerns either relations of ideas (true by meaning alone, as in mathematics) or matters of fact (learned only by experience); a book of 'school metaphysics' containing neither should be committed 'to the flames: for it can contain nothing but sophistry and illusion' (Enquiry 12.3, 1748); 'Of Miracles' (Enquiry 10): 'a wise man proportions his belief to the evidence', and no testimony is enough to establish a miracle unless its falsehood would be more miraculous than the fact it reports; 'is' and 'ought': authors who reason about how things are suddenly start saying how things ought to be, and Hume asks how the one is drawn from the other (Treatise 3.1.1, 1740); his scepticism kept in proportion: philosophy's doubts fade over dinner and backgammon with friends (Treatise 1.4.7); Kant said Hume woke him from his 'dogmatic slumber'.",
+   "not_here": "Reason as slave of the passions, cause and habit, the sun rising tomorrow: david-hume. Design and evil: paleys-watch-and-the-problem-of-evil. Kant's answer: kant-what-can-we-know (T5)."
+  },
+  {
+   "lane_note": "",
+   "framing_note": "",
+   "quarry": [],
+   "id": "kant-what-can-we-know",
+   "title": "Kant: What Can We Know?",
+   "tier": 5,
+   "grade": 9,
+   "era": "N",
+   "thinkers": [
+    "Immanuel Kant"
+   ],
+   "map_lines": [
+    "G9.N8"
+   ],
+   "target_q": 10,
+   "scope": "Immanuel Kant's second great question, 'What can I know?': reading David Hume, he said, woke him from his 'dogmatic slumber' (Prolegomena, 1783); after more than ten silent years he published the Critique of Pure Reason (1781) at 57; his 'Copernican revolution': as Copernicus explained the heavens by moving the observer, Kant held that objects must conform to the mind's ways of knowing, not the mind to objects; space and time are the forms in which we see anything at all; 'thoughts without content are empty, intuitions without concepts are blind'; we know things as they appear to us, never things as they are in themselves; his three questions: What can I know? What ought I to do? What may I hope?; Perpetual Peace (1795): a league of free republics as the road to ending war, an idea later behind the League of Nations; his answer to both Descartes's reason-first and Hume's experience-first schools.",
+   "not_here": "His ethics, his life and habits in Konigsberg, the starry heavens: the pilot kant-bentham-and-mill. 'Dare to know': kant-mendelssohn-and-lessing (T4)."
+  },
+  {
+   "lane_note": "The economics bank keeps the broken-window fallacy and other economic fallacies.",
+   "framing_note": "FALLACIES (Brandon, 2026-12-07: 'definitely include the common fallacies; how they work. Not a logic DRILL, just an explanation'). Each question explains a fallacy: what the move is, why it fails (the real distinction it blurs), where its name comes from, or who named it. A short, everyday or historical example inside the stem is fine as an illustration, but never a long scenario puzzle to diagnose, and never a current political or culture-war example. Neutral: no side of any present-day dispute is shown committing the fallacy.",
+   "quarry": [],
+   "id": "tricks-that-fool-us",
+   "title": "Tricks That Fool Us: Six Common Fallacies",
+   "tier": 2,
+   "grade": 6,
+   "era": "P",
+   "thinkers": [],
+   "map_lines": [
+    "G6.P2"
+   ],
+   "target_q": 10,
+   "scope": "What a fallacy is: reasoning that looks convincing but has a flaw in it (from the Latin fallere, 'to deceive'), and why a fallacy can sit beside a true conclusion. Six common ones, each with how it works and why it fails: attacking the person instead of the argument (the Latin name ad hominem, 'to the man'); the bandwagon (many people believe it, so it must be true); the false dilemma or either-or (only two choices offered when there are more); the straw man (answering a weaker, twisted version of what someone said, named after a dummy of straw that is easy to knock down); the slippery slope (claiming one small step must lead to a chain of disasters without showing why each link follows); the hasty generalization (judging a whole group from a few cases).",
+   "not_here": "Red herring, circular reasoning, post hoc, appeals to authority and to ignorance, tu quoque, the loaded question and equivocation: how-bad-arguments-work (T3). Who named them: who-named-the-fallacies (T4)."
+  },
+  {
+   "lane_note": "The economics bank keeps economic fallacies; the science bank keeps correlation in experiments.",
+   "framing_note": "FALLACIES (Brandon, 2026-12-07: 'definitely include the common fallacies; how they work. Not a logic DRILL, just an explanation'). Each question explains a fallacy: what the move is, why it fails (the real distinction it blurs), where its name comes from, or who named it. A short, everyday or historical example inside the stem is fine as an illustration, but never a long scenario puzzle to diagnose, and never a current political or culture-war example. Neutral: no side of any present-day dispute is shown committing the fallacy.",
+   "quarry": [],
+   "id": "how-bad-arguments-work",
+   "title": "Red Herrings and Circles: How Bad Arguments Work",
+   "tier": 3,
+   "grade": 7,
+   "era": "P",
+   "thinkers": [],
+   "map_lines": [
+    "G7.P1"
+   ],
+   "target_q": 11,
+   "scope": "Eight more fallacies, each with how it works and why it fails: the red herring (a side issue that pulls attention off the real question; the name comes from the story that a strong-smelling smoked fish dragged across a trail would throw hounds off the scent, popularised by the English writer William Cobbett in 1807); circular reasoning, or begging the question (petitio principii: the conclusion is hidden inside a premise, so the argument assumes what it set out to prove); post hoc ergo propter hoc ('after this, therefore because of this': assuming that what came first caused what came after); the appeal to authority (trusting an expert on a matter outside his field, or an authority instead of the evidence); tu quoque ('you too': answering a charge by pointing out the accuser's hypocrisy, which may be true but does not answer the charge); the appeal to ignorance (no one has proved it false, so it is true); the loaded or complex question ('Have you stopped cheating?' assumes what it asks); equivocation (a word that quietly changes its meaning mid-argument, as in 'a feather is light; what is light cannot be dark; so a feather cannot be dark').",
+   "not_here": "The six of tricks-that-fool-us (T2). Who named them: who-named-the-fallacies (T4)."
+  },
+  {
+   "lane_note": "Bentham's utilitarianism is the T5 pilot's; Locke's politics are the T4 pilot's.",
+   "framing_note": "FALLACIES (Brandon, 2026-12-07: 'definitely include the common fallacies; how they work. Not a logic DRILL, just an explanation'). Each question explains a fallacy: what the move is, why it fails (the real distinction it blurs), where its name comes from, or who named it. A short, everyday or historical example inside the stem is fine as an illustration, but never a long scenario puzzle to diagnose, and never a current political or culture-war example. Neutral: no side of any present-day dispute is shown committing the fallacy.",
+   "quarry": [],
+   "id": "who-named-the-fallacies",
+   "title": "Aristotle, Locke and Bentham: Who Named the Fallacies",
+   "tier": 4,
+   "grade": 8,
+   "era": "P",
+   "thinkers": [
+    "Aristotle",
+    "John Locke",
+    "Jeremy Bentham",
+    "Arthur Schopenhauer",
+    "Antony Flew"
+   ],
+   "map_lines": [
+    "G8.P1"
+   ],
+   "target_q": 11,
+   "scope": "Where the names of the fallacies come from: the sophists, paid teachers of persuasion in Athens, whom Plato and Aristotle accused of teaching people to win rather than to find the truth; Aristotle's Sophistical Refutations, the first list of fallacies (thirteen kinds: six that depend on language, such as equivocation and amphiboly, and seven that do not, such as begging the question and the complex question); John Locke coined 'argumentum ad hominem' and three other Latin 'ad' arguments, ad verecundiam (from respect, the appeal to authority), ad ignorantiam and ad judicium, the one sound kind, an argument from proof (Essay Concerning Human Understanding IV.17.19-22, 1690); Jeremy Bentham's Book of Fallacies (1824), on the arguments used in Parliament to block reform, such as 'the wisdom of our ancestors'; Arthur Schopenhauer's The Art of Being Right (published 1864), 38 tricks for winning a dispute unfairly, written partly in jest; Antony Flew's 'no true Scotsman' (1971): rescuing a claim by redefining a group to exclude every counterexample; composition and division (what is true of the parts need not be true of the whole, and the reverse), from Aristotle's list.",
+   "not_here": "How the common fallacies work: tricks-that-fool-us (T2) and how-bad-arguments-work (T3); this unit keys who named them and where the names come from, never re-asks what one does."
+  },
+  {
+   "lane_note": "Correlation in experiments belongs to science; here only the reasoning error by name.",
+   "framing_note": "FALLACIES (Brandon, 2026-12-07: 'definitely include the common fallacies; how they work. Not a logic DRILL, just an explanation'). Each question explains a fallacy: what the move is, why it fails (the real distinction it blurs), where its name comes from, or who named it. A short, everyday or historical example inside the stem is fine as an illustration, but never a long scenario puzzle to diagnose, and never a current political or culture-war example. Neutral: no side of any present-day dispute is shown committing the fallacy.",
+   "quarry": [],
+   "id": "fallacies-about-big-ideas",
+   "title": "Fallacies About Big Ideas: Nature, Origins and the Castle",
+   "tier": 5,
+   "grade": 9,
+   "era": "P",
+   "thinkers": [
+    "G. E. Moore",
+    "David Hume"
+   ],
+   "map_lines": [
+    "G9.P4"
+   ],
+   "target_q": 10,
+   "scope": "Fallacies that trip up reasoning about big ideas, each with how it works and who named it: G. E. Moore's 'naturalistic fallacy' (Principia Ethica, 1903): defining 'good' as some natural property such as 'pleasant' or 'more evolved', his open-question test ('it is pleasant, but is it good?' is still a real question); the appeal to nature (calling a thing good because it is natural, or bad because it is not: hemlock and snake venom are natural); the genetic fallacy (judging an idea by where it came from instead of by its reasons: Kekule said the ring shape of benzene came to him in a daydream, yet chemists accept it because the evidence fits); correlation is not causation (two things rising together need not cause each other; a third thing may drive both); the 'motte and bailey' (named by the philosopher Nicholas Shackel in 2005, after a castle's stone keep and its open yard: retreating to a modest, easily defended claim when challenged, then advancing the bold one again when the challenge passes); the fallacy fallacy (a bad argument does not prove its conclusion false).",
+   "not_here": "Hume's 'is' and 'ought': hume-the-fork-miracles-and-ought (T4). The common fallacies: the T2-T4 fallacy units."
+  }
+ ],
+ "trimmed_2026_12_07": [
+  {
+   "id": "the-house-of-wisdom",
+   "title": "The House of Wisdom: How Greek Books Were Saved",
+   "tier": 1,
+   "grade": 5,
+   "era": "M",
+   "thinkers": [
+    "Hunayn ibn Ishaq",
+    "al-Kindi",
+    "Avicenna",
+    "Gerard of Cremona"
+   ],
+   "map_lines": [
+    "G5.M1"
+   ],
+   "scope": "How the Greek philosophers' books survived and came back to Europe: in Baghdad, under the Abbasid caliphs (especially al-Ma'mun, who ruled 813-833), scholars at the House of Wisdom translated Aristotle, Plato, Galen and Euclid from Greek and Syriac into Arabic; Hunayn ibn Ishaq, a Christian doctor, was the greatest translator and searched far for old manuscripts; al-Kindi, 'the philosopher of the Arabs', worked among them; paper, learned from China, made books cheaper; Avicenna (Ibn Sina) as a boy near Bukhara knew the Quran by heart at ten, was treating patients by sixteen, cured the Samanid ruler and was allowed into the royal library; later, at Toledo in Spain, translators such as Gerard of Cremona (who translated dozens of books) turned the Arabic books into Latin, so Aristotle's works came back to the schools of western Europe.",
+   "not_here": "Al-Kindi's, al-Farabi's and Avicenna's ideas (the floating man): the-philosophers-of-the-caliphate (T3). Averroes: T3.",
+   "target_q": 11,
+   "lane_note": "History keeps the Abbasid caliphate; science keeps Avicenna's Canon of Medicine. The history bank already asks 8 question(s) naming these thinkers (keys include: \"A medical bible\"; \"The entire Quran\"; \"About 600 years\"; \"That the world is eternal, that God knows only universals, a\"; \"The book's exact weight in gold\"; \"His oath as a physician bound him to heal, never to harm\"): check data/questions/history.json and key a different fact.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "philosophers-on-learning",
+   "title": "Philosophers on Learning",
+   "tier": 1,
+   "grade": 5,
+   "era": "E",
+   "thinkers": [
+    "Confucius",
+    "John Amos Comenius",
+    "John Locke"
+   ],
+   "map_lines": [
+    "G5.E3"
+   ],
+   "scope": "What great thinkers said about learning and school, each tied to its speaker: Confucius: 'Is it not a pleasure to learn, and to practise what you have learned?' (Analects 1.1); 'Learning without thinking is wasted; thinking without learning is dangerous' (2.15); 'When three of us walk together, one of the others is sure to be my teacher' (7.22); John Amos Comenius (born in Moravia, now the Czech Republic, 1592; died in Amsterdam, 1670), a teacher driven from his homeland by war, wrote that all children, girls as well as boys, rich and poor, should go to school, and made Orbis Pictus (The World in Pictures, 1658), one of the first picture books for children; John Locke's Some Thoughts Concerning Education (1693), written as letters to a friend about his son: begin with 'a sound mind in a sound body', let children learn letters through play (letters pasted on dice), and teach by example and praise rather than beating.",
+   "not_here": "Confucius's life and his Golden Rule: their own T1 units. Locke's blank slate (the Essay): T4 and the history bank. Rousseau's Emile: rousseaus-other-books (T4).",
+   "target_q": 11,
+   "lane_note": "The history bank already asks 38 question(s) naming these thinkers (keys include: \"the medieval Catholic natural-law tradition\"; \"Rolled up and carried in past the guards inside a bed-sack\"; \"European Jesuit missionaries\"; \"\"The Master said\"\"; \"Never do to others what one would hate done to oneself\"; \"A bamboo dish of rice and a gourd of water\"): check data/questions/history.json and key a different fact. The economics bank already asks 4 question(s) naming these thinkers (keys include: \"No such consent ever happened; real states began in conquest\"; \"The Ethics of Liberty\"; \"Natural rights\"; \"Ludwig von Mises, Friedrich Hayek, Isaiah Berlin, and Robert\"): check data/questions/economics.json and key a different fact.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "when-greece-met-india",
+   "title": "When Greece Met India: Pyrrho and King Milinda",
+   "tier": 2,
+   "grade": 6,
+   "era": "A",
+   "thinkers": [
+    "Pyrrho",
+    "Calanus",
+    "Menander I",
+    "Nagasena"
+   ],
+   "map_lines": [
+    "G6.A11"
+   ],
+   "scope": "Philosophers who crossed between Greece and India: Pyrrho of Elis went east with Alexander's army (about 330 BC) and met the 'naked wise men' (gymnosophists) of India; home in Elis, he taught that we cannot know how things really are, so we should suspend judgement on every question and so find calm (ataraxia) (Diogenes Laertius 9.61-62); in a storm at sea he pointed to a pig calmly eating on board as the model of a wise man's calm (9.68); the later story that his friends had to save him from carts and cliffs; he wrote nothing and was honoured by Elis; Calanus, an Indian sage who joined Alexander and, falling ill, ended his life on a pyre in Persia (Arrian, Anabasis 7.3); the Questions of King Milinda (Milindapanha): the Greek king Menander, ruling from Sagala (now Sialkot, Pakistan) about 150 BC, questions the Buddhist monk Nagasena, who shows him that a chariot is only its pole, axle, wheels and body put together, and so is a person: no lasting self (anatta).",
+   "not_here": "The Buddha's teaching of the three marks: the-buddhas-teaching. Personal identity in Locke, Reid and Hume: who-am-i-over-time (T5).",
+   "target_q": 9,
+   "lane_note": "The history bank already asks 2 question(s) naming these thinkers (keys include: \"Conquered more tribes than Alexander the Great\"; \"They divided the ashes and raised monuments over them\"): check data/questions/history.json and key a different fact.",
+   "framing_note": "",
+   "quarry": [
+    "anatta-and-the-chariot-no-self"
+   ]
+  },
+  {
+   "id": "pope-or-emperor",
+   "title": "Pope or Emperor? John of Salisbury, Dante and Marsilius",
+   "tier": 3,
+   "grade": 7,
+   "era": "M",
+   "thinkers": [
+    "John of Salisbury",
+    "Dante",
+    "Marsilius of Padua"
+   ],
+   "map_lines": [
+    "G7.M6"
+   ],
+   "scope": "Who holds power, and from where, in medieval thought: John of Salisbury (born near Salisbury, England), secretary to two archbishops of Canterbury, wrote the Policraticus (1159), picturing the commonwealth as a body whose head is the prince, whose soul is the clergy, and whose feet are the farmers and workers; a true king rules by law, a tyrant by force, and it is lawful, even right, to kill a tyrant; he was in Canterbury Cathedral when Thomas Becket was murdered (1170) and became Bishop of Chartres; Dante Alighieri of Florence, exiled in 1302, argued in On Monarchy (Monarchia) that the emperor and the pope each receive authority directly from God for their own sphere, and in the Inferno placed the great pagan philosophers in Limbo, calling Aristotle 'the master of those who know' (Inferno IV.131); Marsilius of Padua, once rector of the University of Paris, argued in The Defender of the Peace (1324) that the authority to make law belongs to the whole body of citizens, and that the Church has no power to coerce; condemned by the pope, he fled to Louis of Bavaria at Munich.",
+   "not_here": "Machiavelli: the pilot machiavelli-more-and-erasmus. Aquinas on unjust law: aquinas-and-the-schoolmen.",
+   "target_q": 10,
+   "lane_note": "History keeps the investiture struggle, Becket's murder and the Divine Comedy as literature. The history bank already asks 6 question(s) naming these thinkers (keys include: \"'Abandon all hope, you who enter here.'\"; \"Judas Iscariot\"; \"the Father of the Italian Language\"; \"human reason\"; \"'Are you standing there already, Boniface?'\"; \"Dante\"): check data/questions/history.json and key a different fact.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "grotius-and-the-law-of-nations",
+   "title": "Grotius and the Law of Nations",
+   "tier": 3,
+   "grade": 7,
+   "era": "R",
+   "thinkers": [
+    "Hugo Grotius"
+   ],
+   "map_lines": [
+    "G7.R7"
+   ],
+   "scope": "Hugo Grotius (1583-1645), born at Delft in Holland, a child prodigy who entered the University of Leiden at 11; in The Free Sea (Mare Liberum, 1609) he argued that the oceans belong to no nation and are open to all; caught up in a religious and political quarrel, he was sentenced to life imprisonment in Loevestein castle (1619); in 1621 he escaped hidden in a large chest that brought him books, a plan of his wife Maria van Reigersberch, who stayed behind in his place; in exile in Paris he wrote On the Law of War and Peace (1625): there is a natural law, known by reason, binding on all nations in war and peace, which would hold 'even if we were to grant what cannot be granted without the greatest wickedness, that there is no God' (Prologue 11); the conditions for a just war and its limits; he later served Sweden as ambassador in Paris; shipwrecked on the Baltic, he died at Rostock (1645); 'the father of international law'.",
+   "not_here": "Aquinas's natural law: aquinas-and-the-schoolmen. Locke and the natural-rights chain: natural-rights-from-aquinas-to-the-declaration (T4).",
+   "target_q": 8,
+   "lane_note": "History keeps the Dutch Revolt and the Thirty Years' War. The history bank already asks 1 question(s) naming these thinkers (keys include: \"the medieval Catholic natural-law tradition\"): check data/questions/history.json and key a different fact.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "la-boetie-and-bodin",
+   "title": "La Boétie and Bodin: Free Peoples and Sovereign Kings",
+   "tier": 3,
+   "grade": 7,
+   "era": "R",
+   "thinkers": [
+    "Étienne de La Boétie",
+    "Jean Bodin"
+   ],
+   "map_lines": [
+    "G7.R9"
+   ],
+   "scope": "Two French thinkers of the 1500s on the power of rulers: Étienne de La Boétie (1530-1563), born at Sarlat in Perigord, a judge in the Parlement of Bordeaux, wrote as a young law student (about 1548) the Discourse on Voluntary Servitude: how can one man rule millions? only because they consent to serve him; 'Resolve to serve no more, and you are at once freed'; you need not strike the tyrant, only stop supporting him, and he will fall like a great colossus whose pedestal has been pulled away; habit (custom) is the first reason people serve willingly, then a chain of favourites who profit from the tyrant; the essay was printed by Protestant rebels in the 1570s after his death; Jean Bodin (1530-1596), born at Angers, a lawyer of the Parlement of Paris, wrote the Six Books of the Commonwealth (1576) during France's wars of religion: sovereignty, a word he made central, is 'the absolute and perpetual power of a commonwealth'; the sovereign makes law and is not bound by his own laws, though he is bound by the laws of God and of nature and by his promises; peoples differ by climate (an idea Montesquieu took up); he also argued for religious toleration in his Colloquium of the Seven.",
+   "not_here": "La Boétie's friendship with Montaigne: philosophers-on-friendship (T1). Hobbes's sovereign: the pilot hobbes-locke-and-rousseau (T4). Machiavelli: the pilot machiavelli-more-and-erasmus.",
+   "target_q": 10,
+   "lane_note": "History keeps the French Wars of Religion; economics keeps Bodin's ideas on money and prices. The history bank already asks 1 question(s) naming these thinkers (keys include: \"The loudest man-made sound in history to that point\"): check data/questions/history.json and key a different fact.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "europe-meets-confucius",
+   "title": "Europe Meets Confucius",
+   "tier": 4,
+   "grade": 8,
+   "era": "C",
+   "thinkers": [
+    "Matteo Ricci",
+    "Leibniz",
+    "Christian Wolff",
+    "Voltaire",
+    "François Quesnay"
+   ],
+   "map_lines": [
+    "G8.C1"
+   ],
+   "scope": "How the Enlightenment read Confucius: Matteo Ricci (born at Macerata, Italy, 1552), a Jesuit who reached Beijing in 1601, dressed as a Confucian scholar, studied the classics and wrote in Chinese; the Jesuits' Confucius Sinarum Philosophus ('Confucius, Philosopher of the Chinese', Paris, 1687), the first large Latin translation of the Confucian classics; Leibniz's Novissima Sinica ('News from China', 1697) urged Europe to learn China's practical ethics; in letters with the Jesuit Joachim Bouvet (1701) he found that the hexagrams of the I Ching matched his binary numbers; Christian Wolff's lecture on the practical philosophy of the Chinese at the University of Halle (1721) praised a morality founded on reason without revelation, and King Frederick William I expelled him from Prussia on pain of hanging (1723); he returned in triumph under Frederick the Great (1740); Voltaire hung a portrait of Confucius in his study and praised China's government by scholars; François Quesnay, physician at Versailles, was called 'the Confucius of Europe' and urged the French king to copy the Chinese emperor's spring ploughing ceremony.",
+   "not_here": "Confucius's own teachings: confucius-teachings (T2). Leibniz's philosophy: leibniz. Voltaire's own works: voltaire-candide-and-tolerance. That the Jesuits gave Confucius his Latin name (history bank).",
+   "target_q": 9,
+   "lane_note": "Economics keeps Quesnay's economics; maths keeps binary arithmetic. The history bank already asks 7 question(s) naming these thinkers (keys include: \"He said one squeezes the orange and throws away the peel\"; \"He wrote the committee's verdict himself\"; \"A clock\"; \"The Republic of Letters\"; \"into the Bastille prison\"; \"his English biographer wrote it in a book on him\"): check data/questions/history.json and key a different fact. The economics bank already asks 3 question(s) naming these thinkers (keys include: \"Tableau economique\"; \"Laissez faire, laissez passer\"; \"Agriculture\"): check data/questions/economics.json and key a different fact.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "the-enlightenment-carried-abroad",
+   "title": "The Enlightenment Carried Abroad: Bolívar, Roy and Fukuzawa",
+   "tier": 4,
+   "grade": 8,
+   "era": "E",
+   "thinkers": [
+    "Simón Bolívar",
+    "Ram Mohan Roy",
+    "Fukuzawa Yukichi"
+   ],
+   "map_lines": [
+    "G8.E17"
+   ],
+   "scope": "Three men who carried Enlightenment ideas to their own lands: Simón Bolívar (born at Caracas, 1783), taught as a boy by Simon Rodriguez, who raised him on Rousseau's Emile; in Rome in 1805, on the Monte Sacro, he swore not to rest until South America was free of Spain; in the Jamaica Letter (1815) and the Angostura Address (1819) he set out his ideas of republics, warning that peoples long kept from self-government needed strong institutions, and urged the abolition of slavery; Ram Mohan Roy (born at Radhanagar, Bengal, 1772), who knew Persian, Arabic, Sanskrit and English, campaigned against sati, the burning of widows (banned in Bengal in 1829), founded the Brahmo Sabha (1828), argued for modern schools teaching science and for freedom of the press, and died at Bristol, England (1833); Fukuzawa Yukichi (born at Osaka, 1835), who learned Dutch and English and travelled to America and Europe, wrote An Encouragement of Learning (1872), which opens 'Heaven does not create one man above another man, nor one man below another man', founded Keio, Japan's first private university, and appears on the 10,000-yen note.",
+   "not_here": "Rousseau's Emile itself: rousseaus-other-books. Modern Asian philosophers (Tagore, Vivekananda): philosophers-of-modern-asia (T5).",
+   "target_q": 9,
+   "lane_note": "History keeps Bolívar's wars, British India and the Meiji reforms. The history bank already asks 3 question(s) naming these thinkers (keys include: \"The Liberator\"; \"Constitutional monarchies under a European prince\"; \"'He who serves a revolution is plowing the sea'\"): check data/questions/history.json and key a different fact.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "chinas-critics-of-despotism",
+   "title": "China's Critics of Despotism: Huang Zongxi, Gu Yanwu and Wang Fuzhi",
+   "tier": 4,
+   "grade": 8,
+   "era": "C",
+   "thinkers": [
+    "Huang Zongxi",
+    "Gu Yanwu",
+    "Wang Fuzhi"
+   ],
+   "map_lines": [
+    "G8.C2"
+   ],
+   "scope": "Three Chinese philosophers who, in the same decades as Hobbes and Locke, asked what a ruler is for: when the Ming dynasty fell and the Manchu Qing took China (1644), each fought or refused to serve the conquerors and turned to writing; Huang Zongxi (born at Yuyao, Zhejiang, 1610), whose father died in a Ming prison, wrote Waiting for the Dawn: A Plan for the Prince (1663): in ancient times the people of the realm were the host and the ruler was the guest; now the ruler is the host and treats the realm as his private property, so 'the great harm of the world is the ruler'; ministers serve the people, not the ruler's family; law should serve all under heaven; the schools should be places where government is openly criticised; Gu Yanwu (born at Kunshan, Jiangsu, 1613) travelled north China studying geography, history and the land for practical learning; in his Record of Daily Knowledge he distinguished the fall of a dynasty, which concerns its rulers and ministers, from the fall of 'all under heaven' (civilisation itself), for which even the humblest commoner is responsible, an idea later condensed (by Liang Qichao, about 1915) into the famous saying 'the rise and fall of the realm is every man's responsibility'; Wang Fuzhi (born at Hengyang, Hunan, 1619) hid for some forty years near Mount Chuanshan, writing on history and the classics; his works were printed only in the 1800s.",
+   "not_here": "Confucius's and Mencius's views of the ruler: confucius-teachings and mencius-and-xunzi (T2). Locke's answer: the pilot hobbes-locke-and-rousseau.",
+   "target_q": 9,
+   "lane_note": "History keeps the Ming-Qing transition.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "women-of-the-age-of-reason",
+   "title": "Women Philosophers of the Age of Reason",
+   "tier": 4,
+   "grade": 8,
+   "era": "E",
+   "thinkers": [
+    "Margaret Cavendish",
+    "Anne Conway",
+    "Mary Astell",
+    "Damaris Masham"
+   ],
+   "map_lines": [
+    "G8.E14"
+   ],
+   "scope": "Four English women philosophers of the 1600s and early 1700s: Margaret Cavendish, Duchess of Newcastle (born at Colchester, 1623), who spent the English Civil War in exile in Paris and Antwerp, wrote books of natural philosophy arguing that all matter thinks and moves itself, and The Description of a New World, Called the Blazing World (1666), an early tale of another world reached through the North Pole; in 1667 she became the first woman to attend a meeting of the Royal Society; Anne Conway (born in London, 1631), who suffered lifelong headaches and studied at Ragley Hall in Warwickshire; her Principles of the Most Ancient and Modern Philosophy, published in Latin after her death (1690), argued against Descartes and Hobbes that the world is made of living, spiritual substance, and Leibniz praised it; Mary Astell (born at Newcastle upon Tyne, 1666), who lived in Chelsea, proposed a college for women in A Serious Proposal to the Ladies (1694) and asked, in the preface to Some Reflections upon Marriage (1706), 'If all men are born free, how is it that all women are born slaves?'; Damaris Masham (born at Cambridge, 1659), daughter of the philosopher Ralph Cudworth, wrote A Discourse Concerning the Love of God (1696), corresponded with Leibniz, and gave John Locke a home at Oates in Essex, where he died in 1704.",
+   "not_here": "Wollstonecraft and de Gouges: wollstonecraft-and-the-rights-of-woman. Elisabeth of Bohemia: descartes-and-elisabeth (T3). Émilie du Châtelet: the-encyclopedists.",
+   "target_q": 9,
+   "lane_note": "Science keeps the Royal Society's experiments.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "philosophers-of-modern-asia",
+   "title": "Philosophers of Modern Asia",
+   "tier": 5,
+   "grade": 9,
+   "era": "T",
+   "thinkers": [
+    "Vivekananda",
+    "Rabindranath Tagore",
+    "Nishida Kitarō",
+    "Sarvepalli Radhakrishnan"
+   ],
+   "map_lines": [
+    "G9.T12"
+   ],
+   "scope": "Four philosophers who carried Asian thought into the modern world: Swami Vivekananda (born Narendranath Datta in Calcutta, 1863), a disciple of the mystic Ramakrishna, opened his speech at the Parliament of the World's Religions in Chicago (11 September 1893) with 'Sisters and brothers of America', taught Vedanta in America and Britain, and founded the Ramakrishna Mission; Rabindranath Tagore (born in Calcutta, 1861), poet, composer and thinker, the first non-European to win the Nobel Prize in Literature (1913, for Gitanjali), founded a school (1901) and then a university at Santiniketan, wrote the national anthems of India and Bangladesh, and talked with Einstein in Berlin (1930) about whether truth exists apart from human minds; Nishida Kitarō (born at Unoke, Ishikawa, 1870), founder of the Kyoto School, joined Zen experience and Western philosophy in An Inquiry into the Good (1911), on 'pure experience'; the canal-side Philosopher's Path in Kyoto is named for his daily walks; Sarvepalli Radhakrishnan (born at Tiruttani, 1888), professor of Eastern religions at Oxford, interpreter of Indian philosophy to the West, and President of India (1962-67); when students asked to celebrate his birthday he asked that 5 September be kept as Teachers' Day instead.",
+   "not_here": "Gandhi: nonviolence-tolstoy-gandhi-and-king. Fukuzawa and Ram Mohan Roy: the-enlightenment-carried-abroad (T4). Shankara's Vedanta: nagarjuna-and-shankara (T3).",
+   "target_q": 9,
+   "lane_note": "Theology keeps religious doctrine.",
+   "framing_note": "",
+   "quarry": []
+  },
+  {
+   "id": "four-oxford-women",
+   "title": "Anscombe, Foot, Murdoch and Midgley",
+   "tier": 5,
+   "grade": 9,
+   "era": "T",
+   "thinkers": [
+    "Elizabeth Anscombe",
+    "Philippa Foot",
+    "Iris Murdoch",
+    "Mary Midgley"
+   ],
+   "map_lines": [
+    "G9.T11"
+   ],
+   "scope": "Four women who studied at Oxford during the Second World War, when many men were away, and changed moral philosophy: Elizabeth Anscombe (born at Limerick, 1919), Wittgenstein's student and translator, protested in 1956 when Oxford gave an honorary degree to President Truman, calling the atomic bombing of Hiroshima and Nagasaki the murder of innocents; her paper 'Modern Moral Philosophy' (1958) argued for a return to Aristotle's virtues and gave the word 'consequentialism'; Philippa Foot (born at Owston Ferry, Lincolnshire, 1920) introduced the trolley problem in 'The Problem of Abortion and the Doctrine of the Double Effect' (1967): the driver of a runaway tram can steer from a track with five men on it to a track with one; is that different from a judge framing one innocent man to stop a riot?; Natural Goodness (2001): moral goodness as a kind of natural goodness, like a healthy plant's; Iris Murdoch (born in Dublin, 1919), novelist (The Sea, the Sea won the Booker Prize, 1978) and philosopher: The Sovereignty of Good (1970): moral life is a matter of attention; looking at a hovering kestrel, her anxious self-absorption vanishes; Mary Midgley (born in London, 1919), who did not publish her first book until she was 59: Beast and Man (1978): human beings are animals with a nature; she attacked 'scientism' and the language of 'the selfish gene'.",
+   "not_here": "Aquinas's doctrine of double effect itself: aquinas-and-the-schoolmen (T3). A self-driving-car trolley (AI bank).",
+   "target_q": 10,
+   "lane_note": "",
+   "framing_note": "NEUTRAL (moral_vision 3.10): the trolley is an open question; ask who posed it and what it was built to show, never which choice is right.",
+   "quarry": [
+    "the-trolley-problem"
+   ]
+  }
+ ],
+ "split_2026_12_07": [
+  {
+   "id": "montaigne-and-bacon",
+   "title": "Montaigne and Bacon: Doubt and Experiment",
+   "tier": 3,
+   "grade": 7,
+   "era": "R",
+   "thinkers": [
+    "Montaigne",
+    "Francis Bacon"
+   ],
+   "map_lines": [
+    "G7.R3",
+    "G7.R8"
+   ],
+   "scope": "Two great writers of the late Renaissance: Michel de Montaigne (1533-1592), born at the Château de Montaigne near Bordeaux, raised speaking Latin before French; a judge and later mayor of Bordeaux; at 38 he retired to his tower library, where he had sayings painted on the ceiling beams, and wrote the Essays (1580), a new kind of writing: essai means 'attempt' or 'trial'; his motto 'What do I know?' (Que sais-je?) on a medal with a balance; 'When I play with my cat, who knows whether she is not passing the time with me more than I with her?' (Apology for Raymond Sebond); 'On Cannibals', after meeting Tupinamba men from Brazil at Rouen: 'each man calls barbarism whatever is not his own custom'; Francis Bacon (1561-1626), born in London, Lord Chancellor of England; the Novum Organum ('New Instrument', 1620): knowledge should be built up slowly from many careful observations and experiments, not from old authorities; the four idols that mislead the mind: of the Tribe (human nature), the Cave (one's own habits), the Marketplace (words) and the Theatre (philosophical systems); New Atlantis (1627), a tale of an island with Salomon's House, a college for research; The Advancement of Learning (1605).",
+   "not_here": "Montaigne's friendship with La Boétie: philosophers-on-friendship (T1). Descartes: descartes-and-elisabeth. Bacon's death, his ant-spider-bee and 'knowledge is power' (history bank).",
+   "target_q": 10,
+   "lane_note": "The history bank already asks 9 question(s) naming these thinkers (keys include: \"The Diamond Sutra\"; \"make windows into men's hearts\"; \"The bee\"; \"Stuffed a chicken with snow\"; \"The New Instrument\"; \"The Idols of the Marketplace\"): check data/questions/history.json and key a different fact.",
+   "framing_note": "",
+   "quarry": [
+    "bacons-four-idols-of-the-mind",
+    "knowledge-is-power-and-the-experimental-method",
+    "bacons-death-by-snow"
+   ]
+  },
+  {
+   "id": "montesquieu-and-the-federalist",
+   "title": "Montesquieu and the Federalist: Dividing Power",
+   "tier": 4,
+   "grade": 8,
+   "era": "E",
+   "thinkers": [
+    "Montesquieu",
+    "James Madison",
+    "Alexander Hamilton",
+    "John Jay"
+   ],
+   "map_lines": [
+    "G8.E2"
+   ],
+   "scope": "How the founders divided power, and where they found the idea: Montesquieu (Charles-Louis de Secondat, baron de La Brede et de Montesquieu, born near Bordeaux in 1689), after two years in England (1729-31), wrote The Spirit of the Laws (1748), holding up England's constitution as a model of political liberty: liberty survives only where the legislative, executive and judicial powers are in different hands, so that power checks power; laws should fit a people's climate, customs and religion; the Federalist Papers, 85 essays published in New York newspapers (1787-88) under the name 'Publius' to win ratification, written by James Madison, Alexander Hamilton and John Jay (Hamilton wrote most, Jay five); Federalist 10 (Madison): faction, people united by a passion or interest against others' rights, is sown in human nature; a large republic, with many interests, keeps any one faction from ruling; Federalist 51 (Madison): 'If men were angels, no government would be necessary'; 'Ambition must be made to counteract ambition'; Federalist 78 (Hamilton): the judiciary, having neither force nor will but only judgement, is 'the least dangerous' branch; Federalist 1 (Hamilton): whether societies can establish good government 'from reflection and choice' or must depend on 'accident and force'.",
+   "not_here": "The three branches in plain words: thinkers-behind-a-new-nation (T1). Federalist 47's tyranny line and 'the oracle' (history bank).",
+   "target_q": 11,
+   "lane_note": "The history bank already asks 44 question(s) naming these thinkers (keys include: \"Alexander Hamilton\"; \"He wrote a vivid published account of the hurricane\"; \"The permanent national capital, built on the Potomac\"; \"Aaron Burr, the sitting Vice President\"; \"Congress holds implied powers, so it may charter a bank\"; \"Religion, speech, press, assembly, and petition\"): check data/questions/history.json and key a different fact. The economics bank already asks 5 question(s) naming these thinkers (keys include: \"Bills of credit\"; \"Even unpopular ideas can survive if some people value them\"; \"His personal library at 219 Madison Avenue\"; \"About $25 million in 15 minutes\"; \"Trust Company of America\"): check data/questions/economics.json and key a different fact.",
+   "framing_note": "",
+   "quarry": [
+    "montesquieu-and-the-separation-of-powers",
+    "the-american-founding-as-applied-contract"
    ]
   }
  ]

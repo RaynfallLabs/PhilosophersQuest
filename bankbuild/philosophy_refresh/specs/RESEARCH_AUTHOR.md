@@ -80,8 +80,10 @@ unit**, so each thinker is an answer at most once. Tag each question's
   student, the book written, the life fact that matters to the thought.
 - `how`: how we know: a source, a translation, a misattribution (mostly T4-T5).
 Every unit has at least one `lives` question that places a thinker in his age
-and land or city (the when-and-where rule), and a spread of the other strands
-(a mostly-quote unit still asks what one quote means).
+and land or city (the when-and-where rule), tied to what it shaped in his
+thought, and a spread of the other strands (a mostly-quote unit still asks
+what one quote means). A fallacy unit (no thinker of its own) may tag its
+questions `ideas` and `how`, and needs no `lives` question.
 
 **The question forms** (mix them; never all one form):
 1. **Quote to thinker.** The real line in the stem; four real thinkers of the
@@ -95,14 +97,53 @@ and land or city (the when-and-where rule), and a spread of the other strands
    Thales's "all is water"), said in plain words.
 4. **Idea to thinker.** "Which thinker taught that all things are made of
    water?" Four real thinkers of the age.
-5. **Who, when, where.** The thinker's land or city, his age (as a century,
-   an era or "about N years ago", NEVER a bare year), the order of thinkers,
-   who lived at the same time, who taught whom, where a book was written.
+5. **Who, when, where, and why it mattered.** The thinker's land or city,
+   his age (as a century, an era or "about N years ago", NEVER a bare year),
+   the order of thinkers, who taught whom, where a book was written: ALWAYS
+   tied to what it led to in his thought or work (see "Life facts must
+   matter" below).
 6. **The famous thought experiment, ONCE in the whole bank** (your brief
    says if your unit owns one): what was it built to show? A second is
    allowed only where it advances the idea.
 7. **Who really said it** (T4-T5, or where your brief says): a famous
    misattribution, told honestly: "Who actually wrote...?"
+
+**Life facts must matter (Brandon, 2026-12-07).** "Some of these are not
+strong, like 'where did such and such grow up or live?' or 'what language did
+random philosopher learn to speak?' Those items need to somehow influence, in
+the context of the question, what they went on to do, not just random
+factoids." So a `lives` question never asks a bare place, date, language,
+habit or oddity. It asks the life fact TOGETHER WITH what it led to or
+explains in his thought or work, and the link is in the question: the stem
+sets it up, or the answer states it.
+- Weak: "Which city was Kant born in?" / "Which language did young Mill
+  learn at three?" / "Where is Bentham's preserved body today?"
+- Strong: "Mill was drilled in Greek from the age of three to become a
+  reasoning machine for Bentham's cause; at twenty he fell into despair. What
+  rescued him, and changed what he believed about pleasure?" (the poetry of
+  Wordsworth: feelings, not only calculation, matter) / "Hobbes fled England
+  as civil war came, and wrote Leviathan in exile. What did the war teach him
+  people fear most without a government?" / "Machiavelli wrote The Prince on
+  his farm after the Medici dismissed and jailed him. What was he hoping the
+  book would win him?"
+- The place and the age are still taught (the goal names them), as the
+  setting that shaped the thought.
+
+**Fallacy units** (their framing note starts FALLACIES): each question
+EXPLAINS a fallacy (what the move does, why it fails, the real distinction it
+blurs, where its name comes from, who named it). A short everyday or
+historical example inside the stem may illustrate; never a long scenario to
+diagnose (that is the old drill), never a current political example. Forms:
+"What does a person committing the straw-man fallacy do?", "Why does an
+attack on the arguer not answer the argument?", "The red herring takes its
+name from what?", "Which philosopher first wrote of the argumentum ad
+hominem?". The wrong choices are other real fallacies or real
+misunderstandings of the one asked.
+
+**Length.** Brandon, 2026-12-07: "we don't need extremely short sentences
+here, although conciseness is beneficial, because these are not timed
+quizzes." Write the stem in full sentences that make the question clear and
+carry the link between a life and a thought; concise, never clipped.
 
 **The tier is the grade.** The test is the FACT: would a student of this
 grade meet it and grasp it? Every question must be CLEAR to a student of this
@@ -220,6 +261,8 @@ studied the unit, and again as one who has:
    any of them?
 4. Is every quotation exactly as your fact sheet records it from its source?
 5. Is the fact one this grade meets and can grasp?
+6. Is every life fact tied, in the question itself, to what it led to in the
+   thinker's thought or work? A bare place, date, language or habit fails.
 Fix what fails. Then re-run the gate.
 
 ## Rules

@@ -69,6 +69,9 @@ check these in turn:
    wrong-choice quotation a real line by a real other thinker?
 6. Does the new context give away another question's answer in the unit?
 7. Is any thinker now keyed twice in the unit?
+8. Is every life fact tied, in the question itself, to what it led to in the
+   thinker's thought or work (Brandon, 2026-12-07: no random factoids)?
+   Stems need not be short; write full, clear sentences.
 Fix what fails before you write `final.json`.
 
 ## Rules
