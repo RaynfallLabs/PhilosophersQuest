@@ -1,0 +1,457 @@
+{
+ "unit": "kant-bentham-and-mill",
+ "questions": {
+  "35b43c2695": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation 'So act that you treat humanity, whether in your own person or in the person of any other, always at the same time as an end, never merely as a means' matches a standard translation (Groundwork Ak 4:429)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/persons-means/",
+     "note": "SEP prints exactly this wording (Kant 1785, Ak 429, Gregor's Cambridge translation). Abbott: 'So act as to treat humanity, whether in thine own person or in that of any other, in every case as an end withal, never as means only' (Gutenberg 5682)."
+    },
+    {
+     "claim": "Key: Immanuel Kant gave this rule",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm"
+    },
+    {
+     "claim": "Groundwork of the Metaphysics of Morals dated 1785; the Formula of Humanity is the second form of the categorical imperative",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/kant-moral/"
+    },
+    {
+     "claim": "Wrong choice John Stuart Mill: did not give this rule; judged acts by the happiness they promote (Utilitarianism ch. II)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+    },
+    {
+     "claim": "Wrong choice David Hume: did not give this rule; virtue is what wins a spectator's approbation",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/hume-moral/"
+    },
+    {
+     "claim": "Wrong choice Jean-Jacques Rousseau: did not give this formula; he praised conscience as an 'immortal voice from heaven' (Emile IV, Foxley)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5427/5427-h/5427-h.htm",
+     "note": "Rousseau strongly influenced Kant's ethics, but the quoted formula is Kant's own wording; no defensible second key."
+    },
+    {
+     "claim": "Context: Mill judged acts by happiness, Hume by approval, Rousseau trusted conscience",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/hume-moral/"
+    }
+   ]
+  },
+  "a6bcd1ae68": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kant's case: a man forced by necessity to borrow money, knowing he cannot repay, promising to repay in a definite time (Groundwork Ak 4:422)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm",
+     "note": "Abbott: 'Another finds himself forced by necessity to borrow money. He knows that he will not be able to repay it...' and must 'promise stoutly to repay it in a definite time'."
+    },
+    {
+     "claim": "Key: if everyone made such promises, no one would believe a promise",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm",
+     "note": "Abbott: as a universal law 'the promise itself would become impossible ... since no one would consider that anything was promised to him'."
+    },
+    {
+     "claim": "Wrong choice: lender loses more happiness than borrower gains (Bentham's style of weighing), not Kant's ground",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bentham/bnthPML4.html"
+    },
+    {
+     "claim": "Wrong choice: not what a person of good character would do (Aristotle's virtue standard), not Kant's ground",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Aristotle/nicomachaen.2.ii.html"
+    },
+    {
+     "claim": "Wrong choice: fear of losing his good name and credit is the prudential reason Kant set aside (Groundwork, First Section, Ak 4:402-403)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm",
+     "note": "Abbott: Kant separates 'Whether it is prudent, or whether it is right' and notes the prudent man's fear that 'credit once lost may be much more injurious'; such a maxim rests only on fear of consequences."
+    },
+    {
+     "claim": "Context: Groundwork 1785; Bentham weighs happiness, Aristotle asks what a good person would do, Kant rejects prudence",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/kant-moral/"
+    }
+   ]
+  },
+  "9455562d7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The case: a murderer asks whether our friend whom he pursues has taken refuge in our house (as Kant quotes Constant, Ak 8:425)",
+     "result": "ok",
+     "source": "https://korpora.org/kant/aa08/425.html",
+     "note": "German: 'daß die Lüge gegen einen Mörder, der uns fragte, ob unser von ihm verfolgter Freund sich nicht in unser Haus geflüchtet, ein Verbrechen sein würde'."
+    },
+    {
+     "claim": "Kant's essay 'On a Supposed Right to Lie' published 1797 (Berlinische Blätter), when Kant was 73: 'late in his life'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/On_a_Supposed_Right_to_Tell_Lies_from_Benevolent_Motives"
+    },
+    {
+     "claim": "Key: not lie, since truthfulness is a duty whatever harm may follow",
+     "result": "ok",
+     "source": "https://korpora.org/kant/aa08/426.html",
+     "note": "Ak 8:426: 'Wahrhaftigkeit in Aussagen, die man nicht umgehen kann, ist formale Pflicht des Menschen gegen jeden, es mag ihm oder einem andern daraus auch noch so großer Nachtheil erwachsen.'"
+    },
+    {
+     "claim": "Context: truthfulness an unconditional command of reason (Ak 8:427)",
+     "result": "ok",
+     "source": "https://korpora.org/kant/aa08/427.html",
+     "note": "'ein heiliges, unbedingt gebietendes, durch keine Convenienzen einzuschränkendes Vernunftgebot: in allen Erklärungen wahrhaft (ehrlich) zu sein.'"
+    },
+    {
+     "claim": "Wrong choice / context: Constant held that no one has a right to a truth that harms others",
+     "result": "ok",
+     "source": "https://korpora.org/kant/aa08/425.html",
+     "note": "Ak 8:425 (Kant quoting Constant): 'Kein Mensch aber hat Recht auf eine Wahrheit, die anderen schadet.' Kant rejected this, so not also his view."
+    },
+    {
+     "claim": "Wrong choice / context: Mill allowed a denial to a malefactor to save someone from great and unmerited evil (Utilitarianism ch. II)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+     "note": "Mill: withholding information 'from a male-factor' that 'would preserve some one ... from great and unmerited evil, and when the withholding can only be effected by denial'."
+    },
+    {
+     "claim": "Wrong choice / context: Augustine forbade the lie for the liar's eternal life (On Lying)",
+     "result": "ok",
+     "source": "https://www.newadvent.org/fathers/1312.htm",
+     "note": "'Since then by lying eternal life is lost, never for any man's temporal life must a lie be told.' Kant's ground is reason's unconditional law, not the soul, so the choice is truly wrong for Kant."
+    }
+   ]
+  },
+  "3ed8a76a63": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Kant was born in Königsberg (22 April 1724) and died there (12 February 1804)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Immanuel_Kant",
+     "note": "Grokipedia and Wikipedia agree on both dates and the city."
+    },
+    {
+     "claim": "He studied and taught at its university (entered 1740; lectured from 1755; professor 1770; retired 1796): 'some forty years'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Immanuel_Kant",
+     "note": "1755-1796 is about 41 years."
+    },
+    {
+     "claim": "'Almost his whole life' in the city",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/kant/",
+     "note": "Correctly hedged: Kant spent several years (c. 1748-1754) as a household tutor in the East Prussian countryside, otherwise lived in Königsberg."
+    },
+    {
+     "claim": "Watch-setting walk told as a story ('the story goes'; context: 'a story told of him, not a recorded fact')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+     "note": "Wikipedia: 'It was said that neighbors would set their watches by his daily walks.' Naragon (Manchester) treats the clock image as 'famous, if not entirely accurate' (it goes back to Heine). Grokipedia states it as fact, but the draft rightly tells it as a story."
+    },
+    {
+     "claim": "Context: Königsberg a Baltic port of East Prussia, now Kaliningrad in Russia",
+     "result": "ok",
+     "source": "https://www.britannica.com/place/Kaliningrad",
+     "note": "Britannica: Kaliningrad, formerly Königsberg (1255-1946), a seaport; a Hanseatic city on the Pregel near the Baltic."
+    },
+    {
+     "claim": "Wrong choices Vienna, Leipzig, Heidelberg: Kant never studied, taught or lived there",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/kant/"
+    }
+   ]
+  },
+  "4bf6cd6b71": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Bentham wrote 'it is the greatest happiness of the greatest number that is the measure of right and wrong', calling it a 'fundamental axiom', in A Fragment on Government (1776)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/bentham/",
+     "note": "SEP quotes the exact words and 'fundamental axiom' (Fragment, 1776, Preface). Grokipedia agrees."
+    },
+    {
+     "claim": "Wrong choice: 'Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them' is Hume's, Treatise (1739-40) 2.3.3.4",
+     "result": "ok",
+     "source": "https://davidhume.org/texts/t/2/3/3"
+    },
+    {
+     "claim": "Wrong choice: 'God makes all things good; man meddles with them and they become evil' opens Rousseau's Emile (1762), Foxley translation",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5427/5427-h/5427-h.htm"
+    },
+    {
+     "claim": "Wrong choice: 'Out of the crooked timber of humanity no straight thing was ever made' is Kant's (Idea for a Universal History, 1784, Sixth Proposition) in Isaiah Berlin's rendering",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Immanuel_Kant",
+     "note": "German: 'aus so krummem Holze, als woraus der Mensch gemacht ist, kann nichts ganz Gerades gezimmert werden.' Princeton UP calls the title 'Isaiah Berlin's preferred rendering' of his favourite Kant quotation (adapted from Collingwood's version), so 'Berlin's famous rendering' is fair. https://press.princeton.edu/titles/9983.html"
+    },
+    {
+     "claim": "Stem: all four lines are from the 1700s (Hume 1739, Rousseau 1762, Bentham 1776, Kant 1784)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/bentham/"
+    },
+    {
+     "claim": "No wrong-choice line is also Bentham's",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/bentham/"
+    }
+   ]
+  },
+  "ffad1cb249": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Bentham's will asked that his body be dissected and then preserved as an 'auto-icon'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jeremy_Bentham",
+     "note": "Grokipedia: his will called for public dissection, after which he would be preserved as an 'auto-icon'. Wikipedia quotes the will (30 May 1832) leaving his body to Southwood Smith for that purpose."
+    },
+    {
+     "claim": "Stem: skeleton dressed in his own clothes, with a wax head, in a glass case",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+     "note": "Skeleton padded with hay, dressed in his clothes, given a wax head; in 2020 put into a new glass display case."
+    },
+    {
+     "claim": "Key: on show at University College London; came to UCL in 1850; since 2020 at the entrance of UCL's Student Centre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+     "note": "Southwood Smith offered it in March 1850 to Henry Brougham, who accepted it for UCL; moved to the Student Centre entrance in 2020. SEP: still viewable at UCL."
+    },
+    {
+     "claim": "Context: called UCL's 'spiritual founder', though his part in the founding was small",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+     "note": "Wikipedia: described as the 'spiritual founder' of UCL; 'his direct involvement in the university's founding was limited'."
+    },
+    {
+     "claim": "Context: born and died in London; entered Queen's College, Oxford, at twelve",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/bentham/",
+     "note": "SEP: born London 15 Feb 1748, died there 6 June 1832; entered Queen's College, Oxford, 'at the age of twelve' (1760)."
+    },
+    {
+     "claim": "Wrong choices British Museum, Westminster Abbey, University of Oxford: the auto-icon is not kept at any of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jeremy_Bentham"
+    }
+   ]
+  },
+  "bffc8a1434": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation 'it is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied' is Mill's, Utilitarianism ch. II",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+    },
+    {
+     "claim": "Utilitarianism dated 1861 (Fraser's Magazine, Oct-Dec 1861; book 1863)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Utilitarianism_(book)"
+    },
+    {
+     "claim": "Key: some kinds of pleasure are higher and worth more than others",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+     "note": "Mill: 'some kinds of pleasure are more desirable and more valuable than others'; the test is the decided preference of 'all or almost all who have experience of both' (both in ch. II, as the context says)."
+    },
+    {
+     "claim": "Wrong choice: every pleasure worth the same in equal amount (Bentham's quantity view); not Mill's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Utilitarianism_(book)",
+     "note": "Grokipedia: Bentham measured pleasures only quantitatively; Mill added quality."
+    },
+    {
+     "claim": "Wrong choice: only virtue is good, pleasure neither good nor bad (the Stoics); not Mill's",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "SEP 4.3: 'only virtue is good'; life, health, pleasure, wealth are indifferent, neither good nor bad (Diogenes Laertius). Mill makes happiness (pleasure) the end, so not also his view."
+    },
+    {
+     "claim": "Wrong choice: happiness good only in one whose will makes him worthy of it (Kant, Groundwork Ak 4:393); not Mill's",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5682/5682-h/5682-h.htm",
+     "note": "Abbott: 'Thus a good will appears to constitute the indispensable condition even of being worthy of happiness.'"
+    }
+   ]
+  },
+  "d96564a53e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Bentham's own words: push-pin 'is of equal value with the arts and sciences of music and poetry' (The Rationale of Reward, Book III, ch. 1)",
+     "result": "ok",
+     "source": "https://laits.utexas.edu/poltheory/bentham/rr/index.html",
+     "note": "'Prejudice apart, the game of push-pin is of equal value with the arts and sciences of music and poetry.'"
+    },
+    {
+     "claim": "The Rationale of Reward dated 1825",
+     "result": "ok",
+     "source": "https://humanum.arts.cuhk.edu.hk/humftp/Faculty/kwan_tw/E-text/Bentham/benbib.htm",
+     "note": "First English edition London, John and H. L. Hunt, 1825 (Richard Smith, from Dumont's French of 1811); Wikipedia cites an 1830 reissue (p. 206). 1825 is right for first publication."
+    },
+    {
+     "claim": "Push-pin a children's game played with pins on a table",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Push-pin_(game)"
+    },
+    {
+     "claim": "Key: John Stuart Mill gave the short form 'quantity of pleasure being equal, push-pin is as good as poetry' (essay 'Bentham', London and Westminster Review, 1838)",
+     "result": "ok",
+     "source": "https://laits.utexas.edu/poltheory/jsmill/diss-disc/bentham/bentham.s04.html",
+     "note": "Mill: 'He says, somewhere in his works, that, \"quantity of pleasure being equal, push-pin is as good as poetry\"'. Note that Mill put the short form in quotation marks as Bentham's own words: a (charitable) misquotation, as CUWS calls it, rather than a summary he offered as his own."
+    },
+    {
+     "claim": "Context: Mill wrote the line 'while arguing that some pleasures are higher than others'",
+     "result": "error",
+     "source": "https://laits.utexas.edu/poltheory/jsmill/diss-disc/bentham/bentham.s04.html",
+     "note": "Wrong. The 1838 line comes in Mill's account of Bentham's dislike of poetry ('Words, he thought, were perverted from their proper office...'), and Mill goes straight on: 'but this is only a paradoxical way of stating what he would equally have said of the things which he most valued and admired.' He is not arguing for higher pleasures there; that argument is in Utilitarianism ch. II (1861). Fix the context to, e.g.: 'Mill wrote it in his 1838 essay on Bentham, quoting it as something Bentham \"says, somewhere in his works\"; in Utilitarianism (1861) Mill went on to argue that some pleasures are higher than others.' The grade_note's 'it shows the very point on which Mill parted from him' should be softened the same way."
+    },
+    {
+     "claim": "Stem: Mill 'disagreed with him'",
+     "result": "ok",
+     "source": "https://laits.utexas.edu/poltheory/jsmill/diss-disc/bentham/bentham.s03.html",
+     "note": "Fair as a description of Mill: the 1838 essay criticizes Bentham's theory of life and his narrow view of human nature, and Utilitarianism (1861) breaks with him on the quality of pleasures. But in the push-pin sentence itself Mill was explaining Bentham, not refuting him, so the context must not say he wrote it while arguing against Bentham (see the error above)."
+    },
+    {
+     "claim": "Wrong choices Hazlitt, Dickens, Carlyle: all attacked Bentham's way of thinking; none wrote the push-pin line",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Spirit_of_the_Age",
+     "note": "Hazlitt's Spirit of the Age (1825) essay on Bentham: 'He reasons upon principles, but he does not feel them.' Dickens's Hard Times (1854) critiques utilitarian principles (https://grokipedia.com/page/Hard_Times_(novel)). Carlyle opposed utilitarianism ('Signs of the Times', 1829; Latter-Day Pamphlets, 1850; https://grokipedia.com/page/Thomas_Carlyle). The short form is Mill's (Wikipedia, Push-pin)."
+    }
+   ]
+  },
+  "08b2684407": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mill born in London in 1806",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10378/10378-h/10378-h.htm",
+     "note": "Autobiography ch. I: 'I was born in London, on the 20th of May, 1806' (Pentonville, per Grokipedia)."
+    },
+    {
+     "claim": "Taught at home by his father James Mill, a close ally of Bentham, who meant to raise him as a defender of Bentham's ideas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Stuart_Mill",
+     "note": "Grokipedia: educated 'with the explicit aim of cultivating a defender of utilitarian philosophy'. Autobiography ch. II: 'the close intimacy which existed between him [Bentham] and my father'."
+    },
+    {
+     "claim": "Key: Greek at three (and context: 'he had been told' so)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10378/10378-h/10378-h.htm",
+     "note": "'I have no remembrance of the time when I began to learn Greek; I have been told that it was when I was three years old.' The context reports the hedge honestly."
+    },
+    {
+     "claim": "Wrong choice Latin: begun in his eighth year (context)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10378/10378-h/10378-h.htm",
+     "note": "'In my eighth year I commenced learning Latin.'"
+    },
+    {
+     "claim": "Wrong choices Hebrew and French: not begun at three",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/10378/10378-h/10378-h.htm",
+     "note": "French came during his stay in France at about fourteen (1820-21); Hebrew is not part of his schooling."
+    },
+    {
+     "claim": "Context: depression at twenty, Wordsworth's poems helped him recover and broadened his idea of happiness",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Stuart_Mill",
+     "note": "Grokipedia: crisis from autumn 1826, aged 20, lasting over a year; Wordsworth's poetry aided recovery, 'broadening his conception of happiness'."
+    }
+   ]
+  },
+  "5f64c00af4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Bentham set out seven circumstances (intensity, duration, certainty, propinquity, fecundity, purity, extent) in Introduction to the Principles of Morals and Legislation, ch. IV",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bentham/bnthPML4.html",
+     "note": "Ch. IV 'Value of a lot of pleasure or pain, how to be measured': four for one person, fecundity and purity for an act's tendency, extent for a number of persons; seven in all."
+    },
+    {
+     "claim": "Stem's plain glosses of the seven (how strong, how long, how sure, how soon, what it leads to, how free of the opposite feeling, how many people)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bentham/bnthPML4.html",
+     "note": "Child-level but true. Bentham's purity is 'the chance it has of not being followed by sensations of the opposite kind' and fecundity 'the chance it has of being followed by sensations of the same kind'. Optional tightening: 'how likely it is to bring more of the same' and 'how free it is of pain to follow'."
+    },
+    {
+     "claim": "Date: Introduction published 1789 (printed 1780)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bentham/bnthPML.html"
+    },
+    {
+     "claim": "Context: 'later writers called it the felicific calculus'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/bentham/",
+     "note": "SEP notes Bentham did not use the term 'felicific calculus' himself (Wikipedia's 'which he called' is looser); the draft's wording is the safe one."
+    },
+    {
+     "claim": "Wrong choices Mill, Hume, Hobbes: none proposed this seven-part measure",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/bentham/",
+     "note": "Mill kept the greatest-happiness goal but added quality of pleasure (Utilitarianism ch. II); Hume's ethics rests on sentiments of approbation; Hobbes wrote of appetite and aversion, with no scale of pleasures."
+    },
+    {
+     "claim": "Context: Mill added that pleasures differ in kind",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm"
+    }
+   ]
+  },
+  "65d4d39935": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'the starry heavens above me and the moral law within me' comes from the first sentence of the Conclusion of the Critique of Practical Reason (Ak 5:161)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm",
+     "note": "Abbott's Conclusion opens 'Two things fill the mind with ever new and increasing admiration and awe...' and ends 'the starry heavens above and the moral law within'; the German 'der bestirnte Himmel über mir und das moralische Gesetz in mir' gives 'above me ... within me', the usual modern rendering (Grokipedia quotes it so)."
+    },
+    {
+     "claim": "Critique of Practical Reason dated 1788",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Critique_of_Practical_Reason",
+     "note": "First published 1788, Riga, Hartknoch."
+    },
+    {
+     "claim": "Stem: the sentence was later carved at his tomb",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Critique_of_Practical_Reason",
+     "note": "Grokipedia: the passage 'was inscribed on Kant's tombstone'; at the tomb by Kaliningrad Cathedral an engraved inscription of it stands in German and Russian (https://www.waymarking.com/waymarks/WMEV5T_Immanuel_Kants_Mausoleum_Kaliningrad_Russia). 'Inscribed' would be a touch safer than 'carved', but not wrong."
+    },
+    {
+     "claim": "Wrong choice: 'The eternal silence of these infinite spaces frightens me' is Pascal, Pensées 206 (Trotter)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/18269/18269-h/18269-h.htm"
+    },
+    {
+     "claim": "Wrong choice: 'Conscience! Conscience! Divine instinct, immortal voice from heaven' is Rousseau, Emile Book IV (Foxley)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5427/5427-h/5427-h.htm"
+    },
+    {
+     "claim": "Wrong choice: 'It is owing to their wonder that men both now begin and at first began to philosophize' is Aristotle, Metaphysics I.2 (Ross)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+    },
+    {
+     "claim": "Context: Pascal's spaces bring fear, Kant's heavens admiration and awe",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 ok, 1 error. The one error is the push-pin context (d96564a53e): Mill's 1838 line was not written 'while arguing that some pleasures are higher' (he quoted it as Bentham's saying and called it 'a paradoxical way of stating' what Bentham would say of anything); the higher-pleasures argument is Utilitarianism 1861. The writer's flagged doubts all check out: Kant's 1797 essay and Constant's line confirmed in the Akademie text (8:425-427); 'starry heavens ... me' is the German's own wording; 'crooked timber' is fairly called Berlin's rendering; Carlyle's 'pig-philosophy' is in the fact sheet only (not in any question); push-pin's own words are in the Rationale of Reward (first English ed. 1825); Kant's walk is told as a story; Mill's Greek at three is hedged in the context as he was told; the auto-icon is at UCL's Student Centre since 2020. No wrong choice is also the keyed thinker's view."
+}

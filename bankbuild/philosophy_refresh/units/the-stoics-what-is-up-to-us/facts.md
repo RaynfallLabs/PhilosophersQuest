@@ -140,3 +140,20 @@ F38. Common mix-ups: (a) Epictetus and Epicurus, near-twins in name, led rival s
 ## Overlap with the history bank (checked with bankbuild.philosophy_refresh.overlap)
 
 History already keys: the Painted Porch as the source of the Stoics' name (T5), the *Meditations* written in Greek (T5), written in an army tent at the front (T5), the title "To Himself" (T5), Rusticus lending Marcus Epictetus's teaching (T5, keyed "Stoicism"), Hadrian's nickname for the boy Marcus (T4), and the false "echoes in eternity" line (T5). This unit asks the core attributions in philosophy's own form (who founded the Stoics, whose Handbook, which emperor wrote the line, who tutored Nero) and otherwise keys facts history does not: what is up to us, Seneca's letters, the meaning of "the honourable is the only good" and of "in agreement with nature," Marcus's age, and the English word "stoic."
+
+## Added in the revision (2026-12-06)
+
+F39. QUOTATION. Epictetus, *Enchiridion* 11 (Elizabeth Carter's translation): "Never say of anything, "I have lost it"; but, "I have returned it." Is your child dead? It is returned. Is your wife dead? She is returned." Used as a wrong choice (an Epictetus line) in the Seneca letters question, in place of *Enchiridion* 33 (F17), which is now keyed to Epictetus.
+   https://classics.mit.edu/Epictetus/epicench.html
+
+F40. Correction to F8 and to the draft's "wrote 124 letters": 124 of Seneca's letters to Lucilius SURVIVE, "arranged in twenty manuscript volumes, but the collection is not complete"; Aulus Gellius (mid-2nd century) "quotes an extract from the 'twenty-second book'", so some letters are lost (Wikipedia). Say "124 of them survive", never "he wrote 124".
+   https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium
+
+F41. Correction to F13: Machiavelli did not write *The Prince* in the city of Florence. After his release from prison in March 1513 he "retired to his family's farm at Sant'Andrea" (in Percussina, outside Florence), and the book was written "between July and December 1513" (Grokipedia); SEP: he withdrew to his family farm outside Florence, and the book was "penned at the end of 1513 (and perhaps early 1514)". Say "on his farm outside Florence".
+   https://grokipedia.com/page/Niccolò_Machiavelli ; https://plato.stanford.edu/entries/machiavelli/
+
+F42. Hedge on F34 (Pythagoras and meat): the ancient reports conflict. Eudoxus says Pythagoras "not only abstained from animal food but would also not come near butchers and hunters"; Aristoxenus is "emphatic that Pythagoras was not a strict vegetarian"; SEP finds "no unambiguous evidence connecting the Pythagorean way of life with metempsychosis" and thinks it "most prudent to conclude that he did not forbid the eating of all animal food." So the Pythagoreans' meatless diet is told as a report of ancient writers, of some followers, never as plain fact.
+   https://plato.stanford.edu/entries/pythagoras/
+
+F43. Epicurus and Epictetus, the near-twin names of F38(a): Epicurus was born in 341 BC (F30); Epictetus about AD 50-55 (F5), some 390 years later, so "nearly 400 years later". Epicurus's school in Athens (the Garden, about 306 BC) and Zeno's Stoa were rival schools (F30, SEP "competed with"); Epictetus was himself a Stoic (F5, F6).
+   From F5, F30.

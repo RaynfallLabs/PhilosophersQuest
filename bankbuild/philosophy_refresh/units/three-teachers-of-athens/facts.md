@@ -110,3 +110,20 @@ F30. Common mix-ups: (a) the order of the three (students often put Plato before
 ## Overlap with the history bank (checked with bankbuild.philosophy_refresh.overlap)
 
 History already keys: the charge against Socrates (T2), the gadfly (T2), "the unexamined life" as the line he spoke at his trial (T3, scene to quote), the hemlock's numbness (T3), Crito's laws (T5), Socrates wrote nothing (T1), the Academy's name (T4), Plato's dialogues starring Socrates (T4), Aristotle tutoring Alexander (T3, keyed "Alexander the Great"), the Lyceum's walking teachers (T3). This unit asks the core T1 attribution (quote to thinker) of "the unexamined life" in philosophy's own form (lead's ruling of 2026-12-06), and otherwise keys facts history does not: the teacher chain, the city, the age, the word "philosophy", the Socratic method, the meaning of "living well", Aristotle's first line, Aristotle as the thinker who studied everything, and the Lyceum's name.
+
+## Added in the revision (2026-12-06)
+
+F31. In Plato's *Meno* (82e, W. R. M. Lamb's translation), Socrates leads a slave boy through a geometry problem by questions alone and says: "Do you observe, Meno, that I am not teaching the boy anything, but merely asking him each time?" So telling the answer is the very thing Socrates said his method is not.
+   https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0178:text=Meno:page=82
+
+F32. In Plato's *Phaedrus* (275d, H. N. Fowler's translation), Socrates complains that "Writing, Phaedrus, has this strange quality, and is very like painting": written words seem to speak as if they had intelligence, "but if you question them," they "always say only one and the same thing." So learning from a written book is not the Socratic method either.
+   https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=275d
+
+F33. Other Greek "philo-" (love of) words, used as wrong choices for the meaning of "philosophy": *philologia*, "love of argument or reasoning, love of learning and literature" (Wiktionary, under "philology", which comes from it); *philokalia*, the love of beauty, from *philos* ("loving") and *kallos* ("beauty"), which gave the rare English "philocaly" (Wiktionary); and *philotimia*, love of honour (F19).
+   https://en.wiktionary.org/wiki/philology ; https://en.wiktionary.org/wiki/philocaly
+
+F34. Plato "composed his philosophical corpus exclusively in the form of dialogues", "featuring Socrates as the central figure" (Grokipedia). Wikipedia: "Plato never speaks in his own voice in his dialogues"; in most of them "the primary speaker is Socrates", and every dialogue but the *Laws* features him. So his books are conversations set down like plays, with Socrates as the main figure of most of them.
+   https://grokipedia.com/page/Plato ; https://en.wikipedia.org/wiki/Plato
+
+F35. Other kinds of Greek books, used as wrong choices: Homer is "traditionally credited with composing the Iliad and the Odyssey", two long epic poems of gods and heroes (Grokipedia); Thucydides (c. 460-c. 400 BC), "an Athenian general and historian", wrote the *History of the Peloponnesian War*, between Athens and Sparta (Grokipedia); Plutarch (c. AD 46-c. 120) wrote the *Parallel Lives*, "23 paired biographies of illustrious Greeks and Romans" (Grokipedia), some four centuries after Plato. Plato wrote none of these kinds.
+   https://grokipedia.com/page/Homer ; https://grokipedia.com/page/Thucydides ; https://grokipedia.com/page/Plutarch
