@@ -465,3 +465,17 @@ plain words: life is a voyage, and at its end a man simply goes ashore.
   "He taught that knowledge must be built up from experiments" as a wrong choice; this unit's I.19
   question keys Bacon's step-by-step climb from observations, a related idea. That Descartes question
   already carries Galileo's telescope and Machiavelli's rulers as its other wrong choices.
+
+## Added in the revision (2026-12-08)
+
+F52. The Pillars of Hercules read three other ways (wrong choices for the title-page question). (a) Non plus
+ultra, "nothing further beyond", was "said to have been inscribed as a warning on the Pillars of Hercules at
+the Strait of Gibraltar", which then marked the edge of the known world (Wikipedia, Plus ultra (motto));
+Grokipedia: "inscribed on the Pillars to denote an insurmountable barrier", first "to signify the world's
+limits". (b) Plato placed Atlantis beyond them: the Pillars, "beyond which the powerful island empire of
+Atlantis was located before its cataclysmic destruction" (Grokipedia, Pillars of Hercules; Critias, F40).
+(c) Dante's Ulysses sails past them and is drowned (F50). Grokipedia also notes that Bacon's Novum Organum
+"features the Pillars on its frontispiece, depicting a ship passing through them". NOT USED: Charles V's
+Plus Ultra (1516), his realm reaching beyond the Old World, since the same Wikipedia article says "Sir
+Francis Bacon used 'plus ultra' as his personal motto", so a student could defend it.
+   https://en.wikipedia.org/wiki/Plus_ultra_(motto) ; https://grokipedia.com/page/Pillars_of_Hercules

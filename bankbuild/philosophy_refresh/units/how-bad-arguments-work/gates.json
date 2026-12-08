@@ -1,31 +1,33 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "d2fddc43bc": {
+  "87cba61af4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(82>70)"
+   ],
+   "flag": []
+  },
+  "988932dc77": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(72>70)"
+   ],
+   "flag": []
+  },
+  "ee8a79ef57": {
    "fail": [],
    "warn": [],
    "info": [
     "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: short(37<40)"
+    "voice: short(32<40)"
    ],
    "flag": []
   },
-  "40a51d6f2b": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: short(39<40)"
-   ],
-   "flag": []
-  },
-  "35f4c2e864": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "4b4fad6aaa": {
+  "3950d451a3": {
    "fail": [],
    "warn": [],
    "info": [
@@ -33,48 +35,54 @@
    ],
    "flag": []
   },
-  "4bf28cd70c": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "70f6ecfdf8": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "c4cd0de3cf": {
+  "0c271dc3ce": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(35<40)"
+    "voice: short(34<40)"
    ],
    "flag": []
   },
-  "446307ff02": {
+  "38fccf9907": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "0e12d7640b": {
+  "1d230d6bf7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(39<40)"
+   ],
+   "flag": []
+  },
+  "ab47b3fb7f": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "20cec68375": {
+  "45cc6ac3de": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+   ],
+   "flag": []
+  },
+  "57c172b628": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "a5d2ed9701": {
+  "3bc93a55ac": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: short(37<40)"
+   ],
    "flag": []
   }
  },
