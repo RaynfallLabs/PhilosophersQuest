@@ -168,3 +168,4 @@ F42. Rival goods (wrong choices). Kant, Groundwork, First Section (Abbott): the 
    https://www.gutenberg.org/files/5682/5682-h/5682-h.htm ; https://plato.stanford.edu/entries/stoicism/ ; http://classics.mit.edu/Aristotle/nicomachaen.1.i.html
 
 - LEAD (2026-12-08): Adam Smith, The Wealth of Nations (1776), Book I, chapter 2: "It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest." (Gutenberg #3300.) Used as a wrong choice in 4bf6cd6b71 in place of the crooked timber.
+- LEAD (2026-12-08): Alexander Pope, An Essay on Man (1733-34), Epistle II, lines 1-2: "Know then thyself, presume not God to scan; / The proper study of Mankind is Man." Used as a wrong choice in 4bf6cd6b71 in place of the Emile opening (keyed by rousseaus-other-books).
