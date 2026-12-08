@@ -1,0 +1,113 @@
+{
+ "unit": "the-encyclopedists",
+ "questions": {
+  "85384e3f58": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "32d9097d5f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The opening clause on d'Alembert as a foundling named after the church of Saint-Jean-le-Rond is a bare life oddity with no link to the tree of knowledge the question asks about. It pads a 75-word stem and teaches a factoid the 2026-12-07 ruling warns against.",
+     "fix": "Cut it to 'Jean le Rond d'Alembert, a mathematician and co-editor of the Encyclopédie, sorted all human knowledge in its opening essay, the Preliminary Discourse, into three great branches...' and let the card tell the foundling story."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key 'Memory, reason and imagination' shares 'Memory' with Augustine's choice and 'reason' with Plato's. A test-wise student who picks the choice overlapping most with the others lands on the key. Separately, 'Knowing, acting and making' are kinds of science, not powers of the mind, so it fits the stem's 'power of the mind' a little less well than the rest.",
+     "fix": "Optional: give Aristotle's choice as powers, or swap it for another real triad of mental powers that shares no word with the key. Plato's and Augustine's triads are honest and can stay."
+    }
+   ]
+  },
+  "a1ca7e7b4e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "04b94c17a6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's 'a fine scarlet dressing gown' and the key's 'One fine purchase' share the word 'fine', and no other choice has it.",
+     "fix": "Drop 'fine' from the stem ('Denis Diderot was given a scarlet dressing gown...'), or make the key 'One new possession makes the rest look shabby, so more are bought'."
+    }
+   ]
+  },
+  "41121c4373": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "51239c64e3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The Reflections on Happiness is outside the unit's scope (which names her Principia, Foundations of Physics and Cirey) and is a deep cut for 8th grade. It is acceptable as the unit's words question for her, since the three wrong lines are the other Encyclopedists' own and the card can teach it.",
+     "fix": "Keep. The card must teach the line and the book (written about 1748, printed 1796) plainly, so a student can learn it there."
+    }
+   ]
+  },
+  "dffdb5bf47": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only hopeful choice. The three wrong choices are all decline or doom: Hesiod's fall from gold to iron, Malthus's misery and Rousseau's corrupted morals. A student who knows only that the Enlightenment believed in progress, or who simply picks the odd one out, gets it without knowing Condorcet's book. The stem's gloom (hunted, hiding, died in prison) pulls the other way, but not enough to hide a three-against-one set.",
+     "fix": "Replace Hesiod (the only ancient, and outside the age) with a rival view of the 1700s that is neither progress nor decline, sourced in facts.md: Giambattista Vico's New Science (1725), 'Mankind's nations rise, sink back into barbarism and rise again, in endless cycles' (Grokipedia, Giambattista_Vico). Do not use Ibn Khaldun's cycle, which his own unit keys. Keep Malthus, who answered Condorcet, and Rousseau, the one choice keyed elsewhere."
+    }
+   ]
+  },
+  "e9f322cfc2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'A poem he wrote in 1772 does speak of a man whose hands...' The fact sheet (F31, from Wikiquote) gives only the two lines, 'Et ses mains ourdiraient...', with no word on whose hands they are. 'A man' is the writer's guess at the subject of 'ses'.",
+     "fix": "Say only what the record shows: 'A poem he wrote in 1772 does picture hands that \"would plait the priest's entrails, for want of a rope, to strangle kings.\"' Or check the Assézat text for the subject and name it."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Jean Meslier is a deep cut for 8th grade. The T4 'how we know' strand allows a famous misquotation, and this is one, so it stays. The record is told accurately and in a level voice. Meslier's Testament, chapter 2 (1864 edition, Wikisource), does report an unlearned man's wish that 'tous les grands de la terre et ... tous les nobles fussent pendus et étranglés avec les boïaux des prêtres'. The poem's lines match Wikiquote's citation of Poésies diverses (1875). The stem never says Diderot wrote the short saying.",
+     "fix": "Keep. The card should state plainly that the short 'last king ... last priest' sentence is in neither text, and that Diderot's poem echoes Meslier."
+    }
+   ]
+  },
+  "512790e10a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Denis Diderot wrote the largest part of the Encyclopédie' is d'Alembert's 1751 claim in the Preliminary Discourse ('la partie ... la plus étendue ... c'est la description des Arts') told as flat fact. A student will read it as 'Diderot wrote most of it', but Louis de Jaucourt alone wrote 17,266 articles, about a quarter of the whole (F5; Wikipedia).",
+     "fix": "Attribute it: 'Denis Diderot took on what d'Alembert called the largest part of the Encyclopédie, its description of the crafts and trades.'"
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The link is in the stem (a boyhood among his father's tools, then the crafts articles), so the question meets the life-facts rule, and the lead names it as the model. But the four choices are all crafts, so the link does not decide between them, and what is tested is the bare trade.",
+     "fix": "Keep. If the Encyclopédie's own plates of the cutler's craft (Coutelier) can be sourced, add them to the context so the specific trade, and not only 'a workshop', is tied to the work."
+    }
+   ]
+  },
+  "830433bf2d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only man among three women. The stem's 'a plea for the equal rights of women' pulls a guesser toward the women, so the odd-one-out cue cuts both ways. Still, 'he who votes against the right of another' (written to fellow legislators) fits only the one choice who sat in an assembly.",
+     "fix": "Optional: swap Judith Sargent Murray for a man of the same years who wrote for women's civil rights, e.g. Theodor Gottlieb von Hippel, On Improving the Status of Women (1792), sourced in facts.md, so that the key is not the only man."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The lead's checks pass. The 'how' question (e9f322cfc2) tells the record accurately and in a level voice. I confirmed the Meslier passage in the 1864 Testament (Wikisource, ch. 2) and the poem's two lines on Wikiquote (Poésies diverses, 1875). The stem never says Diderot wrote the short saying. The life facts are tied to the work, each in its own stem: Diderot's boyhood in his father's cutlery shop to the crafts articles (512790e10a); Vincennes to the books he left in manuscript (a1ca7e7b4e); du Châtelet's last pregnancy to the finished Principia (41121c4373); Condorcet's hiding to the Sketch (dffdb5bf47). The one untied life fact is d'Alembert's foundling story, which only pads 32d9097d5f. Symmetry holds: Saunderson's 'make me touch him' is Diderot's words for a character, and Meslier's wish is reported as a wish. Neither is endorsed, and the contexts stay level. History's keys (the secret continuation, the renvois, Catherine's salary, Smith's pin factory, Lespinasse's salon) are untouched. Science's physics of du Châtelet is left alone. Coverage: the Encyclopédie's aim, tree, crafts and plates; Vincennes and the posthumous books; the dressing gown; du Châtelet's Newton and her own words; Condorcet's Sketch and his plea for women. Strands: words 3, ideas 3, lives 3, how 1. Diderot carries five of ten (fair for the editor), and each thinker's name is keyed at most once (Diderot 85384e3f58, Meslier, Condorcet 830433bf2d). Keyed-elsewhere wrong choices: at most one per question (Rousseau's First Discourse in dffdb5bf47; Plato's tripartite soul in 32d9097d5f, which platos-stories-of-love-and-the-soul teaches through the charioteer). One medium (dffdb5bf47: the only hopeful choice against three declines)."
+}

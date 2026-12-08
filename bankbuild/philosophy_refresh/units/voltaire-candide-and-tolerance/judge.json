@@ -1,0 +1,107 @@
+{
+ "unit": "voltaire-candide-and-tolerance",
+ "questions": {
+  "b333a3a8ad": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem opens on the same setting as 29259cb066 ('lived in England for more than two years in the 1720s' / 'spent more than two years in England'). Two stems in one unit teach the same stay, and here it also lets a student drop Hume's line ('which we enjoy in this country') from the stem rather than from knowing Hume was a Briton.",
+     "fix": "Leave the exile to 29259cb066 and open this one plainly: 'François-Marie Arouet, who wrote as Voltaire, the Baron de Montesquieu, David Hume and Jean-Jacques Rousseau each wrote about the freedom of the English. Which line did Voltaire write?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The Rousseau choice ('The people of England regards itself as free...', Social Contract III.15) is the idea the pilot hobbes-locke-and-rousseau keys (its general-will question quotes the same chapter). That is the one keyed-elsewhere choice allowed. The Montesquieu line (Spirit of the Laws XI.5) is keyed nowhere yet.",
+     "fix": "No change here. Lead: the Montesquieu unit must not key the XI.5 'One nation there is also in the world...' line, or this question swaps it for another real Montesquieu line on England."
+    }
+   ]
+  },
+  "574333313d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The key is reached by knowing that 'the best of all possible worlds' is Leibniz's phrase. The leibniz unit (T4, not yet built) has the Theodicy's best possible world in its scope, and its most natural question ('Which thinker taught that God chose the best of all possible worlds?') would key the same knowledge in the same direction. The two would then be one fact asked twice.",
+     "fix": "Keep this question (Candide's target is the core fact of the satire, and leibniz's not_here gives it here). Lead: the leibniz unit keys its Theodicy idea in another form (what the best world means for the evils in it, or the Monadology), never 'whose phrase is the best of all possible worlds'."
+    }
+   ]
+  },
+  "4770c4ce68": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0690bb93f0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's 'settled on a small farm' and the line's 'cultivate' both point to work, and the key is the longest choice (76 characters against 69, 64 and 59). A student who has never read Candide still leans to the key over the two choices with nothing to do with a garden. The Epicurus choice keeps it live, so this is polish.",
+     "fix": "Trim the key, e.g. 'Stop arguing over why things are as they are, and do the work at hand', and cut 'settled on a small farm' to 'Voltaire's Candide ends, after years of war, shipwreck and loss, with Candide's last words: ...'."
+    }
+   ]
+  },
+  "fef971020d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Voltaire closed many of his letters in the 1760s with a battle cry' is not in the fact sheet. F21 says only that the slogan was 'invoked in correspondence from the 1760s onward' (Grokipedia) and that his private letters 'frequently urge the reader' to crush it (Wikipedia). Neither source, as read here, says he closed or signed letters with it.",
+     "fix": "Either source the sign-off (he often ended letters to d'Alembert and Damilaville with the slogan or 'Écr. l'inf.') and add it to F21, or reword to what the sheet holds: 'Voltaire repeated a battle cry again and again in his letters of the 1760s: ...'."
+    }
+   ]
+  },
+  "c010e2a9a0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9cca7b5f7c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context explains only why Diderot is wrong. Rousseau and Montesquieu both wrote in favour of tolerance too, so the student who picked one of them learns nothing about why the line is not theirs.",
+     "fix": "Add a clause: 'Montesquieu pleaded with the inquisitors in The Spirit of the Laws, and Rousseau wrote of a civil religion, but neither wrote this line.' (Source both in facts.md first, or say only 'the line is not theirs'.)"
+    }
+   ]
+  },
+  "6b81abf22d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's two set-up facts (books burned and banned; an estate in France a few miles from Geneva) map onto the key's two halves (far from the Paris authorities; near Geneva's printers). A reasoning student can prefer the key because it explains both, while the Geneva-citizen and patron's-château choices explain neither the French side nor the banned books. The free-printing-in-Geneva choice keeps it honest, and the spec's own model lives questions carry this much, so it stays low.",
+     "fix": "Make each wrong choice speak to the border spot too, e.g. 'Geneva had made him a citizen, safe from French arrest' and 'As a guest in a noble's château he was beyond the police', or open the stem without the ban: 'Voltaire spent his last twenty years at Ferney, on the French side of the border a few miles from Geneva, and poured out books and pamphlets against intolerance from there. Why did the spot suit him?'"
+    }
+   ]
+  },
+  "6b43c2f74e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are plainly other famous books. 'The travels of Lemuel Gulliver, a ship's surgeon' names a hero who is not Candide, and 'The life of a castaway sailor, told by himself' is Robinson Crusoe. The grade note itself says 8th graders know both, so they strike both at once and only two choices are live (the Persian travellers and Doctor Ralph).",
+     "fix": "Keep the Persian travellers. Replace the other two with real frames of the age that name no other hero: 'Its hero's own true story, written by himself' (the frame of Crusoe and Gulliver, unnamed), and 'A tale first written in Chaldean, then put into Arabic' (the dedication of Voltaire's own Zadig, 1747; source it in facts.md from Grokipedia's Zadig page). Name the books in the context."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Doctor Ralph is a deep cut for 8th grade. It earns its place as the unit's 'how' question only because the stem ties it to the ban and the burning (why Voltaire hid behind a made-up translator).",
+     "fix": "Keep the link in the stem as it is; the card should say plainly that the 'translation' was a mask and that Voltaire did not own the book until 1768."
+    }
+   ]
+  },
+  "29259cb066": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The lead's checks pass. Evelyn Beatrice Hall's line appears nowhere: no stem, choice or context keys it, and the fact sheet records it as hers. Symmetry holds. 'Écrasez l'infâme' is keyed as the superstition and intolerance 'he blamed', and its context says 'he charged'. The Three Impostors' claim about Moses, Jesus and Muhammad is the book's claim. The Lisbon poem's question is put as Voltaire's question. 'If God did not exist...' is keyed as Voltaire's meaning, with the sceptical misreading and Hobbes's seed of religion as wrong choices. There is no smug sceptic voice and no smug believer voice. Life facts matter. 29259cb066 ties the English exile to his turn to Locke (Newton and Bacon as wrong choices). 6b81abf22d ties Ferney's place near Geneva to how a banned writer kept publishing. Both put the link in the stem. b333a3a8ad uses the exile only as setting, repeating 29259cb066's 'more than two years in England'; trimming it would end the repeat. Coverage: the Letters (two questions), Candide (target, last line, title page), Lisbon and Rousseau's reply, the slogan, the invent-God line, the Treatise on Tolerance and Ferney. The Philosophical Dictionary, Cirey and the return to Paris are context only, which is fine. Strands: words 3, ideas 4, lives 2, how 1. Each thinker is keyed at most once (Voltaire 9cca7b5f7c, Leibniz, Rousseau, Locke). History's keys (the Bastille, Calas, Frederick's orange, the clock, Hall) are setting only. For the lead: (1) the leibniz unit must not key 'best of all possible worlds' to Leibniz in the same direction as 574333313d; (2) the Montesquieu unit must not key Spirit of the Laws XI.5, which b333a3a8ad uses beside the pilot's keyed Rousseau idea. One medium (6b43c2f74e: two wrong choices are recognizably other famous books)."
+}
