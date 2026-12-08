@@ -1,0 +1,109 @@
+{
+ "unit": "kant-mendelssohn-and-lessing",
+ "questions": {
+  "71b3d3ab7f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Kant wrote the opening definition. German: 'Aufklärung ist der Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit. Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen.'", "result": "ok", "source": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F", "note": ""},
+    {"claim": "English wording 'man's emergence from his self-incurred immaturity' and 'the inability to use one's own understanding without the guidance of another' is a standard translation", "result": "ok", "source": "https://grokipedia.com/page/What_Is_Enlightenment%3F ; https://plato.stanford.edu/entries/enlightenment/", "note": "Grokipedia quotes the first half word for word; SEP quotes the second half word for word. Gregor has 'minority' for 'immaturity'; same sentence."},
+    {"claim": "Wrong choices Mendelssohn, Voltaire and Lessing did not write it", "result": "ok", "source": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F", "note": ""},
+    {"claim": "Context: essay 'An Answer to the Question: What Is Enlightenment?' printed in the Berlinische Monatsschrift, December 1784 (vol. 4, pp. 481-494; signed Königsberg 30 September 1784)", "result": "ok", "source": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F ; https://en.wikipedia.org/wiki/Answering_the_Question:_What_Is_Enlightenment%3F", "note": ""},
+    {"claim": "Context: the cause is not lack of understanding but laziness and cowardice ('Faulheit und Feigheit sind die Ursachen'; Gregor: 'laziness and cowardice')", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm", "note": ""},
+    {"claim": "Context: Mendelssohn answered in the same journal three months before (September 1784), enlightenment as theory to culture's practice within Bildung", "result": "ok", "source": "https://de.wikisource.org/wiki/Ueber_die_Frage:_was_hei%C3%9Ft_aufkl%C3%A4ren%3F ; https://grokipedia.com/page/What_Is_Enlightenment%3F", "note": "Mendelssohn: 'Bildung zerfällt in Kultur und Aufklärung'; 'Aufklärung verhält sich zur Kultur, wie überhaupt Theorie zur Praxis' (BM vol. 4, pp. 193-200). Kant's closing note confirms the September issue ('die Anzeige der Berlinischen Monatsschrift von diesem Monat', read 30 September)."}
+   ]
+  },
+  "ca46808961": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Kant called Sapere aude the motto of enlightenment: 'Sapere aude! Habe Muth dich deines eigenen Verstandes zu bedienen! ist also der Wahlspruch der Aufklärung'; English 'Have courage to use your own understanding!'", "result": "ok", "source": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F ; https://grokipedia.com/page/What_Is_Enlightenment%3F", "note": "Grokipedia quotes the English exactly; Gregor has 'make use of'."},
+    {"claim": "Key: Horace, Epistles 1.2.40-42, to Lollius: 'Dimidium facti, qui coepit, habet; sapere aude, / incipe. Vivendi qui recte prorogat horam, / rusticus expectat dum defluat amnis'", "result": "ok", "source": "https://www.thelatinlibrary.com/horace/epist1.shtml", "note": "The countryman (rusticus) waiting for the river to flow past is in the text."},
+    {"claim": "Addressee a young friend", "result": "ok", "source": "https://www.thelatinlibrary.com/horace/epist1.shtml", "note": "Lollius Maximus is declaiming at Rome (line 2) and Horace calls him 'puer' ('nunc adbibe puro / pectore verba puer')."},
+    {"claim": "Context: Epistles Book 1, verse letters published about 20 BC", "result": "ok", "source": "https://grokipedia.com/page/Horace", "note": "Grokipedia: around 19 BCE; 'about 20 BC' is fair."},
+    {"claim": "Wrong choices: Seneca's letters to Lucilius, Cicero's to Atticus, Ovid's verse letters from exile; none is the source of sapere aude", "result": "ok", "source": "https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium ; https://en.wikipedia.org/wiki/Epistulae_ex_Ponto ; https://grokipedia.com/page/Sapere_aude", "note": ""}
+   ]
+  },
+  "c3787b4d13": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation 'the least harmful of anything that could even be called freedom' and 'a public can achieve enlightenment only slowly' (Gregor)", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm", "note": "German: 'Daher kann ein Publikum nur langsam zur Aufklärung gelangen'; 'Zu dieser Aufklärung aber wird nichts erfordert als Freiheit'. 'A people' in the stem is unquoted paraphrase of 'a public'."},
+    {"claim": "Key: freedom to make public use of one's reason in all matters, as a scholar before the entire public of the world of readers (in print)", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm ; https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F", "note": ""},
+    {"claim": "Wrong choices: revolution (Kant: 'never a true reform in one's way of thinking'), refusing orders (the officer must obey), the vote (not asked for in the essay)", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm", "note": ""},
+    {"claim": "Context: the officer must obey but may publish remarks about errors in the military service; revolution quote", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm", "note": "Gregor: 'making remarks about errors in the military service'; 'never a true reform in one's way of thinking'."}
+   ]
+  },
+  "3364fa8377": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "'not yet an enlightened age, but an age of enlightenment' ('Nein, aber wohl in einem Zeitalter der Aufklärung')", "result": "ok", "source": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F", "note": ""},
+    {"claim": "Officer, tax official, clergyman all say 'Do not argue!'", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm", "note": "'Do not argue but drill!', 'Do not argue but pay!', 'Do not argue but believe!'"},
+    {"claim": "Quotation 'Only one ruler in the world says: Argue as much as you will and about whatever you will, but obey!' (German 'räsonnirt, so viel ihr wollt, und worüber ihr wollt; aber gehorcht!')", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm ; https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F", "note": ""},
+    {"claim": "Key: Frederick the Great; Kant calls the age 'das Jahrhundert Friederichs' / 'the century of Frederick'", "result": "ok", "source": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F ; https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm", "note": ""},
+    {"claim": "Context: Frederick II King of Prussia 1740-1786; Kant praises a prince who leaves complete freedom in religion", "result": "ok", "source": "https://grokipedia.com/page/Enlightened_absolutism ; https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm", "note": ""},
+    {"claim": "Wrong choices Joseph II, Catherine II (also called enlightened rulers) and George III (reigned with Parliament) all reigned in 1784 but are not Kant's ruler", "result": "ok", "source": "https://grokipedia.com/page/Enlightened_absolutism ; https://grokipedia.com/page/George_III", "note": ""}
+   ]
+  },
+  "5016366e02": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Another essay of 1784: Idea for a Universal History with a Cosmopolitan Aim, Berlinische Monatsschrift 1784", "result": "ok", "source": "https://en.wikipedia.org/wiki/Idea_for_a_Universal_History_with_a_Cosmopolitan_Purpose ; https://www.marxists.org/reference/subject/ethics/kant/universal-history.htm", "note": "Wikipedia says the December 1784 issue (others give November); the stem says only 1784."},
+    {"claim": "Sixth Proposition: man 'requires a master'; 'the master is himself an animal, and needs a master'; highest master 'just in himself, and yet a man' (Beck)", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/universal-history.htm", "note": ""},
+    {"claim": "Crooked timber line is from this essay (Sixth Proposition): 'aus so krummem Holze, als woraus der Mensch gemacht ist, kann nichts ganz Gerades gezimmert werden'; Beck: 'from such crooked wood as man is made of, nothing perfectly straight can be built'", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/universal-history.htm ; https://en.wikiquote.org/wiki/Immanuel_Kant", "note": "Wikiquote places it in Proposition 6 of the 1784 Idea."},
+    {"claim": "'Out of the crooked timber of humanity no straight thing was ever made' is the often-quoted short form, Isaiah Berlin's", "result": "ok", "source": "https://press.princeton.edu/titles/9983.html", "note": "Princeton prints it as the epigraph (and title) of Berlin's The Crooked Timber of Humanity. The page as read today does not itself say 'Berlin's rendering'; the kant-bentham-and-mill factcheck recorded that wording from Princeton. The stem's 'often rendered' is safe either way."},
+    {"claim": "Key: 'the most difficult and the last to be solved by mankind'; 'its complete solution is impossible'", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/universal-history.htm", "note": ""},
+    {"claim": "Wrong choices: wisest man as master (Plato's philosopher-king, which Kant's 'yet a man' rules out); no master needed (contradicts 'requires a master'); not worth seeking (Kant says nature requires us to approach it)", "result": "ok", "source": "https://www.marxists.org/reference/subject/ethics/kant/universal-history.htm ; https://grokipedia.com/page/Philosopher_king", "note": ""}
+   ]
+  },
+  "ac7bd7b359": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Mendelssohn called 'the German Socrates' for Phaedon, his retelling of Plato's Phaedo", "result": "ok", "source": "https://en.wikipedia.org/wiki/Moses_Mendelssohn ; https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mendelssohn,_Moses", "note": "Wikipedia and the 1911 Britannica both say Phaedon's success got him hailed as 'the German Plato, or the German Socrates'. Grokipedia instead ties the nickname to his Bible translation; German Wikipedia says contemporaries called him 'deutscher Sokrates' without giving a cause. The weight of sources supports the stem."},
+    {"claim": "Phaedon (1767), modelled on Plato's Phaedo, argued for the immortality of the soul; one of the most widely read German books of its time", "result": "ok", "source": "https://en.wikipedia.org/wiki/Moses_Mendelssohn ; https://grokipedia.com/page/Moses_Mendelssohn ; https://plato.stanford.edu/entries/mendelssohn/", "note": "SEP: 'A best-seller of its time, running through three editions.'"},
+    {"claim": "Context: 'soon translated into English and other languages'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Moses_Mendelssohn ; https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mendelssohn,_Moses ; https://de.wikipedia.org/wiki/Moses_Mendelssohn", "note": "Wikipedia/1911 EB: 'speedily translated into several European languages, including English'; German Wikipedia: ten languages. No date found for the English version (it may be as late as 1789); 'translated into many languages, English among them' would be safer, but the line as written follows the sources."},
+    {"claim": "Wrong choices: Lessing (playwright, critic), Leibniz (died 1716), Kant (Critique of Pure Reason 1781); none rewrote the Phaedo", "result": "ok", "source": "https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz ; https://grokipedia.com/page/Gotthold_Ephraim_Lessing", "note": ""}
+   ]
+  },
+  "f275438782": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Son of a poor Torah scribe at Dessau", "result": "ok", "source": "https://en.wikipedia.org/wiki/Moses_Mendelssohn ; https://www.jewishvirtuallibrary.org/moses-mendelssohn", "note": "Wikipedia: 'a poor sofer'; JVL: 'son of a Torah scribe and his family was poor but learned'."},
+    {"claim": "At fourteen he followed his rabbi (David Fränkel) to Berlin (1743)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Moses_Mendelssohn ; https://www.jewishvirtuallibrary.org/moses-mendelssohn ; https://grokipedia.com/page/Moses_Mendelssohn", "note": ""},
+    {"claim": "Late in life he translated the Five Books of Moses into elegant High German, printed in Hebrew letters", "result": "ok", "source": "https://grokipedia.com/page/Moses_Mendelssohn ; https://www.jewishvirtuallibrary.org/moses-mendelssohn ; https://de.wikipedia.org/wiki/Moses_Mendelssohn", "note": "Grokipedia: 'rendered in Hebrew script'; JVL: 'written in Hebrew letters'; Wikipedia: 'elegant High German'. 1780-1783; he died 1786."},
+    {"claim": "Key: purpose to help Yiddish-speaking Jews learn good German from a book they knew", "result": "ok", "source": "https://grokipedia.com/page/Moses_Mendelssohn ; https://en.wikipedia.org/wiki/Moses_Mendelssohn", "note": "Grokipedia: for Yiddish-speaking Ashkenazi Jews, 'fostering proficiency in High German'; Wikipedia: 'designed to allow Jews to learn the language faster'."},
+    {"claim": "Wrong choices: German Bibles centuries old (Luther's complete Bible 1534); Spinoza argued Moses did not write the Pentateuch; Christian Hebraists learned from grammars such as Reuchlin's", "result": "ok", "source": "https://en.wikipedia.org/wiki/Luther_Bible ; https://plato.stanford.edu/entries/spinoza/ ; https://en.wikipedia.org/wiki/Christian_Hebraist", "note": ""},
+    {"claim": "Context: Be'ur commentary, 1780-1783; most German Jews spoke Yiddish; he learned German, Latin and philosophy mostly on his own in Berlin", "result": "ok", "source": "https://grokipedia.com/page/Moses_Mendelssohn ; https://en.wikipedia.org/wiki/Moses_Mendelssohn ; https://www.jewishvirtuallibrary.org/moses-mendelssohn", "note": ""}
+   ]
+  },
+  "5c10f4347f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Lessing librarian to the Duke of Brunswick at Wolfenbüttel (from 1770)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gotthold_Ephraim_Lessing ; https://grokipedia.com/page/Gotthold_Ephraim_Lessing", "note": ""},
+    {"claim": "Printed parts of a dead scholar's (Reimarus, d. 1768) secret book attacking revealed religion and miracles, 1774-1778, as Fragmente eines Ungenannten", "result": "ok", "source": "https://de.wikipedia.org/wiki/Fragmentenstreit ; https://grokipedia.com/page/Hermann_Samuel_Reimarus", "note": ""},
+    {"claim": "Pamphlet war with Hamburg chief pastor Johann Melchior Goeze", "result": "ok", "source": "https://de.wikipedia.org/wiki/Fragmentenstreit", "note": "'Sein Hauptgegner in dem Streit war der Hamburger Hauptpastor Johann Melchior Goeze.'"},
+    {"claim": "1778: the duke withdrew his freedom from censorship (cabinet order 6 July 1778; general ban on publishing on religion)", "result": "ok", "source": "https://de.wikipedia.org/wiki/Fragmentenstreit ; https://grokipedia.com/page/Nathan_the_Wise", "note": ""},
+    {"claim": "Key: he carried the argument on in a play set in Jerusalem during the Crusades (Nathan the Wise)", "result": "ok", "source": "https://de.wikipedia.org/wiki/Fragmentenstreit ; https://de.wikipedia.org/wiki/Nathan_der_Weise", "note": "'Er setzte die Diskussion mit dem Drama Nathan der Weise auf dem Gebiet der Literatur fort.'"},
+    {"claim": "Context: Nathan published 1779, set in Jerusalem during a truce in the Third Crusade; Nathan modelled on Mendelssohn; official premiere Berlin 14 April 1783, after Lessing's death (1781)", "result": "ok", "source": "https://de.wikipedia.org/wiki/Nathan_der_Weise ; https://grokipedia.com/page/Nathan_the_Wise", "note": "German Wikipedia notes an earlier non-public performance (Mannheim 1779), so 'official premiere' is the right wording."},
+    {"claim": "Wrong choices: Persian Letters (Montesquieu 1721), Candide (Voltaire 1759), Spinoza's TTP (Amsterdam 1670, title page says Hamburg)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tractatus_Theologico-Politicus ; https://grokipedia.com/page/Persian_Letters ; https://grokipedia.com/page/Candide", "note": ""}
+   ]
+  },
+  "c2b2144423": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation: 'We did not choose a nation for ourselves. / Are we our nations? What's a nation then?' (William Taylor's translation)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3820/pg3820.txt", "note": "Exact in Taylor, Nathan to the Templar, followed by 'Were Jews and Christians such, e'er they were men?'"},
+    {"claim": "Act II, scene 5", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/9186/pg9186.txt", "note": "German original: Zweiter Aufzug, Fünfter Auftritt ('Wir haben beide / Uns unser Volk nicht auserlesen'; 'Sind Christ und Jude eher Christ und Jude, / Als Mensch?'). Taylor's English does not number its scenes; the number follows the German."},
+    {"claim": "Key: Lessing; Nathan modelled on Mendelssohn", "result": "ok", "source": "https://de.wikipedia.org/wiki/Nathan_der_Weise ; https://www.jewishvirtuallibrary.org/moses-mendelssohn", "note": ""},
+    {"claim": "Wrong choices Voltaire, Mendelssohn, Rousseau did not write it", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3820/pg3820.txt", "note": ""}
+   ]
+  },
+  "2b1e955d4c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Lessing took the ring parable from Boccaccio's Decameron, Day 1, Story 3 (his main source)", "result": "ok", "source": "https://de.wikipedia.org/wiki/Nathan_der_Weise ; https://grokipedia.com/page/Nathan_the_Wise", "note": "German Wikipedia: 'dritten Erzählung des Ersten Tages', Lessing's main source."},
+    {"claim": "Decameron about 1350, some four hundred years before 1779", "result": "ok", "source": "https://grokipedia.com/page/The_Decameron", "note": "Written about 1349-1353."},
+    {"claim": "In Boccaccio: Saladin asks the rich, learned Jew Melchizedek which of the three Laws is true; the father loving three sons alike has two copies made; the question 'abode pending and yet pendeth'; no judge or advice on conduct", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/23700/pg23700.txt", "note": "Payne's translation; afterwards Melchizedek supplies the money and Saladin keeps him as a friend."},
+    {"claim": "Key: Lessing added a judge who bids each son prove his ring by gentleness, benevolence, forbearance and 'inward resignation to the godhead', until a wiser judge sits 'a thousand thousand years' hence", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3820/pg3820.txt ; https://grokipedia.com/page/Nathan_the_Wise", "note": "Taylor: 'Let each believe his own the real ring'; 'With gentleness, benevolence, forbearance, / With inward resignation to the godhead'. Act III, scene 7."},
+    {"claim": "Wrong choices (sultan asking a learned Jew; father's two copies; true ring left unknown) are all already in Boccaccio, so none is Lessing's addition", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/23700/pg23700.txt", "note": ""}
+   ]
+  }
+ },
+ "unit_notes": "All ten checked against primary texts (German Wikisource, Gregor and Beck on marxists.org, the Latin Library, Taylor's Nathan and the German Nathan on Gutenberg, Payne's Decameron) plus Grokipedia/Wikipedia. The 'German Socrates' nickname is tied to Phaedon by Wikipedia and the 1911 Britannica; Grokipedia alone ties it to the Bible translation. Optional softening in ac7bd7b359's context: 'translated into many languages, English among them' (no date found for the English version). WebSearch unavailable; all reads by WebFetch."
+}

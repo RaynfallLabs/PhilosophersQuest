@@ -1,0 +1,109 @@
+{
+ "unit": "burke-and-paine",
+ "questions": {
+  "950a3de97c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotations 'Society is, indeed, a contract', 'a partnership agreement in a trade of pepper and coffee, calico or tobacco', 'the ends of such a partnership cannot be obtained in many generations', 'between those who are living, those who are dead, and those who are to be born'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "All exact in Reflections (Works vol. 3, Nimmo 1887)."},
+    {"claim": "Key: Edmund Burke, Reflections on the Revolution in France (1790; published 1 November 1790)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt ; https://grokipedia.com/page/Edmund_Burke", "note": ""},
+    {"claim": "Context: 'a partnership in all science' and 'in every virtue'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": ""},
+    {"claim": "Context: Paine answered that no generation may bind the ones after; Locke and Rousseau founded government on the people's own agreement", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Paine: 'Every age and generation must be as free to act for itself...'"},
+    {"claim": "Wrong choices Locke, Paine, Rousseau did not write the passage", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": ""}
+   ]
+  },
+  "d5c4e6a8c6": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'A state without the means of some change is without the means of its conservation.' is Burke's, in the Reflections", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "Exact; next sentence: 'Without such means it might even risk the loss of that part of the Constitution which it wished the most religiously to preserve.' Supports the context."},
+    {"claim": "Wrong choice: 'We have it in our power to begin the world over again.' is Paine's, Common Sense (1776)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/147/pg147.txt", "note": "Exact; followed by 'A situation, similar to the present, hath not happened since the days of Noah until now.'"},
+    {"claim": "Wrong choice: Jefferson to James Madison, 30 January 1787: 'I hold it, that a little rebellion now and then is a good thing, and as necessary in the political world, as storms in the physical.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/16782/pg16782.txt ; https://grokipedia.com/page/Shays'_Rebellion", "note": "Primary text: Memoir, Correspondence, and Miscellanies from the Papers of Thomas Jefferson, vol. 2 (ed. T. J. Randolph), Letter XLIV, to Madison, 30 January 1787; Jefferson's later letter to Madison of 20 June 1787 confirms 'I wrote you last on the 30th of January.' Grokipedia (Shays' Rebellion) gives the same letter and date. The choice's commas differ slightly from the printed text; the words are the same."},
+    {"claim": "Wrong choice: 'Custom, then, is the great guide of human life.' is Hume's, Enquiry concerning Human Understanding 5.6 (1748)", "result": "ok", "source": "https://davidhume.org/texts/e/5", "note": "Exact (E 5.6). First published 1748 (as Philosophical Essays concerning Human Understanding; the Enquiry title from 1758), the usual dating."}
+   ]
+  },
+  "9c24da19af": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Quotation: 'To be attached to the subdivision, to love the little platoon we belong to in society, is the first principle (the germ, as it were) of public affections.' (Reflections)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "Exact."},
+    {"claim": "Key: love of country and mankind grows out of love of one's own small circle; next sentence 'It is the first link in the series by which we proceed towards a love to our country and to mankind.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": ""},
+    {"claim": "Context: written of men who scorn their own rank and order", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "'Turbulent, discontented men of quality ... generally despise their own order.'"},
+    {"claim": "Wrong choice / context: William Godwin's Political Justice (1793) put the good of all mankind above ties of family (the Fénelon fire)", "result": "ok", "source": "https://grokipedia.com/page/William_Godwin", "note": ""},
+    {"claim": "Context: 'Rousseau's Emile praised a Spartan mother who asked about the battle before she asked about her five sons'", "result": "error", "source": "https://www.gutenberg.org/cache/epub/5427/pg5427.txt", "note": "In Emile Book I (Foxley) she asks the Helot for his news; told 'Your five sons are slain', she answers 'Vile slave, was that what I asked thee?', hears of the victory and goes to thank the gods: 'That was a citizen.' She never asks about her sons, so 'before she asked about her five sons' misstates the story. Fix: 'Rousseau's Emile praised a Spartan mother who, told that her five sons were slain, cared only whether the battle was won.' (A context edit; the stem and choices stand.)"},
+    {"claim": "Wrong choices 'country above family' (Rousseau's ancient citizen) and 'love owed only to one's own circle' are not Burke's meaning", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt ; https://www.gutenberg.org/cache/epub/5427/pg5427.txt", "note": ""}
+   ]
+  },
+  "e392a60abc": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Richard Price, a dissenting minister (outside the Church of England), preached A Discourse on the Love of Our Country at the Old Jewry, London, to the Society for Commemorating the Revolution in Great Britain, November 1789", "result": "ok", "source": "https://grokipedia.com/page/Richard_Price", "note": ""},
+    {"claim": "Date 4 November 1789", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "Burke: 'On the forenoon of the fourth of November last', 'the Dissenting meeting-house of the Old Jewry'."},
+    {"claim": "Key: 'The Revolution was made to preserve our ancient indisputable laws and liberties'; 'an entailed inheritance derived to us from our forefathers'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "Both exact."},
+    {"claim": "Context and wrong choice: Price claimed the rights 'To choose our own governors', 'To cashier them for misconduct', 'To frame a government for ourselves'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "As Burke quotes them; this is Price's reading, which Burke denies, so the choice is truly wrong for Burke."},
+    {"claim": "Wrong choices: republic (1649-1660, no king) and bringing back the Stuarts (Restoration 1660) are not 1688", "result": "ok", "source": "https://grokipedia.com/page/Glorious_Revolution", "note": "Restoration of Charles II 29 May 1660."}
+   ]
+  },
+  "5f73689b18": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Burke a Whig MP, born in Dublin", "result": "ok", "source": "https://grokipedia.com/page/Edmund_Burke", "note": "Born Dublin 12 January 1729; Whig MP from 1765/66."},
+    {"claim": "Speech on Conciliation with America, House of Commons, 22 March 1775", "result": "ok", "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch1s2.html ; https://grokipedia.com/page/Edmund_Burke", "note": "The Wikisource text's header misprints the date as 'March 2, 1775'; the Founders' Constitution and Grokipedia give 22 March."},
+    {"claim": "Four weeks before Lexington (19 April 1775)", "result": "ok", "source": "https://grokipedia.com/page/Battles_of_Lexington_and_Concord", "note": "28 days."},
+    {"claim": "Key quotation: 'It is not, what a lawyer tells me I may do; but what humanity, reason, and justice, tell me I ought to do.'", "result": "ok", "source": "https://en.wikisource.org/wiki/Selected_English_Speeches/On_Conciliation_with_America", "note": "Exact."},
+    {"claim": "Context: he called the question of Parliament's right to tax a bog 'where armies whole have sunk'", "result": "ok", "source": "https://en.wikisource.org/wiki/Selected_English_Speeches/On_Conciliation_with_America", "note": "Exact in the speech ('the great Serbonian bog, Betwixt Damiata and Mount Casius old, Where armies whole have sunk'). The words are Milton's (Paradise Lost II), which Burke quoted; the context does not claim them as Burke's coinage, but 'in Milton's words' could be added."},
+    {"claim": "Wrong choice / context: Declaratory Act 1766 claimed power to bind the colonies in all cases", "result": "ok", "source": "https://grokipedia.com/page/Declaratory_Act", "note": ""},
+    {"claim": "Wrong choice / context: colonists held no tax without their consent (Stamp Act Congress 1765)", "result": "ok", "source": "https://grokipedia.com/page/Stamp_Act_Congress", "note": "Burke set the question of right aside on both sides, so the choice is truly wrong."},
+    {"claim": "Context: George III wrote that 'blows must decide'", "result": "ok", "source": "https://archive.org/stream/cu31924088017870/cu31924088017870_djvu.txt", "note": "Primary text: The Correspondence of King George the Third with Lord North, ed. Donne (1867), vol. I, letter 263, Queen's House, 18 November 1774, p. 216: 'the New England Governments are in a state of rebellion, blows must decide whether they are to be subject to this country or independent'."}
+   ]
+  },
+  "0a7381304a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotations 'Every age and generation must be as free to act for itself' and 'The vanity and presumption of governing beyond the grave is the most ridiculous and insolent of all tyrannies.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Exact (Rights of Man, Part I; Conway ed.)."},
+    {"claim": "Key: Thomas Paine, Rights of Man (1791), answering Burke", "result": "ok", "source": "https://grokipedia.com/page/Rights_of_Man", "note": ""},
+    {"claim": "Context: 'their heirs and posterities, for Ever' and 'Man has no property in man; neither has any generation a property in the generations which are to follow.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Both exact in Paine (the first as he quotes the Act of 1688/89)."},
+    {"claim": "Wrong choices: Hobbes (d. 1679) and Montesquieu (d. 1755) died before the quarrel; Burke held the opposite", "result": "ok", "source": "https://grokipedia.com/page/Thomas_Hobbes ; https://grokipedia.com/page/Montesquieu", "note": ""}
+   ]
+  },
+  "cb630f29bc": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key quotation: 'Every civil right has for its foundation some natural right pre-existing in the individual'; natural rights belong to man 'in right of his existence'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Exact (Rights of Man, Part I)."},
+    {"claim": "Wrong choice / context: Burke's 'entailed inheritance derived to us from our forefathers'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": ""},
+    {"claim": "Wrong choice / context: Bentham, 'There are no rights without law' (Pannomial Fragments, Works vol. III, 1843, p. 221)", "result": "ok", "source": "https://en.wikiquote.org/wiki/Jeremy_Bentham", "note": "Wikiquote's sourced section gives the full sentence ('Rights are, then, the fruits of the law, and of the law alone. There are no rights without law') with volume and page. The Bowring volume on archive.org was only partly OCR'd and OLL refused the fetch, so the page itself was not read."},
+    {"claim": "Wrong choice / context: Rousseau set civil liberty within the bounds of the general will (Social Contract I.8)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/46333/pg46333.txt", "note": "Cole quotes I.8: 'what he gains is civil liberty ... which is limited by the general will'."}
+   ]
+  },
+  "ecb477dfe4": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: the origin of the old governments lies hidden in the distant past", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Part II, ch. II, 'Of the Origin of the Present Old Governments'."},
+    {"claim": "Key quotation: 'a banditti of ruffians' overran a country; 'the chief of the band contrived to lose the name of Robber in that of Monarch'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Exact, Part II (1792)."},
+    {"claim": "Context: in Part I hereditary legislators are 'as absurd as an hereditary mathematician'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Exact; it falls before 'END OF PART I'."},
+    {"claim": "Wrong choices: James VI and I called kings God's 'Lieutenants upon earth' (True Law of Free Monarchies, 1598); Filmer's Patriarcha (1680) traced royal power to Adam", "result": "ok", "source": "https://grokipedia.com/page/Divine_right_of_kings", "note": ""},
+    {"claim": "Wrong choice / context: in 1689 Parliament declared James II had broken 'the original contract between King and people'", "result": "ok", "source": "https://grokipedia.com/page/Glorious_Revolution", "note": "Commons resolution, 28 January 1689."}
+   ]
+  },
+  "91051409d9": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Paine, an Englishman, elected to the National Convention (September 1792)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Thomas_Paine ; https://grokipedia.com/page/Thomas_Paine", "note": ""},
+    {"claim": "Part I of The Age of Reason written in Paris in 1793", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3743/pg3743.txt", "note": "Conway: Paine wrote it 'near the close of the year 1793'."},
+    {"claim": "While the revolutionaries were abolishing France's whole order of priests", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3743/pg3743.txt", "note": "Paine: 'the total abolition of the whole national order of priesthood'."},
+    {"claim": "Finished no more than six hours before his arrest (28 December 1793, Luxembourg prison)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3743/pg3743.txt ; https://en.wikipedia.org/wiki/Thomas_Paine", "note": "Paine, Preface to Part II: 'had not finished it more than six hours' before 'a guard came about three in the morning'; Conway: 'imprisoned in the Luxembourg on December 28, 1793'. This is Paine's own account, but no source contradicts it."},
+    {"claim": "Key: to keep belief in God and morality alive; quotation 'exceedingly necessary, lest, in the general wreck of superstition, of false systems of government, and false theology, we lose sight of morality, of humanity, and of the theology that is true'; 'I believe in one God, and no more.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3743/pg3743.txt", "note": "Exact; Conway adds that Paine had it translated 'to stay the progress of atheism'."},
+    {"claim": "Wrong choice / context: d'Holbach's System of Nature (1770) argued there is no God", "result": "ok", "source": "https://grokipedia.com/page/Baron_d'Holbach", "note": ""},
+    {"claim": "Wrong choice / context: Burke called religion 'the basis of civil society'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/15679/pg15679.txt", "note": "Exact in the Reflections."},
+    {"claim": "Wrong choice / context: Festival of Reason, Notre-Dame, November 1793 (10 November), a short-lived public worship of Reason", "result": "ok", "source": "https://grokipedia.com/page/Cult_of_Reason", "note": "Overtaken by the Cult of the Supreme Being in 1794."}
+   ]
+  },
+  "bfdacf2a17": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Stem: the longer sentence 'The world is my country, all mankind are my brethren, and to do good is my religion' 'is found nowhere in his writings'", "result": "uncertain", "source": "https://en.wikiquote.org/wiki/Thomas_Paine", "note": "Only Wikiquote (Misattributed) says so. No second source found: not Grokipedia, Wikipedia, the Thomas Paine National Historical Association site (thomaspaine.org search shows the phrase used as his motto by Ingersoll and in newspapers, with no ruling on authorship), or Foner's introduction there; Quote Investigator has nothing; Bartleby is gone. Supporting evidence: the longer form is absent from all of Rights of Man that I read (Conway vol. 2, to 500,000 characters), and an 1815 memorial engraving (NYPL, shown on thomaspaine.org) reads only 'The World is my Country and to do Good my Religion', close to the original. Fix: soften the negative, e.g. 'Thomas Paine is often credited with the sentence ... but it is a later enlargement of a shorter line he wrote about himself' (drop 'yet it is found nowhere in his writings'), or say 'which quotation collections cannot find in his writings'."},
+    {"claim": "Key: 'my country is the world, and my religion is to do good' is in Rights of Man, Part II (1792), after 'To me, who have not only refused offers ... but have declined rewards'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "Exact; preceded by 'Independence is my happiness, and I view things as they are, without regard to place or person'. In Part II, after chapter IV (chapter V per Wikiquote and the fact sheet)."},
+    {"claim": "Wrong choices Common Sense, The Age of Reason, The American Crisis do not hold the line", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3742/pg3742.txt", "note": "The line is located in Rights of Man."},
+    {"claim": "Context: George Lansbury, What I Saw in Russia (1920), 'a living expression of the saying of Tom Paine: The world is my country, to do good is my religion, all mankind are my brethren'", "result": "ok", "source": "https://en.wikisource.org/wiki/What_I_saw_in_Russia/02 ; https://en.wikisource.org/wiki/What_I_saw_in_Russia", "note": "First published June 1920, Leonard Parsons, London."}
+   ]
+  }
+ },
+ "unit_notes": "Primary texts read for every quotation: Burke's Reflections and the 1775 speech, Paine's Rights of Man, Common Sense and Age of Reason, Jefferson's 30 January 1787 letter (Randolph's 1829 edition on Gutenberg #16782), George III to North, 18 November 1774 (Donne 1867, vol. I, letter 263, archive.org), Hume's Enquiry, Rousseau's Emile. One error (9c24da19af context: the Spartan mother never asked about her sons). One uncertain (bfdacf2a17: 'found nowhere in his writings' rests on Wikiquote alone). Bentham's 'no rights without law' confirmed only by Wikiquote's sourced entry with page. WebSearch unavailable; all reads by WebFetch."
+}
