@@ -405,3 +405,29 @@ context.)
 - The T2 units the-buddhas-teaching (the Three Jewels, craving, no lasting self) and zhuangzi-and-the-daoist-way
   (the butterfly, wu wei) are not re-keyed. The-buddha-the-awakened-one keys "the awakened one" as the meaning of
   "Buddha": "Awakening" appears here only as one wrong choice for the meaning of dhyana.
+
+## Added in the revision (2026-12-08)
+
+F46. THE SIX PERFECTIONS (wrong choices for F8). Grokipedia (Pāramitā): the six Mahāyāna perfections are "generosity (dāna), ethical discipline (śīla), patience (kṣānti)" and "diligent effort (vīrya), meditative concentration (dhyāna), and wisdom (prajñā)". So dhyana stands beside kshanti, patience, and prajna, wisdom; kshanti means patience, not meditation.
+   https://grokipedia.com/page/Pāramitā
+
+F47. THE FLOWER SERMON (a legend; a wrong choice for F10). Grokipedia (Flower Sermon): on Vulture Peak the Buddha silently held up a flower; only Mahākāśyapa smiled, and the Buddha said, "I possess the true Dharma eye, the marvelous mind of Nirvana, the true form of the formless", "the subtle Dharma gate that does not rest on words or letters", "a special transmission outside of the teachings", and entrusted it to Mahākāśyapa. The earliest recorded account is in the *Tiansheng guangdeng lu* (1036); it "has no basis in early Indian Buddhist literature or the Pali Canon", and scholars see it as "a retrospective invention within Chinese Chan texts". So Chan's own legend puts the verse's first words in the Buddha's mouth in India; historians put the verse in China, centuries after Bodhidharma (F10).
+   https://grokipedia.com/page/Flower_Sermon
+
+F48. QUOTATION. XUNZI: THE MIND LIKE MUDDY WATER (a wrong choice for F15). Xunzi, Book XXI, "The Removal of Prejudices" (Homer H. Dubs, *The Works of Hsüntze*, 1928, about p. 271; read in the archive.org OCR text, its OCR slips corrected): "The mind of man is like a tub of muddy river water. Place it upright and do not jar it, and the muddiness will sink to the bottom, and the clear water will be on top; then it will be clear enough to mirror the beard and eyebrows and to show the condition of the complexion." In plain words: the mind is like muddy water, which clears only when it is kept still. (No unit keys it.)
+   https://archive.org/details/in.gov.ignca.14722 (djvu text: https://dn721605.ca.archive.org/0/items/in.gov.ignca.14722/14722_djvu.txt)
+
+F49. QUOTATION. MENCIUS ON NOURISHING THE MIND (a wrong choice for F15). *Mencius* 7B35 (Jin Xin II, Legge): "To nourish the mind there is nothing better than to make the desires few." He adds that a man of few desires will seldom lose his good heart, and a man of many desires will seldom keep it. (No unit keys it.)
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14
+
+F50. HŌNEN'S ANSWER (a wrong choice for F31). Grokipedia (Hōnen): mappō, "the degenerate age of the dharma, believed to have begun in 1052 CE, when human capacity for enlightenment through self-effort had severely declined"; "human efforts alone cannot generate the merit required for enlightenment in such an environment"; so Hōnen taught "reliance on the Buddha's other-power (tariki)" rather than "laborious self-power (jiriki) practices such as meditation or precept observance": Amida's vow "promises rebirth in the Pure Land for any sentient being who sincerely recites Amida's name with faith". In plain words: in this late age no one's own effort can save him, only Amida's vow.
+   https://grokipedia.com/page/Hōnen
+
+F51. NICHIREN'S ANSWER (a wrong choice for F31). Grokipedia (Nichiren): chanting the title of the Lotus Sutra (Nam-myoho-renge-kyo) is "the means for all practitioners to attain buddhahood in their present existence", "the direct path to manifesting the Buddha nature latent in all life"; "the Lotus Sutra alone constitutes the school that assures the attainment of Buddhahood" (F34). In plain words: chanting the Lotus Sutra's title brings Buddhahood in this life.
+   https://grokipedia.com/page/Nichiren
+
+F52. QUOTATION. THE BOAT AND THE WATER (a wrong choice for F23). Xunzi, Book IX, "Kingly Government" (Dubs, *The Works of Hsüntze*, 1928, p. 155; archive.org OCR text, its slips corrected): "It is said: 'The prince is the boat; the common people are the water. The water can support the boat, or the water can capsize the boat.'" Xunzi gives it as an old saying ("It is said"). (No unit keys it.)
+   https://archive.org/details/in.gov.ignca.14722 (djvu text: https://dn721605.ca.archive.org/0/items/in.gov.ignca.14722/14722_djvu.txt)
+
+F53. WHO WROTE THE CONSTITUTION, SAID CAREFULLY (for F23, F26). The stem credits the writing to the *Nihon Shoki*'s account ("The Prince Imperial Shōtoku in person prepared laws for the first time", Aston's heading), since modern historians debate his authorship (Wikipedia; Grokipedia). The keyed English of Article 1 is Kublin's modern version of Aston ("freely adapted for modern readers", Columbia); Aston's own: "Harmony is to be valued, and an avoidance of wanton opposition to be honoured."
+   https://afe.easia.columbia.edu/ps/japan/shotoku.pdf ; https://en.wikipedia.org/wiki/Seventeen-article_constitution ; https://grokipedia.com/page/Seventeen-article_constitution
