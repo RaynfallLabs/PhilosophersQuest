@@ -1,0 +1,105 @@
+{
+ "unit": "ibn-khaldun-and-the-rise-and-fall-of-dynasties",
+ "questions": {
+  "2a7c66258d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'headed one chapter of his book': 'Dynasties have a natural life span like individuals' heads a section (Chapter 3, section 12), not a chapter (F12).",
+     "fix": "'... headed one section of his book 'Dynasties have a natural life span like individuals.''"
+    }
+   ]
+  },
+  "e22b03badf": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the longest choice and the only one carrying a translator's mark, Rosenthal's 'mark(s)', which makes it stand out on the screen. Augustine's robbers line is also a wrong choice in the-philosophers-of-the-caliphate 1a3ef197d2, so the same T3 decoy appears twice.",
+     "fix": "Print the key with an ellipsis: 'The vanquished always want to imitate the victor in ... his dress, his occupation, and all his other conditions and customs.' Optionally swap Augustine's line for another real, unkeyed line on conquest recorded in facts.md."
+    }
+   ]
+  },
+  "2323fb31e3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two wrong choices are ideas that other units key, against the lead's one-only rule. 'Sure rewards and punishments, which make every man obey' is Han Feizi's two handles, which mozi-and-han-feizi keys ('Punishment and reward'). 'Fear of one cruel commander, which holds a whole army together' is Machiavelli's rule by fear, which machiavelli-more-and-erasmus keys ('It is much safer to be feared than loved'; Erasmus's 'a tyrant seeks to be feared'). A player can strike both by memory of other units, leaving faith against group feeling.",
+     "fix": "Replace the Machiavelli choice with a real bond that no unit keys: 'Friendship among citizens, which holds a city together' (Aristotle, Nicomachean Ethics 8.1: 'friendship seems too to hold states together'; record it in facts.md). Keep Han Feizi's as the one keyed-elsewhere idea."
+    }
+   ]
+  },
+  "8dcc8402ee": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key carries Ibn Khaldun's signature term, 'group feeling', which 2323fb31e3 keys as his word for asabiyyah. No wrong choice uses any of his terms, so a player who knows only that asabiyyah is his word picks it without knowing the luxury cause.",
+     "fix": "Key: 'Comfort and luxury soften rulers until they can no longer defend their throne' (F13: luxury 'break[s] the vigor of the group feeling' ... 'the tribe is no longer able to defend or protect itself'). Keep 'group feeling' in the context."
+    }
+   ]
+  },
+  "a42f0e6204": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only plain, analytic choice beside three classical flourishes, and the stem's 'Writers long before him' marks the other three as ancient. That is fair recognition of his 'new science', but it is close to a register tell. His history's title, Kitab al-'Ibar ('Book of Lessons'), also sits near Cicero's 'teacher of life'.",
+     "fix": "No change needed. Optionally drop 'Writers long before him had given their own answers', and let the context say whose the other three are."
+    }
+   ]
+  },
+  "734876817b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem's own example answers the question. After a tale of Alexander diving to the sea floor in a glass box to draw sea monsters, 'Ibn Khaldun rejected the story', and the only test that plainly throws it out is 'could such a thing really happen'. Any 7th grader picks it without knowing Ibn Khaldun's rule or its order.",
+     "fix": "Move the glass box to the context and keep the four choices: 'Ibn Khaldun wrote that the histories before his were full of untrue reports, copied from writer to writer. What did he say a historian must check before anything else in a report of events?' The honest-tellers choice and the many-writers choice then become live lures (F17, F18, F35)."
+    }
+   ]
+  },
+  "e571f68a48": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The disaster can be worked out from the stem. A boy in Tunis loses 'both his parents and many of his teachers' to something that 'devastated nations and caused populations to vanish', and 'born ... in 1332' puts it in the 1340s. Only a plague fits. The sack of Baghdad, the fall of Jerusalem and the fall of Constantinople each struck one distant city, none in his boyhood. A student who knows the Black Death from world history (7th grade) answers without knowing Ibn Khaldun, so the question tests history, not his life.",
+     "fix": "Put the plague in the stem and key what he wrote about it, a link to his theory of dynasties (F3: 'It overtook the dynasties at the time of their senility, when they had reached the limit of their duration'). Stem: 'Ibn Khaldun was born in Tunis about 700 years ago. When he was a teenager the Black Death reached the city and took both his parents and many of his teachers. What did he later write about the plague in his Muqaddimah?' Key: 'It struck the ruling dynasties when they were already old and near their end'. Wrong choices: real explanations of the plague from his own age, each sourced in facts.md, e.g. the Paris physicians' report of 1348 (a meeting of the planets), Ibn al-Khatib's treatise on contagion in Granada, and the teaching that a believer who dies of plague dies a martyr. Keep the 'set down the state of the world anew' link in the context."
+    }
+   ]
+  },
+  "31def5b895": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The wrong titles rule themselves out against 'a book on why dynasties rise and fall': 'The Rihla, or Travels' is glossed as a travel book, and 'The Incoherence of the Philosophers' is plainly an attack on philosophers. That leaves the Guide (known from the Jewish unit) and the one opaque title, so a student guesses by elimination. Only the Rihla is glossed, which makes the choices uneven too.",
+     "fix": "Use titles that all sound like books on rulers, each sourced in facts.md: 'The Muqaddimah, or Introduction' (key); 'The Book of Government' (Nizam al-Mulk's Siyasatnama); 'The Ordinances of Government' (al-Mawardi); 'The Virtuous City' (al-Farabi). Do not offer the Kitab al-'Ibar: the Muqaddimah is its first part, so it would be a second right answer. Ibn Battuta's Rihla can move to the context."
+    }
+   ]
+  },
+  "dbd15075ca": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'in 1401' (with 'nearly seventy') fits only one choice for anyone who knows the conquerors' ages from 7th-grade world history: Genghis Khan died in 1227, Hulagu sacked Baghdad in 1258, and Mehmed II took Constantinople in 1453. The siege, not the meeting, then gives the answer, and the siege is history's lane (Timur's campaigns). The same two events also appear as wrong choices in e571f68a48 (Baghdad, Constantinople).",
+     "fix": "Make the wrong choices men alive and feared about 1400, so the meeting itself is tested: keep Genghis Khan (the famous mix-up, F37) and replace Hulagu and Mehmed II with 'Bayezid I' (the Ottoman sultan called the Thunderbolt) and 'Tokhtamysh' (khan of the Golden Horde), sourced in facts.md."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: 2 words, 3 ideas, 1 how, 3 lives. The scope is well covered: asabiyyah, luxury and decline, the three-generation life span, history as a science with the test of possibility, the conquered copying the conqueror, the plague, the castle and the Muqaddimah, Cairo, and Timur. 'Founder of sociology' is card-only, which is fine. No answer is keyed twice. Weak spots: (1) two lives questions (e571f68a48, dbd15075ca) key names from outside him (an event, a conqueror) and can be answered from world-history dates in the stem; the e571f68a48 fix moves its key to his own thought. (2) Decoys repeat inside the unit: Baghdad/Hulagu and Constantinople/Mehmed II appear in both e571f68a48 and dbd15075ca, and Thucydides is a decoy or comparison in e22b03badf, a42f0e6204 and 734876817b. (3) The 'served sultans and saw them fall' setup opens three stems (e22b03badf, 8dcc8402ee, 31def5b895); trimming it from e22b03badf would help. Neighbour check: the-philosophers-of-the-caliphate 1a3ef197d2 uses 'Dynasties have a natural life span like individuals' as a wrong choice, and 2a7c66258d now keys Ibn Khaldun from that line. Its other two decoys (Augustine's robbers, Machiavelli's 'good laws and good arms') are keyed nowhere, so it still carries only one. averroes-and-ibn-tufayl uses the Muqaddimah's 'refutation of philosophy' only as a wrong choice, and nothing here keys it. Economics' taxes and labour are not touched."
+}

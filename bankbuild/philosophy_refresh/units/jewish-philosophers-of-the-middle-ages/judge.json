@@ -1,0 +1,125 @@
+{
+ "unit": "jewish-philosophers-of-the-middle-ages",
+ "questions": {
+  "40fb8e1d37": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'a book on the beliefs of his faith' paraphrases the title The Book of Beliefs and Opinions, which fd30700eef and 02f8afaa91 print beside Saadia's name; a player who has met either answers from the title, and the drowning line goes untested.",
+     "fix": "'One thinker of the Middle Ages who wrote in Arabic explained why he had written his chief book: ...'"
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The quotation ends 'from their depths.' with a full stop, but the sentence runs on in Kleiman's translation ('nor a swimmer to take them by his hands and carry them [to shore]'). Kleiman's is a new Creative Commons rendering on Sefaria, not Rosenblatt's standard one; the fact-checker should confirm the wording there.",
+     "fix": "End the quotation '... to lift them up from their depths ...' (with the ellipsis), or quote the sentence to its end."
+    }
+   ]
+  },
+  "fd30700eef": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Al-Farabi's choice ('Religion gives the many in pictures the truths that philosophy proves for the few') is very close to Saadia's own view as the context teaches it: revelation hands everyone, including those who cannot reason, the truths that reason later proves. Only 'in pictures' separates them, too fine a line for a 7th grader, so a student who learned Saadia's view can defend it. The key is also the only choice that repeats the stem's 'revelation' ('revealed ... revelation').",
+     "fix": "Replace the al-Farabi choice with Halevi's contrary view, a same-unit neighbour that no other unit keys and that also names revelation: 'Reason cannot reach the truth about God; only the prophets and their tradition can' (SEP on Halevi's fideism; Kuzari 1:13, speculation 'open to many doubts', F16). The question then has one keyed-elsewhere idea, al-Ghazali's light."
+    }
+   ]
+  },
+  "02f8afaa91": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer follows from the stem: Saadia is set in 'Baghdad, the caliphs' capital' among 'Muslim theologians', then the stem asks his language. Arabic is the only choice that fits that setting, and the key alone repeats 'the caliphs''. Two other stems also give it away: 40fb8e1d37 says the drowning-line thinker 'wrote in Arabic', and 1348fd28f5 says 'written in Arabic'.",
+     "fix": "See the factoid fix below, which keys the link instead of the language."
+    },
+    {
+     "axis": "factoid",
+     "severity": "medium",
+     "what": "The question asks which language he wrote in, the very case Brandon named as weak. The key's reason ('the everyday tongue of Jews') is about his readers, not his thought; the real link, that he argued in the manner of the Muslim kalam (F4), is only in the stem.",
+     "fix": "Key the method he took from Baghdad: 'Saadia Gaon, born in Egypt about 1,100 years ago, settled in Baghdad, the caliphs' capital, and led the Jewish academy of Sura in Babylonia. When he set out his faith in The Book of Beliefs and Opinions, he wrote it in Arabic and followed the method of one group of thinkers he met there. Which group?' Key: 'The kalam theologians of Islam, who argued for God and creation by reasoned proofs' (F4; Husik: his plan was modelled on the Mu'tazilites'). Wrong choices are other circles of Baghdad about 900, each sourced in facts.md: 'The Arabic Aristotelians, who explained the Greek philosopher's books one by one'; 'The Sufis, who sought God by living the mystic's path, not by proofs' (al-Junayd's Baghdad); 'The Christian translators, who put the books of the Greeks into Arabic' (Hunayn ibn Ishaq's school). Put the Arabic Bible and the Hebrew title in the context."
+    }
+   ]
+  },
+  "1348fd28f5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9398f3824f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The frame ('a king who has heard out a philosopher and a Jewish sage') repeats the Kuzari frame that 1348fd28f5 keys. Anyone who has met that question answers from the frame, and the God of Abraham line goes untested.",
+     "fix": "'One medieval Jewish thinker wrote, in a dialogue, that 'the God of Abraham is different from that of Aristotle.' People long for the first 'as a matter of love, taste, and conviction', he wrote, but cling to the second only as 'the result of speculation'. Who wrote it?' (Ibn Gabirol's Fountain of Life is a dialogue too, so 'dialogue' still fits every choice.)"
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "In Kuzari 4:16 the fragments 'love, taste, and conviction' and 'the result of speculation' are said of Adonai and Elohim, which the stem renders as 'the first' and 'the second' (Abraham's God and Aristotle's). The reading is sound (4:17: Abraham's share came 'through love, but not through speculation'), but it is a paraphrase around quoted words.",
+     "fix": "No stem change needed. The context can say that the king speaks of the names Adonai and Elohim, and the fact-checker can confirm the mapping."
+    }
+   ]
+  },
+  "a7a8137836": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The poem in the stem points to the key. A Jewish poet whose 'heart is in the east' longs for Zion, and the key is the only choice that is a homeland longed for: the other three are errands (to argue, to write, to lead an academy). It is also the only choice that says 'left Spain', echoing the stem's 'poets of Spain'. A student who knows nothing of Halevi can pick it.",
+     "fix": "Make the key parallel: 'He set out for the Land of Israel'. Recast the errands as rival longings of the age, so the key is not the only one of its kind: 'He went east to the Khazar lands, the Jewish kingdom of his book's story'; 'He went to Baghdad, to end his days beside the old academies of Babylonia'; keep Benjamin of Tudela's 'He travelled east as far as Persia, writing about the Jews he met'. (A stronger rewrite gives the journey and asks what the Kuzari taught about the land. If the reviser takes that road, every wrong choice must also give a reason to go there, or it is ruled out.)"
+    }
+   ]
+  },
+  "e5c863119c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6eb77b7a96": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "521ee37f76": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key stands out by specificity: it is the only choice that names a scripture and philosophy, and in a unit on Jewish philosophers a student who knows nothing of the Guide picks the one choice with 'Torah' in it. The other three are generic big questions.",
+     "fix": "Name scriptures in a wrong choice too: 'Not knowing whether the Torah, the Gospels or the Quran holds the true law' (the Khazar king's question). Keep the other two."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'for him 'and for those who are like you.'' switches from third person to second in mid-phrase, which reads awkwardly.",
+     "fix": "'... Maimonides wrote The Guide for the Perplexed, about 830 years ago, 'for you and for those who are like you', as he told the student in its opening letter.'"
+    }
+   ]
+  },
+  "31503bc557": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key alone ends 'back to the middle', echoing the stem's 'a good trait lies between two bad ones'. The stem's own warning against 'wasteful spending' pulls the other way, so this is not a giveaway, but the echo is avoidable.",
+     "fix": "End the small-deeds choice the same way: 'Have him do a few small generous deeds, and a few more each day, until he reaches the middle'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The Cynic choice is the question's one keyed-elsewhere idea (diogenes-the-dog keys 'A child has beaten me in plainness of living'). Seneca's cheap-fare training (unkeyed) sits close to another diogenes-the-dog key, 'To harden himself so that no hardship could trouble him'.",
+     "fix": "Acceptable as it stands if the Seneca practice is counted as a distinct idea, which it is in wording and source. If the lead counts it, swap it for another real, unkeyed cure recorded in facts.md."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: 4 words, 3 ideas, 3 lives; Saadia 3 questions, Halevi 3, Maimonides 4. Each thinker is keyed once by name (Saadia 40fb8e1d37, Halevi 9398f3824f, Maimonides e5c863119c), and the Kuzari once as a book (1348fd28f5). All three are placed in time and place with a link to their work: Saadia in Baghdad (02f8afaa91), Halevi in Spain (a7a8137836), Maimonides in Fustat (521ee37f76). The Córdoba flight and 'From Moses to Moses' stay in history, rightly. Two leaks inside the unit: (1) the Kuzari frame appears in both 1348fd28f5 (keyed) and 9398f3824f's stem; (2) 'wrote in Arabic' in the stems of 40fb8e1d37 and 1348fd28f5 answers 02f8afaa91 as it stands (the 02f8afaa91 rewrite removes the clash). Keyed-elsewhere count, at most one each: fd30700eef has one (al-Ghazali's light); 6eb77b7a96 has one (Xenophanes's gods in man's likeness, keyed through the-first-questioners-of-ionia's oxen-and-horses question); 521ee37f76 has one (doubt of the senses and reason, keyed by descartes-who-doubted-everything); 31503bc557 has one (Diogenes's plain living); 1348fd28f5 has one (Hayy ibn Yaqzan, whose author averroes-and-ibn-tufayl keys). Neighbour check: by keying the Kuzari, this unit makes al-ghazali-and-the-fire-and-the-cotton 4de870a9e8's choice 'To hear a Jew, a Christian and a Muslim argue for their faiths, and then to choose' a keyed-elsewhere idea. That is its only one, so it stays within the rule. averroes-and-ibn-tufayl 7e3fadb698 and b0a7b04d49 use Maimonides and Halevi as names only. No question keys Maimonides on creation (aquinas-and-the-schoolmen keeps it). Saadia is the least likely of the three to appear in a 7th-grade course (CA 7.9.7 is Spain's golden age), so three Saadia questions is the upper limit."
+}
