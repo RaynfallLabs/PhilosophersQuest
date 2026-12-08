@@ -1,0 +1,100 @@
+{
+ "unit": "beccaria-and-blackstone",
+ "questions": {
+  "f4360e2da2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "medium",
+     "what": "The Fortescue choice ('One would much rather that twenty guilty persons should escape the punishment of death, than that one innocent person should be condemned and suffer capitally.') is sourced in F19 to 'Wikipedia, citing Volokh', but Volokh's own page (www2.law.ucla.edu/volokh/guilty.htm) does not carry these words: it gives 'Indeed I would rather wish twenty evil doers to escape death through pity, than one man to be unjustly condemned' (his modernization of Mulcaster's 1567 translation, ch. 27). Wikipedia's wording comes from some other English translation that neither the fact sheet nor Wikipedia names, so the choice is a quotation with no traceable source. It is also the one choice twice as long as the rest and in a different register ('One would much rather... suffer capitally').",
+     "fix": "Use Volokh's sourced wording, which also matches the others in length: 'I would rather wish twenty evil doers to escape death through pity, than one man to be unjustly condemned.' Record it in F19 with its citation (Fortescue, De Laudibus Legum Angliae, ch. 27, Mulcaster trans. 1567, modernized by Volokh). Or find the translation that Wikipedia's wording comes from and cite it."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says Hale 'had said five in the 1600s'. Hale died in 1676, but his History of the Pleas of the Crown was first printed in 1736.",
+     "fix": "'The judge Matthew Hale, who died in 1676, wrote five in a book printed after his death'."
+    }
+   ]
+  },
+  "93d6af1c93": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b803247f59": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8ba2dbfead": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Beccaria did write about transportation and banishment elsewhere in the book. In the chapter on accomplices, an accomplice who informs should be 'pardoned, on condition of transportation'; in the chapter on sanctuaries, a man may be 'by force banished'. So 'Transportation for life to a colony' is near his text, though never proposed in place of death. The key is still the only answer, because the stem says 'in its place'.",
+     "fix": "Let the context say plainly that Beccaria offered life labour, not banishment or transportation, as the replacement for death. Or swap the transportation choice for another real punishment of the age that he never proposed (for example, the galleys)."
+    }
+   ]
+  },
+  "1903e94275": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Read alone, Montesquieu's 'it might suit despotic states, where whatever inspires fear is the properest spring of government' sounds like an endorsement of torture under despots. In Book VI ch. 17 it is a figure of speech that he takes back at once.",
+     "fix": "Have the context add that Montesquieu wrote it only to reject it: he too was against torture."
+    }
+   ]
+  },
+  "c593daef2d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The clause that settles the question is 'grew into the law book of the American founders', and 1b9ce516e1 is built on the same fact (Blackstone's Commentaries as America's law book). Lord Mansfield, Adam Smith and Edmund Burke wrote no law book, so anyone who knows 'Blackstone = the founders' law book' answers without knowing the Oxford lectures. The stem's own life fact goes untested, and the unit asks one fact twice; each question's context also gives the other away.",
+     "fix": "Cut the founders clause and let the Oxford fact carry the question: '...His lectures, written for future jurors, magistrates and lawmakers as well as for lawyers, became a four-volume book in the 1760s. Who was he?' Leave the American readership to 1b9ce516e1. Mansfield, Smith and Burke stay live, since all three were Britons of the 1750s with ties to law or lectures."
+    }
+   ]
+  },
+  "5a4dfb78c3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1b48ceb032": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's age clue is echoed in the key. The stem says he 'was twenty-six' and published 'without his name on it'; the key is the only choice that says 'young' ('a club of young reformers'), and a 26-year-old is the least likely of the four to sit as a judge or teach at Pavia. A student who knows nothing can pick the key from the stem's own words.",
+     "fix": "Drop 'young' from the key: 'In a club of reformers who met in Milan to talk about the law'. Keep the age in the stem, since it is the life fact. Check that the three wrong choices are of similar length after the change."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The lead flagged 'where he sat as a judge'. It is false for the time the stem sets (before 1764): F4 says no source gives him any post before his chair in 1768, and none gives a post as a criminal judge at all. The context implies this ('only in 1768 took a chair') but does not say it.",
+     "fix": "Have the context say: 'He held no public office of any kind until 1768.'"
+    }
+   ]
+  },
+  "8383b81c68": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1b9ce516e1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "burke-and-paine (final) already asks about this same speech (Conciliation, March 1775: what should decide Parliament's course). This question keys a different fact and its stem is not a copy, so it stands; the overlap with c593daef2d is noted there.",
+     "fix": "None needed beyond the c593daef2d fix."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Lead's checks. (1) No verdict on punishment or the death penalty. 8ba2dbfead quotes Beccaria's 'neither necessary nor useful' and asks only what he proposed, and its context says 'Beccaria held'. b803247f59 puts Kant's desert view beside his as a rival real view, not as an error. The presumption of innocence (f4360e2da2, 8383b81c68) is stated plainly, as is right. (2) Blackstone's ratio is keyed from Book IV ch. 27 with the 'for the law holds' framing in the context; good. (3) 'Sat as a judge' is false for the years before 1764 (no post until 1768), so the choice may stay; the context should say so (low on 1b48ceb032). (4) The Fortescue wording is not what Volokh gives (medium on f4360e2da2): use Volokh's own wording. Life facts matter, with the link in the stem: the Milan circle shaped the book (1b48ceb032), and lectures written for jurors and lawmakers became a book for every educated reader (c593daef2d). When and where: Milan, 1764, age 26; Oxford in the 1750s. Strands: words 3, ideas 4, lives 2, how 1. Each name keyed once: Beccaria (93d6af1c93), Blackstone (c593daef2d). No wrong choice is a line or idea another unit keys (the Declaration's phrase appears only in a stem in locke-jefferson-and-the-declaration). The history overlap is clean: 93d6af1c93 sets Adams's defence of the soldiers in the stem but keys Beccaria, and nothing repeats Trajan, the Nakaz or 'Facts are stubborn things'. One fact asked twice: c593daef2d and 1b9ce516e1 both rest on the Commentaries as America's law book (medium on c593daef2d). Two questions are set in the Boston Massacre trial (93d6af1c93, 8383b81c68) on different facts, which is acceptable. Scope left unasked, for a reviser who wants a fresh fact: proportion between crime and punishment, laws clear and printed, and Lincoln teaching himself law from Blackstone. The 1767 'greatest happiness of the greatest number' is rightly taught only in context, because the pilot keys Bentham's sentence. Tally: 7 ok, 3 revise, 0 drop; 0 high, 3 medium."
+}

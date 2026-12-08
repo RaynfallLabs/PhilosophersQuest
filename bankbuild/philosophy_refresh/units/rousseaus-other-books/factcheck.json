@@ -1,0 +1,108 @@
+{
+ "unit": "rousseaus-other-books",
+ "questions": {
+  "bcc96851c7": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "1749: Rousseau walking from Paris to Vincennes to visit the imprisoned Diderot", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt ; https://plato.stanford.edu/entries/rousseau/", "note": "Confessions VIII: 'The heat of the summer was this year (1749) excessive', walking to see Diderot in the dungeon; SEP: 'walking to Vincennes to visit the briefly-imprisoned Diderot'. Grokipedia's Rousseau page misdates it (1750; 'Rousseau's imprisonment'): not followed."},
+    {"claim": "He read in a magazine (the Mercure de France) the Dijon Academy's question on whether the revival of the arts and sciences helped to purify morals", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm ; https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "Cole's heading: 'HAS THE RESTORATION OF THE ARTS AND SCIENCES HAD A PURIFYING EFFECT UPON MORALS?'; Confessions: 'One day I took the Mercure de France'."},
+    {"claim": "Quotation (reported): 'I seemed to behold another world, and became a different man'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "Exact, Confessions Book VIII (1903 translation); the stem reports it in indirect speech."},
+    {"claim": "Key: morals had grown worse as learning and the arts advanced; it won the prize and made him famous", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm ; https://plato.stanford.edu/entries/rousseau/ ; https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau", "note": "Cole: 'our minds have been corrupted in proportion as the arts and sciences have improved'; prize of the Academy of Dijon in 1750."},
+    {"claim": "Wrong choice / context: Hume, the refined arts make men more sociable and humane", "result": "ok", "source": "https://www.econlib.org/library/LFBooks/Hume/hmMPL25.html", "note": "'Of Refinement in the Arts' (Political Discourses, 1752): 'The more these refined arts advance, the more sociable men become'; 'industry, knowledge, and humanity, are linked together by an indissoluble chain'. 'Soon' after 1750 fits."},
+    {"claim": "Wrong choice / context: Mandeville, Fable of the Bees (1714), luxury a private vice bringing public wealth", "result": "ok", "source": "https://grokipedia.com/page/The_Fable_of_the_Bees", "note": ""},
+    {"claim": "Wrong choice / context: Turgot told the Sorbonne in 1750 that the human mind advances from age to age", "result": "ok", "source": "https://grokipedia.com/page/Anne_Robert_Jacques_Turgot ; https://en.wikipedia.org/wiki/Anne_Robert_Jacques_Turgot", "note": "December 1750 Sorbonne discourse on the successive advances of the human mind; Wikipedia: 'the first complete statement of the Idea of Progress'."}
+   ]
+  },
+  "ae1491af64": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation: 'The first man who, having enclosed a piece of ground, bethought himself of saying This is mine, and found people simple enough to believe him, was the real founder of civil society.'", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "Exact, Cole; opening paragraph of the Second Part of the Discourse on Inequality (1755)."},
+    {"claim": "Context: 'the fruits of the earth belong to us all, and the earth itself to nobody'", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "Same paragraph (Cole prints a comma after 'earth')."},
+    {"claim": "Wrong choice / context: Locke, labour encloses land rightly from the common", "result": "ok", "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm", "note": "Second Treatise sect. 32: 'He by his labour does, as it were, inclose it from the common.'"},
+    {"claim": "Wrong choice / context: Hobbes, no 'mine and thine' in the state of nature", "result": "ok", "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm", "note": "Leviathan ch. XIII: 'no Propriety, no Dominion, no Mine and Thine distinct'."},
+    {"claim": "Wrong choice / context: Winstanley, leader of the Diggers in 1649, the earth a common treasury", "result": "ok", "source": "https://grokipedia.com/page/Gerrard_Winstanley", "note": "St George's Hill, April 1649; The True Levellers Standard Advanced, 26 April 1649."}
+   ]
+  },
+  "b090c31008": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Amour-propre: self-love by comparison with others, wanting to be rated above the rest", "result": "ok", "source": "https://plato.stanford.edu/entries/rousseau/ ; https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "SEP: comparative; people 'seek to be esteemed as superior'. Cole's note renders it 'Egoism', 'a purely relative and factitious feeling'."},
+    {"claim": "Key: 'Social man lives constantly outside himself, and only knows how to live in the opinion of others.' (Discourse on Inequality)", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "Exact in Cole, near the end of the Second Part: 'the savage lives within himself, while social man lives constantly outside himself, and only knows how to live in the opinion of others'."},
+    {"claim": "Context: 'Rousseau ended the Discourse (1755) with this contrast'", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "It stands in the closing pages of the Second Part, a few paragraphs before the final summary. Advisory: 'near the end of the Discourse' would be exact."},
+    {"claim": "Wrong choice: Pascal, Pensées 147, 'We desire to live an imaginary life in the mind of others, and for this purpose we endeavour to shine.'", "result": "ok", "source": "https://www.gutenberg.org/files/18269/18269-h/18269-h.htm", "note": "Exact (Trotter)."},
+    {"claim": "Wrong choice: Hobbes, Leviathan ch. 13, 'Every man looketh that his companion should value him at the same rate he sets upon himself.'", "result": "ok", "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm", "note": "Original: 'every man looketh that his companion should value him, at the same rate he sets upon himselfe' (spelling modernized)."},
+    {"claim": "Wrong choice: Hume, Treatise (1739-40) II.i.11, 'Our reputation, our character, our name are considerations of vast weight and importance.'", "result": "ok", "source": "https://www.gutenberg.org/files/4705/4705-h/4705-h.htm", "note": "Exact opening clause, 'Of the love of fame'."}
+   ]
+  },
+  "1040b3147c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Emile opens 'God makes all things good; man meddles with them and they become evil.' (Foxley)", "result": "ok", "source": "https://www.gutenberg.org/ebooks/5427.txt.utf-8 ; https://fr.wikipedia.org/wiki/%C3%89mile_ou_De_l%27%C3%A9ducation", "note": "Exact first sentence of Book I in Foxley; French 'tout est bien sortant des mains de l'Auteur des choses, tout dégénère entre les mains de l'homme' (1762). Keyed here by the lead's 2026-12-08 ruling."},
+    {"claim": "Wrong choice: Locke, Some Thoughts Concerning Education (1693) sect. 1, 'Nine parts of ten are what they are, good or evil, useful or not, by their education.'", "result": "ok", "source": "https://en.wikisource.org/wiki/Some_Thoughts_Concerning_Education/Part_I", "note": "Exact (the sentence begins 'I think I may say, that of all the men we meet with, nine parts of ten...')."},
+    {"claim": "Wrong choice: Kant, On Education, 'Man can only become man by education. He is merely what education makes of him.'", "result": "ok", "source": "https://archive.org/stream/kantoneducationu00kantuoft/kantoneducationu00kantuoft_djvu.txt", "note": "Exact, Churton's translation, Introduction sect. 7."},
+    {"claim": "Wrong choice: Pope, Epistle to Cobham (1734), ''Tis education forms the common mind; just as the twig is bent, the tree's inclined.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/2428/pg2428-images.html ; https://en.wikipedia.org/wiki/Moral_Essays", "note": "Exact (Moral Essays, Epistle I, to Sir Richard Temple, Lord Cobham; Wikipedia dates it 1734)."}
+   ]
+  },
+  "5c0c700f2d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation: 'I hate books' (Emile); context 'only teach us to talk about things we know nothing about'", "result": "ok", "source": "https://www.gutenberg.org/ebooks/5427.txt.utf-8", "note": "Exact, Book III (Foxley)."},
+    {"claim": "He gave Emile one book, Robinson Crusoe, which 'for a long time it will form his whole library'; only the island story, shipwreck to the ship that bears him away", "result": "ok", "source": "https://www.gutenberg.org/ebooks/5427.txt.utf-8", "note": "Exact, Book III; Defoe's novel 1719 (Grokipedia)."},
+    {"claim": "Key: it puts him in the place of a man alone, judging things by their use", "result": "ok", "source": "https://www.gutenberg.org/ebooks/5427.txt.utf-8", "note": "'The surest way to raise him above prejudice and to base his judgments on the true relations of things, is to put him in the place of a solitary man, and to judge all things as they would be judged by such a man in relation to their own utility.'"},
+    {"claim": "Wrong choices: trust in God's care; obey his father and stay home; far seas and trade are things in Defoe's novel, not Rousseau's reasons", "result": "ok", "source": "https://grokipedia.com/page/Robinson_Crusoe ; https://www.gutenberg.org/ebooks/5427.txt.utf-8", "note": "Crusoe disobeys his father, trades to Africa and Brazil, repents and trusts Providence; Rousseau keeps only the island part and names the solitary man's judgment by use."}
+   ]
+  },
+  "9d93dadbe1": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Teenage servant in a noble house in Turin (Madame de Vercellis's), 1728, aged about sixteen", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt ; https://plato.stanford.edu/entries/rousseau/", "note": "Confessions II; SEP: 'a domestic servant in a noble household in Turin'."},
+    {"claim": "Stole a little pink and silver ribbon; said Marion, a young cook, gave it him; both sent away", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "'a pink and silver ribbon' (Mlle Pontal's); 'Marion gave it me'; Marion 'a young Mauriennese' who 'had been cook'; the Count de la Roque dismissed both."},
+    {"claim": "The memory weighed on his conscience for forty years", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "'during a period of forty years'."},
+    {"claim": "Key: the wish to ease it helped lead him to write his Confessions, hiding none of his faults", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "'the desire of relieving myself, in some measure, from it, contributed greatly to the resolution of writing my Confessions'; Book I: 'a man in all the integrity of nature; and this man shall be myself'."},
+    {"claim": "Wrong choices / context: he never learned Marion's fate; music copying from the 1750s and the 1754 return to Geneva's church are real but not tied to the ribbon", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt ; https://plato.stanford.edu/entries/rousseau/", "note": "'I am ignorant what became of the victim of my calumny'; SEP: 1754 'regained this citizenship by reconverting to Calvinism'."}
+   ]
+  },
+  "c4cd700dc9": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation and key: a quality 'which will admit of no dispute': 'the faculty of self-improvement' (perfectibility)", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm ; https://plato.stanford.edu/entries/rousseau/", "note": "Exact in Cole, First Part."},
+    {"claim": "Context: he feared it was 'the source of all human misfortunes'", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "'It would be melancholy, were we forced to admit that this distinctive and almost unlimited faculty is the source of all human misfortunes' (and he goes on to admit it). 'Feared' fits; the key's 'also brings his miseries' is fair."},
+    {"claim": "Context: animals too have ideas, differing from man only by degree", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "'Every animal has ideas, since it has senses ... it is only in degree that man differs'. Note for the card: later in the First Part Rousseau also says 'animals cannot form such ideas' (general ideas, which need words), so the card must not say he rejected Locke's mark; the 'admit of no dispute' wording alone pins the key, and the general-ideas choice stays wrong."},
+    {"claim": "Wrong choices: Locke, general ideas (Essay II.xi.10); Hobbes, curiosity (Leviathan ch. 6); Aristotle, the gift of speech (Politics I.2)", "result": "ok", "source": "https://www.gutenberg.org/files/10615/10615-h/10615-h.htm ; https://www.gutenberg.org/files/3207/3207-h/3207-h.htm ; https://www.gutenberg.org/files/6762/6762-h/6762-h.htm", "note": "Locke: 'the having of general ideas is that which puts a perfect distinction betwixt man and brutes'; Hobbes: 'CURIOSITY; such as is in no living creature but Man'; Aristotle (Ellis): 'man is the only animal who enjoys it'."}
+   ]
+  },
+  "2bc4d28df4": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Rousseau wrote both words and music of Le Devin du village, which pleased Louis XV at Fontainebleau in 1752", "result": "ok", "source": "https://en.wikipedia.org/wiki/Le_devin_du_village ; https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "Premiered 18 October 1752 for the court at Fontainebleau before Louis XV; 'so taken with the work that he offered Rousseau a lifetime pension'."},
+    {"claim": "The king meant to grant him a pension in person; he left the court the next morning and lost it", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "Confessions VIII: M. de Cury said 'his majesty wished to announce it to me himself' and thought a pension intended; he left next morning pleading ill health; 'I lost, it is true, the pension'."},
+    {"claim": "He earned his bread copying music at so much a page", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "'copying music at so much a page' (Book VIII)."},
+    {"claim": "Key and context: 'Had I received the pension I must either have become a flatterer or remained silent.' 'How should I afterwards have dared to speak of disinterestedness and independence?' (Book VIII)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "Exact (1903 translation); the passage falls before the Book IX heading."},
+    {"claim": "Wrong choices (compose only for court; live at Versailles; never go home to Geneva) are not what he said", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "He also dreaded meeting the king, as the context says."}
+   ]
+  },
+  "50aa5869b3": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "No evidence Marie Antoinette said 'Let them eat cake'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Let_them_eat_cake ; https://grokipedia.com/page/Let_them_eat_cake", "note": ""},
+    {"claim": "The oldest known version: 'a great princess' told the country people had no bread answered 'Qu'ils mangent de la brioche'; brioche a bread rich in butter and eggs", "result": "ok", "source": "https://en.wikipedia.org/wiki/Let_them_eat_cake ; https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "French: 'Enfin je me rappelai le pis-aller d'une grande princesse à qui l'on disait que les paysans n'avaient pas de pain, et qui répondit : Qu'ils mangent de la brioche.' 1903 translation: 'the thoughtless saying of a great princess'. Antonia Fraser says the tale was told of Maria Theresa a century before, but no older text of this saying is known (Emperor Hui's 'meat porridge' is a different saying): 'oldest known' stands."},
+    {"claim": "Key: Rousseau's Confessions, Book VI, his days as a tutor in Lyons", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3913/pg3913.txt", "note": "End of Book VI, tutor to M. de Mably's children (printed 'Malby') at Lyons; he never names the princess."},
+    {"claim": "Context: 'that part was written about 1765, when Marie Antoinette was a girl of nine in Vienna who had never been to France'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Let_them_eat_cake ; https://en.wikipedia.org/wiki/Confessions_(Rousseau) ; https://fr.wikipedia.org/wiki/Les_Confessions_(Rousseau) ; https://grokipedia.com/page/Let_them_eat_cake", "note": "The 'Let them eat cake' pages (Wikipedia, Grokipedia) say written 1765, she nine. But English and French Wikipedia's Confessions pages say Books I-VI were written 1765-1767, and Book VI closes that part, so it was likely written 1766-67, when she was ten or eleven (born 2 November 1755). Fix: 'that part was written between 1765 and 1767, when Marie Antoinette was a child in Vienna who had never been to France'."},
+    {"claim": "Context: first pinned on the queen in print in 1843", "result": "ok", "source": "https://en.wikipedia.org/wiki/Let_them_eat_cake ; https://grokipedia.com/page/Let_them_eat_cake", "note": "Alphonse Karr, Les Guêpes, March 1843 (an 1841 Guêpes gives a variant without naming her)."},
+    {"claim": "Wrong choices: Candide (1759), Burke's Reflections (1790, the mob's treatment of the king and queen), Paine's Rights of Man (1791) do not carry the line", "result": "ok", "source": "https://en.wikipedia.org/wiki/Reflections_on_the_Revolution_in_France ; https://en.wikipedia.org/wiki/Rights_of_Man", "note": "Rights of Man Part I, March 1791."}
+   ]
+  },
+  "927a3dbb27": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Took up botany again past the age of sixty-five, Seventh Walk of the Reveries (written 1776-78)", "result": "ok", "source": "https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade ; https://grokipedia.com/page/Jean-Jacques_Rousseau", "note": "'âgé de soixante-cinq ans passés', taking botany up again."},
+    {"claim": "Quotation: withers 'the enamel of the meadows, the brightness of the flowers'", "result": "ok", "source": "https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade", "note": "'elles flétrissent l'émail des prés, l'éclat des fleurs', where 'elles' = 'ces idées médicinales'. A fair rendering."},
+    {"claim": "Key: seeking in plants nothing but drugs and remedies", "result": "ok", "source": "https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade", "note": "'l'habitude de ne chercher dans les plantes que des drogues & des remèdes'; 'jamais il ne m'est venu à l'esprit d'y chercher des drogues & des remedes'."},
+    {"claim": "Context: plants 'sown in profusion over the earth like the stars in the sky'", "result": "ok", "source": "https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade", "note": "'Les plantes semblent avoir été semées avec profusion sur la terre comme les étoiles dans le ciel'."},
+    {"claim": "Wrong choice / context: Linnaeus sorted plants by their flowers; Rousseau praised him for drawing botany out of the apothecaries' schools", "result": "ok", "source": "https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade ; https://grokipedia.com/page/Carl_Linnaeus", "note": "'grâce à Linnæus qui a un peu tiré la botanique des écoles de la pharmacie'. Note: in the same Walk Rousseau scorns vain botanists who 'ne s'occupe que de systèmes & de méthodes', an 'éternelle matière de dispute'. The withering line belongs only to the medicinal ideas, so the sorting choice stays wrong, but a card should not say he had no complaint about systems."},
+    {"claim": "Wrong choices / context: physiocrats held crops the true source of a nation's wealth; John Ray read God's design in plants", "result": "ok", "source": "https://grokipedia.com/page/Physiocracy ; https://grokipedia.com/page/John_Ray", "note": "Physiocrats: 'agriculture alone generates a net surplus'; Ray, The Wisdom of God Manifested in the Works of the Creation (1691), with seed coverings and tendrils as design."}
+   ]
+  }
+ },
+ "unit_notes": "Vincennes: 1749, Diderot the prisoner (Confessions VIII and SEP; Grokipedia's Rousseau page misdates it). Pension and 'flatterer or remained silent' are Book VIII; the ribbon Book II; the princess Book VI. Discourse lines checked in Cole (Gutenberg #46333). One uncertain: 50aa5869b3's context dates Book VI to 'about 1765' with the queen 'nine'; the Confessions pages give Books I-VI as 1765-1767, so say 1765-67 and 'a child'. Advisory: c4cd700dc9's card must not imply Rousseau denied Locke's general-ideas mark (he says animals cannot form them); 927a3dbb27: Rousseau also scorns 'systèmes & méthodes' in the same Walk."
+}
