@@ -378,3 +378,23 @@ later writer: their own books are lost" (heraclitus-and-parmenides facts, from B
   argument and claim, neutral (NEUTRAL framing note).
 - Wrong choices keyed by other units, one at most a question: Kant's starry heavens (F25), Anselm's line (F28),
   Hume's slave of the passions (F29), Leibniz's mill (F35), Descartes's doubt (F21, T1).
+
+## Added in the revision (2026-12-08)
+
+F40. QUOTATION (wrong choice). Julien Offray de La Mettrie (born 25 December 1709 at Saint-Malo; died 11 November 1751), Man a Machine (L'Homme machine), composed in 1747 and printed anonymously at Leiden, its title page dated 1748 (Grokipedia). Grokipedia quotes him describing the body as "a machine which winds its own springs"; Wikiquote, from Gertrude Carman Bussey's translation (1912): "The human body is a machine which winds its own springs." Keyed by no unit.
+   https://grokipedia.com/page/Man_a_Machine ; https://en.wikiquote.org/wiki/Julien_Offray_de_La_Mettrie
+
+F41. Virgil and the Aeneid (wrong choice for F10). Grokipedia (Aeneid): the poem "remained unfinished at the time of his passing on September 21, 19 BC, in Brundisium"; Virgil "repeatedly urged his attendants to burn the manuscript"; Augustus "countermanded it and commissioned them to prepare the text for publication", and "ordered its publication by Lucius Varius Rufus and Plotius Tucca". In plain words: a dying writer asked that his unfinished work be burned, and it was published against his wish. Keyed by no unit.
+   https://grokipedia.com/page/Aeneid
+
+F42. HOW WE KNOW Pensées 77 (answers the note in F5). Brunschvicg's edition (French Wikisource) heads fragment 77, "Je ne puis pardonner à Descartes...", with the source "2e Man. Guerrier" (a copy, not Pascal's autograph), and his note says: "Ce fragment n'est sans doute que le souvenir d'une conversation de Pascal", citing Marguerite Périer (Bibl. Nat. ms. 15281, p. 177): "M. Pascal, rapporte Marguerite Périer, parlait peu de sciences", and "il disait très souvent : Je ne puis, etc." In plain words: his niece Marguerite Périer recalled that he often said he could not forgive Descartes; the remark was later printed among the Pensées. The fact-check found no. 78, "Descartes useless and uncertain", in the autograph. A question says his niece recalled the saying, never that he wrote it.
+   https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal,_%C3%A9d._Brunschvicg)/Pens%C3%A9es/Section_II-1
+
+F43. Whose fear, in Pensées 206? IEP (Pascal): on the traditional reading the "I" of the Pensées is "not Pascal himself in propria persona but a polyphonic fiction", aimed at an imagined sceptic such as his acquaintances Méré and Mitton; confessional readers (Pater) take it as his own "cri de coeur"; Mesnard treats signs of inner struggle as "merely a rhetorical pose". So a context says the line brings fear and that scholars debate whose; it never says the fear was surely Pascal's own.
+   https://iep.utm.edu/pascal-b/
+
+F44. QUOTATIONS (re-checked). Pensées 233 after the doubter's plea (Trotter): "Endeavour then to convince yourself, not by increase of proofs of God, but by the abatement of your passions." "Learn of those who have been bound like you, and who now stake all their possessions. These are people who know the way which you would follow, and who are cured of an ill of which you would be cured. Follow the way by which they began; by acting as if they believed, taking the holy water, having masses said, etc. Even this will naturally make you believe, and deaden your acuteness." So "Study more proofs of God" is the road Pascal turned the doubter away from (the mix-up in the misconceptions list), and the Pyrrhonists' suspension of judgement ends in "mental tranquility" (F32).
+   https://www.gutenberg.org/cache/epub/18269/pg18269-images.html (no. 233)
+
+F45. Keyed-status update. This unit KEYS diversion (Q6: men chase games, the hunt, war and office to keep from thinking about death, misery and their own condition), so F19's "keyed by no unit" is out of date. The lead ruled that this unit keeps it and that the-renaissance-humanists' Ficino question (6ec66bb9ab) swaps its Pascal wrong choice for Horace's travellers who "change their climate, not their disposition" (done 2026-12-08). Leibniz's mill (F35) is no longer a choice here (the leibniz unit keys it); Descartes's machine that cannot answer in words (F21) stays as this unit's one choice keyed elsewhere in Q7.
+   bankbuild/philosophy_refresh/lead_notes.md ; bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/judge.json

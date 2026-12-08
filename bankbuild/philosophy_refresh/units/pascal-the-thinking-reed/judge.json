@@ -1,0 +1,138 @@
+{
+ "unit": "pascal-the-thinking-reed",
+ "questions": {
+  "a8e823c5a5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c0f37ee790": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "56ee7f3009": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem summarises the argument ('reason cannot settle whether God exists, yet every person must still choose one way or the other'), and only the key speaks of a two-way choice with stakes; Clifford's line (no belief without sufficient evidence) contradicts the stem's summary and Bacon's (philosophy brings men to religion) sits badly with 'reason cannot settle', so only Anselm's line stays live beside the key.",
+     "fix": "Cut the summary: 'In the notes later printed as his Pensées, Blaise Pascal wrote an argument about believing in God. Which line did he write in it?' Then all three rival lines stay live, and knowing the wager is what picks the key. The context can carry the summary."
+    }
+   ]
+  },
+  "de1283eaa1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says 'blind lovers are Shakespeare's'; 'love is blind' is older (Chaucer has it). The full line about lovers not seeing their own follies is Shakespeare's (Jessica, Merchant of Venice II.6).",
+     "fix": "Context: 'the lovers who cannot see their own follies are Shakespeare's, in The Merchant of Venice'."
+    }
+   ]
+  },
+  "c3f887aff4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The listener asks how a man who cannot believe can come to believe; only the key ('till faith follows') answers that plea. Holding back judgement keeps him unbelieving, and 'faith wants nothing further' presumes the faith he lacks, so only Descartes's doubt stays live beside the key. (The rule check passes: Descartes's T1 doubt is its one choice keyed elsewhere; Sextus and Tertullian are keyed by no unit.)",
+     "fix": "Replace 'Ask nothing more of the philosophers...' with the mix-up the same fragment rejects, a real road to belief: 'Study more proofs of God, until reason leaves him no doubt' (Pascal: 'not by increase of proofs of God', F18). Make the sceptic's choice answer the plea too: 'Hold back judgement, and find peace without believing' (Sextus: suspension, then tranquillity, F32)."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "Context: 'those who had been cured of the same doubt' reads as the narrator's verdict; 'cured' is Pascal's own word.",
+     "fix": "'those who, in Pascal's words, had been \"cured\" of the same ill'."
+    }
+   ]
+  },
+  "436cbfd8ca": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This question keys diversion (to keep from thinking about death, misery and their own condition), and the-renaissance-humanists (final) Ficino question uses the same idea as a wrong choice: 'Men chase amusements so as not to think about their own state'. The lead's note says Pascal must not key that line, or the humanists question must swap it. Pascal's F19 note ('keyed by no unit') is out of date now that this question keys it.",
+     "fix": "Recommended: keep this question (diversion is one of Pascal's best-known ideas) and have the lead reopen the-renaissance-humanists' Ficino question to swap its Pascal choice for a real idea no unit keys; then no change is needed here. Otherwise key a different Pascal idea here (e.g. Pensées 358, 'Man is neither angel nor brute', F20)."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'cannot stay quietly in their own chamber' points to the one choice that explains why being alone is unbearable; power, pleasure and riches explain the chase but not the chamber.",
+     "fix": "Acceptable for a meaning question; optional: quote only the gambler and the hunters ('the chase, and not the quarry') and leave the chamber line to the context."
+    }
+   ]
+  },
+  "89e6979b49": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two wrong choices are ideas other units key: Leibniz's mill (the leibniz unit's scope keys it) and Descartes's machine that cannot arrange words to reply (Discourse V, the same passage and argument that descartes-and-elisabeth Q7 keys for animals as machines; its context and card teach it). A player who studied those units eliminates both from memory.",
+     "fix": "Keep one. Replace the Leibniz mill (or the Descartes word test) with a real machine line no unit keys, e.g. Julien Offray de La Mettrie, Man a Machine (1747): the human body is 'a machine which winds its own springs' (source it in the fact sheet)."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key alone opens 'It', pointing back to 'such a machine' in the stem; the others are general claims.",
+     "fix": "Open every choice alike, e.g. 'A machine like it comes nearer to thought than any animal, yet shows no will' / 'A machine of springs and wheels has a kind of artificial life' ..."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'While still in his teens ... built' overstates: he began in 1642, at 18 or 19, and worked on it until 1645 (F2).",
+     "fix": "'While still in his teens ... Blaise Pascal began building one of the first calculating machines'."
+    }
+   ]
+  },
+  "2498c948a1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Tagged lives, but the 1647 meeting (an argument over the vacuum) did not lead to the complaint about God; it is setting, and 'Pascal later said' implies a sequence the sources do not give. The unit already has two good lives questions (Q7, Q9).",
+     "fix": "Retag as ideas, or make the meeting plain setting: 'Blaise Pascal, who argued with René Descartes in Paris in 1647, said: \"I cannot forgive Descartes.\" What was his complaint?'"
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "F5 notes the writer could not confirm whether Brunschvicg fr. 77 is Pascal's own note or a saying his family recorded (it may come from his niece Marguerite Périer's notes). The stem's 'said' is careful; the context's 'In the line printed among his Pensées' should match whatever the fact-checker finds.",
+     "fix": "Fact-checker: confirm the source of fr. 77; if it is a reported saying, the context says 'as his niece recorded'."
+    }
+   ]
+  },
+  "5e88c5fc7b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'He finished them as a book and printed it in secret under a false name' is ruled out by the stem (he 'gathered notes', then died after years of illness, and the question asks what became of the notes), so only three choices are live; the monastery choice is weak too for a text of the 1600s.",
+     "fix": "Replace the finished-book choice with another real fate of a thinker's papers that the stem does not rule out, e.g. 'They stayed unknown for nearly 1,400 years, then were printed from one old copy' (Marcus Aurelius's private notebooks, first printed in 1559; source it and check no unit keys it)."
+    }
+   ]
+  },
+  "35ee0cd87e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem calls the line 'the joke', and the key is the only choice that says 'mocking'; a student who knows nothing matches joke to mockery. (The Séguier letter, 18 pages long, is otherwise a good live rival.)",
+     "fix": "Key 'One of his Provincial Letters, against the Jesuits' moral teaching', and say 'The line' or 'The quip' in the stem."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The English in quotation marks is the writer's own rendering (F9), not a published translation, and the context does not say so.",
+     "fix": "Use Quote Investigator's literal 'I have made this one longer only because I did not have the leisure to make it shorter', or note in the context that the English is a plain rendering of the French."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered: the reed, the silent spaces, the wager and its advice, the heart, diversion, the machine at Rouen, the quarrel with Descartes, the Pensées' fate, the Provincial Letters; Pascal keyed once (Q1); Q7 (Rouen, his teens, tied to what he later wrote) and Q9 (Paris, 1662, tied to why the Pensées are fragments) satisfy when-and-where. Strands 3/3/3/1 (2 lives if Q8 is retagged). Neutral voice held on the wager and the heart. Keyed-elsewhere check, per question: Q2 Kant (one); Q3 Anselm (one; Bacon's atheism line and Clifford keyed by none); Q4 Hume (one; Aristotle's heart is not the caliphate's al-Farabi key); Q5 Descartes's T1 doubt (one); Q6 none, but see the humanists conflict; Q7 TWO (Leibniz's mill and Descartes's Discourse V machine): medium; Q8 none; Q9 one (how-the-ancients-reached-us, T5, will key the Presocratics surviving only as quotations); Q10 none. Knock-on effects of keying the reed and the heart: T1 descartes-who-doubted-everything Q2 now carries one keyed line (the reed); its Bacon 'begin with certainties' and Locke 'beyond his experience' lines are in no unit's scope, so it stands, but francis-bacon-knowledge-is-power must not key that Bacon line. anselm-aquinas (the heart line) and aquinas-and-the-schoolmen (the heart idea) each now carry exactly one Pascal-keyed choice; their other choices (Tertullian, Abelard's doubting line, Ockham on proving God, Llull) are keyed by no unit. The humanists' Ficino question conflicts with Q6 (see Q6). History: Q1 asks the reed's author, a core fact in attribution form (history T3 keys the reed's reason); Q7's set-up resembles history T2's Pascaline stem but keys a different fact; the Memorial is set-up only. Variety: Hobbes is a wrong choice in Q6, Q7 and Q8."
+}
