@@ -166,3 +166,11 @@ F39. Burke's speech for conciliation, March 1775; Price's sermon, 4 November 178
 - Common Sense and "the times that try men's souls" belong to thinkers-behind-a-new-nation (T1); Common Sense appears here only as a book title and one unkeyed wrong-choice line (F35).
 - Wollstonecraft's reply to Burke belongs to wollstonecraft-and-the-rights-of-woman: not used here.
 - Economics keys Hayek's "Old Whig" and Sowell's constrained vision: not used.
+
+## Added at the revision (2026-12-08)
+
+F40. HOW WE KNOW, the wording used. Only Wikiquote says the long sentence ("The World is my country, all mankind are my brethren, and to do good is my religion") is "found nowhere in his writings"; the fact-check found no second source for that negative claim. What is sourced: Wikiquote says the long form "is actually derived from a quote in Rights of Man: Part 2"; Paine's own line, "my country is the world, and my religion is to do good", is in Rights of Man, Part II (F23, read in the Conway text); and a longer form was already quoted as "the saying of Tom Paine" by George Lansbury in 1920 (F24). So questions and contexts call the long sentence a later enlargement of his short line from Rights of Man, Part II, and never say it appears nowhere in his writings.
+    https://en.wikiquote.org/wiki/Thomas_Paine ; https://www.gutenberg.org/ebooks/3742.txt.utf-8 ; https://en.wikisource.org/wiki/What_I_saw_in_Russia/02
+
+F41. Correction for contexts (fact-check of 9c24da19af): in Rousseau's Emile, Book I (Foxley), the Spartan mother asks the Helot only for his news; told "Your five sons are slain", she answers "Vile slave, was that what I asked thee?", hears of the victory and goes to thank the gods (F30). She never asks about her sons. Contexts say she, "told her five sons were slain, cared only whether the battle was won."
+    https://www.gutenberg.org/cache/epub/5427/pg5427.txt
