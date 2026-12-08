@@ -1,0 +1,112 @@
+{
+ "unit": "kant-mendelssohn-and-lessing",
+ "questions": {
+  "71b3d3ab7f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ca46808961": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c3787b4d13": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own words rule out two choices. 'Only slowly' and 'the least harmful of anything that could even be called freedom' cannot describe a rising to overthrow rulers. They hardly fit refusing orders either. A student who knows nothing of the essay is left choosing between the vote and arguing in print, and 'least harmful' points to arguing in print.",
+     "fix": "Move the 'least harmful' line and 'only slowly' into the context and keep the choices: 'Immanuel Kant wrote in 1784 that nothing is needed for enlightenment but one freedom. Which freedom did he mean?' Revolution and disobedience are then live again for an 8th grader, who links the Enlightenment with revolutions."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "This question and 3364fa8377 teach one idea from one passage: argue freely in public, but obey. A player who has met the Frederick question rules out 'refuse any order' here.",
+     "fix": "Optional: the fix above keeps the two questions apart enough. Or let this question key the public/private split instead (the officer obeys on duty but may publish his criticism as a scholar)."
+    }
+   ]
+  },
+  "3364fa8377": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5016366e02": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The first sentence of the stem rules out two choices. 'A human being needs a master' kills 'It is not needed, since each man can rule himself with no master'. 'The master is himself a human being who needs a master' kills 'making the wisest man master of all'. That leaves the key against the hopeless misreading, and the key is the moderate one. With the quotation printed, the answer is close to a restatement.",
+     "fix": "Cut the master-needs-a-master setup from the stem (the context already teaches it) and make all four choices rival readings that start from human flaws. Stem: 'Immanuel Kant wrote in another essay of 1784, on how people might live together under just laws: \"Out of the crooked timber of humanity no straight thing was ever made,\" as his line is often rendered. What did he mean?' Choices: 'A perfectly just government can never be wholly built, since its rulers are flawed too' (key); 'Since people are flawed, the wisest of them should be made master of all' (Plato's philosopher-king); 'Good laws and teaching can make people better, with no limit to their progress' (Condorcet, keyed by the-encyclopedists; the one keyed-elsewhere choice allowed); 'People are too flawed to be made better, so reform is not worth trying'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem prints the crooked-timber line and names Kant as its author. A player who meets it here can strike the same line from the T5 Bentham question 4bf6cd6b71. That question also carries Hume's 'slave of the passions', which david-hume keys. In practice the Bentham question has two wrong choices a player knows from other units. This question itself carries no keyed-elsewhere choice.",
+     "fix": "No change here (the scope gives this unit the crooked timber). For the lead: swap the crooked-timber choice in 4bf6cd6b71 for a fresh 1700s line that no unit keys, or record that the lead accepts it."
+    }
+   ]
+  },
+  "ac7bd7b359": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'One German thinker of the 1700s' only just fits Leibniz (1646-1716), whose work belongs mostly to the 1600s. A student who knows his dates rules him out on the era clue alone.",
+     "fix": "'One German thinker of the Enlightenment', or swap Leibniz for Christian Wolff (1679-1754), the best-known German philosopher of the mid-1700s, if the fact sheet can source him."
+    }
+   ]
+  },
+  "f275438782": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'But had it printed in Hebrew letters' points straight at Jewish readers who could read Hebrew script but not German. The key is the only choice about Jewish readers. 'Give Germans the Five Books ... for the first time' fails for anyone who sees that Germans could not read Hebrew letters. The stem's 'son of a poor Torah scribe' points the same way. A careful student who knows nothing of Mendelssohn can work it out.",
+     "fix": "Keep the stem (the Hebrew letters are the interesting fact) and make every choice about Jewish readers. Key: 'Help Jews who spoke Yiddish learn good German from a book they knew'. Wrong: 'Replace the Hebrew Torah with a German one in synagogue worship'; 'Show Jewish readers that Moses could not have written the Five Books' (Spinoza's idea, already in the fact sheet); 'Teach Jewish children the Torah's Hebrew through German words'. Each is false of Mendelssohn, whose Be'ur was for study beside the Hebrew text and whose readers spoke Yiddish, not German. Source the first in F20/F21 before using it."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "'At fourteen he followed his rabbi to Berlin' is a setting only. The link the grade_note claims (he learned German himself in Berlin, then built the bridge for other Jews) is in the context, not the question.",
+     "fix": "Optional: cut 'at fourteen' to keep the stem lean, or carry the link in the key ('Help Yiddish-speaking Jews learn, as he had, good German from a book they knew'). Check that this does not make the key the only specific choice."
+    }
+   ]
+  },
+  "5c10f4347f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The quarrel in the stem is about religion, and the key is the only choice whose setting is plainly religious (Jerusalem, the Crusades). A guesser leans to it. The other three are real routes past a censor, so this is mild.",
+     "fix": "Optional: 'In a play set in a holy city during a truce between warring faiths' hides nothing new. Or leave as is; Lessing as a playwright is the knowledge tested."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The Persian travellers are Montesquieu's Persian Letters, which montesquieu-the-spirit-of-the-laws (T4) has in scope. The comic tale of disasters is Candide, the voltaire unit's subject. If the Montesquieu unit keys the Persian Letters, this question carries one keyed-elsewhere choice (allowed). Candide is not keyed as a plot anywhere.",
+     "fix": "For the lead to watch when montesquieu-the-spirit-of-the-laws is built: one keyed-elsewhere choice is the limit."
+    }
+   ]
+  },
+  "c2b2144423": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2b1e955d4c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice about how to live, and it matches the plea for tolerance that this unit's other Lessing questions teach. The three wrong choices are well chosen (each is already in Boccaccio), so this is mild.",
+     "fix": "Optional: give one wrong choice a moral turn that Boccaccio also has, e.g. 'A Jew who wins the sultan's friendship by his wise answer' (Melchizedek and Saladin become friends, F28)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The lead's checks pass. (1) No repeat of the T5 pilot. No question asks Königsberg, Kant's habits or his ethics. 3364fa8377 sets Kant under Frederick without naming the city. (2) The crooked timber is asked for its meaning (5016366e02), and that question carries no keyed-elsewhere choice. But its stem prints the line with Kant named as author. So the pilot's Bentham question 4bf6cd6b71 has two wrong choices a player knows from other units: Hume's line (david-hume) and the crooked timber (here). The lead should decide whether to swap that choice in 4bf6cd6b71. (3) The three rings are told symmetrically. The stem of 2b1e955d4c says each of the three faiths claims the true ring. The key asks each son to prove his ring by a kind, godly life. No faith is ranked, and the context quotes only the judge's call to gentleness. Nathan the Wise is attributed as Lessing's play. Life facts matter in both lives questions. 5c10f4347f ties the 1778 censorship to the play (a strong link). f275438782 ties the Torah scribe's son to his Torah translation, but its age-fourteen detail is setting only. When and where: Dessau to Berlin, Wolfenbüttel under the Duke of Brunswick, and Frederick's Prussia. Coverage: Kant's definition, Sapere aude's source, public reason, Frederick's motto, the crooked timber, the German Socrates, the German Torah, the censor and the play, Nathan's 'Are we our nations?', and what Lessing added to Boccaccio. Gaps, both low: (a) 'Sapere aude' as Kant's motto appears only as a given in the stem of ca46808961; it is never keyed to him (71b3d3ab7f keys Kant through the definition, which is enough); (b) Nathan modelled on Mendelssohn, a scope fact, is taught only in contexts (and makes Mendelssohn a fair lure in c2b2144423). Load: five of ten questions are on Kant's two 1784 essays, and three are on Nathan the Wise. c3787b4d13 and 3364fa8377 teach the same 'argue, but obey' idea. Four other stems name Kant as the essay's author, so 71b3d3ab7f is easy for a player who has met them. That is learning, not a defect. Strands: words 3, ideas 3, lives 2, how 2. Each answer is keyed once (Kant, Horace, Frederick, Mendelssohn, Lessing). Lessing's Education of the Human Race is not keyed, as the lead ruled. History's Felix Mendelssohn and Frederick's Sanssouci, flute and potatoes do not overlap. Quotations to confirm at the fact-check: Taylor's 'Are we our nations? What's a nation then?' (Gutenberg #3820, II.5); Nisbet's wording of the definition (the fact sheet cites Grokipedia and SEP, not a named translation) and Gregor's 'least harmful' and 'Argue as much as you will'."
+}

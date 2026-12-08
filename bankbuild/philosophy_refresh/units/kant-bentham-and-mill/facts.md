@@ -166,3 +166,5 @@ F41. QUOTATIONS. Mill, Autobiography, ch. 5 ("A Crisis in My Mental History. One
 
 F42. Rival goods (wrong choices). Kant, Groundwork, First Section (Abbott): the highest moral worth belongs to the man who does good "not from inclination, but from duty"; "Duty is the necessity of acting from respect for the law" (duty for its own sake). The Stoics: "the virtuous agent feels no passions", so "the happy life is entirely passion-free" (SEP). Aristotle, Nicomachean Ethics I.5 (Ross): "people of superior refinement and of active disposition identify happiness with honour; for this is, roughly speaking, the end of the political life."
    https://www.gutenberg.org/files/5682/5682-h/5682-h.htm ; https://plato.stanford.edu/entries/stoicism/ ; http://classics.mit.edu/Aristotle/nicomachaen.1.i.html
+
+- LEAD (2026-12-08): Adam Smith, The Wealth of Nations (1776), Book I, chapter 2: "It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest." (Gutenberg #3300.) Used as a wrong choice in 4bf6cd6b71 in place of the crooked timber.

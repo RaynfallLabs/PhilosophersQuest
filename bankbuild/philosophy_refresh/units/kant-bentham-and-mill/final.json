@@ -97,9 +97,9 @@
     "It is the greatest happiness of the greatest number that is the measure of right and wrong.",
     "Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.",
     "God makes all things good; man meddles with them and they become evil.",
-    "Out of the crooked timber of humanity no straight thing was ever made."
+    "It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest."
    ],
-   "context": "Bentham wrote it in A Fragment on Government (1776), calling it a 'fundamental axiom'. The slave of the passions is David Hume's, in A Treatise of Human Nature; the meddling man opens Jean-Jacques Rousseau's Emile; and the crooked timber is Immanuel Kant's, in Isaiah Berlin's famous rendering.",
+   "context": "Bentham wrote it in A Fragment on Government (1776), calling it a 'fundamental axiom'. The slave of the passions is David Hume's, in A Treatise of Human Nature; the meddling man opens Jean-Jacques Rousseau's Emile; and the butcher, the brewer and the baker are Adam Smith's, in The Wealth of Nations (1776).",
    "facts": [
     "F15",
     "F27",
@@ -264,6 +264,12 @@
    "old_hash": "3768f7d5aa",
    "field": "context",
    "what": "re-checker's fix: the book was published, not printed, in Riga"
+  },
+  {
+   "hash": "4bf6cd6b71",
+   "old_hash": "4bf6cd6b71",
+   "field": "choices+context",
+   "what": "kant-mendelssohn-and-lessing now teaches the crooked timber as Kant's, and david-hume keys the slave of the passions: the crooked-timber choice swapped for Adam Smith's butcher line so only one choice is keyed elsewhere"
   }
  ],
  "note": "Judge: all 11 ok; fact-check: one context error, fixed by the lead (science LEAD rule for a one-phrase fix); no reviser round."
