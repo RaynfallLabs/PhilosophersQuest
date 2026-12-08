@@ -1,0 +1,108 @@
+{
+ "unit": "nagarjuna-and-shankara",
+ "questions": {
+  "b31f8d5bd3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The quotation names emptiness and the stem calls it 'his own central teaching', so the question reduces to 'who taught emptiness?'. Three other stems print that fact outright (66a5f1e040 'Nagarjuna ... one great claim: all things are empty'; 97617e026b 'Nagarjuna ... the teaching ... that all things are empty'; c8c5b57460 'the Buddhists ... everything is empty'), so in a run the line itself is barely tested.",
+     "fix": "Let the picture, not the doctrine, carry the stem: 'One Indian philosopher warned that his teaching, wrongly grasped, could destroy a careless student, and he gave two pictures of the danger: ... Who was he?' Keep the line and the four choices. (Do not swap to MMK 15.10, 'it is' / 'it is not': Shankara's maya is also 'neither being nor non-being', so Shankara would become half-defensible.)"
+    }
+   ]
+  },
+  "66a5f1e040": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "06881b33ec": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says he 'argued against the philosophers of many schools', and the key is the only choice that speaks of rivals ('showed each rival claim led to absurdity'). The other three are a source of knowledge (the senses; the Vedas) or a proof form, not ways of meeting rivals, so a reader who knows nothing matches 'argued against' to the key. The Vedas choice is also dead for anyone the unit has told that Nagarjuna was a Buddhist monk.",
+     "fix": "Make every choice a way of answering rivals and trim the stem to 'Nagarjuna answered critics from many schools, Hindu and Buddhist alike, in his Dispeller of Disputes. What was his way of arguing?' Choices: 'He trusted only what the eyes can see, and so threw out every rival's talk of unseen things' (Charvaka); 'He granted that each rival's claim was true in one way and false in another' (the Jain many-sidedness, anekantavada; source it in facts.md and check no unit keys it) in place of the Vedas choice; 'He proved each claim in five steps, from thesis and reason to example and conclusion, against every rival' (Nyaya); key unchanged."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'the monks of Tibet built their training in debate on his books' overstates it: Tibetan monastic debate is built first on Dharmakirti's logic (the Collected Topics) and on five great texts, of which the Middle Way is one, studied chiefly through Candrakirti's Entering the Middle Way. The fact sheet rests it on one Grokipedia line.",
+     "fix": "'...and centuries later his books were still studied and argued over in the monasteries of Tibet.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'doubted every argument from signs' will not be understood by a 7th grader (inference from a sign, smoke to fire, is not taught).",
+     "fix": "'doubted every guess about what cannot be seen'."
+    }
+   ]
+  },
+  "97617e026b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The legend is tied to the scriptures he taught, but the stem never says what the legend did for his teaching, so it reads close to a colourful oddity. Its point (facts F14-F15) is that it explained how scriptures unknown for centuries after the Buddha could still be the Buddha's word: the nagas had kept them until a teacher fit to explain them came.",
+     "fix": "'Nagarjuna, a Buddhist monk of South India about 1,800 years ago, set out the teaching of the Perfection of Wisdom scriptures: that all things are empty. Those scriptures were unknown for centuries after the Buddha, and a later legend explained how they could still be his true teaching. How did it say Nagarjuna came by them?' Choices unchanged."
+    }
+   ]
+  },
+  "c8c5b57460": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e1cae02029": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two wrong choices echo what other units key: the cave prisoners' shadows (the cave is keyed in platos-cave-and-the-forms) and the Diamond Sutra's 'a dream, a phantasm, a bubble', the Buddha's picture of a passing world that the-buddhas-teaching keys in its Dhammapada line 'Look upon the world as a bubble, look upon it as a mirage'. A player who did the Buddha's unit is pulled to the bubble by memory of another unit. Lead's ruling: at most one such choice.",
+     "fix": "Keep the cave line as the one allowed and Nagarjuna's mirage (this unit's own thinker, not keyed elsewhere). Replace the Diamond Sutra line with a real line no unit keys and with no bubble or mirage in it, e.g. Vasubandhu's Twenty Verses, verse 1 (all this is consciousness only, appearing as objects that do not exist, as a man with diseased eyes sees hairs and moons that are not there), recorded in facts.md with its translation and cut to a length like the others."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem says Shankara 'explained the Upanishads in long commentaries', but the keyed line comes from his commentary on the Brahma Sutras (2.1.14); a reader may take it for an Upanishad commentary.",
+     "fix": "'Shankara wrote long commentaries on the Upanishads and the Brahma Sutras, and teachers in other lands and schools also said that the world is not what it seems. Which line did Shankara write?'"
+    }
+   ]
+  },
+  "a3aff5d291": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The Ramanuja choice opens 'The self is real'; for Shankara the true Self is real too (it is Brahman), so a student who knows Shankara may hesitate at its first half before the body clause rules it out.",
+     "fix": "'Selves and the world are real, and together they are Brahman's body'."
+    }
+   ]
+  },
+  "41299a0edd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "019692b619": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's 'He walked from one end of India to the other' and 'to carry his teaching on' point to the key's 'four corners' and 'each led by a pupil', the only choice that names successors. Two decoys are out of place for a boy-monk who died at 32: edicts carved on rocks and pillars along the roads need a king's power, and a great university at Nalanda was a Buddhist house founded by kings. Only the poem and the key stay live.",
+     "fix": "Trim the travel line to 'He travelled India debating the teachers of every school' and give four monk-made legacies of the same kind. Replace the edicts (Ashoka's, keyed in kautilya-and-ashoka) with 'Eight monasteries around one temple in his home town' (Madhva's eight mathas at Udupi; source it in facts.md). Keep the key, the Precious Garland poem and, if wanted, Nalanda; the player must then know four, at the four corners."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Kaladi is in central Kerala, inland from Kochi; 'near the southern tip of India' overstates it.",
+     "fix": "'born at Kaladi in Kerala, in the far southwest of India, in the 700s'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, strands even (words 3, ideas 3, lives 3); each thinker keyed once (Nagarjuna b31f8d5bd3, Shankara c8c5b57460); no history, economics or theology overlap. When and where: Shankara is placed (Kaladi in Kerala, the 700s, his travels and the four monasteries) in 019692b619 with its link; Nagarjuna's land and age appear only as stem setup (66a5f1e040, 97617e026b), which meets the unit rule but never asks it. The five centuries between the two debaters, the link the unit is built on, is taught only in c8c5b57460's context; the card must carry it. 'Nagarjuna = emptiness' is printed in three stems, which is all b31f8d5bd3 needs (see its issue). Cross-unit decoys: the cave (e1cae02029), Democritus-style atoms (66a5f1e040), the Gita's chariot (97617e026b), bhakti (41299a0edd) and Ashoka's edicts (019692b619) each appear once; e1cae02029 is the only question over the one-decoy limit. Scope items not asked ('even emptiness is empty', 'second Buddha') are fine to leave to the card. Three medium issues (06881b33ec, e1cae02029, 019692b619): the unit does not pass yet."
+}

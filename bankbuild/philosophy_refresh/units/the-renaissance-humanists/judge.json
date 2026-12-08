@@ -1,0 +1,100 @@
+{
+ "unit": "the-renaissance-humanists",
+ "questions": {
+  "467075c9ab": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7a084ffec9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "19fd139c38": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The decoy 'Leave the world for a monk's cell, as his brother later did' carries a tail that tells the reader the brother did it, and the key's added 'in silence' makes it the most detailed choice.",
+     "fix": "Decoy: 'Leave the world and enter a monastery, giving up his poems'. Key: 'Turn his thoughts from the view to his own soul' (leave the silence to the context)."
+    }
+   ]
+  },
+  "f9ba0aa4e1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Same book and same argument as 7a084ffec9 (On His Own Ignorance: Aristotle teaches what virtue is but does not move the will to it; the context of 7a084ffec9 already quotes 'It is one thing to know, another to love'). A player who knows one knows the other, and the unit spends two of its ten questions on one point.",
+     "fix": "Keep this question (four real verdicts on Aristotle, a fine thinker-to-quote form) and move 7a084ffec9 to a fresh Petrarch line no other bank asks, e.g. the Letter to Posterity, 'our own age has always repelled me ... I have constantly striven to place myself in spirit in other ages' (F5), tied to his turn to the ancient authors, with the same four choices. Or keep both and accept the overlap."
+    }
+   ]
+  },
+  "83794d7dc8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'A printed edition of all of Plato in his own Greek': 'his' can be read as Ficino's Greek.",
+     "fix": "'A printed edition of all of Plato in the original Greek'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T5's Hermetica question prints the key in its stem ('Cosimo de' Medici set the scholar Marsilio Ficino up in a villa to translate all of Plato into Latin for the first time'). It is Ficino's core fact and the Petrarch link is fresh, so it may stand; it is not a near-copy.",
+     "fix": "No change needed beyond keeping the Petrarch opening; do not move Cosimo and the villa to the front."
+    }
+   ]
+  },
+  "e42dc66196": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d2795f69b8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The quotation ends 'as long as he aspires to his celestial homeland': a pilgrim bound for a heavenly home already says the soul's journey goes on past this life, so the key ('The soul must outlive the body, or its longing would be in vain') can be read off the stem. Two decoys do not meet the stem at all: Epictetus's 'wish things to happen just as they do happen' and Pascal's quiet room are not conclusions anyone would draw from a celestial homeland, so only the rebirth choice is live.",
+     "fix": "Cut the quotation at 'he alone is a pilgrim in these regions and cannot rest on the journey.' Then make each decoy a real conclusion another thinker drew from human restlessness: keep the rebirth choice; recast Pascal as 'Men chase amusements so as not to think about their own state' (Pensees 139, diversion); replace Epictetus with Lucretius, 'Men run from themselves because they do not understand nature and death' (On the Nature of Things III.1053-1070, the man who rushes to his country house and back). Record both in facts.md."
+    }
+   ]
+  },
+  "5af84af5dd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "98b09e2ba8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Shared root: the stem's 'built their schooling on the old Greek and Latin writers' and the key's 'Citizens who could speak and write well'; no wrong choice has 'write'. And 'Scientists who would test every claim about nature by experiment' is out of its age (the experimental method is Bacon's, two centuries later), so a careful player drops it and only two decoys stay live.",
+     "fix": "Stem: '...built their schooling on reading the classics of Greece and Rome. What kind of people did they hope such schooling would make?' Replace the scientists with a real ideal of the age, e.g. 'Knights trained above all in arms, riding and the hunt' (the chivalric upbringing) or 'Monks who would leave the world to pray and copy books'. Key may read 'Citizens who could speak and write with eloquence, and move others to virtue'."
+    }
+   ]
+  },
+  "ad5ff5a037": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only hard verdict: the ladder, the mean and Horace's monument all praise love or fame. With Augustine named as the one questioning his soul, a reader who knows nothing expects a rebuke and finds only one.",
+     "fix": "See the lane fix: replace the mean with a cool verdict and the ladder with a different kind one, so that the key is not the only one of its kind."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two decoys carry ideas other units key or ask: 'good ones if kept to the mean' (Aristotle's mean, keyed in aristotle-on-living-well) and 'Rungs of a ladder lifting his soul up toward God's beauty' (Diotima's ladder rising to beauty, asked and keyed in platos-stories-of-love-and-the-soul). Lead's ruling: at most one.",
+     "fix": "Replace the mean with the Stoic verdict 'Things neither good nor bad, to be met with a calm mind' (the indifferents; check it against the-stoics-what-is-up-to-us, which keys Seneca's 'honourable is the only good') and the ladder with Plato's 'A divine madness, the greatest of the gods' gifts' (Phaedrus 244a, Jowett; platos-stories keys the charioteer, not the madness). Keep Horace. Record both in facts.md, and check neither is something Augustine says in the Secretum."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions: words 3, ideas 3, lives 3, how 1; each thinker keyed once (Pico 467075c9ab, Petrarch 7a084ffec9, Ficino e42dc66196). When and where: Petrarch on Ventoux in Provence (19fd139c38) and Ficino in Medici Florence a century after Petrarch (83794d7dc8), both tied to the thought. Balance: Petrarch carries five questions, two of them from one argument of On His Own Ignorance (see f9ba0aa4e1); Pico has two. History overlap: three of the five Ficino and Pico questions touch history T5 stems (the Oration's idea, behind 467075c9ab; the first Latin Plato, printed in history's Cosimo stem, keyed by 83794d7dc8; Pico at 23 with 900 theses and challengers in Rome, the setup of 5af84af5dd). Each keys a core fact in philosophy's form or a fresh fact, so none is a near-copy, but 5af84af5dd could drop 'at 23' to sit further from history's stem. 5af84af5dd's list of traditions (Christian, Muslim and Jewish, Platonist and Aristotelian) leans a little toward 'all the schools ... agree', though each decoy answers part of it; acceptable. f9ba0aa4e1's Pico decoy ('those who alienate Aristotle from Plato...') prints 5af84af5dd's idea; harmless across a run. Watch later units: francis-bacon-knowledge-is-power must not key Bacon's 'corrupted natural philosophy by logic' (a decoy in f9ba0aa4e1), and a Pascal unit must not key the quiet-room line if d2795f69b8 keeps it. No conflict with machiavelli-more-and-erasmus (Erasmus is only a thinker decoy in 467075c9ab). Four medium issues in three questions (d2795f69b8, 98b09e2ba8, ad5ff5a037 twice): the unit does not pass yet."
+}
