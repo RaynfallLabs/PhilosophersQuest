@@ -155,3 +155,17 @@ F42. Common mix-ups: (a) Brahman (the ultimate reality), Brahma (a creator god) 
 ## Overlap with the other banks and units (checked)
 
 F43. The overlap file names no history, economics or theology question on Uddalaka, Yajnavalkya or Gargi. The history bank keys, on the Gita: Arjuna's reason for refusing (killing kinsmen and teachers a sin, T4), the meaning of 2.47 ("Do the duty, but surrender all claim to the fruits", T5), and Oppenheimer's line from 11.32 (T2); also Mahabharata scenes (Draupadi, Bhishma's bed of arrows). This unit asks 2.47 only as attribution (which line Krishna spoke), names Arjuna's refusal only as the setting, and does not use Oppenheimer. Other units: the-golden-rule-around-the-world keys the Mahabharata (by its Golden Rule); the-buddha-the-awakened-one keys Dhammapada 103 and uses the Isha Upanishad's first verse as a wrong choice; the-philosophers-of-alexandria uses the Mundaka's spider and the Chandogya's world-egg as wrong choices; platos-stories-of-love-and-the-soul keys Plato's chariot; kindness-to-all-living-things keys Ashoka and the Jains' rule of harming no living being; hegel-and-schopenhauer may teach Schopenhauer's love of the Upanishads. None of these is keyed here.
+
+## Revision round (2026-12-08): new and rechecked facts
+
+F44. QUOTATION (Arjuna asks; Besant). Bhagavad Gita 2.7: "My heart is weighed down with the vice of faintness; my mind is confused as to duty." In the rest of the verse he asks Krishna to say decisively which course is better, and offers himself as a disciple to be taught. 2.9: "I will not fight!", and he falls silent. With 1.26-27 (F26: he saw his kin and teachers drawn up in the armies), this is the setting of 3853c0b3e4 (he asked Krishna what he ought to do); 2.7's first sentence is a wrong choice in 4477d7374f (a line said to a teacher).
+   https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)/Discourse_2
+
+F45. RECHECKED for the revision: Katha Upanishad 1.1.26-27 (Muller), "Keep thou thy horses, keep dance and song for thyself." and "No man can be made happy by wealth." (Nachiketas refusing the wealth Death offers; a wrong choice in 4477d7374f). Brihadaranyaka 3.8.3 (Madhavananda): "By what, O Yajnavalkya, is that pervaded which is above heaven and below the earth, which is this heaven ..." (Gargi; not used, since a context naming it would teach 460b3f2b73's answer).
+   https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15/Katha-upanishad ; https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc118359.html
+
+F46. THE VAISHESHIKA'S ATOMS (fact-check of a20af29621): "the first four material elements (earth, water, fire, and air) are composed of atoms", while "ether, time, space, self, and mind are eternal and indivisible"; the school was "founded by the sage Kanada" (Grokipedia). So Kanada taught that all MATERIAL things are built of atoms too small to see, not all things.
+   https://grokipedia.com/page/Vaisheshika
+
+F47. QUOTATION (Svetaketu asks; Muller). Chandogya 6.1.3-4: after his father asks whether he has ever asked for "that instruction by which we hear what cannot be heard, by which we perceive what cannot be perceived, by which we know what cannot be known" (F8), Svetaketu answers: "What is that instruction, Sir?" A wrong choice in 4477d7374f (a line said to a father and teacher). Svetaketu had come home at twenty-four from twelve years of study (F8).
+   https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_1/Khândogya-upanishad/Sixth_Prapâthaka

@@ -1,0 +1,110 @@
+{
+ "unit": "boethius-and-the-consolation",
+ "questions": {
+  "35d6d5b1df": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key quotation: 'in adverse fortune the worst sting of misery is to have been happy' is Boethius, Consolation II, ch. IV (James)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "James: 'For truly in adverse fortune the worst sting of misery is to have been happy.' Spoken by the prisoner Boethius in reply to Philosophy."},
+    {"claim": "Boethius a Roman statesman and philosopher; wrote it in a cell near Pavia about 524 after falling from the highest honours", "result": "ok", "source": "https://iep.utm.edu/boethius/", "note": "IEP: 'quickly imprisoned near Pavia, where he remained until being executed' (c. 480-524); Grokipedia: Consolation 'around 524 AD, during his imprisonment'; consul 510, master of offices."},
+    {"claim": "Wrong choice / context: Seneca wrote a consolation to his mother from exile on Corsica", "result": "ok", "source": "https://grokipedia.com/page/Seneca_the_Younger", "note": "Exiled to Corsica by Claudius in 41, eight years; Consolation to Helvia 'written during his exile to console her grief'."},
+    {"claim": "Wrong choice / context: Cicero turned to philosophy in grief after his daughter died", "result": "ok", "source": "https://grokipedia.com/page/Cicero", "note": "Tullia died February 45 BC, 'prompting Cicero to withdraw from public life in grief'; he wrote a Consolatio and his main dialogues 45-44 BC (Grokipedia also names political despair)."},
+    {"claim": "Wrong choice / context: Marcus Aurelius's Meditations private notes, much on campaign", "result": "ok", "source": "https://grokipedia.com/page/Meditations", "note": "'a private journal intended solely for his own use'; Books 2-3 written 'among the Quadi' on the Danube frontier."},
+    {"claim": "None of the three wrote the line", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": ""}
+   ]
+  },
+  "e63989adde": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: master of offices, head of the palace government, under Theodoric, Ostrogoth king of Italy", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boethius", "note": "Wikipedia: in 522 magister officiorum, 'the head of all government and palace affairs'; Grokipedia: Theodoric governed from Ravenna as rex."},
+    {"claim": "Stem: accused of treason by informers, condemned unheard, held near Pavia to await death", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "Consolation I, ch. IV: 'Cyprian, the informer'; 'condemned to outlawry and death, unheard and undefended'. Grokipedia: 'accused of treason by Cyprianus the referendarius and other informants'; imprisoned at Pavia."},
+    {"claim": "Key: The Consolation of Philosophy, about 524, prose with poems; Lady Philosophy drives off the Muses whose songs fed his grief", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "I, ch. I: 'yon play-acting wantons', who 'even feed it with sweet poison'; 'get ye gone, ye sirens'. SEP: 'a prosimetrum (a prose work with verse interludes)'."},
+    {"claim": "Wrong choices / context: Seneca's Consolation to Helvia comforted his mother from exile; Augustine's City of God answered the sack of Rome; the Meditations Marcus Aurelius's notes to himself", "result": "ok", "source": "https://grokipedia.com/page/Seneca_the_Younger", "note": "City of God answered the pagans who blamed Christianity for the sack of 410 (https://www.newadvent.org/fathers/120101.htm); Meditations (https://grokipedia.com/page/Meditations)."}
+   ]
+  },
+  "e7a78701d2": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: 'If it takes to standing still, it ceases to be the wheel of Fortune.' Consolation II, ch. I (James)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "'Oh, stupidest of mortals, if it takes to standing still, it ceases to be the wheel of Fortune.' Spoken by Philosophy; Boethius wrote it."},
+    {"claim": "Context: Fortune herself says 'I turn the wheel that spins' (II, ch. II)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "Exact words; Philosophy speaks them 'in Fortune's own words', so Fortune's speech as Philosophy voices it. Fine as written."},
+    {"claim": "Wrong choice: 'Fortune is the arbiter of one-half of our actions.' Machiavelli, The Prince ch. XXV (Marriott)", "result": "ok", "source": "https://www.gutenberg.org/files/1232/1232-h/1232-h.htm", "note": "'I hold it to be true that Fortune is the arbiter of one-half of our actions, but ...'; a fair fragment."},
+    {"claim": "Wrong choice / context: 'Fortune, not wisdom, rules the life of man.' is Theophrastus's, as Cicero reports it", "result": "error", "source": "https://www.gutenberg.org/files/14988/14988-h/14988-h.htm", "note": "The line is real (Tusculan Disputations V.9, Yonge), but Cicero does not say Theophrastus wrote it: Theophrastus was attacked 'for commending that sentence in his Callisthenes'. The maxim is the tragic poet Chaeremon's ('Luck, not wisdom, rules the affairs of men', https://en.wikipedia.org/wiki/Chaeremon). Fix the context: 'the one on wisdom is a line Theophrastus praised in his Callisthenes, as Cicero reports', or swap the choice for a line Theophrastus wrote himself."},
+    {"claim": "Wrong choice: 'Thou wouldst have no divinity, O Fortune, if we had but wisdom; it is we that make a goddess of thee.' ends Juvenal's tenth Satire (Ramsay)", "result": "ok", "source": "https://www.tertullian.org/fathers/juvenal_satires_10.htm", "note": "Exact words (the source sentence goes on 'and place thee in the skies')."},
+    {"claim": "Stem: writers from ancient Greece to Renaissance Italy wrote about Fortune", "result": "ok", "source": "https://www.gutenberg.org/files/14988/14988-h/14988-h.htm", "note": "Theophrastus (Greek) did write on it in his Callisthenes, so the stem holds even with the context fix."},
+    {"claim": "Context: Chaucer later put the whole book into Middle English", "result": "ok", "source": "https://plato.stanford.edu/entries/boethius/", "note": "SEP: Chaucer 'translated it into Middle English about a century later' (after Jean de Meun)."}
+   ]
+  },
+  "75607968c6": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Philosophy shows wealth, rank, power and fame each promise happiness but none gives it whole (Book III)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "III, ch. II lists 'wealth, rank, power, glory, pleasure'; happiness is 'a state perfected by the assembling together of all good things'."},
+    {"claim": "Key: in God, the highest good, in whom every good is joined; context quotation 'it is necessary to acknowledge that God is very happiness' (III, ch. X)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "Exact James wording. IEP: Book III identifies the highest good with God, 'the father of all things'."},
+    {"claim": "Wrong choice / context: pleasure as freedom from bodily pain and trouble of mind is Epicurus's", "result": "ok", "source": "https://classics.mit.edu/Epicurus/menoec.html", "note": "'By pleasure we mean the absence of pain in the body and of trouble in the soul.'"},
+    {"claim": "Wrong choice / context: desires grown large and all satisfied is Callicles's in the Gorgias", "result": "ok", "source": "https://www.gutenberg.org/files/1672/1672-h/1672-h.htm", "note": "Jowett: 'allow his desires to wax to the uttermost', and 'satisfy all his longings'."},
+    {"claim": "Wrong choice / context: calm from holding back judgment is the Sceptic Pyrrho's", "result": "ok", "source": "https://grokipedia.com/page/Pyrrho", "note": "Grokipedia: suspension of judgment aims at 'ataraxia, a state of mental tranquility'. Diogenes Laertius 9.61: Pyrrho adopted 'suspension of judgement'; the tranquillity line (9.107) is given as the Sceptics' via Timon and Aenesidemus (https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX). Standard attribution."}
+   ]
+  },
+  "5d10abcaca": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: in Book V the prisoner worries that God's foreknowledge leaves no freedom", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "V, ch. III: how can it be 'that God should know all things, and yet there should be free will'."},
+    {"claim": "Key: God sees all things as present, and seeing a man walk does not make him walk; context quotation 'not foreknowledge as of something future, but knowledge of a moment that never passes' (V, ch. VI)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "Exact James wording; V, ch. IV 'knowledge of things present imports no necessity'; ch. VI the man walking, 'No necessity compels one who is voluntarily walking to go forward'. SEP: conditional necessity, 'I am walking, when I am walking'."},
+    {"claim": "Wrong choice / context: Cicero, as Augustine reports, denied God's foreknowledge to keep men free", "result": "ok", "source": "https://www.newadvent.org/fathers/120105.htm", "note": "City of God V.9: Cicero 'denies the foreknowledge of God'; 'wishing to make men free he makes them sacrilegious'."},
+    {"claim": "Wrong choice / context: Chrysippus: all is fated yet the choice is the chooser's own, the pushed cylinder", "result": "ok", "source": "https://iep.utm.edu/chrysipp/", "note": "IEP: 'fate is a certain natural, everlasting ordering of the whole'; 'resorts to his cylinder and spinning-top'; 'assent will be in our power'."},
+    {"claim": "Wrong choice / context: Lucretius gave the atoms a swerve to break the chain of fate", "result": "ok", "source": "http://classics.mit.edu/Carus/nature_things.2.ii.html", "note": "Book II: 'by their swerving some new start / Of motion to sunder the covenants of fate'. (The doctrine is Epicurus's; Lucretius is the source that states it, so 'gave' is fair.)"}
+   ]
+  },
+  "7e56a3f9ee": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: born in Rome a few years after the last Western emperor lost his throne (476)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boethius", "note": "Wikipedia, IEP and Grokipedia's body: born in Rome c. 480; Romulus Augustulus deposed 476 (Grokipedia). Sources differ: SEP gives 'circa 475-7' and Grokipedia's lead c. 475. Safer if wanted: 'born in Rome about the time the last emperor of the West lost his throne'."},
+    {"claim": "Stem: served the Gothic king who then ruled Italy", "result": "ok", "source": "https://plato.stanford.edu/entries/boethius/", "note": "Theodoric, Ostrogoth, ruled from Ravenna (from 493). Note: at Boethius's birth Italy was ruled by Odoacer, not a Goth; 'then' reads as the time of his service, which is right."},
+    {"claim": "Stem: Greek being forgotten in the Latin West; he was taught it thoroughly", "result": "ok", "source": "https://plato.stanford.edu/entries/boethius/", "note": "SEP: 'taught Greek thoroughly'; Grokipedia: his work 'mitigated the loss of Greek literacy in the Latin West'."},
+    {"claim": "Key: put all of Plato and Aristotle into Latin and show that they agree; announced about 516; killed with it far from done", "result": "ok", "source": "https://grokipedia.com/page/Boethius", "note": "Grokipedia: translate 'the entire corpora of Aristotle and Plato into Latin, asserting their substantial agreement'; SEP: announced in the second commentary on On Interpretation (c. 516), 'cut short by his execution'; Wikipedia: to 'reconcile' Plato and Aristotle."},
+    {"claim": "Wrong choice / context: the Latin Bible from Hebrew and Greek was Jerome's", "result": "ok", "source": "https://grokipedia.com/page/Jerome", "note": "Begun 382 for Damasus, completed about 405 'using original Hebrew and Greek sources'."},
+    {"claim": "Wrong choice / context: the monastery of copyists founded by Cassiodorus, who served the same king", "result": "ok", "source": "https://grokipedia.com/page/Cassiodorus", "note": "Served Theodoric; founded Vivarium (about 544, or 554 elsewhere on the page) with a scriptorium."},
+    {"claim": "Wrong choice / context: the great book of word origins is Isidore of Seville's Etymologies", "result": "ok", "source": "https://grokipedia.com/page/Isidore_of_Seville", "note": "'an encyclopedic compilation structured around the etymological origins of words', begun about 615."}
+   ]
+  },
+  "0d25b9c5a3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Porphyry a student of Plotinus; Boethius translated his short Greek book and wrote two commentaries on it", "result": "ok", "source": "https://plato.stanford.edu/entries/porphyry/", "note": "SEP: studied 'from 263 to 268 C.E., with Plotinus in Rome'; the Isagoge reached the West 'through Boethius' translations'. Two commentaries (the first on Victorinus's translation, the second on his own): https://plato.stanford.edu/entries/universals-medieval/"},
+    {"claim": "Stem: Porphyry raised questions he declined to answer in an introductory book; debated for centuries", "result": "ok", "source": "https://plato.stanford.edu/entries/universals-medieval/", "note": "He will 'beg off saying anything about' them; 'requires another, greater investigation'."},
+    {"claim": "Key: the first question, whether kinds like animal or human are real or only thoughts; context quotation 'situated in bare thoughts alone'", "result": "ok", "source": "https://plato.stanford.edu/entries/universals-medieval/", "note": "First question: whether genera and species are 'real or are situated in bare thoughts alone'."},
+    {"claim": "Wrong choice / context: angels on a needle a later jibe at the medieval schools", "result": "ok", "source": "https://en.wikipedia.org/wiki/How_many_angels_can_dance_on_the_head_of_a_pin%3F", "note": "17th-century Protestants used it to 'mock medieval scholastics'; Chillingworth 1637 'whether a Million of Angels may not fit upon a Needle's point'."},
+    {"claim": "Wrong choice / context: the world's beginning argued from Aristotle to Aquinas; proof from the idea of God is Anselm's", "result": "ok", "source": "https://grokipedia.com/page/Proslogion", "note": "Neither is among Porphyry's three questions; the Proslogion argument is Anselm's (about 1077-1078)."}
+   ]
+  },
+  "3bca6c41c3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'Eternity is the possession of endless life whole and perfect at a single moment.' Consolation V, ch. VI (James)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "James: 'Now, eternity is the possession of endless life whole and perfect at a single moment.'"},
+    {"claim": "Stem / context: Aquinas quoted the definition, set it at the head of his question on eternity, and explained its words", "result": "ok", "source": "https://www.newadvent.org/summa/1010.htm", "note": "ST I q.10 a.1 is titled with the definition and cites Boethius (De Consol. v); replies 1-6 take 'interminable', 'life', 'whole', 'simultaneously-whole', 'perfect' and 'possession' in turn."},
+    {"claim": "Wrong choice: 'Eternity itself rests in unity; and this image we call time.' Plato, Timaeus 37d (Jowett)", "result": "ok", "source": "https://classics.mit.edu/Plato/timaeus.html", "note": "A contiguous fragment of '... while eternity itself rests in unity; and this image we call time.'"},
+    {"claim": "Wrong choice: 'The sum total of things was always such as it is now, and such it will ever remain.' Epicurus, Letter to Herodotus 39 (Hicks)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X", "note": "Exact, minus the opening 'Moreover,'."},
+    {"claim": "Wrong choice: 'This world, which is the same for all, no one of gods or men has made; but it was ever, is now, and ever shall be an ever-living Fire.' Heraclitus (Burnet fr. 20)", "result": "ok", "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos", "note": "Exact up to 'ever-living Fire' (the fragment continues 'with measures of it kindling ...')."}
+   ]
+  },
+  "748eb525ae": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: he stood up for the weak against corrupt officers at court; informers ruined him; condemned unheard", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "I, ch. IV: 'Conigastus in his assaults on the fortunes of the weak', 'Trigguilla, steward of the king's household', 'Cyprian, the informer', 'unheard and undefended'. SEP: fell out at court 'probably because he attacked their corruption'."},
+    {"claim": "Stem: he asked why the good suffer and the evil are rewarded (IV, ch. V)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "'why the good are harassed with the penalties due to crime, and the bad carry off the rewards of virtue'."},
+    {"claim": "Key and context quotation: the wicked are weak and wretched, never reaching the good they seek; 'more unfortunate when they go unpunished' (IV, ch. I, II, IV)", "result": "ok", "source": "https://www.gutenberg.org/files/14328/14328-h/14328-h.htm", "note": "'the good are always strong, the bad always weak and impotent'; 'the good have power, and the bad are impotent'; 'the wicked are more unfortunate when they go unpunished'."},
+    {"claim": "Wrong choice / context: injustice on a grand scale stronger than justice is Thrasymachus's (Republic I)", "result": "ok", "source": "https://classics.mit.edu/Plato/republic.2.i.html", "note": "'injustice, when on a sufficient scale, has more strength and freedom and mastery than justice'."},
+    {"claim": "Wrong choice / context: an evil power as old and real as the good, at war with it, is Mani's teaching", "result": "ok", "source": "https://grokipedia.com/page/Manichaeism", "note": "'two co-eternal, unbegotten, and independent principles'. The context's 'two equal powers' is loose (co-eternal, not equal in strength: Light wins in the end; Augustine, Confessions 5.10.19, has the evil 'the more contracted'). Optional: 'two co-eternal powers'."},
+    {"claim": "Wrong choice / context: gods who take no part in human affairs are Epicurus's", "result": "ok", "source": "https://plato.stanford.edu/entries/epicurus/", "note": "SEP: 'the gods, for him, do not interest themselves in human affairs'; Principal Doctrine 1: 'A blessed and eternal being has no trouble himself and brings no trouble upon any other being'."}
+   ]
+  },
+  "6f608a7e4a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: for some 600 years after Boethius, until the 1100s, the Latin West knew Aristotle almost only through his logic, in Boethius's Latin", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boethius", "note": "Wikipedia: his logic translations 'were the only significant portions of Aristotle available in Latin Christendom' from the 6th century to the 12th-century rediscovery; Grokipedia: 'the primary Latin sources until the 12th century'."},
+    {"claim": "Context: he translated Aristotle's logic and Porphyry's introduction; standard Latin texts", "result": "ok", "source": "https://plato.stanford.edu/entries/boethius/", "note": "SEP: his translations of Aristotle and Porphyry 'remained standard throughout the Middle Ages' (Posterior Analytics lost)."},
+    {"claim": "Context: R. W. Southern called him 'the schoolmaster of medieval Europe'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boethius", "note": "Quotation confirmed. 'which is why' is the writer's inference (Southern also had his school books in arithmetic and music in view); optional softening: 'and the historian R. W. Southern called him ...'."},
+    {"claim": "Context / wrong choices: Physics into Latin in the 1100s; books on animals about 1220; Politics about 1260", "result": "ok", "source": "https://en.wikipedia.org/wiki/Latin_translations_of_the_12th_century", "note": "Physica from Greek and (Gerard of Cremona) from Arabic, 12th century; Michael Scot's animals 'c. 1217-20'; Moerbeke 'the first translator of the Politics (c. 1260)'."}
+   ]
+  }
+ },
+ "unit_notes": "One error, in a context and its wrong choice's attribution (e7a78701d2): Cicero says Theophrastus COMMENDED 'Fortune, not wisdom, rules the life of man' in his Callisthenes, not that he wrote it (the maxim is the poet Chaeremon's). Optional polishes, all marked ok: Boethius's birth year (SEP 475-7 against c. 480 elsewhere) behind 'a few years after' 476 (7e56a3f9ee); 'two equal powers' for Mani (748eb525ae); 'which is why' Southern called him schoolmaster (6f608a7e4a)."
+}

@@ -1,0 +1,139 @@
+{
+ "unit": "boethius-and-the-consolation",
+ "questions": {
+  "35d6d5b1df": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e63989adde": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The informers and 'condemned unheard' appear again in 748eb525ae's stem, so two of ten stems retell the same fall.",
+     "fix": "Keep the fall here (it is this question's life link) and give 748eb525ae a different frame (see its fix)."
+    }
+   ]
+  },
+  "e7a78701d2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The context calls 'Fortune, not wisdom, rules the life of man' 'Theophrastus's as Cicero reports it', but Cicero (Tusculan V.9) and F24(b) say Theophrastus was blamed for PRAISING that saying in his Callisthenes (laudarit illam sententiam); a Perseus editor's note sets it beside a verse of the tragedian Chaeremon. A praised saying is not shown to be his own words.",
+     "fix": "Context: '... the line on wisdom is a saying Theophrastus was blamed for praising in his Callisthenes, as Cicero reports ...'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Juvenal's choice runs to 101 characters in an archaic register, twice the length of the others.",
+     "fix": "Use the exact shorter fragment: 'Thou wouldst have no divinity, O Fortune, if we had but wisdom.'"
+    }
+   ]
+  },
+  "75607968c6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says each good fails to give happiness 'whole', and the key is the only choice where 'every good is joined': a player who knows nothing completes the stem's own thought (the goods fail one by one, so happiness lies where they are all together).",
+     "fix": "Stem: '... shows the prisoner that wealth, high rank, power and fame each promise happiness but cannot give it. Where did she say true happiness is found?' Key: 'In God, who is the highest good itself' (move 'in whom every good is joined' to the context)."
+    }
+   ]
+  },
+  "5d10abcaca": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Atoms swerve a little from their paths, and so break the chain of fate' does not answer the worry the stem sets (that GOD's knowing takes freedom away); it answers physical fate and never mentions God, so only three choices are live.",
+     "fix": "Replace it with a real answer to the foreknowledge worry, recorded in the fact sheet: Luis de Molina's middle knowledge, 'God knows what each person would freely choose in any situation, and so chose which world to make' (Concordia, 1588), or Ockham's 'God knows tomorrow's free choices, but how he knows them no one in this life can explain' (Treatise on Predestination)."
+    }
+   ]
+  },
+  "7e56a3f9ee": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "In a philosophy question about a man who knew Greek, the key is the only task that names philosophers (Plato and Aristotle); the Bible, the monastery and the book of word origins are not philosophy, so a player who knows nothing picks the one that is.",
+     "fix": "Replace Isidore's Etymologies with a real philosophical task of the Latin West: 'Explain Plato's teaching in a commentary on Cicero's Dream of Scipio' (Macrobius, early 400s; source it in the fact sheet). Keep Jerome and Cassiodorus, both strong rivals."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'born in Rome a few years after the last emperor of the West lost his throne' (476): the fact sheet's own F1 records SEP's 'circa 475-7' and the curriculum map has 'c. 477', which make him born at about the same time, not a few years after; only the c. 480 sources support 'a few years'.",
+     "fix": "'Boethius was born in Rome at about the time the last emperor of the West lost his throne ...'."
+    }
+   ]
+  },
+  "0d25b9c5a3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The angels-on-a-needle choice is a later Protestant jibe; it is an honest misconception, but it reads close to a joke choice beside three serious questions.",
+     "fix": "Acceptable as the misconception; or swap it for a real medieval puzzle such as 'Whether the soul can know anything without the body's senses'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Whether the world had a beginning or has always existed' may be keyed by al-ghazali-and-the-fire-and-the-cotton (the eternity of the world among al-Ghazali's charges); with Anselm's proof already the one keyed-elsewhere choice, that would make two.",
+     "fix": "Check that unit's final.json when it lands; if it keys the world's eternity, swap this choice."
+    }
+   ]
+  },
+  "3bca6c41c3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'set out what it means to be eternal' and 'Aquinas later quoted his words and explained them one by one' both ask for a definition in several parts, and the key is the only choice shaped as one ('Eternity is ...'). Epicurus's and Heraclitus's lines are about the world lasting forever and define nothing, so only two choices are live.",
+     "fix": "Stem: 'Boethius wrote about eternity in the last book of his prison dialogue. Which line did he write?' Move the Aquinas clause to the context. Optionally swap Heraclitus's fire for a line that speaks of God's eternity as a present: Augustine's 'Thy years are one day; and Thy day is not daily, but To-day' (Confessions 11.13, Pusey)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Plato's fragment 'Eternity itself rests in unity; and this image we call time' cuts off the antecedent of 'this image' (the moving image of eternity), so a 7th grader cannot tell what the image is.",
+     "fix": "Use the self-contained fragment 'he resolved to have a moving image of eternity' or record and use a fuller exact span from Timaeus 37d."
+    }
+   ]
+  },
+  "748eb525ae": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says Boethius 'stood up for the weak', and the key is the only choice with 'weak' ('The wicked are weak and wretched'); a word-matching player picks it without knowing Book IV.",
+     "fix": "'Boethius had shielded the helpless from corrupt officers at the king's court, yet he was ruined and sentenced to death. In his prison book he asked Lady Philosophy why good men suffer while evil men are rewarded. What did she answer?' (This also drops the informers and 'condemned unheard' that e63989adde already uses.)"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Tagged 'lives', but what it asks is an idea (Philosophy's answer in Book IV); the life fact only frames it.",
+     "fix": "Retag as 'ideas' (the unit keeps its when-and-where in 7e56a3f9ee and e63989adde)."
+    }
+   ]
+  },
+  "6f608a7e4a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The stem opens on a span of time ('For some six hundred years after Boethius died, until the 1100s') rather than on the person or the scene.",
+     "fix": "'Boethius's own Latin was, for some six hundred years after he died, almost the only way the Latin West could read Aristotle, until the 1100s. Which part of Aristotle's writings was it?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 3, ideas 3, lives 3 (748eb525ae is really ideas), how 1. When and where are well used and tied to the thought: 7e56a3f9ee places him in Rome after the fall of the West, with the Greek he knew behind his plan, and e63989adde sets the book in the cell near Pavia. The scope is covered: the career and fall, the Consolation, Fortune's wheel, the highest good, why the wicked prosper, foreknowledge, eternity, the translation plan, Porphyry's question and the logic that carried Aristotle into the Middle Ages; Lady Philosophy driving off the Muses and Chaucer stay in contexts, and King Alfred is rightly never keyed (doubtful attribution). Close pairs: 5d10abcaca (God sees all as present) and 3bca6c41c3 (eternity held at a single moment) rest on one idea, different facts but the first nearly teaches the second; 35d6d5b1df and e7a78701d2 are both Book II on Fortune, and e63989adde's stem also turns on fortune; e63989adde and 748eb525ae both retell the informers (fixed above). Epicurus is a wrong choice in three questions (75607968c6, 3bca6c41c3, 748eb525ae): vary him when rewriting. The lead's one-keyed-elsewhere rule holds as drafted (Machiavelli's half, Epicurus's pleasure, Lucretius's swerve, Anselm's proof, Heraclitus's fire, one each); the 5d10abcaca fix removes the swerve. Lanes: Theodoric is setting only; nothing the history or theology banks key is keyed here (the City of God appears once, as a wrong title). Quotations checked against the fact sheet only (James: II.4, II.1, V.6; F24, F27 for the wrong-choice lines): all match. Neutral framing held: every answer is what Philosophy argued, never whether she was right. The draft lists every key first; the engine shuffles choices, so this is harmless."
+}

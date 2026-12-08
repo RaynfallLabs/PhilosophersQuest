@@ -1,0 +1,106 @@
+{
+ "unit": "anselm-aquinas-and-arguments-for-god",
+ "questions": {
+  "7a22092b42": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only condition that turns on reason; the other three rest on authority (the gospel, the Church Fathers, visions). In a philosophy question about a book on God, a player who knows nothing picks the one choice about reasoning.",
+     "fix": "Replace Peter Lombard's choice with Abelard's real method, already in F25, so a second choice turns on reasoning: 'That it set side by side the Fathers' sayings that seem to disagree, for readers to reason out' (Sic et Non, about 1121); adjust the context to name Abelard for it."
+    }
+   ]
+  },
+  "07465060da": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'as a prayer addressed to God' nudges toward the only first-person line of belief; Abelard's, Tertullian's and Pascal's lines read as general statements.",
+     "fix": "Drop the clause: 'Anselm, a monk of Bec in Normandy, wrote his best-known book, the Proslogion, about 1078. Which line did he write in its first chapter?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Pascal's 'The heart has its reasons' is in pascal-the-thinking-reed's scope (the one keyed-elsewhere line); Abelard's doubting line from the Sic et Non prologue may be keyed by masters-of-the-medieval-schools, whose scope names the Sic et Non. That would make two.",
+     "fix": "Check that unit's final.json when it lands; if it keys the doubting line, swap Pascal's line for another real line no unit keys."
+    }
+   ]
+  },
+  "715537be24": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "44760b21d6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bd66f44494": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's 'greatest being' and the key's 'greater still' share a root; the echo is diluted because Descartes's choice also says 'far greater', and all four choices are real reasons a thing in the mind might be real.",
+     "fix": "Acceptable; if rewording, 'A being that existed in reality as well as in the mind would surpass it' avoids the shared root."
+    }
+   ]
+  },
+  "078d99aa37": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's 'Anselm's proof from the idea of the greatest conceivable being' and the key's 'to argue from the idea alone' share the phrase 'from the idea'; no other choice says 'idea', so a word-matching player finds the key.",
+     "fix": "Key: 'No one knows God's nature well enough, so his existence must be shown from his effects in the world'."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The context calls the fourth choice 'the last line ... spoken by Cleanthes', but the choice is a plain-words paraphrase of 'Whatever we conceive as existent, we can also conceive as non-existent' (Dialogues IX). It also sits near Aquinas's own sed contra in the same article (the fool can think that God is not), which a well-read player could press.",
+     "fix": "Context: 'the last is Cleanthes's point in David Hume's Dialogues Concerning Natural Religion, that whatever we conceive as existing we can also conceive as not existing'. Or swap the choice for Ockham's view, which Aquinas plainly did not hold: 'Reason alone cannot strictly prove that God exists' (F26)."
+    }
+   ]
+  },
+  "01fde5b468": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fcb009c61d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "be299abbbc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "It re-asks a lower tier's fact in reverse: aristotles-logic-and-nature (T2, final) keys Aristotle's 'There is something which moves without being moved', and this question asks whose proof of a first mover moved by nothing it was. What is new at T3 (that Aquinas rebuilt it) sits in the stem and is not asked. The setting sentence (Aristotle's newly translated works changing the universities) is also aquinas-and-the-schoolmen's ground and by itself names Aristotle to anyone who knows the grade's headline.",
+     "fix": "Name Aristotle in the stem and key what Aquinas's first way itself says, for example its picture that whatever is moved is moved by another: 'Thomas Aquinas taught at Paris in the 1200s, when Aristotle's works, newly translated into Latin, were changing the universities, and his first argument for God rebuilt Aristotle's proof of a first mover. Which picture did Aquinas give to show that whatever is moved is moved by another?' Key: 'A staff that moves only because the hand moves it' (F18), with real rival pictures from the fact sheets (Chrysippus's pushed cylinder, F26 of the Boethius unit; Paley's watch as the one keyed-elsewhere). If the lead rules the Aristotle link a core fact worth asking again, keep the key and tell the aquinas-and-the-schoolmen writer that Aristotle as Aquinas's source is keyed here."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Democritus and Epicurus are both atomists who held that atoms always moved; they stand or fall together, so a player who can rule out one rules out both.",
+     "fix": "If the key stays, swap Epicurus for a Greek of another school, such as Plotinus (the One, from which all things flow)."
+    }
+   ]
+  },
+  "0106847091": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The key and two of the wrong choices (Hume, Leibniz) are thinkers the bank first teaches at T4-T5; a 7th grader knows Kant and Descartes from T1 but has met nothing of Hume or Leibniz, so the choice is half a guess. The scope does name Kant's coining, and the fact is graspable.",
+     "fix": "Acceptable as scoped; the context already teaches Kant's objection, which is what makes the name worth knowing."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 3, ideas 4, lives 2, how 1. When and where: 7a22092b42 takes Anselm from Aosta to Bec and ties the monastery to his reason-only method; 078d99aa37 and be299abbbc set Aquinas in the 1200s, two centuries after Anselm, at Paris. Scope covered: faith seeking understanding, the Proslogion's definition and its step from mind to reality, Gaunilo's island, Aquinas's reason for rejecting the proof, three of the Five Ways (first via Aristotle, second, fifth), and Kant's name; Anselm's answer to Gaunilo and the third and fourth ways stay in contexts, which is fine at ten questions. Cross-question leaks: the stems of bd66f44494, 078d99aa37 and 0106847091 print Anselm with the greatest-conceivable-being proof (715537be24's key), and be299abbbc's stem ('every chain of movers must begin with a first mover') nearly prints 01fde5b468's key; acceptable in a unit whose questions teach one another, and the be299abbbc fix removes the second. Wrong choices recur: Tertullian (7a22092b42, 07465060da), Abelard (07465060da, 715537be24), Ockham (715537be24, fcb009c61d), Hildegard (7a22092b42, fcb009c61d); vary them when rewriting. Lanes: nothing the history or theology banks key is keyed here (the name 'the Five Ways', the Dumb Ox, 'the Philosopher', straw, Fossanova are all left alone); Pascal, Paley and the problem of evil stay with their units. Neutral framing held: every argument is attributed and none is judged; 078d99aa37's 'believed that God exists' with one proof rejected is fair to Aquinas. Quotations checked against the fact sheet only (Proslogion 1 and 2, Fordham wording of Deane; Gaunilo 6; Summa I q.2 a.1 and a.3; Tusculan I.13; Grammar of Assent ch. 5; Tertullian ch. 7; Pensees 277): all match, and F13 (Anselm's pleasure at the critique, single source) is rightly not keyed."
+}
