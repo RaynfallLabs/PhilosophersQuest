@@ -151,3 +151,20 @@ F37. Two other books of the age hidden behind made-up authors (with Montesquieu'
 
 - History keys: Frederick's orange (T3), the clock and clockmaker of Les Cabales (T4), the Republic of Letters (T3), the Bastille after the Rohan beating (T2), Calas swearing his innocence (T3), Hall's line (T4), the "first modern human-rights campaign" (T5); theology keys the Panthéon. This unit keys none of them: the exile, the burned book and Calas are setting only.
 - Leibniz's own doctrine: leibniz. Émilie du Châtelet: the-encyclopedists. Voltaire's portrait of Confucius: europe-meets-confucius. Locke's Letter Concerning Toleration: toleration-and-religious-freedom.
+
+## Revision, 2026-12-08 (sources read now by WebFetch)
+
+F39. The Newton letters of the Letters on the English (Morley ed., Gutenberg #2445) are XIV "On Descartes and Sir Isaac Newton", XV "On Attraction", XVI "On Sir Isaac Newton's Optics" and XVII "On Infinites in Geometry, and Sir Isaac Newton's Chronology". Letter XV sets out gravitation (attraction) as "the great spring by which all Nature is moved"; Letter XVI praises his discovery that white light is made of coloured rays ("The most reflexible rays are the most refrangible"). Newton's laws of motion are not their subject: "the laws of motion" come up in Letter XIV only among Descartes's errors. So the book praised Newton for his law of gravity and his work on light (fixes 29259cb066's context).
+    https://www.gutenberg.org/files/2445/2445-h/2445-h.htm (Letters XIV-XVII)
+
+F40. Voltaire's own Zadig was first printed anonymously in Amsterdam in 1747 as Memnon, histoire orientale, "with a false London imprint to obscure its Dutch origin", and in a complete edition at Paris in 1748 as Zadig, ou la Destinée (Grokipedia). It opens with a mock "Épître dédicatoire de Zadig à la sultane Sheraa, par Sadi" (dated "l'an 837 de l'hégire"), which says of the book: "Il fut écrit d'abord en ancien chaldéen, que ni vous ni moi n'entendons. On le traduisit en arabe, pour amuser le célèbre sultan Ouloug-beb" (Garnier text, French Wikisource). Plain English: first written in ancient Chaldean, then translated into Arabic. A real mask of the age (Voltaire's own), so an honest wrong choice for Candide's title page (F14).
+    https://grokipedia.com/page/Zadig ; https://fr.wikisource.org/wiki/Zadig ; https://fr.wikisource.org/wiki/Zadig/%C3%89pitre_d%C3%A9dicatoire
+
+F41. Robinson Crusoe (1719): Wikipedia gives the full first-edition title, which opens "The Life and Strange Surprizing Adventures of Robinson Crusoe, of York, Mariner" and ends "Written by Himself"; the first edition "credited the work's protagonist Robinson Crusoe as its author, leading many readers to believe he was a real person." Grokipedia: it appeared without Defoe's name and was presented as a genuine autobiography. So "its hero's own true story, written by himself" is a real frame of the age (Crusoe's; Gulliver's Travels, 'By Lemuel Gulliver', likewise, F37).
+    https://en.wikipedia.org/wiki/Robinson_Crusoe ; https://grokipedia.com/page/Robinson_Crusoe
+
+F42. Candide's ban, as both sources agree: "By the end of February 1759, the Grand Council of Geneva and the administrators of Paris had banned Candide" (Wikipedia); the 1759 Cramer title page reads "Candide, or Optimism, translated from the German of Dr. Ralph"; "Voltaire did not openly admit to having written the controversial Candide until 1768." The revised 6b43c2f74e says Geneva and Paris banned it; it no longer says Paris ordered it burned (Grokipedia says so, Wikipedia records only Geneva's burning order).
+    https://en.wikipedia.org/wiki/Candide ; https://grokipedia.com/page/Candide
+
+F43. Ferney, wording: "a safe distance from the authorities in Paris" is a Wikipedia editor's phrase (Château de Voltaire), not a quotation of Voltaire or of any named writer, so the revised context gives it in plain words without quote marks (F8).
+    https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Voltaire

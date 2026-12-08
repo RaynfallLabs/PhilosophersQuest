@@ -156,3 +156,20 @@ F32. Two other French unbelievers of the age (wrong choices for F30): Baron d'Ho
 - Science keeps du Châtelet's physics (vis viva, fire): only her translation of Newton (in scope) is keyed here, as a work of a life.
 - Voltaire is voltaire-candide-and-tolerance's; Rousseau's music articles and his walk to Vincennes are rousseaus-other-books'. Rousseau's First Discourse appears once as a wrong choice.
 - Arguments about God: Saunderson's line and Meslier's wish are taught as the writers' own claims and the record, in a level voice.
+
+## Revision, 2026-12-08 (sources read now by WebFetch)
+
+F33. D'Alembert's Dream, written in 1769, "first anonymously appeared in the Correspondance littéraire, philosophique et critique between August and November 1782", in Diderot's lifetime, and "was not published in its own right until 1830" (Wikipedia). Grimm's Correspondance littéraire was not printed: it was "painstakingly copied in manuscript by amanuenses" for some 16 (or 25) subscribers, most of them crowned heads and princes (Catherine II, Gustav III, Prince Henry of Prussia...), and "was not divulged during his lifetime" (Wikipedia). So the Dream was first PRINTED in 1830; Rameau's Nephew was first printed in 1805, in Goethe's German (F15). (Fixes a1ca7e7b4e's context.)
+    https://en.wikipedia.org/wiki/D%27Alembert%27s_Dream ; https://en.wikipedia.org/wiki/Correspondance_litt%C3%A9raire,_philosophique_et_critique
+
+F34. Louis de Jaucourt wrote 17,266 of the Encyclopédie's 71,818 articles, about a quarter, mostly in 1759-65; he began as a volunteer "starting with the second volume of the work" (1752), with only a few articles a volume at first (Wikipedia). So the Preliminary Discourse's 1751 phrase "la partie de cette Encyclopédie la plus étendue" (F10) named the crafts as the largest part planned, written before Jaucourt joined; it does not mean Diderot wrote most of the finished work (SEP: Diderot wrote nearly six thousand articles). The revised 512790e10a attributes the phrase to the opening essay.
+    https://en.wikipedia.org/wiki/Louis_de_Jaucourt ; https://fr.wikisource.org/wiki/Discours_pr%C3%A9liminaire_de_l%E2%80%99Encyclop%C3%A9die ; https://plato.stanford.edu/entries/diderot/
+
+F35. Immanuel Kant, Critique of Judgment (1790), Introduction, section III (J. H. Bernard's translation, 1914): all faculties or capacities of the soul "can be reduced to three", the faculty of knowledge, the feeling of pleasure and pain, and the faculty of desire. In plain words: knowing, feeling and desiring. A real threefold scheme of the mind's powers, keyed by no unit (wrong choice for F7, in place of Aristotle's three sciences, F9).
+    https://www.gutenberg.org/cache/epub/48433/pg48433-images.html (Introduction III)
+
+F36. Two hopeful views of mankind's course in the 1700s that are not Condorcet's (wrong choices for F25, with Malthus, F26):
+    - Alexander Pope, An Essay on Man (published anonymously in four epistles, early 1733 to early 1734), Epistle I: "All partial Evil, universal Good" and "Whatever is, is right" (I.294); Grokipedia: "an optimistic theodicy", creation as "the best possible arrangement under immutable laws"; Voltaire's Lisbon poem and Candide "satirized the Leibnizian optimism echoed by Pope". In plain words: mankind's world is already right, its evils part of a greater good. (No unit keys Pope's line.)
+      https://grokipedia.com/page/An_Essay_on_Man
+    - Gotthold Ephraim Lessing, Die Erziehung des Menschengeschlechts (The Education of the Human Race, 1780; Wikipedia's list of works): Grokipedia describes history in it as "a divine pedagogical process", the Old Testament serving mankind's "childhood", the New Testament its "youth", and a coming "manhood" in which reason grasps the truths on its own. In plain words: mankind is being educated by God, as a teacher educates a child. Condorcet's progress, by contrast, comes from reason and the sciences, and his tenth epoch looks to a day when priests exist "only in history" (F25). (No unit keys Lessing.)
+      https://grokipedia.com/page/Gotthold_Ephraim_Lessing ; https://en.wikipedia.org/wiki/Gotthold_Ephraim_Lessing
