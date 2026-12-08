@@ -352,3 +352,16 @@ Plotinus; none is named by scholars as the author of Augustine's "books of the P
   wrote, the one Aquinas quoted), not as history's King stem; King is left to relativism-and-its-answers.
 - Thomas Aquinas, Anselm and Boethius appear as names only; Plotinus is keyed here as the link between
   thinkers that the-philosophers-of-alexandria's not_here gives to this unit.
+
+## Added in the revision (2026-12-08)
+
+F37. He resigned his chair before his baptism, not after. Confessions 9.2.2 (Pilkington): he resolved
+"gently to withdraw the service of my tongue from the talker's trade", when "there wanted but a few
+days unto the Vacation of the Vintage" (autumn 386); 9.5.13: "I gave the citizens of Milan notice that
+they might provide their scholars with another seller of words"; only then, 9.6.14: "Thence, when the
+time had arrived at which I was to give in my name, having left the country, we returned to Milan"
+(for the baptism at Easter 387, F12). Grokipedia: "mounting spiritual doubts led him to resign the
+chair in 386 AD". Grokipedia on Ambrose's preaching in Milan: his allegorical readings "resolved his
+longstanding objections to the Bible's anthropomorphic depictions of God" (with F12). He came to Milan
+late in 384 (F3), about 1,640 years ago (2026 - 384 = 1,642).
+   https://www.newadvent.org/fathers/110109.htm ; https://grokipedia.com/page/Augustine_of_Hippo

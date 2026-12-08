@@ -364,3 +364,47 @@ keyed-elsewhere wrong choice in its question.
 - augustine-of-hippo (T3) keys Augustine's time line (Confessions 11.14) and evil as the absence of
   good, and uses "a dialogue with Lady Philosophy, who visits him in prison" as a wrong choice; this
   unit asks neither of Augustine's lines and does not key "evil is nothing".
+
+## Added in the revision (2026-12-08)
+
+F31. Luis de Molina (wrong choice for F18). Grokipedia: a "Spanish Jesuit theologian", "born on
+September 29, 1535, in Cuenca", died 12 October 1600 at Madrid while a professor there; his *Concordia
+liberi arbitrii cum gratiae donis* (1588, Lisbon); middle knowledge is God's knowledge of
+"counterfactuals of creaturely freedom: contingent propositions stating what any possible free agent
+would do." SEP (Medieval Theories of Future Contingents, on Molina): "Through his middle knowledge, God
+knows prior to creating the world what any possible creature would freely do in any possible
+situation." In plain words: God knows, before making any world, what anyone would freely do in any
+situation. Not Boethius's answer: Philosophy says God's knowledge is "not foreknowledge as of something
+future" (F18). About a thousand years after Boethius (1588 against 524). Not keyed by any unit.
+   https://grokipedia.com/page/Luis_de_Molina ; https://plato.stanford.edu/entries/medieval-futcont/
+
+F32. Macrobius (wrong choice for F5). Grokipedia: "fl. c. 400 CE", active "between approximately 395
+and 430 AD"; his Commentary on the Dream of Scipio "provides a two-book Neoplatonic exegesis of Cicero's
+Dream of Scipio from De re publica (Book 6, sections 9-29)", written about 400-410, "transmitting
+Platonic ideas on the soul's immortality and the universe's harmony"; "a staple in cathedral schools
+and universities by the 13th century". Wikipedia: "a commentary on the book Dream of Scipio narrated by
+Cicero at the end of his Republic", "one of the most important sources for Neoplatonism in the Latin
+West during the Middle Ages". In plain words: he explained Plato's teaching in a commentary on Cicero's
+Dream of Scipio. Not keyed by any unit.
+   https://grokipedia.com/page/Macrobius ; https://en.wikipedia.org/wiki/Macrobius
+
+F33. QUOTATION (wrong choice for F19). Augustine, Confessions 11.13.16 (E. B. Pusey, Gutenberg #3296):
+"Thy years are one day; and Thy day is not daily, but To-day, seeing Thy To-day gives not place unto
+tomorrow, for neither doth it replace yesterday." Used up to "To-day" (Pilkington, New Advent: "Your
+years are one day, and Your day is not daily, but today;"). Not keyed by any unit (augustine-of-hippo
+keys his line on time, 11.14, not this one).
+   https://www.gutenberg.org/cache/epub/3296/pg3296-images.html (Book XI) ; https://www.newadvent.org/fathers/110111.htm
+
+F34. QUOTATION (wrong choice for F19). Parmenides, fragment 8 in Burnet's *Early Greek Philosophy*
+(DK B8.5-6): "Nor was it ever, nor will it be; for now it is, all at once, a continuous one." Said of
+what is. heraclitus-and-parmenides keys Parmenides's idea that what is "never came into being and can
+never pass away", so this counts as the one keyed-elsewhere wrong choice in its question (the Heraclitus
+fire line it replaces was the one before).
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea
+
+F35. Correction to the attribution in F24(b), checked in the source: Cicero, Tusculan Disputations V.9
+(Yonge), says Theophrastus "is found fault with by all the books and schools of the philosophers" for
+"commending that sentence in his Callisthenes", "Fortune, not wisdom, rules the life of man." So the
+line is one Theophrastus praised, not shown to be his own words (the fact-checker notes the maxim is
+the tragic poet Chaeremon's); the context says only that he was blamed for praising it.
+   https://www.gutenberg.org/files/14988/14988-h/14988-h.htm (Book V, sect. IX)
