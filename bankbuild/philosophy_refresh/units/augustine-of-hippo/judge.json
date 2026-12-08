@@ -1,0 +1,117 @@
+{
+ "unit": "augustine-of-hippo",
+ "questions": {
+  "dca2757c3b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d1afcba7f8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Augustine gave a whole book of his Confessions to the puzzle' calls time a puzzle, and the key is the only choice that is puzzled ('I know ... I know not'); the other three are confident statements (a definition, a simile, a claim). A player who knows nothing matches 'puzzle' to the perplexed line.",
+     "fix": "'Four writers of the ancient world each wrote a line about time. Augustine wrote about it in Book 11 of his Confessions. Which line comes from that book?'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Which line comes from it?' can be read as 'from the puzzle'.",
+     "fix": "'from that book' (in the rewrite above)."
+    }
+   ]
+  },
+  "a98165e5f2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'People liked to ask Augustine' makes a fond question of what Augustine reports as a challenge put to the Christians to trip them up.",
+     "fix": "'Some people put a hard question to Augustine: what was God doing before he made heaven and earth?'"
+    }
+   ]
+  },
+  "ae84267ecc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ab00303f5b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem hands over the solution: 'He had better pears of his own, and most of the fruit was thrown to the pigs' rules out every motive of gain, and the key restates it ('not anything it could bring him'). In a book called Confessions it is also the only answer that takes the blame, against three excuses, so a player who knows nothing can pick it.",
+     "fix": "Move the better pears and the pigs to the context: 'Augustine was sixteen and living with his parents at Thagaste, in Roman North Africa, when he and a gang of friends stripped a neighbour's pear tree one night. Years later, in his Confessions, he asked what had driven him to it. What answer did he give?' And give one choice the motive the stem no longer rules out, the real misconception (fact sheet, misconceptions): 'He was hungry, and the pears were there for the taking' in place of 'The stars he was born under had fixed what he would do'."
+    }
+   ]
+  },
+  "1e5c495d6c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ef778a5a04": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The title Confessions, 'owning his sins one by one' and 'soon after he became bishop' point a player who knows nothing to a confession made to God; and 'a dialogue with Lady Philosophy, who visits him in prison' does not fit a bishop writing at Hippo, so only three choices are live.",
+     "fix": "Cut 'and owning his sins one by one', and replace the Boethius choice with a form no clue in the stem excludes: 'As one long poem, setting out his teaching in verse' (Lucretius, F26)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Tagged 'lives', but it asks the book's form; the life fact (newly a bishop) is not tied to the form.",
+     "fix": "Retag as 'ideas', or tie the two in the stem."
+    }
+   ]
+  },
+  "9d61d7979b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem is assembled from details the theology bank keys (a North African rhetoric teacher hearing the bishop of Milan preach, T1; the child's 'take up and read' in a Milan garden, T3; Ambrose, T5) and keys the city those stems print. The scope allows it and Milan itself is keyed nowhere else, but the unit has a philosophy link of its own for the place.",
+     "fix": "'In 384 Augustine won the official professorship of rhetoric in the Italian city where the Western emperor then kept his court, about 1,640 years ago. Two years later he gave it up, telling the city to find its students \"another seller of words\" (Confessions 9.5.13), and turned to the search for wisdom and the faith that fill all his later books. Which city was it?' This also gives the unit its one 'about N years ago'."
+    }
+   ]
+  },
+  "e46886327a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'two cities that run side by side through all of history' rules out 'Two faiths: the Christians, and those who kept Rome's old gods' and 'Two lands: the Roman Empire, and the peoples beyond its borders', both of which belong to one age; only the key and Seneca's two republics survive the clue.",
+     "fix": "'... in answer Augustine wrote The City of God, about two cities, an earthly city and the city of God. What did he say divides them?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The setup (bishop of Hippo, the sack of 410, Romans blaming the Christians) closely follows history T5's and theology T5's stems, which key the book's title. Acceptable, since the key is the two loves, philosophy's own idea.",
+     "fix": "Keep the setup to one sentence so the question reads as the two loves, not the title."
+    }
+   ]
+  },
+  "0a3a8aaa3e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c019255a4b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Most scholars think the chief of those books were by one philosopher': 'the chief ... were' does not agree, and 'chief' as a noun reads oddly to a 7th grader.",
+     "fix": "'Most scholars think that most of those books were written by one philosopher. Who was he?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 3, ideas 3, lives 4, how 1. Places are well used and tied to the thought (Thagaste and the pears, Carthage and the Hortensius, Milan and the turn, Hippo and the City of God), but no stem places Augustine in his age in the bank's form ('about 1,600 years ago', 'the late 300s'); the Milan fix above adds it. Two questions draw on Book 11 on time (d1afcba7f8, the line; a98165e5f2, no time before creation): different facts, acceptable. Seneca is a wrong choice in four questions (d1afcba7f8, ae84267ecc, ef778a5a04, e46886327a) and Marcus Aurelius and Boethius in two each: vary them when rewriting. Free will as the source of evil appears only in ab00303f5b's context; acceptable at 11 questions. Lanes: none of theology's keys (Monica, 'not yet', 'take up and read', Paul, Ambrose, Alypius, Adeodatus, the City of God title) is keyed; the unjust-law line is keyed in Aquinas's form, a core fact in attribution form, with King's use left to relativism-and-its-answers. The lead's one-keyed-elsewhere rule holds (1e5c495d6c's Stoic choice is the idea the-stoics-what-is-up-to-us keys; nothing else is keyed elsewhere). Quotations checked against the fact sheet only (Confessions 1.1.1, 2.4.9, 3.4.7, 7.9.13, 11.12.14, 11.14.17; City of God 14.28; Enchiridion 11; Aquinas's form of On Free Choice 1.5.11): all match; Aristotle's time line swaps Hardie and Gaye's dash for a colon, which is harmless."
+}
