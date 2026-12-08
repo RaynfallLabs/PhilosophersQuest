@@ -1,0 +1,120 @@
+{
+ "unit": "aquinas-and-the-schoolmen",
+ "questions": {
+  "2dd6bd7129": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'A master's chair of theology' can read to a 7th grader as a master's degree, and 'article' is used before it is taught.",
+     "fix": "'...twice held the chair of a master, or professor, of theology...' and '...every article, or section, of Aquinas's Summa Theologiae follows the same steps.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "anselm-aquinas-and-arguments-for-god be299abbbc opens 'Thomas Aquinas studied and taught at Paris in the 1200s', which prints this question's key.",
+     "fix": "Drop 'at Paris' from that stem ('studied and taught in the 1200s, when the works of...'), since this unit keys the city."
+    }
+   ]
+  },
+  "998ca227b6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "23710cf5f2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Partly-true wrong choice across units: the stem's first sentence ('held that a human law has the force of law only so far as it is just') describes a view Augustine held too (Aquinas drew it from Augustine's line, which augustine-of-hippo's final keys), so a player who learned that unit can defend 'Augustine of Hippo'; only the exact wording 'perversion of law' separates them, a distinction too fine to rest a 7th-grade question on.",
+     "fix": "Take Augustine out and set the question in Aquinas's own age: 'One thinker of the 1200s wrote that a human law has the force of law only so far as it is just, and that if it \"deflects from the law of nature, it is no longer a law but a perversion of law.\" Who wrote it?' Choices: 'Albert the Great', 'Bonaventure', 'Roger Bacon', 'Thomas Aquinas'. The context keeps Augustine's line as what Aquinas quoted, and King."
+    }
+   ]
+  },
+  "a7e4137676": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are off the stem's topic: Kant's good will and Machiavelli's prince say nothing about killing an attacker to save one's life, so only Cicero's self-defence line and the key are live.",
+     "fix": "Replace them with real lines on the same question, sourced first and checked against hobbes-locke-and-rousseau's keys: Hobbes, Leviathan ch. 14, the right of nature is 'the Liberty each man hath, to use his own power, as he will himself, for the preservation of his own Nature; that is to say, of his own Life'; and Locke, Second Treatise s. 16, one 'may destroy a man who makes war upon him ... for the same reason that he may kill a wolf or a lion'. Avoid Augustine's Publicola line: Aquinas quotes it in this very article, as an objection."
+    }
+   ]
+  },
+  "91eb66f581": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices are the very pair anselm-aquinas-and-arguments-for-god 07465060da uses (Abelard's doubting line and Tertullian's Athens and Jerusalem), and the doubting line is also a wrong choice in masters-of-the-medieval-schools 746e8bb846 and keyed nowhere; a player who has met either question strikes both by memory of the other unit, against the lead's 2026-12-07 rule. The stem's 'Universal Doctor ... wrote on nearly every subject' then leans toward the one line about natural science, leaving the key against Aquinas's grace line.",
+     "fix": "Stem: 'Albert the Great was a German Dominican friar of the 1200s. Which line did he write?' Wrong choices: keep Aquinas's grace line; replace the other two with real lines on learning of the same age, e.g. Roger Bacon's 'Without experience nothing can be sufficiently known' (Opus Majus VI.1, Burke; keyed by masters f51ca9d254, the one allowed) and a line no unit keys, sourced first, such as Hugh of Saint Victor's 'Learn everything; you will see afterwards that nothing is superfluous' (Didascalicon VI.3, Taylor)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem's 'called the Universal Doctor' strikes one wrong choice in masters-of-the-medieval-schools b39e6ab566 for a player who has met this question.",
+     "fix": "The rewrite above drops the title; the context may keep it."
+    }
+   ]
+  },
+  "9917504f11": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that grounds the law in God (Grotius's mentions God only to set him aside), so a player who knows nothing but that Aquinas was a friar can pick it. That Aquinas joined reason to faith is the grade's own fact, so it is acceptable.",
+     "fix": "None required. Note that Epicurus's 'agreement not to harm' is now a wrong choice in three units (platos-cave-and-the-forms, aristotle-on-living-well, here) and Callicles's 'stronger should have more' in two (plato-the-athenian, here): vary them if this is rewritten."
+    }
+   ]
+  },
+  "8c2d3cdc16": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2764df3c7e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets up two sides (Aristotle's eternal world, the Bible's beginning) and then says Aquinas 'weighed whether reason alone could settle the question', which points a player who knows nothing to the answer in which reason alone cannot settle it; the key's 'faith teaches that it began' also echoes the stem's 'the Bible teaches'. The Stoic world reborn from fire is not a live answer for a Christian thinker the stem has just tied to the Bible, so only three choices stand.",
+     "fix": "Stem: 'Aristotle had argued that the world always existed, but the Bible teaches that God created it with a beginning. Thomas Aquinas followed Aristotle on so much. What did he conclude about the question?' Replace the Stoic choice with a real rival from the same quarrel that a believer could hold: al-Ghazali's 'To hold that it always existed is unbelief, whatever the arguments' (The Incoherence of the Philosophers; keyed by al-ghazali-and-the-fire-and-the-cotton, the one allowed)."
+    }
+   ]
+  },
+  "8d5fc92cbc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says Ockham 'denied that reason can prove even God's existence'; Ockham allowed a proof of a first conserving cause and denied only that reason could prove there is one God, so the line is a simplification a fact-checker may catch.",
+     "fix": "'William of Ockham doubted that reason could strictly prove that there is one God'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "averroes-and-ibn-tufayl (not yet built) will teach Averroes's 'truth does not oppose truth', the same idea as this key for a different thinker.",
+     "fix": "When that unit is built, it should key Averroes's own wording or his Decisive Treatise, never a bare 'philosophy and faith cannot contradict' that duplicates this key."
+    }
+   ]
+  },
+  "2b5cbb0c96": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's premise strikes a wrong choice: it asks about 'a human law that is unjust', and Hobbes's choice says 'no law a sovereign makes can be unjust', so it denies the question's own premise and only three choices are live.",
+     "fix": "Give Hobbes's view in a form that does not deny the premise, sourced first: 'He must obey it, since the law, not his own conscience, is his guide' (Leviathan ch. 29: 'the Law is the publique Conscience, by which he hath already undertaken to be guided')."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: lives 2 (2dd6bd7129, 998ca227b6), words 3 (23710cf5f2, a7e4137676, 91eb66f581), ideas 5 (9917504f11, 8c2d3cdc16, 2764df3c7e, 8d5fc92cbc, 2b5cbb0c96); no 'how', which is fine for one T3 unit. When and where: 2dd6bd7129 ties Paris to the disputation that shaped the Summa; 998ca227b6 places Albert at Paris and Cologne in the 1240s and ties him to the Aristotle Aquinas built on. Scope covered: the universities (2dd6bd7129's choices), Albert and his pupil, faith and reason, natural law, unjust law (twice: 23710cf5f2 its standing, 2b5cbb0c96 whether to obey; different facts, but with 9917504f11 three of ten are on law), just war, double effect, the Summa's form, and the eternity of the world (the answer to the Averroists that averroes-and-ibn-tufayl's not_here leaves here). The first precept stays in a stem only, rightly (history T4 keys it). Cross-unit: the Five Ways are untouched (anselm-aquinas-and-arguments-for-god); augustine-of-hippo's key (Augustine's 'no law at all') is not keyed again, but 23710cf5f2 makes Augustine a partly-true wrong choice (fix there); anselm be299abbbc's stem prints this unit's key 'Paris' (fix noted at 2dd6bd7129). Each question carries at most one wrong choice another unit keys (8d5fc92cbc: Pascal's heart; 2b5cbb0c96: King's open, loving disobedience, if relativism-and-its-answers keys it). Recycled distractors across the sister units: Abelard's doubting line and Tertullian (91eb66f581 and anselm 07465060da), Pascal's heart (8d5fc92cbc and 07465060da), Epicurus's agreement and Callicles (9917504f11 and earlier units). Lanes: history's and theology's Aquinas keys (Dumb Ox, brothers, window, Angelic Doctor, straw, 'the Philosopher', beginners, the objections, the first precept, Fossanova, the bellowing) are all left alone; 2dd6bd7129 describes the article's steps but keys the city, not history's 'strongest arguments against his own position'. Stance: neutral and attributed throughout; natural law, just war and civil disobedience are Aquinas's teaching set beside real rivals, with no verdict. Voice clean. Quotations match the fact sheet (New Advent ST, Pegis SCG, Wyckoff, SEP's Albert); Albert's line drops the translator's bracketed '[the task]', for the fact-checker."
+}

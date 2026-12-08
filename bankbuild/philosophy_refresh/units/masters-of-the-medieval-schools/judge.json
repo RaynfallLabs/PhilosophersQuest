@@ -1,0 +1,127 @@
+{
+ "unit": "masters-of-the-medieval-schools",
+ "questions": {
+  "080490a6d8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The life fact is tied to its result only by 'so that he could study logic'; the stronger link, which the fact sheet holds (Historia ch. I), is that he took up logic's arguments in place of a knight's weapons and became the great debater of the schools.",
+     "fix": "'...left his inheritance and the life of arms to his brothers, and took up the weapons of logic instead.' The rest of the stem stands."
+    }
+   ]
+  },
+  "a417300bfb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own description strikes two wrong choices: a book built of the Fathers' sayings cannot be 'reason alone, without resting on the authority of Scripture' (and that choice is near-verbatim anselm-aquinas-and-arguments-for-god's key 7a22092b42, so a player who met it knows it is Anselm's), and 'seemed to answer yes ... seemed to answer no' (twice 'seemed') tells the player the clashes are only apparent, which undercuts 'none could be trusted' and points at the key.",
+     "fix": "Stem: '...Under each question he set sayings of the Church Fathers that answered yes beside others that answered no. What did he mean the book to do?' Replace the Anselm choice with a purpose a book of sayings really had, the medieval florilegium's: 'Gather the Fathers' best sayings for preachers to quote in their sermons'."
+    }
+   ]
+  },
+  "9e0a6ca7e8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Middle-answer setup: the stem offers two sides ('a real thing in the world or only a name') and then says Abelard 'argued against both of the teachers he had studied under', so a player who knows nothing picks the one choice that is neither a thing nor a mere name; Plato's Form is struck by T2 knowledge, leaving the key.",
+     "fix": "Move the two teachers to the context: 'Medieval teachers argued over universals: is \"humanity\", which every human being shares, a real thing in the world, and if not, what is it? What did Peter Abelard hold a universal to be?'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Abelard himself called universals names (nomina), so 'Only a name' is half true of him; the choice is wrong only through its second half.",
+     "fix": "Lead with what makes it Roscelin's: 'Only a sound of the voice, a name with no meaning behind it'."
+    }
+   ]
+  },
+  "b39e6ab566": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "aquinas-and-the-schoolmen 91eb66f581 prints in its stem that Albert was 'called the Universal Doctor', which strikes one wrong choice here for a player who has met it; and 'a title for his kind of mind ... his way of arguing' leans a little toward 'Subtle'.",
+     "fix": "The leak is fixed in 91eb66f581 (its stem drops the title). Here, 'honoured by his admirers with a title' is enough; cut 'for his kind of mind'."
+    }
+   ]
+  },
+  "0bf788e70c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "Weighing four theories of individuation (Aquinas's designated matter, Boethius's accidents, Scotus's haecceity, Ockham's self-individuation) is university metaphysics, not a 7th-grade fact, and haecceity is not in the unit's scope. A 12-year-old can feel the twin puzzle but cannot tell these answers apart by knowing anything.",
+     "fix": "Make it a named idea to its thinker, a recognition this grade can hold: 'One medieval master taught that each thing has a \"thisness\" of its very own, beyond everything it shares with others of its kind, and that this is what makes Socrates this one man and not Plato. Who was he?' Choices: 'John Duns Scotus', 'Peter Abelard', 'Thomas Aquinas', 'William of Ockham' (Scotus is not yet a keyed name in this unit; b39e6ab566 keys his title). Keep the context, which teaches the rival answers."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key nearly restates the question: 'what makes Socrates the one individual he is' is answered by 'a thisness of his very own'.",
+     "fix": "The rewrite above removes it."
+    }
+   ]
+  },
+  "746e8bb846": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Standout register: the stem asks for 'one rule of thinking', and the key is the only choice phrased as a rule ('must never be posited'); the others are a simile (the dwarfs), a personal creed and a description of a method. A player who knows nothing matches 'rule' to the one command.",
+     "fix": "Stem: 'William of Ockham, an English Franciscan of the 1300s, gave his name to a famous principle, though the name was given long after his death. Which line did he write?' If a second rule-shaped line is wanted, swap the dwarfs for a real imperative line by another medieval master, sourced first (for example Hugh of Saint Victor, Didascalicon VI.3, Taylor: 'Learn everything; you will see afterwards that nothing is superfluous'); never Aquinas's rule of economy, which is the same idea."
+    }
+   ]
+  },
+  "77f89d207f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Who first wrote them?' claims more than the record: Punch's 1639 commentary is only the earliest place scholars have found the wording, and Punch himself called the principle a 'common axiom' of the schoolmen (as this question's own context says, which invites a careful player to object). The fact sheet also records that its two sources differ on Punch's very words (sine vs praeter necessitatem), while the best-known Latin line has praeter.",
+     "fix": "'...Scholars have searched William of Ockham's writings and never found those words there. In whose book have scholars found the earliest known form of them?' Keep the English paraphrase in the stem and let the context give the Latin the fact-checker confirms."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "In a question whose stem promises a surprise ('never found those words there'), the key is the only name a 7th grader has never met; 'pick the unknown name' gets it.",
+     "fix": "Replace Newton or Aquinas with a second little-known figure of Ockham's own world, sourced first, such as Walter Chatton, the Oxford Franciscan who answered Ockham's razor with an 'anti-razor' (SEP, Walter Chatton)."
+    }
+   ]
+  },
+  "7fa32e5462": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only emperor among three kings; with 'books against the pope's claims to power' in the stem, the 7th-grade frame of popes against emperors points to it. That frame is the grade's own fact, so it is acceptable.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "f51ca9d254": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A player who knows only Francis Bacon as the champion of experiment can pick 'Roger Bacon' by the surname. This is inherent in keying Roger Bacon's experimentalism, and the context rightly separates the two men.",
+     "fix": "None needed; keep the context's line on Francis Bacon."
+    }
+   ]
+  },
+  "b2c50a70ef": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strands: words 3 (080490a6d8, 746e8bb846, f51ca9d254), ideas 3 (a417300bfb, 9e0a6ca7e8, 0bf788e70c), lives 3 (b39e6ab566, 7fa32e5462, b2c50a70ef), how 1 (77f89d207f). When and where: 7fa32e5462 places Ockham in the 1300s at Avignon and Munich and ties his flight to his books against papal power; b2c50a70ef places Abelard in 1100s France at Sens and ties the condemnation to his logic applied to faith. Scope covered: Abelard's turn from arms to logic, Sic et Non, his answer on universals, Bernard and Sens, the Subtle Doctor and 'dunce', Ockham's own razor line, Punch's wording, the flight to Louis, Roger Bacon on experience; haecceity (0bf788e70c) is outside the scope and above the grade (fix there). Balance: Abelard four questions, Ockham three, Scotus two, Roger Bacon one; every answer different. Cross-unit: nothing keyed here is keyed by anselm-aquinas-and-arguments-for-god, augustine-of-hippo or aquinas-and-the-schoolmen; each question carries at most one wrong choice another unit keys (a417300bfb: Anselm's Monologion condition; 9e0a6ca7e8: Plato's Forms; 746e8bb846: Anselm's 'I believe in order to understand'). Abelard's doubting line is now a wrong choice in three questions across three units (anselm 07465060da; here 746e8bb846, by the lead's ruling; aquinas-and-the-schoolmen 91eb66f581) and keyed nowhere: the judge asks 91eb66f581 to drop it. 91eb66f581's stem also names Albert the 'Universal Doctor', striking a choice in b39e6ab566; fixed there. Lanes: history's 'Astrolabe' untouched, science's optics untouched, Francis Bacon's idols and 'knowledge is power' untouched, Heloise left to women-of-medieval-learning, Buridan's ass to who-really-said-it. Voice clean (no singular they, no exclamation, no date-first stem). Quotations match the fact sheet (Bellows, Lewis, Burke, Ockham's Latin via Wikipedia); the Punch wording (sine or praeter) is for the fact-checker."
+}

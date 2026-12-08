@@ -322,3 +322,33 @@ Guelph and papal ally whom John XXII made vicar of northern Italy, and he fought
 - So this unit keys: Abelard's Mars-and-Minerva line, the purpose of Sic et Non, Abelard's answer on universals,
   Bernard against Abelard at Sens, the Subtle Doctor and "dunce", Scotus's thisness, Ockham's own razor line, John
   Punch's wording, Ockham's flight to Louis of Bavaria, and Roger Bacon's line on experience.
+
+## Revision (2026-12-08): new facts for the revised questions
+
+F31. QUOTATION. Historia Calamitatum ch. I (Bellows, Fordham), beside F2: "I found the armory of logical
+reasoning more to my liking than the other forms of philosophy"; "I exchanged all other weapons for these". In
+plain words: the knight's son took up the weapons of logic in place of a knight's weapons.
+   https://sourcebooks.fordham.edu/basis/abelard-histcal.asp (ch. I)
+
+F32. Roscelin of Compiègne (about 1050 - about 1121), who taught Abelard: "the universal is merely an emission of
+sound (flatus vocis)"; the monk Hériman reported that for such teachers universal substances are "but a breath"
+(Wikipedia). In plain words: a universal is only a sound of the voice, a mere breath.
+   https://en.wikipedia.org/wiki/Roscellinus ; https://plato.stanford.edu/entries/abelard/ ("mere mouth noises")
+
+F33. Florilegia, the medieval books of extracts: "systematic collections of extracts taken mainly from the
+writings of the Church Fathers" that "take passages that illustrated certain topics, doctrines or themes"
+(Wikipedia, Florilegium). The prime example, Thomas of Ireland's Manipulus florum (earliest manuscripts 1306),
+gathered "some 6,000 extracts from patristic and a few classical authors" from the Sorbonne's library, with
+alphabetical subject indices; Richard and Mary Rouse read it as a tool for preachers, "well suited to the needs
+of the new mendicant preaching orders", while Chris Nighman argues it was a learning aid for university students
+(Wikipedia, Manipulus florum). In plain words: a book gathering the Fathers' sayings by subject, for preachers to
+quote. Not Abelard's purpose for Sic et Non (F5). Grokipedia has no page on either (checked).
+   https://en.wikipedia.org/wiki/Florilegium ; https://en.wikipedia.org/wiki/Manipulus_florum
+
+F34. Walter Chatton (c. 1290-1343), born at Chatton near Durham in northern England; a Franciscan from boyhood,
+sent to Oxford about 1315, regent master there 1329-1330; died at Avignon. He opposed Ockham "early and vocally",
+and Ockham changed his mind on several issues because of his critiques. His "anti-razor" (the "Chatton
+Principle"): "we must admit that there are as many things as are required to make a certain proposition true".
+The SEP gives him no part in the "entities ... multiplied" wording, which he did not write (F15: John Punch, 1639).
+Grokipedia has no page on him (checked).
+   https://plato.stanford.edu/entries/walter-chatton/

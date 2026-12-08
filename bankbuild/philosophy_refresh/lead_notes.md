@@ -26,3 +26,5 @@ Rulings the lead passes to every later research and judge brief.
 
 - Boethius 0d25b9c5a3 has a wrong choice on whether the world had a beginning. If al-ghazali keys that idea, check that 0d25b9c5a3 has no second wrong choice keyed elsewhere (one is allowed).
 - anselm-aquinas keys Anselm's "I believe in order to understand" and has Pascal's "The heart has its reasons" and Abelard's doubting line as wrong choices. masters-of-the-medieval-schools keeps Abelard's doubting line as a wrong choice only (the Sic et Non question teaches the idea), so no question carries two lines keyed elsewhere.
+- aquinas-and-the-schoolmen: its Albert quotation question reuses two decoys of the anselm unit; its reviser swaps them for fresh ones. Its "perversion of law" question must not use Augustine's unjust-law line as a wrong choice (augustine-of-hippo keys it).
+- aquinas-and-the-schoolmen 91eb66f581 prints "Universal Doctor" (Albert's title) in its stem; masters-of-the-medieval-schools uses "The Universal Doctor" as a wrong choice in the Scotus title question. Its reviser drops the title from the stem.

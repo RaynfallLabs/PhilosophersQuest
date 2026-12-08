@@ -428,3 +428,51 @@ eighty years after the Monologion.
   First Way, and Kant's name for the argument. Aquinas's life, Albert, natural law and the Summa's form stay
   with aquinas-and-the-schoolmen; Pascal's wager with pascal-the-thinking-reed; Paley and the problem of evil
   with paleys-watch-and-the-problem-of-evil.
+
+## Revision (2026-12-08): new facts for the revised questions
+
+F40. Chrysippus of Soli (about 280-206 BC, head of the Stoa; boethius-and-the-consolation F26 (b)) pictured
+fate and choice with a cylinder and a spinning-top: "these cannot begin to move without a push"; "it is
+thereafter through their own nature that the cylinder rolls and the top spins"; "just as the person who
+pushed the cylinder gave it its beginning of motion but not its capacity for rolling" (IEP). Cicero reports the
+image in De Fato (Grokipedia). In plain words: a cylinder cannot begin to move until someone pushes it.
+Not keyed by any unit (a wrong choice in boethius-and-the-consolation). Not Aquinas's picture.
+   https://iep.utm.edu/chrysipp/ ; https://grokipedia.com/page/Chrysippus
+
+F41. QUOTATION. Lucretius, On the Nature of Things II (W. E. Leonard, MIT Internet Classics Archive), "Atomic
+Motions": sunlight let into a dark room shows "The many mites in many a manner mixed / Amid a void in the very
+light of the rays"; "For thou wilt mark here many a speck, impelled / By viewless blows, to change its little
+course", proof of the unseen motion of atoms. In plain words: specks of dust in a sunbeam, moved about by
+unseen blows. Not keyed by any unit. Not Aquinas's picture.
+   http://classics.mit.edu/Carus/nature_things.2.ii.html
+
+F42. QUOTATION. David Hume, An Enquiry Concerning Human Understanding (1748), Section IV, Part I (Project
+Gutenberg #9662), para. 24: "one Billiard-ball would communicate motion to another upon impulse"; para. 25:
+"When I see, for instance, a Billiard-ball moving in a straight line towards another"; "Motion in the second
+Billiard-ball is a quite distinct event from motion in the first". Hume's picture of cause and effect, more than
+four centuries after Aquinas (Hume 1711-1776, F33). The david-hume unit (T4) has the billiard balls in its scope:
+the one keyed-elsewhere wrong choice in its question here. Not Aquinas's picture.
+   https://www.gutenberg.org/files/9662/9662-h/9662-h.htm
+
+F43. QUOTATION. The First Way (Summa Theologiae I, q. 2, a. 3, New Advent), beside F18: "It is therefore
+impossible that in the same respect and in the same way a thing should be both mover and moved, i.e. that it
+should move itself. Therefore, whatever is in motion must be put in motion by another"; the staff: "as the
+staff moves only because it is put in motion by the hand". (Its other picture, fire making wood actually hot,
+is not used as a choice.) In plain words: nothing can set itself in motion, as a staff moves only because a
+hand moves it. At Naples (from 1239), Aquinas studied the liberal arts, "including grammar, logic, and natural
+philosophy", and "encountered the works of Aristotle, introduced through translations and commentaries"
+(Grokipedia, re-read 2026-12-08); Wikipedia: "Peter of Ireland was teaching the recently translated works of
+Aristotle" there, and Thomas "was presumably introduced to Aristotle" at Naples. So the stem says only that he
+studied at Naples while Aristotle's newly translated works were taught there. The First Way rebuilds Aristotle's
+argument from motion (F23).
+   https://www.newadvent.org/summa/1002.htm ; https://grokipedia.com/page/Thomas_Aquinas ;
+   https://en.wikipedia.org/wiki/Thomas_Aquinas
+
+F44. William of Ockham's view (beside F26), checked again: Wikipedia, "human reason can prove neither the
+immortality of the soul; nor the existence, unity, and infinity of God. These truths, he teaches, are known to
+us by revelation alone." In plain words: reason alone cannot strictly prove that God exists. Aquinas held the
+opposite (God's existence "can be demonstrated" from his effects, ST I q. 2 a. 2), so it is not his reason for
+rejecting Anselm. It replaces Cleanthes's line (F33) as a wrong choice, because Aquinas's own sed contra in
+I q. 2 a. 1 (the fool can think that God is not, so "God exists" is not self-evident to us) sits too near it.
+   https://en.wikipedia.org/wiki/William_of_Ockham ; https://grokipedia.com/page/William_of_Ockham ;
+   https://www.newadvent.org/summa/1002.htm
