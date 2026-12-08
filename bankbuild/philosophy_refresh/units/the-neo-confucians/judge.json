@@ -1,0 +1,113 @@
+{
+ "unit": "the-neo-confucians",
+ "questions": {
+  "834209c1c4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "08cc10b6ad": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "medium",
+     "what": "The stem ('he wrote') and the context ('Zhu Xi wrote it') present the moon line as his own writing. Chan's source, Chu Tzu ch'uan-shu 49, is a topical compilation that takes this passage from the Classified Conversations (Zhuzi yulei, juan 94), the record of his talks taken down by his students. If the fact-checker confirms, the stem presents a reported saying as his own writing (quote rule: reported sayings are said to be reported).",
+     "fix": "Write it as reported speech: 'It is, he told his students, \"similar to the fact that there is only one moon in the sky...\"' and in the context: 'Zhu Xi said it, in talks his students recorded'. Record the Yulei source in F12."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The one Great Ultimate' comes before it is taught; a 7th grader does not know what it is.",
+     "fix": "'...explained how the Great Ultimate, the one principle behind all things, can be whole in each of the countless things of the world.'"
+    }
+   ]
+  },
+  "38c4a7be43": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4962b1a72c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key restates the quoted line. The stem says knowledge comes from 'the investigation of things', and the key is the only choice that simply says 'study each thing'. The Laozi choice says the opposite (never go out of the door), and Wang's and Mozi's do not mention things at all. So a student who knows nothing picks the literal reading.",
+     "fix": "Keep the stem and make every choice a reading of 'things'. Wang: 'Set right the things he deals with, beginning with his own thoughts, since principle is in the mind'. Laozi: 'Know all things under the sky without going out of his door'. Mozi: 'Test every teaching against the things people have seen and heard'. The key stays as it is."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "This question's Wang choice is Q5's key (0d9d7b18a5), and Q5 offers this question's key ('studied ... one by one') as a wrong choice. Each question hands the other its answer.",
+     "fix": "Change Q5's choice; see 0d9d7b18a5."
+    }
+   ]
+  },
+  "0d9d7b18a5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The wrong choice 'The principle of each thing must be studied for years, one by one' is Zhu Xi's method, which Q4 (4962b1a72c) keys, and Q4 uses this question's key as a wrong choice. A player who meets one learns the other. The choice is also weak here: the stem has just told of that method failing.",
+     "fix": "Replace it with a real rival on where goodness comes from, e.g. Xunzi's 'Goodness must be built from outside, by teachers and the rites' (mencius-and-xunzi F16-F24). It would be the question's only idea keyed elsewhere, since Laozi's 'give up learning' is keyed nowhere."
+    }
+   ]
+  },
+  "97a8122aaf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1226a5b54d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices ('Bright colours blind the eye...', Laozi; 'The love of beautiful sights must be checked by the rites', Xunzi) are about colour and beauty. The stem says plainly that the example is about knowledge and action, so a student who knows nothing drops them. Only the key and Zhu Xi's order ('first learn ... then do it') stay live.",
+     "fix": "Replace the two colour choices with real views on knowing and doing, recorded in facts.md with their sources. One is the Book of Documents' 'it is not the knowing that is difficult, but the doing' (Shangshu, 'Charge to Yue', Legge), as 'Knowing what is right is easy; doing it is the hard part'. Another is Mozi's rule that words which cannot be carried into action should not be often spoken (Mozi, 'Gengzhu'), as 'Only words that can be carried into action are worth repeating'. Avoid Xunzi's 'learning ends in practice' and Socrates's 'no one does wrong knowingly': both come too close to Wang's own teaching."
+    }
+   ]
+  },
+  "6edb3fbce0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem calls Wang's word 'innate knowledge' and then quotes a line that says 'intuitive knowledge'. A 7th grader may not see that the two are the same word, liangzhi.",
+     "fix": "'...which says, in James Legge's English, that \"the knowledge possessed by them without the exercise of thought is their intuitive knowledge\" (in the Chinese, liangzhi).'"
+    }
+   ]
+  },
+  "2b1fd1de9f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Clues fit one choice. The name Yi Hwang and the names Toegye and Dosan read as Korean, not Japanese, Vietnamese or Mongol. 'A teenage king' fits Joseon Korea's kings better than Japan's or Vietnam's emperors or the Mongol khans. Mongolia is also a weak choice: it had no Neo-Confucian school, and 7th graders know the Mongols as conquerors. That leaves about two live choices.",
+     "fix": "Swap Mongolia for China. A follower of Zhu Xi teaching in China is the honest mix-up, and 'Yi' passes as a Chinese surname. Write 'left the court' and 'for a young ruler' in place of 'the royal court' and 'a teenage king', and keep Korea, Japan and Vietnam (F27)."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The question asks the bare land. The link to his thought (Zhu Xi's teaching made the guide of a kingdom) is only implied by the stem.",
+     "fix": "End with 'In which land did he make Zhu Xi's teaching the guide of rulers and scholars?' so the question itself carries the link."
+    }
+   ]
+  },
+  "dd30d4018f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This repeats a lower tier's question form and answer. confucius-teacher-of-lu (T1) asks how the Analects came to be written: its key is 'His students gathered his sayings into a book', with the border-pass choice. mencius-and-xunzi asks the same of the Mencius ('with his students, wrote down his teaching'), also with a border-pass choice. The bamboo-slips-in-a-tomb choice is kautilya-and-ashoka's. A player who has met those matches the pattern, and the context itself says 'much as Confucius's students made the Analects'. The tomb-strips choice is also out of place for a book of the 1500s.",
+     "fix": "Replace the question with a fresh, core fact the unit lacks: why the Song thinkers renewed Confucianism (F4, F15). For example, as a lives question that places Zhu Xi in his age with its link: 'Zhu Xi lived in Song China about 850 years ago, when for centuries many of China's best minds had turned to Buddhism and Daoism. He wrote that the Buddhists \"consider facts and principles as unimportant.\" What did he charge their teaching with neglecting?' The key is the duties of family and society (the Three Bonds, Chan sec. 136; Grokipedia). Wrong choices are other real charges one teaching made against another, at most one of them keyed elsewhere (mozi-and-han-feizi keys Mencius's charge against Mozi and Mozi's charge against the Confucians' funerals, so use at most one of those)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts; strands lives 3, words 3, ideas 3, how 1; Zhu Xi, Wang Yangming and Mencius are each keyed once. Five questions need revision (all medium), with no high issues. The most serious problems are 4962b1a72c (the key restates the Great Learning line), 1226a5b54d (two colour choices that answer a different question), 2b1fd1de9f (a Korean name and 'king' point to Korea, and Mongolia is weak) and dd30d4018f (a re-run of the T1 Analects how-question with recycled decoys). Missing core fact: the unit never says what Neo-Confucianism renewed Confucianism against, namely Buddhism and Daoism (F4, F15), which is the frame 7th-grade texts give it (CA 7.3.3); the dd30d4018f replacement is the place for it. Zhu Xi is placed in his age only by 'Song-dynasty China' in 08cc10b6ad; the replacement can place him 'about 850 years ago' with its link. Q4 and Q5 use each other's keys as wrong choices (fix in 0d9d7b18a5). The White Deer Grotto (scope) is not asked, which is fine. The overlap file's hits are false (Xi'an, Xi Jinping), so there is no overlap with another bank; the exam questions ask which books and whose commentaries, not the institution, and stay in philosophy's lane."
+}

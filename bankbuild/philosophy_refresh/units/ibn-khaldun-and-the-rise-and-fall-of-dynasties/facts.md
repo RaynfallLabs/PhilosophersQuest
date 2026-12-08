@@ -409,3 +409,66 @@ Timur, known in the West as "Tamerlane or Timur the Lame", born about 1336 near 
   That question then carries exactly one line keyed elsewhere. averroes-and-ibn-tufayl uses Ch. 6, sec. 30
   as a wrong choice; not keyed here. descartes-who-doubted-everything names "hardy desert tribes conquer
   soft city folk" in a context only.
+
+## Added in the revision (2026-12-08; WebFetch only, WebSearch allowance used up)
+
+F38. QUOTATION. Cicero's definition of a people, as Augustine quotes it. The City of God II.21 (Dods, New
+Advent): Scipio, in Cicero's De Republica, defines a people as "an assemblage associated by a common
+acknowledgment of law, and by a community of interests." In plain words: shared law and shared interests
+make a crowd into a people. (Keyed in no unit.)
+   https://www.newadvent.org/fathers/120102.htm
+
+F39. QUOTATION. Plagues at the end of dynasties. Muqaddimah ch. 3, sec. 49 (Rosenthal), title: "There is an
+abundant civilization (large population) at the end of dynasties, and pestilences and famines frequently
+occur then." Text: "In the later (years) of dynasties, famines and pestilences become numerous"; "The
+principal reason for the latter is the corruption of the air (climate) through (too) large a civilization
+(population)"; "This also is the reason why pestilences occur much more frequently in densely settled
+cities than elsewhere". So he set plagues in the old age of dynasties and blamed foul air; he did not
+blame the planets (he refuted astrology) or write of contagion by touch.
+   https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_49.htm
+
+F40. The planets. Wikipedia (Black Death): "A report by the Medical Faculty of Paris stated that a
+conjunction of planets had caused 'a great pestilence in the air'". Grokipedia (Black Death): "chroniclers
+attributing the 1345 conjunction of Saturn, Jupiter, and Mars to poisoning the upper atmosphere", "a view
+echoed in university faculties' consultations". In plain words: the physicians of Paris blamed a meeting
+of the planets Saturn, Jupiter and Mars.
+   https://en.wikipedia.org/wiki/Black_Death ; https://grokipedia.com/page/Black_Death
+
+F41. Ibn al-Khatib and contagion. Grokipedia (Ibn al-Khatib): 1313-1374, "vizier and chief secretary in the
+Nasrid court of Granada"; Ibn Khaldun was among those who defended him after his fall; his plague treatise,
+Muqni'at al-sa'il 'an al-marad al-ha'il, held that the plague spread from person to person by
+"proximity, shared garments, vessels, and earrings", and that "the existence of contagion is established by
+experience, deduction, the senses, observation, and by unanimous reports". (Ibn Khaldun met him at the
+court of Granada and fell out with him: F4.)
+   https://grokipedia.com/page/Ibn_al-Khatib
+
+F42. QUOTATION. Boccaccio, Decameron, Introduction to the First Day (John Payne's translation, Gutenberg
+#23700), on Florence in 1348: "brother forsook brother, uncle nephew and sister brother and oftentimes wife
+husband"; "fathers and mothers refused to visit or tend their very children, as they had not been theirs";
+he gives as causes "the operation of the heavenly bodies or of our own iniquitous dealings, being sent down
+upon mankind for our correction by the just wrath of God". In plain words: fear drove parents to forsake
+even their own children.
+   https://www.gutenberg.org/cache/epub/23700/pg23700.txt
+
+F43. Nizam al-Mulk's Siyasatnama (Grokipedia): written in Persian by Nizam al-Mulk, "the long-serving vizier
+to Seljuk sultans" Alp Arslan and Malik Shah, begun 1086 and finished about 1091; its English titles are
+"The Book of Government" or "Rules for Kings"; "a practical manual for rulers", a mirror for princes.
+   https://grokipedia.com/page/Siyasatnama
+
+F44. Al-Mawardi (Grokipedia): born in Basra about 974, died in Baghdad 1058; his al-Ahkam al-Sultaniyya is
+translated "The Ordinances of Government", "a foundational text on constitutional arrangements, public
+administration, caliphal legitimacy": the caliphate, the ruler's duties and the offices of state.
+   https://grokipedia.com/page/Al-Mawardi
+   (Al-Farabi's The Virtuous City, Arabic Ara' ahl al-madina al-fadila, often shortened to al-Madina
+   al-Fadila: F23 and the-philosophers-of-the-caliphate F8.)
+
+F45. Bayezid I (Grokipedia): born about 1360, died March 1403; "fourth sultan of the Ottoman dynasty",
+reigning 1389-1402; called Yildirim, "Thunderbolt"; blockaded Constantinople from 1394; crushed a crusader
+army at Nicopolis in 1396; "defeated and captured at the Battle of Ankara in July 1402" by Timur. So he was
+alive and feared about 1400, but never besieged Damascus.
+   https://grokipedia.com/page/Bayezid_I
+
+F46. Tokhtamysh (Grokipedia): "khan of the Golden Horde from 1378 to 1395", "died c. 1406"; his warriors
+"sacked Moscow" in 1382; Timur routed him at the Kondurcha River (1391) and the Terek River (1395); after
+1399 he lived in exile. So he was alive about 1400, but never besieged Damascus.
+   https://grokipedia.com/page/Tokhtamysh

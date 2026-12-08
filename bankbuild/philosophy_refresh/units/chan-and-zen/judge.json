@@ -1,0 +1,106 @@
+{
+ "unit": "chan-and-zen",
+ "questions": {
+  "11b59b3d36": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "537d060e7c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The life fact in the stem gives the answer away. A monk who 'sat for nine years facing the wall of a cave' is plainly meditating, so a student who knows nothing about the word dhyana picks 'Meditation'. No other choice fits a man sitting silent before a wall.",
+     "fix": "Take the wall out of the stem and keep it in the context: 'Chan, the school of Buddhism that Bodhidharma is said to have brought from India to China about 1,500 years ago, and Zen, its name in Japanese, both come from the Sanskrit word dhyana. What does dhyana mean?' Retag the question as ideas: it asks a word's meaning, not a life fact tied to thought."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Awakening' is keyed by the-buddha-the-awakened-one (the meaning of 'Buddha'). 'Emptiness' (sunyata) is the core idea of nagarjuna-and-shankara (T3, not yet built), so once that unit keys it, this question will carry two wrong choices keyed elsewhere.",
+     "fix": "Swap 'Emptiness' for 'Wisdom' (Sanskrit prajna)."
+    }
+   ]
+  },
+  "270a439453": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem signals doubt ('is printed in many books as Bodhidharma's summary'), and the key is the only choice that denies he wrote it. The other three all say the words are his, so a test-wise student picks the debunking choice without knowing the history.",
+     "fix": "Use a neutral stem: 'Chan books give a four-line verse as Bodhidharma's own summary of Chan... What do historians say about where it comes from?' Then give a second wrong choice an origin other than Bodhidharma too. One option is Chan's own legend that the special transmission began when the Buddha silently held up a flower for his disciple Mahakashyapa: 'The Buddha taught it in India, and Bodhidharma carried it to China' (source it, e.g. Grokipedia 'Flower Sermon'). It would replace the Tanlin choice, whose wording ('the short text of his teaching that the monk Tanlin prefaced') is also hard for a 7th grader."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The grade_note says 7th graders meet this verse as the definition of Zen; few 7th-grade texts print it. The fact itself (later teachers put words in a founder's mouth) still suits T3's how strand.",
+     "fix": "Correct the grade_note; no change to the question is needed."
+    }
+   ]
+  },
+  "50abbaf31e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The key is the only choice that answers Shenxiu's picture. His verse says to wipe the mirror so that no dust settles, and only the key speaks of the mind and of cleaning ('nothing on it to clean away'). The arrow (Dhammapada), the water (Mencius) and the Way (Laozi) bring in new images and do not reply to a mirror verse at all, so a student who knows nothing picks the key.",
+     "fix": "Make all four choices about the mind as a mirror or as still water, from real sources recorded in facts.md. Zhuangzi ch. 7 ('The Perfect Man uses his mind like a mirror, going after nothing, welcoming nothing, responding but not storing', Watson) becomes 'The mind should be like a mirror that holds on to nothing it shows'. Xunzi ch. 21 (the mind is like a pan of water: kept still, the mud settles and it shows a man's beard and eyebrows) becomes 'The mind is like still water: let the mud settle and it shows all clearly'. Laozi ch. 10, in a translation that reads 'mirror' (D. C. Lau: 'Can you polish your mysterious mirror and leave no blemish?'), becomes 'Polish the dark mirror of the mind until no spot is left'. None of these is keyed by another unit."
+    }
+   ]
+  },
+  "e7570bcdaf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7075d42cf0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two of the three wrong choices (Laozi's small fish, Confucius's wind and grass) are the same pair kautilya-and-ashoka uses as wrong choices, and the third (Mencius 7B14) is a wrong choice in confucius-teachings. A player meets the same set again.",
+     "fix": "Swap one of them for a fresh real line on ruling that no unit keys, recorded with its source."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The keyed wording is Kublin's version of Aston, which Columbia calls 'freely adapted for modern readers' (F23).",
+     "fix": "In the context, say 'in a modern English version', or key Aston's 'Harmony is to be valued, and an avoidance of wanton opposition to be honoured.'"
+    }
+   ]
+  },
+  "c7d2b4530e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "800f661388": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets a puzzle (if all beings already have the Buddha-nature, why practise?), and only the key and the fourth choice answer it. The Amida choice and the Lotus Sutra choice answer a different question (which practice saves), so only two choices are live.",
+     "fix": "Give Honen and Nichiren their real answers to the same puzzle. Honen: 'That in this late age no one can awaken by his own effort, so all must trust Amida's vow' (mappo, other-power). Nichiren: 'That chanting the title of the Lotus Sutra brings Buddhahood in this very life'. Source both in facts.md (Grokipedia, Honen and Nichiren)."
+    }
+   ]
+  },
+  "2648bd9a03": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "03b167497e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key stands out by register and length. In a question about a Zen master, it is the only choice in a Buddhist register ('until awakening breaks through'), and it is the longest (75 characters against 64-68). The Socratic definition and Gongsun Long's names are logic-school aims that a student drops in a Zen question.",
+     "fix": "Replace the Gongsun Long choice with a real Buddhist rival in the same register: the gradual way that Shenxiu's school was said to teach (F17), 'Train the mind a little each day, toward an awakening far off'. Shorten the key to match, e.g. 'Raise a great doubt that logic cannot settle, until one awakens'. Keep the riddle misconception. The Socratic choice is then the question's one idea keyed elsewhere (three-teachers-of-athens)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts; strands words 3, ideas 3, lives 3 (537d060e7c should be ideas), how 1. Each thinker is keyed at most once. Five questions need revision: two high (537d060e7c, where the wall-sitting gives away 'meditation'; 50abbaf31e, where only the key replies to the mirror verse) and three medium (270a439453, 800f661388, 03b167497e, where the key is the only choice that engages the stem's frame). When and where: Huineng (e7570bcdaf: Tang, the far south, the Buddha-nature with no north or south) and Dogen (800f661388: Kyoto, Mount Hiei, China and home) are placed with their links, which is good. Sudden awakening, the scope's named idea for Huineng's Southern School against Shenxiu's gradual way, is keyed only by implication in 50abbaf31e; the 03b167497e fix brings the gradual way in as a choice, and the 50abbaf31e or e7570bcdaf context could name 'sudden awakening' outright. Bodhidharma has three questions (11b59b3d36, 537d060e7c, 270a439453), each told as legend, which is acceptable. Shotoku has two (Article 1; the joining of Confucian and Buddhist teaching), and neither repeats the history bank's four Shotoku keys (cap ranks, regent for his aunt, the Sui letter, Article 17). Pending: when nagarjuna-and-shankara is final, check 537d060e7c's 'Emptiness' (or swap it now)."
+}

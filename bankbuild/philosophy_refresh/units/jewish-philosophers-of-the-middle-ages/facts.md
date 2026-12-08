@@ -452,3 +452,61 @@ longer to fear poverty. (No unit keys it; a wrong choice for the miser's cure, F
 - the-philosophers-of-the-caliphate keys al-Farabi's philosopher-prophet ruler, not his view that religion
   pictures philosophy's truths (F32, a wrong choice here).
 - averroes-and-ibn-tufayl uses Maimonides and Judah Halevi as wrong-choice thinkers; this unit keys them.
+
+## Added in the revision (2026-12-08; WebFetch only, WebSearch allowance used up)
+
+F43. Saadia's method was the kalam, not the philosophers'. SEP (Saadya): "Saadya's Book of Beliefs and
+Opinions, written in Judeo-Arabic in 933 can be considered the greatest achievement in Jewish kalam";
+"Originally, Kalām appeared as an Islamic art of religious debates"; "Saadya composed the most important
+rationalist theological summa of Judaism"; "However, he did not belong to the falāsifa school"; "although
+he eventually used arguments originating from Greek sources, he never intended to consciously follow
+them"; "he applies the exoteric, universally available methods of rational theology". He "established
+himself in Iraq (Baghdad) in 922". In plain words: in Baghdad he argued for his faith with reasoned
+proofs, as the Muslim kalam theologians did, and did not join the Aristotelian philosophers.
+   https://plato.stanford.edu/entries/saadya/
+
+F44. The Sufis of Baghdad. Grokipedia (Junayd of Baghdad): Junayd al-Baghdadi, c. 830-910, "died in 910 CE
+(298 AH) in Baghdad", "the preeminent shaykh of the Baghdad Sufi school" in the late 800s and early 900s;
+he "achieved the state of fana (annihilation of the self) through years of intense contemplation and
+devotion", aiming at "divine intimacy". In plain words: the Sufis sought God by an inner path of prayer
+and self-denial, not by debate.
+   https://grokipedia.com/page/Junayd_of_Baghdad
+
+F45. The Hanbalites of Baghdad. Grokipedia (Ahmad ibn Hanbal): born in Baghdad 780, died there 855;
+"Ahmad ibn Hanbal rejected speculative theology (kalām), viewing it as a pernicious innovation (bidʿah)";
+believers "must adhere strictly to the transmitted reports from the Prophet Muhammad and his companions".
+Wikipedia (Al-Barbahari, c. 869-941, Baghdad): "his audience was strong in the Hanbalite quarter of the
+city"; "Under the influence of al-Barbahari and popular pressure, the Caliphs al-Muqtadir and Al-Qahir
+enforced Hanbalism as the state creed" (al-Muqtadir reigned 908-932: Saadia's Baghdad years); he "opposed
+the progress of Mu'tazilism". In plain words: they held to scripture and tradition and shunned the
+theologians' debate.
+   https://grokipedia.com/page/Ahmad_ibn_Hanbal ; https://en.wikipedia.org/wiki/Al-Barbahari
+
+F46. The Aristotelians of Baghdad. Wikipedia (Abu Bishr Matta ibn Yunus, c. 870 - 940): an "Arab Christian
+philosopher", "best known for his Arabic translations of Aristotle and of his Greek commentators"; he
+"taught in Baghdad", where his pupils included al-Farabi; known for "founding the Baghdad school of
+Aristotelian philosophers". So in Saadia's Baghdad a circle followed Aristotle's philosophy; Saadia did not
+join it (F43).
+   https://en.wikipedia.org/wiki/Abu_Bishr_Matta_ibn_Yunus
+
+F47. Halevi on reason and revelation. SEP (Halevi): "rational inquiry is perceived within the fideistic
+conception as unsuitable as a basis for religious faith"; "philosophical rational inquiry does yield valid
+results in certain fields", but in physics and metaphysics "the philosophers have failed to achieve similar
+decisive results"; "At the foundational occasion of the revelation at Mount Sinai, God presented Himself to
+the people of Israel"; these "were public events whose tangibility is clear and impressive"; "Traditional
+knowledge, that is reports passed orally from mouth to ear and from generation to generation". Kuzari 1:13
+(F16): the creed reached by speculation is "open to many doubts". In plain words: proofs about God stay open
+to doubt; the revelation at Sinai and the tradition handed down from it are sure. This is not Saadia's view
+(F8, F43: for Saadia reason proves what revelation gives).
+   https://plato.stanford.edu/entries/halevi/ ; https://www.sefaria.org/Sefer_Kuzari.1.13
+
+F48. The "double truth". Wikipedia (Double truth): the view that religion and philosophy, "as separate
+sources of knowledge, might arrive at contradictory truths without detriment to either"; the Church was
+"specifically opposed to 'Latin Averroists'", among them "the prominent Averroist Siger of Brabant", who
+"used the sharp reason/faith distinction that came to be known as 'double truth.'" (averroes-and-ibn-tufayl
+F15: sources differ on whether anyone really held it; Bishop Tempier's condemnation of 1277 charged the
+Paris masters with it.) In plain words: philosophy and revelation can each be true even when they
+disagree. Saadia held the opposite: reason and revelation teach the same truths (F8, F10). (Used as a wrong
+choice in fd30700eef in place of F47, which stays card-only: with F47 in, three of the four choices doubted
+reason and the key was the only one that trusted both.)
+   https://en.wikipedia.org/wiki/Double_truth ; https://en.wikipedia.org/wiki/Averroism
