@@ -299,3 +299,42 @@ Marrakesh) "maintained that the world is eternal in duration" (Grokipedia).
   (Wikiquote only); Luther's "reason is a whore" (Wikiquote only); Locke's "Reason must be our last judge
   and guide in everything" (Essay IV.19 is missing from the Gutenberg 2nd-edition text); Roger Bacon's
   "mathematics is the gate and key of the sciences" (found only in an editor's preface and Wikiquote).
+
+## Added in the revision round (2026-12-08)
+
+F24. QUOTATIONS (Hobbes, for a7e4137676 and 2b5cbb0c96). Leviathan (1651, Gutenberg #3207, read now), ch. XIV:
+"The RIGHT OF NATURE, which Writers commonly call Jus Naturale, is the Liberty each man hath, to use his own power,
+as he will himselfe, for the preservation of his own Nature; that is to say, of his own Life"; and, under the
+heading "A Mans Covenant Not To Defend Himselfe, Is Voyd": "A Covenant not to defend my selfe from force, by force,
+is alwayes voyd." Ch. XXIX ("Erroneous Conscience"): a subject must follow the law, "because the Law is the
+publique Conscience, by which he hath already undertaken to be guided." In plain words: he must obey, since the
+law, not his own conscience, is his guide. Neither line is keyed by hobbes-locke-and-rousseau or any other unit.
+   https://www.gutenberg.org/files/3207/3207-h/3207-h.htm
+
+F25. QUOTATION (Locke, for a7e4137676). Second Treatise of Government, ch. III, sect. 16 (Gutenberg #7370, read
+now): "and one may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same
+reason that he may kill a wolf or a lion". John Locke (1632-1704). Keyed by no unit (hobbes-locke-and-rousseau
+keys his pole-cats and lions line, a different sentence).
+   https://www.gutenberg.org/files/7370/7370-h/7370-h.htm
+
+F26. QUOTATION (Bonaventure, for 91eb66f581). SEP, "Saint Bonaventure" sec. 2, citing his Praelocutio
+(Quaracchi II: 1a; the entry's authors' translation): "For I do not intend to advocate new opinions, but to
+reweave the common and approved ones." Bonaventure, b. about 1221 at Civita di Bagnoregio in central Italy,
+d. 15 July 1274 at the second Council of Lyon (SEP). Keyed by no unit.
+   https://plato.stanford.edu/entries/bonaventure/
+
+F27. QUOTATION (Roger Bacon, for 91eb66f581). Opus Majus, Part VI, ch. I (Burke 1928, vol. II, p. 583): "I now
+wish to unfold the principles of experimental science, since without experience nothing can be sufficiently
+known." (Recorded in masters-of-the-medieval-schools F18 from the archive.org text, and confirmed by this unit's
+fact-check of 2026-12-08.) masters-of-the-medieval-schools f51ca9d254 keys this line: it is the one wrong choice
+in 91eb66f581 that another unit keys.
+   https://archive.org/stream/opusmajusofroger002065mbp/opusmajusofroger002065mbp_djvu.txt
+
+F28. Avicenna's created yet eternal world (for 2764df3c7e). SEP, "Ibn Sina's Metaphysics": the world is
+absolutely created (mubda'), and Avicenna "at the same time establishes that it is eternal and eternally in
+motion" (sec. 2.3); "the world can be both eternal and created", for it "is possible and made eternally necessary
+per aliud by its cause" (sec. 5.3). In plain words: God made the world, yet it has always existed, with no first
+moment. (Grokipedia's Avicenna page contradicts itself on this point, once giving him a temporal beginning; the
+SEP is followed.) Avicenna, about 980 near Bukhara to 1037 at Hamadan (the-philosophers-of-the-caliphate F14).
+Not keyed by any unit as an idea.
+   https://plato.stanford.edu/entries/ibn-sina-metaphysics/ ; https://grokipedia.com/page/Avicenna

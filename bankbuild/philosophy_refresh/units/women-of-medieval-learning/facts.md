@@ -180,3 +180,25 @@ F45. The Song of the Nibelungs (Nibelungenlied), an "epic poem" in "Middle High 
 - The ship image of Christine's Mutacion de Fortune ("de femelle devins masle", found only on French Wikipedia); the body-politic image of her Livre du corps de policie.
 - Bernard's "woods than books" and Hugh of Saint Victor's "Learn everything" (no direct source reached).
 - The claim that the Ditié was the only work on Joan written in her lifetime (Wikipedia marks it "citation needed").
+
+## Added in the revision round (2026-12-08)
+
+F46. The Lamentations of Matheolus (Liber lamentationum Matheoluli), by Mathieu of Boulogne ("Matheolus",
+about 1260 to about 1320), "a French cleric and medieval Latin satirist": a Latin "poem of over 5,600 lines
+arranged in four books", finished about 1290-1291, "a monument of medieval misogyny" that attacks women and
+marriage. "A major French verse translation was produced by Jehan (Jean) le Fèvre in the late fourteenth
+century." It is the book Christine is reading as the City of Ladies opens (F23). It did not start the Quarrel of
+the Rose (F21).
+   https://en.wikipedia.org/wiki/Mathieu_of_Boulogne
+
+F47. Lancelot, the Knight of the Cart, by Chrétien de Troyes, "composed around 1177-1180 at the court of Marie de
+Champagne", an Old French verse romance in "octosyllabic rhymed couplets"; its story is Lancelot's "profound and
+adulterous love for Queen Guinevere". It did not start the Quarrel of the Rose (F21).
+   https://grokipedia.com/page/Lancelot,_the_Knight_of_the_Cart
+
+F48. Leonardo Bruni (about 1370, Arezzo - 9 March 1444), Italian humanist who wrote in Latin: the History of the
+Florentine People (Historiarum Florentini populi libri XII), Latin translations of Greek works, the "Cicero
+Novus", a life of Cicero (1415), and De studiis et litteris, a letter on a liberal education "to Battista
+Malatesta, Marchioness of Montefeltro" (about 1405-1406). Grokipedia lists no collection of women's lives by him;
+Boccaccio's Famous Women was the first such collection since ancient times (F28).
+   https://grokipedia.com/page/Leonardo_Bruni ; https://en.wikipedia.org/wiki/De_Mulieribus_Claris

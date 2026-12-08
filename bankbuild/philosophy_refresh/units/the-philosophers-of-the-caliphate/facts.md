@@ -137,3 +137,43 @@ F33. Thomas Hobbes, Leviathan (1651), Introduction (Gutenberg #3207): the common
 - Science keeps the Canon of Medicine: it appears here only as the tempting mix-up in the Book of Healing question.
 - The T1 unit the-house-of-wisdom keeps the translators, Toledo and Avicenna's boyhood; al-Kindi's title "philosopher of the Arabs" is in its scope too, so it is not keyed here.
 - Al-Ghazali's reply, Averroes's reply and Descartes's cogito belong to their own units; here they are wrong choices or a line of context.
+
+## Added in the revision round (2026-12-08)
+
+F34. How we know (for fd6e8d8cc2). SEP, "Theology of Aristotle" (Adamson), read now: the preface calls it "the
+book of Aristotle" and says it was "translated into Arabic by Ibn Na'ima al-Himsi, and corrected for Ahmad ibn
+al-Mu'tasim by al-Kindi"; the Kindi circle saw Plotinus's thought as fitting Aristotle's, but "they did not
+actually think it was by Aristotle"; Avicenna "expressed some doubt as to its authenticity", yet wrote notes on
+it; its Longer Version was the basis of the Latin translation of 1519. Wikipedia: it "was traditionally attributed
+to Aristotle". In plain words: for centuries it went under Aristotle's name, though some of its readers doubted
+that he wrote it. (Corrects the draft's claim that al-Kindi and Avicenna believed they were reading Aristotle.)
+   https://plato.stanford.edu/entries/theology-aristotle/ ; https://en.wikipedia.org/wiki/Theology_of_Aristotle
+
+F35. The divine right of kings (wrong choice for 4487e5c639). Grokipedia: a monarch "derives authority to govern
+directly from God" and answers to God, not to parliaments or the people; European divine right "typically
+conveyed unconditional legitimacy via hereditary descent". James VI and I wrote The True Law of Free Monarchies
+(1598), calling kings God's "Lieutenants upon earth", and became James I of England in 1603. In plain words: a
+king born to his throne, who holds his right to rule from God. Not al-Farabi's ruler, who rules by his mind,
+character and revelation (F11), not by birth.
+   https://grokipedia.com/page/Divine_right_of_kings
+
+F36. Mixed government (wrong choice for 4487e5c639). Grokipedia: a system that "integrates elements of monarchy,
+aristocracy, and democracy to balance competing interests", in which "each element restrains the others";
+Polybius, Histories book VI (about 150 BC), praised Rome's constitution as "the three kinds of government ...
+united in the commonwealth of Rome"; Cicero endorsed it in De re publica. In plain words: a king, a council of
+nobles and the people, each checking the others. Al-Farabi's virtuous city is ruled by its first ruler (F11).
+Keyed by no unit.
+   https://grokipedia.com/page/Mixed_government
+
+F37. Diodorus Cronus on the possible (wrong choice for f73f578d04). SEP, "Dialectical School": Diodorus, who
+"taught in Athens and Alexandria around 315-284 BC", defined the possible, in Boethius's words, as "that which
+either is or will be <true>" (Boethius, On Aristotle's On Interpretation 2, II.234-235). In plain words: possible
+is what either exists now or will exist at some time to come. Not Avicenna's meaning (F18). Keyed by no unit.
+   https://plato.stanford.edu/entries/dialectical-school/
+
+F38. Avicenna's world is possible in itself and yet eternal (for f73f578d04). SEP, "Ibn Sina's Metaphysics": the
+world is absolutely created, and Avicenna "at the same time establishes that it is eternal and eternally in
+motion" (sec. 2.3); "the world can be both eternal and created", for it "is possible and made eternally necessary
+per aliud by its cause" (sec. 5.3). So for Avicenna "possible" does not mean "began to exist" (F18, F19).
+(Grokipedia's Avicenna page contradicts itself here, once giving him a temporal beginning; the SEP is followed.)
+   https://plato.stanford.edu/entries/ibn-sina-metaphysics/
