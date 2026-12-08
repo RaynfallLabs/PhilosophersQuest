@@ -1,0 +1,308 @@
+{
+ "unit": "the-neo-confucians",
+ "questions": {
+  "834209c1c4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Zhu Xi chose and grouped the Analects, the Mencius, the Great Learning and the Doctrine of the Mean as the Four Books and wrote commentaries on them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Four_Books_and_Five_Classics",
+     "note": "Wikipedia: 'selected by intellectual Zhu Xi in the Song dynasty'; Chan (Source Book, p. 588, read in the archive.org text): 'select and group the Analects, the Book of Mencius, the Great Learning, and the Doctrine of the Mean'. Grokipedia: Collected Commentaries on the Four Books, completed 1177-1179."
+    },
+    {
+     "claim": "Stem: his commentaries were the basis of the civil service examinations from 1313 until the examinations ended in 1905",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhu_Xi",
+     "note": "Wikipedia: 'From 1313 to 1905, Zhu Xi's commentaries on the Four Books formed the basis of civil service examinations in China.' Chan p. 588 has the same dates; Grokipedia: Renzong's 1313 decree, first exams 1315, abolished 1905."
+    },
+    {
+     "claim": "Wrong choices: the Five Classics (Songs, Documents, Changes, Rites); Analects + Mencius + Xunzi + Classic of Filial Piety; Analects + Rites + Songs + Spring and Autumn Annals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Four_Books_and_Five_Classics",
+     "note": "Five Classics: Poetry, Documents, Rites, Changes, Spring and Autumn Annals. The Xunzi and the Classic of Filial Piety are in neither set. None of the three is Zhu Xi's four."
+    },
+    {
+     "claim": "Context: Zhu Xi 1130-1200 of Fujian; Great Learning and Doctrine of the Mean were two chapters of the Book of Rites; the court banned his teaching as 'false learning' late in life",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhu_Xi",
+     "note": "Grokipedia: born Youxi, Fujian, 18 Oct 1130, died Jianyang, Fujian, 23 Apr 1200; teaching branded weixue around 1197 under Han Tuozhou. Chan p. 588: 'In 1196, his teachings were prohibited', the attack on 'false learning'. Wikipedia (Four Books): both short books were chapters of the Book of Rites."
+    }
+   ]
+  },
+  "08cc10b6ad": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Quotation (Chan sec. 116): 'similar to the fact that there is only one moon in the sky but when its light is scattered upon rivers and lakes, it can be seen everywhere' and 'It cannot be said that the moon has been split'",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Verbatim in Chan sec. 116 (p. 638), cited to Chu Tzu ch'uan-shu 49:10b-11a, after 'Fundamentally there is only one Great Ultimate, yet each of the myriad things has been endowed with it and each in itself possesses the Great Ultimate in its entirety.'"
+    },
+    {
+     "claim": "Stem 'he wrote' and context 'Zhu Xi wrote it': the moon line is Zhu Xi's own writing",
+     "result": "error",
+     "source": "https://zh.wikisource.org/wiki/朱子語類/094",
+     "note": "The line is recorded talk, not his writing. It is in the Zhuzi yulei (Classified Conversations), juan 94 (Zhouzi zhi shu), under the Tongshu chapter 'Li xing ming': a student asks whether the Great Ultimate is split, and Zhu Xi answers (曰) '本只是一太極，而萬物各有稟受，又自各全具一太極爾。如月在天，只一而已；及散在江湖，則隨處而見，不可謂月已分也。' The entry ends with the recorder's name 謨 (his student Zhou Mo). Chan's 'Chu Tzu ch'uan-shu 49' is the 1714 Complete Works, which rearranges Yulei entries by topic. Fix as the judge proposed: 'It is, he told his students, ...' and in the context 'Zhu Xi said it, in answer to a student, in talks his students recorded (the Classified Conversations)'; record the Yulei source in F12."
+    },
+    {
+     "claim": "Key: Zhu Xi (Song dynasty) explained how the one Great Ultimate is whole in each thing",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/朱子語類/094",
+     "note": "The speaker of the reply is Zhu Xi (the Yulei is his recorded conversation). Wikipedia (Zhu Xi): 'The source and sum of li is the taiji.'"
+    },
+    {
+     "claim": "Wrong choices: Zhou Dunyi (wrote on the Great Ultimate about a century earlier), Zhang Zai ('Heaven is my father and Earth is my mother'), Lu Jiuyuan ('the universe is my mind')",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan: Chou Tun-i 1017-1073; Chang Tsai 1020-1077, Western Inscription 'Heaven is my father and Earth is my mother, and even such a small creature as I finds an intimate place in their midst' (p. 497). Grokipedia (Zhu Xi): Zhou Dunyi's Taiji tushuo, endorsed by Zhu; Lu Jiuyuan, 'the universe is my mind, my mind is the universe'. None of the three is the speaker of the moon line."
+    }
+   ]
+  },
+  "38c4a7be43": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: every thing has both qi and li, and neither is ever found without the other",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan sec. 100 (49:1a): 'In the universe there has never been any material force without principle or principle without material force.' Grokipedia (Zhu Xi) quotes the same."
+    },
+    {
+     "claim": "Key: li is the principle or pattern that makes each thing what it is",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Li_(neo-Confucianism)",
+     "note": "Li (理): 'the underlying reason and order of nature'; Grokipedia: 'the fundamental, unchanging rational order'. SEP renders it 'Pattern'."
+    },
+    {
+     "claim": "Wrong choices: the rites Confucius taught (a different li); breath or energy (qi); yin and yang",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Li_(Confucianism)",
+     "note": "Confucius's li is 禮 (rite, ritual, propriety), a different word from 理; the hatnote sends 'the neo-Confucian 理' to a separate page. Qi is material force. Chan sec. 123: 'In the beginning of the universe there was only material force consisting of yin and yang', so yin and yang are qi, not li."
+    },
+    {
+     "claim": "Context quotation: principle rides on yin and yang 'as a man sits astride a horse'",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan sec. 119 (49:14a): 'Principle attaches itself to yin and yang as a man sits astride a horse.' (Also from the Complete Works, so 'he said' in the context is right.)"
+    }
+   ]
+  },
+  "4962b1a72c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: the Great Learning says 'the extension of knowledge consists in the investigation of things'",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Verbatim in Chan's Great Learning (pp. 84-87)."
+    },
+    {
+     "claim": "Stem: Zhu Xi believed the old explanation of the line was lost and wrote his own",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan: the commentary on the fifth chapter (the investigation of things and extension of knowledge) is lost; Chu Hsi followed Ch'eng I's view and wrote a supplement; he rearranged the text and added a 'supplement'."
+    },
+    {
+     "claim": "Key and context: study the principle of each thing in turn until one day all is clear; 'investigate the principles of all things we come into contact with' ... 'he will one day achieve a wide and far-reaching penetration'",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Both phrases verbatim in Zhu Xi's supplement (Chan p. 89). Chan sec. 26: 'Just investigate one item after another somehow until the utmost is reached.'"
+    },
+    {
+     "claim": "Wrong choice (Wang Yangming's reading): set right his own thoughts and deeds, since principle is in the mind",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/wang-yangming/",
+     "note": "SEP: Wang reads ge wu as 'rectifying things', both one's own thoughts and their objects. Chan sec. 3: 'The mind is principle.' Not Zhu Xi's supplement."
+    },
+    {
+     "claim": "Wrong choice (Laozi ch. 47): understand all under the sky without going out of his door",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 47: 'Without going outside his door, one understands (all that takes place) under the sky'."
+    },
+    {
+     "claim": "Wrong choice and context (Mozi's test): check every claim against what people have seen and heard",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/mohism/",
+     "note": "SEP: the second standard, 'source': statements 'must be checked against what people see and hear.'"
+    }
+   ]
+  },
+  "0d9d7b18a5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the bamboos in front of a pavilion; he fell ill on the seventh day",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Instructions sec. 319 (Chan pp. 689-690): 'the bamboos in front of the pavilion'; Ch'ien 'On the third day he was tired out and took sick'; 'On the seventh day I also became sick because I thought too hard.' SEP agrees (third and seventh day)."
+    },
+    {
+     "claim": "Stem: beaten and banished to a lowly post at Longchang in remote Guizhou for protesting against a powerful eunuch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wang_Yangming",
+     "note": "Grokipedia: flogged with 40 strokes and demoted to 'deputy postmaster (yayi) at Longchang station in remote Guizhou province' after a memorial against the eunuch Liu Jin. Chan: 'beaten forty times before the emperor' and banished to Kueichow. (Sources give 1506 or 1507; the stem gives no year.)"
+    },
+    {
+     "claim": "Key and context: at Longchang in 1508 he concluded that 'the mind is principle', principle being in one's own mind; 'really nothing in the things in the world to investigate'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wang_Yangming",
+     "note": "Grokipedia: 'Wang's philosophical enlightenment occurred suddenly in 1508 at Longchang'; he 'realized that \"the mind is principle\" (xin ji li)'. Chan: 'One night in 1508'. Sec. 319: after living among the barbarians almost three years he 'realized that there is really nothing in the things in the world to investigate'."
+    },
+    {
+     "claim": "Wrong choices: only the sages had the strength (their first despair); study each thing one by one (Zhu Xi); give up learning (Laozi)",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Sec. 319: right after the bamboo 'we sighed to each other and said that it was impossible to be a sage or a worthy' for lack of the sages' energy; this was not his later conclusion, which the stem asks. Laozi ch. 20 (Legge): 'When we renounce learning we have no troubles.'"
+    }
+   ]
+  },
+  "97a8122aaf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation, last words: 'This mind is luminous and bright. What more is there to say?'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/wang-yangming/",
+     "note": "SEP: Wang's final words were \"'This mind' is luminous and bright. What more is there to say?\" (the stem drops SEP's inner quotation marks, which is fine)."
+    },
+    {
+     "claim": "Stem and context: sent to the far south to put down a rising, he died on his way home, already sick, early in 1529, returning from Guangxi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wang_Yangming",
+     "note": "Grokipedia: commander in Guangxi 1527-1528; 'Wang died in early January 1529 while traveling from Guangxi', at Nan'an, Jiangxi. Chan: called in 1527 to suppress rebellions in Kwangsi, died on the way home, 'January 10, 1529'. Wikipedia: 9 January 1529. SEP: after years of declining health."
+    },
+    {
+     "claim": "Context: a scholar who also led armies, he captured the rebel Prince of Ning in 1519",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wang_Yangming",
+     "note": "Wikipedia: in 1519, as governor of Jiangxi, he faced the Prince of Ning rebellion; the prince was defeated and captured. Grokipedia: captured the city and the prince by late August 1519."
+    },
+    {
+     "claim": "Wrong choices: Zhu Xi, Lu Jiuyuan, Cheng Yi; Lu taught before Wang that principle is in the mind",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan: in the identity of mind and principle Wang 'was following Lu Hsiang-shan'. None of the three died returning from a campaign; Zhu Xi died at Jianyang in disgrace (Grokipedia). The last words are Wang's alone."
+    }
+   ]
+  },
+  "1226a5b54d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem and quotation (Instructions sec. 5): seeing a beautiful colour belongs to knowledge, loving it to action; 'those who are supposed to know but do not act simply do not yet know'",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan sec. 5 (pp. 668-669): 'Seeing beautiful colors appertains to knowledge, while loving beautiful colors appertains to action.' and 'Those who are supposed to know but do not act simply do not yet know.' The talk was with a student (sec. 5 is in Xu Ai's record, secs. 1-14)."
+    },
+    {
+     "claim": "Key: knowing and doing are one",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/wang-yangming/",
+     "note": "SEP: 'the unity of knowing and acting' is his best-known doctrine, with the lovely-sight example. Chan: 'Wang was the first to identify them as one.'"
+    },
+    {
+     "claim": "Wrong choice and context: first learn what is right, then do it (Zhu Xi put knowledge first in order)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhu_Xi",
+     "note": "Zhu Xi (Chan sec. 20): 'With respect to order, knowledge comes first, and with respect to importance, action is more important.'"
+    },
+    {
+     "claim": "Wrong choices: bright colours blind the eye (Laozi ch. 12); love of beautiful sights checked by teachers and rites (Xunzi)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 12: 'Colour's five hues from th' eyes their sight will take'; the sage prefers the belly to the eyes. Xunzi (Sources of Chinese Tradition 1999, vol. 1, pp. 179-180, via https://en.wikiquote.org/wiki/Xun_Zi): 'a fondness for beautiful sights and sounds'; 'transformed by the example of a teacher and guided by the way of ritual and rightness'."
+    }
+   ]
+  },
+  "6edb3fbce0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation and key: 'the knowledge possessed by them without the exercise of thought is their intuitive knowledge' is Mencius (7A15, Legge), the source of liangzhi",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13",
+     "note": "Verbatim in Legge, Jin Xin I, the 15th saying; Chinese 所不慮而知者，其良知也. Context's 'Children carried in the arms all know to love their parents' also verbatim."
+    },
+    {
+     "claim": "Stem: Wang taught that every person knows good from evil from birth and called it liangzhi, 'innate knowledge'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wang_Yangming",
+     "note": "Wikipedia: 'every person knows from birth the difference between good and evil.' Chan sec. 315: 'The faculty of innate knowledge is to know good and evil.' SEP: Mencius described it as what humans 'know without pondering'."
+    },
+    {
+     "claim": "Context: Wang made innate knowing the centre of his teaching from about 1521",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan: 'It was in 1521, when he was fifty, that he arrived at the doctrine of the extension of innate knowledge.'"
+    },
+    {
+     "claim": "Wrong choices: Confucius, Xunzi, Laozi; context: Xunzi held goodness must be learned from teachers, Laozi praised giving up learning",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Xun_Zi",
+     "note": "The line is in the Mencius, not the Analects, the Xunzi or the Daodejing. Xunzi: 'transformed by the example of a teacher'. Laozi ch. 20 (Legge): 'When we renounce learning we have no troubles.'"
+    }
+   ]
+  },
+  "2b1fd1de9f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Yi Hwang (Toegye), a follower of Zhu Xi, lived and taught in Korea (Joseon), 1501-1570, of Andong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yi_Hwang",
+     "note": "Wikipedia: 1501-1570, born Ongye-ri, Andong, Gyeongsang; 'often called Toegye'; 'followed the dualistic Neo-Confucianism teachings of Zhu Xi'."
+    },
+    {
+     "claim": "Stem: he left the royal court again and again to study and teach at Dosan, where he founded an academy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yi_Hwang",
+     "note": "Grokipedia: 'resigned from 79 positions', withdrew to his estate in 1549; 'established Dosan Seodang in 1561' (Wikipedia: 1560), a study hall at his estate; his students made it Dosan Seowon by 1574. A seodang is a small school, so 'academy' is loose but fair; the context rightly says the disciples made it the Dosan Seowon."
+    },
+    {
+     "claim": "Stem and context: Ten Diagrams on Sage Learning, 1568, for King Seonjo, then a teenager, meant as a ten-panel screen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yi_Hwang",
+     "note": "Wikipedia: written in 1568 for King Seonjo, intended as 'a ten paneled standing screen'. Seonjo was born 6 December 1552 and took the throne in August 1567 (https://en.wikipedia.org/wiki/Seonjo_of_Joseon), so he was 15 in 1568."
+    },
+    {
+     "claim": "Context: his face and his academy on South Korea's 1,000-won note; Korean Neo-Confucian books carried to Japan in the 1590s fed Zhu Xi learning there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yi_Hwang",
+     "note": "Wikipedia: portrait on the 1,000-won note, Dosan Seowon on the reverse. Grokipedia: in the Imjin War (1592-1598) Japanese forces captured Korean scholars and looted Confucian texts, which enriched Japanese Zhu Xi scholarship."
+    },
+    {
+     "claim": "Wrong choices: Japan, Vietnam, Mongolia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yi_Hwang",
+     "note": "He lived and taught only in Korea; his influence reached Japan and Vietnam through books, which does not make either his land."
+    }
+   ]
+  },
+  "dd30d4018f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Instructions for Practical Living is one of Wang's two major works",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wang_Yangming",
+     "note": "Wikipedia: Chan's 1963 book is a 'Full translation of 傳習録 and 大學問, Wang's two major works.'"
+    },
+    {
+     "claim": "Key and context: his students recorded his conversations and gathered them with his letters; Xu Ai among the recorders",
+     "result": "ok",
+     "source": "https://dn721903.ca.archive.org/0/items/wing-tsit-chan-a-source-book-in-chinese-philosophy/Wing-Tsit%20Chan%20-%20A%20Source%20Book%20in%20Chinese%20Philosophy_djvu.txt",
+     "note": "Chan: the Ch'uan-hsi lu 'consists of conversations with his pupils, letters, and several short essays'; footnotes: Hsu Ai 'recorded secs. 1-14', Lu Ch'eng secs. 15-94, Huang I-fang 222-236 and 317-343. Grokipedia: compiled by his disciples including Xu Ai. (Chan gives Xu Ai 1487-1518; facts.md F24's 1487-1531 is Grokipedia's and is not used in the question.)"
+    },
+    {
+     "claim": "Wrong choices and context: Zhu Xi wrote his own commentary on the Four Books; Laozi by legend wrote for a gatekeeper at a border pass; bamboo strips in a tomb at Guodian, 1993",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guodian_Chu_Slips",
+     "note": "Guodian: bamboo slips 'unearthed in October 1993 in Tomb no. 1', the earliest Laozi manuscripts, about 300 BCE. Grokipedia (https://grokipedia.com/page/Laozi): the gatekeeper Yin Xi asked him to record his teaching, told as tradition, and the context says 'by legend'. None describes how the Chuanxilu was made."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, confirmed as the judge asked: the moon line (08cc10b6ad) is recorded talk, not Zhu Xi's writing. It is in the Zhuzi yulei, juan 94 (Zhouzi zhi shu, the 'Li xing ming' entries), as Zhu Xi's answer to a student's question, with the recorder's mark 謨 (Zhou Mo); Chan's citation, Chu Tzu ch'uan-shu 49, is the 1714 Complete Works, which rearranges Yulei entries by topic. The stem's 'he wrote' and the context's 'Zhu Xi wrote it' must become reported speech. Every other quotation was matched to its source: Chan's Source Book (archive.org text) for Zhu Xi secs. 20, 26, 100, 116, 119, 123, the Great Learning and its supplement, Zhang Zai's Western Inscription, and Wang's secs. 3, 5, 155, 315, 319; SEP for Wang's last words; Legge for Mencius 7A15 and Laozi chs. 12, 20, 47; Wikiquote (Sources of Chinese Tradition) for Xunzi. Small notes, not errors: Dosan Seodang was a study hall that his disciples made the Dosan Seowon academy after his death (2b1fd1de9f's 'founded an academy' is loose but fair). The judge's other issues (tells, decoys, the lane of dd30d4018f) are not fact problems; a reviser's new choices (the Book of Documents, Mozi's 'Gengzhu', the Song critique of Buddhism) will need their own check."
+}
