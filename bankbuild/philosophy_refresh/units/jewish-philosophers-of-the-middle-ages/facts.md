@@ -359,6 +359,13 @@ by Judah ibn Tibbon (1161-1180), on the heart's "inner spiritual obligations" (G
 dream, no dialogue of faiths.
    https://grokipedia.com/page/Bahya_ibn_Paquda
 
+F34a. Ibn Tufayl (c. 1105-1185, born at Guadix near Granada) wrote Hayy ibn Yaqzan, an "Arabic philosophical
+novel" "composed around 1160 CE in al-Andalus": "a feral child raised by a doe on a remote equatorial
+island" who by observation and reasoning "independently discovers profound truths about the universe, the
+human soul, and the existence of God" (Grokipedia). No king, no dream. (averroes-and-ibn-tufayl keys Ibn
+Tufayl as its author; here the title is one wrong choice.)
+   https://grokipedia.com/page/Hayy_ibn_Yaqdhan
+
 F35. Averroes (Ibn Rushd), 1126 Córdoba - 1198 Marrakesh (Grokipedia; averroes-and-ibn-tufayl F-sheet).
    https://grokipedia.com/page/Averroes
 
@@ -401,6 +408,13 @@ away the cup from his wallet with the words, 'A child has beaten me in plainness
 to show how few possessions are needed. In plain words: give up what one owns for good and live with almost
 nothing. (diogenes-the-dog keys the cup line; one wrong choice here, in plain words.)
    https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI ; https://grokipedia.com/page/Diogenes
+
+F42. Seneca, Moral Letters to Lucilius, Letter 18.5-7 (Gummere): "Set aside a certain number of days, during
+which you shall be content with the scantiest and cheapest fare, with coarse and rough dress, saying to
+yourself the while: 'Is this the condition that I feared?'"; "If you would not have a man flinch when the
+crisis comes, train him before it comes." In plain words: live on the cheapest food for some days, so as no
+longer to fear poverty. (No unit keys it; a wrong choice for the miser's cure, F29.)
+   https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_18
 
 ## Mix-ups and misconceptions (honest wrong choices)
 

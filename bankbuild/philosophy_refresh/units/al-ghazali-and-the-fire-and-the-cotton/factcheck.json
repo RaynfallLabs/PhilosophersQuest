@@ -1,32 +1,386 @@
-{"unit": "al-ghazali-and-the-fire-and-the-cotton",
+{
+ "unit": "al-ghazali-and-the-fire-and-the-cotton",
  "questions": {
-  "4fbad29a17": {"verdict": "ok",
+  "4fbad29a17": {
+   "verdict": "ok",
    "checks": [
-    {"claim": "Quotation: 'The one who enacts the burning by creating blackness in the cotton ... is God'; 'As for fire, which is inanimate, it has no action' (Incoherence, 17th discussion, Marmura p. 167)", "result": "ok", "source": "https://iep.utm.edu/al-ghazali/", "note": "IEP quotes both lines from Marmura's translation, p. 167."},
-    {"claim": "Key: al-Ghazali wrote it, in The Incoherence of the Philosophers, about 1095, while he taught in Baghdad", "result": "ok", "source": "https://plato.stanford.edu/entries/al-ghazali/", "note": "SEP dates the Incoherence loosely to around 1095; Grokipedia's body says 1091-1095 during his Nizamiyya professorship in Baghdad (its lead gives a conflicting 1094-1106; SEP and the body agree on c. 1095)."},
-    {"claim": "Context: observation shows only that the burning comes with the contact, not that fire makes it; the link is a habit God can break for a miracle", "result": "ok", "source": "https://plato.stanford.edu/entries/al-ghazali/", "note": "SEP: observation 'points towards a concomitant occurrence'; the discussion aims to show Qur'anic miracles possible (Moses's stick to serpent)."},
-    {"claim": "Wrong choices Avicenna and al-Farabi: targets of the book who held fire burns by its own nature", "result": "ok", "source": "https://grokipedia.com/page/The_Incoherence_of_the_Philosophers", "note": "Grokipedia and IEP name al-Farabi and Avicenna as the targets; neither held the occasionalist line. 'By its own nature' is a fair grade-level simplification of the philosophers' necessary causation."},
-    {"claim": "Wrong choice Averroes: defended them, writing in Spain some seventy years after al-Ghazali's death", "result": "ok", "source": "https://plato.stanford.edu/entries/ibn-rushd/", "note": "SEP dates The Incoherence of the Incoherence 1180/81 (al-Ghazali died December 1111: about 69-70 years). Grokipedia: Averroes was qadi of Cordoba from 1171 for about ten years, so c. 1180 he was in al-Andalus."}
-   ]},
-  "4de870a9e8": {"verdict": "uncertain",
+    {
+     "claim": "Quotation: 'The one who enacts the burning by creating blackness in the cotton ... is God'; 'As for fire, which is inanimate, it has no action' (Incoherence, 17th discussion, Marmura p. 167)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/al-ghazali/",
+     "note": "IEP quotes both lines from Marmura's translation, p. 167."
+    },
+    {
+     "claim": "Key: al-Ghazali wrote it, in The Incoherence of the Philosophers, about 1095, while he taught in Baghdad",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "SEP dates the Incoherence loosely to around 1095; Grokipedia's body says 1091-1095 during his Nizamiyya professorship in Baghdad (its lead gives a conflicting 1094-1106; SEP and the body agree on c. 1095)."
+    },
+    {
+     "claim": "Context: observation shows only that the burning comes with the contact, not that fire makes it; the link is a habit God can break for a miracle",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "SEP: observation 'points towards a concomitant occurrence'; the discussion aims to show Qur'anic miracles possible (Moses's stick to serpent)."
+    },
+    {
+     "claim": "Wrong choices Avicenna and al-Farabi: targets of the book who held fire burns by its own nature",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Incoherence_of_the_Philosophers",
+     "note": "Grokipedia and IEP name al-Farabi and Avicenna as the targets; neither held the occasionalist line. 'By its own nature' is a fair grade-level simplification of the philosophers' necessary causation."
+    },
+    {
+     "claim": "Wrong choice Averroes: defended them, writing in Spain some seventy years after al-Ghazali's death",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+     "note": "SEP dates The Incoherence of the Incoherence 1180/81 (al-Ghazali died December 1111: about 69-70 years). Grokipedia: Averroes was qadi of Cordoba from 1171 for about ten years, so c. 1180 he was in al-Andalus."
+    }
+   ]
+  },
+  "4de870a9e8": {
+   "verdict": "uncertain",
    "checks": [
-    {"claim": "Stem: as a boy in Persia, about 950 years ago, he saw Christian, Jewish and Muslim youths grow up in their parents' faith", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Watt: 'I saw that Christian youths always grew up to be Christians, Jewish youths to be Jews and Muslim youths to be Muslims', as he 'drew near the age of adolescence'. Born c. 1058 at Tus, Khorasan (SEP 1058/9, or 1055/6 from his letters), so c. 1070 is about 950-970 years ago."},
-    {"claim": "Key: he resolved to find out what knowledge really is and trust only what no doubt can touch", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Watt: 'I must undoubtedly try to find what knowledge really is'; sure knowledge is that in which 'no doubt remains along with it'."},
-    {"claim": "Wrong choice and context: 'To follow a teacher sent by God, the only guide who can never be wrong' was the Batiniyya's answer, 'which he examined and rejected'", "result": "uncertain", "source": "https://www.ghazali.org/works/watt3.htm", "note": "He did reject the Batiniyya (Watt: they 'have nothing to cure them'), but in the same book he answers them that 'our infallible instructor is Muhammad'. A teacher 'sent by God' who 'can never be wrong' describes the Prophet (the one sent) better than the Ismaili imam, so the choice reads as al-Ghazali's own later view and the context's 'rejected' is only half the story. It is still wrong for the boyhood resolve the stem asks about. Fix: name the Batiniyya's claim, e.g. 'To follow the hidden imam, the one teacher who can never be wrong', and in the context say he rejected the imam's claim."},
-    {"claim": "Wrong choice: one true faith beneath the different rites of every people (Nicholas of Cusa, 1400s)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nicholas_of_Cusa", "note": "De pace fidei, written shortly after 1453: 'una religio in varietate rituum'. Caution only: al-Ghazali was moved to discover the 'original nature' (fitra) every child is born with; the choice's 'one faith beneath the rites of every people' is Cusa's idea, not the fitra, so it stays wrong."},
-    {"claim": "Wrong choice: hear a wise man of each faith argue, then choose (Ramon Llull's story, 1200s)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Book_of_the_Gentile_and_the_Three_Wise_Men", "note": "A Gentile hears a Jewish, a Christian and a Muslim wise man; he makes his choice, which Llull does not reveal. Llull lived c. 1232-1316 (Grokipedia dates the book c. 1274-76)."},
-    {"claim": "Context: Deliverance from Error written near the end of his life; the bonds of inherited belief stopped holding him", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Watt: 'the bonds of mere authority (taqlid) ceased to hold me and inherited beliefs lost their grip upon me'. Grokipedia dates the Munqidh c. 1106-1109; he died 1111."}
-   ]},
-  "9b63fdbeb0": {"verdict": "error",
+    {
+     "claim": "Stem: as a boy in Persia, about 950 years ago, he saw Christian, Jewish and Muslim youths grow up in their parents' faith",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'I saw that Christian youths always grew up to be Christians, Jewish youths to be Jews and Muslim youths to be Muslims', as he 'drew near the age of adolescence'. Born c. 1058 at Tus, Khorasan (SEP 1058/9, or 1055/6 from his letters), so c. 1070 is about 950-970 years ago."
+    },
+    {
+     "claim": "Key: he resolved to find out what knowledge really is and trust only what no doubt can touch",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'I must undoubtedly try to find what knowledge really is'; sure knowledge is that in which 'no doubt remains along with it'."
+    },
+    {
+     "claim": "Wrong choice and context: 'To follow a teacher sent by God, the only guide who can never be wrong' was the Batiniyya's answer, 'which he examined and rejected'",
+     "result": "uncertain",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "He did reject the Batiniyya (Watt: they 'have nothing to cure them'), but in the same book he answers them that 'our infallible instructor is Muhammad'. A teacher 'sent by God' who 'can never be wrong' describes the Prophet (the one sent) better than the Ismaili imam, so the choice reads as al-Ghazali's own later view and the context's 'rejected' is only half the story. It is still wrong for the boyhood resolve the stem asks about. Fix: name the Batiniyya's claim, e.g. 'To follow the hidden imam, the one teacher who can never be wrong', and in the context say he rejected the imam's claim."
+    },
+    {
+     "claim": "Wrong choice: one true faith beneath the different rites of every people (Nicholas of Cusa, 1400s)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nicholas_of_Cusa",
+     "note": "De pace fidei, written shortly after 1453: 'una religio in varietate rituum'. Caution only: al-Ghazali was moved to discover the 'original nature' (fitra) every child is born with; the choice's 'one faith beneath the rites of every people' is Cusa's idea, not the fitra, so it stays wrong."
+    },
+    {
+     "claim": "Wrong choice: hear a wise man of each faith argue, then choose (Ramon Llull's story, 1200s)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Gentile_and_the_Three_Wise_Men",
+     "note": "A Gentile hears a Jewish, a Christian and a Muslim wise man; he makes his choice, which Llull does not reveal. Llull lived c. 1232-1316 (Grokipedia dates the book c. 1274-76)."
+    },
+    {
+     "claim": "Context: Deliverance from Error written near the end of his life; the bonds of inherited belief stopped holding him",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'the bonds of mere authority (taqlid) ceased to hold me and inherited beliefs lost their grip upon me'. Grokipedia dates the Munqidh c. 1106-1109; he died 1111."
+    }
+   ]
+  },
+  "9b63fdbeb0": {
+   "verdict": "error",
    "checks": [
-    {"claim": "Stem: he taught some three hundred students at Baghdad's Nizamiyya in the 1090s", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Watt: 'three hundred students in Baghdad'; SEP: appointed to the Baghdad Nizamiyya in 1091, left in 1095."},
-    {"claim": "Stem: a crisis dried up his tongue so that he could not lecture", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Watt: 'God caused my tongue to dry up so that I was prevented from lecturing' (from Rajab 488 / July 1095). Watt also confirms the order: the Sufi reading first, then the crisis."},
-    {"claim": "Stem: 'he left Baghdad for about ten years, living in Damascus and Jerusalem and making the pilgrimage to Mecca'", "result": "error", "source": "https://plato.stanford.edu/entries/al-ghazali/", "note": "He spent nearly two years in Damascus (Watt), then Jerusalem and Hebron and the pilgrimage of 1096; SEP: he then 'returned via Damascus and Baghdad to Tus', where he lived until 1106, when he resumed teaching at the Nishapur Nizamiyya, not in Baghdad. The ten years (Watt: 'nearly ten years in retirement and solitude') were mostly at home in Tus. As written, the stem implies ten years spent in Damascus, Jerusalem and Mecca and a return to Baghdad. Fix: 'he gave up his post and left Baghdad: about two years in Damascus and Jerusalem and on the pilgrimage to Mecca, then home to Tus, some ten years in all away from teaching.'"},
-    {"claim": "Key: the Sufis' knowledge comes only by living it, as being drunk differs from defining drunkenness", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Watt: what is most distinctive of mysticism 'cannot be apprehended by study, but only by immediate experience'; 'the drunken man while in that condition does not know the definition of drunkenness'."},
-    {"claim": "Context quotation: the mystics were 'men who had real experiences, not men of words'", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Verbatim in Watt."},
-    {"claim": "Wrong choice: proof step by step, as in the philosophers' logic", "result": "ok", "source": "https://www.ghazali.org/works/watt3.htm", "note": "Watt's four seekers: the Philosophers 'regard themselves as the exponents of logic and demonstration'; not the Sufis' way."},
-    {"claim": "Wrong choice: remembering what the soul knew before birth (Plato, Meno)", "result": "ok", "source": "https://www.gutenberg.org/files/1643/1643-h/1643-h.htm", "note": "Jowett: the soul 'having been born again many times ... has knowledge of them all'; 'all enquiry and all learning is but recollection'."},
-    {"claim": "Wrong choice and context: knowledge starts from the senses, the Aristotelians' rule put into words by Aquinas", "result": "ok", "source": "https://grokipedia.com/page/Peripatetic_axiom", "note": "'Nihil est in intellectu quod non prius fuerit in sensu', Aquinas, De veritate q. 2 a. 3 arg. 19, drawing on De Anima III.8."}
-   ]}
+    {
+     "claim": "Stem: he taught some three hundred students at Baghdad's Nizamiyya in the 1090s",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'three hundred students in Baghdad'; SEP: appointed to the Baghdad Nizamiyya in 1091, left in 1095."
+    },
+    {
+     "claim": "Stem: a crisis dried up his tongue so that he could not lecture",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'God caused my tongue to dry up so that I was prevented from lecturing' (from Rajab 488 / July 1095). Watt also confirms the order: the Sufi reading first, then the crisis."
+    },
+    {
+     "claim": "Stem: 'he left Baghdad for about ten years, living in Damascus and Jerusalem and making the pilgrimage to Mecca'",
+     "result": "error",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "He spent nearly two years in Damascus (Watt), then Jerusalem and Hebron and the pilgrimage of 1096; SEP: he then 'returned via Damascus and Baghdad to Tus', where he lived until 1106, when he resumed teaching at the Nishapur Nizamiyya, not in Baghdad. The ten years (Watt: 'nearly ten years in retirement and solitude') were mostly at home in Tus. As written, the stem implies ten years spent in Damascus, Jerusalem and Mecca and a return to Baghdad. Fix: 'he gave up his post and left Baghdad: about two years in Damascus and Jerusalem and on the pilgrimage to Mecca, then home to Tus, some ten years in all away from teaching.'"
+    },
+    {
+     "claim": "Key: the Sufis' knowledge comes only by living it, as being drunk differs from defining drunkenness",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: what is most distinctive of mysticism 'cannot be apprehended by study, but only by immediate experience'; 'the drunken man while in that condition does not know the definition of drunkenness'."
+    },
+    {
+     "claim": "Context quotation: the mystics were 'men who had real experiences, not men of words'",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Verbatim in Watt."
+    },
+    {
+     "claim": "Wrong choice: proof step by step, as in the philosophers' logic",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt's four seekers: the Philosophers 'regard themselves as the exponents of logic and demonstration'; not the Sufis' way."
+    },
+    {
+     "claim": "Wrong choice: remembering what the soul knew before birth (Plato, Meno)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1643/1643-h/1643-h.htm",
+     "note": "Jowett: the soul 'having been born again many times ... has knowledge of them all'; 'all enquiry and all learning is but recollection'."
+    },
+    {
+     "claim": "Wrong choice and context: knowledge starts from the senses, the Aristotelians' rule put into words by Aquinas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Peripatetic_axiom",
+     "note": "'Nihil est in intellectu quod non prius fuerit in sensu', Aquinas, De veritate q. 2 a. 3 arg. 19, drawing on De Anima III.8."
+    }
+   ]
+  },
+  "e625a877de": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: a star looks no bigger than a gold coin, yet geometry proves it larger than the earth",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/58977/pg58977-images.html",
+     "note": "Field: the eye 'sees a star and believes it as large as a piece of gold', yet mathematical calculations prove it larger than the earth. Watt glosses the heavenly body as the sun, 'the size of a shilling'; 'greater than the earth' in both."
+    },
+    {
+     "claim": "Key: whether waking life might be a dream, from which a higher state could wake him",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'Perhaps behind intellectual apprehension there is another judge'; 'So perhaps life in this world is a dream by comparison with the world to come'; the saying 'The people are dreaming; when they die, they become awake' is verbatim."
+    },
+    {
+     "claim": "Wrong choice: man dreaming of a butterfly or butterfly dreaming of a man (Zhuangzi)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Chuang_Tz%C5%AD_(Giles)/Chapter_2",
+     "note": "Giles: 'whether I was then a man dreaming I was a butterfly, or whether I am now a butterfly dreaming I am a man'."
+    },
+    {
+     "claim": "Wrong choice: each sleeper turns aside into a world of his own, the waking share one (Heraclitus)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Burnet fr. 95: 'The waking have one common world, but the sleeping turn aside each into a world of his own.' (Reported by a later writer, as every Heraclitus fragment is; the context gives it as his idea, not a quotation.)"
+    },
+    {
+     "claim": "Wrong choice and context: 'Whether a dream might be sent by a god to warn of what is to come' is Homer's (the dream sent by Zeus in the Iliad)",
+     "result": "uncertain",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Two problems. (1) In the same book, in the section on prophecy, al-Ghazali himself writes that 'In the dream-state a man apprehends what is to be in the future', a gift God gives as a likeness of prophecy; so the idea is partly his own, though it is not the doubt the stem asks about. (2) In the Iliad dreams are 'of Jove' (1.63, Butler: asked to explain Apollo's anger), and the dream Zeus sends Agamemnon in Book 2 is 'a lying dream', not a warning of what is to come (https://www.gutenberg.org/cache/epub/2199/pg2199-images.html). Fix: replace the choice with a dream view al-Ghazali did not hold, or reword to Homer's own ('Whether a dream sent by Zeus might lie to a king') and keep the context's 'Homer's Iliad'."
+    }
+   ]
+  },
+  "e96076965a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem and key: the rod-and-serpent case; the wonder leaves his knowledge that ten is more than three whole; he would only wonder how it was done",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'Thus, I know that ten is more than three'; 'I shall change this rod into a serpent'; 'No doubts about what I know are raised in me because of this. The only result is that I wonder precisely how he is able to produce this change.' Field's version agrees."
+    },
+    {
+     "claim": "Wrong choice and context: a mighty deceiver might fool him even about sums (Descartes, about 530 years later, adding two and three)",
+     "result": "ok",
+     "source": "https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm",
+     "note": "Veitch, Meditation I: 'how do I know that I am not also deceived each time I add together two and three'; the deceiver is first an all-powerful God, then 'some malignant demon'. Deliverance c. 1106-1109, Meditations 1641: about 530 years."
+    },
+    {
+     "claim": "Wrong choice and context: unable to judge since each side has its proof (the Pyrrhonists)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pyrrhonism",
+     "note": "Suspension of judgment 'emerges as a natural response to isostheneia', the equal strength of opposing arguments."
+    },
+    {
+     "claim": "Context: many took a wonder as proof of its worker's words; al-Ghazali warned no one can argue so who cannot tell miracle from magic",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'no one knows the argument from miracle to truthfulness unless he knows magic and the distinction between that and miracle'."
+    }
+   ]
+  },
+  "40b69413c5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'That light is the key to the greater part of knowledge.' is from Deliverance from Error",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Verbatim in Watt, right after 'by a light which God most high cast into my breast'; the doubt 'lasted almost two months'; cured 'not ... by systematic demonstration or marshalled argument'."
+    },
+    {
+     "claim": "Stem: a short book written near the end of his life",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Al-Ghazali",
+     "note": "Grokipedia dates the Munqidh c. 1106-1109; he died December 1111 (SEP)."
+    },
+    {
+     "claim": "Wrong choice: 'Truth does not oppose truth but accords with it and bears witness to it.' (Averroes, Decisive Treatise)",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "Hourani, ch. 2: 'for truth does not oppose truth but accords with it and bears witness to it.'"
+    },
+    {
+     "claim": "Wrong choice: 'This is a book which there is no way of understanding.' (young Avicenna on Aristotle's Metaphysics)",
+     "result": "ok",
+     "source": "https://archive.org/details/ibn-sina-avicenna-william-e.-gohlman-the-life-of-ibn-sina-a-critical-edition-and",
+     "note": "Gohlman, The Life of Ibn Sina (full text on the archive.org item): read it forty times, then 'This is a book which there is no way of understanding'; al-Farabi's little book later made it clear."
+    },
+    {
+     "claim": "Wrong choice: 'Through doubting we come to questioning and through questions we perceive the truth.' (Abelard, Sic et Non)",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/abelard-sicetnon-prologue.asp",
+     "note": "Lewis: 'And indeed, through doubting we come to questioning and through questions we perceive the truth.'"
+    }
+   ]
+  },
+  "88edf945a5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Incoherence attacked the philosophers on twenty points",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "SEP: it targets twenty positions of falsafa (seventeen errors, three condemned as unbelief)."
+    },
+    {
+     "claim": "Stem: The Aims of the Philosophers, a clear account of their teachings, was translated into Latin at Toledo in the 1100s and relied on by Christian scholars such as Aquinas, who called him 'Algazel'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "SEP: translated in the third quarter of the 12th century by Dominicus Gundisalivi of Toledo with 'Magister Iohannes'; Albert the Great and Thomas Aquinas used it as 'a principal source' on the Arabic philosophers; its author was known as 'Algazel'."
+    },
+    {
+     "claim": "Key: Latin readers took him for a faithful follower of Avicenna",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "SEP: the translators omitted the introduction and closing note that called it an uncommitted report, so 'Algazel' was read as 'a faithful follower of Avicenna'."
+    },
+    {
+     "claim": "Context: the Aims loosely adapts Avicenna's Persian handbook",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "SEP: a loose Arabic adaptation of the logic, metaphysics and natural science of Avicenna's Persian Danishnama-yi Ala'i."
+    },
+    {
+     "claim": "Wrong choices: bitterest enemy of the philosophers; 'the Commentator' (Averroes); a Sufi master of the heart",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Averroes",
+     "note": "'The Commentator' was Averroes's Latin name (SEP ibn-rushd: by the 1230s). The Latin Aims lacked his distancing words, so Latin readers did not see him as the philosophers' enemy (SEP)."
+    }
+   ]
+  },
+  "894e73d7de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: leading teacher of the Baghdad Nizamiyya when he wrote the Incoherence, about 930 years ago",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-ghazali/",
+     "note": "SEP: appointed 1091, Incoherence c. 1095 (2026 - 1095 = 931)."
+    },
+    {
+     "claim": "Stem: he called it unbelief to teach that the world has always existed",
+     "result": "ok",
+     "source": "https://iep.utm.edu/al-ghazali/",
+     "note": "IEP and SEP: the world's eternity is the first of the three teachings condemned as unbelief."
+    },
+    {
+     "claim": "Key: Avicenna, with al-Farabi, the two he judged the best transmitters of Aristotle",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt (Deliverance): unbelievers include 'Ibn Sina, al-Farabi and others; in transmitting the philosophy of Aristotle, however, none of the Islamic philosophers has accomplished anything comparable to the achievements of the two men named.' IEP: in the Incoherence he 'famously condemns al-Farabi and Avicenna as unbelievers'."
+    },
+    {
+     "claim": "Context: twenty points, unbelief on three (no beginning; God knows only universals; no bodily resurrection)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/al-ghazali/",
+     "note": "IEP lists the same three."
+    },
+    {
+     "claim": "Wrong choice al-Kindi: two centuries earlier, argued the world began",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-kindi/",
+     "note": "SEP: al-Kindi (ca. 800-870) 'argues that the world is not eternal' in On First Philosophy."
+    },
+    {
+     "claim": "Wrong choice Averroes: born at Cordoba fifteen years after al-Ghazali died; answered the book",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+     "note": "SEP: born in Cordova 1126; al-Ghazali died 1111; the Incoherence of the Incoherence (1180/81) is 'a direct response to al-Ghazali'."
+    },
+    {
+     "claim": "Wrong choice Ibn Khaldun: wrote in North Africa in the 1300s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ibn_Khaldun",
+     "note": "Born Tunis 1332; the Muqaddimah drafted 1377."
+    }
+   ]
+  },
+  "37a9f5c131": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: a man 'cannot grasp what is defective in any of the sciences unless he has so complete a grasp of the science in question that he equals its most learned exponents'",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt, Deliverance from Error; verbatim."
+    },
+    {
+     "claim": "Key: he read the philosophers alone, in his spare hours, for under two years (then reflected nearly a year)",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'By my solitary reading during the hours thus snatched God brought me in less than two years to a complete understanding'; 'three hundred students in Baghdad'; 'I continued to reflect assiduously for nearly a year'. SEP doubts the account is complete, which the stem's 'By his own account' covers."
+    },
+    {
+     "claim": "Wrong choice: read the Metaphysics forty times (Avicenna)",
+     "result": "ok",
+     "source": "https://archive.org/details/ibn-sina-avicenna-william-e.-gohlman-the-life-of-ibn-sina-a-critical-edition-and",
+     "note": "Gohlman: Avicenna read it forty times without grasping it, until al-Farabi's book made it clear."
+    },
+    {
+     "claim": "Wrong choice: commentaries on nearly every one of Aristotle's books (Averroes)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Averroes",
+     "note": "'wrote commentaries on nearly all of Aristotle's surviving works'."
+    },
+    {
+     "claim": "Wrong choice: studied Aristotle's logic in Baghdad under a Christian teacher (al-Farabi)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Al-Farabi",
+     "note": "Grokipedia: in Baghdad, under the Nestorian Christian cleric Yuhanna ibn Haylan. Al-Ghazali, by SEP's account, met falsafa through al-Juwayni at Nishapur, not a Christian teacher."
+    }
+   ]
+  },
+  "d201807b96": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: mathematics' proofs are sound, yet its admirers come to trust the philosophers in all else",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'matters of demonstration which it is impossible to deny once they have been understood'; 'Every student of mathematics admires its precision and the clarity of its demonstrations. This leads him to believe in the philosophers and to think that all their sciences resemble this one'."
+    },
+    {
+     "claim": "Context quotation: denying the mathematical sciences in Islam's name is 'a grievous crime' against religion",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Watt: 'A grievous crime indeed against religion has been committed by the man who imagines that Islam is defended by the denial of the mathematical sciences'."
+    },
+    {
+     "claim": "Wrong choice: study only as far as useful, lest it wear out a man's life (Socrates, via Xenophon)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1177/1177-h/1177-h.htm",
+     "note": "Dakyns, Memorabilia IV.7: geometry 'so far ... as to be able ... to take over or part with a piece of land'; such studies 'were enough to wear out a man's life'. Caution: in the same passage of Deliverance al-Ghazali says 'those who devote themselves eagerly to the mathematical sciences ought to be restrained' (for the danger to faith, not for usefulness); the choice's reason keeps it wrong, but a reviser may want the context to say so."
+    },
+    {
+     "claim": "Wrong choice: numbers are the things the world is made of (the Pythagoreans)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Aristotle, Metaphysics I.5: 'they supposed the elements of numbers to be the elements of all things'; I.6: 'the things themselves are Numbers'."
+    },
+    {
+     "claim": "Wrong choice and context: 'the work of the devil' is a modern myth with no source in his books",
+     "result": "ok",
+     "source": "https://historyforatheists.com/2023/03/neil-degrasse-tyson-and-al-ghazali/",
+     "note": "Tyson's claim that he called the manipulation of numbers 'the work of the Devil' has no source in al-Ghazali; Tyson conceded 'I was misleading some people by mentioning the devil at all'; the Revival calls arithmetic necessary and praiseworthy."
+    }
+   ]
+  }
  },
- "unit_notes": ""}
+ "unit_notes": "All quotations checked against Watt's translation of Deliverance from Error (ghazali.org), Field's (Gutenberg #58977) and Marmura's Incoherence via the IEP. One error: 9b63fdbeb0's stem has him leave Baghdad for about ten years living in Damascus and Jerusalem; he spent about two years there and on the pilgrimage, then lived at Tus, and returned to teaching at Nishapur (SEP). Two uncertain wrong-choice problems: 4de870a9e8's 'teacher sent by God who can never be wrong' reads as al-Ghazali's own answer to the Batiniyya ('our infallible instructor is Muhammad'), and e625a877de's god-sent dream that warns of the future is partly al-Ghazali's own view (the prophecy section) and not quite Homer's (Zeus's dream to Agamemnon lies). Not fact-check matters, left to the judge per lead_notes: d201807b96 still carries two wrong choices keyed elsewhere (the Pythagorean numbers; the devil myth history T4 sets up); 894e73d7de keys Avicenna as the target and should be compared with the-philosophers-of-the-caliphate final."
+}

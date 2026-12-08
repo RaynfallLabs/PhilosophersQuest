@@ -1,0 +1,368 @@
+{
+ "unit": "averroes-and-ibn-tufayl",
+ "questions": {
+  "7e3fadb698": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation (Ockley, s. 21): 'I cannot think but that the same thing which I am in search of, once dwelt here, but has now deserted his Habitation and left it empty.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "Verbatim in Ockley 1708, s. 21; the right cavity 'full of clotted Blood, that on the left quite empty'."
+    },
+    {
+     "claim": "Stem: a boy alone on an island cut open the doe that had nursed him, to find what had stopped her life",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "s. 15-21: the Roe that suckled him died when he was 'above Seven Years Old'; he cut her open to find the hurt."
+    },
+    {
+     "claim": "Key: Ibn Tufayl wrote the tale (Hayy ibn Yaqzan, 'Alive, Son of Awake'); court physician to the Almohad caliph at Marrakesh in the 1100s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ibn_Tufail",
+     "note": "Wikipedia: c. 1105-1185, 'vizier and physician for Abu Yaqub Yusuf'; title 'usually rendered as Alive, son of Awake'."
+    },
+    {
+     "claim": "Context: Hayy, about seven, decided that what he had loved in her was the thing that had left, not the body",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "s. 22: 'the whole Body seem'd to him a very inconsiderable thing'; 'his Mother ... was that something which was departed'."
+    },
+    {
+     "claim": "Wrong choices: Averroes and Maimonides, philosophers born in Cordoba",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maimonides",
+     "note": "Maimonides born 30 March 1138 in Cordoba (Grokipedia); Averroes born Cordova 1126 (SEP). Neither wrote Hayy."
+    },
+    {
+     "claim": "Wrong choice: Judah Halevi wrote a different philosophical tale, the Kuzari",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Judah_Halevi",
+     "note": "Born c. 1075 at Tudela, died 1141; the Kuzari is a dialogue between a Khazar king and a Jewish sage, framed by the legend of the Khazar conversion. 'Tale' is fair for a dialogue in a story frame."
+    }
+   ]
+  },
+  "11c2034097": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Hayy met Absal, a devout man from a neighbouring island, and found his religion taught in images the truths he had reached by reason",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "s. 97 (about fifty when he met Asal); s. 109 the Law's things 'were Resemblances of what Hai Ebn Yokdhan had seen', 'the Original and the Copy did exactly agree together'; s. 111 'Parables or Similitudes'."
+    },
+    {
+     "claim": "Stem: on Absal's island he tried to teach the truth plainly and the people turned away",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "s. 112 'to declare and lay before them the Truth'; s. 115 'their Minds had an Abhorrence for what he spake'."
+    },
+    {
+     "claim": "Key and context: keep to their law and its rites and not dig into deeper things; 'the Bounds of the Law, and the Performance of the External Rites'; shun new opinions; then home with Absal",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "s. 118: 'keeping within the Bounds of the Law, and the Performance of the External Rites', 'not much dive into the Things that did not concern them', 'abstain from novel Opinions'; s. 119 'returning to their Island'."
+    },
+    {
+     "claim": "Context: the law's images serve the many, only a few take the truth bare, as Averroes also taught",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "Decisive Treatise: allegorical interpretations 'ought not to be expressed to the masses'; the rhetorical class is 'the overwhelming mass'."
+    },
+    {
+     "claim": "Wrong choice and context: withdraw and seek the truth alone (Ibn Bajja, Rule of the Solitary)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Avempace",
+     "note": "Grokipedia: in imperfect cities the solitary philosopher withdraws from society's vices to keep his intellect free."
+    },
+    {
+     "claim": "Wrong choice and context: make the wisest king (philosopher-king of Plato and al-Farabi)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-farabi/",
+     "note": "SEP: al-Farabi makes 'of the philosopher king a philosopher prophet ruler'."
+    },
+    {
+     "claim": "Wrong choice: give up their law and come to God by reason alone",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "The reverse of s. 118, where he tells them to keep the Law."
+    }
+   ]
+  },
+  "384c6a4f2d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Pococke's Latin translation of 1671, title meaning The Self-Taught Philosopher",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hayy_ibn_Yaqdhan",
+     "note": "Edward Pococke the Younger, 'the first Latin translation in 1671 under the title Philosophus Autodidactus'; Wikipedia: 'subtitled The Self-Taught Philosopher'."
+    },
+    {
+     "claim": "Stem: Ockley's 1708 version was the third in English and the first straight from the Arabic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hayy_ibn_Yaqdhan",
+     "note": "Wikipedia lists George Keith 1674 (from Latin), George Ashwell 1686 (from Latin), Simon Ockley 1708, 'First direct translation from the original Arabic'. Grokipedia agrees. (Wikipedia's Ibn Tufail article loosely calls Ockley's 'the first English translation'; the Hayy article is the precise one.)"
+    },
+    {
+     "claim": "Key: Robinson Crusoe, often named as a possible source",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ibn_Tufail",
+     "note": "Wikipedia (Ibn Tufail): the translations 'may have inspired Daniel Defoe'; Wikipedia (Hayy) states it more strongly; Grokipedia hedges. 'Possible source' is the honest level."
+    },
+    {
+     "claim": "Context: Robinson Crusoe (1719), 'all alone in an un-inhabited Island' for twenty-eight years, eleven years after Ockley; Selkirk the best-known model; Defoe never named Hayy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Robinson_Crusoe",
+     "note": "Published 25 April 1719; title page 'Eight and Twenty Years, all alone in an un-inhabited Island'; Selkirk marooned 1704-1709. No source checked records Defoe naming Hayy (Grokipedia's Hayy page: 'never says Defoe acknowledged' it)."
+    },
+    {
+     "claim": "Wrong choices: Gulliver's Travels (1726), Treasure Island (1883), Lord of the Flies (1954), none named as drawing on Hayy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treasure_Island",
+     "note": "Grokipedia: Gulliver 1726 (Swift), Treasure Island in book form 1883 (Stevenson), Lord of the Flies 1954 (Golding); none of the pages read mentions Hayy, and Wikipedia's Hayy article names no other novel."
+    }
+   ]
+  },
+  "9138bb2dd0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Ibn Tufayl, physician to Abu Yaqub Yusuf at Marrakesh, brought Averroes of Cordoba to the court about 1169",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Averroes",
+     "note": "Wikipedia and Grokipedia: in 1169 Ibn Tufayl introduced him to the caliph; IEP: 'It was Ibn Tufayl who introduced Ibn Rushd to the ruler'."
+    },
+    {
+     "claim": "Stem quotation: the caliph complained of the 'disjointedness of Aristotle's mode of expression', or of his translators'; Ibn Tufayl too old and busy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ibn_Tufail",
+     "note": "Averroes's account (Nasr and Leaman 1996, p. 314): 'complaining about the disjointedness of Aristotle's mode of expression - or that of the translators'; Ibn Tufayl cited 'my great age, the cares of my office'."
+    },
+    {
+     "claim": "Key: explaining Aristotle's books one by one in commentaries",
+     "result": "ok",
+     "source": "https://iep.utm.edu/ibn-rushd/",
+     "note": "IEP: the caliph 'commissioned Ibn Rushd to write a series of commentaries'; SEP: asked him 'to comment on Aristotle's works and render them accessible'."
+    },
+    {
+     "claim": "Context: some thirty-eight commentaries, short, middle and long; 'the Commentator'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Averroes",
+     "note": "Grokipedia: 'around 38 commentaries', three tiers; 'The Commentator' in Europe (SEP: by the 1230s)."
+    },
+    {
+     "claim": "Context quotation: Dante, 'Averroes, who the great Comment made', in Limbo",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_4",
+     "note": "Longfellow, Inferno IV.144, verbatim."
+    },
+    {
+     "claim": "Context: Aristotle in Arabic since the Baghdad translators of the 800s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Graeco-Arabic_translation_movement",
+     "note": "The movement ran in Abbasid Baghdad from the late 8th to the 10th century (fact sheet F7; consistent with SEP's account of the caliph's complaint about the translators)."
+    },
+    {
+     "claim": "Wrong choices: a tale (Ibn Tufayl's way), a new book in their place (Avicenna's Book of Healing), sorting acceptable teachings (al-Ghazali's way)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Book_of_Healing",
+     "note": "Grokipedia: the Book of Healing is an independent encyclopedia following Aristotle's order, not a line-by-line commentary (Avicenna did write some commentary-like pieces, so 'rather than commentaries' is a simplification of his main work). Al-Ghazali judged the philosophers on twenty points (SEP)."
+    }
+   ]
+  },
+  "2bae179a4c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: born in Cordoba in the 1100s into a family of judges; grandfather chief judge of the city; himself judge in Seville, then Cordoba",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Averroes",
+     "note": "Grandfather 'chief judge (qadi) of Cordoba'; father also chief judge until 1146; 'In the same year [1169], Averroes was appointed qadi (judge) in Seville'; 'In 1171 he became qadi in his hometown of Cordoba'."
+    },
+    {
+     "claim": "Stem: the Decisive Treatise asks whether the Law forbids, allows or commands philosophy",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "Hourani: 'whether the study of philosophy and logic is allowed by the Law, or prohibited, or commanded, either by way of recommendation or as obligatory'."
+    },
+    {
+     "claim": "Key: a duty for those gifted enough to follow strict proof",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "Hourani: 'the study of the books of the ancients is obligatory by Law' for anyone who unites '(1) natural intelligence and (2) religious integrity and moral virtue'; the demonstrative class does philosophy. IEP: 'Law commands the study of philosophy'."
+    },
+    {
+     "claim": "Wrong choices: forbidden; allowed but asked of no one; recommended but never a duty",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "All three are the options he weighs and passes over for 'obligatory'."
+    },
+    {
+     "claim": "Context: 'Reflect, you have vision'; the sacrifice and the instrument; the thirsty man and cool, fresh water",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "All in ch. 1 (Hourani): 'whether the instrument belongs to one who shares our religion or to one who does not'; 'prevents a thirsty person from drinking cool, fresh water until he dies of thirst'."
+    }
+   ]
+  },
+  "5ce53fc9e5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Truth does not oppose truth but accords with it and bears witness to it.' (Decisive Treatise, ch. 2)",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "Hourani, ch. 2, 'Demonstrative truth and scriptural truth cannot conflict': 'for truth does not oppose truth but accords with it and bears witness to it.'"
+    },
+    {
+     "claim": "Context: about 1178; 'the friend and milk-sister of religion'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+     "note": "SEP dates it 1178/9; 'philosophy is the friend and milk-sister of religion' is in ch. 3 (Hourani). Stem calls him 'a judge of Cordoba and physician to the caliph': in 1178 he was qadi of Cordoba, physician only from 1182; the apposition describes his career, so acceptable."
+    },
+    {
+     "claim": "Wrong choice: 'Whoever thinks that the understanding of things Divine rests upon strict proofs has in his thought narrowed down the wideness of God's mercy.' (al-Ghazali, Deliverance)",
+     "result": "ok",
+     "source": "https://www.ghazali.org/works/watt3.htm",
+     "note": "Verbatim in Watt."
+    },
+    {
+     "claim": "Wrong choice: 'The problems of physics are of no importance for us in our religious affairs or our livelihoods.' (Ibn Khaldun, Muqaddimah)",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter6/Ch_6_30.htm",
+     "note": "Ch. 6, section 30, 'A refutation of philosophy' (Rosenthal); verbatim."
+    },
+    {
+     "claim": "Wrong choice: 'I had rather feel contrition than be skilful in the definition thereof.' (Thomas a Kempis, Imitation of Christ)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+     "note": "Benham, Book I ch. 1; verbatim."
+    }
+   ]
+  },
+  "ed5176755e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: seek the verse's figurative sense and keep it from the common people",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "Hourani: the apparent meaning 'admits of allegorical interpretation'; 'Allegorical interpretations, then, ought not to be expressed to the masses' (ch. 3)."
+    },
+    {
+     "claim": "Context: 'gross literalists'; the masses taught by images and persuasion",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "'except a small group of gross literalists'; the rhetorical class is the overwhelming mass."
+    },
+    {
+     "claim": "Wrong choice and context: the 'double truth', a charge later made against his Latin followers at Paris; he taught one truth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Averroism",
+     "note": "Wikipedia: Averroes 'taught that there is only one truth, but reached in two different ways'; Tempier's 1277 preamble accuses the Paris philosophers of stances irreconcilable with Catholic dogma; 'no Latin Christian medieval thinker ever upheld the double truth theory'. IEP: double truth 'was not held by Ibn Rushd himself'."
+    },
+    {
+     "claim": "Wrong choices: give up the proof; teach the proof to everyone",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+     "note": "Both contradict the treatise (proof and scripture agree; interpretations kept from the masses)."
+    }
+   ]
+  },
+  "b0a7b04d49": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'Intelligence is nothing but the perception of things with their causes ... and he who denies causes must deny the intellect.'",
+     "result": "ok",
+     "source": "https://www.muslimphilosophy.com/ir/tt/tt-ns.htm",
+     "note": "Van den Bergh, Incoherence of the Incoherence, natural sciences, first discussion: 'Now intelligence is nothing but the perception of things with their causes, and in this it distinguishes itself from all the other faculties of apprehension, and he who denies causes must deny the intellect.' The ellipsis is fair."
+    },
+    {
+     "claim": "Key and context: Averroes, in The Incoherence of the Incoherence, about 1180, his reply to al-Ghazali",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+     "note": "SEP: 1180/81, 'a direct response to al-Ghazali'."
+    },
+    {
+     "claim": "Wrong choices: Ibn Tufayl, Ibn Bajja, Maimonides, fellow philosophers of al-Andalus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Avempace",
+     "note": "Ibn Bajja (Saragossa, c. 1085-1139), Ibn Tufayl (Guadix), Maimonides (Cordoba) all of al-Andalus; none wrote this line. (Maimonides also criticized the Kalam's denial of natural causes, but not in these words; the quotation decides it.)"
+    }
+   ]
+  },
+  "0565897545": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem quotation: the Politics 'has not yet reached us on this peninsula', though it existed in Arabic elsewhere",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+     "note": "SEP: he 'knew the second was available in Arabic elsewhere' and complained it 'has not yet reached us on this peninsula'. (Lerner's translation words it 'has not yet fallen into our hands'. Some modern scholars doubt a full Arabic Politics ever existed; 'he believed it existed in Arabic elsewhere' would be the safest wording.)"
+    },
+    {
+     "claim": "Key: he commented on Plato's Republic in its place",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+     "note": "SEP: 'It is clear that Ibn Rushd comments on the Republic only for lack of Aristotle's superior work.'"
+    },
+    {
+     "claim": "Context: written about 1172 to 1173",
+     "result": "uncertain",
+     "source": "https://archive.org/details/averroes-on-platos-republic-trans.-ralph-lerner-cornell-up-1974",
+     "note": "Grokipedia gives c. 1172-1173 (elsewhere 'circa 1170s'), but Ralph Lerner, translator of the standard English version (Cornell 1974), says Averroes wrote it 'toward the end of the twelfth century in Cordoba', and SEP and Wikipedia give no date. The sources disagree. Fix: drop the date or say 'in the later 1100s'."
+    },
+    {
+     "claim": "Context: following Plato, women could share with men in governing; he regretted his society limited their public part",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Averroes",
+     "note": "Wikipedia: he 'calls for women to share with men in the administration of the state' and regrets that 'contemporaneous Muslim societies limited the public role of women'. Lerner's text: 'it is not impossible that there be philosophers and rulers among them'."
+    },
+    {
+     "claim": "Wrong choices: Plato's Laws and The Virtuous City (al-Farabi); Cicero's On the Republic lost in his day",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/al-farabi/",
+     "note": "SEP: al-Farabi's Summary of Plato's Laws 'covers only the first eight books'; The Opinions of the People of the Virtuous (Perfect) City is his. Grokipedia (De re publica): the full text had vanished by the early Middle Ages; Angelo Mai found much of it in 1819."
+    }
+   ]
+  },
+  "392ed8a938": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Hayy spent years trying to settle whether the world began or always existed",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "s. 54: 'he continued for several Years, arguing pro and con about this Matter'; 'neither of these two Opinions ... over-balanc'd the other'."
+    },
+    {
+     "claim": "Key and context: either way the world needs a maker who is not a body; 'both ways, that there was a Being, which was not Body'; Creator if it began, Mover if eternal; by about thirty-five",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16831/pg16831-images.html",
+     "note": "s. 55 'incorporeal Creator'; s. 56 'all Motion necessarily requires a Mover', 'abstracted from Body'; s. 57 verbatim; s. 61 'when he was 35 Years old' the Supreme Agent was rooted in his heart."
+    },
+    {
+     "claim": "Wrong choice: an endless past could never be crossed (Philoponus, later Bonaventure)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eternity_of_the_world",
+     "note": "Philoponus 'originated the argument now known as the Traversal of the infinite'; Bonaventure 'repeats Philoponus' case' (that sentence carries a citation-needed tag on Wikipedia; Bonaventure's argument against an eternal world is standard)."
+    },
+    {
+     "claim": "Wrong choice: atoms and void always existed and need no maker (the Epicureans)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicureanism",
+     "note": "'the universe comprises only atoms and void'; atoms 'eternal'; divinity 'precludes involvement in creation or governance'."
+    },
+    {
+     "claim": "Wrong choice: the maker is a living body running through the world (the Stoics)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "SEP: 'the Stoics make God a corporeal entity'; 'The entire cosmos is a living thing'; God 'immanent throughout the cosmos'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Quotations checked against Ockley 1708 (Gutenberg #16831), Hourani's Decisive Treatise and van den Bergh's Incoherence of the Incoherence (muslimphilosophy.com), Watt, Rosenthal's Muqaddimah, Benham's Imitation and Longfellow's Dante. No errors. One uncertain: 0565897545's context dates the Republic commentary 'about 1172 to 1173' (Grokipedia), but Lerner's standard translation places it 'toward the end of the twelfth century'; drop the date or say 'in the later 1100s'. Minor notes for the reviser: in 0565897545 'though it existed in Arabic elsewhere' rests on SEP and is better as 'which he believed existed in Arabic elsewhere'; SEP says Averroes was 'certainly not a disciple' of Ibn Tufayl, so no card or grade note should call him Ibn Tufayl's pupil (11c2034097's grade_note says 'protege')."
+}

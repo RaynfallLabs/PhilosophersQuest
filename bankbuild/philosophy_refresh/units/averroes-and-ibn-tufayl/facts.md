@@ -440,3 +440,46 @@ revelations or sacred texts" (not keyed; a wrong choice only).
 - Science keeps Averroes's and Ibn Tufayl's medicine.
 - Not keyed for want of sources: the books spared in 1195 and the causes of the banishment (F19); the
   claim (Wikipedia) that Hayy inspired Locke's blank slate.
+
+## Added in the revision (2026-12-08; WebFetch only, read now)
+
+F35. QUOTATION. Thomas Aquinas (c. 1225-1274), Summa Theologiae I, q. 1, a. 8, reply to objection 2
+(Fathers of the English Dominican Province, read on New Advent): "Since therefore grace does not destroy
+nature but perfects it, natural reason should minister to faith as the natural bent of the will
+ministers to charity." The choice trims it to its famous clause, capitalised: "Grace does not destroy
+nature but perfects it." Like Averroes's line it joins reason and faith, so the Decisive Treatise
+question no longer has its key as the only line that does. aquinas-and-the-schoolmen uses the full
+sentence as a wrong choice (7536c9680d) and teaches it as Aquinas's in its context; no unit keys it.
+   https://www.newadvent.org/summa/1001.htm
+
+F36. Al-Kindi's argument that the world began (SEP, al-Kindi): "Because the cosmos is finite in spatial
+magnitude, argues al-Kindi, nothing predicated of the body of the cosmos can be infinite"; against a past
+that is only potentially infinite, "The response, found also in Philoponus, is that even to reach the
+present moment, an actually infinite number of moments must already have elapsed. And, as Aristotle
+himself says, the infinite cannot be traversed." In plain words: it must have begun, since no endless
+chain of past days could ever have reached today. Al-Kindi c. 801 - c. 873, Kufa and Baghdad (the-
+philosophers-of-the-caliphate F1, F19). Wrong choice only.
+   https://plato.stanford.edu/entries/al-kindi/
+
+F37. Avicenna's eternal world caused by God (SEP, Ibn Sina's Metaphysics): "the world can be both eternal
+and created", a world "made eternally necessary per aliud by its cause". the-philosophers-of-the-
+caliphate (final, 61c7cccb69's context) says the same: he held the world possible "and yet has always
+existed". In plain words: it has always existed, since God has been its cause from all eternity. Wrong
+choice only; it agrees with the caliphate final and contradicts none of its keys.
+   https://plato.stanford.edu/entries/ibn-sina-metaphysics/
+
+F38. QUOTATION. The Materialists (Dahriyah) as al-Ghazali describes them in Deliverance from Error (Watt
+1953): "They deny the Creator and Disposer of the world, omniscient and omnipotent, and consider that the
+world has everlastingly existed just as it is, of itself and without a creator, and that everlastingly
+animals have come from seed and seed from animals; thus it was and thus it ever will be." In plain words:
+the world has always existed of itself and needs no maker. Wrong choice only (in place of the Greek
+atomists and the Stoics, which the judge found out of the debate's neighbourhood).
+   https://www.ghazali.org/works/watt3.htm
+
+F39. The Republic commentary: its date and text (fact-check of 0565897545). Grokipedia gives "around
+1172-1173"; R. Lerner, the standard English translator (Cornell 1974), places it "toward the end of the
+twelfth century in Cordoba" (as the fact-check read it on archive.org); SEP gives no date and says "the
+question of his access to Plato remains obscure (Mahdi 2016)", raising the possibility that he was
+"commenting on Galen's Compendium on Plato's Politics". So the context now says "in the later 1100s" and
+that how much of Plato's own text he had is unclear.
+   https://plato.stanford.edu/entries/ibn-rushd/ ; https://grokipedia.com/page/Averroes

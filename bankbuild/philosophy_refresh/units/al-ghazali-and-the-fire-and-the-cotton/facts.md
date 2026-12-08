@@ -386,3 +386,77 @@ pythagoras-number-and-music as "All things are numbers.": one keyed idea in its 
   link question (Avicenna). Averroes's reply belongs to averroes-and-ibn-tufayl; Hume to david-hume (T4).
 - The world's beginning: al-Ghazali's charge is named in a stem and a context; the unit does not key the
   idea (the answer is Avicenna).
+
+## Added in the revision (2026-12-08; WebFetch only, read now)
+
+F41. QUOTATION. Augustine of Hippo (354 Thagaste - 430 Hippo, North Africa; dates as recorded in
+kant-bentham-and-mill F14), The City of God XXI.8 (Marcus Dods, Nicene and Post-Nicene Fathers, 1st
+series, vol. 2, read on New Advent): "For we say that all portents are contrary to nature; but they are
+not so." ... "A portent, therefore, happens not contrary to nature, but contrary to what we know as
+nature." (No unit keys it; a wrong choice in the rod-and-serpent words question.)
+   https://www.newadvent.org/fathers/120121.htm
+
+F42. QUOTATION. Sextus Empiricus (SEP: "Best estimates put him anywhere between 100 CE and the first half
+of the third century CE"), the Pyrrhonist saying "To every argument an equal argument is opposed" (Bury's
+translation of Outlines of Pyrrhonism, quoted as a sceptic saying by Grokipedia, Pyrrhonism, citing Bury,
+and by Wikipedia, Pyrrhonism, "Skeptic sayings"). SEP gives the same saying in another translation:
+"Opposed to every account there is an equal account" (PH I 202-5), and "The chief constitutive principle of
+Skepticism is the claim that to every account an equal account is opposed" (PH I 12). (No unit keys it.)
+   https://grokipedia.com/page/Pyrrhonism ; https://en.wikipedia.org/wiki/Pyrrhonism ; https://plato.stanford.edu/entries/sextus-empiricus/
+
+F43. The Descartes choice in the rod-and-serpent words question is F35's question trimmed after "two and
+three", with "How" capitalised: "How do I know that I am not also deceived each time I add together two
+and three?" (Veitch's sentence runs on: "or number the sides of a square, or form some judgment still more
+simple"). No unit keys it (the descartes unit keys the dream doubt and the cogito).
+   https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm
+
+F44. QUOTATION. Lucretius (c. 99 - c. 55 BC, Rome; dates as recorded in philosophy-in-latin F6), On the
+Nature of Things IV (W. E. Leonard, Project Gutenberg #785): "And when the sleep has overset our frame, /
+The mind's intelligence is now awake, / Still for no other reason, save that these— / The self-same films
+as when we are awake— / Assail our minds", so "That we do seem to see for sure the man / Whom, void of
+life, now death and earth have gained / Dominion over." In plain words: dreams are the same thin films
+given off by things that strike the waking mind, now striking the sleeping one. (No unit keys it; the
+dream question's replacement for the god-sent dream, which al-Ghazali half held himself.)
+   https://www.gutenberg.org/cache/epub/785/pg785-images.html
+
+F45. QUOTATION. Watt, Deliverance from Error, read again. The Sufis: he "progressed, as far as is possible by
+study and oral instruction, in the knowledge of mysticism"; then "what is most distinctive of mysticism is
+something which cannot be apprehended by study, but only by immediate experience" (F14). So "close study of
+the Sufi masters' writings" is what he did first and found could not reach their knowledge. The
+theologians (F10): "they based their arguments on premisses which they took from their opponents and
+which they were compelled to admit by naive belief (taqlid), or the consensus of the community, or bare
+acceptance of Qur'an and Traditions." In plain words: kalam reasoned from what the Quran and the
+Prophet's sayings lay down.
+   https://www.ghazali.org/works/watt3.htm
+
+F46. CORRECTION (fact-check of 9b63fdbeb0). The ten years away were NOT spent in Damascus and Jerusalem: about
+two years in Damascus, then Jerusalem, Hebron and the pilgrimage of 1096, then home via Damascus and
+Baghdad to Tus, where he lived until he taught again at the Nizamiyya of Nishapur in 1106 (F16, SEP);
+Watt: "I continued at this stage for the space of ten years". Contexts say so.
+   https://plato.stanford.edu/entries/al-ghazali/ ; https://www.ghazali.org/works/watt3.htm
+
+F47. The Batiniyya's claim and his answer (Watt): the Batiniyah "alone derive truth from the infallible
+imam" (F10); al-Ghazali's own reply in the same book: "But our infallible instructor is Muhammad (peace be
+upon him)." So a wrong choice names the imam (the Batiniyya's claim), never "a teacher sent by God", which
+reads as the Prophet and so as al-Ghazali's own view.
+   https://www.ghazali.org/works/watt3.htm
+
+F48. Avicenna's Canon of Medicine in Europe (Grokipedia, The Canon of Medicine): "translated into Latin in
+the 12th century by Gerard of Cremona and others", and "the primary medical textbook in universities from
+Montpellier to Padua until the mid-17th century". So "a physician whose books Europe's universities
+studied" was Avicenna's Latin reputation, never al-Ghazali's (he was no physician).
+   https://grokipedia.com/page/The_Canon_of_Medicine
+
+F49. QUOTATION. Roger Bacon (born about 1214-1220 at Ilchester, England; Oxford and Paris; as recorded in
+masters-of-the-medieval-schools F17), Opus Majus (1267, MacTutor), Part IV, First Distinction, ch. I
+(R. B. Burke's translation, 1928, vol. I, read on archive.org): "Of these sciences the gate and key is
+mathematics, which the saints discovered at the beginning of the world, as I shall show"; and "he who is
+ignorant of this cannot know the other sciences nor the affairs of this world". (Wikiquote and MacTutor
+give the line as "Mathematics is the gate and key of the sciences" / "the door and the key".) In plain
+words: mathematics is the gate and key of the other sciences, which none can know without it. masters-of-
+the-medieval-schools keys Bacon for experience, not for this; no unit keys it.
+   https://archive.org/stream/opusmajustransla01baco/opusmajustransla01baco_djvu.txt ; https://mathshistory.st-andrews.ac.uk/Biographies/Bacon/ ; https://en.wikiquote.org/wiki/Roger_Bacon
+
+F50. QUOTATION. Watt, Deliverance from Error: "the philosophical sciences are six in number: mathematics,
+logic, natural science, theology, politics, ethics." So mathematics is the first of the six he judged.
+   https://www.ghazali.org/works/watt3.htm
