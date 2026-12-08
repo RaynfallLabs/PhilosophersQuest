@@ -1,0 +1,314 @@
+{
+ "unit": "the-valladolid-debate",
+ "questions": {
+  "ab06894782": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: Las Casas wrote 'All people of the world are humans' (work and chapter)",
+     "result": "ok",
+     "source": "https://archive.org/stream/historiadoresdei01serr/historiadoresdei01serr_djvu.txt",
+     "note": "FOUND in the primary text: Las Casas, Apologetica historia sumaria (Apologetica historia de las Indias), chapter XLVIII, 'De como todas las naciones pueden ser reducidas a buena policia' (Serrano y Sanz ed., Historiadores de Indias I, Madrid 1909; archive.org full-text search puts the chapter heading on page index 141 and the line on 142, chapter XLIX starts on 143): 'porque todas las naciones del mundo son hombres, y de todos los hombres y de cada uno dellos es una no mas la difinicion, y esta es que son racionales; todos tienen su entendimiento y su voluntad y su libre albedrio, como sean formados a la imagen y semejanza de Dios'. 'All people of the world are humans' is a fair English of 'todas las naciones del mundo son hombres' (Hanke: 'All the peoples of the world are men'); Wikipedia gives the English citing Tierney, The Idea of Natural Rights (1997) pp. 272-274. The card should cite Apologetica historia sumaria, ch. 48 (written in the 1550s), not Tierney."
+    },
+    {
+     "claim": "Stem: Las Casas held that every people has a natural right to liberty (paraphrase, not in quotation marks)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "Wikipedia (note 126, Tierney 1997:272-274): he stated 'All people of the world are humans' and that they had a natural right to liberty. Secondary only (Tierney's book is a lending item on archive.org, search refused), but the stem does not quote it. The ch. 48 passage itself names free will (libre albedrio) in every man."
+    },
+    {
+     "claim": "Key: a Spanish Dominican friar of the 1500s = Bartolome de las Casas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bartolom%C3%A9_de_las_Casas",
+     "note": "Dominican from 1522-1523; the Apologetica dates from his Dominican years."
+    },
+    {
+     "claim": "Wrong choices: Vitoria, Domingo de Soto, Antonio de Montesinos did not write the line",
+     "result": "ok",
+     "source": "https://es.wikipedia.org/wiki/Antonio_de_Montesinos",
+     "note": "The line is Las Casas's (ch. 48). Montesinos's nearest line is the question '¿Estos no son hombres?' (sermon, 21 December 1511), a different sentence, and the stem asks for a statement plus a right to liberty; Vitoria and Soto argued in lectures, not this line."
+    },
+    {
+     "claim": "Context: Las Casas 1484-1566, born in Seville; settler; gave up his Indians; Dominican; bishop of Chiapas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "Born Seville 11 November 1484 (1474 corrected in the 1970s); died Madrid 18 July 1566 (es.wikipedia); reached Hispaniola 1502 with Ovando; held encomiendas (Grokipedia)."
+    },
+    {
+     "claim": "Context: Montesinos's sermon on Hispaniola in 1511 asked 'Are these not men?'; Vitoria and Soto argued for the Indians' rights at Salamanca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Antonio_de_Montesinos",
+     "note": "21 December 1511, Santo Domingo, Hispaniola; es.wikipedia quotes '¿Estos no son hombres?'. Vitoria (De Indis) and Soto (rejected natural slavery, SEP) at Salamanca."
+    }
+   ]
+  },
+  "fb12858487": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'there is a certain method in their affairs, for they have polities which are orderly arranged and they have definite marriage and magistrates, overlords, laws, and workshops, and a system of exchange, all of which call for the use of reason'",
+     "result": "ok",
+     "source": "https://www.constitution.org/victoria/victoria_4.htm",
+     "note": "Word for word in Bate's translation (Nys ed., 1917), De Indis, First Section, TWENTY-THIRD (read in three pieces)."
+    },
+    {
+     "claim": "Key: Francisco de Vitoria; stem: the claim of natural slavery 'as Aristotle had said'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/school-salamanca/",
+     "note": "SEP: an argument 'grounded in Aristotle's thought, was that the Amerindians were slaves by nature'; Vitoria answered it in De Indis. Vitoria was a Dominican friar."
+    },
+    {
+     "claim": "Wrong choices Las Casas, Soto, Cano: not the speaker of these words",
+     "result": "ok",
+     "source": "https://www.constitution.org/victoria/victoria_4.htm",
+     "note": "The words are Vitoria's lecture. Soto and Cano were his pupils (Grokipedia, SEP)."
+    },
+    {
+     "claim": "Context: lecture On the American Indians at Salamanca, 1539; seeming slowness from upbringing; true owners 'just like Christians'",
+     "result": "ok",
+     "source": "https://es.wikipedia.org/wiki/Francisco_de_Vitoria",
+     "note": "es.wikipedia: De Indis, course 1537-38, 1 January 1539. Bate: 'I for the most part attribute their seeming so unintelligent and stupid to a bad and barbarous upbringing'; TWENTY-FOURTH: 'had true dominion in both public and private matters, just like Christians'."
+    }
+   ]
+  },
+  "9406ea8380": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: another of Sepulveda's reasons was stopping human sacrifice and cannibalism and saving the victims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valladolid_debate",
+     "note": "Wikipedia's four reasons: natural condition, cannibalism as a crime against nature, human sacrifice, conversion. es.wikipedia (Junta): 'salvar a las victimas inocentes de los sacrificios humanos'. Grokipedia (Sepulveda) concurs."
+    },
+    {
+     "claim": "Wrong choices: emperor as lord of the world; right of discovery; free choice of the king of Spain were not Sepulveda's reasons",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Gin%C3%A9s_de_Sep%C3%BAlveda",
+     "note": "Neither Wikipedia (Valladolid debate) nor Grokipedia lists any of them among his arguments. Vitoria lists the emperor's lordship, discovery and voluntary choice among the unjust titles (Bate, Second Section)."
+    },
+    {
+     "claim": "Context: Las Casas answered that sacrifice was wrong but war must be avoided by every means possible; Vitoria allowed defence of the innocent; Vitoria rejected the emperor's lordship, discovery and free choice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valladolid_debate",
+     "note": "Wikipedia: 'it would be better to avoid war by any means possible'. Bate: title founded 'on the tyranny of those who bear rule' (human sacrifice); 'The Emperor is not the lord of the whole earth'. Minor: 'four reasons' is followed by a list in which cannibalism and sacrifice are joined, but it reads as four."
+    }
+   ]
+  },
+  "9878618f0f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Vitoria accepted the right to travel and trade, and to defend it if refused",
+     "result": "ok",
+     "source": "https://www.constitution.org/victoria/victoria_4.htm",
+     "note": "Third Section, first title 'natural society and fellowship': travel and sojourn 'provided they do no harm to the natives'; 'The Spaniards may lawfully carry on trade among the native Indians'; if refused after persuasion, 'the Spaniards can defend themselves'."
+    },
+    {
+     "claim": "Wrong choices: the pope as lord of the world; discovery; war on those refusing the faith were rejected",
+     "result": "ok",
+     "source": "https://www.constitution.org/victoria/victoria_4.htm",
+     "note": "'The Pope is not civil or temporal lord of the whole world'; discovery gives no title over lands already owned; refusal of the faith 'is not a reason which justifies making war on them'. (He did allow war against those who hinder preaching, which is not the same as refusing the faith.)"
+    },
+    {
+     "claim": "Context: 'natural society and fellowship' the first title; 'from the beginning of the world'; founders of international law",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_de_Vitoria",
+     "note": "Bate numbers it the first title. Wikipedia: called 'father of international law' with Gentili and Grotius."
+    }
+   ]
+  },
+  "090dc0c3cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Las Casas wrote in Latin On the Only Way of Drawing All Peoples to the True Religion, drawn from his missions in Guatemala",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "De unico vocationis modo (Latin); es.wikipedia: 'Del unico modo de atraer a todos los pueblos a la verdadera religion' (1537). Wikipedia: 'based on the missionary principles he had used in Guatemala'."
+    },
+    {
+     "claim": "Key: peaceful preaching that wins understanding, no force",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "Wikipedia: conversion 'must be voluntary and based on knowledge and understanding of the faith'; conversions without understanding invalid. Grokipedia (Valladolid): voluntary conversion through peaceful preaching."
+    },
+    {
+     "claim": "Wrong choices: conquest first (Sepulveda); mass baptism (criticized); demand then war (Requerimiento, 1513)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Requerimiento",
+     "note": "Requerimiento 1513 by Palacios Rubios threatened war and slavery on refusal. Franciscans baptized 'many thousands of Indians in a day' (Wikipedia, Las Casas), the practice his treatise opposed."
+    },
+    {
+     "claim": "Context: written in the 1530s; at Valladolid he cited Augustine and Chrysostom against force",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valladolid_debate",
+     "note": "Wikipedia: Augustine and Chrysostom opposed the use of force to bring others to the faith."
+    }
+   ]
+  },
+  "ab39475e89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Vitoria born at Burgos in Castile; studied at Paris early in the 1500s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Francisco_de_Vitoria",
+     "note": "Born c. 1483 in Burgos (Grokipedia, Wikipedia, es.wikipedia); sent to Paris c. 1508-1509."
+    },
+    {
+     "claim": "Stem: he helped his teacher Peter Crockaert bring out an edition of the Summa",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/school-salamanca/",
+     "note": "SEP: 'he had assisted in the preparation of Crockaert's edition of the Summa theologiae, published in 1515'. (Nys gives 1512 for Crockaert's commentary on the Secunda Secundae, whose printing Vitoria supervised; the stem gives no date.)"
+    },
+    {
+     "claim": "Stem: at Salamanca he made the Summa the base of his lectures in place of Lombard's Sentences",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/school-salamanca/",
+     "note": "SEP: 'contrary to the statutes of the university, he took the Summa theologiae as the basis for his teachings' (elsewhere 'supplemented Peter Lombard's Sentences with the Summa'); es.wikipedia: 'Introdujo la Summa Theologiae ... como el libro de texto basico en teologia'. 'In place of' is a fair grade-level simplification."
+    },
+    {
+     "claim": "Key: Thomas Aquinas; wrong choices Scotus, Ockham, Abelard",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/school-salamanca/",
+     "note": "The Summa theologiae is Aquinas's; Crockaert left nominalism (Ockham's way) for Thomism (Grokipedia)."
+    },
+    {
+     "claim": "Context: natural law as the rational creature's share in the eternal law; ownership not from grace; Waldenses and Wycliffe; chair 1526-1546",
+     "result": "ok",
+     "source": "https://www.constitution.org/victoria/victoria_4.htm",
+     "note": "Bate: 'grace is the title to dominion ... That was the error of the poor folk of Lyons, or Waldenses, and afterwards of John Wycliffe'. Nys and SEP: chair won 7 September 1526; died 12 August 1546. (en.wikipedia alone says elected September 1524; SEP, Nys, Grokipedia, es.wikipedia say 1526.)"
+    }
+   ]
+  },
+  "861db6b27f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: studied at Bologna, came to love Aristotle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Gin%C3%A9s_de_Sep%C3%BAlveda",
+     "note": "Spanish College, Bologna, September 1515; under Pomponazzi he 'developed a lifelong appreciation and expertise for the works of Aristotle'."
+    },
+    {
+     "claim": "Stem: translated Aristotle's Politics into Latin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Gin%C3%A9s_de_Sep%C3%BAlveda",
+     "note": "Grokipedia: 'his Latin translation of Aristotle's Politics (published 1548)', Paris; es.wikipedia: 'traducir su Politica (1548)'."
+    },
+    {
+     "claim": "Stem: never crossed to the Americas; at Valladolid argued natural slavery from the Politics",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Gin%C3%A9s_de_Sep%C3%BAlveda",
+     "note": "Wikipedia: he defended the colonists 'although he had never been to America'. Grokipedia: his core position was Aristotelian natural slavery."
+    },
+    {
+     "claim": "Key Sepulveda; wrong choices Las Casas, Soto, Cano",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Domingo_de_Soto",
+     "note": "None of the three studied at Bologna or translated the Politics; Las Casas lived in the Indies; Soto rejected natural slavery (SEP)."
+    },
+    {
+     "claim": "Context: about 1490-1573, born Pozoblanco near Cordoba; Bologna from 1515; papal court; Charles V's chronicler; Latin Politics 1548; no joint verdict",
+     "result": "ok",
+     "source": "https://es.wikipedia.org/wiki/Juan_Gin%C3%A9s_de_Sep%C3%BAlveda",
+     "note": "es.wikipedia: Pozoblanco 1490 - 17 November 1573; 1515 Bologna; 'En 1535 fue nombrado capellan y cronista por Carlos I'. Grokipedia: papal curia after 1523. Wikipedia (Valladolid): 'The junta never issued a collective decision'."
+    }
+   ]
+  },
+  "742ea548aa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Las Casas once held Indians as forced labourers; bishop of Chiapas in 1544",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bartolom%C3%A9_de_las_Casas",
+     "note": "Grokipedia: 'owned encomiendas granting him control over Indian labor'; appointed December 1543, consecrated 30 March 1544."
+    },
+    {
+     "claim": "Key: absolution refused, even on deathbeds, unless they freed their Indians and gave back what they had taken",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "Pastoral letter of 20 March 1545: 'refused absolution to slave owners and encomenderos even on their death bed', unless 'all their slaves had been set free and their property returned to them'; es.wikipedia: 'que no liberaran a sus indios ni devolvieran lo obtenido de las encomiendas'."
+    },
+    {
+     "claim": "Wrong choices: teaching and gentle treatment (Laws of Burgos 1512); the king's fifth; the tithe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Laws_of_Burgos",
+     "note": "Laws of Burgos, 27 December 1512: teach the faith; 'The Indians are not to be physically or verbally abused'. None was his condition."
+    },
+    {
+     "claim": "Context: manual for confessors kept the rule; crown ordered copies burned in 1548",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "note": "Wikipedia: the Confesionario still refused absolution to unrepentant encomenderos; 'In 1548, the Crown decreed that all copies ... be burnt'."
+    }
+   ]
+  },
+  "a1bd958424": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: no joint verdict; a Dominican pupil of Vitoria wrote a summary of both men's arguments",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/school-salamanca/",
+     "note": "SEP: 'Soto was trusted by all participants in the Junta of Valladolid to summarize the conflicting opinions' of Las Casas and Sepulveda; Wikipedia (Las Casas): 'The judge, Fray Domingo de Soto, summarised the arguments.' Wikipedia (Valladolid): 'The junta never issued a collective decision'."
+    },
+    {
+     "claim": "Key Domingo de Soto; wrong choices Cano, Carranza, Montesinos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Domingo_de_Soto",
+     "note": "Only Soto is credited with the summary. Montesinos died c. 1540, long before."
+    },
+    {
+     "claim": "Context: Soto 1494/1495-1560, born Segovia, Vitoria's pupil at Paris and colleague at Salamanca, rejected natural slavery; Vitoria died 1546; Cano took his chair; dispute printed at Seville 1552",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Domingo_de_Soto",
+     "note": "Grokipedia: born Segovia (1494 or 1495), died 15 November 1560; 'Vitoria had been Soto's teacher in Paris'; colleague at Salamanca; Cano held the prime chair from 1546 to 1552. es.wikipedia works list: 'Aqui se contiene una disputa o controversia' (Seville, 1552)."
+    }
+   ]
+  },
+  "a0fec58884": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation (key): 'Difference of religion is not a cause of just war.'",
+     "result": "ok",
+     "source": "https://www.constitution.org/victoria/victoria_5.htm",
+     "note": "Bate, second relectio (De Iure Belli), section 10, word for word."
+    },
+    {
+     "claim": "Stem: a second lecture at Salamanca in 1539, On the Law of War",
+     "result": "ok",
+     "source": "https://es.wikipedia.org/wiki/Francisco_de_Vitoria",
+     "note": "'De jure belli, curso 1538-39, 19 de junio de 1539'; en.wikipedia: 18 or 19 June 1539."
+    },
+    {
+     "claim": "Wrong choice: Machiavelli, The Prince ch. 14, 'A prince ought to have no other aim or thought ... than war and its rules and discipline.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1232/1232-h/1232-h.htm",
+     "note": "Marriott: 'A prince ought to have no other aim or thought, nor select anything else for his study, than war and its rules and discipline'; the ellipsis is honest. The Prince dated 1513."
+    },
+    {
+     "claim": "Wrong choice: Hobbes, Leviathan ch. 13, 'Force and fraud are in war the two cardinal virtues.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+     "note": "'Force, and Fraud, are in warre the two Cardinall vertues.' (ch. XIII, 'In Such A Warre, Nothing Is Unjust'); modernized spelling only."
+    },
+    {
+     "claim": "Wrong choice: More, Utopia, 'They detest war as a very brutal thing.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2130/2130-h/2130-h.htm",
+     "note": "Book II, 'Of their military discipline' (Burnet's translation)."
+    },
+    {
+     "claim": "Context: religion, empire, glory no causes; only just cause 'a wrong received'",
+     "result": "ok",
+     "source": "https://www.constitution.org/victoria/victoria_5.htm",
+     "note": "Sections 10-13 as stated."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 ok, 0 error, 0 uncertain. The flagged Las Casas line is now sourced to the primary text: Apologetica historia sumaria, chapter 48 ('De como todas las naciones pueden ser reducidas a buena policia'): 'todas las naciones del mundo son hombres, y de todos los hombres y de cada uno dellos es una no mas la difinicion, y esta es que son racionales' (Serrano y Sanz ed., Madrid 1909, read through archive.org full text). The card should cite that chapter rather than Tierney. The 'natural right to liberty' half of the stem rests on Wikipedia citing Tierney (pp. 272-274) and is unquoted paraphrase. en.wikipedia alone dates Vitoria's chair to 1524; SEP, Nys, Grokipedia and es.wikipedia give 1526, as the context does."
+}
