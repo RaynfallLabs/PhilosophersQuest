@@ -359,3 +359,23 @@ shall escape Libitina." The Roman poet's boast that his poems would win him last
   Ficino's complete Latin Plato, "Platonic love" as Ficino's coinage, Ficino's argument for the soul's
   immortality, Pico's concord, the humanists' aim, the Secretum. Pico's Oration is asked once as a line to
   its author (a core fact in philosophy's form, not a near-copy of the history stem).
+
+## Added in the revision (2026-12-08)
+
+F42. QUOTATION (wrong choice). Pascal, Pensees no. 168 (Trotter, Gutenberg #18269): "Diversion.—As men are not able to fight against death, misery, ignorance, they have taken it into their heads, in order to be happy, not to think of them at all." No. 139 (Trotter): the unhappiness of men comes from the fact "that they cannot stay quietly in their own chamber"; the chase "turns away our attention" from death and calamities; a king's attendants "prevent his thinking of self". In plain words: men chase amusements so as not to think about their own state. No unit keys Pascal's diversion.
+   https://www.gutenberg.org/cache/epub/18269/pg18269-images.html
+
+F43. QUOTATION (wrong choice). Lucretius, On the Nature of Things III, near the end (W. E. Leonard, Gutenberg #785): "The man who sickens of his home goes out, / Forth from his splendid halls, and straight—returns"; "He races, driving his Gallic ponies along, / Down to his villa, madly"; "Each human flees himself"; "Sick, sick, and guessing not the cause of ail. / Yet should he see but that, O chiefly then, / Leaving all else, he'd study to divine / The nature of things, since here is in debate / Eternal time and not the single hour, / Mortal's estate in whatsoever remains / After great death." In plain words: men run from themselves because they do not understand nature and death. (philosophy-in-latin keys another Lucretius passage, on the fear of death feeding greed; this is the one wrong choice of its question that echoes a keyed idea.)
+   https://www.gutenberg.org/cache/epub/785/pg785-images.html
+
+F44. QUOTATION (wrong choice). Plato, Phaedrus, Socrates's second speech (Jowett, Gutenberg #1636): "there is also a madness which is a divine gift, and the source of the chiefest blessings granted to men"; "the madness of love is the greatest of heaven's blessings." Jowett's introduction: the madnesses include "poetry or the inspiration of the Muses" and "a fourth kind of madness—that of love." No unit keys the Phaedrus's madness (platos-stories-of-love-and-the-soul keys Diotima and her ladder).
+   https://www.gutenberg.org/cache/epub/1636/pg1636-images.html
+
+F45. The Stoic indifferents (adiaphora). Grokipedia (Adiaphora): for the Stoics, "externals like wealth, health, or reputation possess no intrinsic moral value", only virtue being good, and Stoic practice is "a state of dispassionate equanimity toward adiaphora". In plain words: outward things such as fame are neither good nor bad, to be met with a calm mind. (the-stoics-what-is-up-to-us keys Seneca's "honourable is the only good"; this is the one wrong choice of its question that echoes a keyed idea.) Not what Augustine says in the Secretum (F15).
+   https://grokipedia.com/page/Adiaphora
+
+F46. Monks and books. Grokipedia (Scriptorium): Benedict's rule "emphasized manual labor including copying as a core monastic duty"; monks viewed "transcription as a form of prayerful service"; "Monks in medieval monasteries were the primary preservers of ancient classical literature." So the monk's life of prayer and copying was a real ideal of the age, but not what the humanist teachers aimed to make (F27).
+   https://grokipedia.com/page/Scriptorium
+
+F47. The four judges (the fact-check's correction to "Four Venetians"). Nachod's introduction (The Renaissance Philosophy of Man, pp. 29-31) names Leonardo Dandolo and Zaccaria Contarini (Venetian nobles), Tommaso Talenti (a merchant) and "Guido da Bagnolo of Reggio-Emilia (ca. 1325-70), court physician" to the king of Cyprus. One was not a Venetian by birth, so a stem says "Four men in Venice".
+   https://archive.org/stream/in.ernet.dli.2015.191223/2015.191223.The-Renaissance-Philosophy-Of-Man_djvu.txt
