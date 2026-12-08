@@ -1,0 +1,115 @@
+{
+ "unit": "leibniz",
+ "questions": {
+  "fd67759ed8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "Descartes's choice cuts Meditation VI mid-sentence ('...as a pilot in a vessel, but ... I am besides so intimately conjoined'). With a full stop after 'vessel' it reads as a finished claim, and 'not only' dangles.",
+     "fix": "'I am not only lodged in my body as a pilot in a vessel...'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Locke's 'No man's knowledge here can go beyond his experience' is also a wrong choice in descartes-who-doubted-everything. No unit keys it yet. If locke-and-berkeley keys it, both questions will carry it as their keyed-elsewhere choice.",
+     "fix": "Tell the locke-and-berkeley author to key a different Locke line or check both questions."
+    }
+   ]
+  },
+  "80e90f55fa": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Each acts on the other' is Descartes's interaction. descartes-and-elisabeth keys his dualism and the pineal seat where soul and body act on each other. 'They are really one clock, seen once as thought and once as body' is Spinoza's view; spinoza 4bb304763b keys his one substance, and its context calls thought and extension two ways of seeing it. Neither is keyed as worded here, so the rule holds. Still, a player who studied both units strikes both choices and is left with Malebranche and the key.",
+     "fix": "None needed now. If the spinoza revision keys mind and body as one thing seen two ways, swap this choice."
+    }
+   ]
+  },
+  "6c963af821": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3e1d5589b3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Spinoza also held a strict principle of sufficient reason (Ethics I.11, second proof: 'of everything whatsoever a cause or reason must be assigned'). So the stem's first sentence fits him as well as Leibniz. The quotation alone decides, which is fair and makes Spinoza a live lure, but the context leaves a student who picked Spinoza thinking the principle was Leibniz's alone.",
+     "fix": "Context: add 'Spinoza too held that everything has a cause or reason, but the question of something rather than nothing is Leibniz's.'"
+    }
+   ]
+  },
+  "3f8007f62b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "717ed236f5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Pierre Bayle is a deep cut for 8th grade. The stem's description and the Berlin story carry the question. Voltaire (the common mix-up) stays live, and so does Pascal (faith over proof). A student who knows their era strikes Voltaire and Hume, which is the grade's fact (who wrote when), so this is fair.",
+     "fix": "None needed. The card should teach Bayle's dates and Rotterdam exile."
+    }
+   ]
+  },
+  "a6d3692f74": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem asks for 'a way to settle any dispute between thinkers'. 'A pause in judgment, since every argument meets an equal one' settles nothing: it leaves a dispute open. So the stem strikes it, and three choices stay live. (Keyed elsewhere: the Socratic questioning choice, three-teachers-of-athens 887071d296, only. Hobbes's arbitrator and the sceptics are keyed nowhere.)",
+     "fix": "Change the ask to 'He dreamed of a way to bring any quarrel between thinkers to an end. What was it?' (the sceptic ends a quarrel by withholding judgment, so the choice stays live). Do not swap in Descartes's first rule (keyed by descartes-and-elisabeth 7960570ddb) or Bacon's induction (keyed by francis-bacon 14b6053ae2): with the Socratic choice, either would make two keyed-elsewhere choices."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "'born at Leipzig in 1646' is a bare date and place with no link to the dream. The law, the diplomacy and the letters to Bossuet carry the link.",
+     "fix": "Keep it as when-and-where setting, or tie it: 'born at Leipzig in 1646, two years before the Thirty Years' War ended, ...' (F1), so the churches' quarrel has its setting."
+    }
+   ]
+  },
+  "9e8d5a4e80": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The image says outright that shadows 'enhance' colours and that dissonance 'gives relief to harmony'. The key is the only choice that says evil makes the whole better. Epicurus's detached gods have nothing to do with the image. The Manichaean war of two powers clashes with a harmony that the dissonance serves. Only Spinoza's 'notions formed by comparing' stays live as a misreading of contrast. A student who reads well gets it without knowing Leibniz.",
+     "fix": "Replace the Epicurus choice, and the Manichaean if possible, with real readings of the same image that cannot be struck from it. For example, Heraclitus (DK B102, via Porphyry; keyed by no unit, used only as a wrong choice in platos-cave-and-the-forms): 'Evil is only in people's eyes, for to God all things are good and fair'. Do not use Augustine's privation ('evil is a lack of good, as a shadow is a lack of light'): Leibniz also held evil a privation (Theodicy sec. 20, 29-33), so it would be a second right answer."
+    }
+   ]
+  },
+  "bf11e5de4a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice with a number and a place ('thousands', 'at Hanover'). That makes it the most specific choice.",
+     "fix": "'From the letters and papers he left behind, most of them never printed in his lifetime', or give each rival a like detail."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Pascal's Pensées fate is this question's one keyed-elsewhere choice (pascal-the-thinking-reed 5e88c5fc7b). spinoza 131b059946 uses the same lure in a question of the same shape (how a thinker's work reached print after his death). Two adjacent T4 units repeat both the form and the lure.",
+     "fix": "Keep it here. The spinoza reviser swaps its Pascal choice (see that judge)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "SEP says the student pieces Leibniz together from published essays (journal articles such as the New System, 1695) as well as unpublished works and letters. 'Most of the rest' is fair, but the context skips the essays.",
+     "fix": "Context: '...his journal essays and, above all, about 15,000 letters ...'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered: Leipzig, law and court service (Q7, Q9), the windowless monads (Q1), the mill (Q3), the clocks (Q2), sufficient reason and something rather than nothing (Q4), the best world in his own words (Q5), how the evils fit (Q8), the Theodicy's origin at the Berlin court as an answer to Bayle (Q6), calculemus (Q7), how we know him (Q9). The calculus is rightly left to maths and history. The 1676 visit to Spinoza is in the scope but asked by neither unit (only context mentions it). That is acceptable at 9 questions. Strands: words 3, ideas 3, lives 2, how 1. Each answer is keyed once (Leibniz Q4, Bayle Q6). When and where: Q6 (Berlin around 1700, tied to the Theodicy) and Q7 (Leipzig, law and diplomacy, tied to calculemus). Life facts carry their link in the stem. Lead's points: (1) The best world is keyed as Leibniz's own claim and reasons: Q5 the Theodicy I.8 line, Q8 why the evils fit, Q6 whom it answered. It is never keyed as Candide's target. Q5 uses Candide's own line as a wrong choice (the voltaire unit keys it nowhere). It does not re-ask voltaire 574333313d: knowing the phrase is Leibniz's does not settle Q5, since two choices carry it. (2) descartes-and-elisabeth 4d72fdc048: once Q2 keys the clocks, that question carries exactly ONE keyed-elsewhere choice (the clocks). Its occasionalism choice ('God moves the body each time the soul wills it') is keyed by no unit (Q2 uses it only as a wrong choice). 'Ordinary life, not study' is Descartes's own reply, also unkeyed. It holds. (3) Pope: this unit does not key 'Whatever is, is right'. But Q8's key (some evil can make the whole better) is the idea that the-encyclopedists dffdb5bf47's choice 'its evils part of a greater good' stands for. That is its one keyed-elsewhere choice (Malthus and Lessing are keyed nowhere), so it holds. voltaire d73e43d05b's 'Every evil serves a greater good' is the same idea in Pangloss's form and likewise its one keyed-elsewhere choice (Martin's line and Epicurus's calm pleasure are keyed nowhere). One keyed-elsewhere choice per question here: Q7 Socratic questioning, Q9 Pascal's Pensées; none elsewhere. Stance: neutral on God and evil. Q5, Q6 and Q8 ask what Leibniz held and whom he answered. Bayle's fideism is stated plainly and with respect. No believer's or sceptic's smugness, and no verdict on whether this is the best world. Overlap: history's calculus-committee question is untouched."
+}

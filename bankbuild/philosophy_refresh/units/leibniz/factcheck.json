@@ -1,0 +1,369 @@
+{
+ "unit": "leibniz",
+ "questions": {
+  "fd67759ed8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key quotation: 'The Monads have no windows, through which anything could come in or go out.' Monadology s.7 (Latta), 1714",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta) ; https://en.wikipedia.org/wiki/Monadology",
+     "note": ""
+    },
+    {
+     "claim": "Context: each monad 'a perpetual living mirror of the universe' (s.56)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'I am not only lodged in my body as a pilot in a vessel.' Descartes, Meditation VI (Veitch), 1641",
+     "result": "ok",
+     "source": "https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm",
+     "note": "The sentence's opening words; it goes on 'but ... so intimately conjoined'."
+    },
+    {
+     "claim": "Wrong choice: 'The order and connection of ideas is the same as the order and connection of things.' Spinoza, Ethics II P7 (Elwes)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'No man's knowledge here can go beyond his experience.' Locke, Essay II.i.19, 1690",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/10615/pg10615.txt",
+     "note": ""
+    }
+   ]
+  },
+  "80e90f55fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Context: Second Explanation (1696): two clocks that agree, three ways (mutual influence; a skilful workman who keeps them in accord; clocks made 'with so much art and accuracy as to assure their future harmony')",
+     "result": "ok",
+     "source": "https://archive.org/stream/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt",
+     "note": "Duncan, piece XIV, 'Second Explanation of the New System, 1696'."
+    },
+    {
+     "claim": "Context: influence 'the way of common philosophy'; constant care 'the system of occasional causes'",
+     "result": "ok",
+     "source": "https://archive.org/stream/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt",
+     "note": "'The way of the continual assistance of the creator is that of the system of occasional causes'; 'Thus there remains only my hypothesis; that is, the way of harmony.'"
+    },
+    {
+     "claim": "Context and wrong choice: occasional causes are Nicolas Malebranche's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nicolas_Malebranche",
+     "note": "Malebranche (1638-1715): God the only true cause; Leibniz criticized it as constant miracles. Leibniz's text names the system, not the man; naming Malebranche is standard."
+    },
+    {
+     "claim": "Key: each made so well at the start that it keeps time with the other by itself (pre-established harmony); soul and body follow their own laws yet agree",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+     "note": "Monadology s.78."
+    },
+    {
+     "claim": "Wrong choice/context: Spinoza, mind and body 'one and the same thing' under thought and extension",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": "Ethics III P2 note: 'mind and body are one and the same thing, conceived first under the attribute of thought...'"
+    },
+    {
+     "claim": "Wrong choice: each acts on the other (influence)",
+     "result": "ok",
+     "source": "https://archive.org/stream/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt",
+     "note": "Leibniz's first way, 'mutual influence'; truly not his answer."
+    }
+   ]
+  },
+  "6c963af821": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem and context: the mill, Monadology s.17: a machine 'so constructed as to think, feel, and have perception', 'increased in size, while keeping the same proportions', 'go into it as into a mill', 'find only parts which work one upon another, and never anything by which to explain a perception'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+     "note": ""
+    },
+    {
+     "claim": "Key: no machine of parts pushing one another can explain a perception",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+     "note": "'it is in a simple substance, and not in a compound or in a machine, that perception must be sought for'."
+    },
+    {
+     "claim": "Wrong choice/context: Hobbes, what we sense is in us only motions, 'motion produceth nothing but motion' (Leviathan ch. I, 1651)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice/context: Locke, God may give matter 'fitly disposed' a power to think (Essay IV.iii.6, 1690)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/10616/pg10616.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice/context: La Mettrie, Man a Machine (1747)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Julien_Offray_de_La_Mettrie",
+     "note": "Published anonymously at Leiden in 1747 (printer's date 1748): 'man is a machine'."
+    }
+   ]
+  },
+  "3e1d5589b3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotation: 'the first question which should rightly be asked' is 'Why is there something rather than nothing?' (Principles of Nature and of Grace, 1714, s.7, Duncan)",
+     "result": "ok",
+     "source": "https://archive.org/stream/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt",
+     "note": "Duncan XXXII, s.7 (OCR reads 'he' for 'be')."
+    },
+    {
+     "claim": "Key: Gottfried Leibniz; Spinoza, Descartes, Pascal did not write the line",
+     "result": "ok",
+     "source": "https://archive.org/stream/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt ; https://en.wikiquote.org/wiki/Gottfried_Leibniz",
+     "note": "Spinoza also held a principle that everything has a cause or reason (Ethics I P11), so the stem's first sentence alone might fit him; the quoted question settles it for Leibniz."
+    },
+    {
+     "claim": "Context: 'For nothing is simpler and easier than something'; 'this final reason of things is called God' (s.8)",
+     "result": "ok",
+     "source": "https://archive.org/stream/philosophicalwor00leibuoft/philosophicalwor00leibuoft_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Monadology of the same year names sufficient reason one of two great principles of our reasoning",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+     "note": "Monadology s.31-32."
+    }
+   ]
+  },
+  "3f8007f62b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key quotation: 'If there were not the best among all possible worlds, God would not have produced any.' Theodicy Part I s.8 (Huggard)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm ; https://en.wikiquote.org/wiki/Gottfried_Leibniz",
+     "note": "Huggard: 'if there were not the best (optimum) among all possible worlds, God would not have produced any'; the gloss '(optimum)' is dropped."
+    },
+    {
+     "claim": "Context: 'cannot but have chosen the best' (s.8), Theodicy 1710",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Spinoza, Ethics I P33 'Things could not have been brought into being by God in any manner or in any order different from that which has in fact obtained.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: Leibniz called Spinoza's view a 'blind necessity' (Theodicy s.173)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Pascal, 'Nature has some perfections to show that she is the image of God, and some defects to show that she is only His image.' (Pensees, Trotter)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/18269/18269-h/18269-h.htm",
+     "note": "Found in the Trotter text (the fetch numbered it 579; the fact sheet says 580; the context gives no number)."
+    },
+    {
+     "claim": "Wrong choice: Candide's 'If this is the best of possible worlds, what then are the others?' (Candide ch. 6, 1759)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/19942/19942-h/19942-h.htm ; https://grokipedia.com/page/Candide",
+     "note": "Candide first published 1759."
+    }
+   ]
+  },
+  "717ed236f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Leibniz often a guest at the Berlin court around 1700; Sophie Charlotte the first Queen in Prussia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sophia_Charlotte_of_Hanover ; https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz",
+     "note": "Queen from 1701, died 1 February 1705; her court at Lietzenburg drew Leibniz."
+    },
+    {
+     "claim": "Stem: she talked over with him the writings of Bayle; after the queen's death he gathered his replies into the Theodicy (1710)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm ; https://en.wikipedia.org/wiki/Sophia_Charlotte_of_Hanover",
+     "note": "Theodicy Preface: opinions given 'to this Princess upon divers passages of the admirable Dictionary of M. Bayle'; 'the death of the incomparable Queen was not the least' of the delays; 'finally I have been compelled to gather up my thoughts'."
+    },
+    {
+     "claim": "Stem: the scholar held that reason cannot explain why a good, all-powerful God allows evil, so believers must rest on faith",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pierre_Bayle",
+     "note": "'believers must accept evil's mystery without rational resolution'."
+    },
+    {
+     "claim": "Key: Pierre Bayle; context: 1647-1706, French Protestant in exile in Rotterdam, Dictionary 1697, died four years before the Theodicy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pierre_Bayle",
+     "note": "Born 18 Nov 1647, Huguenot, Rotterdam from 1681, died 28 Dec 1706; Dictionary 1697."
+    },
+    {
+     "claim": "Wrong choices/context: Candide 1759; Hume's Dialogues 1779; Leibniz died 1716; Pascal died 1662",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Candide ; https://grokipedia.com/page/David_Hume ; https://grokipedia.com/page/Blaise_Pascal ; https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+     "note": "All true. Note for the judge, not an error: Pascal's death date alone does not rule him out (dead authors' books can be discussed); what rules him out is that the Theodicy answers Bayle's Dictionary, as its Preface says."
+    }
+   ]
+  },
+  "a6d3692f74": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: born Leipzig 1646",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+     "note": "1 July 1646 (OS 21 June)."
+    },
+    {
+     "claim": "Stem: doctorate in law; turned down a professorship",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz ; https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz ; https://plato.stanford.edu/entries/leibniz/",
+     "note": "Altdorf, November 1666 (Wikipedia, Grokipedia; SEP says 1667); declined the Altdorf post. The stem gives no year, which is right."
+    },
+    {
+     "claim": "Stem: legal adviser, diplomat and counsellor to German princes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz ; https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz",
+     "note": "Mainz, the Paris mission, then the House of Brunswick at Hanover for 40 years."
+    },
+    {
+     "claim": "Stem: wrote to churchmen such as Bossuet, hoping reason could reunite the Catholic and Lutheran churches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+     "note": "'thought that the thoroughgoing application of reason would suffice to heal the breach caused by the Reformation'."
+    },
+    {
+     "claim": "Key and context: a script of exact signs; 'no more need of disputation between two philosophers than between two calculators'; take pencils in hand, sit at the abacus, say 'Let us calculate' (calculemus)",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Gottfried_Leibniz ; https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz ; https://en.wikipedia.org/wiki/Characteristica_universalis",
+     "note": "Lead's check: Latin 'quando orientur controversiae, non magis disputatione opus erit inter duos philosophos, quam inter duos computistas. Sufficiet enim calamos in manus sumere sedereque ad abacos ... calculemus', in De arte characteristica ad perficiendas scientias ratione nitentes (Gerhardt, Philosophische Schriften VII, p. 200), sourced on Wikiquote. A 1706 letter to the Electress Sophia repeats 'let us calculate'. Avoid Wikipedia's 'without further ado, to see who is right' version (tagged dubious)."
+    },
+    {
+     "claim": "Wrong choice/context: Hobbes, the sides set up an arbitrator or judge (Leviathan ch. 5)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+     "note": "'set up for right Reason, the Reason of some Arbitrator, or Judge, to whose sentence they will both stand'."
+    },
+    {
+     "claim": "Wrong choice/context: Socrates questioned people until their answers clashed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Socratic_method",
+     "note": "Keyed by three-teachers-of-athens: the one keyed-elsewhere choice here."
+    },
+    {
+     "claim": "Wrong choice/context: Greek sceptics held back judgment, 'to every argument an equal argument is opposed'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pyrrhonism",
+     "note": "Sextus Empiricus."
+    }
+   ]
+  },
+  "9e8d5a4e80": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotation: 'shadows enhance colours; and even a dissonance in the right place gives relief to harmony' (Theodicy 1710, Part I s.12, Huggard)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: a world with some evil can be better as a whole than a world with none",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm",
+     "note": "s.9: 'the world could have been without sin and without sufferings; but I deny that then it would have been better'."
+    },
+    {
+     "claim": "Context: a little bitterness can please more than sugar",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm",
+     "note": "s.12: 'A little acid, sharpness or bitterness is often more pleasing than sugar'."
+    },
+    {
+     "claim": "Wrong choice/context: Spinoza, good and bad 'merely modes of thinking' formed by comparing things (Ethics IV Preface)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice/context: the Manichaeans' two eternal powers of good and evil",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Manichaeism",
+     "note": "'two co-eternal, unbegotten, and independent principles'."
+    },
+    {
+     "claim": "Wrong choice/context: Epicurus, the blessed gods bring trouble to no one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": "Principal Doctrines 1."
+    }
+   ]
+  },
+  "bf11e5de4a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Theodicy the only full-length book of philosophy printed in his lifetime",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz ; https://plato.stanford.edu/entries/leibniz/",
+     "note": "Wikipedia: two book-length treatises, 'only the Theodicee ... of 1710 was published in his lifetime'; SEP: the New Essays not published until 1765."
+    },
+    {
+     "claim": "Stem: the Monadology appeared only after his death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monadology",
+     "note": "Written 1714; first printed in German 1720."
+    },
+    {
+     "claim": "Key: thousands of letters and papers left at Hanover, many still unprinted",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/leibniz/ ; https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+     "note": "SEP: 'piece together Leibniz's philosophy from his myriad writings'; 'many of Leibniz's writings have not yet been published'."
+    },
+    {
+     "claim": "Context: counsellor at Hanover some forty years, not a professor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz ; https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+     "note": "1676-1716; '40-year association with the House of Brunswick-Luneburg'."
+    },
+    {
+     "claim": "Context: about 15,000 letters to more than a thousand people, more than 40,000 other papers; UNESCO Memory of the World 2007; complete edition begun 1923, still under way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz ; https://grokipedia.com/page/Gottfried_Wilhelm_Leibniz",
+     "note": "Wikipedia (Bodemann's catalogue) and Grokipedia (edition launched 1923, completion mid-21st century)."
+    },
+    {
+     "claim": "Wrong choice/context: Hegel's history lectures printed from his own and students' notes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lectures_on_the_Philosophy_of_History",
+     "note": "Gans, 1837."
+    },
+    {
+     "claim": "Wrong choice/context: Pascal's Pensees from notes family and friends sorted",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blaise_Pascal",
+     "note": "1670 edition; keyed by pascal-the-thinking-reed, the one keyed-elsewhere choice here."
+    },
+    {
+     "claim": "Wrong choice/context: Boswell's Life of Johnson built on journals of Johnson's talk over some twenty years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Life_of_Samuel_Johnson",
+     "note": "Met 16 May 1763; Life 1791; 'the last twenty-two years of Johnson's life'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine questions check out. Lead's items: (1) Calculemus: the Latin and its place are sourced on Wikiquote (De arte characteristica ad perficiendas scientias ratione nitentes, Gerhardt VII 200: '...dicere: calculemus'); Q7's context follows that passage, not Wikipedia's dubious-tagged 'without further ado' version. (2) Spinoza meeting, 1676: Wikipedia and Grokipedia (Spinoza page) say The Hague; Wikipedia says 'several days' (its Spinoza page, three days); SEP gives 18-21 November 1676 but places it in Amsterdam; Grokipedia's Leibniz page says 'briefly'. No leibniz question or context names the city or the length, which is right; keep it so. (3) Law doctorate: Altdorf, November 1666 (Wikipedia, Grokipedia), 1667 in SEP; no question names the year. (4) Every Theodicy (Huggard, Part I ss. 8, 9, 12, 173) and Monadology (Latta, ss. 7, 17, 31-32, 56, 78) quotation matches the primary text, as do the Second Explanation and the Principles of Nature and of Grace (Duncan 1890)."
+}

@@ -1,0 +1,152 @@
+{
+ "unit": "spinoza",
+ "questions": {
+  "aa911f756b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The context gives the Latin as 'Deus, seu Natura'. The Part 4 preface reads 'quod Deum seu Naturam appellamus' (accusative), and the phrase is usually quoted as 'Deus sive Natura' (the form in the proof of Part 4, proposition 4, and the form the unit's scope uses). A student who looks it up will meet 'sive'.",
+     "fix": "Context: 'the Latin reads Deum seu Naturam, usually quoted as Deus sive Natura, God or Nature.'"
+    }
+   ]
+  },
+  "0b4ac4b261": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem promises 'a famous line about death', but Hobbes's line is about the restless desire for power, with death only as its end point. A careful player can set it aside as off-topic, so three choices carry the weight. (The one keyed-elsewhere choice is Montaigne's line: montaigne-what-do-i-know 8f1c77f60d keys the meaning of that essay. Bacon's and Hobbes's lines are keyed by no unit.)",
+     "fix": "Swap Hobbes for a real line of the age that is squarely about death and keyed by no unit, e.g. Pascal, Pensées 210 (Trotter): 'The last act is tragic, however happy all the rest of the play is', and name Pascal in the stem instead of Hobbes. Check pascal-the-thinking-reed does not key it."
+    }
+   ]
+  },
+  "453771f63c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be read off the quotation. The key restates it in its own words ('ignorance of the causes which have disposed them so to wish' becomes 'not knowing what causes our wishes', sharing 'causes' and 'wish'). The quotation plainly calls the feeling of freedom a mistake born of ignorance, and all three wrong choices assert that we are free (self-evidently; when unhindered; by suspending a desire). So the key is the only choice that fits the line. A student who has never heard of Spinoza gets it by reading.",
+     "fix": "Keep the idea but ask for something only a student who knows Spinoza can supply. For example: stem 'Baruch Spinoza held that people think themselves free only because they do not know the causes of what they want. Which example did he give to show it?' Key: 'An infant who believes it wants milk of its own free will' (Ethics III.2 note, F15; or the thrown stone that, if it could think, would believe it moved of its own wish, Letter 58, to be sourced). Wrong choices: other thinkers' real freedom examples, each sourced: Locke's man carried asleep into a locked room who stays there willingly (Essay II.21.10); Hobbes's water that runs down its channel with liberty and necessity at once (Leviathan ch. 21); Hume's prisoner who sees no more hope in the jailer than in the walls (Enquiry VIII). Alternatively keep this quotation and replace all three wrong choices with real misreadings of this same line that cannot be struck from its words."
+    }
+   ]
+  },
+  "beca83f105": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Ethics V.10 note gives a habit-like second-best: frame fixed rules of right living, commit them to memory and apply them constantly, 'so long as we do not possess a perfect knowledge of our emotions'. The habit choice as worded ('doing good acts again and again') is Aristotle's teaching and the key is plainly Spinoza's main road (V.3), so the question stands. The context should not imply that Spinoza had no use for practice at all. (Keyed elsewhere: Aristotle's habit, aristotle-on-living-well c43dfeaa5c, only. Augustine's grace and Descartes's will are keyed by no unit.)",
+     "fix": "Optional context clause: 'Spinoza allowed fixed rules of living as a help until understanding is won, but the cure itself is understanding.'"
+    }
+   ]
+  },
+  "925b10971a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem asks 'and why?', but the key's second half ('each claim proved from those before') restates the form and gives no reason. Each wrong choice gives a purpose ('for readers to think through with him'; 'to try out his judgment'; 'to set readers inquiring').",
+     "fix": "Key: 'Definitions, axioms and proofs, as in Euclid, so each claim stands as sure as a theorem' (III preface: he would treat human actions 'as though I were concerned with lines, planes, and solids', F16)."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "'in rented rooms near Leiden and The Hague' is a bare place detail tied to nothing the question asks, and 'rented' is not in F5.",
+     "fix": "Cut the clause, or tie it: 'living quietly on his lens work near Leiden and The Hague, free of any university'."
+    }
+   ]
+  },
+  "4bb304763b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Substance' appears in the key and in Aristotle's choice but is never taught. The stem says 'two kinds of created thing'.",
+     "fix": "Stem: 'two kinds of created substance, or basic thing: minds, which think ... and bodies ...'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The key carries 'God or Nature', the phrase Q1 (aa911f756b) keys to Spinoza. A player who met Q1 can answer from the slogan without the one-substance idea, so the two questions partly share a fact.",
+     "fix": "Key: 'Only one substance exists, and every thing is a part of it' (the context can still give God or Nature)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Berkeley's 'to be is to be perceived' is the one keyed-elsewhere choice (locke-and-berkeley will key it). Aristotle's choice uses a horse, and so does aristotles-logic-and-nature's keyed answer (8697c78e6e, the form in each living horse). That is a different idea (primary substance, not form in matter), so it is not a second keyed choice. A player may still recognise Aristotle from the horse.",
+     "fix": "Optional: 'Each single thing, such as one man or one ox, is a substance of its own' if the fact sheet's Categories passage allows; otherwise leave it."
+    }
+   ]
+  },
+  "51ba7111d5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem's own setup gives the answer to a student who knows nothing. It says his family fled the Inquisition for the Dutch Republic and that Amsterdam held Portuguese Jews among Christians. So 'a land keeps the peace only when all share their ruler's faith' is contradicted by the city described. 'Peace needs a ruler who judges which teachings may be printed' reads as the very persecution the family fled. 'A people with no religion at all' cannot be what a city full of faiths proved. Only the key fits a refuge from persecution. (Rule check: the cuius regio choice sits near toleration's keyed young-Locke line, 1f1541f7a0. It is the one keyed-elsewhere choice. Hobbes's censor and Bayle's atheists are keyed by no unit.)",
+     "fix": "Cut the refuge clause from this stem (Q8 already teaches the converso past), e.g. 'Baruch Spinoza was born in Amsterdam in 1632 and lived all his life in the Dutch Republic. In a book of 1670 he drew an argument for freedom of belief from his home city. Which argument?' Make all four choices real pro-toleration arguments of the age that could each be drawn from a city: the key (people of every faith live in harmony there, and the city prospers by it, TTP 20); 'Where many sects live side by side, none can grow strong enough to persecute the rest' (Voltaire, Letters on the English VI, or Madison 1788; keyed by no unit); 'Each sect keeps watch over the others' morals' (Jefferson, keyed by toleration d717f56c63, so it would be the one keyed-elsewhere choice; drop the cuius regio choice); and one more real argument keyed by no unit. Check each against TTP 20 so none is also Spinoza's. If no clean set can be sourced, ask a different TTP fact."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Q7 and Q9 (ab1c2e3407) both rest on the last chapter of the Theological-Political Treatise. Q9's stem states that book's argument (in a free state everyone may think what he likes), which all but hands Q7's 'book of 1670' its answer.",
+     "fix": "In the rewrite, key a TTP 20 fact that Q9's stem does not state, or trim Q9's paraphrase of chapter 20 (see Q9)."
+    }
+   ]
+  },
+  "609d6f6d57": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'That God made the world out of nothing at the start of time' is the plain teaching of Genesis, which an 8th grader knows as ordinary belief. It cannot be one of the 'abominable heresies', so only three choices are live. On the lead's question: the 'most likely' framing holds up. The stem hedges, it limits the choices to ideas 'later argued in his books', and the context names the SEP's 'educated guess'. The key is one of the three ideas the SEP lists and the one Grokipedia names first (doubts about the Torah's divine authorship). It is a guess told as a guess, not a guess dressed as a fact.",
+     "fix": "Swap the creation choice for a real disputed view of Spinoza's time and community that his books do not argue, e.g. 'That every Jew, however he sinned, has a share in the world to come' (Isaac Aboab's side of Amsterdam's quarrel of the 1630s, which Morteira fought; source it on Grokipedia or Wikipedia first). Avoid Uriel da Costa's attack on the oral law: the SEP's account of Spinoza's own view of the Law makes it partly true."
+    }
+   ]
+  },
+  "ab1c2e3407": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's two clues, 'did not disturb the established religion' and 'in a free state everyone may think', match the two halves of 'Theological-Political'. The only rival title with either word is 'The Political Treatise'. A student who knows nothing picks the title that names both religion and the state.",
+     "fix": "Drop 'in a free state' from the ask ('...had already argued that every man may think what he likes and say what he thinks?'). Replace 'The Principles of Cartesian Philosophy' with 'The Short Treatise on God, Man and His Well-Being' (F19), so the religion clue fits two titles and the state clue fits two. Alternatively name the condition without the word religion ('so long as he taught nothing to upset the faith of the land')."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Overlaps Q7 (51ba7111d5) on TTP chapter 20; see there.",
+     "fix": "Resolve in Q7's rewrite."
+    }
+   ]
+  },
+  "131b059946": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem strikes two choices. 'He printed it soon after, without his name, under a false city' is contradicted by 'he judged his enemies too strong to risk printing it'. 'His family sorted his loose notes' clashes with 'finished the Ethics' (a finished book, not loose notes), and his family had cut him off in 1656. Only the key and 'handwritten copies until the 1800s' stay live. (Pascal's Pensées fate is the one keyed-elsewhere choice, pascal-the-thinking-reed 5e88c5fc7b.)",
+     "fix": "End the stem at the rumour: 'Baruch Spinoza finished the Ethics about 1675, but a rumour spread that he had a book in press proving that God does not exist. How did the Ethics first reach print?' Move his decision to the context. Swap the Pascal choice for another real fate of a finished, dangerous book of the age, e.g. 'A visitor carried the manuscript abroad, and a foreign printer brought it out' (Galileo's Two New Sciences, smuggled out of Italy and printed by Elzevir at Leiden, 1638; to be sourced). This also ends the repeat with leibniz bf11e5de4a, which uses the same Pascal lure."
+    },
+    {
+     "axis": "stance",
+     "severity": "low",
+     "what": "The rumour ('a book proving that God does not exist') stands unanswered. A reader may take it as what the Ethics says, though Part 1 is titled 'Of God' and argues that God necessarily exists (F14). The stem attributes it as a rumour, so this is polish for symmetry.",
+     "fix": "Context: '...though its first part, Of God, argues that God necessarily exists; critics read it as atheism, admirers as a book drunk with God.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered: Amsterdam birth (Q7), the herem (Q8), lenses and Heidelberg (Q9), the Ethics in Euclid's form (Q5), God or Nature and one substance (Q1, Q6), freedom as ignorance of causes (Q3), freedom by understanding (Q4), the free man (Q2), the Ethics printed after his death (Q10). The lens dust and death at 44 is not asked, which is right (it would be a bare oddity). Strands: words 2, ideas 4, lives 3, how 1. Spinoza is keyed once (Q1). When and where: Q7 and Q8 place him in Amsterdam in the 1600s and Q9 at Heidelberg, each tied to his thought. Q5's 'rented rooms' is the one untied life detail. Lead's points: (1) The herem's 'most likely' holds up (see 609d6f6d57). It is hedged, limited to ideas his books argued, and credited to the SEP's educated guess. Its weak spot is the creation choice. (2) One keyed-elsewhere choice per question, checked against every final.json: Q2 Montaigne's death essay; Q4 Aristotle's habit; Q5 Montaigne's essays as attempts; Q6 Berkeley (when locke-and-berkeley keys him); Q7 the cuius regio choice near toleration's young-Locke key (Hobbes's censor and Bayle's atheists are keyed nowhere); Q10 Pascal's Pensées. Q1, Q3, Q8 and Q9 have none. All pass, and the revisers must keep it so when they swap choices. Shared facts: Q7 and Q9 both rest on TTP chapter 20, and Q1 and Q6 both turn on 'God or Nature'. Cross-unit: toleration d717f56c63 carries 'Men of every faith learn peace by trading side by side' (Voltaire's Royal Exchange). That is the same idea as Q7's present key. If Q7 keeps that key, this becomes toleration's one keyed-elsewhere choice (its Madison and Williams choices are keyed nowhere), so it holds. Stance: neutral throughout. God or Nature, free will and the herem are told as what he held and what his community feared, with the community's reasons given fairly. No verdict and no sneer in either direction. No history, economics or theology question names Spinoza."
+}

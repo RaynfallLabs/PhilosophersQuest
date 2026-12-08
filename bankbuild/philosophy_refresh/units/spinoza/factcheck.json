@@ -1,0 +1,416 @@
+{
+ "unit": "spinoza",
+ "questions": {
+  "aa911f756b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'For the eternal and infinite Being, which we call God or Nature, acts by the same necessity as that whereby it exists.' is Spinoza's, Ethics Part IV Preface (Elwes)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Key: Baruch Spinoza; wrong choices Descartes, Leibniz, Pascal did not write it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: Latin reads 'Deus, seu Natura'",
+     "result": "ok",
+     "source": "https://la.wikisource.org/wiki/Ethica/Pars_quarta_-_De_servitute_humana_seu_de_affectuum_viribus",
+     "note": "True of the Part IV Preface ('cur Deus seu Natura agit'), and SEP places Deus sive Natura there; the quoted sentence itself has the accusative 'quod Deum seu Naturam appellamus'. Fine at this level; optional polish: 'the Latin phrase is Deus seu Natura'."
+    },
+    {
+     "claim": "Context: Ethics printed just after his death in 1677",
+     "result": "ok",
+     "source": "https://archive.org/advancedsearch.php?q=title%3A%28opera+posthuma%29+AND+spinoza (KB copy ned-kbn-all-00004303-001, dated 1677) ; https://en.wikipedia.org/wiki/Ethics_(Spinoza_book) ; https://nl.wikipedia.org/wiki/Opera_Posthuma",
+     "note": "Opera Posthuma title page and KB catalogue: 1677; Wikipedia: 'first published posthumously in 1677'. Ratner says 'about a year after' his death (Feb 1677), so it appeared late 1677; 'just after' is acceptable, never 'in 1678'."
+    },
+    {
+     "claim": "Context: God no maker outside the world but the one infinite substance of which every thing is a part",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/ ; https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": "Ethics I P14, P15; SEP contrasts Spinoza's God with a transcendent creator."
+    },
+    {
+     "claim": "Context: Leibniz met him in 1676",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://grokipedia.com/page/Baruch_Spinoza",
+     "note": "Wikipedia and Grokipedia: Leibniz visited him at The Hague in 1676."
+    },
+    {
+     "claim": "Context: Leibniz objected that such a God would have no freedom to choose",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm",
+     "note": "Theodicy s.173: Spinoza 'appears to have explicitly taught a blind necessity, having denied to the Author of Things understanding and will'."
+    }
+   ]
+  },
+  "0b4ac4b261": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key quotation: 'A free man thinks of death least of all things.' is Ethics IV P67 (Elwes), which continues 'and his wisdom is a meditation not of death but of life.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'The premeditation of death is the premeditation of liberty.' is Montaigne, Essays I.19 (Cotton), 'That to Study Philosophy is to Learn to Die'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3583/pg3583-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'Men fear death, as children fear to go in the dark.' opens Bacon's essay 'Of Death'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'A perpetual and restless desire of power after power, that ceaseth only in death.' is Hobbes, Leviathan ch. XI",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+     "note": "1651 spelling 'perpetuall and restlesse ... onely in Death', modernized."
+    },
+    {
+     "claim": "Context: Montaigne urged the opposite in that essay",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3583/pg3583-images.html",
+     "note": "The essay urges premeditating death; Spinoza's free man thinks of it least."
+    }
+   ]
+  },
+  "453771f63c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotation: 'men think themselves free inasmuch as they are conscious of their volitions and desires, and never even dream, in their ignorance, of the causes which have disposed them so to wish and desire' (Ethics I Appendix, Elwes)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Key: feeling free comes only from not knowing what causes our wishes",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": "Ethics II P35 note: 'Their idea of freedom, therefore, is simply their ignorance of any cause for their actions.'"
+    },
+    {
+     "claim": "Context: an infant believes it wants milk of its own free will (Ethics III P2 note)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": "'Thus an infant believes that of its own free will it desires milk'."
+    },
+    {
+     "claim": "Wrong choice and context: Descartes called the freedom of our will self-evident (Principles I.39)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4391/pg4391.txt",
+     "note": "Heading 'That the liberty of our will is self-evident'."
+    },
+    {
+     "claim": "Wrong choice and context: Hobbes called a man free who is 'not hindered' from doing what he wills (Leviathan ch. XXI)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+     "note": "'is not hindred to doe what he has a will to'."
+    },
+    {
+     "claim": "Wrong choice and context: Locke found 'the source of all liberty' in the power to suspend a desire (Essay II.xxi)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/10615/pg10615.txt",
+     "note": "s.48 in the Gutenberg text (s.47 in modern editions); the context gives no section number."
+    }
+   ]
+  },
+  "beca83f105": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Part IV titled 'Of Human Bondage'; Part V on human freedom",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": "Elwes: IV 'Of Human Bondage, or the Strength of the Emotions'; V 'Of the Power of the Understanding, or of Human Freedom'."
+    },
+    {
+     "claim": "Key: by understanding his passions clearly, so they lose their hold",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": "V P3: 'An emotion, which is a passion, ceases to be a passion, as soon as we form a clear and distinct idea thereof.'"
+    },
+    {
+     "claim": "Wrong choice: the will rightly directed can win full power over the passions (Descartes, rejected in the Part V Preface)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": "V Preface reports Descartes: 'there is no soul so weak, that it cannot, under proper direction, acquire absolute power over its passions', and rejects it."
+    },
+    {
+     "claim": "Wrong choice: goodness by habit (Aristotle)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "NE II.1: 'moral virtue comes about as a result of habit'. Spinoza's V P10 note does advise memorizing rules of life as a stopgap, but that is not virtue by repeated acts and not his road to freedom, so the choice stays wrong."
+    },
+    {
+     "claim": "Wrong choice: freedom by God's grace (Augustine)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Augustine_of_Hippo",
+     "note": "Post-fall will 'enslaved to sin'; grace renews the will."
+    }
+   ]
+  },
+  "925b10971a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: worked through the 1660s and early 1670s in rented rooms near Leiden and The Hague",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baruch_Spinoza ; https://en.wikipedia.org/wiki/Ethics_(Spinoza_book)",
+     "note": "Written 1661-1675; rented rooms at Rijnsburg near Leiden (1661-63), Voorburg near The Hague (1663-70), then The Hague itself (1670-77)."
+    },
+    {
+     "claim": "Key: definitions, axioms and proofs, as in Euclid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ethics_(Spinoza_book) ; https://iep.utm.edu/spinoza/",
+     "note": "Latin title 'Ethica, ordine geometrico demonstrata'; IEP: 'much like Euclid's Elements'."
+    },
+    {
+     "claim": "Wrong choice/context: Descartes asked readers of the Meditations to meditate with him",
+     "result": "ok",
+     "source": "https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm",
+     "note": "Preface to the Reader: 'unless such as are able and willing to meditate with me in earnest'."
+    },
+    {
+     "claim": "Wrong choice/context: Montaigne's Essays as attempts testing his judgment on every subject",
+     "result": "ok",
+     "source": "https://iep.utm.edu/montaigne/",
+     "note": "IEP: essayer = to attempt, to test; 'Judgment is a tool to use on all subjects'."
+    },
+    {
+     "claim": "Wrong choice/context: Bacon held that aphorisms 'do invite men to inquire further'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/5500/pg5500.txt",
+     "note": "Advancement of Learning II.xvii.7."
+    }
+   ]
+  },
+  "4bb304763b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Descartes's two kinds of created thing, minds (thinking, unextended) and bodies (extended, unthinking)",
+     "result": "ok",
+     "source": "https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm",
+     "note": "Meditation VI: 'a thinking and unextended thing' / 'an extended and unthinking thing'."
+    },
+    {
+     "claim": "Stem: Spinoza had written a book explaining Descartes's philosophy",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/",
+     "note": "His exposition of Descartes's Principles (1663), the only work published under his own name."
+    },
+    {
+     "claim": "Key: only one substance, God or Nature; context quotes Ethics I P14 'Besides God no substance can be granted or conceived' and P15 'Whatsoever is, is in God'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3800/pg3800.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice/context: Hobbes, only bodies real ('that which is not Body, is no part of the Universe', Leviathan ch. XLVI)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice/context: Berkeley, only minds and their ideas; to be is to be perceived",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Berkeley",
+     "note": "Keyed by locke-and-berkeley later: the one keyed-elsewhere choice here (lead note 2026-12-08)."
+    },
+    {
+     "claim": "Wrong choice/context: Aristotle, the single man or horse is substance in the truest sense (Categories 5)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Aristotle/categories.1.1.html",
+     "note": ""
+    }
+   ]
+  },
+  "51ba7111d5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: born Amsterdam 1632 into a family of Portuguese Jews whose forebears fled the Inquisition for the Dutch Republic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://grokipedia.com/page/Baruch_Spinoza",
+     "note": "Born 24 November 1632."
+    },
+    {
+     "claim": "Stem: a book of 1670 (the Theological-Political Treatise)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/",
+     "note": "'published anonymously and to great alarm in 1670'."
+    },
+    {
+     "claim": "Key and context quotations: Amsterdam 'reaps the fruit of this freedom in its own great prosperity'; 'men of every nation and religion live together in the greatest harmony' (TTP ch. XX)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/992/pg992.txt",
+     "note": "Both in ch. XX (20.64-65 in Elwes)."
+    },
+    {
+     "claim": "Wrong choice/context: Pierre Bayle later argued a people of atheists could keep the peace",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pierre_Bayle",
+     "note": "Pensees diverses sur la comete (1682): a state of atheists could stay stable."
+    },
+    {
+     "claim": "Wrong choice/context: Peace of Augsburg (1555) made each land follow its prince's faith",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuius_regio,_eius_religio",
+     "note": "Declared 25 September 1555; aimed to end religious war."
+    },
+    {
+     "claim": "Wrong choice/context: Hobbes made the sovereign judge of which doctrines may be taught and printed (Leviathan ch. XVIII)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+     "note": "'to be Judge of what Opinions and Doctrines are averse...' and 'who shall examine the Doctrines of all bookes before they be published'."
+    }
+   ]
+  },
+  "609d6f6d57": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the community, many once living outwardly as Christians, told by the town council to keep strictly to Jewish law; leaders feared scandal that might cost their freedom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://grokipedia.com/page/Herem_(censure)",
+     "note": "Wikipedia: council ordered strict observance; synagogue rules 'lest such activity might disturb the liberty we enjoy'; Grokipedia: feared for the community's 'fragile tolerance'."
+    },
+    {
+     "claim": "Stem: after warnings, herem in 1656 when he was 23",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/ ; https://grokipedia.com/page/Herem_(censure)",
+     "note": "27 July 1656 by the parnasim; 'issued after repeated warnings'; born Nov 1632 so 23."
+    },
+    {
+     "claim": "Stem: the ban forbade anyone to speak with him or read his writings",
+     "result": "ok",
+     "source": "https://iep.utm.edu/spinoza/ ; https://grokipedia.com/page/Herem_(censure)",
+     "note": "Grokipedia: 'No one should speak with him orally or in writing'; IEP: bars 'reading anything he might write'."
+    },
+    {
+     "claim": "Stem: 'abominable heresies' it did not name",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/",
+     "note": "SEP: 'monstrous deeds' and 'abominable heresies', not known for certain."
+    },
+    {
+     "claim": "Key: that the Law of Moses was not given by God word for word",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/",
+     "note": "SEP's educated guess: the Law 'neither literally given by God nor any longer binding on Jews'. (A 1659 report to the Spanish Inquisition is said to record Spinoza and Prado saying the Law was not true; I could not reach a source for it online, so it is not cited.)"
+    },
+    {
+     "claim": "Context: TTP (1670) argued Moses did not write the Pentateuch",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/990/pg990.txt",
+     "note": "Ch. VIII: 'clearer than the sun at noonday that the Pentateuch was not written by Moses'."
+    },
+    {
+     "claim": "Context and wrong choice: Menasseh ben Israel, a rabbi of his own community, defended the passing of souls into new bodies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Menasseh_ben_Israel",
+     "note": "Wikipedia: Amsterdam rabbi, Spinoza his student; Nishmat Hayyim 'a treatise in Hebrew on the Jewish concept of reincarnation of souls'. Spinoza's books teach no such thing."
+    },
+    {
+     "claim": "Wrong choices: Jesus as the Messiah; creation out of nothing (the Ethics denies it)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/ ; https://grokipedia.com/page/Creatio_ex_nihilo",
+     "note": "SEP sets Spinoza's God, from whose nature all things follow necessarily, against the creator 'creating it out of nothing'; Grokipedia: creation from nothing prevails in Orthodox Judaism. Neither is a view his books argue."
+    },
+    {
+     "claim": "Context: Historians can only make an educated guess (SEP); the herem has never been lifted",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/ ; https://grokipedia.com/page/Herem_(censure)",
+     "note": "SEP: 'never rescinded'; Grokipedia: petition declined December 2015, not lifted."
+    }
+   ]
+  },
+  "ab1c2e3407": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: lived on what he earned grinding lenses for microscopes and telescopes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baruch_Spinoza ; https://en.wikipedia.org/wiki/Baruch_Spinoza",
+     "note": "Grokipedia: lens grinding his 'principal means of livelihood'; he also took a small annuity from de Vries (not stated, not needed)."
+    },
+    {
+     "claim": "Stem: the Elector Palatine offered the Heidelberg chair in 1673 with freedom to philosophise so long as he did not disturb the established religion",
+     "result": "ok",
+     "source": "https://archive.org/stream/lifebenedictdes01colegoog/lifebenedictdes01colegoog_djvu.txt ; https://grokipedia.com/page/Baruch_Spinoza",
+     "note": "Colerus prints the letters: Fabritius (Heidelberg, 16 Feb 1673) offered 'a full Liberty of Reasoning' not to be used 'to the prejudice of the Religion established by the Laws'."
+    },
+    {
+     "claim": "Stem: he said no, fearing for that freedom (lead's check of Letters 47 and 48)",
+     "result": "ok",
+     "source": "https://archive.org/stream/lifebenedictdes01colegoog/lifebenedictdes01colegoog_djvu.txt",
+     "note": "Spinoza's reply of 30 March 1673 (Letter 48, Elwes LIV), Latin quoted by Colerus: 'Cogito deinde me nescire quibus limitibus libertas illa Philosophandi intercludi debeat' (I do not know within what limits that freedom must be confined, so as not to seem to disturb the established religion). His other stated reason: teaching young men would hinder his own studies. The stem's 'fearing for that freedom' is fair."
+    },
+    {
+     "claim": "Key: the Theological-Political Treatise; its ch. XX titled 'That in a Free State every man may Think what he Likes, and Say what he Thinks'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/992/pg992.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: TTP printed without his name under a false place of printing; argues freedom to philosophise harms neither piety nor peace",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/ ; https://grokipedia.com/page/Baruch_Spinoza ; https://www.gutenberg.org/cache/epub/992/pg992.txt",
+     "note": "False Hamburg imprint; ch. XX 'without detriment to the public peace'."
+    },
+    {
+     "claim": "Wrong choices/context: Ethics printed only after his death; Political Treatise unfinished in 1677; Principles of Cartesian Philosophy (1663) set out Descartes's ideas",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/spinoza/ ; https://en.wikipedia.org/wiki/Ethics_(Spinoza_book)",
+     "note": "SEP: still at work on the Political Treatise when he died; the Descartes exposition completed 1663."
+    }
+   ]
+  },
+  "131b059946": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: finished the Ethics about 1675",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ethics_(Spinoza_book) ; https://iep.utm.edu/spinoza/",
+     "note": "Written 1661-1675."
+    },
+    {
+     "claim": "Stem: a rumour that he had a book in press proving God does not exist; he judged his enemies too strong to risk printing",
+     "result": "ok",
+     "source": "https://archive.org/stream/chiefworksofbene02spin/chiefworksofbene02spin_djvu.txt ; https://iep.utm.edu/spinoza/",
+     "note": "Spinoza's own letter to Oldenburg of 1675 (Elwes XIX, Letter 68): a rumour that he had 'a book concerning God, wherein I endeavoured to show that there is no God'; theologians complained to the prince and magistrates; 'I determined to put off publishing'. IEP: his enemies had grown in influence."
+    },
+    {
+     "claim": "Key: his friends printed it soon after his death, marked only by his initials (B.D.S. Opera Posthuma)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/spinoza/ ; https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://archive.org/advancedsearch.php?q=title%3A%28opera+posthuma%29+AND+spinoza (KB copy ned-kbn-all-00004303-001, dated 1677)",
+     "note": "IEP: 'appeared in print as B.D.S. Opus Posthuma'; editors Meyer, Schuller, Bouwmeester. Title page dated 1677 (lead's check: 1677, not 1678; Ratner's 'about a year after' his death means late 1677)."
+    },
+    {
+     "claim": "Context: died at The Hague in February 1677; the States of Holland banned the works in 1678",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://en.wikipedia.org/wiki/Ethics_(Spinoza_book) ; https://iep.utm.edu/spinoza/",
+     "note": "Died 21 February 1677; ban June 1678."
+    },
+    {
+     "claim": "Wrong choices/context: TTP without his name under a false city (1670); Short Treatise in manuscript until the 1800s; Pascal's Pensees printed by family and friends in 1670",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baruch_Spinoza ; https://en.wikisource.org/wiki/Author:Baruch_Spinoza ; https://grokipedia.com/page/Blaise_Pascal",
+     "note": "Short Treatise first printed 1862 (unpublished until the 19th century); Pensees 1670, eight years after Pascal's death in 1662."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten questions check out. Lead's items: (1) Heidelberg, 1673: Colerus's Life (1706) prints Fabritius's offer (16 Feb 1673) and Spinoza's reply (30 March 1673); the reply gives two reasons, that teaching would hinder his own philosophy and that he did not know the limits of the promised freedom if he was not to seem to disturb the established religion. Elwes's volume II scan on archive.org breaks off at Letter XXXII and Latin Wikisource's Epistolae omits the letter, so Colerus is the primary text used. (2) The herem (27 July 1656) names no heresy; SEP's 'educated guess' is the record used; a 1659 Inquisition report said to record Spinoza's views could not be sourced online, so it is not cited. (3) The Opera Posthuma title page is dated 1677 (KB copy); it appeared late in 1677, so 'soon after his death' is safe and no question should say 1678. (4) Every Ethics and TTP quotation matches Elwes on Gutenberg. Small polish, not an error: Q1's context says the Latin 'reads Deus, seu Natura'; the quoted sentence has 'Deum seu Naturam', and 'Deus seu Natura' itself comes a few lines later in the same preface."
+}
