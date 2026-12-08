@@ -1,0 +1,481 @@
+{
+ "unit": "epicurus-and-the-cynics",
+ "questions": {
+  "9b85b43106": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem quotation 'Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not' is Epicurus, Letter to Menoeceus 125 (Hicks)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/menoec.html",
+     "note": ""
+    },
+    {
+     "claim": "Key Epicurus (341-270 BC), so about 2,300 years ago",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/epicurus/",
+     "note": ""
+    },
+    {
+     "claim": "Context: Epicurus wrote the letter 'in Athens'",
+     "result": "uncertain",
+     "source": "https://plato.stanford.edu/entries/epicurus/",
+     "note": "No source found gives the place or date of the Letter to Menoeceus, and Menoeceus himself is otherwise unknown. It was probably written in his Athens years, but that is an inference. Fix: 'Epicurus, who taught in Athens, wrote it in his Letter to Menoeceus about 2,300 years ago'."
+    },
+    {
+     "claim": "Wrong choice Zeno of Citium founded the rival Stoic school; did not write the line",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Heraclitus taught that everything is always changing; did not write the line",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Empedocles: 'Before now I was born a boy and a maid, a bush and a bird, and a dumb fish leaping out of the sea' (DL 8.77, Hicks)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII",
+     "note": ""
+    }
+   ]
+  },
+  "3003cebbc8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Epicurus taught that everything is made of atoms moving through empty space (inherited from Democritus)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/epicurus/",
+     "note": ""
+    },
+    {
+     "claim": "Key and context quotation: Principal Doctrines 11, 'we should have had no need to study natural science' were it not for alarms at celestial phenomena and the misgiving about death; PD 12 'impossible to banish fear ... if a person did not know the nature of the whole universe'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/princdoc.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the gods do not interest themselves in human affairs; at death the soul atoms scatter and lose sensation",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/epicurus/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'feed the desire to know, which all people have by nature' is Aristotle, Metaphysics I.1 'ALL men by nature desire to know' (Ross)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'order our own minds by the steady courses of the heavens' is Plato, Timaeus 47b-c (Jowett): sight given 'that we might behold the courses of intelligence in the heaven, and apply them to the courses of our own intelligence'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/timaeus.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Democritus ... said he would rather find one true cause than be given the kingdom of Persia'",
+     "result": "error",
+     "source": "https://www.tertullian.org/fathers/eusebius_pe_14_book14.htm",
+     "note": "This is a reported saying, not Democritus's own words: Dionysius of Alexandria, quoted by Eusebius (Preparation for the Gospel 14.27), says 'Democritus himself, as the story goes, used to say that he would rather discover one single law of causation' than receive the kingdom of Persia. The context states it as plain fact. Fix: 'Democritus, whose atoms Epicurus took up, is reported to have said he would rather find one true cause than be given the kingdom of Persia'."
+    }
+   ]
+  },
+  "7eafeb8b0c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Philodemus of Gadara (c. 110-35 BC), Epicurean philosopher, about two hundred years after Epicurus (d. 270 BC)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philodemus",
+     "note": ""
+    },
+    {
+     "claim": "Stem and key quotation: the four-part cure (tetrapharmakos) as Philodemus records it (PHerc. 1005, 5.9-14), Hutchinson's translation: 'Don't fear god, / Don't worry about death; / What is good is easy to get, / What is terrible is easy to endure'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetrapharmakos",
+     "note": "The stem rightly calls it a summary Philodemus recorded, not Epicurus's own words (the name cannot be traced back further than Cicero and Philodemus)."
+    },
+    {
+     "claim": "Named after a doctor's ointment of four ingredients: the tetrapharmakon was a medical compound of wax, tallow (fat), pitch and resin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetrapharmacum",
+     "note": "Celsus (De Medicina 5.19.9) calls it a plaster of wax, pitch, resin and suet; 'ointment' is a fair grade-level word for this salve-like preparation."
+    },
+    {
+     "claim": "Context: the four lines sum up Principal Doctrines 1-4 (the gods untroubled, death nothing to us, the limit of pleasure, extreme pain short; PD 4 'pain, if extreme, is present a short time')",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/princdoc.html",
+     "note": "'What the body needs is easily found' is a fair gloss of PD 3 (pleasure's limit is the removal of pain), which Wikipedia names as the third line's basis."
+    },
+    {
+     "claim": "Context: the papyrus buried at Herculaneum by Vesuvius in AD 79 and found in the 1700s (first encountered 1752)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philodemus",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Some things are in our control and others not' is Epictetus, Enchiridion 1 (Carter)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epictetus/epicench.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'No evil can happen to a good man, either in life or after death' is Socrates, Plato's Apology 41d (Jowett)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Life is short, and Art long; the crisis fleeting; experience perilous' is Hippocrates, Aphorisms 1.1 (Adams)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Hippocrates/aphorisms.1.i.html",
+     "note": ""
+    }
+   ]
+  },
+  "e5a1efe0b9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Principal Doctrines 5 (Hicks): 'It is impossible to live a pleasant life without living wisely and well and justly, and it is impossible to live wisely and well and justly without living pleasantly'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/princdoc.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: his pleasure was a calm mind, not feasting (Letter to Menoeceus: 'we do not mean the pleasures of the prodigal or the pleasures of sensuality'; 'the absence of pain in the body and of trouble in the soul')",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/menoec.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'epicure' now means a person who takes particular pleasure in fine food and drink",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/epicure",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'power to satisfy every desire to the full' is Callicles in Plato's Gorgias 491e-492a: let desires 'wax to the uttermost, and not to chastise them'",
+     "result": "ok",
+     "source": "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-gorgias-2.asp?pg=18",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'enjoying each pleasure of the moment as it comes' is Aristippus of Cyrene (immediate bodily pleasure the highest good)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aristippus",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'glory that makes one's name live forever' is Achilles's imperishable glory (kleos aphthiton, Iliad 9.413)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kleos",
+     "note": ""
+    }
+   ]
+  },
+  "95aaae3703": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Epicurus born 341 BC and raised among the Athenian settlers on Samos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": "SEP: raised in Samos, where the Athenians were given parcels of land."
+    },
+    {
+     "claim": "DL 10.1 (Hicks): 'Upon the death of Alexander of Macedon and the expulsion of the Athenian settlers from Samos by Perdiccas, Epicurus left Athens to join his father in Colophon'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": "The family went to Colophon; Epicurus joined them from Athens, where he was doing military service. 'His family moved to Colophon' is accurate."
+    },
+    {
+     "claim": "DL 10.10: 'He spent all his life in Greece, notwithstanding the calamities which had befallen her in that age'; 'he did not even enter public life'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": ""
+    },
+    {
+     "claim": "DL 10.10-11: 'Friends indeed came to him from all parts and lived with him in his garden'; his slaves were members of the School (Mys); the Garden admitted women (Leontion) and slaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": ""
+    },
+    {
+     "claim": "Key: seek safety in a quiet life away from politics: PD 14 'the security of a quiet private life withdrawn from the multitude'; DL 10.119 'Nor will he take part in politics'; 'live unknown' (lathe biosas) credited to him",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/princdoc.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'take part in politics, if nothing hinders it' is the Stoics, DL 7.121 (Hicks): 'the wise man will take part in politics, if nothing hinders him'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Let philosophers be kings, or kings philosophers' is Plato, Republic V 473c-d (Jowett): 'Until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/republic.6.v.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'count a man who shuns public duties as useless' is Pericles's Funeral Oration, Thucydides 2.40 (Crawley): 'regarding him who takes no part in these duties not as unambitious but as useless'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.2.second.html",
+     "note": "The speech is Thucydides's rendering of Pericles; 'Pericles told the Athenians' is the usual way to cite it."
+    }
+   ]
+  },
+  "01d0c110ee": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotation 'Nature's wealth at once has its bounds and is easy to procure; but the wealth of vain fancies recedes to an infinite distance' is Principal Doctrines 15 (Hicks)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/princdoc.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: true needs few and simple, empty wants never end; context: natural necessary desires (food, shelter) easy to satisfy, vain and empty desires (wealth, power, fame) never filled",
+     "result": "ok",
+     "source": "https://iep.utm.edu/epicur/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'wealth is only a tool, useful for something beyond itself' is Aristotle, Nicomachean Ethics I.5 (Ross): wealth 'is merely useful and for the sake of something else'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'From goodness come wealth and every other good thing' is Socrates, Apology 30b (Jowett): 'from virtue come money and every other good of man'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Riches are neither good nor bad; only goodness is good' is the Stoics' view (virtue the only good; wealth and health 'neither good nor bad')",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": ""
+    }
+   ]
+  },
+  "70a4e18f33": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Antisthenes a follower of Socrates; DL 6.2 'thus he inaugurated the Cynic way of life'; DL 6.13 he conversed in the gymnasium of Cynosarges 'at no great distance from the gates'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": "The stem rightly says 'Diogenes Laertius says', since scholars debate whether he founded Cynicism (Grokipedia)."
+    },
+    {
+     "claim": "Cynosarges a gymnasium just outside the walls of Athens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cynosarges",
+     "note": ""
+    },
+    {
+     "claim": "Key: virtue sufficient for happiness; DL 6.11 (Hicks) 'virtue to be sufficient in itself to ensure happiness, since it needed nothing else except the strength of a Socrates'; the wise man self-sufficing",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": "'with the strength of will to live by it' is a fair gloss of 'the strength of a Socrates'."
+    },
+    {
+     "claim": "Wrong choice 'freedom from pain in the body and worry in the mind' is Epicurus's goal (Letter to Menoeceus 131)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/menoec.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'good character, with friends and some wealth besides' is Aristotle, NE I.8: happiness 'needs the external goods as well'; 'we use friends and riches and political power as instruments'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'power to persuade others and to rule them': Gorgias in Plato's Gorgias 452d: the greatest good gives 'to individuals the power of ruling over others'; context: Gorgias was Antisthenes's first teacher (DL 6.1 'he became a pupil of Gorgias the rhetorician')",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/gorgias.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Diogenes and Crates lived out his teaching in Athens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antisthenes",
+     "note": ""
+    }
+   ]
+  },
+  "15a72898e0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "DL 6.1 (Hicks): Antisthenes 'was an Athenian. It was said, however, that he was not of pure Attic blood'; his mother supposed a Thracian; reply 'The mother of the gods too is a Phrygian'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": "DL hedges ('was supposed to have been a Thracian'); Grokipedia states it plainly, so the stem's plain statement is acceptable."
+    },
+    {
+     "claim": "Stem quotation: Athenian pride in being sprung from the soil did not make them 'any better born than snails or wingless locusts' (DL 6.1); 'nobility belongs to none other than the virtuous' (DL 6.11)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": ""
+    },
+    {
+     "claim": "Context: born in Athens about 445 BC to an Athenian father and a Thracian mother",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antisthenes",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Cynosarges a gymnasium used by men of mixed Athenian and foreign birth",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Themistocles*.html",
+     "note": "Plutarch, Themistocles 1: Cynosarges, 'a place outside the gates', 'a gymnasium of Heracles', frequented by those of foreign mothers; Wikipedia: meant for nothoi."
+    },
+    {
+     "claim": "Wrong choice Aristippus from Cyrene in North Africa, made pleasure the good",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aristippus",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Xenophon (born c. 430 BC at Erchia, Attica, of an equestrian Athenian family) and Plato (born in Athens to an aristocratic family) had no Thracian mother",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xenophon",
+     "note": "Plato: https://grokipedia.com/page/Plato"
+    }
+   ]
+  },
+  "81a533c806": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Crates (c. 365-285 BC) of a rich Theban family; Alexander sacked Thebes in 335 BC, in Crates's adulthood (about thirty)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crates_of_Thebes",
+     "note": ""
+    },
+    {
+     "claim": "He gave his fortune away to live as a Cynic (DL 6.87: after seeing Telephus in a tragedy he 'collected about 200 talents, distributed that sum among his fellow-citizens')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": "DL also gives a variant (left with a banker for his sons); the main telling supports the stem."
+    },
+    {
+     "claim": "Stem tells as plain fact that 'when Alexander later asked whether he would like Thebes rebuilt, Crates said no'",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": "This is an anecdote from Diogenes Laertius 6.93 ('When Alexander inquired whether he would like his native city to be rebuilt, his answer was, Why should it be? Perhaps another Alexander will destroy it again'), retold by Lucian; like Diogenes and Alexander it is a Cynic story of uncertain truth (Grokipedia: 'anecdotal traditions whose historical accuracy varies'). The context says 'Diogenes Laertius tells the story', but the stem tells it as history. Fix: 'and, the story goes, when Alexander later asked whether he would like Thebes rebuilt, Crates said no.'"
+    },
+    {
+     "claim": "Key: 'Perhaps another Alexander will destroy it again' (DL 6.93)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'He was a citizen of the world, not of one city' (given in the context to Diogenes of Sinope, DL 6.63 'I am a citizen of the world')",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": "Defensible as Crates's own answer: in the very next sentence of DL 6.93 Crates declares 'Ignominy and Poverty' his country and himself 'a fellow-citizen of Diogenes', and DL 6.98 quotes Crates's verse 'Not one tower hath my country nor one roof, / But wide as the whole earth its citadel'. A student who knows Crates could pick it. Fix: replace with a reason Crates never gave, e.g. 'The gods had willed that Thebes should fall' or 'He would not take a gift from the man who burned it'."
+    },
+    {
+     "claim": "Wrong choice 'A city is walled best by brave men, not bricks' is Lycurgus as Plutarch reports him (Lycurgus 19.4: 'A city will be well fortified which is surrounded by brave men and not by bricks', given by letter)",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Lycurgus*.html",
+     "note": "The context's 'Plutarch reports' rightly frames it; Plutarch himself says belief and scepticism about these letters are alike difficult."
+    },
+    {
+     "claim": "Wrong choice 'Its people would not agree to share goods equally': context says 'Plato refused to write laws for the new city of Megalopolis when its founders would not accept equal shares of property'",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III",
+     "note": "The choice itself is fine, but the context tells a reported story as fact: DL 3.23 gives it on the word of Pamphila ('Pamphila in the twenty-fifth book of her Memorabilia says ...'). Fix: 'Plato is said to have refused to write laws for the new city of Megalopolis ...'."
+    },
+    {
+     "claim": "Context: Crates called his true country poverty and ill repute, 'which Fortune could never take captive' (DL 6.93, Hicks: 'Ignominy and Poverty he declared to be his country, which Fortune could never take captive')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": ""
+    }
+   ]
+  },
+  "8e3d446c49": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotation: Theodorus's verse 'Is this she / Who quitting woof and warp and comb and loom?' and Hipparchia's reply 'do you suppose that I have been ill advised about myself, if instead of wasting further time upon the loom I spent it in education?' (DL 6.97-98, Hicks), at the banquet given by Lysimachus",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": ""
+    },
+    {
+     "claim": "Theodorus known as the Atheist; the line is from a play (Euripides, Bacchae)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hipparchia_of_Maroneia",
+     "note": ""
+    },
+    {
+     "claim": "Key Hipparchia of Maroneia in Thrace, born c. 350 BC; married Crates against her parents' wishes; 'adopting the same dress, went about with her husband' (DL 6.97); the only woman with her own entry among the philosophers in DL's Lives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hipparchia_of_Maroneia",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Theano: traditionally the wife and pupil of Pythagoras (6th century BC, Croton); no exchange with Theodorus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Theano_(philosopher)",
+     "note": "DL 8.42 records the alternative that she was Brontinus's wife and Pythagoras's pupil; 'remembered as' covers the tradition."
+    },
+    {
+     "claim": "Wrong choice Arete of Cyrene: daughter of Aristippus, taught philosophy to her son ('Mother-taught'); no such exchange",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arete_of_Cyrene",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Leontion: pupil in Epicurus's Garden who wrote a reply to Theophrastus, head of Aristotle's school (Cicero, De Natura Deorum 1.93; Pliny); no such exchange",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leontion",
+     "note": ""
+    }
+   ]
+  },
+  "77d7d78229": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotation 'There is a city Pera in the midst of wine-dark vapour, / Fair, fruitful, passing squalid, owning nought' is Crates's poem in DL 6.85 (Hicks); it goes on 'Into which sails nor fool nor parasite / Nor glutton ... But thyme it bears, garlic, and figs and loaves'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": ""
+    },
+    {
+     "claim": "The poem parodies Homer's description of Crete (Odyssey 19.172-74); 'pera' is the beggar's wallet every Cynic carried",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crates_of_Thebes",
+     "note": ""
+    },
+    {
+     "claim": "Context: Crates called the 'Door-opener' because people received him gladly into their homes (DL 6.86)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crates_of_Thebes",
+     "note": ""
+    },
+    {
+     "claim": "Context: Diogenes of Sinope was Crates's teacher, Antisthenes taught before them both, Hipparchia was his wife; none of them wrote the Pera lines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crates_of_Thebes",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 11 checked against the primary texts (Epicurus's Letter to Menoeceus and Principal Doctrines, Hicks; Diogenes Laertius Books III, VI, VII, VIII, X, Hicks; Plato, Aristotle, Thucydides, Hippocrates, Epictetus at classics.mit.edu; Plutarch at LacusCurtius) and SEP/IEP/Grokipedia/Wikipedia. Errors: 3003cebbc8 (context tells Democritus's 'one cause rather than the kingdom of Persia' as his own words; Eusebius's source says 'as the story goes'); 81a533c806 (the Alexander-Thebes exchange told as fact in the stem; the 'citizen of the world' wrong choice is defensible for Crates himself, DL 6.93 and 6.98; the Megalopolis story told as fact in the context). Uncertain: 9b85b43106 (the context's 'in Athens' for the Letter to Menoeceus is unsourced)."
+}

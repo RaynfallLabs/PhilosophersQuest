@@ -1,0 +1,132 @@
+{
+ "unit": "famous-greek-puzzles",
+ "questions": {
+  "4f74debb8d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The priesthood of Apollo at Delphi is a bare oddity here: nothing in the question ties it to the paired Lives or to the ship (the Greek-under-Rome link carries the lives strand on its own). 'A Greek philosopher' also fits Pausanias, a geographer, only loosely.",
+     "fix": "Drop the Delphi clause, e.g. 'A Greek writer of Chaeronea lived under Roman rule about 1,900 years ago. To show that great virtue belonged to Greeks and Romans alike, he paired ...'"
+    }
+   ]
+  },
+  "a6302ff41c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Restatement: the stem's quotation describes the old timbers taken out and new ones put in their places, and the key ('when its parts are changed') just names that in other words. A student who has never heard of Theseus's ship can match the planks to 'parts are changed'; the Zeno choice has no hook in the stem at all.",
+     "fix": "Keep the planks out of the stem so the student must know the story: 'Plutarch wrote that the Athenians kept the ship in which Theseus came home from Crete for hundreds of years, and that it became a standing example in a long argument among philosophers. What question did it raise for them?' Move the timbers quotation into the context. Keep the four choices."
+    }
+   ]
+  },
+  "fc2ee899cb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "heraclitus-and-parmenides (final) already prints this same Plato scene in a stem, 'came to Athens with his student Zeno', so a player who met it is handed this key; the 'of Elea' epithet also matches Parmenides's city, which that unit teaches.",
+     "fix": "Accept, or drop the place epithets from the four choices (Zeno, Heraclitus, Protagoras, Gorgias) so the city does not echo Parmenides's Elea."
+    }
+   ]
+  },
+  "e6bd38abf3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'That seeing a runner pass is proof enough that motion is real' is Diogenes's reply to Zeno, the opposite of the argument's own conclusion: no one could think an argument that the runner can never overtake was meant to prove it. Only three choices are live.",
+     "fix": "Replace it with another real moral reading of a race or road, e.g. Hesiod's long, steep path to goodness with sweat set before it (Works and Days 289-292; add to facts.md), as 'That the road to any goal is long, and only toil wins it'. Keep Aesop's and Heraclitus's choices."
+    }
+   ]
+  },
+  "b86081c113": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem asks for one of Zeno's 'arguments', and the key is the only choice shaped like an argument ('If ... therefore'); the river, the portion of everything and the well are sayings. The key also stands out by register (Aristotle's technical prose, with an ellipsis that cuts its middle premise and leaves it hard for a 6th grader to read).",
+     "fix": "Make the four reported lines alike in shape, or the key a plain reported line: e.g. key Zeno as Diogenes Laertius reports him (9.72), 'That which moves moves neither in the place where it is nor in that where it is not' (add to facts.md), against Anaxagoras's 'How can hair come from what is not hair, or flesh from what is not flesh?' (Burnet fr. 10), Empedocles's 'it cannot be that aught can arise from what in no way is' (Burnet fr. 12) and Heraclitus's river (the one keyed-elsewhere line)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The well line is already a wrong choice in three final units (aristotle-who-studied-everything, elements-and-atoms, heraclitus-and-parmenides) and the 'portion of everything' line in two (thales-the-first-philosopher, aristotles-logic-and-nature), so a player learns they are never the answer; 'Nous' is also left untaught in the choice.",
+     "fix": "Use fresh real lines (the fix above does)."
+    }
+   ]
+  },
+  "3d5cbd5d55": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Each time he reaches where the finish was, it has moved a little farther on' is no one's real argument (a finish line does not move), so it reads as made up; it is meant as the Achilles mix-up.",
+     "fix": "Word it as the real Achilles: 'Each time he reaches where a runner ahead of him was, that runner has moved on'."
+    }
+   ]
+  },
+  "c1cbccd768": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "29cd65d0ac": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "'came from Miletus' is a bare place, and the school's history (Euclides, Socrates, Parmenides, the Eristics) is long for a minor figure and does no work in picking the puzzle; a 6th grader may also read 'Euclides' as Euclid the geometer.",
+     "fix": "Trim to the link: 'Eubulides taught at Megara, near Athens, in the 300s BC, in a school so fond of argument that its members were nicknamed the Eristics, from a Greek word meaning eager for strife. Which puzzle is credited to him?'"
+    }
+   ]
+  },
+  "547b4640e0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Restatement: the stem already gives the premise 'adding one more grain never turns what is not a heap into a heap', and the key ('No one can say at which single grain or hair they start to fit') says it again; 'They can be fixed exactly by counting' is contradicted by that same premise, so a student who knows nothing of the puzzle reasons to the key.",
+     "fix": "State the puzzle without its second premise, so the student must know what it shows: 'An old Greek puzzle, the heap, starts from one grain of sand, which is not a heap, and adds grains one at a time. A twin puzzle pulls hairs from a man's head one at a time. What do the two puzzles show about words such as \"heap\" and \"bald\"?' The counting choice then becomes live; keep the other three."
+    },
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Two questions on one fact: the stem's 'Eubulides's heap' prints the key of 29cd65d0ac (which puzzle is credited to Eubulides), so whichever a player meets first answers the other.",
+     "fix": "Drop Eubulides's name from this stem (the rewrite above does)."
+    }
+   ]
+  },
+  "7366962f56": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The quoted wording 'A man says that he is lying. Is what he says true or false?' is a modern summary (Wikipedia, 'reportedly asked'), not a line from an ancient text; 'as later writers report it' is honest, but the quotation marks suggest an ancient wording. 'Credited with it' also leaves a little room for Epimenides, after whom the puzzle is sometimes named.",
+     "fix": "Use Cicero's report (Academica II.95, F29) or drop the quotation marks: 'A puzzle from ancient Greece asks about a man who says that he is lying: is what he says true or false? ... Which thinker is usually credited with first posing it?'"
+    }
+   ]
+  },
+  "78c297d1b9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer is worked out from the stem: anyone who reads 'This sentence is false' and thinks for a moment sees the loop, and the key is the only choice that speaks of the sentence at all. The wrong choices (the boy who cried wolf, two sides to every question, truth in a well) are general sayings that do not answer 'why has it troubled logicians', so none is live.",
+     "fix": "Make all four choices claims about the sentence, each a real reading: key 'If it is true, then it is false; and if it is false, then it is true'; 'It is simply false, as a liar's words are, so it fools only careless hearers' (the Cretan's line, which can simply be false, F30); 'It is true for one hearer and false for another, so no one can settle it' (Protagoras's measure, Theaetetus 152a; add to facts.md); 'No one can say at which single word it starts to be false' (the heap's pattern). If the loop still reads as self-evident, replace the question with another fact from the sheet (Plutarch's own worry about fable and history, F9, or the Sceptics' use of the heap against the Stoics, F26)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage is complete (the ship and its teller, Zeno and Parmenides, the Achilles, the arrow, the dichotomy, Aristotle as the source, the heap, the liar) and each key is distinct (Plutarch, Zeno, Aristotle, Eubulides once each). When and where: Plutarch under Rome (4f74debb8d) and Eubulides at Megara (29cd65d0ac), both tied to the work; Zeno's Elea and age only in contexts, which is enough. Two pairs need care: the heap's author is keyed in 29cd65d0ac and printed in 547b4640e0's stem (fix there), and the Liar's meaning question (78c297d1b9) tests nothing its own stem does not give. Zeno's anti-motion purpose is the point of e6bd38abf3 and also the only way to tell the key in b86081c113; fixing b86081c113's choices keeps the two distinct. Retire the well line and Anaxagoras's 'portion of everything' as decoys: they are now in four and three units."
+}

@@ -186,3 +186,26 @@ F52. (a) Empedocles's Love and Strife confused with Heraclitus's war and strife 
 ## Overlap with the other banks (bankbuild.philosophy_refresh.overlap)
 
 History asks two: the meaning of "atomos" (T4, keyed "Uncuttable") and the last word of B9 (T5, keyed "the void"). Theology (T4) keys Abdera as the city Heracles founded. This unit asks no near-copy: it keys the atom IDEA as Democritus's answer among his rivals' answers (the core fact, in attribution form, with "uncuttable" set against Anaxagoras's endless divisibility), asks what B9 MEANS (quoting only its first half, so the history key is not reprinted), and otherwise keys facts no other bank asks: Empedocles's Love and Strife line, his four roots against the rival accounts of birth and death, the Etna legend, his survival of the fit, Anaxagoras's line on Mind, his trial over the sun, his answer about why he was born, Leucippus as the first atomist, and the laughing philosopher.
+
+## Added in the revision (2026-12-07)
+
+F53. Where Empedocles's boast stands. Diogenes Laertius 8.62 (Hicks) gives the lines "My friends, who dwell in the great city sloping down to yellow Acragas" ... "I go about among you an immortal god, no more a mortal"; DL 8.54 says that Empedocles begins his *Purifications* with the same opening line (Fordham, Burnet fr. 112: "I go about among you an immortal god"). So: he opened one of his poems by greeting his fellow citizens and calling himself an immortal god. The Etna legend (F27) was told of this boast: he leapt "to confirm the report that he had become a god".
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII ; https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp
+
+F54. REPORTED. Heraclitus: "He was nobody's pupil, but he declared that he "inquired of himself," and learned everything from himself" (Diogenes Laertius 9.5, Hicks). In plain words: he claimed he had learned all he knew by searching into himself. A wrong choice for Empedocles's boast; keyed by no unit (heraclitus-and-parmenides uses it only in a stem).
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX
+
+F55. GORGIAS of Leontini in Sicily, by Satyrus's report "his [Empedocles's] pupil" (Diogenes Laertius 8.58). Plato, *Gorgias* 447c-448a (Jowett): Callicles says Gorgias "was saying only just now, that any one in my house might put any question to him, and that he would answer", and Gorgias adds that "many years have elapsed since any one has asked me a new one." In plain words: he claimed he could answer any question anyone put to him. A wrong choice for Empedocles's boast; socrates-and-the-sophists keys Gorgias by name, but not this claim.
+   https://classics.mit.edu/Plato/gorgias.html ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII
+
+F56. SOCRATES THE GADFLY. Plato, *Apology* 30e (Jowett): Socrates calls himself "a sort of gadfly, given to the state by the God", the state being "a great and noble steed" that needs stirring; "I am that gadfly which God has given the state". In plain words: the god had given him to his city as a gadfly to a horse. Keyed by no unit; a wrong choice for Empedocles's boast.
+   https://classics.mit.edu/Plato/apology.html
+
+F57. QUOTATION. Heraclitus, fragment 126 (Burnet, Wikisource): "And they pray to these images, as if one were to talk with a man's house, knowing not what gods or heroes are." In plain words: praying to statues of the gods is like talking to a house. Keyed by no unit; a wrong choice in the Anaxagoras trial question, replacing "the sun is new every day", so that only one choice is about the sun.
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos
+
+F58. Diogenes Laertius 10.13 (Hicks): "Both Epicurus and Hermarchus deny the very existence of Leucippus the philosopher"; some, among them Apollodorus the Epicurean, say he "is said to have been the teacher of Democritus." No reason for the denial is given. Used in the Leucippus context in place of a "so little survives that..." link the sources do not make.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F59. What B9 means, in Grokipedia's words: sweet, bitter, hot, cold and colour "exist only by human convention (nomos)", arising "from interactions between atomic structures and our sense organs, rather than inhering in the objective world". In plain words: sweetness, heat and colour arise in our senses, not in the things. (The key is worded so that it does not copy the history bank's T5 stem on the same fragment.)
+   https://grokipedia.com/page/Democritus

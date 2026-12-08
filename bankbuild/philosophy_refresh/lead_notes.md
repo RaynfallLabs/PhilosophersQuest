@@ -22,3 +22,4 @@ Rulings the lead passes to every later research and judge brief.
 - **Protagoras's fee** (the first to charge for teaching) is a wrong choice in thales-the-first-philosopher (8442bf645b); socrates-and-the-sophists may teach it in its card but must not KEY it.
 - **Emile's first line** ('God makes all things good; man meddles with them and they become evil') is a wrong choice in locke-jefferson-and-the-declaration and in the T5 pilot; rousseaus-other-books may teach it in its card but must not KEY it.
 - **Montaigne's tower library** is a wrong choice in descartes-who-doubted-everything; montaigne-what-do-i-know may teach the tower in its card and use it in a stem, but must not KEY it.
+- **Socrates's divine sign (daimonion)** is a wrong choice in elements-and-atoms (03dd079687); how-the-ancients-reached-us may teach it in its card but must not KEY it.

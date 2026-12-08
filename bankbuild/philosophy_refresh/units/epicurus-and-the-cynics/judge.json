@@ -1,0 +1,106 @@
+{
+ "unit": "epicurus-and-the-cynics",
+ "questions": {
+  "9b85b43106": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Same frame and nearly the same choice set as philosophers-on-friendship's Epicurus question ('One Greek philosopher wrote ... Who was he?' with Epicurus, Zeno of Citium, Heraclitus); 'a letter to a friend' calls Menoeceus a friend, which no source says, and the context's 'in Athens' is an inference.",
+     "fix": "'One Greek philosopher wrote, in a letter about how to live, ...'; swap Heraclitus for another thinker of the age (e.g. Aristippus of Cyrene); context: 'Epicurus, who taught in Athens, wrote it in his Letter to Menoeceus ...'."
+    }
+   ]
+  },
+  "3003cebbc8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "stance",
+     "severity": "low",
+     "what": "The context says, in the narrator's voice, that knowing nature 'shows that the heavens are not run by angry gods and that the soul's atoms scatter at death, so no punishment waits beyond it': a claim on an open question (the afterlife) stated flat, against the bank's symmetric voice.",
+     "fix": "Attribute it: '... for in his view knowing nature shows that the heavens are not run by angry gods, and that the soul's atoms scatter at death, so no punishment waits beyond it.'"
+    }
+   ]
+  },
+  "7eafeb8b0c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The Hippocrates line is cut ('... experience perilous.' drops 'and decision difficult') but ends with a full stop as if whole; 'No evil can happen to a good man' is already a wrong choice in aristotle-on-living-well.",
+     "fix": "End it 'Life is short, and Art long; the crisis fleeting; experience perilous, and decision difficult.' (or mark the cut); consider a fresher real line for the Socrates choice."
+    }
+   ]
+  },
+  "e5a1efe0b9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "95aaae3703": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "01d0c110ee": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'procure' and 'recedes to an infinite distance' are hard words for a 6th grader, and once the quotation is parsed the key follows it clause by clause; the wrong choices hold because they share 'wealth', so the meaning form is acceptable.",
+     "fix": "Optionally gloss in the stem: '... is easy to procure (to get); but the wealth of vain fancies recedes to an infinite distance (never comes within reach).'"
+    }
+   ]
+  },
+  "70a4e18f33": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'enough, all by itself' sits awkwardly against the Aristotle choice 'Good character, with friends and some wealth besides', which the wording half rules out (though the key also adds 'with the strength of will').",
+     "fix": "Ask 'What did Antisthenes hold that a happy life needs?' and keep 'by itself' for the context."
+    }
+   ]
+  },
+  "15a72898e0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Diogenes Laertius (6.1) gives 'The mother of the gods too is a Phrygian' as his answer to the taunt; the snails and locusts remark is a separate jibe at Athenian pride, not his reply to it.",
+     "fix": "'... was taunted in Athens because his mother was a Thracian. He mocked the Athenians' pride in being sprung from their own soil, saying it made them no \"better born than snails or wingless locusts,\" and he taught that nobility belongs to none but the virtuous. Who was he?'"
+    }
+   ]
+  },
+  "81a533c806": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key's 'tear it down again' echoes the stem's 'Alexander the Great destroyed his city', so it is the natural guess; the 'citizen of the world' lure keeps it fair.",
+     "fix": "Optionally soften the echo: '... and was a grown man when Thebes was laid in ruins by Alexander the Great.'"
+    }
+   ]
+  },
+  "8e3d446c49": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "77d7d78229": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'made fun of Homer's lines' overstates a parody: Crates borrowed Homer's opening on Crete for his own praise of the beggar's bag.",
+     "fix": "'One Cynic turned Homer's lines about the island of Crete into verses that begin: ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Passes. Keys distinct (Epicurus, Antisthenes, Hipparchia, Crates once each); words 4, ideas 4, lives 3; when and where tied to the thought for Epicurus (Samos and Colophon after Alexander's death, then the Garden, 95aaae3703) and Crates (Thebes razed, 81a533c806). The scope's plain living and the Garden's women and slaves appear in stems and contexts only, which is enough; 'epicure' stays in a context, as the history bank keys it. Nothing re-keys the Stoics pilot's 'absence of pain' line or philosophers-on-friendship's Epicurus facts. Small priming: 7eafeb8b0c's stem ('Don't fear god, don't worry about death') points at 3003cebbc8's key, and 70a4e18f33 and 15a72898e0 both print 'a follower of Socrates', which diogenes-the-dog keys as Antisthenes's teacher; acceptable, but vary if convenient."
+}

@@ -1,0 +1,113 @@
+{
+ "unit": "confucius-teachings",
+ "questions": {
+  "721e3b4209": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation and key: 'The mind of the superior man is conversant with righteousness; the mind of the mean man is conversant with gain.' (Confucius, Analects 4.16, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Exact Legge wording, Book IV ch. 16."},
+    {"claim": "Context: the superior man is the junzi or gentleman; the 'mean' man the xiaoren, the petty man after gain", "result": "ok", "source": "https://en.wikipedia.org/wiki/Junzi", "note": "Junzi contrasted with xiaoren, a petty person who 'pursues immediate personal gain'."},
+    {"claim": "Wrong choice Laozi: taught the Way; not this line", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Laozi's Tao Teh King renounces benevolence and righteousness (ch. 19); he never sets the superior man's righteousness against the mean man's gain."},
+    {"claim": "Wrong choice Mozi: judged doctrines by their benefit to the people", "result": "ok", "source": "https://iep.utm.edu/mozi/", "note": "IEP: 'good consequences for the world is the operational criterion by which the Mohists evaluate various doctrines'. Not the author of 4.16."},
+    {"claim": "Wrong choice Han Feizi: order by reward and punishment (the 'two handles')", "result": "ok", "source": "https://plato.stanford.edu/entries/chinese-legalism/", "note": "SEP: rewards and punishments the 'two major levers of rule'; Han Fei died 233 BC. Not the author of 4.16."}
+   ]
+  },
+  "bfb512d0ce": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'If they be led by virtue, and uniformity sought to be given them by the rules of propriety, they will have the sense of shame' (Analects 2.3, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Exact Legge words; the choice stops at 'shame' where Legge goes on 'and moreover will become good' (a clean cut, meaning intact). The context's summary of the whole of 2.3 (laws and punishments: avoid punishment, no shame) matches."},
+    {"claim": "Wrong choice: 'Therefore the sage, in the exercise of his government, empties their minds, fills their bellies, weakens their wills, and strengthens their bones.' (Laozi, ch. 3, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Exact Legge wording, ch. 3."},
+    {"claim": "Wrong choice: 'The people are the most important element in a nation; the spirits of the land and grain are the next; the sovereign is the lightest.' (Mencius 7B14, Legge)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14", "note": "Exact Legge wording (Tsin Sin II, ch. 14)."},
+    {"claim": "Wrong choice: 'To prevent wrongdoing and stop transgressions, nothing is better than making punishments heavy.' (Book of Lord Shang 17.3, tr. Pines); context: from the school of the Qin minister Shang Yang", "result": "ok", "source": "https://plato.stanford.edu/entries/chinese-legalism/", "note": "SEP quotes it from ch. 17.3; the book is heterogeneous, some chapters by Shang Yang, others by his followers, so 'from the school of' is right."}
+   ]
+  },
+  "fd846c7c87": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old P'ang.' (Analects 7.1, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Exact Legge wording, Book VII ch. 1."},
+    {"claim": "Wrong choice: 'I understand words. I am skilful in nourishing my vast, flowing passion-nature.' (Mencius 2A2, Legge)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03", "note": "Exact Legge wording, Gong Sun Chou I."},
+    {"claim": "Wrong choice: 'My words are very easy to know, and very easy to practise; but there is no one in the world who is able to know and able to practise them.' (Laozi, ch. 70, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Exact Legge wording, ch. 70."},
+    {"claim": "Wrong choice: 'I alone am different from other men, but I value the nursing-mother (the Tao).' (Laozi, ch. 20, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Exact Legge wording, ch. 20."},
+    {"claim": "Context: he passed on the wisdom of the ancients, above all the ways of the early Zhou kings", "result": "ok", "source": "https://grokipedia.com/page/Confucius", "note": "Grokipedia: he aimed 'to restore the ethical order of the ancient Zhou dynasty'; Analects 3.14 'I follow Chau'."}
+   ]
+  },
+  "7132b65987": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Yan Hui was the student Confucius loved best", "result": "ok", "source": "https://grokipedia.com/page/Yan_Hui", "note": "'preeminent disciple', 'the master's favored pupil', whom Confucius 'repeatedly extols' as his most virtuous student."},
+    {"claim": "Key and context: ren is 'To subdue one's self and return to propriety'; the steps: look not, listen not, speak not, make no movement 'contrary to propriety' (Analects 12.1, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "All four steps verified verbatim in Book XII ch. 1."},
+    {"claim": "Context: the three wise monkeys are often traced to this answer", "result": "ok", "source": "https://grokipedia.com/page/Three_wise_monkeys", "note": "Grokipedia links the maxim to the Analects but calls direct Chinese precursors 'unverified'; earliest carvings at Nikko, 1634-36. 'Often traced' is the right hedge."},
+    {"claim": "Wrong choice: bright colours and loud music dull the senses (Laozi, ch. 12)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Legge: 'Colour's five hues from th' eyes their sight will take'; 'Music's five notes the ears as deaf can make'."},
+    {"claim": "Wrong choice: what does not benefit the common people (Mozi)", "result": "ok", "source": "https://iep.utm.edu/mozi/", "note": "IEP: music and refinements 'bring no benefit to the common people'."},
+    {"claim": "Wrong choice: guard one's own body from harm (Yang Zhu)", "result": "ok", "source": "https://grokipedia.com/page/Yang_Zhu", "note": "Wei wo, 'for oneself': bodily integrity and self-preservation, avoiding harm to oneself; c. 440-360 BC."}
+   ]
+  },
+  "c7f564bd80": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Lin Fang asked what was the first thing to attend to in ceremonies; Confucius praised the question ('A great question indeed!')", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Analects 3.4, Legge."},
+    {"claim": "Key and context quotation: 'In festive ceremonies, it is better to be sparing than extravagant. In the ceremonies of mourning, it is better that there be deep sorrow than a minute attention to observances.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Exact Legge wording; the key's 'true feeling, like sorrow at a funeral, matters more than exact steps' is a true plain rendering."},
+    {"claim": "Wrong choices: exact steps by the old books; rich gifts and costly offerings", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Both are what 3.4 sets below sincere feeling and sparing over extravagant."},
+    {"claim": "Wrong choice and context: propriety 'the attenuated form of leal-heartedness and good faith, and is also the commencement of disorder' (Laozi, ch. 38, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Verified verbatim."},
+    {"claim": "Context: it was the Confucians of a later day whom Mozi blamed for costly burials", "result": "ok", "source": "https://plato.stanford.edu/entries/mohism/", "note": "SEP: the Mohists opposed 'extravagant funerals and prolonged mourning', customs 'promoted by the Ru and others'; Mozi fl. about 430 BC, after Confucius."}
+   ]
+  },
+  "bb343fc989": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: Zilu asked what Confucius would do first if the ruler of Wei put him in charge of the government", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Legge 13.3: 'The ruler of Wei has been waiting for you, in order with you to administer the government. What will you consider the first thing to be done?' The stem paraphrases fairly."},
+    {"claim": "Key and context quotation: 'What is necessary is to rectify names'; Zilu: 'You are wide of the mark!'; 'If names be not correct, language is not in accordance with the truth of things', and affairs cannot be carried on to success", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "All verified verbatim in Book XIII ch. 3."},
+    {"claim": "Context: in 13.3 he explained 'so a ruler must truly act as a ruler and a father as a father'", "result": "error", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Analects 13.3 says nothing of rulers and fathers; its explanation ends 'What the superior man requires, is just that in his words there may be nothing incorrect.' The ruler-and-father line is 12.11, to Duke Jing of Qi: 'There is government, when the prince is prince, and the minister is minister; when the father is father, and the son is son.' Fix: end the 13.3 summary at 'nothing can be carried on to success', and if the ruler-and-father idea is kept, mark it as said elsewhere ('and elsewhere he said a ruler must be a ruler and a father a father')."},
+    {"claim": "Wrong choices: heavy punishments; a people kept to farming and war (Shang Yang in Qin)", "result": "ok", "source": "https://plato.stanford.edu/entries/chinese-legalism/", "note": "SEP: Book of Lord Shang 17.3 'nothing is better than making punishments heavy'; 'directing the entire population to two essential occupations: agriculture and warfare'; Shang Yang 'orchestrated the rise of the state of Qin'."},
+    {"claim": "Wrong choice: doing away with laws and clever learning so people grow simple (Laozi)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Ch. 19: 'If we could renounce our sageness and discard our wisdom, it would be better for the people a hundredfold'; ch. 57: 'the more display there is of legislation, the more thieves and robbers there are'."}
+   ]
+  },
+  "5fcea7fd5f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the five relationships are ruler-subject, father-son, husband-wife, elder-younger brother, friend-friend", "result": "ok", "source": "https://en.wikipedia.org/wiki/Confucianism", "note": "'The Five Bonds are: ruler to ruled, father to son, husband to wife, elder brother to younger brother, friend to friend.' Grokipedia (Confucius) gives the same list."},
+    {"claim": "Context: Mencius 3A4 gives a virtue for each: affection, righteousness, attention to separate functions, a proper order between old and young, fidelity between friends", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter05", "note": "Legge, Teng Wen Gong I: 'between father and son, there should be affection; between sovereign and minister, righteousness;' 'between husband and wife, attention to their separate functions; between old and young, a proper order;' then fidelity between friends."},
+    {"claim": "Context: friendship is the only one of the five between equals", "result": "ok", "source": "https://en.wikipedia.org/wiki/Confucianism", "note": "In the 'friend to friend relationship ... mutual equal respect is emphasised instead' of the senior-junior duties of the other four."},
+    {"claim": "Wrong choices: teacher and student, master and servant, neighbour and neighbour are not among the five", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter05", "note": "None appears in Mencius's list or the standard Five Bonds."}
+   ]
+  },
+  "0d057fc650": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Chen Kang, a disciple of Confucius, asked Boyu (Kong Li, Confucius's only son) whether he had heard lessons different from the others; Boyu recalled two questions, on the Odes and the rules of propriety", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kong_Li", "note": "Wikipedia: 'Confucius' disciple Chen Gang (also called Chen Ziqin)'; Kong Li the only son. Legge 16.13: 'Ch'an K'ang asked Po-yu'."},
+    {"claim": "Key: 'If you do not learn the rules of Propriety, your character cannot be established.' (16.13, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Exact Legge wording."},
+    {"claim": "Wrong choice: not fit to converse with (that was the Odes)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "'If you do not learn the Odes, you will not be fit to converse with.'"},
+    {"claim": "Wrong choice and context: knowing other men goes with knowing the force of words (Analects 20.3)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "'Without knowing the force of words, it is impossible to know men.'"},
+    {"claim": "Context: Chen Kang went away pleased to learn that a gentleman keeps a distance from his own son", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "'I have also heard that the superior man maintains a distant reserve towards his son.'"}
+   ]
+  },
+  "3c54d9ccf1": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "About 2,500 years ago (551-479 BC); the Zhou kings' power eroded and the states warred; in Lu three noble families ruled in place of the duke", "result": "ok", "source": "https://grokipedia.com/page/Confucius", "note": "Grokipedia: 'c. 551 BCE ... c. 479 BCE'; Zhou authority 'eroded amid rising regional powers'; the Ji, Meng and Shu clans 'had supplanted ducal authority'. Wikipedia: three aristocratic families held Lu's great offices."},
+    {"claim": "Key: bringing back the rites and order of the early Zhou", "result": "ok", "source": "https://grokipedia.com/page/Confucius", "note": "'to restore the ethical order of the ancient Zhou dynasty'; Analects 3.14 'I follow Chau' (verified in Legge)."},
+    {"claim": "Context: the Duke of Zhou, about 500 years before Confucius, set the Zhou rites in order and was his model", "result": "ok", "source": "https://grokipedia.com/page/Duke_of_Zhou", "note": "Regent after King Wu died about 1043 BC; tradition credits him with systematizing ritual and music; 'Confucius revered the Duke of Zhou'."},
+    {"claim": "Context: the head of the Ji family used the king's dance of eight rows, and Confucius was angered (3.1)", "result": "ok", "source": "https://zh.wikipedia.org/wiki/八佾", "note": "Legge 3.1: 'the head of the Chi family, who had eight rows of pantomimes in his area, If he can bear to do this, what may he not bear to do?'; Chinese Wikipedia: by the Zhou rites '天子八佾，諸侯六，卿大夫四，士二', eight rows for the Son of Heaven."},
+    {"claim": "Wrong choices: strict laws (Shang Yang, Han Feizi), simple ways without ceremonies (Laozi), each one for himself, not a hair for the world (Yang Zhu)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13", "note": "Mencius 7A26 (Legge): 'The principle of the philosopher Yang was \"Each one for himself.\" Though he might have benefited the whole kingdom by plucking out a single hair, he would not have done it.' Legalists: SEP chinese-legalism; Laozi ch. 19, 38 (Legge)."}
+   ]
+  },
+  "dcc47e9524": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key and context quotation: on his return from court he said, 'Has any man been hurt?' He did not ask about the horses (Analects Book X, ch. 12, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Legge: 'The stable being burned down, when he was at court, on his return he said, \"Has any man been hurt?\" He did not ask about the horses.' Wikipedia (Confucius) gives Waley's version (X.11) and reads it as his humanism."},
+    {"claim": "Stem: 'The stables at Confucius's house burned down'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Confucius", "note": "The Analects says only 'the stable' (厩焚); neither Legge, Waley (as quoted by Wikipedia) nor Grokipedia says whose stable it was, and the old commentators differ (some read his household stable, the Kongzi Jiayu tradition a state stable). Fix: 'The stables burned down one day while Confucius was away at court. When he came back, what did he ask about the fire?'"},
+    {"claim": "Wrong choice and context: harming no living creature at all was Mahavira's teaching (ahimsa)", "result": "ok", "source": "https://grokipedia.com/page/Ahimsa_in_Jainism", "note": "'the complete avoidance of harm to all living beings through thought, word, and deed', the first of the five great vows; Mahavira c. 599-527 BC."},
+    {"claim": "Wrong choices: cost of the fire; punishing whoever started it", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "He asked only whether any man was hurt."}
+   ]
+  },
+  "a9ebc4d0c2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Confucius was born into the shi, a class between the aristocracy and the common people; the shi had martial duties", "result": "ok", "source": "https://grokipedia.com/page/Confucius", "note": "Grokipedia: 'the shi (lower nobility) with martial responsibilities but without high rank or wealth'; Wikipedia: 'born into the class of shi, between the aristocracy and the common people'."},
+    {"claim": "Junzi literally 'son of a lord', before Confucius a man of noble birth", "result": "ok", "source": "https://en.wikipedia.org/wiki/Junzi", "note": "'son of a lord' or 'ruler's son'; before Confucius it marked aristocratic birth (Zhou nobility). Wikipedia (Confucianism) agrees."},
+    {"claim": "Key: Confucius made the junzi a matter of character, open to anyone who would improve himself by learning", "result": "ok", "source": "https://en.wikipedia.org/wiki/Junzi", "note": "Confucius shifted the term from birth to character; anyone willing to improve could reach it, regardless of rank."},
+    {"claim": "Wrong choices: high post at court; courage in battle; leaving courts to live simply in the hills (the hermits)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "None is what makes a junzi in his teaching; in 18.6 he answers the recluses that 'It is impossible to associate with birds and beasts', choosing to stay among men and serve."}
+   ]
+  }
+ },
+ "unit_notes": "WebSearch was unavailable (the turn's allowance was spent); all checks were made with WebFetch on Legge's Analects and Tao Teh King (Project Gutenberg), Legge's Mencius (Wikisource), SEP, IEP, Grokipedia and Wikipedia. ctext.org and the Chinese Wikisource commentaries could not be read, so whose stable burned (dcc47e9524) stays unsourced; the simple fix drops 'at Confucius's house'. One error, in a context only: bb343fc989 credits 13.3 with the ruler-and-father line of 12.11."
+}

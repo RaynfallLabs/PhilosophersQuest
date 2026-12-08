@@ -151,3 +151,17 @@ F42. (a) Heraclitus and Parmenides swapped: Heraclitus is change and flow; Parme
 ## Overlap with the other banks (overlap_heraclitus-and-parmenides.txt)
 
 History asks only Raphael's School of Athens (Heraclitus painted with Michelangelo's face, T4); theology asks Aratus's line quoted by Paul (T3). Neither is touched here: this unit keys the river line to Heraclitus, his fire, war, Logos and "much learning", and Parmenides's names line, sphere, two lessons, reason above the senses and "nothing comes into being".
+
+## Added in the revision (2026-12-07)
+
+F43. ANAXAGORAS of Clazomenae ("500–428 BCE", SEP), a younger man than Heraclitus. Fragment 11 (Burnet, Wikisource "Fragments of Anaxagoras"): "In everything there is a portion of everything except Nous"; SEP gives B11 as "In everything there is a share of everything". In plain words: the world is a mixture in which everything holds a share of everything. Keyed by no unit (elements-and-atoms and thales-the-first-philosopher use it only as a wrong choice); a wrong choice in the fire question, replacing Parmenides's light and night, which sat too close to Heraclitus's own opposites.
+   https://en.wikisource.org/wiki/Fragments_of_Anaxagoras ; https://plato.stanford.edu/entries/anaxagoras/
+
+F44. EMPEDOCLES, fragment 17 (Burnet, Fordham Ancient History Sourcebook): "I shall tell thee a twofold tale. At one time it grew to be one only out of many;". Only the clause "At one time it grew to be one only out of many" is used, as a wrong choice for Parmenides's sphere: it is from a poem and speaks of "one", but of a one that GREW out of many, which Parmenides denied (F27). Another part of fragment 17 (Love and Strife) is keyed by elements-and-atoms, so this is the one keyed-elsewhere line in its question. It replaces Xenophanes's fragment 26, which has a near-twin in Parmenides's own fragment 8 ("it rests in the self-same place, abiding in itself").
+   https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp
+
+F45. HESIOD'S THEOGONY (Grokipedia): "a systematic account of the origins of the universe and the successive generations of gods"; "Verily at the first, Chaos came to be"; Gaia (Earth) "the ever-sure foundation for the deathless gods"; "The Titanomachy's climax solidifies Zeus's supremacy, establishing him as the unchallenged king of the gods". The poem opens "invoking the Muses of Mount Helicon, who inspire Hesiod's song", and tells of "a personal encounter with the Muses while tending sheep on Helicon". In plain words: a poem in which goddesses, the Muses, taught a young shepherd how the gods were born from Chaos and Earth and how Zeus came to rule them. Keyed by no unit; a wrong choice for the two lessons of Parmenides's goddess, replacing the anger of Achilles.
+   https://grokipedia.com/page/Theogony
+
+F46. HOW TO READ THE RIVER FRAGMENT (B12). SEP: a river "remains what it is by changing what it contains"; "It is that some things stay the same only by changing"; Heraclitus holds that flux is "a necessary condition of constancy, at least in some cases" (SEP also notes a second reading). In plain words: the river stays the same river while its waters are always changing. Used only in a context, in place of a gloss that read Plato's "everything is always changing" into the fragment.
+   https://plato.stanford.edu/entries/heraclitus/

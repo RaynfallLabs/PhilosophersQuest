@@ -31,7 +31,12 @@ RULES = f"""## Hard rules
 - Never override LOCALAPPDATA, APPDATA, USERPROFILE or HOME. Do not run pytest. Do not touch git.
 - Python is `{PY}` with the environment variables PYTHON_MANAGER_AUTOMATIC_INSTALL=false and
   PYTHONIOENCODING=utf-8 (use it wherever a spec says `py` or `python`).
-- Read the web with WebSearch and WebFetch only: no downloads to disk, no installs.
+- Read the web with WebSearch and WebFetch only: no downloads to disk, no installs. If WebSearch is
+  unavailable or its allowance runs out, keep going with WebFetch on direct URLs: Grokipedia
+  https://grokipedia.com/page/<Title_With_Underscores>, the Stanford Encyclopedia
+  https://plato.stanford.edu/entries/<name>/, the IEP https://iep.utm.edu/<name>/, Wikipedia
+  https://en.wikipedia.org/wiki/<Title>, Perseus, Project Gutenberg and Wikisource. Never key a fact
+  you could not source; say so in your final message.
 - They/them is only plural: every individual is he, she or it, in everything you write.
 """
 STANCE = """## This is a STANCE unit (config `framing`, moral_vision 3.10)

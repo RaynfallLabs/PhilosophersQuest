@@ -1,0 +1,88 @@
+{
+ "unit": "the-first-questioners-of-ionia",
+ "questions": {
+  "4c4b93e2d6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "47c1588b4d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8f4f087192": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice a modern 6th grader already believes true in part (the earth hangs in space, held up by nothing); the three wrong choices are all plainly false today, so a student who knows nothing of Anaximander leans to 'Nothing at all'. The 'sits at the centre' half keeps it from being a giveaway.",
+     "fix": "Optional: let the context say plainly that Anaximander still put the earth at the centre of everything, which is not the modern picture, so the player learns that the key is his idea and not modern astronomy; the choices can stay."
+    }
+   ]
+  },
+  "9a411087de": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices are myths (Deucalion's stones, Prometheus shaping men), set against a stem that shows Anaximander reasoning from how animals feed their young. The T1 unit thales-the-first-philosopher keys that the first philosophers looked 'for the causes of things in nature, not in myths', so a player who has met T1 discards both myth choices at once and is left choosing between the fish and Empedocles's limbs. Prometheus in particular is a name every 6th grader knows as myth.",
+     "fix": "Replace the Prometheus choice (and ideally the stones) with real natural answers of the age: 'They grew out of earth and water, as all things that grow do' (Xenophanes, fragment 29, already F31; fragment 33 'we all are born of earth and water') and, if sourced and added to facts.md, Anaxagoras's view that the first animals arose from moisture, heat and earth (Diogenes Laertius 2.9): 'They rose out of warm, wet earth, already able to fend for themselves'. Keep Empedocles's limbs and the fish key."
+    }
+   ]
+  },
+  "ab5fea6d56": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8b41b0ec18": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only two choices are live. The T1 units key Thales as the first philosopher (thales-the-first-philosopher: Aristotle 'called him their founder'; great-teachers-of-the-same-age orders Thales first), so the two orders that do not begin with Thales are dead for any T2 player. Worse, this unit's own stems 4c4b93e2d6 and 8f4f087192 both print 'Anaximander, who is said to have learned from him [Thales]', which settles the rest. The fact itself (the order) is a bare sequence; the stem's line that 'each new answer was a reply to his teacher's' is the only link to the thought.",
+     "fix": "Replace it with a lives question that no other stem in the unit answers and whose four choices are all live. One option: Xenophanes as a performing poet (F4) tied to what his poems did: 'Xenophanes earned his living as a wandering poet, reciting his verses at feasts across the Greek world, where the poems of Homer and Hesiod were sung too. What did he use his own verses to attack?' Key: the poets' tales of gods who steal and deceive one another. Wrong choices must be other thinkers' real targets, e.g. 'the killing and eating of animals' (Empedocles, fr. 136), 'the laws and rulers of his own city' (Heraclitus, Diogenes Laertius 9.2), 'the teachers who took pay for wisdom' (Socrates against the Sophists, if sourced); never the honours paid to athletes, which Xenophanes himself attacked (fr. 2). If so, open 55951967c3 without the mockery ('Xenophanes, a wandering poet of Ionia, wrote verses about the gods. Which line did he write about god?'). If the order question is kept instead, drop Thales from the choices and remove 'who is said to have learned from him' from the two other stems."
+    }
+   ]
+  },
+  "bdb60b188b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem hands over the evidence and the key is the conclusion any modern 6th grader draws from it: seashells on hills and a fish printed in stone mean the sea once covered the land. A student who has never heard of Xenophanes gets it from common sense and earth-science class. Of the wrong choices, Thales's floating earth and Empedocles's 'sweat of the earth' do not follow from shells on hills at all, and 'the first living things came out of the sea' does not explain why the shells are on hills, so only the key fits the evidence given.",
+     "fix": "Key what is NOT obvious: the cycle. 'He pointed to seashells found inland and on hills, and to the print of a fish in a stone quarry at Syracuse. What did he conclude about land and sea?' Key: 'The land was once mud under the sea, and one day will sink back into it' (F28: 'All human beings are destroyed when the earth has been carried down into the sea and turned to mud'; SEP, alternating flood and drought). Add a rival that the same shells also seem to support: Anaximander's 'The sea is slowly drying up, and one day will be gone' (Aristotle, Meteorology II.1, 353b, with Alexander's note naming Anaximander; source it and add it to facts.md). Keep 'The earth floats on water, which holds it up' (Thales) and 'The sea is the sweat of the earth' (Empedocles), or swap the latter for the drying sea. The life lead-in may also be trimmed: the 67 years of wandering and 'he trusted what travel and inquiry could teach' carry the link; the Persian conquest clause can go to the context."
+    }
+   ]
+  },
+  "744ed91dd7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the thinker 'wrote these lines', but Pythagoras wrote nothing: pythagoras-number-and-music teaches it (its first question rejects 'A book setting out all his teachings'), and this question's own context says 'Pythagoras wrote nothing down'. A clue that one choice cannot fit leaves three live choices.",
+     "fix": "Swap Pythagoras for Anaximenes (a Milesian of the 500s BC who wrote a book; F2): choices Heraclitus / Anaximenes / Xenophanes / Anaximander. Adjust the context's last sentence accordingly."
+    }
+   ]
+  },
+  "55951967c3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b459701aff": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Burnet's 1920 wording ('make reparation and satisfaction to one another for their injustice according to the ordering of time') is hard going for a 6th grader, and recognising the one surviving sentence is a step beyond the unit's scope list; the key is also the only choice that opens on a pronoun with nothing before it ('They...'), which marks it as a cut-off fragment.",
+     "fix": "Keep the fact but help the reader: let the stem say what the sentence is about without its words, e.g. 'only one sentence of it survives, about the things of the world and the wrongs they do one another'; or give the key with its subject restored in brackets: '[Things] make reparation and satisfaction to one another for their injustice according to the ordering of time.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage of the scope is good (the boundless, the first map, the earth held by nothing, the first humans from fish-like creatures, Anaximenes's air, Xenophanes's oxen, his one god and his fossils); strands are ideas 4, words 3, lives 3; each of Anaximander, Anaximenes and Xenophanes is keyed by name once. The when-and-where rule is met by ab5fea6d56 (Miletus's sea trade and the map) and bdb60b188b (Xenophanes's wandering and the fossils). Cross-question leak: 4c4b93e2d6 and 8f4f087192 both print 'Anaximander, said to have learned from Thales', which also answers 8b41b0ec18. Anaximenes appears in only one question; if 8b41b0ec18 is replaced, a Xenophanes or Anaximander lives question is the natural refill (see its fix). Several keys line up with what a modern student already believes true (the fossils above all, the earth held by nothing, humans from fish); the fossils question must change, the others are noted. Lead's one-keyed-line rule is met in every question as drafted."
+}

@@ -1,0 +1,99 @@
+{
+ "unit": "the-philosophers-of-alexandria",
+ "questions": {
+  "34c9653b96": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Philo lived about 2,000 years ago (c. 20 BC - c. AD 50) in a wealthy Jewish family of Alexandria, a Greek-speaking city of Egypt", "result": "ok", "source": "https://grokipedia.com/page/Philo", "note": "Grokipedia: '(c. 20 BCE - c. 50 CE)'; 'a wealthy and influential Jewish family in Alexandria'; most Alexandrian Jews spoke Greek."},
+    {"claim": "Key: he read the stories of Moses as allegories with lessons about the soul (Greek philosophy joined to scripture)", "result": "ok", "source": "https://grokipedia.com/page/Philo", "note": "Grokipedia: treatises in Greek that 'allegorically unpacked scripture', biblical narratives as 'veils for universal philosophical truths', patriarchs as 'stages in the soul's ethical and intellectual ascent'."},
+    {"claim": "Context: in Allegorical Interpretation II the man stands for the mind, the woman for the senses, the serpent for pleasure, and the literal tale of the rib is called 'fabulous' (a fable)", "result": "ok", "source": "http://www.earlychristianwritings.com/yonge/book3.html", "note": "Yonge: 'The literal statement conveyed in these words is a fabulous one' (VII.19); 'woman is the most natural and felicitously given name for the external sense' (XI.38); 'he placed the mind first, that is to say, man' (XVIII.73); 'pleasure has been represented under the form of the serpent' (XVIII.74)."},
+    {"claim": "Wrong choice: translating the books of Moses into Greek for the first time (the Septuagint, made in Alexandria in the 3rd century BC, more than 200 years before Philo)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Septuagint", "note": "Torah translation 'can be dated with confidence to the mid- or late 3rd century BCE', 'probably in or around Alexandria'. Philo read it; he did not make it."},
+    {"claim": "Wrong choice: a history of the Jews from the creation to his own day (Josephus's Antiquities, finished AD 93/94, some 40 years after Philo died)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Antiquities_of_the_Jews", "note": "Completed in Domitian's 13th year (93/94 CE); runs from the creation of Adam and Eve to the First Jewish-Roman War. Philo wrote only treatises on recent events (Flaccus, Embassy to Gaius), not such a history (Grokipedia, Philo)."},
+    {"claim": "Wrong choice: gathering the rabbis' teachings into one book of law (the Mishnah, about AD 200)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mishnah", "note": "Compiled by Judah ha-Nasi in the late 2nd or early 3rd century CE."}
+   ]
+  },
+  "9ba3034602": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation: God, 'having determined to found a mighty state, first of all conceived its form in his mind' (Philo, On the Creation 19, Yonge)", "result": "ok", "source": "http://www.earlychristianwritings.com/yonge/book1.html", "note": "Words match Yonge s. 19 exactly; ss. 17-18 give the architect who sketches the city in his mind and builds it of stones and wood."},
+    {"claim": "Context: On the Creation reads the opening of Genesis; God first made a world known only by the mind, then the visible world on its model", "result": "ok", "source": "http://www.earlychristianwritings.com/yonge/book1.html", "note": "S. 19: an intelligible world first, then the visible one 'using the first one as a model'."},
+    {"claim": "Wrong choice Plato: the Timaeus has a craftsman god looking to an eternal pattern, not this architect-and-city line", "result": "ok", "source": "http://classics.mit.edu/Plato/timaeus.html", "note": "Jowett: 'If the world be indeed fair and the artificer good, it is manifest that he must have looked to that which is eternal'."},
+    {"claim": "Wrong choices Augustine (City of God, begun 413) and Plotinus (the One like light from the sun): neither wrote the line", "result": "ok", "source": "https://grokipedia.com/page/Augustine_of_Hippo", "note": "The quoted line is Philo's own (Yonge s. 19). Plotinus's image for the One's giving is the sun's light (Enneads 5.1.6, see next question); his architect in Enneads 1.6.3 is a man judging a house beautiful, not God making a world."}
+   ]
+  },
+  "458d073a6c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key and quotation: what comes from the One 'may be compared to the brilliant light encircling the sun and ceaselessly generated from that unchanging substance' (Enneads 5.1.6, MacKenna)", "result": "ok", "source": "http://classics.mit.edu/Plotinus/enneads.5.fifth.html", "note": "Fifth Ennead, First Tractate, s. 6; the same section also uses fire and its heat, snow and its cold, and fragrance (none is among the wrong choices)."},
+    {"claim": "Wrong choice: a craftsman shaping the world after a perfect pattern (Plato's Timaeus)", "result": "ok", "source": "http://classics.mit.edu/Plato/timaeus.html", "note": "Plato's picture; Plotinus's own pictures in 5.1.6 are light, heat, cold and fragrance."},
+    {"claim": "Wrong choice: a spider sending out its thread (Mundaka Upanishad 1.1.7)", "result": "ok", "source": "https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_15/Mundaka-upanishad", "note": "Max Mueller: 'As the spider sends forth and draws in its thread, as plants grow on the earth' ... thus everything arises from the Indestructible. Not Plotinus's image in 5.1.6."},
+    {"claim": "Wrong choice: an architect building a city from the plan in his mind (Philo, On the Creation 17-19)", "result": "ok", "source": "http://www.earlychristianwritings.com/yonge/book1.html", "note": "Philo's picture, verified above."}
+   ]
+  },
+  "d4cb583e13": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key and context: almost everyone holds beauty to be symmetry of parts; but colour, the sun's light, gold, 'lightning by night, and the stars' are beautiful, so beauty is more than symmetry (Enneads 1.6.1, MacKenna)", "result": "ok", "source": "http://classics.mit.edu/Plotinus/enneads.mb.txt", "note": "Verified: 'Almost everyone declares that the symmetry of parts towards each other'; 'All the loveliness of colour and even the light of the sun, being devoid of parts'; 'how comes gold to be a beautiful thing? And lightning by night, and the stars, why are these so fair?'. The context's 'which have no parts at all' is a fair child-level gloss of his argument from simple things."},
+    {"claim": "Wrong choice: beauty is the right proportion of parts (the view Plotinus argues against)", "result": "ok", "source": "http://classics.mit.edu/Plotinus/enneads.mb.txt", "note": "Enneads 1.6.1 states it as the common view and rejects it as the whole account."},
+    {"claim": "Wrong choice: beauty is fitness for use, even a dung basket (Socrates in Xenophon, Memorabilia 3.8)", "result": "ok", "source": "https://www.gutenberg.org/files/1177/1177-h/1177-h.htm", "note": "Dakyns: 'Then I presume even a basket for carrying dung is a beautiful thing?' 'To be sure, and a spear of gold an ugly thing, if for their respective uses—the former is well and the latter ill adapted.'"},
+    {"claim": "Wrong choice: beauty exists only in the mind (the view Hume set out in 'Of the Standard of Taste')", "result": "ok", "source": "https://www.econlib.org/library/LFBooks/Hume/hmMPL23.html", "note": "'Beauty is no quality in things themselves: It exists merely in the mind which contemplates them', introduced as 'a species of philosophy'; the context rightly says Hume 'set out the view'."}
+   ]
+  },
+  "fd31dbdf10": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Gallienus and Salonina honoured Plotinus; he asked the emperor to rebuild a ruined City of Philosophers in Campania and give it the district around; he would settle there with his associates (Life 12)", "result": "ok", "source": "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/12", "note": "MacKenna, verbatim: 'The Emperor Galienus and his wife Salonina greatly honoured and venerated Plotinus'; 'In Campania there had once stood, according to tradition, a City of Philosophers, a ruin now'; 'Plotinus asked the Emperor to rebuild this city and to make over the surrounding district to the new-founded state'; 'Plotinus undertook to settle down there with his associates'."},
+    {"claim": "Key and context: its people were to live under Plato's laws, the city to be called Platonopolis; jealousy at court ended the plan", "result": "ok", "source": "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/12", "note": "'the population was to live under Plato's laws: the city was to be called Platonopolis'; 'opposition at court, prompted by jealousy, spite, or some such paltry motive, put an end to the plan.' Wikipedia (Plotinus) agrees."},
+    {"claim": "Wrong choice: Epicurus's Garden, friends living quietly apart from public life", "result": "ok", "source": "https://grokipedia.com/page/Epicurus", "note": "Fact sheet F41 (Grokipedia): communal household of friends; 'live unknown'. Not Plotinus's plan."},
+    {"claim": "Wrong choice and context: Zeno the Stoic reported to have pictured a city with no temples, courts or money, where only the good are citizens", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII", "note": "Diogenes Laertius 7.32-33 (Hicks): critics (Cassius the Sceptic) report his Republic declares 'the good alone to be true citizens', prohibits temples, law-courts and gymnasia, and needs no money; the context correctly says 'was reported'."},
+    {"claim": "Wrong choice and context: Pachomius founded the first monastery of monks under one rule, in Egypt, about AD 320", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pachomius_the_Great", "note": "First monastery 'between 318 and 323 at Tabennisi, Egypt'; 'the first to set down a written monastic rule'."},
+    {"claim": "Campania lies south of Rome", "result": "ok", "source": "https://en.wikipedia.org/wiki/Plotinus", "note": "Campania, the region of Naples, south of Rome; Wikipedia: 'an abandoned Campanian settlement'."}
+   ]
+  },
+  "3c9608ecf2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation: 'Plotinus, the philosopher our contemporary, seemed ashamed of being in the body.' (opening of Porphyry's Life of Plotinus)", "result": "ok", "source": "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/1", "note": "Exact MacKenna wording."},
+    {"claim": "Key: Porphyry divided the treatises into six sets of nine, the Enneads ('nines')", "result": "ok", "source": "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/25", "note": "'I had fifty-four treatises before me: I divided them into six sets of nine' (Life 24); the page calls each set an 'ennead'."},
+    {"claim": "Context: Porphyry of Tyre came to Rome about 263; published the Enneads with the Life about 301, some 30 years after Plotinus died (270)", "result": "ok", "source": "https://plato.stanford.edu/entries/porphyry/", "note": "SEP: born in Tyre probably 234; 'In 263 C.E. Porphyry moved to Rome'; Life 'probably composed in 301 C.E. as a preface to his edition'."},
+    {"claim": "Context: he would not sit for a painter, refusing to leave 'an image of the image'", "result": "ok", "source": "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/1", "note": "'Do you really think I must also consent to leave, as a desirable spectacle to posterity, an image of the image?'"},
+    {"claim": "Wrong choice Ammonius: Plotinus's teacher in Alexandria, who wrote nothing", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ammonius_Saccas", "note": "c. 175-243, taught Plotinus about 232-243; 'we are told by Longinus that Ammonius wrote nothing' (Eusebius and Jerome's claim of his works is treated as a confusion). Not the author of the Life."},
+    {"claim": "Wrong choices Marcus Aurelius (died 180, about 25 years before Plotinus's birth in 204/5) and Philo (some 200 years earlier)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Plotinus", "note": "Plotinus c. 204/5-270; Marcus Aurelius died 180; Philo died about AD 50. Neither could have written the Life."}
+   ]
+  },
+  "6afeeb96b2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Plotinus studied eleven years in Alexandria (under Ammonius), then, after Gordian's Persian campaign, settled in Rome at forty and taught there", "result": "ok", "source": "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/3", "note": "Life 3 (MacKenna): 'eleven entire years' under Ammonius; 'At forty, in the reign of Philip, he settled in Rome.'"},
+    {"claim": "Quotation: 'act as does the creator of a statue that is to be made beautiful: he cuts away here, he smoothes there' and 'never cease chiselling your statue' (Enneads 1.6.9)", "result": "ok", "source": "http://classics.mit.edu/Plotinus/enneads.mb.txt", "note": "Both phrases verified in First Ennead, Sixth Tractate, s. 9 (MacKenna)."},
+    {"claim": "Context quotation: 'never can the soul have vision of the First Beauty unless itself be beautiful' (1.6.9)", "result": "ok", "source": "http://classics.mit.edu/Plotinus/enneads.mb.txt", "note": "Verified, same section."},
+    {"claim": "Context quotation: after one lecture of Ammonius he said 'This was the man I was looking for'", "result": "ok", "source": "https://en.wikisource.org/wiki/Page:Life_of_plotinus_by_porphyry.pdf/3", "note": "Life 3, exact MacKenna wording."},
+    {"claim": "Wrong choices Epictetus (taught at Nicopolis), Seneca (Roman statesman, letters on how to live), Plato (taught in Athens): none wrote the statue line or studied eleven years in Alexandria before teaching in Rome", "result": "ok", "source": "https://grokipedia.com/page/Epictetus", "note": "Grokipedia: Epictetus was educated in Rome under Musonius Rufus, taught in Rome, then founded a school at Nicopolis in Epirus; no Alexandria. Seneca (Wikipedia, Seneca the Younger) did spend up to ten years in Egypt with his aunt, but to recover his health, and returned to Rome in AD 31 as a statesman, not to teach; with the statue line (Plotinus's own, Enneads 1.6.9) in the stem he is not defensible."}
+   ]
+  },
+  "8dd079e4ba": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key and stem: Hypatia put on the philosopher's cloak and, advancing through the middle of the city, explained Plato or Aristotle publicly to those who wished to hear (the Suda, from Damascius)", "result": "ok", "source": "https://www.cs.uky.edu/~raphael/sol/sol-entries/upsilon/166", "note": "Suda (Roth): 'Putting on the philosopher's cloak although a woman and advancing through the middle of the city'; the Greek has tribon, the plain cloak of philosophers. The context's 'although a woman' matches."},
+    {"claim": "She wrote on mathematics and astronomy: commentaries on Diophantus, the Astronomical Canon, the Conics of Apollonius", "result": "ok", "source": "https://www.cs.uky.edu/~raphael/sol/sol-entries/upsilon/166", "note": "'a commentary on Diophantos, the Astronomical Canon, and a commentary on the Conics of Apollonios'."},
+    {"claim": "About 1,600 years ago (taught about 390-415, killed 415)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hypatia", "note": "Born 350-370, killed March 415."},
+    {"claim": "Wrong choice Theon: her father, mathematician; made the Euclid edition and wrote on Ptolemy; Hypatia helped with his Almagest commentary (Book III)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Theon_of_Alexandria", "note": "Theon c. 335-405; Euclid edition; Almagest commentary whose edition he credits to 'the philosopher, my daughter Hypatia'. No source has Theon lecturing on Plato or Aristotle in the streets; the Suda says Hypatia was 'not satisfied with his mathematical instruction' and went on to philosophy."},
+    {"claim": "Wrong choices Plotinus (taught in Rome, about 150 years before her) and Philo (some 350 years earlier)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Plotinus", "note": "Plotinus taught in Rome 244-270; Philo died about AD 50."}
+   ]
+  },
+  "ff3df2b6e6": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "The rulers of Alexandria came to hear her", "result": "ok", "source": "https://www.cs.uky.edu/~raphael/sol/sol-entries/upsilon/166", "note": "Suda: those appointed as rulers 'at first attended her lectures'; Socrates Scholasticus: she appeared 'in presence of the magistrates'."},
+    {"claim": "March 415, a Christian mob led by a reader named Peter dragged her from her carriage and killed her", "result": "ok", "source": "https://www.newadvent.org/fathers/26017.htm", "note": "Church History 7.15: ringleader 'a reader named Peter'; 'dragging her from her carriage'; killed at the Caesareum 'with tiles'; 'in the month of March during Lent'."},
+    {"claim": "Key: Socrates Scholasticus gives a false rumour that she kept Orestes, the Roman governor, from being reconciled with the bishop (Cyril); 'political jealousy'; 'nothing can be farther from the spirit of Christianity'", "result": "ok", "source": "https://www.newadvent.org/fathers/26017.htm", "note": "Verified: 'fell a victim to the political jealousy'; 'she had frequent interviews with Orestes'; it was 'calumniously reported' that she prevented his reconciliation with the bishop; 'nothing can be farther from the spirit of Christianity'."},
+    {"claim": "Socrates Scholasticus, a Christian historian, wrote about 25 years later", "result": "ok", "source": "https://en.wikipedia.org/wiki/Socrates_of_Constantinople", "note": "History covers 305-439, 'finished in 439 or soon thereafter'."},
+    {"claim": "Wrong choice and context: magic was John of Nikiu's charge, some 270 years later", "result": "ok", "source": "https://www.tertullian.org/fathers/nikiu2_chronicle.htm", "note": "Chronicle 84.87-88 (Charles): 'devoted at all times to magic, astrolabes and instruments of music'; the governor 'honoured her exceedingly; for she had beguiled him through her magic'. John fl. about 680-690 (Wikipedia, John of Nikiu)."},
+    {"claim": "Wrong choice and context: the Library; Carl Sagan's Cosmos tied her death to its burning", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hypatia", "note": "Cosmos 'relates a heavily fictionalized retelling of Hypatia's death, which results in the \"Great Library of Alexandria\" being burned by militant Christians'. The wrong choice is truly wrong."},
+    {"claim": "Context: 'the great Library was gone centuries before she was born'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Library_of_Alexandria", "note": "Wikipedia's Hypatia page says 'centuries prior to Hypatia's birth', but its Library of Alexandria page says Aurelian's campaign in the 270s 'probably destroyed whatever remained of the Library, if it still existed', and the last known references to the Mouseion date to the 260s: that is only about 80 to 100 years before her birth (350-370), and the daughter library at the Serapeum was demolished in 391, in her lifetime. Fix: 'the great Library was gone long before she was born'."},
+    {"claim": "Wrong choice and context: Against the Christians was Porphyry's book", "result": "ok", "source": "https://plato.stanford.edu/entries/porphyry/", "note": "SEP: 'the now-lost polemic Against the Christians'. Hypatia wrote no such book."}
+   ]
+  }
+ },
+ "unit_notes": "WebSearch was unavailable (the turn's allowance was spent); every check was made with WebFetch on Grokipedia, Wikipedia, SEP and the primary texts (Yonge's Philo, MacKenna's Enneads and Life of Plotinus on Wikisource and the Internet Classics Archive, the Suda On Line, Socrates Scholasticus on New Advent, John of Nikiu on tertullian.org). One soft point: the Hypatia context's 'centuries before she was born' for the end of the Library; 'long before' is safe."
+}

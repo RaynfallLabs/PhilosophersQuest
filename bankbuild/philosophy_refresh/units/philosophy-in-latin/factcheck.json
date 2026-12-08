@@ -1,0 +1,386 @@
+{
+ "unit": "philosophy-in-latin",
+ "questions": {
+  "29af87aec7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Cicero said he wrote philosophy to serve his country by setting it out in Latin for his fellow-countrymen (De Natura Deorum 1.7-9)",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/1A*.html",
+     "note": "Rackham: 'languishing in idle retirement', 'an autocratic form of government had become inevitable', expounding philosophy to his fellow-countrymen a duty to the commonwealth, 'thoughts so important and so lofty enshrined in Latin literature'."
+    },
+    {
+     "claim": "The work eased his grief (context)",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/1A*.html",
+     "note": "1.9: 'the dejection of spirit occasioned by the heavy and crushing blow that had been dealt me by fortune'; philosophy the best consolation he could find."
+    },
+    {
+     "claim": "Cicero out of public life under Caesar's sole rule; Tullia died soon after (Feb 45 BC); most of his philosophy written in the next two years (45-44 BC)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cicero",
+     "note": "Grokipedia: Tullia 'died in February 45 BC'; he largely stayed out of politics under Caesar. SEP: 'an astonishing two-year burst of creativity towards the end of his life' (45-44 BCE) https://plato.stanford.edu/entries/cicero/"
+    },
+    {
+     "claim": "'Rome's greatest orator'; more than 2,000 years ago (106-43 BC)",
+     "result": "ok",
+     "source": "https://www.britannica.com/biography/Cicero",
+     "note": "Britannica calls him the greatest Roman orator; Grokipedia: born 3 January 106 BC, died 7 December 43 BC."
+    },
+    {
+     "claim": "Context: studied philosophy as a young man in Athens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cicero",
+     "note": "Left Rome in 79 BC for a two-year tour; in Athens he 'immersed himself in philosophy' (aged about 27-29)."
+    },
+    {
+     "claim": "Wrong choice: to win a post by pleasing the new masters (Machiavelli's hope for The Prince)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Prince",
+     "note": "Not Cicero's stated aim; Grokipedia confirms the Prince's dedication as a bid for Medici patronage and reemployment."
+    },
+    {
+     "claim": "Wrong choice: to remind himself how to live, no other reader in mind (Marcus Aurelius)",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/1A*.html",
+     "note": "Cicero wrote expressly for his fellow-countrymen, so 'no other reader in mind' is false for him."
+    },
+    {
+     "claim": "Wrong choice: to lead readers out of public life (Epicurus, 'live unknown')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": "Grokipedia: lathe biosas urges withdrawal from public life; Cicero held public service a duty."
+    }
+   ]
+  },
+  "c84f1ac2cc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: English 'quality' comes from qualitas, a Latin word Cicero made up for Greek poiotes",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/qualitas",
+     "note": "Wiktionary: 'Coined by Cicero as a calque of Ancient Greek poiotes'; English descendant 'quality' (through French; 'English took quality from it' is a fair simplification)."
+    },
+    {
+     "claim": "Context: Academica (45 BC) gives the coinage; philosophia, rhetorica, physica (and dialectica) already used as Latin, so kept",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cicero/acad.shtml",
+     "note": "Acad. post. 1.25-26 (Latin Library ch. [7]): '...ut philosophiam aut rhetoricam aut physicam aut dialecticam appellem, quibus ut aliis multis consuetudo iam utitur pro Latinis. Qualitates igitur appellavi quas poiotetas Graeci vocant.' The words are put in the mouth of Varro, Cicero's speaker, but the book and the coinage are Cicero's."
+    },
+    {
+     "claim": "Wrong choices Philosophy, Physics, Rhetoric not Cicero's coinages",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cicero/acad.shtml",
+     "note": "The same passage says custom already used them as Latin."
+    },
+    {
+     "claim": "Context: Cicero first used moralis, parent of 'moral'",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/moralis",
+     "note": "Wiktionary: 'First used by Cicero, to translate Ancient Greek ethikos'; De Fato 1: 'sed decet augentem linguam Latinam nominare moralem' (https://www.thelatinlibrary.com/cicero/fato.shtml)."
+    }
+   ]
+  },
+  "435297f713": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and context quotation: Cicero's lesson 'Does not Dionysius, then, seem to have declared there can be no happiness for one who is under constant apprehensions?' (Tusc. 5.62, Yonge)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14988/14988-h/14988-h.htm",
+     "note": "Yonge wording matches (Book V ch. XXI). Latin: 'Satisne videtur declarasse Dionysius nihil esse ei beatum, cui semper aliqui terror impendeat?' https://www.thelatinlibrary.com/cicero/tusc5.shtml"
+    },
+    {
+     "claim": "Damocles a flatterer who called Dionysius the happiest of men; sword hung by a single horsehair; Damocles begged to leave",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cicero/tusc5.shtml",
+     "note": "5.61: 'quidam ex eius adsentatoribus, Damocles' ... 'negaretque umquam beatiorem quemquam fuisse'; Yonge 'suspended by a single horse-hair'; Betts (livius.org): 'he begged the tyrant that he should be allowed to depart'."
+    },
+    {
+     "claim": "Dionysius the tyrant of Syracuse; Tusculan Disputations 45 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tusculanae_Disputationes",
+     "note": "Written 45 BCE (July-August), five books; Book 5 argues virtue suffices for happiness."
+    },
+    {
+     "claim": "Wrong choice: safer feared than loved (Machiavelli, The Prince ch. 17)",
+     "result": "ok",
+     "source": "https://pressbooks.library.torontomu.ca/theprince/chapter/17/",
+     "note": "'it is much safer to be feared than loved, when, of the two, either must be dispensed with.' Not Cicero's lesson (Cicero argues the opposite in On Duties 2)."
+    },
+    {
+     "claim": "Wrong choice: the wise live quietly among friends (Epicurus)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": "Epicurus's view; not the Damocles lesson."
+    },
+    {
+     "claim": "Wrong choice and context: Thrasymachus called the tyrant happiest of men (Republic I)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/republic.2.i.html",
+     "note": "Jowett: 'that highest form of injustice in which the criminal is the happiest of men'; 'termed happy and blessed'; speaker is Thrasymachus. Damocles held the same, so the choice is the refuted view."
+    }
+   ]
+  },
+  "f6b05168dd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and stem quotation: Cicero, Orator 120, 'not to know what happened before you were born is to remain always a child'",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cicero/orator.shtml",
+     "note": "Section 120 (ch. XXXIV): 'Nescire autem quid ante quam natus sis acciderit, id est semper esse puerum.' The question's English is a close rendering."
+    },
+    {
+     "claim": "Stem: a good speaker must know the history of his country",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cicero/orator.shtml",
+     "note": "Preceding sentence: 'Cognoscat etiam rerum gestarum et memoriae veteris ordinem, maxime scilicet nostrae civitatis.'"
+    },
+    {
+     "claim": "Context: what a man's life is worth unless memory joins it to earlier lives",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cicero/orator.shtml",
+     "note": "'Quid enim est aetas hominis, nisi ea memoria rerum veterum cum superiorum aetate contexitur?' ('worth' is a fair paraphrase)."
+    },
+    {
+     "claim": "Orator dated 46 BC, a book on the perfect speaker",
+     "result": "ok",
+     "source": "https://www.britannica.com/biography/Cicero",
+     "note": "Britannica lists the Orator among the works of 46 BC."
+    },
+    {
+     "claim": "Wrong choices Livy, Seneca, Lucretius: none wrote the line; Livy prized the past for its lessons",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Livy",
+     "note": "Grokipedia: Livy's preface frames his history as exempla 'to emulate and vices to shun'; no such line attributed to him."
+    }
+   ]
+  },
+  "1d53e82d2a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: nothing that is wrong can ever be truly useful (On Duties 3)",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/3A*.html",
+     "note": "3.11: 'expediency can never conflict with moral rectitude', 'if anything is not morally right, it is not expedient'; 3.34: 'nothing is really expedient that is not at the same time morally right'; 3.12: such things 'have only the appearance of expediency'."
+    },
+    {
+     "claim": "Written 44 BC as an address to his son Marcus, then studying philosophy in Athens; guidance for public life",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/De_Officiis",
+     "note": "Autumn 44 BC, an 'extended epistolary address' to his son, guidance 'for a young Roman entering public life'. 1.1 (Loeb): 'you have now been studying a full year under Cratippus, and that too in Athens' https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/1A*.html"
+    },
+    {
+     "claim": "Wrong choice and context: justice an agreement kept because useful (Epicurus)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": "Principal Doctrines 31, 33, 36 (Hicks): 'Natural justice is a symbol or expression of expediency'; 'only an agreement made in reciprocal intercourse'; 'something found expedient in mutual intercourse'. Not Cicero's view."
+    },
+    {
+     "claim": "Wrong choice and context: keeping quiet for gain is fair if no lie is told (the Stoic Diogenes of Babylon, grain seller at Rhodes)",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/3B*.html",
+     "note": "3.51-52: Diogenes, 'a great and highly esteemed Stoic', allows silence about other ships; 'It is one thing to conceal; not to reveal is quite a different thing.' Cicero rejects it (3.57)."
+    },
+    {
+     "claim": "Wrong choice and context: anyone would do wrong unseen (Gyges's ring, Plato's Republic II)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/republic.3.ii.html",
+     "note": "Glaucon: 'no man can be imagined to be of such an iron nature that he would stand fast in justice'; Cicero answers it at On Duties 3.38 ('good men aim to secure not secrecy but the right')."
+    }
+   ]
+  },
+  "10b6db8dbc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Africanus promises a place in heaven, with eternal happiness, to all who preserved, defended and enlarged their country",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14988/14988-h/14988-h.htm",
+     "note": "The Commonwealth VI, ch. XIII: 'there is a certain place in heaven where they shall enjoy an eternity of happiness'; Latin 6.13 is spoken by Africanus ('conservaverint, adiuverint, auxerint')."
+    },
+    {
+     "claim": "The Dream ends On the Republic (final section of Book 6); Scipio Africanus, victor over Hannibal, appears to his grandson",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Somnium_Scipionis",
+     "note": "Final section of Book 6, 54-51 BCE. Africanus is Scipio Aemilianus's ADOPTIVE grandfather; 'grandson' is a fair simplification (the text calls him grandfather). Zama 202 BC: https://grokipedia.com/page/Scipio_Africanus"
+    },
+    {
+     "claim": "Wrong choice: undying fame in every land (Achilles's kleos)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14988/14988-h/14988-h.htm",
+     "note": "The Dream rejects it: ch. XIX 'all expectation of universal fame must fall to the ground'; Grokipedia: earthly fame 'ends in the forgetfulness of posterity'."
+    },
+    {
+     "claim": "Wrong choice and context: a shadowy life among the ghosts (Homer's Achilles, Odyssey 11)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/odyssey.11.xi.html",
+     "note": "Butler: 'house of Hades among us silly dead, who are but the ghosts'; 'rather be a paid servant in a poor man's house'."
+    },
+    {
+     "claim": "Wrong choice and context: the soul dies with the body (Lucretius, same years)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.3.iii.html",
+     "note": "Book 3: 'Therefore death to us / Is nothing ... Since nature of mind is mortal evermore.' De re publica 54-51 BC, Lucretius's poem mid-50s BC."
+    },
+    {
+     "claim": "Context: Earth so small Rome's empire seems a point; the rest of the book lost for centuries, the dream survived in a later writer's commentary",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Somnium_Scipionis",
+     "note": "Ch. XVI: 'our whole empire no larger than if we touched the earth, as it were, at a single point' (Scipio sees it, Africanus guiding him). Macrobius appended the full text to his commentary; Angelo Mai found much of the rest in a palimpsest, 1819-1822."
+    }
+   ]
+  },
+  "f74c3b71d2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: fear of death feeds greed and ambition 'in no mean part', since want and disgrace seem to stand at death's door (Book 3 proem)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.3.iii.html",
+     "note": "Leonard: 'And greed, again, and the blind lust of honours ... These wounds of life in no mean part are kept / Festering and open by this fright of death. / For ever we see fierce Want and foul Disgrace ... Like huddling Shapes before the doors of death ... With civic blood a fortune they amass'. 'Feel like dying' is a fair child-level simplification of 'lingering before the gates of death'."
+    },
+    {
+     "claim": "Stem: Lucretius wrote the poem IN ROME",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Lucretius",
+     "note": "His birthplace and home are unknown: Grokipedia says he 'resided in Italy' and gives Rome only as a conjecture; SEP (https://plato.stanford.edu/entries/lucretius/) gives no place. Fix: drop 'in Rome' ('Lucretius, a Roman poet, wrote his poem On the Nature of Things more than 2,000 years ago, in the last troubled years of the Republic...')."
+    },
+    {
+     "claim": "Stem: more than 2,000 years ago, in the last troubled years of the Republic, leaders fighting for riches and power, even civil war",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lucretius",
+     "note": "c. 99-c. 55 BCE; written mid-50s BCE amid 'political upheaval in the late Roman Republic', alluding to Catiline (63 BC); he lived through the Sullan civil wars. The poem itself speaks of 'civic blood'."
+    },
+    {
+     "claim": "Wrong choice and context: the body's desires, all wars fought for money (Socrates, Phaedo 66c)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/phaedo.html",
+     "note": "Jowett: 'whence come wars, and fightings, and factions? whence but from the body and the lusts of the body?'; 'wars are occasioned by the love of money'."
+    },
+    {
+     "claim": "Wrong choice and context: ease and wealth after Carthage's fall (Sallust, War with Catiline 10)",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Sallust/Bellum_Catilinae*.html",
+     "note": "10.1-3 (Rolfe): 'when Carthage, the rival of Rome's sway, had perished root and branch'; 'leisure and wealth ... a burden and a curse'; 'the lust for money first, then for power'. Sallust (86-35 BC) wrote some ten years after Lucretius died; 'of the same years' is loose but fair for the age."
+    },
+    {
+     "claim": "Wrong choice and context: fear, honour and interest (Thucydides's Athenians)",
+     "result": "ok",
+     "source": "https://acoup.blog/2019/12/05/collections-a-trip-through-thucydides-fear-honor-and-interest/",
+     "note": "1.76.2: 'three of the greatest motives, fear, honor, and interest' (Crawley 'strongest'). Not Lucretius's answer."
+    }
+   ]
+  },
+  "2ead3b669b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and stem quotation: Lucretius's honey on the cup (On the Nature of Things 1.936-950, Leonard)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.1.i.html",
+     "note": "Verbatim: 'But as physicians, when they seek to give / Young boys the nauseous wormwood, first do touch / The brim around the cup with the sweet juice / And yellow of the honey' (MIT misprints 'boney'); 'To touch it with sweet honey of the Muse'. SEP agrees (DRN 1.936-47): https://plato.stanford.edu/entries/lucretius/"
+    },
+    {
+     "claim": "The bitter medicine is Epicurus's teaching; it seemed harsh to those who had not tried it (stem and context)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.1.i.html",
+     "note": "'since this my doctrine seems / In general somewhat woeful unto those / Who've had it not in hand'; the doctrine he expounds is Epicurus's (SEP: 'sweetening Epicurean doctrine')."
+    },
+    {
+     "claim": "Wrong choice Virgil: of the next generation, leaned toward Epicurus; not the honey-cup poet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Virgil",
+     "note": "70-19 BCE; studied under Siro in Naples, an Epicurean (https://en.wikipedia.org/wiki/Siro_the_Epicurean); alludes to Lucretius in the Georgics; no such image."
+    },
+    {
+     "claim": "Wrong choice Horace: Epicurean affinity; advised blending teaching with delight; not the honey-cup poet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Horace",
+     "note": "65-8 BC; 'a strong affinity for Epicurean philosophy'; Ars Poetica blends instruction and delight; no honey-cup image attributed."
+    },
+    {
+     "claim": "Wrong choice Ovid wrote the Metamorphoses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ovid",
+     "note": "43 BC-AD 17; the Metamorphoses, a 15-book epic; no such image."
+    }
+   ]
+  },
+  "98a02bebae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the swerve explains free will in living creatures, wrested from fate (Book 2)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.2.ii.html",
+     "note": "Leonard: 'Whence this free will for creatures o'er the lands, / Whence is it wrested from the fates'. SEP: without it volition would be 'trapped within an infinite causal chain' https://plato.stanford.edu/entries/lucretius/"
+    },
+    {
+     "claim": "Stem: atoms fall through void; now and then swerve a tiny bit; swerve lets atoms meet; following Epicurus",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.2.ii.html",
+     "note": "'Decline a little ... at scarce determined times, / In scarce determined places'; 'were it not their wont / Thuswise to swerve, down would they fall ... Like drops of rain'. Grokipedia Epicurus gives the clinamen as Epicurean doctrine: https://grokipedia.com/page/Epicurus"
+    },
+    {
+     "claim": "Context: the swerve at no fixed time or place",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/lucretius/",
+     "note": "SEP: 'at no specific time or place'."
+    },
+    {
+     "claim": "Wrong choice and context: everything by necessity (Leucippus)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leucippus",
+     "note": "DK 67B2 (Aetius): 'Nothing occurs at random, but everything for a reason and by necessity.' The swerve denies this."
+    },
+    {
+     "claim": "Wrong choice and context: the gods (the Stoics' divine reason) guide all things",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/stoicism/",
+     "note": "SEP: 'The Stoic God is thus immanent throughout the cosmos and directs its development down to the smallest detail.' Lucretius denied the gods govern the world."
+    },
+    {
+     "claim": "Wrong choice and context: heavy atoms fall faster; Lucretius said all fall at equal speed in the void",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.2.ii.html",
+     "note": "'Wherefore all, / With equal speed, though equal not in weight, / Must rush, borne downward through the still inane.'"
+    }
+   ]
+  },
+  "eb3bc0f0b3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and context quotation: the mirror, death no more to us than the time before birth (Book 3, Leonard)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Carus/nature_things.3.iii.html",
+     "note": "Verbatim: 'Look back: / Nothing to us was all fore-passed eld / Of time the eternal, ere we had a birth. / And Nature holds this like a mirror up / Of time-to-be when we are dead and gone.' SEP names it the symmetry argument: https://plato.stanford.edu/entries/lucretius/"
+    },
+    {
+     "claim": "Wrong choice and context: souls born again in new bodies (Pythagoras)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pythagoras",
+     "note": "Soul immortal, transmigrates into other humans or animals. Lucretius held the mind mortal ('nature of mind is mortal evermore')."
+    },
+    {
+     "claim": "Wrong choice and context: Socrates told his judges death is either a dreamless sleep or a journey to the dead (Apology)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": "'a sleep like the sleep of him who is undisturbed even by the sight of dreams' or 'a change and migration of the soul from this world to another', 'there, as men say, all the dead are'; addressed to 'O my judges'. Lucretius likens death to sleep but is certain, not two-sided, so the choice stays wrong."
+    },
+    {
+     "claim": "Wrong choice and context: the dead as ghosts longing for life; Achilles would rather be a poor man's servant (Odyssey 11)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/odyssey.11.xi.html",
+     "note": "Butler: 'I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 ok, 1 uncertain. The one uncertain check: f74c3b71d2 says Lucretius wrote his poem 'in Rome', but his birthplace and home are unknown (Grokipedia: 'resided in Italy', Rome only a conjecture; SEP gives no place); drop 'in Rome' or say 'a Roman poet'. Minor, no fix needed: 10b6db8dbc calls Scipio Aemilianus Africanus's 'grandson' (adoptive grandson; Cicero's text calls him grandfather); f74c3b71d2's context calls Sallust a historian 'of the same years' (he wrote about ten years after Lucretius died). Every quotation was matched to the primary text (Loeb on LacusCurtius, Yonge on Gutenberg, Leonard on MIT, the Latin Library)."
+}

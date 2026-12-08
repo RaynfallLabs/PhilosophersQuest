@@ -1,0 +1,101 @@
+{
+ "unit": "philosophy-in-latin",
+ "questions": {
+  "29af87aec7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c84f1ac2cc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Odd one out: Philosophy, Physics and Rhetoric are Greek words with Greek spellings (ph, rh), and the T1 bank already keys 'philosophy' as Greek 'love of wisdom'; Quality is the only Latin-looking word, so a student can pick it without knowing that Cicero coined qualitas.",
+     "fix": "Use three English words from Latin words Latin already had before Cicero, e.g. Justice (iustitia), Virtue (virtus), Nature (natura); check each etymology first, and avoid moral, evidence and comprehension, which Cicero did coin or first used. Keep philosophia, rhetorica and physica in the context."
+    }
+   ]
+  },
+  "435297f713": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem tells the whole story (the flatterer who called the tyrant happiest, the sword over his head), and the key is its plain moral, which a student who has never heard of Damocles reads straight off; 'The tyrant ... is happiest of all' is the very claim the story overturns, and the quiet-life choice has no hook, so only the Machiavelli choice competes.",
+     "fix": "Flip it: give Cicero's point and ask for the story. 'Cicero argued in his Tusculan Disputations that no one who lives in constant fear can be truly happy, and he told a story about a tyrant to show it. What happened in the story?' Key: 'A flatterer feasted under a sword hung by a single horsehair'; wrong: Polycrates throwing his ring into the sea and getting it back inside a fish (Herodotus 3.40-43), Thrasybulus lopping the tallest ears of grain to show a tyrant how to keep power (Herodotus 5.92), a shepherd's ring of invisibility (Plato, Republic 359d; the one keyed-elsewhere tale); add these to facts.md. Avoid Plato sold as a slave: that is also a Dionysius story."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two wrong choices are ideas other units key: Machiavelli's 'safer to be feared' (machiavelli-more-and-erasmus) and the Epicurean quiet life (epicurus-and-the-cynics 95aaae3703; the same string is already a wrong choice in the-stoics-what-is-up-to-us), against the lead's one-keyed-choice rule.",
+     "fix": "The rewrite above removes both."
+    }
+   ]
+  },
+  "f6b05168dd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The English matches no named translation: it blends Yonge ('not to know what happened before one was born, is to be a boy all one's life') and the common rendering ('To be ignorant of what occurred before you were born is to remain always a child').",
+     "fix": "Use the common rendering and record it in facts.md as 'usually translated', or use Yonge's wording."
+    }
+   ]
+  },
+  "1d53e82d2a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "Tagged lives, but the life fact (a letter to his son studying in Athens) is only a setting: it neither explains nor leads to the rule keyed, which is an idea.",
+     "fix": "Retag it ideas; or set the age without giving the rule away: 'Cicero wrote On Duties in the months after Julius Caesar was murdered, as Rome faced a new struggle for power, as a long letter to his son Marcus, then a student of philosophy in Athens ...'"
+    }
+   ]
+  },
+  "10b6db8dbc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f74c3b71d2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'wrote his poem ... in Rome': his birthplace is unknown and no source on the sheet places the writing; it is an inference from his Roman patron Memmius.",
+     "fix": "'Lucretius, a Roman poet, wrote On the Nature of Things more than 2,000 years ago, in the last troubled years of the Republic ...'"
+    }
+   ]
+  },
+  "2ead3b669b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "98a02bebae": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Why everything happens by necessity, and nothing by chance' is the opposite of a swerve that comes 'now and then', so a careful reader can set it aside from the stem alone.",
+     "fix": "Drop 'now and then' from the stem: '... that atoms fall through empty space, and that one may swerve a tiny bit from its path.'"
+    }
+   ]
+  },
+  "eb3bc0f0b3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "stance",
+     "severity": "low",
+     "what": "The context's 'we felt no harm then, and will feel none after death' states Lucretius's conclusion on an open question in the narrator's voice; rebirth is also now a wrong choice in a fourth unit (the Stoics, friendship, Aristotle's dreams).",
+     "fix": "Attribute it: 'we felt no harm then, he argued, and will feel none after death'. Keep the rebirth choice here, where it reads the mirror the other way and is a fair lure."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two revisions (the coined-word odd one out, the Damocles moral read off the stem); the rest is sound. Keys distinct (Cicero once, Lucretius once); lives 3 (or 2 if 1d53e82d2a is retagged), ideas 4, words 2, how 1. When and where tied to the thought for both men: Cicero shut out by Caesar and grieving, turning to Latin philosophy (29af87aec7), and Lucretius in the Republic's civil wars, naming fear of death behind its greed (f74c3b71d2). Nothing re-keys philosophers-on-friendship's On Friendship, three-teachers's 'down from the heavens', what-is-philosophy's festival story or the history bank's Cicero and Lucretius facts. The Epicurean quiet life is a decoy here twice (29af87aec7, 435297f713) while epicurus-and-the-cynics keys it: fine once, not twice."
+}
