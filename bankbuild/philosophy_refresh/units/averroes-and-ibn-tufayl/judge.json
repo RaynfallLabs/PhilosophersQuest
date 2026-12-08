@@ -1,0 +1,87 @@
+{
+ "unit": "averroes-and-ibn-tufayl",
+ "questions": {
+  "7e3fadb698": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "11c2034097": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem reasons its way to the key: Absal's religion 'taught in images and stories the same truths' Hayy had reached, and the people 'turned away from him' when he taught them plainly, so a student who has never met the tale concludes they should keep the law that already gives them the truth in images. 'Give up their law and come to God by their own reason alone' is ruled out by the people's turning away.",
+     "fix": "'Late in Ibn Tufayl's tale, Hayy sailed with Absal, a devout man, to Absal's island and tried to teach its people, in plain words, the truths he had reached by reason alone. Before he sailed home again, what did he urge them to do?' Put the images-and-stories point and the people's turning away in the context. The 'reason alone' choice then becomes a live lure."
+    }
+   ]
+  },
+  "384c6a4f2d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem carries more translation history than the question needs (two dates, three English versions, 'the third ... the first made straight from the Arabic').",
+     "fix": "'Ibn Tufayl's tale of Hayy reached Europe in Latin in 1671, as The Self-Taught Philosopher, and in Simon Ockley's English, made straight from the Arabic, in 1708. Scholars have often named it as a possible source for which novel?'"
+    }
+   ]
+  },
+  "9138bb2dd0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2bae179a4c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5ce53fc9e5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only line of its kind: al-Ghazali's 'strict proofs', Ibn Khaldun's 'problems of physics' and Thomas a Kempis's 'contrition' all turn away from reasoned proof, and the key alone says philosophy and revelation agree. Anyone who knows only that Averroes defended philosophy (which 2bae179a4c in this unit teaches) picks it without knowing the line. The a Kempis line also stands out by its archaic register ('I had rather ... thereof').",
+     "fix": "Replace the a Kempis line with a real line by another thinker that also harmonizes faith and reason, so the student must know Averroes's words: Thomas Aquinas, Summa Theologiae I q.1 a.8 ad 2, 'Grace does not destroy nature but perfects it.' (unkeyed; a wrong choice in aquinas-and-the-schoolmen 7536c9680d), or al-Kindi's 'We must not be ashamed to admire the truth or to acquire it, from wherever it comes.' (keyed by the caliphate unit, so it would be this question's one keyed line). Record it in facts.md."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'a judge of Córdoba and physician to the caliph' describes him at a later date than the book: the Decisive Treatise is about 1178, and he became the caliph's physician in 1182 (F2).",
+     "fix": "'Averroes, a judge of Córdoba who later became physician to the caliph, wrote...' or drop 'and physician to the caliph'."
+    }
+   ]
+  },
+  "ed5176755e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b0a7b04d49": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0565897545": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "SEP notes that Averroes's access to Plato's text 'remains obscure' (he may have worked from Galen's summary with al-Farabi's help). 'Commentary on Plato's Republic' is the usual name and the key stands; the context states it without the hedge.",
+     "fix": "Context: 'He wrote his commentary on Plato's Republic, probably working from a summary rather than Plato's full text, about 1172 to 1173...'"
+    }
+   ]
+  },
+  "392ed8a938": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices die on a clue only the key survives: a medieval Muslim philosopher's tale will not end with 'Atoms and empty space ... need no maker', nor with a God who is 'a living body', which is also the bare negation of the key's 'not a body' and so points straight at it. 'spent years trying to settle' then tilts the last two toward 'Either way'. The 'endless past could never be crossed' choice repeats, nearly word for word, a wrong choice of aquinas-and-the-schoolmen f291bffd0d, and the atomists' 'atoms and empty space' is the idea elements-and-atoms 80d840cac2 keys (one keyed idea, allowed).",
+     "fix": "Use rivals from the same debate in the Islamic world: keep the endless-past choice reworded ('It must have begun, for no endless chain of past days could ever have reached today', al-Kindi's line of argument); replace the Stoic choice with al-Ghazali's 'It must have begun, for a world with no beginning could have no true maker' (Incoherence, 3rd discussion; SEP or IEP); replace the atomists with the Materialists al-Ghazali names in Deliverance (Watt): 'It has always existed of itself, with no maker at all'. Source each in facts.md."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 3, ideas 3, lives 3, how 1; Ibn Tufayl keyed once (7e3fadb698), Averroes once (b0a7b04d49). When and where is well served (2bae179a4c: Córdoba and the family of judges tied to the Decisive Treatise; 0565897545: the peninsula the Politics had not reached; 9138bb2dd0: the caliph's court). Four questions on Hayy and three on the Decisive Treatise, each a different fact; Ibn Tufayl's own life (Guadix, Granada) and the banishment of 1195 appear only in contexts, acceptable given the sources. Cross-unit: Averroes's reply to al-Ghazali is keyed here (b0a7b04d49) without describing al-Ghazali's book or the fire and cotton; al-Ghazali's book appears only as a wrong choice (9138bb2dd0) and a context line, and one wrong choice quotes Deliverance (5ce53fc9e5), which al-ghazali-and-the-fire-and-the-cotton does not key. 5ce53fc9e5 and that unit's 40b69413c5 carry each other's lines (see there). The history T4 title 'The Incoherence of the Incoherence' is not keyed. Heads-up for jewish-philosophers-of-the-middle-ages: Maimonides argued God's existence on both suppositions (world eternal or created), the same move as Hayy's 'either way' (392ed8a938); it may key it for Maimonides, but should not offer Hayy's conclusion as his."
+}
