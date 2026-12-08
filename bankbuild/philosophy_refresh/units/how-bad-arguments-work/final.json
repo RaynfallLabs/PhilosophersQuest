@@ -93,7 +93,7 @@
    "tier": 3,
    "topic": "how-bad-arguments-work",
    "strand": "ideas",
-   "question": "Logicians name the appeal to authority, leaning on another person's word, among the fallacies, though they do not count every such appeal as one. When does leaning on an authority's word become a fallacy?",
+   "question": "Logicians name the appeal to authority, leaning on another person's word, among the fallacies, though they do not count every such appeal as one. In which of these cases does leaning on an authority's word become a fallacy?",
    "answer": "When he speaks on a matter outside his own field",
    "choices": [
     "When he lived and wrote many centuries ago",
@@ -101,7 +101,7 @@
     "When he speaks on a matter outside his own field",
     "When most people believe the opposite of what he says"
    ],
-   "context": "An expert's word counts for much inside his own field and for little more than anyone's outside it: a doctor is worth hearing on an illness, but a famous footballer praising a cough medicine is not. When the authority lived, how famous he is and how many people agree with him do not decide it.",
+   "context": "An expert's word counts for much inside his own field and for little more than anyone's outside it: a doctor is worth hearing on an illness, but a famous footballer praising a cough medicine is not. When the authority lived, how famous he is and how many people agree with him do not decide it. Even inside his own field, an expert's word can be outweighed by better evidence.",
    "facts": [
     "F19",
     "F20"
@@ -120,7 +120,7 @@
     "An expert's word is evidence, and stronger evidence can outweigh it",
     "An expert's word counts as evidence only once the public accepts it"
    ],
-   "context": "Painter's count stood until 1956: textbooks printed photographs of 23 pairs above captions that said 24, and some scientists who counted 23 changed or threw out their findings to agree with him. An expert's word is real evidence, often the best a person has, but it is never proof that ends the matter; here the counts and the photographs outweighed it. His word did not weaken with the years, and what the public believes does not make anything evidence.",
+   "context": "Painter's count stood until 1956: textbooks went on printing 24, and some scientists who counted 23 changed or threw out their findings to agree with him. An expert's word is real evidence, often the best a person has, but it is never proof that ends the matter; here the later counts outweighed it. His word did not weaken with the years, and what the public believes does not make anything evidence.",
    "facts": [
     "F19",
     "F21",
@@ -280,6 +280,20 @@
    "old_hash": "d2fddc43bc",
    "question": "William Cobbett, an English journalist, told a story from his boyhood early in the 1800s that spread the phrase \"red herring,\" and logicians later gave the name to a fallacy. Which picture does the name come from?",
    "why": "Judge (high) and lead: only one choice was live (three other fish sayings), and the which-picture form cannot be saved. Cobbett's story now opens the red-herring question; the slot went to a new question on the appeal to authority's second sense."
+  }
+ ],
+ "lead_edits": [
+  {
+   "hash": "38fccf9907",
+   "old_hash": "38fccf9907",
+   "field": "context",
+   "what": "recheck: the source says only that textbooks gave 24; the photograph-caption detail cut"
+  },
+  {
+   "hash": "8e864da718",
+   "old_hash": "0c271dc3ce",
+   "field": "question+context",
+   "what": "card writer: the stem read as if outside-his-field were the only case, against the Painter question (in-field expert outweighed); now one case among these, and the context says so"
   }
  ]
 }
