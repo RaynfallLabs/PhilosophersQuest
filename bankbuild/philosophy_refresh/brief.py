@@ -44,6 +44,10 @@ Present, never preach. Attribute every claim to the person who made it. Steel-ma
 does not hold before the question answers it; never strawman, never sneer. One answer defensible on the
 record. Where the bank LEANS (moral realism, the record of communist regimes, negative rights), the key
 follows the lean, and a question that goes neutral there has failed. Read the unit's framing note.
+The lean is in the KEY, never in the shape of the choices: the key must not be the only kind, humane or
+reasonable-sounding choice. Wrong choices are real positions people held at the time (other defenders who
+argued it differently or for other reasons, a middle way, a rival's real case), so a reader has to know who
+said what. (Learned on the-valladolid-debate, 2026-12-08: the judge sent back every question for this.)
 """
 FALLACIES = """## This is a FALLACY unit (Brandon, 2026-12-07)
 "Definitely include the common fallacies; how they work. Not a logic DRILL, just an explanation."

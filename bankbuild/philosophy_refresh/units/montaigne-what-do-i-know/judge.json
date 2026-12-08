@@ -1,0 +1,93 @@
+{
+ "unit": "montaigne-what-do-i-know",
+ "questions": {
+  "a6e800b79f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0b50b240e0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two of the three wrong choices are the lines of descartes-and-elisabeth's animal question: Descartes's clock line is its key and Bentham's 'Can they suffer?' its wrong choice (Aristotle's line is a wrong choice in kindness-to-all-living-things). It keeps the one-keyed-line rule, but a player who has met that question is down to two choices here.",
+     "fix": "Swap Bentham for a real line on animals keyed nowhere, from Montaigne's own neighbourhood: Pascal, Pensées 418 (Trotter): 'It is dangerous to make man see too clearly his equality with the brutes without showing him his greatness.' Record it in facts.md."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Descartes's choice runs to 160 characters against 72-89 for the others.",
+     "fix": "Cut it at 'organs': 'It is nature which acts in them according to the disposition of their organs.'"
+    }
+   ]
+  },
+  "fe63b1d999": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bba1411661": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice that judges the Tupinamba kindly; the others condemn them or say nothing of them, and Machiavelli's 'men everywhere are ungrateful, fickle, false and greedy' is a lesson about all men, not about meeting a foreign people, so it is out of place. A player who expects a famous essay on cannibals to be fair-minded picks the key without knowing it.",
+     "fix": "Replace Machiavelli with a real view of the age that also speaks for the New World peoples but is not Montaigne's lesson, e.g. Las Casas (Historia de las Indias, prologue; the-valladolid-debate F16): 'No people is so barbarous that, rightly taught, it will not bear the fruits of reason', or Vitoria (On the American Indians; the-valladolid-debate F22): 'Their seeming dullness came from a bad upbringing, not from their nature'. Copy the source into facts.md."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Aristotle's natural slave is keyed by the T5 Politics unit; if francis-bacon-knowledge-is-power (not yet built) keys the Novum Organum line on the arts and the New Indies, this question carries two lines keyed elsewhere.",
+     "fix": "Check against the Bacon unit's keys before final; swap one if both are keyed."
+    }
+   ]
+  },
+  "0418d7df45": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Meditations' and 'Dialogues' can be ruled out as meanings of 'essais' by a careful player who sees that English has those words from different French ones, so the live contest is 'Thoughts' against 'Attempts'. 'Meditations ... to certainty' is also the third use of Descartes's doubt-to-certainty as a foil in the unit.",
+     "fix": "Replace 'Dialogues' with a meaning that does not look like another French word, e.g. 'Letters, for each was written to a friend, as Seneca wrote to Lucilius' (Moral Letters, F20); and 'Meditations' with another, e.g. 'Sermons, for each preached a lesson on how to live' if a real model is sourced, or keep it and vary f934773f13's Descartes choice instead."
+    }
+   ]
+  },
+  "8f1c77f60d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ad23fc6fa7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f934773f13": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem tells the story to its last step (retired to rest, the idle mind ran wild and bred 'chimaeras and fantastic monsters'), and the key, 'Write those fancies down', points straight back to it; the other three ignore the fancies, and courting rulers' favour clashes with a man the stem has just sent home to rest. A player who knows nothing picks the key from the stem's own story.",
+     "fix": "Move the quotations to the context and ask why he began: 'At thirty-eight Michel de Montaigne left his seat as a judge in the high court of Bordeaux and withdrew to his château and the library in its tower. Within a few years he had begun the Essays. Why, he said, did he start writing?' Key: 'His idle mind bred wild fancies, and he wrote them down to shame it'. Keep the Machiavelli and Petrarch choices (with 'meaning to rest' gone, the Machiavelli one is live) and, to vary the Descartes foil, consider another real reason (e.g. Marcus Aurelius writing notes to himself to steady his own mind, if sourced)."
+    }
+   ]
+  },
+  "6f1b7e9629": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3afc46f5dd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The question tests who wrote The Tempest, not Montaigne: 'an English playwright ... shipwrecked on an island' is The Tempest, and Shakespeare is the only one of the four names a 7th grader meets (Jonson, Middleton and Fletcher are not), so a player who knows nothing of Montaigne or the play picks the famous name. The Montaigne fact (his essay reached Shakespeare through Florio) is given in the stem, not asked.",
+     "fix": "Key the Montaigne link: 'Shakespeare's The Tempest (about 1611) gives Gonzalo, an old councillor shipwrecked on an island, a speech on the commonwealth he would found there, with no name of magistrate and where letters should not be known. Scholars trace it to John Florio's English (1603) of one essay by Michel de Montaigne. Which essay?' Key: 'Of Cannibals'; wrong: three real chapters, e.g. 'Of Custom' (Cotton I.22), 'Of the Education of Children' (I.25), 'Of Coaches' (III.6), each recorded in facts.md. Keep 'Of Cannibals' out of the stem."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage is good and every life fact is tied to the work: the motto, the cat, the self-portrait preface, Of Cannibals (his claim, attributed, with the context noting that he still judged by the rules of reason, so the framing note is kept), the essai, learning to die, the Latin childhood tied to the quotations, the retreat, the wars and cruelty, Shakespeare. No other bank asks about Montaigne, and La Boétie is left to the T1 friendship unit. Repeated foils: Descartes's doubt-to-certainty appears in a6e800b79f, 0418d7df45 ('Meditations') and f934773f13 ('Doubt all he had been taught'), and Cicero's dialogues in 0418d7df45 and ad23fc6fa7; vary one of each. Lines keyed elsewhere are one per question (0b50b240e0 Descartes's clock line, keyed by descartes-and-elisabeth; bba1411661 Aristotle's natural slave, T5; ad23fc6fa7 Erasmus writing in Latin, keyed by machiavelli-more-and-erasmus; f934773f13 Descartes's doubt), within the rule. When francis-bacon-knowledge-is-power is built, check 'Studies serve for delight' (fe63b1d999) and the Novum Organum New Indies line (bba1411661) against its keys."
+}

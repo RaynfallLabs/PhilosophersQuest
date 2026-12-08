@@ -336,7 +336,11 @@ positions himself firmly within this degraded Iron Age" (Grokipedia, Ages of Man
 F38. Petrarch (Francesco Petrarca, born at Arezzo 20 July 1304, died 1374; the-renaissance-humanists
 F1) "originated the historiographical concept of the 'Dark Ages' in the 1330s": he "contrasted the
 'light' of ancient Greece and Rome with the 'darkness' of the centuries that followed" (Grokipedia,
-Dark Ages (historiography)).
+Dark Ages (historiography)). NOT USED as a wrong choice:
+Bacon himself (Novum Organum I.78) wrote that "only three revolutions and periods of learning can
+properly be reckoned" (the Greek, the Roman and his own) and that "The intervening ages of the world,
+in respect of any rich or flourishing growth of the sciences, were unprosperous", so a student could
+defend the Petrarch line as his.
    https://grokipedia.com/page/Dark_Ages_(historiography)
 
 F39. Thomas More's Utopia (1516), Book II (Burnet): "Every city is divided into four equal parts, and
@@ -387,7 +391,8 @@ Erasmus "epitomized the ad fontes principle" (Grokipedia).
 
 F46. John Dee (1527-1608/9), in General and Rare Memorials pertaining to the Perfect Arte of Navigation
 (1577), urged "bolstering of the royal navy" as the "Master Key" to an empire, and used the term
-"British Empire" (Grokipedia).
+"British Empire" (Grokipedia). NOT USED: a reading of Bacon's title page as a call for a navy is
+too easily argued for an English statesman of his day.
    https://grokipedia.com/page/John_Dee
 
 F47. QUOTATION. Confucius (551-479 BC, state of Lu), Analects XIV.36 (Legge): asked about "the
@@ -406,6 +411,23 @@ ought not to retaliate or render evil for evil to anyone, whatever evil we may h
 him." Also: "Nor, when injured, injure in return, as the many imagine; for we must injure no one at
 all?"
    https://www.gutenberg.org/files/1657/1657-h/1657-h.htm
+
+F50. QUOTATIONS. Dante Alighieri (born about May 1265 in Florence, died 14 September 1321 at Ravenna;
+the Inferno written in the early 1300s), Inferno, Canto XXVI (Longfellow's translation, 1867): Ulysses
+tells how he and his men came to "that narrow passage ... Where Hercules his landmarks set as signals,
+That man no farther onward should adventure"; he urged them, "Consider ye the seed from which ye
+sprang; ... But for pursuit of virtue and of knowledge"; past
+the strait "a whirlwind rose" from a new land and sank the ship, "as pleased Another, Until the sea
+above us closed again." Grokipedia: Dante gives Ulysses "a hubristic final voyage exhorting his men
+to pursue virtue and knowledge beyond divine bounds". In plain words: in Dante, seeking knowledge
+past the bounds set for mankind ends in ruin. Bacon's ship sails out past the same Pillars in hope.
+   https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_26 ; https://grokipedia.com/page/Inferno_(Dante)
+
+F51. QUOTATION. Marcus Aurelius, Meditations III.3 (Gutenberg #2680, Casaubon's text): after Hippocrates,
+Alexander, Heraclitus and Socrates, who all died, "Thou hast taken ship, thou hast sailed, thou art
+come to land, go out, if to another life, there also shalt thou find gods, who are everywhere." In
+plain words: life is a voyage, and at its end a man simply goes ashore.
+   https://www.gutenberg.org/files/2680/2680-h/2680-h.htm
 
 ## Misconceptions and mix-ups (for honest wrong choices)
 
