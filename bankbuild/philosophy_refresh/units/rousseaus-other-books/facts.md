@@ -164,3 +164,17 @@ F29. Other ways of looking at plants (wrong choices for F28):
 - The Lisbon letter to Voltaire is keyed by voltaire-candide-and-tolerance (not used).
 - Wollstonecraft's reply to Emile belongs to wollstonecraft-and-the-rights-of-woman (not used).
 - Robinson Crusoe is keyed in averroes-and-ibn-tufayl as a book Hayy may have inspired; this unit's key on Crusoe is Rousseau's reason for choosing it, a different fact, and does not key the title.
+
+## Revision facts (added 2026-12-08 by the reviser; WebFetch on direct URLs)
+
+F30. Kant, Idea for a Universal History with a Cosmopolitan Purpose (Berlinische Monatsschrift, December 1784): "aus so krummem Holze, als woraus der Mensch gemacht ist, kann nichts ganz Gerades gezimmert werden" (Wikipedia; literally "from such crooked wood as man is made of, nothing perfectly straight can be built"). The famous English form "Out of the crooked timber of humanity no straight thing was ever made" is Isaiah Berlin's loose rendering, the title of his book The Crooked Timber of Humanity (kant-mendelssohn-and-lessing F16, F30). kant-mendelssohn-and-lessing asks its MEANING: it is 1040b3147c's one keyed-elsewhere choice. It replaces Kant's On Education line (F16) in that question.
+    https://en.wikipedia.org/wiki/Idea_for_a_Universal_History_with_a_Cosmopolitan_Purpose ; kant-mendelssohn-and-lessing F16, F30
+
+F31. Hume, "Of Refinement in the Arts": he sets out to prove "that the ages of refinement are both the happiest and most virtuous"; "Refinement on the pleasures and conveniencies of life has no natural tendency to beget venality and corruption." So Hume's wrong choice in bcc96851c7 may speak of morals: the arts improve morals.
+    https://www.econlib.org/library/LFBooks/Hume/hmMPL25.html
+
+F32. "Let them eat cake", dates and priority. Wikipedia (Confessions): "Books I to VI were written between 1765 and 1767 and published in 1782" (tagged citation needed); Grokipedia (Let them eat cake): composed "around 1766–1767", the first six books finished by about 1767. Marie Antoinette was born 2 November 1755 in Vienna (F23), so she was a child of nine to eleven there. Grokipedia calls Rousseau's account "the earliest known written attribution" and says the phrase "first appeared in written form" in the Confessions; the Maria Theresa variant comes from the memoirs of Louis XVIII, published in 1824 (Grokipedia), on which Antonia Fraser's claim rests (Wikipedia). So questions say "the oldest known printing", never "the oldest known version".
+    https://en.wikipedia.org/wiki/Confessions_(Rousseau) ; https://grokipedia.com/page/Let_them_eat_cake ; https://en.wikipedia.org/wiki/Let_them_eat_cake
+
+F33. The Reveries in English: no published English translation was read, so no question or context prints an English Reveries line in quotation marks; the Seventh Walk's lines (F28) are given as plain paraphrase.
+    https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade

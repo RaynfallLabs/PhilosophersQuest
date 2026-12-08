@@ -167,3 +167,17 @@ F39. The Declaration of Independence (1776, Jefferson's draft): "Life, Liberty a
 - History asks: John Adams as the soldiers' lawyer (T3, two questions: "Which patriot was he?" and "What did Adams do?"); "Facts are stubborn things"; Trajan's maxim as Blackstone's ancestor (T5); Catherine's Nakaz drawing on Beccaria (T5); Lutz's survey (Blackstone second to Montesquieu among authors, T3). This unit asks none of those keys: it asks whose words Adams opened with, Adams's reason, which number Blackstone wrote.
 - The wollstonecraft unit uses Beccaria's attack on torture and Blackstone's coverture line as wrong choices; this unit keys a torture line by Beccaria, not coverture.
 - Bentham's "greatest happiness" sentence is the pilot's key; the 1767 translation's same words are taught only in a context here.
+
+## Added in the revision (2026-12-08)
+
+F40. QUOTATION. Fortescue, De Laudibus Legum Angliae, ch. XXVII, in the 1775 English translation (Francis Gregor's), printed with the Latin in Andrew Amos's edition (Cambridge, 1825): "Indeed, one would much rather that twenty guilty persons should escape the punishment of death, than that one innocent person should be condemned, and suffer capitally." The f4360e2da2 choice quotes it from "one would" to "condemned". (Volokh quotes a different, older rendering, Mulcaster's of 1567; Wikipedia's wording is this 1775 one.)
+    https://archive.org/stream/delaudibusleguma00fortuoft/delaudibusleguma00fortuoft_djvu.txt (title page; ch. XXVII at offset ~180000)
+
+F41. Sir Matthew Hale died on 25 December 1676; his History of the Pleas of the Crown was first published in 1736, after his death. So he "wrote five in a book printed after his death".
+    https://en.wikipedia.org/wiki/Matthew_Hale_(jurist)
+
+F42. Beccaria's first public post: "In November 1768, he was appointed to the chair of law and economy founded expressly for him" (Palatine Schools, Milan); in 1771 the supreme economic council; later a board to reform the judicial code. Wikipedia names no post as a judge or magistrate. He graduated in law at Pavia in 1758 (no teaching post there).
+    https://en.wikipedia.org/wiki/Cesare_Beccaria
+
+F43. Montesquieu, Spirit of Laws VI.17 (Nugent, 1758 printing): after "I was going to say that it might suit despotic states, where whatever inspires fear is the properest spring of government", he begins a remark on the slaves of the Greeks and Romans and breaks off, saying the voice of nature cries out against him; he also notes that a well-governed nation (England) does without torture. So he raised the despotic-states point only to drop it: he too was against torture.
+    https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_VI

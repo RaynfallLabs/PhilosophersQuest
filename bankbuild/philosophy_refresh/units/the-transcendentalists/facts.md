@@ -170,3 +170,44 @@ F39. The Walden Woods Project's page of Thoreau misquotations: "Most men lead li
 - Gandhi's and King's use of civil disobedience belongs to nonviolence-tolstoy-gandhi-and-king (T5); not mentioned here.
 - History already asks Emerson's "Concord Hymn" ("The shot heard round the world", T1) and Buttrick at the North Bridge (T4); this unit asks neither. Economics and history ask about Ida May Fuller (Social Security), a different person.
 - Wollstonecraft, Adams and Murray are keyed by wollstonecraft-and-the-rights-of-woman; here they are only wrong-choice names.
+
+## Added in the revision (2026-12-08)
+
+F40. QUOTATION. Petrarch, The Ascent of Mont Ventoux (Familiares IV.1, dated 26 April [1336]; Robinson and Rolfe's translation, Internet Medieval Sourcebook): at the summit he read Augustine's Confessions, "And men go about to wonder at the heights of the mountains, and the mighty waves of the sea, ... but themselves they consider not," and was "angry with myself that I should still be admiring earthly things", having learned that "nothing is wonderful but the soul"; "I turned my inward eye upon myself". In plain words: he turned from the view, angry with himself for admiring earthly things. (the-renaissance-humanists keys this turn inward; here it is the one keyed-elsewhere wrong choice in 9537f2b038's revision.)
+    https://sourcebooks.fordham.edu/source/petrarch-ventoux.asp
+
+F41. QUOTATIONS. Thoreau, "Ktaadn", in The Maine Woods (Gutenberg #42500; the essay first printed in The Union Magazine, 1848; the book in 1864, two years after his death). He climbed Mount Ktaadn (Katahdin) in Maine in 1846, weeks after his July night in jail (Wikipedia). "Nature was here something savage and awful, though beautiful." "Here was no man's garden, but the unhandseled globe." "It was Matter, vast, terrific,—not his Mother Earth that we have heard of, not for him to tread on, or be buried in". "Man was not to be associated with it." "Contact! Contact! Who are we? where are we?" In plain words: the wild mountain seemed savage and awful to him, a place not made for man. Keyed nowhere.
+    https://www.gutenberg.org/files/42500/42500-h/42500-h.htm ; https://en.wikipedia.org/wiki/The_Maine_Woods
+
+F42. QUOTATION. Rousseau, Reveries of the Solitary Walker (written 1776-78, printed 1782; Wikipedia), Fifth Walk, French text (Collection complète, t. 10, Wikisource): on the Isle de St. Pierre in the Lake of Bienne he lay in a boat, "les yeux tournés vers le ciel", and let it drift; "De quoi jouit-on dans une pareille situation ? De rien d'extérieur à soi, de rien sinon de soi-même & de sa propre existence, tant que cet état dure on se suffit à soi-même, comme Dieu." "Le sentiment de l'existence dépouillé de toute autre affection est par lui-même un sentiment précieux". Usually translated: we enjoy nothing outside ourselves, nothing but ourselves and our own existence; while it lasts we are sufficient to ourselves, like God. In plain words: he wanted nothing but the simple feeling of his own existence. Keyed nowhere (rousseaus-other-books does not key the Fifth Walk).
+    https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Cinqui%C3%A8me_Promenade ; https://en.wikipedia.org/wiki/Reveries_of_the_Solitary_Walker
+
+F43. QUOTATIONS. "Self-Reliance" (Gutenberg #2944): "For nonconformity the world whips you with its displeasure." "The other terror that scares us from self-trust is our consistency; a reverence for our past act or word, because the eyes of others have no other data for computing our orbit than our past acts, and we are loath to disappoint them." Then the hobgoblin line (F12). So the essay names two terrors: the world's displeasure at a nonconformist, and a reverence for one's own past acts and words.
+    https://www.gutenberg.org/files/2944/2944-h/2944-h.htm
+
+F44. QUOTATIONS. Whitman, "Song of Myself", section 51 (Gutenberg #1322, the 1891-92 text): "Do I contradict myself? / Very well then I contradict myself, / (I am large, I contain multitudes.)" The first line of the 1855 poem (Leaves of Grass, 1855, Wikisource) reads only "I celebrate myself,", followed by "And what I assume you shall assume,"; "and sing myself" came in a later edition, so no question ties that wording to 1855.
+    https://www.gutenberg.org/files/1322/1322-h/1322-h.htm ; https://en.wikisource.org/wiki/Leaves_of_Grass_(1855)/I_celebrate_myself
+
+F45. QUOTATION. Montaigne, "Of Repentance" (Essays III.2), Charles Cotton's translation (Gutenberg #3600): "so it is that I may peradventure contradict myself, but, as Demades said, I never contradict the truth." Emerson admired Montaigne (Representative Men, 1850, "Montaigne; or, the Skeptic"). Keyed nowhere.
+    https://www.gutenberg.org/ebooks/3600.txt.utf-8 (offset ~2150000)
+
+F46. QUOTATION. Oscar Wilde, "The Relation of Dress to Art: A Note in Black and White on Mr. Whistler's Lecture" (Pall Mall Gazette, 28 February 1885), in Miscellanies (Gutenberg #14062): "I have always been of opinion that consistency is the last refuge of the unimaginative". The choice quotes it from "consistency". Keyed nowhere.
+    https://www.gutenberg.org/ebooks/14062.txt.utf-8 (offset ~100000)
+
+F47. QUOTATIONS. "Civil Disobedience" (Gutenberg #71): "It is for no particular item in the tax-bill that I refuse to pay it. I simply wish to refuse allegiance to the State, to withdraw and stand aloof from it effectually." And: "I have never declined paying the highway tax, because I am as desirous of being a good neighbor as I am of being a bad subject". So he did not object to the poll tax as a tax.
+    https://www.gutenberg.org/files/71/71-h/71-h.htm
+
+F48. The Fitchburg Railroad opened to Concord on 17 June 1844 and ran past Walden Pond; Thoreau often walked the tracks to town and wrote of his scepticism of the railroad in Walden (Wikipedia, Fitchburg Railroad). Walden, "Where I Lived, and What I Lived For": "We do not ride on the railroad; it rides upon us." He never named it as a reason for refusing a tax.
+    https://en.wikipedia.org/wiki/Fitchburg_Railroad ; https://www.gutenberg.org/files/205/205-h/205-h.htm
+
+F49. Dorothea Dix presented her Memorial to the Legislature of Massachusetts in January 1843, documenting the abuse of the insane in jails, almshouses and similar places (Grokipedia: "wooden cages, stalls resembling horse pens", "chained, ringed, and strapped"); Wikipedia quotes the Memorial: "in cages, stalls, pens! Chained, naked, beaten with rods, and lashed into obedience." The legislature funded an enlarged Worcester State Hospital. A real Massachusetts cause of the 1840s; not Thoreau's reason (F21).
+    https://grokipedia.com/page/Dorothea_Dix ; https://en.wikipedia.org/wiki/Dorothea_Dix
+
+F50. Angelina Grimké's Appeal to the Christian Women of the South (1836) urged women to read, pray, speak and act against slavery (Wikipedia). Grokipedia: in June 1837 she and her sister Sarah began an antislavery speaking tour across New England, speaking in parlors, churches and halls; a pastoral letter of Massachusetts ministers (July 1837) condemned their lectures to "promiscuous audiences"; on 21 February 1838 Angelina addressed the Massachusetts legislature (Wikipedia: a committee of it). So rousing women to speak and act against slavery was a real aim of women's meetings in Massachusetts in the late 1830s; it was not the aim of Fuller's Conversations (F26).
+    https://grokipedia.com/page/Grimk%C3%A9_sisters ; https://en.wikipedia.org/wiki/Angelina_Grimk%C3%A9
+
+F51. Leibniz's New Essays on Human Understanding was "his book-length commentary on Locke's Essay Concerning Human Understanding", in which he "accepts innate ideas" (SEP, Leibniz, s. 6.3). So Leibniz too answered Locke; the word "transcendental" behind the circle's name was Kant's, by Emerson's account (F13).
+    https://plato.stanford.edu/entries/leibniz/
+
+F52. Fuller's 1839 letter (Memoirs, vol. 1), re-read: "To systematize thought, and give a precision and clearness in which our sex are so deficient" (F26); the questions "What were we born to do? and how shall we do it?" come in her hope for a circle of women earnestly working through them, which she would count worth many of her coming years. So the context says she hoped to see women ask them.
+    https://www.gutenberg.org/cache/epub/13105/pg13105-images.html (offset ~495000)
