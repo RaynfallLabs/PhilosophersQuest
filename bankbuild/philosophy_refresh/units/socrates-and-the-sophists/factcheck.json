@@ -1,0 +1,397 @@
+{
+ "unit": "socrates-and-the-sophists",
+ "questions": {
+  "8474375ff4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Gorgias came to Athens in 427 BC as envoy of Leontini (Sicily) seeking aid against Syracuse",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/12C*.html",
+     "note": "Diodorus 12.53.1-2: archon Eucleides (427/6 BC); Syracusans attacked Leontini; 'The leader of the embassy was Gorgias the rhetorician'. IEP: 'arrived in Athens in 427 B.C.E. as a political ambassador seeking military assistance against Syracuse'."
+    },
+    {
+     "claim": "Balanced phrases and rhyming (like) endings amazed the Assembly",
+     "result": "ok",
+     "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/12C*.html",
+     "note": "12.53.3 he 'filled the Athenians ... with wonder'; 12.53.4 antithesis, equal members, balanced clauses, 'similar endings'."
+    },
+    {
+     "claim": "He earned a great deal of money in Athens by public speeches and teaching the young",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DHipp.%20Maj.%3Asection%3D282b",
+     "note": "Greater Hippias 282b (Lamb): came as envoy, spoke excellently in the assembly, and 'by giving exhibitions and associating with the young' earned a great deal of money from the city. (Diodorus says he went home after the embassy; Plato's report of his earnings is the source here, and the context attributes it to Plato correctly.)"
+    },
+    {
+     "claim": "Wrong choices Protagoras (Abdera, Thrace), Prodicus (Ceos), Hippias (Elis): none from Leontini, none the 427 envoy",
+     "result": "ok",
+     "source": "https://iep.utm.edu/sophists/",
+     "note": "IEP: Protagoras of Abdera, Prodicus of Ceos, Hippias of Elis."
+    },
+    {
+     "claim": "Context: Gorgias's dates about 483 to 375 BC",
+     "result": "ok",
+     "source": "https://iep.utm.edu/gorgias/",
+     "note": "IEP: 483-375 BCE, died at 108 at Larissa."
+    },
+    {
+     "claim": "Context: 'Prodicus and Hippias also came to Athens as envoys and taught there'",
+     "result": "error",
+     "source": "https://www.ellopos.net/elpenor/greek-texts/ancient-Greece/plato/plato-hippias-major.asp",
+     "note": "True of Prodicus (Greater Hippias 282c: came to Athens in a public capacity from Ceos). Not attested for Hippias: in Greater Hippias 281a-b he says Elis chose him as envoy to many states, 'most often ... to Lacedaemon', and that for that reason he does 'not often come to this neighborhood' (Athens); no source found has him come to Athens as an envoy. Fix: 'Prodicus also came to Athens as an envoy, from the island of Ceos, and Hippias of Elis served his own city as an envoy, most often to Sparta; both taught in Athens for pay, while Protagoras came from Abdera in Thrace.'"
+    }
+   ]
+  },
+  "c66e00cbc4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: in the Encomium of Helen Gorgias argued she was not to blame for going to Troy",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Encomium_on_Helen,_by_Gorgias_(LaRue_Van_Hook_translation)",
+     "note": "Sect. 2 'free the lady's reputation'; sect. 21 'By this discourse I have freed a woman from evil reputation'. IEP: 'she cannot be blamed for her actions'."
+    },
+    {
+     "claim": "Context: four causes (the gods' will, force, persuasion, love), blameless in each",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Encomium_on_Helen,_by_Gorgias_(LaRue_Van_Hook_translation)",
+     "note": "Sect. 6: fortune/the gods/necessity, 'or by violence confounded, or by persuasion dumbfounded or to Love surrendered'. (IEP groups them as three plus the gods; four is the standard count.)"
+    },
+    {
+     "claim": "Context quotation: speech is 'a powerful lord' that works on the soul as drugs on the body",
+     "result": "ok",
+     "source": "https://iep.utm.edu/gorgias/",
+     "note": "IEP: logos a 'powerful lord' (B11.8); 'The effect of speech upon the condition of the soul is comparable to the power of drugs over the nurture of bodies' (B11.14). Van Hook renders 'a powerful potentate'; a translation difference only."
+    },
+    {
+     "claim": "Wrong choice: only a phantom went to Troy (Stesichorus's Palinode)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stesichorus",
+     "note": "Palinode: 'a phantom (eidolon) of her had been sent to Troy while the real Helen remained in Egypt'; Plato, Phaedrus 243a. Not Gorgias's argument (he argues she went but blamelessly)."
+    },
+    {
+     "claim": "Wrong choice: she alone destroyed the many lives lost at Troy (Aeschylus, Agamemnon 1455)",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0004%3Acard%3D1455",
+     "note": "'O mad Helen, who did yourself alone destroy these many lives ... beneath the walls of Troy.' The opposite of Gorgias's case."
+    },
+    {
+     "claim": "Wrong choice: small wonder men suffered so long for her beauty (Iliad 3, old men of Troy)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2199/2199-h/2199-h.htm",
+     "note": "Butler: 'Small wonder that Trojans and Achaeans should endure so much and so long, for the sake of a woman so marvellously and divinely lovely.' Gorgias praises her 'godlike beauty' in sect. 4 (it drew many suitors) but does not argue that the war's suffering was small wonder; his argument is blamelessness, so the choice is wrong."
+    },
+    {
+     "claim": "Context: 'the playwright Aeschylus blamed her alone for the lives lost there'",
+     "result": "error",
+     "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0085.tlg005.perseus-eng3:1460-1485/text",
+     "note": "The line is the CHORUS's in the Agamemnon, and Clytemnestra answers it at once: 'Nor yet turn your wrath upon Helen, and deem her a slayer of men, as if she alone had destroyed many a Danaan life.' Crediting the view to Aeschylus himself is wrong. Fix: 'in Aeschylus's play Agamemnon the chorus cries that she alone destroyed the many lives lost there'."
+    }
+   ]
+  },
+  "fb3949dcd3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Sophists were travelling paid teachers who came to Athens in the 400s BC from Thrace (Abdera) to Sicily (Leontini)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/sophists/",
+     "note": "IEP: travelling paid teachers active 'in the second half of the fifth century B.C.E.'; Protagoras of Abdera; Gorgias of Leontini."
+    },
+    {
+     "claim": "Key: democracy made speaking well the road to power (and self-defence in court)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/sophists/",
+     "note": "IEP: democratic Athens rewarded rhetorical persuasion in political gatherings; mastery of speech 'indispensable as a form of self-defence' in lawsuits."
+    },
+    {
+     "claim": "Wrong choice: great library (in Alexandria, founded more than a century later)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Library_of_Alexandria",
+     "note": "'established in the early third century BCE in Alexandria, Egypt'; well over a century after the 400s BC."
+    },
+    {
+     "claim": "Wrong choice: oracle of Apollo (at Delphi, not Athens)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Delphi",
+     "note": "Apollo's oracle at Delphi in Phocis."
+    },
+    {
+     "claim": "Wrong choice: royal court (Athens had no king; Dionysius of Syracuse kept wise men at court)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dionysius_I_of_Syracuse",
+     "note": "Dionysius I (ruled 405-367 BC) kept the poet Philoxenus at court; Plato's first visit to his court about 388-387 BC (Plato, Letter 7; livius.org/sources/content/plato/letter-7/plato-on-sicily)."
+    }
+   ]
+  },
+  "01c5b62036": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'As to the gods, I have no means of knowing either that they exist or that they do not exist. For many are the obstacles that impede knowledge, both the obscurity of the question and the shortness of human life.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+     "note": "Diogenes Laertius 9.51 (Hicks), word for word; it is reported (by Diogenes Laertius) and the context says so. SEP gives the same fragment (B4) in another translation."
+    },
+    {
+     "claim": "Story: Athens burned the book in the marketplace, told as 'the story goes'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/protagoras/",
+     "note": "DL 9.52: 'they burnt his works in the market-place'. SEP: 'all these anecdotes are probably fictitious'; IEP gives it as tradition. Told as a story in the stem and doubted in the context: correct handling."
+    },
+    {
+     "claim": "Key: Protagoras wrote it; wrong choices Gorgias, Prodicus, Hippias did not",
+     "result": "ok",
+     "source": "https://iep.utm.edu/sophists/",
+     "note": "The line opens Protagoras's On the Gods (DL 9.51; IEP on his agnosticism)."
+    },
+    {
+     "claim": "Context: Protagoras of Abdera, about 490 to 420 BC; Plato shows him as the first to call himself a Sophist openly",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/protagoras/",
+     "note": "SEP: 'born in Abdera in Thrace', '490-420 BCE ca'; 'the first to explicitly present himself as such' (Protagoras 316c-317b); Jowett 317b 'I acknowledge myself to be a Sophist'."
+    }
+   ]
+  },
+  "043de3861c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Zeus sent Hermes with reverence (aidos) and justice (dike) for everyone alike",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "Jowett 322c-d: Hermes sent 'bearing reverence and justice'; ''To all,' said Zeus'. SEP: 'justice (dike) and shame (aidos)' given 'to everyone indiscriminately'. 'Respect for others' is a fair child-level rendering of aidos."
+    },
+    {
+     "claim": "Wrong choice: fire and the skill to work with it (Prometheus's theft, earlier)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "Prometheus 'stole the mechanical arts of Hephaestus and Athene, and fire with them'; not Zeus's gift via Hermes, not given to all alike."
+    },
+    {
+     "claim": "Wrong choice: reason and the power of speech",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "In the myth men invented articulate speech and names themselves, by the art they had been given, before Zeus's gift (322a)."
+    },
+    {
+     "claim": "Wrong choice: strength and speed (Epimetheus's gifts to the animals)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "Epimetheus 'gave strength without swiftness' to some, swiftness to the weaker."
+    },
+    {
+     "claim": "Context: Zeus feared the race would perish; cities cannot exist if only a few share them; so Athenians hear any carpenter or cobbler on matters of state",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "Jowett 322c-323a: 'carpenter, tinker, cobbler, sailor, passenger'."
+    }
+   ]
+  },
+  "8d712c2b63": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key quotation: 'Young man, if you associate with me, on the very first day you will return home a better man than you came.' (Protagoras 318a)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "Jowett, word for word, spoken by Protagoras."
+    },
+    {
+     "claim": "Wrong choice: Hippias's Olympia boast (Lesser Hippias 364a), not spoken in the Protagoras",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1673/1673-h/1673-h.htm",
+     "note": "Jowett: 'since the day when I first entered the lists at Olympia I have never found any man who was my superior in anything.' A real line by Hippias, in another dialogue."
+    },
+    {
+     "claim": "Wrong choice: Virtue's line on toil in Prodicus's Heracles story (Xenophon, Memorabilia 2.1.28)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1177/1177-h/1177-h.htm",
+     "note": "Dakyns: 'among things that are lovely and of good report, not one have the gods bestowed upon mortal men apart from toil and pains'; 2.1.34 names Prodicus as its author. Not in Plato's Protagoras (Socrates quotes Hesiod on toil there at 340d, not this line)."
+    },
+    {
+     "claim": "Wrong choice: Gorgias's 'Speech is a powerful lord...' (Helen 8)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/gorgias/",
+     "note": "IEP: logos a 'powerful lord' (B11.8); Durham Living Poets translation gives the full sentence. Not Protagoras's."
+    },
+    {
+     "claim": "Context: said to Hippocrates, who woke Socrates before dawn; Protagoras taught good judgment in running a household and a city",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "310b 'Socrates, are you awake or asleep?'; 318e-319a 'prudence in affairs private as well as public', ordering his own house. SEP: 'good deliberation about household matters'."
+    }
+   ]
+  },
+  "0685c13f2b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Socrates lived poorly in one cloak for summer and winter, took no pay",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1177/1177-h/1177-h.htm",
+     "note": "Memorabilia 1.6 (Dakyns): Antiphon's taunt, 'one wretched cloak which serves you for summer and winter alike'; Apology 31c 'my poverty is a sufficient witness'."
+    },
+    {
+     "claim": "Key: refusing pay left him free to choose whom he would talk with (Xenophon)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1177/1177-h/1177-h.htm",
+     "note": "1.6.5 (Dakyns): 'whereas I, who do not take it, lie under no constraint to discourse except with whom I choose'; Marchant (Perseus) 'am not obliged to talk with anyone against my will'. 1.2: refusing pay was 'best consulting his own freedom'."
+    },
+    {
+     "claim": "Xenophon as Socrates's student",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xenophon",
+     "note": "Grokipedia: one of the philosopher's prominent pupils."
+    },
+    {
+     "claim": "Wrong choices: travel city to city (the Sophists did), study the stars (earlier thinkers), write books (Socrates wrote none)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/sophists/",
+     "note": "The Sophists were travelling teachers (IEP); Socrates wrote nothing and stayed in Athens (Grokipedia, Socrates). None is what Socrates said refusing pay freed him to do."
+    }
+   ]
+  },
+  "847928b4dc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: in the Gorgias Socrates said rhetoric is to justice what cookery is to medicine",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/gorgias.html",
+     "note": "Jowett 465c: 'as cookery : medicine :: rhetoric : justice'."
+    },
+    {
+     "claim": "Key: it pleases its hearers without making them better",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/gorgias.html",
+     "note": "Rhetoric 'a part of flattery'; flattery 'aims at pleasure without any thought of the best'; 'Cookery simulates the disguise of medicine, and pretends to know what food is the best for the body'."
+    },
+    {
+     "claim": "Wrong choice: works on the soul as drugs on the body (Gorgias's own Helen 14)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/gorgias/",
+     "note": "Gorgias's claim, not what Socrates's cookery comparison means."
+    },
+    {
+     "claim": "Wrong choice: argue either side of any question (Protagoras's two sides)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+     "note": "DL 9.51: Protagoras 'the first to maintain that there are two sides to every question'."
+    },
+    {
+     "claim": "Wrong choice: the greatest good, giving freedom and rule (Gorgias's own claim, 452d)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/gorgias.html",
+     "note": "'That good, Socrates, which is truly the greatest' ... 'the power of ruling over others in their several states'. Gorgias's view, which Socrates rejects."
+    }
+   ]
+  },
+  "d2fa4984d7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Laches defined the brave man as one who stays at his post and fights, never running away",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/laches.html",
+     "note": "Jowett 190e: 'he is a man of courage who does not run away, but remains at his post and fights against the enemy'."
+    },
+    {
+     "claim": "Stem: Socrates cited the Spartans at Plataea, who fled the Persians, then turned and won",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/laches.html",
+     "note": "191c: the Lacedaemonians 'are said not to have been willing to stand and fight, and to have fled', then 'turned upon them like cavalry, and won the battle of Plataea'. The stem gives it as what Socrates said, which is right; Herodotus's account of Plataea does not describe this flight, so it should not be retold as plain history elsewhere."
+    },
+    {
+     "claim": "Key: even brave men retreat, so the definition was too narrow",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/laches.html",
+     "note": "Socrates then asks 'What is that common quality, which is the same in all these cases, and which is called courage?' (191e); the definition fails as too narrow."
+    },
+    {
+     "claim": "Wrong choice: fighting in armour makes a soldier brave (Nicias's praise, not Socrates's point)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/laches.html",
+     "note": "Nicias (182c): 'this science will make any man a great deal more valiant and self-possessed in the field'."
+    },
+    {
+     "claim": "Wrong choice: the wisest general wins without fighting (Sun Tzu)",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/17405/pg17405-images.html",
+     "note": "Giles III.2: 'supreme excellence consists in breaking the enemy's resistance without fighting'. The one other-unit line among the choices (lead's rule: at most one)."
+    },
+    {
+     "claim": "Wrong choice: Spartans braver than Athenians",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/laches.html",
+     "note": "Not the point of the example; Socrates uses it to break the definition."
+    },
+    {
+     "claim": "Context: no definition the generals offered held up",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/laches.html",
+     "note": "'Then, Nicias, we have not discovered what courage is.' 'We have not.'"
+    }
+   ]
+  },
+  "9195ec6b4c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods' (Euthyphro 10a, Jowett)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/euthyfro.html",
+     "note": "Word for word, spoken by Socrates."
+    },
+    {
+     "claim": "Setting: outside a law court, the Porch of the King Archon; Socrates there over Meletus's indictment",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/euthyfro.html",
+     "note": "'The Porch of the King Archon'; Meletus 'has indicted me for impiety'. Calling the King Archon's porch 'a law court' / 'the court' is a fair child-level simplification (Grokipedia, Euthyphro: the stoa of the King Archon in the Agora, just before the trial of 399 BC)."
+    },
+    {
+     "claim": "Euthyphro sure he knew all about the gods; he hurried off without an answer",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/euthyfro.html",
+     "note": "Euthyphro claims 'exact knowledge of all such matters'; ends 'Another time, Socrates; for I am in a hurry, and must go now.'"
+    },
+    {
+     "claim": "Key Socrates; wrong choices Protagoras, Gorgias, Prodicus never asked it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Euthyphro",
+     "note": "The dilemma is Socrates's question in Plato's Euthyphro; none of the three Sophists appears in the dialogue."
+    }
+   ]
+  },
+  "2b238fdd85": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: sophistes first meant a wise man, applied to the old poets and sages",
+     "result": "ok",
+     "source": "https://iep.utm.edu/sophists/",
+     "note": "IEP: through the 5th century the word still applied to 'wise men', including poets such as Homer and Hesiod; Wiktionary: sophistes 'wise man'."
+    },
+    {
+     "claim": "Key: sophistry now means clever argument meant to mislead",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/sophistry",
+     "note": "'Plausible yet fallacious argumentation or reasoning'; 'An argument that seems plausible, but is fallacious or misleading, especially one devised deliberately to be so.'"
+    },
+    {
+     "claim": "Wrong choices: worldly refined taste (sophisticated), art of speaking well (rhetoric), wise sayings of the sages",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/sophisticated",
+     "note": "Sophisticated: 'having obtained worldly experience, and lacking naivete'; rhetoric is the art of persuasive speech (IEP). None is the meaning of sophistry."
+    },
+    {
+     "claim": "Context: Plato and Aristotle painted the Sophists as selling the look of wisdom, so the word took its bad sense",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html",
+     "note": "Aristotle, Sophistical Refutations 165a: the sophist's art is the semblance of wisdom without the reality, and he makes money from an apparent but unreal wisdom. IEP: largely due to Plato and Aristotle, sophistry came to mean 'the deliberate use of fallacious reasoning'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "11 questions: 9 ok, 2 error, 0 uncertain. Both errors are in contexts only (keys and choices hold): 8474375ff4 says Hippias came to Athens as an envoy (Plato has him go as envoy for Elis mostly to Sparta, rarely to Athens); c66e00cbc4 credits Aeschylus with blaming Helen alone (it is the chorus of the Agamemnon, and Clytemnestra rebuts it). Every quotation was matched to its primary text (Jowett, Dakyns, Hicks, Van Hook, Butler, Smyth, Giles)."
+}

@@ -1,0 +1,111 @@
+{
+ "unit": "thinkers-behind-a-new-nation",
+ "questions": {
+  "95202cdeae": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Francis Bacon and René Descartes come from another neighbourhood (method and knowledge, a century earlier) and never wrote on dividing government; within this bank a T1 player meets Descartes as the doubter, so the live contest is Montesquieu against Hobbes.",
+     "fix": "Replace Descartes with Jean-Jacques Rousseau, a Frenchman of Montesquieu's own century who held that sovereignty cannot be divided (The Social Contract II.2; add it to the fact sheet)."
+    }
+   ]
+  },
+  "2bf69aade2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Naming Poor Richard's Almanack does the work: a player who knows Franklin's almanac (history's T2 question puts the two together) answers without knowing the rhyme.",
+     "fix": "'A yearly almanac printed in Philadelphia gave its readers a rhyme: ...' keeps the setting and lets the rhyme carry the question; the context names the almanac."
+    }
+   ]
+  },
+  "8754055fe4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fe36b18918": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'he wanted to turn into habits' and 'a young printer in Philadelphia' point at the one choice that is a habit-building routine kept while working (one virtue a week); the three lures are life-changing renunciations a working printer plainly did not make, so the key is the only one of its kind.",
+     "fix": "'In his twenties, Benjamin Franklin wrote down thirteen virtues he wished to have, among them order, industry, justice and humility. How did he set out to master them?' Keep the three lures, which are live once the cues go."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'marking slips in a little book' is unclear to a 10-year-old (slips of paper?); the Autobiography's mark is a black spot for each fault.",
+     "fix": "Key: 'He took one virtue a week, marking each fault in a little book'."
+    }
+   ]
+  },
+  "192f0c2123": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2658e25521": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Its key repeats the trait 8754055fe4 keys (no arguing to win, no contradiction), and its context's 'members paid small fines for flat contradiction' all but gives 8754055fe4's key away; with d8af6ac9c1, three of Franklin's six questions rest on his modesty in argument.",
+     "fix": "Drop the fines clause from the context, or re-angle the question to the Junto's pooled books and the subscription library they led to (F17)."
+    }
+   ]
+  },
+  "d8af6ac9c1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only lesson that bears on a convention's debate; the three lures are about old age itself, so a reader who keeps the setting in mind leans to it. Mild, since the stem asks what his long life taught him.",
+     "fix": "Acceptable as it stands."
+    }
+   ]
+  },
+  "15460e55bc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only line that reads as the opening of an essay: the three lures are first-person cries ('Give me liberty', 'I only regret', 'I have not yet begun'), two of them set off by exclamation marks, spoken in a speech, at a hanging and in a sea battle. A player who knows none of them can pick the one written line.",
+     "fix": "Keep Patrick Henry's line (the classic mix-up) and replace Hale's and Jones's with two written openings of the day, e.g. the Declaration's 'When in the Course of human events...' and the opening of John Dickinson's first Letter from a Farmer in Pennsylvania ('I am a Farmer, settled ... near the banks of the river Delaware'; source both). Avoid Adams's 'Liberty cannot be preserved...' and Jefferson's Summary View line, which would make this set the same as locke-jefferson-and-the-declaration e5f65be913's."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Washington had it read aloud to them before they crossed the Delaware River' is the tradition (the Gutenberg editor and Grokipedia, F25, with differing dates); the reading is less certain than the essay.",
+     "fix": "'and Washington, the story goes, had it read aloud to them before they crossed the Delaware River'."
+    }
+   ]
+  },
+  "3b27dbe245": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8777e39fb2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem's life facts hand over the answer: a man who 'left school at thirteen' to make corsets and then 'worked as a tax collector' rules out 'Full of Greek myths and quotations from old Latin authors' and 'a lawyer's careful case, built on old English law', and the title Common Sense rules out one long poem. A player who knows nothing of the pamphlet reasons his way to 'plain words that farmers and working men could follow'.",
+     "fix": "Keep the life facts (they are the link) but make every lure a way of writing a self-taught tradesman could also have chosen, so the stem rules none out: keep 'In rhyming verse, as one long poem' (Pope, F31) and replace the two learned lures with 'As short sayings, like the proverbs in an almanac' (Poor Richard's form, F9) and 'As letters signed by a farmer of Pennsylvania' (Dickinson's Letters from a Farmer, F31). Or move the trade and the schooling into the context, tag it ideas, and let 15460e55bc carry Paine's life."
+    }
+   ]
+  },
+  "c97a676523": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Eleven questions: words 3, ideas 4, lives 4. Montesquieu (95202cdeae), Franklin (2bf69aade2) and Paine (c97a676523) are each keyed once. When and where: 8754055fe4 (Boston apprentice, tied to his Socratic way of arguing), 15460e55bc (the retreat across New Jersey, tied to the Crisis), d8af6ac9c1 (Philadelphia, 1787) and 8777e39fb2 (England to Philadelphia). Quotations match the fact sheet (Poor Richard 1735, the Autobiography, Madison's notes, Common Sense, the Crisis), and 'Early to bed' is honestly told as printed, not invented. History's keys (the pen name, the kite, 'A republic, if you can keep it', the prisoners, the copies sold, the Royal Brute, Montesquieu's wine and 'oracle') are not copied; 95202cdeae is the reverse of history's T2 stem, allowed as the core attribution; T4 ground (The Spirit of the Laws, the Persian Letters, Rights of Man) is untouched. Balance: Franklin has six questions, Paine four, Montesquieu one. The T1 scope for Montesquieu is thin (T4 owns the book), so one may do, but a question on why a Frenchman under all-powerful kings (F2) wanted power split would place him in his age and land, tied to the idea. Three Franklin keys rest on one trait, his modesty in argument (8754055fe4, 2658e25521, d8af6ac9c1): distinct facts, but a player who learns one can guess the others. To fix: 8777e39fb2 (high: the stem's schooling and trade give the plain style away), 15460e55bc and fe36b18918 (medium tells)."
+}

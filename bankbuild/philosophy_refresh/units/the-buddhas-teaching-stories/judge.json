@@ -1,0 +1,119 @@
+{
+ "unit": "the-buddhas-teaching-stories",
+ "questions": {
+  "228806c1bd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "472cfe8e90": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem tells the poisoned-arrow parable (a man who will not have the arrow pulled until he knows who shot it), whose point is obvious to any reader: the questions are useless while one is dying. The three wrong choices are direct answers to the monk's questions, which the parable's setup rules out, so the key is deducible without knowing the Buddha's reply.",
+     "fix": "Keep the parable and the age-and-land setting, but make the wrong choices live readings of the parable that are wrong on the record: 'He answered that no one can ever know such things for sure' (Sanjaya's way, the common misreading, F20, F30b) / 'He answered that he would tell him only after years of training' (MN 63 itself denies any such promise) / 'He answered that only the gods could know such things'. Key unchanged."
+    }
+   ]
+  },
+  "c27f63f9d1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's 'son died' shares the word 'died' with the key and with no wrong choice; the death theme is the story's own and cannot be removed, but the exact word can.",
+     "fix": "Write 'Kisa Gotami lost her little son just as he was learning to walk...' and 'told her to bring a pinch of mustard seed' ('fetch him' can read as fetching the child)."
+    }
+   ]
+  },
+  "209fab5d48": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "854bc70c68": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem never ties the tale to the Buddha (only the context does), so the question tests a fable's ending rather than the Buddha's teaching; tagged 'ideas' though it asks a plot fact.",
+     "fix": "Optional: open 'One of the Buddhist tales of a wise hare...' (not 'An old tale'), without saying the hare was the Buddha (cc26c10e92 keys that), and tag it 'words' or keep 'ideas' with the lesson named in the context."
+    }
+   ]
+  },
+  "cc26c10e92": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A great war between two families of royal cousins' is the weakest choice beside 'A monkey king and a wise hare are among their heroes', and the-golden-rule-around-the-world 087c1c17de keys the Mahabharata by that very clue.",
+     "fix": "Optional: swap for 'Hymns of praise to the gods of fire, storm and sky' (the Rig Veda) or keep as the one cross-unit choice."
+    }
+   ]
+  },
+  "357d0bc905": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'What did he mean?' after 'I have stopped. You stop.' to a killer invites the moral reading; the literal choices stay tempting for a 10-year-old, and 'His long journey was over' is a live figurative reading, so it holds.",
+     "fix": "No change required."
+    }
+   ]
+  },
+  "ad552b7dab": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The quoted words join 'that I don't accept from you.' to the final 'It's all yours.' and leave out the sentence between them ('It's all yours, brahman.'), without marking the cut (done on purpose, to hide the word 'brahman').",
+     "fix": "Mark the cut: 'That I don't accept from you ... It's all yours.'"
+    }
+   ]
+  },
+  "510d4b94e4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The stem says the 'I' 'recited his talks from memory to a great gathering of monks soon after he died', which is the-buddha-the-awakened-one 391a3b0980's key (his monks learned his words by heart); the two units' questions answer each other on the same First Council ground.",
+     "fix": "Cut the recitation clause: 'By Buddhist tradition, the \"I\" is the monk who served as the Buddha's attendant for his last twenty-five years and was famous for his memory. Who was he?' Keep the choices; the council stays in the context."
+    }
+   ]
+  },
+  "308c6fc1fd": {
+   "verdict": "drop",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "high",
+     "what": "Same fact as the-buddha-the-awakened-one 01e341ed23 (the rains retreat: monks crushed crops and small creatures, so the Buddha had them stay in one place), asked from the other side; each stem prints the other's key. The rains retreat is a fact of the Buddha's life and order, not a teaching story, and is in neither unit's scope; the life unit keeps it.",
+     "fix": "Drop, and give the slot to a story in this unit's scope that no question asks, e.g. the water-snake simile told in the same talk as the raft (MN 22, F12: grasping a teaching wrongly is like seizing a water snake by the tail, and it bites), asked as what the simile teaches with live, real wrong readings; or a lives question on Jeta's Grove (F2: the merchant who covered the ground with gold to buy it, where the arrow, the raft, Angulimala and the blind men were told) without the rains."
+    }
+   ]
+  },
+  "2636d0b4c7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'lost her only son': the fact sheet (F3) says 'her little son' and never 'only'.",
+     "fix": "Write 'lost her little son', or add a source for 'only'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Second question on Kisa Gotami (with c27f63f9d1); the Therigatha is outside the scope and teaches about her poems, not the Buddha's stories.",
+     "fix": "Acceptable as the story's sequel; keep the stem's link (her grief brought her to the Buddha's teaching, and her verses tell of the peace he taught)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All six scope stories are asked: the raft (228806c1bd), the poisoned arrow (472cfe8e90), Kisa Gotami's mustard seed (c27f63f9d1), the blind men and the elephant (209fab5d48, which rightly keys the Buddha's own 'people seeing one side' over the Jain reading), the hare in the moon (854bc70c68) and the Jataka as his earlier lives (cc26c10e92); Angulimala and the insult refused are good additions. When-and-where: 472cfe8e90 places him in northern India about 2,500 years ago among the quarrelling teachers and ties that age to what he taught; keep that setting in its fix. Cross-unit: 308c6fc1fd duplicates the-buddha-the-awakened-one's rains-retreat question and must go; 510d4b94e4's stem gives away the life unit's oral-transmission key (fix given). Kisa Gotami has two questions (c27f63f9d1, 2636d0b4c7); acceptable, but the replacement for 308c6fc1fd should be another story, not her. No history key is repeated (the second arrow is not used)."
+}

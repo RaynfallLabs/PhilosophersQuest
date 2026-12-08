@@ -1,0 +1,130 @@
+{
+ "unit": "the-buddha-the-awakened-one",
+ "questions": {
+  "d8860e3c4a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A potion to keep his body young forever' reads as a fairy-tale choice beside the others.",
+     "fix": "Optional: 'Magic arts to keep old age and death away' (still Qin Shi Huang's kind of quest, less storybook)."
+    }
+   ]
+  },
+  "9cdc330f77": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Makkhali Gosala and Ajita Kesakambali are names no 5th grader meets, so the live contest is the Buddha against Mahavira; acceptable, since they are real neighbours of his age and land.",
+     "fix": "No change required."
+    }
+   ]
+  },
+  "183236f8fd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ec01354350": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3229ce7d4e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two tells together: the stem states the Brahmins' view ('a Brahmin was counted holy because of the priestly family he was born into') just before asking the Buddha's answer, which signals that the answer is the reverse; and the choices include the key's exact mirror ('The family he is born into, not what he does'), the classic pair that reduces the question to two.",
+     "fix": "Cut the sentence 'In the northern India of their day...' (move it to the context) and replace the mirror choice with a real rival view of the age, e.g. 'The fasts and hardships he endures' (Mahavira's way of purifying the soul, F30). Keep 'What he does, not the family he is born into' as the key."
+    }
+   ]
+  },
+  "7242c05a50": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Aristotle's choice runs to 146 characters against about 65 for the others; the set is unbalanced and the long line looks out of place.",
+     "fix": "Cut it to a shorter real excerpt marked as one: 'The man who is angry at the right things and with the right people ... is praised.'"
+    }
+   ]
+  },
+  "c3e1faa590": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'I went down yesterday to the Piraeus with Glaucon the son of Ariston' is a line of narrative, plainly not the opening of a book the stem has just called 423 short verses of sayings; only three choices are live.",
+     "fix": "Replace it with a saying-shaped opening of another wisdom book of the age, e.g. the Isha Upanishad's first line in Max Muller's translation (Sacred Books of the East 1): 'All this, whatsoever moves on earth, is to be hidden in the Lord.' Source it in facts.md. (Analects 1.1 is probably keyed by philosophers-on-learning, so keep any other replacement to lines no unit keys.)"
+    }
+   ]
+  },
+  "391a3b0980": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "the-buddhas-teaching-stories 510d4b94e4's stem currently says Ananda 'recited his talks from memory to a great gathering of monks soon after he died', which gives this key away; the fix is recorded there.",
+     "fix": "No change here; this unit keeps the oral-transmission fact."
+    }
+   ]
+  },
+  "d96dc15383": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice that is not a person, and the stem's 'Whom or what' flags that the answer may be a thing; a test-wise player picks the odd one out.",
+     "fix": "Give two choices of each kind: 'His cousin Ananda, who had served him for years' / 'The teaching and the rules he had given them' (key) / 'His robe and bowl, handed on to the monk who would lead next' (the later Chan custom of passing robe and bowl, sourced) / 'His son Rahula, a monk of his order'. Then 'Whom or what' is honest."
+    }
+   ]
+  },
+  "5b2148e80b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem says the Buddha 'spoke for the last time', and Epicurus's choice says 'I write this to you', so a careful reader can set it aside on wording.",
+     "fix": "Write '...in a grove near Kushinagar at the end of his life. What were his last words?'"
+    }
+   ]
+  },
+  "63dbb65910": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's setup (a seer foretold a king who would rule the world or a great holy man; he became the Buddha) points straight at the one line that sets conquering others against conquering oneself; the reasoning 'he chose not to be a conqueror, so his line is about conquering himself' needs no knowledge of the Dhammapada.",
+     "fix": "Drop the prophecy: 'The Dhammapada, the book of the Buddha's sayings in verse, has a famous line about war and conquest. Which line is it?' (History keys Asita's prophecy scene at T4, so leaving it out also keeps clear of that.) Keep the four choices."
+    }
+   ]
+  },
+  "01e341ed23": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are weak: 'The harvest came, and farmers had no food left to give them' contradicts itself (a harvest brings food), and frost hard enough to close the roads of the Ganges plain is not believable; only two choices are live.",
+     "fix": "Replace them with live reasons that are wrong on the record, e.g. 'The rains came, and he wanted time to write down his teachings' (he never wrote; F24) and 'The planting came, and the farmers needed the monks' help in the fields'. Keep the hot-season choice and the key."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "the-buddhas-teaching-stories 308c6fc1fd keys the same rains-retreat fact from the other side (each stem gives the other's answer). The rains retreat is a fact of the Buddha's life and order, so this unit keeps it; the stories unit drops its copy.",
+     "fix": "No change here."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope well covered: Lumbini and the prince (d8860e3c4a), the going forth, the six years and the five (ec01354350), the Middle Way (9cdc330f77), Bodh Gaya and the title (183236f8fd), Sarnath, the 45 years (391a3b0980's stem), Kushinagar at 80 (d96dc15383, 5b2148e80b) and Dhammapada 5 (7242c05a50). When-and-where: d8860e3c4a places him (Lumbini, about 2,500 years ago) and ties the palace and the sights to what he left to find. Strand spread good (5 lives, 4 words, 3 ideas). History's keys (the sights as keys, Maya, Asita's weeping, Kanthaka, Mara, Sujata, the two dead ends as his past, the Sarnath pillar) are not repeated. Cross-unit: the rains retreat is keyed here and in the-buddhas-teaching-stories (308c6fc1fd); this unit keeps it, the stories unit drops it. The First Council ground (391a3b0980 here; Ananda in the stories unit's 510d4b94e4) is kept apart by the stem fix recorded there. Two deathbed questions (d96dc15383, 5b2148e80b) ask different facts; acceptable."
+}

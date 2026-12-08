@@ -1,0 +1,98 @@
+{
+ "unit": "platos-cave-and-the-forms",
+ "questions": {
+  "981999a5c6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3d571c3226": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The soul's climb into the world of the mind' is a journey, not a light or a thing, so it sits oddly as what a fire 'stands for' and is the weakest of the four.",
+     "fix": "Swap for another part of the story's common reading that is a thing, e.g. 'The poets and leaders who shape what people believe' (what many readers take the carriers of the puppets to be; source it and say 'many readers' in the context)."
+    }
+   ]
+  },
+  "0d8073d5f0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Epicurus's line is about pleasure and does not name the good the stem is about, so it is the weakest of the four.",
+     "fix": "Optional: keep it (pleasure was Epicurus's highest good), or swap for another real line that names the good."
+    }
+   ]
+  },
+  "68da1c4af4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7e7c080a2d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem says a jury condemned Socrates and asks which part of the story recalls 'Socrates's fate'; every student knows from T1 that he was put to death, and only one choice (the prisoners would kill anyone who tried to free them) has a death in it. The other three (dragged up the path, prizes for naming shadows, dazzled and turning back) have nothing to do with a trial or a death, so the key is read off the stem.",
+     "fix": "Recast as an ideas question and move the Socrates link to the context: 'Plato wrote the cave story in Athens about 2,400 years ago. At its end, Socrates asks what the prisoners would do to anyone who tried to free them and lead them up to the light. What does he say they would do?' Choices: 'Seize him and put him to death' (key, 517a) / 'Follow him gladly up into the light' / 'Give him the honours they kept for the best watcher of shadows' (F8) / 'Beg him to lead each of them up in turn'. Context: 'Many readers hear in it Athens's sentence on Socrates in 399 BC.' Then add the age to 7d8615057b so the unit keeps its when-and-where."
+    }
+   ]
+  },
+  "7d8615057b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8abfc89267": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "143693e830": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "21fcf96475": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's 'known by the mind alone' and the key's 'reason about' echo each other, and the fourth choice's clause 'which copy only how things look' marks paintings as low on the line. The same clause also prints 7d8615057b's key and the meaning of 8abfc89267's line.",
+     "fix": "Cut 'known by the mind alone' ('In the highest part are the Forms. What did he put in the part just below them?') and shorten the fourth choice to 'Paintings and poems of gods and heroes'."
+    }
+   ]
+  },
+  "2451623399": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The set-up closely retells history T5's stem ('an untaught slave boy could do geometry ... by asking questions alone ... how to ...'), though the key differs (recollection, not the diagonal).",
+     "fix": "Vary the opening, e.g. lead with Meno's puzzle: 'In Plato's Meno, Meno asked how anyone can look for what he does not know. To answer, Socrates questioned a slave boy who had never studied geometry until the boy found how to draw a square twice the size of the first. What did Socrates say the boy had been doing?'"
+    }
+   ]
+  },
+  "49fa8f8b1e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key echoes the stem's own words ('not one brave deed or one fair law' and 'every just law and deed'), and it is the only choice that makes justice something real and perfect: the three wrong choices are all relativist or conventional (strength, agreement, a city's opinion), so a student who knows only that Plato was no relativist picks it.",
+     "fix": "Drop 'not one brave deed or one fair law' from the stem ('...asking people what courage is, or piety, or justice: what all brave things, or all just things, have in common.'), reword the key 'A perfect Form that every just thing only copies', and replace Protagoras's city relativism with a real non-relativist rival: Aristotle's 'A habit of good character, learned by doing just acts' (Nicomachean Ethics II.1, Ross: 'we become just by doing just acts'; source it)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two wrong choices are ideas the T5 units are set to key: Thrasymachus (plato-republic-and-aristotle-politics, per socrates-and-the-sophists's not_here) and Protagoras's 'whatever seems right to a city' (relativism-and-its-answers). The lead's ruling allows one.",
+     "fix": "The fix above removes Protagoras, leaving Thrasymachus as the one."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Eleven questions on eleven facts; Plato keyed once (8abfc89267) and Diogenes once (143693e830); strands ideas 4, words 4, lives 3. The scope is covered: the cave's picture and Plato's own key to it, the Good, education as turning the soul, the threat to the liberator, the Forms, the divided line, recollection in the Meno; history's keys (the shadows, the sun as the Good, the diagonal) are avoided, and the cave appears here once for the bank. The point that the Forms are known by the mind, not the eyes, recurs: it is 7d8615057b's key, the meaning of 8abfc89267's line, a wrong choice in 3d571c3226, and it is printed in 21fcf96475's stem and in 143693e830's context; trim 21fcf96475's stem so it does not answer the others. When-and-where: 7e7c080a2d carries 'about 2,400 years ago'; if it is recast as suggested, add the age to 7d8615057b ('As a young man in Athens, about 2,400 years ago, Plato learned from Cratylus...'), which keeps the life-to-thought link. 68da1c4af4 (the power to learn is in the soul already) and 2451623399 (recollection) are distinct facts but answer each other; acceptable."
+}

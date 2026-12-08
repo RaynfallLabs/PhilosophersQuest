@@ -1,0 +1,505 @@
+{
+ "unit": "locke-jefferson-and-the-declaration",
+ "questions": {
+  "b81461f7d2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotations 'that all men are created equal' and 'Life, Liberty and the pursuit of Happiness' match the Declaration",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Key: Jefferson wrote the first draft, in Philadelphia, June 1776, after the committee of five (appointed 11 June) gave him the task",
+     "result": "ok",
+     "source": "https://www.loc.gov/exhibits/jefferson/jeffdec.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Adams and Franklin: committee members who revised Jefferson's draft, did not write it",
+     "result": "ok",
+     "source": "https://www.loc.gov/exhibits/jefferson/jeffdec.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Paine: wrote Common Sense (January 1776), not the Declaration",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomas_Paine",
+     "note": ""
+    },
+    {
+     "claim": "Context: Jefferson of Virginia, 33 (born 13 April 1743), rented rooms (the second floor of the Graff house), about 250 years ago; adopted 4 July 1776",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomas_Jefferson",
+     "note": ""
+    }
+   ]
+  },
+  "ff8b95ca89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Locke's three rights: 'his property, that is, his life, liberty and estate' (s. 87); 'lives, liberties and estates, which I call by the general name, property' (s. 123); government exists for their preservation (s. 124)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Life, liberty and the pursuit of happiness': Jefferson's list in the Declaration, not Locke's three",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": "Locke wrote of 'the pursuit of happiness' in the Essay on Human Understanding (II.21), but never named it with life and liberty as a natural right government protects, so the choice is wrong in the stem's situation."
+    },
+    {
+     "claim": "Wrong choice 'Liberty, equality and brotherhood': the French revolutionary motto (first in Robespierre, 1790)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liberté,_égalité,_fraternité",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Food, clothing and housing': UDHR (1948) Art. 25, not Locke",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Universal_Declaration_of_Human_Rights",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'became the motto of the French Revolution'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liberté,_égalité,_fraternité",
+     "note": "Grokipedia: in the Revolution it was 'one among several revolutionary slogans'; it became France's official motto in 1848. Common shorthand; optional: 'a cry of the French Revolution and later the motto of France'."
+    },
+    {
+     "claim": "Context: Jefferson kept life and liberty and wrote 'the pursuit of Happiness' in place of property",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Locke",
+     "note": ""
+    },
+    {
+     "claim": "Context: Second Treatise dated 1689",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Locke",
+     "note": "Published late 1689, title page dated 1690."
+    }
+   ]
+  },
+  "8e78b9c179": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: the Declaration speaks of 'unalienable Rights' and names life and liberty among them",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Key: unalienable = cannot be taken away and cannot be surrendered or transferred",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Natural_rights_and_legal_rights",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (citizens only; granted by a king or government; may be sold like land): all contrary to the meaning",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Natural_rights_and_legal_rights",
+     "note": ""
+    },
+    {
+     "claim": "Context: governments are set up 'to secure these rights', not to grant them",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The Declaration gives such rights to \"all men\"'",
+     "result": "error",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": "The Declaration does not give rights: it says all men 'are endowed by their Creator' with them, and the same context says governments do not grant them. Fix: 'The Declaration says that \"all men\" have such rights, endowed by their Creator, not only citizens...'"
+    }
+   ]
+  },
+  "5d55159265": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Locke left England for the Dutch Republic in (September) 1683 to avoid arrest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Locke",
+     "note": ""
+    },
+    {
+     "claim": "He came home early in 1689 (12 February, in the ship that carried Princess Mary), after James II fled to France (23 December 1688) and Parliament offered the crown to William and Mary",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Glorious_Revolution",
+     "note": "Both houses resolved on 6 February to offer joint sovereignty; the formal offer was 13 February, the day after Locke landed. 'Had offered' holds by the 6 February vote."
+    },
+    {
+     "claim": "He published the Two Treatises that year (anonymously, late 1689, dated 1690)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Locke",
+     "note": ""
+    },
+    {
+     "claim": "Key: the people may set up 'a new legislative' when legislators destroy their property (s. 222), the 'breach of trust'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: kings as 'God's Lieutenants upon earth' (James I, speech to Parliament, 21 March 1610): not Locke",
+     "result": "ok",
+     "source": "https://history.hanover.edu/courses/excerpts/212jam1.html",
+     "note": "The fact sheet places the phrase in The True Law of Free Monarchies; the sourced wording is from the 1610 speech. The context names no work, so it stands."
+    },
+    {
+     "claim": "Wrong choice: obedience lasts as long as the power to protect (Hobbes, Leviathan ch. 21): not Locke",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: persuade, never use force (Crito: 'the alternative of obeying or convincing us'; no violence to his country): Locke allows force against force without authority",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/crito.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: most of it written years before; preface praises the people of England's 'love of their just and natural rights'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+     "note": ""
+    }
+   ]
+  },
+  "ed848c7d97": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Jefferson to Trumbull, Paris, 15 February 1789: Bacon, Locke and Newton 'the three greatest men that have ever lived, without any exception', who 'laid the foundation of those superstructures which have been raised in the Physical & Moral sciences'",
+     "result": "ok",
+     "source": "https://www.loc.gov/exhibits/jefferson/18.html",
+     "note": "'Sciences of nature and of right and wrong' is a fair child-level gloss of 'Physical & Moral sciences'."
+    },
+    {
+     "claim": "The three portraits hung in the Parlor at Monticello (Bacon, Newton, Locke)",
+     "result": "ok",
+     "source": "https://www.monticello.org/house-gardens/parlor",
+     "note": ""
+    },
+    {
+     "claim": "Key: Francis Bacon and Isaac Newton",
+     "result": "ok",
+     "source": "https://www.loc.gov/exhibits/jefferson/18.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Plato and Aristotle; Galileo and Descartes; Hobbes and Hume: not in Jefferson's trinity",
+     "result": "ok",
+     "source": "https://www.loc.gov/exhibits/jefferson/18.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'my trinity' (to Benjamin Rush, 16 January 1811)",
+     "result": "ok",
+     "source": "https://tjrs.monticello.org/node/269",
+     "note": ""
+    },
+    {
+     "claim": "Context: Voltaire called Bacon the 'father of experimental philosophy' (Letters Concerning the English Nation)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Francis_Bacon",
+     "note": ""
+    },
+    {
+     "claim": "Context: Newton found the laws of motion and gravity",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Isaac_Newton",
+     "note": ""
+    }
+   ]
+  },
+  "e5f65be913": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A Summary View of the Rights of British America (1774), addressed to George III ('Open your breast, sire'), helped establish his reputation as a writer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/A_Summary_View_of_the_Rights_of_British_America",
+     "note": ""
+    },
+    {
+     "claim": "Key quotation 'The God who gave us life gave us liberty at the same time' is in A Summary View",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/jeffsumm.asp",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Give me liberty, or give me death': Patrick Henry, 23 March 1775, as reconstructed by William Wirt (1817); context says 'as later reported'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Patrick_Henry",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'These are the times that try men's souls': opens Paine's first American Crisis (December 1776)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_American_Crisis",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Liberty cannot be preserved without a general knowledge among the people': John Adams, Dissertation on the Canon and Feudal Law, 1765",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/a-dissertation-on-the-canon-and-feudal-law/",
+     "note": ""
+    },
+    {
+     "claim": "Context: rights 'as derived from the laws of nature, and not as the gift of their chief magistrate'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/jeffsumm.asp",
+     "note": ""
+    },
+    {
+     "claim": "Context: two years later Adams and Franklin left the drafting to him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomas_Jefferson",
+     "note": "Grokipedia: they 'deferred to him due to his reputation as a skilled writer'."
+    }
+   ]
+  },
+  "6fcacaf35e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key quotation 'the end of law is not to abolish or restrain, but to preserve and enlarge freedom' is Locke, Second Treatise s. 57",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Hobbes, Bacon, Paine: none wrote the line; all English-born, so 'English thinker' does not give it away",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: s. 57 adds 'where there is no law, there is no freedom' and liberty is 'to be free from restraint and violence from others'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Hobbes called laws 'artificial chains' (Leviathan ch. 21, 'Artificiall Chains, called Civill Lawes')",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Paine called government in its best state 'a necessary evil' (Common Sense)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/147/147-h/147-h.htm",
+     "note": ""
+    }
+   ]
+  },
+  "1c6dfd6e08": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Locke (born 1632) grew up in the 1640s while his father served as a captain of Parliamentarian cavalry (under Alexander Popham) in the Civil War against Charles I",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Locke",
+     "note": ""
+    },
+    {
+     "claim": "Kings of that century claimed God-given right to rule (James I: kings are 'God's lieutenants upon earth')",
+     "result": "ok",
+     "source": "https://history.hanover.edu/courses/excerpts/212jam1.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: rightful power from consent: 'no one can be put out of this estate, and subjected to the political power of another, without his own consent' (s. 95)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice strength: Thrasymachus, 'justice is nothing else than the advantage of the stronger' (Republic I)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thrasymachus",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice wisdom: Plato's philosopher-kings (Republic V)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philosopher_king",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice long custom: Burke, 'a Constitution, whose sole authority is, that it has existed time out of mind' (speech on the representation, 1782)",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-vol-4-miscellaneous-writings-speech-on-the-reform-of-the-representation-of-the-commons-in-parliament/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the First Treatise answers Filmer's case for kings' God-given power",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Two_Treatises_of_Government",
+     "note": "Grokipedia: the First Treatise is \"a refutation of Sir Robert Filmer's patriarchal absolutism\"."
+    }
+   ]
+  },
+  "3a6ae6ac8d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'Jefferson wrote his last letter ten days before he died' (the Weightman letter of 24 June 1826)",
+     "result": "error",
+     "source": "https://www.heraldnet.com/news/jeffersons-last-4th-of-july-grounds-of-hope-for-others",
+     "note": "Long called his last letter, but J. Jefferson Looney, editor of the Papers of Thomas Jefferson: Retirement Series, found (2004) two letters written the next day, 25 June 1826, the very last about a wine shipment (Founders Online lists 'From Thomas Jefferson to George Stevenson, 25 June 1826'). Fix: 'In one of the last letters he wrote, ten days before he died, ...' (and the same in the context if it is ever called his last)."
+    },
+    {
+     "claim": "Weightman letter dated Monticello, 24 June 1826, declining for ill health the invitation to Washington's fiftieth-anniversary celebration; he died 4 July 1826",
+     "result": "ok",
+     "source": "https://loc.gov/exhibits/jefferson/214.html",
+     "note": ""
+    },
+    {
+     "claim": "Quotation 'the mass of mankind has not been born with saddles on their backs, nor a favored few booted and spurred, ready to ride them'",
+     "result": "ok",
+     "source": "https://loc.gov/exhibits/declara/rcwltr.html",
+     "note": "The sentence goes on 'legitimately, by the grace of God'; the cut does not change the meaning. Optional: end the quote with '...ready to ride them legitimately, by the grace of God'."
+    },
+    {
+     "claim": "Key: no one has a right from birth to rule others",
+     "result": "ok",
+     "source": "https://loc.gov/exhibits/declara/rcwltr.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: some born to rule, others to serve (Aristotle, Politics I.5, 'from the hour of their birth, some are marked out for subjection, others for rule')",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: animals can suffer (Bentham, IPML ch. 17 note: 'Can they suffer?')",
+     "result": "ok",
+     "source": "https://www.laits.utexas.edu/poltheory/bentham/ipml/ipml.c17.s01.n02.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: live simply (Diogenes, the jar, voluntary poverty)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Diogenes",
+     "note": ""
+    }
+   ]
+  },
+  "cd38f15d4d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Jefferson president from 1801; first inaugural address 4 March 1801",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/jefinau1.asp",
+     "note": ""
+    },
+    {
+     "claim": "Quotations 'a wise and frugal Government', 'This is the sum of good government'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/jefinau1.asp",
+     "note": ""
+    },
+    {
+     "claim": "Key: 'shall restrain men from injuring one another, shall leave them otherwise free to regulate their own pursuits of industry and improvement'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/jefinau1.asp",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'shall not take from the mouth of labor the bread it has earned'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/jefinau1.asp",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: a power that keeps all in awe (Hobbes, Leviathan ch. 13)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: a city that trains citizens in goodness (Aristotle, Politics III.9, 'virtue must be the care of a state which is truly so called')",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.3.three.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: goods in common (More's Utopia, 1516: private property abolished)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Utopia_(book)",
+     "note": ""
+    }
+   ]
+  },
+  "e9c420f9eb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Locke's first working years as a scholar at Christ Church, Oxford (Senior Student 1658, Lecturer in Greek 1660, Rhetoric 1663)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/locke/",
+     "note": ""
+    },
+    {
+     "claim": "Stem premise: 'How did he come to write about government?' (implying he first wrote on government through Ashley)",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Two_Tracts_on_Government",
+     "note": "Locke had already written about government as an Oxford scholar: the Two Tracts on Government (1660-1662, unpublished until 1967), before he met Ashley in 1666. Fix the stem to ask what drew him into politics, e.g. 'How was he drawn into the politics of his day, and so to the book on government that made his name?' The key then stands (SEP: living with Ashley 'Locke found himself at the very heart of English politics')."
+    },
+    {
+     "claim": "Key: in 1667 he moved into Lord Ashley's London house (Exeter House) as his personal physician, then secretary and adviser",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Locke",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: taught mathematics to a prince who became king (Hobbes, to the future Charles II, Paris 1646-48)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomas_Hobbes",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: secretary of his city's government for years (Machiavelli, Florence 1498-1512)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Niccolò_Machiavelli",
+     "note": "Locke did hold secretary posts (Lords Proprietors of Carolina 1668-71; Council of Trade 1673-74), but national and colonial, not his city's; the qualifier keeps the choice wrong."
+    },
+    {
+     "claim": "Wrong choice: rose through the law to the king's highest judge (Bacon, Lord Chancellor 1618)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Francis_Bacon",
+     "note": ""
+    },
+    {
+     "claim": "Context: Ashley, later Earl of Shaftesbury (1672), opposed absolute monarchy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anthony_Ashley_Cooper,_1st_Earl_of_Shaftesbury",
+     "note": ""
+    },
+    {
+     "claim": "Context: in his service, scholars think, Locke wrote most of the Two Treatises",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Locke",
+     "note": "Wikipedia: 'perhaps at Shaftesbury's prompting'; SEP dates them to the Exclusion crisis, 1681."
+    },
+    {
+     "claim": "Context: Machiavelli served Florence as a secretary for fourteen years (1498-1512)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Niccolò_Machiavelli",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "3 errors, all small wording fixes: 8e78b9c179 context says the Declaration 'gives' rights (it says the Creator endows them); 3a6ae6ac8d calls the Weightman letter Jefferson's 'last letter' (two later letters of 25 June 1826 are known); e9c420f9eb asks how Locke 'came to write about government', but he wrote the Two Tracts on Government at Oxford (1660-62) before Ashley. Minor note for the fact sheet: 'God's Lieutenants upon earth' is from James I's 1610 speech to Parliament (the sheet places it in The True Law of Free Monarchies); no question names the work."
+}
