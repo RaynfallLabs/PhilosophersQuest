@@ -1,0 +1,356 @@
+{
+ "unit": "tricks-that-fool-us",
+ "questions": {
+  "bd9e3fa9de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Latin fallere means 'to deceive'; English fallacy came from it (via fallacia, fallax, Old French fallace)",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/fallacy ; https://en.wiktionary.org/wiki/fallo",
+     "note": "Wiktionary 'fallacy': Old French fallace < Latin fallacia ('deception, deceit') < fallax ('deceptive') < fallere ('to deceive'). Wiktionary 'fallo': senses 'to deceive, beguile, trick, cheat, delude...'. Grokipedia gives fallacia/fallax only, consistent."
+    },
+    {
+     "claim": "Wrong choice 'To fall' is wrong",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/fallo",
+     "note": "None of fallo's senses is 'to fall'; the PIE root's sense 'to stumble' shifted to 'deceive' before Latin."
+    },
+    {
+     "claim": "Wrong choices 'To argue' and 'To question' are wrong",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/fallo",
+     "note": "Not among fallo's senses (deceive; be mistaken; escape notice; appease; swear falsely)."
+    },
+    {
+     "claim": "Context: a fallacy is a bad argument that looks like a good one, and can fool its maker as well as the hearers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fallacy ; https://plato.stanford.edu/entries/fallacies/",
+     "note": "Wikipedia: faulty reasoning that 'may appear to be well-reasoned'; invoked intentionally to deceive or 'unintentionally because of human limitations such as carelessness'. SEP working definition: 'an argument that seems to be better than it really is'."
+    },
+    {
+     "claim": "Context: English false comes from the same Latin verb",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/false",
+     "note": "false < Old English fals < Latin falsus, 'perfect passive participle of fallo'."
+    },
+    {
+     "claim": "Context: fall comes from Old English and has no link to fallacy",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/fall ; https://en.wiktionary.org/wiki/fallo",
+     "note": "fall < Old English feallan < Proto-Germanic *fallana < PIE *h3elh1-; fallere < PIE *(s)gwh2el- (de Vaan). Different roots; Wiktionary's 'fall' entry does not mention fallere."
+    }
+   ]
+  },
+  "ee35718544": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a fallacy is a flaw in the reasoning, not in the conclusion, so a fallacious argument can end in a true conclusion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fallacy ; https://iep.utm.edu/fallacy/",
+     "note": "Wikipedia: 'A fallacy does not necessarily lead to a false conclusion: it may accidentally be a result of invalid reasoning.' IEP: 'A fallacy is a kind of error in reasoning'; 'Truth can be obtained from bad reasoning if the errors cancel out.'"
+    },
+    {
+     "claim": "Wrong choice: a true conclusion makes up for any flaw in the reasoning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fallacy",
+     "note": "Truly wrong: the argument remains fallacious whatever the truth of its conclusion."
+    },
+    {
+     "claim": "Wrong choice: a fallacy is a conclusion that is only partly false",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "Truly wrong: a fallacy is an error in reasoning, not a kind of conclusion."
+    },
+    {
+     "claim": "Wrong choice: a fallacy is a lie",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fallacy ; https://iep.utm.edu/fallacy/",
+     "note": "Truly wrong in the logician's sense the stem names: fallacies may be committed unintentionally through carelessness (Wikipedia); IEP: 'most researchers say fallacies may be created unintentionally or intentionally'."
+    },
+    {
+     "claim": "Context: honest people often commit fallacies by mistake; a true conclusion does not mend bad reasoning; a true claim can be reached by a bad route",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fallacy ; https://plato.stanford.edu/entries/fallacies/",
+     "note": "Wikipedia (unintentional, carelessness); SEP quotes Copi: 'errors in reasoning into which we may fall because of carelessness and inattention to our subject matter'."
+    }
+   ]
+  },
+  "27be01871c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: ad hominem is Latin for 'to the man'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ad_hominem ; https://iep.utm.edu/fallacy/",
+     "note": "Grokipedia: 'literally translating to \"to the man\" or \"to the person\"'. IEP: 'to the person'. Wikipedia: 'argument directed at the person'."
+    },
+    {
+     "claim": "Key: an argument stands or falls on its reasons, not on its speaker",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ad_hominem ; https://iep.utm.edu/fallacy/",
+     "note": "Grokipedia: soundness 'hinges on its logical structure, evidence, and premises, independent of the proponent's personal qualities'. IEP: the reasoning 'should stand or fall on the scientific evidence'."
+    },
+    {
+     "claim": "Wrong choice: it fails because it is rude",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "The fault is irrelevance to the argument, not manners."
+    },
+    {
+     "claim": "Wrong choice: the faults named may be untrue",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ad_hominem",
+     "note": "Not why it fails: even a true charge leaves the reasons untouched (Wikipedia: 'a disposition to make a certain argument does not make the argument invalid')."
+    },
+    {
+     "claim": "Wrong choice: the attacker may have the same faults himself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ad_hominem",
+     "note": "That is the tu quoque reply ('you too'), a second deflection, not a reason; not keyed here."
+    },
+    {
+     "claim": "Context: IEP's example of a fifteen-year-old's account of Kepler's astronomy dismissed for her age; her reasoning should stand or fall on the evidence",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "IEP: 'What she says about Johannes Kepler's astronomy of the 1600s must be just so much garbage. Do you realize she's only fifteen years old?'; 'That reasoning should stand or fall on the scientific evidence.'"
+    }
+   ]
+  },
+  "221230d0e9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: argumentum ad populum, 'appeal to the people'; argues a claim is true because most people believe it; also called the bandwagon fallacy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Argumentum_ad_populum",
+     "note": "Wikipedia: 'appeal to the people'; 'asserts a claim is true, good, or correct because many people allegedly think so'; other names include 'bandwagon fallacy'. Grokipedia: 'argument to the people'."
+    },
+    {
+     "claim": "Key: many people can believe the same mistake at the same time",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Argumentum_ad_populum ; https://plato.stanford.edu/entries/fallacies/",
+     "note": "Grokipedia: 'widespread belief does not causally entail truth'. SEP: 'that something is widely practised or believed is not compelling evidence that it is true'."
+    },
+    {
+     "claim": "Wrong choices: a crowd is always wrong; only a few experts can know truth; a belief can be trusted only after centuries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Argumentum_ad_populum ; https://en.wikipedia.org/wiki/Geocentric_model",
+     "note": "Each overshoots or is false: popularity is no evidence either way; Grokipedia allows expert consensus as inductive evidence but not 'only experts can ever know'; geocentrism lasted over a millennium and was false."
+    },
+    {
+     "claim": "Context: for more than a thousand years most learned Europeans held that the Sun and planets circle the Earth, and they were wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geocentric_model ; https://grokipedia.com/page/Argumentum_ad_populum",
+     "note": "Wikipedia: predominant description of the cosmos in European ancient civilizations; for over a millennium European and Islamic astronomers assumed Ptolemy's model; superseded from the late 16th century. Grokipedia cites the geocentric model as an ad populum example."
+    },
+    {
+     "claim": "Context: the bandwagon carried the band in a circus parade; in 1848 the clown Dan Rice invited presidential candidate Zachary Taylor aboard his; 'jumping on the bandwagon' came from it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bandwagon_effect ; https://grokipedia.com/page/Bandwagon_effect ; https://en.wikipedia.org/wiki/Dan_Rice",
+     "note": "Wikipedia: phrase first appeared in 1848 in Taylor's campaign; 'Dan Rice, a famous and popular circus clown of the time, invited Taylor to join his circus bandwagon'. Grokipedia: Rice 'invited Whig presidential candidate Zachary Taylor to ride atop his bandwagon'. Dan Rice article: 'whence the expression to jump on the bandwagon'. No date for the phrase is keyed (the sources differ on its first record), which is right."
+    }
+   ]
+  },
+  "191fa5a22c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: false dilemma also called the either-or fallacy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/False_dilemma ; https://en.wikipedia.org/wiki/False_dilemma",
+     "note": "Grokipedia: 'also known as a false dichotomy or the either-or fallacy'. Wikipedia lists 'Either/or fallacy'."
+    },
+    {
+     "claim": "Key: it leaves out other outcomes that are really possible",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/False_dilemma",
+     "note": "Wikipedia: a premise 'that erroneously limits what options are available'; 'oversimplifies the choice by excluding viable alternatives'."
+    },
+    {
+     "claim": "Wrong choice: any choice between two things is a fallacy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/False_dilemma ; https://en.wikipedia.org/wiki/False_dilemma",
+     "note": "Grokipedia contrasts 'legitimate dilemmas, which genuinely present exhaustive and mutually exclusive choices'; Wikipedia: real dichotomies exist, such as an event having happened or not."
+    },
+    {
+     "claim": "Wrong choices: goal too hard; one loss sets off a chain of disasters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/False_dilemma",
+     "note": "Neither is what makes it a false dilemma; the second describes a slippery slope, which the coach's line does not make."
+    },
+    {
+     "claim": "Context: a real choice between two can be fair, as when a thing either happened or did not",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/False_dilemma",
+     "note": "Wikipedia's own example of a real dichotomy."
+    }
+   ]
+  },
+  "3f2b65c594": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a straw man argues against a view the other person never held",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man ; https://iep.utm.edu/fallacy/",
+     "note": "Wikipedia: 'refuting an argument different from the one actually under discussion'. IEP: attributing 'an easily refuted position to your opponent, one that the opponent would not endorse'. Ben's 'stop learning altogether' is such a position."
+    },
+    {
+     "claim": "Wrong choice: he attacked Ann herself (ad hominem)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ad_hominem",
+     "note": "Ben attacks a twisted view, not Ann's character, motives or circumstances; truly wrong."
+    },
+    {
+     "claim": "Wrong choices: claimed most people agree; disagreeing is unfair",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man",
+     "note": "Ben makes no appeal to popularity, and disagreement itself is no fallacy."
+    },
+    {
+     "claim": "Context: the straw man beats a weaker version and acts as if the real view were beaten",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/ ; https://grokipedia.com/page/Straw_man",
+     "note": "IEP: 'believing you have thereby undermined the real man, the opponent's actual position'. Grokipedia: 'distorts, exaggerates, or fabricates'."
+    },
+    {
+     "claim": "Context: the fair habit is sometimes called steelmanning, answering the strongest form of the other side's view",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man ; https://grokipedia.com/page/Straw_man",
+     "note": "Wikipedia: steelmanning is 'the opposite of a straw man argument'; Grokipedia: 'reconstructing an opponent's position in its strongest, most coherent formulation'."
+    }
+   ]
+  },
+  "de0e84d3be": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the name's picture is a dummy stuffed with straw, easy to knock down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man ; https://grokipedia.com/page/Straw_man",
+     "note": "Wikipedia: the term's use 'suggests a human figure made of straw that is easy to knock down or destroy', such as 'a military training dummy, scarecrow, or effigy'. Grokipedia: first 'a literal doll or scarecrow constructed from bound straw' (1590s)."
+    },
+    {
+     "claim": "Wrong choice: a witness with straw in his shoe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man",
+     "note": "Wikipedia: 'A common but false etymology is that it refers to men who stood outside courthouses with a straw in their shoe to signal their willingness to be a false witness.'"
+    },
+    {
+     "claim": "Wrong choices: the last straw (camel's back); a drowning man grasping at a straw",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man",
+     "note": "Real straw sayings with no part in the fallacy's name; no source links either to it."
+    },
+    {
+     "claim": "Context: no one knows who first used the phrase",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man",
+     "note": "Wikipedia: 'The term's origins are a matter of debate.' SEP offers Watts's 'images of straw' only as a possible source."
+    },
+    {
+     "claim": "Context: 'man of straw' used for an imaginary opponent set up to be beaten by about 1620",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man ; https://grokipedia.com/page/Straw_man",
+     "note": "Wikipedia (citing the Online Etymology Dictionary): 'man of straw' traced to 1620 as 'an easily refuted imaginary opponent in an argument'; Grokipedia: 'by the 1620s'."
+    },
+    {
+     "claim": "Context: the straw-in-shoes tale is often told about the name, but it is not true",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Straw_man",
+     "note": "Wikipedia calls it 'a common but false etymology': what is false is the tale as the ORIGIN of the name. Optional sharper wording: 'but the name does not come from it' (old phrase books do report such hired witnesses, so 'it is not true' is best read as about the name)."
+    }
+   ]
+  },
+  "4c8093a66e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a slippery slope never shows why each step must lead to the next",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slippery_slope ; https://grokipedia.com/page/Slippery_slope",
+     "note": "Wikipedia: a fallacy 'When the initial step is not demonstrably likely to result in the claimed effects'. Grokipedia: 'without providing evidence or reasoning to support the likelihood of each intermediate step occurring'."
+    },
+    {
+     "claim": "Wrong choice: any warning about what might happen later is a fallacy",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/ ; https://grokipedia.com/page/Slippery_slope",
+     "note": "IEP: 'Arguments of this form may or may not be fallacious depending on the probabilities involved in each step'; Walton: 'not presumptively fallacious'."
+    },
+    {
+     "claim": "Wrong choices: one cookie can never do harm; only two choices offered",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/False_dilemma",
+     "note": "The first is not the logical fault (and overclaims); the second describes a false dilemma, which the cookie chain is not."
+    },
+    {
+     "claim": "Context: a slide that cannot be stopped; a warning whose every step really is likely can be a good argument",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Slippery_slope ; https://en.wikipedia.org/wiki/Slippery_slope",
+     "note": "Grokipedia: 'an inexorable sequence of causally linked events', from 'the imagery of a steep, frictionless incline'. Wikipedia: 'non-fallacious forms of the argument can also exist'."
+    }
+   ]
+  },
+  "a885a523a0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: hasty means judging a whole group from far too few cases",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Faulty_generalization ; https://iep.utm.edu/fallacy/",
+     "note": "Wikipedia: 'reaching an inductive generalization based on insufficient evidence'; other names 'fallacy of insufficient sample', 'unrepresentative sample'. IEP: an argument 'based on too small a sample'."
+    },
+    {
+     "claim": "Wrong choices: decided while angry; decided in less than a day; spoke before anyone could reply",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Faulty_generalization ; https://iep.utm.edu/fallacy/",
+     "note": "None is the logical fault. Wikipedia does say 'making a rushed conclusion without considering all the variables or enough evidence', but the rush it means is too little evidence, which the stem's 'in the logician's sense' and the context make plain; IEP's and Wikipedia's own examples turn on sample size, not time."
+    },
+    {
+     "claim": "Context: hasty when it rests on too few cases or untypical ones; a day's thousand meetings outweigh a month's two",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Faulty_generalization",
+     "note": "Wikipedia names both insufficient and unrepresentative samples (a dozen people, all children, in a town seen once)."
+    },
+    {
+     "claim": "Illustration: a traveller judging a city from two rude waiters",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "Same shape as IEP's example: 'I've met two people in Nicaragua so far, and they were both nice to me. So, all people I will meet in Nicaragua will be nice to me.'"
+    }
+   ]
+  },
+  "df22f3a07a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a fact about the speaker matters when a claim rests on his word alone, as a witness's does",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ad_hominem ; https://grokipedia.com/page/Ad_hominem",
+     "note": "Wikipedia: of a witness once convicted for lying, 'if his argument would be that the witness should not be trusted, that would not be a fallacy'. Grokipedia: 'Relevance often arises in testimonial or authority-based arguments', e.g. 'a witness's history of perjury undermining their reliability'."
+    },
+    {
+     "claim": "Wrong choice: when he is much younger than the people he argues with",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "IEP's Kepler example is the reverse: dismissing a fifteen-year-old for her age is the fallacy; her reasoning 'should stand or fall on the scientific evidence'. (IEP allows that age may bear on her credibility as an authority, which is the key's case of taking someone's word, not age relative to opponents.)"
+    },
+    {
+     "claim": "Wrong choices: listeners dislike him; he once made a mistake in an earlier argument",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ad_hominem",
+     "note": "Neither 'logically pertains to the argument's premises' (Grokipedia's test); a past slip is not a record of lying in testimony."
+    },
+    {
+     "claim": "Context: a record of lying is a fair reason not to trust a witness's word, though it does not prove he is lying this time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ad_hominem",
+     "note": "Wikipedia: concluding that the witness is lying now would be the fallacy; arguing he should not be trusted is not."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten questions check out against Grokipedia, Wikipedia, Wiktionary, the IEP and the SEP (WebFetch only; no WebSearch). Two small notes, neither an error: (1) the IEP's own 'Bandwagon' entry treats the bandwagon as an appeal to novelty ('what most everyone is coming to believe') and lists 'appeal to the people' apart, while Wikipedia and Grokipedia give 'bandwagon fallacy' as another name of argumentum ad populum, so 221230d0e9's equation stands on Wikipedia/Grokipedia. (2) de0e84d3be's context 'but it is not true' is right if read as about the NAME (Wikipedia: 'a common but false etymology'); 'but the name does not come from it' would be sharper. Scope: no question keys a T3/T4/T5 fact; tu quoque appears only as a wrong choice (27be01871c), unnamed; the Dan Rice story is told as fact in Wikipedia, Grokipedia and the Dan Rice article, and no date for the phrase is keyed."
+}

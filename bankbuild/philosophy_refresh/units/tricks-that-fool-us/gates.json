@@ -1,8 +1,8 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "bd9e3fa9de": {
+  "83a1f15e5b": {
    "fail": [],
    "warn": [],
    "info": [
@@ -14,15 +14,16 @@
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
     "voice: short(20<30)"
    ],
    "flag": []
   },
-  "27be01871c": {
+  "fb61e5fe0f": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+   ],
    "flag": []
   },
   "221230d0e9": {
@@ -39,18 +40,20 @@
    ],
    "flag": []
   },
-  "3f2b65c594": {
+  "fa40d40379": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: short(24<30)"
+   ],
    "flag": []
   },
-  "de0e84d3be": {
+  "5c0e5c2a49": {
    "fail": [],
    "warn": [],
    "info": [
     "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: short(27<30)"
+    "voice: short(23<30)"
    ],
    "flag": []
   },
