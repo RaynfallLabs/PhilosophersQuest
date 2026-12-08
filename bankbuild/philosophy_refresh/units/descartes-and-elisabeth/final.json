@@ -211,29 +211,6 @@
     "F27"
    ],
    "grade_note": "Elisabeth's reply shows a 7th grader that a reader could press a great philosopher and propose another answer; the choices are the real rival answers to her question, told without a verdict on which is right."
-  },
-  {
-   "tier": 3,
-   "topic": "descartes-and-elisabeth",
-   "strand": "lives",
-   "question": "Princess Elisabeth of Bohemia, in exile at The Hague, fell into a long illness in 1645. René Descartes wrote to help her, and the two went on to read Seneca's On the Happy Life together in their letters. What did Elisabeth argue to him?",
-   "answer": "Some illnesses take away the power of reasoning altogether",
-   "choices": [
-    "Sickness hinders the body, but not the power to choose",
-    "Some illnesses take away the power of reasoning altogether",
-    "The commonest cause of a slow fever is sadness",
-    "The mind is born with the body, and grows and ages with it"
-   ],
-   "context": "In her letter of 16 August 1645 Elisabeth doubted that the happiness Descartes described could be reached without things that do not depend on the will, \"since there are illnesses that take away the power of reasoning altogether\" (a plain rendering of her French). It was Descartes who had written to her in May that the commonest cause of a slow fever is sadness; Epictetus taught that sickness hinders the body but not the power to choose, and the Roman poet Lucretius that the mind is born with the body and grows and ages with it. Her request that Descartes define the passions led to his last book, The Passions of the Soul (1649).",
-   "facts": [
-    "F18",
-    "F43",
-    "F3",
-    "F32",
-    "F44",
-    "F19"
-   ],
-   "grade_note": "Places Elisabeth in exile at The Hague in the 1640s and ties her long illness to the letters it led to (SEP), in which she argued that the body can take away the mind's power to reason, a point that bears on Descartes's teaching that mind and body are separate."
   }
  ],
  "revised": {
@@ -267,5 +244,11 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [
+  {
+   "old_hash": "4fdd0b05ec",
+   "question": "Princess Elisabeth of Bohemia, in exile at The Hague, fell into a long illness in 1645. René Descartes wrote to help her, and the two went on to read Seneca's On the Happy Life together in their letters. What did Elisabeth argue to him?",
+   "why": "failed the re-check: A wrong choice is something Elisabeth herself argued to Descartes in the illness letters the stem describes. 'The commonest cause of a slow fever is sadness' is Descartes's line of 18 May 1645, but in her reply of 24 May 1645 Elisabeth wrote that, for someone who cannot take much exercise, a long oppression of the heart by sadness is enough to block the spleen and infect the body ('une longue oppression de coeur par la tristesse, pour opiler la rate'), and that she imagined her slow fever and dry cough came from it ('Ie m'imagine que la fieure lente & la toux seiche ... vient de la'). The stem asks only 'What did Elisabeth argue to him?' after her illness and Descartes's help, so a well-read player can defend this choice, and there is no longer exactly one defensible answer. The context's 'It was Descartes who had written ...' presents it as a clean mix-up, which it is not. Fix: swap that choice for a line Elisabeth never put to him (another thinker's real line on mind and illness), or tie the stem to her August 1645 letter on Seneca's book. The rest checks: the key's French (16 August 1645, 'des maladies qui ostent tout a fait le pouuoir de raisonner'), Lucretius III ('with body grows and ages', Leonard), and no claim that she drew the point from her own sickness."
+  }
+ ]
 }

@@ -178,12 +178,12 @@
    "question": "A night of religious experience in November 1654 turned Blaise Pascal's life toward his faith, and in his last years he gathered notes for a book defending Christianity. He died in Paris in 1662, aged 39, after years of illness. What became of those notes?",
    "answer": "His family and friends sorted them and printed them eight years later",
    "choices": [
-    "They were lost, until a scholar found the only copy in a monastery",
+    "They were lost, until a scholar found a copy in a monastery",
     "His family and friends sorted them and printed them eight years later",
     "They survive only as short sayings quoted in the books of later writers",
     "He asked that they be burned, but they were published against his wish"
    ],
-   "context": "Pascal had tied his notes into bundles but left no order for them; his sister Gilberte kept the papers, and the Port-Royal circle, with his nephew Étienne Périer among the editors, published them in 1670 as the Pensées, or \"Thoughts\". Lucretius's poem survived in a single copy found in a monastery in 1417; Heraclitus survives only in other writers' quotations; and Virgil, dying with his Aeneid unfinished, asked that it be burned, but the emperor Augustus had it published.",
+   "context": "Pascal had tied his notes into bundles but left no order for them; his sister Gilberte kept the papers, and the Port-Royal circle, with his nephew Étienne Périer among the editors, published them in 1670 as the Pensées, or \"Thoughts\". a copy of Lucretius's lost poem was found in a monastery in 1417; Heraclitus survives only in other writers' quotations; and Virgil, dying with his Aeneid unfinished, asked that it be burned, but the emperor Augustus had it published.",
    "facts": [
     "F7",
     "F10",
@@ -255,5 +255,13 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [],
+ "lead_edits": [
+  {
+   "hash": "5e88c5fc7b",
+   "old_hash": "5e88c5fc7b",
+   "field": "choices+context",
+   "what": "re-checker's fail fixed: Lucretius's poem did not survive in a single copy (several medieval copies); 'the only copy' -> 'a copy', context reworded"
+  }
+ ]
 }
