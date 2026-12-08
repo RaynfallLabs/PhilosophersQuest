@@ -1,0 +1,112 @@
+{
+ "unit": "tocquevilles-america",
+ "questions": {
+  "c4b9caf128": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the French government sent Tocqueville and Beaumont (1831) to study America's prisons / penitentiary system", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville ; https://en.wikipedia.org/wiki/Gustave_de_Beaumont ; https://grokipedia.com/page/Alexis_de_Tocqueville", "note": "Wikipedia: 'a mission to examine prisons and penitentiaries in the United States'; Beaumont page: 'a commission from King [Louis-Philippe] to inspect American prison systems'; Grokipedia: Interior Ministry commission, the penitentiary system the stated task. Who commissioned them differs by source (king vs Interior Ministry); the stem's 'their government' covers both."},
+    {"claim": "Wrong choices (courts, schools, banks) were not the mission", "result": "ok", "source": "https://grokipedia.com/page/Democracy_in_America", "note": "Grokipedia: 'Officially commissioned to study the American penitentiary system.'"},
+    {"claim": "Both were young French magistrates", "result": "ok", "source": "https://grokipedia.com/page/Alexis_de_Tocqueville ; https://en.wikipedia.org/wiki/Gustave_de_Beaumont", "note": "Tocqueville juge auditeur at Versailles from 5 April 1827; Beaumont King's Prosecutor at Versailles from 1826. Grokipedia dates Tocqueville's resignation to 8 April 1831, days before sailing; as a description of the two young men the stem is fair."},
+    {"claim": "Sailed 1831; about nine months of travel", "result": "ok", "source": "https://grokipedia.com/page/Alexis_de_Tocqueville ; https://en.wikipedia.org/wiki/Alexis_de_Tocqueville", "note": "Le Havre April 1831, Newport 9 May 1831, left New York 20 February 1832; Wikipedia 'He returned within nine months'."},
+    {"claim": "Context: report On the Penitentiary System in the United States (1833)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gustave_de_Beaumont", "note": "'Du systeme penitentiaire aux Etats-Unis, et de son application en France', two volumes, 1833 (the context shortens the title, acceptable)."},
+    {"claim": "Context quote: 'I confess that in America I saw more than America; I sought the image of democracy itself' (vol. 1, Introduction)", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Introduction", "note": ""},
+    {"claim": "Context: volumes 1835 and 1840", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville", "note": ""}
+   ]
+  },
+  "23daa2a01b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Born in Paris in 1805 of an old noble family", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville ; https://grokipedia.com/page/Alexis_de_Tocqueville", "note": "29 July 1805, Paris."},
+    {"claim": "The Terror guillotined his great-grandfather Malesherbes; his parents escaped only when Robespierre fell", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville ; https://grokipedia.com/page/Alexis_de_Tocqueville", "note": "Wikipedia: 'the great-grandson of the statesman Malesherbes, who was guillotined'; parents 'might have faced the guillotine but for the fall in 1794 of Maximilien Robespierre'. (Wikipedia says 1793, Grokipedia 1794 for Malesherbes's death; no year is printed, so no issue.)"},
+    {"claim": "Introduction calls the development of equality 'a providential fact'", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Introduction", "note": "'The gradual development of the equality of conditions is therefore a providential fact'; 'the spread of equality' is a fair paraphrase."},
+    {"claim": "Key: first duty is to educate the democracy and adapt its government to the age", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Introduction", "note": "'The first duty which is at this time imposed upon those who direct our affairs is to educate the democracy; ... to adapt its government to time and place, and to modify it in compliance with the occurrences and the actors of the age.'"},
+    {"claim": "Wrong choices: copy America's laws / restore the nobles / one strong ruler are not his advice", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm ; https://en.wikisource.org/wiki/Democracy_in_America/Introduction", "note": "Vol. 1 ch. 17: 'I am very far from thinking that we ought to follow the example of the American democracy, and copy the means'; Introduction: an impulse so old cannot 'be checked by the efforts of a generation'."},
+    {"claim": "Context: 'very far' from wanting France to copy America", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm", "note": ""},
+    {"claim": "Context: deputy, foreign minister (1849), opposed Louis-Napoleon's coup of 1851 and was briefly jailed", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexis_de_Tocqueville ; https://grokipedia.com/page/Alexis_de_Tocqueville", "note": "Deputy 1839-1851; foreign minister June-October 1849; 'Detained at Vincennes and then released' (Wikipedia); 'brief imprisonment' (Grokipedia)."}
+   ]
+  },
+  "ce0ec25d59": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key and stem quote: 'the fundamental fact from which all others seem to be derived' = the general equality of conditions (opening of vol. 1)", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Introduction", "note": "First sentence verified word for word: 'Amongst the novel objects that attracted my attention during my stay in the United States, nothing struck me more forcibly than the general equality of conditions.'"},
+    {"claim": "Wrong choice: open frontier = Turner's explanation (1893)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Frontier_thesis", "note": "Paper to the AHA in Chicago, 1893."},
+    {"claim": "Wrong choice: great size of the republic with many rival interests = Madison, Federalist No. 10 (1787)", "result": "ok", "source": "https://grokipedia.com/page/Federalist_No._10", "note": "22 November 1787; 'a greater variety of parties and interests'."},
+    {"claim": "Wrong choice: melting of all nations into a new race = Crevecoeur, Letters from an American Farmer (1782)", "result": "ok", "source": "https://grokipedia.com/page/Letters_from_an_American_Farmer", "note": "Letter III, 'What Is an American?': 'individuals of all nations are melted into a new race of men'; London, 1782."}
+   ]
+  },
+  "cf222e14ad": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quote: 'I know no country in which there is so little true independence of mind and freedom of discussion as in America.'", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch15.htm", "note": "Vol. 1, ch. 15, part II (Reeve), word for word."},
+    {"claim": "Stem: body left free, soul enslaved", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch15.htm", "note": "'there the body is left free, and the soul is enslaved.' (Mill, On Liberty ch. 1, also speaks of social tyranny 'enslaving the soul itself', but the quoted line decides the answer; not an error.)"},
+    {"claim": "Context: section headed 'Tyranny of the Majority'; 'very formidable barriers to the liberty of opinion'; 'will repent it'", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch15.htm", "note": "No claim that he coined the phrase."},
+    {"claim": "Context: Mill reviewed the book that year (1835)", "result": "ok", "source": "https://grokipedia.com/page/Democracy_in_America", "note": "London Review, October 1835."},
+    {"claim": "Context: Burke died 1797, Paine 1809", "result": "ok", "source": "https://grokipedia.com/page/Edmund_Burke ; https://grokipedia.com/page/Thomas_Paine", "note": "Standard dates (9 July 1797; 8 June 1809), as sourced in the fact sheet F24-F25."}
+   ]
+  },
+  "22c286a248": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem quote: 'Individualism is a novel expression, to which a novel idea has given birth'; 'of democratic origin'", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_2", "note": "Vol. 2, Book 2, ch. 2, 'Of Individualism in Democratic Countries'."},
+    {"claim": "Key: a calm drawing apart into a small circle of family and friends", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_2", "note": "'Individualism is a mature and calm feeling' ... draw apart with family and friends ... 'leaves society at large to itself'."},
+    {"claim": "Wrong choice: passionate love of self = his egotism, not individualism", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_2", "note": "'Egotism is a passionate and exaggerated love of self'."},
+    {"claim": "Wrong choice / context: trusting one's own thought = Emerson's Self-Reliance (1841)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Self-Reliance", "note": "Essays: First Series, 1841."},
+    {"claim": "Wrong choice / context: natural self-love that guards one's life = Rousseau's amour de soi", "result": "ok", "source": "https://plato.stanford.edu/entries/rousseau/", "note": "SEP: an 'instinctual drive towards self-preservation', amour de soi."},
+    {"claim": "Context: 'sapping the virtues of public life'", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_2", "note": "Reeve: individualism 'at first, only saps the virtues of public life'."}
+   ]
+  },
+  "13d9996b05": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem list (entertainments, inns, churches, books, missionaries, hospitals, prisons, schools) and key (associations)", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_5", "note": "Vol. 2, Book 2, ch. 5 (Reeve): 'to build inns, to construct churches, to diffuse books, to send missionaries to the antipodes; and in this manner they found hospitals, prisons, and schools.'"},
+    {"claim": "Context quotes: 'Americans of all ages...'; 'Wherever, at the head of some new undertaking...'", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_5", "note": ""},
+    {"claim": "Context: the art of associating must grow as equality grows", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_5", "note": "'the art of associating together must grow and improve, in the same ratio in which the equality of conditions is increased.'"},
+    {"claim": "Wrong choices (patron, legislatures, each family) are not his answer", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_2/Chapter_5", "note": "He sets the association against the government (France) and the man of rank (England)."}
+   ]
+  },
+  "2f95cf2619": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'Town-meetings are to liberty what primary schools are to science.' (vol. 1, ch. 5, 1835)", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Chapter_05", "note": "Word for word, with 'they bring it within the people's reach, they teach men how to use and how to enjoy it.'"},
+    {"claim": "Wrong choice: Mill, 'Universal teaching must precede universal enfranchisement.' (Considerations on Representative Government, 1861)", "result": "ok", "source": "https://www.gutenberg.org/files/5669/5669-h/5669-h.htm", "note": "Ch. VIII, 'Of the Extension of the Suffrage'; in the text the words close a longer sentence ('...must be fulfilled first; universal teaching must precede universal enfranchisement'); quoting the clause is fair."},
+    {"claim": "Wrong choice: Madison, 'Knowledge will forever govern ignorance' (letter on public schools, 1822)", "result": "ok", "source": "https://press-pubs.uchicago.edu/founders/documents/v1ch18s35.html", "note": "Madison to W. T. Barry, 4 August 1822, on Kentucky's plan for general education."},
+    {"claim": "Wrong choice: Rousseau, 'The people of England regards itself as free; but it is grossly mistaken' (Social Contract, 1762)", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "Book III, ch. 15 (Cole): '...it is free only during the election of members of parliament.' Context's gloss is accurate."}
+   ]
+  },
+  "d4282d8a14": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: 'Tocqueville ENDED Democracy in America by asking what sort of despotism democratic nations have to fear'", "result": "error", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2", "note": "'What Sort of Despotism Democratic Nations Have to Fear' is vol. 2, Book 4, ch. 6 of 8; the book ends with ch. 7 ('Continuation of the preceding chapters') and ch. 8 ('General survey of the subject'). Fix: 'Near the end of Democracy in America, Alexis de Tocqueville asked what sort of despotism democratic nations have to fear.' (or 'In the last part of Democracy in America...')."},
+    {"claim": "Key: such a power seeks 'to keep them in perpetual childhood'", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_4/Chapter_6", "note": "'It would be like the authority of a parent, if, like that authority, its object was to prepare men for manhood; but it seeks on the contrary to keep them in perpetual childhood'. 'An immense and tutelary power' verified."},
+    {"claim": "Context: will 'softened, bent, and guided', not broken", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Volume_2/Book_4/Chapter_6", "note": "'The will of man is not shattered, but softened, bent, and guided'."},
+    {"claim": "Wrong choice: fear as the spring of despotism = Montesquieu", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_III", "note": "Book III, ch. 9: 'so fear is necessary in a despotic government'."},
+    {"claim": "Wrong choice: tyrant keeps subjects poor and at work = Aristotle", "result": "ok", "source": "http://classics.mit.edu/Aristotle/politics.5.five.html", "note": "Politics V.11: 'he should impoverish his subjects' ... 'having to keep hard at work, are prevented from conspiring'."},
+    {"claim": "Wrong choice: royal lie that God framed some with gold to command = Plato", "result": "ok", "source": "http://classics.mit.edu/Plato/republic.4.iii.html", "note": "Republic III: 'God has framed you differently. Some of you have the power of command, and in the composition of these he has mingled gold'."}
+   ]
+  },
+  "8de1e1fcbc": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem quotes: religion and freedom 'diametrically opposed' in France, 'intimately united' in America; questioned every sect, the clergy above all", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm", "note": "Vol. 1, ch. 17, part III, 'Principal Causes Which Render Religion Powerful in America': 'I questioned the members of all the different sects; and I more especially sought the society of the clergy'."},
+    {"claim": "Key / context: they 'mainly attributed the peaceful dominion of religion in their country to the separation of Church and State'", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm", "note": ""},
+    {"claim": "Context: clergy filled no public office", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm", "note": "'they filled no public appointments'; 'not even represented in the legislative assemblies' (so the legislature-seats choice is truly wrong)."},
+    {"claim": "Context: religion 'the foremost of the political institutions'; 'Despotism may govern without faith, but liberty cannot.'", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm", "note": "Both in vol. 1, ch. 17, part II ('Indirect Influence of Religious Opinions'). The context's 'for' joins two nearby sentences of the same argument; fair."},
+    {"claim": "Wrong choice / context: an established church was Burke's ideal for England", "result": "ok", "source": "https://en.wikiquote.org/wiki/Reflections_on_the_Revolution_in_France", "note": "Reflections: 'our church establishment, which is the first of our prejudices'; 'The consecration of the state by a state religious establishment is necessary'."},
+    {"claim": "Wrong choice / context: a short civil creed fixed by the sovereign = Rousseau, Social Contract", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "Book IV, ch. 8: 'a purely civil profession of faith of which the Sovereign should fix the articles'; 'The dogmas of civil religion ought to be few, simple, and exactly worded'."}
+   ]
+  },
+  "444cd15a80": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'Every nation gets the government it deserves' is not Tocqueville's; it is Joseph de Maistre's, in a letter of 1811", "result": "ok", "source": "https://archive.org/stream/lettresetopuscul01maisuoft/lettresetopuscul01maisuoft_djvu.txt ; https://en.wikiquote.org/wiki/Joseph_de_Maistre ; https://en.wikiquote.org/wiki/Alexis_de_Tocqueville", "note": "Primary text (Lettres et opuscules inedits, 1853, vol. 1, p. 284): letter '76. - A M. le chevalier de ...', dateline 'Saint-Petersbourg, 15 (27) aout 1811', on Russia's new constitutional laws: 'Je me tranquillise beaucoup par ma maxime : Toute nation a le gouvernement qu'elle merite.' Wikiquote (Tocqueville) lists the variant under Misattributed and points to de Maistre. NOTE: fr.wikiquote cites a LATER use (Correspondance diplomatique, letter of 18/30 April 1816); he called it 'my maxim' and used it more than once, so the 1811 date is the earliest known, which is what the stem and context say."},
+    {"claim": "Context: de Maistre a writer from Savoy, envoy at St Petersburg", "result": "ok", "source": "https://grokipedia.com/page/Joseph_de_Maistre", "note": "Born Chambery, Duchy of Savoy, 1753; the King of Sardinia's envoy at St Petersburg 1803-1817."},
+    {"claim": "Context: letter of 27 August 1811 about Russia's new laws", "result": "ok", "source": "https://archive.org/stream/lettresetopuscul01maisuoft/lettresetopuscul01maisuoft_djvu.txt", "note": "15 August Old Style = 27 August New Style; the dateline gives both."},
+    {"claim": "Choice (Tocqueville's): 'A new science of politics is indispensable to a new world.' (Introduction)", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Introduction", "note": ""},
+    {"claim": "Choice (Tocqueville's): 'I confess that in America I saw more than America.' (Introduction)", "result": "ok", "source": "https://en.wikisource.org/wiki/Democracy_in_America/Introduction", "note": "Clause of a longer sentence; his own words."},
+    {"claim": "Choice (Tocqueville's): 'Despotism may govern without faith, but liberty cannot.' (ch. 17, causes maintaining the democratic republic)", "result": "ok", "source": "https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch17.htm", "note": ""},
+    {"claim": "Lead's rule: 'America is great because she is good' not keyed or credited to him; no claim he coined 'tyranny of the majority'", "result": "ok", "source": "https://en.wikiquote.org/wiki/Alexis_de_Tocqueville", "note": "Neither appears anywhere in the unit's draft (grep)."}
+   ]
+  }
+ },
+ "unit_notes": "10 questions checked: 9 ok, 1 error (d4282d8a14: the despotism chapter is vol. 2, Book 4, ch. 6 of 8, so 'ended Democracy in America by asking' is inexact; say 'Near the end of'). Every Democracy in America quotation was checked against Reeve's translation (Wikisource, marxists.org's Reeve text); volume and chapter are right throughout. De Maistre's line confirmed in the 1853 primary text: letter 76, St Petersburg, 15 (27) August 1811, on Russia's new constitutional laws; he calls it 'ma maxime' and used it again in 1816 (fr.wikiquote), so 1811 is the earliest. 'America is great because she is good' appears nowhere in the unit, and nothing says Tocqueville coined 'tyranny of the majority'. Minor note for the lead (not an error): cf222e14ad's first stem sentence (body free, soul enslaved) also echoes Mill's On Liberty ch. 1 ('enslaving the soul itself'), with Mill among the choices; the quoted line decides the answer, so it stands."
+}

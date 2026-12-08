@@ -1,0 +1,434 @@
+{
+ "unit": "paleys-watch-and-the-problem-of-evil",
+ "questions": {
+  "75f7f8584d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Quote: 'In crossing a heath, suppose I pitched my foot against a stone ... it had lain there for ever.' then the watch found on the ground; Paley, Natural Theology (1802), ch. 1",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt ; https://en.wikipedia.org/wiki/Watchmaker_analogy",
+     "note": "Ch. I, 'State of the Argument', opening sentence; Natural Theology 1802."
+    },
+    {
+     "claim": "Key: William Paley, an English clergyman",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Paley",
+     "note": "Ordained 1766-67; Archdeacon of Carlisle 1782."
+    },
+    {
+     "claim": "Context: watch's parts 'framed and put together for a purpose'",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Newton had argued for an intelligent maker of the solar system in the Principia (1713)'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/General_Scholium",
+     "note": "The Principia first appeared in 1687; the argument is in the General Scholium, first printed with the SECOND edition (1713). Fix: 'Newton had argued for an intelligent maker of the solar system in the General Scholium added to his Principia in 1713'."
+    },
+    {
+     "claim": "Context: Paine called creation 'the Bible of the deist'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3743/pg3743.txt ; https://grokipedia.com/page/The_Age_of_Reason",
+     "note": "The Age of Reason, Part II, ch. III (Conclusion): 'The creation is the Bible of the deist.'"
+    },
+    {
+     "claim": "Wrong choices: Newton, Paine, Hume did not write the heath passage",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Watchmaker_analogy",
+     "note": ""
+    },
+    {
+     "claim": "NEUTRAL check: 'so it must have had a maker, and living things show the same marks of design'",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+     "note": "It follows 'opened Natural Theology with it:' and so reports Paley's argument, but the last clause can read as the narrator's own claim about living things. Fix: '..., so, he argued, it must have had a maker, and living things show the same marks of design.'"
+    }
+   ]
+  },
+  "4feb49f68c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quote: 'The world plainly resembles more an animal or a vegetable, than it does a watch or a knitting-loom', Philo, Dialogues",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "Part VII, Philo, word for word."
+    },
+    {
+     "claim": "Key: cause more likely like the birth and growth of living things than a planning mind",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "'Its cause, therefore, it is more probable, resembles the cause of the former. The cause of the former is generation or vegetation.'"
+    },
+    {
+     "claim": "Wrong choice: a self-breeding thing still needs a designer = Paley, not Philo",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+     "note": "Ch. II: a watch producing another would 'increase his admiration of the contrivance'; 'A designing mind is neither supplied by this supposition, nor dispensed with.'"
+    },
+    {
+     "claim": "Wrong choice: divine craftsman made the world one living creature with soul and mind = Plato, Timaeus",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/timaeus.html",
+     "note": "'the world became a living creature truly endowed with soul and intelligence by the providence of God'; 'the artificer'. Note: Philo in Part VI floats the world as an animal with the Deity as its SOUL; but the choice's divine craftsman who MAKES it is not Philo's, and the stem asks his Part VII conclusion, so it stays wrong."
+    },
+    {
+     "claim": "Wrong choice: no god or man made it, an ever-living fire = Heraclitus",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Burnet fr. 20."
+    },
+    {
+     "claim": "Context: Paley later answered that a self-copying watch would only raise wonder at its maker",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+     "note": "Ch. II (Paley does not name Hume there; 'answered' is the standard reading and is told as Paley's view)."
+    }
+   ]
+  },
+  "af627e642b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key/context: 'there is precisely the same proof that the eye was made for vision, as there is that the telescope was made for assisting it' (ch. 3)",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+     "note": "Ch. III, 'Application of the Argument'."
+    },
+    {
+     "claim": "Wrong choice / context: eye built by many small steps each useful to its owner = Darwin, Origin of Species (1859)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+     "note": "Ch. VI: 'absurd in the highest possible degree. Yet reason tells me, that if numerous gradations ... each grade being useful to its possessor'."
+    },
+    {
+     "claim": "Context: Darwin had studied Paley at Cambridge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Paley ; https://en.wikipedia.org/wiki/Watchmaker_analogy",
+     "note": "Christ's College; read Natural Theology in 1831 at the end of his studies; later wrote the design argument 'fails, now that the law of natural selection has been discovered'."
+    },
+    {
+     "claim": "Wrong choice / context: eyes not made for seeing; seeing came because there were eyes = Lucretius",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/785/pg785.txt",
+     "note": "Book IV (Leonard): 'The error of presuming the clear lights / Of eyes created were that we might see'; 'No seeing ere the lights of eyes were born'; 'birth engenders use'."
+    },
+    {
+     "claim": "Wrong choice: sight given to watch the heavens and learn number = Plato, Timaeus",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/timaeus.html",
+     "note": "'God invented and gave us sight to the end that we might behold the courses of intelligence in the heaven'; 'have created number'."
+    }
+   ]
+  },
+  "9e1bf2cc68": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Hume's reputation stirred opposition when he sought an Edinburgh chair of philosophy in 1745, and he lost",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/hume/ ; https://grokipedia.com/page/David_Hume",
+     "note": "SEP: the Chair of Ethics and Pneumatical Philosophy, 1745, application 'publicly opposed due to his intellectual notoriety'; unsuccessful. Grokipedia: Wishart accused him of irreligion."
+    },
+    {
+     "claim": "Stem: began in the 1750s a book in which three speakers argue over what reason can tell of God",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/hume/ ; https://en.wikipedia.org/wiki/Dialogues_Concerning_Natural_Religion",
+     "note": "SEP 'in the early 1750s'; Wikipedia 'started writing the Dialogues in 1750'. Cleanthes, Demea, Philo."
+    },
+    {
+     "claim": "Key: held it back and made sure it would be printed after his death",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/hume/ ; https://grokipedia.com/page/Dialogues_Concerning_Natural_Religion",
+     "note": "SEP: delayed 'on the advice of well-intentioned friends'; in 1775 'took pains to ensure the posthumous publication'; appeared 1779."
+    },
+    {
+     "claim": "Context: friends warned him; revised for about 25 years; nephew to see them printed; three years after his death",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/hume/ ; https://grokipedia.com/page/Dialogues_Concerning_Natural_Religion",
+     "note": "Drafted 1751-52, revised 1757, 1761, final changes 1776; nephew David Hume instructed to oversee publication; 1779."
+    },
+    {
+     "claim": "Context: the Dialogues came out 'with no author's name'",
+     "result": "error",
+     "source": "https://archive.org/stream/bim_eighteenth-century_dialogues-concerning-nat_1779/bim_eighteenth-century_dialogues-concerning-nat_1779_djvu.txt ; https://archive.org/stream/dialoguesconcern1779hume/dialoguesconcern1779hume_djvu.txt ; https://en.wikipedia.org/wiki/Dialogues_Concerning_Natural_Religion",
+     "note": "Wikipedia and Grokipedia say the 1779 edition bore neither author's nor publisher's name, but the 1779 title pages themselves (ECCO microfilm of the shorter 1779 printing with no edition statement, catalogued 'Dialogues concerning natural religion. By David Hume, Esq; 1779'; and 'THE SECOND EDITION', London 1779) read 'BY DAVID HUME, Esq.'. What the first printing lacks is the publisher's name and place. Fix: drop the clause: '...as he was dying he arranged for his nephew to see them printed; they came out in 1779, three years after his death.' (or '...with no publisher's name on the title page')."
+    },
+    {
+     "claim": "Wrong choice / context: false city = Spinoza's Theological-Political Treatise",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tractatus_Theologico-Politicus",
+     "note": "Published anonymously 1670 by Rieuwertsz in Amsterdam; the title page named Hamburg."
+    },
+    {
+     "claim": "Wrong choice / context: dead man's name = d'Holbach",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_System_of_Nature",
+     "note": "1770, under the name of Jean-Baptiste de Mirabaud, a deceased academician."
+    },
+    {
+     "claim": "Wrong choice / context: translation from a foreign doctor = Voltaire's Candide",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Candide",
+     "note": "Title page credited 'M. le Docteur Ralph', from the German."
+    }
+   ]
+  },
+  "3eee444a31": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hume's came first (1779); Paley's Natural Theology (1802) read and named it",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt ; https://plato.stanford.edu/entries/hume/",
+     "note": "Ch. XXVI: 'Mr. Hume, in his posthumous dialogues, asserts, indeed, of idleness, or aversion to labour...'."
+    },
+    {
+     "claim": "Wrong choices: Paley's first / Hume answered Paley / Paley never saw it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Watchmaker_analogy ; https://plato.stanford.edu/entries/hume/",
+     "note": "Hume died 1776; Natural Theology 1802; Paley names the Dialogues."
+    },
+    {
+     "claim": "Context: 23 years later; chapter 26; idleness",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt ; https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "1802-1779 = 23. The claim he disputes is Philo's (Part XI: 'Almost all the moral, as well as natural evils of human life, arise from idleness'); Paley credits it to 'Mr. Hume', fair."
+    },
+    {
+     "claim": "Context: he answered mostly by gathering examples rather than point by point",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Paley",
+     "note": "Grokipedia: he addressed Hume's critiques but not by direct rebuttal. A judgment, but a fair and neutral one."
+    },
+    {
+     "claim": "Stem: 'one book arguing for design and the other doubting it'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dialogues_Concerning_Natural_Religion",
+     "note": "Not 'respectively', so not false; the judge's reading-order point is craft."
+    }
+   ]
+  },
+  "e4b6a67360": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Quote: 'was only the first rude essay of some infant deity, who afterwards abandoned it, ashamed of his lame performance' (Hume, Dialogues)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "Part V, Philo, word for word ('This world, for aught he knows, is very faulty and imperfect...'). 'Philosopher of the 1700s' fine (1711-1776)."
+    },
+    {
+     "claim": "Wrong choices: Voltaire, Diderot, Rousseau did not write it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: many gods / a beginner / an old god in his dotage (Part V)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "'why may not several deities combine in contriving and framing a world?'; 'production of old age and dotage in some superannuated deity'. Philo offers these as what follows from Cleanthes's own reasoning."
+    },
+    {
+     "claim": "Context: Part XII, 'the cause or causes of order in the universe probably bear some remote analogy to human intelligence'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "Philo, Part XII."
+    },
+    {
+     "claim": "NEUTRAL check: '..., so design alone cannot prove one perfect God' after a colon",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "Reported as Philo's point, and balanced by Part XII, but the clause can read as the narrator's verdict. Fix: '..., so, Philo argues, design alone cannot prove one perfect God.'"
+    }
+   ]
+  },
+  "9bdd1a34ea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Hume's Philo calls it one of 'Epicurus's old questions'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "Part X, Philo: 'EPICURUS's old questions are yet unanswered. Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent...'. The stem's 'not good / not mighty' is a fair paraphrase."
+    },
+    {
+     "claim": "Key: the link rests on a Christian writer who set the argument down as Epicurus's in order to answer it (Lactantius)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epicurean_paradox ; https://www.newadvent.org/fathers/0703.htm",
+     "note": "Wikipedia: 'reported by Lactantius, who attributes it to Epicurus', ch. 13 of De Ira Dei; 'There is no text by Epicurus confirming his authorship'. New Advent ch. 13: 'that argument also of Epicurus is done away. God, he says, either wishes to take away evils, and is unable...'. Hume's wording came via Bayle, who quotes Lactantius."
+    },
+    {
+     "claim": "Wrong choice: a letter of Epicurus's own in Diogenes Laertius",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": "DL X keeps three letters (Herodotus, Pythocles, Menoeceus); none has the argument."
+    },
+    {
+     "claim": "Wrong choice: a follower's summary carved on a wall in Asia Minor (Diogenes of Oenoanda)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diogenes_of_Oenoanda",
+     "note": "2nd-century AD Epicurean, summary of Epicurus's philosophy on a portico wall in Oenoanda, Lycia (SW Turkey); the argument is not reported from it."
+    },
+    {
+     "claim": "Wrong choice: a charred scroll of Epicurus's found in a library buried by Vesuvius",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Villa_of_the_Papyri",
+     "note": "Carbonized rolls from 1752, including fragments of his On Nature; not the source of the argument."
+    },
+    {
+     "claim": "Context: Lactantius a Christian teacher of Latin rhetoric; On the Anger of God about 313, ch. 13",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lactantius ; https://www.newadvent.org/fathers/0703.htm",
+     "note": "Diocletian's chair of Latin rhetoric at Nicomedia; De Ira Dei 'around 313 AD', addressed to Donatus."
+    },
+    {
+     "claim": "Context: his reply, God allows evils because knowing them teaches wisdom",
+     "result": "ok",
+     "source": "https://www.newadvent.org/fathers/0703.htm",
+     "note": "'We have greater need of wisdom on account of evils'; 'He is able, therefore, to take away evils; but He does not wish to do so'; 'unless we first know evil, we shall be unable to know good.'"
+    },
+    {
+     "claim": "Context: no surviving writing of Epicurus has it; some scholars think a sceptic such as Carneades; the oldest surviving version is in Sextus Empiricus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epicurean_paradox",
+     "note": "'Carneades could be the true author'; Glei: 'a non-Epicurean or anti-Epicurean academic source'; 'The oldest preserved version of this trilemma appears in the writings of the skeptic Sextus Empiricus'. Nothing here says Lactantius has the earliest written form (lead's rule met). I could not read Sextus's full passage myself; the claim rests on Wikipedia."
+    }
+   ]
+  },
+  "8e45312e23": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Epicurus taught the gods live in untroubled bliss and take no part in the world's affairs",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X ; https://en.wikipedia.org/wiki/Epicurus",
+     "note": "Principal Doctrines 1: 'A blessed and eternal being has no trouble himself and brings no trouble upon any other being'."
+    },
+    {
+     "claim": "Context: Epicurus wrote 'there are gods'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": "Letter to Menoeceus: 'For verily there are gods, and the knowledge of them is manifest'."
+    },
+    {
+     "claim": "Context: so the gods neither punish nor reward",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": "PD 1 goes on: exempt from movements of anger and partiality."
+    },
+    {
+     "claim": "Wrong choice: a clever man made up the gods to frighten people out of secret wrongdoing = the Sisyphus fragment credited to Critias",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Critias",
+     "note": "'traditionally ascribed to Critias', some say Euripides; preserved by Sextus (Adv. Math. 9.54). The context's 'credited to' covers the doubt."
+    },
+    {
+     "claim": "Wrong choice: gods care for small things as well as great and see justice done = Plato, Laws X",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/laws.10.x.html",
+     "note": "'the Gods care about the small as well as about the great'; 'This is the justice of the Gods who inhabit Olympus.'"
+    },
+    {
+     "claim": "Wrong choice: gods were first the sun, rivers, bread and wine, things useful to life = Prodicus of Ceos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prodicus ; https://en.wikipedia.org/wiki/Prodicus",
+     "note": "Grokipedia: 'the sun, moon, rivers, springs, and other elements useful to life'; Demeter deified for grain, Dionysus for wine (Wikipedia cites Sextus and Cicero). 'Bread' for Demeter's grain is a fair child-level form (Sextus's report has bread)."
+    }
+   ]
+  },
+  "c9cfadd1ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Paley, 'Teeth are contrived to eat, not to ache.' (Natural Theology, ch. 26)",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+     "note": "Ch. XXVI, 'The Goodness of the Deity': 'Evil, no doubt, exists; but is never, that we can perceive, the object of contrivance. Teeth are contrived to eat, not to ache'."
+    },
+    {
+     "claim": "Context: 'if you deprive man of his free agency, you subvert his nature'",
+     "result": "ok",
+     "source": "https://archive.org/stream/naturaltheologyo1813pale/naturaltheologyo1813pale_djvu.txt",
+     "note": "Ch. XXVI, civil evils: 'Free agency in its very essence contains liability to abuse. Yet, if you deprive man of his free agency, you subvert his nature.'"
+    },
+    {
+     "claim": "Wrong choice: Pope, 'All partial evil, universal good.' (An Essay on Man, 1733)",
+     "result": "ok",
+     "source": "https://rpo.library.utoronto.ca/poems/essay-man-epistle-i",
+     "note": "Epistle I, closing lines; 1733."
+    },
+    {
+     "claim": "Wrong choice: Lactantius, 'We have greater need of wisdom on account of evils.' (On the Anger of God)",
+     "result": "ok",
+     "source": "https://www.newadvent.org/fathers/0703.htm",
+     "note": "Ch. 13 (Fletcher)."
+    },
+    {
+     "claim": "Wrong choice: Augustine, 'For what is that which we call evil but the absence of good?' (Enchiridion)",
+     "result": "ok",
+     "source": "https://www.newadvent.org/fathers/1302.htm",
+     "note": "Enchiridion ch. 11."
+    }
+   ]
+  },
+  "ecbd988c19": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: John Hick, English philosopher of the 1900s; built on Irenaeus, a second-century bishop; took a phrase from a Keats letter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Hick ; https://grokipedia.com/page/Irenaeus",
+     "note": "Hick born Scarborough, Yorkshire, 1922, died 2012; Irenaeus c. 130-c. 202, bishop of Lyon from about 177."
+    },
+    {
+     "claim": "Key: hardship gives people the chance to grow into good and loving persons (soul-making)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Irenaean_theodicy ; https://grokipedia.com/page/John_Hick",
+     "note": "'virtues like courage presuppose the reality of danger'; compassion requires meeting suffering."
+    },
+    {
+     "claim": "Wrong choice: 'The evils of this life are set right in other places and a life to come' (Demea) is NOT Hick's answer",
+     "result": "error",
+     "source": "https://grokipedia.com/page/John_Hick ; https://grokipedia.com/page/Irenaean_theodicy",
+     "note": "Hick's theodicy has a strong eschatological side: 'soul-making continues postmortem for those whose development remains incomplete' (Grokipedia, John Hick), and divine purpose redeems finite suffering in the end (Irenaean theodicy). A student who knows Hick can defend this choice. Fix (as the judge proposes): use Cleanthes's answer in Dialogues X, which Hick did not hold: 'There is far more health, pleasure and happiness in the world than misery' (Cleanthes: 'Health is more common than sickness; pleasure than pain; happiness than misery', verified in Gutenberg 4583, Part X); context's last clause then names Cleanthes."
+    },
+    {
+     "claim": "Wrong choice: evil is no thing, only the lack of a good = Augustine",
+     "result": "ok",
+     "source": "https://www.newadvent.org/fathers/1302.htm ; https://grokipedia.com/page/Irenaean_theodicy",
+     "note": "Enchiridion ch. 11; Hick set the Irenaean type against the Augustinian (privation, Fall)."
+    },
+    {
+     "claim": "Wrong choice: evil the work of a second power at war with the good God = Mani",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Manichaeism",
+     "note": "'two co-eternal, unbegotten, and independent principles', light and darkness, in conflict."
+    },
+    {
+     "claim": "Context: in 1819 Keats wrote to his brother that the world is not 'a vale of tears' but 'The vale of Soul-making'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/35698/pg35698.txt",
+     "note": "Journal-letter to George and Georgiana Keats, entry headed 'Wednesday Evening [April 28]' 1819: 'The common cognomen of this world among the misguided and superstitious is a vale of tears'; 'What a little circumscribed straightened notion! Call the world if you please The vale of Soul-making'. The 'not ... but' is a fair paraphrase of his rejecting the first name; optional precision: 'to his brother and sister-in-law'."
+    },
+    {
+     "claim": "Context: Evil and the God of Love (1966); people made unfinished and grow through trouble",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Irenaean_theodicy",
+     "note": "Humanity 'created in an immature state, not in full perfection'."
+    },
+    {
+     "claim": "Context: 'the life to come Demea's in Hume's Dialogues'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4583/pg4583.txt",
+     "note": "Part X, Demea: '...rectified in other regions, and in some future period of existence.' True as an attribution; it changes with the fix above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 questions checked: 6 ok, 3 error, 1 uncertain. Errors: 75f7f8584d (Newton's design argument is in the General Scholium of the Principia's SECOND edition, 1713; the Principia itself is 1687); 9e1bf2cc68 (context says the 1779 Dialogues had 'no author's name'; Wikipedia and Grokipedia say so, but the 1779 title pages read 'BY DAVID HUME, Esq.'; only the publisher and place are missing; drop the clause); ecbd988c19 (Demea's 'set right ... in a life to come' is partly Hick's own view: soul-making continues after death and the end redeems suffering; swap in Cleanthes's 'more health than sickness'). Uncertain = NEUTRAL flags only, facts verified: e4b6a67360 ('so design alone cannot prove one perfect God') and 75f7f8584d ('living things show the same marks of design') read as the narrator's voice; add 'Philo argues' / 'he argued'. Lead's checks met: Dialogues written from the early 1750s, printed 1779 after Hume's death (1776); the Epicurean paradox is credited to Epicurus by Lactantius (On the Anger of God ch. 13), no Epicurus text has it, Sextus's form is older, and no question or context says Lactantius has the earliest written form; Philo's lines verified in Dialogues V, VII, X, XII; soul-making = Hick, Evil and the God of Love (1966), after Irenaeus, phrase from Keats (1819); the watch is Natural Theology (1802) ch. 1. Not verified by me: Sextus's own passage (relies on Wikipedia, Epicurean paradox), and Grokipedia's report of a similar dilemma in Philo of Alexandria (not used in any question)."
+}
