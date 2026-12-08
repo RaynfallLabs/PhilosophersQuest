@@ -1,0 +1,117 @@
+{
+ "unit": "chinese-teaching-tales",
+ "questions": {
+  "38fa4d7b28": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "788eaf97d7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only the key maps onto the tale: rulers who make war, pass too many laws or keep fat horses have nothing to do with a man waiting at a stump, so a player who knows nothing picks the one choice about clinging to the past. The tale's natural misreading, waiting for luck (the idiom's modern sense, F29b), is not offered, so the question never tests whether the player knows Han Feizi's own point.",
+     "fix": "Replace 'Rulers who keep fat horses while their people go hungry' with the real mix-up, made parallel: 'Rulers who sit and wait for good luck instead of working' (F29b). The child who has read the farmer but not Han Feizi then has a live wrong answer."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "This stem and 70e21ff32c open on the same setting (a prince of Han, the Warring States, about 2,250 years ago).",
+     "fix": "Trim it here: 'Han Feizi told of a farmer of Song who saw a rabbit run into a tree stump ...'"
+    }
+   ]
+  },
+  "79bfedcd70": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem tells the whole tale, the challenge and the seller's silence included, so 'Two claims that cannot both be true' can be reasoned from the story. And with Han Feizi named in this stem (and in 788eaf97d7 and 70e21ff32c), the unit never tests him as a teller, though its scope is tales 'each tied to its teller'.",
+     "fix": "Put the meaning in the stem and key the teller: 'The everyday Chinese word for a contradiction, maodun, means spear-shield. It comes from a tale of a man of Chu who boasted that his spears could pierce anything and his shields could stop anything, until someone asked what would happen if one struck the other. Which thinker told the tale?' Choices: Han Feizi / Mencius / Zhuangzi / Mozi. (Han Feizi is keyed nowhere else in the unit.)"
+    }
+   ]
+  },
+  "bee9b5d8c4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'corn' is Legge's British word for grain; a US 10-year-old pictures maize, which ancient China did not grow.",
+     "fix": "Keep the quotation; add to the context that 'corn' here means grain."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The Foolish Old Man's line used as a wrong choice here is printed in full in 28de2764c8's stem.",
+     "fix": "Use another of his real lines here, e.g. 'Let us put forth our utmost strength to clear away this obstacle' (F19)."
+    }
+   ]
+  },
+  "28de2764c8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b75ad12b40": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem tells the tale (ninety years old, digging away two mountains, mocked, rewarded for his faith), and the three wrong choices are the lessons of other tales, none of which fits a man digging at mountains. The key is read off the story; the grade note's aim ('each tale is known by its point') is not tested when the tale is told in the stem.",
+     "fix": "Ask what the stem does not give away and keep the lesson for the context: 'In the Liezi, the Foolish Old Man of ninety told the neighbour who mocked him that his sons and grandsons would dig on after him, while the mountains could grow no higher. How were the mountains moved in the end?' Choices: 'Heaven had them carried away, touched by his faith' / 'His sons and grandsons dug them away over many lifetimes' / 'The neighbour who mocked him came to help, ashamed' / 'The king of the land sent soldiers to dig' (F19; the second is the old man's own plan, so it tempts the player who knows only half the tale)."
+    }
+   ]
+  },
+  "1a9b24f172": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "78f1c53a0a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'To teach young women how to behave as good wives' is partly true: facts.md's own source (Kinney, F8) says Liu Xiang wrote 'in the hope that the emperor would use the text to instruct his womenfolk', Ban Gu says he chose women who 'could serve as models', and the book taught women's conduct for centuries. A well-read player can defend it, so there are two answers.",
+     "fix": "If the question is kept, swap that choice for Qu Yuan's 'To pour out his grief after his king cast him out' (F28)."
+    },
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "A minor Han librarian's motive for writing (to warn the emperor about low-born favourites at court) is beyond 5th grade and beyond the unit's scope, which names Liu Xiang only as the teller of the mother's tales (already keyed in 1a9b24f172). It spends a second slot on a man who is not one of the great thinkers.",
+     "fix": "Better: give the slot to a fact of the tales themselves that no question asks, e.g. at whom Zhuangzi's frog tale was aimed (the boastful debater Gongsun Long, in an age of debaters who went from court to court, F17-F18), if f5a53ebea9 is re-keyed to Zhuangzi as the teller."
+    }
+   ]
+  },
+  "f5a53ebea9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets the debater's boast ('he had beaten the wisdom of every school of thought') beside the frog's boast and the vast sea, so 'His cleverness was small, though he thought it was everything' is read off the parallel, and 'He was wise to be content with his own small place' is ruled out by the mocking scene. Zhuangzi's book is named in the stem, so the unit never tests him as the teller.",
+     "fix": "Key the teller and move the debater to the context: 'A frog in an old well boasted to a great turtle from the Eastern Sea that his well was the finest place in the world, until the turtle told him how vast the sea was. Which thinker's book tells the tale?' Choices: Zhuangzi / Laozi / Mencius / Han Feizi. Context: Prince Mou told it to the boastful debater Gongsun Long, in a chapter probably written by Zhuangzi's followers."
+    }
+   ]
+  },
+  "70e21ff32c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The life fact that carries the link, that Han Feizi 'stammered and could not argue well aloud', sits in the stem and rules out 'In talks he held face to face with kings'; the stammer points straight to writing, leaving essays against poems.",
+     "fix": "Move the stammer into the choices so the link itself is tested: 'Han Feizi, a prince of the state of Han, watched it grow weaker year by year in the age of the Warring States, and he longed to advise its king. By Sima Qian's account, how did he make his ideas known, and why?' Choices: 'In essays, for he stammered and could not argue well aloud' / 'In talks face to face with kings, for he was a fine speaker' / 'Through his students, who wrote his sayings down after he died' / 'In long poems of grief, after his king cast him out'."
+    }
+   ]
+  },
+  "393a6863d2": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The unit's scope is famous tales 'each tied to its teller', but only three tellers are ever tested as tellers: Mencius (38fa4d7b28, and his book in bee9b5d8c4), the Liezi (28de2764c8) and Liu Xiang (1a9b24f172). Han Feizi is named in three stems and Zhuangzi's book in one, so neither attribution is asked; the fixes for 79bfedcd70 (key Han Feizi) and f5a53ebea9 (key Zhuangzi) close that gap without keying anyone twice. Three meaning questions (79bfedcd70, b75ad12b40, f5a53ebea9) tell the whole tale in the stem and then ask its lesson with wrong choices that do not fit the tale, so the key is read off; 393a6863d2 is the model to copy, since its wrong choices include the tale's own tempting misreading ('leave it alone'). Liu Xiang carries two slots (1a9b24f172, 78f1c53a0a) for a minor figure; the Foolish Old Man (28de2764c8, b75ad12b40) and the sprouts (bee9b5d8c4, 393a6863d2) each carry two, the stump, the spear and the frog one each. The when-and-where question is 70e21ff32c (Han Feizi's Han in the Warring States, tied to how he wrote). No history overlap; the T2 units' not_here lines are respected. Fails on two highs and five mediums."
+}

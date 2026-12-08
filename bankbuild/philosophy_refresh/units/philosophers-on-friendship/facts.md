@@ -155,3 +155,44 @@ F41. (a) "Another self" is not Aristotle's alone: Zeno answered "a second self" 
 ## Overlap with the other banks (checked with the overlap list for this unit)
 
 History already keys, for these thinkers: Epicurus's real aim ("A calm mind, plain bread and water, and the company of friends", T5); Zigong and the Golden Rule (T2); Cicero's death, his letters, Archimedes's tomb, natural law; Aristotle's biology, the Lyceum's walkers, Alexander. No bank asks any line or fact keyed here: Aristotle's "single soul", the salt proverb, the Ethics's books on friendship, Principal Doctrines 27, Epicurus on pooled goods, Cicero's first law of friendship or his "only among good men", Analects 1.1 or 12.23, Montaigne's "because it was he", or La Boétie's essay. Lines keyed by other refresh units appear here only as single wrong choices: Machiavelli's feared/loved (F40) and Pythagoras's shared goods (F32), each once; what-is-philosophy's "honour truth above our friends" (Aristotle) is not used.
+
+## Added in the revision (2026-12-07)
+
+F42. CORRECTION to F27 (fact-check): "because it was he, because it was I" was not in the essay as first printed in 1580. The Bordeaux Copy, Montaigne's own copy of the 1588 edition, carries about 1,300 notes in his hand made "between the summer of 1588 and the 13 September 1592", and on folio 71v he "completes the printed sentence" with "parce que c'estoit luy, parce que c'estoit moy"; Marie de Gournay's edition of the Essays was published in 1595, after his death (Wikipedia). So: Montaigne added the words by hand in his last years, and they were printed after he died.
+   https://en.wikipedia.org/wiki/Bordeaux_copy_of_the_Essays_(Montaigne) ; https://en.wikipedia.org/wiki/Essays_(Montaigne)_-_Bordeaux_copy
+
+F43. Pythagoras's rules on the table, Diogenes Laertius 8.35 (Hicks): "Not to break bread; for once friends used to meet over one loaf, as the barbarians do even to this day"; "Of salt he said it should be brought to table to remind us of what is right", for salt preserves whatever it touches and comes from the purest sources, sun and sea. In plain words: salt on the table reminds people to do what is right. (A wrong reading of the salt proverb.)
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII
+
+F44. Hesiod, Works and Days 342 (Evelyn-White): "Call your friend to a feast; but leave your enemy alone; and especially call him who lives near you". (A wrong reading of the salt proverb.)
+   https://www.theoi.com/Text/HesiodWorksDays.html
+
+F45. Polemarchus in Plato's Republic I, 332d (Jowett): "justice is the art which gives good to friends and evil to enemies." (A wrong choice for Cicero's first law of friendship.)
+   https://classics.mit.edu/Plato/republic.2.i.html
+
+F46. Epicurus's maxim "live unknown" (lathe biosas), "urging withdrawal from public life"; he stayed in his Garden and avoided "Athenian assemblies and courts unless compelled by dire necessity" (Grokipedia, Epicurus). In plain words: stay out of public life and live quietly among friends. (A wrong choice for Cicero's first law of friendship.)
+   https://grokipedia.com/page/Epicurus
+
+F47. Bias of Priene, Diogenes Laertius 1.87 (Hicks): he advised men "to love their friends as if they would some day hate them, the majority of mankind being bad." Cicero, On Friendship 59 (Loeb, on LacusCurtius): Scipio "often said that no utterance could be found more at war with friendship than that of the man who had made this remark: "We should love as if at some time we were going to hate."", and he would not believe "that this expression was made by Bias, who was counted one of the Seven Sages". So Cicero rejected the saying.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I ; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html
+
+F48. Where friendship comes from. Cicero, On Friendship 26-31 (Loeb, on LacusCurtius): Laelius asks whether friendship is longed for "on account of weakness and want", and answers that "friendship springs rather from nature than from need"; it is desirable "not because we are influenced by hope of gain". Epicurus held the view Cicero rejects: "friendship is prompted by our needs" (Diogenes Laertius 10.120, Hicks; F16).
+   https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F49. Blossius, On Friendship 37 (Loeb, on LacusCurtius): Laelius names him "Gaius Blossius of Cumae, a protégé of your family" (said to Scaevola). So he is "Blossius of Cumae", not "a Roman named Blossius" (fact-check wording note on F21's questions).
+   https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html
+
+F50. QUOTATION. Epicurus's last letter, to Idomeneus, Diogenes Laertius 10.22 (Hicks): "On this blissful day, which is also the last of my life, I write this to you. My continual sufferings from strangury and dysentery are so great that nothing could augment them; but over against them all I set gladness of mind at the remembrance of our past conversations. But I would have you, as becomes your life-long attitude to me and to philosophy, watch over the children of Metrodorus." And 10.137: Epicurus "holds the pains of the mind to be the worse" and "holds mental pleasures to be greater than those of the body." In plain words: dying in great pain, he set against it his gladness at remembering their talks together.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F51. Posidonius of Apamea (c. 135-c. 51 BC), who "took charge of the local Stoic school" at Rhodes (Grokipedia). Cicero, Tusculan Disputations 2.61 (Yonge): when Pompey visited him at Rhodes and he lay sick with gout, he lectured that nothing is good except what is honest, and in his fits of pain would say, "Pain, it is to no purpose, notwithstanding you are troublesome, I will never acknowledge you an evil." In plain words: pain, however sharp, is no evil. (A wrong choice for what Epicurus set against his pain; Epicurus held pain an evil.)
+   https://grokipedia.com/page/Posidonius ; https://www.attalus.org/cicero/tusc2.html
+
+F52. QUOTATION. Socrates to his judges, Plato, Apology 41a (Jowett): "What would not a man give if he might converse with Orpheus and Musaeus and Hesiod and Homer?" In plain words: he hoped to talk with Homer and Hesiod after death. (A wrong choice for Epicurus's last letter; Epicurus held that death is nothing to us.)
+   https://classics.mit.edu/Plato/apology.html
+
+F53. Pythagoras's school "emphasized the transmigration of souls": the soul "is immortal and undergoes transmigration after bodily death," "entering new forms such as other humans or animals" (Grokipedia). (A wrong choice for Epicurus's last letter; kindness-to-all-living-things keys the doctrine, so this is the question's one wrong choice another unit keys.)
+   https://grokipedia.com/page/Pythagoras
+
+F54. Epicurus on the wise man in pain, Diogenes Laertius 10.118 (Hicks, Wikisource): "Even on the rack the wise man is happy." and "When on the rack, however, he will give vent to cries and groans." In plain words: Epicurus taught that a wise man can be happy even when he is being tortured. His last letter (F50) shows the teaching in his own death.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X

@@ -126,3 +126,35 @@ F34. (a) "Looking for an honest man": "honest" is a modern addition; the old rep
 ## Overlap with the history bank and other units
 
 History keys Alexander's visit (T3, "That he stand a little out of his sunshine") and the plucked chicken (T4), and Plato's wrestling (T4). This unit keys neither. It keys the lamp line in philosophy's attribution form (history does not ask it), and otherwise facts no other bank asks: the coin scandal turned into a calling, exile as what made him a philosopher, "citizen of the world", the cup line, "freedom of speech", the honeyed cakes, the lions, shame and nature, the name Cynic, Socrates as the root of his questioning, and the training in heat and cold. Antisthenes is named only as a step to Socrates; his own teaching and the Cynic school (Crates, Hipparchia) stay with `epicurus-and-the-cynics` (T2). `how-the-ancients-reached-us` (T5) keys Diogenes Laertius as a source; this unit does not ask about the source.
+
+## Added in the revision (2026-12-07)
+
+F35. Lycurgus, the lawgiver of Sparta, as Plutarch tells it (Life of Lycurgus 9.1-2, Perrin): "he withdrew all gold and silver money from currency, and ordained the use of iron money only"; it had "a great weight and mass" and "a trifling value", and "For who would steal, or receive as a bribe, or rob, or plunder that which could neither be concealed" "nor possessed with satisfaction". In plain words: he made Sparta's money of heavy iron so that no one would steal it. (A wrong reading of Diogenes's "deface the currency".)
+   https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Lycurgus*.html
+
+F36. Plato, Republic III, 417a (Jowett): the guardians, the rulers of his ideal city, "alone of all the citizens may not touch or handle silver or gold, or be under the same roof with them, or wear them, or drink from them." (A wrong reading of "deface the currency".)
+   https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-politeia-2.asp?pg=48 ; https://cts.perseids.org/read/greekLit/tlg0059/tlg030/perseus-eng2/3.417-4.424
+
+F37. Cicero, Tusculan Disputations 5.108 (Yonge), writing on exile, quotes a saying of Teucer:"Wherever I am happy, is my country", and in the same section says Socrates, asked his country, answered "The world". In plain words: one's homeland is wherever one is happy. Diogenes's own answer (DL 6.63) is "a citizen of the world" (F13). (Replaces Aristippus's "a stranger in every land" as a wrong choice, since DL 6.38 has Diogenes call himself "A homeless exile, to his country dead".)
+   https://www.attalus.org/cicero/tusc5B.html ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI
+
+F38. QUOTATION. Socrates, Diogenes Laertius 2.25 (Hicks): "Often when he looked at the multitude of wares exposed for sale, he would say to himself, "How many things I can do without!""
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II
+
+F39. QUOTATION. Epicurus, Diogenes Laertius 10.11 (Hicks): "In his correspondence he himself mentions that he was content with plain bread and water. And again: "Send me a little pot of cheese, that, when I like, I may fare sumptuously.""
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F40. Hesiod, Works and Days 42-47 (Evelyn-White): "For the gods keep hidden from men the means of life. Else you would easily do work enough in a day to supply you for a full year even without working"; "But Zeus in the anger of his heart hid it, because Prometheus the crafty deceived him". So Hesiod's answer to why easy living is hidden is the anger of Zeus at Prometheus's trick; Diogenes's saying (DL 6.44, F11) gives a different cause, our wants.
+   https://www.theoi.com/Text/HesiodWorksDays.html
+
+F41. Heraclitus of Ephesus (fl. about 500 BC), fragment 95 in Burnet's numbering (B89 in Diels): "The waking have one common world, but the sleeping turn aside each into a world of his own." (Burnet, Early Greek Philosophy, 2nd ed. 1908.)
+   https://sourcebooks.web.fordham.edu/ancient/heraklitos-fragments.asp ; https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos
+
+F42. Socrates on taking money, Xenophon, Memorabilia 1.2.6 (Marchant): "Those who charged a fee for their society he denounced for selling themselves into bondage, since they were bound to converse with all from whom they took the fee." (Dakyns: "vendors of their own persons".) In plain words: a man who takes money from others sells himself into bondage. Diogenes held no such rule: he asked his friends for money, saying he "applied to them not for alms, but for repayment of his due" (DL 6.46, Hicks).
+   https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0208:book=1:chapter=2:section=6 ; https://monadnock.net/xenophon/mem1-2.html ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI
+
+F43. Protagoras's start, Aulus Gellius, Attic Nights 5.3 (Rolfe): in his youth he "earned his living as a hired labourer and often carried heavy burdens on his back"; Democritus of Abdera saw "with what skill and judgment the wood was arranged and tied", and took him as a pupil ("there are greater and better employments which you can follow with me"). So Protagoras came to philosophy from carrying loads of wood for hire. (A wrong choice for what made Diogenes a philosopher.)
+   https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Gellius/5*.html
+
+F44. QUOTATION. Heraclitus, Diogenes Laertius 9.1 (Hicks): "Much learning does not teach understanding; else would it have taught Hesiod and Pythagoras, or, again, Xenophanes and Hecataeus." (A wrong choice for Diogenes's own line; no unit keys it.)
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX

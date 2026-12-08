@@ -1,0 +1,132 @@
+{
+ "unit": "laozi-the-old-master",
+ "questions": {
+  "debec6df25": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "884cc26e79": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "'gladly takes the lowest place' adds a feeling the text does not state: water 'settles where none would like to be' without contending (Lau), 'occupying, without striving ... the low place which all men dislike' (Legge).",
+     "fix": "'The best person helps all and is content to take the lowest place.'"
+    }
+   ]
+  },
+  "d26c15cdca": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "medium",
+     "what": "'The great man is he who does not lose his child's-heart.' (Mencius 4B12) is not recorded in facts.md (F32 lists 6A11 but not 4B12), so the fact-checker cannot trace it; and its idea is close to the Daodejing's own praise of the infant (chs. 28 and 55), so a player who has learned Laozi's teaching can fairly take it for his line.",
+     "fix": "Swap it for a recorded line whose idea is not Daoist: Confucius, Analects 2.15 (F25), 'Learning without thought is labour lost; thought without learning is perilous.'"
+    }
+   ]
+  },
+  "3bec297db3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Tagged 'lives', but it asks what the book's name means: there is no life fact in it. The unit's real lives questions are 4cf179e5d3, 27c1e36511 and 1fa70ddf34.",
+     "fix": "Retag the strand 'ideas'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "This stem and d26c15cdca both open on the book's 'about 5,000 Chinese characters'.",
+     "fix": "Trim it here: 'Laozi's book is set out in 81 short chapters in two parts. Its Chinese name, Daodejing, tells what the book teaches about. What does the name mean?'"
+    }
+   ]
+  },
+  "0d5ff3c0f8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Punish even a small injury heavily.' breaks the parallel of the other three ('Repay the injury with ...').",
+     "fix": "'Repay a small injury with a heavy punishment.'"
+    }
+   ]
+  },
+  "4cf179e5d3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context tells the pass, the gatekeeper and the book as plain fact after 'so' ('so, seeing Zhou decline, Laozi left through a border pass, wrote his book there ...'), though Legge and most scholars judge the scene legendary (F5, F8).",
+     "fix": "'... so, by Sima Qian's story, seeing Zhou decline, Laozi left through a border pass ...'"
+    }
+   ]
+  },
+  "27c1e36511": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own setup, that the makers of the ceremonies 'were long dead, their bones turned to dust, and only their words were left', contradicts the wrong choice 'Learn the old ceremonies by heart and keep them', so that choice is dead and three are live.",
+     "fix": "Move the bones line to the context: 'By Sima Qian's story, the young Confucius once came to Laozi to ask about the ceremonies of the ancient kings. What advice did Laozi give him?'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'proud air' uses Legge's old sense of 'air' (manner); a 10-year-old may not follow it.",
+     "fix": "'Put away his proud manner and his many desires'."
+    }
+   ]
+  },
+  "1fa70ddf34": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The frame (an age of war, and the Daodejing's answer to it) repeats great-teachers-of-the-same-age's final question on ch. 30 ('Wherever a host is stationed, briars and thorns spring up'). The keyed chapter differs, so it stands, but the two read as a pair.",
+     "fix": "Optional: name in the context that ch. 80 answers the age differently from ch. 30, by picturing the peace it wants rather than the ruin it fears."
+    }
+   ]
+  },
+  "da8da3ae78": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Restatement: the stem's 'the best of all rulers is but a shadowy presence' is read straight into the key ('The best ruler ... hardly know he is there'), the only choice that echoes 'best' and the only one that is a reading of the quoted line at all. A player who knows nothing picks it.",
+     "fix": "Test the chapter's ranking and keep the line for the context: 'Laozi ranked four kinds of ruler, from the best down to the worst. What did he say of the very best?' Choices: 'The people hardly know he is there.' / 'The people love him and praise him.' / 'The people fear him.' / 'The people turn to him as the stars turn to the North Star.' (The second and third are Laozi's own second and third ranks, ch. 17, F21; the fourth is Analects 2.1, F27.)"
+    }
+   ]
+  },
+  "b1248f696a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The Buddha, his teaching, and his order of monks' is out of place for this grade: a 5th grader who knows only that Laozi was a Chinese teacher and the Buddha an Indian one rules it out, and the real mix-up behind it (both are 'sanbao' in Chinese) is invisible in English. Three choices are live.",
+     "fix": "Swap it for another real Chinese triad: Confucius, Analects 16.8 (Legge), the three things the superior man stands in awe of, 'the ordinances of Heaven', 'great men' and 'the words of sages': 'The will of Heaven, great men, and the words of the sages' (record it in facts.md). Keep the Three Jewels mix-up for the card."
+    }
+   ]
+  },
+  "ebf0fb368a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Restatement: 'He who overcomes others is strong; he who overcomes himself is mighty' is turned word for word into the key ('Mastering oneself takes more strength than beating others'), and none of the wrong choices is a reading of the line, so the answer is read off the stem.",
+     "fix": "Test the line itself, not its paraphrase: 'Laozi wrote about where real strength lies. Which line did he write?' Choices, each recorded in facts.md and trimmed to a similar length: 'He who overcomes others is strong; he who overcomes himself is mighty.' (Daodejing 33, Legge) / 'The will of even a common man cannot be taken from him.' (Analects 9.25, Legge) / 'Supreme excellence consists in breaking the enemy's resistance without fighting.' (Sun Tzu III.2, Giles) / 'Heaven first exercises his mind with suffering, and his sinews and bones with toil.' (Mencius 6B15, Legge)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The when-and-where question is strong (4cf179e5d3: the Zhou court in decline, about 2,500 years ago, and an aim to stay hidden that explains why his life is legend), and the history overlap is handled well (the archive post, the pass and the gatekeeper only as setting; the journey line asked once as attribution, its Confucius misattribution in the context). Gaps: the Dao itself (the Way, the nameless source and mother of all things, ch. 25, named in the scope) is never asked, only glossed in 3bec297db3's context; one of the two rewritten slots could ask it, if the stem does not restate the answer. Several stems say 'Laozi wrote' as plain fact (884cc26e79, da8da3ae78, b1248f696a, ebf0fb368a) while the unit's scope teaches that most scholars doubt one man wrote the book; at T1 the shorthand is tolerable, but 'Laozi's book says' or 'the Daodejing, the book given to Laozi, says' in one or two more would keep the honest note alive. Laozi is keyed once (debec6df25). Meaning questions must not paraphrase the quoted line in the key: two of the four do, and both are high."
+}

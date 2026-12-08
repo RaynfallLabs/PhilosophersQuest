@@ -1,0 +1,147 @@
+{
+ "unit": "confucius-teacher-of-lu",
+ "questions": {
+  "3b8a7c3a04": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6f4aa6b18b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem gives Zigong's answer (Heaven made his master a sage) and then asks how Confucius 'himself' explained his skills, which tells the player the key is NOT the Heaven choice. That choice is dead, so only three are live.",
+     "fix": "A high officer once marvelled at how many different things Confucius could do. How did Confucius explain his many skills? (Keep the four choices; the Heaven choice is now live. Context: 'His student Zigong had told the officer that Heaven made his master a sage, but Confucius said his condition was low when he was young, so he learned to do many humble things (Analects 9.6).')"
+    }
+   ]
+  },
+  "74d52d5347": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The choices are far from parallel: the key is 54 characters, while the Mencius line runs to about 130 and the Daodejing line to about 115, both in Legge's Victorian English ('I refuse, as inconsistent with my character, to teach a man, but I am only thereby still teaching him') that a 10-year-old cannot parse. The short plain key stands out, and two choices are not live for this grade.",
+     "fix": "Cut each wrong line to a short real clause, marking the cuts, and record the cut forms in facts.md: Mencius 6B16 'There are many arts in teaching.'; Han Feizi 49 'The law is the teaching; ... officials are the teachers.'; and for Laozi, ch. 65 (Legge) '... not to enlighten the people, but rather to make them simple and ignorant.' Keep 'In teaching there should be no distinction of classes.'"
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The ideas behind the present Laozi and Mencius lines are not foreign to Confucius: he said 'I would prefer not speaking' and 'Does Heaven speak?' (Analects 17.19), and he taught Ru Bei a lesson by refusing to see him (17.20), the very move Mencius describes in 6B16. The question stays fair because it asks for his line, but the context overstates the contrast.",
+     "fix": "Use Laozi ch. 65 (an idea Confucius opposed) in place of ch. 2, as above, and in the context say only that Mencius held a refusal to teach can itself be a lesson."
+    }
+   ]
+  },
+  "5625c5726d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem opens on his 'three thousand students', and the key is the only choice that names his students (the oral-memory choice says 'followers'). The shared word steers a player who knows nothing to the key.",
+     "fix": "Drop the clause: 'The sayings of Confucius come down to us in a book called the Analects. How did his teachings come to be written down?' Keep the four choices."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'His followers chanted them from memory for hundreds of years' sits close to the Analects' own story, which took shape among his disciples and their students from the late 400s to the 200s BC (F12); a well-read player could half-defend it.",
+     "fix": "Make it plainly the Buddha's case: 'His followers kept them only in memory for four hundred years'."
+    }
+   ]
+  },
+  "ad309467de": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ac4bf93a3f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only two-part choice and the only one with 'respect', the word every 5th-grade unit attaches to Confucius, so it is the easiest pick of the four (fair, since that is the grade's fact).",
+     "fix": "Make one wrong choice two-part as well: 'Obey them in silence, and never question what they choose'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Leave home and go off to seek wisdom elsewhere' barely answers 'what should a son do when his parents are in the wrong', so it is only half live.",
+     "fix": "Optional: a choice that answers the scene, such as 'Leave his father's house and follow his own path' (still the one other-unit idea in the question)."
+    }
+   ]
+  },
+  "10212883c5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The link to his teaching (the three years' mourning he taught a son owes his parents, Analects 17.21) sits only in the context; the stem is a bare 'he died at seventy-three; how was he honoured?', and the answer's 'as sons mourn a father' carries the link only by implication.",
+     "fix": "Put the link in the answer and keep the others parallel: 'They mourned three years at his grave, as he taught sons to mourn a father' / 'They met on the twentieth day of every month, as his will had asked' / 'They shared out his remains and built a shrine over each share' / 'They kept his teachings secret, as they had sworn to do'."
+    }
+   ]
+  },
+  "fb9a5fcc8b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Music's five notes the ears as deaf can make.' is Legge's inverted verse; a 10-year-old cannot parse it, so the choice is barely live.",
+     "fix": "Use D. C. Lau's plainer ch. 12 ('The five notes make his ears deaf'), recorded in facts.md with its translator."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The Mencius choice stops before 'as regards effecting that' (1B1), and the context says Mencius 'told a king that the music of his day was like the music of old'. Mencius meant only that either kind serves good rule if the king shares his joy with the people.",
+     "fix": "Context: 'Mencius told a king who loved the popular music of his day that it could serve good government as well as the music of old, if he shared his joy with his people.'"
+    }
+   ]
+  },
+  "c41741fe03": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'He wrote all of his sayings down in a book of his own' re-uses the fact the unit keys in 5625c5726d (his students compiled the Analects); a player who met that question rules it out at once.",
+     "fix": "Swap it for 'He left Lu again to look for a ruler who would use him' (the aim of his earlier travels, F8)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'put the old songs in their places' is vague to a 10-year-old.",
+     "fix": "'He set the music right and put the old songs back in their proper order'."
+    }
+   ]
+  },
+  "d098fc95c0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two wrong choices are ideas other units key: Laozi's 'the best rulers are those the people hardly know are there' (laozi-the-old-master keys ch. 17 in da8da3ae78) and Han Feizi's rule by power rather than goodness (mozi-and-han-feizi's scope). The lead's 2026-12-07 rule allows at most one.",
+     "fix": "Replace the Laozi choice with Mencius 7B14 in plain words, 'The people matter most in a land, and the ruler matters least' (record it in facts.md), or another real line no unit keys."
+    }
+   ]
+  },
+  "09c03341d6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says choosing officials for their worth 'was Mozi's teaching', but Confucius also told a minister to 'raise to office men of virtue and talents' (Analects 13.2); Mozi pressed it further, whatever a man's birth. The choice is still wrong for this scene (12.7 keys trust), but the context overstates the contrast.",
+     "fix": "Context: 'choosing officials for their worth, whatever their birth, was a teaching Mozi pressed hardest'."
+    }
+   ]
+  },
+  "4effc3f394": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Scope well covered: Lu and 'about 2,500 years ago' tied to the old ceremonies (Q1), the poor youth that taught him many skills (Q2), students rich or poor (Q3), the Analects gathered by his students (Q4), filial piety (Q5, Q6), the students' mourning (Q7), music (Q8, Q9), the wind and the grass (Q10), trust (Q11), Teachers' Day (Q12); the Qufu temple and tomb appear only in contexts, which is fine. Confucius is keyed once (Q5). Q4 keys the core fact that history's T2 stem prints (the students' Analects); it is asked in philosophy's own form and is not a near-copy, so it is allowed under the 2026-12-07 ruling. Filial piety carries three questions (Q5, Q6 and Q7's answer), music two, ruling two: all different facts, so acceptable, but Q9's wrong choice re-uses Q4's fact. what-is-philosophy keys the Shao's judgement (3.25) as aesthetics; Q8 keys 7.14, a different fact. The unit fails on three mediums (Q2, Q3, Q4), each a quick fix."
+}

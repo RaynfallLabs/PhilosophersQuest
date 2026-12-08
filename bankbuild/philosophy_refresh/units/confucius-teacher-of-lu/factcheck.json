@@ -1,0 +1,438 @@
+{
+ "unit": "confucius-teacher-of-lu",
+ "questions": {
+  "3b8a7c3a04": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Lu was the state that kept the Zhou ceremonies most faithfully",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lu_(state)",
+     "note": "Grokipedia (Lu): Lu 'preserved the ritual orthodoxy of the Western Zhou dynasty' more fully than other vassal states; Grokipedia (Confucius): 'a region preserving Zhou heritage more faithfully than others'. The Zuo zhuan (Duke Zhao year 2) has Han Xuanzi of Jin say 'the rites of Zhou are all in Lu' (rujiazg.com/article/24465)."
+    },
+    {
+     "claim": "Confucius grew up in Lu, near Qufu, about 2,500 years ago (551-479 BC)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: born 551 BCE 'in the territory of the state of Lu, near the city of Qufu'. SEP puts his birth in Zou, a domain just south of Lu, his father 'came from Lu'; either way he grew up in Lu, so 'grew up' is safe."
+    },
+    {
+     "claim": "As a young man he became known for his knowledge of the old (Zhou) ceremonies",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/confucius/",
+     "note": "SEP: 'as a young man Confucius became known for expertise in the classical ritual and ceremonial forms of the Zhou.'"
+    },
+    {
+     "claim": "Context: Lu's first lord was a son of the Duke of Zhou; capital Qufu",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lu_(state)",
+     "note": "Grokipedia: 'Founded circa 1042 BC by Bo Qin, a son of the Duke of Zhou'; 'The capital of the state of Lu was Qufu'."
+    },
+    {
+     "claim": "Wrong choice Qi: Lu's larger neighbour, where he heard the Shao music; not the keeper of Zhou rites",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Analects 7.13 (Legge): 'When the Master was in Ch'i, he heard the Shao'. Grokipedia (Lu) calls Qi 'its powerful neighbor'. Qi is never said to keep the Zhou rites best."
+    },
+    {
+     "claim": "Wrong choice Song: his family said to descend from Song's nobles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: his family 'traced its lineage to the kings of Song'. Song kept the Shang, not the Zhou, line."
+    },
+    {
+     "claim": "Wrong choice Wei: a state he lived in during his travels",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: in his 14 years of wandering he travelled 'primarily to Wei, Song, Chen, Cai, and Chu'; Analects 9.14 has him return 'from Wei to Lu'."
+    }
+   ]
+  },
+  "6f4aa6b18b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Analects 9.6: a high officer marvelled at his many abilities; Zigong said Heaven made him (about) a sage",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 9.6: 'How various is his ability!'; Tsze-kung: 'Certainly Heaven has endowed him unlimitedly. He is about a sage.' 'Heaven had made his master a sage' is a fair child-level gloss."
+    },
+    {
+     "claim": "Key: he had been poor/lowly when young and so learned many humble tasks",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 9.6: 'When I was young, my condition was low, and therefore I acquired my ability in many things, but they were mean matters.' 'Low condition' read as poor is supported by SEP ('leaving the family poor but with some social status')."
+    },
+    {
+     "claim": "Wrong choice: Heaven gave him a sage's gifts from birth (Zigong's view, not Confucius's)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "That is Zigong's explanation; Confucius answered with his low youth. The stem asks for Confucius's own explanation, so it is wrong."
+    },
+    {
+     "claim": "Wrong choice: studied the old records in the royal archives of Zhou (Laozi's post)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP (Laozi): he 'served as a keeper of archival records at the court of Zhou'. Not Confucius's explanation."
+    },
+    {
+     "claim": "Wrong choice: his father, a military officer, trained him (father died when he was about three)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: Shuliang He 'served as a military officer and district guardian in Lu' and died about three years after the birth (c. 548 BC)."
+    },
+    {
+     "claim": "Context: as a young man he kept a lord's granaries and herds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: 'bookkeeping for the Lu granary and overseeing livestock for the Ji clan'; SEP: Mencius gives him the posts of 'Foodstuffs Scribe' and 'Scribe in the Field'."
+    }
+   ]
+  },
+  "74d52d5347": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'In teaching there should be no distinction of classes.' Confucius, Analects 15.38 Legge (15.39 modern)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge Book XV ch. XXXVIII, verbatim. Context's 15.39 is the usual modern number."
+    },
+    {
+     "claim": "Context: he never refused anyone who brought a bundle of dried meat (7.7)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 7.7: 'From the man bringing his bundle of dried flesh for my teaching upwards, I have never refused instruction to any one.'"
+    },
+    {
+     "claim": "Wrong choice: Mencius 6B16 'There are many arts in teaching. I refuse, as inconsistent with my character, to teach a man, but I am only thereby still teaching him.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12",
+     "note": "Legge, Gaozi II ch. 16, verbatim. (Analects 17.20 shows Confucius doing such a thing, but the words are Mencius's.)"
+    },
+    {
+     "claim": "Wrong choice: Daodejing ch. 2 'Therefore the sage manages affairs without doing anything, and conveys his instructions without the use of speech.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 2, verbatim."
+    },
+    {
+     "claim": "Wrong choice: Han Feizi 49 'There are no 'discourses' of the former kings, but officials are the teachers.'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/chinese-legalism/",
+     "note": "SEP (Legalism) quoting Han Feizi 49 'Five Vermin' (Pines): '...there are no “discourses” of the former kings, but officials are the teachers'. Real line; context gloss (law and officials the only teachers) is right."
+    }
+   ]
+  },
+  "5625c5726d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tradition: about three thousand students",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/confucius/",
+     "note": "SEP (Sima Qian): 77 direct disciples, and 'some 3000 students'; Grokipedia: 'over 3,000 pupils'."
+    },
+    {
+     "claim": "Key: his students gathered his sayings into a book (the Analects) after he died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Analects",
+     "note": "Grokipedia (Confucius): 'compiled posthumously by Confucius's immediate disciples or their successors'; SEP (Ban Gu): 'compiled by first and second generation disciples'. Context's 'his students, and then their students' matches."
+    },
+    {
+     "claim": "Context: Confucius wrote no book of his teaching himself; died 479 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Died 479 BC (Grokipedia). Note: tradition (Mencius 3B9; Grokipedia, Spring and Autumn Annals) says he reworked Lu's chronicle, the Chunqiu, 'to convey moral judgments'; 'no book of his teaching' is still fair, since the Chunqiu is a chronicle and modern scholars doubt his hand in it."
+    },
+    {
+     "claim": "Wrong choice: wrote them out for a border-pass guard, then rode away (Laozi legend)",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4",
+     "note": "Shiji 63 (Legge): Yin Xi, warden of the gate, asked for a book; Laozi wrote it and went away. Context says 'By legend'."
+    },
+    {
+     "claim": "Wrong choice / context: the Buddha's words were chanted from memory for over four hundred years before being written",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pali_Canon",
+     "note": "Grokipedia: oral transmission 'persisted for over four centuries until the texts were first written down in Pali on palm leaves' (1st century BC, under Vattagamani). Note: on the short chronology (death c. 400 BC) the gap is nearer 370 years; 'for about four hundred years' would be safe on either dating."
+    },
+    {
+     "claim": "Wrong choice: wrote long essays of his own (Xunzi)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/xunzi/",
+     "note": "SEP: 'Xunzi is a collection of predominantly authentic essays'; Sima Qian says he 'polished his voluminous writings in his old age'."
+    }
+   ]
+  },
+  "ad309467de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'While his parents are alive, the son may not go abroad to a distance. If he does go abroad, he must have a fixed place to which he goes.' Confucius, Analects 4.19",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge Book IV ch. XIX, verbatim."
+    },
+    {
+     "claim": "Context: filial piety at the heart of his teaching",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: filial piety (xiao) 'a core virtue in Confucian ethics'."
+    },
+    {
+     "claim": "Wrong choices Laozi, Mozi, Han Feizi: none said this; context glosses (Laozi left Zhou westward by legend; Mozi care for all alike; Han Feizi laws, rewards and punishments)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/mohism/",
+     "note": "SEP Mohism: equal concern for others' lives, families and communities; SEP Legalism and Grokipedia (Han Fei): the two handles of reward and punishment; Grokipedia (Laozi): 'Perceiving the decline of the Zhou dynasty, Laozi departed westward'."
+    }
+   ]
+  },
+  "ac4bf93a3f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: tell parents gently that they are wrong, and go on treating them with respect (Analects 4.18)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 4.18: 'a son may remonstrate with them, but gently; when he sees that they do not incline to follow his advice, he shows an increased degree of reverence'. Key is true in every translation."
+    },
+    {
+     "claim": "Context: if they do not listen he shows even more respect 'without giving up his point'",
+     "result": "uncertain",
+     "source": "https://fr.slideshare.net/richardbrown94849/new-english-translation-of-book-4-of-the-analects-of-confucius",
+     "note": "'Does not abandon his purpose' is Legge's reading of you jing bu wei (又敬不違). Most modern translations read the opposite way: 'remain respectful and do not oppose (or contradict) them' (Brown; the 5000yan translation; others found in search). The context states one translator's reading of a disputed phrase as plain fact. Fix: cut the clause: '...he goes on showing them even more respect.' or say '(in James Legge's reading, without giving up his point)'."
+    },
+    {
+     "claim": "Wrong choice: obey in silence (a common misreading)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "4.18 explicitly allows gentle remonstrance; silent obedience is not his answer."
+    },
+    {
+     "claim": "Wrong choice: bear witness against them if they break the law (the Duke of She's view, Analects 13.18)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 13.18: the Duke of Sheh's upright men 'will bear witness' if a father steals a sheep; Confucius: 'Among us ... The father conceals the misconduct of the son, and the son conceals the misconduct of the father.'"
+    },
+    {
+     "claim": "Wrong choice: leave home to seek wisdom (custom of the wandering seekers of the Buddha's India)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/%C5%9Arama%E1%B9%87a",
+     "note": "Grokipedia: sramanas were 'wandering ascetics who renounced domestic life and material pursuits to seek spiritual liberation'."
+    }
+   ]
+  },
+  "10212883c5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "He died in his home state at about seventy-three",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: 'died in 479 BCE at the age of 73 from natural causes in his home state of Lu'."
+    },
+    {
+     "claim": "Key: they mourned by his grave three years, as sons mourn a father",
+     "result": "ok",
+     "source": "https://jainqq.org/explore/007675/1206",
+     "note": "Book of Rites, Tan Gong (Legge): Tsze-kung proposed 'Let us mourn for the Master, as if we were mourning for a father, but wear no mourning dress?' Mencius 3A4 (Legge): 'when Confucius died, after three years had elapsed, his disciples collected their baggage'. Grokipedia: disciples built huts by the grave and mourned three years."
+    },
+    {
+     "claim": "Context: huts beside his grave north of Qufu; Zigong stayed three years more",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter05",
+     "note": "Grokipedia: 'buried in a simple grave north of Qufu'; Mencius 3A4: Zi Gong 'built a house for himself on the altar-ground, where he lived alone other three years'."
+    },
+    {
+     "claim": "Context: Analects 17.21, three years in the parents' arms, so three years' mourning",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 17.21: 'It is not till a child is three years old that it is allowed to leave the arms of its parents.'"
+    },
+    {
+     "claim": "Wrong choice: met on the twentieth of every month (Epicurus's school)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X",
+     "note": "DL 10.18 (Hicks): 'the meeting of all my School held every month on the twentieth day ... to commemorate Metrodorus and myself'."
+    },
+    {
+     "claim": "Wrong choice: remains shared out and a shrine built over each share (the Buddha)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Relics_associated_with_Buddha",
+     "note": "Grokipedia: Dona divided the relics 'into eight equal portions'; 'Each recipient then constructed a stupa to house their share'."
+    },
+    {
+     "claim": "Wrong choice: kept his teachings secret as sworn (Pythagoreans)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pythagoras",
+     "note": "Grokipedia: 'initiates bound by oaths prohibiting disclosure of teachings to outsiders'."
+    }
+   ]
+  },
+  "fb9a5fcc8b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'I did not think that music could have been made so excellent as this.' Confucius in Qi after hearing the Shao, Analects 7.13 Legge (7.14 modern)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge Book VII ch. XIII: in Ch'i he heard the Shao 'and for three months did not know the taste of flesh', then said these words."
+    },
+    {
+     "claim": "Context: music gives a good character its finish (8.8)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 8.8: 'It is from Music that the finish is received.'"
+    },
+    {
+     "claim": "Wrong choice: Mencius 1B1 'The music of the present day is just like the music of antiquity.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter02",
+     "note": "Legge 1B1 to King Xuan of Qi: 'The music of the present day is just like the music of antiquity, as regards effecting that.' Real words, cut before the qualifier. Note: Mencius meant alike in power to bring good rule if the king shares his joy with the people; the context could add 'in its power to bring good rule'."
+    },
+    {
+     "claim": "Wrong choice: Daodejing ch. 12 'Music's five notes the ears as deaf can make.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge's verse for ch. 12, verbatim."
+    },
+    {
+     "claim": "Wrong choice: Mozi 'To have music is wrong.' (Condemnation of Music I, Mei)",
+     "result": "ok",
+     "source": "https://ctext.org/mozi/condemnation-of-music-i",
+     "note": "Mei's refrain: 'Therefore Mozi said: To have music is wrong.' SEP Mohism: lavish music wastes resources 'that could otherwise be used for feeding and clothing the common people', matching the context."
+    }
+   ]
+  },
+  "c41741fe03": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "He came home in his late sixties after about fourteen years of travel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: left Lu 497 BCE, 'a 14-year period of wandering', 'returned to Lu in 484 BCE'. Born 551, so he was 67."
+    },
+    {
+     "claim": "Key: he set the music right and put the old songs in their places (Analects 9.14 Legge, 9.15 modern)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 9.14: 'I returned from Wei to Lu, and then the music was reformed, and the pieces in the Royal songs and Praise songs all found their proper places.'"
+    },
+    {
+     "claim": "Wrong choice / context: took office again as a high minister (he turned down office)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: he 'rejected offers to resume official duties, including a position in the Lu court'."
+    },
+    {
+     "claim": "Wrong choice / context: became a hermit (he had refused the hermits' advice, Analects 18.6)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 18.6: 'It is impossible to associate with birds and beasts, as if they were the same with us.'"
+    },
+    {
+     "claim": "Wrong choice / context: wrote his sayings in a book of his own (he did not)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "The Analects was compiled by his disciples after his death (Grokipedia; SEP)."
+    }
+   ]
+  },
+  "d098fc95c0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ji Kang was head of the most powerful family in Lu",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: Ji Kangzi, 'the influential head of the Lu state's dominant Ji clan'."
+    },
+    {
+     "claim": "Quotation and setting: Analects 12.19, Ji Kang asks about killing the unprincipled; 'The relation between superiors and inferiors, is like that between the wind and the grass. The grass must bend, when the wind blows across it.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 12.19, verbatim, including the comma after 'inferiors'."
+    },
+    {
+     "claim": "Key: when rulers are good, the people follow their example",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "12.19: 'Let your evinced desires be for what is good, and the people will be good.' SEP: the gentleman's influence is like the wind on the grass."
+    },
+    {
+     "claim": "Wrong choice: people obey a ruler's power, good or not (Han Feizi)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/chinese-legalism/",
+     "note": "SEP: 'The ruler's authority does not derive from his personal qualities' but from the power of his position."
+    },
+    {
+     "claim": "Wrong choice: the best rulers are those the people hardly know are there (Daodejing 17)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 17: 'In the highest antiquity, (the people) did not know that there were (their rulers).'"
+    },
+    {
+     "claim": "Wrong choice: harsh punishments even for small crimes (Shang Yang of Qin)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/chinese-legalism/",
+     "note": "SEP: 'Harsh punishments should be imposed even on minor or even ‘about to be committed’ transgressions'; Grokipedia: Shang Yang a high minister of Qin."
+    }
+   ]
+  },
+  "09c03341d6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Analects 12.7, give up weapons, then food, never the people's trust",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 12.7: part first with 'The military equipment', then the food: 'if the people have no faith in their rulers, there is no standing for the state.'"
+    },
+    {
+     "claim": "Wrong choice: clear laws with sure rewards and punishments (Han Feizi)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Han_Fei",
+     "note": "Han Feizi's two handles of reward and punishment; not Confucius's answer in 12.7."
+    },
+    {
+     "claim": "Wrong choice 'Officials chosen for their worth, not birth' and context 'choosing officials for their worth whatever their birth was Mozi's teaching'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "The choice is wrong in 12.7 (not one of the three requisites), so the key stands. But the context gives the idea to Mozi alone, and Confucius taught it too: Analects 13.2 (Legge) 'raise to office men of virtue and talents'; 2.19 'Advance the upright'; 6.4 (the red calf of a brindled cow: a worthy man of low birth should still be used). Mozi pressed it hardest (SEP Mohism: 'without regard for candidates' social status'). A student may learn that Confucius did not hold it. Fix: in the context, 'choosing officials for their worth, whatever their birth, was the teaching Mozi pressed hardest', or swap the choice for an idea Confucius did not hold."
+    },
+    {
+     "claim": "Wrong choice: people who know little and want little (Daodejing ch. 3)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 3: the sage tries to 'keep them without knowledge and without desire'."
+    }
+   ]
+  },
+  "4effc3f394": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Taiwan keeps 28 September, Confucius's birthday, as Teachers' Day, with temple ceremonies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Taiwan",
+     "note": "Wikipedia: 'Confucius' Birthday', 28 September, observance 'Teachers' Day'; Wikipedia (Confucius' Birthday): ceremony at the Taipei Confucius Temple. Note: 28 September is the date officially kept as his birthday (traditionally the 27th day of the 8th lunar month)."
+    },
+    {
+     "claim": "Context: later honoured as the 'Ultimate Sage and First Teacher'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Grokipedia: 'Zhisheng xian shi (至聖先師, ‘Ultimate Sage and First Teacher’)'."
+    },
+    {
+     "claim": "Wrong choices and context: Father's Day 8 August (8, ba, sounds like 'dad'); Children's Day 4 April; Youth Day 29 March (the 1911 uprising)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Taiwan",
+     "note": "Wikipedia: Father's Day 8 August, 'the pronunciation of 8 (八; ba) is very close to the Chinese word for “dad”'; Children's Day 4 April; Youth Day 29 March 'Commemorates revolutionary Tenth Uprising in 1911'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "12 questions: 10 ok, 2 uncertain, 0 error. Every quotation checked against Legge's Analects (Gutenberg #3330), Legge's Mencius (Wikisource), Legge's Tao Teh King (Gutenberg #216), SEP Legalism (Han Feizi 49), Mei's Mozi (ctext) and Legge's Li Ki (the mourning as for a father). Both uncertain items are in contexts: 4.18's 'without giving up his point' is Legge's reading only; and 'worth, not birth' is given to Mozi alone though Confucius taught it too (13.2). Small notes on ok items: the Pali Canon gap depends on the Buddha's dating; Mencius 1B1 is cut before its qualifier."
+}

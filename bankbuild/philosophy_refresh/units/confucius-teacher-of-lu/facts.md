@@ -7,8 +7,8 @@ Classics* vol. 1; Legge's chapter numbers are given first, the usual modern numb
 where they differ), Legge's Mencius (Wikisource, *The Chinese Classics* vol. 2), Legge's
 Tao Teh King (Project Gutenberg #216), W. P. Mei's Mozi (1929; the Chinese Text Project,
 whose page reached me through search results, since ctext refuses automated readers),
-Paulos Pines's Han Feizi as quoted in SEP "Legalism", and R. D. Hicks's Diogenes Laertius
-(Wikisource). Chinese lines are all "usually translated"; the translation used is named.
+Yuri Pines's Han Feizi as quoted in his SEP entry "Legalism in Chinese Philosophy", Legge's
+Li Ki (Book of Rites), and R. D. Hicks's Diogenes Laertius (Wikisource). Chinese lines are all "usually translated"; the translation used is named.
 
 ## Confucius: life, dates and places
 
@@ -100,6 +100,8 @@ F24. Other teachers of ancient China (wrong choices for F14), with dates: LAOZI,
 
 F25. Death and the students' mourning: "Confucius died in 479 BCE at the age of 73 from natural causes in his home state of Lu"; "He was buried in a simple grave north of Qufu, the site that later developed into the extensive Kong family cemetery known as Kong Lin"; "many of his disciples constructed huts adjacent to the grave and resided there in mourning for three years", and Zigong "extended his mourning period to six years" (Grokipedia). Mencius 3A4 (Teng Wen Gong I, Legge): "Formerly, when Confucius died, after three years had elapsed, his disciples collected their baggage" to go home; "Zi Gong went back, and built a house for himself on the altar-ground, where he lived alone other three years".
    https://grokipedia.com/page/Confucius ; https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter05
+   QUOTATION (reported). The Book of Rites (Li Ki, Than Kung I, part ii, para. 21; Legge, p. 139): "At the mourning rites for Confucius, the disciples were in perplexity as to what dress they should wear." Zigong recalled that the Master had mourned his students Yan Hui and Zilu "as if he were mourning for a son, but wore no mourning dress", and proposed: "Let us mourn for the Master, as if we were mourning for a father, but wear no mourning dress?" So the students mourned him as sons mourn a father.
+   https://jainqq.org/explore/007675/1206 (a scan of Legge's Li Ki)
 
 F26. QUOTATION. Three years' mourning for parents, Analects 17.21 (Legge): Tsai Wo (Zai Wo) said one year was long enough; after he went out Confucius said: "It is not till a child is three years old that it is allowed to leave the arms of its parents. And the three years' mourning is universally observed throughout the empire. Did Yu enjoy the three years' love of his parents?" So the students' three years at his grave were the mourning a son owes a father. Wikipedia: Confucius himself, at about 23, "is said to have mourned for three years" for his mother.
    https://www.gutenberg.org/cache/epub/3330/pg3330-images.html ; https://en.wikipedia.org/wiki/Confucius
@@ -119,4 +121,24 @@ F30. Common mix-ups: (a) that Confucius wrote the Analects (his students compile
 
 ## Overlap with the history bank and the other units (checked with bankbuild.philosophy_refresh.overlap)
 
-History keys: the Latin name and the Jesuits (T2), "The Master said" (T2), Zigong's one word and the Golden Rule (T2), Yan Hui's bamboo dish and Confucius's grief (T3), the purpose of his wandering (T3), "transmit, not invent" (T4), Duke Jing and "let the ruler be a ruler" (T4), ren as caring for others (T4), the life ladder of 2.4 (T4), the Han civil-service examination (T5), Mencius's Five Relationships (T5), Laozi as "A dragon" (T4). None is keyed here; the Analects being compiled by his students sits in a history stem but is keyed nowhere, so this unit keys it in philosophy's own form (the core T1 fact). In the bank: great-teachers-of-the-same-age keys "about 2,500 years ago", Analects 18.6, Laozi as the older contemporary and Socrates born after Confucius died; the-golden-rule-around-the-world keys 15.24; philosophers-on-friendship keys 1.1's friends from afar; confucius-teachings (T2) keys ren, li, the junzi, 2.3, 4.16, 7.1, 13.3, the Duke of Zhou and the Five Relationships. This unit names the Duke of Zhou only as the father of Lu's founder, in the fact sheet, not in a question. Sayings on learning (1.1, 2.15, 7.22) are not used. Lines another unit keys appear at most once per question as a wrong choice: the Laozi gatekeeper and archive (laozi-the-old-master), the wandering seeker (great-teachers-of-the-same-age), Mozi on music and Han Feizi's two handles (mozi-and-han-feizi), Pythagorean secrecy (pythagoras-number-and-music).
+History keys: the Latin name and the Jesuits (T2), "The Master said" (T2), Zigong's one word and the Golden Rule (T2), Yan Hui's bamboo dish and Confucius's grief (T3), the purpose of his wandering (T3), "transmit, not invent" (T4), Duke Jing and "let the ruler be a ruler" (T4), ren as caring for others (T4), the life ladder of 2.4 (T4), the Han civil-service examination (T5), Mencius's Five Relationships (T5), Laozi as "A dragon" (T4). None is keyed here; the Analects being compiled by his students sits in a history stem but is keyed nowhere, so this unit keys it in philosophy's own form (the core T1 fact). In the bank: great-teachers-of-the-same-age keys "about 2,500 years ago", Analects 18.6, Laozi as the older contemporary and Socrates born after Confucius died; the-golden-rule-around-the-world keys 15.24; philosophers-on-friendship keys 1.1's friends from afar; confucius-teachings (T2) keys ren, li, the junzi, 2.3, 4.16, 7.1, 13.3, the Duke of Zhou and the Five Relationships. This unit names the Duke of Zhou only as the father of Lu's founder (fact sheet and one context), never in a stem or a choice, and never his place in Confucius's thought. Sayings on learning (1.1, 2.15, 7.22) are not used. Lines another unit keys appear at most once per question as a wrong choice: the Laozi gatekeeper and archive (laozi-the-old-master), the wandering seeker (great-teachers-of-the-same-age), Mozi on music and Han Feizi's two handles (mozi-and-han-feizi), Pythagorean secrecy (pythagoras-number-and-music).
+
+## Revision, 2026-12-07 (new facts, checked on the web during the one revision)
+
+F31. QUOTATION (wrong choice for F10). Daodejing ch. 20, first line (Legge, Gutenberg #216): "When we renounce learning we have no troubles." Plain: giving up learning ends one's troubles, an idea Confucius, who loved learning, did not hold. Checked 2026-12-07.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F32. QUOTATION (wrong choice for F10). Mencius 4A23 (Li Lou I, ch. 23, Legge): "The evil of men is that they like to be teachers of others." Checked 2026-12-07.
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter07
+
+F33. QUOTATION (wrong choice for F17, replacing Legge's verse of F18). Daodejing ch. 12, D. C. Lau's translation: "The five colours make man's eyes blind; / The five notes make his ears deaf; / The five tastes injure his palate;". The choice prints the first two lines as prose: "The five colours make man's eyes blind; the five notes make his ears deaf." Checked 2026-12-07.
+   https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-12-commentary/
+
+F34. QUOTATION (wrong choice for F20). Mencius 7B14 (Tsin Sin II, Legge): "The people are the most important element in a nation; the spirits of the land and grain are the next; the sovereign is the lightest." Chinese 民為貴，社稷次之，君為輕. Plain: the people matter most in a land, and the ruler matters least. No unit keys it. Checked 2026-12-07 (the opening words and the Chinese on Wikisource; the full Legge sentence as recorded in laozi-the-old-master F32e).
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14
+
+F35. QUOTATION (context only). Analects 13.2 (Legge): "Chung-kung ... asked about government. The Master said, 'Employ first the services of your various officers, pardon small faults, and raise to office men of virtue and talents.'" So Confucius too wanted worthy men in office; Mozi pressed the idea hardest, "without regard for candidates' social status or origins" (SEP Mohism, F22d). Checked 2026-12-07.
+   https://www.gutenberg.org/cache/epub/3330/pg3330-images.html ; https://plato.stanford.edu/entries/mohism/
+
+F36. After his return to Lu in 484 BC Confucius never left it again: he "returned to Lu in 484 BCE" and "died in 479 BCE at the age of 73 from natural causes in his home state of Lu" (Grokipedia; F19, F25). So "he left Lu again to look for a ruler who would use him" is false of his last years (looking for such a ruler was the aim of his earlier wandering, which the history bank keys; used here only as a wrong choice).
+   https://grokipedia.com/page/Confucius

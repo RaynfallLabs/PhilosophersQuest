@@ -1,0 +1,397 @@
+{
+ "unit": "laozi-the-old-master",
+ "questions": {
+  "debec6df25": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'A journey of a thousand miles begins with a single step' is from the Daodejing, ch. 64 (Laozi)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 64: 'the journey of a thousand li commenced with a single step'; Chinese 千里之行，始於足下 (Wikiquote). The usual English wording in the stem is fair."
+    },
+    {
+     "claim": "Context: a thousand li; the li an old measure of 300 paces; 'begins beneath one's feet'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Li_(unit)",
+     "note": "Grokipedia: the li was 'originally defined as 300 bu (paces or steps)'. Lau ch. 64: 'Starts from beneath one's feet'."
+    },
+    {
+     "claim": "Wrong choice / context: often credited to Confucius, but not in the Analects",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Laozi",
+     "note": "Wikiquote, ch. 64 entry: 'Often misattributed to Confucius.'"
+    },
+    {
+     "claim": "Wrong choices Mencius and Mozi: lived after Confucius, books of their own; the line is not theirs",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/mohism/",
+     "note": "Mencius c. 372-289 BC (Grokipedia); Mozi fl. c. 430 BC (SEP Mohism), after Confucius's death in 479 BC. Neither book holds the line."
+    }
+   ]
+  },
+  "884cc26e79": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'Highest good is like water.' Daodejing ch. 8, D. C. Lau",
+     "result": "ok",
+     "source": "https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-8-commentary/",
+     "note": "Lau ch. 8: 'Highest good is like water. Because water excels in benefiting the myriad creatures without contending with them'. Legge: 'The highest excellence is like (that of) water.'"
+    },
+    {
+     "claim": "Key: the best person helps all and gladly takes the lowest place",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 8: water benefits all things and occupies, 'without striving', 'the low place which all men dislike'. Note: 'gladly' is a little warmer than the text ('without contending', 'content with'); 'is content to take' would be closer, but the key is true."
+    },
+    {
+     "claim": "Wrong choice: all things are made of water (Thales)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Aristotle, Metaphysics I.3: 'Thales, the founder of this type of philosophy, says the principle is water'."
+    },
+    {
+     "claim": "Wrong choice: wise people delight in water, good people in hills (Confucius, Analects 6.21)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 6.21: 'The wise find pleasure in water; the virtuous find pleasure in hills.'"
+    },
+    {
+     "claim": "Wrong choice: a person needs real worth inside, as a stream needs a spring (Mencius 4B18)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08",
+     "note": "Legge 4B18: 'There is a spring of water; how it gushes out!' ... 'So a superior man is ashamed of a reputation beyond his merits.'"
+    }
+   ]
+  },
+  "d26c15cdca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Daodejing holds about 5,000 characters",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: called the 'five-thousand character' text for its approximate length; Grokipedia: 'roughly 5,000 characters'."
+    },
+    {
+     "claim": "Key: 'One who knows does not speak; one who speaks does not know.' Daodejing ch. 56, D. C. Lau",
+     "result": "ok",
+     "source": "https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-56-commentary/",
+     "note": "Lau ch. 56, verbatim. Legge: 'He who knows (the Tao) does not (care to) speak (about it)'; Legge's brackets support the context's gloss (knowing the Dao)."
+    },
+    {
+     "claim": "Wrong choice: 'What the superior man seeks, is in himself. What the mean man seeks, is in others.' Confucius, Analects 15.20",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge Book XV ch. XX, verbatim."
+    },
+    {
+     "claim": "Wrong choice: 'Benevolence is man's mind, and righteousness is man's path.' Mencius 6A11",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11",
+     "note": "Legge, Gaozi I, verbatim."
+    },
+    {
+     "claim": "Wrong choice: 'The great man is he who does not lose his child's-heart.' Mencius 4B12",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08",
+     "note": "Legge, verbatim. The Daodejing also praises the infant (chs. 28, 55), but these words are not in it."
+    }
+   ]
+  },
+  "3bec297db3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 5,000 characters, 81 chapters, two parts",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: 'divided into two parts (pian) and 81 sections (zhang)'; Grokipedia: 'roughly 5,000 characters organized into 81 short, aphoristic chapters'."
+    },
+    {
+     "claim": "Key: Daodejing means 'The Classic of the Way and Virtue'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: 'commonly translated as the “Classic of the Way and Virtue”'; Grokipedia: 'Classic of the Way and Its Power'."
+    },
+    {
+     "claim": "Context: Dao the Way, nameless source of all; De virtue or power; chs. 1-37 the Classic of Dao, 38-81 the Classic of De",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: 'Part one, comprising chapters 1-37, has come to be known as the Daojing (Classic of Dao), while chapters 38-81 make up the Dejing (Classic of Virtue)'; de 'virtue, potency, efficacy, integrity, or power'. Legge ch. 25: the Tao, 'the Mother of all things', 'I do not know its name'."
+    },
+    {
+     "claim": "Wrong choice: The Classic of Mountains and Seas, a book of myths and far lands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Classic_of_Mountains_and_Seas",
+     "note": "Grokipedia: 'a mythological, geographical, and ethnological encyclopedia'; its Classic of Seas explores 'overseas realms ... foreign tribes, and supernatural beings'."
+    },
+    {
+     "claim": "Wrong choice: The Spring and Autumn Annals, the chronicle of Lu",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spring_and_Autumn_Annals",
+     "note": "Grokipedia: 'a terse historical chronicle recording key events in the ancient Chinese state of Lu from 722 to 481 BCE'."
+    },
+    {
+     "claim": "Wrong choice: The Classic of Filial Piety, a talk between Confucius and Zengzi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Classic_of_Filial_Piety",
+     "note": "Grokipedia: 'composed as a dialogue between the sage Confucius and his disciple Zengzi'."
+    }
+   ]
+  },
+  "0d5ff3c0f8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Daodejing ch. 63, 'recompense injury with kindness' (Legge)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 63: '...and to recompense injury with kindness.'"
+    },
+    {
+     "claim": "Wrong choice / context: 'Recompense injury with justice' (Confucius, Analects 14.36)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 14.36: asked about 'the principle that injury should be recompensed with kindness', the Master: 'With what then will you recompense kindness? Recompense injury with justice, and recompense kindness with kindness.'"
+    },
+    {
+     "claim": "Wrong choice / context: repay injury with the same harm, an eye for an eye, Hammurabi's laws in Babylon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Code_of_Hammurabi",
+     "note": "Grokipedia: the 'eye for an eye' formula in laws 196-200; law 196, he who blinds a free man's eye has his own eye blinded; composed about 1750 BC."
+    },
+    {
+     "claim": "Wrong choice / context: heavy punishment for small wrongs (Shang Yang, Qin)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shang_Yang",
+     "note": "Grokipedia: 'light offense, heavy punishment'; harsh penalties 'even for minor violations'; 'a high minister in the state of Qin'."
+    }
+   ]
+  },
+  "4cf179e5d3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sima Qian, the Grand Historian, told Laozi's story about 100 BC",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: the Shiji of 'court historian Sima Qian (ca. 145-86 B.C.E.)' gives a 'biography' of Laozi; Grokipedia (Sima Qian): completed around 94 BC."
+    },
+    {
+     "claim": "Laozi at the Zhou court about 2,500 years ago as keeper of the archives, as Zhou declined",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/laozi/",
+     "note": "SEP: he 'served as a keeper of archival records at the court of Zhou'; Grokipedia: 6th century BC; Legge's Shiji: 'seeing the decay of the dynasty, he left it'."
+    },
+    {
+     "claim": "Key: his studies aimed above all at staying hidden and unknown",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4",
+     "note": "Legge's Shiji 63: 'the chief aim of his studies being how to keep himself concealed and remain unknown' (其學以自隱無名為務)."
+    },
+    {
+     "claim": "Context: left by a border pass, wrote his book for the gatekeeper Yin Xi, never heard of again; told as Sima Qian's account",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4",
+     "note": "Legge: Yin Hsi asked for a book; Laozi wrote 'a book in two parts ... in more than 5000 characters. He then went away, and it is not known where he died.' The context frames it as Sima Qian's report and then gives the scholars' doubt."
+    },
+    {
+     "claim": "Context: most scholars doubt one man wrote the Daodejing and date it to the 300s or 200s BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tao_Te_Ching",
+     "note": "Grokipedia: 'multiple contributors challenging single authorship'; 'scholarly estimate of 4th-3rd century BCE'; SEP: stable form by the middle of the third century BC."
+    },
+    {
+     "claim": "Wrong choices: finding a ruler (Confucius), urging kings to rule kindly (Mencius), stopping wars of conquest (Mozi)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/mohism/",
+     "note": "Grokipedia (Confucius): wandered seeking a ruler; Grokipedia (Mencius): urged kings to 'implement benevolent government'; SEP Mohism: 'Military aggression is wrong for the same reasons that theft, robbery, and murder are.' None is Sima Qian's account of Laozi's aim."
+    }
+   ]
+  },
+  "27c1e36511": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "By Sima Qian's story, Confucius asked Laozi about ceremonies; Laozi: the men are dead, bones mouldered to dust, only their words left",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4",
+     "note": "Legge: 'Confucius's visit to Luoyang was that he might question Lao on the subject of ceremonies'; 'The men about whom you talk are dead, and their bones are mouldered to dust; only their words are left.'"
+    },
+    {
+     "claim": "'The young Confucius'",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4",
+     "note": "Legge dates the visit to 517 BC, Confucius 'in his thirty-fifth year', Laozi in his eighty-eighth. 'Young' is fair beside the old master; the stem frames it as Sima Qian's story."
+    },
+    {
+     "claim": "Key: put away his proud air and his many desires",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4",
+     "note": "Legge: 'Put away your proud air and many desires, your insinuating habit and wild will.'"
+    },
+    {
+     "claim": "Context: a good merchant with rich treasures appears poor; the good man looks plain",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4",
+     "note": "Legge: 'a good merchant, though he have rich treasures safely stored, appears as if he were poor; and that the superior man, though his virtue be complete, is yet to outward seeming stupid.' 'Looks plain' is a soft but true gloss."
+    },
+    {
+     "claim": "Wrong choices: keep the old ceremonies (Confucius's way); Analects 4.19 and 2.15",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "SEP (Confucius): known young for 'expertise in the classical ritual'; Legge 4.19 'the son may not go abroad to a distance'; 2.15 'Learning without thought is labour lost'."
+    }
+   ]
+  },
+  "1fa70ddf34": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Tradition places Laozi in the 500s BC, an age of war when strong states conquered neighbours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spring_and_Autumn_period",
+     "note": "Grokipedia (Laozi): 6th century BCE, Spring and Autumn period; Grokipedia (Spring and Autumn): 'over 480 interstate wars, the annexation of 52 states'; 'stronger states coerced compliance through invasions'."
+    },
+    {
+     "claim": "Key: a little land of few people, content to stay at home (ch. 80)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 80: 'In a little state with a small population'; the people 'not remove elsewhere'; to old age 'not have any intercourse with' the neighbouring state."
+    },
+    {
+     "claim": "Context: 'who can hear the roosters and dogs of the next village yet never go there'",
+     "result": "uncertain",
+     "source": "https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-80-commentary/",
+     "note": "The text says neighbouring STATE (鄰國相望), not village: Legge 'There should be a neighbouring state within sight, and the voices of the fowls and dogs should be heard all the way from it to us'; Lau 'Though adjoining states are within sight of one another'. Loose renderings say 'village', but the chapter's point is a small state at peace beside its neighbours. Fix: 'the next state'. (Boats and weapons never used: ok, Legge 'no occasion to ride in them', 'no occasion to don or use them'.)"
+    },
+    {
+     "claim": "Wrong choice: a land of farmers and soldiers made rich and strong for war (Shang Yang, Qin)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/chinese-legalism/",
+     "note": "SEP Legalism: Shang Yang directed 'the entire population to two essential occupations: agriculture and warfare'; Grokipedia: 'enriching the state and strengthening the army'."
+    },
+    {
+     "claim": "Wrong choice: a land where no old person goes hungry or cold (Mencius 1A3, 1A7)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter01",
+     "note": "Legge 1A3: 'persons of seventy wearing silk and eating flesh, and the black-haired people suffering neither from hunger nor cold'."
+    },
+    {
+     "claim": "Wrong choice: all care for others' families as for their own (Mozi)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/mohism/",
+     "note": "SEP: 'as much concern for others' lives, families, and communities as for their own'."
+    }
+   ]
+  },
+  "da8da3ae78": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'the best of all rulers is but a shadowy presence to his subjects' (Daodejing ch. 17, Lau)",
+     "result": "ok",
+     "source": "https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-17-commentary/",
+     "note": "Lau ch. 17, verbatim; then 'the ruler they love and praise', 'one they fear', 'one with whom they take liberties'. Legge: 'despised'. Context's 'look down on' is fair."
+    },
+    {
+     "claim": "Key: the best ruler rules so gently that the people hardly know he is there",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 17: 'In the highest antiquity, (the people) did not know that there were (their rulers).'"
+    },
+    {
+     "claim": "Wrong choice: ruler by goodness like the North Star (Confucius, Analects 2.1)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 2.1: 'He who exercises government by means of his virtue may be compared to the north polar star, which keeps its place and all the stars turn towards it.'"
+    },
+    {
+     "claim": "Wrong choice: the people matter most, the ruler least (Mencius 7B14)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14",
+     "note": "Legge 7B14: 'The people are the most important element in a nation; the spirits of the land and grain are the next; the sovereign is the lightest.'"
+    },
+    {
+     "claim": "Wrong choice: clear laws with sure rewards and punishments (Han Feizi)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Han_Fei",
+     "note": "Grokipedia: Han Feizi's rule by law and the two handles of reward and punishment."
+    }
+   ]
+  },
+  "b1248f696a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'I have three precious things which I prize and hold fast.' (Daodejing ch. 67, Legge)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 67: 'But I have three precious things which I prize and hold fast.'"
+    },
+    {
+     "claim": "Key: gentleness, thrift, and not pushing ahead of others",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge: 'The first is gentleness; the second is economy; and the third is shrinking from taking precedence of others.' Wikipedia (Three Treasures): ci, jian, bugan wei tianxia xian."
+    },
+    {
+     "claim": "Wrong choice: goodness, wisdom and courage (Confucius, Analects 14.30)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge 14.30: 'Virtuous, he is free from anxieties; wise, he is free from perplexities; bold, he is free from fear.'"
+    },
+    {
+     "claim": "Wrong choice / context: the Buddha, his teaching, his monks: the Three Jewels, which share the Chinese name sanbao",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Treasures_(Taoism)",
+     "note": "Wikipedia: sanbao 'first occurs in Tao Te Ching chapter 67'; 'the term was later used to translate the Three Jewels' (Buddha, Dharma, Sangha)."
+    },
+    {
+     "claim": "Wrong choice: living parents, a clear conscience, good students (Mencius 7A20)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13",
+     "note": "Legge 7A20: father and mother both alive; 'no occasion for shame before Heaven'; to get 'the most talented individuals, and teach and nourish them'."
+    }
+   ]
+  },
+  "ebf0fb368a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'He who overcomes others is strong; he who overcomes himself is mighty.' (Daodejing ch. 33, Legge)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 33, verbatim. Context: 'he who knows himself is intelligent', 'He who is satisfied with his lot is rich': verbatim in the same chapter."
+    },
+    {
+     "claim": "Key: mastering oneself takes more strength than beating others",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Laozi",
+     "note": "Plain sense of the line; Wikiquote (Mitchell): 'Mastering others is strength; mastering yourself is true power.'"
+    },
+    {
+     "claim": "Wrong choice: the best general wins without fighting (Sun Tzu, Art of War III.2)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+     "note": "Giles III.2: 'supreme excellence consists in breaking the enemy's resistance without fighting.'"
+    },
+    {
+     "claim": "Wrong choice: hardship makes a person strong for great tasks (Mencius 6B15)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12",
+     "note": "Legge 6B15: 'when Heaven is about to confer a great office on any man, it first exercises his mind with suffering'."
+    },
+    {
+     "claim": "Wrong choice: each person should look after himself (Yang Zhu, per Mencius 7A26)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13",
+     "note": "Legge 7A26: 'The principle of the philosopher Yang was ‘Each one for himself.’'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "11 questions: 10 ok, 1 uncertain, 0 error. Quotations checked against Legge's Tao Teh King (Gutenberg #216), D. C. Lau at centertao.org (chs. 8, 17, 56, 80), Legge's Shiji 63 in his introduction (Standard Ebooks), Legge's Analects and Mencius, Giles's Sun Tzu. Legends are told as Sima Qian's story throughout. The one uncertain item: ch. 80's context says 'next village' where the text says neighbouring state. Small notes on ok items: 'gladly' in the ch. 8 key is a little warm; Legge dates the visit when Confucius was 34."
+}

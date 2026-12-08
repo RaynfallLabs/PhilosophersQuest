@@ -1,0 +1,116 @@
+{
+ "unit": "philosophers-on-friendship",
+ "questions": {
+  "c5f8ef4115": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: asked what a friend is, Aristotle answered 'A single soul dwelling in two bodies' (DL 5.20)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_V", "note": "Hicks DL 5.20, verbatim. It is a report, and the context says so ('Diogenes Laertius ... reports it as Aristotle's answer'). Aristotle himself lists 'a single soul' among the proverbs about friends (NE IX.8), which does not make the report wrong."},
+    {"claim": "Context: Diogenes Laertius gathered the lives some five centuries later", "result": "ok", "source": "https://grokipedia.com/page/Diogenes_Laertius", "note": "Diogenes Laertius flourished in the early 3rd century AD; Aristotle died in 322 BC, so about five and a half centuries."},
+    {"claim": "Context: Aristotle taught in Athens about 2,350 years ago; in his Ethics he called a friend 'another self'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html", "note": "NE IX.4 (Ross): 'for his friend is another self'. Aristotle 384-322 BC, taught at the Academy and then the Lyceum in Athens."},
+    {"claim": "Wrong choices Socrates, Epicurus, Diogenes of Sinope: none is recorded with the 'single soul' answer", "result": "ok", "source": "https://fgh.perseids.org/read/greekLit/tlg0004/tlg001/perseus-eng2/5.1.20-5.1.24", "note": "The saying is reported of Aristotle only. Plato, whose Symposium has the two halves of one being, is rightly kept out. Socrates wrote nothing (context): standard."}
+   ]
+  },
+  "8a4dc24fd0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Aristotle quoted the proverb that men cannot know each other till they have 'eaten salt together'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html", "note": "NE VIII.3 (Ross): 'as the proverb says, men cannot know each other till they have \"eaten salt together\"'."},
+    {"claim": "Key: friendship grows only from a long time spent together", "result": "ok", "source": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html", "note": "Same passage: 'such friendship requires time and familiarity'; 'a wish for friendship may arise quickly, but friendship does not.' The context quotes both correctly."},
+    {"claim": "Context: Cicero later repeated the salt saying", "result": "ok", "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html", "note": "On Friendship 67 (Falconer): 'Men must eat many a peck of salt together before the claims of friendship are fulfilled.'"},
+    {"claim": "Wrong choice: a meal without a friend is fit only for a wild beast (Epicurus, reported by Seneca)", "result": "ok", "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_19", "note": "Seneca, Letter 19.10: 'a dinner of meats without the company of a friend is like the life of a lion or a wolf.'"},
+    {"claim": "Wrong choice: the daily check on oneself is Zengzi's (Analects 1.4)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt", "note": "Legge 1.4: the philosopher Tsang (Zengzi): 'I daily examine myself on three points', one being whether in intercourse with friends he has been sincere."},
+    {"claim": "Wrong choice: remember friends, near or far (reported of Thales)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I", "note": "DL 1.37 (Hicks): 'He tells us to remember friends, whether present or absent'. 'Reported of Thales' is the right framing."}
+   ]
+  },
+  "9b8cd3ba8a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key quotation: Principal Doctrines 27, Epicurus", "result": "ok", "source": "https://classics.mit.edu/Epicurus/princdoc.html", "note": "Hicks: 'Of all the means which are procured by wisdom to ensure happiness throughout the whole of life, by far the most important is the acquisition of friends.' Verbatim."},
+    {"claim": "Context: his friends lived and studied with him in the Garden in Athens, about 2,300 years ago", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X", "note": "DL 10.10-11: friends from many places lived with him in his garden, bought for eighty minae; Grokipedia: born 341 BC, Garden founded c. 307/306 BC, died 270 BC."},
+    {"claim": "Context: Seneca reports that a dinner without a friend is like the life of a lion or a wolf", "result": "ok", "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_19", "note": "Letter 19.10, quoting Epicurus."},
+    {"claim": "Wrong choice Zeno of Citium; context: his Stoics held goodness alone makes a life happy", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII", "note": "The Stoics held virtue the only good; Zeno never put friendship above every other gift of wisdom."},
+    {"claim": "Wrong choices Diogenes of Sinope and Heraclitus did not say it", "result": "ok", "source": "https://grokipedia.com/page/Heraclitus", "note": "The doctrine is Epicurus's (PD 27, preserved in DL 10.148)."}
+   ]
+  },
+  "f25cf64b04": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Epicurus taught in a house and garden in Athens about 2,300 years ago, and his friends lived there with him", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X", "note": "DL 10.10-11; Grokipedia (Epicurus): the Garden a community where friends lived together."},
+    {"claim": "Stem: the followers of Pythagoras put all their goods into one common store", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII", "note": "DL 8.10 (Timaeus): Pythagoras first said 'Friends have all things in common'; his disciples put their possessions into one common stock."},
+    {"claim": "Key: pooling goods would show mistrust", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X", "note": "DL 10.11 (Diocles): Epicurus did not think their property should be held in common, as the maxim of Pythagoras required; 'such a practice in his opinion implied mistrust, and without confidence there is no friendship.'"},
+    {"claim": "Wrong choices are Aristotle's reasons against Plato's shared property (Politics II)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/politics.2.two.html", "note": "II.3: 'that which is common to the greatest number has the least care bestowed upon it'; II.5: 'much more quarrelling among those who have all things in common'; II.5: the pleasure of doing a kindness to friends needs private property. Aimed at Socrates's proposal in the Republic, as the context says."}
+   ]
+  },
+  "112e102ecf": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Cicero wrote On Friendship in 44 BC, the year Caesar was murdered", "result": "ok", "source": "https://grokipedia.com/page/Laelius_de_Amicitia", "note": "Grokipedia: 'composed in 44 BC, in the autumn following the assassination of Julius Caesar'."},
+    {"claim": "Key: the first law of friendship, ask friends only for what is right and do only what is right for them", "result": "ok", "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html", "note": "Falconer sect. 44: 'let this be ordained as the first law of friendship: Ask of friends only what is honourable...'; Shuckburgh ch. 13: 'the first law of friendship, that we should ask from friends, and do for friends, only what is good' (https://www.gutenberg.org/files/2808/2808.txt)."},
+    {"claim": "Context: Laelius tells of Blossius, who would have burned the Capitol if Tiberius Gracchus had asked, and answers that doing wrong for a friend is no excuse", "result": "ok", "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html", "note": "Sect. 37: Blossius said Gracchus would never ask, 'but if he had I should have obeyed'; Shuckburgh ch. 11: 'the plea of having acted in the interests of a friend is not a valid excuse for a wrong action.' Small wording note: the text calls him 'Gaius Blossius of Cumae'; Wikipedia gives him as from Cumae in Campania and never calls him Roman. 'A Roman named Blossius' is loose (Cumae held Roman citizenship), but 'Blossius of Cumae' or 'a man named Blossius' would be exact."},
+    {"claim": "Wrong choice: treat friends as one would wish to be treated (Aristotle's reported answer, DL 5.21)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_V", "note": "DL 5.21: 'As we should wish them to behave to us.' Not Cicero's first law (Cicero rejects measuring friendship by an even exchange)."},
+    {"claim": "Wrong choice: daily check on oneself (Zengzi, Analects 1.4)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt", "note": "Legge 1.4."},
+    {"claim": "Wrong choice: all goods in common (Pythagoras's followers)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII", "note": "DL 8.10."}
+   ]
+  },
+  "9399e4306a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Cicero taught in On Friendship that friendship exists only among good men", "result": "ok", "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html", "note": "Falconer sect. 18: 'friendship cannot exist except among good men'; Shuckburgh ch. 5: 'friendship can only exist between good men.'"},
+    {"claim": "Context: the Greek Stoics taught the same", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII", "note": "DL 7.124 (Hicks): 'Friendship, they declare, exists only between the wise and good.'"},
+    {"claim": "Wrong choices: Caesar (Gallic War), Lucretius (Epicurus in a Latin poem), Virgil (Aeneid); none wrote a book on friendship", "result": "ok", "source": "https://grokipedia.com/page/Lucretius", "note": "Grokipedia: Caesar wrote the Commentaries on the Gallic War; Lucretius's poem is the fullest Latin account of Epicureanism; Virgil's masterpiece the Aeneid."}
+   ]
+  },
+  "5e21aac586": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key quotation: 'Is it not delightful to have friends coming from distant quarters?' (Analects 1.1, Legge)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt", "note": "Legge 1.1, verbatim; 'The Master said'."},
+    {"claim": "Context: the very first passage of the Analects, gathered by his students after his death; he taught in Lu about 2,500 years ago", "result": "ok", "source": "https://grokipedia.com/page/Confucius", "note": "Grokipedia: born 551 BC in Lu, died 479 BC; the Analects compiled after his death by his disciples or their successors."},
+    {"claim": "Wrong choices Laozi, Mencius, Mozi: other teachers of ancient China; none said this line", "result": "ok", "source": "https://grokipedia.com/page/Mozi", "note": "The line is the Master's in Analects 1.1."}
+   ]
+  },
+  "1037c8c5ce": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Analects 12.23, Zigong (Tsze-kung) asked about friendship", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt", "note": "Legge: 'Faithfully admonish your friend, and skillfully lead him on. If you find him impracticable, stop. Do not disgrace yourself.' The key's plain words are true to it."},
+    {"claim": "Wrong choice / context: sharing carriages and coats was the wish of the student Zilu", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt", "note": "Legge 5.25: Tsze-lu: 'having chariots and horses, and light fur dresses, to share them with my friends, and though they should spoil them, I would not be displeased.'"},
+    {"claim": "Wrong choice / context: remembering friends near or far was reported of Thales", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I", "note": "DL 1.37."},
+    {"claim": "Wrong choice / context: doing whatever a friend asks was the boast of Blossius, which Cicero condemned", "result": "ok", "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/Laelius_de_Amicitia/text*.html", "note": "On Friendship 37. As in 112e102ecf: the text calls him 'Gaius Blossius of Cumae'; 'the Roman Blossius' is loose, 'Blossius of Cumae' exact."}
+   ]
+  },
+  "a3f672b73e": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: Montaigne wrote 'because it was he, because it was I' of La Boetie", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3586/pg3586.html", "note": "Cotton, 'Of Friendship': 'If a man should importune me to give a reason why I loved him, I find it could no otherwise be expressed, than by making answer: because it was he, because it was I.' The stem's 'Asked why he had loved him so' simplifies Montaigne's 'if pressed'; 'Pressed to say why...' would be closer, but it is not wrong."},
+    {"claim": "Stem: a writer of the 1500s lost his dearest friend, a young judge, after only four years of friendship", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3586/pg3586.html", "note": "Cotton: 'the four years I had the happiness to enjoy the sweet society of this excellent man'. La Boetie was a counsellor (judge) of the Parlement of Bordeaux from 1554 and died in 1563 at 32 (Wikipedia, Etienne de La Boetie)."},
+    {"claim": "Context: 'Montaigne wrote it in his essay \"Of Friendship\", printed in 1580'", "result": "error", "source": "https://en.wikipedia.org/wiki/Michel_de_Montaigne", "note": "The essay was first printed in 1580, but this line was not in it. Montaigne added it by hand in the margin of his own copy of the 1588 edition (the Bordeaux Copy, fol. 71v, 'completes the printed sentence': https://en.wikipedia.org/wiki/Essays_(Montaigne)_-_Bordeaux_copy), first 'because it was he', then 'because it was I' in different ink; it was first printed in the posthumous 1595 edition (Wikipedia, Montaigne). The context as written tells the student the line was printed in 1580. Fix: 'Montaigne added it by hand, late in life, to his essay \"Of Friendship\" (first printed in 1580); it was printed in 1595, after his death' or simply drop 'printed in 1580'."},
+    {"claim": "Context: La Boetie, a fellow judge at Bordeaux, died in 1563 at 32", "result": "ok", "source": "https://en.wikipedia.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie", "note": "Born 1 November 1530 at Sarlat, died 18 August 1563 at 32; judge in the Parlement of Bordeaux."},
+    {"claim": "Wrong choice / context: Francis Bacon also wrote an essay 'Of Friendship'", "result": "ok", "source": "https://grokipedia.com/page/Essays_(Francis_Bacon)", "note": "Bacon's Essays (1597, 1612, 1625) include 'Of Friendship'; the line is not his."},
+    {"claim": "Wrong choices / context: Erasmus and Thomas More were famous friends", "result": "ok", "source": "https://grokipedia.com/page/Erasmus", "note": "Erasmus wrote The Praise of Folly while staying with More; their friendship lasted decades (not four years), and neither wrote the line."}
+   ]
+  },
+  "98cef21622": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Montaigne first came to know La Boetie through an essay La Boetie wrote as a young man", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3586/pg3586.html", "note": "Cotton: the discourse of 'Voluntary Servitude', written 'in his youth' 'by way of essay, in honour of liberty against tyrants', 'was the occasion of my first coming acquainted with him'."},
+    {"claim": "La Boetie died at 32; both were judges in Bordeaux", "result": "ok", "source": "https://en.wikipedia.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie", "note": "1530-1563, aged 32; royal appointment to the Parlement of Bordeaux in 1554."},
+    {"claim": "Montaigne planned to set the essay at the heart of his chapter on friendship", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3586/pg3586.html", "note": "Cotton: like a painter who 'chooses the fairest place and middle of any wall, or panel', he meant to borrow La Boetie's discourse for the centre."},
+    {"claim": "Key: a tyrant rules only because his people obey him", "result": "ok", "source": "https://grokipedia.com/page/Discourse_on_Voluntary_Servitude", "note": "Grokipedia: tyrants rule through the people's consent, and their power collapses without violent revolt if the people stop supporting them; Wikipedia: 'tyrants have power because the people give it to them.'"},
+    {"claim": "Context quotation: 'Resolve to serve no more, and you are at once freed.'", "result": "ok", "source": "https://grokipedia.com/page/Discourse_on_Voluntary_Servitude", "note": "The standard English rendering (Kurz), quoted by Grokipedia."},
+    {"claim": "Context: Montaigne left it out because men seeking to overturn the government had printed it during the wars of religion", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3586/pg3586.html", "note": "Cotton: the work 'has been since brought out, and with a mischievous design' by those trying to disturb the government; Grokipedia: Huguenot printers issued it (Latin fragments 1574, French 1576 in Goulart's Memoires, as 'Le Contr'un') during the Wars of Religion."},
+    {"claim": "Wrong choice: safer feared than loved (Machiavelli, The Prince ch. 17)", "result": "ok", "source": "https://www.gutenberg.org/files/1232/1232-h/1232-h.htm", "note": "Ch. XVII, 'Concerning cruelty and clemency, and whether it is better to be loved than feared'."},
+    {"claim": "Wrong choice: a king answers to God alone and must never be resisted (James VI, True Law of Free Monarchies, 1598)", "result": "ok", "source": "https://grokipedia.com/page/The_True_Law_of_Free_Monarchies", "note": "Grokipedia: the king's accountability 'to God alone'; James 'explicitly rejects doctrines permitting resistance or tyrannicide'."},
+    {"claim": "Wrong choice: a ruler's power must be whole and never divided (Bodin, Six Books, 1576)", "result": "ok", "source": "https://grokipedia.com/page/Jean_Bodin", "note": "Sovereignty 'the most high, absolute, and perpetual power'; indivisible, cannot be split among estates or assemblies."}
+   ]
+  },
+  "832704a42b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Aristotle gave two of the ten books of the Ethics (VIII and IX) to friendship; named for Nicomachus, son or father", "result": "ok", "source": "https://grokipedia.com/page/Nicomachean_Ethics", "note": "Grokipedia: ten books; Books VIII and IX treat friendship; named for Nicomachus, his father or his son."},
+    {"claim": "Key quotation: 'Without friends no one would choose to live, though he had all other goods.' near the start of Book VIII", "result": "ok", "source": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html", "note": "NE VIII.1 (Ross): 'For without friends no one would choose to live, though he had all other goods'; Book VIII opens on friendship."},
+    {"claim": "Wrong choice: 'There are three friendships which are advantageous, and three which are injurious.' (Confucius, Analects 16.4)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt", "note": "Legge 16.4, verbatim. Not Aristotle's (his three KINDS are utility, pleasure and goodness, a different idea)."},
+    {"claim": "Wrong choice: the dinner without a friend (Epicurus, as Seneca reports)", "result": "ok", "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_19", "note": "Letter 19.10, verbatim."},
+    {"claim": "Wrong choice: 'Because it was he, because it was I.' (Montaigne on La Boetie)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3586/pg3586.html", "note": "Cotton, 'Of Friendship'."}
+   ]
+  }
+ },
+ "unit_notes": "Quotations all match their standard translations (Hicks's DL and Principal Doctrines, Ross's Ethics, Jowett's Politics, Falconer and Shuckburgh's Cicero, Legge's Analects, Gummere's Seneca, Cotton's Montaigne). One error: a3f672b73e's context says the 'because it was he, because it was I' line was printed in 1580, but Montaigne added it by hand after 1588 (Bordeaux Copy) and it was first printed in 1595. Small wording points, not errors: Blossius was 'of Cumae' (Cicero's own words), so 'a Roman named Blossius' (112e102ecf) and 'the Roman Blossius' (1037c8c5ce) are loose; 5e21aac586's 'gathered by his students after his death' is the tradition (Grokipedia notes modern scholars see a layered text), fine at this grade. Wrong choices keyed by other units appear at most once a question (Pythagoras's shared goods in 112e102ecf, Machiavelli's feared/loved in 98cef21622, Laozi in 5e21aac586), within the lead's rule."
+}

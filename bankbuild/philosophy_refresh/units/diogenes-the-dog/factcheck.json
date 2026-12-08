@@ -1,0 +1,132 @@
+{
+ "unit": "diogenes-the-dog",
+ "questions": {
+  "f1df6be6e2": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: Diogenes lit a lamp in broad daylight and said, as he went about, 'I am looking for a man' (DL 6.41)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "Hicks, DL 6.41: he lit a lamp in broad daylight and went about saying he was looking for a man."},
+    {"claim": "The lamp story is told as a plain historical fact (stem: 'One philosopher walked through the streets... Who was he?'; context: 'Diogenes of Sinope did this in Athens')", "result": "error", "source": "https://grokipedia.com/page/Diogenes", "note": "Legend rule (FACTCHECK.md check 6). Grokipedia says the lamp anecdote 'exemplifies illustrative symbolism rather than literal occurrence' and that no ancient testimony ties it to a specific event; IEP stresses 'the interweaving of life and legend in Diogenes' case'; the fact sheet itself (F12) records it as likely symbolic. Fix: tell it as a story. Stem: 'Ancient writers tell of a philosopher who walked through the streets of Athens in broad daylight carrying a lit lamp, saying, \"I am looking for a man.\" Who was he?' Context: 'The story is told of Diogenes of Sinope, who lived in Athens about 2,350 years ago...'"},
+    {"claim": "Context: 'honest man' is a later retelling; the old report says only 'a man'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Diogenes", "note": "Wikipedia: he was looking for a man, i.e. a wise man (sophos); a footnote says 'honest man' is a modern rendering. Hicks's DL has 'a man'."},
+    {"claim": "Context: about 2,350 years ago (c. 404-323 BC)", "result": "ok", "source": "https://iep.utm.edu/diogenes-of-sinope/", "note": "IEP: c. 404-323 BCE; Grokipedia: born c. 404 BC, died c. 324-321 BC."},
+    {"claim": "Wrong choices Socrates, Plato, Aristotle: no lamp story is told of any of them", "result": "ok", "source": "https://en.wikipedia.org/wiki/Diogenes", "note": "The lamp is told only of Diogenes."}
+   ]
+  },
+  "b7f85651d3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Sinope, a Greek trading city on the Black Sea; he grew up about 2,400 years ago", "result": "ok", "source": "https://en.wikipedia.org/wiki/Diogenes", "note": "Wikipedia: 'a Milesian colony in Paphlagonia on the Black Sea' (modern Sinop, Turkey). Born c. 404 BC (Grokipedia, IEP), so he grew up about 2,400 years ago."},
+    {"claim": "His father, a banker, looked after the city's money", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.20 (Hicks): 'son of Hicesius, a banker'; 'his father was entrusted with the money of the state and adulterated the coinage'. Grokipedia: father 'involved in the management of the city's mint'."},
+    {"claim": "A scandal over spoiled coins drove him from home", "result": "ok", "source": "https://iep.utm.edu/diogenes-of-sinope/", "note": "IEP: he 'either fled or was exiled because of a problem involving the defacing of currency'; the adulteration of Sinopean coinage is treated as certain, the details murkier."},
+    {"claim": "Key: 'deface the currency' became his life's calling, meaning to throw out customs people follow without thinking", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cynicism_(philosophy)", "note": "Wikipedia (Cynicism): 'defacing the currency' became proverbial for Diogenes's rejection of conventional values; Wikipedia (Diogenes): 'revalue the currency' (paracharattein to nomisma) = challenge conventional values; DL 6.71: 'adulterating currency in very truth', giving convention no authority beside natural right."},
+    {"claim": "Context: the Greek word for coinage is close to the word for custom", "result": "ok", "source": "https://en.wikipedia.org/wiki/Diogenes", "note": "Wikipedia: nomisma can mean coinage or social institutions, set against nomos, convention."},
+    {"claim": "Context: the story says he first took an oracle's words about the currency to mean real coins", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.20: the god gave him permission 'to alter the political currency'; not understanding, he adulterated the state coinage. Told as 'the story says' (IEP doubts the oracle), which is correct handling."},
+    {"claim": "Wrong choice 'Show that a wise man could grow rich if he chose' is Thales's (Aristotle, Politics I.11), not Diogenes's", "result": "ok", "source": "https://classics.mit.edu/Aristotle/politics.1.one.html", "note": "Thales's olive presses showed 'philosophers can easily be rich if they like'. Diogenes owned almost nothing."},
+    {"claim": "Wrong choices 'Keep making false coins' and 'Charge a fee for every lesson' are not Diogenes's meaning", "result": "ok", "source": "https://grokipedia.com/page/Sophist", "note": "The sophists charged fees; Diogenes's motto was metaphorical (DL 6.71)."}
+   ]
+  },
+  "66d3cf055b": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: asked where he came from, he said 'I am a citizen of the world' (DL 6.63)", "result": "ok", "source": "https://iep.utm.edu/cynics/", "note": "IEP (Cynics): asked where he came from, he answered 'I am a citizen of the world' (kosmopolites). Hicks DL 6.63 the same."},
+    {"claim": "Context: kosmopolites is the root of English 'cosmopolitan'", "result": "ok", "source": "https://en.wiktionary.org/wiki/cosmopolitan", "note": "Wiktionary: cosmopolitan = cosmopolite + -an; cosmopolite from Koine Greek kosmopolites (fact sheet F13, Wiktionary 'cosmopolite')."},
+    {"claim": "Wrong choice 'He was a stranger in every land' is truly wrong for Diogenes", "result": "uncertain", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "The line is Aristippus's (Xenophon, Memorabilia 2.1.13), but DL 6.38 reports Diogenes saying the curses of tragedy had fallen on him: 'A homeless exile, to his country dead. A wanderer who begs his daily bread.' A reader who knows that could defend 'a stranger in every land' as also something he said about where he belonged. Fix: pin the stem to DL 6.63, e.g. 'Asked where he came from, what did Diogenes answer?', or swap this choice for a line nowhere near his own self-description."},
+    {"claim": "Context: Aristippus, a follower of Socrates, called himself a stranger in every land", "result": "ok", "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0208:book=2:chapter=1:section=13", "note": "Marchant: 'I do not shut myself up in the four corners of a community, but am a stranger in every land' (Aristippus to Socrates, Memorabilia 2.1.13)."},
+    {"claim": "Wrong choice / context: Anaxagoras pointed to the sky as his homeland", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II", "note": "DL 2.7: asked 'Have you no concern in your native land?', he said 'I am greatly concerned with my fatherland' and pointed to the sky."},
+    {"claim": "Wrong choice / context: Zeno of Citium 'never stopped calling himself a citizen of Citium'", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII", "note": "DL 7.12: he 'never denied that he was a citizen of Citium' and had 'of Citium' added to his name on the baths inscription. 'Never stopped calling himself' is a slightly stronger paraphrase; 'never stopped calling himself a man of Citium' or 'always called himself a citizen of Citium' would match the text more closely. Diogenes, an exile, clearly did not stay a citizen of Sinope."}
+   ]
+  },
+  "091215525a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key quotation: 'A child has beaten me in plainness of living.' (DL 6.37)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "Hicks DL 6.37, verbatim."},
+    {"claim": "Context: he threw away his cup on seeing a boy drink from his hands, and his bowl on seeing a boy eat lentils from a crust of bread", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.37: a child drinking out of his hands; a child who had broken his plate taking up his lentils with the hollow of a piece of bread."},
+    {"claim": "Wrong choice 'Not life, but a good life, is to be chiefly valued.' is Socrates's (Crito 48b)", "result": "ok", "source": "https://classics.mit.edu/Plato/crito.html", "note": "Jowett, verbatim."},
+    {"claim": "Wrong choice 'Man is the measure of all things.' is Protagoras's", "result": "ok", "source": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg006.perseus-eng2:152/xml", "note": "Reported by Plato, Theaetetus 152a; the usual short form."},
+    {"claim": "Wrong choice 'All men by nature desire to know.' is Aristotle's (Metaphysics I.1)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html", "note": "Ross, opening line."}
+   ]
+  },
+  "728c46ce26": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key quotation: asked the most beautiful thing in the world, he said 'Freedom of speech' (DL 6.69)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "Hicks DL 6.69, verbatim."},
+    {"claim": "Context: the Greek is parrhesia, the freedom to speak the truth", "result": "ok", "source": "https://iep.utm.edu/cynics/", "note": "IEP (Cynics): asked the most beautiful thing in the world, Diogenes replied 'Parrhesia', 'freedom of speech or frankness'."},
+    {"claim": "Wrong choice 'The universe': Thales's saying", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I", "note": "DL 1.35: 'The most beautiful is the universe, for it is God's workmanship.' The context's 'since a god made it' matches."},
+    {"claim": "Wrong choice 'Whatever one loves': Sappho, fragment 16", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sappho_16", "note": "The poem says the most beautiful thing on the black earth is whatever one loves."},
+    {"claim": "Wrong choice 'Order and symmetry': Aristotle, Metaphysics XIII.3", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.13.xiii.html", "note": "Ross: 'The chief forms of beauty are order and symmetry and definiteness.' Not an answer to 'the most beautiful thing in the world', so not defensible for Diogenes."}
+   ]
+  },
+  "f3f7080996": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: he often said the gods had given people an easy way to live, but it had been hidden", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.44 (Hicks): 'He would often insist loudly that the gods had given to men the means of living easily, but this had been put out of sight.'"},
+    {"claim": "Key: craving for honey cakes, perfumes and fine things", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.44: 'because we require honeyed cakes, unguents and the like.' Unguents are perfumed oils."},
+    {"claim": "Wrong choice 'believe they know what they do not': Socrates (Apology 21d)", "result": "ok", "source": "https://classics.mit.edu/Plato/apology.html", "note": "Not Diogenes's explanation of the hidden easy life."},
+    {"claim": "Wrong choice 'fear of death and of the anger of the gods': Epicurus", "result": "ok", "source": "https://grokipedia.com/page/Epicurus", "note": "Grokipedia: fear of divine retribution and of death are the principal fears disrupting tranquillity."},
+    {"claim": "Wrong choice 'trust in shadows': Plato's cave (Republic VII)", "result": "ok", "source": "https://classics.mit.edu/Plato/republic.8.vii.html", "note": "The prisoners take the shadows for the truth."}
+   ]
+  },
+  "327ed09464": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Told as 'an old story': pirates seized him at sea and put him up for sale in Crete", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.74: on a voyage to Aegina, captured by pirates under Scirpalus, conveyed to Crete and exposed for sale. Wikipedia calls it 'probably apocryphal' and IEP 'possibly invented', so the 'old story' framing is required and present."},
+    {"claim": "Xeniades, a rich man of Corinth, bought him", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.74: he pointed to a Corinthian with a fine purple border to his robe ('Sell me to this man; he needs a master'); Xeniades bought him and took him to Corinth."},
+    {"claim": "Quotation: friends wanted to ransom him; he called them simpletons; 'lions are not the slaves of those who feed them'", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.75 (Hicks), verbatim in substance; 'fear is the mark of the slave' follows."},
+    {"claim": "Key: a man who fears no one stays free, whoever owns him", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.75: 'for fear is the mark of the slave, whereas wild beasts make men afraid of them.'"},
+    {"claim": "Context: Xeniades put him in charge of his sons and whole household in Corinth, where he lived out his life", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.74: 'set him over his own children and entrusted his whole household to him'; DL 6.31 (Eubulus): 'he grew old in the house of Xeniades, and when he died was buried by his sons.' Within the story frame."},
+    {"claim": "Wrong choice / context: Callicles (Gorgias) on the strong, raised 'like young lions', taking more than the weak", "result": "ok", "source": "https://cts.perseids.org/read/greekLit/tlg0059/tlg023/perseus-eng2/483", "note": "Gorgias 483d: 'it is right for the better to have advantage of the worse'; 483e-484a: the laws take the strongest 'from their infancy like young lions'. The context compresses this fairly."},
+    {"claim": "Wrong choice: some people are slaves by nature (Aristotle, Politics I.5)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/politics.1.one.html", "note": "'some men are by nature free, and others slaves'."},
+    {"claim": "Wrong choice: obedience owed to those who raised and fed him (the Laws in Plato's Crito)", "result": "ok", "source": "https://classics.mit.edu/Plato/crito.html", "note": "Jowett: the Laws, 'after having brought you into the world, and nurtured and educated you', claim his obedience."}
+   ]
+  },
+  "24becbf0c5": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: what is natural is never shameful, even done in public; nature, not custom, his measure", "result": "ok", "source": "https://iep.utm.edu/cynics/", "note": "IEP (Cynics): 'a redefinition of what is worthy of shame'; 'Nature replaces convention as the standard for judgment'; IEP (Diogenes): if an act is not shameful in private, it is not made shameful by being done in public."},
+    {"claim": "Context: he ate in the marketplace, against Athenian custom, and argued 'If to breakfast be not absurd, neither is it absurd in the market-place'", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.58 and 6.69 (Hicks); Wikipedia: contrary to Athenian customs to eat in the marketplace."},
+    {"claim": "Wrong choice / context: Protagoras, as Plato reports him, held that whatever a city thinks fair is fair for it", "result": "ok", "source": "https://classics.mit.edu/Plato/theatu.html", "note": "Theaetetus (Jowett): 'whatever appears to a state to be just and fair, so long as it is regarded as such, is just and fair to it.'"},
+    {"claim": "Wrong choice / context: Aristotle praised the modest man between the shameless and the bashful (NE II.7)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html", "note": "Ross: 'praise is extended to the modest man'; 'the bashful man who is ashamed of everything'; 'he who ... is not ashamed of anything at all is shameless, and the intermediate person is modest.'"},
+    {"claim": "Wrong choice / context: Plato's Laws honours the fear of disgrace as keeping people and cities from evil", "result": "ok", "source": "https://classics.mit.edu/Plato/laws.1.i.html", "note": "Laws I (Jowett): the legislator holds 'this fear in the greatest honour'; its reverse, insolence, 'a very great evil both to individuals and to states.'"}
+   ]
+  },
+  "6b0843ea93": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Diogenes was the most famous of the Cynics", "result": "ok", "source": "https://iep.utm.edu/cynics/", "note": "IEP: the first Cynics, 'beginning most clearly with Diogenes of Sinope', embraced the title; Grokipedia (Cynicism): the most prominent figure. The stem rightly does not call him the founder (Antisthenes is traditionally credited)."},
+    {"claim": "Key: 'Cynic' from a Greek word for dog-like, for their life out in the streets", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cynicism_(philosophy)", "note": "Wikipedia: kynikos 'dog-like'; 'dog' was thrown at the first Cynics as an insult for their rejection of manners and their street life. An ancient alternative ties the name to the Cynosarges gymnasium ('place of the white dog'), which IEP finds suspect; the key stays true either way."},
+    {"claim": "Context: fawned on those who gave, barked at those who refused, bit rascals (DL 6.60)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "Hicks: 'I fawn on those who give me anything, I yelp at those who refuse, and I set my teeth in rascals.' 'Barked' for 'yelp' is fine."},
+    {"claim": "Context: died at Corinth, nearly ninety; a marble dog on the pillar over his grave", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.76 'nearly ninety'; DL 6.78 'a pillar and a dog in Parian marble upon it', buried by the gate to the Isthmus at Corinth. Grokipedia also gives 'nearly 90'. Note: Censorinus gives 81 (Wikipedia: 'aged 81 or 90'); 'said to be nearly ninety' would be safer but the primary source supports it."},
+    {"claim": "Wrong choices: Stoics named for the Painted Porch; Peripatetics for the walkways; sophists for wisdom (sophia) taught for a fee", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII", "note": "DL 7.5: Zeno taught in the painted colonnade, 'this is why they were known as men of the Stoa, or Stoics'; Peripatetics from the peripatoi of the Lyceum (fact sheet F26f); sophists from sophia and charged fees (Grokipedia, Sophist). None is the Cynics' name."}
+   ]
+  },
+  "232cb4e5c7": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Told as 'the old stories say': he pestered Antisthenes until accepted as a pupil", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.21: Antisthenes refused him, but Diogenes's persistence won. IEP and Wikipedia note doubts about the dates, so the story framing is right."},
+    {"claim": "Key: Antisthenes's famous teacher was Socrates", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.2: he lived in the Peiraeus and 'every day would tramp the five miles to Athens in order to hear Socrates.' He had first studied with Gorgias, who is not among the choices, and the questioning habit pins Socrates."},
+    {"claim": "Diogenes took up Socrates's habit of questioning in public anyone who claimed to be wise", "result": "ok", "source": "https://en.wikipedia.org/wiki/Diogenes", "note": "Wikipedia: 'Emulating Socrates, Diogenes publicly questioned those who claimed to possess wisdom.'"},
+    {"claim": "Context: Plato is said to have called him 'a Socrates gone mad'", "result": "ok", "source": "https://iep.utm.edu/diogenes-of-sinope/", "note": "DL 6.54; IEP and Wikipedia give it to Plato. Told as reported ('is said to'), correct."},
+    {"claim": "Wrong choices: Plato (another pupil of Socrates, not Antisthenes's teacher), Protagoras (paid teacher), Anaxagoras (studied the sun and stars)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II", "note": "None taught Antisthenes; DL 2.8: Anaxagoras held the sun a mass of red-hot metal."}
+   ]
+  },
+  "648c8bf77e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "He made his home in a large clay storage jar in Athens (in the Metroon, in the Agora)", "result": "ok", "source": "https://grokipedia.com/page/Diogenes", "note": "Grokipedia: 'a large ceramic jar known as a pithos, located in the Metroon'; DL 6.23 'the tub in the Metroon'. Wikipedia: barrels came later with Latin writers."},
+    {"claim": "In summer he rolled in it over hot sand, in winter hugged statues covered with snow", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.23 (Hicks), close to verbatim."},
+    {"claim": "Key: to harden himself against hardship", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.23: 'using every means of inuring himself to hardship.' IEP (Cynics): askesis, embracing hardship and toil."},
+    {"claim": "Wrong choices: Spartan boys' soldier training, Milo of Croton's Olympic wrestling, Pythagorean purification of the soul", "result": "ok", "source": "https://grokipedia.com/page/Agoge", "note": "Agoge: boys trained to endure heat and cold to become warriors; Milo: six or seven Olympic wrestling victories (Grokipedia, Milo of Croton); Pythagoreans: soul purification and transmigration (Grokipedia, Pythagoras). None is Diogenes's reason; he had no city to fight for."}
+   ]
+  },
+  "af29f37d36": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: taunted with his exile, he said it was through that he became a philosopher (DL 6.49)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "Hicks DL 6.49: 'Nay, it was through that, you miserable fellow, that I came to be a philosopher.'"},
+    {"claim": "Context: told the Sinopeans had sentenced him to exile, he said he sentenced them to stay at home", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI", "note": "DL 6.49: 'And I them, to home-staying.'"},
+    {"claim": "Wrong choice: shipwreck brought Zeno of Citium to philosophy", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII", "note": "DL 7.2-5: shipwrecked with a cargo of purple; 'I made a prosperous voyage when I suffered shipwreck.'"},
+    {"claim": "Wrong choice: bursting drunk into Xenocrates's school brought Polemo to philosophy", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IV", "note": "DL 4.16: he 'burst into the school of Xenocrates quite drunk, with a garland on his head' and 'by degrees was taken in the toils'."},
+    {"claim": "Wrong choice: hearing Socrates, Plato burned his poems", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III", "note": "DL 3.5: he listened to Socrates in front of the theatre of Dionysus 'and then consigned his poems to the flames'."}
+   ]
+  }
+ },
+ "unit_notes": "Facts are sound throughout; the one error is the legend rule on the lamp (f1df6be6e2), told as plain fact though Grokipedia calls it symbolism rather than a literal event: frame it as 'ancient writers tell'. 66d3cf055b is uncertain only because DL 6.38 has Diogenes call himself 'a homeless exile, to his country dead', near the Aristippus wrong choice; pin the stem to 'Asked where he came from'. Not a fact error, for the judge: the lead's 2026-12-07 rule allows at most ONE wrong choice that another unit keys. 091215525a offers 'All men by nature desire to know' (keyed by three-teachers-of-athens) and the Crito line, close to three-teachers's key 'Doing what is right matters more than staying alive'; f3f7080996 offers the cave, Epicurus's fears and Socrates's 'think they know', which plato/epicurus/how-the-ancients units may key; 6b0843ea93 offers the Painted Porch and the Lyceum walkways. Worth a look."
+}

@@ -1,0 +1,98 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "d8860e3c4a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(75>60)"
+   ],
+   "flag": []
+  },
+  "9cdc330f77": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(51>45)"
+   ],
+   "flag": []
+  },
+  "183236f8fd": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(49>45)"
+   ],
+   "flag": []
+  },
+  "ec01354350": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "3229ce7d4e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(70>60)"
+   ],
+   "flag": []
+  },
+  "f1f2ad3818": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "c3e1faa590": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(20<25)"
+   ],
+   "flag": []
+  },
+  "391a3b0980": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "d96dc15383": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "5b2148e80b": {
+   "fail": [
+    "choice_shape_parity: choice_shape_parity: skim-tell (only correct answer has dash structure)"
+   ],
+   "warn": [],
+   "info": [
+    "voice: short(23<25)"
+   ],
+   "flag": []
+  },
+  "63dbb65910": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: Total record cost 695 chars > tier 1 hard cap 693 (target 660 + 5%)",
+    "voice: long(48>45)"
+   ],
+   "flag": []
+  },
+  "01e341ed23": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(54>45)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 1
+}
