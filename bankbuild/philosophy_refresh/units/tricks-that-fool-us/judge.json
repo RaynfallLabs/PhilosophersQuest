@@ -1,0 +1,114 @@
+{
+ "unit": "tricks-that-fool-us",
+ "questions": {
+  "bd9e3fa9de": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The word came into English from the Latin verb fallere' compresses the path: fallacy came through Old French fallace from Latin fallacia, from fallax, from fallere (F2). The stem's definition ('a mistake in the reasoning') also leaves out the 'looks convincing' that ties the name to the move.",
+     "fix": "'Logicians, the thinkers who study reasoning, call a mistake in reasoning that looks like good reasoning a fallacy. The word goes back to the Latin verb fallere. What does fallere mean?'"
+    }
+   ]
+  },
+  "ee35718544": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only two choices are live. 'A true conclusion makes up for any flaw in the reasoning' does not explain how a fallacy and a true conclusion can sit together (it is a claim about worth), and 'A fallacy is a conclusion that is only partly false' contradicts the stem's 'true conclusion'. That leaves the key and the lie.",
+     "fix": "Replace those two with real misunderstandings of what a fallacy is, each of which would explain it, wrongly: 'A fallacy is a false belief many people share, and true beliefs can stand beside it' (the other sense of the word, F4) and 'A fallacy is a rude or unfair remark, which an argument with a true ending can still contain' (the manners misconception, F11)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "This is the plain half of the 'fallacy fallacy' that fallacies-about-big-ideas (T5) keys; the scope gives it here, so the T5 unit must key the named fallacy and its other direction, not this point again.",
+     "fix": "Lead's note for the T5 brief; nothing to change here."
+    }
+   ]
+  },
+  "27be01871c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem frames the move as answering 'a speaker's reasons' by attacking 'the speaker himself'; the key ('An argument stands or falls on its reasons, not on its speaker') is that frame restated and the only choice that shares 'reasons' and 'speaker'.",
+     "fix": "Describe the move without the key's words and reword the key: 'When someone answers an argument by pointing to the faults of the person who made it, logicians call the move ad hominem, Latin for \"to the man.\" Why does such an attack fail as an answer?' Key: 'Whoever gives them, the reasons are just as good or bad'."
+    }
+   ]
+  },
+  "221230d0e9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "All three wrong choices are sweeping claims ('always wrong', 'only a few wise experts can ever know', 'only after it has lasted for centuries'), and the key is the only measured one; a test-wise student picks it without knowing the fallacy, and any 6th grader already holds that a crowd can be wrong.",
+     "fix": "Give one or two wrong choices the key's measured register, e.g. 'Some people in a crowd only pretend to believe what the rest believe' (true of crowds, but even sincere belief proves nothing) and 'A claim is proved only by everyone's agreement, not by most people's'; keep the appeal to tradition."
+    }
+   ]
+  },
+  "191fa5a22c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3f2b65c594": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The scenario answers itself: Ben plainly misstates Ann's view, he says nothing about what most people think (C), and no student believes a fair arguer never disagrees (D). A student who has never heard of a straw man picks the key by reading, so the question tests reading, not the fallacy; it is the diagnose-a-scenario form the fallacy units drop.",
+     "fix": "Drop the scenario and ask the move, as RESEARCH_AUTHOR's own example does: 'What does a person who commits the straw man fallacy do?' Key: 'He answers a weaker, twisted version of the other side's view'. Wrong: 'He answers the other side by attacking the person who holds it' (ad hominem), 'He answers the strongest form of the other side's view' (steelmanning, the fair habit, F25), 'He warns that one small step will lead to a chain of disasters' (the slippery slope). Then reword de0e84d3be's stem so it does not state this key."
+    },
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "'He has attacked Ann herself instead of her idea' is arguable: Ben says Ann 'wants children to stop learning altogether', a bad aim pinned on her, which is a form of attack on the person (on motive); the context's 'Ben never insults Ann' does not settle it.",
+     "fix": "The rewrite above removes it."
+    }
+   ]
+  },
+  "de0e84d3be": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem defines the straw man ('answers a twisted copy of an opponent's view instead of the view he really holds') in the words 3f2b65c594 should key once rewritten.",
+     "fix": "'The straw man fallacy takes its name from an old picture. Which one?' The key's 'easy to knock down' and the context carry the link to the move."
+    }
+   ]
+  },
+  "4c8093a66e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It offers only two choices when there are many more' does not fit Sam's chain, so a careful reader drops it, and B ('can never do any harm') and C ('Any warning...') are sweeping, leaving the key as the one measured choice.",
+     "fix": "Give B the key's register, e.g. 'One cookie before dinner is too small a thing to argue about'."
+    }
+   ]
+  },
+  "a885a523a0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He spoke his judgment aloud before anyone could reply' is the weakest choice; the two time-and-temper readings of 'hasty' are well chosen.",
+     "fix": "Swap it for another everyday reading of 'hasty', e.g. 'He judged the city while still tired from his long journey'."
+    }
+   ]
+  },
+  "df22f3a07a": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "All six fallacies and the word itself are covered, each question explaining the move, why it fails or where its name comes from; no current political example (the 1848 bandwagon in a context is history). Two on ad hominem (27be01871c, and df22f3a07a, which goes a step deeper with the witness) and two on the straw man (3f2b65c594, de0e84d3be) are fair splits. Pattern to fix across the unit: in 221230d0e9, 4c8093a66e and to a lesser degree 191fa5a22c the wrong choices are sweeping ('always', 'any', 'never', 'only ... ever') while the key is the one measured statement; give at least one wrong choice per question the key's register. 3f2b65c594 is the one scenario that answers itself; the coach (191fa5a22c), cookie (4c8093a66e) and traveller (a885a523a0) illustrations are short and still need the fallacy's explanation. Lane: ee35718544's point (a fallacy can sit beside a true conclusion) should be named in the T5 brief so fallacies-about-big-ideas keys the named fallacy fallacy, not this again; tu quoque appears once, unnamed, as a wrong choice (27be01871c), which the T3 unit's ownership allows."
+}
