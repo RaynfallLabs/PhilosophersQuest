@@ -133,12 +133,12 @@
    "question": "Philosophers before Jean-Jacques Rousseau had given many answers to what sets man apart from the other animals. In his Discourse on Inequality, Rousseau named one quality that, he wrote, 'will admit of no dispute.' Which quality was it?",
    "answer": "The power to improve himself, which also brings his miseries",
    "choices": [
-    "The power to form general ideas, which no beast has",
+    "A rational soul, which makes the beasts mere machines",
     "Curiosity, the desire to know why and how things happen",
     "Speech, which nature gave to him alone of the animals",
     "The power to improve himself, which also brings his miseries"
    ],
-   "context": "Rousseau called it 'the faculty of self-improvement' (perfectibility, as it is usually named), which develops all our other faculties, and he feared it was 'the source of all human misfortunes'; animals too have ideas, he held, and differ from man in this only by degree. John Locke made general ideas the mark of man (Essay, Book II), Thomas Hobbes curiosity (Leviathan, chapter 6), and Aristotle the gift of speech (Politics, Book I).",
+   "context": "Rousseau called it 'the faculty of self-improvement' (perfectibility, as it is usually named), which develops all our other faculties, and he feared it was 'the source of all human misfortunes'; animals too have ideas, he held, and differ from man in this only by degree. René Descartes made a rational soul the mark of man and held the beasts to be mere machines (Discourse on the Method, Part V), Thomas Hobbes curiosity (Leviathan, chapter 6), and Aristotle the gift of speech (Politics, Book I).",
    "facts": [
     "F13",
     "F14"
@@ -245,5 +245,13 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [],
+ "lead_edits": [
+  {
+   "hash": "540c4b29ff",
+   "old_hash": "540c4b29ff",
+   "field": "choices+context",
+   "what": "Card writer flag: Rousseau also says beasts lack general ideas (they need words), so Locke's general-ideas choice was arguable. Swapped for Descartes's rational soul and beast-machines (Discourse on the Method, Part V); Rousseau himself sets understanding aside as the mark and calls the beast an ingenious machine, naming self-improvement as the quality beyond dispute."
+  }
+ ]
 }

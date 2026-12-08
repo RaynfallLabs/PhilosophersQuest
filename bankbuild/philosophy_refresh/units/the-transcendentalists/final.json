@@ -154,7 +154,7 @@
    "tier": 4,
    "topic": "the-transcendentalists",
    "strand": "lives",
-   "question": "Henry David Thoreau walked into Concord one day in July 1846 to fetch a mended shoe and was arrested. For years he had refused to pay his poll tax, a yearly tax on every grown man. He spent the night in jail, and later wrote an essay to explain why he would not pay. What was he protesting?",
+   "question": "Henry David Thoreau walked into Concord one day in July 1846 to fetch a mended shoe and was arrested. For years he had refused to pay his poll tax, a yearly tax paid per head by the men of the town. He spent the night in jail, and later wrote an essay to explain why he would not pay. What was he protesting?",
    "answer": "Slavery, and the war his country was waging on Mexico",
    "choices": [
     "The poll tax itself, which took as much from a poor man as a rich one",
@@ -268,5 +268,13 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [],
+ "lead_edits": [
+  {
+   "hash": "ba340fba8a",
+   "old_hash": "a9e4c84a27",
+   "field": "question",
+   "what": "Card writer: the poll tax fell on men aged 20 to 70, not every grown man; stem now says a yearly tax paid per head by the men of the town."
+  }
+ ]
 }

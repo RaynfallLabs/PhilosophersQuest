@@ -178,3 +178,5 @@ F32. "Let them eat cake", dates and priority. Wikipedia (Confessions): "Books I 
 
 F33. The Reveries in English: no published English translation was read, so no question or context prints an English Reveries line in quotation marks; the Seventh Walk's lines (F28) are given as plain paraphrase.
     https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade
+
+LEAD (540c4b29ff swap). René Descartes, Discourse on the Method (1637), Part V: two sure means tell a man from a machine, speech fitted to any meaning and acting from knowledge; by these the beasts are shown to have "no reason at all", and nature acts in them by the disposition of their organs, as a clock does. (The beast-machine view.) Rousseau, Discourse on Inequality, Part I: "I see nothing in any animal but an ingenious machine"; it is not so much understanding as free agency that marks man, and then self-improvement, the quality that "will admit of no dispute".
