@@ -25,4 +25,4 @@ Rulings the lead passes to every later research and judge brief.
 - **Socrates's divine sign (daimonion)** is a wrong choice in elements-and-atoms (03dd079687); how-the-ancients-reached-us may teach it in its card but must not KEY it.
 
 - Boethius 0d25b9c5a3 has a wrong choice on whether the world had a beginning. If al-ghazali keys that idea, check that 0d25b9c5a3 has no second wrong choice keyed elsewhere (one is allowed).
-- anselm-aquinas 7a22092b42 has Pascal's "The heart has its reasons" (keyed by pascal-the-thinking-reed) as a wrong choice; masters-of-the-medieval-schools must not key Abelard's doubting line if it appears there too.
+- anselm-aquinas keys Anselm's "I believe in order to understand" and has Pascal's "The heart has its reasons" and Abelard's doubting line as wrong choices. masters-of-the-medieval-schools keeps Abelard's doubting line as a wrong choice only (the Sic et Non question teaches the idea), so no question carries two lines keyed elsewhere.
