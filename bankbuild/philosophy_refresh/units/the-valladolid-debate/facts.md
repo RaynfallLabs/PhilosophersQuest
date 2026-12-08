@@ -389,3 +389,98 @@ Brittany, died 21 April 1142; taught at Paris. Peter Lombard (died 1160) wrote t
   Americas); Vitoria's Paris training in Aquinas; The Only Way; restitution at Chiapas; Soto's summary.
 - Aristotle's Politics (natural slavery) is keyed by the T5 plato-republic-and-aristotle-politics: here it is
   named only in stems and contexts as Sepúlveda's source, never keyed.
+
+
+## Added in the revise round (2026-12-08; every line checked on the web this round)
+
+F33. QUOTATION, now sourced to the primary text. Las Casas, Apologética historia sumaria, chapter 48 ("De cómo
+todas las naciones pueden ser reducidas a buena policía"), Serrano y Sanz edition (Historiadores de Indias I,
+Madrid 1909), read by the fact-checker in the archive.org full text: "porque todas las naciones del mundo son
+hombres, y de todos los hombres y de cada uno dellos es una no más la difinición, y ésta es que son racionales;
+todos tienen su entendimiento y su voluntad y su libre albedrío, como sean formados a la imagen y semejanza de
+Dios". English "All people of the world are humans" (Tierney 1997, as Wikipedia quotes it; Hanke: "All the
+peoples of the world are men"). Cards and contexts name the Apologética, ch. 48, not Tierney. The Apologética's
+date is given variously (es.wikipedia 1536; Grokipedia "around 1550", "completed around 1551", "likely after
+1552"; Wikipedia: first written as a chapter of the History of the Indies, then made a book of its own), so no
+question or context dates it. What the book argued: Wikipedia, "The history is apologetic because it is written as
+a defense of the cultural level of the Indians"; the peoples of the Indies "were just as civilized as the Roman,
+Greek and Egyptian civilizations" and "more civilized than some European civilizations". Grokipedia: a "targeted
+defense of indigenous rationality"; it refuted "the Aristotelian criterion for barbarism - absence of laws,
+kings, and polity"; Peruvian societies "often surpassing Greeks and Romans in selecting virtuous deities".
+    https://archive.org/stream/historiadoresdei01serr/historiadoresdei01serr_djvu.txt (factcheck.json, ab06894782) ;
+    https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas ; https://grokipedia.com/page/Bartolomé_de_las_Casas ;
+    https://es.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas (works list)
+
+F34. Vitoria's lawful and unjust titles, more exactly (Bate, De Indis, read this round). Third Section (lawful):
+s. 1 "The first title to be named is that of natural society and fellowship"; fifth proposition, if the natives
+"wish to prevent the Spaniards from enjoying any of their above-named rights", the Spaniards must first use
+reason and persuasion, and only then may defend themselves by force; sixth proposition, if they cannot otherwise
+be safe they may seize the natives' cities and reduce them to subjection; seventh, after all diligence the rights
+of war may be enforced. s. 9 "Christians have a right to preach and declare the Gospel in barbarian lands"; s. 12
+(fourth proposition) if the Indians hinder free preaching, the Spaniards, "after first reasoning with them in order
+to remove scandal, may preach it despite their unwillingness", and if need be "accept or even make war". s. 15
+tyranny and human sacrifice (defence of the innocent). s. 16 "Another possible title is by true and voluntary
+choice, as if the Indians, aware alike of the prudent administration" ... (so a TRUE free choice is a LAWFUL title
+for Vitoria: never a wrong choice in a 'which did he accept' question). s. 17 "Another title may be found in the
+cause of allies and friends" ("This is what the Tlaxcaltecs are said to have done against the Mexicans"). Second
+Section (unjust): the sixth title, the voluntary choice the Spaniards claimed when they first came, is
+"insufficient", because "fear and ignorance, which vitiate every choice, ought to be absent"; the seventh, "by
+special grant from God", the claim that God condemned the barbarians for their abominations and handed them to
+the Spaniards as he did the Canaanites, is rejected. (Plain words used in the choices: "A right to travel and
+trade there, and to make war if barred by force"; "Peaceful preaching, but war on any people who barred the
+preachers"; "God's special gift of their lands to Spain, as Canaan was given to Israel"; "Their sins against
+nature, which any Christian prince may punish by war" = F24 (5).)
+    https://www.constitution.org/victoria/victoria_4.htm (offsets 80000-190000)
+
+F35. QUOTATION (wrong choice in the On the Law of War question). Machiavelli, The Prince ch. 26 (Marriott,
+Gutenberg #1232): "With us there is great justice, because that war is just which is necessary, and arms are
+hallowed when there is no other hope but in them." Machiavelli is quoting, unnamed, Livy 9.1.10, the Samnite
+commander Gaius Pontius: "Iustum est bellum, Samnites, quibus necessarium, et pia arma, quibus nulla nisi in armis
+relinquitur spes" (The Latin Library). Checked absent from Vitoria's De Iure Belli (constitution.org victoria_5:
+no Livy, no such sentence; nor 'force and fraud' nor 'detest war'). Keyed in no unit. Choice form: "That war is
+just which is necessary, and arms are hallowed when there is no other hope but in them."
+    https://www.gutenberg.org/files/1232/1232-h/1232-h.htm (ch. XXVI) ; https://www.thelatinlibrary.com/livy/liv.9.shtml ;
+    https://www.constitution.org/victoria/victoria_5.htm
+
+F36. The Laws of Burgos (27 December 1512), Wikipedia's summary of the laws: Law 3, the encomendero must build a
+church with a bell and take the Indians there; Law 5, a church and Sunday Mass ("If the encomendero does not bring
+his Indians, he will be charged ten gold pesos"); Law 4, teaching the Commandments, the Seven Deadly Sins and the
+Articles of Faith; Law 15, feeding them bread, yams and peppers, with meat on Sundays; Law 24, "The Indians are not
+to be physically or verbally abused for any reason." None of these was Las Casas's condition for absolution
+(restitution, F5). Grokipedia dates the pastoral letter only as issued after he reached Chiapas late in 1544;
+Wikipedia gives 20 March 1545 (as the context does).
+    https://en.wikipedia.org/wiki/Laws_of_Burgos ; https://grokipedia.com/page/Bartolomé_de_las_Casas
+
+F37. Sepúlveda, re-read on Grokipedia this round. His arguments: the Indians "resembled natural slaves unfit for
+self-rule" ("the Indians' innate servitude due to deficient reason", the first of four in Democrates Alter);
+coercive evangelization as a paternal duty; rescue of victims from human sacrifice, cannibalism and tyranny; the
+"providential role of Spaniards"; native flight as a sign of servitude; Roman wars as precedent; their customs
+showed "intellectual inferiority akin to brute animals or children" (Grokipedia, Valladolid debate). The page names
+NO argument from alliances, the emperor's world lordship, discovery or the papal bulls. Life: Alcalá about 1510;
+Bologna from 1515 under Pietro Pomponazzi (Wikipedia: "he developed a lifelong appreciation and expertise for the
+works of Aristotle"); he translated the Politics into Latin (Book I with commentary, Paris 1548); Wikipedia: "he
+had never been to America". Wikipedia (Valladolid debate): "The junta never issued a collective decision."
+    https://grokipedia.com/page/Juan_Ginés_de_Sepúlveda ; https://grokipedia.com/page/Valladolid_debate ;
+    https://en.wikipedia.org/wiki/Juan_Gin%C3%A9s_de_Sep%C3%BAlveda ; https://en.wikipedia.org/wiki/Valladolid_debate
+
+F38. Montaigne, "Of Cannibals" (Cotton I.30, Gutenberg #3586), for a wrong choice in the Apologética question:
+"The laws of nature, however, govern them still, not as yet much vitiated with any mixture of ours"; "a nation
+wherein there is no manner of traffic, no knowledge of letters, no science of numbers, no name of magistrate or
+political superiority"; their state "does not only surpass all the pictures with which the poets have adorned the
+golden age"; "I am sorry that Lycurgus and Plato had no knowledge of them". (About 1580.) Las Casas held the
+opposite: the peoples of the Indies had laws, kings and polities (F33). Choice form: "That they lived by nature's
+laws, with no magistrates and no letters".
+    https://www.gutenberg.org/cache/epub/3586/pg3586-images.html
+
+F39. Francis Bacon, Novum Organum (1620), Book I, aphorism 129 (Wood, Wikisource): the "immense difference between
+men's lives in the most polished countries of Europe, and in any wild and barbarous region of the New Indies" is
+"the result of the arts, and not of the soil or climate" (fact-checked in montaigne-what-do-i-know F26). Choice
+form: "That the arts, not the land they lived in, set Europe far above them".
+    https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Wood)
+
+F40. The printed record of the debate (checked, NOT used as a key). es.wikipedia lists "Aquí hay una disputa o
+controversia entre Fray Bartolomé de las Casas [...] y Doctor Ginés de Sepúlveda" (1552), footnoted "Sevilla:
+1552", among the works he printed at Seville in 1552 ("En 1552 regresa a Sevilla, donde publica libros"). No page
+read this round says what the print contains (Soto's summary is widely said to be in it, but unconfirmed), so a
+'how did the arguments reach readers' question was not written: Soto's summary may itself be the channel.
+    https://es.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas (offset 100000) ; https://en.wikipedia.org/wiki/Valladolid_debate

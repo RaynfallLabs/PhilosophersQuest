@@ -1,0 +1,199 @@
+{
+ "unit": "how-bad-arguments-work",
+ "questions": {
+  "d2fddc43bc": {
+   "verdict": "drop",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Only one choice is live. The three wrong choices are the pictures behind other sayings a 7th grader already knows (a fish out of water, a big fish in a small pond, packed like sardines). None of them misleads anyone. The key is also the only herring (the smoked 'red' fish), the only thing a boy could do in a 'story from his boyhood', and the longest. The which-picture form cannot be saved: the name gives away the fish, and the fallacy's meaning (a distraction) gives away the trail. Any four herring-and-hound pictures would turn on the contested hound-training story (F6), which is too fine for this grade.",
+     "fix": "Drop it. Put Cobbett's picture into 40a51d6f2b's stem as its short illustration (and into the card). Use the slot for a scope point no question keys: the appeal to authority's second sense, an authority's word set above the evidence (F19-F21)."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This is a near-copy of the old bank's T4 Cobbett question: 'William Cobbett, the radical journalist, wrote in 1807 about a red herring he had used as a boy ... what did he do with it?', key 'Dragged it on a string for miles ... to pull the hounds off the real scent'.",
+     "fix": "Covered by the drop."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'told a story from his boyhood early in the 1800s' reads as if his boyhood fell in the early 1800s. Cobbett was born in 1763 and told the story in 1807.",
+     "fix": "Wherever the tale is reused: 'William Cobbett, an English journalist, wrote in 1807 of a trick from his boyhood ...'."
+    }
+   ]
+  },
+  "40a51d6f2b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key and the first wrong choice are mirror images ('turns to a different matter instead of twisting the other side's view' / 'twists ... instead of turning ...'). A test-wise student knows one of the pair is right, and anyone who remembers tricks-that-fool-us's straw man (a twisted copy) then picks the key.",
+     "fix": "Replace the mirror with a real misreading in the same 'It ... instead of ...' frame, e.g. 'It brings in something false instead of something true'. A red herring may be true, even important, and still beside the point (F2); say that in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'It attacks the speaker himself instead of anything the speaker said' is the ad hominem. Wikipedia's List of fallacies files ad hominem (and the straw man) under 'Red herring fallacies', so a student who has met that grouping could defend it.",
+     "fix": "Swap it for a misreading that no list counts as a red herring, in the same frame, e.g. 'It hides its conclusion in its reasons instead of twisting the other side's view'. If d2fddc43bc is dropped, open the stem with Cobbett's smoked herring dragged across a hare's trail as the illustration."
+    }
+   ]
+  },
+  "35f4c2e864": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'Dormitive' is the joke, and it gives the key away. A 7th grader who links it to 'dormitory' (the unit itself cites Latin roots, L.7.4b) sees that the answer only renames sleep. Even without that, 'in mock Latin' and 'the doctors cheer him' point to empty grandeur. None of the three wrong choices fits the stem: nothing is said to come 'just before', 'virtue' appears once, and no one mentions proof. A reader who has never heard of circular reasoning gets it.",
+     "fix": "See the combined fix below."
+    },
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "No stem or choice names the fallacy (only the context says 'circle'). The question is a scenario to diagnose, the drill the fallacy units exist to replace, not an explanation of circular reasoning.",
+     "fix": "Name the fallacy in the stem and ask why it fails."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This is a near-copy of the old bank's T3 Molière question: the same scene, the same 'why have they learned nothing' turn, and the key 'He has only renamed the effect and offered the new name as its own cause'.",
+     "fix": "Combined fix: 'Molière mocked circular reasoning in The Imaginary Invalid (Paris, 1673), where a student doctor says opium brings sleep because it has a dormitive virtue, a power to bring sleep. Why does an argument that runs in a circle give no support to its conclusion?' Key: 'Its reason needs the same proof as its conclusion, since both say the same thing'. Wrong (F35): 'It takes what came first, the opium, for the cause of what followed'; 'It trusts learned men's word instead of the evidence' (live, since the doctors cheer); 'It judges from too few cases to support so wide a claim'. Keep this key distinct from 4b4fad6aaa's (what begging the question does). Or retire Molière to the card and use the slot elsewhere."
+    }
+   ]
+  },
+  "4b4fad6aaa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The first two sentences ('In everyday speech the phrase ... is used in more than one way. Logicians keep its oldest sense') tell the student that the everyday senses are not the answer. That rules out the two choices that ARE the everyday senses ('raises a new question', 'dodges the question') for anyone who has heard the phrase, and leaves the key against the loaded question.",
+     "fix": "Move the everyday senses to the context and let them stand as live misreadings: 'The phrase \"begs the question\" came into English in the 1500s as a translation of petitio principii, the Latin name of a fallacy. What does an argument that begs the question do?'"
+    }
+   ]
+  },
+  "4bf28cd70c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This is a near-copy of the old bank's T1 rooster question: 'A farm boy wakes every morning to the rooster's crow ... decides the rooster's crowing is what makes the sun rise. What is wrong with his thinking?', key 'One thing coming right before another does not make it the cause'. Here 'farmer' replaces 'farm boy' and the key is the same. The old bank used the rooster five times, including a T4 'flawless pattern' version, so a re-aimed rooster question risks copying that one instead.",
+     "fix": "Use a fresh short illustration from the sources: Grokipedia's fan whose shirt 'caused the win', or the old European custom of ringing church bells to keep lightning away. Or use none, and ask why 'after this' fails to show 'because of this'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only the key is live. 'Things that happen together are never really linked in any way' is a sweeping claim no student holds. 'Only an expert on the skies can say what makes the sun rise' is out of place. 'Watched far too few mornings' is undercut by the stem's 'every morning'. The name post hoc ('after', as in postwar) also points to the one choice about order.",
+     "fix": "Give two wrong choices in the key's register, drawn from F35(d)'s real misreadings, and check each against the new example. For a superstition such as the bells, 'too few cases' may be partly true, because more storms would show the strikes."
+    }
+   ]
+  },
+  "70f6ecfdf8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem answers itself. It sets up trusting a doctor 'about an illness' (his own field) as the reasonable case, so the fallacy must be the expert outside his field. The three wrong choices (he is dead, he is less famous, most people disagree) are not things anyone thinks make an appeal to authority fail. A student who has never heard of the fallacy picks the key.",
+     "fix": "Move the doctor to the context. Stem: 'Logicians count some appeals to authority as fallacies, though not every one. When does leaning on an authority's word become a fallacy?' Wrong choices that are real misreadings in the key's register: 'Whenever a person takes an expert's word instead of checking for himself' (the overcorrection F20 answers); 'When the authority lived long ago, before the newest learning'; and a third of the same weight. Or make the key the scope's second sense, an authority's word set above the evidence."
+    }
+   ]
+  },
+  "c4cd0de3cf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "'A man's own habits tell nothing at all about whether to trust him' is wrong only through a nuance the stem never teaches. IEP holds that hypocrisy is a fair reason for suspicion, so it bears on trust though not on truth. A student fresh from tricks-that-fool-us, whose key is 'The reasons are just as good or bad, whoever gives them', can defend it as the same lesson. The line between trust and truth is too fine to carry a 7th-grade question.",
+     "fix": "Replace it with F35(f)'s real misreading, which tests the key's point head-on: 'The patient cannot be sure that the doctor really smokes'. The key says even a true charge leaves the warning standing."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The other two wrong choices are a sweeping claim ('his warnings are always right') and a point of manners ('rude to the man who treats him', the same decoy tricks-that-fool-us used for ad hominem). The key is the one measured choice.",
+     "fix": "Swap the 'rude' choice for F35(f)'s other misreading: 'A patient has no place questioning the doctor who treats him'. Keep the expert choice, or soften its 'always'."
+    }
+   ]
+  },
+  "446307ff02": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem says the appeal puts the burden of proof 'in the wrong place'. The villager's reasoning puts it on the doubters, so the stem itself rules out 'Anyone who doubts the ghost'. 'Scholars of old ghost stories' is out of place. That leaves the common-sense key against 'No one', and a student who has never heard of the burden of proof gets it.",
+     "fix": "Stem: '... Logicians call this an appeal to ignorance, and they answer it with the burden of proof, the duty to give evidence. Who carries that burden here?' This makes the doubter choice live. Swap the scholars for a real misreading: 'Both sides equally, since neither has any evidence'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context gives Sagan's 'absence of evidence is not evidence of absence' as a flat rule, while 0e12d7640b teaches that absence counts when the evidence would surely have appeared.",
+     "fix": "Add 'where no evidence was looked for or expected', or let the context point ahead to Holmes's silent dog."
+    }
+   ]
+  },
+  "0e12d7640b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The setup is a near-copy of the old bank's T3 Silver Blaze stem ('A racehorse vanishes from its stable one night in Arthur Conan Doyle's story \"Silver Blaze.\" The guard dog ... makes no sound'). The key's core ('a stranger would have forced a bark') is the old key's.",
+     "fix": "See the combined fix below."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Holmes was a skilled detective, and an expert's reasoning is never a fallacy' is a sweeping claim no student holds. 'Holmes had already proved that no stranger came near' reads like the silence's own conclusion restated. Only 'A lack of evidence can prove a thing false' is a live misreading, and the stem's 'someone the dog knew well', with everyday knowledge that dogs bark at strangers, gives the key.",
+     "fix": "Combined fix: ask the general rule, with Holmes as a short illustration. 'Sherlock Holmes once drew a conclusion from \"the curious incident of the dog in the night-time\", a watchdog that did not bark. Logicians agree that a missing piece of evidence sometimes does count. When does it count, instead of making an appeal to ignorance?' Key: 'When the evidence would surely have turned up if the thing were so'. Wrong: 'When no one can show the opposite either' (the fallacy itself); 'When a trained expert is the one who notices it'; 'Only in a court, where the accused is presumed innocent' (F27's confusion)."
+    }
+   ]
+  },
+  "20cec68375": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem answers itself. It says Alexinus 'demanded a plain yes or no' and prints Menedemus's denial of the hidden charge, and no wrong choice fits the scene: nothing has two senses, nothing changes the subject, and no one asks for proof. Any student who has heard 'Have you stopped beating your wife?' picks the key without knowing the loaded question.",
+     "fix": "See the combined fix below."
+    },
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "No stem or choice names the fallacy (only the context does), so this is a scenario to diagnose, not an explanation.",
+     "fix": "Name the loaded question in the stem."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This reverses the old bank's T3 Menedemus question: the same pair, the same charge and the same reply, and that stem spelled out this very key ('A \"yes\" admits he used to beat him; a \"no\" admits he still does').",
+     "fix": "Combined fix: 'Alexinus, a Greek philosopher nicknamed \"the wrangler\", asked Menedemus of Eretria whether he had stopped beating his father and demanded a plain yes or no. Logicians call such a trap a loaded question. What is the fair way to answer one?' Key: 'Deny the claim hidden inside it, instead of saying yes or no'. Wrong: 'Say no, the honest reply of a man who never did it' (the trap a student really falls into); 'Turn the same question back on the man who asked it'; 'Say nothing at all, since silence admits nothing'. Keep his reply ('I was not beating him and have not left off') for the context."
+    }
+   ]
+  },
+  "a5d2ed9701": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This is a near-copy of the old bank's T2 feather question. It has the same syllogism, the same black-feather rebuttal, the key ''Light' means 'not heavy' at first, then flips to 'not dark'', and two of the same wrong choices ('dark' used in two senses; the first step assumes the conclusion). The scope names the feather, so the example may stay, but the question's frame and wrong choices must be new.",
+     "fix": "Lead with Grokipedia's other example ('Everything that runs has feet. Rivers run. So rivers have feet.') and keep the feather for the context. Or keep the feather and ask what the name, 'calling by the same name', shows about the move. Write fresh wrong choices, and check that none is partly true: 'one step is simply false' is defensible for any equivocation, because under one sense a premise is false. Keep at most one choice from tricks-that-fool-us (the false dilemma)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The key says 'bright' and the context says 'light in colour'. A feather is light in the sense of pale.",
+     "fix": "Use 'pale' in both."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage is complete. All eight scope fallacies are keyed (the red herring, the circle and the appeal to ignorance twice each). There is no current political example, no who-named-it fact taken from who-named-the-fallacies (T4), and at most one idea keyed by tricks-that-fool-us per question. The unit fails on four patterns. (1) Near-copies, which the lead ruled out: six of eleven questions reuse the old bank's illustrations. d2fddc43bc, 35f4c2e864, 4bf28cd70c, 0e12d7640b and a5d2ed9701 copy an old stem and key, and 20cec68375 reverses one. (2) Scenarios that answer themselves: 35f4c2e864 (dormitive) and 20cec68375 (Menedemus) never name their fallacy and ask the reader to diagnose a scene, which is the drill Brandon ruled out. 446307ff02 and 70f6ecfdf8 are answered by their own setup. Every question should name its fallacy in the stem and ask what the move does or why it fails, with the illustration as the given, not the puzzle. (3) The pattern the tricks-that-fool-us judge found repeats here: sweeping or out-of-place wrong choices ('never', 'always', 'rude', 'only an expert') leave the key as the one measured choice in 4bf28cd70c, 70f6ecfdf8, c4cd0de3cf and 0e12d7640b. Draw every wrong choice from F35's real misreadings, in the key's register. (4) The researcher's three flags are confirmed: the red-herring picture question has one live choice (drop it), the Molière question is given away by 'dormitive', and the tu quoque 'habits tell nothing' choice rests on hypocrisy as a fair ground for suspicion. To refill the dropped slot: put Cobbett's picture into 40a51d6f2b's stem, and key the appeal to authority's second sense (an authority set above the evidence) in a new question."
+}

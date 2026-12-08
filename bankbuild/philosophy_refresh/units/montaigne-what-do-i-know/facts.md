@@ -349,3 +349,55 @@ docile" by place. So Bodin's climate idea (F27) could be defended as Montaigne's
   human-condition line too. None of these is keyed here (the human-condition line would give descartes Q10 a
   second keyed wrong choice). Q3 keys "myself am the matter of my book", a different line of the same preface.
 - The wars of religion are history's; here they are the setting of his hatred of cruelty (F17, F18).
+
+## Added in the revise round (2026-12-08; every line checked on the web this round)
+
+F37. QUOTATION (wrong choice in the cat question). Pascal, Pensées 418 (Trotter, Gutenberg #18269), its first
+sentence: "It is dangerous to make man see too clearly his equality with the brutes without showing him his
+greatness." (The fragment goes on to warn equally against showing him his greatness without his vileness.)
+Montaigne's Apology did the very thing Pascal warns of, so the line is not Montaigne's. It is not the
+angel-and-beast thought (Pensées 358) that the misconceptions note bars. Keyed in no unit (pascal-the-thinking-reed
+final checked).
+    https://www.gutenberg.org/cache/epub/18269/pg18269-images.html (offset 250000, "418")
+
+F38. Vitoria on the Indians' seeming dullness (wrong choice in the Of Cannibals question). Francisco de Vitoria,
+De Indis (1539), First Section, TWENTY-THIRD (Bate, 1917): "Accordingly I for the most part attribute their seeming
+so unintelligent and stupid to a bad and barbarous upbringing, for even among ourselves we find many peasants who
+differ little from brutes." (Fact-checked word for word in the-valladolid-debate factcheck, fb12858487.) In plain
+words: a people's seeming dullness comes from bad upbringing, not its nature. Montaigne drew no such lesson from the
+Tupinamba: he praised them as close to nature (F14). Not keyed in any unit.
+    https://www.constitution.org/victoria/victoria_4.htm ; bankbuild/philosophy_refresh/units/the-valladolid-debate/facts.md F22
+
+F39. Seneca's Moral Letters to Lucilius: "a collection of 124 letters offering practical Stoic guidance on living
+well," written to his friend Lucilius (the-stoics-what-is-up-to-us F8; Grokipedia); Letter 26 is quoted in F20.
+For the 'essais' question's wrong choice "Letters, for each was written to a friend as a guide to living".
+    https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_26 ; https://grokipedia.com/page/Seneca_the_Younger
+
+F40. The retreat, exactly (fact-check of f934773f13). He SOLD his councillor's seat in the Parlement of Bordeaux in
+1570 (IEP; Grokipedia: councillor "until 1570"), when he was 37 (born 28 February 1533). He withdrew on the last day
+of February 1571, his birthday, "at the age of thirty-eight" (his inscription, Wikipedia; SEP's "at the age of only
+37" counts from the sale). So: sold the seat at 37 in 1570; withdrew on his 38th birthday early in 1571.
+    https://iep.utm.edu/montaigne/ ; https://grokipedia.com/page/Michel_de_Montaigne ; https://en.wikipedia.org/wiki/Michel_de_Montaigne
+
+F41. Chapter titles (wrong choices in the Tempest question). Cotton's table of contents (Gutenberg #3600), Book I:
+XXII "Of custom, and that we should not easily change a law received"; XXV "Of the education of children"; XXX "Of
+cannibals". Wikipedia (Essays): Book III, ch. 6 "Of Coaches"; Book I, ch. 22 "Of Custom; We Should Not Easily Change
+a Law Received"; ch. 25 "Of the Education of Children". IEP: "In the 'Of coaches,' he condemns the Europeans'
+dishonest, cowardly, rapacious, and cruel treatment of indigenous peoples in the Americas." Gonzalo's speech
+(Tempest II.1) follows "Of Cannibals" only (F21).
+    https://www.gutenberg.org/cache/epub/3600/pg3600.txt ; https://en.wikipedia.org/wiki/Essays_(Montaigne) ; https://iep.utm.edu/montaigne/
+
+F42. Edward Capell's note on The Tempest: Wikipedia (Of Cannibals) says "first by Edward Capell in 1781", Wikipedia
+(Michel de Montaigne) says he "first proposed the idea in 1780" (fact-check, 3afc46f5dd). No question or card prints
+the year: say "the 18th-century editor Edward Capell".
+    https://en.wikipedia.org/wiki/Of_Cannibals ; https://en.wikipedia.org/wiki/Michel_de_Montaigne
+
+F43. Thomas More's Utopia (1516): an imagined island where private property is abolished and goods are held in
+common, drawn from common storehouses (Grokipedia; Utopia Book II, "where no man has any property"). Keyed as More's
+in machiavelli-more-and-erasmus (the one keyed wrong choice in f934773f13's revision). Not Montaigne's reason for
+writing (F6).
+    https://www.gutenberg.org/files/2130/2130-h/2130-h.htm ; bankbuild/philosophy_refresh/units/machiavelli-more-and-erasmus/facts.md F19
+
+F44. The count of Montaigne's quotations (lead ruling, 2026-12-08): say "more than a thousand" Latin or classical
+quotations; never print 1,300 (F3's "over 1,300" rests on a weak source, and fr.wikipedia's "plus de 1300" is
+unsourced).

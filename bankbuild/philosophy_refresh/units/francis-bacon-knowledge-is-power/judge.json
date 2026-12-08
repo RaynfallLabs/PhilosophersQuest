@@ -1,0 +1,127 @@
+{
+ "unit": "francis-bacon-knowledge-is-power",
+ "questions": {
+  "b9cab6c976": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "'One thinker of the Renaissance wrote these words' presents the English as his own words; he wrote them in Latin, 'ipsa scientia potestas est' (Meditationes Sacrae, 1597, F10). The context says so, the stem does not.",
+     "fix": "Write 'first wrote these words, in Latin, ...' or 'wrote the Latin words usually translated as ...'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The second sentence ('a new kind of learning that would give people power over nature') restates the quotation's 'power' and fits only Bacon among three humanists. It is the grade's fact, so allowed, but it is a second clue beside 'Renaissance'.",
+     "fix": "Swap it for a clue that fits all four, e.g. 'He first wrote them in Latin, in a little book of religious meditations, and they became one of the most quoted sayings in the world.'"
+    }
+   ]
+  },
+  "87a9350f38": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'advice on study and reading' leans to the key, the most advice-shaped line; Montaigne's is a personal habit and Descartes's a claim about books, so only Pascal's is also advice.",
+     "fix": "Say 'some of its most quoted words on study and reading'."
+    }
+   ]
+  },
+  "74fb7e4559": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'summed up his aim' points to the one line that states an aim of mastery, and b9cab6c976's stem ('power over nature') and context (I.3, 'Human knowledge and human power meet in one', the sentence next to this key) prime it.",
+     "fix": "Say 'summed up his view of nature in one short line', and trim the I.3 quotation from b9cab6c976's context (keep the 1597 Latin there)."
+    }
+   ]
+  },
+  "14b6053ae2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T5 states this method in its own stem (to key Descartes). Asking it here as Bacon's, in the I.19 attribution form, is the allowed core fact, not a near-copy. Wrong choices keyed elsewhere: only Descartes's doubt (descartes-who-doubted-everything); the syllogism and Galileo's book are keyed nowhere.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "847ebaae1e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "923043bf67": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The scare quotes on 'the ancients' hint that the label itself is in question, and the key is the one choice that plays on it (a paradox stands out to a test-wise reader).",
+     "fix": "Drop the quotation marks: 'whom the schools of his day honoured as the ancients'."
+    }
+   ]
+  },
+  "8df7751df2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The fall from office is preamble: the question keys the content of New Atlantis, an idea, and would read the same without the first two sentences. The link (the fall freed his last years for writing) is stated, so it passes, but the strand is closer to 'ideas'.",
+     "fix": "Either retag it 'ideas', or make the link the point, e.g. end: 'In the unfinished book of those years, New Atlantis, what did he set at the heart of the island's life?'"
+    }
+   ]
+  },
+  "7c649a1699": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "'his chaplain William Rawley later wrote' governs 'and that shaped all his later work', which is the writer's gloss; Rawley wrote only 'in which mind he continued to his dying day' (F3).",
+     "fix": "Write: '... he took a dislike to Aristotle's philosophy that, Rawley wrote, he kept to his dying day. What reason for it did Rawley give?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is about ten characters longer than each wrong choice and the only two-part contrast.",
+     "fix": "Trim to 'Strong for arguing, but barren of works that help human life', or lengthen one wrong choice."
+    }
+   ]
+  },
+  "be8f5ab777": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices do not fit the picture: Plato's ship of state (steering a state) and Marcus Aurelius's voyage of life (stepping ashore) say nothing about a ship passing the Pillars of Hercules into the open ocean. Only Dante's ruin is live, and the stem's triumphant setting (the great voyages, Drake round the world) turns a reader who knows nothing away from it.",
+     "fix": "Replace the two with readings of the Pillars themselves. The old warning said to be inscribed on them, 'Non plus ultra', is real and plainly not Bacon's meaning: 'The world ends here, and nothing lies beyond' (Wikipedia, Plus ultra (motto)). Keep Dante. For a fourth, avoid Charles V's 'Plus Ultra' empire reading: the same article says Bacon took 'plus ultra' as his own motto, so it is too close."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key's 'too' ('Learning, too, must sail ...') ties it straight back to the stem's voyages: the stem sets up the analogy and the key completes it.",
+     "fix": "Key: 'Learning must sail past the bounds the ancients had set'."
+    }
+   ]
+  },
+  "0ddc040348": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "'each left words' implies Socrates wrote his line; it comes to us through Plato's Crito (the context says so).",
+     "fix": "'Francis Bacon, Confucius, Marcus Aurelius and Socrates (in Plato's Crito) each gave an answer to a wrong done to oneself.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strong unit: nine of ten pass. Each question rests on a sourced passage, the lives questions tie the life to the work (Cambridge at twelve led to his lifelong case against Aristotle's 'unfruitful' philosophy; the age of voyages led to the title page; the fall led to New Atlantis), and the facts history keys (the bee, the Organon title, the Marketplace idol, the hen in the snow, Hobbes's slogan, 'a broken reed') are left alone. When and where are covered by 7c649a1699 (Cambridge), 8df7751df2 (Lord Chancellor of England) and be8f5ab777 (the age of Drake). Checked the one-keyed-elsewhere rule: 74fb7e4559 (Aristotle's 'nothing in vain'), 14b6053ae2 (Descartes's doubt) and 8df7751df2 (More's island) each carry exactly one; none of the Montaigne, Pascal, Descartes, Marcus, Socrates or Confucius lines used as wrong choices is keyed by its own unit. Form mix: three questions (87a9350f38, 74fb7e4559, 0ddc040348) share 'Which line did Bacon write?'; acceptable, but do not add a fourth. b9cab6c976 and 74fb7e4559 both turn on knowledge as power over nature: they are different facts, but trim b9cab6c976's context so it does not quote the aphorism (I.3) next to 74fb7e4559's key. Only be8f5ab777 must be revised."
+}

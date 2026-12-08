@@ -1,0 +1,320 @@
+{
+ "unit": "montaigne-what-do-i-know",
+ "questions": {
+  "a6e800b79f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'What do I know?' borne 'with the emblem of a balance' (Apology for Raymond Sebond)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3600/pg3600.txt",
+     "note": "Cotton II.12: 'This fancy will be more certainly understood by interrogation: \"What do I know?\" as I bear it with the emblem of a balance.'"
+    },
+    {
+     "claim": "Stem: he had a medal struck for himself with the motto",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/montaigne/",
+     "note": "SEP: around 1576 he had a personal medal coined, engraved with his age, Epecho ('I abstain') and 'Que sais-je?' (Grokipedia: around 1578)."
+    },
+    {
+     "claim": "Key Montaigne; wrong choices Descartes, Bodin, Pascal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jean_Bodin",
+     "note": "None had this motto. Bodin (c. 1529/30 Angers - 1596 Laon), Six Books of the Commonwealth 1576, sovereignty 'the absolute and perpetual power of a commonwealth'."
+    },
+    {
+     "claim": "Context: the sceptics' doubt found in Sextus Empiricus; Descartes doubted to reach certainty; Pascal's scepticism traced to Montaigne",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
+     "note": "SEP: reading Sextus was a 'decisive shock'. Wikipedia: 'Much of Blaise Pascal's scepticism in his Pensees has traditionally been attributed to his reading Montaigne.' IEP: Descartes borrowed from Montaigne without naming him."
+    }
+   ]
+  },
+  "0b50b240e0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation (key): 'When I play with my cat who knows whether I do not make her more sport than she makes me?'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3600/pg3600.txt",
+     "note": "Cotton II.12, word for word; followed by 'We mutually divert one another with our play.'"
+    },
+    {
+     "claim": "Stem: the Apology for Raymond Sebond is the longest chapter of the Essays",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/montaigne/",
+     "note": "SEP: 'the longest chapter of the Essays'."
+    },
+    {
+     "claim": "Wrong choice: Aristotle, 'The other animals exist for the sake of man, the tame for use and food.'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+     "note": "Politics I.8 (Jowett): 'the other animals exist for the sake of man, the tame for use and food'."
+    },
+    {
+     "claim": "Wrong choice: Descartes, clock line",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/59/59-h/59-h.htm",
+     "note": "Discourse Part V (Veitch): 'nature which acts in them according to the disposition of their organs' ... 'a clock composed only of wheels and weights can number the hours'."
+    },
+    {
+     "claim": "Wrong choice: Bentham, 'Can they suffer?' (1789)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bentham/bnthPML18.html",
+     "note": "Introduction to the Principles of Morals and Legislation, ch. XVII, footnote, word for word."
+    },
+    {
+     "claim": "Context: Descartes about sixty years after Montaigne",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/montaigne/",
+     "note": "Apology c. 1576-1580 (printed 1580); Discourse 1637: about 57-61 years."
+    }
+   ]
+  },
+  "fe63b1d999": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation (key): 'Thus, reader, myself am the matter of my book.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3581/pg3581-images.html",
+     "note": "Cotton, 'The Author to the Reader': 'Thus, reader, myself am the matter of my book:'; also 'for it is myself I paint' and 'kinsfolk and friends'. Dated 1 March 1580 (12 June in some editions)."
+    },
+    {
+     "claim": "Wrong choice: Bacon, 'Studies serve for delight, for ornament, and for ability.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/575/pg575-images.html",
+     "note": "First sentence of 'Of Studies' (essay 50)."
+    },
+    {
+     "claim": "Wrong choice: Pascal, 'Eloquence is a painting of thought.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/18269/pg18269-images.html",
+     "note": "Pensees 26 (Trotter): 'Eloquence is a painting of thought; and thus those who, after having painted it, add something more, make a picture instead of a portrait.'"
+    },
+    {
+     "claim": "Wrong choice: Descartes, 'I entirely abandoned the study of letters.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/59/59-h/59-h.htm",
+     "note": "Discourse Part I (Veitch), then 'the great book of the world', as the context says."
+    }
+   ]
+  },
+  "bba1411661": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Montaigne met three Tupinamba men from Brazil at Rouen; they killed and ate enemies taken in war",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3586/pg3586-images.html",
+     "note": "Cotton I.30: three of them were at Rouen when Charles IX was there; Montaigne 'talked to one of them a great while together' through a poor interpreter; prisoners of war are killed and eaten. Wikipedia names them Tupinamba; Grokipedia dates Rouen to 1562. 'Met three' is a fair simplification (he was present and talked with one)."
+    },
+    {
+     "claim": "Key: each man calls barbarous whatever is not the custom of his own land",
+     "result": "ok",
+     "source": "https://iep.utm.edu/montaigne/",
+     "note": "Cotton: 'every one gives the title of barbarism to everything that is not in use in his own country'; IEP (Frame): 'Each man calls barbarism whatever is not his own practice.'"
+    },
+    {
+     "claim": "Wrong choices: Aristotle's natural slaves; Bacon's arts not soil or climate; Machiavelli's men 'ungrateful, fickle, false'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Novum_Organum/Book_I_(Wood)",
+     "note": "Bacon, Novum Organum I.129: 'the most polished countries of Europe' vs 'any wild and barbarous region of the New Indies', 'the result of the arts, and not of the soil or climate'. Aristotle Politics I.5 'some men are by nature free, and others slaves' (MIT). Machiavelli, Prince ch. 17 (Marriott): 'they are ungrateful, fickle, false, cowardly, covetous' (Gutenberg #1232). None is Montaigne's lesson."
+    },
+    {
+     "claim": "Context: written about 1580; barbarous by the rules of reason but not beside his countrymen; 'under colour of piety and religion'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3586/pg3586-images.html",
+     "note": "'We may then call these people barbarous, in respect to the rules of reason'; tortures 'among neighbours and fellow-citizens, and, which is worse, under colour of piety and religion'. Wikipedia: 'written circa 1580'."
+    }
+   ]
+  },
+  "0418d7df45": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Montaigne was the first writer to call his pieces 'essais'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Essay",
+     "note": "Wikipedia: 'the first author to describe his work as essays'; IEP agrees (with the caveat that the form had forerunners)."
+    },
+    {
+     "claim": "Stem: from his book English took the word 'essay'",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/essay",
+     "note": "Wiktionary: borrowed from Middle French essai in the late 16th century, the literary meaning 'coined by Montaigne at the same time'; Wikipedia: Bacon's Essays (1597) were 'the first works in English that described themselves as essays'. Wikipedia also says 'In English essay first meant \"a trial\" or \"an attempt\"', so strictly English took the NAME FOR THE FORM from him; the reviser may say 'English took its word essay, for this kind of writing'. Not an error at grade level."
+    },
+    {
+     "claim": "Key: essais means attempts; he tested his own judgment",
+     "result": "ok",
+     "source": "https://iep.utm.edu/montaigne/",
+     "note": "IEP: from essayer, 'to attempt', 'to test', 'to exercise', 'to experiment'; Wikipedia: 'attempts' or 'tests'."
+    },
+    {
+     "claim": "Wrong choices: Thoughts (Pascal), Meditations (Descartes), Dialogues (Plato, Cicero); context: Bacon's Essays 1597",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Essays_(Montaigne)",
+     "note": "Grokipedia: 'directly inspiring Francis Bacon's Essays of 1597'. The other three titles belong to the named authors."
+    }
+   ]
+  },
+  "8f1c77f60d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: keep death often in their thoughts so that it loses its strangeness",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3583/pg3583-images.html",
+     "note": "Cotton I.19: 'Let us disarm him of his novelty and strangeness' ... 'have nothing so frequent in our thoughts as death'."
+    },
+    {
+     "claim": "Wrong choices not urged in the chapter: fame, medicine, readying the soul by a good conscience",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3583/pg3583-images.html",
+     "note": "The chapter never mentions conscience, does not commend fame or physicians as answers to death. Horace Odes III.30: 'I shall not wholly die; but a great part of me shall escape Libitina' (Gutenberg #14020). Descartes Discourse VI: free ourselves 'perhaps also even from the debility of age'. Kempis, Imitation I.23: 'If thou hadst a good conscience thou wouldst not greatly fear death' (Gutenberg #1653)."
+    },
+    {
+     "claim": "Context: title a saying of Cicero's; 'not to think on't'; Seneca's 'he who has learned to die has unlearned to serve'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_26",
+     "note": "Montaigne opens: Cicero says 'that to study philosophy is nothing but to prepare one's self to die'; 'The remedy the vulgar use is not to think on't'; 'he who has learned to die has unlearned to serve' (Seneca, Letter 26: 'He who has learned to die has unlearned slavery'). Cicero himself reports the saying from Plato's Socrates (Tusculans 1.74); 'a saying of Cicero's' follows Montaigne and is fine."
+    }
+   ]
+  },
+  "ad23fc6fa7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: German tutor who spoke only Latin; household the same; past six before he understood French",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3585/pg3585-images.html",
+     "note": "Cotton I.25: a German 'totally ignorant of our language, and very fluent and a great critic in Latin'; the household spoke Latin to him; 'I was above six years of age before I understood either French or Perigordin'. SEP agrees."
+    },
+    {
+     "claim": "Key: he filled the Essays with lines quoted from the Roman poets and thinkers",
+     "result": "ok",
+     "source": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne",
+     "note": "fr.wikipedia (Le style de Montaigne): 'multiplier les citations latines (plus de 1300)'; Grokipedia (Essays): quotations drawn 'primarily from Stoics such as Seneca and Cicero, Epicureans like Lucretius'."
+    },
+    {
+     "claim": "Context figure: 'more than a thousand quotations from the classics' (the 'about 1,300 classical citations' behind it)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Essays_(Montaigne)",
+     "note": "Grokipedia's 'over 1,300 classical citations' cites only a web essay (its ref. 117, a 'postmodernist interpretation'), so it is weak; but fr.wikipedia independently gives 'plus de 1300' LATIN quotations (unsourced there), and en.wikipedia adds 'more than 500 quotations from Plutarch' (Billault 2002, Brill). 'More than a thousand' is safely below every count found; keep it, and do not print '1,300' in a question or card unless a scholarly count (e.g. Villey's) is found. No source gives a precise scholarly total."
+    },
+    {
+     "claim": "Wrong choices: wrote in Latin; wrote in verse; set as dialogues",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Essays_(Montaigne)",
+     "note": "Grokipedia: 'composing in the vernacular French of his era instead of Latin'; prose chapters in his own voice."
+    },
+    {
+     "claim": "Context: Ovid's Metamorphoses his first taste for books; Erasmus wrote in Latin; Lucretius a Latin poem; Cicero dialogues",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3585/pg3585-images.html",
+     "note": "'The first taste which I had for books came to me from the pleasure in reading the fables of Ovid's Metamorphoses.' Erasmus (c. 1466-1536) wrote in Latin: 'two generations before' is a fair round figure."
+    }
+   ]
+  },
+  "f934773f13": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'At thirty-eight Michel de Montaigne left his seat as a judge in the high court of Bordeaux and withdrew to his chateau'",
+     "result": "error",
+     "source": "https://iep.utm.edu/montaigne/",
+     "note": "Minor: he SOLD his seat in the Parlement of Bordeaux in 1570 (IEP; Grokipedia: councillor 'until 1570', office sold for 6,000 crowns), when he was 37 (born 28 February 1533). The withdrawal itself was at 38: his inscription dates it to his birthday, the last day of February 1571 (Wikipedia). (SEP even says he retired 'at the age of only 37'.) Fix: 'Michel de Montaigne gave up his seat as a judge in the high court of Bordeaux in 1570, and at thirty-eight withdrew to his chateau ...' (or drop the age)."
+    },
+    {
+     "claim": "Quotations: 'like a horse that has broke from his rider'; 'chimaeras and fantastic monsters'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3582/pg3582-images.html",
+     "note": "Cotton I.8 'Of Idleness', word for word; he had meant to spend his remaining time 'in privacy and repose'."
+    },
+    {
+     "claim": "Key: write the fancies down to look calmly at their strangeness",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3582/pg3582-images.html",
+     "note": "'the better at leisure to contemplate their strangeness and absurdity, I have begun to commit them to writing, hoping in time to make it ashamed of itself.'"
+    },
+    {
+     "claim": "Wrong choices: Descartes's doubt; Machiavelli's Prince for the Medici; Petrarch's letters to the dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Petrarch",
+     "note": "Petrarch wrote letters 'to long-dead figures from history such as Cicero and Virgil' (fact sheet F33; Familiares XXIV). The Prince was written 1513 on his farm for the Medici (Gutenberg #1232 dates it by the Vettori letter)."
+    },
+    {
+     "claim": "Context: Essays first printed at Bordeaux in 1580; the tower library (used in stem only)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Essays_(Montaigne)",
+     "note": "'appeared in Bordeaux in the spring of 1580, printed by Simon Millanges'; Hazlitt's Life: 'appeared at Bordeaux in 1580'. The tower is in the stem, not keyed (lead ruling respected)."
+    }
+   ]
+  },
+  "6f1b7e9629": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotations: 'incredible examples of this vice, through the licence of our civil wars'; 'the very extreme of all vices'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3590/pg3590-images.html",
+     "note": "Cotton II.11 'Of Cruelty': 'I mortally hate cruelty, both by nature and judgment, as the very extreme of all vices'; 'I live in a time wherein we abound in incredible examples of this vice, through the licence of our civil wars'."
+    },
+    {
+     "claim": "Key: cruelty; wrong choices treachery, greed, anger",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3590/pg3590-images.html",
+     "note": "The vice named is cruelty."
+    },
+    {
+     "claim": "Stem: two terms as mayor of Bordeaux during the wars of religion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
+     "note": "Elected 1581 (news reached him at Lucca), re-elected 1583, served until 1585; SEP: his mayoralty was dimmed by the wars of religion."
+    },
+    {
+     "claim": "Context: chicken's neck; beyond a simple death pure cruelty; wars 1562-1598; trusted by Henry III and Henry of Navarre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
+     "note": "'I cannot see a chicken's neck pulled off without trouble'; 'even in justice itself, all that exceeds a simple death appears to me pure cruelty' (Cotton II.11). Wikipedia: 'respected both by the Catholic King Henry III and the Protestant Henry of Navarre'."
+    }
+   ]
+  },
+  "3afc46f5dd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Florio's English Essays 1603",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Tempest",
+     "note": "'translated into English in a version published by John Florio in 1603'; Grokipedia (The Tempest) agrees."
+    },
+    {
+     "claim": "Quotations: Gonzalo's 'no name of magistrate' and 'Letters should not be known'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/23042/pg23042-images.html",
+     "note": "Tempest II.1: 'Would I admit; no name of magistrate; / Letters should not be known'. Gonzalo is 'an honest old Counsellor', shipwrecked on the island. Montaigne (Cotton): 'no knowledge of letters' ... 'no name of magistrate'."
+    },
+    {
+     "claim": "Key Shakespeare; wrong choices Jonson, Middleton, Fletcher",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Fletcher_(playwright)",
+     "note": "Fletcher wrote Henry VIII, The Two Noble Kinsmen and the lost Cardenio with Shakespeare (c. 1613), not The Tempest (c. 1610-1611)."
+    },
+    {
+     "claim": "Context: 'scholars since Edward Capell in 1781'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
+     "note": "Sources disagree: Wikipedia (Of Cannibals) says 'first by Edward Capell in 1781'; Wikipedia (Michel de Montaigne) says 'Since Edward Capell first proposed the idea in 1780'. Capell died 24 February 1781 and his Notes and Various Readings came out 1779-1783 (Wikipedia, Edward Capell). Fix: drop the year ('scholars since the 18th-century editor Edward Capell have traced...')."
+    },
+    {
+     "claim": "Context: The Tempest about 1611; Act 2, Scene 1",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Tempest",
+     "note": "Composed 1610 or 1611; Gonzalo's speech in Act II, Scene I."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error (minor), 1 uncertain (minor). Error f934773f13: he sold his judge's seat in 1570 at 37; the withdrawal was at 38 (February 1571). Uncertain 3afc46f5dd: Capell's year is 1780 or 1781 in two Wikipedia pages; drop it. The 'about 1,300 classical citations' figure: Grokipedia's number cites only a web essay; fr.wikipedia separately says more than 1,300 Latin quotations (unsourced); en.wikipedia says more than 500 from Plutarch alone. The draft's 'more than a thousand quotations from the classics' is safe; no question or card should print 1,300 as a fact without a scholarly count."
+}

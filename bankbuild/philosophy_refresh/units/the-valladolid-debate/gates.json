@@ -1,30 +1,31 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "ab06894782": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: short(36<40)"
-   ],
-   "flag": []
-  },
-  "fb12858487": {
+  "9adee1bed6": {
    "fail": [],
    "warn": [],
    "info": [
     "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: long(76>70)"
+    "voice: short(38<40)"
    ],
    "flag": []
   },
-  "9406ea8380": {
+  "f103a0e942": {
    "fail": [],
    "warn": [],
    "info": [
     "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: short(39<40)"
+    "voice: long(78>70)"
+   ],
+   "flag": []
+  },
+  "37d7e4cbd8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: short(38<40)"
    ],
    "flag": []
   },
@@ -37,47 +38,48 @@
    ],
    "flag": []
   },
-  "090dc0c3cb": {
+  "c98da8bd59": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(36<40)"
+    "voice: short(37<40)"
    ],
    "flag": []
   },
-  "ab39475e89": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: long(76>70)"
-   ],
-   "flag": []
-  },
-  "861db6b27f": {
+  "37ad38ed7e": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "742ea548aa": {
+  "246c324048": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(28<40)"
+   ],
+   "flag": []
+  },
+  "9941fe535f": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "a1bd958424": {
+  "25a0230ab3": {
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+    "voice: short(32<40)"
    ],
    "flag": []
   },
-  "a0fec58884": {
+  "7b59396720": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(30<40)"
+    "forcing_constraint: forcing_constraint: stem too short (109 chars, need 110)",
+    "voice: short(21<40)"
    ],
    "flag": []
   }
