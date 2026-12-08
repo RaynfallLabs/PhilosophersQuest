@@ -1,0 +1,91 @@
+{
+ "unit": "the-philosophers-of-alexandria",
+ "questions": {
+  "34c9653b96": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's link ('he also studied Plato and the other Greek philosophers ... What did these two schoolings lead him to do') fits only the key. The Greek translation draws on the Greek language, not on philosophy, and a history of the Jews and a book of rabbinic law draw on neither, so a player who knows nothing picks the one choice with a philosophical idea in it ('lessons about the soul'). Only two choices are live.",
+     "fix": "Keep the link but let 'Greek' fit every choice: 'Philo grew up about 2,000 years ago in a rich Jewish family of Alexandria, the great Greek-speaking city of Egypt, raised on the books of Moses and schooled in Greek learning. What did that double schooling lead him to do with the stories of Moses?' Choices, each a real Greek-world treatment of Moses: 'Translate them from Hebrew into Greek for the first time' (the Septuagint, F35); 'Write a history of the Jews in Greek for Roman readers' (Josephus, F36); 'Retell the Exodus as a Greek tragedy for the stage' (Ezekiel the Tragedian's Exagoge, Alexandria, 2nd century BC: source it in facts.md); key 'Read them as allegories, with Plato's lessons about the soul hidden inside', so the link to philosophy sits in the answer."
+    }
+   ]
+  },
+  "9ba3034602": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "458d073a6c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are one idea: 'A craftsman shaping the world after a perfect pattern' (Plato's Timaeus) and 'An architect building a city from the plan in his mind' (Philo, whose On the Creation F12 calls a Jewish Timaeus) both picture a maker working from a plan. A test-wise player strikes the twins and is left with the sun and the spider. The architect is also this unit's own key in 9ba3034602.",
+     "fix": "Replace the architect with a different real picture of how the world came to be, e.g. 'An egg laid by Night, from which the world hatched' (the old Greek world-egg in Aristophanes, Birds 693-697: source it in facts.md). Keep the craftsman, the spider and the key."
+    }
+   ]
+  },
+  "d4cb583e13": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is built on choice 1: 'Beauty is more than proportion, for gold and lightning are beautiful too' rebuts 'Beauty is the right proportion of a thing's parts', so the two read as claim and answer, and a player who knows nothing picks the one choice that argues against another. The key also leaves out why gold and lightning matter (they have no parts to be in proportion), so a 6th grader who picks it may not see the argument.",
+     "fix": "Word the key on its own terms and give the reason: 'Even simple things with no parts, like gold and lightning, can be beautiful.' Keep the other three (proportion; fitness for use, the dung basket; only in the mind that sees)."
+    }
+   ]
+  },
+  "fd31dbdf10": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem asks what a ruined town was to become, but two wrong choices are not towns ('A garden where friends would live quietly', 'A house where monks would live'), so only the two city choices fit the stem; between those, the key's 'Plato' echoes 'Plotinus' in the stem (the name mix-up F48c records), which nudges a player who knows nothing toward it.",
+     "fix": "Make all four choices towns or cities of one shape: 'A town where friends would live quietly together, far from public life' (Epicurus, F41); 'A city with no temples, courts or money, where only the good were citizens' (Zeno, F42); 'A town of monks, all living, praying and working by one rule' (Pachomius, F43); and the key. Once the four are parallel, Plato in the key is the grade's own fact (Plotinus the Platonist) and may stay."
+    }
+   ]
+  },
+  "3c9608ecf2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6afeeb96b2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'work as a sculptor does on a statue that is to be made beautiful' never says the statue is the reader's own soul, so a 6th grader may not see what the line is about.",
+     "fix": "'He told his readers to work on their own souls as a sculptor does on a statue that is to be made beautiful: ...'"
+    }
+   ]
+  },
+  "8dd079e4ba": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem avoids every pronoun ('One teacher ... This teacher ... Who was this teacher?') where this unit's other 'who' stems end 'Who was he?' (three times), and Hypatia is the only woman among the choices: the conspicuous wording points at her. With the age clue (about 1,600 years ago) ruling out Plotinus and Philo, the question tests little beyond the dodge.",
+     "fix": "Name her and ask what the cloak went with: 'Hypatia, daughter of the mathematician Theon, taught in Alexandria about 1,600 years ago. By an ancient account she put on the plain cloak that philosophers wore. What did she do in it?' Key: 'Walked through the middle of the city, explaining Plato and Aristotle to anyone who wished to hear' (F29). Wrong choices, each a real way a philosopher taught: 'Taught a few chosen students who promised to keep the teaching secret' (Ammonius's circle, F5); 'Taught her friends in a quiet garden, far from public life' (Epicurus, F41); 'Walked up and down a covered walk, teaching as she went' (Aristotle's Lyceum: source it, and check no Aristotle unit keys it)."
+    }
+   ]
+  },
+  "ff3df2b6e6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says 'the great Library was gone centuries before she was born'. The fact-checker found this contested: the last known references to the Mouseion date from the 260s, about a century before her birth (about 350-370), and the Serapeum's daughter library was pulled down in 391, in her lifetime.",
+     "fix": "'the great Library was gone long before her day, and no ancient source ties her to it'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on different facts; each thinker is keyed at most once (Philo, Porphyry, Plotinus, Hypatia). Strands: words 3, ideas 2, lives 3, how 1. When and where: Philo is placed (Alexandria, about 2,000 years ago, tied to his allegories) and so is Hypatia (Alexandria, about 1,600 years ago, tied to her public teaching of Plato and Aristotle); Plotinus's path from Alexandria to Rome appears only as a supporting clue (6afeeb96b2). Plotinus carries four questions (light, beauty, Platonopolis, the statue) besides Porphyry's life of him: heavy, but he is the unit's great thinker; the two Enneads 1.6 questions ask different facts (proportion; the statue). Philo's embassy to Caligula stays in contexts, as history keeps Rome's rulers. No history, economics or theology stem is copied; the Septuagint appears only as a wrong choice, without history's legend. If 8dd079e4ba is reframed as suggested, Hypatia is no longer keyed by name; that is acceptable, since her life and the sources for her death are both asked."
+}

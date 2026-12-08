@@ -1,0 +1,67 @@
+{
+ "unit": "mencius-and-xunzi",
+ "questions": {
+  "545d0ae5e1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c16c457bbb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "884ae0f2d4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own words ('anyone who suddenly sees') point to a feeling that is inborn and instant, and two of the three wrong choices are calculated motives (the parents' favour, the neighbours' praise) that no 6th grader would credit for a sudden alarm. Mencius named them himself, so they are honest, but they leave only the key and 'taught as a child' live.",
+     "fix": "Replace the two motives with serious rival accounts of pity: 'Because he pictures the same harm coming to himself' (Hobbes, Leviathan ch. 6: grief for another's calamity 'ariseth from the imagination that the like calamity may befall himselfe') and 'Because Heaven wills that all people be cared for alike' (Mozi's will of Heaven, SEP Mohism); record both in facts.md. Keep 'taught as a child' (Xunzi's side) and the key; the context can still say Mencius himself ruled out the parents' favour and the neighbours' praise."
+    }
+   ]
+  },
+  "b7fc59402b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "79aec508ee": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'A land stripped bare by rulers who care only for profit' is nobody's real idea and the context does not say whose it is; a player who remembers Mencius's quarrel with 'profit' (1A1) may take it for his.",
+     "fix": "Use Xunzi's reading, the very conclusion Mencius says onlookers wrongly draw: 'A person born without goodness, who must be given it from outside' (F19-F21), named as Xunzi's view in the context."
+    }
+   ]
+  },
+  "eb5baea8a0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0dbba45c77": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b02fcfc5b1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The life fact (his teachers) is tied to his work only by 'later honoured as the Second Sage', an honour given many centuries later; the link is thin.",
+     "fix": "Put the gap and the heirship in the stem: 'Mencius was born about a century after Confucius died, yet he became the Master's great heir, later honoured as the Second Sage. By the historian Sima Qian's account, through whom did Confucius's teaching reach him?' (choices as now)."
+    }
+   ]
+  },
+  "618a1b6514": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "be613bd2a6": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions on different facts; Xunzi, Mencius and the pair Han Feizi and Li Si are each keyed once. Strands: words 3, ideas 4, lives 3. The debate is covered from both sides (water and Gaozi, the child at the well, the four sprouts, Ox Mountain; the warped board, 'human nature is evil', the man in the street who can become a Yu), and both thinkers are placed in age and land and tied to their work (0dbba45c77: the Warring States courts and the book; 618a1b6514: Zhao, Qi, Chu and the students who served Qin). The child at the well is owned here, once. History's three Mencius keys (the Five Relationships' ruler bond, 'a mere fellow', 'Heaven sees') are not asked, nor are the T1 sprout-puller and the mother's three moves. 545d0ae5e1 and eb5baea8a0 both turn on Xunzi's 'nature is evil', but on different facts (the workshop picture; the thesis line). Han Feizi's Legalism appears only as identifying setting in 618a1b6514, as the not_here line requires."
+}

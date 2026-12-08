@@ -1,0 +1,107 @@
+{
+ "unit": "mozi-and-han-feizi",
+ "questions": {
+  "6e676a89ee": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem states as plain fact that Mozi was born in Lu; Lu is the tradition (SEP notes the Shiji says only that he was an official of Song; F1). The context's last clause ('and taught that every custom must be judged by whether it benefits the people') reads as if the Huainanzi said it, which it does not (fact-checker's note).",
+     "fix": "Stem: 'Mozi was born, by tradition, in Lu, Confucius's home state, ...'. Context: end the Huainanzi's account at '... harmful to life and work, so he broke away', then 'Mozi went on to teach that every custom must be judged by whether it benefits the people.'"
+    }
+   ]
+  },
+  "f4ae97145d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "000c8df2f4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The heart of his quarrel with the followers of Confucius' sits beside two mirror-image family choices, so a player who knows only that Confucians put the family first strikes that choice and picks its mirror. The question also turns on the same contrast as 719d645c7c, whose answer this context already teaches.",
+     "fix": "Drop the quarrel clause: 'Mozi's best-known teaching was jian ai. What did jian ai ask of people?'"
+    }
+   ]
+  },
+  "a8f510c51d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer stands out twice over. It is the only line in plain modern English (Fraser's recent translation) beside three in Legge's Victorian English ('much murmured against', 'Why must your Majesty', 'artful contrivances'); and it is the only line that calls benefit good, while all three wrong lines warn against profit or gain. The stem's 'how a good person should judge what to do' also fits only the answer, the one line that is a test for deciding.",
+     "fix": "Stem: 'Four teachers of ancient China each gave a rule for how to act. Which line is Mozi's?' Keep one anti-profit line (Mencius 1A1) and swap two for short, real rules of action by others, recorded first from Legge: Analects 4.10, 'The superior man, in the world, does not set his mind either for anything, or against anything; what is right he will follow.' and Mencius 6A10, 'I like life, and I also like righteousness. If I cannot keep the two together, I will let life go, and choose righteousness.'"
+    }
+   ]
+  },
+  "719d645c7c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Turns on the same contrast as 000c8df2f4 (care for all against the Confucian love that begins at home), and that question's context teaches this answer; meanwhile the scope's war-as-theft argument (Mozi ch. 17, F15) is keyed nowhere.",
+     "fix": "Consider replacing this question with the war-as-theft idea (see unit notes); kept as it is, it is sound."
+    }
+   ]
+  },
+  "09c346fcf3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7f2d8ead5a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Never let either one pass into the hands of his ministers' fits only powers a ruler can hand over, so a careful player can rule out virtue, humaneness and thrift as things no minister could be given; the answer is also the shortest choice.",
+     "fix": "Stem: 'Han Feizi taught that a wise ruler controls his ministers with two \"handles.\" What were they?' (the ministers clause can go to the context with the tiger and the dog)."
+    }
+   ]
+  },
+  "4d1d1bddb0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3454732765": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Han Feizi was later sent to Qin and died there in prison' feeds nothing the question asks; the life facts that matter here are the weak state of Han and the conqueror who loved the essay.",
+     "fix": "Cut the clause from the stem and leave his death to the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context tells Li Si's poison as plain fact; it is Sima Qian's account (SEP: 'allegedly'; the Zhanguo ce tells it otherwise), and the unit's scope says 'by tradition' (fact-checker: uncertain).",
+     "fix": "'In Qin, Sima Qian tells, his old fellow student Li Si turned the king against him and sent him poison in 233 BC; the king regretted it, but too late.'"
+    }
+   ]
+  },
+  "9c85f84d4f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer is the only decline among three success stories (an empire's official teaching, the law of all China, a religion with temples and priests); it is the longest choice and the only one with a figure ('some 2,000 years'); and the stem's 'famous schools ... what became of' sets up a fall. A 6th grader who has never heard of Mohism picks the fall without knowing anything.",
+     "fix": "Make it a true 'how we know' question: 'Mozi's school faded after Qin united China, and his book was little read for some 2,000 years. How do we know it was once one of the great schools of China?' Answer: 'Han Feizi named the Confucians and the Mohists as the famous schools of his day' (F5). Wrong: 'Sima Qian told Mozi's life at length in his history' (he gives only a line: F1); 'The Han emperors made Mozi's book one of the classics' (that was Confucius's school: F38); and one more real mix-up from facts.md (never Mencius's complaint that Mozi's words filled the world, which is also true)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "As written the question asks a school's fate, not how we know; the 'how' tag fits only the grade note.",
+     "fix": "Reframe as above, or re-tag it 'ideas'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: lives 3, ideas 4, words 2, how 1. Both thinkers are placed in time and place with the link to their thought (Mozi born in Lu and breaking with the Confucians, 6e676a89ee; Han Feizi a prince of weak Han whose essay the king of Qin loved, 3454732765). Mozi (f4ae97145d) and Han Feizi (09c346fcf3) are each keyed once; nothing re-asks chinese-teaching-tales (the stump, the spear and shield, the stammer) or mencius-and-xunzi (Xunzi as teacher), and Qin's unification stays a setting. Missing from the keys: Mozi's argument that a war of conquest is theft and murder on a grand scale (Mozi ch. 17, the man who steals peaches from an orchard; F15), a core fact the scope names, found only in a context here. 000c8df2f4 and 719d645c7c both turn on one contrast (care for all against the love that begins at home); replacing 719d645c7c with the orchard argument would cover the scope, e.g. 'Mozi said that all who hear of a man stealing peaches from another's orchard condemn him, and that killing one man brings one death sentence. What did he say of a ruler who attacks another state?' (answer: he does the same wrong on a far greater scale, yet people praise him; wrong choices: other real views of war, such as Sun Tzu's victory without fighting and Han Feizi's state that stands by its farmers and soldiers)."
+}

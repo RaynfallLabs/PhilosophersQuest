@@ -1,0 +1,345 @@
+{
+ "unit": "sun-tzu-and-the-art-of-war",
+ "questions": {
+  "7f55f31e6f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'If you know the enemy and know yourself, you need not fear the result of a hundred battles.' (Art of War ch. 3, Giles 1910)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Giles III.18, exact words."
+    },
+    {
+     "claim": "Key: the book is credited to Sun Tzu",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Sun_Tzu",
+     "note": "Sourced to Sunzi bingfa ch. 3 (知彼知己，百戰不殆). 'Credited to' is the right hedge given the doubts about his existence."
+    },
+    {
+     "claim": "Context: the Chinese says word for word a hundred battles 'without danger'",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Sun_Tzu",
+     "note": "Wikiquote's gloss: 'Know [the] other, know [the] self, hundred battles without danger.'"
+    },
+    {
+     "claim": "Wrong choices: Confucius, Laozi, Mozi; context: Laozi's book praises knowing oneself, Mozi's followers taught how to defend a city",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Daodejing 33 (Legge): 'he who knows himself is intelligent' (not the hundred-battles line). IEP: Mohists sent members 'versed in the arts of defensive military techniques' to small states (https://iep.utm.edu/mozi/). None of the three is credited with the line."
+    }
+   ]
+  },
+  "d04e4d3172": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the first chapter is 'Laying Plans' in Giles's translation",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Chapter I: 'Laying Plans'."
+    },
+    {
+     "claim": "Key quotation: 'All warfare is based on deception.' (I.18)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Exact (Giles I.18; Chinese 兵者，詭道也 per Wikiquote)."
+    },
+    {
+     "claim": "Context: 'when able to attack, a general must seem unable, and when near, he must make the enemy believe he is far away' (1.18-19)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "I.19: 'Hence, when able to attack, we must seem unable; ... when we are near, we must make the enemy believe we are far away'. Paraphrase, not in quotation marks."
+    },
+    {
+     "claim": "Wrong choice quotation: 'Arms, however beautiful, are instruments of evil omen.' (Daodejing 31)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 31: 'Now arms, however beautiful, are instruments of evil omen'; the choice drops 'Now'. Real Laozi line."
+    },
+    {
+     "claim": "Wrong choice quotation: 'To lead an uninstructed people to war, is to throw them away.' (Analects 13.30)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge Book XIII ch. XXX, exact."
+    },
+    {
+     "claim": "Wrong choice quotation: 'In the 'Spring and Autumn' there are no righteous wars.' (Mencius 7B2); the Spring and Autumn Annals the chronicle of Lu",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14",
+     "note": "Legge, Jin Xin II, exact. The Chunqiu is the annals of the state of Lu."
+    }
+   ]
+  },
+  "5e4162168a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: supreme excellence is making the enemy give up without a clash of arms (III.2)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Giles III.2: 'Hence to fight and conquer in all your battles is not supreme excellence; supreme excellence consists in breaking the enemy's resistance without fighting.' Chinese 不戰而屈人之兵 (Wikiquote). The context's quotation is exact."
+    },
+    {
+     "claim": "Context: best to balk the enemy's plans, next prevent the junction of his forces, worst to besiege walled cities (III.3)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Giles III.3: 'the highest form of generalship is to balk the enemy's plans; the next best is to prevent the junction of the enemy's forces; ... the worst policy of all is to besiege walled cities.'"
+    },
+    {
+     "claim": "Wrong choice: overcoming oneself is mightier than overcoming others (Laozi, Daodejing 33)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 33: 'He who overcomes others is strong; he who overcomes himself is mighty.'"
+    },
+    {
+     "claim": "Wrong choice: ruling with such goodness that no one is an enemy (Mencius)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter14",
+     "note": "Mencius 7B4 (Legge): 'If the ruler of a State love benevolence, he will have no enemy in the kingdom.' Not what Sun Tzu calls supreme excellence."
+    },
+    {
+     "claim": "Wrong choice: helping small states hold off great ones (the Mohists)",
+     "result": "ok",
+     "source": "https://iep.utm.edu/mozi/",
+     "note": "IEP: Mohists 'dispatched members versed in the arts of defensive military techniques to the aid of small states under threat from military aggressors'."
+    }
+   ]
+  },
+  "458705a236": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'water shapes its course according to the nature of the ground over which it flows' (VI.31)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Giles VI.31, exact; continues 'the soldier works out his victory in relation to the foe whom he is facing.'"
+    },
+    {
+     "claim": "Key: a general must change his plans to suit each enemy",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "VI.32-33: 'just as water retains no constant shape, so in warfare there are no constant conditions'; 'He who can modify his tactics in relation to his opponent and thereby succeed in winning, may be called a heaven-born captain.' Context quotations exact."
+    },
+    {
+     "claim": "Wrong choice: human nature goes either way, as water flows east or west (Gaozi, Mencius's rival)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11",
+     "note": "Mencius 6A2 (Legge): 'Man's nature is like water whirling round in a corner. Open a passage for it to the east, and it will flow to the east...' said by the philosopher Gao."
+    },
+    {
+     "claim": "Wrong choice: the best person helps all and is content with the lowest place (Laozi, Daodejing 8)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 8: 'The highest excellence is like (that of) water. The excellence of water appears in its benefiting all things, and in its occupying, without striving (to the contrary), the low place which all men dislike.'"
+    },
+    {
+     "claim": "Wrong choice: the wise delight in water, the good in hills (Confucius)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Analects 6.21 (Legge): 'The wise find pleasure in water; the virtuous find pleasure in hills.'"
+    }
+   ]
+  },
+  "42ca2a34c5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: in the last chapter, what lets the wise ruler and good general win and achieve what ordinary men cannot is 'foreknowledge' (XIII.4)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Chapter XIII 'The Use of Spies' is the last. XIII.4: 'Thus, what enables the wise sovereign and the good general to strike and conquer, and achieve things beyond the reach of ordinary men, is foreknowledge.'"
+    },
+    {
+     "claim": "Key: from spies, who find out the enemy's plans",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "XIII.6: 'Knowledge of the enemy's dispositions can only be obtained from other men'; the chapter goes on to the kinds of spies."
+    },
+    {
+     "claim": "Context quotations: foreknowledge 'cannot be elicited from spirits' and 'can only be obtained from other men'; forbid the taking of omens",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "XIII.5 and XIII.6 exact (XIII.6's subject is 'Knowledge of the enemy's dispositions', the same foreknowledge); XI.26: 'Prohibit the taking of omens, and do away with superstitious doubts.'"
+    },
+    {
+     "claim": "Wrong choice / context: Shang kings asked spirits about wars through cracked oracle bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oracle_bone",
+     "note": "Late Shang (c. 1250-1046 BCE); cracks read as 'responses from ancestral spirits or the high god Shangdi'; topics included 'military campaigns'. XIII.5 rules spirits out."
+    },
+    {
+     "claim": "Wrong choice / context: from the old books and ways of the ancients (Confucius)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Analects 7.19 (Legge): 'I am one who is fond of antiquity, and earnest in seeking it there.' Sun Tzu says foreknowledge must come from men, so wrong."
+    },
+    {
+     "claim": "Wrong choice / context: from within, without going out of one's door (Daodejing 47)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 47: 'Without going outside his door, one understands (all that takes place) under the sky'."
+    }
+   ]
+  },
+  "b6faf304ec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Sima Qian tells that King Helü read the thirteen chapters and asked to see his methods tried on 180 palace women, who laughed at the drum",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "Shiji 65: 子之十三篇，吾盡觀之矣; 可試以婦人乎; 出宮中美女，得百八十人; 婦人大笑. Wikipedia and Grokipedia give 180 (a footnoted variant says 300). Told as Sima Qian's story, as it should be."
+    },
+    {
+     "claim": "Key: when orders are not clear, the general is to blame (his first words)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "約束不明，申令不熟，將之罪也; Giles (Introduction): 'If words of command are not clear and distinct, if orders are not thoroughly understood, then the general is to blame.'"
+    },
+    {
+     "claim": "Context: after the second laughter, the fault was the officers'; the two captains, the king's favourites, put to death; then silent drill; the king made him general",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "既已明而不如法者，吏士之罪也; 以王之寵姬二人各為隊長; 遂斬隊長二人以徇; 卒以為將."
+    },
+    {
+     "claim": "Context: his book says unclear orders bring utter disorder (ch. 10)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "X.18: 'When the general is weak and without authority; when his orders are not clear and distinct; ... the result is utter disorganization.' Paraphrase, fine."
+    },
+    {
+     "claim": "Wrong choice: two handles, punishment and reward (Han Feizi)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/韓非子/二柄",
+     "note": "Han Feizi ch. 7: 二柄者，刑德也. Not Sun Tzu's words in the drill."
+    },
+    {
+     "claim": "Wrong choice: what the superior deems right, all below must deem right (Mozi)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/mohism/",
+     "note": "SEP, Identifying Upward: 'What superiors deem right (shi), all must deem right'."
+    },
+    {
+     "claim": "Wrong choice: a general should dress and eat as his lowest soldiers (Wu Qi, in the same Shiji chapter)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "Shiji 65 (the joint biography of Sun Wu, Sun Bin and Wu Qi): 起之為將，與士卒最下者同衣食."
+    }
+   ]
+  },
+  "3d0429149c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: by tradition a man of Qi who became a general of Wu in the late 500s BC, about 2,500 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sun_Tzu",
+     "note": "Grokipedia: 'traditionally dated to c. 544-496 BCE', from the state of Qi, recommended to 'King Helü of Wu (r. 514-496 BCE)'; Shiji 65: 孫子武者，齊人也 ... 卒以為將. Framed as tradition throughout."
+    },
+    {
+     "claim": "Key: Confucius, of the same age, urged rulers to govern by goodness and ritual",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Confucius",
+     "note": "Confucius traditionally c. 551-479 BC, of Lu; Analects 2.3 (Legge): lead the people 'by virtue' and 'the rules of propriety'."
+    },
+    {
+     "claim": "Wrong choices: Mencius (a century later), Mozi (born about when Confucius died, and against costly ritual), Han Feizi (later, laws and punishments)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/mohism/",
+     "note": "SEP: Mencius ca. 372-289 BCE; Mozi fl. ca. 430 BCE; SEP Legalism: Han Fei d. 233 BCE. None of them lived in the late 500s BC."
+    },
+    {
+     "claim": "Context: Sun Tzu's traditional dates about 544-496 BC fall within Confucius's life; many scholars date the book to the Warring States",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sun_Tzu",
+     "note": "Sima Qian and others 'dated his lifetime to 544-496 BC'; most scholars since Ye Shi assign the text 'to the beginning of the Warring States period'."
+    },
+    {
+     "claim": "Context: Lu was Qi's neighbour; Mencius about a century after Confucius; Mozi born about when Confucius died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mozi",
+     "note": "Both in today's Shandong; Mozi traditionally born c. 470 BC (Confucius d. 479); Mencius born c. 372."
+    }
+   ]
+  },
+  "1251f27097": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: 'Sun Bin, a general of the state of Qi'",
+     "result": "uncertain",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "Shiji 65 says King Wei of Qi wanted to make him general but he declined (齊威王欲將孫臏，臏辭謝曰：『刑餘之人不可。』), so Tian Ji was made general and Sun Bin his military adviser (師). Grokipedia loosely calls him 'military strategist, general, and author' and Wikipedia 'a strategist and commander for Qi', so 'general' is common but not what the primary source says. Fix: 'Sun Bin, a military strategist of the state of Qi'."
+    },
+    {
+     "claim": "Stem: lived about a century after Sun Tzu and was said to be his descendant",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "孫武既死，後百餘歲有孫臏 ... 臏亦孫武之後世子孫也. Wikipedia: Sun Bin 382-316 BC, 'allegedly a descendant of Sun Tzu'."
+    },
+    {
+     "claim": "Stem: in 1972 workers near Linyi, Shandong, opened a tomb more than 2,100 years old with thousands of bamboo slips on war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yinqueshan_Han_Slips",
+     "note": "'accidentally unearthed by construction workers on April 10, 1972', southeast of Linyi; burial about 140/134 BC and 118 BC; Tomb 1 held 4,942 bamboo strips."
+    },
+    {
+     "claim": "Key: Sun Tzu's book and Sun Bin's were two separate books",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sun_Bin%27s_Art_of_War",
+     "note": "'bamboo parchments of both Sun Tzu's and Sun Bin's works were unearthed in the Yinque Hills'; they 'are distinct works by different authors'. Wikipedia (Sun Tzu): some historians thought the two 'identical, prior to the rediscovery of Sun Bin's treatise in 1972'; Liang Qichao's theory that the descendant wrote the Art of War is 'no longer tenable'."
+    },
+    {
+     "claim": "Wrong choices: Sun Bin wrote The Art of War; no Sun Tzu ever lived; the slips are in Sun Tzu's own hand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sun_Tzu",
+     "note": "The first is the refuted hypothesis; the find does not settle whether he lived; the slips were written before burial c. 134-118 BC, centuries after his traditional dates."
+    },
+    {
+     "claim": "Context: text very close to today's; Sun Bin's book lost well over a thousand years; copy made in the 100s BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yinqueshan_Han_Slips",
+     "note": "Sun Bin's work 'had been missing for at least 1,400 years'; texts written on the slips before the burials (c. 140-118 BC), i.e. in the early Western Han; Wikipedia (Art of War) says the early text matches today's very closely."
+    }
+   ]
+  },
+  "02dd74dbb2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key quotation: 'Regard your soldiers as your children, and they will follow you into the deepest valleys.' (X.25)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "Giles X.25, exact first clause (Giles has a semicolon where the choice ends)."
+    },
+    {
+     "claim": "Context: in the next breath, a kind general who cannot enforce his commands makes his soldiers like spoilt children (X.26)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Tzu/artwar.html",
+     "note": "X.26: '...kind-hearted, but unable to enforce your commands; ... then your soldiers must be likened to spoilt children'."
+    },
+    {
+     "claim": "Wrong choice quotation: 'When the prince regards his ministers as his hands and feet, his ministers regard their prince as their belly and heart.' (Mencius to King Xuan of Qi, 4B3)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08",
+     "note": "Legge, Li Lou II, addressed to King Xuan of Qi; exact first clause (Legge has a semicolon)."
+    },
+    {
+     "claim": "Wrong choice quotation: 'The sage, wishing to be above men, puts himself by his words below them.' (Daodejing 66)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": "Legge ch. 66: 'the sage (ruler), wishing to be above men, puts himself by his words below them'; the choice drops Legge's gloss '(ruler)'. Same sentence."
+    },
+    {
+     "claim": "Wrong choice quotation: 'If his personal conduct is not correct, he may issue orders, but they will not be followed.' (Analects 13.6)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+     "note": "Legge Book XIII ch. VI, exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All web checks by WebFetch on direct URLs (WebSearch's allowance was used up). Every Art of War line checked in Giles (MIT Classics); Shiji 65 checked in the Chinese (Wikisource); neighbours' lines in Legge. One uncertain: 1251f27097 calls Sun Bin 'a general', but the Shiji says he declined the command and served as Tian Ji's military adviser."
+}

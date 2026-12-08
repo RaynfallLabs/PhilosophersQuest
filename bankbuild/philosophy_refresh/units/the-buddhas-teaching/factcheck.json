@@ -1,0 +1,427 @@
+{
+ "unit": "the-buddhas-teaching",
+ "questions": {
+  "0aeb115a58": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the second truth names craving as the origin of suffering ('craving for sensual pleasure, craving for becoming, craving for non-becoming'); 'that cannot last' is a fair gloss",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: an early Buddhist text compares the Buddha to a doctor (Samyukta Agama 389, 'The Great King of Doctors': the Tathagata is the great doctor and knows the four noble truths)",
+     "result": "ok",
+     "source": "https://suttacentral.net/api/suttas/sa389",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the doctor's four steps given as 'naming the illness, finding its cause, saying it can be cured, and giving the medicine'",
+     "result": "error",
+     "source": "https://suttacentral.net/api/suttas/sa389/patton",
+     "note": "Minor, stem framing (the asked fact is unaffected). SA 389's doctor is skilled in knowing the illness, its source, its treatment, and that it 'won't occur again in the future once it has been treated'; 'saying it can be cured' (prognosis) then 'giving the medicine' is the modern scholars' version (Kern 1882: diagnosis, cause, prognosis, prescription). Fix: 'An early Buddhist text calls the Buddha a great doctor, who knows an illness, its cause, its cure, and how to keep it from coming back, as he knows the Four Noble Truths.' Or keep the four steps and credit them to later readers: 'Teachers often compare...'."
+    },
+    {
+     "claim": "Context: third truth, letting go of that very craving; fourth, the Noble Eightfold Path",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'having a body': Laozi, Daodejing 13 (Legge 'What makes me liable to great calamity is my having the body'); not the Buddha's named cause (the first truth calls the clinging-aggregates suffering, the second names craving as cause)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'fear of the gods and of death': Epicurus ('the unacknowledged fear of death and punishment as the primary cause of anxiety')",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/epicurus/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'the gods, who hand out good and ill': Homer, Iliad 24.527 ('two urns are set upon the floor of Zeus ... the one of ills, the other of blessings')",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=24:card=518",
+     "note": ""
+    }
+   ]
+  },
+  "16368a8310": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Dhammapada 273, ch. XX 'The Way' (Muller): 'The best of ways is the eightfold; the best of truths the four words' (verbatim)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2017/2017-h/2017-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the 'four words' are the Four Noble Truths (Buddharakkhita: 'of all the truths the Four Noble Truths are the best')",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.20.budd.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'The highest excellence is like (that of) water.': Laozi, Daodejing 8 (Legge, verbatim)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'If a man in the morning hear the right way, he may die in the evening without regret.': Analects 4.8 (Legge, verbatim)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4094/pg4094-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'The great man is he who does not lose his child's-heart.': Mencius, Li Lou II (4B.12, Legge, verbatim)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter08",
+     "note": ""
+    }
+   ]
+  },
+  "957905f02d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Buddha staying 'near Nalanda in Pavarika's Mango Grove'; Nigantha Nataputta (Mahavira) residing at Nalanda 'with a large assembly of Jain ascetics'",
+     "result": "ok",
+     "source": "https://suttacentral.net/api/bilarasuttas/mn56/sujato?lang=en",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Nalanda in Magadha, near Rajagriha; tradition says both Mahavira and the Buddha taught there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Upali a rich follower of Mahavira",
+     "result": "ok",
+     "source": "https://suttacentral.net/api/bilarasuttas/mn56/sujato?lang=en",
+     "note": "The sutta calls him 'the householder Upali', 'a disciple of the Jain Natika', whose family was 'a well-spring of support' to the Jains, with a gatekeeper and a hall, known to the king; 'rich' is a fair reading though the word is not in the text."
+    },
+    {
+     "claim": "Stem: the debate is about deeds (kamma): the Jains name three 'rods' and hold the physical one most blameworthy; the Buddha speaks 'in terms of deeds' and holds mental deeds most blameworthy",
+     "result": "ok",
+     "source": "https://suttacentral.net/api/bilarasuttas/mn56/sujato?lang=en",
+     "note": ""
+    },
+    {
+     "claim": "Key: karma is intention: AN 6.63 'Intention, I tell you, is kamma.' (in MN 56 the argument turns on intention: the Jains class intention in the 'mental rod')",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/an/an06/an06.063.than.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Upali won over; the Buddha told him 'You should consider giving to them when they come'",
+     "result": "ok",
+     "source": "https://suttacentral.net/api/bilarasuttas/mn56/sujato?lang=en",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'fine dust of matter that clings to the soul': Jain karma ('an invisible, fine particulate form of matter ... binds to the eternal soul')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Karma_in_Jainism",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'fate fixed before birth' and 'a god's reward or punishment': Buddhist karma 'not the same as fate or predestination', 'not a judgement imposed by a God'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karma_in_Buddhism",
+     "note": ""
+    }
+   ]
+  },
+  "ecfc390687": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem and context: Dhammapada 277-279 (Buddharakkhita): 'All conditioned things are impermanent' / 'are unsatisfactory' / 'All things are not-self' (stem quotation verbatim)",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.20.budd.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: anatta, 'the absence of a permanent, unchanging, or independent self or soul'; one of three marks with anicca and dukkha",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anatt%C4%81",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'inner self one with Brahman': the Upanishadic atman 'identical to Brahman', which Buddhism rejects",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anatt%C4%81",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'eternal soul weighed down by karma': the Jain eternal jiva bound by karma",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Karma_in_Jainism",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'four elements, nothing lives on after death': Ajita Kesakambalin, DN 2 ('A person is a composite of four primary elements'; 'annihilated, destroyed'); the Buddha kept the middle way between eternalism and annihilationism",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html",
+     "note": ""
+    }
+   ]
+  },
+  "e82b1cbb63": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Sona near Rajagaha, walking meditation until his soles were 'split & bleeding', thought of returning to lay life; the Buddha asked if he had been 'skilled at playing the vina' (an Indian lute)",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html",
+     "note": ""
+    },
+    {
+     "claim": "Key and context: strings 'too taut' or 'too loose' out of tune, 'neither too taut nor too loose' in tune; over-aroused persistence leads to restlessness, slack to laziness (AN 6.55)",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/an/an06/an06.055.than.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'push on through the pain': Mencius 6B.15 (Legge 'when Heaven is about to confer a great office on any man, it first exercises his mind with suffering')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'stop striving and let things take their course': Laozi (Daodejing 37, 57, Legge 'I will do nothing (of purpose), and the people will be transformed of themselves')",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'music perfects character': Analects 8.8 (Legge 'It is from Music that the finish is received')",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4094/pg4094-images.html",
+     "note": ""
+    }
+   ]
+  },
+  "06854bca74": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: five precepts for lay followers, voluntarily undertaken training rules",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Five_precepts",
+     "note": ""
+    },
+    {
+     "claim": "Key: the fifth: 'alcoholic drinks or drugs that induce heedlessness' / 'intoxicants that induce heedlessness'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Five_precepts",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'owning more than needed': the Jain fifth vow, aparigraha; first four match",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Five_precepts",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'eating meat': the first precept does not forbid meat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Five_precepts",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'no solid food after midday': one of the eight precepts kept on Uposatha days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eight_precepts",
+     "note": ""
+    }
+   ]
+  },
+  "2a838c76e5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Three Jewels are the Buddha, the Dharma and the Sangha (teacher, teaching, community)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Refuge_in_Buddhism",
+     "note": ""
+    },
+    {
+     "claim": "Context: refuge formula 'I go to the Buddha for refuge ... Dhamma ... Sangha', recited threefold; refuge the first step of a lay disciple",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Refuge_in_Buddhism",
+     "note": ""
+    },
+    {
+     "claim": "Context: Sangha as his community of monks and nuns (Pali 'assembly'; the fourfold assembly includes lay followers, but the monastic order is the usual sense)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Refuge_in_Buddhism",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'right faith, right knowledge, right conduct': the Jain Ratnatraya (Tattvartha Sutra 1.1)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ratnatraya",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'gentleness, thrift, not pushing ahead': Laozi's three precious things, Daodejing 67 (Legge 'gentleness ... economy ... shrinking from taking precedence of others')",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'goodness, wisdom and courage': Analects 14.30 (Legge 'The way of the superior man is threefold ... Virtuous ... wise ... bold')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XIV",
+     "note": ""
+    }
+   ]
+  },
+  "32384a84c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: 'wandering in the Kosala country', he 'entered a town of the Kalama people called Kesaputta'; teachers who 'expound and explain only their own doctrines' and revile others'; the Kalamas' doubt",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.soma.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Kosala a kingdom of northern India where he taught; about 2,500 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Buddha",
+     "note": ""
+    },
+    {
+     "claim": "Key and context: not to go by repeated hearing, tradition, rumor, 'what is in a scripture', 'another's seeming ability', 'The monk is our teacher'; abandon what they know to be 'censured by the wise' and to 'lead to harm and ill', take up what leads to 'benefit and happiness'",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.soma.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'ways of the ancients': Analects 7.1 ('believing in and loving the ancients'); contradicted by the sutta's 'nor upon tradition'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4094/pg4094-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'trust the Vedas': the Brahmins' sacred scriptures, transmitted orally by priestly lineages; contradicted by 'nor upon what is in a scripture'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vedas",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'hold no view at all': Sanjaya Belatthaputta, DN 2 ('I don't think so. I don't think in that way. I don't think otherwise...')",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html",
+     "note": ""
+    }
+   ]
+  },
+  "0518cbbc0e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quotation 'In the past, as today, what I describe is suffering and the cessation of suffering.' MN 22 (Sujato, mn22:37.5), verbatim",
+     "result": "ok",
+     "source": "https://suttacentral.net/api/bilarasuttas/mn22/sujato?lang=en",
+     "note": ""
+    },
+    {
+     "claim": "Context: said just after some ascetics and brahmins called him one who advocates 'the annihilation, eradication, and nonexistence of an existing being' (mn22:37.2)",
+     "result": "ok",
+     "source": "https://suttacentral.net/api/bilarasuttas/mn22/sujato?lang=en",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Mahavira, Confucius, Laozi: the line is the Buddha's; Mahavira's way of non-violence and self-mortification",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Buddha",
+     "note": ""
+    },
+    {
+     "claim": "Stem: about 2,500 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Buddha",
+     "note": ""
+    }
+   ]
+  },
+  "c202b7bc4e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Dhammapada 170, ch. XIII 'The World' (Muller): 'Look upon the world as a bubble, look upon it as a mirage' (verbatim); context continuation 'the king of death does not see him who thus looks down upon the world' (verbatim)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2017/2017-h/2017-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'A violent wind does not last for a whole morning; a sudden rain does not last for the whole day.': Daodejing 23 (Legge, verbatim)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'It passes on just like this, not ceasing day or night!': Analects 9.16, said standing by a stream (Legge, verbatim)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/4094/pg4094-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'Time is like a river made up of the events which happen, and a violent stream.': Marcus Aurelius, Meditations 4.43 (Long, verbatim)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/15877/pg15877-images.html",
+     "note": ""
+    }
+   ]
+  },
+  "6666102675": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: nirvana reached by 'the remainderless fading away and cessation of craving', 'liberation from samsara'; attainable during life",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nirvana_(Buddhism)",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'This is the last birth. There is now no further becoming.' (SN 56.11)",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'burning away old karma by fasting and self-denial': the Jains (karma shed 'through austerities'; Mahavira 'advocated rigorous self-mortification ... to eradicate karma')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Karma_in_Jainism",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'waiting out a fixed round of births': Makkhali Gosala, DN 2 ('no shortening or lengthening'; the ball of string that 'comes to its end simply by unwinding')",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong 'sacrifices that raise a person to the gods' heaven': the Vedic yajna, oblations into the sacred fire by Brahmin priests, which 'elevates the yajamana to heavenly realms' (Shatapatha Brahmana)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yajna",
+     "note": ""
+    },
+    {
+     "claim": "Stem: rebirth held by many teachers of his India (the shramanas and the Upanishads); about 2,500 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Buddha",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 11 checked on the primary texts (SN 56.11, MN 22, MN 56, AN 3.65, AN 6.55, AN 6.63, DN 2 on Access to Insight and SuttaCentral; Dhammapada in Muller and Buddharakkhita; Samyukta Agama 389 in Chinese and Patton's English; Legge's Analects, Mencius and Daodejing; Long's Marcus Aurelius; Murray's Iliad) and Grokipedia. One minor stem error (0aeb115a58: the four doctor's steps are the modern prognosis version, not SA 389's). WebSearch's allowance ran out partway; every source was read with WebFetch on a direct URL."
+}

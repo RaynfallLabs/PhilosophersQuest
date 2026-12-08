@@ -1,0 +1,92 @@
+{
+ "unit": "zhuangzi-and-the-daoist-way",
+ "questions": {
+  "dd60c8f8f7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Xunzi and Mozi, practical arguers in essays, are weak beside a dream of a butterfly; only Laozi is truly live.",
+     "fix": "Swap Mozi for Liezi, the other Daoist teacher whose book is full of dream tales (chinese-teaching-tales already names the Liezi); record a source for its dream stories in facts.md first."
+    }
+   ]
+  },
+  "b6930a9bc0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c207ee4570": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem gives the answer away: a good cook dulls his knife because he cuts and an ordinary one because he hacks, so the master's secret must be a third way that neither cuts nor hacks, and only 'guided the blade through the natural openings' is that. 'One swift and heavy blow' is hacking and falls to the stem, and 'thousands of oxen' undercuts 'only young oxen'.",
+     "fix": "Move the cut-and-hack ladder to the context. Stem: 'Cook Ding carved up an ox for Lord Wenhui so smoothly that every stroke kept time like a dance. His knife had cut up thousands of oxen in nineteen years and was still as sharp as new. How, by his own account, had he kept it so sharp?' Choices of one shape: 'He let the blade find the open spaces at the joints' / 'He sharpened the edge on a whetstone after every ox' / 'He chopped only through the thinnest bones' / 'He rubbed the blade with oil each night to keep its edge'."
+    }
+   ]
+  },
+  "d89f835967": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer is matched from the stem's own words: the tortoise would rather be alive, and the tree is the only choice described by its lesson ('lived long because its wood was useless'), while the other three are described by plot alone. A player who has never met the useless tree matches 'alive' with 'lived long'.",
+     "fix": "Describe all four tales by plot alone, with no moral: 'The huge sacred tree that every carpenter passed by' / 'The frog who boasted of his well to a turtle of the sea' / 'The man who dreamed he was a butterfly' / 'The keeper who changed his monkeys' ration of chestnuts'. The player must then know what the tree's tale teaches."
+    }
+   ]
+  },
+  "38f8e1bf81": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c7c8831181": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T4 already asks Laozi's wu wei the other way round ('What did he mean by wu wei?' keyed 'Effortless action that flows with the moment, never forcing'), and this stem's 'never forcing' echoes that key. A core fact asked in a new form is allowed; the shared phrase makes it read as the history question reversed.",
+     "fix": "'... in step with the way of things and without strain. What was it?'"
+    }
+   ]
+  },
+  "145ecdd1c6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer is the only choice that names a real, specific group of chapters ('known as the Inner Chapters'); 'Only the last' is a weak oddity, and 'All thirty-three' falls to the stem's own story of Guo Xiang cutting the book down. A player who knows nothing picks the specific, middle choice.",
+     "fix": "Make all four choices the book's real divisions (F9): 'The first seven, known as the Inner Chapters' / 'The next fifteen, known as the Outer Chapters' / 'The last eleven, known as the Miscellaneous Chapters' / 'All thirty-three, as Guo Xiang arranged them'."
+    }
+   ]
+  },
+  "77cc0357bf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "688fa0551d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3cab6ff0cb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's 'argued without end' is the answer's 'no debate could settle it' said in advance; and the two side-taking choices ('The Confucians were right ...', 'The Mohists were right ...') are mirror images that cancel each other, leaving only the answer and the Later Mohists' view live.",
+     "fix": "Stem: '... when the followers of Confucius and the followers of Mozi argued over what was right and what was wrong.' Replace the Mohist-side mirror with another thinker's real verdict on the schools, e.g. Han Feizi's: 'The ruler's law, not the scholars' books, should be the people's only teaching' (Han Feizi 49.13, as recorded in mozi-and-han-feizi F27; add it to facts.md). Keep Mencius's side and the Later Mohists' view."
+    }
+   ]
+  },
+  "764ba70902": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strands: words 3, ideas 4, lives 3, how 1. The scope is covered: the butterfly, the happy fish, Cook Ding, the useless tree, his wife's death, the tortoise, wu wei and Huizi; tales from the Outer Chapters are told as 'a story in his book', which fits 145ecdd1c6's honest answer. Zhuangzi (dd60c8f8f7), Huizi (b6930a9bc0) and Laozi (77cc0357bf) are each keyed once, and Zhuangzi is placed in his age and state with the link to his refusal of office (d89f835967) and to the schools' quarrels (3cab6ff0cb). The Mohists' charge against costly funerals, mozi-and-han-feizi's key (6e676a89ee), is a wrong choice twice here (38f8e1bf81, 3cab6ff0cb); the fix to 3cab6ff0cb removes the repeat. The frog in the well (chinese-teaching-tales) appears once, as a wrong choice, as that unit's not_here allows; the butterfly is asked once in the bank."
+}

@@ -1,0 +1,103 @@
+{
+ "unit": "sun-tzu-and-the-art-of-war",
+ "questions": {
+  "7f55f31e6f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The line is about battles and the enemy, and Confucius is the one choice with no tie to war (Laozi's book on knowing oneself and Mozi's defence of cities keep those two live), so a player who knows only that Sun Tzu wrote on war needs little else.",
+     "fix": "Swap Confucius for Han Feizi, who wrote that a state relies on its soldiers (mozi-and-han-feizi F28), or for Sun Bin, whose own book on war 1251f27097 teaches."
+    }
+   ]
+  },
+  "d04e4d3172": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The answer is the only line of method among three moral warnings about war, and by far the shortest; 'the Spring and Autumn' in Mencius's line is never explained to a 6th grader.",
+     "fix": "Swap Mencius 7B2 for a line of method by another thinker, recorded first from Legge, e.g. Mencius 2B1: 'Opportunities of time vouchsafed by Heaven are not equal to advantages of situation afforded by the Earth, and advantages of situation afforded by the Earth are not equal to the union arising from the accord of Men.'"
+    }
+   ]
+  },
+  "5e4162168a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "458705a236": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Only the answer is a lesson about war, so a player who knows Sun Tzu was a general can pick it without knowing the water line; and two of its wrong choices (Laozi 8, keyed by laozi-the-old-master, and Analects 6.21) are the choices of that unit's water question again.",
+     "fix": "Swap Analects 6.21 for another thinker's water lesson about war or rule, recorded first from Legge, e.g. Laozi 78 (water is soft and weak, yet nothing surpasses it 'for attacking things that are firm and strong'), in plain words: 'The soft and weak overcome the hard and strong, as water wears down stone.'"
+    }
+   ]
+  },
+  "42ca2a34c5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A 6th grader who knows nothing of Sun Tzu picks spies by modern common sense: spirits read in oracle bones look like superstition, old books cannot tell what an enemy plans now, and 'without going out of one's door' cannot find out anything about an enemy. The answer is also the only choice that names the enemy ('who find out the enemy's plans'), the stem's own subject.",
+     "fix": "Use the sources Sun Tzu himself ruled out (XIII.5, F17), all parallel: 'From spies, men sent among the enemy' / 'From the spirits, read in cracked oracle bones' / 'From long experience of earlier battles' / 'From the old books and ways of the ancients'. (Avoid 'calculation': chapter 1 praises the reckoning in the temple before a battle.)"
+    }
+   ]
+  },
+  "b6faf304ec": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3d0429149c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Urged rulers to govern by goodness and right ritual' hands Confucius to anyone who knows the T1 fact, so the question never tests what it is for: that Sun Tzu and Confucius lived at the same time. It is also confucius-teachings's key turned round (Confucius's cure for his troubled age: bringing back the rites of early Zhou).",
+     "fix": "Drop the ritual clue and test the age: 'Tradition makes Sun Tzu a man of Qi who served the king of Wu in the late 500s BC, about 2,500 years ago, when China's states were often at war, and he answered that age with a book on winning wars. Which other teacher of China was, by tradition, alive and teaching in the same years?' Choices: Confucius, Mencius, Zhuangzi, Han Feizi (all later but Confucius)."
+    }
+   ]
+  },
+  "1251f27097": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Sun Bin, a general of the state of Qi': by Shiji 65 the king of Qi offered him the command and he declined it, serving the general Tian Ji as military adviser (fact-checker: uncertain).",
+     "fix": "'Sun Bin, a military strategist of the state of Qi, ...'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices fall to the stem's own words: finding a copy of a book cannot show that its author never lived, and a tomb 'more than 2,100 years old' cannot hold the handwriting of a man of about 2,500 years ago (the age 3d0429149c gives). Only 'Sun Bin, not Sun Tzu, wrote The Art of War' stays live.",
+     "fix": "Replace them with real misreadings: 'That the old Art of War was very different from the book read today' (F21: the texts match very closely) and 'That The Art of War was first written in the Han age, when the tomb was made' (the slips are a Han copy of an older book: F6, F21)."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The second sentence opens on a date ('In 1972 workers ...').",
+     "fix": "'Workers digging near Linyi, in Shandong, in 1972 opened a tomb ...'"
+    }
+   ]
+  },
+  "02dd74dbb2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer is the only line about soldiers; the three wrong lines are about princes and ministers, a sage and a ruler. A player who knows only that Sun Tzu wrote on war picks it without knowing the line.",
+     "fix": "Give at least one wrong choice a line on leading men to war: swap Laozi 66 for Analects 13.29 (Legge, F25): 'Let a good man teach the people seven years, and they may then likewise be employed in war.' Keep Mencius 4B3 and Analects 13.6."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 3, ideas 3, lives 2, how 1. The scope is covered: the tradition and the doubt, the thirteen chapters, the three famous lines, water, the palace drill (a fine lives question, told without gore), the Yinqueshan slips and Sun Bin. Sun Tzu is keyed once (7f55f31e6f). One pattern runs through the unit: every Sun Tzu line and lesson is about war, so wherever the wrong choices are the sages' lines on other subjects, the war subject alone picks the answer (02dd74dbb2 medium; 7f55f31e6f, d04e4d3172 and 458705a236 low). Draw wrong choices from the other teachers' real words on war, soldiers and generals (F25 13.29 and 13.30, F26 ch. 31, F27 7B2, 7B4 and 4B3, Mencius 2B1 once recorded) or from the war writers in the fact sheet (Sun Bin, Wu Qi). The when-and-where question (3d0429149c) must place Sun Tzu by his age, not by Confucius's ritual. 42ca2a34c5 is a good idea for the grade (a general who would not ask the spirits) once its wrong choices are the sources Sun Tzu himself rejected."
+}

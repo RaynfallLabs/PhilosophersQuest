@@ -1,0 +1,114 @@
+{
+ "unit": "mencius-and-xunzi",
+ "questions": {
+  "545d0ae5e1": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "The warped wood / straightening board / steaming / blunt metal / whetstone sentence is Xunzi's, in ch. 23 'Human Nature Is Evil' (Xing e)", "result": "ok", "source": "https://zh.wikisource.org/wiki/荀子/性惡篇", "note": "Chinese confirmed: 故枸木必將待檃栝、烝、矯然後直，鈍金必將待礱、厲然後利. The English is a faithful rendering of the Watson translation (Sources of Chinese Tradition, 1999, vol. 1, p. 179-180); I could not open the Columbia PDF's text to match it word for word, but the Chinese supports every element (press-frame, steaming, bending, grindstone, whetting). Small wording differences between translations are allowed."},
+    {"claim": "Chapter title 'Human Nature Is Evil'", "result": "ok", "source": "https://plato.stanford.edu/entries/xunzi/", "note": "SEP: 'Human Nature is Evil' (Xing'e 性惡); Wikipedia lists 'Human Nature Is Bad'; both standard."},
+    {"claim": "Context: people are born with a fondness for profit and become good through teachers and ritual", "result": "ok", "source": "https://en.wikiquote.org/wiki/Xun_Zi", "note": "Sources vol. 1 p. 179-180: 'Now it is human nature to be born with a fondness for profit'; 'one must be transformed by the example of a teacher' and guided by ritual and rightness. Chinese 今人之性，生而有好利焉 confirmed on zh.wikisource."},
+    {"claim": "Wrong choice Mencius: held goodness grows from within, did not write this", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": ""},
+    {"claim": "Wrong choice Han Feizi: Xunzi's student; did not write this sentence", "result": "ok", "source": "https://zh.wikisource.org/wiki/韓非子/顯學", "note": "Han Feizi ch. 50 (Xian xue) does use the press-frame (隱栝) with self-straight arrows and self-round wood, but has no steaming, blunt metal or whetstone, and his point is government by law, not how people become good. The quoted words are Xunzi's alone. Low risk, no change needed."},
+    {"claim": "Context: Han Feizi was Xunzi's own student", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷063", "note": "Shiji 63: 與李斯俱事荀卿."},
+    {"claim": "Wrong choice Mozi, who taught care for all alike", "result": "ok", "source": "https://grokipedia.com/page/Mozi", "note": "Impartial care (jian ai); not the source of this line."}
+   ]
+  },
+  "c16c457bbb": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Gaozi likened human nature to water that flows east or west as a passage is opened, indifferent to good and evil (Mencius 6A2)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Legge: 'Man's nature is like water whirling round in a corner' ... 'Man's nature is indifferent to good and evil, just as the water is indifferent to the east and west.'"},
+    {"claim": "Quotation: 'The tendency of man's nature to good is like the tendency of water to flow downwards.' is Mencius's reply", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Exact in Legge 6A2."},
+    {"claim": "Context: force can make water leap (striking it), as force turns a person aside", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Legge: 'by striking water and causing it to leap up, you may make it go over your forehead'."},
+    {"claim": "Wrong choice Laozi; context: Laozi's water is about the highest excellence that benefits all and does not strive", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Tao Teh King ch. 8 (Legge): 'The highest excellence is like (that of) water', benefiting all things without striving. Laozi did not answer Gaozi."},
+    {"claim": "Wrong choice Xunzi (held human nature evil); wrong choice Zhuangzi", "result": "ok", "source": "https://zh.wikisource.org/wiki/荀子/性惡篇", "note": "Neither is the speaker in Mencius 6A2."}
+   ]
+  },
+  "884ae0f2d4": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Mencius 2A6: anyone who suddenly sees a child about to fall into a well feels alarm and distress", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03", "note": "Legge: 'if men suddenly see a child about to fall into a well, they will without exception experience a feeling of alarm and distress.'"},
+    {"claim": "Key: because no human heart can bear to see others suffer; context quote 'all men have a mind which cannot bear to see the sufferings of others'", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03", "note": "Exact in Legge 2A6."},
+    {"claim": "Wrong choices: the parents' favour and the neighbours' praise are motives Mencius himself ruled out", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03", "note": "Legge: 'not as a ground on which they may gain the favour of the child's parents, nor as a ground on which they may seek the praise of their neighbours and friends'."},
+    {"claim": "Wrong choice: taught as a child to protect the weak (not Mencius's account)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03", "note": "Mencius calls the feeling inborn, like the four limbs."},
+    {"claim": "Context: the sprout of humaneness everyone is born with", "result": "ok", "source": "https://plato.stanford.edu/entries/mencius/", "note": "Commiseration is the 'principle' (duan, sprout) of benevolence (Legge 2A6)."},
+    {"claim": "Context: 'Xunzi would have answered that kindness is taught by teachers and ritual'", "result": "ok", "source": "https://en.wikiquote.org/wiki/Xun_Zi", "note": "Fair to Xunzi's thesis (goodness from conscious activity, teachers and ritual), but Xunzi never addresses the child at the well and elsewhere (ch. 19) grants that creatures with blood and breath love their own kind. Optional softening: 'Xunzi held that goodness is learned from teachers and ritual.'"}
+   ]
+  },
+  "b7fc59402b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Four sprouts, born with them as with four limbs (Mencius 2A6)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03", "note": "Legge: 'Men have these four principles just as they have their four limbs.'"},
+    {"claim": "Key: the sense of right and wrong (approving and disapproving) is the sprout of wisdom", "result": "ok", "source": "https://plato.stanford.edu/entries/mencius/", "note": "Legge: 'The feeling of approving and disapproving is the principle of knowledge' (zhi 智); SEP and Grokipedia render zhi as wisdom."},
+    {"claim": "Wrong choices: humaneness (from compassion), righteousness (from shame), propriety (from courtesy / modesty and complaisance)", "result": "ok", "source": "https://grokipedia.com/page/Mencius", "note": "Grokipedia table: compassion-benevolence (ren), shame and disdain-righteousness (yi), deference and respect-propriety (li), approval and disapproval-wisdom (zhi). Legge: 'The feeling of modesty and complaisance is the principle of propriety.'"},
+    {"claim": "Context: like a fire just catching or a spring just breaking through", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03", "note": "Legge: 'like that of fire which has begun to burn, or that of a spring which has begun to find vent.'"}
+   ]
+  },
+  "79aec508ee": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Ox (Niu) Mountain: trees once beautiful, cut by axes, new shoots eaten by cattle and goats, slopes bare (Mencius 6A8)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Legge: 'The trees of the Niu mountain were once beautiful'; 'hewn down with axes and bills'; 'then came the cattle and goats and browsed upon them.'"},
+    {"claim": "Key: the bare mountain stands for a person who has lost the goodness he was born with", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Legge: 'shall it be said that the mind of any man was without benevolence and righteousness?'"},
+    {"claim": "Context: people think the mountain was never wooded, and think the wicked man never had goodness; with nourishment it grows again", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Legge: 'they think it was never finely wooded'; 'they think that it never had those powers which I assert'; 'if it receive its proper nourishment, there is nothing which will not grow.'"},
+    {"claim": "Wrong choice: a land stripped by profit-seeking rulers (not the meaning of the passage)", "result": "ok", "source": "https://grokipedia.com/page/Mencius", "note": "The passage is about the human mind, not a political land. Nobody's own idea; the judge already marked it low."},
+    {"claim": "Wrong choice and context: Laozi taught that rules and ceremonies came after the Way was lost", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Ch. 38 (Legge): 'When the Tao was lost, its attributes appeared' ... 'when righteousness was lost, the proprieties appeared.'"},
+    {"claim": "Wrong choice and context: the Buddha taught all made things pass away", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/2017/pg2017-images.html", "note": "Dhammapada 277 (Muller, ch. XX 'The Way'): 'All created things perish'."}
+   ]
+  },
+  "eb5baea8a0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'Human nature is evil: its goodness derives from conscious activity.' is Xunzi's, the opening of ch. 23", "result": "ok", "source": "https://en.wikiquote.org/wiki/Xun_Zi", "note": "Wikiquote (Sources of Chinese Tradition, 1999, vol. 1, pp. 179-180): 'Human nature is evil; its goodness derives from conscious activity.' Chinese opening 人之性惡，其善者偽也 confirmed on zh.wikisource. Colon vs semicolon is immaterial."},
+    {"claim": "Context: the chapter names Mencius and argues he is wrong", "result": "ok", "source": "https://zh.wikisource.org/wiki/荀子/性惡篇", "note": "孟子曰：「今之學者，其性善。」 ... 曰：是不然; also 孟子曰：「人之性善。」 Wikipedia: the chapter argues Mencius's view is wrong."},
+    {"claim": "Context: goodness made by effort as a potter makes a pot", "result": "ok", "source": "https://zh.wikisource.org/wiki/荀子/性惡篇", "note": "故陶人埏埴而爲器 (the potter shapes clay into a vessel by artifice)."},
+    {"claim": "Wrong choice 'Man's nature is neither good nor bad.' is Gaozi's, reported in Mencius 6A6", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Legge: Gongduzi reports 'The philosopher Gao says, \"Man's nature is neither good nor bad.\"' The context's 'Gaozi held' fits a reported view."},
+    {"claim": "Wrong choice 'By nature, men are nearly alike; by practice, they get to be wide apart.' is Confucius, Analects 17.2", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html", "note": "Exact in Legge, Book XVII (Yang Ho), ch. 2."},
+    {"claim": "Wrong choice 'Benevolence, righteousness, propriety, and knowledge are not infused into us from without.' is Mencius 6A6", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11", "note": "Exact in Legge."}
+   ]
+  },
+  "0dbba45c77": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Mencius travelled from court to court about 2,300 years ago, in the Warring States age, urging kindly rule", "result": "ok", "source": "https://plato.stanford.edu/entries/mencius/", "note": "c. 372-289 BC (Grokipedia); courts of Liang and Qi in the 320s-310s BC, about 2,340 years ago; SEP: urged rulers to govern through benevolence."},
+    {"claim": "Sima Qian: the kings, busy with alliances and conquest, thought his talk of the ancient sage kings far from affairs", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷074", "note": "Shiji 74: 宣王不能用 ... 梁惠王 ... 見以為迂遠而闊於事情; the world 務於合從連衡，以攻伐為賢; Meng Ke 述唐、虞、三代之德."},
+    {"claim": "Key: he withdrew and with his students wrote down his teaching in a book", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷074", "note": "退而與萬章之徒序詩書 ... 作孟子七篇. Context's 'many scholars think his students put the book together' matches SEP and Grokipedia."},
+    {"claim": "Wrong choice: Laozi left his book with the gatekeeper at a pass (tradition)", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷063", "note": "Shiji 63: 至關，關令尹喜 ... 著書上下篇; context says 'by tradition'. Not Mencius."},
+    {"claim": "Wrong choice: trained followers to defend small states (Mozi's followers)", "result": "ok", "source": "https://grokipedia.com/page/Mozi", "note": "Mohists as defensive specialists; not Mencius."},
+    {"claim": "Wrong choice: went to Chu as a town magistrate (Xunzi at Lanling)", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷074", "note": "春申君以為蘭陵令 is Xunzi; Mencius held no such post (his office was a minister's rank in Qi)."}
+   ]
+  },
+  "b02fcfc5b1": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Mencius from Zou, a small state near Lu, Confucius's homeland", "result": "ok", "source": "https://grokipedia.com/page/Mencius", "note": "Grokipedia: Zou 'near the cultural center of Lu'; Shiji 74: 孟軻，騶人也."},
+    {"claim": "Later honoured as the Second Sage, after Confucius", "result": "ok", "source": "https://grokipedia.com/page/Mencius", "note": ""},
+    {"claim": "Key: by Sima Qian, he learned from the students (disciples) of Zisi, Confucius's grandson", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷074", "note": "受業子思之門人. SEP's 'said to have studied under Zisi' is a different tradition, but the stem says 'by Sima Qian's account' and no choice says 'Zisi himself'."},
+    {"claim": "Wrong choices: Confucius himself (died c. 479 BC, about a century before Mencius's birth c. 372); Xunzi (born c. 310, about sixty years later); Laozi", "result": "ok", "source": "https://grokipedia.com/page/Confucius", "note": "479 to 372 is about 107 years; 372 to 310 about 62 years (Grokipedia Xunzi c. 310 BC)."},
+    {"claim": "Context: by Sima Qian's story Confucius went to Laozi to ask about the ceremonies", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷063", "note": "孔子適周，將問禮於老子; Laozi was 周守藏室之史 (keeper of archives), matching the wrong choice's wording."}
+   ]
+  },
+  "618a1b6514": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Xunzi of Zhao taught in Qi and three times held the place of honour (libationer) at the Jixia Academy", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷074", "note": "Shiji 74: 荀卿，趙人 ... 最為老師 ... 三為祭酒. Wikipedia: sacrificing wine three times was 'reserved for the most respected scholar' and suggests he headed the Jixia Academy."},
+    {"claim": "Later taught in Chu (Lanling)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Xunzi_(philosopher)", "note": "Magistrate of Lanling from 240 BC; after Chunshen's death (238) he stayed in Lanling for the rest of his life; Grokipedia: kept teaching after 238."},
+    {"claim": "Key: Han Feizi and Li Si were his students; Han Feizi wrote on strict law; Li Si became chief minister (chancellor) of Qin", "result": "ok", "source": "https://plato.stanford.edu/entries/xunzi/", "note": "SEP names Han Fei and Li Si among his former students; Shiji 63: 與李斯俱事荀卿; Shiji 74: 李斯嘗為弟子，已而相秦. Wikipedia (Li Si): Chancellor of Qin."},
+    {"claim": "Both built on his view that people must be shaped from outside", "result": "ok", "source": "https://grokipedia.com/page/Xunzi_(philosopher)", "note": "Grokipedia: Han Feizi drew on Xunzi's view that humans need shaping; Li Si put Legalist policies to work."},
+    {"claim": "Wrong choices: Mencius and Gaozi; Zhuangzi and Huizi; Mozi and Gongshu Ban (none Xunzi's students)", "result": "ok", "source": "https://grokipedia.com/page/Zhuang_Zhou", "note": "All lived before or alongside Mencius; none studied with Xunzi."},
+    {"claim": "Context: Han Feizi a prince of Han; Li Si chancellor of Qin, which united China in 221 BC", "result": "ok", "source": "https://zh.wikisource.org/wiki/史記/卷063", "note": "韓非者，韓之諸公子也. Li Si was Tingwei (chief of justice) at unification and chancellor later (Wikipedia's dates are inconsistent); 'as chancellor of Qin ... put such ideas to work' is a fair simplification."},
+    {"claim": "Context: later Confucians ranked Mencius above Xunzi and held the Li Si tie against him", "result": "ok", "source": "https://en.wikipedia.org/wiki/Xunzi_(philosopher)", "note": "Wikipedia: the association with Li Si 'would later tarnish his reputation'; Mencius 'gradually upended Xunzi' under Neo-Confucianism."}
+   ]
+  },
+  "be613bd2a6": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Mencius accepted the saying that all men may be Yaos and Shuns (6B2)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter12", "note": "Legge: \"It is said, 'All men may be Yaos and Shuns;'-- is it so?\" Mencius: \"It is.\""},
+    {"claim": "Xunzi quotes 'The man in the street can become a Yu' (ch. 23) as a saying and accepts it", "result": "ok", "source": "https://en.wikipedia.org/wiki/Xunzi_(book)", "note": "Watson: 'The man in the street can become a Yu.' Chinese 「塗之人可以爲禹」，曷謂也 confirmed on zh.wikisource. The two sayings name different sage kings (Yao and Shun; Yu); 'an old saying' is a fair simplification and the context gives both forms."},
+    {"claim": "Key: by long study and good deeds piled up without stopping; context quote 'accumulating good acts without stop'", "result": "ok", "source": "https://zh.wikisource.org/wiki/荀子/性惡篇", "note": "伏術爲學，專心一志，思索孰察，加日縣久，積善而不息，則通於神明. The English matches the Watson rendering given in the fact sheet (Sources p. 182); the Chinese confirms the sense."},
+    {"claim": "Wrong choice: tending inborn good feelings until they grow (Mencius's way, not Xunzi's)", "result": "ok", "source": "https://plato.stanford.edu/entries/xunzi/", "note": "SEP: the two agreed all can become good but differed on how; Xunzi relies on external models such as ritual."},
+    {"claim": "Wrong choice and context: Laozi praised giving up learning for plain ways", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/216/pg216-images.html", "note": "Ch. 20: 'When we renounce learning we have no troubles'; ch. 19: 'simple views, and courses plain and true'."},
+    {"claim": "Wrong choice and context: Mozi taught caring for all alike", "result": "ok", "source": "https://grokipedia.com/page/Mozi", "note": ""}
+   ]
+  }
+ },
+ "unit_notes": "All ten questions check out. WebSearch was unavailable (its allowance ran out), so every check used WebFetch on direct URLs: Legge's Mencius and Analects, Legge's Tao Teh King and Muller's Dhammapada (Gutenberg), the Chinese of Xunzi ch. 23, Shiji 63 and 74 and Han Feizi ch. 50 (zh.wikisource), Grokipedia, SEP, IEP and Wikipedia. The Columbia PDF of Watson's Xunzi ch. 23 could not be read as text, so two English renderings in Watson's words (the warped wood and whetstone, 545d0ae5e1; 'accumulating good acts without stop', be613bd2a6) were checked against the Chinese and Wikiquote's Sources citations, not word for word against Watson. The Chinese supports both. ctext.org refuses automated access. Optional wording points only: the counterfactual 'Xunzi would have answered' in 884ae0f2d4's context, and Han Feizi's own press-frame image (ch. 50) next to the Han Feizi wrong choice in 545d0ae5e1 (no change needed: the steaming, blunt metal and whetstone are Xunzi's alone)."
+}

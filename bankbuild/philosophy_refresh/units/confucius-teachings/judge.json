@@ -1,0 +1,117 @@
+{
+ "unit": "confucius-teachings",
+ "questions": {
+  "721e3b4209": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The choice set (Laozi, Mozi, Confucius, Han Feizi) is the very quartet of confucius-teacher-of-lu's 4.19 question, also keyed Confucius, and close to the Golden Rule unit's (Laozi, Confucius, Zhuangzi, Han Feizi). A player who meets the same four names with the same key learns the pattern, not the line.",
+     "fix": "Swap one name, e.g. Han Feizi for Yang Zhu (never Mencius or Xunzi, who drew the same contrast of right and gain)."
+    }
+   ]
+  },
+  "bfb512d0ce": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Legge's 'and uniformity sought to be given them by the rules of propriety' is hard going for a 6th grader beside the plainer wrong-choice lines; and the stem says four thinkers 'spoke', though the Book of Lord Shang is a book of Shang Yang's school.",
+     "fix": "If a plainer rendering can be traced to a named translation (F23 records Grokipedia's 'Lead them with virtue and regulate them by ritual, and they will acquire a sense of shame'), use it; otherwise keep Legge. Stem: 'Four teachings of ancient China spoke about how a people should be ruled. Which line is Confucius's?'"
+    }
+   ]
+  },
+  "fd846c7c87": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'our old P'ang' is left unexplained in both the choice and the context.",
+     "fix": "Add to the context: 'Old Peng was a man of old whom Confucius admired; who he was is uncertain.'"
+    }
+   ]
+  },
+  "7132b65987": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c7f564bd80": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bb343fc989": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context makes 'so a ruler must truly act as a ruler and a father as a father' part of what Confucius explained in 13.3. Analects 13.3 says nothing of rulers and fathers (it ends on the gentleman's care that his words be correct); the ruler-and-father line is 12.11, to Duke Jing of Qi, the history bank's T4 key (fact-checker: error).",
+     "fix": "End the 13.3 summary at 'nothing can be carried on to success'; if the idea is kept, mark it as said elsewhere: 'and elsewhere he said a ruler must be a ruler and a father a father.'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two of the three wrong choices are Shang Yang's (heavy punishments; farming and war), and heavy punishments is also the Book of Lord Shang line among the choices of bfb512d0ce.",
+     "fix": "Replace one with Mozi's programme: 'Cutting costly music and burials, which bring the people no benefit' (F28)."
+    }
+   ]
+  },
+  "5fcea7fd5f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0d057fc650": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'the Odes' is never taught: a 6th grader does not know it is the old book of songs and poems, and the question turns on telling the Odes' lesson (fit to converse with) from the lesson of the rules of propriety.",
+     "fix": "'... whether he had learned the Odes, the old book of songs, and whether he had learned the rules of propriety.'"
+    }
+   ]
+  },
+  "3c54d9ccf1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The opening nearly repeats great-teachers-of-the-same-age's T1 stem ('Confucius lived while the power of China's old kings was fading and the lords of the land fought one another'), and its Yang Zhu choice ('not give a hair for the world') repeats that question's wrong choice. The key is a grade deeper (his cure, not that he kept working), so the question stands, but the player meets a familiar frame.",
+     "fix": "Lead with the Lu detail the T1 question lacks: 'In Confucius's state of Lu, about 2,500 years ago, three noble families ruled in place of the duke, and the head of one of them had the king's own dance of eight rows performed in his hall. Teachers of that troubled age and the next each offered a cure. What cure did Confucius offer?'"
+    }
+   ]
+  },
+  "dcc47e9524": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The stables at Confucius's house' is unsourced: the Analects says only 'the stable', and the commentators differ over whose it was (fact-checker: uncertain).",
+     "fix": "'The stables burned down one day while Confucius was away at the ruler's court. When he came back, what did he ask about the fire?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices make a revered teacher petty or vindictive ('How much the fire had cost him', 'Who had let the fire start, so that he could have him punished'); a player who knows only that Confucius was a great moral teacher strikes both, leaving people against horses.",
+     "fix": "Replace them with choices a Confucius-lover might believe: 'Whether the ancestral tablets and ritual vessels were saved, for the rites came first' and 'Whether the grooms had stayed at their posts, for each must do his duty'. Keep the horses choice and the key."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Tagged 'lives', but it is an anecdote showing ren at work, with no when, where or turning point.",
+     "fix": "Retag it 'ideas'; 3c54d9ccf1 and a9ebc4d0c2 carry the lives strand."
+    }
+   ]
+  },
+  "a9ebc4d0c2": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Eleven questions on different facts; Confucius is keyed by name once (721e3b4209). Strands: words 3, ideas 5, lives 3. The scope is covered: ren (12.1; the stable), li (3.4; 16.13), the junzi and the petty man (4.16; the junzi made a matter of character), governing by virtue (2.3), the rectification of names (13.3), 'I transmit' (7.1), the early Zhou, the Five Relationships. Two questions orbit one idea, his love of the early Zhou: fd846c7c87 keys his 7.1 line ('loving the ancients') and 3c54d9ccf1 keys his cure (bring back the early Zhou rites). They are different facts (a line and a programme), so both may stand, but neither context should restate the other's key. li is asked three times (7132b65987, c7f564bd80, 0d057fc650) on three different lessons. The history bank's keys (12.22 ren as caring for others, 12.11, the meaning of 7.1, the Five Relationships' ruler bond) are not copied; 7.1 is asked only in attribution form, as the overlap rule allows. No T1 key (15.39, 12.19, 4.18, 4.19, the Golden Rule, Lu) is re-asked. The Duke of Zhou appears only in contexts."
+}
