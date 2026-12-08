@@ -130,3 +130,26 @@ F34. (a) Descartes taken for a sceptic who doubted in order to stay doubting: he
 ## Overlap with the history bank (checked with bankbuild.philosophy_refresh.overlap)
 
 History asks six Descartes questions: T2 the cogito's meaning (stem names Descartes; key "That he was thinking, so he must exist"); T2 the fly legend (key "The graph and its x and y axes"); T3 La Géométrie (key "Cartesian coordinates"); T3 the three dreams of 1619; T4 The World held back after Galileo's condemnation; T5 Bacon's method against his (key "By doubting everything, then rebuilding from a few certainties"). This unit asks the core T1 attribution of "I think, therefore I am" the other way round (quote to thinker); the grid the other way round, as the lane note asks (what his idea joined); and the doubt through his own picture, the basket of apples, not as a near-copy of the T5 stem. It does not key the fly, the 1619 dreams or The World. Its other facts are not asked by history: the senses, the fireside dream, the opening line, the French Discourse and its readers, the Dutch years, the great book of the world, the father of modern philosophy, and the eyes-closed line.
+
+## Added in the revision (2026-12-07)
+
+F35. Aristotle on the senses' own objects. On the Soul II.6 (J. A. Smith): the special object of a sense is "that which cannot be perceived by any other sense than that one and in respect of which no error is possible"; "Each sense has one kind of object which it discerns, and never errs in reporting that what is before it is colour or sound (though it may err as to what it is that is coloured or where that is". In plain words: each sense can be trusted about its own kind of thing (the eyes about colour); mistakes come in judging what or where the thing is. (A real rival answer to the bent stick and the far-off tower.)
+   http://classics.mit.edu/Aristotle/soul.2.ii.html
+
+F36. QUOTATION (reported). Heraclitus, fragment 95 in Burnet's Early Greek Philosophy (DK B89): "The waking have one common world, but the sleeping turn aside each into a world of his own." Preserved by Plutarch, On Superstition 3 (Moralia 166c, Loeb, F. C. Babbitt): "Heracleitus says that people awake enjoy one world in common, but of those who are fallen asleep each roams about in a world of his own." In plain words: waking and sleep can be told apart, for the waking share one world. (The rival of Descartes's "no certain marks".)
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos ; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_superstitione*.html
+
+F37. QUOTATION. Montaigne's address To the Reader (1580), before the Essays, in W. C. Hazlitt's edition of Cotton's translation: "I have dedicated it to the particular commodity of my kinsfolk and friends, so that, having lost me (which they must do shortly), they may therein recover some traits of my conditions and humours, and by that means preserve more whole, and more life-like, the knowledge they had of me." (HyperEssays notes that Cotton's own 1685 edition left the address out and Hazlitt supplied it.) In plain words: he wrote his book for his family and friends, so that they would remember him.
+   https://www.gutenberg.org/cache/epub/3581/pg3581.html ; https://hyperessays.net/cotton/book/fm/chapter/1/
+
+F38. Galileo Galilei (15 February 1564 - 8 January 1642), born at Pisa, "improved the refracting telescope in 1609" and discovered "the four largest moons of Jupiter in January 1610" (Sidereus Nuncius, 1610). The telescope showed the Moon's "rugged surface inconsistent with prevailing Aristotelian notions of celestial perfection", and its mountains and the sunspots were "contradicting Aristotle's doctrine of perfect, unchanging heavens" (Grokipedia). Albert Einstein called him "the father of modern physics – indeed, of modern science altogether" (Grokipedia).
+   https://grokipedia.com/page/Galileo_Galilei
+
+F39. Niccolò Machiavelli (3 May 1469 - 21 June 1527), of Florence: "He has often been called the father of modern political philosophy and political science" (Wikipedia); Grokipedia: "a foundational thinker in political realism", putting "effectual truth" before ideals. The Prince, ch. 15 (W. K. Marriott): "it appears to me more appropriate to follow up the real truth of the matter than the imagination of it", for "how one lives is so far distant from how one ought to live". In plain words: he wrote of how rulers really act, not how they ought to.
+   https://grokipedia.com/page/Niccol%C3%B2_Machiavelli ; https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli ; https://www.gutenberg.org/files/1232/1232-h/1232-h.htm (ch. XV)
+
+F40. Algebra, in school terms: "variables are symbols, typically letters such as x or y, that represent unknown or unspecified numbers" (Grokipedia, Algebra, on elementary algebra). (Context only, for the grid question.)
+   https://grokipedia.com/page/Algebra
+
+F41. Pythagoras and music, told as a story: SEP (Huffman): "the stories of Pythagoras' discovery of these relationships are clearly false", and "The only early source to associate Pythagoras with the whole number ratios that govern the concords is Xenocrates". So F30's musical ratios are said of Pythagoras ("is said to"), not stated as his discovery.
+   https://plato.stanford.edu/entries/pythagoras/

@@ -1,0 +1,119 @@
+{
+ "unit": "platos-stories-of-love-and-the-soul",
+ "questions": {
+  "b38cc49470": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b494601f6d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The image half-explains itself: the stem calls one horse 'obedient' and the other 'hardly yielding to whip and spur', so the one who gives the orders reads as reason, and 'The body' is the weakest choice (nothing in the image makes the body a driver).",
+     "fix": "Optional: replace 'The body' with a choice taken from the Phaedrus myth itself that a student could mistake for the driver, sourced in the fact sheet (for example the soul's wings, which the sight of beauty makes grow again)."
+    }
+   ]
+  },
+  "3c3cd62ce5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Each guest at the dinner party ... made a speech in praise of Love' is a little loose: Alcibiades arrived late and praised Socrates instead, and Aristodemus did not report every guest's speech.",
+     "fix": "'The guests at the dinner party in Plato's Symposium took turns making speeches in praise of Love.'"
+    }
+   ]
+  },
+  "9405517173": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'her sacrifices ... had put off a plague' simplifies Jowett 201d, where the Athenians offered the sacrifices and she delayed the disease ten years.",
+     "fix": "'...and she, he said, had once put off a plague from Athens for ten years.'"
+    }
+   ]
+  },
+  "c3874a1353": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be read off the stem: every rung is named with 'beautiful' or 'beauty' (one beautiful body, all beautiful bodies, beautiful souls, beautiful laws, the beauty of knowledge), and 'Beauty itself' is the only choice that carries the word, so the top rung is the obvious end of the pattern. The Aristophanes choice ('The one person who is his lost other half') is also ruled out by the ladder itself, which starts from one person and climbs away from him.",
+     "fix": "Describe the rungs without the word beauty, e.g. 'love should climb as if on a ladder: from loving one person's looks, to loving all fine bodies, then good souls, good laws and ways of life, and knowledge'; and replace the Aristophanes choice with a summit another speaker really named, e.g. Pausanias's 'The heavenly Love, which loves the soul and not the body' (F7, F15; Symposium 180d-181c). Keep 'Beauty itself, which never grows or fades' as the key."
+    }
+   ]
+  },
+  "7045f1a6a6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The key, 'Wherefore love is of immortality.', is a fragment that opens on a connective and uses Jowett's 'is of', which a 6th grader cannot parse; it also stands out in register from the three plain, complete sentences beside it.",
+     "fix": "Key the clause before it in the same passage (Jowett 207a, F18): 'All men will necessarily desire immortality together with good.' The three wrong choices can stay."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem repeats 9405517173's identifying clue ('a wise woman from Mantinea'); the two questions read as one fact told twice.",
+     "fix": "'Socrates gave his speech in Plato's Symposium as the teaching of a wise woman. Which words were hers?'"
+    }
+   ]
+  },
+  "21b36136ef": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Tagged ideas, but it asks the frame of the story (how Er came back), not what the myth means; and 'led down by a prophetess holding a golden bough' is loose for Aeneid 6, where Aeneas plucks the bough and the Sibyl shows it to Charon.",
+     "fix": "Retag as lives or keep as a story fact, and tie it to the point in the stem: 'Plato ended his Republic, his book on justice, with the tale of Er, to show what becomes of just and unjust souls...'. Word the Aeneas choice 'He was led down by a prophetess, carrying a golden bough'."
+    }
+   ]
+  },
+  "5e403b3d27": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Length split: the key and the tyrant choice are long, 'The life of a lion' and 'The life of an eagle' are a third of their length.",
+     "fix": "'The life of a lion, strongest of beasts' / 'The life of an eagle, high above the earth'."
+    }
+   ]
+  },
+  "a214045319": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The setting the stem gives (souls about to be born again) fits only the key: a student who knows nothing can reason that souls drink something so they will not remember a life before this one. The wrong choices are gifts for the living, and 'It made their bodies impossible to wound' is out of place for souls who have no bodies yet, so it is not a live choice.",
+     "fix": "Replace the Styx choice with an effect that fits souls before birth, e.g. 'It let them remember everything they had seen' (the spring of Memory, Mnemosyne, that the gold grave tablets tell the dead to drink from, F32, already sourced). Keep forgetting as the key."
+    }
+   ]
+  },
+  "885ec5b26f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "064cc6d29a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key's 'train' echoes the quotation's 'practice', and it is the only choice that describes a lifelong practice.",
+     "fix": "'They loosen the soul from the body's pleasures, as death will free it'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Fails on one high (c3874a1353, the ladder's repeated 'beauty') and two mediums (7045f1a6a6, the archaic key; a214045319, the river's wrong choices). Coverage is good: the chariot (2), Aristophanes (1), Diotima (3), Er (3), the Phaedo (2); strands 3 words, 6 ideas, 2 lives. Diotima carries three of eleven questions and two of them (9405517173, 7045f1a6a6) open on the same Mantinea clue: vary the second. The when-and-where requirement is met by 885ec5b26f (Socrates's last day in Athens, about 2,400 years ago, tied to the Phaedo's subject); Plato himself is never placed in his age and city, which is acceptable since plato-the-athenian does that. No lane problem: the history bank's Symposium and Phaedo questions (Silenus, hemlock's numbness, the sacred ship) are not repeated, and the cave, the Forms and recollection stay with platos-cave-and-the-forms. 885ec5b26f's wrong choices touch two other units' setups (the Crito's escape, the Laches) without keying them; fine."
+}

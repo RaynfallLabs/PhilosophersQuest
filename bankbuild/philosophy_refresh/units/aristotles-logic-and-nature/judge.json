@@ -1,0 +1,99 @@
+{
+ "unit": "aristotles-logic-and-nature",
+ "questions": {
+  "b106432cbf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "503dbbedb8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem states as plain fact that 'The students there practised a kind of contest with words'; SEP says such an exchange 'appears to have been' practised, the main evidence being the Topics itself. The fact is also a specialist one for 6th grade, though the picture is easy to grasp.",
+     "fix": "'The students there seem to have practised a kind of contest with words, and his book the Topics ... was a guide for the players.'"
+    }
+   ]
+  },
+  "dc91858274": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3957dc3c9f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Non-contradiction is outside the scope's list, and Parmenides's 'It is, and it is impossible for it not to be' is very abstract for a 6th grader; the question is fair but at the top of the grade.",
+     "fix": "Optional: leave as is, or give the plain picture in the context (a door cannot be both open and shut at the same time), never in the stem, where it would restate the key."
+    }
+   ]
+  },
+  "0e5f28174c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem calls them causes, and the key is the only list with a maker and a reason, which is what the everyday word 'cause' means; a student who knows nothing asks who made the statue and why, and finds the sculptor in only one choice. The categories choice ('What it is, how big, what sort, and where it stands') does not sound like causes at all, so it is not live.",
+     "fix": "Give the wrong lists a maker or a doing too: e.g. 'Earth, water, air and fire, joined together by Love' (Empedocles's four roots and his moving force, F21) and the categories reworded to Aristotle's own action and affection, 'What it is, what it does, what is done to it, and where it stands' (Categories ch. 4, F18). Keep the qualities choice and the key."
+    }
+   ]
+  },
+  "ae3959bc29": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2fbf6e86f3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c4645c33bc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's 'a first mover that is not itself moved' is echoed only by the key's 'all other things move by being moved', so the shared root and the implied contrast point at it. The key also rests on 'final cause', a term the unit never teaches by that name (0e5f28174c says 'purpose'), and 'produces motion as being loved' is hard for a 6th grader to parse.",
+     "fix": "Reword the stem so it does not describe the mover as unmoved, and key a plainer line from the same chapter: 'In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?' with the key 'There is something which moves without being moved, being eternal, substance, and actuality.' (XII.7, Ross; F30). The three wrong lines can stay; teach 'as being loved' in the context."
+    }
+   ]
+  },
+  "f47c94c8ea": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Heraclitus's 'The way up and the way down is one and the same' is not about how heavy bodies fall, so it is the weakest of the four.",
+     "fix": "Optional: replace it with another real line about weight or falling by a thinker other than Aristotle, recorded in the fact sheet with its source."
+    }
+   ]
+  },
+  "6f4a3fb01d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'and then went his own way' plus the description of Plato's separate Forms tells the student to look for the opposite, which rules out the Plato choice (the soul remembering) at once.",
+     "fix": "Drop 'and then went his own way'; the twenty years under Plato already set up the link."
+    }
+   ]
+  },
+  "85f0d7ef11": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Restatement: the stem defines telos as a thing's 'end or goal', and the key is the only choice about fulfilling a goal ('grows to fulfil it'); the three rivals are about food, stuff and denial, so the definition alone hands over the key. Parmenides's 'It never truly does, since nothing ever comes to be' is also not a live choice for a 6th grader.",
+     "fix": "Take the definition out of the stem and teach the term in the key, and set a real rival of purpose against it: 'Teachers often explain one of Aristotle's ideas with an acorn and the oak it becomes. How does the acorn become an oak, by his account?' Key: 'It has in it the power to be an oak, and grows toward that end, its telos.' Replace the Parmenides choice with Empedocles's chance (Physics II.8, F21): 'Its parts come together by chance, and what fits survives.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Fails on one high (85f0d7ef11, telos defined in the stem) and two mediums (0e5f28174c, the four causes; c4645c33bc, the unmoved mover). The quotations all match the fact sheet, and the honest-mistakes voice is right (the falling weights told as what anyone sees in air and water). Scope: the syllogism, the Organon, the four causes, 'nature does nothing in vain', telos, the unmoved mover and the falling bodies are keyed; the categories appear only as a wrong choice and in a context, which is acceptable; non-contradiction (3957dc3c9f) and Aristotle's verdict on the first philosophers (ae3959bc29) are fair additions. Strands 4 words, 5 ideas, 2 lives. Both lives questions (503dbbedb8, 6f4a3fb01d) hang on the same life fact, his twenty years at Plato's Academy; it is the right fact for this unit, but one of the two could open on a different setting. The history bank's syllogism question (T5) is a different fact from b106432cbf's core attribution, which the overlap ruling allows; the heart and the brain stay with history."
+}

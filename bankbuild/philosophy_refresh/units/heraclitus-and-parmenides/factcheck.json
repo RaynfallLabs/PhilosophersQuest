@@ -1,0 +1,434 @@
+{
+ "unit": "heraclitus-and-parmenides",
+ "questions": {
+  "aa41774529": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "QUOTE: in Plato's Cratylus Socrates says Heraclitus taught 'that all things move and nothing remains still' and likened the universe to the current of a river, 'saying that you cannot step twice into the same stream'",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DCrat.%3Asection%3D402a",
+     "note": "Cratylus 402a (Fowler), Socrates speaking: 'Heracleitus says, you know, that all things move and nothing remains still, and he likens the universe to the current of a river, saying that you cannot step twice into the same stream.' Correctly told as Plato's report."
+    },
+    {
+     "claim": "KEY: Heraclitus",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/heraclitus/",
+     "note": "SEP: Plato's Cratylus gives 'all things pass and nothing stays' for Heraclitus."
+    },
+    {
+     "claim": "WRONG: Parmenides, Thales, Pythagoras",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Parmenides",
+     "note": "None is credited with the river or with 'all things move'; Parmenides taught the opposite."
+    },
+    {
+     "claim": "Context: Plato wrote more than a hundred years after Heraclitus, whose book is lost",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/heraclitus/",
+     "note": "Heraclitus active around 500 BCE; the Cratylus is a 4th-century dialogue; only fragments quoted by later writers survive."
+    },
+    {
+     "claim": "Context: 'in his own words, as later writers quoted them, ever-different waters flow on those who step into the same rivers, for everything is always changing'",
+     "result": "uncertain",
+     "source": "https://plato.stanford.edu/entries/heraclitus/",
+     "note": "The fragment (B12) is right: 'On those stepping into rivers staying the same other and other waters flow' (SEP). But the closing gloss 'for everything is always changing', set inside 'in his own words', re-imports Plato's reading into the fragment. SEP reads B12 as saying the river stays the same while its waters change ('some things stay the same only by changing'; 'Heraclitus believes in flux, but not as destructive of constancy'), and Grokipedia says the river 'persists as a structured entity' while its waters change. Fix: '...ever-different waters flow on those who step into the same rivers: the river stays while its waters are always changing.'"
+    },
+    {
+     "claim": "Context: Parmenides of Elea taught that nothing truly moves or changes; Thales said all things come from water",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Parmenides fr. 8: what is is 'immovable', change and motion 'names which mortals have given'. Aristotle Met. I.3 for Thales."
+    }
+   ]
+  },
+  "634f65e103": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Thales of Miletus on the Ionian coast asked what all things come from",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Met. I.3: 'Thales, the founder of this type of philosophy, says the principle is water.'"
+    },
+    {
+     "claim": "Heraclitus lived about 2,500 years ago in Ephesus, a neighbouring city on the same coast; his one book",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Heraclitus",
+     "note": "Grokipedia: 'fl. c. 500 BCE', 'a native of Ephesus, a prominent Ionian Greek city', 'a single treatise'. SEP: 'said to have written a single book'. Ephesus and Miletus were both of the Ionian league on the same coast (Grokipedia Ionia)."
+    },
+    {
+     "claim": "QUOTE KEY: this world 'was ever, is now, and ever shall be an ever-living Fire, with measures of it kindling, and measures going out'; made by no god or man",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Burnet fr. 20 (DK B30) verbatim; SEP: 'everliving fire, kindling in measures and being quenched in measures'."
+    },
+    {
+     "claim": "Context: Aristotle counted him among those who each named one first stuff",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Met. I.3: 'Hippasus of Metapontium and Heraclitus of Ephesus say this of fire'."
+    },
+    {
+     "claim": "WRONG: water, from which all things come and into which they return (Thales)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Thales's answer, not Heraclitus's."
+    },
+    {
+     "claim": "WRONG: earth, from which all things come and in which all things end (Xenophanes)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion",
+     "note": "Xenophanes fr. 27 (Burnet): 'All things come from the earth, and in earth all things end.' (Aristotle, Met. I.8, says no monist made earth the one element, but the context says only that Xenophanes 'named' earth, which fr. 27 supports.)"
+    },
+    {
+     "claim": "WRONG: light and night, two forms mixed in everything (Parmenides's way of mortals)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/parmenides/",
+     "note": "SEP: mortals pick out 'two forms, light and night'; Burnet fr. 9: 'everything is full at once of light and dark night'. Context rightly frames it as the world as mortals see it."
+    }
+   ]
+  },
+  "59f65cf3a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "QUOTE: 'War is the father of all and the king of all.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Burnet fr. 44 (DK B53) verbatim; SEP: 'War is father of all and king of all'."
+    },
+    {
+     "claim": "KEY: out of the struggle of opposites all things come to be",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/heraclitus/",
+     "note": "B80 (SEP): 'war is common, strife is justice, and all things happen according to strife and necessity'; DL 9.8: 'All things come into being by conflict of opposites'."
+    },
+    {
+     "claim": "WRONG: glory won in battle makes a man's name live forever (Achilles in the Iliad)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kleos",
+     "note": "Iliad 9.413: 'I will have a glory [kleos] that is imperishable'. Not the meaning of 'father of all'. Caution only: Heraclitus elsewhere wrote 'Gods and men honour those who are slain in battle' (Burnet fr. 102) and that the best choose 'immortal glory among mortals' (fr. 111), and B53 goes on 'some he has made gods and some men'; the choice is still wrong as the meaning of the quoted line, and the context does not deny those lines."
+    },
+    {
+     "claim": "WRONG: Love joins, Strife parts, by turns (Empedocles)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas",
+     "note": "Fr. 17: 'at one time all uniting in one through Love, at another each borne in different directions by the repulsion of Strife.'"
+    },
+    {
+     "claim": "WRONG: Zeus punishes wicked cities by destroying their armies (Hesiod)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/348/348-h/348-h.htm",
+     "note": "Works and Days 238-247 (Evelyn-White): for those who practise violence 'the son of Cronos either destroys their wide army, or their walls, or else makes an end of their ships on the sea.'"
+    },
+    {
+     "claim": "Context: 'strife is justice'; all things come into being through strife; he blamed Homer for praying strife might perish",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Fr. 62: 'We must know that war is common to all and strife is justice'; fr. 43: 'Homer was wrong in saying: Would that strife might perish... for, if his prayer were heard, all things would pass away.' (Fr. 43 reaches us as a report, told here as paraphrase, not as a quotation: fine.)"
+    },
+    {
+     "claim": "Context: day against night, a bowstring against its bow",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Fr. 45: 'an attunement of opposite tensions, like that of the bow and the lyre'."
+    }
+   ]
+  },
+  "45686da1f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "QUOTE: listen 'not to me, but to my Word' (Logos)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Burnet fr. 1 (DK B50): 'It is wise to hearken, not to me, but to my Word, and to confess that all things are one.' SEP: 'not to me but to the Word (Logos)'."
+    },
+    {
+     "claim": "He complained most people never understand it",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/heraclitus/",
+     "note": "B1 (SEP): men 'prove to be uncomprehending, both before they hear and once they have heard it'; Burnet fr. 2."
+    },
+    {
+     "claim": "KEY: the reason that runs through all things, ordering every change",
+     "result": "ok",
+     "source": "https://iep.utm.edu/heraclit/",
+     "note": "IEP: 'the Word (Logos) as an ordering principle of the world'; Burnet fr. 2: 'all things come to pass in accordance with this Word'; Grokipedia: 'a rational, structuring principle akin to both word and law'."
+    },
+    {
+     "claim": "WRONG: the one being that alone is real and never changes (Parmenides)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Parmenides fr. 8: what is is 'immovable', 'all alike'. Heraclitus's fr. 1 does add 'all things are one', but his unity is of things in change, so 'never changes' keeps this choice wrong."
+    },
+    {
+     "claim": "WRONG: numbers behind all things, as behind music (Pythagoreans)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Met. I.5: the Pythagoreans 'supposed the elements of numbers to be the elements of all things', from 'the ratios of the musical scales'."
+    },
+    {
+     "claim": "WRONG: a craftsman god who shaped the world after an unchanging pattern (Plato's Timaeus)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/timaeus.html",
+     "note": "Timaeus 28c-29a (Jowett): the creator 'fashions the form and nature of his work after an unchangeable pattern'. Heraclitus fr. 20 says the world was made by 'no one of gods or men', so it is clearly not his."
+    },
+    {
+     "claim": "Context: Logos is Greek for word, account or reason; some 200 years later the Stoics made it part of their teaching",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Heraclitus",
+     "note": "Grokipedia: Zeno of Citium (c. 334-262 BCE), founder of Stoicism, 'integrated Heraclitus' logos into Stoic physics'; Cleanthes wrote 'Interpretations of Heraclitus, four books' (DL 7.174). Heraclitus fl. c. 500 BC, Stoa founded about 300 BC."
+    }
+   ]
+  },
+  "943f502a81": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Reported: nobody's pupil; he 'inquired of himself' and learned everything from himself",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+     "note": "DL 9.5 (Hicks) verbatim: 'He was nobody's pupil, but he declared that he \"inquired of himself,\" and learned everything from himself.' Told as 'it was said'. Burnet fr. 80: 'I have sought for myself.'"
+    },
+    {
+     "claim": "QUOTE KEY: 'Much learning does not teach understanding.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+     "note": "DL 9.1 (Hicks) verbatim; SEP B40: 'Learning many things does not teach understanding.'"
+    },
+    {
+     "claim": "QUOTE WRONG: 'I neither know nor think that I know.' (Socrates)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": "Apology 21d (Jowett) verbatim; Socrates to the jury, reporting his test of the politician."
+    },
+    {
+     "claim": "QUOTE WRONG: 'The gods have not revealed all things to men from the beginning, but by seeking they find in time what is better.' (Xenophanes)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion",
+     "note": "Burnet fr. 18 verbatim."
+    },
+    {
+     "claim": "QUOTE WRONG: 'Of a truth we know nothing, for truth is in a well.' (Democritus, reported)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+     "note": "DL 9.72 (Hicks) verbatim, as Diogenes gives Democritus's words."
+    },
+    {
+     "claim": "Context: 'else would it have taught Hesiod and Pythagoras, or, again, Xenophanes and Hecataeus'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+     "note": "DL 9.1 (Hicks) verbatim."
+    }
+   ]
+  },
+  "dc8eea0942": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "QUOTE: change of place and alteration of bright colour are 'but names which mortals have given, believing them to be true' (KEY Parmenides)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet fr. 8: 'Wherefore all these things are but names which mortals have given, believing them to be true—coming into being and passing away, being and not being, change of place and alteration of bright colour.'"
+    },
+    {
+     "claim": "WRONG: Heraclitus, Anaximander, Xenophanes",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion",
+     "note": "None wrote it. Xenophanes fr. 26 has his god 'moving not at all' but says nothing of change being only names. (Empedocles's fr. 8, 'Substance is but a name given to these things by men', is close; he is rightly not a choice.)"
+    },
+    {
+     "claim": "Context: Parmenides of Elea, in his poem; Heraclitus taught the opposite; Xenophanes's one god who never moves; Anaximander's boundless",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/parmenides/",
+     "note": "All consistent with SEP, Burnet fr. 26 (Xenophanes) and DL 2.1 (Anaximander)."
+    }
+   ]
+  },
+  "8685669af0": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "QUOTE: Plato wrote that Parmenides was 'about 65 years old, very white with age' and came to Athens with Zeno",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/parmenides.html",
+     "note": "Parmenides 127b (Jowett): 'about 65 years old, very white with age, but well favoured'; they came 'at the great Panathenaea'. 'His student Zeno': in the dialogue Zeno calls Parmenides his 'master'; DL 9.25: 'a pupil of Parmenides'."
+    },
+    {
+     "claim": "QUOTE: the young Socrates told him, 'you, in your poems, say The All is one'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/parmenides.html",
+     "note": "Jowett 128a-b: 'For you, in your poems, say The All is one'; Socrates 'then a very young man'."
+    },
+    {
+     "claim": "QUOTE KEY: 'It is complete on every side, like the mass of a rounded sphere.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet fr. 8: 'Since, then, it has a furthest limit, it is complete on every side, like the mass of a rounded sphere, equally poised from the centre in every direction'. SEP: 'like the bulk of a well-rounded globe'."
+    },
+    {
+     "claim": "QUOTE WRONG: 'The way up and the way down is one and the same.' (Heraclitus)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Burnet fr. 69 (DK B60) verbatim."
+    },
+    {
+     "claim": "QUOTE WRONG: 'He abideth ever in the selfsame place, moving not at all.' (Xenophanes)",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "The words are Xenophanes's (Burnet fr. 26: 'And he abideth ever in the selfsame place, moving not at all'), but Parmenides's own poem has a near-twin line in the same fragment 8 as the key: 'It is the same, and it rests in the self-same place, abiding in itself', and 'it is immovable in the bonds of mighty chains'. Parmenides is generally read as echoing Xenophanes here. A student who knows Parmenides's One (rests in the self-same place, does not move) can defend this choice as 'from Parmenides's poem', so it is not cleanly wrong. Fix: replace it with a real line no Parmenidean could claim, e.g. Xenophanes fr. 16 (Burnet): 'The Ethiopians make their gods black and snub-nosed; the Thracians say theirs have blue eyes and red hair.' (keyed by no unit), and change the context to 'the Ethiopians' snub-nosed gods are the poet Xenophanes's'."
+    },
+    {
+     "claim": "QUOTE WRONG: 'Verily at the first Chaos came to be, but next wide-bosomed Earth.' (Hesiod)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/348/348-h/348-h.htm",
+     "note": "Theogony 116-117 (Evelyn-White) verbatim. (Parmenides's way of mortals has its own theogony, 'First of all the gods she devised Love', but not this line.)"
+    },
+    {
+     "claim": "Context: the meeting is probably Plato's invention, though the dates could fit",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/parmenides/",
+     "note": "SEP: 'a fictionalized visit to Athens by the eminent Parmenides and his younger associate, Zeno'; Grokipedia: 'fictionalized'; Burnet notes Plato's 'sixty-fifth year' clashes with Apollodorus but works with an earlier birth."
+    },
+    {
+     "claim": "Context: 'equally poised from the centre in every direction', one whole, the same throughout",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet fr. 8; 'Nor is it divisible, since it is all alike'."
+    }
+   ]
+  },
+  "df507cf15b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Parmenides lived about 2,500 years ago in Elea, a Greek city on the coast of southern Italy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Parmenides",
+     "note": "Grokipedia: c. 515-post-450 BCE, 'born around 515 BCE in Elea (modern Velia)', 'a Greek colony in Magna Graecia, southern Italy'; SEP: 'one of the Greek colonies along southern Italy's Tyrrhenian coast'."
+    },
+    {
+     "claim": "He wrote a poem in the verse of Homer's epics",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/parmenides/",
+     "note": "SEP: 'a metaphysical and cosmological poem in the traditional epic medium of hexameter verse'."
+    },
+    {
+     "claim": "A young man rides in a chariot, led by the daughters of the Sun, to a goddess who promises two lessons",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/parmenides/",
+     "note": "SEP: 'in a chariot by a team of mares'; 'the maiden daughters of Helios, the sun-god, led the way'; the goddess 'received me kindly'; Burnet fr. 1: 'Welcome, O youth'."
+    },
+    {
+     "claim": "KEY: the unshaken truth, and the opinions of mortals, which hold no true belief",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet fr. 1: 'the unshaken heart of well-rounded truth, as the opinions of mortals in which is no true belief at all'."
+    },
+    {
+     "claim": "WRONG: the anger of Achilles and the countless ills it brought (Iliad)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.1.i.html",
+     "note": "Iliad 1.1 (Butler): 'Sing, O goddess, the anger of Achilles son of Peleus, that brought countless ills upon the Achaeans.'"
+    },
+    {
+     "claim": "WRONG: the four roots and Love and Strife (Empedocles)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas",
+     "note": "Fr. 6: 'Hear first the four roots of all things'; fr. 17 on Love and Strife."
+    },
+    {
+     "claim": "WRONG: farm work through the year and lucky days (Hesiod's Works and Days)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Works_and_Days",
+     "note": "Grokipedia: a farming calendar and a closing 'lucky and unlucky days' registry (lines 765-828); Evelyn-White 765: 'Mark the days which come from Zeus'."
+    },
+    {
+     "claim": "Context: 'the beliefs of mortals', told in 'the deceptive ordering of my words'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet fr. 8: 'Henceforward learn the beliefs of mortals, giving ear to the deceptive ordering of my words.'"
+    }
+   ]
+  },
+  "ed41d8d5f0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The goddess teaches what truly is, then tells him how to test her words",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/parmenides/",
+     "note": "In the Diels-Kranz order the warning (B7) follows the two ways (B2-B6). Burnet prints the same lines at the end of the proem (Sextus quotes them there), so the order is debated; 'and then' is loose enough to stand."
+    },
+    {
+     "claim": "KEY: argument, the reasoning of his own mind",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet: 'nor let habit... force thee to cast upon this way a wandering eye or sounding ear or tongue; but judge by argument the much disputed proof uttered by me.' SEP: 'judge by reason'; DL 9.22: 'He made reason the standard and pronounced sensations to be inexact.'"
+    },
+    {
+     "claim": "WRONG: his eyes, surer witnesses than his ears (Heraclitus)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos",
+     "note": "Heraclitus fr. 15: 'The eyes are more exact witnesses than the ears.' Parmenides's goddess warns against the 'wandering eye'."
+    },
+    {
+     "claim": "WRONG: the gods' answers through oracles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pythia",
+     "note": "The Pythia 'delivered prophecies attributed to the god Apollo'; 'City-states routinely dispatched embassies to Delphi before declaring war or undertaking colonization'. Not the goddess's test."
+    },
+    {
+     "claim": "WRONG: the poems of Homer and Hesiod",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_Herodotus/Book_2",
+     "note": "Herodotus 2.53 (Rawlinson): 'Homer and Hesiod were the first to compose Theogonies, and give the gods their epithets'. Not the goddess's test."
+    }
+   ]
+  },
+  "9b197279d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The goddess teaches that what is not cannot be, and cannot be known or spoken of",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet fr. 4: 'thou canst not know what is not—that is impossible—nor utter it'."
+    },
+    {
+     "claim": "KEY: it never came into being and can never pass away",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/parmenides/",
+     "note": "SEP: 'What Is is ungenerated and deathless'; Burnet fr. 8: 'what is is uncreated and indestructible'."
+    },
+    {
+     "claim": "WRONG: always coming into being and passing away",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Parmenides calls coming into being and passing away 'names which mortals have given'."
+    },
+    {
+     "claim": "WRONG: came out of water and returns to water (Thales)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+     "note": "Met. I.3, Thales's water."
+    },
+    {
+     "claim": "WRONG: burned up in fire and made again (Stoics)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+     "note": "DL 7.134: 'the elements are destroyed when all things are resolved into fire'; 7.142: the world 'comes into being when its substance has first been converted from fire'. SEP Heraclitus: the Stoics held 'a periodic destruction of the world by fire, followed by a regeneration'."
+    },
+    {
+     "claim": "QUOTE in context: 'uncreated and indestructible'; 'Nor was it ever, nor will it be; for now it is, all at once, a continuous one.'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea",
+     "note": "Burnet fr. 8 verbatim."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked against Burnet (Wikisource), Diogenes Laertius (Hicks), Plato (Perseus, Internet Classics Archive), Aristotle, Hesiod (Evelyn-White), Herodotus (Rawlinson), SEP, IEP and Grokipedia. Every quotation matches its standard translation and speaker. One error: 8685669af0's wrong choice 'He abideth ever in the selfsame place, moving not at all' (Xenophanes fr. 26) has a near-twin in Parmenides's own fragment 8 ('it rests in the self-same place, abiding in itself'; 'immovable'), so it is defensible as Parmenides's; swap it for Xenophanes fr. 16 or another line no Parmenidean could claim. One uncertain: aa41774529's context glosses his river fragment B12 'for everything is always changing' inside 'in his own words'; SEP and IEP read B12 as the river persisting while its waters change; reword the gloss. Caution, no change needed: Heraclitus also praised glory won in battle (fr. 102, 111), near the Achilles wrong choice in 59f65cf3a4, but that choice remains wrong as the meaning of 'War is the father of all'."
+}

@@ -1,0 +1,445 @@
+{
+ "unit": "aristotle-on-living-well",
+ "questions": {
+  "7c2f93c667": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Aristotle taught that every virtue is a mean between a vice of excess and one of defect; courage between cowardice and rashness",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "NE II.6: 'a mean between two vices, that which depends on excess and that which depends on defect'; II.7: 'the man who exceeds in confidence is rash, and he who exceeds in fear and falls short in confidence is a coward'."
+    },
+    {
+     "claim": "Context: Book II of the Nicomachean Ethics, about 2,350 years ago; generosity between stinginess and wastefulness",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "II.7: 'the mean is liberality, the excess and the defect prodigality and meanness'. Aristotle taught at the Lyceum 335-323 BC, so about 2,350 years ago."
+    },
+    {
+     "claim": "Wrong choice / context: Socrates held courage is a kind of knowledge",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1591/1591-h/1591-h.htm",
+     "note": "Protagoras 360d (Jowett): 'the knowledge of that which is and is not dangerous is courage', put by Socrates. He is not credited with the mean between two vices (Grokipedia, Golden mean)."
+    },
+    {
+     "claim": "Wrong choice / context: Epicurus held pleasure is the goal of life",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": "Letter to Menoeceus: pleasure 'the starting-point and goal of living blessedly'. Not the doctrine of the mean."
+    },
+    {
+     "claim": "Wrong choice / context: Zeno of Citium's Stoics held virtue is the only good",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zeno_of_Citium",
+     "note": "Stoicism 'emphasized virtue as the sole good'; Zeno c. 334-262 BC. The Stoics did not teach a mean between two vices."
+    },
+    {
+     "claim": "Context: the Buddha's Middle Way and the Confucian Doctrine of the Mean are other teachings of balance",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Golden_mean_(philosophy)",
+     "note": "Both listed there; Middle Way between indulgence and self-mortification; Zhongyong attributed to Zisi."
+    }
+   ]
+  },
+  "6634116c75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'Every art and every inquiry, and similarly every action and pursuit, is thought to aim at some good.' (NE I.1, opening)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "Exact words in Ross."
+    },
+    {
+     "claim": "Key: happiness (eudaimonia), chosen for itself and never for the sake of anything else; living well and doing well",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "I.7: 'this we choose always for self and never for the sake of something else'; I.4: 'identify living well and doing well with being happy'. Grokipedia, Eudaimonia: 'human flourishing'."
+    },
+    {
+     "claim": "Context: honour, pleasure and even virtue are sought partly for happiness's sake",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "I.7: 'honour, pleasure, reason, and every virtue we choose indeed for themselves ... but we choose them also for the sake of happiness'."
+    },
+    {
+     "claim": "Wrong choice / context: pleasure, which every creature seeks (Eudoxus, of Plato's Academy)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.10.x.html",
+     "note": "X.2: 'Eudoxus thought pleasure was the good because he saw all things, both rational and irrational, aiming at it.' Grokipedia (Eudoxus of Cnidus): studied and later taught at Plato's Academy, 'a guest of Plato'; 'a member of Plato's Academy' is fair (or say 'who studied at Plato's Academy'). Aristotle rejects pleasure as the highest good."
+    },
+    {
+     "claim": "Wrong choice / context: honour, prized by men of public life",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "I.5: 'people of superior refinement and of active disposition identify happiness with honour; for this is, roughly speaking, the end of the political life'; Aristotle finds it too superficial."
+    },
+    {
+     "claim": "Wrong choice / context: virtue enough by itself (the later Stoics); Aristotle held a happy life also needs some good fortune",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eudaimonia",
+     "note": "Stoics: 'Virtue alone suffices for eudaimonia'; Aristotle: eudaimonia 'requires not only virtuous activity but also a measure of external goods' (NE I.8)."
+    }
+   ]
+  },
+  "72b4673d37": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Aristotle studied plants and animals of every kind and sorted them by the powers each kind has",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Aristotle",
+     "note": "The sorting by powers is right (nutritive in all living things including plants, sensitive in animals, rational in humans: Grokipedia, De Anima). But 'plants and animals of every kind' overstates: Grokipedia's biology covers animals (about 500 species); Aristotle's work on plants is lost, and some scholars (Senn) doubt he wrote one, leaving botany to Theophrastus (cambridge.org On Plants studies). Fix: 'Aristotle studied hundreds of kinds of animals and sorted living things by the powers each has: plants feed and grow, animals also sense.'"
+    },
+    {
+     "claim": "Stem: in his Ethics he asked what work belongs to human beings alone, as playing the flute is the work of a flute-player",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "I.7: 'for a flute-player, a sculptor, or an artist' the good lies in the function; 'has man none?'"
+    },
+    {
+     "claim": "Key: thinking and living by reason",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "I.7: 'Life seems to be common even to plants'; perception 'common even to the horse, the ox, and every animal'; there remains 'an active life of the element that has a rational principle'. Grokipedia: the human ergon is 'rational activity in accordance with arete'."
+    },
+    {
+     "claim": "Wrong choice / context: making things with their hands (Anaxagoras on hands; Aristotle's reply)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/parts_animals.4.iv.html",
+     "note": "Parts of Animals IV.10: Anaxagoras held 'the possession of these hands is the cause of man being of all animals the most intelligent'; Aristotle: 'his endowment with hands is the consequence rather than the cause of his superior intelligence'."
+    },
+    {
+     "claim": "Wrong choices / context: worshipping the gods; working with fire and the crafts (the myth in Plato's Protagoras)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/protagoras.html",
+     "note": "Protagoras's myth: Prometheus 'stole the mechanical arts of Hephaestus and Athene, and fire with them'; man 'was at first the only one of the animals who had any gods ... and he would raise altars and images of them'. Not Aristotle's answer."
+    }
+   ]
+  },
+  "c43dfeaa5c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Meno opens asking whether goodness comes by teaching, practice, nature or some other way",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/meno.html",
+     "note": "'whether virtue is acquired by teaching or by practice; or if neither by teaching nor practice, then whether it comes to man by nature, or in what other way?'"
+    },
+    {
+     "claim": "Key: by doing brave acts, until bravery becomes a habit",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "II.1: 'we become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts'; builders by building, lyre-players by playing. Context quotation matches Ross."
+    },
+    {
+     "claim": "Context: the word for character, ethike, comes from ethos, habit",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "Ross: moral virtue's 'name (ethike) is one that is formed by a slight variation from the word ethos (habit)'. Strictly ethike means 'of character' (ethike arete, virtue of character); a polish would be 'the Greek word for virtue of character, ethike, comes from ethos, habit', but the simplification is true enough."
+    },
+    {
+     "claim": "Wrong choice / context: courage is knowledge of what is to be feared (Socrates in the Protagoras)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1591/1591-h/1591-h.htm",
+     "note": "360d: 'the knowledge of that which is and is not dangerous is courage'. Aristotle does not hold this (NE III.8 names it as Socrates's view)."
+    },
+    {
+     "claim": "Wrong choice / context: born brave, for the inborn is always best (Pindar)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Odes_of_Pindar_(Myers)/Olympian_Odes/9",
+     "note": "Olympian 9 (Myers): 'The natural is ever best: yet many men by learning of prowess essay to achieve fame.' Aristotle: 'Neither by nature, then, nor contrary to nature do the virtues arise in us' (II.1)."
+    },
+    {
+     "claim": "Wrong choice / context: a gift of the gods, for goodness cannot be taught (the Meno's end)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/meno.html",
+     "note": "'the conclusion is that virtue comes to the virtuous by the gift of God'; 'neither natural nor acquired'."
+    }
+   ]
+  },
+  "2f66d5f4ff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Nicomachean Ethics named for his son or his father, both called Nicomachus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nicomachean_Ethics",
+     "note": "'Named for Nicomachus--possibly Aristotle's son, to whom the work may have been dedicated, or his father, a physician.'"
+    },
+    {
+     "claim": "Key quotation: 'One swallow does not make spring, nor does one fine day.' (NE I.7, 1098a18, Rackham)",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1098a",
+     "note": "Rackham (Loeb): 'for one swallow does not make spring, nor does one fine day'. Ross has 'summer'; the season is the translator's."
+    },
+    {
+     "claim": "Wrong choice: 'We call pleasure the alpha and omega of a happy life.' (Epicurus, Letter to Menoeceus)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/menoec.html",
+     "note": "Hicks: 'we call pleasure the alpha and omega of a happy life'."
+    },
+    {
+     "claim": "Wrong choice: 'Very little indeed is necessary for living a happy life.' (Marcus Aurelius, Meditations 7.67)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Antoninus/meditations.7.seven.html",
+     "note": "Long: 'very little indeed is necessary for living a happy life'."
+    },
+    {
+     "claim": "Wrong choice: 'No evil can happen to a good man, either in life or after death.' (Socrates to his jury, Apology 41d)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": "Jowett, addressed to the judges: 'no evil can happen to a good man, either in life or after death'."
+    },
+    {
+     "claim": "Context: one good day does not make a happy life; happiness is judged over a whole lifetime",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0054%3Abekker+page%3D1098a",
+     "note": "'to be happy takes a complete lifetime' (Rackham, same passage)."
+    }
+   ]
+  },
+  "196513661d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key quotation: 'We are inquiring not in order to know what virtue is, but in order to become good.' (NE II.2)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "Ross: 'we are inquiring not in order to know what virtue is, but in order to become good', inside the bracket of II.2's first sentence; the inquiry 'does not aim at theoretical knowledge like the others'."
+    },
+    {
+     "claim": "Context: unlike his other inquiries this one aims at action",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "II.2 'does not aim at theoretical knowledge like the others'; I.3 'the end aimed at is not knowledge but action'."
+    },
+    {
+     "claim": "Wrong choice: 'Philosophy is no trick to catch the public; it is not devised for show.' (Seneca to Lucilius, Letter 16)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_16",
+     "note": "Gummere: exact words; next sentence 'It is a matter, not of words, but of facts.'"
+    },
+    {
+     "claim": "Wrong choice: 'The true disciple of philosophy ... is ever pursuing death and dying.' (Socrates, Phaedo 64a)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/phaedo.html",
+     "note": "Jowett: 'the true disciple of philosophy is likely to be misunderstood by other men; they do not perceive that he is ever pursuing death and dying'. The ellipsis drops the clause about being misunderstood; the joined words keep Socrates's meaning (he does pursue death). The same idea is keyed by platos-stories-of-love-and-the-soul (064cc6d29a, 67e), the one cross-unit line here, within the lead's limit of one."
+    },
+    {
+     "claim": "Wrong choice: 'Let no one be slow to seek wisdom when he is young nor weary in the search thereof when he is grown old.' (Epicurus, Letter to Menoeceus)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Epicurus/menoec.html",
+     "note": "Hicks: exact words, the letter's opening."
+    }
+   ]
+  },
+  "1d16271663": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Aristotle named Pericles as an example of practical wisdom",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+     "note": "VI.5: 'we think Pericles and men like him have practical wisdom'."
+    },
+    {
+     "claim": "Stem: Pericles led Athens in its golden age about a century earlier",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pericles",
+     "note": "c. 495-429 BCE; 'Under Pericles' guidance, Athens experienced its cultural flourishing, often termed the Golden Age.' The Ethics come from Aristotle's Lyceum years (335-323 BC), about a century after."
+    },
+    {
+     "claim": "Key: see what is good for himself and for people in general",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+     "note": "VI.5: 'because they can see what is good for themselves and what is good for men in general'."
+    },
+    {
+     "claim": "Context: practical wisdom the power to act well about what is good or bad for people",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+     "note": "VI.5: 'a true and reasoned state of capacity to act with regard to the things that are good or bad for man'."
+    },
+    {
+     "claim": "Wrong choice / context: knowing wonderful, divine truths about the heavens (Thales and Anaxagoras: wise but not practically wise)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+     "note": "VI.7: they 'know things that are remarkable, admirable, difficult, and divine, but useless'; things 'much more divine in their nature even than man', e.g. 'the bodies of which the heavens are framed'."
+    },
+    {
+     "claim": "Wrong choice / context: persuading any crowd in courts or assembly (Gorgias's greatest good)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/gorgias.html",
+     "note": "Gorgias 452d-e (Jowett): the greatest good is 'the word which persuades the judges in the courts, or the senators in the council, or the citizens in the assembly'. Spoken by Gorgias as Plato's character; the context could add 'in Plato's Gorgias', but the claim stands."
+    },
+    {
+     "claim": "Wrong choice / context: beholding the Good itself, the light that lights all things (Plato's Republic)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/republic.8.vii.html",
+     "note": "540a: 'raise the eye of the soul to the universal light which lightens all things, and behold the absolute good'."
+    }
+   ]
+  },
+  "f527c5e41e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: three kinds of friendship by what is loved; only one perfect and lasting",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html",
+     "note": "VIII.3: 'three kinds of friendship, equal in number to the things that are lovable'; utility and pleasure friendships 'easily dissolved'."
+    },
+    {
+     "claim": "Key: each loves the other for his good character",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html",
+     "note": "'Perfect friendship is the friendship of men who are good, and alike in virtue'; it lasts, for 'goodness is an enduring thing'. Context quotations match Ross. Grokipedia: friendships of virtue 'rooted in mutual appreciation of the other's goodness'."
+    },
+    {
+     "claim": "Wrong choices: usefulness in work and need; enjoying company and good jokes (Aristotle's other two kinds)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html",
+     "note": "Utility and pleasure; Aristotle's own example: ready-witted people are loved not for their character but because they are pleasant."
+    },
+    {
+     "claim": "Wrong choice / context: holding everything in common (Pythagoras's brotherhood, 'as an old report tells')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII",
+     "note": "DL 8.10: 'his disciples did put all their possessions into one common stock'; hedged in the context. Note: Aristotle himself says the proverb 'what friends have is common property' 'expresses the truth' of friendship in general (VIII.9), but he never names shared goods as what holds the perfect kind together, and the stem's frame (what the friends love in each other) makes the key the only answer."
+    }
+   ]
+  },
+  "905e9d39ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: about 2,350 years ago, a world of Greek city-states, each polis a city with its land, governing itself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polis",
+     "note": "'self-governance over a central urban area and its surrounding territory'; 'a self-governing community of citizens endowed with sovereign institutions'. Aristotle 384-322 BC."
+    },
+    {
+     "claim": "Quotation: 'man is by nature a political animal' (Politics I.2)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+     "note": "Jowett: 'Hence it is evident that the state is a creation of nature, and that man is by nature a political animal.'"
+    },
+    {
+     "claim": "Key: people are made to live in a city, and only there do they live fully",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polis",
+     "note": "Aristotle 'viewed humans as inherently political animals realized in the polis'; the polis fulfils humanity's 'telos as a political animal'."
+    },
+    {
+     "claim": "Context quotations: 'for the sake of a good life'; 'is either a bad man or above humanity'; 'political' from polis",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+     "note": "Both match Jowett, Politics I.2."
+    },
+    {
+     "claim": "Wrong choice / context: laws only from agreeing not to wrong one another (Glaucon, Republic II)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/republic.3.ii.html",
+     "note": "Glaucon: men 'think that they had better agree among themselves to have neither'; 'hence there arise laws and mutual covenants'. (He restates the common view for argument's sake; 'says' is fair.)"
+    },
+    {
+     "claim": "Wrong choice / context: Epicurus advised the wise to live unknown, among friends",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epicurus",
+     "note": "Grokipedia: 'live unknown' (lathe biosas), a maxim urging withdrawal from public life."
+    },
+    {
+     "claim": "Wrong choice / context: Diogenes called himself a citizen of the world",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI",
+     "note": "DL 6.63: 'Asked where he came from, he said, \"I am a citizen of the world.\"' Keyed by diogenes-the-dog; the only cross-unit line among these choices."
+    }
+   ]
+  },
+  "df91ab8747": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Aristotle lectured on how to live at his own school in Athens; his notes probably became the Ethics",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nicomachean_Ethics",
+     "note": "'The treatise likely originated as a compilation of lecture notes delivered at the Lyceum.'"
+    },
+    {
+     "claim": "Key: a young man lacks experience of life and follows his feelings (NE I.3)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+     "note": "'a young man is not a proper hearer of lectures on political science; for he is inexperienced in the actions that occur in life'; 'he tends to follow his passions'. Context quotations match."
+    },
+    {
+     "claim": "Context: no young man has practical wisdom, 'for it is length of time that gives experience' (VI.8)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+     "note": "'a young man of practical wisdom cannot be found'; 'it is length of time that gives experience'."
+    },
+    {
+     "claim": "Wrong choice / context: young men argue for sport like puppies (Socrates, Republic VII)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/republic.8.vii.html",
+     "note": "539b: 'like puppy-dogs, they rejoice in pulling and tearing at all who come near them'."
+    },
+    {
+     "claim": "Wrong choice / context: men who think they know what they do not (Apology)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/apology.html",
+     "note": "21d: 'he knows nothing, and thinks that he knows'."
+    },
+    {
+     "claim": "Context: 'Pythagoras's new pupils listened in silence for five years' (stated as fact)",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Pythagoreanism",
+     "note": "The five-year silence comes only from late biographies (Diogenes Laertius 8.10, 3rd century AD; Iamblichus); Grokipedia: the evidence for early Pythagorean practice is late and 'often legendary', the biographies 'lack empirical grounding and reflect Hellenistic idealization'. Pythagoras's lore is the spec's own legend case, and this unit hedges the Pythagorean common store in f527c5e41e. Fix: 'and ancient writers report that Pythagoras's new pupils had to listen in silence for five years.' (The wrong choice itself is fine.)"
+    }
+   ]
+  },
+  "ee916c6d2e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'any one can get angry' and it is easy (NE II.9)",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "Ross: 'so, too, any one can get angry--that is easy--or give or spend money'."
+    },
+    {
+     "claim": "Key: to be angry with the right person, at the right time, and in the right way; context full line",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "note": "Ross: 'but to do this to the right person, to the right extent, at the right time, with the right motive, and in the right way, that is not for every one, nor is it easy'. Exact."
+    },
+    {
+     "claim": "Context: Book IV, those not angry at what they should be are thought fools",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html",
+     "note": "IV.5: 'For those who are not angry at the things they should be angry at are thought to be fools'."
+    },
+    {
+     "claim": "Wrong choice / context: Seneca quoted Aristotle on anger and answered it should be 'got rid of altogether'; nothing gained by it",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart/text/on-anger",
+     "note": "On Anger I.9 quotes Aristotle ('Anger ... is necessary') and replies 'Now this is untrue'; II.13: 'let it be got rid of altogether; there is nothing to be gained by it'."
+    },
+    {
+     "claim": "Wrong choice / context: Socrates in the Crito, a wrong must never be paid back with a wrong",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plato/crito.html",
+     "note": "'we ought not to retaliate or render evil for evil to anyone, whatever evil we may have suffered from him'."
+    },
+    {
+     "claim": "Wrong choice / context: Plato, the story goes, would not punish a slave while angry",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III",
+     "note": "DL 3.38-39: he asked Xenocrates to chastise his slave 'since he was unable to do it himself because he was in a passion'; 'I would have given you a flogging, had I not been in a passion.' Told as a story, as the spec asks."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine ok, one error, one uncertain. Error (df91ab8747): the context states the Pythagoreans' five-year silence as fact; it comes from late, often legendary biographies, so hedge it ('ancient writers report'). Uncertain (72b4673d37): 'studied plants and animals of every kind' overstates (his animal work covers about 500 kinds; his plant work is lost and its scope unknown); soften the stem's opening. Minor, not errors: Eudoxus 'a member of Plato's Academy' (he studied and taught there); ethike glossed as 'the word for character' (strictly 'of character'); Aristotle endorses 'what friends have is common property' for friendship in general (VIII.9), though not as the bond of the perfect kind (f527c5e41e). Cross-unit lines as wrong choices stay within the lead's one-per-question limit (the Phaedo's practice of death in 196513661d; Diogenes's citizen of the world in 905e9d39ef)."
+}

@@ -139,3 +139,20 @@ F35. Plato's *Laches* is "a Socratic dialogue about the nature of courage," "a d
 ## Overlap (checked with bankbuild.philosophy_refresh.overlap and a grep of the other banks)
 
 The history bank keys Alcibiades's Silenus image in the *Symposium* ("little golden gods"), *The Clouds*'s mockery of Socrates, the hemlock's numbness and the sacred ship from the *Phaedo*'s frame, Ficino's translation of Plato, and nothing on the chariot, Aristophanes's speech, Diotima, the ladder, Er or the *Phaedo*'s argument. This unit keys none of those. three-teachers-of-athens keys the *Crito*'s "not living, but living well" (used here only as the escape topic, a wrong choice); platos-cave-and-the-forms owns the cave, the forms and recollection (this unit keys only Diotima's top rung and the *Phaedo*'s subject); plato-republic-and-aristotle-politics owns the three parts of the soul in the *Republic*.
+
+## Added in the revision (2026-12-07)
+
+F36. Pausanias's heavenly Love (*Symposium* 180d-181c, Jowett; checked at classics.mit.edu and Gutenberg #1600): of the two Aphrodites, "The elder one, having no mother, who is called the heavenly Aphrodite" is "the daughter of Uranus"; "the Love who is her fellow-worker is rightly named common, as the other love is called heavenly"; the common Love "is of the body rather than of the soul," while the followers of the heavenly Love "love not boys, but intelligent, beings whose reason is beginning to be developed." In plain words: a heavenly Love, nobler than the common love of the body. Used as a wrong choice for Diotima's top rung (F19, F20).
+   https://classics.mit.edu/Plato/symposium.html ; https://www.gutenberg.org/cache/epub/1600/pg1600.txt
+
+F37. QUOTATION. Diotima's whole sentence at *Symposium* 207a (Jowett, classics.mit.edu): "and if, as has been already admitted, love is of the everlasting possession of the good, all men will necessarily desire immortality together with good: Wherefore love is of immortality." The keyed line is the clause "All men will necessarily desire immortality together with good." In plain words: everyone wants the good to be his own forever, and so wants to live forever too.
+   https://classics.mit.edu/Plato/symposium.html
+
+F38. The gold tablets (Grokipedia, Totenpass): they tell the dead soul "to avoid the lake of Forgetfulness (Lethe) and reach the lake of Memory (Mnemosyne)"; Lethe's waters cause forgetting; the Hipponion tablet dates to "around 400 BCE," and the tablets as a whole run from the late 400s BC to the AD 100s; they were found in southern Italy (Thurii, Hipponion, Petelia), Thessaly, Crete and the Peloponnese. In plain words: drink from Memory and remember. Now used as a wrong choice for the river of Unmindfulness (F23), with F32.
+   https://grokipedia.com/page/Totenpass
+
+F39. QUOTATION. Eryximachus the doctor, *Symposium* 186c-d (Jowett, classics.mit.edu): "for medicine may be regarded generally as the knowledge of the loves and desires of the body, and how to satisfy them or not." The choice is "Medicine may be regarded generally as the knowledge of the loves and desires of the body." (ends at "body"). Used as a wrong choice for Diotima's words in place of Phaedrus's shorter line.
+   https://classics.mit.edu/Plato/symposium.html
+
+F40. QUOTATIONS. The lake in the Phaedo's closing myth (Jowett, Project Gutenberg #1658, about 113a-d): the Acherusian lake is "the lake to the shores of which the souls of the many go when they are dead"; those who "appear to have lived neither well nor ill" are carried to it, "and there they dwell and are purified of their evil deeds" before they are absolved. Grokipedia (Phaedo) speaks of "the marshy Acheron where most souls are judged." In plain words: in another of Plato's myths, souls are cleansed of their wrongs at a lake below the earth. Used as a wrong choice for the river of Unmindfulness in the tale of Er (F23), in place of the Kassotis prophecy.
+   https://www.gutenberg.org/cache/epub/1658/pg1658.txt ; https://grokipedia.com/page/Phaedo

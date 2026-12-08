@@ -165,3 +165,26 @@ F44. (a) Socrates taken for a Sophist (Aristophanes's *Clouds* did so; T5 owns t
 ## Overlap with the other banks (bankbuild.philosophy_refresh.overlap)
 
 History already keys, on Socrates: the charge (T2), the gadfly (T2), the unexamined life (T3), free meals (T3), the hemlock (T3), the Thirty (T4), the sacred ship (T4), the rooster (T4), Crito's Laws (T5), wrote nothing (T1), the oracle's "no man was wiser" (T2), Alcibiades's Silenus (T3), the elenchus (T4), the torpedo fish (T4), the midwife (T4), Euthyphro's father (T4), "I know that I know nothing" (T3), the slave boy (T5), Thrasymachus's blush (T5), and the Euthyphro dilemma's wording (T5). This unit asks the dilemma in philosophy's own attribution form (who asked it, the core fact; ruled 2026-12-07) and otherwise keys facts history does not: Gorgias's embassy, his Helen, the Sophists in democratic Athens, Protagoras's book on the gods, his promise and his myth, Socrates's refusal of fees, his cookery comparison, the Laches's courage, and the word "sophistry". Within the bank: three-teachers-of-athens keys Socrates's questioning in the marketplace and "Ask how to live, instead of studying the stars"; neither is keyed here. Protagoras's fee is never keyed (lead's ruling); "man is the measure" and Thrasymachus are T5's.
+
+## Added in the revision (2026-12-07)
+
+F45. Hippias as envoy (correcting F4 for Hippias). Plato, Greater Hippias 281a-b (Lamb): Elis "always comes to me first of her citizens and chooses me as envoy"; "So I have often gone as envoy to other states, but most often and concerning the most numerous and important matters to Lacedaemon. For that reason, then, since you ask me, I do not often come to this neighborhood." So Hippias went as his city's envoy most often to Sparta; no source has him come to Athens as an envoy (Prodicus did, F4).
+   https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DHipp.%20Maj.%3Asection%3D281a ; https://www.ellopos.net/elpenor/greek-texts/ancient-Greece/plato/plato-hippias-major.asp
+
+F46. Who blames Helen in the Agamemnon (correcting the use of F38). The line "O mad Helen, who did yourself alone destroy these many lives" is sung by the chorus of old men, and Clytemnestra answers them at once (Agamemnon 1462-1467, Smyth): "Nor yet turn your wrath upon Helen, and deem her a slayer of men, as if she alone had destroyed many a Danaan life and had wrought anguish past all cure." So the view is the chorus's in Aeschylus's play, not Aeschylus's own.
+   https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0004%3Acard%3D1462 ; https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0004%3Acard%3D1455
+
+F47. Athens's schools came after the Sophists' age: Plato's Academy was "founded by Plato around 387 BCE in the sacred grove of Akademos, located northwest of Athens" (Grokipedia, Platonic Academy); the Lyceum was "Founded as a philosophical school by Aristotle in 335 BCE" (Grokipedia, Lyceum). Both opened in the 300s BC, after Socrates's death in 399 BC. (A wrong choice for what drew the Sophists in the 400s BC.)
+   https://grokipedia.com/page/Platonic_Academy ; https://grokipedia.com/page/Lyceum_(classical)
+
+F48. Socrates kept out of public life. Plato, Apology 31c-d (Jowett): "Someone may wonder why I go about in private, giving advice and busying myself with the concerns of others, but do not venture to come forward in public and advise the state"; "this is what stands in the way of my being a politician." (A wrong choice for what refusing pay left him free to do.)
+   https://classics.mit.edu/Plato/apology.html
+
+F49. Diogenes of Sinope (about 404-323 BC) lived in Athens after Socrates's time, in voluntary poverty, "residing in a large ceramic jar", "sustaining himself through begging" and rejecting "conventional housing and possessions" (Grokipedia, Diogenes); the Cynics' name means "dog-like", for their life out in the streets, and he was called "the Dog" (diogenes-the-dog F7, F16; IEP). (One other-unit idea, used once as a wrong choice.)
+   https://grokipedia.com/page/Diogenes ; https://iep.utm.edu/cynics/ (as in diogenes-the-dog F16)
+
+F50. How the Laches ends (Jowett, 199e-201a). Socrates: "Then, Nicias, we have not discovered what courage is." Nicias: "We have not." Socrates ends by advising that "every one of us should seek out the best teacher whom he can find, first for ourselves", "and then for the youth, regardless of expense or anything." Lysimachus: "I like your proposal, Socrates; and as I am the oldest, I am also the most eager to go to school with the boys." In plain words: no definition held up, and Socrates said that all of them still needed a teacher.
+   https://classics.mit.edu/Plato/laches.html
+
+F51. Parmenides questions the young Socrates in Plato's Parmenides: "the elderly Eleatic philosopher Parmenides and his student Zeno engage a youthful Socrates", "recounting events from about 450 BCE when Parmenides and Zeno visited Athens"; Socrates is "around 20" and "Parmenides interrogates Socrates on the theory of Forms"; the meeting is probably invented (Grokipedia, Parmenides (dialogue)). Parmenides does not appear in the Euthyphro.
+   https://grokipedia.com/page/Parmenides_(dialogue)

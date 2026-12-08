@@ -1,0 +1,88 @@
+{"unit": "aristotles-logic-and-nature",
+ "questions": {
+  "b106432cbf": {"verdict": "ok", "checks": [
+    {"claim": "Key: Aristotle first set out the rules of the syllogism (Prior Analytics); his is the earliest formal logic that survives", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle-logic/", "note": ""},
+    {"claim": "Context quotation, Prior Analytics I.4 (Jenkinson): 'If A is predicated of all B, and B of all C, A must be predicated of all C.'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/prior.1.i.html", "note": ""},
+    {"claim": "Context: on reasoning he had nothing earlier to build on (Sophistical Refutations 34: 'on the subject of reasoning we had nothing else of an earlier date to speak of at all')", "result": "ok", "source": "https://classics.mit.edu/Aristotle/sophist_refut.3.3.html", "note": ""},
+    {"claim": "The Socrates example is not Aristotle's; made up long afterward; found in later books such as Mill's System of Logic (1843)", "result": "ok", "source": "https://dwheeler.com/essays/all-men-are-mortal.html", "note": ""},
+    {"claim": "Wrong choices Socrates, Plato, Pythagoras did not set out the syllogism's rules; Socrates wrote nothing", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle-logic/", "note": ""},
+    {"claim": "Prior Analytics written in the 300s BC", "result": "ok", "source": "https://en.wikipedia.org/wiki/Syllogism", "note": ""}
+  ]},
+  "503dbbedb8": {"verdict": "ok", "checks": [
+    {"claim": "Aristotle came to the Academy at about seventeen (c. 367 BC, about 2,400 years ago) and stayed about twenty years, until Plato died in 347 BC", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": ""},
+    {"claim": "The Topics written during or shortly after his Academy years", "result": "ok", "source": "https://grokipedia.com/page/Topics_(Aristotle)", "note": ""},
+    {"claim": "Key: a stylized exchange in the Academy, one questioner and one answerer; the questioner tried to draw concessions leading to a contradiction, with yes-or-no questions; Topics Book VIII gives its rules", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle-logic/", "note": ""},
+    {"claim": "Wrong choice: long showy prepared speeches were the sophists' display pieces (Hippias at Olympia, Lesser Hippias), not the Academy contest", "result": "ok", "source": "https://en.wikisource.org/wiki/Lesser_Hippias_(Jowett)", "note": ""},
+    {"claim": "Wrong choice: rhapsodes recited Homer in contests for prizes (Plato's Ion: contests of rhapsodes at Epidaurus, 'I obtained the first prize of all')", "result": "ok", "source": "https://classics.mit.edu/Plato/ion.html", "note": ""},
+    {"claim": "Wrong choice: tragedies competed at the festival of Dionysus, judged by ten citizens", "result": "ok", "source": "https://grokipedia.com/page/Dionysia", "note": ""}
+  ]},
+  "dc91858274": {"verdict": "error", "checks": [
+    {"claim": "Six logical works gathered after Aristotle's death by later Peripatetics/commentators under the name Organon; Aristotle never used the title", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle-logic/", "note": ""},
+    {"claim": "Key: Organon means 'instrument/tool'; the title sides with the later Peripatetics, who held logic a tool of philosophy, not a part", "result": "ok", "source": "https://grokipedia.com/page/Organon", "note": ""},
+    {"claim": "Wrong choice: logic as a part of philosophy, the fence around a field (Stoics, Diogenes Laertius 7.40)", "result": "ok", "source": "https://plato.stanford.edu/entries/stoicism/", "note": ""},
+    {"claim": "Wrong choice and context: Plato, Republic VII 534e, 'Dialectic ... is the coping-stone of the sciences, and is set over them'", "result": "ok", "source": "https://classics.mit.edu/Plato/republic.8.vii.html", "note": ""},
+    {"claim": "Wrong choice and context: Protagoras's claim to 'make the weaker argument the stronger'", "result": "ok", "source": "https://plato.stanford.edu/entries/protagoras/", "note": ""},
+    {"claim": "Context: 'The Stoics answered that logic is a part of philosophy' (order of the dispute)", "result": "error", "source": "https://www.redalyc.org/pdf/3798/379835821010.pdf", "note": "Minor, context only. 'Answered' makes the Stoics reply to the Peripatetic title, but the order ran the other way: the Stoic thesis that logic is a part of philosophy (Zeno, Chrysippus, 3rd century BC) came first, and the later Peripatetics (Alexander of Aphrodisias defending the 'instrument' view against the Stoic thesis) answered it; SEP calls the title a side taken 'in a later dispute'. Fix: 'The Stoics held instead that logic is a part of philosophy, the fence around a field whose crop is ethics;'."}
+  ]},
+  "3957dc3c9f": {"verdict": "ok", "checks": [
+    {"claim": "Metaphysics IV.3: 'This, then, is the most certain of all principles'; impossible for anyone to believe the same thing to be and not to be, 'as some think Heraclitus says'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html", "note": ""},
+    {"claim": "Key quotation, Metaphysics IV.4 (Ross): 'it is impossible for anything at the same time to be and not to be'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html", "note": ""},
+    {"claim": "Wrong choice: 'It is, and it is impossible for it not to be' is Parmenides's (Burnet fr. 4, the way of truth), not Aristotle's", "result": "ok", "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea", "note": ""},
+    {"claim": "Wrong choice: 'concerning every subject, there are two arguments opposed to one another' is Protagoras's (DK 80B6a)", "result": "ok", "source": "https://plato.stanford.edu/entries/protagoras/", "note": ""},
+    {"claim": "Wrong choice: 'In all things there is a portion of everything except mind' is Anaxagoras's (Fairbanks fr. 5)", "result": "ok", "source": "https://history.hanover.edu/texts/presoc/anaxagor.html", "note": ""}
+  ]},
+  "0e5f28174c": {"verdict": "uncertain", "checks": [
+    {"claim": "Key: the four causes, material (bronze), form/shape, source of change (sculptor), that for the sake of which (purpose), Physics II.3", "result": "ok", "source": "https://classics.mit.edu/Aristotle/physics.2.ii.html", "note": ""},
+    {"claim": "Stem: 'he explained them with a statue cast in bronze' (all four)", "result": "uncertain", "source": "https://plato.stanford.edu/entries/aristotle-causality/", "note": "Aristotle uses the bronze statue for the matter ('the bronze of the statue') and the source of change ('the art of the sculptor'), Physics II.3, and for the form (Metaphysics VII.3: 'the bronze, ... the shape the pattern of its form, ... the statue'). His own final-cause example is health as the end of walking; the statue's purpose is a later teaching extension (SEP's article builds the full four-cause statue as its own illustration; Grokipedia's statue examples cover only three causes). Fix: 'and he explained them with a statue cast in bronze' -> 'and a statue cast in bronze, his own example for some of them, is still used to explain them all'."},
+    {"claim": "Context: in the Physics he named the bronze, the form, the source of change (sculptor and his art) and 'that for the sake of which'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/physics.2.ii.html", "note": ""},
+    {"claim": "Wrong choice: earth, water, air and fire (Empedocles's four roots)", "result": "ok", "source": "https://grokipedia.com/page/Empedocles", "note": ""},
+    {"claim": "Wrong choice: hot, cold, dry, moist are the qualities Aristotle gave the elements (On Generation and Corruption II.3)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/gener_corr.2.ii.html", "note": ""},
+    {"claim": "Wrong choice: what it is, how big, what sort, where = substance, quantity, quality, place, four of the ten categories", "result": "ok", "source": "https://classics.mit.edu/Aristotle/categories.1.1.html", "note": ""}
+  ]},
+  "ae3959bc29": {"verdict": "ok", "checks": [
+    {"claim": "Key: Metaphysics I.3, 'Of the first philosophers, then, most thought the principles which were of the nature of matter were the only principles of all things'; Thales: 'the principle is water'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html", "note": ""},
+    {"claim": "Context: later thinkers added a cause of movement (Empedocles's Love and Strife, Anaxagoras's Mind)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html", "note": ""},
+    {"claim": "Context: no one had expressed the essence distinctly; that for whose sake was asserted a cause 'in a way, but not in this way' (I.7)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html", "note": ""},
+    {"claim": "Wrong choices (moving cause, final cause, form) are each not the one cause most first philosophers alone sought", "result": "ok", "source": "https://grokipedia.com/page/Four_causes", "note": ""}
+  ]},
+  "2fbf6e86f3": {"verdict": "uncertain", "checks": [
+    {"claim": "Key: 'Nature does nothing in vain', On the Soul III.12 (Smith)", "result": "ok", "source": "https://classics.mit.edu/Aristotle/soul.3.iii.html", "note": ""},
+    {"claim": "Also in the Politics I.2 ('Nature, as we often say, makes nothing in vain') and Parts of Animals II.13 ('nature, who makes nothing in vain, has given no eyelids to fishes')", "result": "ok", "source": "https://classics.mit.edu/Aristotle/politics.1.one.html", "note": "Parts of Animals: https://classics.mit.edu/Aristotle/parts_animals.2.ii.html"},
+    {"claim": "Wrong choice: 'Nature loves to hide.' is Heraclitus (Burnet fr. 10)", "result": "ok", "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos", "note": ""},
+    {"claim": "Wrong choice: 'Nature's wealth at once has its bounds and is easy to procure.' is Epicurus, Principal Doctrine XV (Hicks)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X", "note": ""},
+    {"claim": "Wrong choice: 'Nature does not bestow virtue; it is an art to become good.' is Seneca, Moral Letters 90.44 (Gummere), and is not defensible as Aristotle's", "result": "uncertain", "source": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html", "note": "The words are Seneca's, correctly attributed. But Aristotle himself taught the same idea: Nicomachean Ethics II.1, 'Neither by nature, then, nor contrary to nature do the virtues arise in us; rather we are adapted by nature to receive them, and are made perfect by habit' (and the sibling unit aristotle-on-living-well keys virtue grown by habit). A student who knows his ethics can fairly read this choice as Aristotle's; only the stem's list of books (soul, animals, politics) rules it out. Fix: swap it for a verified nature line by another thinker that Aristotle did not hold (one no other unit keys)."},
+    {"claim": "Context: the line means every part of a living thing is there for some work", "result": "ok", "source": "https://plato.stanford.edu/entries/aristotle-biology/", "note": ""}
+  ]},
+  "c4645c33bc": {"verdict": "ok", "checks": [
+    {"claim": "Metaphysics XII: an eternal unmovable substance; 'there is something which moves without being moved'; the heavens depend on such a principle", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.12.xii.html", "note": ""},
+    {"claim": "Key quotation, XII.7 (Ross): 'The final cause, then, produces motion as being loved, but all other things move by being moved.'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.12.xii.html", "note": ""},
+    {"claim": "Wrong choice: 'the soul is the first origin and moving power of all that is' is Plato, Laws X (Jowett)", "result": "ok", "source": "https://classics.mit.edu/Plato/laws.10.x.html", "note": ""},
+    {"claim": "Wrong choice: 'And mind ruled the rotation of the whole, so that it set it in rotation in the beginning' is Anaxagoras (Fairbanks fr. 6)", "result": "ok", "source": "https://history.hanover.edu/texts/presoc/anaxagor.html", "note": ""},
+    {"claim": "Wrong choice and context: 'But without toil he swayeth all things by the thought of his mind.' is Xenophanes (Burnet fr. 25); his god abides 'moving not at all' (fr. 26)", "result": "ok", "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion", "note": ""},
+    {"claim": "Context: the unmoved mover moves as an object of love and desire, not by pushing", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": ""}
+  ]},
+  "f47c94c8ea": {"verdict": "ok", "checks": [
+    {"claim": "Key quotation, On the Heavens I.6 (Stocks): 'if one weight is twice another, it will take half as long over a given movement'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/heavens.1.i.html", "note": ""},
+    {"claim": "Wrong choice: 'When they are travelling through the void and meet with no resistance, the atoms must move with equal speed.' is Epicurus, Letter to Herodotus (DL 10.61, Hicks)", "result": "ok", "source": "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X", "note": ""},
+    {"claim": "Wrong choice: 'the tendency of each towards its kindred element makes the body which is moved heavy' is Plato, Timaeus (Jowett)", "result": "ok", "source": "https://classics.mit.edu/Plato/timaeus.html", "note": ""},
+    {"claim": "Wrong choice: 'The way up and the way down is one and the same.' is Heraclitus (Burnet fr. 69)", "result": "ok", "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos", "note": ""},
+    {"claim": "Context: nearly two thousand years later Galileo's experiments with rolling weights (inclined planes) showed the rule wrong; told without the Pisa legend", "result": "ok", "source": "https://www.pbs.org/wgbh/nova/galileo/expe_fobj_1a.html", "note": ""}
+  ]},
+  "6f4a3fb01d": {"verdict": "ok", "checks": [
+    {"claim": "Aristotle studied under Plato at the Academy about twenty years, until Plato died (347 BC)", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": ""},
+    {"claim": "Key: Aristotle held forms are in particular things, matter and form joined (hylomorphism), not in a separate realm", "result": "ok", "source": "https://grokipedia.com/page/Aristotle", "note": ""},
+    {"claim": "Context quotation, Metaphysics I.9 (Ross): to say the Forms are patterns that other things share in 'is to use empty words and poetical metaphors'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html", "note": ""},
+    {"claim": "Wrong choice and context: Augustine (Eighty-three Questions, q. 46, late 380s-390s, about 700 years after Aristotle) placed the ideas in the divine intelligence", "result": "ok", "source": "https://academic.mu.edu/taylorr/Reading_Groups/Translations.html", "note": ""},
+    {"claim": "Wrong choice and context: Plato taught the soul recollects what it knew before birth (Meno)", "result": "ok", "source": "https://classics.mit.edu/Plato/meno.html", "note": ""},
+    {"claim": "Wrong choice and context: the Stoics called universals 'figments of the mind'", "result": "ok", "source": "https://plato.stanford.edu/entries/stoicism/", "note": ""}
+  ]},
+  "85f0d7ef11": {"verdict": "ok", "checks": [
+    {"claim": "Telos means end or goal; the acorn-to-oak picture is a teachers' illustration (stem says 'Teachers often show')", "result": "ok", "source": "https://grokipedia.com/page/Telos", "note": ""},
+    {"claim": "Context quotation, Metaphysics IX.8 (Ross): 'the actuality is the end, and it is for the sake of this that the potency is acquired'", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.9.ix.html", "note": ""},
+    {"claim": "Context: his own examples were the seed (IX.7, 'the seed is not yet potentially a man') and the Hermes in the block of wood (IX.6); neither 'acorn' nor 'oak' appears in Metaphysics IX", "result": "ok", "source": "https://classics.mit.edu/Aristotle/metaphysics.9.ix.html", "note": ""},
+    {"claim": "Wrong choice: Anaxagoras, growth from bits of like kind already in food ('how could hair come from what is not hair?')", "result": "ok", "source": "https://history.hanover.edu/texts/presoc/anaxagor.html", "note": ""},
+    {"claim": "Wrong choice: Xenophanes, 'All things are earth and water that come into being and grow' (Burnet fr. 29)", "result": "ok", "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion", "note": ""},
+    {"claim": "Wrong choice: Parmenides, nothing comes into being", "result": "ok", "source": "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Parmenides_of_Elea", "note": ""}
+  ]}
+ },
+ "unit_notes": "Every quotation was matched to its primary text (Internet Classics Archive, Wikisource, Hanover). One minor context error (Q dc91858274: the Stoics did not 'answer' the Peripatetic title; their view came first). Two uncertain items: 0e5f28174c overstates the bronze statue as Aristotle's example for all four causes (his for matter, form and maker, not purpose); 2fbf6e86f3's Seneca wrong choice ('nature does not bestow virtue') states Aristotle's own view from Nicomachean Ethics II.1."}

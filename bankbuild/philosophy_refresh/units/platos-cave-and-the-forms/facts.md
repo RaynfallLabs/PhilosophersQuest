@@ -379,3 +379,14 @@ for". Other units: three-teachers-of-athens keys Socrates's teaching Plato and A
 plato-the-athenian keys mathematics learned among the Pythagoreans (so this unit sets no Pythagorean
 "lives" question); what-is-philosophy keys Aristotle's "truth above our friends"; heraclitus-and-parmenides
 keys the river; elements-and-atoms keys Democritus's atoms.
+
+## Added in the revision (2026-12-07)
+
+F46. The returning man, the prisoners' honours, and who sends the freed ones back (Republic VII, Jowett). 516e-517a: "and if there were a contest, and he had to compete in measuring the shadows with the prisoners who had never moved out of the den, while his sight was still weak ... would he not be ridiculous?" 519d-520c: the freed ones "must be made to descend again among the prisoners in the den, and partake of their labours and honours, whether they are worth having or not"; "Wherefore each of you, when his turn comes, must go down to the general underground abode"; "we have brought you into the world to be rulers of the hive, kings of yourselves and of the other citizens." So the prisoners would never honour or crown the man back from the light; it is the founders of the city who send the freed ones down to rule. Grokipedia reads the honours as "the prisoners' entrenched valuation of their illusory honors and competitions", and the threat to the freed man as a "violent backlash, akin to Socrates' trial in 399 BCE".
+   http://classics.mit.edu/Plato/republic.8.vii.html ; https://grokipedia.com/page/Allegory_of_the_cave
+
+F47. A reading of the puppet-carriers: Grokipedia (Allegory of the cave): "sophists manipulate perceptions for power, as evidenced by the puppet-masters behind the fire." Many readers take the men who carry the figures past the fire for the Sophists who shape what people believe; Plato's own key (F11) says the fire is the sun. (A wrong choice for what the fire stands for; said as "many readers".)
+   https://grokipedia.com/page/Allegory_of_the_cave
+
+F48. Simonides on justice, as Polemarchus reports him in Republic I (Jowett, 331e-332c): "He said that the repayment of a debt is just, and in saying so he appears to me to be right"; Socrates: "he really meant to say that justice is the giving to each man what is proper to him, and this he termed a debt." Socrates then shows the definition does not hold. Simonides of Ceos (about 556-468 BC) "was an ancient Greek lyric poet from the island of Ceos" (Grokipedia). In plain words: justice is paying back to each man what is owed to him. (A non-relativist rival to the Form of Justice.)
+   http://classics.mit.edu/Plato/republic.2.i.html ; https://grokipedia.com/page/Simonides_of_Ceos
