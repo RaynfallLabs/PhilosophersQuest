@@ -152,3 +152,35 @@ F35. Dates for the Theodicy's wrong choices: Voltaire was born in 1694 and Candi
 - paleys-watch-and-the-problem-of-evil keeps the problem of evil itself (Epicurus's questions in Hume's Philo); its not_here gives Leibniz's best possible world to this unit.
 - descartes-and-elisabeth carries "That God set soul and body going in step, like two clocks" as a wrong choice; this unit keys the clocks (Q2), so that question has one wrong choice keyed elsewhere.
 - Framing: NEUTRAL (moral_vision 3.10). The existence of God and the problem of evil are open questions; every question asks what Leibniz held and why, never whether he was right, with no believer's or sceptic's sneer.
+
+## Added in the revision (2026-12-08)
+
+F36. The Thirty Years' War (1618-1648), "a devastating series of interconnected conflicts centered in the Holy
+Roman Empire"; it began from "religious divisions between Protestant and Catholic factions" and grew into a
+wider contest among the great powers; it ended with the Peace of Westphalia, signed 24 October 1648 at Münster
+and Osnabrück (Grokipedia). SEP (F1): Leibniz was born "two years prior to the end of the Thirty Years War".
+So Q7's "two years before the end of the Thirty Years' War, which had begun as a fight between Catholic and
+Protestant states in Germany" sets the scene for his work to reunite the churches (F4).
+    https://grokipedia.com/page/Thirty_Years'_War ; https://plato.stanford.edu/entries/leibniz/
+
+F37. Irenaeus of Lyons (c. 130-202), Against Heresies (about 180) (Grokipedia, Irenaean theodicy: "humanity was
+created in an immature state, not in full perfection"; "akin to children at creation"; God permits evil "to
+instruct and edify"). Primary text (Roberts and Rambaut, New Advent): IV.38, "Why man was not made perfect from
+the beginning": "it was possible for God Himself to have made man perfect from the first, but man could not
+receive this, being as yet an infant", "man making progress day by day, and ascending towards the perfect";
+IV.39.1: "Man has received the knowledge of good and evil", "But how, if he had no knowledge of the contrary,
+could he have had instruction in that which is good?" In plain words: people were made like infants, to grow
+toward goodness by knowing evil. Not Leibniz's answer (his is the best whole, F13); keyed by no unit.
+    https://grokipedia.com/page/Irenaean_theodicy ; https://www.newadvent.org/fathers/0103438.htm ; https://www.newadvent.org/fathers/0103439.htm
+
+F38. QUOTATION. Heraclitus, fr. 61 in Burnet's Early Greek Philosophy (DK B102): "To God all things are fair and
+good and right, but men hold some things wrong and some right." (Checked on Wikisource; platos-cave-and-the-forms
+F43 uses it as a wrong choice, keyed by no unit.) In plain words: to God all things are good, and only people
+call some of them wrong. Not Leibniz's answer: he grants real evils and argues the whole is better with them (F13).
+    https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos (61)
+
+F39. QUOTATION. Spinoza, Ethics I, Prop. XI, "Another proof" (Elwes, Gutenberg #3800): "Of everything
+whatsoever a cause or reason must be assigned, either for its existence, or for its non-existence". So Spinoza
+too held a principle of sufficient reason (for Q4's context); the question "Why is there something rather than
+nothing?" is Leibniz's (F21).
+    https://www.gutenberg.org/cache/epub/3800/pg3800.txt (Part I, Prop. XI)

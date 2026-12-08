@@ -1,0 +1,132 @@
+{
+ "unit": "locke-and-berkeley",
+ "questions": {
+  "8da57c0787": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two of the three wrong choices repeat, almost word for word, the wrong choices of francis-bacon-knowledge-is-power Q4 (final), a question of the same shape (how to begin an inquiry): 'Doubt everything that can be doubted, then build on one truth beyond doubt' and 'Read nature as a book written in the language of mathematics'. Descartes's doubt is also a wrong choice in pascal-the-thinking-reed Q5. A player who has met the Bacon question strikes both from memory, so only Aristotle's choice is left beside the key. (The lead's ruling on aquinas-and-the-schoolmen had two reused decoys swapped for fresh ones.)",
+     "fix": "Swap at least the Galileo choice for a fresh one from the same age, e.g. Hobbes's method (Leviathan ch. 4: in geometry 'men begin at settling the significations of their words', which they call definitions): 'Settle the meaning of every word first, as geometers do'. Keep Descartes's doubt as the one keyed-elsewhere choice, or replace it too with a fresh real method of the age; record any new line in facts.md."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "On the researcher's doubt about 'his rooms in London, about 1671': it holds. SEP sets the friends' meeting in its account of Locke 'while living in London at Exeter House', and Grokipedia dates the first drafts to 1671. The Epistle itself says only 'at my chamber', so 'rooms in London' rests on SEP, not on Locke's words.",
+     "fix": "Add SEP's Exeter House sentence to F3 so the place has its own source line; the stem can stay."
+    }
+   ]
+  },
+  "4e724c3bc6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem frames a modest part ('not everyone could hope to be a Boyle ... his own part beside such men'). The midwife, the tuner and the under-labourer are all modest helpers, but Descartes's builder, who pulls down his own house to rebuild it, is a bold role, so the framing weakens it.",
+     "fix": "Optional: give Descartes a humbler real self-picture, or accept three strong choices; the question is sound."
+    }
+   ]
+  },
+  "0cc08c96b0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Hobbes also held that every conception is first begotten upon the organs of sense (Leviathan ch. 1), so 'the senses are the only windows' alone does not tell Locke from Hobbes; only the second window, reflection, does. The quotation is Locke's and the question is fair, but the context never says how Hobbes differs.",
+     "fix": "Add half a sentence to the context: Hobbes too traced all thought to the senses, but Locke added reflection, the mind's notice of its own workings, as a second source."
+    }
+   ]
+  },
+  "194b9ac46c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Shape is the quality common sense already treats as 'really in' a thing, and 'its crunching sound' is not a standing quality of a snowball at rest (Locke's own example names only white, cold and round). Coldness stays live for a science-minded student (temperature), so the question still discriminates, but one choice is weak.",
+     "fix": "Optional: swap 'Its crunching sound' for another of Locke's secondary kinds that a snowball has at rest, e.g. 'Its taste of snow-water' or 'Its smell'."
+    }
+   ]
+  },
+  "bf07af89cf": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "On the lead's check: the stem does not claim the wife's blindness caused the question; it sets it beside the puzzle in a relative clause. The implied link is in fact sourced: SEP (Molyneux's Problem) says 'Molyneux's interest was also personal as his wife lost her sight in the first year of their marriage', beside the age's fascination with optics. F10 records only the blindness, not SEP's sentence on his interest.",
+     "fix": "Add SEP's 'interest was also personal' sentence to F10. If the stem is touched, it may say it plainly and hedged: 'William Molyneux of Dublin, who wrote on optics and whose wife had lost her sight in the first year of their marriage, sent John Locke a puzzle.'"
+    }
+   ]
+  },
+  "078cc67786": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f082999a6e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'When no person is there to see them': God is called a person in Christian teaching, so a careful reader may think the stem has already ruled out the key. Berkeley's own words are 'nobody by to perceive them'. (Leibniz's monads are this question's one keyed-elsewhere idea: the leibniz unit keys the windowless monads.)",
+     "fix": "'What did he say becomes of the trees when no human being is there to see them?'"
+    }
+   ]
+  },
+  "d4b9916cb0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "69559dd172": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Once the stem says Berkeley never asked the riddle, the three wrong choices are all eighteenth-century philosophy books from the same circle (Boswell, Hume, Reid), and the key is the only one of another kind: later, popular and unnamed. A student who knows nothing picks the odd one out, since the stem has just told him the philosophers are the wrong place to look.",
+     "fix": "Make the four choices the same kind. For example, drop 'He never did' from the stem ('Many people credit George Berkeley with the riddle...') and offer: Berkeley's Principles of Human Knowledge (the real mix-up), an American magazine of the 1880s, a physics textbook of 1910, Ronald Knox's limerick on the tree in the Quad (each sourced in facts.md). Then the key is one of three modern sources and the misattribution stays live."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "On the researcher's doubt: neither source calls The Chautauquan (June 1883) the earliest form. Wikipedia gives it as the first item of its origin account without saying 'earliest'; Grokipedia does not mention it and says only that the current phrasing first appeared in the 1910 Mann and Twiss textbook. F27's 'it first appears in 1883' is an inference, yet the stem keys 'the earliest known form'.",
+     "fix": "Either key what both sources state ('Where did the riddle, in the wording most people know, first appear in print?' -> a physics textbook of 1910), or hedge the stem to 'the earliest printing that researchers have found' and have the fact-checker confirm 1883 with a second source; record which in F27."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem prints Berkeley's 'trees in a park ... with nobody by to perceive them', the same passage Q7 (f082999a6e) builds on. It gives nothing away, but two of ten questions now rest on one passage.",
+     "fix": "Optional: cite the books in a closet (also Principles sect. 23) here instead of the trees."
+    }
+   ]
+  },
+  "6002330665": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only college among three colonies, and the stem's 'Irish clergyman' fits a college best. Worse, 8th-grade US history teaches the other three: Pennsylvania was William Penn's (1681) and Georgia Oglethorpe's, and Carolina's constitution (1669) and Pennsylvania both came before Berkeley was born (1685), so a man waiting at Newport in 1729 could not have 'hoped to found' them. Knowledge of other men, not of Berkeley, leaves Georgia and the key.",
+     "fix": "Use four plans of the same kind by clergymen of the colonial age, none founded before Berkeley's time and none his, e.g. 'A college in New Jersey to train ministers for the colonies' (the College of New Jersey, 1746), 'A school in Connecticut to teach Native American boys' (Eleazar Wheelock, 1754), 'A college in Virginia to train the colony's clergy' (James Blair; or another real later plan). Source each in facts.md and update the context."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The life fact is tied to a poem line and a California city's name, not to his thought. The SEP line already in F20 gives the real link: he believed Europe was declining and the New World offered hope of a new golden age.",
+     "fix": "Put that belief in the stem: 'Believing that Europe was in decline and that the New World offered hope of a new golden age, George Berkeley, an Irish clergyman, crossed the Atlantic...'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The order of the stem suggests he wrote the poem while waiting at Newport; it is usually dated before he sailed (written 1726, printed 1752), and the fact sheet records no date for it. The context's 'when he sailed home he gave the farm and many books to Yale' compresses a gift made after his return.",
+     "fix": "'His hopes for the New World had gone into a poem...'; context: 'after he went home he gave the farm and many books to Yale'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered: how the Essay began (Q1), the under-labourer among the scientists (Q2), sensation and reflection, the dark room (Q3), primary and secondary qualities (Q4), Molyneux's question, owned here (Q5), esse est percipi (Q6), God perceiving the unperceived (Q7), Johnson's stone (Q8), the falling-tree misattribution (Q9), Bermuda and Newport (Q10). Missing core fact: Locke's case against inborn ideas (Essay Book I; F5: 'Whatsoever is, is' unknown to 'all children and idiots'), the scope's first claim and a fresh one (history keys the white paper, not the innate-ideas argument); a reviser could swap it in for Q2 or Q10. Berkeley's aim against scepticism and atheism (F14) is also unasked; acceptable at 10. Strands: lives 3, words 3, ideas 3, how 1. Locke, Berkeley and Johnson are each keyed once. When and where: Q1 places Locke in London about 1671 with the turning point it gave his book; Q10 places Berkeley at Newport. Berkeley's Irish birth and Trinity College Dublin appear only in contexts. The lead's checks: no stem is a near-copy of a history stem (history T1 keys the white paper; Q3 asks a different line in attribution form). spinoza Q6 carries Berkeley's 'to be is to be perceived' as its one keyed-elsewhere choice; its other choices (Hobbes's bodies only, Aristotle's single substance) are keyed nowhere, so the rule holds. 'London, about 1671' is sound (SEP's Exeter House account; Grokipedia's 1671 drafts). The 1883 magazine is not called the earliest by either source (Q9). The poem-to-Bermuda bridge is sound as worded, since the stem says only 'hopes for the New World' and the poem's title is about America, but Q10 should not imply it was written at Newport. Molyneux's wife's blindness is not claimed as the cause; SEP says his interest 'was also personal' (Q5). Life facts: Q1 and Q2 tie the life to the work well; Q10's link is thin (see there). Q7's monads choice is its one keyed-elsewhere idea (leibniz keys the windowless monads)."
+}

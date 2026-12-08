@@ -1,0 +1,113 @@
+{
+ "unit": "david-hume",
+ "questions": {
+  "528dae53cb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key shares 'human' with the stem ('A Treatise of Human Nature', 'the study of human nature' -> 'observation of human life') and no wrong choice does. 'Experience and observation' is also the modern default for any study, and 'The authority of Aristotle, as the schools taught him' reads as plainly out of date for an Enlightenment book, so a student who knows nothing has two live choices at most and the stem's word points to the key.",
+     "fix": "Key: 'Experience and careful observation' (drop 'of human life'). Replace the Aristotle choice with a rival that sounds scientific to a modern student, e.g. David Hartley's (Observations on Man, 1749): 'The workings of the nerves and brain, as physicians study them'. Source it in facts.md."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The France retreat is tied to the book (he went to live cheaply and study, and wrote the Treatise there), which is good. 'The town whose Jesuit college had schooled René Descartes' is left as an unexplained irony: it works as a lure toward the Descartes choice but explains nothing in Hume's thought.",
+     "fix": "Make the point in the context: in Descartes's own school town Hume wrote a book that built on experience, not on Descartes's certain ideas."
+    }
+   ]
+  },
+  "b3c67434db": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d939830a32": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The first volume to appear (1754) was titled The History of Great Britain (the Stuart reigns, F47); 'History of England' is the finished work's title. The key is defensible, and 'A history of Scotland' stays wrong (that was William Robertson's), but a reader who knows the first title may pause.",
+     "fix": "Context: add that the first volume came out as The History of Great Britain before the whole became The History of England."
+    }
+   ]
+  },
+  "15a8642d6d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "596576dfe3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be read off the quotation. ''Tis not contrary to reason to prefer...' becomes 'Reason can judge ... not what a person wants' ('prefer' -> 'wants', 'not contrary to reason' -> 'reason cannot judge'), a restatement. Kant's choice, 'Every wicked choice goes against reason itself', is flatly contradicted by the line, and the stem's 'not recommending the choice' strikes any reading that endorses it, so Hobbes's and Socrates's choices, which are about motives, not reason, are the only other live ones.",
+     "fix": "Keep the line as the given and ask what the line does not say: 'A passion, Hume went on, can be called unreasonable in only two cases. What are they?' Key: 'When it rests on a false belief, or picks means that cannot reach its end' (T 2.3.3.7, F14). Wrong choices: 'When it is too strong, or lasts too long', 'When it would harm other people, not only oneself', 'When it goes against nature, as the Stoics taught' (or other rival tests, each sourced). The finger line stays in the stem as the extreme case."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'No one does wrong knowingly' is already a wrong choice in women-of-medieval-learning Q1 and augustine-of-hippo Q5 (both final); this would be its third use as a lure.",
+     "fix": "The rewrite above drops it."
+    }
+   ]
+  },
+  "77953ef5ff": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "All three wrong choices already appear elsewhere in the bank. Plato's charioteer is keyed by platos-stories-of-love-and-the-soul (the one keyed-elsewhere choice allowed). Descartes's 'the will, rightly directed' is the same lure, almost word for word, in spinoza Q4 ('By the will, which rightly directed can win full power over the passions'), a question on the same theme (how a person masters the passions). Rousseau's divine voice of conscience is a wrong choice in kant-bentham-and-mill Q11. A player who has met those units strikes all three from memory, so the question tests other units, not Hume.",
+     "fix": "Replace Descartes's will with a fresh real view of the age, e.g. Hobbes's deliberation (Leviathan ch. 6: 'the last appetite, or aversion, immediately adhering to the action ... is that we call the WILL'): 'The last of the desires and fears that take turns in the mind wins'. Keep the charioteer as the one keyed-elsewhere choice; replacing Rousseau's conscience too would be better still. Source each in facts.md."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem sets up what 'people often ... say', and the key is the only choice that answers that set-up directly ('mistaken for reason'), which reads as the expected twist.",
+     "fix": "Optional: give one wrong choice its own twist on the common view, so the key is not the only one that corrects it."
+    }
+   ]
+  },
+  "e19da7e3b3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "39d7e0ead4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Rousseau's choice (83 characters) is far longer than the other three (about 50). The key is the only line that speaks well of custom, which a player who knows Hume's view uses, and that is fair knowledge, but the odd length draws the eye.",
+     "fix": "Optional: swap in a shorter real line on custom or habit by Rousseau or another writer of the set, recorded in facts.md; never trim a quotation into words the translation does not print."
+    }
+   ]
+  },
+  "3df7298b98": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The line ('no less intelligible a proposition, and implies no more contradiction, than the affirmation') is heavy for 8th grade. Attribution needs only the sun, but a short gloss would let the student take in what it says. On the lead's check: the line is Enquiry 4.2, from the fork passage, but the scope gives the sun to this unit and the fork unit's not_here says so; the context teaches induction, not the fork.",
+     "fix": "Optional: after the quotation add a plain gloss that does not hint at the thinker, e.g. 'In plain words, a sunless tomorrow is no contradiction.'"
+    }
+   ]
+  },
+  "e390fec7ed": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "As the researcher feared, it is guessable. 'Every argument from experience ... takes one thing for granted' points straight at 'the future will be like the past' (experience is the past), and the key is the shortest (38 characters against 48-64) and the plainest of the four, beside three technical principles of the rationalists.",
+     "fix": "Ask the step after it, which common sense does not supply: 'Hume said no argument from experience can prove that the future will be like the past. Why not?' Key: 'Any such argument would take for granted the very thing it set out to prove' (EHU 4.19, 'going in a circle'). Wrong choices: 'No one has yet seen enough cases to be sure' (the common misreading), 'The senses may deceive us, as they do in dreams' (Descartes), 'Only God, who made nature's laws, knows whether he will change them'. Keep the bread in the stem."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered: the Treatise written in France on experience (Q1), 'dead-born' and the Enquiry (Q2), the library and the History (Q3), the slave of the passions (Q4), the finger (Q5), calm passions (Q6), the billiard balls and habit (Q7), custom the great guide (Q8), the sun (Q9), the bread and the future like the past (Q10). The lead's checks: no question takes the fork, miracles or is and ought (Q9's sun line comes from the fork passage of Enquiry 4, but the scope and the fork unit's not_here both give the sun to this unit), nor the Dialogues, nor the bundle self. No 'how' question; none is needed. Strands: lives 3, words 3, ideas 4, how 0. Hume is keyed once (Q9). When and where: Q1 places him in France in the 1730s writing the Treatise and Q3 in Edinburgh in the 1750s writing the History, each tied to the work. Life facts: Q2 and Q3 tie the life to the work well; Q1's Descartes detail is decoration (low). Cluster: four of ten questions sit on cause, custom and induction, and Q7 (habit is the source of the idea of cause) and Q8 (custom the great guide) key nearly the same idea in two forms; acceptable since the scope is these, but if one question is rewritten, the cheerful death described by Smith and Boswell is in the scope (history keys only Smith's public letter) and Hume's fame as a historian rather than a philosopher is already used. Keyed-elsewhere choices, one per question: Pascal's heart (Q4), the charioteer (Q6), occasionalism (Q7, al-ghazali), sufficient reason (Q10, leibniz Q4), Descartes's clear and distinct rule (Q1). kant-bentham-and-mill Q5 carries the slave line as its one keyed-elsewhere choice (its other lines, Emile's first line and the crooked timber, are keyed nowhere yet)."
+}

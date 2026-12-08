@@ -387,3 +387,55 @@ itself", F14).
 - Other units use Spinoza as a wrong choice: descartes-and-elisabeth (mind and body one thing seen two
   ways) and voltaire-candide-and-tolerance (nature has no ends). This unit keys neither of those ideas.
 - Theology keeps scripture; the TTP's reading of the Bible is told here as Spinoza's argument, attributed.
+
+## Added in the revision (2026-12-08)
+
+F35. QUOTATION. Pascal, Pensées 210 (Trotter), checked on Gutenberg #18269: "The last act is tragic, however
+happy all the rest of the play is; at the last a little earth is thrown upon our head," (the fragment goes on;
+only these words were checked). Q2 uses the first clause as a full sentence. Keyed by no unit
+(pascal-the-thinking-reed keys other fragments).
+    https://www.gutenberg.org/files/18269/18269-h/18269-h.htm (no. 210)
+
+F36. The Stoics on fate and assent. Chrysippus (c. 280-206 BC, head of the Stoa from 232 BC): fate ensures
+"everything occurs necessarily according to antecedent causes", yet "while external events are fated, internal
+assent to impressions remains 'up to us' (eph' hēmin)"; a cylinder "rolls straight when pushed due to its
+inherent shape" (Grokipedia). IEP (as boethius-and-the-consolation F26 records): assent is "in our power". In
+plain words: all things happen by fate, yet a man's assent to what seems true is his own. Spinoza denies it:
+"In the mind there is no absolute or free will" (Ethics II.48, F15), and his Part V preface rejects the Stoics'
+claim that we can absolutely govern the emotions by the will (F16).
+    https://grokipedia.com/page/Chrysippus ; https://iep.utm.edu/chrysipp/
+
+F37. QUOTATIONS. Leibniz, Theodicy (1710), Part I (Huggard, Gutenberg #17147). Sec. 45: "There is always a
+prevailing reason which prompts the will to its choice, and for the maintenance of freedom for the will it
+suffices that this reason should incline without necessitating." Sec. 43: "The case corresponds to that of
+the famous saying, Astra inclinant, non necessitant". In plain words: reasons incline the will toward a
+choice, but never force it. (The leibniz unit does not key this.)
+    https://www.gutenberg.org/files/17147/17147-h/17147-h.htm (Part I, secs. 43, 45)
+
+F38. The Latin of Ethics IV, Preface (Latin Wikisource): the quoted sentence reads "aeternum namque illud et
+infinitum Ens, quod Deum seu Naturam appellamus" (the page prints a stray full stop after "seu"); a few lines
+later: "Ratio igitur, seu causa, cur Deus seu Natura agit, et cur existit, una eademque est." The form with
+"sive" is in the proof of IV.4: "ipsa Dei sive Naturae potentia". SEP and most books quote the phrase as
+"Deus sive Natura" (F13).
+    https://la.wikisource.org/wiki/Ethica/Pars_quarta_-_De_servitute_humana_seu_de_affectuum_viribus
+
+F39. The Kabbalah in Spinoza's community, and his scorn for it. Isaac Aboab da Fonseca "was one of the religious
+leaders who excommunicated philosopher Baruch Spinoza in 1656"; "Aboab had mystical kabbalistic leanings,
+publishing texts on it", and he "translated from Spanish into Hebrew the works of the kabbalist Abraham Cohen
+de Herrera", Sha'ar ha-Shamayim and Beit Elohim (Amsterdam, 1655) (Wikipedia; Grokipedia has no page for him).
+TTP ch. IX (Elwes, Gutenberg #990, para. 66): "I have read and known certain Kabbalistic triflers, whose
+insanity provokes my unceasing astonishment"; just before, he reports those who hold the variant readings
+"the symbols of profoundest mysteries" and that "mighty secrets lie hid" even "in the very form of the
+letters", and says "I find in their writings nothing which has the air of a Divine secret, but only childish
+lucubrations." In plain words: the Kabbalists sought great secrets hidden in the very letters of the Bible, a
+view his community's rabbis honoured and his books scorned. (The judge's suggested choice, Isaac Aboab's side of
+a 1630s quarrel with Morteira over the world to come, could not be found on Wikipedia's Aboab or Morteira pages
+or on Grokipedia, so it is not used.)
+    https://en.wikipedia.org/wiki/Isaac_Aboab_da_Fonseca ; https://www.gutenberg.org/cache/epub/990/pg990.txt (ch. IX)
+
+F40. Galileo's Two New Sciences. After the 1633 condemnation the Inquisition's decree covered "the printing of
+Galileo's works without permission"; "the manuscript later smuggled abroad for publication", with the French
+ambassador François de Noailles as an intermediary, and the first edition "appeared in 1638 from the Elzevir
+press in Leiden" (Grokipedia). In plain words: it was smuggled out of the country and printed by a foreign
+press. (Q10's wrong choice; keyed by no unit.)
+    https://grokipedia.com/page/Two_New_Sciences
