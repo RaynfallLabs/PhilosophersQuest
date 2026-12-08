@@ -1,0 +1,126 @@
+{
+ "unit": "paleys-watch-and-the-problem-of-evil",
+ "questions": {
+  "75f7f8584d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Newton had argued for an intelligent maker of the solar system in the Principia (1713)'. The Principia first appeared in 1687; the General Scholium with that argument was added in the second edition of 1713 (F37).",
+     "fix": "'in the General Scholium added to the second edition of his Principia (1713)'."
+    },
+    {
+     "axis": "stance",
+     "severity": "low",
+     "what": "Context: 'so it must have had a maker, and living things show the same marks of design' follows a colon in the narrator's voice and can read as the Chronicler's own claim about living things.",
+     "fix": "'...so, he argued, it must have had a maker, and living things show the same marks of design.' History T1 keys the watch from the same passage; this question keys the author, the attribution form the overlap rule allows."
+    }
+   ]
+  },
+  "4feb49f68c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Restatement. The quotation already says the world is 'more an animal or a vegetable, than ... a watch', and the key repeats its shape ('more likely ... living things than a planning mind'). The quote's 'than a watch' contradicts the two design choices (Paley's breeding watch that still needs a designer, Plato's divine craftsman), and Heraclitus's fire has nothing living in it, so a reader who knows nothing of Hume answers from the stem.",
+     "fix": "Drop the quotation and the 'doubter' label so the choices stay live: 'Philo, one of the three speakers in David Hume's Dialogues Concerning Natural Religion, argued over what the world most resembles, and so what its cause is likely to be. What did he say?' Key: 'It is more like an animal or a plant, so its cause is more likely birth and growth than a plan'. Keep the three wrong choices (Plato's living creature is then a real rival). Quote Part VII in the context."
+    }
+   ]
+  },
+  "af627e642b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9e1bf2cc68": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice of its kind: the three wrong choices are all 'printed it now under a disguise' (false city, dead man's name, foreign doctor) and the key alone is 'held it back'. The T4 bank also already asks this shape several times (the-encyclopedists a1ca7e7b4e: a bold author in trouble, 'what did he do with his boldest books?', key 'printed after his death'; spinoza fdd59fea8f; leibniz bf11e5de4a; the-transcendentalists' last question), so 'after his death' is becoming a guessable pattern in the tier.",
+     "fix": "Break the odd-one-out: keep two 'printed now' disguises (the false city; the dead man's name) and give a second 'held back' choice that is plainly false for the Dialogues, such as 'Held it back, and left it sealed in a library for a hundred years', in place of the foreign doctor (which also drops the choice voltaire e8602f072f keys). Better still, the lead may swap this question for a lives question on Paley himself (see unit notes), since the posthumous key repeats across the tier."
+    }
+   ]
+  },
+  "3eee444a31": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "Double-barrelled. The stem asks only 'Which came first?', but the two 'Hume's' choices differ on a different and obscure point (whether Paley named Hume, which he did only once, in ch. 26, on idleness), so a student who knows the order is left with a 50/50 decided by a detail an 8th grader will not meet. The order itself is also taught by 9e1bf2cc68's key (printed after Hume's death) and 4feb49f68c's context ('Paley later answered').",
+     "fix": "Let the order decide: choices 'Hume's, printed after his death; Paley wrote with its doubts already in print' / 'Paley's; Hume wrote his Dialogues to answer it' / 'Paley's; Hume died before he could finish a reply' / 'Both came out in the same decade, neither knowing the other'. Or replace it with a lives question on Paley (unit notes)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'David Hume's Dialogues ... and William Paley's Natural Theology ..., one book arguing for design and the other doubting it' maps in reading order to Hume arguing for design and Paley doubting it, the reverse of the truth.",
+     "fix": "'..., the first doubting the argument from design and the second making it.' or 'one doubting design and the other arguing for it'."
+    }
+   ]
+  },
+  "e4b6a67360": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "stance",
+     "severity": "low",
+     "what": "Context: '..., so design alone cannot prove one perfect God' follows a colon in the narrator's voice. The next sentence balances it with Philo's Part XII concession, which is good symmetry, but the clause itself should stay Philo's.",
+     "fix": "'..., so, Philo argues, design alone cannot prove one perfect God.'"
+    }
+   ]
+  },
+  "9bdd1a34ea": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice of its kind: three choices are Epicurean sources that would preserve his own words (his letter in Diogenes Laertius, a follower's wall at Oenoanda, a Herculaneum scroll) and only the key is an outside reporter. With the stem's 'it is still often credited to Epicurus' hinting that the credit is doubtful, a student who knows nothing picks the outsider. The facts themselves are told accurately: no surviving writing of Epicurus has it, Lactantius gave it in order to answer it, and the context rightly says Sextus Empiricus's version is older (the units.json scope's 'earliest written form' line is wrong and the draft does not repeat it).",
+     "fix": "Drop 'still' ('and it is often credited to Epicurus'), and make one wrong choice a second outside report that does not contain it, such as 'A Roman dialogue on the gods, in which an Epicurean speaker sets out his school's view' (Cicero's On the Nature of the Gods, Book I, Velleius; the reviser checks that Velleius gives no such argument), in place of the Herculaneum scroll."
+    }
+   ]
+  },
+  "8e45312e23": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Epicurus's own theology sits next to epicurus-and-the-cynics (T2), whose 3003cebbc8 keys study of nature freeing the mind from fear of the gods and whose 7eafeb8b0c context says 'the gods trouble no one'. No unit keys the untroubled gods themselves, so this is not a duplicate key, and setting the real Epicurus against the puzzle credited to him goes a grade deeper.",
+     "fix": "None needed; the card should not re-teach the four-part cure as this unit's own."
+    }
+   ]
+  },
+  "c9cfadd1ce": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ecbd988c19": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "A wrong choice is partly true of Hick. Demea's 'The evils of this life are set right in other places and a life to come' is part of Hick's own theodicy: Grokipedia (Irenaean theodicy) says Hick 'extended the theodicy eschatologically', with an afterlife 'redeeming earthly sufferings' and soul-making that 'continues post-mortem'. A student who knows Hick could defend it.",
+     "fix": "Swap it for Cleanthes's answer in Dialogues Part X (F21), which Hick did not hold: 'There is far more health, pleasure and happiness in the world than misery' (Cleanthes: 'Health is more common than sickness; pleasure than pain; happiness than misery'), and change the context's last clause to name Cleanthes."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "Context: Keats 'wrote to his brother that the world is not \"a vale of tears\" but \"The vale of Soul-making\"'. Keats wrote that the superstitious call it 'a vale of tears' and 'Call the world if you please \"The vale of Soul-making\"'; he did not write 'not ... but'. The letter was also to George and Georgiana together.",
+     "fix": "'In 1819 Keats wrote to his brother and sister-in-law that the misguided call the world \"a vale of tears\", and asked them instead to call it \"The vale of Soul-making\"; ...'"
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Three unfamiliar names (Hick, Irenaeus, Keats) in one stem is heavy for 8th grade, though the question asks the idea, not the names.",
+     "fix": "Optional: drop Irenaeus from the stem and leave him to the context: 'John Hick, an English philosopher of the 1900s, built an answer to the problem of evil on a phrase from a letter by the poet John Keats. What was that answer?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "NEUTRAL unit, and it holds: no verdict in either direction. Every claim is attributed (Paley, Philo, Lactantius, Hick; Darwin only as the reply in 4feb49f68c's and af627e642b's contexts); no wrong choice marks a thinker wrong as philosophy, only as not what this man said; e4b6a67360's context gives Philo's Part XII concession, good symmetry. Two context clauses in the narrator's voice (75f7f8584d, e4b6a67360) want 'he argued' / 'Philo argues'. The Epicurean paradox is told accurately (9bdd1a34ea): known through Lactantius, who gave it to answer it; no surviving Epicurus text has it; Carneades suggested; Sextus's version older. The units.json scope line 'the earliest written form of the argument is in ... Lactantius' is wrong (F23): the lead should correct it so the card does not copy it. Cross-unit: 8e45312e23 keys Epicurus's untroubled gods; no other unit keys that idea (epicurus-and-the-cynics 3003cebbc8 keys freeing the mind from fear of the gods and of death, a different fact), so NO cross-unit duplicate key. boethius-and-the-consolation 7221c4f4a3 carries it as its only keyed-elsewhere choice (Thrasymachus and Mani are keyed nowhere), and the-first-questioners-of-ionia c7d0c9b9ab carries Principal Doctrines 1 word for word as its only one (Plato's Republic II line and Heraclitus's 'God is day and night' keyed nowhere): both stay within the one-choice rule. ecbd988c19 keys soul-making; leibniz a8fc38fdda's Irenaeus choice is now keyed elsewhere, and its other choices (Heraclitus's 'To God all things are good', Spinoza's 'modes of thinking') are keyed nowhere, so leibniz still carries exactly one. Other one-keyed-elsewhere choices: 4feb49f68c (Heraclitus's fire), 9e1bf2cc68 (Candide's Doctor Ralph), c9cfadd1ce and ecbd988c19 (Augustine's privation, used as a wrong choice in both; consider a fresh rival in one). Gaps: William Paley, the unit's title thinker, has no lives question (his Church of England calling, Cambridge, Natural Theology written last and in illness to complete his system, F1-F2, appear only in contexts), and both lives questions (9e1bf2cc68, 3eee444a31) sit on the publication of Hume's Dialogues; replacing one with a Paley lives question tied to his work would fix both. The scope's free-will answer is taught only in c9cfadd1ce's context (unkeyed; acceptable given F27). History T1 keys the watch; 75f7f8584d keys the author (allowed attribution form); history T5's 'no one has seen a universe made' is not asked. Strands: words 3, ideas 4, lives 2, how 1."
+}
