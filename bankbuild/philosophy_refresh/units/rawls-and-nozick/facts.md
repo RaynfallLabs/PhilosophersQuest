@@ -188,3 +188,14 @@ F50. René Descartes, Meditation I: "there exist no certain marks by which the s
 - History bank: no overlap (the Foot hits are foot-binding).
 - No other philosophy unit names Rawls, Nozick, Foot or the trolley.
 - Utilitarianism belongs to the pilot kant-bentham-and-mill; its idea appears here once, as a wrong choice.
+
+## Added in the revision (2026-12-08, WebFetch only)
+
+F51. QUOTATION. Nozick on natural gifts, ASU ch. 7, p. 226: "Whether or not people's natural assets are arbitrary from a moral point of view, they are entitled to them, and to what flows from them." (Open Library search-inside: the 1974/75 Basic Books text, and Sandel, Liberalism and the Limits of Justice, citing "1974: 226"; also Pojman, Okin, Lamont.) In plain words: deserved or not, a person's gifts are his, and so is all that flows from them.
+    https://openlibrary.org/search/inside?q=%22they%20are%20entitled%20to%20them%2C%20and%20to%20what%20flows%20from%20them%22
+
+F52. CORRECTION to F34. The footbridge case is already in Thomson's 1976 paper, "Killing, Letting Die, and the Trolley Problem" (The Monist 59, no. 2, April 1976, pp. 204-217): "(7) George is on a footbridge over the trolley tracks", where he could shove a fat man off the bridge into the trolley's path (the text as reprinted from The Monist in Pojman, Ethical Theory, 2001 and 2010, and in Thomson's Rights, Restitution, and Risk, 1986). Her 1985 Yale Law Journal essay "The Trolley Problem" came back to the cases (it named the Fat Man and added the Loop). No question dates the bystander-at-the-switch version.
+    https://openlibrary.org/search/inside?q=%22Monist%22%20%22George%20is%20on%20a%20footbridge%22 ; https://en.wikipedia.org/wiki/Trolley_problem
+
+F53. A Theory of Justice opens with a Preface ("In presenting a theory of justice I have tried to bring together into one coherent view..."); "Justice is the first virtue of social institutions..." (F12) is the first sentence of chapter I, section 1. (Open Library search-inside of the 1971 Belknap edition shows "PREFACE In presenting a theory of justice...".)
+    https://openlibrary.org/search/inside?q=%22In%20presenting%20a%20theory%20of%20justice%20I%20have%20tried%20to%20bring%20together%22
