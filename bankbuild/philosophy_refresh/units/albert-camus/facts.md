@@ -181,8 +181,8 @@ and only in rare, narrow cases is political violence justified; "revolt too has 
 Wikipedia (Sartre): the book expressed "his strong disdain for communism, political violence, and
 authoritarianism." Its last part, "Thought at the Meridian" (Wikiquote, p. 313): "Real generosity
 toward the future consists in giving all to the present." (French: "La vraie générosité envers
-l'avenir consiste à tout donner au présent.") SEP's critique: the book dwells almost only on
-Communist violence and largely leaves out Nazism, colonialism and Hiroshima.
+l'avenir consiste à tout donner au présent.") SEP's critique: the book says little
+about colonialism (not used; the history bank keeps the Algerian War).
     https://plato.stanford.edu/entries/camus/ ; https://iep.utm.edu/camus/ ; https://en.wikipedia.org/wiki/Jean-Paul_Sartre ; https://en.wikiquote.org/wiki/Albert_Camus ; https://fr.wikipedia.org/wiki/L%27Homme_r%C3%A9volt%C3%A9
 
 F17. The record behind "slave camps": about 18 million people passed through the Soviet Gulag's
@@ -340,6 +340,32 @@ F35. Karl Marx, introduction to A Contribution to the Critique of Hegel's Philos
 soulless conditions. It is the opium of the people." (in marx-and-the-record's scope; counted as
 keyed elsewhere.)
     https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm
+
+F36. Plato, Gorgias (Jowett): Socrates gets Polus to agree that "he who is punished is delivered from
+the evil of his soul" and that justice "punishes us, and makes us more just, and is the medicine of
+our vice"; the wrongdoer who goes unpunished is "the most miserable of all men". In plain words:
+punishment justly borne cures the soul. Not keyed anywhere.
+    https://www.gutenberg.org/cache/epub/1672/pg1672-images.html
+
+F37. Thomas Hobbes, Leviathan (1651): sovereign power is absolute and undivided, made by covenant,
+and subjects have no right to rebel, save to defend their own lives (KEYED by
+hobbes-locke-and-rousseau: "Give one sovereign almost unlimited power, with no right to rebel"; its
+one appearance here counts as the question's one keyed-elsewhere choice).
+    bankbuild/philosophy_refresh/units/hobbes-locke-and-rousseau/facts.md (F6) ; https://grokipedia.com/page/Leviathan_(Hobbes_book)
+
+F38. Niccolò Machiavelli, The Prince (written 1513, printed 1532), ch. 15: "it is necessary for a
+prince wishing to hold his own to know how to do wrong, and to make use of it or not according to
+necessity." Not keyed (machiavelli-more-and-erasmus keys "The ends justify the means" as a
+misattribution, and ch. 17's fear and love).
+    bankbuild/philosophy_refresh/units/machiavelli-more-and-erasmus/facts.md (F11)
+
+F39. Sartre's politics in the years of the quarrel (sartre-and-beauvoir F17, recorded there, not
+keyed): never a member of the French Communist Party (SEP), he was its fellow traveller in the early
+1950s; he held the Soviet Union to be a "revolutionary" state and, after visiting it in 1954, said he
+had found "complete freedom of criticism" there (Wikipedia); he denounced the Soviet crushing of the
+Hungarian uprising in 1956 (Grokipedia). With F18 (violence at times necessary for change), this is
+Sartre's side stated in his own terms, not a caricature.
+    bankbuild/philosophy_refresh/units/sartre-and-beauvoir/facts.md (F17) ; https://plato.stanford.edu/entries/sartre/ ; https://en.wikipedia.org/wiki/Jean-Paul_Sartre
 
 ## Misconceptions and mix-ups
 
