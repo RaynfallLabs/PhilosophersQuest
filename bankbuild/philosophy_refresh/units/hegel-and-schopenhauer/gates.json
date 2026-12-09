@@ -1,8 +1,8 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "10b0f298c0": {
+  "f08eeadcac": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -28,7 +28,7 @@
    "info": [],
    "flag": []
   },
-  "0377c23afe": {
+  "571fe03413": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -52,20 +52,19 @@
    "info": [],
    "flag": []
   },
-  "384b5e7934": {
+  "3a2982df8a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(34<40)"
+    "voice: short(31<40)"
    ],
    "flag": []
   },
-  "f86f9adfbb": {
+  "98a1af05d4": {
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
-    "voice: long(75>70)"
+    "voice: long(74>70)"
    ],
    "flag": []
   }

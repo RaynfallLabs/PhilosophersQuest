@@ -117,8 +117,8 @@ F30. Friedrich Nietzsche, born 15 October 1844 at Röcken, Prussia, died 25 Augu
 F31. Plato, Republic III, 401d (Jowett): "musical training is a more potent instrument than any other, because rhythm and harmony find their way into the inward places of the soul, on which they mightily fasten, imparting grace".
     http://classics.mit.edu/Plato/republic.4.iii.html
 
-F32. Walter Pater (born 4 August 1839, Stepney, London; died 30 July 1894), English critic; his essay "The School of Giorgione", added to the 1877 edition of The Renaissance (first edition 1873): "All art constantly aspires towards the condition of music."
-    https://grokipedia.com/page/Walter_Pater ; https://www.gutenberg.org/cache/epub/2398/pg2398-images.html
+F32. Walter Pater (born 4 August 1839, Stepney, London; died 30 July 1894, Oxford), English critic; his essay "The School of Giorgione" first appeared in the Fortnightly Review in 1877 and entered The Renaissance (first edition 1873) only in the third edition, 1888: "All art constantly aspires towards the condition of music." [Corrected at revision, 2026-12-08: this line first said the essay was "added to the 1877 edition of The Renaissance", as Grokipedia wrongly says. Wikipedia (Walter Pater): "An essay on 'The School of Giorgione' (Fortnightly Review, 1877), added to the third edition (1888)"; the fact-check found no such essay in the contents of the 1877 second edition (https://archive.org/stream/renaissancest00pate/renaissancest00pate_djvu.txt).]
+    https://en.wikipedia.org/wiki/Walter_Pater ; https://grokipedia.com/page/Walter_Pater ; https://www.gutenberg.org/cache/epub/2398/pg2398-images.html
 
 F33. Rival bases of morality. Kant, Groundwork, First Section (Abbott; kant-bentham-and-mill F42): "Duty is the necessity of acting from respect for the law." Rousseau, Emile, Book IV (Foxley; kant-bentham-and-mill F28): "Conscience! Conscience! Divine instinct, immortal voice from heaven". Divine command theory holds that "moral rightness and wrongness are grounded in the commands of a divine being"; William of Ockham and John Duns Scotus held voluntarist versions (Grokipedia).
     https://www.gutenberg.org/files/5682/5682-h/5682-h.htm ; https://www.gutenberg.org/files/5427/5427-h/5427-h.htm ; https://grokipedia.com/page/Divine_command_theory
@@ -150,3 +150,23 @@ F36. Kant died on 12 February 1804 in Königsberg (kant-bentham-and-mill F1); Fi
 - `overlap_hegel-and-schopenhauer.txt`: the history bank asks nothing on Hegel, Fichte or Schopenhauer (its one hit is Robespierre); the only other refresh unit on this ground is who-named-the-fallacies (Schopenhauer's Art of Being Right), whose facts are not asked here.
 - Lines or ideas keyed by other units, used here as a wrong choice at most once a question: Marx's class struggles (marx-and-the-record), Marx's estranged labour (marx-and-the-record), Kant's duty (kant-bentham-and-mill), Spinoza's one substance (spinoza).
 - Old-bank topics quarried (hegels-dialectic, hegels-philosophy-of-history, the-master-slave-dialectic, schopenhauers-will, schopenhauer-on-compassion): every fact used here was re-sourced above; the old Kojève and Douglass items, the porcupines and the denial of the will are not used.
+
+## Added at revision (2026-12-08)
+
+F37. Hegel's books after the Phenomenology (F3, Jena, 1807): The Science of Logic, at Nuremberg, 1812-1816 (F4); the Encyclopaedia of the Philosophical Sciences, "first published in 1817 during Hegel's tenure at the University of Heidelberg", revised in 1827 and 1830, in three parts (the Logic, the Philosophy of Nature, the Philosophy of Spirit); the Elements of the Philosophy of Right, "published in 1821" at Berlin (its preface dated 1820, F12). Grokipedia: the Phenomenology, "published in April 1807", was his "first major independent philosophical work".
+    https://grokipedia.com/page/Georg_Wilhelm_Friedrich_Hegel
+
+F38. QUOTATION. The will in itself, WWR, Fourth Book, §54 (Haldane and Kemp, Gutenberg #38427): "The will, which, considered purely in itself, is without knowledge, and is merely a blind incessant impulse, as we see it appear in unorganised and vegetable nature and their laws, and also in the vegetative part of our own life". (This replaces, in the questions, SEP's own summary "an endless striving and blind impulse with no end in view" (F18), which is the SEP author's wording, not Schopenhauer's.)
+    https://www.gutenberg.org/cache/epub/38427/pg38427.txt
+
+F39. QUOTATION. Music, WWR §52 (Haldane and Kemp), in full: "This is why the effect of music is so much more powerful and penetrating than that of the other arts, for they speak only of shadows, but it speaks of the thing itself." (It follows "the copy of the will itself, whose objectivity the Ideas are.") The choice drops the opening "This is why" and capitalises "The"; no other word is changed.
+    https://www.gutenberg.org/cache/epub/38427/pg38427.txt
+
+F40. QUOTATION. Plato, Republic III, 401d (Jowett), the fuller form of F31: "And therefore, I said, Glaucon, musical training is a more potent instrument than any other, because rhythm and harmony find their way into the inward places of the soul, on which they mightily fasten". The choice drops "And therefore, I said, Glaucon," and capitalises "Musical"; no other word is changed.
+    http://classics.mit.edu/Plato/republic.4.iii.html
+
+F41. Hegel's audience in 1820: only IEP gives a number ("over 200", F10); SEP says only that Hegel's lectures were "popular" and that "few students chose to hear Schopenhauer". The questions therefore say Hegel drew "far more", never a number.
+    https://iep.utm.edu/schopenh/ ; https://plato.stanford.edu/entries/schopenhauer/
+
+F42. "Solace" is Max Müller's English for Schopenhauer's German (Sacred Books of the East, vol. 1; F22); E. F. J. Payne's later translation reads "consolation". The question that quotes "solace" names Müller in its context.
+    https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_1/Introduction_to_the_Upanishads
