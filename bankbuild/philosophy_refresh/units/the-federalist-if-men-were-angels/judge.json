@@ -1,0 +1,108 @@
+{
+ "unit": "the-federalist-if-men-were-angels",
+ "questions": {
+  "063c2ddd07": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "44b8310a6f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem states as fact that Witherspoon's 'hard view of mankind shaped how Madison later wrote' Federalist 10. Grokipedia says so, but the unit's own 7fc926f449 context says scholars still weigh how much Madison owed Hume, Witherspoon and other Scots, and that question attributes the Hume link to Adair. The two should be told with the same care. The life-to-thought link itself is the model the ruling asks for.",
+     "fix": "'Many scholars see that hard view of mankind in how Madison later wrote, in Federalist 10, about faction: ...'"
+    }
+   ]
+  },
+  "7fc926f449": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a88a287b87": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the longest choice (65 characters against 49-53) and the only two-step one ('first ..., and then ...'). It is the passage's own sense, so the standout is mild. 'Publius' and the context ('nearly all scholars now credit Madison') keep within the lead's ruling on Federalist 51.",
+     "fix": "Optional: trim to 'Control the governed, and then control itself' or lengthen one wrong choice: 'Rest in the hands of the wisest and best men, and of them alone'."
+    }
+   ]
+  },
+  "014d476fa7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice with a quoted example ('upon'), which marks it as the specific, true-sounding one.",
+     "fix": "'They counted how often each man used small, common words', and keep 'upon' (3.24 per thousand words for Hamilton) in the context."
+    }
+   ]
+  },
+  "0275020e93": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "stance",
+     "severity": "medium",
+     "what": "This is the unit's one telling of the bill-of-rights quarrel (a88a287b87 also uses the demand as a wrong choice), and the context gives only Hamilton's case: a bill of rights unnecessary and even dangerous. It never says the Anti-Federalists' demand won, though the scope names 'the Bill of Rights that followed'. A player comes away thinking Hamilton carried the point, which is not the fair hearing the lead asks for.",
+     "fix": "Add to the context: 'The Anti-Federalists won this argument: the states pressed for amendments, and Madison himself drafted the Bill of Rights, ratified in 1791.' (History keys the outcome; a context may tell it.)"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice with an ellipsis, a visible mark of a cut quotation. Brutus's choice is cut mid-sentence and printed as a full sentence without one.",
+     "fix": "Print Hamilton's line whole: 'The Constitution is itself, in every rational sense, and to every useful purpose, a bill of rights.' (89 characters, the same as the fire line)."
+    }
+   ]
+  },
+  "5d44316e70": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A bill of rights will keep its judges in check' is the weakest choice: no one argued it, the Constitution had no bill of rights when Fed. 78 appeared, and Hamilton opposed one (0275020e93). The other two are real civics mix-ups an 8th grader can rule out only by knowing the fact.",
+     "fix": "'Its judges must follow the will of Congress in every case' (the mix-up Fed. 78 itself answers: the Constitution is preferred to the statute)."
+    }
+   ]
+  },
+  "5728b4aa85": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The stem's lead-in 'controlled by no law' overstates Brutus XV, which says 'they cannot be controlled by the laws of the legislature'. It is outside the quotation marks, but it should not make him say more than he did. Brutus gets his own words and a serious case here.",
+     "fix": "'... could be removed by no authority and controlled by no law the legislature made: ...'"
+    }
+   ]
+  },
+  "48d652a63f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The keyed fact (an illness) is tied to the work only by how many essays he wrote, not to anything he thought; the stronger link, his diplomacy behind essays 2-5, is in the stem as setup. The scope names the illness, so it passes. 'after writing the first four' could be read as Federalist 1-4, and it echoes the stem's 'four early essays'.",
+     "fix": "Key: 'He fell ill after his first four essays'. Or ask what his years as a diplomat led those four essays to warn of (a divided America would invite foreign force and influence)."
+    }
+   ]
+  },
+  "a745a677c3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Whether a people can stay free without any king at all' sits near the founders' own talk of the republican experiment (Fed. 14, 39), so a student could half-defend it, though Fed. 1's words do not say it. The stem's 'for all mankind' fits all four.",
+     "fix": "Optional: 'Whether a people can stay free with no king but the law' ties it to Paine's own words in Common Sense (F31)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 3 (063c2ddd07, 0275020e93, 5728b4aa85), ideas 4, lives 2 (44b8310a6f, 48d652a63f), how 1 (014d476fa7). Keys are distinct (Madison, Hume and the pen name Brutus are the only names keyed), and none repeats a key of the Montesquieu unit. Federalist 51's author is never keyed: a88a287b87 says 'Publius', 014d476fa7 asks only the method, and both contexts stay within the ruling. Brutus is keyed only by pen name, and the Anti-Federalists are heard in their own words (5728b4aa85) and named fairly in every context; the one gap is that the unit never says their bill-of-rights demand won (0275020e93). Each question carries at most one wrong choice keyed by another unit (44b8310a6f Hobbes's unlimited sovereign; a88a287b87 Rousseau's laws made in person, keyed in the pilot's general-will stem; a745a677c3 Locke's right to replace a government). When and where: Madison at the College of New Jersey under Witherspoon (44b8310a6f) and Jay the diplomat of the Paris peace (48d652a63f), both tied to what they wrote; New York and its newspapers are the setting in 0275020e93. The small-republic view appears three times across the pair as a wrong choice or setup (here 44b8310a6f and 7fc926f449's stem; montesquieu 0657a93882): acceptable, as no one keys it. Left to history, correctly: Publius's Roman name, 'Ambition must be made to counteract ambition', the large-republic remedy as a key, and the Bill of Rights' contents."
+}

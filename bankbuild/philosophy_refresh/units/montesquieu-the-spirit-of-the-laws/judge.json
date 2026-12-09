@@ -1,0 +1,107 @@
+{
+ "unit": "montesquieu-the-spirit-of-the-laws",
+ "questions": {
+  "3c382e95d6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem says 'James Madison ... each wrote a famous line about power', and the only line that can be his is 'Ambition must be made to counteract ambition', so the question hands Federalist 51 to Madison; the context then says flatly 'James Madison wrote the ambition line ... in Federalist 51'. Federalist 51 is one of the twelve disputed essays (Avalon: HAMILTON OR MADISON), and the paired unit (the-federalist-if-men-were-angels 014d476fa7, a88a287b87) teaches it as disputed. The lead's ruling allows a context to say 'usually credited to Madison', not to state it as fact or to make a stem assert it.",
+     "fix": "Stem: 'Thomas Hobbes, Montesquieu, Lord Acton and Publius, the pen name of The Federalist, each wrote a famous line about power. Which line did Montesquieu write?' Context: '... Publius wrote the ambition line forty years later, in Federalist 51 (1788), an essay usually credited to James Madison; ...'"
+    }
+   ]
+  },
+  "27882757cb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "977fc6a327": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'a popular state' leans toward the one choice that names equality, so a test-wise reader can pair 'popular' with 'equality'. The courage choice (a citizen army) also fits a republic, so it is not a giveaway.",
+     "fix": "Optional: 'but that a republic needs ...' in place of 'a popular state', or keep as is."
+    }
+   ]
+  },
+  "ec420e63e8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The key leads with 'climate', and a76ba5d465 keys the climate line, so two of the unit's ten questions rest on the climate theory; a player who meets either first is helped on the other.",
+     "fix": "Key the title's wider sense: 'The ties of those laws to each people's land, way of life, religion and customs' (F9 lists all of these), and leave climate to a76ba5d465."
+    }
+   ]
+  },
+  "bd362108c3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'That they thought the Persians a cruel and barbarous people' does not fit a crowd that stared, admired and hung his portrait in the shops, and the line itself voices wonder, not contempt, so it is the weakest of the three. The key's idea is also the one montaigne-what-do-i-know keys at T3 ('Each man calls barbarous whatever is not the custom of his own land'); here it is Montesquieu's own line, so it is no repeat, but the context could make the link.",
+     "fix": "Swap the weak choice for 'That they cared only for a stranger's dress, never for the man' (a plausible misreading of the letter's dress scenes), and add to the context: 'Montaigne had made the same point in his essay Of Cannibals, about 140 years before.'"
+    }
+   ]
+  },
+  "65c4d51005": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem gives the answer away. It opens with Montesquieu's verdict that slavery 'is in its own nature bad' (which rules out the honest case and the no-judgment choice) and then says the chapter sets out the case 'as if in earnest' (which says it is not earnest). A student who knows nothing of Book 15 can pick 'Mocking'.",
+     "fix": "Stem: 'One chapter of Montesquieu's The Spirit of the Laws sets out the case for enslaving Africans. Its first argument runs: \"Sugar would be too dear, if the plants which produce it were cultivated by any other than slaves.\" Defenders of the slave trade later quoted lines from it in their own cause. What was Montesquieu doing in that chapter?' Move 'in its own nature bad' (XV.1) and the chapter's opening 'Were I to vindicate our right ...' into the context. The key stays the irony against slavery, as the lead requires."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Proposing that slavery be ended slowly, so as not to ruin the colonies' does not describe a chapter that lists the reasons for slavery, so it is out of place and only three choices are live.",
+     "fix": "Tie Condorcet's real position to the chapter: 'Granting the planters their reasons, to argue that slavery should end only slowly' (F28). That keeps two anti-slavery choices, so the key is not the only humane one."
+    }
+   ]
+  },
+  "4385fc759e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says he sold the seat 'to give himself to study and writing', and the key's 'to study how its lands were ruled' echoes it, while two wrong choices are jobs he would have taken on (an ambassador's secretary, a prince's tutor). Teaching mathematics also has nothing to do with a book on laws, so it falls at once. Only the key and the university lectures stay live.",
+     "fix": "Drop 'to give himself to study and writing' (end at 'he sold the seat'). Replace Hobbes's tutoring with a law-related post that is keyed nowhere: 'He became keeper of the lawyers' great library in his country's capital' (Hume, the Advocates' Library, Edinburgh, 1752; david-hume puts it in a stem and keys only the History). Blackstone's lectures stay the one keyed-elsewhere choice."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "montaigne-what-do-i-know (T3) asks almost the same setup: a Bordeaux judge sells his seat, then what did he do. The parallel is real (Montesquieu knew it), but two near-identical openings can blur the two men.",
+     "fix": "Add to the context: 'Michel de Montaigne, another Bordeaux judge, had sold his seat about 150 years before and withdrawn to write his Essays.'"
+    }
+   ]
+  },
+  "44f83611e1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0657a93882": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'He had copied the rule word for word from John Locke' is a strawman no one held, and its 'word for word' is an absolute that a test-wise student drops. With it gone, the key is the only moderate choice about authorship, so it stands out. The small-republic choice is a real view of Montesquieu (Fed. 9 answered it), a good trap.",
+     "fix": "Replace it with a plausible caution Madison did not make: 'He had written for a kingdom, so his rule might not fit a republic'. Avoid any choice saying Montesquieu was misread as wanting the powers wholly apart: Madison says that in the next paragraphs of Fed. 47, so it would be a second right answer."
+    }
+   ]
+  },
+  "a76ba5d465": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strands: words 3 (3c382e95d6, 27882757cb, a76ba5d465), ideas 4, lives 2 (4385fc759e, 44f83611e1), how 1 (0657a93882). When and where: 4385fc759e places him as a French noble of the early 1700s at Bordeaux, and 44f83611e1 ties his stay in England to the chapter on its constitution; both lives questions carry the link. The scope's core is covered without the T1 three branches: power checks power, liberty under law, the republic's virtue, the title's meaning, the Persian Letters, England, the founders (Fed. 47), climate, and the slavery satire, keyed as irony against slavery once the stem is fixed. The Index and 'the oracle' are left to history, correctly. Two questions lean on climate (ec420e63e8, a76ba5d465): see the fix on ec420e63e8. Against the paired Federalist unit: no answer is keyed twice; each question carries at most one wrong choice keyed by another unit (977fc6a327 the Stoic life by reason; ec420e63e8 the general will; 4385fc759e Blackstone's lectures; 3c382e95d6's Hobbes line is near the pilot's keyed 'power split among king, Lords and Commons', and the ambition line is keyed only by history). Federalist 51's author must not be asserted anywhere in this unit (3c382e95d6). For the lead: descartes-who-doubted-everything's custom question carries 'That each land's climate shapes the ways of its people' as a wrong choice; this unit now keys Montesquieu's climate theory, and the same question also carries Ibn Khaldun's hardy desert peoples (near ibn-khaldun's keyed comfort-and-luxury cycle), so that question may now hold two choices keyed elsewhere."
+}
