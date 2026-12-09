@@ -1,0 +1,107 @@
+{
+ "unit": "nietzsche",
+ "questions": {
+  "94fe8df3e3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The madman's line is Walter Kaufmann's wording (F13), but neither the stem nor the context names the translation.",
+     "fix": "Add '(usually given in English in Walter Kaufmann's translation)' to the context."
+    }
+   ]
+  },
+  "e5590b9344": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "'the son of a Lutheran pastor' sits in the stem with no link to the question or the context; it is decoration, not a life fact that matters.",
+     "fix": "Tie it in the context (the pastor's son who diagnosed the fading of the faith he was raised in) or cut it from the stem."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The gods live apart...' is plural against the stem's singular 'God', so a careful reader can set it aside on grammar.",
+     "fix": "'God, or the gods, live apart in bliss and care nothing for human affairs', or name it: 'Epicurus's gods live apart...'."
+    }
+   ]
+  },
+  "e6311f3ffb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "'I teach you the overman...' and 'We have invented happiness' are Kaufmann's wordings (F19, F20); the context names only the older 'Superman'.",
+     "fix": "Add 'in Walter Kaufmann's translation' to the context."
+    }
+   ]
+  },
+  "be1ccc823b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key can be worked out from the stem's own scenario: the demon says the life will come back again and again, and the key is the only choice about living it again ('would welcome it all again'). Kant's universal law, Marcus Aurelius's last day and Seneca's well-used years do not fit the repeated-life picture at all, so a player who knows nothing picks the key.",
+     "fix": "Keep the key and give wrong choices that also read the repeated life: Schopenhauer's verdict that no one honestly asked would choose to live his life again (World as Will and Representation I §59, the dead who would shake their heads at rising again; add to facts.md), and the rebirth misreading the fact sheet names ('Whether a person's soul will be born again into a new life'; this becomes the one keyed-elsewhere choice, since rebirth is keyed in Plato's tale of Er, so drop Kant's). A third: 'Whether a person can bear the thought that nothing new will ever happen' or another sourced reading."
+    }
+   ]
+  },
+  "b0518c68ef": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e3023df2ed": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own pairing does the work. 'The pride of the strong, who were the first to call themselves good' is plainly master morality, which the stem names as the other half, so it is dead; and 'slave' maps straight onto the key's 'the weak, who cannot strike back at the strong'. Only Schopenhauer's pity and Mandeville's flattery remain to compete.",
+     "fix": "Replace the master-morality choice with the rival origin Nietzsche attacked in the same book: the English psychologists' account that 'good' first meant unselfish deeds praised by those they helped, the origin later forgotten (Genealogy I.2; add the Samuel wording to facts.md), e.g. 'The praise of those whom unselfish deeds helped, its origin later forgotten'. Word the key by his mechanism, without 'weak' and 'strong': 'A grudge that could not act, and took revenge by calling its foes evil'."
+    }
+   ]
+  },
+  "e461c3da13": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0626a935eb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's clues, the tragedies of Athens and Wagner's music, fit only the key's gods: a 9th grader who met the Greek gods in 6th grade knows Dionysus as the god of wine and theatre and Apollo as the god of music, while Athena and Ares, Zeus and Hera, Demeter and Persephone stand for war, marriage and harvest. The answer comes from mythology, not from knowing Nietzsche.",
+     "fix": "Give pairs that each fit Athens, the theatre or music, so the clues fit all four, e.g. 'Athena and Dionysus' (the city's goddess and the god of its theatre festival), 'Apollo and Hermes' (the god of music and the maker of the lyre), 'Dionysus and Pan' (the theatre's god and the piper of his train); add their domains to F5 with a source. Optionally trim 'and often visited him at Tribschen, near Lucerne', a place detail with no tie to the question."
+    }
+   ]
+  },
+  "3019045595": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9d114a0a4a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that names a second person ('his friend Peter Gast'), extra detail that makes it stand out; and the stem's 'took charge of his papers' echoes its 'unpublished notes'.",
+     "fix": "Name Gast in a wrong choice too, e.g. 'He dictated it to his friend Peter Gast before his collapse in Turin' in place of 'He dictated it to her in the years after his collapse'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The record is accurate and plain in the stem (scorned the antisemites, the Förster marriage, Hitler at the Archive), but the context does not say in one plain sentence how her editions tied his name to the Nazis.",
+     "fix": "Add: 'Through her editions and her friendship with Hitler and Mussolini she linked her brother's name with the Nazis, though his own books scorned the antisemites.' (SEP; F40)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions: words 2 (Q1, Q7), ideas 5 (Q2-Q6), lives 2 (Q8, Q9), how 1 (Q10). The scope is well covered: God is dead (the scene and its meaning), the overman and the last man, eternal recurrence, amor fati, master and slave morality, the maxim from Twilight of the Idols, Basel and Wagner behind The Birth of Tragedy, the wandering years behind Zarathustra, and The Will to Power with the honest record. Nietzsche is keyed once (Q1); no Schopenhauer idea is keyed (he appears only as a name or a wrong choice in Q1, Q5 and Q6). Q8 and Q9 place him in his age and places and tie each to a book; Q7 ties his illness to the maxim. Neutral on God: 'God is dead' is told as his diagnosis of his age, never endorsed or mocked. The Nazi record is accurate and plain (Q3's context, Q10's stem); the horse in Turin is not used. Eternal recurrence is asked twice (Q4 its purpose, Q9 its book): different facts, acceptable, though Q9's stem describes the idea Q4 asks about. Each question carries at most one wrong choice keyed elsewhere (Q2 Epicurus's gods, Q4 Kant's law, Q5 Epictetus, Q6 Schopenhauer's compassion). Three revisions, all stem-to-key tells: Q4, Q6, Q8."
+}

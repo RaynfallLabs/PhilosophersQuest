@@ -1,0 +1,110 @@
+{
+ "unit": "kierkegaard",
+ "questions": {
+  "69bb92d0ad": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says Schopenhauer kept notebooks too; the fact sheet records journals and notebooks for Emerson and Nietzsche only (F27), nothing for Schopenhauer.",
+     "fix": "Either source Schopenhauer's manuscript notebooks in facts.md or write: 'Emerson and Nietzsche kept journals and notebooks too, but the thought is Kierkegaard's.'"
+    }
+   ]
+  },
+  "898c4dfa39": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The key's tail 'the choice his own' is clipped and reads oddly beside the three full-sentence wrong choices.",
+     "fix": "'It rises when a person sees all he could choose and knows the choice is his'."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The line is Reidar Thomte's translation (F12), but the context does not name a translation, as Q4 and Q9 do for Lowrie.",
+     "fix": "Add '(Reidar Thomte's translation)' after the line in the context."
+    }
+   ]
+  },
+  "baab099e01": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's life fact (he had just broken an engagement) and its description of the friend ('will bind himself to nothing') both point at the one choice about marriage. A player who knows nothing of Either/Or picks it from the setup; the honour and passion choices answer neither clue, so only the cloister choice competes.",
+     "fix": "Drop 'and will bind himself to nothing' (say only 'a young friend who lives for pleasure and whatever is interesting') and make more choices answers to a love given up, so the engagement clue fits them too: keep the key and the cloister choice, keep 'Win honour and a great name in public life', and replace 'Master every passion by reason...' with 'Give up the woman he loves, and keep her only in memory' (Silentio's knight of resignation, F9). The context's line that readers see the broken engagement behind the book keeps the life link plain. (Alternative: ask what Kierkegaard named the two ways of life the book sets side by side, the aesthetic and the ethical, if four parallel pairs can be found that the stem does not give away.)"
+    }
+   ]
+  },
+  "84bfeb4a22": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9b6bdea826": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem announces the answer: 'his books do say that a person comes to faith by a leap' followed by 'What is true of the famous phrase itself?' signals that the phrase is not his. The key is also the only choice of its kind: the other three all say someone (he or Pascal) wrote the phrase.",
+     "fix": "Ask it straight, with four parallel origins: 'Søren Kierkegaard wrote that a person comes to faith by a leap, not by reasoning one step at a time, and he is remembered for the phrase \"leap of faith\". Where does the phrase come from?' Choices: 'Later writers, who summed up his idea in it' / 'Fear and Trembling, where Silentio used it of Abraham' / 'The Postscript, where Climacus used it in answering Lessing' / 'Blaise Pascal's Pensées, from which he took it'."
+    }
+   ]
+  },
+  "d426338103": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'credit the pen name, not him' in the stem pre-echoes the key's 'not by his authority'; and 'To sell more copies' is no reason anyone on the record gave (a guess, not a recorded misreading).",
+     "fix": "End the stem's second sentence at 'asked anyone quoting these books to credit the pen name.' Optionally swap the sales choice for a recorded misreading, sourced in facts.md."
+    }
+   ]
+  },
+  "4c1776e7af": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two wrong choices are ideas other units key (lead's rule: at most one). Descartes's rule that whatever is clearly and distinctly conceived is true is keyed by descartes-and-elisabeth (its four-rules question keys Descartes). Protagoras's 'man is the measure' is in the scope of relativism-and-its-answers (T5), which will key it, and it is already a wrong choice in three built units. The facts.md note counts only Protagoras.",
+     "fix": "Keep Protagoras (the misreading the context teaches) and swap Descartes's rule for a view of truth no unit keys, e.g. Epicurus's 'The senses never lie, so whatever they report is true' (Diogenes Laertius X.31-32; add it to facts.md with its source). Update the facts.md lane note."
+    }
+   ]
+  },
+  "cabfda4491": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key restates the stem's setting: 'a kingdom whose Lutheran church was a branch of the state' becomes 'a whole nation's Christianity of custom'. It is also the only choice that answers a quarrel over a bishop's praise; Marx's drug, Strauss's myths and Feuerbach's projection are critiques of religion as such and need no state church or bishop, so a player who knows nothing picks the key from the stem.",
+     "fix": "Reword the key so it does not echo the stem, e.g. 'That the comfortable churchgoing around him was not New Testament faith', and either move 'whose Lutheran church was a branch of the state' into the context or widen it so it fits every choice ('as most churches of Europe then were'). Keep the life link through Copenhagen and Mynster; if sourced, Mynster as the pastor whose sermons Kierkegaard's father raised him on makes the link personal without giving the charge away."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Q9's stem calls Kierkegaard one of 'four Christian writers'; a player who meets Q9 first can strike Q8's three sceptics' choices on that alone.",
+     "fix": "In Q9 say 'Four writers, from the Roman Empire to the 1800s, set down famous lines about faith and reason'."
+    }
+   ]
+  },
+  "22ddf5bbe8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two wrong choices carry what other units key (lead's rule: at most one). Pascal's 'The heart has its reasons' is keyed by pascal-the-thinking-reed and is already a wrong choice in anselm-aquinas and david-hume; Augustine's 'Understanding is the reward of faith' is the idea anselm-aquinas keys in Anselm's 'I believe in order to understand'. A player who did those units strikes two choices on memory, leaving Tertullian against the key.",
+     "fix": "Swap Pascal's line for a real line on faith and reason that no unit keys, e.g. John Locke's 'Reason must be our last judge and guide in everything' (Essay Concerning Human Understanding IV.19.14; add to facts.md; it is only a wrong choice in hume-the-fork), and keep Augustine's as the one keyed-elsewhere choice. Adjust the stem's span ('from the Roman Empire to the 1800s' still fits)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions: words 2 (Q1, Q9), ideas 3 (Q2, Q4, Q7), lives 2 (Q3, Q8), how 2 (Q5, Q6). The scope is well covered: the backwards line, anxiety, Either/Or after the broken engagement, the knight of faith, the leap as a later summary, the pen names, subjectivity against Hegel's system (no Hegel idea is keyed), the attack on the church, and a faith-beyond-reason line. Kierkegaard is keyed once (Q1). Both lives questions tie the life to the work (the engagement to Either/Or, Copenhagen's church to the last fight), and Q1 and Q8 place him in the 1800s and in Copenhagen. Neutral throughout: no verdict on faith; the 'leap of faith' is taught as a later summary; Abraham is only Kierkegaard's reading. Not asked: 'later called the father of existentialism' (scope); let the card teach it, or fold it into a context. Pen-name attribution is mixed: Q2, Q3 and Q9 credit Kierkegaard directly while Q6 teaches that he asked readers to credit the pen names; the contexts name the pen names, which is acceptable, but a reviser could add 'writing as ...' in Q2 and Q9 stems for consistency. Five revisions: Q3, Q5 and Q8 are stem-to-key tells; Q7 and Q9 each carry two choices keyed elsewhere."
+}
