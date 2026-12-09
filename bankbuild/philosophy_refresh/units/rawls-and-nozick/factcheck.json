@@ -1,0 +1,108 @@
+{
+ "unit": "rawls-and-nozick",
+ "questions": {
+  "e7c244768d": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Quotation: 'Justice is the first virtue of social institutions, as truth is of systems of thought.' (TJ ch. I, sect. 1, p. 3)", "result": "ok", "source": "https://en.wikiquote.org/wiki/John_Rawls", "note": "SEP (Justice) cites 'the first virtue of social institutions' to Rawls 1971 p. 3 and 1999 p. 3."},
+    {"claim": "Stem: Rawls 'opened his best-known book with this sentence'", "result": "uncertain", "source": "https://openlibrary.org/search/inside?q=%22In%20presenting%20a%20theory%20of%20justice%20I%20have%20tried%20to%20bring%20together%22", "note": "A Theory of Justice opens with a Preface ('In presenting a theory of justice I have tried to bring together into one coherent view...'); the justice line is the first sentence of chapter I, the main text. Common usage calls it the book's opening line, so not plainly wrong, but d5e1912e22 uses the same form for Nozick, whose Preface really does open with his line. FIX (cheap): 'Which political thinker opened the first chapter of his best-known book with this sentence?'"},
+    {"claim": "Context: A Theory of Justice (1971); Nozick, his Harvard colleague, answered it in Anarchy, State, and Utopia (1974)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Anarchy,_State,_and_Utopia", "note": ""},
+    {"claim": "Context / wrong choices: Berlin's lecture Two Concepts of Liberty (1958); Mill's On Liberty (1859)", "result": "ok", "source": "https://plato.stanford.edu/entries/berlin/", "note": "On Liberty 1859: https://en.wikipedia.org/wiki/On_Liberty"}
+   ]
+  },
+  "9903c23d1d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY and quotation: 'From each as they choose, to each as they are chosen.' (ASU ch. 7, p. 160), Nozick's summary of the entitlement view, 'with qualifications'", "result": "ok", "source": "https://en.wikiquote.org/wiki/Robert_Nozick", "note": "Wikipedia ASU: he summarizes his entitlement theory 'with qualifications' in this slogan."},
+    {"claim": "Context: Marx, Critique of the Gotha Programme (1875): 'From each according to his ability, to each according to his needs!'", "result": "ok", "source": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm", "note": ""},
+    {"claim": "Context / wrong choice: Hayek accepted a floor of income for all", "result": "ok", "source": "https://en.wikipedia.org/wiki/Friedrich_Hayek", "note": "Road to Serfdom (1944): 'some minimum of food, shelter, and clothing, sufficient to preserve health' assured to everybody; Law, Legislation and Liberty: 'protection against severe deprivation'."},
+    {"claim": "Context: Rawls allowed inequalities only where they benefit the least advantaged", "result": "ok", "source": "https://plato.stanford.edu/entries/original-position/", "note": ""}
+   ]
+  },
+  "a3f59497f7": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Veil of ignorance hides rich or poor, natural gifts, race, sex, religious convictions", "result": "ok", "source": "https://plato.stanford.edu/entries/original-position/", "note": "SEP: 'their race, gender, fortune or misfortune in the distribution of natural assets and abilities', and their religious or philosophical convictions."},
+    {"claim": "First principle: equal basic liberties; KEY: difference principle, inequalities 'to the greatest benefit of the least advantaged'", "result": "ok", "source": "https://plato.stanford.edu/entries/original-position/", "note": ""},
+    {"claim": "Context: fair equality of opportunity; both rank below the equal liberties (lexical order); equality as starting point ('Equality sets the baseline')", "result": "ok", "source": "https://plato.stanford.edu/entries/rawls/", "note": ""},
+    {"claim": "Wrong choices: Nozick's entitlement by free exchange from just holdings; utilitarian total happiness; strict equality", "result": "ok", "source": "https://iep.utm.edu/noz-poli/", "note": ""}
+   ]
+  },
+  "7b9a38638f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quotation: the two principles are those 'a person would choose for the design of a society in which his enemy is to assign him his place' (TJ sect. 26; p. 133 rev.)", "result": "ok", "source": "https://iep.utm.edu/rawls/", "note": ""},
+    {"claim": "KEY: maximin, rank alternatives by their worst outcome and choose the one whose worst is best", "result": "ok", "source": "https://plato.stanford.edu/entries/original-position/", "note": "SEP: 'as if your enemy were to assign your social position'."},
+    {"claim": "Context / wrong choice: Harsanyi's parties would maximize average utility", "result": "ok", "source": "https://iep.utm.edu/rawls/", "note": ""},
+    {"claim": "Wrong choice / context: Hobbes, 'such a warre, as is of every man, against every man' (Leviathan ch. 13)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/3207/pg3207-images.html", "note": ""}
+   ]
+  },
+  "75c01fdcb8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Boyhood in Baltimore; two younger brothers died of illnesses (diphtheria, pneumonia) caught from him", "result": "ok", "source": "https://iep.utm.edu/rawls/", "note": "Wikipedia: Bobby (diphtheria, 1928), Tommy (pneumonia the next winter). No source on the sheet ties these deaths to his theory; 'Chance ran through his boyhood' is framing, not a sourced link (the judge's low note)."},
+    {"claim": "Infantryman in New Guinea and the Philippines; the war ended his Christian faith (capricious death in combat); he had considered the priesthood", "result": "ok", "source": "https://plato.stanford.edu/entries/rawls/", "note": "SEP: lost his faith 'as an infantryman in World War II' on seeing the capriciousness of death in combat and learning of the Holocaust; 'had considered studying for the priesthood'. Places: https://en.wikipedia.org/wiki/John_Rawls"},
+    {"claim": "KEY and context quotations, TJ sect. 17: 'No one deserves his greater natural capacity nor merits a more favorable starting place in society'; those favored by nature 'may gain from their good fortune only on terms that improve the situation of those who have lost out'", "result": "ok", "source": "https://plato.stanford.edu/entries/justice-bad-luck/", "note": "First line: Wikiquote, ch. II sect. 17, p. 102."},
+    {"claim": "Context: Nozick answered that natural gifts wrong no one", "result": "ok", "source": "https://en.wikipedia.org/wiki/Anarchy,_State,_and_Utopia", "note": "The judge's proposed Nozick choice is verbatim: 'Whether or not people's natural assets are arbitrary from a moral point of view, they are entitled to them, and to what flows from them' (ASU 1974, p. 226; Sandel and others cite the page) https://openlibrary.org/search/inside?q=%22they%20are%20entitled%20to%20them%2C%20and%20to%20what%20flows%20from%20them%22"},
+    {"claim": "Wrong choices: Plato's metals (Republic III, 414b-415d); Aristotle, NE V.3: 'what is just in distribution must be according to merit in some sense'", "result": "ok", "source": "http://classics.mit.edu/Aristotle/nicomachaen.5.v.html", "note": "Metals: https://grokipedia.com/page/Noble_lie"}
+   ]
+  },
+  "73a498bd6e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Wilt Chamberlain: 25 cents from each ticket, a million fans, $250,000, more than anyone else, all by free choice", "result": "ok", "source": "https://en.wikipedia.org/wiki/Anarchy,_State,_and_Utopia", "note": "Grokipedia ASU: 'substantially more than the average holding or anyone else's'."},
+    {"claim": "KEY: liberty upsets patterns; a pattern can be kept only by forbidding exchanges or continually redistributing", "result": "ok", "source": "https://grokipedia.com/page/Anarchy,_State,_and_Utopia", "note": "Grokipedia: liberty 'upsets [pattern]s'; prohibiting 'capitalist acts between consenting adults' or continuously intervening. IEP agrees."},
+    {"claim": "Wrong choices / context: desert is not Nozick's ground; Adam Smith's 'universal opulence which extends itself to the lowest ranks of the people' (Wealth of Nations I.1); taxing to keep fair shares is the patterned answer", "result": "ok", "source": "https://www.gutenberg.org/files/3300/3300-h/3300-h.htm", "note": "Smith ties the opulence to the division of labour in a well-governed society; 'free exchange enriches the poorest' is a fair grade-level gloss."}
+   ]
+  },
+  "88bd811a2b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "The experience machine: any experience desired, indistinguishable from real, floating in a tank; most would not plug in", "result": "ok", "source": "https://en.wikipedia.org/wiki/Experience_machine", "note": ""},
+    {"claim": "KEY and context quotations: to do things, not just have the experience of doing them; not an 'indeterminate blob'; 'something matters to us in addition to experience' (ASU 43-44)", "result": "ok", "source": "https://plato.stanford.edu/entries/hedonism/", "note": ""},
+    {"claim": "Context: aimed at hedonism (pleasure the only good); De Brigard (2010) read refusals as status quo bias", "result": "ok", "source": "https://en.wikipedia.org/wiki/Experience_machine", "note": ""},
+    {"claim": "Wrong choice: waking-or-dreaming doubt is Descartes's (Meditation I: 'numquam certis indiciis vigiliam a somno posse distingui')", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/23306/pg23306-images.html", "note": ""}
+   ]
+  },
+  "2c9ec96182": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Born in Brooklyn, 16 November 1938; youth branch of Norman Thomas's Socialist Party in high school; founded the Columbia chapter of the Student League for Industrial Democracy", "result": "ok", "source": "https://en.wikipedia.org/wiki/Robert_Nozick", "note": "High school: https://grokipedia.com/page/Robert_Nozick"},
+    {"claim": "Hayek's The Constitution of Liberty began his move from socialism; he was 'pulled into libertarianism reluctantly', unable to answer its arguments", "result": "ok", "source": "https://en.wikipedia.org/wiki/Robert_Nozick", "note": "Wikipedia cites Zlabinger's 1977 Libertarian Review interview."},
+    {"claim": "Arguments with libertarians while a graduate student at Princeton", "result": "ok", "source": "https://iep.utm.edu/noz-poli/", "note": "IEP: 'his discussion while a graduate student with Murray Rothbard'. The ASU preface dates 'a long conversation about six years ago with Murray Rothbard' (c. 1968) and says it stirred his interest in individualist anarchism, so do not name Rothbard for the graduate years; the stem rightly does not. The Constitution of Liberty appeared in 1960, during his graduate years (1959-63), so 'began to turn him' is fine but not strictly before Princeton."},
+    {"claim": "KEY and quotation: ASU preface: 'a minimal state, limited to the narrow functions of protection against force, theft, fraud, enforcement of contracts, and so on, is justified'; any more extensive state violates rights", "result": "ok", "source": "https://en.wikiquote.org/wiki/Robert_Nozick", "note": ""},
+    {"claim": "Context / wrong choices: Rothbard, no state at all; Part I answers that anarchist; Hayek's guaranteed minimum; Rawls's veil", "result": "ok", "source": "https://openlibrary.org/search/inside?q=%22conversation%20about%20six%20years%20ago%20with%20Murray%20Rothbard%22", "note": "ASU preface: the Rothbard conversation 'stimulated my interest in individualist anarchist theory'; Part I rebuts 'the anarchist view that every state is necessarily illegitimate' (Wikipedia ASU)."}
+   ]
+  },
+  "cca8f86432": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Foot, 'The Problem of Abortion and the Doctrine of the Double Effect', Oxford Review no. 5, 1967", "result": "ok", "source": "https://sites.pitt.edu/~mthompso/readings/foot.pdf", "note": ""},
+    {"claim": "The two cases: judge framing an innocent to stop rioters' 'bloody revenge'; driver of a 'runaway tram' with 'five men ... working on one track and one man on the other'; 'most of us would be appalled'", "result": "ok", "source": "https://sites.pitt.edu/~mthompso/readings/foot.pdf", "note": "p. 3, verbatim."},
+    {"claim": "KEY: 'The steering driver faces a conflict of negative duties ... The judge, however, is weighing the duty of not inflicting injury against the duty of bringing aid.'; 'one does not in general have the same duty to help people as to refrain from injuring them'", "result": "ok", "source": "https://sites.pitt.edu/~mthompso/readings/foot.pdf", "note": "p. 5."},
+    {"claim": "Wrong choices / context: double effect 'plays only a quite subsidiary role'; corruption of justice set aside (the private-individual variant); uncertainty ('a foothold on the side of the tunnel') 'no way to defend the doctrine'", "result": "ok", "source": "https://sites.pitt.edu/~mthompso/readings/foot.pdf", "note": "pp. 3, 6."}
+   ]
+  },
+  "b798f6d4db": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "KEY: Judith Jarvis Thomson named 'the trolley problem' in a 1976 paper ('Killing, Letting Die, and the Trolley Problem', The Monist 59.2, pp. 204-217)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trolley_problem", "note": ""},
+    {"claim": "Stem: 'in 1985 added a case in which a man is pushed off a footbridge onto the track'", "result": "error", "source": "https://openlibrary.org/search/inside?q=%22Monist%22%20%22George%20is%20on%20a%20footbridge%22", "note": "The footbridge case is already in the 1976 Monist paper: '(7) George is on a footbridge over the trolley tracks ... it is not permissible for George to shove his fat man off the bridge into the path of the trolley' (reprinted from The Monist 59.2, 1976 in Pojman 2001/2010 and Shafer-Landau 2007; cited as Thomson 1976, p. 215). 'The Trolley Problem' (Yale Law Journal, 1985) gave it the name Fat Man and added the Loop. SEP (Double Effect) cites 1985 only for the examples it uses. FIX: '...in a paper of 1976, and in the same paper added a case in which a man is pushed off a footbridge onto the track to stop the trolley. Who was she?'"},
+    {"claim": "Context: 'added the footbridge in \"The Trolley Problem\" (1985), where she also made the chooser a bystander at the switch rather than the driver'", "result": "error", "source": "https://openlibrary.org/search/inside?q=%22shove%20his%20fat%20man%20off%20the%20bridge%22", "note": "The footbridge dates to 1976 (above). The bystander version may also be 1976: Glannon (2011) credits the 1976 paper with 'replacing the driver with a bystander', and SEP (Doing vs. Allowing) dates the bystander version 22 years before her 2008 'Turning the Trolley'; the 1985 paper named it 'Bystander at the Switch'. FIX: 'named the trolley problem and added the footbridge case in \"Killing, Letting Die, and the Trolley Problem\" (1976), and in \"The Trolley Problem\" (1985) gave the cases their names, among them the bystander at the switch who, not the driver, must choose.'"},
+    {"claim": "Foot's tram first appeared in her 1967 paper on abortion and double effect", "result": "ok", "source": "https://sites.pitt.edu/~mthompso/readings/foot.pdf", "note": "Earlier forms exist (Sharp 1905, Engisch 1930, Welzel 1951), but the tram is Foot's own and the stem says only that."},
+    {"claim": "Thomson, an American philosopher at MIT (1964-2004)", "result": "ok", "source": "https://grokipedia.com/page/Judith_Jarvis_Thomson", "note": ""},
+    {"claim": "Wrong choices: Anscombe, Murdoch, Midgley, Foot's Oxford friends; none named the puzzle", "result": "ok", "source": "https://plato.stanford.edu/entries/philippa-foot/", "note": "SEP: Anscombe, Midgley and Murdoch were at Oxford with her ('the Quartet')."}
+   ]
+  },
+  "d5e1912e22": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY and quotation: ASU preface, p. ix, first sentence: 'Individuals have rights, and there are things no person or group may do to them (without violating their rights).'", "result": "ok", "source": "https://iep.utm.edu/noz-poli/", "note": "IEP prints the comma; Wikiquote omits it."},
+    {"claim": "Wrong choice: Rawls, TJ sect. 1: 'Each person possesses an inviolability founded on justice that even the welfare of society as a whole cannot override.'", "result": "ok", "source": "https://en.wikiquote.org/wiki/John_Rawls", "note": ""},
+    {"claim": "Wrong choice: Locke, Second Treatise ch. V sect. 27: 'every man has a property in his own person: this no body has any right to but himself'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/7370/pg7370-images.html", "note": "Context's 1689 is the usual date (title page 1690; this reprint's imprint differs)."},
+    {"claim": "Wrong choice: Bentham, Anarchical Fallacies: 'Natural rights is simple nonsense: natural and imprescriptible rights, rhetorical nonsense, nonsense upon stilts.'", "result": "ok", "source": "https://en.wikiquote.org/wiki/Jeremy_Bentham", "note": "Wikiquote has a dash before 'nonsense upon stilts'; the comma is a punctuation change only."}
+   ]
+  }
+ },
+ "unit_notes": "11 questions checked: 9 ok, 1 error, 1 uncertain. Error: b798f6d4db dates Thomson's footbridge case to 1985; it is in her 1976 Monist paper (case 7, George and the fat man), and the context's 1985 date for the bystander is doubtful too. Uncertain: e7c244768d says Rawls 'opened' A Theory of Justice with the justice line; the book opens with a Preface, so say 'opened the first chapter'. No question says Foot founded Oxfam. The judge's proposed Nozick line for 75c01fdcb8 is verified (ASU p. 226). Could not read Thomson's 1976 or 1985 papers whole; the 1976 bystander point rests on secondary sources."
+}
