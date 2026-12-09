@@ -1,0 +1,126 @@
+{
+ "unit": "popper-and-kuhn",
+ "questions": {
+  "799c520f5a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "stance",
+     "severity": "low",
+     "what": "'What did he see in Einstein's theory that the other three lacked?' lets the narrator, not Popper, say that Marx's, Freud's and Adler's theories lacked it; the lead wants no verdict beyond what Popper argued, attributed.",
+     "fix": "'What did he see in Einstein's theory that, to his mind, the other three lacked?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'It was built up step by step from many observations' is near francis-bacon-knowledge-is-power's key ('Climb from many observations, step by step, to the broadest laws last of all'). It is the question's only keyed-elsewhere choice, so it passes, but the fact sheet does not record it.",
+     "fix": "Record it in F18/F19 as this question's one keyed-elsewhere choice; no change to the question."
+    }
+   ]
+  },
+  "0136b0ed41": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fd404d2e8e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context reads 'Popper wrote in section 1 that \"...\", while one black swan, like those Dutch sailors found in Australia in 1697, would refute it', which puts the black swan into Popper's section 1. F17 finds no black swan there; the lead rules the black swan a textbook illustration (Popper's own example is white swans).",
+     "fix": "Split it: \"Popper wrote in section 1 that 'no matter how many instances of white swans we may have observed, this does not justify the conclusion that all swans are white.' Textbooks add one black swan, like those Dutch sailors saw in Australia in 1697, to show a single case refuting the law; Popper's book argued from the white ones.\""
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'first published in German in Vienna in 1934': the book came out late in 1934 with a 1935 imprint, and SEP lists 1935.",
+     "fix": "'first published in German in Vienna at the end of 1934' or 'in the 1930s'."
+    }
+   ]
+  },
+  "bd0b069c3c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The order to 'observe' half-answers itself (a careful reader asks 'observe what?'), and the verification and copy-principle choices are not natural readings of an order to observe, so the live field is the key and the note-taking lure. Tolerable for a what-did-it-show question.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "d6d58133eb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The key's example 'such as the grounds of moral rules' rests on Popper's own account (Wikipedia: 'Popper claimed there were many issues in philosophy, such as setting a basis for moral guidelines'); the Cambridge faculty page names moral rules only inside the disputed poker anecdote, and the minutes record only the controversy. The lead's rule is that only what both sides agree on is keyed. The example also makes the key the only choice with an instance, a specificity standout.",
+     "fix": "Key 'That philosophy has real problems that are worth trying to solve' (the agreed point, the paper's own title question) and move the moral-rules example to the context as Popper's account."
+    }
+   ]
+  },
+  "57333417ff": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The link from the Aristotle moment to Kuhn's later thought (the model of a revolution in Structure) is only in the context; the stem ends at the insight.",
+     "fix": "Optional: end the setup with '... at his desk with the book open before him, in a moment that set him on the road to The Structure of Scientific Revolutions.'"
+    }
+   ]
+  },
+  "ff1cfcb3a4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'each wrote a line': Pasteur's prepared mind was spoken in a lecture at Lille (1854), as the context itself says.",
+     "fix": "'each left a line still quoted about how science works'."
+    }
+   ]
+  },
+  "63c5876c8b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b3a52371a7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem explains its own image ('thinking of a drawing that can be seen as either animal'), and the key restates it ('see the same things in a new way'). The cumulative choice and the final-truth choice do not fit a duck turning into a rabbit at all, so a player who knows nothing of Kuhn reads the answer off the stem.",
+     "fix": "Drop the drawing clause and make every wrong choice a reading the image allows: \"Thomas Kuhn wrote in The Structure of Scientific Revolutions (1962) that 'what were ducks in the scientist's world before the revolution are rabbits afterwards.' What did he mean?\" Choices: the key; 'Scientists see only what they wish, so no theory is better than another'; 'Scientists can switch back and forth between the old view and the new at will' (Kuhn denied the scientist keeps the gestalt subject's freedom to switch back and forth: source it in SSR ch. X); 'The old view was false, and the new one is at last the truth'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Kuhn resisted 'reinterpretation of stable data' as the whole story (SSR ch. X: a revolution is 'not fully reducible to a reinterpretation of individual and stable data'); 'the same things in a new way' is the standard gloss and fine at this grade, but the card should keep his stronger 'responding to a different world'.",
+     "fix": "Keep the key; fact-checker to confirm the ch. X wording before the card quotes it."
+    }
+   ]
+  },
+  "d55fdceb0d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'Where does that short line come from?' shares the root 'short' with the key 'An economist's shortening' and with no wrong choice; the stem has already ruled out Planck's own words ('often given today as Planck's own saying'), so the word match settles it for a player who knows nothing.",
+     "fix": "'Where does that saying come from?' (keep the key as it is), or keep 'short line' and make the key 'An economist's wording, printed long after Planck's death'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The key teaches the history of a physicist's saying and an economist (Samuelson), not a fact about Kuhn or Popper; it earns its place only through Kuhn's use of Planck.",
+     "fix": "Acceptable as the unit's 'how'. A stronger 'how' from the fact sheet: where Kuhn took the word 'paradigm' (Latin grammar's model verb, amo, amas, amat; F26), a mix-up the misconception list already records."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: lives 2, words 2, ideas 5, how 1. When and where: 799c520f5a (Vienna, 1919, the four theories) and 57333417ff (Harvard, Conant's course, Aristotle's Physics) tie the life to the thought. The poker meeting (d6d58133eb) is keyed on what the two men argued, with the poker left in rival versions; only the moral-rules example needs to move out of the key. Popper's own example is the white swans (fd404d2e8e keys his sentence); only the context lets the black swan slip into his section 1. Freud, Adler and Marx appear only as the theories Popper set against Einstein (799c520f5a, 0136b0ed41), attributed, apart from one wording in 799c520f5a. 799c520f5a and 0136b0ed41 both draw on the same passage of 'Science: Conjectures and Refutations' (the risky prediction; the irrefutability line with the two men and the child): distinct facts in two strands, close but acceptable. One-keyed-elsewhere rule: 799c520f5a Bacon's step-by-step induction (francis-bacon key); fd404d2e8e Hume's habit (david-hume key); d6d58133eb Wittgenstein's language puzzles (wittgenstein's fly-bottle key); 63c5876c8b Descartes (descartes-who-doubted-everything key); 57333417ff none (Bacon's charge against Aristotle is a wrong choice in the-renaissance-humanists, and francis-bacon keys a different verdict). All pass. Against wittgenstein: the duck-rabbit sits in both units on distinct facts (there its source, here what Kuhn's ducks and rabbits mean); the b3a52371a7 fix removes the drawing clause, which also keeps the two stems apart. Lanes: Eddington's starlight (history T2) is setup only; the Open Society, the paradox of tolerance, 'A closed, totalitarian society' and the Mont Pelerin Society are not asked. Not asked: the word 'paradigm' and its grammar origin (F26), a good candidate if d55fdceb0d is replaced; the Ptolemy-to-Copernicus example is left to the science bank. To clear: two highs (b3a52371a7, d55fdceb0d) and two mediums (fd404d2e8e, d6d58133eb)."
+}

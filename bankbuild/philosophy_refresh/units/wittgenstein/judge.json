@@ -1,0 +1,100 @@
+{
+ "unit": "wittgenstein",
+ "questions": {
+  "bc73179a31": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "quote",
+     "severity": "medium",
+     "what": "The last words are a REPORTED saying (Joan Bevan's report; SEP hedges: 'Legend has it that ... his last words were'), but the stem states them as plain fact: 'A philosopher spoke these last words in 1951'. The quote rule wants a reported saying said to be reported; only the context says so.",
+     "fix": "Frame the report in the stem: \"'Tell them I've had a wonderful life.' These, as the wife of his doctor reported, were a philosopher's last words in 1951, spoken in the doctor's Cambridge house after she had sat up with him through the night. Norman Malcolm, a friend who had attended his lectures, called them 'a mysterious and strangely moving utterance'. Who was the philosopher?\" Keep 'reported' in the context."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "The line is tied to nothing in his life or thought, and Malcolm's 'mysterious' is left unexplained, so the player meets a deathbed line with no reason it matters.",
+     "fix": "Optional: let the context say why Malcolm found it mysterious, if sourced from his Memoir (1958). Do not add a stem clue that only Wittgenstein fits (the fortune given away, the Tractatus)."
+    }
+   ]
+  },
+  "8b653f43e6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bec1d1b234": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem asks for 'a line about language and the world', and the key is the only choice holding both words (Whorf's has 'language', Heidegger's 'Language', Sapir's 'world(s)'), so a player matching words picks it without knowing the Tractatus.",
+     "fix": "Drop 'and the world': \"Ludwig Wittgenstein's Tractatus holds a line about language that is still often quoted. Which line is his?\" (three choices then carry 'language', and Sapir's 'labels' keeps his live)."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "Whorf's wrong choice: Wikipedia and Wikiquote print 'our native language' (Language, Thought and Reality, 1956, p. 213), but printings of 'Science and Linguistics' (1940) are often quoted 'our native languages'. Sapir's choice (about 125 characters) is also more than twice the length of the other three.",
+     "fix": "Fact-checker: confirm the singular against the 1956 text, or use the plural with its source. If Sapir's line can be trimmed without misquoting, cut it to its first clause; otherwise leave it."
+    }
+   ]
+  },
+  "9e8d0cb4e1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4a3c2067ae": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The definition that a dictionary gives for it' is no thinker's view (the config wants other real thinkers' ideas as wrong choices); it is an everyday guess, so it is the weakest of the three.",
+     "fix": "Optional: swap it for a real rival answer keyed by no unit, such as 'The image it calls up in the mind of the hearer' (the empiricists' picture Investigations 6 and 139 take up; source it from the text)."
+    }
+   ]
+  },
+  "ad3b3b390b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1940343536": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'His own words, taken from the everyday work they do' can be read as 'drawn from' that work, the opposite of the point (words pulled out of their work). 'Shew' (Anscombe's spelling) may also stop a 9th grader for a moment.",
+     "fix": "'His own words, pulled away from the everyday work they do'. Keep 'shew' as printed; the context may give 'show'."
+    }
+   ]
+  },
+  "69c68d6585": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He lectured on his book at the universities of Europe' is undercut by the stem's own 'believing his work in philosophy was done', so it is the weakest choice.",
+     "fix": "Swap it for a non-philosophical path he did not take, e.g. 'He went into politics in the new Austrian republic' (F36 records what he did not do; add this line to it)."
+    }
+   ]
+  },
+  "bb608beb37": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "caee1ccc43": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Joseph Jastrow is a name no 9th grader meets, and the key is a fact about a picture's source rather than about the philosopher; it earns its place only as the 'how we know' lesson that the famous figure was not Wittgenstein's.",
+     "fix": "Keep; let the context lead with the lesson (Wittgenstein credited it; it began as an 1892 magazine cartoon), as it already does."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 3, ideas 4, lives 2, how 1. When and where: 69c68d6585 (an Austrian soldier of the First World War, then village schools, tied to his belief that the Tractatus had solved philosophy) and bb608beb37 (Vienna, Manchester, Frege, Cambridge, tied to his turn from engineering to logic) both carry the link. Three questions sit on the Tractatus (the book from its first and last lines, 5.6, the ladder): distinct facts. One-keyed-elsewhere rule: 1940343536 carries only Plato's shadows (near platos-cave-and-the-forms' key); Kant's 'peculiar fate' line is keyed by no unit (kant-what-can-we-know has no files yet, and the lead ruled it must not key it) and Nietzsche's Beyond Good and Evil 6 is not keyed by nietzsche. ad3b3b390b carries only Descartes (near descartes-and-elisabeth's key); Locke's words-for-ideas is a wrong choice in bertrand-russell, not a key. 9e8d0cb4e1 carries none: F32 says the-buddhas-teaching-stories keys the raft, but its final.json keys no raft (a stale note, harmless). Against popper-and-kuhn: the poker stays out of this unit; popper-and-kuhn d6d58133eb's wrong choice 'philosophy's problems are only puzzles made by language' matches this unit's fly-bottle key and is that question's one keyed-elsewhere choice; the duck-rabbit appears in both units on distinct facts (here Jastrow as its source, there what Kuhn's ducks and rabbits mean, which advances the idea). Not asked, rightly: the house for his sister (card), language-games (taught in 4a3c2067ae's context). Two mediums to clear: the last words told as reported (bc73179a31) and the shared-word tell in bec1d1b234."
+}
