@@ -1,0 +1,80 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "bed4278283": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "ea42a3256a": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "f10d5be164": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "001dc3ede2": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "ad21013483": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "c3ababdec5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: short(36<40)"
+   ],
+   "flag": []
+  },
+  "919a63c1b2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(31<40)"
+   ],
+   "flag": []
+  },
+  "fa8326bd6b": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: short(32<40)"
+   ],
+   "flag": []
+  },
+  "c21e9937a4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "forcing_constraint: forcing_constraint: stem too short (90 chars, need 150)",
+    "voice: short(17<40)"
+   ],
+   "flag": []
+  },
+  "d88e2d618c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(75>70)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
