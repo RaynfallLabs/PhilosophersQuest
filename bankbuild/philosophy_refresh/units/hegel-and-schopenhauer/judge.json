@@ -1,0 +1,94 @@
+{
+ "unit": "hegel-and-schopenhauer",
+ "questions": {
+  "10b0f298c0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Addresses to the German Nation' is a dead choice: it fits neither 'his first great book' (it is Fichte's) nor a book on 'the mind's long climb ... to full knowledge of itself'. That leaves three. The description also glosses the key's own title ('Spirit' = the mind knowing itself; Baillie's English title was The Phenomenology of Mind).",
+     "fix": "Make all four choices Hegel's own books, so the player must know which one he finished at Jena: The Phenomenology of Spirit (key), The Science of Logic, The Philosophy of Right, The Encyclopaedia of the Philosophical Sciences. Keep the Jena and Napoleon scene, and keep or shorten the description without the word 'mind' or 'itself' (for example 'The book follows consciousness from bare sense-certainty, through its own conflicts, up to absolute knowing')."
+    }
+   ]
+  },
+  "79c370082f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Hegel's lectures give a large role to 'world-historical individuals' (F14), so the Carlyle choice ('biography of great men') touches something Hegel did discuss. It is still clearly not his summary of history.",
+     "fix": "None needed. The context could add one clause saying Hegel's great men serve Reason's ends ('the cunning of Reason') rather than make history alone."
+    }
+   ]
+  },
+  "c0a0dfac2d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Locke's choice (labour makes a thing one's property) sits awkwardly with a slave whose master lives on his work, and Washington's choice is a general maxim ('It proves there is as much dignity...') rather than an account of what the work does for him. A careful player may narrow the choices to Hegel's and Marx's.",
+     "fix": "Optional: replace Locke's choice with Aristotle's natural slave, 'It lets him share in his master's reason, which he lacks by nature' (Politics I.5, 1254b; source it; no unit keys it), and phrase Washington's as 'It gives him a dignity as great as any poet's'."
+    }
+   ]
+  },
+  "b9f05b56a7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key 'G. W. F. Hegel' is the only choice written with initials; the other three are full names.",
+     "fix": "Write 'Georg Wilhelm Friedrich Hegel', as the unit's other stems do."
+    }
+   ]
+  },
+  "0377c23afe": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The first to use the three words for the steps of a method' is stronger than the source. Kaufmann says Fichte 'introduced into German philosophy' the three-step with these terms, and Kant had already set thesis against antithesis.",
+     "fix": "Ask 'Which German philosopher had already used the three words for the steps of his own method?' or 'From which philosopher does the formula really come?'"
+    }
+   ]
+  },
+  "937d0742b7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9fd6e49e02": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "40c2448298": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "384b5e7934": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The key's 'objectification' is not taught, and teenagers know the word in a quite different modern sense. The stem also sets music up as a REST from wanting, while the key says music is a copy of the will itself; a player who follows the stem may look for a line about relief and be thrown. In addition, the stem's 'wanting and striving' leads to the only choice that names a will.",
+     "fix": "Key Schopenhauer's plainer sentence from the same section 52 (Haldane and Kemp): 'This is why the effect of music is so much more powerful and penetrating than that of the other arts, for they speak only of shadows, but it speaks of the thing itself.' Trim the stem to 'Arthur Schopenhauer held that art gives a person a rest from his endless striving. Which line about music did he write?' Keep Plato, Pater and Nietzsche (Pater's line also compares music with the other arts, so it stays a live choice)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context (and facts F32) says Pater's line is in 'The Renaissance (1877 edition)'. 'The School of Giorgione' first appeared in the Fortnightly Review in 1877 and was added to The Renaissance only in the third edition, 1888 (Wikipedia, Walter Pater: 'added to the third edition (1888)').",
+     "fix": "Context: 'art aspiring to music is Walter Pater's, in his essay \"The School of Giorgione\" (1877)'. Correct F32 to match."
+    }
+   ]
+  },
+  "f86f9adfbb": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Lead's lines respected: thesis, antithesis, synthesis is taught as Fichte's and Chalybaus's (Q5); there is no 'On Women', no Hegel on Africa, no Art of Being Right, no poodle name, and no number for Schopenhauer's audience. Strands: lives 2, ideas 4, words 3, how 1. When and where: Q1 (Jena, 1806, tied to the Phenomenology), Q7 (Weimar, 1813, tied to the Upanishads) and Q10 (Berlin, 1820, the rival lectures tied to the will). Hegel, Fichte and Schopenhauer are each keyed once. Keyed-elsewhere wrong choices, at most one per question: Q2 Marx's class struggle, Q3 Marx's alienation (marx-and-the-record is not yet built), Q8 Kant's duty (near the pilot's key), Q10 Spinoza's one substance. Cross-unit note for the lead: the kierkegaard draft carries 'It is the will's blind striving, which nothing a person gains can satisfy' as a wrong choice; once Q10 here keys Schopenhauer's will, that is the kierkegaard question's one keyed-elsewhere choice. Pater's date is wrong in F32 as well as the Q9 context."
+}
