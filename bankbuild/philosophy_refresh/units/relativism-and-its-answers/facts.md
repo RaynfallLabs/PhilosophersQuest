@@ -8,7 +8,7 @@ dilemma, King's natural-law definition of an unjust law, Lewis's Tao.
 
 ## The thinkers: dates and places
 
-F1. PROTAGORAS of Abdera: born about 490 BC "in Abdera, a Greek colony in Thrace", died about 420 BC (Grokipedia; SEP gives the same span). He was a sophist, one of the travelling teachers who took fees from their pupils (Plato, Apology 19e-20a names Gorgias, Prodicus and Hippias as such teachers; Plato's Protagoras shows Protagoras teaching for pay in Athens). His life, his book on the gods and his Great Speech belong to the T2 unit socrates-and-the-sophists; not asked here.
+F1. PROTAGORAS of Abdera: born about 490 BC "in Abdera, a Greek colony in Thrace", died about 420 BC (Grokipedia; SEP gives the same span). He was a sophist, one of the travelling teachers who took fees from their pupils (Plato, Apology 19e-20a, names Gorgias, Prodicus and Hippias as teachers who go round the cities and are paid by the young men they teach). His life, his book on the gods and his Great Speech belong to the T2 unit socrates-and-the-sophists; not asked here.
    https://grokipedia.com/page/Protagoras ; https://plato.stanford.edu/entries/protagoras/ ; units/elements-and-atoms/facts.md F18 ; units/socrates-and-the-sophists/facts.md F8
 
 F2. HOW PROTAGORAS'S WORDS REACH US. His books are lost. SEP: only "a few (less than ten in Diels-Kranz's edition) authentic fragments" survive; the man-measure sentence is preserved by Plato (Theaetetus 152a), Aristotle (Metaphysics IV) and Sextus Empiricus. Plato and Aristotle call the book that held it Aletheia, "Truth" (SEP; it may also have been called Kataballontes logoi). So we read Protagoras largely through his critics.
@@ -46,7 +46,7 @@ F12. Other Greek poets (wrong choices for F9-F11). HOMER: traditionally about 85
 
 ## Relativism stated fairly, and the reformer's dilemma
 
-F13. THE VIEW. SEP (moral relativism): Herodotus and Protagoras "appeared to endorse some form of relativism". Later defenders: William Graham Sumner, Folkways (1906): for those inside a society, rightness can only mean conformity to its mores (IEP's paraphrase); Ruth Benedict, Patterns of Culture (1934): "coexisting and equally valid patterns of life" (IEP); the 1947 American Anthropological Association statement, drafted by Melville Herskovits, said standards should be drawn from each society (Grokipedia). Cultural relativism in plain words: right means what one's own society approves. Michel de Montaigne: "each man calls barbarism whatever is not his own practice" (Of Cannibals, IEP).
+F13. THE VIEW. SEP (moral relativism): Herodotus and Protagoras "appeared to endorse some form of relativism". Later defenders: William Graham Sumner, Folkways (1906): for those inside a society, rightness can only mean conformity to its mores (IEP's paraphrase); Ruth Benedict, Patterns of Culture: "coexisting and equally valid patterns of life" (IEP); the 1947 American Anthropological Association statement, drafted by Melville Herskovits, said standards should be drawn from each society (Grokipedia). Cultural relativism in plain words: right means what one's own society approves. Michel de Montaigne: "each man calls barbarism whatever is not his own practice" (Of Cannibals, IEP).
    https://plato.stanford.edu/entries/moral-relativism/ ; https://iep.utm.edu/moral-re/ ; https://grokipedia.com/page/Cultural_relativism
 
 F14. THE STEEL-MAN. Customs truly differ, and each people thinks its own best (Herodotus 3.38, F9). That is real evidence, and relativists drew from it a lesson of tolerance (Benedict, Herskovits; F13).
@@ -113,7 +113,7 @@ F32. THE TAO. Lewis used the Chinese word Tao, "the Way", for the objective mora
 F33. Other names for a moral or cosmic order (wrong choices for F32). MA'AT: the ancient Egyptian principle of truth, justice and cosmic order, "the stability that counters chaos (isfet)" (Grokipedia). DHARMA: Sanskrit, from the root dhr "to uphold": cosmic order and the duties of right conduct (Grokipedia). LOGOS: Heraclitus's eternal rational order ("Listening not to me but to the logos, it is wise to agree that all things are one"); for the Stoics the divine reason ordering the cosmos, a basis of natural law (Grokipedia).
    https://grokipedia.com/page/Maat ; https://grokipedia.com/page/Dharma ; https://grokipedia.com/page/Logos
 
-F34. Other phrases for empty modern men (wrong choices for F31). T. S. Eliot, "The Hollow Men" (1925): "We are the hollow men". Friedrich Nietzsche, Thus Spoke Zarathustra (1883), Prologue 5: "the last man" (der letzte Mensch), who says "We have invented happiness". Robert Musil (Austrian), The Man Without Qualities (vols. 1930, 1933; posthumous 1943).
+F34. Other phrases for empty modern men (wrong choices for F31). T. S. Eliot, "The Hollow Men" (1925): "We are the hollow men". Friedrich Nietzsche, Thus Spoke Zarathustra (1883), Prologue 5: "the last man" (der letzte Mensch), who says "We have invented happiness". Robert Musil (Austrian), The Man Without Qualities (vol. 1, 1930; vol. 2, 1933) (Grokipedia).
    https://grokipedia.com/page/The_Hollow_Men ; https://grokipedia.com/page/Last_man ; https://grokipedia.com/page/The_Man_Without_Qualities
 
 ## Other names and ways (wrong choices)
