@@ -1,0 +1,107 @@
+{
+ "unit": "hume-the-fork-miracles-and-ought",
+ "questions": {
+  "065bf1e058": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The frame repeats david-hume's sun question ('One philosopher wrote... Who wrote it?') with two of the same wrong choices (Locke, Berkeley). The question itself is sound: 'his book on human understanding' fits Locke and Leibniz exactly and Berkeley nearly, and nothing in the stem picks Hume.",
+     "fix": "Optional: swap Berkeley for another author of a book on what the mind can know that david-hume's sun question does not use, or leave as is."
+    }
+   ]
+  },
+  "f2c3303c59": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Shared root: the stem asks for a line 'about weighing what to believe', and only the key has 'belief' ('proportions his belief'); 'weighing' also mirrors 'proportions'. A player who knows none of the four lines can match the stem's words to the key.",
+     "fix": "Reword the frame so it fits all four lines and echoes none of the key: 'Joseph Butler, John Locke, Blaise Pascal and David Hume each wrote a famous line on what should guide a reasonable mind. Which line did Hume write?' ('guide' and 'reason' sit in the wrong choices, which is harmless)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "This is the third 'X, Y, Pascal and Hume each wrote a famous line... Which line did Hume write?' question across david-hume and this unit, and Pascal is a wrong choice in all three. It also names Joseph Butler in the stem, the man who is this unit's key in 23901bb84a, so a player who meets this question first learns that Butler was a religious writer of Hume's day.",
+     "fix": "Optional: open with a different form (the line given, four authors to choose from), or swap Pascal's line for a real, sourced line by another thinker of the age that no unit keys."
+    }
+   ]
+  },
+  "5a79c14768": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "kant-what-can-we-know (T5) lists the same fact in its scope ('reading David Hume, he said, woke him from his dogmatic slumber') and its not_here does not leave it to this unit. If both key it, the bank asks one fact twice.",
+     "fix": "For the lead: add to kant-what-can-we-know's not_here that the slumber line is keyed here (T4); the T5 unit may key what came of it (the Critique, the Copernican turn), not who wrote the line."
+    }
+   ]
+  },
+  "e755daba4d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "294734fc23": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "66f02786d7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only two choices are live for a careful reader who knows nothing of Hume. The quoted 'of a sudden' already says the authors jump to 'ought' without showing the step, which is the key; 'What ought to be can be proved, step by step' is the opposite of 'of a sudden'; and 'There is no ought at all, only the plain facts of what is' is a sweeping claim the passage itself contradicts (it finds oughts in every system of morality). Only Pope's line competes.",
+     "fix": "Replace 'There is no ought at all, only the plain facts of what is' with the real misreading of the passage (F22: Hume did not ban 'ought'): 'Writers should keep to what is, and leave every ought out of morality'. It fits 'of a sudden' as well as the key does, so the player must know Hume asked for the step to be explained, not for 'ought' to be dropped. Say in the context that Hume himself went on to write about duties and virtues."
+    }
+   ]
+  },
+  "6270acb2ac": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5912cb306f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'quoted its gloomy closing pages' and then 'renounced in a few Pages afterwards' read as a contradiction (nothing comes after the closing pages). The gloomy pages close Book 1, and the cure comes later in the same Conclusion.",
+     "fix": "'...and quoted the gloomy pages that close its first book.'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The Reid choice, 'Trusting the common sense that all sane people share', nearly copies david-hume's wrong choice 'The beliefs of common sense that all sane people share'. Not keyed anywhere, so allowed, but the echo is noticeable to a player who has met both.",
+     "fix": "Optional: 'Trusting the principles of common sense, which no argument can shake'."
+    }
+   ]
+  },
+  "23901bb84a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The key turns on Joseph Butler, a name an 8th grader has never met; the fact the grade can grasp is that Hume cut the miracles to give less offence to the religious readers he hoped to win. The choice still reads clearly (less offence to someone he would show it to), so it works, but the name does no teaching in the choice. The Galileo choice can also be ruled out by anyone who knows Galileo was condemned a century before Hume wrote.",
+     "fix": "Optional: 'So the book would give less offence to a leading churchman he hoped would read it', with Butler and The Analogy of Religion named in the context."
+    }
+   ]
+  },
+  "6493c3a205": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the longest choice and the only one that explains who its person was ('a Scottish minister who had written a reply to the essay').",
+     "fix": "Trim it to 'In a letter to a minister who had answered the essay' or lengthen another, e.g. 'In My Own Life, the short memoir he finished four months before he died'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Passes with two revisions (f2c3303c59 tell, 66f02786d7 a sweeping choice). Coverage matches the scope: the fork (065bf1e058 the flames, e755daba4d relations of ideas), miracles (f2c3303c59 the wise man's proportion, 294734fc23 the maxim, 23901bb84a why it was cut from the Treatise, 6493c3a205 where Hume told the La Fleche story), is and ought (66f02786d7) with the murder example beside it (6270acb2ac, T 3.1.1.26, the same section), scepticism kept in proportion (5912cb306f) and Kant's slumber (5a79c14768). Strands: 3 words, 4 ideas, 2 lives, 1 how. Both lives questions tie the life fact to the work in the question itself (the lost chair to the backgammon pages; the 1737 letter to the miracles essay), and 6493c3a205 places Hume at La Fleche, writing the Treatise, as the scene of the miracles argument. Neutral on miracles, as the framing note asks: no key says miracles do not happen, the context of 294734fc23 says Hume did not call them impossible, Spinoza's 'absurdity' is a wrong choice, Campbell's and Paley's replies are attributed choices, and 6493c3a205 drops 'nonsensical'; no smug voice. Nothing david-hume keys is keyed again (slave of the passions, custom, cause as habit, the sun, the rewrite as the Enquiry, the History of England). Keyed-elsewhere ideas among wrong choices: one each in e755daba4d (Plato's recollection) and 6270acb2ac (Kant's law of reason), none elsewhere. For the lead: (1) kant-what-can-we-know (T5) also lists the slumber in its scope; give it to this unit in that not_here. (2) Joseph Butler, a figure no 8th grader meets, appears twice (named in f2c3303c59's stem, keyed in 23901bb84a). (3) The Edinburgh chair is also the setup of paleys-watch's Dialogues question; neither keys it, so no clash."
+}
