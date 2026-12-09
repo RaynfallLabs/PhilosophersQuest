@@ -182,3 +182,11 @@ F41. My Own Life is dated 18 April 1776 and was published in March 1777 (david-h
 - History keys Smith's letter on Hume's death and Philo's watch objection (T5); neither is used. The economics bank quotes T 3.1.1.6 in a stem (keyed to Hayek); this unit keys T 3.1.1.26 and 3.1.2 (the moral sense), and T 3.1.1.27 (is and ought).
 - Keyed-elsewhere choices (at most one a question): Plato's recollection (F37) in the relations-of-ideas question; Kant's law of reason (F26) in the moral-sense question.
 - Theology keeps scripture and the traditions' stories; this unit keeps Hume's argument on miracles as an argument, attributed, with Spinoza on one side and Campbell and Paley on the other, and no verdict.
+
+## Added in the revision (2026-12-08)
+
+F42. Hume did not ask that "ought" be left out of moral talk. In the same Book 3 of the Treatise he wrote of moral duty himself: T 3.2.5 is titled "Of the obligation of promises" and opens: "THAT the rule of morality, which enjoins the performance of promises, is not natural, will sufficiently appear from these two propositions" (davidhume.org, checked 2026-12-08). With F22 (Grokipedia: Hume's concern is "not a blanket ban on facts informing practical reasoning"), the misreading "writers on morals should leave out ought and keep to what is" is a wrong choice in the is-ought question.
+    https://davidhume.org/texts/t/3/2/5 ; https://grokipedia.com/page/Is%E2%80%93ought_problem
+
+F43. The pages the 1745 charge cited, "p. 458,— 470" (L, Sum of the Charge, item 1), are in the Conclusion of Book 1 (T 1.4.7), the section that closes the Treatise's first book and first volume (1739); the Treatise as a whole ends with Book 3 (1740). So the opponents quoted the gloomy pages that close its first book, and the cure (T 1.4.7.9) comes a few pages later in the same section (fact-check of 5912cb306f, 2026-12-08).
+    https://davidhume.org/texts/l ; https://davidhume.org/texts/t/1/4/7 ; https://plato.stanford.edu/entries/hume/
