@@ -1,0 +1,100 @@
+{
+ "unit": "montesquieu-the-spirit-of-the-laws",
+ "questions": {
+  "3c382e95d6": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: 'Power should be a check to power.' is Montesquieu's, The Spirit of the Laws (1748), Book 11, ch. 4; context quote 'every man invested with power is apt to abuse it'", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol_11.htm ; https://plato.stanford.edu/entries/montesquieu/", "note": "Nugent/Prichard, XI.4: 'every man invested with power is apt to abuse it' ... 'it is necessary from the very nature of things that power should be a check to power.'"},
+    {"claim": "Wrong choice: 'Ambition must be made to counteract ambition.' is Federalist 51 (1788)", "result": "ok", "source": "https://avalon.law.yale.edu/18th_century/fed51.asp", "note": "Avalon: New York Packet, Friday, February 8, 1788. 1748 to 1788 is forty years."},
+    {"claim": "Stem 'James Madison ... each wrote a famous line about power' (so the ambition line is Madison's) and context 'James Madison wrote the ambition line ... in Federalist 51'", "result": "error", "source": "https://avalon.law.yale.edu/18th_century/fed51.asp ; https://en.wikipedia.org/wiki/The_Federalist_Papers", "note": "Avalon's author line for No. 51 is 'HAMILTON OR MADISON': it is one of the twelve disputed essays (49-58, 62, 63), and the lead's ruling forbids stating or implying its author. Fix stem: 'Thomas Hobbes, Montesquieu, Lord Acton and Publius, the pen name of The Federalist, each wrote a famous line about power. Which line did Montesquieu write?' Fix context: 'Publius wrote the ambition line forty years later, in Federalist 51 (1788), an essay usually credited to James Madison; ...'"},
+    {"claim": "Wrong choice: 'Power tends to corrupt, and absolute power corrupts absolutely.' is Lord Acton's, letter of 1887", "result": "ok", "source": "https://grokipedia.com/page/John_Dalberg-Acton,_1st_Baron_Acton", "note": "Letter to Bishop Mandell Creighton, 5 April 1887."},
+    {"claim": "Wrong choice: 'Powers divided mutually destroy each other.' is Hobbes, Leviathan (1651), arguing the opposite", "result": "ok", "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm", "note": "Ch. XXIX: 'For what is it to divide the Power of a Common-wealth, but to Dissolve it; for Powers divided mutually destroy each other.'"}
+   ]
+  },
+  "27882757cb": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Quote 'Liberty is a right of doing whatever the laws permit, and if a citizen could do what they forbid he would be no longer possessed of liberty, because all his fellow-citizens would have the same power.' is Montesquieu, SL Book 11, ch. 3", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol_11.htm", "note": "Nugent/Prichard, XI.3, word for word."},
+    {"claim": "Context: Locke 'where there is no law, there is no freedom'", "result": "ok", "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm", "note": "Second Treatise, Sect. 57."},
+    {"claim": "Context: Hobbes placed a subject's liberty in whatever the sovereign's laws pass over", "result": "ok", "source": "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm", "note": "Leviathan ch. XXI: 'The Liberty of a Subject, lyeth therefore only in those things, which in regulating their actions, the Soveraign hath praetermitted.'"},
+    {"claim": "Context: Rousseau, 'obedience to a law which we prescribe to ourselves is liberty'", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "Social Contract I.8, Cole's translation."},
+    {"claim": "Wrong choices Locke, Rousseau, Hobbes did not write the line", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol_11.htm", "note": ""}
+   ]
+  },
+  "977fc6a327": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: monarchy or despotism needs no great share of honesty; a popular state needs 'one spring more, namely, virtue' (SL III.3)", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol_03.htm", "note": "Prichard III.3: 'There is no great share of probity necessary to support a monarchical or despotic government ... But in a popular state, one spring more is necessary, namely, virtue.' The stem's quotation drops 'is necessary' without an ellipsis; optional fix: quote 'one spring more is necessary, namely, virtue.'"},
+    {"claim": "Stem: a note added to later editions explains which virtue he meant", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol-03.htm", "note": "The 'Advertisement' after the Preface: 'I have set these matters in a clearer light in the present edition'."},
+    {"claim": "Key: love of one's country and its laws, that is, of equality; context quotes 'the love of one's country, that is, the love of equality' and 'It is not a moral, nor a Christian, but a political virtue'", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol-03.htm ; https://plato.stanford.edu/entries/montesquieu/", "note": "Advertisement, word for word; SEP gives political virtue as 'the love of the laws and of our country' (SL 4.5), so 'and its laws' is sound."},
+    {"claim": "Context: critics had taken him to deny that a king's subjects could be good men; honour the spring of monarchy, fear of despotism", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol-03.htm ; https://www.constitution.org/2-Authors/cm/sol_03.htm", "note": "Advertisement: those unacquainted with this 'have made me say most strange absurdities'; 'So far is it from being true that the moral and Christian virtues are excluded from monarchy'. III.9: 'As virtue is necessary in a republic, and in a monarchy honour, so fear is necessary in a despotic government'."},
+    {"claim": "Wrong choices: Christian goodness and a wise man's moral self-mastery (both denied: 'not a moral, nor a Christian'); courage and skill in arms (context: nearer Machiavelli's virtù)", "result": "ok", "source": "https://grokipedia.com/page/Virt%C3%B9", "note": "Grokipedia: virtù is 'vigor, skill, prudence, courage, and adaptability', judged by political results, unlike moral virtue; 'nearer' is soft enough."}
+   ]
+  },
+  "ec420e63e8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: twenty years' work 'by his own account'", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Volume_I/Preface", "note": "Preface: 'in the course of twenty years, I have seen my work begun, growing up, advancing to maturity, and finished'."},
+    {"claim": "Key and context: Book 1, ch. 3, laws fitted to the people, relative to climate, soil, manner of living, religion, riches, commerce, manners and customs; 'all these together form what I call the Spirit of laws'", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_I", "note": "Ch. III, 'Of positive Laws', 1758 Nugent text."},
+    {"claim": "Wrong choices: general will (Rousseau); politics drawn from Holy Scripture (Bossuet); law as the sovereign's command (Hobbes)", "result": "ok", "source": "https://grokipedia.com/page/Jacques-B%C3%A9nigne_Bossuet ; https://www.gutenberg.org/files/3207/3207-h/3207-h.htm", "note": "Bossuet's Politics Drawn from the Very Words of Holy Scripture (composed for the Dauphin, published 1709): kings hold power immediately from God. Leviathan XXVI: 'CIVILL LAW, Is to every Subject, those Rules, which the Common-wealth hath Commanded him'."}
+   ]
+  },
+  "bd362108c3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Persian Letters, Letter 30 (1721): Rica stared at, portraits in the shops, ignored in European dress, then 'However can anybody be a Persian?'", "result": "ok", "source": "https://en.wikisource.org/wiki/Persian_Letters/Letter_30 ; https://www.gutenberg.org/cache/epub/30268/pg30268-images.html", "note": "Davidson's translation, Rica to Ibben at Smyrna, Paris 1712: 'my portraits everywhere-in all the shops'; in European dress he became 'the merest nonentity'; the company murmured 'However can anybody be a Persian?' The stem's 'cry out' is a murmur in the letter: harmless."},
+    {"claim": "Key: that they took their own ways to be the only natural ones (the outsider's eye on French customs)", "result": "ok", "source": "https://plato.stanford.edu/entries/montesquieu/ ; https://fr.wikipedia.org/wiki/Lettres_persanes", "note": "SEP: the book shows 'how European culture might look to travellers from non-European countries'."},
+    {"claim": "Wrong choices: scorned strangers not dressed as they; ignorant of Persia's place; thought Persians cruel and barbarous", "result": "ok", "source": "https://en.wikisource.org/wiki/Persian_Letters/Letter_30", "note": "The crowd admired him in Persian dress; none of the three is the letter's point."}
+   ]
+  },
+  "65c4d51005": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem quote: slavery 'is in its own nature bad' (SL XV.1)", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XV ; https://plato.stanford.edu/entries/montesquieu/", "note": "XV.1, second sentence: 'The state of slavery is in its own nature bad.'"},
+    {"claim": "Stem: 'its first argument runs: Sugar would be too dear ...'", "result": "error", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XV", "note": "XV.5 'Of the Slavery of Negroes' opens 'WERE I to vindicate our right to make slaves of the negroes, these should be my arguments.' The FIRST argument is 'The Europeans, having extirpated the Americans, were obliged to make slaves of the Africans, for clearing such vast tracts of land'; sugar is the SECOND. The words of the sugar line are right. Fix: 'and one of its arguments runs:' (or 'its second argument'). The judge's rewritten stem repeats 'Its first argument runs': the reviser must change that too."},
+    {"claim": "Key: satire mocking slavery's defenders; context: lists reasons from sugar to skin colour; later quoted by defenders as if meant", "result": "ok", "source": "https://grokipedia.com/page/Montesquieu ; https://plato.stanford.edu/entries/montesquieu/", "note": "Chapter V lists the price of sugar, the 'flat nose', the 'black ugly body'. Grokipedia: the ironic structure 'permitted defenders of the Atlantic slave trade to cite his words selectively'; SEP: 'particularly contemptuous of religious and racist justifications for slavery'."},
+    {"claim": "Context: Book 15, chapter 5", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XV", "note": "CHAP. V."},
+    {"claim": "Context and wrong choice: gradual ending of slavery was Condorcet's plan, a later French writer against it", "result": "ok", "source": "https://grokipedia.com/page/Marquis_de_Condorcet", "note": "Reflections on Negro Slavery (1781), published under a false name; Grokipedia: 'prioritized gradual emancipation to avoid disrupting colonial economies'."}
+   ]
+  },
+  "4385fc759e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: inherited from his uncle a seat as a presiding judge (président à mortier) of the parlement of Bordeaux", "result": "ok", "source": "https://en.wikipedia.org/wiki/Montesquieu ; https://grokipedia.com/page/Montesquieu", "note": "1716, on the death of his uncle Jean-Baptiste de Secondat."},
+    {"claim": "Stem: after about ten years on the bench he sold the seat (no year given)", "result": "ok", "source": "https://plato.stanford.edu/entries/montesquieu/ ; https://en.wikipedia.org/wiki/Montesquieu", "note": "SEP 1725, Wikipedia and Grokipedia 1726: 1716 to 1725/26 is about ten years as président (he had been a counsellor from 1714, so twelve on the bench in all; 'about ten' still fair). The stem rightly gives no year."},
+    {"claim": "Key: toured Europe about three years to study how its lands were ruled; context: set out 1728 through Austria, Hungary, Italy, Germany and Holland to England, home in 1731, notebooks fed SL (1748)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Montesquieu ; https://grokipedia.com/page/Montesquieu ; https://ouclf.law.ox.ac.uk/montesquieu-in-england-his-notes-on-england-with-commentary-and-translation/", "note": "Wikipedia: April 1728, 'Austria, Slovakia, Hungary, a brief visit to Germany and a year in Italy', England end of October 1729, back at La Brède spring 1731; Grokipedia adds the Dutch Republic and calls it a 'three-year' tour of 'firsthand study of European laws, governments, and societies'."},
+    {"claim": "Wrong choices: Blackstone's Oxford lectures; Rousseau secretary to the French ambassador at Venice; Hobbes tutor in mathematics to the exiled future Charles II", "result": "ok", "source": "https://en.wikipedia.org/wiki/William_Blackstone ; https://plato.stanford.edu/entries/rousseau/ ; https://grokipedia.com/page/Thomas_Hobbes", "note": "All three confirmed in the beccaria-and-blackstone and hobbes-locke-and-rousseau factchecks (Blackstone 1753; Rousseau 1743-44; Hobbes 1646-48). Montesquieu visited Venice in 1728 as a traveller only."}
+   ]
+  },
+  "44f83611e1": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem quote: 'one nation there is also in the world, that has for the direct end of its constitution political liberty' (SL XI.5) and a chapter on its constitution", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XI ; https://www.constitution.org/2-Authors/cm/sol_11.htm", "note": "XI.5 (Prichard prints it without the comma); XI.6 is titled 'Of the Constitution of England.'"},
+    {"claim": "Stem and context: well over a year in England, late 1729 to spring 1731, attended debates in both Houses, read political papers", "result": "ok", "source": "https://ouclf.law.ox.ac.uk/montesquieu-in-england-his-notes-on-england-with-commentary-and-translation/ ; https://en.wikipedia.org/wiki/Montesquieu", "note": "Stewart: 'He arrived in England in November 1729 and left there in April 1731'; 'He attended debates in both Houses of Parliament'; read The Craftsman. SEP says two years, Grokipedia '1730 to October 1731': all agree on well over a year."},
+    {"claim": "Context quote: 'At present, England is the freest country in the world; I don't except any republic'", "result": "ok", "source": "https://ouclf.law.ox.ac.uk/montesquieu-in-england-his-notes-on-england-with-commentary-and-translation/", "note": "Notes on England, Stewart's translation, word for word."},
+    {"claim": "Wrong choices: Holland (visited, a republic), Venice (a republic), Poland (XI.5: independence of individuals, oppression of the whole)", "result": "ok", "source": "https://www.constitution.org/2-Authors/cm/sol_11.htm", "note": "XI.5: 'the independence of individuals is the end aimed at by the laws of Poland, thence results the oppression of the whole.'"}
+   ]
+  },
+  "0657a93882": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Federalist 47 is Madison's (1788) and calls Montesquieu the authority on separating powers", "result": "ok", "source": "https://avalon.law.yale.edu/18th_century/fed47.asp", "note": "Avalon: New York Packet, Friday, February 1, 1788, MADISON (not a disputed essay): 'The oracle who is always consulted and cited on this subject is the celebrated Montesquieu.'"},
+    {"claim": "Key and context quote: 'If he be not the author of this invaluable precept in the science of politics, he has the merit at least of displaying and recommending it most effectually to the attention of mankind.'", "result": "ok", "source": "https://avalon.law.yale.edu/18th_century/fed47.asp", "note": "Next sentence after 'the oracle', word for word."},
+    {"claim": "Wrong choices: small republic; copied Locke word for word; praised the rule without seeing it at work: none is Madison's caution in Fed. 47", "result": "ok", "source": "https://avalon.law.yale.edu/18th_century/fed47.asp", "note": "Fed. 47 names no Locke and says nothing of size; Madison says Montesquieu took the British constitution as 'the mirror of political liberty', i.e. he did see it at work."},
+    {"claim": "Context: Locke had argued lawmakers should not also execute the laws", "result": "ok", "source": "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm", "note": "Second Treatise Sect. 143: 'too great a temptation to human frailty ... for the same persons, who have the power of making laws, to have also in their hands the power to execute them'."},
+    {"claim": "Context: Montesquieu's small republic answered by Hamilton in Federalist 9", "result": "ok", "source": "https://avalon.law.yale.edu/18th_century/fed09.asp ; https://www.constitution.org/2-Authors/cm/sol_08.htm", "note": "Fed. 9 (HAMILTON): 'When Montesquieu recommends a small extent for republics, the standards he had in view were of dimensions far short of the limits of almost every one of these States'."}
+   ]
+  },
+  "a76ba5d465": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'The empire of the climate is the first, the most powerful of all empires.' SL Book 19, ch. 14", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XIX", "note": "XIX.14, 'What are the natural Means of changing the Manners and Customs of a Nation', word for word (1758 Nugent)."},
+    {"claim": "Context: Book 14 argues heat and cold shape bodies and tempers, and so the laws", "result": "ok", "source": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XIV ; https://plato.stanford.edu/entries/montesquieu/", "note": "SEP: cold climates make vigorous, bold people; warm ones fearful."},
+    {"claim": "Wrong choice and context: Voltaire, Philosophical Dictionary 'Climate': 'Climate has some influence, government a hundred times more'", "result": "ok", "source": "https://www.gutenberg.org/files/35623/35623-h/35623-h.htm", "note": "'Climate has some influence, government a hundred times more; religion and government combined more still.' The article answers 'the author of the Spirit of Laws'."},
+    {"claim": "Wrong choice and context: Hume, 'Of National Characters': 'nor do I think, that men owe any thing of their temper or genius to the air, food, or climate'", "result": "ok", "source": "https://www.econlib.org/library/LFBooks/Hume/hmMPL21.html", "note": "Part I, Essay XXI; the choice capitalizes the clause after the semicolon."},
+    {"claim": "Wrong choice and context: Rousseau, Social Contract (1762) III.8: 'Liberty not being a fruit of all climates, is not within the reach of all peoples', a principle 'laid down by Montesquieu'", "result": "ok", "source": "https://www.gutenberg.org/files/46333/46333-h/46333-h.htm", "note": "Opening sentence of III.8 (Cole), and the Montesquieu sentence follows."}
+   ]
+  }
+ },
+ "unit_notes": "10 questions checked: 8 ok, 2 error. 3c382e95d6: stem and context hand the disputed Federalist 51 to Madison (lead's ruling; the judge's fix is right). 65c4d51005: the sugar line is the SECOND argument of XV.5, not the first (the first is that Europeans, having extirpated the Americans, needed Africans to clear the land); the judge's rewritten stem repeats 'first'. The sale year (1725 SEP / 1726 Wikipedia, Grokipedia) is not asked; the England stay is late 1729 to spring 1731 (Stewart: Nov 1729 to Apr 1731). Optional: 977fc6a327's quotation 'one spring more, namely, virtue' drops 'is necessary' without an ellipsis."
+}
