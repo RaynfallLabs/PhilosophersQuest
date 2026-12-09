@@ -1,0 +1,119 @@
+{
+ "unit": "the-american-pragmatists",
+ "questions": {
+  "6b871a0271": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem says Dewey explained 'what he had put at the centre of the children's day', but the fact sheet (F22) records no 'centre' wording from The School and Society; the nearest sourced line is My Pedagogic Creed, Article III ('the so-called expressive or constructive activities as the centre of correlation').",
+     "fix": "Record the Creed's Article III line in facts.md and cite it in the context, or reword the stem to 'what he had made the heart of the children's work' with F22's 'methods of life' as the source."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Reciting textbook lessons from rows of desks, to learn quiet and order' is the old schoolroom, not another thinker's idea, and Q9 (c59bdab7a8) uses the same recitation foil; a reader who senses a reform school can set it aside.",
+     "fix": "Swap it for a real rival plan of the 1890s, e.g. Froebel's kindergarten 'gifts' (play with balls, cubes and cylinders, F40) if Q9 drops Froebel, or Herbart's ordered lessons; keep the trades and Emile choices."
+    }
+   ]
+  },
+  "0b79be1f27": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two wrong choices are ideas another unit keys: Descartes's first rule (clearly and distinctly, no ground of doubt) is the stem of descartes-and-elisabeth 7960570ddb, which keys Descartes for it, and Plato's recollection is keyed by platos-cave-and-the-forms 2451623399. The lead's rule allows one. facts.md F30 counts only Plato.",
+     "fix": "Keep Descartes (Peirce's essay attacks his test, so he is the right foil) and swap Plato for a sourced account of clearness keyed nowhere, e.g. Leibniz's distinct idea: 'Defining it by the marks that set it apart from every other thing' (Meditations on Knowledge, Truth and Ideas, 1684; the 'abstract definition' Peirce ranked below his rule in the same essay), or Augustine's illumination: 'Seeing it in the light God sheds on the mind'. Name the source in the context."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Beside a stem about a mind moulded by the laboratory, 'Recalling what the soul knew of it before it was born' is out of place, so a reader who knows nothing has three live choices at most.",
+     "fix": "The swap above cures it; prefer the Leibniz definition choice, which a laboratory man could plausibly hold."
+    }
+   ]
+  },
+  "2cda5c9f88": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "45c1bc056c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bd82c544dc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two wrong choices are ideas other units key: Leibniz's 'write their claims in signs and calculate' (leibniz 5dfc604cde keys 'Write their claims in exact signs, then sit down and calculate') and Protagoras's 'true for the one who holds it' (relativism-and-its-answers will key 'Man is the measure of all things'; lead_notes 2026-12-08 orders the swap).",
+     "fix": "Drop the Protagoras choice (see the next issue) and put in a real way of ending a dispute keyed by no unit, parallel in form: 'That one side must be wrong, since the same thing cannot both be and not be so' (Aristotle's law of non-contradiction, Metaphysics IV.3, 1005b19-20; record it in facts.md). Do not use Hobbes's judge or Socrates's questioning: those make the choice set a mirror of leibniz 5dfc604cde."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The Protagoras choice ('each side's answer is true for the one who holds it, as he sees it') is close to James's own verdict on the squirrel, 'You are both right and both wrong according as you conceive the verb', so a student who has read Lecture II could defend it.",
+     "fix": "The swap above removes it; the context may still say that pragmatism is not Protagoras's 'true for me'."
+    }
+   ]
+  },
+  "be5337cf6c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem quotes Clifford's rule about believing 'anything' and never says that James had religious belief in view, so the key is the one general choice among three accounts of religious faith (Pascal's reward, Aquinas's grace, Locke's revelation).",
+     "fix": "Add the essay's setting to the stem, e.g. 'William James answered him in The Will to Believe (1896), with a choice such as whether to be a believer or an agnostic in mind.' (F18: 'Be an agnostic or be a Christian' is James's own living option.) Neutral framing is otherwise sound."
+    }
+   ]
+  },
+  "51192ec522": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "43bf2ce7ad": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem says each line is 'about a free people, its government and its schooling', but Dewey's line says nothing of schooling; it is also the only line in a twentieth-century academic register ('conjoint communicated experience').",
+     "fix": "Say 'each wrote a line still quoted about a free people and how it lives and learns', so the description fits all four."
+    }
+   ]
+  },
+  "c59bdab7a8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Memory, so that the facts can be recited back word for word' is ruled out by the stem's own quotation ('something to do, not something to learn'), and it is the old schoolroom, not another thinker's idea; only three choices are live.",
+     "fix": "Swap it for a real rival account of what schoolwork should demand, keyed by no unit: e.g. 'Discipline, hard drill that strengthens the mind's powers as exercise does a muscle' (the 'mental discipline' view of the Yale Report of 1828, 'the discipline and the furniture of the mind'; source and record it)."
+    },
+    {
+     "axis": "quote",
+     "severity": "low",
+     "what": "The choice 'Repetition, until the skill is fixed in them as a settled habit' is credited in the context to Aristotle's account of how 'virtue' is learned; the choice speaks of a skill.",
+     "fix": "Context: 'Repeating acts until they become habits is how Aristotle said we learn, as builders learn by building and the brave by doing brave acts.' Also 'methods that succeed for good' reads oddly: write 'that succeed lastingly' (Dewey: 'permanently successful')."
+    }
+   ]
+  },
+  "d51d7f00bf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only the key carries the clause 'crediting Peirce', which answers the stem's puzzle (Peirce coined the word but did not print it, so someone else printed it and gave him the credit). And 'talks John Dewey gave to the parents of his school' is a filler no reader would expect to launch the word, so the field narrows to the key, James's book and Peirce's lectures.",
+     "fix": "Key: 'In an address William James gave at Berkeley, California' (move the credit to the context). Replace the Dewey choice with a real later printing: 'In an entry Peirce wrote on pragmatism for a dictionary of philosophy' (Baldwin's Dictionary of Philosophy and Psychology, vol. 2, 1902; source it before use)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage is good: Peirce's maxim, his truth, the coining and renaming of the word, James's truth, the squirrel, The Will to Believe, the Laboratory School, Democracy and Education and learning by doing; Peirce (Q7) and James (Q3) are each keyed once by name. Q1 and Q2 place Dewey (Chicago in the factory age) and Peirce (a working scientist) and tie the life to the thought. The Will to Believe is neutral (Clifford quoted fairly; the context says the debate goes on). Q1 and Q9 both lean on the old recitation schoolroom as a foil: use it once at most. The Metaphysical Club and Dewey's China lectures appear only in stems and contexts, which is fine. Two questions (Q2, Q5) broke the one-keyed-elsewhere rule: after revision re-check every swapped choice against all final.json files."
+}

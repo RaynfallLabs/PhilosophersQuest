@@ -1,0 +1,120 @@
+{
+ "unit": "bertrand-russell",
+ "questions": {
+  "0c843c815a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7a36f815d6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The second sentence (at 63 to Harvard; the Edinburgh lectures) is life detail with no stated link to the line asked; the stem is longer than it needs to be.",
+     "fix": "Tie it or trim it: 'At 63 Whitehead turned from mathematics to philosophy at Harvard, and in Process and Reality (1929) he summed up the whole European tradition in one line. Which line did he write?'"
+    }
+   ]
+  },
+  "ee49edd0fc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is an imperative appeal, the register a reader expects of a manifesto; JFK's 'must' line keeps a second exhortation live, so this is only a slight lean.",
+     "fix": "None needed; if revised, keep JFK's line as the near-miss."
+    }
+   ]
+  },
+  "f82991dda5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Meinong's choice, 'a real object of thought, though he has no being', may puzzle a 9th grader ('real' beside 'no being').",
+     "fix": "'It is about a king who is an object of thought, though he does not exist'."
+    }
+   ]
+  },
+  "a80f6e61d3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Locke's 'All the materials of knowledge come to the mind from experience' is not a reading anyone would draw from the chicken, so the live field is the key, Pyrrho's suspension and Mill's uniformity. (The meaning is partly readable from the story itself, as with any what-did-it-show question.)",
+     "fix": "Optional: swap Locke for a real rival reading of the chicken's lesson keyed by no unit (not Hume's custom, which Russell's own chapter shares and david-hume keys)."
+    }
+   ]
+  },
+  "4a8bc31666": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "high",
+     "what": "The key ('The one who makes a claim must prove it; the doubter need not disprove it') is the same idea how-bad-arguments-work ab47b3fb7f keys ('The villager, since he is the one who made the claim'; its context: 'the doubter, who has made no claim, owes nothing'), and the first wrong choice repeats that question's wrong choice. The answer is also readable from the stem: 'No one could disprove the claim' beside an absurd teapot leaves only the key standing.",
+     "fix": "Key something only the teapot essay teaches. Preferred (neutral, a how question): 'Bertrand Russell's teapot comes from his essay \"Is There a God?\" (1952): no one could disprove a china teapot circling the sun between the Earth and Mars, too small for any telescope, yet Russell held that the one who makes a claim must prove it. How did the essay first reach readers?' Key: 'A magazine asked for it but never printed it, and it appeared decades later in his collected papers' (F24). Wrong: 'He read it aloud in a radio debate on God with a Jesuit priest' (the BBC debate with Frederick Copleston, 1948; source it), 'He gave it as a lecture to a secular society, as Why I Am Not a Christian' (1927, F4), 'It was the closing chapter of his History of Western Philosophy' (F21). Context: the burden-of-proof point, the 1997 printing, and Garvey's and Plantinga's replies, with no verdict. If no rewrite is wanted, drop it."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'God, unlike a teapot, is offered to explain why the world is as it is' is a critic's reply to the analogy, so it cannot be what Russell used the teapot to argue; with Pascal's wager off the point, only two choices are live.",
+     "fix": "The rewrite above removes it; Garvey's reply stays in the context, attributed."
+    }
+   ]
+  },
+  "5c1b209a4f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Lead's question, judged: the key states only what Principia set out to do (mathematics from logic, the philosophy of mathematics called logicism), tied to the life fact of the boy's dismay at Euclid's unproved axioms; it asks no mathematics and not the paradox, so it stands in philosophy's lane. The parallel-postulate choice leans toward the maths bank but is only a wrong choice.",
+     "fix": "None needed; keep the key worded as an aim ('try to'), never as a result."
+    },
+    {
+     "axis": "factoid",
+     "severity": "low",
+     "what": "'Orphaned before he was four, was raised by his grandmother at Pembroke Lodge, near London' is life detail with no link to the question's thought; the Euclid story carries the link on its own.",
+     "fix": "Trim to 'Bertrand Russell was eleven when his brother Frank began teaching him Euclid's geometry...'."
+    }
+   ]
+  },
+  "2e0de9bf5e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9a2b4ddf11": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the lectures covered 'the great philosophers from the ancient Greeks to modern times', which rules out The Problems of Philosophy (a short book of problems, not a history) for any reader; only three choices are live.",
+     "fix": "Replace it with another real history of philosophy keyed by no unit: Wilhelm Windelband's A History of Philosophy (1892), or Frederick Copleston's A History of Philosophy (vol. 1, 1946; use Windelband if Q6 adopts the Copleston debate)."
+    }
+   ]
+  },
+  "d28479804f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Touchstone's 'The fool doth think he is wise' is plainly Elizabethan ('doth') and cannot be a line from a 1933 newspaper essay, so the era clue in the stem rules it out for anyone; only three are live.",
+     "fix": "Swap it for a twentieth-century prose line with the same thought, keyed by no unit: G. K. Chesterton, Orthodoxy (1908), ch. III, 'Modesty has settled upon the organ of conviction; where it was never meant to be', or Learned Hand's 1944 'The spirit of liberty is the spirit which is not too sure that it is right' (source either before use)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The key is a clause cut from Russell's sentence ('...in the modern world the stupid are cocksure...'), yet the stem asks 'Which sentence did Russell really write'.",
+     "fix": "Ask 'Which words did Russell really write...?'; the context already gives the whole sentence."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope is well covered: the Problems of Philosophy (Q1, the chicken Q5), Whitehead and Principia (Q2, Q7), On Denoting (Q4), the teapot (Q6), the Manifesto and the protests (Q3), Mill the godfather and the First Cause (Q8), the lost New York post and the History (Q9), and a misattribution (Q10). Russell is keyed by name once (Q1). Life facts are tied to the work (Euclid to Principia, Mill's book to the First Cause, the City College case to the Barnes lectures, the nuclear age to the Manifesto). The 1918 prison book and the 1950 Nobel appear only in contexts, which is fine. Neutral voice holds on God in Q6 and Q8 (Aquinas's reply and Garvey's are given). The teapot must key something the how-bad-arguments-work unit does not; if Q6 uses the Copleston debate, Q9 should take Windelband, so Copleston is not used twice."
+}
