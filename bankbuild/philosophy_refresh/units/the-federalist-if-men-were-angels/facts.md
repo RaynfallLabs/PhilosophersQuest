@@ -146,3 +146,17 @@ F31. Paine, Common Sense (Philadelphia, January 1776): "But where says some is t
 - Montesquieu's own lines are not keyed (montesquieu-the-spirit-of-the-laws keys them); he appears only as a name among choices and in a context.
 - Ratification votes and the Convention are history's; they are setting only.
 - tocquevilles-america (draft) uses "The great size of the republic, with its many rival interests" (Madison's idea) as a wrong choice and Madison's "Knowledge will forever govern ignorance" as a wrong choice; this unit keys neither line.
+
+## Added in the revision (2026-12-08)
+
+F32. The Bill of Rights followed. Grokipedia (United States Bill of Rights): Massachusetts ratified the Constitution "recommending nine amendments to secure individual liberties such as freedom of the press and trial by jury"; Virginia ratified "attaching a declaration of rights and 20 proposed amendments"; "On June 8, 1789, Madison presented nineteen proposed amendments to the House of Representatives"; the first ten amendments were "ratified by three-fourths of the states on December 15, 1791." In plain words: the Anti-Federalists' demand for a bill of rights won. (History keys the amendments' contents; a context may tell the outcome.)
+    https://grokipedia.com/page/United_States_Bill_of_Rights
+
+F33. Where Brutus I's vast-republic line stands (Teaching American History). The essay opens "When the public is called to investigate and decide upon a question ..."; the sentence "If respect is to be paid to the opinion of the greatest and wisest men who have ever thought or wrote on the science of government, we shall be constrained to conclude, that a free republic cannot succeed over a country of such immense extent, containing such a number of inhabitants, and these increasing in such rapid progression as that of the whole United States" is its 13th paragraph of 29, so it does not open the essay. The choice prints "A free republic cannot succeed over a country of such immense extent ... as that of the whole United States." (the dots mark the words left out).
+    https://teachingamericanhistory.org/document/brutus-i/
+
+F34. The word counts, softened. Grokipedia (The Federalist Papers): Mosteller and Wallace "examined frequencies of 30 function words across undisputed essays", and it names "Madison's preference for 'whilst' and 'besides' over Hamilton's 'upon'"; Priceonomics (F19) names "upon" among their telling words. The per-thousand rate for "upon" (3.24) and the 1940s sentence-length study (both men about 35 words a sentence) rest on Priceonomics alone and are no longer used in any question or context. The sentence-length wrong choice stays wrong: no source says Mosteller and Wallace decided by it.
+    https://grokipedia.com/page/The_Federalist_Papers ; https://priceonomics.com/how-statistics-solved-a-175-year-old-mystery-about/
+
+F35. Federalist 78 on tenure (Avalon, HAMILTON): "According to the plan of the convention, all judges who may be appointed by the United States are to hold their offices DURING GOOD BEHAVIOR"; and he defends "The standard of good behavior for the continuance in office of the judicial magistracy" (with "the permanent tenure of judicial offices", F21). So federal judges are appointed, not elected, and serve no short terms (two wrong choices in 5d44316e70).
+    https://avalon.law.yale.edu/18th_century/fed78.asp
