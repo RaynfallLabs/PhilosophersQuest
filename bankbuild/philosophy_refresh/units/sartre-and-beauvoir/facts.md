@@ -146,3 +146,28 @@ F35. Aristotle held that "the female is a 'misbegotten male'" (Generation of Ani
 - No question keys a bare year; dates appear in stems and contexts only.
 - Old-bank topics quarried (existence-precedes-essence, sartre-condemned-to-be-free, bad-faith-and-hell-is-other-people, simone-de-beauvoir-becoming-a-woman): every fact used was re-sourced above. Not used: the old "Look"/keyhole items, the date scene, Anti-Semite and Jew, the essential/contingent pact, the Eternal Feminine, the determinist and facticity items, the student's dilemma (its Mairet text was checked, "You are free, therefore choose, that is to say, invent", but it is not keyed).
 - Unsourced and NOT used: the Force of Circumstance wording in which Sartre tells Beauvoir she was not brought up as a boy would have been, and "my childhood had been nourished by myths forged by men" (no fetchable source); the Beauvoir lives stem says only what SEP and the marxists.org excerpt support (F19). Heidegger's "Language is the house of Being" and Buber's "All real living is meeting" could not be sourced and are not used.
+
+## Revision, 2026-12-08 (one revision round; appended)
+
+F36. QUOTATION, a published English translation of F3. Chris Turner's translation of "The Republic of Silence", Jean-Paul Sartre, The Aftermath of War (Situations III), Seagull Books, London, New York and Calcutta, 2008, p. 3 (the essay opens Part One): "Never were we freer than under the German Occupation." (Open Library full text of the Seagull edition; Rosbottom, When Paris Went Dark, 2014, cites "Aftermath of War, 3".) The NYRB selection We Have Only This Life to Live (2013), p. 598, prints the same sentence with a small "occupation". The older English is Ramon Guthrie's in A. J. Liebling's anthology The Republic of Silence (Harcourt, Brace, 1947): "We were never more free than during the German occupation." (as the fact-checker reports it). The stem quotes Turner exactly and the context names him; the reasons that follow (every word a declaration of principle, every act a commitment) are paraphrased, not quoted.
+    https://openlibrary.org/search/inside.json?q=%22Never%20were%20we%20freer%20than%22%20%22Aftermath%20of%20War%22 ; https://openlibrary.org/search/inside.json?q=%22Never%20were%20we%20freer%22%20%22Republic%20of%20Silence%22%20Turner
+
+F37. The stem of ea42a3256a trims F7: Mairet's sentence begins "That is what I mean when I say that man is condemned to be free." The stem starts the quotation at "man is condemned to be free" and capitalises "Man"; the rest is word for word.
+    https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm
+
+F38. QUOTATION, Mairet's exact wording (correcting the context of bed4278283): Existentialism Is a Humanism (Mairet): "Man is nothing else but that which he makes of himself. That is the first principle of existentialism." ("what he makes of himself" is Bernard Frechtman's wording, Philosophical Library, 1947, per the fact-checker; not used.)
+    https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm
+
+F39. Jacques Maritain (wrong choice in 919a63c1b2): born in Paris on 18 November 1882, died at Toulouse on 28 April 1973 (SEP); "a French Catholic philosopher and political theorist", one of the "foremost exponents of Thomism" (Grokipedia). His Court traité de l'existence et de l'existant (1947; Existence and the Existent, trans. Lewis Galantière and Gerald B. Phelan, Pantheon, 1948) is subtitled "an essay on Christian existentialism"; his "authentic existentialism" affirms "the primacy of existence, but as implying and preserving essences or natures", and is "quite distinct from the existentialisms of Kierkegaard, Gabriel Marcel, or Jean-Paul Sartre" (SEP); Grokipedia: his "existential Thomism" was meant to counter the atheistic existentialisms. He did not coin the word (Marcel did, F16).
+    https://plato.stanford.edu/entries/maritain/ ; https://grokipedia.com/page/Jacques_Maritain
+
+F40. Gabriel Marcel (F16) was a "French philosopher, playwright, dramatist, and music critic", with over thirty dramatic works, many staged in Paris; he became a Catholic in 1929 and "pioneered Christian existentialism" (Grokipedia).
+    https://grokipedia.com/page/Gabriel_Marcel
+
+F41. Sigmund Freud (wrong choice in fa8326bd6b, replacing Rousseau): "Anatomy is destiny" ("Die Anatomie ist das Schicksal"), in "The Dissolution of the Oedipus Complex" (1924) (Wikiquote). In plain words: a girl's body decides how her mind and character grow. Beauvoir argued against it: in The Second Sex the chapter after "The Data of Biology" critiques Freudian psychoanalysis, and she treats biology as "raw data" that supplies "conditions, not destiny" (Grokipedia, The Second Sex). Keyed by no unit.
+    https://en.wikiquote.org/wiki/Sigmund_Freud ; https://grokipedia.com/page/The_Second_Sex
+
+F42. She Came to Stay (L'Invitée), Gallimard, 1943, "the debut novel" of Simone de Beauvoir; it drew on her own life: her open partnership with Sartre and their involvement with Olga Kosakiewicz, a former student, around 1935-1936 (Grokipedia). Wrong choice in d88e2d618c, replacing The Ethics of Ambiguity (whose subject c21e9937a4's context gives away).
+    https://grokipedia.com/page/She_Came_to_Stay
+
+Revision notes: the Rousseau line (F34) is no longer used (lead: too close to what Beauvoir herself describes society as demanding). Keyed-elsewhere wrong choices after the revision (one per question at most): 001dc3ede2 Hobbes's war (hobbes-locke-and-rousseau); ad21013483 Epicurus's few needs (epicurus-and-the-cynics). bed4278283 carries Locke's blank paper and Marx's Thesis VI, keyed by no philosophy unit yet: if marx-and-the-record keys Thesis VI, that is its one.

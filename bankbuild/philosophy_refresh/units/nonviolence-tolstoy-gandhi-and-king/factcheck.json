@@ -1,0 +1,105 @@
+{
+ "unit": "nonviolence-tolstoy-gandhi-and-king",
+ "questions": {
+  "7ef132c337": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "A Confession (Maude), ch. IV: 'I was not yet fifty; I had a good wife who loved me and whom I loved, good children, and a large estate'; he 'hid a cord from myself lest I should hang myself'", "result": "ok", "source": "https://standardebooks.org/ebooks/leo-tolstoy/a-confession/aylmer-maude/text/single-page", "note": ""},
+    {"claim": "Crisis came after War and Peace and Anna Karenina (finished 1877); A Confession written 1879-80, printed Geneva 1884", "result": "ok", "source": "https://en.wikipedia.org/wiki/A_Confession", "note": ""},
+    {"claim": "KEY: What I Believe (1884), ch. I: 'These words, \"Resist not evil,\" when I understood their significance, were to me the key that opened all the rest.' (Huntington Smith's My Religion, 1885; introduction dated Moscow, 22 January 1884)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/43794/pg43794-images.html", "note": ""},
+    {"claim": "Wrong choices: 'The kingdom of God is within you' (Luke 17:21) is the title of the 1894 book, not the saying he called the key; 'Judge not' and 'Blessed are the meek' are not the key either", "result": "ok", "source": "https://grokipedia.com/page/The_Kingdom_of_God_Is_Within_You", "note": "What I Believe also reads 'Judge not' as forbidding law courts, but Tolstoy names only 'Resist not evil' as the key, so the choice is not defensible as right."},
+    {"claim": "Context: The Kingdom of God Is Within You (1894) banned in Russia, first published in Germany; title from Luke 17:21", "result": "ok", "source": "https://grokipedia.com/page/The_Kingdom_of_God_Is_Within_You", "note": ""}
+   ]
+  },
+  "05b25b696d": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Letter to a Hindu, sect. V: 'thirty thousand men, not athletes but rather weak and ordinary people, have subdued two hundred million...'; 'Do not the figures make it clear that it is not the English who have enslaved the Indians, but the Indians who have enslaved themselves?'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/7176/pg7176-images.html", "note": ""},
+    {"claim": "Written to an Indian editor (Taraknath Das, Free Hindustan), dated 14 December 1908", "result": "ok", "source": "https://grokipedia.com/page/A_Letter_to_a_Hindu", "note": ""},
+    {"claim": "KEY: Leo Tolstoy; Gandhi printed it in his paper (Indian Opinion) with a preface of his own", "result": "ok", "source": "https://dn760009.eu.archive.org/0/items/in.ernet.dli.2015.32785/2015.32785.Collected-Works-Of-Mahatma-Gandhi--Vol10_djvu.txt", "note": ""},
+    {"claim": "Context: Gandhi 'printed the letter in Indian Opinion that November' (1909)", "result": "error", "source": "https://dn760009.eu.archive.org/0/items/in.ernet.dli.2015.32785/2015.32785.Collected-Works-Of-Mahatma-Gandhi--Vol10_djvu.txt", "note": "Gandhi dated his preface 19 November 1909, written aboard the SS Kildonan Castle on the way to South Africa. Collected Works of Mahatma Gandhi vol. X, items 1-2, footnote: the letter was 'published in Indian Opinion, 25-12-1909, 1-1-1910 & 8-1-1910'. Grokipedia's 'published ... on November 19, 1909' mistakes the preface's date for the printing. FIX: '...wrote a preface for it aboard ship that November, and printed it in Indian Opinion at the end of the year (from 25 December 1909)'. Or simply: 'and printed it in Indian Opinion with his own preface'."},
+    {"claim": "Context: Gandhi wrote to Tolstoy from London in October 1909", "result": "ok", "source": "https://en.wikisource.org/wiki/Correspondence_between_Tolstoy_and_Gandhi", "note": "Wikisource dates the letter 1 October 1909, from the Westminster Palace Hotel."},
+    {"claim": "Context: in 1910 the farm near Johannesburg that sheltered the resisters' families was named Tolstoy Farm (Kallenbach's land and name)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tolstoy_Farm", "note": ""},
+    {"claim": "Wrong choices: Ruskin (died 1900) and Thoreau (died 1862) could not have written it; Romain Rolland wrote Mahatma Gandhi (1924)", "result": "ok", "source": "https://grokipedia.com/page/Romain_Rolland", "note": ""}
+   ]
+  },
+  "268a9c0e35": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Gandhi came to South Africa in 1893 for one lawsuit; at Maritzburg a passenger 'saw that I was a \"coloured\" man'; 'But I have a first class ticket'; ordered to the van; a constable 'took me by the hand and pushed me out'; cold waiting room ('It was winter...')", "result": "ok", "source": "https://www.mkgandhi.org/autobio/chap33.php", "note": ""},
+    {"claim": "KEY: he resolved to stay and root out the prejudice, bearing hardships: 'It would be cowardice to run back to India without fulfilling my obligation.' 'I should try, if possible, to root out the disease and suffer hardships in the process.' 'Redress for wrongs I should seek only to the extent that would be necessary for the removal of the colour prejudice.'", "result": "ok", "source": "https://www.mkgandhi.org/autobio/chap33.php", "note": "All three quoted phrases in the context match the Desai text."},
+    {"claim": "Wrong choices are the courses he weighed and rejected (go back to India; go on to Pretoria 'without minding the insults' and return after the case; sue for his own wrong)", "result": "ok", "source": "https://www.mkgandhi.org/autobio/chap33.php", "note": "He did take the next train to Pretoria, but not to ignore the insults, so the choice is still wrong as worded."},
+    {"claim": "Context: stayed about twenty-one years, until 1914", "result": "ok", "source": "https://grokipedia.com/page/Mahatma_Gandhi", "note": "May 1893 to July 1914, with visits to India between."}
+   ]
+  },
+  "06d0405ec0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Hind Swaraj written in Gujarati aboard the SS Kildonan Castle, London to South Africa, 13-22 November 1909 (ten days), as a Reader-Editor dialogue", "result": "ok", "source": "https://grokipedia.com/page/Hind_Swaraj_or_Indian_Home_Rule", "note": ""},
+    {"claim": "Reader: 'Why should we not obtain our goal, which is good, by any means whatsoever, even by using violence?' Editor: 'The means may be likened to a seed, the end to a tree'", "result": "ok", "source": "https://www.mkgandhi.org/hindswaraj/chap16_bruteforce.php", "note": ""},
+    {"claim": "KEY and context: ch. 16 'Brute Force': 'just the same inviolable connection between the means and the end as there is between the seed and the tree'; 'We reap exactly as we sow.'", "result": "ok", "source": "https://www.mkgandhi.org/hindswaraj/chap16_bruteforce.php", "note": ""},
+    {"claim": "Wrong choice / context: 'It is Swaraj when we learn to rule ourselves' (ch. 14) is a different teaching of the book", "result": "ok", "source": "https://www.mkgandhi.org/hindswaraj/chap14_indiafree.php", "note": ""},
+    {"claim": "Context: the British banned the book in India in 1910", "result": "ok", "source": "https://grokipedia.com/page/Hind_Swaraj_or_Indian_Home_Rule", "note": "Gujarati and English editions forfeited 23 March 1910 (Bombay Government)."}
+   ]
+  },
+  "cc74bcde8e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: Gandhi, 'The Doctrine of the Sword', Young India, 11 August 1920: 'I do believe that, where there is only a choice between cowardice and violence, I would advise violence'", "result": "ok", "source": "https://en.wikiquote.org/wiki/Mahatma_Gandhi", "note": "The choice starts at 'Where' with the opening words cut (the judge's low note); the words are his. mkgandhi.org prints the commas."},
+    {"claim": "Context: 'But I believe that nonviolence is infinitely superior to violence, forgiveness is more manly than punishment.'", "result": "ok", "source": "https://www.mkgandhi.org/nonviolence/phil8.php", "note": ""},
+    {"claim": "Tolstoy, Kingdom of God Is Within You (Garnett), ch. IX: 'The Christian will not dispute with anyone, nor attack anyone, nor use violence against anyone.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/4602/pg4602-images.html", "note": ""},
+    {"claim": "Thoreau (1849): 'Under a government which imprisons any unjustly, the true place for a just man is also a prison.'", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/71/pg71-images.html", "note": ""},
+    {"claim": "King (1958): 'True pacifism is not unrealistic submission to evil power, as Niebuhr contends.'", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-pilgrimage-nonviolence", "note": ""}
+   ]
+  },
+  "9f1f5e472e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "King at Crozer Theological Seminary (near Chester, Pennsylvania, 1948-51)", "result": "ok", "source": "https://kinginstitute.stanford.edu/crozer-theological-seminary", "note": ""},
+    {"claim": "Heard Mordecai Johnson, president of Howard University, just back from India, in Philadelphia (Fellowship House, spring 1950); 'bought a half-dozen books on Gandhi's life and works'", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-pilgrimage-nonviolence", "note": ""},
+    {"claim": "'My Pilgrimage to Nonviolence', Fellowship, 1 September 1958 (a shortened chapter six of Stride Toward Freedom)", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-pilgrimage-nonviolence", "note": ""},
+    {"claim": "KEY: 'Gandhi was probably the first person in history to lift the love ethic of Jesus above mere interaction between individuals...'; 'the method for social reform that I had been seeking'", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-pilgrimage-nonviolence", "note": ""},
+    {"claim": "Wrong choices: his earlier view ('only valid, I felt, when individuals were in conflict with other individuals'); Nietzsche ('in his theory all life expressed the will to power'); Niebuhr ('no intrinsic moral difference between violent and nonviolent resistance')", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-pilgrimage-nonviolence", "note": "The judge's proposed replacements are also in this document, verbatim: Rauschenbusch 'the gospel deals with the whole man, not only his soul but his body'; Niebuhr 'the glaring reality of collective evil'; Hegel 'growth comes through struggle'."}
+   ]
+  },
+  "1987623b64": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "New Delhi, 10 February 1959, to reporters: 'To other countries I may go as a tourist, but to India I come as a pilgrim.'", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/account-lawrence-dunbar-reddick-press-conference-new-delhi-10-february-1959", "note": "Read as a prepared statement at the press conference at the Janpath Hotel; 'at New Delhi' is right."},
+    {"claim": "Ebony, July 1959, 'My Trip to the Land of Gandhi': 'The aftermath of hatred and bitterness that usually follows a violent campaign was found nowhere in India'; 'The way of violence leads to bitterness in the survivors and brutality in the destroyers'", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-trip-land-gandhi", "note": ""},
+    {"claim": "KEY: 'the way of non-violence leads to redemption and the creation of the beloved community'", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-trip-land-gandhi", "note": ""},
+    {"claim": "Context: 'mutual friendship based on complete equality'; 'The way of acquiescence leads to moral and spiritual suicide'", "result": "ok", "source": "https://kinginstitute.stanford.edu/king-papers/documents/my-trip-land-gandhi", "note": ""},
+    {"claim": "Wrong choices: swaraj (Hind Swaraj); Tolstoy, 'Christianity in its true sense puts an end to government' (Kingdom of God, ch. X); Bentham's greatest happiness", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/4602/pg4602-images.html", "note": ""}
+   ]
+  },
+  "72078f403a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY and quotation: Strength to Love (Harper & Row, 1963), 'Loving Your Enemies': '...a night already devoid of stars. Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.'", "result": "ok", "source": "https://openlibrary.org/search/inside?q=%22Hate%20cannot%20drive%20out%20hate%3B%20only%20love%20can%20do%20that%22%20%22Shattered%20Dreams%22", "note": "The 1963 Harper printing (bwb_W9-CZG-961) now confirmed through 'only love can do that. Hate multiplies hate'; the stem's wording matches. Also in Where Do We Go from Here (1967)."},
+    {"claim": "Context: drafts begun during two weeks in jail in July 1962", "result": "ok", "source": "https://kinginstitute.stanford.edu/strength-love", "note": "King Institute: 'a fortnight in jail in July 1962', drafting 'Loving Your Enemies', 'Love in Action' and 'Shattered Dreams'; King's preface: 'written while I was in Georgia jails'. Note: the 15-day stay began with his third Albany arrest on 27 July 1962 and ran into August (King Institute, Albany Movement). Safer optional wording: 'in an Albany, Georgia jail in the summer of 1962'."},
+    {"claim": "Wrong choices: Gandhi, Tolstoy, Thoreau did not write the lines", "result": "ok", "source": "https://openlibrary.org/search/inside?q=%22Darkness%20cannot%20drive%20out%20darkness%22%20%22Shattered%20Dreams%22%20%22A%20Knock%20at%20Midnight%22", "note": ""}
+   ]
+  },
+  "a4863530cb": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "King's first known use, 'Out of the Long Night', The Gospel Messenger, 8 February 1958: 'Yes, \"the arc of the moral universe is long, but it bends toward justice.\"' (in quotation marks)", "result": "ok", "source": "https://quoteinvestigator.com/2012/11/15/arc-of-universe/", "note": ""},
+    {"claim": "Stem: 'He had shortened a sentence printed in 1853' (King made the short form)", "result": "error", "source": "https://quoteinvestigator.com/2012/11/15/arc-of-universe/", "note": "Quote Investigator: the short form 'The arc of the moral universe is long, but it bends toward justice' was already printed under Parker's name in Readings from Great Authors (Dodd, Mead, 1918), and near-forms ran unattributed in 1932 and 1934; QI does not say who first condensed it. King did not shorten it; he quoted a known saying (as the stem's own 'already known' and the context's 1918 line say). FIX (the judge's): 'They were a short form, printed under its author's name as early as 1918, of a sentence an American abolitionist printed in 1853: \"the arc is a long one, my eye reaches but little ways.\" Who wrote that sentence?'"},
+    {"claim": "KEY: Theodore Parker, 'Of Justice and the Conscience', Ten Sermons of Religion (Boston: Crosby, Nichols, 1853): '...the arc is a long one, my eye reaches but little ways. I cannot calculate the curve ... But from what I see I am sure it bends towards justice.'", "result": "ok", "source": "https://archive.org/stream/tensermonsofreli00inpark/tensermonsofreli00inpark_djvu.txt", "note": "Words match the 1853 scan exactly."},
+    {"claim": "Context: King used it again at Montgomery in 1965", "result": "ok", "source": "https://kinginstitute.stanford.edu/our-god-marching", "note": "25 March 1965: 'How long? Not long, because the arc of the moral universe is long, but it bends toward justice.'"},
+    {"claim": "Wrong choices: Douglass, Garrison, Phillips did not write it", "result": "ok", "source": "https://quoteinvestigator.com/2012/11/15/arc-of-universe/", "note": ""}
+   ]
+  },
+  "a8790852d3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY and quotation: Orwell, 'Reflections on Gandhi', Partisan Review, January 1949: 'It is difficult to see how Gandhi's methods could be applied in a country where opponents of the regime disappear in the middle of the night and are never heard of again.' 'Without a free press and the right of assembly, it is impossible not merely to appeal to outside opinion, but to bring a mass movement into being...'", "result": "ok", "source": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/", "note": ""},
+    {"claim": "Context: opens 'Saints should always be judged guilty until they are proved innocent'; ends 'how clean a smell he has managed to leave behind!'", "result": "ok", "source": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/", "note": ""},
+    {"claim": "Context / wrong choices: Niebuhr's Moral Man and Immoral Society (February 1932): groups yield to coercion, not conscience alone", "result": "ok", "source": "https://grokipedia.com/page/Moral_Man_and_Immoral_Society", "note": ""},
+    {"claim": "Context: Russell jailed for opposing WWI (Brixton, 1918), later led nonviolent protest against nuclear arms (Committee of 100, 1960-61)", "result": "ok", "source": "https://grokipedia.com/page/Bertrand_Russell", "note": ""},
+    {"claim": "Context: Churchill fought Indian self-rule", "result": "ok", "source": "https://en.wikipedia.org/wiki/Winston_Churchill", "note": "Resigned from the shadow cabinet in January 1931 over Dominion status for India; voted against the India Bill in 1935."}
+   ]
+  }
+ },
+ "unit_notes": "10 questions checked: 8 ok, 2 error. Errors: 05b25b696d context dates Gandhi's printing of the Letter to a Hindu to November 1909 (it ran in Indian Opinion 25 Dec 1909, 1 and 8 Jan 1910; 19 Nov 1909 is his preface's date, aboard the Kildonan Castle); a4863530cb stem says King shortened Parker's sentence (the short form was printed under Parker's name in 1918). Grokipedia's A Letter to a Hindu page is wrong on the Indian Opinion date. Not checked: the Luther (On Secular Authority, 1523) reading the judge proposed as a wrong choice for 7ef132c337; source it if used."
+}
