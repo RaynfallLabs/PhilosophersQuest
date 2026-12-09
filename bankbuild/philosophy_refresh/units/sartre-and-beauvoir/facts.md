@@ -171,3 +171,5 @@ F42. She Came to Stay (L'Invitée), Gallimard, 1943, "the debut novel" of Simone
     https://grokipedia.com/page/She_Came_to_Stay
 
 Revision notes: the Rousseau line (F34) is no longer used (lead: too close to what Beauvoir herself describes society as demanding). Keyed-elsewhere wrong choices after the revision (one per question at most): 001dc3ede2 Hobbes's war (hobbes-locke-and-rousseau); ad21013483 Epicurus's few needs (epicurus-and-the-cynics). bed4278283 carries Locke's blank paper and Marx's Thesis VI, keyed by no philosophy unit yet: if marx-and-the-record keys Thesis VI, that is its one.
+
+LEAD. The Woman Destroyed (La Femme rompue, 1967; English by Patrick O'Brian, 1969): three novellas (The Age of Discretion, The Monologue, The Woman Destroyed) about women whose lives come apart in middle age (Wikipedia, 'The Woman Destroyed'; Grokipedia, 'Simone de Beauvoir'). Used as a wrong choice in 110b00983b.
