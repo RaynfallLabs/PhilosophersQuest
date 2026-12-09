@@ -1,0 +1,21 @@
+{"unit": "montesquieu-the-spirit-of-the-laws",
+ "questions": {
+  "42bad27f4b": {"verdict": "pass",
+   "why": "Fixed: the stem names Publius, not Madison, and the context says Federalist 51 is 'usually credited to James Madison' (within the lead's ruling). Key XI.4, Acton 1887, Hobbes ch. 29 all hold. One keyed-elsewhere choice at most (Hobbes's divided powers, near the pilot's 459b7d4e01; the ambition line is keyed only by history).",
+   "sources": ["https://avalon.law.yale.edu/18th_century/fed51.asp", "https://en.wikipedia.org/wiki/Federalist_No._51", "https://www.constitution.org/2-Authors/cm/sol_11.htm"]},
+  "b83d408114": {"verdict": "pass",
+   "why": "Fixed: the stem now quotes only 'one spring more' exactly, and 'a republic' is his own word (Advertisement: 'virtue, in a republic'; III.9). No tell: the citizen-army choice also fits a republic. One keyed-elsewhere choice (the Stoic life by reason).",
+   "sources": ["https://www.constitution.org/2-Authors/cm/sol_03.htm", "https://www.constitution.org/2-Authors/cm/sol-03.htm"]},
+  "ec420e63e8": {"verdict": "pass",
+   "why": "Fixed: the key says 'each people's land' (I.3: climate, soil, situation and extent), leaving climate to a76ba5d465. One keyed-elsewhere choice (the general will, 8396b6c134).",
+   "sources": ["https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_I"]},
+  "a20c75e0b9": {"verdict": "pass",
+   "why": "Fixed: no XV.1 verdict or 'as if in earnest' in the stem; 'one of its arguments' (sugar is the second). The lead's point on the climate choice: XV.5 has no word of heat or climate (checked line by line), the stem pins XV.5 by its sugar line, and XV.8 itself says there is perhaps no climate where free men could not do the hardest work. So a reader who knows XV.7 can't fairly call it what XV.5 was doing. It stays clearly wrong, and it is a good trap, not a second answer. The context tells XV.7 and XV.8 honestly. No other unit keys Condorcet's slow end (the-encyclopedists keys him on women's rights).",
+   "sources": ["https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_XV", "https://grokipedia.com/page/Montesquieu", "https://grokipedia.com/page/Marquis_de_Condorcet"]},
+  "0bfd29a9b9": {"verdict": "pass",
+   "why": "Fixed: the echo clause is gone, and Hume's Advocates' Library post (Grokipedia: 1752) replaces Hobbes's tutoring; david-hume d939830a32 has it in a stem but keys only the History. Blackstone (b1b37f3203) is the one keyed-elsewhere choice. Optional, low and not a failure: the judge's suggested context line about Montaigne selling his Bordeaux seat was not added (montaigne ed2580be41 opens the same way; no choice here is Montaigne's answer).",
+   "sources": ["https://grokipedia.com/page/David_Hume", "https://grokipedia.com/page/Montesquieu", "https://en.wikipedia.org/wiki/Montesquieu"]},
+  "0657a93882": {"verdict": "pass",
+   "why": "Fixed: the strawman Locke choice is replaced by 'He had written for a kingdom, so his rule might not fit a republic'. Fed. 47 (MADISON, not disputed) calls England his 'mirror of political liberty' but never says the maxim might not fit a republic; it applies it to the American states. 'In the same breath' pins the key to the next sentence.",
+   "sources": ["https://avalon.law.yale.edu/18th_century/fed47.asp", "https://avalon.law.yale.edu/18th_century/fed09.asp"]}
+ }}
