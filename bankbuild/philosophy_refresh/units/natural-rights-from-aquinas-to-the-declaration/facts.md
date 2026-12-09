@@ -116,15 +116,15 @@ In plain words: rights held only by a ruler's grace are a slave's, not a free ma
     https://www.constitution.org/2-Authors/as/dcg_105.htm
 
 F13. QUOTATION. Sidney, Discourses, chapter 3, section 11: "That which is not just, is not Law; and that
-which is not Law, ought not to be obeyed." (Augustine's "That which is not just seems to be no law at all" is
+which is not Law, ought not to be obeyed." (The choice prints "law" in lower case. Augustine's "That which is not just seems to be no law at all" is
 keyed by augustine-of-hippo; Sidney's line is a different, later line.)
     https://www.constitution.org/2-Authors/as/dcg_311.htm
 
 F14. Sidney in America. Grokipedia: Jefferson called the Discourses "the best elementary book of the
 principles of government" (1804 letter) and named it with Locke in the 1825 letter to Henry Lee (F28); John
 Adams quoted Sidney in his Novanglus essays (1775). Wikipedia: the Discourses have been called the "textbook
-of the American revolution"; in 1780 Massachusetts put Sidney's Latin line "ENSE PETIT PLACIDAM CUM
-LIBERTATE QUIETEM" into its Great Seal.
+of the American revolution"; in 1780 Massachusetts put a Latin line of Sidney's into its Great Seal (the
+fetched summary's spelling of the motto was doubtful, so no question or context quotes it).
     https://grokipedia.com/page/Algernon_Sidney ; https://en.wikipedia.org/wiki/Algernon_Sidney
 
 F15. John Locke was born on 29 August 1632 at Wrington, Somerset, and died on 28 October 1704 at Oates,
