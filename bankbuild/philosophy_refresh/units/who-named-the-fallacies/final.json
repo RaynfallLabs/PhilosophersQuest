@@ -126,10 +126,10 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "lives",
-   "question": "Jeremy Bentham spent years, and much of his own money, on plans for a model prison, the Panopticon, which the government first backed and then dropped. The defeat stayed with him for many years and shaped The Book of Fallacies, printed from his papers in 1824. What did that book set out to do?",
-   "answer": "Expose the excuses used in Parliament to block reform",
+   "question": "Jeremy Bentham spent years, and much of his own money, on plans for a model prison, the Panopticon, which the government first backed and then dropped. The betrayal angered him for years and drew him into the fight to reform Parliament itself. What did his Book of Fallacies, printed from his papers in 1824, set out to do?",
+   "answer": "Expose the excuses heard in Parliament for putting off change",
    "choices": [
-    "Expose the excuses used in Parliament to block reform",
+    "Expose the excuses heard in Parliament for putting off change",
     "Teach members of Parliament the tricks that win debates",
     "Correct the false beliefs that most people held about crime",
     "Expose the errors in a famous lawyer's defence of English law"
@@ -142,7 +142,7 @@
     "F38",
     "F3"
    ],
-   "grade_note": "8th-grade history meets legislatures and reform; the Panopticon defeat is the turning point in Bentham's life that led him to catalogue the excuses that block reform."
+   "grade_note": "8th-grade history meets legislatures and reform; the Panopticon defeat drew Bentham into parliamentary reform, the cause his catalogue of Parliament's excuses served."
   },
   {
    "tier": 4,
@@ -252,5 +252,13 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [],
+ "lead_edits": [
+  {
+   "hash": "0c231f7cc3",
+   "old_hash": "c816c36466",
+   "field": "question+answer",
+   "what": "Recheck fail (inference): the stem no longer says the defeat 'shaped' the book; it says only what SEP supports (the betrayal angered him for years and drew him into parliamentary reform, F21/F38). Key reworded so it does not echo 'reform'."
+  }
+ ]
 }
