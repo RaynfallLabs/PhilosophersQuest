@@ -304,8 +304,9 @@ F35. Hooker's age: other answers to where men's laws come from (wrong choices, e
 1580s-1590s). The Puritans: "Scripture alone is the rule that should govern all human conduct" (F5).
 Michel de Montaigne (1533-1592; montaigne-what-do-i-know), Essays I.22, "Of custom, and that we should not
 easily change a law received" (Cotton): "The laws of conscience, which we pretend to be derived from nature,
-proceed from custom". James VI and I, The True Law of Free Monarchies (1598): kings are God's "Lieutenants
-upon earth", answerable to God alone (burke-and-paine F33; locke-jefferson-and-the-declaration F11).
+proceed from custom". James VI and I: kings are God's "Lieutenants upon earth" (CORRECTED in revision: the phrase is
+from his speech to Parliament of 21 March 1610, not The True Law of Free Monarchies (1598), which says only
+"his lieutenant ouer them"; see F40), answerable to God alone (burke-and-paine F33; locke-jefferson-and-the-declaration F11).
     https://www.gutenberg.org/files/3600/3600-h/3600-h.htm (I.22) ; https://en.wikipedia.org/wiki/Of_the_Laws_of_Ecclesiastical_Polity ;
     https://grokipedia.com/page/Divine_right_of_kings
 
@@ -375,3 +376,40 @@ line.
   natural law; beccaria-and-blackstone keys Blackstone's absolute rights and his ten-guilty line;
   toleration keys Jefferson's "twenty gods" and Madison; montesquieu keys "Liberty is a right of doing
   whatever the laws permit"; augustine keys "That which is not just seems to be no law at all".
+
+## Added in the revision (2026-12-08)
+
+F40. James VI and I, two works (corrects F35). (a) "Lieutenants upon earth" comes from his speech to
+Parliament of 21 March 1610: "kings are not only God's lieutenants upon earth, and sit upon God's throne"
+(Wikiquote, citing King James VI and I, Political Writings, ed. J. P. Sommerville, 1994, p. 181). (b) The True
+Law of Free Monarchies was printed in Edinburgh in 1598 (Grokipedia; Wikipedia: a second edition in London,
+1603). It has "who placed him as his lieutenant ouer them" (constitution.org text), and its editors' summary
+there reads: "He also argues a King is above the law--that a lawful monarch may make laws for his subjects, but
+that his subjects cannot make laws binding on a King." Wikipedia: kings "not being subjected by humanly laws";
+Grokipedia: kings "accountable solely to divine judgment". In plain words: the king makes the laws, and no law
+his subjects make binds him. (No quotation of The True Law about kings as "makers of the laws" could be found
+in a fetched source, so none is used.)
+    https://en.wikiquote.org/wiki/James_I_of_England ; https://www.constitution.org/primarysources/stuart.html ;
+    https://en.wikipedia.org/wiki/The_True_Law_of_Free_Monarchies ; https://grokipedia.com/page/The_True_Law_of_Free_Monarchies
+
+F41. The Virginia convention's other concerns of 1776 (wrong choices for F22; none was the reason for the
+"state of society" clause). (a) Section 6: "all men, having sufficient evidence of permanent common interest
+with, and attachment to, the community have the right of suffrage" (Avalon); Grokipedia (Virginia Declaration
+of Rights): in practice voting required white male freeholders to own property, "typically 25 acres of improved
+land or equivalent". (b) Wikipedia (Virginia Declaration of Rights): Patrick Henry "persuaded the convention to
+delete a section that would have prohibited bills of attainder", arguing "that ordinary laws could be
+ineffective against some terrifying offenders" (a bill of attainder condemns a named man by a law, without a
+trial). (c) Section 14: "That the people have a right to uniform government; and therefore, that no government
+separate from, or independent of, the government of Virginia, ought to be erected or established within the
+limits thereof" (Avalon). (d) The clause itself: Wikipedia (Virginia Declaration of Rights; George Mason):
+debate "quickly bogged down on the first sentence of Article 1", which some delegates feared "would imply that
+slaves were their masters' equals"; adding "when they enter into a state of society" resolved it.
+"Edmund Pendleton proposed the line" rests on Wikipedia (citing Aron, 2008) and Grokipedia (Edmund Pendleton),
+not a primary record, so the context says he "is credited with" it.
+    https://avalon.law.yale.edu/18th_century/virginia.asp ; https://grokipedia.com/page/Virginia_Declaration_of_Rights ;
+    https://en.wikipedia.org/wiki/Virginia_Declaration_of_Rights ; https://en.wikipedia.org/wiki/George_Mason
+
+F42. Jefferson on Sidney's Discourses (1804 letter, per Grokipedia, Algernon Sidney): the usual full form reads
+"probably the best elementary book of the principles of government, as founded in natural right" (the
+fact-checker's note; Founders Online would not load by fetch). The context keeps "probably".
+    https://grokipedia.com/page/Algernon_Sidney

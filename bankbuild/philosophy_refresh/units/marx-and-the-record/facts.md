@@ -150,3 +150,86 @@ F35. Two other rivals of Marx (context only, not used as choices): Mikhail Bakun
 - kierkegaard (final) carries Marx's opium idea and Feuerbach's projection as wrong choices; this unit keys the opium passage's call, and uses the projection only as a wrong choice.
 - albert-camus (draft) carries Thesis XI ("Changing the world...") as a wrong choice; this unit does not key the thesis's content, only how the theses were printed.
 - rawls-and-nozick has Karl Marx as a wrong choice for Nozick's slogan; Nozick's slogan is not used here.
+
+## Added in the revision (2026-12-08)
+
+F36. QUOTATIONS (the wood-theft articles). "Debates on the Law on Thefts of Wood", Proceedings of the Sixth
+Rhine Province Assembly, Third Article; written October 1842, printed in the Supplement to the Rheinische
+Zeitung, 25, 27 and 30 October and 1 and 3 November 1842, signed "a Rhinelander" (marxists.org text). The
+sides in the Assembly as Marx reports them: a deputy of the knightly estate: "It is precisely because the
+pilfering of wood is not regarded as theft that it occurs so often"; an urban deputy proposed that gathering
+dry fallen wood bear only a police penalty, since severity "would lead people who otherwise followed an honest
+path on to the path of crime" (rejected; Marx himself wrote that such a right could at most be treated as "the
+simple contravention of a police regulation, but never punished as a crime", so this deputy's view is NOT used
+as a wrong choice); another urban deputy answered that "at first only gashes were made in young trees, and
+later, when they were dead, they were treated as fallen wood". The law: under section 14 the fines go "not to
+the state treasury, but to the private coffers of the forest owner"; under section 19 "the infringer of forest
+regulations is handed over completely to the forest owner for whom he has to perform forest labour". Marx:
+"The gathering of fallen wood and the theft of wood are therefore essentially different things"; "We demand
+for the poor a customary right, and indeed one which is not of a local character"; "the forest owner has made
+use of the wood thief to purloin the state itself". The articles do not argue for abolishing property. In plain
+words: Marx argued that the law made a crime of the poor's customary right to fallen wood, for the forest
+owners' gain.
+    https://www.marxists.org/archive/marx/works/1842/10/25.htm
+
+F37. Herbert Spencer (born 27 April 1820, Derby; died 8 December 1903, Brighton), Grokipedia: coined "survival
+of the fittest" in Principles of Biology, vol. 1 (1864); his essay "The Social Organism" (1860) set out "to
+conceptualize society as a living entity exhibiting traits parallel to biological organisms"; "Societies
+advance from rudimentary, homogeneous forms" toward more differentiated structures. In plain words: society
+grows like a living body from simple to complex. Keyed by no unit (wrong choice for the Hegel-on-his-head
+question, in place of Comte).
+    https://grokipedia.com/page/Herbert_Spencer
+
+F38. Bruno Bauer (born 6 September 1809, Eisenberg; died 13 April 1882) "emerged as a leading voice among the
+Young Hegelians"; in 1839 Marx "attended Bruno Bauer's lectures", and both were in the Doctors' Club in Berlin
+(Grokipedia). In Die Judenfrage (1843) he held that "true emancipation requires individuals to renounce dogmatic
+identities, such as religion" (Grokipedia); Wikipedia: "True political emancipation, for Bauer, requires the
+abolition of religion." Marx answered in On the Jewish Question ("Zur Judenfrage"), printed in the
+Deutsch-Französische Jahrbücher, Paris, February 1844: a secular state does not require people to give up
+religion; political emancipation is not human emancipation (Wikipedia). In plain words: Bauer, not Marx, held
+that people must give up religion before the state can free them. Keyed by no unit (replaces the Feuerbach
+choice, which the fact-checker found partly Marx's own view).
+    https://grokipedia.com/page/Bruno_Bauer ; https://en.wikipedia.org/wiki/On_the_Jewish_Question
+
+F39. The Soviet state and religion (Grokipedia, Persecution of Christians in the Soviet Union): Orthodox parishes
+fell from about 37,000 before the revolution to "fewer than 5,000 by World War II"; Orthodox clergy and
+monastics killed over the Soviet era, "tens of thousands, including 600 bishops and 40,000 priests"; in
+1937-1938 "over 106,000" clergy executed; "Atheism became embedded in Soviet state doctrine as the scientific
+worldview of Marxism-Leninism". In plain words: the state that ruled in Marx's name closed most churches and
+killed tens of thousands of priests.
+    https://grokipedia.com/page/Persecution_of_Christians_in_the_Soviet_Union
+
+F40. Andrew Ure (born 18 May 1778, Glasgow; died 2 January 1857, London; Wikipedia), The Philosophy of
+Manufactures (London, Charles Knight, 1835; archive.org scan of the first edition, Book I ch. 1): in the mills
+the steam engine is "substituting for painful muscular effort on their part, the energies of his own gigantic
+arm"; the factory hands are "earning abundant food, raiment, and domestic accommodation, without perspiring at a
+single pore", "in apartments more airy and salubrious than those of the metropolis"; "The constant aim and
+effect of scientific improvement in manufactures are philanthropic, as they tend to relieve the workmen" (OCR
+text; the questions quote none of these, only their sense). Marx called him "the Pindar of the automatic
+factory" (Capital vol. 1, ch. 15, marxists.org; Wikipedia, quoting W. V. Farrar). In plain words: England's
+mills gave working people a good living with little toil. A real view of what industrial England showed (wrong
+choice for the London question, in place of Voltaire).
+    https://archive.org/stream/philosophyofmanu00urea/philosophyofmanu00urea_djvu.txt ; https://en.wikipedia.org/wiki/Andrew_Ure ;
+    https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm
+
+F41. QUOTATIONS (Gotha Programme, part III). The programme demanded producers' co-operative societies "with state
+aid under the democratic control of the toiling people"; Marx calls it a recipe "prescribed by Buchez" and says
+the workers' aim of co-operative production on a social scale has "nothing in common with the foundation of
+co-operative societies with state aid"; co-operatives are of value "only insofar as they are the independent
+creations of the workers and not protégés" of governments or the bourgeois (marxists.org text). In plain words:
+state-aided co-operatives were the Gotha Programme's demand, which Marx attacked (wrong choice for the motto
+question, in place of the undiminished proceeds of labour).
+    https://www.marxists.org/archive/marx/works/1875/gotha/ch03.htm
+
+F42. HOW WE KNOW (the death-toll choices). Totals on Wikipedia (Mass killings under communist regimes):
+Brzezinski (1993) almost 60 million; Rummel (1994) about 110 million without the Chinese famine, later about 148
+million; the Black Book (1997) 94.36 million; Malia (1999) 85-100 million; Valentino (2005) 21-70 million for
+the Soviet Union, China and Cambodia alone; Rosefielde (2010) about 60 million; Bellamy (2012) 6.7-15.5 million
+civilians deliberately killed after 1945; Kotkin (2017) 65 million premature deaths. None gives a total of
+about 2 to 3 million, about 30 to 40 million or about 250 to 300 million (Valentino's is a span for three
+countries, not such a total). About 2 to 3 million is the scale of Cambodia's toll alone (Black Book 2 million;
+Strauss 2-3 million, per Wikipedia). About 30 to 40 million is near the Great Chinese Famine alone (Grokipedia:
+"estimated at 16.5 million to 45 million, with the majority of scholars estimating about 30-36 million").
+The judge's "6.5 to 10 million" was not used because Bellamy's 6.7-15.5 million overlaps it.
+    https://en.wikipedia.org/wiki/Mass_killings_under_communist_regimes ; https://grokipedia.com/page/Great_Chinese_Famine
+
