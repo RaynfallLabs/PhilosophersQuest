@@ -387,3 +387,28 @@ the book (he stayed out of academic philosophy until 1929, F5, F10).
   meaning cannot rest on a private object (F24, F25, F34).
 - "Meaning is use" for every word: he said "for a large class of cases - though not for all" (F23).
 - Not here: the poker and Popper (popper-and-kuhn); Russell's own ideas (bertrand-russell).
+
+## Added in the revision (2026-12-08)
+
+F37. Why Malcolm called the last words mysterious. Norman Malcolm, Ludwig Wittgenstein: A Memoir (1958),
+on the night of 28-29 April 1951: "When I think of his profound pessimism, the intensity of his mental and
+moral suffering, ... his need for love together with the harshness that repelled love, I am inclined to
+believe that his life was fiercely unhappy. Yet at the end he himself exclaimed that it had been
+'wonderful'! To me this seems a mysterious and strangely moving utterance." The words were said to Mrs.
+Bevan, the doctor's wife, before he lost consciousness, so they reach us as her report (F12). Checked in
+the archive.org full text of the Memoir (characters 200000-300000 of the djvu text).
+   https://archive.org/details/norman-malcolm-georg-henrik-wright-ludwig-wittgenstein-ludwig-wittgenstein-a-memoir ; https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+
+F38. QUOTATION. Whorf's line in the PLURAL, as the scholarly sources print it: "We dissect nature along
+lines laid down by our native languages." (SEP, "Whorfianism" supplement to the Philosophy of
+Linguistics entry, citing Whorf, Language, Thought and Reality, 1956: 212-214; the fact-check found
+"Whither Whorf" (2003) the same.) Wikipedia and Wikiquote print the singular; the question uses the
+plural (supersedes F31(b)'s wording).
+   https://plato.stanford.edu/entries/linguistics/whorfianism.html
+
+F39. A path he did not take (wrong choice for F6-F7, added to F36): he did not go into politics in the
+new Austrian republic (proclaimed November 1918); after his release in August 1919 he gave away his
+fortune, trained as a teacher and taught in village schools until 1926, worked for spells as a gardener,
+built his sister's house (1926-28), and returned to philosophy only in 1929 (SEP: gardener, teacher, architect;
+F7, F8, F10).
+   https://plato.stanford.edu/entries/wittgenstein/ ; https://en.wikipedia.org/wiki/Ludwig_Wittgenstein

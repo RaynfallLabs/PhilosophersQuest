@@ -423,3 +423,48 @@ F36. Rival answers to when a theory is given up (wrong choices for the paradigm 
   problems are real are agreed (F20-F22).
 - Wittgenstein's duck-rabbit vs Kuhn's ducks and rabbits: Wittgenstein used the figure for
   "seeing-as"; Kuhn used it for the change a revolution makes (F29).
+
+## Added in the revision (2026-12-08)
+
+F37. Keyed-elsewhere count for the 1919 question (799c520f5a): its wrong choice "It was built up step by
+step from many observations" is near francis-bacon-knowledge-is-power's key ("Climb from many
+observations, step by step, to the broadest laws last of all"). It is that question's ONE keyed-elsewhere
+choice; its other two wrong choices are keyed by no unit.
+   bankbuild/philosophy_refresh/units/francis-bacon-knowledge-is-power/final.json
+
+F38. The poker: Popper's account, and who denies it. The Cambridge faculty page: "Popper himself states
+in his autobiography that Wittgenstein brandished a poker at Popper, demanding an example of a moral
+rule"; Popper replied "Not to threaten visiting speakers with pokers"; "Others say that it was Russell
+who made this amusing remark." Wikipedia (Wittgenstein's Poker): Popper "claimed there were many issues
+in philosophy, such as setting a basis for moral guidelines", and "(later) claimed to have said" "Not to
+threaten visiting lecturers with pokers"; the historicity "is arguable". Grokipedia: Popper's account is
+in Unended Quest (1974); Peter Geach said Popper's narrative was false. So the context gives the moral
+rules and the poker as Popper's account, attributed and disputed, and paraphrases the quip.
+   http://www.phil.cam.ac.uk/seminars-phil/seminars-msc-history ; https://en.wikipedia.org/wiki/Wittgenstein%27s_Poker ; https://grokipedia.com/page/Wittgenstein's_Poker
+
+F39. What the Aristotle moment led to. SEP (Thomas Kuhn, sect. 1): "His initial bewilderment on reading
+the scientific work of Aristotle was a formative experience", followed by a "more or less sudden ability
+to understand Aristotle properly"; "This led Kuhn to concentrate on history of science." (So: it turned
+him from physics to the history of science.)
+   https://plato.stanford.edu/entries/thomas-kuhn/
+
+F40. Popper's own black swan, elsewhere than LSD sect. 1: "a solitary black swan - in refutation of a so
+far highly successful law" ("The Problem of Induction", 1953, 1974, as Wikiquote sources it; F17).
+Re-checked on Wikiquote. The context says only that Popper "used it in other writings", with no year.
+   https://en.wikiquote.org/wiki/Karl_Popper
+
+F41. QUOTATIONS. No switching back at will. SSR sect. VIII ("The Response to Crisis"), pp. 84-85:
+"the scientist does not preserve the gestalt subject's freedom to switch back and forth between ways of
+seeing" (the sentence opens "In addition,"), after Kuhn has used the gestalt switch as a prototype of a
+paradigm shift (F29). Re-checked in the archive.org full text of SSR (characters 180000-280000). SSR
+sect. XIII, p. 170: changes of paradigm do not carry scientists "closer and closer to the truth" (F30).
+So "Scientists can switch between the old view and the new at will" and "Scientists at last see the
+world as it truly is" are both views Kuhn rejected, as is relativism, "no view is better than another"
+(F30).
+   https://archive.org/details/thomas-s.-kuhn-the-structure-of-scientific-revolutions ; https://en.wikiquote.org/wiki/Thomas_Kuhn
+
+F42. The 2019 title. Wikipedia (Planck's principle): the shorter version originated with Paul A.
+Samuelson; a study by Azoulay and others in the American Economic Review (August 2019) is titled "Does
+Science Advance One Funeral at a Time?" (a question; F33's "Science advances one funeral at a time" as
+its title is corrected here).
+   https://en.wikipedia.org/wiki/Planck%27s_principle
