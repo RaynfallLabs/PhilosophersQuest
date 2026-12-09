@@ -1,0 +1,74 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "bc73179a31": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "8b653f43e6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(39<40)"
+   ],
+   "flag": []
+  },
+  "bec1d1b234": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "forcing_constraint: forcing_constraint: stem too short (120 chars, need 150)",
+    "voice: short(20<40)"
+   ],
+   "flag": []
+  },
+  "9e8d0cb4e1": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "4a3c2067ae": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "ad3b3b390b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "1940343536": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+   ],
+   "flag": []
+  },
+  "69c68d6585": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "bb608beb37": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "caee1ccc43": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
