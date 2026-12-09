@@ -154,8 +154,8 @@ F37. Plato, Meno 81c-d (Jowett): "all enquiry and all learning is but recollecti
 F38. Spinoza held back the Ethics in 1675: Ratner (1926), "a rumor spread that he had in press a book proving that God does not exist", and Spinoza "thought it wisest to delay publication" (spinoza F12; the posthumous printing is keyed there, not the rumour).
     units/spinoza/facts.md (F12)
 
-F39. Gotthold Ephraim Lessing (born 22 January 1729 at Kamenz; died 15 February 1781 at Brunswick): on 6 July 1778 a cabinet order of the Duke of Brunswick withdrew his freedom from censorship, "a publishing ban on religious matters" (kant-mendelssohn-and-lessing F23, F4; the ban sits in a stem there, the key is the play).
-    units/kant-mendelssohn-and-lessing/facts.md (F4, F23)
+F39. Thomas Hobbes (born 5 April 1588 at Westport, by Malmesbury; died 4 December 1679 at Hardwick Hall; pilot F1) wrote Behemoth, his history of the English civil wars, around 1668 and sought leave to publish it from Charles II, his former pupil; the king "withheld approval", fearing it would reignite "partisan animosities" (Grokipedia). Pirated printings appeared in 1679, the first authorized edition in 1682 (Grokipedia; the page gives the refusal as about 1668 in one place and about 1670 in another, so no question dates it). Keyed by no unit.
+    https://grokipedia.com/page/Behemoth_(Hobbes_book) ; units/hobbes-locke-and-rousseau/facts.md (F1)
 
 F40. Descartes "delayed the book's release" of The World after the Roman Inquisition's conviction of Galileo in 1633 (Wikipedia, The World). The history bank keys "The World held back" (T4); here it is a wrong choice only.
     https://en.wikipedia.org/wiki/The_World_(Descartes)
