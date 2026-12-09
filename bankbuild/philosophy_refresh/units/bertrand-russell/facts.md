@@ -157,3 +157,26 @@ F36. Victorian thinkers (wrong choices for F3). Charles Darwin (12 February 1809
 - Not here: Wittgenstein's own ideas (wittgenstein); the Copleston debate (1948) is not used.
 - Protagoras's "man is the measure" is not used (relativism-and-its-answers keys it).
 - Not sourced and not used: the grandmother's Bible text ("Thou shalt not follow a multitude to do evil", Autobiography ch. 1): no fetchable source carried it, so it is left out.
+
+## Reviser's additions (2026-12-08, the one revision)
+
+F37. QUOTATION, re-checked for the teapot question. "Is There a God?" (1952), the sentence after the teapot, verbatim in both Wikipedia (Russell's teapot) and Wikiquote (Bertrand Russell): "If, however, the existence of such a teapot were affirmed in ancient books, taught as the sacred truth every Sunday, and instilled into the minds of children at school, hesitation to believe in its existence would become a mark of eccentricity and entitle the doubter to the attentions of the psychiatrist in an enlightened age or of the Inquisitor in an earlier time." Wikiquote's source: commissioned by Illustrated Magazine but first printed in The Collected Papers of Bertrand Russell, vol. 11: Last Philosophical Testament, 1943-68, ed. John G. Slater and Peter Köllner (Routledge, 1997), pp. 543-48. Grokipedia's Russell's teapot page quotes only the teapot sentence, not this one. In plain words: long teaching would make doubting the teapot look odd, even criminal, though it adds no evidence for it. This is what the teapot question now keys; how-bad-arguments-work keys the bare burden of proof (ab47b3fb7f), which is no longer this unit's key.
+    https://en.wikipedia.org/wiki/Russell%27s_teapot ; https://en.wikiquote.org/wiki/Bertrand_Russell
+
+F38. Auguste Comte (19 January 1798 - 5 September 1857), Cours de philosophie positive (1830-1842): the law of three stages, from "a theological stage dominated by supernatural explanations" to "a positive stage grounded in verifiable facts and laws"; the theological and metaphysical stages are "immature modes of explanation that must be superseded by empirical science" (Grokipedia). In plain words: he foretold that science would replace religious explanation. Keyed by no unit; a wrong choice in the teapot question.
+    https://grokipedia.com/page/Auguste_Comte
+
+F39. A. J. Ayer (29 October 1910 - 27 June 1989), Language, Truth and Logic (1936): the verification principle, by which a proposition is factually meaningful only if it is analytic or can be checked by experience; claims about God's existence are, under it, "cognitively insignificant", neither tautologies nor open to observational confirmation or refutation (Grokipedia, A. J. Ayer); Wikipedia gives "statements about the existence or nonexistence of God" as an example of what Ayer counts meaningless, since "such statements can be neither proven nor disproven". In plain words: a claim no observation could check has no meaning. Russell held the teapot claim meaningful but unproven (F24). Keyed by no unit; a wrong choice in the teapot question.
+    https://grokipedia.com/page/A._J._Ayer ; https://en.wikipedia.org/wiki/Language,_Truth,_and_Logic
+
+F40. Émile Durkheim, The Elementary Forms of the Religious Life (1912): religion is "a unified system of beliefs and practices relative to sacred things", which unite those who hold them into one moral community he calls a Church; religion can "bind participants into a single moral community", renewing social solidarity (Grokipedia). Keyed by no unit; a wrong choice in the teapot question.
+    https://grokipedia.com/page/The_Elementary_Forms_of_the_Religious_Life
+
+F41. Frederick Charles Copleston (10 April 1907 - 3 February 1994), British Jesuit priest and historian of philosophy, wrote A History of Philosophy, nine core volumes from 1946 to 1975 (the first in 1946), covering Western thought "from ancient origins to modern existentialism"; he debated Russell on God on BBC radio in 1948 (Grokipedia). Keyed by no unit; replaces The Problems of Philosophy as a wrong choice in the Barnes question (9a2b4ddf11), whose stem's "from the ancient Greeks to modern times" ruled a beginners' book out.
+    https://grokipedia.com/page/Frederick_Copleston
+
+F42. QUOTATION. Learned Hand, "The Spirit of Liberty", a speech at an "I Am an American Day" ceremony in Central Park, New York City, 21 May 1944: "The spirit of liberty is the spirit which is not too sure that it is right" (Wikiquote). Keyed by no unit. Replaces Touchstone's line (F32) as a wrong choice for F31: its "doth" ruled it out of a 1933 newspaper essay.
+    https://en.wikiquote.org/wiki/Learned_Hand
+
+F43. Whitehead's posts before Harvard (for the reworded Whitehead stem): Wikipedia: he "accepted a position as lecturer in applied mathematics and mechanics at University College London" and in 1914 "accepted a position as professor of applied mathematics at the newly chartered Imperial College London"; "In 1924, Henry Osborn Taylor invited the 63-year-old Whitehead to join the faculty at Harvard University as a professor of philosophy." So until 63 his teaching posts were in mathematics (Trinity, F9; London), and at Harvard he became a professor of philosophy; Process and Reality (1929) came from his Edinburgh Gifford Lectures of 1927-28 (F9).
+    https://en.wikipedia.org/wiki/Alfred_North_Whitehead
