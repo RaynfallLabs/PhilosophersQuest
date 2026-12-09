@@ -158,3 +158,16 @@ F35. Other ways of life (wrong choices for Judge William, F6). The Stoics: "the 
 - `overlap kierkegaard`: the history, economics and theology banks ask nothing about Kierkegaard. The Bible's story of Abraham and Isaac stays theology's; Q4 asks only Kierkegaard's reading in Fear and Trembling.
 - Not keyed here: Hegel's own ideas (hegel-and-schopenhauer), Sartre and Beauvoir, Nietzsche, Marx (each appears only as a wrong choice or a name).
 - Keyed-elsewhere wrong choices, one per question at most: Schopenhauer's will (Q2), Protagoras's measure (Q7), Marx's opium (Q8), Pascal's heart (Q9).
+
+## Revision facts (added 2026-12-08, the one revision round)
+
+F36. Epicurus's canon, Diogenes Laertius, Lives X.32 (R. D. Hicks's translation, Wikisource): "Nor is there anything which can refute sensations or convict them of error"; "nor again can reason refute them, for reason is wholly dependent on sensation"; "the reality of separate perceptions guarantees the truth of our senses". In plain words: what the senses report is true, and no reasoning can prove it wrong. No unit keys it (it is a wrong choice in descartes-and-elisabeth's wax question). Used in Q7 in place of Protagoras, whom relativism-and-its-answers will key (lead's ruling).
+    https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F37. "This Must Be Said; So Let It Be Said", a pamphlet of May 1855 published on its own after the Fatherland articles and before The Moment, says that "the official worship of God ... is, Christianly, a counterfeit, a forgery" (Hong, Kierkegaard's Writings XXIII, p. 73, as D. Anthony Storm's commentary quotes it). Q8's context says he called the official worship a counterfeit, a forgery of New Testament Christianity, and no longer says he called it "a lie" (only Grokipedia has that word; factcheck, 2026-12-08).
+    https://sorenkierkegaard.org/this-must-be-said-so-let-it-be-said.html
+
+F38. John Locke, An Essay Concerning Human Understanding, Book IV, chapter XIX, "Of Enthusiasm", section 14 (Troutman & Hayes edition, 1853, on Wikisource): "Reason must be our last judge and guide in everything." The sentence before says God leaves the prophet's faculties in their natural state so that he can judge whether his inspirations are of divine origin. No unit keys it (a wrong choice in hume-the-fork-miracles-and-ought). Used in Q9 in place of Pascal's "The heart has its reasons", which pascal-the-thinking-reed keys.
+    https://en.wikisource.org/wiki/An_Essay_Concerning_Human_Understanding/Book_IV/Chapter_XIX
+
+Keyed-elsewhere wrong choices after the revision (one per question at most): Q2 Schopenhauer's will (hegel-and-schopenhauer); Q7 Descartes's clear-and-distinct rule (descartes-and-elisabeth; Protagoras is out); Q8 Marx's opium (marx-and-the-record); Q9 Augustine's reward of faith (the idea anselm-aquinas keys as Anselm's 'I believe in order to understand'; Pascal is out). Q3 now carries Silentio's knight of resignation (F9) as a wrong choice for Judge William; Q4 keys a different fact about the knight of faith.

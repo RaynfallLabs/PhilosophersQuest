@@ -156,3 +156,25 @@ F41. Hitler. Grokipedia: Hitler visited the Archive in 1932, 1933 and 1934, and 
 - Amor fati as Stoic endurance: he asked for more than bearing what is necessary (F27-F28).
 - "What does not kill me makes me stronger" as a modern slogan with no author: it is maxim 8 of Twilight of the Idols (F32).
 - Not keyed here: Schopenhauer's own ideas (hegel-and-schopenhauer), Kierkegaard's (kierkegaard); "Without music life would be a mistake" (a wrong choice in hegel-and-schopenhauer).
+
+## Revision facts (added 2026-12-08, the one revision round)
+
+F42. Arthur Schopenhauer, The World as Will and Representation, vol. I, section 59 (Haldane and Kemp's translation, Project Gutenberg #38427): "But perhaps at the end of life, if a man is sincere and in full possession of his faculties, he will never wish to have it to live over again, but rather than this, he will much prefer absolute annihilation." No unit keys it (hegel-and-schopenhauer keys the pendulum line of section 57 and the will). A wrong choice in Q4.
+    https://www.gutenberg.org/cache/epub/38427/pg38427.txt
+
+F43. Marcus Aurelius, Meditations II.14 (George Long's translation, Project Gutenberg #15877): "all things from eternity are of like forms and come round in a circle, and ... it makes no difference whether a man shall see the same things during a hundred years, or two hundred, or an infinite time"; and "the longest liver and he who will die soonest lose just the same". In plain words: since all things come round alike, a long life sees nothing more than a short one. No unit keys it (the-stoics-what-is-up-to-us keys another Marcus idea: life is short and fame soon forgotten). A wrong choice in Q4.
+    https://www.gutenberg.org/cache/epub/15877/pg15877-images.html
+
+F44. On the Genealogy of Morals, First Essay, section 2 (Horace B. Samuel's translation), Nietzsche's summary of the "English psychologists": "'Man had originally,' so speaks their decree, 'praised and called "good" altruistic acts from the standpoint of those on whom they were conferred, that is, those to whom they were useful; subsequently the origin of this praise was forgotten, and altruistic acts, simply because, as a sheer matter of habit, they were praised as good, came also to be felt as good—as though they contained in themselves some intrinsic goodness.'" He rejects this account in the same essay. A wrong choice in Q6.
+    https://www.gutenberg.org/cache/epub/52319/pg52319-images.html
+
+F45. The Muses, "the goddesses personifying the arts and inspiration", were "the daughters of Zeus, the king of the gods, and Mnemosyne"; Melpomene is "the Muse specifically associated with tragedy", shown "holding a tragic mask", and "her sister Thalia, the Muse of comedy" has "a smiling mask": together "the binary of tragedy's gravity versus comedy's levity in Greek theatrical tradition" (Grokipedia, Melpomene). A wrong choice in Q8.
+    https://grokipedia.com/page/Melpomene
+
+F46. Athena and Poseidon contended for Athens: Poseidon "struck the Acropolis rock with his trident", bringing up a saltwater spring, and Athena "planted the first olive tree"; Cecrops judged for Athena, who "served as the patron deity of Athens" (Grokipedia, Athena). Her domains include "wisdom and prudent counsel, strategic and defensive warfare" and crafts. A wrong choice in Q8.
+    https://grokipedia.com/page/Athena
+
+F47. Prometheus Bound, a Greek tragedy traditionally attributed to Aeschylus, though "scholarly consensus leans against Aeschylean authorship": Prometheus, a defiant benefactor who gave humans fire and the useful arts, is bound by Zeus, shown as a harsh ruler whose rule rests on force (Grokipedia, Prometheus Bound). Prometheus is a Titan, one of the elder gods. Q8's context calls it "the tragedy Prometheus Bound" and names no author. A wrong choice in Q8.
+    https://grokipedia.com/page/Prometheus_Bound
+
+Revision notes: Q10's context now says that after his collapse he wrote no more BOOKS (he wrote the mad letters of January 1889, F8); F36's "he dictated nothing to her" stands. Keyed-elsewhere wrong choices after the revision: Q2 Epicurus's gods (paleys-watch); Q4 none (Kant's law is out); Q5 Epictetus (the-stoics); Q6 Schopenhauer's compassion (hegel-and-schopenhauer).

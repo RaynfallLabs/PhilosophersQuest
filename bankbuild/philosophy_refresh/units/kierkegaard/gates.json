@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "69bb92d0ad": {
@@ -18,7 +18,7 @@
    ],
    "flag": []
   },
-  "baab099e01": {
+  "286968a76f": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -30,15 +30,15 @@
    "info": [],
    "flag": []
   },
-  "9b6bdea826": {
+  "0b4dfa8bbe": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(39<40)"
+    "voice: short(37<40)"
    ],
    "flag": []
   },
-  "d426338103": {
+  "184acf636f": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -47,20 +47,22 @@
   "4c1776e7af": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+   ],
    "flag": []
   },
-  "cabfda4491": {
+  "228ad0f45e": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "22ddf5bbe8": {
+  "e3cc797989": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(29<40)"
+    "voice: short(32<40)"
    ],
    "flag": []
   }
