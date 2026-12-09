@@ -1,0 +1,75 @@
+{"unit": "albert-camus",
+ "questions": {
+  "fef1a965f7": {"verdict": "ok",
+   "issues": [
+    {"axis": "factoid", "severity": "low",
+     "what": "'in German-occupied France, the same year as his novel The Stranger' is setting with no tie to the line asked.",
+     "fix": "Keep the occupation if wanted, drop 'the same year as his novel The Stranger', or tie it: 'the same year as his novel The Stranger, whose hero lives in that same silent world'."}
+   ]},
+  "4f37a32516": {"verdict": "revise",
+   "issues": [
+    {"axis": "lane", "severity": "medium",
+     "what": "Two wrong choices are ideas other units key: Kierkegaard's faith 'by virtue of the absurd' (kierkegaard keys 'He believes he will have Isaac back, here in this life') and Pascal's diversion (pascal-the-thinking-reed keys 'To keep from thinking about death, misery and their own condition'). The lead's rule allows one.",
+     "fix": "Keep Kierkegaard (the leap Camus attacks); swap Pascal's for Epictetus, Enchiridion 8 (F30, keyed nowhere), the resignation misreading of Sisyphus: 'He had learned to wish things to happen just as they do happen'."},
+    {"axis": "tell", "severity": "medium",
+     "what": "The key is the only choice not about Sisyphus himself: three open 'He' / 'His', while the key is a general maxim in the text's own words ('a man's heart'), so it stands out by register.",
+     "fix": "'The struggle toward the heights was itself enough to fill his heart' (keep O'Brien's exact words in the context, as now)."},
+    {"axis": "lane", "severity": "low",
+     "what": "The theology bank's T5 Sisyphus question keys the last line, and the stem here restates it ('by imagining Sisyphus happy'), handing that answer to a player who meets this first; the theology context also already teaches this reason. Allowed (not keyed again), but avoidable.",
+     "fix": "'Albert Camus called Sisyphus, sentenced by the gods to roll a rock up a mountain forever, the absurd hero, and at the end of The Myth of Sisyphus (1942) refused to pity him. What reason did Camus give?'"}
+   ]},
+  "c3d74ef63b": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The stem names 'the doctor Bernard Rieux', and the key alone ties itself to the speaker and to a job ('which in his case meant doing his job'); a doctor's job is fighting disease, so the answer can be guessed from the stem.",
+     "fix": "Trim the key to the other three's 'X, gloss' shape without the job: 'Common decency, with no question of heroism in it' (Gilbert: 'there's no question of heroism in all this'); keep 'doing my job' in the context."}
+   ]},
+  "c0fa9133b0": {"verdict": "ok", "issues": []},
+  "1b225e1fc7": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The stem asks what a rebel may and may not do, but two wrong choices do not answer it: Sartre's 'The Soviet Union, for all its faults, was still a revolutionary state' is a verdict on a country, and Machiavelli's is advice to a ruler keeping power. Only the key and Hobbes's choice speak to rebels, so two choices are dead.",
+     "fix": "Wrong choices that each say what revolt may do: Maurice Merleau-Ponty's case in Humanism and Terror (1947), 'Revolutionary violence is justified if it leads to a truly human society' (the side Camus fought, in its own terms, so Sartre's camp is not strawmanned); keep Hobbes's (the one keyed-elsewhere choice); Mikhail Bakunin's 'The passion for destruction is a creative passion' (The Reaction in Germany, 1842; Camus treats Bakunin in The Rebel) as 'A rebel may tear everything down, for the urge to destroy also creates'. Source both before use."},
+    {"axis": "other", "severity": "low",
+     "what": "The break with Sartre, which the lead gives to this unit, lives only in a context; the question could carry it as the life event tied to the book.",
+     "fix": "'Albert Camus's The Rebel (1951) set limits on what a rebel may do for his cause; when Sartre's journal Les Temps modernes attacked it in 1952, the two friends broke for good. What had Camus argued?'"},
+    {"axis": "fact", "severity": "low",
+     "what": "'some 1.5 to 1.7 million died there' gives only the archival consensus; F17 records higher estimates, and the archives' count leaves out prisoners released to die. The record should be stated plainly, not at its lowest.",
+     "fix": "'at least 1.5 to 1.7 million died in the camps by the archives' own count, and many historians put it higher'."},
+    {"axis": "clarity", "severity": "low",
+     "what": "'a fellow traveller of the Communists who held the Soviet Union a revolutionary state and violence at times needed for change' reads as if the relative clause describes the Communists.",
+     "fix": "'Jean-Paul Sartre, then a fellow traveller of the Communists, held the Soviet Union to be a revolutionary state and violence at times needed for change; he let Francis Jeanson attack the book ...'."}
+   ]},
+  "4dde61b431": {"verdict": "ok", "issues": []},
+  "3a1800aacc": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The key is the only choice that does not open 'He held that' ('He did not believe in reason enough...'): a form standout.",
+     "fix": "If the reason question is kept, put all four in one form, e.g. 'He did not think a will to a system could be honest' (Nietzsche), 'He did not think anyone but God could hold a system of existence' (Kierkegaard), 'He did not think philosophy was a theory, but an activity' (Wittgenstein)."},
+    {"axis": "grade", "severity": "medium",
+     "what": "The core fact (he refused the label 'existentialist') is handed over in the stem, and the key is a fine point from a 1945 interview set against obscure anti-system remarks by Nietzsche (Maxims 26), Kierkegaard's Climacus and Wittgenstein's Tractatus 4.112. A 9th grader cannot tell these apart on knowledge, and the mix-up he really makes (Camus as an existentialist) is never tested.",
+     "fix": "Key the core fact without keying his name: 'What did Albert Camus say of the label existentialist, which critics gave him along with Jean-Paul Sartre?' Choices: 'He refused it, saying he was not an existentialist' (key, F19); 'He took it up and defended it in a crowded Paris lecture' (Sartre, 1945); 'He coined it in the 1940s and first applied it to Sartre' (Gabriel Marcel; sartre-and-beauvoir keys it, so this is the one keyed-elsewhere choice); 'He called himself one, as Sartre and Beauvoir did' (the common mix-up). Put his reason (not enough faith in reason to believe in a system) in the context."}
+   ]},
+  "2c93a6e54a": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "high",
+     "what": "The stem asks what the game had given him; the key alone is about Camus himself ('What he knew most surely about morality and duty, he owed to sport'), while the three wrong choices are general maxims about mind, body and play. A student who knows nothing picks the only choice that reports what something gave 'him'.",
+     "fix": "Make all four general claims about sport and the moral life and ask which is his: '... Years later he wrote one sentence about sport and the moral life. What did it say?' Key 'The surest lessons in morality and duty are learned in sport'; 'A sound mind in a sound body is the whole of a happy life' (Locke); 'A man is fully a man only when he plays' (Schiller); 'Training the body serves above all to make the soul better' (Plato). Keep his first-person words, and 'sport', in the context; never key 'football'."},
+    {"axis": "quote", "severity": "low",
+     "what": "The context gives 'the sound mind in a sound body' to Locke; the phrase is Juvenal's (Satires 10.356), and Locke's is the sentence built on it.",
+     "fix": "'The sound mind in a sound body is John Locke's sentence (Some Thoughts Concerning Education, 1693), built on a phrase of Juvenal's'."}
+   ]},
+  "372915fdf7": {"verdict": "ok",
+   "issues": [
+    {"axis": "factoid", "severity": "low",
+     "what": "'grew up poor in Algiers' is unlinked to the speech; the father killed in the war is the life fact that matters here (and the Wilson choice balances it well).",
+     "fix": "'Albert Camus's father, a farm worker, was killed in the First World War when Albert was a baby. ...' (drop 'grew up poor in Algiers, and')."}
+   ]},
+  "642cc0e71b": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "high",
+     "what": "'Posters and greeting cards credit Albert Camus with...' plus 'What have researchers found about the saying?' signals a misattribution, and the key is the only choice that says the line is not Camus's (the other three place it in his writings). It can be picked without knowing anything.",
+     "fix": "Neutral stem and two 'not Camus' choices: 'The line \"Don't walk in front of me ... be my friend\" is often printed as Albert Camus's. What does the record show?' Key 'Its earliest known printing, in 1971, names no author at all'; 'Its earliest known printing, in 1973, credits a quiet teenage girl' (QI records such a 1973 printing; wrong as the earliest); keep the letter to Louis Germain and the Rieux-Tarrou choices."}
+   ]}
+ },
+ "unit_notes": "Scope covered: the absurd (Q1), Sisyphus (Q2), The Plague (Q3, Q6), The Rebel (Q4, Q5), the label (Q7), the goalkeeper (Q8), the Nobel speech (Q9), a misattribution (Q10). The lead's exclusions hold: the Myth's opening line on suicide appears nowhere; 'One must imagine Sisyphus happy' is not keyed (but Q2's stem restates it; see Q2); 'football' is not keyed; Bower is named as The Rebel's translator. When and where: Q6 (occupied France, tied to The Plague), Q8 (Algiers, tied to his ethic), Q9 (the war that killed his father, tied to the speech). The Soviet camps are stated, attributed and with figures in Q5's context, and Sartre's side is given in his own terms; the 1952 break is only in that context, better in Q5's stem. The core fact that Camus refused the existentialist label is never keyed (Q7 gives it in the stem); see Q7. Keyed-elsewhere wrong choices: Q1 Pascal's silence (one), Q2 two (fix), Q5 Hobbes (one), Q9 Marx's Thesis 11 (one). Strands: words 3, ideas 4, lives 2, how 1. Cross-unit with sartre-and-beauvoir: consistent (Sartre's nine months as a prisoner, Merleau-Ponty a co-founder of Les Temps modernes, Sartre a fellow traveller as in sartre F17, Marcel's coinage); no answer keyed in both units."}
