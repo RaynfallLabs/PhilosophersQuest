@@ -33,7 +33,8 @@ Some of stage's checks are information only here, by ruling:
     anti_rote pattern at T1-T2: naming who said or thought what is the point
     of the bank now (Brandon, 2026-11-26 and 2026-12-06), and T1-T2 ask plain
     basics (2026-11-16). "In what year" and definition-lookup stems still fail
-    at T3-T5. The gate itself is changed in the end-of-build sweep.
+    at T3-T5. The gate itself carries both exemptions since the sweep
+    (2026-12-09: anti_rote.GRADE_ALIGNED_LOW_TIERS, ATTRIBUTION_SUBJECTS).
 `bankbuild/tellgate.py` adds its telegraph patterns as FLAGS for the
 adversarial judge to confirm or clear (PIPELINE section 6), never as failures.
 

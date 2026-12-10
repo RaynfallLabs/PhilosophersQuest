@@ -10,8 +10,11 @@ the patterns documented in the spec exactly match the list below.
 Math and grammar are exempted (their action mapping in the game is
 explicitly snappy/rote — combat and scroll-reading need immediate
 recall). So are T1-T2 of a grade-aligned bank (science, from the
-2026-11-25 refresh): tier is school grade, and 5th- and 6th-grade basics
-are that tier's subject matter (Brandon, 2026-11-16 and 11-25).
+2026-11-25 refresh; philosophy, from the 2026-12-06 refresh): tier is
+school grade, and 5th- and 6th-grade basics are that tier's subject matter
+(Brandon, 2026-11-16 and 11-25). And philosophy may ask "Who wrote ...?"
+at every tier: naming who said or thought what is that bank's point
+(Brandon, 2026-11-26 and 12-06).
 """
 from __future__ import annotations
 
@@ -55,7 +58,13 @@ EXEMPT_SUBJECTS = frozenset({"math", "grammar"})
 # basics on purpose. A bank joins when it is rebuilt to the grade curve.
 GRADE_ALIGNED_LOW_TIERS: dict[str, frozenset[int]] = {
     "science": frozenset({1, 2}),
+    "philosophy": frozenset({1, 2}),
 }
+
+# Banks whose point is attribution (who said, wrote or thought what): the
+# name-the-creator pattern is no fault in them, at any tier.
+ATTRIBUTION_SUBJECTS = frozenset({"philosophy"})
+_NAME_THE_CREATOR = r"^Who (wrote|invented|painted|composed|founded|tutored|discovered) "
 
 
 def validate_anti_rote(q: Question, subject: str | None = None) -> GateResult:
@@ -64,8 +73,9 @@ def validate_anti_rote(q: Question, subject: str | None = None) -> GateResult:
     `subject` is optional. If it's "math" or "grammar", or the question is a
     low tier of a grade-aligned bank (GRADE_ALIGNED_LOW_TIERS), the gate
     returns NA.
-    Otherwise the question text is checked against every pattern; on the
-    first match the gate fails and names the pattern.
+    Otherwise the question text is checked against every pattern (in an
+    attribution bank, every pattern but name-the-creator); on the first
+    match the gate fails and names the pattern.
     """
     if subject in EXEMPT_SUBJECTS:
         return GateResult(
@@ -89,6 +99,8 @@ def validate_anti_rote(q: Question, subject: str | None = None) -> GateResult:
         )
 
     for pattern in ANTI_ROTE_PATTERNS:
+        if subject in ATTRIBUTION_SUBJECTS and pattern.pattern == _NAME_THE_CREATOR:
+            continue
         m = pattern.match(question_text.strip())
         if m:
             return GateResult(

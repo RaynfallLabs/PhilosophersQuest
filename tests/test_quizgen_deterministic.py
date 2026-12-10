@@ -201,8 +201,8 @@ def test_length_budget_t5_more_room():
     "What is the term for the study of beauty?",
 ])
 def test_anti_rote_fires_on_rote_patterns(question_text):
-    q = make_question(question=question_text)
-    r = validate_anti_rote(q, subject="philosophy")
+    q = make_question(question=question_text, tier=3)
+    r = validate_anti_rote(q, subject="history")
     assert r.status == GateStatus.FAIL, f"Should fire on: {question_text!r}"
 
 
@@ -214,7 +214,7 @@ def test_anti_rote_fires_on_rote_patterns(question_text):
     "Aristotle argued the heart was the seat of thought. What evidence persuaded him?",
 ])
 def test_anti_rote_does_not_fire_on_legitimate(question_text):
-    q = make_question(question=question_text)
+    q = make_question(question=question_text, tier=3)
     r = validate_anti_rote(q, subject="philosophy")
     assert r.status == GateStatus.PASS, f"Should not fire on: {question_text!r}"
 
@@ -235,6 +235,19 @@ def test_anti_rote_lets_grade_aligned_low_tiers_ask_basics(tier, status):
     assert validate_anti_rote(q, subject="science").status == status
     # Another bank's T1 is not exempt.
     assert validate_anti_rote(q, subject="history").status == GateStatus.FAIL
+
+
+@pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
+                                         (3, GateStatus.FAIL), (5, GateStatus.FAIL)])
+def test_anti_rote_philosophy_is_grade_aligned_and_names_its_thinkers(tier, status):
+    """Philosophy is grade-aligned (2026-12-06): T1-T2 ask basics, and at every
+    tier "Who wrote ...?" is the bank's point (who said or thought what)."""
+    rote = make_question(question="In what year did Kant publish his first Critique?", tier=tier)
+    assert validate_anti_rote(rote, subject="philosophy").status == status
+    who = make_question(question="Who wrote the line 'I think, therefore I am'?", tier=tier)
+    assert validate_anti_rote(who, subject="philosophy").status in (GateStatus.NA, GateStatus.PASS)
+    # Only philosophy: another bank's "Who wrote" still fails.
+    assert validate_anti_rote(who, subject="history").status == GateStatus.FAIL
 
 
 def test_anti_rote_pattern_list_in_sync_with_moral_vision_doc():
