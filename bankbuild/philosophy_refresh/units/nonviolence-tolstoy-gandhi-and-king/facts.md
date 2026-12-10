@@ -170,3 +170,5 @@ F40. CORRECTION to F10. Gandhi's preface to the Letter to a Hindu is dated 19 No
 
 F41. The arc's short form (Quote Investigator, re-read): Readings from Great Authors (1918), compiled by John Haynes Holmes, Harvey Dee Brown, Helen Edmunds Redding and Theodora Goldsmith, printed "The arc of the moral universe is long, but it bends toward justice" among statements credited to Theodore Parker; a church bulletin board version ran in the Cleveland Plain Dealer in 1932 and an unattributed version in a 1934 sermon; QI names no one as the first to condense Parker's sentence. So King did not shorten it: he quoted, in quotation marks, a saying already printed under Parker's name.
     https://quoteinvestigator.com/2012/11/15/arc-of-universe/
+
+LEAD (moral audit, 2026-12-09). Gandhi in South Africa fought for Indians' rights, and his early writings there spoke of black Africans with contempt (his 1896 speeches protested that Europeans meant to lower Indians to the level of "the raw Kaffir"); biographers Ramachandra Guha and Ashwin Desai with Goolam Vahed set this record down. Used in the card only.

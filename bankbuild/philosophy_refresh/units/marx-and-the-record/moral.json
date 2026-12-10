@@ -1,0 +1,20 @@
+{
+ "unit": "marx-and-the-record",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "6a61a84d66",
+   "rule": 6,
+   "severity": "medium",
+   "what": "Context: \"The Soviet state that later ruled in Marx's name closed most of its country's churches and killed tens of thousands of priests all the same.\" A death figure given with no basis. The figure is a safe floor (church records count over 100,000 clergy shot in 1937-38 alone; the lowest whole-era estimates are near 50,000), so only the basis is missing; medium rather than high because it is not in a key.",
+   "fix": "The Soviet state that later ruled in Marx's name closed most of its country's churches and, by the count of church records, killed tens of thousands of priests all the same."
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "medium",
+   "what": "\"Soviet rulers also closed most churches and killed tens of thousands of priests.\" The same death figure with no basis (every other figure in the paragraph carries its source).",
+   "fix": "Replace with \"Soviet rulers also closed most churches and, church records show, killed tens of thousands of priests.\" (card 749 words)."
+  }
+ ]
+}

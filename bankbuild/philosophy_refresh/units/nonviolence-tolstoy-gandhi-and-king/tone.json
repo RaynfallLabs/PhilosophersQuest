@@ -1,0 +1,13 @@
+{
+ "unit": "nonviolence-tolstoy-gandhi-and-king",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "\"he sank into a despair so black that he hid a cord from himself\": the cord (hidden, in A Confession, lest he hang himself) points the reader to a means of suicide, and the card never states the plain fact the stem already gives (that he feared he would take his own life). No detail, so medium, not high.",
+   "fix": "Replace \"he hid a cord from himself\" with \"he thought of ending his life\" (same word count)."
+  }
+ ]
+}

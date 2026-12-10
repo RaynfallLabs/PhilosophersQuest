@@ -1,0 +1,13 @@
+{
+ "unit": "nonviolence-tolstoy-gandhi-and-king",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "Flattering portrait by omission where the unit reaches the record: the card (and question 268a9c0e35) shows Gandhi in South Africa resolving to root out colour prejudice, but leaves out that his South African campaigns were for Indians' rights and that his early writings there spoke of black Africans with contempt (his 1896 speeches protested that Europeans meant to lower Indians to the level of 'the raw Kaffir'), a record his biographers (Ramachandra Guha; Ashwin Desai and Goolam Vahed) set down.",
+   "fix": "In the card replace \"suffering hardship rather than striking back, and he stayed some twenty-one years.\" with \"suffering hardship rather than striking back; he stayed twenty-one years, fighting for Indians' rights, though his early writings disdained black Africans.\" To stay under the 750-word cap, also replace \"an Indian lawyer shivering all night in a railway station\" with \"an Indian lawyer shivering in a railway station\" and \"Through the freezing night he judged\" with \"That freezing night he judged\" (card then 749 words, with the tone fix for the cord applied)."
+  }
+ ]
+}
