@@ -466,3 +466,5 @@ the Austrian Emperor in battle" that officials cannot tell whether he is "merely
 undermining the war effort"; his "seeming idiocy and suspected subversion" gave Czech the verb švejkovat
 ("to švejk") (Wikipedia). In plain words: mockery of authority by serving it with too much zeal.
     https://en.wikipedia.org/wiki/The_Good_Soldier_%C5%A0vejk
+
+LEAD. "Live Not by Lies" was dated by his wife, not by him: in The Oak and the Calf (pp. 388-389, quoted by Russian Wikipedia, "Жить не по лжи") Natalia Solzhenitsyn decides on 13 February 1974, the day after his arrest, to release it at once and to "mark it with yesterday's date". Used in be96efdba5 (stem: "it went out dated 12 February 1974").
