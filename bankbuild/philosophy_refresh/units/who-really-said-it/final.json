@@ -77,7 +77,7 @@
     "The 1920s, in a speech to a meeting of churches in Boston",
     "The 1960s, in a president's speech to Canada's Parliament"
    ],
-   "context": "The earliest known record is a speech by Sir R. Murray Hyslop to a council of Congregational churches in Boston in July 1920 ('Burke once said...'), more than a century after Burke's death; four years earlier a preacher had used the line only as something that 'has been said', and John Stuart Mill's address at St Andrews in 1867 has a like thought in his own words. John F. Kennedy quoted it as Burke's to the Canadian Parliament in 1961, and Bartlett's Familiar Quotations printed it under his name in 1968, citing a letter of 1795; in 1980 a reader who had checked told the columnist William Safire, 'It's not in that letter.'",
+   "context": "The earliest known record is a speech by Sir R. Murray Hyslop to a council of Congregational churches in Boston in July 1920 ('Burke once said...'), more than a century after Burke's death; four years earlier a preacher had used a like line only as something that 'has been said', and John Stuart Mill's address at St Andrews in 1867 has a like thought in his own words. John F. Kennedy quoted it as Burke's to the Canadian Parliament in 1961, and Bartlett's Familiar Quotations printed it under Burke's name in 1968, citing a letter of 1795; in 1980 a reader who had checked told the columnist William Safire, 'It's not in that letter.'",
    "facts": [
     "F40",
     "F23",
@@ -186,7 +186,7 @@
     "Great events and persons appear twice, first as tragedy and then as farce",
     "Every nation passes through ages of gods, heroes and men, then falls back and begins again"
    ],
-   "context": "The sentences just before it read: 'Progress, far from consisting in change, depends on retentiveness ... when experience is not retained ... infancy is perpetual.' It is often misquoted as 'Those who cannot learn from history are doomed to repeat it' and read as a call to study history. Hegel wrote that peoples never learned from history, Marx that great events come twice, as tragedy then farce, and Giambattista Vico, in The New Science (1725), that nations pass through ages of gods, heroes and men and then begin again.",
+   "context": "The sentences just before it read: 'Progress, far from consisting in change, depends on retentiveness ... when experience is not retained ... infancy is perpetual.' It is often misquoted as 'Those who cannot learn from history are doomed to repeat it' and read as a call to study history. Hegel wrote that peoples never learned from history, Marx that great events come twice, as tragedy then farce, and Giambattista Vico, in The New Science (first published 1725), that nations pass through ages of gods, heroes and men and then begin again.",
    "facts": [
     "F32",
     "F33",
@@ -230,6 +230,23 @@
    "old_hash": "0a50e13386",
    "question": "Will Durant directed the Labor Temple School in New York from 1914 to 1927, teaching philosophy and history to working people, and he wrote cheap pamphlets on the great philosophers for a series of little books meant for workers. Gathered together, what did those pamphlets become?",
    "why": "Judge medium (lane): the mirror of bertrand-russell 9a2b4ddf11 (same form, the same three titles), its key taught in that question's context and in this unit's own Durant question, and the slot spent on Durant's career rather than on a misquotation. Replaced by a question on the scope's uncovered item, how such errors spread (the Burke line's first attribution, Kennedy, Bartlett's)."
+  }
+ ],
+ "lead_edits": [
+  {
+   "hash": "843bfd1813",
+   "field": "context",
+   "what": "Recheck low: 'four years earlier a preacher had used the line only as something that 'has been said'' -> 'four years earlier a preacher had used a like line only as something that 'has been said''"
+  },
+  {
+   "hash": "843bfd1813",
+   "field": "context",
+   "what": "Recheck low: 'printed it under his name in 1968' -> 'printed it under Burke's name in 1968'"
+  },
+  {
+   "hash": "cc2a3cf6f4",
+   "field": "context",
+   "what": "Recheck low: 'in The New Science (1725)' -> 'in The New Science (first published 1725)'"
   }
  ]
 }
