@@ -4,8 +4,10 @@ date: 2026-06-17
 subject: philosophy
 in_game_action: identification (per CLAUDE.md subject→action mapping)
 style_verdict: REASONING-MOVES + WONDER (hybrid)
-status: SHIPPED — ground-up ladder rebuild, 2,867 questions live (data/questions/philosophy.json)
+status: SUPERSEDED 2026-12-09 — replaced by the grade-aligned bank (bankbuild/philosophy_refresh/, PIPELINE.md §17.1); this design is history
 ---
+
+> **SUPERSEDED (2026-12-09).** This page describes the 2026-06 reasoning-move ladder bank, which is retired. Brandon ruled on 2026-11-26 that the bank recognizes the great thinkers by name (quotes, ideas and lives tied to their authors), and on 2026-12-06 that it is rebuilt grade-aligned: tier = school grade (T1 5th ... T5 9th), 1,000 questions, 200 a tier, in 109 one-tier units of thinkers. The live design is `bankbuild/philosophy_refresh/` (README.md, config.json, specs/) and PIPELINE.md §17.1. The old bank and cards are archived in `bankbuild/philosophy/_pre_refresh_backup/`.
 
 # Subject: Philosophy
 

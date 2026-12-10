@@ -10,6 +10,10 @@ specs/PICK.md), and writes
   data/question_contexts/philosophy.json {topic: {title, context_blurb, teaches}}
 `teaches` keeps only the kept questions' sentences. The old bank and cards are
 copied once to bankbuild/philosophy/_pre_refresh_backup/ and never deleted.
+Before it writes, the card gate runs again on each card as it will ship (its
+packet's questions minus the dropped ones, `teaches` trimmed): a dropped
+question can stop excusing a name the card says, so the card would name two
+of a kept question's wrong choices. `--write` refuses while one fails.
 Philosophy's strands are per question (words, ideas, lives, how), so the
 counts are by each question's own strand.
 """
@@ -35,6 +39,26 @@ def drops() -> dict[str, str]:
     for f in sorted(HERE.glob('pick_T*.json')):      # the per-tier picks (specs/PICK.md)
         drop.update((read_json(f, {}) or {}).get('drop', {}))
     return drop
+
+
+def shipped_card_errors(contexts: dict) -> dict[str, list[str]]:
+    """The card gate on each card that lost a question to the pick, with only
+    the kept questions (packets in _cards/philosophy/, where the build left them)."""
+    from bankbuild.cards.gate import check_card
+    drop = drops()
+    out = {}
+    for pin in sorted((ROOT / '_cards' / 'philosophy').glob('b*_in.json')):
+        if pin.name.endswith('_judge_in.json'):
+            continue
+        for t in (read_json(pin, {}) or {}).get('topics', []):
+            uid = t['topic']
+            if uid not in contexts or not any(q['hash'] in drop for q in t['questions']):
+                continue
+            pkt = dict(t, questions=[q for q in t['questions'] if q['hash'] not in drop])
+            errs = check_card(pkt, contexts[uid])
+            if errs:
+                out[uid] = errs
+    return out
 
 
 def assemble() -> tuple[list[dict], dict, Counter, list[str]]:
@@ -81,6 +105,11 @@ def main() -> None:
         return
     if missing:
         raise SystemExit('refusing to write: some units are not finished')
+    bad = shipped_card_errors(contexts)
+    for uid, errs in bad.items():
+        print(f'card fails once trimmed: {uid}: ' + '; '.join(errs))
+    if bad:
+        raise SystemExit('refusing to write: a card fails the gate with only its kept questions')
     BACKUP.mkdir(parents=True, exist_ok=True)
     for src, name in ((QUESTIONS, 'philosophy_questions.json'), (CONTEXTS, 'philosophy_contexts.json')):
         dst = BACKUP / name

@@ -243,7 +243,7 @@ Geography (`data/questions/geography.json`, **3,216 Q, v2.5.0** — 405 place + 
 
 ## 13. Subject roster & per-subject build notes (which bank next + how each differs)
 
-Ten subjects (each mapped to an in-game action → quiz mode; see CLAUDE.md's table + `src/player.py:SUBJECT_TIMER` for exact mode/timer). **Pipeline-built so far:** history (5,306 Q), philosophy (v2.2.0, 2,864 Q), animal (v2.3.0, 2,600 Q), cooking (v2.4.0, 2,908 Q), geography (v2.5.0, 3,216 Q). **Five REMAIN** — read the named voice memory + `docs/quiz/<X>*.md` (SUPERSEDED-banner aware) and STATE THE DESIGN BACK before building (§9.2):
+Ten subjects (each mapped to an in-game action → quiz mode; see CLAUDE.md's table + `src/player.py:SUBJECT_TIMER` for exact mode/timer). **Pipeline-built so far:** history (5,306 Q), philosophy (v2.2.0, 2,864 Q; rebuilt grade-aligned 2026-12, §17.1), animal (v2.3.0, 2,600 Q), cooking (v2.4.0, 2,908 Q), geography (v2.5.0, 3,216 Q). **Five REMAIN** — read the named voice memory + `docs/quiz/<X>*.md` (SUPERSEDED-banner aware) and STATE THE DESIGN BACK before building (§9.2):
 
 | Subject | KIND | Controlling voice (memory) | De-tell rubric (§9.4) | Ladder-shape fit | Stance load |
 |---|---|---|---|---|---|
@@ -288,7 +288,7 @@ Added 2026-10-03 after a playtest hit philosophy T1 "Anselm wax tablets" with ze
 
 ## §17 Grade-aligned builds (the science refresh, 2026-11-25) — the template for the knowledge banks
 
-**Why.** Brandon, 2026-11-16: "Tier 1: 5th grade knowledge, basic facts every kid should know, almost by memory. Tier 2: 6th grade. Tier 3: 7th grade. Tier 4: 8th grade. Tier 5: 9th grade." The story-ladder banks (§3-§12) tell one story from T1 to T5. So a T1 question is the first rung of an advanced story, and every tier feels the same (`BANK_GRADE_LEVEL_AUDIT_2026_11_16.md`, root). On 2026-11-25 he added: subject matter and clarity are the tier test, and length is information only. Science was rebuilt first, as **1,000 questions, exactly 200 a tier**, replacing 3,503. The old bank and cards are archived in `bankbuild/science/_pre_refresh_backup/`. The other knowledge banks are NOT started; ask Brandon before starting one.
+**Why.** Brandon, 2026-11-16: "Tier 1: 5th grade knowledge, basic facts every kid should know, almost by memory. Tier 2: 6th grade. Tier 3: 7th grade. Tier 4: 8th grade. Tier 5: 9th grade." The story-ladder banks (§3-§12) tell one story from T1 to T5. So a T1 question is the first rung of an advanced story, and every tier feels the same (`BANK_GRADE_LEVEL_AUDIT_2026_11_16.md`, root). On 2026-11-25 he added: subject matter and clarity are the tier test, and length is information only. Science was rebuilt first, as **1,000 questions, exactly 200 a tier**, replacing 3,503. The old bank and cards are archived in `bankbuild/science/_pre_refresh_backup/`. Philosophy followed (2026-12-06 to 12-09, §17.1). The other knowledge banks are NOT started; ask Brandon before starting one.
 
 **Shape: units, not ladders.**
 - A grade-by-grade curriculum map (`bankbuild/science_refresh/curriculum_map.json`) is drawn from the state and national standards (TEKS 2021, the Core Knowledge Sequence, with NGSS as the cross-check).
@@ -336,3 +336,22 @@ Each step leaves its file, so a wall costs only the step in flight.
 5. Old saves need no migration:
    - the Lore Codex skips topics with no card;
    - run mastery re-checks against the bank as it is now.
+
+### §17.1 The philosophy refresh (2026-12-06 to 12-09): what a thinker bank adds
+
+Philosophy was rebuilt second, on the §17 machine (`bankbuild/philosophy_refresh/`, forked from science's), as **1,000 questions, 200 a tier, in 109 one-tier units**. It replaced the 2,613-question reasoning-move ladder bank, which is archived in `bankbuild/philosophy/_pre_refresh_backup/`. Brandon's goal (12-06): a kid who finishes it knows **who** the great philosophers were, **when and where** they lived, and can attribute classic lines and ideas to them **by name**. What it adds to §17:
+
+- **Units are groups of thinkers**: a thinker and his circle, a school, a rivalry, an age and land, or a theme across thinkers. The map (`curriculum_map.json`) places each thinker at the grade where a US student first meets him.
+- **Strands are per question**, not per unit: words (a line to its author), ideas (a concept to its thinker, or what he meant), lives (a life fact), how (how we know: texts, translations, misattributions). The targets per tier are in the config (`strand_targets_final`); words stays near 65 a tier, and how rises from 0 at T1 to 25 at T5.
+- **Attribution is the point.** "Who wrote ...?" passes the anti-rote gate at every tier (`ATTRIBUTION_SUBJECTS` in `tools/quizgen/deterministic/anti_rote.py`), and T1-T2 are exempt from the gate as in science.
+- **The quote rule.** Every quotation is real, located in its work, and given in a named translation (public-domain where possible). The fact-checker checks it against the source. A famous misattribution is taught as a misattribution.
+- **Life facts must matter** (Brandon, 12-07). A place, a language or a habit is asked only when the stem ties it to what the thinker went on to do. Stems may be full sentences: identification is untimed.
+- **Fallacies are explanations, not drills** (12-07). A unit tells what the move is, who named it and why it fools people: T3 how-bad-arguments-work, T4 who-named-the-fallacies, T5 fallacies-about-big-ideas.
+- **Keys across units.** No two units key the same answer. A question may carry at most ONE wrong choice that another unit keys (a line or an idea; bare names do not count). `py -m bankbuild.philosophy_refresh.crosskeys` audits both rules. The lead writes who-keys-what rulings into `lead_notes.md` before each brief.
+- **Stance units** (natural rights, Marx and the record, witnesses against tyranny, relativism and its answers): the lean is in the KEY, never in the shape of the choices; present, never preach. Every other unit is neutral. Open questions (free will, personal identity, God's existence, distributive justice) are never settled in the bank's own voice: "he argued".
+- **The audits** ran as ONE combined tone-and-moral agent per tier, over a compact packet of the tier's units (stems, keys, wrong choices, contexts and cards in one file). The flags fell into three patterns:
+  - a thinker's conclusion stated in the bank's own voice (fix: "he argued", "X held");
+  - a polemical charge against a living group stated as fact (fix: "what he saw as");
+  - a flattering omission where a unit reaches the record (Gandhi's early writings on black Africans; the Soviet clergy killed).
+- **The pick** ran as one agent per tier (`pick_T<n>.json`; `specs/PICK.md`), keeping at least 6 questions a unit. The lead reviews each pick against the subject's goal. One swap kept the fallacy of composition, which no other unit taught. `build_bank` runs the card gate again on each card as it will ship (dropped questions out, `teaches` trimmed), and `--write` refuses while one fails.
+- **Measured:** 1,053 questions passed finalize, and the pick kept 1,000. Every card passed a cold reader, who answered all its questions from the card alone.
