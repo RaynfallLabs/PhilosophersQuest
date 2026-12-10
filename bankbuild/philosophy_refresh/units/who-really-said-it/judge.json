@@ -1,0 +1,109 @@
+{
+ "unit": "who-really-said-it",
+ "questions": {
+  "d9fee5df4f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The first two sentences echo the history T4 stem almost line for line (the quotation, then 'quoted again and again as Voltaire's own ... yet Voltaire never wrote them'). The ask differs (her name, not 'his English biographer wrote it in a book on him'), so it is philosophy's attribution form and allowed, but the frame is a near-copy.",
+     "fix": "Lead with Hall's own scene instead: 'An English writer, telling how Voltaire stood by his friend Helvétius when Helvétius's book was burned in Paris, summed up Voltaire's attitude in a sentence still quoted as Voltaire's own: \"I disapprove of what you say, but I will defend to the death your right to say it.\" The book, of 1906, was a set of portraits of Voltaire's friends. Who wrote it?'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context already says the sentence was 'her own summing-up', which is the key of 69ad0d13f0 (her 1939 admission).",
+     "fix": "Context: say she wrote it as Voltaire's 'attitude' in the Helvétius chapter, and leave her later admission to the other question."
+    }
+   ]
+  },
+  "69ad0d13f0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two wrong choices are real false provenance claims (Dell's letter to Helvétius, 1920; Guterman's 1770 letter to an abbé, 1963), but 'spoken aloud by Voltaire, and written down later by a friend who heard them' is recorded nowhere in the fact sheet as a claim anyone made.",
+     "fix": "Source it as a claim someone printed, or swap for a sourced one from QI's record (e.g. Bartlett's 1968 listing it under Voltaire as 'Attributed')."
+    }
+   ]
+  },
+  "9bfa65f6eb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The question 'Why are they so often printed as Aristotle's own?' presupposes the words are not Aristotle's, so the two choices that would make them Aristotle's after all ('He translated them himself from a sentence in Aristotle's Nicomachean Ethics', 'He took them from a saying of Aristotle's in an ancient life of him') are ruled out by the stem. That leaves the key against 'He printed them in quotation marks', and an author knowingly passing off his own words is the less likely of the two. A reader who knows nothing narrows to the key.",
+     "fix": "Ask where the words come from without the presupposition, so the Aristotle provenances stay live: '\"We are what we repeatedly do. Excellence, then, is not an act but a habit.\" The lines hang on classroom walls as Aristotle's. Where do they really come from?' Key: 'Will Durant's own summing-up of Aristotle, set between phrases he quoted'. Wrong: 'Aristotle's Nicomachean Ethics, in W. D. Ross's English translation'; 'A saying of Aristotle's kept in Diogenes Laertius's Lives of the philosophers'; 'Durant's quotation of a line he set in quotation marks as Aristotle's'. (If Q4 is replaced as advised, Durant's name may be keyed here.)"
+    }
+   ]
+  },
+  "0a50e13386": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This is the mirror of bertrand-russell 9a2b4ddf11 ('What did those lectures become?'), with the same three titles (The Story of Philosophy, A History of Western Philosophy, Lectures on the History of Philosophy) and the same form; that question's context says 'The Story of Philosophy (1926) is Will Durant's', and this unit's own 9bfa65f6eb context names it too. The key is taught twice before it is asked, and the slot is spent on Durant's career, not on a misquotation.",
+     "fix": "Replace it with the scope's uncovered item, how such errors spread, as a `how` question: 'Bartlett's Familiar Quotations printed \"The only thing necessary for the triumph of evil is for good men to do nothing\" under Edmund Burke, citing a letter of 1795 to William Smith. What did a reader who checked that letter report?' Key: 'The line is not in the letter'. Or MacArthur's 1962 West Point speech crediting Santayana's line to Plato. If the Durant question is kept, change the choice set so it does not repeat the Russell question's three titles."
+    }
+   ]
+  },
+  "7c322e0201": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem says his critics made up the starving donkey 'to mock his teaching on free choice'. A donkey that cannot choose can only mock a teaching in which the will may fail to choose, so the two rival answers that have the chooser always pick (al-Ghazali's man who simply takes one date; Leibniz's unnoticed causes) are ruled out by the stem, and the key ('may hold off choosing') is the only teaching the joke fits.",
+     "fix": "Cut the mocking clause from the stem (keep it for the context) and ask the doctrine plainly: 'Jean Buridan taught at the University of Paris for his whole career and was twice its rector. A famous story of a donkey starving between two equal piles of hay bears his name, though it appears nowhere in his surviving writings. What did Buridan himself teach about how the will chooses?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The Pyrrhonist choice ('every argument meets another of equal weight, so the wise suspend all judgment') is not a teaching about free choice, which the stem names, so it is out of place and only three choices are live. It is also the same decoy as relativism-and-its-answers a84496df4b.",
+     "fix": "Swap it for the voluntarists' rival view, which the fact sheet already sources (F15: Scotus and Ockham): 'That the will can choose on its own, even against what reason judges best'."
+    }
+   ]
+  },
+  "8b1cf22505": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b079e11a93": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3aa7d8a9ae": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A philosopher spent the years of the First World War in England' reads as a visitor's stay; for Russell, Whitehead and Bradley, Englishmen at home, it is an odd thing to say, so a test-wise reader leans to the one foreigner.",
+     "fix": "'A philosopher was living in Oxford through the First World War.' (Bradley lived at Merton, Oxford, so the clue still fits a wrong choice.)"
+    }
+   ]
+  },
+  "cc2a3cf6f4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Gibbon's 'record of crimes, follies and misfortunes' touches neither remembering nor repeating, so it is the weakest of the three misreadings beside Hegel's (no one learns from history) and Marx's (everything comes twice). Gibbon's line is also a wrong choice in marx-and-the-record d0bde4297c.",
+     "fix": "Swap Gibbon for a cyclical reading that 'repeat' invites, e.g. Giambattista Vico's ages that return in a new cycle (The New Science, 1725), if sourced."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Context: 'often misquoted as a warning about history lessons' mixes a wording error (the 'learn from history' misquotation) with a misreading.",
+     "fix": "'It is often misquoted as \"Those who cannot learn from history are doomed to repeat it\", and read as a warning to study history lessons.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands: words 2 (Q1 Hall's name, Q7 Burke's real line), how 2 (Q2 Hall's admission, Q3 Durant's summary), lives 2 (Q4 Durant's Labor Temple, Q8 Santayana in wartime Oxford, each tied to the work), ideas 3 (Q5 Buridan's real view, Q6 Aristotle's man, Q9 Santayana's meaning). Every question teaches the true author, and Q5, Q7 and Q9 teach what the real thinker held. History's keys ('The ends justify the means', 'Be the change', 'echoes in eternity', 'I know that I know nothing', Burke's 'Sophisters') and de Maistre's 'government it deserves' are untouched; Mill's 1867 line, Plato's and Rousseau's are keyed nowhere; 'A History of Western Philosophy' (bertrand-russell's key) is the one keyed-elsewhere choice in Q4. Missing: the scope's 'how such errors spread' (Bartlett's citing a Burke letter that lacks the line, Kennedy's 1961 speech, MacArthur's 1962 speech), which no question asks: Q4's slot is the place for it. Each of Hall, Durant, Buridan and Santayana takes two questions and Burke one; Q8 keys Santayana by name while Q9 prints his name in its stem (allowed; a player who meets Q9 first is helped on Q8)."
+}
