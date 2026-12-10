@@ -179,7 +179,7 @@
    "tier": 5,
    "topic": "how-the-ancients-reached-us",
    "strand": "how",
-   "question": "Cicero, the Roman statesman, wrote of Aristotle 'pouring forth a golden stream of eloquence'. Readers today find Aristotle's surviving books dry, crowded and hard going. What explains the difference?",
+   "question": "Cicero, the Roman statesman, wrote of Aristotle 'pouring forth a golden stream of eloquence'. Readers today find Aristotle's books dry, crowded and hard going. What explains the difference?",
    "answer": "Cicero read his polished dialogues; only his lecture notes survive",
    "choices": [
     "Cicero read his polished dialogues; only his lecture notes survive",
@@ -209,7 +209,7 @@
     "Diogenes Laertius",
     "Strabo"
    ],
-   "context": "Strabo, the geographer from Amaseia in Pontus (about 64 BC to AD 24), told the tale in his Geography: the books, damaged by damp and moths, were sold to Apellicon of Teos, and Sulla carried them to Rome after taking Athens. Strabo blamed their long absence for the weakness of the Peripatetics who came after Theophrastus, who could only 'talk bombast about commonplace propositions'. Plutarch, Athenaeus and Diogenes Laertius were all born after Strabo died.",
+   "context": "Strabo, the geographer from Amaseia in Pontus (about 64 BC to AD 24), told the tale in his Geography: the books, damaged by damp and moths, were sold to Apellicon of Teos, and Sulla carried them to Rome after taking Athens. Strabo blamed their long absence for the weakness of the Peripatetics after Theophrastus: lacking the books, they could only 'talk bombast about commonplace propositions'. Plutarch, Athenaeus and Diogenes Laertius were all born after Strabo died.",
    "facts": [
     "F33",
     "F8",
@@ -256,5 +256,18 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [],
+ "lead_edits": [
+  {
+   "hash": "e17106ecc4",
+   "field": "question",
+   "what": "Recheck low: 'Readers today find Aristotle's surviving books dry' -> 'Readers today find Aristotle's books dry'",
+   "old_hash": "cc7d39085f"
+  },
+  {
+   "hash": "ee12cef614",
+   "field": "context",
+   "what": "Recheck low: 'for the weakness of the Peripatetics who came after Theophrastus, who could only 'talk bombast about commonplace propositions'' -> 'for the weakness of the Peripatetics after Theophrastus: lacking the books, they could only 'talk bombast about commonplace propositions''"
+  }
+ ]
 }
