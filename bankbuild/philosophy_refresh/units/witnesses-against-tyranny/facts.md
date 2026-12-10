@@ -393,3 +393,76 @@ Declaration of 1789, to claim the same rights for women (wollstonecraft-and-the-
 - Keyed-elsewhere wrong choices: the Rights of Man question's Paine choice is close to burke-and-paine's key
   "A right already his by nature, simply as a human being" (one per question, as allowed). No other wrong
   choice in the unit is another unit's key.
+
+## Added in the revision (2026-12-09; WebFetch only)
+
+F34. Kant on the stranger's right (a wrong choice of the Rights of Man question). Immanuel Kant, Perpetual
+Peace (1795), Third Definitive Article ("The rights of men, as citizens of the world, shall be limited to the
+conditions of universal hospitality"), tr. M. Campbell Smith (1903): "hospitality signifies the claim of a
+stranger entering foreign territory to be treated by its owner without hostility"; so long as he behaves
+peaceably he "must not be treated as an enemy"; "It is not a right to be treated as a guest to which the
+stranger can lay claim", only a right of visit. Keyed by no unit.
+    https://www.gutenberg.org/cache/epub/50922/pg50922.txt
+
+F35. The Sassen talks are dated "the late 1950s" in this unit, never 1955 (Arendt's own date) and never a
+single year: Wikipedia (Adolf Eichmann) has Eichmann "extensively interviewed for four months beginning in
+late 1956" by Willem Sassen; Wikipedia (Willem Sassen) and Grokipedia say 1957. Stangneth's book is "based
+largely on the Sassen interviews and Eichmann's notes made while in exile" (Wikipedia, Adolf Eichmann);
+Grokipedia: her analysis draws on "Eichmann's post-war writings and the 1957 Sassen interviews".
+    https://en.wikipedia.org/wiki/Adolf_Eichmann ; https://en.wikipedia.org/wiki/Willem_Sassen ;
+    https://grokipedia.com/page/Adolf_Eichmann
+
+F36. Dieter Wisliceny, one of Eichmann's deputies in Referat IV B4, testified before the International Military
+Tribunal at Nuremberg on 3 January 1946; his testimony "would later prove important in the successful
+prosecution of Eichmann" (Wikipedia, Dieter Wisliceny). Wikipedia (Adolf Eichmann) adds that he "testified
+at Nuremberg that Eichmann told him he would 'leap laughing into the grave because the feeling that he had
+five million people on his conscience would be for him a source of extraordinary satisfaction'".
+Grokipedia: his affidavits and earlier testimony "were read into evidence" at the Jerusalem trial. (A wrong
+choice of the Stangneth question: evidence from before the capture, but not hers chiefly.)
+    https://en.wikipedia.org/wiki/Dieter_Wisliceny ; https://en.wikipedia.org/wiki/Adolf_Eichmann ;
+    https://grokipedia.com/page/Adolf_Eichmann
+
+F37. QUOTATION. The rest of Popper's paradox note (vol. 1, note 4 to ch. 7; continues F21): "We should
+therefore claim, in the name of tolerance, the right not to tolerate the intolerant. We should claim that
+any movement preaching intolerance places itself outside the law, and we should consider incitement to
+intolerance and persecution as criminal" (Wikipedia, citing the Princeton one-volume edition, p. 581; the
+fact-check read the same words in the Internet Archive text of vol. 1). So the note has two parts: suppressing
+the UTTERANCE of intolerant philosophies "would certainly be most unwise" while argument and public opinion
+keep them in check (F21), and movements PREACHING intolerance are put outside the law. No wrong choice may be
+worded so that the second part makes it right.
+    https://en.wikipedia.org/wiki/Paradox_of_tolerance ;
+    https://dn720708.ca.archive.org/0/items/in.ernet.dli.2015.187315/2015.187315.The-Open-Society-And-Its-Enemiesvol-1_djvu.txt
+
+F38. QUOTATION. Thomas Hobbes, Leviathan (1651), ch. 18, the sixth right of the sovereign: "it is annexed to
+the Soveraignty, to be Judge of what Opinions and Doctrines are averse, and what conducing to Peace; and
+consequently, on what occasions, how farre, and what, men are to be trusted withall, in speaking to
+Multitudes of people; and who shall examine the Doctrines of all bookes before they be published." In plain
+words: the ruler judges which teachings may be spread, and books are examined before they are printed. (A
+wrong choice of the paradox question; toleration-and-religious-freedom keys a different idea, the young
+Locke's ruler fixing the forms of worship.)
+    https://www.gutenberg.org/cache/epub/3207/pg3207.txt
+
+F39. QUOTATIONS. Havel, "The Power of the Powerless" (tr. Paul Wilson), on the slogan's hidden truth: if the
+greengrocer had been told to display "I am afraid and therefore unquestioningly obedient," he "would not be
+nearly as indifferent to its semantics, even though the statement would reflect the truth. The greengrocer
+would be embarrassed and ashamed to put such an unequivocal statement of his own degradation in the shop
+window". The slogan "helps the greengrocer to conceal from himself the low foundations of his obedience, at
+the same time concealing the low foundations of power. It hides them behind the facade of something high.
+And that something is ideology." Havel's usual phrase for the alternative is "living within the truth".
+The essay does not mention Švejk.
+    https://hac.bard.edu/amor-mundi/the-power-of-the-powerless-vaclav-havel-2011-12-23
+
+F40. QUOTATION (a wrong choice of the greengrocer question). George Orwell, Nineteen Eighty-Four (1949), Part
+One, ch. 3, on doublethink: "To know and not to know, to be conscious of complete truthfulness while telling
+carefully constructed lies, to hold simultaneously two opinions which cancelled out, knowing them to be
+contradictory and believing in both of them". In plain words: to believe a thing and disbelieve it at once.
+Havel's greengrocer is the opposite case: "Individuals need not believe all these mystifications, but they
+must behave as though they did" (F31).
+    https://gutenberg.net.au/ebooks01/0100021h.html
+
+F41. Švejk (a wrong choice of the greengrocer question). Jaroslav Hašek's novel The Good Soldier Švejk
+(1921-23, unfinished at his death on 3 January 1923): Švejk shows "such enthusiasm about faithfully serving
+the Austrian Emperor in battle" that officials cannot tell whether he is "merely an imbecile or is craftily
+undermining the war effort"; his "seeming idiocy and suspected subversion" gave Czech the verb švejkovat
+("to švejk") (Wikipedia). In plain words: mockery of authority by serving it with too much zeal.
+    https://en.wikipedia.org/wiki/The_Good_Soldier_%C5%A0vejk

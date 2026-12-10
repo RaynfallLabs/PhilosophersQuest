@@ -149,3 +149,50 @@ F37. Thinkers in the "A is A" question. Plato (born about 428/427 BC in Athens, 
 - "The question isn't who is going to let me..." is a later compression of a Fountainhead exchange, not Rand's sentence (F12).
 - Her phrase "an end in himself, not the means to the ends of others" echoes Kant's Formula of Humanity, though she called Kant the most evil man in history (F21, F23); never a key here.
 - Nozick's minimal state is close to Rand's limited government: never a wrong choice against her (lane note).
+
+## Added in the revision (2026-12-09; WebFetch only)
+
+F39. The Oath's two printings (fact-check, 2026-12-08, read in the novel's own text, the DLI scan of Atlas
+Shrugged, pp. 670-671). In Part Three, ch. 1, "Atlantis", it is cut in capitals in the granite over the steel
+door of the small stone powerhouse in the valley that holds Galt's motor, WITHOUT dashes: "I SWEAR BY MY LIFE
+AND MY LOVE OF IT THAT I WILL NEVER LIVE FOR THE SAKE OF ANOTHER MAN, NOR ASK ANOTHER MAN TO LIVE FOR MINE."
+Galt tells Dagny it is "the oath that was taken by every person in this valley". In his radio speech (Part
+Three, ch. 7, p. 1069) it is printed WITH dashes (F16). The question quotes the inscription's undashed form.
+    https://dn710606.ca.archive.org/0/items/in.ernet.dli.2015.458873/2015.458873.Atlas-Shrugged_djvu.txt ;
+    https://en.wikiquote.org/wiki/Atlas_Shrugged
+
+F40. Alexander Herzen, Who Is to Blame? (Кто виноват?), a novel "first published in the journal
+Otechestvennye Zapiski (1845-1846)" and in book form in 1847; "the first purely 'social' novel in Russian
+literature" (Wikipedia). With Chernyshevsky's What Is to Be Done? (F36) one of the two famous questions of
+nineteenth-century Russian radical writing. (A wrong choice of the first-line question.)
+    https://en.wikipedia.org/wiki/Who_Is_to_Blame%3F
+
+F41. "Who, whom?" (Russian kto kogo?): "a Bolshevik slogan that Vladimir Lenin formulated in 1921", from his
+speech of 17 October 1921, "The whole question is: who will overtake whom?"; it came to name the class
+struggle in which one side must master the other; Stalin cited "Lenin's formula" in 1929 (Wikipedia). (A
+wrong choice of the first-line question.)
+    https://en.wikipedia.org/wiki/Who,_whom%3F
+
+F42. Yang Zhu (c. 440-360 BC, China), as Mencius reports him, Mencius 7A26 (Legge): "The principle of the
+philosopher Yang was 'Each one for himself.' Though he might have benefited the whole kingdom by plucking out
+a single hair, he would not have done it." (mozi-and-han-feizi F21; confucius-teachings F31.) Keyed by no
+unit; used elsewhere only as a wrong choice. (A wrong choice of the Virtue of Selfishness question: an egoism
+Rand's "neither... nor" is not; she held that helping others is proper when it is no sacrifice.)
+    https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter13
+
+F43. Heraclitus's "all things flow" is a REPORT, not a fragment: Plato, Cratylus 402a, "Heraclitus, I believe,
+says that all things pass and nothing stays"; the SEP thinks it a misreading of the river fragment (B12). So
+the context says "Heraclitus, as Plato reports him, that all things flow". (Fact-check, 2026-12-08.)
+    https://plato.stanford.edu/entries/heraclitus/
+
+F44. QUOTATION (a wrong choice of the capitalism question). Jeremy Bentham, A Fragment on Government (1776),
+Preface: "it is the greatest happiness of the greatest number that is the measure of right and wrong"
+(kant-bentham-and-mill F15, which keys the line: the ONE keyed-elsewhere choice in that question).
+    https://grokipedia.com/page/Jeremy_Bentham ; https://plato.stanford.edu/entries/bentham/ (via kant-bentham-and-mill F15)
+
+F45. QUOTATIONS (a wrong choice of the capitalism question). Aristotle, Politics II.5, against the common
+property of Plato's Republic (tr. William Ellis, Gutenberg #6762): "it is very pleasing to us to oblige and
+assist our friends and companions"; "liberality consists in imparting to others what is our own"; "It is
+evident then that it is best to have property private, but to make the use of it common". In plain words:
+private property is good because it lets a man be generous to his friends. Keyed by no unit.
+    https://www.gutenberg.org/cache/epub/6762/pg6762.txt
