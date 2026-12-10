@@ -1,0 +1,13 @@
+{
+ "unit": "david-hume",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "'Reason cannot even promise a sunrise.' and 'Nor can experience prove it.' state Hume's conclusion on induction in the bank's own voice, ahead of the attribution. This is the pattern earlier tiers fixed with 'he argued'.",
+   "fix": "Replace 'Reason cannot even promise a sunrise.' with 'Reason, Hume argued, cannot even promise a sunrise.', and replace 'Nor can experience prove it.' with 'Nor, he argued, can experience prove it.'"
+  }
+ ]
+}

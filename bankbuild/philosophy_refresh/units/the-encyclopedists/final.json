@@ -151,7 +151,7 @@
    "tier": 4,
    "topic": "the-encyclopedists",
    "strand": "how",
-   "question": "'Men will never be free until the last king is strangled with the entrails of the last priest' is often pinned on Denis Diderot. A poem he wrote in 1772 does speak of a man whose hands 'would plait the priest's entrails, for want of a rope, to strangle kings.' But the image is older: an unlearned man once wished that the great and the nobles be 'hanged, and strangled with the guts of the priests.' Who first wrote that wish down?",
+   "question": "'Men will never be free until the last king is strangled with the entrails of the last priest' is often pinned on Denis Diderot, and a poem he wrote in 1772 does echo that image. But the image is older: an unlearned man once wished that the great and the nobles be 'hanged, and strangled with the guts of the priests.' Who first wrote that wish down?",
    "answer": "Jean Meslier",
    "choices": [
     "Voltaire",
@@ -234,5 +234,13 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [],
+ "lead_edits": [
+  {
+   "hash": "2eb4234bc8",
+   "field": "question",
+   "what": "Tone audit r1 (low): the entrails image given twice, not three times.",
+   "old_hash": "e9f322cfc2"
+  }
+ ]
 }

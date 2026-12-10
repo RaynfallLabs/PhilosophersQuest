@@ -1,0 +1,13 @@
+{
+ "unit": "paleys-watch-and-the-problem-of-evil",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "ecbd988c19",
+   "rule": 3,
+   "severity": "low",
+   "what": "Context: \"Keats wrote to his brother and sister-in-law that 'the misguided and superstitious' call the world 'a vale of tears'\". The quotation is accurate and attributed, but the fact needs only the phrase Hick took, not the poet's sneer at believers, in a unit framed for no smug sceptic voice.",
+   "fix": "Replace \"that 'the misguided and superstitious' call the world 'a vale of tears', and bade them call it instead 'The vale of Soul-making';\" with \"that the world, often called 'a vale of tears', should rather be called 'The vale of Soul-making';\""
+  }
+ ]
+}

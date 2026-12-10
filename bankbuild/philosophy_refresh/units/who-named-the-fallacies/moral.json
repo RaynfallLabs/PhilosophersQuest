@@ -1,0 +1,13 @@
+{
+ "unit": "who-named-the-fallacies",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "low",
+   "what": "The card gives Bentham's 'wisdom of the cradle' attack on the plea from the wisdom of ancestors with no word of the other side, which the question's context does give (Burke). In a fallacies unit this can read as the bank ruling that respect for tradition is itself a fallacy.",
+   "fix": "Replace 'but of \"the cradle,\" the world's childhood.' with 'but of \"the cradle,\" the world's childhood. Edmund Burke had argued the other way: each man's own stock of reason is small, so he does better to draw on what nations have learned over the ages.'"
+  }
+ ]
+}

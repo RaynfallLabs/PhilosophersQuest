@@ -1,0 +1,27 @@
+{
+ "unit": "natural-rights-from-aquinas-to-the-declaration",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "The card's Locke paragraph shows only Locke's 'no' to selling oneself into slavery ('Could a man sell himself into slavery? Locke said no...'), in a unit that states Mason's slaveholding plainly. It leaves out that the same chapter allowed captives taken in a just war to be held as slaves, and that Locke invested in the slave-trading Royal African Company. The reader meets a Locke who simply opposed slavery: the honest record is missing where the unit reaches it.",
+   "fix": "Replace 'A right no one can hand over is called \"unalienable\".' with 'A right no one can hand over is called \"unalienable\". Yet Locke allowed that a captive taken in a just war might be held as a slave, and he once put money into the Royal African Company, which shipped enslaved Africans across the Atlantic.'"
+  },
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "The card (and question 9dcc0666d4) quotes Jefferson on slavery's harm and his trembling for his country, and the card calls Mason a slaveholder, yet nowhere says that Jefferson himself held people in slavery. The unit reaches Jefferson and slavery, so leaving this out flatters him.",
+   "fix": "Replace 'and trembled for his country, for \"God is just\".' with 'and trembled for his country, for \"God is just\". Yet Jefferson himself held more than six hundred people in slavery over his lifetime, men, women and children forced to work without pay.'"
+  },
+  {
+   "where": "card",
+   "rule": 2,
+   "severity": "low",
+   "what": "'In 1944 Franklin Roosevelt urged a positive right too, economic security for each person, since \"necessitous men\" are not free.' This is a fair steel-man, but in the STANCE unit it is the only sentence on positive rights, and it is left unanswered: the bank's line (moral_vision 3.9) never gets its attributed answer anywhere in the unit.",
+   "fix": "After that sentence add: 'Its critics, Robert Nozick among them, answered that a right to a good is a claim on things and work that belong to other people.'"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "unit": "burke-and-paine",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "low",
+   "what": "The card says 'Enemies called him an atheist, yet he declared, \"I believe in one God.\"' and that the book was meant to keep morality and true belief alive. It never says what The Age of Reason argued: a deist's attack on the churches and on the Bible as revelation. The believers who attacked it are left without their real reason, and the book reads as a defence of faith.",
+   "fix": "Replace 'he wrote Part One of The Age of Reason.' with 'he wrote Part One of The Age of Reason, a deist's case against the churches and against reading the Bible as God's revealed word.'"
+  }
+ ]
+}
