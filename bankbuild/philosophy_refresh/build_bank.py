@@ -46,18 +46,20 @@ def shipped_card_errors(contexts: dict) -> dict[str, list[str]]:
     the kept questions (packets in _cards/philosophy/, where the build left them)."""
     from bankbuild.cards.gate import check_card
     drop = drops()
-    out = {}
+    latest = {}          # a unit carded twice (a pilot, then again) keeps its last packet
     for pin in sorted((ROOT / '_cards' / 'philosophy').glob('b*_in.json')):
         if pin.name.endswith('_judge_in.json'):
             continue
         for t in (read_json(pin, {}) or {}).get('topics', []):
-            uid = t['topic']
-            if uid not in contexts or not any(q['hash'] in drop for q in t['questions']):
-                continue
-            pkt = dict(t, questions=[q for q in t['questions'] if q['hash'] not in drop])
-            errs = check_card(pkt, contexts[uid])
-            if errs:
-                out[uid] = errs
+            latest[t['topic']] = t
+    out = {}
+    for uid, t in latest.items():
+        if uid not in contexts or not any(q['hash'] in drop for q in t['questions']):
+            continue
+        pkt = dict(t, questions=[q for q in t['questions'] if q['hash'] not in drop])
+        errs = check_card(pkt, contexts[uid])
+        if errs:
+            out[uid] = errs
     return out
 
 

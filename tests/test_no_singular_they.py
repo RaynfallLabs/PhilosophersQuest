@@ -106,14 +106,6 @@ ALLOW: dict[tuple[str, str], str] = {
     (_Q + 'economics.json', 'Someone whose occupational output is ideas themselves'): 'themselves = ideas',
     (_Q + 'history.json', 'each food, one part of their'): 'their = the finches',
     (_Q + 'history.json', 'every author the American founders quoted in their'): 'their = the founders',
-    (_Q + 'philosophy.json', 'anyone thinks good to doubt their'): "their = 'things outside of us' (Kant, quoted)",
-    (_Q + 'philosophy.json', 'each fail on their'): 'their = the two giveaways',
-    (_Q + 'philosophy.json', 'each keep to their'): 'their = reason, drive and appetite',
-    (_Q + 'philosophy.json', 'each studied the claim on their'): 'their = many people',
-    (_Q + 'philosophy.json', 'every metal object off their'): 'their = the believers',
-    (_Q + 'philosophy.json', 'everyone, resist evidence that violates their'): 'their = scientists',
-    (_Q + 'philosophy.json', 'no one would choose for their'): "their = the goods (Plato, Republic 357c, quoted)",
-    (_Q + 'philosophy.json', 'someone else must apply their'): 'their = the lawmakers',
 }
 
 def _json_strings():
