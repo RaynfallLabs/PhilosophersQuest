@@ -1,0 +1,117 @@
+{
+ "unit": "kant-what-can-we-know",
+ "questions": {
+  "1a37e372e2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Kant appointed to the chair (logic and metaphysics) at Königsberg in 1770", "result": "ok", "source": "https://plato.stanford.edu/entries/kant/", "note": ""},
+    {"claim": "Published almost nothing for more than ten years (the silent decade, 1770-1781)", "result": "ok", "source": "https://plato.stanford.edu/entries/kant/", "note": "SEP: 'published nothing else of significance between 1770 and 1781'."},
+    {"claim": "1772 letter to his former student Marcus Herz asking how a representation that refers to an object without being affected by it can be possible (21 February 1772)", "result": "ok", "source": "https://plato.stanford.edu/entries/kant/", "note": ""},
+    {"claim": "May 1781 letter to Herz: the Critique of Pure Reason would come out 'Diese Ostermesse'; it holds the outcome of the inquiries begun from the sensible and intelligible world they disputed (AA 10:266, dated 1 May 1781)", "result": "ok", "source": "https://korpora.org/kant/aa10/266.html", "note": ""},
+    {"claim": "Kant was 57 in May 1781 (born 22 April 1724)", "result": "ok", "source": "https://plato.stanford.edu/entries/kant/", "note": ""},
+    {"claim": "Context: Herz was respondent at the defence of the 1770 inaugural dissertation", "result": "ok", "source": "https://en.wikipedia.org/wiki/Marcus_Herz", "note": ""},
+    {"claim": "Wrong choices and context dates: Groundwork 1785, Critique of Practical Reason 1788, Critique of the Power of Judgment 1790 (all after 1781)", "result": "ok", "source": "https://plato.stanford.edu/entries/kant/", "note": ""}
+   ]
+  },
+  "b84ffa42fa": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "A Göttingen review early in 1782 (Göttingische Gelehrte Anzeigen, 19 January 1782; Garve, shortened by Feder) took Kant's idealism for Berkeley's", "result": "ok", "source": "https://grokipedia.com/page/Critique_of_Pure_Reason", "note": "SEP (transcendental idealism): the review 'claims that Kantian transcendental idealism is just idealism of a familiar Berkeleyan or phenomenalist variety'."},
+    {"claim": "Prolegomena 1783, far shorter, to set out the Critique's plan more plainly and to answer the review", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/52821/pg52821-images.html", "note": "Introduction: 'the complaint is just, and I intend to remove it by the present Prolegomena'; the Appendix answers the Göttingen review by name."},
+    {"claim": "Key: things outside us exist, known only as they appear ('I grant by all means that there are bodies without us, that is, things which, though quite unknown to us as to what they are in themselves, we yet know by the representations...'; 'Can this be termed idealism? It is the very contrary.' §13 Remark II, Carus)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/52821/pg52821-images.html", "note": ""},
+    {"claim": "Wrong choice / context: Reid, things 'are what we perceive them to be' (EIP 6.5, 476)", "result": "ok", "source": "https://plato.stanford.edu/entries/reid/", "note": ""},
+    {"claim": "Wrong choice / context: Hume, no argument proves perceptions are caused by external objects; 'experience is, and must be entirely silent' (Enquiry 12.11-12)", "result": "ok", "source": "https://davidhume.org/texts/e/12", "note": ""},
+    {"claim": "Wrong choice / context: Pyrrhonists suspend judgement, each argument meeting an equal one (epoche, isostheneia)", "result": "ok", "source": "https://grokipedia.com/page/Pyrrhonism", "note": ""}
+   ]
+  },
+  "ffae351ab5": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Kant proposed that objects must conform to our knowledge, as Copernicus made the spectator revolve (B xvi-xvii, Kemp Smith)", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": "'Hitherto it has been assumed that all our knowledge must conform to objects'; 'if we suppose that objects must conform to our knowledge'; 'made the spectator to revolve and the stars to remain at rest'."},
+    {"claim": "Context: preface to the second edition, 1787", "result": "ok", "source": "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason", "note": ""},
+    {"claim": "'Copernican revolution' is the readers' label for Kant's analogy", "result": "ok", "source": "https://grokipedia.com/page/Critique_of_Pure_Reason", "note": ""},
+    {"claim": "Wrong choice: Locke's white paper written on by experience (Essay II.1.2)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/10615/pg10615-images.html", "note": ""},
+    {"claim": "Wrong choice: Descartes doubts every belief to rebuild from the foundation (Meditation I)", "result": "ok", "source": "https://en.wikisource.org/wiki/Meditations_on_First_Philosophy/Meditation_I", "note": ""},
+    {"claim": "Wrong choice: Leibniz's veins in marble against Locke's blank slate (New Essays, Preface)", "result": "ok", "source": "https://plato.stanford.edu/entries/rationalism-empiricism/", "note": ""}
+   ]
+  },
+  "b2963c97f3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: space and time are forms of our sensing ('Space is nothing but the form of all appearances of outer sense', A26/B42; 'Time is nothing but the form of inner sense', A33/B49-50, Kemp Smith)", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": ""},
+    {"claim": "Wrong choice: Newton, absolute space and time (Principia 1687, Scholium)", "result": "ok", "source": "https://grokipedia.com/page/Absolute_space_and_time", "note": ""},
+    {"claim": "Wrong choice / context: Leibniz to Clarke (1715-16), space 'an order of coexistences, as time is an order of successions' (Third Paper, para. 4); Clarke Newton's ally", "result": "ok", "source": "https://plato.stanford.edu/entries/leibniz-physics/", "note": ""},
+    {"claim": "Wrong choice / context: Locke, idea of space 'by our sight and touch' (II.13.2), duration from reflecting on 'the train of our own ideas' (II.14)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/10615/pg10615-images.html", "note": ""},
+    {"claim": "Stem: all four wrote between the 1680s and the 1780s (1687, 1689, 1715-16, 1781)", "result": "ok", "source": "https://plato.stanford.edu/entries/leibniz-physics/", "note": ""}
+   ]
+  },
+  "305908694f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Hume argued no one sees the necessary link between events; Kant made Hume's doubt about cause his problem", "result": "ok", "source": "https://plato.stanford.edu/entries/kant-hume-causality/", "note": ""},
+    {"claim": "Key: cause is a concept of the understanding (a category), not drawn from experience", "result": "ok", "source": "https://plato.stanford.edu/entries/kant-hume-causality/", "note": "SEP: causality is 'a central example of a category or pure concept of the understanding'."},
+    {"claim": "Context quotation B5 (Kemp Smith): the concept 'would be altogether lost if we attempted to derive it, as Hume has done, from a repeated association...' ", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": ""},
+    {"claim": "Context: Hume 'first interrupted my dogmatic slumber' (Prolegomena preface)", "result": "ok", "source": "https://plato.stanford.edu/entries/kant-hume-causality/", "note": "Kant credits 'the remembrance' (Carus: 'the suggestion') of Hume; 'Hume's doubt' is a fair paraphrase."},
+    {"claim": "Wrong choice: Reid's first principle of common sense, self-evident ('That whatever begins to exist, must have a cause which produced it', EIP 6.6, 497)", "result": "ok", "source": "https://plato.stanford.edu/entries/reid/", "note": "Fairly stated, and not Kant's: Kant held the causal principle needs a transcendental proof and said Reid, Oswald, Beattie and Priestley missed Hume's point (SEP, Kant and Hume on Causality)."},
+    {"claim": "Wrong choice: God the only true cause, created things only occasions (Malebranche's occasionalism)", "result": "ok", "source": "https://grokipedia.com/page/Nicolas_Malebranche", "note": ""},
+    {"claim": "Wrong choice: Locke, we get the ideas of cause and effect by observing things 'begin to exist' through 'the due application and operation of some other being' (Essay II.26.1)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/10615/pg10615-images.html", "note": ""}
+   ]
+  },
+  "a8eb0b5ae3": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Perpetual Peace 1795, the year of the Peace of Basel between Prussia and France (5 April 1795)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Peace_of_Basel", "note": ""},
+    {"claim": "Laid out like a treaty: preliminary articles, definitive articles, a secret article ('carefully thrown into the form of a treaty', Campbell Smith's introduction)", "result": "ok", "source": "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm", "note": ""},
+    {"claim": "Key and context: 'The civil constitution of each state shall be republican'; 'The law of nations shall be founded on a federation of free states'; citizens whose consent is required 'weigh the matter well' (Campbell Smith, 1903)", "result": "ok", "source": "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm", "note": ""},
+    {"claim": "Context: Kant's word Völkerbund (AA 8:354) later the German name of the League of Nations (founded 10 January 1920), an idea traced to Perpetual Peace", "result": "ok", "source": "https://en.wikipedia.org/wiki/League_of_Nations", "note": "korpora AA 8:354: 'Die wäre ein Völkerbund, der aber gleichwohl kein Völkerstaat sein müßte.'"},
+    {"claim": "Context: Kant tied universal monarchy to soulless despotism (First Supplement)", "result": "ok", "source": "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm", "note": "Text: states merged under a power that has 'gradually become a universal monarchy' ... 'soulless despotism ... at last sinks into anarchy'."},
+    {"claim": "Wrong choice / context: one monarch over all was Dante's hope in his Monarchia (about 1312)", "result": "uncertain", "source": "https://plato.stanford.edu/entries/dante/", "note": "The idea is right (SEP: 'the necessity of a single ruling power' for peace). The date is disputed: Wikipedia gives 1312-13 but notes 1308 to 1318; SEP says probably after 1314. Fix: 'in his Monarchia (early 1300s)'."},
+    {"claim": "Wrong choice / context: William Penn's council (1693), decisions enforced by the members' combined force", "result": "ok", "source": "https://grokipedia.com/page/William_Penn", "note": ""},
+    {"claim": "Wrong choice / context: balance of power invoked at the Treaty of Utrecht (1713)", "result": "ok", "source": "https://grokipedia.com/page/Balance_of_power_(international_relations)", "note": ""}
+   ]
+  },
+  "1884694bd3": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: the three questions at A805/B833 (Kemp Smith): 'All the interests of my reason, speculative as well as practical, combine in the three following questions: What can I know? What ought I to do? What may I hope?'", "result": "ok", "source": "https://ia801604.us.archive.org/22/items/immanuel-kant-critique-of-pure-reason-norman-kemp-smith-translation/immanuel-kant-critique-of-pure-reason-norman-kemp-smith-translation_djvu.txt", "note": "Context's 'merely speculative', 'purely practical', 'at once practical and theoretical' also verified."},
+    {"claim": "Wrong choice / context: the Logic (1800) adds 'Was ist der Mensch?', the first three relating to it ('weil sich die drei ersten Fragen auf die letzte beziehen', AA 9:25)", "result": "ok", "source": "https://korpora.org/kant/aa09/025.html", "note": ""},
+    {"claim": "Context: the Logic prepared at Kant's request by Jäsche", "result": "ok", "source": "https://korpora.org/kant/aa09/003.html", "note": "Jäsche's preface: 'seit mir Kant den Auftrag ertheilte'."},
+    {"claim": "Context: Jäsche was Kant's 'student'", "result": "uncertain", "source": "https://de.wikipedia.org/wiki/Gottlob_Benjamin_Jäsche", "note": "Jäsche (1762-1842) studied theology at Halle (1783-1786) and later lectured at Königsberg as a Privatdozent; German Wikipedia calls him 'Kant nahestehend', not Kant's student, and no source found here says he studied under Kant. Fix: 'prepared in 1800 at his request by Gottlob Benjamin Jäsche, a young lecturer at Königsberg' (or simply drop 'his student')."},
+    {"claim": "Wrong choice: 'What do I know?' was Montaigne's motto (Que sais-je?)", "result": "ok", "source": "https://grokipedia.com/page/Michel_de_Montaigne", "note": ""},
+    {"claim": "Wrong choice: 'What then is time?' Augustine, Confessions XI ('If no one asks me, I know: if I wish to explain it to one that asketh, I know not', Pusey)", "result": "ok", "source": "https://www.gutenberg.org/files/3296/3296-h/3296-h.htm", "note": ""}
+   ]
+  },
+  "ae494c52cb": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'Thoughts without content are empty, intuitions without concepts are blind.' (A51/B75, Kemp Smith)", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": ""},
+    {"claim": "Context: 'The understanding can intuit nothing, the senses can think nothing. Only through their union can knowledge arise.' (A51/B75)", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": ""},
+    {"claim": "Wrong choice: Locke, 'No man's knowledge here can go beyond his experience.' (Essay II.1.19)", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/10615/pg10615-images.html", "note": ""},
+    {"claim": "Wrong choice: Hume, 'all our ideas or more feeble perceptions are copies of our impressions or more lively ones' (Enquiry 2.5, SBN 19; 1748)", "result": "ok", "source": "https://davidhume.org/texts/e/2", "note": ""},
+    {"claim": "Wrong choice / context: Leibniz added 'except the intellect itself' to the old axiom (New Essays II.1.2, finished 1704, printed 1765)", "result": "ok", "source": "https://en.wikipedia.org/wiki/New_Essays_on_Human_Understanding", "note": "Latin: 'Nihil est in intellectu quod non fuerit in sensu, excipe: nisi ipse intellectus'. Wikipedia renders 'mind'; 'intellect' is the literal word."}
+   ]
+  },
+  "007f553010": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Second edition 1787 with a new preface", "result": "ok", "source": "https://plato.stanford.edu/entries/kant/", "note": ""},
+    {"claim": "Key: 'I have therefore found it necessary to deny knowledge, in order to make room for faith.' (B xxx, Kemp Smith); Guyer and Wood 'I had to deny knowledge in order to make room for faith'", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": "SEP quotes the Guyer-Wood wording at Bxxx and gives the same reading (God, freedom, immortality)."},
+    {"claim": "Wrong choice: Tertullian, 'What indeed has Athens to do with Jerusalem? What concord is there between the Academy and the Church?' (Prescription Against Heretics, ch. 7)", "result": "ok", "source": "https://www.newadvent.org/fathers/0311.htm", "note": ""},
+    {"claim": "Wrong choice: Bacon, 'a little philosophy inclineth man's mind to atheism; but depth in philosophy bringeth men's minds about to religion' (Of Atheism)", "result": "ok", "source": "https://www.gutenberg.org/files/575/575-h/575-h.htm", "note": ""},
+    {"claim": "Wrong choice: Locke, 'Reason must be our last judge and guide in everything.' (Essay IV.19.14, Of Enthusiasm)", "result": "ok", "source": "https://en.wikisource.org/wiki/An_Essay_Concerning_Human_Understanding/Book_IV/Chapter_XIX", "note": ""}
+   ]
+  },
+  "c5804bd3f0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Kemp Smith's translation, Macmillan 1929, renders Anschauung as 'intuition' from the first sentence of the Transcendental Aesthetic (the first part of the Doctrine of Elements) onward", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": ""},
+    {"claim": "Key / context: 'intuition is that through which it is in immediate relation to them'; 'Objects are given to us by means of sensibility, and it alone yields us intuitions' (A19/B33)", "result": "ok", "source": "https://archive.org/stream/immanuelkantscri032379mbp/immanuelkantscri032379mbp_djvu.txt", "note": "Key's 'a single thing' matches Kant's intuition as a singular representation (Logic §1, cited by Wikipedia's Kant article)."},
+    {"claim": "Context: Anschauung from anschauen, 'to look at'", "result": "ok", "source": "https://en.wiktionary.org/wiki/anschauen", "note": ""},
+    {"claim": "Wrong choice: everyday sense, a feeling reached without reasoning", "result": "ok", "source": "https://en.wiktionary.org/wiki/Anschauung", "note": ""},
+    {"claim": "Wrong choice / context: Descartes, intuition 'the clear and distinct conception of a pure and attentive mind' (Rules, Rule III)", "result": "ok", "source": "https://grokipedia.com/page/Rules_for_the_Direction_of_the_Mind", "note": ""},
+    {"claim": "Wrong choice / context: Spinoza, Ethics (1677) II.40 note 2, 'a third kind of knowledge, which we will call intuition', proceeding 'from an adequate idea of the absolute essence of certain attributes of God'", "result": "ok", "source": "https://www.gutenberg.org/files/3800/3800-h/3800-h.htm", "note": ""}
+   ]
+  }
+ },
+ "unit_notes": "10 checked: 8 ok, 2 uncertain, 0 error. a8eb0b5ae3: Dante's Monarchia is dated 'about 1312', but its date is disputed (Wikipedia 1312-13, with 1308 to 1318 proposed; SEP: probably after 1314); write 'early 1300s'. 1884694bd3: 'his student' Jäsche is not supported (he studied at Halle; German Wikipedia calls him close to Kant); drop 'his student' or say 'a young lecturer at Königsberg'. Note on 1a37e372e2: Grokipedia says the Critique came out in April 1781, but Kant's own letter of 1 May 1781 puts it as still to come at that Easter fair; the stem quotes the letter, so it is right. For the judge's suggested swaps: Aristotle's wax is verified (De Anima II.12, J. A. Smith: 'a piece of wax takes on the impress of a signet-ring without the iron or gold'); Hobbes's entire cause is verified (De Corpore II.9.3, Molesworth: 'the aggregate of all the accidents both of the agents how many soever they be, and of the patient, put together'); Tolstoy's What Then Must We Do? is 1886 (Wikipedia). Not checked: Chernyshevsky's and Lenin's What Is to Be Done? dates, Mill's 'sum total of the conditions', Berkeley's Principles s. 10."
+}
