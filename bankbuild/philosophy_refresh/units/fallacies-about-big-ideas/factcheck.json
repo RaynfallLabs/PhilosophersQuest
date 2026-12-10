@@ -1,0 +1,362 @@
+{
+ "unit": "fallacies-about-big-ideas",
+ "questions": {
+  "c59f9f7313": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: G. E. Moore, in Principia Ethica, held 'good' a simple notion like 'yellow' and named the 'naturalistic fallacy'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/53430/pg53430-images.html",
+     "note": "§7: \"'good' is a simple notion, just as 'yellow' is a simple notion\"; §10: \"This view I propose to call the 'naturalistic fallacy'\"."
+    },
+    {
+     "claim": "Context quote (§10): 'far too many philosophers have thought that when they named those other properties they were actually defining good'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/53430/pg53430-images.html",
+     "note": "Verbatim in §10 (sentence opens 'But far too many...')."
+    },
+    {
+     "claim": "Moore 1873-1958; Principia Ethica published at Cambridge (Cambridge University Press) in 1903; Moore then a Trinity prize fellow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/G._E._Moore",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Russell and Whitehead: they wrote Principia Mathematica (1910-1913), not Principia Ethica",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Principia_Mathematica",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Wittgenstein: came to Cambridge only in 1911",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ludwig_Wittgenstein",
+     "note": "Arrived October 1911 to study with Russell."
+    },
+    {
+     "claim": "Context: the name is now often used for the appeal to nature, not Moore's sense",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naturalistic_fallacy",
+     "note": "'Some people use the phrase, naturalistic fallacy or appeal to nature, in a different sense.'"
+    }
+   ]
+  },
+  "800c26e067": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem quote (§13): 'it may be always asked, with significance, of the complex so defined, whether it is itself good.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/53430/pg53430-images.html",
+     "note": "Verbatim, §13 (1). Moore's own worked example there is 'what we desire to desire', not 'pleasant', but the stem's 'such as pleasant' is an illustration of 'whatever definition be offered' and §11/§13(2) do use pleasure."
+    },
+    {
+     "claim": "Key: 'good' names something other than pleasure or any such property",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/moore-moral/",
+     "note": "SEP: Moore concluded goodness is 'non-natural', distinct from any of the natural properties studied by science."
+    },
+    {
+     "claim": "Wrong choice: Hume's is-ought is not what Moore took the test to show",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Naturalistic_fallacy",
+     "note": "Moore's point concerns the meaning (indefinability) of 'good', not an inference step."
+    },
+    {
+     "claim": "Wrong choice: 'a pleasant thing cannot also be good' is not Moore's view",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/53430/pg53430-images.html",
+     "note": "§12 orange/yellow: a thing may be both without the words meaning the same."
+    },
+    {
+     "claim": "Context quote (§13): 'the mere fact that we understand very well what is meant by doubting it, shews clearly that we have two different notions before our minds'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/53430/pg53430-images.html",
+     "note": "Verbatim (mid-sentence, after 'and')."
+    },
+    {
+     "claim": "Context quote (§40): Mill 'has made as naïve and artless a use of the naturalistic fallacy as anybody could desire'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/53430/pg53430-images.html",
+     "note": "Verbatim, ch. III §40."
+    },
+    {
+     "claim": "Context: 'the claim that what people desire is desirable is John Stuart Mill's'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+     "note": "Mill never claimed that whatever people desire is thereby desirable. Utilitarianism ch. IV says desire is the EVIDENCE: 'the sole evidence it is possible to produce that anything is desirable, is that people do actually desire it.' The equation is Moore's reading of Mill (§40: 'you can only find out what is desirable by seeking to find out what is actually desired'), and Mill's defenders dispute it. Fix the context: 'and the step from what people desire to what is desirable comes from John Stuart Mill, who wrote that \"the sole evidence it is possible to produce that anything is desirable, is that people do actually desire it\"; Moore called that \"as naïve and artless a use of the naturalistic fallacy as anybody could desire.\"' (The wrong choice itself may stay; it is unattributed and clearly not what Moore's test showed.)"
+    }
+   ]
+  },
+  "65a04b5c02": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the water/H2O reply shows two words may differ in meaning yet name the same thing",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/moore-moral/",
+     "note": "SEP: the reply 'concedes that the open-question argument shows that the concept \"good\" is distinct from any natural concept' but denies the property is distinct."
+    },
+    {
+     "claim": "Context: reply made from the 1970s on",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/moore-moral/",
+     "note": "'introduced in the 1970s and very influential since then' (Harman 1977, Brink 1989, Sturgeon 2003)."
+    },
+    {
+     "claim": "Context: Frankena, 1939, argued the test assumes what it sets out to prove",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/moore-moral/",
+     "note": "Frankena, 'The Naturalistic Fallacy', Mind 48 (1939): the argument begs the question against naturalism."
+    },
+    {
+     "claim": "Stem: many later philosophers doubted it is a fallacy at all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naturalistic_fallacy",
+     "note": "Frankena: 'neither limited to naturalistic properties nor necessarily a fallacy'; Bernard Williams: 'spectacular misnomer'."
+    },
+    {
+     "claim": "Wrong choices: 'natural words definable, good not' (Moore's side), 'a correct definition leaves no sensible doubt' (Moore's assumption), 'only observable questions have meaning' (logical positivists)",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/moore-moral/",
+     "note": "None is what the critics took the water case to show."
+    }
+   ]
+  },
+  "a38f785e97": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: being natural and being good are separate matters (the appeal to nature fails)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naturalistic_fallacy",
+     "note": "Standard account; Grokipedia Appeal_to_nature: judged good for being natural 'without providing independent evidence'."
+    },
+    {
+     "claim": "Hemlock is a wild plant whose poison killed Socrates",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Conium_maculatum",
+     "note": "Native to Europe; Socrates executed 399 BC with a hemlock infusion (Plato's Phaedo does not name the plant; the identification is the standard one, and the cited study calls it 'a likely case of poison hemlock'). Acceptable as stated."
+    },
+    {
+     "claim": "Snake venom is natural; eyeglasses a human invention that helps failing eyes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Snake_venom",
+     "note": "Glasses: invented in Italy c. 1286, for presbyopia (Grokipedia Glasses)."
+    },
+    {
+     "claim": "Context: 'Only the dose makes a thing not a poison' is Paracelsus's saying",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paracelsus",
+     "note": "'All things are poison, and nothing is without poison; only the dose makes a thing not a poison' (Sieben Defensiones, c. 1538)."
+    },
+    {
+     "claim": "Context: 'there is nothing either good or bad but thinking makes it so' is Hamlet's line",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/1524/pg1524-images.html",
+     "note": "Hamlet II.ii, to Rosencrantz, verbatim."
+    },
+    {
+     "claim": "Wrong choices (made things safer; dose alone decides; nothing good or bad in itself) are not what the cases teach",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naturalistic_fallacy",
+     "note": ""
+    }
+   ]
+  },
+  "fd002c16fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quote: 'In sober truth, nearly all the things which men are hanged or imprisoned for doing to one another, are nature's every day performances.'",
+     "result": "ok",
+     "source": "https://archive.org/stream/threeessaysonrel00mill_0/threeessaysonrel00mill_0_djvu.txt",
+     "note": "Verbatim (comma before 'are', 'every day' two words), essay 'Nature' in Three Essays on Religion."
+    },
+    {
+     "claim": "'Nature' published in 1874, the year after Mill's death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Essays_on_Religion",
+     "note": "Three Essays on Religion, 1874, introductory notice by Helen Taylor; Mill died 7 May 1873. 'Nature' was written 1850-1858 (not stated in the question; fine)."
+    },
+    {
+     "claim": "Context quotes: 'unmeaning'; 'irrational and immoral'; 'Killing, the most criminal act recognized by human laws, Nature does once to every being that lives'",
+     "result": "ok",
+     "source": "https://archive.org/stream/threeessaysonrel00mill_0/threeessaysonrel00mill_0_djvu.txt",
+     "note": "Verbatim. 'In the first of these senses, the doctrine that man ought to follow nature is unmeaning; since man has no power to do anything else than follow nature'; 'equally irrational and immoral'."
+    },
+    {
+     "claim": "Key: nature is no model for how people ought to treat one another; Mill neither pleaded for lighter punishment nor excused crime",
+     "result": "ok",
+     "source": "https://archive.org/stream/threeessaysonrel00mill_0/threeessaysonrel00mill_0_djvu.txt",
+     "note": "The essay's argument: whoever imitated nature's course would be thought among the 'wickedest of men'."
+    }
+   ]
+  },
+  "1431e49d5e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kekulé said in an 1890 speech that the benzene ring came to him in a reverie of a snake seizing its own tail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9",
+     "note": "'reverie or day-dream of a snake seizing its own tail', 1890 speech to the German Chemical Society (the Benzolfest). Told as his claim, which is right: some historians think it 'a mere invention rather than a recollection'."
+    },
+    {
+     "claim": "Kekulé a German chemist; ring published 1865",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9",
+     "note": "Born Darmstadt; January 1865, Bulletin de la Société Chimique de Paris."
+    },
+    {
+     "claim": "Context: one form when one hydrogen is replaced, three forms when two are",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9",
+     "note": "Monoderivatives: 'only one isomer was ever found'; diderivatives: 'three isomers were always observed'. Wording suggestion only: 'a single form of benzene' should read 'a single form of the new compound' (it is the derivative, e.g. chlorobenzene, that has one form)."
+    },
+    {
+     "claim": "Key: an idea is tested by its evidence, not its origin; genetic fallacy discredits or supports by origin",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "IEP: 'attempts to discredit or support a claim or an argument because of its origin (genesis)'."
+    },
+    {
+     "claim": "Context: name 'usually traced to' Cohen and Nagel's 1934 textbook",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Genetic_fallacy",
+     "note": "Wikipedia (citing the Oxford Companion, 1995): 'asserted that the term originated in' Cohen and Nagel, Logic and Scientific Method (1934); Adler used the term in a 1926 review, so the hedge 'usually traced' is needed and present."
+    }
+   ]
+  },
+  "68cb8b9daa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "cum hoc ergo propter hoc = 'with this, therefore because of this'",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "IEP verbatim."
+    },
+    {
+     "claim": "Key: rain is the common cause of crashes and wiper use; context quote 'it's the rain that's the common cause of both'",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "IEP 'Common Cause' entry gives this very example, verbatim."
+    },
+    {
+     "claim": "Context: post hoc = 'after this', order in time; a correlation may be a third cause, reverse causation or chance",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation",
+     "note": ""
+    }
+   ]
+  },
+  "dfb7ebf69d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Nicholas Shackel named the motte and bailey in 2005",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motte-and-bailey_fallacy",
+     "note": "'The Vacuity of Postmodernist Methodology', Metaphilosophy (2005); his blog post (5 Sept 2014) confirms he named it in that paper."
+    },
+    {
+     "claim": "Key: 'A medieval castle, a stone tower on a mound above open land'",
+     "result": "error",
+     "source": "https://blog.practicalethics.ox.ac.uk/2014/09/motte-and-bailey-doctrines/",
+     "note": "The castle is right, but the bailey was not open land: Shackel says the pleasantly habitable land 'in turn is encompassed by some sort of a barrier such as a ditch', and Grokipedia (Motte-and-bailey_castle) calls the bailey an 'enclosed courtyard' ringed by a palisade and ditch. Fix the key: 'A medieval castle, a stone tower on a mound above a fenced yard' (or 'above a walled yard of houses')."
+    },
+    {
+     "claim": "Context quotes: 'dark and dank', 'not a habitation of choice', 'pleasantly habitable land'",
+     "result": "ok",
+     "source": "https://blog.practicalethics.ox.ac.uk/2014/09/motte-and-bailey-doctrines/",
+     "note": "Verbatim, Shackel, Practical Ethics blog, 5 September 2014."
+    },
+    {
+     "claim": "Context: people lived in the bailey and fled to the motte when attacked",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Motte-and-bailey_castle",
+     "note": "Bailey held the hall, kitchens, stables; retreat to the motte when attacked; Shackel: 'one retreats to the ... defensible ... Motte'."
+    },
+    {
+     "claim": "Context/wrong choice: the smoked fish gave the red herring its name",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_herring",
+     "note": "Cured, smoked herring; Cobbett (14 Feb 1807) dragged one across a path to divert hounds, the earliest figurative use."
+    },
+    {
+     "claim": "Context/wrong choice: the Old Bailey takes its name from a London street",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Old_Bailey",
+     "note": "'universally known as the Old Bailey after the street on which it stands'."
+    },
+    {
+     "claim": "Wrong choice: feigned retreat is a real tactic, not the source of the name",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Feigned_retreat",
+     "note": ""
+    }
+   ]
+  },
+  "9f03099719": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Context quote: Shackel, 'offering the arguments for doctrines in the Motte as if they were arguments for the doctrines in the Bailey'",
+     "result": "ok",
+     "source": "https://blog.practicalethics.ox.ac.uk/2014/09/motte-and-bailey-doctrines/",
+     "note": "Verbatim (2014 blog; sentence opens 'The basic fallacy that is available is...')."
+    },
+    {
+     "claim": "Key: holding the modest claim does nothing to support the bold one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motte-and-bailey_fallacy",
+     "note": "Retreat to the modest position when challenged, claiming it was all that was meant."
+    },
+    {
+     "claim": "Wrong choices: 'bold claim must be false' (the fallacy fallacy), red herring, 'modest claim too plain'",
+     "result": "ok",
+     "source": "https://iep.utm.edu/fallacy/",
+     "note": "None is why the move fails; the red herring is the one choice keyed elsewhere (how-bad-arguments-work)."
+    }
+   ]
+  },
+  "f0aa393fbb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem quote, Stratagem XXXVII: 'and then claim that you have thus refuted his whole position.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/10731/pg10731-images.html",
+     "note": "Verbatim in T. Bailey Saunders's translation."
+    },
+    {
+     "claim": "Context quotes: 'Should your opponent be in the right, but, luckily for your contention, choose a faulty proof'; 'this is the way in which bad advocates lose a good case'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/10731/pg10731-images.html",
+     "note": "Both verbatim in XXXVII. Note only: Saunders titled his version 'The Art of Controversy'; the stem's 'The Art of Being Right' is the usual English title of the same work (Die Kunst, Recht zu behalten), so both are correct. A context could add '(which Saunders called The Art of Controversy)'."
+    },
+    {
+     "claim": "Key: refuting the proof leaves the position unproved, not disproved",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Argument_from_fallacy",
+     "note": "Argument from fallacy: inferring that a conclusion is false because its argument is fallacious."
+    },
+    {
+     "claim": "Context: also called the argument from fallacy, argumentum ad logicam; 'fallacy fallacy'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Argument_from_fallacy",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (position false; no sound proof can exist; bad faith) are truly wrong",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/10731/pg10731-images.html",
+     "note": "Schopenhauer's premise is that the opponent is in the right; nothing about bad faith or the absence of a sound proof follows."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 checked: 8 ok, 2 errors (800c26e067 context overstates Mill; dfb7ebf69d key says the bailey was 'open land'). The judge already flagged the Mill wording (low) and dropped 65a04b5c02 for craft; its facts check out. Every quotation was matched to its primary text: Moore 1903 (Gutenberg 53430, 1922 reprint of the 1903 CUP text), Mill 'Nature' (archive.org, Holt printing of Three Essays), Mill Utilitarianism (Gutenberg 11224), Shackel 2014 blog, Schopenhauer tr. Saunders (Gutenberg 10731), Hamlet (Gutenberg 1524). Not read directly: Shackel's 2005 paper itself (paywalled; the 2005 date and venue rest on Wikipedia, Grokipedia and Shackel's own 2014 post) and Cohen and Nagel's 1934 text (the question only says 'usually traced to', which Wikipedia/Oxford Companion support)."
+}
