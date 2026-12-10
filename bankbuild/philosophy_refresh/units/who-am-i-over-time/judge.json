@@ -1,0 +1,96 @@
+{
+ "unit": "who-am-i-over-time",
+ "questions": {
+  "639a16af51": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice that splits 'man' from 'person'; the other three treat man and person together or invent a new person. With the stem stressing that the soul carries 'the consciousness of the prince's past life', a test-wise student who has never read Locke picks the one subtle, split answer.",
+     "fix": "Add the mirror split so the distinction is not unique to the key: replace 'A new person, who is neither the prince nor the cobbler' with 'The same man as the prince, but not the same person' (the commonest student mix-up of which word Locke tied to the body)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem asks who 'the man who then woke in the cobbler's body' would be, using 'man' in the everyday sense, while the key uses Locke's technical 'man' ('not the same man'); a 9th grader meets 'the man ... is not the same man'.",
+     "fix": "End the stem: 'Who did Locke say would then wake in the cobbler's body?'"
+    }
+   ]
+  },
+  "def5db7092": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The name-key is earned (Locke's memory line is the core of his account and Butler is its classic critic), but Butler's quoted sentence ('presupposes, and therefore cannot constitute') is hard 9th-grade reading and is not needed to answer.",
+     "fix": "Optionally put Butler's point in plain words outside the quotation marks: 'Joseph Butler, later a bishop, objected that a man can remember only what he himself did, so memory cannot be what makes him the same person. He was answering the philosopher who had written ...'"
+    }
+   ]
+  },
+  "4954c6b8ea": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "medium",
+     "what": "Which edition the identity chapter entered (1694, at Molyneux's urging) is bibliography with no link, in the question, to what Locke thought: the friend's urging changes nothing in the theory the unit teaches. It is also a fact no 9th grader meets (SEP-level scholarship), so it fails grade fit too.",
+     "fix": "Replace with Locke's forensic person (F14), tied to the prince and cobbler: 'John Locke wrote that \"person\" is \"a forensic term, appropriating actions and their merit.\" Forensic means belonging to the law courts. What did Locke mean the word person settles?' Key: 'Who must answer for a deed, and be praised or punished for it'. Wrong choices from the sheet's rivals, e.g. 'Which body a man was born in and still lives in' / 'Which soul a man has, whatever he remembers' / 'Which bundle of perceptions passes through a mind'. Then retag 427d6178e8 (the Appendix confession) as 'how' to keep the strand mix."
+    }
+   ]
+  },
+  "b56dab3014": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A careful reader can follow the stem's own chain (remembers, remembers, has lost) to the key without knowing Reid; the key is the only choice that engages the three stages. Acceptable for a 'what was the case built to show' question at T5, but one decoy could also read the chain.",
+     "fix": "Swap 'A man should not be punished for a deed he no longer remembers' for a chain-reading that is not Reid's, e.g. the later memory-chain reply 'Overlapping memories link the general to the boy, so Locke's test still holds' (H. P. Grice, Personal Identity, 1941; source it before use). Never use Butler's point here (F17: Reid shares it)."
+    }
+   ]
+  },
+  "08eccaf7de": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "factoid",
+     "severity": "medium",
+     "what": "The life facts do not lead to the answer in the question. 'From 1764 at Glasgow, in the chair Adam Smith had left' is a bare fact with no link; the Aberdeen club is decoration, since the question is answerable as a pure ideas question with the first sentence deleted.",
+     "fix": "Tie the life to the thought and drop Adam Smith: 'Thomas Reid was a minister near Aberdeen when he read David Hume's Treatise; he wrote that until it appeared in 1739 he had never thought to question the received principles of the human understanding, and that Hume had built on Locke's principles \"a system of scepticism\" (Inquiry, 1764, dedication; F8). Answering Hume for the rest of his life, what did Reid say of each person's own identity, as far back as he remembers?' Same key."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Cross-unit (the lead's question): the key nearly copies kant-what-can-we-know 305908694f's wrong choice ('It rests on a first principle of common sense, self-evident and needing no proof'), which gives that Kant question two keyed-elsewhere ideas (flagged there). The two T4 Hume decoys (david-hume 528dae53cb, hume-the-fork d4042c2dee) each carry only this one keyed-elsewhere idea, so they are not a breach.",
+     "fix": "Keep this key; fix the clash in kant-what-can-we-know 305908694f (swap its occasionalism choice)."
+    }
+   ]
+  },
+  "2d10961550": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "427d6178e8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8e534a3157": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "22acbd67bb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Two ships numerically the same' is quoted without a gloss; a 9th grader may not see why it is absurd. (The question does not retell famous-greek-puzzles c412078747: that asks what the ship raised, this asks Hobbes's own settlement of his rebuilt-ship twist, so the one allowed variant advances the idea.)",
+     "fix": "Add a gloss after the quotation: '... which is absurd,' that is, one and the same ship in two places at once."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered: Locke's prince and cobbler and his memory line, Reid's officer and lasting self, Hume's bundle and labyrinth, Hobbes's rebuilt ship; neutral throughout (every view attributed, none marked wrong as philosophy). The Locke (def5db7092) and Hume (8e534a3157) name-keys are earned: each keys the thinker's canonical line on the self, not a T4 line. Low: Locke's memory account is printed in three sibling stems (639a16af51, 4954c6b8ea, b56dab3014), so in a run the Locke name-key can be read off another question. When and where: the unit's only lives question (08eccaf7de) needs the revision above to tie Reid's Scotland and his reading of Hume to his answer. Cross-unit: Reid's common sense keyed here is not a real clash for the two T4 Hume questions (one keyed-elsewhere choice each, the rest keyed nowhere), but it does give kant-what-can-we-know 305908694f a second keyed-elsewhere idea beside al-Ghazali's occasionalism; that one swap is in the Kant judge file. Nagasena's chariot and the Buddha's no-self are not keyed; b56dab3014's bundle choice echoes the-buddhas-teaching's no-self key but is that question's only such choice."
+}
