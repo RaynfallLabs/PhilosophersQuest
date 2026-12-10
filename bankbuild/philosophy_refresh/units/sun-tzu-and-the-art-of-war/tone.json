@@ -1,0 +1,13 @@
+{
+ "unit": "sun-tzu-and-the-art-of-war",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 2,
+   "severity": "low",
+   "what": "\"A general turns a crowd of giggling palace women into silent soldiers.\" The opening hook makes a light, cute transformation of a story whose turning point is the execution of two of the women, and \"giggling\" belittles them; the body of the card then tells the deaths plainly.",
+   "fix": "Card, first sentence only: \"A general is told to drill a king's palace women, and he will not let his orders be laughed at.\" The rest of the card, including the plain account of the two captains put to death, stays as it is."
+  }
+ ]
+}

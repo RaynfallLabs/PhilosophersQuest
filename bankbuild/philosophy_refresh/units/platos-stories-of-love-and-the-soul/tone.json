@@ -1,0 +1,13 @@
+{
+ "unit": "platos-stories-of-love-and-the-soul",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "5770210c13",
+   "rule": 4,
+   "severity": "medium",
+   "what": "\"The wise woman who taught Socrates said that a lover should climb as if on a ladder: from loving one person's body, to loving all fine bodies, then good souls ...\" For a 6th-grader, \"a lover\" who goes from \"loving one person's body\" to \"loving all fine bodies\" reads as erotic, though Diotima's ladder is about beauty and the card already words it safely (\"from the beauty of one body to beauty in every body\").",
+   "fix": "Stem change (key, choices, context and card unchanged). New stem: \"The wise woman who taught Socrates said that love should climb as if on a ladder: from admiring one fine body, to admiring all fine bodies, then good souls, then good laws and ways of life, and then knowledge. What did she say a person sees at the very top?\" The rungs still avoid the word beauty, so the key is not given away."
+  }
+ ]
+}

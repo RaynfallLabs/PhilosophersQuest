@@ -94,7 +94,7 @@
    "tier": 2,
    "topic": "platos-stories-of-love-and-the-soul",
    "strand": "ideas",
-   "question": "The wise woman who taught Socrates said that a lover should climb as if on a ladder: from loving one person's body, to loving all fine bodies, then good souls, then good laws and ways of life, and then knowledge. What did she say the lover sees at the very top?",
+   "question": "The wise woman who taught Socrates said that love should climb as if on a ladder: from admiring one fine body, to admiring all fine bodies, then good souls, then good laws and ways of life, and then knowledge. What did she say a person sees at the very top?",
    "answer": "Beauty itself, which never grows or fades",
    "choices": [
     "Beauty itself, which never grows or fades",
@@ -263,5 +263,13 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [],
+ "lead_edits": [
+  {
+   "hash": "f8898409b8",
+   "old_hash": "5770210c13",
+   "field": "question",
+   "what": "Tone audit rule 4 (medium): 'a lover ... loving one person's body' -> 'love should climb ... admiring one fine body'; key, choices, context unchanged."
+  }
+ ]
 }
