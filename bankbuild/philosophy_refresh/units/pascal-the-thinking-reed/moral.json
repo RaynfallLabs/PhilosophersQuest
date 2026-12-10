@@ -1,0 +1,27 @@
+{
+ "unit": "pascal-the-thinking-reed",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "\"mocking the moral teachers of the Jesuits, an order of Catholic priests, for their clever excuses for sin.\" Pascal's polemical charge against a living Catholic order is stated in the bank's own voice as fact, so the Jesuit casuists appear only as Pascal drew them.",
+   "fix": "Replace with \"mocking the moral teachers of the Jesuits, an order of Catholic priests, for what he saw as clever excuses for sin.\""
+  },
+  {
+   "where": "10a1931a28",
+   "rule": 4,
+   "severity": "medium",
+   "what": "Context: \"defended his Port-Royal friend Antoine Arnauld and mocked the Jesuit moralists' excuses for sin.\" Same issue: Pascal's charge is stated as the bank's fact.",
+   "fix": "Context only, stem unchanged: replace \"and mocked the Jesuit moralists' excuses for sin.\" with \"and mocked what he saw as the Jesuit moralists' excuses for sin.\""
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "\"Reason, Pascal granted, cannot settle whether God exists, yet no one may sit the game out: we must all bet, as on a coin toss.\" 'Pascal granted' covers only the first clause; the wager's premise then speaks in the bank's own 'we', in a unit the framing note keeps neutral.",
+   "fix": "Replace \"yet no one may sit the game out: we must all bet\" with \"yet no one, he held, may sit the game out: we must all bet\"."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "augustine-of-hippo",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 3,
+   "severity": "low",
+   "what": "\"Augustine of Hippo had stolen for fun, joined a strange religion and chased fame before he found his faith\": 'strange' is the bank's own label on the Manichees' faith.",
+   "fix": "Replace \"joined a strange religion and chased fame\" with \"joined a religion of light and darkness and chased fame\"."
+  },
+  {
+   "where": "card",
+   "rule": 3,
+   "severity": "low",
+   "what": "\"When scoffers asked what God was busy with before creating the world\": the bank's own voice labels the questioners (pagan and Manichee critics) as scoffers; the question stem rightly says they 'challenged' him.",
+   "fix": "Replace \"When scoffers asked\" with \"When critics asked\"."
+  }
+ ]
+}

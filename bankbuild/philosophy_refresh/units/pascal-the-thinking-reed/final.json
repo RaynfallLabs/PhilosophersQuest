@@ -183,7 +183,7 @@
     "They survive only as short sayings quoted in the books of later writers",
     "He asked that they be burned, but they were published against his wish"
    ],
-   "context": "Pascal had tied his notes into bundles but left no order for them; his sister Gilberte kept the papers, and the Port-Royal circle, with his nephew Étienne Périer among the editors, published them in 1670 as the Pensées, or \"Thoughts\". a copy of Lucretius's lost poem was found in a monastery in 1417; Heraclitus survives only in other writers' quotations; and Virgil, dying with his Aeneid unfinished, asked that it be burned, but the emperor Augustus had it published.",
+   "context": "Pascal had tied his notes into bundles but left no order for them; his sister Gilberte kept the papers, and the Port-Royal circle, with his nephew Étienne Périer among the editors, published them in 1670 as the Pensées, or \"Thoughts\". A copy of Lucretius's lost poem was found in a monastery in 1417; Heraclitus survives only in other writers' quotations; and Virgil, dying with his Aeneid unfinished, asked that it be burned, but the emperor Augustus had it published.",
    "facts": [
     "F7",
     "F10",
@@ -205,7 +205,7 @@
     "One of his Provincial Letters, against the Jesuits' moral teaching",
     "A letter to his sister on the meaning of their father's death"
    ],
-   "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651).",
+   "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked what he saw as the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651).",
    "facts": [
     "F9",
     "F8",
@@ -262,6 +262,16 @@
    "old_hash": "5e88c5fc7b",
    "field": "choices+context",
    "what": "re-checker's fail fixed: Lucretius's poem did not survive in a single copy (several medieval copies); 'the only copy' -> 'a copy', context reworded"
+  },
+  {
+   "hash": "10a1931a28",
+   "field": "context",
+   "what": "Moral audit r4 (medium): Pascal's charge attributed ('what he saw as')."
+  },
+  {
+   "hash": "5e88c5fc7b",
+   "field": "context",
+   "what": "Typo: capital after a full stop (tone audit note)."
   }
  ]
 }

@@ -1,0 +1,13 @@
+{
+ "unit": "augustine-of-hippo",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "dca2757c3b",
+   "rule": 1,
+   "severity": "low",
+   "what": "Context: \"...in Roman North Africa: people are made for God, and nothing less will ever satisfy them.\" After the colon the prayer's claim reads as the bank's own statement, in a bank neutral on God's existence.",
+   "fix": "Context only, stem unchanged: replace \": people are made for God, and nothing less will ever satisfy them.\" with \": people, he held, are made for God, and nothing less will ever satisfy them.\""
+  }
+ ]
+}

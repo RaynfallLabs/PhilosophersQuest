@@ -1,0 +1,20 @@
+{
+ "unit": "the-philosophers-of-the-caliphate",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "\"Such a man could feel no body, yet he would never doubt that he exists, so the self he knows is not his body.\" The floating man's conclusion, on the open mind-and-body question, reads as the bank's.",
+   "fix": "Replace \"so the self he knows is not his body.\" with \"so, Avicenna argued, the self he knows is not his body.\""
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "\"Even an endless chain of such things needs a cause outside the chain: the one Necessary Existent, whose very nature is to exist, God.\" A stand-alone sentence that states Avicenna's proof of God as fact.",
+   "fix": "Replace \"Even an endless chain of such things needs a cause outside the chain:\" with \"Even an endless chain of such things, he argued, needs a cause outside the chain:\""
+  }
+ ]
+}

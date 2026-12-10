@@ -1,0 +1,20 @@
+{
+ "unit": "boethius-and-the-consolation",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "\"True happiness is all goods gathered together, and every good is joined in God, the highest good itself, so happiness is found in God.\" A stand-alone sentence with no attribution, so Lady Philosophy's conclusion reads as the bank's.",
+   "fix": "Replace with \"True happiness, she concludes, is all goods gathered together, and every good is joined in God, the highest good itself, so happiness is found in God.\""
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "\"For God does not live through time one moment after another. He lives in eternity, which Boethius defined...\" The first sentence states, in the bank's voice, the very answer to foreknowledge and free will that the framing note keeps open.",
+   "fix": "Replace \"For God does not live through time one moment after another.\" with \"For God, Philosophy explains, does not live through time one moment after another.\""
+  }
+ ]
+}
