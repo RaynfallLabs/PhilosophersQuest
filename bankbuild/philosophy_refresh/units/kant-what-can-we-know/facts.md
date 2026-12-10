@@ -167,3 +167,5 @@ F37. QUOTATION. René Descartes, Meditations on First Philosophy (1641), Meditat
 
 F38. Corrections from the fact-check. (a) Jäsche: F27's "his student" is not supported. Jäsche's own preface to the Logic says he worked "seit mir Kant den Auftrag ertheilte" (since Kant gave me the commission, AA 9:3); Gottlob Benjamin Jäsche (1762-1842) studied theology at Halle and later lectured at Königsberg (German Wikipedia: "Kant nahestehend"). So the context says only that Jäsche prepared the Logic at Kant's request. (b) Dante's Monarchia: its date is disputed (Wikipedia: 1312-13, with 1308 to 1318 proposed; SEP: probably after 1314), so the context says "early 1300s", not "about 1312".
     https://korpora.org/kant/aa09/003.html ; https://de.wikipedia.org/wiki/Gottlob_Benjamin_Jäsche ; https://en.wikipedia.org/wiki/De_Monarchia ; https://plato.stanford.edu/entries/dante/
+
+LEAD (recheck, 2026-12-09): correction to F28. augustine-of-hippo 548b99a8f0 keys the sentence after "What then is time?" in Confessions XI.14, so the line is effectively keyed elsewhere; it is the one keyed-elsewhere choice of 9b1a4e9272.
