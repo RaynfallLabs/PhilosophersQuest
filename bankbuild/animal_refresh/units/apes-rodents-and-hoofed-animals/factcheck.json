@@ -1,0 +1,362 @@
+{
+ "unit": "apes-rodents-and-hoofed-animals",
+ "questions": {
+  "d994ed8036": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the chimpanzee is an ape (a great ape, not a monkey) and has no tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chimpanzee",
+     "note": "'a species of great ape in the family Hominidae'; 'lack of a tail'."
+    },
+    {
+     "claim": "Apes have no visible tail; most (not all) monkeys have one; gorilla and orangutan are apes",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/node/10372",
+     "note": "'You can see tails on most monkeys, but you will not see an externally visible tail on any apes.' Grokipedia Ape: tail 'present in most monkey species'. 'Most' correctly allows the Barbary macaque."
+    },
+    {
+     "claim": "Wrong choice: the baboon is a monkey (Old World monkey, with a tail)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baboon",
+     "note": "'Old World monkeys' of genus Papio, 'short, non-prehensile tails'."
+    },
+    {
+     "claim": "Wrong choice: the capuchin is a monkey (New World)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Capuchin_monkey",
+     "note": "New World monkeys of Central and South America, with tails."
+    },
+    {
+     "claim": "Wrong choice: the marmoset is a monkey (small New World monkey with a long tail)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marmoset",
+     "note": "'small New World monkeys'; tail 25-40 cm, non-prehensile."
+    }
+   ]
+  },
+  "c74f094300": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the gorilla is the largest living primate (apes and monkeys)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gorilla",
+     "note": "'the largest extant primates by mass'."
+    },
+    {
+     "claim": "Full-grown males can weigh more than 200 kg",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gorilla",
+     "note": "Adult males 135-227 kg; heaviest wild specimen 267 kg."
+    },
+    {
+     "claim": "Context: a big male stands up to about 1.8 m tall upright",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gorilla",
+     "note": "Adult males typically 1.65-1.8 m; tallest recorded 1.95 m. 'Up to about 1.8 m' is a fair typical figure."
+    },
+    {
+     "claim": "Wrong choice / context: a male orangutan weighs about 50-90 kg (far less than a gorilla)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orangutan",
+     "note": "Males 50-90 kg (Grokipedia morphology); Wikipedia gives an average of 75 kg."
+    },
+    {
+     "claim": "Wrong choice: the chimpanzee is much smaller (males about 40-60 kg)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chimpanzee",
+     "note": "Males 40-60 kg, up to about 70."
+    },
+    {
+     "claim": "Wrong choice / context: the mandrill, the biggest monkey, weighs about 35 kg",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mandrill",
+     "note": "'the world's largest monkey species'; males '35 kg or more' (morphology: up to 36 kg)."
+    }
+   ]
+  },
+  "543064328c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the orangutan is the largest tree-dwelling mammal",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/node/10372",
+     "note": "'orangutans are the world's largest arboreal, or tree-dwelling, mammals'. Grokipedia Orangutan: 'the largest living arboreal mammals'."
+    },
+    {
+     "claim": "It spends most of its life high in the rainforest (trees)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orangutan",
+     "note": "'The most arboreal of the great apes, orangutans spend most of their time in trees.'"
+    },
+    {
+     "claim": "Context: red-haired apes of Borneo and Sumatra",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orangutan",
+     "note": "Hair reddish-orange to maroon; endemic to the rainforests of Borneo and Sumatra."
+    },
+    {
+     "claim": "Wrong choice / context: gorillas are bigger but live mostly on the ground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gorilla",
+     "note": "'primarily terrestrial'; some tree use for foraging."
+    },
+    {
+     "claim": "Wrong choice: the chimpanzee is smaller than the orangutan and not the largest tree-dweller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chimpanzee",
+     "note": "Males 40-60 kg against orangutan males 50-90 kg; the 'largest arboreal' title is the orangutan's in every source."
+    },
+    {
+     "claim": "Wrong choice / context: gibbons are small apes that swing through the treetops",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gibbon",
+     "note": "'small, tailless apes'; 5-12 kg; brachiation through the canopy."
+    }
+   ]
+  },
+  "3ec1e78dea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a spider monkey can hang by its tail alone with both hands free",
+     "result": "ok",
+     "source": "https://primate.wisc.edu/primate-info-net/pin-factsheets/black-spider-monkey/",
+     "note": "'the tail supports the entire weight of the monkey while both hands are free to forage'."
+    },
+    {
+     "claim": "Context: the tail grips like a fifth hand, with a bare, ridged tip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spider_monkey",
+     "note": "'functions as a fifth appendage'; 'a friction pad and hairless tip with dermatoglyph-like grooves for secure gripping'."
+    },
+    {
+     "claim": "Wrong choice / context: the squirrel monkey's tail cannot grip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squirrel_monkey",
+     "note": "'non-prehensile and cannot grasp objects'; used for balance."
+    },
+    {
+     "claim": "Wrong choice: the proboscis monkey (Old World, Borneo) cannot hang by its tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Proboscis_monkey",
+     "note": "Old World monkey endemic to Borneo; tail 'for balance'."
+    },
+    {
+     "claim": "Wrong choice: the colobus monkey (Old World, Africa) cannot hang by its tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black-and-white_colobus",
+     "note": "Old World monkeys of sub-Saharan Africa; 'long tails provide balance'."
+    },
+    {
+     "claim": "Context: only some American monkeys grip with their tails; no monkey of Africa or Asia does",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prehensile_tail",
+     "note": "Atelidae (howler, spider, woolly) grasp; capuchins partly; 'Old World monkey cousins who do not have prehensile tails'."
+    }
+   ]
+  },
+  "eba1544a53": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a beaver's (rodent's) front teeth never stop growing, so gnawing wears them to length",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Castor_canadensis/",
+     "note": "'These teeth grow throughout the animal's lifetime'. Wikipedia Rodent: 'Because they do not stop growing, the animal must continuously wear them down by gnawing.'"
+    },
+    {
+     "claim": "Wrong choices: no new pair each spring, and worn teeth do not drop out for new ones",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7128658",
+     "note": "Rodents have a single set of teeth (no primary teeth); the incisors are ever-growing (elodont), not replaced."
+    },
+    {
+     "claim": "Wrong choice: it does not gnaw only soft, rotten wood; context: beavers cut hard trees such as maple and oak",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Castor_canadensis/",
+     "note": "Incisors are crucial for 'cutting through hard woods like maple and oak'."
+    },
+    {
+     "claim": "Context: a beaver is a rodent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rodent",
+     "note": "Beavers listed among well-known rodents."
+    }
+   ]
+  },
+  "13d9e6d5b2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the porcupine is a rodent",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Porcupine",
+     "note": "'Porcupines belong to the order Rodentia'. Wikipedia Rodent lists porcupines among well-known rodents."
+    },
+    {
+     "claim": "Stem: mice, squirrels and beavers are rodents",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rodent",
+     "note": "'Well-known rodents include mice, rats, squirrels, prairie dogs, porcupines, beavers, guinea pigs, and hamsters.'"
+    },
+    {
+     "claim": "Wrong choices: the hedgehog and the mole are not rodents (another order, Eulipotyphla)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hedgehog",
+     "note": "Order Eulipotyphla, 'distinguishing them from rodents despite superficial similarities'; the order also holds moles and shrews."
+    },
+    {
+     "claim": "Wrong choice / context: the opossum is a marsupial that carries its babies in a pouch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Virginia_opossum",
+     "note": "Virginia opossum: a marsupial (Didelphimorphia) with a 'forward-opening pouch'. (Some South American opossums lack a full pouch; 'the opossum' a US 5th grader knows is the Virginia opossum, so the line stands.)"
+    },
+    {
+     "claim": "Context: the porcupine is a big rodent, its spines making it look like a hedgehog but unrelated",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Porcupine",
+     "note": "Large rodents (Old World species to 27 kg); spines convergent with other spiny mammals; quills are modified hairs."
+    }
+   ]
+  },
+  "0e6bf96f0f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the rabbit is not a rodent (lagomorphs are a separate order, long confused with rodents)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lagomorpha",
+     "note": "Rabbits, hares and pikas form their own order, Lagomorpha; long confused with rodents."
+    },
+    {
+     "claim": "Context: a rabbit has a second pair of small top front teeth behind the first, which no rodent has",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rodent",
+     "note": "Lagomorphs 'are distinguished by an extra pair of incisors on the upper jaw'; Grokipedia Lagomorpha: the peg incisor 'sits directly behind' the primary; rodents have 'a single pair'."
+    },
+    {
+     "claim": "Wrong choice: the prairie dog is a rodent of the squirrel family, 'dog' for its bark",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prairie_dog",
+     "note": "'burrowing, herbivorous rodents in the squirrel family Sciuridae'; name from grassland habitat and 'yipping or barking vocalizations' (the 'dog' part is the bark, so 'named for its barking call' is fair)."
+    },
+    {
+     "claim": "Wrong choice: the chipmunk is a rodent of the squirrel family",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chipmunk",
+     "note": "'small, lively rodents in the squirrel family Sciuridae'."
+    },
+    {
+     "claim": "Wrong choice: the hamster is a rodent",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rodent",
+     "note": "Hamster (Mesocricetus auratus) listed among rodents; Wikipedia Rodent lists hamsters among well-known rodents."
+    }
+   ]
+  },
+  "3fc618841d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a hoof is a thick nail around the tip of a toe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ungulate",
+     "note": "'The hoof consists of a hard or rubbery sole, and a hard wall formed by a thick nail rolled around the tip of the toe.'"
+    },
+    {
+     "claim": "Context: made of the same stuff as a fingernail (keratin)",
+     "result": "ok",
+     "source": "https://www.ipm.org/show/amomentofscience/2019-09-12/hoofing-it",
+     "note": "'Like human fingernails, the outer part of a hoof is made of keratin'. Wikipedia Horse hoof: wall 'anatomically analogous to the human fingernail or toenail'."
+    },
+    {
+     "claim": "Context: a horse really runs on tiptoe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ungulate",
+     "note": "Ungulates 'walk on the tips of their toes or hooves'; 'use the hoofed tips of their toes to support their body weight'."
+    },
+    {
+     "claim": "Context: the outer wall has no nerves, so a horseshoe nail does not hurt",
+     "result": "ok",
+     "source": "https://www.ipm.org/show/amomentofscience/2019-09-12/hoofing-it",
+     "note": "Keratin 'lacks nerve endings'; 'The absence of nerve endings is why clipping your fingernails and nailing on a horseshoe doesn't hurt.' (A misplaced nail into the sensitive laminae does hurt; 'can be nailed on without hurting' is still true.)"
+    },
+    {
+     "claim": "Wrong choices: not a paw pad, not a solid block of bone, not a heel at the back of the foot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hoof",
+     "note": "The hoof is a keratin capsule enclosing the toe tip; the coffin bone lies inside it, and the hoof is not a bone itself or a pad. The hoof has 'heels' at its back, but a hoof is not a heel."
+    }
+   ]
+  },
+  "87f727a52f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: bull moose drop their antlers each winter and grow a new set, full grown by autumn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moose",
+     "note": "Shed 'in late winter', typically late November to early January for prime bulls (young males to March); regrowth from about mid-March; complete by early to mid-August, velvet then shed. 'Every winter ... by autumn' holds."
+    },
+    {
+     "claim": "Only the males (bulls) grow antlers; antlers are bone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moose",
+     "note": "'Moose antlers are unique to males'; 'hardened bone structures'. FWS: 'Antlers are made of bone'."
+    },
+    {
+     "claim": "Context: like other deer, he sheds and regrows antlers each year",
+     "result": "ok",
+     "source": "https://www.fws.gov/story/antlers",
+     "note": "Antlers are 'shed annually'; elk, caribou, moose and deer have antlers (Cervidae)."
+    },
+    {
+     "claim": "Wrong choices: bison and bighorn sheep have horns that stay for life",
+     "result": "ok",
+     "source": "https://www.fws.gov/story/antlers",
+     "note": "Horns 'grow throughout the life of the animal'; 'Bovines include bison, antelopes, sheep, goats and domestic cattle'; bighorn sheep cited. Grokipedia Horn (anatomy): 'true horns remain intact throughout the animal's life'."
+    },
+    {
+     "claim": "Wrong choice: a rhinoceros never sheds its horn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Horn_(anatomy)",
+     "note": "Rhino horn is 'composed entirely of keratin without a bony core'; it is not shed (it keeps growing and can regrow if broken off)."
+    }
+   ]
+  },
+  "fcb70a4c76": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a zebra walks on one toe per foot, in one solid hoof",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zebra",
+     "note": "Family Equidae 'alongside horses and donkeys'; bodies supported by 'a single toe on each hoof'. Grokipedia Hoof: in horses and zebras the hoof 'is formed from a single enlarged central toe (the third digit)'."
+    },
+    {
+     "claim": "Stem: a cow, a deer and a giraffe walk on two toes per foot, in a split hoof",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hoof",
+     "note": "Even-toed ungulates incl. cattle, deer, giraffe, bison, sheep; cloven hooves with two main toes per foot (cattle and deer also carry small dewclaws that seldom bear weight; giraffes have none). 'Walk on two toes' is true at this level."
+    },
+    {
+     "claim": "Wrong choices: two, three, four toes are all wrong for a zebra",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hoof",
+     "note": "Equids bear all weight on the single third digit; side digits vestigial."
+    },
+    {
+     "claim": "Context: like a horse or a donkey, the zebra belongs to the horse family",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zebra",
+     "note": "Equidae with horses and donkeys."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 10 questions check out. No lane clash found: the hoof question keys 'a nail round a toe tip' as the lead's 2026-12-11 note directs, the rhino appears only as a wrong choice (its keratin horn is keyed in body-parts-and-their-jobs), and no question keys a fact owned by the listed units. Soft spots, none an error: Q2's 'of all the apes and monkeys' includes humans as apes, but the gorilla is still the largest primate by mass; Q6's context says the opossum carries babies in a pouch, true of the Virginia opossum a 5th grader knows (some South American opossums lack a full pouch); Q7's 'named for its barking call' covers the 'dog' half of the name (the 'prairie' half is the habitat). Source note: Grokipedia's Gorilla page gives adult males 135-227 kg; its Orangutan page gives 50-90 kg in the body and 70-90 kg in the summary (Wikipedia: 75 kg average); the context's '50 to 90' matches."
+}

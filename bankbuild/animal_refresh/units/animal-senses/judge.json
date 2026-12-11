@@ -1,0 +1,90 @@
+{
+ "unit": "animal-senses",
+ "questions": {
+  "932f87690e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "74bbb45e1b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Pressing the bread soft to eat' is no mix-up a kid actually makes; it is the weakest of the three wrong choices.",
+     "fix": "Use the real misconception from the fact sheet (people think houseflies bite): 'Looking for a soft spot to bite'. A housefly's sponge-like mouth cannot bite (F6)."
+    }
+   ]
+  },
+  "a0893f1d48": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'After an earthworm' narrows the field: the snake is hunting a worm, so 'To sting its enemies' (no enemy in the scene) and 'To catch small insects' (it is after a worm, not insects) no longer fit, and a student who has never heard of the tongue's job is left choosing between smells and warm bodies.",
+     "fix": "Drop the worm from the stem so all four stay live: 'A garter snake glides slowly through the wet grass, flicking its forked tongue in and out again and again. Why does it keep flicking its tongue?' Same choices; the context can still say it smells its way to an earthworm."
+    }
+   ]
+  },
+  "a1d9a8c34e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a916d40f5c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The nickname gives the answer away and the choices make it easy: a 'swimming tongue' is a fish that is all tongue, which decodes straight to 'taste buds cover its whole body'. The stem also sets a sensing problem (water too cloudy to see through), and the key is the only choice about sensing; the other three are tongue tricks for grabbing food (long, sticky, licking), so the key is the only one of its kind.",
+     "fix": "Move the nickname to the context and ask where the taste buds are, with four places of like length: 'The channel catfish hunts on the bottoms of muddy rivers, where the water is often too cloudy to see through. Where on its body does it have taste buds?' Choices: All over its skin / Only in its mouth / Only on its whiskers / Only on its lips. (F14: taste buds over its entire body, most around its gills and on its whiskers; 'only on its whiskers' is the honest trap.) Context: 'A channel catfish has taste buds all over its skin, with the most on its whiskers and around its gills, so it has been nicknamed a swimming tongue...'"
+    }
+   ]
+  },
+  "7bec20fac8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Three choices are one number with the decimal point moved (30 million, 300 million, 3 billion), and a test-wise student picks the middle of such a run; the key is that middle.",
+     "fix": "Break the pattern, keeping 12 million as the 'a bit better than ours' mix-up: About 12 million / About 40 million / About 300 million / About 2 billion."
+    }
+   ]
+  },
+  "496c8cb2d4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a6cb1fc89d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'About as big as a mouse's' is dead: an eagle's head is bigger than a whole mouse, and no 10-year-old who has just read that it spots a rabbit over a kilometre away pictures bead-sized eyes. With the mouse gone, the key is the middle size among person, horse and ostrich, the safe guess.",
+     "fix": "Replace the mouse with the real mix-up, that a bird of its size has a bird's small eyes: 'About as big as a pigeon's' (source a pigeon's eye size before use). Choices: About as big as a person's / About as big as a horse's / About as big as an ostrich's / About as big as a pigeon's."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "FLAG for the fact-checker: no measured golden-eagle eye size is on the fact sheet (F21 says so); the key rests on 'roughly the same size as a human's' from Wikipedia's 'Eagle eye' and Iowa DNR. If a measurement of a large eagle's eye runs well above a person's 24 mm, the horse's eye (about 40-50 mm, F21a) becomes arguable.",
+     "fix": "Find one measured eye size for the golden eagle or a close relative (the wedge-tailed eagle is well studied) and confirm the key is the nearest of the four; if not, ask instead how its eye compares with a person's in sharpness (four to eight times, F21)."
+    }
+   ]
+  },
+  "1bc9cfbaaa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Its eyes sit high on the sides of its head' hands the answer over: every 5th grader can picture the barn owl's flat face and the house cat's eyes looking straight ahead, so the clause kills both and leaves the rabbit against the eagle. The question then tests picture-matching, not the fact that a side-eyed prey animal sees almost all the way round.",
+     "fix": "Cut that sentence from the stem and keep it for the context: 'One of these animals can see almost all the way round itself, with only a small blind spot right in front of its nose. Which animal is it?' Same four choices; the barn owl then stays live through the real mix-up that an owl sees all round because it turns its head."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All five senses are keyed: sight (the eagle, the rabbit), hearing (the cricket, the barn owl), smell (the garter snake, the bloodhound), taste (the housefly, the catfish) and touch (the cat's whiskers), all 'bodies' as planned, on the map line's seven examples plus the catfish and the rabbit. Lanes clean: no brain or nerves (science T1 the-bodys-main-organs), no heat pits, echolocation or electric senses (T2 senses-beyond-ours), the owl's fixed eyes and silent feathers left to T4 built-for-the-job; nothing science keys. Voice clean. The jumping spider's eight eyes and 'a rabbit hears a fox and runs' are not keyed; the first can sit in the card, and the second leans on science's nerves, so leaving it out is right. The four mediums are all choice-construction problems where a stem clause or the choice set narrows the field (the snake's earthworm, the catfish's nickname, the mouse-eyed eagle, the rabbit's side-set eyes); the facts under them are sound and right for 5th grade, and each fix keeps the same fact."
+}

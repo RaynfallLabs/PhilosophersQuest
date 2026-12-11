@@ -1,0 +1,75 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "10d7547584": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "9649ff8bbe": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "5aaab6d968": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.36 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "2ebff22469": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 215 > 200"
+   ],
+   "flag": []
+  },
+  "c134316283": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.70 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 219 > 200"
+   ],
+   "flag": []
+  },
+  "4cf871ec10": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.62 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"penguin\""
+   ]
+  },
+  "5e6e3b2546": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "efc956b964": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "bd45978f01": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.71 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

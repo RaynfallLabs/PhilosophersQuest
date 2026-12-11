@@ -1,0 +1,441 @@
+{
+ "unit": "animals-in-trouble",
+ "questions": {
+  "802de5d609": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: endangered means at risk of dying out (in the wild)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Endangered_species",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Likely to attack people' (the danger/endangered mix-up) is wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Endangered_species",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Gone forever from Earth' describes extinct, not endangered",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Extinction",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Living only in zoos now' describes Extinct in the Wild, not endangered (and no mountain gorillas live in zoos)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/IUCN_Red_List",
+     "note": ""
+    },
+    {
+     "claim": "Stem: mountain gorilla (Gorilla beringei beringei) of central Africa is listed Endangered (IUCN, since 2018, downlisted from Critically Endangered)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mountain_gorilla",
+     "note": ""
+    },
+    {
+     "claim": "Context: only about a thousand mountain gorillas (1,063: 604 Virunga 2015-16 + 459 Bwindi-Sarambwe 2018; no newer combined census found)",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2019/12/mountain-gorilla-census-reveals-further-increase-in-numbers/",
+     "note": "Survives a new census unless the total passes ~1,500; 'about a thousand' is safe for now."
+    },
+    {
+     "claim": "Context: they all 'live in the forests on a chain of volcanoes in central Africa'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park",
+     "note": "Only the Virunga population (604) lives on the volcanoes. The other 459 live in Bwindi Impenetrable National Park, Uganda, on Precambrian rock in the Kigezi Highlands, not on volcanoes (Grokipedia Mountain_gorilla gives the same split). Fix: 'only about a thousand mountain gorillas live in two patches of mountain forest in central Africa, one of them on a chain of volcanoes, where farms, snares and disease threaten them.'"
+    },
+    {
+     "claim": "Context: farms, snares and disease threaten them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mountain_gorilla",
+     "note": ""
+    },
+    {
+     "claim": "Context: extinct means gone forever, with none left anywhere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Extinction",
+     "note": ""
+    }
+   ]
+  },
+  "738b0d51c5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: flocks of billions crossed North America in the 1800s; a flock could take hours to pass overhead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Passenger_pigeon",
+     "note": "Wilson's 1810 flock est. over 2 billion; Audubon's 1813 flock took days; Wikipedia's 1866 Ontario flock 14 hours, over 3.5 billion. Range was eastern and central North America; 'crossed North America' is a fair child-level simplification."
+    },
+    {
+     "claim": "Key: every last one has died out (no passenger pigeons survive; de-extinction attempts have hatched none as of 2025)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Passenger_pigeon",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: survives only in zoos / moved north into Canada are wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Passenger_pigeon",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'became today's city pigeon' is wrong: the city pigeon is the feral rock dove, Columba livia, a different species",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rock_dove",
+     "note": ""
+    },
+    {
+     "claim": "Context: hunters killed millions for cheap meat while its forests were cut down",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Passenger_pigeon",
+     "note": "Commercial hunting for cheap meat the main driver, logging compounding it; 'millions' is an understatement (harvests over 100 million a year by the 1870s per Grokipedia) but true."
+    },
+    {
+     "claim": "Context: the last one, Martha, died at the Cincinnati Zoo in 1914",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Passenger_pigeon",
+     "note": "1 September 1914."
+    },
+    {
+     "claim": "Context: the city pigeon is the rock dove, brought over from Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rock_dove",
+     "note": "European settlers brought domestic pigeons by ship to Atlantic settlements in the early 1600s."
+    }
+   ]
+  },
+  "18bcec960b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the dodo was a big flightless bird found only on Mauritius",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Dutch sailors first wrote about it in 1598",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "'The first recorded mention of the dodo was by Dutch sailors in 1598.'"
+    },
+    {
+     "claim": "Stem: gone within about a century",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "Last accepted sighting 1662 (IUCN date); 2003 Roberts and Solow estimate 1693 (95% CI 1688-1715). 64 to 95 years: 'within about a century' holds."
+    },
+    {
+     "claim": "Stem: sailors hunted it, but scientists think something else harmed it more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "Human predation 'was not the main cause of extinction, contrary to popular belief'."
+    },
+    {
+     "claim": "Key: pigs and monkeys (crab-eating macaques) brought on ships did more harm than hunting",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "Impact of introduced animals, 'especially the pigs and macaques', 'today considered more severe than that of hunting'. Grokipedia Dodo agrees ('Far more devastating were introduced invasive species')."
+    },
+    {
+     "claim": "Wrong choice: a sickness from the sailors' hens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "Disease is not given as a cause in either source."
+    },
+    {
+     "claim": "Wrong choice: a volcano erupting",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "The dodo 'survived hundreds of years of volcanic activity'; no eruption in the extinction period."
+    },
+    {
+     "claim": "Wrong choice: storms flooding its nesting grounds",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/nova/article/the-dodo-almost-died-off-4000-years-ago-because-of-its-own-poop",
+     "note": "Wikipedia mentions dodo remains from a mass die-off (flash flood / drought) at Mare aux Songes, but that was about 4,200 years ago, long before people came; not a cause of the extinction. Not defensible as right in the stem's situation."
+    },
+    {
+     "claim": "Context: pigs and macaques raided ground nests and ate its food; forest clearing made it worse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "Introduced animals 'plundered dodo nests and competed for the limited food resources'; dodo probably nested on the ground; humans destroyed its forest habitat."
+    },
+    {
+     "claim": "Context: the fat, foolish dodo picture is wrong; it was well suited to its island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "Fat image likely from overfed captives; 2016 brain study: brain-to-body ratio like modern pigeons."
+    }
+   ]
+  },
+  "1a84bac20b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a koala is far too slow to outrun a bushfire; kangaroos can bound away",
+     "result": "ok",
+     "source": "https://phys.org/news/2019-11-koalas-australia-bushfire-fate-100s.html",
+     "note": "Firefighter: 'Wallabies, kangaroo, deer - would get out because they can run. But koalas just really can't'; IFAW: koalas are slow moving and often don't have time to escape."
+    },
+    {
+     "claim": "Key: when danger comes a koala climbs high up into its tree",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/koalas-near-extinction-myth-australia-fires",
+     "note": "National Geographic: 'their only real defense is climbing higher into the eucalyptus trees where they make their homes'; Mongabay and Currumbin Wildlife Hospital agree. Researchers still ask whether koalas move during a fire or stay in the same tree (The Conversation 2021, via australiantimes.co.uk), but the key, climbing up when danger comes, is the koala's general defence and does not depend on that question."
+    },
+    {
+     "claim": "Wrong choices: digs a burrow / crawls inside a hollow log / lies flat and plays dead are not koala behaviour",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Koala",
+     "note": "Koalas are arboreal and do not burrow; no source gives hollow-log sheltering or playing dead."
+    },
+    {
+     "claim": "Context: climbs into the treetops, curls into a ball and waits",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2020/05/taylor-and-tate-canine-human-teams-rescue-australias-fire-ravaged-koalas/",
+     "note": "Mongabay's own narration (not a scientific source): 'their first instinct when threatened is to climb high up into the canopy, curl into a ball, and wait'. Acceptable for a card line; not keyed."
+    },
+    {
+     "claim": "Context: in the Black Summer fires flames sometimes swallowed whole trees",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/koalas-near-extinction-myth-australia-fires",
+     "note": "Oil-rich trees burning hot and fast, 'sometimes exploding'; Mongabay: 'flames engulfed entire trees'."
+    },
+    {
+     "claim": "Context: Black Summer 2019-2020; more than 60,000 koalas killed, hurt or driven from their homes",
+     "result": "ok",
+     "source": "https://sydney.edu.au/news-opinion/news/2020/12/07/3-billion-animals-impacted-by-fires-including-60000-koalas-repor.html",
+     "note": "WWF-commissioned University of Sydney report (Dec 2020): more than 60,000 (61,000) koalas 'impacted', i.e. in the path of the flames: death, injury, trauma, habitat loss; press gave 'killed, injured or displaced'. The card's wording is a fair simplification."
+    }
+   ]
+  },
+  "6149d1b58e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: about 100,000 wild tigers at the start of the 1900s; Asia only, forests and grasslands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger",
+     "note": "'an estimated 100,000 individuals in the early 1900s'; native exclusively to Asia; habitats include forests and grasslands."
+    },
+    {
+     "claim": "Stem: poachers and forest cutting took a heavy toll",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger",
+     "note": "Habitat loss from deforestation the primary threat; poaching for skins and bones the second."
+    },
+    {
+     "claim": "Key: only a few thousand wild tigers today",
+     "result": "ok",
+     "source": "https://www.worldwildlife.org/stories/new-tiger-population-estimate-of-5-574-wild-tigers-announced-by-global-tiger-forum",
+     "note": "IUCN 2022: 3,726-5,578; Global Tiger Forum 2023: 5,574; WWF Living Planet Report (Oct 2026): about 5,700 in 2025. Numbers are rising (over 70% since 2010); the key survives until wild tigers near ten thousand."
+    },
+    {
+     "claim": "Wrong choices: a few hundred / about twenty thousand / about fifty thousand are all wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger",
+     "note": "IUCN's 25,000 figure is a potential if all suitable habitat were restored, not a count."
+    },
+    {
+     "claim": "Context: recent counts roughly 3,700 to 5,700, about one for every twenty a century ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger",
+     "note": "100,000 / ~5,000 = 20."
+    },
+    {
+     "claim": "Context: lost more than nine-tenths of their old range; poachers still kill them for skins and bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger",
+     "note": "At least 93% (elsewhere 95%) of historical range lost; current range under 8%."
+    }
+   ]
+  },
+  "1c1bfe2d46": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: wild giant pandas live only in a few mountain ranges of central China",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_panda",
+     "note": "'lives exclusively in six montane regions' in Sichuan, Shaanxi and Gansu."
+    },
+    {
+     "claim": "Stem: long ago they also roamed the low hills and valleys of southern China",
+     "result": "ok",
+     "source": "https://ielc.libguides.com/sdzg/factsheets/giantpanda/distribution",
+     "note": "San Diego Zoo: once widespread in southern and central China; 'Historically, common at elevations below 1,000 m'."
+    },
+    {
+     "claim": "Key: people clearing the lowlands for farms drove them up into the mountains",
+     "result": "ok",
+     "source": "https://ielc.libguides.com/sdzg/factsheets/giantpanda/distribution",
+     "note": "Expanding human populations and agriculture; 'Pandas pushed to elevations where agriculture is less productive'. Wikipedia: farming, deforestation and development pushed them out of the lowlands; Grokipedia: 'deforestation for agriculture and logging'. Pleistocene climate change also shrank panda populations (Wikipedia), but that is far older and not the lowland-to-mountain retreat the stem describes."
+    },
+    {
+     "claim": "Wrong choice: bamboo that grows only on high mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bamboo",
+     "note": "Lowland bamboos grow below 1,200 m; China has about 861 species. Clearly wrong."
+    },
+    {
+     "claim": "Wrong choices: floods drowning valleys / tigers hunting them in the valleys",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_panda",
+     "note": "Neither is given as a cause; Grokipedia names no tiger predation and attributes range loss to human activity."
+    },
+    {
+     "claim": "Context: bamboo grows in the lowlands too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bamboo",
+     "note": ""
+    },
+    {
+     "claim": "Context: 1,864 counted in the wild; moved from endangered to vulnerable in 2016",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_panda",
+     "note": "Fourth National Survey (2011-2014) counted 1,864; IUCN Vulnerable since 2016. China gave about 1,900 wild pandas in November 2024; the line stays true because it ties 1,864 to the 2016 relisting."
+    }
+   ]
+  },
+  "6a9b869ec8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: for centuries combs, jewellery and eyeglass frames were carved from tortoiseshell, the mottled plates of a sea turtle's shell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tortoiseshell_material",
+     "note": "Used since ancient times for combs, boxes, frames, spectacle frames, brooches; valued for its mottled look; trade banned in most countries in the 1970s."
+    },
+    {
+     "claim": "Stem: hunting for it nearly wiped out one kind of sea turtle",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/hawksbill-turtle",
+     "note": "'The historical hunting and killing of hawksbills for their shell nearly drove the species to extinction.'"
+    },
+    {
+     "claim": "Key: the hawksbill's shell was prized above all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_sea_turtle",
+     "note": "Hawksbill shells were the primary source of tortoiseshell (Wikipedia Hawksbill); green-turtle shells were made into combs and spectacles 'though less valued than hawksbill tortoiseshell' (Grokipedia)."
+    },
+    {
+     "claim": "Wrong choices: green / loggerhead / leatherback were not the prized tortoiseshell turtle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leatherback_sea_turtle",
+     "note": "Green hunted mainly for meat, eggs, fat and calipee; the leatherback has a leathery carapace without the hard scutes of other sea turtles; no source names the loggerhead as a tortoiseshell source of note."
+    },
+    {
+     "claim": "Context: millions of hawksbills killed for their shells",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449156",
+     "note": "Miller et al. 2019 (Science Advances): nearly nine million hawksbills killed for shell 1844-1992, likely an underestimate."
+    },
+    {
+     "claim": "Context: today the hawksbill is critically endangered",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hawksbill_sea_turtle",
+     "note": "IUCN Critically Endangered (since 1996); the October 2025 Red List update that moved the green turtle to Least Concern left the hawksbill Critically Endangered."
+    },
+    {
+     "claim": "Context: the leatherback has no hard shell at all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leatherback_sea_turtle",
+     "note": "'leathery carapace lacking the bony plates typical of other sea turtles'; it does hold a mosaic of small dermal bones inside thick rubbery skin, but the shell is not hard. True at grade 5."
+    },
+    {
+     "claim": "Context: green turtles were hunted mainly for their meat and eggs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_sea_turtle",
+     "note": "Meat, eggs, fat and calipee; shell less valued."
+    }
+   ]
+  },
+  "cb65b6fe82": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: axolotls are common in home aquariums but nearly gone in the wild",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Axolotl",
+     "note": "Captive population in the hundreds of thousands (another estimate one million); wild adults perhaps 50 to 1,000."
+    },
+    {
+     "claim": "Stem: the last wild axolotls live in a web of old canals in Mexico City, all that remains of the lakes where they once swam",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Axolotl",
+     "note": "Native to Lakes Xochimilco and Chalco; wild animals now survive only in the Xochimilco canals and chinampas (Xochimilco is a borough of Mexico City). Some water has pooled again on Chalco's old bed through land subsidence, but no source reports wild axolotls there; 'all that remains' is fine at grade 5."
+    },
+    {
+     "claim": "Key: people drained the lakes to make dry land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Chalco",
+     "note": "Drainage from Aztec times into the 20th century to avoid flooding and make room for growth; Grokipedia: Chalco 'largely drained during the 20th century to prevent flooding and support urban expansion'."
+    },
+    {
+     "claim": "Wrong choices: a cold spell / a volcano's ash / earthquakes are not what happened to the lakes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Chalco",
+     "note": "No source gives any of these as the lakes' fate."
+    },
+    {
+     "claim": "Context: as Mexico City grew, Lake Chalco was drained for towns and farms; Xochimilco's wetlands shrank to a web of canals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Axolotl",
+     "note": "Grokipedia gives flood control and urban expansion; the 1860s draining by a land speculator set off a tenant farmers' revolt (Wikipedia Lake Chalco). 'For towns and farms' is a fair grade-5 summary."
+    },
+    {
+     "claim": "Context: dirty water and invasive fish harm the axolotls that remain; critically endangered; hundreds of thousands live in tanks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Axolotl",
+     "note": "Untreated sewage and industrial pollution; invasive tilapia and carp eat eggs and young; IUCN Critically Endangered."
+    }
+   ]
+  },
+  "34da5d70c0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: around Hudson Bay polar bears now spend up to a month longer ashore than their grandparents did",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/world/research-reveals-threats-polar-bears-face-as-climate-change-melts-arctic-ice-hunting-grounds",
+     "note": "AP, 24 Sept 2024, Geoff York (Polar Bears International) on the Western Hudson Bay bears: 'up to a month longer on shore than their parents or grandparents did'."
+    },
+    {
+     "claim": "Stem: most of them eat almost nothing there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "AP: 'most polar bears go hungry'; bears that hunt on land gain no more calories than those that fast. Grokipedia: eggs, berries and grasses give too few calories; bears fast on fat reserves (about 1 kg lost a day, PBI)."
+    },
+    {
+     "claim": "Key: the sea ice they hunt on melts sooner",
+     "result": "ok",
+     "source": "https://polarbearsinternational.org/news-media/articles/western-hudson-bay-polar-bears",
+     "note": "Hudson Bay break-up 3 to 6 days a decade earlier since 1979, freeze-up delayed by about the same."
+    },
+    {
+     "claim": "Wrong choices: seals swum far south / storms / hot days too weak to swim",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "None is given as a cause; the cause is the loss of the sea-ice hunting platform."
+    },
+    {
+     "claim": "Context: polar bears catch seals from the sea ice; around Hudson Bay the ice breaks up earlier and freezes later",
+     "result": "ok",
+     "source": "https://polarbearsinternational.org/news-media/articles/western-hudson-bay-polar-bears",
+     "note": ""
+    },
+    {
+     "claim": "Context: little to eat on land, which is why the polar bear is listed as vulnerable",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "IUCN Vulnerable 'primarily due to sea ice loss from climate change'; the card's 'which is why' points at the lost ice and the hungry time ashore, a fair grade-5 link."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error. The one error is in a context line, not a key: Q 802de5d609 says all of the ~1,000 mountain gorillas live on a chain of volcanoes, but 459 of 1,063 live in Bwindi (Uganda), which is not volcanic. Changing numbers: tigers are rising (about 5,700 in 2025, WWF); the 'only a few thousand' key holds until they near ten thousand. Giant pandas: about 1,900 wild (China, Nov 2024); the card ties 1,864 to the 2016 relisting, so it stays true. Mountain gorillas: 1,063 is still the latest combined census. Sea turtles: the IUCN moved the green turtle from Endangered to Least Concern in October 2025 (the hawksbill stays Critically Endangered). No question says sea turtles in general are endangered, but the grade note does, so no card or later unit in this theme should. Koalas: researchers still ask whether koalas move during a fire or stay in the same tree (The Conversation, 2021). The key, climbing up when danger comes, is their general defence; the 'curls into a ball' card line rests on a Mongabay narration, not a study. Lanes: no keyed fact belongs to another unit or to science's off-limits list."
+}

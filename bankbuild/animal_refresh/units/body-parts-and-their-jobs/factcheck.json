@@ -1,0 +1,339 @@
+{
+ "unit": "body-parts-and-their-jobs",
+ "questions": {
+  "61e7e3029d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a giraffe's neck holds exactly as many bones as a mouse's (seven)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giraffe",
+     "note": "Grokipedia: 'seven cervical vertebrae, identical in number to those in humans and most other mammals'. Cambridge: from mice to giraffes, all but a handful of the 5,000-odd mammal species have exactly seven (https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck)."
+    },
+    {
+     "claim": "Wrong choices: twice, five times, ten times as many",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+     "note": "Most mammals have seven; the giraffe's length comes from lengthened vertebrae, not more of them. All three are plainly wrong."
+    },
+    {
+     "claim": "Neck can be about 2 m long, longer than most men are tall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giraffe",
+     "note": "Grokipedia: up to 2 m in adults; Wikipedia: up to 2.4 m (https://en.wikipedia.org/wiki/Giraffe)."
+    },
+    {
+     "claim": "Context: seven like a person's and almost every other mammal's (exceptions sloths, manatees)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+     "note": "Manatee six, two-toed sloth five or six, three-toed sloth nine; 'almost every' holds."
+    },
+    {
+     "claim": "Context: each neck bone often more than 25 cm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giraffe",
+     "note": "Grokipedia: 'often exceeding 25 centimeters'; Wikipedia: each over 28 cm."
+    }
+   ]
+  },
+  "8981444bff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The trunk is the nose and upper lip joined into one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elephant",
+     "note": "Grokipedia: 'a fusion of the upper lip and elongated nose'; Wikipedia: nose and upper lip fuse in early fetal development."
+    },
+    {
+     "claim": "It can lift about 350 kg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "Wikipedia: 'lift up to 350 kg'; Grokipedia: 'up to 350 kg'. Stem says 'about', read as the top figure; acceptable."
+    },
+    {
+     "claim": "African elephant has two finger-like tips at the trunk's end",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elephant",
+     "note": "Grokipedia: African elephants have two opposing finger-like projections, Asian one; Wikipedia agrees."
+    },
+    {
+     "claim": "Key: muscle, with no bone at all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "Wikipedia: 'up to 150,000 separate muscle fascicles, with no bone and little fat'; Grokipedia: 'Lacking bones or joints, it operates as a muscular hydrostat'. A fair 5th-grade simplification (skin, nerves and vessels are there too)."
+    },
+    {
+     "claim": "Wrong choices: chain of small bones; one long thin bone; mostly soft fat like a camel's hump",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "No bone and little fat, so all three are wrong. The camel's hump as fat (not water) is itself correct, so the comparison spreads no myth."
+    },
+    {
+     "claim": "Context: no bones and no joints; up to about 150,000 bundles of muscle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elephant",
+     "note": "Grokipedia: 'up to 150,000 fascicles'; Wikipedia: 'up to 150,000 separate muscle fascicles'."
+    }
+   ]
+  },
+  "7af260d6b1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A brown pelican plunges headfirst into the sea from high in the air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brown_pelican",
+     "note": "Grokipedia: dives headfirst from 9 to 20 m; Audubon: 'plummets headfirst into the water from as high as 60 feet' (https://www.audubon.org/magazine/10-fun-facts-about-brown-pelican)."
+    },
+    {
+     "claim": "Stretchy pouch under the bill scoops fish with seawater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brown_pelican",
+     "note": "Distensible gular pouch from the lower mandible, expands to take water and fish."
+    },
+    {
+     "claim": "Key: drains the seawater out of its pouch before swallowing",
+     "result": "ok",
+     "source": "https://www.nationalzoo.si.edu/node/6826",
+     "note": "Smithsonian: 'let the water drain from the corners of their mouths before they swallow'; NPS: 'tilt their bill down to drain the water from their pouch' (https://www.nps.gov/cabr/blogs/excuse-me-what-do-you-keep-in-your-gular-pouch.htm); Grokipedia: bill pressed against the breast to drain."
+    },
+    {
+     "claim": "Wrong choices: carry fish to land; bite fish into pieces; wait for fish to stop wriggling",
+     "result": "ok",
+     "source": "https://www.audubon.org/magazine/10-fun-facts-about-brown-pelican",
+     "note": "Audubon: after draining, it 'swallows its meal right down'; Grokipedia: swallows prey whole. None of the three is a step it must take."
+    },
+    {
+     "claim": "Context: holds as much as about 11 litres",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brown_pelican",
+     "note": "Grokipedia: up to 11 liters fully expanded; NPS: three gallons (about 11 L); Audubon: more than two gallons."
+    },
+    {
+     "claim": "Context: it does not store or carry fish in its pouch",
+     "result": "ok",
+     "source": "https://www.nationalzoo.si.edu/node/6826",
+     "note": "Smithsonian: 'Fish are never carried in the pouch, but in the gullet or esophagus'; Audubon: pelicans 'do not store fish in their beaks' (their gular pouches). NPS notes the pouch can hold regurgitated fish while chicks feed, which is not storing or carrying; acceptable."
+    }
+   ]
+  },
+  "01c58928b7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: swoops low and snatches the fish in its talons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bald_eagle",
+     "note": "Wikipedia: 'the eagle swoops down over the water and snatches the fish out of the water with its talons'; Grokipedia: single foot strike that often avoids full submersion (https://grokipedia.com/page/Bald_eagle); ADW: do not submerge themselves (https://animaldiversity.org/accounts/Haliaeetus_leucocephalus/)."
+    },
+    {
+     "claim": "Wrong: plunges under and grabs it in its beak",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bald_eagle",
+     "note": "Beak is for tearing, not capture; capture relies on talons."
+    },
+    {
+     "claim": "Wrong: dives in feet first and chases it underwater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bald_eagle",
+     "note": "Feet-first plunge-diving is the osprey's way; no bird of prey chases fish underwater. Wrong for the eagle."
+    },
+    {
+     "claim": "Wrong: waits on the shore and spears it with its beak",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bald_eagle",
+     "note": "A heron's way. Grokipedia notes eagles may wade in rough water to seize disoriented prey, but with the feet, never spearing with the beak; still wrong."
+    },
+    {
+     "claim": "Context: each toe ends in a curved talon up to 5 cm long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bald_eagle",
+     "note": "Grokipedia: four toes, 'a sharp, curved talon up to 5 cm long'. Other sources give the hind talon almost 2 in (about 5 cm) in large females, the front talons shorter; 'up to' holds."
+    },
+    {
+     "claim": "Context: rough, spiny pads on its soles help it hold a slippery fish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bald_eagle",
+     "note": "Wikipedia: 'spicules that allow them to grasp fish'; Grokipedia: spicules enhance grip on wet surfaces."
+    }
+   ]
+  },
+  "0870b4e8f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Coyote as a beaver predator; beaver active at dusk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_beaver",
+     "note": "Grokipedia lists coyotes among primary predators; foraging at night or at crepuscular times."
+    },
+    {
+     "claim": "Key: slaps its flat tail down hard on the water to warn the family",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Castor_canadensis/",
+     "note": "ADW: 'warn others of danger by slapping their tails against the water, creating a powerful noise'; Wikipedia: tail slaps 'serve as alarm signals warning other beavers'; Grokipedia: alerts family members."
+    },
+    {
+     "claim": "Wrong choices: thumps back feet (rabbit); flicks tail to flash a white patch (deer); stamps front feet with tail high (skunk)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beaver",
+     "note": "None is a beaver alarm; the beaver's documented alarm is the tail slap."
+    },
+    {
+     "claim": "Context: flat, scaly tail steers like a rudder and props it up when it sits to gnaw",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beaver",
+     "note": "Wikipedia: 'acts as a rudder when it is swimming' and supports the animal 'when it is upright (such as when chewing down a tree)'; ADW: broad, flat, covered in large scales."
+    }
+   ]
+  },
+  "cec2afd66d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two kinds of rhino in Africa share the savanna; white grazes short grass, black browses leaves and twigs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black_rhinoceros",
+     "note": "Grokipedia: black rhino an exclusive browser of bushy savannas, dry woodland and thorn scrub; ADW: white rhino grazes short grasses in savannas (https://animaldiversity.org/accounts/Ceratotherium_simum/). Africa has exactly these two species."
+    },
+    {
+     "claim": "Key: a pointed upper lip that grips like a finger",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_rhinoceros",
+     "note": "Wikipedia: 'pointed and prehensile upper lip, which it uses to grasp leaves and twigs'; 'pointed or hooked'. (Grokipedia's lead slips and says 'square'; its own Morphology and Taxonomy sections say pointed and prehensile, matching every other source.)"
+    },
+    {
+     "claim": "Wrong: a broad, square upper lip that clips them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_rhinoceros",
+     "note": "That is the white rhino's lip, for grass: 'has square lips used for eating grass'."
+    },
+    {
+     "claim": "Wrong: a long tongue that wraps around them; a short bendy snout like a little trunk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_rhinoceros",
+     "note": "The giraffe's and the tapir's tools; the black rhino uses its lip."
+    },
+    {
+     "claim": "Context: hooked upper lip curls round twigs; white rhino's broad square lips crop grass",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Ceratotherium_simum/",
+     "note": "ADW: 'squared-shaped lips', 'flat broad mouth for grazing'."
+    }
+   ]
+  },
+  "4c0b865280": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A common octopus has hundreds of suckers on each of its eight arms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_octopus",
+     "note": "Grokipedia: 'Each arm bears 180-400 suckers arranged in two longitudinal rows'; other profiles give about 240 per arm."
+    },
+    {
+     "claim": "Key: the suckers taste whatever they touch",
+     "result": "ok",
+     "source": "https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/",
+     "note": "Harvard Gazette (Bellono lab): sucker sensors detect molecules to tell what the arm touches and whether it is prey, 'not only touch but ... taste'; Grokipedia Octopus: contact-based taste, about 10,000 chemical sensors per sucker (https://grokipedia.com/page/Octopus)."
+    },
+    {
+     "claim": "Wrong: squirt out a cloud of ink",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_octopus",
+     "note": "Ink comes from the ink sac in the mantle, released through the siphon, not the suckers."
+    },
+    {
+     "claim": "Wrong: pump water over its gills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_octopus",
+     "note": "Gills sit in the mantle cavity; the mantle pumps the water."
+    },
+    {
+     "claim": "Wrong: fire tiny stinging threads",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Octopus",
+     "note": "Stinging threads belong to jellyfish and their kin; octopus venom is in the saliva delivered by the beak."
+    },
+    {
+     "claim": "Context: suckers packed with sensors; can tell a crab from a pebble; ink sac inside the body; breathes with gills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Octopus",
+     "note": "Prey identified by chemical cues on touch; ink sac and paired gills in the mantle."
+    }
+   ]
+  },
+  "fab1fee6ac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "An American lobster's two big front claws do not match; one is heavier and thicker",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_lobster",
+     "note": "Wikipedia: first pair of legs 'armed with a large, asymmetric pair of claws'."
+    },
+    {
+     "claim": "Key: the heavy claw cracks open hard shells",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_lobster",
+     "note": "Grokipedia: crusher 'adapted for breaking hard exoskeletons of mollusks and crustaceans via blunt, molar-like teeth'; Wikipedia: 'rounded nodules used for crushing prey'."
+    },
+    {
+     "claim": "Wrong: slices up soft food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_lobster",
+     "note": "That is the cutter's job ('tearing softer tissues or grasping agile prey'), not the crusher's."
+    },
+    {
+     "claim": "Wrong: holds its eggs safe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_lobster",
+     "note": "Eggs are glued to the female's swimmerets (pleopods) under the tail, not held in a claw."
+    },
+    {
+     "claim": "Wrong: waves to win a mate",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_lobster",
+     "note": "No claw-waving courtship: females attract males with urine-borne pheromones; Wikipedia says the male's courtship dance is done 'with claws closed'. Raised claws appear in fights between rivals, not as a mating wave; wrong as the crusher's job."
+    },
+    {
+     "claim": "Context: crusher's blunt, rounded bumps crack shells of mussels, clams and crabs; cutter has sharp edges for gripping and tearing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_lobster",
+     "note": "Diet dominated by mussels, clams and snails, with crabs too; cutter 'has sharp inner edges and is used for holding or tearing the prey'."
+    }
+   ]
+  },
+  "3428e5fe4a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A hippo spends the hot African day in a river, body hidden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hippopotamus",
+     "note": "Wikipedia: 'Hippos spend most of the day in water to stay cool'; emerge at dusk to graze."
+    },
+    {
+     "claim": "Key: its nostrils sit high on top of its head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hippopotamus",
+     "note": "Grokipedia: eyes, ears and nostrils 'positioned dorsally on the skull, elevated on fleshy protuberances'; Wikipedia: placed high on the roof of the skull so they stay above the surface; ADW agrees (https://animaldiversity.org/accounts/Hippopotamus_amphibius/)."
+    },
+    {
+     "claim": "Wrong: skin takes in air; lungs hold one breath for hours; gills behind its ears",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hippopotamus",
+     "note": "A hippo is a mammal with no gills and no skin breathing; an adult must surface at least every six minutes, so 'hours' is false."
+    },
+    {
+     "claim": "Context: nostrils close when it sinks right under; must come up within about six minutes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hippopotamus",
+     "note": "Wikipedia: nostrils and ears can close underwater; 'An adult hippo needs to surface at least every six minutes' (young every two to three); Grokipedia: dives up to six minutes. True for an adult, which the stem describes."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine questions check out against Grokipedia first and a second source. No myths, no anthropomorphism, no numbers that go stale. Watch-outs for the card writer: Grokipedia's Black rhinoceros lead wrongly calls the lip 'square' (its Morphology section and Wikipedia, ADW say pointed and prehensile), so do not cite that line; the six-minute dive is an adult's figure (calves every two to three minutes); the 350 kg lift and 5 cm talon are top figures, so keep 'about' / 'up to'. No overlap found with science.json or with the other units' keys; the octopus's tasting suckers are assigned here by animal-senses' not_here."
+}

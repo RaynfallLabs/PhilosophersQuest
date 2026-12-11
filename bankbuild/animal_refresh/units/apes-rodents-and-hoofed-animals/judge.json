@@ -1,0 +1,67 @@
+{
+ "unit": "apes-rodents-and-hoofed-animals",
+ "questions": {
+  "d994ed8036": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c74f094300": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "high",
+     "what": "That the gorilla is the biggest ape is what a 6-year-old knows (picture books, King Kong), and 'biggest by far' and 'more than 200 kilograms' make it certain. It is the twin of the spec's own too-easy example ('Which long-necked animal eats from tall trees?'). The scope names 'the gorilla, the biggest', but the fact sits below the grade.",
+     "fix": "Key the family's own mark, which the unit never asks (G5.K5: apes have no tail, most monkeys do), or a gorilla body fact a 10-year-old does not know: 'A big male gorilla, the largest of all apes, often walks on all fours. What do his hands rest on?' The knuckles of his fingers / His flat palms / His closed fists (the orangutan's way) / His fingertips (source each)."
+    }
+   ]
+  },
+  "543064328c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3ec1e78dea": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "eba1544a53": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It gnaws only soft, rotten wood' is ruled out by the stem, which has the beaver gnawing 'through tree after tree', living trees. The key is also the shortest choice (23 characters against three of 31).",
+     "fix": "Replace it with the misconception the fact sheet names (F14): 'It rests them while it sleeps all winter' (beavers stay busy all winter). Lengthen the key without echoing the stem's 'all its life': 'They keep on growing, year after year'."
+    }
+   ]
+  },
+  "13d9e6d5b2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0e6bf96f0f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3fc618841d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "87f727a52f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fcb70a4c76": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem lists three two-toed animals and then asks about the zebra, which tells a test-wise student the zebra is different, so 'Two' is dead; one is left against three and four, and a zebra is a striped horse.",
+     "fix": "Drop the cow, deer and giraffe so 'Two' (the split hoof of cattle and deer) is the honest lure: 'A zebra gallops across the African grasslands on hard hooves. On how many toes does it stand on each foot?' One / Two / Three / Four. The context keeps the split hooves of cows, deer and giraffes."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten facts; strands kinds 8, bodies 2, as planned (the orangutan's life in the trees and the spider monkey's tail lean toward bodies and lives, which is harmless). The scope is covered except the family's first mark: no question keys that apes have no tail (it is only in the chimpanzee question's context), and the gorilla rewrite is the natural place for it. The gorilla and orangutan questions are both size records; re-keying the gorilla also varies the set. Lanes clean: no flat teeth for grass (science T1), no Linnaeus or Primates (science T3), no quills as defence, no odd- and even-toed by name; the beaver's orange teeth were rightly left out. Gates: no FLAG lines. No factcheck.json yet; for the fact-checker: 'Every winter the males ... drop' (bull moose shed from about December to February, young bulls later), and 'A thick nail around the tip of a toe' as the child's version of a hoof. The 'same stuff as fingernails' idea is now keyed in body-coverings (pangolin scales) and planned in body-parts-and-their-jobs (rhino horn); here it stays in context only, as it should. For the lead's notes: this unit keys the chimpanzee as an ape, the orangutan as the largest tree-dwelling mammal, the spider monkey's gripping tail, rodents' ever-growing teeth (the beaver), the porcupine as a rodent, the rabbit as not one, a hoof as a toenail, moose antlers shed each year and the zebra's one toe."
+}

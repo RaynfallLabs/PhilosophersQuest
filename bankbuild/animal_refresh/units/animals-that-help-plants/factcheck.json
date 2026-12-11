@@ -1,0 +1,268 @@
+{
+ "unit": "animals-that-help-plants",
+ "questions": {
+  "23517856b9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: hawk moths are the night visitors that drink the moonflower's nectar and carry its pollen (main pollinator: nocturnal Sphingidae)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ipomoea_alba",
+     "note": ""
+    },
+    {
+     "claim": "Moonflower opens large fragrant white trumpet-shaped flowers at dusk, each lasting a single night, with a strong evening scent",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ipomoea_alba",
+     "note": ""
+    },
+    {
+     "claim": "Hawk moths fly mostly at night, hover while feeding, sip nectar through a long tongue, and follow the scent to pale night-opening flowers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sphingidae ; https://www.fs.usda.gov/wildflowers/pollinators/animals/moths.shtml",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: honeybee does not come in the dark (forages by day; Grokipedia notes only occasional, minimal daytime bee visits to moonflower)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ipomoea_alba ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8535376",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: monarch butterfly feeds by day and roosts at night",
+     "result": "ok",
+     "source": "https://archive.journeynorth.org/jnorth/tm/monarch/MigrateDayNightQA.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: little brown bat is an insectivore (midges, caddisflies, moths, mayflies), not a nectar feeder; context 'hunts insects, moths among them'",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+     "note": ""
+    }
+   ]
+  },
+  "0d153c3c82": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the lesser long-nosed bat is the primary night pollinator of the saguaro ('main pollinator in the night' is correctly limited to night; day visitors give most fruit set overall)",
+     "result": "ok",
+     "source": "https://www.nps.gov/orpi/learn/nature/lesser-long-nosed-bats.htm ; https://grokipedia.com/page/Saguaro",
+     "note": ""
+    },
+    {
+     "claim": "Saguaro of the Sonoran Desert bears large creamy-white flowers at the tops of trunk and arms; they open at night and close the next afternoon",
+     "result": "ok",
+     "source": "https://www.nps.gov/sagu/learn/nature/saguaro.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: bats migrate north from Mexico each spring as the cacti bloom; long tongue laps the nectar; head covered in pollen",
+     "result": "ok",
+     "source": "https://www.nps.gov/orpi/learn/nature/lesser-long-nosed-bats.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: white-winged dove and honeybee pollinate saguaro flowers by day, not at night (Alcorn, McGregor and Olin 1961, Science: doves, Leptonycteris bats and honey bees each effective)",
+     "result": "ok",
+     "source": "https://digitalcommons.usu.edu/bee_lab_a/87 ; https://grokipedia.com/page/Saguaro",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: elf owl is strictly nocturnal and insectivorous, nests in old woodpecker holes in saguaros; no nectar feeding recorded",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elf_owl",
+     "note": ""
+    }
+   ]
+  },
+  "53fc300cef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the black-and-white ruffed lemur is the main pollinator of the traveller's tree; it pulls open the tough flower bracts with its hands and carries pollen on its muzzle and fur",
+     "result": "ok",
+     "source": "https://www.fs.usda.gov/wildflowers/pollinators/animals/unusual.shtml ; https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur",
+     "note": ""
+    },
+    {
+     "claim": "Traveller's tree flowers are enclosed in stiff/tough bracts that need a strong animal to open them (Kress et al. 1994, Am. J. Bot. 81: 542-551); lemurs are its primary pollinators; Madagascar rainforests",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ravenala ; https://www.fs.usda.gov/wildflowers/pollinators/animals/unusual.shtml ; https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: no hummingbirds live in Madagascar (only the Americas)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hummingbird",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: chameleons eat insects (over 90% arthropods), no nectar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chameleon",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the fossa is a carnivore endemic to Madagascar, lemurs over half its diet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fossa_(animal)",
+     "note": ""
+    }
+   ]
+  },
+  "58e0aee3ba": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the gray squirrel scatter-hoards acorns, and the caches it never recovers sprout into oaks",
+     "result": "ok",
+     "source": "https://ecosystems.psu.edu/research/centers/private-forests/news/go-nuts-for-acorns ; https://extension.unh.edu/blog/2018/10/year-gray-squirrel",
+     "note": ""
+    },
+    {
+     "claim": "Stem: white-tailed deer, wild turkeys, black bears and gray squirrels all eat acorns",
+     "result": "ok",
+     "source": "https://ecosystems.psu.edu/research/centers/private-forests/news/go-nuts-for-acorns ; https://www.nwf.org/Magazines/National-Wildlife/1999/When-Nature-Goes-Nuts",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: deer, turkey and bear are not acorn planters (no source names them as cachers or dispersers; deer sit at the seed-predator end, turkeys grind acorns in the gizzard)",
+     "result": "ok",
+     "source": "https://ecosystems.psu.edu/research/centers/private-forests/news/go-nuts-for-acorns ; https://northernwoodlands.org/outside_story/article/acorns-wildlife",
+     "note": ""
+    },
+    {
+     "claim": "Context: buries acorns one at a time in thousands of little hiding places",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/1999/When-Nature-Goes-Nuts ; https://extension.unh.edu/blog/2018/10/year-gray-squirrel",
+     "note": ""
+    },
+    {
+     "claim": "Context: it 'digs most of them up again in winter'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Eastern_gray_squirrel ; https://northernwoodlands.org/outside_story/article/acorns-wildlife",
+     "note": "Sources disagree on the share recovered: Grokipedia gives 75-95% retrieved (Popular Science cites ~85%), but Northern Woodlands says gray squirrels lose about 70% of the black oak acorns they hide, and a Smithsonian account cites a study of up to 74% not recovered. Fix: 'and digs many of them up again in winter' (the fact sheet itself says exact recovery rates are disputed)."
+    }
+   ]
+  },
+  "4a2c28f711": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the other 2-3 acorns go in the gular pouch (throat and upper esophagus); one in the mouth, one in the bill tip; up to 5 at a time",
+     "result": "ok",
+     "source": "https://celebrateurbanbirds.org/birds/blue-jay/ ; https://hgic.clemson.edu/?p=41614",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: stomach, cheeks and feet; sources list only throat pouch, mouth and bill tip; birds have no cheek pouches",
+     "result": "ok",
+     "source": "https://celebrateurbanbirds.org/birds/blue-jay/ ; https://grokipedia.com/page/Cheek_pouch",
+     "note": ""
+    },
+    {
+     "claim": "Context: buries the acorns one by one; uneaten acorns can sprout into oaks away from the parent",
+     "result": "ok",
+     "source": "https://link.springer.com/doi/10.1007/BF00348043 (Darley-Hill and Johnson 1981, abstract via search: nuts buried singly) ; https://www.shawlocal.com/2016/10/31/good-natured-blue-jays-and-the-gular-pouch/aofwbls",
+     "note": ""
+    },
+    {
+     "claim": "Context: carries them 'often a mile or more'",
+     "result": "uncertain",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/1999/When-Nature-Goes-Nuts ; https://link.springer.com/doi/10.1007/BF00348043",
+     "note": "NWF says 'often a mile or two' and Clemson 'sometimes several miles', but the measured study (Darley-Hill and Johnson 1981, Oecologia, abstract as reported) gives a mean of 1.1 km (about 0.7 mile), range 100 m to 1.9 km, so 'often a mile or more' overstates. Fix: 'sometimes a mile or more' or 'often more than half a mile'."
+    }
+   ]
+  },
+  "d1702bef83": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: far more; Balanites wilsoniana seeds passed through elephants germinated 50.7% against 3% for seeds from fruit collected on the tree (Chapman, Chapman and Wrangham 1992, J. Trop. Ecol. 8: 275-283)",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/balanites-wilsoniana-elephant-dependent-dispersal/9FC7686B0867CA40C217A94FE81B5BD1",
+     "note": ""
+    },
+    {
+     "claim": "Place: a forest in Uganda (Kibale Forest, western Uganda; a later study found 54.9% vs 2.9%)",
+     "result": "ok",
+     "source": "https://nru.uncst.go.ug/handle/123456789/5378",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: far fewer / about the same / none",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/balanites-wilsoniana-elephant-dependent-dispersal/9FC7686B0867CA40C217A94FE81B5BD1",
+     "note": ""
+    },
+    {
+     "claim": "Context: elephants carry the seeds of many forest trees, some many kilometres (Blake et al. 2009: 96 species, up to 57 km)",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2009/04/vanishing-forest-elephants-are-the-congos-greatest-cultivators/ ; https://dspace.stir.ac.uk/handle/1893/19674",
+     "note": ""
+    }
+   ]
+  },
+  "90356af889": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: cedar waxwings swallow berries whole; seeds pass through intact and come out in droppings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cedar_waxwing ; https://mdc.mo.gov/discover-nature/field-guide/cedar-waxwing",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: cracking the seed, pecking off the flesh (pecking noted only for orchard crops, not small juniper cones), hiding food (no caching recorded)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cedar_waxwing ; https://animaldiversity.org/accounts/Bombycilla_cedrorum/",
+     "note": ""
+    },
+    {
+     "claim": "Context: named for the cedar (juniper) berries it eats; flocks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cedar_waxwing",
+     "note": ""
+    },
+    {
+     "claim": "Context/stem: eastern redcedar's ripe cones are bluish; seedlings come up along fence rows from seeds birds drop; waxwings eat the fruit",
+     "result": "ok",
+     "source": "https://research.fs.usda.gov/silvics/eastern-redcedar",
+     "note": ""
+    }
+   ]
+  },
+  "9a1526a5f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: burdock burrs are seed heads whose hooked bracts catch on the fur of dogs and deer, carrying the seeds away",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctium ; https://en.wikipedia.org/wiki/Arctium",
+     "note": ""
+    },
+    {
+     "claim": "Stem: burrs are brown and dry in autumn when they catch on fur",
+     "result": "ok",
+     "source": "https://weedguide.cfaes.osu.edu/singlerecord.asp?id=16 (dispersal from September; dry burs hook onto fur) ; https://www.ontario.ca/document/weed-identification-guide-ontario-crops/common-burdock (mature heads turn brown, via search snippet)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: pollen (a burr is a finished seed head), eating leaf-chewing bugs, loosening soil",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctium",
+     "note": ""
+    },
+    {
+     "claim": "Context: burrs on his clothes and his dog's fur gave Swiss engineer George de Mestral the idea for Velcro (1941)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hook-and-loop_fastener",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "6 ok, 2 uncertain (context wording only; keys and choices all hold). Lane: the waxwing context teaches seed spreading in droppings, which sits next to science T1's keyed fact (berries are eaten so animals spread the seeds); the key itself (swallows it whole) is distinct, so no conflict. The saguaro stem rightly limits the bat to 'main pollinator in the night': Grokipedia says day visitors give most fruit set."
+}

@@ -1,0 +1,315 @@
+{
+ "unit": "animal-parents",
+ "questions": {
+  "2535c41625": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the female robin builds the cup nest of dead grass and twigs, shaping it with her body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "Construction 'performed almost entirely by the female', shaping materials 'from the inside out using her wing and body'; outer layer 'coarse grass, twigs, paper, or moss bound with mud or clay'. Nests on branches 'within the lower half of trees or shrubs'."
+    },
+    {
+     "claim": "Key: wet mud binds the cup and makes it firm",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Turdus_migratorius/",
+     "note": "She lines the inner bowl 'with mud, smearing it with her breast'; Grokipedia: 'bound with mud or clay'."
+    },
+    {
+     "claim": "Wrong choices (spider silk, her spit, tree sap) are not what a robin uses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "No source gives silk, saliva or sap for the robin's nest; mud is its binder."
+    },
+    {
+     "claim": "Context: she smears mud with her breast, then lines the cup with soft grass to cushion the eggs",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Turdus_migratorius/",
+     "note": "'fine grass or other soft material to cushion the eggs'."
+    },
+    {
+     "claim": "Context: hummingbirds weave their nests with spider silk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hummingbird",
+     "note": "Females weave the nest 'using plant down, moss, lichen, and spider silk'."
+    },
+    {
+     "claim": "Context: swiftlets build theirs from their own hardened spit",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edible_bird%27s_nest",
+     "note": "'solidified salivary secretions produced by swiftlets of the genera Aerodramus and Collocalia'. (The black-nest swiftlet works feathers into its saliva; the white-nest swiftlet's nest is pure saliva. True at grade level.)"
+    }
+   ]
+  },
+  "dadb10f705": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: sky-blue eggs, sat on by the mother for about two weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "Eggs 'unmarked sky-blue to blue-green'; incubation '12-14 days', the female 'performs nearly all duties'. ADW: 'Eggs are incubated by the female ... about 14 days'."
+    },
+    {
+     "claim": "Key: a bare patch of skin on her belly (the brood patch) warms the eggs",
+     "result": "ok",
+     "source": "https://archive.journeynorth.org/tm/robin/BroodPatch.html",
+     "note": "In robins 'only the female develops a brood patch', on the belly; she opens her feathers to press the bare patch directly onto the eggs. Grokipedia Brood_patch: 'featherless region of highly vascularized ... skin located on the abdomen or breast'."
+    },
+    {
+     "claim": "Wrong choices (fluffy breast feathers, feet, undersides of wings) are wrong for a robin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brood_patch",
+     "note": "Feathers are shed or parted so bare skin touches the eggs; foot incubation is the boobies' and gannets' way, not a robin's; wings play no part."
+    },
+    {
+     "claim": "Context: full of blood vessels, almost as warm as the inside of her body",
+     "result": "ok",
+     "source": "https://archive.journeynorth.org/tm/robin/BroodPatch.html",
+     "note": "Swollen tissue and widened vessels make the belly skin nearly as warm as the bird's inner body."
+    },
+    {
+     "claim": "Context: boobies warm their eggs on their webbed feet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brood_patch",
+     "note": "Boobies 'rely on webbed feet for heat transfer instead'; gannets 'cradle eggs on their webbed feet'."
+    }
+   ]
+  },
+  "691ba90275": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: very young chicks peck at almost anything, food or not",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730119",
+     "note": "Edgar et al. 2016 (Animals 6:2): 'Very young chicks peck at food and non-food items indiscriminately'."
+    },
+    {
+     "claim": "Key: the hen calls her chicks and pecks at the food to show them",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730119",
+     "note": "On finding food the hen gives 'a characteristic high-pitched rapid vocalisation, which, along with pecking behaviour, attracts the chicks'. Wikipedia Chicken: 'She leads them to food and water and calls them towards food'."
+    },
+    {
+     "claim": "Wrong choice 'Drops a bit into each chick's open beak' is wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicken",
+     "note": "Chicks are precocial and feed themselves; the hen may pick up and drop a tidbit on the ground before them, but does not put food into gaping beaks as a robin does."
+    },
+    {
+     "claim": "Wrong choices 'Swallows it and brings it back up' and 'Carries it back to the nest' are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicken",
+     "note": "The hen leads her chicks to food; she neither regurgitates nor carries food to a nest (the chicks leave the nest about two days after hatching)."
+    },
+    {
+     "claim": "Context: quick, high food calls; she pecks and scratches at the spot; the chicks run to peck there",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730119",
+     "note": "High-pitched rapid call plus pecking; in Nicol and Pope's demonstration hens increased 'food pecking, ground pecking, and scratching'; the display draws the chicks to peck where she pecks."
+    },
+    {
+     "claim": "Context: a robin drops food into its chicks' open beaks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "Both parents feed the nestlings (earthworms, caterpillars, insects); nestlings beg by chirping and are fed in the nest (ADW)."
+    }
+   ]
+  },
+  "b6578a1169": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a red kangaroo joey leaves the pouch for good at about eight months and suckles until about a year",
+     "result": "ok",
+     "source": "https://australian.museum/learn/animals/mammals/red-kangaroo/",
+     "note": "Leaves the pouch permanently at about 235 days; 'will continue to suckle until it reaches 12 months of age'. Grokipedia: 'Full pouch exit occurs around 235-245 days (roughly 8 months)'; weaning at 12 months."
+    },
+    {
+     "claim": "Key: it pokes its head back into her pouch to drink",
+     "result": "ok",
+     "source": "https://blogs.ucl.ac.uk/museums/2015/07/06/specimen-of-the-week-195-the-kangaroo-joey-preserved-on-a-teat",
+     "note": "UCL Grant Museum: young at foot 'still stick their heads in to suckle'. NWF Ranger Rick on the red kangaroo: 'still poking its head back in for drinks of milk'."
+    },
+    {
+     "claim": "Wrong choices: a teat just outside the pouch, a teat between the front legs, milk seeping onto belly fur",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_kangaroo",
+     "note": "The four teats are in the pouch (the joey 'attaches firmly to one of the four teats'; Wikipedia: once in the pouch 'it fastens onto one of the ... teats'). Seeping milk is the monotremes' way."
+    },
+    {
+     "claim": "Context: a platypus mother has no teats; her milk seeps onto her fur and the babies lick it up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Platypus",
+     "note": "She 'secretes milk from specialized skin pores on her abdomen', and 'the puggles lap it directly from her fur'."
+    }
+   ]
+  },
+  "3adfed303b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a Virginia opossum's young stay in her pouch for about two months, then are too big for it but not yet independent",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/blogs/discover-nature-notes/missouris-marsupial-moms-0",
+     "note": "Missouri Dept. of Conservation: 'stay in the pouch for about two months until they are the size of mice and can open their eyes'. Grokipedia: pouch stage 'lasting 2-2.5 months'; dispersal at 4-5 months."
+    },
+    {
+     "claim": "Key: they ride on top of her back as she forages",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Virginia_opossum",
+     "note": "'joeys riding on the mother's back for foraging and protection until approximately 4 months of age'; MDC: they 'crawl onto their mother's back'."
+    },
+    {
+     "claim": "Wrong choices: clinging under her belly, carried one by one in her mouth, in a line holding the one ahead",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Didelphis_virginiana/",
+     "note": "Once out of the pouch the young either stay in the den or ride on her back; no source gives belly-clinging, mouth-carrying (a cat's way) or a caravan (a shrew's way) for opossums. Pouch-age young hang from teats on her belly, but the stem places them past that stage."
+    },
+    {
+     "claim": "Context: they cling to her fur until too heavy to ride at about three and a half months",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/blogs/discover-nature-notes/missouris-marsupial-moms-0",
+     "note": "'until they are too heavy to ride at about 3 1/2 months of age' (Grokipedia says about 4 months; both fit)."
+    },
+    {
+     "claim": "Context: opossums do not sleep hanging by their tails; that is a myth",
+     "result": "ok",
+     "source": "https://www.reconnectwithnature.org/news-events/the-buzz/myth-buster-opossums-do-not-hang-by-their-tails",
+     "note": "'The myth of them sleeping while hanging upside down by their tails just isn't true'; the myth is told as a myth."
+    }
+   ]
+  },
+  "8f6d0e1200": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a Nile crocodile mother buries her eggs in a sandy riverbank and guards them about three months, hardly ever leaving",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nile_crocodile",
+     "note": "Nests on 'sandy shores, dry stream beds, or riverbanks'; she 'guards them for the three-month incubation period' and in some areas 'will only leave the nest if she needs to cool off'. Grokipedia: 'Incubation lasts 80-90 days'."
+    },
+    {
+     "claim": "Key: her babies calling from inside the eggs tell her to dig",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2008/06/080623125006.htm",
+     "note": "Vergne and Mathevon (Universite Jean Monnet, 2008): pre-hatching calls 'tell the mother croc to start digging up the nest'; eight of ten mothers dug at played-back calls. Grokipedia: 'Upon hearing sustained hatching calls from embryos, mothers excavate the mound'."
+    },
+    {
+     "claim": "Wrong choices: sand growing hot, smell of cracking eggs, the river rising",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nile_crocodile",
+     "note": "The chirping 'is the signal for the mother to rip open the nest'; no source gives heat, smell or the river as her cue."
+    },
+    {
+     "claim": "Context: the young chirp just before hatching; she guards the nest throughout and looks after the hatchlings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nile_crocodile",
+     "note": "'females guard hatchling pods for up to 10 weeks' (Wikipedia gives longer protection in some places). The jaw-carrying, T4 extreme-parents' fact, is not keyed."
+    }
+   ]
+  },
+  "3fb0c51558": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the grown elephants form a ring round the calf, facing out",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/older-elephants-know-the-best-anti-lion-moves",
+     "note": "Ed Yong on McComb et al. 2011 (Proc. R. Soc. B): 'The calves go in the middle; the adults face outwards in a formidable defensive ring of tusks and trunks.'"
+    },
+    {
+     "claim": "Wrong choices: hide the calf in tall grass, scatter, stand silent",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/older-elephants-know-the-best-anti-lion-moves",
+     "note": "At lion roars, families bunch together (and may mob the lions); hiding the young is a deer's way, and scattering would expose the calf."
+    },
+    {
+     "claim": "Context: lions seldom attack head-on, so the calf is safest inside the ring",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/older-elephants-know-the-best-anti-lion-moves",
+     "note": "Lions 'never go for a frontal assault' and almost always attack from behind, so bunching thwarts them."
+    }
+   ]
+  },
+  "9366569d72": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Atlantic cod gives its young no care",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Gadus_morhua/",
+     "note": "'There is no indication that any parental involvement exists'; the eggs 'are pelagic, and drift'."
+    },
+    {
+     "claim": "Wrong choice: the Nile crocodile guards its nest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nile_crocodile",
+     "note": "She guards the nest for the three-month incubation and protects the young after."
+    },
+    {
+     "claim": "Wrong choice: mute swans raise their cygnets for months",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mute_swan",
+     "note": "'parental care extends 4-6 months'; the male guards the nest."
+    },
+    {
+     "claim": "Wrong choice: a bottlenose dolphin calf stays with its mother for years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_bottlenose_dolphin",
+     "note": "Nursed 1-2 years; 'the mother-calf bond persists for 3-4 years' (SeaWorld: 3 to 6 years)."
+    },
+    {
+     "claim": "Context: a cod lets its eggs drift in the open sea and neither parent tends them",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Gadus_morhua/",
+     "note": "Pelagic, drifting eggs; no parental involvement by either sex."
+    }
+   ]
+  },
+  "1806d3fe9c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a robin lays three to five eggs and both parents feed the chicks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "'typically 3 to 5 eggs'; 'Both parents actively participate in feeding the nestlings'."
+    },
+    {
+     "claim": "Stem: a green sea turtle nests at night, buries her eggs and returns to the sea",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/green-turtle",
+     "note": "'solitary, night-time nesters'; she then returns to her foraging grounds. Grokipedia: females 'emerging nocturnally' dig an egg chamber 40-60 cm deep."
+    },
+    {
+     "claim": "Key: about 100 eggs in one nest",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/green-turtle",
+     "note": "'Green turtles lay about 110 eggs per nest'; Grokipedia: 'Clutch sizes average 110 eggs (range 75-200)'. A stable figure."
+    },
+    {
+     "claim": "Wrong choices: about 4, about 20, about 5,000",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_sea_turtle",
+     "note": "All fall outside the 75-200 range."
+    },
+    {
+     "claim": "Context: about 110 eggs a nest; several nests in one season",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_sea_turtle",
+     "note": "'Females typically produce 2-5 clutches per season'; NOAA: nests every 2 weeks over several months."
+    },
+    {
+     "claim": "Context: animals that leave their eggs, like sea turtles and most fish, lay many",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Gadus_morhua/",
+     "note": "True at grade level (the cod releases millions; most fish give no care). Lane: the stem and context set the robin's few eggs against the turtle's many, which brushes T3 eggs-births-and-care's trade-off; the key itself (the turtle's count) is this unit's own 'these lay many eggs'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys, wrong choices and contexts check out against Grokipedia, ADW, NOAA, the Australian Museum, the UCL Grant Museum, Wikipedia and Edgar et al. 2016. Two soft notes, not errors: (1) 691ba90275's context says the hen 'teaches' her chicks; the feeding display is called teaching-like in the literature, and 'shows' (as in the key) is the safer word. (2) 1806d3fe9c's last context sentence draws the few-eggs/much-care against many-eggs/no-care contrast that T3 eggs-births-and-care owns as a trade-off; the lead may want it trimmed to the turtle's count alone."
+}

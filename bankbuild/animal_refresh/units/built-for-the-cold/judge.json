@@ -1,0 +1,97 @@
+{
+ "unit": "built-for-the-cold",
+ "questions": {
+  "10d7547584": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Grey' sits next to black; a kid who read 'dark grey skin' somewhere could argue for it.",
+     "fix": "Swap 'Grey' for 'Brown'."
+    }
+   ]
+  },
+  "9649ff8bbe": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Small and round' is the only small choice; the other three are all big (huge, long, tall). A test-wise kid picks the odd one out, helped by 'Arctic' and 'depths of winter' in the stem.",
+     "fix": "Keep the map line's fact but ask what the small ears do, with four live jobs: 'An arctic fox hunts lemmings by listening for them under the snow, yet its ears are small and rounded, far smaller than a desert fox's. What do small ears do for it?' Answer 'Let less heat escape into the cold'; wrong choices 'Keep snow out when it pounces', 'Pick up sounds from under the snow', 'Help it hide against the snow'. (Or re-key on F11: what it wraps over its face and feet to sleep, its bushy tail.)"
+    }
+   ]
+  },
+  "5aaab6d968": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2ebff22469": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The point of its bill' is a dead choice: no kid pictures a standing penguin propping itself on its beak. Only three choices are live.",
+     "fix": "Replace it with 'Its two bent knees' (a penguin's knees are hidden inside its body, so it cannot kneel: a good context line)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'On the coldest days' is not in the sources (F8 says it tips up its feet to keep off the ice, with no weather given).",
+     "fix": "'On the ice it can lift its toes and prop itself on its heels, with help from one more part of its body.'"
+    }
+   ]
+  },
+  "c134316283": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "high",
+     "what": "'Two of its teeth, each up to a metre long' on a sea animal hauling onto ice is a walrus to any young child (the narwhal has one tusk; the seals none), and the stem also prints 'tooth-walker'. The answer is a picture-book fact, and the wonder (tusks used to climb out) is told in the stem, not keyed.",
+     "fix": "Key the job, not the animal: 'A walrus has two tusks, long teeth that can grow to about a metre. What is one of their main jobs?' Answer 'Hauling it out of the sea onto the ice'; wrong choices 'Digging clams out of the sea-floor mud' (the old belief), 'Spearing fish as they swim past', 'Cracking open the shells of clams'. Keep 'tooth-walker' (Odobenus) for the context; what-animal-names-mean sends the name here, and it need not be keyed. Avoid 'making holes in the ice' and 'fighting': both are true uses."
+    }
+   ]
+  },
+  "4cf871ec10": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Gate FLAG no_toddler_recall ('A penguin') is cleared: the fact keyed is where penguins live, not what a penguin is, and polar bears beside penguins is the classic mix-up T1 allows. It is still the easiest question in the unit.",
+     "fix": "Optional: none needed. If the reviser wants it harder, find a northern look-alike that a polar bear surely meets."
+    }
+   ]
+  },
+  "5e6e3b2546": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "efc956b964": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'When soft snow lies deep' is the only reason to mention snow, and it points straight at the key (a hole dug in the snow). The stem sets the solution, not the challenge.",
+     "fix": "Cut the clause: 'A rock ptarmigan, a plump bird of the Arctic and of high mountains, faces winter nights far below freezing. Where does it often spend the night?'"
+    }
+   ]
+  },
+  "bd45978f01": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Beetle grubs' is a weak choice: a caribou is a deer (Santa's reindeer), and 5th graders know deer eat plants. Only three choices are live.",
+     "fix": "Use a plant food a kid might believe: 'Buried acorns' (a squirrel's cache). Avoid grass, sedges, moss, mushrooms and berries: caribou eat some of each in some season."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Plan met (bodies 5, worlds 4). The walrus question is the one high: rewrite it to key what the tusks do, with 'tooth-walker' in the context (what-animal-names-mean's not_here sends the name here). The polar bear sits in three questions (skin, the penguin mix-up, the fox's scraps) and the arctic fox in two, while the snowy owl's feathered toes, the ptarmigan's snowshoe feet and the caribou's hooves appear only as scenery; when the walrus or fox question is rewritten, the reviser may move a key onto one of those. The ptarmigan's snow roost is behaviour more than a body part; it fits the scope's 'what it does in the cold', and winter-ways does not claim it. No blubber key and no science overlap (science T1 keys blubber with dense fur for icy seas only). The no_toddler_recall flag on 'A penguin' is cleared (see that question)."
+}

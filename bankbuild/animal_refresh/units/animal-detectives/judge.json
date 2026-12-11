@@ -1,0 +1,71 @@
+{
+ "unit": "animal-detectives",
+ "questions": {
+  "a45232393b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b5e1672de9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own picture, a heart 'split down the middle into two halves', is a split hoof, and that rules out two of the four choices: a bear leaves a broad five-toed pad and a fox a small four-toed pad, so no 5th grader takes a two-part hoof print for either. Only the deer and the hog stay live, and a student who knows nothing of tracks has a coin toss.",
+     "fix": "Make all four choices split-hoofed animals, as F3's Missouri source names them: 'Fresh prints cross a muddy trail at the edge of a farm. Each one is shaped like a heart split down the middle into two halves, with a sharp point at the front. Which animal made them?' Choices: A deer / A wild pig / A goat / A sheep. (F3: pigs, sheep and goats also leave split prints, but only the deer's is heart-shaped and pointed; F4 for the pig.) Context: add one clause on the goat's and sheep's blockier prints, sourced."
+    }
+   ]
+  },
+  "ebc72dd4f1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "628c6d88fe": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3e4b2b33d9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'How do they know she is the same bird?' is answered by a bare noun phrase ('A numbered band on her leg'); the four choices read as things, not ways.",
+     "fix": "End the stem 'What lets them know she is the same bird?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A spot of paint on her head' is the weakest choice: the stem spans 1956 to 2024, and a careful 10-year-old knows paint does not last 68 years.",
+     "fix": "Swap it for a real look-alike method: 'The pattern of her feathers' (people do know some animals, such as whale sharks, by their markings, but an albatross is not told apart that way)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "FLAG for the fact-checker: F14 says her 1956 band was still on her in 2002; some accounts say Wisdom has worn out and been given several new bands over the decades. The key holds either way, but the context's 'each time biologists read her band again' should match the record.",
+     "fix": "If she was re-banded, write the context as 'A biologist slipped a numbered band onto Wisdom's leg in 1956, and each new band since has carried her record on, so biologists know they have found the same bird.'"
+    }
+   ]
+  },
+  "488d964818": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two choices are dead: a sticker cannot go on a butterfly's thread-thin antenna or its tiny head, and a 5th grader sees that at once. Common sense alone then picks the wing as the only flat surface big enough, so a student who has never heard of monarch tagging gets it. The answer is also a bare location, weak by the Wonder Pattern, though the scope and map line ask for exactly this ('tags on butterflies' wings').",
+     "fix": "Keep the stem; give choices that are all places a 10-year-old could imagine a tag: On one of its wings / Around one of its legs / On its back, between the wings / On the end of its long body. (Monarch Watch places the code sticker on the hindwing's discal cell, F17. F19's radio transmitters are a different device; the stem's 'tiny tag printed with its own code' already excludes them, so 'On its back' stays wrong.)"
+    }
+   ]
+  },
+  "e38ac2c3ed": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "cc92c48205": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The scope's six tools are all here (tracks three times, an owl pellet, a leg band, a wing tag, camera traps, an aquarium); strands past 6, lives 1, worlds 1 as planned. Lanes clean: nothing science keys, no mark and recapture or radio tags (T5 field-science), where monarchs winter left to winter-ways, Wisdom's age told only as 'in her seventies'. Voice clean (no dashes, no exclamation marks, 'they' only for biologists). Two notes for the lead's lead_notes: (1) the tadpole question keys 'the back legs grow first', which is also 'the change from one stage to the next' in T1 metamorphosis's scope; record that animal-detectives owns it so metamorphosis keys a different change. (2) The raccoon question keys a raccoon feeling along creek bottoms for crayfish; T1 who-eats-whom (raccoon as an omnivore) should key what it eats as a class, not crayfish. Three of eight questions use tracks, as the scope asks; the raccoon one is really a foraging question with a track scene, which keeps the set varied. The map line's counting and record-keeping are not asked, which the scope does not require."
+}

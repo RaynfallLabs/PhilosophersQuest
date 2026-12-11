@@ -1,0 +1,238 @@
+{
+ "unit": "born-knowing-or-learned",
+ "questions": {
+  "92ceb1c571": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: within an hour of birth a wildebeest calf can run with its mother and the herd",
+     "result": "ok",
+     "source": "https://www.discoverwildlife.com/mammals/wildebeest-calving",
+     "note": "'Within minutes, a calf can stand, and within an hour it can run with the herd'; 'They can stand within two to five minutes and are able to run with their mothers shortly afterwards'; 'Mobility is their main defence'. Some popular sources give up to a couple of hours, but 'within an hour' is the figure the main sources give."
+    },
+    {
+     "claim": "Context: a calf stands within minutes of birth",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Connochaetes_taurinus/",
+     "note": "ADW: 'Approximately 6 minutes after birth, calves can stand on their own and begin to nurse'; Wikipedia Blue wildebeest: 'can usually stand on their own within a few minutes of birth'."
+    },
+    {
+     "claim": "Stem: calves are born in the middle of the herd; lions and hyenas hunt them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Blue_wildebeest",
+     "note": "Births happen in the middle of the herd, not alone, usually at midday; predators listed include lions and spotted hyenas (Grokipedia: newborn mortality 'due to lions, hyenas, and crocodiles')."
+    },
+    {
+     "claim": "Wrong choice and context: lying hidden in the grass is the gazelle fawn's way, not the wildebeest calf's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomson%27s_gazelle",
+     "note": "Thomson's gazelle calves conceal themselves in vegetation within about an hour of birth, for 'days to weeks', the mother returning 'multiple times daily to nurse'. Wildebeest calves are followers: ADW cites 'the calves innate behavior of following their mothers' and 'Young calves stay very close to their mothers'."
+    },
+    {
+     "claim": "Wrong choices: feeds lying down but cannot yet stand; crawls after its mother on its knees",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Connochaetes_taurinus/",
+     "note": "The calf stands at about 6 minutes and nurses standing; both are plainly wrong within the first hour."
+    }
+   ]
+  },
+  "0c0f0461f8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a mallard duckling pecks up its own food within a day of hatching",
+     "result": "ok",
+     "source": "https://www.ducks.org/conservation/waterfowl-research-science/mallard-life-cycle",
+     "note": "Ducks Unlimited: ducklings 'can walk, swim, and eat on their own as soon as they depart the nest', feeding on invertebrates at or near the water surface; Audubon: the female leads the young 'within a day after hatching' and 'The young are tended by female but feed themselves'; Grokipedia Mallard: ducklings leave the nest within 12-24 hours, following the female to water."
+    },
+    {
+     "claim": "Context: ducklings hatch covered in down, follow their mother to the water within a day, swim and peck up tiny water animals while she guards them",
+     "result": "ok",
+     "source": "https://www.audubon.org/field-guide/bird/mallard",
+     "note": "Audubon: led within a day, feed themselves, may eat mostly aquatic insects; Wikipedia Mallard: precocial, 'fully capable of swimming as soon as they hatch', duckling plumage (down) yellow and black at hatching; Ducks Unlimited: the hen guards the brood and leads it to food."
+    },
+    {
+     "claim": "Wrong choice: a baby robin is fed in the nest for weeks and after it leaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "'Both parents actively participate in feeding the nestlings'; young leave the nest at 13-15 days and depend on parents 2-3 weeks more."
+    },
+    {
+     "claim": "Wrong choice: a baby bald eagle is fed in the nest for weeks and after it flies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bald_eagle",
+     "note": "Eaglets are 'altricial ... blind, and helpless', fed by their parents, stay in the nest 10-12 weeks and depend on parental provisioning 4-12 more weeks."
+    },
+    {
+     "claim": "Wrong choice: a baby barn swallow is fed in the nest for weeks and after it flies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Barn_swallow",
+     "note": "Hatchlings 'naked and blind'; both parents bring insects; nestling phase about 20 days; 'Fledglings remain dependent on parental feeding for several weeks post-fledging'."
+    }
+   ]
+  },
+  "7e2559ef45": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sound of running water sets a beaver building",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beaver",
+     "note": "Beavers start dam-building 'when they hear running water', and 'the sound of a leak in a dam triggers them to repair it'. Grokipedia Beaver dam: the instinct is triggered 'particularly [by] the sound of flowing water'; 'Repairs are prompted by the sound of running water from leaks or overflows'."
+    },
+    {
+     "claim": "Stem: a beaver raised by people, apart from other beavers, still builds (building is inborn)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beaver_dam",
+     "note": "Grokipedia: 'innate drive to construct dams'; hand-reared beavers build without seeing adults; isolated European beaver kits build from 14 days. Popular accounts of Lars Wilsson's Swedish studies (Mental Floss, Gizmodo) agree: young beavers raised apart from their parents built dams on their first try in running water."
+    },
+    {
+     "claim": "Stem and context: building begins right where the sound comes from; captive beavers piled sticks and mud over a loudspeaker playing running water",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/animals/sound-running-water-puts-beavers-mood-build",
+     "note": "Mental Floss and Gizmodo (https://gizmodo.com/how-to-manipulate-a-beaver-1725288635) on Wilsson: 'Whatever they made, they would always build over the speaker'; on concrete they stacked mud and sticks against or over it; with a silent visible leak they covered the speaker instead. Wilsson's 1971 paper (Viltrevy 8: 115-266) is cited by Acta Theriologica for the sound of water flow stimulating building. Caution only: the loudspeaker detail rests on popular accounts (I could not read the original), and Mental Floss tells it in the same passage as the isolation-reared young, which supports 'beavers raised by people, which had never watched another beaver build'. A Harvard researcher (Kennedy) notes flow conditions matter too; the stem's simplification still holds."
+    },
+    {
+     "claim": "Wrong choices: wind in the willows, rain on the pond, ice cracking along the bank",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/animals/sound-running-water-puts-beavers-mood-build",
+     "note": "No source names any of these as a building trigger; in still, silent water the beavers buried themselves in mud and did not build."
+    }
+   ]
+  },
+  "c087f0e8af": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a young cuckoo finds its way to Africa by an inborn sense of direction (born knowing the way)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7205979",
+     "note": "Thorup et al. 2020 (Scientific Reports): juveniles 'rely on their inherent migration programme to locate suitable winter grounds', reaching them 'without being able to rely on guidance from experienced conspecifics', migrating at night 'presumably solitarily'; the translocation experiment points to 'an inherited map'. 'Born knowing the way' is a fair 5th-grade simplification."
+    },
+    {
+     "claim": "Wrong choice: it follows its own parents (context: it never meets them)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7205979",
+     "note": "Juveniles are raised by foster parents of other species and never meet their biological parents."
+    },
+    {
+     "claim": "Wrong choices: it trails the warblers south; it flies with older cuckoos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_cuckoo",
+     "note": "Adults and juveniles 'travel separately'; juveniles migrate alone without guidance (Thorup 2020). Reed warblers also winter in sub-Saharan Africa, but no source has cuckoos following them."
+    },
+    {
+     "claim": "Stem: reed warbler as host in England; young leave late in summer; British cuckoos winter in African rainforest, thousands of kilometres away",
+     "result": "ok",
+     "source": "https://bto.org/our-work/news/press/safely-back-to-africa",
+     "note": "BTO tracking: British cuckoos winter in 'vast African intra-tropical rainforests' (Grokipedia: the Congo Basin); Grokipedia Common cuckoo: juveniles 'follow shortly after fledging in late summer'; the Eurasian reed warbler is among its most frequent hosts. The egg-laying itself is T2's fact and is only scene here."
+    }
+   ]
+  },
+  "607d9736dc": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: orcas off Argentina rush up onto the beach, grab a sea lion and wriggle back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orca",
+     "note": "Grokipedia: in coastal Patagonia orcas propel 'themselves onto beaches to capture sea lion pups hauled out on shorelines'; Wikipedia Orca: off Peninsula Valdes they feed on South American sea lions 'even beaching temporarily to grab prey', then return to the sea."
+    },
+    {
+     "claim": "Stem and context: the young learn it over years from the grown-ups of their pod; stranding can kill a whale",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "Beaching 'is not an instinctive behaviour, and can require years of practice for the young'; adults release prey near juveniles to practise. WCS (https://blog.wcs.org/photo/2021/01/25/killer-whale-legacy-punta-norte-argentina/): 'Adults pass their hunting experience on to the young, teaching them the stranding procedure'. Grokipedia: learned 'from elders rather than innate, with calves observing and imitating over years'."
+    },
+    {
+     "claim": "Wrong choices: hide in the kelp; herd them out into deep water as a team",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "Neither is the Peninsula Valdes hunt; the orcas there take sea lion pups at the water's edge by stranding."
+    },
+    {
+     "claim": "Wrong choice and context: trapping fish in rings of bubbles is the humpback whale's trick",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "The wrong choice is safe (no orca traps sea lions in bubbles). But the context's contrast implies orcas never hunt with bubbles, and Wikipedia's Orca page says Norwegian orcas in carousel feeding 'force the herring into a tight ball by releasing bursts of bubbles or flashing their white undersides'. Humpbacks are the famous bubble-net feeders (Grokipedia Humpback whale: spiralling 'concentric bubble curtains'). Fix: 'a ring of bubbles is how humpback whales trap schools of fish, no use against a sea lion on the sand', or drop the bubble clause."
+    }
+   ]
+  },
+  "c5336b08a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a young chimpanzee reaches its mother's nut-cracking speed at about 10 years old",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365518",
+     "note": "Boesch et al. 2019 (Scientific Reports), Tai Forest: adult performance in nuts per minute reached 'earlier in chimpanzees (at an age of about 10 years)'; 'A minimum of over 10 years of practice is necessary ... before an apprentice reaches the same level of efficiency as adults'. Wrong choices 6 months, 2 years and 20 years are all far off."
+    },
+    {
+     "claim": "Stem: West African chimpanzees crack panda nuts with a stone hammer; the young watch the mother and practise",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365518",
+     "note": "Tai chimpanzees use 'a heavy stone hammer' on panda nuts; young show interest in the tools before 5 years. Grokipedia Chimpanzee: nut cracking in West African communities (Tai, Bossou), passed 'vertically from mothers to offspring'."
+    },
+    {
+     "claim": "Context: panda nuts among the hardest in Africa; young may try for months or years before opening one; mothers lend hammers and share nuts",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365518",
+     "note": "'one of the hardest nut species growing in Africa'; young seen 'attempting to open the nuts for many months and sometimes even years without successfully opening any'; mothers 'facilitate access to their hammers in 272 occasions' and 'share large amount of nuts with them'."
+    }
+   ]
+  },
+  "d65d4c45a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: older meerkats give pups scorpions with the sting removed",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/news/wild-meerkats-school-their-young",
+     "note": "University of Cambridge on Thornton and McAuliffe (2006): 'the older meerkats would kill or disable the prey before providing it to the pups'; 'In the case of the scorpions, they often removed the sting'. Grokipedia Meerkat: pups get 'progressively more challenging prey - starting with dead or disabled scorpions'."
+    },
+    {
+     "claim": "Context: helpers, not only the mother, teach; dead, then disabled, then live prey as the pup grows; a helper nudges the prey to a hesitant pup",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/news/wild-meerkats-school-their-young",
+     "note": "Helpers (group members older than 90 days) teach by 'incrementally introducing dead, injured and then live prey'; a reluctant pup gets the item nudged toward it, and escaped prey is fetched back. The study site is the Kuruman River Reserve in the Kalahari."
+    },
+    {
+     "claim": "Wrong choices: born knowing how to bite off the sting; catch whole scorpions alone from the start; mothers keep them from scorpions",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meerkat",
+     "note": "Pups cannot find their own prey at first and are fed by helpers from about three weeks, reaching foraging independence at about three months; the handling skill is built with help, so none of these is right."
+    },
+    {
+     "claim": "Stem: a scorpion can sting a clumsy pup",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meerkat",
+     "note": "Meerkats have only 'partial physiological resistance to the venom'; disabling scorpions lowers the pups' risk of injury."
+    }
+   ]
+  },
+  "5fff1ddda0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: drinking water with its trunk takes an elephant calf months to learn, with help from its family",
+     "result": "ok",
+     "source": "https://www.elephantvoices.org/elephant-social-learning",
+     "note": "ElephantVoices: newborn calves 'initially have little control over their trunks' and learn by watching mothers and family; ADW (https://animaldiversity.org/accounts/Loxodonta_africana/): calves 'depend on the rest of the herd to teach them how to use their trunks'; SeaWorld: calves begin experimenting with their trunks at four to six months; popular sources put trunk drinking at about 4 to 8 months."
+    },
+    {
+     "claim": "Wrong choices: standing up, nursing, walking beside its mother all come within hours",
+     "result": "ok",
+     "source": "https://seaworld.org/animals/all-about/elephants/care-of-young/",
+     "note": "'Calves are able to stand on their own within minutes of birth'; 'able to walk within one to two hours'; the females 'help guide the calf to nurse almost immediately', and it 'uses its mouth to nurse'; within two days it travels with the herd."
+    },
+    {
+     "claim": "Context: until then a thirsty calf kneels and sucks water straight into its mouth; adults drink by trunk",
+     "result": "ok",
+     "source": "https://www.elephantvoices.org/the-elephant-ethogram/drinking",
+     "note": "Ethogram: drinking is 'sucking water into its trunk and pouring it into its mouth', except 'unskilled calves' 'kneeling down to suck water directly into the mouth'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 uncertain. The uncertain one is a context line only: the orca question's 'trapping fish in rings of bubbles is the humpback whale's trick' implies orcas never use bubbles, but Norwegian orcas herd herring with bursts of bubbles (Wikipedia Orca); a one-clause fix is given. The beaver loudspeaker detail rests on popular accounts of Lars Wilsson's 1971 work (Mental Floss, Gizmodo), consistent with each other and with Grokipedia and Wikipedia on the sound of running water as the trigger; the original paper could not be read. No question keys a fact the science bank keys (no turtles, spider webs, blue tits or dog tricks), no imprinting, and no cuckoo egg-laying as an answer."
+}

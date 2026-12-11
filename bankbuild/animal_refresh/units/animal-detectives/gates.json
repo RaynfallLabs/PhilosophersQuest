@@ -1,0 +1,65 @@
+{
+ "kind": "final",
+ "unit": [],
+ "questions": {
+  "a45232393b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "75c7f013c7": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ebc72dd4f1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 214 > 200"
+   ],
+   "flag": []
+  },
+  "628c6d88fe": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "02fb2f8fc8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 232 > 200"
+   ],
+   "flag": []
+  },
+  "e2eb450b1e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.58 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 249 > 200"
+   ],
+   "flag": []
+  },
+  "e38ac2c3ed": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "cc92c48205": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

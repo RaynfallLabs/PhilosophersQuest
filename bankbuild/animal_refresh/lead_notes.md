@@ -64,3 +64,17 @@ any older not_here line in units.json.
 4. **Science's animal facts stay off limits** (the list above): an animal
    unit may name Tiktaalik, Archaeopteryx and the rest, and teach them in its
    card, but never keys the fact the science bank keys, not even in new words.
+
+## Keyed in the T1 build (2026-12-11)
+
+- **A tadpole's back legs sprout first** is keyed in `animal-detectives`
+  (the aquarium watch). T1 `metamorphosis` keeps it as background and keys
+  other stages.
+- **Status words go stale.** The IUCN moved the green sea turtle to Least
+  Concern in October 2025; no question or card calls sea turtles in general
+  endangered. Wild tigers number about 5,700 (2025) and are rising. Key a
+  status only with the year it was given, or as "rare" in plain words.
+- **"Made of the same stuff as your fingernails" (keratin) is keyed once at
+  T1**: in `body-coverings` (the pangolin's scales). `apes-rodents-and-hoofed-animals`
+  keys a hoof as a nail round a toe tip. No other T1 unit keys keratin (the
+  rhino's horn, a bird's beak) as its answer; name it in a context at most.

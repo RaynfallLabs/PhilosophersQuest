@@ -1,0 +1,267 @@
+{
+ "unit": "built-for-the-cold",
+ "questions": {
+  "10d7547584": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a polar bear's skin is black",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Polar_bear",
+     "note": "'The skin, including the nose and lips, is black and absorbs heat'; Grokipedia Polar bear: 'the underlying skin is black to absorb heat'. White, pink and grey are wrong."
+    },
+    {
+     "claim": "Context: the dark skin soaks up warmth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "Both Grokipedia and Wikipedia say the black skin absorbs heat; told plainly, without the debunked 'hairs pipe light to the skin' story."
+    },
+    {
+     "claim": "Context: each long outer hair is see-through and hollow; the coat looks white because the hairs scatter light",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Polar_bear",
+     "note": "Wikipedia: guard hairs are 'hollow' and 'transparent'; the fur 'appears white because of the backscatter of incident light and the absence of pigment'. Grokipedia: guard hairs 'appear white due to light scattering despite being translucent and lacking pigment'."
+    }
+   ]
+  },
+  "9649ff8bbe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an arctic fox's ears are small and round",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctic_fox",
+     "note": "'Short limbs, small rounded ears, and a short, broad muzzle further reduce exposed surface area'; Wikipedia Arctic fox: 'short, thick ears'. Huge and pointed, long and tufted, tall and slender are all wrong for this fox."
+    },
+    {
+     "claim": "Context: small ears, short muzzle and short legs mean less body sticks out to lose heat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arctic_fox",
+     "note": "Compact body, short muzzle and legs and short thick ears mean 'less heat escapes from its body'; Grokipedia: a low surface-to-volume ratio retains heat."
+    },
+    {
+     "claim": "Stem and context: it hunts lemmings under the snow by hearing, then pounces through the snow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctic_fox",
+     "note": "'acute hearing adapted for detecting small mammals, such as lemmings, moving beneath snow cover', enabling 'precise pouncing'; lemmings are its main prey (up to 90% of prey biomass at rodent peaks)."
+    }
+   ]
+  },
+  "5aaab6d968": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the musk ox has long shaggy hair almost to the ground over a soft underwool",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Muskox",
+     "note": "'long guard hairs that almost reach the ground'; 'The wool, called qiviut, is highly prized for its softness, length, and insulation value'; native to the Arctic."
+    },
+    {
+     "claim": "Stem and context: the underwool (qiviut) is far warmer than sheep's wool, said to be about eight times",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/muskox-designed-for-the-arctic.htm",
+     "note": "NPS Gates of the Arctic: qiviut 'is eight times warmer than sheep's wool'. The stem keys only 'far warmer', and the context hedges the number with 'said to be'."
+    },
+    {
+     "claim": "Context: the longest fur of any North American animal",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/muskox-designed-for-the-arctic.htm",
+     "note": "'The very long outer hair is the longest fur of any North American animal'."
+    },
+    {
+     "claim": "Context: more closely related to sheep and goats than to oxen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Muskox",
+     "note": "'more closely related to sheep and goats than to oxen'; its closest living relatives appear to be the gorals."
+    },
+    {
+     "claim": "Wrong choices: caribou, polar bear, arctic wolf",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Muskox",
+     "note": "None of these has hair reaching nearly to the snow over a prized wool; the musk ox is the one animal the description fits."
+    }
+   ]
+  },
+  "2ebff22469": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an emperor penguin props itself on its heels and its short, stiff tail, toes lifted off the ice",
+     "result": "ok",
+     "source": "https://www.coolantarctica.com/Antarctica%20fact%20file/science/cold_penguins.php",
+     "note": "'King and emperor penguins are able to tip up their feet, and rest their entire weight on a tripod of the heels and tail'; 'when it's very cold' penguins 'rock backwards on their heels, holding their toes up'. Live Science (in search results) describes emperor penguins that 'lift their feet off the ice, lean back into their heels and steady themselves with their tail tips'. Grokipedia Emperor penguin: 'tipping onto their heels minimize contact with frigid ice'; the tail is 'short, stiff, wedge-shaped'."
+    },
+    {
+     "claim": "Wrong choices: flipper tips, feathered belly, point of the bill",
+     "result": "ok",
+     "source": "https://www.coolantarctica.com/Antarctica%20fact%20file/science/cold_penguins.php",
+     "note": "The tripod is heels and tail only; no source has a penguin propping itself on flippers, belly or bill while standing."
+    },
+    {
+     "claim": "Context: layer upon layer of overlapping feathers with soft down underneath",
+     "result": "ok",
+     "source": "https://www.whoi.edu/oceanus/feature/fascinating-facts-about-emperor-penguins/",
+     "note": "WHOI: 'A layer of wooly down next to the skin is covered by dense layers of feathers that overlap like roof tiles'; Grokipedia: a rigid outer layer over 'an insulating underlayer of downy plumules and afterfeathers'."
+    },
+    {
+     "claim": "Stem: Antarctic winter on bare sea ice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_penguin",
+     "note": "Endemic to Antarctica, on coastal fast ice; the only penguin breeding through the Antarctic winter (Wikipedia)."
+    }
+   ]
+  },
+  "c134316283": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the walrus hooks its tusks over the ice edge and hauls itself out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walrus",
+     "note": "Tusks 'aid the walrus in climbing out of water onto ice'; Grokipedia Walrus: tusks function 'for pulling the animal's bulk onto ice floes'."
+    },
+    {
+     "claim": "Stem: two teeth, each up to a metre long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walrus",
+     "note": "'Tusks are elongated canines that are present in both male and female walruses' and can reach about 1 m (Grokipedia: can exceed 1 m)."
+    },
+    {
+     "claim": "Stem: Odobenus means 'tooth-walker'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walrus",
+     "note": "Odobenus is from Greek odous 'tooth' and baino 'walk', 'based on observations of walruses using their tusks to pull themselves out of the water'. Odobenus is strictly the genus name (the species is Odobenus rosmarus, and the walrus is the genus's only living species), so 'its scientific name, Odobenus' is a fair simplification; 'its scientific name begins Odobenus' would be exact if the reviser wants it."
+    },
+    {
+     "claim": "Wrong choices: narwhal, leopard seal, elephant seal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Narwhal",
+     "note": "The narwhal is a whale with usually one long tooth tusk and never hauls out onto ice; leopard seals and elephant seals have no tusks (Grokipedia Leopard seal, Elephant seal)."
+    },
+    {
+     "claim": "Context: tusks are not for digging clams, as people once thought; it finds clams with its whiskers and digs with its snout",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walrus",
+     "note": "'Tusks were once thought to be used to dig out prey from the seabed', but abrasion shows 'they are dragged through the sediment while the upper edge of the snout is used for digging'; it searches for and identifies prey 'with its sensitive vibrissae' (it also clears sediment with jets of water, which the context need not say)."
+    }
+   ]
+  },
+  "4cf871ec10": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a polar bear never meets a penguin in the wild",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/arctic-antarctica-wildlife-myths-explained",
+     "note": "National Geographic: 'There are no penguins in the Arctic or the South Pole'; polar bears hunt and breed on the Arctic pack ice. Grokipedia Penguin: penguins are 'distributed almost exclusively throughout the Southern Hemisphere'."
+    },
+    {
+     "claim": "Context: polar bears live only in the Arctic, around the North Pole",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Polar_bear",
+     "note": "Polar bears 'inhabit the Arctic and adjacent areas' (south to James Bay and Labrador), all in the far north; 'only in the Arctic' is a fair 5th-grade statement."
+    },
+    {
+     "claim": "Context: penguins live in the southern half of the world; the emperor penguin only around Antarctica",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Penguin",
+     "note": "Almost exclusively Southern Hemisphere; the Galapagos penguin, the northernmost, breeds on islands that straddle the equator. Emperor penguin endemic to Antarctica (Grokipedia Emperor penguin)."
+    },
+    {
+     "claim": "Wrong choices and context: walruses, ringed seals and snowy owls share the Arctic with polar bears; bears hunt seals on the sea ice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Polar_bear",
+     "note": "Seals are the main prey, 'particularly ringed seals'; bears 'occasionally hunt walruses both on land and ice'. Grokipedia Snowy owl: 'breeds across the circumpolar Arctic tundra', on coasts of Alaska, Canada, Greenland and Russia where polar bears also live."
+    }
+   ]
+  },
+  "5e6e3b2546": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an arctic fox follows a polar bear for scraps of the seals it kills",
+     "result": "ok",
+     "source": "https://www.ualberta.ca/en/folio/2026/01/predator-and-provider.html",
+     "note": "Andrew Derocher: 'Arctic foxes are the primary scavengers'; 'They'll actually follow polar bears for long distances'. Grokipedia Arctic fox: foxes follow polar bears onto sea ice to eat seal-kill leftovers."
+    },
+    {
+     "claim": "Context: a bear usually leaves part of each seal uneaten; foxes most often clean up the leftovers; a winter backup to lemmings",
+     "result": "ok",
+     "source": "https://www.ualberta.ca/en/folio/2026/01/predator-and-provider.html",
+     "note": "'At least a third of a seal carcass is normally left for scavengers'; foxes are the primary scavengers (gulls, ravens and other bears also feed). Grokipedia Arctic fox calls this scavenging 'a key fallback'; lemmings are the main prey."
+    },
+    {
+     "claim": "Wrong choices: fish the bear knocks out; shelter in the bear's snow dens; safety from wolves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctic_fox",
+     "note": "No source gives any of these as why foxes trail bears; the reason given everywhere is seal leftovers."
+    }
+   ]
+  },
+  "efc956b964": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a rock ptarmigan often spends winter nights in a hole it digs in the snow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rock_ptarmigan",
+     "note": "Grokipedia: in winter 'deep snow allows burrowing for roosting and insulation'; All About Birds (Rock Ptarmigan, in search results): feathered feet help it 'dig snow burrows and tunnels for refuge from severe cold'; Hinterland Who's Who: roosts 'in snow burrows at night'."
+    },
+    {
+     "claim": "Context: at dusk it digs in and hollows out a sleeping room; fluffy snow is mostly trapped air and insulates",
+     "result": "ok",
+     "source": "https://www.audubon.org/news/snow-caves-keep-ptargimans-cozy-cold-winter-nights",
+     "note": "'At dusk, they dig an entrance, then bulldoze their way beneath the surface to hollow out a well-insulated sleeping chamber'; 'Light, fluffy snow can be up to 90 percent trapped air'. The text speaks of ptarmigan generally; the photo is a rock ptarmigan, and Grokipedia ties snow roosting to the rock ptarmigan."
+    },
+    {
+     "claim": "Context: feathered feet carry it over soft snow like snowshoes",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Lagopus_muta/",
+     "note": "'All ptarmigans have feathered feet, which act as snowshoes, allowing the birds to walk in soft snow'."
+    },
+    {
+     "claim": "Stem and wrong choices: a bird of the Arctic and high mountains; not a high branch, a tree hollow or a ground burrow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rock_ptarmigan",
+     "note": "It lives on rocky tundra and alpine meadows 'above the treeline', so branches and tree hollows are out, and no source has it using ground burrows."
+    }
+   ]
+  },
+  "bd45978f01": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a caribou paws through the snow for lichens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reindeer",
+     "note": "Reindeer and caribou use 'their hooves to dig pits through snow up to 60 cm deep to reach lichens' (cratering); SUNY ESF (https://www.esf.edu/news/2026/caribou_survival_lichen_snow_study.php): 'Caribou dig through snow in a behavior known as cratering'."
+    },
+    {
+     "claim": "Wrong choices: tree roots, beetle grubs, spruce cones",
+     "result": "ok",
+     "source": "https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main",
+     "note": "The cold-season diet is lichens, dried sedges and small shrubs; none of the three is what caribou crater for."
+    },
+    {
+     "claim": "Context: in winter a caribou lives almost entirely on lichens",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/articles/lichensandcaribou.htm",
+     "note": "Sources disagree. SUNY ESF says 'In winter ... caribou rely almost entirely on this resource', but Grokipedia Reindeer says lichens 'can comprise 50-80% of their intake depending on availability and region', the NPS cites studies of about 68-71% in late winter, and ADF&G lists dried sedges and small shrubs beside lichens. Fix: 'In winter a caribou lives mostly on lichens'."
+    },
+    {
+     "claim": "Context: reindeer moss is a lichen, not a true moss",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reindeer",
+     "note": "'Lichens such as those in the genus Cladonia, often referred to as reindeer moss'; Grokipedia Cladonia rangiferina: 'a fruticose lichen species'."
+    },
+    {
+     "claim": "Stem and context: big, scoop-shaped hooves dig and spread like snowshoes on soft snow",
+     "result": "ok",
+     "source": "https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main",
+     "note": "ADF&G: 'large, concave hoofs that spread widely to support the animal in snow and soft tundra'; Grokipedia: hooves 'broad and splayed, functioning like snowshoes'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 uncertain. The uncertain one is a context word only: the caribou context's 'almost entirely on lichens' (SUNY ESF) against Grokipedia's 50-80% and the NPS's ~70%; 'mostly on lichens' fixes it. No question keys blubber, white winter coats, huddles, white camouflage or countercurrent exchange (other units' and science's ground). Minor, not an error: the walrus stem calls the genus name Odobenus 'its scientific name'; the walrus is the genus's only living species, so it stands."
+}

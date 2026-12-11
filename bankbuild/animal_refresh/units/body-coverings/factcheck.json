@@ -1,0 +1,333 @@
+{
+ "unit": "body-coverings",
+ "questions": {
+  "2ca9c9a318": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a duck spreads oil from a gland at the base of its tail over its feathers with its bill",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uropygial_gland",
+     "note": "Gland 'located dorsally at the base of the tail'; 'a waxy, oily fluid that birds apply to their feathers during preening'; 'the bill is used to collect and distribute the oil'; well developed in waterbirds such as ducks."
+    },
+    {
+     "claim": "Context: the oil keeps the feathers' tiny hooks and barbs in shape, and well-kept feathers shed water (not the oil itself as a raincoat)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uropygial_gland",
+     "note": "Secretions preserve 'the interlocking barbules and hooklets of feathers, which form the primary barrier against water'; mallards denied the gland had more worn feathers and took up more water. The context states the current view correctly."
+    },
+    {
+     "claim": "Stem: a mallard tips its head under to feed and preens for many minutes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mallard",
+     "note": "Dabbling duck that feeds head-under in shallow water; Grokipedia Preening: mallards often preen more than 10 minutes a session."
+    },
+    {
+     "claim": "Wrong choice / context: powder from crumbly feathers (powder down) is used by herons and parrots, not ducks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Down_feather",
+     "note": "Powder down 'occurs in a few groups of unrelated birds': all parrots, herons, tinamous (Grokipedia adds bustards and some pigeons). Ducks appear in no source's list; 'a duck has none' rests on that absence, which every list agrees on."
+    },
+    {
+     "claim": "Wrong choices: spit from its mouth, mud from the pond",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Preening",
+     "note": "Preening spreads preen-gland oil; neither saliva nor mud is what a duck spreads."
+    }
+   ]
+  },
+  "4a33bb46a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a turtle's shell is joined to its backbone and ribs, so it cannot step out",
+     "result": "ok",
+     "source": "https://askdruniverse.wsu.edu/2025/07/23/turtles-get-shells/",
+     "note": "Hopping out of the shell 'could never happen in real life'; 'The shell is the turtle's backbone and rib cage with the collarbone, shoulder bones and pelvic bones tucked inside.'"
+    },
+    {
+     "claim": "Context: ribs and the middle of the backbone are built into the bone of the shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turtle_shell",
+     "note": "'eight pairs of ribs directly into the shell'; 'eight vertebrae' (the trunk ones) fuse into the neural series. Wikipedia: 'The spine and expanded ribs are fused through ossification to dermal plates'. 'Middle of its backbone' is accurate (neck and tail stay free)."
+    },
+    {
+     "claim": "Context / wrong choice: the shell grows with the turtle, so it never gets too tight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turtle_shell",
+     "note": "Growth by 'appositional bone deposition at the periphery'; scutes grow 'via the addition of successive layers at their bases'."
+    },
+    {
+     "claim": "Wrong choices: not glued on with slime, not merely too heavy to push off",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Turtle_shell",
+     "note": "The shell is fused bone, not attached by any secretion; weight is not the reason."
+    },
+    {
+     "claim": "Stem: the eastern box turtle lives in woods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Box_turtle",
+     "note": "Terrapene carolina: moist woodlands and forest edges of the eastern US."
+    }
+   ]
+  },
+  "055415cc51": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a healthy snake sheds its skin in one piece, turned inside out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moulting",
+     "note": "'effectively turning the moulted skin inside-out'; 'often left in one piece'. Grokipedia Moulting: 'the entire skin in one piece', 'a single inverted tube'. PetMD: a healthy snake 'should shed their skin all in one piece'."
+    },
+    {
+     "claim": "Stem: the eyes turn cloudy for a few days before a shed",
+     "result": "ok",
+     "source": "https://www.petmd.com/reptile/snake-shedding-skin",
+     "note": "Eyes look 'cloudy and bluish' ('in blue'); the whole shed takes 'five to seven days'. Wikipedia Snake skin: the eye 'may become milky'. Hobby and vet accounts give a blue phase of several days."
+    },
+    {
+     "claim": "Context: it rubs its snout on something rough until the skin loosens, then crawls out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moulting",
+     "note": "Snakes rub 'the snout or body against rough substrates'; Wikipedia Snake skin: they 'work their heads against rough surfaces until the old skin breaks'."
+    },
+    {
+     "claim": "Context: the clear scales over its eyes come off with it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snake_skin",
+     "note": "Eye scales 'harden, to be shed with the rest of the old skin'."
+    },
+    {
+     "claim": "Wrong choices / context: a lizard sheds in patches; snakes do not shed in flakes or by splitting down the back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moulting",
+     "note": "'The skins of lizards, in contrast, generally fall off in pieces.' The snake's old skin breaks at the head, not down the back (splitting down the back is the insect pattern)."
+    },
+    {
+     "claim": "Stem: the common garter snake (a real, widespread North American species)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_garter_snake",
+     "note": "'one of the broadest distributions among North American reptiles'."
+    }
+   ]
+  },
+  "8575d3cfc2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a fish's skin makes a coat of slime that guards it against germs and parasites",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slime_coat",
+     "note": "'the coating of mucus covering the body of all fish'; goblet cells in the epidermis produce it. Goldfish and koi study (PMC5591633): the 'slime' coat is 'the first line of defense for fish against parasites and other invading organisms'."
+    },
+    {
+     "claim": "Context: germs and parasites get stuck in the slime and are shed with it; it holds germ-fighting substances",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slime_coat",
+     "note": "'sloughing off microbes which become trapped in the slime coat'; antimicrobial peptides and lysozyme."
+    },
+    {
+     "claim": "Context: rough handling rubs it off and leaves a fish open to infection",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591633",
+     "note": "'Handling trauma physically removes mucus from the fish' (seen through the search summary; the PMC page itself served a browser check). Wikipedia: transport can damage the coat."
+    },
+    {
+     "claim": "Context: scales overlap like the tiles on a roof; a goldfish has overlapping scales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fish_scale",
+     "note": "'Leptoid scales overlap in a head-to-tail configuration, like roof tiles'; Grokipedia Goldfish: 'overlapping cycloid scales'."
+    },
+    {
+     "claim": "Wrong choices: no wax from its scales, no fine hairs, no air held among the scales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fish_scale",
+     "note": "'Most fish are also covered in a layer of mucus or slime which can protect against pathogens'; the protective covering is mucus, not wax, hair or air."
+    }
+   ]
+  },
+  "af56be452b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: pangolin scales are keratin, the same stuff as fingernails",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pangolin",
+     "note": "'They are made of keratin, the same material from which human fingernails and tetrapod claws are made.'"
+    },
+    {
+     "claim": "Stem: overlapping scales cover back, sides and tail; it looks like a pine cone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pangolin",
+     "note": "Dorsal surface 'including the head, trunk, limbs, and tail' scaled; belly soft-skinned. Wikipedia: 'comparable in appearance to a pine cone'."
+    },
+    {
+     "claim": "Context: no other mammal wears big scales like them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pangolin",
+     "note": "'the only placental mammals with large, overlapping keratin scales covering most of their bodies'; armour 'unique among mammals'. The 'big scales' wording rightly leaves aside the small scales on some rodents' tails."
+    },
+    {
+     "claim": "Wrong choices: not bone, teeth or seashell material",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pangolin",
+     "note": "Keratin, not bone (the armadillo's case), dentine/enamel or calcium carbonate."
+    },
+    {
+     "claim": "Context: an armadillo's armour is plates of bone that grow in its skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nine-banded_armadillo",
+     "note": "'dermal ossifications known as osteoderms', 'topped with a keratin layer'."
+    }
+   ]
+  },
+  "8fc5db7f44": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the pink comes from blood showing through from beneath the shell",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/ask-your-weird-animal-questions-whats-a-pink-fairy-armadillo-animals",
+     "note": "The carapace's pink comes from 'blood vessels close to its surface'. Grokipedia: 'This pink hue arises from underlying blood vessels visible through the translucent shell material.'"
+    },
+    {
+     "claim": "Stem: smallest armadillo, of central Argentina, small enough to fit in a hand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo",
+     "note": "'the smallest living armadillo'; 90-115 mm, about 120 g; 'endemic to the deserts and scrub lands of central Argentina'. (Lengths vary by source, 84-150 mm; no length is keyed, and 'fits in a hand' holds for all.)"
+    },
+    {
+     "claim": "Context: shell fastened only along the spine, silky white fur underneath",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo",
+     "note": "'attached to their bodies solely by thin dorsal membranes'; fur 'silky yellowish white'; Grokipedia: 'anchored along the spine', 'fine, silky white fur'."
+    },
+    {
+     "claim": "Context: scientists think the shell may help it give off or keep heat (hedged)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo",
+     "note": "'the shell itself is also thought to help with thermoregulation'. The hedge matches the source."
+    },
+    {
+     "claim": "Wrong choices: not from the ants it eats, not pink hairs, not pink sand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo",
+     "note": "It does eat ants, but no source ties the colour to diet; its hair is white; the colour is blood vessels."
+    }
+   ]
+  },
+  "e2d41cca81": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a frog takes in water by soaking it in through its skin, not by drinking with its mouth",
+     "result": "ok",
+     "source": "https://www.burkemuseum.org/blog/all-about-frogs",
+     "note": "'Frogs do not drink like we do; they absorb water directly through their skin'. Search summary of the physiology literature: most terrestrial amphibians take in water through the skin rather than by oral drinking."
+    },
+    {
+     "claim": "Context: mostly through a drinking patch on the belly and the undersides of the thighs",
+     "result": "ok",
+     "source": "https://www.burkemuseum.org/blog/all-about-frogs",
+     "note": "'an area known as the drinking patch located on their belly and the underside of their thighs'. Wikipedia Frog: 'especially around the pelvic area'; toad studies: the seat patch takes over 70% of the water."
+    },
+    {
+     "claim": "Wrong choices: it does not lap with its tongue or sip through its mouth",
+     "result": "ok",
+     "source": "https://www.burkemuseum.org/blog/all-about-frogs",
+     "note": "Frogs 'do not drink like we do'."
+    },
+    {
+     "claim": "Wrong choice / context: only a tadpole has gills; a grown frog has lungs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frog",
+     "note": "Tadpoles have 'internal gills'; adults breathe with lungs (Burke: 'frogs have lungs like we do'). One fully aquatic species, the Bornean flat-headed frog, has no lungs; the line is true of the leopard frog in the stem and of frogs at this grade's level. Optional tightening: 'a grown leopard frog has lungs instead'."
+    },
+    {
+     "claim": "Stem: a northern leopard frog hunts crickets in a grassy field in summer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Northern_leopard_frog",
+     "note": "Summers in 'grassy fields near water'; active by day and night. Massachusetts state account: crickets and grasshoppers are reported favourite prey."
+    }
+   ]
+  },
+  "984bb60c36": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: tiny algae growing in its fur turn the coat green",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brown-throated_sloth",
+     "note": "Green algae such as Trichophilus 'colonize the hair grooves and impart a greenish hue'. ADW: algae give 'some individuals a greenish appearance'."
+    },
+    {
+     "claim": "Stem: the brown-throated three-toed sloth lives in Central American rainforest",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Bradypus_variegatus/",
+     "note": "'native to South America and southern Central America' (Honduras, Nicaragua, Panama listed)."
+    },
+    {
+     "claim": "Context: three-toed sloth hairs are crossed by cracks that soak up water like a sponge; algae live in the cracks",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2858742",
+     "note": "Suutari et al. 2010: 'irregular transverse cracks'; hair 'absorbs water like a sponge'; the alga obtains 'shelter in the cracks of the hair'."
+    },
+    {
+     "claim": "Context: camouflage is believed but hardly tested (hedged, not keyed)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2858742",
+     "note": "'widely believed' yet 'there is little evidence to substantiate this widely held opinion'; ADW: 'hypothesized to function as camouflage'. Grokipedia states camouflage as fact; the draft's hedge follows the peer-reviewed source, correctly."
+    },
+    {
+     "claim": "Wrong choices: not moss from branches, not leaf juice, not green hairs of its own",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Bradypus_variegatus/",
+     "note": "Its own fur is brown to grayish-brown; the green is algae."
+    }
+   ]
+  },
+  "bfbcf5a72e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sea otter has the densest fur of any animal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_otter",
+     "note": "'its fur is the densest of any animal'. Monterey Bay Aquarium: 'the world's densest fur'."
+    },
+    {
+     "claim": "Stem: up to about a million hairs in a square inch",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-otter",
+     "note": "'more than a million hairs per square inch'; Wikipedia: up to 150,000 per square cm, about 970,000 per square inch. 'Up to about a million' fits both."
+    },
+    {
+     "claim": "Stem: a person has about 100,000 hairs on the head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hair",
+     "note": "'80,000-120,000 total scalp hairs in adults'."
+    },
+    {
+     "claim": "Wrong choice: the fur seal's fur is far less dense",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/resource/peer-reviewed-research/pelage-and-surface-topography-northern-fur-seal",
+     "note": "Northern fur seal about 300,000-350,000 hairs per square inch (Scheffer, USFWS; Alaska Dept. of Fish and Game), roughly a third of the sea otter's."
+    },
+    {
+     "claim": "Wrong choices: the polar bear and the musk ox do not hold the record",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_otter",
+     "note": "The densest-fur record belongs to the sea otter 'of any animal'."
+    },
+    {
+     "claim": "Context: no thick blubber; guard hairs over underfur hold air against the skin; hours of grooming",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_otter",
+     "note": "No fat layer, relies on fur; guard hairs keep the underfur dry and air is held against the skin; 'spend much of their time grooming'. Monterey Bay: 'doesn't have a thick layer of blubber', 'many hours a day cleaning and grooming'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 9 questions check out. Lanes: the pangolin keys keratin 'the same stuff as fingernails', as the lead's 2026-12-11 note directs; the otter keys the densest-fur record and mentions blubber only in context (science T1 keys blubber for icy seas); the frog keys drinking, not breathing (how-animals-breathe) or moist skin as the amphibian mark (animals-with-backbones); the mallard keys the preen oil, not feathers as the mark of birds. Soft spots, none an error: Q1's 'a duck has none' (powder down) rests on every source's list of powder-down birds omitting ducks, with no source saying so outright; Q7's 'a grown frog has lungs instead' has one exception (the lungless Bornean flat-headed frog), so 'a grown leopard frog' would be airtight; Q8 rightly hedges camouflage, though Grokipedia states it as fact (Suutari et al. 2010 found little evidence). Pink fairy armadillo lengths disagree across sources (84-150 mm); the draft keys no length."
+}

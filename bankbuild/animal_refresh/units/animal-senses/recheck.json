@@ -1,0 +1,66 @@
+{
+ "unit": "animal-senses",
+ "questions": {
+  "74bbb45e1b": {
+   "verdict": "pass",
+   "why": "Fixed: the weak choice is now the real mix-up (flies bite). BioKIDS: houseflies taste with their feet, which is why they crawl on food; they smell with their antennae; they do not bite; their mouthparts work like sponges. Context true.",
+   "sources": [
+    "https://www.biokids.umich.edu/critters/Musca_domestica",
+    "https://grokipedia.com/page/Housefly"
+   ]
+  },
+  "b13e4d179b": {
+   "verdict": "pass",
+   "why": "Fixed: the earthworm is out of the stem, so stinging, catching insects and sensing warmth all stay live. The Conversation: the tongue gathers chemicals for the Jacobson's organ in the roof of the mouth ('smelling' is the closest word); the stinging tongue is a myth; fly-catching claims are unlikely. A garter snake has no heat pits (Grokipedia).",
+   "sources": [
+    "https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935",
+    "https://grokipedia.com/page/Common_garter_snake"
+   ]
+  },
+  "734a1be9c3": {
+   "verdict": "pass",
+   "why": "Fixed: the nickname that decoded to the key is in the context, and the choices are now four animals of the same kind. USFWS: channel catfish taste buds spread over the entire body, most around gills and whiskers, 'called a swimming tongue'. Florida Museum: a shark's taste buds line its mouth and throat; adult frogs taste with taste discs on the tongue (Kishida 2023); a snake's are not over its skin. Defining 'taste buds' and asking for the animal is allowed.",
+   "sources": [
+    "https://www.fws.gov/species/channel-catfish-ictalurus-punctatus",
+    "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9992856"
+   ]
+  },
+  "7bec20fac8": {
+   "verdict": "pass",
+   "why": "Fixed: the decimal-shift run is broken (12 million, 40 million, 300 million, 2 billion) and the key is no longer the middle of a pattern. Grokipedia Bloodhound: 230-300 million smell receptor cells, used to find lost hikers; a person has about 5-6 million. Every wrong number is far from any source's figure.",
+   "sources": [
+    "https://grokipedia.com/page/Bloodhound",
+    "https://grokipedia.com/page/Dog"
+   ]
+  },
+  "cb49fe83f2": {
+   "verdict": "pass",
+   "why": "Fixed: the stiff feathers are now the ring round the face, which is right: Wikipedia Facial disc says the stiffer ruff feathers round the rim reflect sound, while the disc's own feathers are transparent to sound and let it through to the ears. The key (funnels faint sounds to its ears) and context are true.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Facial_disc",
+    "https://www.barnowltrust.org.uk/barn-owl-facts/barn-owl-hearing/"
+   ]
+  },
+  "16562566be": {
+   "verdict": "pass",
+   "why": "Fixed: the dead mouse choice is gone and the context now says about twice as sharp (Reymond's wedge-tailed eagle, Nature 1986: twice at best). Key holds as the nearest choice: Iowa DNR and Wikipedia Eagle eye say an eagle's eye is about a person's size; a measured bald eagle eye is 26.6 mm long against a person's 24; the eagle's focal length is about 22 mm against a person's 17, so even a larger golden-eagle eye (some put it over 30 mm) is far nearer 'the same' than 'twice'. Choices stay live.",
+   "sources": [
+    "https://www.iowadnr.gov/news-release/2016-02-18/cool-things-you-should-know-about-golden-eagles",
+    "https://en.wikipedia.org/wiki/Eagle_eye",
+    "https://pubmed.ncbi.nlm.nih.gov/23971217/",
+    "https://www.nature.com/articles/319357a0",
+    "https://grokipedia.com/page/Bird_vision"
+   ]
+  },
+  "28faf05297": {
+   "verdict": "pass",
+   "why": "Fixed: the side-set-eyes clause is in the context, so the owl and cat stay live (the owl through the head-turning mix-up). Grokipedia Rabbit: side eyes give nearly 360 degrees with a small blind spot directly in front of the nose. An owl's field is about 110 degrees; a cat's eyes face forward; eagles have a binocular field in front and a blind sector of about 100 degrees behind the head, so only the rabbit fits.",
+   "sources": [
+    "https://grokipedia.com/page/Rabbit",
+    "https://grokipedia.com/page/Owl",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2943905/"
+   ]
+  }
+ }
+}

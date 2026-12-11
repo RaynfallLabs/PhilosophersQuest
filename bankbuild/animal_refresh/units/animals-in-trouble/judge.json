@@ -1,0 +1,116 @@
+{
+ "unit": "animals-in-trouble",
+ "questions": {
+  "802de5d609": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The mountain gorilla is only a frame: the question asks what a word means, and the key is a definition rather than a fact about the animal. The scope allows 'what endangered means', but the key can stand on the gorilla itself.",
+     "fix": "End the stem 'What does that say about mountain gorillas?' and give four sentences about them: They are at risk of dying out / They are likely to attack people / They are gone forever from Earth / They now live only in zoos."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem gives a status with no year (lead_notes, 2026-12-11: status words go stale; give the year). The IUCN moved the mountain gorilla from Critically Endangered to Endangered in 2018 and its numbers are rising, so the line can go stale.",
+     "fix": "'Scientists have listed the mountain gorilla of central Africa as endangered since 2018.' (The date stays out of the opening.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context, already caught by the fact-checker: 'live in the forests on a chain of volcanoes' is true only of the Virunga gorillas; the Bwindi gorillas (about 459 of 1,063) do not live on volcanoes.",
+     "fix": "'only about a thousand mountain gorillas live in two patches of mountain forest in central Africa, one of them on a chain of volcanoes, where farms, snares and disease threaten them.'"
+    }
+   ]
+  },
+  "738b0d51c5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice not built as 'It ...', and the only one with an emphatic phrase ('Every last one'), so it reads differently from the three parallel wrong choices.",
+     "fix": "'It has died out, every last one', so all four open 'It ...'."
+    }
+   ]
+  },
+  "18bcec960b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem ties the dodo's end to the sailors' coming (first written of in 1598, gone within a century; 'Sailors hunted it, but ... something else'), which steers a careful student toward a cause that came with the ships. Two choices do; the volcano and the storms are natural events the dodo had lived through for ages, so they are the weaker pair. The same people-against-nature pattern recurs in the panda and axolotl questions (see unit notes).",
+     "fix": "Acceptable as it stands, because the natural-disaster idea is a real misconception (F22 list). Dogs, cats and rats were all brought too (F22), so no other ship-borne wrong choice is honest; if anything changes, trim the 1598 clause, which adds the timing cue and is not what is asked."
+    }
+   ]
+  },
+  "1a84bac20b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "high",
+     "what": "Answerable with what a 6-year-old knows: koalas live in trees. Once the stem says a koala cannot outrun the fire, 'Climbs high up into its tree' is the obvious pick for anyone who has seen a picture of a koala; the burrow, the hollow log and playing dead are other animals' tricks. The fact the scope wants (a fire that swallows whole trees defeats the koala's usual defence; Black Summer's toll) is only in the context.",
+     "fix": "Key what a 5th grader cannot guess from 'koalas live in trees'. One option from F11 (it needs a second source; burned koala paws were widely reported in 2020): 'After Australia's Black Summer bushfires of 2019 and 2020, wildlife carers treated many koalas that had lived through the flames. Where were they burned most often?' Their paws / Their ears / Their noses / Their backs (context: they climb down scorched trunks; told plainly, not gory). Or take the map line's 'while some thrive': an animal that moves into a burned forest, if sourced."
+    }
+   ]
+  },
+  "6149d1b58e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Left today' keys a count with no year, and the stem's story of decline stops before the recent rise (lead_notes: about 5,700 wild tigers in 2025, and rising). The key holds until about ten thousand, but neither stem nor context says the count is now climbing.",
+     "fix": "Give the year: 'About how many tigers lived in the wild in 2025?' Add to the context: 'Their numbers have been rising since about 2010, as countries guard them and their forests.'"
+    }
+   ]
+  },
+  "1c1bfe2d46": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that names people, and the strongest lure, 'Bamboo that grows only on high mountains', is undercut by the stem for a student who knows pandas eat almost nothing but bamboo: if they once roamed the low hills, bamboo grew there. 'Floods that drowned the river valleys' is weak (floods go down again), so people against tigers is what is left.",
+     "fix": "Acceptable; if revised, replace the floods with a lure a 10-year-old believes that a source confirms did not drive the retreat. Do not add a second human cause unless it is sourced as false (poaching and road building both touched pandas)."
+    }
+   ]
+  },
+  "6a9b869ec8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The leatherback is ruled out by the stem: the question is about 'the mottled plates of a sea turtle's shell', and the leatherback's own name says its back is leather (the context says it has no hard shell). Only three choices are live.",
+     "fix": "Swap the leatherback for another hard-shelled sea turtle that was not the tortoiseshell source, e.g. 'The Kemp's ridley sea turtle' or 'The olive ridley sea turtle' (source it); the leatherback can stay in the context."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "That the hawksbill in particular gave tortoiseshell is beyond what a typical 5th grader meets (the grade's fact is that people hunted sea turtles for their shells); most students will guess among four names. The grade_note also says the hawksbill is 'named for tortoiseshell'; it is named for its narrow, hawk-like beak.",
+     "fix": "Correct the grade_note; keep the question, as a named-animal wonder at the edge of the grade."
+    }
+   ]
+  },
+  "cb65b6fe82": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem points at people: the last wild axolotls live in 'a web of old canals in Mexico City', all that remains of the lakes, and canals and a city are people's work. The key is the only choice that names people, and 'A long cold spell froze them solid' is near-dead for lakes in Mexico; only the volcano and the earthquakes stay live. A student who knows nothing of the axolotl picks the key.",
+     "fix": "Turn it round so the animal is the answer and the draining is given: 'Lake Chalco, beside Mexico City, was drained for towns and farms, and the wetlands of Xochimilco shrank to a web of canals. Which animal now lives wild only in those canals?' The axolotl / The olm / The hellbender / The mudpuppy (four salamanders; source each one's range: the olm in caves of southern Europe, the hellbender and the mudpuppy in North America). Or keep the question and make all four choices things people did, three of them sourced as false for these lakes."
+    }
+   ]
+  },
+  "34da5d70c0": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts; strands worlds 7, past 2, as planned. The scope is covered: what endangered means (the gorilla), extinct (the passenger pigeon, the dodo), fire (the koala), forests cut (the panda), wetlands drained (the axolotl), hunting (the hawksbill), lost sea ice (the polar bear) and the tiger's fall; floods and droughts are not keyed and pollution is rightly left to T4. Gates: no FLAG lines. A pattern across the unit: in the panda, axolotl and dodo questions the key is the cause people brought and the wrong choices are natural events (a volcano twice, floods or storms twice, a cold spell, earthquakes). Questions come one at a time in play, but a student who has met two of them learns 'the natural disaster is never the answer'; the axolotl fix above breaks the pattern once, and any further rewrite should vary the wrong choices. Lanes clean: nothing science keys (no DDT, no hatchlings heading for the sea), no conservation law, sea turtles are never called endangered as a group. For the lead's notes: this unit keys the pigs and monkeys brought to Mauritius as the dodo's main threat, so T4 island-animals keys the dodo's fearlessness and not the introduced animals; it keys the passenger pigeon's extinction, so T5 why-animals-go-extinct keys why the bird was vulnerable (its need for huge flocks), not its end; it keys the wild tiger count as 'a few thousand'."
+}
