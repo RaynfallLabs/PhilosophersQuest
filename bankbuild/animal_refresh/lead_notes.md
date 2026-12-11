@@ -50,3 +50,17 @@ any older not_here line in units.json.
   elephant is she, Alex the parrot is he). An unnamed animal is "it", or he
   or she when its sex is part of the fact (the emperor penguin father, the
   Photuris female). Never singular "they" (the game's rule).
+
+## Brandon's answers at the pilot stop (2026-12-11: "Yes, all four")
+
+1. **The goal** in config.json is approved as written.
+2. **Curriculum first, wonders inside it.** No "wonders" unit per tier: the
+   famous strange animals sit in the unit whose idea they show (the axolotl in
+   regrowing, the mantis shrimp in eyes). Every unit still leads with its most
+   memorable animals (the Wonder Pattern).
+3. **How we know stays heavy at T4-T5**: the `past` strand keeps 35 at T4 and
+   45 at T5 (experiment and discovery stories; long stems are fine, harvest is
+   untimed). Keep each stem as short as the story allows.
+4. **Science's animal facts stay off limits** (the list above): an animal
+   unit may name Tiktaalik, Archaeopteryx and the rest, and teach them in its
+   card, but never keys the fact the science bank keys, not even in new words.
