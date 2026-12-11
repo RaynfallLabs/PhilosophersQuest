@@ -1,0 +1,345 @@
+{
+ "unit": "defences-and-camouflage",
+ "questions": {
+  "97fff6aef5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: porcupine quills are held in by tiny backward-pointing barbs at the tip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_porcupine",
+     "note": "Grokipedia: tips 'barbed by microscopic, backward-facing scales that facilitate easy skin penetration while resisting removal'."
+    },
+    {
+     "claim": "Stem: lodged quills come out only slowly and painfully",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_American_porcupine",
+     "note": "Wikipedia: barbs lodge in the flesh and are 'difficult and painful to remove'."
+    },
+    {
+     "claim": "Wrong choice: a sticky glue on every tip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_porcupine",
+     "note": "No glue on quills; the barbs alone hold them."
+    },
+    {
+     "claim": "Wrong choice: a venom that swells the skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_porcupine",
+     "note": "Porcupine quills carry no venom."
+    },
+    {
+     "claim": "Wrong choice: tiny suckers along each quill",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_porcupine",
+     "note": "Quills have no suckers."
+    },
+    {
+     "claim": "Stem: a coyote meets a North American porcupine (coyotes are in its range and attack it)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_American_porcupine",
+     "note": "Coyotes are named as predators that 'may attack but do not pose much of a threat'."
+    },
+    {
+     "claim": "Context: a porcupine cannot shoot its quills (myth told as myth); quills come away at a touch or when it swings its tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_porcupine",
+     "note": "Grokipedia: 'Contrary to popular myth, porcupines cannot project or shoot their quills'; quills 'detach easily upon physical contact'; it 'swings its quill-covered tail'. Wikipedia agrees. Wording only (not an error): 'cannot shoot its quills, as old stories say' can be misread as the stories saying it cannot; clearer: 'Old stories say a porcupine shoots its quills, but it cannot:'."
+    }
+   ]
+  },
+  "0e3f037eb7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: hedgehog spines are hairs grown stiff and sharp",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hedgehog",
+     "note": "Wikipedia: 'hollow hairs made stiff with keratin'; Grokipedia Hedgehog: 'modified hollow hairs composed of keratin'."
+    },
+    {
+     "claim": "Wrong choices: bones poking through the skin; scales rolled into points; spikes of thick hard skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hedgehog",
+     "note": "Spines are modified hairs, not bone, scale or skin."
+    },
+    {
+     "claim": "Stem: thousands of spines cover its back and sides",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hedgehog",
+     "note": "'approximately 5,000 to 7,000 stiff, sharp spines' that 'cover the back and sides'; face, legs and underbelly have fur."
+    },
+    {
+     "claim": "Stem: hunts beetles and worms at night along a garden hedge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hedgehog",
+     "note": "European hedgehog diet: beetles (53% of stomachs), earthworms (43%); 'predominantly nocturnal'; name from frequenting hedgerows (Wikipedia)."
+    },
+    {
+     "claim": "Context: keratin, the stuff of fingernails; spines have no barbs and, unlike a porcupine's quills, do not come away at a touch",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hedgehog",
+     "note": "Wikipedia: spines 'not poisonous or barbed and, unlike the quills of a porcupine, do not easily detach'. Keratin named in the context only, as lead_notes allow."
+    }
+   ]
+  },
+  "d05d1585db": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about 25 kinds of scorpion have a sting that can kill a person",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scorpion",
+     "note": "Wikipedia: 'About 25 species (fewer than one percent) have venom capable of killing a human'; Grokipedia: 'only about 25 species pose a significant threat to humans'."
+    },
+    {
+     "claim": "Stem: scientists have named more than 2,500 kinds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scorpion",
+     "note": "Wikipedia 'over 2,500'; Grokipedia 'approximately 2,903 described extant species as of 2025'. 'More than 2,500' stays true as the count rises."
+    },
+    {
+     "claim": "Wrong choices: about 500; about half; nearly all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scorpion",
+     "note": "All far above about 25."
+    },
+    {
+     "claim": "Stem/context: the stinger at the tail tip, used to kill prey and in defence",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scorpion",
+     "note": "Tail 'always ending with a stinger'; 'uses its stinger both for killing prey and defense'."
+    },
+    {
+     "claim": "Context: fewer than one in a hundred; most stings hurt, swell and go numb for a while",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scorpion",
+     "note": "Stings typically cause 'localized pain, swelling, and numbness'; 25 of about 2,900 is under 1%."
+    }
+   ]
+  },
+  "ba8a830e67": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a striped skunk usually first stamps its feet and raises its tail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skunk",
+     "note": "Wikipedia: 'an elaborate routine of hisses, foot-stamping, and tail-high' displays before spraying; Grokipedia: 'foot-stomping, back-arching, and tail-raising'; TPWD: 'stamping both front feet'."
+    },
+    {
+     "claim": "Wrong choice: rolls onto its back and plays dead",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-striped-skunk.htm",
+     "note": "No reliable source credits the striped skunk with playing dead (NPS, Wikipedia, Grokipedia silent; only stink badgers, Mydaus, feign death)."
+    },
+    {
+     "claim": "Wrong choice: curls up into a tight ball",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Skunk",
+     "note": "Not a skunk defence."
+    },
+    {
+     "claim": "Wrong choice: scrambles up the nearest tree",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-striped-skunk.htm",
+     "note": "NPS: the striped skunk's 'stubby legs don't make for good climbing'; only the spotted skunk is a climber, and the stem names the striped skunk."
+    },
+    {
+     "claim": "Stem: enough for five or six sprays, and making more takes over a week",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/articles/species-spotlight-striped-skunk.htm",
+     "note": "Sources disagree. Wikipedia: 'five or six successive sprays', 'up to ten days' to refill; Grokipedia: 10-14 days; NPS: 'about 3 to 5 times' and 'anywhere from 5 to 10 days'. 'Over a week' is contradicted by NPS's 5-day low end and is not what Wikipedia says. Fix: 'the skunk carries only enough for a few sprays, and making more can take as long as ten days.'"
+    },
+    {
+     "claim": "Context: hisses, stamps, tail high; the spotted skunk does a handstand; the black and white coat is a warning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spotted_skunk",
+     "note": "Spotted skunk: 'a unique hand stand'; Wikipedia Skunk: 'black and white aposematic warning coloration'."
+    }
+   ]
+  },
+  "bcb9c3b66a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an octopus squirts a cloud of dark ink as it jets away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Octopus",
+     "note": "Ink cloud 'acts as a smoke-screen or a decoy'; jets by 'expelling a jet of water from the mantle through the siphon'; Grokipedia Cephalopod_ink: Octopus vulgaris ink is 'dense and black'."
+    },
+    {
+     "claim": "Stem: no shell, no spines and not a single bone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Octopus",
+     "note": "Octopuses 'lack the external shell of most molluscs' and have no skeleton; some keep a tiny internal remnant (a pair of stylets), but 'no shell' holds at grade level."
+    },
+    {
+     "claim": "Stem: a seal hunts it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Octopus",
+     "note": "Octopuses are prey for 'pinnipeds' among others."
+    },
+    {
+     "claim": "Wrong choice: a cloud of thick slime (hagfish)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hagfish",
+     "note": "Hagfish slime 'clogs the gills and sensory organs'; octopus ink is mixed with some mucus but is ink, not a slime cloud, so the distractor is not defensible."
+    },
+    {
+     "claim": "Wrong choice: a mass of sticky threads (sea cucumber)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_cucumber",
+     "note": "Some coral-reef sea cucumbers expel 'sticky cuvierian tubules' to 'entangle potential predators'; octopuses do not."
+    },
+    {
+     "claim": "Wrong choice: a slick of bitter oil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Octopus",
+     "note": "Not an octopus defence."
+    },
+    {
+     "claim": "Context: ink coloured black by melanin; smoke screen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Octopus",
+     "note": "'The main pigment in the ink is melanin, which gives it its black colour.'"
+    }
+   ]
+  },
+  "2adf3557d7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in some leaf insects the body edges look like bites chewed out of a leaf",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phylliidae",
+     "note": "'In some species, the edge of the leaf insect's body has the appearance of bite marks.' Grokipedia: markings 'resemble necrotic spots, fungal damage, or insect bite marks'."
+    },
+    {
+     "claim": "Wrong choices: rips torn by wind; curls dried by sun; holes punched by hail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phylliidae",
+     "note": "Neither source describes torn, curled or hail-holed edges; bite marks are the documented damage mimicry."
+    },
+    {
+     "claim": "Stem: Southeast Asian forest; flat and green; wing lines like leaf veins",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phylliidae",
+     "note": "'primarily distributed across the tropical regions of Southeast Asia'; wing veins imitate 'prominent leaf veins and midribs' (Wikipedia: the female forewings' 'midrib and costae')."
+    },
+    {
+     "claim": "Context: rocks as it walks like a leaf in the wind; the stick insect looks like a twig and keeps still by day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phasmatodea",
+     "note": "Phylliidae: 'rocks back and forth, mimicking a real leaf being blown by the wind'; Phasmatodea: resemble twigs, 'remaining absolutely stationary', nocturnal feeders. 'Its cousin the stick insect' is fair: leaf insects are a family within the stick insects' order (Wikipedia calls Phylliidae 'a family of stick insects')."
+    }
+   ]
+  },
+  "8e48b503c3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a ladybug's reflex blood oozes from the joints of its legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coccinellidae",
+     "note": "Drops from the 'tibio-femoral (knee) joints'; Grokipedia: 'from the tibio-femoral joints of their legs'. Adults bleed from leg joints; larvae from dorsal glands (reflex-bleeding literature)."
+    },
+    {
+     "claim": "Wrong choices: corners of the mouth; tip of the body; spots on its back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinellidae",
+     "note": "No source names these sites for an adult ladybug."
+    },
+    {
+     "claim": "Stem: the blood is yellow, bitter and bad-smelling; seven-spot ladybug",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinellidae",
+     "note": "'often yellow or orange', 'emits a foul odor', 'bitter taste and toxicity'; coccinelline is a major alkaloid of Coccinella septempunctata."
+    },
+    {
+     "claim": "Context: 'A ladybug bleeds on purpose from the knee joints'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Coccinellidae",
+     "note": "Sources call it reflex bleeding, triggered by disturbance; 'on purpose' states an intention (FACTCHECK rule 8). Fix: 'A ladybug bleeds by reflex, with no wound, from the knee joints of its legs'."
+    },
+    {
+     "claim": "Context: red and black warn of the taste; a bird that has tried one learns to leave them alone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aposematism",
+     "note": "Ladybirds' 'red-and-black elytra' advertise 'bitter alkaloids'; predators learn 'often after a single negative experience'."
+    }
+   ]
+  },
+  "afcfd9bad6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: each time the seal lifts its head, the stalking polar bear freezes and keeps still",
+     "result": "ok",
+     "source": "https://www.encountersnorth.org/polar-bear-summary/2017/8/2/the-sea-bear",
+     "note": "'stands frozen in place until the seal sleeps again', stopping 'whenever the seal lifts its head'; Polar Bears International and Churchill Polar Bears (via search) agree."
+    },
+    {
+     "claim": "Wrong choices: charges straight at it; backs off; circles round behind it",
+     "result": "ok",
+     "source": "https://www.encountersnorth.org/polar-bear-summary/2017/8/2/the-sea-bear",
+     "note": "The charge comes only at the end, once close enough; not what the bear does each time the seal looks up."
+    },
+    {
+     "claim": "Stem: white coat blends with the snow and ice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "Coat colour 'providing camouflage on snow and ice'."
+    },
+    {
+     "claim": "Context: 'A grown polar bear has no enemies to hide from'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "Grokipedia: adults 'face no significant natural enemies', but people hunt them and big males kill subadults. Fix: 'A grown polar bear has no natural enemies to hide from'."
+    },
+    {
+     "claim": "Context: 'white on white it is hard to see only while it keeps still'",
+     "result": "uncertain",
+     "source": "https://www.encountersnorth.org/polar-bear-summary/2017/8/2/the-sea-bear",
+     "note": "No source says the bear is hidden ONLY when still; movement gives it away more easily, which is why it freezes. Fix: 'for white on white it is hardest to see while it keeps still'."
+    }
+   ]
+  },
+  "e20e739326": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the frog's bright colour tells a bird it is poisonous to eat",
+     "result": "ok",
+     "source": "https://www.ucdavis.edu/climate/news/taking-the-temperature-of-wild-poison-frogs",
+     "note": "'toxic if eaten, but safe to handle'; Wikipedia Oophaga pumilio: 'warning coloration'; Grokipedia Poison_dart_frog: 'vivid aposematic coloration and highly toxic skin secretions'."
+    },
+    {
+     "claim": "Wrong choices: too quick to catch; too small for a meal; can give a painful bite",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aposematism",
+     "note": "The colours advertise toxic skin; the frog does not bite."
+    },
+    {
+     "claim": "Stem: smaller than a quarter; bright red body and navy-blue legs; Costa Rican rainforest",
+     "result": "ok",
+     "source": "https://www.ucdavis.edu/climate/news/taking-the-temperature-of-wild-poison-frogs",
+     "note": "'smaller than a quarter, with bright red bodies and navy-blue limbs', 'Costa Rican forests'; Wikipedia: 17.5-22 mm (a US quarter is about 24 mm), range Nicaragua through Costa Rica to Panama, 'blue jeans' morph in Costa Rica."
+    },
+    {
+     "claim": "Stem: active in broad daylight on the forest floor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oophaga_pumilio",
+     "note": "'diurnal and primarily terrestrial', found 'in leaf litter'."
+    },
+    {
+     "claim": "Context: strawberry poison frog is a poison dart frog; a bird that tastes one learns to leave such colours alone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aposematism",
+     "note": "Oophaga is in Dendrobatidae; avoidance learned 'often after a single negative experience'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong. Four fixes are wording or number fixes outside the keys: the skunk's spray count and refill time differ by source (Wikipedia 5-6 sprays, up to 10 days; NPS 3-5 sprays, 5-10 days; Grokipedia 10-14 days), so the stem should say 'a few sprays' and 'as long as ten days'; the ladybug context's 'on purpose' should be 'by reflex'; the polar bear context needs 'natural enemies' and 'hardest to see while it keeps still'. Optional: the porcupine context's 'cannot shoot its quills, as old stories say' reads two ways. No myth is told as true; no science-bank fact is keyed."
+}

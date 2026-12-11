@@ -1,0 +1,350 @@
+{
+ "unit": "cats-dogs-and-bears",
+ "questions": {
+  "73675db17e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the tiger is the biggest living cat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger",
+     "note": "Grokipedia: 'the largest extant species of the cat family (Felidae)'. Smithsonian National Zoo: 'Tigers are the largest cat species in the world'. Wikipedia hedges that a lion's average may match a small tiger subspecies but 'the largest tigers are bigger than their lion counterparts', so the key holds at grade level."
+    },
+    {
+     "claim": "Wrong choice: the lion is not the biggest; it is second to the tiger",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lion",
+     "note": "'Among felids, the lion is second only to the tiger in size.'"
+    },
+    {
+     "claim": "Wrong choices: jaguar (third-largest) and leopard are smaller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jaguar",
+     "note": "'the third-largest cat in the world after the tiger and lion'."
+    },
+    {
+     "claim": "Context: a large male tiger can weigh about 300 kg, more than a big lion",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/news/how-big-are-tigers-and-more-tiger-facts",
+     "note": "Smithsonian: Amur males up to 660 lb (300 kg); Grokipedia gives males 180-300 kg; lion males about 186-225 kg in southern Africa (Wikipedia), up to about 250 kg."
+    },
+    {
+     "claim": "Context: the house cat is in the same family (Felidae) as the big cats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Felidae",
+     "note": ""
+    }
+   ]
+  },
+  "c7a59617d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: jaguars live in South American rainforests and hunt along riverbanks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jaguar",
+     "note": "Native from northern Mexico to northern Argentina, inhabits tropical rainforests, uses riverbanks when hunting."
+    },
+    {
+     "claim": "Key: a jaguar's rosettes (on its sides) are rings of spots with one or more dots inside",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jaguar",
+     "note": "'an outer ring of spots enclosing one or more smaller central spots'; Panthera.org (Howard Quigley): 'jaguars have spots in the middle of their spots'. The stem rightly limits the question to the sides, since a jaguar's head and legs carry solid spots."
+    },
+    {
+     "claim": "Wrong choice: empty rings are the leopard's, not the jaguar's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rosette_(zoology)",
+     "note": "Leopard: 'smaller, denser rosettes than the jaguar, lacking central spots'. Grokipedia Leopard: 'open rosettes'."
+    },
+    {
+     "claim": "Wrong choice: solid round single spots are the cheetah's",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/cheetah",
+     "note": "'solid black round or oval spots'."
+    },
+    {
+     "claim": "Wrong choice: long spots joining into chains are the ocelot's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ocelot",
+     "note": "'elongated black spots forming chain-like patterns or rosettes on the body'."
+    },
+    {
+     "claim": "Context: each of the four markings matched to its cat",
+     "result": "ok",
+     "source": "https://panthera.org/blog-post/wild-cats-101-jaguars-vs-leopards",
+     "note": ""
+    }
+   ]
+  },
+  "ae43056a8b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the cheetah cannot roar but purrs",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/cheetah",
+     "note": "'Cheetahs do not roar, but they make sounds including purrs, barks, growls, hisses and chirps.' (Grokipedia's cheetah page has one stray line on 'vocalizations like roars' that contradicts its own anatomy section; Smithsonian and Wikipedia are clear.)"
+    },
+    {
+     "claim": "Stem: a mother cheetah calls her cubs with bird-like chirps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cheetah",
+     "note": "Chirp: 'an intense bird-like call'; mothers use chirps to summon 'concealed or lost cubs'. Smithsonian: chirp 'similar to a bird's chirp'."
+    },
+    {
+     "claim": "Wrong choices: lion, tiger and jaguar roar (genus Panthera, the roaring cats)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger",
+     "note": "'The genus Panthera encompasses the roaring cats', listing tiger, lion, leopard and jaguar. Any one of them fails the stem's 'cannot roar'."
+    },
+    {
+     "claim": "Context: the cheetah purrs, growls and hisses",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/cheetah",
+     "note": ""
+    }
+   ]
+  },
+  "bdf0d3fb30": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the red fox belongs to the dog family (Canidae)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_fox",
+     "note": "'classified within the family Canidae (dogs and allies)'."
+    },
+    {
+     "claim": "Wrong choices: cat, weasel and raccoon families are not the fox's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Canidae",
+     "note": "Canidae include 'domestic dogs, wolves, coyotes, foxes'."
+    },
+    {
+     "claim": "Stem: it listens for a mouse under snow, then leaps high and pounces",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-red-fox.htm",
+     "note": "Hears 'the squeak of a mouse' under 'even several feet of snow'; takes 'a flying, high-arcing leap' and lands head first. Grokipedia: 'a high-arcing pounce to strike from above'."
+    },
+    {
+     "claim": "Context: upright, slit-shaped pupils like a cat's",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-red-fox.htm",
+     "note": "'Their vertical pupils are similar to those of cats.'"
+    },
+    {
+     "claim": "Context: wolves, coyotes and pet dogs share the dog family with foxes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Canidae",
+     "note": ""
+    }
+   ]
+  },
+  "b582a2178a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the maned wolf is a wild dog of its own kind (Canidae; neither true wolf nor fox; only species of its genus)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maned_wolf",
+     "note": "'neither a true wolf nor a fox'; 'the only extant species in its monotypic genus' (Chrysocyon). Grokipedia Canidae lists 'Chrysocyon (maned wolf, 1 species)'."
+    },
+    {
+     "claim": "Wrong choices: not a long-legged wolf, not a long-legged fox, not a wolf-fox cross",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/maned-wolf",
+     "note": "'is called a wolf and is closely related to neither'; 'looks more like a long-legged fox than a wolf' (a look, not a kinship, so the fox choice stays wrong)."
+    },
+    {
+     "claim": "Stem: long, thin black legs, red coat, tall grass of a South American plain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maned_wolf",
+     "note": "'elongated black legs, reddish-golden fur'; open grasslands and savannas of central South America (the Cerrado)."
+    },
+    {
+     "claim": "Context: fruit and other plants make up about half of what it eats",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/maned-wolf",
+     "note": "Fruits and vegetables, lobeira foremost, 'makes up 50 percent of the maned wolf's diet'; Grokipedia: fruits 'over 50% of intake'."
+    }
+   ]
+  },
+  "a50c00b042": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a Chihuahua and a Great Dane are one kind of animal (breeds are varieties of one species)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dog_breed",
+     "note": "'A dog breed is a particular strain or variety of the domestic dog'. True whether the dog is named Canis familiaris or Canis lupus familiaris."
+    },
+    {
+     "claim": "Context: dogs of different breeds can have puppies together",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dog_breed",
+     "note": "Crossbreds 'result from deliberate matings between two different purebred dogs'."
+    },
+    {
+     "claim": "Context: a Chihuahua under 3 kg, a Great Dane over 70 kg",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dog",
+     "note": "'from Chihuahuas under 3 kg to Great Danes over 70 kg'. Breed standards cap the Chihuahua near 2.7 kg; the AKC chart gives Great Danes 110-175 lb (50-79 kg), so big ones top 70 kg; read as a range, the line holds."
+    },
+    {
+     "claim": "Wrong choices: leopard/jaguar, black bear/grizzly, lion/tiger are each two species",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jaguar",
+     "note": "Panthera pardus vs P. onca; Ursus americanus vs U. arctos (grizzly a brown-bear subspecies, Grokipedia Grizzly_bear); Panthera leo vs P. tigris."
+    },
+    {
+     "claim": "Lane: one breeds question asking only that two breeds are one kind",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dog_breed",
+     "note": "Within the unit's lane note. Science T3 (natural-and-artificial-selection) names 'the Chihuahua to the Great Dane' in a context but keys artificial selection, not this fact."
+    }
+   ]
+  },
+  "240695c7da": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the giant panda belongs to the bear family (Ursidae)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_panda",
+     "note": "'a species of bear'; 'family Ursidae'; molecular work places it as 'the sister taxon to all other extant Ursidae'. Smithsonian: 'a black-and-white bear'."
+    },
+    {
+     "claim": "Wrong choice: raccoon family (an old, rejected view)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_panda",
+     "note": "'Early taxonomic treatments debated the panda's placement, with some proposing affinity to procyonids (raccoon family)'; analyses resolve it as an ursid, 'rather than a procyonid'."
+    },
+    {
+     "claim": "Wrong choices: cat family, dog family",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_panda",
+     "note": ""
+    },
+    {
+     "claim": "Stem and context: mountain forests of central China; bamboo for hours; bamboo about 99 of every 100 bites",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/giant-panda",
+     "note": "'a few mountain ranges in south central China'; '10 to 16 hours a day foraging and eating'. Grokipedia: bamboo 'over 99 percent of its diet' (a share by amount; 'bites' is a fair child-level wording)."
+    },
+    {
+     "claim": "Context: its Chinese name means 'great bear cat'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_panda",
+     "note": "da xiongmao, 'translating to great bear cat'."
+    }
+   ]
+  },
+  "dc2617700a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a spirit bear is an American black bear",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spirit_bear",
+     "note": "'a subspecies of the American black bear' (Ursus americanus kermodei)."
+    },
+    {
+     "claim": "Stem: white bears on a few islands off the coast of British Columbia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spirit_bear",
+     "note": "Lives on the Central and North Coast of BC; the white form is 'most common on three islands' (Gribbell, Princess Royal, Roderick), 10-20% of the bears there; a recessive MC1R change, so they are born white."
+    },
+    {
+     "claim": "Wrong choices: polar bear, grizzly, Kodiak bear (a brown bear of Alaska's Kodiak Archipelago)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kodiak_bear",
+     "note": "Kodiak bear: brown-bear subspecies endemic to the Kodiak Archipelago. None of the three is the spirit bear."
+    },
+    {
+     "claim": "Context: not an albino; eyes and skin keep their colour",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spirit_bear",
+     "note": "'White Kermode bears are not albinos, as they still have pigmented skin and eyes.'"
+    },
+    {
+     "claim": "Context: black bear coats can be brown, cinnamon, blond or blue-grey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_black_bear",
+     "note": "'jet black, various brown shades, cinnamon (reddish-brown), blonde, blue-gray, and white'; NPS: 'black to gray to cinnamon to white'."
+    }
+   ]
+  },
+  "655da3cc29": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a shoulder hump of muscle marks a grizzly",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/bear-identification.htm",
+     "note": "Grizzly: 'Distinctive shoulder hump'; black bear 'lacks shoulder hump'. Grokipedia: 'A distinctive hump of muscle over the shoulders'."
+    },
+    {
+     "claim": "Wrong choices: tall ears, straight face, short curved claws are black-bear signs",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/bear-identification.htm",
+     "note": "Black bear: ears 'taller and more oval shaped'; face 'straight from between the eyes to tip of muzzle'; front claws 'less than 2 inches long and curved'. Grizzly: ears 'short and round', face 'dished', claws 2-4 inches."
+    },
+    {
+     "claim": "Stem: colour is no help; both can run from blond to black",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grizzly_bear",
+     "note": "Grizzly 'from light blond or tan to dark brown or nearly black'; black bears black to blond (Grokipedia American_black_bear). NPS: 'do not rely on color and size alone'."
+    },
+    {
+     "claim": "Context: the hump powers the front legs for digging roots and dens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grizzly_bear",
+     "note": "The hump 'powers forelimb actions for digging dens', excavating food."
+    },
+    {
+     "claim": "Stem: grizzlies in the Rocky Mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grizzly_bear",
+     "note": "Greater Yellowstone Ecosystem and northern Rockies."
+    }
+   ]
+  },
+  "9d588669f2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'Most four-legged hunters run on their toes, with their heels held high'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Plantigrade",
+     "note": "Unsupported and likely false as worded: Wikipedia lists as plantigrade bears, raccoons, skunks, weasels, badgers and otters (all four-legged hunters) and nearly all reptiles (lizards, crocodiles); no source says most hunters are digitigrade. Fix: 'Cats and dogs run on their toes, with their heels held high off the ground.' (Cats and dogs are digitigrade: Grokipedia Cat, Canidae.)"
+    },
+    {
+     "claim": "Key: the polar bear (as every bear) walks plantigrade, toes, sole and heel on the ground, as a person does",
+     "result": "ok",
+     "source": "https://www.pbs.org/video/bears-paws-and-claws-exo1v8/",
+     "note": "'Bears walk flat on their feet like humans do'; 'toes, sole and heel all touch the ground'. Grokipedia Bear: 'plantigrade paws', 'heel contact with the ground'."
+    },
+    {
+     "claim": "Wrong choices: gray wolf, mountain lion, red fox are digitigrade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Canidae",
+     "note": "Canids 'exhibit a digitigrade posture'; cats digitigrade (Wikipedia Digitigrade names Felidae and Canidae); the cougar is a felid."
+    },
+    {
+     "claim": "Context: bear tracks are sometimes taken for a person's",
+     "result": "ok",
+     "source": "https://www.pbs.org/video/bears-paws-and-claws-exo1v8/",
+     "note": "'bear paw tracks are sometimes are confused with human footprints'."
+    },
+    {
+     "claim": "Context: every bear, the giant panda included, walks flat on its soles",
+     "result": "ok",
+     "source": "https://ielc.libguides.com/sdzg/factsheets/giantpanda/characteristics",
+     "note": "San Diego Zoo fact sheet: the panda's hind foot is 'nearly plantigrade' (most of the foot touches the ground); bears in general plantigrade (Britannica, Grokipedia Bear). Fine at grade level."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 ok, 1 error. The one error is a stem framing line (q 9d588669f2: \"Most four-legged hunters run on their toes\"), not the key; fix by saying \"Cats and dogs run on their toes\". Wikipedia hedges the tiger as the biggest cat (a lion's average can match a small tiger subspecies), but Grokipedia, the Smithsonian and Guinness name the tiger the largest; the key stands. Grokipedia's cheetah page has a stray line on territorial \"roars\" that contradicts its own anatomy section and the Smithsonian; ignored. No keyed fact overlaps the science bank or the sibling units listed in the brief."
+}

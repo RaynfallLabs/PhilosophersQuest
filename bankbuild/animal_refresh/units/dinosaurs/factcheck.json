@@ -1,0 +1,88 @@
+{"unit": "dinosaurs",
+ "questions": {
+  "e9bfd6c6d1": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'dinosaur' is from two Greek words, deinos (terrible, fearfully great) and sauros (lizard): 'terrible lizard'", "result": "ok", "source": "https://grokipedia.com/page/Dinosaur", "note": "Grokipedia: deinos 'fearfully great or terrible', sauros 'lizard or reptile'; coined 1842 by Richard Owen. Wikipedia agrees (https://en.wikipedia.org/wiki/Dinosaur)."},
+    {"claim": "Stem: the word was made to name great beasts known only from fossil bones", "result": "ok", "source": "https://en.wikipedia.org/wiki/Dinosaur", "note": "Owen coined it in 1842 for fossil reptiles and meant it to evoke their size and majesty."},
+    {"claim": "Wrong choice and context: 'Thunder lizard' is Brontosaurus (bronte + sauros)", "result": "ok", "source": "https://grokipedia.com/page/Brontosaurus", "note": "Brontosaurus is treated as a valid genus again (2015)."},
+    {"claim": "Wrong choice: 'Tyrant lizard' is Tyrannosaurus (tyrannos + sauros), not 'dinosaur'", "result": "ok", "source": "https://grokipedia.com/page/Tyrannosaurus", "note": ""},
+    {"claim": "Wrong choice: 'Ancient lizard' is not a meaning of deinos", "result": "ok", "source": "https://grokipedia.com/page/Dinosaur", "note": ""}
+   ]},
+  "1ace2c41d9": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: dinosaurs were reptiles, so the crocodile is in the same group (crocodilians are living reptiles and fellow archosaurs)", "result": "ok", "source": "https://grokipedia.com/page/Reptile", "note": "Reptile page: living reptiles are turtles, squamates, tuatara and Crocodilia; dinosaurs treated as reptiles; Archosauria holds crocodilians, dinosaurs and birds. Minor, optional: 'group of backboned animals' could in a strict reading include amniotes or tetrapods (rhino and armadillo are amniotes too); at grade 5 it plainly means the five big groups and the context says so. If the reviser wants it airtight: 'the same one of the big groups of backboned animals'."},
+    {"claim": "Wrong choice: the rhinoceros is a mammal (odd-toed ungulate) with keratin horns", "result": "ok", "source": "https://grokipedia.com/page/Rhinoceros", "note": ""},
+    {"claim": "Wrong choice: the armadillo is a mammal with a shell of overlapping armour plates", "result": "ok", "source": "https://grokipedia.com/page/Armadillo", "note": ""},
+    {"claim": "Wrong choice: the salamander is an amphibian", "result": "ok", "source": "https://grokipedia.com/page/Salamander", "note": ""},
+    {"claim": "Context: Triceratops, Stegosaurus, T. rex were dinosaurs; Ankylosaurus armoured; today's reptiles are crocodiles, lizards, snakes, turtles", "result": "ok", "source": "https://grokipedia.com/page/Reptile", "note": ""}
+   ]},
+  "1a292b713c": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the heaviest dinosaurs were the long-necked plant-eaters (sauropods); plant-eating sauropods hold all the top spots", "result": "ok", "source": "https://www.nhm.ac.uk/discover/what-is-the-biggest-dinosaur.html", "note": "NHM: 'In lists of biggest dinosaurs, plant-eating sauropods claim all the top spots.' Grokipedia Sauropoda: 'the largest animals to ever walk on land'."},
+    {"claim": "Stem: Argentinosaurus of South America weighed about 70 tonnes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Argentinosaurus", "note": "NHM gives 70 t and 35 m; Wikipedia's recent estimates are 65-80 t (Paul 2019 65-75 t, Campione and Evans 2020 about 75 t, Paul and Larramendi 2023 75-80 t at most). Known from few bones; 'about 70' survives."},
+    {"claim": "Stem: more than ten elephants", "result": "ok", "source": "https://www.nhm.ac.uk/discover/what-is-the-biggest-dinosaur.html", "note": "NHM uses six-tonne African elephants and says Argentinosaurus weighed about as much as twelve."},
+    {"claim": "Wrong choices: two-legged meat-eaters, horned and armoured plant-eaters were all far lighter", "result": "ok", "source": "https://www.nhm.ac.uk/discover/what-is-the-biggest-dinosaur.html", "note": "Largest meat-eaters: Spinosaurus 14 m and 7.4 t, T. rex 13 m and 7 t (NHM)."},
+    {"claim": "Context: Argentinosaurus, Brachiosaurus and Apatosaurus were sauropods, the biggest animals ever to walk on land", "result": "ok", "source": "https://grokipedia.com/page/Sauropoda", "note": ""},
+    {"claim": "Context: T. rex weighed under 10 tonnes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tyrannosaurus", "note": "Every known specimen is estimated under 10 t (Sue 8.4-9.22 t at most, Scotty 8.87 t; NHM 7 t). Grokipedia also cites statistical models that the largest individuals never found could have reached 15 t. Optional safer wording that survives that: 'Even the biggest T. rex ever found weighed about 9 tonnes.'"}
+   ]},
+  "aca5d2b125": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: each T. rex hand had two clawed fingers", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tyrannosaurus", "note": "'The forelimbs had only two clawed fingers', plus a small splint of a third metacarpal (a remnant, not a finger). Grokipedia agrees."},
+    {"claim": "Stem: about 12 metres long", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tyrannosaurus", "note": "Sue 12.3-12.8 m, Scotty 13 m; holotype about 12.3 m (Grokipedia)."},
+    {"claim": "Stem: weighed more than an elephant", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tyrannosaurus", "note": "Modern estimates 5.4-8.0 t, largest specimens about 8.4-9.2 t; a large African bull elephant is about 6 t (NHM)."},
+    {"claim": "Stem: arms only about as long as a man's", "result": "ok", "source": "https://grokipedia.com/page/Tyrannosaurus", "note": "Grokipedia: 'forelimbs about the length of a human arm', about 0.9 m; NHM: 'around one metre long' (https://www.nhm.ac.uk/discover/how-did-tyrannosaurus-use-its-arms.html)."},
+    {"claim": "Wrong choices three, four, five; context: Allosaurus had three fingers", "result": "ok", "source": "https://grokipedia.com/page/Allosaurus", "note": "'Each manus bore three digits tipped with recurved claws.'"}
+   ]},
+  "33895584f0": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: Triceratops, a plant-eater with a skull up to 2.5 m, among the biggest of any land animal", "result": "ok", "source": "https://en.wikipedia.org/wiki/Triceratops", "note": "Largest skull (MWC 7584) estimated at 2.5 m when complete; skull 'among the largest of all land animals'; 'Triceratops were herbivorous'."},
+    {"claim": "Stem and context: a long horn over each eye, a shorter horn on the nose, a wide bony frill, a beak", "result": "ok", "source": "https://grokipedia.com/page/Triceratops", "note": "Brow horns about 1 m (Wikipedia) to 1.2 m, nasal horn shorter; frill up to 2 m wide; parrot-like beak. Grokipedia notes keratin sheaths added length and sharpness."},
+    {"claim": "Wrong choice: Pachycephalosaurus had a thick dome of solid bone, with only knobs and short spikes, no long horns or frill", "result": "ok", "source": "https://grokipedia.com/page/Pachycephalosaurus", "note": "Dome up to about 22-25 cm thick; skull edged with bony knobs and spikes; no frill."},
+    {"claim": "Wrong choice: Parasaurolophus had a long hollow crest, no horns or frill", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parasaurolophus", "note": ""},
+    {"claim": "Wrong choice: Stegosaurus had plates and tail spikes, a small skull, no horns or frill", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stegosaurus", "note": ""}
+   ]},
+  "1dbb308224": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: Ankylosaurus, a broad, low plant-eater with bony armour (osteoderms) set in its skin and a bony tail club", "result": "ok", "source": "https://grokipedia.com/page/Ankylosaurus", "note": "'broad, low-slung body'; osteoderms 'embedded within the skin'; club of fused osteoderms on a stiff handle of tail vertebrae. Wikipedia agrees (https://en.wikipedia.org/wiki/Ankylosaurus)."},
+    {"claim": "Context: tail club up to 60 cm long", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ankylosaurus", "note": "AMNH 5214's club is 60 cm long."},
+    {"claim": "Context: a big club could hit hard enough to break bone", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ankylosaurus", "note": "2009 study: adult clubs could break bones, juveniles' could not; 'big club' matches."},
+    {"claim": "Context: it probably swung its club at attackers such as T. rex", "result": "ok", "source": "https://grokipedia.com/page/Ankylosaurus", "note": "Grokipedia: 'powerful lateral swings targeted at predators such as Tyrannosaurus rex'. Hedged with 'probably', so it stands. But Wikipedia says the 2009 study could not tell predators from rivals, and a 2022 study of the ankylosaurid Zuul (Arbour, Zanno and Evans, Biology Letters) found healed flank injuries pointing to clubbing between rivals (https://www.nhm.ac.uk/discover/news/2022/december/ankylosaurs-may-have-used-tail-clubs-fight-each-other-not-predators.html). Optional, more complete: 'swung its tail club ... at attackers such as T. rex, and perhaps at rivals of its own kind'."},
+    {"claim": "Wrong choices Stegosaurus, Triceratops, Pachycephalosaurus had no tail club; context: Stegosaurus defended itself with tail spikes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stegosaurus", "note": "Wikipedia: spiked tails 'most likely used for defense against predators'; Grokipedia: 'widely interpreted as active defensive weapons'."}
+   ]},
+  "5a7f3ccb64": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: tall, flat plates of bone stood along Stegosaurus's back", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stegosaurus", "note": "Plates were 'highly modified osteoderms (bony-cored scales)' arising from the skin, up to about 100 cm tall; Grokipedia: 'composed of metaplastic bone', upright."},
+    {"claim": "Context: two rows set in a zigzag, the biggest over the hips", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stegosaurus", "note": "'arranged alternating in a staggered double row'; 'The largest plates were found over the hips'."},
+    {"claim": "Context: many scientists think the plates were mainly for show", "result": "ok", "source": "https://grokipedia.com/page/Stegosaurus", "note": "Wikipedia: 'used primarily for display'; Grokipedia: 'probably played a key role in visual display'."},
+    {"claim": "Stem: a plant-eater with a small head and sharp tail spikes it swung", "result": "ok", "source": "https://grokipedia.com/page/Stegosaurus", "note": "Skull small (about 50 cm); 'sharp spikes at the end of its tail' used as defensive weapons. The spike count differs between sources (two or four pairs), but no count is stated."},
+    {"claim": "Wrong choice: a sail of stretched skin belonged to Spinosaurus (a different dinosaur)", "result": "ok", "source": "https://grokipedia.com/page/Spinosaurus", "note": "Sail-like structure of long neural spines covered in soft tissue."},
+    {"claim": "Wrong choices: a crest of long feathers, a ridge of horns", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stegosaurus", "note": "No feathers or horns known on Stegosaurus."}
+   ]},
+  "0809f324eb": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: Velociraptor was feathered and turkey-sized", "result": "ok", "source": "https://www.nhm.ac.uk/discover/velociraptor-facts.html", "note": "NHM: 'turkey-sized predator'; 'We know Velociraptor's body was covered in feathers' (relatives preserved with feathers; quill knobs found in 2007)."},
+    {"claim": "Context: about half a metre tall at the hip", "result": "ok", "source": "https://grokipedia.com/page/Velociraptor", "note": "1.5-2.07 m long, hip height about 0.5 m, about 15 kg."},
+    {"claim": "Stem: lived in what is now Mongolia about 75 million years ago", "result": "ok", "source": "https://grokipedia.com/page/Velociraptor", "note": "About 75 to 71 million years ago, Mongolia and northern China."},
+    {"claim": "Stem: a big curved claw on each foot", "result": "ok", "source": "https://grokipedia.com/page/Velociraptor", "note": "Enlarged sickle claw on the second toe of each foot."},
+    {"claim": "Wrong choices: scales; as tall as a grown man. Context: the films made it bigger and scaly", "result": "ok", "source": "https://grokipedia.com/page/Velociraptor", "note": "Jurassic Park showed it about 3 m long with scaly skin, drawn from Deinonychus."}
+   ]},
+  "fe865ff528": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: many scientists think the crest made low calls heard far away", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parasaurolophus", "note": "'used its crest as a resonating chamber to produce low frequency sounds'; Grokipedia: 'low-frequency calls suitable for long-distance communication'."},
+    {"claim": "Stem: a duck-billed plant-eater about 9 metres long", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parasaurolophus", "note": "'could reach over 9 metres'; P. walkeri type about 9.45 m; Grokipedia 9-10 m."},
+    {"claim": "Stem: a long hollow crest curving back, with tubes from the nostrils", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parasaurolophus", "note": "'distinct tubes leading from each nostril to the end of the crest'."},
+    {"claim": "Wrong choice: breathe with its head under water (snorkel)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parasaurolophus", "note": "'there is no hole at the end of the crest for a snorkeling function'."},
+    {"claim": "Wrong choice: hold extra air for long dives", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parasaurolophus", "note": "'The proposed air reservoir would have been insufficient for an animal the size of Parasaurolophus'."},
+    {"claim": "Wrong choice: smell its food from far away", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parasaurolophus", "note": "'olfactory nerves and corresponding sensory tissue were largely outside' the crest's passages."},
+    {"claim": "Context: a low, rumbling call, rather like a trombone; the crest easy to see", "result": "ok", "source": "https://newsreleases.sandia.gov/scientists-use-digital-paleontology-to-produce-voice-of-parasaurolophus-dinosaur/", "note": "Sandia's model: 'a resonating low-frequency rumbling sound'; the crest 'shaped something like a trombone'. Wikipedia: the crest 'has clear value as a visual signal'."}
+   ]},
+  "0048e4183f": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: Apatosaurus's peg-like teeth stripped leaves and it swallowed them whole, unchewed", "result": "ok", "source": "https://grokipedia.com/page/Apatosaurus", "note": "'peg-like, spatulate teeth confined to the anterior portion of both jaws'; food 'primarily ingested whole'; it sheared plants rather than grinding or chewing. Grokipedia Sauropoda: teeth 'suited to cropping or stripping plants rather than chewing'; diplodocids had 'narrower, pencil-like or peg-shaped teeth'; 'sauropods likely swallowed food whole'. Wikipedia calls the teeth 'spatulate (chisel-like)', so 'thin ... shaped like pegs' is the usual simplification, true for a diplodocid."},
+    {"claim": "Stem: a giant plant-eater as heavy as several elephants", "result": "ok", "source": "https://en.wikipedia.org/wiki/Apatosaurus", "note": "Average 16.4-22.4 t, some estimates higher (Grokipedia 18-30 t): three or more six-tonne elephants."},
+    {"claim": "Wrong choice: chewed leaves into paste", "result": "ok", "source": "https://grokipedia.com/page/Sauropoda", "note": "Sauropods did not chew; Wikipedia Dinosaur: sauropods 'were not oral processors'."},
+    {"claim": "Wrong choices: cracked hard nuts and seeds; dug up roots and bulbs", "result": "ok", "source": "https://grokipedia.com/page/Apatosaurus", "note": "Weak bite (about 1-2 kN), teeth only at the front for cropping leaves and branches; diet ferns, cycads, conifers, horsetails."},
+    {"claim": "Context: sharp, saw-edged teeth like T. rex's show a meat-eater", "result": "ok", "source": "https://grokipedia.com/page/Tyrannosaurus", "note": "'banana-shaped, serrated teeth'; Grokipedia Dinosaur: theropods had 'recurved serrated teeth'."}
+   ]}
+ },
+ "unit_notes": "All ten keys, wrong choices and contexts check out against Grokipedia, Wikipedia, the NHM and Sandia. No myth told as true; T. rex is written 'T. rex' throughout; Velociraptor is feathered and turkey-sized. No question keys a fact owned by a sibling unit or by science (Q10 keys stripping and swallowing whole, not grinding teeth for grass). Three optional wording notes, none an error: Q2 'group of backboned animals' could be tightened; Q3's context 'T. rex weighed under 10 tonnes' holds for every specimen found but statistical guesses for unfound giants reach 15 t ('the biggest T. rex ever found weighed about 9 tonnes' survives); Q6's context could add that a 2022 study suggests ankylosaurids also clubbed rivals of their own kind."}

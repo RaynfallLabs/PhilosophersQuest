@@ -81,3 +81,13 @@ F27. A gray squirrel's bushy tail is nearly half the length of its body; it help
 - Old-bank quarry checked and not used: the elephant's 330-mph suction (2021 study; a T4 mechanism), the beaver's lips closing behind its teeth and its clear third eyelid (sourced on Wikipedia, but left for a later unit), the giraffe's necking (here background in F3 only).
 - The trunk's muscle count: the popular "40,000 muscles" is not used; Wikipedia and Grokipedia give up to 150,000 muscle bundles (fascicles), and no question keys a number.
 - The PBS spicule line was read in a search summary, not on the page itself; the spicules are corroborated by Grokipedia and the San Diego Zoo, and appear only in a context.
+
+## Added at the revision (2026-12-11)
+
+F28. A male fiddler crab has one huge claw, used mainly for signalling and for fights; he stands at the mouth of his burrow and waves it to draw in females. Sources: https://grokipedia.com/page/Fiddler_crab ("the oversized male claw is used not only for feeding but primarily for visual signaling and combat"; males "rhythmically wave their enlarged major claw")
+
+F29. A pistol (snapping) shrimp's enlarged claw snaps shut so fast that it shoots out a jet of water and a collapsing bubble with a very loud pop, which can stun small animals such as fish fry. Sources: https://grokipedia.com/page/Alpheidae ("capable of stunning small invertebrates such as fish fry and amphipods"; "acoustic pulses as loud as 210 dB")
+
+F30. The American lobster's crusher is "specialized for crushing hard prey"; Grokipedia names no claw waving and no claw sound (its one sound comes from rubbing its antennae on its shell). A male holds the female with his crusher when they mate, and lobsters raise their claws at rivals; the draft's fact-check found Wikipedia's courtship done "with claws closed". So the crusher neither waves to win a mate nor snaps shut with a pop. Sources: https://grokipedia.com/page/American_lobster ; https://en.wikipedia.org/wiki/American_lobster
+
+F31. A hippo does not float: its dense, heavy leg bones make it sink, and it gallops or bounds along the river bottom instead of swimming. It leaves the water at dusk to graze, mostly at night. Its nostrils and ears close when it goes under, and a dive lasts up to about six minutes. Sources: https://grokipedia.com/page/Hippopotamus ("do not swim buoyantly like aquatic mammals but instead gallop or bound along the riverbed"; "dense, osteosclerotic bones in the limbs"; "sink rapidly in water"; "emerge from water at dusk to graze"; "valvular closures for submersion"; dives "up to six minutes")

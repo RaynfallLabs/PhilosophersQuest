@@ -1,0 +1,54 @@
+{
+ "unit": "cats-dogs-and-bears",
+ "questions": {
+  "e021176f01": {
+   "verdict": "pass",
+   "why": "Opener now builds the size contrast; house cat averages 4-5 kg; tiger the largest cat.",
+   "sources": [
+    "https://grokipedia.com/page/Cat",
+    "https://grokipedia.com/page/Tiger",
+    "https://nationalzoo.si.edu/animals/news/how-big-are-tigers-and-more-tiger-facts"
+   ]
+  },
+  "7ab59e5e55": {
+   "verdict": "pass",
+   "why": "Now asks the sound, so the stem rules nothing out; mothers chirp to summon concealed cubs; cheetahs do not roar; no croak or bellow in Wikipedia's full list.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cheetah",
+    "https://nationalzoo.si.edu/animals/cheetah"
+   ]
+  },
+  "a50c00b042": {
+   "verdict": "pass",
+   "why": "Dead lion/tiger pair replaced by mountain lion/African lion (Puma concolor, Felinae, against Panthera leo), a real name mix-up; interbreeding proof dropped from the context.",
+   "sources": [
+    "https://grokipedia.com/page/Cougar",
+    "https://grokipedia.com/page/Dog_breed"
+   ]
+  },
+  "240695c7da": {
+   "verdict": "pass",
+   "why": "Dead dog-family choice replaced by 'A family all its own' (the old Ailuropodidae proposal); panda is a bear, sister to all other living bears.",
+   "sources": [
+    "https://grokipedia.com/page/Giant_panda"
+   ]
+  },
+  "1b6af3bb71": {
+   "verdict": "pass",
+   "why": "Colour line trimmed so it no longer half-teaches the spirit bear; NPS signs confirmed.",
+   "sources": [
+    "https://www.nps.gov/articles/bear-identification.htm",
+    "https://grokipedia.com/page/Grizzly_bear"
+   ]
+  },
+  "f8dfd76424": {
+   "verdict": "pass",
+   "why": "Unsupported 'most hunters' claim gone; each wrong choice a different family, all digitigrade (hyenas listed); bears plantigrade.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Digitigrade",
+    "https://en.wikipedia.org/wiki/Plantigrade",
+    "https://www.pbs.org/video/bears-paws-and-claws-exo1v8/"
+   ]
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "unit": "built-for-the-desert",
+ "questions": {
+  "c60267e8ca": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a dromedary's hump is mostly fat (fatty tissue, an energy reserve)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "Grokipedia: fibrous tissue enclosing fat deposits up to 36 kg; San Diego Zoo: 'They store fat, not water.'"
+    },
+    {
+     "claim": "Wrong choice: a pouch of water (the famous myth, told as wrong)",
+     "result": "ok",
+     "source": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a knot of muscle; a sac of blood",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "The hump is fibrous tissue and fat; no source makes it muscle or blood."
+    },
+    {
+     "claim": "Stem: the hump shrinks and sags when the camel goes short of food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "Grokipedia: with malnutrition 'the fat-storing dorsal hump flattens and sags'."
+    },
+    {
+     "claim": "Stem: can cross the desert for days with little to eat or drink",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/camel",
+     "note": ""
+    },
+    {
+     "claim": "Context: up to about 35 kg of fat, burned for energy when food runs short",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "Grokipedia gives up to 35 kg in a typical adult (36 kg elsewhere on the page)."
+    },
+    {
+     "claim": "Context: 'It holds no water at all, whatever the old stories say.'",
+     "result": "uncertain",
+     "source": "https://www.livescience.com/32366-why-do-camels-have-humps.html",
+     "note": "Sources say the hump is not a water store, but 'no water at all' overstates it: fat tissue holds some water, and burning hump fat yields a little metabolic water (Waikato bioblog, Live Science on the myth). Fix: 'It is not a water tank, whatever the old stories say.'"
+    }
+   ]
+  },
+  "e06001579f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a dromedary can go a week or more without drinking",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/camel",
+     "note": "San Diego Zoo: 'A camel can go a week or more without water'; Grokipedia: up to two weeks."
+    },
+    {
+     "claim": "Stem: a thirsty camel drinks more than 100 litres",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "Grokipedia: 100-150 litres; San Diego Zoo: up to 145 litres in one session."
+    },
+    {
+     "claim": "Key: about ten minutes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "Grokipedia: '100-150 liters in as little as 10 minutes'; ZooParc Overloon dromedary page (zooparc.nl): 100 litres in 10 minutes; Ranger Rick: about 102 litres in 10 minutes. (An outlier, WTAMU, gives 200 litres in three minutes, which still fits no wrong choice.)"
+    },
+    {
+     "claim": "Wrong choices: about two hours; most of a day; two or three days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "All far longer than any source gives."
+    },
+    {
+     "claim": "Context: the water goes into its stomach and blood, not its hump",
+     "result": "ok",
+     "source": "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/",
+     "note": "WTAMU: 'the water goes into the animal's digestion and circulatory system.'"
+    }
+   ]
+  },
+  "a237f99293": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the fennec fox is the smallest fox in the world and lives in the Sahara",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/fennec-fox",
+     "note": "Smithsonian: 'the smallest of the canids', 'throughout the Sahara Desert'; Grokipedia: 'the smallest species of canid'."
+    },
+    {
+     "claim": "Stem: ears up to 15 cm long, the biggest for its size in the dog family",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/fennec-fox",
+     "note": "Smithsonian: 10.2-15.2 cm; 'the largest ears relative to their body size of any member of the canid family'."
+    },
+    {
+     "claim": "Key: the ears give off body heat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fennec_fox",
+     "note": "Grokipedia: blood-vessel networks 'dissipate excess body heat through radiative cooling'; Smithsonian: ears 'dispel heat'."
+    },
+    {
+     "claim": "Wrong choices: shade its eyes; fan cool air across its face; store water",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Vulpes_zerda/",
+     "note": "No source gives the ears any of these jobs; the two named jobs are shedding heat and hearing prey."
+    },
+    {
+     "claim": "Context: blood in the thin ears lets heat escape; the ears also hear prey under the sand",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/fennec-fox",
+     "note": "Smithsonian: ears 'dispel heat and track down prey underneath the sand'."
+    }
+   ]
+  },
+  "568455636f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the thorny devil is a small spiky lizard of the Australian desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thorny_devil",
+     "note": "Up to about 20-21 cm; endemic to Australia's arid and semi-arid regions."
+    },
+    {
+     "claim": "Stem: it drinks while standing in a puddle, its jaws working as it swallows, without putting its mouth to the water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thorny_devil",
+     "note": "Wikipedia: it collects water by touching it with its body, usually its limbs; 'active ingestion (drinking) is observable by jaw movements when moisture is plentiful'. Phys.org (2016): a lizard set in a small bucket of water filled its tubes, then swallowed."
+    },
+    {
+     "claim": "Key: water travels along tiny grooves in its skin to its mouth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thorny_devil",
+     "note": "Grokipedia: 'Fine grooves between the scales also channel moisture toward the mouth via capillary action.' Phys.org: 'the tubes all lead to the back of the mouth.'"
+    },
+    {
+     "claim": "Wrong choices: tiny holes in its scales; hollow tubes inside its spines; up through its nostrils",
+     "result": "ok",
+     "source": "https://phys.org/news/2016-11-thorny-devil-skin-gravity.html",
+     "note": "The channels lie between overlapping scales on the skin's surface, not through scales, inside spines or by the nose."
+    },
+    {
+     "claim": "Context: grooves work like drinking straws; it drinks from a puddle, rain, or damp sand it shovels onto its back",
+     "result": "ok",
+     "source": "https://phys.org/news/2016-11-thorny-devil-skin-gravity.html",
+     "note": "Phys.org: water 'sucked into the tubes like a child with a straw'; pushing sand onto its back lets water move down; Grokipedia: full hydration from rainfall or shoveling sand onto the body."
+    }
+   ]
+  },
+  "e62e58b999": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the sidewinder is a small rattlesnake of the Mojave and Sonoran Deserts, on loose sand dunes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crotalus_cerastes",
+     "note": "Grokipedia: mainly in the Mojave and Sonoran Deserts; sandy dunes, flats and washes; 43-84 cm. NPS: a rattlesnake, 'typically 1.5 feet or less'."
+    },
+    {
+     "claim": "Key: it lifts its body in loops, touching down at only a few spots",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crotalus_cerastes",
+     "note": "Grokipedia: lifts portions of its body while keeping 'static ground contact at 2-4 points'; Wikipedia Sidewinding: segments lifted off the ground."
+    },
+    {
+     "claim": "Wrong choice: S-shaped curves, belly flat (lateral undulation)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snake",
+     "note": "Lateral undulation pushes against rocks and twigs; sidewinding is used where there is nothing to push against, as on a sand dune."
+    },
+    {
+     "claim": "Wrong choice: creeps in a straight line by its belly scales (rectilinear)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crotalus_cerastes",
+     "note": "Grokipedia says the sidewinder may switch to rectilinear crawling on FIRMER ground; the stem fixes loose, shifting dune sand, where it sidewinds, so the choice stays wrong."
+    },
+    {
+     "claim": "Wrong choice: bunches up, then stretches its front end ahead (concertina)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snake",
+     "note": "Concertina is for tunnels and tight spaces; Grokipedia names it for the sidewinder only when climbing shrubs."
+    },
+    {
+     "claim": "Context: raised loops, few short stretches touching, a row of J-shaped tracks; most snakes push off rocks and plants in S-curves, and loose sand gives little to push on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sidewinding",
+     "note": "Wikipedia Sidewinding: 'a series of mostly straight, J-shaped tracks'; Snake: lateral undulation 'the most common mode', pushing against rocks and twigs (it says twigs, not plants; close enough at grade 5)."
+    }
+   ]
+  },
+  "c9949d231e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a meerkat sits up on its back legs by its burrow in the Kalahari, watching for danger",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Suricata_suricatta/",
+     "note": "ADW: the 'high sit' on the hind feet is 'the main lookout posture'; southern Kalahari. Scene-setting only; sentries are not keyed (left to T2/T3/T5)."
+    },
+    {
+     "claim": "Key: the dark patches cut down the sun's glare",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/meerkat",
+     "note": "San Diego Zoo: 'Dark patches around their eyes cut down on the sun's glare'; Grokipedia: periorbital patches 'function to minimize glare'. Marwell Zoo hedges ('thought to'); it is the standard explanation zoos and Grokipedia give as fact, so fine at grade 5."
+    },
+    {
+     "claim": "Wrong choice: help it see in the dark",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Suricata_suricatta/",
+     "note": "ADW: meerkats are diurnal and 'do not demonstrate strong visual abilities in dim light or at night'."
+    },
+    {
+     "claim": "Wrong choice: keep sand out of its eyes",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/meerkat",
+     "note": "A membrane that covers the eye while burrowing does that job, not the patches."
+    },
+    {
+     "claim": "Wrong choice: make it look fierce to hunters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meerkat",
+     "note": "No source gives the patches a threat or display role."
+    },
+    {
+     "claim": "Context: like the black smudges a football player wears under his eyes",
+     "result": "ok",
+     "source": "https://lazoo.org/explore-your-zoo/our-animals/mammals/meerkat/",
+     "note": "The Los Angeles Zoo makes the same comparison to athletes' eye black; a simile, not a claim about eye black."
+    },
+    {
+     "claim": "Context: meerkats hunt by day and see poorly in the dark; a thin membrane keeps sand out of their eyes when they dig",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/meerkat",
+     "note": "San Diego Zoo: diurnal; 'a membrane that can cover the eye to protect it while burrowing'."
+    }
+   ]
+  },
+  "e787deee56": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the desert tortoise lives in the Mojave Desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Desert_tortoise",
+     "note": "Gopherus agassizii: the Mojave and adjacent western Sonoran Desert north and west of the Colorado River."
+    },
+    {
+     "claim": "Stem: the ground surface can pass 50 C in summer and freeze in winter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Desert_tortoise",
+     "note": "Grokipedia: burrows buffer 'surface temperatures that can surpass 50 C in summer or drop below freezing in winter'."
+    },
+    {
+     "claim": "Key: in burrows it digs underground",
+     "result": "ok",
+     "source": "https://www.nps.gov/zion/learn/nature/desert-tortoise.htm",
+     "note": "NPS Zion: 'spend nearly 95% of their lives in underground burrows'; Grokipedia: 'spend most of their time in burrows'."
+    },
+    {
+     "claim": "Wrong choice: in the shade of desert bushes",
+     "result": "ok",
+     "source": "https://www.nps.gov/zion/learn/nature/desert-tortoise.htm",
+     "note": "It may rest briefly in shrub shade, but 'most of its life' is underground (about 95%), so the choice is wrong as asked."
+    },
+    {
+     "claim": "Wrong choices: tucked in its shell in the open; in shallow pools",
+     "result": "ok",
+     "source": "https://www.nps.gov/zion/learn/nature/desert-tortoise.htm",
+     "note": "A land tortoise of dry desert; no source places it in pools or the open."
+    },
+    {
+     "claim": "Context: digs with strong, clawed front legs; nearly 95 percent of its life underground; out mostly in spring and fall to eat plants",
+     "result": "ok",
+     "source": "https://www.nps.gov/zion/learn/nature/desert-tortoise.htm",
+     "note": "NPS: forelimbs with sharp claws dig burrows three to six feet deep; out 'most often in spring and fall'; eats grasses, herbs, cacti and flowers."
+    }
+   ]
+  },
+  "5ec03f3320": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: the addax is a pale antelope with long, twisted horns of the sandy Sahara",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addax",
+     "note": "Grokipedia: long spiral horns with two to three twists; coat sandy or nearly white in summer; ergs (dune fields) and reg plains of the Sahara."
+    },
+    {
+     "claim": "Stem: it can go for months without drinking",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addax",
+     "note": "Grokipedia: 'can endure months without drinking standing water'; Wikipedia: survives 'without free water almost indefinitely'."
+    },
+    {
+     "claim": "Key: from the grasses and leaves it eats",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/addax",
+     "note": "Smithsonian: 'they receive enough moisture to survive from the plants they eat'; Grokipedia: hydration from plant moisture and morning dew."
+    },
+    {
+     "claim": "Wrong choice: from rain it stores in its stomach",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Addax",
+     "note": "Partly true and defensible: Wikipedia says the addax has 'a special lining in its stomach that stores water in pouches to use in times of dehydration', and Grokipedia calls its rumen 'a primary water reservoir'. A reader who knows that may pick it. Fix: replace with a choice that touches no addax fact, e.g. 'From snow it eats in the mountains' or 'From sea water at the desert's edge'."
+    },
+    {
+     "claim": "Wrong choice: from wells it digs in dry riverbeds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addax",
+     "note": "It scrapes shallow resting hollows, not wells; no source has it digging for water."
+    },
+    {
+     "claim": "Wrong choice: from water it keeps in its horns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addax",
+     "note": "No source; horns are bone and keratin."
+    },
+    {
+     "claim": "Context: nearly all its water from grasses and leaves; rests in shade by day and feeds at night or dusk in summer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addax",
+     "note": "Grokipedia: summer activity 'nocturnal or crepuscular'; rests in shaded hollows by rocks or shrubs; a grazer of desert grasses that also browses leaves."
+    }
+   ]
+  },
+  "107c9c4e83": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the jerboa comes out only at night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jerboa",
+     "note": "Grokipedia: 'strictly nocturnal activity patterns'; Wikipedia: 'nocturnal hopping desert rodents' that shelter in burrows by day."
+    },
+    {
+     "claim": "Wrong choice: the meerkat",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Suricata_suricatta/",
+     "note": "Diurnal."
+    },
+    {
+     "claim": "Wrong choice: the thorny devil",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Moloch_horridus/",
+     "note": "Diurnal; feeds in the morning and late afternoon."
+    },
+    {
+     "claim": "Wrong choice: the camel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dromedary",
+     "note": "'Dromedaries follow a diurnal activity rhythm', busiest at dawn and dusk."
+    },
+    {
+     "claim": "Context: the jerboa hops on long back legs like a tiny kangaroo and spends the hot day in its burrow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jerboa",
+     "note": "Hind limbs four times as long as forelimbs; burrows by day. The kangaroo simile is common (Wikipedia, zoo pages)."
+    },
+    {
+     "claim": "Context: meerkats, thorny devils and camels are active by day, though they rest out of the worst midday heat",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Moloch_horridus/",
+     "note": "ADW: in some areas thorny devils feed only before 11 a.m. or from 3 to 6 p.m.; Grokipedia: camels peak at dawn and dusk; meerkats shelter at midday. Soft but true at grade 5."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error, 1 uncertain. The error (addax Q: the 'stores in its stomach' distractor is half true per Wikipedia and Grokipedia); the uncertain (camel-hump context says the hump 'holds no water at all', an overstatement; suggested wording given). No overlap with the science bank (grep of data/questions/science.json finds no hump, fennec, thorny devil, sidewinder, jerboa, addax, tortoise or meerkat). No question keys another unit's fact: the meerkat sentry pose is scene-setting only; no camel body-temperature, kangaroo rat, kidneys or camouflage."
+}

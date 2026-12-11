@@ -1,0 +1,47 @@
+{"unit": "cats-dogs-and-bears",
+ "questions": {
+  "73675db17e": {"verdict": "ok",
+   "issues": [
+    {"axis": "wonder", "severity": "low",
+     "what": "The opener's fact (a house cat belongs to the cat family) is not the one asked (which cat is biggest); the two sit together loosely.",
+     "fix": "Let the opener build the size question, for example 'A house cat on a windowsill weighs only a few kilograms, yet it belongs to the same family as the great wild hunters of the forests and plains. Which of these cats is the biggest of them all?'"}
+   ]},
+  "c7a59617d9": {"verdict": "ok", "issues": []},
+  "ae43056a8b": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "high",
+     "what": "'She cannot roar' rules out the lion and the tiger for any 5th grader (everyone knows they roar). That leaves a 50/50 with the jaguar, and the cheetah, the only one of the four not thought of as a roaring big cat, is the odd one out.",
+     "fix": "Ask about the sound instead: 'A mother cheetah calls her scattered cubs back to her through the long grass. What does her call sound like?' Choices: 'High chirps, like a bird's' / 'A deep roar that carries far' / 'A long, rising howl' / 'A low, booming grunt' (check that no wrong choice is a sound cheetahs make: they purr, growl, hiss, bark and chirp). The context then teaches that a cheetah cannot roar."}
+   ]},
+  "bdf0d3fb30": {"verdict": "ok", "issues": []},
+  "b582a2178a": {"verdict": "ok",
+   "issues": [
+    {"axis": "tell", "severity": "low",
+     "what": "Naming it a 'maned wolf' and then asking what kind of animal it is signals a trick, which nudges toward the one choice that is neither wolf nor fox.",
+     "fix": "Acceptable at T1. If revised, make the wolf choice the strongest trap: 'A true wolf, kin of the gray wolf'."}
+   ]},
+  "a50c00b042": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'A lion and a tiger' is dead: no 5th grader thinks they are one kind. A student's everyday knowledge that a Chihuahua and a Great Dane are both 'dogs' reaches the key without the fact that breeds are one kind, and the key is also the only pair of pets.",
+     "fix": "Replace 'A lion and a tiger' with 'A mountain lion and an African lion'. This is a real mix-up: the name makes the cougar sound like a lion, but it is a different cat (F9). Keep the leopard and jaguar pair and the black bear and grizzly pair."},
+    {"axis": "fact", "severity": "low",
+     "what": "The context gives 'dogs of different breeds can have puppies together' as the proof of one kind; a student who knows ligers, or wolf and coyote crosses, can turn that against the lion and tiger pair or a coyote choice.",
+     "fix": "'The breeds are all varieties of one species, the dog, and crossbred puppies grow up to have puppies of their own.'"}
+   ]},
+  "240695c7da": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'The dog family' is a dead choice for a giant panda (no student thinks a panda is a dog), leaving the raccoon family as the key's only real rival.",
+     "fix": "Replace 'The dog family' with 'A family all its own'. This is the old idea some scientists held, now wrong. It names no other animal, so it keys nothing of T4's red panda or T3's koala. The context can then say that the giant panda is a bear, the earliest branch of the bear family."}
+   ]},
+  "dc2617700a": {"verdict": "ok", "issues": []},
+  "655da3cc29": {"verdict": "ok", "issues": []},
+  "9d588669f2": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The gray wolf and the red fox are both dogs, and the question asks about a family trait, so a student can drop both together. It comes down to the mountain lion against the polar bear, and the key is the only bear.",
+     "fix": "Replace 'The red fox' with 'The spotted hyena' (it walks on its toes; check), so each wrong choice comes from a different family. Avoid the raccoon, skunk and badger, which also walk flat-footed."}
+   ]}
+ },
+ "unit_notes": "The strand mix matches the plan (kinds 8, bodies 1, lives 1) and the scope is covered: the tiger as the biggest cat, the jaguar's dotted rosettes, the cheetah that cannot roar, the fox and the maned wolf in the dog family, breeds as one kind, the panda, the black bear and the grizzly, and the bears' flat-footed walk. The gray wolf and the coyote appear only as choices or in contexts, which is fine. One breeds question only, and it never says where breeds came from (the science lane is respected). No other unit's key is used: no cheetah speed or claws, no polar bear fur or skin, no red panda or koala, no hybrids. The grizzly stem's 'grizzlies and black bears can both be anything from blond to black' half-teaches the spirit-bear question's point (black bears are not always black); consider trimming it to 'Its colour is no help in telling them apart' so the spirit bear stays the unit's one colour fact. The cheetah question (high) and three mediums must be fixed before the unit passes."}
