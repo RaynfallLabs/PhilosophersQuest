@@ -1,0 +1,356 @@
+{
+ "unit": "animals-with-backbones",
+ "questions": {
+  "100f1f5769": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a bat is a mammal (order Chiroptera)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat",
+     "note": ""
+    },
+    {
+     "claim": "Context: furred body; mother feeds her pup milk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat",
+     "note": ""
+    },
+    {
+     "claim": "Context: the only mammals that truly fly; wing of thin skin over greatly elongated finger bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat",
+     "note": ""
+    },
+    {
+     "claim": "Stem: little brown bat emerges from its roost at dusk and catches flying insects, including low over water",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Birds, Reptiles, Amphibians: none can apply to a bat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat",
+     "note": ""
+    }
+   ]
+  },
+  "6eca7fb7a6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the blue whale is a mammal (breathes air with lungs, calf lives on milk) and a filter feeder (engulfs water, strains krill through baleen)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blue_whale",
+     "note": ""
+    },
+    {
+     "claim": "Context: the largest animal known to have ever lived",
+     "result": "ok",
+     "source": "https://www.ucdavis.edu/blog/slimming-down-colossal-fossil-whale",
+     "note": "Grokipedia says 'the largest known animal to have ever existed'. The 2023 Perucetus claim was answered by Motani and Pyenson (PeerJ, 2024): 60-114 t, below the largest blue whales. Holds today."
+    },
+    {
+     "claim": "Wrong choice: whale shark is a shark (fish), largest living fish, filter feeder, named for its whale-like size",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Whale_shark",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: basking shark is a shark (cartilaginous fish), second-largest fish, passive filter feeder",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Basking_shark",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: giant manta ray is a cartilaginous fish (Chondrichthyes), the largest ray, filter-feeding on zooplankton",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_oceanic_manta_ray",
+     "note": ""
+    }
+   ]
+  },
+  "4b6c7f4890": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: feathers are unique to birds among living animals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bird",
+     "note": "Grokipedia: 'unique to birds among extant vertebrates'; non-avian theropods had feathers, so 'no other living animal' is the right wording."
+    },
+    {
+     "claim": "Stem: ostrich is the biggest bird alive and flightless; emperor penguin cannot fly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_ostrich",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Wings: bats and insects have wings too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Beaks: turtles have a toothless keratin beak",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turtle",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Scaly feet: birds have scaled legs and feet, but reptiles have scales too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bird",
+     "note": ""
+    }
+   ]
+  },
+  "04e8864600": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the platypus lays eggs; monotremes (platypus + four echidnas) are the only living egg-laying mammals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monotreme",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the egg-laying mammals live in Australia and New Guinea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monotreme",
+     "note": "Endemic to Australia and New Guinea."
+    },
+    {
+     "claim": "Context: monotremes feed their young on milk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monotreme",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices kangaroo, koala, wombat: marsupials that give birth to tiny live young that grow in the pouch on milk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marsupial",
+     "note": "A wombat's pouch opens backward, but it is still a pouch; the context holds."
+    }
+   ]
+  },
+  "c762535e0b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the great white shark's skeleton is cartilage, with no true bone; sharks are fish (Chondrichthyes)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shark",
+     "note": "Shark cartilage is often calcified in places, but it is not true bone; 'no true bone at all' holds."
+    },
+    {
+     "claim": "Context: cartilage is lighter and bendier than bone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shark",
+     "note": ""
+    },
+    {
+     "claim": "Stem: cartilage shapes a person's outer ear and nose",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cartilage",
+     "note": ""
+    },
+    {
+     "claim": "Stem: most fish have bony skeletons (bony fish over 95% of fish species)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Osteichthyes",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Atlantic bluefin tuna is a bony fish (Actinopterygii), a predator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atlantic_bluefin_tuna",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: swordfish is a ray-finned (bony) fish",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Xiphias_gladius/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: great barracuda is a predatory ray-finned (bony) fish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_barracuda",
+     "note": ""
+    }
+   ]
+  },
+  "263b5716ac": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a salamander is an amphibian (order Urodela)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salamander",
+     "note": ""
+    },
+    {
+     "claim": "Stem: spotted salamander hides under fallen wood and comes out on moist or rainy nights; four short legs and a tail; long confused with lizards",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Ambystoma_maculatum/",
+     "note": "Grokipedia's Salamander page: pre-Linnaean naturalists confounded salamanders with lizards."
+    },
+    {
+     "claim": "Context: moist skin with no scales",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salamander",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'A salamander ... lays its eggs in water'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Plethodontidae",
+     "note": "Told of salamanders in general, this is false for about half of them: the lungless salamanders (Plethodontidae) are nearly two-thirds of all salamander species, and about three-quarters of those lay eggs on land that hatch as tiny adults (the red-backed salamander in how-animals-breathe is one). True for the spotted salamander, which lays in fishless woodland pools (ADW). Fix: 'The spotted salamander is an amphibian, like a frog: its skin is smooth and moist with no scales, and it lays its eggs in woodland pools. A lizard is a reptile, with dry, scaly skin.'"
+    },
+    {
+     "claim": "Context: a lizard is a reptile with dry, scaly skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reptile",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Reptiles, Mammals, Fish: none applies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salamander",
+     "note": ""
+    }
+   ]
+  },
+  "7364c5387c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: turtles are reptiles (order Testudines)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turtle",
+     "note": ""
+    },
+    {
+     "claim": "Stem: painted turtle lives in ponds and basks on logs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Painted_turtle",
+     "note": ""
+    },
+    {
+     "claim": "Context: every turtle, even an aquatic one, lays its eggs in a nest on land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turtle",
+     "note": "Grokipedia: 'all species burying leathery eggs in terrestrial nests regardless of primary habitat'; the painted turtle female digs her nest in upland soil."
+    },
+    {
+     "claim": "Context: dry, scaly skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reptile",
+     "note": "Reptile skin is covered in keratin scales; turtle shells carry keratin scutes."
+    },
+    {
+     "claim": "Context: living both in water and on land does not make an animal an amphibian (wrong choice Amphibians)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amphibian",
+     "note": ""
+    }
+   ]
+  },
+  "78b8d0ab7c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: corn snake eggs are leathery",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corn_snake",
+     "note": "'elongated, leathery, and white'; ADW calls the shell tough."
+    },
+    {
+     "claim": "Stem: laid in rotting logs; the mother leaves them (no parental care)",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Pantherophis_guttatus/",
+     "note": "ADW: 'Corn snakes provide no care to their young'; Grokipedia: 'decaying logs, rotting stumps, or leaf litter piles'."
+    },
+    {
+     "claim": "Context: birds and crocodiles lay hard shells; snakes lay soft or flexible ones",
+     "result": "ok",
+     "source": "https://ucmp.berkeley.edu/science/eggshell/eggshell1.php",
+     "note": ""
+    },
+    {
+     "claim": "Context: the leathery shell keeps the egg from drying out on land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reptile",
+     "note": "Acceptable simplification; flexible-shelled snake eggs still need a humid nest (ADW: 'warm and humid'), so 'helps keep the egg from drying out' would be more exact."
+    },
+    {
+     "claim": "Context: frogs lay soft eggs wrapped in jelly, in water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amphibian",
+     "note": "True of most frogs; some (e.g. coquis, poison frogs) lay on land. 'most frogs lay' would be safer but the generic is not misleading here."
+    },
+    {
+     "claim": "Wrong choices (hard hen-like shell, clear jelly coat, thin see-through skin): none describes a corn snake egg",
+     "result": "ok",
+     "source": "https://ucmp.berkeley.edu/science/eggshell/eggshell1.php",
+     "note": ""
+    }
+   ]
+  },
+  "e23efd883a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: cold-blooded (ectotherm) means warmth comes from external sources",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ectotherm",
+     "note": "Ectothermy covers all non-avian reptiles, amphibians and the majority of fish; basking lizards warm up in the morning."
+    },
+    {
+     "claim": "Context: desert iguana most active at about 40 °C",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Dipsosaurus_dorsalis/",
+     "note": "ADW: 'most active at 40°C (104°F)'; Grokipedia gives a preferred range of 37-42 °C."
+    },
+    {
+     "claim": "Context: a person's body is about 37 °C",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Human_body_temperature",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (blood always colder; only cold shady places; never feel cold or heat): each false",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ectotherm",
+     "note": "Grokipedia calls 'cold-blooded' a mischaracterization; ectotherms are sensitive to temperature, which is why they bask."
+    }
+   ]
+  },
+  "9763f4f863": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: about 95 percent of animal species have no backbone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Invertebrate",
+     "note": "About 95 percent of DESCRIBED species; estimates including undescribed species run higher, so the figure survives as 'about'."
+    },
+    {
+     "claim": "Key: a seahorse is a bony fish (Actinopterygii) with no scales, its skin over rings of bony plates; lives in shallow coastal waters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seahorse",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices octopus (mollusc), lobster (crustacean), sea star (echinoderm): all invertebrates",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Invertebrate",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 ok, 1 error. The error is a context generalisation (salamanders lay eggs in water) that is false for about half of salamander species; a one-phrase fix keeps it true for the spotted salamander. Blue whale as the largest animal ever survives the 2023 Perucetus claim (reanalysed 2024). The 95 percent invertebrate figure is of described species."
+}

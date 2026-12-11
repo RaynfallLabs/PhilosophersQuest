@@ -1,0 +1,60 @@
+{
+ "unit": "animals-with-backbones",
+ "questions": {
+  "100f1f5769": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6eca7fb7a6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4b6c7f4890": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "04e8864600": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c762535e0b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'One famous hunter of the sea' points at the answer: of the four, the great white is the one hunter a 5th grader knows as famous, so a student who has never heard of cartilage still picks it. The tuna, swordfish and barracuda are hunters too, but not 'famous' ones to a 10-year-old.",
+     "fix": "Drop 'famous' and put all four on one footing: 'Most fish have skeletons of hard bone. One of these big hunters of the open sea has a skeleton with no true bone at all, only cartilage, the bendy stuff that shapes a person's ears and nose. Which one?' (same four choices)."
+    }
+   ]
+  },
+  "263b5716ac": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'People often take it for a lizard' tells the student it is not one, which rules out Reptiles; Fish (a four-legged animal creeping out from under a log) and Mammals are weak, so Amphibians is left by elimination without knowing the fact.",
+     "fix": "Either cut the lizard sentence ('A spotted salamander creeps out from under a log on a rainy night, on four short legs with a long tail behind. Which group of animals does it belong to?'), or, better, ask it as four look-alikes so all four stay live: 'Four small animals with four short legs and a long tail hide under logs in the forests of the eastern United States. Only one of them is an amphibian. Which one?' Choices: The spotted salamander / The five-lined skink / The eastern fence lizard / The ground skink (source the three lizards' homes before use)."
+    }
+   ]
+  },
+  "7364c5387c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "78b8d0ab7c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e23efd883a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9763f4f863": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Clean on lanes (no lungfish true-fish question, no blubber, cold-blooded kept to 'warmth from the surroundings', the turtle on a log is scene only) and on voice. All five classes, warm- and cold-blooded and the backbone/no-backbone sort are covered; strands kinds 5, bodies 3, lives 2. Three of the ten questions are mammal membership (bat, blue whale, platypus), while no question keys what MAKES a mammal (hair or fur, milk) or what makes an amphibian (moist skin with no scales, jelly eggs in water); those defining traits live only in the contexts. If the reviser reworks the salamander question, keying the amphibian's moist, scaleless skin would fill that gap without repeating the class answer. The two class-pick questions on cold-blooded animals (salamander, turtle) both have two weak class choices by the nature of the format; the turtle question's stem lures toward Amphibians and so stays fair."
+}

@@ -1,0 +1,397 @@
+{
+ "unit": "how-animals-breathe",
+ "questions": {
+  "d18ceed477": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: water taken in at the mouth flows one way, out over the gills and under the bony gill covers (operculum)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fish_gill",
+     "note": "Grokipedia: 'unidirectional water flow from the mouth through the gill arches to the opercular chamber'; SC DNR: 'Water flows in through their mouth and over their gills'."
+    },
+    {
+     "claim": "Context: gills take the oxygen dissolved in the water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fish_gill",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: a freshwater fish hardly drinks",
+     "result": "ok",
+     "source": "https://www.discoverwildlife.com/fish/fish-drink-water",
+     "note": "Freshwater fish gain water by osmosis and do not drink (a little is taken in with food), so 'hardly drinks at all' is right."
+    },
+    {
+     "claim": "Wrong choice / context: a fish's nostrils (nares) are for smelling only",
+     "result": "ok",
+     "source": "https://www.dnr.sc.gov/fish/anatomy.html",
+     "note": "'nares are used for smelling only'."
+    },
+    {
+     "claim": "Wrong choice 'Back out of its mouth': the flow is one way",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fish_gill",
+     "note": "A fish can briefly reverse flow to clear its gills (a 'cough'), but the breathing flow is one way; the choice is wrong for the steady breathing the stem shows."
+    }
+   ]
+  },
+  "6d9a92f784": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: air holds far more oxygen than water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fish_gill",
+     "note": "About 8 cm3 of oxygen per litre of fresh water against 210 in a litre of air; Grokipedia: about 3 percent."
+    },
+    {
+     "claim": "Key: out of water the gill filaments collapse and stick together, losing the exchange surface",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fish_gill",
+     "note": "'The density of the water prevents the gills from collapsing and lying on top of each other, which is what happens when a fish is taken out of water'; Discover Wildlife: 'a fish's feathery gills stick together'."
+    },
+    {
+     "claim": "Wrong choice / context: gills do not split water; they take dissolved O2 gas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fish_gill",
+     "note": "'The strong covalent bonds in H2O are not broken during this process'."
+    },
+    {
+     "claim": "Wrong choice: the oxygen in air is a different gas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fish_gill",
+     "note": "Gills take dissolved O2, the same gas as in air."
+    },
+    {
+     "claim": "Wrong choice: its heart stops once it leaves the water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fish_gill",
+     "note": "Death out of water is by suffocation through collapsed gills; the heart does not stop on leaving the water."
+    }
+   ]
+  },
+  "e6775e481f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the blowhole is the dolphin's nostril (external nasal opening) on top of the head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blowhole_(anatomy)",
+     "note": "Also National Geographic: 'like a nostril'."
+    },
+    {
+     "claim": "Stem: 'A round opening there flicks open'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Blowhole_(anatomy)",
+     "note": "A toothed whale's blowhole 'typically appears as a crescentic cleft', closed by a muscular flap (SeaWorld), not a round hole. Fix: 'A crescent-shaped opening there flicks open for a second' (or 'A small opening there')."
+    },
+    {
+     "claim": "Context: one blowhole in toothed whales (dolphins), two in baleen whales",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blowhole_(anatomy)",
+     "note": ""
+    },
+    {
+     "claim": "Context: on top of the head, so it breathes with nearly all its body underwater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blowhole_(anatomy)",
+     "note": "'minimal body exposure above the waterline'."
+    },
+    {
+     "claim": "Wrong choice / context: a dolphin's ears are tiny openings just behind the eyes, with no flaps",
+     "result": "ok",
+     "source": "https://seaworld.org/animals/all-about/bottlenose-dolphin/characteristics/",
+     "note": "WHOI: 2-3 mm ear holes in bottlenose dolphins."
+    },
+    {
+     "claim": "Wrong choices gill slit (dolphins have no gills) and water spout (the blow is breath, not sprayed water)",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked",
+     "note": ""
+    }
+   ]
+  },
+  "2f7365d9f9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the spout is the whale's warm breath condensing into a cloud",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked",
+     "note": "'As warm air from the whale's lungs meets cold air outside, it condenses into a cloud'; Grokipedia's Blowhole page agrees and calls the seawater idea a mistake."
+    },
+    {
+     "claim": "Context: the cloud also carries mucus and the seawater that lay over the blowhole",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked",
+     "note": "'mucus and droplets of seawater that were covering the blowhole when the whale exhaled'."
+    },
+    {
+     "claim": "Context / wrong choices: a whale breathes with lungs, has no gills, sends up no fountain of seawater from inside",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blowhole_(anatomy)",
+     "note": ""
+    }
+   ]
+  },
+  "15b7bf1de8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: air enters a grasshopper through spiracles along its sides; it has no lungs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": ""
+    },
+    {
+     "claim": "Context: ten pairs of spiracles; branching tracheae carry air to the muscles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": "'10 pairs of spiracles, two thoracic and eight abdominal'."
+    },
+    {
+     "claim": "Stem: a jump can carry it about 20 times its own length",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": "Grokipedia: 'up to 20 times the body length'; 'can ... about 20 times' reads as the upper reach, so it holds."
+    },
+    {
+     "claim": "Wrong choice: 'Through its two long feelers'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": "Grasshoppers are the short-horned group: they are 'distinguished from related insects like crickets by their short antennae'. The choice is still wrong as a breathing route, but it tells the student something false about the animal. Fix: 'Through its two feelers'."
+    },
+    {
+     "claim": "Context: its feelers are mostly for smelling",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Antenna_(biology)",
+     "note": "Antennae are the primary smell sensors of insects (touch too)."
+    },
+    {
+     "claim": "Wrong choices: a pair of tiny lungs; its mouth as it chews",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": ""
+    }
+   ]
+  },
+  "a0f11a8fd8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the stacked flaps are book lungs, which take oxygen from the air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Book_lung",
+     "note": "'stacked, sheet-like lamellae resembling the pages of a book'; alternating air and hemolymph channels; oxygen diffuses into the hemolymph."
+    },
+    {
+     "claim": "Context: a tarantula has two pairs, opening through slits under its belly (abdomen)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spider_anatomy",
+     "note": "'Mesothele and mygalomorph spiders have two pairs of book lungs'; lung slits at the ends of the epigastric furrow on the underside. Grokipedia's Tarantula page agrees."
+    },
+    {
+     "claim": "Wrong choice / context: venom glands are at the front of the body (fangs on the chelicerae)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spider_anatomy",
+     "note": "Poison glands in the cephalothorax, venom delivered through the fangs of the chelicerae."
+    },
+    {
+     "claim": "Wrong choice / context: silk comes out of spinnerets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tarantula",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: sensing the steps of prey is the job of leg hairs (trichobothria), not these flaps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tarantula",
+     "note": ""
+    }
+   ]
+  },
+  "a0db7b5b1e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a bullfrog spends winter on the pond bottom, half in the mud, under ice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frog",
+     "note": "Aquatic species such as the American bullfrog 'normally sink to the bottom of the pond where they lie, semi-immersed in mud but still able to access the oxygen dissolved in the water'."
+    },
+    {
+     "claim": "Key: it takes in oxygen through its thin skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cutaneous_respiration",
+     "note": "Overwintering aquatic amphibians 'can derive nearly all oxygen needs from skin diffusion'; Wikipedia Frog: oxygen passes through their highly permeable skins."
+    },
+    {
+     "claim": "Context: so it needs water with oxygen in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frog",
+     "note": "Follows from relying on the oxygen dissolved in the water."
+    },
+    {
+     "claim": "Wrong choice: gills regrown each fall (gills are lost for good at metamorphosis)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frog",
+     "note": "'the development of the lungs and the disappearance of the gills and gill pouch'."
+    },
+    {
+     "claim": "Wrong choices: air saved in its lungs; bubbles under the ice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cutaneous_respiration",
+     "note": "No source gives either as a bullfrog's winter oxygen supply; the skin is the documented route."
+    }
+   ]
+  },
+  "df311cf6c2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an earthworm has no lungs, gills or other breathing organ and breathes only through its moist skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": "'without specialized organs like lungs or gills'; Grokipedia's Cutaneous respiration page: earthworms 'exemplify exclusive cutaneous respiration'."
+    },
+    {
+     "claim": "Context: skin kept wet with mucus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": "Moisture comes from mucous glands and coelomic fluid from the dorsal pores; 'kept wet with mucus' is a fair simplification. The dorsal pores are not breathing holes, so 'no breathing holes' holds."
+    },
+    {
+     "claim": "Wrong choice / context: a slug breathes through a hole on its right side (pneumostome) into a lung",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pneumostome",
+     "note": "'situated on the right side of the mantle'; Wikipedia: air enters 'into the animal's single lung'."
+    },
+    {
+     "claim": "Wrong choice / context: a centipede breathes through paired spiracles into tracheae",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Centipede",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: a frog has lungs as well as skin breathing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frog",
+     "note": ""
+    }
+   ]
+  },
+  "171f66ef1e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a tadpole has gills and its lungs develop and gills disappear as it becomes a frog",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frog",
+     "note": ""
+    },
+    {
+     "claim": "Key: the axolotl usually reaches maturity and breeds without metamorphosis, keeping its external gills",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Axolotl",
+     "note": "'reaching sexual maturity without undergoing metamorphosis'; 'usually' is right, as it can be made to change."
+    },
+    {
+     "claim": "Context: lakes near Mexico City; three feathery gill stalks on each side; has lungs and sometimes gulps air",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Axolotl",
+     "note": "Native to lakes Xochimilco and Chalco; 'Three pairs of external gill stalks (rami)'; buccal pumping of air into the lungs."
+    },
+    {
+     "claim": "Wrong choice / context: a hellbender loses its outer gills at about a year and a half",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hellbender",
+     "note": "'after around 18 months'; only immature hellbenders have true gills."
+    },
+    {
+     "claim": "Wrong choice / context: a fire salamander loses its gills at metamorphosis before life on land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fire_salamander",
+     "note": "'the gills are resorbed'; the adult breathes with simple lungs and skin."
+    },
+    {
+     "claim": "Wrong choice / context: a red-backed salamander has no lungs or gills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red-backed_salamander",
+     "note": "Lungless; eggs hatch on land as miniature adults with no aquatic larva."
+    }
+   ]
+  },
+  "dfa3e6e262": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: an eel-like African lungfish burrows into the drying mud and wraps itself in mucus that hardens into a cocoon, waiting months for water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Protopterus",
+     "note": "'elongated, eel-like'; burrows into the moist mud of drying swamps; mucus cocoon; 'up to one year or longer' (Grokipedia's Lungfish page: up to four years), so 'sometimes for many months' is safe."
+    },
+    {
+     "claim": "Key: it gulps air into its lungs, through a small opening at the mouth of the cocoon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Protopterus",
+     "note": "'a small opening at the mouth for aerial respiration'; obligate air-breathers relying on paired lungs."
+    },
+    {
+     "claim": "Context: would drown (suffocate) if kept from the air",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fish_gill",
+     "note": "'Obligate air breathers, such as the African lungfish, are obliged to breathe air periodically or they suffocate'."
+    },
+    {
+     "claim": "Context: its body slows almost to a stop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lungfish",
+     "note": "Metabolism down to 'as little as one sixtieth' of normal."
+    },
+    {
+     "claim": "Wrong choice: keeps its gills wet with slime (gills become non-functional during estivation)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lungfish",
+     "note": "'the gills become non-functional due to dehydration and structural changes'; lungs only."
+    },
+    {
+     "claim": "Wrong choices: breathes through its scales; stops breathing until it rains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Protopterus",
+     "note": "It keeps breathing air through the cocoon's mouth opening."
+    }
+   ]
+  },
+  "0f82dff6a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the betta lives in warm, still, low-oxygen rice paddies and ditches in Thailand and gulps air at the surface",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siamese_fighting_fish",
+     "note": "'native to Southeast Asia, primarily central and eastern Thailand'; rice paddies, drainage ditches; habitats 'often feature low oxygen levels'; 'periodic air gulping at the surface'."
+    },
+    {
+     "claim": "Key / context: the labyrinth organ, a much-folded, blood-rich organ above the gills, takes oxygen directly from air",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Labyrinth_fish",
+     "note": "'a much-folded suprabranchial accessory breathing organ', rich in blood vessels, lets these fish 'take in oxygen directly from the air'."
+    },
+    {
+     "claim": "Wrong choice / context: its swim bladder is for buoyancy, not breathing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siamese_fighting_fish",
+     "note": "'a swim bladder for buoyancy control'."
+    },
+    {
+     "claim": "Wrong choices: a pair of small lungs; a pouch in its stomach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siamese_fighting_fish",
+     "note": "Bettas have no lungs; the air goes to the labyrinth organ."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 ok, 2 error, both small wording fixes: the dolphin's blowhole is crescent-shaped, not round; a grasshopper's feelers are short (grasshoppers are the short-horned group), so the wrong choice 'two long feelers' should drop 'long'. The lungfish question keys air-breathing in a cocoon, not science's 'which fish-named animal is a true fish', so it stays clear of the lead's lane ruling."
+}

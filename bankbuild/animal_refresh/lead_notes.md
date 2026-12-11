@@ -36,3 +36,10 @@ any older not_here line in units.json.
   that found the senses). The senses themselves are G6.B1: a T2 senses unit
   may key "bats find prey by echoes" plainly; the T4 unit keys the
   experiments and the mechanism, never the bare fact.
+
+## Keyed at T2 by arthropods (2026-12-10)
+
+- The horseshoe crab's kinship to spiders and scorpions, and beetles as the
+  biggest group of insects, are keyed at T2 (arthropods). The T4 units on the
+  family tree (G8.K2) and on how many kinds of animal there are (G8.K4) keep
+  them in their cards as background and key something else.

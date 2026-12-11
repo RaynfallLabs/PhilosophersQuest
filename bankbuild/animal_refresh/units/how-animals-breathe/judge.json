@@ -1,0 +1,85 @@
+{
+ "unit": "how-animals-breathe",
+ "questions": {
+  "d18ceed477": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6d9a92f784": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e6775e481f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'A round opening': a bottlenose dolphin's blowhole is usually described as crescent-shaped, not round. Flag for the fact-check.",
+     "fix": "'A crescent-shaped opening there flicks open for a second...' (or simply 'An opening there...')."
+    }
+   ]
+  },
+  "2f7365d9f9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem calls the blow 'a tall cloud' that 'drifts away on the wind', which describes mist; the key is the only choice that is mist or breath, and the three wrong choices are all liquid water, which would fall rather than drift. The stem's own words pick the answer.",
+     "fix": "Describe the sight without the giveaway: 'A humpback whale surfaces after a long dive, and a tall, bushy spout shoots up from the top of its head. What is the spout?' Choices: 'Its warm breath, turned to mist' / 'Seawater blown up through its blowhole' / 'Seawater it swallowed while feeding' / 'Water pushed out through its gills' (the second is the classic myth, now a live choice)."
+    }
+   ]
+  },
+  "15b7bf1de8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The jump of about 20 times its own length is a separate wonder stapled on to motivate oxygen use, and 'burns oxygen' is loose (muscles use oxygen to burn their fuel).",
+     "fix": "'Every jump of a grasshopper's big back legs uses oxygen in its leg muscles. How does air get into its body?' (do not add 'it has no lungs', which would rule out a choice)."
+    }
+   ]
+  },
+  "a0f11a8fd8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a0db7b5b1e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "df311cf6c2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'No lungs' rules out the frog for any 6th grader who knows frogs have lungs (this unit's bullfrog question says so), so only three choices are live.",
+     "fix": "Swap 'The frog' for another damp-loving garden animal that does not breathe through its skin alone, such as 'The pill bug' (a woodlouse, which breathes through gill-like plates under its body; source it), keeping the choices parallel: The earthworm / The slug / The pill bug / The centipede."
+    }
+   ]
+  },
+  "171f66ef1e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "dfa3e6e262": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0f82dff6a4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "'Labyrinth organ' is aquarium-keeper vocabulary, not 6th-grade content (the unit's scope asks only for 'an extra breathing organ'). A student who has never kept a betta can only guess at the one unfamiliar name, and the test-wise guess picks the strange term over the swim bladder and lungs.",
+     "fix": "Teach the name in the stem and ask the grade's one-step why: 'A betta, the Siamese fighting fish, lives in warm, still rice paddies in Thailand, where the water holds little oxygen. Above its gills sits a labyrinth organ, a much-folded chamber lined with blood vessels. What does it let a betta do?' Answer 'Take oxygen from air it gulps'; wrong: 'Hold air to float at the right depth' / 'Keep its gills wet when the paddy dries' / 'Smell food floating at the surface' (check each is truly wrong for a betta)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strong coverage of the scope: gills and why a fish dies in air, the blowhole and the blow, spiracles, book lungs, skin breathing (bullfrog, earthworm), the axolotl, the lungfish and the betta; strands bodies 6, lives 2, worlds 2, kinds 1. Science overlap is clean: the lungfish is keyed for its lungs, not as the true fish among fish-named animals, and nothing keys human lungs. Two pairs sit close: the dolphin's blowhole and the humpback's blow (Q3, Q4), and the two air-gulping fish (lungfish, betta: Q10, Q11, whose keys 'It gulps air into its lungs' and the betta's air-breathing organ teach nearby ideas). Both pairs key different facts and may stay, but if the betta question is rewritten, keep the betta's own organ (not lungs) at the heart of its key so the two never read as one fact. The trout question (Q1) is near the T1 'fish breathe with gills' fact, but it asks the water's path, which is fair at 6th grade. Crabs and clams with gills (scope) are not asked; that is fine."
+}
