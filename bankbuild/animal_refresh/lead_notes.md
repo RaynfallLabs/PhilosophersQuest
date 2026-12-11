@@ -25,3 +25,14 @@ any older not_here line in units.json.
   eggshells (T4 when-a-food-web-breaks); elephant seals' bottleneck (T5
   how-evolution-works). An animal unit may NAME these animals; it may not key
   these facts.
+
+## The map moved two pilots (2026-12-10)
+
+- **how-animals-breathe is T3 (7th grade)**, not T2: the map places comparative
+  breathing at G7.B1 (TEKS 7.13B). Its questions were written for 6th grade;
+  the reviser pitches them at 7th (apply and explain) and keeps the judge's
+  grade notes in mind. The T2 pilot is now **arthropods** (G6.K4, G6.B2).
+- **seeing-with-sound stays T4** on a new map line, G8.B7 (the experiments
+  that found the senses). The senses themselves are G6.B1: a T2 senses unit
+  may key "bats find prey by echoes" plainly; the T4 unit keys the
+  experiments and the mechanism, never the bare fact.

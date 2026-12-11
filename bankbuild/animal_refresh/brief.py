@@ -23,7 +23,7 @@ import sys
 from bankbuild.animal_refresh.common import HERE, ROOT, load_units, unit_questions
 
 BRIEFS = HERE / '_briefs'
-PILOT = {1: 'animals-with-backbones', 2: 'how-animals-breathe', 3: 'how-animals-communicate',
+PILOT = {1: 'animals-with-backbones', 2: 'arthropods', 3: 'how-animals-communicate',
          4: 'seeing-with-sound', 5: 'testing-animal-minds'}
 PY = 'C:/Users/brand/AppData/Local/Python/pythoncore-3.14-64/python.exe'
 RULES = f"""## Hard rules

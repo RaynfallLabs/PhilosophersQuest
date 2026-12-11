@@ -55,8 +55,9 @@ git." Python is `C:/Users/brand/AppData/Local/Python/pythoncore-3.14-64/python.e
 with `PYTHON_MANAGER_AUTOMATIC_INSTALL=false` (and `PYTHONIOENCODING=utf-8`).
 - **research**: `specs/RESEARCH_AUTHOR.md`, the unit's entry in units.json and
   its map lines, plus one finished unit of the same tier as the bar to meet
-  (the pilot units: T1 animals-with-backbones, T2 how-animals-breathe,
-  T3 how-animals-communicate, T4 seeing-with-sound, T5 testing-animal-minds).
+  (the pilot units: T1 animals-with-backbones, T2 arthropods,
+  T3 how-animals-communicate (and how-animals-breathe, moved from T2 by the
+  map), T4 seeing-with-sound, T5 testing-animal-minds).
   Every research brief also names the neighbours already written (units on
   the same animals), so no question asks a fact another unit asks, and the
   science bank's questions on the same animals (overlap.py). From T2 on, a
