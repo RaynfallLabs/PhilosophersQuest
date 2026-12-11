@@ -47,12 +47,30 @@ def strand_totals(units: list[dict]) -> list[str]:
     from bankbuild.animal_refresh.common import HERE
     cfg = read_json(HERE / 'config.json', {})
     tgt = cfg.get('strand_targets_final', {})
-    out = ['| Tier | Units | Questions to write | ' + ' | '.join(f'Keep: {STRAND_NAME[s]}' for s in STRANDS) + ' |',
+    out = ['Each strand cell reads "planned to write / kept by the pick". Planned counts come from each '
+           "unit's `strand_plan`, or for a unit already written, from its questions.\n",
+           '| Tier | Units | Questions to write | ' + ' | '.join(STRAND_NAME[s] for s in STRANDS) + ' |',
            '|---|---|---|' + '---|' * len(STRANDS)]
     for tier in range(1, 6):
         tu = [u for u in units if u['tier'] == tier]
         n = sum(u.get('target_q', 0) for u in tu)
-        cells = [str(tgt.get(str(tier), {}).get(s, '?')) for s in STRANDS]
+        plan = {s: 0 for s in STRANDS}
+        for u in tu:
+            qs = None
+            for name in ('final.json', 'draft.json'):
+                d = read_json(HERE / 'units' / u['id'] / name, None)
+                if d:
+                    qs = d['questions'] if isinstance(d, dict) else d
+                    break
+            if qs:
+                for q in qs:
+                    if q.get('strand') in plan:
+                        plan[q['strand']] += 1
+            else:
+                for s, k in (u.get('strand_plan') or {}).items():
+                    if s in plan:
+                        plan[s] += k
+        cells = [f"{plan[s]} / {tgt.get(str(tier), {}).get(s, '?')}" for s in STRANDS]
         out.append(f'| T{tier} | {len(tu)} | {n} | ' + ' | '.join(cells) + ' |')
     return out
 
