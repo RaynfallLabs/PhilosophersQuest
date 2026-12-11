@@ -43,3 +43,10 @@ any older not_here line in units.json.
   biggest group of insects, are keyed at T2 (arthropods). The T4 units on the
   family tree (G8.K2) and on how many kinds of animal there are (G8.K4) keep
   them in their cards as background and key something else.
+
+## Pronouns for animals (2026-12-10)
+
+- A named animal of known sex is he or she (Tony the terrier is he, Happy the
+  elephant is she, Alex the parrot is he). An unnamed animal is "it", or he
+  or she when its sex is part of the fact (the emperor penguin father, the
+  Photuris female). Never singular "they" (the game's rule).

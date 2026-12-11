@@ -1,0 +1,368 @@
+{
+ "unit": "arthropods",
+ "questions": {
+  "81fe5d282d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: arthropod comes from Greek arthron 'joint' and pous 'foot', so 'jointed feet'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropod",
+     "note": "Grokipedia: from arthron, 'joint', and pous, 'foot' or 'leg'; the name alludes to the jointed appendages."
+    },
+    {
+     "claim": "Stem: arthropods hold more than four of every five named animal species",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropod",
+     "note": "'about 84% of all known animal species (as of 2025)'; elsewhere 'over 80%'. Survives future counts: the share has stayed above 80% for decades."
+    },
+    {
+     "claim": "Wrong choices: 'Many feet' (that is myriapod), 'Hard shells', 'Split bodies' (closer to the Latin insectum, 'cut into') are not the meaning of arthropod",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropod",
+     "note": "None is defensible as the meaning of the Greek name."
+    },
+    {
+     "claim": "Context: a hard outer skeleton and a segmented body are arthropod signs too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropod",
+     "note": "'a segmented body plan, and paired jointed appendages'; exoskeleton 'composed primarily of chitin'."
+    },
+    {
+     "claim": "Context: 'every arthropod walks on legs that bend at joints'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Barnacle",
+     "note": "Overstated: an adult barnacle (in this very unit) is cemented to a rock for life and never walks; its jointed legs comb food. Some parasitic arthropods and adult female scale insects have lost their legs. Fix: 'an arthropod's legs bend at joints' or 'arthropods have legs that bend at joints'."
+    }
+   ]
+  },
+  "4eb8d785c5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: about a million kinds of insects have been named",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect",
+     "note": "'over 1 million described species'; 'roughly 1 million formally described'."
+    },
+    {
+     "claim": "Key: beetles alone are about one in four named animal species",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beetle",
+     "note": "Wikipedia: about 400,000 described species, '25% of all known animal species'; Grokipedia: 'roughly 25% of all described animal species' (its overview also gives 'nearly 30%'). 'About one in four' holds either way."
+    },
+    {
+     "claim": "Context: about 400,000 beetle species, about four in ten insects",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beetle",
+     "note": "'approximately 400,000 described species', 'approximately 40% of all known insect species'; 'the largest and most diverse order of insects'."
+    },
+    {
+     "claim": "Wrong choice / context: flies about 160,000 species",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fly",
+     "note": "'approximately 160,000 described species worldwide'."
+    },
+    {
+     "claim": "Wrong choice / context: butterflies about 19,000 species",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Butterfly",
+     "note": "Grokipedia gives 17,500 to 19,500, 'approximately 19,500' as of 2023. Even all Lepidoptera (moths too, about 160,000-180,000) fall far short of the beetles, so the choice stays wrong under either reading."
+    },
+    {
+     "claim": "Wrong choice / context: ants about 15,000 species",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ant",
+     "note": "Grokipedia gives figures from 'more than 14,000' to 'approximately 15,700' described species (over 16,000 with subspecies). 'About 15,000' is fair; the count rises slowly and the question survives."
+    }
+   ]
+  },
+  "3616cd6e49": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: a tick larva hatches with six legs",
+     "result": "ok",
+     "source": "https://extension.umaine.edu/ticks/tick-biology/",
+     "note": "UMaine: larvae 'emerge from the egg with only six' legs; Grokipedia Tick: 'Larvae have three pairs'."
+    },
+    {
+     "claim": "Stem: after its first molt it walks on eight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tick",
+     "note": "The larva molts to a nymph, and 'The nymph stage features eight legs'; UMaine: 'adult ticks and nymphs have eight legs'."
+    },
+    {
+     "claim": "Key: a tick is an arachnid, grouped with the mites",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tick",
+     "note": "'order Ixodida within the subclass Acari (mites and ticks), class Arachnida'."
+    },
+    {
+     "claim": "Wrong choices: insects, crustaceans, centipedes",
+     "result": "ok",
+     "source": "https://extension.umaine.edu/ticks/tick-biology/",
+     "note": "'Ticks are often mistaken for insects, but they are actually small arachnids.' None of the three is defensible."
+    },
+    {
+     "claim": "Context: a grown tick has eight legs and no antennae",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arachnid",
+     "note": "Arachnids lack antennae; Delaware DNREC's tick guide: ticks are wingless, eight-legged, without antennae."
+    },
+    {
+     "claim": "Context: 'Its six-legged start is one reason people so often mistake ticks for insects'",
+     "result": "uncertain",
+     "source": "https://extension.umaine.edu/ticks/tick-biology/",
+     "note": "Sources say ticks are often mistaken for insects, but none found says the six-legged larva is a reason. The causal link is unsourced. Fix: '...a grown tick has eight legs and no antennae, though it starts life on six. People often mistake ticks for insects.'"
+    }
+   ]
+  },
+  "60429646fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the pill bug (roly-poly), grey, lives under stones, rolls into a tight ball when threatened",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Armadillidium_vulgare",
+     "note": "'gray to brown coloration'; lives under rocks, logs, leaf litter; defensive rolling ('conglobation')."
+    },
+    {
+     "claim": "Key: a pill bug is a crustacean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Armadillidium_vulgare",
+     "note": "'a terrestrial isopod crustacean', subphylum Crustacea, order Isopoda."
+    },
+    {
+     "claim": "Wrong choices: insects, arachnids, millipedes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pill_millipede",
+     "note": "Pill millipedes and woodlice belong to different subphyla (Myriapoda, Crustacea); the likeness is convergent. The stem names the pill bug, so 'Millipedes' is not defensible."
+    },
+    {
+     "claim": "Context: a land-living cousin of crabs and shrimp, with seven pairs of legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Armadillidium_vulgare",
+     "note": "'seven pairs of legs'; isopods are crustaceans like crabs and shrimp."
+    },
+    {
+     "claim": "Context: the pill millipede rolls into a ball too, with about 18 pairs of legs",
+     "result": "ok",
+     "source": "https://bmig.org.uk/species/Glomeris-marginata",
+     "note": "British Myriapod and Isopod Group: adults have 17 (female) or 19 (male) pairs of legs, so 'about 18' is a fair average."
+    }
+   ]
+  },
+  "585274a456": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: the Atlantic horseshoe crab comes up beaches in late spring to lay eggs in the sand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Horseshoe_crab",
+     "note": "Limulus polyphemus spawns 'primarily during the spring months of April to June'; females dig nests '15 to 30 centimeters deep in the sand'."
+    },
+    {
+     "claim": "Stem: domed shell and long, spiky tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Horseshoe_crab",
+     "note": "'beneath its domed shield'; 'a long, spiny telson'."
+    },
+    {
+     "claim": "Key: spiders and scorpions are its closest living relatives among the choices",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html",
+     "note": "NOAA: 'closely related to spiders and scorpions'; Grokipedia: 'more closely related to arachnids such as spiders and scorpions than to true crabs'. The exact position (inside or beside the arachnids) is debated, but every view puts spiders and scorpions nearest among the four choices."
+    },
+    {
+     "claim": "Wrong choices: crabs and lobsters, clams and snails, beetles and cockroaches",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Horseshoe_crab",
+     "note": "Not a crustacean; molluscs and insects are farther still."
+    },
+    {
+     "claim": "Context: not a crab or any other crustacean; no antennae; belongs among the chelicerates",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Horseshoe_crab",
+     "note": "'lack antennae'; chelicerae 'small, pincer-like structures used for feeding'."
+    },
+    {
+     "claim": "Context: 'Like spiders and scorpions it ... feeds with small pincers by its mouth'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Chelicerae",
+     "note": "True of the horseshoe crab and the scorpion (chelate, pincer-like chelicerae), but a spider's chelicerae are jackknife fangs 'devoid of chelae'. Fix: 'Like spiders and scorpions it has no antennae, and its first limbs are chelicerae, the small feeding limbs by its mouth (pincers in a horseshoe crab or scorpion, fangs in a spider).' Or drop 'spiders and' from the pincer clause."
+    }
+   ]
+  },
+  "49d39dd13e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a crab grows by shedding its shell and swelling into a new one",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/alaska/science-data/alaska-shellfish-growth-research",
+     "note": "NOAA: 'A day before molting, the crab starts to absorb seawater, and begins to swell up like a balloon'; Grokipedia Callinectes sapidus: growth is 'discontinuous through ecdysis'."
+    },
+    {
+     "claim": "Stem: a young blue crab keeps growing month after month",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Callinectes_sapidus",
+     "note": "Juveniles reach about 120 mm within a year 'via 15-20 molts'; summer intermolt intervals 11 to 41 days. Molting slows or halts in cold winters, which 'month after month' does not contradict at a 6th-grade level."
+    },
+    {
+     "claim": "Context: soaks up seawater, splits the old shell along a seam, backs out",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/alaska/science-data/alaska-shellfish-growth-research",
+     "note": "'causes it to come apart at a special seam that runs around the body'; 'First it backs out'."
+    },
+    {
+     "claim": "Context: the new soft shell hardens over the next few days",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/alaska/science-data/alaska-shellfish-growth-research",
+     "note": "'Within a few days, the shell hardens up' (very hard after a month)."
+    },
+    {
+     "claim": "Wrong choice / context: a snail adds new shell at its edge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastropod_shell",
+     "note": "'grows by accretion at the aperture margin, where the mantle adds new material'. Wrong for a crab."
+    },
+    {
+     "claim": "Wrong choices: moves into a bigger empty shell (hermit crab only), stretches the shell each day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hermit_crab",
+     "note": "A blue crab is a true crab and wears its own skeleton; the exoskeleton cannot stretch. 'Only a hermit crab moves house' holds among the crabs the unit names."
+    }
+   ]
+  },
+  "93fd9b77d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a hermit crab carries an empty sea snail's shell and trades up as it grows; a true crab needs no borrowed shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hermit_crab",
+     "note": "Occupies empty gastropod shells; growth needs 'progressively larger shells'; 'hermit crabs are not considered true crabs' (Anomura)."
+    },
+    {
+     "claim": "Key: its long rear body (abdomen) is soft",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hermit_crab",
+     "note": "'soft, coiled, and asymmetrical abdomens that lack a protective exoskeleton'."
+    },
+    {
+     "claim": "Wrong choices: claws too weak to fight; needs the shell to stay afloat; cannot molt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hermit_crab",
+     "note": "Claws serve 'manipulation and protection'; no source gives buoyancy as the reason; hermit crabs molt ('Juveniles molt every few weeks to months')."
+    },
+    {
+     "claim": "Context: front half armoured, rear body soft and curled; still molts and then needs a bigger shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hermit_crab",
+     "note": ""
+    }
+   ]
+  },
+  "65fc1532bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a young barnacle glues itself head-first to a rock and stays for life",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barnacle",
+     "note": "The cyprid 'attaches head-first using its antennules and a secreted glycoproteinous cement'; Grokipedia: it 'attaches permanently'. NPS: it 'glues itself, headfirst'."
+    },
+    {
+     "claim": "Stem: walled in a cone of hard plates, with a trapdoor at the top that opens when the tide covers it",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/netn-species-spotlight-acorn-barnacle.htm",
+     "note": "NPS (acorn barnacle): 'six-plated shell'; out of water 'the top two plates close up like a trapdoor'; it opens them to feed when submerged."
+    },
+    {
+     "claim": "Key: it sweeps the water with feathery legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Barnacle",
+     "note": "'extend modified thoracic legs called cirri from their shells in rhythmic motions to sweep plankton'."
+    },
+    {
+     "claim": "Context: a crustacean, kin to crabs and shrimp, fixed upside down by its forehead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barnacle",
+     "note": "'in effect, the animal is fixed upside down by means of its forehead'; Puget Sound museum: 'attached by their forehead'; NPS: more in common 'with lobsters and crabs than mussels, snails, or clams'."
+    },
+    {
+     "claim": "Wrong choices / context: limpets scrape algae, anemones sting with tentacles, clams draw water through siphons",
+     "result": "ok",
+     "source": "https://depts.washington.edu/fhl/zoo432/comparisons/feeding/feedingcomparison.html",
+     "note": "Limpets scrape algae with the radula; anemones catch food with tentacles armed with nematocysts; burrowing clams feed through a siphon. None is how a barnacle feeds."
+    }
+   ]
+  },
+  "544ab932f1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a house centipede in a basement seizes a cockroach and its venom stills it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scutigera_coleoptrata",
+     "note": "Lives in 'basements, bathrooms, crawl spaces'; prey includes cockroaches; it 'seizes the victim with its forcipules' and the venom paralyzes."
+    },
+    {
+     "claim": "Key: the venom claws are its first pair of legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Centipede",
+     "note": "'The forcipules are modifications of the first pair of legs'; Grokipedia: 'modified from the first pair of walking legs'."
+    },
+    {
+     "claim": "Context: venom glands running to their tips; no other animal has them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Centipede",
+     "note": "'Venom glands run through a tube, from inside the head to the tip of each forcipule'; 'Forcipules are unique to centipedes.'"
+    },
+    {
+     "claim": "Wrong choice / context: the long last legs are not used for walking and carry no venom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Centipede",
+     "note": "Ultimate legs: use 'does not include locomotion'; no source gives them venom. In the house centipede they are sensory and may help hold prey, but they do not inject."
+    },
+    {
+     "claim": "Wrong choices: a stinger at the tail end; its two long feelers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scutigera_coleoptrata",
+     "note": "Centipedes have no stinger; the antennae detect prey but carry no venom."
+    }
+   ]
+  },
+  "5b6abc0169": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a millipede comes out at night on many short legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Millipede",
+     "note": "'predominantly nocturnal and slow-moving'; 'two pairs of short, jointed legs'."
+    },
+    {
+     "claim": "Key: it mostly eats dead, fallen leaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Millipede",
+     "note": "'predominantly detritivores, specializing in the consumption of decomposing organic matter' (leaf litter)."
+    },
+    {
+     "claim": "Wrong choices: insects it hunts, fresh green shoots, roots of trees",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Millipede",
+     "note": "'a minority occasionally consume living plant roots or fungi', and some pests eat seedlings, but the stem asks what it MOSTLY eats, so none is defensible as the answer."
+    },
+    {
+     "claim": "Context: two pairs of legs on most body segments; coils up when touched; the centipede is the venom-clawed hunter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Millipede",
+     "note": "Two pairs on most segments (the first ring legless, the next three one pair each); coiling into a tight spiral is 'a common behavioral defense'; millipedes defend with chemicals 'rather than speed or venom'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two small context errors and one unsourced causal line; every key and every wrong choice checked out. Counts that drift (insect and beetle species, ant species) are given as 'about', and the questions survive new counts. The horseshoe crab's exact place (inside or beside the arachnids) is debated; the question is safe because it asks among four choices."
+}

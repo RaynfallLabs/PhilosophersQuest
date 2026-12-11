@@ -159,7 +159,18 @@ capitalised, species not).
   ("it raises a lump instead when a predator comes" -> "a decoy"). Set up the
   CHALLENGE the animal faces (the predator, the cold, the dark) and let the
   answer supply the solution as new information.
-- A stem clause that rules out a choice.
+- A stem clause that rules out a choice. Also the subtle ones: "people often
+  take it for a lizard" rules out Reptiles; "one famous hunter" points at the
+  great white; "a cloud of breath" names the spout.
+- ABSOLUTES: when the wrong choices say "only", "never", "always", "any" or
+  "all" and the key says "many", "some" or "often", a test-wise kid picks
+  the hedged one. Hedge the wrong choices too, or make the key as firm as
+  they are. (The pilot's judges caught this four times.)
+- A DEAD choice: one no reader would pick, because it is silly or the stem
+  already rules it out (a bat's heartbeat on a sound detector). Each wrong
+  choice is a real mistake a kid might make.
+- The "logical reply" answer: a key a kid can reason to from the stem's own
+  words with no animal fact (two matching keys -> "None").
 - An answer that a careful kid who does not know the fact could still pick
   from grammar, length or wording alone.
 - A familiar animal is fine as an answer when the fact is the grade's, but a
@@ -201,6 +212,14 @@ like grief", not "mourns").
 and date comes from your fact sheet. No invented quotations. Current taxonomy
 (birds ARE dinosaurs; whales descend from land mammals; Brontosaurus is valid
 again). Tell famous myths as myths. Say research in progress is in progress.
+
+**An experiment's result, exactly as the paper gives it.** Never sharpen it:
+"touched the marks no more than usual" is not "never touched them"; "most
+did not" is not "none did"; a result for one condition is not the result for
+all. If you read only an abstract or a news story, key only what that source
+plainly says, and name it in the fact sheet as abstract-only. A question
+whose key needs the full paper and you could not read it: pick another fact.
+(The pilot's T5 unit had three fact errors of this kind.)
 
 ## Step 3: gate and self-check
 From the repo root run:

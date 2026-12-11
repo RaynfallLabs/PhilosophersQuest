@@ -128,3 +128,13 @@ F26. Bertholdia trigona (Grote's bertholdia), a tiger moth of the southwestern U
 - Owls and nightjars echolocate. False: only oilbirds and swiftlets among birds (F17, F20).
 - Moths are deaf to bats. False (F23).
 - Every clicking tiger moth is warning that it tastes bad. False for Bertholdia trigona: jamming (F26).
+
+## Added in the revision (2026-12-10)
+F27. Jurine's bats with their ears plugged (with wax, turpentine, pomatum or tinder) flew but "clattered into one object after another"; AAAS: they "collided helplessly with obstacles". Spallanzani at first had mixed results with wax plugs, then repeated the test with improved plugs and concluded that Jurine's experiments "establish without doubt the influence of the ear in the flight of blinded bats".
+  - https://www.aaas.org/discovering-sonar-bats
+  - https://antonspice.substack.com/p/the-gruesome-prehistory-of-bat-echolocation
+  - https://en.wikipedia.org/wiki/Lazzaro_Spallanzani
+
+F28. The common vampire bat (Desmodus rotundus) has infrared-sensitive pit organs on its nose region that sense the heat of blood vessels in its prey; flying foxes have no such sense and find food by sight and smell (F6).
+  - https://grokipedia.com/page/Common_vampire_bat ("specialized infrared-sensitive pit organs on the nasal region"; they detect "thermal radiation from blood vessels")
+  - https://en.wikipedia.org/wiki/Pteropus

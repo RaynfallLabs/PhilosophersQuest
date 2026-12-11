@@ -75,3 +75,19 @@ F26. Fred Harrington and L. David Mech (Behaviour, 1979, "Wolf howling and its r
 - Bat and dolphin echolocation (T4 seeing-with-sound); courtship displays (a mating unit); electric fish and the elephant's sensing of ground vibrations through its feet (a T4 senses unit); instinct and learning as a concept (science T1); Clever Hans (science T4).
 - Elephant seismic communication is true (Grokipedia: playbacks through buried vibrators), so "messages sent through the ground" is never a wrong choice in this unit.
 - Whether prairie dog calls also carry a predator's speed was not checked, so walking speed is never a wrong choice; nor is a second ant scent ("no food here"), which some ants may use.
+
+## Added in the revision (2026-12-10)
+F27. William Beebe's own account of the ant mill (Edge of the Jungle, 1921, ch. XII "Sequels"): at Kartabo, Guyana, a column of army ants (Eciton) carrying burdens, a colony on its way to a new home after a raid, marched in a circle with "a circumference of twelve hundred feet"; "a given individual would complete the round in about two hours and a half"; "All the afternoon the insane circle revolved; at midnight the hosts were still moving"; by "the second morning many had weakened and dropped their burdens, and the general pace had very appreciably slackened"; the ring ran over the beach as well as through light jungle; it broke up when "some half dead Eciton straggled from the circle along the beach" and others followed his scent away. Beebe does not say most of them died, and gives no date for the sighting (1921 is the book's year).
+  - https://gutenberg.org/cache/epub/25888/pg25888.txt (ch. XII)
+
+F28. In the prairie dog colour study each of the three similar-sized women took turns wearing the same yellow, green and blue shirts; ten calls were recorded for each person and colour (90 calls).
+  - https://sicb.org/?p=32159 (Paseka and Slobodchikoff's conference abstract: "three females walked through a prairie dog colony, each taking turns wearing the same yellow, green, and blue shirts")
+  - https://wellbeingintlstudiesrepository.org/comski/9 (the 2009 paper's abstract: "wearing each of three different-colored shirts")
+
+F29. Harrington and Mech's 1979 howling study (abstract): through the year the reply rate was significantly higher among packs and lone wolves attending prey kills (the more food left, the higher the rate) and at sites with pups; larger packs replied more often than smaller packs; lone wolves rarely replied (only adult alpha males replied alone); reply rates rose from midsummer to about August, then fell to a low in early winter, and rose again in mid-winter with the breeding season; wolves that replied usually stayed near their site, and wolves that stayed silent usually retreated.
+  - https://www.usgs.gov/publications/wolf-howling-and-its-role-territory-maintenance
+  - https://www.unm.edu/~aschultz/wolfpro.html (kill and rendezvous sites significantly higher than other sites; a recent kill more than an older one)
+
+F30. Photuris females answer the courtship flashes of Photinus (or Pyractomena) males with imitative flashes timed to match the typical reply delay of the prey species' females (P. versicolor can mimic up to four prey species); no scent lure or steady-glow lure is described for them, only flash mimicry.
+  - https://grokipedia.com/page/Photuris ("respond to the courtship flashes of Photinus or Pyractomena males with imitative flashes"; timed to "the typical female response delays of those species")
+  - https://en.wikipedia.org/wiki/Photuris ("imitating the light signals that other firefly species' females use to attract mates")

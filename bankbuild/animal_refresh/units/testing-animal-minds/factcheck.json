@@ -1,0 +1,410 @@
+{
+ "unit": "testing-animal-minds",
+ "questions": {
+  "10373ed593": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: C. Lloyd Morgan's fox terrier Tony let himself out by lifting the gate latch with his head",
+     "result": "ok",
+     "source": "https://pigeon.psy.tufts.edu/psych26/morgan.htm",
+     "note": "Tufts (quoting Morgan): a fox terrier named Tony lifted the latch with the back of his head and the gate swung open."
+    },
+    {
+     "claim": "Stem: Morgan watched from a window the first time",
+     "result": "ok",
+     "source": "https://futilitycloset.com/2015/09/01/using-ones-head",
+     "note": "Morgan: 'I was sitting at a window above the garden, and heard the dog put out of the door.'"
+    },
+    {
+     "claim": "Key: he first lifted it by chance while poking his head through the bars",
+     "result": "ok",
+     "source": "https://pigeon.psy.tufts.edu/psych26/morgan.htm",
+     "note": "Morgan: the latch-lifting was 'unquestionably hit on by accident'; he had been putting his head through the iron bars 'for quite three or four minutes'."
+    },
+    {
+     "claim": "Wrong choices: copying a person; studying the latch then lifting at once; sniffing where hands touched",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/C._Lloyd_Morgan",
+     "note": "Morgan recorded 'the series of approximations by which the dog had gradually learned the response'; none of the three is in his account."
+    },
+    {
+     "claim": "Context: learned the move bit by bit; trial and error explains it",
+     "result": "ok",
+     "source": "https://pigeon.psy.tufts.edu/psych26/morgan.htm",
+     "note": "About ten or twelve experiences before Tony went straight to the right spot, each exit quicker; Wikipedia: 'simple trial and error learning'."
+    },
+    {
+     "claim": "Context: the canon, never credit a higher power of mind when a simpler one explains it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Morgan%27s_Canon",
+     "note": "'In no case is an animal activity to be interpreted in terms of higher psychological processes if it can be fairly interpreted in terms of processes which stand lower...' (1903 edition; 1894 wording similar). Fair paraphrase."
+    }
+   ]
+  },
+  "21298109c7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: four young chimpanzees given a mirror for several days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mirror_test",
+     "note": "'two male and two female wild preadolescent chimpanzees'; the mirror was in the room 80 hours (Science History Institute: 10 days)."
+    },
+    {
+     "claim": "Stem: anaesthetic, red dye on one eyebrow ridge and the opposite ear, dried with almost no smell or feel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mirror_test",
+     "note": "'painted a red alcohol-soluble dye on the eyebrow ridge and the top half of the opposite ear'; 'When the dye dried, it had virtually no olfactory or tactile cues.'"
+    },
+    {
+     "claim": "Key: far more touches once the mirror was back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mirror_test",
+     "note": "Touches 'increased from four to ten, compared to only one when the mirror had been removed'."
+    },
+    {
+     "claim": "Wrong choices: as many with as without; more before; none at all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mirror_test",
+     "note": "All contradicted by the counts."
+    },
+    {
+     "claim": "Context: some studied their fingers afterward",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mirror_test",
+     "note": "'sometimes visually or olfactorily inspected their fingers after touching the marks'."
+    },
+    {
+     "claim": "Context: Gallup read it as the chimps knowing the face was their own; macaques kept treating reflections as strangers",
+     "result": "ok",
+     "source": "https://www.sciencehistory.org/stories/magazine/extended-family/",
+     "note": "Gallup concluded the chimps recognized themselves; stump-tailed, rhesus and crab-eating macaques 'treated their reflections the same way they treated strangers'. Attributed, as the framing requires."
+    }
+   ]
+  },
+  "7d2ccf3a01": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Happy, an Asian elephant at the Bronx Zoo; mirror eight feet square",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/",
+     "note": "Plotnik, de Waal and Reiss 2006: three adult female Asian elephants, Happy, Maxine and Patty; mirror 244 x 244 cm."
+    },
+    {
+     "claim": "Stem: white X above the right eye; an invisible sham X on the left matched in smell and feel",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/",
+     "note": "White X-shaped mark on the right side of the head, diagonally above the eye; sham mark of the same shape on the left, matched for smell and texture, so vision was the only difference."
+    },
+    {
+     "claim": "Key: she touched only the visible white X, with her trunk",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/",
+     "note": "First mark day: 12 of 14 head touches during or within 90 s of mirror exposure, all at or within 20 cm of the visible mark; none to the sham. Touched with the tip of her trunk."
+    },
+    {
+     "claim": "Context: 'touched at or near the white X again and again, mostly while at the mirror'",
+     "result": "uncertain",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/",
+     "note": "The paper counts touches 'during or within 90 seconds of' mirror exposure, and says that 'In the following 90 seconds, out of view of the mirror, she repeatedly touched the visible mark'. Fix: 'mostly at the mirror or just after leaving it'."
+    },
+    {
+     "claim": "Context: 'Maxine and Patty did not touch either mark'",
+     "result": "error",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/",
+     "note": "The paper says they 'failed to show increased self-touching of either the mark or sham-mark' (first phase), not that they never touched them; only in the later re-marking did 'none of them' touch either mark. Fix: 'Maxine and Patty, tested with her, touched neither mark more than usual.'"
+    }
+   ]
+  },
+  "960f46a031": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Prior's team, 2008, two hand-raised Eurasian magpies, coloured throat stickers seen only in a mirror",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2517622",
+     "note": "Five hand-raised magpies; yellow or red marks below the beak on the throat; two birds (Gerti and Goldie) showed significantly more mark-directed behaviour. They reached at the mark with the beak and foot and removed it with a foot; 'scratched' is the popular wording (Wikipedia: 'they scratched at their throats')."
+    },
+    {
+     "claim": "Stem: a 2020 team repeated it with more magpies, caught wild as adults, with a size-matched cardboard control",
+     "result": "ok",
+     "source": "https://ifp.nyu.edu/?p=1529387",
+     "note": "Soler, Colmenero, Perez-Contreras and Peralta-Sanchez, J. Comp. Psychol. 134(4), 2020: 'slightly larger sample size'; 'caught in the wild as adults'; 'a size-matched cardboard stimulus'."
+    },
+    {
+     "claim": "Key: during the mark test they showed more self-directed behaviour at the cardboard than at the mirror",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/com0000223&resultType=core&format=json",
+     "note": "Abstract: during the mark test, self-directed behaviour was more frequent in front of the cardboard than the mirror. 'Picked at their own bodies' is a fair plain word for self-directed behaviour."
+    },
+    {
+     "claim": "Wrong choices: scratched stickers only at the mirror; attacked the cardboard; took no notice of either",
+     "result": "ok",
+     "source": "https://ifp.nyu.edu/?p=1529387",
+     "note": "They 'did not pass the mark-test'; they behaved differently at the mirror than at the cardboard, so they did notice; no source reports attacks on the cardboard."
+    },
+    {
+     "claim": "Context: the team wrote their replication failed to confirm the 2008 result; whether magpies pass is open",
+     "result": "ok",
+     "source": "https://forrt.org/flora-replication-atlas/doi/10.1371/journal.pbio.0060202/",
+     "note": "'Thus, our replication failed to confirm the previous results.' The authors themselves note that a close replication does not disprove the earlier study."
+    }
+   ]
+  },
+  "7491274175": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: cleaner wrasse are small reef fish that pick parasites off other fish",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Kohda's team marked throats with brown marks seen only in a mirror; the fish scraped their throats on the bottom",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+     "note": "Brown elastomer injected under the throat skin, resembling a parasite, visible only in the mirror; 2019: three of four marked fish scraped."
+    },
+    {
+     "claim": "Stem: Gallup argued a fish built to hunt parasites might scrape at any parasite-like speck",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/fish-cleaner-wrasse-self-aware-mirror-test-intelligence-news",
+     "note": "Gallup: the wrasse's preoccupation with ectoparasites may explain it ('It should come as no surprise that they show longer viewing times to color marks that resemble ectoparasites'), and the scraping 'may simply represent an attempt to call the attention of the other fish'. The paraphrase holds the gist; a closer wording: 'Gallup argued that a fish whose trade is other fish's parasites might be reacting to a parasite-like spot, not recognizing itself.'"
+    },
+    {
+     "claim": "Key: fish marked blue or green left the marks alone",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+     "note": "Kohda et al. 2022: neither blue nor green caused throat scraping with a mirror present, nor without one."
+    },
+    {
+     "claim": "Wrong choices: scraped as hard as at brown; scraped with no mirror; attacked their reflections again",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+     "note": "None reported for the blue and green marks."
+    },
+    {
+     "claim": "Context: 17 of 18 marked wrasse counted as passing",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+     "note": "17 of 18 across the two studies (all 14 new fish plus 3 of 4 from 2019)."
+    },
+    {
+     "claim": "Context: 'none scraped without a mirror'",
+     "result": "error",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001529",
+     "note": "True for the standard shallow mark (none of 14), but in the same paper's Experiment 3 a mark injected deeper (about 3 mm) made fish scrape 'regardless of whether a mirror was absent or present'. Fix: 'and with the usual shallow mark none scraped without a mirror'."
+    },
+    {
+     "claim": "Context: Gallup and de Waal doubted that a scraping fish recognizes itself; still argued",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000112",
+     "note": "de Waal (2019): 'self-scraping, or glancing, is a fixed action pattern of many fish'; 'these fish seem to operate at the level of monkeys, not apes'. He keeps a gradualist view and does not deny some self-awareness, so 'doubted that a scraping fish recognizes itself' is fair."
+    }
+   ]
+  },
+  "1740703c3c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Horowitz's 'olfactory mirror' with canisters of own urine (plain and with a smell added) and urine of a known dog and an unknown dog",
+     "result": "ok",
+     "source": "https://dvm360.com/view/can-sniffing-behavior-help-dogs-recognize-themselves",
+     "note": "Horowitz, Behavioural Processes 143 (2017): 36 dogs; conditions S (own), SM (own modified), F (familiar, a household dog), O (an unknown dog, her own dog's urine) and M (the mark alone)."
+    },
+    {
+     "claim": "Key: its own plain urine got the least sniffing",
+     "result": "error",
+     "source": "https://dvm360.com/view/can-sniffing-behavior-help-dogs-recognize-themselves",
+     "note": "Dogs sniffed SM more than S and O more than S, but 'Time spent investigating S and F was roughly equal'. AKC: dogs 'spent less time with known dogs' odour'. So 'Urine from a dog it already knew' is defensible as also least. Fix: drop the known dog from the stem and choices: '...some held the dog's own urine, plain or with an extra smell added, and another held urine from a dog it had never met. Which got the least sniffing?' Choices: own plain (key); own with a smell added; a strange dog's urine; 'All three about the same'."
+    },
+    {
+     "claim": "Wrong choices: own urine with a smell added; unknown dog's urine",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28797909&resultType=core&format=json",
+     "note": "Abstract: dogs investigated their own modified odour longer than unmodified, and 'spend longer investigating the odour of other dogs than their own odour'."
+    },
+    {
+     "claim": "Context: least time on own unchanged scent, more once a smell was added; Horowitz reads it as noticing a change to their own scent",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28797909&resultType=core&format=json",
+     "note": "Horowitz: it 'implies a recognition of the odour as being of or from themselves'. ('Least' is tied with the familiar dog; fine once the familiar dog is dropped.)"
+    },
+    {
+     "claim": "Context: dogs know the world mainly through the nose, so failing the visual mirror test may say little about them",
+     "result": "ok",
+     "source": "https://www.huffpost.com/entry/can-dogs-smell-their-reflections_us_599ddaaee4b056057bddd06c",
+     "note": "Horowitz: dogs 'mainly live in a world of smell'; Ed Yong: dogs' failures 'say a lot about whether the mirror test is actually appropriate for them'. Hedged with 'may'; better attributed ('Horowitz argues...') under the open-question framing."
+    },
+    {
+     "claim": "Context: 'Horowitz says the sniff test is not quite a match for the mark test'",
+     "result": "error",
+     "source": "https://www.huffpost.com/entry/can-dogs-smell-their-reflections_us_599ddaaee4b056057bddd06c",
+     "note": "Misattributed: the 'Not quite.' in Ed Yong's article is Yong's own narration (answering whether dogs recognize their olfactory reflection), not Horowitz's words, and no source found has her saying so. Fix: cut the clause, or attribute what the sources do say: 'Horowitz argues the sniff test suits a dog the way the mirror suits an ape; whether it shows the same thing is still argued.'"
+    }
+   ]
+  },
+  "b72b17b870": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Betty, a New Caledonian crow at Oxford, 2002; the male Abel made off with the hooked wire; she bent the straight wire and lifted a bucket of food from a tube",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Caledonian_crow",
+     "note": "'When Abel made off with the hooked wire, Betty bent the straight wire into a hook' and 'used the tool to lift a small bucket of food from a vertical pipe'; Oxford Behavioural Ecology page: 'the male (Abel)', 'the female (Betty)'."
+    },
+    {
+     "claim": "Stem: hailed as a flash of insight",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/betty-crow-may-not-have-invented-her-hook-bending-tool-trick",
+     "note": "Rutz: 'widely considered one of the most compelling demonstrations of insightful behavior in nonhumans'."
+    },
+    {
+     "claim": "Key / context: Rutz's team found 10 of 18 wild-caught crows bent their plant-stem tools while making them",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/betty-crow-may-not-have-invented-her-hook-bending-tool-trick",
+     "note": "2016: 18 wild-caught crows in a field aviary; ten vigorously bent a pliable stick tool they were making."
+    },
+    {
+     "claim": "Wrong choices: never bend; only human-raised bend; straighten bent twigs",
+     "result": "ok",
+     "source": "https://news.st-andrews.ac.uk/archive/tool-bending-birds-prompt-clever-crow-rethink/",
+     "note": "Tool bending is 'part of New Caledonian crows' natural behavioural repertoire'."
+    },
+    {
+     "claim": "Context: Betty was wild-caught; Rutz said it offers another explanation without ruling out invention",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/betty-crow-may-not-have-invented-her-hook-bending-tool-trick",
+     "note": "Betty was wild-caught (as a juvenile); Rutz: the findings do not disprove spontaneous invention but offer an alternative explanation."
+    }
+   ]
+  },
+  "7517d31990": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: rooks are not known to use tools in the wild",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2009/08/090806121754.htm",
+     "note": "Bird: 'Rooks do not use tools in the wild because they do not need to, not because they can't.'"
+    },
+    {
+     "claim": "Stem: Bird and Emery, four captive rooks, a tube of water with a floating worm, stones",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/confirming-aesop-rooks-use-stones-to-raise-the-level-of-water-in-a-pitcher",
+     "note": "Cook, Fry, Connelly and Monroe; Current Biology 2009."
+    },
+    {
+     "claim": "Key: they waited until several stones were in before reaching",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/confirming-aesop-rooks-use-stones-to-raise-the-level-of-water-in-a-pitcher",
+     "note": "They 'waited until they had put a few stones in before having a go at reaching the worm'; ScienceDaily: they 'waited until the appropriate water level was reached before dipping their beaks'."
+    },
+    {
+     "claim": "Wrong choices: reached after every stone; reached first, stones after; filled till it spilled",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2009/08/090806121754.htm",
+     "note": "Contradicted: they added 'the exact number of stones needed'."
+    },
+    {
+     "claim": "Context: the number before the first try closely matched the number needed; Bird and Emery read it as estimating from the start",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/confirming-aesop-rooks-use-stones-to-raise-the-level-of-water-in-a-pitcher",
+     "note": "'strongly related to the actual number of stones they eventually needed'; ScienceDaily: the birds 'apparently estimated the number needed from the outset'."
+    },
+    {
+     "claim": "Context: 'that reading has not had a stricter test, such as covering the tube'",
+     "result": "uncertain",
+     "source": "https://www.nationalgeographic.com/science/article/confirming-aesop-rooks-use-stones-to-raise-the-level-of-water-in-a-pitcher",
+     "note": "The 2009 account says 'The true test of that hypothesis would be to cover the cylinder', but no source found says whether such a test was ever run since; a negative claim about the whole literature that can go stale. Also, Ghirlanda and Lind (Animal Behaviour, 2017) re-analysed the Aesop's-fable experiments and argued trial-and-error learning could explain the birds' results. Fix: 'a stricter test would cover the tube so the birds cannot watch the water rise, and Ghirlanda and Lind (2017) argued that learning by trial and error could explain such results.'"
+    }
+   ]
+  },
+  "7d058362d1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Pepperberg asked Alex 'What's different?'; he answered with the category: colour, shape or 'mah-mah' (material)",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/bird-brains-hardly",
+     "note": "'Ask, \"What is different?\" and the reply will be \"Shape.\"'; Pepperberg's lab materials give 'mah-mah' as his label for matter (material)."
+    },
+    {
+     "claim": "Stem: 'Then she held up two keys that matched in colour, shape and material'",
+     "result": "uncertain",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16812572&resultType=core&format=json",
+     "note": "Pepperberg (1988, J. Exp. Anal. Behav.) tested identical pairs, but no source found names two identical keys; the documented key trials (Scientific American 1996 interview; Arizona 1995) used keys of DIFFERENT colours, answered 'colour'. Fix: 'Then she held up two objects that matched in colour, shape and material.'"
+    },
+    {
+     "claim": "Key: 'None'",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16812572&resultType=core&format=json",
+     "note": "Alex answered 'none' to 'What's same?' or 'What's different?' when the objects were totally dissimilar or identical."
+    },
+    {
+     "claim": "Wrong choices: Same, Keys, Shape",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/bird-brains-hardly",
+     "note": "'Alex also replies \"none\" if nothing is the same or different.' No source has him answering 'same' to that question."
+    },
+    {
+     "claim": "Context: in a later counting test he used 'none', untaught, for a group that was not there; Pepperberg called it zero-like",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/birds-parrot-math-intelligence-animals",
+     "note": "Shown groups of two, three and six blocks and asked which colour had five, he said 'none'; he 'had never been taught to use \"none\" to indicate an absence of a quantity'; Pepperberg: a 'zero-like concept'."
+    },
+    {
+     "claim": "Context: Boysen argued 'none' might be a default reply; Terrace held Alex performed by rote",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alex_(parrot)",
+     "note": "National Geographic: Boysen said it 'could just be a default response'; Wikipedia: Terrace believes Alex performed by 'rote' rather than by using language. Both views attributed; no verdict keyed."
+    }
+   ]
+  },
+  "602b0491f1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Heinrich hung meat on a string about two feet long below a perch, for ravens new to string",
+     "result": "ok",
+     "source": "https://www.gi.alaska.edu/alaska-science-forum/wit-wing",
+     "note": "'a piece of string 25 inches long' from a perch in an outdoor aviary, meat tied to the end."
+    },
+    {
+     "claim": "Stem: after hours of looking, one raven pulled a loop with its bill, held it with a foot and pulled again",
+     "result": "ok",
+     "source": "https://www.gi.alaska.edu/alaska-science-forum/wit-wing",
+     "note": "They 'left it alone for nearly six hours, except for occasional glances'; one 'pulled up a loop, then stepped on it to hold it fast' and repeated. Wikipedia: four of five ravens eventually succeeded, with 'no demonstrable trial-and-error learning'."
+    },
+    {
+     "claim": "Key: shooed off the perch, it dropped the meat",
+     "result": "ok",
+     "source": "https://www.gi.alaska.edu/alaska-science-forum/wit-wing",
+     "note": "'the bird did not hold onto the meat'; Heinrich (Auk 112:994-1003, 1995): 'the four hand-reared individuals dropped the meat attached to string ... if they were shooed from the perch'."
+    },
+    {
+     "claim": "Wrong choices: flew off holding it; cut the string; gulped it",
+     "result": "ok",
+     "source": "https://www.gi.alaska.edu/alaska-science-forum/wit-wing",
+     "note": "None reported for the ravens."
+    },
+    {
+     "claim": "Context: crows flew off with tied meat and had it jerked away when the string ran out",
+     "result": "ok",
+     "source": "https://www.gi.alaska.edu/alaska-science-forum/wit-wing",
+     "note": "Crows 'never did decipher the puzzle'; given attached meat, they flew off and got 'a sharp jerk when they hit the end of the string'."
+    },
+    {
+     "claim": "Context: Heinrich took it as insight; whether string-pulling shows insight is still studied",
+     "result": "ok",
+     "source": "https://www.gi.alaska.edu/alaska-science-forum/wit-wing",
+     "note": "Heinrich treated it as insight; a later New Caledonian crow study traced string-pulling to perceptual feedback instead (Taylor et al. 2010), and Heinrich and Bugnyar (2010) argued for some cause-effect understanding. Attributed, open."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key but one holds; the Horowitz question has a second defensible answer (dogs sniffed a known dog's urine about as little as their own) and a misattributed 'not quite'. Two context lines overstate their papers (the elephants Maxine and Patty; the wrasse 'none without a mirror'). The rooks' 'no stricter test since' and Alex's 'two keys' could not be sourced. The open-question framing is honoured throughout: every reading is attributed and no verdict on what an animal knows is keyed."
+}

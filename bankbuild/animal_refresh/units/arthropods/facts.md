@@ -78,3 +78,9 @@ M9. A millipede has a thousand legs and a centipede a hundred. Most millipedes h
 - The rolling pill bug (G6.L2, a T2 prey-escape line) appears only as a scene; the key is its group.
 - Map G8.K2 (T4) also lists "horseshoe crabs are nearer to spiders and scorpions than to crabs"; this unit's scope keys it at T2 (G6.K4: "the horseshoe crab is not a true crab"), so a later T4 unit should not key it again.
 - Map G8.K4 (T4) lists "beetles outnumber every other order"; this unit's scope keys beetles as the biggest group of insects at T2.
+
+## Added in the revision (2026-12-10)
+
+F25. Chelicerae, the first pair of limbs by the mouth, differ in shape: a horseshoe crab's are "small and pincer-like for mechanical food manipulation", a scorpion's are "smaller, chelate chelicerae resembling pincers", but a spider's are "muscular, fang-tipped jaws" that are "devoid of chelae", relying on the fang alone. So spiders, scorpions and horseshoe crabs all have chelicerae and no antennae, but only the scorpion's and the horseshoe crab's are pincers. Source: https://grokipedia.com/page/Chelicerae
+F26. The house centipede (Scutigera coleoptrata) has "long, filiform antennae" of up to 400 segments that sense touch and chemicals (smell); they find prey and mates but carry no venom. Source: https://grokipedia.com/page/Scutigera_coleoptrata
+F27. Every hermit crab's abdomen is "soft, uncalcified, and characteristically coiled", lacking a protective exoskeleton: it is built that way, not stripped of a shell it once had. The borrowed gastropod shell is worn "for defense against predators" and "provides physical protection against crushing or extraction attempts" (it also gives structural support, and in land species a moist chamber). Juveniles still grow "through periodic ecdysis, with molts every few weeks to months", which is why they need ever larger shells. Source: https://grokipedia.com/page/Hermit_crab

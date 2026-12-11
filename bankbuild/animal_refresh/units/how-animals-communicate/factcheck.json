@@ -1,0 +1,374 @@
+{
+ "unit": "how-animals-communicate",
+ "questions": {
+  "b0aa3c94c1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: for a field due east, the late-afternoon waggle run points straight down the comb (directly away from the Sun)",
+     "result": "ok",
+     "source": "https://content.ces.ncsu.edu/honey-bee-dance-language",
+     "note": "NC State: a site due east 'will have foragers dance approximately straight up in the morning' and 'approximately straight down in the late afternoon'; a run straight down means food directly away from the Sun."
+    },
+    {
+     "claim": "Angle of the run from vertical = angle between food and Sun; straight up = toward the Sun",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Waggle_dance",
+     "note": ""
+    },
+    {
+     "claim": "Bees adjust dance angles to the Sun's changing direction (stem's 'the field has not moved; the reference point has')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Waggle_dance",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 'Straight up, as before', 'Level, toward the left', 'Level, toward the right' are all wrong for a field directly opposite the Sun",
+     "result": "ok",
+     "source": "https://content.ces.ncsu.edu/honey-bee-dance-language",
+     "note": ""
+    },
+    {
+     "claim": "The dance is done on the upright (vertical) comb in the dark hive",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Waggle_dance",
+     "note": ""
+    }
+   ]
+  },
+  "7e2b21a601": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the farther field's waggle runs last longer (duration codes distance)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Waggle_dance",
+     "note": "Also Wikipedia: 'The farther the target, the longer the waggle phase.'"
+    },
+    {
+     "claim": "Roughly a second of waggling per kilometre",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Waggle_dance",
+     "note": "Grokipedia: 'approximately 1 second of wagging per kilometer'; NC State: 2.5 s ~ 2,625 m."
+    },
+    {
+     "claim": "Wrong choice: far field's runs tilt more steeply (tilt gives direction only; same for both fields)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Waggle_dance",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the 500 m field's foragers do a round dance",
+     "result": "ok",
+     "source": "https://content.ces.ncsu.edu/honey-bee-dance-language",
+     "note": "Round dance thresholds: under 50 m (NC State), about 80 m (Grokipedia), about 10 m for Italian bees with waggle beyond 40 m (Wikipedia). No source has a round dance at 500 m."
+    },
+    {
+     "claim": "Context: round dance kept for food within a few dozen metres",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Waggle_dance",
+     "note": "True at this level. Wikipedia notes round and waggle dances form a continuum (a round dance can contain waggle elements); 'kept for' is a fair 7th-grade simplification."
+    }
+   ]
+  },
+  "b0de64d958": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: each ant followed the scent (chemical trail) of the one ahead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ant_mill",
+     "note": "Grokipedia: 'Each ant in this formation followed the one ahead'; army ant workers lack functional vision and rely on pheromone trails. Wikipedia: they 'lose the pheromone track and begin to follow one another'."
+    },
+    {
+     "claim": "Beebe's ring about 370 m around (1,200 ft), about two and a half hours per circuit, near Kartabo, Guyana",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/25888/pg25888.txt",
+     "note": "Beebe, Edge of the Jungle, ch. XII 'Sequels': 'a circumference of twelve hundred feet'; an ant 'would complete the round in about two hours and a half'."
+    },
+    {
+     "claim": "Stem: 'they kept going until most had died of exhaustion'",
+     "result": "error",
+     "source": "https://gutenberg.org/cache/epub/25888/pg25888.txt",
+     "note": "Beebe's own account does not say most died. The circling lasted about two days; the column weakened and thinned to a single line; then 'some half dead Eciton straggled from the circle along the beach' and others followed his scent off into the jungle, and Beebe calls the ending 'still unfinished'. A secondary retelling (cited on https://tywkiwdbi.blogspot.com/2010/09/circular-mill-of-ants.html) also has a few workers breaking the circle after two days. Grokipedia's 'until exhaustion claimed most participants' overstates the primary source. Fix: 'they kept circling for about two days, growing weaker and weaker' (and do not say most died)."
+    },
+    {
+     "claim": "Stem: the band had been 'cut off from its raiding column'",
+     "result": "error",
+     "source": "https://gutenberg.org/cache/epub/25888/pg25888.txt",
+     "note": "In Beebe's account the circling column was a colony on the move to a new home (ants carrying burdens), the remnant of an army he had earlier broken up and largely killed with chemicals; he does not describe a raid party cut off from its column. Grokipedia's 'detached from the main foraging party' is a later retelling. Fix: 'William Beebe watched a column of army ants marching in a ring...' with no cause given in the stem; the context may keep the general mechanism ('a group that loses the main trail follows the ant ahead until the line closes into a loop')."
+    },
+    {
+     "claim": "Date: Beebe watched the mill 'in 1921'",
+     "result": "uncertain",
+     "source": "https://gutenberg.org/cache/epub/25888/pg25888.txt",
+     "note": "1921 is the year Edge of the Jungle was published (Wikipedia: 'In 1921, William Beebe described...'). The chapter gives no date for the sighting ('eighteen months later' than an earlier visit to the same army), so it was probably seen before 1921. Fix: 'William Beebe described... in 1921' or drop the year."
+    },
+    {
+     "claim": "Wrong choices: a lost leader ant; guarding their queen; keeping the Sun on the same side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ant_mill",
+     "note": "Mills have no leader; Beebe himself says the ants could not turn aside from the circle; army ants navigate by trail scent, not a Sun compass."
+    },
+    {
+     "claim": "Context: army ant workers are all but blind; no ant leads a column",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ant_mill",
+     "note": ""
+    }
+   ]
+  },
+  "f9a13d35ad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Seyfarth and Cheney (with Peter Marler) recorded and played back wild vervet alarm calls in Kenya (Amboseli), Science 1980",
+     "result": "ok",
+     "source": "https://carta.anthropogeny.org/node/309603",
+     "note": "Science 210:801-803 (1980); fieldwork at Amboseli, Kenya, 14 months (https://pubmed.ncbi.nlm.nih.gov/7433999/)."
+    },
+    {
+     "claim": "Key: a played-back leopard alarm with no predator present made the monkeys run into trees",
+     "result": "ok",
+     "source": "https://carta.anthropogeny.org/node/309603",
+     "note": "Abstract: playbacks 'caused the monkeys to run into trees for leopard alarms, look up for eagle alarms, and look down for snake alarms'."
+    },
+    {
+     "claim": "Wrong choices: looked up at the sky (eagle response), peered down at the grass (snake response), froze where they stood (not a reported leopard response)",
+     "result": "ok",
+     "source": "https://carta.anthropogeny.org/node/309603",
+     "note": ""
+    },
+    {
+     "claim": "Context: three distinct alarms for leopards, eagles, snakes; the call alone told them which danger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vervet_monkey",
+     "note": ""
+    }
+   ]
+  },
+  "cad32b589f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Photinus males fly low flashing a species-specific code; females perched on vegetation answer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Firefly",
+     "note": "Grokipedia: 'males typically flying low and emitting species-specific flash patterns to attract females perched on vegetation'."
+    },
+    {
+     "claim": "Key: a Photuris female copying the Photinus reply catches and eats the male",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Photuris",
+     "note": "Photuris females mimic other species' female signals 'to attract, kill and eat the unsuspecting males', mainly Photinus. Not every lured male is caught, but eating him is the documented outcome and no other choice is defensible."
+    },
+    {
+     "claim": "Wrong choices: mates with him at once; chases him from her perch; ignores him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Firefly",
+     "note": "Photuris females are predatory on males of other genera; none of these is the reported behaviour."
+    },
+    {
+     "claim": "Stem: the light flashes back 'exactly' the answer a Photinus female would give; Photuris is another genus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Firefly",
+     "note": "Grokipedia: they copy the reply flashes of other genera's females such as Photinus. 'Exactly' is a fair simplification of a close mimic."
+    },
+    {
+     "claim": "Context: the name femmes fatales; chemicals taken from prey make them distasteful to their own predators",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Firefly",
+     "note": "Grokipedia: 'aggressive mimicry, commonly called femmes fatales behavior'; lucibufagins 'render them distasteful or toxic to predators', and some species acquire them 'through predation on other fireflies'."
+    }
+   ]
+  },
+  "fa22b686f6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Recordings off eastern Australia, 1995-1998; two whales (two of 82 singers) sang an entirely different song",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/whale-song-revolution/",
+     "note": "Noad et al., Nature 408:537 (2000). Scientific American: 'two of the whales were singing entirely different songs'."
+    },
+    {
+     "claim": "The new song matched the song of humpbacks off Australia's west coast",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/whale-song-revolution/",
+     "note": "'almost exactly the same as the song of humpbacks traveling along Australia's west coast in 1996'."
+    },
+    {
+     "claim": "Key: by 1998 all the males sang the new song",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/whale-song-revolution/",
+     "note": "In 1997 more whales took it up (a few sang an intermediate mix); in 1998 the researchers heard only the new song."
+    },
+    {
+     "claim": "Wrong choice: the females sang the new song too",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/web/20170119003215/http://www.fisheries.noaa.gov/stories/2015/02/02_11_14humpback_fact_vs_fiction.html",
+     "note": "NOAA Fisheries: 'Only male humpback whales sing.'"
+    },
+    {
+     "claim": "Wrong choices: the two singers driven off; each male his own song",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/whale-song-revolution/",
+     "note": "The population converged on one song; males of a population share one song (Wikipedia Whale song: 'All the whales in an area sing virtually the same song')."
+    },
+    {
+     "claim": "Context: old song swept away in under two years; a few west-coast singers seem to have brought it",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/whale-song-revolution/",
+     "note": "New song first heard among two singers (1996 season), more in 1997, only the new song in 1998: a replacement in under two years. The few-immigrant explanation is told as 'seem to', correctly hedged."
+    }
+   ]
+  },
+  "eda51cd20e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "White-crowned sparrows sing in local dialects along the California coast",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Vocal_Dialects.html",
+     "note": "The classic dialect case (also Marler and Tamura 1962, Condor, three populations: https://sora.unm.edu/sites/default/files/journals/condor/v064n05/p0368-p0377.pdf)."
+    },
+    {
+     "claim": "Key: young males tutored in the laboratory with tapes of another population's dialect sang the dialect on the tapes",
+     "result": "ok",
+     "source": "https://scilit.com/publications/26053b992e648e6720302fcf718ad9c0",
+     "note": "Marler and Tamura, Science 146:1483 (1964): dialects acquired in the first 100 days by learning from older males; 'an alien dialect' can be taught in the laboratory."
+    },
+    {
+     "claim": "Wrong choices: home dialect; a blend; a thin song with no dialect",
+     "result": "ok",
+     "source": "https://scilit.com/publications/26053b992e648e6720302fcf718ad9c0",
+     "note": "The tutored birds learned the taped dialect. The thin isolate song belongs to birds that hear no song of their kind, not to tape-tutored birds."
+    },
+    {
+     "claim": "Context: learned in roughly the first hundred days; Marler with Miwako Tamura",
+     "result": "ok",
+     "source": "https://scilit.com/publications/26053b992e648e6720302fcf718ad9c0",
+     "note": "The sensitive period proper is roughly days 10-50 (Stanford essay); the paper's own 'first 100 days' is what the context says."
+    },
+    {
+     "claim": "Context: a male raised hearing no song of his kind sings only a thin, simplified version",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/uessays/uVocal_Development.html",
+     "note": "'if reared in isolation, learning does not occur and only a simplified approximation to the normal song develops'."
+    }
+   ]
+  },
+  "f33c272c06": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Katy Payne at a zoo in Portland, Oregon, in 1984",
+     "result": "ok",
+     "source": "https://www.kpbs.org/news/2015/08/19/to-decode-elephant-conversation-you-must-feel-the",
+     "note": "Also Wikipedia (Oregon Zoo, Portland; infrasonic calls found in 1984): https://en.wikipedia.org/wiki/Katy_Payne"
+    },
+    {
+     "claim": "An old bull and a female in the next enclosure calling back and forth",
+     "result": "ok",
+     "source": "https://www.kpbs.org/news/2015/08/19/to-decode-elephant-conversation-you-must-feel-the",
+     "note": "Payne: the rumble came as an old bull faced a female in the next enclosure; 'They were calling back and forth toward each other.'"
+    },
+    {
+     "claim": "Key: the calls were pitched too low for human ears (below 20 Hz)",
+     "result": "ok",
+     "source": "https://www.kpbs.org/news/2015/08/19/to-decode-elephant-conversation-you-must-feel-the",
+     "note": "Below 20 hertz, 'the lower limit of what humans can hear'; the tapes had to be sped up to be heard."
+    },
+    {
+     "claim": "Wrong choices: too high; too soft to carry far; crowds drowned them out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elephant_communication",
+     "note": "Infrasonic rumbles 14-35 Hz carry up to about 10 km, so they are neither high nor weak."
+    },
+    {
+     "claim": "Context: rumbles below 20 Hz; felt as a throbbing; carry perhaps 10 km; help elephants keep in touch out of sight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elephant_communication",
+     "note": "Grokipedia: infrasonic calls 'typically ranging from 14 to 35 Hz', up to 10 km in favourable conditions, used to locate separated herd members. 'Elephants call in deep rumbles below 20 hertz' is a simplification (many rumbles straddle 20 Hz, partly audible); the reviser may say 'rumbles pitched as low as 14 hertz, below...' but it is not false of the Portland calls."
+    }
+   ]
+  },
+  "a0a010e981": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Con Slobodchikoff's team; three similar-sized women walked through a Gunnison's prairie dog colony",
+     "result": "ok",
+     "source": "https://wellbeingintlstudiesrepository.org/comski/9",
+     "note": "Slobodchikoff, Paseka and Verdolin, Animal Cognition 12:435-439 (2009): 'three similar-sized human females walked through a Gunnison's prairie dog colony wearing each of three different-colored shirts: blue, green, and yellow'."
+    },
+    {
+     "claim": "Near Flagstaff, Arizona",
+     "result": "ok",
+     "source": "https://jan.ucc.nau.edu/~shuster/shustercourses/BIO%20666/Documents/Slobochikoff/SlobodchikoffPasekaVerdolin2009.pdf",
+     "note": "Web search summary of the paper (PDF not readable by fetch): a colony 'in an undeveloped area in Flagstaff, AZ'."
+    },
+    {
+     "claim": "Key: the calls changed with the colour of their shirts",
+     "result": "ok",
+     "source": "https://wellbeingintlstudiesrepository.org/comski/9",
+     "note": "Calls for blue and yellow shirts were significantly different; green and yellow were not told apart."
+    },
+    {
+     "claim": "Stem: dressed alike in every way but one",
+     "result": "ok",
+     "source": "https://wellbeingintlstudiesrepository.org/comski/9",
+     "note": "The abstract names size as matched and shirt colour as the one thing varied; I could not read the Methods for the rest of the clothing, but the stem's framing matches the published design."
+    },
+    {
+     "claim": "Wrong choices: hats, shoes, scent",
+     "result": "ok",
+     "source": "https://wellbeingintlstudiesrepository.org/comski/9",
+     "note": "None was varied in the study."
+    },
+    {
+     "claim": "Context: blue and yellow calls clearly different; the alarm 'seems to carry' a colour label",
+     "result": "ok",
+     "source": "https://wellbeingintlstudiesrepository.org/comski/9",
+     "note": "Correctly hedged."
+    }
+   ]
+  },
+  "7e7ed5f68e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Harrington and Mech simulated strange wolves' howls near wild packs in northeastern Minnesota",
+     "result": "ok",
+     "source": "https://digitalcommons.unl.edu/usgsnpwrc/375",
+     "note": "Behaviour 70 (1979): 'the responses of wolves in northeastern Minnesota to simulated wolf howling'."
+    },
+    {
+     "claim": "Packs at kills and at rendezvous sites (where pups wait) replied more often",
+     "result": "ok",
+     "source": "https://www.unm.edu/~aschultz/wolfpro.html",
+     "note": "'The response rates at kill sites and rendezvous sites is significantly higher than at non-rendezvous sites'; USGS abstract: high reply rates 'at sites containing kills or pups'."
+    },
+    {
+     "claim": "Key: the reply says the place is held (keep off)",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/wolf-howling-and-its-role-territory-maintenance",
+     "note": "Abstract: wolves 'usually remained near their original site after replying, or retreated if they remained silent'; replies at kills or pups are evidence that howling maintains territory."
+    },
+    {
+     "claim": "Wrong choices: join the pack; we are leaving (silent packs retreat); food here, come and share",
+     "result": "ok",
+     "source": "https://www.unm.edu/~aschultz/wolfpro.html",
+     "note": "Approaches to a stranger are rare; packs most often hold their ground."
+    },
+    {
+     "claim": "Context: howls also call scattered pack members; wolves do not howl at the Moon (told as a myth)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wolf_communication",
+     "note": "Howling assembles dispersed members; the full-moon link is a 'persistent myth' with no lunar correlation."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error (b0de64d958, the ant mill): William Beebe's own account (Edge of the Jungle, 1921, ch. XII) has the circle going on about two days until a half-dead ant straggled off and the rest followed him into the jungle; he does not say most died, nor that the column was a raid party cut off from its raid (it was a colony on the move). The 1921 date is the book's, not certainly the sighting's. The key and the mechanism are right. All other questions checked out."
+}

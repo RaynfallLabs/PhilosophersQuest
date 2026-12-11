@@ -1,0 +1,114 @@
+{
+ "unit": "testing-animal-minds",
+ "questions": {
+  "10373ed593": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem says Tony lifted the latch 'by pushing his head under' it, and the key is the only choice that mentions his head, so it fits the stem's picture best.",
+     "fix": "Let a wrong choice use the head too: 'By nosing at the latch where he had seen it lifted', or cut 'by pushing his head under the gate's latch' to 'by lifting the gate's latch'."
+    }
+   ]
+  },
+  "21298109c7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Far more touches before the mirror came back' is a dead choice (nothing suggests chimps would touch an unseen mark more with no mirror), and it is the exact opposite of the key, flagging the axis. With it gone the question is the famous result any 9th grader who has heard of the mirror test already knows.",
+     "fix": "Replace it with the outcome Gallup's macaques showed: 'More touches to the mirror image than to the marks' (reaching for the 'other chimp'). Or, for a truer T5 question, key what the no-mirror count rules out: 'What did the count with no mirror rule out?' -> 'That the dye alone drew their hands to it'."
+    }
+   ]
+  },
+  "7d2ccf3a01": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Only the unseen X on her left side' is a dead choice: an elephant touching only the mark she cannot see is not an outcome anyone would expect. It is also the mirror image of the key.",
+     "fix": "Make the four choices real outcomes of a sham-controlled test: 'The white X, mostly while at the mirror' (key) / 'The white X, mostly away from the mirror' / 'Both marks, about equally often' / 'Neither mark, only the mirror glass'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says Maxine and Patty 'did not touch either mark'; the fact sheet (F9) says they did not touch either mark more than usual.",
+     "fix": "'...did not touch either mark more than they touched the rest of their heads.'"
+    }
+   ]
+  },
+  "960f46a031": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Attacked the cardboard as though it were a rival' is a dead choice: a plain sheet of cardboard shows no bird, so nothing would be attacked. It leaves the key against 'scratched only at the mirror' and 'took no notice'.",
+     "fix": "Replace it with a live outcome the control was built to catch: 'Scratched at their stickers at both alike' (the birds feeling the stickers rather than seeing them)."
+    }
+   ]
+  },
+  "7491274175": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1740703c3c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key (the least sniffing went to the dog's own plain urine) is what any reader guesses from 'a dog is bored by its own smell', with no knowledge of the study. The finding that makes it an 'olfactory mirror' (the dog's own scent with something added drew more sniffing, even more than the added smell alone) is not what is asked.",
+     "fix": "Key the control that matters: 'To check that the dogs were not simply drawn to any new smell, Horowitz also set out the added smell on its own. Which did the dogs sniff longer?' -> 'Their own urine with the smell added' / 'The added smell on its own' / 'Both for about the same time' / 'Neither, as they lost interest' (F16's second study, anise oil)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Strand 'bodies' fits poorly: the question is about a test's design and result.",
+     "fix": "Tag it 'past' (a question whose fact is the method), like the other mirror-test questions."
+    }
+   ]
+  },
+  "b72b17b870": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem stages a reveal ('many scientists hailed it as a flash of insight. What did ... later find?'), so a reader expects the debunking result; and all three wrong choices are absolutes ('never', 'Only', 'any') against a hedged key ('Many'), the classic test-wise cue. 'Wild crows straighten any twig that is bent' is also a dead choice.",
+     "fix": "Drop 'many scientists hailed it as a flash of insight' and make the choices parallel, hedged outcomes: 'Christian Rutz's team later gave wild-caught New Caledonian crows their favourite plant stems to make tools from. What did many of them do as they shaped the stems?' -> 'Bent them as they worked them' / 'Snapped them into short straight pieces' / 'Stripped the leaves and left them straight' / 'Chewed the tips into a brush'. Context keeps Rutz's caveat that this does not rule out Betty's invention."
+    }
+   ]
+  },
+  "7517d31990": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the rooks 'dropped stones in until the worm rose within reach', which rules out 'They added stones until the water spilled'. In a test of planning, the remaining choices leave the 'clever' key against one live foil ('after every stone').",
+     "fix": "Replace the spill choice with an outcome the stem allows and the study's count rules out: 'They emptied the whole pile in before reaching' (the number dropped before the first reach closely matched the number needed, F20)."
+    }
+   ]
+  },
+  "7d058362d1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The key is simply the right answer to the question Alex was asked: two keys alike in colour, shape and material, asked 'What's different?', so the logical reply is 'None', and the stem's own list rules out 'Shape'. Since the stem has already shown Alex answering correctly, a reader who knows nothing of Alex picks 'None' by logic.",
+     "fix": "Key what is not deducible: the untaught use of 'none' and how it is read, attributed. For example: 'Alex, Irene Pepperberg's African grey parrot, learned to say none when nothing differed between two objects. In a 2005 counting test he said it, untaught, about a group of five blocks that was not there. Pepperberg called it a zero-like idea. How did Sally Boysen suggest reading his none?' -> 'A default reply when he could not tell' / three other readings that no researcher holds (have the fact-checker confirm each is truly unclaimed)."
+    }
+   ]
+  },
+  "602b0491f1": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The open-question framing is handled well: every reading is attributed (Morgan, Gallup, Kohda against Gallup and de Waal, Horowitz, Rutz, Bird and Emery, Pepperberg against Boysen and Terrace, Heinrich), and no question keys a verdict on what an animal knows; Clever Hans and Pfungst are absent. Five of ten questions are mirror-mark tests (chimp, elephant, magpie, wrasse, the dog's sniff version): distinct facts, but heavy. Three share the shape 'a famous result, then a later study pushed back' (magpie, wrasse, Betty), which can teach a guesser to pick the twist; vary the shape where a question is rewritten. Several keys are the outcome a reader predicts from the test's own design (the chimp, Happy, the dog): the T5 fit is stronger where a question asks what a control rules out. Named animals take he or she (Tony, Happy, Kathy, Betty, Alex); the config says an animal is 'it' unless its sex is the point, so the lead should rule on named individuals. Science's T1 dog-trick-by-reward fact is not keyed (Tony's key is chance discovery). Two high and five medium issues keep the unit from passing."
+}
