@@ -1,0 +1,27 @@
+# Lead's notes during the build
+
+Cross-unit rulings to pass into later briefs, so two units never key the same
+fact, and no unit keys a fact the science bank already keys. These override
+any older not_here line in units.json.
+
+- **Clever Hans belongs to science** (T4 `testing-a-claim` asks four questions
+  on him and Oskar Pfungst). No animal unit asks about Clever Hans.
+- **Science's animal facts are off limits** (2026-12-10, from
+  `data/questions/science.json`): sea-turtle hatchlings heading for the sea, a
+  spider born knowing its web, blue tits opening milk-bottle caps, a dog's
+  tricks by reward (T1 born-knowing-or-learned); blubber for icy seas, a
+  seed-cracking beak, grinding teeth for grass, a camouflaged desert lizard
+  (T1 adaptations-built-for-a-place); vultures and beetles as scavengers,
+  earthworms enriching soil (T1 decomposers); bees and flowers as mutualism,
+  a tick as a parasite, the lynx and snowshoe hare cycle (T2
+  predators-partners-and-parasites); the lungfish as the true fish among
+  'fish'-named animals, Linnaeus's two-part names (T3 classifying-living-things);
+  peppered moths, Darwin's pigeons, wolves into dogs (T3 selection); Bates's
+  butterflies, kingsnake mimicry, Antarctic antifreeze fish, rock pocket mice,
+  guppies' spots (T4 three-kinds-of-adaptation); Tiktaalik, Archaeopteryx and
+  feathered dinosaurs, Pakicetus's ear bones, whales' hip bones (T4
+  clues-to-common-ancestry); Paine's sea stars, Yellowstone's wolves and elk,
+  sea otters and urchins, cane toads, zebra mussels, DDT and peregrine
+  eggshells (T4 when-a-food-web-breaks); elephant seals' bottleneck (T5
+  how-evolution-works). An animal unit may NAME these animals; it may not key
+  these facts.

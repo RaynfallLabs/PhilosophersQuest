@@ -1,0 +1,87 @@
+{
+ "name": "animal",
+ "built": "2026-12-10",
+ "supersedes": "bankbuild/subjects/animal.json (the 2026-07 two-shape ladder design: creature ladders and adaptation ladders, each told T1 to T5). Its craft carries over (the animal is always the anchor, one coherent wonder per question, the Wonder Pattern, the accuracy bans, the anti-restatement discipline, no butcher-table frame, the lanes); its ladder shape, tier_note and length caps no longer apply.",
+ "goal": "Proposed by the lead for Brandon to confirm at the pilot stop: a kid who finishes the bank knows the animal kingdom: the main groups of animals and what makes each one, how animals' bodies and senses work, how they live (life cycles, families, behaviour), where and with whom they live (habitats, food webs, partners and enemies), and the deep past (fossils, dinosaurs, extinct animals, how groups of animals came to be), with the most wonderful animals known by name, and from T4 how we know.",
+ "tier_rule": "A tier is a SCHOOL GRADE (Brandon, 2026-11-16 and 2026-11-25). T1 = 5th grade, T2 = 6th, T3 = 7th, T4 = 8th, T5 = 9th. The test for a tier is the FACT: would a typical student of that grade meet it? T1 gathers what a US student has met about animals by the end of 5th grade (Core Knowledge teaches habitats in 1st grade, insects and life cycles in 2nd, the classes of animals in 3rd), because T1 is 'basic facts every kid should know, almost by memory'. A wonderful animal is welcome at any tier when the fact it teaches is that grade's content: the platypus laying eggs is a 5th-grade fact about mammals; how its bill senses the electric field of a shrimp is 8th-grade. Every question must be CLEAR to a student of its grade. Length is never a rule (harvesting asks one untimed question); a good, clear question beats a short one. Word counts and reading-grade scores are information only.",
+ "tiers": {
+  "1": {
+   "grade": 5,
+   "asks": "The animal basics every kid should know, almost by memory.",
+   "example": "A bat flies and a whale swims, yet both belong to the same group of animals as a dog. Which group? (Mammals)",
+   "craft": "Ask the fact plainly. A short concrete picture is welcome where it helps a 10-year-old. Plain basics are ALLOWED (this supersedes the old no-rote rule at T1-T2): which group an animal belongs to and why, insects and spiders, life cycles, body parts and coverings and what they are for, the animals of a habitat, herbivore and carnivore, the record-holders (the blue whale, the cheetah), the famous extinct animals. No discovery stories or named scientists."
+  },
+  "2": {
+   "grade": 6,
+   "asks": "A basic animal fact and its simple why.",
+   "example": "A dolphin lives its whole life in the sea, yet it must come up to the surface again and again. Why? (It breathes air with lungs)",
+   "craft": "The fact, plus a one-step reason, job or consequence: the job a body part does, the reason an animal behaves as it does, what follows from where it lives. The animals without backbones join the vertebrates. Still plain; a named scientist only where the grade's curriculum names him or her."
+  },
+  "3": {
+   "grade": 7,
+   "asks": "Apply and explain; the first discovery stories.",
+   "example": "Karl von Frisch watched honeybees dance on the comb. What did the angle of the waggle run tell the other bees? (The direction of the food from the Sun)",
+   "craft": "Apply an idea to a new animal (classify it, predict, explain why), and the first discovery stories the grade teaches: what someone watched, and what it showed."
+  },
+  "4": {
+   "grade": 8,
+   "asks": "How it works, and the experiments that found it.",
+   "example": "Lazzaro Spallanzani's blinded bats flew safely through a room strung with wires. What happened when he plugged their ears instead? (They crashed into things)",
+   "craft": "The mechanism, step by step (how echolocation, gills, a gecko's grip or a bird's compass works), and the classic experiment or observation that showed it: what was done, what was seen, what it meant."
+  },
+  "5": {
+   "grade": 9,
+   "asks": "How we know: evidence, honest open questions, the animal kingdom as biology sees it.",
+   "example": "Gordon Gallup put a spot of red dye on the brows of chimpanzees that had lived with a mirror. What did the chimps do when they next saw the mirror? (They touched the spot on their own faces)",
+   "craft": "Reasoning about evidence: what an observation shows, what a control rules out, which result would disprove a claim; the animal phyla and body plans of a first biology course; deep time and the great extinctions. Honest open questions are said to be open (the Pleistocene megafauna, what an animal feels or knows), with both sides, no verdict."
+  }
+ },
+ "strands": {
+  "kinds": "Who's who: the animal groups and what makes each one (the vertebrate classes, the invertebrate groups, relatives and look-alikes: a bat is a mammal, a spider is not an insect, a whale is not a fish), the named animals themselves, and how scientists sort and name animals.",
+  "bodies": "How an animal is built and how its body works: parts and their jobs, body coverings, senses, breathing, moving, feeding, keeping warm or cool, defences, the workings of an adaptation.",
+  "lives": "How an animal lives: life cycles and growth (metamorphosis), reproduction and parental care, instinct and learning, migration and hibernation, communication, hunting and hiding, living in groups.",
+  "worlds": "Where and with whom: habitats and biomes and the animals built for them, an animal's place in a food web, predators and prey, partners and parasites, invasive animals, endangered and extinct animals and why they were vulnerable.",
+  "past": "Deep time and how we know: fossils and how they form, dinosaurs and other extinct animals, how groups of animals evolved (the animal's own story), and questions whose fact IS the method: what an experiment ruled out, a famous mistake, how scientists track, count or test animals. A mechanism found by an experiment goes under the mechanism's own strand."
+ },
+ "strand_targets_final": {
+  "1": {
+   "kinds": 50,
+   "bodies": 50,
+   "lives": 45,
+   "worlds": 35,
+   "past": 20
+  },
+  "2": {
+   "kinds": 45,
+   "bodies": 50,
+   "lives": 45,
+   "worlds": 40,
+   "past": 20
+  },
+  "3": {
+   "kinds": 35,
+   "bodies": 50,
+   "lives": 50,
+   "worlds": 40,
+   "past": 25
+  },
+  "4": {
+   "kinds": 25,
+   "bodies": 55,
+   "lives": 45,
+   "worlds": 40,
+   "past": 35
+  },
+  "5": {
+   "kinds": 25,
+   "bodies": 45,
+   "lives": 45,
+   "worlds": 40,
+   "past": 45
+  }
+ },
+ "voice_rule": "The Chronicler (docs/quiz/HOUSE_VOICE.md) telling animals by the WONDER PATTERN, scaled to the grade: the answer is the most memorable specific fact the question can carry (a named animal or part, a vivid action, a concrete object; a number only when the stem builds the expectation it breaks; never a bare generic label when a named thing is there). At T1-T2 the wonder is a thing a kid can picture (a woodpecker's tongue, a penguin's huddle); at T4-T5 it is how it works and how we know. THE ANIMAL IS ALWAYS THE ANCHOR: every answer is a fact about an animal or a group of animals (its group, body, life, world or past); never a human name, law, date, place or myth with no animal in it. A scientist may lead a T3-T5 stem when the fact asked is what he or she found about the animal. ONE COHERENT WONDER PER QUESTION: the scene, the setup and the answer are all about the SAME fact; never staple an unrelated fact in front of a different question. Third person; 'you' only inside a 'Suppose you...' thought experiment; present tense for how animals are and live, past tense for what people did and for extinct animals; no exclamation marks; at most one dash; never open on a date; no 'Which of the following', 'Imagine', 'Picture', 'Did you know', 'Here is', hype words or capitals for stress; one question sentence at the end, ending in '?'. Every individual is he, she or it (an animal is it unless the stem's point is its sex: the male seahorse, the queen bee); they/them is only plural. KNOWLEDGE-subject craft: deducing the answer from the stem's own words IS the tell. The stem sets the challenge, the scene or the puzzle the animal faces, never the solution the answer names (BAD: 'raises a lump INSTEAD when a predator comes' -> 'a decoy'); all four choices stay live given everything the stem says (no stem clause may rule a choice out: 'no skeleton at all' kills 'a shoulder bone'); never define a term and then ask for its label, except that naming a group or part from a description is ALLOWED at T1-T2 when the name cannot be worked out from the description's own words. Choices are the same kind of thing and structurally parallel (four animals, four groups, four body parts, four behaviours), of similar length; distractors are the real mix-ups students of that grade make (a whale is a fish, a spider is an insect, a bat is a bird, a penguin cannot be a bird, bigger means older, opossums hang by their tails), real look-alikes and neighbours (an alligator for a crocodile, a moth for a butterfly), and from T3 the respectable wrong ideas of the past (spontaneous generation of maggots, birds wintering in the mud, the 'living fossil' that stopped evolving) told honestly. Numbers are answers only when the number IS the basic fact (six legs on an insect, eight on a spider) or the stem builds the expectation it breaks. ACCURACY BANS (carried from the 2026-07 bank): real binomials only; current taxonomy (birds ARE theropod dinosaurs; whales descend from land mammals; Brontosaurus is valid again; the dire wolf is Aenocyon dirus; Velociraptor was feathered and turkey-sized; 'T. rex', never 'T. Rex'); no anthropomorphizing as fact ('behaviour that looks like grief', not 'mourned'); research in progress is said to be in progress; simplifications for children must stay TRUE (a spider is not an insect; a bat is not blind; an ostrich does not bury its head; a goldfish's memory lasts months; a camel's hump holds fat, not water); famous myths are told as myths. Teach a term before testing it (in the stem, or as the answer). NO BUTCHER-TABLE FRAME (Brandon, 2026-07-03): the game's action is harvesting, but a question is never framed as the player processing a body ('harvest table', 'you skin / gut it', 'a carcass on the table', a second-person knife in a living animal, young pressed to a dead mother); every question is set in the living animal's world. Fossils, museum specimens and third-person accounts are fine; scavenging and predation are honest natural history, told matter-of-fact, never gratuitously gory.",
+ "framing": "Mostly settled biology told with wonder, not advocacy; never warp a unit to force a stance in. Evolution and the deep timeline are standard science stated plainly (theological framings live in the theology bank). Reproductive and sexual diversity in OTHER species (clownfish changing sex, parthenogenesis in Komodo dragons and whiptail lizards, seahorse fathers) is celebrated as wonder on its own terms, never as an analogy or commentary on HUMAN sex (human sex is biologically binary, moral_vision 3.8; a species' biology is never keyed to imply otherwise). No 'TIL: X is secretly good or bad' reveal-staging of natural history (moral_vision 6). Extinctions are told onto the ANIMAL: why it was vulnerable (the dodo's fearlessness, the passenger pigeon's need for huge flocks), never a hunting history. STANCE vs NEUTRAL (moral_vision 3.10): the bank is NEUTRAL with an honest open verdict on the genuinely open questions: why the Ice Age megafauna died (Paul Martin's 1967 overkill hypothesis against climate change; both sides, attributed, no verdict), what an animal feels or is aware of (attribute each claim to its researchers; never key 'animals feel exactly as we do' or 'animals are machines'), Chicxulub and the Deccan Traps (the asteroid is the main accepted cause; the volcanoes' share is a live scientific debate, told honestly). The bank has no lean topics of its own; it stays on the moral realist line where a unit touches people (cruelty is wrong, care for animals is good) without preaching. Built at a 9th-grade level at T5: present, never preach; attribute contested claims to the people who make them; steel-man both sides; one answer defensible on the record.",
+ "lanes": "The rebuilt SCIENCE bank (bankbuild/science_refresh/units.json) teaches the general principles: what an adaptation is (T1), instinct and learning as concepts (T1), food-chain roles and decomposers (T1), the three kinds of symbiosis and competition (T2), classification as a system (Linnaeus, ranks, two-part names: T3), natural and artificial selection (T3), homologous structures, the fossil record's order and Tiktaalik, Archaeopteryx and Pakicetus as transitional fossils (T4), trophic cascades (Yellowstone's wolves, sea otters and urchins, cane toads: T4), Bates and kingsnake mimicry and Antarctic antifreeze fish (T4), human body systems. The ANIMAL bank owns the animals for their own sake: which animal, its group, its body, its life, its world, its past; the principle is the frame, the animal is the answer. No animal question may key a fact a science question already keys (the lead's lead_notes.md and each brief list them). COOKING owns ingredients, cuts, butchery, preparation and 'dangerous to eat'. HISTORY and THEOLOGY own myths, gods, symbols, famous animal stories (Hachiko, Laika), blood sports and conservation law, agencies and treaties. GEOGRAPHY owns named places for their own sake (an animal's range is the animal's). HUMAN biology is science's; a human appears only as the observer or for a direct comparison the animal fact needs.",
+ "unit_rule": "Units, not ladders. A unit sits in ONE tier, names its line(s) of that grade in curriculum_map.json, and holds 8-11 questions on DIFFERENT facts, each tagged with a strand (kinds, bodies, lives, worlds, past). A unit is one of two shapes, both inherited from the 2026-07 bank's two ladder shapes: a GROUP unit (one group of related animals: the big cats, the octopus and its kin, the sharks and rays, the insects) or a THEME unit (one curriculum idea across many animals: breathing, camouflage, migration, metamorphosis, life in the desert). No unit keys the same answer twice, and no two units key the same fact. A group or theme that returns at a higher grade is a new unit at that tier, keyed on what is new at that grade, and never re-asks a lower tier's fact. No T1 question is the first step of an advanced story."
+}
