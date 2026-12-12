@@ -85,3 +85,4 @@ any older not_here line in units.json.
   "holds no water at all" overstates it; a caribou's winter food is MOSTLY
   lichens (about 70%), not almost entirely. Grokipedia still gives the old
   sea star and octopus claims: check a second source.
+- winter-ways (T1) keys no hibernator by name as an answer: the little brown bat's cave, the chipmunk's waking to eat and the bear cubs born in the den are keyed; the groundhog sleeps on its fat only in a stem. rhythms-of-day-and-year's not_here was corrected on 2026-12-11 so T3 may key the groundhog (woodchuck).

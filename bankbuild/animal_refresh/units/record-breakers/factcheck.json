@@ -1,0 +1,77 @@
+{"unit": "record-breakers",
+ "questions": {
+  "d16e42accc": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the heaviest blue whale on record (about 190 t) weighed more than twice as much as Argentinosaurus at the stem's 70 t (190/70 = 2.7)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Blue_whale", "note": "Wikipedia: the record-holder female, caught in the Southern Ocean on 20 March 1947, about 27.6 m and 190 t; Grokipedia agrees (190 t at 27.6 m). Holds while the stem anchors 70 t: a few outlier Argentinosaurus estimates reach about 100 t, at which 190 t would be just under twice."},
+    {"claim": "Argentinosaurus about 70 tonnes, one of the heaviest dinosaurs; more than ten elephants", "result": "ok", "source": "https://grokipedia.com/page/Argentinosaurus", "note": "Grokipedia: 65 to 80 t (73 t in one study), the heaviest land animal for which rigorous estimates exist. 70 t is more than ten bull African elephants at about 6 t each."},
+    {"claim": "Wrong choices: about half, about the same, about ten times (1,900 t)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Blue_whale", "note": "190 t against 70 t rules out all three."},
+    {"claim": "Context: record female about 27.6 m long, about 190 t", "result": "ok", "source": "https://en.wikipedia.org/wiki/Blue_whale", "note": ""},
+    {"claim": "Context: no animal known, alive or extinct, has been heavier than the blue whale", "result": "ok", "source": "https://en.wikipedia.org/wiki/Blue_whale", "note": "Wikipedia: 'the largest animal known ever to have existed'; the Perucetus and ichthyosaur rivals rest on fragmentary remains and the Perucetus estimate was disputed in 2024. 'Known' keeps the claim true."}
+   ]},
+  "ea35d5e9d5": {"verdict": "uncertain",
+   "checks": [
+    {"claim": "Stem: the largest heart ever weighed came from a blue whale that washed ashore in Canada; now kept in a museum in Toronto", "result": "ok", "source": "https://www.guinnessworldrecords.com/world-records/largest-heart", "note": "Guinness: from a 24 m carcass that washed up on the coast of Newfoundland in 2014; the first blue whale heart preserved; on display at the Royal Ontario Museum. Wikipedia: 180 kg, 'the largest known in any animal'. A replica, not the real heart, travels with the ROM's touring exhibition."},
+    {"claim": "Key: about as much as a male lion (heart about 180-200 kg)", "result": "ok", "source": "https://grokipedia.com/page/Lion", "note": "Heart 180 kg (Wikipedia, ROM technician via Korea Times) or 199.5 kg (Guinness); Grokipedia gives male lions an average of 181-204 kg."},
+    {"claim": "Wrong choices: a grown man (about 80-90 kg), a hippo (1,300-3,200 kg), an elephant (3-6 t)", "result": "ok", "source": "https://grokipedia.com/page/Hippopotamus", "note": "All far from 180-200 kg."},
+    {"claim": "Context: about 180 to 200 kg, about two grown men, about 1.5 m tall", "result": "ok", "source": "https://www.guinnessworldrecords.com/world-records/largest-heart", "note": "Guinness: about 1.5 m from the top of the aorta to the bottom of the lowest chamber."},
+    {"claim": "Context: people say a blue whale's heart is as big as a car, but this one was closer to the size of a small golf cart", "result": "uncertain", "source": "https://www.teo-exhibitions.com/from-international-headline-to-touring-exhibition-the-blue-whale-story/", "note": "The golf cart line is one ROM technician's description (Jacqueline Miller, https://www.koreatimes.co.kr/world/20150914/worlds-biggest-heart-180kg-of-blue-whale), and Guinness says the heart is much smaller than the old VW Beetle claim. But the ROM's own touring exhibition says the heart and a Smart Car are 'similar in size', so 'not as big as a car' overstates it. Fix: 'Old books said a blue whale's heart was as big as a family car, but this one, the biggest ever weighed, was much smaller than that.'"}
+   ]},
+  "d30a466e41": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the African elephant is the heaviest land animal alive", "result": "ok", "source": "https://en.wikipedia.org/wiki/African_bush_elephant", "note": "Wikipedia: the African bush elephant is 'the largest and heaviest living land animal'."},
+    {"claim": "Wrong choice: the Asian elephant (smaller, smaller ears)", "result": "ok", "source": "https://grokipedia.com/page/Asian_elephant", "note": "Grokipedia: smaller than its African counterparts; ears smaller and rounded."},
+    {"claim": "Wrong choices: white rhinoceros (males 2,000-2,300 kg, up to 3,600) and hippopotamus (males 1,600-3,200 kg)", "result": "ok", "source": "https://grokipedia.com/page/White_rhinoceros", "note": "Hippo figures: https://grokipedia.com/page/Hippopotamus. Both well under a 6 t bull elephant."},
+    {"claim": "Context: a grown bull weighs about 6 tonnes; a big white rhino or hippo about half as much or less", "result": "ok", "source": "https://en.wikipedia.org/wiki/African_bush_elephant", "note": "Bulls 6.0 t on average; a big rhino or hippo at 2.3-3.2 t is about half or less."}
+   ]},
+  "a9514d36aa": {"verdict": "ok",
+   "checks": [
+    {"claim": "Stem: a big male giraffe stands up to about 5.7 m, tallest land animal; mother gives birth standing, calf drops to the ground", "result": "ok", "source": "https://en.wikipedia.org/wiki/Giraffe", "note": "Wikipedia: 4.3-5.7 m, males taller; 'the tallest living terrestrial animals'; 'The mother gives birth standing up'; the calf 'falls to the ground'."},
+    {"claim": "Key: newborn about as tall as a grown man (1.7-2 m)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Giraffe", "note": "Wikipedia: newborn 1.7-2 m; zoos (Chester, Zoo Miami) report newborns about 6 ft."},
+    {"claim": "Wrong choices: knee-high, waist-high, twice a man's height (about 3.5 m)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Giraffe", "note": ""},
+    {"claim": "Context: the calf falls about 2 m", "result": "ok", "source": "https://grokipedia.com/page/Giraffe", "note": "Grokipedia: 'the calf dropping about 2 meters'. Zoo reports give 4-6 ft (1.2-1.8 m); 'about 2 metres' is the upper end but fair at this grade."}
+   ]},
+  "37ba94b82c": {"verdict": "ok",
+   "checks": [
+    {"claim": "Stem: the cheetah is faster than any other land animal", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cheetah", "note": "Wikipedia: 'the fastest land animal'."},
+    {"claim": "Key: as fast as a car on a highway (93-104 km/h, 58-65 mph)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cheetah", "note": "Wikipedia: 93-104 km/h; highest reliably reported 104 km/h; the 114 km/h figure discredited. Grokipedia: up to about 100 km/h. Highway traffic runs about 100-120 km/h."},
+    {"claim": "Wrong choices: town street (30-50 km/h), high-speed train (250-300 km/h), racing car (about 200-375 km/h)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cheetah", "note": "None matches about 100 km/h."},
+    {"claim": "Context: pronghorn of North America comes close", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fastest_animals", "note": "Pronghorn 88-97 km/h."}
+   ]},
+  "1bf23d8e54": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the peregrine falcon has reached the highest speed of any animal", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fastest_animals", "note": "Wikipedia: 'the fastest bird, and the fastest member of the animal kingdom'; 389 km/h in the table, over 300 km/h in a dive. Grokipedia agrees."},
+    {"claim": "Wrong choices: cheetah (about 104 km/h), sailfish (109 km/h claimed, disputed), pronghorn (88-97 km/h)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fastest_animals", "note": "All slower than the peregrine's dive, even the radar-confirmed 184 km/h."},
+    {"claim": "Context: diving after a pigeon or duck, reported over 300 km/h", "result": "ok", "source": "https://en.wikipedia.org/wiki/Peregrine_falcon", "note": "Wikipedia: some sources say over 320 km/h in a stoop; radar has confirmed only 184 km/h. 'Reported' is honest. Prey: pigeons, doves, ducks."},
+    {"claim": "Context: the sailfish is much slower than old stories claimed", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fastest_animals", "note": "The sailfish's 109 km/h is tagged dubious; fish may be unable to pass about 36 km/h."}
+   ]},
+  "a7c18c9c7d": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the ostrich lays an egg of about 1.4 kg, the largest of any living bird; only extinct birds laid bigger", "result": "ok", "source": "https://en.wikipedia.org/wiki/Common_ostrich", "note": "Wikipedia: 15 cm long, 13 cm wide, 1.4 kg; 'over 20 times the weight of a chicken's egg'; the elephant bird and South Island giant moa laid larger eggs; the tallest and heaviest living bird."},
+    {"claim": "Wrong choice: emu (eggs 450-650 g)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emu", "note": ""},
+    {"claim": "Wrong choice: cassowary (eggs 567-634 g)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Southern_cassowary", "note": ""},
+    {"claim": "Wrong choice: emperor penguin (eggs 460-470 g)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emperor_penguin", "note": ""},
+    {"claim": "Context: emu and cassowary eggs weigh less than half as much (under 700 g)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emu", "note": ""}
+   ]},
+  "bfd5907bbd": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the bee hummingbird, about 5-6 cm, about 2 g, eggs the size of a coffee bean; smallest living bird; of Cuba", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bee_hummingbird", "note": "Wikipedia: males 5.5 cm, 1.95 g; females 6.1 cm, 2.6 g; eggs about the size of a coffee bean; native to Cuba. Grokipedia: named for a size like a large bee's."},
+    {"claim": "Wrong choice and context: the bumblebee bat is a mammal, about as tiny, of Thailand", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kitti%27s_hog-nosed_bat", "note": "29-33 mm, about 2 g; western Thailand and southeast Myanmar."},
+    {"claim": "Wrong choice and context: the elf owl, the smallest owl, about 20 times as heavy", "result": "ok", "source": "https://en.wikipedia.org/wiki/Elf_owl", "note": "Mean 40 g, 20 times a 2 g bee hummingbird."},
+    {"claim": "Wrong choice and context: the ruby-throated hummingbird is bigger", "result": "ok", "source": "https://grokipedia.com/page/Ruby-throated_hummingbird", "note": "7-9 cm, 2-6 g: too long for the stem's 5-6 cm."}
+   ]},
+  "f946f2fc17": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the whale shark, the largest living fish, about 18 m and over 15 t; nearly 19 m at most", "result": "ok", "source": "https://grokipedia.com/page/Whale_shark", "note": "Grokipedia: the largest extant fish; largest verified 18.8 m; mature animals 15-21.5 t. Wikipedia: 18.8 m the largest reliably recorded."},
+    {"claim": "Wrong choice and context: the basking shark is the second-largest fish", "result": "ok", "source": "https://en.wikipedia.org/wiki/Basking_shark", "note": "Typically about 7.9 m, rarely over 10 m."},
+    {"claim": "Wrong choice and context: the biggest great white sharks reach only about 6 m", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_white_shark", "note": "Longest reliably measured 6.02 m."},
+    {"claim": "Wrong choice: the giant manta ray", "result": "ok", "source": "https://grokipedia.com/page/Giant_oceanic_manta_ray", "note": "The largest ray: up to about 7 m across and 1,350-2,000 kg, far below a whale shark."}
+   ]},
+  "639c0d178a": {"verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: the saltwater crocodile, the largest living reptile; big males about 6 m and about 1,000 kg", "result": "ok", "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile", "note": "Wikipedia: 'the largest living reptile'; males 3.5-5 m and 200-1,100 kg; Lolong, a male, 6.17 m and 1,075 kg (died 2013). Three men of about 1.75 m make about 5.25 m, so 6 m is longer."},
+    {"claim": "Wrong choice and context: the American alligator up to about 450 kg", "result": "ok", "source": "https://en.wikipedia.org/wiki/American_alligator", "note": "Adult males 'can weigh up to 450 kg'."},
+    {"claim": "Wrong choice and context: the Komodo dragon, the largest lizard, up to about 150 kg", "result": "ok", "source": "https://en.wikipedia.org/wiki/Komodo_dragon", "note": "Up to 3 m and 150 kg; wild adults about 70 kg."},
+    {"claim": "Context: the reticulated python is the longest snake, nearly 7 metres, but far lighter", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Reticulated_python", "note": "6.95 m (59 kg) is the most reliable WILD measurement, but Guinness's longest snake in captivity, the reticulated python Medusa, was reported at 7.67 m and 158.8 kg in 2011, so 'nearly 7 metres' reads as an understated record. Fix: 'the longest snake, about 7 metres or a little more, but far lighter'. 'Far lighter' holds either way."}
+   ]}
+ },
+ "unit_notes": "Every key holds against current sources, and every wrong choice is plainly wrong. Two context lines need small rewording: the blue whale heart's golf-cart line (the ROM's own touring exhibition compares the heart to a Smart Car, so say 'much smaller than the old family-car claim' instead) and the reticulated python's 'nearly 7 metres' (the captive record is 7.67 m). The heart is on display at the ROM in Toronto per Guinness; a replica travels with the touring show. The blue whale question survives later Argentinosaurus estimates only because the stem anchors 70 tonnes: keep that figure in the stem."}

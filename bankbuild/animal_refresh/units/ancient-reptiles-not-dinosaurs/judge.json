@@ -1,0 +1,95 @@
+{
+ "unit": "ancient-reptiles-not-dinosaurs",
+ "questions": {
+  "a14f4b153f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c4b282c0c4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'On the floor of its mouth' and 'On the top of its tongue' name nearly the same place (the tongue lies on the floor of the mouth), so a test-wise student drops the pair together and is left with two live choices.",
+     "fix": "Swap 'On the top of its tongue' for 'Deep down in its throat' (a real neighbour: a moray eel has a second set of jaws in its throat), keeping 'On the floor of its mouth' and 'On the tip of its snout'."
+    }
+   ]
+  },
+  "f768a77063": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice of its kind: three choices lay eggs, one gives live birth. The stem then points at it: 'Fossils found in Germany show how a mother ichthyosaur had her young' tells the reader the evidence is the mother's own body, which a nest or a clutch of eggs would not be. A student who does not know the fact can pick the odd one out.",
+     "fix": "Move the German fossils to the context (they are already there) and give the key a live-birth rival that is wrong: 'Ichthyosaurs were sea reptiles of the dinosaur age that swam on flippers and came up to the surface to breathe air. How did a mother ichthyosaur have her young?' Choices: 'Gave birth to live young at sea' / 'Came ashore to give birth, as a seal does' / 'Crawled up a beach to lay eggs' / 'Laid eggs that floated on the waves' (F3: they did not need to return to land, even to breed)."
+    }
+   ]
+  },
+  "079ddf6bdd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem states the record ('the largest eyes known in any animal with a backbone') and then asks the size, so 'As wide as a tennis ball' and 'As wide as a grapefruit' are dead to anyone who reads it: nobody takes a tennis ball for the biggest eye ever. Only the dinner plate and the bicycle wheel are live, and the middle-sized of the two big ones is the safe guess. The wonder sits in the stem; the key is a size comparison that only confirms it, where the Wonder Pattern wants a number to break an expectation the stem builds.",
+     "fix": "Let the stem build the ordinary expectation and keep the record for the context: 'Temnodontosaurus, an ichthyosaur about 9 metres long, hunted fish and squid in the seas about 190 million years ago. The bony rings that held its eyes survive in its fossil skulls. About how wide was each eye?' Choices unchanged; the context keeps 'No other animal with a backbone, living or extinct, is known to have had bigger eyes.'"
+    }
+   ]
+  },
+  "629f30ddc1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context names the plesiosaurs, mosasaurs and pterosaurs as dying at the asteroid, which is T3 how-the-dinosaurs-ended's ground (what died). Fine as context; the key (the ichthyosaurs were already gone) is this unit's own.",
+     "fix": "No change here; the lead should tell T3 how-the-dinosaurs-ended not to key 'which sea reptiles were already extinct before the strike'."
+    }
+   ]
+  },
+  "a49304496b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5f48e2e3f2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The first sentence hands the reader the bat's answer ('four long fingers'), and the question then asks the same thing of the pterosaur. A test-wise student reasons that the stem would not print the answer, so 'Four long, thin fingers' is dead; that choice is the bat-like misconception the question exists to test.",
+     "fix": "Move the bat to the context (it is already there) and keep the misconception live: 'Pterosaurs, the flying reptiles of the dinosaur age, flew on wings made of a thin sheet of skin, as bats do. What held the front edge of a pterosaur's wing out?' Choices unchanged."
+    }
+   ]
+  },
+  "a5b3cc66af": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Birds are dinosaurs (the config's own taxonomy rule), so a student who knows that sees 'Birds' and 'Dinosaurs' cannot be split cleanly and drops 'Birds'. 'Pterosaurs' is also the only technical word among three everyday ones, and the gate's length warning (2.5) comes from 'Bats'.",
+     "fix": "Swap 'Birds' for 'Lizards' (a real mix-up: gliding lizards exist), giving 'Pterosaurs' / 'Dinosaurs' / 'Lizards' / 'Bats'."
+    }
+   ]
+  },
+  "f75bfc2fc0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only toothless choice against three kinds of teeth; the stem's 'caught fish' builds the expectation it breaks, which is good, but the odd one out is still the test-wise pick.",
+     "fix": "Give it a toothless rival: 'Jaws with no teeth at all' / 'Jaws with stiff bristles instead of teeth' / 'Jaws lined with sharp teeth' / 'Jaws with long front fangs' (the context's Pterodaustro already explains bristle-like teeth)."
+    }
+   ]
+  },
+  "6fae545407": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "A strong group unit: the mosasaur a lizard, the palate teeth, ichthyosaur live birth, the record eyes, the ichthyosaurs gone before the asteroid, the plesiosaur body plan, the one-finger wing, Quetzalcoatlus a pterosaur, Pteranodon toothless, Deinosuchus a crocodile cousin. Every map-line fact of G6.P4 is keyed once; no answer keyed twice; strands kinds 4, past 5, bodies 1, as planned. No science overlap (no science unit teaches these reptiles). History T3-T4 keys Mary Anning's plesiosaur and its long neck; the Albertonectes question keys the group from its body plan, a different fact. Sarcosuchus is context only, rightly, since 'longer than a bus' did not hold. Three medium tells keep the unit from passing: the live-birth key is the lone non-egg choice under a stem that points at the mother's body (f768a77063), the eye stem prints the record and kills the small sizes (079ddf6bdd), and the bat sentence kills the four-finger choice (5f48e2e3f2). All three fix by moving a sentence to the context."
+}

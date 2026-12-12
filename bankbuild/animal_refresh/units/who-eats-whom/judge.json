@@ -1,0 +1,102 @@
+{
+ "unit": "who-eats-whom",
+ "questions": {
+  "81054395d0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c9c1a3ed8d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is a list of three foods with no place, while each wrong choice is one food plus where it comes from ('Grass from fields and lawns'); the key reads as the fullest answer.",
+     "fix": "Make it parallel: 'Leaves and twigs from bushes' / 'Grass from fields and lawns' / 'Moss and lichens from rocks' / 'Roots dug up from the soil' (the acorns can go in the context)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The opening sentence repeats habitats-and-their-animals' deer stem ('White-tailed deer live across most of North America'), and science T1's omnivore question prints 'deer eat leaves and acorns' in its stem (not keyed there, so not an overlap, but the fact is pre-shown).",
+     "fix": "Vary the scene: 'A white-tailed deer steps out of the woods at dusk to feed. It eats only plants. What makes up most of its food?'"
+    }
+   ]
+  },
+  "3a5644bfe6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Beetles' is partly true: ladybird beetles also gather on alpine talus in the Rockies, and park food lists name them as grizzly food (factcheck.json, NPS Glacier and Yellowstone). A well-read player can defend it.",
+     "fix": "Swap 'Beetles' for 'Butterflies' (the moth's look-alike, which no source puts on the talus menu)."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The moth feast is a wonder, not a curriculum fact; it earns its T1 place only as the picture of how wide an omnivore's menu runs, which the context carries.",
+     "fix": "Keep the context's line that a grizzly also digs roots and eats berries, grass, fish and meat."
+    }
+   ]
+  },
+  "28a9afb270": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It is named for its raids on wild bees' nests' spotlights the trap, so a test-wise player drops 'Honey and grubs' at once; the name already invites that guess, so the sentence adds only the signal.",
+     "fix": "Cut the sentence: 'A honey badger trots across the Kalahari Desert at dawn, looking for its next meal. What makes up most of its food?'"
+    }
+   ]
+  },
+  "0ba53c5c2f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three wrong choices are all ways of eating meat someone else killed (leftovers from lions, found dead, stolen from cheetahs); the key is the only one of its kind, so the odd one out gives it away. Two of them are also things spotted hyenas really do ('Kills it steals from cheetahs' is common), which the word 'most' alone has to hold off.",
+     "fix": "Give four different diets, each true of a cousin or a rival: 'Animals it hunts and kills' / 'Leftovers from lions' kills' / 'Termites it licks up by the thousand' (the aardwolf, a hyena cousin) / 'Bones from old, dried carcasses' (the brown and striped hyenas)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "In parts of West Africa spotted hyenas do live mainly by scavenging (F11), so 'an African grassland' is not true everywhere.",
+     "fix": "Set it on the Serengeti: 'A spotted hyena lopes across the Serengeti at dusk with the rest of its clan.'"
+    }
+   ]
+  },
+  "66d50d56a3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ea20a47376": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'once it has grown big', after a list of the young shark's food, tells a kid that big sharks take bigger prey, and the key is the only big prey among the choices: 'Crabs and lobsters' and 'Jellyfish and sea snails' are smaller than what the young shark already eats, so they are dead. Only 'Krill and plankton' (the whale shark mix-up) stays live.",
+     "fix": "Make the wrong choices big prey too that no great white mainly hunts: 'Seals and sea lions' / 'Krill and plankton' / 'Manatees and dugongs' (the tiger shark's prey) / 'Walruses and narwhals' (Arctic animals no great white reaches). Avoid dolphins, sea turtles, penguins and sea otters: great whites do take some, so they would be partly true."
+    }
+   ]
+  },
+  "b8cf7885bb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The scene nearly copies defences-and-camouflage's stem ('a seven-spot ladybug on a rose stem'), and metamorphosis's context already says the larva hunts aphids (not keyed there).",
+     "fix": "Move the scene: 'A seven-spot ladybug crawls over the leaves of a bean plant in a vegetable garden, hunting for its food. Which of these small creatures does it eat?'"
+    }
+   ]
+  },
+  "8a1c1913af": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions, 8 worlds and 1 bodies, on different facts; no question asks for a role's label, so the science lane holds. Plant-eaters (koala, deer), meat-eaters (great white, ladybug, Nile crocodile) and omnivores (grizzly, honey badger) are all here; the owl and mouse, the raccoon and the lion are keyed in other units, as the fact sheet says. Two questions go to the spotted hyena (hunter, bones): different facts, but the scope's breadth would be better served if a revision ever frees a slot. Four of the nine are myth-busts whose stems set up the trap (the honey badger's name, the hyena's reputation, the deer as a grazer, the great white's small first foods); with the fixes above each trap stays a live choice, but the writer should not add more of this shape."
+}

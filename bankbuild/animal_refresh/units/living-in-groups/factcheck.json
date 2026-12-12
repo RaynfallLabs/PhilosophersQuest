@@ -1,0 +1,393 @@
+{
+ "unit": "living-in-groups",
+ "questions": {
+  "1f08afabcf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a group of lions is a pride",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Stem: most wild cats, tiger and leopard included, live and hunt alone; the lion is the exception",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Felidae",
+     "note": "Felidae: social structure 'predominantly solitary', the lion the exception; leopards and tigers solitary (San Diego Zoo / Nat Geo Kids via search)."
+    },
+    {
+     "claim": "Stem: a pride is lionesses, their cubs and a few grown males",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion"
+    },
+    {
+     "claim": "Wrong choice 'A pack': listed for wolves, wild dogs, polar bears, grouse, never lions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Wrong choice 'A herd': listed for zebras and many hoofed animals, not lions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Wrong choice 'A troop': listed for monkeys, apes, kangaroos and others, not lions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Context: pride averages about 15, some more than 30",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion",
+     "note": "Grokipedia: 'typically comprise 15 individuals on average'; 'range from 3 to over 30'."
+    },
+    {
+     "claim": "Context: lions the most social of all wild cats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion",
+     "note": "'Lions are the most social of all wild felids.'"
+    }
+   ]
+  },
+  "3adc034884": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the lionesses do most of a pride's hunting, as a team",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion",
+     "note": "'Pride females perform most hunts cooperatively.'"
+    },
+    {
+     "claim": "Wrong choice 'The maned males, as a team': males contribute less to pride hunts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion",
+     "note": "Males do hunt (more than once thought, in thick cover or for buffalo: Funston 1998, Loveridge 2009), but the pride's hunting is mostly the females'; 'most' keeps the key true."
+    },
+    {
+     "claim": "Wrong choices 'The biggest male, on his own' and 'The oldest lioness, on her own'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion"
+    },
+    {
+     "claim": "Context: spread out in a loose line, creep close unseen, then charge together",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion",
+     "note": "'approaching prey undetected in a loose formation before initiating a coordinated charge'."
+    },
+    {
+     "claim": "Context: maned males hunt less, spend more time patrolling and guarding the pride's ground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion",
+     "note": "Males prioritize 'territorial patrols and mating'; adult males 'defend the territory'."
+    }
+   ]
+  },
+  "13ec515a85": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a swirling flock of starlings is a murmuration",
+     "result": "ok",
+     "source": "https://www.woodlandtrust.org.uk/blog/2018/11/starling-murmurations/",
+     "note": "'Murmuration is the collective noun for a large group of starlings.' Also listed on the Wikipedia list."
+    },
+    {
+     "claim": "Stem: flocks of thousands on winter evenings before roosting",
+     "result": "ok",
+     "source": "https://www.woodlandtrust.org.uk/blog/2018/11/starling-murmurations/",
+     "note": "Largest in winter, from sunset into early evening; often thousands."
+    },
+    {
+     "claim": "Wrong choice 'A parliament': owls (and rooks), not starlings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Wrong choice 'An exaltation': larks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Wrong choice 'A conspiracy': ravens (and lemurs)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Context: numbers confuse predators such as peregrine falcons; a packed roost is warmer",
+     "result": "ok",
+     "source": "https://www.woodlandtrust.org.uk/blog/2018/11/starling-murmurations/",
+     "note": "'The sheer volume of birds confuses predators like peregrine falcons'; 'a much warmer roost'."
+    }
+   ]
+  },
+  "3b64c27a29": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: a male gray wolf in Yellowstone weighs about 50 kg",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/yellowstone-wolf-facts.htm",
+     "note": "NPS: average male 110 lb (50 kg). 50 kg is the AVERAGE male, so 'A big male' slightly overstates; 'A grown male' would be exact (not an error)."
+    },
+    {
+     "claim": "Stem: a single wolf has almost no chance of killing a grown bison",
+     "result": "ok",
+     "source": "https://www.nps.gov/yell/learn/ys-24-1-understanding-the-limits-to-wolf-hunting-ability.htm",
+     "note": "'a single wolf has practically no chance of killing an adult bison by itself'."
+    },
+    {
+     "claim": "Key: a big bull bison weighs about as much as 20 wolves (900 kg / 50 kg = 18)",
+     "result": "ok",
+     "source": "https://www.nps.gov/yell/learn/nature/bison.htm",
+     "note": "NPS: bulls up to 2,000 lb (~900 kg); Grokipedia: bulls average 2,000 lb (907 kg), range 700-1,200 kg, so 14-24 wolves; 'About 20' is the only near choice."
+    },
+    {
+     "claim": "Wrong choices About 5, About 50, About 100",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_bison"
+    },
+    {
+     "claim": "Context: bull bison about 900 kg, largest land animal in North America",
+     "result": "ok",
+     "source": "https://www.nps.gov/yell/learn/nature/bison.htm",
+     "note": "'Bison are the largest land-dwelling mammal in North America.'"
+    },
+    {
+     "claim": "Context: hunting together lets wolves bring down animals many times their size",
+     "result": "ok",
+     "source": "https://www.nps.gov/yell/learn/ys-24-1-understanding-the-limits-to-wolf-hunting-ability.htm",
+     "note": "'cooperatively kill ungulates several times their size'."
+    },
+    {
+     "claim": "Context: 'against bison the biggest packs, of about a dozen wolves, do best'",
+     "result": "error",
+     "source": "https://www.nps.gov/yell/learn/ys-24-1-understanding-the-limits-to-wolf-hunting-ability.htm",
+     "note": "The study (MacNulty et al. 2014) found success against bison rose with the number of wolves hunting (4-11) and levelled off at about 13. It does not say the biggest packs do best, and the biggest packs are not about a dozen (Yellowstone average 9.8; Druid Peak had 37 in 2001, NPS). Fix: 'and against bison, the more wolves join the hunt, up to about a dozen, the better they do.'"
+    }
+   ]
+  },
+  "8968087c0a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: musk oxen form a tight ring, horns facing out, against a wolf pack",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/muskox-circle-defense.htm",
+     "note": "'form a tight circle, all facing outward, forming a phalanx of heads and horns'; Grokipedia 'horns directed toward the threat'."
+    },
+    {
+     "claim": "Wrong choice 'Scatter across the tundra in every direction'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Muskox",
+     "note": "Near-invulnerable 'unless the herd is scattered': scattering is what wolves want, not what musk oxen do."
+    },
+    {
+     "claim": "Wrong choice 'Gallop away with the calves in the middle'",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/muskox-circle-defense.htm",
+     "note": "NPS notes they may 'run together' as danger approaches, but the stand in a ring is the usual defence ('usually' in the stem keeps the key alone)."
+    },
+    {
+     "claim": "Wrong choice 'Lie down close together in the snow'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Muskox",
+     "note": "Adults 'face outward to form a stationary ring or semicircle around the calves'."
+    },
+    {
+     "claim": "Context: calves huddle inside or press against their mothers",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/muskox-circle-defense.htm",
+     "note": "'Calves will hug next to their mothers, or huddle inside the circle.'"
+    },
+    {
+     "claim": "Context: a musk ox that runs off on its own is far easier to catch",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/muskox-circle-defense.htm",
+     "note": "'much easier to kill'."
+    },
+    {
+     "claim": "Context: against a single wolf the herd lines up instead",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/muskox-circle-defense.htm",
+     "note": "'the defense strategy is to form a line'."
+    }
+   ]
+  },
+  "48d807138d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: yellowfin tuna hunt sardines in the sardine run off South Africa",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sardine_run",
+     "note": "Yellowfin tuna listed among the run's predators; species Sardinops sagax, May-July."
+    },
+    {
+     "claim": "Key: a twisting, flashing school makes it hard to pick out one fish (confusion effect)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sardine_run",
+     "note": "'the confusion effect, where synchronized, erratic movements disorient attackers'."
+    },
+    {
+     "claim": "Wrong choice 'It cannot swim as fast as the sardines'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yellowfin_tuna",
+     "note": "The tuna is far faster; it catches sardines in high-speed pursuits."
+    },
+    {
+     "claim": "Wrong choice 'They puff up': a pufferfish's defence, not a sardine's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tetraodontidae"
+    },
+    {
+     "claim": "Wrong choice 'They squirt ink': a squid's or octopus's defence",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cephalopod_ink"
+    },
+    {
+     "claim": "Context: yellowfin bursts at up to 75 km/h",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yellowfin_tuna",
+     "note": "Grokipedia and Wikipedia give ~75 km/h; it rests on one 1964 measurement (Walters and Fierstine), widely cited. Survives as 'up to'."
+    }
+   ]
+  },
+  "b51a29eb19": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: fathers incubate eggs through the Antarctic winter, thousands packed in huddles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_penguin",
+     "note": "'thousands of penguins pack into compact groups to conserve heat during incubation'; AAD: only males incubate, the only animals that breed in the Antarctic winter."
+    },
+    {
+     "claim": "Key: edge birds swap places with birds inside (rotation)",
+     "result": "ok",
+     "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+     "note": "AAD: 'taking turns to occupy the warmest and coldest positions in the huddle'; Grokipedia: 'peripheral individuals ... rotate inward periodically'."
+    },
+    {
+     "claim": "Wrong choice 'They stand guard there for the others'",
+     "result": "ok",
+     "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    },
+    {
+     "claim": "Wrong choice 'They walk off to feed out at sea': the fathers fast through incubation",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_penguin",
+     "note": "Male 'incubates ... while fasting'."
+    },
+    {
+     "claim": "Wrong choice 'They lie down flat, out of the wind'",
+     "result": "ok",
+     "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    },
+    {
+     "claim": "Context: windward-edge birds move along the sides to the sheltered side and back in",
+     "result": "ok",
+     "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3500382/",
+     "note": "Waters et al. 2012 (PLOS ONE): exposed boundary birds move downwind along the huddle boundary; Gerum et al. 2013 likewise."
+    },
+    {
+     "claim": "Context: huddling cuts heat loss by as much as half",
+     "result": "ok",
+     "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+     "note": "'Huddling cuts the heat loss by as much as 50%'."
+    },
+    {
+     "claim": "Context: the mothers feed at sea while the fathers keep the eggs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_penguin",
+     "note": "'females forage at sea' while males incubate."
+    }
+   ]
+  },
+  "83f9f0ac0f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: more than 15 million Mexican free-tailed bats in Bracken Cave each summer, the biggest bat colony on Earth",
+     "result": "ok",
+     "source": "https://www.nature.org/en-us/about-us/where-we-work/united-states/texas/stories-in-texas/protecting-bracken-bat-cave/",
+     "note": "TNC: 'More than 15 million', 'the world's largest bat colony'; BCI: 15 million; Grokipedia: 15-20 million; TTU: estimates up to 20-40 million. The figure varies by count but 'more than 15 million' holds in current sources."
+    },
+    {
+     "claim": "Stem: most of them are mothers with newborn pups",
+     "result": "ok",
+     "source": "https://www.nature.org/en-us/about-us/where-we-work/united-states/texas/stories-in-texas/protecting-bracken-bat-cave/",
+     "note": "A maternity colony of pregnant females (males roost elsewhere). TNC says the pups' birth DOUBLES the count to over 15 million, so about half the 15 million are pups. Clearer wording: 'Most of them are mothers and their newborn pups.'"
+    },
+    {
+     "claim": "Key: the pups stay packed together on the cave ceiling",
+     "result": "ok",
+     "source": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Tadarida_brasiliensis.php",
+     "note": "Newborns placed 'on specific areas of the ceiling'; TNC: 'as tightly as 500 pups per square foot on the cave ceiling'."
+    },
+    {
+     "claim": "Wrong choice 'Clinging to their mothers as they fly'",
+     "result": "ok",
+     "source": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Tadarida_brasiliensis.php",
+     "note": "Young 'not carried by their mothers during the nocturnal feeding flights'."
+    },
+    {
+     "claim": "Wrong choices 'Tucked alone into cracks' and 'Hanging from trees outside'",
+     "result": "ok",
+     "source": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Tadarida_brasiliensis.php"
+    },
+    {
+     "claim": "Context: a mother finds her own pup by place, voice and smell",
+     "result": "ok",
+     "source": "https://www.depts.ttu.edu/nsrl/mammals-of-texas-online-edition/Accounts_Chiroptera/Tadarida_brasiliensis.php",
+     "note": "'locational, vocal, and olfactory information'."
+    },
+    {
+     "claim": "Context: the colony keeps them warm",
+     "result": "ok",
+     "source": "https://www.nature.org/en-us/about-us/where-we-work/united-states/texas/stories-in-texas/protecting-bracken-bat-cave/",
+     "note": "Cave stays at 102-104 F, 'keeping pups warm and healthy'."
+    }
+   ]
+  },
+  "20ccb670e6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a group of dolphins is a pod",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal",
+     "note": "Dolphin: herd, pod, school, team."
+    },
+    {
+     "claim": "Wrong choice 'The Pacific sardine': school/shoal (fish), not pod",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Wrong choice 'The emperor penguin': colony, huddle, raft (in water), waddle; never pod",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Wrong choice 'The great white shark': shiver; no source uses pod for sharks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+    },
+    {
+     "claim": "Context: coastal bottlenose pods usually 2 to 15",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_bottlenose_dolphin",
+     "note": "'Group sizes typically range from 2 to 15 individuals in coastal habitats.'"
+    },
+    {
+     "claim": "Context: mothers stay close to calves; a pod watches for sharks together",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_bottlenose_dolphin",
+     "note": "Females associate with calves and kin; groups 'enhance vigilance and mobbing responses toward sharks'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error (3b64c27a29: one context sentence on pack size against bison). Lane note for the lead, not a fact error: 8968087c0a keys a ring facing out (musk oxen against wolves), the same idea animal-parents keys for elephants ('Form a ring round it, facing out'); different animal and sources, and extreme-parents' not_here expects both at T1. Optional wording: 3b64c27a29 'A big male' wolf at 50 kg is the AVERAGE male (NPS); 83f9f0ac0f 'mothers with newborn pups' could read 'mothers and their newborn pups'."
+}

@@ -1,0 +1,107 @@
+{
+ "unit": "animals-of-the-ice-age",
+ "questions": {
+  "77c875fed9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "954b2e55a9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Ice Age Europe and northern Asia' nudges a test-wise student toward the two Asian rhinos and away from the white and black rhinos of Africa, halving the choices without the fact.",
+     "fix": "'The woolly rhinoceros grazed the cold grasslands of the Ice Age, carrying a front horn about a metre long.' Keep the range in the context."
+    }
+   ]
+  },
+  "9e2c278e2f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The fallow deer' is the only choice a US 6th grader has never heard of, set among the moose, the reindeer and the white-tailed deer. In a question that promises a surprising relative, the one unfamiliar name is the test-wise pick, so the key stands out by being the only one of its kind.",
+     "fix": "Give it an unfamiliar rival that is cleanly wrong: replace 'The white-tailed deer' with 'The roe deer' (a small Eurasian deer in the moose and reindeer's branch, never proposed as the Irish elk's kin; leave the red deer out, as F21 says). Choices: 'The fallow deer' / 'The moose' / 'The reindeer' / 'The roe deer'."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "A closest living relative found by DNA is the frame of the map's 8th-grade line G8.K2 (surprises in the family tree). Fair at T2 as 'relatives' in the kinds strand, but this unit uses it three times (woolly rhino, Irish elk, Glyptodon).",
+     "fix": "No change needed if the tell is fixed; see the unit notes."
+    }
+   ]
+  },
+  "0ffb1f656d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Rhinoceroses' is the weakest choice: the stem's domed shell of bony plates leaves little reason to pick an animal with no shell.",
+     "fix": "Swap 'Rhinoceroses' for 'Crocodiles', which really do grow bony plates in their skin: 'Armadillos' / 'Tortoises' / 'Pangolins' / 'Crocodiles'."
+    }
+   ]
+  },
+  "1fc6860948": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Ice Age animals sank by the thousands into sticky pools of asphalt' tells the popular picture of beasts sinking into deep tar lakes. The museum's own account, as far as this judge knows, is of shallow asphalt seeps that mired animals, whose remains were buried over time. Flag for the fact-checker.",
+     "fix": "'Ice Age animals were caught by the thousands in sticky asphalt seeping up at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?'"
+    }
+   ]
+  },
+  "a5e7ec3933": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices are dead, so the key is the one sensible reason a student can reason to from the stem (meat-eaters plus a trap): 'Ice Age hunters drove them into it' (people herding wolves and big cats into tar) and 'They slept in its warmth in winter' are not ideas a 6th grader holds. Only 'Their paws sank where hooves did not' competes.",
+     "fix": "Replace the two dead choices with honest wrong ideas: 'A trapped plant-eater lured them in' / 'Plant-eaters learned to steer clear of it' / 'Their bones lasted longer in the tar' / 'Their paws sank where hooves did not'."
+    }
+   ]
+  },
+  "7cc7f6aaa4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d17505bc9e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says the cave bear 'ate almost nothing but plants', firmer than the key's 'mostly' and than the fact sheet's note that some evidence of occasional meat-eating exists (F17).",
+     "fix": "'Its teeth and the chemistry of its bones show the cave bear ate mostly plants, far more so than its close cousin, the brown bear.'"
+    }
+   ]
+  },
+  "233f2f0243": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8b6ef55de4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'dire wolves hunted its bison and horses': 'its' can be read as the mastodon's.",
+     "fix": "'and dire wolves hunted the continent's bison and horses'."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "Two wrong choices are argued by a minority in the literature (a Younger Dryas cold snap fits 'a deep freeze'; the Younger Dryas impact idea fits 'an asteroid strike'). 'argue over most' keeps the key the only right one, and no verdict is keyed; the framing is sound.",
+     "fix": "Keep 'most' in the question; no other change."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten different facts across the G6.P5 line: mastodon by its teeth, the woolly rhino's and Irish elk's kin, Glyptodon an armadillo, La Brea's commonest mammal and its predator trap, Lyuba's dung, the cave bear's and giant beaver's plant diets, and the one open question keyed only as the two causes argued (Martin's overkill against climate, attributed in the context, no verdict), as the framing note allows. No science, T1 or geography fact re-keyed (T1 keeps the tusks, the pyramids and Smilodon; geography keys Lyuba's frozen ground). Two shapes repeat: three 'closest living relative' questions (954b2e55a9, 9e2c278e2f, 0ffb1f656d), a G8.K2-style frame, and two 'bone chemistry shows it ate plants' questions (d17505bc9e, 233f2f0243); acceptable, but if a slot is rewritten, the scope's woolly rhino horn or the Irish elk's antlers (as a size the stem builds and breaks, once the sources agree) would vary the unit. The two La Brea questions lean on each other: the predator-trap stem's 'nine in ten meat-eaters' kills the bison and mammoth choices of the commonest-mammal question for a player who met it. Three medium issues keep the unit from passing: the sinking-into-tar picture (1fc6860948), the dead choices in the predator-trap question (a5e7ec3933) and the lone unfamiliar fallow deer (9e2c278e2f)."
+}

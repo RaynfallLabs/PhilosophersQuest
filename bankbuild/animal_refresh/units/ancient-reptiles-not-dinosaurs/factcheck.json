@@ -1,0 +1,332 @@
+{
+ "unit": "ancient-reptiles-not-dinosaurs",
+ "questions": {
+  "a14f4b153f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: mosasaurs hunted for about the last 30 million years of the age of dinosaurs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mosasaur",
+     "note": "Grokipedia: about 98 to 66 million years ago (32 My); Wikipedia gives 94-66 Ma (28 My). 'About 30' holds on both."
+    },
+    {
+     "claim": "Stem: the biggest grew more than 12 metres; four paddle-shaped limbs and a powerful tail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tylosaurus",
+     "note": "Tylosaurus 'over 13 meters'; Grokipedia Mosasaur: limbs 'modified into paddle-like flippers', 'powerful laterally flattened tails for propulsion'. M. hoffmannii estimates run 11-17 m, so 'more than 12 m' for the biggest is safe."
+    },
+    {
+     "claim": "Key: a mosasaur was a giant lizard",
+     "result": "ok",
+     "source": "https://www.uu.nl/en/news/new-insights-into-the-evolution-and-paleoecology-of-mosasaurs-most-comprehensive-study-to-date",
+     "note": "Utrecht: mosasaurs 'belong to a group of lizards that took to the sea about 100 million years ago'. Grokipedia: 'large marine squamate reptiles', 'secondarily aquatic lizards'."
+    },
+    {
+     "claim": "Wrong choices: crocodile, dinosaur, turtle",
+     "result": "ok",
+     "source": "https://nhmu.utah.edu/articles/top-5-dinosaur-myths",
+     "note": "NHMU: mosasaurs and all marine reptiles were not dinosaurs; they are squamates, not crocodilians or turtles."
+    },
+    {
+     "claim": "Context: closest living kin monitor lizards (Komodo dragon) or snakes, still debated",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mosasaur",
+     "note": "Wikipedia: scientists continue to debate whether monitor lizards or snakes are the closest living relatives; Grokipedia calls it unresolved. Attributed, no verdict: correct."
+    }
+   ]
+  },
+  "c4b282c0c4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Tylosaurus about 13 m, ate fish, seabirds and other sea reptiles, in the sea over Kansas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tylosaurus",
+     "note": "Largest species 'over 13 meters'; prey included predatory fish, ornithuran birds, sea turtles, plesiosaurs and other mosasaurs; many specimens from the Niobrara Formation of Kansas (Western Interior Seaway, per Grokipedia Tylosaurus)."
+    },
+    {
+     "claim": "Key: a second set of teeth on the roof of the mouth",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/mosasaur-bites-and-limpet-scrapes",
+     "note": "NatGeo: 'short rows of sharp teeth jutting from the pterygoid bones near the back of the mouth'. Wikipedia Tylosaurus: 10 to 11 pterygoid teeth each side, smaller and more recurved than the jaw teeth."
+    },
+    {
+     "claim": "Wrong choices: floor of mouth, top of tongue, tip of snout",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tylosaurus",
+     "note": "None bore teeth; the snout tip was an 'elongated edentulous rostrum' (the 'knob' of 'knob lizard'), so the snout choice is cleanly wrong."
+    },
+    {
+     "claim": "Context: the palate teeth gripped struggling prey while the jaws shifted and helped move it back; snakes have such teeth too",
+     "result": "ok",
+     "source": "https://www.fossilguy.com/gallery/vert/reptile/mosasaur/",
+     "note": "Fossilguy: they 'helped hold struggling prey and move it backward as the animal swallowed'; NatGeo: they 'pierced and held prey as the mosasaur maneuvered its flexible jaws'. Snakes bear teeth on the pterygoid and palatine bones. Minor precision: the pterygoid rows lie inside and toward the back of the jaw-tooth rows, so 'behind its jaw teeth' is fine read as 'farther into the mouth'."
+    }
+   ]
+  },
+  "f768a77063": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: ichthyosaur mothers gave birth to live young at sea",
+     "result": "ok",
+     "source": "https://www.manchester.ac.uk/about/news/prehistoric-reptile-pregnant-with-octuplets/",
+     "note": "Manchester: 'They gave birth to live young, rather than laying eggs, and did not need to return to land, even to breed.' Grokipedia Ichthyosauria: 'giving live birth to well-developed young underwater'."
+    },
+    {
+     "claim": "Wrong choices: crawled up a beach to lay eggs, floating eggs, buried eggs in the seafloor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ichthyosauria",
+     "note": "Ichthyosaurs were viviparous; no egg-laying of any kind."
+    },
+    {
+     "claim": "Context: more than a hundred fossil mothers from Holzmaden, Germany, with one to eleven unborn young",
+     "result": "ok",
+     "source": "https://www.manchester.ac.uk/about/news/prehistoric-reptile-pregnant-with-octuplets/",
+     "note": "'Over a hundred specimens of Stenopterygius from Holzmaden and surrounding areas in Germany have been found with embryos', one to eleven each."
+    },
+    {
+     "claim": "Context: a sea turtle crawls up a beach to lay its eggs; stem: flippers, breathed air at the surface",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mosasaur",
+     "note": "Wikipedia contrasts live birth with 'returning to the shore to lay eggs as sea turtles do'; Grokipedia: 'air-breathing reptiles' with limbs 'modified into flippers'."
+    }
+   ]
+  },
+  "079ddf6bdd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Temnodontosaurus about 9 m long, about 190 million years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temnodontosaurus",
+     "note": "'Generally estimated at 9 m (30 ft) long'; Early Jurassic, Hettangian to Toarcian (about 201-175 Ma; Grokipedia 199.3-174.1 Ma), so 190 Ma falls inside."
+    },
+    {
+     "claim": "Stem/context: the largest eyes known in any backboned animal, living or extinct, shown by its scleral rings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Temnodontosaurus",
+     "note": "Grokipedia: scleral rings 'indicating diameters up to 26 centimeters (10 in)-the largest known in any vertebrate'. Wikipedia: scleral rings at least 25 cm, 'the largest eyes of any ichthyosaur and of any animal measured'. Motani, Rothschild and Wahl 1999 (Nature 402:747) is the source study."
+    },
+    {
+     "claim": "Key: about as wide as a dinner plate (25 cm)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temnodontosaurus",
+     "note": "Eye sockets 'more than 25 cm (9.8 in) wide'; a dinner plate is about 25-28 cm."
+    },
+    {
+     "claim": "Wrong choices: grapefruit (about 10-15 cm), tennis ball (about 6.7 cm), bicycle wheel (about 60-70 cm)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Temnodontosaurus",
+     "note": "All clearly outside the 25-26 cm measured."
+    },
+    {
+     "claim": "Context: rivalling the eyes of the colossal squid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temnodontosaurus",
+     "note": "Wikipedia lead: 'rivaling in size those of the colossal squid' (colossal squid eye about 27 cm)."
+    }
+   ]
+  },
+  "629f30ddc1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the ichthyosaurs had died out more than 20 million years before the asteroid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ichthyosauria",
+     "note": "'The final ichthyosaurs vanished around 94 million years ago' (no records after about 93 Ma); Wikipedia: extinct around the Cenomanian-Turonian boundary, much earlier than the other large Mesozoic reptile groups. 94-66 = 28 My."
+    },
+    {
+     "claim": "Wrong choices: plesiosaurs, mosasaurs, pterosaurs lasted until the asteroid 66 million years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plesiosaur",
+     "note": "Plesiosaurs 'went extinct during the Cretaceous-Paleogene (K/Pg) mass extinction event approximately 66 million years ago'; Grokipedia Mosasaur and Pterosaur both give abrupt extinction at the K-Pg boundary."
+    },
+    {
+     "claim": "Context: '...died out with the last of the dinosaurs'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Dinosaur",
+     "note": "Birds are dinosaurs, so the dinosaurs did not end at 66 million years ago; only the non-bird dinosaurs did (the writer's own F9 says 'with the last non-bird dinosaurs'). Fix: 'and died out with the last of the non-bird dinosaurs' (or 'with the great dinosaurs of the land'). The facts and key are otherwise right."
+    }
+   ]
+  },
+  "a49304496b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Albertonectes, Alberta, about 73 million years ago; neck about 7 m with 76 bones; four flippers, small head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albertonectes",
+     "note": "Grokipedia: about 73.5 Ma, Bearpaw Formation of southern Alberta; 76 cervical vertebrae; neck 'about 7 meters'. Wikipedia agrees (76, 'around 7 meters')."
+    },
+    {
+     "claim": "Key: it was a plesiosaur",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albertonectes",
+     "note": "An elasmosaurid plesiosaur."
+    },
+    {
+     "claim": "Wrong choices: ichthyosaurs, mosasaurs, sea turtles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plesiosaur",
+     "note": "Ichthyosaurs were dolphin-shaped and gone 20 My earlier; mosasaurs were short-necked lizards; turtles have shells. None had a 76-bone neck."
+    },
+    {
+     "claim": "Context: plesiosaurs beat four flippers up and down like underwater wings; many had long necks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plesiosaur",
+     "note": "'an underwater flight mechanism involving alternating up-and-down strokes'; many species with an elongated neck and small head."
+    },
+    {
+     "claim": "Context: 76 neck bones the most known in any backboned animal; a giraffe has seven",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albertonectes",
+     "note": "Wikipedia: 'record number among elasmosaurids (and vertebrates as a whole)' to date; Grokipedia: 'the greatest number known among all vertebrates'. Giraffe: seven cervical vertebrae like most mammals (https://grokipedia.com/page/Giraffe). Record could change with a new find; the context says 'known', so it survives."
+    }
+   ]
+  },
+  "5f48e2e3f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a bat's wing is skin stretched over four long fingers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat",
+     "note": "'greatly lengthened digits II through V' support the membrane; the thumb stays free with a claw."
+    },
+    {
+     "claim": "Key: one very long finger held a pterosaur's wing out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "Membrane stretched 'between an elongated fourth finger and the body'; NHM: 'the little finger held up the wing'; NHMU: a fourth finger 'extending all the way down the length of the leading edge of the wing'."
+    },
+    {
+     "claim": "Wrong choices: four long fingers (the bat's), all five fingers, a fan of long ribs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Draco_(lizard)",
+     "note": "Pterosaurs had four fingers, three short and clawed; the rib fan is the Draco gliding lizard's ('5 to 7 pairs of greatly elongated thoracic ribs')."
+    },
+    {
+     "claim": "Context: the fourth finger; the other three short with claws",
+     "result": "ok",
+     "source": "https://nhmu.utah.edu/articles/why-arent-pterosaurs-dinosaurs",
+     "note": "NHMU: 'three that protrude from the wing as claws' and a fourth along the leading edge. Grokipedia: 'the first three fingers retained claws'."
+    }
+   ]
+  },
+  "a5b3cc66af": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Quetzalcoatlus over Texas about 68 million years ago, wingspan about 10 m, among the widest of any flier",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Quetzalcoatlus",
+     "note": "About 68-66 Ma, Javelina Formation, Big Bend National Park, Texas; Q. northropi wingspan '10-11 meters'; 'one of the largest flying animals in Earth's history'. NHM: wingspans around 11 m."
+    },
+    {
+     "claim": "Key: a pterosaur; wrong choices dinosaurs, birds, bats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "An azhdarchid pterosaur; 'pterosaurs were not dinosaurs but fellow ornithodirans along with dinosaurs and birds'. NHM: pterosaurs 'aren't birds or ancestors of them'."
+    },
+    {
+     "claim": "Context: close cousins of dinosaurs, not dinosaurs or birds; first backboned animals to fly by flapping",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/the-truth-about-pterosaurs.html",
+     "note": "NHM: 'pterosaurs were the first vertebrates to evolve powered flight'; Grokipedia: 'the first vertebrates known to have evolved powered, flapping flight'."
+    },
+    {
+     "claim": "Context: bats took to the air about 55 million years ago, after the pterosaurs were gone",
+     "result": "ok",
+     "source": "https://nhmu.utah.edu/articles/why-arent-pterosaurs-dinosaurs",
+     "note": "NHMU: 'flight evolved independently again about 55 million years ago: bats'. Grokipedia Bat: the fossil record begins about 52.5 Ma (a disputed tooth 55-56 Ma). 'About 55' is fair rounding, and either way it is after 66 Ma."
+    }
+   ]
+  },
+  "f75bfc2fc0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Pteranodon over the sea covering Kansas about 85 million years ago; fish bones found inside its fossils",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pteranodon",
+     "note": "About 86-80 Ma; most fossils from the Smoky Hill Chalk of western Kansas, laid down in the Western Interior Seaway; some specimens preserve 'fossilized stomach contents consisting of fish remains', including Enchodus vertebrae."
+    },
+    {
+     "claim": "Key: jaws with no teeth at all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pteranodon",
+     "note": "Named 'wing without tooth'; a 'toothless beak'. NHM agrees it was toothless and ate fish."
+    },
+    {
+     "claim": "Wrong choices: sharp teeth, front fangs, fine comb-like teeth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "Pteranodontids 'lost teeth entirely'; the distractors describe other pterosaurs."
+    },
+    {
+     "claim": "Context: other pterosaurs had big front fangs or Pterodaustro's fine bristle-like teeth for straining",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "Pterodaustro 'possessed over 1,000 bristle-like teeth in its lower jaw' for straining small aquatic prey; Dimorphodon had large pointed front teeth."
+    }
+   ]
+  },
+  "6fae545407": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Deinosuchus in North America about 75 million years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deinosuchus",
+     "note": "Campanian, about 82 to 73 Ma; Wikipedia agrees."
+    },
+    {
+     "claim": "Stem: 'in the time of the last dinosaurs'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Dinosaur",
+     "note": "Birds are dinosaurs, so there were no 'last dinosaurs'; and 75 Ma is 9 My before even the non-bird dinosaurs ended. Fix: 'late in the age of dinosaurs' (or 'alongside the last of the great non-bird dinosaurs')."
+    },
+    {
+     "claim": "Stem: the biggest grew about 10 metres",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deinosuchus",
+     "note": "Erickson and Brochu 1999: 8-10 m; Farlow et al. 2005: 10.64 m from a large skull; Walter et al. 2025: maximum about 10.5 m for D. riograndensis (Grokipedia: range 7.7-10.6 m). Walter et al. think most large adults nearer 7.7 m, but 'the biggest about 10 m' still holds. Could shift with new studies."
+    },
+    {
+     "claim": "Stem: its tooth marks found on dinosaur bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deinosuchus",
+     "note": "Bite marks on hadrosaur tail vertebrae (Schwimmer 2002, Big Bend) and a tyrannosauroid leg bone (Schwimmer 2010); also turtle shells. Wikipedia presents these as Schwimmer's identifications; widely accepted."
+    },
+    {
+     "claim": "Key: closest living kin are the crocodiles and alligators",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deinosuchus",
+     "note": "Either an alligatoroid crocodilian (2020 study) or a stem-group crocodilian just outside the living group (Walter et al. 2025); either way its closest living relatives are the crocodilians."
+    },
+    {
+     "claim": "Wrong choices: Komodo dragons and iguanas, sea turtles and tortoises, ostriches and other birds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deinosuchus",
+     "note": "Lizards and turtles are farther off; birds are the crocodilians' closest living kin outside the crocodilians, so for Deinosuchus the crocodilians stay closer. None defensible."
+    },
+    {
+     "claim": "Context: name means 'terrible crocodile'; debate early alligator relative or older cousin of the whole crocodile family",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deinosuchus",
+     "note": "Greek deinos (terrible) and suchus (crocodile), Holland 1909; traditionally an alligatoroid, reinterpreted in 2025 as a stem-group crocodylian outside the crown group. Attributed as a debate: correct."
+    },
+    {
+     "claim": "Context: Sarcosuchus, the 'SuperCroc' of Africa, about 9 m, another giant crocodile relative, not a dinosaur",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sarcosuchus",
+     "note": "'SuperCroc', about 112 Ma in the Sahara; 9 to 9.5 m in recent estimates; a pholidosaurid crocodyliform (Wikipedia: 'distantly related to living crocodylians')."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 10 checked on the web (Grokipedia first, Wikipedia, NHM London, NHMU, University of Manchester, Utrecht University, National Geographic). Facts and keys all hold. One theme to fix in two places: wording that implies the dinosaurs all died out (birds are dinosaurs). 629f30ddc1's context says the sea reptiles 'died out with the last of the dinosaurs' (error; add 'non-bird'), and 6fae545407's stem says 'in the time of the last dinosaurs' at 75 Ma (uncertain; 'late in the age of dinosaurs'). Records that could move with a new find: Temnodontosaurus's eyes and Albertonectes's 76 neck bones (both said as 'known'). Deinosuchus's size is being revised downward (Walter et al. 2025: maximum 10.5 m, typical big adults about 7.7 m); 'the biggest about 10 m' still holds. Lanes respected: no Mary Anning or Elasmosaurus, no dolphin look-alike key, no Loch Ness, extinction at the asteroid only as context."
+}

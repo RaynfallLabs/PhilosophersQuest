@@ -1,0 +1,83 @@
+{
+ "unit": "living-in-groups",
+ "questions": {
+  "1f08afabcf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3adc034884": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "13ec515a85": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "'Murmuration' is not on the G5.L6 line or the unit's scope (which names a flock of birds), and the three wrong choices are old folk terms (parliament, exaltation, conspiracy) that ornithologists do not use (F1) and no 5th grader can tell apart. The question tests a word, not an animal: a student who knows the unit's real content can only guess. The starlings' wonder (what the swirling flock gains) sits in the context, and that gain (confusing a falcon) is the sardines' key already.",
+     "fix": "Use the slot for the map line's 'colony', which insect-societies' not_here assigns to this unit and no question keys (F21 sources it): 'Ants, emperor penguins and Mexican free-tailed bats are very different animals, yet the big groups they live in share one name. What is it?' Choices: 'A colony' / 'A herd' / 'A school' / 'A pack'. Then change 83f9f0ac0f's 'the biggest bat colony on Earth' to 'the biggest gathering of bats on Earth', so it does not print this key. Starlings can stay in a context."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Tagged 'lives', but the key is a group's name; that is kinds, like the pride question.",
+     "fix": "Tag the replacement question kinds."
+    }
+   ]
+  },
+  "3b64c27a29": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8968087c0a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The key nearly repeats the wording of animal-parents' elephant key ('Form a ring round it, facing out'). The lead split the two by animal, so the fact is not a repeat, but a player who met the elephants carries the answer across by its words.",
+     "fix": "Vary the wording: 'Close into a circle, horns lowered outward' (the other choices unchanged)."
+    }
+   ]
+  },
+  "48d807138d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem describes the solution: 'the silvery fish twist and turn together, their sides flashing in the light', then asks what makes it hard for the tuna. A kid with no knowledge reasons from 'thousands' plus 'twist and turn together' to 'It cannot pick out one fish to chase'. The stem also says what the sardines do, which rules out 'They puff up too big for it to swallow' and 'They squirt ink that hides them from it' (and kids know puffing is a pufferfish's trick and ink an octopus's). Only two choices are live.",
+     "fix": "Move the twisting and flashing to the context, and give wrong choices the stem does not rule out: 'A yellowfin tuna charges into a school of thousands of sardines off the coast of South Africa. Why is a sardine harder for it to catch inside the school than on its own?' Choices: 'The tuna cannot pick out one fish to chase' / 'The tuna cannot swim as fast as a sardine' / 'Sardines at the edge of the school fight it off' / 'The school dives too deep for it to follow'. No wrong choice may be a real gain of a school (the predator getting full, many eyes), or two answers are right."
+    }
+   ]
+  },
+  "b51a29eb19": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What happens to them?' is loose: it can read as 'do they freeze?' The choices are all things the birds do.",
+     "fix": "End with 'What do they do?'"
+    }
+   ]
+  },
+  "83f9f0ac0f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Hanging from trees outside the cave' is a dead choice (newborn pups left outside the cave in the open), and the key 'Packed together' is the only group choice in a stem built on 15 million bats crowding in, so it echoes the stem. Only 'Clinging to their mothers' pulls against it.",
+     "fix": "Replace the dead choice with a second group choice that is wrong: 'Piled together on the cave floor' (the floor is deep in droppings and beetles; pups that fall there die). Choices: 'Packed together on the cave ceiling' / 'Piled together on the cave floor' / 'Clinging to their mothers as they fly' / 'Tucked alone into cracks in the rock'."
+    }
+   ]
+  },
+  "20ccb670e6": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The map line's 'colony' (ants, penguins, bats) is never keyed, though insect-societies' not_here gives it to this unit; the murmuration slot is the natural place (see 13ec515a85). 'Herd' (zebras, bison) is named in the scope and never keyed either; zebras appear only as prey in a stem. Not required, but worth a look if a slot opens. The gains are well spread: food (lionesses, wolves), safety (musk oxen, sardines, dolphins in context), warmth (penguins, bat pups). No science overlap: no question asks for the 'behavioural adaptation' label. T5 why-animals-live-in-groups also names confusing predators and the murmuration; this unit keys the plain T1 fact (the sardines) and T5 must go deeper (the selfish herd, seven neighbours). The musk-ox ring and animal-parents' elephant ring are split by animal, as the lead ruled; see 8968087c0a for the wording."
+}

@@ -1,0 +1,77 @@
+{
+ "unit": "metamorphosis",
+ "questions": {
+  "df5869ee6d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "44e1455df0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A few days later a tiny caterpillar chews its way out' points straight at the key: a kid reasons that what it chews to get out, the shell, is its first meal. The stem's 'the only plant her caterpillars will eat' then sets up the expectation the key breaks, which is good, but the chewing gives the surprise away.",
+     "fix": "'A few days later a tiny caterpillar hatches. What is its first meal?' Keep the four choices."
+    }
+   ]
+  },
+  "fa67ac6c8c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "cfaeb7c21a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The wood frog sentence sets up a contrast ('one round clump of jelly ... Later that spring, a female American toad lays hers'), which tells a test-wise kid that the toad's eggs are different and kills 'In a round clump of jelly', a choice that only repeats the stem's words. Of the three left, the key is the one that shares 'jelly' with the stem.",
+     "fix": "Drop the wood frog from the stem so the frogspawn mix-up is a live choice again: 'A female American toad lays her eggs in a shallow pond in spring. How are her eggs laid?' Keep the four choices; the wood frog's clump stays in the context."
+    }
+   ]
+  },
+  "15a9e3e3be": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem opens with the grown frog's food ('insects, spiders and worms') and then contrasts the tadpole, so 'Insects that land on the water' and 'Worms it digs out of the mud' read as the adult's answer and drop out; 'Small fish it chases and catches' is weak for a tadpole. The key is left as the only food that is not an animal. The real mix-up (tadpoles eat what frogs eat) is the one the contrast removes.",
+     "fix": "Put the diet change in the context, not the stem: 'A frog begins life in a pond as a tadpole, with gills and a long tail for swimming. What does a tadpole mostly eat?' Keep the four choices."
+    }
+   ]
+  },
+  "14a8bef286": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two of its wrong choices come back almost word for word in the grasshopper question a3ca835565 ('Smooth green caterpillars' / 'Small, smooth green caterpillars', and 'Plump white grubs with no legs' in both). 'Crawlers' is also a vague word for a key.",
+     "fix": "Give one of the two questions new wrong choices (for this one: 'Tiny red ladybugs with no spots' / 'Fuzzy caterpillars with long hairs' / 'Pale, wormlike young with no legs'), and make the key 'Spiky crawlers shaped like tiny alligators'. Keep T2's sorting words (larva, pupa, nymph, grub, maggot) out of the key."
+    }
+   ]
+  },
+  "a3ca835565": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "84c526563d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "75eeebab35": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The question keys a household tip, and its answer is a bare insect name a 5th grader knows from health posters. The mosquito's wonder (wrigglers hanging head-down from the surface) is only in the context. Sound and on the scope, but the plainest question in the unit (the gate's wonder warning).",
+     "fix": "Optional: let the stem show the young: 'Tiny wriggling young hang head-down just under the surface of rainwater left standing in an old tire. Health workers ask families to tip such water out once a week. Which insect's young are they?' Keep the four choices."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Good coverage of the G5.L2 line: butterfly (egg to caterpillar, chrysalis), beetle (mealworm, ladybug larva), grasshopper (wingless hatchling), frog and toad (spawn, tadpole), dragonfly and mosquito (young in water). The frog's last steps (froglet, lungs, legs) are not keyed, which is right: the back legs are animal-detectives' key and the tail is T2's. Three medium tells share one pattern: a stem sentence about a neighbour or the adult (the wood frog's clump, the grown frog's diet) or a give-away verb (the caterpillar 'chews its way out') rules out or points at a choice. Each fix is a cut, not a rewrite. 14a8bef286 and a3ca835565 share two wrong-choice wordings; vary one set. No science overlap, no T2 term (larva, pupa, nymph, grub, maggot, cocoon) keyed, no two questions on one fact."
+}

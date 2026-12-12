@@ -1,0 +1,137 @@
+{
+ "unit": "record-breakers",
+ "questions": {
+  "d16e42accc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that does not read 'It weighed about ...' and the longest (parity 1.36), so it looks a little different from the other three.",
+     "fix": "Make the four parallel: 'It weighed less than half as much' / 'It weighed about the same' / 'It weighed more than twice as much' / 'It weighed more than ten times as much' (190 t is under ten times 70 t, so the last stays wrong)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The opening nearly copies the dinosaurs unit's stem word for word ('weighed about 70 tonnes, more than ten elephants'). Not a repeated key, but a player meets the same sentence twice.",
+     "fix": "Vary it: 'Argentinosaurus, among the heaviest dinosaurs ever found, weighed about 70 tonnes, as much as a dozen bull elephants.'"
+    }
+   ]
+  },
+  "ea35d5e9d5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The key is a weight comparison (a number in other words), and the stem builds no expectation for it to break: it just states the record (largest heart) and asks the weight. The record is the 5th-grade fact; the weight alone is trivia unless the stem sets up how huge the kid expects it to be.",
+     "fix": "Build the expectation in the stem: 'A blue whale can weigh more than 20 elephants, and its heart is the biggest of any animal's. The only blue whale heart ever preserved came from a whale that washed ashore in Canada. About how much did that heart weigh?' Keep the four choices."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'People often say a blue whale's heart is as big as a car, but this one ... was closer to the size of a small golf cart.' The golf cart is one technician's description; the ROM's own touring exhibition calls the heart similar in size to a Smart Car (factcheck.json), so the myth-bust overstates.",
+     "fix": "Use the fact-checker's wording: 'Old books said a blue whale's heart was as big as a family car, but this one was much smaller than that.' Drop the golf cart."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The largest heart ever weighed' sharpens the sources ('the largest known in any animal'; 'the first and only preserved blue whale heart').",
+     "fix": "Say 'The only blue whale heart ever preserved' (as in the fix above)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'and it is now kept in a museum in Toronto' is a place detail that does no work for the question.",
+     "fix": "Cut it, or leave it to the context."
+    }
+   ]
+  },
+  "d30a466e41": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two of the four choices are elephants and the stem names elephants first among the heavyweights, so a kid who knows only 'elephants are biggest' is at a coin toss; the real test is African against Asian, which is fair for 5th grade.",
+     "fix": "Optional: open 'Africa and Asia each have their own elephants, and both are giants.' so the stem says what is being asked."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The African elephant' covers two species, and the African forest elephant is no bigger than an Asian elephant; the record belongs to the bush elephant. The context says so, which is enough at T1.",
+     "fix": "Keep the context's 'the African bush elephant, the bigger of Africa's two kinds'."
+    }
+   ]
+  },
+  "a9514d36aa": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "37ba94b82c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1bf23d8e54": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two of the choices are land runners (the cheetah and the pronghorn), one a swimmer, one a flyer. A test-wise kid reads the land-sea-air stem as a trick and the doubled land choice as filler; the pronghorn is also ruled out by the cheetah fact the unit itself teaches.",
+     "fix": "Swap 'The pronghorn' for a second, slower flyer: 'The bald eagle'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context gives the cheetah's 'about 100 kilometres an hour', which is the answer to 37ba94b82c (as fast as a car on a highway) if this question is met first.",
+     "fix": "Drop the number: 'The cheetah is the fastest runner, and the sailfish is much slower than old stories claimed.'"
+    }
+   ]
+  },
+  "a7c18c9c7d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'more than 20 hen's eggs' needs a plural possessive.",
+     "fix": "'more than 20 hens' eggs put together' (or 'hen eggs')."
+    }
+   ]
+  },
+  "bfd5907bbd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f946f2fc17": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Three of the four choices (whale shark, basking shark, giant manta ray) are the choice set of animals-with-backbones' filter-feeder question, whose context already says the whale shark is 'named for its size, but it is a shark and so a fish'. Not a repeated key, but the two questions read alike.",
+     "fix": "Cut the opening sentence (it narrows the field to sharks and rays) and swap 'The giant manta ray' for 'The ocean sunfish', the heaviest bony fish and a real 'biggest fish' rival a kid might name."
+    }
+   ]
+  },
+  "639c0d178a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'A big male of the heaviest reptile alive can grow ...' is an awkward way in.",
+     "fix": "'The heaviest reptile alive can grow about 6 metres long, longer than three grown men lying head to toe, and a big male can weigh about 1,000 kilograms. Which reptile is it?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: the reticulated python 'nearly 7 metres' understates the captive record (7.67 m; factcheck.json).",
+     "fix": "'the reticulated python is the longest snake, about 7 metres or a little more, but far lighter'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions, 6 kinds and 4 bodies, all on different facts, and every record the map line names is here except the goliath beetle (skipped as contested, with reason) and the python and Komodo dragon (taught in a context as wrong choices). The unit is all backboned animals; an invertebrate record would round it out if a slot ever opens, but the beetle needs 'one of the heaviest' and the giant weta is keyed at T2. Three keys are comparisons rather than record-holders (the heart's weight, the newborn giraffe's height, the cheetah's speed): fine where the stem builds the expectation, and ea35d5e9d5 needs that built. Cross-unit: the dinosaurs stem echo (d16e42accc) and the filter-feeder choice set (f946f2fc17) are polish only; the cheetah's speed, the peregrine's dive, the bee hummingbird and the blue whale's heart are the records other units' not_here lines assign here, and none repeats a keyed fact. No science overlap (science's only peregrine question is DDT eggshells)."
+}

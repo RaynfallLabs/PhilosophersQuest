@@ -70,3 +70,9 @@ F22. The young of houseflies, fleas and cockroaches do not live in water: housef
 - The monarch's migration and poison: winter-ways, great-journeys, venom-and-poison. Not used.
 - Science bank: no science question keys these animals' life cycles (overlap file); Redi's maggot experiments are science's, so the housefly's maggots are not keyed here.
 - Not used: the old bank's "a dragonfly may be several years old" was softened to "may be two years old" (most temperate kinds take one to two years, F18). The old T2 wing-pumping fact (F7) is sourced but not keyed (room for nine questions only).
+
+## Added in the revision (2026-12-11)
+
+F23. F20 checked again for the mosquito stem: mosquito larvae, "commonly known as wrigglers", live in standing water, ponds, marshes and artificial containers; most kinds (the Culicinae, which include the Aedes mosquitoes of tires and buckets) hang head-down from the surface, breathing through a siphon tube at the rear; Anopheles larvae lie flat along the surface instead. The CDC lists tires among the water-holding items to empty once a week (F21). Sources: https://grokipedia.com/page/Mosquito ; https://www.cdc.gov/mosquitoes/mosquito-control/athome/
+
+F24. F15 checked again for the ladybug question's new wrong choices: lady beetle larvae "are active, have 6 long legs and resemble tiny alligators", and "Some species have spines"; they are not legless and not long-haired caterpillars. Source: https://ipm.ucanr.edu/home-and-landscape/lady-beetles/

@@ -1,0 +1,90 @@
+{
+ "unit": "life-without-a-backbone",
+ "questions": {
+  "6d63a0a8d0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c9ed557f9c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The squid is the only choice that shares the eight suckered arms the stem describes, so a kid who has seen a picture of a squid matches it by look alone; only the jellyfish pulls the other way. Near picture-book easy, though the pair is the scope's fact.",
+     "fix": "Swap 'A crab' for 'A sea anemone' (a ring of tentacles round its mouth, a real look-alike), so two choices pull on the arms. Never a cuttlefish or a nautilus (also the octopus's kin: two right answers)."
+    }
+   ]
+  },
+  "498002abe4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'An octopus' is a weak wrong choice: kids who know anything about octopuses know they are clever, so it has a brain. Only the earthworm and the lobster pull against the jellyfish.",
+     "fix": "Swap 'An octopus' for 'A garden snail' (it has a small brain and a heart; kids think it has neither). Never a sea star: its brain is research in progress (F22)."
+    }
+   ]
+  },
+  "24182ec965": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says the sea star pulls the shells apart 'with the suckers on its tiny tube feet'. Tube feet grip by sticky secretion, not suction (Hennebert et al. 2012, 'Echinoderms don't suck'); lead_notes.md lists this exact myth as one the sources still repeat.",
+     "fix": "'A sea star grips a clam's two shells with hundreds of sticky tube feet and pulls them apart, and its stomach can slip in through a gap only a fraction of a millimetre wide.' Correct F20 in facts.md to match."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says 'An octopus drills or cracks shells with its beak'. An octopus bores a shell with tiny teeth on its salivary papilla and softening saliva, not with its beak (lead_notes.md names this myth too); the beak only chips or cracks.",
+     "fix": "'An octopus pulls shells apart with its suckers or bores a tiny hole through them, a crab crushes them with its claws, and a sea urchin mostly scrapes seaweed off the rocks.' Correct F16 and F21 in facts.md to match."
+    }
+   ]
+  },
+  "34117138ff": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The question is the backbone sort turned round: 'which of several animals has no bone'. animals-with-backbones already keys that sort ('Among the animals of a shallow bay, which of these has one? -> A seahorse', with a lobster among its no-backbone choices), and this unit's not_here gives it to that unit. What this unit owns, the skeleton a lobster or crab wears outside its body (scope; map line G5.B4), appears only in the context.",
+     "fix": "Key the outside skeleton: 'A lobster has not a single bone in its body, yet its legs and big claws are stiff and strong. What holds its body up and gives its muscles something to pull on?' Choices: 'A hard skeleton worn on the outside' / 'A stiff rod of gristle down its back' / 'Water pressed tight inside its body' / 'Tough cords that run along its body'. No choice may name bones, or the stem's 'not a single bone' kills it. The turtle, armadillo and pangolin can move to the context."
+    }
+   ]
+  },
+  "6443e86202": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Two T1 keys now read almost alike: dinosaurs keys Triceratops's mouth as \"A beak like a parrot's\", and this keys the octopus's as \"A parrot's beak\". Different animals and different facts, so not a repeat, but a player meets the same answer twice.",
+     "fix": "Keep the octopus's key (it is the standard comparison). Make the context say what the beak does in the octopus's own life: 'it bites its prey with it and can crack a crab's shell'."
+    }
+   ]
+  },
+  "38847cfa9f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "94e7ff682f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'its feelers stretched out in front' points at the two feeler choices, so a guesser is left with a coin toss between long and short feelers.",
+     "fix": "Drop the feelers from the stem: 'A garden snail glides up a damp garden wall after a summer rain, leaving a shiny trail behind it. Where are its eyes?'"
+    }
+   ]
+  },
+  "215c420423": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Scope: what holds a body up with no bones is keyed only through the octopus's beak; the crab and lobster's skeleton worn on the outside (a core scope fact and the G5.B4 line) is only in contexts, and the fix to 34117138ff restores it. molluscs' not_here also gives this unit 'a snail carrying its shell'; no question keys the snail's lifelong shell or its pulling inside for safety (optional, but it is the trait the scope names for the snail). Strand tags: three questions tagged kinds key body traits (the jellyfish's missing brain and heart, the sea star's stomach, the clam's missing head); the plan's kinds 7 / bodies 2 is met by the tag, not the content. The lead may retag them bodies. facts.md F16, F20 and F21 carry the two Grokipedia myths (sticky tube feet called suction; an octopus drilling with its beak); correct them with the 24182ec965 context. No science overlap: the earthworm's leaf-dragging is setup only, never the soil-enriching key; nothing asks whether a jellyfish or a sea star is a fish. No two questions key one fact; no answer repeats."
+}

@@ -1,0 +1,291 @@
+{
+ "unit": "winter-ways",
+ "questions": {
+  "c73e5aefc0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: eastern monarchs (Canada and eastern US) spend the winter as butterflies in oyamel fir forests in the mountains of central Mexico",
+     "result": "ok",
+     "source": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml",
+     "note": "USDA: eastern monarchs overwinter in 11-12 mountain areas of Mexico and Michoacan, oyamel fir forests at 2,400-3,600 m, October to late March. Grokipedia (Monarch butterfly migration) agrees: high-elevation oyamel fir forests of the Trans-Mexican Volcanic Belt. A small non-migratory Florida population breeds year round; the stem's 'monarchs of those lands' (Canada and eastern US meadows) are the migrants, so the key holds."
+    },
+    {
+     "claim": "Wrong choices: monarchs do not winter as chrysalises under leaves, caterpillars in soil, or butterflies in bark cracks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monarch_butterfly_migration",
+     "note": "Monarchs cannot survive northern winters in any stage (USDA: 'Unlike other butterflies that can overwinter as larvae, pupae, or even as adults'); they overwinter only as adults in roosts. The bark-crack choice is the mourning cloak's way, not the monarch's."
+    },
+    {
+     "claim": "Context: tens of thousands can cluster on a single tree to keep warm",
+     "result": "ok",
+     "source": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml",
+     "note": "USDA: 'Tens of thousands of monarchs can cluster on a single tree'; they cluster together to stay warm."
+    },
+    {
+     "claim": "Context: most other butterflies winter as eggs, caterpillars or chrysalises",
+     "result": "ok",
+     "source": "https://sites.tufts.edu/pollinators/?p=1800",
+     "note": "Tufts: the majority as caterpillars, some as eggs, some (all swallowtails) as chrysalises; overwintering as adults is rare."
+    },
+    {
+     "claim": "Context: a few, like the mourning cloak, winter as butterflies hidden in cracks in trees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nymphalis_antiopa",
+     "note": "Adults hibernate in tree cavities and under loose bark; Utah State extension (https://extension.usu.edu/swaner/naturalist-news/amazing-butterflies.php) says they squeeze into cracks, crevices or holes in tree trunks."
+    }
+   ]
+  },
+  "3846babb9d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: flying in a V lets each goose fly with less effort",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/V_formation",
+     "note": "Trailing birds ride the upwash from the wingtip vortices of the bird ahead; savings estimated at 20-30% compared with solo flight."
+    },
+    {
+     "claim": "Wrong choices: keeping warm, scaring off eagles, hiding young from hawks are not functions of the V",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/V_formation",
+     "note": "Functions given in sources are energy saving and visual contact/communication; none of the three distractors is a proposed function."
+    },
+    {
+     "claim": "Canada geese migrate south in autumn in V-shaped flocks, honking",
+     "result": "ok",
+     "source": "https://in.gov/dnr/fish-and-wildlife/hunting-and-trapping/canada-geese-management/behavior-and-biology",
+     "note": "Indiana DNR: 'recognized for their large V-shaped flocks as they migrate south in the fall'; Grokipedia Canada goose: honking keeps the flock in contact."
+    },
+    {
+     "claim": "Context: the lead goose gets no such help, so the geese take turns in the lead",
+     "result": "ok",
+     "source": "https://www.iowadnr.gov/news-release/2020-02-24/8-cool-things-you-should-know-about-canada-geese",
+     "note": "Grokipedia V formation: 'The lead bird incurs higher energy expenditure since it lacks the upwash from a predecessor bird' and birds rotate the lead. Iowa DNR says geese 'shift positions so the birds can take turns flying in the front'. (Leader rotation is measured best in ibises; for geese it is the standard agency account. Acceptable at grade 5.)"
+    }
+   ]
+  },
+  "f9f58e41ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Porcupine herd cows walk north in spring to the Arctic coastal plain to give birth",
+     "result": "ok",
+     "source": "https://www.fws.gov/story/caribou-food-thought",
+     "note": "FWS: in late March the cows begin their long walk north, roughly 450 miles (about 720 km, so 'hundreds of kilometres' holds) to the coastal plain of northeast Alaska and northwest Canada, the herd's calving ground, arriving in May to give birth."
+    },
+    {
+     "claim": "Stem: the herd winters in the mountains of northern Alaska and Canada",
+     "result": "ok",
+     "source": "https://www.fws.gov/story/caribou-food-thought",
+     "note": "FWS: the whole herd winters across the Brooks Range mountains and foothills; Parks Canada (https://www.parks.canada.ca/pn-np/yt/vuntut/nature/caribou) places winter range in the Yukon south of the Porcupine River (Ogilvie and Richardson mountains)."
+    },
+    {
+     "claim": "Wrong choice: to find mates (caribou mate in autumn)",
+     "result": "ok",
+     "source": "https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main",
+     "note": "ADF&G: bulls spar in September; the rut is in September for southerly herds and mid to late October for the Western Arctic Herd."
+    },
+    {
+     "claim": "Wrong choices: to dig lichens under snow; to find warmer summer weather",
+     "result": "ok",
+     "source": "https://www.fws.gov/story/caribou-food-thought",
+     "note": "They arrive as the snow clears on the coastal tundra, and they walk north toward the colder Arctic coast, not to warmth; neither is the reason."
+    },
+    {
+     "claim": "Context: born in late May and early June, in the same area year after year",
+     "result": "ok",
+     "source": "https://www.adfg.alaska.gov/index.cfm?adfg=caribou.main",
+     "note": "ADF&G: calving mid-late May in Interior Alaska, early June in northern Alaska; caribou 'tend to calve in the same general areas year after year'."
+    }
+   ]
+  },
+  "a0f8efa6a0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a chinook spends a few years feeding in the Pacific",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/chinook-salmon",
+     "note": "NOAA: 'They spend a few years feeding in the ocean'; Grokipedia Chinook salmon: 1-8 years at sea, averaging 3-4."
+    },
+    {
+     "claim": "Key: she returns to the stream where she hatched",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/chinook-salmon",
+     "note": "NOAA: adults 'return to their natal streams or rivers to spawn'. Grokipedia Salmon run: straying typically below 5-10% in wild populations, so 'the nearest river she can find' is wrong for the species."
+    },
+    {
+     "claim": "Wrong choices: deep ocean floor, warm shallow bay",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/chinook-salmon",
+     "note": "Chinook spawn only in fresh water, in gravel on stream bottoms."
+    },
+    {
+     "claim": "Context: fight the current, leap up small waterfalls; the female digs a gravel nest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chinook_salmon",
+     "note": "Grokipedia: 'females select sites and use their caudal fins to excavate a shallow depression in the gravel' (the redd). Grokipedia Salmon run: they swim 'against strong currents and over obstacles like waterfalls'."
+    }
+   ]
+  },
+  "e0d92e22bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: little brown bats catch moths and midges over fields in summer",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+     "note": "ADW: midges the main food, moths among others; catches insects 'in wooded areas, fields, and over water'."
+    },
+    {
+     "claim": "Key: in the eastern US it winters hanging in a cave or old mine",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+     "note": "ADW: hibernation sites 'usually include abandoned mines or caves'. Grokipedia Little brown bat: karst caves, abandoned mines, tunnels. Eastern little brown bats are cave-obligate hibernators (PMC8357076)."
+    },
+    {
+     "claim": "Wrong choice: flying south to Mexico",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+     "note": "ADW: 'Individuals travel only up to 100 miles'; no long migration. Mexican free-tailed bats are the ones that go to Mexico (https://grokipedia.com/page/Mexican_free-tailed_bat)."
+    },
+    {
+     "claim": "Wrong choices: under dead leaves; in a dug burrow",
+     "result": "ok",
+     "source": "https://blog.nwf.org/2024/09/story-time-the-eastern-red-bats-blanket-of-leaves/",
+     "note": "Leaf litter is the eastern red bat's way (NWF: 'often choose to hibernate under leaf litter rather than migrating'); no bat digs a burrow."
+    },
+    {
+     "claim": "Context: a fairly short trip; hangs alone, in rows or in big clusters",
+     "result": "ok",
+     "source": "https://fw.ky.gov/Wildlife/Pages/Little-Brown-Bat.aspx",
+     "note": "Kentucky F&W: hanging singly, in rows along cracks in the rock, or in loose clusters; Grokipedia: clusters up to tens of thousands per site. ADW's 'up to 100 miles' supports 'fairly short' (some tagged bats go a few hundred km, still short beside Mexico)."
+    }
+   ]
+  },
+  "2471a26572": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a black bear enters a den in a hollow tree in late autumn and sleeps there all winter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_black_bear",
+     "note": "Den entry typically October to December; dens 'often in hollow trees, caves, brush piles, or dug depressions'."
+    },
+    {
+     "claim": "Key: cubs are born in midwinter while the mother is in her den",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Ursus_americanus/",
+     "note": "ADW: 'Births occur mainly in January and February, commonly while the female is hibernating.' Grokipedia: mid-January to early February, in the winter den."
+    },
+    {
+     "claim": "Wrong choices: spring after leaving the den, summer, autumn before denning",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Ursus_americanus/",
+     "note": "All three are outside the January-February birth window; the family emerges in spring with cubs already 2-5 kg."
+    },
+    {
+     "claim": "Context: newborn blind, almost hairless, under half a kilogram; nurse in den until spring",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Ursus_americanus/",
+     "note": "ADW: 200 to 450 grams, 'born naked and blind'; cubs 'remain in the den with their torpid mother and nurse throughout the winter'."
+    }
+   ]
+  },
+  "5b36a9f4f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a groundhog sleeps through the winter in its burrow on its body fat",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Marmota_monax/",
+     "note": "ADW: 'Generally, woodchucks are true hibernators'; 'All woodchucks store fat for winter hibernation.' Grokipedia Groundhog agrees (true hibernator, lives on stored fat)."
+    },
+    {
+     "claim": "Stem: the eastern chipmunk has too little fat to last the winter",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Tamias_striatus/",
+     "note": "ADW: 'They do not have the fat stores to hibernate, but instead enter periods of torpor.'"
+    },
+    {
+     "claim": "Key: it wakes now and then to eat seeds it saved",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Tamias_striatus/",
+     "note": "ADW: food-storage rooms in the burrow; 'Chipmunks may arise frequently to feed'. Grokipedia Eastern chipmunk: relies on cached provisions rather than body fat."
+    },
+    {
+     "claim": "Wrong choices: tunnelling up to nibble bark, digging frozen soil for grubs, chewing roots in the burrow",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Tamias_striatus/",
+     "note": "None is how a chipmunk gets through winter; its winter food is its autumn store (it may forage above ground only in mild spells, and bark is not its food)."
+    },
+    {
+     "claim": "Context: carries seeds and nuts in stretchy cheek pouches to a store room",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Tamias_striatus/",
+     "note": "ADW: 'Food is transported within cheek pouches'; 'others are used for food storage'."
+    }
+   ]
+  },
+  "23cec41aa9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the pika cuts grasses and wildflowers in summer and dries them into haypiles among the rocks for winter food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_pika",
+     "note": "Grokipedia: haymaking in summer, forbs and grasses carried to the talus, 'exposure to air and sun facilitates desiccation to prevent spoilage', haypiles under large rocks, the primary winter food. ADW: 'Caching, also known as haying, occurs during summer'; mountains of western North America."
+    },
+    {
+     "claim": "Wrong choice: the marmot",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Marmota_flaviventris/",
+     "note": "Yellow-bellied marmot hibernates about eight months (early September to May); no hay stores."
+    },
+    {
+     "claim": "Wrong choices: the chipmunk, the snowshoe hare",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Lepus_americanus/",
+     "note": "Chipmunks store seeds and nuts, not hay (ADW Tamias striatus); snowshoe hares store nothing and forage on buds, twigs, bark and evergreens in winter."
+    },
+    {
+     "claim": "Context: the pika is a small cousin of rabbits and hares and never hibernates",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_pika",
+     "note": "Order Lagomorpha with rabbits and hares (own family Ochotonidae); 'pikas do not hibernate but remain active year-round'."
+    }
+   ]
+  },
+  "2585115704": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an arctic fox white in winter is grey and brown in summer",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Vulpes_lagopus/",
+     "note": "ADW: 'The winter fur is entirely white'; 'the summer coat ranges from grey to brown on the back, to somewhat lighter on the belly.' Grokipedia: white morph's summer pelage 'mottled brown or gray'."
+    },
+    {
+     "claim": "Wrong choices: still white, bright orange-red, jet black",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctic_fox",
+     "note": "The white morph moults to brown/grey; the blue morph (slate-blue in winter, brown in summer) is excluded by the stem's white winter coat, so none of the three is defensible."
+    },
+    {
+     "claim": "Context: sheds its fur twice a year; white hides it on snow, summer coat matches bare tundra",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctic_fox",
+     "note": "Biannual moults triggered mainly by day length; ADW: 'The fur of the arctic fox changes twice every year.'"
+    },
+    {
+     "claim": "Context: snowshoe hare brown in summer, white in winter",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Lepus_americanus/",
+     "note": "ADW: summer coat grizzled rusty or greyish brown; winter almost entirely white."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 9 checked on the web (Grokipedia first where it covers the fact; ADW, NOAA, USDA Forest Service, FWS, ADF&G, state wildlife agencies). No errors. Lanes respected: no distance, record or navigation keyed (great-journeys), no sleep depth keyed (rhythms-of-day-and-year), the arctic fox's ears and the hare's feet left to built-for-the-cold. Soft spots, not errors: leader rotation in a V is measured best in ibises but is the standard agency account for Canada geese; a little brown bat's 'fairly short trip' is up to about 160 km per ADW (some tagged bats go farther, still short beside Mexico)."
+}

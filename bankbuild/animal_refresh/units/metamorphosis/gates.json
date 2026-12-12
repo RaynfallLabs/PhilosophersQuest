@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "df5869ee6d": {
@@ -10,12 +10,10 @@
    "info": [],
    "flag": []
   },
-  "44e1455df0": {
+  "aae0766695": {
    "fail": [],
    "warn": [],
-   "info": [
-    "length_budget: length_budget: stem 202 > 200"
-   ],
+   "info": [],
    "flag": []
   },
   "fa67ac6c8c": {
@@ -28,25 +26,29 @@
    ],
    "flag": []
   },
-  "cfaeb7c21a": {
+  "ddb25eb9f8": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.38 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: short(24<25)"
+   ],
    "flag": []
   },
-  "15a9e3e3be": {
+  "e7a008588d": {
    "fail": [],
-   "warn": [],
-   "info": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.32 > 1.30"
+   ],
+   "info": [
+    "voice: short(24<25)"
+   ],
    "flag": []
   },
   "14a8bef286": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.44 > 1.30"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
@@ -62,11 +64,10 @@
    "info": [],
    "flag": []
   },
-  "75eeebab35": {
+  "eb553b0c0c": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.20 > 1.30",
-    "wonder_bias_check: wonder_bias_check: stem lacks any wonder signal (no behavior, biology vocab, number, or comparative framing)"
+    "length_parity: length_parity: max/min ratio 2.20 > 1.30"
    ],
    "info": [],
    "flag": []

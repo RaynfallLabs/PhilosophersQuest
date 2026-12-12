@@ -53,6 +53,23 @@
     {"claim": "Key: tiny grasshoppers with no wings crawl out (the hatchling sheds its embryonic membrane at once and stands as a first-instar nymph)", "result": "ok", "source": "https://www.uwyo.edu/entomology/grasshoppers/field-guide/ghcycle.html", "note": "'looks like the adult except for its smaller size, lack of wings'."},
     {"claim": "Wrong: full wings (only the adult has working wings); caterpillars; legless grubs (no larva or pupa in grasshoppers)", "result": "ok", "source": "https://grokipedia.com/page/Grasshopper", "note": ""},
     {"claim": "Context: wing buds; sheds its skin four to six times; working wings only after the last shedding", "result": "ok", "source": "https://www.uwyo.edu/entomology/grasshoppers/field-guide/ghcycle.html", "note": "Grokipedia: 'Wing pads appear as external buds in early instars'."}
+  ]},
+  "84c526563d": {"verdict": "ok", "checks": [
+    {"claim": "Stem: adults snatch small flying insects (midges, gnats, mosquitoes) out of the air", "result": "ok", "source": "https://grokipedia.com/page/Dragonfly", "note": ""},
+    {"claim": "Stem: wings for only a week or so, yet may be two years old (nymph stage up to 2 years in many temperate kinds; adults live weeks to months)", "result": "ok", "source": "https://grokipedia.com/page/Dragonfly", "note": "Discover Wildlife: one to two years under water usual, up to five recorded. 'May be' keeps it true."},
+    {"claim": "Key: most of its life under water, in a pond or stream", "result": "ok", "source": "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/dragonfly-lifecycle", "note": "The only exceptions are the petaltails (Petaluridae), whose larvae live in burrows in wet seeps and bogs; they are a rare family, called unique among modern dragonflies, so the generic key holds."},
+    {"claim": "Wrong: under the soil among roots (a cicada's way); inside a chrysalis (dragonflies have no pupa); under bark", "result": "ok", "source": "https://grokipedia.com/page/Dragonfly", "note": "Petaltail burrows are in waterlogged peat by seeps, not among roots in dry soil; not defensible for a meadow dragonfly."},
+    {"claim": "Context: nymphs hunt water insects, tadpoles and small fish", "result": "ok", "source": "https://grokipedia.com/page/Dragonfly", "note": ""},
+    {"claim": "Context: climbs out up a plant stem, skin splits down the back, the winged adult pulls free", "result": "ok", "source": "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/dragonfly-lifecycle", "note": ""}
+  ]},
+  "75eeebab35": {"verdict": "ok", "checks": [
+    {"claim": "Stem: health workers advise emptying water from tires, buckets, birdbaths, flowerpot saucers once a week", "result": "ok", "source": "https://www.cdc.gov/mosquitoes/mosquito-control/athome/", "note": "The CDC says 'empty and scrub, turn over, cover, or throw out'."},
+    {"claim": "Key: mosquitoes (eggs laid on or near still water; larvae and pupae live in the water)", "result": "ok", "source": "https://www.cdc.gov/mosquitoes/about/life-cycles/aedes.html", "note": ""},
+    {"claim": "Wrong: houseflies (maggots grow in manure, garbage, compost, not standing water)", "result": "ok", "source": "https://grokipedia.com/page/Housefly", "note": ""},
+    {"claim": "Wrong: fleas (larvae in soil, carpet and bedding)", "result": "ok", "source": "https://grokipedia.com/page/Flea", "note": ""},
+    {"claim": "Wrong: cockroaches (egg case; nymphs are small wingless land-living copies of adults)", "result": "ok", "source": "https://grokipedia.com/page/Cockroach", "note": ""},
+    {"claim": "Context: the young are called wrigglers and live in the water until they become flying adults", "result": "ok", "source": "https://grokipedia.com/page/Mosquito", "note": ""},
+    {"claim": "Context: in warm weather egg to adult takes about a week, so weekly emptying kills them before they fly", "result": "ok", "source": "https://www.cdc.gov/mosquitoes/about/life-cycles/aedes.html", "note": "CDC: 'A mosquito egg takes 7-10 days to develop into an adult mosquito.' True of the wrigglers as written. Optional polish: Aedes eggs stuck above the waterline survive drying for up to 8 months, which is why the CDC says 'empty and scrub'; the context makes no claim about eggs, so no change is needed."}
   ]}
  },
- "unit_notes": ""}
+ "unit_notes": "All nine questions check out against two sources each (Grokipedia first). Not a fact error, but a reviser may want to vary it: 14a8bef286 (ladybug) and a3ca835565 (grasshopper) share the identical wrong choice 'Plump white grubs with no legs' and near-identical 'smooth green caterpillars'. The 2,000-times growth figure (44e1455df0 context) now has a second source (Journey North; Espace pour la vie says 2,700 times). No anthropomorphism, no myths, no quotations, no scientific names in player text."}

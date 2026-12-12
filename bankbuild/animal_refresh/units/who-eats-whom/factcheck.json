@@ -1,0 +1,315 @@
+{
+ "unit": "who-eats-whom",
+ "questions": {
+  "81054395d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a koala's main food is eucalyptus (gum tree) leaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Koala",
+     "note": "Grokipedia: subsist almost exclusively on Eucalyptus foliage; non-eucalypt leaves under 5% of diet. Wikipedia: most of the diet is eucalypt leaves."
+    },
+    {
+     "claim": "Stem: eucalyptus leaves hold poisons that keep most other mammals away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Koala",
+     "note": "Wikipedia: the leaves contain toxic compounds that deter most other mammals from feeding on them."
+    },
+    {
+     "claim": "Stem: lives almost its whole life high in trees of eastern Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Koala",
+     "note": "Over 90% of its time in trees, about 10 minutes a day on the ground; range coastal eastern and southern (south-eastern) Australia. 'Eastern Australia' is a fair simplification."
+    },
+    {
+     "claim": "Wrong choices: bamboo shoots, pine needles, wild figs are not its main food",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Koala",
+     "note": "Non-eucalypt foliage (Acacia, Melaleuca, Callitris cypress-pine etc.) is a small share; none of these is the main food."
+    },
+    {
+     "claim": "Context: its body breaks the poisons down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Koala",
+     "note": "Wikipedia credits cytochrome P450 liver enzymes; Grokipedia credits caecum microbes. 'Its body' covers both."
+    },
+    {
+     "claim": "Context: bamboo is the giant panda's food; the koala is a marsupial, not a bear",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Koala",
+     "note": "Grokipedia: arboreal marsupial; 'koala bear' a misnomer. Giant panda's diet is about 99% bamboo (Grokipedia Giant_panda). Bamboo appears only as a wrong choice and in the context, so cats-dogs-and-bears' key is not taken."
+    }
+   ]
+  },
+  "c9c1a3ed8d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: white-tailed deer live across most of North America, in forests, on farms and in towns; plant-eaters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/White-tailed_deer",
+     "note": "Range: southern Canada, most of the contiguous US, Mexico, Central America, northern South America; occupancy amplified in suburban and agricultural fringes. ADW: most of southern Canada and all the mainland US but two or three western states. 'Most of North America' is the usual simplification."
+    },
+    {
+     "claim": "Key: most of its food is leaves, twigs and acorns (browse and mast)",
+     "result": "ok",
+     "source": "https://msudeer.msstate.edu/deer-diet.php",
+     "note": "MSU: over 85% of the diet is browse, forbs and mast; mast up to 28% in autumn, chiefly acorns. MDC: 'White-tailed deer are browsing animals'; acorns the main fall food when plentiful; twigs important in winter."
+    },
+    {
+     "claim": "Wrong: grass from fields and lawns",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/improve-your-property/wildlife-management/deer-management/deer-food-water-needs",
+     "note": "Grass is a minor food, eaten mostly in spring (Grokipedia); mature grasses suit elk and cattle, not deer (MSU)."
+    },
+    {
+     "claim": "Wrong: moss and lichens; roots dug from soil",
+     "result": "ok",
+     "source": "https://msudeer.msstate.edu/deer-diet.php",
+     "note": "Lichens and mushrooms are listed only as a minor food type; roots are not a deer food in these sources."
+    },
+    {
+     "claim": "Context: a browser nibbling tender tips, leaves and twigs of shrubs and trees, leaves of weeds and wildflowers, acorns in autumn; grass a small part, unlike a cow's",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/improve-your-property/wildlife-management/deer-management/deer-food-water-needs",
+     "note": "MDC: summer foods are the growing tips and leaves of forbs, trees and shrubs; acorns in fall; twigs in winter."
+    }
+   ]
+  },
+  "3a5644bfe6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: moths (army cutworm moths) on high talus slopes",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/grizzly-bears-climb-mountains-for-this-odd-food-millions-of-moths",
+     "note": "'Every summer, billions of moths flock to the Northern Rockies'; rest under high-elevation scree by day; bears 'consume tens of thousands of moths a day', up to 40,000."
+    },
+    {
+     "claim": "Stem: climb above the trees to steep slopes of loose rock",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/bear-feeding-activity-alpine-insect-aggregation-sites-yellowstone-ecosystem",
+     "note": "Mattson et al. 1991: alpine talus sites, mostly above 3,350 m on steep slopes."
+    },
+    {
+     "claim": "Wrong: Beetles",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/glac/learn/nature/insects.htm",
+     "note": "Glacier NP: 'Ladybird beetles also congregate in certain alpine areas' and grizzlies know of this gathering; Yellowstone's NPS food list names ladybird beetles among grizzly prey. The billions and tens-of-thousands-a-day details fit only the moths, but a well-read player could defend 'Beetles'. Fix: replace 'Beetles' with 'Butterflies' (or 'Dragonflies')."
+    },
+    {
+     "claim": "Wrong: Flies, Crickets",
+     "result": "ok",
+     "source": "https://www.nps.gov/yell/learn/grizzly-bears-ultimate-omnivores.htm",
+     "note": "NPS: midges and Mormon crickets are eaten only in sporadic bursts, not as alpine aggregations under rocks."
+    },
+    {
+     "claim": "Context: moths fly in from hundreds of miles away, sip nectar at night, hide under rocks by day; among the richest grizzly foods",
+     "result": "ok",
+     "source": "https://www.nps.gov/yell/learn/grizzly-bears-ultimate-omnivores.htm",
+     "note": "Nat Geo: many from hundreds of miles away; by night they sup flower nectar. NPS: at 7.9 kcal/g the moths had the highest energy value of any food consumed."
+    },
+    {
+     "claim": "Context: a grizzly also digs roots and eats berries, grass, fish and meat",
+     "result": "ok",
+     "source": "https://www.nps.gov/yell/learn/grizzly-bears-ultimate-omnivores.htm",
+     "note": "NPS: roots dug from the soil, berries stripped, grasses grazed, trout, elk and other mammals eaten; over 266 species."
+    }
+   ]
+  },
+  "28a9afb270": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in the Kalahari most of its food is mice (rodents) and lizards dug from burrows",
+     "result": "ok",
+     "source": "https://koedoe.co.za/index.php/koedoe/article/view/595",
+     "note": "Kruuk and Mills 1983: Kalahari honey badgers 'eat mostly rodents, followed by lizards and scorpions, all of which are caught by digging'. Wikipedia: Kgalagadi prey 47.9% geckos and skinks, 39.7% gerbils and mice."
+    },
+    {
+     "claim": "Stem: named for its raids on wild bees' nests",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Honey_badger",
+     "note": "Name from 'the animal's affinity for honey'; Mellivora = honey eater."
+    },
+    {
+     "claim": "Wrong: honey and grubs from bees' nests",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Honey_badger",
+     "note": "'honey comprising only a minor portion of their intake'."
+    },
+    {
+     "claim": "Wrong: berries and roots; meat left over from lions' kills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Honey_badger",
+     "note": "Berries, roots, bulbs are eaten; carrion only occasionally scavenged. Neither is most of its food."
+    },
+    {
+     "claim": "Context: rodents, lizards, scorpions dug out; kills snakes as deadly as cobras; honey and grubs a small part, with berries and roots",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Honey_badger",
+     "note": "Wikipedia names cobras among prey and records black mambas killed and eaten; about 85% of prey taken by digging (Grokipedia)."
+    }
+   ]
+  },
+  "0ba53c5c2f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most of a spotted hyena's food is animals it hunts and kills",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Crocuta_crocuta/",
+     "note": "ADW: the scavenger reputation 'is not accurate'; a Kalahari study found 70% of the diet from direct kills. Wikipedia: primarily a predator, hunting gives at least half up to 98%. Grokipedia: 60-95% from kills in natural habitats."
+    },
+    {
+     "claim": "Wrong: leftovers from lions' kills; animals found already dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feeding_behavior_of_spotted_hyenas",
+     "note": "It scavenges too, but most food is hunted. Exception: 'In west Africa, the spotted hyena is primarily a scavenger.' The stem's open African grassland with a clan reads as the savanna norm, and the context says 'in most places', so the key holds; naming the Serengeti in the stem would make it airtight (optional)."
+    },
+    {
+     "claim": "Wrong: kills it steals from cheetahs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spotted_hyena",
+     "note": "Hyenas steal from cheetahs when they can, but this is a small share of food."
+    },
+    {
+     "claim": "Context: hunts wildebeest, zebras and gazelles in groups; kills most of what it eats in most places; scavenges too; the leftovers picture is wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spotted_hyena",
+     "note": "Wildebeest most common prey in Ngorongoro and the Serengeti, then zebra and Thomson's gazelles; hunts alone, in small parties or large groups (zebra by 10-25)."
+    }
+   ]
+  },
+  "66d50d56a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: its stomach can digest the bones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feeding_behavior_of_spotted_hyenas",
+     "note": "'Spotted hyenas can digest all organic components in bones, not just the marrow'; Grokipedia: digests nearly all organic components of bones, excluding only hooves and horns."
+    },
+    {
+     "claim": "Wrong: horns, hooves, hair",
+     "result": "ok",
+     "source": "https://www.awf.org/node/5171",
+     "note": "AWF: 'The only parts of prey not fully digested are hair, horns, and hooves', expelled as pellets. ADW: eats almost every part except horns and rumen."
+    },
+    {
+     "claim": "Context: jaws crack big bones, strong stomach acid digests them, droppings a chalky white powder",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feeding_behavior_of_spotted_hyenas",
+     "note": "Faeces 'consist almost entirely of a white powder with few hairs'; Nat Geo: acidic stomachs break down the shards."
+    },
+    {
+     "claim": "Context: hair, horns and hooves it cannot digest and coughs back up in pellets",
+     "result": "ok",
+     "source": "https://www.awf.org/node/5171",
+     "note": "AWF says 'not fully digested' and regurgitated as pellets; 'cannot digest' is a fair child-level simplification."
+    }
+   ]
+  },
+  "ea20a47376": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a young great white hunts fish, rays, squid and smaller sharks",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/white-shark",
+     "note": "NOAA: 'Juveniles mainly eat bottom fish, smaller sharks and rays, and schooling fish and squids.'"
+    },
+    {
+     "claim": "Key: once big, it hunts seals and sea lions most",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_white_shark",
+     "note": "Ontogenetic shift past 2-3 m to mammalian predation; 'diet consists primarily of marine mammals such as seals and sea lions'. NOAA: larger white sharks gather around seal and sea lion colonies to feed."
+    },
+    {
+     "claim": "Wrong: krill and plankton; crabs and lobsters; jellyfish and sea snails",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/white-shark",
+     "note": "None is named as white shark food by NOAA or Grokipedia; krill and plankton are filter feeders' food."
+    },
+    {
+     "claim": "Context: big great whites gather near islands where seals and sea lions rest and raise pups; off South Africa they leap clear of the water to catch fur seals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_white_shark",
+     "note": "Aggregate near pinniped haul-outs and sea lion colonies; breaching at Seal Island, South Africa, on Cape fur seals."
+    },
+    {
+     "claim": "Context: krill and plankton feed the whale shark and the basking shark",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Basking_shark",
+     "note": "Basking shark: filter feeder on copepods and small crustaceans like krill; whale shark (Grokipedia Whale_shark): filter feeder on plankton, krill, small schooling fish. Context only, so T3 top-predators-and-gentle-giants' key is not taken."
+    }
+   ]
+  },
+  "b8cf7885bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a seven-spot ladybug eats aphids",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinella_septempunctata",
+     "note": "Aphids form 'the bulk of its diet for both adults and larvae'. UC IPM: soft-bodied insects, 'especially aphids'."
+    },
+    {
+     "claim": "Wrong: ants, spiders, wasps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinella_septempunctata",
+     "note": "None is its food: aphid-tending ants attack it, spiders capture and eat adults and larvae, and the wasp Dinocampus coccinellae lays eggs in it."
+    },
+    {
+     "claim": "Context: ladybugs and their alligator-shaped young eat aphids, tiny sap-sucking insects; gardeners welcome them",
+     "result": "ok",
+     "source": "https://ipm.ucanr.edu/natural-enemies/sevenspotted-lady-beetle/",
+     "note": "Larvae 'resemble tiny alligators'; aphids are phloem-sap feeders (Grokipedia Aphid). 'Ladybugs' in general is fair: most lady beetles are predators (UC IPM), though a few (Mexican bean beetle, the mildew-eater) are not. Optional: 'Seven-spots and their...' The alligator larva is metamorphosis's key, here context only."
+    },
+    {
+     "claim": "Context: ants guard aphids and chase ladybugs away; spiders catch and eat ladybugs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinella_septempunctata",
+     "note": "Aphid-tending ants 'aggressively attack' the beetles; spiders 'capture and consume both adults and larvae'."
+    }
+   ]
+  },
+  "8a1c1913af": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: zebras on the open plains watch for lions",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plains_zebra",
+     "note": "The plains zebra 'is preyed upon primarily by lions'."
+    },
+    {
+     "claim": "Key: the Nile crocodile lies in wait when herds swim a river on the yearly migration",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2008/The-Beauty-in-the-Beast",
+     "note": "NWF: the crocodile bursts from a river 'to pull down a wildebeest or zebra'; migrating herds 'ford the crocodile-crowded Grumeti and Mara Rivers'. Grokipedia Nile_crocodile: adults take zebra (Equus quagga), lie motionless submerged. Grokipedia Mara_River: herds incl. zebras cross July-October; resident crocodiles ambush them."
+    },
+    {
+     "claim": "Wrong: the hippopotamus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hippopotamus",
+     "note": "Primarily herbivorous, mainly grasses grazed on land at night, 35-50 kg a day; not a hunter of zebras (rare carcass-eating is reported elsewhere, but it does not lie in wait to hunt)."
+    },
+    {
+     "claim": "Wrong: the Nile monitor; the African rock python",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/African_rock_python",
+     "note": "Rock python prefers small antelopes, jackals, hyraxes, hares, monkeys; largest recorded meal a 59 kg impala, far below a zebra. Nile monitor eats mostly crabs, snails, insects (Grokipedia Nile_monitor)."
+    },
+    {
+     "claim": "Context: crocodiles gather where herds cross, lie still and seize zebras and wildebeest as they swim; hippo dangerous, same rivers, grazes grass on land at night",
+     "result": "ok",
+     "source": "https://www.pbs.org/wnet/nature/wildebeest-cross-crocodile-infested-water/27841",
+     "note": "PBS: crocodiles 'move towards the herd's crossing points ... and wait', 'pick off one victim at a time'. Hippo facts per Grokipedia Hippopotamus (about 4,170 hippos along the Mara, Grokipedia Mara_River)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 uncertain. 3a5644bfe6 (grizzly moths): the distractor 'Beetles' is partly defensible, since NPS Glacier says ladybird beetles also congregate in alpine areas and grizzlies know of the gathering (and Yellowstone's NPS food list names ladybird beetles); swap it for 'Butterflies' or 'Dragonflies'. Optional polish: 0ba53c5c2f could name the Serengeti, since West African spotted hyenas live mainly by scavenging. No quotations, no scientific names, no changing numbers keyed. Cross-unit: bamboo (cats-dogs-and-bears), filter-feeding giants (top-predators-and-gentle-giants), the alligator-shaped larva (metamorphosis) and the crocodile's ambush (how-predators-hunt) appear only in wrong choices or contexts, never as keys."
+}
