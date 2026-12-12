@@ -109,3 +109,19 @@ any older not_here line in units.json.
 - Cooking keys rennet from a calf's fourth stomach, honeycomb tripe and haggis in a sheep's stomach: no animal question keys those.
 - Silk moth's lost flight is keyed in T3 tamed-animals-and-their-wild-ancestors; T5 inborn-behaviour must not key it.
 - Cooking keys the polar bear's vitamin-A liver (T4, T5) and krill as salmon's pink (T3); geography T5 keys the Sundarbans tiger in mangroves; science T4 keys orcas eating Aleutian sea otters. None of these is keyed here.
+- Cooking T4 keys the bluefin tuna's warm red muscle and the dense net of blood vessels that traps its heat. No animal unit keys the tuna's heat-trapping net: T4 surviving-extremes and T5 keeping-steady teach countercurrent exchange through another animal (a duck's or a wading bird's legs, a dolphin's flippers, a leatherback), never the tuna.
+- Cross-bank scan 2026-12-12 (whales, names, past):
+  - History T2 keys Aristotle's reason whales and dolphins are no fish (they breathe air and bear live young). whales-and-dolphins keys how they live and their two groups, never "why they are mammals, not fish".
+  - History T5 keys Aristotle on the male octopus mating with one special arm; history T3 keys Cuvier's argonaut arm. No unit keys the octopus's mating arm.
+  - Science T4 keys Neil Shubin choosing rock about 375 million years old, laid down as fish moved onto land (Tiktaalik). T4 from-water-to-land and T3 which-animals-lived-when never key how or where Shubin's team looked; Tiktaalik's own body (neck, wrist bones, fins) stays open.
+  - Geography T3 keys Roy Chapman Andrews finding a nest of dinosaur eggs in the Gobi in 1923. T4 dinosaurs-into-birds may key Oviraptor brooding (Norell's later find), never Andrews's nest.
+  - History T4 keys Jefferson hoping mammoths still roamed the unexplored West (against Buffon). T5 why-the-ice-age-giants-died never keys that.
+- Cross-bank scan of the T4 and T5 scopes (2026-12-12), more keys never to key here:
+  - Geography T4 keys the Fighting Dinosaurs (1971, Gobi): the Velociraptor's claw hooked into the Protoceratops's throat. T4 dinosaurs-into-birds and T5 the-vertebrate-story never key that find.
+  - History T3 keys that horses had lived in the Americas and died out there before Columbus brought them back. T4 whales-and-horses-from-fossils keys the horse's line (Eohippus's toes and size, the teeth for grass), never that horses died out in the Americas.
+  - History T2 keys Aesop's crow dropping pebbles into the pitcher. T5 testing-animal-minds may tell the rook and crow water-tube tests, but keys what they chose (bigger stones, sinking over floating, water over sand), never "dropped stones in".
+  - Geography T4 keys the Vasa coming up about 98 percent whole after 333 years in the Baltic (shipworms in its stem). T5 partners-inside never keys shipworms and the Baltic.
+- Saltwater crocodiles riding surface currents across open sea (Campbell 2010) was dropped from T3 top-predators; T4 great-journeys may key it.
+- Tiger camera traps: T3 top-predators keys that a tiger's left and right flanks are striped differently (so one tiger could be counted twice). T5 field-science must not key the tiger's two flanks.
+- Economics keys the red-cockaded woodpecker (T2, Lueck and Michael 2003), "shoot, shovel and shut up" (T1) and the Endangered Species Act's perverse incentives (T4). T5 back-from-the-edge and why-animals-go-extinct never key them. History T1 keys Leonardo's note to "describe the tongue of the woodpecker"; a woodpecker-tongue question must not key Leonardo.
+- Science T3 keys Kettlewell's peppered moths (bark-matching moths survived; Majerus's retest held). T4 colour-as-shield-and-signal and T4 genes-and-surroundings never key the peppered moth.

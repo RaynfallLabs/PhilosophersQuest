@@ -1,0 +1,393 @@
+{
+ "unit": "whales-and-dolphins",
+ "questions": {
+  "6034e80e7f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two blowholes side by side mark a baleen whale; toothed whales have one blowhole",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baleen_whale",
+     "note": "Grokipedia: 'paired external nares (double blowholes)'; Toothed_whale: 'a single blowhole'."
+    },
+    {
+     "claim": "Key: a baleen whale's mouth holds hundreds of baleen plates (no teeth in adults)",
+     "result": "ok",
+     "source": "https://oceantoday.noaa.gov/whaleanatomy/",
+     "note": "Even the gray whale, with the fewest, has about 130-180 plates a side (260-360 in all); other baleen whales have 200-400+ a side, so 'hundreds' holds for every species. Baleen is keratin (Wikipedia Baleen)."
+    },
+    {
+     "claim": "Wrong: rows of cone-shaped teeth (dolphins, orcas: toothed whales, one blowhole)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Toothed_whale",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: teeth in its lower jaw only (sperm whale, a toothed whale with one blowhole)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sperm_whale",
+     "note": "18-26 teeth a side in the lower jaw; rudimentary upper teeth 'rarely emerge', so 'lower jaw only' is a fair simplification in the context too."
+    },
+    {
+     "claim": "Wrong: one long spiralled tusk (narwhal, a toothed whale)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narwhal",
+     "note": ""
+    },
+    {
+     "claim": "Context: blue, humpback, gray are baleen whales; dolphins, orcas, sperm whale, narwhal are toothed whales with one blowhole",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baleen_whale",
+     "note": "Grokipedia Baleen_whale names all three; Toothed_whale lists Delphinidae (incl. Orcinus orca), Physeteridae, Monodontidae."
+    }
+   ]
+  },
+  "c358b1ccdd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the orca is the biggest member of the (oceanic) dolphin family",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orca",
+     "note": "Grokipedia and Wikipedia: 'the largest member of the oceanic dolphin family, Delphinidae'."
+    },
+    {
+     "claim": "A grown male can be 8 m long and weigh more than 6 tonnes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "Wikipedia: males typically 6-8 m, 'weigh in excess of 6 t'; Grokipedia: 5-8 m, 3 to over 6 tonnes."
+    },
+    {
+     "claim": "Sailors named it killer whale for the bigger whales they saw it hunt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "Wikipedia: 'because ancient sailors saw them hunt larger whales'."
+    },
+    {
+     "claim": "Wrong: biggest of the porpoises; smallest of the sperm whales; smallest of the baleen whales",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Toothed_whale",
+     "note": "Porpoises (Phocoenidae) and sperm whales (Physeteridae, Kogiidae) are other families; the orca has teeth, so is no baleen whale. None is defensible."
+    },
+    {
+     "claim": "Context: Spanish and Basque whalers called it the whale killer, and the name was later turned round",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "Grokipedia states it as fact, but Wikipedia gives it as 'one theory' (Basque sailors' 'asesina ballena'; the words 'may have been reversed' in translation), and no source cites an 18th-century document. Told as settled. Fix: 'Spanish and Basque whalers are said to have called it the whale killer, a name that may later have been turned round.'"
+    },
+    {
+     "claim": "Context: porpoises and sperm whales are other toothed-whale families; baleen whales have no teeth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Toothed_whale",
+     "note": ""
+    }
+   ]
+  },
+  "32ec307368": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: humpbacks blow a ring (net) of bubbles round the school from below, then rise through it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bubble-net_feeding",
+     "note": "Whales dive below the prey and exhale bubbles while spiralling upward; the rising curtain concentrates the fish; whales lunge up through the centre, mouths open. Wikipedia agrees."
+    },
+    {
+     "claim": "Southeast Alaska herring; groups of up to about 20",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bubble-net_feeding",
+     "note": "Wikipedia: 'Groups of up to twenty whales may participate'; Grokipedia names Pacific herring in Alaskan waters and Southeast Alaska surveys."
+    },
+    {
+     "claim": "Wrong: beat up a ring of mud with their tails (bottlenose dolphins, Florida)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mud_ring_feeding",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: chase them up onto a mud bank at low tide (strand feeding, bottlenose dolphins, South Carolina)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bottlenose_dolphin",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: whip their tails into them to stun the fish (orca carousel feeding off Norway)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carousel_feeding",
+     "note": "'The feeding orcas whip their tails into the ball to stun and kill several herring at a time.' Humpbacks' 'flick' and 'kick' feeding throw water or slap the surface, not strike the fish, and are not the group trick of the stem; no defensible overlap."
+    },
+    {
+     "claim": "Context: one whale spirals up blowing a curtain the herring will not swim through; fish crowd to the middle; whales surge up together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bubble-net_feeding",
+     "note": "Why the fish stay inside differs by source (barrier vs. acoustic wall), but 'will not swim through' is true under both."
+    },
+    {
+     "claim": "Context: young humpbacks learn the trick from others",
+     "result": "uncertain",
+     "source": "https://www.eurekalert.org/news-releases/1113180",
+     "note": "That bubble-netting is learned and spreads socially is supported (Wikipedia: 'learned rather than instinctual'; 2026 Proc. R. Soc. B, Kitimat BC: a 'culturally learned feeding behaviour'), but young whales learning it from others rests on anecdote (Jan Straley's observations), not a study. Fix: 'Humpbacks learn the trick from one another;'."
+    },
+    {
+     "claim": "Context: mud rings and mudbank chases are bottlenose dolphin tricks; orcas off Norway stun herring with their tails",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carousel_feeding",
+     "note": ""
+    }
+   ]
+  },
+  "0fa5a84423": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Resident orcas hunt salmon off the Pacific coast of Canada and the US",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/killer-whale",
+     "note": ""
+    },
+    {
+     "claim": "A male grows bigger than his mother; his dorsal fin about twice as tall as hers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "Male fin about 1.8 m, 'more than twice the size of the female's' (female about 0.9 m, Grokipedia)."
+    },
+    {
+     "claim": "Key: a grown resident male lives beside his mother in her family group",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "'resident whales of both sexes live with their mothers for their entire lives' (Wikipedia); Grokipedia: 'both male and female offspring remain with their mothers for life'."
+    },
+    {
+     "claim": "Wrong: alone, roaming; a band of young males; with females won in a fight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "None applies to resident males, who stay in the natal matriline and mate outside it."
+    },
+    {
+     "claim": "Context: a son fathers calves in other families but stays his mother's closest companion",
+     "result": "ok",
+     "source": "https://news-archive.exeter.ac.uk/2015/march/title_438490_en.html",
+     "note": "Sons follow their mothers more closely than daughters do; males mate outside their own group (Grokipedia: 'disperse reproductively but remain in natal pods'). 'her sons and daughters and their young' could be read as including sons' calves; the next clause makes it clear."
+    },
+    {
+     "claim": "Context: an older son is far more likely to die in the year after his mother dies",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2012/09/120913141415.htm",
+     "note": "Foster et al., Science 2012: for a male over 30, an almost 14-fold rise in risk of dying within the following year. No number keyed: safe."
+    },
+    {
+     "claim": "Context: young male sperm whales leave home and often end up roaming alone",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/sperm-whale",
+     "note": "Young males leave at 4-21 years, form bachelor pods; mature males live solitary lives (Wikipedia)."
+    }
+   ]
+  },
+  "b6debc836c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Lauren Brent's team; more than 750 hours of video of Southern Resident orcas travelling through salmon grounds off Washington State and British Columbia",
+     "result": "ok",
+     "source": "https://www.york.ac.uk/news-and-events/news/2015/research/killer-whale-menopause/",
+     "note": "Brent, Franks, Foster, Balcomb, Cant, Croft, Current Biology 2015. Press reports give 751 hours of video filmed 2001-2009 off BC and Washington (e.g. Globe and Mail, Science News), with the Center for Whale Research identifying the front whale and followers."
+    },
+    {
+     "claim": "Key: post-reproductive (old) females were likeliest to lead",
+     "result": "ok",
+     "source": "https://news-archive.exeter.ac.uk/2015/march/title_438490_en.html",
+     "note": "Post-reproductive females act as 'repositories of ecological knowledge', leading groups through salmon foraging grounds."
+    },
+    {
+     "claim": "Wrong: biggest grown males; young mothers with new calves; young females not yet breeding",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/killer-whales-follow-postmenopausal-leaders",
+     "note": "Males and reproductive-age females were less likely to lead than post-reproductive females."
+    },
+    {
+     "claim": "Context: females stop having calves in their 30s or 40s and can live decades more, as few animals do",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orca",
+     "note": "Wikipedia: females 'can often breed until age 40, followed by a rapid decrease in fertility'; orcas 'are among the few animals that undergo menopause' and live for decades after."
+    },
+    {
+     "claim": "Context: old females led most in years when salmon were scarce; grown sons followed their mothers closely; the team thinks their knowledge helps the family find food",
+     "result": "ok",
+     "source": "https://news-archive.exeter.ac.uk/2015/march/title_438490_en.html",
+     "note": "'especially prominent in difficult years when there are fewer salmon'; 'males follow their mothers more closely than daughters'. Interpretation is attributed ('the team thinks')."
+    }
+   ]
+  },
+  "10c3da4676": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "A mother dives for squid, often about 45 minutes",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/sperm-whale",
+     "note": "NOAA: dives 'can last for 45 minutes'; Grokipedia: foraging dives 'averaging 45 minutes'. (Wikipedia gives a typical 35 minutes; 'about 45' stands.)"
+    },
+    {
+     "claim": "A young calf cannot dive that deep and stays near the surface",
+     "result": "ok",
+     "source": "https://old.xray-mag.com/node/4666",
+     "note": "Dalhousie study: calves cannot make these dives and remain at the surface; Whitehead 1996."
+    },
+    {
+     "claim": "Key: other whales of its group stay with it (babysitting)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sperm_whale",
+     "note": "Group members 'babysit them while mothers make long deep dives to feed'; Whitehead 1996, Gero et al. 2009."
+    },
+    {
+     "claim": "Wrong: its father stays beside it",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/sperm-whale",
+     "note": "Grown males live apart from the female units."
+    },
+    {
+     "claim": "Wrong: it waits alone at the surface",
+     "result": "ok",
+     "source": "https://link.springer.com/doi/10.1007/s002650050238",
+     "note": "Whitehead 1996: first-year calves seen alone less often than larger whales; the stem's 'usually' keeps this wrong."
+    },
+    {
+     "claim": "Wrong: left in a quiet bay near the shore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sperm_whale",
+     "note": ""
+    },
+    {
+     "claim": "Context: female units with young; others keep the calf company; some nurse calves not their own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sperm_whale",
+     "note": "Wikipedia: 'Calves may be allowed to suckle from females other than their mothers'; Grokipedia: 'non-mothers nurse and guard calves'."
+    },
+    {
+     "claim": "Context: fathers play no part; grown males leave and live apart",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/sperm-whale",
+     "note": ""
+    },
+    {
+     "claim": "Context: sperm whales keep to deep ocean water far from shore",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sperm_whale",
+     "note": "Overstated as a rule: Wikipedia says they are 'usually found in deep, off-shore waters, but may be seen closer to shore' where the shelf drops steeply (Dominica, where Gero studied the babysitting, and Kaikoura), and males 'enter surprisingly shallow bays to rest'. Fix: 'sperm whales keep to deep water, usually far from shore.'"
+    }
+   ]
+  },
+  "2fb445c545": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Every bottlenose dolphin has its own signature whistle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Signature_whistle",
+     "note": "'Each dolphin has a distinct signature whistle'; Grokipedia: contour shapes 'unique to individuals'."
+    },
+    {
+     "claim": "Stephanie King and Vincent Janik, wild dolphins off the east coast of Scotland, computer-made whistles played back",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3740840/",
+     "note": "PNAS 2013; Moray Firth and St Andrews Bay; synthetic copies of signature whistles."
+    },
+    {
+     "claim": "Key: a copy of its own whistle drew the call-backs",
+     "result": "ok",
+     "source": "https://news.st-andrews.ac.uk/archive/dolphins-respond-to-individual-names/",
+     "note": "'Each dolphin only reacted when hearing the computer version of its own signature whistle'. Same-type replies in 8 of 12 copy playbacks."
+    },
+    {
+     "claim": "Wrong: a familiar dolphin's whistle; an unknown dolphin's whistle; any whistle alike",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3740840/",
+     "note": "Familiar controls drew replies in 2 of 12, unfamiliar in 0 of 10: none is defensible as 'most often'."
+    },
+    {
+     "claim": "Context: called back within seconds with the same whistle; familiar and stranger whistles almost never drew a reply; works like a name",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3740840/",
+     "note": "First same-type reply on average 3.8 s after playback; 'usually' fits 8 of 12; the authors conclude the whistles are used as labels to address companions."
+    },
+    {
+     "claim": "Context: a calf invents its own whistle in its first months; dolphins copy a companion's whistle to call that one dolphin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Signature_whistle",
+     "note": "Learned, shaped by vocal learning, 'usually fully develops within the first year' (Wikipedia); 'during the first few months of life' (Science News). Wikipedia: dolphins 'repeat another dolphin's signature whistle back in order to address that particular dolphin' (rare, mostly between close companions)."
+    }
+   ]
+  },
+  "b0177c4dbd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the narwhal's spike is a tooth grown out through the upper lip",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narwhal",
+     "note": "'a canine tooth that projects from the left side of the upper jaw', erupting from the lip at 2-3 years; Grokipedia agrees."
+    },
+    {
+     "claim": "About 3 m long, spiralled, most females never grow one, Arctic sea ice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narwhal",
+     "note": "1.5-3 m; left-handed helix; 'Females rarely grow tusks'; winters in dense pack ice (Grokipedia)."
+    },
+    {
+     "claim": "Wrong: a horn; upper jaw stretched into a sword; a rod of bone from the skull",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Narwhal",
+     "note": "It is a tooth (dentine), not horn, jaw or bone."
+    },
+    {
+     "claim": "Context: left upper canine, twists to the left; a few males grow two; other teeth hidden in the jaw",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narwhal",
+     "note": "'Some males may grow two tusks'; only 'small vestigial teeth' in the upper jaw (Grokipedia: 'vestigial, unerupted teeth')."
+    },
+    {
+     "claim": "Context: a swordfish's sword really is its upper jaw",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Swordfish",
+     "note": "'the elongated upper jaw, forming a rigid, sword-like rostrum'; billfishes' upper jaw is elongated into the bill."
+    }
+   ]
+  },
+  "3fcc302529": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a beluga can nod and turn its head because its neck bones are not fused",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/beluga-whale",
+     "note": "NOAA: 'Unlike other dolphins and whales, their neck vertebrae are not fused, allowing belugas to nod and move their heads from side to side.' Grokipedia and Wikipedia agree."
+    },
+    {
+     "claim": "Wrong: more neck bones; fewer neck bones; neck bones of soft cartilage",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beluga_whale",
+     "note": "The beluga has seven separate cervical vertebrae, like nearly all mammals; they are bone."
+    },
+    {
+     "claim": "Most whales and dolphins cannot do this; in most whales the neck bones are short and joined into a stiff block",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Toothed_whale",
+     "note": "Grokipedia: cervical vertebrae 'shortened and often fused', a relatively inflexible neck; Wikipedia Narwhal: 'fused as in most whales'. Rorquals and river dolphins also have free neck bones, so 'most' (not 'all') is the right word; 'stiff block' is a fair grade-7 picture."
+    },
+    {
+     "claim": "Context: whales have seven neck bones like a giraffe and nearly every other mammal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+     "note": "Exceptions are only manatees and sloths."
+    },
+    {
+     "claim": "Context: the narwhal is the only other member of the beluga's family and has an unfused neck too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narwhal",
+     "note": "Monodontidae has two living species; narwhal neck vertebrae are 'jointed, instead of being fused as in most whales'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions checked on the web (Grokipedia first, then Wikipedia, NOAA, university releases and the King and Janik PNAS paper). No key or wrong choice fails; the three uncertain verdicts are context sentences only: the whale-killer name reversal told as settled (one theory), 'young' humpbacks learning the bubble net (social learning is supported, the young part is anecdote), and sperm whales 'far from shore' (usually). No overlap found with the other animal units' keys or with the science, history, geography, cooking and theology banks."
+}

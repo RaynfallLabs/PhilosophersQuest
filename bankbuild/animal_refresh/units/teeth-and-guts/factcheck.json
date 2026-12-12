@@ -1,0 +1,315 @@
+{
+ "unit": "teeth-and-guts",
+ "questions": {
+  "e2447bd4db": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an African elephant's tusks are front teeth (second upper incisors) grown long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tusk",
+     "note": "Grokipedia: 'elongated upper incisors that grow continuously'; Wikipedia Elephant: 'modified second incisors in the upper jaw'."
+    },
+    {
+     "claim": "They keep growing all its life, about 17 cm a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "'keep growing at about 17 cm (7 in) a year'; Grokipedia gives the same rate."
+    },
+    {
+     "claim": "Wrong choice: canine teeth like a walrus's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tusk",
+     "note": "Walrus tusks are 'elongated upper canine teeth'; the elephant's are incisors."
+    },
+    {
+     "claim": "Wrong choices: horns like a rhino's; bones like a deer's antlers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tusk",
+     "note": "Tusks are teeth (mostly dentine). Rhino horn is keratin, antlers are bone."
+    },
+    {
+     "claim": "Context: second upper incisors, mostly dentine (ivory); walrus, warthog and narwhal tusks are canines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tusk",
+     "note": "About 95% dentine, enamel only on the tip; walrus upper canines; narwhal 'a single elongated left canine tusk'; warthog 'upper canine tusks'."
+    }
+   ]
+  },
+  "526d894d36": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Usually one huge cheek tooth at work on each side of each jaw",
+     "result": "ok",
+     "source": "https://www.krugerpark.co.za/krugerpark-times-3-16-elephant-teeth-23461.html",
+     "note": "'both upper and lower jaws usually have one molar tooth in place on each side, and possibly part of another'. Some sources say one or two; 'usually' covers it."
+    },
+    {
+     "claim": "Key: a new tooth moves forward from the back of the jaw",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elephant",
+     "note": "'worn teeth migrate forward and are succeeded by new ones emerging from the rear of the jaw'; Wikipedia: 'not replaced by new ones emerging from the jaws vertically'."
+    },
+    {
+     "claim": "Wrong choices: pushes up from beneath; keeps growing like a beaver's; a new one every few months for life",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "Replacement is horizontal, limited to six sets; elephant molars are not ever-growing."
+    },
+    {
+     "claim": "Context: six sets, the last in its thirties or early forties; when worn smooth it can no longer chew",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "Grokipedia: cheek teeth replaced 'six times'; Wikipedia: last replacement in the early 40s and 'The final (usually sixth) set must last the elephant the rest of its life'; Kruger Park puts the last set at about 30 and says the old elephant can no longer chew plants."
+    },
+    {
+     "claim": "Context: most mammals, people among them, replace teeth vertically",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "'Unlike most mammals, teeth are not replaced by new ones emerging from the jaws vertically.'"
+    }
+   ]
+  },
+  "285ed87c61": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The sheepshead, a fish of the Atlantic coast of the Americas, feeds around rocks, jetties and pilings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Archosargus_probatocephalus",
+     "note": "Nova Scotia to Rio Grande do Sul, Brazil (Florida Museum: Nova Scotia through the Gulf of Mexico); 'oyster reefs, pilings, jetties, rocky shores'."
+    },
+    {
+     "claim": "Teeth like a person's: broad flat front teeth, rows of rounded back teeth",
+     "result": "ok",
+     "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/archosargus-probatocephalus/",
+     "note": "'well-defined incisors, molars, and grinders'; molars in 'three rows in the upper jaw and two rows in the lower jaw'. Grokipedia: back teeth 'closely resemble human molars'."
+    },
+    {
+     "claim": "Key: back teeth crush the shells of crabs and oysters",
+     "result": "ok",
+     "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/archosargus-probatocephalus/",
+     "note": "Teeth 'crush heavily armored and shelled prey'; prey include 'blue crab, oysters, clams'."
+    },
+    {
+     "claim": "Wrong choices: slicing flesh from bigger fish; straining plankton; gripping squid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Archosargus_probatocephalus",
+     "note": "Adults 'primarily feed on hard-shelled prey'; small fish are minor and are not sliced from bigger fish; no source has it filter-feeding or chasing squid."
+    },
+    {
+     "claim": "Context: front teeth pry barnacles off rocks and pilings; eats some small fish and plants; shelled animals its mainstay",
+     "result": "ok",
+     "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/archosargus-probatocephalus/",
+     "note": "Teeth 'scrape barnacles from rocks and pilings'; 'occasional plant material' (Grokipedia: up to 40% plant matter in some adults, still 'primarily' hard-shelled prey)."
+    }
+   ]
+  },
+  "b09a59d470": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Spallanzani (Italian, 1700s) fixed twelve steel needles in a lead ball, points out, wrapped in paper; a turkey swallowed it and kept it a day and a half",
+     "result": "ok",
+     "source": "https://archive.org/stream/dissertationsrel01spal/dissertationsrel01spal_djvu.txt",
+     "note": "Dissertation I, section XVIII: 'Twelve strong needles were firmly fixed in a ball of lead', points about a quarter inch out, 'covered with a case of paper'; kept a day and a half. His turkey 'stomach' is the muscular gizzard."
+    },
+    {
+     "claim": "Key: their points had been snapped off",
+     "result": "ok",
+     "source": "https://archive.org/stream/dissertationsrel01spal/dissertationsrel01spal_djvu.txt",
+     "note": "The points broke off close to the ball's surface; two points were found among the food, the rest presumed passed."
+    },
+    {
+     "claim": "Wrong choices: stabbed through the gizzard; still sharp; dissolved by stomach juices",
+     "result": "ok",
+     "source": "https://archive.org/stream/dissertationsrel01spal/dissertationsrel01spal_djvu.txt",
+     "note": "The stomach was not wounded; the points were broken, not dissolved."
+    },
+    {
+     "claim": "Context: hens and capons ground hollow glass balls to small fragments in about three hours",
+     "result": "ok",
+     "source": "https://archive.org/stream/dissertationsrel01spal/dissertationsrel01spal_djvu.txt",
+     "note": "Section XII: thick blown-glass spherules usually reduced to small fragments after about three hours in a hen's or capon's stomach."
+    },
+    {
+     "claim": "Context: birds have no teeth; gizzard's muscular walls grind food with grit; an ostrich carries pebbles in its gizzard",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_ostrich",
+     "note": "'Lacking teeth, they swallow pebbles that act as gastroliths to grind food in the gizzard.'"
+    }
+   ]
+  },
+  "0856e30db5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: ruminants bring food back as cud; microbes in the first chamber (rumen) of a four-chambered stomach break down plants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruminant",
+     "note": "Rumen, reticulum, omasum, abomasum; microbes ferment cellulose in the rumen."
+    },
+    {
+     "claim": "Key: the giraffe is a ruminant",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giraffe",
+     "note": "'a classic ruminant apparatus, comprising a four-chambered stomach'; Wikipedia: the giraffe passes 'the half-digested cud up the neck and back into the mouth to chew again'."
+    },
+    {
+     "claim": "Wrong choices: zebra, elephant, rhinoceros are not ruminants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hindgut_fermentation",
+     "note": "Equids, rhinoceroses and elephants are hindgut fermenters (caecum and colon)."
+    },
+    {
+     "claim": "Context: the giraffe family's closest kin are the deer",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Giraffe",
+     "note": "Sources disagree, and the newest genome work says otherwise. Grokipedia makes Giraffidae sister to the deer, but Wikipedia (citing the 2019 genome study of 44 ruminant species, Chen et al., Science) says 'Giraffidae are a sister taxon to Antilocapridae' (the pronghorn), and other molecular studies group the pronghorn with giraffe and okapi outside the deer-bovid split. Fix: cut the clause, or say 'it belongs to the same big group of cud-chewers as deer and cattle'."
+    },
+    {
+     "claim": "Context: zebras, elephants and rhinos digest with microbes in the caecum and colon, after the stomach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hindgut_fermentation",
+     "note": "'the enlarged cecum and colon'."
+    }
+   ]
+  },
+  "cf44adb1b7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Near Naples, Florida, biologists watched a Burmese python about 4.5 m long swallow a white-tailed deer about two-thirds its weight",
+     "result": "ok",
+     "source": "https://abc7.com/post/florida-biologists-prove-invasive-burmese-pythons-are-swallowing-deer-alligators/15484314/",
+     "note": "Conservancy of Southwest Florida, December 2022: a nearly 15-foot (about 4.5 m), 115-lb female; a 77-lb adult white-tailed deer (77/115 = 0.67); they arrived halfway and watched her finish in about 30 minutes."
+    },
+    {
+     "claim": "Key: the two halves of the lower jaw spread apart",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
+     "note": "'The lower jaw is made up of two parts that are joined by a ligament.'"
+    },
+    {
+     "claim": "Wrong choice: pulls its lower jaw out of joint",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
+     "note": "'Snakes that eat very large prey don't unhinge or dislocate their jaws'. (Grokipedia's Snake page still repeats 'unhinging'; the NHM researcher is followed.)"
+    },
+    {
+     "claim": "Wrong choices: jaws of cartilage like a shark's; no bone, only muscle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snake",
+     "note": "Snake jaws are bone, joined by an elastic ligament at the chin and by the quadrate to the skull."
+    },
+    {
+     "claim": "Context: lower jaw is two separate bones joined at the chin by a stretchy ligament; each half meets the skull at another movable joint; the unhinging myth",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
+     "note": "'The back of each of these parts is attached to the top of the skull via another mobile joint.' Nit: each half is itself several fused or jointed bones (dentary, compound bone), so 'two separate halves' is more exact than 'two separate bones'; harmless at grade 7."
+    }
+   ]
+  },
+  "a1933e1187": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The hoatzin is pheasant-sized, lives in swampy forests of the Amazon and Orinoco, eats mostly leaves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hoatzin",
+     "note": "'pheasant-sized, with a total length of 65 cm'; 'swamps, riparian forests, and mangroves of the Amazon and Orinoco Basins'; 82% leaves in one Venezuelan study."
+    },
+    {
+     "claim": "Bacteria break leaves down in its huge crop before the acid-digesting stomach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hoatzin",
+     "note": "Foregut fermentation in 'an enlarged crop and distal esophagus', then the proventriculus (glandular, acid stomach) and gizzard."
+    },
+    {
+     "claim": "Key: a cow digests in much the same way",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hoatzin",
+     "note": "'mirrors foregut fermentation in ruminant mammals'; Wikipedia: 'much like cattle and other ruminants do'."
+    },
+    {
+     "claim": "Wrong choices: rabbit, koala, ostrich ferment in the hindgut",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hindgut_fermentation",
+     "note": "Rabbits and koalas named as hindgut fermenters; the ostrich ferments in its paired caeca and long colon, two-thirds of its gut (South African Journal of Animal Science papers, https://ajol.info/index.php/sajas/article/view/138419/127988)."
+    },
+    {
+     "claim": "Context: unique among birds; crop crowds the flight muscles; manure smell partly from fermentation; called the stinkbird",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hoatzin",
+     "note": "'unique among birds'; crop can 'displace the flight muscles and keel of the sternum'; odour from leaf compounds and bacterial fermentation ('help give it' is right); 'stinkbird'."
+    }
+   ]
+  },
+  "bdce320afe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A giant panda in mountain forests of central China eats bamboo 10-16 hours a day, up to about 38 kg, crushing it with big flat molars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_panda",
+     "note": "'10-16 hours per day'; '12-38 kg of fresh bamboo daily'; molars 'enlarged, wider, and flatter'. Smithsonian: 10 to 16 hours; 'large molar teeth and strong jaw muscles for crushing tough bamboo'; it gives 70-100 lb (32-45 kg) a day, so 'up to about 38 kg' is on the low side of its range but matches Grokipedia."
+    },
+    {
+     "claim": "Key: its gut, like a meat-eater's, gets little from bamboo",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/giant-panda",
+     "note": "'more similar to that of a carnivore than an herbivore'; Grokipedia: short tract 'lacking specialized microbial fermentation chambers', absorbing about 17-20% of dry matter."
+    },
+    {
+     "claim": "Wrong choice: fattening up to sleep through the winter",
+     "result": "ok",
+     "source": "https://sciencedaily.com/releases/2015/07/150709144856.htm",
+     "note": "Pandas do not hibernate or enter torpor."
+    },
+    {
+     "claim": "Wrong choices: a four-chambered stomach; roams far, burning energy fast",
+     "result": "ok",
+     "source": "https://sciencedaily.com/releases/2015/07/150709144856.htm",
+     "note": "No ruminant stomach; Nie et al. 2015: daily energy use about 38% of that expected for its size, and GPS showed pandas much less active than other bears. A later study disputes how low, not the direction."
+    },
+    {
+     "claim": "Context: digests only about a sixth of the bamboo it eats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_panda",
+     "note": "17-20% of dry matter; 'about a sixth' fits the low end (17%)."
+    }
+   ]
+  },
+  "95b3cd679f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two kinds of droppings: hard dry ones left behind, soft moist ones taken from the anus and swallowed, usually while resting in the burrow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cecotrope",
+     "note": "Taken 'directly from the anus' and 'swallowed whole without mastication', mostly during the day 'when they are in burrows'. Wikipedia Rabbit: 'usually consumed during periods of rest in underground burrows'. (True of the burrowing European rabbit; cottontails rest in forms, a nit the stem's 'wild rabbit' glosses over.)"
+    },
+    {
+     "claim": "Key: to digest that food a second time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rabbit",
+     "note": "Fermented in the caecum and expelled as cecotropes, 'which are reingested'; Grokipedia: a second pass at nutrients made too late in the gut to be absorbed."
+    },
+    {
+     "claim": "Wrong choices: to wear down its teeth; to hide its scent; because it is short of food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cecotrope",
+     "note": "Swallowed unchewed, so no tooth wear; normal, healthy behaviour, not hunger; no source links it to hiding scent."
+    },
+    {
+     "claim": "Context: cecotropes from the caecum, where microbes break down plants; second pass at microbial protein and B vitamins; normal and healthy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cecotrope",
+     "note": "Microbial protein and B vitamins (niacin, riboflavin, B12...); cecotrophy 'biologically crucial for the survival and health' of these animals."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error: 0856e30db5 (the giraffe as a ruminant), in its context only. 'Its family's closest kin are the deer' is Grokipedia's line, but the 2019 genome study of 44 ruminants (Chen et al., Science), as Wikipedia reports it, makes the pronghorn the giraffe family's sister group. Cut or soften the clause; the key and choices are sound. Small nits noted under the python (jaw 'two separate bones') and rabbit (burrows) questions; neither needs a change."
+}

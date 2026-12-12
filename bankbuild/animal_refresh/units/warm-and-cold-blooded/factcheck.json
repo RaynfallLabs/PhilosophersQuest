@@ -1,0 +1,441 @@
+{
+ "unit": "warm-and-cold-blooded",
+ "questions": {
+  "61a47bfd3c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Green iguanas are native to Central and South America (and southern Mexico) and live wild in south Florida",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_iguana",
+     "note": "Grokipedia: southern Mexico through Central America to northern South America; first wild ones reported in Miami in 1966. ADW: introduced into southern Florida."
+    },
+    {
+     "claim": "They spend much of the day resting high in the trees",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Iguana_iguana/",
+     "note": "ADW: 'arboreal lizards that live high in the tree canopy'; resting takes over 90% of their time."
+    },
+    {
+     "claim": "Like all reptiles, they are ectotherms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ectotherm",
+     "note": "True in the school sense (reptiles other than birds). Small wrinkle: this same unit shows a leatherback and a brooding python making real heat; 'Like other lizards, they are ectotherms' would avoid the clash. Not an error."
+    },
+    {
+     "claim": "KEY: a cold snap near 5 C makes many lose their grip and fall from the trees",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/frozen-iguanas-falling-florida-freeze",
+     "note": "Cold stuns seen below about 10 C (50 F) (Claunch, NatGeo); Grokipedia: mid-40s F (4-7 C) cold-stunning, loss of muscle control, falls from trees. FWC: near-freezing temperatures cause torpor and loss of muscle control."
+    },
+    {
+     "claim": "Wrong: they shiver hard to keep warm",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/frozen-iguanas-falling-florida-freeze",
+     "note": "Iguanas depend on their surroundings 'rather than creating their own heat like mammals'; no shivering is reported for iguanas."
+    },
+    {
+     "claim": "Wrong: they fluff up their scales to trap warm air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_iguana",
+     "note": "Scales cannot be fluffed like feathers; no source reports it."
+    },
+    {
+     "claim": "Wrong: they burn extra food to keep warm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_iguana",
+     "note": "Ectothermic, 'reliant on external heat sources'; cold slows their metabolism instead."
+    },
+    {
+     "claim": "Context: cold stiffens the iguana; most move again once the day warms them",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/frozen-iguanas-falling-florida-freeze",
+     "note": "NatGeo and FWC: they usually recover within hours as sunlight warms them; prolonged cold below about 7 C can kill (Grokipedia). 'Most' matches the usual case."
+    },
+    {
+     "claim": "Context: an ectotherm cannot make its own heat as a mammal does",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ectotherm",
+     "note": "Fine for the iguana; as a general rule it sits a little awkwardly beside this unit's bumblebee and python. Optional: 'an iguana cannot make its own heat as a mammal does'."
+    },
+    {
+     "claim": "Context: basking, an iguana runs at about 35 to 38 C, as warm as a person",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_iguana",
+     "note": "Grokipedia: 'optimal body temperatures of around 35-38 C' by basking. Field telemetry on Curacao (van Marken Lichtenbelt et al., Ecology 1993, https://zendy.io/title/10.2307/1939965 via search) found midday body temperatures of about 33 to 37 C. 'As warm as a person' holds; 'about 33 to 37 C' or 'about 35 C' would match the field data more closely."
+    }
+   ]
+  },
+  "0518a9b1f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Etruscan shrew weighs about 2 grams and is one of the smallest mammals alive",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Etruscan_shrew",
+     "note": "About 1.8 g on average; 'the smallest known extant mammal by mass' (the bumblebee bat is smaller by length). Grokipedia: 1.2-2.7 g."
+    },
+    {
+     "claim": "It hunts insects and their larvae, mostly at night",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Etruscan_shrew",
+     "note": "Wikipedia: 'feeds mostly on various invertebrates, including insects, larvae and earthworms'; 'more active during the night'. Grokipedia: 'primarily nocturnal'."
+    },
+    {
+     "claim": "Like every mammal, it is an endotherm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Endotherm",
+     "note": "Mammals are endotherms (some, the shrew included, drop into torpor at times, which the unit leaves to another unit)."
+    },
+    {
+     "claim": "KEY: it eats more than its own weight in a day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Etruscan_shrew",
+     "note": "Wikipedia: 'must eat 1.5-2.0 times its body weight in food per day'; Grokipedia gives 1.5-2 times (and elsewhere 'up to six times'). Every figure is above its own weight."
+    },
+    {
+     "claim": "Wrong: about half / a quarter / a tenth of its weight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Etruscan_shrew",
+     "note": "All below the 1.5-2 times in every source."
+    },
+    {
+     "claim": "Context: meals an hour or two apart; dies within hours without food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Etruscan_shrew",
+     "note": "Grokipedia: 'frequent meals every 1-2 hours'; death 'within hours if deprived of food'. Wikipedia: starves after four hours without food."
+    },
+    {
+     "claim": "Context: much skin for its bulk, loses heat fast; heart about 1,500 beats a minute",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Etruscan_shrew",
+     "note": "Wikipedia: up to 1,511 beats/min (25 a second). Grokipedia: 'high surface-to-volume ratio leads to rapid heat loss'."
+    }
+   ]
+  },
+  "5307fbf2f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Flight muscles must reach at least 30 C before a bumblebee can fly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bumblebee",
+     "note": "Wikipedia: 'needs to be at least 30 C before flight can take place'. Grokipedia gives 35 C for sustained flight, which still makes 'at least 30 C' true; a 2023 paper (via search) says about 30 C."
+    },
+    {
+     "claim": "At an air temperature of 13 C, warming takes about five minutes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bumblebee",
+     "note": "Wikipedia: 'about five minutes ... at an air temperature of 13 C'."
+    },
+    {
+     "claim": "KEY: it shivers its flight muscles, wings held still",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bumblebee",
+     "note": "Grokipedia: 'shivering of asynchronous flight muscles that contract without wing movement to generate heat'. Heinrich and Kammer 1973 (J Exp Biol 58): during warm-up the wings do not move and the fibrillar muscles' task is heat production."
+    },
+    {
+     "claim": "Wrong: it beats its wings fast while gripping the flower",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insect_thermoregulation",
+     "note": "Warm-up muscles contract simultaneously 'to produce no wing movement'; wing-whirring warm-up is a moth habit, not a bumblebee's."
+    },
+    {
+     "claim": "Wrong: it rubs its legs against its furry body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bumblebee",
+     "note": "No source gives friction warming; the heat comes from the flight muscles."
+    },
+    {
+     "claim": "Wrong: it hides deep in the flower's petals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bumblebee",
+     "note": "Shelter keeps heat but does not raise the thorax to 30 C; the stem's five-minute warm-up at 13 C is the shivering figure."
+    },
+    {
+     "claim": "Context: muscles work against each other without moving the wings, energy turns to heat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insect_thermoregulation",
+     "note": "Wikipedia: during warm-up the flight muscles 'are contracted simultaneously ... to produce no wing movement'. Kammer 1970 (hawkmoths) via search: synchronous contractions of muscles that are antagonists in flight."
+    },
+    {
+     "claim": "Context: insects are ectotherms, but this lets a bumblebee fly on mornings too cold for most bees",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bumblebee",
+     "note": "Grokipedia: warm-up allows 'foraging in cooler environments than most bees'."
+    }
+   ]
+  },
+  "5ab7eff801": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A female Burmese python coils round her eggs and stays until they hatch",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Burmese_python",
+     "note": "Wikipedia: 'They remain with the eggs until they hatch, wrapping around them and twitching their muscles'."
+    },
+    {
+     "claim": "Victor Hutchison and colleagues measured a brooding captive female keeping the eggs several degrees warmer than the air",
+     "result": "ok",
+     "source": "https://eaglehill.us/SENAonline/articles/SENA-9-2/24-Cherkiss.shtml",
+     "note": "Hutchison, Dowling and Vinegar, Science 151:694-696 (1966), on Python molurus bivittatus (today's Burmese python, Python bivittatus; split from the Indian python in 2009). Cherkiss et al. 2020: captive nests 32-34 C, 'up to 7.3 C warmer than ambient air temperature'."
+    },
+    {
+     "claim": "KEY: twitches of the muscles along her coils",
+     "result": "ok",
+     "source": "https://scilit.net/publications/95d9f95284b7f2c1cbdbffe1d989ffec",
+     "note": "1966 abstract (via search): body temperature and gas exchange showed she 'can regulate its body temperature by physiological means' while brooding; Cherkiss et al.: 'shivering thermogenesis'. Wikipedia: twitching raises the temperature by several degrees."
+    },
+    {
+     "claim": "Wrong: leaves rotting in the nest; warm breath; sunshine stored before laying",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Burmese_python",
+     "note": "The captive female's heat came with a rise in her own oxygen use; none of these is the source in any account."
+    },
+    {
+     "claim": "Context: a wild female filmed in Florida twitched about 16 times a minute",
+     "result": "ok",
+     "source": "https://eaglehill.us/SENAonline/articles/SENA-9-2/24-Cherkiss.shtml",
+     "note": "Mean 16 contractions a minute (10.5-20) from 11 minutes of video, near Everglades National Park; the first such record in the wild."
+    },
+    {
+     "claim": "Context: once the young hatch, she leaves them to fend for themselves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Burmese_python",
+     "note": "Wikipedia: 'no further maternal care is given'."
+    }
+   ]
+  },
+  "3697ad7097": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Leatherbacks swim as far north as the waters off Canada and Norway to feed on jellyfish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leatherback_sea_turtle",
+     "note": "Grokipedia: records 'northward to Alaska, Canada, and Norway'; eats mainly jellyfish and salps. Wikipedia: feed in the Gulf of Saint Lawrence; as far north as Norway."
+    },
+    {
+     "claim": "One leatherback taken from water of about 7.5 C had a body about 18 C warmer than the sea",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/1972Sci...177..791F/abstract",
+     "note": "Frair, Ackman and Mrosovsky, Science 177:791 (1972): deep body temperature 18 C above the water; later reviews give 25.5 C in 7.5 C water (a 417 kg animal)."
+    },
+    {
+     "claim": "KEY: muscle heat, held in by its huge, fat-wrapped body",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+     "note": "Wikipedia: 'This constant swimming creates muscle-derived heat'; brown adipose tissue. Grokipedia: gigantothermy, 'a thick lipid layer'. Paladino, O'Connor and Spotila (Nature 1990, https://www.doi.org/10.1038/344858A0): large body size, peripheral insulation and circulatory control (gigantothermy)."
+    },
+    {
+     "claim": "Wrong: antifreeze in its blood",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leatherback_sea_turtle",
+     "note": "No source gives antifreeze for leatherbacks (that is an Antarctic fish's trick); it keeps warm, not merely unfrozen."
+    },
+    {
+     "claim": "Wrong: warm water held against its skin, like a wetsuit",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+     "note": "Not in any account; the warmth is its own muscle heat."
+    },
+    {
+     "claim": "Wrong: warmth stored up in the tropics before it left",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/1972Sci...177..791F/abstract",
+     "note": "The 1972 cooling rate (about 0.001 C per minute per degree of difference) means stored heat would fade within a day or two, not last a summer in cold seas."
+    },
+    {
+     "claim": "Context: muscle heat, size and fat hold the heat in; a huge body has little skin for its bulk, so it cools slowly",
+     "result": "ok",
+     "source": "https://deepseanews.com/2009/04/gigantothermy-size-matters/",
+     "note": "Matches Paladino et al. 1990 as summarised (low steady metabolism, large mass, thick peripheral fat)."
+    },
+    {
+     "claim": "Context: young leatherbacks under a metre long are found ONLY in seas warmer than about 26 C",
+     "result": "uncertain",
+     "source": "https://bmis-bycatch.org/zotero_item/21236",
+     "note": "Eckert (MEPS 2002) found turtles under 100 cm carapace only in water warmer than 26 C (NOAA repeats it), but those data were largely strandings. Lopez-Mendilaharsu et al. (MEPS 621:199, 2019) found juveniles up to 100 cm in 'tropical and subtropical waters in the Atlantic', with only those under 80 cm kept to the equatorial belt; subtropical South Atlantic water is often below 26 C. Fix: 'Young leatherbacks keep to warm seas; only the grown giants swim into icy water.'"
+    }
+   ]
+  },
+  "b35906acff": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Dominic McCafferty's team photographed emperor penguins with a heat-sensing camera at their breeding colony in Antarctica, in midwinter, under a clear sky",
+     "result": "ok",
+     "source": "https://eprints.gla.ac.uk/76232",
+     "note": "McCafferty, Gilbert, Thierry, Currie, Le Maho and Ancel, Biology Letters 9(3), 2013: thermal imaging at the Pointe Geologie colony (Terre Adelie) in June 2008 (midwinter); Royal Society release: images in clear sky conditions."
+    },
+    {
+     "claim": "KEY: the outside of the feather coat was colder than the air around it",
+     "result": "ok",
+     "source": "https://royalsociety.org/news/2013/cool-penguins",
+     "note": "'most outer surfaces of the body were colder than surrounding sub-zero air owing to radiative cooling' (abstract)."
+    },
+    {
+     "claim": "Wrong: warmer than the air / just as cold as the air / nearly as warm as the body",
+     "result": "ok",
+     "source": "https://www.gla.ac.uk/news/archiveofnews/2013/march/headline_269875_en.html",
+     "note": "Plumage averaged about 4 C colder than the air, so all three are wrong."
+    },
+    {
+     "claim": "Context: body feathers on average about 4 C colder than the air, because they gave off heat to a clear sky far colder still",
+     "result": "ok",
+     "source": "https://www.gla.ac.uk/news/archiveofnews/2013/march/headline_269875_en.html",
+     "note": "'on average, four degrees Celsius colder than surrounding air'; sky 'may be more than 20 degrees colder than the surrounding air'. Paper (via search): dorsal and ventral surfaces 4-4.8 C below air."
+    },
+    {
+     "claim": "Context: only the eyes, beaks and feet were warmer than the air",
+     "result": "uncertain",
+     "source": "https://www.gla.ac.uk/news/archiveofnews/2013/march/headline_269875_en.html",
+     "note": "This is the Glasgow press release's wording, but the paper itself (PMC3645025, as reported by search; full text not reachable) gives the head, flippers and feet as 0.4-1.9 C above the air, and the bill's mean as about at air temperature (only its inner edges were warm). Fix: 'only a few small parts, such as the eyes and feet, were a little warmer than the air.'"
+    },
+    {
+     "claim": "Context: thick feathers trap so much air that hardly any body heat gets through",
+     "result": "ok",
+     "source": "https://royalsociety.org/news/2013/cool-penguins",
+     "note": "McCafferty: 'the insulation provided by their thick plumage' keeps them warm; little heat reaches the surface."
+    }
+   ]
+  },
+  "a6e0d312be": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A dog sweats very little and cools off mainly by panting",
+     "result": "ok",
+     "source": "https://www.akc.org/expert-advice/health/do-dogs-sweat/",
+     "note": "AKC: 'Sweating contributes very little to temperature regulation in dogs'; 'panting does most of the work'."
+    },
+    {
+     "claim": "Knut Schmidt-Nielsen and colleagues measured airflow in dogs panting under a heat load",
+     "result": "ok",
+     "source": "https://scilit.net/publications/1a15fbf64b9208b0e9dd678d4166cfa9",
+     "note": "Schmidt-Nielsen, Bretz and Taylor, 'Panting in dogs: unidirectional air flow over evaporative surfaces', Science 169:1102-1104 (1970)."
+    },
+    {
+     "claim": "KEY: most air goes in through the nose, out through the mouth",
+     "result": "ok",
+     "source": "https://scilit.net/publications/1a15fbf64b9208b0e9dd678d4166cfa9",
+     "note": "Abstract (via search): in dogs panting from a heat load, most of the respired air enters through the nose and leaves through the mouth, though other patterns are possible. Later work (Goldberg, Langman and Taylor, Respir Physiol 1981) found dogs switch between nose-in/nose-and-mouth-out and nose-and-mouth both ways as heat or speed rises; the stem's 'most of it' and the named 1970 study keep the key right."
+    },
+    {
+     "claim": "Wrong: in and out through the open mouth",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/books/how-animals-work/panting-and-heat-loss/2A31C2CCAD97801B1963F8288263196C",
+     "note": "The common picture Schmidt-Nielsen set out to correct; not what most of the air did in the 1970 study."
+    },
+    {
+     "claim": "Wrong: in and out through the nose; in through the mouth, out through the nose",
+     "result": "ok",
+     "source": "https://scilit.net/publications/1a15fbf64b9208b0e9dd678d4166cfa9",
+     "note": "Nose-only breathing is the pattern at low heat load (1981 Pattern I), not the main panting path; mouth-in/nose-out is not reported."
+    },
+    {
+     "claim": "Context: the nose lining is kept wet by a gland inside each nostril",
+     "result": "ok",
+     "source": "https://scilit.com/publications/af97c2e376531e9f36becb0ac578f729",
+     "note": "Blatt, Taylor and Habal, Science 177:804 (1972): two lateral nasal glands, each draining by a duct that opens about 2 cm inside the nostril, supply much of the water evaporated in panting. Strictly the gland sits in the side of the nose and its duct opens in the nostril; 'a gland on each side of the nose' would be exact. Not an error at grade level."
+    },
+    {
+     "claim": "Context: a dog's only sweat glands that work like a person's are in its paw pads, and they do little to cool it",
+     "result": "ok",
+     "source": "https://www.akc.org/expert-advice/health/do-dogs-sweat/",
+     "note": "AKC: merocrine glands, which 'function similarly to human sweat glands', are in the paw pads; apocrine glands 'aren't involved in cooling'."
+    }
+   ]
+  },
+  "dbc96dd84d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Horses cool off mainly by sweating, as people do",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+     "note": "McDonald et al., PLoS ONE 2009: horses 'thermoregulate by producing copious amounts of sweat, a mechanism also used by humans but otherwise rare in mammals'."
+    },
+    {
+     "claim": "Foam piles up on the neck where the reins rub",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+     "note": "Lathering is 'often observed on the pelts of sweating horses, especially where rubbing occurs'."
+    },
+    {
+     "claim": "KEY: a soap-like protein in the sweat",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+     "note": "Latherin, 'a highly surface-active' protein with 'detergent-like activity', released at high concentration in horse sweat. Wikipedia (Latherin): it 'significantly reduces surface tension of sweat'."
+    },
+    {
+     "claim": "Wrong: salt left behind as the sweat dries",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+     "note": "Dried salt leaves a crust, not foam; the paper puts the lather down to latherin."
+    },
+    {
+     "claim": "Wrong: oil from glands in the skin; fat sweated out of working muscles",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+     "note": "Neither is given as the cause in any source; muscles do not sweat out fat."
+    },
+    {
+     "claim": "Context: latherin lets sweat soak along the hairs of the thick, waterproof coat and evaporate; rubbed sweat foams",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+     "note": "'a thick, waterproofed, hairy pelt'; latherin 'presumably acts by wetting the hairs to facilitate water flow for evaporation, the side effect of which is the lathering'."
+    },
+    {
+     "claim": "Context: few mammals besides horses and people cool off mainly by sweating",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+     "note": "'otherwise rare in mammals'."
+    }
+   ]
+  },
+  "6e4ef8949a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Irven Buss and James Estes watched wild African elephants in Uganda and recorded ear flapping in all weathers",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/functional-significance-movements-and-positions-pinnae-african-elephant-loxodonta",
+     "note": "Buss and Estes, Journal of Mammalogy 1971, 'The functional significance of movements and positions of the pinnae of the African elephant'. I. O. Buss is Irven O. Buss of Washington State University (Auk obituary 1996, https://sora.unm.edu/sites/default/files/journals/auk/v113n03/p0685-p0685.pdf, via search)."
+    },
+    {
+     "claim": "KEY: they flapped fastest in hot weather with no wind",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/functional-significance-movements-and-positions-pinnae-african-elephant-loxodonta",
+     "note": "Abstract: 'Ear flapping increased as ambient temperatures rose'; 'Rate of ear flapping was inversely related to wind velocity'."
+    },
+    {
+     "claim": "Wrong: hot with a strong wind; cool with no wind; cool with steady rain",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/functional-significance-movements-and-positions-pinnae-african-elephant-loxodonta",
+     "note": "Wind lowered the rate; flapping 'decreased or ceased during cold or rainy weather'."
+    },
+    {
+     "claim": "Context: ears up to 2 metres across, thin, laced with blood vessels; flapping cools the blood; no sweat glands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/African_bush_elephant",
+     "note": "Grokipedia: ears 'spanning up to 2 m across in adults', 'thin, highly vascularized'; flapping at 1-2 Hz increases airflow; skin 'lacks sweat glands'."
+    },
+    {
+     "claim": "Context: faster as the day grew hotter, less as the wind rose, little or none in cold, rainy weather",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/functional-significance-movements-and-positions-pinnae-african-elephant-loxodonta",
+     "note": "Matches the abstract."
+    },
+    {
+     "claim": "Context: a black-tailed jackrabbit's long ears shed heat the same way, their blood vessels opening wide when it is hot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black-tailed_jackrabbit",
+     "note": "Grokipedia: 'in hot conditions, vasodilation increases blood flow to dissipate excess heat', vasoconstriction in cool periods. Hill et al. (Science 1976, via the fact sheet) found ear blood flow controlled by temperature. 'The same way' means thin, vessel-laced ears, not flapping; fine."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two context-only fixes, no key or choice wrong. (1) 3697ad7097 leatherback: 'Young leatherbacks under a metre long are found only in seas warmer than about 26 C' rests on Eckert 2002, largely strandings; a 2019 bycatch study found juveniles up to 100 cm in tropical AND subtropical Atlantic water. Soften to 'keep to warm seas'. (2) b35906acff penguin: 'only the eyes, beaks and feet were warmer than the air' is the Glasgow press release; the paper itself reportedly gives head, flippers and feet 0.4-1.9 C above air and the bill's mean at about air temperature. Say 'only a few small parts, such as the eyes and feet'. Minor wording suggestions, not errors: 61a47bfd3c could say 'Like other lizards' (this unit's own leatherback and python make real heat) and give the iguana's field body temperature as about 33 to 37 C (Curacao telemetry) or 'about as warm as a person'; a6e0d312be's nasal gland sits in the side of the nose with its duct opening inside the nostril. Lane: the leatherback key names fat as insulation; science T1 keys blubber for icy seas, but this key's core is muscle heat in a reptile, so no clash found. Live science/cooking/history/geography banks were scanned for blubber, panting, latherin, shivering, leatherback, iguana, Etruscan shrew: no overlapping key (hits were only in the old animal.json being replaced). keeping-steady (T5) not_here already sends panting and elephants' ears here."
+}

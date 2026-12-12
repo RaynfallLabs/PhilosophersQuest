@@ -1,0 +1,104 @@
+{
+ "unit": "teeth-and-guts",
+ "questions": {
+  "e2447bd4db": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'They keep growing all its life' echoes the T1 apes-rodents-and-hoofed-animals key (a rodent's front teeth keep growing), nudging a student who met it toward the incisors. And for a 7th grader who knows ivory is tooth, the two non-tooth choices (horn, antler) are weak, so the live contest is incisor against canine.",
+     "fix": "Move the growth rate to the context, and swap 'Bones that grow out, like a deer's antlers' for a tooth mix-up, e.g. 'Milk teeth that were never shed' (false: the tusks replace milk tusks at 6 to 12 months)."
+    }
+   ]
+  },
+  "526d894d36": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'A new one grows in every few months, for life' is a claim about timing, while the other three say where the new tooth comes from; it is the odd one out in kind.",
+     "fix": "Make it a direction too, e.g. 'A new one grows in beside it, from the side of the jaw'."
+    }
+   ]
+  },
+  "285ed87c61": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem describes the solution: 'rows of rounded teeth behind', teeth 'like a person's', feeding round 'pier pilings'. Rounded molars crush, so slicing flesh, gripping squid and straining plankton are all ruled out by the stem's own words; a student who knows nothing of the sheepshead gets it. It is also science T1's flat-teeth-grind reasoning (the not_here bars a flat-teeth question), and the wonder (a fish with a person's teeth) sits in the stem, not the answer.",
+     "fix": "Flip it so the wonder is the key and the stem does not describe the teeth: 'The sheepshead, a fish of the Atlantic coast of the Americas, feeds round rocks, jetties and pier pilings and crunches up crabs, oysters and barnacles, shells and all. What does it crush them with?' Key: 'Teeth much like a person's, incisors and molars'. Wrong: 'A beak of teeth fused together, like a parrot's' (pufferfish, parrotfish), 'Flat plates of teeth set like paving stones' (cownose and eagle rays), 'Rows of saw-edged teeth, like a shark's'. Source each look-alike, and keep any throat-teeth choice out (porgies have throat teeth too)."
+    }
+   ]
+  },
+  "b09a59d470": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Glossing the gizzard as 'the muscular part of its stomach' cues strength, and so the snapped points. 'wrapped it in paper' is padding.",
+     "fix": "Gloss it by place, not power: 'in the bird's gizzard, the last chamber of its stomach'. Drop 'wrapped it in paper'."
+    }
+   ]
+  },
+  "0856e30db5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'its family's closest kin are the deer'. The 2019 genome study of the ruminants (Chen et al., Science) makes the pronghorn the giraffe family's sister group.",
+     "fix": "'it is an even-toed hoofed mammal, kin to cattle and deer' or cut the clause."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The key 'The giraffe' is also the key of a T3 land-biomes question (the okapi's closest relative), with the zebra as a wrong choice in both: a player meets the same pair twice in one tier. The gate's no_toddler_recall flag is cleared: the fact (a ruminant) is 7th-grade classification, not toddler recall.",
+     "fix": "Acceptable as is; if the lead wants variety, key another browsing ruminant (an antelope such as the impala or the gerenuk) against the same three hindgut fermenters."
+    }
+   ]
+  },
+  "cf44adb1b7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two of the three wrong choices are 'no bone' variants, and 'Its jaws hold no bone, only stretchy muscle' is weak for a 7th grader who knows a snake is a vertebrate; the real contest is the unhinging myth against the key.",
+     "fix": "Replace the muscle choice with a real mix-up from another snake, e.g. 'Its teeth fold back flat to clear the way' (a viper's fangs fold; a python's teeth do not). Check it is false for pythons."
+    }
+   ]
+  },
+  "a1933e1187": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The giraffe question's stem (0856e30db5) teaches that a cow's microbes work in the first chamber of its stomach, which is exactly what this key needs; a player who met that stem has this one handed over.",
+     "fix": "Trim 0856e30db5's stem so it does not say where the microbes work, e.g. 'Cows, sheep and deer gulp their food, then bring it back up as cud to chew a second time, and a stomach of four chambers breaks down the tough plants.'"
+    }
+   ]
+  },
+  "bdce320afe": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "95b3cd679f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are dead. 'To wear down its ever-growing teeth': the droppings are soft and swallowed, so they cannot wear teeth. 'To hide its scent from foxes and hawks': the stem says it leaves the round, dry ones behind, so eating the soft ones hides nothing. Only 'short of other food' competes, and 'usually while resting' marks it as routine.",
+     "fix": "Swap the two dead choices for live wrong ideas, e.g. 'To settle an upset stomach' and 'To build up fat for the winter'. Avoid anything about vitamins or about passing microbes to its young (both partly true)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two of nine need work: the sheepshead (high: the stem describes the crushing teeth) and the rabbit (two dead choices). Scope gap: the map line G7.B2 opens with meat-eaters' teeth (pointed canines and slicing teeth), and no question asks about them; the great white shark, a listed animal, appears in no question. If the sheepshead cannot be fixed, a carnivore-tooth question (a great white's serrated, triangular teeth for cutting, or a cat's scissor-like cheek teeth) would fill the gap. The koala's long caecum and the shark's conveyor of teeth stay spare, as the fact sheet says. Cross-unit: top-predators-and-gentle-giants 0b644f33df asks the same idea about the elephant ('why must it eat so much?' / 'it digests little of what it eats', with a four-chambered-stomach lure); digestion is this unit's line, so the panda question stays here and that one is flagged there. Strands (bodies 8, kinds 1) match the plan; no science, cooking or other-bank key is repeated."
+}

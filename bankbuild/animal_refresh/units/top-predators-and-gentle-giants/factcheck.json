@@ -1,0 +1,405 @@
+{
+ "unit": "top-predators-and-gentle-giants",
+ "questions": {
+  "a6d0af4c90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "White sharks gather at (Southeast) Farallon Island off San Francisco each autumn (Sept-Dec) to hunt young elephant seals",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2019/04/190416085525.htm",
+     "note": ""
+    },
+    {
+     "claim": "Salvador Jorgensen's team; 165 white sharks tagged (2006-2013); four orca encounters; orcas sometimes present less than an hour",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2019/04/190416085525.htm",
+     "note": "Jorgensen et al., Scientific Reports 2019; 165 acoustic-tagged sharks (tagged at SEFI, Tomales Point and Ano Nuevo); four documented encounters at SEFI."
+    },
+    {
+     "claim": "Key: the sharks fled and stayed away for many months",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2019/04/killer-whale-vs-great-white-no-contest-the-shark-always-flees/",
+     "note": "Sharks began leaving within minutes (all 17 tagged sharks gone within about 8 hours in 2009) and did not return until the following season; Jorgensen: 'will not return for up to a year'."
+    },
+    {
+     "claim": "Wrong: hid near the seabed till the orcas left",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/2019NatSR...9.6153J",
+     "note": "Tagged sharks left the island and turned up at other sites (Ano Nuevo); they did not wait it out nearby."
+    },
+    {
+     "claim": "Wrong: kept on hunting the seals as before",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2019/04/190416085525.htm",
+     "note": "Seal kills fell 4-7 fold in those years; 'no more kills'."
+    },
+    {
+     "claim": "Wrong: trailed the orcas to eat their leftovers",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2019/04/190416085525.htm",
+     "note": "No such behaviour reported; the sharks left."
+    },
+    {
+     "claim": "Context: orcas have no natural enemies and hunt great white sharks",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/killer-whales-orcas-eat-great-white-sharks",
+     "note": "Orcas killed a white shark and ate its liver at the Farallones in 1997; Port and Starboard in South Africa. The 2019 paper itself did not decide whether the Farallon orcas were hunting or bullying the sharks; the context does not claim it."
+    },
+    {
+     "claim": "Context: sharks left within hours or less, not back until next season; far fewer elephant seals killed in those years",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2019/04/190416085525.htm",
+     "note": ""
+    }
+   ]
+  },
+  "c537bd9546": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Several great white sharks washed up dead near Gansbaai in 2017, each with a wound between its front (pectoral) fins",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/killer-whales-orcas-eat-great-white-sharks",
+     "note": "Nat Geo: five white sharks beached in 2017, the only wound 'an impressively neat tear between the two pectoral fins'."
+    },
+    {
+     "claim": "Researchers believe the pair of orcas Port and Starboard killed them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Port_and_Starboard_(orcas)",
+     "note": ""
+    },
+    {
+     "claim": "Key: the liver was eaten from most of the sharks",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2022/06/220629202942.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the fins / the gills / the tail",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/killer-whales-orcas-eat-great-white-sharks",
+     "note": "Carcasses otherwise intact; tooth marks on the pectoral fins come from gripping, not eating."
+    },
+    {
+     "claim": "Context: 'Seven of the eight sharks found had lost their livers, and some their hearts too'",
+     "result": "error",
+     "source": "https://www.sciencedaily.com/releases/2022/06/220629202942.htm",
+     "note": "The eight sharks (seven without livers) are the count from 2017 to 2022 ('Since 2017 eight Great White Sharks have washed up'), not the 2017 sharks of the stem; in 2017 five washed up at Gansbaai (Nat Geo). Fix: 'From 2017 to 2022, eight such sharks washed up, and seven of them had lost their livers, some their hearts too.'"
+    },
+    {
+     "claim": "Context: a great white's liver is about the size of an orca's head",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10078210",
+     "note": "Towner et al. 2023: 'roughly the size of the killer whale's head'."
+    },
+    {
+     "claim": "Context: a grown great white has no enemy but the orca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Port_and_Starboard_(orcas)",
+     "note": ""
+    }
+   ]
+  },
+  "b219197c86": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ullas Karanth's team; camera traps; 11 sites across India; 1995-2003",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/tigers-and-their-prey-predicting-carnivore-densities-prey-abundance",
+     "note": "Karanth, Nichols, Kumar, Link and Hines, PNAS 2004."
+    },
+    {
+     "claim": "Tiger densities about 3 to more than 16 per 100 square km",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/tigers-and-their-prey-predicting-carnivore-densities-prey-abundance",
+     "note": "3.2-16.8 tigers per 100 km2."
+    },
+    {
+     "claim": "Key: tiger numbers followed the amount of hoofed prey",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2004/03/040323074249.htm",
+     "note": "Ungulate prey 5.3-63.8 per km2; tiger densities matched the prey-based model."
+    },
+    {
+     "claim": "Wrong: protected forest size / thickness of trees and grass / rainfall",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2004/03/040323074249.htm",
+     "note": "The study predicted tiger density from prey density alone; none of these was its finding."
+    },
+    {
+     "claim": "Context: prey from about 5 to more than 60 per square km; deer, wild pigs, wild cattle",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2004/03/040323074249.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Karanth concluded people hunting the prey were the main cause of the tigers' decline",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2004/03/040323074249.htm",
+     "note": "'decline of wild tigers is primarily driven by prey-depletion caused by human hunters'."
+    }
+   ]
+  },
+  "a15c5bc6f7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Polar bear waits at a ringed seal's breathing hole",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "Still-hunting at breathing holes; ringed seal the main prey."
+    },
+    {
+     "claim": "Key: when hunting is good and the bear is well fed it may eat only the blubber and skin",
+     "result": "ok",
+     "source": "https://www.polarbearsinternational.org/polar-bears/polar-bear-facts/",
+     "note": "Quoted nearly word for word by PBI."
+    },
+    {
+     "claim": "Wrong: meat and bones / heart and lungs / head and flippers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polar_bear",
+     "note": "Bears favour blubber and skin over lean muscle, leaving the rest to scavengers."
+    },
+    {
+     "claim": "Context: more than 45 kg of blubber at one sitting; digests nearly all the fat",
+     "result": "ok",
+     "source": "https://www.polarbearsinternational.org/polar-bears/polar-bear-facts/",
+     "note": "PBI: more than 45 kg; Grokipedia: 97% of lipids assimilated."
+    },
+    {
+     "claim": "Context: the meat left behind feeds arctic foxes and other scavengers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Polar_bear",
+     "note": "Arctic foxes 'routinely follow polar bears and scavenge scraps from their kills'."
+    }
+   ]
+  },
+  "df0dc032d2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Whalers killed vast numbers of blue whales and other krill-eating whales in the Southern Ocean in the 1900s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blue_whale",
+     "note": "About 340,000-360,000 blue whales killed 1900-1960s, over 90% in the Southern Hemisphere."
+    },
+    {
+     "claim": "Many expected krill to swarm after whaling (the krill surplus)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4269391",
+     "note": "Laws's 'krill surplus' hypothesis (late 1970s)."
+    },
+    {
+     "claim": "Krill instead grew scarcer, most of all where whaling was heaviest",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/933143",
+     "note": "Decline 'most pronounced' where whaling was intense, such as the Scotia Sea."
+    },
+    {
+     "claim": "Key: whale dung fertilised the krill's food (Savoca and colleagues)",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/933143",
+     "note": "Savoca et al., Nature 2021: iron-rich faeces near the surface feed the phytoplankton krill eat; 'mobile krill processing plants'."
+    },
+    {
+     "claim": "Wrong: ate weak krill / kept krill from eating up their food / young krill rode on their skin",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/whales-eat-three-times-more-than-thought",
+     "note": "None of these is the proposed mechanism."
+    },
+    {
+     "claim": "Context: whale dung rich in iron, scarce in those seas, released near the surface",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/whales-eat-three-times-more-than-thought",
+     "note": ""
+    },
+    {
+     "claim": "Context: a big blue whale can eat about 16 tonnes of krill a day in its feeding season",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/933143",
+     "note": "Savoca's estimate is for adult eastern North Pacific blue whales ('likely consumes 16 metric tons ... during its foraging season'); 'can eat about' is fair for an estimate."
+    },
+    {
+     "claim": "Context: climate change and fishing play a part; still being tested",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/whales-eat-three-times-more-than-thought",
+     "note": "Emma Cavan: 'too simple a solution'; climate change and fishing also play a part."
+    }
+   ]
+  },
+  "a8caa4b79f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Whale sharks gather at sunset at Gladden Spit (a reef promontory on Belize's barrier reef) in April and May, around and after the full moon",
+     "result": "ok",
+     "source": "https://maralliance.org/research_publication/whale-sharks-rhincodon-typus-aggregate-to-feed-on-fish-spawn-in-belize",
+     "note": "Heyman, Graham, Kjerfve and Johannes, MEPS 215 (2001): 'at sunset, during the full and last-quarter moon periods of April and May'."
+    },
+    {
+     "claim": "Key: clouds of eggs from spawning snappers; Heyman's team the first to report it",
+     "result": "ok",
+     "source": "https://maralliance.org/research_publication/whale-sharks-rhincodon-typus-aggregate-to-feed-on-fish-spawn-in-belize",
+     "note": "'We report here, for the first time, that whale sharks feed on the freshly released spawn' of cubera and dog snappers."
+    },
+    {
+     "claim": "Wrong: krill swarms / gathering to mate / warm water to give birth",
+     "result": "ok",
+     "source": "https://maralliance.org/research_publication/whale-sharks-rhincodon-typus-aggregate-to-feed-on-fish-spawn-in-belize",
+     "note": "The aggregation coincides with the snapper spawning and is for feeding."
+    },
+    {
+     "claim": "Context: cubera and dog snappers spawn there; sharks filter the fresh egg clouds",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2008/Rescuing-the-Reefs",
+     "note": "'Only the cubera snappers and, occasionally, dog snappers release spawn clouds dense enough to attract whale sharks.'"
+    },
+    {
+     "claim": "Context: until then no one knew the largest fish alive feeds on other fish's eggs",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2008/Rescuing-the-Reefs",
+     "note": "NWF: 'scientists had not even known that whale sharks fed on fish eggs'. Local fishers knew of the gathering; no earlier scientific report found. Whale shark the largest living fish (Grokipedia Whale shark)."
+    }
+   ]
+  },
+  "519ddac6c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Giant manta rays are the largest rays; gather off Ecuador and feed at the surface on zooplankton",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_oceanic_manta_ray",
+     "note": "Largest ray, disc width up to 7 m; observed surface feeding."
+    },
+    {
+     "claim": "Katherine Burgess's team took muscle samples from free-swimming mantas and tested chemical traces (stable isotopes)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5180158/",
+     "note": "Burgess et al., R. Soc. Open Sci. 2016: 75 biopsies at Isla de la Plata and Bajo Cope, 2012-2014."
+    },
+    {
+     "claim": "Key: the traces suggested most food came from deep water",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5180158/",
+     "note": "'suggest that the majority of dietary intake is of mesopelagic origin'."
+    },
+    {
+     "claim": "Wrong: surface swarms / surface and deep about equally / seaweed and drifting plants",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5180158/",
+     "note": "Averaged over four models about 27% surface, 73% mesopelagic (no model put the surface above 43%)."
+    },
+    {
+     "claim": "Context: about a quarter surface, three-quarters from the twilight zone, 200 to 1,000 m down, with small fish and other animals",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5180158/",
+     "note": "27/73. The paper does not give the 200-1,000 m range, but that is the standard depth of the mesopelagic (twilight) zone; its proxies were small mesopelagic fish."
+    },
+    {
+     "claim": "Context: the giant rays dive deep to feed out of sight",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5180158/",
+     "note": "Tags show dives to about 1,400 m; the authors: dive profiles 'suggest that all of these species forage at depth'. It remains an inference (the deep prey off Ecuador was not sampled); 'seem to dive deep' would be a safer hedge."
+    }
+   ]
+  },
+  "0b644f33df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A savanna elephant feeds about 16 hours a day and may eat 150 kg of grass, leaves, twigs and bark",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/elephant",
+     "note": "San Diego Zoo: 16 hours a day on average; wild elephants 75-150 kg a day."
+    },
+    {
+     "claim": "Feeds through morning, afternoon and part of the night",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "Morning, afternoon and night-time feeding sessions."
+    },
+    {
+     "claim": "Key: it digests less than half of what it eats",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephant",
+     "note": "'Less than half of an elephant's food intake gets digested'; Tsavo Trust: as little as 22%."
+    },
+    {
+     "claim": "Wrong: gram for gram it burns more energy than a mouse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kleiber%27s_law",
+     "note": "Metabolic rate scales as mass^3/4; small animals burn more per gram."
+    },
+    {
+     "claim": "Wrong: it must fill four stomachs, as a cow does",
+     "result": "ok",
+     "source": "https://tsavotrust.org/the-problem-with-elephant-digestion/",
+     "note": "Elephants are hindgut fermenters; the stomach is mainly storage."
+    },
+    {
+     "claim": "Wrong: it must feed its calf on plants it chews",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/elephant",
+     "note": "Calves suckle and learn to feed themselves; elephants do not provision calves with chewed plants."
+    },
+    {
+     "claim": "Context: much dung is barely changed plant matter; cow ferments in a four-chambered stomach, elephant ferments late in its gut; big animals burn less per gram",
+     "result": "ok",
+     "source": "https://tsavotrust.org/the-problem-with-elephant-digestion/",
+     "note": "SeaWorld: nearly 60% of faeces undigested or partly digested; fermentation in caecum and large intestine."
+    }
+   ]
+  },
+  "9612c0ac84": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Saltwater crocodiles live mostly in rivers and estuaries; one species from India to northern Australia; strays as far as Fiji",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100607092136.htm",
+     "note": "Range from East India to Fiji and southern China to northern Australia; Grokipedia/Wikipedia give mainly freshwater and estuarine habitats with vagrants to Fiji."
+    },
+    {
+     "claim": "Hamish Campbell's team tracked tagged crocodiles in northern Australia",
+     "result": "ok",
+     "source": "https://researchonline.jcu.edu.au/17325/",
+     "note": "Campbell et al., Journal of Animal Ecology 2010; 27 adults acoustic-tagged in the Kennedy River, plus satellite tags."
+    },
+    {
+     "claim": "Key: rode the current, resting when it turned",
+     "result": "ok",
+     "source": "https://researchonline.jcu.edu.au/17325/",
+     "note": "Travelled only with favourable surface currents; when unfavourable they 'would dive to the river substratum or climb out on the river bank'."
+    },
+    {
+     "claim": "Wrong: rafts of floating plants / followed fish shoals / swam on whichever way the tide ran",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100607092136.htm",
+     "note": "None reported; they stopped when the tide turned against them."
+    },
+    {
+     "claim": "Context: set off within about an hour of the tide turning their way; dived or hauled out when it turned against them",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100607092136.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'At sea, tagged males travelled 590 kilometres in 25 days'",
+     "result": "error",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100607092136.htm",
+     "note": "Only one male (3.84 m) covered 590 km in 25 days; the other satellite-tagged male (4.84 m) covered more than 411 km in 20 days. Fix: 'At sea, one tagged male travelled 590 kilometres in 25 days, and another waited four days in a bay until the current let it cross the Torres Strait.'"
+    },
+    {
+     "claim": "Context: one waited four days in a bay until the current let it cross the Torres Strait",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100607092136.htm",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two context fixes, both small: c537bd9546 gives the 2017-2022 count (eight sharks, seven without livers) as if it were the 2017 sharks of the stem (five in 2017); 9612c0ac84 makes one male's 590 km in 25 days plural. 519ddac6c3 states 'dive deep to feed' as fact; the authors' own inference, sourced, a hedge would be safer. No myth, quotation or taxonomy problems found; no key overlaps a listed sibling unit."
+}

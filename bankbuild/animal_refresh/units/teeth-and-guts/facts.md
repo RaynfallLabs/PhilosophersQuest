@@ -142,3 +142,18 @@ F24. All of a rabbit's teeth keep growing throughout its life, not only the fron
 - Spallanzani: the primary text says the needle points were broken off (F12); Fabre's retelling says blunted. The key follows the primary.
 - Pandas' exact metabolic rate is disputed (F22); no choice keys it. The wrong choice "busy all day and burns energy fast" is false on both sides of that dispute.
 - Hoatzin smell: put down both to the leaves' aromatic compounds and to fermentation (F19); no question keys the cause of the smell.
+
+
+## Added in the revision (2026-12-12)
+
+F25. Parrotfish: "numerous small teeth fuse into dental plates forming a robust, parrot-like beak on the jaws", used to scrape algae and coral; they also grind food with fused teeth in the throat. A beak of fused teeth is NOT the sheepshead's tool (F8: separate incisors and molars). Source: https://grokipedia.com/page/Parrotfish
+
+F26. Turtles have no teeth: "Jaws lack teeth entirely, substituted by a keratinous, beak-like rhamphotheca" that shears or crushes food; the loggerhead sea turtle has "powerful jaws adapted for crushing hard-shelled prey such as mollusks, crustaceans, and urchins", with crushing ridges. Sources: https://grokipedia.com/page/Turtle ; https://grokipedia.com/page/Loggerhead_sea_turtle
+
+F27. The great white shark has "triangular, serrated upper teeth for cutting flesh and more pointed lower teeth for gripping" (its saw-like edges set it apart). Source: https://grokipedia.com/page/Great_white_shark (see also F7)
+
+F28. In a bird the gizzard is "the second chamber of the stomach, following the proventriculus", with "thick, disk-shaped muscular walls that contract powerfully to pulverize food". Source: https://grokipedia.com/page/Gizzard
+
+F29. The giraffe family's nearest kin are disputed: Grokipedia makes Giraffidae the sister group of the deer, but Wikipedia, citing the 2019 genome study of 44 ruminant species (Chen et al., Science), makes it the sister group of the pronghorn (Antilocapridae), as the fact-check reported. The giraffe is told only as an even-toed hoofed mammal among the cud-chewers (Ruminantia, F14) with cattle and deer. Sources: https://en.wikipedia.org/wiki/Giraffe ; https://grokipedia.com/page/Giraffe
+
+F30. Cecotrophy is a daily routine: most rabbits produce cecotropes "once per 24 hours", "typically occurring 1-2 times daily", mostly by day "when they are in burrows or secluded"; diets high in protein or energy reduce the appetite for them. Grokipedia also says regular cecotrophy "prevents dysbiosis by sustaining microbial equilibrium" and "promotes hygiene by preventing the nutrient-rich pellets from contacting soil", so "to settle an upset stomach" and "to keep its burrow clean" are never wrong choices. No source ties it to fattening for winter or to hiding scent from predators. Source: https://grokipedia.com/page/Cecotrope

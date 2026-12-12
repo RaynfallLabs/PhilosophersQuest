@@ -1,0 +1,129 @@
+{
+ "unit": "top-predators-and-gentle-giants",
+ "questions": {
+  "a6d0af4c90": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'sometimes staying for less than an hour' is there only to be broken: it tells a test-wise student the sharks' answer was out of all proportion, and the key is the one choice with a long absence in it.",
+     "fix": "End the setup at 'Four times, a pod of orcas passed by the islands.' and put the orcas' short stays in the context."
+    }
+   ]
+  },
+  "c537bd9546": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'each with a wound between its front fins' points inside the body, and the key is the only internal organ among three outside parts. A shark that lost its fins, gills or tail would not wash up with a wound between its front fins, so the stem rules all three out; the answer is deducible.",
+     "fix": "Cut the wound from the stem (it belongs in the context) and offer parts that could all be taken from inside or that people prize: 'The liver', 'The fins', 'The stomach', 'The gills'. Keep the heart out (some sharks lost theirs too)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Seven of the eight sharks found had lost their livers'. The eight are the sharks found from 2017 on (through 2022), while the stem sets them in 2017.",
+     "fix": "'Of eight great whites found dead there from 2017 on, seven had lost their livers, and some their hearts too.'"
+    }
+   ]
+  },
+  "b219197c86": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the general rule (a predator's numbers follow its prey's), and it is the only choice about living things in a food-chain unit, so a student who knows nothing of tigers or of Karanth picks it. That rule is science's ground (science T2 competing-for-resources keys limiting factors; T3 energy-through-the-food-web the food chain), and the lane note asks for the named predator, never the rule.",
+     "fix": "Key what the study found about the tiger rather than the rule, e.g. 'Ullas Karanth's team counted tigers and their hoofed prey at 11 sites across India. What did Karanth conclude was mainly driving the wild tigers' decline?' Key: 'People hunting the deer and pigs the tigers eat'. Wrong: 'Disease caught from village dogs', 'Floods and droughts in the forests', 'Leopards taking over their ground'. It is attributed to Karanth, and it tells why the tiger is vulnerable (it needs a great deal of prey)."
+    }
+   ]
+  },
+  "a15c5bc6f7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'The meat and the bones' is the softest choice (no one pictures a bear choosing bones), and 'well fed' hints at the richest part.",
+     "fix": "'The red meat and the ribs', or 'The meat, and little else'; keep the other choices."
+    }
+   ]
+  },
+  "df0dc032d2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'Young krill rode safely on their skin' is the weakest choice; few 7th graders would take it.",
+     "fix": "Use a respectable wrong idea, e.g. 'They drove krill-eating fish away from the swarms'. Check that it is false, and avoid any choice about seals and penguins (the old krill-surplus idea)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: '16 tonnes of krill in a day' is Savoca's estimate for eastern North Pacific blue whales, set here in a Southern Ocean story.",
+     "fix": "'A blue whale off California can eat about 16 tonnes of krill in a day of its feeding season, by Savoca's estimate.'"
+    }
+   ]
+  },
+  "a8caa4b79f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'in the days after the full moon' signals spawning (geography T3 teaches the coral spawning by the full moon), leaving only the snapper eggs and 'gathered to mate' live.",
+     "fix": "Drop the moon from the stem ('at sunset in April and May') and tell it in the context."
+    }
+   ]
+  },
+  "519ddac6c3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem stages a reveal: divers watch the rays feed at the surface, then a chemical test, so a test-wise student drops 'The surface swarms divers see them eat' and the hedge 'about equally', and the stem's 'straining tiny drifting animals' weakens 'Floating seaweed'. The key is left by elimination.",
+     "fix": "Ask for the share, so every choice is a number the stem gives no lean on: 'About how much of their food did the traces suggest came from the surface swarms divers see them eat?' Key: 'About a quarter'. Wrong: 'Nearly all of it', 'About half', 'Almost none'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'The giant rays dive deep to feed out of sight' states as settled what the isotopes only suggest; the deep prey off Ecuador was not sampled, and some twilight-zone animals rise toward the surface at night.",
+     "fix": "'Tags show giant mantas diving hundreds of metres, and the team thinks they feed down there, out of sight.'"
+    }
+   ]
+  },
+  "0b644f33df": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "How little of its food an elephant digests is digestion, the teeth-and-guts line (G7.B2; its fact sheet F6), and this question repeats the shape of that unit's panda question: 'why must it eat so much?' keyed on a gut that gets little from its food, with a four-chambered-stomach lure in both. This unit's line (G7.W1) wants the giant feeding low on the chain, not its gut.",
+     "fix": "Re-key on this unit's line, e.g. the basking shark (a listed animal and scope item with no question), or keep the elephant and key how it feeds (about 16 hours a day, through part of the night) with no digestion key."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It must feed its calf on plants it chews' is dead: a 7th grader knows an elephant calf drinks its mother's milk.",
+     "fix": "If the question survives, use a live wrong idea, e.g. 'It must store fat for the dry season'."
+    }
+   ]
+  },
+  "9612c0ac84": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "The key (riding the tides, resting when they turn) is how the crocodile travels, not its place at the top of the food chain. The unit's scope says each answer is the predator or giant, what it eats, or why such animals are few; G7.W1's 'wide ranges' are the big hunting grounds a top predator needs, while this is the species' spread across islands. The story belongs to a movement or migration unit; its strand is 'lives', not 'worlds'.",
+     "fix": "Re-key the crocodile on its apex role, e.g. what a grown saltwater crocodile has been known to kill (water buffalo and even bull sharks), or that only its young are hunted (by monitor lizards, big fish and birds); or hand the current-riding story to a movement unit and use the slot for the basking shark."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Five of nine need work: the liver (high: the wound's place gives it away), the tiger (the key is science's rule), the manta (a staged reveal), the elephant (teeth-and-guts' digestion, and a dead choice) and the crocodile (off the unit's line). Scope gaps: the basking shark, a listed animal and a scope item, has no question; the blue whale's krill tonnage is only in a context, which is fine. The two orca and great white questions key different facts (fleeing the Farallones; the livers at Gansbaai) and can both stay. No science, cooking or geography key is repeated: the polar bear's liver, krill pigments and orcas with sea otters are all avoided, and the T1 arctic fox's scraps stay a context line here."
+}
