@@ -1,0 +1,56 @@
+{
+ "unit": "insects-and-spiders",
+ "questions": {
+  "c77d81cdac": {
+   "verdict": "pass",
+   "why": "Now keys the hidden forelegs (Monarch Watch: 'the two front legs are tiny and curl up next to the thorax'; nymphalids walk on the middle and hind legs). Two choices keep the legs, two lose them, all live; 'every insect has six legs' is gone from the context. 'Chest' for thorax is a fair T1 word. No clash with animal-senses (the cricket's ears).",
+   "sources": [
+    "https://monarchwatch.org/biology/",
+    "https://grokipedia.com/page/Nymphalidae"
+   ]
+  },
+  "9fdfe2967a": {
+   "verdict": "pass",
+   "why": "Context's unsupported 12,000 floor is gone; 'up to about 30,000' matches Grokipedia, and Wikipedia says counts are greater in larger species (measured big species about 24,000). Key 'Thousands' holds.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dragonfly",
+    "https://grokipedia.com/page/Dragonfly"
+   ]
+  },
+  "915aab6d4e": {
+   "verdict": "pass",
+   "why": "Spider count now 'more than 50,000' (World Spider Catalog lists about 54,000); insects are over a million described species, about three in four animals. Does not key arthropods' beetle fact.",
+   "sources": [
+    "https://wsc.nmbe.ch/",
+    "https://grokipedia.com/page/Insect"
+   ]
+  },
+  "18b749f012": {
+   "verdict": "pass",
+   "why": "Silkworm wording fixed: the silk exits a spinneret on the lower lip (labium), while the glands lie in the body. Spider key unchanged and true (spinnerets at the rear of the abdomen).",
+   "sources": [
+    "https://grokipedia.com/page/Spinneret",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4628561",
+    "https://grokipedia.com/page/Bombyx_mori"
+   ]
+  },
+  "7158916749": {
+   "verdict": "pass",
+   "why": "Dead plant-food choices replaced with live prey; 'mostly' keeps birds, fish and bats wrong (Wikipedia: rarely preys on birds; no source gives fish or bats). Key sourced (insects most of the diet, NatGeo; earthworms, Virginia Zoo and Grokipedia). Heaviest spider, 30 cm leg span, northern South American rainforest all check.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goliath_birdeater",
+    "https://www.nationalgeographic.com/animals/invertebrates/facts/goliath-birdeater",
+    "https://grokipedia.com/page/Goliath_birdeater",
+    "https://virginiazoo.org/animal/goliath-birdeater/"
+   ]
+  },
+  "0ceaefa6ab": {
+   "verdict": "pass",
+   "why": "Context now reads 'the first millipede known to live up to its name'; Eumillipes persephone (2021) still holds the record at 1,306 legs; centipede 30-382 and caterpillar at most 16 check.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eumillipes_persephone",
+    "https://en.wikipedia.org/wiki/Centipede"
+   ]
+  }
+ }
+}

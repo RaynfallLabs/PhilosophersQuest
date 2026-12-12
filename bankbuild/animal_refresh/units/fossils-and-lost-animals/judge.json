@@ -1,0 +1,94 @@
+{
+ "unit": "fossils-and-lost-animals",
+ "questions": {
+  "7f3646e68a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two dead choices. The stem's contrast ('A person grows just two sets of teeth, but a shark keeps losing teeth ... all its life') rules out 'A few dozen' (a person's own count), and 'Tens of millions' is absurd (about a thousand teeth a day). That leaves 'A few hundred' against the key.",
+     "fix": "Drop the person sentence or keep it, but give four live counts: 'About a hundred', 'About a thousand', 'Tens of thousands', 'About a million' (the key is then neither extreme). Avoid 'a few thousand': 'many thousands' is how the Florida Museum puts it, so it reads as partly true."
+    }
+   ]
+  },
+  "daf97c57c9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Fossil hunters dig up' leans toward the one extinct shark among the choices (fossil great white and tiger shark teeth exist, but a kid will not know it).",
+     "fix": "Optional: 'Some saw-edged shark teeth turn up so big that the largest are as long as a grown-up's hand. Which shark grew them?' keeps the scene without the word 'fossil' pointing at the one extinct shark."
+    }
+   ]
+  },
+  "a952d6dfb3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7fb367ffe6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'With two feelers on their heads' rules out the clam and the sea urchin, which have no head and no feelers, so only the crab and the sea snail stay live.",
+     "fix": "'Trilobites crawled the sea floor long ago, each inside a hard shell. Which of these sea animals alive today is their closest kin?' (all four choices wear a hard covering, so all stay live)."
+    }
+   ]
+  },
+  "bcd6289256": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8041aef6f4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Long and pointed' is not a comparison like the other three, so it is a dead choice; 'About the same' is weak too, because the stem's build-up promises a difference. The answer is a bare comparative ('Much smaller') where the mammoth offers named, pictureable facts.",
+     "fix": "Keep the ears with parallel choices: 'Much smaller', 'A little smaller', 'About the same size', 'Much bigger' (38 cm against an African elephant's 2 m makes 'a little' wrong). Better still, re-key on the tusks, which the map line names and T2 sends here: 'A woolly mammoth's tusks could grow more than 4 metres along the curve. How did they curve?' -> 'Out and up, then in, until the tips nearly crossed'; wrong: 'Straight ahead, like two spears', 'Down toward the ground, like a walrus's', 'Up and back, like a ram's horns' (F19)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Small ears for the cold is the same lesson built-for-the-cold keys with the arctic fox ('Small and round'); a different animal, so not a repeat, but the ears add little new.",
+     "fix": "Re-keying on the tusks (above) avoids it."
+    }
+   ]
+  },
+  "e2725c1f3e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7d1af2a1fd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The scope's wonder ('it was no tiger') is printed in the stem, and megalodon, a wrong choice here, is keyed as a shark in this unit's megalodon question, so a player who has met that question finds it dead.",
+     "fix": "Optional: swap 'Megalodon' for 'Machairodus' (another saber-toothed cat, a real look-alike) or keep the -odon set and accept it."
+    }
+   ]
+  },
+  "f1b7fa4fd7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The name 'Megatherium' ('mega' = huge, a word every kid knows) plus 'today's sloths weigh no more than a small dog' sends the test-wise kid to the heaviest choice, and the key IS the heaviest choice. The gate's no_toddler_recall FLAG on 'elephant' is cleared: the elephant is only a yardstick, and the fact keyed is the sloth's size.",
+     "fix": "Make the key a middle choice: 'An elephant', 'A giraffe', 'A horse', 'A humpback whale' (about 30 tonnes, so plainly too big, yet tempting to a kid led on by 'mega')."
+    }
+   ]
+  },
+  "7c0a0febac": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strands: past 7, kinds 3 (plan was 8 and 2; fine). No science-bank fact is keyed: fossil formation, amber, index fossils and mammoth DNA all stay out. The dodo keeps to the museum skeleton, so it does not touch animals-in-trouble's extinction. A core scope fact is missing: the woolly mammoth's long hair and curved tusks, which map line G5.P3 names and T2 animals-of-the-ice-age's not_here sends here. Re-keying the ears question on the tusks fills that gap and drops the overlap with built-for-the-cold's arctic fox ears. Three animals carry two questions each (shark teeth, trilobites, mammoths); acceptable for the scope, but the woolly mammoth is also a key (the pyramid question), so the two mammoth questions must stay on different facts. Megalodon's size is not keyed (its teeth are instead), which is fine."
+}

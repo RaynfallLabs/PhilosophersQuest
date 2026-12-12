@@ -1,0 +1,369 @@
+{
+ "unit": "life-cycles",
+ "questions": {
+  "9f25d6b723": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A chicken egg hatches after about three weeks (21 days of incubation)",
+     "result": "ok",
+     "source": "https://extension.msstate.edu/agriculture/livestock/poultry/stages-chick-embryo-development",
+     "note": "'After 21 days of incubation, the chick finally begins its escape from the shell.'"
+    },
+    {
+     "claim": "Key: the chick cracks the first hole with the egg tooth, a tooth-like point on the tip of its upper beak",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egg_tooth",
+     "note": "Grokipedia: a horny protuberance on the tip of the upper mandible (chicken); MSU: 'The sharp horny structure on the upper beak (egg tooth) and the muscle on the back of the neck help cut the shell.'"
+    },
+    {
+     "claim": "Wrong choice: a hard bony bump on top of its head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egg_tooth",
+     "note": "No head structure is used; the pip is cut by the egg tooth on the beak."
+    },
+    {
+     "claim": "Wrong choice: sharp nails on its toes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egg_tooth",
+     "note": "Feet push the shell apart only at the end in some birds (claws matter in megapodes, not chickens); the first hole (pip) is made with the egg tooth, as the stem asks."
+    },
+    {
+     "claim": "Wrong choice: a spur on the back of each leg",
+     "result": "ok",
+     "source": "https://mypetchicken.com/blogs/faqs/at-what-age-does-a-rooster-grow-spurs",
+     "note": "A chick has at most a small bud where a spur may later grow; spurs show from about 2-3 months and develop over 7-9 months, mostly in cockerels. They play no part in hatching."
+    },
+    {
+     "claim": "Context: helped by a strong muscle on the back of its neck",
+     "result": "ok",
+     "source": "https://extension.msstate.edu/agriculture/livestock/poultry/stages-chick-embryo-development",
+     "note": "The hatching muscle (musculus complexus, Grokipedia Egg_tooth) at the back of the neck drives the egg tooth into the shell."
+    },
+    {
+     "claim": "Context: not a real tooth; falls off within a few days of hatching",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egg_tooth",
+     "note": "In birds it is a horny (keratin) protuberance, not a true tooth; galliforms such as chickens lose it within 2-3 days."
+    }
+   ]
+  },
+  "3dbc867836": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "American robin eggs are sky-blue and hatch after about two weeks (12-14 days)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "'unmarked sky-blue to blue-green'; incubation '12-14 days'; ADW: 'After about 14 days of incubation the eggs hatch.'"
+    },
+    {
+     "claim": "Robins commonly nest in trees",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "Nests on horizontal branches in the lower half of trees or shrubs (also ledges, buildings); a tree is a normal site."
+    },
+    {
+     "claim": "Key: chicks hatch almost bare with eyes shut",
+     "result": "ok",
+     "source": "https://archive.journeynorth.org/tm/robin/facts_baby_robins.html",
+     "note": "'Baby robins are born with their eyes closed'; 'only a few tufts of fluff'; ADW: 'naked and helpless after hatching'; Grokipedia Precociality_and_altriciality: robin nestlings 'hatch blind, naked, and immobile'."
+    },
+    {
+     "claim": "Wrong choices: fluffy and walking within hours / fully feathered and able to hop / fluffy with eyes open",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Precociality_and_altriciality",
+     "note": "All describe precocial chicks (or fledglings), not hatchling robins, which are blind, nearly naked and immobile."
+    },
+    {
+     "claim": "Context: stay in the nest fed by their parents about two weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_robin",
+     "note": "Fledging '13-15 days post-hatching'; 'Both parents actively participate in feeding the nestlings.'"
+    },
+    {
+     "claim": "Context: chicken chicks hatch fluffy, eyes open, walk and peck within hours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Precociality_and_altriciality",
+     "note": "Chicken chicks 'hatch with open eyes, full down coverage, and the ability to walk and feed themselves within hours'."
+    }
+   ]
+  },
+  "fc7798aaf2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Adult Dalmatian: white with black (or liver) spots",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dalmatian_dog",
+     "note": "'The ground color is pure white' with 'dense black or liver brown' spots."
+    },
+    {
+     "claim": "Key: puppies are born with a plain white coat, no spots",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dalmatian_dog",
+     "note": "Wikipedia: 'born with plain white coats'; Grokipedia: 'born solid white'. A rare puppy has a solid 'patch' at birth (a breed fault), and spots may show faintly on the skin, but the coat is spotless; the key holds as the normal case."
+    },
+    {
+     "claim": "Wrong choices: white with black spots / plain black / black with white spots",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dalmatian_dog",
+     "note": "None describes a newborn Dalmatian's coat."
+    },
+    {
+     "claim": "Context: first spots at about ten days to two weeks; new spots keep appearing for months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dalmatian_dog",
+     "note": "Wikipedia: first spots 'within 10 days', developing until about 18 months; Grokipedia: 'starting around two weeks of age', continuing 'for months or even over a year'."
+    }
+   ]
+  },
+  "bd8efaec68": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kittens' eyes are sealed at birth and open at one to two weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kitten",
+     "note": "Born 'with their eyes sealed shut'; eyes 'begin to open between 7 and 14 days of age'; PetMD: fully open by about 10-14 days."
+    },
+    {
+     "claim": "Key: most kittens' eyes are blue when they first open",
+     "result": "ok",
+     "source": "https://www.petmd.com/cat/general-health/when-do-kittens-open-their-eyes",
+     "note": "PetMD (vet-written): 'Most kittens are born with blue eyes'; Grokipedia: eyes 'initially reveal bright blue irises'."
+    },
+    {
+     "claim": "Wrong choices: green, yellow, orange",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kitten",
+     "note": "These are adult colours that come in as melanin develops; not the colour at first opening."
+    },
+    {
+     "claim": "Context: blue because the eye's colouring has not formed; adult colour comes in over the next couple of months",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kitten",
+     "note": "Colour begins changing 'around 6-12 weeks as melanin develops in the iris'; PetMD: melanin production begins 'over the first couple of months'."
+    }
+   ]
+  },
+  "29b4484a28": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a newborn foal stands on its own in about an hour",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Foal",
+     "note": "Grokipedia: healthy foals 'stand within 1 hour'; CSU Equine Reproduction Lab: 'A healthy newborn foal should stand on its own within 1 hour of birth.' (https://vetmedbiosci.colostate.edu/erl/2024/02/15/foaling-1-2-3/)"
+    },
+    {
+     "claim": "Wrong choices: about a day / a week / a month",
+     "result": "ok",
+     "source": "https://horses.extension.org/?p=217",
+     "note": "eXtension: foals usually stand within 30 minutes to 1 hour; a day or more is far outside the normal range."
+    },
+    {
+     "claim": "Context: foal born with its eyes open",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Foal",
+     "note": "'Foals are born with eyes open.'"
+    },
+    {
+     "claim": "Context: drinks its mother's milk within about two hours",
+     "result": "ok",
+     "source": "https://vetmedbiosci.colostate.edu/erl/2024/02/15/foaling-1-2-3/",
+     "note": "'The foal should start nursing within 2 hours of birth.'"
+    },
+    {
+     "claim": "Context: within a few hours it can run beside her",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Foal",
+     "note": "'A foal will be able to run alongside of its dam within a few hours of birth.' eXtension's timeline: walks-runs for the first time within 90 minutes."
+    },
+    {
+     "claim": "Context: a newborn calf is up and drinking milk within a couple of hours",
+     "result": "ok",
+     "source": "https://beef.unl.edu/colostrum-newborn-calves",
+     "note": "Nebraska Extension: 'we like to see vigorous calves stand and nurse within two hours of birth.'"
+    },
+    {
+     "claim": "Stem: horses foal in spring, in a field, at night",
+     "result": "ok",
+     "source": "https://horses.extension.org/horse-behavior-at-foaling-time/",
+     "note": "Scene-setting only: studies find most mares foal at night (about 65-80% depending on the study); Northern Hemisphere foals are mostly born in spring. Nothing in the key depends on it."
+    }
+   ]
+  },
+  "c7f7ccb678": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Salmon eggs hatch in gravel nests in cold streams",
+     "result": "ok",
+     "source": "https://www.nps.gov/olym/learn/nature/the-salmon-life-cycle.htm",
+     "note": "'These eggs remain in the gravel throughout the winter'; Grokipedia Salmon: eggs incubate 40-150 days at 4-10 C."
+    },
+    {
+     "claim": "Key: the hatchling (alevin) lives on a yolk sac attached to its belly while hidden in the gravel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salmon",
+     "note": "Alevins 'remain buried and absorb their yolk sacs' for 2-12 weeks; NPS: 'tiny fish with the yolk sac of the egg attached to their bellies.'"
+    },
+    {
+     "claim": "Wrong choice: tiny insects drifting by",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salmon",
+     "note": "Insects and plankton are what fry eat after they emerge ('begin exogenous feeding'), not what the hidden alevin lives on in its first weeks."
+    },
+    {
+     "claim": "Wrong choices: green algae on the stones / food its parents bring it",
+     "result": "ok",
+     "source": "https://www.nps.gov/olym/learn/nature/the-salmon-life-cycle.htm",
+     "note": "Salmon give no parental care; Pacific salmon parents die after spawning ('Eventually, both the males and females die')."
+    },
+    {
+     "claim": "Context: when the yolk is used up it swims out and catches its own food; its parents never feed it",
+     "result": "ok",
+     "source": "https://www.nps.gov/olym/learn/nature/the-salmon-life-cycle.htm",
+     "note": "'When they have consumed all of the yolk sac and grown in size, these fish emerge from the gravel'; fry 'begin to feed'."
+    }
+   ]
+  },
+  "3b27c6a7b1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mayflies emerge from rivers in great numbers on summer evenings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayfly",
+     "note": "'Massive synchronous emergences' ('mayfly hatches'), in some species billions of individuals."
+    },
+    {
+     "claim": "Key: a winged mayfly usually lives about a day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayfly",
+     "note": "Grokipedia: adult life 'often lasting only hours to a single day', 'generally 1-2 days', a few larger species up to about a week; UKY: 'only live for a day or two'. 'Usually about a day' holds as the typical case."
+    },
+    {
+     "claim": "Wrong choices: about a month / a summer / a year",
+     "result": "ok",
+     "source": "https://www.uky.edu/Ag/CritterFiles/casefile/insects/mayflies/mayflies.htm",
+     "note": "No winged mayfly lives a month; even the longest-lived adults last about a week."
+    },
+    {
+     "claim": "Context: sometimes just a few hours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayfly",
+     "note": "'hours to a single day'."
+    },
+    {
+     "claim": "Context: no working mouth, never eats, lives only to mate and lay eggs",
+     "result": "ok",
+     "source": "https://www.uky.edu/Ag/CritterFiles/casefile/insects/mayflies/mayflies.htm",
+     "note": "'Mayfly adults do not have functional mouthparts'; 'do not feed'; Grokipedia: mouthparts 'vestigial and non-functional'."
+    },
+    {
+     "claim": "Context: months or even years underwater as a young mayfly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayfly",
+     "note": "Nymph stage 'from a few months to up to 3 years'; UKY: 'several years'. Background only (the nymph is T2's), not keyed."
+    }
+   ]
+  },
+  "e8b5641afc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A house mouse is born hairless and blind, weighing about a gram",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/House_mouse",
+     "note": "'Pups are born altricial, hairless, deaf, and blind, weighing about 1 gram each'; ADW: 'born naked and blind'."
+    },
+    {
+     "claim": "Key: it can have young of its own at about six weeks",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Mus_musculus/",
+     "note": "ADW: 'reach sexual maturity at 5-7 weeks'; Grokipedia: females 6-8 weeks, offspring 5-7 weeks; Merck Vet Manual about 6-8 weeks. 'About six weeks' sits in every range."
+    },
+    {
+     "claim": "Wrong choices: about six months / one year / two years",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Mus_musculus/",
+     "note": "All far past maturity; two years is about a captive mouse's whole life."
+    },
+    {
+     "claim": "Context: eyes open at about two weeks",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Mus_musculus/",
+     "note": "'open their eyes at 14 days'; Grokipedia 12-14 days."
+    },
+    {
+     "claim": "Context: stops drinking its mother's milk at about three weeks",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Mus_musculus/",
+     "note": "'are weaned at 3 weeks'; average weaning age 21 days."
+    },
+    {
+     "claim": "Context: in the wild most mice live less than a year and a half",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Mus_musculus/",
+     "note": "'In the wild, most mice do not live beyond 12-18 months'; Grokipedia gives a wild median survival of about 130 days."
+    }
+   ]
+  },
+  "aa100d1ea1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a horse grows old by about thirty",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Horse",
+     "note": "'The average lifespan of domestic horses is 25 to 30 years.'"
+    },
+    {
+     "claim": "Key: the giant tortoise can live more than 100 years",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/animals/aldabra-tortoise",
+     "note": "Smithsonian: Aldabra tortoises 'can reach ages of more than 100 years' and 'over 150 years'; Grokipedia Galapagos_tortoise: longevity 'exceeding 100 years in the wild'."
+    },
+    {
+     "claim": "Wrong choice: the African elephant",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/African_bush_elephant",
+     "note": "Wild maximum about 60-70 years, up to about 74 for females; none reaches 100."
+    },
+    {
+     "claim": "Wrong choice: the hippopotamus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hippopotamus",
+     "note": "Wild lifespan 35-50 years; captive ones can exceed 50; none near 100."
+    },
+    {
+     "claim": "Wrong choice: the mountain gorilla",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Gorilla_beringei/",
+     "note": "ADW: 'Gorillas can reach ages of 40 to 50 years'; Wikipedia Gorilla: 35-40 in the wild, mountain gorillas recorded over 40, captive gorillas over 50; none near 100."
+    },
+    {
+     "claim": "Context: some giant tortoises have passed 150",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jonathan_(tortoise)",
+     "note": "Jonathan, a Seychelles giant tortoise on Saint Helena, hatched no later than about 1832 (about 193-194 in 2026); Smithsonian: Aldabra tortoises 'over 150 years'. The context names no individual, so it survives Jonathan's death."
+    },
+    {
+     "claim": "Context: a wild African elephant seldom lives past 70",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/African_bush_elephant",
+     "note": "'typically achieve maximum lifespans of 60-70 years', 'up to 74 years for females'."
+    },
+    {
+     "claim": "Context: a hippopotamus or a gorilla in the wild seldom passes 50",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hippopotamus",
+     "note": "Hippo wild 35-50 years; gorilla 40-50 at most in the wild (ADW Gorilla_beringei; Wikipedia Gorilla: 35-40 in the wild)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine questions checked on the web (Grokipedia first, then ADW, Smithsonian, NPS, CSU, Nebraska Extension, UKY, PetMD). No overlap with science.json's keyed animal facts or with the keys of the listed sibling units. Minor, non-blocking: a rare Dalmatian puppy is born with a solid patch (a breed fault), so the Dalmatian key is the normal case; a winged mayfly's life ranges from minutes to about a week by species, so 'usually about a day' is the right typical figure."
+}

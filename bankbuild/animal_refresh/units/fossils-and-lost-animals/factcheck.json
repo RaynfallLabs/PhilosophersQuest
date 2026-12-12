@@ -1,0 +1,398 @@
+{
+ "unit": "fossils-and-lost-animals",
+ "questions": {
+  "7f3646e68a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: fossil shark teeth are the commonest fossils of any backboned animal (NHM: 'shark teeth are the most abundant vertebrate fossil'; Grokipedia: 'among the most abundant')",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/what-can-shark-teeth-tell-us.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a person grows just two sets of teeth (baby and permanent)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Human_tooth",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a shark loses and regrows teeth all its life",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/what-can-shark-teeth-tell-us.html",
+     "note": ""
+    },
+    {
+     "claim": "Key 'Tens of thousands': some species go through about 30,000 teeth (NHM); Grokipedia gives up to 30,000 for the great white and 20,000-40,000 for many species",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/what-can-shark-teeth-tell-us.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'A few dozen', 'A few hundred' and 'Tens of millions' are all far from the 20,000-40,000 sources give",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shark_tooth",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 30,000 teeth for some kinds; sharks shedding teeth for millions of years (sharks are some 420-450 million years old, so 'millions' is an understatement but true); cartilage seldom fossilises ('Cartilage breaks down more easily than bone and doesn't fossilise well')",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/what-can-shark-teeth-tell-us.html",
+     "note": ""
+    }
+   ]
+  },
+  "daf97c57c9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key 'The megalodon': its teeth reach about 18 cm, about the length of an adult hand (about 17-19 cm); its teeth are serrated (saw-edged)",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/megalodon--the-truth-about-the-largest-shark-that-ever-lived.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The great white': teeth usually about 5 cm, at most about 7 cm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shark_tooth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The whale shark': about 300 rows of tiny teeth about 3 mm long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Whale_shark",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The tiger shark': teeth about an inch (2-3 cm) across",
+     "result": "ok",
+     "source": "https://www.fossilera.com/fossils/tiger-shark-tooth-fossil",
+     "note": ""
+    },
+    {
+     "claim": "Context: megalodon means 'big tooth' (NHM: 'large tooth'; Grokipedia: 'big tooth shark')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Megalodon",
+     "note": ""
+    },
+    {
+     "claim": "Context: the biggest hunting shark that ever lived (Wikipedia: 'the largest macropredatory shark that ever lived'; Grokipedia: largest known shark species, an apex predator); died out millions of years ago (about 3.6 million)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Megalodon",
+     "note": ""
+    },
+    {
+     "claim": "Context: skeleton cartilage, known almost only from teeth ('Almost all fossil remains of megalodon are teeth'), up to about 18 cm; great white usually about 5 cm",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/megalodon--the-truth-about-the-largest-shark-that-ever-lived.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: whale shark teeth only about 3 mm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Whale_shark",
+     "note": ""
+    }
+   ]
+  },
+  "a952d6dfb3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: dinosaurs dominated the land for about 165 million years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dinosaur",
+     "note": ""
+    },
+    {
+     "claim": "Stem: trilobites were sea animals with a hard, jointed exoskeleton that lived on the sea floor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trilobite",
+     "note": "Simplification: most trilobites lived on the sea floor, but Wikipedia notes 'some swam, feeding on plankton'. 'Crawled the sea floor' is true of most and fine at grade 5."
+    },
+    {
+     "claim": "Key 'About 270 million years': about 521 to 251.9 million years ago, 'almost 270 million years'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trilobite",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 180, 500 and 900 million years are wrong (500 is the trap of 'appeared over 500 million years ago')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trilobite",
+     "note": ""
+    },
+    {
+     "claim": "Context: first about 521 million years ago, last about 252 million years ago; more than 20,000 kinds (Wikipedia: over 22,000 described)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trilobite",
+     "note": ""
+    }
+   ]
+  },
+  "7fb367ffe6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: trilobites had hard shells and a pair of feelers (antennae) on the head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trilobite",
+     "note": ""
+    },
+    {
+     "claim": "Key 'A crab': trilobites were arthropods, as crabs are; the only arthropod among the four choices",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/how-trilobites-conquered-prehistoric-oceans.html",
+     "note": "Which living arthropods are closest (chelicerates vs mandibulates) is debated, but any arthropod is closer kin than a mollusc or an echinoderm, so the key holds either way."
+    },
+    {
+     "claim": "Wrong choices: a clam and a sea snail are molluscs; a sea urchin is an echinoderm, related to sea stars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mollusca",
+     "note": ""
+    },
+    {
+     "claim": "Context: arthropods have jointed legs and a hard outer skeleton and include crabs, insects and spiders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropod",
+     "note": ""
+    }
+   ]
+  },
+  "bcd6289256": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: ammonite shells coiled and divided into chambers by thin walls (septa)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ammonoidea",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the biggest almost two metres across (Parapuzosia seppenradensis about 1.74-1.8 m; Wikipedia 'sometimes reaching 2 m')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ammonoidea",
+     "note": ""
+    },
+    {
+     "claim": "Key 'Octopuses and squid': ammonoids are 'more closely related to living octopuses, squid, and cuttlefish' than to nautiluses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ammonoidea",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: snails/slugs and clams/oysters are molluscs but not cephalopods; crabs are arthropods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mollusca",
+     "note": ""
+    },
+    {
+     "claim": "Context: ammonites were cephalopods, closer to octopuses and squid than to the nautilus; snails distant cousins; crabs not molluscs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ammonoidea",
+     "note": ""
+    }
+   ]
+  },
+  "8041aef6f4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: woolly mammoths found frozen in Siberia with skin and hair ('many frozen specimens with preserved soft tissue')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+     "note": ""
+    },
+    {
+     "claim": "Key 'Much smaller': ears about 38 cm long, far smaller than an African elephant's (about 2 m)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Woolly_mammoth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'Much bigger', 'About the same', 'Long and pointed' are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 38 cm long; small ears reduced heat loss and frostbite ('The small ears reduced heat loss and frostbite'); an African elephant's large ears help shed heat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+     "note": ""
+    }
+   ]
+  },
+  "e2725c1f3e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Great Pyramid built about 2580-2560 BCE, about 4,500 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Pyramid_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "Key 'The woolly mammoth': mainland mammoths gone about 10,000 years ago; Wrangel Island population until about 4,000 years ago (Grokipedia also gives 3,700)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The woolly rhinoceros': latest dated remains about 8,700 years ago (northeast Siberia)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Woolly_rhinoceros",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Smilodon': at latest 8,200 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smilodon",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The cave bear': latest remains about 24,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cave_bear",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'a small herd' on Wrangel Island in the Arctic Ocean until about 4,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Woolly_mammoth",
+     "note": "The Wrangel population numbered a few hundred at most; 'a small herd' is a fair child-level word."
+    }
+   ]
+  },
+  "7d1af2a1fd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Smilodon lived in the Americas in the Ice Age",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smilodon",
+     "note": ""
+    },
+    {
+     "claim": "Stem: about the size of a lion (S. fatalis 160-280 kg; male lions 150-250 kg)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion",
+     "note": ""
+    },
+    {
+     "claim": "Stem: upper canines up to about 28 cm (in the largest species, S. populator)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smilodon",
+     "note": "28 cm is S. populator, which was bigger than a lion (220-470 kg); the lion-sized one is S. fatalis. As 'up to' for the genus this holds."
+    },
+    {
+     "claim": "Stem/key: often called the saber-toothed tiger but 'not closely related to the tiger or other modern cats'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smilodon",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: megalodon a shark, mastodon a proboscidean, Dimetrodon a synapsid; none a cat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dimetrodon",
+     "note": ""
+    },
+    {
+     "claim": "Context: name from Greek smile (knife) + odous (tooth); its subfamily split from living cats' line about 20 million years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smilodon",
+     "note": ""
+    },
+    {
+     "claim": "Context: mastodon an elephant relative (extinct proboscidean, Mammut)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mastodon",
+     "note": ""
+    },
+    {
+     "claim": "Context: Dimetrodon a sail-backed animal that was not a dinosaur ('Dimetrodon is not a dinosaur')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dimetrodon",
+     "note": ""
+    }
+   ]
+  },
+  "f1b7fa4fd7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: today's sloths hang from rainforest branches and weigh about 3.6-7.7 kg (no more than a small dog)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sloth",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Megatherium a ground sloth of South America, extinct about 12,000 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Megatherium",
+     "note": ""
+    },
+    {
+     "claim": "Key 'An elephant': about 3,700-4,000 kg, 'comparable to an Asian elephant'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Megatherium",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a grizzly (males about 180-270 kg, Grokipedia Grizzly_bear), a horse (well under a tonne) and a giraffe (bulls 900-1,200 kg, Grokipedia Giraffe) are all far lighter than 4 tonnes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grizzly_bear",
+     "note": ""
+    },
+    {
+     "claim": "Context: reared up on hind legs with the tail as 'a third point of support', reaching branches about 4 m up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Megatherium",
+     "note": ""
+    },
+    {
+     "claim": "Context: a giraffe is taller but weighs only about a tonne",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giraffe",
+     "note": ""
+    }
+   ]
+  },
+  "7c0a0febac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: dodo had a large hooked beak and wings too small to fly with (flightless; wings under 20 cm)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dodo",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a dodo skeleton in a museum case",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "No complete specimen exists; museum skeletons are composites or casts. The stem does not claim one bird, so it holds."
+    },
+    {
+     "claim": "Key 'A pigeon': in the pigeon and dove family (Columbidae); closest living relative the Nicobar pigeon by DNA",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dodo",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: ostrich, vulture and turkey are not close relatives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": ""
+    },
+    {
+     "claim": "Context: early scientists took it for a small ostrich, a rail, an albatross or a vulture",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dodo",
+     "note": "'Puzzled by its size and its beak' is the writer's gloss on why; reasonable (ostrich for a big flightless bird, vulture for the hooked beak) and not stated as a quotation."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys verified on the web (Grokipedia, Wikipedia, the NHM). No unit-overlap problems found: T2 animals-of-the-ice-age explicitly leaves the mammoth's hair, Smilodon, the ground sloth's size, megalodon and the mammoths' late survival to this unit; the science bank keys ammonites only as index fossils. Notes only (no errors): some trilobites swam; 28 cm canines are S. populator's."
+}

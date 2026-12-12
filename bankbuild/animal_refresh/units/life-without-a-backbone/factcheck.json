@@ -1,0 +1,345 @@
+{
+ "unit": "life-without-a-backbone",
+ "questions": {
+  "6d63a0a8d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a slug's closest kin among the choices is a snail (slugs are land snails without a visible shell; same class Gastropoda, derived from shelled ancestors)",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/discover-nature/field-guide/land-snails-and-slugs",
+     "note": "MDC: 'Slugs are essentially the same thing as land snails; they are simply land snail species that do not develop visible shells'; Grokipedia Slug: 'slugs are derived from shelled gastropod ancestors'."
+    },
+    {
+     "claim": "Wrong: earthworm is a segmented worm (annelid), not a mollusc",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: leech is an annelid (Clitellata), kin of earthworms, not of snails",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leech",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a caterpillar is the larva of a butterfly or moth (an insect)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caterpillar",
+     "note": ""
+    },
+    {
+     "claim": "Stem: leopard slug (Limax maximus) is grey with dark leopard-like spots, active at night, found on walls and damp places",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Limax_maximus",
+     "note": "Grokipedia: 'pale yellowish-gray to light brown' with 'irregular black spots'; 'strictly nocturnal'. Walls listed among habitats by https://fieldofmar-e.schools.nsw.gov.au/fact-sheets/invertebrates/leopard-slug-fact-sheet."
+    },
+    {
+     "claim": "Context: some slugs keep a thin shell plate hidden under the skin (the leopard slug among them)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Limax_maximus",
+     "note": "'a thin, saddle-shaped calcareous plate embedded in the dorsal mantle'."
+    }
+   ]
+  },
+  "c9ed557f9c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the squid is the octopus's closest kin among the choices (both coleoid cephalopods, molluscs)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cephalopod",
+     "note": "Coleoidea 'encompasses all other extant cephalopods including squids, cuttlefish, octopuses'."
+    },
+    {
+     "claim": "Stem: common octopus crawls over rocky sea floor on eight arms lined with suckers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_octopus",
+     "note": "'primarily moves by crawling across substrates using its eight flexible arms'; rocky reefs; 'Each arm bears 180-400 suckers arranged in two longitudinal rows'."
+    },
+    {
+     "claim": "Context: a squid has eight arms plus two longer tentacles, all with suckers, ringing a big head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squid",
+     "note": "'eight arms and two longer tentacles equipped with suckers'; arms extend from the head 'in a circular arrangement'."
+    },
+    {
+     "claim": "Wrong: jellyfish (a cnidarian; tentacles sting)",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: sea star (an echinoderm; grips with tube feet)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Starfish",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: crab (an arthropod; a decapod like the lobster)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crab",
+     "note": "Decapoda 'including shrimps, lobsters, and prawns'."
+    }
+   ]
+  },
+  "498002abe4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a jellyfish has no brain and no heart",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+     "note": "'Lacking brains, blood, or even hearts, jellyfish are pretty simple critters.'"
+    },
+    {
+     "claim": "Context: a nerve net lets it sense light and smell",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+     "note": "'nerve net, allows jellyfish to smell, detect light, and respond to other stimuli'."
+    },
+    {
+     "claim": "Context: about 95 parts water in every 100",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+     "note": "'jellyfish are about 95 percent water'."
+    },
+    {
+     "claim": "Wrong: an earthworm has a small simple brain at its front end (cerebral ganglion above the pharynx, segment 3); also pseudo-hearts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": "Cerebral ganglion called a rudimentary brain; five pairs of aortic arches act as pseudo-hearts."
+    },
+    {
+     "claim": "Wrong: an octopus has a brain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Octopus",
+     "note": "'one central brain'."
+    },
+    {
+     "claim": "Wrong: a lobster has a brain and a heart",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lobster",
+     "note": "'The cephalothorax houses the brain'; blood 'pumped from a dorsal heart'."
+    }
+   ]
+  },
+  "24182ec965": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the sea star pries a clam open, pushes its stomach out through its mouth into the shell and digests the clam there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Starfish",
+     "note": "Starfish pry the shell open and insert the everted stomach into the gap; Grokipedia Starfish: the cardiac stomach is 'extruded through the mouth to envelop and digest prey externally'."
+    },
+    {
+     "claim": "Context: the gap need only be a fraction of a millimetre wide",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Starfish",
+     "note": "'need only be a fraction of a millimetre wide for the stomach to gain entry'."
+    },
+    {
+     "claim": "Context: a sea star pulls the shells apart 'with the suckers on its tiny tube feet'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Starfish",
+     "note": "Tube feet look like suction cups but grip by glue: Wikipedia, 'the gripping action is a function of adhesive chemicals rather than suction'; Hennebert, Santos and Flammang 2012, 'Echinoderms don't suck' (Zoosymposia 7, https://mapress.com/zs/article/view/16807): tube feet 'rely on adhesive secretions and not on suction'. Grokipedia still says suction, so this is the old picture children are taught. Fix: 'A sea star grips a clam's shells with the sticky tips of its many tiny tube feet and pulls them apart, ...'."
+    },
+    {
+     "claim": "Context: 'An octopus drills or cracks shells with its beak'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Octopus",
+     "note": "An octopus does not drill with its beak: Wikipedia, 'It used to be thought that drilling was done by the radula' but 'minute teeth at the tip of the salivary papilla are involved', with saliva dissolving the shell; the beak chips or cracks shells (Seattle Aquarium observations, on The Cephalopod Page: drilled 'with the radula and salivary papilla, or chipped with the beak', https://thecephalopodpage.org/smarts.php). Octopuses also often simply pull bivalves apart. (Grokipedia Octopus says 'The beak then drills or crushes shells', which the research does not support.) Fix: 'An octopus pulls a shell open or bores a tiny hole through it' or 'An octopus cracks shells with its beak'."
+    },
+    {
+     "claim": "Wrong choice: octopus (does not push out its stomach)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Octopus",
+     "note": "An octopus may pull clam shells apart too, but the stomach detail rules it out."
+    },
+    {
+     "claim": "Wrong choice: crab crushes shells with its claws",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crab",
+     "note": "Claws 'one typically for crushing and the other for cutting'."
+    },
+    {
+     "claim": "Wrong choice: sea urchin mostly scrapes seaweed off rocks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_urchin",
+     "note": "'grazing primarily on algae, kelp'; Aristotle's lantern of five teeth used to 'scrape and bite off algal films from rocky substrates'."
+    }
+   ]
+  },
+  "34117138ff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a lobster has no bones; its hard shell is an outer skeleton (chitin hardened with calcium carbonate)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lobster",
+     "note": "Shell 'primarily composed of chitin-protein fibers mineralized with calcium carbonate'; phylum Arthropoda."
+    },
+    {
+     "claim": "Context: a crab is built the same way, muscles fastened to the inside of its shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exoskeleton",
+     "note": "'Muscles attach directly to the inner surface of the exoskeleton or to internal invaginations known as apodemes'; Grokipedia Crab: 'muscles attached to the exoskeleton'."
+    },
+    {
+     "claim": "Wrong: a sea turtle's shell is bone joined to its backbone and ribs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turtle_shell",
+     "note": "Carapace 'consisting of fused thoracic ribs, vertebrae, and dermal bones'. (The leatherback's carapace is a mosaic of small bones under leathery skin; still bone, and a sea turtle has a backbone either way.)"
+    },
+    {
+     "claim": "Wrong: an armadillo's armour is plates of bone in its skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nine-banded_armadillo",
+     "note": "'composed of dermal ossifications known as osteoderms', 'topped with a keratin layer'."
+    },
+    {
+     "claim": "Wrong: a pangolin is a mammal with a backbone under keratin scales",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pangolin",
+     "note": "'Pangolins are mammals'; scales 'composed of both alpha- and beta-keratin'."
+    }
+   ]
+  },
+  "6443e86202": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an octopus's one hard part, its beak, is shaped like a parrot's beak",
+     "result": "ok",
+     "source": "https://dfo-mpo.gc.ca/species-especes/profiles-profils/giantpacificoctopus-pieuvregeantepacifique-eng.html",
+     "note": "Giant Pacific octopus: beak 'deeply set in the white flesh at the apex of its arms' and 'resembles a parrot's beak'; Grokipedia Cephalopod beak: 'analogous to a parrot's beak'."
+    },
+    {
+     "claim": "Stem: not a single bone; just one hard part; pours its body through narrow cracks",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/invertebrates/facts/octopus-facts",
+     "note": "'the only hard parts of their bodies: their beaks'; Grokipedia Octopus: beak 'the sole inflexible element'; Wikipedia: 'Most of the body is made of soft tissue, allowing it to squeeze through tiny gaps'."
+    },
+    {
+     "claim": "Context: beak made of tough chitin, in the mouth amid the arms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cephalopod_beak",
+     "note": "'a chitin-protein complex' within the buccal mass; Wikipedia Octopus: 'a sharp chitinous beak'."
+    },
+    {
+     "claim": "Context: bites prey with it and uses it to break into shells",
+     "result": "ok",
+     "source": "https://dfo-mpo.gc.ca/species-especes/profiles-profils/giantpacificoctopus-pieuvregeantepacifique-eng.html",
+     "note": "Uses the beak 'to help it crack crab'; it chips clam shells with the beak (https://thecephalopodpage.org/smarts.php). The context rightly does not say the beak drills."
+    },
+    {
+     "claim": "Wrong choices: a crab's claw, a shark's tooth, a snail's shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cephalopod_beak",
+     "note": "None describes the beak's shape."
+    }
+   ]
+  },
+  "38847cfa9f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an earthworm senses light with light-sensitive cells in its skin, most thickly at its front end",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": "No eyes; photoreceptor cells in the epidermis and prostomium, densest at the front; University of Illinois Extension (https://web.extension.illinois.edu/worms/anatomy/anatomy12.html): cells 'sensitive to light' in the front part, no eyes."
+    },
+    {
+     "claim": "Stem: the nightcrawler (Lumbricus terrestris) is a big earthworm that comes up at night to pull leaves into its burrow and retreats from light",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lumbricus_terrestris",
+     "note": "'commonly known as the common earthworm or nightcrawler'; emerges 'primarily at night to pull surface leaf litter ... into its tunnels'; 'strong photonegative behavior'; 110-200 mm, 'relatively large'."
+    },
+    {
+     "claim": "Wrong: tiny eyes on its head (earthworms have none)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": "Earthworms lack eyes and ocelli."
+    },
+    {
+     "claim": "Wrong: feelers on its head (none; only the prostomium lobe over the mouth)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: bristles on its sides (setae grip the soil; they do not sense light)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Earthworm",
+     "note": "Setae are chitinous bristles that anchor the body in movement."
+    }
+   ]
+  },
+  "94e7ff682f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a garden snail's eyes are at the tips of its long (upper) feelers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornu_aspersum",
+     "note": "'the larger posterior pair (ommatophores) with eyes at their tips'; MDC: 'The longer, upper pair bears the snail's eyes'."
+    },
+    {
+     "claim": "Context: it pulls them in when touched",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornu_aspersum",
+     "note": "'defensive retraction of tentacles upon contact or vibration'."
+    },
+    {
+     "claim": "Context: the short lower feelers near the mouth are for touching and tasting",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornu_aspersum",
+     "note": "Smaller pair 'for tactile exploration' and 'specialized for close-range tasting and chemosensory discrimination' (Grokipedia Snail says smell and touch; both are chemical senses)."
+    },
+    {
+     "claim": "Wrong: tips of short feelers; on its head beside its mouth; under the shell rim",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Snail",
+     "note": "'longer upper pair (ommatophores) equipped with eyespots at the tips'."
+    }
+   ]
+  },
+  "215c420423": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a clam has no head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bivalvia",
+     "note": "'As a group, bivalves have no head'."
+    },
+    {
+     "claim": "Context: no brain (only clusters of nerve cells)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bivalvia",
+     "note": "'The animals have no brain; the nervous system consists of a nerve network and a series of paired ganglia'; Grokipedia Clam: 'lacking a centralized brain'."
+    },
+    {
+     "claim": "Context: soft body between two hinged shells pulled shut by strong muscles; digs with a muscular foot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clam",
+     "note": "'two-part hinged shell'; 'powerful adductor muscles'; foot 'used for locomotion and burrowing'."
+    },
+    {
+     "claim": "Wrong: garden snail, slug and octopus all have heads carrying their eyes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Slug",
+     "note": "Slug head with two pairs of tentacles, upper pair with eyes; snail likewise (Grokipedia Snail); cephalopods have 'a prominent head' (Grokipedia Cephalopod)."
+    },
+    {
+     "claim": "Stem: most animals have a head at the front of the body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropod",
+     "note": "Arthropods, with a head (or a head fused into a cephalothorax), are about 84% of known animal species; true at grade level."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error. 24182ec965 (sea star) has two context errors and a sound key: tube feet grip by glue, not suction ('suckers'), and an octopus does not drill with its beak (it drills with the salivary papilla and radula, and pulls shells apart or chips them with the beak). Grokipedia carries both old claims (Starfish: suction; Octopus: 'The beak then drills'), so the fact sheet's F16, F20 and F21 should be corrected too. The beak-size squeeze rule is not keyed anywhere (good: NatGeo states it, but it is untested)."
+}

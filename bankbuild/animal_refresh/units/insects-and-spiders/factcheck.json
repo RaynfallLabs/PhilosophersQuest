@@ -1,0 +1,338 @@
+{
+ "unit": "insects-and-spiders",
+ "questions": {
+  "1ba1195382": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a monarch butterfly really has six legs",
+     "result": "ok",
+     "source": "https://monarchwatch.org/biology/",
+     "note": "Monarch Watch: monarchs 'look like they only have four legs'; 'the two front legs are tiny and curl up next to the thorax'; each of the three thoracic segments has a pair of legs."
+    },
+    {
+     "claim": "Stem: it seems to stand on only four thin legs; context: the two front legs are tiny, stay curled against the body, and it stands and walks on the other four",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nymphalidae",
+     "note": "Forelegs 'modified into non-functional, brush-like structures and held against the body'; adults walk on the middle and hind legs; the monarch (Danaus plexippus) is a nymphalid (Danainae)."
+    },
+    {
+     "claim": "Wrong choices Four, Eight, Ten are not a monarch's leg count",
+     "result": "ok",
+     "source": "https://monarchwatch.org/biology/",
+     "note": "Four is the trap the stem sets up; the real count is six."
+    },
+    {
+     "claim": "Context: 'every insect has six legs'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Scale_insect",
+     "note": "Overstated. Fly maggots are 'footless larvae' (https://en.wikipedia.org/wiki/Maggot), the adult females of some scale-insect families have no legs, and this unit's own millipede context counts a caterpillar (an insect) at up to 16 legs, so a careful reader meets a contradiction. Fix: 'A monarch is an insect, and insects have six legs.' or '...and a grown insect has six legs.'"
+    }
+   ]
+  },
+  "57f677aaad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a grasshopper's body has three parts, head, thorax and abdomen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": "'The body is divided into three primary regions: the head, thorax, and abdomen.'"
+    },
+    {
+     "claim": "Key: all six legs and the four wings grow from the thorax",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": "The prothorax bears the first pair of legs; the meso- and metathorax bear the second and third pairs and the wings; two pairs of wings (leathery forewings over broader hindwings). Grokipedia Insect: legs 'attached to the thorax', wings 'emerging from the meso- and metathorax'."
+    },
+    {
+     "claim": "Wrong choices placing legs or wings on the abdomen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect",
+     "note": "An adult insect's abdomen carries no legs or wings (cerci and, in females, an ovipositor only)."
+    },
+    {
+     "claim": "Context: the head carries the eyes and antennae; a grown insect's abdomen has no legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grasshopper",
+     "note": "Two compound eyes and the antennae are on the head. 'Grown insect' rightly sets aside caterpillar prolegs."
+    }
+   ]
+  },
+  "9fdfe2967a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: a dragonfly's two eyes cover nearly its whole head; a person's eye has a single lens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dragonfly",
+     "note": "Wikipedia: the head 'is dominated by the two compound eyes, which cover most of its surface'; Grokipedia Dragonfly: 'These eyes nearly cover the head surface'. Human eye is a single-lens eye (Grokipedia Compound eye)."
+    },
+    {
+     "claim": "Key: each eye has thousands of lenses (ommatidia)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dragonfly",
+     "note": "'up to 30,000 ommatidia' (overview: 'up to 28,000'); Wikipedia: 'nearly 24,000 ommatidia each'; Aeshna interrupta 22,650, Petalura gigantea 23,890. Over 12,000 in Somatochlora albicincta (https://www.pugetsound.edu/puget-sound-museum-natural-history/biodiversity-resources/insects/dragonflies/image-collection/eye-dragon). 'Thousands' holds."
+    },
+    {
+     "claim": "Wrong choices Dozens, Hundreds, Millions",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dragonfly",
+     "note": "All far from the counts of roughly 12,000 to 30,000."
+    },
+    {
+     "claim": "Context: 'from about 12,000 to 30,000, depending on the kind of dragonfly'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Dragonfly",
+     "note": "The upper figure is sourced. The 12,000 'floor' rests on one medium-sized species (Somatochlora albicincta, 'over 12,000'), and Wikipedia says the numbers are 'greater in the larger species', so tiny dragonflies (Nannophya pygmaea, the smallest) may well have fewer; no source gives a minimum. Fix: '...each with its own lens: up to about 30,000 in the biggest dragonflies.'"
+    },
+    {
+     "claim": "Context: they let it see almost all the way round itself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dragonfly",
+     "note": "'a nearly panoramic field of view spanning approximately 360 degrees'."
+    }
+   ]
+  },
+  "915aab6d4e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem and key: more than a million named kinds of insects, more than all other known animals put together",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect",
+     "note": "'over 1 million described species, representing approximately 80% of all known animal species'. Any share over half makes the stem true; sources run from about 70% to 85% by the total used."
+    },
+    {
+     "claim": "Wrong choices Fish, Mammals, Spiders",
+     "result": "ok",
+     "source": "https://wsc.nmbe.ch/",
+     "note": "Fish (tens of thousands), mammals (under 7,000) and spiders (54,391 in the World Spider Catalog) are each far below a million."
+    },
+    {
+     "claim": "Context: about three of every four named kinds of animals are insects",
+     "result": "ok",
+     "source": "https://www.pbs.org/wnet/nature/group/other-species/insect/page/2",
+     "note": "PBS: 'roughly three-fourths of all described animal species'; Grokipedia 80%; CSIRO 85%. 'About three in four' sits inside the range."
+    },
+    {
+     "claim": "Context: spiders number about 53,000 named kinds",
+     "result": "error",
+     "source": "https://wsc.nmbe.ch/",
+     "note": "Stale: the World Spider Catalog (version 27, updated 2026-12-11) lists 54,391 species, and the count grows by several hundred a year. Fix: 'Spiders, by comparison, number more than 50,000 named kinds.' (survives future additions)."
+    }
+   ]
+  },
+  "c7f88eb367": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a wolf spider dashes across a garden path and hides under a leaf",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wolf_spider",
+     "note": "Wolf spiders hunt on the ground 'rather than relying on webs', using speed; they are 'frequently encountered in human-modified landscapes such as gardens and homes' and shelter in leaf litter and under vegetation."
+    },
+    {
+     "claim": "Key: a spider is not an insect because it has eight legs, not six",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spider",
+     "note": "'eight walking legs'; spiders are arachnids, with 'the absence of antennae, wings, or compound eyes typical of insects'."
+    },
+    {
+     "claim": "Wrong choice: it has one body part, not three",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spider",
+     "note": "A spider has two body parts, 'the fused cephalothorax and the segmented abdomen', so 'one' is false."
+    },
+    {
+     "claim": "Wrong choices: spinning silk, hunting insects (shared with insects, so not the reason)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bombyx_mori",
+     "note": "Silkworm larvae (insects) extrude silk from a spinneret; dragonflies hunt flying insects (Grokipedia Dragonfly). Neither trait sets spiders apart."
+    },
+    {
+     "claim": "Context: spider 8 legs, 2 body parts, no antennae; insect 6 legs, 3 body parts, 2 antennae; silkworms spin silk, dragonflies hunt insects",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect",
+     "note": "Insect: three tagmata, 'a single pair of antennae', three pairs of legs. Spider facts as above."
+    }
+   ]
+  },
+  "18b749f012": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: the yellow garden spider hangs head-down at the centre of its round web, catching flies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Argiope_aurantia",
+     "note": "'positions itself head-down in the web's hub'; builds orb webs; prey includes 'flies, grasshoppers, beetles, wasps, and moths'; lives in gardens."
+    },
+    {
+     "claim": "Key: the silk comes out from the tip of its abdomen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spinneret",
+     "note": "Spinnerets are 'located on the ventral surface of the abdomen' near the rear end, fed by silk glands inside the abdomen. 'Tip of its abdomen' is a fair 5th-grade simplification."
+    },
+    {
+     "claim": "Wrong choices: glands in its mouth, its two front legs, the tips of its fangs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spider",
+     "note": "'All spiders possess spinnerets on the abdomen for producing silk'; fangs carry venom. The web-building garden spider makes no silk at mouth, legs or fangs. (Spitting spiders squirt a venom-glue from their fangs, and a disputed 2006-2011 claim gave tarantulas sticky threads from the feet, but neither touches the garden spider's web.)"
+    },
+    {
+     "claim": "Context: silk comes out of little nozzles called spinnerets at the rear tip of the abdomen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spinneret",
+     "note": "Spinnerets on the underside near the rear end; each spigot connects to silk glands in the abdomen."
+    },
+    {
+     "claim": "Context: a silkworm caterpillar's silk 'comes from glands by its mouth'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Bombyx_mori",
+     "note": "The glands are not by the mouth: they are long modified salivary (labial) glands that, in the last larval stage, fill most of the body cavity (over 15 cm long when full grown); only their outlet, the spinneret, sits on the lower lip by the mouth. Fix: 'A silkworm caterpillar is different: its silk comes out of a spout on its lower lip, by its mouth.'"
+    }
+   ]
+  },
+  "1b27a43a2b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the goliath birdeater is a tarantula of the rainforests of northern South America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Goliath_birdeater",
+     "note": "Range 'Venezuela, northern Brazil, Guyana, Suriname, and French Guiana', in tropical rainforest; Wikipedia: 'upland rainforest regions of Northern South America'."
+    },
+    {
+     "claim": "Stem: the heaviest spider on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Goliath_birdeater",
+     "note": "'the largest spider in the world by mass', up to 175 g (6.2 oz); Grokipedia: 'the heaviest arachnid'. (Second to the giant huntsman in leg span, which the stem does not contradict.)"
+    },
+    {
+     "claim": "Stem: its legs can spread as wide as a dinner plate",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/invertebrates/facts/goliath-birdeater",
+     "note": "Leg span 'up to 12 inches' (about 30 cm), the size of a large dinner plate; Grokipedia cites a source calling it 'the size of a dinner plate'."
+    },
+    {
+     "claim": "Key: it mostly eats insects and earthworms",
+     "result": "ok",
+     "source": "https://virginiazoo.org/animal/goliath-birdeater/",
+     "note": "Virginia Zoo: 'Diet consists mostly of earthworms'; National Geographic: 'Insects make up most of the Goliath diet'; Wikipedia: mostly 'other large arthropods, worms, and amphibians'."
+    },
+    {
+     "claim": "Wrong choices: birds and their eggs, fruit and seeds, nectar and pollen",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/invertebrates/facts/goliath-birdeater",
+     "note": "'Goliaths don't usually eat birds, but ... occasionally they do'; the stem asks what it MOSTLY eats, so birds are rightly wrong. It is a predator, never a fruit or nectar feeder."
+    },
+    {
+     "claim": "Context: it seldom catches a bird; a frog, a lizard or a mouse now and then",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Goliath_birdeater",
+     "note": "'primarily feeds on insects, earthworms, frogs, lizards, and small rodents'; rarely birds. Virginia Zoo: 'occasionally small rodents, amphibians, and reptiles'."
+    }
+   ]
+  },
+  "662ee7c252": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a desert scorpion hunts at night, pincers held out, stinger curled over its back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scorpion",
+     "note": "'Primarily nocturnal hunters'; highest diversity 'in desert and semi-desert habitats'; pedipalps 'modified into pincers'; tail 'curves forward over the body and ends in a venomous stinger'."
+    },
+    {
+     "claim": "Key: spiders are its closest kin among the four",
+     "result": "ok",
+     "source": "https://australian.museum/learn/animals/spiders/scorpions/",
+     "note": "'Scorpions are arachnids, which means that they are related to animals such as spiders, ticks, mites and harvestmen.' Grokipedia: phylogenomics places scorpions as sister to Tetrapulmonata (spiders and kin), with a genome duplication shared with spiders."
+    },
+    {
+     "claim": "Wrong choices: lobsters (crustaceans), wasps (insects), centipedes (myriapods)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wasp",
+     "note": "All three are arthropods outside the arachnids, so each is farther kin than spiders; pincers and stings are look-alikes, not kinship."
+    },
+    {
+     "claim": "Context: eight legs like a spider; classed with spiders, ticks and mites; a wasp is a six-legged insect",
+     "result": "ok",
+     "source": "https://australian.museum/learn/animals/spiders/scorpions/",
+     "note": "Arachnids have 'four pairs of legs'; Grokipedia Wasp: insects with 'three pairs of jointed legs arising from the thorax'."
+    }
+   ]
+  },
+  "0ceaefa6ab": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: thin, pale, eyeless, deep underground in Western Australia, up to 1,306 legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eumillipes_persephone",
+     "note": "'as many as 1,306 legs'; 'uniformly pale and cream-colored'; 'no eyes'; about 1 mm wide; from drill holes 15-60 m deep in the Great Western Woodlands, Eastern Goldfields of Western Australia. Males have fewer (one had 778), which 'up to' covers."
+    },
+    {
+     "claim": "Stem: more legs than any other animal known",
+     "result": "ok",
+     "source": "https://www.guinnessworldrecords.com/world-records/76269-most-legs",
+     "note": "Guinness and Wikipedia: the most legs of any animal, living or extinct. No later record found (searched 2026-12)."
+    },
+    {
+     "claim": "Key: a millipede (Eumillipes persephone, described 2021, first millipede with more than 1,000 legs)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eumillipes_persephone",
+     "note": "Described 2021 (Marek et al., Scientific Reports); 'the first millipede discovered to have 1,000 legs or more'; earlier record Illacme plenipes, 750. Style only: 'the first ... more than a thousand legs, though the name means thousand feet' reads oddly; 'the first to live up to its name, which means thousand feet' says what is meant."
+    },
+    {
+     "claim": "Wrong choice and context: a centipede has from 30 to 382 legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Centipede",
+     "note": "Leg pairs always odd, 'ranging from 15 to 191 pairs' (30 to 382 legs)."
+    },
+    {
+     "claim": "Wrong choice and context: a caterpillar has at most 16 legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caterpillar",
+     "note": "Three pairs of true legs and 'up to five pairs of prolegs' (A3-A6 and A10). Sawfly larvae are 'false caterpillars', not counted."
+    },
+    {
+     "claim": "Wrong choice: a velvet worm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Onychophora",
+     "note": "13 to 43 pairs of legs (26 to 86), never 1,306."
+    }
+   ]
+  },
+  "dd6020a9b1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: only female mosquitoes bite",
+     "result": "ok",
+     "source": "https://www.cdc.gov/mosquitoes/about/what-is-a-mosquito.html",
+     "note": "'Only female mosquitoes bite people and animals to get a blood meal.'"
+    },
+    {
+     "claim": "Wrong choices: only the males; males and females alike; only the young ones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mosquito",
+     "note": "CDC: 'The male's proboscis is not strong enough to pierce skin, and males do not feed on blood.' The young (larvae, 'wrigglers') are aquatic filter feeders and cannot bite."
+    },
+    {
+     "claim": "Context: she needs blood to make her eggs; males sip nectar and fruit juices and never bite",
+     "result": "ok",
+     "source": "https://www.cdc.gov/mosquitoes/about/what-is-a-mosquito.html",
+     "note": "'Female mosquitoes need a blood meal to produce eggs'; 'Both female and male mosquitoes use the proboscis to feed on flower nectar and fruit juices.' (A few kinds, e.g. Toxorhynchites, take no blood at all; that does not touch 'only a female drinks blood'.)"
+    },
+    {
+     "claim": "Context: a female can pass on germs that cause malaria",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mosquito",
+     "note": "Malaria parasites are 'transmitted exclusively by over 70 Anopheles species'; CDC lists malaria, dengue, West Nile."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two cross-question points: (1) the monarch context says every insect has six legs while the millipede context counts a caterpillar at up to 16; the fix to the monarch context removes the clash. (2) Changing counts: spiders 54,391 species (World Spider Catalog v27, 2026-12-11), so the 53,000 in the insects context is stale; E. persephone still holds the most-legs record (Guinness). Lane check: no question keys a fact the listed sibling units or the science bank own (scorpion sting, beetles as the biggest group, arachnids by name and the tick are only named in contexts)."
+}

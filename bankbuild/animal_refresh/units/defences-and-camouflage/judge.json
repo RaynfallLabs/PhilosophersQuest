@@ -1,0 +1,116 @@
+{
+ "unit": "defences-and-camouflage",
+ "questions": {
+  "97fff6aef5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Context: 'A porcupine cannot shoot its quills, as old stories say' reads two ways (the stories could seem to say it cannot).",
+     "fix": "'Old stories say a porcupine shoots its quills, but it cannot: they come away at a touch, or when it swings its tail at an attacker.'"
+    }
+   ]
+  },
+  "0e3f037eb7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d05d1585db": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Many people fear every scorpion they meet, BUT scientists have named more than 2,500 kinds' signals that the fear is overblown, so 'Nearly all of them' and 'About half of them' are ruled out and the test-wise kid takes the smallest number. Only two choices stay live, and the key is the extreme.",
+     "fix": "Drop the 'but' signal and let the misconception keep the big numbers live: 'Every scorpion carries a stinger at the tip of its tail, and scientists have named more than 2,500 kinds. About how many of those kinds have a sting that can kill a person?' Choices: 'About 25', 'About 250', 'About 1,000', 'Nearly all of them'."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The unit is how animals keep from being eaten; the key is how many kinds endanger people, so the stinger-as-defence frame of the first sentence drifts.",
+     "fix": "Keep the stinger in the stem as above; the context can add that the scorpion uses it both to kill prey and to fend off a meerkat or a bird."
+    }
+   ]
+  },
+  "ba8a830e67": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Making more takes over a week' sharpens sources that disagree (Wikipedia 'up to ten days', NPS 5 to 10 days, Grokipedia 10 to 14 days); NPS also gives 3 to 5 sprays.",
+     "fix": "'...but the skunk carries only enough for a few sprays, and making more can take as long as ten days.'"
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "Two questions in the unit open on a coyote (here and the porcupine).",
+     "fix": "Optional: make this attacker a fox or a bobcat."
+    }
+   ]
+  },
+  "bcb9c3b66a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "'What does an octopus squirt as it jets away?' asks the octopus's most famous trait in its most famous form; its own grade_note says it is taught from grade 1, and most 10-year-olds (and many 6-year-olds) know it from picture books and cartoons. The three wrong choices (slime, sticky threads, bitter oil) sound invented to a kid, so the key wins on familiarity and the question tests almost nothing.",
+     "fix": "Either (a) replace it with the sea urchin, which the map line and the scope name and no question asks: 'A long-spined sea urchin has no eyes and creeps over the rocks very slowly. When a hungry fish comes close, what can it do with its spines?' -> 'Swing them round to point at the fish'; wrong: 'Shoot them off at the fish', 'Fold them flat against its shell', 'Squirt ink from their tips' (Wikipedia, Sea urchin: diadematids 'can follow a threat with their spines'; F9); or (b) keep the octopus but key something a 5th grader must actually know, set as a challenge (for instance a 'which animal' question whose four choices each squirt or shed something real, with the octopus's ink as the clue)."
+    }
+   ]
+  },
+  "2adf3557d7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Holes punched by hail' fits 'edges' less well than the other three (holes sit inside a leaf, not on its edge), so a careful kid can set it aside.",
+     "fix": "'Edges shredded by hail'."
+    }
+   ]
+  },
+  "8e48b503c3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'A ladybug bleeds on purpose' states an intention as fact; reflex bleeding is a reflex set off by disturbance, so 'on purpose' is wrong and breaks the bank's no-intention rail.",
+     "fix": "'A ladybug bleeds by reflex, with no wound, from the knee joints of its legs, and its bitter blood tastes foul to birds.'"
+    }
+   ]
+  },
+  "afcfd9bad6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The 'logical reply': the stem says the white coat blends with the snow and the seal looks around, so any kid who has played Red Light, Green Light picks 'It freezes and keeps still' with no polar bear fact at all. 'Backs off' and 'charges straight at it' are weak against that setup.",
+     "fix": "Key the scope's fact, that camouflage can serve a hunter, through warning against hiding: 'Each of these animals catches smaller animals to eat. Whose colour hides it from the animals it hunts?' -> 'The polar bear'; wrong: 'The striped skunk', 'The seven-spot ladybug', 'The strawberry poison frog' (all hunters, all with warning colours). Keep the frozen stalk in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'no enemies to hide from' (people hunt them) and 'hard to see only while it keeps still' go past the sources.",
+     "fix": "'no natural enemies to hide from'; 'white on white it is hardest to see while it keeps still'."
+    }
+   ]
+  },
+  "e20e739326": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It is too small for a meal' is the weakest choice: no kid thinks a colour tells size.",
+     "fix": "'It tastes of nothing at all' or 'It will hop out of reach' would be livelier."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strand plan met (bodies 6, lives 2, worlds 1), and no science-bank fact is keyed (camouflage is never asked by name; no desert lizard; no mimicry). Two scope animals are never keyed: the sea urchin (named on map line G5.B6 and in the scope) and the stick insect (only in a context). Rewriting the octopus question as the sea urchin fills the first gap. Four questions need revising: the scorpion's 'but' tell, the octopus's picture-book ink, the ladybug context's 'on purpose', and the polar bear's logical reply. The warning-colour idea is carried by the frog and the ladybug, and the 'whose colour hides it' fix for the polar bear sets warning against hiding, which is the map line's core contrast."
+}

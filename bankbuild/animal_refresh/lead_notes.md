@@ -78,3 +78,10 @@ any older not_here line in units.json.
   T1**: in `body-coverings` (the pangolin's scales). `apes-rodents-and-hoofed-animals`
   keys a hoof as a nail round a toe tip. No other T1 unit keys keratin (the
   rhino's horn, a bird's beak) as its answer; name it in a context at most.
+- **Myths the sources still repeat (fact-checkers caught these):** a sea star's
+  tube feet grip with glue, not suction ("Echinoderms don't suck", Hennebert
+  et al. 2012); an octopus bores a shell with tiny teeth on its salivary
+  papilla and softening saliva, not with its beak; a camel's hump is fat, but
+  "holds no water at all" overstates it; a caribou's winter food is MOSTLY
+  lichens (about 70%), not almost entirely. Grokipedia still gives the old
+  sea star and octopus claims: check a second source.

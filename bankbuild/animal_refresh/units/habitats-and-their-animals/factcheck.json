@@ -1,0 +1,345 @@
+{
+ "unit": "habitats-and-their-animals",
+ "questions": {
+  "c332d787b7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: mantled howlers live in the rainforests of Central America (southern Mexico to Colombia and western Ecuador)",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Alouatta_palliata/",
+     "note": ""
+    },
+    {
+     "claim": "Stem: they roar at dawn in a chorus lasting many minutes (dawn choruses 'typically last 10-20 minutes')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Howler_monkey",
+     "note": ""
+    },
+    {
+     "claim": "Key 'Telling other troops where it is': the roars let groups locate each other without moving or risking fights; spacing between troops depends on the males' calls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mantled_howler",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'Waking up the rest of its troop', 'Calling its young back to the troop', 'Scaring birds away from its fruit': no source gives these as the howl's purpose",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Alouatta_palliata/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the roar carries up to about 5 km through the forest (Grokipedia: 4.8-5 km for howlers; Wikipedia on the mantled howler: 'can be heard from several kilometers')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Howler_monkey",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Each troop keeps to its own patch of trees, so the troops seldom have to fight'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Mantled_howler",
+     "note": "Mantled howlers are not territorial in that sense: 'Groups do not defend exclusive territories, but rather several groups have overlapping home ranges' (Wikipedia, Mantled howler); field studies of A. palliata also find overlapping ranges (Milton 1980; THERYA 2017). The roar spaces troops apart; it does not give each its own patch. Fix: 'A troop's roar tells the neighbouring troops where it is, and it can carry up to about 5 kilometres through the forest. Hearing each other, the troops can keep their distance, so they seldom meet and fight over the leaves and fruit they eat.'"
+    }
+   ]
+  },
+  "11e00ee7b8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: white-tailed deer range from southern Canada through the US and Mexico and beyond (Central America to Bolivia)",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+     "note": ""
+    },
+    {
+     "claim": "Key 'Where the woods meet open fields': ideal habitat has 'dense thickets (in which to hide and move about) and edges (which furnish food)'; preferred habitat is the ecotone between forest and field",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Deep inside thick, old forests': the understory 'becomes increasingly sparse as shading under the dense forest canopy increases'; deer rose when climax forests were cut",
+     "result": "ok",
+     "source": "https://content.ces.ncsu.edu/managing-edges-for-wildlife",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'On wide grassland far from trees' and 'On bare slopes above the trees': deer need cover beside their food; neither offers the most food for a browser",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/White-tailed_deer",
+     "note": ""
+    },
+    {
+     "claim": "Context: more sunlight at edges makes dense low growth; 'Deer are common edge species'; shade deep in an old forest leaves few low plants",
+     "result": "ok",
+     "source": "https://content.ces.ncsu.edu/managing-edges-for-wildlife",
+     "note": ""
+    }
+   ]
+  },
+  "c8fb62f0ed": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: bullfrogs breed in permanent water (ponds, lakes, swamps), not temporary pools",
+     "result": "ok",
+     "source": "https://virginiaherpetologicalsociety.com/amphibians/frogsandtoads/american-bullfrog/index.php",
+     "note": ""
+    },
+    {
+     "claim": "Key 'Their tadpoles take a year or more to grow up'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/American_bullfrog",
+     "note": "True in the north and middle of the range, not everywhere: 'Time to metamorphosis ranges from a few months in the southern part of the range to 3 years in the north' (Wikipedia); the Virginia Herpetological Society says the same ('from a few months in the south to 3 yr in Michigan and Nova Scotia'). Grokipedia and ADW give 1-3 years, so sources disagree, but the specialist sources are explicit. Fix the key: 'Their tadpoles often take a year or more to grow up' (or 'Their tadpoles can take years to grow up')."
+    },
+    {
+     "claim": "Wrong choice 'Their eggs take several months to hatch out': eggs hatch in 3-5 days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_bullfrog",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Their eggs must sink deep under water to hatch': eggs are laid as 'a thin, floating sheet' in shallow water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_bullfrog",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Their tadpoles hunt the small fish of the pond': tadpoles graze on algae, detritus and water plants, taking small invertebrates only occasionally",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_bullfrog",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'A bullfrog can stay a tadpole for one to three years before it turns into a frog, longest in the cold north'",
+     "result": "error",
+     "source": "https://virginiaherpetologicalsociety.com/amphibians/frogsandtoads/american-bullfrog/index.php",
+     "note": "Implies one year is the shortest; in the south it can be a few months. Fix: 'A bullfrog tadpole may change in a few months in the warm south, but farther north it stays a tadpole for one to three years, so its pond must never dry up.'"
+    },
+    {
+     "claim": "Context: eggs hatch in a few days; tadpoles graze on algae and water plants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_bullfrog",
+     "note": ""
+    },
+    {
+     "claim": "Context: a wood frog uses a spring pool because its tadpoles change in two or three months (6-12 weeks; field records 53-78 days)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wood_frog",
+     "note": ""
+    }
+   ]
+  },
+  "4130b00c33": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: North Carolina is the cold northern edge of the alligator's range ('The northern distributional limit remains in coastal North Carolina')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_alligator",
+     "note": ""
+    },
+    {
+     "claim": "Key 'It pokes its snout up through the ice': alligators keep their nostrils above the surface as it freezes ('snorkeling') and breathe now and then; documented at the Shallotte River Swamp Park, Ocean Isle Beach, NC",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/alligators-frozen-north-carolina-swamp-with-noses-above-ice",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: breathing through its skin, lying on top of the ice, sipping air bubbles: none is how an alligator survives a freeze (it breathes air through its nostrils)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_alligator",
+     "note": ""
+    },
+    {
+     "claim": "Context: nostrils up through the ice, lying still and breathing now and then until the thaw; alligators live mostly where winters are mild; the North Carolina coast is as far north as they reach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_alligator",
+     "note": "Grokipedia notes the historic range once reached southern Virginia; today's northern limit is coastal North Carolina, so the present-tense statement holds."
+    }
+   ]
+  },
+  "1d32267deb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: mountain goats climb cliffs in the Rocky Mountains; the cougar is the chief predator and the cliffs are 'the primary defense against predators'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountain_goat",
+     "note": ""
+    },
+    {
+     "claim": "Key 'A grippy pad inside each hoof': 'split, pliable hooves with soft rubbery pads with a hard outer lining'; 'inner pads that provide traction'",
+     "result": "ok",
+     "source": "https://www.nps.gov/noca/learn/nature/mountain-goats.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Hooves of solid, hard horn': only the outer rim is hard; the centre is a soft pad, so 'solid' is wrong",
+     "result": "ok",
+     "source": "https://www.nps.gov/noca/learn/nature/mountain-goats.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'Sticky hairs like a gecko's toes' and 'Thick tufts of fur on its soles': no source gives either",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountain_goat",
+     "note": ""
+    },
+    {
+     "claim": "Context: hard outer rim, soft spongy centre that grips; the two toes can spread apart ('cloven hooves that can spread apart'); cliffs where few predators follow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountain_goat",
+     "note": ""
+    }
+   ]
+  },
+  "f8d8c01d49": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Mexican cave fish lives its whole life in permanently dark caves of northeastern Mexico (about 30 cave populations)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexican_tetra",
+     "note": ""
+    },
+    {
+     "claim": "Key 'It has no eyes that can see': cave forms have lost functional eyes, with 'only empty sockets covered with skin'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mexican_tetra",
+     "note": "Not every cave population is fully blind (Micos cave fish 'only have limited sight'), but the blind cave fish the context names (e.g. Pachon) has none; fine at grade 5."
+    },
+    {
+     "claim": "Wrong choices: huge eyes for faint light, glowing, coal-black skin: the cave fish is blind and 'depigmented, pinkish-white'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexican_tetra",
+     "note": ""
+    },
+    {
+     "claim": "Context: no working eyes; skin pale pink, 'with no colour at all'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mexican_tetra",
+     "note": "Sources say 'depigmented, pinkish-white'. 'Pale pink, with no colour at all' reads as a contradiction to a child; suggested wording: 'its skin has no colour of its own, so it looks pale pink'."
+    },
+    {
+     "claim": "Context: finds its way and food by sensing water movement along its sides (lateral line) and with extra taste buds on its head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexican_tetra",
+     "note": ""
+    }
+   ]
+  },
+  "e9bb114a3e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the red-eyed tree frog lives in the trees of Central American rainforests; tadpoles grow up in water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agalychnis_callidryas",
+     "note": ""
+    },
+    {
+     "claim": "Key 'On a leaf hanging over a pond': 'Eggs are usually laid on a leaf directly above or very close to a body of water'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agalychnis_callidryas",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'In a floating clump in the pond', 'In a damp hole dug in the soil', 'In rainwater held in a plant': eggs are laid out of the water on leaves; no source gives bromeliads, tree holes or burrows",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Agalychnis_callidryas/",
+     "note": ""
+    },
+    {
+     "claim": "Context: lays in the rainy season; hatching tadpoles drop from the leaf into the water below and grow up there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agalychnis_callidryas",
+     "note": ""
+    },
+    {
+     "claim": "Context: a tadpole cannot live even a day out of water (ADW: up to 20 hours on land)",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Agalychnis_callidryas/",
+     "note": ""
+    }
+   ]
+  },
+  "29c0c3d59a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: river otters dive in rivers and eat mainly fish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_river_otter",
+     "note": ""
+    },
+    {
+     "claim": "Key 'The weasel family': 'family Mustelidae'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_river_otter",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The seal family': seals and sea lions are pinnipeds (Phocidae, Otariidae), a sister group to the musteloids",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pinniped",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'The beaver family' and 'The dog family': otters are mustelids, not rodents or canids",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mustelidae",
+     "note": ""
+    },
+    {
+     "claim": "Context: weasel family includes minks, badgers and wolverines; beavers and muskrats are rodents; seals and sea lions have families of their own",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mustelidae",
+     "note": ""
+    }
+   ]
+  },
+  "db992fffd8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: great blue heron stands still in marsh shallows and stabs fish with its pointed bill ('quick thrusts to stab fish')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_blue_heron",
+     "note": ""
+    },
+    {
+     "claim": "Key 'The snowy egret': 'a small to medium-sized heron in the family Ardeidae', the great blue heron's family",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Snowy_egret",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The sandhill crane': family Gruidae (cranes)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sandhill_crane",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The wood stork': family Ciconiidae, 'unequivocally a stork'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wood_stork",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The scarlet ibis': family Threskiornithidae (ibises and spoonbills)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scarlet_ibis",
+     "note": ""
+    },
+    {
+     "claim": "Context: egrets are herons; the snowy egret hunts in shallow marsh water (2-15 cm); a great blue heron 'may be mistaken for a sandhill crane'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_blue_heron",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two errors, both easy fixes. Howler context: mantled howler troops have overlapping home ranges, not their own patch. Bullfrog key and context: tadpoles take only a few months in the warm south (Wikipedia, Virginia Herpetological Society), so 'a year or more' needs 'often'. Notes only: the cave fish context's 'pale pink, with no colour at all' reads as a contradiction. No overlap found with the science bank (its bullfrog question keys populations; its marsh question keys a food web)."
+}

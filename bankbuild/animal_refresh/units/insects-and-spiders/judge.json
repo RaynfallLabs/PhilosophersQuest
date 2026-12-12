@@ -1,0 +1,113 @@
+{
+ "unit": "insects-and-spiders",
+ "questions": {
+  "1ba1195382": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'standing on what look like only four thin legs. How many legs does it REALLY have?' tells the reader the answer is not four, so 'Four', the trap the stem was built for, is dead. What is left is the bare six-leg rule, a grade 1-2 fact, against 'Eight' and 'Ten'.",
+     "fix": "Key the hidden legs, which is the wonder the stem sets up and is still in the unit's scope (F8): 'A monarch butterfly stands on a garden flower on only four thin legs, yet it is an insect, with six. Where are its other two legs?' Key 'Tiny, and curled up against its body'; wrong: 'Folded flat beneath its wings' / 'Turned into its two antennae' / 'Lost when it left its chrysalis'. The six-leg rule stays taught in the stem and in the spider question."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'every insect has six legs' clashes with maggots, legless scale insects, and the unit's own caterpillar with 16 legs (the fact-checker's error).",
+     "fix": "'A monarch is an insect, and a grown insect has six legs.'"
+    }
+   ]
+  },
+  "57f677aaad": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9fdfe2967a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'from about 12,000' as a floor rests on one medium-sized species; small dragonflies may have fewer (the fact-checker's note).",
+     "fix": "'...each with its own lens: up to about 30,000 in the biggest dragonflies.'"
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The stem describes the compound eye, and the key is only a size word. This is acceptable at T1 because the scope asks for the count, but the named thing (the compound eye) is never put to the reader.",
+     "fix": "Optional: name it in the context ('This is a compound eye...'), which the context already does."
+    }
+   ]
+  },
+  "915aab6d4e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'about 53,000 named kinds' of spiders is already out of date (World Spider Catalog: 54,391, and it grows every year).",
+     "fix": "'Spiders, by comparison, number more than 50,000 named kinds.'"
+    }
+   ]
+  },
+  "c7f88eb367": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "18b749f012": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: a silkworm's silk glands are not 'by its mouth'. They are long glands filling much of its body, and only the outlet sits on its lip (the fact-checker's error).",
+     "fix": "'A silkworm caterpillar is different: its silk comes out of a spout on its lower lip, by its mouth.'"
+    }
+   ]
+  },
+  "1b27a43a2b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Every 5th grader knows a spider is a hunter, so 'Fruit and seeds' and 'Nectar and pollen' are dead. The name 'birdeater' together with 'mostly' signals that birds are the trick. So the only real contest is birds against the key, and the key is the one meat-eating choice that is not birds.",
+     "fix": "Make the wrong choices other prey a big hunting spider might plausibly take, so only the fact decides: 'Insects and earthworms' / 'Birds and their eggs' / 'Fish from forest streams' / 'Bats from their roosts' (none is its usual food; 'mostly' covers the odd frog or mouse in the context)."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "'is the heaviest spider on Earth. Its legs can spread as wide as a dinner plate' are two record facts placed before a diet question. They set up the bird-eating expectation, so they mostly earn their place.",
+     "fix": "Optional: keep one ('the heaviest spider on Earth, as wide as a dinner plate') to shorten the stem."
+    }
+   ]
+  },
+  "662ee7c252": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0ceaefa6ab": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Context: 'the first millipede ever found with more than a thousand legs, though the name means thousand feet' reads oddly ('though' where 'at last' is meant).",
+     "fix": "'...described in 2021: the first millipede known to live up to its name, which means thousand feet.'"
+    }
+   ]
+  },
+  "dd6020a9b1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Only the young ones' is weak: few readers picture a young mosquito flying to a campfire. It is still a possible guess.",
+     "fix": "Optional: 'Only the biggest ones'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The scope is well covered: six legs and the thorax, compound eyes, the most kinds of animals, why a spider is not an insect, spinnerets, the goliath birdeater, the scorpion's kin, the record millipede and mosquito bites. Not keyed, with good reason: two antennae, ladybugs and aphids, honeybee wax and termites (owned elsewhere or kept as background). The monarch and spider questions both turned on leg counts (six; eight, not six); the monarch fix moves that question to the hidden forelegs, which separates them. For later units: T2 parasites-and-hosts and mouths-and-feeding-tools must not key 'only females bite' again (mouths' not_here already says so). T4 how-many-kinds-of-animals must not key 'most animals are insects' again. The scorpion question shares its stem shape with T2 arthropods' horseshoe-crab question ('Which animals are its closest kin?'), but the animal and the fact differ, which is fine. There is no science overlap. The fact-checker's context errors (every insect, the spider count, silkworm glands, the dragonfly's 12,000) are folded in above."
+}

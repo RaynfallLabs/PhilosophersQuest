@@ -1,0 +1,58 @@
+{"unit": "metamorphosis",
+ "questions": {
+  "df5869ee6d": {"verdict": "ok", "checks": [
+    {"claim": "Key: a mealworm is the larva of a beetle (the darkling beetle, Tenebrio molitor, family Tenebrionidae)", "result": "ok", "source": "https://grokipedia.com/page/Mealworm", "note": ""},
+    {"claim": "Mealworm is not a worm; it is a darkling beetle larva (second source)", "result": "ok", "source": "https://pubs.ext.vt.edu/ENTO/ENTO-283/ENTO-283.html", "note": ""},
+    {"claim": "Wrong: a moth (waxworms are moth larvae, mealworms are not)", "result": "ok", "source": "https://grokipedia.com/page/Mealworm", "note": ""},
+    {"claim": "Wrong: a fly; wrong: a cricket (crickets have no larva)", "result": "ok", "source": "https://grokipedia.com/page/Mealworm", "note": ""},
+    {"claim": "Stem: live mealworms are sold as food for pet reptiles and birds", "result": "ok", "source": "https://grokipedia.com/page/Mealworm", "note": ""},
+    {"claim": "Context: six jointed legs (six legs behind the head), which no true worm has", "result": "ok", "source": "https://ncparks.gov/ie-materials/year-beetle-classroom-resource-beetle-life-cycle/open", "note": ""},
+    {"claim": "Context: four stages egg, larva, pupa, adult; adult shiny dark brown to black", "result": "ok", "source": "https://grokipedia.com/page/Mealworm", "note": ""}
+  ]},
+  "44e1455df0": {"verdict": "ok", "checks": [
+    {"claim": "Stem: female monarch lays eggs singly on the underside of milkweed leaves; hatch in a few (3 to 5) days", "result": "ok", "source": "https://grokipedia.com/page/Monarch_butterfly", "note": ""},
+    {"claim": "Stem: milkweed is the only plant monarch caterpillars eat (sole host genus Asclepias; standard grade-level simplification)", "result": "ok", "source": "https://grokipedia.com/page/Monarch_butterfly", "note": ""},
+    {"claim": "Key: the first meal is the shell of its own egg, then it moves to the milkweed", "result": "ok", "source": "https://extension.umd.edu/resource/metamorphosis-life-stages-monarch-butterfly-milkweed-north-east-maryland", "note": "Also ASU Ask a Biologist and a US FWS field guide (eats the chorion first). Grokipedia says it eats 'the eggshell and tender milkweed tissues'; the order (shell first) is given by the other sources."},
+    {"claim": "Wrong: the milkweed leaf under it (it comes second, after the shell)", "result": "ok", "source": "https://askabiologist.asu.edu/monarch-life-cycle", "note": ""},
+    {"claim": "Wrong: nectar from a milkweed flower; a drink of dew (caterpillars chew leaves)", "result": "ok", "source": "https://grokipedia.com/page/Monarch_butterfly", "note": ""},
+    {"claim": "Context: grows to about 2,000 times its hatching weight in about two weeks (9 to 14 days)", "result": "ok", "source": "https://journeynorth.org/jnorth/tm/monarch/LarvaGrowthMass.html", "note": "Journey North gives 2,000 times in 9 to 14 days; Espace pour la vie gives 2,700 times; 'can grow to 2,000 times' is safe."}
+  ]},
+  "fa67ac6c8c": {"verdict": "ok", "checks": [
+    {"claim": "Stem: about two weeks of eating (larval stage 9 to 14 days)", "result": "ok", "source": "https://grokipedia.com/page/Monarch_butterfly", "note": ""},
+    {"claim": "Stem: spins a silk pad, hangs head down in a J, sheds its skin; pupates within about 24 hours of hanging", "result": "ok", "source": "https://archive.journeynorth.org/jnorth/tm/monarch/sl/13/text.html", "note": ""},
+    {"claim": "Key: the chrysalis is green dotted with gold", "result": "ok", "source": "https://grokipedia.com/page/Monarch_butterfly", "note": "'emerald-green chrysalis, adorned with gold flecks'; Journey North's 'gold necklace'."},
+    {"claim": "Wrong: a brown case like a dry leaf (brown chrysalises belong to other kinds, such as the black swallowtail; no brown monarch form found)", "result": "ok", "source": "https://espacepourlavie.ca/en/monarch-chrysalis-or-pupa", "note": "Rare monarch variants are blue-green with silver spots (zebra) or orange-pink-yellow lab lines; none brown."},
+    {"claim": "Wrong: a butterfly drying its wings (the pupa lasts 8 to 15 days); a bigger caterpillar (the last molt makes the chrysalis)", "result": "ok", "source": "https://archive.journeynorth.org/jnorth/tm/monarch/sl/13/text.html", "note": ""},
+    {"claim": "Context: one to two weeks inside the chrysalis (8 to 15 days)", "result": "ok", "source": "https://grokipedia.com/page/Monarch_butterfly", "note": ""}
+  ]},
+  "cfaeb7c21a": {"verdict": "ok", "checks": [
+    {"claim": "Stem: the wood frog lays early in spring in temporary woodland pools, one round (globular) egg mass", "result": "ok", "source": "https://grokipedia.com/page/Wood_frog", "note": ""},
+    {"claim": "Stem: the American toad breeds later in spring than the wood frog (March to July by place; late April to June in the north)", "result": "ok", "source": "https://animaldiversity.org/accounts/Anaxyrus_americanus/", "note": ""},
+    {"claim": "Key: American toad eggs are laid in long strings (spiral tubes) of jelly, two rows, many metres long", "result": "ok", "source": "https://animaldiversity.org/accounts/Anaxyrus_americanus/", "note": "ADW: '4000 to 8000 eggs in two rows', each row 6 to 20 m."},
+    {"claim": "Context: toad strings often wound around water plants; frogspawn in clumps", "result": "ok", "source": "https://www.wwt.org.uk/discover-wetlands/blog/how-to-tell-the-difference-between-frog-and-toad-spawn", "note": ""},
+    {"claim": "Wrong: a round clump of jelly (the wood frog's way)", "result": "ok", "source": "https://grokipedia.com/page/Wood_frog", "note": ""},
+    {"claim": "Wrong: one by one, each folded in a leaf (a newt's way)", "result": "ok", "source": "https://www.wwt.org.uk/discover-wetlands/blog/how-to-tell-the-difference-between-frog-and-toad-spawn", "note": ""},
+    {"claim": "Wrong: a foamy film on the surface (the bullfrog's way: up to 20,000 eggs in a foamy, floating film)", "result": "ok", "source": "https://animaldiversity.org/accounts/Lithobates_catesbeianus/", "note": ""}
+  ]},
+  "15a9e3e3be": {"verdict": "ok", "checks": [
+    {"claim": "Stem: a grown frog eats insects, spiders and worms; a tadpole has gills and a long swimming tail", "result": "ok", "source": "https://grokipedia.com/page/Frog", "note": ""},
+    {"claim": "Key: most tadpoles mostly eat algae scraped from surfaces", "result": "ok", "source": "https://grokipedia.com/page/Tadpole", "note": "'algae, periphyton, and microorganisms', scraped with 'a hard keratinous beak'. Second source: ADW, American toad tadpoles 'graze on aquatic vegetation (algae)'."},
+    {"claim": "Wrong: small fish; insects on the water; worms dug from mud (a few kinds of tadpole are carnivores, but 'mostly' and 'most tadpoles' hold)", "result": "ok", "source": "https://grokipedia.com/page/Tadpole", "note": ""},
+    {"claim": "Context: hard little beak; changes from plant-eater to hunter at metamorphosis", "result": "ok", "source": "https://grokipedia.com/page/Tadpole", "note": "'Plant-eater' for an algae grazer is the sources' own 'herbivorous'; acceptable at grade 5."}
+  ]},
+  "14a8bef286": {"verdict": "ok", "checks": [
+    {"claim": "Stem: the seven-spot lays clusters of yellow (orange or yellowish) eggs on leaves; they hatch in a few (3 to 5) days", "result": "ok", "source": "https://ipm.ucanr.edu/natural-enemies/sevenspotted-lady-beetle/", "note": "Hatching time from https://grokipedia.com/page/Coccinellidae."},
+    {"claim": "Key: the larvae look like tiny alligators, with six long legs", "result": "ok", "source": "https://ipm.ucanr.edu/home-and-landscape/lady-beetles/", "note": ""},
+    {"claim": "Context: seven-spot larvae dark (blackish, dark brown or grey) with orange or yellowish spots; bristly or spiny", "result": "ok", "source": "https://ipm.ucanr.edu/natural-enemies/sevenspotted-lady-beetle/", "note": "Spines or setae: Grokipedia Coccinellidae ('often spiny or covered in setae')."},
+    {"claim": "Context: feeds on aphids for 1 to 3 weeks (four instars), then pupates glued to a plant", "result": "ok", "source": "https://grokipedia.com/page/Coccinellidae", "note": "UC IPM: pupae 'glued to plant parts'."},
+    {"claim": "Context: the spotted beetle comes out of the pupa", "result": "ok", "source": "https://ucanr.edu/node/155217", "note": "A just-emerged adult is pale and its spots darken in over minutes (they begin to show within about 15 minutes); a fair simplification."},
+    {"claim": "Wrong: tiny red ladybugs with no spots; smooth green caterpillars; plump white legless grubs (lady beetle larvae all have six legs)", "result": "ok", "source": "https://grokipedia.com/page/Coccinellidae", "note": ""}
+  ]},
+  "a3ca835565": {"verdict": "ok", "checks": [
+    {"claim": "Stem: the female lays a pod of eggs in the soil with her ovipositor in late summer; eggs overwinter and hatch in spring", "result": "ok", "source": "https://grokipedia.com/page/Grasshopper", "note": "'laid in soil pods during late summer or fall'; 'overwinter and hatch in spring'. U Wyoming confirms diapause through winter."},
+    {"claim": "Key: tiny grasshoppers with no wings crawl out (the hatchling sheds its embryonic membrane at once and stands as a first-instar nymph)", "result": "ok", "source": "https://www.uwyo.edu/entomology/grasshoppers/field-guide/ghcycle.html", "note": "'looks like the adult except for its smaller size, lack of wings'."},
+    {"claim": "Wrong: full wings (only the adult has working wings); caterpillars; legless grubs (no larva or pupa in grasshoppers)", "result": "ok", "source": "https://grokipedia.com/page/Grasshopper", "note": ""},
+    {"claim": "Context: wing buds; sheds its skin four to six times; working wings only after the last shedding", "result": "ok", "source": "https://www.uwyo.edu/entomology/grasshoppers/field-guide/ghcycle.html", "note": "Grokipedia: 'Wing pads appear as external buds in early instars'."}
+  ]}
+ },
+ "unit_notes": ""}

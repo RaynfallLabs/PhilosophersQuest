@@ -1,0 +1,88 @@
+{
+ "unit": "dinosaurs",
+ "questions": {
+  "e9bfd6c6d1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context leaves a kid free to take 'terrible lizard' literally, as if dinosaurs were lizards.",
+     "fix": "Add: 'Dinosaurs were not lizards, though: the name was given before anyone knew how different they were.'"
+    }
+   ]
+  },
+  "1ace2c41d9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1a292b713c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Tonnes' is a word many US 5th graders do not use; 'more than ten elephants' carries the meaning, so this is polish only.",
+     "fix": "'weighed about 70 tonnes (metric tons), more than ten elephants'."
+    }
+   ]
+  },
+  "aca5d2b125": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "33895584f0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "high",
+     "what": "This is the dinosaur version of the spec's 'Which long-necked animal eats from tall trees?': horns on the face and a frill of bone behind the head make Triceratops to any young child, and it is the only famous name among the choices (Pachycephalosaurus and Parasaurolophus are unknown to most 5th graders, and Stegosaurus has no horns). The key wins on familiarity, and the real wonder (one of the biggest heads of any land animal) sits in the stem. 'Long, sharp horns on its face' also restates the name's own meaning ('three-horned face').",
+     "fix": "Keep Triceratops as the subject and key a part a 5th grader does not already know: 'Triceratops, a plant-eater with three horns and a bony frill, had one of the biggest heads of any land animal. What did it have at the very front of its jaws for nipping off plants?' -> 'A beak like a parrot's'; wrong: 'A row of sharp front teeth', 'Two short tusks', 'A long, grasping lip' (F16: 'tipped with a deep, narrow beak'; Grokipedia 'parrot-like beak')."
+    }
+   ]
+  },
+  "1dbb308224": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'probably swung its tail club ... at attackers such as T. rex' tells half of an open picture; a 2022 study of the ankylosaurid Zuul points to clubbing between rivals of its own kind too.",
+     "fix": "'...at attackers such as T. rex, and perhaps at rivals of its own kind'."
+    }
+   ]
+  },
+  "5a7f3ccb64": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "The stem names Stegosaurus and asks for its single most famous feature, the plates along its back, which the early-grade dinosaur lessons teach first. Only the sail and the 'ridge of horns' (the plates-or-spikes muddle) are live; the feather crest is dead.",
+     "fix": "Put the plates in the stem and key how they stood, using the honest old reconstructions as wrong choices: 'Stegosaurus carried tall, flat plates of bone along its back. How were they set?' -> 'In two rows, set in a zigzag'; wrong: 'In one row down the middle', 'In two rows, side by side in pairs', 'Lying flat, overlapping like roof tiles' (F17: 'alternating in a staggered double row'). Or swap the feather crest for 'A row of long, bony spikes', the toy-shop version, so all four are live."
+    }
+   ]
+  },
+  "0809f324eb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "It asks two things at once ('What covered its body, and how big was it?'), and the key's halves pair naturally (feathers with a turkey), as the film's halves do (scales with a man), so a test-wise kid sees two coherent pairs and two odd ones.",
+     "fix": "Optional: teach the feathers in the stem ('Velociraptor, a feathered hunter of what is now Mongolia with a big curved claw on each foot') and ask only its size: 'The size of a turkey', 'As tall as a grown man', 'The size of a horse', 'As small as a sparrow'."
+    }
+   ]
+  },
+  "fe865ff528": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0048e4183f": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strand plan met (kinds 3, past 6, bodies 1). 'T. rex' is written correctly throughout, Velociraptor is feathered and turkey-sized, and the asteroid and the 66-million-year date stay out of the keys (science T3 and geography T3 own them). The map's named animals are covered; Brachiosaurus appears only in a context and Pachycephalosaurus only as a wrong choice. The weak spot is the identification of famous dinosaurs by their signature features: Triceratops from its horns and frill is picture-book recall (high), and Stegosaurus's plates nearly so (medium). Ankylosaurus passes because Stegosaurus, the armoured dinosaur with a tail weapon, is a real mix-up beside it. No science-bank fact is keyed: the teeth question keys stripping and swallowing whole, not grinding teeth for grass."
+}
