@@ -1,0 +1,153 @@
+{
+ "unit": "how-predators-hunt",
+ "questions": {
+  "c5d4d4e1d4": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a Nile crocodile grabs large prey in its jaws, drags it into the water and holds it under until it drowns ('drag it into the water, and hold it underneath until it drowns')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nile_crocodile"},
+    {"claim": "Key, second source: 'dragging victims into water for drowning before consumption'", "result": "ok", "source": "https://grokipedia.com/page/Nile_crocodile"},
+    {"claim": "Stem: lies in the shallows for hours with only its eyes and nostrils showing ('only its eyes ... and nostrils are visible'; waits 'for hours, days, and even weeks')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nile_crocodile"},
+    {"claim": "Stem: zebra as Nile crocodile prey (Wikipedia photo of a Nile crocodile attacking a Burchell's zebra in Kruger)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nile_crocodile"},
+    {"claim": "Wrong: hauls it up the bank onto dry ground (a crocodile that seizes a drinking animal at the water's edge drags it into the water; land-hauling is recorded only for a few small kills like a bushbuck, not the zebra-at-the-river picture)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nile_crocodile"},
+    {"claim": "Wrong: lets go and trails it until it weakens (that is the Komodo dragon's way, not the crocodile's)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nile_crocodile"},
+    {"claim": "Wrong: pins it to the ground under its body (not described in any source)", "result": "ok", "source": "https://grokipedia.com/page/Nile_crocodile"},
+    {"claim": "Context: lies in wait for hours or even days for animals that come to drink or cross", "result": "ok", "source": "https://grokipedia.com/page/Nile_crocodile"}
+   ]
+  },
+  "b2354fc01e": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: a cheetah can run flat out only a short way (top speed held for only about 300 yards / 274 m, full sprints about 20 seconds; Grokipedia: 20-60 s over 200-300 m, muscles 'fatigue quickly')", "result": "ok", "source": "https://nationalzoo.si.edu/animals/cheetah"},
+    {"claim": "Stem: it stalks, creeping low, before the charge ('prolonged stalking phase'; crouches with head below shoulders under cover)", "result": "ok", "source": "https://grokipedia.com/page/Cheetah"},
+    {"claim": "Wrong: a gazelle can outrun it in a short race (the cheetah is the faster sprinter; the limit is how long it can sprint)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cheetah"},
+    {"claim": "Wrong: its eyes cannot pick out prey far away (it hunts by sight, scanning from a kopje or termite mound with 'a sharp, wide-angle view')", "result": "ok", "source": "https://nationalzoo.si.edu/animals/cheetah"},
+    {"claim": "Wrong: it catches prey with one big pounce (it chases, then hooks the prey's limbs or rump with its dewclaw to trip it)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cheetah"},
+    {"claim": "Context: holds top speed only about 20 seconds, a few hundred metres at most (Smithsonian 20 s / 274 m; Wikipedia chases average 173 m, longest 559 m)", "result": "ok", "source": "https://nationalzoo.si.edu/animals/cheetah"},
+    {"claim": "Context: then it must rest, panting (exhausted after a kill, rests panting 20-30 minutes)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cheetah"},
+    {"claim": "Context: 'so it creeps to within a hundred metres or less before it charges'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Cheetah", "note": "Stated as always. Smithsonian says it 'usually' creeps within 100 yards (91 m); Wikipedia gives 60-70 m in the open and about 30 m under cover, but says a chase in open country may start from up to 200 m; Grokipedia gives 50-200 m. Fix: 'so it usually creeps to within about a hundred metres before it charges'."},
+    {"claim": "Context: spots prey from far off, often from a termite mound", "result": "ok", "source": "https://grokipedia.com/page/Cheetah"},
+    {"claim": "Context: trips the animal with a swipe of a paw (the dewclaw on its forefoot) instead of pouncing", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cheetah"}
+   ]
+  },
+  "48a494e1f8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: wolves mostly kill young, old and sick or weak animals ('wolves primarily kill young, old, and debilitated animals')", "result": "ok", "source": "https://www.nps.gov/yell/learn/ys-24-1-understanding-the-limits-to-wolf-hunting-ability.htm"},
+    {"claim": "Key, second source: prey selection favours 'the elderly, juveniles' and those 'weakened by injury or malnutrition'", "result": "ok", "source": "https://grokipedia.com/page/Wolf"},
+    {"claim": "Stem: wolves set a herd running and follow, often for at least 1 km ('will often pursue prey for at least 1 km')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hunting_behavior_of_gray_wolves"},
+    {"claim": "Wrong: the biggest ones with the most meat (sources: they take the weaker animals; mass is needed to topple an adult elk, which is why it is hard)", "result": "ok", "source": "https://www.nps.gov/yell/learn/ys-24-1-understanding-the-limits-to-wolf-hunting-ability.htm"},
+    {"claim": "Wrong: whichever elk is nearest (wolves test prey for weakness before committing)", "result": "ok", "source": "https://www.livingwithwolves.org/how-wolves-hunt/"},
+    {"claim": "Wrong: the leaders running at the front (no source; the laggards are taken)", "result": "ok", "source": "https://wolfhaven.org/education/wolves/predation/"},
+    {"claim": "Context: wolves test a herd, and the young, old, sick and injured are the ones usually caught ('test their prey, sensing any weakness')", "result": "ok", "source": "https://www.livingwithwolves.org/how-wolves-hunt/"},
+    {"claim": "Context: wolves win by stamina, not speed ('endurance or coursing predators'; 'prolonged pursuits that exploit stamina over speed')", "result": "ok", "source": "https://grokipedia.com/page/Wolf"},
+    {"claim": "Context: can lope for hours (8-9 km/h 'for hours')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hunting_behavior_of_gray_wolves"},
+    {"claim": "Context: most of their hunts fail ('most wolf predation attempts usually fail')", "result": "ok", "source": "https://www.nps.gov/yell/learn/ys-24-1-understanding-the-limits-to-wolf-hunting-ability.htm"}
+   ]
+  },
+  "e05f0cfd4a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Harris's hawk hunts in family groups; flush and ambush ('One or two birds plunge into the brush far enough to scare the unfortunate critter out of its hiding spot', perched hawks waiting)", "result": "ok", "source": "https://www.audubon.org/magazine/better-know-bird-how-harriss-hawks-hunt-wolves-bring-down-prey"},
+    {"claim": "Stem: five birds (Bednarz's hawks 'lived together, most often in groups of five'); a breeding pair with grown young", "result": "ok", "source": "https://www.audubon.org/magazine/better-know-bird-how-harriss-hawks-hunt-wolves-bring-down-prey"},
+    {"claim": "Stem: cottontail as prey in the desert Southwest (desert cottontail 'the leading prey species in the north of Harris's hawk's range'); Arizona within range (Wikipedia photo of P. u. harrisi in Arizona)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Harris%27s_hawk"},
+    {"claim": "Wrong: red-tailed hawk (a solitary hunter; no group hunting in sources)", "result": "ok", "source": "https://www.audubon.org/magazine/better-know-bird-how-harriss-hawks-hunt-wolves-bring-down-prey"},
+    {"claim": "Wrong: golden eagle and peregrine falcon (Audubon notes they 'sometimes hunt in pairs', but a team of five, a family with grown young, is the Harris's hawk's alone; the stem's five-bird family excludes them)", "result": "ok", "source": "https://www.audubon.org/magazine/better-know-bird-how-harriss-hawks-hunt-wolves-bring-down-prey"},
+    {"claim": "Context: groups of two to six ('cooperative groups of two to six'; Grokipedia 2-6, occasionally 7)", "result": "ok", "source": "https://grokipedia.com/page/Harris's_hawk"},
+    {"claim": "Context: young stay with the parents for up to three years", "result": "ok", "source": "https://en.wikipedia.org/wiki/Harris%27s_hawk"},
+    {"claim": "Context: most other birds of prey hunt alone ('While most raptors are solitary')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Harris%27s_hawk"},
+    {"claim": "Context: flush from cover, take turns in a long chase (relay), swoop from every side (surprise pounce)", "result": "ok", "source": "https://www.audubon.org/magazine/better-know-bird-how-harriss-hawks-hunt-wolves-bring-down-prey"}
+   ]
+  },
+  "5743b534cc": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: pack-ice orcas charge the floe side by side to make a wave ('sometimes as many as seven alongside one another, would charge the ice floe creating a wave'; Pitman and Durban, NOAA, off the western Antarctic Peninsula, January 2009)", "result": "ok", "source": "https://www.nbcnews.com/news/amp/wbna42363295"},
+    {"claim": "Key, second source: 'swim in formation toward the ice floe, beating their tails to make a wave', which 'splashes over the seal, washing it into the ocean'", "result": "ok", "source": "https://www.discovermagazine.com/killer-whales-cooperate-for-a-meal-4828"},
+    {"claim": "Stem: a Weddell seal on a floe off Antarctica as their prey (14 Weddell seal attacks seen, 12 by wave-washing)", "result": "ok", "source": "https://www.nbcnews.com/news/amp/wbna42363295"},
+    {"claim": "Wrong: they leap up onto the floe to grab it (not described; the floe is washed or broken, the seal taken in the water)", "result": "ok", "source": "https://www.nbcnews.com/news/amp/wbna42363295"},
+    {"claim": "Wrong: they wait below until it has to dive in (the documented method is the wave, repeated for half an hour or more)", "result": "ok", "source": "https://www.discovermagazine.com/killer-whales-cooperate-for-a-meal-4828"},
+    {"claim": "Wrong: they call loudly to frighten it into the sea (not described in any account)", "result": "ok", "source": "https://www.nbcnews.com/news/amp/wbna42363295"},
+    {"claim": "Context: line up sometimes seven abreast; the wave washes the seal off or breaks the floe into pieces", "result": "ok", "source": "https://www.nbcnews.com/news/amp/wbna42363295"},
+    {"claim": "Context: they picked Weddell seals almost every time though most seals on the ice were of other kinds (Weddells about 15% of seals on floes, 14 of 15 kills; crabeaters more abundant)", "result": "ok", "source": "https://www.discovermagazine.com/killer-whales-cooperate-for-a-meal-4828"}
+   ]
+  },
+  "54b9d74411": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: prey climbing the slope is 'brought down by showers of loose sand which are thrown at it from below by the larva'; the larva also undermines the walls so they collapse", "result": "ok", "source": "https://en.wikipedia.org/wiki/Antlion"},
+    {"claim": "Key, second source: 'the antlion flicks sand toward it', which knocks it back or starts a slide toward the jaws", "result": "ok", "source": "https://agrilifetoday.tamu.edu/2025/06/10/pit-building-antlions-natures-sand-trap-killers/"},
+    {"claim": "Stem: cone-shaped pit in dry sand; larva buried at the bottom 'with only the jaws projecting above the surface'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Antlion"},
+    {"claim": "Wrong: shoots a sticky silk thread (larval silk is used only for the cocoon)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Antlion"},
+    {"claim": "Wrong: climbs out to chase it (the pit-builder waits at the bottom; no source has it leave the pit after prey)", "result": "ok", "source": "https://grokipedia.com/page/Antlion"},
+    {"claim": "Wrong: squirts a stinging spray (no spray in any source; the only missiles are sand)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Antlion"},
+    {"claim": "Context: jerks of its head flick the sand ('using its head to flip soil away in quick jerks')", "result": "ok", "source": "https://mdc.mo.gov/discover-nature/field-guide/antlion-larvae-doodlebug-larvae"},
+    {"claim": "Context: pulls the ant under the sand ('drags it below the pit'; 'the antlion pulls it under the sand')", "result": "ok", "source": "https://mdc.mo.gov/discover-nature/field-guide/antlion-larvae-doodlebug-larvae"},
+    {"claim": "Context: sucks out its insides (injects digestive juices through hollow jaws and sucks out the fluids)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Antlion"},
+    {"claim": "Context: flicks the empty husk out of the pit ('the dry carcass is flicked out of the pit')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Antlion"}
+   ]
+  },
+  "7b52775cf3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the archerfish knocks insects off overhanging plants with a jet of water", "result": "ok", "source": "https://en.wikipedia.org/wiki/Archerfish"},
+    {"claim": "Stem: silvery fish with dark vertical bands ('silvery sheen, often accented by dark vertical bands'); lives in mangroves and estuaries", "result": "ok", "source": "https://grokipedia.com/page/Archerfish"},
+    {"claim": "Wrong: splashes it off with a flick of its tail (it shoots from its mouth)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Archerfish"},
+    {"claim": "Wrong: tugs at the plant's roots to shake it (not in any source)", "result": "ok", "source": "https://grokipedia.com/page/Archerfish"},
+    {"claim": "Wrong: waits beneath the leaf until it falls (it brings the prey down by shooting, or leaps for prey within reach)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Archerfish"},
+    {"claim": "Context: tongue against a groove in the roof of the mouth makes a channel; the gill covers contract to force the water out", "result": "ok", "source": "https://en.wikipedia.org/wiki/Archerfish"},
+    {"claim": "Context: knocks insects off leaves a metre or more above the water (Wikipedia up to 3 m; Grokipedia accurate to 1.5-2 m)", "result": "ok", "source": "https://grokipedia.com/page/Archerfish"},
+    {"claim": "Context: gulps the insects when they fall (jets 'knock insects ... into the water')", "result": "ok", "source": "https://grokipedia.com/page/Archerfish"}
+   ]
+  },
+  "74952b768f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the female gives off 'a scent that mimics the sex pheromones emitted by the female of one or more species of moth', so she catches male moths", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bolas_spider"},
+    {"claim": "Key, second source: females 'release volatile compounds that imitate the sex pheromones of female moths to attract males'", "result": "ok", "source": "https://grokipedia.com/page/Bolas_spider"},
+    {"claim": "Stem: adult female spins no web; a sticky blob on a short silk line, swung (not thrown) at moths; hunts at night from twigs and leaves", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bolas_spider"},
+    {"claim": "Stem: the moths that come are nearly all males (main prey male moths; M. hutchinsoni over 90% from two moth species)", "result": "ok", "source": "https://grokipedia.com/page/Bolas_spider"},
+    {"claim": "Wrong: a glow from her sticky blob (no light lure; lures are chemical only)", "result": "ok", "source": "https://grokipedia.com/page/Bolas_spider"},
+    {"claim": "Wrong: a hum like a female moth's wings (no sound made; the spider may hear the moth, not the reverse)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bolas_spider"},
+    {"claim": "Wrong: a sweet smell like a flower's (the scent copies a female moth's sex pheromone, which draws males only)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bolas_spider"},
+    {"claim": "Context: by day she rests looking like a bird dropping", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bolas_spider"}
+   ]
+  },
+  "4522d8288a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the ogre-faced (net-casting) spider holds its net with its front four legs and, when prey walks across the spot below, drops the net onto it ('the spider plunges its net downward to envelop and entangle it')", "result": "ok", "source": "https://australian.museum/learn/animals/spiders/net-casting-spiders/"},
+    {"claim": "Key, second source: grasps 'a small rectangular snare of woolly, cribellate silk between their front four legs' and lunges 'forward for ground-dwelling insects'", "result": "ok", "source": "https://grokipedia.com/page/Deinopis"},
+    {"claim": "Stem: hangs head-down at night; two huge eyes (the posterior median eyes, 'the largest simple eyes among arthropods'); beetles among its prey", "result": "ok", "source": "https://grokipedia.com/page/Deinopis"},
+    {"claim": "Wrong: spits a stream of sticky glue (that is the spitting spider's method, not the net-caster's)", "result": "ok", "source": "https://australian.museum/learn/animals/spiders/net-casting-spiders/"},
+    {"claim": "Wrong: swings a sticky ball on a thread (that is the bolas spider's method)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bolas_spider"},
+    {"claim": "Wrong: lowers a sticky line to snag its legs (not this spider's method)", "result": "ok", "source": "https://grokipedia.com/page/Deinopis"},
+    {"claim": "Context: small, stretchy net of woolly silk between its four front legs; coiled threads stretch and tangle the prey ('wool-like cribellate silk, whose coiled lines are designed to stretch and entangle prey')", "result": "ok", "source": "https://australian.museum/learn/animals/spiders/net-casting-spiders/"},
+    {"claim": "Context: its huge eyes let it see in near darkness ('large forward facing eyes that help them to see at night'; light sensitivity for near-darkness)", "result": "ok", "source": "https://australian.museum/learn/animals/spiders/net-casting-spiders/"}
+   ]
+  },
+  "285a0b97d2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the tail tip looks like a spider (a bulb 'bordered by long drooping scales' that 'appear like appendages of an arthropod'; scale projections 'resembling spider legs')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spider-tailed_horned_viper"},
+    {"claim": "Stem: western Iran ('endemic to the western Zagros Mountains of Iran'); grey-brown colouring that blends with limestone and gypsum rock", "result": "ok", "source": "https://grokipedia.com/page/Spider-tailed_horned_viper"},
+    {"claim": "Stem: small birds come to peck at the tail and the viper strikes (lures 'insectivorous birds to within striking range')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spider-tailed_horned_viper"},
+    {"claim": "Wrong: a caterpillar / a small beetle / an earthworm (this tail copies a spider; worm- or caterpillar-like tail lures belong to other snakes)", "result": "ok", "source": "https://grokipedia.com/page/Spider-tailed_horned_viper"},
+    {"claim": "Context: bulb fringed with long thin scales like a spider's legs; wagged so it looks like a running spider (moved in a figure-of-eight, faster when birds are near)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spider-tailed_horned_viper"},
+    {"claim": "Context: birds such as warblers and shrikes (Isabelline shrike; five warbler species)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spider-tailed_horned_viper"}
+   ]
+  },
+  "972c98d6da": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'a pink, worm-like structure on the tongue', 'often wiggled'", "result": "ok", "source": "https://grokipedia.com/page/Alligator_snapping_turtle"},
+    {"claim": "Key, second source: ambush predators 'stay motionless in the water and reveal the worm-like appendage on their tongues to lure unsuspecting prey'", "result": "ok", "source": "https://nationalzoo.si.edu/animals/alligator-snapping-turtle"},
+    {"claim": "Stem: lies motionless on the river bottom 'with its mouth agape'; algae on its shell camouflage it among muddy river beds; eats fish", "result": "ok", "source": "https://nationalzoo.si.edu/animals/alligator-snapping-turtle"},
+    {"claim": "Wrong: a glowing spot on the roof of its mouth (no light; that idea belongs to deep-sea anglerfish)", "result": "ok", "source": "https://grokipedia.com/page/Alligator_snapping_turtle"},
+    {"claim": "Wrong: a sweet smell from its open jaws (the lure works by sight and movement, 'mimicking prey movement')", "result": "ok", "source": "https://grokipedia.com/page/Alligator_snapping_turtle"},
+    {"claim": "Wrong: a shiny, fish-shaped patch on its chin (no such structure)", "result": "ok", "source": "https://nationalzoo.si.edu/animals/alligator-snapping-turtle"},
+    {"claim": "Context: a frogfish lures with the tip of a fin spine on its snout (first dorsal spine 'adapted into a tentacle on the snout used as a lure', tipped with the esca)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Frogfish"}
+   ]
+  }
+ },
+ "unit_notes": "10 ok, 1 uncertain, 0 errors. b2354fc01e (cheetah): the context says it creeps 'to within a hundred metres or less', stated as always; sources give 'usually within 100 yards' (Smithsonian), 30-70 m typical but chases from up to 200 m in the open (Wikipedia, Grokipedia 50-200 m). Add 'usually'. e05f0cfd4a (Harris's hawk): golden eagles and peregrines sometimes hunt in pairs (Audubon); the stem's five-bird family team is what keeps those wrong choices wrong, so keep 'five birds' and 'their grown young' in any revision. Every fact was sourced; nothing was keyed from memory."
+}

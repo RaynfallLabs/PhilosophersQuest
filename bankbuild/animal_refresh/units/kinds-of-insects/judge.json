@@ -1,0 +1,101 @@
+{
+ "unit": "kinds-of-insects",
+ "questions": {
+  "7c3d581d0a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Its hard back wings' can be read as 'the hard wings on its back', which is true of the elytra; most readers take 'back' as 'rear' beside 'front', but a literal reader could defend it.",
+     "fix": "Use 'Its hard rear wings' or swap the choice for the M2 misconception, 'A hard case of its thorax, like a lid'."
+    }
+   ]
+  },
+  "841cdec95d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key alone says what the part does ('that keep it steady'); the wrong choices only say what or where it is. 'Two stubs left after they broke off' is a thin choice, since every housefly would have to break both.",
+     "fix": "Give each choice a job or none: e.g. 'Two flaps that lock onto its front wings', 'Two folds kept under its front wings for gliding', 'Two tiny knobs that keep it steady', 'Two scales that cover its breathing holes'."
+    }
+   ]
+  },
+  "a6f175be32": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three wrong choices come from outside the butterfly (pollen, nectar sugar, leaf dust); the key is the only one from its own body, so a test-wise kid picks it as the odd one out without knowing the scales.",
+     "fix": "Swap 'Dust from the leaves it rested on' for a wrong choice from the butterfly's own body, e.g. 'Tiny eggs it was about to lay' or 'Wax that coats its body', so the set is two from outside and two from the butterfly."
+    }
+   ]
+  },
+  "d781583d72": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The stem gives a MALE wings 'nearly a foot across'. The fact sheet itself says females are the larger sex, and measured males span about 17.5 to 23 cm; 'nearly a foot' fits the species at its biggest, not a male.",
+     "fix": "'A male atlas moth rests on a tree trunk in a forest in Malaysia. His wings stretch wider than a man's hand; atlas moths are among the largest moths alive. What are the feelers on his head like?'"
+    }
+   ]
+  },
+  "b54f40c877": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'People call it a velvet ant' is a distancing phrase that hints the name is wrong, weakening 'An ant', the misconception the question exists to test.",
+     "fix": "'A velvet ant, fuzzy and red-and-black with no wings, scurries across a sandy yard in Georgia on a hot summer afternoon. Which kind of insect is it?'"
+    }
+   ]
+  },
+  "e0400c50dd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context names cicadas and treehoppers as true bugs, which answers the treehopper question (02087c0897) if both are drawn.",
+     "fix": "Context: 'A stink bug pushes its beak into a plant and sucks the sap, as aphids do...' (leave cicadas and treehoppers to their own question)."
+    }
+   ]
+  },
+  "02087c0897": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "206cbc9aab": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "88f548ef3d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5bd0ec104c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Ants' and 'Honeybees' are close kin of each other, so a test-wise kid strikes both (if one were termites' closest kin, so nearly would the other) and narrows to two.",
+     "fix": "Swap 'Honeybees' for 'Earwigs' (or 'Stick insects'), keeping 'Ants' for the white-ant mix-up."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says a 2007 DNA study 'showed' the cockroach link; the link was proposed from 1934 on and the study confirmed it.",
+     "fix": "'a DNA study in 2007 confirmed that their closest living kin is a wood-eating cockroach...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on the groups and their signs: beetles (elytra), flies (halteres), butterflies and moths (scales; feathery feelers), the bees-wasps-ants group (the velvet ant), true bugs (the stink bug; the treehopper's kin), dragonflies (resting wings), the cricket group (the giant weta) and termites as cockroaches. Strands kinds 8, bodies 2, as planned; groups are called groups, never orders. No answer keyed twice; nothing from insects-and-spiders, arthropods (beetles as the biggest group), metamorphosis, complete-and-incomplete-metamorphosis or insect-societies is re-keyed. Two pairs of questions lean on each other: the ladybug question's context makes the ladybug a beetle (the stink-bug question's ladybug decoy), and the stink-bug context names the treehopper's kin. The atlas moth's size (high) and the butterfly powder's odd-one-out choice set (medium) keep the unit from passing."
+}

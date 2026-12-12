@@ -1,0 +1,94 @@
+{
+ "unit": "insect-societies",
+ "questions": {
+  "3272670ebe": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Three choices name sons and only the key names none, so the key is the one choice of its kind; and the stem's hedge 'nearly every one of them hatched from... the same queen' sits oddly beside the key's 'All of them'.",
+     "fix": "Balance the set two and two: swap 'Most are sons, a few daughters' for 'Most are daughters, a few sons' (the real trap for a kid who knows a hive holds some males). Optionally drop 'nearly' or say 'hatched from eggs laid by one queen'."
+    }
+   ]
+  },
+  "acc8561324": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only job outside the hive; the three wrong choices are all indoor chores, and foraging is also the one bee job every kid already pictures. A guesser who knows nothing of the age ladder lands on it as the odd one out.",
+     "fix": "Swap 'Cleans out cells for the queen's eggs' for 'Guards the hive's entrance from robbers' (the job that comes just before foraging, and a real near-miss), so two choices are at or beyond the door."
+    }
+   ]
+  },
+  "5b519f408e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c82aae512d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "All three wrong choices are ways of eating the leaves (as food, fed to larvae, stored to eat); the key is the only one that does not eat them, so a test-wise kid picks the odd one out without knowing the fungus garden.",
+     "fix": "Swap 'Feed them whole to their larvae' for a non-food use that is plainly wrong, e.g. 'Build the walls of their nest', so the set is two eating and two using."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context calls the fungus 'the workers' main food' and says they lap only 'a little sap'; the fact sheet's own sources disagree (Wikipedia: adults feed on leaf sap; Quinlan and Cherrett found sap can meet most of a worker's energy needs).",
+     "fix": "Context: 'In the nest the ants chew the leaves into a mulch and grow a garden of fungus on it; the fungus feeds the larvae, and the workers eat it too. Workers also drink sap from the leaves they cut, but the leaves themselves feed the fungus.'"
+    }
+   ]
+  },
+  "85e75eaeb8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Stops at a new spot almost every night' tells the reader the colony has no time to build, which undercuts the three built shelters (a soil mound, sewn leaves, chewed paper) and leaves the living nest as the only shelter that fits a nightly move; it is also the only choice not made of a building material.",
+     "fix": "Cut the nightly-move clause from the stem: 'During its wandering weeks, an army ant colony of hundreds of thousands raids through the rainforest by day. What shelters the queen and the young at night?' Let the context carry the new spot each night."
+    }
+   ]
+  },
+  "74c468c950": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Honeypot ants nest under the dry lands of...' reads awkwardly.",
+     "fix": "'Honeypot ants nest underground in the dry lands of the American Southwest and Mexico.'"
+    }
+   ]
+  },
+  "cf3374ba80": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6f47f430cb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The wrong choice 'A king with several queens' happens in some mound-building termites (Macrotermes, where several females may found a colony with one king), and the stem's swarm comes out of a mound and asks about 'each new colony', so a well-read student can defend it: two arguable answers.",
+     "fix": "Stem: 'Thousands of winged termites pour out of a crack in the ground... In most termites, which of them go on to start a new colony?' Replace 'A king with several queens' with 'A queen and a soldier, as a pair' (wrong in every termite)."
+    }
+   ]
+  },
+  "7494a99117": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "44c0d26f5e": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts that cover the scope: the queen's daughters, a worker's jobs by age, the drones turned out, the leafcutters' fungus, the army ants' bivouac, the honeypot repletes, the weaver ants' larval silk, the termite king and queen, the fire-ant raft and the bumblebee's one-year colony. Strand lives 10, as planned. No answer is keyed twice; nothing science, animal-builders (wax glands, termite mounds), how-animals-communicate (dance, scent trails, the circular mill) or living-in-groups ('colony') keys is re-keyed. The unit's recurring weakness is the wonder key standing out against three ordinary choices of one kind (acc8561324, c82aae512d, 85e75eaeb8): fix the choice sets, not the facts. Two keys rest on linked bodies (the bivouac and the raft); they are different facts and the scope asks for both, but the army-ant question primes the raft if both are drawn. The workers' defence of the nest (soldiers, guards) is told only in contexts; fine for ten questions. Four medium issues keep the unit from passing."
+}

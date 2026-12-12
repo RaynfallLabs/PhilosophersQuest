@@ -1,0 +1,440 @@
+{
+ "unit": "kinds-of-insects",
+ "questions": {
+  "7c3d581d0a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a ladybug's two red, spotted halves are its hard front wings (elytra)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinellidae",
+     "note": "'hardened forewings (elytra) that protect functional hindwings for flight'"
+    },
+    {
+     "claim": "Stem: it lifts the cases and unfolds thin back wings from beneath to fly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinellidae",
+     "note": "'the elytra are elevated, allowing the hindwings to unfold rapidly'; hind wings membranous, folded under the elytra. 'clear' is a fair child-level word for the thin, translucent membranous wings (Univ. of Tokyo 2017 release: soft-membrane hindwings)."
+    },
+    {
+     "claim": "Stem: seven-spot ladybug has red cases with black spots",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coccinellidae",
+     "note": "Coccinella septempunctata: red elytra with seven black spots."
+    },
+    {
+     "claim": "Wrong: its hard back wings (the back wings are the thin flying ones)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beetle",
+     "note": "Elytra are the forewings; hind wings are membranous."
+    },
+    {
+     "claim": "Wrong: two flaps of its abdomen; two plates of its thorax",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beetle",
+     "note": "The red halves are wings (elytra), not abdominal flaps or thoracic plates (the thorax plate, the pronotum, is the black-and-white part in front)."
+    },
+    {
+     "claim": "Context: cases meet in a straight line down the back and guard the folded back wings; the back wings do the flying",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beetle",
+     "note": "Elytra 'meet along the midline of the body in a straight suture'; protective covers for the membranous hindwings, which give powered flight."
+    },
+    {
+     "claim": "Context: nearly every beetle wears such cases",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beetle",
+     "note": "The hardened forewing is 'a defining characteristic of the order Coleoptera'; 'nearly' covers the few with reduced or fused elytra."
+    },
+    {
+     "claim": "Context: Hercules beetle about 17 cm counting its horns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dynastes_hercules",
+     "note": "Wikipedia: up to 173 mm including the horn; Grokipedia (https://grokipedia.com/page/Hercules_beetle): up to 18 cm. 'About 17 cm' holds."
+    }
+   ]
+  },
+  "841cdec95d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a fly's back wings have become two tiny knobs (halteres) that keep it steady",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Halteres",
+     "note": "Halteres are 'modified hindwings', a slender stalk ending in a knob, acting as 'gyroscopic sensors to stabilize and control flight'."
+    },
+    {
+     "claim": "Stem: most insects fly on four wings; a housefly has only two",
+     "result": "ok",
+     "source": "https://www.nps.gov/teachers/classrooms/insect-orders.htm",
+     "note": "Flies (Diptera): one pair of wings, the second reduced; most other winged insects have two pairs."
+    },
+    {
+     "claim": "Wrong: two flaps hooked to its front wings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hymenoptera",
+     "note": "That is the bee/wasp arrangement (hindwings joined by hamuli), not the fly's."
+    },
+    {
+     "claim": "Wrong: two folds tucked under its front wings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Halteres",
+     "note": "A fly's back pair are halteres, not folded wings (that is the beetle). The calypters at a housefly's wing base are lobes of the front wing, not the back pair, so the choice is not defensible."
+    },
+    {
+     "claim": "Wrong: two stubs left after they broke off",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Halteres",
+     "note": "Halteres are working sense organs, not broken stubs."
+    },
+    {
+     "claim": "Context: halteres beat in flight and sense twists; without them a fly cannot keep steady in the air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Halteres",
+     "note": "Derham 1714: 'flies could not maintain flight when these organs were removed'."
+    },
+    {
+     "claim": "Context: a bee's back wings are hooked to the front pair; a beetle folds its back wings under hard front ones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hymenoptera",
+     "note": "Hamuli join the wings; beetle elytra cover folded hind wings (https://grokipedia.com/page/Beetle)."
+    }
+   ]
+  },
+  "a6f175be32": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the powder left on fingers is tiny scales shed from the wings",
+     "result": "ok",
+     "source": "https://essig.berkeley.edu/exhibits/butterflywings",
+     "note": "Essig Museum: the 'powder is actually tiny scales'."
+    },
+    {
+     "claim": "Wrong: pollen, sugar from nectar, dust from leaves",
+     "result": "ok",
+     "source": "https://essig.berkeley.edu/exhibits/butterflywings",
+     "note": "The powder on the fingers is the scales, not pollen, sugar or dust."
+    },
+    {
+     "claim": "Context: scales are tiny flat plates that overlap like roof tiles and give the wings their colours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lepidoptera",
+     "note": "'overlapping like roof tiles'; scales 'create their vibrant patterns and colors' (pigment or structure). A cabbage white's white comes from pigment in its scales."
+    },
+    {
+     "claim": "Context: butterflies and moths form one group, the Lepidoptera, 'scale wings'",
+     "result": "ok",
+     "source": "https://essig.berkeley.edu/exhibits/butterflywings",
+     "note": "Greek lepido = scale, ptera = wing."
+    }
+   ]
+  },
+  "d781583d72": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a male atlas moth's feelers are broad and feathery, like ferns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Attacus_atlas",
+     "note": "Males have 'broader, feathery antennae specialized for detecting female pheromones'; ADW (https://animaldiversity.org/accounts/Attacus_atlas/): bipectinate (comb-like on both sides), longer in males."
+    },
+    {
+     "claim": "Stem: 'His wings stretch nearly a foot across' (said of a MALE)",
+     "result": "error",
+     "source": "https://animaldiversity.org/accounts/Attacus_atlas/",
+     "note": "Females are the larger sex. ADW (Bhawane et al. 2011): wingspan 240-250 mm in females, 210-230 mm in males; a 1977 museum series of 146 wild males (Hadley, J. Res. Lepid., found by search) ran 175-221 mm. 'Nearly a foot' (about 30 cm) fits the species at its biggest (Florida Museum: 'can reach nearly a foot'), not a male. Fix: 'His wings stretch wider than a man's hand, about 22 centimetres; atlas moths are among the largest moths' or 'Atlas moths, the females the bigger, can have wings nearly a foot across'."
+    },
+    {
+     "claim": "Stem: among the largest of any moth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Attacus_atlas",
+     "note": "'one of the largest lepidopterans'; surpassed in span by the white witch and Attacus caesar, in area by the Hercules moth. 'Among the largest' holds."
+    },
+    {
+     "claim": "Stem: rests on a tree trunk in a forest in Malaysia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Attacus_atlas",
+     "note": "Range includes Malaysia (Taman Negara); 'Adult moths rest on tree trunks during the day'."
+    },
+    {
+     "claim": "Wrong: thin, with a knob at each tip (the butterfly's feeler)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lepidoptera",
+     "note": "Butterfly antennae are 'typically clubbed'; the atlas moth's are comb-like."
+    },
+    {
+     "claim": "Wrong: short and bent like elbows; short and stiff like bristles",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Attacus_atlas/",
+     "note": "Male antennae are 23-39 mm and bipectinate; neither elbowed (as in ants) nor bristle-like (as in dragonflies)."
+    },
+    {
+     "claim": "Context: most moths have feathery or tapering feelers; most butterflies thin with a knob",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lepidoptera",
+     "note": "Butterflies typically clubbed; moths often feathery or thread-like."
+    },
+    {
+     "claim": "Context: the male's comb-like feelers carry the sensors for a female's scent",
+     "result": "ok",
+     "source": "https://www.floridamuseum.ufl.edu/mcguire/news/2026/01/creature-corner-the-atlas-moth-attacus-atlas-at-the-mcguire-center",
+     "note": "'comb-shaped structures evolved to increase the surface area for the pheromone receptors'."
+    },
+    {
+     "claim": "Context: wing tips look like a snake's head; no one has tested whether that scares birds",
+     "result": "ok",
+     "source": "https://www.floridamuseum.ufl.edu/mcguire/news/2026/01/creature-corner-the-atlas-moth-attacus-atlas-at-the-mcguire-center",
+     "note": "Florida Museum: 'this hypothesis has not been experimentally tested'. Wikipedia: the tips 'resemble the head of a snake'. Grokipedia states the mimicry as fact without citing a test; the hedged wording is the safer one and is kept."
+    }
+   ]
+  },
+  "b54f40c877": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a velvet ant is a wasp",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/index%2Ephp/node/219225",
+     "note": "'Velvet ants are not true ants... velvet ants are a group of solitary wasps.' Grokipedia: Dasymutilla occidentalis is 'a species of solitary parasitoid wasp' (Mutillidae)."
+    },
+    {
+     "claim": "Stem: fuzzy red-and-black, wingless, on a sandy yard in Georgia in hot summer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dasymutilla_occidentalis",
+     "note": "Females covered in 'dense, velvety red and black hairs'; Georgia among the states of highest density; favours 'sunny, dry, sandy environments' including lawns; adults late spring to early fall, peaking in summer."
+    },
+    {
+     "claim": "Wrong: an ant, a bee, a beetle",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/index%2Ephp/node/219225",
+     "note": "Not a true ant; a mutillid wasp, not a bee (Apoidea) or a beetle."
+    },
+    {
+     "claim": "Context: females never grow wings; males winged and look like ordinary wasps",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/index%2Ephp/node/219225",
+     "note": "'Female velvet ants are wingless throughout their lives; males are winged'; 'Males look more like normal wasps'."
+    },
+    {
+     "claim": "Context: the eastern velvet ant's painful sting gives the nickname cow killer; no one has shown it kills cows",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dasymutilla_occidentalis",
+     "note": "The idea that it kills cattle is 'an exaggeration unsupported by evidence'; MDC: 'the sting is excruciating, hence the popular name cow killer'."
+    }
+   ]
+  },
+  "e0400c50dd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a stink bug is a true bug (an insect with a sucking beak)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pentatomidae",
+     "note": "Stink bugs have 'piercing-sucking mouthparts'; they are Heteroptera, so true bugs in both the narrow (Heteroptera) and the broad (Hemiptera) sense (https://grokipedia.com/page/Hemiptera)."
+    },
+    {
+     "claim": "Stem: a true bug is an insect with a beak for sucking juices from plants or animals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hemiptera",
+     "note": "'a prominent rostrum or beak adapted for fluid feeding'; plant sap or animal fluids. The NPS grade 6-8 lesson (https://www.nps.gov/teachers/classrooms/insect-orders.htm) uses 'true bugs' for the Hemiptera."
+    },
+    {
+     "claim": "Wrong: ladybug, June bug, lightning bug are beetles, not true bugs",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/animals/insects/whats-difference-between-bugs-and-insects",
+     "note": "Ladybugs and June bugs 'they're both beetles'; fireflies ('lightning bug' used interchangeably) are 'bioluminescent beetles belonging to the family Lampyridae' (https://grokipedia.com/page/Firefly)."
+    },
+    {
+     "claim": "Context: a stink bug pushes its beak into a plant and sucks the sap, as cicadas, aphids and treehoppers do",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pentatomidae",
+     "note": "Most stink bugs suck sap from seeds, fruits and other plant tissue (the Asopinae are predators, so 'a stink bug' as typical holds); cicadas, aphids and treehoppers are sap-sucking Hemiptera."
+    },
+    {
+     "claim": "Context: none of the three beetles has a sucking beak",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Firefly",
+     "note": "Beetles have chewing mouthparts; firefly larvae liquefy prey through sickle-shaped mandibles, which are jaws, not a beak."
+    }
+   ]
+  },
+  "02087c0897": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: cicadas belong to the same group as the treehopper",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treehopper",
+     "note": "Treehoppers are 'a group of insects related to the cicadas and the leafhoppers' (Hemiptera). Grokipedia (https://grokipedia.com/page/Treehopper): sister to the leafhoppers in Membracoidea, cicadas 'a more distant relative in the same infraorder' (Cicadomorpha)."
+    },
+    {
+     "claim": "Stem: pointed helmet makes it look like a thorn on a twig in a tropical forest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treehopper",
+     "note": "Pronotum often 'resembling plant thorns', hence 'thorn bugs'; treehoppers live on every continent but Antarctica and are most diverse in the tropics (Grokipedia names Umbonia crassicornis, the thorn bug)."
+    },
+    {
+     "claim": "Wrong: grasshoppers, beetles, stick insects",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treehopper",
+     "note": "None is a hemipteran; treehoppers are Membracidae in the Hemiptera."
+    },
+    {
+     "claim": "Context: treehoppers, cicadas and leafhoppers pierce plant stems with a beak and drink the sap",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treehopper",
+     "note": "'elongate, piercing-sucking stylets housed within a short rostrum'; phloem sap. Wikipedia: pierce plant stems and feed on sap."
+    },
+    {
+     "claim": "Context: the beak is 'the sign of the true bugs'",
+     "result": "ok",
+     "source": "https://www.nps.gov/teachers/classrooms/insect-orders.htm",
+     "note": "Holds in the broad sense (Hemiptera = true bugs, as the NPS grade 6-8 lesson and Wikipedia's Hemiptera page use it). Grokipedia restricts 'true bugs' to the Heteroptera, in which cicadas and treehoppers would not be true bugs; the unit's Q6 stem defines true bugs by the beak, so the unit is consistent. See unit_notes."
+    },
+    {
+     "claim": "Context: the helmet is the top plate of the thorax grown huge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treehopper",
+     "note": "'their enlarged and ornate pronotum'; the pronotum is the top plate of the first thoracic segment."
+    },
+    {
+     "claim": "Context: 'it is no kin to the grasshoppers'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treehopper",
+     "note": "Not an orthopteran. All insects are distant kin, so 'no close kin to the grasshoppers' would be the more exact wording (optional)."
+    }
+   ]
+  },
+  "206cbc9aab": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a resting dragonfly holds its wings spread out flat to either side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dragonfly",
+     "note": "Dragonflies 'hold their wings outstretched and perpendicular to the body' at rest. Maryland DNR agrees."
+    },
+    {
+     "claim": "Wrong: folded together over its back (the damselfly's way)",
+     "result": "ok",
+     "source": "https://dnr.maryland.gov/wildlife/pages/plants_wildlife/mdodonates.aspx",
+     "note": "'Damselflies tend to hold their wings over their back when resting'; the stem asks about the dragonfly."
+    },
+    {
+     "claim": "Wrong: laid flat along its body; sloped down like a tent",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dragonfly",
+     "note": "Neither is a dragonfly's resting pose (the tent is a moth's or caddisfly's)."
+    },
+    {
+     "claim": "Stem: damselfly is the dragonfly's slimmer cousin; each has four long wings",
+     "result": "ok",
+     "source": "https://dnr.maryland.gov/wildlife/pages/plants_wildlife/mdodonates.aspx",
+     "note": "Both Odonata; damselflies slimmer. 'Clear' wings is the scene's pair, fine."
+    },
+    {
+     "claim": "Context: most damselflies fold wings over the back, eyes set wide apart; a dragonfly's eyes nearly meet",
+     "result": "ok",
+     "source": "https://dnr.maryland.gov/wildlife/pages/plants_wildlife/mdodonates.aspx",
+     "note": "DNR: damselflies' eyes widely spaced; dragonflies' 'close together and usually meet in the middle of the head'. Clubtails (Gomphidae) are the exception with separated eyes (Grokipedia). 'Usually meet' would be the more exact wording (optional)."
+    },
+    {
+     "claim": "Context: one group of hunters at least 300 million years old",
+     "result": "ok",
+     "source": "https://dnr.maryland.gov/wildlife/pages/plants_wildlife/mdodonates.aspx",
+     "note": "'having been around for at least 300 million years'; 'voracious predators'. Grokipedia: Odonata fossils to about 325 million years ago."
+    },
+    {
+     "claim": "Context: a dragonfly can move each of its four wings on its own",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dragonfly",
+     "note": "Four wings 'each independently controllable' (direct flight muscles)."
+    }
+   ]
+  },
+  "88f548ef3d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: crickets are the giant weta's closest kin (of the choices)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/W%C4%93t%C4%81",
+     "note": "Wētā 'are giant flightless crickets' (suborder Ensifera, the cricket and katydid branch of the Orthoptera). Within Ensifera the Anostostomatidae sit nearer the katydids than the true crickets (Grylloidea) in current trees, but 'crickets' in the common sense (king, Jerusalem, cave crickets) is the right answer among beetles, cockroaches and stick insects."
+    },
+    {
+     "claim": "Stem: one of the heaviest insects; one female full of eggs about 70 g, more than a sparrow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_weta",
+     "note": "'One gravid captive female reached a mass of about 70 g... making it one of the heaviest insects in the world'; 'heavier than a sparrow'. Te Papa (https://collections.tepapa.govt.nz/topic/1356) gives the largest recorded female as 71 g. Usual mass about 20-35 g."
+    },
+    {
+     "claim": "Stem: cannot fly; creeps along a branch at night on an island off New Zealand",
+     "result": "ok",
+     "source": "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/giant-weta-wetapunga",
+     "note": "Giant weta are flightless (Wikipedia); the wetapunga moves in trees or on the ground at night and survived only on Hauturu-o-Toi/Little Barrier Island, in the Hauraki Gulf."
+    },
+    {
+     "claim": "Wrong: beetles, cockroaches, stick insects",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/W%C4%93t%C4%81",
+     "note": "Wētā are Orthoptera (Ensifera); none of these is an orthopteran."
+    },
+    {
+     "claim": "Context: sometimes called giant flightless crickets; with grasshoppers and katydids among insects with big jumping back legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orthoptera",
+     "note": "Orthoptera: hind legs 'enlarged and modified for jumping'; Wikipedia's 'giant flightless crickets'."
+    },
+    {
+     "claim": "Context: eleven kinds of giant weta, found nowhere else",
+     "result": "ok",
+     "source": "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/giant-weta-wetapunga",
+     "note": "DOC: 'over 70 endemic species of wētā in New Zealand, including 11 species of giant wētā'. (Te Papa's older page says nine; the current count is eleven.)"
+    },
+    {
+     "claim": "Context: the biggest, the wetapunga, can neither fly nor jump",
+     "result": "ok",
+     "source": "https://collections.tepapa.govt.nz/topic/1356",
+     "note": "Te Papa: it cannot escape by flying or jumping; Wikipedia: the largest species is the Little Barrier Island giant weta (wetapunga)."
+    }
+   ]
+  },
+  "5bd0ec104c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: cockroaches are termites' closest kin",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2464702",
+     "note": "Inward, Beccaloni and Eggleton, Biology Letters 2007: 'termites are social cockroaches'; Grokipedia (https://grokipedia.com/page/Termite): epifamily Termitoidae within Blattodea, sister to the cockroach Cryptocercus."
+    },
+    {
+     "claim": "Wrong: ants, honeybees, bark beetles",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2464702",
+     "note": "Ants and bees are Hymenoptera (from wasps); bark beetles are Coleoptera. Neither is near the termites."
+    },
+    {
+     "claim": "Stem: pale, soft-bodied termite tunnels in a fallen log eating dead wood",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Termite",
+     "note": "Wood-feeding termites; workers pale and soft-bodied."
+    },
+    {
+     "claim": "Context: a DNA study in 2007 showed the closest living kin is a wood-eating cockroach of rotting logs",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2464702",
+     "note": "Five-gene molecular study of 107 Dictyoptera; consensus tree puts Cryptocercus as sister to termites. The link was proposed earlier (Cleveland 1934 on gut flagellates; 1990s DNA work), so 'confirmed' would be the more exact verb (optional); 'showed' is not false. Cryptocercus feeds on decaying wood and lives in rotting logs in montane forests (https://grokipedia.com/page/Cryptocercus)."
+    },
+    {
+     "claim": "Context: called 'white ants' but not ants; ants, like bees, came from wasps",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2464702",
+     "note": "Paper: known as 'white ants' but not ants; ants evolved from solitary predatory wasps. Bees too arose within the aculeate wasps."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 ok, 1 error. The one error is d781583d72 (atlas moth): the stem gives a MALE wings 'nearly a foot across', but females are the larger sex and measured males span about 17.5-23 cm (ADW; Hadley 1977); fix the size line (e.g. 'about 22 centimetres', or give 'nearly a foot' to atlas moths in general). Optional wording: 'true bugs' is used in the broad sense (all Hemiptera, as the NPS grade 6-8 lesson and Wikipedia use it); Grokipedia restricts it to the Heteroptera, which would exclude cicadas and treehoppers. The unit is consistent because Q6's stem defines a true bug by its beak. Also optional: Q7 'no kin to the grasshoppers' -> 'no close kin'; Q8 a dragonfly's eyes 'usually meet' (clubtails' are apart); Q10 the 2007 study 'confirmed' Cryptocercus (the link was proposed from 1934 on)."
+}

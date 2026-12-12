@@ -1,0 +1,81 @@
+{
+ "unit": "complete-and-incomplete-metamorphosis",
+ "questions": {
+  "92f13d4096": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the young grasshopper hops across a meadow and 'looks like its parents, only smaller, with tiny buds where its wings will grow'. That kills 'A maggot' (legless and wormlike, as most 6th graders know) and nearly kills 'A grub' (a fat, C-shaped grub neither hops nor looks like a grasshopper), so only 'A nymph' and 'A larva' stay live. The look itself is T1 metamorphosis's key ('Tiny grasshoppers with no wings'); what T2 adds is the name.",
+     "fix": "Drop the look and keep the molts: 'A grasshopper's eggs spend the winter in a pod in the soil. In spring the young crawl out, and each one sheds its skin four to six times before its wings work. What is a young grasshopper called?' Choices: 'A nymph' / 'A larva' / 'A grub' / 'A caterpillar'."
+    }
+   ]
+  },
+  "a8f93e6d2f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "35ab72b61a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e95eadefdf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c7cbb6cb7c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem calls the case 'hard, reddish-brown' and the key is 'Its own last skin, hardened': the shared root hard/hardened ties the stem to the key and to no wrong choice, so a test-wise reader matches the words without knowing what a puparium is.",
+     "fix": "Take 'hard' out of the stem: '...stops moving and becomes a pupa inside a small, reddish-brown case shaped like a barrel. What is the case made of?' The key and the three wrong choices can stay."
+    }
+   ]
+  },
+  "0de26e030d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'A butterfly makes no cocoon at all' overstates it; a few butterflies (Parnassius apollos, many skippers) pupate in a loose silk cocoon. Flag for the fact-checker.",
+     "fix": "'Most butterflies make no cocoon: their pupa is a bare chrysalis.'"
+    }
+   ]
+  },
+  "400d4c9082": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2f88dd89b3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "62bf60450c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Within a day or so' echoes the mayfly's famous one-day winged life (keyed at T1 life-cycles: 'About a day'), a small cue toward the key for a reader who remembers it.",
+     "fix": "'...rests on a twig, and soon sheds its skin once more to fly on clear, shiny wings.'"
+    }
+   ]
+  },
+  "9b37e6a613": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The question's subject is the tail, so 'Its body absorbs it bit by bit' can be read for a moment as the tail's body.",
+     "fix": "'The tadpole's body absorbs it bit by bit' (or 'It is absorbed into the body bit by bit'), and trim a wrong choice to keep lengths even."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Good coverage of G6.L3: a nymph, a grub, a maggot, a caterpillar, the fly's puparium, the silkworm's one-thread cocoon, the dragonfly nymph's mask, Brood X's 17 years, the mayfly's extra molt and the tadpole's tail absorbed; all ten are 'lives', as planned, and no question keys a T1 or science fact. One core piece of the scope is missing: no question keys the split itself, which insects pass through a pupa and which do not (incomplete metamorphosis has no pupa). The words complete and incomplete appear only in contexts, though T1 metamorphosis's not_here hands this unit 'the names complete and incomplete metamorphosis... as terms to sort insects by'. Consider giving one slot to a sorting question that cannot be worked out from the label, e.g. 'Which of these insects spends part of its life as a pupa, neither eating nor moving?' (A honeybee / A cricket / A dragonfly / A cockroach), from F18 and F2. Two questions ask what a pupal covering is made of (the housefly's case, the silkworm's cocoon); they key different facts and the contrast teaches, but keep their stems from reading as one template. Two fixes needed (92f13d4096, c7cbb6cb7c), both medium tells."
+}

@@ -1,0 +1,103 @@
+{
+ "unit": "how-animals-move",
+ "questions": {
+  "cb1083e421": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a dolphin beats its tail up and down because its backbone bends up and down, as a running four-legged mammal's does (inherited from land-mammal ancestors)", "result": "ok", "source": "https://askdruniverse.wsu.edu/2024/01/11/why-do-marine-mammals-have-horizontal-tails/", "note": "Kevin Turner (WSU): marine mammals flex their bodies up and down; their land ancestors already had back and belly muscles to flex the spine while running. Grokipedia Aquatic_locomotion confirms dorsoventral strokes vs a fish's lateral oscillations."},
+    {"claim": "Wrong: the tail flukes are its two back legs, joined", "result": "ok", "source": "https://news.harvard.edu/gazette/story/2024/10/how-whales-and-dolphins-adapted-for-life-on-the-water/", "note": "Hind legs were reduced and lost; flukes evolved as new structures of dense connective tissue (SeaWorld)."},
+    {"claim": "Wrong: flippers would get in the way; heavy body would sink without strokes from below", "result": "ok", "source": "https://seaworld.org/animals/all-about/bottlenose-dolphin/characteristics/", "note": "Neither is a reason any source gives; the up-and-down stroke comes from the back and tail-stock muscles."},
+    {"claim": "A trout swims by sweeping its body and tail side to side", "result": "ok", "source": "https://grokipedia.com/page/Aquatic_locomotion", "note": ""},
+    {"claim": "Context: flukes are stiff, boneless fins, not legs", "result": "ok", "source": "https://seaworld.org/animals/all-about/bottlenose-dolphin/characteristics/", "note": "SeaWorld: flukes are pads of dense fibrous connective tissue, completely without bone, cartilage or muscle. (The tail vertebrae do run into the middle of the fluke to its notch, PMC11656686, but the blades are boneless; fine at grade 6.)"}
+   ]
+  },
+  "b96210552d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the water rushes out through a tube below its head (the funnel or siphon)", "result": "ok", "source": "https://www.scientificamerican.com/article/can-squid-fly/", "note": "The squid tightens its mantle to push water out through a flexible tube below its head, called the funnel or siphon."},
+    {"claim": "Wrong: out of its mouth between its arms; a hole at the tip of its body; from under its side fins", "result": "ok", "source": "https://grokipedia.com/page/Squid", "note": "The funnel is a ventral muscular tube near the head; the fins sit at the rear of the mantle and serve for steering and slow swimming. None of the other openings is used."},
+    {"claim": "Context: muscular sac = mantle, tube = funnel; jet pushes it the other way; aiming the funnel sends it forward, backward or sideways; fins steer and swim slowly", "result": "ok", "source": "https://www.scientificamerican.com/article/can-squid-fly/", "note": "By changing the position of the funnel a squid can propel itself in almost any direction; Grokipedia: fins for steering, stability and low-speed manoeuvring."}
+   ]
+  },
+  "029e741222": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the flying fox (a big fruit bat) truly flies", "result": "ok", "source": "https://en.wikipedia.org/wiki/Large_flying_fox", "note": "Large flying fox ranges across Borneo and flies on its wings; bats are the only mammals with powered flight (Grokipedia Flying_and_gliding_animals)."},
+    {"claim": "Wrong: the flying lemur (colugo) glides, is no lemur, lives on Borneo", "result": "ok", "source": "https://grokipedia.com/page/Colugo", "note": "Not lemurs; gliding, not true powered flight; Sunda colugo occurs on Borneo (G. v. borneanus)."},
+    {"claim": "Wrong: flying squirrels glide on a skin membrane", "result": "ok", "source": "https://grokipedia.com/page/Flying_and_gliding_animals", "note": "Patagium joining forelimbs, body and hindlimbs; Borneo's gliders include squirrels (NWF)."},
+    {"claim": "Wrong: Wallace's flying frog glides on webbed feet; lives on Borneo", "result": "ok", "source": "https://grokipedia.com/page/Wallace's_flying_frog", "note": "Fully webbed hands and feet act as parachutes; range includes Borneo."},
+    {"claim": "Stem: Borneo's many 'flying' animals mostly glide; context: insects, birds and bats are the living true fliers", "result": "ok", "source": "https://www.nwf.org/Magazines/National-Wildlife/2008/Borneos-Wild-Gliders", "note": "NWF: Borneo has more flying animals than anywhere else; these cannot really fly like birds or bats. Grokipedia: insects, birds and bats are the three living groups with powered flight."}
+   ]
+  },
+  "3e6bbec4ba": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: long, slender ribs spread the Draco's wings", "result": "ok", "source": "https://grokipedia.com/page/Draco_(lizard)", "note": "Patagium supported by 5 to 7 pairs of greatly elongated thoracic ribs, swung out and back by intercostal and iliocostalis muscles; Wikipedia agrees (enlarged ribs)."},
+    {"claim": "Wrong: fingers, webbed toes, back spines", "result": "ok", "source": "https://en.wikipedia.org/wiki/Draco_(lizard)", "note": "The forelimbs only grab the front edge of the membrane in the glide to hold it straight and steer; they do not spread it. No spines or toes are involved."},
+    {"claim": "Context: five to seven pairs of ribs; fold back on landing; bat wing on fingers; Wallace's frog on webbed toes", "result": "ok", "source": "https://grokipedia.com/page/Draco_(lizard)", "note": "NWF says six hinged ribs a side, within the 5-7 range."},
+    {"claim": "Stem: 'A pair of bright wings of skin snaps open'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Draco_(lizard)", "note": "Not true of every Draco. Wikipedia and Klomp et al. 2014 (Biology Letters, D. cornutus on Borneo) find the patagium matches the colour of falling leaves as camouflage: red in mangrove populations, green/brown in others; males of some species show bright patagia in display. Fix: drop 'bright' ('A pair of wings of skin snaps open'), or say 'colourful' only of a named species known for it."}
+   ]
+  },
+  "0a6b4cce65": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: the paradise tree snake spreads itself out flat and wide", "result": "ok", "source": "https://www.uchicagomedicine.org/forefront/news/2002/august/u-of-c-researcher-tracks-path-of-flying-snake", "note": "Using its ribs to change its body shape, it flattens from head to vent, with a slightly concave lower surface (Socha, C. paradisi)."},
+    {"claim": "Wrong: puffs up round; curls into a spinning coil; stiffens into a rigid rod", "result": "ok", "source": "https://grokipedia.com/page/Chrysopelea", "note": "It flattens and undulates in S-shaped waves; none of these happens."},
+    {"claim": "Stem: no wings, no flaps of skin, no legs; glides many metres between trees in Southeast Asian forest", "result": "ok", "source": "https://grokipedia.com/page/Chrysopelea", "note": "Glides of 10-100 m; 70 feet from a 33-foot tower (UChicago)."},
+    {"claim": "Context: 'pulls its ribs out to flatten its body from head to tail end'", "result": "error", "source": "https://www.uchicagomedicine.org/forefront/news/2002/august/u-of-c-researcher-tracks-path-of-flying-snake", "note": "Every source says it flattens from head to VENT (Socha 2002; Grokipedia 'from head to vent'); the tail behind the vent is not part of the flattened airfoil. Fix: 'to flatten its body from its head to the base of its tail'."},
+    {"claim": "Context: doubling its width, slight hollow underneath; keeps wriggling side to side, which steadies it", "result": "ok", "source": "https://www.nwf.org/Magazines/National-Wildlife/2008/Borneos-Wild-Gliders", "note": "NWF: flattens and doubles the width of its body, slightly concave below; Grokipedia: undulation mainly stabilises the glide (Yeaton et al. 2020)."}
+   ]
+  },
+  "c98968cc57": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: a boa creeping in a straight line shifts its belly skin ahead, then pulls its body along (rectilinear locomotion)", "result": "ok", "source": "https://www.sciencedaily.com/releases/2018/01/180112132922.htm", "note": "Newman and Jayne 2018: one set of muscles pulls the skin forward and anchors it, opposing muscles pull the vertebral column; belly scales act like treads on a tire. Grokipedia Boa_constrictor: on the ground mainly a slow, straight-line progression."},
+    {"claim": "Wrong: steps on the tips of its ribs", "result": "ok", "source": "https://en.wikipedia.org/wiki/Rectilinear_locomotion", "note": "The old rib-walking idea, shown wrong."},
+    {"claim": "Wrong: pushes off with its two spurs", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pelvic_spur", "note": "Spurs are not used for locomotion; males use them in courtship."},
+    {"claim": "Wrong: tiny side-to-side curves too small to see", "result": "ok", "source": "https://www.sciencedaily.com/releases/2018/01/180112132922.htm", "note": "Rectilinear creeping moves the snake without bending the spine."},
+    {"claim": "Stem: slow, almost silent, toward a sleeping bird", "result": "ok", "source": "https://en.wikipedia.org/wiki/Rectilinear_locomotion", "note": "Almost silent and hard to detect, the mode of choice for stalking prey; boas take birds (Grokipedia)."},
+    {"claim": "Context: muscles from ribs to skin lift belly skin forward then pull back; scales grip like tyre treads", "result": "ok", "source": "https://en.wikipedia.org/wiki/Rectilinear_locomotion", "note": "Costocutaneous muscles connect ribs to skin."},
+    {"claim": "Context: 'the ribs do not move as it creeps'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Rectilinear_locomotion", "note": "Wikipedia says the ribs themselves do not move, meaning they take no walking steps; literally, the ribs ride forward steadily with the backbone (Newman and Jayne: the spine moves forward at a constant rate). Suggested wording: 'but the ribs take no steps; they ride along with the backbone'."},
+    {"claim": "Context: 'A boa's two little spurs are all that is left of its hind legs'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Pelvic_spur", "note": "Slightly overstated: the spur is a horny claw over the end of a leftover thigh bone (femur) that runs into the body, and remnants of a hip girdle also float in the muscle beside it, unattached to the spine (Wikipedia's anal/pelvic spur article). Grokipedia Boa_constrictor: vestigial hind limbs manifest as paired pelvic spurs. Safer: 'A boa's two little spurs are what shows of its hind legs, all that is left of them'; or 'are the tips of what is left of its hind legs'."}
+   ]
+  },
+  "27726f92a8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the stripes are waves of muscle moving along its one foot, tail to head", "result": "ok", "source": "https://phys.org/news/2011-04-snails-slime-trails-sticky.html", "note": "Lai, del Alamo, Lasheras (UC San Diego): waves travel along the central foot from tail to head; parts of the foot lift off as the waves pass. Discover Wildlife: seen from below on glass, a ripple travels the foot from back to front."},
+    {"claim": "Wrong: tiny legs; air bubbles; rows of suckers", "result": "ok", "source": "https://www.discoverwildlife.com/how-to/identify-wildlife/animal-facts/insects-invertebrates/how-do-slugs-and-snails-move", "note": "A snail moves on one muscular foot whose contractions lift it to move it; on walls and ceilings it holds on by its sticky mucus (phys.org: the slime acts like glue), not suction, legs or air."},
+    {"claim": "Context: whole underside is one big muscular foot; slime holds it to the glass like glue", "result": "ok", "source": "https://phys.org/news/2011-04-snails-slime-trails-sticky.html", "note": "The slime initially acts like glue, sticking the snail to the surface; vital going up a wall or across a ceiling."}
+   ]
+  },
+  "a301d44776": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: tiny bristles (setae) dig into the soil and keep it from slipping back", "result": "ok", "source": "https://grokipedia.com/page/Earthworm", "note": "Setae anchor the worm against the substrate in a backward direction while allowing forward slippage, during peristalsis by circular and longitudinal muscles."},
+    {"claim": "Wrong: a sucker at each end (leech); sticky slime glue; short legs", "result": "ok", "source": "https://grokipedia.com/page/Leech", "note": "Earthworms have no suckers or legs; mucus is not their anchor. Leeches grip with front and rear suckers."},
+    {"claim": "Context: most rings carry a few tiny bristles", "result": "ok", "source": "https://grokipedia.com/page/Earthworm", "note": "Most segments have 4 to 8 setae; the first two segments and the clitellum lack them."},
+    {"claim": "Context: they grip so well a robin has to pull hard", "result": "ok", "source": "https://archive.journeynorth.org/jnorth/tm/robin/tug_out_worms2.html", "note": "Journey North: the bristles hold so firmly the worm can break as the robin tugs; Sciencing says the same."}
+   ]
+  },
+  "27898e5764": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: long ankle tendons (above all the Achilles) stretch on landing, store energy and spring back", "result": "ok", "source": "https://grokipedia.com/page/Red_kangaroo", "note": "Hopping relies on stretch-shortening cycles in tendons, particularly the Achilles; eLife press release (Thornton et al. 2025) on Achilles tendon storing more energy at speed."},
+    {"claim": "Wrong: thigh muscles; hollow leg bones; foot pads", "result": "ok", "source": "https://elifesciences.org/for-the-press/4ffacae7/kangaroos-fix-their-posture-to-save-energy-at-high-hopping-speeds", "note": "The springlike storage is in the tendons; muscles do the work, bones are not hollow springs, pads are not named as the spring."},
+    {"claim": "Context: on treadmills red kangaroos used hardly more oxygen hopping fast than slow; tendons a big part of why; full answer still being worked out", "result": "ok", "source": "https://courses.grainger.illinois.edu/ME481/sp2023/Dawson1973.pdf", "note": "Dawson and Taylor 1973 (Nature): two red kangaroos on a treadmill, oxygen use nearly flat from about 9 to 22 km/h, attributed to elastic storage in tendons. eLife 2025 and later work say the mechanism is not fully resolved; the hedge is right."}
+   ]
+  },
+  "358c554a76": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: a gibbon travels by swinging hand over hand below the branches (brachiation)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gibbon", "note": "Main locomotion is brachiation."},
+    {"claim": "Wrong: on all fours along branches; by its tail; gliding on skin", "result": "ok", "source": "https://grokipedia.com/page/Gibbon", "note": "Gibbons are tailless apes; they walk upright, not on all fours, when not swinging; they have no gliding membrane."},
+    {"claim": "Stem: 'at up to 55 kilometres an hour'", "result": "uncertain", "source": "https://gibbons.asia/amazing-acrobats/", "note": "The figure is repeated everywhere (Wikipedia gives it uncited; Grokipedia 35 mph; a gibbon conservation site says 'clocked' at 55 km/h) but I found no study that measured it; the biomechanics papers on brachiation (Chang 2000, Usherwood 2003) report much slower lab speeds and no top speed. Fix: drop the number: 'A gibbon races through the treetops of a Southeast Asian forest faster than any other mammal that lives in trees and cannot fly.'"},
+    {"claim": "Stem: fastest of all tree-dwelling, nonflying mammals", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gibbon", "note": "Wikipedia cites Attenborough's Life of Mammals for it; gibbons.asia agrees (apart from bats)."},
+    {"claim": "Context: arms about half as long again as its legs", "result": "ok", "source": "https://grokipedia.com/page/Gibbon", "note": "Grokipedia: arms typically 1.5 times longer than legs."},
+    {"claim": "Context: up to 15 metres in a single swing", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Gibbon", "note": "Wikipedia gives up to 15 m (uncited); gibbons.asia gives 12 m; field observers report gaps of about 10 m. Safer: 'more than 10 metres in a single swing and leap'."},
+    {"claim": "Context: an ape, and like every ape it has no tail", "result": "ok", "source": "https://grokipedia.com/page/Gibbon", "note": ""}
+   ]
+  }
+ },
+ "unit_notes": "Overlaps checked against the finals of other units: ancient-reptiles keys the pterosaur's one long finger (not used here); seeing-with-sound keys how flying foxes find food (here only that they truly fly); life-without-a-backbone keys the snail's eyes (here its foot); how-animals-breathe keys the dolphin's nostril and the earthworm's skin breathing (not used). No question keys a science-bank fact (whales' hip bones and Pakicetus are not keyed; descent from land mammals is only the why). No quotations. No myths told as true; the rib-walking idea is told as an old belief. Gibbon speed and swing length are popular figures without a primary measurement."
+}

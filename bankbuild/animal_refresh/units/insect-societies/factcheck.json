@@ -1,0 +1,326 @@
+{
+ "unit": "insect-societies",
+ "questions": {
+  "3272670ebe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: worker honeybees are all females, hatched from the queen's fertilized eggs (her daughters)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Worker_bee",
+     "note": "Grokipedia: workers 'emerge as diploid females from fertilized eggs laid by the queen'. Polish only: the stem's 'nearly every one' hedge sits a little oddly beside the key's 'All of them'; the point (all daughters, no sons) is true."
+    },
+    {
+     "claim": "A summer hive may hold some 50,000 bees",
+     "result": "ok",
+     "source": "https://extension.psu.edu/the-bumble-bee-lifestyle",
+     "note": "Penn State: 10,000-80,000; Univ. of Delaware MAAREC: up to about 60,000 workers."
+    },
+    {
+     "claim": "Wrong choices (all sons; mix of sons and daughters; mostly sons) are wrong: the queen's sons are the drones, not workers",
+     "result": "ok",
+     "source": "https://canr.udel.edu/maarec/honey-bee-biology/the-colony-and-its-organization/",
+     "note": ""
+    },
+    {
+     "claim": "Context: drones are the queen's sons, a few hundred males that do almost no work",
+     "result": "ok",
+     "source": "https://canr.udel.edu/maarec/honey-bee-biology/the-colony-and-its-organization/",
+     "note": "MAAREC: 'several hundred drones during late spring and summer'; unfertilized eggs become drones. Grokipedia Drone_(bee): no foraging, nursing or comb-building."
+    }
+   ]
+  },
+  "acc8561324": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A summer worker lives about five or six weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Worker_bee",
+     "note": "Grokipedia intro: 'about 5 to 6 weeks during the active summer season'; MAAREC: about 6 weeks; Wikipedia: two to six weeks."
+    },
+    {
+     "claim": "Key: in her last weeks a worker forages for nectar and pollen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Worker_bee",
+     "note": "Wikipedia: cell cleaning days 1-2, nurse 3-12, wax 13-18, guard 18-21, foraging 21-42; Grokipedia calls foraging 'the final phase of their age polyethism'."
+    },
+    {
+     "claim": "Wrong choices (feeding larvae, building comb, cleaning cells) are earlier, in-hive jobs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Worker_bee",
+     "note": ""
+    },
+    {
+     "claim": "Context: order cleaning, nursing, wax and comb, guard; forage from about three weeks old until death",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Worker_bee",
+     "note": ""
+    },
+    {
+     "claim": "Context: outside work is the most dangerous and is left to the oldest workers",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440700",
+     "note": "Rueppell et al. 2008: 'older workers performing the more hazardous foraging activities'; stressors 'cause a high mortality of foragers'."
+    }
+   ]
+  },
+  "5b519f408e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A summer hive holds a few hundred drones",
+     "result": "ok",
+     "source": "https://canr.udel.edu/maarec/honey-bee-biology/the-colony-and-its-organization/",
+     "note": "MAAREC: 'several hundred drones during late spring and summer' (some strong colonies hold a thousand or more; 'a few hundred' is the extension figure)."
+    },
+    {
+     "claim": "Key: in autumn the workers drag the drones out of the hive",
+     "result": "ok",
+     "source": "https://canr.udel.edu/maarec/honey-bee-biology/",
+     "note": "MAAREC: 'the workers drag the drones out of the hive and do not let them return, causing them to starve to death'; Grokipedia Drone_(bee): workers 'actively evict drones'."
+    },
+    {
+     "claim": "Wrong choices: fed through winter; huddle round the queen (that is the workers' winter cluster); sleep underground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Drone_(bee)",
+     "note": ""
+    },
+    {
+     "claim": "Context: drones die of cold or hunger; no sting; gather no food; mate with a young queen from another colony; new drones raised in spring",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Drone_(bee)",
+     "note": "Grokipedia: 'drones lack functional stingers'; mate with 'virgin queens from other colonies in mid-air'; die of 'starvation or exposure'. MAAREC: 'Drones have no stinger, pollen baskets, or wax glands'."
+    }
+   ]
+  },
+  "c82aae512d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: leafcutter ants grow a fungus on the leaves and eat the fungus (the ants do not eat the leaves)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leafcutter_ant",
+     "note": "Grokipedia: gongylidia 'form the staple diet for ant larvae and workers'; fungus gives food 'without direct consumption of foliage'. Wikipedia: 'The fungus cultivated by the adults is used to feed the ant larvae'."
+    },
+    {
+     "claim": "Leafcutters live on rainforest floors in Central America and carry leaf pieces home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leafcutter_ant",
+     "note": "Wikipedia: 'endemic to South and Central America, Mexico, and parts of the southern United States'."
+    },
+    {
+     "claim": "Wrong choices: leaves as main food; leaves fed whole to larvae; leaves stored for the dry season",
+     "result": "ok",
+     "source": "https://ielc.libguides.com/sdzg/factsheets/leafcutter-ant/diet",
+     "note": "San Diego Zoo: 'Atta larvae entirely dependent on fungus for food'. Workers drink sap while cutting, but do not eat the leaf itself, so 'Eat the leaves as their main food' stays wrong."
+    },
+    {
+     "claim": "Context: the fungus is 'the workers' main food'; workers lap only 'a little sap'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Leafcutter_ant",
+     "note": "Sources disagree. Wikipedia: 'the adult ants feed on leaf sap'. Quinlan and Cherrett 1979 (Ecological Entomology 4:151-160; abstract as reported in search results) found workers did NOT get enough energy from the fungus's swollen tips and that the sap they drink while preparing leaves could meet their energy needs; a later paper cites it as adults bypassing the fungus for about 90% of their energy. Grokipedia and the San Diego Zoo sheet say the fungus is the workers' staple. Fix: 'and the fungus feeds the larvae, and the workers eat it too. Workers also drink sap from the leaves they cut, but the leaves themselves feed the fungus.' (drop 'main food' and 'a little')."
+    },
+    {
+     "claim": "Context: the ants chew the leaves into a mulch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leafcutter_ant",
+     "note": "Grokipedia: workers 'masticate the edges into smaller pieces' before placing them in the garden; Wikipedia calls them 'leaf-chewing ants'."
+    }
+   ]
+  },
+  "85e75eaeb8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "An army ant (Eciton burchellii) colony holds hundreds of thousands; in its nomadic phase it raids by day and moves almost every night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eciton_burchellii",
+     "note": "Grokipedia: 100,000 to 2,000,000 workers; nomadic phase about 12-15 days; 'diurnal swarm raids'; 'relocating the bivouac nearly every night'. The stem names no species, but rainforest, day raids and nightly moves fix it as Eciton."
+    },
+    {
+     "claim": "Key: the nightly shelter is the workers' own bodies, hooked together (bivouac)",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Eciton_burchellii/",
+     "note": "ADW: 'living workers clinging together by specialized tarsal hooks'; Grokipedia: 'composed entirely of interlocked worker ants'."
+    },
+    {
+     "claim": "Wrong choices: soil mound; leaves sewn with silk (weaver ants); chewed-wood paper (wasps)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eciton_burchellii",
+     "note": "Bivouac has 'no external architecture'."
+    },
+    {
+     "claim": "Context: queen and larvae in the middle; it dissolves in the morning; living bridges on the trail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bivouac_(ants)",
+     "note": "Wikipedia: 'Thousands of larvae are located near the centre with the queen'; 'In the morning, the bivouac dissolves into raiding columns'. Grokipedia: 'living bridges formed from worker bodies to span gaps'."
+    }
+   ]
+  },
+  "74c468c950": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Honeypot ants (Myrmecocystus) nest in dry lands of the American Southwest and Mexico",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Honeypot_ant",
+     "note": "Grokipedia: arid and semi-arid western United States, plus Mexico and southwestern Canada."
+    },
+    {
+     "claim": "Key: the store is kept in the swollen bellies of some workers (repletes)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Honeypot_ant",
+     "note": "Wikipedia: repletes 'fed by other worker ants until their abdomens become swollen with honey'; stores drawn on 'during periods of food scarcity' (Grokipedia)."
+    },
+    {
+     "claim": "Wrong choices: wax cells (bees), fungus garden (leafcutters), seeds in dry chambers (harvester ants)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Honeypot_ant",
+     "note": "Grokipedia says Myrmecocystus workers 'occasionally collect seeds' but seed collection is not a primary behaviour; they keep no seed granaries, so the choice stays wrong for where the colony keeps its store."
+    },
+    {
+     "claim": "Context: repletes swell to the size of small grapes and hang from the ceilings of underground rooms; a nestmate stroking with antennae makes the replete bring up a drop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Honeypot_ant",
+     "note": "Wikipedia: 'swollen to the size of grapes'; 'hang from the ceilings of the underground nests'; workers 'stroke the antennae of the honeypot ant, causing the honeypot ant to regurgitate the stored liquid from its crop'. Optional polish: 'strokes its antennae' matches the source wording exactly."
+    }
+   ]
+  },
+  "cf3374ba80": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Weaver ants (Oecophylla smaragdina) nest in trees such as mango in Southeast Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Weaver_ant",
+     "note": "Range from India and Sri Lanka through Southeast Asia to northern Australia; Wikipedia shows a nest on a mango tree, and Grokipedia describes their use in mango plantations across Southeast Asia."
+    },
+    {
+     "claim": "Workers in a row (or chain) pull one leaf edge to meet the next",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Weaver_ant",
+     "note": "Wikipedia: 'workers form chains with their bodies'; 'Multiple intricate chains working in unison are often used to ratchet together large leaves'."
+    },
+    {
+     "claim": "Key: the silk comes from larvae the workers hold against the leaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Weaver_ant",
+     "note": "Grokipedia: workers hold final-instar larvae as 'living glue' dispensers, 'shuttling them between leaf edges'."
+    },
+    {
+     "claim": "Wrong choices: abdomen-tip glands (spiders), workers' mouth glands, gathered spider webs",
+     "result": "ok",
+     "source": "https://thesmallermajority.com/2012/10/23/tasty-silk-weavers/",
+     "note": "Naskrecki: 'adult workers do not have silk glands, some carry small larvae like tubes of glue'."
+    },
+    {
+     "claim": "Context: workers carry larvae in their jaws, tap their heads, pass them along the seam; larvae then pupate without cocoons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Weaver_ant",
+     "note": "Wikipedia: workers 'tap the head of the clutched larvae, which causes them to excrete silk'; 'They can only produce so much silk, so the larva will have to pupate without a cocoon'."
+    }
+   ]
+  },
+  "6f47f430cb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Winged termites swarm from the nest and shed their wings after landing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Termite",
+     "note": "Grokipedia: alates 'pair off, and shed their wings to form a tandem couple that excavates a initial chamber'. NCSU: after the flight 'the delicate wings break off'."
+    },
+    {
+     "claim": "Key: a king and a queen, as a pair, start each new colony",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Termite",
+     "note": "Wikipedia: alate males and females pair up, 'excavate a chamber big enough for both, close up the entrance and proceed to mate'. True of the usual case."
+    },
+    {
+     "claim": "Wrong choice 'A king with several queens' is wrong",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Termite",
+     "note": "Defensible in some species, and the stem's swarm comes out of a mound: Grokipedia says 'multiple unrelated queens cooperate with a single king or multiple kings to found a colony' in some Macrotermes, and in the mound-builder Macrotermes michaelseni several female alates often found a colony together (pleometrosis; polygyny is common in its mature colonies, per the paper 'Unrelated queens coexist in colonies of the termite Macrotermes michaelseni', listed at https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi.dedup.....9d8a454d5d5be33f8accf4d8e8d4c80a; seen in search abstracts only). Fix: replace the choice with one no species does, e.g. 'A king alone, with no queen', and say 'start a new colony' instead of 'each new colony' in the stem."
+    },
+    {
+     "claim": "Wrong choices: a lone mated queen (ants), a queen with a swarm of workers (honeybees)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Termite",
+     "note": ""
+    },
+    {
+     "claim": "Context: the pair dig a chamber, mate and raise the first young themselves; a male ant dies soon after mating; the king mates with the queen for life",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Termite",
+     "note": "Wikipedia: the king 'continues to mate with the queen for life', 'as the male ants die shortly after mating'. UC IPM ant key: male ants 'Die usually within 2 weeks of mating'."
+    },
+    {
+     "claim": "Context: termite workers are sons and daughters alike",
+     "result": "ok",
+     "source": "https://genent.cals.ncsu.edu/bug-bytes/social-insects/termites/",
+     "note": "NCSU: the worker caste 'consists entirely of immatures, both males and females'; Wikipedia: 'diploid individuals of both sexes'."
+    }
+   ]
+  },
+  "7494a99117": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Red imported fire ants are native to South America, where their habitat floods often",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093451",
+     "note": "Mlot, Tovey and Hu 2011 (PNAS): originally from Brazil; the rafting is put down to 'the regular flooding of its habitat'."
+    },
+    {
+     "claim": "Key: the ants link their bodies into a raft",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093451",
+     "note": "Mlot et al.: 'ants grip each other by using a combination of mandibles, tarsal claws, and adhesive pads'; trapped air cuts their mean density by 75%."
+    },
+    {
+     "claim": "Wrong choices: each swims alone; seal the nest and wait; fly away (workers are wingless)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093451",
+     "note": "Mlot et al. contrast how 'a single fire ant Solenopsis invicta struggle[s] in water, whereas a group can float effortlessly for days'. The winged males and females ride the raft, not fly off (citybugs.tamu.edu)."
+    },
+    {
+     "claim": "Context: queen in the middle, eggs, larvae and pupae aboard; a raft can drift for days",
+     "result": "ok",
+     "source": "https://citybugs.tamu.edu/2017/08/29/fire-ants-make-water-rescue-interesting/",
+     "note": "Texas A&M: rafts carry 'worker ants, brood (eggs, larvae, pupae), winged reproductive males and females, and queen ants'; lab rafts 'survived from 24 hours to 12 days'. AgriLife Today: the queen 'at the center of the formation'."
+    }
+   ]
+  },
+  "44c0d26f5e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A bumblebee colony holds a few hundred bees and may nest in an old mouse burrow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bumblebee",
+     "note": "Grokipedia: colony size 'peaks at 50-450 individuals'; 'abandoned rodent burrows'. Bumblebee Conservation Trust: 'abandoned mouse and vole holes'."
+    },
+    {
+     "claim": "Key: only the young (mated) queens survive the winter, each alone",
+     "result": "ok",
+     "source": "https://www.bumblebeeconservation.org/lifecycle/",
+     "note": "BCT: 'only the queens survive by hibernating alone, usually underground'. Grokipedia: 'Inseminated queens, the only caste to overwinter'. (Winter-active colonies in mild places and tropical species are exceptions; the stem's autumn frosts rule them out.)"
+    },
+    {
+     "claim": "Wrong choices: old queen and workers; young queens and males; a few huddled workers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bumblebee",
+     "note": "Grokipedia: 'the old queen, workers, and drones perish with the first frosts'."
+    },
+    {
+     "claim": "Context: each young queen starts a new nest by herself in spring; a honeybee colony lives through winter and its queen can live for several years",
+     "result": "ok",
+     "source": "https://extension.psu.edu/the-bumble-bee-lifestyle",
+     "note": "Penn State: bumble bees 'an annual species'; honey bees 'perennial species, with one queen that can live for several years'. BCT: 'Every nest starts with a single bumblebee queen'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 questions checked: 8 ok, 0 error, 2 uncertain. c82aae512d: the key stands, but the context's 'workers' main food' (fungus) and 'a little sap' are contested (Quinlan and Cherrett 1979 found workers live mainly on sap); soften as noted. 6f47f430cb: the distractor 'A king with several queens' happens in some mound-building Macrotermes (several queens co-found); swap it and change 'each new colony' to 'a new colony'. Overlap: no key repeats a fact owned by animal-builders, how-animals-communicate, invasive-animals (fire ants' arrival), partners-in-the-wild or the other honeybee, termite and ant units. Quotation marks: none in any stem, choice or context."
+}

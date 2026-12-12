@@ -73,3 +73,9 @@ F20. Some insects' young live in the soil eating roots: besides June beetle grub
 - Science bank: no science question keys insect metamorphosis. Science T3 keys Redi's flies and maggots (maggots come from flies' eggs): the housefly question keys the puparium, not where maggots come from. Cooking keys casu marzu's fly maggots: not touched.
 - Silkworms as a tamed animal (T3 tamed-animals-and-their-wild-ancestors): not keyed; the adult silkmoth's lost flight is context only. The Silk Road (history): not touched.
 - Not keyed for want of room or a clean second source: the honeybee's cocoon (F18), the cecropia's cocoon (F17, context only), the silkworm's 10,000-fold growth (F16, context only), the cicada's 64°F cue (old bank T3; F7, not keyed).
+
+## Added at revision (2026-12-11)
+
+F21. A grasshopper's eggs are laid in pods in the soil ("deposit 10 to 120 eggs (varying by species) into soil pods", "buried 1 to 10 cm deep in the soil"); in temperate species the eggs overwinter and hatch in spring ("overwinter and hatch in spring after about 6 to 9 months of dormancy", Grokipedia; U. Wyoming: eggs "are laid in the soil", embryos go dormant in winter, and "All embryos of a single pod usually wriggle out one after another within several minutes"). The nymphs "molt four to six times during their nymphal or immature life" (U. Wyoming). Sources: https://grokipedia.com/page/Grasshopper ; https://www.uwyo.edu/entomology/grasshoppers/field-guide/ghcycle.html
+
+F22. Not every butterfly pupa is bare: the Apollo butterflies (Parnassius) are an exception: "Unlike most butterflies that have exposed pupae, they pupate inside a loose silken cocoon" (Wikipedia). So a context says "most butterflies make no cocoon", never "no butterfly". (Grokipedia has no Parnassius page.) Source: https://en.wikipedia.org/wiki/Parnassius

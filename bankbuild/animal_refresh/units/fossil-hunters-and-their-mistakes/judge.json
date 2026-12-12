@@ -1,0 +1,106 @@
+{
+ "unit": "fossil-hunters-and-their-mistakes",
+ "questions": {
+  "7a795caadf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b8d75a2152": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "95a340357d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Tall and crested, like a Parasaurolophus's' and 'Broad and frilled, like a Triceratops's' are dead: any 6th grader who has seen a picture of a long-necked plant-eater knows it had neither a crest nor a frill, so only the key and the Camarasaurus head are live.",
+     "fix": "Use sauropod-like or plant-eater heads a reader could believe: 'Long and narrow, like a Diplodocus's' / 'Short and boxy, like a Camarasaurus's' / 'Tall and arched, like a Brachiosaurus's' / 'Flat and broad, like a duckbill's'."
+    }
+   ]
+  },
+  "094fcf1787": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The name Brontosaurus was dropped for most of the 1900s' tells the reader the drop ended, and the story arc (dropped, then a new team compares 'feature by feature') telegraphs the reversal; 'a young Apatosaurus' and 'a female Apatosaurus' are two versions of one idea, so the key is the lone 'revived' choice.",
+     "fix": "Cut 'for most of the 1900s' and give the confirm-the-old-view outcome its own live choice: replace 'It was a female Apatosaurus' with 'It was Apatosaurus after all'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'In 1903 another scientist judged it the same animal as Apatosaurus, named two years earlier' reads as if Apatosaurus was named in 1901.",
+     "fix": "'...the same animal as Apatosaurus, which Marsh had named two years before Brontosaurus'."
+    }
+   ]
+  },
+  "001704a490": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem pictures the fix ('rebuilt with its back level and its tail held high') and the key names what that picture implies: a reader sees a level body with a huge head in front and reasons to a counterweight without knowing anything about T. rex. The wrong choices (a club, swimming, fat) are easy to set aside. The scope's point, what put the pose right, is only in the context.",
+     "fix": "Key the evidence instead: '...stood almost bolt upright for more than 70 years, its tail dragging on the floor, as most dinosaurs were once drawn. Fossil trackways of two-legged dinosaurs helped put it right. What do those trackways show?' Choices: 'Almost never a groove from a dragging tail' / 'Usually a groove from a dragging tail' / 'Usually prints of the hands beside the feet' / 'Usually only toe tips, as if running' (F14: Holtz; about 24 tail traces against thousands of footprints)."
+    }
+   ]
+  },
+  "9d1aec726b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Thinking the eggs were a horned plant-eater's' tells the reader the scientists were wrong about whose eggs they were, which points straight at 'their own eggs' and undercuts 'Stealing another dinosaur's eggs', the choice the name was meant to make tempting.",
+     "fix": "Move the reason for the name into the context: 'Fossil hunters in Mongolia's Gobi Desert found a toothless, beaked dinosaur lying on a nest of eggs in 1923, and scientists named it Oviraptor, 'egg thief'. Decades later...' Then the name itself tempts toward stealing."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Laying eggs, then leaving them' is weak once the stem says the skeletons 'turned up on nests'.",
+     "fix": "Replace it with 'Sitting on eggs they had stolen', which makes the reader know whose eggs they were."
+    }
+   ]
+  },
+  "f11ce2fa12": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the one dramatic, whole-animal mistake against three mild proportion slips, so a test-wise reader looking for 'a big mistake' leans to it.",
+     "fix": "Give one wrong choice the same scale, e.g. 'Its skull was a crocodile's, not its own'."
+    }
+   ]
+  },
+  "9d8f76fb4c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3735d4a967": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A pair of huge, pointed horns on a piece of skull' rules out the deer (antlers, branched), the ram (curled horns) and the rhino (horns on the nose, one behind the other) for any reader who knows those animals, leaving the bison without knowing Marsh's mistake.",
+     "fix": "Say 'two huge horns on a piece of skull' and use animals with paired, pointed horns a reader could believe: 'A giant bison' / 'A giant antelope' / 'A giant wild goat' / 'A giant rhino'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Triceratops's first known fossil' overstates it slightly; Wikipedia says the first named specimen now given to Triceratops.",
+     "fix": "'The first fossil now known to be Triceratops's...'"
+    }
+   ]
+  },
+  "5fe100313c": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Both map lines are covered: Iguanodon's teeth and thumb, Brontosaurus's head and name, the tail-dragging pose, Oviraptor, Cope's Elasmosaurus, the ichthyosaur's tail fin, Marsh's Triceratops bison and Sue's belly ribs; strands past 9, kinds 1, as planned. Lanes hold: every answer is about the animal, Mary Anning appears only in a context (history keys her ichthyosaur and plesiosaur; lead_notes), and a search of data/questions found no history, geography or science question on Elasmosaurus, Cope, the Bone Wars, Oviraptor's brooding, Brontosaurus, Sue or Marsh's bison (geography keys only Koldewey's Iguanodon and the Gobi eggs, different facts). Two questions each on Brontosaurus (head, name) and on T. rex (pose, belly ribs) is acceptable since the facts differ. Keep later units off these keys: T4 look-alikes-and-surprise-relatives teaches ichthyosaurs' fish-like shape as convergence and should not key the upright half-moon tail fin; T4 dinosaurs-into-birds already leaves Oviraptor here. Five fixes needed, all medium tells where the stem or a dead choice gives the key away."
+}

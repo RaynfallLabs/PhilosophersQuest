@@ -1,0 +1,505 @@
+{
+ "unit": "how-prey-escape",
+ "questions": {
+  "dec2366e39": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a cheetah often gives up the hunt when a Thomson's gazelle stots",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stotting",
+     "note": "Wikipedia (Caro): 'cheetahs abandon more hunts when their gazelle prey stots'; Science Frontiers on Caro 1986: 'Cheetahs often do give up after stotting.' https://www.science-frontiers.com/sf047/sf047p10.htm"
+    },
+    {
+     "claim": "Wrong: it charges straight in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stotting",
+     "note": "Opposite of the finding."
+    },
+    {
+     "claim": "Wrong: it waits for it to tire",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stotting",
+     "note": "No source gives this; a stalking cheetah relies on surprise, which stotting removes."
+    },
+    {
+     "claim": "Wrong: it chases that one first",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stotting",
+     "note": "Grokipedia: 'pursuits are more often initiated against non-stotting gazelles' (wild dogs); cheetahs are less likely to kill a stotter."
+    },
+    {
+     "claim": "Stotting = springing up with all four feet off the ground at once, legs stiff",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stotting",
+     "note": "'all four legs are lifted simultaneously off the ground with stiff extension'."
+    },
+    {
+     "claim": "Thomson's gazelle lives in East Africa",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomson's_gazelle",
+     "note": "Mainly Kenya and Tanzania. (It grazes short grass; the cheetah creeping through long grass toward the herd is still a fair scene.)"
+    },
+    {
+     "claim": "Context: cheetahs give up more hunts and are far less likely to make a kill when they chase a stotting gazelle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stotting",
+     "note": "'when they do give chase to a stotting gazelle, they are far less likely to make a kill'."
+    },
+    {
+     "claim": "Context: scientists think the leaps tell the cheetah it has been seen, and may show the gazelle is fit enough to outrun it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stotting",
+     "note": "Detection signal (Caro) and honest signal of condition are the leading hypotheses; the context hedges both ('think', 'may')."
+    }
+   ]
+  },
+  "008f36f406": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the doe stays away because her scent could lead predators to the fawn",
+     "result": "ok",
+     "source": "https://agrilifetoday.tamu.edu/2023/07/10/oh-deer-leave-fawns-where-you-find-them/",
+     "note": "Texas A&M: she leaves it so her presence and scent do not draw predators; Maryland DNR: 'her presence may attract predators' (https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Deer_Fawn_FAQ.aspx)."
+    },
+    {
+     "claim": "Wrong: she has left it to fend for itself",
+     "result": "ok",
+     "source": "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Deer_Fawn_FAQ.aspx",
+     "note": "'Fawns are rarely abandoned'; she returns to nurse."
+    },
+    {
+     "claim": "Wrong: it must learn to find its own food",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+     "note": "A fawn a few days old nurses (8 to 10 weeks before weaning); it only begins following her on foraging trips at about four weeks."
+    },
+    {
+     "claim": "Wrong: its father guards it while she feeds",
+     "result": "ok",
+     "source": "https://dwr.virginia.gov/blog/survival-of-the-fittest/",
+     "note": "'All a dominant buck contributes to the fawn is his genes'; ADW lists only the female in parental care."
+    },
+    {
+     "claim": "Stem: a fawn a few days old left alone for hours at a time",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+     "note": "Females leave their young in a hiding place for about four hours at a time."
+    },
+    {
+     "claim": "Context: hides spotted and still for its first weeks; mother returns only a few times a day to nurse; her strong scent",
+     "result": "ok",
+     "source": "https://agrilifetoday.tamu.edu/2023/07/10/oh-deer-leave-fawns-where-you-find-them/",
+     "note": "Returns a few times a day just long enough to nurse; Missouri Dept. of Conservation speaks of the does' 'stronger scents' (https://mdc.mo.gov/magazines/xplor/2019-05/ways-whitetail); ADW: fawns lie flat, camouflaged, through about four weeks."
+    },
+    {
+     "claim": "Context: a fawn found alone is almost never abandoned; a buck takes no part in raising it",
+     "result": "ok",
+     "source": "https://dnr.maryland.gov/wildlife/Pages/plants_wildlife/Deer_Fawn_FAQ.aspx",
+     "note": "Rarely abandoned except fawns with fatal defects; buck per Virginia DWR above."
+    }
+   ]
+  },
+  "0f125ec8f4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the stink is a fluid from glands under its tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Virginia_opossum",
+     "note": "Grokipedia: 'a foul-smelling secretion from anal glands'; Wikipedia: 'a green fluid from its anus with a putrid odor that repels predators'. The anal glands sit at the anus, under the base of the tail, so 'under its tail' is a fair grade-6 simplification."
+    },
+    {
+     "claim": "Wrong: its breath, from food rotting inside it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Virginia_opossum",
+     "note": "No source gives breath as the smell; breathing is barely detectable during the act."
+    },
+    {
+     "claim": "Wrong: its fur, rolled in rotting leaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Virginia_opossum",
+     "note": "No source; the smell is the anal-gland secretion."
+    },
+    {
+     "claim": "Wrong: its skin, sweating hard from fear",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Virginia_opossum",
+     "note": "No source; anal glands named."
+    },
+    {
+     "claim": "Stem: flops on its side, mouth open, tongue hanging out, still as if dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Virginia_opossum",
+     "note": "'lies limp and motionless on its side, mouth and eyes open, tongue hanging out'."
+    },
+    {
+     "claim": "Context: can last from a minute to several hours",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Didelphis_virginiana/",
+     "note": "ADW: 'as little as a minute' up to 6 hours; Wikipedia: 'can last for several hours'."
+    },
+    {
+     "claim": "Context: green, foul-smelling fluid; puts off hunters that want live prey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Virginia_opossum",
+     "note": "'discouraging animals that eat live prey'."
+    }
+   ]
+  },
+  "7fdd670b6f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: turned onto its belly, it rolls onto its back again at once",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/discover-nature/field-guide/eastern-hog-nosed-snake",
+     "note": "'will immediately roll over onto its back again'; Grokipedia: flipped back, it returns to the posture."
+    },
+    {
+     "claim": "Wrong: it slithers off into the grass",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/discover-nature/field-guide/eastern-hog-nosed-snake",
+     "note": "It slips away only later, once left alone; the stem asks what it does at once."
+    },
+    {
+     "claim": "Wrong: it lies still on its belly",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/discover-nature/field-guide/eastern-hog-nosed-snake",
+     "note": "Contradicted by the roll-back."
+    },
+    {
+     "claim": "Wrong: it spreads its neck and hisses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eastern_hognose_snake",
+     "note": "The hood-and-hiss bluff comes before playing dead; death-feigning is the last resort."
+    },
+    {
+     "claim": "Stem: belly-up, limp, mouth open, tongue out; sandy field",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eastern_hognose_snake",
+     "note": "Sandy or loose soils, old fields; mouth open with tongue protruding."
+    },
+    {
+     "claim": "Context: cobra-like neck flattening and hissing; harmless and rarely if ever bites people",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/discover-nature/field-guide/eastern-hog-nosed-snake",
+     "note": "MDC: 'rarely if ever bite[s] people'; Grokipedia: 'bites to humans are rare and harmless' (a rare bite can cause mild local swelling, SREL: not medically significant)."
+    }
+   ]
+  },
+  "39f31acfca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the blue tail lures the bird's strike to a part the skink can drop",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plestiodon_fasciatus",
+     "note": "Blue tails 'draw predatory strikes away from the more vital body'; grasped, the tail detaches and 'continues to twitch vigorously, distracting the attacker'. Wikipedia: 'the bright blue color attracts predators to the expendable tail'."
+    },
+    {
+     "claim": "Wrong: it warns the bird of a venomous sting",
+     "result": "ok",
+     "source": "https://srelherp.uga.edu/lizards/five-lined-skink",
+     "note": "The sting belief is 'completely false' (SREL)."
+    },
+    {
+     "claim": "Wrong: it dazzles the bird's eyes in sunlight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plestiodon_fasciatus",
+     "note": "No source gives any dazzle role."
+    },
+    {
+     "claim": "Wrong: it shows the bird it is too quick to catch",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Plestiodon_fasciatus",
+     "note": "Not a hypothesis in any source; the two given are decoy tail and a signal to adult males of its kind."
+    },
+    {
+     "claim": "Stem: young are black with five yellow stripes and a bright blue tail; eastern American forest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plestiodon_fasciatus",
+     "note": "Juveniles black or dark brown with five yellow to cream stripes and a bright blue tail; southern Ontario to northern Florida, west to eastern Texas; moist deciduous forests. Birds (hawks, crows, kestrels, shrikes) are among its predators."
+    },
+    {
+     "claim": "Context: a regrown tail is built round a rod of cartilage instead of bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Autotomy",
+     "note": "The regenerated tail 'consists primarily of a cartilaginous rod'; no bony vertebrae."
+    },
+    {
+     "claim": "Context: the folk name 'scorpion'; no sting; harmless",
+     "result": "ok",
+     "source": "https://www.ncwildlife.gov/species/five-lined-skink",
+     "note": "SREL: young 'widely referred to as \"scorpions\"' and believed to sting, 'completely false'; NC Wildlife: completely harmless."
+    }
+   ]
+  },
+  "1ab63bba23": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a pufferfish fills its stomach with seawater",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetraodontidae",
+     "note": "'fill its extremely elastic stomach with water (or air when outside the water)'; Science News: under water it takes in water, not air (https://www.sciencenews.org/blog/wild-things/puffed-pufferfish-isn%E2%80%99t-holding-its-breath)."
+    },
+    {
+     "claim": "Wrong: air pumped into its swim bladder",
+     "result": "ok",
+     "source": "https://www.brown.edu/news/2020-02-03-0",
+     "note": "Water is pumped into the stomach; the swim bladder is not the organ, and air is taken only out of water."
+    },
+    {
+     "claim": "Wrong: gas made by the food in its gut",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetraodontidae",
+     "note": "No source."
+    },
+    {
+     "claim": "Wrong: blood pumped in under its skin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetraodontidae",
+     "note": "No source."
+    },
+    {
+     "claim": "Stem: slow swimmer on small fins over a reef",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetraodontidae",
+     "note": "'highly maneuverable, but very slow'; Grokipedia: reduced fins suited to manoeuvring, sluggish."
+    },
+    {
+     "claim": "Context: very stretchy stomach, almost round, up to about three times its usual size, spines stand out; air only when out of water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tetraodontidae",
+     "note": "'body size can increase up to three times'; spines 'become erect upon inflation'. (Grokipedia also says freshwater species gulp air; Wikipedia and Science News do not, and the stem's fish is on a reef, so the context stands.)"
+    }
+   ]
+  },
+  "c8d5ed8f8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the three-banded armadillo rolls into a complete ball",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southern_three-banded_armadillo",
+     "note": "The two three-banded species 'are the only species of armadillos capable of rolling into a complete ball'."
+    },
+    {
+     "claim": "Wrong: the big hairy armadillo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Big_hairy_armadillo",
+     "note": "Runs to a burrow and wedges in, or lies flat; does not roll up."
+    },
+    {
+     "claim": "Wrong: the pink fairy armadillo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pink_fairy_armadillo",
+     "note": "Escapes by burrowing into sand and plugging the burrow with its rear plate; not a Tolypeutes, so not a ball-roller."
+    },
+    {
+     "claim": "Wrong: the six-banded armadillo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southern_three-banded_armadillo",
+     "note": "Euphractus, not Tolypeutes; the 'only' claim excludes it."
+    },
+    {
+     "claim": "Stem: the nine-banded armadillo of Texas cannot curl into a ball",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nine-banded_armadillo",
+     "note": "It cannot fully roll up; it leaps, runs or digs."
+    },
+    {
+     "claim": "Context: two kinds of three-banded armadillo, South America; head and tail shields fit together to seal the shell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southern_three-banded_armadillo",
+     "note": "Bands give flexibility 'to fit its tail and head together', covering underside, limbs and face."
+    },
+    {
+     "claim": "Context: a hedgehog closes its ball with a ring of muscle like a purse string",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2004/What-Is-This-Hedgehog",
+     "note": "Orbicularis muscle pulls the spiny coat together 'like a drawstring purse'."
+    },
+    {
+     "claim": "Context: South Africa's armadillo girdled lizard curls up by biting its own tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Armadillo_girdled_lizard",
+     "note": "Curls into a ball 'grasping its spiny tail in its mouth'; endemic to the west coast of South Africa (Succulent Karoo)."
+    }
+   ]
+  },
+  "78d4f93703": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a slimy ink blob looks like a dark copy of the squid, about its size",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod_ink",
+     "note": "Pseudomorphs have more mucus, hold their shape, and are 'roughly the same volume as and look similar to' the animal; Grokipedia Squid: 'cohesive, squid-shaped blobs that mimic the animal's silhouette'; UCMP (Bush): 'a dense blob of ink the approximate size and shape of the squid itself' (https://ucmp.berkeley.edu/science/profiles/bush_0704.php)."
+    },
+    {
+     "claim": "Wrong: a dark fish far bigger than a tuna",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod_ink",
+     "note": "The decoy is about the squid's own size, not a bigger threat."
+    },
+    {
+     "claim": "Wrong: a dark swarm of little shrimp to eat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod_ink",
+     "note": "No source."
+    },
+    {
+     "claim": "Wrong: a dark clump of drifting seaweed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod_ink",
+     "note": "No source."
+    },
+    {
+     "claim": "Stem: tuna hunt squid; the squid jets off backward after inking",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squid",
+     "note": "Albacore tuna listed as squid predators; Hikidi et al. 2020 (J. Ethology 38:155-160) saw squid eject ink 'while rapidly swimming backwards' from a predator."
+    },
+    {
+     "claim": "Context: the hunter often snaps at the decoy while the squid escapes; squid can also spread a wide cloud to hide behind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod_ink",
+     "note": "'many predators have been observed attacking them mistakenly'; diffuse cloud 'much like a smoke screen'. Hikidi et al. 2020 found squid inking has 'a substantial decoy effect on predators'."
+    }
+   ]
+  },
+  "b7a7e64164": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: at the snake call the group gathers and closes in on the snake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Meerkat",
+     "note": "'Recruitment calls' are given 'to collect meerkats on sighting a snake'; receivers 'raise their tails (and often their hair) and move slowly towards the source'; 'Mobs of meerkats fiercely attack snakes'. ADW: they deter Cape cobras by mobbing as a group."
+    },
+    {
+     "claim": "Wrong: dash down the nearest bolt-hole",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Meerkat",
+     "note": "Retreat to burrows is the answer to aerial alarms (and to small groups, ADW); 'usually' in the stem covers it."
+    },
+    {
+     "claim": "Wrong: crouch low and watch the sky",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Meerkat",
+     "note": "That is the aerial-alarm response ('most likely cause them to crouch down')."
+    },
+    {
+     "claim": "Wrong: freeze and lie flat on the sand",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Suricata_suricatta/",
+     "note": "No source gives this for any call."
+    },
+    {
+     "claim": "Stem: different calls for aerial (eagle) and terrestrial (jackal) predators, and a further call for snakes; Kalahari",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meerkat",
+     "note": "Calls are 'functionally referential to specific predator classes, such as aerial threats (e.g., eagles) versus terrestrial ones'; Manser, Bell and Fletcher 2001 (Proc. R. Soc. B, doi 10.1098/rspb.2001.1772) tested aerial, terrestrial and recruitment (snake) calls by playback (abstract only read). Martial and tawny eagles, black-backed jackals and Cape cobras are listed predators."
+    },
+    {
+     "claim": "Context: a group of more than a few mobs the cobra; an eagle call brings crouching or running for holes; a jackal call brings scanning and moving toward the caller",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Suricata_suricatta/",
+     "note": "ADW: mob 'if their group size is greater than 4 individuals'; Wikipedia: terrestrial call -> 'scan the area and move towards the source of the call', aerial -> crouch; retreat to burrows."
+    }
+   ]
+  },
+  "1eb9f13997": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: it keeps going by beating its tail hard in the water",
+     "result": "ok",
+     "source": "https://australian.museum/A-flyingfish-Cheilopogon-sp",
+     "note": "Seen 'taxiing just above the water surface, rapidly beating the water with the large lower lobe of the caudal fin'; Wikipedia: they 'drop their tails into the water to push against the water to lift for another glide'."
+    },
+    {
+     "claim": "Wrong: it flaps its fins like a bird's wings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flying_fish",
+     "note": "Pectoral fins 'remain rigid in air, enabling passive gliding without muscular flapping'; Australian Museum: they glide, not fly."
+    },
+    {
+     "claim": "Wrong: it puffs its body up with air",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flying_fish",
+     "note": "No source."
+    },
+    {
+     "claim": "Wrong: it bounces off a wave on its belly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flying_fish",
+     "note": "No source; updrafts at wave fronts extend glides, but the relaunch is the tail beating the water."
+    },
+    {
+     "claim": "Stem: leaps to escape a dolphinfish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flying_fish",
+     "note": "Dolphinfish (mahi-mahi) listed among its predators; Wikipedia: the leap is thought to escape underwater predators."
+    },
+    {
+     "claim": "Context: long lower half of the tail fin dipped in; one flight can stretch to hundreds of metres; stiff fins, no flapping",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flying_fish",
+     "note": "Typical glide about 50 m, up to 400 m using updrafts; Australian Museum: 200 m or more; lower lobe per Australian Museum."
+    }
+   ]
+  },
+  "d1b908ebfd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: if the bluff fails it runs off upright on its hind legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frilled_lizard",
+     "note": "'rapid bipedal sprint toward the nearest tree'; Wikipedia: it runs on its hind legs 'to escape from predators'."
+    },
+    {
+     "claim": "Wrong: it glides away on its spread frill",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frill-necked_lizard",
+     "note": "No source; the frill is a display."
+    },
+    {
+     "claim": "Wrong: it digs itself down into the soil",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frilled_lizard",
+     "note": "It flees to a tree."
+    },
+    {
+     "claim": "Wrong: it rolls over and lies very still",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frilled_lizard",
+     "note": "No source gives death-feigning for this lizard."
+    },
+    {
+     "claim": "Stem: northern Australian woodland; snake as predator; frill, gape, hiss",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frilled_lizard",
+     "note": "Endemic to northern Australia and southern New Guinea, open woodlands; snakes and birds of prey named; frill erected with mouth open and hissing."
+    },
+    {
+     "claim": "Context: the frill is held out on long rods of cartilage",
+     "result": "error",
+     "source": "https://elifesciences.org/articles/44455",
+     "note": "Montandon, Fofonjka and Milinkovitch 2019 (eLife 8:e44455): the frill's lower sides are held by the two ceratobranchial I bones of the hyoid, which are OSSIFIED, and the upper sides by the so-called 'Grey's cartilages', which are not cartilage but dense collagen tissue. Wikipedia: 'rod-like hyoid bones'. Grokipedia says 'cartilaginous rods' in one section and 'hyoid bones' in another. Fix: 'The frill, held out on long, rod-like bones from its throat, makes the lizard look far bigger than it is.' (or drop the material: 'held out on long, thin rods')."
+    },
+    {
+     "claim": "Context: the frill makes it look far bigger; it rears up and sprints on two hind legs to the nearest tree",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frilled_lizard",
+     "note": "'the illusion of greater size'; bipedal sprint to the nearest tree."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 of 11 ok. One context error: the frilled lizard's frill is held out by rod-like hyoid BONES (ossified ceratobranchial I, eLife 2019), not rods of cartilage; Grokipedia contradicts itself on this. Minor, left ok: the opossum's 'glands under its tail' are the anal glands, a fair grade-6 simplification; Grokipedia's claim that freshwater puffers inflate with air is not used. The meerkat snake-call response rests on Wikipedia (citing Manser) and ADW; the Manser 2001 full text could not be fetched (403), abstract only."
+}

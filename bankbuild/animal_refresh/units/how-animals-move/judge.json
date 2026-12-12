@@ -1,0 +1,74 @@
+{
+ "unit": "how-animals-move",
+ "questions": {
+  "cb1083e421": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b96210552d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "029e741222": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3e6bbec4ba": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key and one wrong choice both open 'Its long, slender ...', so a test-wise reader may narrow to that pair.",
+     "fix": "Vary the wording: 'Its long, thin fingers' or 'Five long fingers, as in a bat'."
+    }
+   ]
+  },
+  "0a6b4cce65": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Deducible without the snake fact. The stem says the snake glides and has no wings, no flaps and no legs, and only one choice gives it a gliding surface. A round ball, a spinning coil and a stiff rod cannot glide, so anyone who knows gliders need a flat surface (a paper plane, the unit's own flying squirrel) picks the key. None of the three wrong choices is a real mix-up about this snake.",
+     "fix": "Drop 'no wings, no flaps of skin' and offer real glide-surface rivals: 'A paradise tree snake launches itself from a high branch in a Southeast Asian forest and glides to another tree many metres away, though it has no legs. What lets it glide?' with choices 'It flattens its whole body out wide' (key) / 'It opens flaps of skin along its sides' (the Draco and colugo mix-up) / 'It fans out the scales along its belly' / 'It holds itself stiff and straight, like a spear'. Alternatively, key the side-to-side wriggle in the air against 'It holds perfectly still, like a paper plane'."
+    }
+   ]
+  },
+  "c98968cc57": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "27726f92a8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a301d44776": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "27898e5764": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The hollow bones in its legs' is a dead choice: the stem says the part 'stretches like a spring', and a 6th grader knows bones do not stretch (hollow bones also belong to birds). That leaves tendons against thigh muscles (and weakly the foot pads), so only two or three choices are live.",
+     "fix": "Replace it with a part a student might believe stretches: 'The rubbery cartilage in its knees' or 'The stretchy skin behind its knees'."
+    }
+   ]
+  },
+  "358c554a76": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Gliding on skin stretched between its legs' is nearly dead. The stem's 'cannot fly' pushes a reader away from it, because to a 6th grader a glider is a 'flying' animal (the flying squirrel mix-up this very unit teaches). It is also no ape habit. The two 'Swinging ...' choices then pair up with only 'on all fours' live beside them.",
+     "fix": "Swap it for a real ape-and-monkey mix-up: 'Running from tree to tree along the ground' (as chimps and gorillas travel). The fact-checker also doubts the 55 km/h figure, so the stem can open plainly: 'A gibbon races through the treetops of a Southeast Asian forest faster than any other mammal that lives in trees and cannot fly. How does it travel?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts, covering the map line well: swimming (the dolphin's up-and-down tail and its why, the squid's funnel), true flight against gliding (the flying fox, Draco's ribs, the flying snake's flat body), slithering (the boa's straight-line creep), the snail's foot waves, the earthworm's bristles, the kangaroo's tendons and the gibbon's swing. Strands: bodies 9, kinds 1, as planned. No science-bank fact is keyed: the dolphin question keys the backbone's bend, not descent from land mammals, whales' hip bones or Pakicetus. No other unit's final keys any of these facts: ancient-reptiles keys the pterosaur's finger, seeing-with-sound how flying foxes find food, life-without-a-backbone the snail's eyes. Walking on many legs (the map's 'four or many') has no question, which is fine at ten. Wallace's flying frog and the flying squirrel appear only as wrong choices and in contexts. Three questions need a fix to a choice or stem (the flying snake, the kangaroo, the gibbon)."
+}

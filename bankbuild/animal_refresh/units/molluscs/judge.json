@@ -1,0 +1,87 @@
+{
+ "unit": "molluscs",
+ "questions": {
+  "248f2974b0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem nearly copies T1 life-without-a-backbone's octopus question ('A common octopus creeps over the rocks of the sea floor on eight long arms, each one lined with suckers') and reuses its three wrong groups (jellyfish, sea star, crab); 'no shell on the outside' also hints that its kin wear shells.",
+     "fix": "Give it a new scene, e.g. 'A common octopus squeezes out of a gap in a reef no wider than its eye, its soft body bare of any shell. Scientists sort it into the same big group as which animals?'"
+    }
+   ]
+  },
+  "6443b34006": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The key is a word's meaning, not the animal's trait; name meanings are T3 what-animal-names-mean's lane, and the frame repeats the arthropods question that keys 'Jointed feet' (the group's name joins two Greek words), so a player who learned '-pod' there picks the one choice with 'foot' in it.",
+     "fix": "Ask the body fact behind the name: 'A garden snail creeps along on one broad, muscular foot. Octopuses and squid belong to the same group of animals as the snail. In them, what has that foot become?' Key 'The arms around its head'; wrong: 'The fins along its sides', 'The hard beak in its mouth', 'The sac that holds its ink'. Put 'cephalopod, head-foot' in the context."
+    }
+   ]
+  },
+  "88ff059edb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7771e83b1c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Chalky' tells the reader the cuttlebone is mineral, which kills 'A plate of gristle, like a shark's' (gristle is rubbery) and weakens the egg case, leaving bone against shell.",
+     "fix": "Open 'Light, white ovals called cuttlebones often wash up on beaches...' and let the context say it is chalky, the stuff of seashells."
+    }
+   ]
+  },
+  "4a5154603c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem leaves one possible answer: 'each walled off from the next' rules out 'Its body fills every room' and 'It moves from room to room', and 'tiny' rules out the centre room for a grown animal, so the key follows from the stem's words alone.",
+     "fix": "'A chambered nautilus's coiled shell is divided inside into about thirty chambers. Where in the shell does the living animal keep its soft body?' Choices: 'In the last chamber, at the open end'; 'In the first chamber, at the centre of the coil'; 'Coiled through every chamber, as a snail's is'; 'In the middle chambers, safe from bites'."
+    }
+   ]
+  },
+  "9a18cfa31e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only two-shelled mollusc among three sea snails, and the most famous giant shell a kid knows, so it stands out as the one of its kind.",
+     "fix": "Make it two and two: swap 'The horse conch' for 'The Pacific geoduck' (a big clam) and, for a stronger snail, 'The queen conch' for 'The Australian trumpet' (the biggest snail, already in the context)."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "A bare record-holder is T1's kind of fact (config: T1 'the record-holders'); the question carries no T2 one-step why.",
+     "fix": "Acceptable as a named member of the bivalves; if revised, the stem could add the why in a clause the choices do not hang on (it never moves, and lives on the sugar its algae make in the sun)."
+    }
+   ]
+  },
+  "e2ba8c0452": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a8c7511a73": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f3bebe3594": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "cbe2092402": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "All three big groups are here: cephalopods (the octopus's group, the name, the cuttlebone, the nautilus), bivalves (the giant clam, the pearl, the mussel's threads) and gastropods (the sea angel, the snail's growing shell, the blue dragon). Strands kinds 6, bodies 4, as planned (the cuttlebone and nautilus questions are as much bodies as kinds). No answer keyed twice; nothing from life-without-a-backbone (squid as kin, the beak, eye stalks, the headless clam), how-animals-move (funnel, foot waves), how-prey-escape (ink), fossils-and-lost-animals (ammonites) or booms-and-busts (the giant triton) is re-keyed; science's 'fish'-named animals question names the cuttlefish, but this unit keys the cuttlebone. The slug's tiny inner shell and the squid's pen are told only in contexts. The nautilus question (high), the name-meaning question, the 'chalky' cuttlebone and the giant clam's choice set (medium) keep the unit from passing."
+}
