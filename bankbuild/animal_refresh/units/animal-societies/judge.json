@@ -1,0 +1,129 @@
+{
+ "unit": "animal-societies",
+ "questions": {
+  "7710230af9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem first tells the old 1970 claim (alphas win the top place by fighting), then says 'Later he spent 13 summers watching wild wolves' and asks what he found. That staging tells the reader the old claim was overturned, so 'The two wolves that won the most fights', the respectable wrong idea of the past, is dead and only three choices are live.",
+     "fix": "Let the field study lead and move the 1970 book to the context: 'L. David Mech reported in 1999 on 13 summers of watching wild wolves on Ellesmere Island, in the Canadian Arctic. Which wolves did he find leading a pack?' Keep all four choices; the fighting alphas stay a live mix-up. (This also fixes the fact-checker's note that 'Later he spent 13 summers' reads as his whole stay; he went on watching there for years.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'who leave at two or three'. Sources give one to three years (Grokipedia peaks at 2; many yearlings leave).",
+     "fix": "'who leave at one to three years old'."
+    }
+   ]
+  },
+  "82fe99a908": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The counts in the stem (eight lionesses, two big males) let a reader reason that males must leave and females stay without knowing the fact. It is close to the grade's 'predict' step, so not a fault, but the numbers do more work than they need to.",
+     "fix": "Optional: 'A pride on the Serengeti plains holds several grown lionesses, their cubs and a pair of grown males.'"
+    }
+   ]
+  },
+  "7e425de254": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'about half again as heavy as a lioness' is an idiom a 7th grader may stumble on; 'hid a loudspeaker' is unconfirmed (the fact-checker could see only 'played back'). The context's 'the number of grown females made no difference' is in F9 from the paper but the fact-checker could not reach it.",
+     "fix": "'about one and a half times as heavy as a lioness'; 'set up a loudspeaker near elephant families'. Keep the grown-females line only if the paper's results confirm it."
+    }
+   ]
+  },
+  "e4c45ed58e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the orphans 'were no more likely to die than other young gorillas'. A young gorilla driven out of its troop for good would be far more likely to die, so 'He drove them out of the troop for good' is ruled out by the stem and only three choices are live.",
+     "fix": "Replace it with 'He paid them no more heed than before' (the real null result for the troop's adult females, F13, so it is a fair, live mix-up)."
+    }
+   ]
+  },
+  "90dd639276": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key stands out: it is the only choice with a vivid, concrete object (empty kerosene cans) against three generic social moves, so a test-wise reader picks the odd specific one. The stem's 'lost two canine teeth' also leans against the fighting choice.",
+     "fix": "Give every choice the same concreteness and length: 'He charged at them, kicking empty kerosene cans' / 'He shared stolen camp bananas with the top males' / 'He fought Goliath at the camp and beat him badly' / 'He groomed Goliath every day until he gave way'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Mike's cans are keyed here as a rank display, not a tool for food; T4 animal-tool-users (no questions yet) must not key them.",
+     "fix": "Lead: add a line to lead_notes.md so the T4 brief keeps Mike's cans out."
+    }
+   ]
+  },
+  "5e088ef2f7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'in the Congo' can mean either of two countries; bonobos live only in the Democratic Republic of the Congo.",
+     "fix": "'in the Democratic Republic of the Congo'."
+    }
+   ]
+  },
+  "1f27205082": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Two defensible answers. 'The weakest hens stayed away from the food' is part of the truth: low-ranking hens wait until those above have eaten their fill (F18), and the question's own context says so. A student who knows the pecking order can defend it as why the settled hens fight so little.",
+     "fix": "Replace it with a plainly wrong choice: 'They had long forgotten their first fights' (the opposite of the truth: the loser keeps giving way)."
+    }
+   ]
+  },
+  "b525d7d421": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out from the stem: 'takes its place in that order long before it is grown' rules out 'Its size and strength' and 'Fights it wins alone' (a small cub cannot win rank by size or solo fights), and 'with a female at the top' points from father to mother. A reader with no hyena knowledge reaches 'Its mother's rank'.",
+     "fix": "Drop both clues and move the female leader to the context: 'A spotted hyena clan in Kenya can hold dozens of hyenas, and every one of them has a rank, from the top of the clan to the bottom. What mostly decides where a cub born into the clan will rank?' Keep the four choices. Context adds: 'A female leads the clan, and even a low-ranking female outranks the grown males.'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "factcheck.json has no entry for this question.",
+     "fix": "Send it to the fact-checker with the revision."
+    }
+   ]
+  },
+  "a8cd50855f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says she singles out other females, 'above all any that are pregnant too'. Targeting pregnant rivals signals hostility, which kills the two friendly choices (keeping them close to help, grooming them more) and leaves the eviction as the obvious pick. The sentence is also hard to parse ('how she treats ... late in her own pregnancy').",
+     "fix": "'Andrew Young's team watched how she treats some of the group's other grown females when her own pups are nearly due. What does she often do to them?' Put 'most often older or pregnant ones' in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'gives birth to more than four in five of its pups' sharpens F21, which is 'more than 80% of the pups that survive their first month'. Also, factcheck.json has no entry for this question.",
+     "fix": "'mothers more than four in five of the group's pups that live past their first month', or 'most of its pups'. Send it to the fact-checker."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, all 'lives', on nine different societies: wolf pack, pride, matriarch, silverback, Mike's rise, bonobo females, the pecking order, hyena rank, meerkat evictions. Two highs (1f27205082 two right answers; b525d7d421 answer deducible) and four mediums (stem tells and a dead choice in 7710230af9, e4c45ed58e, a8cd50855f; a standout key in 90dd639276). The map line's 'chimpanzees live in communities that split into small parties and rejoin' is unkeyed (Mike covers chimpanzee rank instead); worth a line in the Mike context if not a question. Eight of nine stems lead with a named scientist or study: allowed at T3, but a plain 'apply' question (like the lion pride one) would vary the unit. factcheck.json covers only seven questions (b525d7d421 and a8cd50855f are missing) and its unit_notes are empty. No overlap found with T1 living-in-groups, T1 animal-parents (the ring of elephants is only in a stem here), T2 competing-and-claiming-ground or T3 how-animals-communicate (a different Mech study)."
+}

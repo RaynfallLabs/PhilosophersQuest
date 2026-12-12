@@ -81,3 +81,9 @@ M10. A sea urchin eats like a sea star, pushing out its stomach. It scrapes with
 - Regrowing a whole body from an arm is T3 how-animals-reproduce: here only the brittle star regrowing a dropped arm appears, in a context.
 - Tube feet and the water vascular system are T5: tube feet are named only in a context, never keyed. Lead's note: a tube foot grips with glue, not suction; no "suckers" here.
 - Old bank sea-star T3 (the eye at the arm tip) is retired; the eye question here is rebuilt on Garm and Nilsson's paper and National Geographic.
+
+## Added in the revision (2026-12-11)
+
+F25. (Re-checked for the revised sunflower star question.) A grown sunflower sea star typically has 16 to 24 arms, and counts up to 26 have been recorded; it starts life with five arms and gains more as it grows; its arm span reaches up to 1 m (3.3 ft); it lived from the Aleutian Islands to Baja California; it eats sea urchins, clams and other bivalves, snails and other gastropods, crustaceans, sea cucumbers, barnacles and other sea stars. So a grown one usually has about 20 arms, never as few as five or ten, nor as many as fifty. Sources: https://grokipedia.com/page/Sunflower_sea_star ("16 to 24", up to 26 recorded) ; https://www.nps.gov/chis/learn/nature/sunflower-star.htm ("adults have up to 24")
+
+F26. Sea cucumbers' feeding tentacles differ by diet: "the filter-feeding species mostly have complex arborescent tentacles", while "the detritivore species living on fine sand or mud more often need shorter 'peltate' tentacles, shaped like shovels". So a mud-eating sea cucumber's tentacles are short, not bushy. Source: https://en.wikipedia.org/wiki/Sea_cucumber

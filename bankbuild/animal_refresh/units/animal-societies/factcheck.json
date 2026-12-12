@@ -1,0 +1,86 @@
+{"unit": "animal-societies",
+ "questions": {
+  "7710230af9": {"verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: a wild pack is led by the mother and father (the breeding pair) of the rest", "result": "ok", "source": "https://digitalcommons.unl.edu/usgsnpwrc/381/", "note": ""},
+    {"claim": "Mech's 1970 book (The Wolf) used the alpha terms; 'alpha' meant the wolf that won top rank by fighting", "result": "ok", "source": "https://davemech.org/wolf-news-and-information/schenkels-classic-wolf-behavior-study-available-in-english/", "note": ""},
+    {"claim": "13 summers watching wild wolves on Ellesmere Island, Canadian Arctic", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/L._David_Mech", "note": "The 1999 paper drew on 13 summers (1986-1998), but Mech kept watching Ellesmere wolves for many more summers (16 summers to 2005 in one paper; Wikipedia: 25 summers from 1986). 'Later he spent 13 summers' reads as his whole stay. Fix: 'In 1999 he reported on 13 summers of watching wild wolves on Ellesmere Island, in the Canadian Arctic.'"},
+    {"claim": "Wrong: the two wolves that won the most fights (infighting for dominance is basically unheard of in a wild pack)", "result": "ok", "source": "https://www.scientificamerican.com/article/is-the-alpha-wolf-idea-a-myth/", "note": ""},
+    {"claim": "Wrong: the oldest male and his brothers; wrong: whichever wolf found the prey (the parents lead, by division of labour)", "result": "ok", "source": "https://digitalcommons.unl.edu/usgsnpwrc/381/", "note": ""},
+    {"claim": "Context: the fighting alphas came from captive packs of unrelated wolves kept together", "result": "ok", "source": "https://grokipedia.com/page/Wolf", "note": ""},
+    {"claim": "Context: the young leave at two or three", "result": "uncertain", "source": "https://grokipedia.com/page/Wolf", "note": "Scientific American gives two to three years, but Grokipedia gives 1 to 3 years with a peak at 2, and many yearlings leave. Fix: 'who leave at one to three years old'."},
+    {"claim": "Context: Mech later asked for his 1970 book to be taken out of print (out of print 2022)", "result": "ok", "source": "https://www.scientificamerican.com/article/is-the-alpha-wolf-idea-a-myth/", "note": ""}
+   ]},
+  "82fe99a908": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the daughter most likely stays; the son is driven out (most females remain in their birth prides; all males disperse)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Lion", "note": ""},
+    {"claim": "Wrong choices: he stays/she leaves; both stay for life; both leave to join other prides (some females do leave, but 'most likely' keeps these wrong)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Lion", "note": ""},
+    {"claim": "Context: a pride is built around related lionesses; most daughters stay for life", "result": "ok", "source": "https://grokipedia.com/page/Lion", "note": ""},
+    {"claim": "Context: young males pushed out at about two or three, roam as nomads, often with a brother or two (coalitions often brothers or cousins)", "result": "ok", "source": "https://grokipedia.com/page/Lion", "note": ""},
+    {"claim": "Context: they win a pride from the males who hold it (years as nomads; Serengeti coalitions took residency at 3.5-7.3 years)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Lion", "note": ""}
+   ]},
+  "7e425de254": {"verdict": "uncertain",
+   "checks": [
+    {"claim": "Karen McComb's team played lion roars to elephant families in Amboseli, Kenya (2007-2009, 39 families)", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/older-elephants-know-the-best-anti-lion-moves", "note": ""},
+    {"claim": "'hid a loudspeaker'", "result": "uncertain", "source": "https://archive.sussex.ac.uk/broadcast/read/7378", "note": "Sources I could open say only that recorded roars were played back; the paper's methods (PMC full text) would not load, so the speaker being hidden is unconfirmed. Harmless, but 'set up a loudspeaker' is safe."},
+    {"claim": "A male lion is about 50% heavier than a lioness and can bring down a young elephant alone", "result": "ok", "source": "https://archive.sussex.ac.uk/broadcast/read/7378", "note": "National Geographic (Ed Yong): males 50% heavier; Sussex release: a male can kill a young elephant even hunting alone."},
+    {"claim": "Key: families with the oldest leaders (60+) reacted most strongly to male roars, with prolonged listening and defensive bunching", "result": "ok", "source": "https://archive.sussex.ac.uk/broadcast/read/7378", "note": ""},
+    {"claim": "Wrong: youngest leaders (they under-reacted to male roars)", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2011.0168&resultType=core&format=json", "note": ""},
+    {"claim": "Wrong: families with the most grown females; context: the number of grown females made no difference", "result": "uncertain", "source": "https://www.mdpi.com/2076-2615/12/4/495", "note": "Abstract and press coverage name matriarch age as the factor, but I could not open the 2011 paper's results (PMC and the Royal Society blocked) to confirm that the number of adult females had no effect. The choice is very likely wrong (the finding is about age), but the context sentence is unverified. Fix if unconfirmed: drop 'and the number of grown females made no difference'."},
+    {"claim": "Wrong: a big bull among them (grown bulls live apart; families are related females and young)", "result": "ok", "source": "https://grokipedia.com/page/African_bush_elephant", "note": ""},
+    {"claim": "Context: family of related females and young led by the oldest female, the matriarch", "result": "ok", "source": "https://archive.sussex.ac.uk/broadcast/read/7378", "note": ""}
+   ]},
+  "e4c45ed58e": {"verdict": "ok",
+   "checks": [
+    {"claim": "Robin Morrison's team, over 50 years of Dian Fossey Gorilla Fund records; orphans lost mothers between ages 2 and 8", "result": "ok", "source": "https://www.eurekalert.org/news-releases/916244", "note": ""},
+    {"claim": "Orphans were no more likely to die than other young gorillas", "result": "ok", "source": "https://elifesciences.org/digests/62939", "note": ""},
+    {"claim": "Key: the dominant silverback spent more time close to them, whether or not he was the father", "result": "ok", "source": "https://www.eurekalert.org/news-releases/916244", "note": "Release: 'spending more time close to them' and 'whether or not they are the genetic fathers'."},
+    {"claim": "Wrong choices: only his own young; left them to the females; drove them out", "result": "ok", "source": "https://www.eurekalert.org/news-releases/916244", "note": ""},
+    {"claim": "Context: silverback named for the saddle of grey hair grown with age; he leads, settles quarrels, guards the group", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mountain_gorilla", "note": ""},
+    {"claim": "Context: orphans grew closer to age-mates too; young chimpanzees that lose their mothers before they are grown are far less likely to survive", "result": "ok", "source": "https://elifesciences.org/digests/62939", "note": ""}
+   ]},
+  "90dd639276": {"verdict": "ok",
+   "checks": [
+    {"claim": "Mike at Gombe had lost two canines; 11 males outranked him; Goliath the top male", "result": "ok", "source": "https://www.nationalgeographic.com/magazine/article/gombe-chimpanzees", "note": "Goodall quoted: 'he'd lost two of his canines'; '11 other males all ranking higher than him'."},
+    {"claim": "1964; about four months to reach the top", "result": "ok", "source": "https://www.nationalgeographic.com/magazine/article/gombe-chimpanzees", "note": ""},
+    {"claim": "Key: he charged, kicking empty kerosene cans (kept three ahead of him, kicking and hitting them); the males fled, then came back to groom him", "result": "ok", "source": "https://www.nationalgeographic.com/magazine/article/gombe-chimpanzees", "note": ""},
+    {"claim": "Wrong choices: fought and beat Goliath; groomed the top males; teamed up with his brother (no source names a brother ally)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kasakela_chimpanzee_community", "note": ""},
+    {"claim": "Context: top male until 1969", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kasakela_chimpanzee_community", "note": ""},
+    {"claim": "Context: males win rank mostly with allies and displays rather than all-out fights", "result": "ok", "source": "https://en.wikipedia.org/wiki/Chimpanzee", "note": "Wikipedia: males improve rank by forming coalitions; low-level displays are preferred over physical attacks."}
+   ]},
+  "5e088ef2f7": {"verdict": "ok",
+   "checks": [
+    {"claim": "Martin Surbeck and Barbara Fruth; 30 years of records; six wild communities; Democratic Republic of the Congo", "result": "ok", "source": "https://www.mpg.de/24481870/female-bonobos-keep-males-in-check-with-solidarity", "note": ""},
+    {"claim": "Females outranked about 70% of males on average and won most (61%) of conflicts with males", "result": "ok", "source": "https://www.mpg.de/24481870/female-bonobos-keep-males-in-check-with-solidarity", "note": ""},
+    {"claim": "Key: they team up against the males (85% of coalitions seen were females targeting males)", "result": "ok", "source": "https://www.mpg.de/24481870/female-bonobos-keep-males-in-check-with-solidarity", "note": ""},
+    {"claim": "Wrong: bigger than the males (males are larger and stronger)", "result": "ok", "source": "https://grokipedia.com/page/Bonobo", "note": ""},
+    {"claim": "Wrong: grown males leave the group (sons remain in their natal groups); wrong: each guarded by a big male", "result": "ok", "source": "https://grokipedia.com/page/Bonobo", "note": ""},
+    {"claim": "Context: adult females are unrelated immigrants; chimpanzee societies are male-dominated", "result": "ok", "source": "https://grokipedia.com/page/Bonobo", "note": ""}
+   ]},
+  "1f27205082": {"verdict": "error",
+   "checks": [
+    {"claim": "Thorleif Schjelderup-Ebbe, Norwegian; watched chickens from about age six, filled notebooks from about ten", "result": "ok", "source": "https://www.discovermagazine.com/planet-earth/the-chicken-hearted-origins-of-the-pecking-order", "note": ""},
+    {"claim": "Key: calm in established flocks where each hen knew her place; rank settled in squabbles over food, the loser deferring to the winner afterward", "result": "ok", "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Dominance_Hierarchies.html", "note": ""},
+    {"claim": "Wrong: 'The weakest hens stayed away from the food'", "result": "error", "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Dominance_Hierarchies.html", "note": "Defensible as also right: low-ranking hens avoid fights by waiting 'until those higher up had eaten their fill', which the question's own context says. A child who knows the pecking order can argue this choice explains the calm. Fix: replace it with a plainly wrong choice, e.g. 'They had forgotten their first squabbles' (the opposite of the truth: the loser keeps deferring)."},
+    {"claim": "Wrong: kept to her own patch; shared the food equally", "result": "ok", "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Dominance_Hierarchies.html", "note": ""},
+    {"claim": "Context: he named it the pecking order (German Hackordnung); orders are not always straight lines (triangles, cycles)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Thorleif_Schjelderup-Ebbe", "note": ""}
+   ]},
+  "b525d7d421": {"verdict": "ok",
+   "checks": [
+    {"claim": "A clan can hold dozens (up to about 80); every hyena ranked; females dominant", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spotted_hyena", "note": ""},
+    {"claim": "Key: a cub's rank is mostly its mother's (cubs inherit the mother's rank and social network)", "result": "ok", "source": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.934659/full", "note": "About 80% of juveniles take exactly the rank maternal rank inheritance predicts (Strauss et al. 2020, via search)."},
+    {"claim": "Wrong: father's rank (fathers are immigrant males, lower than all females and natal males); size and strength; fights won alone", "result": "ok", "source": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.934659/full", "note": ""},
+    {"claim": "Context: mothers, and sometimes older sisters, back the cub against young of lower-ranking families; the cub ends just below the mother", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6500149", "note": "Silk 2019 (PNAS commentary on Strauss and Holekamp), via search summary; the PMC page itself would not load."},
+    {"claim": "Context: grown males join from outside and rank below every female and every male born there", "result": "ok", "source": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.934659/full", "note": "'immigrant males are lower ranking than all females and natal males in the group'."}
+   ]},
+  "a8cd50855f": {"verdict": "uncertain",
+   "checks": [
+    {"claim": "A Kalahari meerkat group may number 20 or more (groups of 3-50)", "result": "ok", "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4109011/", "note": ""},
+    {"claim": "One dominant female 'gives birth to more than four in five of its pups'", "result": "uncertain", "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4109011/", "note": "The figure is over 80% of the pups that SURVIVE to independence (Clutton-Brock et al. 2001, cited by Young and Clutton-Brock). Subordinates do give birth, and many of their litters are killed, so her share of births is lower than her share of survivors. Fix: 'yet one dominant female is the mother of more than four in five of the pups that grow up.'"},
+    {"claim": "Andrew Young's team (Kuruman River Reserve, South Africa); she targets older, breeding-age and pregnant females in the latter half of her own pregnancy", "result": "ok", "source": "https://www.sciencedaily.com/releases/2006/08/060808091758.htm", "note": ""},
+    {"claim": "Key: drives them out of the group for weeks (an average of three weeks)", "result": "ok", "source": "https://phys.org/news/2006-08-dominant-meerkats-rivals-infertile.html", "note": ""},
+    {"claim": "Wrong choices: keeps them close for the birth; grooms them more; sends them to stand guard", "result": "ok", "source": "https://www.nature.com/news/2006/060807/full/news060807-4.html", "note": "She chases and attacks them."},
+    {"claim": "Context: they rejoin after her litter is born; evicted females show high stress hormones, lower conception and more pregnancy loss; her pups face fewer rival pups for help", "result": "ok", "source": "https://phys.org/news/2006-08-dominant-meerkats-rivals-infertile.html", "note": "Sources say they return after she has given birth; 'only a few days after' is from the writer's sheet and was not confirmed in a source I could open, but it does not contradict them."}
+   ]}
+ },
+ "unit_notes": "Fact sheet and draft are sound overall. Full texts of McComb et al. 2011 (PMC3169024, Royal Society) and Young et al. 2006 (PNAS) were blocked to WebFetch; their checks rest on abstracts, the authors' press releases and science press. One error (Q7's wrong choice 'The weakest hens stayed away from the food' is defensible). The three uncertain questions need only wording fixes: Mech's '13 summers' (he spent many more), the wolves' leaving age (1 to 3), the meerkat 80% (of surviving pups, not births), and Q3's unconfirmed 'number of grown females made no difference'."}

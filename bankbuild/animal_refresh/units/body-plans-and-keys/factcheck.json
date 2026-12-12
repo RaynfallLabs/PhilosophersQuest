@@ -1,0 +1,309 @@
+{
+ "unit": "body-plans-and-keys",
+ "questions": {
+  "69987e3ba8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a breadcrumb sponge (Halichondria panicea) has no symmetry; no cut gives mirror halves (most sponges are asymmetrical)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+     "note": "Wikipedia: sponges 'do not show any symmetry'; many sponges have none, some are radial. H. panicea is an irregular encrusting/massive sponge whose shape follows the water (MarLIN)."
+    },
+    {
+     "claim": "Stem: grows on rocks along North Atlantic shores; green or cream-yellow crust with volcano-like openings",
+     "result": "ok",
+     "source": "https://www.marlin.ac.uk/species/detail/1407",
+     "note": "MarLIN: 'Recorded in the North Atlantic from the Barents Sea to the Mediterranean'; 'may be green due to the presence of algal symbionts'; 'cream-yellow' in shade, deep water or winter; 'a low crust with volcano like exhalent openings (osculae)'; rock pools, under boulders and overhangs."
+    },
+    {
+     "claim": "Context: thin where waves pound, thick lumps in sheltered water",
+     "result": "ok",
+     "source": "https://www.marlin.ac.uk/species/detail/1407",
+     "note": "MarLIN: 'in high stress environments (such as high wave exposure), the sponges are often undersized or encrusting'; 'In wave sheltered areas, the species may grow into a massive form up to 20 cm thick'. Wikipedia: wave-exposed forms are thin widespread sheets."
+    },
+    {
+     "claim": "Wrong choices: any line (radial), one line (bilateral), five lines (pentaradial) are all wrong for an asymmetrical sponge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'A jellyfish splits into matching halves along any line through its centre'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+     "note": "Overstated. Jellyfish such as the moon jellyfish are four-part (tetramerous): 'Four-fold tetramerism appears in some jellyfish' (Wikipedia), with four gonads and four oral arms, so only a few lines through the centre give matching halves, not any line. ADW's own definition of radial is 'more than one imaginary plane through this axis'. Fix the context: 'A jellyfish splits into matching halves along several lines through its centre, a fish only down its middle, and a five-armed sea star along five lines.' Optionally make the distractor 'Along several lines through its centre' too (still wrong for the sponge)."
+    },
+    {
+     "claim": "Context: a five-armed sea star splits into mirror halves along five lines; a fish only down its middle",
+     "result": "ok",
+     "source": "https://www.manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/phylum-echinodermata",
+     "note": "Echinoderms 'typically have five axes of symmetry'; bilateral animals have 'a single plane of symmetry, the sagittal plane' (Wikipedia)."
+    }
+   ]
+  },
+  "803bcb36bf": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the acorn barnacle has bilateral symmetry",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Semibalanus_balanoides/",
+     "note": "ADW (Semibalanus balanoides) lists 'bilateral symmetry'; north-east Atlantic and Atlantic coast of North America, intertidal, on rocks."
+    },
+    {
+     "claim": "Wrong choice: beadlet anemone (Actinia equina) is radial, not two-sided",
+     "result": "uncertain",
+     "source": "https://animaldiversity.org/accounts/actinia_equina/",
+     "note": "ADW lists the beadlet anemone as radial, and the curriculum line names anemones as radial, so at 7th grade it is wrong. But Wikipedia (Symmetry in biology) says 'many sea anemones and some corals within the Cnidaria have bilateral symmetry' inside (the siphonoglyphs), and most anemones have two siphonoglyphs (biradial). Also the stem's own test, 'left and right sides that mirror each other', is literally true of any radial animal cut through its centre; only 'built like a fish' excludes the anemone. Fix the stem's descriptor: 'Which of them is built like a fish, with only one line that splits it into mirror-image halves, a left side and a right side?' That keeps the key and makes both radial choices plainly wrong outwardly."
+    },
+    {
+     "claim": "Wrong choice: Devonshire cup coral (Caryophyllia smithii), a solitary cup coral attached to rock, radial",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+     "note": "Radial at the 7th-grade level (and in the curriculum line); same internal-bilateral caveat as the anemone. Covered by the stem fix above. Found on NE Atlantic shores only at extreme low water in shaded places and deep pools, which fits 'stay put on the rocks of a North Atlantic shore'."
+    },
+    {
+     "claim": "Wrong choice: breadcrumb sponge has no symmetry",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+     "note": ""
+    },
+    {
+     "claim": "Context: barnacle is a crustacean, kin to crabs and shrimp; fixed upside down by its head; six pairs of feathery legs (cirri) kick food to its mouth; begins as a free-swimming larva",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barnacle",
+     "note": "Wikipedia: 'the animal is fixed upside down by means of its forehead'; 'The six pairs of thoracic limbs are called cirri; these are feathery and very long'; larvae 'swim freely using setae'. ADW: 'kick their six pairs of cirri to capture food and transfer it to the mouth'."
+    },
+    {
+     "claim": "Context: anemones and corals are built round a centre like a wheel, suiting an animal that meets food from every side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+     "note": "Radial symmetry 'especially suitable for sessile animals such as the sea anemone'. Outward form; see the internal caveat above."
+    }
+   ]
+  },
+  "c46a50a2f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a moon jellyfish's sense organs (rhopalia) are spaced round the rim of its bell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurelia_aurita",
+     "note": "Grokipedia: 'eight rhopalia ... positioned evenly around the bell margin'. Wikipedia (Rhopalium): in Aurelia they sit in 'marginal indentations around the skirt of the bell'."
+    },
+    {
+     "claim": "Each holds light-sensing eyespots (ocelli) and mineral grains (statoliths) that shift with gravity",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhopalium",
+     "note": "Pigment-cup and pigment-spot ocelli ('primarily photosensory'); statocyst 'known to sense gravitational change and orientation'. Grokipedia: statoliths are 'dense mineralized particles that shift in response to gravity'."
+    },
+    {
+     "claim": "Context: eight sense organs in notches; the four rings seen through the bell are the gonads",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurelia_aurita",
+     "note": "'four crescent- or horseshoe-shaped gonads, prominently visible through the bell's thin tissue'. Rhopalia number is usually eight (Wikipedia: always in multiples of four), so 'eight' is right for the typical moon jelly."
+    },
+    {
+     "claim": "Wrong choices: top of the bell; the four rings; round the mouth underneath",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurelia_aurita",
+     "note": "None holds sense organs; it has a nerve net and no brain or head."
+    }
+   ]
+  },
+  "5f638afa27": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Henry Astley filmed brittle stars (Ophiocoma echinata) on sand in a pool in Belize",
+     "result": "ok",
+     "source": "https://archive2.news.brown.edu/2007-2015/articles/2012/05/brittlestar.html",
+     "note": "Brown news: January 2009, Belize, he 'plopped thick-spined brittle stars (Ophiocoma echinata) into an inflatable pool and filmed them'. JEB paper: animals from near Southwater Caye, Belize, filmed in a 1.5 m sand arena."
+    },
+    {
+     "claim": "Five long arms round a small disc; most of the time one arm leads and the two beside it row",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/215/11/1923/10888/Getting-around-when-you-re-round-quantitative",
+     "note": "Rowing was 75% of digitized trials; the two forelimbs flanking the centre limb are the main propulsive limbs. Brown news: 'The arms on either side of it then row, much like a sea turtle'."
+    },
+    {
+     "claim": "Key: to change direction it made a different arm its front",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/215/11/1923/10888/Getting-around-when-you-re-round-quantitative",
+     "note": "'Changes in direction were accomplished without rotation of the body disk', by defining a different limb as the centre limb. Brown news: it 'picks a new central arm'; ScienceDaily: 'chooses a new center arm', so 'chose' is the sources' own word."
+    },
+    {
+     "claim": "Wrong choices: spun its disc, pivoted on its front arm, swung its front arm toward the new way",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/215/11/1923/10888/Getting-around-when-you-re-round-quantitative",
+     "note": "No disc rotation and no pivot; the new centre limb is defined during a static phase."
+    },
+    {
+     "claim": "Context: no fixed front end, any arm can lead; a fish or dog must swing its body round",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Symmetry_in_biology",
+     "note": "Bilateral animals have one plane and a built-in direction; the brittle star has no head or brain (Brown news)."
+    }
+   ]
+  },
+  "43e3253607": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a sea star's body is held firm by chalky plates under its skin (an endoskeleton of ossicles)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Starfish",
+     "note": "'a calcareous endoskeleton made up of numerous ossicles, small, interlocking plates of magnesium calcite', 'covered externally by a thin epidermis'. Its stiffening dermis (catch connective tissue) works with the ossicles; that does not make another choice right."
+    },
+    {
+     "claim": "Context: knobs and spines grow from the plates",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Starfish",
+     "note": "'Spines, elongated extensions of the ossicles'."
+    },
+    {
+     "claim": "Wrong choice: fluid squeezed by its muscles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Starfish",
+     "note": "The water vascular system works under hydrostatic pressure to move the tube feet; no source says fluid pressure holds the body firm. That is the earthworm's way (T2 worms keys it; here only a wrong choice, as the fact sheet says)."
+    },
+    {
+     "claim": "Wrong choices: a hard shell outside the skin; a backbone of small bones",
+     "result": "ok",
+     "source": "https://www.manoa.hawaii.edu/exploringourfluidearth/biological/invertebrates/phylum-echinodermata",
+     "note": "Echinoderms have calcium carbonate endoskeletons under thin skin; no backbone."
+    },
+    {
+     "claim": "Context: crab wears its skeleton outside; earthworm held firm only by fluid; sea star sorts with inner-skeleton animals but has no backbone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropod",
+     "note": "Arthropods have a hardened chitin exoskeleton; earthworms lack any rigid endo- or exoskeleton."
+    }
+   ]
+  },
+  "1669679a75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: velvet worm legs have no joints (unlike every arthropod's)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Onychophora",
+     "note": "Legs 'internally hollow and have no joints'; bending 'can take place at any point along the sides of the leg'. Grokipedia: 'short, unjointed, fleshy appendages called lobopods'."
+    },
+    {
+     "claim": "Stem: many pairs of short legs, sheds its skin as it grows, damp rainforest leaf litter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Onychophora",
+     "note": "13 to 43 leg pairs; 'Moulting of the skin (ecdysis) takes place regularly'; 'often found in rain-forests, in micro-habitats such as moss cushions, leaf litter, rotting wood'."
+    },
+    {
+     "claim": "Wrong choices: no claws / end in suckers / four to a segment",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Onychophora",
+     "note": "Each foot has 'a pair of sickle-shaped claws'; the feet rest on spiny pads, not suckers (Wikipedia); one pair of legs per segment (Grokipedia)."
+    },
+    {
+     "claim": "Context: velvet worms are a group of their own, the arthropods' nearest living relatives",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Onychophora",
+     "note": "Grokipedia: contemporary trees place Onychophora as 'the closest living relative to arthropods', with tardigrades outside the pair; Wikipedia (Panarthropoda) cites a December 2024 genetic study supporting the Onychophora-Arthropoda sister relationship, though it calls the three-phylum question not fully settled (Tactopoda, uniting tardigrades with arthropods, is the minority view). Consistent with the T2 worms key. Optional hedge if the reviser wants one: 'most studies find them the arthropods' nearest living relatives'."
+    }
+   ]
+  },
+  "f5ec52e3a0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a male stag beetle's antler-like prongs are his jaws (mandibles), enlarged and branched",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stag_beetle",
+     "note": "'enlarged, branched mandibles that resemble deer antlers'; the name comes from their resemblance 'to the antlers of a stag or male deer'."
+    },
+    {
+     "claim": "Stem: males wrestle rivals, trying to lift and flip them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stag_beetle",
+     "note": "Males fight in ritualized combats, 'attempting to flip or lift them off the substrate and toss them aside'."
+    },
+    {
+     "claim": "Context: the female's jaws are much smaller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stag_beetle",
+     "note": "Females have 'smaller, unbranched mandibles'."
+    },
+    {
+     "claim": "Wrong choices: feelers, front legs, horns from the head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stag_beetle",
+     "note": "The prongs are mouthparts; stag beetles have no head horns (the page names none)."
+    },
+    {
+     "claim": "Context: a rhinoceros beetle's horns are outgrowths of the hard shell of the head and the front of the thorax",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dynastinae",
+     "note": "'rigid extensions of the exoskeleton, formed by chitinous outgrowths from the head capsule and prothorax', used in male combat."
+    }
+   ]
+  },
+  "20f02d7f73": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sea mouse (Aphrodita aculeata) is a segmented bristle worm, closest kin among the choices to earthworms and ragworms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aphrodita_aculeata",
+     "note": "A polychaete, phylum Annelida, order Phyllodocida, family Aphroditidae. Ragworms (Nereididae) are polychaete annelids in the same order Phyllodocida (https://en.wikipedia.org/wiki/Nereididae); earthworms are annelids too."
+    },
+    {
+     "claim": "Stem: oval, about a hand long; felt of fine hairs on the back; flank bristles shimmer blue, green and bronze; flat sole of about forty segments; muddy sand of the NE Atlantic sea floor",
+     "result": "ok",
+     "source": "https://www.marlin.ac.uk/species/detail/1697",
+     "note": "'An oval bodied worm of around 10-20 cm long'; 'around 40 segments'; a 'mat-like, felt appearance'; flanks with 'a blue, green, yellow and bronze shimmer'; underside 'a ridged, flattened sole'; sublittoral 'in muddy sand'. Grokipedia: 'primarily distributed throughout the Northeast Atlantic'. 'Hairs' in the stem is the look; the context rightly says the fur is bristles."
+    },
+    {
+     "claim": "Wrong choices: sea slugs and snails (molluscs), sea cucumbers and sea stars (echinoderms), woodlice and shore crabs (arthropods)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aphrodita_aculeata",
+     "note": "All in other phyla; none closer than fellow annelids."
+    },
+    {
+     "claim": "Context: most of its forty or so segments carry a pair of bristly flaps; slugs, snails and sea cucumbers have no segments; woodlice and crabs have jointed legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aphrodita_aculeata",
+     "note": "'biramous parapodia on most segments'."
+    }
+   ]
+  },
+  "e2109188c2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a harvestman's body is one oval piece with no waist",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Opiliones",
+     "note": "'compact, oval bodies formed by the fusion of the cephalothorax and abdomen into a single segment', lacking 'the narrow constriction or waist typical of spiders'. Wikipedia: 'the body appears to be a single oval structure'. The context's 'two parts joined so broadly that it looks like a single oval' is consistent."
+    },
+    {
+     "claim": "Stem: eight very long, thin legs; eats tiny insects and rotting plant scraps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Opiliones",
+     "note": "Wikipedia: omnivorous, 'eating primarily small insects and all kinds of plant material and fungi'. Grokipedia: eight legs 'notably long and slender'; 'dead plant material'."
+    },
+    {
+     "claim": "Wrong choices: two parts with a thin waist (spider); head, thorax, abdomen (insect); many segments each with legs (centipede)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Opiliones",
+     "note": "Its abdomen is segmented but bears no legs; all legs are on the front part."
+    },
+    {
+     "claim": "Context: kin to spiders (arachnid); no silk; no venom glands; the most-venomous tale is a myth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Opiliones",
+     "note": "'They also have no silk glands and therefore do not build webs'; 'None of the known species of harvestmen have venom glands'; 'An urban legend claims that the harvestman is the most venomous animal in the world'. Told as a myth, as the rules require."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 questions: 7 ok, 1 error, 1 uncertain. Both flags are wording fixes about symmetry, not wrong keys. (1) 69987e3ba8 context says a jellyfish splits into mirror halves along ANY line; a moon jellyfish is four-part, so say 'several lines'. (2) 803bcb36bf: the stem's test 'left and right sides that mirror each other' is literally true of radial animals too, and many anemones and some corals are bilateral or biradial inside (siphonoglyphs); ADW still lists the beadlet anemone as radial. Reword to 'only one line that splits it into mirror-image halves'. Overlap: the barnacle's feathery legs (T2 arthropods key) appear only in 803bcb36bf's context; the velvet worm keys its jointless legs, as the lead's notes allow; no comb jelly question."
+}

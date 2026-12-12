@@ -1,0 +1,104 @@
+{
+ "unit": "body-plans-and-keys",
+ "questions": {
+  "69987e3ba8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The middle sentence ('A biologist sorting the shore's animals by the plan of the body studies its shape') is padding. The context's 'A jellyfish splits into matching halves along any line through its centre' is the textbook simplification; a moon jellyfish strictly has four planes.",
+     "fix": "Cut the middle sentence or shorten it to 'A biologist sorting shore animals by body plan looks at its shape.' Context: 'A jellyfish splits into matching halves along many lines through its centre.'"
+    }
+   ]
+  },
+  "803bcb36bf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are a matched pair: the beadlet anemone and the Devonshire cup coral are both cnidarians, which T2 sponges-jellyfish-and-corals keys as one group, so neither can be the single answer. A test-wise reader drops both without knowing anything about symmetry, then picks between the barnacle and the sponge (and Q1 of this unit has just taught that the sponge has none).",
+     "fix": "Swap the cup coral for a radial animal of another group, e.g. a sea lily (stalked, five-part, filter-feeding): 'Four kinds of animal spend their grown lives fixed in one spot in the sea, each catching its food from the water that flows past.' Choices: 'An acorn barnacle' / 'A beadlet anemone' / 'A sea lily' / 'A breadcrumb sponge'. Source the sea lily line, and choose wording that survives the stalked crinoids that can creep ('stay put on a stalk')."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Many sea anemones are partly two-sided inside (biradial), which F16 notes; a biology-savvy student could quibble.",
+     "fix": "The swap above leaves only one cnidarian; keep the context's 'built round a centre like a wheel' at the grade's level."
+    }
+   ]
+  },
+  "c46a50a2f3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "This repeats the shape of T2 sea-stars-and-urchins' 'A sea star has no head at all. Where are its eyes? At the tip of each arm' (even its wrong choice 'Around its mouth, underneath') on another radial animal, at the same depth: where the senses of a headless animal sit. It is a location to recall, not the T3 apply-and-explain step, and the scope's named core idea, the WHY (a drifting or fixed animal meets the world from every side; a forward-moving one meets it head first), sits only in contexts across the unit.",
+     "fix": "Make it the unit's 'why' question: 'A moon jellyfish drifts with the currents, its eight small sense organs spaced evenly round the rim of its bell. A ragworm's eyes, feelers and jaws all crowd together at its front end. What about the jellyfish's life suits senses spread round its edge?' Key: 'Food and danger reach it from every side'. Wrong: 'Its bell is too thin to carry a head' / 'It hunts only in the dark of night' / 'It rests upside down on the sea floor'. (F5, F6, F7.)"
+    }
+   ]
+  },
+  "5f638afa27": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Most of the time each one moved with one arm pointing ahead' : 'each one' could be read as each arm. 'It chose a different arm' leans on intention; the paper says it 'defined' a new centre arm.",
+     "fix": "'Most of the time a brittle star moved with one arm pointing ahead ...'; key 'It made a different arm its front'."
+    }
+   ]
+  },
+  "43e3253607": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A backbone of small bones' is dead for a 7th grader: that a sea star has no backbone is a T1 fact (life-without-a-backbone groups it with the animals without one), so only three choices are live.",
+     "fix": "Replace it with 'Stiff rods of gristle in its arms' (an inner support a student might expect, and the real mix-up between chalky plates and cartilage). Optional: tag the question 'bodies'."
+    }
+   ]
+  },
+  "1669679a75": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem is long (336), and 'They come four to a segment' is the longest choice by a clear margin.",
+     "fix": "Cut 'as a centipede does'; shorten the choice to 'Four on each segment'."
+    }
+   ]
+  },
+  "f5ec52e3a0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "A fine wonder, but the loosest fit to G7.K1: what a stag beetle's 'antlers' are is an insect-parts fact of the T2 kind (mouthparts), not a sort by symmetry, segments, skeleton, backbone or a key's next step.",
+     "fix": "If the unit needs room for the missing 'next step of a key' question, this is the one to swap; otherwise keep it."
+    }
+   ]
+  },
+  "20f02d7f73": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e2109188c2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'In one oval piece' simplifies: the harvestman's body has two parts joined so broadly that it looks like one (the context says so correctly).",
+     "fix": "Key 'In one oval, with no waist' or 'Like one oval piece, with no waist'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different features: no symmetry (sponge), bilateral though fixed (barnacle), radial senses (moon jelly), turning with no front (brittle star), an inner skeleton without a backbone (sea star), jointless legs (velvet worm), the stag beetle's jaws, segments placing the sea mouse, and the harvestman's body. Three mediums: a paired-choice tell (803bcb36bf), a T2 template repeated at the same depth (c46a50a2f3) and a dead backbone choice (43e3253607). The scope's core 'why' (a moving animal meets the world head first; a drifting or fixed one from every side) is in no question: c46a50a2f3 should carry it. No question keys 'the next step of a key', the scope's third kind of answer; the stag beetle is the candidate to swap if one is wanted. The velvet worm's unjointed legs and no comb jelly fact follow the lead's rulings; the T2 'Jointed feet' and barnacle's feathery legs stay in contexts only. The breadcrumb sponge is Q1's key and a wrong choice in Q2: harmless, but Q1 teaches the reader to drop it there. Strands: kinds 6, bodies 3 (plan 7/2), fine."
+}

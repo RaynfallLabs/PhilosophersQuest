@@ -1,0 +1,327 @@
+{
+ "unit": "eggs-births-and-care",
+ "questions": {
+  "1ef3b7913f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a chick's water comes mainly from the egg white (albumen)",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dfbc120f3e94b9e5dbcf76",
+     "note": "Willems, Decuypere, Buyse and Everaert (World's Poultry Science Journal 2014): albumen is about 88.5% water and 'may be regarded as the main water source for the developing embryo'."
+    },
+    {
+     "claim": "Wrong: it soaks in damp air through the shell (an incubating hen's egg loses water vapour through the pores; the air cell grows)",
+     "result": "ok",
+     "source": "https://extension.msstate.edu/publications/relationship-air-cell-size-shell-temperature-and-weight-loss-broiler-hatching-eggs",
+     "note": "Net water flow is outward; about 11-13% of the egg's weight is lost by day 18 (Pas Reform, Cobb). Wrong as stated."
+    },
+    {
+     "claim": "Wrong: it takes water from the hen as she sits; it needs none until it hatches",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dfbc120f3e94b9e5dbcf76",
+     "note": "Nothing passes from the sitting hen into the egg but warmth; the embryo uses albumen water throughout development."
+    },
+    {
+     "claim": "Hen's egg hatches in about three weeks (21 days); frog eggs have no shell and must lie in water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chicken",
+     "note": "21 days. Amphibian eggs lack a shell and amnion and most amphibians depend on water to breed (Ringler et al., PMC7616154)."
+    },
+    {
+     "claim": "Context: white nearly nine parts in ten water; yolk is the food; egg loses water through the pores that let air in; air space at the blunt end grows",
+     "result": "ok",
+     "source": "https://www.pasreform.com/en/knowledge/174/achieving-egg-weight-loss-during-incubation",
+     "note": "88.5% water; albumen also supplies much protein, so 'the yolk is its food' is a fair simplification."
+    },
+    {
+     "claim": "Context: an egg that carries its own water inside a shell let reptiles and birds lay on dry land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amniote",
+     "note": "The textbook account of the amniotic egg. Note for the reviser: many flexible-shelled reptile eggs (snakes, many turtles) also take up water from damp soil (Packard et al.; Naturalis 2024 review), so the context must not be read as 'reptile eggs never take water in'. It does not say so; optional softening: 'An egg that holds its water in, inside a shell...'."
+    }
+   ]
+  },
+  "b4c74c55bf": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the kiwi's egg can weigh about a fifth of the mother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kiwi_(bird)",
+     "note": "Wikipedia: up to 20% of the female's weight (elsewhere up to a quarter); Grokipedia (North Island brown kiwi): 15-25%, single figure up to 20%. Among the four named birds the kiwi is far ahead. The stem rightly avoids 'of any bird' (Wikipedia footnote: some petrels may exceed it)."
+    },
+    {
+     "claim": "Ostrich lays the biggest egg of any living bird; its egg is a small share of the mother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_ostrich",
+     "note": "Egg about 1.4 kg; female 90-120 kg, so about 1.2-1.6%."
+    },
+    {
+     "claim": "Wrong choices chicken and emperor penguin lay much smaller eggs for their size",
+     "result": "ok",
+     "source": "https://www.guinnessworldrecords.com/world-records/382157-lightest-bird-egg-in-proportion-to-body-weight",
+     "note": "Chicken about 3%; emperor penguin about 2-2.3%."
+    },
+    {
+     "claim": "Context: kiwi about the size of a chicken; egg about six times a chicken's; nearly two thirds yolk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kiwi_(bird)",
+     "note": "'Approximately the size of a domestic chicken'; 'about six times the size of a chicken's egg'; yolk up to 62% (Grokipedia) to about 65% (Calder), so 'nearly two thirds' holds."
+    },
+    {
+     "claim": "Context: an emperor penguin's egg weighs less than two per cent of the mother",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Emperor_penguin",
+     "note": "Wikipedia: the egg 'represents just 2.3% of its mother's body weight'; Guinness World Records: 2.3% (the record for the lightest bird egg in proportion to body weight); Animal Diversity Web: about 2%. Only Grokipedia gives 1.3%. 'Less than two per cent' is wrong for the penguin. Fix: 'An ostrich's egg, the biggest of all, weighs under two per cent of the mother, and an emperor penguin's only about two per cent.'"
+    }
+   ]
+  },
+  "b66afb7732": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: kiwi chicks are never fed by their parents",
+     "result": "ok",
+     "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/facts/",
+     "note": "DOC: chicks are 'never fed by their parents'; Grokipedia: nourished by yolk reserves 'rather than parental feeding'; 'Females offer no post-hatching care'."
+    },
+    {
+     "claim": "Wrong: father feeds it for weeks; both feed it for months; mother feeds it nightly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_Island_brown_kiwi",
+     "note": "No parent feeds the chick; the male only guards it in the nest for the first days."
+    },
+    {
+     "claim": "The father incubates for about eleven weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_Island_brown_kiwi",
+     "note": "The male does nearly all incubation: 75-85 days (another section 68-91), about 11-12 weeks. Wikipedia gives 63-92 days for kiwi in general."
+    },
+    {
+     "claim": "Context: lives at first on leftover yolk; starts going out to feed at about five days; father stays close by for a time",
+     "result": "ok",
+     "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/facts/",
+     "note": "DOC: emerge from the nest to feed at about five days old. Grokipedia: male protects the chick in the nest for the first 5-7 days; the chick may remain nearby for weeks. Wikipedia: yolk to sustain it for two and a half weeks."
+    }
+   ]
+  },
+  "4f1a660510": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: pregnant (gravid) females kept their bodies warmer than non-pregnant females (Charland, southern BC)",
+     "result": "ok",
+     "source": "https://dspace.library.uvic.ca/items/238b7f74-85fe-4dba-b276-a3ce9e0ef419",
+     "note": "M. Brent Charland, PhD thesis, University of Victoria (1991): field study 1988-1990 (three summers) at the Creston Valley Wildlife Management Area, southern British Columbia, on Thamnophis sirtalis and T. elegans; gravid females kept higher mean body temperatures with lower variance."
+    },
+    {
+     "claim": "Wrong: they roamed over much more ground; they kept to shady forest floors",
+     "result": "ok",
+     "source": "https://dspace.library.uvic.ca/items/238b7f74-85fe-4dba-b276-a3ce9e0ef419",
+     "note": "Gravid females moved less during gestation and stayed mainly in rocky areas; it was the nongravid females that used grassland to forest."
+    },
+    {
+     "claim": "Wrong: they hunted and ate far more",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-zoology/article/conflicts-and-interactions-among-reproduction-thermoregulation-and-feeding-in-viviparous-reptiles-are-gravid-snakes-anorexic/A066411A0A9BF2011D499BD1E8FC281D",
+     "note": "Gregory, Crampton and Skebo (J. Zool. 1999), T. elegans: gravid females eat little or nothing, especially late in pregnancy, and ate less than nongravid ones even with food plentiful in the lab."
+    },
+    {
+     "claim": "Most snakes lay eggs; garter snakes bear live young in late summer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_garter_snake",
+     "note": "About 70-80% of snakes are egg-layers; common garter snakes give birth to live young from July to October."
+    },
+    {
+     "claim": "Context: warmer, steadier temperatures near rocks where they could bask; moved little; eat little late in pregnancy; newborns on their own",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_garter_snake",
+     "note": "Thesis: rocky areas suited to thermoregulation; Gregory et al.: gravid snakes spend much time basking. Newborn garter snakes are independent from birth."
+    },
+    {
+     "claim": "Context: many scientists think warming the young is why live-bearing snakes and lizards are commonest in cold places",
+     "result": "ok",
+     "source": "https://deepblue.lib.umich.edu/items/3d6954e0-7fe6-4ba7-a70d-30f0cdb202db/full",
+     "note": "The cold-climate hypothesis; Zimin et al. (Global Ecology and Biogeography 2022, 9,061 squamate species) found viviparity strongly associated with cold climates. 'Many scientists think' is the right hedge."
+    }
+   ]
+  },
+  "0012ae6749": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in each womb the biggest embryo eats its smaller siblings",
+     "result": "ok",
+     "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharias-taurus/",
+     "note": "Florida Museum: within each uterus the most developed embryo eats the remaining eggs and less developed embryos (adelphophagy); Wikipedia: when one embryo reaches about 10 cm it eats all the smaller embryos."
+    },
+    {
+     "claim": "Wrong: her body soaked them back up; born months earlier; grew together into one pup",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sand_tiger_shark",
+     "note": "None is described; the litter is two, one per uterine horn."
+    },
+    {
+     "claim": "Two wombs; several embryos early; nine to twelve months; two pups about a metre long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sand_tiger_shark",
+     "note": "Two uterine horns; as many as 50 embryos early (Grokipedia: often 2-3 per uterus); gestation about 8-12 months (Florida Museum 9-12); pups about 1 m (Florida Museum 99 cm)."
+    },
+    {
+     "claim": "Context: then feeds on unfertilised eggs the mother keeps making; pups born able to hunt; no care after birth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sand_tiger_shark",
+     "note": "'continue to feed on a steady supply of unfertilised eggs'; born 'fully independent'; no parental care described for sharks of this kind."
+    }
+   ]
+  },
+  "6deda74069": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the newborn climbs up her fur to the pouch on its own",
+     "result": "ok",
+     "source": "https://publish.csiro.au/CW/CWR9640058",
+     "note": "Sharman and Calaby (CSIRO Wildlife Research 9:58-85, 1964), abstract via search: 18 births closely observed in captive red kangaroos; the young 'climbed unaided by the mother up a generally dry route in the fur to the pouch'. Grokipedia: crawls up to 20 cm using its forelimbs."
+    },
+    {
+     "claim": "Wrong: she lifts it in with her lips; with her front paws; born straight into the pouch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_kangaroo",
+     "note": "All are old guesses or misconceptions; the young is born at the birth opening and crawls."
+    },
+    {
+     "claim": "Early Europeans found young fastened to teats; some wrote the young grew out of the teats",
+     "result": "ok",
+     "source": "https://blogs.ucl.ac.uk/museums/2015/07/06/specimen-of-the-week-195-the-kangaroo-joey-preserved-on-a-teat",
+     "note": "Pelsaert (1629, of the tammar wallaby, a member of the kangaroo family): young 'grow there out of the nipple'; Watkin Tench (First Fleet) of the kangaroo: they 'descend from the belly into the pouch, by one of the teats'. The belief lingered into the 20th century (NLA record, 1913)."
+    },
+    {
+     "claim": "Newborn about the size of a jelly bean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_kangaroo",
+     "note": "'comparable in size to a jellybean', about 1 g."
+    },
+    {
+     "claim": "Context: about 33 days after mating; pulls itself with its front legs; a climb of a few minutes; fastens onto a teat; mothers gave no help",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_kangaroo",
+     "note": "Gestation 33 days (Grokipedia, Wikipedia); 2-3 minutes (Grokipedia; facts sheet 2-5); attaches to one of four teats. 'After mating' holds for a pregnancy without diapause (a red kangaroo can hold an embryo dormant after mating), fine at this level."
+    }
+   ]
+  },
+  "8b9d588390": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the ocean sunfish; one female estimated to carry about 300 million eggs at once",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ocean_sunfish",
+     "note": "Wikipedia: 'more eggs than any other known vertebrate', 'up to 300 million at a time'; Grokipedia: the figure comes from a single individual; no parental care (broadcast spawning)."
+    },
+    {
+     "claim": "Record clause: 'more than any other animal with a backbone is known to make'",
+     "result": "uncertain",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4552825/",
+     "note": "The sunfish record is a count of eggs carried at once. A 2015 PLoS ONE study of captive eastern Atlantic bluefin tuna (Gordoa and Carreras) estimated annual fecundity at about 1,290 eggs per gram, which for a 186 kg female works out to roughly 240 million eggs released over a season, and more for the biggest tuna. So 'known to MAKE' is open to challenge, and the tuna is a wrong choice. The 'at once' detail still rules the tuna out (its batches are about 8.5 million a day). Fix: end the stem '...about 300 million eggs at once, more than any other animal with a backbone is known to carry at one time.'"
+    },
+    {
+     "claim": "Wrong: the whale shark (live-bearing; about 300 embryos in the largest litter)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Whale_shark",
+     "note": "304 embryos in a 10.6 m female landed off eastern Taiwan, July 1995; ovoviviparous; the largest living fish."
+    },
+    {
+     "claim": "Wrong: the giant manta ray; context says it has a single pup at a time",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray",
+     "note": "Clearly wrong as a choice. But the context's 'a giant manta ray has a single pup at a time' is too absolute: 'The brood size is usually one, but occasionally, two embryos develop simultaneously.' Fix: 'usually has a single pup at a time'."
+    },
+    {
+     "claim": "Cod: a big female releases up to about 9 million eggs a season and leaves them to drift",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/atlantic-cod",
+     "note": "NOAA: 'Larger females can produce 3 to 9 million eggs when they spawn.' Cod eggs are buoyant and drift; neither parent tends them (Grokipedia)."
+    },
+    {
+     "claim": "Context: the sunfish's spiny young hatch only about 2.5 mm long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ocean_sunfish",
+     "note": "Hatchlings are 2.5 mm (Wikipedia, Grokipedia). Small precision point: Wikipedia gives the body spines to the fry, which lose them as they grow, not to the hatchling; 'its young hatch only about 2.5 millimetres long and soon grow spines' would be exact."
+    }
+   ]
+  },
+  "0247ccbdeb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an African elephant's pregnancy lasts nearly two years (about 22 months)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/African_bush_elephant",
+     "note": "Grokipedia: averages 22 months (about 660 days), 'the longest among terrestrial mammals'; Wikipedia: about 22 months, 'the longest of any mammal'."
+    },
+    {
+     "claim": "Wrong: nearly one, three or five years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/African_bush_elephant",
+     "note": "None fits 22 months."
+    },
+    {
+     "claim": "Single calf about 100 kg; longest pregnancy of any land mammal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/African_bush_elephant",
+     "note": "Newborns 100-120 kg; usually one calf (twins under 1%). The stem rightly says land MAMMAL (the alpine salamander carries young longer)."
+    },
+    {
+     "claim": "Context: horse about eleven months; nurses for years; a calf about every four or five years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/African_bush_elephant",
+     "note": "Calving intervals average 4-5 years (Grokipedia; Wikipedia 3.9-4.7 at Hwange, 5 at Amboseli); nursing 2-4 years or more. Horse about 11 months (Grokipedia Horse)."
+    },
+    {
+     "claim": "Context: the blue whale, the biggest animal ever, carries her calf about a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blue_whale",
+     "note": "Gestation about 10-12 months; 'the largest known animal to have ever existed'. The 2023 Perucetus challenge was answered by Motani and Pyenson (PeerJ 2024), who found it did not exceed a blue whale's mass; the record survives for now."
+    }
+   ]
+  },
+  "d142c73023": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about nine in ten (94%) of wild orangutan females lived to about 15, the age of a first birth",
+     "result": "ok",
+     "source": "https://sonar.ch/global/documents/90981",
+     "note": "van Noordwijk et al., 'The slow ape' (Journal of Human Evolution 2018): seven sites, each with at least 10 years of monitoring (12 to 43 years); female survival to first reproduction at about 15 was 94%, higher than reported for any other mammal under natural conditions; no major Bornean-Sumatran difference."
+    },
+    {
+     "claim": "Wrong: about seven, five or one in ten",
+     "result": "ok",
+     "source": "https://sonar.ch/global/documents/90981",
+     "note": "94% is far from each."
+    },
+    {
+     "claim": "Bornean orangutan: one baby about every seven or eight years; kept with her for years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bornean_orangutan",
+     "note": "Grokipedia: wild interbirth intervals average 7 to 9 years; van Noordwijk: mean 7.6 years; nursing 6-7 years; infants cling to her fur and learn foraging and nest-building."
+    },
+    {
+     "claim": "Common frog: a clump of a few thousand eggs, left untended; most die as eggs or tadpoles in many ponds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_frog",
+     "note": "670-4,500 eggs per clutch in gelatinous clumps; no parental care described; early mortality 'often exceed 90%'."
+    },
+    {
+     "claim": "Context: rides with her, nurses and learns from her for years; most live to grow up; 'decades of birth records'",
+     "result": "ok",
+     "source": "https://sonar.ch/global/documents/90981",
+     "note": "Monitoring spans 12-43 years per site, so 'decades' holds across the pooled data."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error, 1 uncertain. Error b4c74c55bf: the context's 'an emperor penguin's [egg weighs] less than two per cent of the mother' is wrong (Wikipedia and Guinness 2.3%, ADW about 2%; only Grokipedia says 1.3%); the key (kiwi) stands. Uncertain 8b9d588390: 'more than any other animal with a backbone is known to make' should say 'to carry at one time' (a 2015 captive bluefin tuna study puts a big tuna's season output in the hundreds of millions), and the manta ray has 'usually' one pup. No overlap found with sibling units' keys (record-breakers keys the elephant as heaviest, not its pregnancy; animal-parents' 'About 100' is the sea turtle's nest). The Sharman and Calaby (1964) abstract was read only through search summaries; the CSIRO page returned 404."
+}

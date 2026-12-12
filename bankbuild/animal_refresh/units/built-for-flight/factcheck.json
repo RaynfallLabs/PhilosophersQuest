@@ -1,0 +1,351 @@
+{
+ "unit": "built-for-flight",
+ "questions": {
+  "deb52bd920": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: ostrich feathers are soft because their branches lack the tiny hooks that lock a flying bird's vane together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_ostrich",
+     "note": "Wikipedia: 'The feathers lack the tiny hooks that lock together the smooth external feathers of flying birds, and so are soft and fluffy and serve as insulation.' Strictly the hooklets sit on the barbules (the barbs' own branches); 'side branches have no hooks' is a fair 7th-grade simplification."
+    },
+    {
+     "claim": "Hooklets on barbules interlock neighbouring barbs into a zipper-like vane; down lacks the hooks and stays fluffy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Feather",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'no central shaft' (ostrich feathers do have a main shaft)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_ostrich",
+     "note": "Grokipedia: 'Each feather features a well-developed aftershaft alongside the main shaft.'"
+    },
+    {
+     "claim": "Wrong: 'a softer material than a gull's' (all feathers are beta-keratin)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Feather",
+     "note": "Feathers are made mainly of beta-keratin; softness comes from structure, not material."
+    },
+    {
+     "claim": "Wrong: 'kept soft by oil the ostrich spreads'; context: an ostrich has no preen (oil) gland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uropygial_gland",
+     "note": "Grokipedia: the gland is 'completely absent in ratites', ostriches included; Johnston's atlas of the uropygial gland lists it absent in adult ostriches (found by search)."
+    },
+    {
+     "claim": "Context: ostrich feathers stay loose and fluffy and keep it warm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_ostrich",
+     "note": "Loose, fluffy texture traps air for insulation."
+    }
+   ]
+  },
+  "826f585122": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a frigatebird's skeleton weighs less than its feathers",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Adaptations.html",
+     "note": "Stanford Birder's Handbook: 'the skeleton of a frigatebird with a seven-foot wingspan weighs less than the feathers covering it.' BirdNote says the same of the magnificent frigatebird (found by search)."
+    },
+    {
+     "claim": "Context: bones about a twentieth of body weight; feathers about a quarter; breast muscles weigh about as much as the feathers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frigatebird",
+     "note": "Wikipedia: bones 'markedly pneumatic ... contributing only 5% to total body weight'; pectoral muscles 'weigh as much as the frigatebird's feathers', the two together about half the body weight (so each about a quarter)."
+    },
+    {
+     "claim": "Wrong choices (about as much, twice, ten times) are all false",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frigatebird",
+     "note": "Skeleton ~5% vs feathers ~25%: the skeleton is about a fifth of the feathers' weight."
+    },
+    {
+     "claim": "Wingspan more than 2 metres; highest wing area for body weight of any bird",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Magnificent_frigatebird",
+     "note": "Wingspan 2.17-2.24 m; 'the highest wing area to body mass ratio of any bird'."
+    },
+    {
+     "claim": "Glides for hours over warm tropical seas; bones hollow with air spaces like most flying birds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Magnificent_frigatebird",
+     "note": "Up to 90% of flight time gliding, up to 65 km in one glide; tropical and subtropical waters. Pneumatic bones: Wikipedia Frigatebird."
+    }
+   ]
+  },
+  "dc9085a32e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The wandering albatross has the longest wings of any living bird",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wandering_albatross",
+     "note": "Wikipedia (article now titled 'Snowy albatross', 'also known as the wandering albatross'): 'the longest wingspan of any living bird', up to 3.7 m, mean 3.1 m. ACAP keeps the name wandering albatross."
+    },
+    {
+     "claim": "It crosses the Southern Ocean for hours with hardly a flap",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albatross",
+     "note": "Flaps only 4.6% of cruising time (Grokipedia); 'remaining in the air without flapping its wings for several hours at a time' (Wikipedia). Ranges in all southern oceans 28-60 S."
+    },
+    {
+     "claim": "Key: in a calm it rests on the sea until the wind returns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albatross",
+     "note": "Wikipedia: 'Albatrosses in calm seas rest on the ocean's surface until the wind picks up again.' Polar Journal (found by search): wandering albatrosses are 'doomed to sit around on the ocean surface' in calm winds. WHOI saw flight at winds as low as 2 m/s using wave updrafts, but the stem says the sea lies flat and calm, so no swell to ride."
+    },
+    {
+     "claim": "Wrong: 'flaps on steadily' / 'glides on, needs no wind' / 'flies to the nearest island'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albatross",
+     "note": "'their long wings are ill-suited to powered flight'; powered flight is not worth its cost; gliding needs wind. None is defensible."
+    },
+    {
+     "claim": "Context: needs a running start to take off; need for wind keeps albatrosses mostly in windy seas far from the equator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albatross",
+     "note": "'need to take a run up'; 'The need for wind to enable gliding is the reason albatrosses are for the most part confined to higher latitudes' (the waved albatross is the exception; 'mostly' covers it)."
+    }
+   ]
+  },
+  "b40a41fe7c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a sheet of tendon locks the albatross's wing at the shoulder when fully spread",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albatross",
+     "note": "Wikipedia: 'a sheet of tendon that locks the wing when fully extended', so the wing stays out 'without any muscle expenditure'. Grokipedia Albatross: 'A tendinous locking sheet spans the shoulder joint'. The SICB abstract (Stakebake and Meyers, studied in Laysan and black-footed albatrosses) says the tendinous strut 'passively maintains horizontal wing orientation during gliding and soaring' (https://sicb.org/?p=37122)."
+    },
+    {
+     "claim": "Wrong: air pressed into hollow wing bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albatross",
+     "note": "No source gives air pressure in bones any role in holding the wing out; the lock is tendinous."
+    },
+    {
+     "claim": "Wrong: the wind pushing up under each wing",
+     "result": "ok",
+     "source": "https://sicb.org/?p=37122",
+     "note": "Lift pushes the wing up; the tendon strut is what keeps it level against that. Not defensible as what holds the wing out."
+    },
+    {
+     "claim": "Wrong: stiff feathers braced across the joint",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albatross",
+     "note": "No such mechanism; the lock is a tendon sheet."
+    },
+    {
+     "claim": "Stem: glides for hours with wings held out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wandering_albatross",
+     "note": "'remaining in the air without flapping its wings for several hours at a time'."
+    },
+    {
+     "claim": "Context: heart beats nearly as slowly in flight as at rest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albatross",
+     "note": "'Their heart rates while flying are close to their basal heart rate when resting.'"
+    }
+   ]
+  },
+  "96f7c560c1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Cooper's hawk has short, rounded wings and a long tail, suited to chasing birds through trees",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/discover-nature/field-guide/coopers-hawk",
+     "note": "Missouri Dept of Conservation: 'short, rounded wings and a long, rounded-tipped tail'; 'Their long tails and short broad wings allow them to maneuver through tree branches in pursuit of avian prey.' Grokipedia Cooper's hawk: weaves between branches after evasive birds; now genus Astur (not named in the stem)."
+    },
+    {
+     "claim": "Wrong: short, pointed wings and a short tail",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/discover-nature/field-guide/coopers-hawk",
+     "note": "Not the woodland chaser's build; the long tail is the steering rudder."
+    },
+    {
+     "claim": "Wrong: long, narrow wings and a short tail (the albatross's build)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Albatross",
+     "note": "Long narrow wings suit gliding over open sea, not dodging trunks."
+    },
+    {
+     "claim": "Wrong: long, pointed wings and a long, forked tail (the frigatebird's build)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frigatebird",
+     "note": "Open-sea soaring build; not defensible for thick woods."
+    },
+    {
+     "claim": "Context: red-tailed hawk has broad wings and a short, wide tail and soars on rising warm air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red-tailed_hawk",
+     "note": "'broad, rounded wings adapted for effortless soaring', 'a short wide tail'; 'exploits rising thermals - columns of warm air'; glides over open terrain."
+    }
+   ]
+  },
+  "18ada9857e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Weighs about 3 grams",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ruby-throated_hummingbird",
+     "note": "2-6 g; males average 3.4 g, females 3.8 g. 'About 3 grams' is fair."
+    },
+    {
+     "claim": "Wings beat about 53 times a second; hovers and flies backward",
+     "result": "ok",
+     "source": "https://www.nps.gov/hafe/learn/nature/swifts-and-hummingbirds.htm",
+     "note": "NPS: 'They beat their wings about 53 times per second' and can adjust position 'up, down, sideways, and backwards'. National Geographic gives 53 too; Wikipedia up to 80 while hovering; Audubon about 50."
+    },
+    {
+     "claim": "Key: it cannot walk",
+     "result": "ok",
+     "source": "https://www.nps.gov/hafe/learn/nature/swifts-and-hummingbirds.htm",
+     "note": "NPS: 'extremely short legs' that 'prevent them from walking or hopping. The best they can do is shuffle along a perch.' ADW Trochilidae: 'unable to walk on the ground'. Birdorable calls 'cannot walk' a slight overstatement (a shuffle-walk on a birdbath), but no source has one walking across the ground."
+    },
+    {
+     "claim": "Wrong (can do): shuffle sideways along a twig; grip a twig to perch",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hummingbird",
+     "note": "They 'shuffle laterally' and use their feet to grip while perching, preening and nest-building."
+    },
+    {
+     "claim": "Wrong (can do): push off from a perch with its legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hummingbird",
+     "note": "They use their legs as 'pistons' at takeoff, with about 20% less push than other birds."
+    },
+    {
+     "claim": "Context: tiny legs keep down the weight of a bird that does nearly everything in the air",
+     "result": "ok",
+     "source": "https://journeynorth.org/tm/humm/AdaptationsBody.html",
+     "note": "Journey North (found by search): tiny legs and feet make the body 'more streamlined and light'; Audubon (Manafzadeh, Georgia Tech) frames the tiny legs as a trade-off for flight. Only popular/educational sources state the weight reason; acceptable as a child-level explanation."
+    }
+   ]
+  },
+  "2c33b67b32": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Anders Hedenstrom's team at Lund University, Sweden, fixed data loggers recording flight activity to common swifts",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2016/10/161027123227.htm",
+     "note": "Loggers 'record acceleration to monitor the birds' flight activity' (light sensors added for position); Current Biology 26(22), 2016."
+    },
+    {
+     "claim": "Caught again a year later, after some ten months away and back to breed",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/223d24a5-e6c8-4ee1-b7ae-2d449e8d25ab",
+     "note": "Fitted in 2013 and 2014 at colonies in southern Sweden; 19 recaptured, most the next breeding season, some after two years (National Geographic). 'A year later' holds for the usual case."
+    },
+    {
+     "claim": "Key: some had never landed at all",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/223d24a5-e6c8-4ee1-b7ae-2d449e8d25ab",
+     "note": "Abstract: 'some individuals never settled'; Hedenstrom: 'others literally never landed during this period'."
+    },
+    {
+     "claim": "Wrong: landed every night to sleep / every day or two to drink / stopped for weeks to feed",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2016/10/161027123227.htm",
+     "note": "Airborne for more than 99% of the 10-month non-breeding period; none of these holds for most birds."
+    },
+    {
+     "claim": "Context: more than 99 percent airborne; catch insects and drink on the wing; others came down briefly or whole nights in midwinter",
+     "result": "ok",
+     "source": "https://www.sci.news/biology/common-swifts-stay-ten-months-air-04324.html",
+     "note": "Hedenstrom: 'Some individuals may roost for brief periods, or even entire nights in mid-winter.' Drinking and feeding on the wing: Wikipedia Common swift."
+    },
+    {
+     "claim": "Context: they may sleep in flight, but no one knows for sure",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2016/10/161027123227.htm",
+     "note": "Hedenstrom: the team does not yet know whether or how they sleep; never landing 'suggests they sleep on the wing'. Correctly told as unproven."
+    }
+   ]
+  },
+  "920c45a8c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: thin skin reshaped by long fingers lets a bat turn sharply",
+     "result": "ok",
+     "source": "https://www.nps.gov/subjects/bats/how-bats-fly.htm",
+     "note": "NPS: 'This flexible skin membrane that extends between each long finger bone and many movable joints make bats agile fliers.' Grokipedia Bat flight: shoulder, elbow, wrist and finger joints let the wing change shape rapidly."
+    },
+    {
+     "claim": "Stem: turns tighter than most birds can make",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bat",
+     "note": "Wikipedia: 'their thin, articulated wings allow them to manoeuvre more accurately than birds'. Brown University work (2007, found by search): 180-degree turns within half a wingspan. A general pattern rather than a head-to-head test, but fairly stated with 'most'."
+    },
+    {
+     "claim": "Context: wing skin stretched over the arm and four very long fingers",
+     "result": "ok",
+     "source": "https://ucmp.berkeley.edu/mammal/eutheria/chiromm.html",
+     "note": "UCMP: 'supported by the arm and by four highly elongated fingers'; the thumb is small and clawed."
+    },
+    {
+     "claim": "Wrong: long, narrow wings held stiff like a glider's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat_flight",
+     "note": "Bat wings are compliant and deformable, not held stiff."
+    },
+    {
+     "claim": "Wrong: wing bones filled with air like a bird's; context: a bat's bones hold marrow",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2880151",
+     "note": "Dumont 2010: mammal bones 'are not pneumatized but contain marrow'; no mammal has air-filled bones. (No bat-specific marrow histology found; 'filled with marrow' is a fair simplification of 'contain marrow'.)"
+    },
+    {
+     "claim": "Wrong: wings beat faster than a hummingbird's; context: bats beat about 5 to 20 times a second",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat_flight",
+     "note": "Bat wingbeat 'typically ranges from 5 to 20 Hz across bat species', well below a ruby-throat's ~53."
+    }
+   ]
+  },
+  "77432d6009": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a penguin's bones are solid (dense), not air-filled",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4609197",
+     "note": "Ksepka et al. 2015: penguin limb bones show a 'near complete lack of pneumatization'; dense osteosclerotic humerus replaced 'the typical hollow avian humerus'; in Aptenodytes (emperor, king) the medullary cavity is 'almost completely lacking'. Stanford: 'their bones are quite solid for birds'."
+    },
+    {
+     "claim": "Context: a gannet has hollow bones and air sacs that make it buoyant",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Swimming.html",
+     "note": "Terns, gannets and pelicans 'are quite buoyant because of their hollow bones, numerous air sacs' and air trapped in their feathers."
+    },
+    {
+     "claim": "Context: penguin's short feathers trap little air, so it floats less",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Swimming.html",
+     "note": "'body feathers are short, and thus trap little air ... Both features reduce buoyancy.'"
+    },
+    {
+     "claim": "Wrong: hollow with more air / soft cartilage / fewer, with none in its flippers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Penguin",
+     "note": "Flippers keep 'the same general bone structure as flighted birds' (humerus, radius, ulna, wrist and finger bones), shorter and stouter; bones are dense, not cartilage or air-filled."
+    },
+    {
+     "claim": "Stem: gannet plunges from high in the air, soon bobs back up; emperor penguin stays under for many minutes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_penguin",
+     "note": "Gannet dives from up to 40 m, underwater 5-10 s (Grokipedia Northern gannet); emperor dives last over 20 minutes; flippers 'rigid'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys and every wrong choice hold up. Minor points, none an error: (1) Wikipedia now titles the wandering albatross 'Snowy albatross'; ACAP keeps 'wandering albatross', so the stems' name stands. (2) The Cooper's hawk moved to genus Astur (AOS, 2025); no stem names a genus. (3) Swifts: most loggers were read the next season, a few after two years; 'a year later' fits. (4) The hummingbird context's 'tiny legs keep down the weight' rests on Journey North and Audubon's flight trade-off framing, with no measured study; it could read 'Tiny legs are part of a body built for the air' if the reviser wants it safer. No question keys a fact another unit or the science bank owns (science's hummingbird question is about red tubular flowers)."
+}

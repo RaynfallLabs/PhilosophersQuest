@@ -1,0 +1,81 @@
+{
+ "unit": "sponges-jellyfish-and-corals",
+ "questions": {
+  "69436fa5b0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a39e7c34df": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A stem clause kills a choice. The stem says the sponge has 'no mouth, no stomach and no arms to catch anything with', so 'It traps small fish that swim into its holes' is ruled out: nothing without a mouth or stomach eats a fish. Three choices are live.",
+     "fix": "Drop the clause from the stem and move it to the context: 'A bath sponge grows on a rock on the sea floor and never moves from it. How does it get its food?' Keep the four choices. The context can open 'It has no mouth and no stomach: water flows in through thousands of tiny holes...'."
+    }
+   ]
+  },
+  "2afe25810d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6d42a76f77": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "16abf56267": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f14ab48c10": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "partners-in-the-wild (final) prints 'tentacles ... armed with stinging cells' in its clownfish stem and keys the anemones' stings for the hermit crab. This is not the same fact (here the stinging cells are keyed as the sign that joins anemones and corals), but the anemone half is answered elsewhere.",
+     "fix": "Optional: lead with the coral ('A branching coral on a reef looks like stone, and a sea anemone like a soft flower...'), so that the coral, which no other unit stings, carries the weight."
+    }
+   ]
+  },
+  "0f7fb0ea0d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A jellyfish mother with her young' is a weak, slightly odd choice. It is also fuzzy at the edge: all the colony's members bud from one founder, so a sharp student could argue about 'young'.",
+     "fix": "Replace it with 'A sea snail hanging under a gas float', a plainly wrong idea of the same shape (one animal with a float)."
+    }
+   ]
+  },
+  "4c8028c6e1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Caught fast' and 'What holds it?' lean toward a holding tool (glue, hooks, suckers) and away from the intended trap, 'Stinging cells that stun it'. Also, the sea gooseberry's prey is mostly copepods, which are tiny crustaceans, not shrimp.",
+     "fix": "'When a copepod, a tiny shrimp-like animal, brushes one of its two long tentacles, it is caught. What on the tentacle catches it?'"
+    }
+   ]
+  },
+  "dc557b4cf7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Digs down into the mud to hide' is weak, because the stem seats the anemone on a mussel shell, not in mud. The key's 'its shell' also echoes the stem's 'mussel shell'.",
+     "fix": "Swap the mud choice for 'Pulls in its tentacles and shrinks into a blob', which many anemones really do when touched, though not Stomphia's answer to the leather star. Or seat it 'on the muddy floor, fixed to a mussel shell'."
+    }
+   ]
+  },
+  "086f202a34": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions; strands kinds 6, bodies 2, worlds 1, lives 1 (the plan was kinds 7, bodies 2, worlds 1, so near enough). G6.K1 is covered well, through animals only: a swimming larva (69436fa5b0), eating rather than making food (a39e7c34df), the coral's tentacled animals (16abf56267) and an anemone that swims (dc557b4cf7). G6.K2 is covered too: filter feeding, the cnidarians' stinging cells, the man o' war as a colony and the hydra's kin. A core gap: the unit is titled 'Jellyfish', the scope names jellyfish, and the moon jellyfish and lion's mane are its animals, yet no question keys a true jellyfish; both appear only in contexts. Dropping the lion's mane length record was right (it is doubted). A sourced jellyfish fact could replace a weaker slot, for example the moon jellyfish swimming by squeezing its bell, or the lion's mane eating other jellyfish, moon jellyfish among them (F18, F20). The comb jelly question keys sticky cells (colloblasts), which is above the map line (G6.K2 names no comb jellies) but inside this unit's scope: fine, and T3 body-plans-and-keys should not key it again. No science key is repeated, and T5's ground (spongin, collar cells, polyp and medusa, the harpoon) appears in no stem or key."
+}

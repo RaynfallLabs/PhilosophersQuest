@@ -90,3 +90,7 @@ any older not_here line in units.json.
 - clues-besides-bones (T2) keys Borealopelta's colouring (darker back, paler belly) as hiding from hunting dinosaurs, and its context names countershading. T4 colour-as-shield-and-signal keys countershading in living animals, never Borealopelta (its not_here updated 2026-12-11).
 - booms-and-busts (T2): the judge wanted a question keyed on a bust (what ends a boom); the reviser kept the bust only in the locust context. Left as is: the pick can weigh it.
 - The history bank already keys Mary Anning's plesiosaur (its long neck) and Cuvier's charge that it was a fake; the overlap file missed them. fossil-hunters-and-their-mistakes (T2) asks no question about that plesiosaur; no later unit may either.
+- sponges-jellyfish-and-corals (T2) keys the comb jelly's sticky cells for catching food. T3 body-plans-and-keys must key a different comb jelly feature (or none), never the sticky cells.
+- Velvet worm appears twice with different keys: T2 worms keys its nearest kin (insects and spiders); T3 body-plans-and-keys keys its unjointed legs. Allowed; no third unit may key the velvet worm.
+- T3 animal-societies keys Mike's kerosene cans (Gombe chimp) as a display to win top rank. T4 animal-tool-users must not key Mike or the cans.
+- T3 body-plans-and-keys keys the sea potato (a burrowing heart urchin with two mirror halves). No later unit may key it.

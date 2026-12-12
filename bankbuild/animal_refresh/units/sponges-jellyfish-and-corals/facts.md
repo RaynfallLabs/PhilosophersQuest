@@ -76,3 +76,11 @@ M9. Every soft animal with tentacles catches prey the same way (suckers, hooks, 
 - T5 simpler-invertebrate-phyla owns collar cells, spicules against spongin as a phylum mark, the stinging cell's harpoon, polyp and medusa, coral algae and bleaching, the sponge pushed through a sieve: none is keyed here (the Venus's flower basket's glass is this unit's own scope line; "spongin" and "polyp" appear in no stem or key).
 - T3 how-animals-reproduce keys the hydra budding and coral spawning; T3 life-in-the-sea keys reefs as homes: not keyed here.
 - The lion's mane tentacle record is doubted (F20), so it is not keyed; the lion's mane and the moon jellyfish appear only in contexts.
+
+## Added in the revision (2026-12-11)
+
+F22. Stomphia coccinea is usually attached to the shells of the horse mussel (Modiolus modiolus), found on "a bottom of sand with shelly hash"; one individual moved from a mussel shell to a scallop shell; it "will detach and swim away from predators" such as the leather star Dermasterias imbricata. Its column is white or white with orange streaks, its tentacles orange. Source: https://inverts.wallawalla.edu/Cnidaria/Class-Anthozoa/Subclass_Zoantharia/Order_Actiniaria/Stomphia_coccinea.html
+
+F23. A brain coral is a colony: "These colonial organisms consist of numerous interconnected polyps" sharing one skeleton; the polyps feed mainly at night and by day "retract their tentacles into the protective valleys". (Not every coral is a colony: mushroom and cup corals can be a single polyp, so a context says "a brain coral", never "a coral", is made of many tiny animals.) Sources: https://grokipedia.com/page/Brain_coral ; https://grokipedia.com/page/Coral ("Solitary polyps lack this interconnection")
+
+F24. The blue sea slug (Glaucus atlanticus) is a small sea slug of the open ocean's surface that "floats upside down at the ocean's surface using an air bubble in its stomach"; it feeds mainly on the Portuguese man o' war and stores the stinging cells in its own body. It is a real look-alike from the man o' war's own waters (a blue floater with stings), but the man o' war is a colony of many small animals, not a sea slug (F15). (T2 molluscs keys the slug's stolen stings: here it is only a wrong choice, and no context says it.) Source: https://grokipedia.com/page/Glaucus_atlanticus

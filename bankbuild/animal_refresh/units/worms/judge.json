@@ -1,0 +1,108 @@
+{
+ "unit": "worms",
+ "questions": {
+  "cdb476120b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'about 57 billion for every person alive' is the 2019 per-person figure; at today's population it is nearer 54 billion (the fact-checker's note). 'Insect larvae' is a life stage, not a group like the other three, but it is the honest M2 mix-up and stays live.",
+     "fix": "Write 'more than 50 billion in the world's topsoil for every person alive', which will not go stale."
+    }
+   ]
+  },
+  "f99215e797": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Science T3 two-ways-to-make-offspring opens on almost the same scene ('A planarian is a small flatworm that glides over the stones of ponds and streams'), so its stem prints this key. Science keys the regrowth, not the group, so this is no overlap; it is only an echo.",
+     "fix": "Optional: vary the scene slightly (e.g. 'creeps along the underside of a leaf in a cool pond') so the two banks do not read as one question."
+    }
+   ]
+  },
+  "dfc1a24dff": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says the leeches' 'nearest relatives are the earthworms'. Strictly their nearest living kin are the crayfish worms and the blackworms, other branches of the earthworms' wider group (the fact-checker's uncertain line). The key holds among the four choices.",
+     "fix": "Stem: 'Which of these animals are its closest kin?' Context: 'Leeches are segmented worms, close kin of the earthworms: both have bodies built of ring after ring.'"
+    }
+   ]
+  },
+  "042bb08265": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7d917af0b2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The velvet worm's most memorable fact, the sticky slime it squirts to snare prey (the scope's own line and the quarry topic's title), appears nowhere in the unit, and the lead's ruling lets no third unit key the velvet worm. Keeping it out of the stem is right (glue might point at spiders' silk), but the context should carry it.",
+     "fix": "Add to the context: 'It hunts by squirting two jets of sticky slime from beside its mouth, which harden over a termite or woodlouse and hold it fast.' (F18.)"
+    }
+   ]
+  },
+  "ae14dec331": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the sound leads scientists to 'one rare animal', and one wrong choice is 'A common wombat'. A reader takes 'common' as the opposite of 'rare' and drops that choice at once, so only three are live.",
+     "fix": "Change that choice to 'A wombat in its burrow' (or 'A digging wombat'). Keep the platypus, which nests in stream banks and is the best lure."
+    }
+   ]
+  },
+  "935aa1ea8d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ef208e2bf9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Estuary' may be a new word for a 6th grader.",
+     "fix": "'crawls over the mud where a river meets the sea' or 'over the mud of a river mouth'."
+    }
+   ]
+  },
+  "30de4382d6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It wraps its body around the fish' is weakened by the stem's 'lies buried in the sand ... with only its head showing'; a careful reader sees the body cannot wrap anything.",
+     "fix": "Swap it for 'It sucks the fish in through its mouth'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Strand 'bodies' fits loosely: the fact is how it hunts (an ambush).",
+     "fix": "Tag it 'lives'."
+    }
+   ]
+  },
+  "86371f1a13": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the egg is 'Washed into a pond', and the key is 'A pond snail': the stem shares the word 'pond' with the answer and with no wrong choice, so a guesser matches the word.",
+     "fix": "Key 'A small snail' (choices: 'A small snail' / 'A mosquito' / 'An earthworm' / 'A water flea') and keep 'pond snail' for the context; or write 'Washed into shallow water'. Optional: the stem is long (257); 'Eggs of the sheep liver fluke, a flatworm, pass out in a sheep's dung' trims it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts; strands match the plan (kinds 6, bodies 3, worlds 1) and the scope is covered: the three groups, the leech, the bristle worms (Christmas tree worm, ragworm's flaps, bobbit worm), the Gippsland giant, the fluid skeleton, the fluke's snail and the velvet worm. Two medium word tells to fix (ae14dec331's 'common' against 'rare'; 86371f1a13's 'pond'). The velvet worm's slime cannon, the scope's own wonder, is in no question or context; since no third unit may key the velvet worm, put it in 7d917af0b2's context. Four of the ten ask 'which group' or 'closest kin' (roundworm, planarian, leech, velvet worm): acceptable for a kinds-heavy group unit, but keep their scenes as varied as they are now. No science, lower-tier or other-bank overlap found (the leech's sucker is in a stem only; parasites-and-hosts keys its saliva)."
+}

@@ -1,0 +1,308 @@
+{
+ "unit": "sponges-jellyfish-and-corals",
+ "questions": {
+  "69436fa5b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a bath sponge reaches its rock as a swimming larva",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spongia_officinalis",
+     "note": "Embryos develop inside the parent ('viviparous'); the parenchymella larvae, 'ovoid, lecithotrophic, and equipped with uniform flagellation', are released June-July, swim freely for a short time, then settle and metamorphose. Baldacconi et al. 2007 (Marine Biology 152) and Gaino, Baldacconi & Corriero 2007 (Tissue & Cell 39): free-swimming 24-48 h, settle by the anterior pole."
+    },
+    {
+     "claim": "Stem: the bath sponge lives fixed to rock on the Mediterranean floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spongia_officinalis",
+     "note": "'primarily distributed throughout the Mediterranean Sea', 5-76 m, attached to rocky bottoms by 'a basal holdfast'. Some sponges creep 1-4 mm a day (Grokipedia Sponge), but 'fixed to one rock' is fair for the bath sponge."
+    },
+    {
+     "claim": "Wrong choices: a seed, a spore, a laid egg",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sponge",
+     "note": "Sponges make no seeds or spores (freshwater sponges' gemmules are cell clusters, not spores, and the bath sponge makes none). The bath sponge broods its young inside the parent and releases larvae, so no egg is laid on the rock."
+    },
+    {
+     "claim": "Context: larva swims on beating hairs; moving under its own power at some stage is a sign of an animal; seeds belong to plants, spores to fungi and ferns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animal",
+     "note": "Animals are 'motile at least during one life stage'. The larva's flagella are fairly called beating hairs at grade 6 (Grokipedia Sponge: larvae swim 'using flagella'; some accounts call them ciliated). 'Spores to fungi and ferns' names examples, not a complete list; acceptable."
+    }
+   ]
+  },
+  "a39e7c34df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a bath sponge has no mouth, no stomach, no arms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sponge",
+     "note": "Sponges lack 'true tissues, organs, or a nervous system'; particles are 'engulfed and digested via phagocytosis directly by the choanocytes'. No mouth or gut."
+    },
+    {
+     "claim": "Key: it strains tiny bits of food from the water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spongia_officinalis",
+     "note": "Diet: 'bacteria, phytoplankton (including picoplankton and nanoeukaryotes), and detritus', drawn in through ostia into choanocyte chambers."
+    },
+    {
+     "claim": "Wrong choices: makes its own food from sunlight; soaks food up from the rock; traps small fish in its holes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sponge",
+     "note": "Some sponges host photosynthetic microbes but 'the sponge remains net heterotrophic overall'; nothing is taken from the rock. Carnivorous sponges (Cladorhizidae, deep sea) trap small crustaceans, not fish, and the bath sponge is not one. None defensible."
+    },
+    {
+     "claim": "Context: water in through many tiny holes, out through a few bigger ones; cells catch bacteria and specks; a sponge makes none of its own food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sponge",
+     "note": "Water enters through 'numerous tiny pores called ostia' and leaves through 'a larger opening called the osculum'; the bath sponge has several oscula. Animals are heterotrophs (Grokipedia Animal)."
+    }
+   ]
+  },
+  "2afe25810d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Venus's flower basket's lattice strands are glass (silica)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Venus%27_flower_basket",
+     "note": "Body 'composed entirely of silica (the main constituent of glass)'; Grokipedia: 'amorphous hydrated silica (SiO2) in the form of spicules', with thin organic interlayers."
+    },
+    {
+     "claim": "Stem: a slender vase-shaped sponge on the deep sea floor of the western Pacific",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Venus'_flower_basket",
+     "note": "'the western Pacific from Japan to the Philippines'; 100-1,000 m, most below 500 m; 'tubular, curved and basket- or vase-like' (Wikipedia)."
+    },
+    {
+     "claim": "Wrong choices: bone, chalk, horn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sponge",
+     "note": "No sponge has bone. Chalky (calcium carbonate) spicules belong to calcareous sponges, and horny spongin fibres to sponges like the bath sponge; neither is the glass sponge's skeleton."
+    },
+    {
+     "claim": "Context: silica spikes, called a glass sponge; a tuft of glass threads anchors its base; bath sponge's soft springy fibres; no sponge has bone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Venus'_flower_basket",
+     "note": "'elongated, root-like spicules that anchor the structure'; bath sponge skeleton 'composed entirely of spongin fibers lacking siliceous spicules' (Grokipedia Spongia officinalis)."
+    }
+   ]
+  },
+  "6d42a76f77": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the shrimp pair grow too big to get back out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Venus%27_flower_basket",
+     "note": "Wikipedia: shrimp 'typically enter the sponge early in life' and grow until they 'are no longer able to exit the sponge's lattice'. Same in Grokipedia ('grow too large to exit, remaining lifelong inhabitants'), the Australian Museum (https://australian.museum/Invertebrates-Collection-Deepsea-Glass-Sponge) and UTMSI ('grow too big to squeeze back out'). A Zoological Science paper says the family's deep-sea members 'live entrapped' as a pair. Nuance, not an error: the one population study (Saito, Uchida & Takeda 2001, JMBA 81: Spongicola japonica in Japanese glass sponges) found juveniles in host cavities, then an apparent free-living period outside, and re-invasion just before first spawning; young pairs sit in young, pliable sponges (Saito et al. 2002, J. Zool.). The stem's 'a pair of young shrimp settle inside' fits that; the trap after settling is what all sources give."
+    },
+    {
+     "claim": "Stem: they feed on scraps the sponge gathers and keep its walls clean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Venus%27_flower_basket",
+     "note": "'they feed on particles that the sponges collect'; in return they 'clean the inside of the sponge'. UTMSI: food from the sponge's wastes; 'keep the inside of the sponge clean'."
+    },
+    {
+     "claim": "Wrong choices: move on to a bigger sponge; chew a way out; are squeezed out as the sponge grows",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Venus'_flower_basket",
+     "note": "No source reports any of these for the settled pair; shrimp cannot chew through silica."
+    },
+    {
+     "claim": "Context: they slip in through the lattice while small, stay for life, usually a male and female pair; their young slip out to find sponges of their own",
+     "result": "ok",
+     "source": "https://utmsi.utexas.edu/science-and-the-sea/radio-program/glass-houses/",
+     "note": "UTMSI: 'The offspring of the trapped crustaceans are small enough to escape'; Australian Museum: 'their larvae migrate out of the chamber'; 'usually a breeding pair' (Wikipedia); Saito et al. 2001 classed pairs as 'a male and a female'. Optional tightening for the 2001 finding: 'A young pair slips in through the gaps...' (the pair settles, then is trapped)."
+    }
+   ]
+  },
+  "16abf56267": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: after dark the furrows are fringed with tiny animals (polyps) spreading tentacles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brain_coral",
+     "note": "Grooved brain coral feeding is 'primarily nocturnal, when polyps extend their tentacles'; by day they 'retract their tentacles into the protective valleys'. Second sources: Animal Diversity Web (https://animaldiversity.org/accounts/Diploria_labyrinthiformis/) and Oceana ('retracting its tentacles during the daylight hours, and extending them out at night')."
+    },
+    {
+     "claim": "Stem: grooved brain coral on a Caribbean reef, stony with winding furrows like a brain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brain_coral",
+     "note": "Diploria labyrinthiformis 'occurs throughout the Caribbean Sea'; 'maze-like surface patterns that resemble the folds of a human brain'."
+    },
+    {
+     "claim": "Wrong choices: tiny flowers, tiny seaweeds unrolling fronds, tiny sponges opening pores",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/education/tutorial_corals/coral01_intro.html",
+     "note": "The soft fringe is the polyps' tentacles; the coral's partner algae live inside its tissue and have no fronds. None defensible."
+    },
+    {
+     "claim": "Context: 'A coral is made of many tiny animals, each with a ring of stinging tentacles round its mouth'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Coral",
+     "note": "Overstated as a rule for every coral: Grokipedia gives corals 'from solitary forms to expansive colonial reefs' ('Solitary polyps lack this interconnection'), and NOAA hedges: 'Most of the time, a coral is made up of individual animals called polyps' (mushroom and cup corals are single polyps). Fix: 'A brain coral is made of many tiny animals...' or 'Most corals are made of many tiny animals...'."
+    },
+    {
+     "claim": "Context: most corals feed at night; tentacles out after dark, pulled back into the stony skeleton by day; skeletons pile up into reefs",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/education/tutorial_corals/coral01_intro.html",
+     "note": "NOAA: 'Most coral polyps feed at night'; hard corals' calcium carbonate skeletons build up into reefs."
+    }
+   ]
+  },
+  "f14ab48c10": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: sea anemones and corals both have stinging cells in their tentacles (both cnidarians)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cnidaria",
+     "note": "Cnidarians are defined by cnidocytes, 'specialized stinging cells containing nematocysts used for prey capture and defense'; Anthozoa '(sea anemones and corals)'. Coral tentacles are 'armed with nematocysts' (Grokipedia Coral); anemones' likewise (Grokipedia Sea anemone)."
+    },
+    {
+     "claim": "Wrong choices: suckers along the tentacles; eyes at the tentacle tips; tiny hooks on the tentacles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_anemone",
+     "note": "Anemones and corals have no eyes (a diffuse nerve net; only coral larvae have eyespots), no suckers and no hooks on the tentacles. The barbs on a fired stinging thread are part of the stinging cell, not hooks on the tentacle; not defensible."
+    },
+    {
+     "claim": "Context: anemones, corals and jellyfish are cnidarians; stinging cells shoot out a tiny poison thread when touched, stunning small prey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cnidaria",
+     "note": "A triggered nematocyst 'discharges explosively, everting the thread to penetrate targets, inject toxins'."
+    },
+    {
+     "claim": "Context: suckers belong to octopus arms; an eye at each arm tip in most sea stars",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3896028",
+     "note": "Garm & Nilsson 2014: 'Most known starfish species possess a compound eye at the tip of each arm'. Octopus arms bear suckers (Grokipedia Octopus)."
+    }
+   ]
+  },
+  "0f7fb0ea0d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the man o' war is many small animals living as one (a colony)",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html",
+     "note": "NOAA: 'a colony of specialized, genetically identical individuals called zooids'. Wikipedia adds that it is a single organism ecologically but 'made up of many individuals' embryologically; the grade-6 framing (CK-12: 'a colony of polyps') holds."
+    },
+    {
+     "claim": "Wrong choices: one big jellyfish with a gas float; a jellyfish mother with her young; a floating seaweed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Portuguese_man_o'_war",
+     "note": "A hydrozoan siphonophore 'rather than a true jellyfish, which belong to the class Scyphozoa'; NOAA: 'often called a jellyfish, but is actually a species of siphonophore'. Not a seaweed."
+    },
+    {
+     "claim": "Stem: drifts across warm seas, a blue balloon-like float above the water, long stinging threads below",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html",
+     "note": "'Found mostly in tropical and subtropical seas'; float 'blue, violet, or pink', up to six inches above the waterline; tentacles average 10 m."
+    },
+    {
+     "claim": "Context: each member built for one job (float, stinging, digesting, making young); a cousin of the jellyfish, not a true jellyfish; cannot swim, the wind pushes its float like a sail",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Physalia_physalis/",
+     "note": "ADW lists four types of polyps: the pneumatophore (float), dactylozooids (tentacles), gastrozooids (feeding) and gonozooids (reproduction). Wikipedia does not count the float among the zooids (it forms first, with the protozooid), so 'one makes the float' is the usual simplification, not an error. NOAA: 'propelled by winds and ocean currents alone'."
+    }
+   ]
+  },
+  "4c8028c6e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: sticky cells (colloblasts) glue the prey on",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pleurobrachia_pileus",
+     "note": "Colloblasts are 'specialized adhesive cells that discharge upon contact with prey', holding it 'without stinging'. Wikipedia Colloblast: the cell's apical granules rupture on contact and release adhesive (https://en.wikipedia.org/wiki/Colloblast)."
+    },
+    {
+     "claim": "Stem: a sea gooseberry is a comb jelly about grape size, clear, with two long tentacles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pleurobrachia_pileus",
+     "note": "'up to about 2.5 cm (1 in) in length'; 'a pair of long tentacles', 'up to twenty times the length of the body'; Grokipedia: 'highly transparent'."
+    },
+    {
+     "claim": "Stem: the prey is 'a small shrimp'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pleurobrachia_pileus",
+     "note": "A child-level stand-in, not a mistake: its listed prey are small crustaceans ('gammarid amphipods, crab zoeal larvae, barnacle cyprid larvae' and 'calanoid copepods'), and brine shrimp are caught in the lab. Adult true shrimp are not its prey (the brown shrimp Crangon eats it). Optional, more exact: 'When a tiny shrimp-like copepod brushes...'."
+    },
+    {
+     "claim": "Wrong choices: stinging cells; tiny sharp hooks; rows of suckers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ctenophora",
+     "note": "Ctenophores 'lack stinging nematocysts and instead rely on colloblasts' (only Haeckelia, which steals stinging cells from jellyfish, is an exception; not Pleurobrachia). No hooks or suckers."
+    },
+    {
+     "claim": "Context: cells burst on touch and glue prey; no stinging cells, one reason comb jellies are a group apart; rainbows from eight rows of beating hairs scattering light",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ctenophora",
+     "note": "Lack of stinging cells 'solidified their separation as an independent phylum' (one reason among several, as the context says); 'eight meridional rows of comb plates (ctenes) composed of fused cilia'; the rainbow is 'produced not by pigments but by the diffraction of light on the structured ciliary plates'."
+    }
+   ]
+  },
+  "dc557b4cf7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: touched by a leather star, Stomphia lets go and swims off",
+     "result": "ok",
+     "source": "https://inverts.wallawalla.edu/Cnidaria/Class-Anthozoa/Subclass_Zoantharia/Order_Actiniaria/Stomphia_coccinea.html",
+     "note": "'will detach and swim away from predators such as the leather star Dermasterias imbricata'. Elliott et al. 1989 (Biol. Bull.): the leather star's alkaloid imbricatine triggers the detachment and swimming in S. coccinea."
+    },
+    {
+     "claim": "Stem: small, orange-and-white, on a mussel shell, cold North Pacific floor; the leather star eats anemones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stomphia_coccinea",
+     "note": "Up to 6 cm across; Walla Walla: column 'white, or white with orange streaks', tentacles orange; usually on horse mussel (Modiolus) shells, 100 m in San Juan Channel; range North Atlantic, North Pacific, Arctic. Mauzey et al. 1968: Dermasterias specializes on anemones in some habitats."
+    },
+    {
+     "claim": "Wrong choices: creeps away on its base; clamps down and holds on; digs into the mud",
+     "result": "ok",
+     "source": "https://www.lakeforest.edu/news/stomphia-the-swimming-anemone",
+     "note": "After a brief contraction the anemone detaches and swims; it does not stay clamped, creep away or burrow in response to the star."
+    },
+    {
+     "claim": "Context: swims by swinging its body back and forth, then settles somewhere new; most anemones stay put or creep slowly; every one catches and eats its food",
+     "result": "ok",
+     "source": "https://www.lakeforest.edu/news/stomphia-the-swimming-anemone",
+     "note": "The foot 'swings back-and-forth like a pendulum'; Wikipedia: if it escapes it 'will soon after attach to a new substrate'. Grokipedia Sea anemone: 'slow, directed crawling'; 'predatory marine invertebrates' (those with algae still catch prey)."
+    }
+   ]
+  },
+  "086f202a34": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a hydra's closest kin among the choices are jellyfish and corals (cnidarians)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hydra_(genus)",
+     "note": "'phylum Cnidaria, class Hydrozoa'; Grokipedia Cnidaria lists hydras with jellyfish, sea anemones and corals."
+    },
+    {
+     "claim": "Stem: about a centimetre long, clings to a pond plant, catches water fleas with a ring of tentacles round its mouth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hydra_(genus)",
+     "note": "'up to 10 mm (0.39 in) long when extended' (also 3-30 mm); Grokipedia: attaches to 'submerged vegetation' in ponds and lakes; tentacles 'arranged in a circle surrounding the hypostome' (around the mouth); prey 'microcrustaceans such as Daphnia' (water fleas) and copepods."
+    },
+    {
+     "claim": "Wrong choices: octopuses and squids; snails and slugs; earthworms and leeches",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Invertebrate",
+     "note": "Molluscs and annelids, not cnidarians; none is closer kin to a hydra."
+    },
+    {
+     "claim": "Context: stinging cells stun the water fleas; octopuses and squids are molluscs like snails and slugs; earthworms and leeches are segmented worms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hydra_(genus)",
+     "note": "Nematocysts are 'the primary mechanism for defense and prey capture'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, a one-word fix: 16abf56267's context says 'A coral is made of many tiny animals', but solitary corals (mushroom and cup corals) are a single polyp; say 'A brain coral' or 'Most corals'. Venus's flower basket shrimp (6d42a76f77): every reference source gives the trap; one field study of a related shrimp (Saito et al. 2001) found that young shrimp may leave and return as a pair before first spawning, so a card that tells the story should say a young pair settles, then is trapped. Overlap: the comb jelly's sticky cells (no stinging cells) are keyed here; T3 body-plans-and-keys, which places a comb jelly from its features, should key a different feature."
+}

@@ -88,3 +88,13 @@ M10. The elephantnose fish's "trunk" is a nose, and it finds food by sight or sm
 - T4 great-journeys keys magnetic navigation and the robins' experiments: here only the magnetic sense itself.
 - T5 bodies-built-for-water keys the ampullae of Lorenzini by name: never named here.
 - The mantis shrimp is not asked (not_here: "if asked at all").
+
+## Added in the revision (2026-12-11)
+
+F27. Sea lions and penguins hunt fish but are not known to echolocate. Systematic tests of the California sea lion's sonar ability "consistently yielded negative results" (Evans and Haugen 1963; Schusterman 1967), as reviewed in Schusterman, Kastak, Levenson, Reichmuth and Southall, "Why pinnipeds don't echolocate", Journal of the Acoustical Society of America 107 (2000): 2256-2264 (read through search summaries; the abstract says pinnipeds forage, navigate and avoid predators with vision, touch and passive listening, without echolocation). Penguins find prey mainly by sight, with passive hearing and touch at the bill tip, and "do not actively echolocate". The known echolocators are bats, toothed whales, oilbirds and swiftlets, and a few small mammals (F4). Sources: https://dosits.org/animals/use-of-sound/marine-mammal-navigation/ (cites "Why pinnipeds don't echolocate") ; https://grokipedia.com/page/Penguin ; https://en.wikipedia.org/wiki/Animal_echolocation
+
+F28. A common vampire bat "lands quietly on the ground near a sleeping or resting animal and approaches on foot", then climbs onto the animal to feed; its hosts include cattle, horses and pigs; it finds a warm, blood-rich spot with heat-sensing receptors on its nose. Source: https://grokipedia.com/page/Common_vampire_bat
+
+F29. The star-nosed mole's star is "in constant motion as the mole explores its environment", touching 10 to 15 separate spots of ground a second. Source: https://en.wikipedia.org/wiki/Star-nosed_mole
+
+F30. The Stanford account of O'Connell-Rodwell's work gives the listening posture ("lean forward up on tiptoes, sometimes raising one foot in the air") and says distant elephants "can get the news by feeling the ground ripple through their feet or trunk", but gives no measured distance at which an elephant detects a ground rumble; the ranges in F23 are how far the rumbles travel. So the context says the rumbles carry for kilometres, not that an elephant feels them kilometres away. Source: https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds
