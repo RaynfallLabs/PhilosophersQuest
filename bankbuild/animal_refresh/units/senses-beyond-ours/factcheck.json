@@ -1,0 +1,404 @@
+{
+ "unit": "senses-beyond-ours",
+ "questions": {
+  "3d2482ee1e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a little brown bat finds its prey (midges) by echolocation, the echoes of its own calls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Little_brown_bat",
+     "note": "'Echolocation serves as the dominant sensory mechanism'; prey 'detected via echolocation'."
+    },
+    {
+     "claim": "Midges are its main food; it forages at night over ponds and other water",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+     "note": "'Midges are the primary source of food'; most activity 1-2 m over water; feeding peaks about two hours after dark. Grokipedia: 'Foraging is strictly nocturnal', over streams, ponds, lakes."
+    },
+    {
+     "claim": "Not blind, but eyes little help in darkness",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Little_brown_bat",
+     "note": "Vision is 'a secondary sense for obstacle avoidance in low-light conditions'; acuity below diurnal mammals. Myth handled correctly."
+    },
+    {
+     "claim": "Wrong: warmth of the midges' bodies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Little_brown_bat",
+     "note": "No heat sense in this bat; only vampire bats among bats are known to sense heat (context true)."
+    },
+    {
+     "claim": "Wrong: scent the midges give off",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Little_brown_bat",
+     "note": "Smell plays a 'minimal role in foraging'."
+    },
+    {
+     "claim": "Wrong: the stir the midges make in the air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Little_brown_bat",
+     "note": "No source credits air-current sensing for finding prey; aerial hawking of midges is by echoes."
+    }
+   ]
+  },
+  "cb7b49d4e3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: dolphins send out clicks and find fish in murky water by the echoes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animal_echolocation",
+     "note": "Toothed whales use broadband clicks; dolphins detect 'prey buried in sand'; echolocation used in 'turbid waters'. NOAA (common bottlenose dolphin) also: 'high frequency echolocation to locate prey'."
+    },
+    {
+     "claim": "Context: toothed whales such as porpoises and sperm whales echolocate; as most bats do",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animal_echolocation",
+     "note": "Dolphins, porpoises and sperm whales named; about 70% of bat species echolocate ('most' holds)."
+    },
+    {
+     "claim": "Wrong: sharks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animal_echolocation",
+     "note": "Not among known echolocators (bats, toothed whales, oilbirds, swiftlets, some shrews and tenrecs)."
+    },
+    {
+     "claim": "Wrong: manatees",
+     "result": "ok",
+     "source": "https://news.ufl.edu/archive/2002/03/a-first-for-mammals-manatees-use-hairs-as-underwater-antennas.html",
+     "note": "Manatees lack echolocation; they sense murky water with their body hairs (vibrissae)."
+    },
+    {
+     "claim": "Wrong: octopuses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animal_echolocation",
+     "note": "No cephalopod is a known echolocator."
+    }
+   ]
+  },
+  "45558008ff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a rattlesnake's pit picks up the heat of a mouse's body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pit_viper",
+     "note": "Pits absorb 'infrared radiation emitted by warm-blooded animals'; rattlesnakes are pit vipers."
+    },
+    {
+     "claim": "One pit on each side of the face, between eye and nostril",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Infrared_sensing_in_snakes",
+     "note": "'one large pit organ on either side of the head, between the eye and the nostril'."
+    },
+    {
+     "claim": "Context: strikes a mouse in total darkness",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Infrared_sensing_in_snakes",
+     "note": "'Blind or blindfolded rattlesnakes can strike prey accurately in the complete absence of visible light'; Grokipedia: prey found 'in complete darkness from distances up to about 1 meter'."
+    },
+    {
+     "claim": "Context: nerves carry the signals to the brain region that handles sight, which lays the heat picture over what the eyes see",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rattlesnake",
+     "note": "Trigeminal nerve to the optic tectum; 'bimodal tectal neurons combine retinal and infrared signals'; Wikipedia: maps 'overlaid in the optic tectum'."
+    },
+    {
+     "claim": "Context and wrong choice: it smells with its flicking tongue, not with its pits (scent of fur is wrong)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rattlesnake",
+     "note": "Chemosensing via the vomeronasal organ, the forked tongue sampling prey odours; the pit is a heat organ."
+    },
+    {
+     "claim": "Wrong: squeaks; tremor of its steps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rattlesnake",
+     "note": "Rattlesnakes do feel ground vibration, but through the jaw and inner ear, not the pit; the stem asks what the pit picks up, so both stay wrong."
+    }
+   ]
+  },
+  "25cadce64e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: heat sensors on its nose guide a common vampire bat to where blood runs close under the skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "'infrared-sensitive pit organs on the nasal region' detect heat from blood vessels, even through fur or feathers. UCSF 2011: 'pits on vampire bats' noses allow them to detect blood vessels because they radiate heat'. Wikipedia places the receptors on the central nose-leaf (and upper lip); 'on its nose' holds either way."
+    },
+    {
+     "claim": "Stem: lands near a sleeping animal and creeps closer on all fours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "'lands quietly on the ground near a sleeping or resting animal' and approaches 'using quadrupedal locomotion'; cattle the most often reported prey."
+    },
+    {
+     "claim": "Context: senses the warmth from close up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Infrared_sensing_in_vampire_bats",
+     "note": "Responses at 13 to 16 cm."
+    },
+    {
+     "claim": "Context and wrong choice: echoes are for finding its way, not the bite spot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "Echolocation 'primarily for navigation rather than prey detection'."
+    },
+    {
+     "claim": "Context: keen nose and ears find a sleeping animal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "Smell detects host breath and body odour up to about 1 m; recognises hosts by breathing sounds."
+    },
+    {
+     "claim": "Wrong: taste buds on its tongue; keen night vision",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "Its eyes help it pick out a host in low light, but no source credits sight or taste with finding where blood runs under the skin; the heat sensors do."
+    }
+   ]
+  },
+  "3d1d9df3c2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a hammerhead picks up the weak electricity of a stingray buried in the sand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_hammerhead",
+     "note": "Great hammerheads swing their heads 'in broad angles over the sea floor'; electroreceptors on the underside of the head pick up the electrical signals of rays buried beneath the sand. Florida Museum: prey 'buried under the sand such as stingrays'."
+    },
+    {
+     "claim": "Great hammerhead prefers stingrays; may pin a ray to the bottom with its head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_hammerhead",
+     "note": "'especially stingrays'; observed attack: 'pinned it with its head while pivoting'. Grokipedia Hammerhead_shark agrees on pinning."
+    },
+    {
+     "claim": "Context: prey give off weak electricity as muscles work, sensed through tiny jelly-filled pores on the head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hammerhead_shark",
+     "note": "Gel-filled ampullae of Lorenzini 'detect weak bioelectric fields from prey muscular activity' (not named in the question, as the not_here requires). 'Every living animal gives off weak electricity' is a fair grade-6 simplification (KQED: 'All organisms are electric')."
+    },
+    {
+     "claim": "Context: the wide head spreads the pores over a broad sweep",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hammerhead_shark",
+     "note": "The expanded head 'accommodates a higher density of ampullae of Lorenzini pores'; with the sweeping search, a broader scan."
+    },
+    {
+     "claim": "Wrong: faint warmth; echoes of its own clicks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animal_echolocation",
+     "note": "No shark echolocates; no source credits sharks with a heat sense."
+    },
+    {
+     "claim": "Wrong: the magnetic pull of its body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Magnetoreception",
+     "note": "Sharks may sense Earth's magnetic field for navigation, but a ray's body gives off no magnetic pull a shark hunts by; the hunting cue is the bioelectric field."
+    }
+   ]
+  },
+  "64967ab5c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the elephantnose fish senses the riverbed by feeling changes in its own electric field",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Peters's_elephantnose_fish",
+     "note": "Active electrolocation: 'sensing distortions in its self-produced electric field' to judge distance, shape and size."
+    },
+    {
+     "claim": "Stem: hunts worms and insect larvae at night in murky African rivers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gnathonemus_petersii",
+     "note": "Rivers of West and Central Africa, 'muddy, slowly moving rivers and pools'; eats worms and insects. Grokipedia: 'strictly nocturnal', 'typically turbid' water, insect larvae such as chironomids, small worms."
+    },
+    {
+     "claim": "Context: an organ at the base of the tail sends out weak electric pulses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Peters's_elephantnose_fish",
+     "note": "Electric organ in the caudal peduncle generates 'weak electric pulses'."
+    },
+    {
+     "claim": "Context: sensors in the skin, packed most thickly on the long chin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Peters's_elephantnose_fish",
+     "note": "Mormyromasts across the skin, highest concentration on the chin appendage (Schnauzenorgan)."
+    },
+    {
+     "claim": "Context: the 'trunk' is not a nose but part of its mouth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gnathonemus_petersii",
+     "note": "'not actually a nose, but a sensitive extension of the mouth'; Grokipedia: extension of the lower jaw."
+    },
+    {
+     "claim": "Wrong: clicks and echoes; gives off light; feels warmth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Animal_echolocation",
+     "note": "No fish is among the known echolocators; no source credits this fish with light or a heat sense."
+    }
+   ]
+  },
+  "e16ac527d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the honeybee sees ultraviolet light, which people cannot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bee_learning_and_communication",
+     "note": "Trichromatic: UV (about 344 nm), blue, green receptors; perceives about 300-650 nm."
+    },
+    {
+     "claim": "Black-eyed Susan looks yellow to people; inner part of each petal absorbs UV, tips reflect it, making a dark ring round the centre",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4001241/",
+     "note": "Flower heads 'yellow to humans'; the UV-absorbing area 'presents as a bold, dark ring around the center'. 'Inner half' is a fair rounding."
+    },
+    {
+     "claim": "Context: bees see colour, though not red",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bee_learning_and_communication",
+     "note": "'insensitive to red wavelengths beyond 650 nm' (grey or black to them); discriminate many colours (von Frisch). So 'sees in black and white' is wrong."
+    },
+    {
+     "claim": "Context and wrong choice: bees see far less fine detail than people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Compound_eye",
+     "note": "Compound eyes reach 0.1-2 cycles per degree, the human eye about 60; honeybee interommatidial angle about 1 degree."
+    },
+    {
+     "claim": "Wrong: it sees the flower's heat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bee_learning_and_communication",
+     "note": "Bee eyes see 300-650 nm, no infrared. (Bumblebees can learn floral heat patterns, but by touch with thermoreceptors, not sight, and the stem's ring is the UV pattern.)"
+    },
+    {
+     "claim": "Overlap: science keys what the UV pattern is for (nectar guide); this question keys only that the bee sees UV",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nectar_guide",
+     "note": "Neither stem nor context mentions nectar; no overlap."
+    }
+   ]
+  },
+  "7db01faccd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: loggerhead sea turtles and European robins sense Earth's magnetic field",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Magnetoreception",
+     "note": "Loggerhead hatchlings use an inclination compass, adults a map from intensity and inclination; caged robins orient by the field even without stars or landmarks. Wikipedia Magnetoreception agrees on both."
+    },
+    {
+     "claim": "Stem: European robins migrate at night",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3774234",
+     "note": "Northern and eastern populations are nocturnal migrants."
+    },
+    {
+     "claim": "Stem: a young loggerhead spends years in the open Atlantic far from shore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loggerhead_sea_turtle",
+     "note": "The oceanic 'lost years' phase 'lasts several years' before juveniles move to coastal waters."
+    },
+    {
+     "claim": "Stem: a sense 'that people lack'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Magnetoreception",
+     "note": "Wikipedia: 'There is not yet a consensus on whether humans can sense magnetic fields, but some evidence suggests it' (Wang et al. 2019: alpha brain waves respond, behaviour unknown); Grokipedia says the same. The fact sheet itself says 'unproven', not absent. Fix: 'a sense no person is known to have' or 'a sense people cannot feel'."
+    },
+    {
+     "claim": "Context: they sense the field's tilt and strength and use it like a compass; a loggerhead seems to carry the magnetic feel of its home beach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loggerhead_sea_turtle",
+     "note": "Inclination and intensity; hatchlings 'encode the unique magnetic field parameters of their natal beach' (hedged with 'seems', which suits a hypothesis still being tested)."
+    },
+    {
+     "claim": "Wrong: the faint pull of the Moon; the warmth of other animals; the electricity of prey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Magnetoreception",
+     "note": "No source credits turtles or robins with a lunar-pull, heat or electric sense; electroreception by induction is linked only to sharks and rays."
+    }
+   ]
+  },
+  "649b0918f7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the star's rays feel for prey by touch",
+     "result": "ok",
+     "source": "https://as.vanderbilt.edu/catanialab/?p=106",
+     "note": "'Densely innervated nose with 25,000 touch organs'; the tactile explanation is the accepted one (Wikipedia)."
+    },
+    {
+     "claim": "22 fleshy rays around the nostrils, constantly moving",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+     "note": "'22 fleshy finger-like appendages ... that ring their nostrils and are in constant motion as the mole explores'; Catania: 22 rays, 11 each side. Pink is its colour."
+    },
+    {
+     "claim": "Stem: hunts worms and insect larvae in wet marsh tunnels; eyes too tiny to help",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+     "note": "Wet, poorly drained areas and marshes of northeastern North America; eats aquatic and terrestrial insects, earthworms, leeches; 'functionally blind', small eyes."
+    },
+    {
+     "claim": "Context: about 25,000 touch domes, some 100,000 nerve fibres; among the most sensitive touch organs known",
+     "result": "ok",
+     "source": "https://as.vanderbilt.edu/catanialab/?p=106",
+     "note": "'25,000 organs on a single star innervated by 100,000 myelinated nerve fibers' (Wikipedia gives 106,000-117,000; 'some 100,000' holds). Catania credits the fastest mammalian sensory discriminations."
+    },
+    {
+     "claim": "Context: it smells with its nostrils, even underwater, by blowing bubbles and sniffing them back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+     "note": "Blows air bubbles onto objects and draws them back so odorants reach the receptors; Catania lab agrees."
+    },
+    {
+     "claim": "Wrong: smell, taste, warmth of prey (electricity correctly never offered)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+     "note": "The rays are touch organs; smell is by the nostrils, which the rays ring but do not do; no source gives the rays taste or heat sense."
+    }
+   ]
+  },
+  "e11cb8b234": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the frozen, tiptoe, one-foot-raised herd is feeling far-off rumbles in the ground",
+     "result": "ok",
+     "source": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds.html",
+     "note": "'Suddenly the entire herd would freeze'; 'Each enormous beast would lean forward up on tiptoes, sometimes raising one foot in the air'; elephants 'listen' with their feet to ground vibrations."
+    },
+    {
+     "claim": "Wrong: testing the mud; cooling the soles; standing tall to see farther",
+     "result": "ok",
+     "source": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds.html",
+     "note": "The posture is described as listening through the ground; none of these is given as its purpose."
+    },
+    {
+     "claim": "Context: rumbles and footsteps travel through the ground; sensors in the foot pads and trunk tip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seismic_communication",
+     "note": "Mechanoreceptors (Pacinian corpuscles) in the foot pads and trunk tip, plus bone conduction; rumbles propagate 'up to several kilometers'."
+    },
+    {
+     "claim": "Context: 'an elephant can pick them up kilometres away'",
+     "result": "uncertain",
+     "source": "https://physicsworld.com/a/elephants-turn-to-seismic-communication/",
+     "note": "Sources give how far the vibrations travel (modelled: about 2.2 km, up to 6-16 km in some soils; Grokipedia 'several kilometers'), not a measured distance at which an elephant detects them (Grokipedia: no measured detection distance; NWF: captive work 'suggests' up to about 2 miles). Fix: 'travel through the ground as well as the air, carrying for kilometres, and an elephant picks them up with sensors in the pads of its feet and the tip of its trunk'."
+    },
+    {
+     "claim": "Context: herds that felt other elephants' alarm calls played through the ground froze and bunched together",
+     "result": "ok",
+     "source": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds.html",
+     "note": "'They would freeze, clump into tighter groups, leave the watering hole earlier'. Note: in the 2007 study they did so only for a familiar herd's calls, with no reaction to unfamiliar ones; 'a herd they knew' would be more exact. The experiment itself stays context only (T4 keys it)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 0 error, 2 uncertain. Both uncertain items are one-phrase fixes and neither touches a key: 7db01faccd says people 'lack' a magnetic sense, but whether humans have one is unsettled (no consensus; EEG evidence); e11cb8b234's context says an elephant picks up ground rumbles 'kilometres away', but only how far the vibrations travel has been modelled or measured, not how far off an elephant detects them. No myth is told as true: bats are not called blind, the star-nosed mole's electric sense is never offered, and the shark's organs are not named. No science-bank fact is keyed (the bee's UV pattern question never mentions nectar)."
+}

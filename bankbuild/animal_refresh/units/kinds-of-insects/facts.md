@@ -80,3 +80,9 @@ M10. A dragonfly and a damselfly are the same insect; both hold their wings the 
 - T3 which-animals-lived-when owns Meganeura: the dragonflies' age appears only in a context, with no giant named.
 - T1 record-breakers lists the goliath beetle as a heavy insect (no question keyed it): the weta's weight sets the scene and the key is its group.
 - The science bank keys honeybees and flowers and wild pollinators only: no science question keys any fact here.
+
+## Added in the revision (2026-12-11)
+
+F23. Atlas moths by sex: ADW (Bhawane et al. 2011) gives wingspans of 240 to 250 mm in females and 210 to 230 mm in males; male antennae are 23 to 39 mm long and 10 to 13 mm wide, female antennae 17 to 21 mm long and 3 mm wide, both comb-like on both sides (bipectinate). Wikipedia: "one of the largest lepidopterans"; wingspan "often measuring from 250mm to 300mm"; "females are noticeably larger and heavier than males"; "males have broader antennae". So "nearly a foot" belongs to the species at its biggest, not to a male; the stem now says only that it is one of the largest moths. Sources: https://animaldiversity.org/accounts/Attacus_atlas/ ; https://en.wikipedia.org/wiki/Attacus_atlas
+F24. The cabbage white (Pieris rapae) lays its eggs "singly on the undersides of host leaves"; each is barrel-shaped, about 0.5 mm wide and 1.0 mm long, pale yellow. The powder on the fingers is scales (F7), not eggs. Source: https://grokipedia.com/page/Pieris_rapae
+F25. The termite and wood-roach link was proposed long before 2007 (Cleveland et al. 1934: Cryptocercus shares gut flagellates with early termites), was challenged in the 1990s, and the 2007 study of 107 species confirmed it: "termites are social cockroaches", and Cryptocercus "is the sister group of the termites". So the context says the study confirmed the link. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC2464702 (introduction and conclusions)

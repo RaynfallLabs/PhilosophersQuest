@@ -1,0 +1,464 @@
+{
+ "unit": "molluscs",
+ "questions": {
+  "248f2974b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the octopus is a mollusc (class Cephalopoda, phylum Mollusca), the same phylum as snails (gastropods) and oysters (bivalves)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Octopus",
+     "note": "Grokipedia: 'Cephalopoda resides in the phylum Mollusca, a diverse clade of soft-bodied animals including bivalves and gastropods.' Grokipedia Mollusca names snails, clams, oysters, mussels, slugs, octopuses and squid."
+    },
+    {
+     "claim": "Stem: a common octopus has eight suckered arms and no external shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Octopus",
+     "note": "'eight muscular arms bearing suckers'; 'highly flexible body without an external shell'."
+    },
+    {
+     "claim": "Wrong: crabs and lobsters (arthropods, another phylum)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mollusca",
+     "note": "Crustaceans are arthropods, not molluscs."
+    },
+    {
+     "claim": "Wrong: jellyfish and corals (cnidarians, another phylum)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cnidocyte",
+     "note": "Cnidarians are a separate phylum; the classic misconception (tentacles, soft body)."
+    },
+    {
+     "claim": "Wrong: sea stars and urchins (echinoderms, another phylum)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mollusca",
+     "note": "Echinoderms are a separate phylum."
+    },
+    {
+     "claim": "Context: the octopus line lost the shell its ancestors carried",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cephalopod",
+     "note": "'Octopuses, however, have entirely lost the shell'; Octopus page: the lineage's move coincided 'with the loss of internal shells'. Minor wording: 'its family' is loose (the family Octopodidae is not the whole line that lost the shell); 'its kind' or 'its line' would be cleaner, but at grade level it is not false."
+    },
+    {
+     "claim": "Context: jellyfish and corals catch food with stinging tentacles; sea stars and urchins have spiny skin; crabs and lobsters are arthropods with jointed legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cnidocyte",
+     "note": "Cnidocytes are the stinging cells of cnidarian tentacles; echinoderm means spiny skin."
+    }
+   ]
+  },
+  "6443b34006": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Cephalopoda means head-foot (Greek kephale 'head' + pous/podos 'foot')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod",
+     "note": "Wikipedia: 'Greek plural kephalopodes; head-feet'. Grokipedia Cephalopod: 'meaning head-foot'. Wiktionary (https://en.wiktionary.org/wiki/cephalopod): kephale 'head' + pous 'foot, leg'."
+    },
+    {
+     "claim": "Stem: octopuses, squid, cuttlefish and the nautilus make up the cephalopods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cephalopod",
+     "note": "'includes approximately 800 extant species such as octopuses, squids, cuttlefish, and nautiluses'."
+    },
+    {
+     "claim": "Wrong: Eight-arm (the name octopus, 'eight-foot', is a different word)",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/cephalopod",
+     "note": "Not the meaning of cephalopod; the choice says 'arm', not 'foot', so it does not collide with the octopus's own name."
+    },
+    {
+     "claim": "Wrong: Soft-body (the meaning of mollusc, not cephalopod)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mollusca",
+     "note": "Mollusc is from Latin mollis, soft; cephalopod is head-foot."
+    },
+    {
+     "claim": "Wrong: Ink-fish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod",
+     "note": "No part of the Greek name means ink or fish."
+    },
+    {
+     "claim": "Context: the molluscan foot became the cephalopods' arms, which ring the mouth on the head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod",
+     "note": "Arms and tentacles are 'modified from the primitive molluscan foot'; in the embryo they appear where the foot would be and later migrate to the head. Wikipedia Mollusca: 'the tentacles and arms are derived from the foot.'"
+    },
+    {
+     "claim": "Context: mollusc comes from a Latin word for soft",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mollusca",
+     "note": "'post-classical Latin mollusca, from mollis, soft'; Grokipedia Mollusca: 'molluscus, meaning soft or soft-bodied'."
+    }
+   ]
+  },
+  "88ff059edb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sea angel is a swimming snail (a shell-less pelagic gastropod)",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-angel",
+     "note": "Monterey: 'A sea angel is a type of swimming snail.' Grokipedia Clione_limacina: 'small, shell-less pelagic gastropod mollusk'."
+    },
+    {
+     "claim": "Stem: clear as glass, swims in cold seas with two wing-like flaps, no shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clione_limacina",
+     "note": "'transparent, gelatinous body'; 'inhabits cold oceanic waters'; parapodia are a pair of 'broad, flap-shaped extensions of the foot'. Monterey: 'no shells'."
+    },
+    {
+     "claim": "Wrong: a tiny jellyfish; a see-through shrimp; a newly hatched fish",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-angel",
+     "note": "It is a gastropod mollusc, none of these."
+    },
+    {
+     "claim": "Context: it loses the small shell it had as a larva",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clione_limacina",
+     "note": "Eggs hatch into 'shelled veliger larvae' that 'undergo metamorphosis to a shell-less form'."
+    },
+    {
+     "claim": "Context: its flaps grew from the muscular foot a garden snail crawls on",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-angel",
+     "note": "'The muscular foot found in land snails evolved into parapodia, wing-like structures for swimming in open water.'"
+    },
+    {
+     "claim": "Context: it hunts the sea butterfly, another swimming snail, which keeps its shell",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-angel",
+     "note": "Clione limacina 'feeds exclusively on sea butterflies in the genus Limacina', which have shells; Grokipedia: prey are 'shelled pteropods such as Limacina helicina'."
+    }
+   ]
+  },
+  "7771e83b1c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a cuttlebone is the cuttlefish's shell, grown inside its body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuttlebone",
+     "note": "'a rigid, porous internal shell unique to all' cuttlefish; the name 'cuttlefish bone' is historical; it is a shell, not a bone. Wikipedia Cephalopod: the cuttlebone is a shell 'that is internal in the adult'."
+    },
+    {
+     "claim": "Stem: light, chalky, oval; washes up on beaches; given to caged birds to peck",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuttlebone",
+     "note": "Porous, mostly aragonite (about 95%); 'slightly curved, ellipsoid shape'; after death they 'frequently wash ashore on beaches globally'; 'a staple in the husbandry of captive birds' as a calcium supplement fixed in the cage."
+    },
+    {
+     "claim": "Wrong: its backbone, like a fish's",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/common-cuttlefish",
+     "note": "A cuttlefish is a mollusc with no backbone; the cuttlebone is a shell."
+    },
+    {
+     "claim": "Wrong: a plate of gristle, like a shark's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuttlebone",
+     "note": "It is mineral (aragonite), not cartilage."
+    },
+    {
+     "claim": "Wrong: an empty case its eggs grew in",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuttlebone",
+     "note": "It is a structure of the adult's own body, along its back, not an egg case."
+    },
+    {
+     "claim": "Context: grows inside the body along its back; same chalky mineral as a seashell; left behind when the cuttlefish dies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuttlebone",
+     "note": "Lies 'along the dorsal side'; aragonite, a form of calcium carbonate, the mineral of mollusc shells; soft tissue decays and the cuttlebone drifts ashore."
+    },
+    {
+     "claim": "Context: a squid keeps only a thin, clear strip of shell inside; an octopus has lost its shell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gladius_(cephalopod)",
+     "note": "The gladius is chitinous, 'a vestige of the ancestral mollusc shell'; pens are 'most commonly transparent, tough, flexible' (search result, PMC7340512); Grokipedia Cephalopod: 'a thin, chitinous internal remnant of the ancestral shell' and 'Octopuses, however, have entirely lost the shell'."
+    }
+   ]
+  },
+  "4a5154603c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the living nautilus sits in the newest, biggest (outermost) chamber",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chambered_nautilus",
+     "note": "'the living animal occupies the outermost body chamber'; Wikipedia Nautilus: it 'creates new, larger camerae and moves its growing body into the larger space'."
+    },
+    {
+     "claim": "Stem: about thirty chambers in an adult shell",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/chambered-nautilus",
+     "note": "Monterey: 'Adult nautilus shells have 30 chambers!'; Grokipedia and Wikipedia: '30 or more' in adults."
+    },
+    {
+     "claim": "Wrong: the tiny room at the centre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nautilus",
+     "note": "The centre holds the earliest, smallest chambers, long sealed off."
+    },
+    {
+     "claim": "Wrong: its body fills every room",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chambered_nautilus",
+     "note": "Only a thin strand of tissue, the siphuncle, runs back through the sealed chambers, which hold gas and liquid; the body does not fill them."
+    },
+    {
+     "claim": "Wrong: it moves from room to room",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nautilus",
+     "note": "Each vacated chamber is sealed 'with a new septum'; the animal cannot go back into it."
+    },
+    {
+     "claim": "Context: builds a bigger room in front, moves forward, seals the old one behind a wall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nautilus",
+     "note": "'moves its growing body into the larger space', 'sealing the vacated chamber with a new septum'."
+    },
+    {
+     "claim": "Context: the only cephalopod alive today with a shell on the outside",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cephalopod",
+     "note": "'Nautiluses are the only extant cephalopods with a true external shell'; Monterey: 'The nautilus is the only cephalopod with an external shell.' Optional polish: 'a true shell on the outside', since a female argonaut (paper nautilus) lives in a shell-like egg case grown by her arms, which is not a true shell."
+    }
+   ]
+  },
+  "9a18cfa31e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the giant clam is the largest living shelled mollusc",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_clam",
+     "note": "'the largest extant bivalve mollusks'; its shell (to 137 cm, about 250 kg) is far bigger than the largest living snail's (Syrinx aruanus, 72 cm, 18 kg)."
+    },
+    {
+     "claim": "Stem: more than a metre across and heavier than 200 kg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_clam",
+     "note": "'they may weigh more than 200 kilograms (440 lb), measure as much as 120 cm (47 in) across'."
+    },
+    {
+     "claim": "Wrong: the giant triton (to about 60 cm)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charonia_tritonis",
+     "note": "'up to two feet (or 60 cm) in shell length'."
+    },
+    {
+     "claim": "Wrong: the queen conch (to about 35 cm)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Queen_conch",
+     "note": "'the maximum reported size is 35.2 centimetres'."
+    },
+    {
+     "claim": "Wrong: the horse conch (to about 60 cm)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Triplofusus_giganteus",
+     "note": "'The largest known specimen measured 604.8 millimetres'; average weight over 5 kg."
+    },
+    {
+     "claim": "Context: Indo-Pacific coral reefs; largest of all two-shelled molluscs; biggest known 137 cm, about 250 kg alive",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_clam",
+     "note": "Largest known specimen 'measured 137 centimetres', '230 kg dead', 'estimated to be 250 kg alive' (Sumatra, about 1817). Optional polish: say 'the longest known', since a shorter clam from Ishigaki (1956, 115 cm) weighed 333 kg dead."
+    },
+    {
+     "claim": "Context: the biggest snail of all, the Australian trumpet, reaches only about 72 cm and 18 kg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Syrinx_aruanus",
+     "note": "'up to 72 cm' (a reported 91 cm was corrected to 72.2 cm), 'up to 18 kg' with the shell; 'the largest extant snail (shelled gastropod) species'. The largest shell-less gastropod is a sea hare, which is not called a snail."
+    },
+    {
+     "claim": "Context: tales of giant clams trapping divers are myths; it closes too slowly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_clam",
+     "note": "No documented cases; the adductor needs 'over 10 seconds to fully adduct in adults'. Wikipedia: the slow contraction 'prevents them from trapping a human'."
+    }
+   ]
+  },
+  "e2ba8c0452": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a snail's shell grows by new shell added at the edge of its opening",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastropod_shell",
+     "note": "The shell 'grows by accretion at the aperture margin, where the mantle adds new material incrementally'. Scientific American: snails 'enlarge and extend their shells by adding new organic matrix and mineral to the outer margins of the shell' (https://www.scientificamerican.com/article/how-are-seashells-created/)."
+    },
+    {
+     "claim": "Wrong: the snail sheds its shell and makes a bigger one",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/how-are-seashells-created/",
+     "note": "'Since their exoskeleton is not shed, molluscan shells must enlarge to accommodate body growth.'"
+    },
+    {
+     "claim": "Wrong: moves into a bigger empty shell (the hermit crab's way)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastropod_shell",
+     "note": "A snail's shell is its own, grown by its body, never exchanged."
+    },
+    {
+     "claim": "Wrong: the shell stretches as the snail swells",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastropod_shell",
+     "note": "The shell is mineral (calcium carbonate) and cannot stretch; it grows only at the aperture."
+    },
+    {
+     "claim": "Stem: a hatchling's shell is thin, see-through, a few millimetres wide; full grown by about a year and a half; adult shell several times wider",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornu_aspersum",
+     "note": "Hatchlings have 'fragile, translucent shells with a single whorl', about 3-6 mm; 'Sexual maturity is typically reached at 12-18 months' (range 10 months to 2 years; Wikipedia gives 10 months in South Africa, two years in Southern California); adult shells 25-45 mm across, so 'several times wider' holds. 'About a year and a half' sits inside every source's range."
+    },
+    {
+     "claim": "Context: the tiny first shell stays at the tip of the coil",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastropod_shell",
+     "note": "The apex 'houses remnants of the embryonic shell' (the protoconch), the 'initial growth point'."
+    },
+    {
+     "claim": "Context: a full-grown garden snail thickens the lip of its opening",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornu_aspersum",
+     "note": "In adults 'the outer lip of the aperture thickens and typically turns white'; Wikipedia: the margin 'in adults is whitish and reflected'."
+    }
+   ]
+  },
+  "a8c7511a73": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a pearl is made of the same stuff that lines the shell (nacre, mother-of-pearl)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nacre",
+     "note": "Nacre is 'the iridescent inner layer of their shells and the coating of pearls'. NHM: the mollusc builds the pearl from aragonite and conchiolin, 'materials that also make up its shell' (https://www.nhm.ac.uk/discover/quick-questions/how-do-oysters-make-pearls.html)."
+    },
+    {
+     "claim": "Stem: a parasite as the intruder; a pearl forms over many months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearl",
+     "note": "'Typical stimuli include organic material, parasites, or even damage that displaces mantle tissue'; a natural pearl forms 'after a couple of years'. Grokipedia: 'several months to multiple years'. 'Many months' holds."
+    },
+    {
+     "claim": "Wrong: grains of sand stuck together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearl",
+     "note": "'The commonly held belief that a grain of sand acts as the irritant is rarely the case', and a pearl is layered nacre in any case, not sand. (Grokipedia still names a grain of sand as an example irritant; Wikipedia, NHM and gemology texts such as https://geo.libretexts.org/Bookshelves/Geology/Gemology/16:_Gemstones/16.51:_Pearl call the sand story mostly a myth.)"
+    },
+    {
+     "claim": "Wrong: hardened slime from its gills; salt crystals from the seawater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nacre",
+     "note": "A pearl is about 95% aragonite with an organic conchiolin matrix, laid by the pearl sac; neither choice is defensible."
+    },
+    {
+     "claim": "Context: layer after layer of nacre, the shiny lining of its own shell, walls off the intruder",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/quick-questions/how-do-oysters-make-pearls.html",
+     "note": "Pearls form 'as a natural defence against an irritant such as a parasite entering their shell'; the mollusc 'slowly secretes layers' of nacre."
+    },
+    {
+     "claim": "Context: the sand idea is rarely true; most begin with a parasite or a small wound",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearl",
+     "note": "As above; a university handout in the same search says most natural free pearls form by the intrusion of a parasite."
+    }
+   ]
+  },
+  "f3bebe3594": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: its sting comes from stinging cells taken from its prey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Glaucus_atlanticus",
+     "note": "It 'sequesters undischarged nematocysts from its cnidarian prey' and keeps them in 'cnidosacs at the tips of its cerata'. Wikipedia: stores them 'in the extremities of its finger-like cerata'. NHM confirms (https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html)."
+    },
+    {
+     "claim": "Stem: a sea slug a few cm long, floating upside down on warm open ocean, blue finger-like cerata; deters most fish; can sting a person who handles it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Glaucus_atlanticus",
+     "note": "'typically 1 to 3 cm'; 'floats upside down at the ocean's surface' in 'warm temperate to tropical waters'; 'deterring most fish predators'; 'painful stings to humans upon contact'. Wikipedia: 'Picking up the animal can result in a painful sting.'"
+    },
+    {
+     "claim": "Wrong: stinging cells grown in its own skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cnidocyte",
+     "note": "Cnidocytes are 'unique to members of the phylum Cnidaria'; a slug cannot make them."
+    },
+    {
+     "claim": "Wrong: sharp spines hidden in its fingers; poison it soaks up from seaweed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Glaucus_atlanticus",
+     "note": "It has no spines and eats floating cnidarians (the man o' war, by-the-wind sailor), not seaweed."
+    },
+    {
+     "claim": "Context: it eats the Portuguese man o' war, a drifting relative of the jellyfish with stinging tentacles; swallows the stingers unfired and stores them at the finger tips",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Glaucus_atlanticus",
+     "note": "Feeds on the 'dangerously venomous Portuguese man o' war' (a siphonophore, a cnidarian); Grokipedia: 'undischarged nematocysts' stored in the cerata tips."
+    },
+    {
+     "claim": "Context: the stored stingers 'can sting even worse than the man o' war's own'",
+     "result": "uncertain",
+     "source": "http://www.seaslugforum.net/factsheet/glauatla",
+     "note": "No measured comparison found. The claim traces to W. B. Rudman (Sea Slug Forum, 1998), who reasoned that 'by concentrating the most venomous of Physalia's nematocysts' the slugs 'are much more deadly'; Wikipedia and Grokipedia repeat it from him. The NHM hedges ('only stores the larger of the two main types of nematocyst', 'probably to ensure that the slug has maximum power'), BOEM says only 'a more highly concentrated dosage', and a 2025 study (https://pmc.ncbi.nlm.nih.gov/articles/PMC11912302/) does not test potency. A man o' war sting can rarely kill; no source shows a blue dragon's is worse. Fix: replace the clause with 'and it seems to keep only the bigger, more powerful kind' (NHM), or 'packed close together, so a handful can give a nasty sting'."
+    },
+    {
+     "claim": "Context: stinging cells are made only by jellyfish and their kin, never by a slug",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cnidocyte",
+     "note": "'A cnidocyte is a specialized stinging cell unique to members of the phylum Cnidaria'."
+    }
+   ]
+  },
+  "cbe2092402": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: tough threads made by its foot (the byssus) hold a mussel to the rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Byssus",
+     "note": "'a bundle of tough, silky threads secreted by a gland in the foot'; they anchor the mussel in intertidal zones where waves create strong stress; a blue mussel makes about 50-100 threads."
+    },
+    {
+     "claim": "Wrong: its shell, cemented to the stone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oyster",
+     "note": "That is the oyster's way: the spat 'cements itself permanently', fixing its left valve. Mussels do not cement their shells."
+    },
+    {
+     "claim": "Wrong: its foot, clamped flat on the rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Limpet",
+     "note": "That is the limpet's way ('a large, muscular pedal disc'); a mussel's small foot makes and places threads but does not hold it fast."
+    },
+    {
+     "claim": "Wrong: sticky slime spread under its shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Byssus",
+     "note": "The glue is only in a small adhesive plaque at each thread's tip, not slime under the shell."
+    },
+    {
+     "claim": "Context: the foot makes dozens of threads, each shaped in a groove like a mould, fastened to the rock and to neighbours",
+     "result": "ok",
+     "source": "https://www.kqed.org/science/1981819/yep-mussels-grow-beards-with-their-feet",
+     "note": "The thread is made 'inside this long groove that works like a mold'; it keeps going until it has '50-100 of these connections', to a rock and to other mussels. Grokipedia Byssus: 'The foot's ventral groove works like a mould'."
+    },
+    {
+     "claim": "Context: a young oyster cements one of its shells to the rock; a limpet holds on with its broad foot and sticky slime",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Limpet",
+     "note": "Limpet: 'a combination of muscular contraction and adhesive mucus secretion'. Oyster: spat 'cements itself permanently', left valve (https://grokipedia.com/page/Oyster)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 ok, 0 error, 1 uncertain. The one uncertain is a context clause, not a key: the blue dragon's stored sting 'can sting even worse than the man o' war's own' rests on one expert's reasoning (Rudman, Sea Slug Forum 1998), repeated by Wikipedia and Grokipedia, with no measured comparison; NHM hedges it. Optional polish, not errors: nautilus context 'a true shell on the outside' (the argonaut's egg case); giant clam context 'the longest known' (the 1956 Ishigaki clam, 115 cm, weighed 333 kg dead); octopus context 'its family lost the shell' reads better as 'its line' or 'its kind'. The scope line in units.json still says an oyster coats 'a grain of grit'; the draft rightly keys a parasite and calls the sand idea rarely true."
+}

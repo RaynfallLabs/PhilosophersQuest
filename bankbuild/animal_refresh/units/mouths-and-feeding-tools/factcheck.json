@@ -1,0 +1,397 @@
+{
+ "unit": "mouths-and-feeding-tools",
+ "questions": {
+  "34425eda65": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a grasshopper's two jaws (mandibles) move side to side, like shears",
+     "result": "ok",
+     "source": "https://genent.cals.ncsu.edu/bug-bytes/mouthparts",
+     "note": "NC State: mandibles 'operate from side to side, not up and down' with 'scissor-like edges for cutting and molar surfaces for grinding'. Wikipedia (Mandible (insect mouthpart)): insect mandibles 'move in the horizontal plane', vertebrate jaws 'move vertically'; grasshoppers' 'move sideways'."
+    },
+    {
+     "claim": "Wrong: up and down like a person's jaws",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mandible_(insect_mouthpart)",
+     "note": "The standard misconception; insect mandibles work in the horizontal plane."
+    },
+    {
+     "claim": "Wrong: round and round like a millstone; front to back like a plane",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_mouthparts",
+     "note": "Grokipedia: grasshopper mandibles overlap 'to form a scissor-like mechanism'; 'side-to-side motion facilitates herbivory'. Neither rotary nor fore-and-aft."
+    },
+    {
+     "claim": "Context: jaws cut with sharp edges and grind with rough ones; chewing insects from beetles to caterpillars work their jaws side to side, never up and down",
+     "result": "ok",
+     "source": "https://genent.cals.ncsu.edu/bug-bytes/mouthparts",
+     "note": "True at grade level. Minor: a 2023 study of leaf-cutter ant mandibles (PMC10577034) found a small pitch component at small gapes, so 'not up and down as a person does' is safer than 'never'. Optional softening, not an error."
+    }
+   ]
+  },
+  "ca39c27441": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Monarch caterpillar chews milkweed with jaws; the adult drinks nectar and never chews",
+     "result": "ok",
+     "source": "https://monarchwatch.org/biology/",
+     "note": "Monarch Watch: larval mouthparts include mandibles; milkweed is the larval food; 'Nectar from flowers ... provides most of their adult food.' Adult butterflies have no working mandibles."
+    },
+    {
+     "claim": "Key: drinks through a long tube it keeps coiled up",
+     "result": "ok",
+     "source": "https://genent.cals.ncsu.edu/bug-bytes/mouthparts",
+     "note": "NC State: 'At rest, this tubular structure remains coiled beneath the head.' Monarch Watch: 'When not in use, the butterfly curls up its proboscis.'"
+    },
+    {
+     "claim": "Wrong: a spongy pad it dabs on the food (housefly)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_mouthparts",
+     "note": "Sponging labella belong to house flies and blow flies, not butterflies."
+    },
+    {
+     "claim": "Wrong: a short, stiff beak it pokes in (true bugs)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_mouthparts",
+     "note": "The piercing beak (rostrum) is the Hemiptera's; a monarch does not pierce."
+    },
+    {
+     "claim": "Wrong: a tongue it laps with, like a cat's",
+     "result": "ok",
+     "source": "https://monarchwatch.org/biology/",
+     "note": "Monarch Watch calls the proboscis 'the butterfly's tongue', but it is a sipping tube, not a lapping tongue; the 'laps, like a cat's' keeps the choice wrong."
+    },
+    {
+     "claim": "Context: unrolls the tube into a flower, sips like a straw, curls it into a coil under its head; spongy pad = housefly; short sucking beak = true bugs such as stink bugs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_mouthparts",
+     "note": "Proboscis uncoils by hydrostatic pressure and is stored coiled beneath the head. Stink bugs (Pentatomidae) are true bugs with a piercing-sucking beak. 'Straw' is the standard grade-level model (capillary wicking also helps), still true at this level."
+    }
+   ]
+  },
+  "d46e3c31b8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: six fine needles (stylets) inside a sheath",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mosquito",
+     "note": "Grokipedia: an outer labium 'that serves as a flexible sheath' around a fascicle of six stylets (two mandibles, two maxillae, labrum, hypopharynx). NC State: 'It surrounds six slender, sclerotized stylets.'"
+    },
+    {
+     "claim": "Wrong: one hollow needle; a barbed stinger like a bee's; a hollow fang like a snake's",
+     "result": "ok",
+     "source": "https://genent.cals.ncsu.edu/bug-bytes/mouthparts",
+     "note": "All three are wrong: the 'needle' is a bundle of six stylets; a mosquito has no stinger and no fang."
+    },
+    {
+     "claim": "Context: four cut and grip their way in; one forms the tube she drinks through; one carries saliva that keeps blood from clotting",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mosquito",
+     "note": "Mandibles rasp/cut, maxillae have serrated tips 'for anchoring and probing'; the labrum forms the food canal; the hypopharynx is 'a salivary channel'; saliva carries 'anticoagulants to prevent clotting'."
+    },
+    {
+     "claim": "Context: the soft sheath bends back and stays on the skin while the six slide in",
+     "result": "ok",
+     "source": "https://genent.cals.ncsu.edu/bug-bytes/mouthparts",
+     "note": "NC State: 'The labium retracts during feeding and all six stylets penetrate the host's body.' Grokipedia: the labium folds back while the fascicle penetrates."
+    },
+    {
+     "claim": "Female mosquito drinks blood (stem)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mosquito",
+     "note": "Stem only; 'only the females bite' is keyed at T1 insects-and-spiders and is not keyed here."
+    }
+   ]
+  },
+  "2913644f83": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: it wets the sugar with spit and sponges it up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Housefly",
+     "note": "Grokipedia: adults 'cannot ingest solids directly'; flies 'regurgitate crop contents containing digestive enzymes onto the material', then imbibe the liquid through the labellum's pseudotracheae 'via capillary action'. Older entomology texts describe the fly dissolving sugar with saliva."
+    },
+    {
+     "claim": "Wrong: bites off tiny grains with its jaws",
+     "result": "ok",
+     "source": "https://genent.cals.ncsu.edu/bug-bytes/mouthparts",
+     "note": "A housefly has no mandibles; NC State: haustellate mouthparts 'have lost the ability to chew or bite'. (Its labella bear small prestomal teeth that can rasp a surface, but these are not jaws and do not bite off grains.)"
+    },
+    {
+     "claim": "Wrong: pierces it with a needle-like mouth; licks it with a long, coiled tongue",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_mouthparts",
+     "note": "Piercing is the mosquito's and true bugs' way, the coiled tube the butterfly's; the housefly sponges."
+    },
+    {
+     "claim": "Context: a housefly cannot bite or chew; dribbles saliva and gut juices to dissolve the sugar; mops it up with the spongy pad through tiny grooves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Housefly",
+     "note": "Grokipedia: 'houseflies do not bite'; labellum with pseudotracheae draws up liquid by capillary action. Sound at grade level (one Hungarian study reports rasping of skin cells by the prestomal teeth; mainstream sources still say houseflies do not bite)."
+    }
+   ]
+  },
+  "51ee80f95d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Red crossbill's bill tips cross (upper and lower)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_crossbill",
+     "note": "Tips cross 'either left over right or vice versa'."
+    },
+    {
+     "claim": "Key: prying apart the scales of cones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_crossbill",
+     "note": "Wikipedia: 'Using their crossed mandibles for leverage, crossbills are able to efficiently separate the scales of conifer cones.' Grokipedia: 'wedging the bill tips between scales and prying them apart'."
+    },
+    {
+     "claim": "Wrong: cracking nut shells; digging grubs from rotten wood; snipping needles off pine twigs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_crossbill",
+     "note": "Diet 'consists primarily of seeds extracted from conifer cones', supplemented by insects, buds, berries and sap; none of the three is its use of the crossed tips."
+    },
+    {
+     "claim": "Context: wedges tips between scales of a closed pine or spruce cone, twists, levers the scale up, tongue lifts out the seed; conifer seeds are its main food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_crossbill",
+     "note": "Grokipedia: inserts the tips, levers the scales apart with 'a twisting motion', uses 'its tongue' to extract the seed; 'prying open tightly closed pine cones'. Spruce is among its cone crops."
+    },
+    {
+     "claim": "Context: thick, cone-shaped bills crack nuts and hard seeds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_crossbill",
+     "note": "General background, true (grosbeaks, finches). It sits close to science T1's keyed seed-cracking cone beak but only in the context, not as a key."
+    }
+   ]
+  },
+  "803c2a456c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: sieves water with its head upside down",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flamingo",
+     "note": "Grokipedia: bill immersed 'upside down in shallow water'; lamellae are 'comb-like structures along the edges' that strain food. San Diego Zoo: 'The bill is held upside down in the water.'"
+    },
+    {
+     "claim": "Stem: stamps its feet to stir up the mud; eats brine shrimp in salty lagoons",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flamingo",
+     "note": "Grokipedia: 'foot stomping and head movements generate vortices to trap prey'; diet includes 'brine shrimp (Artemia spp.)'."
+    },
+    {
+     "claim": "Wrong: scoops with a pouch; stabs each shrimp; probes deep in the mud with its bill tip",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/flamingo",
+     "note": "Flamingos filter, sucking water and mud in at the front of the bill and pumping it out at the sides; they have no pouch, do not stab, and do not probe by touch like a sandpiper."
+    },
+    {
+     "claim": "Context: pumps water in and out with its thick tongue; comb-like plates trap shrimp and algae",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flamingo",
+     "note": "'the tongue functions as a piston-like pump'; diet 'mainly of cyanobacteria such as Spirulina, brine shrimp'."
+    },
+    {
+     "claim": "Context: a pelican scoops with its pouch, a heron stabs, a sandpiper probes the mud",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_blue_heron",
+     "note": "Great blue heron: 'a rapid thrust of the dagger-like bill, adapted for precise stabbing'. Many herons grasp more often than they spear; 'stabs' is the usual grade-level word and still true."
+    }
+   ]
+  },
+  "97f0dd001a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: roseate spoonbill sweeps its slightly open bill side to side and snaps it shut on touch",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/node/17642",
+     "note": "Smithsonian National Zoo: 'sweeping their heads from side to side, feeling for prey'; 'Sensitive nerve endings in the bill allow it to snap shut the moment it touches something edible.' Grokipedia: sweeps 'from side to side to detect prey through vibrations and contact'."
+    },
+    {
+     "claim": "Florida marsh; eats shrimp",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roseate_spoonbill",
+     "note": "US breeding range includes 'southern Florida'; crustaceans, mainly shrimp, are its main invertebrate prey."
+    },
+    {
+     "claim": "Wrong: American flamingo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flamingo",
+     "note": "A flamingo filters with its bill upside down; it does not snap its bill shut on a touched shrimp."
+    },
+    {
+     "claim": "Wrong: reddish egret; great blue heron",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Reddish_egret",
+     "note": "Reddish egret runs, canopy-feeds (shading the water to cut glare) and stabs; great blue heron stands still and strikes, 'keen vision for spotting movement' (https://grokipedia.com/page/Great_blue_heron). Both hunt by sight."
+    },
+    {
+     "claim": "Context: feels for food with nerve endings, can feed in muddy water and at night",
+     "result": "ok",
+     "source": "https://nationalzoo.si.edu/node/17642",
+     "note": "Smithsonian: 'the spoonbill's touch-based strategy allows it to feed at night'. Grokipedia calls it a diurnal forager, but Audubon's Birds of America text also records feeding from near sunset until daylight; 'can feed at night' holds."
+    },
+    {
+     "claim": "Context: taken for a flamingo for its pink, but it belongs to the family of the ibises and spoonbills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roseate_spoonbill",
+     "note": "Threskiornithidae 'encompasses both ibises and spoonbills'; Smithsonian: 'They're not closely related to flamingos.'"
+    }
+   ]
+  },
+  "4f78647df8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: tongue reaches up to about twice its body length",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chameleon",
+     "note": "Wikipedia: tongues 'typically thought to be one and a half to two times the length of their bodies' (tail excluded). Grokipedia: 'extending up to twice the body length in under 0.1 seconds'. Brown University (2016): the tiny Rhampholeon spinosus reached 2.5 times its body length; the context's 'small chameleons reach even farther' covers this."
+    },
+    {
+     "claim": "Wrong: about half; about a quarter; about ten times",
+     "result": "ok",
+     "source": "https://www.brown.edu/news/2016-01-04/chameleon",
+     "note": "No source gives anything near ten times; the half and quarter are far under."
+    },
+    {
+     "claim": "Context: hits prey in less than a tenth of a second",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chameleon",
+     "note": "'in as little as 0.07 seconds'."
+    },
+    {
+     "claim": "Context: its sticky, club-shaped tip holds on",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chameleon",
+     "note": "The tip is coated in very viscous mucus (Brau et al. 2016) and also grips by suction (Wikipedia: 'wet adhesion and interlocking, and suction'). Sources describe the swollen tip as club-like in flight and cup-like on impact; 'club-shaped' is acceptable. Optional: 'sticky tip' alone avoids the shape debate."
+    }
+   ]
+  },
+  "739172309c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Northern flicker is a woodpecker whose sticky tongue reaches about 5 cm (two inches) past the bill tip into anthills",
+     "result": "ok",
+     "source": "https://abcbirds.org/blog21/woodpecker-tongues/",
+     "note": "ABC: the flicker's tongue can extend 'two inches past the tip of this bird's bill' (5.1 cm), reaches 'deep into anthills to capture and retrieve ants', and is 'sticky and relatively smooth'."
+    },
+    {
+     "claim": "Key: the retracted tongue is kept round the back of its skull",
+     "result": "ok",
+     "source": "https://abcbirds.org/blog21/woodpecker-tongues/",
+     "note": "ABC: the hyoid's two arms 'wrap completely around the woodpecker's skull, passing over the top of it and around the back'; the tongue is 'so long that it needs to be coiled around the back of its owner's skull'. Strictly it is the tongue's bony support (the hyoid horns, in their muscle sheaths) that slides round the skull; 'the tongue' for the whole apparatus is the usual popular wording and true at grade level. In flickers (Colaptes) the horns run on over the top toward the right nostril (Coues 1884 plate, Laura Erickson), which does not unsettle 'round the back of its skull'."
+    },
+    {
+     "claim": "Wrong: down in its neck, coiled up; in a pouch under its bill; rolled up tight in its mouth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Woodpecker",
+     "note": "The hyoid 'reinforces the skull by wrapping around it'; no source has it coiled in the neck, in a pouch, or rolled in the mouth."
+    },
+    {
+     "claim": "Context: a slender bony support wraps over the top of the skull and round the back; the tongue slides back along it",
+     "result": "ok",
+     "source": "https://abcbirds.org/blog21/woodpecker-tongues/",
+     "note": "ABC: when the muscles relax, the tongue retracts 'along the length of the hyoid'. Matches the source; anatomically the hyoid horns themselves slide in their sheaths, a detail beyond grade 6."
+    },
+    {
+     "claim": "Context: other woodpeckers have barbed tips that hook grubs out of their tunnels",
+     "result": "ok",
+     "source": "https://abcbirds.org/blog21/woodpecker-tongues/",
+     "note": "ABC: the pileated woodpecker's tongue has 'barbed tips for extracting prey from bark crevices'; Grokipedia: tip 'features backward-facing barbs'. Wood-boring larvae (grubs) are the classic prey."
+    }
+   ]
+  },
+  "e3c2b920e2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a humpback lunges into krill with its mouth open; its pleated throat balloons with tonnes of seawater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Humpback_whale",
+     "note": "Grokipedia: humpbacks 'primarily utilize lunge-feeding'; the ventral throat pleats inflate into a pouch. A tag study (PMC7449129) puts a 30-tonne humpback's gulp at about 21 cubic metres, about 21 tonnes, so 'tonnes' holds."
+    },
+    {
+     "claim": "Key: the water is pushed out through the baleen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baleen",
+     "note": "Grokipedia: whales 'expel the water via muscular tongue action while retaining food on the baleen fringes'. NHM: whales 'contract their throat pleats and use their tongue to push the water out through their baleen plates'."
+    },
+    {
+     "claim": "Wrong: swallowed with the krill; blown out the blowhole; drained through gills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blowhole_(anatomy)",
+     "note": "The water is filtered out, not swallowed; the blowhole is the nostril; whales lack gills."
+    },
+    {
+     "claim": "Context: the whale closes its mouth and its huge tongue pushes the water out between hundreds of baleen plates hanging from its upper jaw",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/baleen-whales-filter-feeding-explained.html",
+     "note": "Plates hang from the upper palate, 270 to 400 a side (Grokipedia Humpback whale). For rorquals the throat pouch also squeezes back (elastic recoil and muscle; NHM: 'contract their throat pleats and use their tongue'). Optional fix for completeness: 'its throat squeezes back and its huge tongue pushes the water out'. Not an error."
+    },
+    {
+     "claim": "Context: plates made of keratin, like fingernails; bristly inner edges trap the krill",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baleen",
+     "note": "'Baleen plates consist primarily of alpha-keratin'; NHM: 'the same protein substance that our nails and hair are composed of'. Keratin is named in context only (keyed at T1 body-coverings)."
+    },
+    {
+     "claim": "Context: a whale has no gills; its blowhole is its nose, for breathing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blowhole_(anatomy)",
+     "note": "Whales 'lack gills and must periodically return to the surface for air'; the blowhole is the nostril."
+    }
+   ]
+  },
+  "30ade6bede": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: a sandpiper runs behind each wave probing wet sand for buried worms and tiny shellfish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sandpiper",
+     "note": "Wave-chasing is the sanderling (Calidris alba), a sandpiper; sandpipers probe for worms, small crustaceans and molluscs."
+    },
+    {
+     "claim": "Key: it feels them with the tip of its bill",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689215",
+     "note": "Piersma et al. 1998: red knots (Calidris) detect buried prey through Herbst corpuscles in the bill tip ('remote touch'); later reviews extend remote touch to all Calidris, the sanderling included. Grokipedia: Herbst corpuscles in the bill tip enable 'tactile detection of buried prey'."
+    },
+    {
+     "claim": "Wrong: hears them wriggling; smells them; feels their warmth",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689215",
+     "note": "Piersma et al. 1998: red knots found buried stones as well as shellfish, which 'virtually excludes' detection by vision, acoustics, smell, taste, vibrational signals from prey, temperature gradients and electromagnetic fields."
+    },
+    {
+     "claim": "Context: touch sensors in the bill tip pick up the movements of animals buried in the sand",
+     "result": "uncertain",
+     "source": "https://utmsi.utexas.edu/science-and-the-sea/print-article/sand-detectives/",
+     "note": "Only half right. Grokipedia says the bill-tip organ detects 'substrate vibrations from moving prey', but the best-studied case (red knots, Piersma 1998) works by pressure, not movement: repeated probing builds up water pressure in the wet sand, and a hard object nearby, even a still shellfish or a stone, disturbs it. The stem names shellfish, which mostly lie still. Fix: 'The tip of a sandpiper's bill is packed with tiny touch sensors. As it probes, they feel buried animals, and even a still shellfish a little way off, through the push of the water in the wet sand.' Or simply 'that feel buried animals the bird cannot see'."
+    },
+    {
+     "claim": "Context: worms and shellfish are cold-blooded and give off no warmth to feel",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689215",
+     "note": "Piersma's experiment rules out temperature gradients. Optional: 'are no warmer than the sand around them' is more exact than 'give off no warmth' (they make a little body heat)."
+    },
+    {
+     "claim": "Context: a longer bill reaches prey buried deeper",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sandpiper",
+     "note": "'longer bills enable access to deeper-buried invertebrates in sediments'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten ok, one uncertain (30ade6bede: the context says the bill-tip sensors pick up prey 'movements'; the studied mechanism, remote touch, senses pressure and finds still shellfish and even stones). Overlap for the lead: units.json's lane_note says 'no finches', and the red crossbill (in the unit's scope) is a finch (Fringillidae). The question never calls it a finch and keys cone-levering, not seed-cracking, so it stays clear of science's finch and seed-beak keys; the lead may want to confirm. facts.md F19 (from Grokipedia) gives a humpback's throat pouch 'up to about 100 cubic metres'; a tag study (PMC7449129) estimates about 21 cubic metres for a 30-tonne humpback, so a card should not use 100. No question keys it. Optional polish, not errors: 34425eda65 context 'never up and down' could be 'not up and down'; e3c2b920e2 context could add that the throat pouch squeezes back along with the tongue; 4f78647df8 'club-shaped' tip is fine but 'sticky tip' alone avoids the cup-or-club question."
+}

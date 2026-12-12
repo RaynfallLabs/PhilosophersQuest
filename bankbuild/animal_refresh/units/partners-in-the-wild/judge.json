@@ -1,0 +1,104 @@
+{
+ "unit": "partners-in-the-wild",
+ "questions": {
+  "5b95b798af": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8e35ddde9a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'and their stings do not stop it' tells the reader something else must stop the butterflyfish, and the clownfish are the only actors left; with 'a group of grown clownfish' living there, chasing it off is the logical reply, while 'Leave to find a new anemone' and 'Stay still and let it feed' are weak.",
+     "fix": "Stem: 'A raccoon butterflyfish, one of the few fish that eat sea anemones, swims up to an anemone where a group of grown clownfish live. What do the clownfish do?' Choices: 'Dart out and chase it away', 'Hide deep among the tentacles' (what they do when a fish that hunts them comes), 'Swim off to lead it away', 'Stay still and let it feed'."
+    }
+   ]
+  },
+  "0f747e7afd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "With 'cleaner' in the stem, 'Sand caught in its gills' (not food) and 'Eggs it keeps in its mouth' (groupers do not brood eggs in their mouths, and eating them is not cleaning) are weak, leaving parasites against algae.",
+     "fix": "Replace 'Sand caught in its gills' with the real mix-up in the fact sheet (M3): 'Scraps of food caught in its teeth'."
+    }
+   ]
+  },
+  "8cd3392a74": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a1df1067a3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Gate WARN, length parity 15.6%: 'Pull thorns out of its feet' is the short one.",
+     "fix": "'Pull thorns from between its toes'."
+    }
+   ]
+  },
+  "f9fdacc7f6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only food among the choices (wax, silk and scent are building or signalling stuff), every kid knows ants come for sweet things, and 'sweet' in the key seals it.",
+     "fix": "Make all four things an ant might take from an aphid: 'Sweet honeydew from their rear ends', 'Milk from two little tubes on their backs' (the old textbook error: an aphid's back tubes give off a defensive fluid, not honeydew), 'Nectar they carried from flowers', 'Wax to build their nest'."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "Context says 'ladybirds'; the T1 unit says 'ladybug', and US 6th graders say ladybug.",
+     "fix": "'ladybugs'."
+    }
+   ]
+  },
+  "29e150f2b8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7992e6e1c6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Leeches' is dead (the stem gives the remora a head, a ride through the sea and scraps it 'snaps up'), and 'snaps up' implies jaws, which undercuts 'Jawless fish'; the real contest is bony fish against sharks and rays.",
+     "fix": "See the wonder fix; if the group question is kept, write 'picks up the scraps' and replace 'Leeches' with a live group."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "A bare group label where the unit's most memorable named part was there to ask: the sucker is the remora's first back fin, changed into a disc (F20).",
+     "fix": "Re-key (strand bodies): 'A remora rides through the sea stuck to a shark's belly, held on by an oval sucker on top of its head. What part of its body did that sucker grow from?' Choices: 'Its first back fin', 'Its front pair of fins', 'Its lower lip', 'Its gill covers'. Name the bony fish in the context."
+    }
+   ]
+  },
+  "8a04ca8265": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'snapping at the grass by the cow's feet' shows the bird feeding at the hooves: it rules out the shadow and hawk choices and points at the key, leaving only 'seeds' to compete, which 'a small white heron' (a hunter) weakens.",
+     "fix": "Stem: 'A cattle egret, a small white heron, stalks through a pasture, keeping close beside a grazing cow wherever it goes. Why does it stay so close?' Keep the four choices."
+    }
+   ]
+  },
+  "5975fc0550": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "27658384a9": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Eleven questions covering every pair in the scope (clownfish and anemone twice, on different facts; cleaner wrasse; cleaner shrimp; oxpecker; ants and aphids; honeyguide; remora; cattle egret; goby and pistol shrimp; hermit crab and anemones). The labels mutualism and commensalism are never keyed and no science pair is touched; no repeat of another unit (T5 testing-animal-minds names the wrasse's cleaning in a stem only; T1 who-eats-whom keys ladybugs eating aphids, here honeydew; T4 animal-physics keeps the pistol shrimp's snap). If the remora question is re-keyed to its fin, the unit has no kinds question; strands follow the scope, but the lead may want one kinds slot back. Five questions need revising, all for tells or weak choices: butterflyfish, cleaner wrasse, ants and aphids, remora, cattle egret."
+}

@@ -1,0 +1,392 @@
+{
+ "unit": "parasites-and-hosts",
+ "questions": {
+  "78024b13da": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a flea's body is flat from side to side (laterally compressed), letting it slip between hairs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flea",
+     "note": "Grokipedia: 'a laterally compressed body that facilitates navigation through the dense fur or feathers of hosts'; Wikipedia: 'Their bodies are laterally compressed, permitting easy movement through the hairs' (https://en.wikipedia.org/wiki/Flea)."
+    },
+    {
+     "claim": "Wrong: flat from top to bottom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Head_louse",
+     "note": "That is the louse's shape (dorsoventrally flattened), not the flea's."
+    },
+    {
+     "claim": "Wrong: round like a bead; long and thin like a worm",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flea",
+     "note": "Neither describes an adult flea."
+    },
+    {
+     "claim": "Context: backward-pointing spines catch in the fur against grooming",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flea",
+     "note": "Grokipedia: 'backward-pointing spines and bristles, which direct forward motion through host hair while impeding backward slippage'; combs give grip 'during movement or grooming attempts by the host'."
+    },
+    {
+     "claim": "Context: a head louse is flattened from top to bottom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Head_louse",
+     "note": "'dorsoventrally flattened'."
+    },
+    {
+     "claim": "Stem: cat flea lives in a cat's fur",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flea",
+     "note": "Cat flea 'primarily targets cats ... and dogs'."
+    }
+   ]
+  },
+  "1654311eaa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a female head louse glues her eggs (nits) to hairs close to the scalp",
+     "result": "ok",
+     "source": "https://www.cdc.gov/dpdx/pediculosis/index.html",
+     "note": "CDC DPDx: 'Nits are laid by the adult female and are cemented at the base of the hair shaft nearest the scalp'; 'Viable eggs are usually located within 6 mm of the scalp.'"
+    },
+    {
+     "claim": "Wrong: glued to the tips of the hairs",
+     "result": "ok",
+     "source": "https://www.cdc.gov/lice/about/head-lice.html",
+     "note": "Nits more than 1/4 inch out 'are almost always hatched or dead' (carried out by growth), not laid there."
+    },
+    {
+     "claim": "Wrong: tucked under the skin of the scalp; dropped into the pillow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Head_louse",
+     "note": "Eggs are cemented to hair shafts; lice do not burrow or lay off the host."
+    },
+    {
+     "claim": "Stem: hooked claws grip hairs; feeds on blood several times a day",
+     "result": "ok",
+     "source": "https://www.cdc.gov/dpdx/pediculosis/index.html",
+     "note": "DPDx: '6 legs (each with claws)'; adults 'need to feed on blood several times daily'. Grokipedia: 'feeds on blood several times a day'."
+    },
+    {
+     "claim": "Context: within about 6 mm of the scalp, where warmth helps the egg hatch; farther-out nits are old ones carried out as hair grows",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Head_louse",
+     "note": "Grokipedia: eggs need 'the warmth and humidity of the human scalp'; CDC: within 1/4 inch (6 mm); farther ones almost always hatched or dead."
+    },
+    {
+     "claim": "Context: flea eggs drop off into bedding",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flea",
+     "note": "Eggs laid 'typically in the host's bedding or surrounding areas, where they soon dislodge and fall'; Wikipedia: eggs 'can easily fall off onto the ground'."
+    },
+    {
+     "claim": "Context: head lice cannot hop or fly; crawl from head to head when hair touches",
+     "result": "ok",
+     "source": "https://www.cdc.gov/lice/about/head-lice.html",
+     "note": "'Head lice move by crawling; they cannot hop or fly.'"
+    }
+   ]
+  },
+  "93a9c3ac1b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the leech's saliva stops the blood clotting",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hirudo_medicinalis",
+     "note": "Grokipedia: 'injects saliva containing the anticoagulant hirudin to prevent blood clotting'; Wikipedia agrees (hirudin among anticoagulants)."
+    },
+    {
+     "claim": "Wrong: jaws keep the cut stretched open; pond water thins the blood; drinks too fast for a clot",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hirudo_medicinalis",
+     "note": "None is the mechanism; the anticoagulant saliva is."
+    },
+    {
+     "claim": "Stem: a medicinal leech feeds on a horse in a pond",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hirudo_medicinalis",
+     "note": "Wikipedia: 'horses - medicinal leeches' preferred host species'."
+    },
+    {
+     "claim": "Context: Y-shaped bite made by three saw-edged jaws",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hirudo_medicinalis",
+     "note": "'three jaws (tripartite) that resemble saws'; mark 'an inverted Y inside of a circle'. Grokipedia: 'Y-shaped incision'."
+    },
+    {
+     "claim": "Context: a big leech can drink up to ten times its weight and go up to a year before its next meal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hirudo_medicinalis",
+     "note": "'Large adults can consume up to ten times their body weight in a single meal'; 'can live for up to a year between feedings'. Grokipedia gives up to 10 times."
+    }
+   ]
+  },
+  "4a513b129a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the malaria parasites enter the new person in the saliva she pumps into the bite",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malaria",
+     "note": "'The mosquito bite introduces the parasites from the mosquito's saliva into the blood.' Grokipedia Plasmodium: sporozoites invade the salivary glands and are injected during the next bite."
+    },
+    {
+     "claim": "Stem: Anopheles female picks up parasites from a person with malaria; about two weeks of multiplying inside her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plasmodium",
+     "note": "Oocyst produces 'thousands of sporozoites' over about 10-18 days (P. falciparum typically 12-15 days), then 1-2 days to reach the salivary glands. CDC: Anopheles that bite a person with malaria 'can become infectious' (https://www.cdc.gov/malaria/about/index.html)."
+    },
+    {
+     "claim": "Wrong: on the hairs of her legs; in droppings; in old blood on her mouthparts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plasmodium",
+     "note": "Malaria is passed only by sporozoites from the salivary glands, not mechanically or in faeces."
+    },
+    {
+     "claim": "Context: each malaria parasite is a single cell; travels to her saliva glands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malaria",
+     "note": "'Malaria is caused by single-celled parasites of the genus Plasmodium'; Grokipedia: 'unicellular protozoan parasites'."
+    },
+    {
+     "claim": "Context: a house fly carries germs on its legs; a kissing bug spreads another disease in its droppings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Housefly",
+     "note": "Housefly: passive transfer of pathogens 'on their legs, bodies'. Kissing bug: Chagas parasite passed in faeces rubbed into the bite (https://www.cdc.gov/parasites/chagas/disease.html)."
+    }
+   ]
+  },
+  "e8da5fbcdf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the cuckoo chick heaves the host eggs out of the nest on its back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_cuckoo",
+     "note": "'The chick will roll the other eggs out of the nest by pushing them with its back over the edge.' Stanford Birds: 'using a scoop-like depression on its back, instinctively shoves over the edge of the nest any solid object' (https://web.stanford.edu/group/stanfordbirds/text/essays/Brood_Parasitism.html). Grokipedia describes the push without naming the back but agrees on the act."
+    },
+    {
+     "claim": "Stem: the cuckoo hatches before the host eggs; within a few days it is alone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_cuckoo",
+     "note": "Incubation 11-13 days; Wikipedia: the female holds her egg an extra 24 hours so the chick hatches first. Grokipedia: eviction 'typically 24-48 hours' after hatching."
+    },
+    {
+     "claim": "Wrong: the chick cracked them and ate them; the warblers pushed them out; the wind rolled them out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_cuckoo",
+     "note": "The chick ejects them; none of these is reported. (The adult female cuckoo removes or may eat host eggs, but the stem asks about the chick's few days after hatching.)"
+    },
+    {
+     "claim": "Context: a hollow in its back; hosts go on feeding it after it outgrows them",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Brood_Parasitism.html",
+     "note": "'scoop-like depression on its back'; 'the cuckoo chick often grows much larger than the host adults long before it can care for itself'."
+    }
+   ]
+  },
+  "405a571c31": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: its begging sounds like a whole brood of hungry chicks, so the hosts feed it at a brood's rate",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031",
+     "note": "Davies, Kilner and Noble 1998: the chick's rapid call 'sounds remarkably like a whole brood of host chicks'; with playback of cuckoo calls 'the hosts increased their provisioning rate to that for a cuckoo chick'. Grokipedia and Wikipedia agree."
+    },
+    {
+     "claim": "Stem: grows to three times the size of the warblers feeding it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_cuckoo",
+     "note": "'At 14 days old, the common cuckoo chick is about three times the size of an adult Eurasian reed warbler.'"
+    },
+    {
+     "claim": "Wrong: its mother slips back in to help feed it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_cuckoo",
+     "note": "The female forgoes 'nest-building and parental care entirely'."
+    },
+    {
+     "claim": "Wrong: its feathers are coloured like a warbler chick's; it sings the adult warblers' song",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_cuckoo",
+     "note": "No plumage or song mimicry is reported for the common cuckoo chick; it 'presents a visual stimulus of just one gape' and relies on its call."
+    },
+    {
+     "claim": "Context: fed as fast as a full nest of warbler young; real mother never comes back",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031",
+     "note": "'the single cuckoo chick can command the same provisioning rate as a whole brood of host young'."
+    }
+   ]
+  },
+  "5848d9e51a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the white capsules on a hornworm are cocoons of wasps that grew inside it",
+     "result": "ok",
+     "source": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms",
+     "note": "UMN: Cotesia larvae 'feed on the inside of the hornworm'; 'The cocoons look like white rice protruding from the hornworm's body.'"
+    },
+    {
+     "claim": "Wrong: eggs the caterpillar laid; eggs a moth laid on its skin; a fungus",
+     "result": "ok",
+     "source": "https://extension.msstate.edu/newsletters/bugs-eye-view/2020/cotesia-congregata-vol-6-no-25",
+     "note": "MSU: 'The usual assumption is that these must be eggs of some kind' - they are white silken wasp cocoons. A caterpillar is a larva and lays no eggs."
+    },
+    {
+     "claim": "Context: wasp 2-3 mm long; dozens of eggs inside; larvae feed on body fluids, chew out, spin cocoons",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cotesia_congregata",
+     "note": "Adults '2-3 mm in body length'; about 65 eggs (5-162) per host; larvae feed on hemolymph; 'clustered white silk cocoons'. MSU: larvae emerge by 'chewing their way out of the body'."
+    },
+    {
+     "claim": "Context: gardeners are told to leave such a hornworm alone, because the new wasps kill it",
+     "result": "ok",
+     "source": "https://extension.umn.edu/yard-and-garden-insects/tomato-hornworms",
+     "note": "UMN: 'leave the hornworms in the garden to allow the adult wasps to emerge'; 'These wasps kill the hornworms'; 'Then the wasps look for other hornworms to parasitize.' Grokipedia: the host dies within 1-2 days. Optional clarity: '...because it will die anyway and the new wasps go on to attack other hornworms.'"
+    }
+   ]
+  },
+  "d73f5433f8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a sea lamprey feeds on the fish's blood and body fluids",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_lamprey",
+     "note": "Adults 'feed on the blood and body fluids of large fish species'; GLFC: 'feed on the fish's body fluids' (https://www.glfc.org/sea-lamprey.php)."
+    },
+    {
+     "claim": "Stem: on a lake trout in Lake Superior; may hang on for days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_lamprey",
+     "note": "Attachments 'typically last 1-13 days'; hosts 'lake trout, whitefish, and salmonids'; in Lake Superior since 1938-39 (GLFC 1938, Grokipedia 1939)."
+    },
+    {
+     "claim": "Wrong: scraps of the trout's meals; lice on its skin; algae on its scales",
+     "result": "ok",
+     "source": "https://www.glfc.org/sea-lamprey.php",
+     "note": "None is a lamprey's food; scraps and skin parasites are the remora's (and the remora is not the subject)."
+    },
+    {
+     "claim": "Context: rings of teeth grip; rasping tongue wears through the skin; saliva stops clotting",
+     "result": "ok",
+     "source": "https://www.glfc.org/sea-lamprey.php",
+     "note": "GLFC: 'dig their teeth into flesh for grip'; 'rasp through the fish's scales and skin with their sharp tongue'; 'secreting an enzyme that prevents blood from clotting'. Grokipedia: teeth 'in 11 to 12 concentric rows'."
+    },
+    {
+     "claim": "Context: one lamprey can kill about 18 kg (40 lb) of fish",
+     "result": "ok",
+     "source": "https://www.glfc.org/sea-lamprey.php",
+     "note": "GLFC: 'capable of killing up to 40 pounds'; 40 lb = 18 kg. Sources give it as a maximum: better wording 'can kill up to about 18 kilograms (40 pounds)'."
+    },
+    {
+     "claim": "Context: a remora rides on big fish and lives on scraps and the pests on its host's skin, not blood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Remora",
+     "note": "Feeds on 'particulate matter from the host's meals' (and possibly host faeces); removes ectoparasites and loose skin; no blood feeding."
+    }
+   ]
+  },
+  "ef1e49859d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the vampire bat laps up the blood with its tongue",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "Grokipedia: 'laps up with grooved movements of its tongue at rates of approximately 4 laps per second'; ADW: 'makes a 3mm incision in the skin and laps up the blood' (https://animaldiversity.org/accounts/Desmodus_rotundus/); Wikipedia agrees."
+    },
+    {
+     "claim": "Stem: lands on the ground beside a sleeping animal, creeps up on all fours, picks a spot on the leg",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Desmodus_rotundus/",
+     "note": "ADW: 'lands nearby and walks or hops up to the unsuspecting victim'. Legs are among the cattle body parts most often bitten (Mexican field study, anales.ib.unam.mx; Wikipedia names rump, flank, neck)."
+    },
+    {
+     "claim": "Wrong: sucks through hollow fangs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_vampire_bat",
+     "note": "It cuts with its incisors and laps; fangs are not hollow."
+    },
+    {
+     "claim": "Wrong: it bites out a small plug of flesh",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Common_vampire_bat",
+     "note": "Partly true: Wikipedia says the bat 'pierces the animal's skin with its teeth, biting away a small flap', and National Geographic calls the wound 'crater-shaped' (https://www.nationalgeographic.com/science/article/draculas-children). It does not FEED on the flesh, but a reader of those sources could defend this choice, and the next question keys the cookiecutter's plug. Fix: replace with a cleanly false choice, e.g. 'It stabs a vein with a long, sharp tongue' or 'It chews and swallows bits of the cow's flesh'."
+    },
+    {
+     "claim": "Wrong: it sips through a hollow, straw-like tongue",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_vampire_bat",
+     "note": "The tongue is not hollow; it 'has lateral grooves'. Watch: National Geographic describes the grooves as 'two straw-shaped ducts that take up the blood' and some popular sources say blood rises in them by capillary action, so this choice is near the line; 'hollow' keeps it false."
+    },
+    {
+     "claim": "Context: a shallow cut a few millimetres deep with its front teeth; grooved tongue, about four laps a second; does not suck; fangs not hollow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "Incision 3-5 mm (Grokipedia), 3 mm (ADW); 'approximately 4 laps per second'. PBS: vampire bats do not suck blood."
+    },
+    {
+     "claim": "Context: today it feeds mostly on cattle, horses and pigs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_vampire_bat",
+     "note": "Feeds mainly on 'livestock (cattle, horses, pigs)', cattle most often; ADW: 'feed preferentially on livestock because of their abundance'."
+    }
+   ]
+  },
+  "7712353441": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the cookiecutter shark twists its whole body around to cut the plug free",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
+     "note": "'the shark twists and rotates its body to complete a circular cut'; Grokipedia: 'rotates its body to excise circular plugs of flesh'."
+    },
+    {
+     "claim": "Stem: about half a metre long; sucking lips; razor-sharp lower teeth; tuna as prey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cookiecutter_shark",
+     "note": "42-56 cm; 'suctorial lips'; Wikipedia: 'narrow upper teeth as anchors while its razor sharp lower teeth slice into the prey'; preys on animals larger than itself 'such as tuna'."
+    },
+    {
+     "claim": "Wrong: it saws back and forth with its jaws",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
+     "note": "Defensible as also right: Wikipedia says the lower teeth's cutting action 'may also be assisted by back-and-forth vibrations of the jaw, a mechanism akin to that of an electric carving knife'. Fix: replace with a cleanly false choice, e.g. 'It nibbles round the edge, bite after bite' or 'It pulls the flesh loose with suction'."
+    },
+    {
+     "claim": "Wrong: it shakes its head from side to side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
+     "note": "No source describes head-shaking; the cut is made by body rotation."
+    },
+    {
+     "claim": "Wrong: it rasps with a rough, toothed tongue",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_lamprey",
+     "note": "That is the lamprey's tool; the cookiecutter's tongue (basihyal) is retracted only to make suction for attachment (Wikipedia)."
+    },
+    {
+     "claim": "Context: a round plug about 5 cm across",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
+     "note": "Crater wound averaging 5 cm across and 7 cm deep; Grokipedia 'approximately 5 cm in diameter'."
+    },
+    {
+     "claim": "Context: whales, dolphins, seals, tuna and even great white sharks swim on with its scars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cookiecutter_shark",
+     "note": "Bites on more than 100 species incl. cetaceans, pinnipeds, tuna, and a white shark off Guadalupe Island; bites 'without typically killing the host'. Wikipedia lists 'larger sharks such as the great white shark'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error, 1 uncertain. Both problems are wrong choices defensible from Wikipedia: the cookiecutter's 'saws back and forth with its jaws' (Wikipedia: cutting 'may also be assisted by back-and-forth vibrations of the jaw') and the vampire bat's 'bites out a small plug of flesh' (Wikipedia: 'biting away a small flap'). Minor wording: the lamprey's 40 lb is a maximum ('up to'); the hornworm context could add that the wasps go on to attack other hornworms. Number that can change: none keyed. Overlap: nothing keyed here touches the lead's off-limits science facts (tick, tapeworm, label)."
+}
