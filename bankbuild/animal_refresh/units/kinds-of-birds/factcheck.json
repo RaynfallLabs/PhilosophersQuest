@@ -1,0 +1,441 @@
+{
+ "unit": "kinds-of-birds",
+ "questions": {
+  "14479b699a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Roughly 11,000 living bird species in more than 40 orders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bird",
+     "note": "Grokipedia: about 10,980 species in 44 orders (intro); about 11,131 species and 46 orders in the 2025 AviList. 'Roughly 11,000' and 'more than 40' survive either count."
+    },
+    {
+     "claim": "One order (Passeriformes) holds nearly six in ten species",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Passerine",
+     "note": "'approximately 6,595 species that account for nearly 60% of all extant bird species'; Wikipedia 'some 6,500 identified species', '60% of birds'."
+    },
+    {
+     "claim": "Key: robins, sparrows and crows are passerines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Passerine",
+     "note": "Corvidae among the oscines; sparrows named by Grokipedia as passerines; thrushes (the robin's family) are oscines."
+    },
+    {
+     "claim": "Wrong: ducks, geese and swans (Anseriformes, about 178 species)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anseriformes",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: hawks, eagles and vultures (Accipitriformes and New World vultures, a few hundred species)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bird_of_prey",
+     "note": "Far below 60 percent."
+    },
+    {
+     "claim": "Wrong: gulls, terns and puffins (Charadriiformes, about 390 species)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charadriiformes",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 6,500 kinds; three toes forward, one long toe back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Passerine",
+     "note": "'three pointing forward and one back'; hind toe long and level with the front toes."
+    },
+    {
+     "claim": "Context: most are songbirds, crows and ravens included, though a crow does not sound like a song",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Passerine",
+     "note": "Oscines 5,158 species vs suboscines 1,356; some oscines 'such as the crows, do not sound musical to human beings'."
+    },
+    {
+     "claim": "Context: ducks, geese and swans number fewer than 200 kinds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anseriformes",
+     "note": "Anatidae about 174 species; the whole order about 178-180."
+    }
+   ]
+  },
+  "0c79dccd4c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Secretarybird about 1.3 m tall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Secretarybird",
+     "note": "Wikipedia 'about 1.3 m'; Grokipedia average 1.3 m (1.1-1.5)."
+    },
+    {
+     "claim": "Long, bare legs",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/",
+     "note": "ADW: 'the bare, pinkish legs are very long', upper leg in black plumage. The thighs are feathered; 'bare legs' is a fair grade-level simplification of the bare lower legs."
+    },
+    {
+     "claim": "Walks 20 to 30 km a day hunting on foot",
+     "result": "ok",
+     "source": "https://peregrinefund.org/explore-raptors-species/secretary-bird/secretarybird",
+     "note": "Peregrine Fund, ADW and Grokipedia all give 20-30 km a day."
+    },
+    {
+     "claim": "Stamps snakes with fast, hard kicks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Secretarybird",
+     "note": "'stomping their prey until it is killed or immobilised'; ADW 'snakes, are stamped to death'."
+    },
+    {
+     "claim": "Short beak hooked at the tip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Secretarybird",
+     "note": "'a short, hooked bill adapted for tearing prey'; Peregrine Fund 'strong curved beak'."
+    },
+    {
+     "claim": "Key: a bird of prey (order Accipitriformes, family Sagittariidae)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Secretarybird",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: cranes, storks, flightless runners",
+     "result": "ok",
+     "source": "https://peregrinefund.org/explore-raptors-species/secretary-bird/secretarybird",
+     "note": "It flies and soars; it only looks stork-like in flight. None defensible."
+    },
+    {
+     "claim": "Context: longest legs of any bird of prey",
+     "result": "ok",
+     "source": "https://peregrinefund.org/explore-raptors-species/secretary-bird/secretarybird",
+     "note": "'Secretarybirds have the longest legs of any bird of prey'; 'the tallest raptor in the world'."
+    },
+    {
+     "claim": "Context: flies well when it chooses",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Sagittarius_serpentarius/",
+     "note": "ADW: 'When they do fly, they fly well and often at great heights'. Wikipedia adds that its flapping is laborious and it mostly soars on thermals; the line stands."
+    },
+    {
+     "claim": "Context: toes short and blunt, no gripping with talons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Secretarybird",
+     "note": "Toes short and stout, about 20% of an eagle's, it cannot grasp with its feet; ADW 'stubby toes with blunt claws'."
+    },
+    {
+     "claim": "Context: kicks strike in about a hundredth of a second",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Secretarybird",
+     "note": "Foot contact 'only 10-15 milliseconds' in the force-plate test."
+    }
+   ]
+  },
+  "2ee15f52f0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tawny frogmouth roosts by day in Australian forest, mottled grey feathers matching bark",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tawny_frogmouth",
+     "note": "Mottled grey plumage resembling bark; roosts motionless like a broken branch; woodlands and forests of Australia and Tasmania."
+    },
+    {
+     "claim": "Night diet: moths, beetles, spiders, now and then a frog or mouse; pounces from a perch and seizes prey in its wide mouth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tawny_frogmouth",
+     "note": "'feed mainly by pouncing from a tree or other elevated perch', prey seized with the beak; moths, beetles, spiders, frogs and mice named."
+    },
+    {
+     "claim": "Key: nightjars are close kin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tawny_frogmouth",
+     "note": "'their closest relatives are the oilbirds, potoos, owlet-nightjars, and true nightjars'; Grokipedia 'closely related to nightjars'; all in Strisores."
+    },
+    {
+     "claim": "Wrong: owls, kingfishers, hawks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strisores",
+     "note": "Owls, kingfishers and hawks all sit in Telluraves, which excludes the Strisores; none is closer than the nightjars."
+    },
+    {
+     "claim": "Context: feet weak, no talons; catches prey in its gape like nightjars and potoos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tawny_frogmouth",
+     "note": "Short, weak legs; 'no powerful talons'; nightjars have a wide gape and weak feet (Grokipedia Nightjar); potoos catch insects in their big gape."
+    },
+    {
+     "claim": "Context: owls grip prey with strong taloned feet and are not close relatives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tawny_frogmouth",
+     "note": "Owls have 'strong legs and powerful talons'; frogmouths related to owls only distantly."
+    },
+    {
+     "claim": "Context: DNA showed the nightjars, once thought owls' kin, are not",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nightjar",
+     "note": "Earlier morphology suggested 'close relations to owls'; molecular data place owls in Telluraves, excluding the Caprimulgiformes."
+    }
+   ]
+  },
+  "6bcfb3ab4b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Shoebill stands still for long spells in papyrus swamps, waiting for lungfish to surface",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shoebill",
+     "note": "Freshwater swamps of central and eastern Africa, especially papyrus and reed beds; ambush predator still for long periods; lungfish among main prey. National Geographic: 'can stay motionless for hours' as lungfish come up for air."
+    },
+    {
+     "claim": "Central Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shoebill",
+     "note": "'central tropical African freshwater swamps', South Sudan to northern Zambia; Grokipedia 'central and eastern Africa'."
+    },
+    {
+     "claim": "Up to 1.5 m tall; huge broad bill, sharp-edged, hooked at the tip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shoebill",
+     "note": "1.1 to 1.5 m (Wikipedia: 110-140 cm, some to 152 cm); bill up to 24 cm with sharp edges and a hooked tip ('ending in a sharp nail')."
+    },
+    {
+     "claim": "Key: DNA shows pelicans to be close kin (order Pelecaniformes)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shoebill",
+     "note": "'genetic evidence has now placed it along with pelicans, herons, and its closest relative, the hamerkop'. Hamerkop is not a choice, so the key holds."
+    },
+    {
+     "claim": "Wrong: storks, cranes, eagles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pelecaniformes",
+     "note": "Storks are Ciconiiformes, outside the pelican order; cranes (Gruiformes) and eagles (Accipitriformes) are further away."
+    },
+    {
+     "claim": "Context: long classed with storks; still called the whale-headed stork; storks an order of their own",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shoebill",
+     "note": "Early observers grouped it with storks; 'whale-headed stork'."
+    }
+   ]
+  },
+  "7ccce9cc46": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Kea live high in the Southern Alps of New Zealand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kea",
+     "note": "Forested and alpine regions of the South Island, core populations on the Southern Alps; foraging up to 2,400 m."
+    },
+    {
+     "claim": "In winter they hack through the snow with their beaks to reach the plants beneath",
+     "result": "uncertain",
+     "source": "https://www.nwf.org/Home/Magazines/National-Wildlife/2008/Changing-Places",
+     "note": "Only one popular source (National Wildlife magazine, 2008: beaks 'like ice axes' to reach meadows 'lying dormant beneath the snow'). Grokipedia says kea descend below the tree line in winter to reduce snow exposure; Wikipedia, NZ Birds Online, DOC and the Greer et al. 2015 diet study (NZ J Ecol 39(2), leaves in winter) say nothing of digging through snow. Fix: drop the clause, e.g. 'Kea live high in the mountains of New Zealand's South Island, often above the tree line, where snow lies all winter.'"
+    },
+    {
+     "claim": "Upper beak long and curved, hooking far over the lower one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kea",
+     "note": "'a long, narrow, curved upper beak'; Grokipedia 'curved ... upper mandible overhanging a shorter lower one'."
+    },
+    {
+     "claim": "Feet with two toes forward and two back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Parrot",
+     "note": "'Parrots have strong zygodactyl feet (two toes facing forward and two back)'."
+    },
+    {
+     "claim": "Key: parrots (Psittaciformes, family Strigopidae)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kea",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: birds of prey, woodpeckers, perching birds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Woodpecker",
+     "note": "Woodpeckers are zygodactyl but with a straight, chisel-shaped bill; perching birds have three toes forward; the kea is not a raptor. Minor: owls and the osprey can turn one outer toe back, but none has a fixed two-and-two foot and the kea is plainly a parrot."
+    },
+    {
+     "claim": "Context: a hooked beak above two-forward-two-back feet marks a parrot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Parrot",
+     "note": "'strong, curved, hooked bill'; 'zygodactyl feet with two toes directed forward and two backward'. A fair field rule at grade level."
+    },
+    {
+     "claim": "Context: the kea is the only parrot at home in alpine snow; most parrots live in warm forests",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Parrot",
+     "note": "'The only parrot to inhabit alpine climates is the kea'; Grokipedia Kea 'the only parrot adapted to thrive in true alpine conditions worldwide'. Wikipedia's Kea page hedges ('one of the few parrot species ... above the tree line'); the 'only alpine parrot' claim is the standard one. Parrots are mainly tropical and subtropical (Grokipedia)."
+    },
+    {
+     "claim": "Context: woodpecker toes set the same way, bill straight like a chisel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Woodpecker",
+     "note": "'a strong, straight bill that is chisel-shaped'; zygodactyl."
+    }
+   ]
+  },
+  "ceb2cd9acb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A mallard tips forward to feed, tail in the air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mallard",
+     "note": "'tipping their bodies forward in shallow water, submerging their heads and necks while elevating their tails'."
+    },
+    {
+     "claim": "Ducks, geese and swans in one order with webbed feet and broad, flat bills edged with comb-like ridges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anseriformes",
+     "note": "Feet 'generally fully webbed'; bill with comb-like lamellae. A fair generalization for ducks, geese and swans (the screamers in the same order differ but are not named)."
+    },
+    {
+     "claim": "Key: chickens and turkeys (Galliformes) are the closest living relatives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galloanserae",
+     "note": "'Anatomical and molecular similarities suggest these two groups are close evolutionary relatives'; Grokipedia Anseriformes 'sister group to the landfowl order Galliformes'."
+    },
+    {
+     "claim": "Wrong: loons and grebes; gulls and terns; herons and pelicans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Neoaves",
+     "note": "All are in Neoaves, which by definition excludes the Galloanserae."
+    },
+    {
+     "claim": "Context: skeletons and DNA agree; landfowl are chickens, turkeys, pheasants, grouse and quail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Galliformes",
+     "note": "Supported by morphological and DNA sequence data (Wikipedia Galloanserae)."
+    }
+   ]
+  },
+  "339536e410": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: big grey birds running in flocks on the pampas of Argentina, swerving sharply",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greater_rhea",
+     "note": "Grey to brown plumage; lowland pampas and grasslands, Argentina the core of its range; loose flocks of 10-30 (to 100); wings aid 'balance and sharp turns during high-speed chases'."
+    },
+    {
+     "claim": "Stem: 'with their SHORT wings held out for balance'",
+     "result": "error",
+     "source": "https://www.nationalzoo.si.edu/animals/greater-rhea",
+     "note": "Rheas have unusually LONG wings for flightless birds (Smithsonian National Zoo); Wikipedia Greater rhea 'The wings of the American rhea are rather long'; ADW 'relatively large and powerful wings'; Grokipedia 'long and vestigial'. The fact sheet's F20 'small wings' misreads its own source. Fix: 'with their long wings held out for balance' (this also sets the rhea apart from the emu's tiny wings)."
+    },
+    {
+     "claim": "Stem: cannot fly; the largest birds of South America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greater_rhea",
+     "note": "'the largest bird native to South America'; Wikipedia 'the largest native bird in the Americas'; 20-40 kg, flightless."
+    },
+    {
+     "claim": "Key: rheas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greater_rhea",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: emus, ostriches, cassowaries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ratite",
+     "note": "None lives wild in South America: ostrich sub-Saharan Africa, emu Australia, cassowaries New Guinea and northern Australia."
+    },
+    {
+     "claim": "Context: ostriches wild in Africa, emus in Australia, cassowaries in the rainforests of New Guinea and north-eastern Australia, kiwi in New Zealand; all ratites",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ratite",
+     "note": "Ranges as given. 'Ratite' is still the standard name for the flightless palaeognaths, though not a single natural group (tinamous nest within it); the line does not claim otherwise. A feral ostrich population in South Australia does not make 'live wild in Africa' false."
+    }
+   ]
+  },
+  "10acc8a6f7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Southern cassowary as tall as a man, rainforests of New Guinea and north-eastern Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southern_cassowary",
+     "note": "1.5 to 1.8 m; 'endemic to the tropical rainforests of New Guinea, northeastern Australia' and nearby islands."
+    },
+    {
+     "claim": "Flightless; cornered, it can leap and kick forward with both feet",
+     "result": "ok",
+     "source": "https://perthzoo.wa.gov.au/animal/Southern-Cassowary",
+     "note": "Perth Zoo and Burke's Backyard: when cornered or protecting chicks it lashes out 'with both feet at once'; Grokipedia 'powerful forward kicks', attacks often as it jumps at a victim; Scientific American: kicks forward and downward, can leap to chest height."
+    },
+    {
+     "claim": "Cassowaries have killed people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassowary",
+     "note": "Phillip McClean, 16, near Mossman, Queensland, 1926; a 75-year-old owner in Florida, 2019."
+    },
+    {
+     "claim": "Key: a dagger-like claw on each inner toe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southern_cassowary",
+     "note": "'equipped with a dagger-like claw up to 12 cm (4.7 in) on the inner toe'."
+    },
+    {
+     "claim": "Wrong: spur on the back of the leg; hooked gripping talons; a claw kept hidden until it strikes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassowary",
+     "note": "No spur, no grasping talons, no retractable claw; the feet are three-toed with the inner dagger claw."
+    },
+    {
+     "claim": "Context: three toes; straight inner claw up to about 12 cm driven forward as it kicks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassowary",
+     "note": "Three-toed feet; inner claw 'may be 125 mm (5 in) long'; 'spearlike inner claw' (Wikipedia caption)."
+    },
+    {
+     "claim": "Context: 'the emu is its closest kin'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Southern_cassowary",
+     "note": "The southern cassowary's closest kin are the other two cassowaries (the northern and the dwarf cassowary, same genus); the emu is the closest kin of the cassowaries as a group ('Cassowaries are the sister lineage of emus'). Fix: 'and the emu is the closest kin of the cassowaries' (or 'its closest kin outside the cassowaries')."
+    }
+   ]
+  },
+  "9c4c986b10": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A young puffin about six weeks old leaves its burrow at night in late summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+     "note": "Fledging normally 38 to 44 days; chicks leave at night; Grokipedia: post-breeding dispersal July to August."
+    },
+    {
+     "claim": "Some 3 km from shore by daybreak",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+     "note": "'maybe 3 km (1.9 mi) away from the shore by daybreak'; the stem's 'may be' keeps the hedge."
+    },
+    {
+     "claim": "Key: not back on land for a year or more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atlantic_puffin",
+     "note": "Grokipedia 'Juveniles remain at sea for 1-2 years before prospecting colonies'; Wikipedia 'does not return to land for 2-3 years'. The key holds under every count."
+    },
+    {
+     "claim": "Wrong: by the next spring; within a few weeks; by the next morning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+     "note": "All under a year; no source gives a return the first spring."
+    },
+    {
+     "claim": "Context: seabirds that come ashore only to nest; young at sea a year or more, two or three by some counts; adults spend autumn and winter on the open ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+     "note": "'visits coastal areas only to breed'; 'the open ocean of the cold northern seas' in autumn and winter; 2-3 years (Wikipedia), 1-2 (Grokipedia)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two errors, both one-phrase fixes: the rhea's wings are long, not short (339536e410; fact sheet F20 misread Grokipedia, which says 'long'); the emu is the cassowaries' closest kin, not the southern cassowary's (10acc8a6f7; the northern and dwarf cassowaries are closer). One uncertain: the kea stem's winter snow-digging rests on a single 2008 National Wildlife magazine article; Grokipedia says kea go below the tree line in winter (7ccce9cc46). No myths, no anthropomorphism, no quotations. Changeable numbers: bird species about 10,980-11,131 and 44-46 orders (AviList 2025); the stem's 'roughly 11,000' and 'more than 40' survive."
+}

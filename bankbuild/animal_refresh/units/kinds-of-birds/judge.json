@@ -1,0 +1,123 @@
+{
+ "unit": "kinds-of-birds",
+ "questions": {
+  "14479b699a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Ornithologists' is a word many 7th graders have not met.",
+     "fix": "Write 'Bird scientists sort...'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Same frame as kinds-of-mammals' rodents-and-bats question ('six of every ten kinds'); a player meeting both may blur them.",
+     "fix": "Vary one: here, e.g., 'More than half of all the kinds of birds belong to a single order.'"
+    }
+   ]
+  },
+  "0c79dccd4c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem shows a bird hunting and stamping a snake to death, and the only choice named for hunting is 'Birds of prey'. A player who has never met the secretarybird picks it from the everyday meaning of the words, without the grade's sign (the hooked beak); cranes and flightless runners are not known to kids as hunters.",
+     "fix": "Replace 'Cranes' with 'Herons' (long-legged hunters on foot that kids know spear their prey), so two wrong choices are hunting groups and the hooked beak, not the hunting, decides it. Choices: 'Birds of prey', 'Herons', 'Storks', 'Flightless runners'."
+    }
+   ]
+  },
+  "2ee15f52f0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Shared root: the stem says 'At night it hunts' and the key is 'Nightjars', the only choice with 'night' in it. A test-wise player rules out the look-alike (owls, the obvious trap) and takes the night-named group.",
+     "fix": "Write 'After dark it hunts moths...' and replace 'Hawks' with 'Night herons', so 'night' sits in a wrong choice too. Choices: 'Nightjars', 'Owls', 'Kingfishers', 'Night herons'."
+    }
+   ]
+  },
+  "6bcfb3ab4b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Does its DNA show' signals that the look-alike (storks) is wrong, and 'a huge, broad bill' then points at the bird best known for its bill. Each wrong choice has a lure of its own (legs, hooked tip), so it holds.",
+     "fix": "Optional: write 'a heavy bill shaped like a wooden clog' in place of 'a huge, broad bill'."
+    }
+   ]
+  },
+  "7ccce9cc46": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "(From factcheck.json, folded in.) The winter snow-hacking clause rests on one 2008 magazine article; Grokipedia says kea move below the tree line in winter, and the diet study and NZ sources say nothing of digging through snow.",
+     "fix": "Write 'Kea live high in the mountains of New Zealand's South Island, often above the tree line, where snow lies deep all winter.' The rest of the question is a good two-sign apply step."
+    }
+   ]
+  },
+  "ceb2cd9acb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only pair of land birds among three pairs of water birds, so a test-wise player picks the odd one out as the twist answer.",
+     "fix": "Replace 'Gulls and terns' with 'Pigeons and doves' (land birds, not their kin). Choices: 'Chickens and turkeys', 'Pigeons and doves', 'Loons and grebes', 'Herons and pelicans'."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The mallard's tail-up feeding opens the stem but has nothing to do with the kinship asked.",
+     "fix": "Optional: cut it, or open on the order itself."
+    }
+   ]
+  },
+  "339536e410": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "(From factcheck.json, folded in.) 'Their short wings' is wrong: rheas have long wings for flightless birds (Smithsonian, Wikipedia, ADW, and Grokipedia itself); F20 misread its source.",
+     "fix": "Write 'with their long wings held out for balance' (it also sets the rhea apart from the emu's tiny wings)."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The question is only which ratite lives on which continent; the answer is a bare range match.",
+     "fix": "Optional: keep the range in the stem and key a rhea fact a kid would retell, if a sourced one fits the unit's scope."
+    }
+   ]
+  },
+  "10acc8a6f7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "(From factcheck.json, folded in.) The context's 'the emu is its closest kin' is wrong for the southern cassowary: the northern and dwarf cassowaries are closer; the emu is the cassowaries' closest kin as a group.",
+     "fix": "Write 'and the emu is the closest kin of the cassowaries'."
+    }
+   ]
+  },
+  "9c4c986b10": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem rules out a choice: 'By daybreak it may be some 3 kilometres from shore' kills 'By the next morning', leaving three live choices.",
+     "fix": "Replace 'By the next morning' with 'Within a few days'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Covers the scope's groups: perching birds, birds of prey, the nightjar and pelican look-alikes, parrots, waterfowl, the ratites (twice, on different facts: the rhea's range and the cassowary's claw) and seabirds; strands 7 kinds, 1 bodies, 1 worlds, as planned. No science, history or geography key is touched (the history and theology 'Rhea' items are the Titan). A pattern to watch: three 'closest kin' questions (frogmouth, shoebill, mallard) whose surprising key can be picked by test-taking (the odd one out, the shared root); the fixes give each key a twin among the wrong choices. Owls as the birds of prey of the night and the harpy eagle's talons are in scope but unkeyed, which is fine at nine questions. The fact-check's two errors and one uncertain stem are folded in (rhea's wings high; cassowary context and kea stem medium)."
+}

@@ -1,0 +1,501 @@
+{
+ "unit": "kinds-of-mammals",
+ "questions": {
+  "b97f03bc5d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the short-beaked echidna lays a single egg straight into her pouch, where it hatches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Short-beaked_echidna",
+     "note": "Wikipedia: 'laid from her cloaca directly into a small, backward-facing pouch that has developed on her abdomen'; 'Ten days after it is laid, the egg hatches within the pouch.' Grokipedia agrees (single leathery egg into a temporary pouch, hatches after 10 days)."
+    },
+    {
+     "claim": "Stem: Australian bush, spines like a porcupine's, pouch on her belly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Short-beaked_echidna",
+     "note": "Native to Australia (incl. Tasmania) and southern New Guinea; spines are hollow modified hairs; temporary pouch from abdominal skin folds."
+    },
+    {
+     "claim": "Wrong: 'It crawls in through her fur, newborn and tiny' (the marsupial way)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Short-beaked_echidna",
+     "note": "Wrong for the echidna: the egg is laid into the pouch and hatches there."
+    },
+    {
+     "claim": "Wrong: 'It is born well grown, and she lifts it in'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monotreme",
+     "note": "Monotremes lay eggs; no live birth."
+    },
+    {
+     "claim": "Wrong: 'It hatches inside her, then is born alive'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monotreme",
+     "note": "Wrong: the egg is laid, leathery-shelled, and hatches in the pouch outside her body."
+    },
+    {
+     "claim": "Context: one of only five living kinds of mammal that lay eggs, with the platypus and the other echidnas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monotreme",
+     "note": "'The order Monotremata includes only five living species': the platypus and four echidnas."
+    },
+    {
+     "claim": "Context: a single soft, leathery egg straight into her pouch; hatches about ten days later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Short-beaked_echidna",
+     "note": "'ovoid, leathery, soft'; hatches ten days after laying."
+    },
+    {
+     "claim": "Context: 'a kangaroo's young is born tiny, with no egg at all, and climbs to the pouch'",
+     "result": "error",
+     "source": "https://link.springer.com/10.1038/s41598-018-20744-z",
+     "note": "'With no egg at all' is false as written: every mammal starts as an egg cell, and a marsupial embryo even grows inside a shell coat in the womb until it hatches from it at implantation, for about the first two-thirds of pregnancy (Sci. Rep. 2018, s41598-018-20744-z; tammar wallaby studies). The Open University's line is the true one: 'no marsupial lays a shelled egg' (https://www.open.edu/openlearn/nature-environment/introducing-mammals/content-section-4). Fix: 'a kangaroo's young is born tiny, from no laid egg, and climbs to the pouch' (or 'with no egg laid'). The climb itself is eggs-births-and-care's key; it may stay as context only."
+    }
+   ]
+  },
+  "576c954311": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Tasmanian devil is a marsupial (order Dasyuromorphia), with kangaroos and koalas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tasmanian_devil",
+     "note": "'classified within the order Dasyuromorphia'; 'the world's largest surviving carnivorous marsupial'."
+    },
+    {
+     "claim": "Stem: roams its island at night; much of its meat from animals already dead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tasmanian_devil",
+     "note": "Endemic to Tasmania; 'Nocturnal and mostly solitary'; carrion 'up to 70% of their diet', 'scavenging predominates', though it also hunts."
+    },
+    {
+     "claim": "Stem: jaws among the strongest for its size of any mammal; crunches bones",
+     "result": "ok",
+     "source": "https://australian.museum/learn/animals/mammals/tasmanian-devil/",
+     "note": "Grokipedia: 'a bite force quotient among the highest of any living mammal relative to body size'; devours whole carcasses including bones and fur (Australian Museum and Grokipedia)."
+    },
+    {
+     "claim": "Wrong: 'The carnivores, with cats, dogs and bears'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carnivora",
+     "note": "Carnivora is an order of placental mammals; the devil is a marsupial (Dasyuromorphia), not a member."
+    },
+    {
+     "claim": "Wrong: 'The monotremes, with the platypus'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monotreme",
+     "note": "Monotremes are only the platypus and four echidnas."
+    },
+    {
+     "claim": "Wrong: 'The rodents, with rats and beavers'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tasmanian_devil",
+     "note": "Not a rodent."
+    },
+    {
+     "claim": "Context: biggest meat-eating marsupial left alive",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tasmanian_devil",
+     "note": "'the world's largest surviving carnivorous marsupial'."
+    },
+    {
+     "claim": "Context: 20 or more tiny young; rear-facing pouch with only four teats; most do not survive",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tasmanian_devil",
+     "note": "'20 to 40 underdeveloped young'; 'rear-opening pouch with four teats'; typically only four survive. Australian Museum: rear-facing pouch, four teats."
+    },
+    {
+     "claim": "Context: Carnivora is a branch of the placental mammals; the bamboo-eating giant panda belongs to it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carnivora",
+     "note": "'a diverse order of placental mammals'; the giant panda is a bear (Ursidae) in Carnivora."
+    }
+   ]
+  },
+  "84fda93407": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: rodents and bats together hold about six of every ten mammal species",
+     "result": "ok",
+     "source": "https://news.asu.edu/20251105-science-and-technology-thousands-mammals-and-counting-hidden-biodiversity-growing",
+     "note": "2025 Journal of Mammalogy count (ASU/ASM): rodents about 41%, bats about 22% of mammal species, together about 63%. Wikipedia's table: 40.5% and 22.2%."
+    },
+    {
+     "claim": "Stem: 'about 6,600 kinds (species) of mammal alive today'",
+     "result": "uncertain",
+     "source": "https://www.mammaldiversity.org",
+     "note": "Wikipedia gives 'around 6,640 extant species', but the Mammal Diversity Database's current release (v2.5, 28 July 2026) counts 6,774 living wild species (6,904 in all with the extinct and domestic). The number grows by dozens a year. The key survives any change. Fix: 'about 6,700' or, to outlast new releases, 'more than 6,500'."
+    },
+    {
+     "claim": "Stem: some 27 orders",
+     "result": "ok",
+     "source": "https://www.mammaldiversity.org",
+     "note": "MDD v2.5: 27 orders, 169 families."
+    },
+    {
+     "claim": "Wrong: 'Rodents and primates'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mammal",
+     "note": "40.5% + 7.8% = about 48%, under half; not six in ten."
+    },
+    {
+     "claim": "Wrong: 'Bats and carnivores'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mammal",
+     "note": "22.2% + 4.7% = about 27%."
+    },
+    {
+     "claim": "Wrong: 'Primates and carnivores'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mammal",
+     "note": "7.8% + 4.7% = about 12.5%."
+    },
+    {
+     "claim": "Context: rodents about four in ten; bats about one in five, some 1,400 kinds or more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bat",
+     "note": "Grokipedia: 'over 1,400 species', 'approximately 20%', about 1,500 as of 2025; Wikipedia: 'at least 1,500 known species', 'about 20%'. 'Some 1,400 kinds or more' holds; 'about 1,500' would be more current."
+    },
+    {
+     "claim": "Context: capybara of South America the largest rodent, 'at up to about 65 kilograms'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Capybara",
+     "note": "Largest living rodent: ok (Grokipedia, Wikipedia). But 'up to about 65 kg' is the TYPICAL adult range (35 to 66 kg), not the top: Wikipedia records a wild Brazilian female of 91 kg and a Uruguayan male of 73.5 kg. Fix: 'the largest, most of them 35 to 65 kilograms' (or 'often as heavy as a grown man')."
+    },
+    {
+     "claim": "Context: primates fewer than one in ten; carnivores fewer than one in twenty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mammal",
+     "note": "Primates 7.8%, Carnivora 4.7%."
+    },
+    {
+     "claim": "Context: 'Bats are no kind of rodent, whatever the old name 'flying mouse' suggests'",
+     "result": "uncertain",
+     "source": "https://www.etymonline.com/word/bat",
+     "note": "Bats are not rodents: ok. But the old English names on record are 'reremouse' (Old English hreremus, a 'stir' or 'shake' mouse; Etymonline, Merriam-Webster, Wiktionary) and 'flittermouse' (flutter-mouse, modelled on German Fledermaus). Only Grokipedia gives an Old English 'fudmus' ('flying mouse'), which no dictionary I found confirms. Fix: 'whatever its old English name, flittermouse, suggests'."
+    }
+   ]
+  },
+  "0ad0eda54c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the howler monkey is in the same order (Primates) as the ring-tailed lemur",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Primate",
+     "note": "Primates = Strepsirrhini (lemurs, lorises, galagos) and Haplorhini (tarsiers, monkeys incl. the Atelidae 'howler, spider, woolly monkeys', apes, humans)."
+    },
+    {
+     "claim": "Stem: ring-tailed lemur in a dry forest of southern Madagascar; tail ringed black and white",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ring-tailed_lemur",
+     "note": "'endemic to southern and southwestern Madagascar'; 'dry deciduous forests, spiny thickets, and riparian gallery forests'; tail with '13 alternating black and white rings'."
+    },
+    {
+     "claim": "Wrong: the raccoon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carnivora",
+     "note": "Procyonidae (raccoons and allies), order Carnivora."
+    },
+    {
+     "claim": "Wrong: the kinkajou",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kinkajou",
+     "note": "'order Carnivora, suborder Caniformia, and family Procyonidae'."
+    },
+    {
+     "claim": "Wrong: the ring-tailed mongoose",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ring-tailed_vontsira",
+     "note": "Ring-tailed mongoose (vontsira), family Eupleridae, order Carnivora, endemic to Madagascar; not a true mongoose (Herpestidae), but the choice only names it, and it is a carnivoran either way."
+    },
+    {
+     "claim": "Context: lemurs are primates with monkeys, apes and people, but a lemur is not itself a monkey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Primate",
+     "note": "Monkeys are simians (Haplorhini); lemurs are strepsirrhines."
+    },
+    {
+     "claim": "Context: the raccoon, kinkajou and ring-tailed mongoose all belong to the carnivores",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carnivora",
+     "note": "Procyonidae and Eupleridae are both families of Carnivora."
+    },
+    {
+     "claim": "Context: kinkajou, gripping tail and big forward-facing eyes, once taken for a primate by early naturalists",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kinkajou",
+     "note": "Tail 'functions as a fifth limb for grasping'; 'large, forward-facing eyes'; Schreber described it in 1774 as Lemur flavus; it 'was misclassified within the primates because of superficial resemblances'."
+    }
+   ]
+  },
+  "f751166cf5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the harbor seal is in the order Carnivora with dogs, cats and bears",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harbor_seal",
+     "note": "Family Phocidae (true seals), order Carnivora."
+    },
+    {
+     "claim": "Stem: North Atlantic shore; hauls out onto rocks to rest; hunts fish; flippers; much of its life at sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harbor_seal",
+     "note": "North Atlantic and North Pacific coasts; hauls out on rocky shores, sandbars, ice; diet 'primarily of fish'; in the water roughly half the time or more."
+    },
+    {
+     "claim": "Wrong: whales and dolphins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Even-toed_ungulate",
+     "note": "Cetaceans sit within Artiodactyla, not Carnivora."
+    },
+    {
+     "claim": "Wrong: manatees and dugongs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sirenia",
+     "note": "Order Sirenia, in Paenungulata (with elephants and hyraxes), Afrotheria."
+    },
+    {
+     "claim": "Wrong: beavers and muskrats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rodent",
+     "note": "Beavers (Castoridae) and the muskrat (Ondatra zibethicus) are rodents."
+    },
+    {
+     "claim": "Context: seals, sea lions and the walrus are one branch of the carnivores; nearest kin the weasels, raccoons and relatives",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pinniped",
+     "note": "Pinnipeds are 'a monophyletic clade within the order Carnivora' (Phocidae, Otariidae, Odobenidae), sister to Musteloidea (mustelids, procyonids, skunks, red panda); nuclear-DNA and morphological evidence reject the older link to bears. Grokipedia's Carnivora page agrees."
+    },
+    {
+     "claim": "Context: whales and dolphins, sea cows, and beavers and muskrats belong to three other orders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Even-toed_ungulate",
+     "note": "Artiodactyla (with the cetaceans nested in it), Sirenia, Rodentia: three orders, none of them Carnivora, on old or new schemes."
+    }
+   ]
+  },
+  "e026f2a240": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: tapirs' closest kin are horses and rhinos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Perissodactyla",
+     "note": "Perissodactyla's three living families: horses, rhinos, tapirs (17 species); Tapiridae and Rhinocerotidae are sister groups. Wikipedia Tapir: 'The closest extant relatives of the tapirs are the other odd-toed ungulates'."
+    },
+    {
+     "claim": "Stem: Malayan tapir in a lowland forest in Malaysia; black with a broad pale saddle; short bendy trunk pulls leaves to its mouth; shaped much like a pig",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Malayan_tapir",
+     "note": "Range includes peninsular Malaysia; lowland dipterocarp forest; 'black forequarters and hindquarters bisected by a broad white or pale gray saddle'; 'prehensile proboscis' for 'grasping and stripping of leaves'. Wikipedia Tapir: 'similar in shape to a pig, with a short, prehensile nose trunk'."
+    },
+    {
+     "claim": "Wrong: pigs and hippos",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Even-toed_ungulate",
+     "note": "Even-toed hoofed mammals (Artiodactyla)."
+    },
+    {
+     "claim": "Wrong: elephants and mammoths",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sirenia",
+     "note": "Proboscidea, in Afrotheria, far from the tapirs; the trunk is a look-alike."
+    },
+    {
+     "claim": "Wrong: deer and cattle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Even-toed_ungulate",
+     "note": "Artiodactyla."
+    },
+    {
+     "claim": "Context: odd-toed hoofed mammals' weight rests mainly on the middle toe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Perissodactyla",
+     "note": "'weight supported primarily by the central toe'."
+    },
+    {
+     "claim": "Context: 'Pigs, hippos, deer and cattle are even-toed hoofed mammals, which walk on two toes'",
+     "result": "error",
+     "source": "https://animaldiversity.org/accounts/Hippopotamidae",
+     "note": "Wrong for the hippo: ADW, 'all four toes of each foot are functional and support the body'. Pigs, deer and cattle bear their weight on the two middle toes (third and fourth; Wikipedia Even-toed ungulate), but the hippo walks on four. Fix: 'Pigs, hippos, deer and cattle are even-toed hoofed mammals, whose weight rests on two toes of each foot, or on four in the hippo'."
+    },
+    {
+     "claim": "Context: elephants and mammoths belong to an order of their own",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sirenia",
+     "note": "Proboscidea, named beside Sirenia and Hyracoidea in Paenungulata."
+    }
+   ]
+  },
+  "80e1f6f8c0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the aardvark is the only living species in its order (Tubulidentata)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aardvark",
+     "note": "'the sole extant representative of the obscure mammalian order Tubulidentata'; Grokipedia: Tubulidentata 'contains no other extant taxa'."
+    },
+    {
+     "claim": "Stem: all four were once sorted into one order, Edentata, 'the toothless ones', later broken up as not close kin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edentate",
+     "note": "'Xenarthrans were previously classified alongside the pangolins and aardvarks in the order Edentata' (meaning toothless); 'Edentata was found to be a polyphyletic grouping whose New World and Old World taxa are unrelated'. Grokipedia Aardvark: grouped in Edentata in the early 19th century with anteaters, sloths, armadillos and pangolins."
+    },
+    {
+     "claim": "Stem: all four are insect-eating mammals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Armadillo",
+     "note": "Aardvark 'almost exclusively' ants and termites (Grokipedia); armadillos 'mainly insects, grubs, and other invertebrates'; anteaters and pangolins eat ants and termites."
+    },
+    {
+     "claim": "Wrong: the anteater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xenarthra",
+     "note": "Anteaters (10 species) share the order Pilosa with the sloths (17 species in all)."
+    },
+    {
+     "claim": "Wrong: the armadillo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xenarthra",
+     "note": "Order Cingulata, 21 (Wikipedia) to 25 (Grokipedia) living species."
+    },
+    {
+     "claim": "Wrong: the pangolin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Manis_mysteria",
+     "note": "Order Pholidota, eight recognised living species (a ninth, Manis mysteria, proposed in 2023 from seized scales, not yet formally accepted). Several species either way."
+    },
+    {
+     "claim": "Context: aardvark of Africa; Tubulidentata named for its teeth, which have no enamel and are built of tiny tubes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aardvark",
+     "note": "Named for its tubule teeth; each tooth a cluster of thin hexagonal tubes of vasodentine; no enamel. Native to sub-Saharan Africa (Grokipedia)."
+    },
+    {
+     "claim": "Context: anteaters share an order with the sloths; armadillos an order of their own with some twenty kinds; pangolins one with eight kinds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xenarthra",
+     "note": "Pilosa = anteaters + sloths; Cingulata 21 to 25 species ('some twenty' holds, 'twenty or more' would be safer); Pholidota 8 recognised species. If Manis mysteria is accepted the pangolin count becomes nine: the key is untouched, only the context's number would need changing."
+    },
+    {
+     "claim": "Context: sharing a diet of insects did not make the four close kin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edentate",
+     "note": "Polyphyletic: New World and Old World members unrelated."
+    }
+   ]
+  },
+  "3faa9f97c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the male babirusa's upper tusks come out through the skin on top of his snout",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babirusa",
+     "note": "Upper canines 'emerge vertically' then grow 'penetrating through the skin and curving backward over the front of the face'. Grokipedia: 'penetrating the skin of the snout, and curving dorsally and backward over the forehead'."
+    },
+    {
+     "claim": "Stem: a wild pig of the Indonesian island of Sulawesi; two pairs of long curving tusks from his canines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Babirusa",
+     "note": "Family Suidae; endemic to Sulawesi, the Togian Islands, Buru and the Sula Islands; both upper and lower canines form tusks."
+    },
+    {
+     "claim": "Wrong: through the skin of his cheeks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babirusa",
+     "note": "They pierce the top of the snout, not the cheeks."
+    },
+    {
+     "claim": "Wrong: out of his mouth, down past his chin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babirusa",
+     "note": "The uppers grow up through the snout skin; even the lowers grow upward."
+    },
+    {
+     "claim": "Wrong: out of his mouth, forward past his nose",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Babirusa",
+     "note": "They curve backward over the face toward the forehead."
+    },
+    {
+     "claim": "Context: in an old male a tusk can even curve round into his face",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Babirusa",
+     "note": "'the curving upper tusks can re-enter the skin, impaling the animal's own face or even penetrating the skull'; Wikipedia says this happens 'rarely' if the tusks are not ground down. 'Can even' is fair."
+    },
+    {
+     "claim": "Context: his lower canines grow upward too, out of his mouth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babirusa",
+     "note": "'The lower canines also grow upwards.'"
+    },
+    {
+     "claim": "Context: like every pig an even-toed hoofed mammal; Malay name means 'pig-deer'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Babirusa",
+     "note": "Suidae, in Artiodactyla; babi 'pig' + rusa 'deer', 'pig-deer' or 'hog-deer'."
+    }
+   ]
+  },
+  "fc0e8512b5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: solenodon venom flows into prey along grooves in its lower front teeth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hispaniolan_solenodon",
+     "note": "Venom enters prey through the grooves of the 'second lower incisor teeth'. Wikipedia Solenodon: 'through grooves on the second lower incisors', only through the lower teeth."
+    },
+    {
+     "claim": "Stem: shrew-like animal of a Caribbean island; digs and probes leaf litter at night for insects, worms, sometimes a lizard; one of the very few venomous mammals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hispaniolan_solenodon",
+     "note": "'resembles an oversized shrew'; endemic to Hispaniola; 'primarily nocturnal'; digs through leaf litter, probes crevices; insects, earthworms, snails, and 'small vertebrates like frogs and lizards'; 'one of the few venomous mammals' (with certain shrews and the platypus)."
+    },
+    {
+     "claim": "Wrong: through hollow fangs in its upper jaw",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Solenodon",
+     "note": "Venom enters only through the lower teeth; that is the viper's way (Wikipedia Viperidae)."
+    },
+    {
+     "claim": "Wrong: from a sharp spur on each hind leg",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Platypus",
+     "note": "That is the male platypus."
+    },
+    {
+     "claim": "Wrong: sprayed from its mouth at the prey's eyes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hispaniolan_solenodon",
+     "note": "No spraying; venom goes in with the bite."
+    },
+    {
+     "claim": "Context: venom made in glands in its lower jaw flows along grooves in two lower front teeth; name means 'grooved tooth'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Solenodon",
+     "note": "Modified salivary glands in the lower jaw; grooves on the second lower incisors (one each side); Greek solen 'channel, pipe' + odous 'tooth', 'grooved tooth'."
+    },
+    {
+     "claim": "Context: a viper injects venom through hollow fangs in its upper jaw",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Viperidae",
+     "note": "'relatively long solenoglyphous (hollow) fangs that are used to inject venom', hinged, on a short rotating maxillary bone."
+    },
+    {
+     "claim": "Context: a male platypus through a spur on the ankle of each hind leg",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Platypus",
+     "note": "'paired, hollow keratinized spurs on the inner ankles of their hind legs', venom from crural glands; females have none."
+    }
+   ]
+  }
+ },
+ "unit_notes": "6 ok, 3 error, 0 uncertain questions. All nine keys hold. The three errors are context or stem lines with simple fixes: Q1 'with no egg at all' (say 'from no laid egg'); Q3's capybara 'up to about 65 kg' (records reach 91 kg) plus two softer points, the stale 'about 6,600' species (MDD v2.5, July 2026: 6,774 living wild) and the unsourced old name 'flying mouse' (the recorded names are reremouse and flittermouse); Q6 'even-toed ... walk on two toes' (the hippo walks on four). Numbers that will move: the species total, the bat count (about 1,500 now), the pangolin count (eight recognised; Manis mysteria proposed)."
+}

@@ -1,0 +1,104 @@
+{
+ "unit": "kinds-of-mammals",
+ "questions": {
+  "b97f03bc5d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "(From factcheck.json, folded in.) The context's 'a kangaroo's young is born tiny, with no egg at all' is false as written: every mammal begins as an egg cell, and a marsupial embryo grows in a shell coat in the womb; what no marsupial does is lay a shelled egg.",
+     "fix": "Write 'a kangaroo's young is born tiny, from no laid egg, and climbs to the pouch'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T1 animals-with-backbones' context already says the echidnas lay eggs; the pouch twist makes this the grade's apply step, so it stands.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "576c954311": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The rodents, with rats and beavers' is the weakest choice for a night-roaming, bone-crunching meat-eater.",
+     "fix": "Optional: replace it with 'The insect-eaters, with shrews and moles' (small hunters of the night, a live lure)."
+    }
+   ]
+  },
+  "84fda93407": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "(From factcheck.json, folded in.) The context's capybara 'up to about 65 kilograms' is the typical range, not the top (records reach 91 kg); the stem's 'about 6,600' species is stale (Mammal Diversity Database v2.5, July 2026: 6,774); the old name 'flying mouse' is unconfirmed (the recorded names are reremouse and flittermouse).",
+     "fix": "Context: 'the largest, most of them 35 to 65 kilograms' and 'whatever its old English name, flittermouse, suggests'. Stem: 'more than 6,500 kinds (species)'. The key and its choices are well built."
+    }
+   ]
+  },
+  "0ad0eda54c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only monkey among four non-primates, and a lemur looks like a monkey, so a player who has never met the word 'primate' picks it by looks; the ringed-tail lures do not pull against that. how-the-dinosaurs-ended also keys Purgatorius's line as 'Lemurs, monkeys and apes', which states this grouping outright.",
+     "fix": "Key a primate that does not look or sound like a monkey: 'The bushbaby' (a galago, a night-active primate of Africa), with 'The kinkajou', 'The raccoon' and 'The ring-tailed mongoose'. Context: lemurs and bushbabies are primates, in the order with monkeys, apes and people; the kinkajou, with its gripping tail and big eyes, was once taken for a primate."
+    }
+   ]
+  },
+  "f751166cf5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only group of land animals among three groups that live in water, so a test-wise player picks the odd one out as the twist answer.",
+     "fix": "Replace 'Beavers and muskrats' with 'Pigs and hippos' (a land-and-river pair, not its kin). Choices: 'Dogs, cats and bears', 'Whales and dolphins', 'Manatees and dugongs', 'Pigs and hippos'; adjust the context's list of other orders."
+    }
+   ]
+  },
+  "e026f2a240": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "(From factcheck.json, folded in.) The context says pigs, hippos, deer and cattle 'walk on two toes'; the hippo walks on four.",
+     "fix": "Write 'whose weight rests on two toes of each foot, or on four in the hippo'. The question itself is good: every choice has a look-alike lure and only kinship decides it."
+    }
+   ]
+  },
+  "80e1f6f8c0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem's 'its members turned out not to be close kin' leans on T4 look-alikes-and-surprise-relatives' convergent ant-eaters (background only, not keyed; allowed).",
+     "fix": "None needed; keep the convergence out of the key."
+    }
+   ]
+  },
+  "3faa9f97c3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fc0e8512b5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Sprayed from its mouth at the prey's eyes' is weak for an animal whose prey is insects and worms (earthworms have no eyes to aim at).",
+     "fix": "Optional: replace with 'Through hollow claws on its front feet' (the stem has it digging, so the lure is live)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A strong unit: the ways of bearing young (monotreme by the echidna's pouch twist, marsupial by the devil), the big orders by share, primates, the carnivores with the seals, odd- against even-toed, an order of one, and two wonders (babirusa, solenodon). Strands 7 kinds + 2 bodies, as planned. Gap: no question keys the placental mammals' way (young fed through a placenta), the scope's third way; it appears only in contexts and a wrong choice. If the reviser has room, re-key a weak question on it. Two teeth questions (babirusa, solenodon) plus teeth in the aardvark's context make the unit tooth-heavy, but on different facts. The rodents-and-bats frame matches kinds-of-birds' perching-birds frame: vary one. The fact-check's three context errors (Q1, Q3, Q6) are folded in as medium; all nine keys hold."
+}

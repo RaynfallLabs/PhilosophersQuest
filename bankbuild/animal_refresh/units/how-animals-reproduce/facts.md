@@ -102,3 +102,13 @@ F31. The bluehead wrasse (Thalassoma bifasciatum) of the Caribbean changes the o
 - The bonnethead pup's fate (sources disagree: a stingray or other fish) and the birth's exact date (14 December 2001 is from a search summary only).
 - Salmon swimming upstream (T1 winter-ways) and dying after spawning: not keyed.
 - Eggs, births and parental care (T3 eggs-births-and-care), courtship (T4 winning-a-mate), mating systems (T5).
+
+## Added in the revision (2026-12-12)
+
+F32. Heyward and Babcock, "Self- and cross-fertilization in scleractinian corals", Marine Biology 90: 191-195 (1986): four hermaphroditic corals studied at Orpheus Island on the Great Barrier Reef in November 1984; all four released eggs and sperm and their larvae developed outside the body; cross-fertilisation stayed possible until at least 6 hours after spawning; Montipora digitata cross-fertilised exclusively, while Acropora tenuis, Goniastrea aspera and G. favulus could self-fertilise to varying extents; in all four, cross-fertilisation was the dominant mating pattern. Abstract only; the full paper was not read. Source: https://researchonline.jcu.edu.au/24209/
+
+F33. Russell Babcock was one of the James Cook University team (Harrison, Babcock, Bull, Oliver, Wallace, Willis) whose 1984 Science paper reported the reef's corals spawning together in 1981 and 1982; Andrew Heyward took his PhD in marine biology at James Cook University in 1987. Each 1-2 mm bundle holds eggs and sperm together and breaks apart at the surface (F22). Sources: https://www.scu.edu.au/news/2021/sea-lebrating-40th-anniversary-of-mass-coral-spawning-discovery.php ; https://www.nespmarine.edu.au/contact/heyward-andrew.html (via search summary)
+
+F34. Why spawning together matters: NOAA says the synchrony "is crucial, because the gametes of most coral species are viable for only a few hours", and that spawning together gives "a better chance of escaping hungry predators"; NOAA's coral tutorial adds that corals cannot move to meet mates, so the release "must be both precisely and broadly timed". Sources: https://oceanservice.noaa.gov/facts/coral-spawning.html ; https://oceanservice.noaa.gov/education/tutorial_corals/coral06_reproduction.html
+
+F35. Correcting F28/F29's "all hatch as males" (Grokipedia still says it; not used): Wikipedia says "Juveniles possess both ovarian and testicular tissue on the gonads", and of the breeding male's change to female, "The process can last months to years". Sources: https://en.wikipedia.org/wiki/Amphiprioninae ; https://grokipedia.com/page/Clownfish (one-way change, male to female)

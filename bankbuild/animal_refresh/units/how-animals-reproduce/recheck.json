@@ -1,0 +1,53 @@
+{
+ "unit": "how-animals-reproduce",
+ "questions": {
+  "58a0ef8ad2": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/17183308/",
+    "https://www.nature.com/news/2006/061218/full/news061218-7.html",
+    "https://en.wikipedia.org/wiki/Komodo_dragon"
+   ]
+  },
+  "8b0093ad4c": {
+   "verdict": "fail",
+   "why": "Stem fact error: it says each bundle a coral sends floating up holds eggs and sperm, then that Babcock and Heyward studied 'four kinds of these corals'. One of the four, Goniastrea favulus, sends up no bundles: its sperm goes out in a jet and its eggs sink in mucus and stick to the colony (Wikipedia, citing Heyward and Babcock 1986 itself; a Marine Biology comparison with G. aspera; the coral-spawning data standard lists it as 'both separately'). The key (cross-fertilisation dominant in all four) is right.",
+   "sources": [
+    "https://researchonline.jcu.edu.au/24209/",
+    "https://en.wikipedia.org/wiki/Goniastrea_favulus",
+    "https://www.doi.org/10.1007/BF00263572",
+    "https://link.springer.com/10.1038/s41597-020-00793-8"
+   ]
+  },
+  "77e80f42aa": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fisheries.noaa.gov/species/sockeye-salmon",
+    "https://grokipedia.com/page/Sea_turtle",
+    "https://grokipedia.com/page/Shark",
+    "https://grokipedia.com/page/Bird"
+   ]
+  },
+  "06a5353bd2": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amphiprioninae",
+    "https://grokipedia.com/page/Clownfish",
+    "https://en.wikipedia.org/wiki/Bluehead_wrasse"
+   ]
+  },
+  "beffd6969e": {
+   "verdict": "pass",
+   "why": "Lead's re-check of the lead's own stem fix: the stem no longer claims all four kinds send up bundles (Goniastrea favulus does not); 'each of which makes both eggs and sperm' is true of all four hermaphroditic corals in Heyward and Babcock 1986 (F32 and the re-checker's sources). Key and choices unchanged and already passed on the facts.",
+   "sources": [
+    "https://researchonline.jcu.edu.au/24209/",
+    "https://en.wikipedia.org/wiki/Goniastrea_favulus",
+    "https://www.doi.org/10.1007/BF00263572",
+    "https://link.springer.com/10.1038/s41597-020-00793-8"
+   ]
+  }
+ }
+}
