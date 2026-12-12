@@ -1,0 +1,96 @@
+{
+ "unit": "keystones-and-engineers",
+ "questions": {
+  "f63fe23587": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "86464e7568": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The elephants dig even where a pool of open water lies close by' tells the reader the well water must be better, which kills 'It held more bacteria from dung', and the opposite pair 'fewer / more bacteria from dung' then points a test-wise student straight at the better half of the pair.",
+     "fix": "Use choices that need the result: 'It held fewer bacteria from dung' / 'It held far less salt than the pool' / 'It held more salt than the pool' / 'It held the same bacteria and salt as the pool' (the paper found salinity did not differ, so both salt choices are truly wrong)."
+    }
+   ]
+  },
+  "6e6cbc2733": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "10aa91d74a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Abandoned burrows drew no visits at all' is an absolute no reader picks, especially after the stem says more than 350 kinds of animal use such burrows; only three choices are live.",
+     "fix": "Replace it with 'Lived-in burrows drew more, but only from mammals' (truly wrong: lived-in burrows drew more visits across all groups), which also stops the key being the only 'lived-in' choice."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The most memorable fact of the gopher tortoise, the 350-plus kinds that use its burrow, is spent in the stem; acceptable, since the T4 question keys the camera study.",
+     "fix": "No change needed; keep the count out of any other unit's key."
+    }
+   ]
+  },
+  "1a66908daf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "Naming the animal from a description of its well-known work is T1-T2 craft; at T4 (how it works, and the observation that showed it) this asks only 'which animal makes gator holes', a fact in the map line itself.",
+     "fix": "Keep the alligator in the stem and key how the hole works or what was seen there, from a sourced study: for example what becomes of a gator hole once no alligator keeps it (plants and muck fill it and it dries like the marsh; UF's 'alligators to create and maintain the hole', F16), or Kushlan's dry-season counts of fish packed into the holes."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key stands out: the American alligator is the Everglades' emblem and the only choice big enough to 'wallow' a pond open; the otter, the round-tailed muskrat and the softshell turtle are small animals few readers would credit with it.",
+     "fix": "Resolved by the re-key above; if the naming question is kept, all four choices must be animals that wallow or dig on that scale."
+    }
+   ]
+  },
+  "62e6422888": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3b99986df4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Nobody, as most of the holes stood empty' is weak (and 'Nobody' reads oddly for animals); the stem's 'fresh nest hole every year' plus the unit's theme already lean toward other users.",
+     "fix": "Swap it for 'Most stood empty, with one in five used' (truly wrong: about 22 percent were empty)."
+    }
+   ]
+  },
+  "48f513ab95": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Terence McCarthy has studied how the delta changes for over 30 years' is a credential, not an observation, and pads the stem; 'again and again' together with 'under the water' lets a careful student reason toward wear and a channel.",
+     "fix": "Write 'Terence McCarthy's team mapped how the delta's channels change' and keep the rest."
+    }
+   ]
+  },
+  "abf146e6ce": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'They rotted away within weeks, as fast as the flesh' is dead: the stem has just said the soft parts were gone within weeks and asks about the bones separately, and every reader knows bones outlast flesh. Only three choices are live.",
+     "fix": "Replace it with a fate on the same time scale as the others: 'They lasted a few months, then crumbled into the mud' (truly wrong: about seven years)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on different facts, all worlds, covering the scope's beaver, elephant, prairie dog with burrowing owl (and the ferret in a context), gopher tortoise, alligator, parrotfish, pileated woodpecker and hippo, plus the drowned wildebeest moved in by the lead; it fits here as a who-depends-on-it subsidy (fish living on the bones' film) and keys nothing science keys (rinderpest and the Serengeti's trees). No Paine, Yellowstone or sea-otter key; no beaver-lodge or prairie-dog-cone key. Elephants felling trees and hippo dung stay unkeyed (background); acceptable. great-journeys' draft still holds the wildebeest-bones question (0546a1fffc); its final.json has none, so the fact is keyed only here. Q5 (gator holes) must be re-pitched to grade 8; Q2, Q4 and Q9 need the choice fixes above."
+}

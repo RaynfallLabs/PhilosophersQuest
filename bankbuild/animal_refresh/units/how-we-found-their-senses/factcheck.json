@@ -1,0 +1,363 @@
+{
+ "unit": "how-we-found-their-senses",
+ "questions": {
+  "e1ab7ec637": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Gymnarchus swims backwards as easily as forwards (rippling its long dorsal fin with its body held straight)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gymnarchus",
+     "note": "Lissmann's own page: it 'could swim equally well forwards or backwards' (https://en.wikipedia.org/wiki/Hans_Lissmann_(zoologist)). Grokipedia has no Gymnarchus or Lissmann page (404). 'African knifefish' is the name Lissmann's Wikipedia page uses; the fish's usual common name is aba, and the stem names the genus, so there is no mix-up with Xenomystus."
+    },
+    {
+     "claim": "Lissmann (with Machin, 1958) tested it with porous earthenware pots that could not be told apart by sight, touch or smell, only by the electrical conductivity of their contents",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/209/2/200/16266/A-NEW-SENSE-FOR-MUDDY-WATER",
+     "note": ""
+    },
+    {
+     "claim": "The fish told aquarium water from watered-down water (75% aquarium water, 25% distilled), and aquarium water from aquarium water with a 2 mm glass tube down the centre",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/209/2/200/16266/A-NEW-SENSE-FOR-MUDDY-WATER",
+     "note": ""
+    },
+    {
+     "claim": "Key: it could not tell a pot of diluted aquarium water from an electrically equivalent pot of undiluted aquarium water holding a glass tube",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/209/2/200/16266/A-NEW-SENSE-FOR-MUDDY-WATER",
+     "note": "R. McNeill Alexander's JEB Classics essay: 'It could not, however, distinguish between a pot of diluted aquarium water and an electrically equivalent pot of undiluted aquarium water with a glass tube in it.' The essay does not say this was the SAME 75/25 pot and the same 2 mm tube as the earlier tests (the dilution was presumably set to match the tube). The stem's 'the watered-down pot ... the glass-tube pot' implies the same pots; safer: 'Then he paired a pot of watered-down water with a glass-tube pot that carried electricity just as well.' Not a wrong key."
+    },
+    {
+     "claim": "Wrong choices (picked the glass-tube pot; picked the watered-down pot; told them apart but more slowly) are all wrong",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/209/2/200/16266/A-NEW-SENSE-FOR-MUDDY-WATER",
+     "note": ""
+    },
+    {
+     "claim": "Context: Gymnarchus surrounds itself with a weak electric field and senses objects by how they change it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hans_Lissmann_(zoologist)",
+     "note": "'using changes in resistance within the electric field with which it surrounded itself'."
+    },
+    {
+     "claim": "Context: it 'senses objects ONLY by how they change that field'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Gymnarchus",
+     "note": "Minor wording error. Gymnarchus has poor vision, but it has eyes (and a lateral line and smell); a reader takes 'senses objects only by how they change that field' to mean the field is its one way of sensing anything. What the pots showed is narrower: its electric sense registers only how well a thing carries electricity. Fix: 'and senses nearby objects by how they change that field, which is how it steers backwards ...' or 'its electric sense feels only how well a thing carries electricity'. Key and choices are sound."
+    },
+    {
+     "claim": "Context: the two pots each let electricity through equally poorly",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/209/2/200/16266/A-NEW-SENSE-FOR-MUDDY-WATER",
+     "note": "Both conduct less than plain aquarium water and were electrically equivalent."
+    }
+   ]
+  },
+  "2577fda5dc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The small-spotted catshark (Scyliorhinus canicula) hunts mostly at night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Small-spotted_catshark",
+     "note": "Three to four times more active at night than by day."
+    },
+    {
+     "claim": "Kalmijn (1971) found the catshark attacks a plaice (Pleuronectes platessa) buried under sand, at night, and still attacks it inside a chamber of agar made with seawater, which blocks view, limits scent and damps water movement",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN",
+     "note": "Hopkins, JEB Classics 2010: agar 'impedes mechanical cues due to water motion and limits diffusion of chemicals'; 'same electrical conductivity as the seawater'; 'They could do so, at night'."
+    },
+    {
+     "claim": "Key: covering the agar chamber with a very thin sheet of plastic stopped the attacks",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/55/2/371/21660/The-Electric-Sense-of-Sharks-and-Rays",
+     "note": "Kalmijn 1971 (abstract text via search): 'The feeding responses to the flatfish could be entirely abolished by covering the agar chamber with a very thin sheet of plastic'; Hopkins: 'the shark is disoriented'. 'Wrapped' for 'covered' is a fair simplification."
+    },
+    {
+     "claim": "Wrong choices (struck as before; struck only when the plaice moved; found it more slowly) are all wrong",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN",
+     "note": "Responses were entirely abolished, so no partial or slower finding."
+    },
+    {
+     "claim": "Context: plastic does not carry electricity; seawater jelly conducts as seawater does; so the fish's own electricity was what the shark followed",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN",
+     "note": "Kalmijn: 'the electrical impedance of the plastic film was extremely high'."
+    }
+   ]
+  },
+  "e875602002": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kalmijn buried a pair of electrodes in the sand carrying a weak current close to a flatfish's bioelectric field, and the sharks attacked them as they did the real prey",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN",
+     "note": "'electrodes buried in the sand replace the prey'; 'close in amplitude to natural bioelectric emissions'. Kalmijn 1971: 'a pair of electrodes, buried in the sand'."
+    },
+    {
+     "claim": "Key: offered fish bait near the electrodes, the shark was drawn by its smell but usually aimed its strikes at the electrodes",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/55/2/371/21660/The-Electric-Sense-of-Sharks-and-Rays",
+     "note": "Kalmijn 1971 (via search): offered a piece of whiting near two electrodes simulating a flatfish, 'they were attracted by the odour of the food but usually performed their well-aimed responses to the electrodes'. Hopkins: 'a preference for attacking the electrodes even if a piece of fish bait is presented on the surface'."
+    },
+    {
+     "claim": "Wrong choices (the bait; both equally; neither, only circled) are wrong",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN",
+     "note": ""
+    },
+    {
+     "claim": "Context: smell brings the shark close; the final strike is aimed by the buried fish's weak electricity",
+     "result": "ok",
+     "source": "https://darchive.mblwhoilibrary.org/entities/publication/4efb4885-ce54-5fe8-a184-a0b341c45965",
+     "note": "Also Kalmijn 1971 (the odour drew them; the strikes went to the electrodes). Kalmijn's later field work on Mustelus canis (Dawson, Heyer, Eppi and Kalmijn 1981, via search): once motivated by odour, the sharks rely heavily on their electric sense in executing their final strikes."
+    }
+   ]
+  },
+  "8d3cf81da1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A diving platypus hunts with its eyes, ears and nostrils tightly closed, sweeping its bill (head) from side to side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Platypus",
+     "note": "Also Pettigrew 1999, J. Exp. Biol. 202: 1447 ('all of its obvious sensory channels (eyes, ears and nostrils) tightly closed')."
+    },
+    {
+     "claim": "It eats freshwater shrimp and insect larvae",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Platypus",
+     "note": ""
+    },
+    {
+     "claim": "Henning Scheich's joint German-Australian team (Nature 319: 401, 1986) showed a platypus would seek out and attack batteries that were immersed and otherwise invisible",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/202/10/1447/8186/Electroreception-in-monotremes",
+     "note": "Pettigrew 1999: 'a joint German-Australian team, who showed that platypus would seek out and attack batteries that were immersed and otherwise invisible'; Scheich et al. 1986 is the cited work (Canberra)."
+    },
+    {
+     "claim": "Wrong choices (swam past; found them only by bumping; nosed each once then left it) are wrong",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/202/10/1447/8186/Electroreception-in-monotremes",
+     "note": ""
+    },
+    {
+     "claim": "Context: a battery in water gives off a weak electric field, as prey muscles do; the 1986 test showed the bill is an electric as well as a touch organ; about 40,000 electroreceptors",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/1986Natur.319..401S/abstract",
+     "note": "1986 abstract: the bill, 'previously considered to be exclusively mechanoreceptive', is also electroreceptive; a.c. sensitivity may detect muscle activity of prey such as crustaceans. Grokipedia Platypus: about 40,000 electroreceptors; fields 'produced by prey muscle contractions'."
+    }
+   ]
+  },
+  "c3462ad8a5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Aaron Krochmal and George Bakken (J. Exp. Biol. 206: 2539, 2003) tested western diamondback rattlesnakes (Crotalus atrox) in a Y-maze and arenas, pits working and blocked",
+     "result": "ok",
+     "source": "https://sicb.org/?p=36373",
+     "note": "SICB abstract: Y-maze and circular arena; Inside JEB: open arenas with four burrows; Science News: pits blocked with tiny plastic balls and aluminium foil."
+    },
+    {
+     "claim": "Key: with working pits the snakes found a cool refuge more often than chance; with blocked pits no better than chance",
+     "result": "ok",
+     "source": "https://sicb.org/?p=36373",
+     "note": "Y-maze p = 0.002 vs p = 0.684 blocked; circular arena 'located the thermal refuge' p < 0.001 vs p = 0.933. Inside JEB (https://journals.biologists.com/jeb/article/206/15/2526/20232/SHADE-SEEKERS-USE-THEIR-PITS): a burrow cooled to 30 C, found from 1 m; with pits blocked they 'couldn't locate the cooler burrow'."
+    },
+    {
+     "claim": "Wrong choice 'a warm patch to bask on' is wrong",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/snake-pits-viper-heat-sensors-locate-cool-spots",
+     "note": "Every target was the cooler spot (Y-maze 30 C against 40 C; one cooled burrow among warmer ones); no warm target was tested."
+    },
+    {
+     "claim": "Wrong choices (a burrow with a mouse; a pool of water) are wrong",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/206/15/2526/20232/SHADE-SEEKERS-USE-THEIR-PITS",
+     "note": ""
+    },
+    {
+     "claim": "Context: prey catching was long thought the pits' sole function; the authors suggest thermoregulation as an alternative idea for how the pits first evolved",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/206/15/2539/20239/Thermoregulation-is-the-pits-use-of-thermal",
+     "note": "Abstract: 'Prey acquisition has long been regarded as the sole function of the facial pits'; 'thermoregulation as an alternative hypothesis to prey acquisition for the origin of facial pits'. The context's 'may be' keeps it a suggestion."
+    },
+    {
+     "claim": "Context: a cool spot gives off less heat radiation than warmer ground, so the pits can pick it out from a distance",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/206/15/2526/20232/SHADE-SEEKERS-USE-THEIR-PITS",
+     "note": "Detected from 1 m."
+    }
+   ]
+  },
+  "01267a939d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Karl von Frisch (1914) trained honeybees to a coloured card (blue, for example) with sugar water, then in unrewarded tests set it among grey cards of many shades, dark to light (30, later 15)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035557/",
+     "note": "Hempel de Ibarra, Vorobyev and Menzel 2014. Grokipedia Karl_von_Frisch: experiments from 1914 with sucrose on coloured cards."
+    },
+    {
+     "claim": "Carl von Hess held that bees (invertebrates and fish) were colour-blind and responded only to brightness",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Karl_von_Frisch",
+     "note": "Grokipedia: bees 'lacked true color vision and responded solely to brightness differences'; Wikipedia: Hess's 1912 book, 1913 paper, disputed von Frisch."
+    },
+    {
+     "claim": "Key: the bees went to the blue card and ignored every grey",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/blog/not-bad-science/inside-the-wonderful-world-of-bee-cognition-how-it-all-began/",
+     "note": "'they visited the blue card and ignored all the grey ones'. Grokipedia: bees trained to blue 'consistently avoided gray cards matched for luminance'."
+    },
+    {
+     "claim": "Wrong choices (the grey as bright as the blue; the blue and its matching grey alike; the palest grey) are wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Karl_von_Frisch",
+     "note": "Each is what Hess's brightness-only idea would predict; the bees did not do it."
+    },
+    {
+     "claim": "Context: the grey-card test is still the classic way to show colour vision in an animal",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035557/",
+     "note": "'now considered to be a classic behavioural paradigm for demonstrating colour vision in animals'."
+    },
+    {
+     "claim": "Context: bees mistake red for black",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karl_von_Frisch",
+     "note": "'bees cannot distinguish red from black (colorless)'; Grokipedia agrees."
+    }
+   ]
+  },
+  "419c82f40a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kenneth Catania (with Fiona Remple, Nature 2005) filmed foraging star-nosed moles with a high-speed video camera",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2005/02/050205092829.htm",
+     "note": ""
+    },
+    {
+     "claim": "A mole can identify and eat a morsel in as little as 120 ms (average about 227-230 ms); fastest-eating mammal known",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Star-nosed_mole",
+     "note": "Grokipedia: as little as 120 ms, 227 ms average, 'the fastest-eating mammal'; Catania lab (https://as.vanderbilt.edu/catanialab/?p=106): 120 ms, Guinness fastest mammalian forager. 120 ms is about an eighth of a second (125 ms), as the context says."
+    },
+    {
+     "claim": "The star has 22 fleshy rays, 11 a side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Star-nosed_mole",
+     "note": ""
+    },
+    {
+     "claim": "Key: when the star touches something of interest the mole shifts it so the fovea, the bottom pair of short rays just above the mouth (the 11th pair), makes further touches before it eats",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/the-nose-takes-a-starring-role1",
+     "note": "Catania: 'The mole's fovea consists of the bottom pair of short appendages', above the mouth; moles 'always shift the star so that a single pair of appendages can carry out more detailed investigations'. Wikipedia: in high-speed video 'the mole always foveated to the 11th appendage to explore a food item'."
+    },
+    {
+     "claim": "Wrong choices (all 22 rays at once; pinned under its claws; licked with its tongue) are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+     "note": "The sequence is touch, foveate with ray 11, then pluck the morsel with tweezer-like front teeth."
+    },
+    {
+     "claim": "Context: the fovea rays are 'packed with the most nerve endings'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+     "note": "True as density of nerve supply: rays 1-9 have about 4 nerve fibres per Eimer's organ, ray 11 about 7.1. But ray 11 is small and carries FEWER touch organs (about 900, against over 1,500 on some side rays), and Sawyer and Catania (2016) found no higher organ density there. 'Packed with' reads as density, so it stands; 'with the richest nerve supply' would be more exact."
+    },
+    {
+     "claim": "Context: like an eye darting to bring a detail into focus (saccade-like shifts)",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/the-nose-takes-a-starring-role1",
+     "note": "Catania compares the shifts to saccades."
+    }
+   ]
+  },
+  "80a2e2b2c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Caitlin O'Connell-Rodwell's team recorded alarm calls of elephants meeting lions in Etosha (Namibia) and in Kenya, turned them into ground vibrations and played them to herds at an Etosha waterhole (J. Acoust. Soc. Am. 2007)",
+     "result": "ok",
+     "source": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+     "note": "Mongabay (https://news.mongabay.com/2007/06/elephants-respond-to-calls-from-friends-not-strangers/): her team 'recorded alarm calls made by elephants encountering lions in Kenya and Namibia'."
+    },
+    {
+     "claim": "Key: the herds froze, bunched and left the waterhole early only for the familiar Etosha alarms",
+     "result": "ok",
+     "source": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+     "note": "'They would freeze, clump into tighter groups, leave the watering hole earlier'; of the Kenyan calls, 'they didn't appear to care about it at all'."
+    },
+    {
+     "claim": "Wrong choices (only the Kenyan; both alike; neither) are wrong",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2007/06/elephants-respond-to-calls-from-friends-not-strangers/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Kenyan calls seemed to be felt but drew no strong reaction",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2007/06/elephants-respond-to-calls-from-friends-not-strangers/",
+     "note": "'sometimes paused and looked more alert' but 'did not react dramatically'."
+    },
+    {
+     "claim": "Context: elephants pick up ground rumbles through their feet and the tip of the trunk",
+     "result": "ok",
+     "source": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+     "note": "'feeling the ground ripple through their feet or trunk'; Mongabay: they press their trunks against the ground."
+    }
+   ]
+  },
+  "fd3751d8d1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A honeybee has three kinds of colour receptor (UV, blue, green), as most people have three",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Karl_von_Frisch",
+     "note": "Grokipedia: bee trichromacy 'mediated by photoreceptors sensitive to ultraviolet (UV), blue, and green'; NatGeo: 'Most people have three types'."
+    },
+    {
+     "claim": "Mantis shrimp have twelve kinds of colour receptor",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite",
+     "note": "Twelve photoreceptor types for colour (eight visible, four UV), about 300-720 nm."
+    },
+    {
+     "claim": "Hanne Thoen's team (Thoen, How, Chiou and Marshall, Science 343: 411, 2014) tested Haptosquilla trispinosa: two optic fibres of different colours, food for striking the right one, the other colour moved closer",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite",
+     "note": "'If they attacked the right one, they earned a tasty snack.' Species confirmed by UQ (https://www.uq.edu.au/news/node/112949). The question correctly does not say the peacock mantis shrimp was tested."
+    },
+    {
+     "claim": "Key: worse at telling close colours apart than both people and honeybees",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite",
+     "note": "'mantis shrimps are worse at telling apart different colours than humans, honeybees and butterflies'. Wrong choices (better than both; between the two either way) are therefore wrong."
+    },
+    {
+     "claim": "Context: the shrimp failed once colours were 15-25 nm apart; people can tell colours a few nm apart",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite",
+     "note": "NatGeo: shrimp 'can only discriminate between colours with a 15-25 nanometre difference', humans about 5 nm (NBC gives 1-4 nm). 'Failed once the colours were 15 to 25 nm apart' means failure set in at that gap as the colours closed; 'could not tell apart colours closer than about 15 to 25 nanometres' would be more exact. Not wrong."
+    },
+    {
+     "claim": "Context: the team suggest it reads all twelve receptors at once to recognise a colour quickly rather than finely, not yet confirmed",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite",
+     "note": "'analyse the outputs from all of their 12 receptors at once'; called 'still conjecture'. The Science abstract proposes colour recognition rather than fine discrimination (https://research-information.bris.ac.uk/en/publications/a-different-form-of-color-vision-in-mantis-shrimp/)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error. The one error is a small wording fix in e1ab7ec637's context ('senses objects ONLY by how they change that field': Gymnarchus has poor eyes, not none; what the pots showed is that its electric sense feels only how well a thing carries electricity); its key and choices are sound, and the stem could say 'a pot of watered-down water' and 'a glass-tube pot' since the JEB essay does not say the matched pair were the same pots as the earlier tests. Primary papers for Lissmann and Machin 1958, Kalmijn 1971 and Scheich et al. 1986 were not readable in full (403 or paywall); their results are confirmed through the JEB Classics essays (Alexander 2006, Hopkins 2010), Pettigrew 1999, the 1986 abstract and search text of Kalmijn's paper. Grokipedia has no page for Gymnarchus, Lissmann or Kalmijn (404). No question keys a fact T2 senses-beyond-ours owns (the senses themselves) or names the ampullae of Lorenzini (T5)."
+}

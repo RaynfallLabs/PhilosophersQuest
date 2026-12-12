@@ -1,0 +1,363 @@
+{
+ "unit": "invasive-animals",
+ "questions": {
+  "35fc25ee83": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Burmese pythons in the Everglades came mostly from escaped or freed pets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burmese_pythons_in_Florida",
+     "note": "'escapes or intentional releases by pet owners'."
+    },
+    {
+     "claim": "Before 2000, night road surveys in Everglades National Park met mammals frequently; Dorcas's team drove the same roads at night, 56,971 km in 2003-2011",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/severe-mammal-declines-coincide-proliferation-invasive-burmese-pythons-everglades",
+     "note": "Abstract of Dorcas et al., PNAS 2012. Virginia Tech (https://news.vt.edu/articles/2012/01/013112-cnre-pythonsineverglades.html): compared with surveys 'along the same roadways in 1996 and 1997'. (VT's 'nearly 39,000 miles' does not match the abstract's 56,971 km; the stem rightly uses the paper's figure.)"
+    },
+    {
+     "claim": "Key: the surveys never detected rabbits",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/severe-mammal-declines-coincide-proliferation-invasive-burmese-pythons-everglades",
+     "note": "'failed to detect rabbits'; VT: 'Marsh and cottontail rabbits, as well as foxes, were not seen at all'."
+    },
+    {
+     "claim": "Wrong choices: raccoons (down 99.3%), opossums (98.9%), bobcats (87.5%) were each still seen",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/severe-mammal-declines-coincide-proliferation-invasive-burmese-pythons-everglades",
+     "note": "Declines, not zero sightings."
+    },
+    {
+     "claim": "Context: losses worst in the far south where pythons had lived longest; mammals commonest outside the pythons' range",
+     "result": "ok",
+     "source": "https://news.vt.edu/articles/2012/01/013112-cnre-pythonsineverglades.html",
+     "note": "Abstract: 'more common in areas where pythons have been discovered only recently and are most abundant outside the python's current introduced range'."
+    }
+   ]
+  },
+  "3581c1ddf5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Robert McCleery's team (Proc. R. Soc. B 2015) radio-collared marsh rabbits, released 31 in Everglades National Park and tracked others at sites outside (15 moved to Loxahatchee NWR, 49 at Fakahatchee Strand)",
+     "result": "ok",
+     "source": "https://www.usgs.gov/news/national-news-release/new-study-sheds-light-mammal-declines-everglades-national-park",
+     "note": ""
+    },
+    {
+     "claim": "Tracked for about a year, each located often",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4389622",
+     "note": "14 September 2012 to 19 August 2013 (about 11 months); located by radio at least once every 48 hours."
+    },
+    {
+     "claim": "Key: pythons killed most of the park's rabbits, and none outside",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4389622",
+     "note": "In the park 22 of 31 died, 17 of them (77%) eaten by pythons (so 17 of 31 rabbits, still most). Abstract: 'On control sites outside the park, no rabbits were killed by pythons'."
+    },
+    {
+     "claim": "Wrong choices (pythons killed most in and out of the park; bobcats killed most in both; few died in the park) are wrong",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4389622",
+     "note": "Only 1 park death was by a mammal; most park rabbits died."
+    },
+    {
+     "claim": "Context: 77% of park deaths were pythons; outside, mammals such as bobcats and coyotes took most",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4389622",
+     "note": "71% of attributable deaths outside were mammal predation; bobcats and coyotes named. (Three control rabbits were taken by native rattlesnakes, not pythons.)"
+    },
+    {
+     "claim": "Context: within a year no rabbits were left where they had been released",
+     "result": "ok",
+     "source": "https://www.usgs.gov/news/national-news-release/new-study-sheds-light-mammal-declines-everglades-national-park",
+     "note": "USGS: 'no sign of a rabbit population in the areas where they released them in the park one year later'; the paper found no rabbit pellets at either park site in December 2013. 'No sign of rabbits was left' would match the wording more exactly; not wrong."
+    }
+   ]
+  },
+  "1a3d7b8786": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About a hundred starlings were freed in Central Park in 1890 and 1891 (about 60 and 40), the ancestors of North America's starlings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_starling",
+     "note": "Grokipedia Eugene_Schieffelin gives both 'approximately 100' in 1890 and 60 + 40 (inconsistent with itself); Wikipedia: about 60 in 1890. The stem's 'about a hundred ... in 1890 and 1891' fits both."
+    },
+    {
+     "claim": "They now number tens of millions across North America",
+     "result": "ok",
+     "source": "https://www.birdsoutsidemywindow.org/2025/02/05/starlings-are-declining-in-north-america/",
+     "note": "Cornell (2021): 85.1 million breeding birds, down from 166.2 million in 1970; still falling, so 'tens of millions' survives further decline for years."
+    },
+    {
+     "claim": "Starlings often seize tree holes from bluebirds, woodpeckers and other hole-nesters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eugene_Schieffelin",
+     "note": "'often evicting species such as eastern bluebirds ... and woodpeckers'."
+    },
+    {
+     "claim": "Walter Koenig (Conservation Biology 17: 1134, 2003) compared Breeding Bird Survey and Christmas Bird Count data for 27 native cavity-nesting species before and after starlings arrived",
+     "result": "ok",
+     "source": "https://nyis.info/wp-content/uploads/2024/06/Starlings-and-Cavity-Nesters-Koenig-2003.pdf",
+     "note": "Read through search text of the abstract (the PDF is not text-readable to the fetch tool)."
+    },
+    {
+     "claim": "Key: little harm showed; only sapsuckers showed declines attributable to starlings",
+     "result": "ok",
+     "source": "https://nyis.info/wp-content/uploads/2024/06/Starlings-and-Cavity-Nesters-Koenig-2003.pdf",
+     "note": "Abstract (search text): results 'failed to support the hypothesis that starlings have had a severe impact'; 'Only sapsuckers exhibited declines potentially attributable to starlings that were not countered by other data.' (10 species showed some significant effect, half of them partly negative, but all except sapsuckers were countered by other data.) Cornell's summary agrees."
+    },
+    {
+     "claim": "Wrong choices (most fell by half; bluebirds nearly vanished; small kinds fell sharply) are wrong",
+     "result": "ok",
+     "source": "https://www.birdsoutsidemywindow.org/2025/02/05/starlings-are-declining-in-north-america/",
+     "note": "'other species appeared to be holding their own against the invaders'."
+    },
+    {
+     "claim": "Context: sapsuckers are a group of woodpeckers; a fight can cost a native pair its nest",
+     "result": "ok",
+     "source": "https://research.fs.usda.gov/treesearch/43919",
+     "note": "Olsen, Purcell and Grubbs 2008: nest usurpation by starlings at seven nests of five species."
+    }
+   ]
+  },
+  "1810198ed9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Red lionfish are from the Indo-Pacific, probably released from aquariums, and have spread over reefs of Florida, the Bahamas and the Caribbean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_lionfish",
+     "note": "First recorded off Dania Beach, Florida, 1985; aquarium releases. NOAA (https://oceanservice.noaa.gov/facts/lionfish-facts.html): 'possibly intentionally released'. P. volitans's native range is mainly the western and central Pacific and the eastern Indian Ocean edge; 'from the Indian and Pacific Oceans' is fair for 'Indo-Pacific'."
+    },
+    {
+     "claim": "Mark Albins and Patrick Lyons (MEPS 448: 1-5, 2012) watched lionfish hunting off Lee Stocking Island, Bahamas, and reported the first fish known to blow water jets while catching fish",
+     "result": "ok",
+     "source": "https://int-res.com/abstracts/meps/v448/p1-5",
+     "note": "Abstract (search text): 'to our knowledge, this is the first report of a fish that does so during the capture of fish prey'; observations June-August 2008-2010 near Lee Stocking Island."
+    },
+    {
+     "claim": "Key: while slowly approaching prey a lionfish blows jets of water at it",
+     "result": "ok",
+     "source": "https://int-res.com/abstracts/meps/v448/p1-5",
+     "note": "'While slowly approaching prey fish, lionfish produce jets of water directed toward their prey.'"
+    },
+    {
+     "claim": "Wrong choices (stabs with spines; lures with a fin tip; stuns with a click) are wrong",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2008/07/080717164319.htm",
+     "note": "Spines are defence ('protected from other predators by long, poisonous spines'); no lure or click is reported; prey is swallowed whole."
+    },
+    {
+     "claim": "Context: jets made by squeezing its cheeks; may confuse prey and often turn it to face the lionfish, for a head-first swallow",
+     "result": "ok",
+     "source": "https://www.practicalfishkeeping.co.uk/fishkeeping-news/lionfish-huff-and-puff-for-their-dinner/",
+     "note": "'by compressing their cheeks'; abstract: 'may confuse or distract prey, and often result in prey fish facing the attacking lionfish, increasing the probability of head-first capture'."
+    },
+    {
+     "claim": "Context: Atlantic reef fish had never met such a hunter; one lionfish cut young fish settling on a small reef by 79% in five weeks",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2008/07/080717164319.htm",
+     "note": "Albins and Hixon 2008: 'reduced young juvenile fish populations by 79 percent in only a five-week period'; 'native fish have never seen them before'. Grokipedia Red_lionfish gives the 79% recruitment figure too."
+    }
+   ]
+  },
+  "cf7b605c62": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Brown tree snakes reached Guam accidentally soon after the Second World War, as stowaways in (military) cargo",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/biology-and-impacts-pacific-island-invasive-species-2-boiga-irregularis-brown-tree",
+     "note": "Rodda and Savidge 2007: 'accidentally transported to the island of Guam shortly after World War II'. Grokipedia Brown_tree_snake: a stowaway in U.S. military cargo, source the Admiralty Islands; APHIS says 'most likely' post-war cargo. The stem states it plainly; acceptable."
+    },
+    {
+     "claim": "Over the following decades the forest birds vanished from more and more of Guam; some suspected disease",
+     "result": "ok",
+     "source": "https://ideals.illinois.edu/items/78882",
+     "note": "Savidge's 1986 dissertation tested disease (sentinel birds; 'No viruses were isolated, and bacteriological tests disclosed no consistent pathogens'); APHIS: birds gone from all but the northern third by 1970."
+    },
+    {
+     "claim": "Key: snakes raided bird-baited funnel traps most where bird populations had declined",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65de3dc80f3e94b9e5cc5e21",
+     "note": "Savidge 1987, Ecology 68: 660: 'Exceptionally high predation by snakes on bird-baited funnel traps occurred in areas where bird populations had declined'; 'Little or no snake predation occurred in areas with stable bird populations'."
+    },
+    {
+     "claim": "Wrong choices (where birds were plentiful; thickest forest; equally everywhere) are wrong",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65de3dc80f3e94b9e5cc5e21",
+     "note": ""
+    },
+    {
+     "claim": "Context: the snake's spread matched the birds' retreat; no disease found; the snakes stayed numerous on lizards",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65de3dc80f3e94b9e5cc5e21",
+     "note": "'range expansion ... correlated well with the range contraction of the forest avifauna'; feeds on small mammals and lizards. Savidge, Sileo and Siegfried 1992 (https://pubs.usgs.gov/publication/1004063): no data implicating disease."
+    },
+    {
+     "claim": "Context: of Guam's 12 native forest birds, 10 have vanished from its forests",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/biology-and-impacts-pacific-island-invasive-species-2-boiga-irregularis-brown-tree",
+     "note": "'Guam's 12 forest birds ... 10 species eliminated and the other two severely reduced'. Grokipedia gives 10 of 12 in its lead (and 9 of 11 elsewhere). 'Vanished from its forests' rightly allows for the Guam rail and kingfisher kept in captivity."
+    }
+   ]
+  },
+  "a59283530d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hawaii's honeycreepers, found nowhere else, are dying of bird malaria carried by mosquitoes",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/feral-pigs-introduced-mosquitoes-and-decline-hawaiis-native-birds",
+     "note": "Mosquitoes, avian pox and avian malaria had 'a profound effect' on 'highly susceptible Hawaiian honeycreepers'."
+    },
+    {
+     "claim": "Biologists say feral pigs may be a key part of the disease system",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/feral-pigs-introduced-mosquitoes-and-decline-hawaiis-native-birds",
+     "note": "'in remote Hawaiian rain forests, feral pigs may be pivotally important to the disease system'."
+    },
+    {
+     "claim": "Key: pigs hollow out tree ferns, and mosquitoes breed in the rainwater that fills them",
+     "result": "ok",
+     "source": "https://www.usgs.gov/news/volcano-watch-mosquito-and-pig-cautionary-tale-two-alien-species",
+     "note": "'The starchy core of native tree ferns is among the pigs' favorite foods'; 'cavities that quickly collect rainwater and fallen leaves'; 'Even a small cavity can support development of hundreds of mosquito larvae'. NPS Hawaii Volcanoes agrees."
+    },
+    {
+     "claim": "Wrong choice: pigs carry the malaria in their blood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Plasmodium_relictum",
+     "note": "'The vertebrate hosts for this parasite are birds'; carried by Culex mosquitoes. Wrong."
+    },
+    {
+     "claim": "Wrong choices: mosquitoes ride in the pigs' bristles; rooting digs up buried mosquito eggs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Culex_quinquefasciatus",
+     "note": "No source reports either; the southern house mosquito lays egg rafts on standing water, not in soil."
+    },
+    {
+     "claim": "Context: bird malaria lives only in birds and the mosquitoes that carry it, so pigs never catch it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Plasmodium_relictum",
+     "note": ""
+    }
+   ]
+  },
+  "52498dcccc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Silver carp leap as high as about 3 m when startled by boat motors, and crowd the Mississippi and Illinois rivers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silver_carp",
+     "note": "'leap up to 3 meters when startled by boat motors'; dominant in the Illinois and Mississippi mainstems among others."
+    },
+    {
+     "claim": "They were brought on purpose to an Arkansas fish farm in 1973, and floods let them escape",
+     "result": "ok",
+     "source": "https://wildlife.ca.gov/Conservation/Invasives/Species/Silver-Carp",
+     "note": "'in 1973 for the purpose of controlling phytoplankton in catfish production ponds'; escapes 'most likely due to escapement from aquaculture ponds during flood events' (the stem drops 'most likely', a fair simplification). Grokipedia: a private fish farmer in Arkansas, 1973."
+    },
+    {
+     "claim": "Key: to eat the algae (phytoplankton) clouding catfish ponds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silver_carp",
+     "note": "'control[ling] phytoplankton blooms in catfish production ponds and wastewater treatment facilities'. (Also thought of as a food fish; not offered as a choice.)"
+    },
+    {
+     "claim": "Wrong choices: weeds (grass carp), snails (black carp), mosquito larvae (mosquitofish)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_carp",
+     "note": "Grass carp for aquatic weed control (https://en.wikipedia.org/wiki/Grass_carp); black carp for snails and yellow grub; mosquitofish for larvae (https://en.wikipedia.org/wiki/Western_mosquitofish). None was the silver carp's job."
+    },
+    {
+     "claim": "Context: gill rakers fused into sponge-like plates; compete with paddlefish and bigmouth buffalo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silver_carp",
+     "note": "'rigid, sponge-like plates'; paddlefish and bigmouth buffalo named."
+    }
+   ]
+  },
+  "1f8717457e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Red imported fire ants reached Mobile, Alabama, from South America in the 1930s, probably in soil carried by ship",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_imported_fire_ant",
+     "note": "'via soil associated with shipped plants or agricultural cargo'; native to central and southern South America."
+    },
+    {
+     "claim": "Sanford Porter's team (Environ. Entomol. 26: 373, 1997) sampled roadsides in 13 areas of South America and 12 of North America and found 4-7 times as many fire ants in North America",
+     "result": "ok",
+     "source": "https://academic.oup.com/ee/article-abstract/26/2/373/2464512",
+     "note": "Porter, Williams, Patterson and Fowler; lawns and grazing land showed similar gaps."
+    },
+    {
+     "claim": "Key: by elimination, escape from natural enemies was among the most likely explanations",
+     "result": "ok",
+     "source": "https://academic.oup.com/ee/article-abstract/26/2/373/2464512",
+     "note": "'By a process of elimination, escape from natural enemies remains among the most likely explanations'; the stem's 'judge among the likeliest' matches the hedge."
+    },
+    {
+     "claim": "Wrong choices: better weather; more multi-queen colonies; a busier season",
+     "result": "ok",
+     "source": "https://academic.oup.com/ee/article-abstract/26/2/373/2464512",
+     "note": "Seasonal variability and polygyny frequency did not explain the gap; weather correlations were judged probably coincidental."
+    },
+    {
+     "claim": "Context: phorid fly larvae grow in a worker's head until it falls off; several kinds now live in the southern US, released to fight the ants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_imported_fire_ant",
+     "note": "Larvae 'migrate to the head, decapitate the host, and pupate'; six Pseudacteon species 'established in the U.S. for biocontrol'."
+    }
+   ]
+  },
+  "16a33696ef": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "An angler caught a northern snakehead in a pond in Crofton, Maryland, in 2002",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northern_snakehead",
+     "note": "FWS (https://www.fws.gov/story/snakehead-dilemma): an angler fishing a small pond behind the post office."
+    },
+    {
+     "claim": "Northern snakehead: toothy, air-breathing, of China and Korea",
+     "result": "ok",
+     "source": "https://www.usgs.gov/faqs/what-are-snakeheads",
+     "note": "'air-breathing'; 'originally from China and Korea' (also the Russian Far East; the stem does not say 'only')."
+    },
+    {
+     "claim": "Stem: 'When officials drained the pond, they found a pair of adults and more than a hundred young'",
+     "result": "error",
+     "source": "https://www.nbcnews.com/news/amp/wbna4864378",
+     "note": "Maryland DNR killed the fish with rotenone (after herbicides; Grokipedia says the pond was partly drained first), and its final count (DNR release of 17-18 September 2002, read through search text) was 'More than 1,000 dead juvenile and six adult Northern Snakeheads'. NBC: 'More than 1,000 juvenile snakeheads and six adults were recovered when state officials poisoned the pond and two others'. DNR's first-day release counted 120+ juveniles and 1 adult; AP found two more adults later. Wikipedia's 'two adults and over 100 juveniles' is the outlier. Fix: 'When officials poisoned the pond, they found adults and more than a thousand young snakeheads' (or drop the counts: 'they found the snakeheads had bred there')."
+    },
+    {
+     "claim": "Key: a man bought them live at a market and let them go",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northern_snakehead",
+     "note": "'A man admitted having released two adults, which he had purchased from a New York City market'; PBS NewsHour 1 August 2002 (https://www.pbs.org/newshour/show/fishy-story): bought in a New York Chinatown fish market, kept a while, let go in the pond; NBC: a live seafood market."
+    },
+    {
+     "claim": "Wrong choices (wriggled from a river; eggs on birds' feet; escaped a fish farm in a flood) are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northern_snakehead",
+     "note": "The release is documented; only young snakeheads may wriggle short distances overland."
+    },
+    {
+     "claim": "Context: sold live in food markets and pet shops until the US banned importing them in 2002; only young ones wriggle over land; Potomac breeding population since at least 2004",
+     "result": "ok",
+     "source": "https://www.usgs.gov/faqs/what-are-snakeheads",
+     "note": "Lacey Act injurious-wildlife listing, 2002, barred import and interstate transport; Wikipedia: 19 caught in the Potomac in 2004, later confirmed breeding; only young 'may be able to' move overland ('can' is a slight firming)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error. 16a33696ef's stem says officials 'drained the pond' and found 'a pair of adults and more than a hundred young'; Maryland DNR poisoned it with rotenone and its final count was more than 1,000 young and six adults (NBC agrees); only Wikipedia gives two adults and 100-plus young. Key and choices stand; fix the stem's method and counts or drop the counts. Primary texts read only through abstracts or search text: Koenig 2003 (Conservation Biology), Albins and Lyons 2012 (int-res refused, 429), Savidge's dissertation, and the DNR 2002 releases (archive pages empty). McCleery 2015 and the USGS abstracts were read in full. No question keys a fact another bank or unit owns (cane toads, zebra mussels, the fire-ant raft, island rats and cats, Guam's Challenger Deep link all absent)."
+}

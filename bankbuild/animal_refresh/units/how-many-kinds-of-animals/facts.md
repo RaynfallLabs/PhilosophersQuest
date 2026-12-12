@@ -124,3 +124,12 @@ F23. Brookesia micra, a chameleon described in 2012 by Frank Glaw and colleagues
 - The saola, with its long straight horns, is an oryx-like antelope or a goat. DNA says the cattle tribe (F15).
 - The giant squid is a slow drifter waiting for food to float by. The 2004 photos show an active hunter (F17, F18).
 - Rainforest canopy beetles were counted by climbing with nets. Fogging (F7).
+
+## Added in the revision (2026-12-12)
+F24. The yearly animal figure as the sources state it: from 2015 to 2020 scientists described on average more than 16,000 new species a year, "including more than 10,000 animals (dominated by arthropods and insects)", about 2,500 plants and 2,000 fungi; roughly 6,000 of the new species each year are insects. Neither release gives an exact animal figure or a per-day figure, so the question keys "more than 10,000" a year and the per-day framing is dropped.
+  - https://news.arizona.edu/news/new-species-are-now-being-discovered-faster-ever-study-suggests ("an average of more than 16,000 new species each year, including more than 10,000 animals (dominated by arthropods and insects), 2,500 plants and 2,000 fungi"; "roughly 6,000 are insects"; "The trend shows no sign of slowing")
+  - https://www.eurekalert.org/news-releases/1110888 (the same figures; "the most recent period with comprehensive data")
+
+F25. Erwin's 1,200 beetle species from Luehea seemannii was a count plus an allowance: in his own words he "added 206 (weevils) to the Luehea count and rounded to 1,200 for convenience" (the Erwin and Scott 1980 count is given as 945 beetle species). So the context says Erwin "put the beetles at about 1,200 kinds".
+  - https://repository.si.edu/handle/10088/4383 (Erwin 1982, The Coleopterists Bulletin 36(1): 74-75; the quoted sentence via a search summary of the paper's text)
+  - https://en.wikipedia.org/wiki/Luehea_seemannii (945 beetle species in the Panama Canal Zone study; via search summary)

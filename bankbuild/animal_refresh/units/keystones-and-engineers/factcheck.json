@@ -1,0 +1,309 @@
+{
+ "unit": "keystones-and-engineers",
+ "questions": {
+  "f63fe23587": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Emily Fairfax and Andrew Whittle used Landsat satellite greenness (NDVI) to compare streamside stretches with and without beaver dams through five large wildfires in the western US",
+     "result": "ok",
+     "source": "https://science.nasa.gov/missions/landsat/smokey-the-beaver-beaver-dams-and-wildfire",
+     "note": "NASA: five recent large wildfires in the western US; Landsat NDVI; Fairfax led, Andrew James Whittle co-author. Fairfax's own page names fires in California, Colorado, Idaho, Oregon and Wyoming (https://emilyfairfaxscience.com/Research/Firebeavers/)."
+    },
+    {
+     "claim": "Key: along the dammed stretches the plants stayed mostly green through the fire",
+     "result": "ok",
+     "source": "https://eos.org/articles/are-beavers-natures-little-firefighters",
+     "note": "Beaver stretches lost 19% of greenness, those without 51%; beaver corridors 'stayed green'; the paper's title says 'beaver-dammed riparian corridors stay green during wildfire'. 'Mostly green' (losing about a fifth) is true."
+    },
+    {
+     "claim": "Wrong choices: burned worse (fed by felled trees); burned as badly but regrew faster; burned just as badly as elsewhere",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/2020EcoAp..30E2225F",
+     "note": "Abstract (via search): the NDVI drop without beavers was 3.05 times as large, and greenness 'rebounded in the year after wildfire regardless of beaver activity', so all three are false; the regrew-faster choice is specifically ruled out."
+    },
+    {
+     "claim": "Context: about half the greenness lost without beavers, about a fifth along the ponds; ground too wet to burn",
+     "result": "ok",
+     "source": "https://emilyfairfaxscience.com/Research/Firebeavers/",
+     "note": "51% and 19% (Eos, NASA); 'too wet to burn' (Fairfax)."
+    },
+    {
+     "claim": "Context: both kinds of stretch greened up again the next year; the gift is a refuge during the fire for fish, frogs and salamanders",
+     "result": "ok",
+     "source": "https://science.nasa.gov/missions/landsat/smokey-the-beaver-beaver-dams-and-wildfire",
+     "note": "NASA names fish, frogs and salamanders with beaver ponds as a refuge; the abstract's 'fire resistance and refugia creation' and the next-year rebound regardless of beavers support the rest."
+    }
+   ]
+  },
+  "86464e7568": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Desert elephants of Kunene, Namibia, dig wells up to a metre deep in dry sandy riverbeds with feet and trunks",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2025/08/climate-change-tests-the-resilience-of-people-and-desert-adapted-wildlife-in-namibia/",
+     "note": "'dig wells up to a meter (3 feet) deep' 'with their feet and trunks in the dry sand of the riverbeds'. SDSU (https://www.sdsu.edu/news/2013/12/saving-african-elephants) places the study in 'the arid Kunene region of northwestern Namibia'."
+    },
+    {
+     "claim": "Springbok, jackals and baboons drink from the wells too",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2025/08/climate-change-tests-the-resilience-of-people-and-desert-adapted-wildlife-in-namibia/",
+     "note": "Springbok, black-backed jackals and chacma baboons; the Ramey paper's introduction (search snippet, pachydermjournal.org article 325) lists 'springbok, jackals, baboons'."
+    },
+    {
+     "claim": "The elephants dig even where open water lies close by",
+     "result": "ok",
+     "source": "https://www.sdsu.edu/news/2013/12/saving-african-elephants",
+     "note": "'observed even in areas where surface water is readily available'."
+    },
+    {
+     "claim": "Eva Ramey's team compared fresh elephant wells with the nearest open water; key: the well water held fewer dung bacteria",
+     "result": "ok",
+     "source": "https://www.sdsu.edu/news/2013/12/saving-african-elephants",
+     "note": "Eva Ramey, Rob Ramey, Laura Brown, Scott Kelley (Pachyderm 53, 2013): faecal coliform counts; 'every test revealed significantly lower bacterial counts in the elephant wells' than 'the nearest surface water or drinking pools'."
+    },
+    {
+     "claim": "Wrong choices: far less salt; more dung bacteria; no different",
+     "result": "ok",
+     "source": "https://pachydermjournal.org/index.php/pachyderm/article/download/325/282",
+     "note": "Abstract (via search snippets): 'no evidence that elephant wells were less saline than nearby surface waters'; counts were lower, so 'more' and 'no different' are false."
+    },
+    {
+     "claim": "Context: 13 comparisons, fewer bacteria in every one, saltiness about the same, elephants dig to reach cleaner water",
+     "result": "ok",
+     "source": "https://the-eis.com/elibrary/index.php/search/10194",
+     "note": "Abstract (via search; page itself would not load): 13 pairwise comparisons over two field seasons, significantly lower counts; 'attempts by elephants to access less contaminated drinking water'. SDSU confirms 'every test'."
+    }
+   ]
+  },
+  "6e6cbc2733": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Great Plains burrowing owls seldom dig their own nests; they use burrows dug by prairie dogs and other mammals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burrowing_owl",
+     "note": "Western populations prefer pre-existing burrows over digging; two-thirds of 543 Oklahoma Panhandle nests lay in black-tailed prairie-dog colonies; the Florida subspecies often digs its own (not in the stem's region)."
+    },
+    {
+     "claim": "Martha Desmond's team counted nesting owls in 17 prairie-dog towns in Nebraska, 1990-1996, as burrow densities fell",
+     "result": "ok",
+     "source": "https://digitalcommons.unl.edu/natrespapers/162",
+     "note": "Desmond, Savidge and Eskridge, J. Wildl. Manage. 2000: 17 black-tailed prairie-dog colonies in the Nebraska panhandle, 1990-1996; burrow densities declined significantly; owl numbers tracked active burrow density."
+    },
+    {
+     "claim": "Key: nesting pairs fell steeply, by more than half",
+     "result": "ok",
+     "source": "https://digitalcommons.unl.edu/natrespapers/162",
+     "note": "'63% decline in nesting pairs of burrowing owls' (Grokipedia: 91 to 34 pairs). Wrong choices (rose, held steady, fell by about a tenth) are all false."
+    },
+    {
+     "claim": "Context: a year or two behind the prairie dogs; badgers raided fewer owl nests where active burrows were plentiful",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burrowing_owl",
+     "note": "'owl declines lagged prairie dog reductions by 1-2 years'; the UNL abstract gives the lag and the lower badger predation where active burrow densities were high."
+    },
+    {
+     "claim": "Context: prairie dogs are more than nine-tenths of the black-footed ferret's food, and it raises its young in their burrows",
+     "result": "ok",
+     "source": "https://www.fws.gov/sites/default/files/documents/2024-04/260.pdf",
+     "note": "USFWS: 'Prairie dogs make up more than 90% of the BFF's diet'; ferrets depend on prairie-dog burrows for shelter; NPS and Defenders of Wildlife: they raise their young in them."
+    }
+   ]
+  },
+  "10aa91d74a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Gopher tortoise burrows in longleaf pine sandy soil average about 4.6 m long and 2 m deep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gopher_tortoise",
+     "note": "'On average, these burrows are 15 feet (4.6 m) long and 6.5 feet (2.0 m) deep'; burrows common in longleaf pine savannas with 'well-drained and sandy soils'."
+    },
+    {
+     "claim": "More than 350 other kinds of animal are known to use the burrows",
+     "result": "ok",
+     "source": "https://myfwc.com/wildlifehabitats/wildlife/gopher-tortoise/commensals/",
+     "note": "FWC: 'more than 350 species that benefit from the burrows'; Wikipedia: 60 vertebrate and 300 invertebrate species; Grokipedia: 362."
+    },
+    {
+     "claim": "Michelina Dziadzio and Lora Smith set motion-triggered cameras at active and abandoned burrows in Georgia one summer",
+     "result": "ok",
+     "source": "https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml",
+     "note": "Southeastern Naturalist 15(4), 2016: 2 June to 9 October 2014 at Ichauway, Baker County, Georgia (the Jones Center's longleaf pine land). The season ran into early autumn; 'one summer' is a fair child-level simplification."
+    },
+    {
+     "claim": "Key: lived-in burrows drew more visits; wrong choices: abandoned drew more, about the same, abandoned drew none",
+     "result": "ok",
+     "source": "https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml",
+     "note": "'Active burrows were visited more frequently than inactive burrows across all taxa'; inactive burrows still gave refuge to some species (several species seen only at inactive burrows), so 'no visits at all' is false."
+    },
+    {
+     "claim": "Context: more visits from every group of backboned animal, perhaps because a busy burrow offers more food such as insects; abandoned ones still sheltered some; more kinds on the apron than in the tunnel; Bachman's sparrow the commonest bird",
+     "result": "ok",
+     "source": "https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml",
+     "note": "'may provide additional resources, such as increased prey for insectivorous species'; 'More species were found to be present on burrow aprons than within burrows'; 'Bachman's Sparrow was the most common bird recorded'."
+    }
+   ]
+  },
+  "1a66908daf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In the Everglades winter dry season an alligator digs out a hole by wallowing, scooping mud and removing plants; it holds water while the marsh dries",
+     "result": "ok",
+     "source": "https://home.nps.gov/bicy/learn/nature/american-alligators.htm",
+     "note": "Big Cypress NPS: gator holes 'dug out by the alligator using a technique called wallowing', scraping up mud and clearing plants. Everglades NPS (https://www.nps.gov/ever/learn/nature/alligator.htm): excavated in the winter dry season; water stays 'throughout the year except during severe drought'."
+    },
+    {
+     "claim": "Fish crowd into the holes; wading birds and snakes come to hunt",
+     "result": "ok",
+     "source": "https://pubs.usgs.gov/fs/2004/3105",
+     "note": "USGS fact sheet: 'foraging sites for wading birds, turtles, and snakes and also may provide refuge sites for fish during the dry season'."
+    },
+    {
+     "claim": "Key: the American alligator; wrong choices: northern river otter, round-tailed muskrat, Florida softshell turtle",
+     "result": "ok",
+     "source": "http://crocdoc.ifas.ufl.edu/publications/posters/ecologyofalligatorholes/",
+     "note": "UF: holes need 'Alligators to create and maintain the hole'. The otter dens in bank burrows, the round-tailed muskrat builds lodges of grass, the softshell buries itself in mud (Grokipedia pages); none makes or keeps gator holes."
+    },
+    {
+     "claim": "Context: the holes are the alligator's own home and dry-season refuges for fish and other water animals; a larder for alligators and wading birds; each hole needs an alligator; the park calls the alligator a keystone species",
+     "result": "ok",
+     "source": "https://www.nps.gov/ever/learn/nature/alligator.htm",
+     "note": "Sheltering animals 'become easy prey for alligators and other predators such as wading birds'; 'a keystone species of the park'. Big Cypress: refuges 'not only for the alligator, but also for fish, birds, and mammals'. UF: 'dry season refugia for aquatic organisms'."
+    }
+   ]
+  },
+  "62e6422888": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Vakkaru, a reef island in the Maldives built of reef sediment; Chris Perry's team censused sediment producers",
+     "result": "ok",
+     "source": "https://news-archive.exeter.ac.uk/2015/april/title_448166_en.html",
+     "note": "Perry, Kench, O'Leary, Morgan and Januchowski-Hartley, Geology 43(6): 503-506, 2015; 'the island of Vakkaru in the Maldives'."
+    },
+    {
+     "claim": "Key: parrotfish produced most of the new sand, grinding reef rock they bite off",
+     "result": "ok",
+     "source": "https://ore.exeter.ac.uk/repository/handle/10871/17081",
+     "note": "Abstract (via search): parrotfish generated '>85% of the 5.7 kg m-2 of new sand-grade sediment produced on the outer reef flat each year'. Exeter: they 'grind up coral during feeding and, after digesting the edible content, excrete the rest as sand'. The stem says 'the reef flat'; the paper's figure is the outer reef flat (the context says so)."
+    },
+    {
+     "claim": "Wrong choices: sea urchins, sea cucumbers, clams and snails",
+     "result": "ok",
+     "source": "https://ore.exeter.ac.uk/repository/handle/10871/17081",
+     "note": "With parrotfish at more than 85% and Halimeda a further 10%, no other producer can have made most of the sand; sea cucumbers rework sand rather than make new grains."
+    },
+    {
+     "claim": "Context: beak of fused teeth; a mill of teeth in the throat grinds the rock; the rest passes out as fine white sand; Halimeda, a chalky green seaweed, about a tenth, mostly gravel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Parrotfish",
+     "note": "'numerous small teeth fuse into dental plates forming a robust, parrot-like beak'; 'a specialized grinding apparatus in the throat formed by fused teeth'; 'excreting fine calcium carbonate sand'. Abstract: 'Halimeda (macroalgae) produce a further 10%, most as gravel-grade material'."
+    }
+   ]
+  },
+  "3b99986df4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A pileated pair digs a new nest hole each year in a dead or dying tree, entrance about 9 cm across",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/pileated-woodpecker.htm",
+     "note": "'Both sexes help build a new nest cavity each year, typically in a dead or decaying tree'; 'The opening averages 9 cm (3.5 in) wide'."
+    },
+    {
+     "claim": "Richard Bonar inspected pileated holes in the foothill forests of Alberta, Canada, over five years",
+     "result": "ok",
+     "source": "https://digitalcommons.usu.edu/aspen_bib/909",
+     "note": "J. Wildl. Manage. 64: 52-59 (2000): Foothills Model Forest, Alberta; 5-year study period."
+    },
+    {
+     "claim": "Key: many other kinds of animal, in two of every three; wrong choices: woodpeckers in nearly every hole, a few owls and squirrels in one in ten, nobody (most empty)",
+     "result": "ok",
+     "source": "https://digitalcommons.usu.edu/aspen_bib/909",
+     "note": "Abstract: pileateds used 44.6%, more than 18 other species 66.6%, 22.3% empty; every wrong choice is false."
+    },
+    {
+     "claim": "Context: big cavity-users such as the common goldeneye and the fisher cannot squeeze into smaller woodpeckers' holes, so they depend on the pileated's",
+     "result": "ok",
+     "source": "https://friresearch.ca/data/null/PWP_2003_11_InfoSheet_PileatedWoodpeckerSecondaryCavityUsersNoVacancy.pdf",
+     "note": "The Alberta project's info sheet (via search): pileated cavities are a key resource where large natural cavities are scarce; a flicker's hole would be 'an impossible squeeze' for a common goldeneye. NPS: fishers 'especially dependent on spacious pileated nest holes'. Wikipedia: goldeneyes use holes of large woodpeckers, 'specifically pileated', though also broken-limb cavities and nest boxes, so 'depend on' holds for the Alberta forests, not as an absolute."
+    }
+   ]
+  },
+  "48f513ab95": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Okavango hippos leave their pools at night to graze on islands and banks, walking the same trails along the swamp floor under the water",
+     "result": "ok",
+     "source": "https://science.uct.ac.za/node/4031",
+     "note": "New channels 'nucleate' on 'trails on the bed beneath the water used daily by hippos to access the vegetation on the island and banks'. Grokipedia Hippopotamus: they 'emerge from water at dusk to graze', foraging 'predominantly at night'."
+    },
+    {
+     "claim": "Terence McCarthy has studied how the delta changes for over 30 years",
+     "result": "ok",
+     "source": "https://news.uct.ac.za/article/-2015-09-22-complex-relationships-control-okavango",
+     "note": "UCT 2015: McCarthy (Wits) 'has devoted more than 30 years of research to the study of the Okavango Delta ecosystem'; still true."
+    },
+    {
+     "claim": "Key: the trails capture flowing water and wear into new channels",
+     "result": "ok",
+     "source": "https://news.uct.ac.za/article/-2015-09-22-complex-relationships-control-okavango",
+     "note": "'These networks of trails pick up surface flow from dying channels and erode to form new channels.'"
+    },
+    {
+     "claim": "Wrong choices: mud ridges that hold the water back; fill with papyrus that chokes the flow; stay shallow paths the water flows past",
+     "result": "ok",
+     "source": "https://dynamic-earth.blogspot.com/2008/05/hippo-turbation.html",
+     "note": "The trails erode into channels and are 'kept free of vegetation by hippo activity' (McCarthy, Ellery and Bloem 1998, as quoted), so none of the three holds. Papyrus does choke other Okavango channels, but not the hippo-kept trails the stem asks about."
+    },
+    {
+     "claim": "Context: trails draw water from dying channels, kept clear of plants by the hippos' traffic; channels shift; elephants walk trails between islands with less effect",
+     "result": "ok",
+     "source": "https://news.uct.ac.za/article/-2015-09-22-complex-relationships-control-okavango",
+     "note": "'Elephants too use trails to cross from island to island, but they have less of an impact'. The kept-clear point is McCarthy, Ellery and Bloem 1998 (African Journal of Ecology 36: 44-56), via a secondary account; the paper itself was not read."
+    }
+   ]
+  },
+  "abf146e6ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 6,250 wildebeest drown in an average year where the herds cross the Mara River in Kenya",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": "Subalusky, Dutton, Rosi and Post, PNAS 114: 7647 (2017): 2011-2015 surveys, '6,250 +/- 3,000 wildebeest carcasses per year' (Cary's press release rounds to about 6,200). The figure is a multi-year mean; 'about' covers it."
+    },
+    {
+     "claim": "Amanda Subalusky's team followed the drowned animals; soft parts gone within weeks",
+     "result": "ok",
+     "source": "https://www.caryinstitute.org/news-insights/press-release/wildebeest-feast-mass-drownings-fuel-mara-river-ecosystem",
+     "note": "'wildebeest soft tissue decomposes in 2-10 weeks'; Subalusky led the work (then at Yale)."
+    },
+    {
+     "claim": "Key: the bones lasted years, coated in a film fish fed on",
+     "result": "ok",
+     "source": "https://www.caryinstitute.org/news-insights/press-release/wildebeest-feast-mass-drownings-fuel-mara-river-ecosystem",
+     "note": "'bones persist for upwards of seven years'; biofilms on them made up '7-24% of the diet of three common fish species months after drowning events'."
+    },
+    {
+     "claim": "Wrong choices: rotted within weeks like the flesh; crocodiles swallowed most of them; lay bare with nothing feeding on them",
+     "result": "ok",
+     "source": "https://www.caryinstitute.org/news-insights/press-release/wildebeest-feast-mass-drownings-fuel-mara-river-ecosystem",
+     "note": "Bones outlast flesh by years; 'Nile crocodiles were estimated to eat just 2% of total carcass inputs'; the biofilm fed fish. All three false."
+    },
+    {
+     "claim": "Context: bones lasted about seven years, releasing phosphorus; the microbe film 7-24% of three fish kinds' food months later; crocodiles about 2%",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/wildebeest-serengeti-migration-carcasses",
+     "note": "Nat Geo: bones 'take around seven years to decay'; Cary: 'a long-term source of phosphorus' and the figures above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 9 questions check out. Several sources were read only as abstracts or through search snippets (Fairfax and Whittle 2020; Ramey et al. 2013, whose Pachyderm PDF could not be read; Perry et al. 2015; Desmond et al. 2000; Bonar 2000; McCarthy et al. 1998); nothing beyond what those abstracts and the university or agency accounts plainly say was relied on. Small notes, no change needed: the gopher tortoise camera season ran 2 June to 9 October 2014 ('one summer' is a fair simplification); the parrotfish figure is for the OUTER reef flat (the context says so; the stem says 'the reef flat'); goldeneyes also nest in broken-limb cavities and nest boxes, so 'depend on the pileated's' holds for the Alberta forests rather than everywhere; the 6,250 drownings a year is a 2011-2015 mean (plus or minus 3,000)."
+}

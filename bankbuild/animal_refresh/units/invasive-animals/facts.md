@@ -150,3 +150,13 @@ F28. In 2002 an angler caught a northern snakehead in a pond in Crofton, Marylan
 - Silver carp arrived by accident, or were brought to eat weeds or snails. They were brought on purpose for algae; grass carp ate weeds, black carp snails (F21, F23).
 - Snakeheads walk across country. Only young ones may wriggle short distances over land (F27).
 - Fire ants thrive in the US because the weather suits them better, or because US colonies have more queens. Porter's team ruled these out (F25).
+
+## Added in the revision (2026-12-12)
+F29. Correction to F28 (the fact-check and the lead's ruling): Maryland officials killed the Crofton snakeheads with a fish poison, rotenone; the question no longer says the pond was drained, and gives no counts. NBC's final count, from the pond and two others poisoned with it, was more than 1,000 young and six adults (the first day's count was about 100 young). The stem now says only that the poisoning showed the fish had bred there.
+  - https://grokipedia.com/page/Northern_snakehead ("applied rotenone—a piscicide toxic to fish"; "the first documented reproducing population in a Crofton, Maryland pond in June 2002, comprising at least one adult pair and juveniles")
+  - https://www.nbcnews.com/news/amp/wbna4864378 (state officials poisoned the Crofton pond and two others; "More than 1,000 juvenile snakeheads and six adults were recovered"; the man "dumped the fish into the Crofton pond, where they bred rapidly")
+  - https://en.wikipedia.org/wiki/Northern_snakehead (rotenone)
+
+F30. McCleery's rabbits outside the park (F3, re-keyed): at the control sites no rabbit was killed by a python, and 71 percent of the deaths whose cause could be attributed were by mammal predators, "most often" bobcats and coyotes, so no other cause (birds of prey, native snakes, pythons) can have been the commonest. The question keys "what most often killed them", as the USGS release words it.
+  - https://www.usgs.gov/news/national-news-release/new-study-sheds-light-mammal-declines-everglades-national-park (outside the park "they're most often the victims of bobcats and coyotes"; "no sign of a rabbit population in the areas where they released them in the park one year later")
+  - https://pubs.usgs.gov/publication/70144030 (abstract: "On control sites outside the park, no rabbits were killed by pythons and 71% of attributable marsh rabbit mortalities were classified as mammal predations")

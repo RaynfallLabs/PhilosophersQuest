@@ -1,0 +1,370 @@
+{
+ "unit": "leftover-parts",
+ "questions": {
+  "ac287c8efc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: pythons and boas carry a claw-like spur on each side of the vent (cloaca), the end of a reduced thigh bone (femur) covered by a horny (keratin) claw",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pelvic_spur",
+     "note": "'claw-like remnant of a vestigial hind limb' on each side of the cloaca; 'a reduced femur, covered by keratin'. Wikipedia Pelvic_spur: 'remnants of the femur bone, which is then covered by a corneal spur'."
+    },
+    {
+     "claim": "'In a few families': spurs in boas, pythons and a few small families (Tropidophiidae, Cylindrophiidae)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pelvic_spur",
+     "note": "Present in Booidea, Pythonoidea, Amerophidia and Cylindrophiidae."
+    },
+    {
+     "claim": "'Most snakes carry no trace': spurs and pelvic vestiges absent from Caenophidia, the most populous group, and from most blind snakes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pelvic_spur",
+     "note": "Absent in 'the most populous group within Alethinophidia, the Caenophidia'; 'Most members of Scolecophidia do not possess spurs'."
+    },
+    {
+     "claim": "Wrong choices: cobras and mambas (elapids), adders and rattlers (vipers), racers and ratsnakes (colubrids) have no spurs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pelvic_spur",
+     "note": "'Pelvic spurs and associated vestiges are entirely absent in Caenophidia', which the page says includes colubrids, vipers and elapids. Every 'adder' (viper, or the elapid death adder) is caenophidian too."
+    },
+    {
+     "claim": "Burmese python and boa constrictor have spurs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pelvic_spur",
+     "note": "Burmese python courtship (Gillingham and Chambers 1982); red-tailed boa, Boa constrictor (Anzai et al. 2023)."
+    },
+    {
+     "claim": "Context: the hip and thigh remnants have no link to the backbone and float in the muscle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Najash",
+     "note": "Sacrum and pelvic girdle 'absent in modern snakes, and in all other known fossil snakes as well'; older Wikipedia 'Anal spur' text (mirrored at https://en.wikipedia.com/wiki/Anal_spur): remnants 'have no connection with the spine' and 'float' in the muscle mass."
+    },
+    {
+     "claim": "Context: a male's spurs are bigger, and he strokes the female with them in courtship",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pelvic_spur",
+     "note": "'more pronounced and visible in male specimens'; 'used in the clasping and stimulation of females by males during courtship'. Grokipedia: males 'rub or poke' the female's body."
+    },
+    {
+     "claim": "Snakes descend from lizard-like, legged ancestors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Najash",
+     "note": "Najash and Dinilysia 'show how the body plan of snakes evolved from a lizard-like ancestor'."
+    }
+   ]
+  },
+  "fa7795ad94": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Najash rionegrina, from Rio Negro Province, Patagonia, Argentina; described by Apesteguia and Zaher (Nature, 2006) as a snake with robust hind legs and a sacrum",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Najash",
+     "note": "Paper title 'A Cretaceous terrestrial snake with robust hindlimbs and a sacrum'; Grokipedia gives the La Buitrera area, Rio Negro Province."
+    },
+    {
+     "claim": "'More than 90 million years ago'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Najash",
+     "note": "Sources differ: about 92 Ma (Scientific American), about 95 Ma (Grokipedia; 2019 coverage), 'nearly 100 million' (University of Alberta), and Wikipedia's infobox now gives Albian, about 111-106 Ma. Every figure is over 90, so the stem's wording survives."
+    },
+    {
+     "claim": "Key: its hip bones were joined to its backbone (a sacrum), which no living snake has",
+     "result": "ok",
+     "source": "https://bv.fapesp.br/en/publicacao/41877/the-anatomy-of-the-upper-cretaceous-snake-najash-rionegrina",
+     "note": "Zaher, Apesteguia and Scanferla 2009: 'the first known snake with a sacrum associated with robust, well-developed hind limbs'. Wikipedia: pelvis 'connected to the spine'; sacrum absent in modern snakes. Palci, Caldwell and Albino (J. Vert. Paleo. 2013) proposed 'alternative interpretations' of the sacrum and hind limbs; I could not read that paper, but Wikipedia and Grokipedia (current) still give the sacrum as fact."
+    },
+    {
+     "claim": "Wrong: hip bones floating loose in the muscles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Najash",
+     "note": "That is the living boas' and pythons' state, not Najash's."
+    },
+    {
+     "claim": "Wrong: hip bones tucked inside the rib cage",
+     "result": "ok",
+     "source": "https://bv.fapesp.br/en/publicacao/41877/the-anatomy-of-the-upper-cretaceous-snake-najash-rionegrina",
+     "note": "The limbed marine snakes' 'appendicular skeleton is enclosed by the rib cage, as in modern snakes'; Najash's legs extend outside the rib cage (Wikipedia, Grokipedia)."
+    },
+    {
+     "claim": "Wrong: hip bones shaped to carry flippers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Najash",
+     "note": "Najash comes from land-laid rocks (terrestrial Candeleros Formation) and had robust legs; nothing suggests flippers."
+    },
+    {
+     "claim": "Context: the legged fossil snakes from sea-floor rocks (Pachyrhachis, Haasiophis, Eupodophis) had leg bones inside the rib cage",
+     "result": "ok",
+     "source": "https://bv.fapesp.br/en/publicacao/41877/the-anatomy-of-the-upper-cretaceous-snake-najash-rionegrina",
+     "note": "'The latter three limbed marine fossil snakes ... lack a sacrum ... and their appendicular skeleton is enclosed by the rib cage'. Wikipedia Najash: all three 'found in marine environments'."
+    }
+   ]
+  },
+  "eed766af8c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Apteryx means 'wingless'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kiwi_(bird)",
+     "note": "Greek a- (without) + pteryx (wing); Save the Kiwi: 'Apteryx' meaning 'wingless'."
+    },
+    {
+     "claim": "Stem: 'no one ever sees a kiwi's wings'",
+     "result": "error",
+     "source": "https://animals.sandiegozoo.org/animals/kiwi",
+     "note": "Overstated (minor). The wings are 'completely hidden under the feathers', but they are seen whenever the feathers are parted: their length and claw are measured and described, which is how we know them. Fix: 'and a kiwi's wings never show'."
+    },
+    {
+     "claim": "Wing only about 3 cm long, hidden under the feathers",
+     "result": "ok",
+     "source": "https://animals.sandiegozoo.org/animals/kiwi",
+     "note": "'only about 1 inch (3 centimeters) long', 'completely hidden under the feathers'; Grokipedia 1-3 cm, 'completely concealed beneath the plumage'."
+    },
+    {
+     "claim": "Key: a small claw like a cat's at the tip",
+     "result": "ok",
+     "source": "https://savethekiwi.nz/about-kiwi/kiwi-facts/flightless/",
+     "note": "'a very small vestigial wing with a tiny cat-like claw on the end'; San Diego Zoo: 'a cat-like claw on the tip', nonfunctional."
+    },
+    {
+     "claim": "Wrong choices: a fighting spur, a tuft of stiff whiskers, a pad of bare skin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kiwi_(bird)",
+     "note": "The tip carries a claw. The kiwi's whiskers grow around its bill, not on the wing."
+    },
+    {
+     "claim": "Context: claw has no known use; no keel on the breastbone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kiwi_(bird)",
+     "note": "'sternum lacks a keel'; San Diego Zoo: the claw is nonfunctional."
+    },
+    {
+     "claim": "Context: the emu's wing is a stub under 20 cm long with a small claw at the tip",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emu",
+     "note": "Claw confirmed ('each wing having a small claw at the tip'). Length: Grokipedia says 'less than 20 centimeters', but Wikipedia gives the wing chord as 'around 20 cm'. Safer: 'about 20 centimetres long'."
+    }
+   ]
+  },
+  "f53e6caf88": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a young cave tetra begins to grow eyes, which stop growing, shrink and sink under the skin",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/07/000728082041.htm",
+     "note": "Cave fish 'begin to form eyes as embryos'; 'the young lens deteriorates'; the eye 'sinks into the orbit and is covered by a flap of skin'."
+    },
+    {
+     "claim": "River and cave tetras are the same species (Astyanax mexicanus)",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/07/000728082041.htm",
+     "note": "'fish of the exact same species'; Wikipedia Mexican_tetra: they interbreed with fertile young."
+    },
+    {
+     "claim": "Yoshiyuki Yamamoto and William Jeffery put a young river tetra's lens into one eye of a young cave tetra",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3594791",
+     "note": "Review: an embryonic surface-fish lens moved into a cavefish optic cup at about 1 day, 'done unilaterally, with the unoperated eye of the host serving as a control'. Names and University of Maryland from the release; Science, 28 July 2000."
+    },
+    {
+     "claim": "Key: the eye grew large, with a pupil and an iris",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/07/000728082041.htm",
+     "note": "After two months, 'a large restored eye with a distinct pupil, cornea and iris'. Later reviews note the rescued eye stayed smaller than a river fish's eye; 'large' is against the sunken cave eye, as the release says."
+    },
+    {
+     "claim": "Wrong choices: it shrank anyway; its new lens died; lens grew but eye shrank",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3594791",
+     "note": "The transplanted lens 'continued to grow and differentiate', and the eye grew."
+    },
+    {
+     "claim": "Context: the cave fish's own lens dies soon after the eye begins to form",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3594791",
+     "note": "'the lens is the first tissue to undergo cell death' (apoptosis at 1-3 days)."
+    },
+    {
+     "claim": "Context: within eight days an eye grew out from under the skin flap; after two months pupil, cornea, iris; no one could tell whether it saw",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/07/000728082041.htm",
+     "note": "All in the release ('can't say whether cave fish regain sight')."
+    },
+    {
+     "claim": "Context: a signal from the lens decides whether the eye grows",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/07/000728082041.htm",
+     "note": "Authors: 'evolutionary changes in an inductive signal from the lens are involved'; paper title 'Central role for the lens'. Child-level simplification, still true."
+    }
+   ]
+  },
+  "4a8ebf2853": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Blind cave tetras live in many separate caves in north-eastern Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexican_tetra",
+     "note": "About 30 cave populations in three areas; ScienceDaily 2008: caves in northeast Mexico."
+    },
+    {
+     "claim": "Richard Borowsky bred blind tetras from different caves with each other",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2008/01/080107120911.htm",
+     "note": "NYU; Current Biology (January 2008); four cave populations."
+    },
+    {
+     "claim": "Nearly 40 percent of the young in some crosses could see; tested by eyes following moving stripes",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/cross-breeding-restores-sight-to-blind-cavefish",
+     "note": "ScienceDaily: 'nearly 40 percent in some hybrid crosses'; National Geographic: 'reflexively follow a series of moving stripes', 'over a third' in the best cross."
+    },
+    {
+     "claim": "Key: the two caves' fish lost their eyes through different genes",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2008/01/080107120911.htm",
+     "note": "'genes that are mutated in one population that lead to blindness are different in other, independently evolved populations'."
+    },
+    {
+     "claim": "Wrong: same genes; the dark withered the parents' eyes; one blind ancestor for both caves",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/cross-breeding-restores-sight-to-blind-cavefish",
+     "note": "Each cave 'taken their own individual route, involving changes to different combinations of genes'; eye loss is inherited, and happened separately in separate caves."
+    },
+    {
+     "claim": "Context: a working copy from one parent made up for a broken copy from the other",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/cross-breeding-restores-sight-to-blind-cavefish",
+     "note": "Hybrids saw because each faulty gene was offset by a working version from the other parent."
+    }
+   ]
+  },
+  "91a24af83e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Now and then a horse is born with an extra toe, often with its own small hoof",
+     "result": "ok",
+     "source": "https://synapse.koreamed.org/articles/1041722",
+     "note": "Carstanjen et al., J Vet Sci 2007, polydactyly with a 'supplementary hoof'; Frontiers 2019: 'occasional individuals of modern Equus possess complete additional digits as an atavism'."
+    },
+    {
+     "claim": "Othniel Marsh, the fossil hunter, studied such horses",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_16/December_1879/Many-Toed_Horses",
+     "note": "Marsh of Yale examined a polydactyl horse 'with some care' and wrote on 'Polydactyle Horses, Recent and Extinct' (1879) and 'Recent polydactyle horses' (1892). Grokipedia: 'an American paleontologist'."
+    },
+    {
+     "claim": "Key: the extra toe grows from the lower end of a splint bone beside the cannon bone",
+     "result": "ok",
+     "source": "https://synapse.koreamed.org/articles/1041722",
+     "note": "'In the developmental or atavistic form, the digit usually derives from the distal end of the splint bone'; Prentiss (Popular Science Monthly 1906): 'Marsh has since observed the development of an extra digit from one of the splint bones'."
+    },
+    {
+     "claim": "Wrong: the ulna, a wrist bone in the knee, a bone at the back of the fetlock",
+     "result": "ok",
+     "source": "https://synapse.koreamed.org/articles/1041722",
+     "note": "None is Marsh's bone. The rarer 'teratogenic' form splits the main digit's bones, not a wrist bone, and the stem fixes the case to Marsh's observation."
+    },
+    {
+     "claim": "Context: horse stands on one toe; the two splint bones are left from two side toes (II and IV)",
+     "result": "ok",
+     "source": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00119/full",
+     "note": "'retain only the proximal shafts of the medial (second) and lateral (fourth) metapodials' as splint bones; a single main digit (the third)."
+    },
+    {
+     "claim": "Context: the extra toe is a throwback to many-toed ancestors",
+     "result": "ok",
+     "source": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2019.00119/full",
+     "note": "'as an atavism'."
+    }
+   ]
+  },
+  "c4cdfdf796": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ostrich wings span about 2 metres and cannot lift it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Common_ostrich",
+     "note": "'spanning about 2 meters but incapable of sustaining flight'; Wikipedia 'about 2 m'."
+    },
+    {
+     "claim": "Nina Schaller's team watched hand-raised ostriches and tested ostrich feathers in streams of moving air",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100630213614.htm",
+     "note": "Release: 'long-term observations of hand-raised ostriches, model calculations and air-stream experiments' (SEB conference, Prague, 2010; no peer-reviewed paper found). That feathers were set in the air streams comes from the LiveScience account (https://www.livescience.com/6657-ostrich-wings-explain-mystery-flightless-dinosaurs.html, read through a search result; the page refused a direct fetch)."
+    },
+    {
+     "claim": "Key: the wings help it brake and turn sharply",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100630213614.htm",
+     "note": "'consistently use their wings during rapid breaking, turning and zigzag manoeuvres', 'air-rudders and braking aids'; Wikipedia repeats it."
+    },
+    {
+     "claim": "Wrong: glides; pushing forward like oars; hanging loose and useless",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2010/06/100630213614.htm",
+     "note": "None is reported; the finding is braking and steering, against the old view that the wings did nothing in running."
+    },
+    {
+     "claim": "Context: the wings cover the bare skin of the thighs to keep warm; a male shows them in courtship",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_ostrich",
+     "note": "'cover the naked skin of the upper legs and flanks to conserve heat'; 'The cock performs with his wings, alternating wing beats'. Grokipedia: males' 'wing-flapping dances'."
+    }
+   ]
+  },
+  "e7d3f6892d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: the olm 'lives its whole life in total darkness'",
+     "result": "error",
+     "source": "https://www.pubmed.gov/38329178/",
+     "note": "Manenti et al., Ecology 2024 ('Wandering outside of the Styx'): olms were regularly found in surface springs in north-eastern Italy, by day and by night (in one spring in 64% of surveys; Gizmodo's account: https://gizmodo.com/dragon-blind-cave-salamanders-surface-behavior-study-1851329701). Fix: 'spends nearly all its life in the dark, in the waters under the rock'."
+    },
+    {
+     "claim": "A pale salamander of the flooded caves of south-eastern Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Olm",
+     "note": "'endemic to the subterranean freshwater systems of the Dinaric Karst spanning southeastern Europe'; entirely aquatic. Wikipedia now splits Proteus into nine species (2026); the stem says 'an olm' and names no species, so it survives."
+    },
+    {
+     "claim": "Eyes normal at hatching, then stop growing, shrink and end up under the skin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olm",
+     "note": "'Larvae have normal eyes, but development soon stops and they start regressing', atrophying after four months; 'The regressed eyes are covered by a layer of skin'."
+    },
+    {
+     "claim": "Key: it moves away from light",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olm",
+     "note": "'Although blind, olms will avoid light'; Gizmodo (2022 brain-scan story): shine a light near an olm and 'it would likely flee'."
+    },
+    {
+     "claim": "Wrong: takes no notice; swims toward the light; freezes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olm",
+     "note": "Its eyes and skin sense light and it avoids light; no source reports freezing or approach."
+    },
+    {
+     "claim": "Context: buried eyes and the skin still sense light",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olm",
+     "note": "'The eyes are regressed, but retain sensitivity'; 'the skin itself is also sensitive to light'. ADW: eyes 'retain some light sensitivity'."
+    },
+    {
+     "claim": "Context: in light the pale skin slowly darkens, and pales again in the dark",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Proteus_anguinus/",
+     "note": "'When exposed to light, the skin turns dark violet to black'; 'Darkening of the skin is reversed when it is returned to the darkness'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two stem errors, both small wording fixes: the kiwi stem's 'no one ever sees a kiwi's wings' overstates (they are hidden, not unseen), and the olm stem's 'lives its whole life in total darkness' is contradicted by Manenti et al. 2024 (olms regularly found in surface springs in Italy). Smaller points: the emu's wing is 'about 20 cm' (Wikipedia) or 'under 20 cm' (Grokipedia), so 'about 20 centimetres' is safer; Najash's age varies by source (92 to 111 million years), all over 90; Palci et al. 2013 offered other readings of Najash's sacrum (not readable), but current sources keep it; the olm genus was split into nine species in 2026 (Wikipedia), so keep the species unnamed. The ostrich feathers-in-air-streams detail rests on LiveScience, read through a search result. Grep of the science, history, geography and cooking banks found no stem keying these leftover parts."
+}

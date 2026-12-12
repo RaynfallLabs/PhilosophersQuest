@@ -1,12 +1,13 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "e1ab7ec637": {
+  "ba8269bb0f": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 402 > 320"
+    "length_budget: length_budget: stem 473 > 320",
+    "voice: long(83>70)"
    ],
    "flag": []
   },
@@ -38,24 +39,24 @@
    ],
    "flag": []
   },
-  "01267a939d": {
+  "4dcc66edc2": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "419c82f40a": {
+  "eba3b57651": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "80a2e2b2c6": {
+  "5271bede17": {
    "fail": [],
-   "warn": [],
-   "info": [
-    "length_budget: length_budget: stem 344 > 320"
+   "warn": [
+    "wonder_bias_check: wonder_bias_check: stem lacks any wonder signal (no behavior, biology vocab, number, or comparative framing)"
    ],
+   "info": [],
    "flag": []
   },
   "fd3751d8d1": {

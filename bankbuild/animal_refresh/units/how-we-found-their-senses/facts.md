@@ -125,3 +125,9 @@ F22. The team's idea for why: instead of comparing one receptor's signal with an
 - More colour receptors means sharper colour vision: the mantis shrimp "sees colours we can't imagine". It is worse than people and bees at telling close colours apart (F21).
 - Elephants react to any elephant's alarm. They answered only the alarms of elephants they knew (F20).
 - The star-nosed mole's star is a nose, or senses electricity. It is a touch organ with a fovea (F18; "senses electricity" is never offered as a choice, per T2).
+
+## Added in the revision (2026-12-12)
+F23. The grey-card logic: bees that saw the coloured card as a shade of grey would visit several cards (one or more greys as well), but bees with colour vision visited only the coloured card; von Frisch's bees trained to blue visited the blue card and ignored all the greys. So "to every card alike" and "to the darkest grey cards" are wrong. (Grokipedia and Wikipedia say bees cannot tell red from black, but no source found describes von Frisch's result for bees trained to a red card, so no question keys it.)
+  - https://en.wikipedia.org/wiki/Karl_von_Frisch (bees that saw the colour as grey would visit several cards, but bees with colour vision visited only the coloured card; bees cannot distinguish red from black)
+  - https://www.scientificamerican.com/blog/not-bad-science/inside-the-wonderful-world-of-bee-cognition-how-it-all-began/ ("they visited the blue card and ignored all the grey ones")
+  - https://grokipedia.com/page/Karl_von_Frisch (bees "failed to distinguish red from black")
