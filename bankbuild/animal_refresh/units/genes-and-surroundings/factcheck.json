@@ -1,0 +1,114 @@
+{
+ "unit": "genes-and-surroundings",
+ "questions": {
+  "401d7f9b00": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Belgian Blue double muscling comes from an inherited broken (non-working) myostatin gene, a protein that normally brakes muscle growth", "result": "ok", "source": "https://grokipedia.com/page/Belgian_Blue", "note": "Grokipedia: 'an 11-base pair deletion in the third exon'; myostatin 'normally acts as a negative regulator of skeletal muscle growth'. Wikipedia: 'a heritable condition caused by a deletion in the myostatin gene'."},
+    {"claim": "Stem: double muscling is the breeders' name; shoulders, back and thighs bulge in rounded lumps; far less fat", "result": "ok", "source": "https://en.wikipedia.org/wiki/Belgian_Blue", "note": "Wikipedia: mutation 'interferes with fat deposition, resulting in very lean meat'; Drovers breed profile (via search): rounded outline, heavy muscling in shoulder, back, loin and rump."},
+    {"claim": "Wrong: muscle-building hormones given to calves", "result": "ok", "source": "https://en.wikipedia.org/wiki/Belgian_Blue", "note": "The build is genetic; no source ties it to hormones (hormone growth promoters are in any case banned in the EU)."},
+    {"claim": "Wrong: a high-protein diet from birth", "result": "ok", "source": "https://grokipedia.com/page/Belgian_Blue", "note": "Diet does not cause double muscling; the deletion does."},
+    {"claim": "Wrong: years of hard work pulling carts", "result": "ok", "source": "https://grokipedia.com/page/Belgian_Blue", "note": "Wrong: an inherited trait of a beef breed."},
+    {"claim": "Context: with the brake gone, muscles grow extra fibres", "result": "ok", "source": "https://en.wikipedia.org/wiki/Belgian_Blue", "note": "Wikipedia: 'an increased number of muscle fibres (hyperplasia)'."},
+    {"claim": "Context: mice bred without the gene grew muscles two to three times as heavy", "result": "ok", "source": "https://pubmed.ncbi.nlm.nih.gov/9139826/", "note": "McPherron, Lawler and Lee, Nature 1997: individual muscles of mutant mice 'weigh 2-3 times more' (abstract via search; Grokipedia Myostatin: 'twofold to threefold')."},
+    {"claim": "Context: whippets with one broken copy are among the fastest racers", "result": "ok", "source": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0030079", "note": "Mosher et al. 2007 author summary: heterozygotes 'are among the fastest dogs in competitive racing events'."}
+   ]
+  },
+  "c0241f00d3": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: the biggest Keller Lake goldfish (2021) was about 46 cm (18 inches)", "result": "ok", "source": "https://www.upi.com/Odd_News/2021/07/13/goldfish-Keller-Lake-Burnsville-Minnesota/7151626204535/", "note": "UPI: 18 more fish on the second survey; the largest 'was 18 inches and weighed 4 pounds' (45.7 cm, 1.8 kg; CTV gives 46 cm and 1.8 kg)."},
+    {"claim": "Wrong: about 15 cm, about 25 cm", "result": "ok", "source": "https://www.upi.com/Odd_News/2021/07/13/goldfish-Keller-Lake-Burnsville-Minnesota/7151626204535/", "note": "Even the first batch held fish up to a foot (30 cm); the largest was 18 inches."},
+    {"claim": "Wrong: about 90 cm", "result": "ok", "source": "https://grokipedia.com/page/Goldfish", "note": "Far beyond any goldfish; the largest known is about 48 cm."},
+    {"claim": "Stem: 'City workers checking the water ... netted goldfish'", "result": "uncertain", "source": "https://www.bangordailynews.com/2021/07/13/nation/giant-goldfish-are-taking-over-a-minnesota-lake/", "note": "The survey was the city's water-quality project, but run with Carp Solutions, a private firm, by boat electrofishing (stunned fish then netted); UPI and CBS say only 'officials' or 'the city'. 'City workers' may not be strictly true. Fix: 'A city survey of the water of Keller Lake, in Burnsville, Minnesota, in 2021 netted goldfish...'."},
+    {"claim": "Stem: most likely unwanted pets that people had dumped there", "result": "ok", "source": "https://www.cbsnews.com/minnesota/news/football-sized-goldfish-burnsville-lakes-minnesota-waterways/", "note": "Officials blamed released pets without tracing these fish; 'most likely' is the right hedge."},
+    {"claim": "Stem and context: in a small unfiltered bowl a goldfish is stunted by low oxygen and its own waste; 'grows only to fit its tank' is a myth", "result": "ok", "source": "https://grokipedia.com/page/Goldfish", "note": "Grokipedia calls the belief that goldfish 'naturally adjust their growth to fit the size of their enclosure' a misconception; small unfiltered bowls bring low oxygen and ammonia build-up (Wikipedia: 'low oxygen and very high ammonia/nitrite levels')."},
+    {"claim": "Context: wild goldfish can pass 40 cm; this one about 1.8 kg", "result": "ok", "source": "https://en.wikipedia.org/wiki/Goldfish", "note": "Wikipedia: wild goldfish up to 41 cm; largest recorded about 48 cm."}
+   ]
+  },
+  "29d1d33f58": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: fed no carotenoids, the flamingos fade toward white as new feathers grow in", "result": "ok", "source": "https://grokipedia.com/page/American_flamingo", "note": "Grokipedia: without carotenoids feathers fade 'to white or pale pink within months'. Webexhibits: 'new feather growth that is very pale; the existing pigment is lost through molting'."},
+    {"claim": "Wrong: stay just as red since genes set it", "result": "ok", "source": "https://grokipedia.com/page/American_flamingo", "note": "Colour is 'primarily due to the deposition of dietary carotenoids'."},
+    {"claim": "Wrong: turn white within the first few days", "result": "ok", "source": "https://webexhibits.org/causesofcolor/7D.html", "note": "Pigment already in grown feathers stays until moulted; the change takes months."},
+    {"claim": "Wrong: grow redder with age", "result": "ok", "source": "https://grokipedia.com/page/American_flamingo", "note": "Without dietary carotenoids they pale."},
+    {"claim": "Stem: American flamingos deep pinkish red", "result": "ok", "source": "https://grokipedia.com/page/American_flamingo", "note": "'vibrant pink to deep red coloration'."},
+    {"claim": "Context: carotenoids from algae and tiny shrimp laid into each growing feather; flamingo makes no pink of its own", "result": "ok", "source": "https://grokipedia.com/page/Flamingo", "note": "Carotenoids from algae, cyanobacteria and brine shrimp are 'deposited into the feathers during growth and molting'; animals cannot make carotenoids."},
+    {"claim": "Context: zoos add canthaxanthin to the food", "result": "ok", "source": "https://grokipedia.com/page/American_flamingo", "note": "Captive birds need 'synthetic astaxanthin or canthaxanthin'."},
+    {"claim": "Context: chicks hatch grey and turn pink over two or three years", "result": "ok", "source": "https://grokipedia.com/page/American_flamingo", "note": "Grayish down; brownish juveniles; pink 'intensifying over 2-3 years'."}
+   ]
+  },
+  "2adf2956a2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Himalayan rabbit white except dark ears, nose, feet and tail", "result": "ok", "source": "https://extension.oregonstate.edu/animals-livestock/poultry-rabbits/understanding-genetics-behind-rabbit-coat-colors-part-2-coat", "note": "Oregon State Extension: 'a white coat with dark ears, nose, feet, and tail'. Wikipedia: dark ears, socks, boots, scut and nose spot."},
+    {"claim": "Key: a shaved back patch cooled with an ice pack regrows black fur", "result": "ok", "source": "https://thewonderofscience.com/phenomenon/2018/5/14/ice-turns-himalayan-rabbits-black", "note": "'In a classic genetics experiment a Himalayan is shaved and then an ice pack is placed on its back. The fur grows back black in the location that was cooled.' Backed by Wikipedia: Himalayans chilled (below about 7 C) turn black, 'a phenocopy of the black rabbit'. The original paper (Schultz 1915) was not read; the teaching account is consistent."},
+    {"claim": "Wrong: white fur like the rest of its back", "result": "ok", "source": "https://en.wikipedia.org/wiki/Himalayan_rabbit", "note": "Cooled skin grows dark fur."},
+    {"claim": "Wrong: thick white winter-coat fur", "result": "ok", "source": "https://en.wikipedia.org/wiki/Himalayan_rabbit", "note": "Cold darkens the fur."},
+    {"claim": "Wrong: no fur until the skin was warm", "result": "ok", "source": "https://thewonderofscience.com/phenomenon/2018/5/14/ice-turns-himalayan-rabbits-black", "note": "Fur grows back, black."},
+    {"claim": "Context: the colour enzyme works only where skin is cool, below about 35 C", "result": "ok", "source": "https://grokipedia.com/page/Himalayan_rabbit", "note": "Tyrosinase 'functions optimally at lower temperatures below approximately 35 C'; torso about 39 C."},
+    {"claim": "Context: Siamese cats carry the same kind of enzyme; kittens born cream to white in the warm womb, darken later", "result": "ok", "source": "https://en.wikipedia.org/wiki/Siamese_cat", "note": "Wikipedia: heat-sensitive tyrosinase active in cooler (< 33 C) skin; 'Siamese kittens are cream to white at birth'; darken with age. National Geographic and others: kittens born white because the womb is uniformly warm."}
+   ]
+  },
+  "fdd6bc3c39": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: Ferguson and Joanen found levee nests (about 34 C) hatch males, marsh nests (about 30 C) females", "result": "ok", "source": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/6558127", "note": "Nature 1982 abstract: 'Natural nests constructed on levees are hotter (34 C) than those constructed on wet marsh (30 C)'; levee nests hatch males, marsh nests females."},
+    {"claim": "Wrong: females on levees, males in marsh; half and half; males in both", "result": "ok", "source": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/6558127", "note": "All three contradict the paper (all females at 30 C or below, all males at 34 C or above)."},
+    {"claim": "Stem: Mark Ferguson and Ted Joanen; Louisiana; mound nests of plants", "result": "ok", "source": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/6558127", "note": "Ferguson (Queen's University Belfast) and Joanen (Louisiana Wildlife and Fisheries Commission), Nature 296: 850-853."},
+    {"claim": "Context: 'the nest's warmth in the early weeks decides it'", "result": "error", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5393338", "note": "Ferguson and Joanen put the sensitive period at days 7-21, but the window used since Lang and Andrews (1994) is embryonic stages 21-24, roughly days 31-46 after laying of a roughly 65-day incubation; newer work finds sensitivity from stage 15 (about day 18-20). That is the middle of incubation, not the early weeks. Fix: 'the nest's warmth in the middle weeks of incubation decides it' (or drop 'in the early weeks')."},
+    {"claim": "Context: all females at 30 C or below, all males at 34 C or above (their incubated eggs)", "result": "ok", "source": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/6558127", "note": "As the abstract gives it."},
+    {"claim": "Context: in loggerheads warm sand makes females", "result": "ok", "source": "https://www.fisheries.noaa.gov/species/loggerhead-turtle", "note": "'cooler temperatures produce males and warmer temperatures produce females'."},
+    {"claim": "Context: later work found the very hottest alligator eggs tend to hatch females again", "result": "ok", "source": "https://www.discoverwildlife.com/reptiles/alligator-incubation-temperature", "note": "Parrott and Ebey (Journal of Experimental Biology): 30-31 C females, 32-33 C males, above 36 C females again, the shift possibly from near 34 C. The key stays safe because the stem ties it to Ferguson and Joanen's finding; the judge's 'What did they find hatched...' would tie it tighter."}
+   ]
+  },
+  "da634dca15": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: a loggerhead lays about a hundred eggs in one nest", "result": "ok", "source": "https://www.fisheries.noaa.gov/species/loggerhead-turtle", "note": "NOAA: 'Each nest contains about 100 eggs' (Wikipedia: average 112.4)."},
+    {"claim": "Key: eggs at a steady 32 C hatch females, at 28 C males", "result": "ok", "source": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle", "note": "'eggs kept at a constant incubating temperature of 32 C become females. Eggs incubating at 28 C become males.' Yntema and Mrosovsky 1982 (Can. J. Zool. 60: 1012-1016): 32 C and above all female, 28 C and below all male."},
+    {"claim": "Stem: biologists split eggs between incubators at 32 C and 28 C", "result": "ok", "source": "https://scilit.com/publications/b2c4a564f2fac4fcebb5087da19f10d6", "note": "Yntema and Mrosovsky incubated loggerhead eggs at constant temperatures from 24 to 34 C; the stem's set-up is a fair generic description."},
+    {"claim": "Wrong: males warm, females cool; half of each; males warm and none cool", "result": "ok", "source": "https://www.fisheries.noaa.gov/species/loggerhead-turtle", "note": "All contradict the result; 28 C eggs hatch (as males)."},
+    {"claim": "Context: a steady 30 C gives about equal numbers", "result": "ok", "source": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle", "note": "'An incubation temperature of 30 C results in an equal ratio'. Pivotal temperature varies by population, about 28.5-30 C; 'about equal' is safe."},
+    {"claim": "Context: warmer beaches may tip the balance toward females; alligators the other way", "result": "ok", "source": "https://www.fisheries.noaa.gov/species/loggerhead-turtle", "note": "NOAA: higher sand temperatures may 'alter the ratio of male and female hatchlings'; Wikipedia: warm sites gave 87-99% females."}
+   ]
+  },
+  "c648dc603a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: emergency queens come from young worker (female) larvae kept on royal jelly", "result": "ok", "source": "https://en.wikipedia.org/wiki/Queen_bee", "note": "Workers pick 'several brood cells where a larva has just emerged' and flood them with royal jelly. PSU Extension: 'all female larvae under three days old' can become a queen. Grokipedia Queen bee: workers select young worker larvae less than three days old."},
+    {"claim": "Wrong: queen eggs laid in reserve", "result": "ok", "source": "https://en.wikipedia.org/wiki/Queen_bee", "note": "'Any fertilized egg has the potential to become a queen'; diet decides, there are no queen eggs."},
+    {"claim": "Wrong: drone larvae on royal jelly", "result": "ok", "source": "https://en.wikipedia.org/wiki/Queen_bee", "note": "Drones come from unfertilised eggs and are male; they cannot become queens."},
+    {"claim": "Wrong: grown workers fed extra royal jelly", "result": "ok", "source": "https://extension.psu.edu/an-introduction-to-queen-honey-bee-development", "note": "Only larvae under about three days old can become queens."},
+    {"claim": "Stem: big peanut-shaped cells hanging down from the comb", "result": "ok", "source": "https://en.wikipedia.org/wiki/Queen_bee", "note": "'The fully constructed queen cells have a peanut-like shape'; emergency cells 'protrude vertically from the face of the brood comb'."},
+    {"claim": "Context: queen larvae fed only royal jelly; worker larvae switched after about three days to a mix with pollen and honey", "result": "ok", "source": "https://grokipedia.com/page/Royal_jelly", "note": "Grokipedia: worker larvae 'switched after day three to a mixture of pollen, nectar, and honey'; queen larvae 'fed solely royal jelly'. PSU: switch to worker jelly on the third day."},
+    {"claim": "Context: queen about 16 days egg to adult; lives for years; summer worker about six weeks", "result": "ok", "source": "https://extension.psu.edu/an-introduction-to-queen-honey-bee-development", "note": "PSU: 'about 16 days from egg to queen'; queens 'can live seven or more years'. Grokipedia Royal jelly: '6 weeks typical for summer workers'."}
+   ]
+  },
+  "076917468a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: a lone-raised nymph is green and shy; a crowd-raised one black and yellow and seeks company", "result": "ok", "source": "https://grokipedia.com/page/Desert_locust", "note": "Solitarious nymphs 'pale green or brown', 'actively avoid conspecifics'; gregarious nymphs 'a black background with yellow or orange spots', attracted to each other. 'Green' is the usual child-level simplification (some are brown); 'green or brown' would be exact if wanted."},
+    {"claim": "Stem: Simpson's team stroked lone nymphs with a fine paintbrush a few seconds every minute for four hours, one body part per nymph", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC31149/", "note": "Simpson, Despland, Hagele and Dodgson, PNAS 2001: a fine paintbrush '5 s every 60 s' for 4 h, one region per insect; 170 final-instar solitarious nymphs."},
+    {"claim": "Key: touching the outer side of a hind leg made them gregarious", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC31149/", "note": "Only the 'outer face of a hind femur' gave a significant switch (p = 0.010). Hind tibia and tarsus did not, but neither is a choice, so the simplification holds; the context names the thigh."},
+    {"claim": "Wrong: feelers, face and mouthparts, wing pads", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC31149/", "note": "Antennae p = 0.751, face p = 0.755, mouthparts p = 0.199, wing pads p = 0.999: no effect."},
+    {"claim": "Context: feelers, face, mouthparts, wing pads and six other places did not", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC31149/", "note": "Eleven regions in all: the hind femur plus ten others (four named plus six) = correct."},
+    {"claim": "Context: crowd jostling of hind legs releases serotonin, switching a lone locust within hours", "result": "ok", "source": "https://www.cam.ac.uk/research/news/a-brain-chemical-changes-locusts-from-harmless-grasshoppers-to-swarming-pests", "note": "Anstey et al., Science 2009: gregarious 'in just two hours' by tickling the hind legs; a threefold, brief rise of serotonin in the thoracic nervous system; blocking serotonin stopped the change."}
+   ]
+  },
+  "9c932c83d4": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Stem: a water flea is a tiny pond crustacean that grows a tall, pointed helmet at the scent of phantom midge (Chaoborus) larvae", "result": "ok", "source": "https://grokipedia.com/page/Daphnia", "note": "Daphnia are small crustaceans; helmets 'mainly triggered by predator kairomones'. Frontiers (Graeve et al. 2021): D. cucullata expresses plasticity 'in form of helmets, when exposed to predator cues'; Agrawal et al. used cues from dipteran (Chaoborus) larvae."},
+    {"claim": "Stem: Agrawal, Laforsch and Tollrian raised mothers in scented and clean water; the young were not attacked", "result": "ok", "source": "https://www.ucdavis.edu/news/plant-and-animal-moms-pass-defensive-vigor-their-young", "note": "UC Davis release: one group raised in kairomone water, the other in a 'kairomone-free environment'; Tollrian and Laforsch (Munich) with Agrawal. Nature 401: 60-63 (1999). The release does not say in which water the young were raised (the judge's clarity point stands; the stem makes no claim about it)."},
+    {"claim": "Key: the scented mothers' young had bigger helmets", "result": "ok", "source": "https://www.ucdavis.edu/news/plant-and-animal-moms-pass-defensive-vigor-their-young", "note": "Offspring of exposed mothers 'always had larger helmets'. Frontiers 2021: 'the offspring of Chaoborus-exposed mothers express significantly larger defenses than the offspring of non-exposed mothers'."},
+    {"claim": "Wrong: same size; smaller; no helmets at first", "result": "ok", "source": "https://frontiersin.org/articles/10.3389/fevo.2021.637421/full", "note": "All contradict the result."},
+    {"claim": "Context: 'the tendency reached their grandchildren too'", "result": "uncertain", "source": "https://www.ucdavis.edu/news/plant-and-animal-moms-pass-defensive-vigor-their-young", "note": "The UC Davis release says the tendency 'was passed from kairamone-exposed Daphnia to their grandchildren', but Graeve et al. 2021 (https://frontiersin.org/articles/10.3389/fevo.2021.637421/full), citing the same paper, say 'In D. cucullata the TGP effect disappeared, after the disappearance of the predator cue'. The paper itself could not be read, so whether grandchildren raised without the cue kept bigger helmets is unclear. Fix: drop the grandchildren clause (it is not keyed), or say 'and in the lab the effect could reach a second generation while the scent stayed'."},
+    {"claim": "Context: a helmet makes a water flea harder for a small-mouthed hunter to swallow", "result": "ok", "source": "https://www.scientificamerican.com/blog/artful-amoeba/predator-no-problem-water-fleas-grow-weapons/", "note": "Helmets and spines make them harder for gape-limited predators such as Chaoborus larvae to eat."},
+    {"claim": "Context: the defence comes from her surroundings, not from a change in her genes", "result": "ok", "source": "https://frontiersin.org/articles/10.3389/fevo.2021.637421/full", "note": "Transgenerational plasticity, a maternal effect; Daphnia females bear clones, so the young share the mother's genes either way."}
+   ]
+  }
+ },
+ "unit_notes": "9 questions: 6 ok, 1 error, 2 uncertain; every key holds. The error is context-only (alligator: 'the early weeks' is Ferguson and Joanen's 1982 window, since revised to the middle of incubation). The uncertainties: Keller Lake's survey was run by the city with a private firm (Carp Solutions) by electrofishing, so 'City workers ... netted' is loose; and the water-flea context's grandchildren claim, which a 2021 review of the same paper seems to contradict. Sources not read directly: the Agrawal et al. 1999 Nature paper (abstract withheld by publisher), Schultz 1915 (the rabbit ice-pack test rests on teaching accounts plus Wikipedia's cold-induced black coat). Two dates to watch: the Parrott and Ebey alligator model is reported in a November 2026 article."
+}

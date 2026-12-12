@@ -1,0 +1,418 @@
+{
+ "unit": "fakes-and-doubted-animals",
+ "questions": {
+  "56f7f4c7cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Archaeoraptor unveiled in 1999 (press conference 15 Oct 1999, National Geographic Nov 1999) as a missing link, feathered, from Liaoning, bird's body and long bony tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Archaeoraptor",
+     "note": "Grokipedia: Sloan's article called it a 'true missing link' with 'a long, bony tail'; Liaoning Province, Yixian Formation. Wikipedia agrees on 15 October 1999."
+    },
+    {
+     "claim": "Liaoning rock splits into two slabs, each a mirror-image half of the same skeleton (slab and counterslab)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archaeoraptor",
+     "note": "Wikipedia: the fossil had been completed 'using both slab and counterslab'; Science News (https://www.sciencenews.org/?p=31765): when fossil-bearing rocks are split they often break into two fossils, and Xu's two tails were mirror images from one individual."
+    },
+    {
+     "claim": "Xu Xing tracked down another slab whose tail was the exact mirror image of Archaeoraptor's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archaeoraptor",
+     "note": "Wikipedia: the tail 'corresponded so exactly ... that it had to be the counterslab'; 'two matching yellow oxide stains'. Science News quotes Xu: the two tails are mirror images of each other, from the same individual."
+    },
+    {
+     "claim": "Key: the tail was Microraptor, a small dinosaur",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archaeoraptor",
+     "note": "'The tail is part of the holotype of Microraptor zhaoianus, a small winged dromaeosaur named in 2000.' Grokipedia agrees (Xu's 2000 description)."
+    },
+    {
+     "claim": "Wrong: Confuciusornis, an early bird",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Archaeoraptor",
+     "note": "The tail is Microraptor's. (Grokipedia's page muddles the BODY as Confuciusornis in one passage, never the tail; Wikipedia gives the body as Yanornis.)"
+    },
+    {
+     "claim": "Wrong: the same bird as its body",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archaeoraptor",
+     "note": "Body is Yanornis, tail Microraptor: different animals."
+    },
+    {
+     "claim": "Wrong: a pterosaur",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archaeoraptor",
+     "note": "No pterosaur in the composite."
+    },
+    {
+     "claim": "Context: two yellow stains; Xu's team named Microraptor in 2000; a little meat-eating dinosaur",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archaeoraptor",
+     "note": "Microraptor zhaoianus, Xu, Zhou and Wang 2000, a dromaeosaurid."
+    },
+    {
+     "claim": "Context: the front half an early bird 'later named Yanornis'; a farmer cemented pieces of different fossils together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archaeoraptor",
+     "note": "Zhou et al. 2002: head and upper body belong to Yanornis; a farmer 'cemented several of these pieces together to make a more complete-looking fossil'. Wording nit: Yanornis was named (2001) from other fossils and the front half identified as it in 2002, so 'later identified as Yanornis' is more exact than 'later named'."
+    }
+   ]
+  },
+  "c37c35e2d5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Barnum showed the Feejee mermaid at his American Museum in New York in 1842",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji_mermaid",
+     "note": "'exhibited the original in Barnum's American Museum in New York in 1842' (first a week at Concert Hall, per hoaxes.org; Grokipedia: American Museum, July 1842)."
+    },
+    {
+     "claim": "Shrivelled, dark creature with face, arms, scaly tail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji_mermaid",
+     "note": "Barnum: 'an ugly, dried-up, black-looking, diminutive specimen, about 3 feet long', arms thrown up; fish scales."
+    },
+    {
+     "claim": "A naturalist Barnum consulted would not vouch for it",
+     "result": "ok",
+     "source": "https://hoaxes.org/archive/permalink/the_feejee_mermaid",
+     "note": "Wikipedia: Barnum 'had a naturalist examine it who would not attest to its authenticity'; hoaxes.org: the naturalist assured him it was fake. (Grokipedia says no real naturalist was consulted, conflating him with the hired fake 'Dr. Griffin'; two sources outweigh it.)"
+    },
+    {
+     "claim": "Key: a young monkey's top half sewn to a fish's tail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji_mermaid",
+     "note": "'the torso and head of a juvenile monkey sewn to the back half of a fish'; Grokipedia agrees."
+    },
+    {
+     "claim": "Wrong: a seal pup with back flippers sewn together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji_mermaid",
+     "note": "No seal in it."
+    },
+    {
+     "claim": "Wrong: a dried ray with fins cut and shaped as arms (a Jenny Haniver)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jenny_Haniver",
+     "note": "That describes a Jenny Haniver, a different fake; Barnum's was monkey and fish."
+    },
+    {
+     "claim": "Wrong: a rare fish whose front fins look like arms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji_mermaid",
+     "note": "It was a made-up composite, not a real fish."
+    },
+    {
+     "claim": "Context: most likely made in Japan; bought by a sea captain in 1822",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji_mermaid",
+     "note": "Captain Samuel Barrett Edes (Eades) bought it in 1822; it 'is believed to be one of many being manufactured commercially in Japan'. Grokipedia calls the Japanese origin unverified, so 'most likely' is the right hedge."
+    },
+    {
+     "claim": "Context: Jenny Hanivers are dried rays cut and shaped into little devils",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jenny_Haniver",
+     "note": "A ray or skate carcass, cut and reshaped, dried; made to look like a dragon, demon or little humanoid."
+    }
+   ]
+  },
+  "7f73508687": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Koch showed Hydrarchos in New York in 1845, a 'sea serpent' about 35 m (114 ft) long, drawing crowds",
+     "result": "ok",
+     "source": "https://hoaxes.org/koch.html",
+     "note": "1845, New York City, 35 metres; National Geographic: July 1845, 114 feet, toured the East Coast and Europe; Encyclopedia of Alabama ad: 'Exceeds 114 FEET in Length!'"
+    },
+    {
+     "claim": "Bones dug up in Alabama",
+     "result": "ok",
+     "source": "https://encyclopediaofalabama.org/media/hydrarchos-advertisement/",
+     "note": "Koch collected the Basilosaurus remains in Alabama (also scienceblogs Laelaps 2009)."
+    },
+    {
+     "claim": "Jeffries Wyman, an anatomist, came to look and called it a fake",
+     "result": "ok",
+     "source": "https://hoaxes.org/koch.html",
+     "note": "'Anatomist Jeffries Wyman viewed the skeleton and declared it a fake'; National Geographic: Wyman pointed out 'the obvious marks of forgery'."
+    },
+    {
+     "claim": "Key: several ancient whales",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/the-phrenology-of-a-monster",
+     "note": "Most of it was 'several specimens of the prehistoric whale Basilosaurus'; a Smithsonian-hosted paper calls it a composite of multiple basilosaurid whales (Carus 1847)."
+    },
+    {
+     "claim": "Wrong: giant sea snakes; plesiosaurs; big crocodiles",
+     "result": "ok",
+     "source": "https://hoaxes.org/koch.html",
+     "note": "No reptile bones: 'most of the bones were from a species of fossil whale', the rest invertebrate shells."
+    },
+    {
+     "claim": "Context: 'at least five Basilosaurus'",
+     "result": "uncertain",
+     "source": "https://encyclopediaofalabama.org/media/hydrarchos-advertisement/",
+     "note": "Sources disagree. Encyclopedia of Alabama: at least five Basilosaurus cetoides; Wikipedia's Basilosaurus page: 'two Basilosaurus or Pontogeneus skeletons tied together'; later taxonomy put some Hydrarchos vertebrae in other basilosaurids (Zeuglodon brachyspondylus, Zygorhiza kochii). Fix: 'Koch had strung together the bones of several ancient whales, most of them Basilosaurus, and made its paddles from shells.'"
+    },
+    {
+     "claim": "Context: paddles made from shells",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/the-phrenology-of-a-monster",
+     "note": "Paddles 'made from collections of invertebrate shells'."
+    },
+    {
+     "claim": "Context: Wyman saw the teeth were a mammal's and the backbone mixed vertebrae from several skeletons",
+     "result": "ok",
+     "source": "https://hoaxes.org/koch.html",
+     "note": "'The skull of the creature was from a mammal, judging by the teeth'; 'the vertebrae came from several different skeletons'. Wyman's own 1845 report not read (secondary source only); 'not a snake's' is a fair gloss."
+    }
+   ]
+  },
+  "23606422ec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Gemmell's team collected about 250 water samples from Loch Ness in 2018",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loch_Ness_Monster",
+     "note": "Grokipedia: 2018 survey led by Neil Gemmell (Otago), over 250 water samples from various depths; Otago release (via search): 250 samples around, through the centre and into the depths; The Conversation: 'well over 200 one litre samples'."
+    },
+    {
+     "claim": "eDNA: scraps of DNA living things shed into the water; about 3,000 kinds detected",
+     "result": "ok",
+     "source": "https://theconversation.com/have-scientists-finally-killed-off-the-loch-ness-monster-123075",
+     "note": "eDNA is 'genetic material ... shed into their surrounding environment'; the study detected '3,000 species'."
+    },
+    {
+     "claim": "No trace of any reptile",
+     "result": "ok",
+     "source": "https://theconversation.com/have-scientists-finally-killed-off-the-loch-ness-monster-123075",
+     "note": "Gemmell: 'not a single reptile in our vertebrate data'; CORDIS: 'absolutely no evidence of any reptilian sequences'."
+    },
+    {
+     "claim": "Key: the European eel's DNA at nearly every spot sampled",
+     "result": "ok",
+     "source": "https://www.rnz.co.nz/news/world/398210/loch-ness-monster-eel-nz-dna-researchers-present-findings",
+     "note": "RNZ: European eels are among the loch's creatures 'whose DNA was picked up'; eel DNA 'found at pretty much every location sampled'. The Conversation links the eel DNA to Anguilla anguilla."
+    },
+    {
+     "claim": "Wrong: Atlantic sturgeon; Wels catfish; Greenland shark",
+     "result": "ok",
+     "source": "https://theconversation.com/have-scientists-finally-killed-off-the-loch-ness-monster-123075",
+     "note": "'no DNA sequence matches for shark, catfish, or sturgeon'."
+    },
+    {
+     "claim": "Context: Gemmell said so much eel DNA means a very large eel cannot be ruled out, though nothing showed giant eels live there",
+     "result": "ok",
+     "source": "https://www.rnz.co.nz/news/world/398210/loch-ness-monster-eel-nz-dna-researchers-present-findings",
+     "note": "'our data doesn't reveal their size, but the sheer quantity of the material says that we can't discount the possibility that there may be giant eels'; CORDIS: 'We don't know if the eel DNA ... is from a gigantic eel, or just many small eels.'"
+    }
+   ]
+  },
+  "be51ee907e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Aboriginal Australians told settlers the platypus lays eggs, and were disbelieved for decades",
+     "result": "ok",
+     "source": "https://australianhumanitiesreview.org/?p=2072",
+     "note": "'Aboriginal informants, who had asserted that platypus laid eggs, had been disbelieved'; Cambridge Museum of Zoology (https://www.museum.zoo.cam.ac.uk/node/6381): 85 years of European attempts, results from Aboriginal Australians 'ignored or dismissed'."
+    },
+    {
+     "claim": "Richard Owen held the eggs hatch inside her body",
+     "result": "ok",
+     "source": "https://australianhumanitiesreview.org/?p=2072",
+     "note": "Owen argued for 'ovoviviparous': eggs hatched inside the mother, young born alive."
+    },
+    {
+     "claim": "Caldwell collected a female in Queensland in 1884; she had laid one egg and a second was about to be laid",
+     "result": "ok",
+     "source": "https://embryology.med.unsw.edu.au/embryology/index.php/Paper_-_The_Embryology_of_Monotremata_and_Marsupialia_Part_I",
+     "note": "Caldwell: on August 24 'I shot an Ornithorhynchus whose first egg had been laid; her second egg was in a partially dilated os uteri'. Burnett River, Queensland (Wikipedia, William Hay Caldwell). Cambridge: 'one egg in her nest and another just about to be laid'."
+    },
+    {
+     "claim": "Key: only just begun, like a chick's after 36 hours",
+     "result": "ok",
+     "source": "https://embryology.med.unsw.edu.au/embryology/index.php/Paper_-_The_Embryology_of_Monotremata_and_Marsupialia_Part_I",
+     "note": "'at a stage equal to a 36-hour chick' (a chick takes about 21 days to hatch, so the young had barely begun)."
+    },
+    {
+     "claim": "Wrong: fully formed, nearly ready to hatch inside her",
+     "result": "ok",
+     "source": "https://embryology.med.unsw.edu.au/embryology/index.php/Paper_-_The_Embryology_of_Monotremata_and_Marsupialia_Part_I",
+     "note": "That is Owen's mistaken model; the embryo was at a 36-hour-chick stage."
+    },
+    {
+     "claim": "Wrong: halfway grown with a tiny bill and four legs",
+     "result": "ok",
+     "source": "https://embryology.med.unsw.edu.au/embryology/index.php/Paper_-_The_Embryology_of_Monotremata_and_Marsupialia_Part_I",
+     "note": "Far too advanced for a 36-hour-chick stage."
+    },
+    {
+     "claim": "Wrong: not begun at all, only yolk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Hay_Caldwell",
+     "note": "There was an embryo; the telegram's 'ovum meroblastic' means only part of the egg divides as the embryo grows on the yolk."
+    },
+    {
+     "claim": "Context: telegram 'Monotremes oviparous' ended the argument",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Hay_Caldwell",
+     "note": "Full text 'Monotremes oviparous, ovum meroblastic', sent to the British Association meeting in Montreal; quoting its first two words is accurate."
+    },
+    {
+     "claim": "Context: George Shaw described the first platypus skin in 1799 and cut into it looking for stitches",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Platypus",
+     "note": "Shaw named Platypus anatinus in 1799 and 'dissected the pelt for signs of forgery but found none'; AHR: the skin 'is still marked by the scissors'."
+    }
+   ]
+  },
+  "fbe9c69089": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "buaya darat means 'land crocodile', a local name for the Komodo dragon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Komodo_dragon",
+     "note": "'referred to as ora, buaya darat (land crocodile), or biawak raksasa (giant monitor)'. Grokipedia gives ora and biawak raksasa only."
+    },
+    {
+     "claim": "Some said it grew six or seven metres long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peter_Ouwens",
+     "note": "The lieutenant 'had been told that they could reach 6 to 7 meters' (Ouwens 1912: the pearling-fleet hunters told him so)."
+    },
+    {
+     "claim": "Lieutenant van Steyn van Hensbroek heard the tales in 1910 (on Flores), went to Komodo, got one, sent skin and photograph to the museum on Java",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peter_Ouwens",
+     "note": "Ouwens received a photo and a pelt from him; Ouwens was director of the Zoological Museum at Buitenzorg (Bogor), Java. Ouwens 1912 (quoted in search results): van Steyn was Civil Administrator at Reo, Flores; 'during his stay on Komodo' he obtained a specimen and sent a photograph and the skin. Wikipedia: first documented by Europeans in 1910."
+    },
+    {
+     "claim": "Key: a monitor lizard about 2 metres long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peter_Ouwens",
+     "note": "Ouwens 1912 (quoted in search results for archive.org biostor-111321): 'a specimen 2.20 M. long, of which he sent me a photograph and the skin'; named Varanus, a monitor."
+    },
+    {
+     "claim": "Wrong: monitor about 7 m; crocodile about 2 m; crocodile about 7 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Komodo_dragon",
+     "note": "Not a crocodile; 2.2 m, not 7 m."
+    },
+    {
+     "claim": "Context: Ouwens named it Varanus komodoensis in 1912",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Komodo_dragon",
+     "note": "'formally described in 1912 by Dutch zoologist Peter Ouwens'."
+    },
+    {
+     "claim": "Context: longest reliably measured about 3.1 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Komodo_dragon",
+     "note": "Grokipedia: largest verified 3.13 m; Wikipedia: 3.1-3.13 m (a captive animal). Stable record."
+    }
+   ]
+  },
+  "751dc090b0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Old natural histories pictured horned hares; by about 1800 scientists had written them off",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jackalope",
+     "note": "Early texts 'described and illustrated the hybrids as though they were real'; 'by the end of the 18th century scientists generally rejected the idea of horned hares as a biological species'."
+    },
+    {
+     "claim": "Early 1930s, hunters in Iowa shot wild cottontails with horn-like lumps on heads and bodies; Richard Shope studied them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cottontail_rabbit_papillomavirus",
+     "note": "'In the 1930s, hunters in northwestern Iowa reported that the rabbits they shot had several horn protrusions ... on many parts of their bodies including their faces and necks'; Jackalope article: Shope examined wild cottontails shot by Iowa hunters, published 1933."
+    },
+    {
+     "claim": "Key: horn-like warts grew on the healthy rabbits too",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2132321",
+     "note": "Shope and Hurst 1933: transmissible in series through wild rabbits, and to domestic rabbits, 'producing in this species papillomata identical in appearance with those found in wild rabbits'. Wikipedia: inoculated domestic rabbits 'developed similar tumors'."
+    },
+    {
+     "claim": "Wrong: no horns, skin smooth; sores but no horns; true horns of bone",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2132321",
+     "note": "The growths took and matched the wild ones; they are keratinized warts, not bone (Grokipedia Jackalope: 'hard, keratinized, wart-like lesions')."
+    },
+    {
+     "claim": "Context: material slipped through a filter that holds back bacteria, so a virus, now named after Shope",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2132321",
+     "note": "Agent 'readily filtrable through Berkefeld' filters (bacterial filters, https://en.wikipedia.org/wiki/Berkefeld_filter); 'warrant its classification as a filtrable virus'; known as the Shope papilloma virus."
+    },
+    {
+     "claim": "Context: rabbits with these warts may lie behind the old horned-hare tales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jackalope",
+     "note": "'References to horned rabbits may originate in sightings of rabbits affected by the Shope papilloma virus.' Hedged as 'may', correctly."
+    },
+    {
+     "claim": "Context: the jackalope, 'a jackrabbit mount with antelope horns', is a taxidermist's creation",
+     "result": "uncertain",
+     "source": "https://www.cityofdouglas.org/DocumentCenter/View/583/Legend-of-Jackalope",
+     "note": "Taxidermist's creation is right (the Herrick brothers of Douglas, Wyoming), but the first mount, by the brothers' own story, was a jackrabbit beside a pair of DEER antlers (Wikipedia Jackalope body; City of Douglas; HCN); Wikipedia's lead calls the folklore beast a jackrabbit with antelope horns, and Grokipedia says pronghorn. Fix: 'the jackalope, a jackrabbit mount wearing a pair of antlers, is a taxidermist's creation' (or 'deer antlers')."
+    }
+   ]
+  },
+  "69286339ba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Apothecaries across Europe sold 'unicorn horn', prized against poison",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Unicorn_horn",
+     "note": "'chips and dust from them could be purchased at apothecaries as universal antidotes until the 18th century'; Wikipedia Unicorn: thought 'to cure many diseases and have the ability to detect poisons'."
+    },
+    {
+     "claim": "A whole horn, long, straight, spiral, worth a fortune",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Unicorn_horn",
+     "note": "'the most valuable asset that a prince could possess'; pieces exchanged 'up to eleven times their weight in gold'; Wikipedia Unicorn: 'Entire horns were very precious'."
+    },
+    {
+     "claim": "Ole Worm, a Danish physician, examined the horns in his own collection in 1638",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ole_Worm",
+     "note": "'In 1638, he delivered a dissertation examining purported unicorn horns in his possession'; 'Danish physician'. Wikipedia Unicorn agrees on 1638."
+    },
+    {
+     "claim": "Key: a narwhal of the Arctic seas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ole_Worm",
+     "note": "Concluded 'through comparative anatomy with whale skeletons from Iceland that they were elongated tusks of the narwhal'."
+    },
+    {
+     "claim": "Wrong: walrus; oryx; kudu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Unicorn_horn",
+     "note": "Worm's whole spiral horns were narwhal tusks. Some powder may have come from other animals' tusks or horns (a search result names walrus), but the stem asks about Worm's own long, straight, spiral horns, which no walrus, oryx or kudu has; the choice stays wrong."
+    },
+    {
+     "claim": "Context: compared with whale skeletons from Iceland; narwhal tusks, each a long tooth of a small Arctic whale",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ole_Worm",
+     "note": "True. (The tusk-as-tooth fact is T3 whales-and-dolphins' key; here it sits in the context only, which the lead's note allows.)"
+    },
+    {
+     "claim": "Context: powder sold as unicorn horn as late as 1741",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Unicorn",
+     "note": "False alicorn powder 'was sold in Europe for medicinal purposes as late as 1741'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 8 keys hold. Two context fixes (no key changes): Hydrarchos context says 'at least five Basilosaurus' where sources disagree (EoA five Basilosaurus; Wikipedia two Basilosaurus or Pontogeneus; later taxonomy puts some vertebrae in other basilosaurids): say 'several ancient whales, most of them Basilosaurus'. Horned-rabbit context calls the jackalope mount 'antelope horns'; the Herricks' first mount used deer antlers. Nits: Archaeoraptor context 'later named Yanornis' is better 'later identified as Yanornis' (genus named 2001, front half identified 2002). For the judge (not fact errors): the Hydrarchos key ('several ancient whales') sits next to whales-and-horses-from-fossils' not_here line 'Basilosaurus as an early whale'; the key is what the fake was made of, not Basilosaurus's place in whale evolution, but the judge should rule. Could not open Ouwens 1912 or Wyman 1845 directly (2.2 m and Flores come from Ouwens's text quoted in search results; Wyman's reasons from hoaxes.org)."
+}

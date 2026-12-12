@@ -1,0 +1,118 @@
+{
+ "unit": "fakes-and-doubted-animals",
+ "questions": {
+  "56f7f4c7cb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem names the fake 'Archaeoraptor', and the key 'Microraptor' shares the root 'raptor' with it; no other choice does. On top of that, 'a bird's body and a long, bony tail' plus 'missing link' leaves the key as the only dinosaur. A test-wise player can pick it without knowing what Xu's counterslab showed.",
+     "fix": "Take the name out of the stem: 'A feathered fossil from Liaoning, China, was unveiled in 1999 as a missing link: a bird's body with a long, bony tail. Rock of that kind splits into two slabs... Xu Xing tracked down another slab whose tail was the exact mirror image of the fossil's. What animal was that tail part of?' Name Archaeoraptor in the context. Keep the key and the three wrong choices."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'later named Yanornis'. The genus was named in 2001 and the front half was identified as it in 2002 (fact-check nit).",
+     "fix": "'The front half was an early bird, later identified as Yanornis'."
+    }
+   ]
+  },
+  "c37c35e2d5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem lists the parts and the key names where they came from: 'a face, two arms' points to the monkey and 'a long, scaly tail' to the fish. 'Scaly' rules out the seal pup, whose flippers have no scales. 'What was it really made from?' rules out 'A rare fish whose front fins look like arms', because a real fish is not made from anything. The key is also the only choice that joins two animals.",
+     "fix": "Write 'a long tail', not 'a long, scaly tail'. Replace the rare fish with another real way such mermaids were made (F11, the Horniman merman): 'Carved wood and clay, covered in fish skin and scales'. Then two choices are made-up bodies and all four stay live."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Strand 'kinds' fits poorly. The question is about how a famous fake was seen through.",
+     "fix": "Tag it 'past'."
+    }
+   ]
+  },
+  "7f73508687": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Sea serpent' is in scare quotes and Wyman 'called it a fake', which takes some life out of 'Several giant sea snakes'.",
+     "fix": "Optional: swap it for 'Several mosasaurs, giant sea lizards', an honest rival, since Alabama's rocks also hold mosasaurs (source it before use)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'at least five Basilosaurus'. Sources disagree (fact-check). The key properly avoids saying what Basilosaurus was (whales-and-horses-from-fossils owns that).",
+     "fix": "'Koch had strung together the bones of several ancient whales, most of them Basilosaurus, and made its paddles from shells.'"
+    }
+   ]
+  },
+  "23606422ec": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Greenland shark is a sea fish, so a careful player may drop it for a freshwater loch, even though it was a real Nessie theory.",
+     "fix": "Optional: keep it. The context already says no shark DNA turned up."
+    }
+   ]
+  },
+  "be51ee907e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice with a number and a named comparison ('like a chick's after 36 hours'). The other three are bare stages, so the key stands out as the measured one.",
+     "fix": "Give every choice the same kind of comparison: 'Only just begun, like a chick's after 36 hours' / 'Fully formed, like a chick's about to hatch' / 'Halfway grown, like a chick's after ten days' / 'Not begun at all, like an unfertilised hen's egg'."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The stem already says 'She had laid one egg', the stronger evidence, so the keyed embryo stage is a technical follow-up. The map line's own wonder about the doubted platypus (Shaw cutting into the 1799 skin to look for stitches, F20) appears only in the context.",
+     "fix": "Write 'She had an egg in her body, about to be laid' so that the stage is the evidence. See unit_notes for keying Shaw's check."
+    }
+   ]
+  },
+  "fbe9c69089": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem names the island of Komodo. Any student who knows the Komodo dragon is a lizard (T1 record-breakers' context calls it the largest lizard) rules out both crocodile choices at once. 'Some said it grew six or seven metres long' then marks the 7 m figure as a tall tale, which leaves the key. Answered with no knowledge of the 1910 find.",
+     "fix": "Hide the island and drop the hedge: 'People on Flores told of a buaya darat, a land crocodile, on a small island to the west, and pearl-fleet hunters said it grew six or seven metres long. Lieutenant van Steyn van Hensbroek crossed to the island in 1910, got one, and sent its skin and a photograph to the museum on Java. What had he found?' Name Komodo and the Komodo dragon in the context. Keep the 2 x 2 choices."
+    }
+   ]
+  },
+  "751dc090b0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'a jackrabbit mount with antelope horns'. The Herricks' first mount used deer antlers (fact-check).",
+     "fix": "'the jackalope, a jackrabbit mount wearing a pair of deer antlers, is a taxidermist's creation'."
+    }
+   ]
+  },
+  "69286339ba": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "'Unicorn horn' leading to the narwhal is picture-book knowledge, since the narwhal's common nickname is 'the unicorn of the sea'. The stem's 'long and straight and twisted in a spiral' also repeats T3 whales-and-dolphins' narwhal stem ('long, straight spike... twisted in a spiral') and rules out the walrus (curved tusk), the kudu (corkscrew horns) and the oryx (ringed, not spiral). A student who never met Ole Worm or the horn trade still picks the key, so it is too easy for grade 8.",
+     "fix": "Best: replace this question with the map line's own example, now only in a context (F20): 'George Shaw of the British Museum described the first platypus skin to reach Britain, in 1799, and wrote that it naturally excited the idea of a deceptive preparation. How did he test whether it was a fake?' Key 'He cut into the skin, looking for stitches'. Wrong choices: 'He soaked it to loosen any glue' / 'He pulled hard on the bill to see if it came off' / 'He boiled the bill to see if it was wax'. Leave the narwhal tusks to the card. If the narwhal stays, drop the spiral description at least, and never key the tusk as a tooth."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 questions: past 7, kinds 1, as planned. Covered: Archaeoraptor and Microraptor's tail, the Feejee mermaid, Hydrarchos, Gemmell's eDNA survey, the platypus, the 'land crocodile', plus horned rabbits and unicorn horn. No science overlap. Trivia's surgeon's photograph is rightly left out. No live bank keys the narwhal or the Feejee mermaid (history, geography and theology key unicorns only as the Indus seal and the qilin). Main gap: the map line's own 'real animal taken for a fake', Shaw cutting into the 1799 platypus skin to look for stitches, sits only in a context. Key it in place of the narwhal question (see 69286339ba). Two platypus questions on different facts (Shaw's stitches, Caldwell's egg) fit the facts sheet's 'doubted twice'. The 'dismissed as a traveller's tale until 1910' line of the scope stays unkeyed, rightly, since it could not be sourced."
+}

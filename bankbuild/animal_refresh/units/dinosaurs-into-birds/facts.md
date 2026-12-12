@@ -166,3 +166,13 @@ F33. Coloured dinosaur eggs: Jasmina Wiemann and colleagues (PeerJ, 2017) found 
 - Every dinosaur was feathered, so T. rex was fluffy. Adult T. rex skin shows tiny scales (F22), though its cousin Yutyrannus was feathered (F21).
 - Dinosaurs always died with their heads thrown back. Mei long lay in a bird's sleeping pose (F23, F25).
 - A spongy layer inside a leg bone is marrow making blood, fat, or a healing break. In birds and this T. rex it is medullary bone, a calcium store for eggshells (F26, F27, F28).
+
+## Added in the revision (2026-12-12)
+F34. Edward Hitchcock's first paper on the Connecticut Valley tracks, in the American Journal of Science in 1836, was titled "Ornithichnology. Description of the Foot marks of Birds, (Ornithichnites) on new Red Sandstone in Massachusetts": he took the trackmakers for large, flightless birds. Nearly all the prints he studied were in fact made by dinosaurs. (Hitchcock later put some smaller tracks down to lizard-like and other animals, so the question asks only what his first paper said.)
+  - https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/08-first-north-american-fossils/ (the 1836 title; the tracks "the footprints of large birds"; "nearly all of the prints that Hitchcock studied and collected were made by Triassic dinosaurs")
+  - https://en.wikipedia.org/wiki/19th_century_in_ichnology (1836: he "thought the trackmakers were large flightless birds")
+  - https://www.geology.19thcenturyscience.org/books/1835-Hitchcock-footprints/htm/doc.html (the 1836 article, "Ornithichnology: Description of the Foot marks of Birds (Ornithichnites)", Am. J. Sci. 29)
+
+F35. Wishbones are known in Tyrannosaurus rex and Allosaurus (and Coelophysis and the oviraptorosaurs), as F7 says. Velociraptor is no longer named in the context: after Napoli's team split the Gobi "Velociraptor" specimens (December 2026, F30), the lead ruled that a Velociraptor claim stands only if a source confirms it for Velociraptor itself, and the revision did not need it.
+  - https://grokipedia.com/page/Furcula (furculae in Coelophysis, Allosaurus, Tyrannosaurus rex)
+  - https://en.wikipedia.org/wiki/Origin_of_birds (clavicles and furculae a standard feature of saurischians)

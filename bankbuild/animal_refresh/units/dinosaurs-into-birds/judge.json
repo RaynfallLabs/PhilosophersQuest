@@ -1,0 +1,60 @@
+{"unit": "dinosaurs-into-birds",
+ "questions": {
+  "7ed5255f47": {"verdict": "ok",
+   "issues": [
+    {"axis": "tell", "severity": "low",
+     "what": "'for he held that a part lost in evolution never returns' leans toward a bone that can go missing, and away from 'Hollow bones' and 'Legs held straight beneath the body', which read as properties, not parts.",
+     "fix": "'for he held that a feature lost in evolution never returns'."},
+    {"axis": "fact", "severity": "low",
+     "what": "FLAG for the fact-checker: the context names Velociraptor among dinosaurs with wishbones. Napoli's team split the Gobi 'Velociraptor' specimens in December 2026 (lead_notes), so the furcula specimen may now sit in another genus.",
+     "fix": "Check which specimen shows the wishbone, or name only T. rex and Allosaurus in the context."}
+   ]},
+  "bdbfd94c1e": {"verdict": "ok",
+   "issues": [
+    {"axis": "grade", "severity": "low",
+     "what": "Many 8th graders know raptors as quick hunters from films, so 'A quick, agile hunter' can be picked without knowing Ostrom's reading. 'nimble on its feet' also repeats 'agile'. The key is the map line's own fact (G8.P2), so this stands.",
+     "fix": "Trim the key to 'A quick, agile hunter on its feet'. Optionally sharpen to the mechanism: 'What did Ostrom think the stiff tail was for?' with key 'Balancing it as it ran, turned and kicked' (his 'stiff counterbalance', the name antirrhopus) against 'Propping it up as it sat still' / 'Swinging it as a club at attackers' / 'Sweeping it through the water as it swam'."}
+   ]},
+  "00e3a13414": {"verdict": "revise",
+   "issues": [
+    {"axis": "grade", "severity": "medium",
+     "what": "The key is the only feather among the choices, so any student who knows the T1 fact that some dinosaurs had feathers (T1 dinosaurs keys Velociraptor's) answers it. The grade-8 point is that Sinosauropteryx's feathers were simple threads with no vanes, not flight feathers, and no choice tests it. 'Thin quills, like a porcupine's' is the weakest choice.",
+     "fix": "Replace 'Thin quills, like a porcupine's' with 'Flight feathers, with vanes like a bird's wing', so the student must tell simple fuzz from a bird's vaned feathers. Keep 'Hairs, like the fur of a mammal' and 'Fibres from deep inside its skin'."}
+   ]},
+  "f62695744d": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "Two wrong choices say 'alone' and the key is the most complete list. 'Along its back, in a crest' and 'On its tail alone, in a fan' are weak for flight feathers, since a student knows that flight feathers make wings on the arms. That leaves 'arms and tail' against the key, and a test-wise student picks the surprising one.",
+     "fix": "Keep all four choices live wing layouts: 'On its arms and its tail, as on a bird' / 'On its arms, its legs and its tail' (key) / 'On its arms, with its long tail bare' / 'On its arms and along the sides of its body'."}
+   ]},
+  "6c942dc650": {"verdict": "ok",
+   "issues": [
+    {"axis": "tell", "severity": "low",
+     "what": "'29 tiny chips' in the stem echoes 'tiny pigment grains' in the key, and no wrong choice says 'tiny'.",
+     "fix": "'took 29 chips of feather from all over one fossil'."}
+   ]},
+  "f6ea60d773": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The key is the only choice with a measurement ('a millimetre or less across'), which makes it the most specific. And the stem sets up the feathered cousin only to ask about T. rex, so it signals a contrast and weakens 'Long, threadlike feathers like its cousin's'. The contrast is a fair expectation to break; the standout key is not.",
+     "fix": "Make the four parallel and drop the number from the key: 'Tiny scales, like a lizard's' / 'Long feathers, like its cousin's' / 'Soft down, like a duckling's' / 'Bare skin, like an elephant's'. Keep the 1 mm figure in the context."}
+   ]},
+  "0b676ec80a": {"verdict": "ok", "issues": []},
+  "ef5e444d79": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'a special kind of bone that grows in ostriches and chickens' names the two birds best known for their eggs, which points a student who does not know medullary bone straight at 'Storing calcium to make eggshells'.",
+     "fix": "'Chemical tests in 2016 matched it with a special kind of bone that living birds grow.' Give the ostrich and chicken samples in the context."}
+   ]},
+  "85821f63a4": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'Giant apes that walked upright' and 'Giant kangaroos that hopped along' read as silly to a modern 8th grader, since there were no apes or kangaroos in ancient Massachusetts. Only lizards and birds are live, so the student has a coin toss.",
+     "fix": "Use reptiles a reader of 1836 might have named: 'Giant birds that could not fly' / 'Giant lizards on their hind legs' / 'Giant crocodiles crawling from the river' / 'Giant turtles lumbering along the shore'."},
+    {"axis": "fact", "severity": "low",
+     "what": "FLAG for the fact-checker: Hitchcock put some of the valley's smaller tracks down to other animals, such as lizards and batrachians (and possibly turtles), so a reptile choice could be partly true unless the question is plainly about the big three-toed tracks.",
+     "fix": "End the stem 'Which animals did he believe had made the biggest ones?', and check each reptile choice against what he wrote of the big tracks."}
+   ]}
+ },
+ "unit_notes": "The unit covers the scope well: the shared skeleton (Heilmann's missing wishbone), Ostrom's Deinonychus, the first feathered dinosaur, four wings, colour from pigment grains, the scaly T. rex beside feathered Yutyrannus, a bird's sleeping pose, medullary bone and Hitchcock's 'birds'. The three failed '(check)' items (Velociraptor's quill knobs, now Pterolestes; the contested T. rex proteins; the ginger tail, now Huadanosaurus) are rightly not keyed. Nothing keys Archaeopteryx, the bird-from-small-theropod link (science T4), the Fighting Dinosaurs (geography T4), Andrews's nest (geography T3) or Oviraptor brooding (T2). Yutyrannus appears only in a stem, so its feathers are given, not keyed (acceptable). Strand mix (past 8, bodies 1) matches the plan. Xu Xing leads three stems; harmless, but a reviser could vary the openings. No two questions key one fact."
+}

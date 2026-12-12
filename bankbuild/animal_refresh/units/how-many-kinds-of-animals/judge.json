@@ -1,0 +1,72 @@
+{
+ "unit": "how-many-kinds-of-animals",
+ "questions": {
+  "de8a2b0463": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ba72b3e905": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'About 30 a day' is the writer's arithmetic from the University of Arizona release ('more than 10,000 animals' a year, 2015-2020); the Science Advances paper itself was not read.",
+     "fix": "Fact-checker: confirm the yearly animal figure in Li, Yang, Wang and Wiens 2025 before the key stands."
+    }
+   ]
+  },
+  "c1e4ca7772": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'He had each tree cut down and searched all its branches' is ruled out by the stem: he sampled the same 19 trees 'through the seasons of the year', which cannot be done to felled trees.",
+     "fix": "Replace it with 'He set sticky traps along each trunk and branch' or 'He sent climbers up to pick beetles off the leaves by hand'."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The key is a method, while the scope asks for the count, the animal found or when it was found. It is allowed under the past strand (the method is the fact) and leads into the famous 30-million estimate in the context.",
+     "fix": "None needed; keep the estimate and its later, lower revisions in the context."
+    }
+   ]
+  },
+  "f041c0df9b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem never names the animal, so a student who does not know the story ends the question without learning it was the okapi.",
+     "fix": "Name it: 'Sir Harry Johnston heard of the okapi, a shy animal of the Congo rainforest that the Mbuti people knew well...' (the 'skin-covered horns' skull then becomes a fair, tempting choice)."
+    }
+   ]
+  },
+  "8b2d52bdbb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "dc8bd11042": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d1d5b178c3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem narrates the strike ('a giant squid came to the bait and was snagged on its hooks'), so the active, tentacle-grabbing key can be read off the stem, and the drifter, pack and sea-floor choices lose their force.",
+     "fix": "Stop the stem at the camera: '...hung a camera and a bait squid on a line 900 metres down off Japan's Ogasawara Islands, and in September 2004 it photographed a living giant squid in the deep sea for the first time. What did the photographs show about how a giant squid hunts?' Keep the snag and the torn tentacle in the context."
+    }
+   ]
+  },
+  "f03bc37533": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The map line G8.K4 and the scope name the small new vertebrates (Brookesia micra on a match head; Paedophryne amauensis, about 7.7 mm) and the vertebrates' small share (about one in twenty of described animals); no question keys either: the share appears only in de8a2b0463's context, the tiny ones only in the fact sheet. Consider a question on the frog, the scope's best how-we-found-it story: Austin and Rittmeyer tracked its high, insect-like peeps and bagged handfuls of leaf litter to find it (F22). It could replace the per-day count or ride as a ninth question. No key repeats a lower unit: T2 arthropods' beetles, T3 land-biomes' okapi-giraffe kinship and T3 life-in-the-sea's squid eyes stay in contexts only; nothing collides with the science, history, geography or trivia banks. Strands: kinds 6, past 1, lives 1, against a plan of kinds 8; fine for this theme."
+}

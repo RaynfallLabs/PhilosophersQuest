@@ -126,3 +126,17 @@ F26. The viceroy is smaller than the monarch (wingspan 53-81 mm) and has a black
 - A wasp-striped insect must be a wasp. False: hoverflies (F23, F24).
 - The viceroy is a tasty fake. False (F25).
 - Not keyed here (owned elsewhere): where the monarch's poison comes from (T4 venom-and-poison); Bates's butterflies, the kingsnake and coral snake, the peppered moth (science); Batesian and Müllerian by name (T5 mimics-and-mind-control); Borealopelta (T2 clues-besides-bones); the polar bear's white and the poison dart frog's warning (T1 defences-and-camouflage).
+
+## Added in the revision (2026-12-12)
+F27. The marine hatchetfish is prey: tuna and lancetfish eat it, and its downward-pointing belly lights match the faint light from above to hide its silhouette from hunters below (F20). No source gives the belly lights a luring, warning or searchlight job; a warning colour advertises a defence such as a sting or a bad taste (F22), and none is reported for the hatchetfish. (Basis for the wrong choice "It warns hunters that it tastes bad".)
+  - https://twilightzone.whoi.edu/explore-the-otz/creature-features/hatchetfish/ (predators "tuna and lancetfish"; lights "mask its silhouette from below")
+  - https://grokipedia.com/page/Marine_hatchetfish (ventral photophores matched to downwelling light; silhouette erased from predators below)
+
+F28. The behaviours recorded for wasp-mimicking hoverflies are mock stinging, leg waving and wing wagging (Penney et al. 2014, 57 species; only the large wasp mimics of Spilomyia and Temnostoma). Spilomyia longicornis holds its dark front legs up in front of its head and moves them, so they look like a wasp's long antennae; its own antennae are short. No source reports a hoverfly tucking its head among petals, turning its striped rear to show, or flicking its antennae to a blur: those are the wrong choices.
+  - https://eprints.whiterose.ac.uk/id/eprint/80035/ (abstract: mock stinging, leg waving, wing wagging; only large wasp mimics)
+  - https://en.wikipedia.org/wiki/Spilomyia_longicornis ("placing and moving their two front black legs above their head", like antennae)
+  - https://whyevolutionistrue.com/2014/01/17/exquisite-behavioural-mimicry-fly-acts-like-a-wasp/ ("holding its dark forelegs in front of its head to mimic the longer antennae of wasps")
+
+F29. Considered and NOT added (the judge's warning-colour gap): Gittleman and Harvey (Nature 286: 149-150, 1980), cited for domestic chicks learning to avoid distasteful prey faster when it is conspicuous than when it is cryptic. Only later papers' citations of it could be read, not its methods or results, and Grokipedia's Aposematism page gives only a general statement ("naive chicks attacked and then avoided conspicuous prey faster than cryptic prey"). Not keyed; the lead's notes allow leaving the gap.
+  - https://pure.mpg.de/pubman/item/item_2470511_6/component/file_2471715/EXT499.pdf (citation only: conspicuous coloration "facilitates faster avoidance learning by predators")
+  - https://grokipedia.com/page/Aposematism

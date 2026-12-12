@@ -1,0 +1,524 @@
+{
+ "unit": "great-journeys",
+ "questions": {
+  "61dc7231d7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Arctic terns nest round the Arctic and spend the austral summer in the icy seas off Antarctica (marginal ice zone)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "Carsten Egevang's team tracked terns from Greenland (10) and Iceland (1) with 1.4-gram geolocators",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "The birds averaged about 70,900 km a year (range 59,500-81,600)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "Spring return flown on a giant S-shaped (sigmoidal) path up the Atlantic",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "Key: the S let them ride the prevailing winds (authors: 'exploiting the prevailing global wind systems')",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: kept them in sight of land; the paper says they were always over deep water far from continental shelf margins",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: took them past islands to rest; no source gives island rests on the return; they flew over open deep water",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the shortest path; phys.org: they 'did not choose the shortest route back', a detour of several thousand km",
+     "result": "ok",
+     "source": "https://phys.org/news/2010-01-arctic-terns-longest-animal-migration.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: S ran counterclockwise round the South Atlantic and clockwise round the North Atlantic gyres, matching the wind systems",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+     "note": ""
+    },
+    {
+     "claim": "Context: north trip about 40 days, less than half the 93 days south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctic_tern",
+     "note": ""
+    }
+   ]
+  },
+  "bf0946b4a0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Summer monarchs live only a few weeks (2-5 or 2-6 weeks)",
+     "result": "ok",
+     "source": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/biology",
+     "note": ""
+    },
+    {
+     "claim": "The end-of-summer (migratory) generation can live up to about nine months",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monarch_butterfly_migration",
+     "note": ""
+    },
+    {
+     "claim": "It flies thousands of km south, winters, and starts north again in spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
+     "note": ""
+    },
+    {
+     "claim": "Key: not mating or laying eggs until spring (reproductive diapause; becomes reproductive in February and March as it moves north)",
+     "result": "ok",
+     "source": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/biology",
+     "note": "Simplification holds as agencies state it. Mating actually begins at the Mexican winter sites in the last 3-4 weeks before they leave (February), i.e. the very end of winter (Monarch Watch; Journey North). Optional tightening: 'until winter's end'; and in the context, 'At winter's end it mates, and in spring it lays its eggs...'"
+    },
+    {
+     "claim": "Wrong: laying eggs on milkweed all along the way south; diapause suppresses egg development and mating",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monarch_butterfly_migration",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: laying eggs on the trees where it winters",
+     "result": "ok",
+     "source": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/biology",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: not drinking nectar again until spring; migrants build fat 'primarily from adult nectar feeding' on the way south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monarch_butterfly_migration",
+     "note": ""
+    },
+    {
+     "claim": "Context: short days (and cool temperatures) shut down juvenile hormone, holding back breeding",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monarch_butterfly_migration",
+     "note": ""
+    },
+    {
+     "claim": "Context: lays eggs on new milkweed as it moves north into the southern US; offspring carry the journey on; no single monarch makes the round trip",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration",
+     "note": ""
+    }
+   ]
+  },
+  "03cf10ce06": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A godwit flies more than 11,000 km from Alaska to New Zealand in about eight days without food, water or rest (E7: 11,680 km, eight days, 2007)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bar-tailed_godwit",
+     "note": ""
+    },
+    {
+     "claim": "Fat about 55 percent of body weight at departure",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
+     "note": ""
+    },
+    {
+     "claim": "Piersma and Gill compared Alaskan birds (radar-dome victims, likely just after take-off) with New Zealand birds about to fly north",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
+     "note": ""
+    },
+    {
+     "claim": "Key: gizzards, livers and guts were tiny ('very small gizzards, livers, kidneys, and guts')",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: flight muscles and hearts tiny; they make up a relatively larger share of lean mass in flying godwits and enlarge before departure",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/physiomorphic-transformation-extreme-endurance-migrants-revisiting-case-bar-tailed",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: gizzards and guts full of food; the digestive organs were shrunken",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: livers swollen with stored fat; the livers were very small",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/guts-dont-fly-small-digestive-organs-obese-bar-tailed-godwits",
+     "note": ""
+    },
+    {
+     "claim": "Context: organs shrunk before leaving and rebuilt on arrival; flight muscles and heart grow (Grokipedia: 'flight muscles and the heart enlarge'; 2021 follow-up confirmed the 1998 inferences)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bar-tailed_godwit",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 2022 a young godwit (B6) flew about 13,560 km Alaska to Tasmania in 11 days nonstop",
+     "result": "ok",
+     "source": "https://usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record",
+     "note": ""
+    }
+   ]
+  },
+  "0617ef24d8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "North Pacific humpbacks feed in summer in cold seas off Alaska and migrate to Hawaii to mate and calve",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/humpback-whale",
+     "note": ""
+    },
+    {
+     "claim": "Alaska to Hawaii about 4,800 km (NOAA: '3,000 mile trip')",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/humpback-whale",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'they stay there through the winter'",
+     "result": "uncertain",
+     "source": "https://int-res.com/abstracts/meps/v685/p197-213",
+     "note": "The season in Hawaii runs through the winter (Grokipedia: whales arrive by December-January and remain until March-May), but satellite tags on whales off Maui gave minimum residence times of 3.3 to 23.2 days (mean 14.8), read by the authors as a rapid turnover of individuals; Oregon State tag reports give means of 12-13 days, and photo-ID work (Craig, Herman and Pack 2001 report to the sanctuary; Herman et al. 2011) points the same way, with mothers and calves staying longest. Read of each whale, the line overstates. Fix: '...to the warm seas around Hawaii to mate and give birth, and swim back north in spring. What do they mostly live on in those months?'"
+    },
+    {
+     "claim": "Key: they live mostly on the fat stored in their blubber (capital breeders; 3-5 month fast)",
+     "result": "ok",
+     "source": "https://manoa.hawaii.edu/news/article.php?aId=13598",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: small reef fish; wrong: krill drifting in from colder seas; wrong: squid hunted in deep water at night. Humpbacks eat krill and small fish on the cold feeding grounds; feeding in the breeding seas is minimal (Grokipedia) and no source gives reef fish, imported krill or squid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Humpback_whale",
+     "note": ""
+    },
+    {
+     "claim": "Context: fast about three to five months on the journey and in the breeding seas",
+     "result": "ok",
+     "source": "https://manoa.hawaii.edu/news/article.php?aId=13598",
+     "note": ""
+    },
+    {
+     "claim": "Context: a few have been seen feeding off Hawaii (Lammers, Zeh, Pack, Zang and Lyman 2024, Marine Mammal Science, 'Humpback whale feeding behavior and defecation observed on the Hawaiian breeding grounds')",
+     "result": "ok",
+     "source": "https://repository.library.noaa.gov/view/noaa/69030",
+     "note": ""
+    }
+   ]
+  },
+  "0546a1fffc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wildebeest walk a great loop round the Serengeti each year following the rains to fresh grass",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blue_wildebeest",
+     "note": ""
+    },
+    {
+     "claim": "Hundreds can drown at once (mass drownings of more than 100 in at least 13 of 15 years)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    },
+    {
+     "claim": "On average about 6,250 drown each year (6,250 +/- 3,000 carcasses a year)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    },
+    {
+     "claim": "Amanda Subalusky's team (Subalusky et al. 2017, PNAS)",
+     "result": "ok",
+     "source": "https://www.caryinstitute.org/news-insights/press-release/wildebeest-feast-mass-drownings-fuel-mara-river-ecosystem",
+     "note": ""
+    },
+    {
+     "claim": "Flesh gone within weeks (soft tissue decomposes in 2-10 weeks)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    },
+    {
+     "claim": "Bone about half of each body's dry weight ('Half of a wildebeest carcass dry mass is bone')",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    },
+    {
+     "claim": "Key: a film (biofilm of bacteria, fungi and algae) grew on the bones and fish fed on it",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: crocodiles crunched them up (crocodiles ate about 2% of all carcass input); wrong: dissolved in a month (bones take about 7 years); wrong: lay unchanged turning to fossil (they decompose over about 7 years)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    },
+    {
+     "claim": "Context: bones took about seven years to break down; three common kinds of fish got up to about a quarter of their food from the biofilm (7-24%)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    },
+    {
+     "claim": "Context: fresh carcasses a third to a half of the fishes' food (34-50%); Nile crocodiles ate about 2 percent",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530641",
+     "note": ""
+    }
+   ]
+  },
+  "92e112227c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Coho salmon on Issaquah Creek near Seattle, at the fork with its East Fork",
+     "result": "ok",
+     "source": "https://haslerhistory.blogspot.com/2016/08/",
+     "note": ""
+    },
+    {
+     "claim": "Hasler's team (Wisby and Hasler) trapped salmon on both branches, plugged half their noses with cotton (Vaseline-coated cotton) and released all about 1.6 km (a mile) below the fork",
+     "result": "ok",
+     "source": "https://lifesciences.byu.edu/magazine/no-place-like-home",
+     "note": ""
+    },
+    {
+     "claim": "Almost nine in ten unplugged fish returned to their own branch (all but 8 of 73, 89%)",
+     "result": "ok",
+     "source": "https://lifesciences.byu.edu/magazine/no-place-like-home",
+     "note": ""
+    },
+    {
+     "claim": "Key: far more plugged fish went up the wrong branch (28 of 70, 40%, against 8 of 73, 11%)",
+     "result": "ok",
+     "source": "https://lifesciences.byu.edu/magazine/no-place-like-home",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: just as many / even more went back up their own branch (false by the numbers); wrong: none swam upstream (about half did and 70 were recaptured)",
+     "result": "ok",
+     "source": "https://haslerhistory.blogspot.com/2016/08/",
+     "note": ""
+    },
+    {
+     "claim": "Context: about four in ten plugged fish went the wrong way, little better than chance ('distributed randomly between the two traps')",
+     "result": "ok",
+     "source": "https://haslerhistory.blogspot.com/2016/08/",
+     "note": ""
+    },
+    {
+     "claim": "Context: young coho exposed to morpholine; 18 months later most were caught in the stream scented with it (Scholz, Horrall, Cooper and Hasler 1976, Science)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1273590%20AND%20SRC:MED&resultType=core&format=json",
+     "note": ""
+    }
+   ]
+  },
+  "bcf43dfdb6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A compass needle points the other way if the field is reversed (polarity reversal)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Magnetoreception",
+     "note": ""
+    },
+    {
+     "claim": "Wolfgang and Roswitha Wiltschko reversed the field (both components, swapping north and south) around caged migratory-restless European robins (Science 1972)",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/199/1/29/7370/Magnetic-orientation-in-birds",
+     "note": ""
+    },
+    {
+     "claim": "Key: robins kept the same heading (reversing both components 'did not alter the birds' behavior'; Wikipedia: birds 'are unable to detect a 180 degree reversal')",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/199/1/29/7370/Magnetic-orientation-in-birds",
+     "note": "Grokipedia's Magnetoreception page garbles this (says robins 'failed when the field was inverted'); the Wiltschkos' own review and Wikipedia agree with the key."
+    },
+    {
+     "claim": "Wrong: the opposite way, as a needle would; wrong: every which way; wrong: a quarter-turn off",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/199/1/29/7370/Magnetic-orientation-in-birds",
+     "note": ""
+    },
+    {
+     "claim": "Context: the compass ignores polarity and reads the slant (inclination) of field lines: poleward where the lines point to the ground, equatorward where they point up",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/199/1/29/7370/Magnetic-orientation-in-birds",
+     "note": ""
+    },
+    {
+     "claim": "Context: inverting only the vertical component (tilting the lines the other way) reversed the robins' heading",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/199/1/29/7370/Magnetic-orientation-in-birds",
+     "note": ""
+    }
+   ]
+  },
+  "fff140a180": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Indigo buntings migrate by night, steering by the stars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indigo_bunting",
+     "note": ""
+    },
+    {
+     "claim": "Stephen Emlen hand-raised young buntings and showed them a planetarium sky rotating round Betelgeuse (Emlen 1970, Science 170: 1198-1201)",
+     "result": "ok",
+     "source": "https://academic.oup.com/auk/article/126/4/717/5148354",
+     "note": "Wiltschko and Wiltschko 2009 (The Auk): Emlen 'hand-raised two groups of young Indigo Buntings in the planetarium', one sky rotating round Polaris, the other round Betelgeuse; hand-raised birds could orient by stars only if they had seen a sky before autumn migration. 'The only night sky they ever saw' fits hand-raising indoors; the original paper was not readable online (scanned PDF)."
+    },
+    {
+     "claim": "Betelgeuse is a bright star far from the North Star (Orion, near the celestial equator)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Betelgeuse",
+     "note": ""
+    },
+    {
+     "claim": "Key: they steered as if Betelgeuse marked north (the Betelgeuse group 'headed away from Betelgeuse'; Stanford: 'they acted as if Betelgeuse were the North Star')",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Navigation.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: as if the North Star marked north (that was the Polaris group); wrong: by the magnetic field, not the stars; wrong: no steady heading (they oriented)",
+     "result": "ok",
+     "source": "https://academic.oup.com/auk/article/126/4/717/5148354",
+     "note": ""
+    },
+    {
+     "claim": "Context: young birds learn the still point of the turning sky in their first summer, before the first migration",
+     "result": "ok",
+     "source": "https://ntrs.nasa.gov/citations/19720017424",
+     "note": ""
+    },
+    {
+     "claim": "Context: blacking out the stars within about 35 degrees of the North Star left caged buntings disoriented",
+     "result": "ok",
+     "source": "https://www.discovermagazine.com/planet-earth/from-songbirds-to-dung-beetles-these-animals-can-navigate-by-starlight",
+     "note": ""
+    }
+   ]
+  },
+  "30050338c0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Scarabaeus satyrus, a South African dung beetle, rolls its ball in a straight line away from competition at the dung pile, even on moonless nights",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/3438257",
+     "note": ""
+    },
+    {
+     "claim": "Marie Dacke's team tested beetles in the planetarium at the University of the Witwatersrand, Johannesburg (Dacke, Baird, Byrne, Scholtz and Warrant 2013, Current Biology)",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/dung-beetles-watch-the-galaxy-thats-how-they-roll",
+     "note": ""
+    },
+    {
+     "claim": "Key: they steer by the glowing band of the Milky Way ('orientate equally well' under the Milky Way alone as under a full starlit sky; first documented use of the Milky Way)",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/3438257",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the brightest stars (with only the 18 brightest they took much longer); wrong: thousands of faint single stars (adding 4,000 more stars made no difference)",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/dung-beetles-watch-the-galaxy-thats-how-they-roll",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: town lights glowing on the horizon",
+     "result": "uncertain",
+     "source": "https://www.lunduniversity.lu.se/article/artificial-light-disrupts-dung-beetles-sense-direction",
+     "note": "A newer study of this very species (Foster et al. 2021, Current Biology, 'Light pollution forces a change in dung beetle orientation behavior') found that S. satyrus under a light-polluted Johannesburg sky abandons its star compass and rolls toward streetlights and lit buildings. The stem does not put the beetles far from towns, so a well-read player could defend this choice. Fix: replace it with 'The smell of the dung pile behind it' (the fact sheet's own misconception), or set the stem 'on clear, moonless nights far from any town'."
+    },
+    {
+     "claim": "Context: 18 brightest stars only took much longer; capped beetles about 120 s against about 40 s under a moonless starry sky",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/dung-beetles-watch-the-galaxy-thats-how-they-roll",
+     "note": ""
+    },
+    {
+     "claim": "Context: first animal shown to steer by the Milky Way; a straight path takes the ball away from rivals fastest",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/3438257",
+     "note": ""
+    }
+   ]
+  },
+  "b95ce98030": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Young Florida loggerheads spend years (the oceanic stage 'lasts several years') in the North Atlantic gyre",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loggerhead_sea_turtle",
+     "note": ""
+    },
+    {
+     "claim": "Kenneth Lohmann's team (Science 2001) tested hatchlings never at sea in a saltwater pool ringed by a computer-run coil system copying the fields of three widely separated places on the route",
+     "result": "ok",
+     "source": "https://sciencedaily.com/releases/2001/10/011012073954.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: they swam a different way in each field, each keeping them within the gyre",
+     "result": "ok",
+     "source": "https://oceanweb.sites.oasis.unc.edu/www.unc.edu/depts/oceanweb/turtles/regionalfields.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: same way in each (compass alone); wrong: due east in each; wrong: circles with nothing to steer by",
+     "result": "ok",
+     "source": "https://oceanweb.sites.oasis.unc.edu/www.unc.edu/depts/oceanweb/turtles/regionalfields.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: northern Florida field: roughly east (east-southeast); northern Spain (north-eastern edge): south; southern part between Africa and South America: west-northwest",
+     "result": "ok",
+     "source": "https://oceanweb.sites.oasis.unc.edu/www.unc.edu/depts/oceanweb/turtles/regionalfields.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: turtles that stray from the route often die of cold; the field tells a hatchling roughly where it is (a map, not only a compass)",
+     "result": "ok",
+     "source": "https://sciencedaily.com/releases/2001/10/011012073954.htm",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions checked on the web; no key is wrong. Two uncertain: the humpback stem says the whales stay in Hawaii through the winter (each whale usually stays a few weeks; the season lasts the winter), and the dung-beetle wrong choice 'Town lights glowing on the horizon' is what S. satyrus does under light pollution (Foster et al. 2021). Grokipedia's Magnetoreception page garbles the Wiltschkos' result (says robins 'failed when the field was inverted'); the Wiltschkos' 1996 JEB review and Wikipedia support the key. Monarch key 'until spring' matches the USDA Forest Service ('become reproductive in February and March as they move north'), though mating starts at the Mexican roosts in the last weeks of winter; an optional tightening is noted on that check."
+}

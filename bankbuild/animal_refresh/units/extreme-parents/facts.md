@@ -156,3 +156,18 @@ F30. How the father keeps them alive: large eggs cannot absorb enough oxygen fro
 - Poison frogs are born poisonous, or their poison stops every hunter: the tadpole's poison comes from its mother's eggs and deters spiders but not snakes (F24, F25).
 - Octopus mothers leave their eggs to feed, or brood only weeks: the deep-sea mother guarded 53 months without accepting food (F26).
 - Insects never care for their young: giant water bug fathers brood (F28-F30); a male carrying eggs is not the mother.
+
+## Added in the revision (2026-12-12)
+F31. Astatotilapia burtoni mothers go without food while they brood: "the female broods the developing eggs in her mouth for two weeks, during which she doesn't eat"; "A. burtoni females typically do not eat during the entire period of mouthbrooding, except in rare cases of brood cannibalization" (Grone, Carpenter, Lee, Maruska and Fernald, Hormones and Behavior 62: 18-26, 2012). Food deprivation explains many of the changes in a brooding female's body (ovaries, hormones). Males do not care for the brood. (Because of the rare brood cannibalism, no wrong choice says she eats some of her eggs.)
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC3379815 (the quotations above)
+  - https://faculty.lsu.edu/maruskalab/files/publications/30_food_deprivation_explains_effects_of_mouthbrooding_on_ovaries.pdf (the same paper, Maruska lab)
+  - https://grokipedia.com/page/Mouthbrooder ("The brooding parent ceases feeding to avoid ingesting the brood"; F13)
+
+F32. Common Surinam toad young grow temporary tails inside the pockets, then change into tailless young before they come out: they emerge "fully formed", about 2 cm long, with no free-living tadpole stage. So a toadlet that still has its tail is a wrong choice, as are tadpoles.
+  - https://grokipedia.com/page/Common_Surinam_toad (embryos develop "temporary tails" before "metamorphosing into tailless juveniles"; "fully formed" froglets about 2 cm; 12-20 weeks)
+  - https://en.wikipedia.org/wiki/Common_Surinam_toad ("hatch as small toads"; "do not emerge as tadpoles")
+
+F33. Giant water bug brooding: in all belostomatids studied, brooding is needed, and unattended eggs die if left in the open air or kept under water; Abedus fathers bring the eggs to the surface to air them and do "push-ups" (brood pumping) that circulate water round them (F30). A later account (Smith 1997, as cited in a 2005 Revista de Biologia Tropical paper, read via search summary) reports that brood stroking was NOT observed in Abedus herberti, so the revised context no longer says he strokes the eggs.
+  - https://www.cambridge.org/core/books/evolution-of-social-behaviour-in-insects-and-arachnids/evolution-of-paternal-care-in-the-giant-water-bugs-heteroptera-belostomatidae/351E8505E8A0D8F23A2A18526A03C497 (search summary: brooding obligatory; unattended eggs "invariably die if left in the open air or submersed")
+  - https://www.scielo.sa.cr/pdf/rbt/v54n2/3840.pdf (search summary: surface brooding, brood pumping and brood stroking in Belostomatinae; brood stroking "not observed for Abedus herberti")
+  - https://www.nationalgeographic.com/animals/article/single-dads-animals-fathers-day (Kate Boersma on Abedus herberti: "push-ups at the water surface to circulate water around the eggs")

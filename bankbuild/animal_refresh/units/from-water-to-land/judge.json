@@ -1,0 +1,103 @@
+{
+ "unit": "from-water-to-land",
+ "questions": {
+  "89eb069c64": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the four choices ('Two upper arm bones, one forearm bone...') are made-up swaps that no student believes. All four choices also assume the fin holds arm bones, so the question comes down to the human arm plan plus 'a fish has no fingers'. Science T4 clues-to-common-ancestry prints that plan in its homology stem ('one upper-arm bone, two forearm bones'). A player can get the key without knowing anything about Eusthenopteron.",
+     "fix": "Use real ideas about a fin as the wrong choices: key 'One upper arm bone, then two forearm bones, and no fingers' / 'Only a fan of thin rays, as in a trout's fin' / 'A row of small, equal bones side by side, as in a trout's fin' / 'An upper arm bone, two forearm bones and five fingers'. Keep the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Up to about 1.5 metres long' sets the size limit too low. Eusthenopteron grew past 1.5 m (fact-check).",
+     "fix": "'a lobe-finned fish that grew to 1.5 metres or more'."
+    }
+   ]
+  },
+  "57ece59135": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0f45b10bee": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The stem says in the present tense what a coelacanth has, then asks in the past tense 'How did a coelacanth use them?', which mixes the general animal with the filmed fish.",
+     "fix": "'How did the coelacanths they filmed use them?'"
+    }
+   ]
+  },
+  "60c8524bb3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The opening line 'A coelacanth breathes with its gills, deep in the sea' takes the life out of the two growth choices. 'It grew faster than the body, filling much of the adult' is not a live idea for a deep-sea fish that breathes with gills. That leaves the key and 'gone before birth', and the key is also the longest choice.",
+     "fix": "Cut the opening sentence and move the gill breathing to the context. Replace 'It grew faster than the body, filling much of the adult' with 'It became a gas-filled swim bladder, as in a trout' (wrong: a coelacanth floats on a fatty organ and has no gas bladder). Trim the key to 'It stopped growing, leaving a tiny leftover lung'."
+    }
+   ]
+  },
+  "6df716e99c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A frog, a lizard and a person have no more than five fingers' sets up the surprise, which is allowed. It leaves 'Five' nearly dead, but six and seven (Tulerpeton, Ichthyostega) are honest rivals.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "05a4126275": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The only evidence in the stem is the gills ('grooves... for gills, as in a fish'). The key is the only choice set wholly in water, and the other three happen on land or the bank. A player picks it from 'it had gills' without knowing what Acanthostega's limbs show (an elbow that could not bend forward to bear weight, no wrists, short ribs).",
+     "fix": "Drop the gill evidence from the stem and set up the limbs instead: 'Acanthostega, one of the first animals with legs and toes, lived about 365 million years ago in what is now East Greenland. Michael Coates and Jennifer Clack studied its elbows, wrists and ribs. What were its legs best suited for?' Teach the gills in the context. Keep the key, keep Romer's 'Crawling from one drying pond to the next', and replace the basking choice with a second water choice that is wrong: 'Swimming fast after fish in open water'."
+    }
+   ]
+  },
+  "e1cfea7846": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Wriggling on its belly with legs tucked in, like a snake' is the weakest choice for an animal the stem says has legs. The salamander walk, the honest old picture, carries the question.",
+     "fix": "None needed. The choice is weak but honest, and the other three keep the question working."
+    }
+   ]
+  },
+  "a02c9fe554": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Sturdy legs' and 'among the largest land animals' rule out the lungfish, and the platypus is a weak pick for a toothy animal 300 million years old. The question comes down to the alligator against the hellbender. The lungfish is also arguable: in today's family-tree terms Eryops and the lungfish both sit inside the lobe-finned group (Sarcopterygii), so a pedant could defend it.",
+     "fix": "Replace the lungfish with a reptile that looks the part, 'The tuatara' (an ancient-looking reptile) or 'The Komodo dragon'. Keep the alligator as the main mix-up."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The lead asked whether 'same class' is fair at grade 8. It is: the grade's five vertebrate classes are meant, textbooks call Eryops an amphibian, and modern amphibians are widely thought to come from its group (the temnospondyls). It is clear as worded.",
+     "fix": "Optional: begin the context 'Eryops was an amphibian in the broad sense, like the hellbender...'."
+    }
+   ]
+  },
+  "2cec665cea": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "9 questions: past 7, kinds 1, bodies 1 (plan: past 8, kinds 1). Covered: the lobe-fin's arm bones, the coelacanth of 1938 (the Indonesian species only in a context, which is fine), Fricke's films, Cupello's leftover lung, Acanthostega's eight fingers and its legs for water, Ichthyostega's gait, Eryops, and the mudskipper's blink. No Tiktaalik or Shubin key, the lungfish is used only as a wrong choice, and there is no other science overlap. Note that science T4's homology stem prints the arm plan the Eusthenopteron key rests on (see 89eb069c64). 05a4126275 (Acanthostega's legs suited to water) and e1cfea7846 (Ichthyostega could not walk) teach one lesson, legs before walking, through two animals. That is allowed as two different facts. Keep their keys distinct when revising."
+}

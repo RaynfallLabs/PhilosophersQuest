@@ -1,0 +1,133 @@
+{
+ "unit": "great-journeys",
+ "questions": {
+  "61dc7231d7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The geolocators' 1.4-gram weight is padding the question does not need, and 'geolocators' is an untaught word for grade 8.",
+     "fix": "Write 'tracked terns from Greenland and Iceland with tiny tracking tags, and the birds averaged about 70,900 kilometres a year', or drop the weight."
+    }
+   ]
+  },
+  "bf0946b4a0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Monarchs at the winter colonies begin mating in late winter (February), before they head north; the sources say they 'become reproductive in February and March as they move north'. 'Until spring' is close, but a fact-checker may call it sharpened.",
+     "fix": "Key 'Not mating or laying eggs until winter ends' (and 'Not drinking nectar again until winter ends' to keep the pair parallel)."
+    }
+   ]
+  },
+  "03cf10ce06": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Piersma and Gill examined godwits that had died striking a radar dome, most likely just after take-off; 'godwits that had just taken off from Alaska' reads as birds caught alive in flight.",
+     "fix": "Write 'compared godwits that had died just after taking off from Alaska with godwits about to fly north from New Zealand'."
+    }
+   ]
+  },
+  "0617ef24d8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "Humpbacks fasting on their blubber in the warm breeding seas is a fact of elementary whale books; at T4 (how it works, and the experiment or observation that showed it) the question asks no mechanism and no evidence.",
+     "fix": "Pitch it at grade 8 from a sourced study: for example how far a nursing mother's body shrinks over the breeding season as measured from drone photographs, or Horton et al. 2011's humpbacks holding near-straight courses for hundreds of kilometres across currents (F12), keyed only as far as the paper says."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'spend the summer feeding in the cold seas' tells a test-wise student the warm seas are not for feeding, and the key is the only choice that is not prey caught there.",
+     "fix": "If the fact is kept, drop 'feeding' from the first sentence and make the four choices parallel ways of getting energy: 'Living mostly on the fat in their blubber' / 'Feeding on reef fish round the islands' / 'Feeding on krill swept in from the north' / 'Diving at night for squid in deep water'."
+    }
+   ]
+  },
+  "0546a1fffc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The lead asked whether the drowned-wildebeest question fits this unit. It does not: the key is about bacteria, fungi, algae and fish in the Mara River (matter cycling through a food web, MS-LS2-3), not the wildebeest's journey, the animal itself or how it finds its route, which the scope requires of every answer. It is an ecosystem-subsidy fact, the same kind T4 keystones-and-engineers keeps (hippos' dung feeding the river's fish), and it sits close to science's food-web ground.",
+     "fix": "Move the fact to keystones-and-engineers (or another T4 worlds unit) and fill this slot with the way-finding the unit lacks, the sun compass: Merlin, Gegear and Reppert's monarchs flying a steady but wrong heading with their antennae painted black (F7), or Gustav Kramer's caged starlings turning their heading when mirrors shifted the sun (source it); the saltwater crocodile riding surface currents (F23) is the other ready choice."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Weak wrong choices: 'They lay unchanged, turning to fossil' is silly for bones in a river over a few years and half-true (the bones did lie there about seven years); 'They dissolved into the water in a month' and 'Crocodiles crunched them up within weeks' are thin beside a key with two specific clauses.",
+     "fix": "Wherever the question goes, give four fates of equal detail over the years, none half-true, and drop 'lay unchanged'."
+    }
+   ]
+  },
+  "92e112227c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The key 'Far more of them went up the wrong branch' reads naturally as 'more went the wrong way than the right way', which is false: 42 of the 70 plugged fish still went up the right branch. It is true only as a comparison with the unplugged fish, which the key does not say.",
+     "fix": "Key the result as the sources give it: 'They took either branch almost at random' (the plugged fish were 'distributed randomly between the two traps'; about four in ten went wrong, little better than chance)."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Even more went back up their own branch' is a dead choice (no reader expects a plugged nose to improve homing), and 'None of them swam upstream again at all' is an absolute sitting beside a real result (only about half the plugged fish swam upstream at all), so a sharp reader distrusts it; that leaves a two-way choice.",
+     "fix": "Replace 'Even more went back up their own branch' with 'Nearly all of them went up the wrong branch' (false: about four in ten did), and replace 'None of them swam upstream again at all' with another clearly false, tempting result the paper rules out."
+    }
+   ]
+  },
+  "bcf43dfdb6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A quarter-turn off their old heading' is a dead choice: nothing about a north-for-south flip suggests a 90-degree turn, so only three choices are live.",
+     "fix": "Replace it with a tempting wrong result, e.g. 'They stopped trying to go anywhere' (the birds stayed restless and kept their old heading)."
+    }
+   ]
+  },
+  "fff140a180": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "30050338c0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Town lights glowing on the horizon' may be partly true: a later study by Dacke's group (Foster et al., Current Biology 2021; for the fact-checker to confirm) found dung beetles under light-polluted Johannesburg skies giving up the Milky Way and steering by bright artificial lights, and the stem does not limit the question to dark skies.",
+     "fix": "Replace it with 'The smell of the dung pile behind it' (the fact sheet's own misconception; beetles with their eyes capped could not roll straight)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Thousands of faint single stars' is close to the key, since the Milky Way's band is itself made of faint stars; the context does not say why the choice is wrong.",
+     "fix": "Add to the context: 'A beetle's eyes cannot pick out faint stars one by one, and adding 4,000 more stars to the planetarium's Milky Way changed nothing: it steers by the band's glow.'"
+    }
+   ]
+  },
+  "b95ce98030": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key shares 'route' with the stem ('three far-apart places on the turtles' route' -> 'keeping to the route') and no wrong choice does; with its purpose clause it is also the only choice that makes the three-field design worth running.",
+     "fix": "Make the four choices bare and parallel and put the why in the context: 'A different way in each field' / 'The same way in each field' / 'Due east in each field' / 'Round in circles in each field'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered well: the tern's wind-riding S, the monarch's non-breeding last generation, the godwit's shrunken gut, salmon homing by smell (Hasler), the robin's inclination compass (Wiltschko), the loggerhead's magnetic map (Lohmann), the bunting's learned star compass (Emlen) and the beetle's Milky Way (Dacke). Ruling on the lead's question: the drowned-wildebeest question (0546a1fffc) belongs in an ecosystem unit such as keystones-and-engineers, not here (see its issues). With it moved, the scope's 'birds steer by the sun' is the clear gap: no question keys a sun compass (the monarch's antenna clock, F7, or Kramer's mirror-shifted sun with starlings). The humpback question (0617ef24d8) needs a grade-8 fact. No answer is keyed twice, and no science, history or geography key is repeated: T1 winter-ways (monarch firs, the chinook's home stream), T2 senses-beyond-ours (the shared magnetic sense) and science T1 (hatchlings to the sea) are each gone a grade deeper. The T1 cuckoo 'born knowing the way' and Emlen's learned north agree (an inborn direction, a learned star compass); the card may say so in a sentence. Strands: lives 8, bodies 1, worlds 1."
+}
