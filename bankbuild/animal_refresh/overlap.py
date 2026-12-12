@@ -21,6 +21,7 @@ from bankbuild.animal_refresh.common import load_units, unit_questions
 from bankbuild.cards.common import QDIR
 
 OTHER_BANKS = ('science', 'cooking', 'geography', 'history', 'theology', 'trivia')
+STEM_BANKS = ('geography', 'history', 'theology')
 # Names whose plain form would match the wrong things.
 SEARCH_AS = {'bat': r'\bbats?\b(?! (?:of|in) cricket)', 'seal': r'\bseals?\b(?! (?:of|the) )',
              'ray': r'\b(?:manta |sting|electric )?rays?\b(?! of)', 'fish': r'\bfish(?:es)?\b',
@@ -71,10 +72,17 @@ def main() -> None:
             hits = []
             for b, qs in banks.items():
                 for q in qs:
-                    # Science teaches through animals, so every mention counts;
-                    # the other banks only when they key the animal itself.
-                    text = (' '.join([q['question'], q['answer'], q.get('context', '')])
-                            if b == 'science' else q['answer'])
+                    # Science teaches through animals, so every mention counts.
+                    # Geography, history and theology often give an animal fact
+                    # in the stem and key its neighbour (the coral spawning by
+                    # the full moon, the eels' Sargasso), so their stems count
+                    # too; cooking and trivia only when they key the animal.
+                    if b == 'science':
+                        text = ' '.join([q['question'], q['answer'], q.get('context', '')])
+                    elif b in STEM_BANKS:
+                        text = ' '.join([q['question'], q['answer']])
+                    else:
+                        text = q['answer']
                     if rx.search(text):
                         hits.append(f'  [{b} T{q["tier"]} {q.get("topic", "")}] {q["question"][:150]} -> {q["answer"][:60]}')
             others = []

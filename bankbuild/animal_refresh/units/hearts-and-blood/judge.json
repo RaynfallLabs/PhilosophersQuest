@@ -1,0 +1,103 @@
+{
+ "unit": "hearts-and-blood",
+ "questions": {
+  "87a4e76614": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the blood 'makes a single loop round its body, passing through the heart only once on each trip'. That rules out both mixed choices: blood that passes through the heart once per trip is a single kind of blood, so 'Rich and poor blood, mixed together' and 'Rich and poor blood, kept apart' are dead. The student is left with a 50-50 between rich and poor.",
+     "fix": "Cut the loop clause and keep the chambers: 'A goldfish hovers among the weeds of a garden pond, its fins barely stirring. Its heart has just two chambers. What kind of blood fills it?' Now 'Rich and poor blood, kept apart' (one chamber for each) is the honest mix-up a 7th grader makes, and the single loop moves to the context."
+    }
+   ]
+  },
+  "20225c51b1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b8e97f516c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A spare half that keeps beating if one side fails' is weak. Few 7th graders would take a heart's two halves for spares, so three choices carry the question.",
+     "fix": "Swap it for a mix-up a student might hold, e.g. 'More blood cells in every drop' (the chambers change where the blood goes, not what is in it)."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The hummingbird's 1,260 beats a minute is only setting. The key is the general four-chamber rule, which is right for the map line. 20225c51b1's stem also teaches this key (see unit notes).",
+     "fix": "No change needed here; see the unit notes for the stem of 20225c51b1."
+    }
+   ]
+  },
+  "3be5d8f5b8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says 'It carries food and wastes but no oxygen', which is a little absolute. The sheet has 'not oxygen' (NCSU) but also 'a minimal role in oxygen transport' (Grokipedia).",
+     "fix": "'It carries food and wastes but almost no oxygen, which reaches the muscles through air tubes instead.'"
+    }
+   ]
+  },
+  "be34bf9972": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Pump water out of its siphon' is the only choice that is not about blood. A student who knows only that a heart pumps blood drops it, which leaves three. The stem's 'one on each side' (a pair) also leans toward the octopus's pair of gills over its eight arms or its one brain.",
+     "fix": "Swap the siphon choice for a blood job a student might believe: 'Pump blood to its gut as it digests' (the jet can go in the context). Optionally write 'two smaller ones set apart from it' without 'one on each side'."
+    }
+   ]
+  },
+  "8882213405": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Where a person's blood is red' rules out 'Iron' for any 7th grader who knows that red blood carries iron (anaemia, iron in the diet): blue blood must use a different metal from a person's red blood. That leaves copper, cobalt and zinc, and 'cobalt blue' is the only real rival.",
+     "fix": "Cut the clause: 'An octopus and a horseshoe crab are only distant kin, one a mollusc and the other an arthropod. Yet the blood of each turns blue as it takes up oxygen. Which metal in their blood carries the oxygen?' Iron, the metal of red blood, then stays a live mix-up. The person's red blood stays in the context."
+    }
+   ]
+  },
+  "848f24564e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "628dcebc98": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The question asks about the lower legs, but two wrong choices are parts of the neck and head ('Valves in the big veins of its neck', 'A net of tiny vessels below its brain'). A student who knows nothing about giraffes drops them by location alone, which leaves the key and 'A small extra heart inside each leg'. The neck and brain parts are honest choices only for a student who already knows them.",
+     "fix": "Give every choice a place in the legs, so the student must know what giraffes have there: 'Thick skin wrapped tight round them' (key), 'A small extra heart inside each leg', 'Strong leg muscles squeezing the veins' (a giraffe's lower leg is bone and tendon with little muscle; source it), and one more sourced-false leg feature, e.g. 'Wide veins that store the extra blood'. Keep the neck valves and the net of vessels in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says the net of vessels near the brain guards it when the head swings. In giraffes that is a long-told but debated explanation; the sheet sources it only to Wikipedia's 'prevents excess blood flow'.",
+     "fix": "Hedge it in the context: 'the net of vessels near its brain is thought to help guard the brain...'."
+    }
+   ]
+  },
+  "02fba16fd1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key echoes the stem's word 'cousins' ('its red-blooded cousins' ... 'than its cousins have'), and no wrong choice shares it. It is a small echo, but it marks the key.",
+     "fix": "'A heart several times the usual size' (or keep 'cousins' in the stem only)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage of G7.B3: the fish's two chambers (87a4e76614), the crocodilians' four (20225c51b1), the four chambers of birds and mammals and why (b8e97f516c), the insect's loose blood (3be5d8f5b8), the octopus's three hearts (be34bf9972) and copper blood (8882213405), the earthworm's five pairs (848f24564e), the giraffe (628dcebc98) and the icefish (02fba16fd1). Every key is different. None repeats science's human-heart keys (four chambers, the left ventricle, the pulmonary artery, Harvey's valves), the antifreeze is never named, and no other unit's final key is repeated. Gaps (optional, not faults): the frog's three chambers is on the map line but appears only in stems, unkeyed; the horseshoe crab's blood test for medicines is in the scope but kept as background. Cross-question leak (low): 20225c51b1's stem teaches that a ventricle split only partway lets oxygen-rich and oxygen-poor blood mix, while a fully divided one does not, and that is b8e97f516c's key. The card teaches both anyway; the reviser could shorten 20225c51b1 to 'two atria on top and one ventricle below, split only partway by a low wall' and leave the mixing to the context. Strands: all bodies, as planned. Four questions need revision, all for a choice that the stem's own words kill."
+}

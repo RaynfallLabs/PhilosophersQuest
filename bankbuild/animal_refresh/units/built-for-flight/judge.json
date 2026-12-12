@@ -1,0 +1,77 @@
+{
+ "unit": "built-for-flight",
+ "questions": {
+  "deb52bd920": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "826f585122": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice on the 'less' side of the scale (the others are 'about as much', 'twice' and 'ten times'), and the stem's sentence 'Its bones ... are hollow and full of air spaces' steers a student who does not know the fact toward the light skeleton. A test-wise player picks the lone, surprising direction.",
+     "fix": "Move the hollow-bones sentence to the context and turn the comparison round so the stem no longer works for the key and 'light as a feather' works against it: 'Which of these weighs more than a frigatebird's whole skeleton?' with 'All of its feathers' (key) against three parts that weigh less than its skeleton, each sourced (e.g. 'Its heart', 'Its brain', 'Its two eyes'; never the breast muscles, which also outweigh it)."
+    }
+   ]
+  },
+  "dc9085a32e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b40a41fe7c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "96f7c560c1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "18ada9857e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Odd one out: the three wrong choices are all perch actions (shuffle along a twig, grip a twig, push off from a perch) and the key is the only ground action. 'Grip a thin twig to perch on it' is also dead for any student who has seen a hummingbird sit at a feeder, so a test-wise player has two live choices.",
+     "fix": "Diversify the wrong choices: keep 'Shuffle sideways along a twig' and 'Push off from a perch with its legs', and replace 'Grip a thin twig to perch on it' with an off-perch action it can do, e.g. 'Scratch its head with one foot' (F22: it uses its feet in grooming; confirm the scratch with a source)."
+    }
+   ]
+  },
+  "2c33b67b32": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Quantifier mismatch: the key alone says 'Some', the three wrong choices all say 'Most', and the key alone carries extra emphasis ('not even once'). A test-wise player picks the one that is built differently.",
+     "fix": "Make all four parallel and plain, leaving 'some never landed at all' to the context: key 'They had flown almost without a break' (F23: airborne more than 99 per cent of the ten months) against 'They had landed each night to roost', 'They had landed every day or two to drink', 'They had stopped for weeks on the way to feed'."
+    }
+   ]
+  },
+  "920c45a8c6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Long, narrow wings held stiff like a glider's' is dead: the stem has the bat twisting through tight turns, and this unit teaches that long narrow wings are for gliding. The key is also the only choice that is not a bird or glider comparison, so a student who knows only that a bat is not a bird can pick it without knowing why its wing turns well.",
+     "fix": "Replace the glider choice with a real wing-build mix-up: 'Skin held out by one long finger' (the pterosaur's build, F25), so the student must know that a bat's skin is spread on many long fingers it can bend."
+    }
+   ]
+  },
+  "77432d6009": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets a gannet that 'soon bobs back up' against a penguin that 'can stay under for many minutes', a float-or-sink setup that points straight at 'not filled with air' and kills 'They are hollow, with even more air inside'. Only the key and two unrelated choices stay live, so a student who does not know penguin bones can reason to it from 'air floats'.",
+     "fix": "Drop the bobbing contrast and the dead choice: 'An emperor penguin \"flies\" far below the waves on stiff flippers. Most flying birds, like the northern gannet that plunges into the sea, have hollow bones full of air. What are the penguin's bones like?' with 'Solid and heavy for a bird' (key), 'Hollow and full of air, like a gannet's', 'Soft, bendy cartilage, like a shark's', 'Few, with none inside its flippers'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Core map-line facts not keyed: hovering and flying backward appear only as setup in the hummingbird stem (18ada9857e), although kinds-of-birds and the-flying-body both send 'hovering' here; the toothless beak in place of a heavy jaw and the big breast muscles are not keyed either. Two of nine questions are on the wandering albatross (dc9085a32e, b40a41fe7c, different facts); the shoulder lock is the likeliest to swap for a sourced hover or backward-flight key if the reviser wants the gap filled. Cross-unit, for the lead: T3 freshwater-worlds' scope names the loon's 'solid, heavy bones' that help it dive, and 77432d6009 keys the penguin's solid bones; rule that freshwater-worlds keys the loon's legs set far back instead, so the bank never asks 'solid bones for diving' twice. the-flying-body's not_here says bat wings on finger bones are keyed here, and 920c45a8c6 carries it. No science overlap (science asks the hummingbird only as a pollinator of red tubular flowers) and no repeat of a final.json key (T1 body-coverings' preen oil appears only as the ostrich distractor, rightly wrong). Strand: 8 bodies, 1 lives (the swift), which fits; the plan said bodies 9."
+}

@@ -1,0 +1,315 @@
+{
+ "unit": "how-the-dinosaurs-ended",
+ "questions": {
+  "067a3fcdb8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the metal was iridium",
+     "result": "ok",
+     "source": "https://ntrs.nasa.gov/citations/19800051929",
+     "note": "Alvarez, Alvarez, Asaro and Michel, Science 208 (6 June 1980): iridium increases at the Cretaceous-Tertiary boundary in Italy, Denmark and New Zealand."
+    },
+    {
+     "claim": "About 30 times its usual level at Gubbio; same layer in Denmark and New Zealand",
+     "result": "ok",
+     "source": "https://ntrs.nasa.gov/citations/19800051929",
+     "note": "Abstract: increases of 'about 30, 160, and 20 times' for Italy, Denmark and New Zealand. (LBL's retrospective gives about 25 times at Gubbio; 'about 30' matches the paper.)"
+    },
+    {
+     "claim": "Clay about a centimetre thick at Gubbio, between the last Cretaceous rock and the rock above",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alvarez_hypothesis",
+     "note": "'typically 1-2 cm thick at Gubbio'."
+    },
+    {
+     "claim": "Iridium scarce in Earth's crust but common in asteroids",
+     "result": "ok",
+     "source": "https://www2.lbl.gov/Science-Articles/Archive/dinosaur-extinction.html",
+     "note": "Rare in the crust because it is bound with iron in the core; far more abundant elsewhere in the solar system. Grokipedia: under 0.1 ppb in crust vs about 500 ppb in carbonaceous chondrites."
+    },
+    {
+     "claim": "Wrong: uranium, titanium, tungsten",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alvarez_hypothesis",
+     "note": "The anomaly the team found and reported was iridium (a platinum-group metal); titanium is common in the crust, and none of the three is enriched in asteroids the way iridium is."
+    },
+    {
+     "claim": "Context: iridium first meant as a clock (steady rain of space dust)",
+     "result": "ok",
+     "source": "https://www2.lbl.gov/Science-Articles/Archive/dinosaur-extinction.html",
+     "note": "Luis Alvarez proposed using the rate at which extraterrestrial matter rains down to estimate how long the clay took to deposit."
+    },
+    {
+     "claim": "Context: the team proposed dust from a strike darkened the sky, stopped plants growing and broke food chains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alvarez_hypothesis",
+     "note": "Dust blocked sunlight and 'collapsed food chains by halting photosynthesis'."
+    }
+   ]
+  },
+  "ed2ef8859a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the horn showed horned dinosaurs lived there until close to the strike",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/490836",
+     "note": "Lyson: 'at least some dinosaurs were doing fine right up until the impact.'"
+    },
+    {
+     "claim": "Found in 2010 by Tyler Lyson's team; brow horn of a ceratopsian, likely Triceratops; about 13 cm below the boundary",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/youngest-dinosaur-fragment-sparks-extinction-debate/",
+     "note": "'just 13 cm below the Cretaceous-Paleogene (K/Pg) geological boundary'; Yale release (July 2011) says found 'last year' (2010), 'five inches below', 'likely a Triceratops'; Biology Letters 2011."
+    },
+    {
+     "claim": "T. rex and Triceratops in Hell Creek rocks of Montana and the Dakotas; the 'three-metre gap' with no dinosaur fossils below the boundary",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/490836",
+     "note": "Apparent lack of fossils in the roughly 10 ft of rock below the boundary; some paleontologists took it to mean the dinosaurs went extinct before the strike."
+    },
+    {
+     "claim": "Wrong: lived on after / outlived the others / were dwindling before",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/youngest-dinosaur-fragment-sparks-extinction-debate/",
+     "note": "The horn lies below the boundary, so it shows nothing after the strike; one fragment cannot show a decline, and the dwindling idea is the view the find was used against."
+    },
+    {
+     "claim": "Context: boundary found by fossil pollen; critics said one horn could not close the gap; Lyson agreed more finds were needed",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/youngest-dinosaur-fragment-sparks-extinction-debate/",
+     "note": "Boundary located by pollen in the lab (Yale release); David Archibald's criticism; Lyson: more fossils of other species must be found in the gap. Both sides attributed, no verdict."
+    }
+   ]
+  },
+  "596f751f17": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the fish died in spring",
+     "result": "ok",
+     "source": "https://www.uu.se/en/press/press-releases/2022/2022-02-23-the-reign-of-the-dinosaurs-ended-in-spring",
+     "note": "During et al., Nature 2022, 'The Mesozoic terminated in boreal spring'."
+    },
+    {
+     "claim": "Paddlefish and sturgeon at Tanis, North Dakota, killed within an hour by a surge of water, glass beads in their gills",
+     "result": "ok",
+     "source": "https://www.uu.se/en/press/press-releases/2022/2022-02-23-the-reign-of-the-dinosaurs-ended-in-spring",
+     "note": "Died 'less than 60 minutes after the asteroid impacted'; 'filtered-out impact spherules are still stuck in their gills'; the deposit is a seiche (surge) deposit."
+    },
+    {
+     "claim": "Bone growth builds up season by season like tree rings",
+     "result": "ok",
+     "source": "https://www.uu.se/en/press/press-releases/2022/2022-02-23-the-reign-of-the-dinosaurs-ended-in-spring",
+     "note": "Bones 'registered seasonal growth very much like trees do'."
+    },
+    {
+     "claim": "Wrong: late summer, autumn, winter",
+     "result": "ok",
+     "source": "https://www.uu.se/en/press/press-releases/2022/2022-02-23-the-reign-of-the-dinosaurs-ended-in-spring",
+     "note": "Growth and feeding had not yet peaked; neither published team puts it in late summer, autumn or winter."
+    },
+    {
+     "claim": "Context: During's team suggested southern animals, heading into autumn, may have been better protected",
+     "result": "ok",
+     "source": "https://www.uu.se/en/press/press-releases/2022/2022-02-23-the-reign-of-the-dinosaurs-ended-in-spring",
+     "note": "'the preparation for winter may have just protected organisms in the Southern Hemisphere' (attributed as a suggestion)."
+    },
+    {
+     "claim": "Context: 'another team, led by Robert DePalma, put it in spring to early summer'",
+     "result": "uncertain",
+     "source": "https://peerj.com/articles/18519",
+     "note": "DePalma et al. (Scientific Reports, 2021) did conclude spring to early summer, but During, Voeten, Van der Lubbe and Ahlberg published a 2024 PeerJ response, 'Calibrations without raw data', challenging that paper's data (no data availability statement, near-identical isotope graphs, a named analyst who died in 2017); DePalma says an erratum is in preparation. Citing it as an independent confirmation is shaky. Fix: drop the DePalma clause."
+    }
+   ]
+  },
+  "0ad8d2fc39": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Vegavis's closest living kin are ducks and geese (waterfowl)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vegavis",
+     "note": "'closely related to modern waterfowl in the order Anseriformes'. The 2025 skull release calls it 'an early relative of ducks and geese'. Mayr et al. 2018 placed it just outside crown Anseriformes (stem Galloanserae); on that view too, no loon, penguin or ostrich is closer, and no landfowl choice is offered."
+    },
+    {
+     "claim": "Found on Vega Island off Antarctica; lived a few million years before the strike",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vegavis",
+     "note": "Vega Island off the Antarctic Peninsula; about 69-68 million years ago (Maastrichtian), against about 66 million for the strike."
+    },
+    {
+     "claim": "Nearly complete skull described in 2025; slender pointed beak; chased fish underwater kicking with its feet",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/1072331",
+     "note": "'nearly complete' skull (collected 2011; Nature, February 2025) with 'a long, pointed beak'; likely used its feet to propel itself underwater chasing fish, 'more like that of some other birds such as grebes and loons'."
+    },
+    {
+     "claim": "Wrong: loons and grebes (similar diving, not kin); penguins and petrels; ostriches and emus",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/1072331",
+     "note": "The grebe/loon likeness is in feeding style only; every published placement puts Vegavis with or next to the waterfowl."
+    },
+    {
+     "claim": "Context: Julia Clarke named Vegavis in 2005; modern bird lines alive beside the last non-bird dinosaurs",
+     "result": "ok",
+     "source": "https://www.jsg.utexas.edu/news/?p=24958",
+     "note": "Clarke's earlier work placed it close to ducks and geese; the new study suggests the earliest diverging modern bird lineages were evolving alongside non-avian dinosaurs. Grokipedia: described in Nature 2005, led by Julia A. Clarke."
+    }
+   ]
+  },
+  "470934a7f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Larson's team proposed seeds kept the beaked birds alive",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/588660",
+     "note": "'Some groups of beaked birds may have been able to survive the extinction event because they were able to eat seeds.' Larson, Brown and Evans, Current Biology, 2016 (attributed as a suggestion)."
+    },
+    {
+     "claim": "Small toothed bird-like dinosaurs lived right up to the strike and vanished; the team studied their teeth",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/588660",
+     "note": "3,104 teeth of four maniraptoran families; 'They abruptly became extinct just at the boundary.'"
+    },
+    {
+     "claim": "Wrong: leaves, fruit, nectar",
+     "result": "ok",
+     "source": "https://phys.org/news/2016-04-fossil-teeth-seeds-bird-ancestors.html",
+     "note": "'The strike would have affected sun-dependent leaf and fruit production in plants'; 'hardy seeds could have been a food source until other options became available again.'"
+    },
+    {
+     "claim": "Context: after forest fires today, seed-eating birds are often the first backboned animals back",
+     "result": "ok",
+     "source": "https://www.theglobeandmail.com/technology/science/why-did-birds-live-while-dinosaurs-died-its-a-seedy-story-researcherssay/article29705574/",
+     "note": "'seed-eating birds are indeed among the first vertebrates to recolonize landscapes consumed by wildfires.'"
+    },
+    {
+     "claim": "Context: toothed birds died out too; Daniel Field's team found the surviving birds lived on the ground as forests collapsed worldwide",
+     "result": "ok",
+     "source": "https://www.news.cornell.edu/stories/2018/05/asteroid-impact-grounded-bird-ancestors",
+     "note": "Fern spike shows global deforestation; 'only small ground-dwelling birds survived the mass extinction'. Larson release: 'many went extinct, including the toothed birds.'"
+    }
+   ]
+  },
+  "b0212a5f2a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: young ammonites hatched far smaller, from tiny eggs",
+     "result": "ok",
+     "source": "https://www.egu.eu/news/1742/another-clue-in-an-extinction-mystery-why-one-ancient-ocean-creature-survived-while-another-vanished/",
+     "note": "Ammonites laid 'vast numbers of tiny eggs, releasing tiny hatchlings', nautiloids 'fewer, much larger eggs and hatchlings'. Cretaceous ammonitellae 0.5-1.5 mm (Cambridge/PeerJ via search); the Cretaceous nautilid Eutrephoceras dekayi hatched at about 9 mm, modern Nautilus about three times that."
+    },
+    {
+     "claim": "Every ammonite died out; the nautiloid line of today's chambered nautilus came through",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ammonoidea",
+     "note": "'All ammonites were wiped out during or shortly after the K-Pg extinction event'; a few may have lingered in Denmark up to about 200,000 years."
+    },
+    {
+     "claim": "Wrong: no shell of their own / born live / hatched in rivers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ammonoidea",
+     "note": "Ammonite hatchlings already had a small shell (the ammonitella); both groups laid eggs in the sea."
+    },
+    {
+     "claim": "A long-standing idea links survival to the young",
+     "result": "ok",
+     "source": "https://www.egu.eu/news/1742/another-clue-in-an-extinction-mystery-why-one-ancient-ocean-creature-survived-while-another-vanished/",
+     "note": "The EGU piece describes the older idea that large yolk-rich eggs let nautilus embryos develop longer and hatch larger; the question rightly keys only the difference, not a verdict."
+    },
+    {
+     "claim": "Context: 'a 2026 study found that the few ammonites that lingered briefly after the strike were those with the smallest eggs'",
+     "result": "uncertain",
+     "source": "https://www.egu.eu/news/1742/another-clue-in-an-extinction-mystery-why-one-ancient-ocean-creature-survived-while-another-vanished/",
+     "note": "This is a poster by Michael Schmutzer (Oxford) at the EGU General Assembly 2026 (news dated 5 May 2026), not a published paper; 'a study found' overstates work in progress. Fix: 'a study presented at a 2026 meeting reported that...'."
+    }
+   ]
+  },
+  "c264c53542": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sheehan and Fastovsky's reason was that river food chains ran on dead plant matter (detritus) washed in",
+     "result": "ok",
+     "source": "https://digitalcommons.uri.edu/geo_facpubs/108",
+     "note": "Geology 20(6), 1992: land communities depend on primary productivity, while riverine communities may derive much of their organic carbon from detritus; compatible with an impact that halted photosynthesis."
+    },
+    {
+     "claim": "About nine in ten freshwater kinds against about one in eight land kinds survived, eastern Montana",
+     "result": "ok",
+     "source": "https://digitalcommons.uri.edu/geo_facpubs/108",
+     "note": "Corrected for rare taxa, 90% of freshwater species and 12% of land-dwelling species survived into the Tertiary (12% is about one in eight)."
+    },
+    {
+     "claim": "The freshwater group: fish, frogs, turtles and crocodiles of rivers and ponds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cretaceous–Paleogene_extinction_event",
+     "note": "Wikipedia: few stream and lake groups went extinct, crocodyliforms and champsosaurs among them, because such ecosystems 'rely less directly on food from living plants, and more on detritus washed in from the land'. The exact group-by-group list of the 1992 paper was not seen; the abstract's 'freshwater assemblage' fits it."
+    },
+    {
+     "claim": "Wrong: water plants kept growing / dust never settled on water / eggs under water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cretaceous–Paleogene_extinction_event",
+     "note": "None is the reason the authors gave; water plants need light too, and turtles and crocodilians lay eggs on land (as the context says)."
+    }
+   ]
+  },
+  "292e8d0cd7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Purgatorius is on the line that leads to lemurs, monkeys and apes (primates)",
+     "result": "ok",
+     "source": "https://www.washington.edu/news/2021/02/24/earliest-primate-fossils/",
+     "note": "'a group of the earliest-known primates called plesiadapiforms'; the ancestor of all primates, 'including plesiadapiforms and today's primates such as lemurs, monkeys and apes'. Grokipedia notes some later analyses put it just outside crown primates (a basal euarchontan); either way the rodent, insectivore and marsupial choices are farther off, and the context hedges ('or as their closest early cousin')."
+    },
+    {
+     "claim": "Teeth from northeastern Montana, about 105,000 to 139,000 years after the extinction; ate insects and fruit",
+     "result": "ok",
+     "source": "https://www.washington.edu/news/2021/02/24/earliest-primate-fossils/",
+     "note": "'found in the Hell Creek area of northeastern Montana'; 'about 105,000 to 139,000 years after the mass extinction event'; diets 'of insects and fruits'."
+    },
+    {
+     "claim": "Context: small, climbed trees for fruit and insects once forests regrew",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Purgatorius",
+     "note": "Forested floodplains; early primates exploited fruits and insects 'up in the forest canopy' (UW release). Forests regrew within about 1,000 years (Field 2018), well before these teeth."
+    }
+   ]
+  },
+  "80c8474d2e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Klein's team credited sheltering underground and going long without food",
+     "result": "ok",
+     "source": "https://www.bath.ac.uk/announcements/modern-snakes-evolved-from-a-few-survivors-of-dino-killing-asteroid/",
+     "note": "Credit snakes' ability 'to shelter underground and go for long periods without food'."
+    },
+    {
+     "claim": "Fossils compared with DNA of living snakes; every living snake from a handful of survivors",
+     "result": "ok",
+     "source": "https://www.bath.ac.uk/announcements/modern-snakes-evolved-from-a-few-survivors-of-dino-killing-asteroid/",
+     "note": "Used fossils and genetic differences between modern snakes; 'all living snakes trace back to just a handful of species that survived'. Nature Communications, 2021."
+    },
+    {
+     "claim": "Wrong: treetops / feeding on dead dinosaurs / swimming out to sea",
+     "result": "ok",
+     "source": "https://www.news.cornell.edu/stories/2018/05/asteroid-impact-grounded-bird-ancestors",
+     "note": "None is what the team suggested; forests collapsed worldwide (fern spike), so trees were no refuge."
+    },
+    {
+     "claim": "Context: survivors spread into new homes and continents with rivals gone",
+     "result": "ok",
+     "source": "https://www.bath.ac.uk/announcements/modern-snakes-evolved-from-a-few-survivors-of-dino-killing-asteroid/",
+     "note": "Loss of competitors (Cretaceous snakes, dinosaurs) let snakes 'move into new niches, new habitats and new continents'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 0 error, 2 uncertain, both in contexts: 596f751f17 cites DePalma et al. 2021 as agreeing (that paper's data were publicly challenged in a 2024 PeerJ response by During's own group; drop the clause); b0212a5f2a calls a 2026 EGU conference poster 'a study found' (say 'a study presented at a 2026 meeting reported'). Lane checks: no question keys Chicxulub, the asteroid's size, the Deccan Traps or the era boundary (geography and science own them); the open Deccan question is not touched. Every hypothesis keyed (seeds, detritus, burrowing snakes) is asked as what the named team suggested, with no verdict. Not verified directly: the exact list of animals in Sheehan and Fastovsky's freshwater group (abstract only); the CBC Larson wildfire quote (403), confirmed instead via the Globe and Mail."
+}

@@ -1,0 +1,339 @@
+{
+ "unit": "how-animals-reproduce",
+ "questions": {
+  "29cfa249c0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a side bump on a well-fed hydra is a bud that grows into a small hydra and breaks away",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hydra_(genus)",
+     "note": "Bud forms in the budding zone, about two-thirds of the way from the head end; abundant food promotes budding; the bud detaches after 3-4 days as a genetically identical clone. Wikipedia: buds grow into miniature adults and break away when mature."
+    },
+    {
+     "claim": "Hydra about a centimetre long; water fleas as food",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hydra_(genus)",
+     "note": "Wikipedia: up to 10 mm extended (another passage 3-30 mm); Grokipedia 10-30 mm. Prey include Daphnia (water fleas)."
+    },
+    {
+     "claim": "Wrong: a new tentacle (tentacles ring the mouth at the head end, not a side bump)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hydra_(genus)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a food store",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hydra_(genus)",
+     "note": "No such structure; the bump is a bud."
+    },
+    {
+     "claim": "Wrong: a sticky foot (the basal disc is at the hydra's lower end, not a side bump)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hydra_(genus)",
+     "note": "Basal disc is the adhesive foot at the base of the column."
+    },
+    {
+     "claim": "Context: in cold or food shortage hydras grow testes and ovaries and make young from eggs and sperm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hydra_(genus)",
+     "note": "Sexual phase triggered by declining temperatures or food scarcity; testes on the upper column, ovaries on the lower; sperm released into the water. Wikipedia: often before winter or in poor feeding conditions."
+    }
+   ]
+  },
+  "61e530a32c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a Linckia arm shed with no central disc grows into a whole new sea star (comet), and the parent regrows its arm",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Linckia_multifora",
+     "note": "Comet regrows a new disc with arms about 1 cm long in about 10 months; parent heals in about 10 days and regrows the arm over several months, so after about a year both are whole (the comet still small)."
+    },
+    {
+     "claim": "Break about 2.5 cm from the centre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Linckia_multifora",
+     "note": "'Most fractures take place about 1 inch (2.5 cm) from the disk.'"
+    },
+    {
+     "claim": "Pacific reef",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Linckia_multifora",
+     "note": "Range: Indian Ocean and Red Sea across the western Pacific to Hawaii and the Pitcairns."
+    },
+    {
+     "claim": "Wrong choices: the arm died / the parent died / neither lived",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Starfish",
+     "note": "In Linckia, arm fragments lacking disc tissue can regenerate a whole body (comet forms); the parent survives arm loss."
+    },
+    {
+     "claim": "Context: arm shedding so often it counts as a way of making young",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Linckia_multifora",
+     "note": "Autotomy frequent enough to count as asexual reproduction; few individuals show no sign of it."
+    },
+    {
+     "claim": "Context: most sea stars need part of the centre to rebuild a whole body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Starfish",
+     "note": "Fragments typically need part of the central disc; only some tropical kinds such as Linckia regrow from an arm with no disc."
+    }
+   ]
+  },
+  "4228b08a48": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a newborn summer aphid daughter already carries her own developing young (telescoping generations)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aphid",
+     "note": "'developing embryos within a female contain their own embryos'. Wikipedia: an adult female can house developing female nymphs which already have parthenogenetically developing embryos inside them."
+    },
+    {
+     "claim": "Summer aphids bear live daughters with no males; wingless forms dominate in summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aphid",
+     "note": "Live birth, no males, repeated through the summer; Grokipedia: wingless forms dominate in stable summer conditions."
+    },
+    {
+     "claim": "Wrong: a yolk sac / eggs that must wait for a male / a store of sap",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aphid",
+     "note": "Summer parthenogenetic females produce live nymphs without fertilisation; eggs needing males come only from the autumn sexual generation."
+    },
+    {
+     "claim": "Context: in autumn mothers bear males and egg-laying females; eggs overwinter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aphid",
+     "note": "Sexual phase in autumn; oviparous females lay cold-resistant eggs on bark or stems that overwinter."
+    }
+   ]
+  },
+  "06ab34d38a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the New Mexico whiptail is an all-female lizard whose eggs hatch into daughters with no father",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Mexico_whiptail",
+     "note": "'entirely female population'; obligate parthenogenesis; 'genetically identical clonal daughters'. Wikipedia: 'female-only species'."
+    },
+    {
+     "claim": "Lives in the deserts and grasslands of the American Southwest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Mexico_whiptail",
+     "note": "New Mexico, Arizona and Chihuahua; Grokipedia: desert grasslands, shrublands, riparian zones along the Rio Grande valley."
+    },
+    {
+     "claim": "Wrong: western whiptail (has males and females)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aspidoscelis_tigris",
+     "note": "'It is also a bisexual species, containing both males and females.'"
+    },
+    {
+     "claim": "Wrong: Texas horned lizard and desert spiny lizard (both have males and females)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Desert_spiny_lizard",
+     "note": "Both are ordinary two-sex lizards (males of the desert spiny lizard carry blue belly patches; Texas horned lizard females are larger than males, per Grokipedia). Other all-female whiptails live in the Southwest, but none is among the choices."
+    },
+    {
+     "claim": "Context: hybrid origin from the little striped whiptail and the western whiptail, both two-sex",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Mexico_whiptail",
+     "note": "'hybridization of the little striped whiptail (A. inornatus) and the western whiptail (A. tigris)'. Grokipedia: two bisexual progenitor species (its 'little white whiptail' label for A. inornata is a Grokipedia slip)."
+    }
+   ]
+  },
+  "58a0ef8ad2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Flora's fatherless young were all males",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Komodo_dragon",
+     "note": "'she laid 11 eggs, and seven of them hatched, all of them male' (Grokipedia: eight developed; Nature news: the births 'are all males')."
+    },
+    {
+     "claim": "Flora, Chester Zoo, England, 2006, 11 eggs, never with a male; genetic tests showed no father",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Komodo_dragon",
+     "note": "Never housed with a male; 11 eggs; 'Genetic fingerprinting confirmed no paternal contribution'. Wikipedia: Liverpool geneticists verified she had never been in physical contact with a male."
+    },
+    {
+     "claim": "Wrong: all females / half males / most females",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Komodo_dragon",
+     "note": "ZW system: Z eggs become ZZ males; W eggs become WW and fail to develop, so only males."
+    },
+    {
+     "claim": "Context: female has two different sex chromosomes, male two alike; a fatherless egg doubles one set of the mother's chromosomes",
+     "result": "ok",
+     "source": "https://www.nature.com/news/2006/061218/full/news061218-7.html",
+     "note": "Watts's team: the sons have half the mother's genetic variation, suggesting a doubling of one set of her chromosomes."
+    },
+    {
+     "claim": "Context: a female can switch to this way and back again when a male is near",
+     "result": "ok",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/17183308/",
+     "note": "Watts et al. 2006 abstract (via search): one of the two females subsequently produced offspring sexually; females may switch between asexual and sexual reproduction depending on mate availability. Grokipedia says the same."
+    }
+   ]
+  },
+  "94bbace178": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the pup's DNA held genes from its mother alone",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/virgin-birth-shark-has-daughter-without-dad",
+     "note": "DNA of the preserved pup showed no genes other than its mother's; Wikipedia: 'a perfect match between mother and pup'."
+    },
+    {
+     "claim": "Henry Doorly Zoo, Omaha, 2001; three adult female bonnetheads; about three years without males",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/virgin-birth-shark-has-daughter-without-dad",
+     "note": "Found 14 December 2001 with the usual three adult female bonnetheads, which had lived in all-female groups for about 3 years."
+    },
+    {
+     "claim": "Wrong: sperm stored for years (the expected explanation, ruled out)",
+     "result": "ok",
+     "source": "https://discovery.fiu.edu/display/pub135385",
+     "note": "Chapman et al. 2007 (Biology Letters): earlier such births usually attributed to prior matings and long-term sperm storage; this was 'the first genetic evidence for chondrichthyan parthenogenesis'."
+    },
+    {
+     "claim": "Wrong: a male of another kind / two of the females",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2007/05/shark-has-virgin-birth/",
+     "note": "'found no trace of DNA of male origin in the baby shark'; matched one mother."
+    },
+    {
+     "claim": "Context: sharks usually mate; bonnethead young grow inside her and are born alive",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bonnethead",
+     "note": "'The bonnethead shark is viviparous'; four to twelve pups."
+    }
+   ]
+  },
+  "240dcd9396": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Great Barrier Reef corals spawned a few nights after a (late-spring) full moon",
+     "result": "ok",
+     "source": "https://www.scu.edu.au/news/2021/sea-lebrating-40th-anniversary-of-mass-coral-spawning-discovery.php",
+     "note": "Harrison et al. 1984 (Science 223:1186-1189): spawning 'a few nights after late spring full moons' in 1981 and 1982."
+    },
+    {
+     "claim": "Peter Harrison among a young team; spring 1981; eggs and sperm released together in bundles that float up",
+     "result": "ok",
+     "source": "https://www.scu.edu.au/news/2021/sea-lebrating-40th-anniversary-of-mass-coral-spawning-discovery.php",
+     "note": "Harrison, then a young PhD researcher at James Cook University; first records 18-21 October 1981 at Magnetic Island; bundles 1-2 mm squeezed out through the mouth float to the surface and break apart."
+    },
+    {
+     "claim": "Wrong: after a new moon / after a storm / after heavy rain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coral",
+     "note": "Great Barrier Reef spawning is keyed to the full moon (most species 3-7 nights after it), within hours of sunset."
+    },
+    {
+     "claim": "Context: 32 kinds over two springs, in the hours after dark; before then corals thought to brood their young inside",
+     "result": "ok",
+     "source": "https://www.scu.edu.au/news/2021/sea-lebrating-40th-anniversary-of-mass-coral-spawning-discovery.php",
+     "note": "'a total of 32 coral species' at three GBR sites in 1981 and 1982; 'Until recently it was believed that corals brooded their planulae inside their bodies.'"
+    },
+    {
+     "claim": "Context: bundles break apart at the surface, eggs meet sperm in the water, larvae drift off",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coral",
+     "note": "Gametes fertilise at the water's surface and form a planula larva."
+    }
+   ]
+  },
+  "c97e250575": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sockeye salmon's eggs are fertilised outside her body, in the water",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/sockeye-salmon",
+     "note": "'Females select spawning sites, dig nests (redds) with their tails... deposit eggs (between 2,000 and 4,500)... Males swim over the redds and fertilize the eggs.'"
+    },
+    {
+     "claim": "Wrong: the bonnethead shark (internal fertilisation)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shark",
+     "note": "Sharks reproduce 'exclusively through internal fertilization', males using paired claspers."
+    },
+    {
+     "claim": "Wrong: the green sea turtle (mates at sea, eggs fertilised inside her before laying)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_turtle",
+     "note": "Mating in coastal waters; sperm stored in the oviducts fertilises the season's eggs before she nests ashore."
+    },
+    {
+     "claim": "Wrong: the emperor penguin (internal fertilisation; shell added after)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bird",
+     "note": "Male transfers sperm by cloacal contact; the yolk is fertilised in the oviduct, then albumen, membranes and the shell are added."
+    },
+    {
+     "claim": "Context: the female sockeye digs a nest with her tail; the male sheds sperm over the eggs",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/sockeye-salmon",
+     "note": ""
+    }
+   ]
+  },
+  "06a5353bd2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: when the female dies, the breeding male turns into a female",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amphiprioninae",
+     "note": "'When the female disappears, the breeding male changes sex and takes her place while the others move up the hierarchy.' Grokipedia: one-way (protandrous) change."
+    },
+    {
+     "claim": "Stem: biggest is the female and lays the eggs on rock beside the anemone; next biggest is the male who fertilises and guards; smaller fish do not breed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clownfish",
+     "note": "Largest is invariably the female, second largest the breeding male; eggs laid on bare rock near the anemone; male does most of the egg care."
+    },
+    {
+     "claim": "Wrong: leaves to find a female / chased off / stays but stops breeding",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amphiprioninae",
+     "note": "The male takes the female's place; the largest non-breeder becomes the new breeding male."
+    },
+    {
+     "claim": "Context: 'Clownfish all hatch as males.'",
+     "result": "error",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5066260",
+     "note": "Popular claim (Grokipedia repeats it), but Wikipedia (Amphiprioninae) says 'Juveniles possess both ovarian and testicular tissue on the gonads', and gonad studies find juveniles and non-breeders ambisexual (one-month A. polymnus juveniles sexually undifferentiated; two immature fish raised together can differentiate directly into a male and a female). Fix: replace with 'A young clownfish carries the makings of both sexes, and a breeder can change only from male to female, never back.'"
+    },
+    {
+     "claim": "Context: the male turns into a female 'over the following weeks or months'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Amphiprioninae",
+     "note": "Wikipedia: 'The process can last months to years'; Grokipedia: about 25 weeks in the field for A. percula. Fix: 'over the following months, sometimes years'."
+    },
+    {
+     "claim": "Context: the largest non-breeder becomes the new breeding male",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sequential_hermaphroditism",
+     "note": "The largest non-breeding male matures into the new breeding male."
+    },
+    {
+     "claim": "Context: the Caribbean bluehead wrasse changes the other way; a big female becomes male in about eight days when the blue-headed male is gone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bluehead_wrasse",
+     "note": "Protogynous; removing dominant terminal-phase males from small reefs induces change in large females; male behaviour within minutes to hours, full change 'taking around 8 days'; western Atlantic including the Caribbean."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error (clownfish context: 'all hatch as males' contradicts gonad studies; also 'weeks or months' understates). Cross-bank overlap for the lead, not a fact error: the live geography bank's T3 question on Great Barrier Reef mass spawning puts 'a few nights after the November full moon' in its stem and keys the spawning itself; this unit's coral question (240dcd9396) keys that timing, so a player who met the geography stem has the answer. Consider keying a different fact of the discovery (e.g., what scientists believed before 1981: corals brooding their young inside) or accept the overlap. Linckia: Grokipedia has no Linckia_multifora page; Wikipedia used. Komodo: hatch count differs by source (7 hatched, Wikipedia; 8 developed, Grokipedia/Nature) and is rightly not keyed."
+}

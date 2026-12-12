@@ -1,0 +1,88 @@
+{
+ "unit": "eggs-births-and-care",
+ "questions": {
+  "1ef3b7913f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It needs none until it hatches' is ruled out by the stem's own words: the question asks how the growing chick gets 'the water its body needs'. Only three choices stay live.",
+     "fix": "Replace it with a live mix-up, e.g. 'It draws on the air pocket at the blunt end' (the air cell holds air and grows as the egg loses water, F8)."
+    }
+   ]
+  },
+  "b4c74c55bf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The opening sentence ('An ostrich lays the biggest egg of any bird alive') flags the ostrich as the decoy, and the chicken, whose eggs every student has seen beside a hen, is weak; that leaves the kiwi and the emperor penguin as the live pair.",
+     "fix": "Cut the ostrich sentence so it stays an honest trap: 'Among these four birds, one lays an egg that can weigh about a fifth as much as the mother herself, far more for her size than any of the others. Which bird?' (keep the ostrich's record in the context)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'an emperor penguin's [egg weighs] less than two per cent of the mother' is wrong on the better sources: Wikipedia and Guinness World Records give 2.3 per cent, the Animal Diversity Web about 2; only Grokipedia gives 1.3.",
+     "fix": "'An ostrich's egg, the biggest of all, weighs under two per cent of the mother, and an emperor penguin's only about two per cent.'"
+    }
+   ]
+  },
+  "b66afb7732": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4f1a660510": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0012ae6749": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6deda74069": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8b9d588390": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'more than any other animal with a backbone is known to make' may not hold: the sunfish's 300 million is eggs carried at once by one female, while a 2015 study of captive Atlantic bluefin tuna (Gordoa and Carreras) puts a big tuna's season output in the hundreds of millions, and the tuna is a choice a well-read student could defend.",
+     "fix": "End the stem '... a single female was estimated to carry about 300 million eggs at once, more than any other animal with a backbone is known to carry at one time. Which fish?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'a giant manta ray has a single pup at a time' is too firm (occasionally two), and the sunfish's spines belong to the growing fry, not the hatchling.",
+     "fix": "'... a giant manta ray usually has a single pup at a time'; 'its young hatch only about 2.5 millimetres long and soon grow spines'."
+    }
+   ]
+  },
+  "0247ccbdeb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d142c73023": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets the frog (most die) against the orangutan (one baby, years of care), so a student who does not know the study picks the highest survival; the key is the extreme of four ordered numbers, and 'one in ten' is plainly the frog's half of the contrast.",
+     "fix": "See the wonder fix below; if the study is kept, cut the frog sentence and the interbirth interval so the stem stops pointing at the top number."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The key is a study's statistic, while the map line's own named fact for this animal (a young orangutan stays with its mother about seven years, F25) sits half-printed in the stem ('one baby about every seven or eight years', 'keeps it with her for years'). The 403-character stem is padded by a second animal stapled in front.",
+     "fix": "Key the long care itself and drop the frog: 'A Bornean orangutan mother has one baby at a time. It rides on her, nurses, and learns from her which fruits to eat and how to build a nest each night. About how old is the young orangutan before it lives on its own?' with 'About seven' (key), 'About two', 'About four', 'About twelve'; the van Noordwijk survival figure can go in the context."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The scope is well covered: jelly eggs in water and the shelled land egg (1ef3b7913f), the kiwi's egg (b4c74c55bf), live birth in a shark (0012ae6749) and a snake (4f1a660510), the marsupial newborn's crawl (6deda74069), many eggs and no care (8b9d588390), few young and long care (0247ccbdeb, d142c73023). The two kiwi questions key different facts (egg size, no feeding) and may both stay. The common frog is the contrast in two stems (1ef3b7913f, d142c73023); the fix to d142c73023 leaves it once. 8b9d588390 uses T1 animal-parents' key (the cod never tends its eggs) only as setup, which is allowed. No science overlap (science's chicken questions are Remak, Eijkman and Haeckel) and no repeat of a final.json key (T1 record-breakers' ostrich egg is setup only). Framing note kept: the sand tiger's womb is told plainly, with no horror and no human analogy. Strand mix (8 lives, 1 bodies) matches the plan."
+}

@@ -136,7 +136,9 @@ def main() -> None:
         if step in ('research', 'judge', 'revise'):
             lines.append(f'What the science, cooking, geography, history, theology and trivia banks already ask '
                          f'about these animals: `{overlap_file(ids)}`. Never key a fact the science bank already '
-                         'keys; teach the animal for its own sake (config `lanes`).')
+                         'keys, nor a fact another bank keys or gives in its stem (geography gives the coral '
+                         'spawning by the full moon in a stem and keys the spawning: asking either way is the '
+                         'same fact); teach the animal for its own sake (config `lanes`).')
             lines.append('')
         if step == 'judge':
             lines.append('Write one `judge.json` per unit. Judge strictly: a unit passes only with 0 high and 0 medium.')

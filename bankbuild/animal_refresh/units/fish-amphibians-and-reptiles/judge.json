@@ -1,0 +1,108 @@
+{
+ "unit": "fish-amphibians-and-reptiles",
+ "questions": {
+  "62116c7290": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Gills' is the weakest choice: every 7th grader knows fish breathe with gills, so a fish group without them is hard to believe.",
+     "fix": "Swap in 'A tongue' (a lamprey has a rasping tongue inside its sucker, F2), live for a student who pictures the sucker as a bare hole."
+    }
+   ]
+  },
+  "c70d0d83d7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "23090b09ca": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Size words nudge: 'A little skate' echoes the stem's 'no longer than her hand', and 'A giant manta' sounds too big for a hand-sized pouch.",
+     "fix": "Key a skate with no size word (e.g. 'A clearnose skate', sourced as laying horned cases), or swap 'A giant manta' for a live-bearing ray of ordinary size (sourced)."
+    }
+   ]
+  },
+  "7a4dae00a8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Toads are reptiles, not amphibians' is dead for a 7th grader: amphibians are a T1 basic, and the stem's toad goes back to water to breed. Only three choices stay live.",
+     "fix": "Replace it with the reversal 'Every frog is a kind of toad' (wrong: 'true toads' are one family, frogs the whole order, F14), so the student must know which name holds the other."
+    }
+   ]
+  },
+  "7982f7a5d6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0bdcbc969c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The three wrong choices (dry scales, shedding, basking) are traits every student knows snakes have too, so a student who has never heard of a lizard's eyelids reaches the key by striking out the familiar snake traits. The question tests T1 snake facts, not the feature it keys.",
+     "fix": "Keep at most one shared trait ('Its body is covered in dry scales' plays the 'snakes are slimy' mix-up) and replace shedding and basking with wrong choices that basic snake facts do not strike out, each sourced, e.g. 'Its belly has one row of wide scales' (a snake's mark, not a glass lizard's)."
+    }
+   ]
+  },
+  "2cf666aac4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'Even before its shell is in plain view, a biologist can often pick out a tortoise ... by one part alone: its feet' is confusing: a tortoise's shell is the first thing anyone sees, and the clause adds nothing the question needs.",
+     "fix": "'Every tortoise is a turtle, but most turtles are not tortoises. A biologist can tell a tortoise from other turtles by its feet. What are a tortoise's feet like?'"
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Easy for grade 7: a student who knows a tortoise lives on land strikes out the webbed and paddle feet, leaving 'Slender, with long toes for climbing' as the only rival.",
+     "fix": "Replace the climbing foot with a land turtle's foot a student might credit (sourced), or ask instead which group the land-living eastern box turtle belongs to (the pond-turtle family, not the tortoises; source it)."
+    }
+   ]
+  },
+  "cb96ada2fc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Eyes set low on the sides of its head' is weak: pictures of crocodilians lurking with only eyes and nostrils above the water are familiar.",
+     "fix": "Swap in a trait both share that a student might credit to the crocodile alone, e.g. 'Rows of bony plates down its back' (source it)."
+    }
+   ]
+  },
+  "afe900aa30": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Cracking the hard shells of turtles' and 'Seizing antelope at the water's edge' are weak against a snout the stem calls 'very long and narrow, far slimmer than an alligator's'; with 'swift rivers' and 'sharp teeth that interlock' the stem points at fish, leaving 'Probing the soft mud for clams' the only live rival.",
+     "fix": "Replace the turtle choice with another job a thin snout might seem built for, e.g. 'Straining tiny shrimp from the water'; keep the clams and the antelope (the honest Nile-crocodile trap), and move 'that interlock' to the context."
+    }
+   ]
+  },
+  "4e35743ea9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's story (sorted among the lizards in 1831, then studied closely in 1867) tells a test-wise student that Günther moved it, which kills 'With the lizards, as a kind of iguana'; 'With the birds, as a scaly ancestor' is weak for a 7th grader. Two choices stay live.",
+     "fix": "Keep 1831 for the context: 'Albert Günther of the British Museum studied the tuatara of New Zealand closely in 1867, its body and its skeleton. Where did he place it?', and replace the bird choice with an honest wrong idea from his own findings: 'Beside the turtles, as a kind with no shell' (he noted features shared with turtles, F27)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage: jawless fish (62116c7290), rays and skates (c70d0d83d7, 23090b09ca), frogs and toads (7a4dae00a8), caecilians (7982f7a5d6), lizards and snakes (0bdcbc969c), turtles and tortoises (2cf666aac4), crocodilians (cb96ada2fc, afe900aa30), the tuatara (4e35743ea9). No question keys the bony fish (the map line's 'most fish') or the salamanders and newts; the newt, salmon, hammerhead and manta appear only in contexts or choices. That is acceptable at 10 questions, but a revision that frees a slot could add a newt or bony-fish key (never 'which is a real fish': science T3 keys the lungfish). No science overlap; no repeat of a final.json key (T1 keys the shark's cartilage, and 62116c7290 rightly keys the jaws). Strand mix (8 kinds, 2 bodies) matches the plan."
+}

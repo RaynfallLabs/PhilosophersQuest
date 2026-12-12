@@ -1,0 +1,441 @@
+{
+ "unit": "freshwater-worlds",
+ "questions": {
+  "81e84f3309": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Thorson's tags showed the lake's sharks swim up the river from the sea and back (10 of 1,450 tagged at the Caribbean river mouths recovered in the lake; 28 of 146 tagged at San Carlos recovered on the coast)",
+     "result": "ok",
+     "source": "https://digitalcommons.unl.edu/ichthynicar/41",
+     "note": ""
+    },
+    {
+     "claim": "Thomas Thorson tagged thousands of the sharks (1,634 adult and 1,203 juvenile bull sharks, 1966-1972)",
+     "result": "ok",
+     "source": "https://apps.dtic.mil/sti/pdfs/AD0760052.pdf (via search summary); https://digitalcommons.unl.edu/ichthynicar/38",
+     "note": ""
+    },
+    {
+     "claim": "Lake Nicaragua is freshwater, in Central America, drains to the Caribbean down the Rio San Juan, about 200 km long, with rapids",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/San_Juan_River_(Nicaragua)",
+     "note": "Grokipedia gives 192 km in its lead and about 205 km in its course section; 'about 200 kilometres' holds. Rapids named: Toro, Machuca, Castillo Viejo, Raudal del Diablo."
+    },
+    {
+     "claim": "Wrong choice 'a kind of shark found only in the lake' is wrong (Eulamia/Carcharhinus nicaraguensis is a synonym of the bull shark since Bigelow and Schroeder 1961)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bull_shark",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'trapped when the lake was cut off' is wrong (Gill and Bransford's 1877 landlocked idea, overturned by the tagging)",
+     "result": "ok",
+     "source": "https://digitalcommons.unl.edu/ichthynicar/38",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'swept in by floods and soon died' is wrong (bull sharks live for long stretches in fresh water)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bull_shark",
+     "note": ""
+    },
+    {
+     "claim": "Context: scientists long thought them a lake kind of their own, trapped when the lake was cut off from the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bull_shark",
+     "note": "Gill and Bransford (1877) proposed trapping by volcanic activity; the separate-species view held until 1961."
+    },
+    {
+     "claim": "Context: in fresh water a bull shark's kidneys pump out the extra water (large amounts of dilute urine)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bull_shark",
+     "note": ""
+    },
+    {
+     "claim": "Context: bull sharks found 4,000 km up the Amazon (Iquitos, Peru)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bull_shark",
+     "note": "Grokipedia gives 2,500 miles to Iquitos, the same distance."
+    }
+   ]
+  },
+  "8695e939a5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a sewin is a brown trout that went to sea (the sea trout, the anadromous form of Salmo trutta)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_trout",
+     "note": ""
+    },
+    {
+     "claim": "Sewin is the Welsh name for the sea trout",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brown_trout",
+     "note": ""
+    },
+    {
+     "claim": "Stem: silvery with faint black spots at sea; back in fresh water it turns brown and spotted (context)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_trout",
+     "note": "Grokipedia: 'silvery flanks with faint black spots'; on return an olive-brown back with the spots more prominent."
+    },
+    {
+     "claim": "Wrong choices: a young salmon, a kind of trout all its own, a trout-salmon cross are all wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_trout",
+     "note": "Sea-run and resident trout are ecotypes of one species."
+    },
+    {
+     "claim": "Context: Linnaeus named them as separate species (Salmo trutta, S. fario, S. lacustris, 1758), but they are one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brown_trout",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Sea-going and stay-at-home brown trout in the same river seem to be genetically the same, and what sends one fish to sea is still unknown'",
+     "result": "error",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771713 (Ferguson et al. 2019, J. Fish Biol. 95: 692-718); https://grokipedia.com/page/Sea_trout",
+     "note": "Outdated (Wikipedia still says it; Grokipedia does not). Neutral genetic markers do not separate the two forms in one river, but the 2019 review finds about half the variation in going or staying is genetic, and the decision follows a threshold: a young trout whose energy (food) runs short against a threshold set by its genes goes to sea. Grokipedia: 'a combination of genetic and environmental factors', food in fresh water among them. Fix: 'Sea-going and stay-at-home brown trout in the same river are one stock; a young trout short of food in the river is more likely to go to sea, and its genes play a part too.'"
+    }
+   ]
+  },
+  "f1f0215c05": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: mayfly nymphs are the best sign of clean, oxygen-rich water (pollution-intolerant; part of the EPT index)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayfly",
+     "note": "Grokipedia: mayflies are 'sensitive indicator species' for their 'intolerance of pollution, low oxygen levels, and habitat degradation'; EPA factsheet: Mayfly Intolerant. A few mayfly kinds tolerate moderate pollution, but the plain grade-7 rule holds."
+    },
+    {
+     "claim": "Wrong choice: red bloodworms (midge larvae) are pollution-tolerant",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chironomidae",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: leeches are pollution-tolerant",
+     "result": "ok",
+     "source": "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_macroinvertebrates.pdf (via search summary: 'Leech Tolerant')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: small thin worms in the silt (aquatic worms) are pollution-tolerant",
+     "result": "ok",
+     "source": "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_macroinvertebrates.pdf (via search summary: 'Aquatic worm Tolerant')",
+     "note": ""
+    },
+    {
+     "claim": "Context: mayfly nymphs breathe through gills along the abdomen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayfly",
+     "note": "'Respiration occurs through paired gills attached to the abdominal segments.'"
+    },
+    {
+     "claim": "Context: trout eat mayfly nymphs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayfly",
+     "note": "'a primary food source for trout and other game fish'"
+    },
+    {
+     "claim": "Context: bloodworms are midge larvae made red by haemoglobin and live in oxygen-poor, polluted water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chironomidae",
+     "note": ""
+    },
+    {
+     "claim": "Stream-net survey sorting as a health check of a stream",
+     "result": "ok",
+     "source": "https://archive.epa.gov/water/archive/web/html/vms40.html",
+     "note": ""
+    }
+   ]
+  },
+  "97fcc6d8c7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a loon needs a long run across open water (into the wind) to take off",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/common-loon-3.htm",
+     "note": "NPS: loons 'need a long run into the wind to get airborne'."
+    },
+    {
+     "claim": "Stem: loons mistake wet pavement and parking lots for water, land there and are stranded",
+     "result": "ok",
+     "source": "https://loon.org/?p=11854",
+     "note": "LPC: 'may mistake wet pavement (roads or parking lots) for water'; 'landing in these places renders them stranded'."
+    },
+    {
+     "claim": "Wrong choice: a leap from a rock or high bank",
+     "result": "ok",
+     "source": "https://loon.org/looncam-blogs/loon-cam-2019/getting-airborne-why-loons-dont-visit-your-birdbath/",
+     "note": "Loons build speed running on the water surface; no source gives a launch from height."
+    },
+    {
+     "claim": "Wrong choice: a strong wind from behind",
+     "result": "ok",
+     "source": "https://loon.org/looncam-blogs/loon-cam-2019/getting-airborne-why-loons-dont-visit-your-birdbath/",
+     "note": "'Just like airplane pilots, loons prefer to take off into the wind.' A tailwind is the opposite of what helps."
+    },
+    {
+     "claim": "Wrong choice: a pond to spring straight up from; context: a mallard can spring straight up, a loon cannot",
+     "result": "ok",
+     "source": "https://mdc.mo.gov/blogs/discover-nature-notes/dabblers-vs-divers",
+     "note": "Dabbling ducks shoot straight up out of the water; birds with legs set far back must run across the surface."
+    },
+    {
+     "claim": "Context: many of a loon's bones are solid and heavy; legs set so far back it can barely walk on land",
+     "result": "ok",
+     "source": "https://www.nps.gov/gaar/learn/nature/common-loon-3.htm",
+     "note": "'many of the loon's bones are solid'; 'They walk with their breast low to the ground in a shuffling gait.'"
+    },
+    {
+     "claim": "Context: it patters across the water into the wind 'usually for 90 metres or more'",
+     "result": "uncertain",
+     "source": "https://loon.org/?p=11854 ; https://loon.org/looncam-blogs/loon-cam-2019/getting-airborne-why-loons-dont-visit-your-birdbath/",
+     "note": "Two pages of the same society disagree: one says 'generally at least 100 yards'; the other says a takeoff run 'will usually be anywhere between 200 and 600 feet' (about 60 to 180 m); Cornell-attributed figures start at 30 yards in a strong wind. Fix: 'often for 60 metres or more', which every source supports."
+    }
+   ]
+  },
+  "953d9117ea": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: biologists think scarred skin from fights and scrapes turns adult botos pink",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+     "note": "Wikipedia: pink from 'repeated abrasion of the skin surface'; National Geographic: 'believed to be scar tissue from rough games or fighting'. Grokipedia and BBC Discover Wildlife instead stress blood capillaries showing through thin, unpigmented skin; the cause is not settled, but scarring is the leading explanation and no choice offers capillaries."
+    },
+    {
+     "claim": "Stem: born dark grey, paler as they grow; many adults pink, some bright pink",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+     "note": "'Newborns and the young have a dark grey tint, which in adolescence transforms into light grey'; adults pink, solid to mottled."
+    },
+    {
+     "claim": "Wrong choice: shrimp and crabs in their food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_river_dolphin",
+     "note": "Botos do eat freshwater crabs and shrimp, but no source ties their colour to diet."
+    },
+    {
+     "claim": "Wrong choice: sunburn from swimming near the surface",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Amazon_river_dolphin",
+     "note": "Grokipedia (first-priority source) says the pink is 'intensified in males by factors such as aggression-induced scarring, sun exposure, and capillary dilation', so a reader could defend this choice in part. Fix: replace with a choice no source supports, e.g. 'Tiny algae growing on their skin'."
+    },
+    {
+     "claim": "Wrong choice: red mud from the river staining them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+     "note": "Sources say colour may vary with water temperature, clarity and place, but none say mud stains them."
+    },
+    {
+     "claim": "Context: males, which fight other males more often, are usually the pinkest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_river_dolphin",
+     "note": "Males pinker from 'more frequent trauma from intra-species aggression'."
+    },
+    {
+     "claim": "Context: a flamingo gets its pink from its food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_river_dolphin",
+     "note": "Carotenoids in its food (general knowledge, and T4 genes-and-surroundings keys it); named here only as a contrast, not keyed."
+    }
+   ]
+  },
+  "95ef6a21aa": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Queiroz and Magurran concluded the shoals are mainly for safety from predators",
+     "result": "ok",
+     "source": "https://news.st-andrews.ac.uk/archive/rehabilitating-piranhas/",
+     "note": "Abstract: 'Shoaling has a cover-seeking function in this species'; press: shoals form as protection, 'not to enable them to attack large prey'."
+    },
+    {
+     "claim": "Authors, method: Helder Queiroz and Anne Magurran (Biology Letters 1: 155-157, 2005), piranhas kept in tanks in groups of different sizes",
+     "result": "ok",
+     "source": "https://news.st-andrews.ac.uk/archive/rehabilitating-piranhas/",
+     "note": "Groups of two to eight."
+    },
+    {
+     "claim": "Stem: red-bellied piranhas often swim in shoals of 20 to more than 100",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red-bellied_piranha",
+     "note": "'typically form shoals ranging from 20 to more than 100 individuals'."
+    },
+    {
+     "claim": "Wrong choices: hunting big animals as a pack; finding a mate in murky water; saving effort in a current are not the study's conclusion",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/blog/not-bad-science/disproving-hollywood-stereotypes-the-bare-bones-of-piranha-behaviour/",
+     "note": "'the purpose of shoaling is primarily safety from predators'."
+    },
+    {
+     "claim": "Context: 'Piranhas alone or in small groups breathed fastest, a sign of fear'",
+     "result": "error",
+     "source": "https://news.st-andrews.ac.uk/archive/rehabilitating-piranhas/",
+     "note": "The study tested shoals of two to eight; no fish was tested alone (the abstract compares shoals of two and eight). 'A sign of fear' also states a feeling; the paper measures perceived risk. Fix: 'Piranhas in the smallest groups breathed fastest, a sign they sensed danger'."
+    },
+    {
+     "claim": "Context: after a model cormorant swooped, fish in bigger groups calmed down sooner",
+     "result": "ok",
+     "source": "https://news.st-andrews.ac.uk/archive/rehabilitating-piranhas/",
+     "note": "'those in larger schools returned to normal sooner'."
+    },
+    {
+     "claim": "Context: piranhas are hunted by river dolphins, caimans and fish-eating birds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red-bellied_piranha",
+     "note": "'predators including caimans, cormorants, and river dolphins'."
+    },
+    {
+     "claim": "Context: 'no study has shown them hunting in packs'",
+     "result": "error",
+     "source": "https://animaldiversity.org/accounts/Pygocentrus_nattereri/",
+     "note": "Overclaims. The Animal Diversity Web, citing Sazima and Machado's 1990 underwater observations in the Pantanal, says 'Pygocentrus nattereri groups gather in vegetation in order to wait for prey', and Grokipedia says they often attack in shoals. Fix: drop the clause, or say 'they may gather to ambush prey, but safety, not hunting, is the main reason they shoal'."
+    },
+    {
+     "claim": "Context: attacks on people are rare",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red-bellied_piranha",
+     "note": "'exceedingly rare'."
+    }
+   ]
+  },
+  "86271c55c9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: at night the cranes stand in the river's shallow water",
+     "result": "ok",
+     "source": "https://www.audubon.org/rowe/explore/birds/sandhill-crane-facts",
+     "note": "They roost on the river, which is 'very shallow and sandbars dot the channels'; the river gives protection from coyotes."
+    },
+    {
+     "claim": "Stem: hundreds of thousands of sandhill cranes each spring on the Platte River, Nebraska",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2003/Great-Gathering-on-the-Great-Plains",
+     "note": "NWF: 'nearly a half-million'; Grokipedia gives a 2025 peak of 736,000. 'Hundreds of thousands' survives a change."
+    },
+    {
+     "claim": "Stem: the cranes 'stop for five or six weeks'",
+     "result": "error",
+     "source": "https://digitalcommons.unl.edu/usgsnpwrc/289 (Krapu et al. 2014, Wildlife Monographs 189, from tracked cranes 2000-2007)",
+     "note": "The gathering lasts five or six weeks (NWF), but each crane stays on average 20 days (greater sandhills) or 25 days (lesser sandhills); Grokipedia gives 18-28 day stopovers. As written, a reader takes each crane to stay five or six weeks. Fix: 'stop for about three or four weeks', or 'Each spring, over five or six weeks, hundreds of thousands of sandhill cranes stop along the Platte River in Nebraska.'"
+    },
+    {
+     "claim": "Stem: by day they feed in nearby fields, mostly on corn left from the harvest",
+     "result": "ok",
+     "source": "https://www.audubon.org/rowe/explore/birds/sandhill-crane-facts",
+     "note": "About 90% of their food there is 'waste grain left in corn fields'."
+    },
+    {
+     "claim": "Wrong choices: perched in tall trees; huddled in the field stubble; floating on a deep lake",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2003/Great-Gathering-on-the-Great-Plains",
+     "note": "They roost in the river's shallow channels, on submerged bars, away from land predators; cranes do not perch in trees or float on deep water."
+    },
+    {
+     "claim": "Context: they stand in water usually less than about 40 cm deep",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/assessing-sandhill-crane-roosting-habitatalong-platte-river-nebraska",
+     "note": "USGS: cranes generally prefer roosting depths under 0.40 m (a 1992 study found 1-13 cm most used); 'less than about 40 centimetres' holds."
+    },
+    {
+     "claim": "Context: the water keeps coyotes and other land hunters from creeping up on them",
+     "result": "ok",
+     "source": "https://www.audubon.org/rowe/explore/birds/sandhill-crane-facts",
+     "note": ""
+    }
+   ]
+  },
+  "8db4b19bd4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: alligators eat chicks that fall into the water below the colonies",
+     "result": "ok",
+     "source": "https://blogs.ifas.ufl.edu/news/2016/03/01/researcher-birds-and-gators-help-each-other-in-floridas-wetlands",
+     "note": "'Many of the dead chicks end up in the water'; TNC also reports alligators slapping trunks to knock chicks down."
+    },
+    {
+     "claim": "Stem: herons, egrets, ibises and storks nest above alligators in the Everglades; alligators seem to keep raccoons and opossums off",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2016/03/160302181708.htm",
+     "note": "Nell et al. 2016, PLOS ONE: alligators 'create predator-free space for birds' from 'raccoons and opossums'. 'Seem to' matches the study's hedging."
+    },
+    {
+     "claim": "Wrong choices: birds picking leeches off them, warning cries, dropped sticks for nests",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2016/03/160302181708.htm",
+     "note": "None is reported as the alligators' gain; the study names food (fallen chicks)."
+    },
+    {
+     "claim": "Context: wading birds hatch one or two more chicks than they can feed",
+     "result": "ok",
+     "source": "https://blogs.ifas.ufl.edu/news/2016/03/01/researcher-birds-and-gators-help-each-other-in-floridas-wetlands",
+     "note": "'Birds typically hatch one to two more chicks than they can actually provide food for.'"
+    },
+    {
+     "claim": "Context: Lucas Nell and Peter Frederick found alligators under colonies in better condition",
+     "result": "ok",
+     "source": "https://blog.nature.org/2016/03/02/the-alligator-in-the-basement-breeding-bird-colonies-benefit-alligator-health-in-the-florida-everglades/",
+     "note": "13 percent higher on a body-condition index."
+    },
+    {
+     "claim": "Context: raccoons and opossums are the colonies' worst nest robbers; a few can make a whole colony give up its nests",
+     "result": "ok",
+     "source": "https://blog.nature.org/2016/03/02/the-alligator-in-the-basement-breeding-bird-colonies-benefit-alligator-health-in-the-florida-everglades/",
+     "note": "Nell: 'thousands of birds will abandon their nests if a raccoon infiltrates the colony'; the PLOS ONE paper names raccoons and opossums as the greatest nest-predation threat (via search summary)."
+    }
+   ]
+  },
+  "b3d38e2e07": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: giant otter pups are raised by their parents and older siblings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_otter",
+     "note": "'Males actively participate in rearing cubs'; older siblings help. Grokipedia: subordinates guard dens and bring food."
+    },
+    {
+     "claim": "Wrong choices: mother alone; parents with no other help; mother and other mothers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_otter",
+     "note": "Groups centre on one dominant breeding pair; older offspring help."
+    },
+    {
+     "claim": "Stem: rivers and lakes of South America; pups born in a den dug into a riverbank or lakeshore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_otter",
+     "note": ""
+    },
+    {
+     "claim": "Context: the longest otters on Earth, up to 1.8 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_otter",
+     "note": "'the longest member of the weasel family ... reaching up to 1.8 m'."
+    },
+    {
+     "claim": "Context: families of a breeding pair and young of earlier years, usually three to eight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant_otter",
+     "note": "'three to eight members', range two to 20."
+    },
+    {
+     "claim": "Context: a North American river otter mother raises her pups without help from any adult male",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Lontra_canadensis/",
+     "note": "ADW: males and females do not associate except to mate; Wikipedia: 'The mothers raise their young without aid from adult males'; Grokipedia: 'Males provide no parental care following mating.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked 2026-12-12. Three errors, two uncertain. (1) sewin: the context's 'what sends one fish to sea is still unknown' is outdated (Ferguson et al. 2019: about half genetic, a food-and-energy threshold). (2) piranhas: no fish was tested alone (shoals of two to eight), 'a sign of fear' states a feeling, and 'no study has shown them hunting in packs' overclaims (ADW, after Sazima and Machado 1990, describes groups waiting in vegetation for prey). (3) sandhill cranes: each crane stays about 20-25 days, not five or six weeks (that is the gathering's length). Uncertain: the loon's takeoff run figure (sources give 60-180 m usually), and the boto's 'sunburn' distractor (Grokipedia lists sun exposure as an intensifier). No question keys a fact another unit or the science bank owns."
+}

@@ -1,0 +1,77 @@
+{
+ "unit": "how-animals-reproduce",
+ "questions": {
+  "29cfa249c0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "61e530a32c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The arm has a new body; the sea star died' is weak: nothing in the stem hints that losing one arm harms the parent. The real contest is the key against 'the arm died', which is the honest trap for a student who knows the part-of-the-centre rule.",
+     "fix": "Swap it for 'The arm lived on but never grew a body' (a shed arm that survives without regrowing), so three of the four choices are about the arm's fate."
+    }
+   ]
+  },
+  "4228b08a48": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "06ab34d38a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two whiptails among four lizards: a test-wise player guesses that the answer is one of the matching pair, which halves the field.",
+     "fix": "Make three of the choices whiptails, e.g. 'The little striped whiptail' (a parent kind of the New Mexico whiptail, F13; confirm that it has males) in place of the desert spiny lizard."
+    }
+   ]
+  },
+  "58a0ef8ad2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says 'A female can switch to this way of making young when no male is near, and back again when one is'. That states as settled what the sheet (F17) gives as Watts and colleagues' conclusion that a female 'may switch'.",
+     "fix": "'Scientists think a female may switch to this way of making young when no male is near.' Alternatively, source a later clutch fathered by a male (Sungai at London Zoo) and keep the line."
+    }
+   ]
+  },
+  "94bbace178": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "240dcd9396": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The live geography bank already teaches this scene, and the overlap file missed it (it lists only coral-as-stone keys). Geography T3 the-great-barrier-reef reads: 'A few nights after the November full moon, the Great Barrier Reef puts on one of nature's greatest shows ... billions of tiny coral animals act at the very same moment' -> 'releasing eggs and sperm in a mass spawning'. Geography T4 keys the bundles' 'upside-down snowstorm' look, and T5 keys why the spawning comes at night. A player who has met the T3 question reads this key, the full moon, in its stem. By the letter of the lead's rule (another bank's stem may mention a fact), the moon is not geography's key, so the lead may rule otherwise; but it is the same Great Barrier Reef spawning and the same full moon.",
+     "fix": "Keep Harrison's watch and key what geography does not ask: what the bundles hold. 'Peter Harrison was one of a team of young scientists watching corals on the Great Barrier Reef in the spring of 1981. On a few nights, colonies of staghorn and table corals squeezed tiny pink bundles out of their mouths, and the bundles floated up to the surface and broke apart. What was packed in each bundle?' -> 'Eggs and sperm together', against 'Tiny young corals ready to settle' (the old belief that corals raise their young inside), 'Eggs alone, waiting for sperm', 'Food for the young once they hatch'. Name Acropora-type corals, which make both eggs and sperm (F22), so 'Eggs alone' is wrong; keep the full moon and the 32 kinds in the context. Or the lead rules that the moon is free and records it in lead_notes."
+    }
+   ]
+  },
+  "c97e250575": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The settings put the turtle 'on a sandy beach' and the penguin 'on the Antarctic ice'. A student who knows that eggs fertilised outside the body need water drops both, leaving the salmon and the shark. That reasoning is the grade's apply step and the shark stays the honest trap, but the turtle could stay live.",
+     "fix": "Put the turtle where it mates: 'a green sea turtle in the shallows off a beach' (F26: sea turtles mate in coastal waters, and her eggs are fertilised inside her before she lays them)."
+    }
+   ]
+  },
+  "06a5353bd2": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Coverage of G7.L1: budding (the hydra), regrowth as a way of making young (Linckia), females making young with no male (the aphid, the whiptail, the Komodo dragon, the bonnethead), fertilisation outside the body (corals, the salmon, against the shark, turtle and penguin inside) and sex change (the clownfish, with the wrasse in a context). Every key is different, and none repeats science's two-ways-to-make-offspring keys (yeast's switch, the planarian, bacteria, mould, plants). The Linckia key has the same shape as science's planarian key, but on the map line's own animal, so it is allowed. Four of the nine questions are on young with no father. The scope calls for that, and each keys a different fact, but they lean on one another (low): 58a0ef8ad2's stem ('Genetic tests showed that the young had no father at all') gives the gist of 94bbace178's key, and 94bbace178's context ('Sharks usually mate') explains c97e250575's trap. The framing note is kept: every way of making young is told on the animal's own terms, with no human analogy and no judging. One question (240dcd9396) needs the geography overlap settled before the unit passes."
+}
