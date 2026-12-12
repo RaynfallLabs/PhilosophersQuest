@@ -1,0 +1,97 @@
+{
+ "unit": "built-for-the-job",
+ "questions": {
+  "20f11e4aca": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem opens by spelling out the horse's pattern (airborne once, legs bunched) only to set the cheetah beside it, which tells the reader the cheetah differs and kills 'Only when bunched up, just as the horse was'. 'Never, as it kept one foot down for grip' is weak for the fastest runner on land, especially once the stem has said even a horse leaves the ground. Two choices stay live.",
+     "fix": "Drop the opening horse sentence: 'Milton Hildebrand traced a filmed cheetah sprint frame by frame and set it beside a film of a galloping racehorse. When, in each stride, was the cheetah off the ground with all four feet?' Choices: the key; 'Only when bunched up, as a racehorse is'; 'Only when stretched out at full length' (the old painters' 'flying gallop'); 'Never, as one foot is always down' (now live, since the stem no longer says the horse flies). The horse's single, bunched-up flight moves to the context."
+    }
+   ]
+  },
+  "c2c7269008": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem calls the part 'an extra bone', singular; a reader who knows a finger is a row of jointed bones can set aside 'A sixth finger' and 'A second thumb'.",
+     "fix": "'Beside the thumb of each paw lies an extra part, long, curved and stiff.' The context already reveals the single jointless bone."
+    }
+   ]
+  },
+  "d317e4ffc5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The scene states the key: 'its head jolting to a stop at every blow' tells the reader the head stops sharply before the question asks whether the braincase stopped more gently than the beak. With the mirrored pair 'as sharply' / 'more gently' flagging the dimension, the opening line decides it.",
+     "fix": "'A pileated woodpecker chisels a rectangular hole into a dead tree, hammering the wood with its beak again and again.' Keep the rest of the stem and the choices."
+    }
+   ]
+  },
+  "d7bd607b72": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The comb's 'breaks the air into small, quiet swirls' is the usual account (Grokipedia, Audubon), but how the leading-edge serrations cut noise is still studied, and the fact sheet itself notes the fish-owl comb question is argued. 'It soaks up sound, as the foam in a speaker does' is true of the owl's velvety feather surface, though not of the comb.",
+     "fix": "Fine as is; the context could say 'are thought to break it up'. The fact-checker should confirm the soaks-up-sound choice stays wrong for the comb itself."
+    }
+   ]
+  },
+  "6feb41de17": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'as far as 270 degrees either way': many sources give 270 degrees as the whole range; Johns Hopkins's release may say 'in either direction'. Worth a check.",
+     "fix": "If the release does not say 'either direction', write 'up to about 270 degrees'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Mirrored pair: 'tunnels far wider than the arteries' / 'tunnels that grip the arteries tightly' flags the dimension; the other two stay live, so it holds.",
+     "fix": "Optional: 'Bony tunnels just the size of the arteries'."
+    }
+   ]
+  },
+  "49a892d9ae": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9118484daa": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the largest of four graded amounts; a reader who reasons that a force-plate study would not be told unless the tail surprised can lean to it.",
+     "fix": "Optional: add a large but wrong amount, e.g. replace 'About as much as one of its front legs' with 'Twice as much as its hind legs'."
+    }
+   ]
+  },
+  "9419b68c00": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a3968907a2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'sharp claws stab out' lightly hints at the claw piercing its way out.",
+     "fix": "'sharp claws spring from the toes of its hind feet'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Good coverage of G8.B1 at T4: the cheetah's double flight (spine and claws in the context), the mole's 'extra thumb', the woodpecker's stiff-hammer skull (rightly keyed against the old shock-absorber story the map line still repeats), the owl's wing comb and its neck, the chameleon's eyes, the kangaroo's tail and the aye-aye's tapping, plus the hairy frog. All bodies, as planned. No answer keyed twice; no science fact keyed (science keys no structure of these animals); lower tiers' keys stay clear (the woodpecker's and chameleon's tongues at T2, owl hearing and the facial disc at T1, the cheetah's speed and short sprint at T1-T2, the kangaroo's tendons at T2). Two owl questions on different structures are fine. The giraffe is in the animal list but keyed nowhere (background only): fine. The woodpecker's stiff propping tail is not used even in a context; optional. No factcheck.json yet: the fact-checker should confirm the 270-degree wording and Hildebrand's bunched-up horse flight. Two medium (the cheetah's horse set-up, the woodpecker's 'jolting to a stop') keep the unit from passing."
+}

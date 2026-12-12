@@ -1,0 +1,321 @@
+{
+ "unit": "which-animals-lived-when",
+ "questions": {
+  "a2a6075e76": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Trilobites lived from about 521 to about 252 million years ago, ending in the end-Permian extinction",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trilobite",
+     "note": "Intro gives 'approximately 521 to 252 million years ago'; extinct in the end-Permian mass extinction about 252 Ma."
+    },
+    {
+     "claim": "Key: sea scorpions shared the seas with trilobites (from about 480 Ma into the Permian)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eurypterid",
+     "note": "Earliest eurypterids Tremadocian, about 480 Ma (Grokipedia: about 479 Ma); none younger than the Permian. Only the earliest were wholly marine, but many Silurian ones were marine, so 'shared the seas' holds."
+    },
+    {
+     "claim": "Sea scorpions were not true scorpions but cousins of the arachnids",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eurypterid",
+     "note": "Grokipedia: 'sister group to Arachnida'; Wikipedia: 'not true scorpions'."
+    },
+    {
+     "claim": "Jaekelopterus, the biggest, about 2.5 metres long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eurypterid",
+     "note": "Average estimate 2.5 m (range about 2.33-2.59 m), largest known arthropod; Grokipedia body text also 2.5 m."
+    },
+    {
+     "claim": "Fossil droppings holding bits of trilobite shell suggest some ate trilobites",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eurypterid",
+     "note": "Ordovician coprolites from Ohio contain trilobite fragments (with Megalograptus); Grokipedia also cites coprolites with trilobites."
+    },
+    {
+     "claim": "Wrong choice: crabs appeared only after the last trilobite",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crab",
+     "note": "Earliest true crabs Early Jurassic (about 183-180 Ma); 'body fossils refute pre-Jurassic origins'. Horseshoe crabs did live with trilobites but are not crabs."
+    },
+    {
+     "claim": "Wrong choice: sea turtles appeared only after the last trilobite",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_turtle",
+     "note": "Oldest sea turtle Desmatochelys padillai, at least 120 Ma; turtles as a whole first radiated in the Late Triassic, still after 252 Ma."
+    },
+    {
+     "claim": "Wrong choice: plesiosaurs appeared only after the last trilobite",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plesiosaur",
+     "note": "First appeared Late Triassic, earliest diagnostic fossils about 201 Ma."
+    }
+   ]
+  },
+  "b3a71a8b32": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Meganeura, dragonfly-like hunter, wings about 70 cm across, about 300 Ma, coal-swamp forests",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meganeura",
+     "note": "Wingspan up to 71 cm (65-75 cm elsewhere); about 300 Ma, Late Carboniferous; humid forested swamps, coal-bearing deposits at Commentry; aerial predator; not a true dragonfly (Meganisoptera)."
+    },
+    {
+     "claim": "Arthropleura, a millipede relative about 2.6 m long, lived then",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthropleura",
+     "note": "Up to 2.6 m (2.63 m); about 346-290 Ma; 'closely related to modern millipedes'; tropical coal forests."
+    },
+    {
+     "claim": "Key: the air held more oxygen (about 30-35 percent against 21 percent today)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meganeura",
+     "note": "Oxygen about 30-35% against 21% today; oxygen hypothesis is the main explanation. Wrong choices (carbon dioxide, nitrogen, water vapour) are not the hypothesis."
+    },
+    {
+     "claim": "Context: the idea is argued; no flying vertebrates yet; giant kin lived on when oxygen had fallen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Meganeura",
+     "note": "Bechly (2004): lack of aerial vertebrate predators; giant meganisopterans (45 cm wingspan) in the Upper Permian when oxygen was much lower."
+    }
+   ]
+  },
+  "80f1cf7b78": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Only four groups have evolved powered (flapping) flight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flying_and_gliding_animals",
+     "note": "'Powered flight has evolved at least four times': insects, pterosaurs, birds, bats."
+    },
+    {
+     "claim": "Key: insects flew first; oldest winged insect fossils about 325 Ma",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_flight",
+     "note": "Earliest definitive fossils about 325 Ma (latest Mississippian, 328-324 Ma); 'the first animals to achieve' powered flight."
+    },
+    {
+     "claim": "Pterosaurs first flew about 228 Ma, about 100 million years after insects, the first vertebrates to fly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "Originated about 228 Ma; 'the first vertebrates known to have evolved powered, flapping flight'."
+    },
+    {
+     "claim": "Birds flying by about 150 Ma",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Archaeopteryx",
+     "note": "Archaeopteryx about 150 Ma (the writer's source; consistent with the standard date)."
+    },
+    {
+     "claim": "Context: the oldest known bats are about 52 million years old",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Bat",
+     "note": "Wikipedia: 'The oldest known bat fossils include Archaeonycteris praecursor and Altaynycteris aurora (55-56 million years ago)', known from teeth; the oldest complete skeletons (Onychonycteris, Icaronycteris gunnelli) are 52 Ma. Grokipedia also notes a 55-56 Ma bat molar from Portugal. Fix: 'and the oldest known bat skeletons are about 52 million years old' (or 'the oldest bat fossils are about 55 million years old'). Key and choices unaffected."
+    }
+   ]
+  },
+  "9904cf25f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Helicoprion about 270 Ma, long before the first dinosaurs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Helicoprion",
+     "note": "About 290-270 Ma (Permian); first dinosaurs about 233-235 Ma."
+    },
+    {
+     "claim": "Fossils mostly flat spirals of over a hundred serrated blades",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3639784",
+     "note": "Idaho whorl has '117 serrated tooth crowns'; some whorls exceed 150."
+    },
+    {
+     "claim": "2013 X-ray (CT) scans of an Idaho fossil settled it",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3639784",
+     "note": "Tapanila et al. 2013, IMNH 37899, Phosphoria Formation of Idaho (270 Ma), collected 1950 near Montpelier."
+    },
+    {
+     "claim": "Key: the spiral filled its whole lower jaw, jaw joint right behind it, no upper teeth to speak of",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/buzzsaw-jaw-helicoprion-was-a-freaky-ratfish",
+     "note": "'totally filled the lower jaw'; 'The jaw joint sat right behind'; 'didn't have any upper teeth to speak of'. Paper: whorl 'occupying the entire mandibular arch'; no evidence of upper dentition."
+    },
+    {
+     "claim": "Wrong choices were earlier ideas: curling out of the upper jaw, deep in the throat, on the back fin (and the tail)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Helicoprion",
+     "note": "Karpinsky 1899 'curled forward from the upper jaw'; Karpinsky 1911 dorsal fins; a seahorse-like tail; Parrish 2008 'deeper within the throat'; Bendix-Almgreen 1966 and Lebedev 2009 the front of a long lower jaw. All ruled out by the scans."
+    },
+    {
+     "claim": "Context: closer kin to ratfishes than to sharks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Helicoprion",
+     "note": "Stem holocephalan, more closely related to chimaeras (ratfishes) than to sharks; Tapanila placed it in Euchondrocephali."
+    }
+   ]
+  },
+  "f9503a9a75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Dimetrodon up to about 4.6 m, sail of skin on long spines, ate fish and smaller four-legged animals, fossils mostly from the southwestern US",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dimetrodon",
+     "note": "D. grandis up to 4.6 m; skin over tall neural spines; preyed on smaller tetrapods and fish (sharks included); most fossils from the southwestern US, one species from Germany."
+    },
+    {
+     "claim": "Key: long before the first dinosaurs; lived about 295-272 Ma and died out some 40 million years before them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dimetrodon",
+     "note": "About 295-272 Ma; 'about 40 million years before the first dinosaurs'; first dinosaurs about 233-235 Ma (https://grokipedia.com/page/Dinosaur)."
+    },
+    {
+     "claim": "Not a dinosaur, often shown as one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dimetrodon",
+     "note": "'Dimetrodon is not a dinosaur'; 'mistakenly depicted as a dinosaur in popular media'. Wrong choices (Jurassic, Late Cretaceous, after 66 Ma) all wrong."
+    }
+   ]
+  },
+  "f156a59212": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Repenomamus, an opossum-sized mammal, from rock about 125 million years old in Liaoning, China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Repenomamus",
+     "note": "Yixian Formation, Liaoning, about 125-130 Ma; R. robustus of 'opossum-like dimensions'. Scientific American says 'opossum-size' and '130-million-year-old'; about 125 Ma is the usual Yixian date, so the stem stands."
+    },
+    {
+     "claim": "Yaoming Hu's team found a small patch of bones inside the rib cage while cleaning the fossil",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/early-mammal-dined-on-din/",
+     "note": "'While cleaning the fossil of Repenomamus robustus' they found 'a small patch of bones within the rib cage' where the stomach would be; Hu, Meng, Wang and Li, Nature 2005 (AMNH and Chinese Academy of Sciences)."
+    },
+    {
+     "claim": "Key: a young dinosaur (juvenile Psittacosaurus); limbs, fingers and teeth; about 13 cm long",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/early-mammal-dined-on-din/",
+     "note": "Juvenile psittacosaur identified from limbs, fingers and teeth, 'just five inches long' (about 13 cm). Wrong choices (lizard, turtle, crocodile) are not what was found."
+    },
+    {
+     "claim": "Psittacosaurus a plant-eater and early cousin of Triceratops",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Psittacosaurus",
+     "note": "'basal ceratopsian'; herbivorous; Ceratopsia includes Triceratops."
+    },
+    {
+     "claim": "Mammals of that age pictured as the hunted rather than the hunters",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/article/early-mammal-dined-on-din/",
+     "note": "Article: most Mesozoic mammals thought of as 'the hunted rather than the hunters'."
+    },
+    {
+     "claim": "A 2023 fossil shows a Repenomamus with its teeth in the ribs of a bigger Psittacosaurus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Repenomamus",
+     "note": "Found 2012, reported 2023: R. robustus biting into the ribcage of 'a larger juvenile Psittacosaurus lujiatunensis' (about 10.6 kg against 3.4 kg)."
+    }
+   ]
+  },
+  "69507ac996": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stegosaurus lived about 155-145 Ma in western North America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stegosaurus",
+     "note": "'between 155 and 145 million years ago'; Grokipedia gives 155-150 Ma, western North America, Morrison Formation (https://grokipedia.com/page/Stegosaurus). Either range keeps the gap at about 77-82 million years."
+    },
+    {
+     "claim": "T. rex lived about 68-66 Ma in western North America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tyrannosaurus",
+     "note": "'approximately 68 to 66 million years ago', 'in what is now western North America'."
+    },
+    {
+     "claim": "Key: T. rex lived closer in time to us than to Stegosaurus (some 80 million years between them, more than 66 million to us)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tyrannosaurus",
+     "note": "145 (or 150) minus 68 = 77 (or 82) million years, more than the 66 million since T. rex. Wrong choices (same forests, a few thousand years apart, T. rex died out first) are all false."
+    }
+   ]
+  },
+  "794e785b40": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Megalodon lived about 23 to 3.6 Ma",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Megalodon",
+     "note": "'approximately 23 to 3.6 million years ago'; Wikipedia 23 to 3.58 Ma."
+    },
+    {
+     "claim": "Key: it hunted whales; prey fossils carry deep gashes from its serrated teeth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Megalodon",
+     "note": "'probably preyed on large marine animals, including whales, seals and sea turtles'; 'Many whale bones have been found with deep gashes most likely made by their teeth'; teeth serrated."
+    },
+    {
+     "claim": "Context: fossil whale bones carry its bite marks, some with its teeth still stuck in them",
+     "result": "uncertain",
+     "source": "https://app.pan.pl/article/item/app012412025.html",
+     "note": "Grokipedia mentions 'embedded teeth found in whale vertebrae', but Wikipedia describes only teeth found lying close to chewed whale remains, the 2022 Calvert Cliffs megalodon tooth was found beside the vertebrae, not in them (https://www.popsci.com/science/megalodon-attack-whale/), and Godfrey et al. 2025 report the first shark teeth embedded in Miocene cetacean vertebrae as Carcharodon hastalis, not megalodon. Fix: drop 'some with its teeth still stuck in them', e.g. 'and its teeth have been found lying among chewed whale bones'."
+    },
+    {
+     "claim": "Wrong choices: mosasaurs and ammonites died out 66 Ma; the last ichthyosaurs about 94 Ma",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ichthyosauria",
+     "note": "Ichthyosaurs vanished about 94 Ma (Cenomanian-Turonian event); mosasaurs 98-66 Ma (https://grokipedia.com/page/Mosasaur); ammonoids' 'complete extinction' about 66 Ma (https://grokipedia.com/page/Ammonoidea). All gone long before 23 Ma."
+    }
+   ]
+  },
+  "3333216a54": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Skull 71 cm long with a tall hooked beak, rock about 15 million years old near Comallo, Patagonia, Argentina",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kelenken",
+     "note": "Skull about 716 mm; about 15 Ma (middle Miocene); near Comallo, Rio Negro Province; Grokipedia agrees (716 mm, 15.5-15.7 Ma)."
+    },
+    {
+     "claim": "Head carried up to about 3 m off the ground",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kelenken",
+     "note": "'up to 3 m (9.8 ft)' head height; Grokipedia gives standing height about 3 m (2.28-2.8 m)."
+    },
+    {
+     "claim": "Key: a terror bird (Kelenken); its skull the largest of any known bird",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kelenken",
+     "note": "'the largest skull of any known bird'; Grokipedia 'the largest known cranium among all birds'."
+    },
+    {
+     "claim": "Terror birds top land hunters of South America for tens of millions of years after the non-bird dinosaurs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kelenken",
+     "note": "Phorusrhacids lived in South America from the Paleocene and survived until the Pleistocene."
+    },
+    {
+     "claim": "Wrong choices: pterosaurs and horned dinosaurs died out some 50 million years before (66 Ma)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "Pterosaurs extinct at the K-Pg boundary about 66 Ma, with the non-avian dinosaurs; 66 minus 15 = about 51 million years."
+    },
+    {
+     "claim": "Wrong choice: the largest eagle known had a skull only about 16 cm long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haast's_eagle",
+     "note": "Haast's eagle, 'the largest eagle species known'; cranium-plus-premaxilla about 159.6 mm."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error (80f1cf7b78: bats' oldest fossils are 55-56 Ma teeth; the 52 Ma figure is for skeletons), 1 uncertain (794e785b40: megalodon teeth 'still stuck in' whale bones is not documented; drop the phrase). Both fixes are in the context only; keys and choices stand."
+}

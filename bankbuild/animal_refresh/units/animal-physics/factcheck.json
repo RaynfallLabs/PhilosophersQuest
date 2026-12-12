@@ -1,0 +1,309 @@
+{
+ "unit": "animal-physics",
+ "questions": {
+  "09dfd209f5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Green basilisk, a lizard of Central American forest streams, runs on its hind legs across water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plumed_basilisk",
+     "note": "Native to the humid lowlands of Central America (Honduras to Panama), near streams and rivers; runs bipedally on water. Wikipedia: rainforests with streams."
+    },
+    {
+     "claim": "Key: its feet driving the water downward hold it up (slap and stroke, air pocket, foot pulled out before the water closes)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC534722",
+     "note": "Hsieh and Lauder 2004 (B. plumifrons): the slap pushes water 'down and away from the foot', giving an upward reaction; 'The foot was extracted from the water before the air pocket collapsed.' Wikipedia common basilisk agrees on slap, air pocket, stroke."
+    },
+    {
+     "claim": "Wrong choice: the water's surface skin (surface tension) holds it up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Animal_locomotion_on_the_water_surface",
+     "note": "The basilisk's weight is 'larger than the surface tension can support'; water striders rely on surface tension with hydrophobic hairs. (Grokipedia's plumed and common basilisk pages mention surface tension in passing, against the measured studies; the choice stays wrong.)"
+    },
+    {
+     "claim": "Wrong choices: water-repelling oil on its soles; air in its lungs keeping it afloat",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC534722",
+     "note": "No source gives oil or lung buoyancy as the support; support is the force of the foot on the water."
+    },
+    {
+     "claim": "Context: light youngsters run 10 to 20 metres, heavy adults sink after a few",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Plumed_basilisk",
+     "note": "10-20 m is given for the common basilisk (Wikipedia, one of its two statements tagged 'citation needed'; Grokipedia Common_basilisk). For the green (plumed) basilisk of this question, Grokipedia gives juveniles up to 4.6 m and adults about 4-5 m. Fix: 'light youngsters run farther across the water than heavy adults, which sink after a few metres' (drop '10 to 20 metres')."
+    }
+   ]
+  },
+  "1af093cd16": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tokay gecko climbs glass on millions of microscopic hairs under its toes; each splits into hundreds of tips",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gecko_feet",
+     "note": "'millions of tiny, hair-like setae'; each seta ends in 'hundreds of spatula-shaped tips'. Autumn 2002: 'Each Tokay seta bears hundreds of tips'."
+    },
+    {
+     "claim": "Kellar Autumn's team pressed toes and then single hairs onto a hydrophilic and a hydrophobic surface",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431",
+     "note": "Autumn et al. 2002 PNAS: live Tokay toes on hydrophobic GaAs and hydrophilic SiO2/Si wafers; single setae on hydrophobic and hydrophilic MEMS sensors."
+    },
+    {
+     "claim": "Key: just as strongly to both surfaces (single hair 41.3 vs 40.4 microNewtons, 2% apart)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431",
+     "note": "Toe stress 'not significantly different'; seta adhesion 'differed by only 2%'. Wrong choices (only one surface, far more on the wet one) contradict the result."
+    },
+    {
+     "claim": "Context: needs no film of water; grips by van der Waals forces",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431",
+     "note": "'first direct experimental evidence for dry adhesion of gecko setae by van der Waals forces'; rejects 'that wet, capillary interactions are necessary'. Later work finds humidity can add some grip (Grokipedia Gecko_feet), which 'needs no film' still allows."
+    }
+   ]
+  },
+  "b79f1620cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Pistol shrimp's crack loud enough to stun a small fish",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/09/000922072104.htm",
+     "note": "Shock wave 'stuns small prey' such as small crabs, worms, goby fish; Wikipedia: pressure 'high enough to kill small fish'."
+    },
+    {
+     "claim": "Barbara Schmitz and Michel Versluis tethered shrimp, filmed with a high-speed camera, recorded with a hydrophone",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/09/000922072104.htm",
+     "note": "'Versluis and Schmitz' secured seven shrimp in an aquarium; 40,000 fps camera and a hydrophone (Lohse's group, Science 2000). Physics World: 'tethered seven shrimps'."
+    },
+    {
+     "claim": "Key: the crack comes from a bubble collapsing after the claw shuts",
+     "result": "ok",
+     "source": "https://physicsworld.com/a/the-bubble-bursts-for-shrimps/",
+     "note": "'the main peak of the snap always coincided with the collapse of the cavitation bubble'; ScienceDaily: 'well after the claw itself had closed'."
+    },
+    {
+     "claim": "Wrong choices: claw halves banging (the old assumption), the jet itself, the shell ringing",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2000/09/000922072104.htm",
+     "note": "Old assumption: 'the snapping noise occurred when the two parts of the claw banged shut'; the sound came at bubble collapse, not from the jet or the claw."
+    },
+    {
+     "claim": "Context: the collapsing bubble gives off a flash of light too faint for human eyes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alpheidae",
+     "note": "'emits a short flash of light'; it 'is not visible to the naked eye' (Lohse, Schmitz and Versluis 2001, Nature, 'Snapping shrimp make flashing bubbles': https://pubmed.ncbi.nlm.nih.gov/11586346/)."
+    }
+   ]
+  },
+  "b44ea93e32": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sheila Patek's team filmed a peacock mantis shrimp at 5,000 frames a second; club up to 23 m/s",
+     "result": "ok",
+     "source": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+     "note": "Odontodactylus scyllarus 'filmed at 5,000 frames per second'; 'peak speeds 14 to 23 meters per second' (Patek, Korff and Caldwell, Nature 2004)."
+    },
+    {
+     "claim": "Speeding up thousands of times faster than a falling stone (acceleration thousands of g)",
+     "result": "ok",
+     "source": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+     "note": "'peak accelerations ranging from 6,300 to 8,000 times that of gravity'; a falling stone accelerates at 1 g."
+    },
+    {
+     "claim": "Key: muscles load a spring that a latch lets go (saddle-shaped spring)",
+     "result": "ok",
+     "source": "https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/latch-mediated-spring-actuation-lamsa/",
+     "note": "'energy is stored in a spring, released by a latch'; muscle's job is 'putting energy into elastic structures', like an archer loading a bow. Berkeley 2004: a 'saddle-shaped structure' acts as a spring as the shrimp 'cocks and latches its appendage'."
+    },
+    {
+     "claim": "Wrong choices: one huge muscle's fast pull; fluid pumped in; whip-like lash",
+     "result": "ok",
+     "source": "https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/latch-mediated-spring-actuation-lamsa/",
+     "note": "Power output is 'greater than possible by muscle contractions'; no source gives a hydraulic or whip mechanism for the strike."
+    },
+    {
+     "claim": "Context: cavitation bubbles collapse against the shell; big ones can crack aquarium glass",
+     "result": "ok",
+     "source": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+     "note": "'cavitation - the destructive effect of exploding bubbles'; 'known to break the glass walls of their tank'."
+    }
+   ]
+  },
+  "cd2d20f408": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Electric eel of South American rivers fires volleys of several hundred volts, about 400 pulses a second; Kenneth Catania filmed them",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2014/12/141204140610.htm",
+     "note": "About 600 V from a six-foot eel; volleys of '400 pulses per second'; Catania (Vanderbilt), Science 2014."
+    },
+    {
+     "claim": "Key: every muscle clenches at once and the fish freezes stiff",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/electric-eels-can-remotely-control-their-preys-muscles",
+     "note": "'All its muscles contract and its body stiffens'; volleys 'completely freeze the prey'. ScienceDaily: 'completely immobilized within three to four milliseconds'."
+    },
+    {
+     "claim": "Wrong choices: goes limp; heart stops and dies; feels a sting and darts away",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2014/12/141204140610.htm",
+     "note": "'The paralysis was temporary', so not instant death; muscles contract, not go slack; fish is immobilised, not fleeing."
+    },
+    {
+     "claim": "Context: pulses fire the nerves that work the muscles, like a Taser; curare stopped the clench; the freeze wears off",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2014/12/141204140610.htm",
+     "note": "Contractions 'in the fish given the curare disappeared as the drug took effect'; acts through motor neurons as Taser discharges do; paralysis temporary. (A 2021 paper disputes 'remote control' framing; the question keys only what Catania observed.)"
+    }
+   ]
+  },
+  "594bdf863e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Catania was moving eels with a metal-rimmed net when one surged up, pressed its chin to the metal and fired shocks",
+     "result": "ok",
+     "source": "https://www.vanderbilt.edu/research/2016/06/06/electric-eels-make-leaping-attacks/",
+     "note": "Discovered by accident while transferring eels with a net with a metal rim and handle; PNAS 2016 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4922196): 'keeping their chin in contact while discharging high-voltage volleys'."
+    },
+    {
+     "claim": "Key: the shock grew stronger the higher the eel rose",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4922196",
+     "note": "'the recorded voltage increased dramatically as the eels ascended'; current 'increased dramatically as the eels ascended'. Wrong choices (weaker, same, stopped) contradict this."
+    },
+    {
+     "claim": "Context: under water current spreads through the river; higher up more passes through the target",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4922196",
+     "note": "'increasing power diverted to the threat as the eel attains greater height'."
+    },
+    {
+     "claim": "Context: supports Humboldt's 1800 account of eels and horses driven into their pool, two drowned",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4922196",
+     "note": "March 1800; about 30 horses and mules herded into a pool; two horses drowned."
+    }
+   ]
+  },
+  "d6e97f7bfb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Antlion waits at the bottom of a funnel-shaped sand pit",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429970",
+     "note": "Pit-building Myrmeleon antlions used in the study."
+    },
+    {
+     "claim": "Fredrick Larabee and Andrew Suarez: glued-jaw ants escaped less than half as often as free-jawed ants",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429970",
+     "note": "Larabee and Suarez 2015, PLoS ONE: glued 27.6% against 64.5% for unmanipulated ants (less than half); Illinois release: 'It cut their survival rate in half'. Note: a mock-glued group (glue on the outer edge, jaws free) escaped 47.4%, so 'than untouched ants' would be the tighter wording; optional."
+    },
+    {
+     "claim": "Key: some free-jawed ants snapped their jaws on the sand and shot out",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429970",
+     "note": "Jumping ants 'snapping their mandibles against the side or bottom of the pit', launching out."
+    },
+    {
+     "claim": "Wrong choices: biting the antlion free; gripping the rim; digging footholds",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429970",
+     "note": "Only two escape outcomes were recorded, running out and jumping; strikes after an ant was pulled under produced no escapes."
+    },
+    {
+     "claim": "Context: jaws snap at up to 64 m/s, among the fastest moves of any animal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Odontomachus",
+     "note": "'Jaw tip velocities can reach up to 64 m/s' (O. bauri); Wikipedia: 'the second-fastest moving predatory appendages within the animal kingdom' (https://en.wikipedia.org/wiki/Odontomachus)."
+    },
+    {
+     "claim": "Context: about one in seven jumped out, about half ran out; glued ants could only run",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429970",
+     "note": "117 trials: jumped 14.5%, ran 48.7%, caught 36.8%; Illinois release: glued ants 'couldn't jump at all'."
+    }
+   ]
+  },
+  "4840c634bd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Bombardier beetle seized by an ant aims its abdomen tip and fires a scalding spray with a loud pop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+     "note": "Spray near 100 C, expelled 'with a loud popping sound'; aimed, some through 270 degrees. Ants are among its attackers (Eisner and Aneshansley 1999, https://pmc.ncbi.nlm.nih.gov/articles/PMC22274: aiming 'helps the beetle mainly in defense against ants')."
+    },
+    {
+     "claim": "Thomas Eisner and colleagues filmed the spray with high-speed cameras",
+     "result": "ok",
+     "source": "https://edgerton-digital-collections.org/videos/hee-fv-170",
+     "note": "Search summary: a 1981 slow-motion film by Edgerton, Aneshansley and Eisner on bombardier beetle spray; the pulses (Dean, Aneshansley, Edgerton and Eisner, Science 1990) needed a high-speed camera to resolve. (Page itself returned 429; seen as a search result.)"
+    },
+    {
+     "claim": "Key: hundreds of tiny blasts a second (about 500 a second, about 70 in a burst)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+     "note": "'a series of about 70 pulses, at a rate of about 500 pulses per second' (Dean et al. 1990). Wrong choices (steady jet, one big blast, a few blasts a second apart) contradict this."
+    },
+    {
+     "claim": "Context: like the pulse-jet engine of the V-1",
+     "result": "ok",
+     "source": "https://daily.jstor.org/bombardier-beetles-are-terrifying-nightmare-bugs",
+     "note": "The scientists 'liken them to the buzzing engines of the feared Nazi V1 buzz bomb'; the 1990 abstract notes the similarity to the V-1's pulse jet."
+    },
+    {
+     "claim": "Context: hydroquinones and hydrogen peroxide meet enzymes in a thick-walled chamber, heat to near boiling",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+     "note": "Hydroquinones and hydrogen peroxide in a thin-walled reservoir; catalases and peroxidases in the thick-walled vestibule; 'near 100 C'. MIT 2015: 'almost to the boiling point'."
+    }
+   ]
+  },
+  "df5076c9a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Diving bell spider lives under water in a silk dome filled with air carried from the surface",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diving_bell_spider",
+     "note": "Silk sheets spun between submerged plants, filled with air carried down from the surface."
+    },
+    {
+     "claim": "Older accounts: surface every 20-40 minutes; Roger Seymour and Stefan Hetz measured the bubble's oxygen and found about once a day",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2011/06/110609105527.htm",
+     "note": "Seymour (Adelaide) and Hetz (Humboldt) put an oxygen optode in the bubble; earlier literature 'as often as every 20-40min'; spiders could 'sit tight for more than a day'. Wikipedia: perhaps not for several days."
+    },
+    {
+     "claim": "Key: oxygen seeps into the bubble from the water",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2011/06/110609105527.htm",
+     "note": "The bell 'behaves like a gill sucking oxygen from the water'; Wikipedia: oxygen diffuses in and carbon dioxide out."
+    },
+    {
+     "claim": "Wrong choices: gills; breathed-out air turning back to oxygen; silk making oxygen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diving_bell_spider",
+     "note": "It 'breathes air like other spiders'; the bell is 'an inorganic form of gill', not a true gill; silk only lets gases pass."
+    },
+    {
+     "claim": "Context: works in warm stagnant water; bubble shrinks as nitrogen leaks out",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2011/06/110609105527.htm",
+     "note": "Tested as 'a warm stagnant weedy pond on a hot summer's day'; the bubble shrinks because 'nitrogen diffuses back into the water'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 0 error, 1 uncertain (09dfd209f5: the 10-20 m run is a common-basilisk figure, partly tagged citation needed; Grokipedia gives the green basilisk's juveniles up to 4.6 m; drop the number). The planned trap-jaw ant question is the antlion study (d6e97f7bfb); its 'less than half as often' holds against untouched ants (27.6% vs 64.5%), and 'untouched ants' would be tighter."
+}

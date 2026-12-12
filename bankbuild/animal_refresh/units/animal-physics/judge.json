@@ -1,0 +1,116 @@
+{
+ "unit": "animal-physics",
+ "questions": {
+  "09dfd209f5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer is the only choice that depends on the running the stem stresses ('sprints', 'the running lizard'). Surface skin, oil on the soles and air in the lungs would all hold up a lizard standing still, so a test-wise reader asks 'why must it sprint?' and picks the one active choice without knowing the slap-and-stroke fact. 'Air held in its lungs, keeping it afloat' is also weak: a floating lizard would not need to run at all.",
+     "fix": "Give one wrong choice the same kind of motion: replace 'Air held in its lungs, keeping it afloat' with 'Air trapped under its belly as it skims along' (a hovercraft idea; have the fact-checker confirm it is wrong, since the real air pocket is round each foot, not under the body). Keep the surface-skin choice: it is the best mix-up."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: '10 to 20 metres' is a common-basilisk figure (Wikipedia, partly tagged citation needed); the fact-checker found smaller distances given for the green basilisk of this stem.",
+     "fix": "Say 'light youngsters run much farther across the water than heavy adults, which sink after a few metres' and drop the number."
+    }
+   ]
+  },
+  "1af093cd16": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b79f1620cb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The claw's shell ringing like a struck bell' is the weakest of the four: few readers think a shrimp's shell rings.",
+     "fix": "Optional: 'The claw's tip snapping against the sea floor' or keep as is; the other three are strong."
+    }
+   ]
+  },
+  "b44ea93e32": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'speeding up thousands of times faster than a falling stone does' can be misread as a SPEED thousands of times a falling stone's, which the 23 metres a second beside it contradicts.",
+     "fix": "'gaining speed thousands of times faster than a falling stone gains it' (or drop the clause: the 23 metres a second carries the wonder)."
+    }
+   ]
+  },
+  "cd2d20f408": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It feels a sting and darts away in a panic' is a dead choice: the stem has a hunting eel close on a fish with several hundred volts, and no reader thinks the weapon merely makes prey flee (and 'panic' states a feeling). With it gone, the mirrored pair 'clenches ... freezes stiff' / 'goes slack ... drifts limp' leaves a coin toss, and the pair itself flags the answer's dimension.",
+     "fix": "Replace the sting choice with a live mix-up from cartoons of a 'stunned' fish: 'Its brain is dazed, and it swims round in circles'. Keep the slack and heart-stops choices."
+    }
+   ]
+  },
+  "594bdf863e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own anecdote rules out 'It stopped once the eel's head left the water': the eel surged up, pressed its chin against the net's metal and 'fired shock after shock', i.e. it kept shocking with its head out of the water. The story also tells the reader the leap is an attack, so 'stronger the higher it rose' is the logical reply (why leap if it weakened the shock?). That leaves 'weaker' as the only live rival.",
+     "fix": "Replace the 'stopped' choice with 'It peaked halfway up, then fell away' (wrong: Catania found the voltage rose in proportion to height). Keep 'weaker' (the real intuition that electricity works best in water) and 'the same'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'as leaping eels rose up them' is awkward.",
+     "fix": "'He later measured the shock passing into a target as a leaping eel climbed higher up it.'"
+    }
+   ]
+  },
+  "d6e97f7bfb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'less than half as often as ants with free jaws': glued ants escaped 27.6% against 64.5% for untouched ants, but the mock-glued ants (glue on the outer edge, jaws free) escaped 47.4%, so 'free jaws' is not exact.",
+     "fix": "'less than half as often as untouched ants'."
+    }
+   ]
+  },
+  "4840c634bd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'filmed the spray with high-speed cameras' leans toward the one choice that only a high-speed camera could reveal, and 'A few big blasts, about a second apart' is something the eye and ear would catch unaided.",
+     "fix": "Optional: make the fourth choice 'A few big blasts, a split second apart', so it is not a pattern the ear alone would catch; have the fact-checker confirm it stays wrong against about 70 pulses at 500 a second."
+    }
+   ]
+  },
+  "df5076c9a3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Its silk makes fresh oxygen from the water' is a dead choice (no 8th grader thinks silk thread makes oxygen), and the stem weakens the gill choice too: a spider that fills its dome with air carried down from the surface and swims up for air is plainly an air-breather. The answer is also the only choice naming 'the bubble', which the stem has just put in focus ('measured the oxygen in its bubble'). Only two choices stay live.",
+     "fix": "Replace the silk choice with a live mix-up, e.g. 'It breathes through a silk tube strung to the surface' (a snorkel idea; have the fact-checker confirm the bell has no such tube), and reword the key so it does not echo the stem: 'Oxygen seeps in from the pond water around it'."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'found it need go up only about once a day' reads oddly to a 13-year-old.",
+     "fix": "'found it needs to go up only about once a day'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strong unit: every animal in the scope is keyed (basilisk, tokay gecko, pistol shrimp, peacock mantis shrimp, electric eel twice on different facts, trap-jaw ant, bombardier beetle, diving bell spider), all nine as mechanism plus the experiment that showed it, which is exactly T4. All bodies, as the strand plan asks. No answer keyed twice; no science fact keyed (science T4 keys only the water strider on surface tension, used here as a wrong choice and in a context, which is fine); the eel questions keep to shocks (senses-beyond-ours and bodies-built-for-water send them here); no mantis-shrimp eyes; the antlion pit in the trap-jaw stem does not touch how-predators-hunt's key (the antlion flicking sand). The old 'as fast as a bullet' claim was rightly left out. Four medium (the basilisk's lone dynamic choice, the eel's dead 'darts away', the eel leap's ruled-out 'stopped', the spider's dead silk choice) keep the unit from passing."
+}

@@ -82,3 +82,11 @@ F27. A marsupial's young are born tiny and undeveloped and grow on in a pouch on
 - The aardvark as the only living member of its order (T3 kinds-of-mammals) and its Afrotherian kin (T4 look-alikes-and-surprise-relatives); the hippo as the whales' kin (T4).
 - The origin of "bald" (F19) and of "guinea" (F14) are uncertain, so neither is a key; each is said to be uncertain in a context.
 - Osborn's Dynamosaurus and Marsh's Triceratops horns as a "bison" (T2 fossil-hunters-and-their-mistakes keys the bison).
+
+## Added in the revision (2026-12-12)
+
+F28. The Ancient Greek kampos (κάμπος) has three senses: "sea monster" (in myth), "saltwater fish" and "shark". None means "wave" (the Greek for a wave is a different word, kyma) or "field". Because "saltwater fish" is a real sense, no choice may say the second word means a fish. Source: https://en.wiktionary.org/wiki/κάμπος
+
+F29. Armadillo is a diminutive of the Spanish armado, "armed" or "armoured" (from Latin armatus): the "little armoured one". No animal word is in it. Its armour is small bony plates (osteoderms) in the skin, covered by a layer of small horny scales and joined by flexible bands. Armadillos belong to the superorder Xenarthra with the sloths and anteaters. Sources: https://grokipedia.com/page/Armadillo (etymology; osteoderms "overlaid by a keratinized epidermal layer"; "the superorder Xenarthra, which also includes sloths and anteaters") ; https://en.wikipedia.org/wiki/Armadillo ("little armored one")
+
+F30. Wikipedia derives armadillo from the Spanish armadura, "armour", with the diminutive -illo (Grokipedia: from armado, "armed" or "armoured"); both give "little armoured one", so a question says only "the Spanish word for armoured, or armour". Armadillos use their claws to dig for food and to dig burrows to live in. Neither source names who first used the word, so no question says "explorers". Source: https://en.wikipedia.org/wiki/Armadillo ("derived from armadura 'armor', with the diminutive suffix -illo"; "digging burrows for their dwellings") ; https://grokipedia.com/page/Armadillo

@@ -1,0 +1,83 @@
+{
+ "unit": "what-animal-names-mean",
+ "questions": {
+  "fad0d1a66f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The English name seahorse ('sea' + 'horse') mirrors hippo-kampos, so a student who knows only the common name narrows the second word to something of the sea: 'Sea monster' or 'Seagrass bed'. Also, 'Little fish' sits near a real sense of kampos (a sea fish), so a stickler could half-defend it.",
+     "fix": "Make all four sea-themed and none a sense of kampos, e.g. 'Sea monster', 'Seagrass bed', 'Sea wave', 'Sea shore', keeping 'Open field' if the campus trap is wanted in place of one of them."
+    }
+   ]
+  },
+  "bff5931a7e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ec9f9d2597": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Zoologists allow such repeated names for animals, though botanists have long forbidden them for plants' is a naming-code rule stapled into the stem; it is not about an animal and pads a 325-character stem.",
+     "fix": "Cut the sentence (or move it to the context)."
+    }
+   ]
+  },
+  "5beb0fb29e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2e4d807289": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'A wild cousin in its own family, the cavies' can be read as 'a cousin in a family of its own', which would contradict 'the cavies'.",
+     "fix": "'A wild cousin in the guinea pig's own family, the cavies, has a genus name, Hydrochoerus, that means \"water pig\".'"
+    }
+   ]
+  },
+  "4edc06a47f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Which animals do most DNA studies find to be its closest living relatives?' Some genome studies instead pair the colugos with the treeshrews (Sundatheria), primates next; the fact-checker should confirm 'most'. The key stands either way as the closest of the four choices, but the question asks for the closest relatives outright.",
+     "fix": "'Which of these groups do most DNA studies place closest to it?'"
+    }
+   ]
+  },
+  "a85f91b850": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "12ff9c6887": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "71bf258cc7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "The key is a word of Nahuatl, the Aztecs' language (ayotochtli, 'turtle-rabbit'). No 7th-grade (or any-grade) life science course meets it, and it is on neither the map line (G7.K2) nor the unit's scope, which names the armadillo for its Spanish meaning; the stem spends that Spanish meaning as a given. Without the word, the question becomes a guess from the animal's look (shell, so turtle; then rabbit or pig, 50-50).",
+     "fix": "Replace with a map-line or scope name the unit does not yet key. A strong one: 'The hippo's full scientific name is Hippopotamus amphibius. What does its species name say about it?' Key 'It lives both in water and on land' against amphibian traits a 7th grader confuses it with ('It breathes through its skin', 'It lays its eggs in water', 'Its body takes the heat of its surroundings'); source amphibius (Greek amphibios, 'living a double life') and the hippo's days in water, nights grazing on land."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Nahuatl name meanings and the Codex Mendoza sit near the history bank's ground (it keys Nahuatl names: Teotihuacan, the Olmecs as 'rubber people').",
+     "fix": "Leaves with the replacement above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine kinds questions, nine different facts, every answer distinct. Five keys are word meanings (Q1, Q2, Q7, Q8, Q9), as the scope allows; three are the animal a name fits (Q3 red fox, Q4 wombat, Q5 capybara) and one its kin (Q6). The map line's headline facts (the hippo's 'river horse', the koala and guinea pig as no bear and no pig, the bald eagle not bald, the flying lemur neither flying nor a lemur) are spent as stem givens and the keys go one step deeper: fair for 7th grade, since no other unit keys those headlines (T1 who-eats-whom and T2 how-animals-move only mention them in contexts). Rhinoceros 'nose horn', T. rex 'tyrant lizard king' and Octopus 'eight foot' stay in contexts only. Q6's key 'Monkeys and apes' is close in wording to T3 how-the-dinosaurs-ended's 'Lemurs, monkeys and apes' (Purgatorius), a different fact: fine. No science, history, geography or trivia key is repeated (science keys only two-part names, Apis, the puma, the lungfish). One revision: Q9's Nahuatl key is off the grade's ground."
+}

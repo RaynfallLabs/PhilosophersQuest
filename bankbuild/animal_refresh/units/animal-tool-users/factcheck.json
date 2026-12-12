@@ -1,0 +1,112 @@
+{
+ "unit": "animal-tool-users",
+ "questions": {
+  "39cf557011": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Goodall began at Gombe, Tanzania, in 1960", "result": "ok", "source": "https://grokipedia.com/page/Jane_Goodall", "note": "Camp set up at Gombe Stream in July 1960."},
+    {"claim": "At the time, tool making was held to be uniquely human", "result": "ok", "source": "https://en.wikipedia.org/wiki/David_Greybeard", "note": "Tool making 'was considered one of the defining characteristics of being human'; Grokipedia: 'the prevailing view that tool use was uniquely human'."},
+    {"claim": "Key: David Greybeard and Goliath (both males) made termite-fishing probes by stripping leaves off twigs", "result": "ok", "source": "https://en.wikipedia.org/wiki/David_Greybeard", "note": "First seen 4 Nov 1960 with a grass stalk; later David Greybeard and Goliath seen 'stripping leaves off twigs to create termite fishing tools'. WSU Goodall biography agrees (it dates it October 1960)."},
+    {"claim": "Wrong choices (bending twigs into hooks, rolling leaves into tubes, twisting grass into cord) are not how the Gombe chimps made their probes", "result": "ok", "source": "https://www.wsu.edu/goodall/bio2.html", "note": "All sources describe stripping leafy twigs or grass stems; hook-bending is the New Caledonian crow's, not Gombe's."},
+    {"claim": "Context: Leakey (Goodall's mentor) replied that we must redefine tool, redefine man, or accept chimpanzees as humans", "result": "ok", "source": "https://www.history.com/this-day-in-history/november-4/jane-goodall-observes-a-chimpanzee-making-and-using-tools", "note": "Given as a paraphrase, not a quotation, which suits the slight variation in wording between sources (Jane Goodall Institute: 'Now we must redefine tool, redefine Man, or accept chimpanzees as humans')."}
+   ]
+  },
+  "057c65cc2c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Jill Pruetz and Paco Bertolani, savanna chimpanzees at Fongoli, Senegal; 22 cases", "result": "ok", "source": "https://www.eurekalert.org/news-releases/703979", "note": "Cell Press release: 'only one successful attempt in 22 recorded instances'; abstract (CARTA record): ten chimpanzees, 22 bouts."},
+    {"claim": "Break off a branch, trim it, often sharpen one end with the teeth, jab it repeatedly into a tree hollow", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/chimps-use-spears-to-hunt-mammals-study-says", "note": "'modified a branch by breaking off one or two ends and, frequently, using its teeth to sharpen the stick'; release: 'forceful jabbing motions into branch or trunk hollows'."},
+    {"claim": "Most hunters were females and young chimps", "result": "ok", "source": "https://www.eurekalert.org/news-releases/703979", "note": "'tool use appeared to be primarily restricted to females and immature individuals'; NatGeo: 'predominantly mature females and immatures'."},
+    {"claim": "Key: bushbabies (lesser bushbabies, galagos), which sleep in tree hollows", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/chimps-use-spears-to-hunt-mammals-study-says", "note": "'lesser bush babies'; 'hollows in tree trunks where bush babies sleep'. Galago senegalensis per the release."},
+    {"claim": "Wrong choices (fruit bats, tree squirrels, hornbill chicks) were not the prey in these hunts", "result": "ok", "source": "https://www.eurekalert.org/news-releases/703979", "note": "The prey in the 22 bouts was the lesser bushbaby only."},
+    {"claim": "Context: one success in 22; reported as the first case of non-human primates using tools to hunt vertebrates; Stanford thought 'spear' overstated", "result": "ok", "source": "https://news.mongabay.com/2007/02/chimps-hunt-bush-babies-with-spears/", "note": "Mongabay and the Iowa State release call it the first report of non-humans using tools to hunt other vertebrates; NatGeo quotes Craig Stanford preferring 'bludgeon'."}
+   ]
+  },
+  "70e3ae8e77": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Southern sea otters turn to crabs, clams, mussels and small snails as large abalone and urchins grow scarce", "result": "ok", "source": "https://news.ucsc.edu/2024/05/sea-otters-tools/", "note": "UCSC and UT Austin releases give exactly this prey list and cause."},
+    {"claim": "Chris Law's team followed 196 radio-tagged otters (Science, 2024)", "result": "ok", "source": "https://www.usgs.gov/publications/tool-use-increases-mechanical-foraging-success-and-tooth-health-southern-sea-otters", "note": "Law, Tinker, Fujii et al., Science, May 2024; 'longitudinal data from 196 radio-tagged southern sea otters'."},
+    {"claim": "Key: females that often used tools had the least tooth damage", "result": "ok", "source": "https://news.ucsc.edu/2024/05/sea-otters-tools/", "note": "Females had less tooth damage than males; females that used tools most often had less damage than females that used tools rarely or never. Abstract: tool users, 'particularly females', reduced tooth damage."},
+    {"claim": "Wrong choices: males (frequent or seldom tool users) and females that seldom used tools had more damage", "result": "ok", "source": "https://cns.utexas.edu/news/research/otters-especially-females-use-tools-survive-changing-world", "note": "'female otters had less tooth damage than male otters did'; rare-tool females had more damage than frequent-tool females."},
+    {"claim": "Context: females use tools more, probably for a smaller body and weaker bite; tool use spared teeth in both sexes", "result": "ok", "source": "https://news.ucsc.edu/2024/05/sea-otters-tools/", "note": "Law: 'likely using tools to overcome their smaller body size and weaker biting ability'; 'the use of tools among male and female otters led to a reduction in tooth injuries'."},
+    {"claim": "Context: between dives an otter often keeps a favourite rock in a loose pouch of skin under its foreleg", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tool_use_by_sea_otters", "note": "Supported: a flap of skin under each arm stores stones and food; otters dive with tools in the pouch; a good stone is kept for several prey. Wikipedia's Sea otter page says the pouch holds food 'and sometimes a rock', so 'often' is a little strong; 'may keep' would be safer. Not an error."}
+   ]
+  },
+  "34fde8b3e1": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Some Indo-Pacific bottlenose dolphins in Shark Bay break off a sponge and wear it over the beak while probing the bottom for fish", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1157020", "note": "Krützen et al. 2005: 'breaks a marine sponge off the seafloor and wears it over its closed rostrum'."},
+    {"claim": "Key: passed from mothers to calves, mostly daughters", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1157020", "note": "'almost exclusive vertical social transmission within a single matriline from mother to female offspring'. Mann et al. 2008 (PLoS ONE): 91% of 11 daughters vs 25% of 8 sons of spongers took it up, so 'mostly daughters' holds. The western-gulf study (Kopps et al. 2014) also finds it 'vertically, socially transmitted through the matriline'."},
+    {"claim": "Wrong choice: through a gene", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1157020", "note": "'None of the 10 different modes of single-locus inheritance that we considered agrees with the data.'"},
+    {"claim": "Wrong choice: from other dolphins feeding close by", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1157020", "note": "Males forage in all sponging channels without sponging, ruling out ecology alone; transmission is vertical. (Horizontal spread is the shelling habit, Wild et al. 2020, not sponging.)"},
+    {"claim": "Wrong choice: from old males to the young", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1157020", "note": "12 of 13 adult spongers sampled were female; no male-to-young route."},
+    {"claim": "Context: 'Nearly all the spongers belong to a single line of mothers'", "result": "error", "source": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Characterizing-the-socially-transmitted-foraging-tactic/991005541239907891", "note": "True of Krützen's 2005 sample from the eastern gulf (12 of 13 shared haplotype H), but later work found spongers in Shark Bay's western gulf too, where 'a different matriline engages in the behavior' (Kopps et al. 2014, Marine Mammal Science; UNSW 2014: all 22 western-gulf spongers carried haplotype E). Stated in the present tense for all spongers, it is now false. Fix: 'Nearly all the spongers Krützen's team sampled shared a single line of mothers, ...' (or 'In each part of the bay, nearly all the spongers come from one line of mothers')."},
+    {"claim": "Context: no single-gene pattern fits; daughters take it up far more than sons", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2587914", "note": "91% of daughters vs 25% of sons (Mann et al. 2008)."},
+    {"claim": "Context: the sponge guards the beak; prey such as the barred sandperch, which has no swim bladder and returns a weak echo", "result": "ok", "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022243", "note": "'sponges protect dolphins' rostra while searching for prey'; barred sandperch the predominant prey in human 'sponging' trials; 'swimbladderless prey ... are difficult to detect with echolocation'."}
+   ]
+  },
+  "22e22cea30": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Julian Finn and Mark Norman (with Tom Tregenza; Current Biology 2009) watched veined octopuses off Indonesia", "result": "ok", "source": "https://en.wikipedia.org/wiki/Amphioctopus_marginatus", "note": "Finn, Tregenza and Norman; observed in Bali and North Sulawesi, Indonesia. Naming two of the three authors is fine."},
+    {"claim": "They dug up coconut-shell halves discarded by people, stacked them, carried them under the body stilt-walking, up to 20 m", "result": "ok", "source": "https://sciencedaily.com/releases/2009/12/091214121953.htm", "note": "'carrying stacked coconut shell halves beneath their body'; 'stilt walking'; 'up to 20 meters' on four occasions. NatGeo: 'dig up the two halves'; Wikipedia: shells 'discarded by humans'."},
+    {"claim": "Key: to hide in when it stops", "result": "ok", "source": "https://www.nationalgeographic.com/animals/article/octopus-behavior-shelter-animals", "note": "'use them as protective shielding when stopping in exposed areas or when resting'; 'reassembling the halves and disappearing inside'."},
+    {"claim": "Wrong choices (trap fish, crack clams on, display to a mate) are not the use", "result": "ok", "source": "https://sciencedaily.com/releases/2009/12/091214121953.htm", "note": "'The only benefit ... is to use the shells later as a shelter or lair.'"},
+    {"claim": "Context: delayed payoff is why the shells count as tools; a hermit crab's always-useful shell does not", "result": "ok", "source": "https://www.nationalgeographic.com/animals/article/octopus-behavior-shelter-animals", "note": "Shells provide only 'delayed benefits'; 'a hermit crab's adopted shell isn't considered a tool, because it's always useful'."}
+   ]
+  },
+  "7cef59e99a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "The woodpecker finch pries insects and other small animals out of tree holes with a cactus spine or twig held in its beak", "result": "ok", "source": "https://en.wikipedia.org/wiki/Woodpecker_finch", "note": "Twigs, sticks or cactus spines; Tebbich 2002 abstract: 'pry arthropods out of tree-holes'."},
+    {"claim": "Sabine Tebbich's team compared two zones (Arid Zone, humid Scalesia Zone) through wet and dry seasons", "result": "ok", "source": "https://api.crossref.org/works?query.title=The%20ecology%20of%20tool-use%20in%20the%20woodpecker%20finch&rows=2", "note": "Tebbich, Taborsky, Fessl, Dvorak, Ecology Letters 2002: 'compared tool-use during wet and dry seasons in two different vegetation zones: the Arid Zone and the humid Scalesia Zone'. The Arid Zone is the coastal lowland and the Scalesia Zone the humid highland forest."},
+    {"claim": "Key: most tool use in the arid lowlands in the dry season", "result": "ok", "source": "https://api.crossref.org/works?query.title=The%20ecology%20of%20tool-use%20in%20the%20woodpecker%20finch&rows=2", "note": "'in the Arid Zone, where food was limited and hard to access, they obtained half of their prey using tools during the dry season'. Teschke et al. 2011 summarise it the same way; no source found saying wet-season use is higher."},
+    {"claim": "Wrong choices: humid highlands (either season) and 'both zones alike'", "result": "ok", "source": "https://api.crossref.org/works?query.title=The%20ecology%20of%20tool-use%20in%20the%20woodpecker%20finch&rows=2", "note": "'In the Scalesia Zone, where food was abundant and easily accessible, woodpecker finches rarely used tools.'"},
+    {"claim": "Context: half their prey with tools in the dry season; large prey deep in tree holes; rarely in the humid highland forest", "result": "ok", "source": "https://en.wikipedia.org/wiki/Woodpecker_finch", "note": "Abstract: tools reach 'particularly large and otherwise inaccessible prey hidden in tree-holes'. 'Big insects' is a fair simplification of large arthropod prey (mostly insect larvae)."}
+   ]
+  },
+  "4957108981": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Jane Goodall and Hugo van Lawick watched Egyptian vultures at an abandoned ostrich nest in Tanzania", "result": "ok", "source": "https://time.com/archive/6889881/zoology-birds-that-throw-stones/", "note": "'Traveling in Tanzania ... came upon an abandoned ostrich nest. Two ostrich eggs left in the nest were under attack by a variety of vultures.'"},
+    {"claim": "Reported in 1966", "result": "ok", "source": "https://en.wikipedia.org/wiki/Egyptian_vulture", "note": "Goodall 1966 (Nature, December 1966; Time's report of it is dated 6 Jan 1967). The stem does not call it the first report, which is right: J. G. Wood described it in 1877."},
+    {"claim": "Key: they hurled stones at the eggs from their beaks", "result": "ok", "source": "https://time.com/archive/6889881/zoology-birds-that-throw-stones/", "note": "'Picking up small stones in their beaks, they raised their heads high, then whipped the stones in the direction of the eggs'. Wikipedia: tosses the pebble by swinging the neck down."},
+    {"claim": "Wrong choice: lifted the eggs high and dropped them on rocks", "result": "ok", "source": "https://grokipedia.com/page/Bearded_vulture", "note": "That is the bearded vulture's way with bones (carried 50-150 m up and dropped onto rocks); an ostrich egg is far too heavy for an Egyptian vulture to lift and fly with."},
+    {"claim": "Wrong choices: rolling against a boulder; pecking one spot", "result": "ok", "source": "https://en.wikipedia.org/wiki/Egyptian_vulture", "note": "No source describes either for ostrich eggs; the large eggs are opened with pebbles."},
+    {"claim": "Context: many misses until the shell cracked; tests with hand-raised birds suggest the stone-throwing is inborn", "result": "ok", "source": "https://en.wikipedia.org/wiki/Egyptian_vulture", "note": "Time: 'After several hits - and many misses'. Wikipedia: 'Tests with both hand-reared and wild birds suggest that the behaviour is innate' (Thouless et al. 1989), elicited once they link eggs with food. Grokipedia agrees (naive captive birds)."}
+   ]
+  },
+  "51ffe80154": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Wild bearded capuchins in Brazil crack palm nuts on stone anvils with heavy hammer stones", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bearded_capuchin", "note": "'take nuts, place them on a stone anvil, and use another stone to crack them open'."},
+    {"claim": "Elisabetta Visalberghi's team offered stones of the same size but different weight", "result": "ok", "source": "https://istc.cnr.it/en/node/71374", "note": "Visalberghi et al., Current Biology 2009: 'when weight cannot be judged by visual attributes, capuchins act to gain information to guide their selection'; Science News: artificial stones of the same size and different weights."},
+    {"claim": "Key: lifted and tapped both, then took the heavier", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/capuchin-monkeys-are-choosy-about-the-best-nutcrackers", "note": "'picked both up, weighed them in their hands and tapped them, before making off with the heavier one'."},
+    {"claim": "Wrong choices: took the lighter; took the nearer; cracked a test nut with each", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/capuchin-monkeys-are-choosy-about-the-best-nutcrackers", "note": "They chose the heavier, after lifting and tapping (Science News: 'moved, lifted or tapped each stone before making a selection'); no source reports trial cracking with each."},
+    {"claim": "Context: tap nuts to tell full from empty; heavier taken in about 85% of trials; natural stones never tapped, better hammer chosen at least 90% of the time; hammers up to 40% of an adult's weight", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/capuchin-monkeys-are-choosy-about-the-best-nutcrackers", "note": "NatGeo: 'over 85% of the trials'; 'at least 90% of the time'; 'never tapped natural stones'; tapping to 'tell full nuts from empty ones'; rocks 'as much as 40% of an adult'."}
+   ]
+  },
+  "401eb5cb56": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "The kiss-squeak is an alarm call given at snakes, clouded leopards and people", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817314", "note": "Given in 'response to disturbance and/or fear towards potential predators (e.g. snakes, clouded leopards, tigers, humans)'. Tigers omitted, rightly, as there are none in Borneo."},
+    {"claim": "Madeleine Hardus's team, Tuanan, Borneo; some orangutans strip a bundle of leaves off a twig and hold it to the mouth", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817314", "note": "Hardus et al., Proc. R. Soc. B 2009; Tuanan, Central Kalimantan; leaves 'stripped off from a twig and then held in one hand as a bundle on the mouth'."},
+    {"claim": "Key: made it lower in pitch", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817314", "note": "'Using leaves as a tool lowers the frequency of the call'."},
+    {"claim": "Wrong choices: louder; higher; softer and muffled", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817314", "note": "'Maximum power did not differ between kiss-squeak forms'; frequency went down, not up. NatGeo: 'The leaves don't make the calls any louder, just lower.'"},
+    {"claim": "Context: bigger orangutans give lower kiss-squeaks; the size-deception idea is still untested on receivers", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817314", "note": "'kiss squeaks without tools decreased with body size'; authors say 'playback experiments with potential predators may be needed'. The context correctly calls it an idea, not a finding."}
+   ]
+  },
+  "643f8dfafe": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Black kites, whistling kites and brown falcons gather at fire fronts in northern Australia to catch fleeing small animals", "result": "ok", "source": "https://www.nationalgeographic.com/animals/article/wildfires-birds-animals-australia", "note": "The three species named; Gosford: they 'come to these fronts' as small birds, lizards and insects flee."},
+    {"claim": "Mark Bonta and Bob Gosford gathered accounts from Aboriginal people and firefighters", "result": "ok", "source": "https://www.psu.edu/news/research/story/firehawks-do-they-intentionally-spread-fire-aid-food-collection", "note": "Bonta, Gosford et al., Journal of Ethnobiology 2017; NatGeo: Aboriginal accounts and 'some of his firefighter co-authors have' seen it."},
+    {"claim": "Key: carry burning sticks to start new fires", "result": "ok", "source": "https://www.nationalgeographic.com/animals/article/wildfires-birds-animals-australia", "note": "'carrying burning sticks to new locations in their beaks or talons'; PSU: 'drop them in another area, which sets a new fire'. Stem rightly says 'what do the witnesses say'."},
+    {"claim": "Wrong choices: fanning flames, chasing animals back into flames, beating out flames near nests", "result": "ok", "source": "https://www.psu.edu/news/research/story/firehawks-do-they-intentionally-spread-fire-aid-food-collection", "note": "None reported."},
+    {"claim": "Context: no one has yet filmed it for scientists; many doubt it is on purpose; still open", "result": "ok", "source": "https://www.psu.edu/news/research/story/firehawks-do-they-intentionally-spread-fire-aid-food-collection", "note": "Bonta: 'not yet video evidence to \"prove\" it to Western scientists'; 'A lot of skepticism exists'. Searched for later footage: a 2019 ABC series (Magical Land of Oz, Northern Pictures) trailer appears to show a kite lifting a smouldering stick, and Chris Tangey's film 'Firehawks' (2022) itself says the method is yet to be captured on camera; no scientific publication of footage found. The context's hedged wording holds."}
+   ]
+  }
+ },
+ "unit_notes": "10 questions checked on the web (Grokipedia first; its pages lacked several of these studies, so papers' abstracts, PMC full texts and museum or university releases stand in). One error: the dolphin context's 'Nearly all the spongers belong to a single line of mothers' is outdated, since the western gulf's spongers are a second matriline (Kopps et al. 2014); key and choices stand. Minor wording note on the otter context ('often keeps a favourite rock': Wikipedia says 'sometimes'). No cross-bank key clashes found in data/questions for these animals and studies. Grokipedia's Sea otter page calls tool use 'unique among marine mammals', which the Shark Bay spongers contradict; the unit does not repeat it."
+}
