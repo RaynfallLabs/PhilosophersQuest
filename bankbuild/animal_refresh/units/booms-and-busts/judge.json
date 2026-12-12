@@ -1,0 +1,91 @@
+{
+ "unit": "booms-and-busts",
+ "questions": {
+  "e6e90824be": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only two choices are live. 'A long spell of cold weather' is dead (no student links cold to an insect boom), and the stem sets the scene in a desert, so a student who knows nothing of locusts reasons 'deserts lack water' and picks rain; 'A hot, cloudless summer' is the desert's normal weather and cannot explain 'in some years'. That leaves rain against crops.",
+     "fix": "Replace 'A long spell of cold weather' with a live population idea that is wrong for the desert locust, e.g. 'Fewer birds and lizards to eat them' (check that natural enemies are not a recorded trigger of outbreaks). Keep 'New crop fields close by' and 'A hot, cloudless summer'."
+    }
+   ]
+  },
+  "d098d8f083": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem rules out the human-transport choices: swarms that turn up on more than a dozen islands at once cannot have come from eggs in one shipment of soil or from cargo planes, and 'floated over on mats of seaweed' is weak for a flying swarm. Only the key survives the stem's own picture.",
+     "fix": "Drop 'Swarms of' and 'on more than a dozen islands' from the stem, e.g. 'Desert locusts turned up in the Caribbean in October 1988, the first on record there, while huge swarms were plaguing West Africa, some 5,000 kilometres to the east. How did they get there?' Swap the seaweed choice for a live, truly wrong route such as 'They were blown over as eggs in Saharan dust'. Keep the dozen islands, the ten days and the sailors' sightings in the context."
+    }
+   ]
+  },
+  "219f6535d3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a0c72f322a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'large numbers of snowy owls turn up' half-echoes 'owls had many young'; the starving-owl misconception keeps the crash choice live, so it is not a giveaway.",
+     "fix": "Optional: 'In some winters, snowy owls turn up far to the south...' (drop 'large numbers of')."
+    }
+   ]
+  },
+  "2536ce8f1f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'one big sea snail can' points at 'The giant triton', the only choice whose name says size. The four snails are unknown to most 6th graders, so the synonym is the student's best clue.",
+     "fix": "Drop 'big': '...but one sea snail can, tearing it apart with its rasping tongue. Which sea snail is it?' The context already gives the 60-centimetre shell."
+    }
+   ]
+  },
+  "8e32a7d2b9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key stands out: it is the only unfamiliar bird beside three household names (house sparrow, budgie, starling), the longest choice (gate WARN 1.50) and the only one named for a colour. A 6th grader who has never heard of a quelea picks the odd one out.",
+     "fix": "Make the wrong choices as unfamiliar and as long as the key, e.g. keep 'The common starling' (flocks of millions) and replace the house sparrow and budgerigar with other small seed-eaters of similar length such as 'The zebra finch' and 'The java sparrow' (source that neither flocks or nests in millions), and rewrite the context to match. Or name the quelea in the stem and key a fact about it, such as what its wandering flocks follow (the rains, to fresh grass seed, F21)."
+    }
+   ]
+  },
+  "d372a6bec3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'bare mud' leans toward digging, but 'They graze every leaf down to the ground' stays a live mix-up, so the key still needs the fact.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "478f961c0b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5ee621aae3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are mirror images ('the most crowded' and 'the emptiest'), so a test-wise student sees one would count too high and the other too low and drops both; random is then the textbook 'fair' choice, reached with no fact about counting birds. Only 'nearest to the shore' is live.",
+     "fix": "Use wrong choices a real counter might pick: 'Several patches picked at random' / 'One big patch in the middle of the flock' / 'The patches nearest to the shore' / 'The patches where the geese sit still', and have the context say why each fixed pick can mislead (geese pack tighter in some parts of a flock than others, F27)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No question keys a bust. Every key is a boom, how far it spread, a predator, or a count, although the title and G6.W4 promise crashes too ('deaths and departures subtract', 'rising and crashing'). Rekey one question, or the second snow-goose question, on what ends a boom: what is thought to end an Australian mouse plague (food running short, disease, mice turning on each other, F9, attributed as 'thought'), or desert locusts falling back to scattered recession numbers when the green plants dry up (F2). Snow geese carry two questions (Q7 grubbing, Q9 counting) on different facts: allowed. The scope's jellyfish blooms and mouse plagues are left out with reasons in facts.md. Q8 (the Mormon cricket's march) is a behaviour fact (lives) tagged worlds: low. No science overlap found: the lynx-hare lag, carrying capacity and St. Matthew Island are not keyed; sampling is not keyed by science."
+}

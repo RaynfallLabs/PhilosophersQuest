@@ -1,0 +1,93 @@
+{"unit": "animals-of-the-ice-age",
+ "questions": {
+  "77c875fed9": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: a huge cheek tooth with rows of big cones on top is the American mastodon's (conical cusps for browsing twigs and leaves)", "result": "ok", "source": "https://grokipedia.com/page/Mastodon", "note": "Grokipedia: 'low-crowned teeth with conical cusps'; NPS: molars with 'pointed cones specially adapted for eating woody browse'; Kirkby (U. Minnesota): 'large, rounded cusps'. Sources split on pointed vs rounded; 'blunt' is fair against a meat-eater's teeth. Optional: 'big cone-shaped bumps' sidesteps the split."},
+    {"claim": "Second source on mastodon vs mammoth molars and diets (browser vs grazer)", "result": "ok", "source": "https://www.nps.gov/articles/mammoth-or-mastodon.htm", "note": ""},
+    {"claim": "Wrong: woolly mammoth (molars flat on top, crossed by ridges of enamel plates, for grinding grass)", "result": "ok", "source": "https://grokipedia.com/page/Mastodon", "note": ""},
+    {"claim": "Wrong: woolly rhinoceros (high-crowned molars with thick cementum, no rows of cones)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Woolly_rhinoceros", "note": ""},
+    {"claim": "Wrong: giant ground sloth (enamel-less, simple cylindrical teeth with no cusps)", "result": "ok", "source": "https://www.scientificamerican.com/blog/tetrapod-zoology/the-anatomy-of-sloths/", "note": ""},
+    {"claim": "Context: mastodon means 'nipple tooth' (Cuvier, from the Greek for breast + tooth)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mastodon", "note": ""},
+    {"claim": "Context: mastodons and mammoths were distant cousins whose families split more than 25 million years ago", "result": "ok", "source": "https://grokipedia.com/page/Mastodon", "note": "Grokipedia 25-27 (elsewhere 25-30) million years; Wikipedia 'at least 28 million years ago'. 'More than 25 million' holds under both."}
+   ]},
+  "954b2e55a9": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the woolly rhino's closest living relative is the Sumatran rhinoceros (DNA)", "result": "ok", "source": "https://grokipedia.com/page/Woolly_rhinoceros", "note": ""},
+    {"claim": "Second source on the kinship", "result": "ok", "source": "https://en.wikipedia.org/wiki/Woolly_rhinoceros", "note": "Wikipedia: 'Its closest living relative is the Sumatran rhinoceros'. Save the Rhino agrees. The split date differs (Grokipedia 21-26 Mya, Wikipedia about 9.4 Mya) but nothing here keys it."},
+    {"claim": "Wrong: white, black and greater one-horned rhinoceros are all more distant kin", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sumatran_rhinoceros", "note": ""},
+    {"claim": "Stem: grazed cold grasslands of Europe and northern Asia; front horn about a metre long", "result": "ok", "source": "https://en.wikipedia.org/wiki/Woolly_rhinoceros", "note": "Grokipedia 'up to 1 meter'; Wikipedia typically 1 to 1.35 m in adults. Range Iberia to Beringia, never North America."},
+    {"claim": "Context: the Sumatran rhino is the smallest living rhino", "result": "ok", "source": "https://www.savetherhino.org/rhino-info/rhino-species/sumatran-rhino/", "note": ""},
+    {"claim": "Context: the only living rhino that still wears a coat of coarse hair", "result": "ok", "source": "https://grokipedia.com/page/Sumatran_rhinoceros", "note": "Grokipedia: a coat of coarse hair that persists into adulthood, against other rhinos that are 'nearly hairless'. Save the Rhino says 'the hairiest species of rhino', and Wikipedia says the hair is scarce in some adults. True as worded. 'The hairiest rhino alive' would be the safer phrasing."}
+   ]},
+  "9e2c278e2f": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the Irish elk's closest living relative is the fallow deer (mtDNA and bones)", "result": "ok", "source": "https://grokipedia.com/page/Irish_elk", "note": ""},
+    {"claim": "Second source on the kinship (Wikipedia: 'generally considered to be fallow deer'; 2005-2017 studies agree; a red deer signal blamed on contamination)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Irish_elk", "note": ""},
+    {"claim": "Wrong: moose, reindeer and white-tailed deer (all in another subfamily, Capreolinae; the Irish elk is no close kin of the moose)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Irish_elk", "note": ""},
+    {"claim": "Stem: about 2 m at the shoulder; the largest antlers of any deer known", "result": "ok", "source": "https://en.wikipedia.org/wiki/Irish_elk", "note": "Wikipedia 'about 2 m'; Grokipedia 1.8 to 2.1 m. Both call its antlers the largest known for any deer. No span is keyed (3.65 m vs 4.2 m)."},
+    {"claim": "Context: fallow deer bucks grow broad, flat (palmate) antlers and are much smaller", "result": "ok", "source": "https://grokipedia.com/page/Fallow_deer", "note": ""},
+    {"claim": "Context: named for the many skeletons in Irish bogs; lived from Ireland to Siberia", "result": "ok", "source": "https://grokipedia.com/page/Irish_elk", "note": ""}
+   ]},
+  "0ffb1f656d": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: glyptodonts are armadillos (ancient DNA, nested within the armadillos, family Chlamyphoridae)", "result": "ok", "source": "https://grokipedia.com/page/Glyptodon", "note": ""},
+    {"claim": "Second source: Delsuc et al. 2016, Current Biology; the DNA came from a carapace fragment of Doedicurus", "result": "ok", "source": "https://amnh.org/about/press-center/mysterious-extinct-glyptodonts-are-actually-gigantic-armadillos", "note": "The context's 'DNA from the bone of a giant glyptodont' is true (the shell is bone), though the sample was a piece of shell. Optional: 'from a piece of a giant glyptodont's shell'."},
+    {"claim": "Wrong: tortoises (reptiles), pangolins (scaled mammals, not armadillo kin), rhinoceroses", "result": "ok", "source": "https://grokipedia.com/page/Glyptodon", "note": ""},
+    {"claim": "Stem: lived in Ice Age South America", "result": "ok", "source": "https://grokipedia.com/page/Glyptodon", "note": "Endemic to South America; the North American glyptodont was Glyptotherium."},
+    {"claim": "Stem: a domed shell made of hundreds of bony plates joined together", "result": "ok", "source": "https://grokipedia.com/page/Glyptodon", "note": "Grokipedia: 'hundreds of fused dermal osteoderms'. Wikipedia gives 1,800 a carapace, but marked 'citation needed'. 'Hundreds' is what most sources say. Optional: 'many hundreds'."},
+    {"claim": "Stem: about as big and heavy as a small car", "result": "ok", "source": "https://www.iflscience.com/plants-and-animals/extinct-gigantic-armadillos-could-grow-size-cars/", "note": "Grokipedia: 2.5 to 3.3 m, usually 500 to 1,500 kg (some estimates near 2,000). The VW Beetle comparison is common (NZ Herald: about 800 kg)."},
+    {"claim": "Context: its plates grew in the skin, as an armadillo's do", "result": "ok", "source": "https://grokipedia.com/page/Glyptodon", "note": ""}
+   ]},
+  "1fc6860948": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the dire wolf is the most commonly found mammal at La Brea", "result": "ok", "source": "https://nhm.org/stories/dire-wolf-ice-age-angeleno", "note": "NHM: 'the most commonly found mammal dug up at the Tar Pits', 'topping 4,000 specimens'."},
+    {"claim": "Wrong: saber-toothed cat (second, over 2,000 individuals)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Paleobiota_of_the_La_Brea_Tar_Pits", "note": "UCMP Berkeley also calls Smilodon 'the second most common fossil at La Brea'."},
+    {"claim": "Wrong: ancient bison (at least 300 individuals) and Columbian mammoth (at least 36)", "result": "ok", "source": "https://tarpits.org/research-collections/tar-pits-collections/mammal-collections", "note": ""},
+    {"claim": "Stem: more than three million fossils", "result": "ok", "source": "https://www.mentalfloss.com/article/501974/10-fascinating-facts-about-la-brea-tar-pits", "note": "The museum's figure is 'more than 3.5 million' (from a 1992 census, and still growing). 'More than three million' holds if the count rises."},
+    {"claim": "Context: more than 4,000 dire wolves; Smilodon next with more than 2,000; bison and mammoths far fewer", "result": "ok", "source": "https://en.wikipedia.org/wiki/Paleobiota_of_the_La_Brea_Tar_Pits", "note": ""}
+   ]},
+  "a5e7ec3933": {"verdict": "ok",
+   "checks": [
+    {"claim": "Stem: about 90 percent of La Brea's mammal fossils are carnivores, though herbivores outnumber carnivores in living ecosystems", "result": "ok", "source": "https://ucmp.berkeley.edu/quaternary/labrea.php", "note": ""},
+    {"claim": "Key: a trapped plant-eater drew predators and scavengers, which were trapped too", "result": "ok", "source": "https://ucmp.berkeley.edu/quaternary/labrea.php", "note": "UCMP: scavengers 'drawn to feed on trapped animals' were caught too; the Hooper Museum (Carleton) says a trapped animal enticed a pack of saber-tooths. This is the standard explanation."},
+    {"claim": "Second source on the predator trap", "result": "ok", "source": "https://hoopermuseum.earthsci.carleton.ca/sabretooth/DEATH.HTM", "note": ""},
+    {"claim": "Wrong: Ice Age hunters drove them in; slept in its warmth; paws sank where hooves did not (no source gives any of these)", "result": "ok", "source": "https://ucmp.berkeley.edu/quaternary/labrea.php", "note": ""},
+    {"claim": "Context: one trapped plant-eater could catch several meat-eaters, sometimes many at once", "result": "ok", "source": "https://ucmp.berkeley.edu/quaternary/labrea.php", "note": ""}
+   ]},
+  "7cc7f6aaa4": {"verdict": "ok",
+   "checks": [
+    {"claim": "Stem: Lyuba was about a month old (30 to 35 days) and died about 42,000 years ago in Siberia", "result": "ok", "source": "https://grokipedia.com/page/Lyuba_(mammoth)", "note": ""},
+    {"claim": "Stem: her stomach held her mother's milk; her gut held dung from a grown mammoth, most likely her mother", "result": "ok", "source": "https://dare.uva.nl/id/37bc3216-a173-4a49-a795-fa64212cd082", "note": "Van Geel et al. 2011: the plant remains came from a mature mammoth, 'most likely Lyuba's mother'. Wikipedia: milk in her stomach, dung in her intestine."},
+    {"claim": "Key: scientists think the dung gave her the gut microbes needed to digest plants", "result": "ok", "source": "https://en.wikipedia.org/wiki/Lyuba_(mammoth)", "note": "Wikipedia: eaten 'to promote the development of the intestinal microbial assemblage'; Grokipedia and the Australian Museum say the same."},
+    {"claim": "Context: elephant calves eat adults' dung too, for the same reason", "result": "ok", "source": "https://australian.museum/learn/news/blog/the-story-of-baby-lyuba/", "note": "National Geographic and others agree that calves eat their mother's dung, but National Geographic calls it rare in African calves. 'Too' is still true."},
+    {"claim": "Wrong: medicine against worms, a smell to hide from wolves, food when milk runs low (none is what scientists propose for Lyuba)", "result": "ok", "source": "https://grokipedia.com/page/Lyuba_(mammoth)", "note": ""},
+    {"claim": "Context: she died bogged down in deep mud by a river; a reindeer herder found her in 2007", "result": "ok", "source": "https://en.wikipedia.org/wiki/Lyuba_(mammoth)", "note": "She suffocated on mud while bogged down, probably in a riverbed. Yuri Khudi, a Nenets herder, found her in May 2007 by the Yuribey River."}
+   ]},
+  "d17505bc9e": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the cave bear ate mostly plants (from tooth shape and wear and bone isotopes)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cave_bear", "note": "Wikipedia: tooth shape and bone isotopes 'point to a largely vegetarian diet'. Grokipedia: mostly herbivorous."},
+    {"claim": "Wrong: mostly meat, mostly fish, mostly insects", "result": "ok", "source": "https://grokipedia.com/page/Cave_bear", "note": ""},
+    {"claim": "Stem: as big as the largest bears alive today", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cave_bear", "note": "'comparable in size to, or larger than, the largest modern-day bears'."},
+    {"claim": "Context: it ate almost nothing but plants, far more so than the brown bear, its close cousin", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cave_bear", "note": "Wikipedia: 'Unlike brown bears, cave bears are thought to have been almost entirely or exclusively herbivorous'. But the bears of Romania's Pestera cu Oase have bone isotopes that point to omnivory. The key's 'mostly' is right. 'Ate almost nothing but plants' holds for most populations; 'mostly plants' would match the key and cover the exception."},
+    {"claim": "Context: named for the caves where it hibernated; many died there in their winter sleep", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cave_bear", "note": "'Death during hibernation was a common end for cave bears'."}
+   ]},
+  "233f2f0243": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the giant beaver lived mainly on submerged water plants (stable isotopes of bone collagen)", "result": "ok", "source": "https://news.westernu.ca/2019/05/a-giant-beaver-tale-of-extinction/", "note": "Plint, Longstaffe and Zazula, Scientific Reports 2019: a diet of 'predominantly submerged aquatic macrophytes'."},
+    {"claim": "Second source on the diet, and that it ate no wood", "result": "ok", "source": "https://grokipedia.com/page/Castoroides", "note": ""},
+    {"claim": "Wrong: bark from felled trees (no evidence it cut or ate trees, per Plint); fish; shore grass (isotopes point to submerged plants)", "result": "ok", "source": "https://news.westernu.ca/2019/05/a-giant-beaver-tale-of-extinction/", "note": ""},
+    {"claim": "Stem: about as big as a bear, some 100 kg, several times a beaver today", "result": "ok", "source": "https://grokipedia.com/page/Castoroides", "note": "Grokipedia: 'comparable in size to a modern black bear', 90 to 125 kg (60 to 125 kg elsewhere); a living North American beaver weighs 20 to 30 kg. Western News: 'as much as 100 kilograms'."},
+    {"claim": "Context: its front teeth lacked the chisel edge a beaver uses to fell trees; its food tied it to wetlands", "result": "ok", "source": "https://grokipedia.com/page/Castoroides", "note": "Plint et al. say its incisors lacked 'a thin, chisel-like edge'."}
+   ]},
+  "8b6ef55de4": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the two causes argued over most are a warming climate and human hunters", "result": "ok", "source": "https://grokipedia.com/page/Late_Pleistocene_extinctions", "note": "A review of 360 studies split roughly evenly: human 23%, climate 23%, mixed 20%. The question keys only that both are argued, which is neutral as the framing requires."},
+    {"claim": "Wrong: asteroid strike and volcanoes", "result": "ok", "source": "https://grokipedia.com/page/Late_Pleistocene_extinctions", "note": "A Younger Dryas impact is a real minority idea ('controversial and largely unsupported'), and no source names volcanoes. The stem's 'most' keeps this choice wrong."},
+    {"claim": "Wrong: a deep freeze and spreading ice sheets", "result": "ok", "source": "https://grokipedia.com/page/Late_Pleistocene_extinctions", "note": "The ice sheets were retreating (deglaciation, rapid warming). The climate side does include the Younger Dryas cold snap, but not spreading ice, so the choice is still wrong."},
+    {"claim": "Wrong: rising seas and great river floods (not a main explanation)", "result": "ok", "source": "https://grokipedia.com/page/Late_Pleistocene_extinctions", "note": ""},
+    {"claim": "Stem: both died out between about 13,000 and 10,000 years ago (dire wolf about 13,000; mastodon about 10,500)", "result": "ok", "source": "https://grokipedia.com/page/Dire_wolf", "note": "Grokipedia Mastodon: no verified M. americanum remains younger than about 10,500 years."},
+    {"claim": "Stem: dire wolves hunted bison and horses; mastodons browsed forests", "result": "ok", "source": "https://grokipedia.com/page/Dire_wolf", "note": ""},
+    {"claim": "Context: Paul Martin argued for overkill in 1967; others point to fast warming; many think both played a part", "result": "ok", "source": "https://grokipedia.com/page/Late_Pleistocene_extinctions", "note": "Grokipedia: Martin's 'New World overkill' hypothesis, 1967. Every view is attributed and no verdict is keyed."}
+   ]}
+ },
+ "unit_notes": "All ten keys and every wrong choice hold up. The notes suggest five optional softenings, none of them errors: 'blunt' cones (sources split pointed vs rounded); the Sumatran rhino as 'the only' rhino with a coat (sources say 'hairiest'); Glyptodon's 'hundreds' of plates (Wikipedia gives 1,800, uncited); 'almost nothing but plants' for the cave bear (the Pestera cu Oase bears were omnivorous); and DNA 'from the bone' (it was a piece of shell). The changing numbers (La Brea fossils more than 3.5 million, dire wolves more than 4,000) are stated as floors and survive growth. The open question (8b6ef55de4) is neutral and attributed. No question keys a fact owned by T1 fossils-and-lost-animals or the science bank."}

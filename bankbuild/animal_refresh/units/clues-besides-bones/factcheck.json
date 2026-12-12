@@ -1,0 +1,364 @@
+{
+ "unit": "clues-besides-bones",
+ "questions": {
+  "a48a575539": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Paluxy River sauropod tracks were the first clear (distinct) sauropod trackways found; sauropods were known before only from bones",
+     "result": "ok",
+     "source": "https://tpwd.texas.gov/state-parks/dinosaur-valley/nature",
+     "note": "TPWD: 'the first distinct sauropod tracks ever found'; Wikipedia (Roland T. Bird): 'the first scientifically documented sauropod tracks'."
+    },
+    {
+     "claim": "Pressed into mud about 113 million years ago, at the edge of an ancient sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dinosaur_Valley_State_Park",
+     "note": "Grokipedia and TPWD: about 113 million years ago, at the edge of an advancing and retreating sea."
+    },
+    {
+     "claim": "Biggest footprints about a metre long",
+     "result": "ok",
+     "source": "https://tpwd.texas.gov/state-parks/dinosaur-valley/nature",
+     "note": "TPWD: hind prints 'over a yard long'; Grokipedia: prints up to 1 m long; BEG: rear prints as much as 3 ft across."
+    },
+    {
+     "claim": "Key: on all four legs, bearing their own weight",
+     "result": "ok",
+     "source": "https://tpwd.texas.gov/state-parks/dinosaur-valley/nature",
+     "note": "TPWD: scientists could see sauropods 'walked on all four legs, rather than relying on water to support their weight'."
+    },
+    {
+     "claim": "Wrong: floating in lakes, held up by the water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dinosaur_Valley_State_Park",
+     "note": "The older view the trackways overturned (walked on land rather than strictly aquatic). Truly wrong for the Paluxy trackways."
+    },
+    {
+     "claim": "Wrong: on their two back legs, like T. rex",
+     "result": "ok",
+     "source": "https://tpwd.texas.gov/state-parks/dinosaur-valley/nature",
+     "note": "The trackways hold front (horseshoe-shaped) and hind prints: four-legged."
+    },
+    {
+     "claim": "Wrong: legs sprawled out like a lizard's",
+     "result": "ok",
+     "source": "https://www.beg.utexas.edu/node/4373",
+     "note": "BEG: the width of trackways shows dinosaurs' legs were underneath their bodies; they stood upright like elephants."
+    },
+    {
+     "claim": "Context: huge back feet, smaller horseshoe-shaped front feet; not wallowing in lakes as many scientists had pictured; legs under the body like an elephant's",
+     "result": "ok",
+     "source": "https://www.beg.utexas.edu/node/4373",
+     "note": "TPWD: 'smaller, clawless horseshoe-shaped front footprints'; BEG: front prints 'somewhat U shaped', dinosaurs 'stood upright like elephants of today'."
+    }
+   ]
+  },
+  "4b5ddab449": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Site in La Rioja, Spain (La Virgen del Campo, Cameros Basin), in sandstone about 125 million years old",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2007/05/070524091023.htm",
+     "note": "GSA release: La Virgen del Campo, Cameros Basin, preserved in sandstone, early Cretaceous 125 million years ago; paper title: 'Cameros Basin (La Rioja, Spain)' (Ezquerra et al. 2007, Geology 35: 507-510)."
+    },
+    {
+     "claim": "Pairs of long scratches, some S-shaped, made by claw tips, pair after pair for 15 metres, instead of whole three-toed prints",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2007/05/070524091023.htm",
+     "note": "15 m trackway, 12 consecutive S-shaped prints in six asymmetrical pairs, each of 2-3 scratch marks about 50 cm long. 'Pairs of long scratches' is a fair child-level simplification."
+    },
+    {
+     "claim": "Key: swimming, barely touching the bottom",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2007/05/070524091023.htm",
+     "note": "'The first long and continuous record of swimming by a non-avian theropod dinosaur'; the abstract says it persuasively shows some theropods swam. A 2024 Spanish Journal of Palaeontology paper still counts the site among Spain's swim-trace sites."
+    },
+    {
+     "claim": "Wrong: sprinting, only its toe tips touching",
+     "result": "ok",
+     "source": "https://www.beg.utexas.edu/node/4373",
+     "note": "A running theropod still leaves three-toed prints; the scratches, their S-shape and the ripple marks were read as swimming."
+    },
+    {
+     "claim": "Wrong: sliding down a muddy bank; raking the mud for food",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2007/05/070524091023.htm",
+     "note": "Neither is the published reading; a regular alternating left-right series over 15 m is travel, not sliding or raking."
+    },
+    {
+     "claim": "Context: water about 3 metres deep; alternating kicks of the hind legs like a water bird; ripple marks show it swam against a current",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2007/05/070524091023.htm",
+     "note": "About 3.2 m of water; alternating movements of the two hind limbs, like aquatic birds; ripple marks show it swam against a current."
+    }
+   ]
+  },
+  "896524655a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A nest of Maiasaura dug up in Montana in the late 1970s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maiasaura",
+     "note": "Found 1978 near Choteau (Brandvold's find), excavated by Horner and Makela, named 1979."
+    },
+    {
+     "claim": "Fifteen young, each about a metre long",
+     "result": "ok",
+     "source": "https://www.nature.com/articles/282296a0",
+     "note": "Horner and Makela 1979 abstract: 'fifteen 1-m long hadrosaurian skeletons found together in a nest-like structure' (the Hooper Museum gives 11 inside the nest and 4 just outside; the stem follows the original paper, acceptable)."
+    },
+    {
+     "claim": "Far bigger than babies just out of their eggs (context: two or three times as long as a hatchling)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maiasaura",
+     "note": "Hatchlings about 0.4 m (Grokipedia; Wikipedia 41 cm): 1 m is about 2.5 times that. HMNS: 'too large and too well developed to be hatchlings'."
+    },
+    {
+     "claim": "Key: they stayed put after hatching and were fed (what the find suggested to the fossil hunters)",
+     "result": "ok",
+     "source": "https://blog.hmns.org/2021/08/hmns-asks-were-dinosaurs-good-moms/",
+     "note": "HMNS: adults likely brought food to the young in the nest; Wikipedia: Maiasaura 'fed its young while they were in the nest'. The stem asks what it suggested to the finders, so the key holds."
+    },
+    {
+     "claim": "Wrong choices: grew for months in the egg; grown-ups of a small kind; eggs as big as beach balls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maiasaura",
+     "note": "Adults about 9 m, so 1 m animals are young; eggs about 15 cm, like an ostrich's. All truly wrong."
+    },
+    {
+     "claim": "Context: 'yet they had never left the nest'",
+     "result": "error",
+     "source": "https://blog.hmns.org/2021/08/hmns-asks-were-dinosaurs-good-moms/",
+     "note": "Stated as fact, but sources give it as an inference: HMNS 'It appeared that they had never left the nest'; the Hooper Museum (https://hoopermuseum.carleton.ca/maiasaur/mother_page_4.htm) says 4 of the 15 lay just outside the nest and the young 'were probably ready to leave it'. Fix: 'yet they seemed to have stayed in the nest, so the fossil hunters concluded...'."
+    },
+    {
+     "claim": "Context: named Maiasaura, 'good mother lizard'; eggs about 15 cm long; some scientists still debate how much care the parents gave",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/were-dinosaurs-good-parents.html",
+     "note": "NHM: parents 'may have extensively provided food and protection... although this idea is still debated'. Grokipedia: eggs about 15 cm. Name: Greek maia 'good mother' + saura 'lizard'."
+    }
+   ]
+  },
+  "07953f91cd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A coprolite 44 cm long, bigger than a loaf of bread, from a hillside in Saskatchewan, Canada",
+     "result": "ok",
+     "source": "https://www.math.ucdavis.edu/~saito/data/science-news/original%20CD/software/SNData/10920",
+     "note": "Science News 1998: '44 centimeters long', 'bigger than a loaf of bread', 'discovered on an eroding hillside in the badlands of Saskatchewan'. Paper: Chamberry Coulee, Frenchman River Valley (Chin et al. 1998, Nature 393: 680-682)."
+    },
+    {
+     "claim": "Its size, age and place point to Tyrannosaurus rex",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/king-sized-theropod-coprolite",
+     "note": "Abstract: 'great size and temporal and geographic context indicate that it was produced by a tyrannosaur, most likely Tyrannosaurus rex'. The stem's 'point to' keeps the hedge."
+    },
+    {
+     "claim": "Scientists cut thin slices to study under a microscope",
+     "result": "ok",
+     "source": "https://zenodo.org/record/3943146",
+     "note": "The paper includes a thin-section photomicrograph showing bone clasts in a microcrystalline matrix (seen via search summary of the paper)."
+    },
+    {
+     "claim": "Key: shattered bits of bone",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/king-sized-theropod-coprolite",
+     "note": "'a high proportion (30-50%) of bone fragments'; Science News: 'filled with broken bits of bone'."
+    },
+    {
+     "claim": "Wrong: whole unbroken bones; fish scales and spines; chewed leaves and twigs",
+     "result": "ok",
+     "source": "https://www.math.ucdavis.edu/~saito/data/science-news/original%20CD/software/SNData/10920",
+     "note": "The bone is fragmented (crushed before swallowing); the inclusions are dinosaur bone, not fish or plants."
+    },
+    {
+     "claim": "Context: between a third and a half is broken bone from a young plant-eating dinosaur; T. rex crunched bone and swallowed the pieces; coprolites show what an animal ate",
+     "result": "ok",
+     "source": "https://www.math.ucdavis.edu/~saito/data/science-news/original%20CD/software/SNData/10920",
+     "note": "30-50% bone (a third is 33%, so 'about a third to a half' would be exact, but the rounding is fair at grade level); bone from 'a juvenile ornithischian dinosaur'; tyrannosaurs 'repeatedly crushed mouthfuls of food before swallowing'. Grokipedia (Coprolite): a trace fossil that records diet."
+    }
+   ]
+  },
+  "586cc507c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two fused tail vertebrae of a duck-billed dinosaur with the broken tip of a T. rex tooth embedded between them",
+     "result": "ok",
+     "source": "https://phys.org/news/2013-07-broken-tooth-dino-tail-rex.html",
+     "note": "'T. rex tooth crown embedded between hadrosaur vertebrae', 'poking out of two fused vertebrae' (DePalma et al. 2013, PNAS; Hell Creek Formation); crown 3.75 cm."
+    },
+    {
+     "claim": "Around the tooth a rough, swollen lump of bone",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/time-to-slay-the-t-rex-scavenger-debate",
+     "note": "'a rounded, ugly mass of pathological bone fusing two vertebrae'."
+    },
+    {
+     "claim": "Key: the duckbill got away and healed",
+     "result": "ok",
+     "source": "https://phys.org/news/2013-07-broken-tooth-dino-tail-rex.html",
+     "note": "'The hadrosaur's bone regrew over the injury, signifying that the creature escaped and healed'."
+    },
+    {
+     "claim": "Wrong: dead when bitten; poison swelled the bone; squashed as it became rock",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/time-to-slay-the-t-rex-scavenger-debate",
+     "note": "Healing is 'a sure sign of survival'; the lump is new (pathological) bone, not crushing; T. rex was not venomous."
+    },
+    {
+     "claim": "Context: bone heals only in a living animal; T. rex bit a living duckbill that tore free; like most big hunters it almost certainly scavenged too",
+     "result": "ok",
+     "source": "https://phys.org/news/2013-07-broken-tooth-dino-tail-rex.html",
+     "note": "DePalma: 'a T. rex engaged a living hadrosaur'; the study: 'Like most modern large predators, it almost certainly did also scavenge carcasses'."
+    },
+    {
+     "claim": "Context: one Triceratops hip bone bears 58 T. rex bite marks",
+     "result": "ok",
+     "source": "https://newsarchive.berkeley.edu/news/berkeleyan/1996/0911/chomp.html",
+     "note": "A 4.5-foot Triceratops pelvis from the Hell Creek Formation, Montana, with '58 definite bite marks and 22 probable' (Erickson and Olson 1996)."
+    }
+   ]
+  },
+  "1ec2061019": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Oryctodromeus, a small dinosaur of Montana, about 95 million years ago",
+     "result": "ok",
+     "source": "https://news.emory.edu/emory-report-archive/erarchive/2007/March/March%2026/SandRdinosaur.htm",
+     "note": "Emory: '95-million-year-old'; Wikipedia gives the Blackleaf Formation, about 105-96 million years ago. 'About 95' holds."
+    },
+    {
+     "claim": "The adult about 2 m long nose to tail, with two young",
+     "result": "ok",
+     "source": "https://news.emory.edu/emory-report-archive/erarchive/2007/March/March%2026/SandRdinosaur.htm",
+     "note": "Adult 2.1 m long including a 1.25 m tail; two juveniles about 55-65 percent of its size."
+    },
+    {
+     "claim": "At the end of a winding tunnel about 2 m long, later filled with sand that turned to rock",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oryctodromeus",
+     "note": "Burrow about 2 m long, 70 cm wide, with two turns; 'filled with sand', now sandstone standing out against mudstone; bones in the expanded end chamber."
+    },
+    {
+     "claim": "Key: it dug its own den to raise a family in",
+     "result": "ok",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/17374596/",
+     "note": "Varricchio, Martin and Katsura 2007, 'First trace and body fossil evidence of a burrowing, denning dinosaur'; Martin: some dinosaurs 'not only dug burrows but also cared extensively for their young'."
+    },
+    {
+     "claim": "Wrong: moved into other animals' dens; dragged into a hunter's den; dug to catch small animals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oryctodromeus",
+     "note": "The burrow closely fits the adult and its skeleton shows digging adaptations, so the authors conclude it dug the burrow itself; it was a plant-eater. (The stem gives none of the fit evidence, so the first wrong choice is ruled out only by the scientists' reading; a judge may want 'that fitted its body' added to the stem.)"
+    },
+    {
+     "claim": "Context: tunnel fits the adult; snout, shoulders and hips built for digging; first dinosaur found in its own burrow; best evidence of parental care; the three probably drowned in a flood",
+     "result": "ok",
+     "source": "https://news.emory.edu/emory-report-archive/erarchive/2007/March/March%2026/SandRdinosaur.htm",
+     "note": "Emory: shovel-like snout, robust hip; Wikipedia: robust shoulder blade and upper arm; 'the world's first fossil evidence of burrowing behavior in dinosaurs'; researchers hypothesize 'water breached a nearby riverbank and flooded their den'. 'Probably' keeps the hypothesis hedged."
+    }
+   ]
+  },
+  "3a6674cad5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Psittacosaurus, a plant-eating dinosaur of Asia, 'up to 2 metres long'",
+     "result": "error",
+     "source": "https://app.pan.pl/archive/published/app66/app008192020.html",
+     "note": "Plant-eater of Early Cretaceous Asia: ok. But 'up to 2 metres' is too low as a maximum: Acta Palaeontologica Polonica (2020) and Wikipedia give P. sibiricus up to about 2.5 m (P. mongoliensis reaches about 2 m; Grokipedia gives 1-2 m). Fix: 'about 2 metres long' (or 'up to about 2.5 metres')."
+    },
+    {
+     "claim": "Many of its skeletons hold a heap of small smooth pebbles, sometimes more than fifty, inside the ribs where its stomach lay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Psittacosaurus",
+     "note": "Wikipedia: gastroliths 'sometimes numbering more than fifty' are found in the abdominal cavities; a Mongolian specimen has about 40 inside the rib cage midway between shoulder and pelvis; Grokipedia: 'over 50 small, rounded gastroliths' in several specimens; a 2026 study found them in 13 hatchlings. Wikipedia says 'occasionally found', so 'Some of its skeletons' would be safer than 'Many'."
+    },
+    {
+     "claim": "Key: ground up the tough food it swallowed",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/1121542",
+     "note": "Wikipedia: 'stones swallowed to wear down food as it passed through the digestive system'; the 2026 hatchling study 'provides new evidence in support of the hypothesis that Psittacosaurus used gastroliths to assist in digestion'; Sereno et al. 2009 tie its many stones to a hard diet of nuts or seeds."
+    },
+    {
+     "claim": "Wrong: weighed it down so it could wade rivers",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Psittacosaurus",
+     "note": "Partly defensible: Ford and Martin (2010) proposed Psittacosaurus was semi-aquatic and read its gastroliths 'as ballast' (Wikipedia gives no rebuttal). A minority view, but a published one, and the context itself says crocodiles use stones as ballast. Fix: replace with a choice no source supports, e.g. 'Rattled inside it to warn off hunters' or 'Kept its teeth sharp from inside'."
+    },
+    {
+     "claim": "Wrong: swallowed by accident as it fed; settled its stomach when it was ill",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/1121542",
+     "note": "Clusters of 40 to 50+ stones, found from hatchlings to adults, are read as deliberate swallowing for digestion; no source gives a medicinal use."
+    },
+    {
+     "claim": "Context: 'could slice plants with its teeth but had no teeth for chewing'",
+     "result": "error",
+     "source": "https://news.uchicago.edu/story/sands-gobi-desert-yield-new-species-nut-cracking-dinosaur",
+     "note": "Wikipedia says it lacked teeth 'suitable for grinding or chewing', but Sereno, Zhao and Tan 2009 (Proc. R. Soc. B) describe a new 'inclined-angle' chewing style in psittacosaurs, with tooth-to-tooth sliding wear. 'No teeth for chewing' is contradicted by the describers of P. gobiensis. Fix: 'Its teeth could slice plants but not grind them fine, so the swallowed stones did the grinding...'."
+    },
+    {
+     "claim": "Context: most likely in a muscular gizzard, as grit does in a chicken's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastrolith",
+     "note": "Wikipedia: stones 'may have been stored in a gizzard, as in modern birds'; Grokipedia: chicken grit enhances grinding in the gizzard."
+    },
+    {
+     "claim": "Context: crocodiles swallow stones mainly to help them stay under water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastrolith",
+     "note": "Grokipedia: crocodilian stones serve as 'gastric ballast that enhances submergence'; alligator tests showed longer dives and no significant gain in digestion. Wikipedia: ballast 'as crocodiles do'."
+    }
+   ]
+  },
+  "7e7ecbd642": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Borealopelta, an armoured plant-eater about as heavy as a small car",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Borealopelta",
+     "note": "5.5 m long, about 1.3 tonnes (National Geographic: nearly 3,000 lb); a small car is about 1-1.3 tonnes."
+    },
+    {
+     "claim": "Found in a mine in Alberta, Canada, with its skin and armour in place",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Borealopelta",
+     "note": "Suncor Millennium Mine, an oil-sands mine north of Fort McMurray, 21 March 2011; armour in life position with keratin sheaths and skin impressions."
+    },
+    {
+     "claim": "Stem: 'Traces of pigment show it was reddish-brown, darker on its back than on its belly'",
+     "result": "error",
+     "source": "https://www.nationalgeographic.com/science/article/nodosaur-dinosaur-fossil-study-borealopelta-coloration-science",
+     "note": "Stated as settled, but the reading is disputed: Alison Moyer said the pigment work 'is kind of flooded with issues', noted the preserved skin does not reach the underbelly, and Mary Schweitzer wrote 'The data do not support their conclusions'; Wikipedia: it 'might have had a reddish-brown coloration'. The context's hedge does not undo the stem's 'show'. Fix: 'Traces of pigment suggest it was reddish-brown, darker on its back than on its belly.'"
+    },
+    {
+     "claim": "Key: hiding it from hunting dinosaurs (what the scientists who studied it think)",
+     "result": "ok",
+     "source": "https://www.pubmed.gov/28781051/",
+     "note": "Brown et al. 2017 (Current Biology 27: 2514-2521): countershading, a camouflage pattern, implies predation pressure from large, visually oriented theropods despite the armour. The stem attributes the view to the describers."
+    },
+    {
+     "claim": "Wrong: showing off to a mate; warning enemies about its spikes; soaking up sunshine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Borealopelta",
+     "note": "The describers read the colouring as countershading camouflage and the back armour as mainly defensive, not display (Wikipedia notes the shoulder spikes may also have served display, but the question asks about the colouring). None of the three is the describers' reading."
+    },
+    {
+     "claim": "Context: countershading makes an animal harder to see; the describers argue it was hunted by sight-hunting meat-eaters; the pigment evidence is chemical and some say not yet certain",
+     "result": "ok",
+     "source": "https://www.snexplores.org/?p=3329",
+     "note": "Countershading 'helps animals blend in'; Lindgren: such molecules 'also can come from a number of other sources'. The context's hedge is accurate (it could add that the belly skin was not preserved)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Verdicts: 5 ok, 3 error (minor, each with a wording fix). Q 896524655a states the Maiasaura young 'had never left the nest' as fact (sources: 'it appeared'; 4 of 15 lay just outside). Q 3a6674cad5: 'up to 2 metres' is below the genus maximum (about 2.5 m), 'no teeth for chewing' is contradicted by Sereno et al. 2009, and the wading-ballast wrong choice echoes Ford and Martin's 2010 ballast hypothesis. Q 7e7ecbd642: the stem's 'pigment shows' overstates a disputed reading; use 'suggests'. Judge notes: Q 1ec2061019's stem gives none of the fit or digging evidence that rules out 'moved into dens that other animals dug'; Q 07953f91cd's 'between a third and a half' rounds 30-50 percent. No fact here is on the science bank's off-limits list."
+}

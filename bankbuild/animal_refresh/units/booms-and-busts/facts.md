@@ -111,3 +111,13 @@ M9. Count the thickest part of a flock, or the part nearest you, and multiply. S
 - Animals-in-trouble keys the passenger pigeon's extinction: not used as a choice.
 - Cooking T4 keys Simpson and Raubenheimer's locust protein target; this unit keys the Mormon cricket's forced march (a different animal and finding).
 - Not keyed and why: the house mouse plague (a second rain-set boom beside the locust; F9 kept as background) and moon jellyfish blooms (their cause runs through the polyp stage, T5's ground, or through debated human causes).
+
+## Added in the revision (2026-12-11)
+
+F31. Natural enemies do not hold back a locust boom: the FAO says "Thus far, control by natural predators and parasites is limited" because "locusts can quickly migrate away from most natural enemies", and "People and birds often eat locusts but usually not enough to significantly reduce population levels over large areas". When conditions turn unfavourable for breeding, "numbers decrease either by natural mortality or through migration". Source: https://www.fao.org/locust-watch/resources/frequently-asked-questions-(faqs)-about-locusts/en
+
+F32. Midcontinent snow geese "averaged about 2 million" in the 1970s, with yearly estimates "ranging from 11 to 18 million" in the 2000s; numbers held near 17.5 million to about 2017, then fell to "a little less than 5 million" in 2022. Feeding on farm leftovers (waste grain) is "the main reason" for the growth. Snow geese "grub" more than other geese and pull up whole plants rather than just grazing. Source: https://mdc.mo.gov/magazines/missouri-conservationist/2024-11/blizzard-geese
+
+F33. The zebra finch of Australia lives on grass seeds ("over 98% of its natural diet in the wild"); its flocks reach "up to 100 individuals" outside the breeding season (colonies "from 20 to over 200"); it nests in loose colonies in low shrubs, grass tussocks and tree hollows. It is not described as a crop pest. Source: https://grokipedia.com/page/Zebra_finch
+
+F34. The Java sparrow (also "rice bird"), endemic to Java and Bali, is "primarily granivorous" with rice a major food; it is "recognized as a pest in rice fields" in the Philippines and Hawaii; it forms "large flocks often exceeding 200 individuals" and nests "in tree cavities, buildings, or shrubs" (no colonial nesting described). Not a bird of flocks or colonies of millions. Source: https://grokipedia.com/page/Java_sparrow

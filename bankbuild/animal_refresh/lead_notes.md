@@ -86,3 +86,7 @@ any older not_here line in units.json.
   lichens (about 70%), not almost entirely. Grokipedia still gives the old
   sea star and octopus claims: check a second source.
 - winter-ways (T1) keys no hibernator by name as an answer: the little brown bat's cave, the chipmunk's waking to eat and the bear cubs born in the den are keyed; the groundhog sleeps on its fat only in a stem. rhythms-of-day-and-year's not_here was corrected on 2026-12-11 so T3 may key the groundhog (woodchuck).
+- animal-builders (T2) keys where a honeybee worker's wax comes from (glands under her abdomen) in place of the six-sided cell, which the judge ruled too easy for grade 6. insect-societies' not_here was updated on 2026-12-11 to match.
+- clues-besides-bones (T2) keys Borealopelta's colouring (darker back, paler belly) as hiding from hunting dinosaurs, and its context names countershading. T4 colour-as-shield-and-signal keys countershading in living animals, never Borealopelta (its not_here updated 2026-12-11).
+- booms-and-busts (T2): the judge wanted a question keyed on a bust (what ends a boom); the reviser kept the bust only in the locust context. Left as is: the pick can weigh it.
+- The history bank already keys Mary Anning's plesiosaur (its long neck) and Cuvier's charge that it was a fake; the overlap file missed them. fossil-hunters-and-their-mistakes (T2) asks no question about that plesiosaur; no later unit may either.
