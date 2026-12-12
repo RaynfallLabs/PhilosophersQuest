@@ -1,0 +1,390 @@
+{
+ "unit": "rhythms-of-day-and-year",
+ "questions": {
+  "0f7b04986b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the southern flying squirrel is the one of the four out at midnight (strictly nocturnal, emerges about 1-2 hours after sunset)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southern_flying_squirrel"
+    },
+    {
+     "claim": "Southern flying squirrel lives in oak-hickory deciduous woods of the eastern US and nests in tree cavities",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southern_flying_squirrel"
+    },
+    {
+     "claim": "Wrong: eastern gray squirrel is diurnal or crepuscular, not out at midnight; prefers oak-hickory forest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_gray_squirrel"
+    },
+    {
+     "claim": "Wrong: eastern chipmunk is strictly diurnal, inactive through the night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eastern_chipmunk"
+    },
+    {
+     "claim": "Wrong: woodchuck is strictly diurnal; it is the largest member of the squirrel family (Sciuridae), a marmot (a large ground squirrel)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Groundhog",
+     "note": "Minor: Grokipedia says groundhogs favour fields and forest edges and 'generally shun dense forests', so 'share the oak woods' is loose for the woodchuck; it does not change the answer."
+    },
+    {
+     "claim": "Context: 'unlike most of their family, flying squirrels are strictly nocturnal'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northern_flying_squirrel"
+    },
+    {
+     "claim": "Context: deer and rabbits are crepuscular",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crepuscular_animal"
+    }
+   ]
+  },
+  "0c61d354b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the tapetum lucidum reflects light that passed the photoreceptors back through the retina, a second chance to catch it in dim light",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tapetum_lucidum"
+    },
+    {
+     "claim": "The layer lies just behind the retina; cats have one; its reflection is the eyeshine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tapetum_lucidum"
+    },
+    {
+     "claim": "Humans lack it (haplorhine primates: monkeys, apes, humans)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tapetum_lucidum",
+     "note": "Wikipedia notes the night monkey Aotus is sometimes described as having a collagen tapetum without reflective crystals; 'monkeys and apes have no such layer' holds at this grade."
+    },
+    {
+     "claim": "Wrong: it glows / makes light of its own (it only reflects)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tapetum_lucidum"
+    },
+    {
+     "claim": "Wrong: shields the eye from sun glare (it increases light reaching photoreceptors; absent in diurnal species)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tapetum_lucidum"
+    },
+    {
+     "claim": "Wrong: lets the cat see colours clearly in the dark (it slightly blurs the image and does not materially change spectral sensitivity)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tapetum_lucidum"
+    },
+    {
+     "claim": "Context: Latin 'bright tapestry'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tapetum_lucidum"
+    }
+   ]
+  },
+  "e6bbde2c69": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "DeCoursey kept flying squirrels (Glaucomys volans) in constant darkness and recorded their activity rhythms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patricia_DeCoursey"
+    },
+    {
+     "claim": "Key: in constant darkness the flying squirrels' daily activity rhythm kept running (free-running) with a period close to 24 hours",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phase_response_curve ; https://halbergchronobiologycenter.umn.edu/removing-environmental-factors"
+    },
+    {
+     "claim": "Context: in a study of 50 flying squirrels kept separately in constant darkness, all but five had free-running periods between 23 and 24 hours (so onsets came a little earlier each day)",
+     "result": "ok",
+     "source": "https://halbergchronobiologycenter.umn.edu/removing-environmental-factors",
+     "note": "The source does not name the researcher; the context rightly calls it 'one study' and does not tie it to DeCoursey."
+    },
+    {
+     "claim": "Context: a light pulse at the right time resets the clock (DeCoursey's 1960 phase response curve, the first)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phase_response_curve"
+    },
+    {
+     "claim": "Wrong choices (random hours; awake almost all the time; asleep almost all the time) are each contradicted by a persisting near-24-hour rhythm",
+     "result": "ok",
+     "source": "https://halbergchronobiologycenter.umn.edu/removing-environmental-factors"
+    }
+   ]
+  },
+  "dfaf5d7d81": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: woodchuck in hibernation, heart about 5 beats a minute (Grokipedia 'as low as 5'; Wikipedia 4-10) and body cooled almost to freezing (as low as 2 C / 35 F)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Groundhog ; https://en.wikipedia.org/wiki/Groundhog"
+    },
+    {
+     "claim": "Stem: a black bear spends months in its den without eating or drinking",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-black-bear.htm"
+    },
+    {
+     "claim": "Key: the bear's body cools by only a few degrees (NPS: a 'relatively small' 12 F drop, 100 F to 88 F; Toien et al. 2011: 5-6 C, staying 30-36 C)",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-black-bear.htm ; https://www.nationalgeographic.com/animals/article/110217-bears-hibernation-warm-sleep-animals-science",
+     "note": "A 5-7 C drop is 'a few degrees' at grade level, and small beside the woodchuck's ~35 C drop."
+    },
+    {
+     "claim": "Wrong: cools almost to freezing / sinks below freezing (bear stays above about 30-31 C)",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-black-bear.htm"
+    },
+    {
+     "claim": "Wrong: stays as warm as in summer (it does fall, 5-7 C)",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/animals/article/110217-bears-hibernation-warm-sleep-animals-science"
+    },
+    {
+     "claim": "Context: about 38 C to about 31-33 C; heart about 45 bpm to 8; metabolism about 25% of normal",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-black-bear.htm"
+    },
+    {
+     "claim": "Context: bears are not considered 'deep' hibernators; hibernation seen as a spectrum",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/species-spotlight-black-bear.htm"
+    }
+   ]
+  },
+  "45a931d404": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Zervanos followed 32 free-ranging groundhogs over four hibernation seasons, radio telemetry of hourly body temperature, infrared motion-triggered cameras at burrows",
+     "result": "ok",
+     "source": "https://www.psu.edu/news/research/story/male-groundhogs-hibernate-less-visit-ladies"
+    },
+    {
+     "claim": "Stem: in Pennsylvania (Penn State Berks experimental farm)",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2006/Groundhogs"
+    },
+    {
+     "claim": "Stem: in February males left their burrows and each visited two or three females, staying the night (one stayed two days)",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2006/Groundhogs ; https://www.psu.edu/news/research/story/male-groundhogs-hibernate-less-visit-ladies"
+    },
+    {
+     "claim": "Key: each male went back to his own burrow and slept for another month (deep torpor again)",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2006/Groundhogs ; https://www.psu.edu/news/research/story/male-groundhogs-hibernate-less-visit-ladies"
+    },
+    {
+     "claim": "Wrong: stayed in the females' burrows until spring (all returned to their own burrows alone)",
+     "result": "ok",
+     "source": "https://www.psu.edu/news/research/story/male-groundhogs-hibernate-less-visit-ladies"
+    },
+    {
+     "claim": "Wrong: stayed awake on stored food (groundhogs store no food; they live on fat)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Groundhog"
+    },
+    {
+     "claim": "Wrong: stayed awake grazing on green shoots (they returned to torpor)",
+     "result": "ok",
+     "source": "https://www.psu.edu/news/research/story/male-groundhogs-hibernate-less-visit-ladies"
+    },
+    {
+     "claim": "Context: woodchucks leave hibernation for good in early March and mate then; February visits do not appear to involve mating (no young born in early March); Zervanos: males survey territory and bond with females",
+     "result": "ok",
+     "source": "https://www.psu.edu/news/research/story/male-groundhogs-hibernate-less-visit-ladies ; https://www.nwf.org/Magazines/National-Wildlife/2006/Groundhogs"
+    }
+   ]
+  },
+  "73b2dd9f48": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Eberts kept 16 male ruby-throated hummingbirds (15 adults, one juvenile) captive and measured daily changes in body, fat and lean mass",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/937945 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8719877/"
+    },
+    {
+     "claim": "Stem: in the breeding season a bird entered torpor only when its fat fell below about 5% of body mass",
+     "result": "ok",
+     "source": "https://utoronto.ca/news/hummingbirds-enter-overnight-hibernation-state-save-energy-long-trip-south-u-t-research ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8719877/",
+     "note": "The paper places this in mid-summer (the breeding period, data from June); 'Early in summer' is loose. 'In midsummer' is exact."
+    },
+    {
+     "claim": "Stem: 'By late summer the birds went torpid almost every night, even as they grew fat'",
+     "result": "error",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8719877/",
+     "note": "The paper (Eberts, Guglielmo and Welch 2021, eLife) reports torpor on 61.6% +/- 11.1% of bird-nights in the breeding period and 65.1% +/- 11.1% in the migration period (p = 0.946): 'similar frequencies'. What changed was the trigger, not the count: in late summer they entered torpor at high fat (mean about 33% at entry), not only below 5%. The press releases say 'more frequently', but no source supports 'almost every night'. Fix: 'By late summer the birds went torpid even on nights when they were already fat.'"
+    },
+    {
+     "claim": "Key: torpor in late summer helped them build fat for migration (fat gain positively correlated with the amount of torpor used)",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.7554/eLife.70062 ; https://elifesciences.org/digests/70062"
+    },
+    {
+     "claim": "Wrong choices (keep from growing too fat to fly; grow new feathers; rest muscles from courting) are not what the study found",
+     "result": "ok",
+     "source": "https://elifesciences.org/digests/70062"
+    },
+    {
+     "claim": "Context: torpor drops body temperature by 20 degrees or more and metabolism by up to 95%",
+     "result": "ok",
+     "source": "https://utoronto.ca/news/hummingbirds-enter-overnight-hibernation-state-save-energy-long-trip-south-u-t-research"
+    },
+    {
+     "claim": "Context: 'the more nights the birds spent in torpor, the more fat they gained'",
+     "result": "uncertain",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8719877/",
+     "note": "The paper measured torpor time (duration), not nights: 'birds that used torpor for longer on average achieved greater mass gains during the fattening period'; the abstract says 'the amount of torpor used'. Fix: 'the more time the birds spent in torpor, the more fat they gained'."
+    },
+    {
+     "claim": "Context: migration of thousands of kilometres (about 5,000 km) to Central American winter homes",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/937945"
+    }
+   ]
+  },
+  "7f22924e7b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Jaeger and two students found the bird on 29 December 1946 in a small crevice in a rock wall in the Chuckwalla Mountains of southeastern California (a desert canyon)",
+     "result": "ok",
+     "source": "https://www.lauraerickson.com/radio/program/10843/hibernation/ ; https://www.knau.org/earth-notes/2012-02-08/earth-notes-the-bird-that-sleeps-through-winter"
+    },
+    {
+     "claim": "Stem: feet and eyelids cold to the touch; no heartbeat or breathing detectable; alive",
+     "result": "ok",
+     "source": "https://www.lauraerickson.com/radio/program/10843/hibernation/"
+    },
+    {
+     "claim": "Stem: the same bird in the same crack winter after winter (KNAU: three winters in a row; Erickson: the banded bird 'for the next several winters')",
+     "result": "ok",
+     "source": "https://www.knau.org/earth-notes/2012-02-08/earth-notes-the-bird-that-sleeps-through-winter ; https://www.lauraerickson.com/radio/program/10843/hibernation/"
+    },
+    {
+     "claim": "Key: the common poorwill, a nightjar (Caprimulgidae) of dry western North America; Jaeger's bird in the Chuckwallas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_poorwill"
+    },
+    {
+     "claim": "Wrong: Anna's hummingbird goes torpid only overnight (bouts of about 4-10 hours)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anna's_hummingbird"
+    },
+    {
+     "claim": "Wrong: barn swallow - North American populations winter in Central and South America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Barn_swallow"
+    },
+    {
+     "claim": "Wrong: burrowing owl - not known to go torpid; the poorwill is the only bird known to stay torpid for weeks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_poorwill"
+    },
+    {
+     "claim": "Context: the only bird known to go into torpor for extended periods (weeks to months)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_poorwill ; https://grokipedia.com/page/Common_poorwill"
+    },
+    {
+     "claim": "Context: body temperature about 18 C (about 65 F) against a normal 41 C (106 F)",
+     "result": "ok",
+     "source": "https://www.lauraerickson.com/radio/program/10843/hibernation/"
+    },
+    {
+     "claim": "Context: 'Jaeger's bird slept about 88 days'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Common_poorwill ; https://www.lauraerickson.com/radio/program/10843/hibernation/",
+     "note": "Sources disagree: Laura Erickson's script gives about 88 days; Grokipedia gives 85 days for the 1947-48 season, and Jaeger's own 1949 Condor paper (OCR text, via search) gives about 85 days for that season; Earth.com says up to 86. Fix: 'slept about three months' (KNAU) or 'about 85 days'."
+    },
+    {
+     "claim": "Context: the Hopi call the poorwill 'the sleeping one' (holchko)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_poorwill"
+    }
+   ]
+  },
+  "1c6986adb9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: water-holding frog of dry inland Australia burrows into clay (up to about 1 m) and waits underground many months (9-10 in a usual year) or years (up to about five)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water-holding_frog ; https://www.open.edu/openlearn/mod/oucontent/view.php?id=18463&section=2.2"
+    },
+    {
+     "claim": "Stem: cocoon covers all of the body except the nostril openings",
+     "result": "ok",
+     "source": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=18463&section=2.2 ; http://museum.wa.gov.au/explore/articles/meet-frogs-live-desert/"
+    },
+    {
+     "claim": "Key: the cocoon is layers of its own outer skin (multiple single-cell-thick sheets of outer epidermal cells, one about every two days in Cyclorana, incl. C. platycephala)",
+     "result": "ok",
+     "source": "https://connectsci.au/zo/article/43/5/429/43183/Cocoon-Formation-and-Structure-in-the-Estivating",
+     "note": "Wikipedia says it 'secretes a water-tight mucus cocoon'; the peer-reviewed study (Withers 1995), the Open University and the WA Museum all give shed skin layers. The key is right; do not borrow Wikipedia's mucus wording."
+    },
+    {
+     "claim": "Wrong: silk from its mouth; wax from skin glands; dragged leaves - none is what the cocoon is made of",
+     "result": "ok",
+     "source": "https://connectsci.au/zo/article/43/5/429/43183/Cocoon-Formation-and-Structure-in-the-Estivating"
+    },
+    {
+     "claim": "Context: skin layers separate but are not cast off, building a tough cocoon that limits water loss to the dry soil",
+     "result": "ok",
+     "source": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=18463&section=2.2"
+    },
+    {
+     "claim": "Context: estivation is a dormancy in response to heat and drought",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water-holding_frog"
+    },
+    {
+     "claim": "Context: after rain it emerges, and may eat the cocoon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water-holding_frog ; https://www.uwa.edu.au/study/-/media/Faculties/Science/Docs/Worksheet-Waterholding-frog.pdf"
+    }
+   ]
+  },
+  "f13f534770": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: California grunion spawn on southern California beaches, spring and summer (about March to August), on nights just after the highest tides of each full or new moon",
+     "result": "ok",
+     "source": "https://wildlife.ca.gov/Fishing/Ocean/Grunion/Amazing"
+    },
+    {
+     "claim": "Stem: female drills tail-first into the wet sand and lays eggs 2-3 inches (5-8 cm) down; fish return to sea",
+     "result": "ok",
+     "source": "https://wildlife.ca.gov/Fishing/Ocean/Grunion/Amazing"
+    },
+    {
+     "claim": "Stem: eggs ready to hatch in about 10 days but stay in the sand",
+     "result": "ok",
+     "source": "https://wildlife.ca.gov/Fishing/Ocean/Grunion/Amazing ; https://en.wikipedia.org/wiki/California_grunion"
+    },
+    {
+     "claim": "Key: the next series of high (spring) tides frees and agitates them; agitation triggers hatching",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_grunion ; https://wildlife.ca.gov/Fishing/Ocean/Grunion/Amazing"
+    },
+    {
+     "claim": "Wrong: sun's heat; light of the next full moon (the moon acts through the tides); rain - none triggers hatching",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_grunion"
+    },
+    {
+     "claim": "Context: spawning after the tide starts to fall; next high tides about two weeks later wash the eggs free; young hatch in 2-3 minutes and are washed out to sea",
+     "result": "ok",
+     "source": "https://wildlife.ca.gov/Fishing/Ocean/Grunion/Amazing ; https://en.wikipedia.org/wiki/California_grunion"
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error: 73b2dd9f48's stem says the hummingbirds went torpid 'almost every night' by late summer, but Eberts et al. (2021) found torpor on about 62% of nights in the breeding period and 65% in the migration period, 'similar frequencies'; what changed was that they entered torpor even when fat. Its context should say 'the more time', not 'the more nights', in torpor. 7f22924e7b's '88 days' is uncertain (85 in Jaeger's 1949 paper and Grokipedia). Minor: 0f7b04986b's woodchuck favours fields and wood edges more than oak woods. Science-bank and cross-unit keys checked against lead_notes: no conflict found."
+}

@@ -1,0 +1,73 @@
+{
+ "kind": "final",
+ "unit": [],
+ "questions": {
+  "e393cca151": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(37<40)"
+   ],
+   "flag": []
+  },
+  "a36e11dc6c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 324 > 280"
+   ],
+   "flag": []
+  },
+  "f48f269d0b": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 330 > 280"
+   ],
+   "flag": []
+  },
+  "58fc7c9b85": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "c193c589cd": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(34<40)"
+   ],
+   "flag": []
+  },
+  "4b61838403": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "e1b57b13db": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "a4284411ce": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "f14dba4693": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 15.8% > 15%"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"giraffe\""
+   ]
+  }
+ },
+ "n_fail": 0
+}

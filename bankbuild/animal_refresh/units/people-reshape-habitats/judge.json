@@ -1,0 +1,107 @@
+{
+ "unit": "people-reshape-habitats",
+ "questions": {
+  "332b0b477f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the odd one out: three choices are 'In forest cleared / burned for X' and the key alone is 'In forest that was still standing'. The stem also builds an oil-palm expectation, so a test-wise kid reads it as a twist and picks the only choice unlike the rest.",
+     "fix": "Re-ask on what the team blamed in the standing forest, with parallel causes. Stem ends: '...more than 100,000 orangutans had disappeared, and most of them had lived in forest still standing, logged or untouched, rather than on cleared land. What did the team think removed most of the orangutans from that forest?' Key: 'People killing them or taking their babies'. Wrong: 'A sickness spread by mosquitoes', 'Clouded leopards hunting in logged forest', 'Floods from rivers dammed for farms' (fact-checker to confirm each is not a named driver)."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The key is a bare place-type label (where they lived). The memorable fact the question carries, what actually removed them (killing in conflicts over crops, poaching, babies taken for the pet trade), sits only in the context.",
+     "fix": "Key the cause, as in the rewrite above, attributing it to the team ('the team pointed to'), with the human side (farmers protecting their crops) kept in the context."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'in years when oil-palm plantations spread across the island' sets oil palm up as the suspect and then knocks it down: reveal-staging of an industry.",
+     "fix": "Drop the oil-palm clause from the stem; keep oil palm's yield and the farming families in the context as now."
+    }
+   ]
+  },
+  "80a5ec623d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Deducible: 'Milkweed' shares its root with the key's 'Weedkiller', and the stem's 'as it vanished from the crop fields' points at a farm practice, which a beetle, caterpillars or drought would not single out. A 7th grader who does not know the study picks the weedkiller.",
+     "fix": "Stem: 'Milkweed once grew in about half the corn and soybean fields of the US Midwest, and monarch butterflies laid many of their eggs on it there. John Pleasants and Karen Oberhauser estimated that the Midwest's milkweed fell by more than half between 1999 and 2010. What took most of it away?' Key: 'A spray the crops were bred to survive'. Wrong: 'Fields ploughed deeper every spring', 'A leaf-eating beetle from overseas', 'Dry summers that killed its roots'."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Milkweed once grew thickly among the corn and soybeans' overstates it: Hartzler's 1999 Iowa survey found low densities of milkweed in about half the fields (the unit's factcheck.json flags the same).",
+     "fix": "'Milkweed once grew in about half the corn and soybean fields of the US Midwest' (as in the rewrite above)."
+    }
+   ]
+  },
+  "4913f5c1f6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two dead choices: 'They find fewer fir needles to eat' (a 7th grader knows butterflies do not chew needles) and 'Their caterpillars run short of leaves' (no caterpillars in a winter cluster). With the stem's gaps 'above the clusters' pointing at shelter, only the key and 'move farther south' are live.",
+     "fix": "Replace the two with the misconceptions the fact sheet lists (adults feed or breed on the firs): 'They lose the fir sap they sip in winter' and 'They have fewer firs to lay their eggs on'."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'Logging has thinned parts of these forests' names no one and gives no human side, which the unit's framing note asks for where people did it.",
+     "fix": "Add one context clause: local people cut the firs for timber and firewood, some of it legally and some not (if sourced)."
+    }
+   ]
+  },
+  "ba9c2928a5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fde10b477e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "16fc653a9e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fd884235ed": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "37cf2e7ec9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It eats so much bait it is too heavy to take off' is a joke-like choice (and, if anything, a gorged albatross can struggle to take off, so it is half true either way). With baited hooks in the stem, only the key and 'dives deep and tangles' stay live.",
+     "fix": "Replace it with 'It is struck by the weights as they splash in' (truly wrong, a real-seeming risk)."
+    }
+   ]
+  },
+  "b26e5a7191": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Gill nets set for another, larger fish': larger than what? The nets are also set for shrimp, as the context says.",
+     "fix": "'Gill nets set for shrimp and other fish'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'found that the last few ... could recover if the nets stop' states a simulation's projection as a finding.",
+     "fix": "'...found that the last few are not doomed by inbreeding, and its simulations suggest they could recover if the nets stop'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine questions are worlds, as planned, and the map line's cases are covered: orangutans and oil palm, milkweed, the winter forest, fences and wildlife crossings, and bycatch of turtles and dolphins (plus the albatross and vaquita). Bycatch takes four of the nine and the pronghorn two; the scope's Florida panther road deaths, Banff bear crossings and salmon fish ladders are left as background, which is allowed, but a fish-ladder question (what the stair of pools lets a salmon do at a dam) would cover the dams the scope names if the reviser drops or merges one bycatch question. The map line's core orangutan fact (clearing for oil palm drives them from their forests) is told only in contexts; the Q1 rewrite keys what removed them from standing forest. No question keys a science, geography, history, cooking or theology fact; winter-ways' 'mountain firs in Mexico' and metamorphosis's 'only milkweed' appear only in stems, as allowed. Voice: no 'you', no exclamation marks, no singular they. Passes only after the four revisions (1 high, 5 medium)."
+}

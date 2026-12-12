@@ -135,3 +135,15 @@ F25. Wandering albatrosses (Diomedea exulans) are found only on the open ocean o
 - The falcons' kinship with parrots and songbirds (F5) is not keyed: background only.
 - How long a young puffin stays at sea varies by source (one or two years to three or four), so the key says only "a year or more", and "the next spring" (under a year) is the tempting wrong choice.
 - Whether the shoebill's nearest single relative is the hamerkop or the pelicans is unsettled, so the hamerkop is never a choice; storks, cranes and eagles are clearly outside its order.
+
+## Added in the revision (2026-12-12)
+
+F26. Herons (family Ardeidae) belong to the order Pelecaniformes; most hunt by standing and waiting in shallow water, then strike with a "spear-like bill to impale or grasp" prey (fish, amphibians, crustaceans, insects, now and then small mammals or birds). The night herons (five species) are "known for nocturnal habits". Herons are not birds of prey and not kin of the secretarybird (F6) or of the frogmouth (F9). Source: https://grokipedia.com/page/Heron
+
+F27. Pigeons and doves sit in Columbimorphae ("pigeons, mesites, sandgrouse"), inside Neoaves, the group of all modern birds except the palaeognaths and the Galloanserae; so they are not the waterfowl's closest kin (F17). Source: https://en.wikipedia.org/wiki/Neoaves
+
+F28. Correction to F20: rheas have "unusually long wings for flightless birds" and "use their wings like an airplane rudder to help them dodge predators and for balance while running" (Smithsonian's National Zoo). The fact-checker found Wikipedia ("rather long"), ADW and Grokipedia ("long") agree. Source: https://www.nationalzoo.si.edu/animals/greater-rhea
+
+F29. Kea spend summer at higher elevations in alpine tundra and scrub and nest below the tree line; in winter they descend below the tree line to "more sheltered beech forests and foliage when snow limits upland foraging". The winter snow-digging line of F14 rests on one 2008 magazine article and is no longer used. Source: https://grokipedia.com/page/Kea
+
+F30. Correction to the cassowary context: three cassowary species live today (the southern, northern and dwarf cassowaries), so the southern cassowary's nearest kin are the other two; "Genetic evidence suggests that their closest living relatives are emus", i.e. the emu is the closest kin of the cassowaries as a group. Source: https://en.wikipedia.org/wiki/Cassowary

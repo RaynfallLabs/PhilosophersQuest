@@ -1,0 +1,74 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "e2447bd4db": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "526d894d36": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "285ed87c61": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "b09a59d470": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 314 > 280"
+   ],
+   "flag": []
+  },
+  "0856e30db5": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.56 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=585 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"giraffe\""
+   ]
+  },
+  "cf44adb1b7": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "a1933e1187": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 329 > 280"
+   ],
+   "flag": []
+  },
+  "bdce320afe": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "95b3cd679f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(39<40)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

@@ -1,0 +1,124 @@
+{
+ "unit": "life-in-the-sea",
+ "questions": {
+  "b7ca08d7ea": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2c4bf95043": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The ocean sunfish' may be partly right: it was long called 'megaplankton' (Wikipedia still notes it, per the fact-check), and the factoid that the sunfish is the biggest plankton circulates widely, so a well-read student could defend it. The context gives the modern view from tagging, but the stem asks what 'is counted' as plankton.",
+     "fix": "Swap the sunfish for a big swimmer never counted as plankton, e.g. 'The leatherback sea turtle' (it eats lion's mane jellyfish and crosses whole oceans); keep the sunfish out of the context, or tell it there as the old view."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Length parity (gate warning 1.80): 'The giant oceanic manta ray' is nearly twice 'The giant squid'.",
+     "fix": "'The giant manta ray'."
+    }
+   ]
+  },
+  "eeb288e923": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It stayed at one depth day and night' is the weakest choice, since 'what did the false floor do?' implies it did something; the key's mirror image and the tides choice keep it a fair test of the direction.",
+     "fix": "Acceptable as is; any replacement must be a movement the layer is sourced not to make."
+    }
+   ]
+  },
+  "d95ae9b059": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The stem says Robison and Reisenbichler 'watched living barreleyes feed'. They did not (fact-check of d95ae9b059): their robot-submarine video showed fish hanging still, and one net-caught fish kept a few hours in a ship's tank turned its eyes as it tipped from level to upright. The context's feeding sequence is their inference, told as if watched.",
+     "fix": "Stem: 'Bruce Robison and Kim Reisenbichler filmed living barreleyes from robot submarines and kept one alive for a few hours in a ship's tank. What did they find its eyes could do?' Context: 'They concluded that when a barreleye spots food above it, it tips upright and turns its eyes forward, keeping the food in view all the way to its mouth.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Pointing straight up, yet its small mouth is at the front' sets a puzzle that only the key resolves (eyes that turn toward the mouth). 'They stayed pointing straight up' is the very problem the 'yet' raises, and 'They pulled back down inside its head' is odd, so a reader who knows nothing of the barreleye can reason to the key.",
+     "fix": "Move the mouth to the context and make the choices capabilities: 'Turn inside the dome to point forward' (key), 'Glow to light up the water above', 'Sink back into the head for safety', 'Swell to gather in more light'."
+    }
+   ]
+  },
+  "5af9d314c4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Sunlight she soaked up when young' is ruled out by the stem's own 'where no sunlight ever reaches', and a 7th grader knows a fish cannot store sunlight, so only three choices are live.",
+     "fix": "Replace it with 'Tiny glowing algae living in the lure' (wrong: algae need sunlight, and the lure holds bacteria). It competes with the key as a second partner, so the student must know which."
+    }
+   ]
+  },
+  "a4cd85e35e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says 120 metres is 'about as far as the whale's sonar reaches'. The paper says the sonar's range exceeds 120 m (National Geographic: a few hundred metres), so the whale can sense the squid first (fact-check of a4cd85e35e).",
+     "fix": "'...could pick out that big glowing shape more than 120 metres away, early enough to flee, though the whale's sonar reaches farther still; for small points of light such as prey or a mate, eyes so huge would add little.'"
+    }
+   ]
+  },
+  "af203ec01d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'It lets out two thin threads ... draws each one through its arms' reads as both at once; the paper says the filaments are usually put out one at a time.",
+     "fix": "'It lets out one of its two thin threads at a time, up to eight times as long as its body, and draws it through its arms once bits have stuck to it...'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'In dark water with almost no oxygen' hints at a low-energy life and weakens 'It chases shrimp and grabs them with its arms'. It stands: the stem sets the challenge, and a 7th grader will not tie oxygen to a way of feeding without the fact.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "6afa30f475": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e22521baf8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "This is the third key in the unit that starts with bacteria (with 5af9d314c4 and 6afa30f475), and the second on bacteria living on vent or seep chemicals, so a player who has met the tube worm can lean on 'bacteria' here. The scope asks for both animals and the facts differ (a crop grown on its bristles, not partners inside), so it stands.",
+     "fix": "Optional: vary the key's wording so it does not open on the same word, e.g. 'A film of bacteria it grows on its bristles'."
+    }
+   ]
+  },
+  "2b0f62ce85": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "'Each anemone a clone of its neighbours' is a second wonder (how it reproduces, how-animals-reproduce's ground) set into the stem; it does nothing for the question.",
+     "fix": "Cut the clause; put the clones in the context if wanted."
+    }
+   ]
+  },
+  "e514ea31a6": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Coverage of G7.W3 is good: reefs (the one-in-four share), the sunlit drifters (plankton), the twilight zone (the scattering layer's lanternfish, the barreleye), the midnight zone (the anglerfish's lure, the giant squid's eyes, the vampire squid), vents and seeps (the tube worm, the yeti crab), the tide pool (the aggregating anemone) and the deep floor (the whale fall). Kelp forests are rightly left to science. Tuna, dolphins, sharks and krill appear nowhere; acceptable, since the sunlit zone has its plankton question. Strands: worlds 8, bodies 3, as planned. Every key is a different fact, and the not_here lines of mating-systems (the lure's light), great-journeys (the lanternfish's nightly rise) and how-many-kinds-of-animals (the giant squid's eyes) all send their facts here. I grepped the live banks and every other unit: no science key (science keys only tiny floating algae as the open ocean's producers), no geography key (marine snow, keyed by geography T4 as a name, stays in a context; the reef spawning is not touched), no repeat of a final.json key. Three keys open on bacteria (lure light, tube worm, yeti crab): different facts, but a pattern a player can learn; the lead may want one reworded. The fact-check's three findings are carried here: the barreleye stem's 'watched ... feed' (high), the squid context's sonar range (medium) and the vampire squid's threads (low). Several stems run past 300 characters; harvest is untimed and each reads clearly, so no issue is raised for length."
+}

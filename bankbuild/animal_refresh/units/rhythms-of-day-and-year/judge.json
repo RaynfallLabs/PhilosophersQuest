@@ -1,0 +1,122 @@
+{
+ "unit": "rhythms-of-day-and-year",
+ "questions": {
+  "0f7b04986b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'share the oak woods' is loose for the woodchuck, which favours fields and forest edges and shuns dense forest.",
+     "fix": "'share the oak woods and their edges'."
+    }
+   ]
+  },
+  "0c61d354b0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key stands out: it is the only choice that names a part of the eye ('the retina') and gives a mechanism, and its 'sends light back' echoes the stem's 'its eyes shine back'. The other three are plain lay guesses, so a test-wise kid picks the sciencey one.",
+     "fix": "Make all four retina choices and drop 'back' from the stem ('its eyes shine like two small lamps'). Key: 'It sends light back through the retina a second time'. Wrong: 'It makes the picture on the retina sharper' (false: the reflection slightly blurs it), 'It shades the retina from the glare of the sun', 'It lets the retina pick out colours in the dark'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'retina' is used without being taught; most 7th graders have met it in a light-and-eye unit, but not all.",
+     "fix": "Gloss it once in the stem: 'a thin layer behind the retina, the eye's sheet of light-catching cells'."
+    }
+   ]
+  },
+  "e6bbde2c69": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'day after day' in the stem lightly echoes the key's 'close to a day long'.",
+     "fix": "'She recorded when each squirrel was active and when it rested, for weeks on end.'"
+    }
+   ]
+  },
+  "dfaf5d7d81": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It sinks below the freezing point' is weak for a big furry mammal; few 7th graders would pick it.",
+     "fix": "Optional: keep it, or use 'It rises a little above its summer warmth' (truly wrong). Avoid any 'swings up and down' choice: denning black bears' temperature does cycle over a few days (Toien 2011), so it would be half true."
+    }
+   ]
+  },
+  "45a931d404": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the odd one out: three choices open 'Stayed ...' and the key alone opens 'Went home and slept', and it alone carries a time ('about another month'). It is also the only choice that fits the unit's sleep theme.",
+     "fix": "Parallel choices: key 'Went back to sleep in their own burrows'; wrong 'Moved in with the last female until spring', 'Woke each day to eat food stored in their burrows', 'Went out each day to graze on the first shoots'. Keep 'for about another month' in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context states 'the February visits were not for mating' as settled; the source says they do not appear to involve mating.",
+     "fix": "'...so the February visits do not seem to have been for mating'."
+    }
+   ]
+  },
+  "73b2dd9f48": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Deducible from the stem: it says torpor saved fat early in summer and that in late summer the birds went torpid 'even as they grew fat', then asks what torpor helped them do; 'Build up fat' restates it, and 'late summer' supplies 'for the flight south'.",
+     "fix": "Key the discovery itself. Stem: 'Erich Eberts kept male ruby-throated hummingbirds in a laboratory and measured their fat every day. Early in summer a bird let its body cool into torpor at night only when its fat ran low. What changed in late summer, as the time to fly south drew near?' Key: 'They went torpid even when they had plenty of fat'. Wrong: 'They stopped going torpid altogether', 'They went torpid only on the coldest nights', 'They stayed torpid through the day as well'. Context: the longer a bird spent in torpor, the more weight it gained for the flight south."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'By late summer the birds went torpid almost every night' sharpens the result: the paper (Eberts, Guglielmo and Welch 2021) reports torpor on similar shares of nights in both periods (about 62 and 65 per cent); what changed was that the low-fat threshold disappeared. The context's 'the more nights ... the more fat' should be torpor time, not nights (the unit's factcheck.json flags both).",
+     "fix": "Use the rewrite above, which keys the lost threshold, and in the context: 'birds that spent longer in torpor gained more weight'."
+    }
+   ]
+  },
+  "7f22924e7b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'slept about 88 days at about 18 degrees Celsius' (sources give 85 to 88 days for different winters, and 18 degrees was one reading, not the whole sleep).",
+     "fix": "'Jaeger's bird slept about three months; when he measured it, its body was about 18 degrees Celsius instead of its usual 41.'"
+    }
+   ]
+  },
+  "1c6986adb9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Silk it spins from its mouth' is a dead choice for a frog: a 7th grader knows silk comes from insects and spiders. Three live choices remain.",
+     "fix": "Replace it with 'Mud it plasters over its body' (it burrows in clay, so the mix-up is real, and it is truly wrong)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Before it settles in, it wraps its whole body' contradicts the context and the fact sheet: the layers build up slowly once it is underground.",
+     "fix": "'Once it has settled in, it slowly wraps its whole body, all but its nostrils, in a snug cocoon.'"
+    }
+   ]
+  },
+  "f13f534770": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strands match the plan (8 lives, 1 bodies). The scope is well covered: a nocturnal squirrel, eyeshine, a body clock in the dark, the bear's light sleep against the woodchuck's deep one, a hibernator's broken winter, a hummingbird's torpor, the poorwill, estivation in the water-holding frog, and the grunion's tide rhythm. Crepuscular animals appear only in a context, which is acceptable. No question keys winter-ways' bat cave, bear cubs or chipmunk stores, how-animals-breathe's lungfish, or old-beliefs' swallows (the swallow is only a wrong choice). No science, geography or history overlap found. Two questions on the woodchuck (one in a stem, one keyed on Zervanos's February visits) ask different facts. Voice clean. Passes only after the four revisions (2 high, 3 medium)."
+}

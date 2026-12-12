@@ -1,0 +1,96 @@
+{
+ "unit": "tamed-animals-and-their-wild-ancestors",
+ "questions": {
+  "2a539d7bf1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Przewalski's horse appears only as a name in the choices; a 7th grader who has never heard of it cannot tell what it is, and the point (it was long called the last truly wild horse) is only in the context.",
+     "fix": "Gloss it in the stem without tipping the key: 'The team compared their DNA with that of today's farm horses and of Przewalski's horses, the stocky horses of the Mongolian steppe.'"
+    }
+   ]
+  },
+  "6f13d84ae8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Order cue: the stem lists 'the llama and the alpaca' and then 'the guanaco and the vicuña', and the key pairs them first-with-first, second-with-second. A kid who does not know picks the pairing that mirrors the stem's order.",
+     "fix": "List the wild kin the other way round: '...two wild kin still roam the same mountains, the vicuña and the guanaco.' Key and choices unchanged."
+    }
+   ]
+  },
+  "f35c00ad6a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'bamboo thickets of southern Asia' points at 'junglefowl' (jungle) and rules out 'The Japanese quail' (Japan is not southern Asia), leaving the key and the Indian peafowl live.",
+     "fix": "Stem: '...concluded that every breed came from one wild bird of southern Asia, a shy bird that keeps well away from people. Which bird is it?' Replace 'The Japanese quail' with a southern-Asian bird that is not an ancestor, e.g. 'The grey francolin' or 'The kalij pheasant' (never the grey junglefowl, which gave some genes)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Darwin was right' sits beside 'A little came from other junglefowl', which shows he was not wholly right about a single ancestor.",
+     "fix": "'Darwin was largely right: DNA from hundreds of birds confirms that the red junglefowl is the chicken's main wild ancestor...'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The frame (Darwin concludes that all breeds come from one wild species) is the same frame as science T3's Darwin's pigeons. The key (the red junglefowl) is a different fact, so it stands.",
+     "fix": "None needed; the reviser may lead with the chicken and the junglefowl rather than Darwin's breeding if a stem is rewritten."
+    }
+   ]
+  },
+  "e0ae1a6552": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2bb22ad2b4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c69621b975": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice in which the cats act; in the other three people act (villagers, hunters, priests), and the stem's 'Wildcats began to live beside people' already makes the cats the doers. 'Priests kept them as sacred temple animals' is ruled out by 'the earliest villages' (no temples), and 'Hunters trained them to catch wild birds' is weak. The key's 'by themselves' also names the surprise.",
+     "fix": "Four choices with the wildcats as the doers. Key: 'They came to hunt the mice in the grain stores'. Wrong: 'They came to lap up the villagers' spilled milk', 'They came to raid the villagers' hen coops' (no chickens in those villages), 'They came for warmth beside the villagers' fires'. Never 'scraps from trash heaps' (partly true, per the fact sheet)."
+    }
+   ]
+  },
+  "13d2d66047": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'She flies to him, following his scent' is ruled out by the stem, which says the female gives off the scent and the male picks it up. Three live choices remain.",
+     "fix": "Replace it with 'Both fly up and meet in the air'."
+    }
+   ]
+  },
+  "5e0350e26e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'where no one could shear him' points straight at the key: a 7th grader knows sheep are sheared because the wool keeps growing, so the clause answers the question. The respectable wrong idea (a sheep gone wild sheds like a wild one) never gets a chance.",
+     "fix": "Stem: 'Shrek, a merino sheep on a farm in New Zealand, slipped away from his flock and lived wild in mountain caves for six years. When he was found in 2004, what had become of his coat?' Choices unchanged; 'It had moulted each spring, as wild sheep's do' is now live."
+    }
+   ]
+  },
+  "ca739b2bfc": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strands match the plan (past 6, bodies 2, lives 1). The map line's animals are well covered where the lead's rulings leave them free: Przewalski's horse (via Botai), the llama and alpaca, the chicken, the house cat (twice: its ancestor and how it came to live with people, different facts), Belyaev's foxes, the silk moth's lost flight, the merino's never-moulting fleece and the wild Bactrian camel as a test case. The aurochs, wild boar and mouflon are rightly not keyed (cooking keys them; cooking's T1 stem gives the aurochs' death in 1627). The Shrek fleece question keys continuous wool growth, not cooking T4's 'herders bred the fleece in', so it stands. No science (Darwin's pigeons, wolves into dogs), history or geography key repeated; Belyaev, the junglefowl, the wildcat and Shrek appear in no other bank. Goats and their wild ancestor are not asked, which is fine at nine questions. Voice clean; Shrek is 'he' as a named wether. Passes only after the five revisions (0 high, 5 medium)."
+}

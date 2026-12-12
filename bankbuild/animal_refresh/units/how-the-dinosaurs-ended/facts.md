@@ -81,3 +81,13 @@ F23. The volcano debate (OPEN; attributed, no verdict): huge eruptions in India 
 - The During team's suggestion that southern animals were protected (F10) is a suggestion only; it appears in no key.
 - Global wildfires, acid rain and a heat pulse are argued by some researchers, so none is used as a wrong choice.
 - The fern spike and forest collapse (F12) are plant facts; they appear only in a context.
+
+## Added in the revision (2026-12-12)
+
+F24. Cormorants hunt fish underwater, "propelling themselves underwater using strong, webbed feet for thrust", their wings used mainly for steering; they are in the order Suliformes with the darters (their closest living relatives) and the gannets, not among the waterfowl, so "Cormorants and gannets" is a true wrong choice for Vegavis's closest kin (F11 puts Vegavis with or next to the ducks and geese). Source: https://grokipedia.com/page/Cormorant
+
+F25. DePalma and colleagues' 2021 "spring to early summer" result (F10) was publicly challenged by During, Voeten, Van der Lubbe and Ahlberg ("Calibrations without raw data", PeerJ 12: e18519, November 2024), who say the paper shared no primary isotope data and named no lab, with missing or duplicated points in some graphs; a reviewer disputes the critique. The revision no longer cites DePalma's paper as agreeing with During's. Sources: https://doaj.org/article/bccd7a87e2f54a32b96f107b06b98fec ; https://peerj.com/articles/18519 (search record; the page refused the fetch)
+
+F26. The 2026 ammonite egg result (F15) is a poster, not a published paper: Michael Schmutzer (University of Oxford) and colleagues, EGU General Assembly 2026 (5 May 2026, session SSP1.1, abstract EGU26-5239). The EGU release: "The few ammonoid genera that hung on for a short time after the extinction event were those with the smallest eggs"; ammonites "laid vast numbers of tiny eggs", nautiloids "produced fewer, much larger eggs and hatchlings". Source: https://www.egu.eu/news/1742/another-clue-in-an-extinction-mystery-why-one-ancient-ocean-creature-survived-while-another-vanished/
+
+F27. Lyson's horn (F8) lay about 13 cm (five inches) below the boundary, inside the 3-metre gap (F7). The wrong depths offered (about 2 cm, 60 cm and 1.5 m) all lie inside the gap and none is the horn's. Sources: https://www.scientificamerican.com/article/youngest-dinosaur-fragment-sparks-extinction-debate/ ; https://www.eurekalert.org/news-releases/490836

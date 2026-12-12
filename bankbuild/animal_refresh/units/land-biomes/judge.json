@@ -1,0 +1,111 @@
+{
+ "unit": "land-biomes",
+ "questions": {
+  "e393cca151": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's 'keep any tree from taking root' lets a careful reader reason that the open tundra has no sticks, which weakens 'In an old stick nest on a cliff ledge' (rough-legged hawks and ravens do build stick nests on tundra cliffs, but a 7th grader will not know that). Three choices stay live.",
+     "fix": "Make it 'On a bare ledge high on a cliff' (no sticks): still wrong for a snowy owl, and live."
+    }
+   ]
+  },
+  "ee68523b20": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Laid them over satellite maps of the land' tells the reader the shared feature is something a map of the land can show. 'It was dug under the roots of a big tree' is a den-level detail no satellite map shows, so it is dead, and 'Herds of caribou or reindeer lived nearby' is weak for the same reason. The key is also the only choice carrying a date ('mid-May'), so it stands out by specificity.",
+     "fix": "Say 'and compared the land and climate around every one' instead of the satellite maps, and make the wrong choices map-scale and as specific as the key, e.g. 'Spruce and fir forest stood all around it', 'It lay above the treeline, on bare high ground', 'Caribou or reindeer gave birth nearby each spring' (check each is false for the 562 dens). Or drop the date from the key: 'Snow lay on the ground late into spring'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'gathered 562 dens' reads oddly: a team cannot gather dens. The key also sharpens Copeland's snow layer (snow lasting to 15 May in at least one of seven years) into 'still covered the ground into mid-May'.",
+     "fix": "'gathered records of 562 dens'; key 'Spring snow could last there into mid-May'."
+    }
+   ]
+  },
+  "8c209797f6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Fibre, to fill its big stomach' is dead: the stem says the moose lives all winter on twigs and bark, which any 7th grader knows are full of fibre, so the land plants plainly do not 'hold very little' of it. 'Fat, to store up for the winter' is weak too, since few plants are fatty. Only 'Sugar' stays fully live beside the key.",
+     "fix": "Replace 'Fibre' with a choice the stem cannot rule out, e.g. 'Water, so it need not drink' (the misconception on the fact sheet; land plants hold plenty of water, so it is wrong). Keep 'Sugar'. Keep protein and iron out (water plants are richer in both)."
+    }
+   ]
+  },
+  "58fc7c9b85": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'They had cubs just as usual' is the null result, and a question asked this way hints that something changed; 'Each female had a single cub' and 'The cubs were born in spring' keep the question live, so it stands.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "c193c589cd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It switches to the bark and twigs of trees' is weakened by 'northern grasslands' (few trees there) and is partly true in places (wood bison and some herds browse willow in winter).",
+     "fix": "Use 'It eats lichens off rocks and tree trunks' (grasses and sedges are over 90% of a bison's food; check), which stays live and wrong."
+    }
+   ]
+  },
+  "3858a20f65": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice that uses a bird's body (its feathers). The rock choice is labelled 'the way a lizard does', which tells the reader it is a lizard's habit and not a bird's, and 'To save energy' in the stem undercuts 'It runs about until its working muscles warm it'. A test-wise reader is left with the key.",
+     "fix": "Cut 'To save energy,' (keep 'it lets its body cool by several degrees overnight'; the saving belongs in the context); write the rock choice as 'It lies flat on a rock the sun has warmed'; give one wrong choice a bird's body too, e.g. 'It tucks its bill under a wing until the air warms' (check it is false as the way it rewarms)."
+    }
+   ]
+  },
+  "1e76a2c9ce": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A big, slow lizard' together with 'large meals' points the reader to prey that cannot run away and comes in big batches: eggs and newborn young in a nest. 'Stones, turned over for insects and scorpions' is weak against 'large meals', since insects are small.",
+     "fix": "Cut 'slow' from the stem (keep 'big'), and either say 'from as few as three or four meals' (the fat in its tail already shows they are big) or replace the insect choice with a big-meal wrong choice, e.g. 'Burrows, dug open for grown ground squirrels' (check it is false: it takes young still in the nest)."
+    }
+   ]
+  },
+  "a4284411ce": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the floods last 'for months', and the key alone echoes it ('for months at a time'); no other choice has a time phrase. 'In dens dug into the high riverbanks' is dead, since the stem says the rivers rise about 10 metres and flood the forest, so every bank is under water.",
+     "fix": "Key 'Up in the treetops of the flooded forest', and replace the riverbank dens with a live wrong choice, e.g. 'In caves in rocky hills nearby' (Mamirauá is flat floodplain; check). Or give every choice a matching time phrase."
+    }
+   ]
+  },
+  "f14dba4693": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two of the stem's three clues (the long, dark tongue and the skin-covered horns) are the giraffe's, and only the stripes point elsewhere. That is the T3 classify step and still needs knowledge of giraffes, so it stands. The gate's toddler flag is cleared: the fact keyed (the okapi's kinship) is no toddler's. The length-parity warning (15.8%) is trivial.",
+     "fix": "Optional: drop the tongue clue, so the puzzle is one zebra clue against one giraffe clue."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Coverage of G7.W2: tundra (snowy owl), the cold north and taiga (wolverine, moose), temperate forest (black bear), grassland (bison), desert (roadrunner, Gila monster) and tropical rainforest (jaguar, okapi). No savanna question (the writer left out the disputed grazing succession; zebras, wildebeest, lions and giraffes are named only by the map line), and 'the richest biome of all' is not keyed; both are acceptable for nine questions. No answer is a bare biome name, which suits the geography lane, and each stem shows a biome's climate shaping its animal. Strands: worlds 8, kinds 1 (the okapi), against a plan of worlds 9; fine. Every key is a different fact. I grepped the live science, geography, history, theology, cooking and trivia banks and every other unit's draft or final for these animals and facts: no key repeats (winter-ways keys black bear cubs born in the den, not the mast years; the okapi-giraffe kinship is given to this unit by how-many-kinds-of-animals' not_here; geography's Sonoran Gila monster stem keys the two rainy seasons). Five questions rest on research studies (Copeland, Botkin, Elowe and Dodge, Ohmart and Lasiewski in a context, the Mamirauá jaguar studies), which is right for T3's first discovery stories. The common weakness, in all five revisions: a stem clause (satellite maps, twigs and bark, 'big, slow', 'for months', 'to save energy') rules out a wrong choice or echoes the key; the reviser should read each stem against each choice."
+}

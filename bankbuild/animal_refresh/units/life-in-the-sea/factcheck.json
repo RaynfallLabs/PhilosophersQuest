@@ -1,0 +1,469 @@
+{
+ "unit": "life-in-the-sea",
+ "questions": {
+  "b7ca08d7ea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about one in four (25%) of known marine species live on coral reefs",
+     "result": "ok",
+     "source": "https://fisheries.noaa.gov/national/habitat-conservation/shallow-coral-reef-habitat",
+     "note": "NOAA Fisheries: 'nearly one-quarter of all ocean species'; NOAA Florida Keys: 'an estimated 25 percent of all known marine species'; UNEP 'at least 25 per cent'; Grokipedia Coral_reef 'approximately 25% of all marine species'. It is an estimate; 'about' covers it."
+    },
+    {
+     "claim": "Stem: all reefs cover less than one hundredth of the sea floor",
+     "result": "ok",
+     "source": "https://www.unep.org/coral-reefs",
+     "note": "UNEP and NOAA: less than 1 per cent of the sea floor."
+    },
+    {
+     "claim": "Wrong choices: one in a hundred, one in twenty, three in four",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coral_reef",
+     "note": "No source gives any of these; the commonest alternative figure (a third of marine FISH species, in a few sources) is not among the choices."
+    },
+    {
+     "claim": "Context: reefs may cover as little as a tenth of one per cent of the sea floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coral_reef",
+     "note": "Grokipedia: shallow reefs 'roughly 0.1% of the ocean floor'; NPS: 'less than one tenth of one percent'."
+    },
+    {
+     "claim": "Context: more than 4,000 kinds of fish live on reefs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coral_reef",
+     "note": "Grokipedia: 'over 4,000 fish species' (elsewhere 6,000-8,000); 'more than 4,000' is true either way."
+    }
+   ]
+  },
+  "2c4bf95043": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: plankton defined as drifters that cannot swim against tides and currents; most microscopic",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/plankton.html",
+     "note": "NOAA: 'marine drifters'; most tiny, but larger species such as some crustaceans and jellyfish are plankton too."
+    },
+    {
+     "claim": "Key: the lion's mane jellyfish counts as plankton (mostly drifts, pulses its bell only for slow movement)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lion's_mane_jellyfish",
+     "note": "Grokipedia: 'primarily locomotes through passive drifting with prevailing ocean currents', bell contractions for slow propulsion; NOAA counts jellyfish as plankton."
+    },
+    {
+     "claim": "Wrong: the ocean sunfish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ocean_sunfish",
+     "note": "Tagging shows 'active, powerful swimmers capable of deep dives exceeding 600 meters and sustained travel against ocean flows'. Caution: Wikipedia still notes early research led to the sunfish 'sometimes being characterized as a megaplankton'; the stem's own definition (cannot swim against currents) and the context settle it, so the choice stays wrong."
+    },
+    {
+     "claim": "Wrong: the giant oceanic manta ray",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_oceanic_manta_ray",
+     "note": "Swims by beating its pectoral fins, travels hundreds to thousands of km, dives past 1,000 m."
+    },
+    {
+     "claim": "Wrong: the giant squid",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1559985",
+     "note": "Kubodera and Mori 2005 photographed it attacking bait at 900 m: 'a much more active predator than previously suspected'."
+    },
+    {
+     "claim": "Context: bell up to two metres wide, tentacles more than 30 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lion%27s_mane_jellyfish",
+     "note": "Largest recorded: bell about 2.1 m, tentacles about 36.6 m (Massachusetts specimen); Grokipedia says up to 2 m in Arctic waters. These are maxima, which 'up to' and 'more than 30 metres' read correctly."
+    },
+    {
+     "claim": "Context: sunfish and giant squid once thought sluggish drifters; tags show sunfish swimming against currents; photos show giant squid hunting; manta cruises and dives",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ocean_sunfish",
+     "note": "Sunfish: Grokipedia (passive-drifter misconception; travel against flows). Squid: Kubodera and Mori 2005 ('sluggish' presumption overturned). Manta: Grokipedia."
+    }
+   ]
+  },
+  "eeb288e923": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: WWII sonar operators found a false sea floor a few hundred metres down in far deeper water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deep_scattering_layer",
+     "note": "1942, Eyring, Christensen and Raitt aboard USS Jasper; 'false bottom' at about 300-500 m by day."
+    },
+    {
+     "claim": "Stem: the false floor was a dense crowd of small animals, many of them lanternfish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deep_scattering_layer",
+     "note": "Formed 'mainly by light-sensitive species such as lanternfish (myctophids)' with gas-filled swim bladders, plus crustaceans and other zooplankton."
+    },
+    {
+     "claim": "Key: it rose at dusk and sank again at dawn",
+     "result": "ok",
+     "source": "https://oceanexplorer.noaa.gov/facts/vertical-migration.html",
+     "note": "NOAA: up to food-rich surface waters at night, back to the depths before the sun rises; Grokipedia: ascends at dusk, descends at dawn."
+    },
+    {
+     "claim": "Wrong choices: sank at dusk/rose at dawn; stayed at one depth; rose and fell twice a day with the tides",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deep_scattering_layer",
+     "note": "All contradict the diel (light-driven) migration."
+    },
+    {
+     "claim": "Context: rise to feed in food-rich water, back down where light-hunting predators cannot see them; 'greatest migration on Earth'; billions of animals",
+     "result": "ok",
+     "source": "https://oceanexplorer.noaa.gov/facts/vertical-migration.html",
+     "note": "NOAA: 'the greatest migration on Earth'; hidden from predators that rely on light."
+    },
+    {
+     "claim": "Context: the first operators suspected faulty equipment",
+     "result": "ok",
+     "source": "https://twilightzone.whoi.edu/the-mysterious-false-bottom-of-the-twilight-zone/",
+     "note": "WHOI: 'They thought it was faulty equipment'; commercial crews logged an unknown shoal."
+    }
+   ]
+  },
+  "d95ae9b059": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: barreleye up to about 15 cm, 600-800 m down, hangs almost still",
+     "result": "ok",
+     "source": "https://www.mbari.org/animal/barreleye/",
+     "note": "MBARI: up to 15 cm; typically 600-800 m (MBARI news release); ROV video showed them 'hanging motionless'."
+    },
+    {
+     "claim": "Stem: tube eyes with green lenses in a clear, fluid-filled dome, pointing up; small mouth at the front",
+     "result": "ok",
+     "source": "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
+     "note": "Green lenses; transparent fluid-filled shield; small terminal mouth."
+    },
+    {
+     "claim": "Stem: Bruce Robison and Kim Reisenbichler 'watched living barreleyes feed'",
+     "result": "error",
+     "source": "https://www.sciencedaily.com/releases/2009/02/090223150331.htm",
+     "note": "They did not watch one feed. ROV video showed the fish 'hanging motionless'; one net-caught fish lived several hours in a shipboard aquarium, where it 'rotated its tubular eyes as it turned its body from a horizontal to a vertical position'. The feeding sequence (spot a jelly, eyes forward, swim up) is the authors' inference; the only feeding evidence is jelly fragments in two stomachs. Fix the stem: 'Bruce Robison and Kim Reisenbichler filmed living barreleyes from robot submarines and kept one alive in a ship's tank. When it tipped its body from level to upright, what did its eyes do?' (key and choices unchanged)."
+    },
+    {
+     "claim": "Key: the eyes swung round to look forward",
+     "result": "ok",
+     "source": "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
+     "note": "Copeia 2008 abstract: the eyes 'can change position' from dorsal to forward; MBARI: up when scanning, forward when feeding."
+    },
+    {
+     "claim": "Wrong choices: stayed pointing up; lit up; pulled back inside the head",
+     "result": "ok",
+     "source": "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
+     "note": "The eyes rotate; no light organs in the eyes; they do not retract."
+    },
+    {
+     "claim": "Context: as it goes after food above it, it tips upright and its eyes swing forward, keeping the food in view to its mouth",
+     "result": "error",
+     "source": "https://www.sciencedaily.com/releases/2009/02/090223150331.htm",
+     "note": "Told as observed; it is the researchers' interpretation of the turning seen in the tank. Fix: 'Robison and Reisenbichler concluded that when a barreleye spots food above it, it tips its body from level to upright and turns its eyes forward, keeping the food in view all the way to its mouth.'"
+    },
+    {
+     "claim": "Context: eyes long thought fixed; older drawings lacked the dome, which tears apart in nets",
+     "result": "ok",
+     "source": "https://www.mbari.org/news/researchers-solve-mystery-of-deep-sea-fish-with-tubular-eyes-and-transparent-head/",
+     "note": "Thought fixed since its 1939 description; the fragile shield was likely destroyed when netted fish were brought up."
+    }
+   ]
+  },
+  "5af9d314c4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the lure's light comes from bacteria living inside it",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773444",
+     "note": "Baker et al. 2019: 'Most female ceratioid anglerfishes host extracellular luminous symbiotic bacteria in a lure-like projection (esca)'. Grokipedia Anglerfish: light 'derives solely from bacterial metabolism'; 'no evidence of host-produced luminescence'."
+    },
+    {
+     "claim": "Wrong: cells of her own that make light",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anglerfish",
+     "note": "No host-made light in the esca (some Linophryne make their own light in a chin barbel, not the lure)."
+    },
+    {
+     "claim": "Wrong: glowing shrimp she has eaten; sunlight soaked up when young",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773444",
+     "note": "Bacteria are acquired from the environment, not from prey; light cannot be stored."
+    },
+    {
+     "claim": "Stem: female anglerfish in the midnight zone where no sunlight reaches",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773444",
+     "note": "Ceratioids are the most speciose fish suborder of the bathypelagic (below 1,000 m); NOAA: no photosynthesis-usable light below 200 m."
+    },
+    {
+     "claim": "Context: young anglerfish have no lures; bacteria seem to come from seawater, not parents",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773444",
+     "note": "'Juvenile anglerfishes do not have lures'; bacteria acquired 'from an environmental symbiont pool'. Grokipedia: 'acquired horizontally from seawater'."
+    }
+   ]
+  },
+  "a4cd85e35e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: giant squid eye about 27 cm across, pupil about 9 cm",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/2431696",
+     "note": "Nilsson et al. 2012 (Current Biology) documented a giant squid eyeball of about 27 cm with a 9 cm pupil."
+    },
+    {
+     "claim": "Stem: with the colossal squid's, the largest eyes of any animal",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/2431696",
+     "note": "Abstract: giant and colossal squid have 'the largest eyes in the animal kingdom'."
+    },
+    {
+     "claim": "Key: the team concluded the eyes are best suited to spot sperm whales coming to hunt it",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/2431696",
+     "note": "Abstract: below 600 m the eye 'would allow detection of sperm whales at distances exceeding 120 m'; the authors hypothesise predator evasion drove the huge eyes. Attributed as their conclusion, which is right for a hypothesis."
+    },
+    {
+     "claim": "Wrong choices: small glowing prey far away; other giant squid to mate with; the deep sea floor",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/2431696",
+     "note": "The authors argue huge eyes are unlikely to have evolved for detecting mates or prey at long distances; the sea floor is not part of their argument."
+    },
+    {
+     "claim": "Context: a diving sperm whale sets small jellyfish and crustaceans flashing; the eye could see that glow more than 120 m away",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/giant-squid-what-big-eyes-you-have-all-the-better-to-spot-sperm-whales-with-my-dear",
+     "note": "Whales knock tiny animals 'like jellyfish and crustaceans that flash in response'; the eyes 'could pick up this light from 120 metres away'."
+    },
+    {
+     "claim": "Context: 120 m is 'about as far as the whale's sonar reaches'",
+     "result": "error",
+     "source": "https://www.nationalgeographic.com/science/article/giant-squids-have-huge-eyes-to-see-shiny-charging-whales",
+     "note": "The paper says the sperm whale's sonar range EXCEEDS 120 m; National Geographic gives 'a few hundred metres', so the whale's sonar reaches farther than the squid can see. Fix: '...could pick out that big glowing shape more than 120 metres away, early enough to flee, though the whale's sonar reaches farther still; for small points of light...'"
+    },
+    {
+     "claim": "Context: for small points of light such as prey or a mate, eyes so huge would add little",
+     "result": "ok",
+     "source": "https://lup.lub.lu.se/record/2431696",
+     "note": "Matches the abstract."
+    },
+    {
+     "claim": "Context: the team calls it a hypothesis; some scientists argue the eyes are not unusually large for so large an animal",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3854791",
+     "note": "Schmitz et al. 2013, 'Allometry indicates giant eyes of giant squid are not exceptional' (BMC Evol Biol 13:45); Nilsson et al. replied (13:187). National Geographic quotes the authors calling it a hypothesis."
+    }
+   ]
+  },
+  "af203ec01d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: up to about 30 cm long; 600 m or more down; water with almost no oxygen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vampire_squid",
+     "note": "Grokipedia: about 30 cm total length; usually 600-1,200 m, in oxygen minimum zones. Hoving and Robison found them at 600-900 m off central California."
+    },
+    {
+     "claim": "Stem: Vampyroteuthis infernalis means 'vampire squid of hell'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vampire_squid",
+     "note": "Vampyroteuthis = vampire + squid (Greek); infernalis = hellish, of the underworld (Latin)."
+    },
+    {
+     "claim": "Stem: Henk-Jan Hoving and Bruce Robison studied years of ROV video and kept live ones in a laboratory tank",
+     "result": "ok",
+     "source": "https://www.mbari.org/news/mbari-researchers-discover-what-vampire-squids-eat-its-not-what-you-think/",
+     "note": "MBARI: about 170 clips from 25 years of ROV video; live squid 'kept alive in the laboratory for months at a time' (Proc. R. Soc. B 2012)."
+    },
+    {
+     "claim": "Key: it catches falling crumbs (marine snow) on sticky threads",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479720",
+     "note": "Paper: feeds on detrital matter; 'Food particles became attached on contact with the filament'; the filaments are used 'for the capture of food'."
+    },
+    {
+     "claim": "Wrong choices: drinks fish blood; chases shrimp and grabs them; lures small fish with arm lights",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479720",
+     "note": "Prey tissue 'never found in large enough quantities ... to suggest active predation'; its arm-tip lights are not a feeding lure."
+    },
+    {
+     "claim": "Context: marine snow is dead bodies, droppings and mucus falling from above",
+     "result": "ok",
+     "source": "https://www.mbari.org/news/mbari-researchers-discover-what-vampire-squids-eat-its-not-what-you-think/",
+     "note": "MBARI: 'a mixture of dead bodies, poop, and snot'."
+    },
+    {
+     "claim": "Context: 'It lets out two thin threads up to eight times as long as its body, draws each one through its arms'",
+     "result": "uncertain",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479720",
+     "note": "Length right ('up to eight times the individual's total body length'), but the paper says the filaments are extended 'usually one at a time' (both out together seen once); 'lets out two thin threads' reads as both at once. Fix: 'It lets out one of its two thin threads at a time, up to eight times as long as its body, draws it through its arms once bits have stuck to it...'"
+    },
+    {
+     "claim": "Context: wraps the food in mucus and passes the ball to its mouth; low-energy life suits oxygen-poor water with few hunters",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479720",
+     "note": "'wrapped in mucus forming a food bolus'; lets it live 'at depths where oxygen concentrations are very low, but where predators are few'."
+    }
+   ]
+  },
+  "6afa30f475": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: giant tube worms at hot vents in the eastern Pacific, first found in 1977",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Riftia_pachyptila",
+     "note": "'first encountered in 1977 during a geological expedition by Jack Corliss to the Galapagos Rift'; WHOI: vents found February 1977, Galapagos Rift."
+    },
+    {
+     "claim": "Stem: Meredith Jones, Smithsonian worm expert, told a lecture that grown worms have no mouth or gut and hold sulfur crystals; Colleen Cavanaugh, a new graduate student, saw how it must be fed",
+     "result": "ok",
+     "source": "https://gsas.harvard.edu/news/qa-colleen-cavanaugh",
+     "note": "Cavanaugh: Jones, 'curator of worms at the Smithsonian', said they are 'mouthless and gutless' and 'mentioned the presence of sulfur crystals in their tissue'; in her 'first year of graduate school' she said they 'must have chemosynthetic sulfur-oxidizing bacteria as symbionts'. Adults only lack a gut (larvae have one), so 'a grown worm' is right."
+    },
+    {
+     "claim": "Key: bacteria inside it make food from vent chemicals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Riftia_pachyptila",
+     "note": "'Chemosynthesis was first recognised within the trophosome by Colleen Cavanaugh'; bacteria use hydrogen sulfide."
+    },
+    {
+     "claim": "Wrong choices: own cells from heat; feeds on its sulfur crystals; red plume from vent glow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Riftia_pachyptila",
+     "note": "The worm makes no food itself; the sulfur granules sit with the bacteria in the trophosome (the bacteria's store, not the worm's food); the plume gathers chemicals, not light."
+    },
+    {
+     "claim": "Context: the red plume, coloured by haemoglobin, takes in sulfide and oxygen that the blood carries to the bacteria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Riftia_pachyptila",
+     "note": "'hemoglobins in the branchial plume bind to O2 and H2S' and carry them to the trophosome."
+    },
+    {
+     "claim": "Context: vent life runs on chemicals not sunlight; the geologists brought no biologist",
+     "result": "ok",
+     "source": "https://www.whoi.edu/feature/history-hydrothermal-vents/discovery/1977.html",
+     "note": "WHOI: team of geologists, geochemists and geophysicists; 'No one imagined any need for a biologist on board'; food chain does not depend on sunlight."
+    }
+   ]
+  },
+  "e22521baf8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Kiwa puravida, a yeti crab, on a methane seep about 1,000 m down off Costa Rica",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026243",
+     "note": "Thurber, Jones and Schnabel 2011 (PLoS ONE): Mound 12, 'depths of 1000-1040 m', a Costa Rican methane seep."
+    },
+    {
+     "claim": "Stem: bristly claws slowly waved back and forth in the seeping fluid",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026243",
+     "note": "'slowly waving their chelipeds (pereopod 1) back and forth in these areas of active seepage'; whip-like barbed setae adorn the chelipeds."
+    },
+    {
+     "claim": "Key: its main food is bacteria growing on its bristles",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026243",
+     "note": "'Lipid and isotope analyses provide evidence that epibiotic bacteria are the crab's main food source'; 'the epibiotic bacteria growing on its setae'."
+    },
+    {
+     "claim": "Wrong choices: tiny shrimp in its bristles; worms dug from mud; scraps drifting from above",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026243",
+     "note": "Muscle carbon is much lighter than local phytoplankton, 'clearly indicating a chemoautotrophic food source', which rules out sinking scraps as the main food; no prey or digging diet reported."
+    },
+    {
+     "claim": "Context: waving probably keeps the bacteria bathed in fresh fluid; rakes them off with comb-like bristles on a mouthpart; muscle carbon marks chemical food",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026243",
+     "note": "Authors 'hypothesize' the waving raises the bacteria's productivity by removing boundary layers ('probably' is a fair hedge); comb-row setae on the 3rd maxilliped 'scrape bacteria off'; delta-13C -20.1 to -44.2 per mil."
+    }
+   ]
+  },
+  "2b0f62ce85": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: aggregating anemones in dense clonal patches on North America's Pacific shore",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/aggregating-anemone",
+     "note": "Alaska to Baja California; each mass 'a group of clones that are genetically identical'. (Neighbouring clones are separated by bare strips, so 'each a clone of its neighbours' holds within a patch.)"
+    },
+    {
+     "claim": "Stem: out of water at low tide, it pulls in its tentacles and shrinks",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/aggregating-anemone",
+     "note": "'retracts its tentacles and shrinks in size'."
+    },
+    {
+     "claim": "Key: shell and gravel stuck to its body",
+     "result": "ok",
+     "source": "https://people.ucsc.edu/~mcduck/DreamWeaver/Cnidaria/Anthozoa/Anthopleura_elegantissima/Anthopleura_elegantissima.html",
+     "note": "UCSC: verrucae 'used to attach pebbles, shell fragments etc.' that 'may help reduce desiccation during exposure at low tide'; MBA: sticky bumps 'collect sand and bits of shells'."
+    },
+    {
+     "claim": "Wrong choices: a hard shell it grows; a slow crawl into the nearest pool; a coat of fat",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/aggregating-anemone",
+     "note": "Anemones grow no shell and store no fat coat; though anemones can glide slowly, none of the sources describe a low-tide retreat to pools; it stays fixed and closes."
+    },
+    {
+     "claim": "Context: looks like a heap of rubble; the coat hides it and is thought to help keep it from drying out",
+     "result": "ok",
+     "source": "https://www.montereybayaquarium.org/animals/animals-a-to-z/aggregating-anemone",
+     "note": "MBA: camouflage and keeps it from drying out; UCSC hedges 'may help', matching 'is thought to'."
+    }
+   ]
+  },
+  "e514ea31a6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a dead gray whale in Monterey Canyon, almost 2,900 m down, found by ROV early in 2002",
+     "result": "ok",
+     "source": "https://www.mbari.org/whale-carcass-yields-bone-devouring-worms/",
+     "note": "MBARI: Monterey Canyon, about 2,891 m, photos February 2002 'soon after its discovery'; Grokipedia Osedax: a 'naturally deposited gray whale carcass' at about 2,893 m (Rouse, Vrijenhoek et al., Science 2004)."
+    },
+    {
+     "claim": "Stem: its body carpeted with small red worms of a new kind",
+     "result": "ok",
+     "source": "https://www.mbari.org/whale-carcass-yields-bone-devouring-worms/",
+     "note": "Caption: 'red worms carpeting its body'; placed in a new genus, Osedax (O. rubiplumus, O. frankpressi)."
+    },
+    {
+     "claim": "Key: the worms feed on the whale's bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Osedax",
+     "note": "Roots 'secrete acid to dissolve the mineral component of the bone matrix'; symbionts process the bone's collagen and lipids."
+    },
+    {
+     "claim": "Wrong choices: blubber; animals living on the whale; crumbs from above",
+     "result": "ok",
+     "source": "https://www.mbari.org/whale-carcass-yields-bone-devouring-worms/",
+     "note": "Osedax lives on bone only, with no mouth to take prey or snow."
+    },
+    {
+     "claim": "Context: Osedax means 'bone devourer'; no mouth or gut; roots dissolve bone; bacteria in the roots break down the oil",
+     "result": "ok",
+     "source": "https://www.mbari.org/whale-carcass-yields-bone-devouring-worms/",
+     "note": "MBARI: Latin for 'bone devourer'; 'no eyes, legs, mouths, or stomachs'; bacteria in the roots break down the bone's fats and oils."
+    },
+    {
+     "claim": "Context: hagfish and other scavengers strip the flesh first; the oil-rich bones feed deep-floor life for decades",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Whale_fall",
+     "note": "Mobile-scavenger stage (hagfish, sleeper sharks) 4-18 months; sulfophilic stage on the bones 'spanning decades (10-50+ years)'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "11 questions checked. 8 ok, 2 error, 1 uncertain; all keys are sound. Errors are in how a discovery is told: d95ae9b059 (barreleye) says Robison and Reisenbichler 'watched living barreleyes feed', but they filmed motionless fish and saw one kept in a ship's tank turn its eyes as it tipped upright; the feeding sequence is their inference. a4cd85e35e (giant squid eyes) context says 120 m is 'about as far as the whale's sonar reaches', but the paper says the sonar range exceeds 120 m (National Geographic: a few hundred metres). af203ec01d (vampire squid) context 'lets out two thin threads': the paper says usually one at a time. Watch: 2c4bf95043 keeps the ocean sunfish as a wrong choice; Wikipedia still notes the sunfish was 'sometimes characterized as a megaplankton', which the stem's definition and the context answer. Changeable figures: the reef share (about 25% of known marine species) is an estimate quoted uniformly by NOAA, UNEP and Grokipedia; the reef fish count (over 4,000) survives a rise."
+}

@@ -80,3 +80,15 @@ F26. The common wombat (Vombatus ursinus), a burrowing marsupial of south-easter
 - The platypus laying eggs (T1 animals-with-backbones); the kangaroo newborn's crawl to the pouch (T3 eggs-births-and-care); the kangaroo joey drinking from the pouch and the opossum's young riding its back (T1 animal-parents); rodents' ever-growing teeth, the porcupine as a rodent, the rabbit as no rodent, a hoof as a nail, one toe on a zebra (T1 apes-rodents-and-hoofed-animals); whales and dolphins (T3 whales-and-dolphins); surprise relatives such as hippos and whales, elephants and manatees, convergent ant-eaters and spines (T4 look-alikes-and-surprise-relatives; named here only as other orders, never keyed).
 - The wombat's cube droppings, the tenrec's quill-rubbing and the capybara as the largest rodent are sourced for the card but not keyed: nine questions could not hold them beside the orders themselves.
 - The echidna's milk patches are not keyed (T1 animal-parents' context gives the platypus's).
+
+## Added in the revision (2026-12-12)
+
+F27. "In contrast to monotremes, no marsupial lays a shelled egg"; marsupial young "are born live, but at a very early stage in their development and are tiny". (Every mammal begins as an egg cell, so a marsupial's young is not born "with no egg at all"; it comes from no laid egg.) Sources: https://www.open.edu/openlearn/nature-environment/introducing-mammals/content-section-4 ; https://link.springer.com/10.1038/s41598-018-20744-z (from the fact-check)
+
+F28. The Mammal Diversity Database, v2.5 (28 July 2026), lists 6,791 living species (6,774 wild, 17 domestic) in 27 orders; "more than 6,500" outlasts new releases. Source: https://www.mammaldiversity.org/
+
+F29. The galagos, or bushbabies, are "small, nocturnal primates belonging to the family Galagidae within the suborder Strepsirrhini" (the lemurs' suborder), "commonly known as lesser bushbabies", "native exclusively to sub-Saharan Africa" and "strictly nocturnal". A bushbaby is a primate but not a monkey. Source: https://grokipedia.com/page/Galago
+
+F30. Flittermouse is an old, now mostly dialect English name for a bat, from "flitter" + "mouse", after Middle Dutch vledermuys (like German Fledermaus); the fact-checker found no dictionary for F9's Old English "fudmus" ("flying mouse"), so the context uses flittermouse. Source: https://en.wiktionary.org/wiki/flittermouse
+
+F31. Correction to F18 for the hippo: "all four toes of each foot are functional and support the body" (ADW, Hippopotamidae); pigs, deer and cattle bear their weight on two toes. Source: https://animaldiversity.org/accounts/Hippopotamidae/
