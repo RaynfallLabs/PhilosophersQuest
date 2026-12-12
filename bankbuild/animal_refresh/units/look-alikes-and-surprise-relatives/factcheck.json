@@ -1,0 +1,577 @@
+{
+ "unit": "look-alikes-and-surprise-relatives",
+ "questions": {
+  "a8a092d6bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Norihiro Okada's team (Tokyo Institute of Technology) published in 1999 that hippos are whales' closest living kin, using SINE/LINE insertions ('jumping genes', retroposons that copy themselves into new spots)",
+     "result": "ok",
+     "source": "https://ib.berkeley.edu/courses/ib160/news/083199sci-animal-hippo.html",
+     "note": "NYT 31 Aug 1999 account: led by Dr. Norihiro Okada of the Tokyo Institute of Technology; elements present or absent at a given position. Paper: Nikaido, Rooney and Okada, PNAS 96:10261 (1999), 'Hippopotamuses are the closest extant relatives of whales' (Europe PMC record; first author's affiliation Tokyo Institute of Technology, Yokohama campus)."
+    },
+    {
+     "claim": "Shared insertion at the same spot implies a shared ancestor that carried it (method logic)",
+     "result": "ok",
+     "source": "https://ib.berkeley.edu/courses/ib160/news/083199sci-animal-hippo.html",
+     "note": "Matches the method as described; Hillis's PNAS commentary notes losses by deletion can occur, but the stem's direction (shared presence implies shared ancestor) is the method's sound inference."
+    },
+    {
+     "claim": "Four such stretches (loci KM14, HIP4, HIP24, AF) unite hippos and whales, excluding ruminants",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC17876",
+     "note": "PMC full text blocked by a verification page; the four loci and 'hippopotamuses and cetaceans form a monophyletic group that excludes ruminants', the CHR-1 SINE inserted in their common ancestor at each, read from search results quoting the paper. The CHR-1/CHR-2 families are found only in whales, hippos and ruminants (absent from pigs and camels, Shimamura et al. 1997 Nature), so pigs and camels cannot carry them."
+    },
+    {
+     "claim": "Key: whales and dolphins",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hippopotamus",
+     "note": "Hippopotamids are the sister group to Cetacea (Whippomorpha)."
+    },
+    {
+     "claim": "Wrong: pigs and peccaries",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.96.18.10261&resultType=core&format=json",
+     "note": "Abstract: pigs and peccaries form a group that excludes hippos."
+    },
+    {
+     "claim": "Wrong: cattle and deer (ruminants)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC17876",
+     "note": "The four loci exclude ruminants."
+    },
+    {
+     "claim": "Wrong: camels and llamas",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.96.18.10261&resultType=core&format=json",
+     "note": "Abstract: camels diverged first among cetartiodactyls."
+    },
+    {
+     "claim": "Context: common ancestor about 55 million years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hippopotamus",
+     "note": "Wikipedia 'about 55 million years ago'; Grokipedia 'about 55 million years ago' (fossil-calibrated)."
+    },
+    {
+     "claim": "Context: until 1909 naturalists filed hippos with pigs on molar pattern",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hippopotamus",
+     "note": "'Until 1909, naturalists classified hippos together with pigs based on molar patterns.' Grokipedia gives no date for this; Wikipedia states it plainly."
+    },
+    {
+     "claim": "Context: the four stretches were absent from cattle, deer, pigs and camels",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC17876",
+     "note": "Ruminants excluded at all four loci; pigs and camels lack the CHR-1 family entirely. I could not open the figure to confirm which ruminant species (a deer among them) were sampled; as a group, ruminants lack them, so the plain claim stands."
+    }
+   ]
+  },
+  "c67b272af8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rock hyrax weighs about 4 kg, as much as a house cat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rock_hyrax",
+     "note": "Adults about 4 kg (range 4-5 kg); Grokipedia 3.5-5 kg."
+    },
+    {
+     "claim": "Lives in groups among rocks in Africa and the Middle East",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rock_hyrax",
+     "note": "Sub-Saharan Africa, the Middle East and Arabia; groups of 10-80."
+    },
+    {
+     "claim": "Soles have soft pads kept moist with a sweat-like fluid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rock_hyrax",
+     "note": "'kept moist with sweat-like secretions'."
+    },
+    {
+     "claim": "Spends long spells basking in the sun",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rock_hyrax",
+     "note": "Rests about 95% of the time, often basking."
+    },
+    {
+     "claim": "Key: elephants and manatees are its closest living kin by DNA",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyrax",
+     "note": "Paenungulata (hyraxes, elephants, sirenians) within Afrotheria, placed firmly by molecular data. Whether the hyrax or the sirenians sit nearer the elephants is disputed, but the stem asks the hyrax's kin, and elephants plus manatees together hold either way."
+    },
+    {
+     "claim": "Wrong: guinea pigs and capybaras",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyrax",
+     "note": "Hyraxes were misclassified as rodents; they are afrotheres."
+    },
+    {
+     "claim": "Wrong: rabbits and hares",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyrax",
+     "note": "Lagomorphs are Glires, far from Afrotheria."
+    },
+    {
+     "claim": "Wrong: horses and rhinos",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hyrax",
+     "note": "Hyracoid-perissodactyl link 'controversial, and not supported by molecular data'."
+    },
+    {
+     "claim": "Context: DNA gives the strongest evidence for the branch",
+     "result": "ok",
+     "source": "https://www.sanbi.org/animal-of-the-week/dassie/",
+     "note": "SANBI (per fact sheet) and Grokipedia: molecular data and retroposon insertions placed hyraxes firmly in Afrotheria."
+    },
+    {
+     "claim": "Context: tusks grown from front teeth (incisors) and flat nails, as in elephants",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hyrax",
+     "note": "'The tusks of hyraxes develop from the incisor teeth as do the tusks of elephants'; 'flattened nails on the tips of their digits'."
+    },
+    {
+     "claim": "Context: Pallas first filed the rock hyrax with the guinea pigs in 1766",
+     "result": "ok",
+     "source": "https://species.wikimedia.org/wiki/Cavia_capensis",
+     "note": "Procavia capensis (Pallas, 1766), originally Cavia capensis, in Cavia Pallas 1766, the guinea-pig genus (Miscellanea zoologica p. 30)."
+    },
+    {
+     "claim": "Context: later naturalists took hyraxes for rodents or cousins of horses and rhinos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyrax",
+     "note": "Misclassified by morphologists as rodents or ungulates; perissodactyl link (Wikipedia footnote)."
+    }
+   ]
+  },
+  "36df0745fd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a crocodilian (the American crocodile) is the bird's closest living kin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crocodilia",
+     "note": "Crocodilia is 'the extant sister group to Aves'; Wikipedia: the two are the only known survivors of the Archosauria."
+    },
+    {
+     "claim": "Stem: one group of reptiles is 'much closer kin to birds than all the rest'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Archelosauria",
+     "note": "Turtles are the sister group to the archosaurs (Archelosauria), splitting about 255 million years ago, while crocodilians and birds split about 245-250 million years ago (genome study: more than 240 Ma). Crocodilians are closer than turtles, but not 'much' closer. Fix: drop 'much' ('find one group of reptiles closer kin to birds than all the rest')."
+    },
+    {
+     "claim": "Wrong: snapping turtle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Archelosauria",
+     "note": "Turtles are next-nearest (sister to archosaurs), still farther than crocodilians."
+    },
+    {
+     "claim": "Wrong: green anole; Burmese python",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crocodilia",
+     "note": "Lizards and snakes are lepidosaurs, outside Archelosauria."
+    },
+    {
+     "claim": "Context: birds and crocodilians are the only surviving archosaurs; the archosaurs held dinosaurs and pterosaurs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crocodilia",
+     "note": "Pterosaurs and dinosaurs are avemetatarsalian archosaurs."
+    },
+    {
+     "claim": "Context: crocodilians grind food in a gizzard and lay hard, chalky-shelled eggs like birds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crocodilia",
+     "note": "'a grinding gizzard'; 'hard shells made of calcium carbonate'."
+    }
+   ]
+  },
+  "94f87afc91": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Pterosaurs flew in the dinosaur age on wings of skin, as bats do",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pterosaur",
+     "note": "Late Triassic to end Cretaceous (about 228-66 Ma); wing a membrane of skin, muscle and other tissues to a lengthened fourth finger. 'Thin skin' is a fair grade-8 simplification (Grokipedia: 'a thin membrane of skin, muscle, and other tissues')."
+    },
+    {
+     "claim": "First animals with backbones known to fly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "'the first vertebrates known to have evolved powered, flapping flight'; Wikipedia 'earliest vertebrates known to have evolved powered flight'."
+    },
+    {
+     "claim": "Key: the herring gull (a bird) is the pterosaurs' closest living kin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pterosaur",
+     "note": "'more closely related to birds and other dinosaurs than to crocodiles or any other living reptile'; Grokipedia: ornithodirans with dinosaurs and birds."
+    },
+    {
+     "claim": "Wrong: saltwater crocodile",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pterosaur",
+     "note": "Crocodilians are more distant, as fellow archosaurs only."
+    },
+    {
+     "claim": "Wrong: fruit bat; green iguana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pterosaur",
+     "note": "A bat is a mammal; a lizard is a lepidosaur, farther than any archosaur."
+    },
+    {
+     "claim": "Context: not dinosaurs but on the dinosaurs' side; birds nearest living kin, crocodiles next; bat, pterosaur, bird and insect wings each arose separately",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Convergent_evolution",
+     "note": "Insects' wings evolved separately; birds and bats independently; pterosaurs independently (Wikipedia, as quoted in the fact sheet and consistent with the Pterosaur pages)."
+    }
+   ]
+  },
+  "a8a11f53dd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Spotted hyena clans of up to 80, led by females",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spotted_hyena",
+     "note": "Clans 'can consist of at most 80 individuals'; society matriarchal, females dominant. (Grokipedia gives 3-80 in one place and 10-90 in another; Wikipedia's 80 maximum is the common figure.)"
+    },
+    {
+     "claim": "Hunting in groups, hyenas chase a wildebeest or zebra 'for as far as two and a half kilometres'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Feeding_behavior_of_spotted_hyenas",
+     "note": "Wikipedia: adult wildebeest caught 'usually after 5 km chases'; zebra 'usually after a chase of 3 km'. Hyaenidae.org: chases 'often several kilometers', record 24 km after an eland. Only Grokipedia gives 500-2,500 m. 'As far as 2.5 km' wrongly caps it; also wildebeest are often hunted alone. Fix: 'Alone or in groups, hyenas chase a wildebeest or a zebra for several kilometres to run it down'."
+    },
+    {
+     "claim": "Front legs longer than hind legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyena",
+     "note": "'longer forelimbs compared to hindlimbs', sloping back."
+    },
+    {
+     "claim": "Key: the meerkat (a mongoose) is the closest living kin among the choices",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyena",
+     "note": "Hyaenidae is sister to Herpestidae (with the Malagasy euplerids); split about 29 Ma. The meerkat is a herpestid in Feliformia, nearer cats and hyenas than dogs (Grokipedia Meerkat, read)."
+    },
+    {
+     "claim": "Wrong: gray wolf; African wild dog",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyena",
+     "note": "Canids are caniforms; hyenas are feliforms, not close to dogs despite the look."
+    },
+    {
+     "claim": "Wrong: honey badger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Honey_badger",
+     "note": "A mustelid (Mustelidae, sister to otters, weasels and badgers): a caniform."
+    },
+    {
+     "claim": "Context: hyenas on the cat-like branch with cats, civets, mongooses; nearest kin mongooses; dog-like build arose separately",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyena",
+     "note": "Feliformia; resemblance to dogs not from close ancestry (Wikipedia Hyena: 'due to convergent evolution')."
+    },
+    {
+     "claim": "Context: binturong of Asia, nicknamed bearcat, is a civet on that branch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Binturong",
+     "note": "Viverridae, Paradoxurinae, Feliformia; South and Southeast Asia; the name implies no relation."
+    }
+   ]
+  },
+  "ec837bef14": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Red panda of the eastern Himalayas and southwestern China lives mostly on bamboo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_panda",
+     "note": "'native to the eastern Himalayas and southwestern China'; 'feeds primarily on bamboo'."
+    },
+    {
+     "claim": "False thumb grown from a wrist bone, as in the giant panda",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_panda",
+     "note": "Enlarged radial sesamoid; the giant panda evolved a similar structure independently."
+    },
+    {
+     "claim": "For more than 40 years the only animal called a panda",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_panda",
+     "note": "'the only animal known under this name for more than 40 years'."
+    },
+    {
+     "claim": "Key: the striped skunk is its closest living kin among the choices",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_panda",
+     "note": "Ailuridae is the earliest-diverging lineage of Musteloidea (skunks, raccoons, weasels); skunks are therefore closer than any bear, canid or primate."
+    },
+    {
+     "claim": "Wrong: giant panda",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_panda",
+     "note": "'not closely related to the giant panda, which is a bear'."
+    },
+    {
+     "claim": "Wrong: red fox; ring-tailed lemur",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_panda",
+     "note": "A canid (outside Musteloidea) and a primate."
+    },
+    {
+     "claim": "Context: only living member of its own family; Frédéric Cuvier named it in 1825; giant panda took the name decades later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_panda",
+     "note": "Sole living ailurid (Grokipedia); Cuvier described it in 1825; giant panda scientifically named 1869 (Grokipedia)."
+    }
+   ]
+  },
+  "4ac35437a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Thylacine: striped marsupial of Tasmania, nicknamed Tasmanian wolf",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thylacine",
+     "note": "Also Tasmanian tiger and marsupial wolf; 15-20 dark stripes."
+    },
+    {
+     "claim": "Douglass Rovinsky's team at Monash University 3D-scanned hundreds of skulls from 56 carnivorous mammal species to infer how the thylacine hunted",
+     "result": "ok",
+     "source": "https://lens.monash.edu/like-a-jackal-in-wolfs-clothing-the-tasmanian-tiger-was-no-wolfish-predator/",
+     "note": "'scanned hundreds of skulls from 56 different species of carnivorous mammals' with hand-held 3D scanners; Rovinsky (PhD candidate), Justin Adams and Alistair Evans, Monash; BMC Ecology and Evolution, April 2021."
+    },
+    {
+     "claim": "Key: African jackals",
+     "result": "ok",
+     "source": "https://lens.monash.edu/like-a-jackal-in-wolfs-clothing-the-tasmanian-tiger-was-no-wolfish-predator/",
+     "note": "Strong convergence with African jackals and South American 'foxes' (abstract: significant convergence with both; 'lesser support for the coyote and red fox')."
+    },
+    {
+     "claim": "Wrong: gray wolves; Australian dingoes",
+     "result": "ok",
+     "source": "https://lens.monash.edu/like-a-jackal-in-wolfs-clothing-the-tasmanian-tiger-was-no-wolfish-predator/",
+     "note": "'no meaningful level of convergence with either the grey wolf or the dingo'."
+    },
+    {
+     "claim": "Wrong: red foxes",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8059158",
+     "note": "Only 'lesser support' / 'a small degree' of convergence with the red fox: not the closest match. (Abstract read via search results; PMC blocks the fetch.)"
+    },
+    {
+     "claim": "Context: jackals and South American foxes are mid-sized canids taking prey less than half their size; no meaningful match with wolf or dingo; small prey such as pademelons and bandicoots",
+     "result": "ok",
+     "source": "https://lens.monash.edu/like-a-jackal-in-wolfs-clothing-the-tasmanian-tiger-was-no-wolfish-predator/",
+     "note": "Pademelons, bettongs, bandicoots, young wallabies; abstract: mid-sized canids that mainly take prey less than half their body size."
+    },
+    {
+     "claim": "Context: closest living kin the Tasmanian devil and quolls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thylacine",
+     "note": "Thylacinidae 'sister group to Dasyuridae' (quolls and devils); Wikipedia: other Dasyuromorphia including the Tasmanian devil."
+    },
+    {
+     "claim": "Context: last known thylacine died in a zoo in Hobart in 1936",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thylacine",
+     "note": "Hobart (Beaumaris) Zoo, 7 September 1936."
+    }
+   ]
+  },
+  "67221a99e8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sugar glider of southeastern Australia; nocturnal; glides on skin from front to hind legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sugar_glider",
+     "note": "After the recent three-way split, native only to part of southeastern Australia; nocturnal; patagium fifth fore digit to first hind digit."
+    },
+    {
+     "claim": "Southern flying squirrel of North America; nocturnal; patagium front to rear legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southern_flying_squirrel",
+     "note": "Sciuridae, Rodentia; eastern North America; 'They are nocturnal'."
+    },
+    {
+     "claim": "Key: the koala (same order, Diprotodontia)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Diprotodontia",
+     "note": "Sugar glider (Petauridae, Phalangeriformes) and koala (Vombatiformes) are both Diprotodontia; the only marsupial among the choices."
+    },
+    {
+     "claim": "Wrong: the flying squirrel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Convergent_evolution",
+     "note": "Flying squirrels are placentals, sugar gliders marsupials; alike by convergence."
+    },
+    {
+     "claim": "Wrong: the colugo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colugo",
+     "note": "Order Dermoptera, Southeast Asia; nearest living relatives are primates."
+    },
+    {
+     "claim": "Wrong: the bushbaby",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galago",
+     "note": "Small nocturnal primate of sub-Saharan Africa; leaps, does not glide."
+    },
+    {
+     "claim": "Context: marsupial with pouch, same order as koala, wombats, kangaroos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Diprotodontia",
+     "note": "Vombatiformes (koalas, wombats), Phalangeriformes (gliders), Macropodiformes (kangaroos); female sugar glider has a pouch (Wikipedia)."
+    }
+   ]
+  },
+  "b45b70fe7f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "North American porcupine ranges Alaska to northern Mexico, climbs trees, eats bark and evergreen needles in winter, up to 30,000 barbed quills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_porcupine",
+     "note": "All four stated on the page ('up to 30,000 quills', 'sharp, barbed quills')."
+    },
+    {
+     "claim": "Key: guinea pigs and chinchillas (caviomorphs)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caviomorpha",
+     "note": "Caviomorpha holds Erethizontidae, Caviidae (cavies, capybaras) and Chinchillidae; Old World porcupines are outside it."
+    },
+    {
+     "claim": "Wrong: porcupines of Africa and Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Porcupine",
+     "note": "The two families are 'not closely related'; New World porcupines 'evolved their spines independently' (Grokipedia: quills convergent)."
+    },
+    {
+     "claim": "Wrong: beavers and muskrats; squirrels and chipmunks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caviomorpha",
+     "note": "Not hystricognaths at all; farther than any caviomorph."
+    },
+    {
+     "claim": "Context: ancestors most likely rafted from Africa to South America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caviomorpha",
+     "note": "'The most common hypothesis' is an Atlantic crossing from Africa, on rafts; 'most likely' matches."
+    },
+    {
+     "claim": "Context: Old World porcupines, hedgehogs and echidnas each grew spines separately; none shares a spiny ancestor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Porcupine",
+     "note": "Hedgehogs, echidnas and tenrecs 'none of which share any spiny ancestors'; convergent evolution."
+    }
+   ]
+  },
+  "5d03e0befb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Ant-eating mammals on four continents with long sticky tongues, some toothless",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pangolin",
+     "note": "Pangolins (Africa, Asia) and the giant anteater (Central and South America) are toothless; numbat (Australia) has tiny nonfunctional teeth; aardvark (Africa) has cheek teeth. Four continents hold."
+    },
+    {
+     "claim": "Key: the pangolin is closest kin of cats and dogs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pangolin",
+     "note": "Sister to Carnivora, together Ferae; the old link to Xenarthra came from convergent ant-eating traits."
+    },
+    {
+     "claim": "Wrong: numbat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Numbat",
+     "note": "A marsupial (Myrmecobiidae, Dasyuromorphia)."
+    },
+    {
+     "claim": "Wrong: giant anteater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_anteater",
+     "note": "Pilosa with the sloths (Xenarthra)."
+    },
+    {
+     "claim": "Wrong: aardvark",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aardvark",
+     "note": "An afrothere, far from the carnivorans."
+    },
+    {
+     "claim": "Context: pangolins' nearest kin the carnivores; long grouped with the anteaters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pangolin",
+     "note": "As stated."
+    },
+    {
+     "claim": "Context: giant anteater's nearest kin the sloths; numbat a marsupial",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_anteater",
+     "note": "Sloths are its closest living relatives (split 40-50 Ma); numbat a marsupial (Wikipedia)."
+    },
+    {
+     "claim": "Context: 'the aardvark's [nearest kin] are the elephants and hyraxes'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Aardvark",
+     "note": "Wikipedia: 'The closest living relatives of the aardvark are the elephant shrews, Tenrecidae, and golden moles' (Afroinsectiphilia); elephants and hyraxes are only fellow afrotheres (Grokipedia says no more than 'common ancestry with mammals like elephants and hyraxes'). Fix: 'the aardvark's are the elephant shrews, tenrecs and golden moles of Africa, on the branch that also holds the elephants'."
+    }
+   ]
+  },
+  "edcf893a53": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Johan Lindgren's team studied a Stenopterygius about 180 million years old from Holzmaden, Germany",
+     "result": "ok",
+     "source": "https://news.ncsu.edu/?p=479853",
+     "note": "Led by Johan Lindgren (Lund University); about 180 million years old; Holzmaden quarry; Nature, December 2018. National Geographic agrees."
+    },
+    {
+     "claim": "Remnants of its skin were still flexible",
+     "result": "ok",
+     "source": "https://news.ncsu.edu/?p=479853",
+     "note": "'still flexible remnants of the original scaleless skin'."
+    },
+    {
+     "claim": "Key: smooth, with blubber beneath, like a dolphin's",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/incredible-jurassic-ichthyosaur-fossil-preserves-skin-blubber",
+     "note": "Scaleless skin underlain by insulating blubber (paper; NC State); National Geographic: a fatty layer roughly where dolphins carry blubber. Other scientists dispute the protein (antibody) results, but an outside expert called the blubber evidence 'quite convincing'; the key states the paper's finding fairly."
+    },
+    {
+     "claim": "Wrong: scaly with bony plates, like a crocodile's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Osteoderm",
+     "note": "Crocodilians carry osteoderms (keeled bony plates) in dorsal and ventral armour; the ichthyosaur's skin was scaleless."
+    },
+    {
+     "claim": "Wrong: rough with tooth-like scales, like a shark's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Placoid_scale",
+     "note": "Shark skin is covered in placoid scales homologous with teeth, sandpaper-rough; not this ichthyosaur's."
+    },
+    {
+     "claim": "Wrong: covered in small scales, like a lizard's",
+     "result": "ok",
+     "source": "https://news.ncsu.edu/?p=479853",
+     "note": "This specimen's body skin was scaleless. (Some ichthyosaur flippers carry scales or other skin ornaments, e.g. the 2025 Temnodontosaurus flipper with its serrated trailing edge; the stem asks about this animal's skin, so the choice stays wrong. Keep 'its skin' if the stem is edited.)"
+    },
+    {
+     "claim": "Context: blubber suggests it kept its body warm as a dolphin does",
+     "result": "ok",
+     "source": "https://news.ncsu.edu/?p=479853",
+     "note": "NC State: blubber suggests the animal was warm-blooded; National Geographic: steady body temperature, not conclusive. 'Suggests' is the right hedge."
+    },
+    {
+     "claim": "Context: shark skin rough with tooth-like scales; crocodile's back has plates of bone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Placoid_scale",
+     "note": "As above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "11 questions: 8 ok, 2 error, 1 uncertain. Errors are in a stem detail (a8a11f53dd: hyena chase distance capped at 2.5 km, when sources give 3-5 km typical and 24 km recorded) and a context line (5d03e0befb: the aardvark's nearest kin are elephant shrews, tenrecs and golden moles, not elephants and hyraxes); both keys stand. Uncertain: 36df0745fd says crocodilians are 'much' closer kin to birds than all other reptiles, but turtles are the archosaurs' sister group and split only some 5-15 million years earlier; drop 'much'. The PNAS hippo paper and the thylacine paper's full texts on PMC were blocked by a verification page; their abstracts and loci were read through Europe PMC records, search results and press accounts (NYT 1999, Monash Lens 2021). No question keys a fact the listed sibling units or the science/history/geography/cooking notes own, as far as the lead's notes show."
+}

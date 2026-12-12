@@ -1,0 +1,102 @@
+{
+ "unit": "partners-shaped-together",
+ "questions": {
+  "0fdf79a41a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: in his 1862 orchid book Darwin predicted MOTHS in Madagascar with probosces 'capable of extension to a length of between ten and eleven inches'", "result": "ok", "source": "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html", "note": ""},
+    {"claim": "Wrong choices butterfly, bee, fly: Darwin named moths, not any of these; Wallace narrowed it to a hawk (sphinx) moth", "result": "ok", "source": "https://grokipedia.com/page/Xanthopan", "note": ""},
+    {"claim": "James Bateman sent Darwin the flowers (Darwin: 'several flowers sent me by Mr. Bateman'); the orchid is the star-shaped Angraecum sesquipedale of Madagascar", "result": "ok", "source": "https://darwinproject.ac.uk/DCP-LETT-3411", "note": ""},
+    {"claim": "Spur about 29 cm with nectar only in the bottom 4 cm (Darwin: nectaries 'eleven and a half inches long', only the lower 'inch and a half' filled with nectar)", "result": "ok", "source": "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html", "note": ""},
+    {"claim": "Quote 'Good Heavens what insect can suck it' written to a friend (J. D. Hooker, letter of 25-26 January 1862, DCP-LETT-3411)", "result": "ok", "source": "https://darwinproject.ac.uk/DCP-LETT-3411", "note": ""},
+    {"claim": "Context: prediction 25-28 cm (10-11 inches); Wallace backed him in 1867 ('Creation by Law') and named a sphinx/hawk moth", "result": "ok", "source": "https://www.nhm.ac.uk/discover/news/2021/september/moth-predicted-to-exist-by-darwin-and-wallace-becomes-a-new-species.html", "note": ""},
+    {"claim": "Context: 1903, Rothschild and Jordan named the Madagascan hawk moth praedicta, 'predicted'; its tongue runs 15-28.5 cm", "result": "ok", "source": "https://www.nhm.ac.uk/discover/news/2021/september/moth-predicted-to-exist-by-darwin-and-wallace-becomes-a-new-species.html", "note": "'with just such a tongue' is loose (average about 20.8 cm, longest 28.5 cm, against Darwin's 25-28 cm); 'with a tongue long enough to reach the nectar' would be tighter. Not an error."},
+    {"claim": "Context: in the 1990s Lutz Wasserthal recorded the moth at the orchid by night with night-vision cameras (Wasserthal caught a male with pollinia in 1992; infra-red cinematography and photographs published 1993-1997)", "result": "ok", "source": "https://agris.fao.org/search/en/records/65de309c0f3e94b9e5cba037", "note": ""}
+   ]
+  },
+  "410bf9e3be": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: by Darwin's reasoning, plants whose long nectaries compelled moths to insert their probosces up to the very base were best fertilised and yielded most seed (the 'race in gaining length')", "result": "ok", "source": "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html", "note": ""},
+    {"claim": "Wrong: 'The moth gets less nectar, so it visits more flowers' is not Darwin's argument", "result": "ok", "source": "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html", "note": ""},
+    {"claim": "Wrong: 'The nectar lies deeper, where it cannot dry out' (Darwin says the deep nectar is safe from other insects, nothing about drying)", "result": "ok", "source": "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html", "note": ""},
+    {"claim": "Wrong: 'The moth's tongue tip brushes pollen down the spur' (the pollinia fix to the proboscis 'near the base', not the tip)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Angraecum_sesquipedale", "note": ""},
+    {"claim": "Context: needles and bristles failed; 'only a rod pushed right down into the spur came out with them stuck on'", "result": "error", "source": "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html", "note": "Darwin's bristles and needles also went 'down the open entrance into the nectary'. What worked was a thicker rod: he reasoned the moth has 'a proboscis thick at the base', took 'a cylinder, one-tenth of an inch in diameter' and 'pushed it down through the cleft in the rostellum' at the spur's mouth. Pressing down the rostellum made its sticky strips clasp the rod. He never says the rod went right down the spur. Fix: 'Darwin's thin needles and bristles never freed the orchid's sticky pollen packets; only a rod as thick as a big moth's tongue near its base, pushed down through a slit at the spur's mouth, came out with them stuck on.'"},
+    {"claim": "Context: a moth must press in as far as it can to drain the nectar at the bottom, and the packets stick near the base of its tongue; a moth whose tongue outreached the spur could sip without touching them", "result": "ok", "source": "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html", "note": "Darwin: 'pollinia affixed to it near the base'; small moths drinking from a full nectary 'would not benefit the plant'. The outreaching moth is a fair step from his reasoning."}
+   ]
+  },
+  "48c89a1473": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: male pollinating fig wasps emerge first, mate with the females still in their galls, then chew one or more exit holes through the fig wall", "result": "ok", "source": "https://www.sciencedaily.com/releases/2011/12/111201105355.htm", "note": ""},
+    {"claim": "Stem: males hatch first, are wingless and short-lived; winged females are still inside their galls", "result": "ok", "source": "https://grokipedia.com/page/Fig_wasp", "note": ""},
+    {"claim": "Wrong: 'Gathers pollen for the females' (the females gather it into their own pockets)", "result": "ok", "source": "https://grokipedia.com/page/Fig_wasp", "note": ""},
+    {"claim": "Wrong: 'Fights off wasps of other kinds' (pollinator males are placid and cooperate; the fighting males are non-pollinating fig wasps, and they fight males of their own kind)", "result": "ok", "source": "https://www.sciencedaily.com/releases/2011/12/111201105355.htm", "note": ""},
+    {"claim": "Wrong: 'Feeds the females with juice he sucks from the fig' (no source reports this)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fig_wasp", "note": ""},
+    {"claim": "Context: Nazia Suleman's team (Suleman, Raja and Compton 2011, Ficus montana) found no exit hole in the 26 figs with no males; only winged females fly off with pollen", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3367739", "note": "PMC page was behind a browser check; the 26-fig sentence was confirmed from the search engine's quote of the PMC text, and the cooperation from the ScienceDaily release."}
+   ]
+  },
+  "da8b7b8fa1": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: in actively pollinated figs the trees aborted (dropped) more figs entered by pollen-free wasps, killing the young inside", "result": "ok", "source": "https://www.news.cornell.edu/stories/2010/01/figs-kill-wasp-larvae-when-wasps-do-not-pollinate-figs", "note": ""},
+    {"claim": "Stem: in many figs the female stores pollen in pockets on her thorax (active pollination is the main mode)", "result": "ok", "source": "https://grokipedia.com/page/Fig_wasp", "note": ""},
+    {"claim": "Stem: Jandér and Herre opened nearly ripe figs and removed all male (pollen) flowers before the females emerged; single wasps put into receptive figs; natural populations near the Panama Canal; six species pairs", "result": "ok", "source": "https://www.sciencedaily.com/releases/2010/01/100114143513.htm", "note": "Method and Panama Canal site confirmed from the search engine's reading of the paper (PMC2871839, behind a browser check); one wasp per fig in a mesh bag from the EurekAlert release."},
+    {"claim": "Wrong: 'ripened like the rest' (true only for passively pollinated species, which the stem excludes; kept P- figs also raised fewer wasps)", "result": "ok", "source": "https://www.eurekalert.org/news-releases/768067", "note": ""},
+    {"claim": "Wrong: 'ripened early, setting the young free' and 'made seeds anyway using the fig's own pollen' (no such result)", "result": "ok", "source": "https://www.news.cornell.edu/stories/2010/01/figs-kill-wasp-larvae-when-wasps-do-not-pollinate-figs", "note": ""},
+    {"claim": "Context: no penalty in passively pollinated kinds; cheats rarest where sanctions strongest", "result": "ok", "source": "https://www.news.cornell.edu/stories/2010/01/figs-kill-wasp-larvae-when-wasps-do-not-pollinate-figs", "note": ""}
+   ]
+  },
+  "d24487ef9f": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: after laying eggs in the ovary she takes some pollen from under her chin and puts it on the stigma", "result": "ok", "source": "https://www.fs.usda.gov/wildflowers/pollinators/pollinator-of-the-month/yucca_moths.shtml", "note": ""},
+    {"claim": "Stem: tentacles around her mouth; pollen scraped and shaped into a lump under her chin; ball up to 10% of her weight; a few eggs in the ovary", "result": "ok", "source": "https://uwm.edu/field-station/bug-of-the-week/yucca-moth/", "note": ""},
+    {"claim": "Wrong: 'Eats some of it' (adults do not eat)", "result": "ok", "source": "https://uwm.edu/field-station/bug-of-the-week/yucca-moth/", "note": ""},
+    {"claim": "Wrong: 'Packs it beside her eggs as food' and 'Keeps all of it' (the pollen goes on the stigma; the larvae eat seeds)", "result": "ok", "source": "https://www.fs.usda.gov/wildflowers/pollinators/pollinator-of-the-month/yucca_moths.shtml", "note": ""},
+    {"claim": "Context: adults do not eat; the caterpillars eat only some of the seeds; a flower with too many eggs tends to be dropped, starving them", "result": "ok", "source": "https://uwm.edu/field-station/bug-of-the-week/yucca-moth/", "note": ""},
+    {"claim": "Context: 'She pollinates the flower on purpose, so that it grows the seeds her caterpillars will feed on'", "result": "uncertain", "source": "https://www.fs.usda.gov/wildflowers/pollinators/pollinator-of-the-month/yucca_moths.shtml", "note": "Scientists do call this 'deliberate' or active pollination, but 'on purpose, so that...' reads as the moth intending an outcome (the spec's anthropomorphism rule). Fix: 'Her pollinating is no accident: it makes the flower grow the seeds her caterpillars will feed on; adult yucca moths do not eat at all.'"}
+   ]
+  },
+  "7c570c09d4": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: where landmarks were shifted 20 cm east (seeds left in place), the birds' search shifted east by 20 cm", "result": "ok", "source": "https://pigeon.psy.tufts.edu/asc/Balda/Default.htm", "note": ""},
+    {"claim": "Stem: Vander Wall (1982) used a large outdoor aviary; most caches were made within 5 cm of conspicuous large objects (rocks among them)", "result": "ok", "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Finding_Hidden_Caches.html", "note": "The 5 cm detail is from the ScienceBase abstract as quoted by the search engine (the page itself returned 403)."},
+    {"claim": "Stem: tens of thousands of seeds a season (22,000-33,000 in a heavy year; up to 98,000), many recovered months later", "result": "ok", "source": "https://en.wikipedia.org/wiki/Clark%27s_nutcracker", "note": ""},
+    {"claim": "Wrong choices: on top of the seeds, at random, nowhere (all contradicted by the result)", "result": "ok", "source": "https://pigeon.psy.tufts.edu/asc/Balda/Default.htm", "note": ""},
+    {"claim": "Context: on the edge, where some landmarks moved and others did not, search was in between; caches found up to nine months later in the wild", "result": "ok", "source": "https://en.wikipedia.org/wiki/Clark%27s_nutcracker", "note": ""}
+   ]
+  },
+  "49621648fa": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: agoutis are the only mammals in their range able to open the Brazil nut husk; they eat some seeds and bury others", "result": "ok", "source": "https://nationalzoo.si.edu/animals/red-rumped-agouti", "note": "No source found for capuchins, macaws, squirrels or peccaries opening the fruit."},
+    {"claim": "Stem: fruit 10-15 cm across, shell 8-12 mm thick, 8-24 seeds", "result": "ok", "source": "https://en.wikipedia.org/wiki/Brazil_nut", "note": "Grokipedia gives 10-25 seeds; 8 to 24 matches Wikipedia."},
+    {"claim": "Stem: a seed left shut in the shell never grows into a tree", "result": "ok", "source": "https://www.nwf.org/Magazines/National-Wildlife/2000/The-Agouti-s-Nutty-Friend", "note": "Ortiz: if agoutis did not free the nuts from the pod, 'the trees would never sprout'."},
+    {"claim": "Wrong: paca, peccary, coati cannot open the fruit (pacas and peccaries raid agouti stores)", "result": "ok", "source": "https://www.nwf.org/Magazines/National-Wildlife/2000/The-Agouti-s-Nutty-Friend", "note": ""},
+    {"claim": "Context: gnaws in at a small hole at one end; buries the rest for lean times; unrecovered seeds can sprout; pacas steal buried nuts but cannot open the fruit", "result": "ok", "source": "https://en.wikipedia.org/wiki/Brazil_nut", "note": ""}
+   ]
+  },
+  "4472c89d30": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: Renner's team (Abrahamczyk, Souto-Vilarós and Renner 2014) found the sword-bill dependence lost several times, some lines switching to bats and others to short-billed hummingbirds (13 and 4 of 17 short-tubed species)", "result": "ok", "source": "https://phys.org/news/2014-10-evolutionary-cul-de-sac.html", "note": ""},
+    {"claim": "Stem: about 37 of the 62-64 Tacsonia passionflowers of the high Andes are pollinated only by the sword-billed hummingbird; tubes 6-14 cm", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4213610", "note": "Paper: 'approximately 37 of the 62-64 species ... pollinated primarily or exclusively' by the bird, and it is 'the only pollinator capable of depositing pollen grains on the stigmas'."},
+    {"claim": "Stem: 'a bill up to 11 cm long'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird", "note": "The 2014 paper says bills up to 11 cm, but Wikipedia and Grokipedia both give 8-12 cm, so 'up to 11' understates the longest. Fix: 'with a bill 8 to 12 cm long' (or 'a bill longer than its body')."},
+    {"claim": "Wrong: 'Every branch kept the bird' (contradicted); 'Each branch had its own sword-billed hummingbird' (Ensifera has one species); 'began only a few thousand years ago' (about 11 million years)", "result": "ok", "source": "https://grokipedia.com/page/Sword-billed_hummingbird", "note": ""},
+    {"claim": "Context: long tubes arose about 11 million years ago; bat lines have shorter tubes and paler greenish-white flowers; one sword-billed species; the only bird with a bill longer than the rest of its body, tail aside", "result": "ok", "source": "https://idw-online.de/en/news605884", "note": ""}
+   ]
+  },
+  "9b22cb2537": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: cassowary gut passage raised Ryparosa germination from 4% to 92% (Webber and Woodrow 2004, Functional Plant Biology 31: 505-516)", "result": "ok", "source": "https://aff.org.au/?p=1089", "note": ""},
+    {"claim": "Stem: Ryparosa (now R. kurrangii) is a rare tree of the Daintree lowlands, north-eastern Australia, with large fleshy fruits; seeds passed whole hours later (typically 3-4 h; range about 1-28 h)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ryparosa_kurrangii", "note": ""},
+    {"claim": "Wrong choices 4, 1 and 0 in 100 all differ from the 92% result", "result": "ok", "source": "https://www.nationalgeographic.com/magazine/article/cassowaries", "note": ""},
+    {"claim": "Context: simulated treatments could not match it; the cassowary is the only large frugivore of Australia's tropical rainforests; gentle digestion leaves seeds intact", "result": "ok", "source": "https://ris.cdu.edu.au/ws/portalfiles/portal/74090234/Austral_Ecology_2023_Campbell_The_southern_cassowary_Casuarius_casuarius_johnsonii_remains_an_important_disperser.pdf", "note": "National Geographic confirms the gentle digestion and the small fruit-eaters being too small to carry big fruits far."}
+   ]
+  }
+ },
+ "unit_notes": "Checked on the web 2026-12-12. Primary sources were read where they opened: Darwin's 1862 Orchids at darwin-online and the Darwin Correspondence Project letter. PMC pages for Suleman 2011, Jandér and Herre 2010 and Abrahamczyk 2014 were behind a browser check, so their details were confirmed from search-engine quotes of those pages plus press releases. No question keys a cooking fig-wasp fact (scent, ostiole wings, ficin) or the cassowary's claw."
+}

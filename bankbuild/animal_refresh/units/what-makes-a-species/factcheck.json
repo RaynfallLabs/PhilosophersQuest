@@ -1,0 +1,429 @@
+{
+ "unit": "what-makes-a-species",
+ "questions": {
+  "0537c7d8ac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a hinny's father is a horse (stallion), its mother a donkey (jenny)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hinny",
+     "note": "Grokipedia Hinny agrees (https://grokipedia.com/page/Hinny)."
+    },
+    {
+     "claim": "Wrong: a donkey father and a horse mother (that is the mule, the reverse cross)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mule",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: zebra father and donkey mother (a zonkey); zebra father and horse mother (a zorse)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zebroid",
+     "note": ""
+    },
+    {
+     "claim": "Stem: mules far more common than hinnies, the hinny a harder cross to get",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mule",
+     "note": "Wikipedia Mule: 'the mule is easier to obtain and more common than the hinny'; Grokipedia Hinny: rarer 'largely because breeding them is more challenging' (lower conception rates)."
+    },
+    {
+     "claim": "Context: hinnies usually a little smaller than mules, with shorter ears",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hinny",
+     "note": "'generally smaller than a mule, with shorter ears and a lighter head'. Grokipedia's Appearance section is inconsistent on ears, but its intro and Wikipedia agree."
+    },
+    {
+     "claim": "Context: a zebra father is the usual way round; zorse = zebra x horse mare, zonkey = zebra x donkey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zebroid",
+     "note": "'In most cases, the sire is a zebra stallion but not every time.'"
+    }
+   ]
+  },
+  "f71abb0dcd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Liger = male lion x tigress; found only in captivity; wild lions and tigers almost never meet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liger",
+     "note": "Ranges overlapped historically (Gir, Caspian tiger in Iran) but not today; Grokipedia: 'No verified wild ligers exist'."
+    },
+    {
+     "claim": "Key: ligers usually grow bigger than either parent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liger",
+     "note": "'ligers typically grow larger than either parent species, unlike tigons'; Grokipedia agrees."
+    },
+    {
+     "claim": "Wrong: between parents / smaller than either / about as big as the lion father",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liger",
+     "note": "Ligers exceed both lions and tigers in weight; none of the three is defensible."
+    },
+    {
+     "claim": "Context: Hercules, 418 kg (922 lb), named by Guinness the largest living cat",
+     "result": "ok",
+     "source": "https://www.guinnessworldrecords.com/world-records/largest-living-cat",
+     "note": "Guinness page still lists Hercules, 418.2 kg, Myrtle Beach Safari, 'When: 2013'. He was born in 2002; if he dies the record title may lapse, so 'Guinness World Records named ... in 2013' would survive a change."
+    },
+    {
+     "claim": "Context: the tigon (tiger father, lioness mother) grows no bigger than its parents",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tigon",
+     "note": "'Tigons do not exceed the size of their parents' original species'; no dwarfism."
+    },
+    {
+     "claim": "Context: genes acting differently by which parent passed them on may help explain it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liger",
+     "note": "Wikipedia: imprinted genes 'may be a factor'; told as a hypothesis, fine."
+    }
+   ]
+  },
+  "16178af9b9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: bold stripes on head and neck fading to plain brown over back and rump",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quagga",
+     "note": "Stripes fade 'until disappearing along the back'; 'The rear was brown and without stripes'. Grokipedia agrees."
+    },
+    {
+     "claim": "Stem: the last one died at a zoo in Amsterdam in 1883",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Quagga",
+     "note": "12 August 1883, Natura Artis Magistra, Amsterdam."
+    },
+    {
+     "claim": "Stem: a century later, dried muscle on a museum skin gave the first DNA read from an extinct animal",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A6504142&format=json&resultType=core",
+     "note": "Higuchi et al., Nature 1984: dried muscle from a museum specimen; Leonard et al. 2005: 'the first extinct species from which genetic information was retrieved'."
+    },
+    {
+     "claim": "Key: DNA shows the quagga is a plains zebra (subspecies) with fewer stripes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quagga",
+     "note": "Equus quagga quagga; 2005 study confirmed subspecific status; 2018 study confirmed it a member of the plains zebra species."
+    },
+    {
+     "claim": "Wrong: a species of its own / a zebra-horse cross / a striped African wild ass",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A17148190&format=json&resultType=core",
+     "note": "Leonard 2005: very recently diverged from the plains zebra; Higuchi 1987: no support for the horse as closest kin."
+    },
+    {
+     "claim": "Context: DNA from eight quaggas; split 120,000 to 290,000 years ago; first named a species of its own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quagga",
+     "note": "Eight quaggas from the Leonard 2005 abstract (Europe PMC); dates from Wikipedia and Grokipedia; 'originally classified as a distinct species, Equus quagga'."
+    },
+    {
+     "claim": "Context: the 1984 study placed it nearer the zebras than to horses OR WILD ASSES",
+     "result": "uncertain",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22extinct%20quagga%22%20AND%20PUB_YEAR%3A1987&format=json&resultType=core",
+     "note": "No source found for wild asses. The 1984 abstract compares the quagga only with a mountain zebra; Wikipedia and Leonard 2005 say only 'more closely related to zebras than to horses'; the horse and plains zebra comparison came in Higuchi 1987, and no source mentions an ass. Fix: 'The 1984 study had already placed it nearer to the zebras than to horses.'"
+    }
+   ]
+  },
+  "d9b4ed7cec": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Kekaimalu was 'the first wholphin known'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Wholphin",
+     "note": "Wikipedia: the first recorded wholphin was a male calf born at Tokyo SeaWorld in 1981 that died after about 200 days; Kekaimalu is 'the first wholphin in the United States and the first to survive'. Grokipedia also calls the 1981 Tokyo calf 'the first documented captive wholphin' (its own intro contradicts itself). Fix: 'Kekaimalu, the first wholphin known to survive, was born...'."
+    },
+    {
+     "claim": "Stem: born at Sea Life Park, Hawaii, in 1985 to Punahele, a bottlenose dolphin who shared a pool with a much bigger male of another kind",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wholphin",
+     "note": "15 May 1985; father a 14-foot, 2,000-pound male false killer whale, mother a 6-foot bottlenose."
+    },
+    {
+     "claim": "Stem: size, colour and number of teeth between her parents",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wholphin",
+     "note": ""
+    },
+    {
+     "claim": "Key: her father was a false killer whale",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wholphin",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: killer whale / short-finned pilot whale / beluga",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wholphin",
+     "note": "None is her father."
+    },
+    {
+     "claim": "Context: the false killer whale is an oceanic dolphin (Delphinidae), as are the killer whale and the pilot whales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oceanic_dolphin",
+     "note": "The six 'blackfish' are dolphins commonly called whales; adults about 5-6 m (Grokipedia False killer whale), so 'large' holds."
+    },
+    {
+     "claim": "Context: 66 teeth, between a bottlenose's 88 and a false killer whale's 44",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wholphin",
+     "note": "Grokipedia gives the same counts."
+    }
+   ]
+  },
+  "628831c4c5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Caspian tiger in reed beds and riverside forests from eastern Turkey to Central Asia; died out in the 20th century",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caspian_tiger",
+     "note": "'sparse forests and riverine corridors', reed beds; eastern Turkey to Central Asia and Xinjiang; last records 1940s-1970s (a 1998 Afghan sighting is still 20th century); assessed extinct 2003."
+    },
+    {
+     "claim": "Stem: Carlos Driscoll's team read DNA from 20 museum Caspian tigers",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125",
+     "note": "20 of 23 museum samples sequenced (Driscoll et al., PLoS ONE 2009)."
+    },
+    {
+     "claim": "Stem: the samples were 'bones and skins'",
+     "result": "uncertain",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125",
+     "note": "The paper says 'Bone fragments or pieces of tissue, about 0.4 cm2'; Wikipedia says 'bone and tissue samples'. Skin is likely but not stated. Fix: 'from the bones and tissue of 20 Caspian tigers kept in museums'."
+    },
+    {
+     "claim": "Key: the Siberian (Amur) tiger carries almost the same DNA (closest living relative)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caspian_tiger",
+     "note": "'the Siberian tiger is their closest living relative'; Grokipedia: mtDNA 'nearly identical'."
+    },
+    {
+     "claim": "Wrong: Bengal, Sumatran, Malayan tigers",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125",
+     "note": "The paper found no close affinity with Bengal tigers and rejected the southern (Indian) route; Sumatran and Malayan are not closest either."
+    },
+    {
+     "claim": "Context: 'the Caspian tigers differed from every living Siberian tiger by a single letter'",
+     "result": "error",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125",
+     "note": "Only 17 of the 20 Caspian tigers carried the main type that is one letter from the Amur tigers' single type; the other three each had one further letter of their own (two from Amur). Fix: 'most of the Caspian tigers differed from every living Siberian tiger by a single letter'."
+    },
+    {
+     "claim": "Context: ancestors spread west from eastern China along the Silk Road (Gansu corridor) less than 10,000 years ago, not up from India",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125",
+     "note": "'effectively ruling out the Southern-route hypothesis'."
+    },
+    {
+     "claim": "Context: Bengal and Siberian tigers one species, Panthera tigris; subspecies count debated",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caspian_tiger",
+     "note": "Cat Specialist Group 2017 lumps mainland tigers as P. t. tigris; a 2018 genomic study found six clades."
+    },
+    {
+     "claim": "Context: Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old range",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caspian_tiger",
+     "note": "Two Amur tigers (Bodhana and Kuma) moved from the Netherlands to Ile-Balkhash in September 2024; Wikipedia reports Amur tigers released there in July and October 2026."
+    }
+   ]
+  },
+  "35e296926e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the two look almost alike; chiffchaff's song repeats its name, willow warbler's runs down the scale",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Willow_warbler",
+     "note": "Willow warbler: 'a simple repetitive descending whistle'; chiffchaff name onomatopoeic from its 'chiff-chaff' song (https://en.wikipedia.org/wiki/Common_chiffchaff)."
+    },
+    {
+     "claim": "Stem: both nest in the woods of Europe in summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_chiffchaff",
+     "note": "Both are birds 'of open woodlands' breeding across Europe (and Asia)."
+    },
+    {
+     "claim": "Key: willow warbler winters mostly south of the Sahara, chiffchaff mostly by the Mediterranean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Willow_warbler",
+     "note": "Willow warbler: 'almost all of the population wintering in sub-Saharan Africa'; chiffchaff 'mainly winters ... around the Mediterranean and in North Africa' (Common chiffchaff). 'Mostly' in the stem covers chiffchaffs wintering elsewhere."
+    },
+    {
+     "claim": "Wrong: the reverse; both sub-Saharan; both Mediterranean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Common_chiffchaff",
+     "note": "None fits the two birds' main wintering grounds."
+    },
+    {
+     "claim": "Context: some willow warblers reach southern Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Willow_warbler",
+     "note": "yakutensis up to 12,000 km from eastern Siberia to southern Africa."
+    },
+    {
+     "claim": "Context quote: Gilbert White, 1768, three distinct species that 'constantly and invariably use distinct notes'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/1408/pg1408.txt",
+     "note": "Letter XIX to Pennant, Selborne, Aug. 17, 1768: 'three distinct species of the willow-wrens (motacillae trochili) which constantly and invariably use distinct notes'. Wikipedia identifies the three as chiffchaff, willow warbler and wood warbler."
+    },
+    {
+     "claim": "Context: legs dark on a chiffchaff, pale on a willow warbler",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Willow_warbler",
+     "note": "'paler pinkish-yellow legs (dark brown to blackish in chiffchaff)'; White: 'the least has black legs'."
+    }
+   ]
+  },
+  "0fca704a32": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: forest elephants smaller, rounder ears, straight downward tusks; long counted one species with the savanna elephant",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/African_forest_elephant",
+     "note": "'rounded or oval-shaped' ears; tusks 'straight, slender, narrow, and downward-directed'; treated as one species until the genetic work (IUCN first assessed them separately in 2021)."
+    },
+    {
+     "claim": "Stem: Nadin Rohland's team compared their DNA with living and extinct relatives",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000564",
+     "note": "Savanna, forest and Asian elephants, American mastodon, woolly mammoth (Rohland et al., PLoS Biology 2010)."
+    },
+    {
+     "claim": "Key: the split is about as old as that between Asian elephants and mammoths",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000564",
+     "note": "'as or more divergent in the nuclear genome as mammoths and Asian elephants'."
+    },
+    {
+     "claim": "Wrong: Bengal/Siberian tigers; gray wolves/dogs; mastodons/mammoths",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000564",
+     "note": "The first two are far younger splits; the mastodon line is far older (the mastodon is the paper's distant outgroup)."
+    },
+    {
+     "claim": "Context: split at least about 1.9 million years ago; team concluded two distinct species",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000564",
+     "note": "TFS = 1.9-7.1 Mya; 'should be classified as two distinct species'."
+    },
+    {
+     "claim": "Context: IUCN first assessed them separately in March 2021: forest Critically Endangered, savanna Endangered",
+     "result": "ok",
+     "source": "https://www.iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list",
+     "note": "25 March 2021; dated, so it survives later changes."
+    }
+   ]
+  },
+  "5f1dc6fc4c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: coyotes spread from the Great Plains into the east during the 1900s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coyote",
+     "note": "'The first major dispersal to the northeast came in the early 20th century from those coyotes living in the northern Great Plains'; Grokipedia Eastern coyote: expansion east began around 1900."
+    },
+    {
+     "claim": "Stem: two fronts, north through Ontario and south through Ohio; Kays's team measured skulls and read DNA",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A19793738%20OR%20PMCID%3APMC2817252&format=json&resultType=core",
+     "note": "Kays, Curtis and Kirchman, Biology Letters 2010: 'two-front colonization pattern'. The PMC full text was behind a browser check; a Europe PMC full-text search confirms the paper contains 'northern route through Ontario', 'southern route through Ohio' and 'skulls'."
+    },
+    {
+     "claim": "Key: northern coyotes had wolf genes and bigger skulls",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A19793738%20OR%20PMCID%3APMC2817252&format=json&resultType=core",
+     "note": "Abstract: hybridization with Great Lakes wolves only along the northern front, linked to 'larger skull size'."
+    },
+    {
+     "claim": "Wrong: the three other combinations",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A19793738%20OR%20PMCID%3APMC2817252&format=json&resultType=core",
+     "note": "Each contradicts either the wolf genes or the larger skulls."
+    },
+    {
+     "claim": "Context: wolves wiped out in Ohio before coyotes arrived",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC2817252%20AND%20%22southern%20route%20through%20Ohio%22%20AND%20%22northern%20route%20through%20Ontario%22%20AND%20%22extirpated%20prior%20to%20coyote%20expansion%22&resultType=lite&format=json",
+     "note": "Full-text phrase search hit: 'extirpated prior to coyote expansion'."
+    },
+    {
+     "claim": "Context: skulls 4 to 9 percent wider",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coywolf",
+     "note": "Grokipedia citing Kays et al.: 'zygomatic widths 4-9% greater'."
+    },
+    {
+     "claim": "Context: Kays's team suggests the wolf genes helped them hunt deer",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A19793738%20OR%20PMCID%3APMC2817252&format=json&resultType=core",
+     "note": "Told as the authors' suggestion, as the abstract frames it."
+    },
+    {
+     "claim": "Context: eastern coyotes carry about a tenth dog genes on average",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coywolf",
+     "note": "Monzon et al.: 'The domestic dog allele averages 10% of the eastern coyote's genepool'; Grokipedia Eastern coyote: 9-11%."
+    }
+   ]
+  },
+  "61b41da6bd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: hunters in Canada's western Arctic shot a few odd bears since 2006, with creamy white fur, long claws and brown patches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grizzly–polar_bear_hybrid",
+     "note": "2006 Martell bear (Banks Island): 'thick, creamy white fur', long claws, brown patches; 2010 bear shot by David Kuptana; others 2012-2014 killed by hunters or live-captured. Later backcrosses look more grizzly-like, so 'such' is loose but acceptable."
+    },
+    {
+     "claim": "Stem: Jodie Pongracz's team tested the DNA of eight hybrids from the region",
+     "result": "ok",
+     "source": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/67681",
+     "note": "Pongracz et al., Arctic 2017: four F1 hybrids and four backcrosses, Inuvialuit Settlement Region."
+    },
+    {
+     "claim": "Key: all eight came from one female polar bear",
+     "result": "ok",
+     "source": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/67681",
+     "note": "'We trace these eight hybrid individuals to a single female polar bear who mated with two grizzly bears.'"
+    },
+    {
+     "claim": "Wrong: one grizzly mother / different polar bear mothers / different grizzly mothers",
+     "result": "ok",
+     "source": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/67681",
+     "note": "All contradicted by the single polar bear female."
+    },
+    {
+     "claim": "Context: four her cubs, four cubs of one hybrid daughter by the same two grizzlies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grizzly–polar_bear_hybrid",
+     "note": "'A single first-generation female was the mother of all four backcross bears, and the same two grizzly males fathered those offspring'; the abstract says both males sired both generations."
+    },
+    {
+     "claim": "Context: the first one, shot on Banks Island in 2006, had a polar bear mother and grizzly father",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grizzly–polar_bear_hybrid",
+     "note": "'the first scientifically verified instance ... in the wild'; Wikipedia gives the same parents."
+    },
+    {
+     "claim": "Context: biologists expect more such bears if grizzlies keep moving north",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grizzly–polar_bear_hybrid",
+     "note": "'hybridization rates may rise as climate-driven habitat shifts push grizzly bears northward'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch was unavailable (the turn's search allowance was spent), so every check used WebFetch on direct pages. Kays et al. 2010 (coyotes): the PMC full text sat behind a browser check, so its Ontario, Ohio, wolf-extirpation and skull wording was confirmed by Europe PMC full-text phrase searches and Grokipedia's citation of the 4-9% figure. Two fixes are needed: the wholphin stem's 'first wholphin known' (a Tokyo calf came first in 1981) and the Caspian tiger context's 'the Caspian tigers differed ... by a single letter' (17 of 20 did). Small uncertain points: 'or wild asses' in the quagga context and 'skins' in the Caspian stem; drop or soften them. Hercules: Guinness still lists him (2013 figure); he was born in 2002, so 'largest living cat' may go stale. Grokipedia's Caspian tiger page carried an embedded text block addressed to readers' tools; it was ignored."
+}

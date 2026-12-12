@@ -1,0 +1,364 @@
+{
+ "unit": "poisons-and-litter",
+ "questions": {
+  "506b1d1ed6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Common murres made up about three of every four dead birds identified after the Exxon Valdez spill (1989, off Alaska)",
+     "result": "uncertain",
+     "source": "https://evostc.state.ak.us/status-of-restoration/common-murres/",
+     "note": "Piatt et al. 1990 (USGS abstract) gives 'murres (74%)' of the identified dead birds, and the Exxon Valdez Oil Spill Trustee Council says the 74 percent 'were common and thick-billed murres (mostly common murres)'. Grokipedia's Common murre page credits the 74% to common murres alone, so the sources disagree, and no source found splits the two species. Fix: 'Murres, most of them common murres, made up about three of every four dead birds identified ...' (rest of the stem unchanged)."
+    },
+    {
+     "claim": "Piatt et al. 1990: murres 74% of identified oil-killed birds; spill 24 March 1989",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/immediate-impact-exxon-valdez-oil-spill-marine-birds",
+     "note": ""
+    },
+    {
+     "claim": "A murre spends most of the year on the open sea, floating in great rafts and diving for fish",
+     "result": "ok",
+     "source": "https://blog.response.restoration.noaa.gov/node/301",
+     "note": "NOAA: 'all but three or four months of the year out at sea', 'giant floating congregations ... rafts', wing-propelled dives for small fish; Grokipedia Common murre: fish the bulk of the diet."
+    },
+    {
+     "claim": "Key: oil breaks up the interlocking layer of its feathers, letting the cold in",
+     "result": "ok",
+     "source": "https://blog.response.restoration.noaa.gov/node/301",
+     "note": "NOAA: oil breaks up 'his interlocking layer of feathers'; Discover Wildlife: oil 'interferes with the locking mechanism of the feather barbs' and displaces the insulating air, leading to hypothermia."
+    },
+    {
+     "claim": "Wrong: dark feathers shed heat faster",
+     "result": "ok",
+     "source": "https://www.discoverwildlife.com/animal-facts/birds/why-oil-bad-for-birds-feathers",
+     "note": "The cause is the broken, matted coat, not colour."
+    },
+    {
+     "claim": "Wrong: oil seeps through its skin and cools its blood",
+     "result": "ok",
+     "source": "https://blog.response.restoration.noaa.gov/node/301",
+     "note": "Not a mechanism any source gives."
+    },
+    {
+     "claim": "Wrong: oil soaks up heat from its body as it spreads",
+     "result": "ok",
+     "source": "https://www.discoverwildlife.com/animal-facts/birds/why-oil-bad-for-birds-feathers",
+     "note": "Not the mechanism."
+    },
+    {
+     "claim": "Context: feathers lock into a coat that keeps water out, holds air, keeps warm, helps it float; oil mats them, icy water reaches skin, death from cold; preening swallows oil that harms gut, liver, kidneys",
+     "result": "ok",
+     "source": "https://blog.response.restoration.noaa.gov/node/301",
+     "note": "NOAA: 'traps air and helps the bird float'; matted coat; hypothermia; 'gulps down small amounts of oil' while preening; disrupted digestion, liver and kidney damage. Discover Wildlife agrees on buoyancy and hypothermia."
+    }
+   ]
+  },
+  "159a276d3c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sea otters in the worst-hit (most heavily oiled) parts of Prince William Sound took more than twenty years to return to pre-spill numbers",
+     "result": "ok",
+     "source": "https://www.usgs.gov/news/national-news-release/25-years-after-exxon-valdez-sea-otter-population-pre-spill-levels",
+     "note": "USGS 2014: signs of recovery 'in the years leading up to 2009, two decades after the spill'; 2011-2013 results consistent with recovery to pre-spill numbers in the most heavily oiled areas."
+    },
+    {
+     "claim": "James Bodkin's team: otters fitted with depth recorders; searched the shores where they fed",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/long-term-effects-exxon-valdez-oil-spill-sea-otter-foraging-intertidal-pathway",
+     "note": "Bodkin et al. 2012: time-depth recorders implanted in 19 otters; shoreline surveys of foraging pits."
+    },
+    {
+     "claim": "Key: they met buried oil while digging for clams",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/long-term-effects-exxon-valdez-oil-spill-sea-otter-foraging-intertidal-pathway",
+     "note": "Oil above background in 18 of 41 (44%) pits excavated by otters; 'a pathway of exposure from lingering intertidal oil'. Harwell and Gentile (PMC3935186) confirm the pits are dug for clams."
+    },
+    {
+     "claim": "Wrong: tar balls drifting at sea; oil-stained rocks at low tide; crabs in oil-soaked kelp",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/long-term-effects-exxon-valdez-oil-spill-sea-otter-foraging-intertidal-pathway",
+     "note": "None is the pathway the team documented; the lingering oil lay buried in intertidal gravel."
+    },
+    {
+     "claim": "Context: 2008; 18 of 41 pits; a female up to 24 times a year",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/long-term-effects-exxon-valdez-oil-spill-sea-otter-foraging-intertidal-pathway",
+     "note": "August 2008; 2 to 24 encounters a year for females, 2 to 4 for males. 'Above natural levels' is a fair child-level gloss of 'above background concentrations'."
+    },
+    {
+     "claim": "Context: many scientists linked the slow return to lingering oil; others argued the doses were too small to harm them",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3935186",
+     "note": "USGS: slow recovery 'likely because of chronic exposure to lingering oil'. Harwell and Gentile: doses to even the most exposed otters '1-2 orders of magnitude below the chronic effects thresholds'; Ballachey et al. 2013 replied (usgs.gov publication 70057930). Told as a dispute, correctly."
+    }
+   ]
+  },
+  "80edf7d898": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A leatherback lives almost entirely on jellyfish; a plastic bag can look like one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+     "note": "Wikipedia: 'subsist almost entirely on jellyfish'; Pacific leatherbacks 'mistake these plastic bags for jellyfish'. Grokipedia: gelatinous prey (jellyfish, salps, pyrosomes) over 90% of prey biomass."
+    },
+    {
+     "claim": "Mrosovsky's team: records of 408 dead leatherbacks since 1885; plastic in about a third",
+     "result": "ok",
+     "source": "https://marineinfo.org/doc/publication/197822",
+     "note": "Mrosovsky, Ryan and James 2009, Marine Pollution Bulletin 58: 287-289: necropsy records of 408 leatherbacks, 1885-2007; plastic reported in 34%."
+    },
+    {
+     "claim": "Key: stiff spines lining its throat, pointing back, hold the bag in",
+     "result": "ok",
+     "source": "https://www.dal.ca/news/2009/03/23/leatherbacks.html",
+     "note": "Dalhousie: 'thousands of spines lining the throat and esophagus make it nearly impossible to regurgitate'; Grokipedia: 'backward-pointing spines lining the esophagus retain slippery, gelatinous material and prevent regurgitation'."
+    },
+    {
+     "claim": "Wrong: rows of hooked teeth along both jaws",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leatherback_sea_turtle",
+     "note": "'a hooked upper beak with two prominent cusps but no teeth'."
+    },
+    {
+     "claim": "Wrong: a gizzard that traps hard things; a sticky lining that glues food to its stomach",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+     "note": "Turtles have no gizzard; neither sticky lining nor gizzard is the retaining structure in any source."
+    },
+    {
+     "claim": "Context: thousands of spines line throat and gullet pointing to the stomach; a bag can block the gut; no teeth, only sharp points on the upper jaw",
+     "result": "ok",
+     "source": "https://www.dal.ca/news/2009/03/23/leatherbacks.html",
+     "note": "Dalhousie: 'partial or even complete obstruction of the gastrointestinal tract'; Wikipedia: 'Instead of teeth ... points on the tomium of its upper lip'."
+    }
+   ]
+  },
+  "a9a14afce8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Laysan parents feed their chick by bringing up food gathered far out at sea, with floating plastic swallowed by mistake",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007623",
+     "note": "Young et al. 2009: Laysan albatrosses 'commonly ingest large amounts of plastic, which is in turn fed to their chicks'; Grokipedia Laysan albatross: adults mistake floating plastic for food and regurgitate it while feeding chicks."
+    },
+    {
+     "claim": "Paul Sievert and Louis Sileo weighed chicks as they grew and looked into their stomachs by endoscope (Midway)",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/effects-ingested-plastic-growth-and-survival-albatross-chicks",
+     "note": "Sievert and Sileo 1993 (USGS National Wildlife Health Center): Midway, 1986 and 1987; chicks weighed periodically; proventricular plastic found by endoscopy. 'A thin camera on a tube' is a loose gloss for a 1980s endoscope (a viewing tube); 'a thin viewing tube' would be exact, but the gloss does not change the answer."
+    },
+    {
+     "claim": "Key: heavily loaded chicks weighed less by the time they could fledge",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/effects-ingested-plastic-growth-and-survival-albatross-chicks",
+     "note": "Laysan chicks with large volumes of plastic had asymptotic fledging weights significantly lower (122 g) than chicks with low amounts."
+    },
+    {
+     "claim": "Wrong: most died of blocked stomachs in the nest",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/effects-ingested-plastic-growth-and-survival-albatross-chicks",
+     "note": "Plastic lesions killed 1 of 45 (1986) and 0 of 93 (1987); 'ingested plastic was not a significant direct cause of death in nestlings'."
+    },
+    {
+     "claim": "Wrong: grew just as well as chicks with little plastic",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/effects-ingested-plastic-growth-and-survival-albatross-chicks",
+     "note": "False for Laysan chicks (122 g lighter). It was true for black-footed albatross chicks in the same study, but the stem speaks only of Laysan chicks; writing 'weighed Laysan chicks' in the stem would close even that gap."
+    },
+    {
+     "claim": "Wrong: weighed more, with the plastic adding weight",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/effects-ingested-plastic-growth-and-survival-albatross-chicks",
+     "note": "Opposite of the finding."
+    },
+    {
+     "claim": "Context: about 120 g lighter; 1 of 45 and 0 of 93 killed by plastic; dehydration the commonest killer",
+     "result": "ok",
+     "source": "https://pubs.usgs.gov/publication/70006702",
+     "note": "122 g; the 45 and 93 were chicks examined at death (necropsy), which 'chicks examined' covers; dehydration the main cause of death."
+    },
+    {
+     "claim": "Context: just before fledging a chick coughs up a pellet of plastic and squid beaks it cannot digest",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007623",
+     "note": "Boluses 'regurgitated by chicks just prior to fledging', holding squid beaks, otoliths and plastic."
+    }
+   ]
+  },
+  "eafa765377": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Humpbacks off California lunge open-mouthed through prey shoals, engulfing a huge mouthful of seawater",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9626449",
+     "note": "Kahane-Rapport et al. 2022: rorqual lunge feeding in the California Current."
+    },
+    {
+     "claim": "Shirel Kahane-Rapport's team tagged humpback, blue and fin whales, counted lunges, combined with microplastic measurements where they feed",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9626449",
+     "note": "Nature Communications 2022: 191 tag deployments on blue, fin and humpback whales combined with depth-integrated microplastic data from the California Current."
+    },
+    {
+     "claim": "Key: nearly all of a humpback's microplastic comes inside the krill and fish it swallows",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9626449",
+     "note": "'Nearly all (99%) microplastic ingestion is predicted to occur via trophic transfer'; 98.5% for fish-feeders, over 99% for krill-feeders. A model estimate, and the stem says 'estimate'."
+    },
+    {
+     "claim": "Wrong: in the seawater it gulps with each lunge",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9626449",
+     "note": "About 1% (1.5% for fish-feeders) comes from engulfed water, so not 'nearly all'."
+    },
+    {
+     "claim": "Wrong: floating litter skimmed at the surface; plastic scraps mistaken for prey",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9626449",
+     "note": "99.6% of feeding was below 1 m; surface skimming 'the exception rather than the rule'; the model has no ingestion by mistaking litter for prey."
+    },
+    {
+     "claim": "Context: bits thickest 50-250 m down where the whales feed; more than 98 of every 100 pieces reach a whale inside its prey",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9626449",
+     "note": "Abstract: whales 'predominantly feed at depths of 50-250 m', coinciding with the highest measured concentrations."
+    },
+    {
+     "claim": "Context: a krill-feeding humpback swallows millions of pieces a day, about ten times as many as one feeding on fish",
+     "result": "uncertain",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9626449",
+     "note": "'Millions' is right (median about 3.9 million; Q1-Q3 2.12-6.37 million). The paper's prose says fish-feeders ingest 'an order of magnitude less', but its own figures give about 200,000 for a fish-feeding humpback, so the ratio is about twenty, not ten. Fix: 'about twenty times as many as one feeding on fish' (or 'many times as many')."
+    }
+   ]
+  },
+  "6c0641291a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Michele Thums's team: 40 green turtle hatchlings with tiny sound (acoustic) tags, a beach in Western Australia, a grid of underwater receivers, at night",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892457",
+     "note": "Thums et al. 2016, Royal Society Open Science: 40 Chelonia mydas hatchlings, Vemco V5 acoustic transmitters (0.65 g), Wobiri Beach, North West Cape, March 2014; 36 receivers in a 6 x 6 grid; trials around midnight."
+    },
+    {
+     "claim": "For half of them a bright lamp on a boat moored at the edge of the grid shone back toward the beach",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892457",
+     "note": "20 of 40 exposed; a 400 W metal-halide light on a boat moored at the array's edge, facing the beach."
+    },
+    {
+     "claim": "Key: most swam to the lamp and lingered near shore",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892457",
+     "note": "88% of trajectories oriented toward the light; 23% longer in the nearshore array (19.5 vs 15.8 min)."
+    },
+    {
+     "claim": "Wrong: swam straight out steering by the waves; dived to the bottom; crawled back up the beach",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892457",
+     "note": "In the ambient (no-lamp) trials the hatchlings swam 'mostly oriented towards north to north northwest from the point of release', away from shore; with the lamp they turned to it. No diving or return to the beach is reported."
+    },
+    {
+     "claim": "Context: nearly nine in ten headed for the lamp; about a quarter longer near shore; reef fish and sharks eat hatchlings there",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892457",
+     "note": "88% (80% night 1, 100% night 2); 23% longer; nearshore predators named as reef fishes and sharks."
+    },
+    {
+     "claim": "Context: on land, lights behind a beach lure hatchlings away from the sea and kill thousands a year in Florida",
+     "result": "ok",
+     "source": "https://myfwc.com/research/wildlife/sea-turtles/threats/artificial-lighting/",
+     "note": "FWC: hatchlings move 'toward the artificial light no matter where it is relative to the sea'; 'causes thousands of hatchling deaths each year in Florida'."
+    }
+   ]
+  },
+  "24946d3917": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Captive-bred condors set free kept falling sick with lead; in a typical year about one in five free-flying birds needed treatment",
+     "result": "ok",
+     "source": "https://news.ucsc.edu/2012/06/condors-and-lead/",
+     "note": "UCSC release on Finkelstein et al. 2012 (PNAS 109: 11449-11454): 'each year about one in five birds needs treatment' (chelation); the paper's median annual prevalence 1997-2010 was 20% (range 0-44%)."
+    },
+    {
+     "claim": "Lead from each source has its own isotope fingerprint; Myra Finkelstein's team matched condor blood against sources",
+     "result": "ok",
+     "source": "https://news.ucsc.edu/2012/06/condors-and-lead/",
+     "note": "Finkelstein (UC Santa Cruz) is first author; lead isotope ratios used as the fingerprint. 'A slightly different mix of lead atoms' is a fair grade-8 gloss of isotope ratios."
+    },
+    {
+     "claim": "Key: most of the lead came from bullet fragments in the carcasses they eat",
+     "result": "ok",
+     "source": "https://news.ucsc.edu/2012/06/condors-and-lead/",
+     "note": "Most free-flying birds had ratios 'consistent with those found in ammunition', 'the principal source'; condors feed on carcasses and on 'gut piles of animals shot by hunters'."
+    },
+    {
+     "claim": "Wrong: paint chips; old-gasoline lead in soil; lead in drinking pools",
+     "result": "ok",
+     "source": "https://news.ucsc.edu/2012/06/condors-and-lead/",
+     "note": "Not the main source; background environmental lead (which includes legacy sources) is what the not-yet-released birds carried, at low levels."
+    },
+    {
+     "claim": "Context: X-rays found fragments in 94 of every 100 lead-shot deer samples and in 18 of 20 gut piles",
+     "result": "ok",
+     "source": "https://bioone.org/journals/wildlife-society-bulletin/volume-34/issue-1/0091-7648(2006)34[167:BFIDRI]2.0.CO;2/Bullet-Fragments-in-Deer-Remains--Implications-for-Lead-Exposure/10.2193/0091-7648(2006)34[167:BFIDRI]2.0.CO;2.full",
+     "note": "Hunt et al. 2006, Wildlife Society Bulletin 34: 167-170 (read via search summary of the abstract): 'Ninety-four percent of samples of deer killed with lead-based bullets contained fragments'; fragments in 18 of 20 offal piles."
+    },
+    {
+     "claim": "Context: condors not yet released carried only the faint background lead of their surroundings",
+     "result": "ok",
+     "source": "https://news.ucsc.edu/2012/06/condors-and-lead/",
+     "note": "Captive birds not yet released have low blood lead with ratios 'within the range of background environmental lead in California'."
+    }
+   ]
+  },
+  "b4896cb57d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Peter Ross's team took blubber biopsies from orcas off British Columbia and measured PCBs (polychlorinated biphenyls, long-lasting industrial chemicals)",
+     "result": "ok",
+     "source": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/2182634",
+     "note": "Ross, Ellis, Ikonomou, Barrett-Lennard and Addison 2000, Marine Pollution Bulletin 40: 504-515: blubber biopsies from two resident communities and the transients of British Columbia."
+    },
+    {
+     "claim": "PCBs rose with age in males; far lower in females of breeding age",
+     "result": "ok",
+     "source": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/2182634",
+     "note": "'PCB concentrations increased with age in males' but 'were greatly reduced in reproductively active females'."
+    },
+    {
+     "claim": "Key: into their calves, through their milk",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/feature-story/toxic-killer-whales",
+     "note": "NOAA: when nursing 'she transfers a percentage of her load of POPs to her offspring'; NFWF/NOAA cow-calf study: some transfer in the womb, but 'most persistent organic pollutants (POP)s are transferred during lactation'."
+    },
+    {
+     "claim": "Wrong: broken down faster in the females' livers; rubbed off with old skin on pebble beaches; passed out in urine",
+     "result": "ok",
+     "source": "https://www.trentu.ca/news/story/15/07/24/trent-environmental-model-shows-that-killer-whales-retain-high-levels-of-pcbs",
+     "note": "PCBs persist and are fat-soluble; the sex difference is explained by transfer to offspring, and males, who would share any liver, skin or urine route, 'continue to accumulate them'. (Northern residents do rub on pebble beaches, which makes it a fair lure, but no source gives it as a PCB route.)"
+    },
+    {
+     "claim": "Context: milk made partly from blubber; nursing hands much of her load to the calf; first-born gets the biggest dose; a male cannot shed his",
+     "result": "ok",
+     "source": "https://www.trentu.ca/news/story/15/07/24/trent-environmental-model-shows-that-killer-whales-retain-high-levels-of-pcbs",
+     "note": "NOAA: 'milk is partially produced from her blubber'; Trent (Hickie et al. 2007): 'first-born calves receive a larger dose of PCBs than their siblings'; males have no similar way to offload them. 'Much of' is supported by Ross's 'greatly reduced' levels in breeding females."
+    },
+    {
+     "claim": "Context: PCBs weaken defences against disease and breeding; one study warned they threaten more than half of the world's orca populations",
+     "result": "ok",
+     "source": "https://arctic.au.dk/news-and-events/news/show/artikel/predicting-global-killer-whale-population-collapse-from-pcb-pollution",
+     "note": "Desforges et al. 2018, Science 361: 1373-1376: PCB effects on reproduction and immune function threaten 'more than 50% of the world's killer whale populations' (a model projection, told as a warning)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "6 ok, 0 error, 2 uncertain. 506b1d1ed6: the 74% figure belongs to murres of both kinds (common and thick-billed, mostly common) per Piatt et al. 1990 and the Exxon Valdez Trustee Council; Grokipedia credits it to common murres alone; reword to 'Murres, most of them common murres'. eafa765377: context's 'about ten times as many' follows the paper's 'an order of magnitude', but its own figures (about 3.9 million against 200,000 a day) make it about twenty times; reword. Optional polish, not errors: a9a14afce8 could say 'weighed Laysan chicks' (black-footed chicks in the same study did grow as well) and 'a thin viewing tube' for the 1980s endoscope. Hunt et al. 2006 and Harwell and Gentile 2013 were read through abstracts and search summaries; Finkelstein 2012 through the UCSC release."
+}

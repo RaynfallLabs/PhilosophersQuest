@@ -137,3 +137,19 @@ F25. A polydactyl horse's extra digit often develops into a small external toe w
 - Blind parents can only have blind young. False when the parents come from different caves (F17).
 - An eyeless animal cannot sense light. False for the olm (F20).
 - Splint bones are bony lumps from injury ("splints" is also the name of a leg injury in horses). The bones themselves are leftover toes (F22).
+
+## Added in the revision (2026-12-12)
+F26. Olms do not spend their whole lives in darkness: Manenti and colleagues (Ecology, March 2024, "Wandering outside of the Styx: Surface activity of an iconic subterranean vertebrate, the olm (Proteus anguinus)") surveyed 10 caves and 69 surface springs in the karst of north-eastern Italy and found olms active in surface springs. So the stem says the olm spends "nearly all" its life in the dark waters under the rock. (Eyes: F19.)
+  - https://www.pubmed.gov/38329178/ (title and abstract record)
+  - https://air.unimi.it/handle/2434/1036228 (University of Milan repository record; 10 caves and 69 springs, via a search summary)
+F27. The kiwi's wings are "completely hidden under the feathers" (San Diego Zoo), so they never show; they are seen only when the feathers are parted, which is how they are measured. The emu's wing chord is "around 20 cm" (Wikipedia; Grokipedia "less than 20 centimeters"), so the context says "about 20 centimetres".
+  - https://animals.sandiegozoo.org/animals/kiwi
+  - https://en.wikipedia.org/wiki/Emu
+F28. Horse leg anatomy behind the plain-word choices: the cannon bone is the large metacarpal (foreleg) or metatarsal (hind leg), with the small splint bones beside it; above it sits the knee (carpus) in the foreleg, the hock in the hind leg; below it is the fetlock, "the joint between the cannon bone and the pastern", whose sesamoid bones sit on the back (palmar or plantar) side of the cannon bone's lower end. The horse's ulna is fused to the radius in its upper part. None is the bone Marsh saw the extra toe grow from (F23).
+  - https://en.wikipedia.org/wiki/Equine_forelimb_anatomy ("large metacarpal (cannon), small metacarpals (splints)"; "carpus (knee) bones and joint"; ulna fused to the radius)
+  - https://en.wikipedia.org/wiki/Fetlock ("the joint between the cannon bone and the pastern"; sesamoids at the palmar or plantar surface)
+F29. Schaller's ostriches (Society for Experimental Biology release, 2010): they "consistently use their wings during rapid breaking [braking], turning and zigzag manoeuvres", as "air-rudders and braking aids", and "air-stream experiments have shown that these flightless birds can efficiently channel aerodynamic forces". So the wings do not stay folded tight against the body in running (the same release says that of emus and cassowaries, whose small wings are held "very tightly to their body and are not used in locomotion"). No source reports an ostrich gliding or beating its wings for speed. No source was found either way on whether the wings take weight off the legs, so no choice says so.
+  - https://www.sciencedaily.com/releases/2010/06/100630213614.htm
+F30. Borowsky's crosses: no same-cave control is reported in the accounts that could be read (the ScienceDaily release and National Geographic), so the stem gives none. The result itself rules out two readings: that blindness passes only from the mother (blind mothers had young that could see) and that cave tetras carry no working eye genes at all (the seeing young got working copies from blind parents). ScienceDaily: "the genetic deficiencies in one lineage are compensated for by strengths in the other."
+  - https://www.sciencedaily.com/releases/2008/01/080107120911.htm
+  - https://www.nationalgeographic.com/science/article/cross-breeding-restores-sight-to-blind-cavefish

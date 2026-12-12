@@ -1,0 +1,109 @@
+{
+ "unit": "venom-and-poison",
+ "questions": {
+  "410fbd9904": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It tucks them sideways into pouches in its cheeks' is the weakest choice. The other two wrong choices stay live.",
+     "fix": "Optional: 'It slides them up into sockets in its snout'."
+    }
+   ]
+  },
+  "85e1437bf9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "00972a4b34": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "F8 says the pores were seen in cells exposed to the venom's purified pore-making protein (porin). 'Put human red blood cells into its venom' widens that a little.",
+     "fix": "'...put human red blood cells into its venom, and into its main protein, and looked at them under an electron microscope.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Hardened their membranes into stiff shells' is the weakest choice; clumping and shrinking stay live.",
+     "fix": "Optional: none needed."
+    }
+   ]
+  },
+  "ed7b40b6c4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'When a wader steps on it' sets up the scene the key names: 'The foot's weight'. Each wrong choice borrows another animal's way: a snake's muscles, a bee's snapped sting, a jellyfish's stinging cells. So only the key fits the stem's own scene.",
+     "fix": "Give the person a part in a wrong choice too, so the scene no longer points at the key: 'The person's weight, squeezing the glands' (key) / 'The fish's muscles, clenching round the glands' / 'The person's blood, drawn up a groove in the spine' / 'The spine snapping off and leaking it in'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "In an animal quiz, 'a wader' can be read as a wading bird.",
+     "fix": "'When a person wading in the shallows steps on it...'"
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The opening on how it hunts ('catches passing fish with a lightning gulp') is not what is asked; its venom is for defence.",
+     "fix": "Cut that clause, or move it to the context."
+    }
+   ]
+  },
+  "cf3ffc5fd1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A weapon that swells once a year is easy to pin on breeding, and 'Some platypuses' hints that only one sex carries it. Two wrong choices ('the heat of high summer', 'a long, dry drought') give no reason a venom gland would swell then. So the key is the only choice besides 'as the young leave the burrow' that suggests a purpose.",
+     "fix": "Keep 'As the young leave the burrow' (defending young). Replace the two purpose-less choices with seasons tied to a use a player could believe, such as hunting or driving off foxes. Check each against the gland's yearly cycle in F13 first: platypuses breed in late winter and spring, so no wrong choice may overlap those months."
+    }
+   ]
+  },
+  "f51b44e889": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are weak. Nothing suggests a loris dries its venom into a crust or mixes it with stream water, so both read as filler. That leaves the key against 'straight from the gland', and 'In which form' already hints that the plain oil was not the deadly one.",
+     "fix": "Ask for the result of the two-part test directly: 'Researchers injected mice with the arm oil on its own, and with the oil mixed with the loris's saliva. What did they find?' / 'Only the mixture was deadly' (key) / 'Only the oil on its own was deadly' / 'Both were deadly, the mixture faster' / 'Neither was deadly to the mice'. F16 says the venom was 'only deadly when' the two were combined, so each wrong choice is false."
+    }
+   ]
+  },
+  "cabc922b50": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Nothing but bone, muscle and rows of teeth' is weak: the question asks what the scan revealed, and a null finding is rarely picked.",
+     "fix": "'Pockets of bacteria packed into its gums', the germ idea the stem sets up, which Fry's and Goldstein's work rules out. Do not use 'a gland of sticky saliva': a mucus gland does lie nearby (F18)."
+    }
+   ]
+  },
+  "f1b6d45d39": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The 1967 study was by Brower, Brower and Corvino, not Lincoln Brower alone.",
+     "fix": "'Lincoln Brower and his colleagues raised monarch caterpillars on cabbage...'"
+    }
+   ]
+  },
+  "47cd62801e": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions on nine facts: bodies 8 and worlds 1, as planned. Venomous: the viper's folding fangs, the cone snail's tooth, the box jellyfish's pores, the stonefish's spines, the platypus gland's season, the loris's saliva mix and the Komodo's gland. Poisonous: the monarch (Brower 1967) and the dart frog's diet. Off-limits keys are all respected: the pufferfish and fugu (cooking), the rattlesnake and coral-snake mimics (science T4), the cane toad, the cobra bounty (economics), the solenodon's grooves and the centipede's first legs (T2/T3), the bee's barbed sting, the scorpion count and the red frog 'poisonous to eat' (T1), and the strawberry frog's egg meals (T4 extreme-parents). The Brower jay question stands apart from colour-as-shield-and-signal's Ritland and Brower viceroy: a different experiment and a different finding. The dart-frog key cannot be answered from T1's 'poisonous to eat'. No question asks what venomous and poisonous mean. The bullet ant and the blue-ringed octopus are rightly left as background: the octopus toxin's source is still open. The Komodo context keeps the venom-versus-blood-loss debate open, as F19 requires. Two of the three revisions (stonefish, platypus) share one fault: a scene or purpose that only the key matches."
+}

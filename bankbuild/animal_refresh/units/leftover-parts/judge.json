@@ -1,0 +1,105 @@
+{
+ "unit": "leftover-parts",
+ "questions": {
+  "ac287c8efc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fa7795ad94": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The sacrum is the key. Palci, Caldwell and Albino (2013) read Najash's hips another way. Current sources still give the sacrum, so the key stands.",
+     "fix": "None needed. If the card mentions the find, say it is the finders' reading."
+    }
+   ]
+  },
+  "eed766af8c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem says 'no one ever sees a kiwi's wings'. That is overstated (fact-check: error). The wings are hidden, but they are seen and measured whenever the feathers are parted.",
+     "fix": "'...meaning 'wingless', and a kiwi's wings never show.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Only the key carries a comparison ('like a cat's'). The extra detail makes it stand out a little.",
+     "fix": "Key 'A small, hooked claw', with the cat comparison moved to the context. Or give every choice the same build ('A small claw at the tip', 'A short spur for fighting', ...)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "In the python question 'spur' names the leftover claw. Here 'a sharp spur for fighting' is a wrong choice, so the unit uses the same word two ways.",
+     "fix": "Change that choice to 'A sharp, bony knob for fighting'."
+    }
+   ]
+  },
+  "f53e6caf88": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Three choices are failures and the key is the only success. A test-wise player may lean to the one result worth reporting.",
+     "fix": "Optional: make one wrong choice a different partial success, e.g. 'An eye grew, but with no pupil or iris'."
+    }
+   ]
+  },
+  "4a8ebf2853": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices say the same thing. 'Lost their eyes through the same genes' and 'came from one blind ancestor' are both the single-origin idea, so a test-wise player drops the pair. The stem also gives no control. Without one, 'the dark had withered the parents' eyes' can be defended: young raised in a lit lab could see whatever happened to their parents. That leaves the key as the only firm choice for the wrong reason.",
+     "fix": "Add the control, if Borowsky's report gives it: 'Blind tetras from a single cave, bred together, have only blind young.' Then replace 'The fish of both caves came from one blind ancestor' with a wrong reading that stands alone and that the result rules out, e.g. 'Blindness in these fish passes only from the mother'."
+    }
+   ]
+  },
+  "91a24af83e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "Every choice rests on horse anatomy an 8th grader has not met: cannon bone, fetlock, and a wrist bone 'inside the knee joint'. A horse's 'knee' is its wrist, so that choice reads as nonsense to a non-rider and is effectively dead. The key names two untaught terms at once.",
+     "fix": "Teach the term in the stem: 'A horse stands on one toe of each foot, at the foot of a long bone called the cannon bone.' Then write the choices in plain words: 'A thin splint bone lying along the cannon bone' / 'The slim ulna along the back of the forearm' / 'A small bone of the wrist, the joint riders call the knee' / 'A small bone at the back of the ankle'. Have the context say the two splint bones are the leftovers of side toes."
+    }
+   ]
+  },
+  "c4cdfdf796": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Two of the three wrong choices are dead. 'They lift it into short, low glides' is ruled out by the stem's own 'they cannot lift the bird off the ground'. 'They hang loose and do nothing' is ruled out because a team studied what the wings do, and the question asks what they 'do for a running ostrich'. That leaves a 50/50 between the key and 'like oars'.",
+     "fix": "Open 'An ostrich cannot fly, though its wings stretch about 2 metres from tip to tip.' Use live, truly wrong choices: 'They help it brake and turn sharply' / 'They beat hard to add speed on the straight' / 'They stay folded tight against its body' (what emus and cassowaries do, F11) / 'They take some of its weight off its legs' (keep this one only if a source rules it out). Do not keep both 'like oars' and 'add speed': both say thrust, and a test-wise player cancels the pair."
+    }
+   ]
+  },
+  "e7d3f6892d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem says the olm 'lives its whole life in total darkness'. Fact-check marked this an error: Manenti et al. (2024) found olms often in surface springs in north-eastern Italy, by day and by night.",
+     "fix": "'...of south-eastern Europe, spends nearly all its life in the dark waters under the rock.'"
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The key is a plain behaviour (it moves away from light). The 8th-grade point is how a leftover eye still works, and that sits only in the context.",
+     "fix": "Optional: have the context say that the olm's buried eyes and its skin still sense light."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Eight questions on eight different facts. Strands are past 6 and bodies 2, as planned. Scope covered: python and boa spurs, Najash's hips, the kiwi's wing claw, the cave tetra twice (the lens transplant and the crosses between caves, two different facts), the horse's splint bones, the ostrich's wings and the olm's eyes. The emu appears only in a context, which is fine. The tetra and olm stems tell eye loss in nearly the same words ('stop growing, shrink and sink / end up buried under its skin'): vary one. No key found in the science, cooking, history or geography banks, or in any lower unit. island-animals, whales-and-horses-from-fossils and the-flying-body all leave these leftover parts to this unit. The ostrich key (braking and turning) is the one the lead set aside against kinds-of-birds' rhea stem."
+}
