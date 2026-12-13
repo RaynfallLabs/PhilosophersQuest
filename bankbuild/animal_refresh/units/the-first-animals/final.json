@@ -180,26 +180,6 @@
     "F23"
    ],
    "grade_note": "Quick burial is grade-school fossil science; why a few rare beds kept soft bodies too is the 9th-grade 'how we know' behind the Cambrian story."
-  },
-  {
-   "tier": 5,
-   "topic": "the-first-animals",
-   "strand": "past",
-   "question": "Marrella was a little Cambrian sea creature with two pairs of long spines sweeping back from its head, and it is the commonest fossil in Charles Walcott's quarry in the Burgess Shale: more than 25,000 have been collected. In 2004 Diego García-Bellido and Desmond Collins described one of them caught in an act that no other Marrella fossil shows. What was it doing?",
-   "answer": "Crawling out of its old outer skin",
-   "choices": [
-    "Crawling out of its old outer skin",
-    "Laying a clutch of eggs on the mud",
-    "Mating, clasped to a second Marrella",
-    "Struggling in the grip of a hunter"
-   ],
-   "context": "Its old exoskeleton had split open along the front of the head shield, and the animal was squeezing forward out of it, bending its long head spines as it went. Of more than 25,000 Marrella fossils it is the only one found in the act, proof that arthropods more than 500 million years ago shed their coats as they do today.",
-   "facts": [
-    "F25",
-    "F30",
-    "F31"
-   ],
-   "grade_note": "A 9th-grade course reads behaviour as well as bodies from fossils; the one Marrella caught molting shows that Cambrian arthropods grew by shedding their exoskeletons, as arthropods do today."
   }
  ],
  "revised": {
@@ -228,6 +208,11 @@
    "old_hash": "c31ad38d4d",
    "question": "Dickinsonia grew up to 1.4 metres long on the Ediacaran sea floor, with no mouth and no eyes. A 2022 study of the molecules in its fossils by Ilya Bobrovskiy and Jochen Brocks found that it had no gut either, unlike Kimberella, which lived beside it. How do researchers think Dickinsonia fed?",
    "why": "Judge (medium, lane), lead: feeding by soaking food up through the underside keys the same way of feeding as the-animal-phyla's Trichoplax (watched in living animals); this unit already has a Dickinsonia question. Replaced by a Marrella question, as the lead rules."
+  },
+  {
+   "old_hash": "fa7886c5f5",
+   "question": "Marrella was a little Cambrian sea creature with two pairs of long spines sweeping back from its head, and it is the commonest fossil in Charles Walcott's quarry in the Burgess Shale: more than 25,000 have been collected. In 2004 Diego García-Bellido and Desmond Collins described one of them caught in an act that no other Marrella fossil shows. What was it doing?",
+   "why": "failed the re-check: A stem fact is wrong: 'it is the commonest fossil in Charles Walcott's quarry' is contradicted by the ROM, which says Marrella is 'the second most common arthropod species in Walcott Quarry, comprising 7.3% of the specimens counted (Caron and Jackson 2008)'. Caron's teams count Liangshanella as the quarry's most abundant taxon (11.9% of the Greater Phyllopod Bed against Marrella's 9.56%). Fix: 'it is one of the commonest fossils of the Burgess Shale: more than 25,000 have been collected'. Everything else holds: one specimen caught moulting (Garcia-Bellido and Collins 2004), the split at the front of the head shield, the bent spines. The overlap with the-animal-phyla's molting question hands over nothing: the Marrella stem never says arthropod and asks which rare act one fossil caught, while the other question needs to know that roundworms molt."
   }
  ]
 }

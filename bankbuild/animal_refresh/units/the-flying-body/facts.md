@@ -81,7 +81,7 @@ M1. "Hollow" bones are empty tubes, and hollow bones make a bird's skeleton ligh
 M2. A bird breathes as we do, air flowing into the lungs and back out the same way (F18-F19).
 M3. A bird's keel works like a ship's keel, steadying it or cutting the air; and any bird that cannot fly has no keel (F5, F8).
 M4. The wishbone is a rigid brace, or only a lucky bone (F12).
-M5. The muscle that raises a wing must sit above it, on the back; muscles can push (F9, F11).
+M5. The muscle that raises a wing must sit above it, on the back, or must push the wing up from below (F9).
 M6. An insect's wing is a remodelled leg, or holds muscles of its own as a bird's wing does (F22, F25).
 M7. Every wingbeat needs its own nerve signal (F27).
 M8. Flightless birds that look alike are each other's nearest kin; the kiwi's must be its neighbour, the moa, or the big ostrich (F29-F30).

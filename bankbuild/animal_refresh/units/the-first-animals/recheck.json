@@ -1,0 +1,48 @@
+{
+ "unit": "the-first-animals",
+ "questions": {
+  "d6eac088cf": {
+   "verdict": "pass",
+   "why": "The overstatement is fixed: the question asks which molecule 'convinced most researchers', and the context says some still doubt the cholesterol was its own (Retallack). 'The age just before the Cambrian' teaches the word Ediacaran. Key holds (Bobrovskiy 2018, White Sea cliffs: cholesterol-derived steroids, about 93% in the largest fossil). Chlorophyll and cellulose stay live for the lichen side, and haemoglobin for the animal side.",
+   "sources": [
+    "https://science.anu.edu.au/news-events/news/fat-558-million-years-ago-reveals-earliest-known-animal",
+    "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
+    "https://en.wikipedia.org/wiki/Dickinsonia"
+   ]
+  },
+  "8a28028987": {
+   "verdict": "pass",
+   "why": "The uncertainty is fixed by attribution: the question asks what experts have 'long held', which is calcite (Clarkson, Levi-Setti; Wikipedia), and the context names Lindgren's 2019 challenge, so 'chitin' is wrong as the long-held view. The earliest trilobites had compound eyes, and some had more than 15,000 lenses under one cornea. Protein and silica are wrong.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trilobite",
+    "https://www.sciencedaily.com/releases/2019/08/190815101550.htm"
+   ]
+  },
+  "251e2fac86": {
+   "verdict": "pass",
+   "why": "Old tell fixed: the water clause is cut, and the choices are a 2x2 of prey and place, all live. Key holds (Bicknell 2023: the spines were fragile against hard prey, and the outstretched arms cut drag; the animal fed on soft-bodied animals 'swimming in a well-lit water column above the benthos'). The context says the diet is an inference. 'Probably the biggest animal swimming' follows the NHM.",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/news/2023/july/cambrian-apex-predator-probably-preferred-soft-bodied-prey.html",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2023.0638&resultType=core&format=json"
+   ]
+  },
+  "819c530dda": {
+   "verdict": "pass",
+   "why": "The new key avoids the old tell: no stem clause points at it, and 'A sac of eggs at its rear end' is a fair lure, given the back-to-front clue. Key holds (Cambridge on Smith and Caron 2015: the orb 'originally thought to be the head' was 'a dark stain representing decay fluids or gut contents that oozed out'; 'reconstructed both backwards and upside down'). The 1991 flip in the context checks.",
+   "sources": [
+    "https://www.cam.ac.uk/research/news/newly-discovered-ring-of-teeth-helps-determine-what-common-ancestor-of-moulting-animals-looked-like",
+    "https://en.wikipedia.org/wiki/Hallucigenia"
+   ]
+  },
+  "fa7886c5f5": {
+   "verdict": "fail",
+   "why": "A stem fact is wrong: 'it is the commonest fossil in Charles Walcott's quarry' is contradicted by the ROM, which says Marrella is 'the second most common arthropod species in Walcott Quarry, comprising 7.3% of the specimens counted (Caron and Jackson 2008)'. Caron's teams count Liangshanella as the quarry's most abundant taxon (11.9% of the Greater Phyllopod Bed against Marrella's 9.56%). Fix: 'it is one of the commonest fossils of the Burgess Shale: more than 25,000 have been collected'. Everything else holds: one specimen caught moulting (Garcia-Bellido and Collins 2004), the split at the front of the head shield, the bent spines. The overlap with the-animal-phyla's molting question hands over nothing: the Marrella stem never says arthropod and asks which rare act one fossil caught, while the other question needs to know that roundworms molt.",
+   "sources": [
+    "https://burgess-shale.rom.on.ca/fossils/marrella-splendens/",
+    "https://en.wikipedia.org/wiki/Paleobiota_of_the_Burgess_Shale",
+    "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2023.1226924/full",
+    "https://en.wikipedia.org/wiki/Marrella"
+   ]
+  }
+ }
+}
