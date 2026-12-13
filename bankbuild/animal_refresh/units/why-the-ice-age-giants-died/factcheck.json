@@ -1,0 +1,418 @@
+{
+ "unit": "why-the-ice-age-giants-died",
+ "questions": {
+  "2b276e2aeb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Paul Martin argued 'from 1967' that the first hunters in the Americas killed off its giant beasts",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Paul_Schultz_Martin",
+     "note": "Martin first proposed overkill in print in 1966 (Nature, 'Africa and Pleistocene overkill'); 1967 is his first DETAILED version ('Prehistoric overkill'), and Grayson and Meltzer (2003, p. 590) say he first raised the idea a decade before that. 'Argued from 1967' (= starting in 1967) is therefore a wrong start date. Fix: 'Paul Martin argued, from the 1960s on, that...' or 'In 1967 Paul Martin set out in detail his argument that...'. Key and choices unaffected."
+    },
+    {
+     "claim": "Grayson and Meltzer counted only 14 North American sites that securely show people preying on any of the ~35 extinct genera of mostly large mammals; every one held a mammoth (12) or a mastodon (2)",
+     "result": "ok",
+     "source": "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+     "note": "p. 585: 'some 35 genera of primarily large mammals'; p. 588 and Table 2: 'two - mammoth and mastodon' and 'only 14 sites that securely document this relationship'."
+    },
+    {
+     "claim": "KEY: Martin explained the few kill sites by the giants vanishing too fast to leave many",
+     "result": "ok",
+     "source": "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+     "note": "p. 588: 'He argues that it all happened so fast that we should not expect to find empirical evidence'; Martin 1984, p. 397: 'much evidence of killing or processing of the extinct fauna is not predicted'. Krech (NHC essay): 'the sites are few because the onslaught was against fearless animals and as fast as lightning'."
+    },
+    {
+     "claim": "Wrong: rising seas later drowned most of the sites",
+     "result": "ok",
+     "source": "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+     "note": "Not Martin's explanation (drowned coasts figure in pre-Clovis coastal-route debates, not in Martin's answer on kill sites). Clearly wrong as attributed."
+    },
+    {
+     "claim": "Wrong: scavengers scattered most of the bones",
+     "result": "ok",
+     "source": "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+     "note": "Not Martin's explanation. (The nearest rival argument is John Alroy's, that small fragile bones rarely survive, p. 590; it is not Martin's and not scavengers.)"
+    },
+    {
+     "claim": "Wrong: later farms and towns buried most of the sites",
+     "result": "ok",
+     "source": "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+     "note": "Not Martin's explanation; G&M note the record is biased TOWARD finding such sites."
+    },
+    {
+     "claim": "Context: Martin held the hunters met animals that had never seen people and had no time to learn fear; he called it a blitzkrieg",
+     "result": "ok",
+     "source": "https://nationalhumanitiescenter.org/tserve/nattrans/ntecoindian/essays/pleistocene.htm",
+     "note": "Krech: 'In Martin's reasoning, animals had no time to develop fear'; Martin 'likened their assault on Pleistocene animals to a blitzkrieg'. Wikipedia (Paul Schultz Martin) names his 'blitzkrieg model'; Martin, Thompson and Long 1985 is titled 'a test of the blitzkrieg model'."
+    },
+    {
+     "claim": "Context: Grayson and Meltzer replied it is a rare idea that predicts a lack of evidence for itself, and read the few kill sites as a point against overkill",
+     "result": "ok",
+     "source": "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+     "note": "p. 588: 'It is a rare hypothesis that predicts a lack of supporting evidence'; abstract: 'virtually no evidence that supports it'. Paraphrase, not in quotation marks: fine."
+    },
+    {
+     "claim": "Context: later digs added a few, such as horses and a camel butchered at Wally's Beach in Canada",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1073/pnas.1420650112",
+     "note": "Waters, Stafford, Kooyman and Hills 2015 (PNAS): 'seven horses and one camel were attacked and butchered', revised age 13,300 years; hunters preyed on 6 of 36 genera."
+    }
+   ]
+  },
+  "94c68fce35": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Martin pointed to a pattern: big animals vanished not long after people first arrived, at different times in different lands",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/cambridge-prisms-extinction/article/latequaternary-megafauna-extinctions-patterns-causes-ecological-consequences-and-implications-for-ecosystem-management-in-the-anthropocene/E885D8C5C90424254C1C75A61DE9D087",
+     "note": "Svenning et al. 2024: 'Temporal staggering is a defining feature of the late-Quaternary megafauna extinctions, as already noted by Martin'."
+    },
+    {
+     "claim": "Diprotodon: a wombat relative of nearly three tonnes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Diprotodon",
+     "note": "Grokipedia: largest known marsupial, mean about 2,786 kg (max about 2,800 kg); sister to wombats and koalas. Wikipedia: closest living relatives are wombats (and koalas), possibly up to 3,500 kg."
+    },
+    {
+     "claim": "Diprotodon died out about 40,000 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diprotodon",
+     "note": "Wikipedia: 'went extinct about 40,000 years ago'; youngest date South Walker Creek about 40,100 +/- 1,700. Grokipedia also gives about 46,400 in one section; 'about 40,000' is the commonly given figure and stands."
+    },
+    {
+     "claim": "Australia and the Americas each lost more than two-thirds of their big-mammal genera; Africa about a fifth",
+     "result": "ok",
+     "source": "https://ourworldindata.org/quaternary-megafauna-extinction",
+     "note": "Australia 88%, South America 83%, North America 72%, Eurasia 35%, Africa 21% (genera over 44 kg, after Barnosky / Koch and Barnosky)."
+    },
+    {
+     "claim": "Africa kept its elephants, rhinos and hippos",
+     "result": "ok",
+     "source": "https://ourworldindata.org/quaternary-megafauna-extinction",
+     "note": "African elephant, white and black rhinoceros and the hippopotamus survive today; settled fact."
+    },
+    {
+     "claim": "KEY: overkill's supporters say Africa's animals had long adapted to human hunters",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/cambridge-prisms-extinction/article/latequaternary-megafauna-extinctions-patterns-causes-ecological-consequences-and-implications-for-ecosystem-management-in-the-anthropocene/E885D8C5C90424254C1C75A61DE9D087",
+     "note": "Svenning et al. 2024: Africa and southern Asia are the core areas of hominin evolution, so 'local megafauna would have had time to adapt to gradually intensifying hominin predation'; elsewhere megafauna met H. sapiens 'with no prior adaptation'. Our World in Data says the same. Attributed, so no verdict keyed."
+    },
+    {
+     "claim": "Wrong: its people hunted only the smaller animals / its hunters spared the mothers and young",
+     "result": "ok",
+     "source": "https://ourworldindata.org/quaternary-megafauna-extinction",
+     "note": "Neither is the overkill side's explanation in any source read; clearly wrong as attributed."
+    },
+    {
+     "claim": "Wrong: its people arrived there later than anywhere else",
+     "result": "ok",
+     "source": "https://ourworldindata.org/quaternary-megafauna-extinction",
+     "note": "False: 'Humans evolved in Africa'; it was the first land people lived in, not the last reached."
+    },
+    {
+     "claim": "Context: other researchers argue that Africa's own losses followed changes in its grasslands; still argued",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quaternary_extinction_event",
+     "note": "Wikipedia: Africa's extinctions 'were likely predominantly climatically driven by changes to grassland habitats'. Attributed to 'other researchers': fine."
+    }
+   ]
+  },
+  "99aa8d3ea7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Nine kinds of moa died out not long after Polynesians settled New Zealand in the late 1200s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moa",
+     "note": "Grokipedia: nine species in six genera; settlement around 1280 CE. Allentoft 2014 abstract: settlement 'in the late 13th century'."
+    },
+    {
+     "claim": "Allentoft's team read the DNA of 281 moa of four kinds, mostly from the last 4,000 years before the extinction",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1314972111&resultType=core&format=json",
+     "note": "Abstract: 'sampled 281 moa individuals', 'four sympatric moa species', five adjacent fossil deposits, mostly from 'the last 4,000 years preceding the extinction'."
+    },
+    {
+     "claim": "KEY: large populations, with no sign of decline",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1314972111&resultType=core&format=json",
+     "note": "Abstract: 'a remarkable degree of genetic stability in all species', no loss of heterozygosity; populations 'large and stable before suddenly disappearing'."
+    },
+    {
+     "claim": "Wrong: populations already shrinking for centuries",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1314972111&resultType=core&format=json",
+     "note": "The paper explicitly answers earlier claims of a pre-settlement decline."
+    },
+    {
+     "claim": "Wrong: populations rising and falling with the climate",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1314972111&resultType=core&format=json",
+     "note": "No allele-frequency shifts or climate-driven swings found; stability throughout."
+    },
+    {
+     "claim": "Wrong: small populations, already badly inbred",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moa",
+     "note": "No loss of heterozygosity; Grokipedia gives a pre-extinction estimate of about 2 million birds."
+    },
+    {
+     "claim": "Context: Holdaway's dates put the last moa around 1425, about a century after the first well-dated settlement; fewer than 1,500 people at the height of moa hunting",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2014/11/141107091656.htm",
+     "note": "Within a decade either side of 1425 CE; 'barely a century after the earliest well-dated site' (Wairau Bar); 'fewer than 1500 Polynesian settlers'."
+    },
+    {
+     "claim": "Context: Grayson and Meltzer, critics of overkill on the continents, agree people ended the moa but note settlers also burned forest and brought rats and dogs",
+     "result": "ok",
+     "source": "https://faculty.washington.edu/stevehar/GraysonMeltzer2003.pdf",
+     "note": "p. 587: 'All agree that these extinctions resulted from human activities'; people 'set fires that quickly destroyed massive expanses of forest' and introduced 'rats and dogs'."
+    }
+   ]
+  },
+  "1544649942": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Ground sloths died out on the American mainland 'about 11,000 years ago, as the Ice Age ended'",
+     "result": "uncertain",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.0502777102&resultType=core&format=json",
+     "note": "Steadman et al. 2005 give about 11,000 RADIOCARBON years BP or slightly less (North America) and about 10,500 (South America); that is roughly 12,900 to 12,500 calendar years ago. UF's 2005 release and National Geographic (2015) also say 'about 11,000 years ago', so it is a common popular simplification, but every other date in this unit is in calendar years (Q8: decline from 14,800, the cold snap at 12,900, Clovis), and read as calendar years 11,000 is about 2,000 years too young. Fix: 'about 13,000 years ago, as the Ice Age was ending' (or drop the number: 'as the Ice Age ended'). Key unaffected."
+    },
+    {
+     "claim": "Cuba and Hispaniola had ground sloths of their own; Steadman's team radiocarbon-dated the youngest bones",
+     "result": "ok",
+     "source": "https://archive.news.ufl.edu/articles/2005/08/study-shows-big-game-hunters-not-climate-change-killed-off-sloths.html",
+     "note": "UF release: islands studied were Cuba and Hispaniola; direct radiocarbon dates on sloth dung, bone and tissue (PNAS abstract)."
+    },
+    {
+     "claim": "KEY: the island sloths died out thousands of years after the mainland's",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.0502777102&resultType=core&format=json",
+     "note": "About 4,400 yr BP on the West Indian islands against about 11,000 / 10,500 on the continents; later dates (Megalocnus at least 4,190 14C BP, c. 4,700 cal; Neocnus about 4,500) keep the gap at several thousand years."
+    },
+    {
+     "claim": "Wrong: at about the same time / thousands of years before the mainland's sloths",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.0502777102&resultType=core&format=json",
+     "note": "Abstract: 'This asynchronous situation is not compatible with glacial-interglacial climate change forcing these extinctions'."
+    },
+    {
+     "claim": "Wrong: only after Columbus's ships reached the islands",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/you-just-missed-the-last-ground-sloths",
+     "note": "Youngest island dates are about 4,200 to 5,000 years old, millennia before 1492."
+    },
+    {
+     "claim": "Context: the island sloths lasted until roughly 4,400 years ago",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Megalocnus",
+     "note": "Same radiocarbon-vs-calendar point: Steadman's 4,400 is in radiocarbon years (the youngest Megalocnus date, 4,190 14C BP, calibrates to c. 4,700 calendar years). If the stem moves to calendar years, write 'until less than 5,000 years ago' (or 'about 4,500 years ago'). The gap stays 'thousands of years' either way."
+    },
+    {
+     "claim": "Context: Steadman reasoned a global climate change should have ended both at about the same time",
+     "result": "ok",
+     "source": "https://archive.news.ufl.edu/articles/2005/08/study-shows-big-game-hunters-not-climate-change-killed-off-sloths.html",
+     "note": "Steadman: 'you would expect the extinctions to occur at about the same time on both the islands and the continent since climate change is a global event'. Paraphrased, not quoted: fine."
+    },
+    {
+     "claim": "Context: the island sloths vanished not long after people first reached the islands, thousands of years after people reached the mainland",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/you-just-missed-the-last-ground-sloths",
+     "note": "Attributed to Steadman (his team: last sloths 'coincided with the arrival of humans'). Human arrival is tentative, about 5,000 (Steadman) to 5,500 (MacPhee) years ago; Wikipedia gives Cuba's earliest known occupation c. 5,900 cal BP, some 1,200 years before the youngest Megalocnus. 'Not long after' holds as Steadman's reading on this time scale."
+    },
+    {
+     "claim": "Context: these are last-known dates, and no one has found direct proof that people hunted the island sloths",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/you-just-missed-the-last-ground-sloths",
+     "note": "NatGeo 2015: 'There's no direct evidence that people were hunting or eating the sloths.' A search found no later report of cut-marked island sloth bone (Orihuela et al. 2020 treats the human role as still debated)."
+    }
+   ]
+  },
+  "3c2e0354a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Woolly mammoths lived on St. Paul Island, a small island in the Bering Sea, until about 5,600 years ago; no person set foot there until 1787",
+     "result": "ok",
+     "source": "https://www.psu.edu/news/research/story/st-paul-island-mammoths-most-accurately-dated-prehistoric-extinction-ever",
+     "note": "'5,600 plus or minus 100 years'; people reached the island only in 1787 C.E. PNAS abstract: 'tightly constrain the timing of extinction to 5,600 +/- 100 y ago'."
+    },
+    {
+     "claim": "Russell Graham's team dated the end from lake mud with dung-fungus spores, mammoth DNA and pollen",
+     "result": "ok",
+     "source": "https://www.psu.edu/news/research/story/st-paul-island-mammoths-most-accurately-dated-prehistoric-extinction-ever",
+     "note": "Three fungal spore types tied to large-animal dung, sedimentary DNA, pollen, plus 14 newly dated mammoth remains. Graham is first author (PNAS 2016)."
+    },
+    {
+     "claim": "KEY: the team concluded they ran short of fresh water to drink",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1073/pnas.1604903113",
+     "note": "Abstract: the evidence points 'to the effects of sea-level rise and drier climates on freshwater scarcity as the primary extinction driver'."
+    },
+    {
+     "claim": "Wrong: deep winter snow buried their food / a disease swept the herd / inbreeding left too few healthy calves",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1073/pnas.1604903113",
+     "note": "None is the team's conclusion. (Genomic decay is argued for Wrangel Island's mammoths, not St. Paul's; the stem asks what Graham's team concluded.)"
+    },
+    {
+     "claim": "Context: rising seas shrank the island, a drier climate lowered its lake; the mammoths, stripping plants and digging round the shore, sped the silt that filled it",
+     "result": "ok",
+     "source": "https://www.psu.edu/news/research/story/st-paul-island-mammoths-most-accurately-dated-prehistoric-extinction-ever",
+     "note": "Penn State: the island kept shrinking as seas rose; mammoths stripped vegetation round the lake and dug for cleaner water, increasing erosion and filling the lake. Drier climate: PNAS abstract."
+    },
+    {
+     "claim": "Context: Graham's team called fresh water an overlooked cause of extinction on islands",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1073/pnas.1604903113",
+     "note": "Abstract: 'Freshwater availability may be an underappreciated driver of island extinction'; Penn State quotes 'an overlooked extinction driver'. Paraphrase, not in quotation marks: fine."
+    }
+   ]
+  },
+  "55033b7366": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "People had reached the far northeast of Siberia by about 30,000 years ago",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
+     "note": "Older human sites in the region are about 30,000 years old (Yana, about 31,600 cal BP)."
+    },
+    {
+     "claim": "Edana Lord and Love Dalen's team read a complete woolly rhino genome and 14 mitochondrial genomes",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
+     "note": "One complete nuclear genome and 14 mitochondrial genomes; Lord and Dussex co-first authors, Dalen senior author (Current Biology 2020)."
+    },
+    {
+     "claim": "KEY: numbers held steady from about 29,000 to 18,500 years ago",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
+     "note": "Population rose around 29,000 (29,700 in the paper) years ago, then stayed stable with low inbreeding until the data end at 18,500 years ago."
+    },
+    {
+     "claim": "Wrong: dwindled as hunters spread / crashed then built back up / rose and fell with each cold snap",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
+     "note": "All contradict the stable effective population size found over that span."
+    },
+    {
+     "claim": "Context: stable, little inbreeding, for more than ten thousand years while people lived in Siberia",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
+     "note": "29,000 to 18,500 is about 10,500 years."
+    },
+    {
+     "claim": "Context: Lord, Dussex and Dalen suggest the fall came only in the last few thousand years, probably with rapid warming, and cannot rule out human hunters",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2020/08/200813113157.htm",
+     "note": "Decline in the roughly 4,500-year gap before extinction (about 14,000 years ago); warming in the Bolling-Allerod interstadial; 'Although we can't rule out human involvement'. Optional update: a January 2026 genome from woolly rhino tissue about 14,400 years old, found in the stomach of the Tumat wolf pup (Gudjonsdottir et al., Genome Biology and Evolution; Lord and Dalen co-authors), still showed no loss of diversity or rise in inbreeding, so the authors argue for a relatively quick collapse near the very end and Dalen now says climate warming rather than hunting caused it (https://www.su.se/english/news/articles/2026-01-15-woolly-rhino-genome-recovered-from-ice-age-wolf-stomach). The context, attributed to the 2020 paper, is still true; a reviser may add the 2026 finding, attributed."
+    }
+   ]
+  },
+  "5df43eb7dd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Eske Willerslev's team read plant and animal DNA in 535 samples of frozen ground and lake mud from across the Arctic, covering the last 50,000 years",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-021-04016-x&resultType=core&format=json",
+     "note": "Abstract: '535 permafrost and lake sediment samples from across the Arctic spanning the past 50,000 years'. Willerslev led; Yucheng Wang first author (EurekAlert)."
+    },
+    {
+     "claim": "They argued a changing climate, far more than hunters, ended the woolly mammoths by changing the land they grazed",
+     "result": "ok",
+     "source": "https://www.southampton.ac.uk/news/2021/10/woolly-mammoth-extinction.page",
+     "note": "Attributed to the team: climate and vegetation change the main drivers; abstract: 'humans appear to have been a minor factor'."
+    },
+    {
+     "claim": "KEY: wetter weather let trees and marsh plants spread",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-021-04016-x&resultType=core&format=json",
+     "note": "Abstract: 'higher effective precipitation, as well as an increase in the proportion of wetland plants' had 'negative effects on animal diversity'; Southampton: the Arctic grew warmer and wetter and the grassland gave way to trees and shrubs; EurekAlert: 'trees and wetland plants took over'."
+    },
+    {
+     "claim": "Wrong: drier weather turned it into a sandy desert / colder weather buried it under ice / hotter weather scorched it to bare earth",
+     "result": "ok",
+     "source": "https://www.southampton.ac.uk/news/2021/10/woolly-mammoth-extinction.page",
+     "note": "All contradict the wetter, more wooded and marshy land the team describes. (The climate did warm, but nothing was scorched bare; the 'hotter' choice is wrong as worded.)"
+    },
+    {
+     "claim": "Context: more wetland plants went with fewer kinds of big animal; the team found people a minor factor",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-021-04016-x&resultType=core&format=json",
+     "note": "Abstract findings (3) and (4). 'Fewer kinds of big animal' renders 'animal diversity' in a study whose animal DNA is mostly of large mammals: acceptable."
+    },
+    {
+     "claim": "Context: co-author Mary Edwards said she would not call the case closed",
+     "result": "ok",
+     "source": "https://www.southampton.ac.uk/news/2021/10/woolly-mammoth-extinction.page",
+     "note": "Edwards: 'While I might not consider the case closed, this dataset strongly supports...'. Paraphrased, not quoted: fine."
+    },
+    {
+     "claim": "Context: others read such plant changes as a result of the giants' loss rather than its cause",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1126/science.1179504",
+     "note": "Gill et al. 2009 found the megafaunal decline preceded the new plant communities and fire regime, contradicting habitat-change hypotheses. Attributed to 'others': fine."
+    }
+   ]
+  },
+  "f87ab1ece4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sporormiella grows in the dung of big plant-eaters, so the more of its spores in a lake's mud, the more such animals lived nearby",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/tiny-fungi-replay-the-fall-of-the-giant-beasts",
+     "note": "NatGeo: spore counts indicate how many herbivores were present. A fair 9th-grade statement of the proxy; later work notes spore counts also depend on lake size and distance from shore. Optional softening: 'roughly, the more ... the more'."
+    },
+    {
+     "claim": "Jacquelyn Gill's team counted spores layer by layer at Appleman Lake in Indiana, with pollen and charcoal",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1126/science.1179504",
+     "note": "Gill, Williams, Jackson, Lininger and Robinson, Science 2009; site Appleman Lake, Indiana (NatGeo)."
+    },
+    {
+     "claim": "KEY: the spore count dropped before the plants or fires changed",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1126/science.1179504",
+     "note": "Abstract: the decline in megafaunal densities 'preceded both the formation of the lateglacial plant communities' and 'a shift to an enhanced fire regime'."
+    },
+    {
+     "claim": "Wrong: plants changed well before / fires spread well before / all changed at once",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1126/science.1179504",
+     "note": "All contradict the order the team found."
+    },
+    {
+     "claim": "Context: spores began to fall about 14,800 years ago and were nearly gone by 13,700",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/tiny-fungi-replay-the-fall-of-the-giant-beasts",
+     "note": "Began falling around 14,800; below 2% of earlier levels by 13,700."
+    },
+    {
+     "claim": "Context: Gill's team read the plant and fire changes as a result of the giants' decline, not its cause",
+     "result": "ok",
+     "source": "https://api.crossref.org/works/10.1126/science.1179504",
+     "note": "Abstract: the results contradict hypotheses attributing the extinction to habitat change or an extraterrestrial impact."
+    },
+    {
+     "claim": "Context: the fall came before the cold snap of about 12,900 years ago and before the Clovis hunters",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/tiny-fungi-replay-the-fall-of-the-giant-beasts",
+     "note": "NatGeo: decline predated the Younger Dryas (onset usually given as about 12,900 years ago; NatGeo says roughly 12,800) and Clovis (about 13,300 to 12,900), about a thousand years after the crash began."
+    },
+    {
+     "claim": "Context: Gill said the data do not settle whether climate or people began it",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/tiny-fungi-replay-the-fall-of-the-giant-beasts",
+     "note": "Gill: the data '[do] not conclusively resolve the debate'. Paraphrased: fine."
+    }
+   ]
+  }
+ },
+ "unit_notes": "6 ok, 1 error, 1 uncertain. 2b276e2aeb: 'argued from 1967' is a wrong start date (Martin proposed overkill in Nature in 1966; 1967 was the first detailed version); one-word fix. 1544649942: the mainland sloth date 'about 11,000 years ago' and the island date 'roughly 4,400' are Steadman's RADIOCARBON ages (about 12,900 and about 4,700 to 5,000 calendar years); every other date in the unit is calendar, so say 'about 13,000 years ago' (or drop the number) and 'less than 5,000 years ago'. The key stands. Optional: 55033b7366 may add, attributed, the January 2026 Tumat wolf-pup rhino genome (about 14,400 years old, still no inbreeding: a quick collapse at the very end, Dalen now blaming warming). Neutrality: every question attributes the reading it keys and none keys a verdict. Source note: Grokipedia has no Paul Martin page (404); Wikipedia used."
+}

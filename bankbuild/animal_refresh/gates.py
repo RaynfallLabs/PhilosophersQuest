@@ -36,7 +36,8 @@ Some of stage's checks are information only, or a warning, here, by ruling:
     the judge decides whether the question is a toddler's. The toddler-banned
     STEM phrasings (a baby cat is called, the king of the jungle) still fail;
   - anti_rote at T1-T2: plain basics are allowed at T1-T2 (ruling 11-16);
-    the gate itself is changed in the ship sweep (GRADE_ALIGNED_LOW_TIERS).
+    the gate itself carries the exemption since the ship sweep (2026-12-12:
+    anti_rote.GRADE_ALIGNED_LOW_TIERS).
 `bankbuild/tellgate.py` adds its telegraph patterns as FLAGS for the
 adversarial judge to confirm or clear (PIPELINE section 6), never as failures.
 
