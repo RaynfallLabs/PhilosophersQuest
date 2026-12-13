@@ -1,0 +1,86 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "6dd44d7a0b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "350f459b9b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "fd59596e56": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "0f3ddaa789": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "5e11ccb040": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 372 > 360"
+   ],
+   "flag": []
+  },
+  "a78c4aa566": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(27<40)"
+   ],
+   "flag": []
+  },
+  "0da107d1b3": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [
+    "forcing_constraint: forcing_constraint: stem too short (129 chars, need 130)",
+    "voice: short(23<40)"
+   ],
+   "flag": []
+  },
+  "f58cdcce1a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(38<40)"
+   ],
+   "flag": []
+  },
+  "0894c06c90": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "4692180c49": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "2636aa0c6b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
