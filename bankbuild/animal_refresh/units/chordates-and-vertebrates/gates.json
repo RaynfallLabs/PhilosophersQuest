@@ -10,9 +10,7 @@
   },
   "350f459b9b": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
@@ -28,12 +26,10 @@
    "info": [],
    "flag": []
   },
-  "5e11ccb040": {
+  "083a8155ee": {
    "fail": [],
    "warn": [],
-   "info": [
-    "length_budget: length_budget: stem 372 > 360"
-   ],
+   "info": [],
    "flag": []
   },
   "a78c4aa566": {
@@ -75,9 +71,11 @@
    "info": [],
    "flag": []
   },
-  "2636aa0c6b": {
+  "b4ecccd26f": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.44 > 1.30"
+   ],
    "info": [],
    "flag": []
   }

@@ -133,3 +133,4 @@ any older not_here line in units.json.
 - Wildebeest bones at the Mara crossing (Subalusky 2017: drowned wildebeest's bones grow a microbial film that fish feed on): the judge moved it out of T4 great-journeys. T4 keystones-and-engineers may key it. Great-journeys keys no wildebeest question.
 - Fig wasps: cooking T4 keys the fig's scent only its wasp can trace, and the female's wings torn off in the ostiole. T4 partners-shaped-together must key another fig-wasp fact.
 - Squid and octopus closed blood systems: T5 body-systems-across-phyla keys open vs closed circulation (cephalopods closed). T5 larger-invertebrate-phyla must key something else about molluscs.
+- Amnion: T5 chordates-and-vertebrates keys the amniote egg's fluid-filled sac (the amnion). T5 the-vertebrate-story must key a different membrane job (the shell's pores, the allantois for waste, the chorion for gas exchange).

@@ -86,6 +86,8 @@ F31. Soft-tissue glands are not visible in fossils, so fossil mammals are told b
 
 F32. Mammals' older synapsid cousins already had several mammal-like features: every synapsid has a single opening behind each eye (Dimetrodon included, which is closer kin to mammals than to dinosaurs, and whose teeth vary greatly in size along the jaw); cynodonts had fully differentiated teeth and a bony secondary palate, and the dentary was the largest bone of their lower jaw, which still held other bones. Sources: https://en.wikipedia.org/wiki/Dimetrodon ; https://en.wikipedia.org/wiki/Cynodont ; https://openstax.org/books/biology-2e/pages/29-6-mammals
 
+F33. The scales of reptiles such as lizards and snakes grow from the outer skin and are made of keratin; a shark's placoid scales are a different thing, "similar in structure to teeth" and grown from the deeper layer of the skin. Source: https://en.wikipedia.org/wiki/Scale_(zoology)
+
 ## Misconceptions and mix-ups a 9th grader brings
 
 M1. A sea squirt is a plant, a sponge or a mollusc, not kin of the vertebrates (F3, F9, F11: Pallas even took the lancelet for a slug).
