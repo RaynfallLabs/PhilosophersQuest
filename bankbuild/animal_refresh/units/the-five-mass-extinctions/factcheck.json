@@ -1,0 +1,358 @@
+{
+ "unit": "the-five-mass-extinctions",
+ "questions": {
+  "f89597e8e8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "End-Ordovician about 445 million years ago; ice over the lands around the South Pole (Gondwana); seas cooled and fell as water was locked in ice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Late_Ordovician_mass_extinction",
+     "note": "Wikipedia: roughly 445 Ma; sea level fell as water was sequestered in the ice cap; Grokipedia: Gondwana straddled the South Pole, fall of up to 100 m."
+    },
+    {
+     "claim": "Chatterton and Speyer (Paleobiology 1989) sorted Ordovician trilobites by larval and adult life",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/paleobiology/article/larval-ecology-life-history-strategies-and-patterns-of-extinction-and-survivorship-among-ordovician-trilobites/ABD0735C7F5312639FE775B71FA7D087",
+     "note": ""
+    },
+    {
+     "claim": "Key: those that swam in the open sea as adults fared worst",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/paleobiology/article/larval-ecology-life-history-strategies-and-patterns-of-extinction-and-survivorship-among-ordovician-trilobites/ABD0735C7F5312639FE775B71FA7D087",
+     "note": "Abstract: 'All taxa with pelagic adults became extinct by the end of the Ordovician.'"
+    },
+    {
+     "claim": "Wrong choices: shallow sea-floor crawlers, cold-sea kinds near the ice, kinds with sea-floor young",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Late_Ordovician_mass_extinction",
+     "note": "Benthic-larva kinds lost much but founded most later lineages; some survivors held on in high-latitude refuges; a cool-water fauna (Mucronaspis) spread with the ice."
+    },
+    {
+     "claim": "Context: cyclopygids, big-eyed open-water swimmers, gone by the end of the Ordovician",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cyclopygidae",
+     "note": "Large wide-angle eyes, pelagic at the lower limit of the sunlit zone; Ordovician family."
+    },
+    {
+     "claim": "Context: 'kinds whose young drifted in the plankton all but vanished'",
+     "result": "error",
+     "source": "https://www.cambridge.org/core/journals/paleobiology/article/larval-ecology-life-history-strategies-and-patterns-of-extinction-and-survivorship-among-ordovician-trilobites/ABD0735C7F5312639FE775B71FA7D087",
+     "note": "Only kinds with ENTIRELY planktonic larvae 'all but disappeared'; kinds whose young drifted first and then settled on the sea floor (planktonic then benthic larvae) 'suffered least' of all. As written the line says the opposite for those. Fix: 'kinds whose young drifted in the plankton their whole early life all but vanished, while kinds whose young drifted and then settled came through best'."
+    },
+    {
+     "claim": "Context: sea-floor-larva kinds lost many but gave rise to most later trilobites; some lived on in cold seas far from the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Late_Ordovician_mass_extinction",
+     "note": "Grokipedia: survivors 'persisting in high-latitude refugia'."
+    },
+    {
+     "claim": "Context: the cooling's trigger is argued (early land plants, eruptions)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Late_Ordovician_mass_extinction",
+     "note": "Lenton 2012 plants; sulphur from volcanoes; gamma-ray burst with no unambiguous evidence."
+    }
+   ]
+  },
+  "7ac291ef77": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Placoderms (e.g. Dunkleosteus) the most varied backboned animals up to the Hangenberg event, about 359 Ma, which ended them",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420",
+     "note": "'arthrodires remained the most diverse component of the global vertebrate fauna right up to the event horizon'; Wikipedia: placoderms 'completely died out in the Hangenberg event' (358.86 Ma)."
+    },
+    {
+     "claim": "Sallan and Coates (PNAS 2010) counted vertebrates in fossil beds before and after",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420",
+     "note": ""
+    },
+    {
+     "claim": "Key: sharks (chondrichthyans) and ray-finned fish spread afterwards",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420",
+     "note": "'Tetrapods, actinopterygians, and chondrichthyans, all scarce within the Devonian, undergo large diversification events in the aftermath.'"
+    },
+    {
+     "claim": "Stem: 'in the next 15 million years'",
+     "result": "uncertain",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420",
+     "note": "The paper gives no span for the radiation; its only 15-million-year figure is the gap between the Kellwasser and Hangenberg events (the UChicago release's 15 million years is Romer's Gap). Sallan et al. 2011 put the crushing-tooth fish spread about 14 million years after (Tournaisian-Visean boundary), so it is roughly right but unsourced as written. Fix: 'in the early Carboniferous that followed' or 'in the millions of years after it'."
+    },
+    {
+     "claim": "Wrong choices: coelacanths and lungfish (lobe-fins, minimal recovery), lampreys and jawless fish, ichthyosaurs and plesiosaurs (Mesozoic)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420",
+     "note": ""
+    },
+    {
+     "claim": "Context: ray-finned fish now nearly 99 in every 100 kinds of fish",
+     "result": "error",
+     "source": "https://animaldiversity.org/accounts/Actinopterygii/",
+     "note": "Wikipedia says 'nearly 99%', but the arithmetic fails: about 1,200-1,300 sharks, rays and chimaeras plus about 130 jawless fish out of roughly 35,000-37,000 fish species leaves ray-finned fish near 96%, the figure ADW and others give. Fix: 'about 96 in every 100 kinds of fish' or 'nearly all kinds of fish living today'."
+    },
+    {
+     "claim": "Context: Sallan and Coates called it a bottleneck shaping today's vertebrates",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420",
+     "note": "'a previously unrecognized bottleneck in the evolutionary history of vertebrates as a whole'."
+    },
+    {
+     "claim": "Context: ichthyosaurs and plesiosaurs came more than 100 million years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ichthyosauromorpha",
+     "note": "Ichthyosauromorphs from about 248 Ma (a 2023 find suggests near the end of the Permian, about 252 Ma); either way more than 100 million years after 359 Ma; plesiosaurs later still."
+    }
+   ]
+  },
+  "2785411270": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Crinoids: stalked, feather-armed filter feeders; after the end-Devonian (Hangenberg, 359 Ma) the 'Age of Crinoids'",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100987",
+     "note": "Tournaisian (359-345 Ma) diversification established an 'Age of Crinoids'."
+    },
+    {
+     "claim": "Key: Sallan's team linked the boom to the loss of the fish that ate them (predator release)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100987",
+     "note": "Sallan, Kammer, Ausich and Cook, PNAS 2011: placoderms and lungfish were the Devonian crinoid eaters; crinoids diversified after their removal."
+    },
+    {
+     "claim": "Wrong choices: stronger stalks, spreading shallow seas, warm plankton-rich seas: not the team's link",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100987",
+     "note": "The team argues the camerate pattern is 'not primarily driven by environmental change or sampling issues'."
+    },
+    {
+     "claim": "Context: crinoids more than doubled their kinds in parts of the world",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100987",
+     "note": "Camerate diversity in North America and the British Isles more than doubled. 'with nothing to eat them' is a child-level rendering of predator release (the paper: predators replaced by unspecialized survivors); 'with few fish left to eat them' would be closer."
+    },
+    {
+     "claim": "Context: about 15 million years later crushing-toothed fish spread and camerates, armoured against shearing teeth, declined",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100987",
+     "note": "Decline from the Tournaisian-Visean boundary, about 345 Ma, some 14 million years after."
+    },
+    {
+     "claim": "Context: link drawn from fossil counts; fossils of fish eating crinoids are rare",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3100987",
+     "note": ""
+    }
+   ]
+  },
+  "ca71b4d67c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Great Dying about 252 Ma; Siberian eruptions, CO2, warmer seas losing oxygen",
+     "result": "ok",
+     "source": "https://www.washington.edu/news/2018/12/06/biggest-extinction-in-earths-history-caused-by-global-warming-leaving-ocean-animals-gasping-for-breath/",
+     "note": "UW: some 252 million years ago; eruptions in Siberia emitting CO2; tropical surface waters about 10 C warmer, oceans lost about 80% of oxygen (model)."
+    },
+    {
+     "claim": "Penn and Deutsch's model tested with the oxygen and temperature needs of 61 modern marine species",
+     "result": "ok",
+     "source": "https://www.washington.edu/news/2018/12/06/biggest-extinction-in-earths-history-caused-by-global-warming-leaving-ocean-animals-gasping-for-breath/",
+     "note": ""
+    },
+    {
+     "claim": "Key: animals of cold seas far from the equator fared worst in the model",
+     "result": "ok",
+     "source": "https://www.washington.edu/news/2018/12/06/biggest-extinction-in-earths-history-caused-by-global-warming-leaving-ocean-animals-gasping-for-breath/",
+     "note": "'high-latitude species, especially those with high oxygen demands, were nearly completely wiped out'."
+    },
+    {
+     "claim": "Wrong choices: tropical, deep-sea, all equal: not the model's prediction",
+     "result": "ok",
+     "source": "https://www.washington.edu/news/2018/12/06/biggest-extinction-in-earths-history-caused-by-global-warming-leaving-ocean-animals-gasping-for-breath/",
+     "note": ""
+    },
+    {
+     "claim": "Context: tropical animals could move poleward; cold-water conditions vanished from shallow seas; Payne and Sperling's fossil check; more than half the losses",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2018/12/181206141225.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: not every study reads the fossils the same way",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/identifier/S0094837318000349/type/journal_article",
+     "note": "Reddin et al. 2019 find a temperate preference (agreeing); other accounts (Grokipedia) report higher tropical losses; the hedge is fair."
+    }
+   ]
+  },
+  "6374b17d8d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Brachiopods (lamp shells) look like clams but are a different phylum; dominant on Paleozoic sea floors; bivalves held those places after the Great Dying",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+     "note": ""
+    },
+    {
+     "claim": "Gould and Calloway (Paleobiology 1980) counted genera of each, Paleozoic and post-Paleozoic",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/paleobiology/article/clams-and-brachiopodsships-that-pass-in-the-night/D9C48C21DB46EB259B1986FDBD54BE19",
+     "note": ""
+    },
+    {
+     "claim": "Key: within each span they rose and fell together",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/paleobiology/article/clams-and-brachiopodsships-that-pass-in-the-night/D9C48C21DB46EB259B1986FDBD54BE19",
+     "note": "'numbers of clam and brachiopod genera are positively correlated in each phase'."
+    },
+    {
+     "claim": "Wrong choices: one rising as the other fell, steady numbers",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/paleobiology/article/clams-and-brachiopodsships-that-pass-in-the-night/D9C48C21DB46EB259B1986FDBD54BE19",
+     "note": "'not gradual and sequential'."
+    },
+    {
+     "claim": "Context: the switch came in the Permian extinction, which hit brachiopods far harder; extinction not competition",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/paleobiology/article/clams-and-brachiopodsships-that-pass-in-the-night/D9C48C21DB46EB259B1986FDBD54BE19",
+     "note": "'affected brachiopods profoundly and clams relatively little'; 'surely not a matter of conventional competition'."
+    },
+    {
+     "claim": "Context: a larger study by Guo and colleagues in 2023 supported their view",
+     "result": "ok",
+     "source": "https://www.bristol.ac.uk/news/2023/september/shell-life-post-mass-extinction-.html",
+     "note": "Guo, Flannery-Sutherland, Benton and Chen, Nature Communications 2023: not competitors over macroevolutionary time; over 330,000 fossil records."
+    }
+   ]
+  },
+  "7603d6a16f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rubidgeines: the largest Karoo gorgonopsians, sabre-toothed mammal relatives, top predators late in the Permian",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2023/may/new-sabre-toothed-species-reveals-unprecedented-impact-largest-ever-extinction.html",
+     "note": "Gorgonopsians: predatory mammal relatives, 'the first known sabre-tooths'."
+    },
+    {
+     "claim": "Kammerer's team (Current Biology 2023): Inostrancevia, tiger-sized, known before only from Russia, over 11,000 km away, top predator of the Karoo just before the extinction",
+     "result": "ok",
+     "source": "https://www.fieldmuseum.org/about/press/fossils-of-a-saber-toothed-top-predator-reveal-a-scramble-for-dominance",
+     "note": "'about the size of a tiger'; 'had only ever been found in Russia'; 7,000 miles (about 11,300 km)."
+    },
+    {
+     "claim": "Key: the rubidgeines had died out before it arrived",
+     "result": "ok",
+     "source": "https://www.fieldmuseum.org/about/press/fossils-of-a-saber-toothed-top-predator-reveal-a-scramble-for-dominance",
+     "note": "Viglietti: they 'went extinct quite a bit before even the main extinction'; the vacancy 'was occupied, for a brief period, by Inostrancevia'."
+    },
+    {
+     "claim": "Wrong choices: killed in fights, moved north, lived on beside it",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2023/may/new-sabre-toothed-species-reveals-unprecedented-impact-largest-ever-extinction.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: top-predator role changed hands four times in under two million years; apex predators among the first to go, as today",
+     "result": "ok",
+     "source": "https://www.fieldmuseum.org/about/press/fossils-of-a-saber-toothed-top-predator-reveal-a-scramble-for-dominance",
+     "note": ""
+    }
+   ]
+  },
+  "84d10efcfa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "End-Triassic about 201 Ma swept away the crocodile line except a few crocodile lineages; dinosaurs took over",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2008/09/080911150042.htm",
+     "note": "'all crurotarsans except for a few lineages of crocodiles went extinct'."
+    },
+    {
+     "claim": "Brusatte's team (Science 2008) measured disparity and rates of evolution before the extinction",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/rise-of-dinosaurs-down-to-luck-not-superiority",
+     "note": "64 dinosaurs and crurotarsans, 437 skeletal features."
+    },
+    {
+     "claim": "Key: crocodile-line bodies were about twice as varied",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/rise-of-dinosaurs-down-to-luck-not-superiority",
+     "note": "'the crurotarsans had about twice as much disparity as the dinosaurs did at the time'."
+    },
+    {
+     "claim": "Wrong choices: dinosaurs twice as varied, either group evolving twice as fast",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2008/09/080911150042.htm",
+     "note": "'no difference in the rates at which dinosaurs and crurotarsans were evolving'."
+    },
+    {
+     "claim": "Context: phytosaurs counted with the crocodile line; huge quadrupedal and slender bipedal predators, fish-eaters, plant-eaters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phytosaur",
+     "note": "Crurotarsi is often defined by including phytosaurs; whether they are true pseudosuchians is argued (Nesbitt 2011 vs Ezcurra 2016), and 'counted with' hedges it."
+    },
+    {
+     "claim": "Context: older view of upright legs or warm blood; Brusatte's luck argument; still argued",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/rise-of-dinosaurs-down-to-luck-not-superiority",
+     "note": "Attributed, as the framing requires."
+    }
+   ]
+  },
+  "eb0f09289b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Right after the strike the biggest Corral Bluffs mammals were about rat-sized",
+     "result": "ok",
+     "source": "https://www.aip.org/inside-science/colorado-fossils-show-how-mammals-rebounded-after-the-dinosaur-age-ended",
+     "note": "Lyson: 'half a kilo, or about the size of a rat'."
+    },
+    {
+     "claim": "Lyson and Miller's team cracked open concretions at Corral Bluffs, Colorado, and found mammal skulls from the first million years",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/new-fossils-show-mammals-growth-spurt-after-dinosaurs-died-corral-bluffs",
+     "note": ""
+    },
+    {
+     "claim": "Key: about 700,000 years after, the largest about as heavy as a wolf",
+     "result": "ok",
+     "source": "https://www.aip.org/inside-science/colorado-fossils-show-how-mammals-rebounded-after-the-dinosaur-age-ended",
+     "note": "Eoconodon 'about 50 kilograms, or about the size of a wolf'."
+    },
+    {
+     "claim": "Wrong choices: rabbit, horse, elephant",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/new-fossils-show-mammals-growth-spurt-after-dinosaurs-died-corral-bluffs",
+     "note": "NG: over 100 pounds, the weight of a pronghorn."
+    },
+    {
+     "claim": "Context: raccoon-sized about 6 kg within 100,000 years",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/new-fossils-show-mammals-growth-spurt-after-dinosaurs-died-corral-bluffs",
+     "note": "'about 13 pounds, as heavy as a modern raccoon' about 100,000 years later."
+    },
+    {
+     "claim": "Context: the jump came with the first bean-family plants; Lyson suggested protein-rich pods may have helped",
+     "result": "ok",
+     "source": "https://www.aaas.org/news/colorado-fossils-document-lifes-rebound-after-last-extinction",
+     "note": "'may have helped fuel the larger bodied mammals'."
+    },
+    {
+     "claim": "Context: concretions form around bone",
+     "result": "ok",
+     "source": "https://www.aip.org/inside-science/colorado-fossils-show-how-mammals-rebounded-after-the-dinosaur-age-ended",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "6 ok, 2 error. Both errors are context or stem wording with easy fixes; every key holds. Causes are attributed as the OPEN framing asks. No overlap found with geography, history or science stems on these extinctions."
+}

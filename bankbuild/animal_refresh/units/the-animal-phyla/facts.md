@@ -290,3 +290,7 @@ M7. The simplest-looking animal branched first (sponges or comb jellies is unset
 jellies have nerves and muscles, F6).
 M8. A flatworm is too simple to have a brain (F13: two cerebral ganglia, the start of a head).
 M9. Every protostome forms its mouth from the first opening (F17, F20: the rule has exceptions).
+
+## Facts added in the revision (2026-12-12)
+
+F28. For the molting question's wrong choices: "Grasshoppers possess compound eyes consisting of approximately 4,000 ommatidia per eye", with "three simple ocelli" besides (Grokipedia Grasshopper), along with the dorsal heart and the spiracles of F26. A roundworm has none of these: "Nematodes lack a circulatory system", "possess no specialized respiratory organs" (oxygen diffuses through the body wall) and are "unsegmented" (Grokipedia Nematode). Nematode eyes, where any exist, are simple ocelli (eyespots) in some free-living species ("Free-living forms may possess eyes"; Mermis nigrescens has "an ocellus, a form of eye"); animal-parasitic nematodes and C. elegans have no pigmented eye, and no nematode has a compound eye of many lenses. Sources: https://grokipedia.com/page/Grasshopper ; https://grokipedia.com/page/Nematode ; https://faculty.ucr.edu/~legneref/invertebrate/nematoda.htm ; https://en.wikipedia.org/wiki/Mermis_nigrescens

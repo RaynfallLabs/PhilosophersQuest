@@ -1,33 +1,416 @@
-{"unit": "the-first-animals",
+{
+ "unit": "the-first-animals",
  "questions": {
-  "86740362c1": {"verdict": "uncertain",
+  "86740362c1": {
+   "verdict": "uncertain",
    "checks": [
-    {"claim": "Key: cholesterol (cholesteroids) in Dickinsonia fossils marked it as an animal (Bobrovskiy, Brocks et al., Science 2018)", "result": "ok", "source": "https://science.anu.edu.au/news-events/news/fat-558-million-years-ago-reveals-earliest-known-animal", "note": ""},
-    {"claim": "Wrong choices chlorophyll, cellulose, haemoglobin were not the molecules found", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia", "note": ""},
-    {"claim": "About 558 million years ago; flat quilted oval of the Ediacaran sea floor", "result": "ok", "source": "https://grokipedia.com/page/Dickinsonia", "note": ""},
-    {"claim": "Debated as a giant single cell, a lichen, a failed experiment of evolution or an animal", "result": "ok", "source": "https://science.anu.edu.au/news-events/news/fat-558-million-years-ago-reveals-earliest-known-animal", "note": "ANU: 'giant single-celled amoeba, lichen, failed experiments of evolution or the earliest animals'."},
-    {"claim": "2018, Bobrovskiy's team, fossils from Russian sea cliffs (White Sea, cliffs 60-100 m high) that still held organic molecules", "result": "ok", "source": "https://www.bgc-jena.mpg.de/5477019/1537451164", "note": "Grokipedia's Dickinsonia page wrongly places the 2018 fossils in South Australia; ANU and the Max Planck release give the White Sea."},
-    {"claim": "Stem: the molecule 'settled the argument'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Dickinsonia", "note": "Overstated. Wikipedia: the animal view is the leading one 'though this remains contested'; Gregory Retallack published a Science comment ('Dickinsonia steroids not unique to animals') arguing fungi lichenized with algae remain possible. The context already hedges (Welander, 'most researchers'). Fix: 'Which molecule convinced most researchers it was an animal?'"},
-    {"claim": "Context: about 93 percent of the steroids in the largest fossil were cholesterol-derived", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia", "note": "The paper: monoaromatic steroids of the largest specimen 93% cholesteroids (84.8% in smaller ones)."},
-    {"claim": "Context: the rock around it held mostly the molecules of green algae", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia", "note": "Host sediment 10.6-11.9% cholesteroids; dominated by stigmasteroids (about 71-76%), attributed to green algae."},
-    {"claim": "Context: Paula Welander's caveat that only animals make cholesterol fits current data", "result": "ok", "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia", "note": ""}
-   ]},
-  "76e5eaa241": {"verdict": "ok",
+    {
+     "claim": "Key: cholesterol (cholesteroids) in Dickinsonia fossils marked it as an animal (Bobrovskiy, Brocks et al., Science 2018)",
+     "result": "ok",
+     "source": "https://science.anu.edu.au/news-events/news/fat-558-million-years-ago-reveals-earliest-known-animal",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices chlorophyll, cellulose, haemoglobin were not the molecules found",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
+     "note": ""
+    },
+    {
+     "claim": "About 558 million years ago; flat quilted oval of the Ediacaran sea floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dickinsonia",
+     "note": ""
+    },
+    {
+     "claim": "Debated as a giant single cell, a lichen, a failed experiment of evolution or an animal",
+     "result": "ok",
+     "source": "https://science.anu.edu.au/news-events/news/fat-558-million-years-ago-reveals-earliest-known-animal",
+     "note": "ANU: 'giant single-celled amoeba, lichen, failed experiments of evolution or the earliest animals'."
+    },
+    {
+     "claim": "2018, Bobrovskiy's team, fossils from Russian sea cliffs (White Sea, cliffs 60-100 m high) that still held organic molecules",
+     "result": "ok",
+     "source": "https://www.bgc-jena.mpg.de/5477019/1537451164",
+     "note": "Grokipedia's Dickinsonia page wrongly places the 2018 fossils in South Australia; ANU and the Max Planck release give the White Sea."
+    },
+    {
+     "claim": "Stem: the molecule 'settled the argument'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Dickinsonia",
+     "note": "Overstated. Wikipedia: the animal view is the leading one 'though this remains contested'; Gregory Retallack published a Science comment ('Dickinsonia steroids not unique to animals') arguing fungi lichenized with algae remain possible. The context already hedges (Welander, 'most researchers'). Fix: 'Which molecule convinced most researchers it was an animal?'"
+    },
+    {
+     "claim": "Context: about 93 percent of the steroids in the largest fossil were cholesterol-derived",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
+     "note": "The paper: monoaromatic steroids of the largest specimen 93% cholesteroids (84.8% in smaller ones)."
+    },
+    {
+     "claim": "Context: the rock around it held mostly the molecules of green algae",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
+     "note": "Host sediment 10.6-11.9% cholesteroids; dominated by stigmasteroids (about 71-76%), attributed to green algae."
+    },
+    {
+     "claim": "Context: Paula Welander's caveat that only animals make cholesterol fits current data",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
+     "note": ""
+    }
+   ]
+  },
+  "76e5eaa241": {
+   "verdict": "ok",
    "checks": [
-    {"claim": "Kimberella: soft oval animal, up to 15 cm, about 555 million years ago, White Sea of Russia", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kimberella", "note": "Wikipedia: up to 15 cm; 555-558 Ma; many finds near the White Sea."},
-    {"claim": "Key: fans of grooves near the fossils read as marks of mouthparts scraping up food (Fedonkin, Gehling)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kimberella", "note": "Fans of grooves radiate from the head end; Fedonkin and Gehling et al. read them as grazing traces (Kimberichnus)."},
-    {"claim": "Wrong choices: leg tracks (it had no legs), a hunter's scratches, current ripples: none is the reading", "result": "ok", "source": "https://grokipedia.com/page/Kimberella", "note": ""},
-    {"claim": "Context: compared to a snail's rasping tongue (radula)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kimberella", "note": ""},
-    {"claim": "Context: molecules later showed a gut that held green algae and bacteria (Bobrovskiy et al., Current Biology 2022)", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cub.2022.10.051&resultType=core&format=json", "note": "Abstract: Kimberella had a gut and ate green algae and bacteria."},
-    {"claim": "Context: first described as a jellyfish; mollusc affinity still argued", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kimberella", "note": "Glaessner and Wade 1966 jellyfish; sceptics doubt the mollusc identification."}
-   ]},
-  "07a4ac4457": {"verdict": "uncertain",
+    {
+     "claim": "Kimberella: soft oval animal, up to 15 cm, about 555 million years ago, White Sea of Russia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kimberella",
+     "note": "Wikipedia: up to 15 cm; 555-558 Ma; many finds near the White Sea."
+    },
+    {
+     "claim": "Key: fans of grooves near the fossils read as marks of mouthparts scraping up food (Fedonkin, Gehling)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kimberella",
+     "note": "Fans of grooves radiate from the head end; Fedonkin and Gehling et al. read them as grazing traces (Kimberichnus)."
+    },
+    {
+     "claim": "Wrong choices: leg tracks (it had no legs), a hunter's scratches, current ripples: none is the reading",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kimberella",
+     "note": ""
+    },
+    {
+     "claim": "Context: compared to a snail's rasping tongue (radula)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kimberella",
+     "note": ""
+    },
+    {
+     "claim": "Context: molecules later showed a gut that held green algae and bacteria (Bobrovskiy et al., Current Biology 2022)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cub.2022.10.051&resultType=core&format=json",
+     "note": "Abstract: Kimberella had a gut and ate green algae and bacteria."
+    },
+    {
+     "claim": "Context: first described as a jellyfish; mollusc affinity still argued",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kimberella",
+     "note": "Glaessner and Wade 1966 jellyfish; sceptics doubt the mollusc identification."
+    }
+   ]
+  },
+  "07a4ac4457": {
+   "verdict": "uncertain",
    "checks": [
-    {"claim": "Even the earliest trilobites had compound eyes; holochroal eyes sometimes over 15,000 lenses under one cornea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trilobite", "note": "Wikipedia: 'sometimes over 15,000', 'single corneal membrane covering all lenses'."},
-    {"claim": "Key: lenses made of clear calcite crystal", "result": "uncertain", "source": "https://www.sciencenews.org/article/fly-fossils-might-challenge-idea-ancient-trilobites-crystal-eyes", "note": "The classic and still majority view (Clarkson, Levi-Setti; Wikipedia, Grokipedia), and fossil lenses ARE calcite. But Lindgren et al. (Nature 2019), from 54-million-year-old crane-fly eyes whose chitin lenses turned to calcite in the rock, argued trilobite lenses were probably mainly organic in life; Schoenemann and Clarkson (Nature Communications 2021) replied that evidence for this challenge is lacking. Told as settled, and the distractor 'Clear chitin skin' is the challengers' answer. Fix: ask 'What are the lenses of a fossil trilobite's eye made of?' or 'What do most trilobite experts hold the lenses were made of?', and add one context sentence naming Lindgren's 2019 challenge and Clarkson's reply."},
-    {"claim": "Wrong choices: chitin (an insect's), protein (a person's), silica glass", "result": "uncertain", "source": "https://www.nature.com/articles/s41467-021-22228-7", "note": "Protein and silica are wrong; chitin (organic cuticle) is defensible under the 2019 challenge, see above."},
-    {"claim": "Context: calcite's c-axis set along the lens axis, the direction with no double refraction", "result": "ok", "source": "https://www.nature.com/articles/261130a0", "note": "Towe 1973; Clarkson and Levi-Setti 1975. EBSD work (Torney, Lee and Owen) finds the c-axis fans near the surfaces but runs along the lens axis in the centre; fine at grade level."},
-    {"claim": "Context: an insect's lenses are chitin, a person's protein", "result": "ok", "source": "https://www.sciencenews.org/article/fly-fossils-might-challenge-idea-ancient-trilobites-crystal-eyes", "note": "Insect cornea is chitinous cuticle; human lens is crystallin protein."}
-   ]}
+    {
+     "claim": "Even the earliest trilobites had compound eyes; holochroal eyes sometimes over 15,000 lenses under one cornea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trilobite",
+     "note": "Wikipedia: 'sometimes over 15,000', 'single corneal membrane covering all lenses'."
+    },
+    {
+     "claim": "Key: lenses made of clear calcite crystal",
+     "result": "uncertain",
+     "source": "https://www.sciencenews.org/article/fly-fossils-might-challenge-idea-ancient-trilobites-crystal-eyes",
+     "note": "The classic and still majority view (Clarkson, Levi-Setti; Wikipedia, Grokipedia), and fossil lenses ARE calcite. But Lindgren et al. (Nature 2019), from 54-million-year-old crane-fly eyes whose chitin lenses turned to calcite in the rock, argued trilobite lenses were probably mainly organic in life; Schoenemann and Clarkson (Nature Communications 2021) replied that evidence for this challenge is lacking. Told as settled, and the distractor 'Clear chitin skin' is the challengers' answer. Fix: ask 'What are the lenses of a fossil trilobite's eye made of?' or 'What do most trilobite experts hold the lenses were made of?', and add one context sentence naming Lindgren's 2019 challenge and Clarkson's reply."
+    },
+    {
+     "claim": "Wrong choices: chitin (an insect's), protein (a person's), silica glass",
+     "result": "uncertain",
+     "source": "https://www.nature.com/articles/s41467-021-22228-7",
+     "note": "Protein and silica are wrong; chitin (organic cuticle) is defensible under the 2019 challenge, see above."
+    },
+    {
+     "claim": "Context: calcite's c-axis set along the lens axis, the direction with no double refraction",
+     "result": "ok",
+     "source": "https://www.nature.com/articles/261130a0",
+     "note": "Towe 1973; Clarkson and Levi-Setti 1975. EBSD work (Torney, Lee and Owen) finds the c-axis fans near the surfaces but runs along the lens axis in the centre; fine at grade level."
+    },
+    {
+     "claim": "Context: an insect's lenses are chitin, a person's protein",
+     "result": "ok",
+     "source": "https://www.sciencenews.org/article/fly-fossils-might-challenge-idea-ancient-trilobites-crystal-eyes",
+     "note": "Insect cornea is chitinous cuticle; human lens is crystallin protein."
+    }
+   ]
+  },
+  "8b7bb40a3e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Whiteaves 1892 described the isolated front appendage (spiny, segmented, curved) from Canada's Cambrian",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anomalocaris",
+     "note": ""
+    },
+    {
+     "claim": "Key: he took it for the body (abdomen) of a shrimp-like (phyllocarid) crustacean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anomalocaris",
+     "note": "Wikipedia: 'Whiteaves interpreted them as the abdomens of phyllocarid crustaceans'."
+    },
+    {
+     "claim": "Wrong choices: scorpion tail, giant trilobite leg, squid arm were not Whiteaves's reading",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anomalocaris",
+     "note": "Briggs (1979) first called them legs of a giant arthropod; Whiteaves did not."
+    },
+    {
+     "claim": "Almost a century before shown to be one of the two grasping arms of Anomalocaris (Briggs 1979, Whittington and Briggs 1985)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anomalocaris",
+     "note": "87 to 93 years; a single pair of frontal appendages."
+    },
+    {
+     "claim": "Context: name means 'unlike other shrimp'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anomalocaris",
+     "note": ""
+    },
+    {
+     "claim": "Context: a close kin's mouth named a jellyfish (Peytoia) and body a sea cucumber (Laggania) until Whittington and Briggs 1985",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2023/july/cambrian-apex-predator-probably-preferred-soft-bodied-prey.html",
+     "note": "NHM: body, mouthparts and arms first described as three different animals until 1985."
+    }
+   ]
+  },
+  "89f5ec7f84": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Anomalocaris probably the biggest animal swimming in the Cambrian seas; two spiny grasping arms",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2023/july/cambrian-apex-predator-probably-preferred-soft-bodied-prey.html",
+     "note": "NHM's own words ('probably'); Wikipedia: 'one of the largest animals of the Cambrian'; a single pair of raptorial appendages."
+    },
+    {
+     "claim": "2023, Russell Bicknell's team: 3D model of an arm, stress under load (finite element analysis), movement through water (fluid dynamics)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2023.0638&resultType=core&format=json",
+     "note": "Proc. R. Soc. B 2023: 3D modelling, range of motion, FEA, CFD."
+    },
+    {
+     "claim": "Key: built for soft-bodied swimmers in open water",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2023.0638&resultType=core&format=json",
+     "note": "Abstract: an agile swimmer preying on soft-bodied animals in the well-lit upper water column, not on the sea floor."
+    },
+    {
+     "claim": "Wrong choices: hard trilobites (the old view the study argues against), filtering plankton (some other radiodonts, not Anomalocaris), scavenging",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anomalocaris",
+     "note": ""
+    },
+    {
+     "claim": "Context: fragile spines would deform against hard shells; least drag with arms held out straight",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2023/july/cambrian-apex-predator-probably-preferred-soft-bodied-prey.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the team suggests large trilobites with crushing legs did much of the shell damage",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2023/july/cambrian-apex-predator-probably-preferred-soft-bodied-prey.html",
+     "note": "Greg Edgecombe (NHM): very big trilobites, probably durophagous predators, likely cannibals."
+    },
+    {
+     "claim": "Context: the diet is an inference from the arm's build",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anomalocaris",
+     "note": ""
+    }
+   ]
+  },
+  "e0e5fac313": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Whittington showed a reconstruction of Opabinia at a Palaeontological Association meeting in Oxford in 1972 and the audience laughed",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360120",
+     "note": "Briggs 2015: 'the audience responded with loud and spontaneous laughter'."
+    },
+    {
+     "claim": "Five eyes on top of the head; long flexible proboscis ending in a spiny claw",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360120",
+     "note": ""
+    },
+    {
+     "claim": "Key: on the stem (early line) leading to the arthropods",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360120",
+     "note": "'lying below anomalocaridids on the stem leading to the living arthropods'; Wikipedia: widely accepted."
+    },
+    {
+     "claim": "Wrong choices: own extinct phylum (Whittington 1975, Gould), crustacean near fairy shrimp (Walcott 1912), annelid: all superseded views",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Opabinia",
+     "note": ""
+    },
+    {
+     "claim": "Context: Gould's 'weird wonders'; Walcott filed it with the crustaceans and thought it 'very suggestive of an annelidan ancestor'",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360120",
+     "note": ""
+    }
+   ]
+  },
+  "10addcd638": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Conway Morris 1977: walking on seven pairs of spines, a single row of 'tentacles' on its back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hallucigenia",
+     "note": ""
+    },
+    {
+     "claim": "Ramsköld and Hou 1991, using related fossils from China, turned it over",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hallucigenia",
+     "note": "Using Chinese hallucigenid relatives such as Microdictyon."
+    },
+    {
+     "claim": "Key: the 'tentacles' were its walking legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hallucigenia",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: gills, feeding arms, feelers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hallucigenia",
+     "note": ""
+    },
+    {
+     "claim": "Context: second row of legs hidden in the rock (Ramsköld 1992)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hallucigenia",
+     "note": ""
+    },
+    {
+     "claim": "Context: Smith and Caron 2015: back to front too; the 'head' blob was decay fluid; real head had eyes and a mouth ringed with teeth",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/science/article/scientists-finally-decide-which-bit-of-this-weird-animal-is-the-head",
+     "note": "Smith: the blob was decay fluids that oozed out during decay and burial. Ramsköld and Hou had already doubted the blob was a head; 2015 settled which end was the head."
+    }
+   ]
+  },
+  "a8e7b53272": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Walcott 1911 described Pikaia as a polychaete (bristle worm) from its segment-like bands; about 4 cm",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pikaia",
+     "note": "Average about 3.8-4 cm; Walcott's 'strong annular shiny lines'."
+    },
+    {
+     "claim": "Conway Morris and Caron 2012 examined 114 specimens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pikaia",
+     "note": ""
+    },
+    {
+     "claim": "Key: the bands are V-shaped blocks of muscle (myomeres), about 100",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pikaia",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: armour plates, breathing slits, growth lines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pikaia",
+     "note": ""
+    },
+    {
+     "claim": "Context: Mussini et al. 2024 argued it was drawn upside down, giving a dorsal nerve cord; notochord unresolved",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pikaia",
+     "note": "Wikipedia: 'previously interpreted upside down'; dorsal nerve cord; notochord nature not resolved."
+    },
+    {
+     "claim": "Context: a stem chordate, not our direct ancestor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pikaia",
+     "note": "'likely a stem-chordate'; 'it is not an ancestor itself'."
+    }
+   ]
+  },
+  "732c4b23be": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Burgess Shale (about 508 Ma) and the older Chengjiang (about 518 Ma) keep soft parts as thin films",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burgess_Shale",
+     "note": "Carbon films in the Burgess Shale; Chengjiang's films are often iron-stained (reddish), so 'dark' fits the Burgess Shale better; acceptable at grade level."
+    },
+    {
+     "claim": "Key: Gaines et al. (PNAS 2012): a seal that starved decay microbes of oxidants (oxygen and sulfate)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1111784109&resultType=core&format=json",
+     "note": "'Oxidant deprivation': low ocean sulfate, low-oxygen bottom water, rapid burial, bed-capping carbonate cement sealing the sediment."
+    },
+    {
+     "claim": "Wrong choices: cold, salt, no decay microbes yet: none is Gaines's mechanism",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1111784109&resultType=core&format=json",
+     "note": ""
+    },
+    {
+     "claim": "Context: buried by mud slumps within hours to days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burgess_Shale",
+     "note": "Grokipedia: burial events 'entombed benthic communities within hours to days'."
+    },
+    {
+     "claim": "Context: once burrowing churned the sea floor such films became rare",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Burgess_Shale_type_preservation",
+     "note": "Wikipedia: the substrate revolution made soft-part preservation 'almost impossible', with ocean chemistry also a factor; 'rare' is fair."
+    }
+   ]
+  },
+  "c31ad38d4d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Dickinsonia up to about 1.4 m; no mouth, no eyes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dickinsonia",
+     "note": ""
+    },
+    {
+     "claim": "2022 study (Bobrovskiy, Brocks et al., Current Biology) found no gut, unlike Kimberella, its White Sea neighbour",
+     "result": "ok",
+     "source": "https://anu.edu.au/news/all-news/worlds-oldest-meal-offers-food-for-thought",
+     "note": "ANU: 'Dickinsonia did not have a gut'; Kimberella 'had a mouth and a gut'."
+    },
+    {
+     "claim": "Key: soaked food up through its underside",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cub.2022.10.051&resultType=core&format=json",
+     "note": "Abstract: external digestion compared with placozoans (which digest under the sole); ANU: absorbed food through its body as it moved over the sea floor."
+    },
+    {
+     "claim": "Wrong choices: sponge-like pumping, algae or chemosynthetic bacteria symbionts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dickinsonia",
+     "note": "Photosymbiont or lichen ideas were proposed in the past (Retallack, McMenamin) but are not the current view the stem asks for."
+    },
+    {
+     "claim": "Context: lay on the microbial mat; chains of body prints, some ending in a Dickinsonia fossil, read as feeding stops (Epibaion)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epibaion",
+     "note": "'some chains terminate in a body fossil'; E. costatus made by Dickinsonia costata."
+    }
+   ]
+  }
  },
- "unit_notes": ""}
+ "unit_notes": "8 ok, 2 uncertain. Trilobite lenses: calcite is the textbook view and what the fossils hold, but Lindgren et al. 2019 argue the lenses were organic in life (reply: Schoenemann and Clarkson 2021); attribute or ask about the fossil. Dickinsonia: 'settled' overstates; Retallack's Science comment keeps the fungus-lichen view alive. Grokipedia's Dickinsonia page wrongly places the 2018 fossils in South Australia. No cross-unit key clash found."
+}
