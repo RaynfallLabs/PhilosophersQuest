@@ -88,3 +88,8 @@ M6. Taking away one predator frees the prey (F22: removing least weasels alone d
 M7. A famine kills every age and both sexes alike (F25: lambs and rams die most; ewes in their prime least).
 M8. Empty ground in a wood means the habitat is not full (F27: newcomers filled removed territories quickly).
 M9. Isolation is harmless if a population has enough food (F18: the inbred Isle Royale wolves).
+
+## Added in the revision (2026-12-12)
+
+F28. Correction to F7: Farner's 855 robins were "banded as young and subsequently recovered", and he says most of the reports are "on birds banded as fledglings, not as nestlings" (so exact ages in days were not known). His cut-off for a grown robin is the first November 1 after hatching. Source: https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt (fact-check reading of Farner 1945)
+F29. Raikkonen, Vucetich, Peterson and Nelson 2009, abstract, word for word in substance: "58% (n = 36) of Isle Royale wolves exhibited some kind of congenital malformation" in the lumbosacral region of the spine; "33% exhibited a specific malformity, lumbosacral transitional vertebrae"; "only 1% (1 of 99) of wolves sampled from two outbred, wolf populations exhibited this malformity" (the transitional vertebra). In dogs the same vertebral condition is linked to cauda equina syndrome (paresis, paralysis, difficulties with the rear legs and tail, back pain). So the 1 of 99 is set against the 33 percent, never the 58. Source: https://digitalcommons.mtu.edu/michigantech-p/6022

@@ -312,7 +312,148 @@
      "note": "Wolf 93 arrived in 1997 and reduced inbreeding, which later rose again; NPS: 'a low of two animals between 2016 and 2018' and 19 wolves relocated from the Great Lakes region (from fall 2018, https://www.nps.gov/isro/learn/nature/wolves.htm)."
     }
    ]
+  },
+  "118b4e8a8c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "West-central Finland: field voles and kin cycle every three to five years; least weasels follow about a year behind",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059622/",
+     "note": "Korpimaki, Banks and Klemola (Ecology and Evolution, 2025): Kauhava and Lapua, west-central Finland; '3-5-year population cycles of voles' (field and sibling voles); least weasels 'tracked vole densities with a 9-12-month lag'."
+    },
+    {
+     "claim": "The least weasel is the smallest of all carnivores",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Least_weasel",
+     "note": "'the smallest living carnivore in the world', the smallest member of the order Carnivora."
+    },
+    {
+     "claim": "In 1992, a crash phase, Korpimaki's team removed least weasels from areas a few square kilometres across",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059622/",
+     "note": "Six areas of 2-3 km2; 1992 and 1995 were the two crash phases covered (Korpimaki and Norrdahl, Ecology 79: 2448-2455, 1998). The papers say the weasels were 'reduced' by trapping; 'removed' is the usual word for such an experiment."
+    },
+    {
+     "claim": "Key: the voles kept falling, as in the areas left alone",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059622/",
+     "note": "'vole densities continued to decline where there was only least weasel reduction (in 1992) and in control areas with no predator manipulation'."
+    },
+    {
+     "claim": "Wrong: stopped falling and rose; fell more slowly than elsewhere; rose until food ran short",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059622/",
+     "note": "The review and the 1998 abstract report the same decline in weasel-reduction and control areas; no slowing is reported."
+    },
+    {
+     "claim": "Context: least weasels under two in five of the vole hunters; in 1995, removing stoats and breeding birds of prey too, the summer crash did not come",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059622/",
+     "note": "'least weasels represent < 40% of abundances of vole-eating predators'; reduction of all main predators (weasels, stoats, kestrels and Tengmalm's owls) 'prevented the cyclic decline in density of voles in the subsequent summer'."
+    },
+    {
+     "claim": "Context: Korpimaki's team sees all the predators together as the likely cause",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059622/",
+     "note": "The collective impact of mustelid and avian predators is 'a probable mechanistic explanation'."
+    },
+    {
+     "claim": "Context: Lambin's team, from ten years of monthly counts of field voles, argues the length of the breeding season drives the cycle; still argued",
+     "result": "ok",
+     "source": "https://nora.nerc.ac.uk/id/eprint/540535/",
+     "note": "Lambin, Begon, Burthe, Graham, MacKinnon, Telfer and Oli (PNAS 2025): '10 y of monthly data'; 'recruitment, specifically breeding-season length, not predation, as the cycles' driving force'."
+    }
+   ]
+  },
+  "f5f9577068": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Soay sheep wild and unmanaged on Hirta, St Kilda, since the 1930s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Soay_sheep",
+     "note": "Moved to Hirta by the Marquess of Bute in the 1930s (107 sheep in 1932, Grokipedia) after the 1930 evacuation; 'The Hirta population is unmanaged'."
+    },
+    {
+     "claim": "Every few years numbers climb and crash in a single winter, when more than half can die",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4717268/fullTextXML",
+     "note": "Fairlie and colleagues (Aging Cell 2016): 'over-winter crashes in which more than 50% of the population may perish'; mortality mostly December-March. Soay Sheep Project: crashes 'at irregular intervals'; Clutton-Brock and colleagues 1997: 60-70% every 3 or 4 years; 1989: two-thirds died within 12 weeks."
+    },
+    {
+     "claim": "Key: the lambs and the rams",
+     "result": "ok",
+     "source": "https://biology.ed.ac.uk/soaysheep/project/history",
+     "note": "Crashes are likelier when the population holds many 'vulnerable sheep such as lambs and males'; males enter winter in poor condition after the rut (Wikipedia)."
+    },
+    {
+     "claim": "Wrong: ewes in their prime; every age and sex alike",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4717268/fullTextXML",
+     "note": "Adult mortality 'is generally low in females from 3 to 6 years of age'."
+    },
+    {
+     "claim": "Wrong: the ewes heavy with lamb",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Soay_sheep",
+     "note": "Ewes are pregnant through every crash winter, and late-winter rain does hurt them (Wikipedia: female survival depends most on rainfall at the end of winter), but they die far less than lambs and rams, so the choice is wrong for 'most likely to die'."
+    },
+    {
+     "claim": "Context: more than nine in ten lambs can die; rams in poor condition after the autumn rut; death rate generally low for ewes aged three to six",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4717268/fullTextXML",
+     "note": "'The mortality rate of lambs during their first winter can exceed 90% in these crash winters'."
+    },
+    {
+     "claim": "Context: food runs short in late winter, gut worms make it worse; dewormed sheep survived a crash better than untreated",
+     "result": "ok",
+     "source": "https://www.scilit.net/publications/c7c4c572ace9de6769400c3beab528b0",
+     "note": "Gulland, Albon, Pemberton, Moorcroft and Clutton-Brock (Proc. R. Soc. B 254: 7-13, 1993): 'Sheep experimentally relieved of their gastrointestinal nematodes ... survived a crash better than matched controls'; crashes primarily from winter food shortage."
+    }
+   ]
+  },
+  "5f7ee3a91c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: great tits in 'Wytham Woods' near Oxford; Krebs removed pairs from 'the wood'; key: hedgerows that ring the wood",
+     "result": "uncertain",
+     "source": "https://agris.fao.org/search/en/records/65df4ac063b8185d9cac2b22",
+     "note": "Krebs's abstract (Ecology 52, 1971) says only 'mixed woodland' on 'the Wytham Estate, near Oxford' and 'hedgerows that surrounded the wood'. I could not find which wood (the paper's full text is paywalled), so it is unconfirmed that the removals were in Wytham Woods as a whole, a 400-hectare block that a ring of hedgerows describes less naturally. Fix (true either way, the abstract's own words): 'Great tits breed in a wood on the Wytham Estate near Oxford, each pair holding a territory it defends with song.'"
+    },
+    {
+     "claim": "Removals in two successive springs; new pairs quickly took over",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65df4ac063b8185d9cac2b22",
+     "note": "'In 2 successive years, established territorial pairs were removed'; they 'were rapidly replaced by new pairs'."
+    },
+    {
+     "claim": "Key: most newcomers came from hedgerow territories round the wood",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65df4ac063b8185d9cac2b22",
+     "note": "'largely first-year birds; they came from territories in the hedgerows that surrounded the wood'."
+    },
+    {
+     "claim": "Wrong: other woods miles away; empty corners of the same wood; roaming with no territory",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65df4ac063b8185d9cac2b22",
+     "note": "The abstract gives hedgerow territories as their origin; the stem asks where 'most' came from."
+    },
+    {
+     "claim": "Context: first-year birds; hedgerows poorer for raising young; vacated hedgerow territories not refilled",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65df4ac063b8185d9cac2b22",
+     "note": "'The hedgerows were found to be suboptimal in terms of reproductive success'."
+    },
+    {
+     "claim": "Context: territories limited breeding numbers in the best habitat, though not the size of the whole population",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65df4ac063b8185d9cac2b22",
+     "note": "'territory limited the breeding density in the optimal habitat'; it 'is not an important density-dependent factor acting to regulate the population'. A closer wording: 'though it did not regulate the size of the whole population'."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "Nine questions: 6 ok, 2 error, 1 uncertain. Errors are wording, not keys: f62cb0ba52 says the robins were banded 'as nestlings' (Farner: banded as young, mostly as fledglings, not nestlings); 048b35f4a3 puts Isle Royale's founder ancestry in the present tense (today's ~37 wolves come from the 19 brought in 2018-19) and its context sets the 1-of-99 figure, which is for one defect (LSTV, a third of the island wolves), against the 58 percent with any lumbosacral malformation, and calls the outbred populations 'mainland'. 5f7ee3a91c: the wood is unconfirmed; use the abstract's 'a wood on the Wytham Estate'. The unit's animal list names the Pacific oyster but the type III question uses the European flat oyster (a sourced study); not an error. Isle Royale numbers that change: moose counted 524 and wolves about 37 in 2026 (Michigan Tech); the 1995 moose peak (about 2,400) is still the highest count and 1980's ~50 wolves still the wolf record, so c6717b8fc3 survives."
 }
