@@ -1,0 +1,90 @@
+{
+ "unit": "kinds-of-learning",
+ "questions": {
+  "444cbaef7e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Reveal staging: the stem opens on what 'Biology textbooks give' as the example of habituation and then says a team 'tested this', so a test-wise reader expects the textbook to be wrong and throws out the two habituation choices ('Let the walkers come closer', 'Kept on feeding') with no knowledge of the study. The key and 'Let the walkers come closer and closer' are also a mirror pair, which flags the axis.",
+     "fix": "Drop the textbook sentence from the stem and keep it for the context: 'Seth Magle's team walked up to four colonies of black-tailed prairie dogs in Boulder, Colorado, more than 100 times over seven months, to see how the animals' response to people on foot would change. What did the prairie dogs do as the visits went on?' Keep the four choices; the context then says the textbooks give prairie dogs as their habituation example, that the barks did grow rarer, but the hiding came sooner (the opposite of habituation)."
+    }
+   ]
+  },
+  "9c7f2e0c78": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A reader can lean to the key from intuition (a strong touch startles the animal, so it pulls harder) without knowing dishabituation. The fatigue prediction ('just as weakly') keeps it fair, so this is polish only.",
+     "fix": "Optional: make the fatigue reading more tempting by adding to the stem that the gill had 'pulled in less each time, as if it were tiring'. Or note in the unit that this and the Pavlov rest question both key 'the weakened response came back stronger'."
+    }
+   ]
+  },
+  "3ffda825f8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4095766d9d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says these were 'The first young whooping cranes of a new eastern flock', so no older eastern cranes existed: that clause kills 'Older whooping cranes led them back north' (the fact-check says as much). Only three choices are live, and the key is the one a reader expects a wonder question to carry.",
+     "fix": "Replace the dead choice with a live outcome the program feared: 'They stayed on the Florida coast all year' (none of the five did; two others were killed by bobcats). Or reword the question to 'What did five of them do the next spring?' with 'Flew the route north by themselves' / 'Stayed on the Florida coast all year' / 'Waited for the aircraft to lead them north' / 'Rode north in crates on a truck'."
+    }
+   ]
+  },
+  "2b0ebfe7d1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Watered at the bread only' is a weak choice: nothing in a milk-fed puppy's life would make bread, and not meat, set it drooling, so it is there only as the mirror of 'meat only'. That leaves three live choices, and the stem's 'nothing but milk' already points the reader at 'neither'.",
+     "fix": "Replace it with a live wrong outcome: 'Watered, but less than a grown dog's does' (Pavlov: no secretion at all). The set becomes 'Watered at neither food' / 'Watered at the meat only' / 'Watered at both foods alike' / 'Watered, but less than a grown dog's does'."
+    }
+   ]
+  },
+  "60cb5b0097": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "65b9dccf87": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The context states Skinner's explanation as settled fact ('Whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing'), and the grade_note repeats it ('this result shows that a reward strengthens whatever came just before it'). Staddon and Simmelhag (1971) repeated the experiment and disputed that reading; the fact-check marked this an error.",
+     "fix": "Attribute it: 'Skinner explained that whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing, and called it a sort of superstition; later researchers who repeated the test argued the moves were food-seeking habits instead.' Soften the grade_note the same way ('Skinner read this result as...')."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Each pecked at the feeder to open it' is partly defensible: Staddon and Simmelhag's pigeons on the same fixed-time schedule came to peck at the feeder wall as food time neared. The stem's 'six of them' and Skinner's own report keep the key right, but a well-read student could argue for it.",
+     "fix": "Swap it for a choice no study reports: 'Each flapped about the cage until grain came'."
+    }
+   ]
+  },
+  "fe6da32481": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says 'Sultan soon gave up leaping', which rules out 'He nudged it a little nearer the fruit after each leap': a chimp that has stopped leaping cannot nudge the box after each leap. 'Paced restlessly' also sets up 'stopped short' as the natural next beat.",
+     "fix": "Replace that choice with a gradual method that fits the stem: 'He edged it nearer the fruit a little at a time'. Keep 'paced restlessly about' (it is in Köhler's text) or cut it to 'Sultan soon gave up leaping.'"
+    }
+   ]
+  },
+  "1d68acde17": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions, all on different facts, all lives; the six kinds of learning in scope are covered (habituation twice, imprinting twice, classical conditioning twice, operant once, insight once, cognitive map once). No overlap with science, history (Aesop's crow), T5 testing-animal-minds (Morgan's terrier, the rooks), T5 back-from-the-edge (sandhill fosters) or T5 inborn-behaviour; the crane question keys the learned route, as the lead asked. Points for the reviser: (1) the unit's only operant-conditioning question rests on Skinner's superstition result, whose explanation is disputed; once attributed it still teaches operant conditioning only through a contested case. If a question drops, a plainer operant result (for example Thorndike's cats escaping a puzzle box faster trial by trial, if sourced) would fill the strand. (2) Two keys share one shape, 'the weakened response came back stronger' (the sea hare after a strong touch; Pavlov's dog after a rest): a player who meets one may pattern-match the other. Different facts, so not a failure, but vary one if a cheap fix appears. (3) None of the answers names a kind of learning; at T5 the results carry the unit, which is fine, and each context names the kind."
+}
