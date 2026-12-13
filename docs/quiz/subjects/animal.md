@@ -4,7 +4,10 @@ date: 2026-05-12
 subject: animal
 in_game_action: harvesting (chain mode)
 style_verdict: WONDER-DRIVEN with practical anchoring
+status: SUPERSEDED 2026-12-12 — replaced by the grade-aligned bank (bankbuild/animal_refresh/, PIPELINE.md §17.2); this design is history
 ---
+
+> **SUPERSEDED again (2026-12-12).** The v2.3.0 two-shape ladder bank described in the note below is retired too. Brandon approved on 2026-12-11 a grade-aligned rebuild: tier = school grade (T1 5th ... T5 9th), 1,000 questions, 200 a tier, in 123 one-tier units (a group of related animals, or one curriculum idea across animals) from a grade-by-grade curriculum map. A kid who finishes it knows the animal kingdom: the main groups and what makes each one, how bodies and senses work, how animals live, where and with whom, and the deep past, with the most wonderful animals known by name, and from T4 how we know. The live design is `bankbuild/animal_refresh/` (README.md, config.json, specs/) and PIPELINE.md §17.2. The old bank and cards are archived in `bankbuild/animal/_pre_refresh_backup/`.
 
 # Subject: Animal
 

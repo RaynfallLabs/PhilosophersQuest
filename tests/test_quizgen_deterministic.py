@@ -250,6 +250,18 @@ def test_anti_rote_philosophy_is_grade_aligned_and_names_its_thinkers(tier, stat
     assert validate_anti_rote(who, subject="history").status == GateStatus.FAIL
 
 
+@pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
+                                         (3, GateStatus.FAIL), (5, GateStatus.FAIL)])
+def test_anti_rote_animal_is_grade_aligned(tier, status):
+    """Animal is grade-aligned (2026-12-10): T1-T2 are 5th-6th grade basics,
+    and from T3 a name lookup still fails. "Who discovered ...?" is no
+    attribution bank's pass in animal: only philosophy names its creators."""
+    q = make_question(question="What is the name for a baby kangaroo?", tier=tier)
+    assert validate_anti_rote(q, subject="animal").status == status
+    who = make_question(question="Who discovered the coelacanth in 1938?", tier=3)
+    assert validate_anti_rote(who, subject="animal").status == GateStatus.FAIL
+
+
 def test_anti_rote_pattern_list_in_sync_with_moral_vision_doc():
     """The patterns in anti_rote.py must match the spec in moral_vision.md §6.
 
