@@ -1,0 +1,96 @@
+{
+ "unit": "the-flying-body",
+ "questions": {
+  "27d397bdf5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Hidden beneath its contour feathers' rules out 'Smoothing the bird's outline as it flies' (a hidden feather cannot shape the outline), so only three choices are live. The stem's 'beside the base of each one' is also echoed by the key's 'the feather beside it'.",
+     "fix": "Stem: 'A house sparrow hops along a garden wall, its brown and grey feathers neatly smoothed. At the base of each of its contour feathers grows a tiny, hair-like feather called a filoplume, a bare shaft with a few barbs at its tip. What is a filoplume's job?' Choices: 'Sensing how the big feather next to it moves' / 'Trapping warm air in a layer on the skin' / 'Hooking the next feather's barbs together' / 'Spreading preen oil over the other feathers'. Context: add that preen oil comes from a gland near the tail and is spread with the beak."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The filoplume is past the map line (contour, flight and down) and past OpenStax 29.5; it is allowed as the grade-deeper feather fact, since T3 built-for-flight already keys the hookless barbs, but the context should name the three main kinds so the card teaches the map line.",
+     "fix": "Context: one clause naming contour, flight and down feathers and their jobs before the filoplume's."
+    }
+   ]
+  },
+  "66087616e4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It cuts through the water ahead of it, like a ship's keel' is the weakest choice: the stem says the keel is a blade of the breastbone, which a careful reader knows lies inside the body. It is the named misconception (M3), so it may stay.",
+     "fix": "Optional: 'It braces its chest against the push of the water' keeps the ship idea but stays live."
+    }
+   ]
+  },
+  "8a7f985be3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It squeezes air into the wing bones, which lifts the wings' is the weakest of the three wrong choices; the seesaw and the push-from-below choices are good mix-ups.",
+     "fix": "Optional: 'It pulls on a muscle on the back, which lifts the wing' (the 'raiser must sit above' mix-up, M5)."
+    }
+   ]
+  },
+  "bb465cb49e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Later studies found pigeons and chukar partridges bend theirs in the opposite rhythm': F13's parenthesis confirms the opposite phase only for chukars. For the fact-checker to confirm the pigeon half.",
+     "fix": "If the pigeon half is not confirmed, say 'Later studies found chukar partridges bend theirs in the opposite rhythm'."
+    }
+   ]
+  },
+  "dd7cb88497": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: struts in the ulna of soaring birds but none in a raven's or a duck's rests on F16, read through a search engine's summary of the paper, not the paper. The key itself rests on the abstract and holds.",
+     "fix": "For the fact-checker: confirm the raven and duck line from the paper or a second source; otherwise cut it to 'The team found struts like these in the wing bones of soaring birds such as vultures, so how a bird uses its wings may shape what braces its bones.'"
+    }
+   ]
+  },
+  "4717bd2be7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "57c03cafc6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "feb5d145b7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three choices say '... for each beat' and only the key says fewer signals than beats; with 'a thousand times a second' in the stem, a test-wise player picks the odd one out without knowing the fact.",
+     "fix": "Replace 'Two for each beat' with 'None, once its flight has begun' (wrong: the nerve signals keep coming, one for several beats). Choices then: 'One for several beats' / 'One for each beat' / 'Several for each beat' / 'None, once its flight has begun', two on each side of one-per-beat."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Stretch-activated (asynchronous) flight muscle is university physiology, and 'of the same kind as a housefly's' gives a 9th grader nothing to reason with. It stays within the bank's T5 'how it works' reach only because the context explains it plainly.",
+     "fix": "Keep the context's plain explanation (each set contracts when the other stretches it); optionally drop 'Its flight muscles are of the same kind as a housefly's' from the stem, since it helps only a reader who already knows the answer."
+    }
+   ]
+  },
+  "50bd81a338": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts, covering the scope: a feather kind (filoplume), the keel, the supracoracoideus pulley, the wishbone as a spring, struts in hollow bones, one-way air flow through the lungs, the insect's indirect flight motor, the fastest wingbeat, and the ratites' lost flight through the kiwi and the elephant bird. Strands: 8 bodies, 1 kinds. Lead's checks: the wishbone stem and context never say 'two collarbones fused' (T4 dinosaurs-into-birds' key stays safe); the penguin keel (66087616e4) and the pulley (8a7f985be3) stand apart from T3 built-for-flight's solid penguin bones and albatross tendon lock, and from T2 feathers-make-a-bird; the honeybee and midge questions never touch Magnan's bumblebee sum; the kiwi question keys only the elephant-bird kinship, none of its bill, wing claw, egg or New Zealand's mammals. The scope line 'insect wings are outgrowths of the outer skeleton, not limbs' is given in 57c03cafc6's stem rather than keyed, a sound choice since the wings' origin is still argued (F25). The keel's share of body weight was rightly not keyed (no single source). Two questions sit on the insect flight motor (indirect muscles, then stretch-activation): different facts, allowed. Knut Schmidt-Nielsen also leads T3 warm-and-cold-blooded's panting-dog path; the duck-lung fact is different. No science, geography or history key touched."
+}

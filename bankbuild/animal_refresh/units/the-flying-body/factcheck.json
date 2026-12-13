@@ -1,0 +1,311 @@
+{
+ "unit": "the-flying-body",
+ "questions": {
+  "27d397bdf5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a filoplume senses the movement and position of the feather beside it (nerve endings at its base; a mechanosensor/proprioceptor)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Feather",
+     "note": "Grokipedia: proprioceptors 'to monitor contour feather positions', nerve endings at the base. Kane, Van Beveren and Dakin (PLoS One 2018): 'small feathers known to function as mechanosensors'. Some popular accounts still call the function not fully settled; the key is the standard account."
+    },
+    {
+     "claim": "Wrong choice: trapping warm air on the skin is down's job, not a filoplume's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feather"
+    },
+    {
+     "claim": "Wrong choice: hooking barbs together is done by the hooked barbules (barbicels) of a vaned feather",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feather"
+    },
+    {
+     "claim": "Wrong choice: smoothing the outline is the contour feathers' job (body shape, streamlined contours)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Feather"
+    },
+    {
+     "claim": "Stem: filoplumes grow hidden beside the base of each contour feather",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feather",
+     "note": "Wikipedia: one or two filoplumes sprout 'from near the same point of the skin as each pennaceous feather, at least on a bird's head, neck and trunk', 'often entirely hidden'; absent only in ratites, so a sparrow has them."
+    },
+    {
+     "claim": "Stem: house sparrow's brown and grey plumage",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Passer_domesticus/",
+     "note": "Brown-backed with black streaks; the male's crown and underparts are grey. Fine as description."
+    },
+    {
+     "claim": "Context: down traps warm air; contour-feather barbs are zipped by tiny hooks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Feather",
+     "note": "Strictly the hooks are on the barbules ('barbules on adjacent barbs interlock via tiny hooklets'); 'hooks of their own' is a fair simplification."
+    }
+   ]
+  },
+  "66087616e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the penguin keeps a keel because it anchors the strong wing muscles that power swimming under water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Keel_(bird_anatomy)",
+     "note": "'Some flightless birds have a keel, such as the penguin': they still need strong wing muscles to swim underwater. The keel anchors the pectoralis and supracoracoideus."
+    },
+    {
+     "claim": "Wrong choices: cutting the water like a ship's keel, shielding the belly on ice, steadying it upright are not the keel's job",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Keel_(bird_anatomy)"
+    },
+    {
+     "claim": "Stem: the emu's breastbone is flat, with no keel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ratite",
+     "note": "Ratites have a 'flat, keelless sternum'; the emu is a ratite."
+    },
+    {
+     "claim": "Context: ratite from Latin ratis, a raft, a vessel with no keel; emu and ostrich have flat breastbones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ratite"
+    }
+   ]
+  },
+  "8a7f985be3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the supracoracoideus raises the wing by a tendon running over the shoulder like a pulley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bird_anatomy",
+     "note": "Wikipedia: 'The muscle deep to (underneath) the pectorals is the supracoracoideus'; caption: it 'works using a pulley-like system to lift the wing'. Grokipedia: tendon through the triosseal foramen to the proximal humerus, 'a tendon-based pulley system'."
+    },
+    {
+     "claim": "Wrong choices: squeezing air into the bones, tipping the breastbone like a seesaw, swelling to push the wing up are not how it works",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bird_anatomy"
+    },
+    {
+     "claim": "Context: the tendon passes through a gap between three bones at the shoulder and attaches to the top of the humerus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bird_anatomy",
+     "note": "Triosseal canal (coracoid, scapula, furcula); Discover: the tendon 'slips through a canal' and wraps over the top of the humerus."
+    },
+    {
+     "claim": "Context: Goslow's team found the muscle also twists the humerus, setting the wing for the next downstroke",
+     "result": "ok",
+     "source": "https://www.discovermagazine.com/planet-earth/the-all-important-upstroke",
+     "note": "Poore, Sanchez-Haiman and Goslow, Nature 387:799-802 (1997): the muscle mainly imparts rapid long-axis rotation of the humerus; Discover: it 'spins the humerus into the correct position for the next downstroke'."
+    }
+   ]
+  },
+  "bb465cb49e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in Jenkins's X-ray films of starlings the furcula's arms spread on the downstroke and sprang back on the upstroke",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17790043&resultType=core&format=json",
+     "note": "Jenkins, Dial and Goslow, Science 241:1495-1498 (1988), 'the wishbone in starlings is a spring': it 'bends laterally during downstroke' and 'recoils during upstroke'."
+    },
+    {
+     "claim": "Stem: European starlings in a wind tunnel, high-speed X-ray movies (cineradiography); Farish Jenkins's team",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17790043&resultType=core&format=json"
+    },
+    {
+     "claim": "Wrong choices: stiff brace, twisting without bending, moving only with breathing are contradicted by the films",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17790043&resultType=core&format=json"
+    },
+    {
+     "claim": "Context: the team suggested the bending may help pump the clavicular air sac",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17790043&resultType=core&format=json",
+     "note": "'may facilitate inflation and deflation of the clavicular air sac': told as a suggestion, correctly."
+    },
+    {
+     "claim": "Context: later studies found pigeons and chukars bend theirs in the opposite rhythm, and doubt much energy storage",
+     "result": "ok",
+     "source": "https://sicb.org/?p=24406",
+     "note": "SICB abstract (Baier, Gatesy, Dial, Jenkins): pigeons and chukars bend it in a pattern 'opposite that of observed in starlings'. Baier, Gatesy and Dial 2013 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3655074) report the chukars' reversed pattern in ascending flight and that 'little further evidence' has supported energy storage (Bailey and DeMont 1991)."
+    }
+   ]
+  },
+  "dd7cb88497": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 3D-printed tubes with struts ovalized less under diametral compression but struts had no effect on torsional resistance",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28734609&resultType=core&format=json",
+     "note": "Novitskaya, Ruestes, Porter, Lubarda, Meyers and McKittrick, J. Mech. Behav. Biomed. Mater. 76:85-96 (2017): 'In compression, the ovalization decreased through the insertion of struts, while they had no effect on torsional resistance.'"
+    },
+    {
+     "claim": "Wrong choices: the other three combinations contradict that result",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28734609&resultType=core&format=json"
+    },
+    {
+     "claim": "Stem: struts inside the wing bones of a turkey vulture (the paper's specimen)",
+     "result": "ok",
+     "source": "https://meyersgroup.ucsd.edu/papers/journals/Meyers%20444.pdf",
+     "note": "Keyword 'Vulture Bone' is in the abstract record; the turkey vulture and California condor specimens are confirmed only through a search engine's reading of the paper's PDF (the full text could not be read here)."
+    },
+    {
+     "claim": "Stem: turkey vulture soars for hours on rising warm air (thermals)",
+     "result": "ok",
+     "source": "https://animaldiversity.org/accounts/Cathartes_aura/"
+    },
+    {
+     "claim": "Context: struts in the ulnae of soaring/gliding birds (vulture, gull) but not of a raven or a duck; struts vary with how the wings are used",
+     "result": "ok",
+     "source": "https://meyersgroup.ucsd.edu/papers/journals/Meyers%20444.pdf",
+     "note": "Abstract: struts and ridges 'vary from species to species, depending on how the wings are utilized'. The vulture/gull vs raven/duck ulna detail is from a search engine's reading of the paper (not read directly); the context hedges with 'seems', which is right."
+    }
+   ]
+  },
+  "4717bd2be7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: air passes one way through the main (paleopulmonic) part of the lungs on both inspiration and expiration",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bird_anatomy",
+     "note": "Wikipedia: 'Oxygenated air therefore flows constantly (during the entire breathing cycle) in a single direction through the parabronchi.' Reviews credit Bretz and Schmidt-Nielsen (1971, 1972) for flow in the paleopulmonic parabronchi in the same direction in both phases."
+    },
+    {
+     "claim": "Wrong choices: in-and-back-out, inhale only, exhale only are all wrong for the paleopulmo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bird_anatomy",
+     "note": "On inhalation air also flows through the parabronchi from the dorsobronchi to the ventrobronchi, and the front air sacs fill with air that has just passed through the lungs, so 'only as it breathed out' is wrong."
+    },
+    {
+     "claim": "Stem: Bretz and Schmidt-Nielsen used heated (thermistor) probes that sense flow direction at several points in ducks' airways",
+     "result": "ok",
+     "source": "https://www.scilit.com/publications/0fb695ab90d792738541aec97ba858d1",
+     "note": "'Bird respiration: flow patterns in the duck lung', J. Exp. Biol. 54:103-118 (1971): a heated thermistor probe to determine the direction of air flow, in the primary bronchus and secondary bronchi of resting, anaesthetized and panting ducks (abstract via search). Style only: the paper's author order is Bretz, then Schmidt-Nielsen."
+    },
+    {
+     "claim": "Context: 'A breath in carries fresh air past the lungs into air sacs at the back of the body, and the breath out squeezes it forward through the lungs, so oxygen-rich air flows through their main part one way on both breaths'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Bird_anatomy",
+     "note": "The path described puts air through the lungs only on the breath out, then concludes 'on both breaths': as written it teaches the wrong choice 'Only as the duck breathed out'. True: on the breath in, the front air sacs swell and draw air forward through the lungs (the same direction) while fresh air fills the back sacs; on the breath out, the back sacs push that fresh air forward through the lungs. Fix: 'A breath in sends fresh air past the lungs into air sacs at the back of the body, while the front sacs swell and draw air forward through the lungs; the breath out squeezes the fresh air from the back sacs forward through the lungs too, so air flows through their main part one way on both breaths, not in and back out as in a mammal's lungs.'"
+    },
+    {
+     "claim": "Context: bar-headed geese, high-affinity haemoglobin ('oxygen-hungry blood'), larger lungs, one-way air flow help in thin Himalayan air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bar-headed_goose",
+     "note": "Haemoglobin with 'higher oxygen affinity'; lungs 'about 25% larger relative to body mass'; the air-sac system 'maintains unidirectional airflow'. Nothing about when they fly (T4's key)."
+    }
+   ]
+  },
+  "57c03cafc6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the bee's big (indirect) flight muscles deform the thorax walls, and the wing hinge levers the wings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_flight",
+     "note": "Indirect muscles 'do not attach to the wings but instead connect to the exoskeleton of the thorax'; dominant in Diptera and Hymenoptera (bees)."
+    },
+    {
+     "claim": "Wrong choices: pulling straight on the wing base is direct flight (dragonflies, mayflies), not the bee's power muscles; no tendons run along the wing; blood in the veins does not power flapping",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insect_wing",
+     "note": "Bees do have small direct steering muscles at the wing base, but the stem asks about the big power muscles, so the choice is still wrong."
+    },
+    {
+     "claim": "Stem: honeybee hovering wingbeat about 230 per second",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC1312389&resultType=core&format=json",
+     "note": "Altshuler et al., PNAS 2005: hovering at 'approximately 230 Hz', stroke about 90 degrees."
+    },
+    {
+     "claim": "Stem: no muscle inside the wing; the wing is an outgrowth of the exoskeleton laced with veins",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7412480",
+     "note": "Wikipedia Insect wing: 'adult outgrowths of the insect exoskeleton'; Wootton 2020: no muscles within the wing, so shape beyond the base is controlled passively."
+    },
+    {
+     "claim": "Context: dorsoventral muscles pull the top of the thorax down (wings up); dorsal longitudinal muscles bow it up (wings down); hinge; dragonfly muscles act on the wing bases",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insect_flight"
+    }
+   ]
+  },
+  "feb5d145b7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: asynchronous flight muscle contracts several times per nerve impulse (one signal for several beats)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insect_flight",
+     "note": "Asynchronous muscle 'contracts more than once per nerve impulse'; found in Diptera, Hymenoptera, Coleoptera. Grokipedia: 'one neural impulse to drive multiple contraction cycles'."
+    },
+    {
+     "claim": "Wrong choices: one per beat is synchronous muscle; two or several per beat do not describe a fly's flight muscle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Insect_flight"
+    },
+    {
+     "claim": "Stem: Forcipomyia midge (biting midge, Ceratopogonidae, a fly), about 1,000 beats a second, fastest recorded for an insect in nature, measured by Olavi Sotavalta",
+     "result": "ok",
+     "source": "https://www.guinnessworldrecords.com/world-records/70633-fastest-wing-beat-of-an-insect",
+     "note": "Guinness: 1,046 Hz 'under natural conditions', Sotavalta, 1947. Wikipedia Forcipomyia: 1046 Hz is from the 1947 thesis; the 1953 paper gives 800-950 Hz for an unmanipulated midge; 'about a thousand' covers both. Survives the doubt since no year or exact number is keyed."
+    },
+    {
+     "claim": "Stem: its flight muscles are the same kind as a housefly's (both Diptera, asynchronous)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insect_flight"
+    },
+    {
+     "claim": "Context: stretch activation; a hawkmoth's muscles need a signal per stroke and it beats far more slowly",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3427574",
+     "note": "Moth flight muscles are wingbeat-synchronous, about one spike per stroke; synchronous fliers run about 5-200 Hz (Wikipedia Insect flight)."
+    },
+    {
+     "claim": "Context: Sotavalta had perfect pitch and judged the wingbeat from the pitch of the hum",
+     "result": "ok",
+     "source": "https://entnemdept.ufl.edu/walker/ufbir/chapters/chapter_09.shtml",
+     "note": "UF Book of Insect Records: he used 'a beat-frequency oscillator as well as personal auditory analysis'; his absolute pitch is reported by several accounts. Fine as told."
+    }
+   ]
+  },
+  "50bd81a338": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the elephant birds of Madagascar are the kiwi's closest relatives",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.1251981&resultType=core&format=json",
+     "note": "Mitchell, Llamas, Soubrier, Rawlence, Worthy, Wood, Lee and Cooper, Science 344:898-900 (2014), mitochondrial genomes from elephant bird bones. Grokipedia Elephant bird: 'consistently positions elephant birds as the sister taxon to the kiwis'; eggshell nuclear data corroborate. A 2026 phylogenomic paper (Kuck and Suh) finds palaeognath branching still conflicted, but it does not overturn the kiwi-elephant bird pairing; survives today."
+    },
+    {
+     "claim": "Wrong choices: the moa (sister to tinamous), the ostrich (earliest branch) and the rhea are not the kiwi's nearest kin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ratite"
+    },
+    {
+     "claim": "Stem: kiwi about chicken-sized, a ratite; Mitchell and Cooper's team; DNA from old museum bones",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kiwi_(bird)"
+    },
+    {
+     "claim": "Context: elephant birds up to 3 metres tall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elephant_bird"
+    },
+    {
+     "claim": "Context: the moa's nearest kin are the tinamous, which can fly; the team argued for flighted dispersal and many separate losses of flight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ratite",
+     "note": "Moa and tinamous sister groups (Phillips 2010, Baker 2014); at least six losses. Minor: tinamous live in Central as well as South America; 'the tinamous of Central and South America' would be exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, in a context: 4717bd2be7's account of the duck's breath describes air passing through the lungs only on the breath out, then concludes 'on both breaths', which teaches its own wrong choice; fix given. Source limits: the turkey vulture specimen and the vulture/gull vs raven/duck ulna detail (dd7cb88497) rest on the paper's abstract plus a search engine's reading of its PDF; the thermistor probe (4717bd2be7) on a search reading of the 1971 abstract. Minor style notes: Bretz is first author of the 1971 paper; tinamous range into Central America."
+}

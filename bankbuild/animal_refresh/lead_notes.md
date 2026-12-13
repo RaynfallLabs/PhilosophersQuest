@@ -147,3 +147,4 @@ any older not_here line in units.json.
 - the-five-mass-extinctions keys sharks and ray-finned fish spreading after the Late Devonian; the-vertebrate-story must not key that.
 - the-five-mass-extinctions fact-check fixes for its revise round: f89597e8e8 context, only wholly planktonic young vanished (those that drifted then settled fared best); 7ac291ef77, ray-finned about 96 in 100 (not 99), and drop 'in the next 15 million years'.
 - the-first-animals: the Marrella question (fa7886c5f5) failed recheck (it is the Burgess Shale's second-commonest arthropod, after Liangshanella, not the commonest fossil). Finalize dropped it, so the unit has 9 questions.
+- the-flying-body fact-check: duck one-way flow (4717bd2be7) context is wrong ('only on the breath out'). The front air sacs also draw air through the lungs on the breath in; take the rewrite in factcheck.json. Bretz is first author of the 1971 paper. Tinamous also live in Central America.
