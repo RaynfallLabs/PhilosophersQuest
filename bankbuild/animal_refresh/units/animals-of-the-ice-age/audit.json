@@ -1,0 +1,14 @@
+{
+ "unit": "animals-of-the-ice-age",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "medium",
+   "what": "When the wetlands that fed it dried up, it vanished.",
+   "fix": "Some scientists think it died out when the wetlands that fed it dried up, though why the Ice Age giants vanished is still argued."
+  }
+ ],
+ "note": "OPEN unit. The card's giant-beaver paragraph gives one giant's extinction a cause (climate drying its wetlands) as plain fact, unattributed, while the unit's own framing keeps why the giants vanished open. The fix attributes it and keeps the question open. Question f5d63c543f is sound: it keys only the two causes argued, Paul Martin's overkill named against the warming, no verdict; its context's 'Many now think both played a part' is attributed. Question 233f2f0243's context ('That diet tied it closely to the wetlands') is fine as written."
+}

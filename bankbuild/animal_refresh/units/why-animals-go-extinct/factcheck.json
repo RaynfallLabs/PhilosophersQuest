@@ -1,0 +1,423 @@
+{
+ "unit": "why-animals-go-extinct",
+ "questions": {
+  "f643dd5777": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: after the leader fell, the rest of the herd gathered round the fallen and stayed (Hornaday: 'They cluster around the fallen ones, sniff at the warm blood, bawl aloud in wonderment, and do everything but run away')",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Stampeded off at the very first shot' (Hornaday: they did everything but run away; a wary one that tried to lead the rest off was usually shot next)",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Charged toward the sound of the rifle' and 'Split into small bands and scattered' (no such behaviour in Hornaday's account of the still hunt)",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a hunter at a resting herd shot its leader first, usually an old cow (Hornaday: 'the oldest cow is always supposed to be the leader, and she is the one to kill first')",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: tens of millions before the hide hunt (30 to 60 million estimated)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_bison",
+     "note": ""
+    },
+    {
+     "claim": "Stem: cut to 'fewer than a thousand by 1889'",
+     "result": "uncertain",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": "Hornaday's own census for 1 January 1889, the one the question leans on, gives 'the whole number of individuals of Bison americanus now living is 1,091' (85 wild in the US, about 550 estimated in Athabasca, Canada, 200 in Yellowstone, 256 captive). The 541 that Wikipedia gives is the count without Canada; Grokipedia says 'under 1,000 by 1889'. Since the stem names Hornaday, write 'cut them to about a thousand by 1889' (or 'to a few hundred in the United States')."
+    },
+    {
+     "claim": "Context: one hunter could drop dozens from a single spot (Harry Andrews killed 63 in about an hour from one spot)",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Hornaday counted the herds' indifference to people among the causes ('(4) The phenomenal stupidity of the animals themselves, and their indifference to man')",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/17748/17748-h/17748-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: hides went east for leather, robes and the belts that drove factory machines (Hornaday: robes, and poorer hides 'converted into leather'; Grokipedia: 'machine belts and leather goods')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_bison",
+     "note": ""
+    }
+   ]
+  },
+  "c73cd6df1b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Turvey and Risley (Biology Letters 2006) concluded hunting alone was enough ('The species could not have survived the persecution levels of any of these possible hunting regimes'; 'Environmental changes caused by sea otter declines are unlikely to have contributed to this extinction event')",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'The kelp's loss starved it, not the hunting' and 'Hunting and kelp loss were both needed' (both against their finding)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Too few were left for any hunting to be safe' (their model gives a maximum sustainable catch of 17 a year, and argues the starting herd was larger than thought, about 2,900)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197",
+     "note": "Close to their Discussion line that it 'would unfortunately have become extinct even under a careful and conservative hunting regime' (meaning the crews' least possible take, about 25 a year, still beat the limit), but the choice says ANY hunting, which the 17-a-year limit rules out. Keep."
+    },
+    {
+     "claim": "Stem: 8 to 9 metres long, kin to the dugong (its closest living relative), ate kelp",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Steller%27s_sea_cow",
+     "note": ""
+    },
+    {
+     "claim": "Stem: lived only around the Commander Islands when Steller found it in 1741; gone by 1768 (27 years)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Steller%27s_sea_cow",
+     "note": "Wikipedia: range at discovery 'apparently restricted to the shallow seas around the Commander Islands'. Steller described it in his notes in 1741-42 (published 1751; formally named by Zimmermann in 1780); 'described' is fine at grade level."
+    },
+    {
+     "claim": "Stem: the urchin idea (sea otters killed off, urchins multiplied, kelp lost); modelled from Russian hunting records and the dugong's life history",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197",
+     "note": "The paper credits the idea to Haley (1980), Anderson (1995) and Anderson and Domning (2002), with Russian fur hunters having overhunted the otters."
+    },
+    {
+     "claim": "Context: about 123 a year against a safe 17, over seven times the sustainable rate",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617197",
+     "note": "123.30 a year over 1743-1763, 7.25 times the limit of 17."
+    },
+    {
+     "claim": "Context: one calf at a time; crews stocking their ships with meat on the hunt for sea otter furs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Steller's_sea_cow",
+     "note": ""
+    },
+    {
+     "claim": "Context and framing: the cause told as settled",
+     "result": "uncertain",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Sea%20otters,%20kelp%20forests,%20and%20the%20extinction%20of%20Steller%27s%20sea%20cow%22&resultType=core&format=json",
+     "note": "James Estes, Alexander Burdin and Daniel Doak (PNAS 113: 880-885, 2016) argued the opposite: the sea cow's loss 'is also a probable consequence of the loss of sea otters and the co-occurring loss of kelp'. The key stands (it asks what Turvey and Risley concluded), but the context should not leave the cause settled. Add one sentence: 'James Estes's team argued in 2016 that the kelp's loss, after the otters were hunted out, would probably have doomed the sea cows too, so the question is still argued.' The grade_note's 'the textbook case of overhunting' should say 'the classic case'."
+    }
+   ]
+  },
+  "70b7f27500": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: rich in variety and holding steady ('Haplotype diversity among the great auk mitogenomes was high'; 'support for a constant population size through time, with no evidence of a population decline')",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6879203/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Rich in variety, but already shrinking', 'Poor in variety, but holding steady', 'Poor in variety, and already shrinking' (each contradicts high diversity or no decline)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6879203/",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Jessica Thomas's team, complete mitochondrial genomes of 41 great auks, mostly from bones, spanning 170 to 15,000 years before present (eLife 2019)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.7554/eLife.47509&resultType=core&format=json",
+     "note": ""
+    },
+    {
+     "claim": "Stem: flightless North Atlantic seabird nesting on a few rocky islands; last known pair killed on Eldey, off Iceland, in 1844",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6879203/",
+     "note": "'The last reliably recorded breeding pair were killed in June 1844 on Eldey Island, Iceland.'"
+    },
+    {
+     "claim": "Stem: European seamen began hunting it heavily around 1500 ('Around 1500 AD intensive hunting began by European seamen visiting the fishing grounds of Newfoundland')",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6879203/",
+     "note": ""
+    },
+    {
+     "claim": "Context: no split between regions ('We observed no structure in the distribution of haplotypes'); no sign of falling numbers before the hunt; even an abundant, widespread species is vulnerable to intense, localised hunting",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6879203/",
+     "note": ""
+    }
+   ]
+  },
+  "8a78de01a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: their blood ran short of salts, stopping the heart (Voyles et al., Science 326: 582-585, 2009: electrolyte transport across the skin inhibited by more than 50%, plasma sodium down about 20% and potassium about 50%, 'asystolic cardiac arrest resulted in death')",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.1176765&resultType=core&format=json",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the fungus spread through the blood into the heart, or to the brain, or grew inward and clogged the lungs (Bd stays in the keratinised outer skin; it kills by upsetting the blood's salts)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Batrachochytrium_dendrobatidis",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Bd has reached every continent where amphibians live (119 countries)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Batrachochytrium_dendrobatidis",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Ben Scheele's team linked it to the decline of at least 501 kinds, 90 presumed extinct (Science 363, 2019)",
+     "result": "ok",
+     "source": "https://discovery.ucl.ac.uk/id/eprint/10069937/1/Garner_Scheele-et_al-Science_2019_Amphibian fungal panzootic causes catastrophic and ongoing loss of biodiversity.pdf",
+     "note": "The paper counts chytridiomycosis from Bd and Bsal, but all but one of the declines (a fire salamander, Bsal) were linked to Bd, so naming Bd is right. The counts were criticised later (Lambert et al. 2020); the stem attributes them ('linked'), which is enough."
+    },
+    {
+     "claim": "Stem: Jamie Voyles's team followed sick green tree frogs (Litoria caerulea), testing blood and recording heartbeats until death",
+     "result": "ok",
+     "source": "https://www.discovermagazine.com/planet-earth/how-the-frog-killing-fungus-does-its-dirty-work",
+     "note": "Electrocardiograms 'in the hours before death' showed rhythm changes 'culminating in arrest'."
+    },
+    {
+     "claim": "Context: the fungus stays in the thin outer skin, which takes in water and salts; uptake cut by more than half; sodium and potassium fell; hearts stopped",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.1176765&resultType=core&format=json",
+     "note": ""
+    },
+    {
+     "claim": "Context: frogs given salts back lived a few hours or days longer, but all still died",
+     "result": "ok",
+     "source": "https://www.discovermagazine.com/planet-earth/how-the-frog-killing-fungus-does-its-dirty-work",
+     "note": "Discover: treatment 'brought the animals a few hours or days of better health' but 'all died in the end'; Mongabay (https://news.mongabay.com/2009/10/scientists-uncover-mystery-of-how-frog-plague-kills-its-victims) reports the supplemented frogs survived about 20 hours longer."
+    }
+   ]
+  },
+  "9ec8c9fd0e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a front creeping along the mountains, year by year (Lips et al., PLoS Biology 6: e72, 2008: 'directional spread of Bd along most of the principal cordilleras of Lower Central America'; 'The simple spatiotemporal pattern of Bd epidemics in Central America has never been refuted')",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060072",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Crashes everywhere at once, in the warmest years' (that is closer to the climate-linked view, which Lips's analyses 'all fail to support'); 'Scattered crashes, with no order'; 'The highest peaks first, then the lower slopes' (not the pattern they reported: a wave moving along the ranges)",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060072",
+     "note": ""
+    },
+    {
+     "claim": "Stem: frogs vanished from mountain streams across Costa Rica and Panama from the late 1980s; golden toad of Monteverde last seen in 1989 (one male, 15 May 1989)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Golden_toad",
+     "note": ""
+    },
+    {
+     "claim": "Context: crept southeast at about 26 km a year",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1413869/",
+     "note": "Lips et al. PNAS 2006: 'first in Costa Rica and then in Panama, chytridiomycosis is moving southeastward'; Lips et al. 2008 gives '26 km/y in Costa Rica and Panama'."
+    },
+    {
+     "claim": "Context: Lips's team foresaw its arrival at El Cope, Panama, where it struck in 2004, a year of ordinary weather",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1413869/",
+     "note": "Site chosen ahead of the wave to 'predict its entry'; first infected frog 23 September 2004; 'central Panama had no major climatic anomalies in 2004'."
+    },
+    {
+     "claim": "Context: Pounds's team argued warming helps the fungus strike; Lips's team found no support for warming as the trigger",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060072",
+     "note": "Pounds et al., Nature 439: 161-167, 2006 (temperatures shifting toward the fungus's growth optimum); Lips 2008: analyses of the climate-linked epidemic hypothesis 'all fail to support that hypothesis'."
+    },
+    {
+     "claim": "Context: the golden toad's own cause is unproven, as no preserved golden toad has tested positive",
+     "result": "ok",
+     "source": "https://journal-of-herpetology.kglmeridian.com/view/journals/hpet/47/3/article-p456.xml",
+     "note": "Richards-Hrdlicka (Journal of Herpetology 2013) swabbed 15 preserved golden toads (three of the last collected, April 1982): all negative by qPCR. Lips 2008 also found none of 64 pre-1987 Monteverde frogs (18 species) infected. Grokipedia dates its 15 specimens 1987-1989, which is wrong; do not copy that."
+    }
+   ]
+  },
+  "62687634fe": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: seawater washing over the cay, killing its plants ('ocean inundation of the low-lying cay, very likely on multiple occasions', with dramatic habitat loss)",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2016/06/scientists-declare-first-mammal-extinction-due-to-climate-change/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: black rats from fishing boats, feral cats left by fishermen, a disease (no invasive predators or disease documented on the cay)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bramble_Cay_melomys",
+     "note": "Grokipedia: 'No evidence of predation, disease, or invasive species contributed significantly to the decline.' (Wikipedia notes visiting fishermen once let dogs hunt melomys, but no cat or rat is recorded there.)"
+    },
+    {
+     "claim": "Stem: a small brown rodent (Melomys rubicola) on one sandy cay of about 4 hectares in Torres Strait at the northern end of the Great Barrier Reef, and nowhere else known",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bramble_Cay_melomys",
+     "note": "Fur reddish brown above; cay 340 by 150 m, 'approximately 4 hectare' (Mongabay). Grokipedia gives 3.5, 4 and 5 ha in different places; 'about 4' is the common figure."
+    },
+    {
+     "claim": "Stem: several hundred in 1978; last one seen by a fisherman in 2009; a careful 2014 search found none",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2016/06/scientists-declare-first-mammal-extinction-due-to-climate-change/",
+     "note": "'anecdotal information obtained from a professional fisherman'; 2014: 900 trap-nights, 60 camera trap-nights, two hours of daytime searching."
+    },
+    {
+     "claim": "Context: cay no more than about 3 m above the sea; plant cover from about 2.2 ha in 2004 to less than a tenth of a hectare in 2014",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bramble_Cay_melomys",
+     "note": "Waller et al. 2017: 2.16 ha (2004) to 0.065 ha in March 2014, partly back to 0.19 ha by August-September 2014. 'by March 2014' would be more exact; not required."
+    },
+    {
+     "claim": "Context: the searchers called it probably the first mammal lost to human-caused climate change ('probably represents the first recorded mammalian extinction due to anthropogenic climate change')",
+     "result": "ok",
+     "source": "https://news.mongabay.com/2016/06/scientists-declare-first-mammal-extinction-due-to-climate-change/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'though a close relative may yet turn up in Papua New Guinea' (and the stem's 'and nowhere else')",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Bramble_Cay_melomys",
+     "note": "The caveat is about the SAME species: the report said 'a possibility exists that the Bramble Cay melomys occurs in the Fly River delta area of southern New Guinea' (Mongabay: 'the Bramble Cay melomys or a different but closely related species may occur in the Fly River region'). A relative turning up would not soften the extinction, so the 'though' misleads. Fix: 'though the same kind, or a close relative, might still live in the Fly River delta of Papua New Guinea.' For the same reason the stem's 'and nowhere else' is safer as 'and nowhere else known'."
+    }
+   ]
+  },
+  "db74cb59f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: both the largest and the smallest (Ripple et al., PNAS 114: 10678-10683, 2017: 'a bimodal relationship was found across all vertebrates'; 'the lightest and heaviest vertebrates have elevated extinction risk')",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1702078114&resultType=core&format=json",
+     "note": "The low point of risk sits at a body mass of about 35 g; 'lowest in the middle' is a fair grade-level telling (phys.org: animals in the 'Goldilocks zone' face lower risk than those at both ends)."
+    },
+    {
+     "claim": "Wrong: 'The largest, less so as size falls', 'The smallest, less so as size rises', 'The middle-sized' (each contradicts the two-ended pattern they reported)",
+     "result": "ok",
+     "source": "https://phys.org/news/2017-09-threat-extinction-size.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: more than 27,000 kinds of vertebrate on the Red List sorted by body mass (27,647)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1702078114&resultType=core&format=json",
+     "note": ""
+    },
+    {
+     "claim": "Context: the heaviest threatened mostly by people killing them, largely for meat; the lightest mostly by habitat loss from farming, logging and pollution",
+     "result": "ok",
+     "source": "https://phys.org/news/2017-09-threat-extinction-size.html",
+     "note": "Abstract: heaviest 'most threatened by direct killing by humans'; lightest by 'habitat loss and modification stemming especially from pollution, agricultural cropping, and logging'. phys.org: about 90 percent of threatened species over 1 kg are threatened by harvesting, including 'hunting and trapping for meat consumption'."
+    },
+    {
+     "claim": "Context: Pincheira-Donoso and Hodgson argued the small end rests mostly on amphibians with small ranges, so that part is debated",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042110",
+     "note": "PNAS 115: E5845-E5846, 2018: the small-end rise is driven mainly by amphibians, and range size changes the picture; in amphibians 'endangerment declines with increasing body mass'. Their title disputes both ends ('No evidence that extinction risk increases in the largest and smallest vertebrates'), but their data are amphibians, so the context's telling is fair."
+    }
+   ]
+  },
+  "3a77009910": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: land snails and other molluscs have lost the most recorded kinds (Regnier et al., PNAS 2015: molluscs are 'the group the most impacted by extinction according to the IUCN Red List')",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4485135/",
+     "note": "Wikipedia (IUCN 2025.2): 296 molluscs Extinct plus 12 Extinct in the Wild. A count of Red List listings: land snails and slugs 267, all molluscs 298, birds 164, mammals 96, fishes 96, of 951 (https://pbil.univ-lyon1.fr/CRAN/web/packages/redlist/vignettes/profile-of-extinction.html). The lead is wide enough to survive yearly updates."
+    },
+    {
+     "claim": "Wrong: birds, mammals, fishes of rivers and lakes (about 164, 96 and 96 Extinct listings, each far below molluscs)",
+     "result": "ok",
+     "source": "https://pbil.univ-lyon1.fr/CRAN/web/packages/redlist/vignettes/profile-of-extinction.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: about 900 kinds of animal and plant listed Extinct since 1500, Steller's sea cow and the great auk among them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_recently_extinct_molluscs",
+     "note": "The Red List's Extinct category runs from 1500; recent counts give roughly 900 to 950. 'About 900' survives the next few updates."
+    },
+    {
+     "claim": "Context: molluscs about a third of recorded losses, more than birds and mammals together (about 298 against 164 + 96 = 260)",
+     "result": "ok",
+     "source": "https://pbil.univ-lyon1.fr/CRAN/web/packages/redlist/vignettes/profile-of-extinction.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: most of them land snails, many from Hawaii and other Pacific islands, lost to cleared forest and introduced predatory snails",
+     "result": "ok",
+     "source": "https://nhm.ac.uk/discover/news/2019/january/death-of-george-the-tree-snail-marked-first-extinction-2019.html",
+     "note": "Land snails 267 of 298. Regnier 2015: Hawaiian amastrids lost 'through loss of habitat and introduction of invasive species'; the rosy wolfsnail (Euglandina), brought to Hawaii in 1955 and to more than 20 islands, ate out Achatinella and Partula (Columbia invasion summary: https://columbia.edu/itc/cerc/danoff-burg/invasion_bio/inv_spp_summ/Euglandina_rosea.html)."
+    },
+    {
+     "claim": "Context: nearly every bird and mammal assessed, only a small share of invertebrates; Claire Regnier's team argued the true toll is far higher",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4485135/",
+     "note": "All 15,528 known birds and mammals evaluated by 2013 against 15,911 of about 1.4 million described invertebrates; they estimate 7% of species (about 130,000) may already be lost."
+    }
+   ]
+  },
+  "6d6b6f2a37": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 800 to 10,000 years (Ceballos et al., Science Advances 1: e1400253, 2015: the losses of the last century 'would have taken, depending on the vertebrate taxon, between 800 and 10,000 years to disappear')",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/sciadv.1400253&resultType=core&format=json",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: about 100 years (the actual span), 200 to 500 years, 1 to 10 million years (a typical species' lifespan in the fossil record)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Background_extinction_rate",
+     "note": ""
+    },
+    {
+     "claim": "Stem: vertebrate extinctions after 1900 set against a background rate from the mammal fossil record, twice as high as earlier estimates (2 extinctions per 10,000 species per 100 years)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640606/",
+     "note": "'twice as high as widely used previous estimates'; the paper counts losses 'since 1900'."
+    },
+    {
+     "claim": "Context: chose the high rate to keep the comparison cautious; up to 100 times the background rate; called it the start of a sixth mass extinction",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/sciadv.1400253&resultType=core&format=json",
+     "note": "'extremely conservative assumptions'; 'up to 100 times higher'; 'a sixth mass extinction is already under way'."
+    },
+    {
+     "claim": "Context: Kristen Saban and John Wiens, 912 recorded extinctions of the last 500 years; the rate peaked about a century ago",
+     "result": "ok",
+     "source": "https://news.arizona.edu/news/extinction-rates-have-slowed-across-many-plant-and-animal-groups-study-shows",
+     "note": "Proceedings of the Royal Society B, 2025. The peak is reported for plants, arthropods and land vertebrates."
+    },
+    {
+     "claim": "Context: they 'argued that claims of a mass extinction now rest on shaky assumptions'",
+     "result": "uncertain",
+     "source": "https://www.eurekalert.org/news-releases/1103029",
+     "note": "The release says the paper argues that 'claims of a current mass extinction may rest on shaky assumptions' (chiefly projecting past extinction rates into the future). The context drops the 'may' and so states their hedged view as a flat verdict. Fix: 'and argued that claims of a mass extinction under way now may rest on shaky assumptions.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys hold. Three context fixes and one stem number: (1) c73cd6df1b: add Estes, Burdin and Doak (PNAS 2016), who argued the sea cow's loss was also a probable result of the otters' and kelp's loss, so the cause is still argued; (2) 62687634fe: the Papua New Guinea caveat is that the SAME species (or a close relative) may live in the Fly River delta, and 'nowhere else' should be 'nowhere else known'; (3) 6d6b6f2a37: Saban and Wiens said mass-extinction claims 'may' rest on shaky assumptions; keep the 'may'; (4) f643dd5777: Hornaday's own 1889 census was 1,091 bison in all (541 without Canada's), so 'fewer than a thousand' should be 'about a thousand'. No overlap found in history, geography, economics or cooking keys for Hornaday's still hunt, the sea cow, the great auk, the chytrid, the melomys, Ripple, the molluscs or Ceballos."
+}
