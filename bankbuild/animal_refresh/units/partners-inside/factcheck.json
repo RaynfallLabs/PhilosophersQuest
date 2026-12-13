@@ -1,0 +1,399 @@
+{
+ "unit": "partners-inside",
+ "questions": {
+  "dcdfdba787": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cleveland kept the termites (Termopsis, today's Zootermopsis, the dampwood termites) in fairly pure oxygen at one atmosphere; all protozoa gone in about 72 hours (three days); termites 'not affected in the least by the oxygen'",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-6768/biostor-6768_djvu.txt",
+     "note": "Paper says 'fairly pure oxygen'; stem's 'nearly pure' is a fair paraphrase."
+    },
+    {
+     "claim": "Termopsis Hagen = Zootermopsis Emerson 1933 (Z. nevadensis, Z. angusticollis, the dampwood termites)",
+     "result": "ok",
+     "source": "https://gbif.org/species/2007388",
+     "note": ""
+    },
+    {
+     "claim": "The oxygen left the gut bacteria alive (defaunated termites still carried intestinal bacteria and spirochetes)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lemuel_Roscoe_Cleveland",
+     "note": "Cleveland 1925 itself does not mention bacteria; Wikipedia and a SICB abstract on Z. angusticollis (https://sicb.org/?p=28414: oxygen 'eliminates the protozoa community while still retaining most of the bacterial symbionts') support it."
+    },
+    {
+     "claim": "Key: they ate wood as before but died within a month ('eat wood just as those in the other five groups, but are not able to live longer than three to four weeks')",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-6768/biostor-6768_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: would not eat wood and starved (they did eat wood)",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-6768/biostor-6768_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: lived on as usual / ate more and lived on (they died in three to four weeks)",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-6768/biostor-6768_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: Trichonympha is the principal wood-eating flagellate; Trichonympha and Leidyopsis 'the two largest genera'; every group that kept Leidyopsis (with Streblomastix, or with Trichonympha) lived indefinitely; Streblomastix alone died in three to four weeks, 'the same time it occurs when all protozoa are removed'",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-6768/biostor-6768_djvu.txt",
+     "note": ""
+    }
+   ]
+  },
+  "fb07afdd10": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hawaiian bobtail squid about 3 cm long (mantle 12-30 mm); shallow Hawaiian waters; buries in sand by day, hunts at night; light organ ventral, in the mantle cavity, full of glowing Vibrio (Aliivibrio) fischeri",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Euprymna_scolopes",
+     "note": ""
+    },
+    {
+     "claim": "Key: within a 1-hour period after sunrise it expels about 90-95% of its symbionts, by which time it has buried itself in the sand",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC106330",
+     "note": "Grokipedia's intro says 70-95%; the primary source (Ruby and Lee 1998) gives 90-95%, as the context does."
+    },
+    {
+     "claim": "Wrong choices (keeps most dimmed; starves them; moves them to ink sac): none is what the squid does; it vents them",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC106330",
+     "note": ""
+    },
+    {
+     "claim": "Context: the rest regrow to a useful level within about 12 hours, for the night",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC106330",
+     "note": ""
+    },
+    {
+     "claim": "Context: hatchlings are free of symbionts and take them from seawater within hours",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC106330",
+     "note": ""
+    },
+    {
+     "claim": "Context: the symbiotic type found in the water of the squid's habitat, falling with distance, and no evidence of it where no host lives (Lee and Ruby 1994)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC106330",
+     "note": ""
+    }
+   ]
+  },
+  "4efec07476": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Pea aphid feeds on phloem sap of legumes including pea and clover",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pea_aphid",
+     "note": ""
+    },
+    {
+     "claim": "Buchnera lives in 60-80 bacteriocytes; millions per aphid (about 5.6 million)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Buchnera_(bacterium)",
+     "note": ""
+    },
+    {
+     "claim": "Mother passes Buchnera to the developing embryos (or eggs)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pea_aphid",
+     "note": "True of the live-bearing generations the stem describes; sexual females pass them into eggs."
+    },
+    {
+     "claim": "Antibiotic-cleared aphids grow poorly and bear few or no young (Douglas 1998)",
+     "result": "ok",
+     "source": "https://jci.org/references/scholar/28321/B8",
+     "note": "Wikipedia: antibiotics 'interrupts or reduces A. pisum's reproduction and growth'."
+    },
+    {
+     "claim": "Key: Buchnera supplies the essential amino acids phloem sap lacks",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2664372",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: sugars (sap is rich in carbohydrate); enzymes for plant fibre (a sap feeder eats no fibre); poisons that make it taste foul (not Buchnera's role)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pea_aphid",
+     "note": ""
+    },
+    {
+     "claim": "Context: phylogenies concordant; Moran, Munson, Baumann and Ishikawa 1993 put the minimum age at 160-280 million years",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1690841",
+     "note": "Confirmed via search summaries of Proc. R. Soc. B 253: 167-171 and the PeerJ preprint citing 'completely concordant' (Munson 1991, Moran 1993)."
+    }
+   ]
+  },
+  "ad39205fe6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Osawa, Blanshard and O'Callaghan 1993 studied 10 female koalas; pap eaten by the joey at about the time of first emergence from the pouch (5-6 months, about 300 g)",
+     "result": "ok",
+     "source": "https://connectsci.au/zo/article/41/6/611/43107/Microbiological-Studies-of-the-Intestinal",
+     "note": "Age from Australian Geographic 2022 (https://www.australiangeographic.com.au/news/2022/07/pap-not-poop-the-gift-a-mother-koala-gives-her-joey/): 'a weight of 300g at 5-6 months of age'."
+    },
+    {
+     "claim": "Pap wetter (81.8% water) and less acid (pH 7.0) than normal faeces (54.6-56.4%, pH 5.5)",
+     "result": "ok",
+     "source": "https://connectsci.au/zo/article/41/6/611/43107/Microbiological-Studies-of-the-Intestinal",
+     "note": ""
+    },
+    {
+     "claim": "Key: the authors took pap to be 'derived directly from the contents of the caecum'",
+     "result": "ok",
+     "source": "https://connectsci.au/zo/article/41/6/611/43107/Microbiological-Studies-of-the-Intestinal",
+     "note": "The abstract says 'suggest'; 'conclude' in the stem is fair."
+    },
+    {
+     "claim": "Wrong: brought up from the stomach; from the colon like droppings; from pouch glands (none is the authors' finding)",
+     "result": "ok",
+     "source": "https://connectsci.au/zo/article/41/6/611/43107/Microbiological-Studies-of-the-Intestinal",
+     "note": ""
+    },
+    {
+     "claim": "Context: the koala's long caecum houses bacteria that ferment eucalyptus leaves (about 2 m, the proportionally longest of any animal)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Koala",
+     "note": "Length from Guinness (https://www.guinnessworldrecords.com/world-records/112258-longest-caecum-proportionately-for-an-animal)."
+    },
+    {
+     "claim": "Context: pap held 23-41 times more live tannin-protein-complex-degrading bacteria than normal faeces",
+     "result": "ok",
+     "source": "https://connectsci.au/zo/article/41/6/611/43107/Microbiological-Studies-of-the-Intestinal",
+     "note": ""
+    }
+   ]
+  },
+  "bfcfbe087d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Twelve wild koalas from manna gum forest at Cape Otway; only messmate (a less preferred gum) offered 20:00-08:00, through 18 days after inoculation",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803123",
+     "note": "Both gums were offered by day; the stem says 'through each night', which is accurate."
+    },
+    {
+     "claim": "Six got capsules from wild messmate-eating koalas; six (controls) got capsules from manna gum eaters; Michaela Blyton first author",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803123",
+     "note": "The abstract describes the control inoculum as from 'koalas feeding on ... manna gum (control)'; the Methods say it was pooled from the control koalas themselves."
+    },
+    {
+     "claim": "Key: control koalas' gut microbiomes 'did not change even when the nocturnal koalas were fed exclusively on messmate overnight'",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803123",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: became like messmate eaters' (that was the treatment group); a mix; died away (none reported)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803123",
+     "note": ""
+    },
+    {
+     "claim": "Context: the greater the microbiome change, the more messmate eaten (after the inoculations established)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803123",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 2013 Cape Otway koalas stripped their manna gums; about 70% died of starvation; they generally did not switch to messmate",
+     "result": "ok",
+     "source": "https://news.uq.edu.au/2019-08-21-poo-transplants-help-save-koalas",
+     "note": "The paper says 'more than 70%' died 'from starvation and compassionate euthanasia'; UQ says '70 per cent mortality due to starvation'. 'About 70 in 100 starved' holds."
+    }
+   ]
+  },
+  "bbad270a89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Eastern emerald elysia (Elysia chlorotica) lives in salt marshes, tidal pools and creeks on North America's Atlantic coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elysia_chlorotica",
+     "note": ""
+    },
+    {
+     "claim": "It punctures the filaments of Vaucheria litorea with its radula and sucks out the contents, chloroplasts included",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elysia_chlorotica",
+     "note": "Rumpho 2011: 'sucking out the cellular contents' including plastids."
+    },
+    {
+     "claim": "Key: keeps the chloroplasts photosynthesising in cells lining its digestive diverticula for months (its ~10-month life)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008634",
+     "note": "Grokipedia gives 8-10 months of activity and an ~11-month life; 'roughly ten-month life' and 'most of' are within the sources."
+    },
+    {
+     "claim": "Wrong: digests them within days; passes them in eggs (plastids 'are absent in eggs'); casts them out as waste",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008634",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'lives as a plant when provided with only light and air'",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008634",
+     "note": ""
+    },
+    {
+     "claim": "Context: young slugs brownish before feeding; must eat the alga themselves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elysia_chlorotica",
+     "note": "Grokipedia: 'translucent brownish hue with prominent red spots'; Rumpho: juveniles turn green after they begin feeding."
+    }
+   ]
+  },
+  "6175c80fde": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wild pandas in the Qinling Mountains eat mostly leaves; shoots 'generally between April and August'; shoots protein-rich",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2022/january/giant-pandas-supercharged-gut-takes-advantage-changing-seasons.html",
+     "note": "EurekAlert: shoots in late spring and early summer, leaves the rest of the year."
+    },
+    {
+     "claim": "Fuwen Wei led the team (Huang et al., Cell Reports 2022); germ-free mice given shoot- or leaf-season panda faeces and fed a bamboo-based diet for 3 weeks",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/940083",
+     "note": ""
+    },
+    {
+     "claim": "Key: shoot-season microbes made mice gain more weight and fat 'despite consuming the same amount of food'",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/940083",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: ate more and grew fatter (they ate the same amount); leaf-season fatter; no difference",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/940083",
+     "note": ""
+    },
+    {
+     "claim": "Context: more Clostridium butyricum in the shoot season; butyrate could upregulate Per2, a gene that increases fat synthesis and storage",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/940083",
+     "note": ""
+    },
+    {
+     "claim": "Context: pandas put on weight in the shoot months; mouse test cannot confirm it in pandas",
+     "result": "ok",
+     "source": "https://www.nhm.ac.uk/discover/news/2022/january/giant-pandas-supercharged-gut-takes-advantage-changing-seasons.html",
+     "note": "NHM: 'For four months each year pandas put on weight'; 'this correlation cannot be confirmed at this point'."
+    }
+   ]
+  },
+  "56aad5306d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Upside-down jellyfish (Cassiopea) lie bell-down, oral arms up, in warm shallow mangroves and lagoons; symbiotic algae supply about 90% of their food",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassiopea",
+     "note": ""
+    },
+    {
+     "claim": "Young grow first as polyps; polyps raised without algae still bud off swimming planuloid buds that become polyps",
+     "result": "ok",
+     "source": "https://www.frontiersin.org/articles/10.3389/fevo.2018.00035/full",
+     "note": "Hofmann, Fitt and Fleck 1996 (https://ijdb.ehu.eus/article/8735945): budding of propagules 'is independent from such zooxanthellae'."
+    },
+    {
+     "claim": "Key: polyps without algae could not turn into young jellyfish (strobilate)",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/biostor-9620/biostor-9620_djvu.txt",
+     "note": "Hofmann et al. 1996 ('indispensable'), Ohdera et al. 2018 and a 2024 Frontiers paper on C. xamachana ('remains in the polyp stage indefinitely', https://www.frontiersin.org/articles/10.3389/fevo.2024.1333028) support the key. But Rahat and Adar 1980 (Biol. Bull. 159: 394-401, C. andromeda) got 26 ephyrae from 130 algae-free polyps above 25 C and concluded zooxanthellae 'are not essential for strobilation in C. andromeda'; Ohdera 2018 notes this exception, and indomethacin can force it in the lab. Fix: name the kind and the test (Florida's Cassiopea xamachana; Hofmann's team, 1996) in the stem, and in the context say 'in their tests none turned into a young jellyfish' rather than 'none turns'; optionally add that a 1980 study of a Red Sea kind saw a few do it in warm water. Wording: 'Bud off young jellyfish' calls strobilation budding, beside a true budding distractor; 'Turn into young jellyfish' is cleaner."
+    },
+    {
+     "claim": "Wrong: bud off small swimming buds (they do, without algae)",
+     "result": "ok",
+     "source": "https://www.frontiersin.org/articles/10.3389/fevo.2018.00035/full",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: sting and eat prey (algae-free polyps are kept by feeding and catch prey with stinging tentacles)",
+     "result": "ok",
+     "source": "https://www.frontiersin.org/articles/10.3389/fevo.2018.00035/full",
+     "note": "Polyp budding depends on feeding frequency, so algae-free polyps do eat."
+    },
+    {
+     "claim": "Wrong: hold fast to a sunken leaf (larvae settle on decaying mangrove leaves before they take up algae)",
+     "result": "ok",
+     "source": "https://ijdb.ehu.eus/article/8735945",
+     "note": ""
+    },
+    {
+     "claim": "Context: once algae move in and water is warm enough, the polyp's top becomes a young jellyfish (strobilation)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassiopea",
+     "note": "'Strobilation only occurs after the symbiotic algae colony has been established within the polyp' (Wikipedia), with the Rahat and Adar caveat above."
+    }
+   ]
+  },
+  "4ef2e8e433": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A shipworm is a bivalve (clam), not a worm; small chisel-like valves at the front bore wood; the particles are swallowed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shipworm",
+     "note": ""
+    },
+    {
+     "claim": "Daniel Distel's team (O'Connor et al., PNAS 2014, Distel corresponding): the caecum where wood is digested is 'devoid of any conspicuous microbial community'; 41 of 42 bacterial proteins there act on wood",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4250168",
+     "note": ""
+    },
+    {
+     "claim": "Key: the bacteria live 'within specialized cells in their gills' (the gland of Deshayes)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4250168",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: siphon cells; the wood ahead; the tunnel water (none is where the symbionts live)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4250168",
+     "note": ""
+    },
+    {
+     "claim": "Context: gill bacteria fix nitrogen for a nitrogen-poor wood diet",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4250168",
+     "note": ""
+    },
+    {
+     "claim": "Context: a 2024 study found bacteria in a gut fold (the typhlosole), the tract 'long thought to be virtually sterile'",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2024/06/240605182436.htm",
+     "note": "Goodell and colleagues, UMass Amherst and Plymouth."
+    },
+    {
+     "claim": "Cross-bank: geography T4 keys shipworms and the Baltic (the Vasa); this question names neither the Baltic nor the Vasa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 uncertain. The upside-down jellyfish key (algae-free polyps cannot become jellyfish) is the mainstream finding for C. xamachana (Hofmann 1996; Ohdera 2018; Frontiers 2024), but Rahat and Adar 1980 got algae-free C. andromeda polyps to strobilate above 25 C and called the algae 'not essential'; tie the stem to the Florida species and Hofmann's tests, and soften 'none turns' in the context. No cross-bank key clashes found (no Baltic or Vasa in the shipworm question; no panda meat-eater gut keyed)."
+}
