@@ -1,0 +1,47 @@
+{"unit": "why-animals-live-in-groups",
+ "questions": {
+  "6f54f722b2": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "Anyone who has watched a sheepdog at work knows the key already: a threatened flock tightens. The three wrong choices all spread the flock out, so T1's safety-in-numbers idea answers the question without the study. The finding the GPS tracks add goes untested, because no choice offers the sheep simply running from the dog: each sheep headed for the middle rather than just fleeing.",
+     "fix": "Keep the key and 'Keeping its usual distance from its neighbours'. Replace 'Edging out toward the side of the flock' with 'Running straight from the dog, paying no heed to the others'. Replace 'Spreading out to give itself room to run' with 'Following the sheep just ahead of it'. Check King's model first: if each sheep is also pushed away from the dog, the 'paying no heed to the others' half is what makes that lure wrong."}
+   ]},
+  "8c7037ed6c": {"verdict": "ok", "issues": []},
+  "e685386dc9": {"verdict": "ok", "issues": []},
+  "b66a4c429c": {"verdict": "ok",
+   "issues": [
+    {"axis": "fact", "severity": "low",
+     "what": "Context: in the team's simulations the fixed-number rule usually, not always, kept a flock whole (fact-check).",
+     "fix": "'this rule usually kept a flock whole when an attack spread it out or squeezed it together'."}
+   ]},
+  "88a2110470": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The stem gives the plentiful-season result ('group size made little difference') and then asks about the lean season. That tells the reader the lean season was different, which kills 'Every size did about as well' and leaves three live choices.",
+     "fix": "Move the plentiful-season sentence to the context and ask only about the lean season: 'Craig Packer's team followed lionesses hunting on Tanzania's Serengeti and worked out how much food each one got in hunting groups of different sizes, in the lean dry season when prey was scarce. Which groups did best for each lioness?' 'Every size did about as well' then becomes a strong lure, because it was the plentiful season's result."}
+   ]},
+  "6268065e3b": {"verdict": "ok",
+   "issues": [
+    {"axis": "clarity", "severity": "low",
+     "what": "'Splitting each moose more ways, a wolf in a big pack...' dangles: the pack splits the moose, not the wolf.",
+     "fix": "'Because a big pack splits each moose more ways, a wolf in it would seem to get less meat than one hunting with a single partner.'"}
+   ]},
+  "f340370cbf": {"verdict": "ok", "issues": []},
+  "325e1e2125": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The stem's numbers (48 monkeys against 24) make 'twice as large' the default guess, and the key is the only choice above it. The other three are at or below it, and the 'Only' in 'Only about twice as large' even marks twice as too small. A reader expecting a surprise picks the one big number.",
+     "fix": "Give the key a rival above the default and drop 'Only'. Choices: 'About seven times as large' / 'About three times as large' / 'About twice as large' / 'Much the same size'."}
+   ]},
+  "85bc650357": {"verdict": "revise",
+   "issues": [
+    {"axis": "other", "severity": "medium",
+     "what": "Scope (ruling on the lead's question): as written, this is a longevity fact outside the unit's idea. The stem never mentions the colony, its breeders or its workers, and the key (the risk of dying did not rise with age) teaches nothing about why animals live in groups, so the unit's one eusocial question is spent on ageing. The scope's 'hardly ages' line came in with the eusocial animals, but the question has to tie it to colony life.",
+     "fix": "Re-key the same paper on a colony fact (F22: the breeders' risk of dying was about 5 to 10 times lower than the workers'). Stem: 'In a naked mole-rat colony a few animals breed and the rest work. Rochelle Buffenstein's team went through the records of more than 3,000 naked mole-rats kept in her colonies over three decades and compared the breeders' risk of dying with the workers'. What did they find?' Choices: 'The breeders died far less often' / 'The breeders died far more often' / 'Both died about as often' / 'The breeders died less often only once old'. Do not key 'one breeding pair with helpers' (lead's ruling). Keep the no-ageing finding, its critics and the 2024 update in the context, or hand that fact to a T5 unit on lifespans."},
+    {"axis": "tell", "severity": "low",
+     "what": "If the ageing question is kept anywhere, 'It fell steadily the older it grew' is a weak lure.",
+     "fix": "'It rose only in the last few years of life'."}
+   ]}
+ },
+ "unit_notes": "Nine questions, each an experiment's finding, cover the scope well: the selfish herd (the sheep), dilution (the ocean skaters), more eyes (the ostriches), the flocking rule (the starlings), hunting together (the lionesses, and the Isle Royale wolves with their ravens) and the costs (swallow bugs, the red colobus's travel). The gap is the eusocial line: its one question keys ageing, not colony life (ruled on 85bc650357). Every question has the same 'a team measured X; what did they find?' shape, and five keys are trends (rose, fell, held). That is fine at T5, but a revise could vary one choice set. The lead's checks: 6268065e3b's stem names only Isle Royale and 27 years of wolf kills, and does not lean on population-patterns' moose crash or spine defects. b66a4c429c keys the flocking rule, not T4's Central Park starlings. Every question goes deeper than T1's safety-in-numbers except the sheep, whose choices let the T1 idea answer it (6f54f722b2). No question keys 'one breeding pair with helpers' for the mole-rats. No science overlap (no science unit teaches group behaviour). The fact-check passed all nine; its one optional wording, for the starling context, is logged above."
+}
