@@ -1,0 +1,14 @@
+{
+ "unit": "island-animals",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 5,
+   "severity": "medium",
+   "what": "When the men held one by its leg and it cried out, the others came running as fast as they could to help it, and were caught as well.",
+   "fix": "When the men held one by its leg and it cried out, the others, Evertsz wrote, came running as fast as they could to its aid, and were caught as well."
+  }
+ ],
+ "note": "The card states the dodos' intention ('to help it') as fact in the bank's own voice; the context of 7f3203a111 already attributes it to Evertsz, and the fix does the same in the card. Question 7f3203a111 itself is sound: the fact asked is the fearless behaviour that made the dodo easy to catch, its context places the introduced animals' harm above hunting, and the unit's framing note names the people where they did it. Moa and wren extinctions are told onto the animals as the framing note asks."
+}
