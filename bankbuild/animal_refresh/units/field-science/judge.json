@@ -1,0 +1,106 @@
+{
+ "unit": "field-science",
+ "questions": {
+  "a3b7c9e32d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "286daefc6e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The key is a fact about software (it was written for star fields), not about the whale shark. It is the scope's own line and a real dinner-table fact tied to the shark's spots, so it stands under the past strand's method clause.",
+     "fix": "None needed."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'The photo library begun in 2005 has since told apart more than 1,500 whale sharks' rests on Grokipedia alone; the library's start year is doubtful (the 2005 date is the paper's) and its count is now far higher, so the line reads stale.",
+     "fix": "'The photo library has since told apart thousands of whale sharks, each by its own spots, with no tag to fit.'"
+    }
+   ]
+  },
+  "bb3cacc95e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The stem says the biologists 'collected grizzly bear hair two ways', yet two choices are black bears. A reader may set the black bears aside as outside the study, or take them as the trick answer; either way the stem misleads.",
+     "fix": "'Biologists in Banff National Park, Alberta, collected hair from grizzly bears and black bears two ways.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The second sentence runs 40 words before its verb lands ('Barbed wire round a pile of debris soaked in a reeking lure of cattle blood and fish oil snagged hair from bears that stepped in to sniff, and ...').",
+     "fix": "Split it: 'At lure traps, a ring of barbed wire round a pile of debris soaked in cattle blood and fish oil snagged hair from bears that stepped in to sniff. At rub trees, short strips of barbed wire caught hair from bears that rubbed against the bark.'"
+    }
+   ]
+  },
+  "ed7a54794b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice in the form 'Within about...'; the other three read 'After about...'. With 'How soon' in the stem, the odd form fits the question best and a test-wise player picks it.",
+     "fix": "Make all four parallel: 'About two weeks', 'About three months', 'About a year', 'About ten years' (stem: 'How long after could their DNA still be found?'), or open all four with 'Within about'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'In an experiment, animals were kept in test ponds': after a sentence on great crested newts, a reader assumes the newts. The abstract does not name the species, so the stem rightly says 'animals', but the shift is vague. The mammoth opener is a foil that builds the expectation the answer breaks; acceptable, though it is a second fact in front of the question.",
+     "fix": "'In an experiment with pond animals kept in test ponds, the animals were taken out while the water went on being tested.' Name the newt only if the full paper shows it was in the mesocosm."
+    }
+   ]
+  },
+  "f488691049": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the shark 'has little of the hard, mineral-stiffened tissue whose growth bands give the ages of other sharks'. Teeth, skin scales and a shark's calcified jaw cartilage are all hard, mineral tissues, so the clause rules out the three wrong choices and leaves the soft eye lens.",
+     "fix": "Drop the clause from the stem ('The Greenland shark of the Arctic deep grows only about a centimetre a year. To learn how long it lives, Julius Nielsen's team measured the radiocarbon in 28 females...') and give the usual method as a live wrong choice: replace 'The cartilage of its jaws' with 'The growth bands in its backbone'. The context then says why the backbone fails on this shark."
+    }
+   ]
+  },
+  "bd53b5cfd0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Key 'Slower for its size than any fish measured': the fact sheet read the abstract only ('the lowest values for their size among the fish compared'). The paper is titled 'The slowest fish', so the key is likely right; the fact-checker should confirm 'any fish measured' against 'among the fish compared'.",
+     "fix": "If the paper compares a set list, 'Slower for its size than any other fish compared'."
+    }
+   ]
+  },
+  "60995914d5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d4bb193bf9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "909cf7bcd1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A different set of bacteria on each coast' may be partly true: beyond the shared core of 25 kinds, whales from Cape Cod and Vancouver Island likely carried some bacteria of their own place, so a student could defend it. A wrong choice must be wholly wrong.",
+     "fix": "Replace it with 'A set unique to each whale, like a fingerprint' (wrong: 25 kinds were shared by every whale sampled)."
+    }
+   ]
+  },
+  "3b2cc06d8e": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts, all past strand as planned. Covered: mark and recapture, photo-identification (whale shark spots), DNA from hair (Banff bears), environmental DNA (great crested newts), ageing by eye lens (Greenland shark), by a chemical clock and old harpoons (bowhead), by ear stones (cod), a data-logging tag (Greenland shark speed), a drone sampling whale blow, and a field experiment with a control (raccoons). Lead's checks: the mark-recapture question keys the estimate from the animal method (science keys no mark-recapture) and the raccoon question keys the raccoons' response, not what a control is; the drone question keys what the blow held, not what blow is; no lower-unit key is repeated (tiger flanks, black leopards, Wisdom, monarch stickers, white sharks' liver oil, marsh-rabbit collars, moa rings). Gap: radio or GPS collars and satellite tags on caribou or turtles, named in the scope, are not keyed (the South Africa to Australia white shark was rightly left out, unsourced); a swap is optional. The Greenland shark carries two questions on different facts, and the eye lens appears in two (keyed in Q5, in Q7's context only): fine."
+}

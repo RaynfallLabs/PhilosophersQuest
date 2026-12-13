@@ -100,3 +100,13 @@ M7. Mammals cannot be amniotes because they do not lay eggs; warm blood or a fou
 M8. Turtles, with their solid skulls, are the last of the most ancient reptiles (F28, F29).
 M9. Hair or different-shaped teeth are what mark a fossil mammal (F31, F32).
 M10. A sea squirt "eats its own brain" (F5: an overstatement; it keeps a small ganglion).
+
+## Added in the revision (2026-12-12)
+
+F34. Mudskippers are "small, amphibious gobies in the subfamily Oxudercinae", ray-finned fish (Actinopterygii, order Gobiiformes); on mudflats they move on their pectoral fins, which work "like arms", lifting and swinging the front of the body forward ("crutching"), and skip at speed. A mudskipper is therefore no closer kin to the coelacanth than a cod is. Source: https://grokipedia.com/page/Mudskipper
+
+F35. Frogs have lungs: "Pulmonary respiration, the primary mode on land, relies on simple, sac-like lungs", filled by pumping with the throat, with breathing through the moist skin besides. Most frogs have an eardrum (tympanum), "a taut, circular membrane located posterolaterally to each eye", which "vibrates in response to airborne sound pressures" (reduced or absent in some aquatic or burrowing species). So lungs and eardrums do not set the amniotes apart from a frog. Source: https://grokipedia.com/page/Frog
+
+F36. "Mammals are cynodonts, as are their extinct ancestors and close relatives"; the early (non-mammal) cynodonts had fully differentiated teeth and a secondary palate. So the context calls them the mammals' older cynodont cousins, not cousins of the cynodonts. Source: https://en.wikipedia.org/wiki/Cynodont
+
+F37. The number of placoid scales on a great white shark is not sourced (the fact-check found only a weak popular page, which points to millions, not thousands), so no question gives a number. Source of the check: factcheck.json (a78c4aa566).

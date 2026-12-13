@@ -71,3 +71,17 @@ M5. Big slow sharks hunt by speed like a great white; the Greenland shark is the
 M6. A whale's blow is seawater; it is breath, and it carries the whale's own airway microbes, unlike the seawater's (F22).
 M7. Recorded predator calls soon stop working because animals get used to them; the raccoons showed no habituation over a month (F23).
 M8. A whale lives about as long as a person; some bowheads have lived two centuries (F19-F21).
+
+## Added in the revision (2026-12-12)
+
+F26. By 2017 the shared photo library Wildbook for Whale Sharks held photos of "6,000 individually-identified sharks" from "54 countries over 22 years"; "Spot patterns in whale sharks are unique and long lasting" (Norman and colleagues, BioScience, 2017; Brad Norman directs ECOCEAN). This replaces F5's older count of 1,500 and its doubtful 2005 start date. Source: https://www.sciencedaily.com/releases/2017/11/171129131442.htm
+
+F27. The animals in Thomsen and colleagues' 2012 mesocosm (test pond) experiment were the common spadefoot toad (Pelobates fuscus) and the great crested newt (Triturus cristatus); their DNA stayed detectable for "between 2 and 9 days" after the animals were taken out (Buxton, Groombridge and Griffiths, PLOS ONE, 2017, doi 10.1371/journal.pone.0183371, summarising Thomsen), and Thomsen's abstract gives "undetectable within 2 weeks after removal of animals" (F10). So the key reads "Less than two weeks". Sources: https://kar.kent.ac.uk/id/document/178771 ; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/j.1365-294X.2011.05418.x&resultType=core&format=json
+
+F28. Julius Nielsen (University of Copenhagen) led the Greenland shark lens study. Sharks are usually aged by counting layers in calcified tissue, "But Greenland sharks have small, spineless fins, and their vertebrae are too soft for countable layers to be deposited", so his team dated the eye lens instead. Sources: https://www.scientificamerican.com/article/near-blind-shark-is-world-s-longest-lived-vertebrate1/ ; https://www.sciencedaily.com/releases/2016/08/160811143218.htm (Julius Nielsen et al.; "about 1 cm per year")
+
+F29. Sharks and rays do have ear stones: Schnetz and colleagues (BMC Evolutionary Biology, 2019) found paired otoliths in the inner ears of a skate, a freshwater stingray and a catshark, made of apatite (a phosphate mineral), not the calcium carbonate of a bony fish's ear stones; the paper does not use them for ageing (it saw growth rings in the skate only). Fisheries labs age sharks and skates from bands in their vertebrae (NOAA, F13). So no context says sharks have no ear stones. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC6937729/ ; https://www.fisheries.noaa.gov/national/science-data/age-and-growth
+
+F30. The Banff study's stated goal "was to evaluate the relative ability of two NGS methods, hair traps and bear rubs"; the males' shyness of the traps was a finding, not the reason for using both. "Bear rubs ... detected many grizzly bears that were not detected at hair traps" (in 2006, 15 of 31 male grizzlies only at rubs, 6 only at hair traps), and combining the methods gave precise grizzly estimates. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3342321/
+
+F31. Great crested newts are a European protected species (F11) and are listed as Least Concern by the IUCN, declining and rare only in parts of their range, so no stem calls them rare. Source: https://en.wikipedia.org/wiki/Northern_crested_newt (as read by the fact-check) ; https://freshwaterhabitats.org.uk/projects/edna/

@@ -267,3 +267,11 @@ M8. A fly with legs on its head has gained a new leg gene (F14: a leg-making Hox
 the wrong place).
 M9. The brain comes from a special inner layer (F7, F11: it comes from the same outer layer as the
 skin).
+
+## Added in the revision (2026-12-12)
+
+F29. A fruit fly's imaginal discs grow during the feeding larval stages, not in the pupa: the wing disc grows from about 50 cells early on to "over 40,000 by pupariation" (20,000-50,000 cells "by the end of the third instar"), driven by nutrients from the larval blood and by insulin-like peptides released in response to feeding. At pupariation a pulse of 20-hydroxyecdysone makes the discs evert ("unfold from their internalized pockets") and take on their adult form. This corrects F18's "multiplying fast [in the pupa] ... from about 50 cells to more than 50,000". Source: https://grokipedia.com/page/Imaginal_disc
+
+F30. The sea urchin larva's neurons lie "along the ciliary band, in the apical plate and pharyngeal endoderm" (Wei, Angerer and Angerer, Development, 2016, abstract); the ciliary band and apical plate, where the swimming (steering) neurons lie, are outer-layer (ectoderm) regions, but "some of the pharyngeal neurons of sea urchin embryos develop de novo from the endoderm" and "do not derive from migration of ectoderm cells to the foregut" (Wei, Angerer and Angerer, PNAS, 2011, abstract). So only the nerves that steer the larva are said to come from the outer layer. Source: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:%22Wei%20Z%22%20AND%20AUTH:%22Angerer%20LM%22%20AND%20neurons%20AND%20endoderm&resultType=core&format=json
+
+F31. How Laufberger gave the hormone is not confirmed: Grokipedia says the early-20th-century experiments used "thyroid gland feeding or iodine supplementation" and names no injections; only Wikipedia says "injections"; and thyroxine was first isolated by Edward Kendall in 1915, after Laufberger's work of about 1913. So the question says he gave the axolotl "doses" of the hormone. Sources: https://grokipedia.com/page/Axolotl ; https://en.wikipedia.org/wiki/Thyroid_hormones ; https://cs.wikipedia.org/wiki/Vil%C3%A9m_Laufberger

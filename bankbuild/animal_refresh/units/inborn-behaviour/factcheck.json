@@ -1,0 +1,205 @@
+{
+ "unit": "inborn-behaviour",
+ "questions": {
+  "030eeced04": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Woodlice have no waxy coat (cuticle) to hold water in, so they dry out quickly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kinesis_(biology)"
+    },
+    {
+     "claim": "D. L. Gunn kept woodlice (Porcellio scaber) in air of different dampness (J. Exp. Biol. 14, 1937)",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/14/2/178/4433/The-Humidity-Reactions-of-the-Wood-Louse-Porcellio"
+    },
+    {
+     "claim": "'In dry air nearly all of them kept on the move'",
+     "result": "uncertain",
+     "source": "https://journals.biologists.com/jeb/article/14/2/178/4433/The-Humidity-Reactions-of-the-Wood-Louse-Porcellio",
+     "note": "Gunn's abstract says only that P. scaber is 'very active in dry air and almost motionless in nearly saturated air', with 'a steadily increasing proportion' inactive as humidity rises; no source I could open gives the share moving in dry air, so 'nearly all' is unconfirmed (the full paper is paywalled). Fix: 'In dry air they were very active' or 'In dry air most of them kept on the move'."
+    },
+    {
+     "claim": "The damper the air, the more of them lay still; they gathered where it was damp",
+     "result": "ok",
+     "source": "https://journals.biologists.com/jeb/article/14/2/178/4433/The-Humidity-Reactions-of-the-Wood-Louse-Porcellio",
+     "note": "Abstract: a steadily increasing proportion inactive with rising humidity; the reactions 'collect the animals into moist air'. Gunn also found an avoiding reaction (hygrophobotaxis), but the stem asks only about the change in how much they move, which is the kinesis."
+    },
+    {
+     "claim": "Key: a kinesis (undirected change in speed or activity with stimulus intensity)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+     "note": "OpenStax 45.7: kinesis is 'the undirected movement in response to a stimulus'; orthokinesis, a change in speed, with woodlice as its example. Gunn's own term was hygrokinesis."
+    },
+    {
+     "claim": "Wrong: a taxis (directed movement toward or away from a stimulus)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+     "note": "Not the change in how much they move."
+    },
+    {
+     "claim": "Wrong: a reflex (involuntary, rapid response such as the knee-jerk)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+    },
+    {
+     "claim": "Wrong: a fixed action pattern (a set sequence that runs to completion once triggered)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior"
+    },
+    {
+     "claim": "Context: kinesis changes how fast or how much an animal moves without aiming it; woodlice slow and stop in damp air and pile up there; a taxis is aimed, as a moth's flight is steered by a light",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kinesis_(biology)",
+     "note": "The moth example fits Fabian et al. 2024: the dorsal light response steers flight by the light (see the next question), though not straight at it."
+    }
+   ]
+  },
+  "c782c3fbc9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: moths and many other night-flying insects 'circle a lamp for hours', and some crash",
+     "result": "uncertain",
+     "source": "https://theconversation.com/the-surprising-reason-why-insects-circle-lights-at-night-they-lose-track-of-the-sky-221387",
+     "note": "Circling and crashing are documented (orbiting, and inverting into a crash), and The Conversation says many trapped insects 'die before the morning comes'; but no source I found says they CIRCLE for hours (the paper's field tracks lasted seconds, lab trials up to 30 minutes, and many moths settle and sit still under lights). Fix: drop 'for hours' ('circle a lamp, and some crash'), or say 'can be trapped at a lamp all night'."
+    },
+    {
+     "claim": "Samuel Fabian's team (Fabian, Sondhi et al., Nature Communications 15: 689, 2024) filmed insects at lights in a Costa Rican forest (Monteverde)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719"
+    },
+    {
+     "claim": "They tracked moths and dragonflies in a laboratory (Imperial College London; yellow underwings, Lorquin's atlas moth, common darter, migrant hawker) and rebuilt flights in 3D",
+     "result": "ok",
+     "source": "https://www.imperial.ac.uk/news/251217/flying-insects-become-disorientated-trapped-artificial/"
+    },
+    {
+     "claim": "Key: the insect kept the top of its back (dorsum) turned toward the lamp",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719",
+     "note": "Paper: 'insects turn their dorsum toward the light, generating flight bouts perpendicular to the source.'"
+    },
+    {
+     "claim": "Wrong: the front of its head (flying straight at the light)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719",
+     "note": "Insects 'rarely head directly towards' the light."
+    },
+    {
+     "claim": "Wrong: the underside of its body",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719",
+     "note": "The belly faces away from the light under the dorsal light response."
+    },
+    {
+     "claim": "Wrong: one side, at a fixed angle (the old Moon-compass idea)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719",
+     "note": "No logarithmic spirals; orbit direction flipped in 25 of 37 light-switch trials, so the flight 'lacks the implicit L:R side constancy required for compass navigation'."
+    },
+    {
+     "claim": "Context: back toward the brightest part of the view keeps it right way up (dorsal light response); near a lamp it tips into circling (orbiting), stalling climbs and upside-down dives (inverting); seldom flew straight at the light; no Moon-compass spiral",
+     "result": "ok",
+     "source": "https://www.imperial.ac.uk/news/251217/flying-insects-become-disorientated-trapped-artificial/"
+    }
+   ]
+  },
+  "fad8f2bdb8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A breeding male three-spined stickleback turns red on the throat and belly (lower head, throat, front of belly)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three-spined_stickleback"
+    },
+    {
+     "claim": "He guards a territory around his nest on the bottom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three-spined_stickleback",
+     "note": "'each male defends a territory where he builds a nest on the bottom'. 'Stream bed' is a fair setting (the species also nests in ponds, lakes and the sea)."
+    },
+    {
+     "claim": "Niko Tinbergen tested a lifelike model with no red and crude shapes painted red underneath",
+     "result": "ok",
+     "source": "https://www.psywww.com/intropsych/ch08-animals/classic-ethology.html",
+     "note": "Psych Web: models 'ranging from a very realistic but colorless model to a very unrealistic blob with a red belly'; Wikipedia: 'attacked even the most crude of models with a red belly'."
+    },
+    {
+     "claim": "Key: the males attacked the rough shapes with red bellies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_action_pattern"
+    },
+    {
+     "claim": "Wrong: the lifelike fish with no red",
+     "result": "ok",
+     "source": "https://www.psywww.com/intropsych/ch08-animals/classic-ethology.html",
+     "note": "Psych Web: the male 'ignored the realistic fish without the red belly'; Grokipedia: the realistic grey model 'elicited minimal response'. Clearly not the answer in contrast to the red shapes."
+    },
+    {
+     "claim": "Wrong: every model, red-bellied or not",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fixed_action_pattern",
+     "note": "The no-red model drew minimal or no attack."
+    },
+    {
+     "claim": "Wrong: none of the models",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_action_pattern"
+    },
+    {
+     "claim": "Context: the red underside is a sign stimulus that releases the attack; the rest of the model hardly matters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three-spined_stickleback",
+     "note": "'the red colour on the throat of the territorial male acts as a simple sign stimulus'."
+    }
+   ]
+  },
+  "bc34d53099": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A nesting greylag goose stretches her neck and rolls an egg back with the underside of her bill",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_action_pattern"
+    },
+    {
+     "claim": "Konrad Lorenz and Niko Tinbergen studied the movement together (Lorenz and Tinbergen 1938, 'Taxis und Instinkthandlung in der Eirollbewegung der Graugans')",
+     "result": "ok",
+     "source": "https://psywww.com/intropsych/ch08-animals/konrad-lorenz.html"
+    },
+    {
+     "claim": "Key: if the egg is taken away midway, she keeps drawing her bill back to the nest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_action_pattern",
+     "note": "'pulling its head back as if an imaginary egg is still being maneuvered by the underside of its beak'; Psych Web (Lorenz page): she 'went through the whole action of retrieving the egg'."
+    },
+    {
+     "claim": "Wrong: stops at once and looks about her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fixed_action_pattern",
+     "note": "The sequence 'persists to completion even if the egg is removed mid-process'."
+    },
+    {
+     "claim": "Wrong: starts the whole movement over again",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_action_pattern",
+     "note": "Not what happens when the egg is taken away. (When an egg merely slips aside, a goose may finish and then begin again on seeing it; the stem says the egg is taken away, so this choice stays wrong.)"
+    },
+    {
+     "claim": "Wrong: gets up to search the ground for it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_action_pattern"
+    },
+    {
+     "claim": "Context: the egg-rolling runs to its end with an empty bill; a fixed action pattern; a goose will roll back a golf ball or a door knob near the nest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fixed_action_pattern",
+     "note": "Wikipedia: the greylag will also retrieve 'a golf ball, door knob, or even a model egg too large to have possibly been laid by the goose itself'."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

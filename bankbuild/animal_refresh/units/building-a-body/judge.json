@@ -1,0 +1,76 @@
+{
+ "unit": "building-a-body",
+ "questions": {
+  "ecaee79355": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "43fe776264": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'the nerves and the swimming hairs come from the outer layer' overstates it. A few of the larva's throat (pharyngeal) neurons grow from the endoderm, that is from the pocket itself (Wei, Angerer and Angerer 2011; factcheck.json, lead's note). The key and the choice 'The nerves that steer it' stand.",
+     "fix": "'...the nerves that steer it and the swimming hairs come from the outer layer, and the rods of the skeleton from cells that slipped inside just before the fold began.'"
+    }
+   ]
+  },
+  "5bd712410f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e8cf8266bd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b3eebe3a9b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5a63426d51": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Somites are in OpenStax 43.7 but rarely in a typical 9th-grade course, and the key is a general backboned-animal fact with the zebrafish only as the window. Acceptable at T5 on the bank's map, but the weakest grade fit in the unit.",
+     "fix": "Keep; if a swap is wanted, key something the clear zebrafish embryo itself showed (for example its heart beating and blood circulating by about a day, F26)."
+    }
+   ]
+  },
+  "995b302566": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Context teaches a wrong stage: 'In the pupa they ... multiply fast: a fruit fly's wing disc grows from about 50 cells to more than 50,000.' That growth happens in the feeding larva, before the pupa forms (Grokipedia Imaginal_disc: about 50 cells to over 40,000 by pupariation). 'lie quiet in the caterpillar while it eats' is also overstated: the discs grow while the larva feeds (factcheck.json, lead's note).",
+     "fix": "'Small groups of cells called imaginal discs, one for each wing, leg, eye and other adult part, are set aside early, even in the egg, and grow inside the caterpillar while it eats; a fruit fly's wing disc grows from about 50 cells to tens of thousands while the larva feeds. In the pupa the discs feed on the broken-down body and build the adult.'"
+    }
+   ]
+  },
+  "572c54ff07": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "47afdbe5a7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'gave an axolotl injections of one hormone': only Wikipedia gives injections; Laufberger's 1913 work came before thyroxine was isolated (1915), so he could only have given thyroid gland material, and the method is unconfirmed (factcheck.json, lead's note).",
+     "fix": "'Vilém Laufberger, a doctor in Prague, gave an axolotl doses of one hormone, and it lost its gills...' The key is unaffected."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Gate WARN: choice lengths 12 to 16 characters (ratio 1.33). Harmless for four one- or two-word hormone names.",
+     "fix": "None needed."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts, strands as planned (lives 7, bodies 2), and the scope is covered: cleavage (size), gastrulation (the gut), Driesch's urchin cells, the Spemann-Mangold graft, Hox and the leg-headed fly, somites in the clear zebrafish, imaginal discs, juvenile hormone, and the axolotl keyed on the hormone as the lead required. No science, history or lower-unit key is repeated (Gurdon, Yamanaka, Haeckel's drawings, Aristotle's chick, planarians, the axolotl's gills and legs appear nowhere as keys). The three fixes are the fact-checker's and are wording-only in two contexts and one stem; no key changes. Driesch (Q3) and Mangold (Q4) are both 'what an experiment showed' about early embryos, but on different facts (a whole larva from one cell; whose cells built the second body)."
+}
