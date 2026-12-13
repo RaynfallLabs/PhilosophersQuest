@@ -139,3 +139,4 @@ any older not_here line in units.json.
 - keeping-steady fact-check fix for its revise: swordfish eyes and brain 'can run up to 10 to 15 °C warmer than the sea' (Fritsches 2005), not always.
 - Mole-rats: T5 kin-and-cooperation's stem says naked and Damaraland mole-rats live as one breeding pair with helpers (it keys the Damaraland pair being unrelated). T5 why-animals-live-in-groups must not key 'one breeding pair with helpers' for mole-rats.
 - kinds-of-learning fact-check fix for its revise: attribute the superstition explanation to Skinner (Staddon and Simmelhag 1971 disputed it), in context and grade_note.
+- mimics-and-mind-control fact-check fix: Toxoplasma 'can reproduce sexually only inside a cat (or another of the cat family)'; it multiplies in rats too. Style: the jewel-wasp choices say 'It stung' where the stem says 'she'.

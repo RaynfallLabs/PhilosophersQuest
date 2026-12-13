@@ -1,14 +1,14 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "cbae2db81f": {
+  "a780305f3c": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "bbca733c59": {
+  "877fe293b0": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -32,10 +32,12 @@
    "info": [],
    "flag": []
   },
-  "1180b53315": {
+  "dd217f8d01": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 361 > 360"
+   ],
    "flag": []
   },
   "d95702c57b": {
@@ -44,10 +46,12 @@
    "info": [],
    "flag": []
   },
-  "8a6cb7b0a1": {
+  "4d30937c4e": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: short(34<40)"
+   ],
    "flag": []
   },
   "2c2c52991e": {

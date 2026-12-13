@@ -1,0 +1,81 @@
+{"unit": "mating-systems",
+ "questions": {
+  "cbae2db81f": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: of the natural breeding pairs in vonHoldt et al.'s Yellowstone genealogy, hardly any were related (only 2 of 30 showed evidence of relatedness; inbreeding avoidance 'nearly absolute')", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/j.1365-294X.2007.03468.x&resultType=core&format=json", "note": ""},
+    {"claim": "Wrong choices (about half close relatives; most brother and sister; most cousins from nearby packs) are all false against 2 of 30", "result": "ok", "source": "https://collaborate.princeton.edu/en/publications/the-genealogy-and-genetic-viability-of-reintroduced-yellowstone-g/", "note": ""},
+    {"claim": "Study: Bridgett vonHoldt and colleagues (Molecular Ecology 17: 252-274, 2008), 200 Yellowstone wolves, 1995-2004 (the ten years after reintroduction)", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/j.1365-294X.2007.03468.x&resultType=core&format=json", "note": ""},
+    {"claim": "Stem: wolves classed as monogamous, basic unit the mated pair and their offspring; most packs have one breeding pair", "result": "ok", "source": "https://www.nps.gov/yell/learn/ys-24-1-motherhood-of-the-wolf.htm", "note": ""},
+    {"claim": "Context: absolute avoidance of breeding with related pack members; male-biased dispersal to packs where they breed with nonrelatives", "result": "ok", "source": "https://www.nps.gov/yell/learn/ys-24-1-yellowstone-wolves-at-the-frontiers-of-genetic-research.htm", "note": ""},
+    {"claim": "Context: about a quarter of Yellowstone packs each year show exceptions to monogamy, with more than one female or male breeding", "result": "ok", "source": "https://www.nps.gov/yell/learn/ys-24-1-motherhood-of-the-wolf.htm", "note": ""}
+   ]},
+  "bbca733c59": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: as few as 5 of 180 males made up to 92% of the copulations observed at Año Nuevo in a breeding season (Le Boeuf 1974, cited in Le Boeuf and Laws 1994)", "result": "ok", "source": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft7b69p131&chunk.id=d0e756&doc.view=print", "note": "Minor: the source gives 180 males in that season, not a maximum; 'about 180 bulls on the beach in a season' would match it more exactly than 'up to 180'. Not an error."},
+    {"claim": "Wrong choices 20, 60, 120 bulls are not the documented figure", "result": "ok", "source": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft7b69p131&chunk.id=d0e756&doc.view=print", "note": ""},
+    {"claim": "Bulls about three times a cow's weight (males 1,500-2,300 kg, females 400-900 kg; three to four times heavier)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Northern_elephant_seal", "note": "Grokipedia also gives three to four times heavier."},
+    {"claim": "Le Boeuf studied six breeding seasons (1968-1973) at Año Nuevo; fewer than a third of resident males copulate in a season", "result": "ok", "source": "https://reflectionsonpaperspast.com/2018/01/01/revisiting-le-boeuf-1974/", "note": ""},
+    {"claim": "Context: top bull keeps lower-ranked males from the cows; cows gather in harems", "result": "ok", "source": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft7b69p131&chunk.id=d0e756&doc.view=print", "note": ""},
+    {"claim": "Context: through life most males never mate; a rare winner mates with a hundred cows or more (121, 97 and 63 estimated inseminations; one alpha about 200 females over four years)", "result": "ok", "source": "https://publishing.cdlib.org/ucpressebooks/view?docId=ft7b69p131&chunk.id=d0e756&doc.view=print", "note": ""},
+    {"claim": "Context: 'polygyny at its most extreme'", "result": "ok", "source": "https://publishing.cdlib.org/ucpressebooks/public/book/elephant-seals-population-ecology-behavior-and-physiology.html", "note": "Le Boeuf and Laws: 'extremely polygynous by comparison with any other large vertebrate'."}
+   ]},
+  "bfb4619bf1": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the hen alone incubates and raises the chicks; males give no help", "result": "ok", "source": "https://blog.allaboutbirds.org/guide/Greater_Sage-Grouse/lifehistory", "note": "'Females do all the nest-building, incubation, and raising of the chicks without any help from males.'"},
+    {"claim": "Wrong choices (pair taking turns; male on his lek patch; hens sharing one big nest) are all false", "result": "ok", "source": "https://www.pbs.org/wnet/nature/group/birds/sagegrouse", "note": ""},
+    {"claim": "Stem: males gather in spring on leks, displaying for hours around dawn (before and after sunrise); each guards a territory a few metres across; hens choose", "result": "ok", "source": "https://en.wikipedia.org/wiki/Greater_sage-grouse", "note": ""},
+    {"claim": "Context: hens nest under sagebrush; no male care in lekking birds; a few males win most matings", "result": "ok", "source": "https://grokipedia.com/page/Lek_mating", "note": "Wikipedia: the dominant central male typically copulates with around 80% of the hens on a lek."}
+   ]},
+  "76e08073d8": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: northern jacana; females mate with up to four males, whose territories lie within hers; males alone build nests, incubate and care for young", "result": "ok", "source": "https://animaldiversity.org/accounts/Jacana_spinosa/", "note": ""},
+    {"claim": "Female much bigger than male (145.4 g vs 86.9 g in Costa Rica; about 161 g vs 91 g in Birds of the World)", "result": "ok", "source": "https://animaldiversity.org/accounts/Jacana_spinosa/", "note": ""},
+    {"claim": "Wrong choice: emperor penguin male incubates alone but is serially monogamous (one mate a year)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emperor_penguin", "note": ""},
+    {"claim": "Wrong choice: red-winged blackbird is polygynous (a male holds up to 15 females, averaging 2-5)", "result": "ok", "source": "https://grokipedia.com/page/Red-winged_blackbird", "note": ""},
+    {"claim": "Wrong choice: greater sage-grouse is a lek (polygynous) bird with female-only care", "result": "ok", "source": "https://en.wikipedia.org/wiki/Greater_sage-grouse", "note": ""},
+    {"claim": "Context: a rival female who wins the territory wins the males on it; marsh habitat, Mexico to Panama", "result": "ok", "source": "https://animaldiversity.org/accounts/Jacana_spinosa/", "note": ""}
+   ]},
+  "937d2f5280": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the female broad-nosed pipefish shows a temporary striped ornament that attracts males and deters rival females (Berglund and Rosenqvist 2009, 'An intimidating ornament in a female pipefish')", "result": "ok", "source": "https://ideas.repec.org/a/oup/beheco/v20y2009i1p54-59.html", "note": "Abstract: the ornament has 'a dual function, attracting mates and deterring rivals'."},
+    {"claim": "Ornament is a temporary dark B-shaped stripe pattern along the flanks, shown by females in courtship; no source found of males showing it", "result": "ok", "source": "https://sites.google.com/view/eurosyng/european-syngnathids/syngnathus-typhle", "note": ""},
+    {"claim": "Wrong choices (males to win females; males showing empty pouches; both sexes) are false", "result": "ok", "source": "https://ideas.repec.org/a/oup/beheco/v20y2009i1p54-59.html", "note": ""},
+    {"claim": "Stem: seagrass of European coasts; male broods the eggs in a pouch for about four to six weeks", "result": "ok", "source": "https://en.wikipedia.org/wiki/Broad-nosed_pipefish", "note": ""},
+    {"claim": "Context: sex roles reversed; females can make more eggs than a male's pouch holds; females compete, males choose and prefer larger females", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pipefish", "note": "Broad-nosed pipefish article: females compete more intensely; males are the choosier sex; size correlates with fecundity."}
+   ]},
+  "1180b53315": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: species with temporary attachment lost aicda; permanent attachment 'is associated with additional alterations' (MHC, cd8, some rag); non-attachers keep aicda. 'The longer the bond, the more immune genes lost' is a fair simplification", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22immunogenetics%20of%20sexual%20parasitism%22&resultType=core&format=json", "note": ""},
+    {"claim": "Wrong choices (temporary attachers lost most; all three lost the same; fusing kinds gained antibody genes) are false", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8780861/", "note": "aicda undetectable in all ten attaching species, present in the non-attaching ones; cd8 missing in all six permanent attachers tested."},
+    {"claim": "Stem: dwarf male fuses with a far larger female, circulation joined; Thomas Boehm's team (Swann et al., Science 2020) compared non-attaching, temporary and permanent species", "result": "ok", "source": "https://www.washington.edu/news/2020/07/30/deep-sea-anglerfishes-have-evolved-a-new-type-of-immune-system/", "note": ""},
+    {"claim": "Context: aicda underpins antibody affinity maturation ('sharpens antibodies'); permanent attachers lost genes for killer T cells; a human with such losses would have fatal immunodeficiency; how the fish fight infection remains to be discovered", "result": "ok", "source": "https://www.washington.edu/news/2020/07/30/deep-sea-anglerfishes-have-evolved-a-new-type-of-immune-system/", "note": ""}
+   ]},
+  "d95702c57b": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: of 39 clutches on the territories of six vasectomized males (1971, near Lakewood, Colorado), 27 (69%) were fertile (Bray, Kennelly and Guarino, Wilson Bulletin 1975)", "result": "ok", "source": "https://www.usgs.gov/publications/fertility-eggs-produced-territories-vasectomized-red-winged-blackbirds", "note": "The 39/27 figures and six males confirmed from the paper's abstract via search excerpt; the 1972 marshes (12-44% fertile) are a different experiment, and the stem's 'six' pins the 1971 one."},
+    {"claim": "Wrong choices (one in four, one in ten, none) are false for the 1971 six-male test", "result": "ok", "source": "https://sora.unm.edu/node/129174", "note": ""},
+    {"claim": "Context: males farthest from fertile males had the lowest share of fertile clutches; authors concluded the fertile clutches may have been due to females mating with fertile males", "result": "ok", "source": "https://www.usgs.gov/publications/fertility-eggs-produced-territories-vasectomized-red-winged-blackbirds", "note": ""},
+    {"claim": "Context: DNA tests (Gibbs et al., Science 1990) found almost half of all nests held at least one extra-pair chick, usually fathered by a neighbouring male", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Realized%20reproductive%20success%20of%20polygynous%20red-winged%20blackbirds%22&resultType=core&format=json", "note": ""},
+    {"claim": "Stem: territorial male on a cattail marsh with several nesting females", "result": "ok", "source": "https://grokipedia.com/page/Red-winged_blackbird", "note": ""}
+   ]},
+  "8a6cb7b0a1": {"verdict": "error",
+   "checks": [
+    {"claim": "Darwin to Asa Gray, 3 April 1860: 'The sight of a feather in a peacock's tail, whenever I gaze at it, makes me sick!'", "result": "ok", "source": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2743.xml", "note": ""},
+    {"claim": "Stem gloss: the 'impractical long tail' troubled him", "result": "ok", "source": "https://www.darwinproject.ac.uk/commentary/evolution/sexual-selection", "note": ""},
+    {"claim": "Key: Darwin argued female choice (sexual selection) shaped the train, in small successive steps", "result": "ok", "source": "https://www.darwinproject.ac.uk/commentary/evolution/sexual-selection", "note": "He outlined it briefly in the Origin (1859) and argued it in full in the Descent (1871), so 'later' holds."},
+    {"claim": "Wrong choices (fighting rivals with it; eyespots scaring hunters; fanning to keep cool) were not Darwin's explanation", "result": "ok", "source": "https://www.darwinproject.ac.uk/commentary/evolution/sexual-selection", "note": ""},
+    {"claim": "Context: male-male battles with 'special weapons, confined to the male sex' as the second kind", "result": "ok", "source": "https://www.darwinproject.ac.uk/commentary/evolution/sexual-selection", "note": "The page's examples are stags' horns and cocks' spurs; a ram's horns is a fair example of the same kind."},
+    {"claim": "Context: the train 'costs the peacock dearly'", "result": "error", "source": "https://www.audubon.org/articles/birds/do-peacocks-pay-price-beauty", "note": "A contested idea told as settled fact. Askew (J. Exp. Biol. 2014) found the train has a 'negligible cost' to take-off; Thavarajah et al. (Sci. Rep. 2016) found no extra cost to walking; growing it costs about 3% of the daily energy budget; the cost from predators is untested. Fix: 'so the train grew step by step though it seemed no help in staying alive' (or 'though Darwin thought it a burden to the bird')."},
+    {"claim": "Context: what peahens judge in a train is still argued", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sexual_selection", "note": ""}
+   ]},
+  "2c2c52991e": {"verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: rams younger than 8 sired about 50% of the Ram Mountain lambs (Coltman et al., Proc. R. Soc. B 2002; 83 lambs born 1995-2000, 64 assigned)", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Age-dependent%20sexual%20selection%20in%20bighorn%20rams%22&resultType=core&format=json", "note": ""},
+    {"claim": "Wrong choices (almost none, one in ten, one in four) are false", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1690873/", "note": ""},
+    {"claim": "Stem: mature (8+) large-horned rams had very high success; rams clash horns in the autumn rut; older, bigger-horned rams rank highest and tend ewes", "result": "ok", "source": "https://grokipedia.com/page/Bighorn_sheep", "note": ""},
+    {"claim": "Context: a single ram sired 26.1% of all lambs over six seasons", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1690873/", "note": ""},
+    {"claim": "Context: that 26.1% ram was 'one of' the big-horned older rams", "result": "uncertain", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1690873/", "note": "The abstract gives the 26.1% ram and the 8+ rams in separate sentences and does not say he was one of them; the full paper could not be read (403). Fix: 'though a few big-horned older rams fathered many each, and one ram fathered more than a quarter of all the lambs in six years'."},
+    {"claim": "Context: John Hogg (Science 1984) described coursing (fighting tending rams for brief access to defended ewes) and blocking (moving and holding ewes away from other rams); these are subordinate rams' tactics", "result": "ok", "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Hogg%20bighorn%20coursing%20tending%20blocking&resultType=core&format=json", "note": "Wording only: 'they fight a guarding ram for a moment with his ewe' reads oddly; 'they fight a guarding ram for a moment's access to his ewe' says what Hogg found."}
+   ]}
+ },
+ "unit_notes": "All nine keys hold. One context error (the peacock's train told as costing him dearly; measured costs are small and contested) and one unsourced link in the bighorn context. The Bray et al. 1975 figures (six males, 39 clutches, 27 fertile) were confirmed through the abstract via search excerpts; the PDF could not be read as text. No quotation marks in any stem or context; no myths or anthropomorphism found."}

@@ -85,3 +85,13 @@ M6. An earthworm's eggs are fertilised inside its body, as in most animals peopl
 M7. Leeches belong only to old, discarded medicine, or are still used against fevers (F18, F20).
 M8. A horseshoe crab is a crab, and every arthropod has one pair of antennae, as an insect does (F21-F22).
 M9. Tube feet are suction cups (F24: they stick with glue); a sea star is a fish (science T3 keys that, not used).
+
+## Facts added in the revision (2026-12-12)
+
+F26. Goethite is "an iron(III) oxide-hydroxide mineral with the chemical formula FeO(OH)"; it "serves as a primary constituent of rust" and "a primary source of iron ore". The radular teeth of the common limpet (Patella vulgata) "contain up to 80% goethite by volume", as nanofibres in a chitin-protein matrix. Source: https://grokipedia.com/page/Goethite
+
+F27. The common limpet's shell is calcium carbonate: in Patella vulgata, "Apart from the thin outer layer, only calcite was detected in the rim of all the samples analysed", and aragonite appeared only as an internal band in some shells (Demarchi and colleagues, Quaternary Geochronology, 2013); limpet shells in general can hold up to six layers of calcite and/or aragonite. So calcite is a mineral of its own shell, not of its teeth. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC3743299 ; https://grokipedia.com/page/Limpet (the teeth are goethite in chitin and protein)
+
+F28. "Tooth enamel is the hardest and most highly mineralized tissue in the human body." Source: https://grokipedia.com/page/Tooth_enamel
+
+F29. "Rhinoceros horns consist primarily of keratin, a fibrous protein identical to that found in human hair." Source: https://grokipedia.com/page/Rhinoceros
