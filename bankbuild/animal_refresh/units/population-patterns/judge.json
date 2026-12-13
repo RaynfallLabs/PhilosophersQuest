@@ -1,0 +1,70 @@
+{
+ "unit": "population-patterns",
+ "questions": {
+  "49eb51dc02": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f62cb0ba52": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'past their first November' is Farner's cut-off, but a 9th grader will not see why November matters.",
+     "fix": "'Among robins that had lived through their first autumn, how did the yearly chance of dying change with age?'"
+    }
+   ]
+  },
+  "7202563c23": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "33eb7d0576": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c6717b8fc3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "048b35f4a3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Inbreeding in a small, cut-off population is not among G9.W3's limits (food, space, predators, disease), and it is the unit's second Isle Royale question; it stands as a population pattern, but it stretches the scope.",
+     "fix": "None needed; keep the context tying the defect to the island's tiny, isolated population, as it does."
+    }
+   ]
+  },
+  "118b4e8a8c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f5f9577068": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The lambs and the rams' is the only choice with lambs in it. Any student who reasons that the young die first in a famine picks it with no Soay fact, so the surprising half of the key (the rams, worn down by the rut) is never tested.",
+     "fix": "Pair the three groups evenly so that knowing 'lambs die most' only halves the field: 'The lambs and the rams' / 'The lambs and the ewes' / 'The rams and the ewes' / 'Every age and sex alike'. The student must then know that rams, not ewes, die next most often."
+    }
+   ]
+  },
+  "5f7ee3a91c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Check the place. F27's abstract says 'the Wytham Estate' and 'hedgerows that surrounded the wood'. Krebs's removals were, as I recall, in a small wood on the estate, not the whole of the large Wytham Woods, which a ring of hedgerows would not fit.",
+     "fix": "'Great tits breed in a small wood on the Wytham estate near Oxford ...', true either way."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine 'worlds' questions covering the scope: type I (Murie's Dall sheep), type II (Farner's robins), type III (flat-oyster sweepstakes), the r/K names (vole and elephant), and what limits numbers (winter and ticks on Isle Royale's moose, food and gut worms in Soay crashes, predators in Korpimäki's vole removals, space in Krebs's tits), plus inbreeding in Isle Royale's wolves. The lead's points: science T2's keys are not keyed here. The weasels' one-year lag sits in a stem only and the key is the removal result; K as capacity is named in a context only; and the moose crash keys winter and ticks, not an overshoot with no predators. r/K keys the names, not T3's many eggs against one calf. Krebs against the scrub-jays (T5 kin-and-cooperation) is a different fact. The scrub-jays key WHY young stay home (every territory is taken). Krebs keys WHERE the surplus waited: hedgerow territories, poorer for raising young. That shows a population held below its best habitat's room by territories, so the two share a principle but not a key, and the scrub-jay lesson does not help a student pick the hedgerows. Keep it, and keep its context off 'every territory was taken' wording. Isle Royale's predator-prey rise and fall is left unkeyed (the lynx-and-hare lag is science's), which is right. population-patterns has no factcheck.json yet: the Wytham place, Farner's 'probably the same for all age groups' and the oyster parentage estimate (abstract only) are the ones to check."
+}

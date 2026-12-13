@@ -1,0 +1,318 @@
+{
+ "unit": "population-patterns",
+ "questions": {
+  "49eb51dc02": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Murie (The Wolves of Mount McKinley, NPS Fauna Series 5, 1944) gathered 608 skulls of Dall sheep that died in Mount McKinley National Park before about 1937 (plus 221 from 1937-41; 829 in all)",
+     "result": "ok",
+     "source": "https://npshistory.com/series/fauna/5/chap3.htm",
+     "note": ""
+    },
+    {
+     "claim": "Age read from the annual (winter) growth rings on the horns, or from the teeth (tooth formation, molar length) when horns were missing",
+     "result": "ok",
+     "source": "https://npshistory.com/series/fauna/5/chap3.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: most died old, nine or more (348 of 608, 57%)",
+     "result": "ok",
+     "source": "https://npshistory.com/series/fauna/5/chap3.htm",
+     "note": "348 + 139 + 88 + 33 = 608."
+    },
+    {
+     "claim": "Wrong: as lambs (33, 5%)",
+     "result": "ok",
+     "source": "https://npshistory.com/series/fauna/5/chap3.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: in their prime, two to eight (139, 23%)",
+     "result": "ok",
+     "source": "https://npshistory.com/series/fauna/5/chap3.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: every age in about equal numbers",
+     "result": "ok",
+     "source": "https://npshistory.com/series/fauna/5/chap3.htm",
+     "note": ""
+    },
+    {
+     "claim": "Mount McKinley National Park is now Denali",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Denali_National_Park_and_Preserve",
+     "note": "Renamed Denali National Park and Preserve in 1980; the 2025 renaming of the peak did not change the park's name."
+    },
+    {
+     "claim": "Context: many of the rest very young or badly diseased; Murie concluded wolves prey mainly on the weak",
+     "result": "ok",
+     "source": "https://npshistory.com/series/fauna/5/chap3.htm",
+     "note": "Of the other 260: 33 lambs, 88 yearlings, 64 badly diseased prime animals. Murie: 'the wolf catches a few of the strong animals but preys mainly on the weak members of the population'. The skulls are of sheep dead from all causes, as the stem says."
+    },
+    {
+     "claim": "Context: most Dall sheep live through youth and middle age and die old, the type I curve of people and elephants",
+     "result": "ok",
+     "source": "https://blog.uvm.edu/tdonovan-vtcfwru/files/2020/06/cb10.pdf",
+     "note": "OpenStax's Dall sheep life table (from Murie): 199 of 1,000 die in year one, a yearling expects 7.7 more years; course handouts plot it as type I. Grokipedia names elephants beside humans as type I (https://grokipedia.com/page/Survivorship_curve); OpenStax names humans (https://openstax.org/books/biology-2e/pages/45-1-population-demography)."
+    }
+   ]
+  },
+  "f62cb0ba52": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Farner traced 855 American robins 'banded as nestlings' and later found",
+     "result": "error",
+     "source": "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt",
+     "note": "Farner (Wilson Bulletin 57: 56-74, 1945) used 855 robins 'banded as young and subsequently recovered', and says most of the reports are 'on birds banded as fledglings, not as nestlings', which is why exact ages could not be known. Fix: 'Donald Farner traced 855 American robins that had been banded as young birds and were later found.' (The fact sheet F7 carries the same slip.)"
+    },
+    {
+     "claim": "Key: past the first November 1, the yearly chance of dying stayed about the same",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt",
+     "note": "Summary: 'The mortality rate is probably the same for all age groups'; life expectancy 'apparently does not change with the age of the bird'."
+    },
+    {
+     "claim": "Wrong: rose year by year with age",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: fell year by year as the robin learned",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt",
+     "note": "Not Farner's result (his table 9: expectancy about the same, 1.1-1.4 years, for first-, second- and third-year robins)."
+    },
+    {
+     "claim": "Wrong: stayed low until the robin grew old",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt",
+     "note": "Mortality over 50% a year."
+    },
+    {
+     "claim": "Context: a little over half of grown robins died each year, probably at the same rate whatever their age",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt",
+     "note": "'slightly more than 50 per cent per annum'."
+    },
+    {
+     "claim": "Context: life expectancy stayed about a year and a quarter at any age",
+     "result": "ok",
+     "source": "https://archive.org/stream/biostor-199533/biostor-199533_djvu.txt",
+     "note": "1.2-1.3 years from the first to the third November 1; Farner warns figures beyond the third November are unreliable (the fourth gave one year). 'At any age' of a grown robin is a fair summary of his 'does not change with the age of the bird'."
+    },
+    {
+     "claim": "Context: type II curve of many birds; few wild robins live long enough to die of old age",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/45-1-population-demography",
+     "note": "OpenStax: birds 'die more or less equally at each age interval'. Farner: the average robin lives only a fraction of its potential span; Stanford Birds essay: 'few birds die of old age' (https://web.stanford.edu/group/stanfordbirds/text/essays/How_Long.html)."
+    }
+   ]
+  },
+  "7202563c23": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A European flat oyster can brood a million or more larvae in her shell, then release them to drift, nearly all dying",
+     "result": "ok",
+     "source": "https://marlin.ac.uk/biotic/browse.php?sp=4114",
+     "note": "MarLIN/BIOTIC: up to 2,000,000 in large females, fecundity >1,000,000; Plymouth study: average broods about 1,230,000 and 500,000 for two classes of grown females. Larvae brooded in the mantle cavity, then planktonic. 'Mother' fits the brooding (female-phase) oyster."
+    },
+    {
+     "claim": "Hedgecock's team gathered naturally spawned juveniles near Sete, France, over 12 days (1993) and compared their DNA with grown oysters on the same coast",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dffb4a63b8185d9cb05e50",
+     "note": "Hedgecock, Launey, Pudovkin, Naciri, Lapegue and Bonhomme, Marine Biology 150: 1173-1182 (2007); microsatellites; adults pooled from Thau Lagoon and Port St. Louis, both on the French Mediterranean coast."
+    },
+    {
+     "claim": "Key: some 10 to 20 grown oysters",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dffb4a63b8185d9cb05e50",
+     "note": "'suggested that 10-20 adults produced this juvenile cohort'."
+    },
+    {
+     "claim": "Wrong: 200-400; several thousand; nearly every grown oyster",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dffb4a63b8185d9cb05e50",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 60 percent of the adults' genetic variety",
+     "result": "ok",
+     "source": "https://agris.fao.org/search/en/records/65dffb4a63b8185d9cb05e50",
+     "note": "'only 60% of the adult allelic diversity', though the juvenile sample was nearly twice the size."
+    },
+    {
+     "claim": "Context: sweepstakes reproduction; goes with the type III curve of oysters and most fish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Survivorship_curve",
+     "note": "The authors read the result as support for 'sweepstakes reproductive success'. Oysters are the Campbell/Wikipedia type III example; OpenStax: 'marine invertebrates, and most fishes'."
+    }
+   ]
+  },
+  "33eb7d0576": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A female field vole can breed at about five weeks old",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Short-tailed_field_vole",
+     "note": "Grokipedia: 'females maturing at 4-6 weeks (around 36 days)'; Wikipedia: young leave the nest at 21 days, 'reaching sexual maturity soon afterwards'."
+    },
+    {
+     "claim": "Up to seven litters in a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Short-tailed_field_vole",
+     "note": "'Females produce up to seven litters a year' (Grokipedia: 4-7, up to 7 in good conditions)."
+    },
+    {
+     "claim": "An African elephant first gives birth at about fourteen and raises one calf every four or five years",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3547063/table/pone-0053726-t002",
+     "note": "Amboseli: mean age at first calving 13.7 years, calving interval 4.5 years (Moss 2001); Lee and colleagues 2016: 13.8 years. Grokipedia (African bush elephant): 'Intercalving intervals average 4-5 years', single calf, twins under 1%. Populations vary, so 'about' is needed and present."
+    },
+    {
+     "claim": "The labels are letters from the equation for population growth (the logistic equation)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/R%2FK_selection_theory",
+     "note": "r = intrinsic rate of increase; K = carrying capacity (German Kapazitaetsgrenze)."
+    },
+    {
+     "claim": "Key: vole r-selected, elephant K-selected",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/R%2FK_selection_theory",
+     "note": "Rodents (rats, mice) are Grokipedia's r examples; elephants its K example. 'Beside an elephant' in the context keeps the label relative, as the theory does."
+    },
+    {
+     "claim": "Wrong: vole K, elephant r; both K because both nurse; both r because both breed many times",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/R%2FK_selection_theory",
+     "note": ""
+    },
+    {
+     "claim": "Context: MacArthur and E. O. Wilson named the strategies in 1967; r the top rate of growth, K the most a habitat can hold",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/R%2FK_selection_theory",
+     "note": "Coined in The Theory of Island Biogeography (1967); Pianka (1970) set out the traits."
+    },
+    {
+     "claim": "Context: ecologists now treat the two as ends of a range rather than two boxes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/R%2FK_selection_theory",
+     "note": "Grokipedia: critics fault the 'binary dichotomy'; observations show 'a continuum of traits'. (Pianka himself spoke of an r-K continuum in 1970; many life-history ecologists now use other models, but the sentence as written holds.)"
+    }
+   ]
+  },
+  "c6717b8fc3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wolves and moose on Isle Royale counted every winter since 1958",
+     "result": "ok",
+     "source": "https://www.isleroyalewolf.org/population-dynamics",
+     "note": "'the longest continuous predator-prey study in the world', begun 1958."
+    },
+    {
+     "claim": "Moose about 2,400 in 1995, the most ever counted",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2001/Watching-Wolves-On-a-Wild-Ride",
+     "note": "NWF: 'the moose population stood at 2,400 against 15 wolves' in 1995; IATP gives 2,422. No later count is higher (2026: 524 moose, Michigan Tech, https://www.mtu.edu/news/2026/04/isle-royale-wolf-population-nears-historic-high-as-moose-numbers-plummet.html)."
+    },
+    {
+     "claim": "Two winters later only about 500 were left",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2001/Watching-Wolves-On-a-Wild-Ride",
+     "note": "About 1,200 after the March 1996 fieldwork; 'only 500 moose were left on the island' the next winter."
+    },
+    {
+     "claim": "Key: a brutal winter and an outbreak of ticks",
+     "result": "ok",
+     "source": "https://www.iatp.org/node/25637",
+     "note": "Project and park accounts: lack of forage, an outbreak of moose ticks and a severe winter 'all conspired'; isleroyalewolf.org adds high moose density. The key names two of the four causes and no wrong one."
+    },
+    {
+     "claim": "Wrong: wolves after their numbers hit a record",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2001/Watching-Wolves-On-a-Wild-Ride",
+     "note": "Wolves were 15 (1995), 22 (1996), 24 (1997), against 50 in 1980; the 2026 count (37) is still below 1980."
+    },
+    {
+     "claim": "Wrong: a virus from mainland deer; moose crossing the ice to the mainland",
+     "result": "ok",
+     "source": "https://www.isleroyalewolf.org/population-dynamics",
+     "note": "Neither is among the named causes. (Canine parvovirus hit the wolves in the early 1980s, not the moose.)"
+    },
+    {
+     "claim": "Context: winter of 1995-96 the worst in a century, deep snow over eaten-down browse, heavy tick loads, calves and old moose starved through a late spring",
+     "result": "ok",
+     "source": "https://www.nwf.org/Magazines/National-Wildlife/2001/Watching-Wolves-On-a-Wild-Ride",
+     "note": "NWF: 'one of the severest on record', -43 F, three feet of snow; costly for 'calves and older, weaker moose' (and a surprising number of young adults), deaths into June as spring came late. 'More severe than any in over a century' is in the project's summary (IATP)."
+    },
+    {
+     "claim": "Context: only 15 to 24 wolves in those years, about 50 in 1980; the project names winter, ticks, lack of browse and the crowded herd",
+     "result": "ok",
+     "source": "https://www.isleroyalewolf.org/population-dynamics",
+     "note": "NWF: five packs 'totaling 50 animals' in the winter of 1980."
+    }
+   ]
+  },
+  "048b35f4a3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem (present tense): 'The wolves of Isle Royale ... descend from a few that crossed an ice bridge from Canada in the 1940s, and newcomers can reach them only over winter ice'",
+     "result": "error",
+     "source": "https://www.mtu.edu/news/2026/04/isle-royale-wolf-population-nears-historic-high-as-moose-numbers-plummet.html",
+     "note": "True of the wolves the 2009 study examined, but no longer true: the old line fell to two wolves (2016-18), the Park Service brought in 19 wolves from the Great Lakes region in 2018-19, and today's wolves (about 37 in 2026) come from them. Wolves reach the island on their own only over ice, but people now also bring them. Fix: 'Until 2018, the wolves of Isle Royale, an island in Lake Superior, all descended from a few that crossed an ice bridge from Canada in the 1940s; newcomers could reach the island on their own only over winter ice.'"
+    },
+    {
+     "claim": "Founders crossed an ice bridge from Canada in the 1940s",
+     "result": "ok",
+     "source": "https://www.nps.gov/isro/learn/nature/wolves.htm",
+     "note": "NPS: winter of 1948; project: about 1949; Michigan Tech: 'one female and one or two males' in an unusually cold winter of the 1940s."
+    },
+    {
+     "claim": "36 Isle Royale wolves examined; 58 percent had a congenital malformation of the lower (lumbosacral) spine. Key: malformed bones low in the spine",
+     "result": "ok",
+     "source": "https://digitalcommons.mtu.edu/michigantech-p/6022",
+     "note": "Raikkonen, Vucetich, Peterson and Nelson, Biological Conservation 142: 1025-1031 (2009): '58% (n = 36) ... congenital malformation in the lumbosacral region'."
+    },
+    {
+     "claim": "Wrong: an extra toe; crowded teeth; bones thinned by a poor diet",
+     "result": "ok",
+     "source": "https://www.mtu.edu/news/stories/2009/april/story13852.html",
+     "note": "None is the 58 percent finding."
+    },
+    {
+     "claim": "Context: 'In wolves from two mainland populations, only 1 of 99 had this malformation'",
+     "result": "error",
+     "source": "https://digitalcommons.mtu.edu/michigantech-p/6022",
+     "note": "The abstract's 1 of 99 is for one specific defect, lumbosacral transitional vertebrae, which 33 percent of the island wolves had; it is not the comparison for the 58 percent with any lumbosacral malformation, and the abstract calls the two populations 'outbred', not mainland. Fix: 'A third of the island wolves had one particular defect, a transitional vertebra where the spine meets the hips, against only 1 of 99 wolves from two outbred populations; in dogs it can bring back pain and weak hind legs.'"
+    },
+    {
+     "claim": "Context: in dogs it can bring back pain and weak hind legs",
+     "result": "ok",
+     "source": "https://digitalcommons.mtu.edu/michigantech-p/6022",
+     "note": "In dogs LSTV is associated with cauda equina syndrome: paresis, paralysis, rear-leg and tail problems, back pain."
+    },
+    {
+     "claim": "Context: traced to inbreeding in the small, cut-off population",
+     "result": "ok",
+     "source": "https://www.mtu.edu/news/stories/2009/april/story13852.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: a wolf crossed the ice in 1997 and brought new genes for a time; by 2016 just two closely related wolves; Park Service began bringing in Great Lakes wolves in 2018",
+     "result": "ok",
+     "source": "https://www.isleroyalewolf.org/population-dynamics",
+     "note": "Wolf 93 arrived in 1997 and reduced inbreeding, which later rose again; NPS: 'a low of two animals between 2016 and 2018' and 19 wolves relocated from the Great Lakes region (from fall 2018, https://www.nps.gov/isro/learn/nature/wolves.htm)."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}
