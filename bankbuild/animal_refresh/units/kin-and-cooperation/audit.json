@@ -1,0 +1,21 @@
+{
+ "unit": "kin-and-cooperation",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "many textbooks cast the sentry as a hero",
+   "fix": "many textbooks count the sentry as helping the group at a cost to itself"
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "the team argued that a well-fed meerkat has nothing better to do",
+   "fix": "the team argued that for a well-fed meerkat, keeping watch is its own best use of time"
+  }
+ ],
+ "note": "Low only: the meerkat paragraph is attributed, but 'hero' then 'nothing better to do' stages a hero-to-selfish reveal in a glib voice. The fixes use the question context's own wording. Question d15013062c and its context are fine."
+}

@@ -82,3 +82,13 @@ M6. A herd animal always flees when one of its number is shot (F7).
 M7. Steller's sea cow starved when sea otters vanished and urchins ate the kelp (a respectable proposal that Turvey and Risley's model found unlikely, F4).
 M8. Climate change will only matter in the future (F19-F20; Saban and Wiens find no rise in past extinctions from it, F27).
 M9. A disease that lives in the skin must kill by eating into the body (F13: it kills by upsetting the blood's salts).
+
+## Added in the revision (2026-12-12)
+
+F28. Hornaday's own census, for 1 January 1889, gave 1,091 bison living in all ("the whole number of individuals of Bison americanus now living is 1,091": wild and captive, the United States and Canada together; 541 without Canada's). So the stem says "about a thousand", not "fewer than a thousand". Sources: https://gutenberg.org/files/17748/17748-h/17748-h.htm (quoted in the fact-check) ; https://butlereagle.com/?p=333695 (via search: "in 1889 William Hornaday's survey finds 1,091 bison in North America")
+
+F29. James Estes, Alexander Burdin and Daniel Doak (PNAS 113: 880-885, 2016, "Sea otters, kelp forests, and the extinction of Steller's sea cow") argued that the sea cow's extinction "is also a probable consequence of the loss of sea otters and the co-occurring loss of kelp", even without direct killing by people; so the cause is still argued against Turvey and Risley (F4). Source: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Sea%20otters,%20kelp%20forests,%20and%20the%20extinction%20of%20Steller%27s%20sea%20cow%22&resultType=core&format=json (record and abstract)
+
+F30. Extinct insects on the Red List are far fewer than extinct molluscs: the 2014.3 summary table lists 58 insects as Extinct (plus 1 Extinct in the Wild); a recent count of Red List listings gives insects 58 against molluscs 298 (snails and slugs 267, mussels and clams 31) of 951 in all, so molluscs outnumber insects about five to one. Sources: https://cmsdocs.s3.amazonaws.com/summarystats/2014_3_Summary_Stats_Page_Documents/2014_3_RL_Stats_Table_3a.pdf (via search: insects 58 EX, 1 EW) ; https://pbil.univ-lyon1.fr/CRAN/web/packages/redlist/vignettes/profile-of-extinction.html
+
+F31. Voyles left open how the fungus upsets the skin's salt uptake ("it could be a result of cell damage in the skin, or a toxin produced by the fungus"), so no choice blames a poison carried to the heart; infected green tree frogs had markedly LOWER sodium and potassium in their blood, not higher ("a failure of the electrical system, leading to mechanical failure", Voyles). Source: https://www.discovermagazine.com/planet-earth/how-the-frog-killing-fungus-does-its-dirty-work
