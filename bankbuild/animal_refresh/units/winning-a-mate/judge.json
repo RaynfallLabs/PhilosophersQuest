@@ -1,0 +1,108 @@
+{
+ "unit": "winning-a-mate",
+ "questions": {
+  "7657eda32e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "32cab49558": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice in which the eyespots do NOT move; the other three (swinging, blurring, flickering) all fit 'the whole fan shimmers'. Asking specifically about the eyespots after that setup signals they are the exception, so a test-wise kid picks the odd one out.",
+     "fix": "Give the observation and ask the mechanism (more T4, and a different fact from the peahen-gaze question): '... Roslyn Dakin's team filmed rattling peacocks with high-speed video and found that the eyespots hang almost still while the loose barbs around them swing. Why do the eyespots stay so steady?' Key 'Their barbs are hooked tightly into one heavier piece' / 'Their shafts are stiffer than the rest of the feather' / 'They have no barbs, only a thin coloured film' / 'Tiny muscles in the skin hold them in place'."
+    }
+   ]
+  },
+  "5c889afc92": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b6a3fa4fb5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "'She left him for a bluer-footed male' reads as a human break-up line (the unit's framing note bans human dating jokes), and it is the one choice outside the egg set the stem sets up ('The day after a female laid her first egg'), so it is nearly dead.",
+     "fix": "Replace it with 'She laid no second egg at all', so all four are egg outcomes."
+    }
+   ]
+  },
+  "12fffee212": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'if he chooses' puts an intention on the frog.",
+     "fix": "'a long whine and then, sometimes, as many as seven short chucks'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "For the fact-checker: confirm that no study reports opossums or cat-eyed snakes homing in on túngara calls (both prey on the frogs), so that 'The common opossum' and 'The cat-eyed snake' are truly wrong as the hunter drawn more by chucks.",
+     "fix": "If either is reported to approach call playbacks, swap it for another frog-eater with no such report."
+    }
+   ]
+  },
+  "edf5971e81": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "For the fact-checker: the direction of the result (males eased off after a robot startled) rests on Grokipedia's summary; the 2006 Patricelli, Coleman and Borgia abstract was not read, and the readable abstracts say only that males 'modulate' their displays.",
+     "fix": "Confirm 'reduced display intensity after startles' in the 2006 paper or a second source; if not, key the 2002/2003 abstracts' wording."
+    }
+   ]
+  },
+  "909679d47c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'At the most dangerous moment of the meeting' is vague: a reader cannot tell which moment is meant.",
+     "fix": "'As the female seized the gift, the most dangerous moment of the meeting, what did the team see males do?'"
+    }
+   ]
+  },
+  "8b7030ca96": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The stem never says the contest is about mating ('settle who outranks whom'), so in a Winning a Mate unit the question reads as a head-physics question.",
+     "fix": "'Bighorn rams settle which of them will mate with the ewes in the autumn rut by running at each other ...' (or 'who outranks whom, and so who mates')."
+    }
+   ]
+  },
+  "30ab1318b6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'What does a MALE use the flaps for?' points at a sex-specific use, and the stem tells the gliding story as a doubted report ('said he had seen'), leaving 'gliding' as the planted myth; courtship is then the obvious pick. The fact itself (peacock spiders' flaps are for courtship) is also close to common knowledge from videos, light for T4.",
+     "fix": "Re-key on how the courtship works (F26, Girard, Elias and Kasumovic 2015): 'A male peacock spider courts by raising a fan of coloured flaps and waving his legs. Madeline Girard's team filmed courtships and recorded the ground with a laser. What did a male's success with a female turn out to depend on?' Choices as parallel pairs: 'His fan and his drumming, together' (key) / 'His fan and his body size, together' / 'His drumming and his body size, together' / 'His size and how long he danced'. Keep the 'volans' story in the context. If the question is kept as is, at least ask 'What are the flaps for?'."
+    }
+   ]
+  },
+  "610784b852": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context 'His wing bones are solid' generalises: the source says his ulnae are solid (and females have them too).",
+     "fix": "'His forearm bones are solid, not hollow like most birds'.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Covers the peacock twice on two different facts (where a peahen looks; the eyespots during rattling), the superb bird-of-paradise, the blue-footed booby, the túngara frog, the satin bowerbird, the nursery web spider, the bighorn ram, the peacock spider and the club-winged manakin; the tern is left out because Nisbet's paper could not be read, which is right. No question keys Endler's guppies (science T4), elk antlers or the fiddler crab (T2), Photuris (T3), or sexual selection, leks or harems by name (T5 mating-systems); the bighorn question keys his head's crash protection and stays off the T5 frame. The map's own bowerbird fact (a bower decorated with objects of one colour, blue for the satin bowerbird) is keyed nowhere in the bank; the robot experiment is good T4, but its context should name the blue decorations. Strand tags are 6 lives and 4 bodies against a plan of 10 lives; the bodies ones are mechanisms of displays, which is fine. No factcheck.json yet: two keys rest on summaries (bowerbird direction, Grokipedia) and two distractors (opossum, cat-eyed snake) need confirming."
+}

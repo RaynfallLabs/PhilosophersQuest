@@ -1,0 +1,387 @@
+{
+ "unit": "building-a-body",
+ "questions": {
+  "ecaee79355": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: after cleavage the ball of cells is about the same size as the egg (cleavage divides the egg without growth)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cleavage_(embryo) ; https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom (Fig. 27.3: 'the blastula [is] about the same size as the original zygote')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: about twice the size / many times the size (no growth during cleavage)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Blastula ('the overall size of the embryo does not increase, but more cells are created')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: much smaller than the egg was (the cells shrink, the whole does not)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cleavage_(embryo) ('a cluster of cells the same size as the original zygote')",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a frog's egg divides 2, 4, 8... to a ball of thousands of cells",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Blastulation (Xenopus reaches about 4,096 cells after about 12 cleavage divisions, the midblastula transition)",
+     "note": ""
+    },
+    {
+     "claim": "Context: cleavage named; the blastula has a fluid-filled space; growth only later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Blastula (blastocoel 'an inner fluid-filled cavity'; the midblastula transition 'begins the growth in size of the organism')",
+     "note": ""
+    }
+   ]
+  },
+  "43fe776264": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: a day-old sea urchin embryo is a hollow ball one cell thick, swimming; a larva within a few days",
+     "result": "ok",
+     "source": "https://depts.washington.edu/embryology/index.php?id=dev (swimming blastula at 24 h, gastrula at 2 days, pluteus at 5 days in cool water) ; https://grokipedia.com/page/Blastulation (sea urchin blastula a monolayer, hollow)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: cells at one end flatten and push inward into a pocket",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_urchin ('a thickened vegetal plate flattens and invaginates to form the archenteron, the precursor to the gut')",
+     "note": ""
+    },
+    {
+     "claim": "Key: the pocket (archenteron) becomes the gut",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastrulation ('the archenteron, the precursor to the gut') ; https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom ('the primitive gut (archenteron)')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the stiff rods in its arms (made by primary mesenchyme cells that ingress before invagination)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gastrulation (PMCs, skeletogenic, ingress during the blastula stage; invagination 'begins shortly thereafter')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the hairs it swims with (ciliated bands of the outer layer)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_urchin (pluteus arms with transverse ciliated bands for swimming and feeding)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the nerves that steer it",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:%22Wei%20Z%22%20AND%20AUTH:%22Angerer%20LM%22%20AND%20neurons%20AND%20endoderm&resultType=core&format=json (Wei, Angerer and Angerer 2016: larval neurons 'distributed along the ciliary band, in the apical plate and pharyngeal endoderm')",
+     "note": "Still wrong as written: the swimming (steering) neurons lie in the ciliary band and apical plate, from the outer layer. But see the context check: some gut neurons do come from the pocket."
+    },
+    {
+     "claim": "Context: 'the nerves and the swimming hairs come from the outer layer'",
+     "result": "uncertain",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:%22Wei%20Z%22%20AND%20AUTH:%22Angerer%20LM%22%20AND%20neurons%20AND%20endoderm&resultType=core&format=json (Wei, Angerer and Angerer, PNAS 2011: 'some of the pharyngeal neurons of sea urchin embryos develop de novo from the endoderm'; McClay 2022: larval neurons 'originate in three regions of the embryo')",
+     "note": "Overstated: a sea urchin larva's few pharyngeal (throat) neurons grow from the endoderm, i.e. from the pocket itself. Fix: 'the nerves that steer it and the swimming hairs come from the outer layer'. Key and choices stand."
+    },
+    {
+     "claim": "Context: the archenteron stretches across the hollow to meet the far wall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastrulation ('the archenteron tip contacts the oral ectoderm, establishing the mouth via fusion')",
+     "note": ""
+    },
+    {
+     "claim": "Context: rods of the skeleton from cells that slipped inside just before the fold began",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gastrulation",
+     "note": ""
+    },
+    {
+     "claim": "Context: Ernst Haeckel named the gastrula, from the Greek word for stomach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gastrulation (coined by Haeckel in 1872; Greek gaster, 'stomach' or 'belly') ; https://en.wikipedia.org/wiki/Gastrulation",
+     "note": ""
+    }
+   ]
+  },
+  "5bd712410f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hans Driesch separated the first two cells of sea urchin embryos in 1891",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hans_Driesch (1891, Echinus microtuberculatus) ; https://embryo.asu.edu/pages/hans-adolf-eduard-driesch-1867-1941 (1891)",
+     "note": "Wikipedia's 'By 1885' clashes with its own 1891 start at Naples; Grokipedia and the Embryo Project agree on 1891."
+    },
+    {
+     "claim": "Key: each cell grew into a whole larva, only smaller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hans_Driesch ('Each isolated blastomere developed into a complete, though diminutive, pluteus larva') ; https://embryo.asu.edu/pages/hans-adolf-eduard-driesch-1867-1941 ('complete but smaller than normal')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: half a larva (Roux's frog result and Driesch's expectation, not his result); a ball that never took shape; jumbled parts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hans_Driesch ('contrary to his expectation that each cell would develop into the corresponding half of the animal')",
+     "note": ""
+    },
+    {
+     "claim": "Context: four-cell stage gave whole, smaller larvae too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hans_Driesch ; https://grokipedia.com/page/Hans_Driesch",
+     "note": ""
+    },
+    {
+     "claim": "Context: Roux killed one of the first two frog cells with a hot needle and got half-embryos; Driesch expected halves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hans_Driesch (Roux, 1888, hot needle, half-embryo) ; https://embryo.asu.edu/pages/hans-adolf-eduard-driesch-1867-1941 ; https://en.wikipedia.org/wiki/Hans_Driesch (a prediction based on Roux's frog work)",
+     "note": ""
+    }
+   ]
+  },
+  "e8cf8266bd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Mangold cut a patch from the upper (dorsal) lip of the blastopore of a newt embryo and grafted it onto the belly side of an embryo of another newt species of a different colour",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer (upper blastopore lip of Triturus cristatus into 'a ventral region of presumptive epidermis' of T. taeniatus) ; https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation ('into the belly region of another embryo')",
+     "note": "Sources disagree which species was pale; the question rightly does not say."
+    },
+    {
+     "claim": "Stem: the host grew a second body joined to its own, with a second brain and spinal cord",
+     "result": "ok",
+     "source": "https://embryo.asu.edu/pages/hilde-mangold-1898-1924 ('second neural tubes and subsequently second head, brains, and spinal cords') ; https://embryo.asu.edu/pages/spemann-mangold-organizer ('two embryos conjoined at the gut')",
+     "note": ""
+    },
+    {
+     "claim": "Key: host cells that would have made belly skin built them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer ('The neural plate was almost entirely composed of cells from the host') ; https://embryo.asu.edu/pages/spemann-mangold-organizer (host ectoderm over the graft formed the neural plate and a separate central nervous system)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: graft cells spread across the belly; host cells from the first brain; equal shares",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer",
+     "note": ""
+    },
+    {
+     "claim": "Context: the graft became chiefly the notochord",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spemann-Mangold_organizer ('almost the entire notochord of the secondary embryo') ; https://embryo.asu.edu/pages/spemann-mangold-organizer (notochord and somites)",
+     "note": ""
+    },
+    {
+     "claim": "Context: Spemann's laboratory; Nobel Prize 1935; Mangold died in an accident in 1924",
+     "result": "ok",
+     "source": "https://embryo.asu.edu/pages/hilde-mangold-1898-1924 (died 4 September 1924 of burns from a kitchen explosion) ; https://en.wikipedia.org/wiki/Spemann-Mangold_organizer (Nobel 1935)",
+     "note": ""
+    }
+   ]
+  },
+  "b3eebe3a9b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: Hox genes lay out the body head to tail and lie along one chromosome in the same order as the body parts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hox_gene (the fly's Hox genes in two complexes, 'both of which are located on chromosome 3'; their order on the chromosome is the order of expression) ; https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom ('the order of the genes reflects the anterior-posterior axis')",
+     "note": ""
+    },
+    {
+     "claim": "Key: a thorax Hox gene switched on in the head gives a pair of jointed legs in place of antennae",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antennapedia (Antp^Ns: 'ectopic development of mesothoracic legs in place of antennae') ; https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom ('legs growing from the head in place of antennae')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: veined wings, balancing knobs, usual antennae",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hox_gene",
+     "note": ""
+    },
+    {
+     "claim": "Context: Antennapedia normally shapes the middle (second) pair of legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antennapedia (loss of function turns 'the second thoracic leg into an antennal structure')",
+     "note": ""
+    },
+    {
+     "claim": "Context: an Ultrabithorax mistake turns the halteres into a second pair of wings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hox_gene ('a second pair of wings, resulting in the famous four-winged flies')",
+     "note": ""
+    }
+   ]
+  },
+  "5a63426d51": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the zebrafish embryo is clear enough to watch under a microscope",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zebrafish ('optical transparency of zebrafish embryos and larvae')",
+     "note": ""
+    },
+    {
+     "claim": "Stem: about 10 hours after fertilisation somites pinch off in pairs, about every 30 minutes, head to tail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zebrafish ('periodic somite formation every 30 minutes during the segmentation period (10-24 hpf)') ; https://en.wikipedia.org/wiki/Somite (both sides of the neural tube, 'from the head to the tail')",
+     "note": ""
+    },
+    {
+     "claim": "Key: somites build the backbone and body muscles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Somite (sclerotome 'forms the vertebrae and the rib cartilage'; myotome 'the musculature of the back, the ribs and the limbs') ; https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation",
+     "note": "In a teleost the notochord sheath also lays down part of each vertebral body, but the somites' share keeps the key true at this grade."
+    },
+    {
+     "claim": "Wrong: brain and spinal cord (neural tube); gills and jaw bones (pharyngeal arches, neural crest); gut and liver (endoderm)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation ('the neural tube will give rise to the brain and the spinal cord')",
+     "note": ""
+    },
+    {
+     "claim": "Context: somites also make the skin of the back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Somite (dermatome 'forms the skin on the back')",
+     "note": "Strictly the dermis (OpenStax: 'the dermis of the dorsal skin'); fine at this grade."
+    },
+    {
+     "claim": "Context: gene clock about every half hour in zebrafish, 90 minutes in chick; a snake makes as many as 500",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Somitogenesis ('30 minutes in zebrafish, 90 minutes in chicks'; snakes 'more than 300, up to about 500')",
+     "note": ""
+    }
+   ]
+  },
+  "995b302566": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: a monarch caterpillar has no wings; in the chrysalis much of its body breaks down into a kind of soup; a four-winged butterfly climbs out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Holometabolism (pupa: 'extensive histolysis' of larval muscles, midgut and fat body) ; https://en.wikipedia.org/wiki/Imaginal_disc ('During the pupal stage, many larval structures are broken down') ; https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/ (the soup)",
+     "note": "'Much of' keeps it true; the soup is a popular image, fine as worded."
+    },
+    {
+     "claim": "Key: the wings grew from small groups of cells (imaginal discs) it carried all along",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imaginal_disc (discs 'originate as small clusters of 10-50 undifferentiated ectodermal cells during embryogenesis') ; https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/ (the caterpillar 'grows an imaginal disc for each of the adult body parts' in the egg) ; https://grokipedia.com/page/Holometabolism ('histogenesis proceeds through the proliferation and differentiation of pre-existing imaginal discs')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: new cells made from the soup; caterpillar muscles reshaped; the false legs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Holometabolism (larval muscles are broken down; the adult comes from pre-existing discs)",
+     "note": "The soup is fuel for the discs, not the source of the cells; the choice is the misconception the item targets."
+    },
+    {
+     "claim": "Context: the discs 'lie quiet in the caterpillar while it eats'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Holometabolism (discs 'proliferate during the larval stages') ; https://grokipedia.com/page/Imaginal_disc (proliferate 'extensively during the second and third larval instars'; butterfly wing discs 'notably large and early-forming') ; https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/ (dormant in some species, taking shape before the chrysalis in others)",
+     "note": "Overstated: discs grow while the larva feeds (in flies hugely, in butterflies the wing discs are large and early). Fix: 'and grow inside the caterpillar while it eats'."
+    },
+    {
+     "claim": "Context: 'In the pupa they ... multiply fast: a fruit fly's wing disc grows from about 50 cells to more than 50,000'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Imaginal_disc (the wing disc grows 'from approximately 50 cells in early larvae to over 40,000 by pupariation'; 20,000-50,000 cells 'by the end of the third instar')",
+     "note": "Wrong stage: that growth happens in the LARVA, before the pupa forms (Scientific American's 'by the end of metamorphosis' is the popular version). In the pupa the discs turn inside out and finish the adult parts. Fix: 'In the pupa they feed on the broken-down body to build the adult. A fruit fly's wing disc grows from about 50 cells to tens of thousands while the larva feeds.' Or drop the fruit-fly number."
+    }
+   ]
+  },
+  "572c54ff07": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: a silkworm normally has five larval stages, molting between them, then spins and pupates",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1002486 ('Silkworms typically have five larval instars')",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a pair of tiny glands just behind the brain (corpora allata)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juvenile_hormone ('a pair of endocrine glands behind the brain called the corpora allata')",
+     "note": ""
+    },
+    {
+     "claim": "Key: removed at the start of the fourth stage, most became small pupae a stage early",
+     "result": "ok",
+     "source": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1002486 (Daimon et al. 2012, citing Fukuda 1944: larvae 'allatectomized (CAX) at the beginning of the fourth instar', pupation after 'a prolonged fourth instar', 'most of which successfully developed into small but normal pupae') ; https://en.wikipedia.org/wiki/Corpus_allatum (allatectomy 'can cause an immature larva to pupate at its next molt')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: giant caterpillars (the implant result); went on molting and never pupated; pupated on time after a fifth stage",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Corpus_allatum ; https://en.wikipedia.org/wiki/Juvenile_hormone",
+     "note": ""
+    },
+    {
+     "claim": "Context: juvenile hormone keeps a caterpillar a caterpillar at each molt; ecdysone sets off every molt; a pupa only when JH runs low",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ecdysone ('master regulator of molting'; JH's 'presence during an ecdysone pulse directs status-quo larval molts') ; https://en.wikipedia.org/wiki/Juvenile_hormone ('With lower amounts of JH, ecdysone promotes pupation')",
+     "note": ""
+    },
+    {
+     "claim": "Context: extra glands in a last-stage caterpillar give an extra stage and a giant size",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juvenile_hormone (implants into last larval instars give an extra juvenile instar) ; https://en.wikipedia.org/wiki/Corpus_allatum ('an equivalent to gigantism')",
+     "note": ""
+    }
+   ]
+  },
+  "47afdbe5a7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: an axolotl keeps its gills, tail fin and water life when grown and breeding",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Axolotl ; https://en.wikipedia.org/wiki/Metamorphosis (the axolotl displays pedomorphosis and 'never develop[s] into terrestrial adults')",
+     "note": "Stem background only; T3 how-animals-breathe keys the gills."
+    },
+    {
+     "claim": "Stem: Vilem Laufberger, a doctor in Prague, made an axolotl lose its gills, grow eyelids and become a land salamander",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Axolotl ('a terrestrial adult salamander'; induced metamorphosis brings 'resorption of gills and fins' and 'the development of eyelids') ; https://cs.wikipedia.org/wiki/Vil%C3%A9m_Laufberger (physician, Prague medical faculty, Babak's laboratory, the axolotl result in 1913)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he gave the axolotl 'injections' of the hormone",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Axolotl ('used thyroid hormone injections') ; https://grokipedia.com/page/Axolotl (early experiments used 'thyroid gland feeding or iodine supplementation') ; https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13395908/fullTextXML (Mussies 2026: 'administration of thyroid hormones', method not given) ; https://en.wikipedia.org/wiki/Thyroid_hormones (thyroxine first isolated by Kendall in 1915)",
+     "note": "Only Wikipedia says injections; his work dates to 1913, before thyroxine was isolated, so he can only have given thyroid gland material (fed or as an extract), and the method could not be confirmed. Fix: 'gave an axolotl doses of one hormone' (drop 'injections'). Key unaffected."
+    },
+    {
+     "claim": "Key: thyroid hormone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Axolotl ; https://grokipedia.com/page/Axolotl (exogenous T4 or T3 overrides the block; induced metamorphosis 'entails gill atrophy, tail fin reduction, eyelid formation, lung development')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: growth hormone, juvenile hormone (insects), testosterone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Metamorphosis (amphibian metamorphosis 'regulated by thyroxin'; juvenile hormone is the insect hormone of the corpora allata)",
+     "note": ""
+    },
+    {
+     "claim": "Context: thyroid hormone drives a tadpole's change into a frog",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Metamorphosis ('regulated by thyroxin concentration in the blood, which stimulates metamorphosis')",
+     "note": ""
+    },
+    {
+     "claim": "Context: the axolotl can respond, but its pituitary sends too little of the signal (TSH) that sets the thyroid working",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Axolotl (the pituitary secretes little thyroid-stimulating hormone; exogenous T4/T3 overrides the block) ; https://en.wikipedia.org/wiki/Axolotl",
+     "note": "Grokipedia adds altered deiodinase activity and recessive genes; the simplification is still true."
+    },
+    {
+     "claim": "Context: given the hormone it looks much like a tiger salamander, its close relative",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Axolotl ('similar in appearance to the adult plateau tiger salamander'; closest relative the eastern tiger salamander)",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch's allowance was used up; every source was read with WebFetch on direct URLs (Grokipedia, Wikipedia, the Embryo Project, OpenStax, PLoS Genetics, Europe PMC). One error: the monarch item's context puts the fruit fly wing disc's growth (about 50 to tens of thousands of cells) in the pupa, but it happens in the feeding larva. Two uncertain: the sea urchin context says all nerves come from the outer layer (some throat neurons grow from the endoderm pocket: Wei, Angerer and Angerer 2011); Laufberger's 'injections' (1913, before thyroxine was isolated; only Wikipedia gives the method). Both fixes are one-word or one-phrase edits; no key changes."
+}

@@ -1,0 +1,86 @@
+{
+ "unit": "body-systems-across-phyla",
+ "questions": {
+  "045b8a5097": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a planarian's undigested scraps leave back out the way the food went in (one opening, a blind three-branched gut)", "result": "ok", "source": "https://grokipedia.com/page/Planarian", "note": "Grokipedia: 'Undigested remnants are expelled through the pharynx'; Wikipedia: 'uptake food and egest waste through the same orifice'."},
+    {"claim": "Stem: the mouth/pharynx is in the middle of the underside and is pushed out to suck in prey; small worms (nematodes) are prey; the gut branches through the body; planarians live in ponds", "result": "ok", "source": "https://en.wikipedia.org/wiki/Planarian", "note": "Wikipedia: 'The mouth is located in the middle of the underside of the body'; Grokipedia: eversible pharynx, prey includes 'protozoans, nematodes', freshwater ponds and streams, gut in three lobes."},
+    {"claim": "Wrong choices: an opening at the tail, pores along its sides, an opening near its head", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans", "note": "No anus; the excretory pores carry water and wastes from the flame-cell tubules, not food scraps; the mouth is mid-body, not at the head."},
+    {"claim": "Context: hydras and jellyfish also have a one-opening gut; from the roundworms on most animals have a one-way gut, mouth to anus, worked in stages", "result": "ok", "source": "https://grokipedia.com/page/Gastrovascular_cavity", "note": "Gastrovascular cavity in Cnidaria, Ctenophora and flatworms; complete gut with regions in most bilaterians. Nematodes: 'a complete tubular tract from mouth to anus' (https://grokipedia.com/page/Nematode)."},
+    {"claim": "Context: the planarian's pores let out water and wastes, not food", "result": "ok", "source": "https://grokipedia.com/page/Flame_cell", "note": ""}
+   ]
+  },
+  "c7131d6505": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: a garden snail has an open circulation (blood into open spaces round the organs)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mollusca", "note": "'Most molluscs' circulatory systems are mainly open, except for cephalopods'."},
+    {"claim": "Key: the squid has a closed circulation", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cephalopod", "note": "'Cephalopods are the only molluscs with a closed circulatory system.' Grokipedia Cephalopod: 'closed circulatory system, unique among mollusks'."},
+    {"claim": "Wrong choices: the oyster (bivalve), the slug and the limpet (gastropods) have open circulation", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system", "note": "OpenStax: arthropods 'and most mollusks, have an open circulatory system'; only cephalopods are closed."},
+    {"claim": "Context: 'Squid, octopuses and cuttlefish are the only molluscs whose blood stays inside vessels'", "result": "error", "source": "https://en.wikipedia.org/wiki/Cephalopod", "note": "The sources' 'only' claim is about the cephalopods as a whole, which includes the nautilus; listing three groups as 'the only molluscs' leaves it out. Fix: 'Squid, octopuses, cuttlefish and their kin, the cephalopods, are the only molluscs whose blood stays inside vessels...'"},
+    {"claim": "Context: closed systems hold blood at higher pressure and suit active hunters; open systems cost less energy to run", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system", "note": "OpenStax: an open system 'does not use as much energy as a closed system to operate or to maintain'; Grokipedia Cephalopod: 'elevated blood pressures in active species like squids'."}
+   ]
+  },
+  "ccfa190a79": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: an insect's heart is a tube along its back that pumps blood forward toward the head; the blood washes back loosely round the organs", "result": "ok", "source": "https://grokipedia.com/page/Hemolymph", "note": "The dorsal tubular heart 'propels hemolymph anteriorly through an aorta-like vessel'; OpenStax pictures a bee as its open-system example."},
+    {"claim": "Key: insect blood plays almost no part in carrying oxygen", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange", "note": "'Insect respiration is independent of its circulatory system'; 'the blood does not play a direct role in oxygen transport'. Grokipedia Hemolymph: no respiratory pigment, 'a minimal role in oxygen transport'."},
+    {"claim": "Wrong choices: sugar, salts and wastes are carried by the blood", "result": "ok", "source": "https://grokipedia.com/page/Hemolymph", "note": "Trehalose as the main circulating sugar; Na, K, Ca, Mg, Cl; uric acid carried to the Malpighian tubules."},
+    {"claim": "Context: tracheae run from the side openings to every part of the body; blood mostly water; also carries hormones", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange", "note": "Spiracles along thorax and abdomen; tubes carry oxygen 'to the entire body'. Grokipedia Hemolymph: about 90% water; ecdysone carried in it."},
+    {"claim": "Context: the air tubes are 'the most direct way any active animal has' of getting oxygen", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange", "note": "OpenStax: 'the most direct and efficient respiratory system in active animals'."}
+   ]
+  },
+  "f1529bbeaa": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: Alexander Kaiser's team X-rayed living darkling beetles of four kinds, 2 mg flour beetle to one nearly 700 times heavier, measuring the air tube into the hind leg through the coxal opening", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/", "note": "Kaiser, Klok, Socha, Lee, Quinlan, Harrison, PNAS 2007; 'Live beetles' imaged by synchrotron X-ray; T. castaneum 2.0 mg to Eleodes obscura 1,350 mg (675x); metathoracic (hind) leg trachea at the coxa. All four are Tenebrionidae (https://en.wikipedia.org/wiki/Red_flour_beetle, https://en.wikipedia.org/wiki/Eleodes)."},
+    {"claim": "Stem: a mammal's lungs fill about the same share of its body at any size", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/", "note": "'Organ masses and volumes, such as the heart and lung, tend to exhibit isometry in adult vertebrates.'"},
+    {"claim": "Key: the tube's share of the opening grew larger in bigger beetles", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/", "note": "Leg trachea 'occupied only 2% of the leg orifice, whereas 18% was occupied in the largest species'; trachea area scales mass^1.02, orifice mass^0.77, so the share rises with size."},
+    {"claim": "Wrong choices: stayed the same, grew smaller, largest in the middle-sized beetles", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/", "note": "A single positive scaling trend; the paper reports no peak at middle sizes."},
+    {"claim": "Context: 2% and 18%; room kept for nerves, tendons and blood; no living beetle longer than about 16 cm; titan beetle about 17 cm; air tubes 'may' limit size", "result": "ok", "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/", "note": "At least 10% of the orifice reserved for 'nerves, tendons, and hemolymph'; 'no living beetle should be >16 cm'; Titanus giganteus about 17 cm; hedged as 'may ultimately limit'."},
+    {"claim": "Context: the titan beetle is 'the biggest beetle there is'", "result": "error", "source": "https://en.wikipedia.org/wiki/Titan_beetle", "note": "Wikipedia: 'one of the largest known beetles'; Grokipedia (https://grokipedia.com/page/Titan_beetle): 'among the longest insects', with Goliath beetles comparable in mass. Only the paper says 'the largest living beetle'. Fix: 'the 17 centimetres of the titan beetle, one of the biggest beetles alive'."}
+   ]
+  },
+  "a54f799b85": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: a moon jellyfish's beats start at the sense organs round its rim (eight); with one left, waves still spread round the whole bell", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/46607/pg46607.txt", "note": "Romanes, Jelly-Fish, Star-Fish, and Sea-Urchins (1885), on Aurelia aurita: with seven of the eight ganglia cut out, 'the remaining one then continues to supply its rhythmical discharges'. Grokipedia Aurelia aurita: eight rhopalia, pacemaker regions associated with them."},
+    {"claim": "Stem: Romanes made deep radial cuts, each overlapping those on either side, and reasoned they would sever the nerve fibres between them", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/46607/pg46607.txt", "note": "'every radial cut deeply overlaps those on either side of it'; 'two or three overlapping cuts, by completely severing all the nerve-fibres lying between them' ought to block the wave."},
+    {"claim": "Key: the waves zigzagged on round every section", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/46607/pg46607.txt", "note": "'continued to zigzag round and round the entire series of sections'."},
+    {"claim": "Wrong choices: stopped at the first cut; passed two or three cuts then faded; bell lay still", "result": "ok", "source": "https://www.gutenberg.org/cache/epub/46607/pg46607.txt", "note": "All contradicted by the result above."},
+    {"claim": "Context: he concluded the conducting work could be done by almost any part of the tissue; a nerve net has no brain and no fixed route", "result": "ok", "source": "https://grokipedia.com/page/Nerve_net", "note": "Romanes: the function 'admits of being performed vicariously to almost any extent by all parts of the same tissue-mass'. Grokipedia: a nerve net 'lacks a central brain'; Aurelia's net is diffuse with no centralized brain (https://grokipedia.com/page/Aurelia_aurita)."}
+   ]
+  },
+  "722642cbbc": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: an octopus has about 500 million nerve cells", "result": "ok", "source": "https://grokipedia.com/page/Octopus", "note": "'approximately 500 million neurons'; Wikipedia 'over 500 million'."},
+    {"claim": "Stem: 'about as many as a dog has'", "result": "error", "source": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons", "note": "Wikipedia's Octopus page repeats this, but the measured count for a dog's brain is about 2.25 billion neurons (Wikipedia's neuron list), four to five times the octopus's. The octopus's 500 million matches only a dog's cerebral cortex (the list gives about 627 million for a golden retriever). Grokipedia makes no dog comparison. Fix: cut the dog ('An octopus has about 500 million nerve cells.'), or say 'about as many as a dog has in the outer layer of its brain'."},
+    {"claim": "Stem and key: Sumbre's team severed the arm's link to the brain, stimulated it mechanically or electrically, and it extended as in a normal reach", "result": "ok", "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11546877&rettype=abstract&retmode=text", "note": "Sumbre, Gutfreund, Fiorito, Flash, Hochner, Science 293:1845-8 (2001): extensions 'evoked mechanically or electrically' in arms whose 'connection with the brain has been severed', with kinematic features 'almost identical to normal behavior'."},
+    {"claim": "Wrong choices: hung limp, twitched in no order, stiffened along its whole length", "result": "ok", "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11546877&rettype=abstract&retmode=text", "note": "The arm made a normal reaching extension, not any of these."},
+    {"claim": "Context: the motor plan for reaching is built into the arm's own nerves; about two-thirds of the neurons are in the arms; a severed arm can still move and respond to touch", "result": "ok", "source": "https://en.wikipedia.org/wiki/Octopus", "note": "Abstract: a basic motor program embedded in the arm's neural circuitry. Wikipedia: 'Two-thirds of the neurons are in the nerve cords of its arms'; 'If an octopus arm becomes severed it can still move and respond to stimuli.'"}
+   ]
+  },
+  "67b8be08a7": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Stem: fine tubes branch through the body, each beginning at a flame cell named for its flickering tuft of cilia, emptying through pores", "result": "ok", "source": "https://grokipedia.com/page/Flame_cell", "note": "Flame cells 'cap the blind-ending branches of the excretory network'; named for the flickering ciliary bundle; waste leaves by nephridiopores. Wikipedia Planarian: tubes with flame cells and excretory pores."},
+    {"claim": "Key: in a freshwater planarian the flame cells pump out the water that seeps in", "result": "ok", "source": "https://grokipedia.com/page/Flame_cell", "note": "'facilitating the removal of excess water that enters the body osmotically from the hypotonic environment'; the primary function is osmoregulation."},
+    {"claim": "Wrong choices: pump its blood, push its food along its gut, carry oxygen deep into its body", "result": "ok", "source": "https://en.wikipedia.org/wiki/Planarian", "note": "'Planarians lack a circulatory system, and absorb oxygen through their body wall'; the gut is moved by the pharynx and gut, not flame cells."},
+    {"claim": "Context: the extra water goes out with salts and wastes; a planarian has no blood; oxygen and food reach cells by short trips (diffusion) from skin and gut", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans", "note": "OpenStax: the system handles 'regulation of dissolved salts and the excretion of nitrogenous wastes'; 'neither a circulatory nor a respiratory system'; exchange by diffusion."}
+   ]
+  },
+  "a2b5c897bd": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: a grasshopper's Malpighian tubules float in its blood and draw wastes out of it; there are many", "result": "ok", "source": "https://grokipedia.com/page/Malpighian_tubule_system", "note": "They 'float freely in the hemolymph'; the desert locust (Schistocerca gregaria) has about 250."},
+    {"claim": "Key: the tubules empty into the gut, the waste leaving with the droppings", "result": "ok", "source": "https://grokipedia.com/page/Malpighian_tubule_system", "note": "They 'arise at the junction between the midgut and hindgut'; urates leave with the faeces. OpenStax 41.3: 'The urine passes through the intestine, and into the rectum'."},
+    {"claim": "Wrong choices: a bladder and urine, pores along its sides, its air tubes", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/41-3-excretion-systems", "note": "Insects have no bladder; the side openings are spiracles for air; wastes do not go into the tracheae."},
+    {"claim": "Context: they open where the midgut meets the hindgut; mostly uric acid; the hindgut takes water back; the waste leaves as a thick, dry paste, saving water", "result": "ok", "source": "https://openstax.org/books/biology-2e/pages/41-3-excretion-systems", "note": "OpenStax: uric acid 'is excreted as a thick paste or powder'; Grokipedia: the rectum recovers ions and water, uric acid the main nitrogenous waste."},
+    {"claim": "Context: 'An earthworm ... has a pair of waste tubes in each segment, each opening through a pore in its skin'", "result": "error", "source": "https://en.wikipedia.org/wiki/Earthworm", "note": "OpenStax says 'each segment', but Wikipedia: 'a pair of nephridia in every segment, except for the first three and the last ones'. The simplification is not quite true. Fix: 'has a pair of waste tubes in almost every segment, each opening through a pore in its side'."}
+   ]
+  }
+ },
+ "unit_notes": "WebSearch was unavailable (the turn's search allowance was spent); every check was made with WebFetch on the named pages. All four errors are in a stem's or context's side claim; every key and every wrong choice holds. The Sumbre abstract was read through NCBI E-utilities (PubMed and Europe PMC would not serve it). The nautilus's own circulation (fully closed or partly open) could not be sourced, so the c7131d6505 fix keeps to 'the cephalopods' rather than naming the nautilus. Lane issues the judge raised (ccfa190a79 against T3 hearts-and-blood) are not fact errors and are not scored here."
+}

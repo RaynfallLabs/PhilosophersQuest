@@ -141,3 +141,23 @@ F27. Eastern coyotes carry wolf and dog genes: about 64 percent coyote on averag
 - The forest elephant is a small form of the savanna elephant, recently split. False: an old split, two species (F24).
 - A "coywolf" is half wolf, or eastern coyotes are pure coyotes. Both false (F27).
 - Pizzly bears come from many separate pairings across the Arctic. False for the eight studied: one polar bear mother (F15).
+
+## Added in the revision (2026-12-12)
+F28. Kekaimalu was not the first wholphin known, but the first known to survive: "The first recorded wholphin was a male calf born in Tokyo SeaWorld in 1981"; "The first wholphin in the United States and the first to survive was Kekaimalu".
+  - https://en.wikipedia.org/wiki/Wholphin
+
+F29. Driscoll et al. 2009, re-read: the museum samples were "Bone fragments or pieces of tissue, about 0.4 cm2" (skins are not mentioned). Seventeen of the 20 Caspian tigers carried the main haplotype, which differs by a single nucleotide from the one haplotype of living Amur (Siberian) tigers; the other three each carried one further difference of their own.
+  - https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004125
+
+F30. Gilbert White, Letter XIX to Thomas Pennant (Selborne, 17 August 1768): "I have specimens of the three sorts now lying before me; and can discern that there are three gradations of sizes, and that the least has black legs, and the other two flesh-coloured ones. The yellowest bird is considerably the largest, and has its quill-feathers and secondary feathers tipped with white", which the other two have not. Letter XVI (18 April 1768), of the two he knew first: "the one has a joyous, easy, laughing note; the other a harsh loud chirp"; "The legs of the larger of these two are flesh-coloured; of the less, black." The smallest, black-legged bird is the chiffchaff. Today the chiffchaff is described with "off-white underparts becoming yellowish on the flanks", "dark legs" and a "short primary projection" (short wingtips); the willow warbler has "a longer primary projection, a sleeker, brighter appearance and generally pale legs" ("paler pinkish-yellow legs (dark brown to blackish in chiffchaff)").
+  - https://www.gutenberg.org/cache/epub/1408/pg1408.txt (Letters XVI and XIX, read in the revision)
+  - https://en.wikipedia.org/wiki/Common_chiffchaff (plumage, legs, short primary projection; White "one of the first people to separate the similar-looking common chiffchaff, willow warbler and wood warbler by their songs")
+  - https://en.wikipedia.org/wiki/Willow_warbler ("longer primary projection (wingtip)"; "paler pinkish-yellow legs (dark brown to blackish in chiffchaff)"; "off-white to yellowish below")
+
+F31. Rohland et al. 2010, re-read for the split's age: "forest-savanna divergence occurred at least 1.9 Mya"; "we conservatively estimate T_FS = 1.9-7.1 Mya and T_AM = 1.9-6.7 Mya" (T_AM: Asian elephant and mammoth); their prior for the mastodon-elephantid split was 24-30 Mya. Wikipedia: "genetically diverged at least 1.9 million years ago"; Grokipedia: about 2 to 7 million years ago (F24). So the split is about 2 to 7 million years old; 10,000-20,000, 100,000-300,000 and 20-30 million years are all outside the estimate.
+  - https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000564
+  - https://en.wikipedia.org/wiki/African_forest_elephant
+  - https://grokipedia.com/page/African_forest_elephant
+
+F32. Guinness World Records lists Hercules, 418.2 kg, at Myrtle Beach Safari, as the largest living cat, with the record dated 2013 (from the fact-check); he was born in 2002, so the context dates the record.
+  - https://www.guinnessworldrecords.com/world-records/largest-living-cat

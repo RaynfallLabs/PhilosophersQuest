@@ -1,0 +1,118 @@
+{
+ "unit": "body-systems-across-phyla",
+ "questions": {
+  "045b8a5097": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context's last sentence ('The pores along a planarian's body let out water and wastes') gives away the job keyed in 67b8be08a7. Its choice 'Out through pores along its sides' also recurs word for word in a2b5c897bd.",
+     "fix": "End the context: 'The pores along a planarian's sides belong to another system, and no food leaves by them.' In a2b5c897bd, reword the pores choice (see there)."
+    }
+   ]
+  },
+  "c7131d6505": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Squid, octopuses and cuttlefish are the only molluscs whose blood stays inside vessels' leaves out the nautilus, also a cephalopod; the source's claim is about cephalopods.",
+     "fix": "'The cephalopods, squid, octopuses, cuttlefish and their kin, are the only molluscs whose blood stays inside vessels...'"
+    }
+   ]
+  },
+  "ccfa190a79": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This re-asks a T3 fact. T3 hearts-and-blood keys an insect's blood washing loosely round its organs, and this stem restates that key as its setup. T3's context teaches this question's key almost word for word: 'It carries food and wastes but almost no oxygen, which reaches the muscles through air tubes instead'. T3 how-animals-breathe adds air tubes running 'right to its muscles'. Nothing here goes a grade deeper.",
+     "fix": "Replace it with a gas-exchange or circulation fact T3 does not teach. Suggested (F1, F23, plus one source for the canals): 'A moon jellyfish has no heart, no blood and no blood vessels, yet the cells at the rim of its bell, far from its stomach, are fed. How does food reach them?' Key 'Through canals that branch out from its gut'; wrong: 'In a clear blood pumped by the bell's beats', 'Through its tentacles, which pass food inward', 'By soaking in from the seawater through its skin'. The context explains that one cavity serves as both gut and blood system."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'past the big muscles that beat the wings' sets up the expectation the key breaks. With sugar, salts and wastes all ordinary cargo, oxygen is the only answer worth asking about.",
+     "fix": "Moot under the replacement above."
+    }
+   ]
+  },
+  "f1529bbeaa": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The opening contrast ('A mammal's lungs fill about the same share of its body whatever its size') signals that the beetles differ, which weakens 'It stayed about the same at every size'.",
+     "fix": "Optional: move the mammal comparison into the context ('in striking contrast to mammals, whose lungs...') and open on the beetles."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'the titan beetle, the biggest beetle there is' overstates it: the Hercules beetle is longer with its horn and Goliath beetles are heavier. The paper says only 'the largest living beetle'.",
+     "fix": "'the 17 centimetres of the titan beetle, among the longest beetles alive'."
+    }
+   ]
+  },
+  "a54f799b85": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'which, he reasoned, would sever every nerve fibre lying between them' flags an expectation that is about to fail. The key is also the only choice of four in which the waves get past the cuts (the other three are versions of 'blocked'), so a test-wise player picks it without knowing how a nerve net works.",
+     "fix": "State the cuts plainly, with no 'he reasoned': '...made deep cuts in such a bell, each overlapping the cuts on either side, so that no strip of the bell ran unbroken from one section to the next.' Give the key a live rival on its own side by replacing 'They stopped, and the whole bell lay still' with 'They leapt across the gaps through the seawater'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'with only one of the eight left' does not say who removed the others, and 'George Romanes then' points back to a man not yet named.",
+     "fix": "Open: 'George Romanes cut away all but one of the eight small sense organs round a moon jellyfish's rim, and waves of contraction still spread from that one round the whole bell. He then made deep cuts...'"
+    }
+   ]
+  },
+  "722642cbbc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The opening comparison with a dog's nerve cells is a side fact. Where the octopus's nerve cells lie, which ties it to the arm, sits only in the context, rightly, since in the stem it would give the answer away.",
+     "fix": "Optional: 'An octopus has about 500 million nerve cells, as many as a dog.' Or cut the dog and open on the experiment."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'stimulated the arm, mechanically or with electricity' is stiff for a 9th grader.",
+     "fix": "'then touched the arm or gave it a weak electric current'."
+    }
+   ]
+  },
+  "67b8be08a7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'the tubes empty through tiny pores in its skin' says the tubes carry something out of the body, and the key is the only choice that sends anything out. 'Pump its blood round its body' and 'Push its food along its gut' cannot work through tubes that open on the skin, so the answer follows from the stem's own words.",
+     "fix": "Move the pores to the context, and balance outward and inward jobs: 'Fine tubes branch all through a planarian's body. Each begins at a flame cell, named for the tuft of hair-like cilia inside it that flickers like a candle flame. What job do the flame cells do for a planarian in a freshwater pond?' Choices: 'Pump out the water that seeps in' (key), 'Draw in water to keep its body firm', 'Carry oxygen in to its inner cells', 'Pump its blood round its body'."
+    }
+   ]
+  },
+  "a2b5c897bd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Into its air tubes, to be breathed out' is the weakest choice. 'Out through pores along its sides' repeats a choice of 045b8a5097 word for word.",
+     "fix": "'Out through its skin, as a kind of sweat' for the air-tube choice; 'Out through tiny holes along its body' for the pores choice."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Good spread across the scope: digestion (planarian sac), circulation (open against closed, by phylum), gas exchange (insect blood, the beetle tubes), nerves (Romanes's net, the octopus arm) and wastes (flame cells, Malpighian tubules), with three strong how-we-know stories. The lead's checks pass. The Romanes question keys how the nerve net carries a signal round cuts, not 'no brain'. The beetle question and its context stay off coal-swamp oxygen and Meganeura. Open against closed circulation is keyed here, so T5 larger-invertebrate-phyla must not key cephalopods' closed blood (already in lead_notes). The human kidney (science T3), desert rodents' urine (science T4), octopus gill hearts and copper blood, the earthworm's five heart pairs and suckers that taste are all left out. The one real overlap is ccfa190a79 (T3 hearts-and-blood's context teaches its key). Two planarian questions (1, 7) are fine on different systems; if the reviser adds a flatworm-diffusion question, use another animal. Flame cells are keyed by job only, leaving their place as a flatworm mark to T5 simpler-invertebrate-phyla."
+}

@@ -1,0 +1,71 @@
+{
+ "unit": "body-systems-across-phyla",
+ "questions": {
+  "045b8a5097": {
+   "verdict": "pass",
+   "why": "The context no longer gives away the flame-cell job; it now says only that the skin pores belong to another system. Key holds (leftovers leave through the pharynx, the same way the food went in).",
+   "sources": [
+    "https://grokipedia.com/page/Planarian",
+    "https://en.wikipedia.org/wiki/Planarian"
+   ]
+  },
+  "c7131d6505": {
+   "verdict": "pass",
+   "why": "Old error fixed: the context now names the cephalopods as a whole, as the sources do ('the only molluscs with a closed circulatory system'). Key and wrong choices hold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cephalopod",
+    "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system"
+   ]
+  },
+  "78858edf25": {
+   "verdict": "pass",
+   "why": "Old error fixed: the titan beetle is now 'one of the biggest beetles alive'. The mammal comparison has moved to the context, so 'It stayed about the same' is live. Key holds (2% of the leg opening in the smallest species, 18% in the largest; four darkling species, 2.0 to 1,350 mg; under 16 cm predicted, the titan about 17 cm; Kaiser et al. 2007).",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/"
+   ]
+  },
+  "d6236468e1": {
+   "verdict": "pass",
+   "why": "Tell fixed: the expectation has moved to the context, and 'leapt across the gaps' gives the key a rival on its own side. Romanes now opens the stem and does the cutting. Checked against Romanes's text: Aurelia aurita; one marginal body left still drives the bell; with cuts that deeply overlap their neighbours, the waves 'zigzag round and round the entire series of sections'; a Sarsia with its margin cut off is paralysed while the margin keeps beating.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/46607/pg46607.txt",
+    "https://grokipedia.com/page/Nerve_net"
+   ]
+  },
+  "c07abbc08f": {
+   "verdict": "pass",
+   "why": "Old error fixed: the false dog comparison is gone. Key holds: arms whose link to the brain was severed made a normal reaching extension when stimulated 'mechanically or electrically' (Sumbre et al. 2001). About 500 million neurons, two-thirds of them in the arms.",
+   "sources": [
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11546877&rettype=abstract&retmode=text",
+    "https://en.wikipedia.org/wiki/Octopus"
+   ]
+  },
+  "09c9e9e513": {
+   "verdict": "pass",
+   "why": "High tell fixed: the pores are now in the context. Every choice is a job that branching tubes could plausibly do (food, oxygen, blood), so the stem no longer points at the only outward job. Key holds (flame cells mainly regulate water against osmotic inflow); a planarian has no blood and takes in oxygen through its body wall.",
+   "sources": [
+    "https://grokipedia.com/page/Flame_cell",
+    "https://en.wikipedia.org/wiki/Planarian",
+    "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans"
+   ]
+  },
+  "a2b5c897bd": {
+   "verdict": "pass",
+   "why": "Old error fixed: the earthworm now has nephridia in 'almost every segment'. The weak air-tube choice and the duplicated pores wording are replaced, and both new choices are clearly wrong. Key holds (the tubules open where the midgut meets the hindgut, and the urates leave with the faeces).",
+   "sources": [
+    "https://grokipedia.com/page/Malpighian_tubule_system",
+    "https://openstax.org/books/biology-2e/pages/41-3-excretion-systems",
+    "https://en.wikipedia.org/wiki/Earthworm"
+   ]
+  },
+  "070abcf3c2": {
+   "verdict": "pass",
+   "why": "New question, sourced. The radial canals run from the stomach to a ring canal at the margin and carry nutrients; the gastrovascular system serves as both gut and circulation; cilia move the fluid; oxygen diffuses through the epidermis. Wrong choices are truly wrong: the canals carry no nerve signals; the gametes come from the four gonads and leave by the oral arms or the mouth, not the rim; there is no air-filled structure. No lane clash: T3 keys no cnidarian canal, and simpler-invertebrate-phyla keys stinging cells and body forms.",
+   "sources": [
+    "https://grokipedia.com/page/Aurelia_aurita",
+    "https://en.wikipedia.org/wiki/Jellyfish",
+    "https://grokipedia.com/page/Gastrovascular_cavity"
+   ]
+  }
+ }
+}

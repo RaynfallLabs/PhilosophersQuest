@@ -1,0 +1,46 @@
+{
+ "unit": "bodies-built-for-water",
+ "questions": {
+  "d42baa7c50": {
+   "verdict": "pass",
+   "why": "Lane issue fixed: every choice is now about carrying the signal, so knowing the T2 fact (sharks sense electricity) no longer picks the key. Key holds (a gel with one of the highest proton conductivities of any biological material); seawater, an insulating fatty jelly and nerve fibres are all wrong (the nerve fibres lie in the sensory bulb). The seawater comparison and 'dark' are gone from the context and stem.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ampullae_of_Lorenzini",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4928922/fullTextXML"
+   ]
+  },
+  "41a1898c3b": {
+   "verdict": "pass",
+   "why": "Tell fixed: the gland is named in the stem and the key is how it works, which 'sealed' cannot give away. Key holds (the gas gland gives off lactic acid, and the hemoglobin loses its oxygen); warming, squeezing and splitting water are all wrong. Goldfish (physostome) and sea bass (physoclist, duct lost) hold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swim_bladder",
+    "https://grokipedia.com/page/Swim_bladder"
+   ]
+  },
+  "aceeea2a39": {
+   "verdict": "pass",
+   "why": "Context now 'can take more than 80 percent', matching the source's 'can extract over 80%'. Key holds (blood always meets water with more oxygen).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fish_gill",
+    "https://grokipedia.com/page/Countercurrent_exchange"
+   ]
+  },
+  "9ed4895762": {
+   "verdict": "pass",
+   "why": "Context now says 'windpipe and airways', as the source does. Key holds (alveolar collapse by 25 to 50 m; Falke et al. 1985). The judge's low note on the saturation choice is not a real fault, since blood under pressure can hold more nitrogen.",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/article/MED/4023700?resultType=core&format=json",
+    "https://en.wikipedia.org/wiki/Diving_physiology_of_marine_mammals"
+   ]
+  },
+  "c4f2852444": {
+   "verdict": "pass",
+   "why": "Lane issue fixed: the question no longer copies T4's marine iguana question (no 'where does the salt leave' frame, no tears or nostril choices). It keys the brine's strength. Key holds (a 5% saline solution against seawater's 3.5%). Reaching 'saltier than the sea' takes the osmosis reasoning the question teaches, which fits T5. The context's human-kidney comparison is sourced.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albatross",
+    "https://en.wikipedia.org/wiki/Seawater",
+    "https://en.wikipedia.org/wiki/Salt_gland"
+   ]
+  }
+ }
+}

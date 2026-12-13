@@ -1,0 +1,109 @@
+{
+ "unit": "back-from-the-edge",
+ "questions": {
+  "afef73982f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'every one had been caught and taken into captivity' is wrong: some of the 27 had hatched in zoos from wild-taken eggs (Sisquoc, San Diego Zoo, 1983) and were never caught (factcheck.json; lead's note).",
+     "fix": "Open: 'Only 27 California condors were left by 1987, and all of them were in captivity.' Key and choices unchanged."
+    }
+   ]
+  },
+  "1cc03f27f3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Every black-footed ferret alive today descends from just seven animals' is false since Elizabeth Ann (2020), Noreen and Antonia (2023) and Antonia's kits (2024), and the stem contradicts itself in its next sentence (factcheck.json; lead's note).",
+     "fix": "'Until 2020, every black-footed ferret descended from just seven animals, the only ones among 18 caught in Wyoming in the 1980s whose families lasted, so the species carried little genetic variety. A female named Elizabeth Ann, born in 2020, carries genetic variety that the descendants of those seven lack. Where did her genes come from?'"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "Choice 'A cross with its cousin, the steppe polecat': 'its' reads oddly after a stem about a female named Elizabeth Ann.",
+     "fix": "'A cross with the steppe polecat, a close cousin'."
+    }
+   ]
+  },
+  "11daa6ca42": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only male-heavy choice: the other three are female-heavy or equal, and the 4:1 / 1:4 mirror pair points at it too, so a test-wise player picks the odd one out without knowing the fact.",
+     "fix": "Replace 'About two females to every male' with 'About two males to every female', so two choices lean male and two do not."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The context never says why the poachers left a herd of males, which is the memorable part (they took animals alive to sell, females above all, by most accounts).",
+     "fix": "Add one clause to the context on what the poachers took and why, only if the reviser can source it; otherwise leave the context as it is."
+    }
+   ]
+  },
+  "76d969e9de": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fa040f7189": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'kept on islands cleared of predators' is wrong for 1995: kiore (Polynesian rats) were still on Codfish Island until 1999 and on Little Barrier, which was given up in 1998 partly because rats remained (factcheck.json; lead's note).",
+     "fix": "'Only 51 kākāpō were left by 1995, each bird fitted with a radio and moved to offshore islands.' Key and choices unchanged."
+    }
+   ]
+  },
+  "4fc375b257": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem gives hand-rearing first and in detail, then demotes age and kinship with 'and also looked at', which flags hand-rearing as the finding; with two of the four choices on hand-rearing (father, mother), a test-wise player narrows to a coin toss and skips the real temptation, inbreeding.",
+     "fix": "List the factors evenly: 'A team studied 217 kākāpō clutches laid between 1990 and 2019. For each it noted the parents' ages, how closely related the pair was, and whether each parent had been hand-reared by keepers or raised by kākāpō. Which of these made a clutch less likely to be fertile?' Choices unchanged."
+    }
+   ]
+  },
+  "53e1050a80": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'A survey team found 24 of them' (them = Lord Howe Island stick insects) already declares the Ball's Pyramid insects to be the lost species. That rules out 'a separate species' and 'a close cousin', leaving the key and the weak hybrid choice.",
+     "fix": "'Black rats from a ship that ran aground in 1918 wiped the Lord Howe Island stick insect off its island. In 2001 a survey team found 24 large stick insects under a single shrub on Ball's Pyramid, a sea stack offshore, but they look noticeably different from the old museum specimens collected on Lord Howe. What did a comparison of their DNA show?'"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'They are a close cousin that outlived the lost one' pairs a plural subject with a singular complement.",
+     "fix": "'They are a close cousin species that outlived it'."
+    }
+   ]
+  },
+  "3c2c708d38": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9e92e3d989": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'How close had they come to their size before whaling?' presupposes they were still below it, so 'About twice that size' is dead and only three choices are live.",
+     "fix": "Replace 'About twice that size' with 'About a quarter of it'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope is well covered: condor, ferret, oryx, crane, kākāpō (two), stick insect (two), humpback; the alligator stays in the card, as the scope allows. Three fact-check errors (condor, ferret, kākāpō islands) are one-phrase stem fixes with keys unchanged. Lanes hold: no condor lead (T4), no ferret-prairie-dog partnership, no kākāpō flightlessness or scent, no Endangered Species Act, 'shoot, shovel and shut up' or red-cockaded woodpecker (economics), no humpback tails or songs, no elephant-seal bottleneck. Watch: the oryx and the fed kākāpō both key a male-heavy result (four males to a female; far more sons). They are different facts, but the reviser should keep their wording apart. The crane question keys cross-fostering failing through imprinting on foster parents, so T5 kinds-of-learning must not key the Grays Lake cross-fostering (its scope keys the ultralight flock). Strands: all nine are tagged worlds per the plan, though the stick-insect DNA, the kākāpō fertility study and the humpback count are how-we-know questions that could fairly be past."
+}

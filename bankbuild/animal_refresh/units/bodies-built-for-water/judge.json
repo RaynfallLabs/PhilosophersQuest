@@ -1,0 +1,112 @@
+{
+ "unit": "bodies-built-for-water",
+ "questions": {
+  "84448bad7c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The four choices differ only by which sense they serve (water movement, smell, sound, electricity). A player who knows the T2 senses-beyond-ours key (a shark picks up the weak electricity of a hidden ray), whose context already says it does so 'through tiny jelly-filled pores on its head', picks the only electrical choice. The organ's name is given in the stem, not tested, so the question re-asks the T2 fact and the 9th-grade step (what fills the canal and why) goes untested.",
+     "fix": "Keep the stem and make every choice about carrying the signal, so only someone who knows the canal's contents gets it: 'A jelly that carries electricity well' (key), 'Seawater let in through the pore', 'A fatty jelly that blocks electricity', 'Nerve fibres that carry the current inward'. The context then says why the wall must hardly conduct."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'The clear jelly carries electricity about as well as seawater' is wrong by current measurement: Josberger et al. 2016 found about a twentieth of seawater's conductivity (factcheck.json; lead's note). The key is unaffected.",
+     "fix": "'The clear jelly carries electricity well, while the canal wall hardly carries it at all, so a faint voltage at the pore reaches the sensing cells...'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'freckled with dark pores': no text source gives the pores' colour (photos only).",
+     "fix": "'freckled with pores'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "If the current choices stay, 'A mucus that traps scents' half-matches the key, since sources call the ampullae 'mucus-filled pores'.",
+     "fix": "Moot under the fix above; otherwise 'A watery fluid that traps scents'."
+    }
+   ]
+  },
+  "eadbef6796": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "604c7d46ca": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Three choices open 'They were...' and the fourth 'The warmer water...': a small break in parallel form.",
+     "fix": "'They were sinking in warmer, thinner water near Hawaii'."
+    }
+   ]
+  },
+  "464d2fc091": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A sea bass loses that tube' and 'its sealed bladder' rule out 'Its gut, from the gases its food gives off'. The key is then the only choice that reaches a sealed bladder through its own wall, so a reasoner gets it from the word 'sealed' with no knowledge of the gas gland.",
+     "fix": "Name the gland in the stem and key how it works (F13): '...it adds more gas to keep from sinking, through a gas gland in the bladder wall that draws the gas out of its blood. How does the gland make the blood give up its gas?' Key 'It adds acid, so the blood lets go of its oxygen'; wrong: 'It warms the blood until gas bubbles out', 'It squeezes the blood, forcing the gas out', 'It splits water into oxygen and hydrogen'."
+    }
+   ]
+  },
+  "aceeea2a39": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Gills built this way take more than 80 percent' states a capacity as a constant; real uptake varies with activity (factcheck.json, optional).",
+     "fix": "'Gills built this way can take more than 80 percent...'."
+    }
+   ]
+  },
+  "9ed4895762": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The blood could take up no more nitrogen' is weakened by 'then the level fell slowly': full blood would hold steady, not fall, so a careful reader can set it aside.",
+     "fix": "Replace it with 'The cold deep water kept nitrogen from dissolving' (wrong: cold water dissolves more gas, not less)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'pushing the last air into its windpipe' simplifies the source, which says the airways (factcheck.json, optional).",
+     "fix": "'into its windpipe and airways'."
+    }
+   ]
+  },
+  "8ae686097d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0d5a4e2984": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Near copy of T4 island-animals' marine iguana question: the same frame ('far more salt than its body can keep'), the same answer idea (salt glands by the nostrils), and the same tempting wrong choice (glands by the eyes, as in sea turtles), which T4's context already teaches. A player who met T4 answers by analogy, and nothing here is a grade deeper.",
+     "fix": "Key why drinking seawater pays (F22, F23): 'A wandering albatross roams the open Southern Ocean, far from any fresh water, and drinks seawater, about 3.5 percent salt, though its kidneys cannot shed that much salt. Two glands above its eyes drip a brine out through the tubes on its bill. How salty is that brine?' Key 'About 5 percent, saltier than the sea'; wrong: 'About 3.5 percent, as salty as the sea', 'About 2 percent, less salty than the sea', 'Under 1 percent, as salty as its blood'. The context says each sip then leaves it some fresh water."
+    }
+   ]
+  },
+  "fed0784341": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "485a884c43": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strong unit: every scope item has a question (ampullae, lateral line, oily liver, swim bladder, gill counterflow, seal lungs, seal spleen, salt gland, electric organ, four-eyed fish), and seven of the ten are experiment or measurement stories at the right depth. The white-shark liver question keys how the oil was used up, not 'the liver' (T3 top-predators), as the lead asked. Blubber, Kalmijn, Lissmann, eel shocks, the slowing heart, dive records, myoglobin by name and the tuna's heat net all stay out. Lanes are clean: the science bank keys none of these organs. Two questions each on the white shark (1, 3) and the Weddell seal (6, 7) are on different facts, which is fine; the sperm whale and tiger shark appear nowhere, which the scope allows. The two medium overlaps are with T2's shark-electricity context and T4's iguana salt glands: each fix goes a grade deeper rather than dropping the organ. T5 chordates-and-vertebrates keys 'no swim bladder' as a shark mark, so the liver question's swim-bladder distractor and context mention of it are fine as they are."
+}

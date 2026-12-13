@@ -1,0 +1,121 @@
+{
+ "unit": "whales-and-horses-from-fossils",
+ "questions": {
+  "84ada40384": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "88da1e46e0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Sits next to T4 look-alikes-and-surprise-relatives, which keys the hippo as whales' closest living kin (jumping genes). This keys different evidence (the fossil ankle) for a different claim (whales came from early even-toed hoofed mammals), so it is not a repeat; the context's list 'pigs, deer, camels, cattle and hippos' is fine as long as no answer becomes 'the hippo'.",
+     "fix": "None needed; keep the key on the even-toed hoofed mammals, never on the hippo."
+    }
+   ]
+  },
+  "5f792c296a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Each cheek tooth had two roots' overstates: Owen saw two-rooted MOLARS; in basilosaurids only the molars and the second to fourth premolars are double-rooted, and the first premolar has one root. The context also states 'Two-rooted cheek teeth are unknown in fishes and reptiles' as a present-day universal, where the source gives it as Owen's 1839 reasoning.",
+     "fix": "Key 'Its back teeth had two roots each'. Context: 'Owen knew two-rooted back teeth only from mammals, never from a fish or a reptile, so the king lizard was a mammal, in fact an early whale ...'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key and 'Each cheek tooth had just one root' are a mirrored pair, and 'just' belittles the wrong one; the other two choices (all teeth one cone shape, teeth fused to the jaw) are reptile features that the stem's 'declared it a mammal' tells an informed kid to discard. A test-wise kid is left with the odd, specific 'two roots'.",
+     "fix": "Make every wrong choice a mammal-sounding feature Basilosaurus did NOT have, so 'declared it a mammal' rules none out: 'Its back teeth had two roots each' / 'Its back teeth had flat tops for grinding' / 'Its front teeth were long chisels, like a beaver's' / 'It had a pair of tusks in its upper jaw' (the reviser sources each as false: its cheek teeth were triangular and serrated)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T4 fakes-and-doubted-animals keys Hydrarchos as several ancient whales, and its context says Wyman saw the teeth were a mammal's. This question keys a different fact (Owen's two-rooted back teeth, 1839), so it does not re-ask it.",
+     "fix": "Keep the key on the roots; never key 'the teeth showed it was a mammal' or Hydrarchos."
+    }
+   ]
+  },
+  "b5d0914047": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bb798ccbec": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context 'the first direct proof of what it ate' is false as read for Basilosaurus: stomach contents of B. cetoides (fish, sharks) were reported earlier (Swift and Barnes 1996); Voss's paper claims the first direct evidence of diet in Basilosaurus ISIS.",
+     "fix": "Context: '... and the bite marks on the skulls match its teeth: the first direct proof that Basilosaurus isis ate other whales, along with big fish.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Several skulls of young Dorudon there, an animal that grew to about 5 metres, carry deep bite marks' is awkward (the appositive hangs off 'there'); the stem runs to 376 characters.",
+     "fix": "'Several skulls of young Dorudon, an animal that grew to about 5 metres, carry deep bite marks.' The first sentence can lose 'and fossil skeletons lie thick in its rocks'."
+    }
+   ]
+  },
+  "0aff4153cb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The opener (Marsh named it in 1876) has nothing to do with the toes asked; harmless background, but it is the one stapled clause in the stem.",
+     "fix": "Optional: open 'Eohippus, the dawn horse, lived about 50 million years ago ...' and drop the naming."
+    }
+   ]
+  },
+  "579451c5ea": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Sharp, pointed tips for tearing, like a dog's' is close to dead: the stem has just said the animal was GRAZING and that grit grinds a grazer's teeth, and 'like a dog's' marks it as a meat-eater's tooth. Only three choices are live.",
+     "fix": "Replace it with another live answer to wear, e.g. 'A thick cap of enamel on short crowns' (false: the crowns grew tall), so all four are real solutions a kid might propose."
+    }
+   ]
+  },
+  "6caf572f01": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Absolutes: two wrong choices say 'All of the kinds ...', while the key says 'Some kinds ... others'; the stem's 'several kinds of horses' already hints at variety. A test-wise kid drops both 'All' choices and is left with two.",
+     "fix": "Make all four choices parallel pairs: 'Three-toed and one-toed kinds, side by side' (key) / 'Four-toed and three-toed kinds, side by side' / 'Four-toed and one-toed kinds, side by side' / 'Two-toed and one-toed kinds, side by side' (no horse ever walked on two toes: the step-by-step misconception)."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "'Michael Voorhies found the site in 1971' is a who-and-when clause the question does not use.",
+     "fix": "Optional: drop it, or fold it in as the observer ('Michael Voorhies's team dug out the animals ...')."
+    }
+   ]
+  },
+  "1ef7df5808": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem builds 'living fossil ... looks almost exactly like' and then asks what the tree showed, which signals a twist; the key is the only choice that overturns the 'same shape' idea, and the wrong 'Kinds from every age shared the same body shape' is an absolute against a hedged key. 'Fewer kinds lived in the past than live today' is weak with only four species alive.",
+     "fix": "Ask about the freshwater kinds directly, with four parallel noun phrases: '... James Lamsdell built a family tree of horseshoe crabs, living and fossil, and marked where each kind lived. What did it show about the kinds that moved from the sea into fresh water?' Choices: 'New body shapes, in lines that later died out' (key) / 'The same body shape as the sea kinds' / 'The shape of today's four kinds, which came from them' / 'The oldest body shape of all, from the first horseshoe crabs'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Kinds that moved into fresh water took new shapes' reads as all of them; Lamsdell found at least five moves into fresh water, and two of them grew whole groups with new shapes.",
+     "fix": "The re-worded key above, with the context's 'two of those lines' kept."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope covered: Ambulocetus (otter-like swimming), Rodhocetus (ankle), Basilosaurus three times on three different facts (Owen's teeth, the 1990 legs, eating Dorudon), Eohippus's toes, Merychippus's high crowns, Ashfall's mixed horses (the bush), and the horseshoe crab's 'living fossil' story. Strands past 8 / bodies 1, as planned. No question keys a science fact (Pakicetus's ear bones, whales' hip bones, homologous limbs), the hippo (look-alikes), the splint bones (leftover-parts), the horseshoe crab's kin or copper blood, horses dying out in the Americas (history T3) or the Valley of the Whales as a place. The Owen two-rooted-teeth question does not re-ask fakes-and-doubted-animals (which keys Hydrarchos as whale bones; Wyman's 'mammal's teeth' is only its context), provided the key stays on the roots. Recurring pattern: mirrored pairs (Q3 two/one root, Q6 four-front/three-front, Q2 even/odd-toed); Q6's and Q2's are the honest mix-up, Q3's is a tell. Equus and Mesohippus appear only in contexts, which suits the scope."
+}
