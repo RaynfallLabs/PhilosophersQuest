@@ -74,3 +74,11 @@ M5. An ice age kills the animals of the coldest seas first (in the end-Ordovicia
 M6. The Great Dying cut trilobites down at their height (they were already a remnant, F19).
 M7. Life bounces back at once (recovery took millions of years, F20), or life stays small for millions of years (mammals grew fast, F26).
 M8. The new rulers appeared only after the extinction (sharks and ray-finned fish were already present, just scarce, F10).
+
+## Added in the revision (2026-12-12)
+
+F27. Ray-finned fish make up about 96% of living fish species (Grokipedia: "These fishes constitute approximately 96% of all extant fish species and half of all vertebrate species"); the Animal Diversity Web gives teleosts alone as 96 percent of living fish. The fact-checker's arithmetic (about 1,200-1,300 sharks, rays and chimaeras and about 130 jawless fish among 35,000-37,000 fish species) agrees; Wikipedia's "nearly 99%" does not add up. Sources: https://grokipedia.com/page/Actinopterygii ; https://animaldiversity.org/accounts/Actinopterygii/
+
+F28. Sallan and Coates place the recovery after the Hangenberg event in the Mississippian (early Carboniferous): the Tournaisian, the first stage of the Carboniferous, was "the recovery interval following the Hangenberg extinction", and Devonian levels of faunal disparity were "only regained in the Serpukhovian". The paper gives no single span in years for the radiation of sharks and ray-finned fish. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420
+
+F29. An adult domestic cat averages about 4 to 5 kg ("averages around 4.1 to 5.4 kg across most populations"): far below the nearly 50 kg of Eoconodon (F26), and below the 6-kg raccoon-sized mammals of the first 100,000 years. Source: https://grokipedia.com/page/Cat

@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "f89597e8e8": {
@@ -8,20 +8,18 @@
    "info": [],
    "flag": []
   },
-  "7ac291ef77": {
+  "98b221edbc": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 400 > 360"
+    "length_budget: length_budget: stem 419 > 360"
    ],
    "flag": []
   },
-  "2785411270": {
+  "2f78772f8e": {
    "fail": [],
    "warn": [],
-   "info": [
-    "length_budget: length_budget: stem 372 > 360"
-   ],
+   "info": [],
    "flag": []
   },
   "ca71b4d67c": {
@@ -34,7 +32,9 @@
   },
   "6374b17d8d": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.48 > 1.30"
+   ],
    "info": [
     "length_budget: length_budget: stem 376 > 360"
    ],

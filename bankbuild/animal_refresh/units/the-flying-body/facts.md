@@ -86,3 +86,13 @@ M6. An insect's wing is a remodelled leg, or holds muscles of its own as a bird'
 M7. Every wingbeat needs its own nerve signal (F27).
 M8. Flightless birds that look alike are each other's nearest kin; the kiwi's must be its neighbour, the moa, or the big ostrich (F29-F30).
 M9. All feathers are for flying; filoplumes are just undersized down (F1-F3).
+
+## Added in the revision (2026-12-12)
+
+F33. A bird's preen oil comes from the uropygial (preen) gland, "located dorsally at the base of the pygostyle, the terminal fused vertebrae of the tail" (on the rump at the base of the tail); the bird spreads the oil through its feathers by preening with its beak. Filoplumes do not spread it. Source: https://grokipedia.com/page/Uropygial_gland
+
+F34. Asynchronous flight muscle (flies, bees, beetles) "contracts more than once per nerve impulse", which "allows the frequency of wing beats to exceed the rate at which the nervous system can send impulses" (Wikipedia). The nerve signals do not stop once flight begins: Shefa Gordon and Michael Dickinson (PNAS 103:4311-4315, 2006) found that the motor neurons of these muscles fire "at a rate much slower than contraction frequency" during flight, with the role of "maintaining myoplasmic [Ca2+] above the critical threshold", and that calcium levels rise "in proportion to muscle firing rate, both during spontaneous flight and when muscle spikes are elicited electrically". In Drosophila the motor neuron fires at about 5 per second (Biophysical Journal 2011, via search). Sources: https://en.wikipedia.org/wiki/Insect_flight ; https://authors.library.caltech.edu/records/557qz-vp598 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3207158
+
+F35. Tinamous are "Endemic to the Neotropics, they range from Mexico through Central America to southern South America"; they "retain the ability to fly, though weakly". Source: https://grokipedia.com/page/Tinamou
+
+F36. Air in a bird's lungs on both breaths (correcting the draft's context): on the breath in, fresh air passes into the rear air sacs while the front air sacs fill with air that has just passed through the lungs, flowing through the parabronchi from the dorsobronchi to the ventrobronchi; on the breath out, "the contracting posterior air sacs can therefore only empty into the dorsobronchi", and that fresh air passes through the parabronchi in the same direction. W. L. Bretz is the first author of the 1971 duck-lung paper (Bretz and Schmidt-Nielsen). Source: https://en.wikipedia.org/wiki/Bird_anatomy (respiratory system); the fact-check's rewrite in factcheck.json

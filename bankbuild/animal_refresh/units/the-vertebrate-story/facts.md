@@ -82,3 +82,13 @@ M7. Every egg membrane does the same job, or the chick's waste leaks out of the 
 M8. Dimetrodon was a dinosaur; mammals evolved from reptiles like lizards (F22, F23: the synapsids split from the diapsids early).
 M9. Mammals were always active by day, or appeared only after the dinosaurs (F24-F26).
 M10. "Bird-hipped" means birds' ancestors (F27, F28).
+
+## Added in the revision (2026-12-12)
+
+F30. Wikipedia (Gnathostomata): "the oldest unambiguous evidence of jawed vertebrates are Qianodus and Fanjingshania", from the early Silurian of Guizhou, China, about 439 million years ago; "potentially older Ordovician records are known" (Late Ordovician scales tentatively given to acanthodians). So Qianodus is one of the oldest sure jawed fish, beside Fanjingshania, and some 80 million years younger than Haikouichthys. Source: https://en.wikipedia.org/wiki/Gnathostomata
+
+F31. Fish have a lateral line, a sense of "local water movements, vibrations, and pressure gradients"; its sense organs (neuromasts) lie in "shallow epidermal pits" on the skin or in fluid-filled canals, which on the head branch "into a network of canals". Used only for a wrong choice (pits sensing movement in the water); the 2026 team read Haikouichthys's median spots as eyes, not as any such organ (F3, F4). Source: https://grokipedia.com/page/Lateral_line
+
+F32. Cartilaginous fishes have scleral cartilage: in "sharks and rays" it "exists as a cartilaginous capsule that may be strengthened by calcified plates called tesserae", which keeps the eyeball's shape. Used only for a wrong choice in the skate-jaw question (the cups that stiffen its eyes); Gillis's team matched the jaw cartilages to the gill-arch cartilages, not to these (F7). Source: https://en.wikipedia.org/wiki/Scleral_cartilage
+
+F33. Amniotes are the living reptiles (birds among them), the mammals and their extinct relatives; amphibians, like fish, are "anamniotes", outside the group. "Amniota divides into two sister clades", the Synapsida, which led to the mammals, and the Sauropsida, the reptiles and birds, splitting about 320 million years ago. So a frog (the American bullfrog, an amphibian) sits outside the amniotes, farther from Dimetrodon than any mammal or reptile. Source: https://grokipedia.com/page/Amniote
