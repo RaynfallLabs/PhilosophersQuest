@@ -199,7 +199,253 @@
      "note": "Wikipedia: the greylag will also retrieve 'a golf ball, door knob, or even a model egg too large to have possibly been laid by the goose itself'."
     }
    ]
+  },
+  "35800aa0aa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A herring gull chick begs by pecking the red spot near the tip of the parent's yellow bill, and is fed only after pecking",
+     "result": "ok",
+     "source": "https://www.audubon.org/articles/birds/why-do-gulls-have-red-spot-their-bills",
+     "note": "Audubon: chicks 'were fed by their parents only after they pecked at the adults' bills'; the spot is 'near the tip of their otherwise yellow bills'."
+    },
+    {
+     "claim": "Niko Tinbergen and A. C. Perdeck (Behaviour 3, 1950) tested newly hatched chicks with models, among them a lifelike head and a thin red rod with three white bands near the tip",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Supernormal_stimulus",
+     "note": "Wikipedia: 'a red knitting needle with three white bands painted around it'; the Cardiff gull thesis describes a long, thin red rod with three terminal white stripes, after Tinbergen and Perdeck (1950)."
+    },
+    {
+     "claim": "Key: the chicks pecked the rod more than the lifelike head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Supernormal_stimulus",
+     "note": "The rod 'elicited a stronger response than an accurate three-dimensional model of the parent's head (white) and bill (yellow with a red spot)'."
+    },
+    {
+     "claim": "Wrong: about as much as the head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Supernormal_stimulus"
+    },
+    {
+     "claim": "Wrong: far less than the head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Supernormal_stimulus"
+    },
+    {
+     "claim": "Wrong: shied away without pecking",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Supernormal_stimulus"
+    },
+    {
+     "claim": "Context: a cue bolder than nature (supernormal stimulus) sets off an inborn act more strongly than the real thing; a head model with no red spot drew few pecks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nikolaas_Tinbergen",
+     "note": "Grokipedia: chicks pecked more at long, thin bills with a large red spot than at 'shorter or spotless versions'. 'Few' is a fair simplification of 'fewer'. Ten Cate et al. 2009 found Tinbergen's original colour data favoured a black patch over red (red led when models were shown equally often); this question keys only the rod, so it stands."
+    }
+   ]
+  },
+  "df5bc296e2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: a harvester ant that dies inside the nest 'may lie there for days before her sisters do anything with her body'",
+     "result": "error",
+     "source": "https://groups.csail.mit.edu/mac/projects/psyche/65/65-108.html",
+     "note": "Wilson, Durlach and Roth (Psyche 65: 108-114, 1958): queens and larger major workers dying in laboratory nests 'remained in the nest for three days, during which they were frequently licked and moved about by the workers', then went to the refuse piles. So the sisters DO handle the body; they only delay carrying it out. Fix: 'may lie in the nest for days before her sisters carry her out' (or 'for days, licked and moved about, before her sisters carry her out')."
+    },
+    {
+     "claim": "E. O. Wilson's team (Wilson, Durlach and Roth 1958, Pogonomyrmex badius) daubed living workers with an extract of dead workers",
+     "result": "ok",
+     "source": "https://groups.csail.mit.edu/mac/projects/psyche/65/65-108.html",
+     "note": "An acetone extract of P. badius worker corpses; the strongest effect came 'on three occasions when the objects chosen for experiment were live workers'."
+    },
+    {
+     "claim": "Key: nestmates carried them, alive, out to the refuse pile",
+     "result": "ok",
+     "source": "https://groups.csail.mit.edu/mac/projects/psyche/65/65-108.html",
+     "note": "'they would allow themselves to be carried to the refuse pile only to rise again and return to the nest'."
+    },
+    {
+     "claim": "Wrong: groomed the smell off and let them stay",
+     "result": "ok",
+     "source": "https://groups.csail.mit.edu/mac/projects/psyche/65/65-108.html",
+     "note": "The cycle of carrying out repeated for one to two hours."
+    },
+    {
+     "claim": "Wrong: attacked them as strangers",
+     "result": "ok",
+     "source": "https://groups.csail.mit.edu/mac/projects/psyche/65/65-108.html"
+    },
+    {
+     "claim": "Wrong: took no notice",
+     "result": "ok",
+     "source": "https://groups.csail.mit.edu/mac/projects/psyche/65/65-108.html"
+    },
+    {
+     "claim": "Context: carried out over and over for an hour or two; oleic acid, a fatty acid that builds up in dead ants, set off the same response on paper squares; a smell, not stillness, marks an ant as dead",
+     "result": "ok",
+     "source": "https://groups.csail.mit.edu/mac/projects/psyche/65/65-108.html",
+     "note": "'The cycle was observed to occur repeatedly during periods of one to two hours'; oleic acid on paper squares consistently elicited the corpse response; 'one of the principal chemical releasers is evidently the fatty acid'. (Gordon 1983 later found the response depends on the colony's work at the time; not needed at this level.)"
+    }
+   ]
+  },
+  "38bb3cc8ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Adolf Butenandt's team worked nearly twenty years to purify the female's sex attractant",
+     "result": "ok",
+     "source": "https://edu.rsc.org/feature/a-challenging-synthesis/2020169.article",
+     "note": "RSC: 'nearly 20 years'."
+    },
+    {
+     "claim": "Made in glands at the tip (end) of the female's abdomen",
+     "result": "ok",
+     "source": "https://www.chm.bris.ac.uk/motm/bombykol/bombykolc.htm",
+     "note": "'glands at the end of the (female) abdomen'."
+    },
+    {
+     "claim": "Final batch: half a million females, a few milligrams",
+     "result": "ok",
+     "source": "https://edu.rsc.org/feature/a-challenging-synthesis/2020169.article",
+     "note": "About 500,000 female moths ordered from Japan, yielding 6.4 mg of pure bombykol (Bristol and RSC)."
+    },
+    {
+     "claim": "1959: the first pheromone identified",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombykol",
+     "note": "Bombykol 'was the first pheromone to be characterized chemically', Butenandt 1959 (Z. Naturforsch. 14: 283)."
+    },
+    {
+     "claim": "Key: the silk moth (Bombyx mori)",
+     "result": "ok",
+     "source": "https://www.chm.bris.ac.uk/motm/bombykol/bombykolc.htm"
+    },
+    {
+     "claim": "Wrong: the honeybee",
+     "result": "ok",
+     "source": "https://repository.rothamsted.ac.uk/id/eprint/20660",
+     "note": "The queen substance (9-oxodecenoic acid, from the queen's mandibular glands in the head) was isolated and synthesized later (Butler, Callow and Johnston, published 1962)."
+    },
+    {
+     "claim": "Wrong: the housefly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombykol",
+     "note": "The housefly's sex pheromone (muscalure) came much later (1970s); not the 1959 first."
+    },
+    {
+     "claim": "Wrong: the fire ant",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bombykol",
+     "note": "Not the first pheromone identified."
+    },
+    {
+     "claim": "Context: chosen because silk farms supplied moths in huge numbers; the last half million came from Japan; named bombykol after Bombyx mori; opened the study of pheromones",
+     "result": "ok",
+     "source": "https://edu.rsc.org/feature/a-challenging-synthesis/2020169.article",
+     "note": "RSC: silkworms supplied 'the large European silk industry'; after the trade declined the team had to 'order half a million female moths from Japan'. Wikipedia: named after the moth's Latin name."
+    }
+   ]
+  },
+  "d621e0a029": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Jean-Henri Fabre kept a female oak eggar (his 'Banded Monk', 'the Oak Eggar') in his study under a wire-gauze cover on a pan of sand; males came in at the open window",
+     "result": "ok",
+     "source": "https://ibiblio.org/eldritch/jhf/c12.html",
+     "note": "Chapter 'The Banded Monk' (The Life of the Caterpillar): 'in the middle of my study'; one window 'kept open day and night'."
+    },
+    {
+     "claim": "One afternoon he set her under a glass bell jar on a table facing the window; the cover and sand stood in a dim corner across the room",
+     "result": "ok",
+     "source": "https://ibiblio.org/eldritch/jhf/c12.html",
+     "note": "Bell-jar 'on a table opposite the open window'; the pan put 'on the floor at the other end of the room, in a corner which is only dimly lighted', about seven yards from the window."
+    },
+    {
+     "claim": "Key: the males went to the cover she had left behind",
+     "result": "ok",
+     "source": "https://ibiblio.org/eldritch/jhf/c12.html",
+     "note": "'They alight on the trellised top and explore it at length'."
+    },
+    {
+     "claim": "Wrong: to the glass jar, to circle round her",
+     "result": "ok",
+     "source": "https://ibiblio.org/eldritch/jhf/c12.html",
+     "note": "They 'pass by with utter indifference' the jar."
+    },
+    {
+     "claim": "Wrong: back out of the window at once",
+     "result": "ok",
+     "source": "https://ibiblio.org/eldritch/jhf/c12.html",
+     "note": "They stayed on the cage until sunset."
+    },
+    {
+     "claim": "Wrong: all round the room, settling nowhere",
+     "result": "ok",
+     "source": "https://ibiblio.org/eldritch/jhf/c12.html"
+    },
+    {
+     "claim": "Context quote 'with utter indifference' and conclusion that smell, not sight, guides the moths from far off",
+     "result": "ok",
+     "source": "https://ibiblio.org/eldritch/jhf/c12.html",
+     "note": "Documented in the Teixeira de Mattos translation: 'It is smell therefore that guides the Moths, that gives them information at a distance.'"
+    }
+   ]
+  },
+  "18513eadea": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Bohemian waxwings nest in northern forests from Scandinavia across Russia",
+     "result": "ok",
+     "source": "https://www.discoverwildlife.com/animal-facts/birds/bohemian-waxwing-guide",
+     "note": "'the boreal forest belt that stretches from Scandinavia, through Russia and across parts of North America'."
+    },
+    {
+     "claim": "Some winters only a few dozen reach Britain, others thousands",
+     "result": "ok",
+     "source": "https://www.discoverwildlife.com/animal-facts/birds/bohemian-waxwing-guide",
+     "note": "BBC Wildlife: 'a few dozen individuals to as many as 12,000'. (The RSPB says 'only a few hundred' in lean years; the stem's 'a few dozen' follows the first source and survives either way.)"
+    },
+    {
+     "claim": "Key: how the rowan berry crop fares up north",
+     "result": "ok",
+     "source": "https://bto.org/about-birds/species-focus/waxwing",
+     "note": "BTO: irruptions occur when Fennoscandian rowan crops fail; Grokipedia: often triggered by fruit-crop failures. The neutral 'fares' also survives Dale 2023, which ties winter numbers to the northern rowan crop, though not simply to its failure."
+    },
+    {
+     "claim": "Wrong: how bitterly cold the winter turns up north",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bohemian_waxwing",
+     "note": "No source names cold as the driver."
+    },
+    {
+     "claim": "Wrong: how early in autumn the days grow short",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bohemian_waxwing",
+     "note": "Day length is the same every year, so it cannot explain the swings."
+    },
+    {
+     "claim": "Wrong: how deep the snow lies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bohemian_waxwing",
+     "note": "Not named as a driver."
+    },
+    {
+     "claim": "Context: 'When the northern crop fails, above all after a good breeding year, they pour south and west in an irruption, and in a year of plenty few come at all'",
+     "result": "error",
+     "source": "https://link.springer.com/article/10.1007/s10336-023-02083-7",
+     "note": "Told as settled, but the newest study disputes it: Svein Dale (Journal of Ornithology 164: 887-899, 2023; up to 41 years of counts from six countries) found most irruptions came after autumns with ABUNDANT rowanberries in the north, 'contrary to the common view' that food shortage triggers them, and only mixed evidence for high breeding density (late irruptions may follow a big crop that runs out late in winter). Fix: 'Most bird books say they pour south when the northern crop fails, above all after a good breeding year; a 2023 study of 41 years of counts found the link more tangled, with many irruptions after a big crop that ran out.' Or drop 'in a year of plenty few come at all'."
+    },
+    {
+     "claim": "Context: waxwings live almost entirely on berries in winter, rowan above all; facultative vs obligate migration",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bohemian_waxwing",
+     "note": "OpenStax 45.7 names obligate and facultative migration; an irruption is facultative."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "Two errors, both fixable in place. (1) df5bc296e2: Wilson's paper says corpses lying in the nest were 'frequently licked and moved about', so 'before her sisters do anything with her body' is false; say 'before her sisters carry her out'. (2) 18513eadea: the context tells the berry-failure account of waxwing irruptions as settled ('in a year of plenty few come at all'), but Dale 2023 (41 years of data) found most irruptions after abundant northern rowan crops; attribute the common view and note the 2023 finding. The key itself stands. Two uncertain wordings: 030eeced04 'nearly all of them kept on the move' (Gunn's abstract: 'very active'); c782c3fbc9 'circle a lamp for hours' (no source gives hours of circling; many moths settle under lights). Background, not keyed: ten Cate et al. 2009 re-ran Tinbergen's gull-chick colour tests (black beat red in his original data); 35800aa0aa keys only the rod, so it stands."
 }
