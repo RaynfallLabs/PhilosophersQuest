@@ -1,0 +1,24 @@
+{"unit": "why-animals-live-in-groups",
+ "questions": {
+  "6f54f722b2": {"verdict": "ok", "checks": [
+   {"claim": "King's team (Current Biology 22: R561-R562, 2012) fitted 46 sheep and a sheepdog (an Australian Kelpie) with GPS and tracked them second by second", "result": "ok", "source": "https://www.scientificamerican.com/article/lambs-on-the-lam-selfish-herd/"},
+   {"claim": "Key: each sheep pushed in toward the centre of the flock while the flock as a whole moved away from the dog ('continuously folding in on itself', King)", "result": "ok", "source": "https://www.sciencedaily.com/releases/2012/07/120723134627.htm"},
+   {"claim": "Wrong choices (edging out to the side, keeping usual distance, spreading out for room) are the opposite of the tracked attraction to the centre", "result": "ok", "source": "https://www.discovermagazine.com/geometry-proves-sheep-are-selfish-jerks-4642"},
+   {"claim": "Context: Hamilton's selfish herd, 1971 ('Geometry for the selfish herd', J. Theor. Biol.); each animal puts others between itself and the predator; grouping without any good-of-the-group teamwork", "result": "ok", "source": "https://en.wikipedia.org/wiki/Selfish_herd_theory", "note": "Scientific American misdates Hamilton's paper to 1973; the journal paper is 1971, as the context says."},
+   {"claim": "Context: the dog does not mean to eat the sheep, but the response was consistent enough for the authors to treat it as a reliable predator-prey model", "result": "ok", "source": "https://www.scientificamerican.com/article/lambs-on-the-lam-selfish-herd/"}
+  ]},
+  "8c7037ed6c": {"verdict": "ok", "checks": [
+   {"claim": "Foster and Treherne (Nature 293: 466-467, 1981) watched fish attack groups of the ocean skater Halobates robustus, a sea-surface insect, off the Galapagos, in groups from one to over a hundred", "result": "ok", "source": "https://journals.biologists.com/jeb/article/220/24/4551/18773/Safety-in-numbers"},
+   {"claim": "Key: the number of attacks on a group hardly changed with group size (Foster: 'the attack rate by the fish was similar for groups of different sizes')", "result": "ok", "source": "https://journals.biologists.com/jeb/article/220/24/4551/18773/Safety-in-numbers"},
+   {"claim": "Wrong choices: rose as fast as the group, rose more slowly, fell; the observed per-individual decline was not significantly different from pure dilution (constant attacks per group), so none of these holds", "result": "ok", "source": "https://journals.biologists.com/jeb/article/220/24/4551/18773/Safety-in-numbers"},
+   {"claim": "Context: fish come from below, unseen ('the fish is not visible to its prey as it approaches from under the water'), so better detection cannot explain the result; the paper claims the first measure of dilution apart from other benefits", "result": "ok", "source": "https://journals.biologists.com/jeb/article/220/24/4551/18773/Safety-in-numbers"}
+  ]},
+  "e685386dc9": {"verdict": "ok", "checks": [
+   {"claim": "Bertram (Animal Behaviour 28: 278-286, 1980) watched wild ostriches in the Lake Jipe region of Tsavo West National Park, Kenya, alone or in groups of up to four, measuring vigilance as time with the head up", "result": "ok", "source": "https://ostrichrdi.blogfa.com/post/69", "note": "Only an unofficial reproduction of the paper gives the site; the journal abstract is paywalled. Citation confirmed in reference lists (e.g. https://link.springer.com/doi/10.1007/BF00171099)."},
+   {"claim": "Key: 'Individual vigilance declined as group size increased, mainly through a decrease in the frequency with which the head was raised'", "result": "ok", "source": "https://ostrichrdi.blogfa.com/post/69"},
+   {"claim": "Wrong choices: more vigilance in bigger groups, the same in any group, and a single sentinel for all are not what Bertram found (no lookout described; every bird scanned)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Vigilance_(behavioural_ecology)"},
+   {"claim": "Context: head-raising unpredictable to a predator; grouping gives only a slight reduction in the group's vulnerability but a considerable decrease in each bird's", "result": "ok", "source": "https://ostrichrdi.blogfa.com/post/69"},
+   {"claim": "Context: many birds, mammals and fish look up less in bigger groups (Lima 1995), though not every kind does (2021 mammal meta-analysis: 43% of effect sizes compatible with no effect)", "result": "ok", "source": "https://blumsteinlab.eeb.ucla.edu/wp-content/uploads/sites/104/2021/07/Beauchamp_etal_2021_BE.pdf"}
+  ]}
+ },
+ "unit_notes": ""}
