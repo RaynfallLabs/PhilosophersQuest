@@ -1,0 +1,315 @@
+{
+ "unit": "kinds-of-learning",
+ "questions": {
+  "444cbaef7e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with repeated visits the prairie dogs hid in their burrows sooner (concealment distance grew)",
+     "result": "ok",
+     "source": "https://www.mail-archive.com/bioacoustics-l@cornell.edu/msg00588.html",
+     "note": "Magle, Zhu and Crooks, J. Mammalogy 86: 524-530 (2005), abstract: 'Rather than exhibiting habituation, prairie dogs demonstrated increased responsiveness in concealment behavior', retreating to burrows sooner."
+    },
+    {
+     "claim": "Wrong choices: let walkers closer; barked more often; kept feeding",
+     "result": "ok",
+     "source": "https://www.mail-archive.com/bioacoustics-l@cornell.edu/msg00588.html",
+     "note": "Opposite of the findings: concealment came earlier and they barked less often during avoidance."
+    },
+    {
+     "claim": "Stem: Boulder, Colorado; four colonies; more than 100 times over seven months",
+     "result": "ok",
+     "source": "https://www.mail-archive.com/bioacoustics-l@cornell.edu/msg00588.html",
+     "note": "Four colonies (2 rural, 2 urban) approached >100 times over 7 months in Boulder."
+    },
+    {
+     "claim": "Stem: textbooks give prairie dogs as an example of habituation to footsteps",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+     "note": "OpenStax Biology 2e 45.7: prairie dogs 'become habituated to the sound of human footsteps when no harm is associated with this sound'."
+    },
+    {
+     "claim": "Context: barks grew rarer; rural colonies hid sooner from the start and grew warier faster",
+     "result": "ok",
+     "source": "https://www.mail-archive.com/bioacoustics-l@cornell.edu/msg00588.html",
+     "note": "Abstract: barked less frequently when performing avoidance; rural colonies had larger initial concealment distances that increased faster than urban ones."
+    }
+   ]
+  },
+  "9c7f2e0c78": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: after a strong touch elsewhere, the habituated gill withdrawal grew stronger (dishabituation)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Habituation%20and%20dishabituation%20of%20the%20gill-withdrawal%20reflex%20in%20Aplysia%22&resultType=core&format=json",
+     "note": "Pinsker, Kupfermann, Castellucci and Kandel, Science 167: 1740-1742 (1970): the habituated response 'was facilitated by the presentation of a strong tactile stimulus to another part of the animal (dishabituation)'."
+    },
+    {
+     "claim": "Wrong choices: less; did not pull in; just as weakly",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Habituation%20and%20dishabituation%20of%20the%20gill-withdrawal%20reflex%20in%20Aplysia%22&resultType=core&format=json",
+     "note": "The response increased."
+    },
+    {
+     "claim": "Stem: sea hare, a big sea slug; siphon touch withdraws the gill; repeated light touches weaken it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aplysia",
+     "note": "Aplysia: sea hares, soft-bodied marine gastropods up to 1 m; withdrawal 'elicited by tactile stimulation of the siphon'; repeated mild touches habituate it."
+    },
+    {
+     "claim": "Context: not fatigue or numbness, so learned",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Habituation%20and%20dishabituation%20of%20the%20gill-withdrawal%20reflex%20in%20Aplysia%22&resultType=core&format=json",
+     "note": "The companion paper (Kupfermann et al., Science 167: 1743-1745) found habituation and dishabituation were not due to changes in the sensory receptors or gill muscles."
+    },
+    {
+     "claim": "Context: Kandel traced the reflex to big nerve cells; shared the 2000 Nobel in Physiology or Medicine",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aplysia",
+     "note": "Neurons up to 1 mm across; Kandel's 2000 Nobel 'for discoveries concerning signal transduction in the nervous system' (shared with Carlsson and Greengard)."
+    }
+   ]
+  },
+  "3ffda825f8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: strongest imprinting at 13 to 16 hours after hatching",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/imprinting",
+     "note": "Ramsay and Hess (1954): 'Maximum imprinting occurs consistently only in ducklings imprinted at the age of 13 to 16 hours.' Grokipedia Imprinting: 'a precise critical period of 13-16 hours post-hatching'."
+    },
+    {
+     "claim": "Wrong choices: 1-4 hours; 48-72 hours; 6-7 days",
+     "result": "ok",
+     "source": "https://www.simplypsychology.org/konrad-lorenz.html",
+     "note": "Peak about 12-17 hours, unlikely after about 32 hours; none of the other windows was the peak."
+    },
+    {
+     "claim": "Stem: Lorenz's incubator-hatched greylag goslings followed him as a parent",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imprinting_(psychology)",
+     "note": "Lorenz hand-reared greylag geese from the incubator; they treated him as their parent and followed him."
+    },
+    {
+     "claim": "Stem: Hess let mallard ducklings follow a moving model mallard, each first meeting it at a set age, then tested",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/imprinting",
+     "note": "Ramsay and Hess used a runway and a papier-mache mallard model fitted with a loudspeaker (Wilson Bulletin 66: 196-206)."
+    },
+    {
+     "claim": "Context: after about 32 hours seldom bonded",
+     "result": "ok",
+     "source": "https://www.simplypsychology.org/konrad-lorenz.html",
+     "note": "Hess (1958): imprinting 'peaked at about 12 to 17 hours, and was unlikely after about 32 hours'. Secondary source only; the primary 1958 text was not readable."
+    },
+    {
+     "claim": "Context: close of the window linked to onset of fear; later work found it less fixed, a sensitive period",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/imprinting",
+     "note": "Hess linked the end of the critical period to the emergence of fearfulness; Sluckin's 'sensitive period' (Simply Psychology; Grokipedia)."
+    }
+   ]
+  },
+  "4095766d9d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: five flew back north to Wisconsin by themselves in spring 2002",
+     "result": "ok",
+     "source": "https://www.fws.gov/story/2003-10/rare-bird-reintroduction-project-scores-hat-trick-third-group-endangered-whooping",
+     "note": "USFWS: 'five successfully completed an unassisted return migration back to central Wisconsin in the spring of 2002'."
+    },
+    {
+     "claim": "Wrong choices: followed the aircraft again; crates on a truck; older cranes led them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operation_Migration",
+     "note": "Only the first migration is human-assisted; they were the flock's first birds, so no older eastern cranes existed to lead them."
+    },
+    {
+     "claim": "Stem: costumed keepers; ultralight; autumn 2001; about 1,200 miles Wisconsin to Florida",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operation_Migration",
+     "note": "Left Necedah NWR on 17 October 2001, reached Chassahowitzka NWR, Florida, on 3 December; 1,218 miles; handlers in white crane costumes."
+    },
+    {
+     "claim": "Context: five of the seven that reached Florida",
+     "result": "ok",
+     "source": "https://www.fws.gov/story/2003-10/rare-bird-reintroduction-project-scores-hat-trick-third-group-endangered-whooping",
+     "note": "Eight began, seven reached Florida (two later killed by bobcats), five returned."
+    },
+    {
+     "claim": "Context: groups with an older crane kept closer to the straight route; relatedness made no difference",
+     "result": "ok",
+     "source": "https://biology.umd.edu/news/whooping-cranes-stay-course-when-they-follow-wise-old-bird",
+     "note": "Mueller et al., Science 2013: groups with an eight-year-old deviated 38% less; 'neither genetic relatedness nor gender had any effect'."
+    }
+   ]
+  },
+  "2b0ebfe7d1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Zitovich's milk-fed puppies salivated at neither bread nor meat",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture2.htm",
+     "note": "Pavlov, Conditioned Reflexes, Lecture II: 'He now showed these puppies some solid food -- bread or meat -- but no secretion of saliva was evoked.'"
+    },
+    {
+     "claim": "Wrong choices: meat only; bread only; both alike",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture2.htm",
+     "note": "No secretion at either food."
+    },
+    {
+     "claim": "Stem: taken from their mother, raised only on milk until a few months old",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture2.htm",
+     "note": "'took several young puppies away from their mother and fed them for considerable time only on milk'; tested 'when the puppies were a few months old'."
+    },
+    {
+     "claim": "Context: saliva only after eating bread and meat several times; Pavlov's conclusion that it is an acquired, not inborn, reflex",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture2.htm",
+     "note": "'Only after the puppies have been allowed to eat bread and meat on several occasions does the sight or smell of these foodstuffs evoke the secretion'; the effect is 'not due to an inborn reflex'."
+    }
+   ]
+  },
+  "60cb5b0097": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: after 23 minutes' rest the dog drooled more (6 drops) and sooner (5 s) than at the last reading (3 drops, 13 s)",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture4.htm",
+     "note": "Lecture IV: 'the latent period ... now comes out at 5 seconds and the salivary secretion is 6 drops. At the last reading the latent period was 13 seconds and the salivary secretion 3 drops.'"
+    },
+    {
+     "claim": "Wrong choices: less and later; none; the same three drops",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture4.htm",
+     "note": "All contradicted by the reading."
+    },
+    {
+     "claim": "Stem: metronome paired with food; sounded every two minutes with no food; 23 minutes later; lecture audience",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture4.htm",
+     "note": "'repeated during periods of 30 seconds at intervals of two minutes'; 'partially extinguished just twenty-three minutes ago'; Lecture II: metronome 'immediately presented with food'."
+    },
+    {
+     "claim": "Context: Pavlov named the fading extinction; recovery took place spontaneously",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Pavlov/lecture4.htm",
+     "note": "'may appropriately be termed extinction of conditioned reflexes'; 'Considerable recovery has therefore taken place spontaneously during the lecture.' (The context paraphrases without quotation marks.)"
+    }
+   ]
+  },
+  "65b9dccf87": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: six of eight pigeons each came to repeat an odd move of its own",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Skinner/Pigeon/",
+     "note": "Skinner 1948: 'In six out of eight cases the resulting responses were so clearly defined that two observers could agree perfectly in counting instances.'"
+    },
+    {
+     "claim": "Stem: hungry pigeon; food at fixed times whatever the bird did; eight pigeons",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Skinner/Pigeon/",
+     "note": "Birds at 75 percent of well-fed weight; hopper at regular intervals 'with no reference whatsoever to the bird's behavior'."
+    },
+    {
+     "claim": "Wrong choices: sat still; pecked at the feeder to open it; dozed",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Skinner/Pigeon/",
+     "note": "None is among Skinner's reported responses (one bird made pecking movements toward the floor, not at the feeder)."
+    },
+    {
+     "claim": "Context: the counter-clockwise turns, head into a top corner, two pendulum swings; 'a sort of superstition'",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Skinner/Pigeon/",
+     "note": "All in Skinner's text."
+    },
+    {
+     "claim": "Context: 'Whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing' (stated as fact)",
+     "result": "error",
+     "source": "https://scholars.duke.edu/publication/659947",
+     "note": "This is Skinner's explanation, and it is disputed: Staddon and Simmelhag (Psychological Review 78: 3-43, 1971) repeated the experiment and found the birds' moves settled into food-related 'interim' and 'terminal' behaviour (pecking near the feeder), not chance-strengthened acts; Timberlake and Lucas (1985) agreed. A disputed account told as settled. Fix: attribute it, e.g. 'Skinner explained that whatever a bird happened to be doing when grain arrived was strengthened, though it caused nothing, and called it a sort of superstition.' (The grade_note's 'this result shows that a reward strengthens whatever came just before it' should be softened the same way.)"
+    }
+   ]
+  },
+  "fe6da32481": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sultan stopped short before the box, then tipped it straight toward the fruit",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.txt",
+     "note": "Kohler, The Mentality of Apes (1925): Sultan 'paced restlessly up and down, suddenly stood still in front of the box, seized it, tipped it hastily straight towards the objective'."
+    },
+    {
+     "claim": "Wrong choices: shoved it about by chance; nudged nearer after each leap; copied another chimp",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.txt",
+     "note": "The solution came at once after a pause; Sultan was the first to use the box."
+    },
+    {
+     "claim": "Stem: banana nailed high in a corner; box in the middle of the floor; six chimps leapt in vain; Tenerife",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.txt",
+     "note": "'All six apes vainly endeavoured to reach the fruit by leaping up from the ground'; the fruit nailed to the roof in a corner; he 'tore down the banana'; Preface: the Anthropoid Station in Tenerife, 1913-1917."
+    },
+    {
+     "claim": "Context: pause to first bite only a few seconds; insight as a whole solution at once",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.txt",
+     "note": "'from the momentary pause before the box to the first bite into the banana, only a few seconds elapsed'; Kohler's insight: 'the appearance of a complete solution with reference to the whole lay-out of the field' (Grokipedia Wolfgang Kohler)."
+    },
+    {
+     "claim": "Context: Sultan and Grande stacked boxes three and even four high; little sense of balance",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.ernet.dli.2015.187610/2015.187610.The-Mentality-Of-Apes_djvu.txt",
+     "note": "Grande 'was able to put three boxes on top of each other, like Sultan' and once 'a beautiful construction of four boxes'; 'there is practically no statics to be noted in the chimpanzee'. Four high was Grande's alone; the joint phrasing is acceptable."
+    }
+   ]
+  },
+  "1d68acde17": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the day after food first appeared, the delayed group ran about as well as the group fed all along",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Latent_learning",
+     "note": "Group 3 'did as well as the Group 1 rats by the next day'; Grokipedia: errors fell to levels 'comparable to the continuously rewarded group'."
+    },
+    {
+     "claim": "Wrong choices: no better than never-fed; gradual improvement; as badly as day one",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Tolman/Maps/maps.htm",
+     "note": "Tolman: the group 'showed the same sort of a sudden drop' in errors."
+    },
+    {
+     "claim": "Stem: hungry rats, once a day, maze of blind alleys (14-unit T-maze); three groups, food from day 11",
+     "result": "ok",
+     "source": "https://psychclassics.yorku.ca/Tolman/Maps/maps.htm",
+     "note": "Tolman (1948) describes Tolman and Honzik's 14-unit T-mazes, groups HR, HNR and HNR-R (food from day 11); hungry rats, one trial every 24 hours."
+    },
+    {
+     "claim": "Context: until food the third group matched the never-fed rats",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Latent_learning",
+     "note": "'acted the same as the Group 2 rats until food was introduced on Day 11'."
+    },
+    {
+     "claim": "Context: Tolman called it latent learning and argued for a cognitive map",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Latent_learning",
+     "note": "Blodgett coined 'latent learning' (1929) and Tolman used it; Tolman 1948 'Cognitive maps in rats and men'. The context attributes the map to Tolman ('argued'), so the later dispute (Hull, failed sunburst replications) does not make it an error."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Primary texts read: Pavlov's Lectures II and IV, Skinner 1948, Tolman 1948 and Kohler 1925 (archive.org); Magle 2005 and Pinsker 1970 as abstracts. Hess's 32-hour figure rests on a secondary summary (Simply Psychology); the 13-16-hour peak is Ramsay and Hess 1954. One error: the Skinner context states his adventitious-reinforcement explanation as fact although Staddon and Simmelhag (1971) disputed it; attribute it to Skinner."
+}

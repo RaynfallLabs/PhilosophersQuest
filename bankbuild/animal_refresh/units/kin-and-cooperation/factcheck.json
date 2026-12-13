@@ -1,0 +1,423 @@
+{
+ "unit": "kin-and-cooperation",
+ "questions": {
+  "aa3f14b594": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a worker's barbed sting lodges in a mammal's thick skin, tears out, and she dies (a sting in the bear costs her life)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bee_sting",
+     "note": "Wikipedia: evisceration 'only happens if the skin of the victim is sufficiently thick, such as a mammal's'; Grokipedia Bee_sting: barbed lancets 'lodge in flexible mammalian skin', stinging 'almost always fatal'."
+    },
+    {
+     "claim": "Wrong choices 'only the wasp' / 'either one': a worker can sting another insect (hard exoskeleton) without harm and sting again",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bee_sting",
+     "note": "Grokipedia: workers 'can sting rival insects, such as robber bees or predators, without self-harm', allowing repeated attacks; Wikipedia: 'can often sting other insects without harming themselves'. The stem's 'likely' covers the 'often'."
+    },
+    {
+     "claim": "Wrong choice 'neither one'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bee_sting",
+     "note": "A sting in a mammal kills her, so 'neither' is wrong."
+    },
+    {
+     "claim": "Black bears claw hives open (raid beehives)",
+     "result": "ok",
+     "source": "https://ncwildlife.gov/wildlife-habitat/species/black-bear/bears-bee-hives",
+     "note": "NC Wildlife, UF/IFAS and USGS (Okefenokee) all report black bears raiding hives, mainly for brood."
+    },
+    {
+     "claim": "Context: torn-out sting goes on pumping venom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bee_sting",
+     "note": "Grokipedia: venom sac 'continues to release venom for up to a minute if not extracted'."
+    },
+    {
+     "claim": "Context: banana-smelling alarm scent that stirs sisters to sting",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bee_sting",
+     "note": "Wikipedia: the alarm pheromone 'smells like a banana'; Grokipedia names isoamyl acetate released from the stinger."
+    },
+    {
+     "claim": "Context: workers seldom lay eggs of their own",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kin_selection",
+     "note": "Workers remove eggs laid by other workers (policing); worker laying is rare in queenright hives."
+    }
+   ]
+  },
+  "beae108355": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: full sisters (same father) share on average about three-quarters of their genes (r = 0.75)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haplodiploidy",
+     "note": "Grokipedia: full sisters r = 3/4, 'share 75% of their genes on average'; mother-daughter 50%."
+    },
+    {
+     "claim": "Stem: a mother shares half her genes with each daughter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haplodiploidy",
+     "note": "Mother-daughter relatedness 50%."
+    },
+    {
+     "claim": "Wrong choice 'about one-half'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kin_selection",
+     "note": "Half is the mother-daughter (and diploid sibling) figure, not haplodiploid full sisters."
+    },
+    {
+     "claim": "Wrong choice 'about one-quarter'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haplodiploidy",
+     "note": "A quarter is the half-sister or sister-brother figure; the stem specifies the same father, so it is wrong here."
+    },
+    {
+     "claim": "Wrong choice 'very nearly all'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haplodiploidy",
+     "note": "Workers are not clones; 3/4 on average."
+    },
+    {
+     "claim": "W. D. Hamilton, 1964, explained sterile workers by sister relatedness (haplodiploidy hypothesis)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haplodiploidy",
+     "note": "Grokipedia: Hamilton proposed the haplodiploidy hypothesis in 1964 (J Theor Biol 7: 1-52)."
+    },
+    {
+     "claim": "Context: Hamilton's rule (benefit weighted by relatedness outweighs cost, rB > C)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kin_selection",
+     "note": "Grokipedia Kin_selection states rB > C."
+    },
+    {
+     "claim": "Context: male from an unfertilized egg passes his one whole set to every daughter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Queen_bee",
+     "note": "Unfertilized eggs become males; fertilized become females."
+    },
+    {
+     "claim": "Context: Dawkins popularised the gene's-eye view in The Selfish Gene (1976)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kin_selection",
+     "note": "Grokipedia: The Selfish Gene (1976) built on Hamilton to popularize gene-level selection."
+    },
+    {
+     "claim": "Context: Haldane 'is said to have joked' two brothers or eight cousins (no quotation marks)",
+     "result": "ok",
+     "source": "https://quoteinvestigator.com/2016/05/05/brothers/",
+     "note": "Quote Investigator: the remark traces to Maynard Smith's 1975 secondhand account, not Haldane's writing; the context's hedge 'is said to have' and lack of quotation marks are correct."
+    }
+   ]
+  },
+  "99ca623fe0": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a honeybee queen mates with a dozen or more drones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Queen_bee",
+     "note": "Wikipedia: 12-15 drones (10-20 in another section); Tarpy/Cornell sources give 6-20 on average, effective numbers up to 40."
+    },
+    {
+     "claim": "Wrong choices: one drone for life; mates again each spring; lays nothing but fertilized eggs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Queen_bee",
+     "note": "She mates in the days 6-10 after emerging and uses stored sperm for her remaining 2-7 years; unfertilized eggs make drones."
+    },
+    {
+     "claim": "Stem: 'Later studies of honeybee hives turned up' the queen's multiple mating (i.e. after Hamilton's 1964 case)",
+     "result": "error",
+     "source": "https://scilit.com/publications/7599a01ffc53aa949f6aca1a47ff5ea1",
+     "note": "Multiple mating of honeybee queens was published before Hamilton's 1964 papers: Taber 1954, 'The frequency of multiple mating of queen honey bees' (J. Econ. Ent. 47: 995-998) and Peer 1956, 'Multiple mating of queen honey bees' (J. Econ. Ent. 49: 741-743). DNA studies later measured the number, but the fact was not 'turned up later'. Fix: drop 'Later', e.g. 'Studies of honeybee queens show a fact that weakens his case in the honeybee itself. What is it?'"
+    },
+    {
+     "claim": "Context: mates in flight about a week after emerging and stores sperm for life",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Queen_bee",
+     "note": "Matings usually between the sixth and tenth day after emerging; stores up to 6 million sperm."
+    },
+    {
+     "claim": "Context: most sisters are half-sisters sharing about a quarter of her genes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haplodiploidy",
+     "note": "Haplodiploid half-sisters share r = 1/4 (only the mother's half in common, at 1/2 x 1/2)."
+    },
+    {
+     "claim": "Context: termites and mole-rats lack haplodiploidy yet have non-breeding workers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haplodiploidy",
+     "note": "Grokipedia cites diploid termites as eusocial; mole-rats are diploid mammals with non-breeding helpers (Damaraland mole-rat page)."
+    },
+    {
+     "claim": "Context: a 2008 study found in all eight social lineages the first queens mated with one male",
+     "result": "ok",
+     "source": "https://sciencedaily.com/releases/2008/05/080529141329.htm",
+     "note": "Hughes, Oldroyd, Beekman and Ratnieks, Science 320: 1213-1216 (2008): monandry ancestral in all eight independent origins of eusociality in bees, wasps and ants."
+    },
+    {
+     "claim": "Context: a 2026 study of over 5,000 kinds of insect found eusociality arose no more often in haplodiploid insects",
+     "result": "ok",
+     "source": "https://www.biology.ox.ac.uk/node/4809026",
+     "note": "Oxford news, 13 February 2026: Bonifacii, West et al., PNAS, 5,159 insect species; eusocial species did not arise at a higher rate in haplodiploid lineages."
+    }
+   ]
+  },
+  "2ab24f535c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in wild Damaraland mole-rat colonies most breeding pairs were unrelated",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Burland%20Damaraland%20mole-rat%20relatedness%20eusociality%202002&resultType=core&format=json",
+     "note": "Burland, Bennett, Jarvis and Faulkes, Proc R Soc B 269: 1025-1030 (2002), abstract: microsatellites showed most breeding pairs unrelated (R = 0.02 +/- 0.04). Grokipedia Damaraland_mole-rat agrees (r about 0.02)."
+    },
+    {
+     "claim": "Wrong choice: helpers not kin to breeders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Damaraland_mole-rat",
+     "note": "Helpers are usually the breeding pair's own offspring."
+    },
+    {
+     "claim": "Wrong choices: breeding pairs brother and sister; more inbred than naked mole-rats",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Burland%20Damaraland%20mole-rat%20relatedness%20eusociality%202002&resultType=core&format=json",
+     "note": "Mean colony relatedness was about half the naked mole-rat figure; pairs mostly unrelated."
+    },
+    {
+     "claim": "Stem: naked mole-rat colony mates share about four-fifths of their genes (DNA tests); one queen breeds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Naked_mole-rat",
+     "note": "Grokipedia: r = 0.81 +/- 0.10 from DNA fingerprinting; queen mates with one to three breeding males (the stem says only that one queen breeds, which holds)."
+    },
+    {
+     "claim": "Stem: Damaraland mole-rats of southern Africa, usually one breeding pair with helpers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Damaraland_mole-rat",
+     "note": "Botswana, Namibia, South Africa, Zambia, Zimbabwe; a single breeding pair plus non-breeding helpers."
+    },
+    {
+     "claim": "Context: some biologists took inbreeding as the reason; team concluded family ties suffice and dispersal limits matter; naked mole-rat inbreeding may result from those limits",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Burland%20Damaraland%20mole-rat%20relatedness%20eusociality%202002&resultType=core&format=json",
+     "note": "Abstract: inbreeding 'previously proposed' as a key driver; 'normal familial levels of relatedness are sufficient'; ecological constraints important; naked mole-rat inbreeding may be a response to limits on dispersal. 'Almost never related' is a fair reading of mean R = 0.02."
+    }
+   ]
+  },
+  "7330f119a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: females with close kin nearby called most at ground predators (Sherman 1977)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Belding%27s_ground_squirrel",
+     "note": "Wikipedia (citing Sherman 1977): with terrestrial predators, females with kin give alarm calls; Grokipedia: callers significantly more likely to have close kin nearby, females call more than males."
+    },
+    {
+     "claim": "Wrong choices: females with no kin; males with or without kin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belding's_ground_squirrel",
+     "note": "Females call more often than dispersing males; adult males show no kin recognition or nepotism (Wikipedia)."
+    },
+    {
+     "claim": "Stem: high mountain meadows of the western United States; coyotes and weasels; trilling alarm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belding's_ground_squirrel",
+     "note": "High-elevation meadows 1,500-3,600 m in CA, OR, ID, NV, UT; trills for terrestrial threats such as weasels and coyotes."
+    },
+    {
+     "claim": "Stem: calling can draw the hunter's notice to the caller",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376037",
+     "note": "Blumstein et al. 2024 citing Sherman 1985: 8% of callers vs 4% of non-callers killed by terrestrial predators; Grokipedia: trills may raise the caller's risk."
+    },
+    {
+     "claim": "Context: females stay near birth burrows among kin; males leave young",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Belding%27s_ground_squirrel",
+     "note": "'Females are philopatric'; males leave after weaning and never return."
+    },
+    {
+     "claim": "Context: at a hawk a single whistle; 2% of whistlers vs 28% of silent squirrels killed",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376037",
+     "note": "Sherman 1985 via Blumstein et al.: 'only 2% ... that produced alarm calls in response to the sight of a raptor were killed whereas 28% of non-callers were killed'. Wikipedia: whistle a single high-pitched note."
+    }
+   ]
+  },
+  "f03dd8466d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: young stay because every territory nearby is already taken (habitat saturation)",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Cooperative_Breeding.html",
+     "note": "Birder's Handbook essay: 'All available habitat is occupied'; Grokipedia: delayed dispersal 'stems from habitat saturation in xeric oak scrub'."
+    },
+    {
+     "claim": "Stem: western scrub-jay young usually leave home to breed",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Cooperative_Breeding.html",
+     "note": "'Western Scrub-Jays generally are not space-limited', young often leave and claim territories."
+    },
+    {
+     "claim": "Wrong choice: cannot breed until age five",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Cooperative_Breeding.html",
+     "note": "Females generally pair after one or two years of helping."
+    },
+    {
+     "claim": "Wrong choice: parents need them to warm the eggs",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Cooperative_Breeding.html",
+     "note": "Helpers take part in everything 'except nest construction, egg laying, and incubation'; Grokipedia: eggs incubated solely by the female."
+    },
+    {
+     "claim": "Wrong choice: helping keeps their kind from dying out",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/entries/altruism-biological/",
+     "note": "The for-the-good-of-the-species explanation was given up in the 1960s; not the scrub-jay finding."
+    },
+    {
+     "claim": "Stem: Woolfenden and Fitzpatrick studied the Florida birds for decades",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida_scrub_jay",
+     "note": "Long-term study begun 1969 at Archbold Biological Station (Woolfenden and Fitzpatrick)."
+    },
+    {
+     "claim": "Context: live only in Florida's oak scrub; helpers feed nestlings and mob predators; can pair after a year; take over part of parents' land",
+     "result": "ok",
+     "source": "https://web.stanford.edu/group/stanfordbirds/text/essays/Cooperative_Breeding.html",
+     "note": "Endemic to peninsular Florida (Grokipedia); helpers do all nonsexual tasks but nest building, laying and incubation; males may help up to six years, females pair after one or two."
+    },
+    {
+     "claim": "Context: 'the nestlings are the helper's full brothers and sisters, as closely related to it as chicks of its own would be'",
+     "result": "error",
+     "source": "https://archbold-station.org/projects/helping-your-parents-to-help-yourself",
+     "note": "Overstated as universal. Helpers are 'generally the pair's offspring of previous seasons' (Birder's Handbook), and Archbold notes a family group can hold 'their parents or stepparents': after a breeder dies and is replaced, a helper feeds half-siblings. Fix: 'the nestlings are usually the helper's full brothers and sisters, as closely related to it as chicks of its own would be.'"
+    }
+   ]
+  },
+  "d15013062c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: meerkats given extra food took more turns on guard",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Selfish%20sentinels%20in%20cooperative%20mammals%22&resultType=core&format=json",
+     "note": "Clutton-Brock et al., Science 1999, abstract: feeding increased individuals' contributions to guarding and shortened the interval between guarding bouts."
+    },
+    {
+     "claim": "Wrong choices: fewer turns; fewer but longer; the same",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Selfish%20sentinels%20in%20cooperative%20mammals%22&resultType=core&format=json",
+     "note": "Contribution rose and bouts came sooner, so none of these holds."
+    },
+    {
+     "claim": "Stem: Kalahari meerkats dig for beetles and scorpions; watch for eagles and jackals from a mound or bush",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meerkat",
+     "note": "Beetles over 78% of foraging; scorpions eaten; black-backed jackals and martial/tawny eagles are predators; mounds as vantage points; Science in School: posts on bushes, logs, trees."
+    },
+    {
+     "claim": "Context: lone meerkats keep watch; guarding a meerkat's best use of time once fed; safe spot; first to see, first to escape",
+     "result": "ok",
+     "source": "https://scienceinschool.org/article/2008/meerkats/",
+     "note": "Abstract: solitary individuals guard too, guards use safe sites, guarding may be the best activity once fed; Science in School: 'only once their bellies are full' and first to spot predators usually first to escape them."
+    },
+    {
+     "claim": "Context: the sentry 'long counted as a meerkat risking itself for the rest'",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior",
+     "note": "OpenStax Biology 2e 45.7 still describes the sentry as putting itself at risk."
+    }
+   ]
+  },
+  "c82155917a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: blood received from that bat best predicted blood given (Carter and Wilkinson 2013)",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22reciprocal%20help%20predicts%20donations%20more%20than%20relatedness%20or%20harassment%22&resultType=core&format=json",
+     "note": "Abstract: 'Food received was the best predictor of food given across dyads', 8.5 times more important than relatedness."
+    },
+    {
+     "claim": "Stem: 20 captive bats fasted one at a time",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22reciprocal%20help%20predicts%20donations%20more%20than%20relatedness%20or%20harassment%22&resultType=core&format=json",
+     "note": "Individually fasted 20 bats, sharing induced on 48 days over two years."
+    },
+    {
+     "claim": "Wrong choices: relatedness; pestering (harassment); size",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22reciprocal%20help%20predicts%20donations%20more%20than%20relatedness%20or%20harassment%22&resultType=core&format=json",
+     "note": "Relatedness far weaker; donors initiated sharing more than recipients, against harassment; size not a finding."
+    },
+    {
+     "claim": "Stem: a bat missing two nights running can starve; a fed bat regurgitates blood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Reciprocal_altruism",
+     "note": "Die after about 70 hours without eating; 'usually die if they do not find a blood meal two nights in a row'; feed each other by regurgitating blood."
+    },
+    {
+     "claim": "Context: 8.5 times; nearly two in three sharing pairs unrelated",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22reciprocal%20help%20predicts%20donations%20more%20than%20relatedness%20or%20harassment%22&resultType=core&format=json",
+     "note": "64% of sharing dyads unrelated."
+    },
+    {
+     "claim": "Context: Wilkinson 1984 found unrelated captive bats exchanging blood; Trivers named reciprocal altruism",
+     "result": "ok",
+     "source": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/308181a0",
+     "note": "Wilkinson, Nature 1984: captive experiments in which unrelated bats exchanged blood; Trivers 1971, Quarterly Review of Biology 46: 35-57 (Wikipedia)."
+    },
+    {
+     "claim": "Context: refusal of a non-giver has yet to be shown",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Reciprocal_altruism",
+     "note": "Wikipedia: that a non-altruistic bat is refused help 'has not been demonstrated'."
+    }
+   ]
+  },
+  "33b524a3f9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a food owner shared more with chimps that had groomed it (de Waal 1997)",
+     "result": "ok",
+     "source": "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/50230305",
+     "note": "Abstract (Evolution and Human Behavior 1997): possessors more willing to share with an individual that had groomed them; effect partner-specific; possessors resisted approaches by non-groomers. Scientific American (Goldman 2010) agrees."
+    },
+    {
+     "claim": "Wrong choice: shared more with chimps it had groomed",
+     "result": "ok",
+     "source": "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/50230305",
+     "note": "Previous grooming changed only the possessor's behaviour toward its groomer."
+    },
+    {
+     "claim": "Wrong choices: shared more with every chimp after grooming; shared the same",
+     "result": "ok",
+     "source": "https://www.scientificamerican.com/blog/thoughtful-animal/gratitude-uniquely-human-or-shared-with-animals/",
+     "note": "Shared 'only with their former grooming partners instead of with just anyone'; 'driven by more than just a good mood'."
+    },
+    {
+     "claim": "Stem: leafy branch bundles; grooming in the two hours before",
+     "result": "ok",
+     "source": "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/50230305",
+     "note": "Abstract compares grooming in the two hours before each food trial; Scientific American: bundles of leaves and branches placed in the enclosure."
+    },
+    {
+     "claim": "Context: a later study of another captive group found sharing followed long-term friendships more than that day's grooming",
+     "result": "ok",
+     "source": "https://www.sciencedirect.com/science/article/abs/pii/S1090513812000943",
+     "note": "Jaeggi, De Groot, Stevens and van Schaik, Evolution and Human Behavior 34: 69-77 (2013): one captive chimpanzee group and two captive bonobo groups; in chimps 'grooming just before didn't play a role', sharing predicted by long-term partners (ScienceDaily 2012)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Key sources: Burland et al. 2002 and Carter and Wilkinson 2013 abstracts via Europe PMC; Sherman 1985 figures via Blumstein et al. 2024 (PMC12376037); Jaeggi 2013 'captive' from the ScienceDirect abstract as summarised in search. Errors are wording fixes only: honeybee multiple mating was published before Hamilton (Taber 1954, Peer 1956); scrub-jay nestlings are usually, not always, a helper's full siblings."
+}

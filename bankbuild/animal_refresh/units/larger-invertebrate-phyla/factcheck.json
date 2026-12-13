@@ -1,0 +1,345 @@
+{
+ "unit": "larger-invertebrate-phyla",
+ "questions": {
+  "d7d93f2c8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: limpet radula teeth owe their strength to goethite, an iron mineral (iron oxide-hydroxide nanofibres)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387522",
+     "note": "Barber, Lu and Pugno 2015 credit high volume fractions of reinforcing goethite nanofibres in a softer protein phase (chitin matrix per Fig. 1). Grokipedia Limpet agrees: mature teeth 'consist primarily of goethite (alpha-FeOOH) nanocrystals'."
+    },
+    {
+     "claim": "Wrong choices calcite, keratin, enamel: none is what strengthens limpet teeth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Limpet",
+     "note": "Calcite/aragonite is shell, not tooth; no keratin or enamel in the radula (chitin, protein, goethite, with silica at the base)."
+    },
+    {
+     "claim": "Asa Barber's team (Barber, Lu, Pugno, J. R. Soc. Interface 2015); the limpet studied was the common limpet, Patella vulgata",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387522",
+     "note": "Methods 2.1: 'Samples of the limpet Patella vulgata were harvested in Southampton, UK.'"
+    },
+    {
+     "claim": "Pulled on slivers far thinner than a hair until they broke; stronger than spider silk, until then thought the strongest natural material",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2015/02/150217202755.htm",
+     "note": "AFM tensile tests on beams about 1 micrometre wide; release: 'almost 100 times thinner than the diameter of a human hair'; abstract: 'outperforming the high strength of spider silk currently considered to be the strongest natural material'."
+    },
+    {
+     "claim": "Common limpet scrapes algae at high tide",
+     "result": "ok",
+     "source": "https://www.sciencedaily.com/releases/2015/02/150217202755.htm",
+     "note": "Barber: they 'remove algae for feeding when the tide is in'. Studies find P. vulgata forages on daytime high tides on many shores and on night low tides on others (Grokipedia stresses low tide); a scene line, true for many shores, not keyed."
+    },
+    {
+     "claim": "Context: 3.0 to 6.5 GPa 'however small the sample'; goethite fibres in protein and chitin; new teeth move forward as old ones wear; chiton teeth hardened with iron minerals",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25694539&resultType=core&format=json",
+     "note": "Abstract: 3.0-6.5 GPa 'independent of sample size' ('whatever the sample's size' would be closer than 'however small', but it is not false). Tooth replacement: Grokipedia Limpet ('continuously replaced by maturing rows from the rear'); chiton teeth magnetite: Grokipedia Chiton."
+    }
+   ]
+  },
+  "013320a546": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "West Indian fuzzy chiton (Acanthopleura granulata) on Caribbean rocky shores",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Acanthopleura_granulata",
+     "note": "Common name confirmed; range southern Florida to Panama and the West Indies, high intertidal rocks."
+    },
+    {
+     "claim": "Eight shell plates; hundreds of tiny eyes with aragonite lenses; shell made of aragonite",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chiton",
+     "note": "Eight overlapping plates 'primarily composed of aragonite'; A. granulata has 'hundreds to thousands of aragonite lenses'; Speiser et al. 2011: 'the first aragonite lenses ever discovered'."
+    },
+    {
+     "claim": "Daniel Speiser's experiment: black discs of many sizes and grey screens blocking the same light, over chitons resting with part of the body lifted to breathe",
+     "result": "ok",
+     "source": "https://today.duke.edu/2011/04/chiton.html",
+     "note": "Discs 0.35 to 10 cm, 'or a corresponding gray slide that blocked the same amount of light', 20 cm above; undisturbed chitons 'lift part of their armored, oval-shaped body to breathe'."
+    },
+    {
+     "claim": "Key: clamped down at the larger discs only (3 cm or more at 20 cm), not at grey screens",
+     "result": "ok",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22chiton%20uses%20aragonite%20lenses%22&resultType=core&format=json",
+     "note": "Abstract: responded to black overhead circles of angular size 9 degrees (about 3.1 cm at 20 cm) 'but not to equivalent, uniform decreases in the downwelling irradiance'. All three wrong choices are therefore wrong."
+    },
+    {
+     "claim": "Context: sight about a thousand times less sharp than a person's (Johnsen); same resolution in air and water",
+     "result": "ok",
+     "source": "https://today.duke.edu/2011/04/chiton.html",
+     "note": "Johnsen: 'human vision about a thousand times sharper than chiton vision'; abstract: 'the same angular resolution in both air and water'."
+    }
+   ]
+  },
+  "8a273f6fb0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a larva whose visceral hump and shell rotate 180 degrees on head and foot, bringing the anus over the head, is a gastropod; a limpet is a gastropod",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Torsion_(gastropod)",
+     "note": "Torsion rotates visceral mass, mantle and shell '180 degrees with respect to the head and foot', bringing 'the mantle cavity and the anus to an anterior position above the head'; occurs in all gastropods in larval development."
+    },
+    {
+     "claim": "About two hours, in a limpet",
+     "result": "ok",
+     "source": "https://bioone.org/journals/invertebrate-biology/volume-119/issue-2/j.1744-7410.2000.tb00006.x/Torsion-in-Patella-caerulea-Mollusca-Patellogastropoda--ontogenetic-process-timing/10.1111/j.1744-7410.2000.tb00006.x.full",
+     "note": "Wanninger, Ruthensteiner and Haszprunar 2000: Patella caerulea larvae complete the 180-degree torsion in about 2 h at 20-22 C (monophasic)."
+    },
+    {
+     "claim": "Wrong choices mussel, chiton, nautilus: none undergoes torsion",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-molluscs-and-annelids",
+     "note": "Torsion is the gastropods' shared derived trait; bivalve veligers, chiton larvae (no shell at all) and nautilus (direct development, no larva) do not twist."
+    },
+    {
+     "claim": "Context: gastropods more than half of named molluscs; Garstang thought torsion let the larva pull its head into its shell; the advantage is still argued",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Torsion_(gastropod)",
+     "note": "OpenStax: 'More than half of molluscan species are in the class Gastropoda'. Wikipedia: 'The original advantage of torsion for gastropods is unclear'; Garstang's 1928 'Ballad of the Veliger' argued predator defence by withdrawing the head into the shell."
+    }
+   ]
+  },
+  "977098e126": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A newly walled-off chamber starts full of liquid; the siphuncle is a tube of living tissue threading every chamber",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/on-the-buoyancy-of-the-pearly-nautilus/A99EBD0AE3B8478F7437C6FE5BD398AE",
+     "note": "Denton and Gilpin-Brown 1966: a chamber being formed was 'completely full of liquid'. Grokipedia Siphuncle: runs from the mantle through all chambers, a living core in a non-living sheath."
+    },
+    {
+     "claim": "Key: it takes out the salt, and the water follows (osmosis)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siphuncle",
+     "note": "Grokipedia: ions (Na, Cl) actively transported from the cameral liquid into the blood, creating an osmotic gradient that draws water out. Wikipedia Nautilus: 'the siphuncle extracts salt from it and diffuses it into the blood'; water follows by osmosis."
+    },
+    {
+     "claim": "Wrong: pumps in gas that forces the water out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nautilus",
+     "note": "Gas diffuses passively into the emptied space and sits 'slightly below atmospheric pressure at sea level'; nothing is pumped in."
+    },
+    {
+     "claim": "Wrong: water seeps out through the shell",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-the-marine-biological-association-of-the-united-kingdom/article/on-the-buoyancy-of-the-pearly-nautilus/A99EBD0AE3B8478F7437C6FE5BD398AE",
+     "note": "The pearly chamber walls were 'impermeable to sea water'."
+    },
+    {
+     "claim": "Wrong: swept out with beating hairs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siphuncle",
+     "note": "No ciliary mechanism; removal is by osmosis across the siphuncular epithelium."
+    },
+    {
+     "claim": "Context: slow trimming as it grows; day to day it swims up and down by jet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nautilus",
+     "note": "'The animal adjusts its buoyancy only in long term density changes by osmosis'; 'To swim, the nautilus draws water into and out of the living chamber with its hyponome, which uses jet propulsion.' (Grokipedia Siphuncle implies the siphuncle drives ascent and descent; the Wikipedia/Denton account is the better-sourced one.)"
+    }
+   ]
+  },
+  "71f93d4187": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Most molluscs feed with a radula whose new teeth move forward as old ones wear",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Radula",
+     "note": "Conveyor-belt replacement: new rows form at the back of the radular sac and move forward as worn rows are shed."
+    },
+    {
+     "claim": "Key: the blue mussel (a bivalve) has no radula",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Radula",
+     "note": "Radula 'Notably absent in bivalves (Bivalvia), which rely on filter-feeding'; OpenStax: 'a radula is absent in this class of mollusks'; Mytilus edulis is a filter-feeding bivalve (Wikipedia Blue mussel)."
+    },
+    {
+     "claim": "Wrong: the garden snail has a radula",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornu_aspersum",
+     "note": "Uses its radula to rasp food from surfaces."
+    },
+    {
+     "claim": "Wrong: the gumboot chiton has a radula, teeth tipped with magnetite, scrapes algae off rocks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cryptochiton",
+     "note": "'rasp-like retractable radula' with magnetite-tipped teeth; main food algae scraped off rocks; the largest chiton."
+    },
+    {
+     "claim": "Wrong: the pearly nautilus keeps a working radula",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Radula",
+     "note": "In Nautilus 'a functional radula persists and assists in shredding food items'; Wikipedia Nautilus: radula wide with nine teeth per row."
+    },
+    {
+     "claim": "Context: bivalves sieve food from water; giant clam lives largely on food from algae in its mantle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant_clam",
+     "note": "Zooxanthellae in tubes in the mantle supply most of an adult's energy (Grokipedia figures range 65-100% of respiratory carbon; 'up to 66%' elsewhere), filter feeding supplements. 'Bivalves sieve' is OpenStax's level ('Bivalves are filter-feeders'); a few deep-sea bivalves feed otherwise, but none has a radula, so the key is unaffected."
+    }
+   ]
+  },
+  "ed2a641af0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Earthworms and leeches form one group (Clitellata) apart from ragworms (polychaetes)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clitellum",
+     "note": "Clitellata = earthworms (Oligochaeta) and leeches (Hirudinea); polychaetes 'lack this structure'. (Molecular trees nest Clitellata inside the polychaete grade, but the stem only says the two are grouped apart from ragworms, which holds.)"
+    },
+    {
+     "claim": "King ragworm is a real ragworm (Alitta virens), a bristle worm with parapodia that spawns by swarming",
+     "result": "ok",
+     "source": "https://sealifebase.org/summary/Alitta-virens",
+     "note": "SeaLifeBase: 'Alitta virens, King ragworm'; females and males shed eggs and sperm in swarming."
+    },
+    {
+     "claim": "Key: a thick band (clitellum) that makes cocoons for eggs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Clitellum",
+     "note": "'a thick, saddle-like ring'; secretes the cocoon; in leeches seen in the breeding season (Grokipedia: 'appearing only during the breeding period'); the medicinal leech's clitellum secretes cocoons (Grokipedia Hirudo medicinalis)."
+    },
+    {
+     "claim": "Wrong: ring-like segments (shared by all three)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-molluscs-and-annelids",
+     "note": "All annelids are segmented, so the ragworm does not lack it."
+    },
+    {
+     "claim": "Wrong: sucker at each end (leech only)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leech",
+     "note": "Earthworms have no suckers."
+    },
+    {
+     "claim": "Wrong: short bristles that grip the ground (earthworm and ragworm have them; leeches lack them)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-molluscs-and-annelids",
+     "note": "Setae in earthworms and polychaetes; leeches lack setae (OpenStax/Wikipedia Leech)."
+    },
+    {
+     "claim": "Context: the earthworm backs out of the slime ring, which takes its eggs and the partner's sperm and seals into a cocoon where fertilisation happens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Earthworm",
+     "note": "'The worm then backs out of the ring, and as it does so, it injects its own eggs and the other worm's sperm into it'; OpenStax: the clitellum 'produces a cocoon, within which fertilization occurs'."
+    }
+   ]
+  },
+  "2ddd51f3ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "FDA cleared medicinal leeches as a medical device in 2004",
+     "result": "ok",
+     "source": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K040187",
+     "note": "510(k) K040187 (Ricarimpex, Hirudo medicinalis) decided Substantially Equivalent on 21 June 2004, so 'cleared' is the right word. On 30 Dec 2024 regulation moved from CDRH to CBER, still as a 510(k) device; the stem is unaffected."
+    },
+    {
+     "claim": "Key: used after a finger or ear is sewn back on (venous congestion in replanted parts)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3933224",
+     "note": "Used when 'venous outflow cannot match the arterial inflow' to salvage 'replanted digits, ears, lips, and nasal tips' and flaps; Hackenberger and Janis 2019 (PMC7288891) agree."
+    },
+    {
+     "claim": "Wrong: a high fever that will not come down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hirudotherapy",
+     "note": "Historic bloodletting for fever and inflammation; leech use waned toward the end of the 19th century. Modern listed uses (microsurgery, varicose veins, thrombophlebitis, osteoarthritis) do not include fever."
+    },
+    {
+     "claim": "Wrong: a wound choked with dead flesh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maggot_therapy",
+     "note": "Debridement is maggot therapy (Lucilia sericata, the common green bottle fly: maggots 'consume necrotic tissue'), not leeches."
+    },
+    {
+     "claim": "Wrong: drawing out snakebite venom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hirudotherapy",
+     "note": "No medical use of leeches for snakebite in any source read."
+    },
+    {
+     "claim": "Context: tissue can die within hours; 5-15 mL per leech; oozes up to a day; antibiotics for gut bacteria (Aeromonas)",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7288891/",
+     "note": "Necrosis from venous congestion 'within a mere 3 hours'; 'consume 5-15 mL of blood during a feeding'; ooze 'up to 24 hours after leech removal'; Aeromonas cause 88% of leech-associated infections, prophylactic antibiotics usual."
+    }
+   ]
+  },
+  "cae65f7b28": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "American lobster and Atlantic horseshoe crab both live on the sea floor off New England",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_lobster",
+     "note": "Lobster: Labrador to Cape Hatteras, benthic, most abundant Maine to New Jersey. Horseshoe crab: US East Coast 'ranging from Maine to Florida', legs for 'locomotion on the sea floor' (Wikipedia Atlantic horseshoe crab)."
+    },
+    {
+     "claim": "Key: two pairs of antennae on the lobster (crustacean), none on the horseshoe crab (chelicerate)",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "note": "'Crustaceans typically possess two pairs of antennae'; 'The chelicerates have secondarily lost their antennae and hence do not have them'. Grokipedia Chelicerata: 'distinguished by the absence of antennae'; Grokipedia American lobster: 'long antennae and antennules'."
+    },
+    {
+     "claim": "Wrong choices (one/none, two/one, one/one) are each wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chelicerata",
+     "note": "Lobster has two pairs, horseshoe crab none; every other combination is false."
+    },
+    {
+     "claim": "Context: insect one pair; the horseshoe crab's first limbs are chelicerae, small pincers passing food to its mouth, the pair that forms a spider's fangs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atlantic_horseshoe_crab",
+     "note": "Chelicerae 'are used to pass food into the mouth'; OpenStax: insect head 'has one pair of sensory antennae'; Grokipedia Chelicerata: chelicerae are the first appendages and in spiders 'function as fangs'."
+    }
+   ]
+  },
+  "edc03161e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sea star moves on hundreds of tube feet, fixing each tip to the rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Water_vascular_system",
+     "note": "Asterias has up to about 1,000 tube feet."
+    },
+    {
+     "claim": "Key: water squeezed in from a bulb (ampulla) above the tube foot pushes it out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tube_feet",
+     "note": "The ampulla's muscles 'squeeze water from the ampulla into the connected podium, causing the podium to elongate'; Grokipedia: ampulla 'positioned above' each foot inside the body."
+    },
+    {
+     "claim": "Wrong: blood from a heart; seawater through its own tip; a chalky rod",
+     "result": "ok",
+     "source": "https://openstax.org/books/biology-2e/pages/28-7-superphylum-deuterostomia",
+     "note": "Water enters only via the madreporite; tube feet are hydraulic, with no heart-driven blood and no skeletal rod."
+    },
+    {
+     "claim": "Context: muscles push water back to shorten the foot; sieve plate on the back, ring canal, a canal down each arm; system in every echinoderm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Water_vascular_system",
+     "note": "Madreporite 'on the aboral (upper) surface', stone canal, ring canal, radial canal per arm; 'present across all five extant classes'. Retraction: podium muscles 'squeeze the water back into the ampulla' (Wikipedia Tube feet)."
+    },
+    {
+     "claim": "Context: the tip holds on with glue, not suction",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tube_feet",
+     "note": "Podia 'use a chemical adhesive (no suction)'; Hennebert, Santos and Flammang 2012, 'Echinoderms don't suck' (Zoosymposia 7: 25-32). Grokipedia Water vascular system still gives the suction myth; not followed."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys, wrong choices and contexts checked against Grokipedia first, then Wikipedia, OpenStax 2e and the original papers (Barber et al. 2015, Speiser et al. 2011, Wanninger et al. 2000, Denton and Gilpin-Brown 1966, Hennebert et al. 2012). Grokipedia errors not to follow: tube feet gripping by suction (Water vascular system page) and the siphuncle driving day-to-day rising and sinking (Siphuncle page). Optional polish only: Q1 context 'however small the sample' could read 'whatever the sample's size' (the paper says 'independent of sample size'). The FDA moved leech regulation from CDRH to CBER on 30 Dec 2024, still as a cleared device; the 2004 clearance stands."
+}

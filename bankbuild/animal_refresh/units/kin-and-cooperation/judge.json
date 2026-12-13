@@ -1,0 +1,83 @@
+{
+ "unit": "kin-and-cooperation",
+ "questions": {
+  "aa3f14b594": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "beae108355": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says Hamilton explained the workers' helping by how closely sisters are related and then says a mother shares half her genes with each daughter. A reasoning student sees the explanation only works if sisters share MORE than half, which rules out 'About one-half' and 'About one-quarter' without knowing the genetics, leaving a two-way guess between three-quarters and 'Very nearly all'.",
+     "fix": "Move 'A mother shares half her genes with each of her daughters' into the context (it already teaches the comparison). Without it, 'About one-half' (human sisters share half: M3) and 'About one-quarter' stay live, and the three-quarters key is still the basic fact of haplodiploidy."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'share three-quarters of her genes' is the usual school shorthand for a relatedness of 0.75 (genes shared by descent); all bees share most of their genes.",
+     "fix": "Optional: 'how many of her genes ... inherited from the same parents' or a context line: 'shared by descent from their parents'."
+    }
+   ]
+  },
+  "99ca623fe0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'a fact about the queen that weakens his case' rules out two choices by logic alone: 'She mates with one drone for life' would strengthen the case, and 'She lays nothing but fertilized eggs' (no drones at all) has nothing to do with it. Only 'a dozen or more drones' and 'again each spring' remain live, so the misconception the question should test (M4: a queen mates once with one male) is dead.",
+     "fix": "Ask the finding and let the context draw the consequence: 'W. D. Hamilton's case for the worker bee rested on worker sisters sharing one father. Later studies checked how a honeybee queen mates. What did they find?' Choices: 'She mates with a dozen or more drones' / 'She mates with one drone for life' / 'She mates again each spring of her life' / 'She mates only with drones from her own hive'. (Or keep 'weakens' and make every wrong choice one that would weaken the case if true, but is false.)"
+    }
+   ]
+  },
+  "2ab24f535c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7330f119a4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f03dd8466d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The contrast sentence says western young 'leave home to breed on ground of their own', which hands the student the missing piece: Florida young cannot get ground of their own, so 'Every territory nearby is already taken' follows from the stem's words with no scrub-jay fact.",
+     "fix": "'Young scrub-jays in the western United States usually leave home in their first year.' Optionally soften the key to 'Nearly all the scrub nearby is already held' (the sources say the habitat is saturated)."
+    }
+   ]
+  },
+  "d15013062c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The context's last sentence ('The sentry, long counted as a meerkat risking itself for the rest, watches from a safe spot...') reads as a debunking reveal, stated as fact after the team's view was attributed.",
+     "fix": "'Their sentries watched from safe spots and were usually first to escape a hunter, though many textbooks still count the sentry as helping at a cost.'"
+    }
+   ]
+  },
+  "c82155917a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'may bring up some blood into its mouth' reads as the donor's own mouth, and the key's 'that bat had given it' makes the reader sort out two pronouns.",
+     "fix": "Stem: 'may bring up some of its meal into the hungry bat's mouth'. Key: 'How much the hungry bat had fed it before' (adjust the other three to match: 'How closely related the two bats were' etc. stay)."
+    }
+   ]
+  },
+  "33b524a3f9": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Scope is covered: the worker's fatal sting, kin selection with Hamilton's three-quarters (Haldane's quip and Dawkins in the context), the evidence that complicates it (polyandrous queens, outbred Damaraland mole-rats), helpers at the nest, Belding's squirrels, meerkat sentinels, and reciprocity in vampire bats and chimpanzees; the olive baboons are rightly left out as unsourced. The honeybee carries three of nine questions and two of them lean on Hamilton's haplodiploidy case; acceptable, since the second tests the evidence against the first. Kin-selection logic is this grade's skill, but three stems state a premise that lets the theory alone pick the key (beae108355, 99ca623fe0, f03dd8466d); the fixes keep the misconception choices live. Every open question is told as open (Nowak's challenge is not needed at this level; the haplodiploidy debate, the mole-rats and chimp score-keeping are). No overlap with T2 insect-societies (daughters, jobs, drones), T2 how-prey-escape (meerkat calls), T2 parasites-and-hosts (lapping blood), T3 animal-societies (the meerkat matriarch's evictions), T3 how-animals-communicate or T4 genes-and-surroundings (royal jelly); the sting question keys where the sting tears out (a mammal), not barbs as such. No science or other-bank overlap found."
+}

@@ -80,3 +80,7 @@ M6. Birds sweat (F17: they have no sweat glands; vultures and storks wet their l
 M7. Any animal that has sweat glands sweats whenever it is hot (F15: kangaroos sweat only when exercising).
 M8. A beehive is as warm or cool as the weather (F11-F14: the colony holds the brood at 33-36 °C by water, fanning and heater bees).
 M9. A fever is only damage the germs do (F20-F21: in the iguanas the fever helped them survive).
+
+## Added at the revision (2026-12-12)
+
+F27. In swordfish and other billfishes the heater lies in the superior rectus, "one of the muscles that would normally move the eyeball" (Wikipedia, Heater cell). In people the superior rectus's main action is to raise the eye (Wikipedia, Superior rectus muscle); its action in fish was not confirmed, so the context says only that it is one of the muscles that move the eye. Sources: https://en.wikipedia.org/wiki/Heater_cell ; https://en.wikipedia.org/wiki/Superior_rectus_muscle

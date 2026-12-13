@@ -1,0 +1,109 @@
+{
+ "unit": "inborn-behaviour",
+ "questions": {
+  "030eeced04": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The closing question, 'Which kind of inborn behaviour is this change in how much they move?', restates the definition of a kinesis (an undirected change in how much an animal moves), and 'move' points at 'kinesis' through its root (kinetic, motion) for any student who knows 'kinetic energy'. It also tells the student up front that the behaviour is not steering, which disarms the taxis lure (M2: the woodlouse heads for the damp) that the question exists to test.",
+     "fix": "Describe the observation and ask for the kind, without the definition: '...In dry air they were very active; the damper the air, the larger the share of them lying still at any moment, so they ended up in the damp. Which kind of inborn behaviour is their lying still in damp air?' Taxis stays a live lure, and the 'lying still' anchor keeps Gunn's separate avoiding reaction (hygrophobotaxis) from making taxis a second right answer."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'In dry air nearly all of them kept on the move' sharpens Gunn's result: his abstract says only that the woodlice were 'very active in dry air' with a 'steadily increasing proportion' inactive as humidity rose (the fact-checker could not confirm 'nearly all').",
+     "fix": "'In dry air they were very active' (the lead's fact-check fix)."
+    }
+   ]
+  },
+  "c782c3fbc9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'circle a lamp for hours' is unsourced: the paper's field tracks lasted seconds and its lab trials up to 30 minutes, and many moths settle and sit still under lights.",
+     "fix": "Drop 'for hours': 'Moths and many other night-flying insects circle a lamp, and some crash.'"
+    }
+   ]
+  },
+  "fad8f2bdb8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem opens by saying the breeding male 'turns red on his throat and belly', then offers one lifelike model with no red against shapes painted red: a test-wise student reasons 'rivals are red, so the red ones' without knowing the sign-stimulus result. And 'Which did the males attack?' presupposes that some model was attacked, so 'None of the models, fake as they were' is dead.",
+     "fix": "Move the red breeding colours to the context and ask openly: 'In the breeding season a male three-spined stickleback guards the stream bed around his nest and drives off other males. Niko Tinbergen set models into such territories: one a lifelike stickleback painted plain grey, the others crude shapes, hardly like a fish at all, painted red underneath. How did the males treat the models?' Choices: 'Attacked the crude red-bellied shapes' / 'Attacked the lifelike grey fish' / 'Attacked every model alike' / 'Attacked none of the models'."
+    }
+   ]
+  },
+  "bc34d53099": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "35800aa0aa": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Choices name the comparison two ways ('the lifelike head' in two, 'the head' in one).",
+     "fix": "'Pecked it about as much as the lifelike head', or shorten all three to 'the head'."
+    }
+   ]
+  },
+  "df5bc296e2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'may lie there for days before her sisters do anything with her body' is false: Wilson, Durlach and Roth (1958) report corpses in the nest were 'frequently licked and moved about' for those days before being carried out (the fact-checker's error).",
+     "fix": "'...may lie in the nest for days before her sisters carry her out.' (the lead's fact-check fix)"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'refuse pile' is an uncommon phrase for a 9th grader.",
+     "fix": "'Carried them, alive, out to the colony's rubbish heap' (and the same words in the context)."
+    }
+   ]
+  },
+  "38bb3cc8ef": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d621e0a029": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'the cover she had left behind' suggests the moth left it herself; Fabre moved her. 'Back out of the window at once' is the weakest of the three wrong choices.",
+     "fix": "'To the empty cover she had been kept under'; optionally 'Out of the window after one pass round the room'."
+    }
+   ]
+  },
+  "18513eadea": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The context tells the berry-failure account as settled ('When the northern crop fails ... in a year of plenty few come at all'), but Svein Dale (Journal of Ornithology, 2023; up to 41 years of counts) found most irruptions came after ABUNDANT northern rowan crops, contrary to the common view: research in progress stated as settled. The key ('how the rowan berry crop fares') survives either account.",
+     "fix": "Context: 'Bird books long said they pour south when the northern crop fails, above all after a good breeding year; a 2023 study of 41 years of counts found the link more tangled, with many irruptions after a big crop that later ran out.' Keep the facultative-migration sentence."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says numbers swing from winter to winter, and day length is the same every year, so 'How early in autumn the days grow short' cannot explain the swings (dead to a reasoning student). It also leaves the key as the only food or living-world choice against three weather-and-light choices.",
+     "fix": "Replace the day-length choice with another year-to-year living factor that is false: 'How many hawks hunt the north woods that year'. Keep cold and snow as the escape-the-cold lures (M7)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Scope is covered: kinesis (woodlice), taxis (the dorsal light response at lamps), three sign-stimulus and fixed-action-pattern cases (stickleback, goose, gull chick), three pheromone questions (the ants' corpse scent, bombykol, Fabre's eggar) and facultative migration (waxwings). Reflexes, first on the map line, are only a wrong choice; acceptable at 9 questions. Tinbergen leads or co-leads three stems (stickleback, goose, gull): fine for the field's founder, but vary the openings in the revise. The two moth sex-pheromone questions (bombykol, Fabre) key different facts; the bombykol stem states that a female's scent draws males, which is Fabre's lesson; that is tolerable, since questions are asked one at a time. No lower-tier key is re-asked: T3 tamed-animals keys the silk moth male walking to the female and T1 animals-that-help-plants keys waxwings swallowing berries whole, both different from these keys; imprinting stays with kinds-of-learning. No science, cooking, geography, history, theology or trivia question keys these facts (searched their stems and answers for the unit's animals and scientists). Four fact-check fixes from the lead's notes are due in the revise (030eeced04, c782c3fbc9, df5bc296e2, 18513eadea)."
+}

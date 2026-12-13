@@ -1,0 +1,100 @@
+{
+ "unit": "keeping-steady",
+ "questions": {
+  "84f85579b5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "19d03370a8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Its eyes and brain stay 10 to 15 °C warmer than the sea' turns a maximum into a constant: Fritsches, Brill and Warrant (2005) give 'up to' 10-15 °C, reached when the fish hunts in deep cold water; near the warm surface the gap is far smaller (the fact-checker's error).",
+     "fix": "'Its eyes and brain can run up to 10 to 15 °C warmer than the sea around them' (the lead's fact-check fix)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context's 'a muscle that rolls the eye' is loose for the superior rectus.",
+     "fix": "'a muscle that turns the eye upward'."
+    }
+   ]
+  },
+  "28853ba664": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "76adcc6288": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'many workers left the hive' shows the entrance was still open, which rules out 'An entrance that let air into the hive', the one other cooling-related choice. 'The pollen the nurse bees feed the young' has nothing to do with cooling, so a student who thinks only 'what cools a hive: air or water?' is left with water alone.",
+     "fix": "Keep the stem and replace the two weak choices with false but cooling-related ones: 'The shade over the hive's glass walls' and 'The honey the fanning bees burn for fuel' (keep the entrance only if 'many workers left the hive' is cut)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'rose from about 3 grams every half hour to about 23' reads as the rate just before the water was taken; 3.2 g was the cool hive's rate.",
+     "fix": "'rose from the cool hive's 3 grams or so every half hour to about 23'."
+    }
+   ]
+  },
+  "8ffc35a961": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "441c20b3e1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'where water is scarce' nudges toward a choice that saves water, and 'Kangaroos have sweat glands' weakens 'Neither'.",
+     "fix": "Optional: move 'where water is scarce' into the context (it already explains the water saving)."
+    }
+   ]
+  },
+  "1c4ca4509f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'As the liquid dries it cools' quietly rules out preen oil, which does not dry by evaporation; the Daniel Hatch clause adds nothing to what is asked.",
+     "fix": "Optional: drop the Hatch clause from the stem (keep him in the context) and replace the oil choice with 'Rainwater it soaks up in its leg feathers'."
+    }
+   ]
+  },
+  "29f0cc4fb9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "181c1f9a7c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Its skin sweats the salt out through tiny pores' is the weakest choice (a fish sweating).",
+     "fix": "Optional: 'It stores the extra salt away in its liver' (false and plausible to a student who has not met gill salt pumps)."
+    }
+   ]
+  },
+  "8ac3fdb7cb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem measures 'oxygen use', the choices speak of 'heat'; a 9th grader may not link the two.",
+     "fix": "'made the animal's oxygen use, and so the heat it makes, climb'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every scope item is keyed: countercurrent legs (mallard), the swordfish's eye-muscle heater, the white shark's steady stomach, the colony's water cooling and its heater bees, the kangaroo's exercise-only sweat (licking in the context), the vulture's legs, the iguana's behavioural fever, the salmon's gill salt pump, and the hibernating marmot's lowered set point. The two honeybee questions key the colony's control (water, empty-cell heaters), not one bee's shiver, as the lead asked; the iguana keys behaviour, not Cowles and Bogert's food economy (science T4); the white shark stands in for the tuna, whose heat-trapping net cooking owns. No overlap found with T3 warm-and-cold-blooded (shrew, bumblebee, dog, horse, elephant, python, leatherback, penguin thermal picture), T3 rhythms-of-day-and-year, T4 surviving-extremes, T5 bodies-built-for-water (the albatross's brine appears only as a wrong choice in the salmon question) or T5 body-systems-across-phyla (planarian flame cells), nor with the science bank (its fever and reflex questions are human). Shivering, panting and fluffing appear only in contexts, which is right since T3 keys them. One fact-check fix (swordfish 'up to') and one choice repair (the bee water question) stand between this unit and a pass."
+}
