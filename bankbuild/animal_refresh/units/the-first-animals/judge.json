@@ -1,0 +1,101 @@
+{
+ "unit": "the-first-animals",
+ "questions": {
+  "86740362c1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Ediacaran' is used without being taught; a 9th grader may not know it is the age just before the Cambrian.",
+     "fix": "'Dickinsonia, a flat, quilted oval of the Ediacaran sea floor, the age just before the Cambrian, lived about 558 million years ago.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Which molecule settled the argument?' states as closed what the context rightly hedges (Welander's caveat that only animals are known to make cholesterol).",
+     "fix": "'Which molecule in them did most researchers take to settle the argument?'"
+    }
+   ]
+  },
+  "76e5eaa241": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "07a4ac4457": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8b7bb40a3e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem prints 'Anomalocaris', whose '-caris' means shrimp (the context says so); a student who knows the root reads the key from the name. Rare at grade 9.",
+     "fix": "Optional: call it 'a great hunter of the Cambrian seas' in the stem and name Anomalocaris only in the context."
+    }
+   ]
+  },
+  "89f5ec7f84": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's method rules out two choices: 'the force of a strike' kills 'Tiny plankton strained from the water' and 'Dead animals scavenged from the sea floor', and 'how the arm moved through water' points at 'in open water', leaving the key against the one famous alternative, trilobites, which a test-wise player sets aside because the question exists.",
+     "fix": "Cut the water clause and make the choices a two-by-two of prey and place: stem '...built a 3D computer model of one of its arms and tested how it would hold up and move. What prey did they conclude the arms were built for?' Choices: 'Soft-bodied swimmers in open water' / 'Hard-shelled swimmers in open water' / 'Soft-bodied crawlers on the sea floor' / 'Hard-shelled trilobites on the sea floor'. The context keeps the fragile spines and the outstretched arms that cut the water best, and that the diet is an inference."
+    }
+   ]
+  },
+  "e0e5fac313": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "10addcd638": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's picture (propped on 'stiff, pointed stilts', soft 'tentacles' in scare quotes on its back) plus 'redraw' lets a player reason that the redrawing changed how it stood and pick the only walking choice, 'Its walking legs', with no knowledge of Hallucigenia; gills, feeding arms and feelers are all tentacle-like and fall together.",
+     "fix": "Key the 2015 back-to-front finding instead, which no stem clause gives: 'Hallucigenia was first drawn upside down, walking on its spines while its legs waved in the water. Martin Smith and Jean-Bernard Caron showed in 2015 that it had been drawn back to front as well. What had been taken for its head?' Choices: 'A dark stain squeezed out as it decayed' / 'The tip of its curled-up tail' / 'A smaller animal lying beside it' / 'A clump of mud pressed against it'. The context then tells the 1991 flip (Ramsköld and Hou) and the real head's eyes and ring of teeth."
+    }
+   ]
+  },
+  "a8e7b53272": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'V-shaped blocks of muscle' is the only choice with an exact shape, and cooking T4 (why-fish-flesh-flakes-and-cooks-in-minutes) says in its stem that a lancelet's muscle blocks make a plain 'V', which a player may tie to a chordate.",
+     "fix": "Optional: give each wrong choice an equally exact shape ('Overlapping plates of armour' / 'Paired slits for breathing' / 'Rings of yearly growth'), or move 'V-shaped' to the context."
+    }
+   ]
+  },
+  "732c4b23be": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the most technical choice ('oxygen and sulfate'), and why sulfate matters to decay is not taught in the stem, so a 9th grader may pick it as the science-sounding one.",
+     "fix": "Optional: 'A seal that starved the decay microbes of what they need', with oxygen and sulfate named in the context."
+    }
+   ]
+  },
+  "c31ad38d4d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Same way of feeding as the-animal-phyla's Trichoplax question (7d77aaee2e, 'It digests them under its body, then soaks them up'); 'By soaking food up through its underside' keys it a second time (lead's note). This unit already has a Dickinsonia question (cholesterol), the feeding here is an inference from a missing gut, and Trichoplax's was watched in living animals, so this is the one to re-key.",
+     "fix": "Re-key on a scope animal still unkeyed: Marrella (F25: the commonest animal of Walcott's quarry, over 25,000 specimens, nicknamed the 'lace crab', shown by Whittington in 1971 not to be a trilobite), or Wiwaxia (F24: covered in rows of overlapping scales with two rows of spines, a feeding organ of backward-pointing teeth likened to a mollusc's radula, its place still argued). Tag it past; either spreads the animals and moves the unit toward its plan of nine past questions."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions, no answer keyed twice; strands past 7, bodies 2, kinds 1 against the plan's past 9, kinds 1. Two Dickinsonia and two Anomalocaris questions on distinct facts; re-keying the Dickinsonia feeding slot (c31ad38d4d, the lead's overlap with Trichoplax) on Marrella or Wiwaxia fixes the overlap, spreads the animals and adds a past question. Scope covered: Dickinsonia shown an animal by cholesterol, Kimberella's grazing marks, trilobite calcite lenses, Anomalocaris (the shrimp mistake and the 2023 prey model), Opabinia (the laughter in the stem, its place keyed), Hallucigenia, Pikaia, Burgess-type preservation. No overlap found with science (its Cambrian mention is Haldane's rabbits), geography (Everest's trilobites and Precambrian Roraima key other facts; the Burgess Shale is only an address here), history, theology, trivia or cooking (cooking T4's stem names a lancelet's V-shaped muscle blocks; see a8e7b53272). T1 fossils-and-lost-animals and T3 which-animals-lived-when key trilobites' span, kin and neighbours, not their eyes. No fact-check has run on this unit yet; my accuracy notes are flags only (86740362c1's 'settled')."
+}

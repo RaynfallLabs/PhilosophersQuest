@@ -1,0 +1,132 @@
+{
+ "unit": "the-animal-phyla",
+ "questions": {
+  "7d77aaee2e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem hands over the solution: with 'no mouth and no gut', and 'when it slides onto a patch of algae, it stops', the only choice that fits an animal resting on top of its food is 'It digests them under its body'; straining food from the water and stinging along its rim no longer fit an animal lying on the algae.",
+     "fix": "Cut the stopping clause and keep the challenge: '...no nerve cells, no muscles, no mouth and no gut. It glides over the sea floor on beating hairs, grazing on films of algae. How does it eat the algae?' Keep the four choices; the stop, the bursting granules and the pause go to the context."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "'first seen in 1883 in a seawater aquarium in Graz' is a discovery note stapled in front of a feeding question; it adds length and nothing the question uses.",
+     "fix": "Drop it from the stem; the card can keep it."
+    }
+   ]
+  },
+  "912d825420": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem says 'the old order', the choices say 'old groupings'; in a long, technical stem a 9th grader must map one onto the other.",
+     "fix": "Use one word throughout: '...and compared which genes sit together in groupings. Once two chromosomes fuse and mix their genes, the old groupings almost never come back.'"
+    }
+   ]
+  },
+  "33f6028da9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'and the jelly is mostly water' rules out 'Three, with the jelly as the middle one' for anyone who reads the next sentence's 'three layers of cells': water is not a layer of cells, so a stem clause kills a wrong choice.",
+     "fix": "Cut the clause: 'A moon jellyfish's bell is mostly clear jelly. An earthworm's body grows from three layers of cells laid down in the embryo...' The context already explains that the mesoglea is mostly water."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context 'with few cells': the moon jellyfish's mesoglea holds relatively many amoeboid cells for a cnidarian (fact-check note).",
+     "fix": "'a mesh of water and protein fibres with scattered cells, not a third layer'."
+    }
+   ]
+  },
+  "0caf4e5907": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'built with a left side and a right side' lightly pairs with the only answer built in twos ('Two knots..., two cords...'). Knowledge still decides it, since a bilateral animal may have one cord (the lancelet choice).",
+     "fix": "Optional: drop the sentence; the pond scene and the question stand without it."
+    }
+   ]
+  },
+  "868e962d2e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "260ed0006b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context 'The five-part body comes late in a sea star's life' is wrong: it forms at metamorphosis, weeks to months after hatching, early in a life of years (fact-check error).",
+     "fix": "'The five-part body comes only after the larva settles, which is why biologists class echinoderms with the bilateral animals, not with the round jellyfish.'"
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Which larval side becomes the mouth side goes beyond a first biology course, which teaches 'bilateral larva, radial adult'; acceptable at T5 because the stem teaches the frame, but the grade note claims more than the course shows.",
+     "fix": "Grade note: 'A first biology course teaches that echinoderms are bilateral as larvae and radial as adults; this question shows how the change happens.'"
+    }
+   ]
+  },
+  "9b0a03b3e7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context 'in the protostomes ... it typically becomes the mouth': the blastopore's fate is highly variable among protostomes (fact-check note).",
+     "fix": "'...it often becomes the mouth'."
+    }
+   ]
+  },
+  "592a0c8575": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem gives away another key in this unit: 'It sheds its cuticle as it grows, and gene studies put it among the molting animals, kin to roundworms and insects' is d98ce6dd63's answer (the roundworm and the grasshopper both molt).",
+     "fix": "Rewrite the setup without it (see the next fix); molting goes to the context."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem also names 'the protostomes, \"first mouth\"' beside 'the first opening into the embryo's gut', which tells a reader that the great split is drawn by what the first opening becomes (9b0a03b3e7's key), and it builds the expectation ('first mouth') that the mirror choices then break, so a test-wise player picks the twist. (Lead's check: the two first-opening questions are distinct facts, the rule and one protostome that breaks it, once this stem stops naming the rule.)",
+     "fix": "'Priapulus caudatus is a worm that burrows in the mud and sand of the sea floor, and gene studies put it on the same great branch of the animals as the octopus and the earthworm. José María Martín-Durán and Andreas Hejnol's team followed its embryos. What did the first opening into the embryo's gut become?' Keep the four choices; 'first mouth', the molting and Martindale go to the context."
+    }
+   ]
+  },
+  "d98ce6dd63": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'What do the roundworm and the grasshopper both do as they grow?': 'as they grow' fits only molting (breathing through tubes and pumping blood are not things done 'as they grow'), and 'apart from earthworms and snails' rules out 'repeated segments' for anyone who knows an earthworm is segmented (T2 worms keys 'Segmented worms' as a group). The answer falls out of the stem's own words.",
+     "fix": "Drop the growth cue and swap the segments choice: '...Yet gene studies since 1997 put both on one great branch of the animals. Which of these do both of them do?' Choices: 'Shed their whole outer covering from time to time' / 'Breathe through tubes along their sides' / 'Pump blood with a heart along the back' / 'See with eyes built of many lenses' (each wrong choice is a grasshopper trait a roundworm lacks)."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'apart from earthworms and snails' also gives away 21e82d95d2's key (the earthworm's nearer kin are snails, clams and octopuses) and puts roundworms with insects, killing a wrong choice there too.",
+     "fix": "Drop 'apart from earthworms and snails' from the stem (the rewrite above does); 'Earthworms and snails grow without molting' can stay in the context."
+    }
+   ]
+  },
+  "21e82d95d2": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions on ten facts; no answer keyed twice; strands kinds 8, bodies 1, past 1 (plan kinds 9, bodies 1): fine. The scope is well covered: tissues (Trichoplax), the root of the tree, two layers or three, cephalization, the three body cavities, symmetry in the sea-star larva, the blastopore split and a protostome that breaks it, the molting branch, the annelids moved. The main fault is within-unit giveaways: the Priapulus stem (592a0c8575) gives the molting key (d98ce6dd63) and the blastopore key (9b0a03b3e7); the molting stem gives the earthworm-and-snail key (21e82d95d2). Lead's overlaps: keep Trichoplax's feeding here (watched in living animals by Smith's team; the unit's one bodies question) and have the-first-animals re-key its Dickinsonia feeding question (c31ad38d4d). The comb-jelly root (912d825420) does not overlap simpler-invertebrate-phyla, which asks no comb-jelly question. The planarian's nerve cords and the moon jelly's layers do not repeat body-systems-across-phyla's one-opening gut, flame cells, canals or nerve net. Fact-check fixes to apply: the sea-star larva context (260ed0006b); optional 'often' (9b0a03b3e7), 'scattered cells' (33f6028da9) and Hejnol (592a0c8575)."
+}
