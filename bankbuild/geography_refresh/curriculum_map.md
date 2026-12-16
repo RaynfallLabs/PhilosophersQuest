@@ -23,7 +23,7 @@ Built 2026-12-16 for the grade-aligned geography bank. The five tiers are school
 | 9 | T5 | 3 | 4 | 4 | 8 | 5 | 24 | 0 | 0 |
 | **All** | | 32 | 26 | 19 | 31 | 21 | 129 | 33 | 2 |
 
-'US lines' counts the lines about the United States, 'Half US' the lines half about it (the config's US share: about two in five T1 questions and about half of T4; T2, T3 and T5 keep the world in front).
+'US lines' counts the lines about the United States, 'Half US' the lines half about it (the config's US share: about two in five T1 questions and about two-thirds of T4; T2, T3 and T5 keep the world in front).
 
 ## Grade 5 (Tier 1)
 
