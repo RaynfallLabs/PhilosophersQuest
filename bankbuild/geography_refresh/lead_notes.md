@@ -144,3 +144,18 @@ usage; otherwise it. A country is it. Never singular "they".
   G6.L1 and G6.H6; why-the-dry-places-are-dry G7.C2; india-and-the-monsoon G7.L3
   and G7.C3; lines-on-the-land G8.M2; map-projections G9.M1. A later T5 unit on
   the grid (G9.M3) must not re-key the New York to Tokyo great-circle route.
+
+## Records that may change (2026-12-16, from the T2 recheck)
+
+- Never key or state in a stem a "largest / longest / tallest" record that a
+  project under way could break soon (La Paz's cable cars against Mexico City's
+  new line, due 2027; the tallest building; the most populous city). Say "one
+  of the longest" in the context, or choose a fact that will stay true.
+
+## Cards (2026-12-16, batch 901)
+
+- A card whose lesson IS a set of named things (the five US regions, the
+  continents, the compass points) may name every member of the set, even when
+  two of them are one question's wrong choices: each is taught with its own
+  trait, so naming them teaches rather than leaks. Elsewhere the rule stands:
+  never name two of one question's wrong choices.

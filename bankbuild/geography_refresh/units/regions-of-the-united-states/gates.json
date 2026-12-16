@@ -1,8 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "names no line of the curriculum map"
- ],
+ "unit": [],
  "questions": {
   "1d1e4c21c4": {
    "fail": [],
@@ -31,7 +29,8 @@
   "82aa59c30b": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=27 jaccard=1.00"
    ],
    "info": [],
    "flag": []
@@ -88,5 +87,5 @@
    "flag": []
   }
  },
- "n_fail": 1
+ "n_fail": 0
 }

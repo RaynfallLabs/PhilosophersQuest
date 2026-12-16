@@ -1,0 +1,78 @@
+{
+ "unit": "map-projections",
+ "questions": {
+  "3a91ca8100": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://nauticalcharts.noaa.gov/learn/nautical-cartography.html",
+    "https://grokipedia.com/page/Mercator_projection",
+    "https://en.wikipedia.org/wiki/Mercator_projection",
+    "https://grokipedia.com/page/Azores"
+   ]
+  },
+  "33e993ba7a": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mercator_projection",
+    "https://en.wikipedia.org/wiki/Robinson_projection",
+    "https://grokipedia.com/page/Winkel_tripel_projection",
+    "https://grokipedia.com/page/North_Pole"
+   ]
+  },
+  "ef87003a44": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Gall–Peters_projection",
+    "https://en.wikipedia.org/wiki/Gall%E2%80%93Peters_projection"
+   ]
+  },
+  "3f0f9e5b32": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Gall–Peters_projection",
+    "https://grokipedia.com/page/Africa",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  "0d79396863": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Robinson_projection",
+    "https://en.wikipedia.org/wiki/Winkel_tripel_projection"
+   ]
+  },
+  "e3a1f21946": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_the_United_Nations",
+    "https://grokipedia.com/page/Flag_of_the_United_Nations",
+    "https://grokipedia.com/page/Azimuthal_equidistant_projection"
+   ]
+  },
+  "5c16ddad6b": {
+   "verdict": "pass",
+   "why": "Note for the lead, not a fail: my own great-circle computation (JFK to Haneda, sphere) gives 10,875 km, a top latitude of about 69.9 N near 145 W, landfall on Alaska's Beaufort coast and exit over the Lisburne Peninsula, so the path crosses Alaska's land inside the Arctic Circle and stays far from Greenland, California and Hawaii. Eastbound flights often ride the jet stream farther south; 'fly close to' holds for the westbound and the context hedges with the winds.",
+   "sources": [
+    "https://grokipedia.com/page/Great-circle_navigation",
+    "https://www.mightytravels.com/2025/02/the-great-circle-paradox-why-flying-straight-from-new-york-to-tokyo-takes-you-over-alaska/"
+   ]
+  },
+  "e8430609e5": {
+   "verdict": "pass",
+   "why": "Note for the lead, not a fail: 'draw the whole world ... on a version of Mercator's projection' is loose. Web Mercator stops at about 85 degrees (the unit's own pole question teaches that), and desktop Google Maps has zoomed out to a 3D globe since August 2018. The key and the teaching stand; a light wording such as 'draw their flat maps of the world' would make it exact.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Web_Mercator_projection",
+    "https://www.engadget.com/2018/08/03/google-maps-globe-mode/",
+    "https://grokipedia.com/page/Shibuya_Crossing",
+    "https://grokipedia.com/page/Mercator_projection"
+   ],
+   "lead_note": "Lead applied the rechecker's own wording fix after the pass: 'draw their flat maps of the world' for 'draw the whole world'."
+  }
+ }
+}

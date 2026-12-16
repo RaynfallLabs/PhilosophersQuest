@@ -200,7 +200,7 @@
    "tier": 5,
    "topic": "map-projections",
    "strand": "maps",
-   "question": "Crowds pour across Tokyo's Shibuya Crossing, one of the busiest in the world, each time the traffic stops. Google Maps, OpenStreetMap and most other online maps draw the whole world, the crossing included, on a version of Mercator's projection. What does that projection keep true?",
+   "question": "Crowds pour across Tokyo's Shibuya Crossing, one of the busiest in the world, each time the traffic stops. Google Maps, OpenStreetMap and most other online maps draw their flat maps of the world, the crossing included, on a version of Mercator's projection. What does that projection keep true?",
    "answer": "The angles where any two streets meet",
    "choices": [
     "The angles where any two streets meet",
@@ -248,7 +248,7 @@
    "old_hash": "af8c6683fe",
    "why": "Fact-check uncertain and judge (medium): 'about half a world apart' was loose (10,900 km is not opposite sides of the globe) and airliners only fly close to the great circle. The stem now gives the distance, says nonstop airliners fly close to the shortest path, and asks which land that path crosses; the context says flights bend with the winds and that the path goes inside the Arctic Circle over northern Alaska (computed, F32)."
   },
-  "61ce12691d": {
+  "e8430609e5": {
    "old_hash": "8bff18f77a",
    "why": "Judge (high): asked what the map keeps 'as a user zooms in on the crossing', only the key was about the crossing, and 'even diagonally' and 'street maps' pointed at street angles. The stem now says the online maps draw the whole world, the crossing included, asks what the projection keeps true, and drops 'diagonally' and 'street'. Judge (low): the context says the web version is conformal 'or very nearly' (F33)."
   }
