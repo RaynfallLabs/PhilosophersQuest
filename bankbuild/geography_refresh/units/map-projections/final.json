@@ -1,0 +1,258 @@
+{
+ "unit": "map-projections",
+ "questions": [
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "maps",
+   "question": "Most sea charts are still drawn on the projection Gerardus Mercator made for sailors in 1569. A captain bound from Lisbon to the Azores, volcanic islands far out in the North Atlantic, spreads such a chart out with a ruler and pencil to plan the run. What can she trust the chart to show?",
+   "answer": "Compass courses as straight lines",
+   "choices": [
+    "Compass courses as straight lines",
+    "Shortest routes as straight lines",
+    "All distances at a single scale",
+    "Every island at its true size"
+   ],
+   "context": "Any straight line on a Mercator chart is a steady compass course, so the captain can hold one heading the whole way. It is not the shortest route, which on the globe is a great circle and looks curved on the chart, and the chart's scale grows toward the poles, so neither distances nor sizes stay true everywhere.",
+   "facts": [
+    "F2",
+    "F3",
+    "F5",
+    "F11",
+    "F26",
+    "F29"
+   ],
+   "hook": "Mercator's chart, made for sailors; planning a run out to the volcanic Azores",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Why Mercator suited sailors is the classic first case."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "land",
+   "question": "Greenland, the world's largest island, lies mostly buried under a sheet of ice between the Arctic and North Atlantic oceans. On a Mercator map of the world it looks about as big as Africa. How many times larger is Africa really?",
+   "answer": "About fourteen times as large",
+   "choices": [
+    "About three times as large",
+    "About seven times as large",
+    "About fourteen times as large",
+    "About a hundred times as large"
+   ],
+   "context": "Africa covers about 30 million square kilometres and Greenland about 2.2 million, so Africa is about fourteen times larger. Mercator's map stretches land more and more toward the poles, which swells icy Greenland until it rivals a whole continent.",
+   "facts": [
+    "F5",
+    "F7",
+    "F8"
+   ],
+   "hook": "Greenland, the world's largest island, under its ice sheet",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Greenland against Africa is the textbook example of Mercator distortion."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "maps",
+   "question": "The North Pole lies on shifting sea ice in the middle of the Arctic Ocean, at the one spot on Earth where every direction is south. Where does a Mercator map of the world draw it?",
+   "answer": "Nowhere: it is infinitely far up",
+   "choices": [
+    "Nowhere: it is infinitely far up",
+    "At one point in the middle of the top",
+    "As a line along the whole top edge",
+    "As a small circle near the top edge"
+   ],
+   "context": "Mercator's stretch grows without limit toward the poles, so the pole itself would lie infinitely far off the top, and every Mercator map is cut off short of it. The top edge of a printed Mercator map is a line of latitude where the mapmaker stopped, not the pole. The Robinson and the Winkel tripel do stretch the pole into a line.",
+   "facts": [
+    "F6",
+    "F19",
+    "F20",
+    "F22"
+   ],
+   "hook": "the North Pole on the drifting ice of the Arctic Ocean",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Why a Mercator map cannot show the poles is part of reading its distortion."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "maps",
+   "question": "Arno Peters unveiled a world map at a press conference in Bonn in 1973 and called it fairer than Mercator's to the countries of Africa, South America and the other lands near the equator. Cartographers pointed out that a Scottish clergyman, James Gall, had described the same map in 1855. What does the Gall-Peters map show correctly?",
+   "answer": "The true sizes of the lands",
+   "choices": [
+    "The true sizes of the lands",
+    "The true shapes of the lands",
+    "The true sizes and shapes alike",
+    "The true distances between lands"
+   ],
+   "context": "The Gall-Peters is an equal-area map: every land keeps its true size beside the others, so Africa and South America look as large against Europe as they really are. No flat map keeps sizes and shapes true at once, and its critics answered that this one bends shapes badly; in 1989 and 1990 seven North American geographers' groups rejected all rectangular world maps, Mercator's and Peters's alike.",
+   "facts": [
+    "F1",
+    "F13",
+    "F14",
+    "F15",
+    "F16"
+   ],
+   "hook": "the Peters map, promoted as fairer to Africa and the tropics",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. The Peters map debate is the standard way equal-area maps are taught."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "maps",
+   "question": "Africa is larger than the United States, China and India put together, and the equator crosses it near its middle. On the Gall-Peters world map, how does the outline of Africa compare with its outline on a globe?",
+   "answer": "Stretched tall and narrow",
+   "choices": [
+    "Stretched tall and narrow",
+    "Squashed short and wide",
+    "Shrunk, but true in shape",
+    "Just as it is on a globe"
+   ],
+   "context": "The Gall-Peters keeps every land at its true size, but near the equator it stretches lands north to south and squeezes them east to west, so Africa looks long and narrow. Near the poles the stretch turns the other way, and Greenland looks wide and flat.",
+   "facts": [
+    "F8",
+    "F14",
+    "F17",
+    "F28"
+   ],
+   "hook": "Africa, larger than the United States, China and India together, crossed by the equator",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Equal-area maps bending shapes is the other half of the Peters lesson."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "maps",
+   "question": "National Geographic drew its world maps on the Robinson projection from 1988, then switched to the Winkel tripel in 1998. What do both projections do to the sizes and shapes of the lands?",
+   "answer": "Sizes bent, shapes bent",
+   "choices": [
+    "Sizes bent, shapes bent",
+    "Sizes true, shapes bent",
+    "Sizes bent, shapes true",
+    "Sizes true, shapes true"
+   ],
+   "context": "The Robinson and the Winkel tripel are compromise maps: neither keeps sizes nor shapes exactly true, but each bends both only a little, so the whole world looks about right. Oswald Winkel named his map 'tripel', German for triple, for the three kinds of distortion he tried to keep small.",
+   "facts": [
+    "F1",
+    "F19",
+    "F20"
+   ],
+   "hook": "National Geographic's world maps, the Robinson and then the Winkel tripel",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Compromise projections such as the Robinson and the Winkel tripel are the third family it names, beside conformal and equal-area maps."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "places",
+   "question": "The emblem on the United Nations flag is a round map of the world wrapped in two olive branches, an ancient sign of peace. Like every azimuthal map, it spreads the lands out around one chosen point. Which point lies at its centre?",
+   "answer": "The North Pole",
+   "choices": [
+    "The North Pole",
+    "The South Pole",
+    "New York City",
+    "Greenwich, London"
+   ],
+   "context": "It is an azimuthal equidistant map centred on the North Pole: distances out from the pole are true, and the lands spread around the Arctic in a ring. The map stops well short of the far south, so Antarctica, which lies all around the South Pole, is left off.",
+   "facts": [
+    "F1",
+    "F21",
+    "F30",
+    "F31"
+   ],
+   "hook": "the United Nations flag, its world map wrapped in olive branches for peace",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. An azimuthal map centred on a pole is one of the projection families the course names."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "places",
+   "question": "New York and Tokyo lie about 10,900 kilometres apart, both well north of the equator. Nonstop airliners between them fly close to the shortest path over the globe, a great circle, which looks oddly bent on a flat map. Which of these lands does that path cross?",
+   "answer": "Alaska",
+   "choices": [
+    "Alaska",
+    "Hawaii",
+    "Greenland",
+    "California"
+   ],
+   "context": "The great circle from New York runs north-west over Canada, crosses northern Alaska inside the Arctic Circle, then comes down past Russia's Far East to Japan. On a flat map that looks like a long detour, but on the globe it is the shortest way, and real flights stay near it, bent by the winds; California and Hawaii lie far to the south, and Greenland far to the east.",
+   "facts": [
+    "F11",
+    "F12",
+    "F32"
+   ],
+   "hook": "the nonstop flight between New York and Tokyo",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Great-circle routes that look bent on a flat map are the standard projection exercise."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "maps",
+   "question": "Buckminster Fuller unfolded the globe onto the twenty triangles of an icosahedron for his Dymaxion map, a map with no right way up. Laid out as Fuller chose in 1954, how do the continents lie?",
+   "answer": "Almost as one island in one ocean",
+   "choices": [
+    "Almost as one island in one ocean",
+    "As seven pieces scattered far apart",
+    "As a ring of land around the South Pole",
+    "As two halves, the Old World and the New"
+   ],
+   "context": "Fuller laid the cuts of his map in the oceans, so the continents form one nearly unbroken island in a single world ocean. He claimed it bent sizes less than Mercator's map and shapes less than the Gall-Peters.",
+   "facts": [
+    "F23"
+   ],
+   "hook": "Fuller's Dymaxion map, folded from twenty triangles",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Interrupted and unusual projections like the Dymaxion show that a map has many possible layouts."
+  },
+  {
+   "tier": 5,
+   "topic": "map-projections",
+   "strand": "maps",
+   "question": "Crowds pour across Tokyo's Shibuya Crossing, one of the busiest in the world, each time the traffic stops. Google Maps, OpenStreetMap and most other online maps draw the whole world, the crossing included, on a version of Mercator's projection. What does that projection keep true?",
+   "answer": "The angles where any two streets meet",
+   "choices": [
+    "The angles where any two streets meet",
+    "The true size of Japan beside Russia",
+    "The shortest air routes out of Tokyo",
+    "True distances right across the map"
+   ],
+   "context": "Mercator's projection keeps the angles and shapes of small places true, or very nearly in the web version, so the streets of Shibuya meet at their real angles at any zoom. It still swells lands far from the equator, so Russia looks too big beside Japan, and long air routes still look bent.",
+   "facts": [
+    "F4",
+    "F24",
+    "F25",
+    "F33"
+   ],
+   "hook": "Tokyo's Shibuya Crossing, one of the world's busiest",
+   "grade_note": "A 9th-grade World Geography course teaches map projections and what each one keeps or bends. Why online maps use Mercator links projections to the maps students use every day."
+  }
+ ],
+ "revised": {
+  "3a91ca8100": {
+   "old_hash": "0521caf501",
+   "why": "Judge (medium): two wrong choices had no bearing on steering by a ruler line, and 'steer by it' leaned to a heading. The stem now has her plan the run with a ruler and pencil and asks what she can trust the chart to show; the four choices are four things a planner might trust (steady compass courses drawn straight, shortest routes drawn straight, one scale for every distance, true island sizes), two sharing 'as straight lines'. Same fact keyed."
+  },
+  "33e993ba7a": {
+   "old_hash": "33e993ba7a",
+   "why": "Judge (low): a student taught that Mercator 'stretches the pole into a line' would defend the top-edge choice. Context now says the top edge of a printed Mercator map is a cut-off line of latitude, not the pole, and names the maps that do draw the pole as a line. Stem and choices unchanged."
+  },
+  "ef87003a44": {
+   "old_hash": "964963e093",
+   "why": "Judge (medium): 'compass courses' and 'distances from its centre' were out of the running against a fairness claim, leaving a coin-flip. New choices: true sizes (key), true shapes, both at once (misconception M4), true distances between lands. Fact-check wording note taken: 'the countries of Africa, South America and the other lands near the equator'."
+  },
+  "3f0f9e5b32": {
+   "old_hash": "920906b4a7",
+   "why": "Judge (low): the hook was set-up a 5th grader already knows. It now opens on a sourced wonder of size that suits the equal-area theme (Africa is larger than the United States, China and India put together, F28) and keeps the equator clue. Choices and key unchanged."
+  },
+  "0d79396863": {
+   "old_hash": "fce67200c7",
+   "why": "Judge (medium): the key was the only 'give up' choice among three 'keep' choices. The choices are now the four combinations of sizes and shapes, true or bent (equal-area, conformal, compromise, and the impossible 'both true'), all built alike. The clause about the pole drawn as a line is dropped: a reader could argue from it that shapes are bent."
+  },
+  "e3a1f21946": {
+   "old_hash": "299119a6aa",
+   "why": "Fact-check error: the emblem is a projection centred on the North Pole, not 'the world as seen from straight above' it (no such view shows Australia or South America). Judge (high): with the pole given, Antarctica followed by pole geometry. Now keys the centre point (the judge's fix): the stem names neither pole; Antarctica moves to the context."
+  },
+  "5c16ddad6b": {
+   "old_hash": "af8c6683fe",
+   "why": "Fact-check uncertain and judge (medium): 'about half a world apart' was loose (10,900 km is not opposite sides of the globe) and airliners only fly close to the great circle. The stem now gives the distance, says nonstop airliners fly close to the shortest path, and asks which land that path crosses; the context says flights bend with the winds and that the path goes inside the Arctic Circle over northern Alaska (computed, F32)."
+  },
+  "61ce12691d": {
+   "old_hash": "8bff18f77a",
+   "why": "Judge (high): asked what the map keeps 'as a user zooms in on the crossing', only the key was about the crossing, and 'even diagonally' and 'street maps' pointed at street angles. The stem now says the online maps draw the whole world, the crossing included, asks what the projection keeps true, and drops 'diagonally' and 'street'. Judge (low): the context says the web version is conformal 'or very nearly' (F33)."
+  }
+ },
+ "added": {},
+ "dropped": []
+}

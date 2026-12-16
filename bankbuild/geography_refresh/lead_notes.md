@@ -121,3 +121,26 @@ usage; otherwise it. A country is it. Never singular "they".
 - **Glacier counts and ages of landforms**: use the current survey's figure (the
   USGS's, about 27,000 glaciers in Alaska, 2011) or drop the number; never an
   old round figure.
+
+## 5th-grade facts stay at T1 (2026-12-16, from the T2 Andes judge)
+
+- The map gathers K-5 into G5. A higher tier never re-keys a fact the map puts
+  at a lower grade; it uses that fact as the hook and asks what is new
+  (Aconcagua as the highest peak outside Asia is G5.L3, so T2 asks its
+  country). The next section has the settled cases.
+
+## The map moved and settled the pilots (2026-12-16)
+
+- **The deserts pilot is now T3 `why-the-dry-places-are-dry` (G7.C2)**: the
+  reasons, shown by named places and place pairs. The deserts by name with
+  their records are 6th grade (Core Knowledge's "Great Deserts of the World",
+  G6.L5) and go to a T2 unit, `great-deserts-of-the-world`.
+- **The Uru's reed islands are the T2 Andes unit's** (the map moved them from
+  G5.H5 to G6.H6): T2 may key that the Uros live on floating reed islands.
+  Aconcagua as the highest peak outside Asia stays a T1 fact (G5.L3): T2 asks
+  its country. Where Machu Picchu stands (G5.H4) and where Titicaca lies (G5.L4)
+  are T1 facts: T2 keys something new about each.
+- **Map lines of the pilots**: regions-of-the-united-states G5.P3; the-andes
+  G6.L1 and G6.H6; why-the-dry-places-are-dry G7.C2; india-and-the-monsoon G7.L3
+  and G7.C3; lines-on-the-land G8.M2; map-projections G9.M1. A later T5 unit on
+  the grid (G9.M3) must not re-key the New York to Tokyo great-circle route.

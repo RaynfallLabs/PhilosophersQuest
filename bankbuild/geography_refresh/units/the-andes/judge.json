@@ -1,0 +1,101 @@
+{
+ "unit": "the-andes",
+ "questions": {
+  "9c97db9c9d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4d2abdde01": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Re-asks a lower tier's fact. Curriculum-map line G5.L3 (T1, 5th grade) holds 'the Andes, the longest range ... with Aconcagua' as the highest peak of its continent, and the writer's own grade_note says Aconcagua is met by 4th grade. The stem's lead record, 'the highest summit in all the Americas', is that T1 fact widened by one continent, so a T1 world-mountains unit will key the same answer for the same knowledge. The G6-new angle (highest outside Asia, G6.L1) only adds a clause; a student who knows the T1 fact answers this at sight.",
+     "fix": "Keep Aconcagua's record as the hook and key what is new at 6th grade, the place it stands, which answers misconception M3 (F5): 'Aconcagua, the highest mountain anywhere outside Asia, draws climbers from around the world to the Andes. In which country does its summit stand?' Choices: Argentina (key), Chile, Peru, Bolivia. Context: it rises in Mendoza Province, about 15 km from the Chilean border, which is why many people place it in Chile. (Or the lead rules that the T1 mountains unit leaves Aconcagua to this unit and says so in lead_notes.md.)"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'about 6,960 m above the sea' reads oddly; the usual phrase is 'above sea level'.",
+     "fix": "'about 6,960 m above sea level' (if the stem keeps the height)."
+    }
+   ]
+  },
+  "7fb5f8a9bc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says Chimborazo stands 'about one degree south of the equator'; its summit lies at about 1 degree 28 minutes south, nearer one and a half degrees. The figure is not keyed, but it looks sharpened past the record, and a degree number in a card invites recall the bank does not ask for.",
+     "fix": "Context: 'Chimborazo, Ecuador's highest mountain, stands just south of the equator, where the bulge lifts its summit more than 2 km farther from Earth's centre than Everest's.'"
+    }
+   ]
+  },
+  "341ec9251c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two of the four choices share 'the Salar de ...', so a test-wise player may guess the answer is one of the matched pair. Weak, because the stem names no country and Bonneville is a strong lure for US students.",
+     "fix": "Optional: keep it (the context already teaches the Atacama flat as far smaller). If swapped, do not use Botswana's Makgadikgadi Pans, which as a group of pans cover more ground than Uyuni and would make a second defensible answer."
+    }
+   ]
+  },
+  "9552cf80a2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The curriculum map places 'Machu Picchu on its ridge above the Urubamba' at G6.H5, so the fact fits the grade. But two wrong choices (the Apurimac, the Maranon) are names almost no 6th grader has met, and a student who learned at T1 (G5.L2) that the Orinoco is Venezuela's river drops it, so the question leans toward a guess among unfamiliar names.",
+     "fix": "Optional: keep the Apurimac (a real neighbour, also an Amazon headwater of southern Peru) and the Orinoco, and swap the Maranon for a river of the Andes a 6th grader is likelier to meet in a Latin America unit, for instance Colombia's Magdalena (source it first)."
+    }
+   ]
+  },
+  "7497c1151e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a3015da7e6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1c484c71e9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Re-asks a lower tier's fact. Curriculum-map line G5.H5 (T1, 5th grade) names exactly this fact, 'the Uru on their floating reed islands in Lake Titicaca' (from the Core Knowledge Grade 5 lakes handbook), and its placement note says each such people returns at G6 'with what is NEW there'. The key, 'on floating islands built of reeds', is the T1 fact word for word; the lake hook (often called the highest navigable lake) is also close to T1's G5.L4 Titicaca line.",
+     "fix": "Key a G6-new fact about the Uros from F12, without putting the rotting reeds in the stem (that would make the key a logical reply): 'Every few weeks, families on the Uros islands of Lake Titicaca, about 3,800 m up on the border of Peru and Bolivia, do one chore without which their homes would slowly sink. What is it?' Choices: 'pile fresh reeds on the top' (key), 'pump lake water out from below', 'tie on fresh floating logs', 'pack the edges with stones'. Avoid any choice about poles or stilts, since the islands are tied to poles in the lake bed. (Or the lead rules that this unit, not a T1 unit, keeps the floating reed islands, and tells the T1 brief.)"
+    }
+   ]
+  },
+  "4bf0f89878": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'riders travel between the two cities every day on ten lines' implies all ten lines link La Paz and El Alto; per F20 only some do (Red, Yellow, Purple, and lines along El Alto's rim), while the network as a whole serves both cities.",
+     "fix": "'Many thousands of riders a day move between the two cities on a network of ten lines named for colours, the longest system of its kind in the world. What carries them?'"
+    }
+   ]
+  },
+  "8e41be2d28": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Winds blow to it from Antarctica' is the weakest choice: most 6th graders know Antarctica lies thousands of kilometres south of the equator, so a careful player discards it quickly.",
+     "fix": "Swap it for a closer wrong idea: 'Cool winds blow in off the Pacific' (Quito lies inland, in an Andean valley, F17)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts; no answer is keyed twice; the strand mix (land 4, places 3, people 2, climate 1) matches the strand plan; no stem hands over a fact another bank keys (potatoes, llamas, the Inca's history and Machu Picchu's history are all kept out). Two questions re-ask facts the curriculum map places at T1 (Aconcagua, G5.L3; the Uros' floating reed islands, G5.H5): either rewrite them onto the G6-new angle as proposed, or the lead rules which tier owns each and passes the ruling to the T1 briefs. Core scope gaps: the Altiplano, a core item of G6.L1 and of the scope, is never keyed (only a wrong choice in the Patagonia question); the people strand has nothing on how the Quechua and Aymara live at height (terraced slopes, herding above the tree line, the thin air: G6.H6 and the scope), though both people questions are about modern life on or beside the plateau; the Andes' own run through seven countries from Venezuela to Tierra del Fuego is not asked; Cotopaxi and Cusco appear only as wrong choices. If the Aconcagua or Uros rewrite frees a slot, an Altiplano question fits it: 'Lake Titicaca and the great salt flat of Bolivia both lie on one wide, cold plateau held between two chains of the Andes, where farmers live with frost in every month. What is it called?' with four South American highlands or plains as choices (mind that 'Altiplano' is Spanish for 'high plain', a giveaway for Spanish-speaking readers if the stem says 'high plain'; and do not reuse the Patagonia question's exact choice set). The La Paz stem (Q6) and the cable-car stem (Q9) both put La Paz in its canyon below El Alto: harmless across a bank drawn at random, but the cable-car stem could say 'the city in the canyon below' instead of naming La Paz if the lead wants the two kept apart."
+}

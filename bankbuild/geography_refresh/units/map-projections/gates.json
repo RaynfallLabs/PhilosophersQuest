@@ -1,10 +1,10 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [
   "names no line of the curriculum map"
  ],
  "questions": {
-  "0521caf501": {
+  "3a91ca8100": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -24,38 +24,37 @@
    ],
    "flag": []
   },
-  "964963e093": {
+  "ef87003a44": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "920906b4a7": {
+  "3f0f9e5b32": {
    "fail": [],
    "warn": [],
    "info": [
-    "forcing_constraint: forcing_constraint: stem too sparse (12 content tokens)",
-    "voice: short(30<40)"
+    "voice: short(38<40)"
    ],
    "flag": []
   },
-  "fce67200c7": {
+  "0d79396863": {
    "fail": [],
    "warn": [],
+   "info": [
+    "voice: short(33<40)"
+   ],
+   "flag": []
+  },
+  "e3a1f21946": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.31 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
-  "299119a6aa": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.17 > 1.30"
-   ],
-   "info": [],
-   "flag": [
-    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"antarctica\""
-   ]
-  },
-  "af8c6683fe": {
+  "5c16ddad6b": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.67 > 1.30",
@@ -73,7 +72,7 @@
    ],
    "flag": []
   },
-  "8bff18f77a": {
+  "61ce12691d": {
    "fail": [],
    "warn": [],
    "info": [],
