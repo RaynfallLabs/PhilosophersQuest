@@ -1,0 +1,109 @@
+# Lead's notes during the build
+
+Cross-unit rulings to pass into later briefs, so two units never key the same
+fact, and no unit keys a fact another bank already keys. These override any
+older not_here line in units.json.
+
+## Brandon's four answers (2026-12-16), the ground of every unit
+
+1. **Every question carries a hook.** "There has to be some wonderful
+   information tied to the questions, because otherwise it's just weird names
+   they've never heard about places they've never seen." A name is never asked
+   bare: the stem or the key says what the place is famous for or what it is
+   like.
+2. **Capitals are allowed** for great countries and states, "so long as it's
+   not just 'what's the capital of'". The stem carries the place's info, or the
+   capital is given in the stem and the question asks something about it.
+3. **US geography follows the grades**: 5th grade is the regions and states,
+   8th grade is the US in depth.
+4. **Maps yes, latitude and longitude numbers no**, except the fundamental
+   ones: the equator (0 degrees), the prime meridian (0 degrees, Greenwich) and
+   the poles (90 degrees). The Tropics, the Arctic and Antarctic Circles and the
+   International Date Line may be named and explained, never keyed by their
+   degree. Map skills (compass rose, cardinal and intermediate directions,
+   scale, legend, grids, latitude and longitude as ideas, time zones,
+   projections) are in.
+
+## Science's earth facts are off limits (2026-12-16, from `data/questions/science.json`)
+
+Science keys the PROCESS; geography keys the named PLACE the process shapes.
+A geography unit may NAME any process as the frame of a stem (a rain shadow,
+a monsoon, a delta) but never keys these science facts:
+
+- **Day, night and time** (T1 day-night-and-shadows): Earth's axis, one spin in
+  about 24 hours, day and night from the spin, noon here is about midnight on
+  the far side of the world, the Sun rises in the east. A time-zone question
+  keys a zone fact (15 degrees an hour, Greenwich, the Date Line's jump of a
+  day, a country that keeps one zone), never "it is midnight over there".
+- **Seasons** (T2 why-we-have-seasons): the tilt as the cause, the reversed
+  seasons of the Southern Hemisphere (summer in December south of the
+  equator), the midnight sun's 24 hours of daylight, the equinox's equal day
+  and night, Stonehenge's midsummer sunrise. Geography may key WHERE (which
+  town sees the midnight sun, Christmas on an Australian beach as a picture)
+  only if the key is the place, not the season's cause.
+- **Water, rock and landforms** (T1 the-water-cycle, wind-water-and-ice,
+  rock-layers; T2 earths-layers, the-rock-cycle): oceans about 71 percent of
+  the surface, most fresh water in ice caps and glaciers, a river cutting a
+  canyon, a delta from dropped mud, a U-shaped glacial valley, sand dunes from
+  wind, limestone from shells, the Kola deep hole (partway through the crust),
+  the deepest mine's hot rock.
+- **Plates and deep time** (T3 plates-at-work, fossils-layers-and-a-changing-
+  earth): colliding continents fold high mountains (the Himalaya), island arcs
+  over a sinking plate, the mid-ocean ridge making new sea floor, the Hawaiian
+  chain's youngest island at its south-east end, earthquakes along plate edges,
+  marine limestone near Everest's top, Glossopteris on the southern
+  continents, the Appalachians as one range with Scotland's and Norway's
+  mountains. Geography may key the Ring of Fire as a named place, the
+  Himalaya's peaks, the Mid-Atlantic Ridge rising as Iceland: places, not the
+  mechanism.
+- **Water and land use** (T3 watersheds-and-groundwater): a farm near Lake
+  Ontario draining to the Chesapeake, the San Joaquin Valley sinking from
+  pumping, dams trapping silt, the Pacific's circling currents gathering
+  plastic. Geography may key the Continental Divide, the Mississippi's basin
+  and the Chesapeake as places.
+- **Weather and climate** (T1 weather-and-climate-basics; T4 winds-air-masses-
+  and-fronts, how-hurricanes-form, the-greenhouse-effect; T5 what-drives-
+  earths-climate): weather vs climate, the sea breeze, Hadley's cells and
+  Earth's spin turning the winds, the jet stream found by Ooishi and the B-29
+  crews, the Norwegian fronts, hurricanes needing warm sea and Earth's spin,
+  the eye, the southern storms turning clockwise, Saffir-Simpson and storm
+  surge, the greenhouse effect and its scientists (Foote, Tyndall, Arrhenius,
+  Keeling at Mauna Loa), Tambora 1815 and Pinatubo 1991 cooling the world,
+  Milankovitch, Arctic sea ice and albedo, Ellesmere's warm fossils, the
+  Thames frost fairs, the IPCC and Al Gore's ice forecast. Geography's climate
+  strand keys the climate REGIONS (where the tropics, deserts, monsoon lands,
+  steppes and tundra lie, and what living there is like), the named winds and
+  currents as places (the trade winds' sailing routes, the Gulf Stream warming
+  Britain, the Humboldt Current and the Atacama), never the physics above.
+- **Resources** (T1 earths-resources): renewable vs not, coal, recycling.
+  Geography keys where a resource lies and what it made of a place (Saudi
+  oil, Chile's copper, the Ruhr's coal) without economics' price reasoning.
+
+Science names few places: a keyword check found no science question on rain
+shadows, the monsoon, the Sahara, the Atacama, Mercator, projections, the Grand
+Canyon, the Great Lakes, the Gobi, the Mojave or Death Valley. Each unit's
+overlap file is still the last word for its own places.
+
+## Other banks (check each unit's overlap file)
+
+- **Animal** keys the animals: a geography unit may name the wildlife a place is
+  famous for (the Serengeti's migration, the Galapagos's tortoises) as its hook,
+  but the key is the place, never an animal fact. The animal bank keys facts
+  set in the Everglades, Yellowstone, Greenland, the Kalahari, East Africa and
+  more: read the overlap file and never key one of them.
+- **History** keys events and people. Geography may tell what an event left on
+  the land (the Erie Canal's route, a border line) and key the place or the
+  line, not the date, the battle or the man's deed.
+- **Cooking** keys dishes and foods. A place famous for a food may carry it as
+  its hook; the key stays the place.
+- **Theology** keys the sacred stories. The sacred sites stay geography's (the
+  Ganges at Varanasi, Mecca, Jerusalem, Bodh Gaya), told respectfully and
+  symmetrically: what the place is and what pilgrims do there, never which
+  faith is right.
+- **Economics** keys the reasoning of trade, price and incentive. Geography may
+  say where a trade route ran and what a place grows or digs.
+
+## Pronouns
+
+A named person is he or she. A ship may be she when the stem is about sailors'
+usage; otherwise it. A country is it. Never singular "they".
