@@ -23,7 +23,8 @@ import sys
 from bankbuild.geography_refresh.common import HERE, ROOT, load_units, unit_questions
 
 BRIEFS = HERE / '_briefs'
-PILOT: dict[int, str] = {}   # tier -> the finished pilot unit of that tier (set once the pilot is done)
+PILOT: dict[int, str] = {1: 'regions-of-the-united-states', 2: 'the-andes', 3: 'india-and-the-monsoon',
+                         4: 'lines-on-the-land', 5: 'map-projections'}   # tier -> a finished pilot unit of that tier
 PY = 'C:/Users/brand/AppData/Local/Python/pythoncore-3.14-64/python.exe'
 RULES = f"""## Hard rules
 - Do NOT spawn sub-agents or workflows; do all the work in this agent.
