@@ -1,0 +1,84 @@
+{
+ "kind": "draft",
+ "unit": [
+  "names no line of the curriculum map"
+ ],
+ "questions": {
+  "0521caf501": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "ea2ae3b8a6": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "33e993ba7a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(36<40)"
+   ],
+   "flag": []
+  },
+  "964963e093": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "920906b4a7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "forcing_constraint: forcing_constraint: stem too sparse (12 content tokens)",
+    "voice: short(30<40)"
+   ],
+   "flag": []
+  },
+  "fce67200c7": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "299119a6aa": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.17 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"antarctica\""
+   ]
+  },
+  "af8c6683fe": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=3 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ad92a8c2d7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "forcing_constraint: forcing_constraint: stem too sparse (13 content tokens)",
+    "voice: short(35<40)"
+   ],
+   "flag": []
+  },
+  "8bff18f77a": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 1
+}

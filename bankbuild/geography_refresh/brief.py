@@ -93,8 +93,8 @@ def unit_block(u: dict, units: list[dict]) -> list[str]:
            (f"Map lines: {', '.join(u['map_lines'])} (in `bankbuild/geography_refresh/curriculum_map.json`)."
             if u.get('map_lines') else
             "Map lines: none yet (the curriculum map is being built alongside this unit; the lead fixed its "
-            "grade, so write for the grade named above, with Texas TEKS social studies and the Core Knowledge "
-            "Sequence as your grade check)."),
+            "grade: the grade named above, checked against Texas TEKS social studies and the Core Knowledge "
+            "Sequence)."),
            "Its full entry (places, scope, not_here, lane note, framing note, quarry) is in "
            "`bankbuild/geography_refresh/units.json`."]
     nb = neighbours(u, units)

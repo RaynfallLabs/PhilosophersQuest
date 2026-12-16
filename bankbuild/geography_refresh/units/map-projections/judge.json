@@ -1,0 +1,108 @@
+{
+ "unit": "map-projections",
+ "questions": {
+  "0521caf501": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices have no bearing on the stem's scene: 'The true sizes of seas and islands' and 'True distances from the chart's centre' have nothing to do with steering along a ruler line. That leaves a two-way pick between the key and 'The shortest routes between ports', the good misconception, and 'steer by it' leans toward a heading.",
+     "fix": "Make all four choices about following the ruler line: 'Compass headings along straight lines' (key), 'The shortest routes between ports', 'True distances measured along the ruler', 'True directions from the chart's centre only'."
+    }
+   ]
+  },
+  "ea2ae3b8a6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "33e993ba7a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Many school texts loosely say Mercator 'stretches the poles into lines', and a student taught that will defend 'As a line along the whole top edge'. The key is right (the pole lies infinitely far off), but the context should answer the textbook line head on.",
+     "fix": "Context: 'Mercator's stretch grows without limit toward the poles, so the pole would lie infinitely far off the top. The top edge of a printed Mercator map is a line of latitude where the mapmaker cut it off, not the pole. The Robinson and the Gall-Peters do draw the pole as a line.'"
+    }
+   ]
+  },
+  "964963e093": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem calls the map 'fairer ... to Africa, South America and the other countries near the equator' and asks what it shows correctly. Only sizes and shapes bear on that kind of fairness, so 'Straight, steady compass courses' and 'True distances from its centre' are out of the running, and the item is a coin-flip between the key and true shapes.",
+     "fix": "Choices: 'The true sizes of the lands' (key), 'The true shapes of the lands', 'Both the true sizes and the true shapes', 'The true distances between the lands'. The third is the 'one true map' misconception (facts.md M4)."
+    }
+   ]
+  },
+  "920906b4a7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "'the second-largest continent, crossed near its middle by the equator' is set-up a 5th grader already knows, not a wonder. It serves the reasoning (equatorial lands) but gives a 9th grader nothing new to remember.",
+     "fix": "Add a sourced wonder of size that suits the equal-area theme: 'Africa, big enough to hold the United States, China and India together, is crossed near its middle by the equator.' Source the areas: about 30.4 million km2 against about 9.8, 9.6 and 3.3 million."
+    }
+   ]
+  },
+  "fce67200c7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only 'give up' choice among three 'keep' choices, and the only one naming two properties. A test-wise reader picks the odd one out, and the unit's own thesis (every flat map bends something) points the same way.",
+     "fix": "Make every choice a keep-and-bend pair: 'Both bend size and shape a little' (key), 'Both keep sizes true but bend shapes', 'Both keep shapes true but bend sizes', 'Both keep distances true but bend shapes'. The clause about the pole drawn as a line does not rule any of these out on its own, since the Gall-Peters draws the pole as a line too."
+    }
+   ]
+  },
+  "299119a6aa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out from the stem. It says the map is the world seen from straight above the North Pole, with the lands spread around it, so the continent left off must be the one at the opposite pole. Any student who knows Antarctica surrounds the South Pole (a 5th-grade fact) gets it without knowing the emblem, which is why the gate flags a toddler-level answer. Australia, South America and Africa are never in doubt.",
+     "fix": "Key the centre and move Antarctica to the context: 'The emblem on the United Nations flag is a round map of the world set in a wreath of two olive branches, the old sign of peace. Which point lies at the centre of the map?' Choices: 'The North Pole' (key), 'The South Pole', 'New York, the UN's home city', 'Greenwich, on the prime meridian'. Context: 'It is an azimuthal map centred on the North Pole, and it stops short of the far south, so Antarctica is left off.'"
+    }
+   ]
+  },
+  "af8c6683fe": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Two claims go past the source. (1) 'Airliners flying nonstop between them follow a great circle': the writer's own F12 says real flights bend with the winds. My check puts the great circle at about 10,875 km, topping out near 70 degrees north over Alaska's North Slope, and it also crosses Russia's Chukotka and Kamchatka, airspace many carriers avoid, so flown routes only run near it. (2) 'About half a world apart' is loose. 10,900 km is about a quarter of the way round, and 'half a world apart' usually means opposite sides of the globe, where every great circle would be equally short.",
+     "fix": "'New York and Tokyo lie about 10,900 kilometres apart, both well north of the equator. The shortest path between them over the globe, a great circle, looks oddly bent on a flat map. Which of these lands does that path cross?' In the context, say that real flights follow routes near it, bent by the winds."
+    }
+   ]
+  },
+  "ad92a8c2d7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8bff18f77a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out from the scale. The stem asks what the projection keeps true 'as a user zooms in on the crossing', and only the key is about the crossing. The true size of Japan beside Russia, air routes out of Tokyo and distances right across the map are not things anyone sees zoomed in on a street corner. 'even diagonally' in the hook also points at 'angles', and 'online street maps' echoes 'its streets'.",
+     "fix": "Ask about the whole map and drop 'street' from the stem: 'Crowds pour across Tokyo's Shibuya Crossing from every side each time the traffic stops. Google Maps, OpenStreetMap and most other online maps draw the whole world, the crossing included, on a version of Mercator's projection. What does that projection keep true?' Choices: 'The angles where any two streets meet' (key), 'The true size of Japan beside Russia', 'The shortest air routes out of Tokyo', 'True distances right across the map'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Web Mercator applies the sphere's formulas to coordinates on the ellipsoid, so it is only very nearly conformal. 'a version of Mercator's projection' hedges the stem well enough, but the context states plain conformality.",
+     "fix": "Context: 'Mercator's projection keeps the angles of small places true, or very nearly, so the streets of Shibuya meet at their real angles at any zoom.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Projections covered: Mercator 4 times (steady courses as straight lines, Greenland, the pole, angles online), Gall-Peters twice (size, shape), and the compromise maps, the azimuthal map, the great circle and the Dymaxion once each. The strand mix matches the plan (maps 7, places 2, land 1). The OPEN framing is handled well: Peters's claim and the cartographers' answer are both attributed, and no question keys which map is 'fair'. Two items are high and both can be worked out from the stem (299119a6aa by pole geometry, 8bff18f77a by scale). Four items (0521caf501, 964963e093, fce67200c7, 8bff18f77a) share one weakness: wrong choices that the stem's own framing makes irrelevant, or a key built unlike the rest. Build each choice set from one family of map properties (keep or bend size, shape, distance, direction). Not keyed from the scope: the unit's thesis that only a globe keeps shapes, areas, distances and directions all at once (a strong candidate), and Antarctica drawn as a band along the bottom. Alaska against Brazil on Mercator (F9) is also unkeyed, but it would key Alaska a second time in this unit (af8c6683fe). 0521caf501 and 8bff18f77a both key a Mercator angle property (steady courses drawn straight; true angles): close, but distinct facts. Alaska is keyed here and in the T1 regions unit on different facts, so there is no clash. No other bank keys any projection, great-circle, UN-emblem or Dymaxion fact (checked)."
+}

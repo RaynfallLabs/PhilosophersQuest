@@ -1,0 +1,88 @@
+{
+ "unit": "regions-of-the-united-states",
+ "questions": {
+  "28121c0ae9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The economics bank (T3 elinor-ostrom-governing-the-commons-1990) keys Maine from lobster-trap harbour gangs on 'a rocky stretch of the American coast'. This stem hands Maine over by its lobster catch, the same pairing that question asks for (the brief's lemurs-and-Madagascar case, in reverse). The unit's lane note allowed a lobster hook with the animal bank in mind, and facts.md's lane check lists grammar, cooking, animal and history but not this economics key.",
+     "fix": "Hook Maine another way, with a sourced fact: 'Maine's rocky Atlantic coast is dotted with lighthouses such as Portland Head Light, and Vermont makes more maple syrup than any other state. On the five-region map many schools use, which region holds both states?' Do not say Maine lies at the north-eastern corner: that hands over the Northeast."
+    }
+   ]
+  },
+  "637c160033": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A player who knows that one Great Lake is called Lake Michigan may lean to Michigan on the name alone. Wisconsin also borders Lake Michigan, so the lure is split, but only two ways.",
+     "fix": "Optional: swap Ohio for Indiana, which also touches Lake Michigan (one lake only), so the name-lure is shared three ways."
+    }
+   ]
+  },
+  "85e943c698": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Texas, the second-largest state' states the fact question ea19596b81 keys (Alaska, not Texas, is the largest), and for any player who has seen this stem it removes that question's best wrong choice, Texas. The clause adds nothing to the Austin hook.",
+     "fix": "Cut the clause: 'Texas flies a flag with a single star and is nicknamed the Lone Star State. Its capital has called itself the Live Music Capital of the World since 1991. Which city is it?'"
+    }
+   ]
+  },
+  "ea19596b81": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'more than 100,000 glaciers' rules out Texas, which is the misconception the question exists to break: a 5th grader knows Texas is hot and has no glaciers. With Denali also named, the question is close to a one-choice pick. Montana stays live only through the glacier lure (Glacier National Park).",
+     "fix": "Drop the glacier clause so the largest-state misconception stays live: 'The largest of the fifty states holds Denali, the tallest mountain in North America, which rises 20,310 feet. Which state is it?' Texas then lives on 'largest', California on 'tallest mountain' (Mount Whitney), and Montana on the Rockies."
+    }
+   ]
+  },
+  "bff062b0bc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3549e8691c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "88f56551d3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Sierra Nevada is a weak choice for a park on the Tennessee and North Carolina border. A 5th grader who has heard of it knows it is in California, and one who has not gains nothing from it. The Ozarks are the real mix-up, and the Rockies carry the 'any big mountains' lure.",
+     "fix": "Swap 'the Sierra Nevada' for 'the Black Hills', a separate range a 5th grader is unlikely to place. Avoid the Blue Ridge, the Catskills and the White Mountains, which are partly or wholly Appalachian."
+    }
+   ]
+  },
+  "9b8425da05": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2b0fbd6e16": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0fb04c447e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The stem describes the Gateway Arch but never names it, so the most memorable named thing in the question appears only in the context. A kid retelling it at dinner would say 'the Gateway Arch is in St. Louis'.",
+     "fix": "Name it in the stem: 'The Gateway Arch, a curve of stainless steel 630 feet tall and the tallest monument in the country, rises at the edge of the Mississippi River. It honours the part its city, called the Gateway to the West, played in the nation's growth westward. In which city does it stand?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "All five regions are covered: Northeast 1, Southeast 2, Midwest 2, Southwest 2, West 3. The strand mix matches the plan (places 5, land 3, climate 1, people 1). Every stem carries a hook, and each region question says it means the five-region map. CROSS-QUESTION LEAK: 85e943c698's 'the second-largest state' answers ea19596b81 and removes its Texas lure. Cutting the clause fixes it. Core scope facts not keyed: the Midwest's corn and wheat farmland (the breadbasket or heartland, with Iowa's corn), California as the state with the most people and Sacramento as its inland capital, New York City as the biggest city, and Yellowstone as the first national park. The Midwest farm belt is the fact most 5th-grade regions units lead with for that region. If a question is ever replaced, the West has three (Alaska, the Rockies, Oahu) and could give one up. Alaska is also keyed by map-projections (T5) on a different fact (the New York to Tokyo great circle), so there is no clash. The Maine lobster hook meets an economics key: see 28121c0ae9. No science lane breach: the Grand Canyon is a landmark, not carved, and the Colorado River only lures."
+}

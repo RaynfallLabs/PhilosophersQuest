@@ -107,3 +107,17 @@ overlap file is still the last word for its own places.
 
 A named person is he or she. A ship may be she when the stem is about sailors'
 usage; otherwise it. A country is it. Never singular "they".
+
+## Names that differ (2026-12-16, from the T1 fact-check)
+
+- **Denali / Mount McKinley; the Gulf of Mexico / the Gulf of America.** Since
+  2025 the US federal government uses Mount McKinley and the Gulf of America;
+  Alaska, the National Park Service's park name and most of the world use Denali
+  and the Gulf of Mexico. Never key either name, and never make the naming a
+  question. A stem may name the place once with both names ("Denali, also
+  called Mount McKinley"; "the Gulf of Mexico, which the US government calls
+  the Gulf of America"), or describe it without a name ("the tallest mountain in
+  North America"). Cards say both names once, plainly, with no comment.
+- **Glacier counts and ages of landforms**: use the current survey's figure (the
+  USGS's, about 27,000 glaciers in Alaska, 2011) or drop the number; never an
+  old round figure.
