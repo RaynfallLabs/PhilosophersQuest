@@ -1,0 +1,452 @@
+{
+ "unit": "india-and-the-monsoon",
+ "questions": {
+  "43c4bf53c3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: India's weather service (IMD) dates the summer monsoon's start by its onset over Kerala, normal date 1 June (SD about 7 days)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monsoon_of_South_Asia",
+     "note": ""
+    },
+    {
+     "claim": "Kerala lies beside the sea and is famous for its backwaters (brackish lagoons, lakes, canals) where houseboats (kettuvallams) carry visitors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kerala_backwaters",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Tamil Nadu: not the onset state; gets about 48% of its yearly rain from the north-east monsoon (Oct-Dec) and only about 35% from the south-west monsoon",
+     "result": "ok",
+     "source": "https://mausam.imd.gov.in/chennai/mcdata/ne_monsoon_2020.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Gujarat and West Bengal: not the onset state, not famous for backwaters and houseboats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monsoon_of_South_Asia",
+     "note": ""
+    },
+    {
+     "claim": "Context: Kerala on India's south-west coast; onset around 1 June",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monsoon_of_South_Asia",
+     "note": ""
+    },
+    {
+     "claim": "Context: the rains spread north to cover the whole country by about mid-July",
+     "result": "error",
+     "source": "https://scroll.in/latest/1083993/monsoon-covers-entire-india-nine-days-in-advance-says-imd",
+     "note": "Outdated. Grokipedia and Wikipedia still say mid-July (the old normal, 15 July), but the IMD revised its normal dates in 2020 (1961-2019 data): the normal date for the monsoon to cover the entire country is now 8 July (Scroll, 2025, citing IMD: 'nine days before the usual date of July 8'; Business Standard 2021: 'Previously, the normal date ... was July 15'). Fix: 'then spread north to cover the whole country by about early July.'"
+    },
+    {
+     "claim": "Context: Tamil Nadu, at the south-eastern tip, gets more of its yearly rain later, from the north-east monsoon of October to December",
+     "result": "ok",
+     "source": "https://mausam.imd.gov.in/chennai/mcdata/ne_monsoon_2020.pdf",
+     "note": "IMD: the Oct-Dec north-east monsoon is the chief rainy season of Tamil Nadu (48% of annual rain vs about 35% from the south-west monsoon)."
+    }
+   ]
+  },
+  "2ab3e8dd7b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Western Ghats run about 1,600 km parallel to India's west coast (Tapi valley to Kanyakumari)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Ghats",
+     "note": ""
+    },
+    {
+     "claim": "Older than the Himalaya (UNESCO's listing; Grokipedia 'older than the Himalayas')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Ghats",
+     "note": ""
+    },
+    {
+     "claim": "Windward (seaward) slopes catch from about 2,000 mm to over 7,000 mm a year; they intercept the south-west monsoon winds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Ghats",
+     "note": ""
+    },
+    {
+     "claim": "The Deccan plateau behind them lies in their rain shadow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Ghats",
+     "note": "Grokipedia: 'pronounced rain shadow effect eastward'; interior below about 500-1,000 mm."
+    },
+    {
+     "claim": "Wrong choice the Eastern Ghats: about 1,700-1,750 km, a discontinuous chain of hills, about 800-1,500 mm of rain, on the Bay of Bengal side; the Deccan is not in their summer rain shadow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eastern_Ghats",
+     "note": "Also older than the Himalaya (Precambrian) and also near a coast, but the wall that catches 2-7 m of summer monsoon rain and shadows the Deccan is the Western Ghats only."
+    },
+    {
+     "claim": "Wrong choices the Aravalli Range (Rajasthan) and the Vindhya Range (central India): inland, not along a coast, not the monsoon's first wall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aravalli_Range",
+     "note": "Aravalli: about 700-800 km, south-west to north-east across Gujarat, Rajasthan, Haryana and Delhi, inland (Grokipedia). Vindhya: north of the Deccan in central India (https://grokipedia.com/page/Deccan_Plateau). Both old ranges, but neither runs 1,600 km along a coast catching the monsoon."
+    },
+    {
+     "claim": "Context: Arabian Sea winds; Eastern Ghats above the Bay of Bengal; Aravalli and Vindhya far inland to the north",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Ghats",
+     "note": ""
+    }
+   ]
+  },
+  "ee0e0a1524": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sohra (Cherrapunji) and Mawsynram both stand in the East Khasi Hills district of Meghalaya",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cherrapunji",
+     "note": "Cherrapunji was in Assam until Meghalaya's full statehood (21 January 1972); the present tense 'stand' makes Meghalaya the one right answer."
+    },
+    {
+     "claim": "The two towns are about 15 km apart",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mawsynram",
+     "note": "Wikipedia: Mawsynram is '15 km west of Cherrapunji'."
+    },
+    {
+     "claim": "Sohra, long known as Cherrapunji (Meghalaya renamed it Sohra in 2007)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cherrapunji",
+     "note": ""
+    },
+    {
+     "claim": "More than 26 metres of rain in twelve months of 1860-61, the most ever measured",
+     "result": "ok",
+     "source": "https://wmo.int/asu-map?map=Rain_043",
+     "note": "WMO world record, greatest 12-month rainfall: 26.47 m, 8 August 1860 to 7 July 1861."
+    },
+    {
+     "claim": "Mawsynram averages nearly 12 metres a year, the most of any place in Asia",
+     "result": "ok",
+     "source": "https://wmo.int/asu-map?map=Rain_041",
+     "note": "WMO Asia record, greatest average annual rainfall: 11.872 m (1941-1979). The stem rightly does not claim the world title (Colombian towns report higher averages)."
+    },
+    {
+     "claim": "Wrong choices Assam, Kerala, West Bengal: neither town stands in them today",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meghalaya",
+     "note": ""
+    },
+    {
+     "claim": "Context: Meghalaya means 'abode of clouds'; Khasi Hills; Bay of Bengal air forced up the southern slopes; Assam just to the north in the Brahmaputra valley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meghalaya",
+     "note": "Grokipedia Meghalaya: 'abode of the clouds'; Assam borders it to the north and east. Mawsynram page: monsoon winds from the Bay of Bengal forced up the Khasi Hills' southern slopes."
+    }
+   ]
+  },
+  "b14070f433": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Bhagirathi at Gaumukh is honoured as the source of the Ganges",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ganges",
+     "note": "Wikipedia: 'The Bhagirathi is considered to be the source in Hindu culture and mythology, although the Alaknanda is longer.' The stem's 'is honoured as the source' is accurate."
+    },
+    {
+     "claim": "Trek of about 18 km to Gaumukh (from Gangotri town)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gaumukh",
+     "note": "About 18 km by trail from Gangotri. 'up a Himalayan valley' fine."
+    },
+    {
+     "claim": "Gaumukh means the Cow's Mouth; snout of the Gangotri Glacier; about 4,000 m up (4,023 m)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gaumukh",
+     "note": ""
+    },
+    {
+     "claim": "Gaumukh is an ice cave at the snout, and the Bhagirathi bursts out of the ice there (present tense)",
+     "result": "uncertain",
+     "source": "https://www.tribuneindia.com/news/archive/features/bhagirathi-now-flows-50-m-left-of-gaumukh-147670",
+     "note": "Wikipedia still says the name comes from 'the shape of the ice cave', but the snout changes year to year: in 2015 the mouth was 'filled with boulders' and the stream emerged about 50 m to its left (Tribune); large frontal ice collapses in July 2016 (DNA India, https://www.dnaindia.com/india/report-ice-falls-off-gaumukh-snout-2238155/amp); a 2024 Uttarakhand monitoring report notes debris from the Meru Glacier in front of the snout since 2017; the snout retreats over 30 m a year. I could not confirm an open ice cave today. Fix (as the judge proposed): '...to Gaumukh, the Cow's Mouth, the snout of a glacier some 4,000 m up, named for the shape of its icy mouth. The Bhagirathi, a stream of meltwater, flows out from beneath the ice there...'"
+    },
+    {
+     "claim": "Wrong choice the Yamuna: rises at the Yamunotri Glacier, farther west in Uttarakhand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yamuna",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices the Indus and the Brahmaputra: both rise in Tibet near Mount Kailash and Lake Manasarovar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brahmaputra_River",
+     "note": ""
+    },
+    {
+     "claim": "Context: Gaumukh is the snout of the Gangotri Glacier in Uttarakhand; the Bhagirathi meets the Alaknanda, the longer headstream, at Devprayag, where the Ganges proper begins",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ganges",
+     "note": "Grokipedia: 'The Ganges River proper begins at Devprayag'; Alaknanda longer. Gaumukh in Uttarkashi district, Uttarakhand (Wikipedia)."
+    }
+   ]
+  },
+  "0ac9f0d5e9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Brahmaputra joins the Ganges near the end of its journey (in Bangladesh, as the Jamuna joining the Padma, north of Goalundo)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brahmaputra_River",
+     "note": ""
+    },
+    {
+     "claim": "Rises on the Tibetan Plateau (Angsi Glacier, western Tibet), flows east about 1,700 km behind (north of) the Himalaya",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brahmaputra_River",
+     "note": "Grokipedia: 'roughly 1,700 km along the southern edge of the Tibetan Plateau'."
+    },
+    {
+     "claim": "Swings south around the range's eastern end (the Great Bend around Namcha Barwa) and down through north-east India (Arunachal Pradesh, Assam)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brahmaputra_River",
+     "note": ""
+    },
+    {
+     "claim": "Together the two build the largest river delta on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ganges_Delta",
+     "note": "Wikipedia and Grokipedia: 'the world's largest river delta'."
+    },
+    {
+     "claim": "Wrong choice the Indus: rises in Tibet but flows north-west, then south through Pakistan to the Arabian Sea; never meets the Ganges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_River",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices the Mekong and the Yangtze: rise on the Tibetan Plateau but flow to the South China Sea and the East China Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mekong",
+     "note": ""
+    },
+    {
+     "claim": "Context: delta covers more than 105,000 sq km, mostly in Bangladesh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ganges_Delta",
+     "note": "Wikipedia: 'more than 105,000 km2', 67% in Bangladesh. Grokipedia gives 'about 100,000 to 110,000' (and West Bengal about 20%), so 'about 105,000' would be a touch safer than 'more than'; not an error."
+    },
+    {
+     "claim": "Context: called the Yarlung Tsangpo in Tibet, crosses Assam and enters Bangladesh, where it meets the Ganges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brahmaputra_River",
+     "note": ""
+    }
+   ]
+  },
+  "eb6291f4fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Godavari and the Krishna both flow into the Bay of Bengal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Godavari_River",
+     "note": "Godavari mouth near Antarvedi; Krishna mouth near Hamsaladeevi (https://en.wikipedia.org/wiki/Krishna_River), both on the Bay of Bengal."
+    },
+    {
+     "claim": "Both rise high in the Western Ghats (Godavari at Brahmagiri near Trimbakeshwar, about 920 m; Krishna near Mahabaleshwar)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Krishna_River",
+     "note": ""
+    },
+    {
+     "claim": "The Godavari's source lies about 80 km from the Arabian Sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Godavari_River",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices the Arabian Sea, the Andaman Sea, the Gulf of Mannar: neither river reaches any of them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deccan_Plateau",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Deccan tilts gently east, so most rivers rising in the Western Ghats run east; the Godavari flows about 1,465 km",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deccan_Plateau",
+     "note": "Grokipedia: the surface 'generally slopes eastward toward the Bay of Bengal'. Wikipedia: Godavari 1,465 km."
+    }
+   ]
+  },
+  "9ab7ac35a9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Varanasi, with about 84 ghats along a crescent-shaped riverfront on the Ganges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Varanasi",
+     "note": "Grokipedia: 'approximately 84 ghats'; 'crescent-shaped riverfront'."
+    },
+    {
+     "claim": "Pilgrims bathe there, especially at dawn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Varanasi",
+     "note": ""
+    },
+    {
+     "claim": "Two burning ghats (Manikarnika and Harishchandra) where Hindus cremate their dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Varanasi",
+     "note": "Wikipedia: Manikarnika Ghat and Harishchandra Ghat, 'the last two being where Hindus cremate their dead'."
+    },
+    {
+     "claim": "People have lived there some 2,800 years; one of the world's oldest continually inhabited cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Varanasi",
+     "note": "Wikipedia: 'one of the world's oldest continually inhabited cities'. Grokipedia: Rajghat excavations show settlement from about the 8th century BCE (about 2,800 years ago)."
+    },
+    {
+     "claim": "Wrong choices Haridwar, Prayagraj, Rishikesh: none has the crescent of about 84 ghats with two great burning ghats, nor the oldest-city claim",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haridwar",
+     "note": "Wikipedia's Haridwar page makes no continuous-habitation claim; Haridwar is where the Ganges leaves the mountains for the plain."
+    },
+    {
+     "claim": "Context: also called Kashi and Banaras; lines the western bank of the Ganges; Haridwar where the Ganges leaves the mountains; Prayagraj where the Yamuna joins it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Varanasi",
+     "note": "Grokipedia: 'western, or left, bank'; Kashi and Banaras. Grokipedia Ganges: Haridwar 'where it emerges from the Shivalik Hills into the plains'. Grokipedia Yamuna: joins the Ganges at Prayagraj (Triveni Sangam)."
+    }
+   ]
+  },
+  "0a88e084a8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mumbai stands on what were once seven separate islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seven_Islands_of_Bombay",
+     "note": "Colaba, Old Woman's Island, the Isle of Bombay, Mazagaon, Parel, Worli and Mahim."
+    },
+    {
+     "claim": "Builders filled the creeks and marshes between them; by the middle of the 1800s one piece of land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seven_Islands_of_Bombay",
+     "note": "Wikipedia: 'By 1845, the islands had been merged into one landmass by means of multiple land reclamation projects.' Grokipedia Mumbai: 'amalgamated through land reclamation projects initiated under British rule'."
+    },
+    {
+     "claim": "Today the city is India's financial capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mumbai",
+     "note": "Grokipedia: 'the country's primary financial and commercial center'."
+    },
+    {
+     "claim": "Wrong choices Kolkata, Chennai, Kochi: none grew from seven islands joined by the mid-1800s, none is India's financial capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mumbai",
+     "note": "Kochi does include islands (Willingdon Island was made by 20th-century dredging), but not seven islands merged by the 1840s, and it is not the financial capital."
+    },
+    {
+     "claim": "Context: Colaba, Worli and Mahim among the seven; reclamation under British rule; peninsula on the Arabian Sea; home of Bollywood; Kolkata up the Hooghly in the Ganges delta",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mumbai",
+     "note": "Grokipedia: 'a narrow peninsula projecting southwestward from Salsette Island into the Arabian Sea'; 'headquarters of Bollywood'. Wikipedia Ganges Delta: the delta 'stretches from the Hooghly River in the west'."
+    }
+   ]
+  },
+  "61678ddb1a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "India has more people than any other country",
+     "result": "ok",
+     "source": "https://www.onmanorama.com/news/world/2024/07/12/india-remain-most-populous-country-world-throughout-century-states-un-report.html",
+     "note": "UN World Population Prospects 2024: India about 1.45 billion vs China about 1.41 billion in 2024; India passed China in 2023 and is projected to stay first through 2100. Survives change."
+    },
+    {
+     "claim": "More than two in five Indians live on the Indo-Gangetic Plain",
+     "result": "uncertain",
+     "source": "https://epic.uchicago.in/wp-content/uploads/2019/10/EPIC_North-IndiaFactSheet-English-1.pdf",
+     "note": "Sources give about 40 percent, not clearly more: EPIC (University of Chicago) counts the plain's seven states at over 480 million, 'about 40%'; Down To Earth 'forty per cent'; Grokipedia says 'over 40 percent' once and 'about 40%' later; Wikipedia gives no Indian share. The plain has no exact boundary. Fix: 'about two in five'."
+    },
+    {
+     "claim": "New Delhi, Varanasi and Kolkata stand on the plain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indo-Gangetic_Plain",
+     "note": "Grokipedia names Delhi's National Capital Region, Kolkata and Varanasi on the plain."
+    },
+    {
+     "claim": "Some of the most crowded and intensely farmed land on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indo-Gangetic_Plain",
+     "note": "Wikipedia: 'one of the world's most densely populated and intensely farmed areas'."
+    },
+    {
+     "claim": "Wrong choices the Deccan Plateau, the Thar Desert, the Western Ghats: none holds New Delhi, Varanasi or Kolkata",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deccan_Plateau",
+     "note": ""
+    },
+    {
+     "claim": "Context: stretches from the foot of the Himalaya to the edge of the Deccan; deep soil laid down by the Indus, the Ganges and the Brahmaputra",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indo-Gangetic_Plain",
+     "note": "Wikipedia: 'from the Himalayas in the north to the northern edge of the Deccan Plateau'; 'the world's largest expanse of uninterrupted alluvium' from the three rivers."
+    },
+    {
+     "claim": "Context: the Thar Desert to the north-west gets only about 250 mm of rain a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thar_Desert",
+     "note": "Grokipedia: 'approximately 251 mm across the region' (range 100-500 mm); in north-western India. 'to the north-west' reads as India's north-west; it lies west of the Ganges plain, so 'in India's north-west' would be clearer."
+    }
+   ]
+  },
+  "2015aceea1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sundarbans is the largest mangrove forest on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sundarbans",
+     "note": "Wikipedia: 'the world's largest mangrove forest'; Grokipedia: 'the world's largest contiguous halophytic mangrove forest'."
+    },
+    {
+     "claim": "About 10,000 sq km of land and water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sundarbans",
+     "note": "Grokipedia: 'approximately 10,000 square kilometers of land and water'; Wikipedia 10,277 km2."
+    },
+    {
+     "claim": "Tides twice a day over a maze of channels and more than 100 islands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sundarbans",
+     "note": "Grokipedia: tides 'semi-diurnal'; 'over 100 islands'."
+    },
+    {
+     "claim": "Each day about a third of the land disappears under the water and comes back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sundarbans",
+     "note": "Wikipedia: 'approximately one third of the land disappears and reappears every day'."
+    },
+    {
+     "claim": "Wrong choice the Everglades: largest contiguous stand of protected mangroves in the Western Hemisphere only, far smaller",
+     "result": "ok",
+     "source": "https://home.nps.gov/ever/learn/nature/mangroves.htm",
+     "note": "NPS: 'the largest contiguous stand of protected mangrove forest in the western hemisphere'."
+    },
+    {
+     "claim": "Wrong choices the Pantanal and the Okavango Delta: inland freshwater wetlands, no tides, no mangroves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Okavango_Delta",
+     "note": "Okavango: inland delta 'without draining into the sea'. Pantanal: inland floodplain of the Upper Paraguay (https://grokipedia.com/page/Pantanal)."
+    },
+    {
+     "claim": "Context: where the Ganges, the Brahmaputra and the Meghna reach the Bay of Bengal; about 60 percent in Bangladesh, the rest in India",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sundarbans",
+     "note": "Wikipedia: Indian part about 40 percent, Bangladeshi part 60 percent; formed by the confluence of the Ganges, Brahmaputra and Meghna."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 questions: 7 ok, 1 error, 2 uncertain. Every key is right. Error (context only): Q1 '43c4bf53c3' says the rains cover the whole country by about mid-July; the IMD's normal since its 2020 revision is 8 July (fix: 'by about early July'). Uncertain: Q4 'b14070f433' calls Gaumukh an ice cave the Bhagirathi bursts from, in the present tense; the snout has collapsed, been blocked by boulders and shifted since 2015-17, and I could not confirm an open cave today (fix: 'the snout of a glacier ... named for the shape of its icy mouth'). Q9 '61678ddb1a' says more than two in five Indians live on the Indo-Gangetic Plain; sources give about 40 percent (fix: 'about two in five'). Minor, not errors: Q5's delta 'more than 105,000 sq km' is Wikipedia's figure (Grokipedia 100,000-110,000; 'about 105,000' is safer); Q9's context 'the Thar Desert to the north-west' would read better as 'in India's north-west'. Records checked against the WMO: Cherrapunji 26.47 m in 12 months (1860-61, world); Mawsynram 11.872 m average (Asia). India's lead in population (UN WPP 2024) holds through 2100 by the UN projection."
+}

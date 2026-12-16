@@ -1,0 +1,182 @@
+{
+ "unit": "why-the-dry-places-are-dry",
+ "questions": {
+  "c37e74afac": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two choices are twins ('the dry belt along the Tropic of Cancer' / '... of Capricorn'), so a test-wise player takes the key to be one of the pair, and the lower-grade fact that Arabia lies north of the equator (G5.C1 puts the Tropic of Cancer north of it) then picks Cancer. The key is reachable without the unit's fact that the dry belts lie along the Tropics.",
+     "fix": "Swap the Capricorn choice for the fact sheet's equator misconception: 'It lies along the equator, under the strongest sun'. Keep the Himalaya and Benguela lures. Context: replace the Capricorn sentence with 'The equator lies far to the south, through the rainforests of the Congo, and the cold Benguela Current runs off south-western Africa.' The Cancer/Capricorn mix-up is still tested in 1a27dc318f, whose lure is the Tropic of Cancer."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Arabia, the largest peninsula on Earth' states a record the curriculum map puts at T5 (G9.L1: 'the largest peninsula (Arabia)'). A later T5 landforms unit that keys it would be handed over by this stem.",
+     "fix": "Drop the record: 'Arabia has the Red Sea on one side, the Arabian Sea on another and the Persian Gulf on a third.' The seas-on-three-sides-yet-desert hook carries the wonder alone. Or the lead tells the G9.L1 brief not to key Arabia as the largest peninsula."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'It lies on the dry belt' reads oddly; one lies IN a belt.",
+     "fix": "'It lies in the dry belt along the Tropic of Cancer', and the same preposition in any parallel choice."
+    }
+   ]
+  },
+  "3a3c6fb903": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "Context: 'The Cascade Range catches the Pacific's rain on their western slopes ... and leave the land to the east dry' mixes singular and plural; a range is 'it'. It also gives the rain in mm after a stem in inches.",
+     "fix": "'The Cascade Range catches the Pacific's rain on its western slopes, where some ridges get more than 4,000 mm (about 160 inches) a year, and leaves the land to the east dry.' (Fact-checker: confirm the 4,000 mm for the Cascades' ridges, as distinct from the Olympics.)"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Sierra Nevada is the weakest lure: the stem names Washington, and many 7th graders know the Sierra Nevada as California's range (Yosemite). The Olympics and the Rockies are live.",
+     "fix": "Optional: swap it for the Blue Mountains of south-eastern Washington and north-eastern Oregon, a real Washington range on the wrong (eastern) side of the orchards. Source it in facts.md first."
+    }
+   ]
+  },
+  "f6341c5676": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Which great dry region' shares the word 'great' with the key (the Great Basin) and one lure (the Great Plains). A test-wise player narrows to the two 'Great' choices, and the T1 fact that the Great Plains lie east of the Rockies (G5.L5) leaves the key.",
+     "fix": "'Which dry region begins at the foot of the range's eastern side?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'grow only in groves on the western slopes' overstates it: giant sequoias grow WILD only there, but planted ones stand in parks and gardens around the world.",
+     "fix": "'Giant sequoias, the largest trees on Earth by volume, grow wild only in groves on the western slopes of the Sierra Nevada ...'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Other map lines name the same pair: G5.L5 (T1) places 'the Great Basin and the Sierra Nevada', and G8.C2 (T4) says the Cascades and the Sierra leave 'eastern Washington and Nevada' dry. Neither unit exists yet, so there is no clash today.",
+     "fix": "Lead: note in lead_notes.md that this unit keys the Great Basin as the dry land east of the Sierra (and the Cascades' shadow over the Yakima and Wenatchee valleys, 3a3c6fb903). The T1 physical-features unit then hooks the Great Basin another way (no river reaching the sea, the Great Salt Lake), and the G8.C2 unit uses other pairs."
+    }
+   ]
+  },
+  "898e97762e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "All three lures die for a student who knows the T2 fact that Patagonia is the cold, windy far south of South America beside the southern Andes (the-andes keys Patagonia; G6.C1 'cold, windy Patagonia'). The Brazilian Highlands and the Tropic of Capricorn lie far to the north. Patagonia runs to the Atlantic shore, so 'the great distance ... to any open sea' is false on the map. That leaves the one range beside Patagonia, so the unit's skill, knowing which side of the Andes is wet, is never tested. The matched pair ('X, which catch the Y's rain') also points at the key.",
+     "fix": "Use choices that stay live and test the side: 'The Andes, which catch the Pacific's rain first' (key); 'The Andes, which catch the Atlantic's rain first'; 'The cold Humboldt Current off the Pacific shore'; 'The dry belt that runs along the Tropic of Capricorn'. Never use the Falkland Current, which really adds to the dryness (F15). Context: add that the Chilean side of the Andes, facing the Pacific winds, is wet and forested."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem calls the place both 'the steppe of Patagonia' and 'the largest desert in Argentina', and 'steppe' is never explained, so a 7th grader may wonder which it is.",
+     "fix": "'Sheep ranches spread across Patagonia, the largest desert in Argentina: a windswept steppe of low shrubs and bunchgrass where less than 200 mm of rain falls in most years. What keeps Patagonia so dry?'"
+    }
+   ]
+  },
+  "fb2202dc3c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The Urals and the Caucasus Mountains' is close to dead. A 6th grader meets the Urals as the line between Europe and Asia in Russia, thousands of km west of any path from the Indian Ocean to western China. The stem's 'wall of mountains and high land' also matches the two choices that name a plateau, steering a test-wise player to the Himalaya/Tibet and Zagros/Iran pair, and of those the Himalaya is the famous wall north of India.",
+     "fix": "Stem: '... Which great barrier stands in its way?' Swap the Urals and the Caucasus for a north-east Asian lure on the wrong side, such as 'the Greater Khingan and the Mongolian Plateau' (source it). Keep the Tian Shan and Altai (north of the desert) and the Zagros and Iranian Plateau (far west). Avoid the Kunlun, Karakoram, Pamirs and Hindu Kush: each is part of or beside the real barrier and would give a second defensible answer."
+    }
+   ]
+  },
+  "41f3d1ba38": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The California Current' dies on its own name. The stem puts the desert in Chile on the Pacific, and every 7th grader knows California is in North America, so only three choices are live.",
+     "fix": "Swap it for a cold current whose name does not place it for a 7th grader, such as 'the Oyashio Current' (off northern Japan) or 'the Labrador Current' (off Canada; G8.C4 names it at T4), sourced in facts.md. Change the context's last clause to match ('... and the Canary and Labrador Currents run off north-west Africa and Canada')."
+    }
+   ]
+  },
+  "955056befc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says 'the cold Benguela Current beside it has helped keep it dry for over 55 million years'. F22 gives the 55 million years for the desert's own dryness and makes no claim about the current's age. The Benguela's cold upwelling is usually dated far later (roughly the late Miocene, about 10 million years ago; for the fact-checker), so the card would teach a wrong cause.",
+     "fix": "'The Namib runs about 2,000 km along the Atlantic, mostly in Namibia, and the cold Benguela Current beside it keeps its coast foggy and almost rainless; its northern shore, the Skeleton Coast, is famous for its wrecks. The Atacama is its twin beside the Humboldt Current, and the Kalahari lies inland.' (Drop the age, or give it on its own as the desert's: 'dry for over 55 million years'.)"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The shipwreck coast is a 'what each desert is like' hook that the T2 great-deserts-of-the-world unit (G6.L5) may also use. If T2 keys the Namib by its wrecks, this T3 question becomes answerable from the T2 fact alone. Note too that the Sahara's Atlantic shore in Mauritania is also very dry and wreck-strewn, so the named Benguela is what makes the key unique: keep it in every revision.",
+     "fix": "Lead: tell the T2 brief to key the Namib by its red dunes, not its shipwreck coast, which stays a hook here."
+    }
+   ]
+  },
+  "e64c98021a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's present tense, 'and trucks bring the water again', goes beyond F23, whose sources stop in 2003.",
+     "fix": "'The nets fell into disrepair after about ten years, and by 2003 trucks were bringing the water again.'"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'From 1992, for some years, the village drew its water from a new source instead.' stacks two time phrases. Also the fog is the source and the nets only the means, so 'What was it?' fits the key loosely.",
+     "fix": "'For about ten years from 1992, the village got its water another way. What supplied it?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only unusual choice beside three ordinary water supplies. In a bank that keys the wonder, a test-wise player may lean toward it.",
+     "fix": "Optional: make one lure as vivid, e.g. 'Barges that towed fresh water up the coast' in place of the wells."
+    }
+   ]
+  },
+  "bce2a54850": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Winter nights can fall to about -40°C' rules out 'A subtropical desert, near a Tropic' on the word alone (a desert near the Tropics sounds hot). The only cold choice, polar, then dies on the lower-grade fact that Mongolia and China are nowhere near a pole, so the key is left by elimination with no 7th-grade fact.",
+     "fix": "Give both extremes from F24: '... over plains of bare gravel and rock where summer days can pass 40°C and winter nights fall to about -40°C.' The heat keeps 'subtropical' live, and the cold keeps 'polar' live."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'A polar desert, its air too cold for rain' misstates the reason. Polar deserts get their little moisture as snow; they are dry because very cold air holds little water (the scope's own wording).",
+     "fix": "'A polar desert, its air too cold to hold water'"
+    }
+   ]
+  },
+  "1a27dc318f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says ONE line runs across the Kalahari and also passes just north of Alice Springs, on the far side of the Indian Ocean. A line that crosses two places so far apart east to west must run east-west, so 'the prime meridian' dies on the stem's own logic. The Tropic of Cancer then falls to the lower-grade facts that the Kalahari is in southern Africa and Australia lies south of the equator (G5.C1, G6.L5), which leaves the equator, the misconception lure. The key comes almost without the unit's fact.",
+     "fix": "Ask about the Kalahari alone, where all four lines cross Africa and so stay live: 'The red sands of the Kalahari cover much of Botswana, a dry land of grass and thorn scrub. Which line of the globe runs across the Kalahari?' Keep the four choices: the equator, the prime meridian and the Tropic of Cancer all cross Africa too. Move Alice Springs and the Red Centre to the context, which already says the same Tropic passes just north of the town and names the dry belt. (A weaker fix that keeps the pair: swap the prime meridian for the Antarctic Circle, which runs east-west.)"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Map line G7.M1, at this same grade, names 'the Tropic of Capricorn across Madagascar, southern Africa and Australia' and 'the Tropic of Cancer across the Sahara, Arabia, India and southern China'. A later T3 great-lines unit could key the same crossings as this question and c37e74afac.",
+     "fix": "Lead: note in lead_notes.md that this unit keys the Tropic of Capricorn across the Kalahari (and the Tropic of Cancer's dry belt over Arabia), so the G7.M1 unit uses other crossings (Madagascar, India, southern China, the equator's countries)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts, with no answer keyed twice. The strand mix (climate 6, land 3, people 1) is the strand plan exactly. Every question carries a hook. No question keys science's mechanism: sinking or rising air appears only as a frame or in a context. No animal, history, cooking or theology fact is keyed or handed over (checked against the overlap file and a search of every other bank). Coverage of G7.C2's four reasons: the Tropic belts 2 (Arabia, the Kalahari), the rain shadow 4 (Cascades, Sierra, Andes, Himalaya), cold currents 3 (Humboldt, Benguela, the fog nets), far from the sea 1 (the Gobi). The polar deserts appear only as a lure in bce2a54850. That is acceptable, since G6.L5 keys the polar deserts by name and G7.C5 (this grade) keys Antarctica as the driest polar desert. Death Valley, in the unit's places, is rightly left to T2's records. The common fault is weak lures. In seven questions a student who knows only lower-grade map facts (which hemisphere, where Patagonia or the Great Plains lie, that California is in North America, that Mongolia is far from a pole) can reach the key without the 7th-grade fact. Every fix is a small swap, and none needs new research beyond sourcing a swapped lure. The gate's two length-parity WARNs (f6341c5676, 955056befc) come from names of different lengths and are not tells. For lead_notes.md, map lines that name this unit's facts: G7.M1 (T3: the Tropics across Arabia, southern Africa and Australia); G8.C2 (T4: the Cascades' and the Sierra's shadows over eastern Washington and Nevada); G8.C4 (T4: the Humboldt beside the Atacama, the Benguela beside the Namib); G5.L5 (T1: the Great Basin and the Sierra placed); G9.L1 (T5: Arabia the largest peninsula, stated in c37e74afac's stem). Also T2 great-deserts-of-the-world and G7.C5, which key the Atacama's rainless stations, a hook in 41f3d1ba38: allowed by the scope, but those units must not treat it as new. Lures repeat across the unit (the Benguela in c37e74afac and 41f3d1ba38 and as 955056befc's stem pointer; the Tropic of Capricorn in c37e74afac and 898e97762e). That is harmless in a bank drawn at random, and the proposed fixes for c37e74afac and 898e97762e thin it."
+}

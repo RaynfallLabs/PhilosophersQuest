@@ -1,0 +1,120 @@
+{
+ "unit": "india-and-the-monsoon",
+ "questions": {
+  "43c4bf53c3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says the rains 'cover the whole country by about mid-July'. That is the old normal date (15 July); the India Meteorological Department revised its normals in 2020 and now gives about 8 July for the whole country. Not keyed, but the card would teach an outdated figure. (For the fact-checker to confirm.)",
+     "fix": "Context: '... then spread north to cover the whole country by about early July.'"
+    }
+   ]
+  },
+  "2ab3e8dd7b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices die on the stem's own words. 'Stretches about 1,600 km along India's coast' and 'Their seaward slopes' rule out the Aravalli (inland Rajasthan) and the Vindhya (central India, running east-west) for any student who has met the Deccan's edges, which is this unit's own G7.L3 content. What is left is a visible pair of 'Ghats' choices, so a test-wise player has a coin flip between Western and Eastern before any monsoon knowledge comes in.",
+     "fix": "Take the coast out of the description so the inland ranges stay live: 'Each summer the monsoon winds blow in off the sea and run into a wall of steep hills, older than the Himalaya, that stretches about 1,600 km from north to south. The slopes that face the wind catch from 2 to more than 7 metres of rain a year, while the Deccan plateau behind them stays far drier. Which hills are they?' Keep the four choices. The context can then teach that the Western Ghats run along the Arabian Sea coast."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'lies in their rain shadow' uses a term the stem does not teach. A 7th grader can guess it means drier, but the bank's T3 unit on rain shadows (G7.C2) has not necessarily been met first.",
+     "fix": "'stays far drier' in the stem; name the rain shadow in the context."
+    }
+   ]
+  },
+  "ee0e0a1524": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Assam is a good lure, but older books and atlases place Cherrapunji in Assam, because Meghalaya was part of Assam until 1972 (the 1860-61 record was set before either state existed). The present tense ('stand') makes Meghalaya the one right answer; the context should say why Assam is tempting so a student who read an older source is not left confused.",
+     "fix": "Context: add 'Meghalaya was part of Assam until 1972, so older books place Cherrapunji in Assam.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem states both records (Sohra's twelve-month world record and Mawsynram's Asian average). The curriculum map's G7.C5 line lists 'the wettest (Mawsynram)' among the records of place, so a later records unit that keys Mawsynram's record would be handed over by this stem (the same fact asked either way).",
+     "fix": "Keep the question (G7.C3 names both towns in Meghalaya), and have the lead add a lead_notes.md line: the G7.C5 records unit does not key Mawsynram or Cherrapunji, which this unit states."
+    }
+   ]
+  },
+  "b14070f433": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'an ice cave at the snout of a glacier': reports since about 2017 say the cow's-mouth shape of the Gangotri Glacier's snout has changed (debris and collapse as the glacier retreats). If the fact-checker finds the cave is no longer there in that form, the present tense would mislead.",
+     "fix": "If the fact-checker cannot confirm the cave today: 'to Gaumukh, the Cow's Mouth, the snout of a glacier some 4,000 m up, named for the shape of its icy mouth.'"
+    }
+   ]
+  },
+  "0ac9f0d5e9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "eb6291f4fa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem stages a reveal: 'The Godavari's source lies ONLY about 80 km from the Arabian Sea' tells a test-wise player that the Arabian Sea is the trap, and of the three left the Bay of Bengal is the only famous one. The Andaman Sea is not a real mix-up: it lies beyond the Andaman Islands, and no river of the Deccan could reach it without first crossing the Bay of Bengal, so it is close to dead for anyone who can picture the map. A student who does not know which way the Deccan tilts can still land on the key.",
+     "fix": "Flatten the staging and swap the dead lure for a real one: 'The Godavari and the Krishna, two of the great rivers of southern India, both rise high in the Western Ghats, the Godavari about 80 km from the Arabian Sea. Into which body of water do the two rivers flow?' Choices: the Bay of Bengal (key), the Arabian Sea, the Gulf of Khambhat, the Gulf of Mannar. Context adds: 'The Narmada and the Tapti, which rise farther north in central India, are the peninsula's great west-flowing rivers and reach the Arabian Sea through the Gulf of Khambhat.' (Source the Narmada and Tapti line in facts.md.)"
+    }
+   ]
+  },
+  "9ab7ac35a9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The first sentence never names a city, so 'this city' in the second sentence has no referent; a reader meets the ghats before knowing a city is being described.",
+     "fix": "Open: 'Along one city's riverfront, pilgrims crowd a crescent of about 84 ghats, flights of stone steps running down into the Ganges, to bathe at dawn ...'"
+    }
+   ]
+  },
+  "0a88e084a8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "61678ddb1a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out without the fact (that more than two in five Indians live on the northern plain). 'Some of the most crowded and intensely farmed land on Earth' kills the Thar Desert and the Western Ghats on common sense: a desert and a range of steep hills are not intensely farmed crowded land. Of the two left, the stem names Varanasi, the city the unit itself keys as the great city on the Ganges (Q7), which hands over 'Gangetic'. The Western Ghats is also a range, not a region like the other three, and is this unit's key in Q2.",
+     "fix": "Drop the farming phrase and the Ganges city, and use lures that could hold a crowd: 'India has more people than any other country, and more than two in five of them live in one great region, some of the most crowded land on Earth. Which region is it?' Choices: the Indo-Gangetic Plain (key), the Deccan Plateau, the Malabar Coast, the Coromandel Coast (the Malabar Coast of Kerala is itself one of India's most crowded strips, a real mix-up, but holds only a few percent of India's people). Context names New Delhi, Lucknow, Patna, Varanasi and Kolkata on the plain. Or rework this question onto a core fact the unit has not keyed (see unit notes)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'more than two in five': F23 cites Wikipedia for 'more than 40 percent' but Down To Earth for 'forty per cent'. The stem may sharpen the figure past one of its sources.",
+     "fix": "'about two in five', unless the fact-checker confirms 'more than'."
+    }
+   ]
+  },
+  "2015aceea1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'What is this forest called?': of the four, only the Sundarbans is a forest by name (it means 'beautiful forest'); the Everglades, the Pantanal and the Okavango Delta are known as wetlands, so a student who knows them as marsh and delta can drop them on the word 'forest'. Weak, since the stem already says trees cover it.",
+     "fix": "'What is this place called?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Answers are all different and the strands follow the plan (climate 3: Q1-Q3; land 3: Q4-Q6; people 3: Q7-Q9; places 1: Q10, a named forest that reads more like land, low). No other bank's key is re-keyed: the history bank's monsoon reversal and the Taj Mahal beside the Yamuna, cooking's Kerala coconut oil and pepper coast, the theology bank's Ganga stories and the animal bank's Sundarbans tiger are all kept out. Three questions need work: Q2 and Q6 (medium: lures the stem kills, and Q6's staged reveal) and Q9 (high: deducible). Core scope not keyed: the Himalaya walling the monsoon into the plain and the cold out (F13, G7.C3), which the unit's title promises (the Himalaya is only Q4's setting), and what the monsoon means for farming (F3, more than half of farmland rain-fed; a weak monsoon a hard year; avoid rice and tea, which cooking keys). If Q9 is replaced rather than repaired, one of these is the better question. Within-unit leaks to watch: Q6's stem names the Western Ghats beside the Arabian Sea (near Q2's key), and Q7's stem puts Varanasi on the Ganges, which feeds Q9's tell (fixing Q9 removes it). Cross-unit: the lead should record that this unit keys Varanasi's ghats (G7.H1), Mumbai's seven islands and Kolkata only as a lure (G7.P3), where India's people crowd (G7.H3) and states Mawsynram's and Sohra's records in Q3's stem (G7.C5): those later units must not re-key or re-state them."
+}

@@ -1,0 +1,157 @@
+{
+ "unit": "lines-on-the-land",
+ "questions": {
+  "14ffb12ad5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The key is a term of the 1785 ordinance (what a law reserved Section 16 for), which leans toward history's lane; it stands because curriculum-map line G8.M2 names 'a section set aside for schools' and the history bank keys nothing on the Land Ordinance. The answer wording 'Paying for' is a little loose: the ordinance reserved the lot 'for the maintenance of public schools'.",
+     "fix": "Optional: key 'Supporting public schools' (or 'Keeping up public schools'), and add to the context that many western states still hold school sections as state school lands, so the fact stays on the land."
+    }
+   ]
+  },
+  "63897ed0ee": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the lines are 'drawn every 24 miles' and asks why the surveyors 'build in' the jogs. Old wagon trails and river ferries would not fall at regular 24-mile intervals, nor are they something surveyors build into a grid, so two of the three wrong choices are ruled out by the stem's own clauses. The key is then the only systematic reason left, and it is also the longest choice (48 characters against 38-41).",
+     "fix": "Drop 'drawn every 24 miles' and 'build in', and ask about the roads: '...Along such lines, found across the Midwest's grid of square-mile sections, roads that run north and south suddenly jog sideways before going on. What made the jogs necessary?' Shorten the key to 'Lines of longitude draw together northward' and keep 'Each county surveyed a grid of its own' and 'Old wagon trails were kept where they ran' (misconception M6), which are live once the regular spacing is gone. Do not add a choice about survey errors or compass variation: correction lines may also confine survey errors, so such a choice could be partly true."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Flag for the fact-checker: the stem ties Correctionville's line to lines 'drawn every 24 miles across the Midwest', but the writer's own F8 says Iowa has only two correction lines, and Iowa runs about 200 miles north to south. That suggests the 24-mile spacing (the later surveying manuals' rule) did not hold where Correctionville's line was run, so the number looks generalised past its source.",
+     "fix": "Drop the number from the stem (the fix above does), or let the fact-checker confirm the spacing in Iowa before keeping it. The context's 'Every 24 miles the surveyors started the squares afresh' needs the same check: 'At each correction line the surveyors started the squares afresh' is safe."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'toward the pole' leaves the reader to supply which pole.",
+     "fix": "'northward' or 'toward the North Pole'."
+    }
+   ]
+  },
+  "f77217fb30": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The line that bears their names later stood for the border between North and South' rules out two choices for any 8th grader: New York and Pennsylvania are both Northern, Virginia and North Carolina both Southern (both seceded). Only Pennsylvania-Maryland and Maryland-Virginia stay live. Without that clause all four pairs are good lures, since the New York-Pennsylvania and Virginia-North Carolina borders are themselves long straight lines running west.",
+     "fix": "Move the North-South meaning to the context ('From the early 1800s the line came to stand for the border between the free North and the slave South, though no law ever made it one.') and let the crownstones carry the hook: 'Charles Mason and Jeremiah Dixon, two English astronomers, worked from 1763 to 1767 to survey a border, running its long, straight line west across hills and forest. They set a stone at every mile and, at every fifth mile, a crownstone carved with a family's coat of arms on each face. Which two colonies did the line divide?' Keep the four choices. Do not add 'Pennsylvania and Virginia' or a Delaware pair: the survey ran on past Maryland's end and Mason and Dixon also ran the Maryland-Delaware line, so either would be partly true."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'the arms of the colonies' two ruling families' points to a pair of proprietary colonies (the Penns and the Calverts); Virginia, North Carolina and New York were royal colonies by then. Few 8th graders reason this way, so it is minor.",
+     "fix": "'a family's coat of arms on each face' (as in the fix above)."
+    }
+   ]
+  },
+  "13dbfc44cf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The first sentence settles the answer. In the bank's own voice it says that at the monument visitors put 'a hand or foot in each of four states at once, the only place in the country where four states meet'. If that is true, the legal corner is the monument, so a careful reader answers from the stem before reaching the 1,800-foot puzzle.",
+     "fix": "Let the stem describe the mark without saying it is where the states meet: 'Arizona, Colorado, New Mexico and Utah meet at a single point, the only such corner in the country. The laws described it in words, and in 1875 Chandler Robbins, a government surveyor, set a mark for it; the National Geodetic Survey reckons his mark lies up to about 1,800 feet from the spot the words described. Visitors to the Four Corners, a tribal park run by the Navajo Nation, now crouch around a bronze disk on Robbins's spot. Where does the law put the corner?' Choices: 'At Robbins's mark, under the disk' (key), 'At the spot the words described', 'Where satellite measurements put it', 'Where the next new survey puts it'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Midway between the two spots' is a weak choice: nobody believes borders split the difference, so only three choices are live.",
+     "fix": "Replace it with 'Where the next new survey puts it' (misconception M5, that a better survey moves the border), as in the fix above."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The rule that an accepted monument outranks the written description is not common 8th-grade content. It is a fair 'how borders are made' wonder under G8.M2, and the context teaches it plainly.",
+     "fix": "None needed if the stem is rewritten; keep the context's teaching sentence."
+    }
+   ]
+  },
+  "4a5b1b4a69": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The question sentence names the place 'this Northwest Angle'. 'Northwest' rules out Maine, the far north-east corner of the country, which is the strongest lure the stem sets up ('the northernmost land', misconception M1). It also weakens Michigan, leaving Minnesota and North Dakota.",
+     "fix": "Ask 'Which state does this corner belong to?' and give the name in the context ('The Northwest Angle belongs to Minnesota...', as it already does). The stem keeps its hook: the northernmost land, the drive through Canada, the unstaffed kiosk and the treaty map's mistake."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'the 48 joined states' is an unusual phrase that an 8th grader may stumble on; the usual words are 'the lower 48 states'.",
+     "fix": "'the northernmost land in the lower 48 states' (in the stem and the context)."
+    }
+   ]
+  },
+  "01adbb0cdf": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Indiana is the weakest wrong choice: it does not touch the Mississippi, which the stem names in its first words. It is still a real neighbour of Kentucky and a common mix-up with Illinois, so it is not dead.",
+     "fix": "Optional: swap Indiana for Arkansas, which borders both the Mississippi and Tennessee and has no land in the bend."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'when the state line was surveyed' does not say which line; the reader must infer the line with Tennessee.",
+     "fix": "'when its line with Tennessee was surveyed'."
+    }
+   ]
+  },
+  "ae62b4e2da": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key and 'Part of the square was given back to Maryland' are twins, a pattern test-wise players read as 'the answer is one of these two'. The other two wrong choices are live (the river-moved idea echoes this unit's Carter Lake lesson), so the cue is mild.",
+     "fix": "Optional: replace the Maryland twin with 'The District was enlarged and its line moved'."
+    }
+   ]
+  },
+  "4f130c87c7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The two hook places hand over the answer. Louisiana and Detroit are the best-known French foundings in the United States (8th-grade history teaches that the Louisiana Purchase was bought from France, and Detroit's name is French), and 'first drew this pattern in both places' leaves France as the only power that came first to both. A student who has never heard of long lots answers from who settled the places, so the question tests settlement history rather than the land pattern.",
+     "fix": "Move the question to a place whose French past is not common knowledge, so the lures stay live. For example, Green Bay, Wisconsin (source it first; the Wisconsin State Cartographer's Office and Grokipedia's ribbon-farm page are places to start): 'Seen from the air, the land along the Fox River at Green Bay, Wisconsin, is cut into long, thin ribbons, each with a narrow front on the river and a strip running far back from it, unlike the squares of the farmland around it. Which settlers first laid out these farms?' Choices: The French (key), The English, The Germans, The Dutch (Wisconsin's German heritage and the Dutch villages of the Fox valley make both real lures). Louisiana's False River and Detroit's ribbon farms move to the context. If Green Bay cannot be sourced, key a different fact about the long lots that the places do not give away."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "As written, 'The Dutch' is dead: the Dutch held neither Louisiana nor Detroit, and no 8th grader links them to either.",
+     "fix": "Resolved by the fix above, where the Dutch villages of the Fox River valley make it a real lure."
+    }
+   ]
+  },
+  "d7c15e78f2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f845018625": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The key, the river between Iowa and Nebraska, is a basic map fact. The 8th-grade wonder (a river jumps its bed and the border stays with the old channel) sits in the stem rather than the key. It is coherent and fair for the grade, just on the easy side.",
+     "fix": "None required."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different facts; no answer is keyed twice. The strand mix matches the plan (maps 4, places 3, people 2, land 1). No overlap with another bank: history keys the capital on the Potomac (the Hamilton dinner deal) and the 1783 treaty's Mississippi border, and neither Q7 nor Q5 keys or hands over those facts. No T1 fact is re-keyed. Framing is right: Q1's context says plainly in one clause that the grid spread over ceded Native lands, and Q4 names the Navajo Nation as a living nation. Balance: the scope's central contrast has no question: drawn straight lines in the West (Colorado and Wyoming as near-rectangles bounded only by surveyed lines) against river and ridge borders in the East. Nor does the US-Mexico border along the Rio Grande. Instead three questions are river-border oddities (the Kentucky Bend, the Ohio's north bank, Carter Lake), Q7 turns on the Potomac, and three are settled by a court or the rule of the marker (Q4, Q9, Q10). Consider swapping one river oddity, the Ohio north bank or the Kentucky Bend, for a straight-line western state or the Rio Grande, so the unit teaches the main pattern as well as its exceptions. Kentucky appears in two questions (Q6's key, Q9's subject), which is fine because the facts differ."
+}

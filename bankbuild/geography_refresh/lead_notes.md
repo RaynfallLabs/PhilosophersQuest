@@ -159,3 +159,33 @@ usage; otherwise it. A country is it. Never singular "they".
   two of them are one question's wrong choices: each is taught with its own
   trait, so naming them teaches rather than leaks. Elsewhere the rule stands:
   never name two of one question's wrong choices.
+
+## What the pilots key (2026-12-16): later units stay off these facts
+
+Each pilot's questions are in `units/<id>/final.json` (or `draft.json` while
+it is in review); read them before planning a unit on the same places. The
+keys that later map lines would otherwise reach again:
+
+- **india-and-the-monsoon (T3)** keys the Mawsynram and Sohra (Cherrapunji)
+  rain records' state, Meghalaya (G7.C5's extremes unit may name the towns as
+  a hook, never key their state or records again), and that about two in five
+  Indians live on the Indo-Gangetic Plain (G7.H3's crowding unit keys other
+  places: the Nile valley, Java, Bangladesh's deltas).
+- **why-the-dry-places-are-dry (T3)** keys the rain shadows of the Cascades
+  (Washington's dry orchard valleys), the Sierra Nevada (the Great Basin) and
+  the Andes (Patagonia), the Himalaya and Tibet walling off the Taklamakan, the
+  Humboldt Current beside the Atacama, the Benguela beside the Namib, Chile's
+  fog nets, the Gobi as an interior desert, and the dry belts on the Tropics
+  (Arabia; the Kalahari and Alice Springs). So: T4 G8.C2 (why US climates fall
+  where they do) uses other US pairs (the Olympic rain forest against the
+  Puget lowland, the Rockies' Front Range, the Texas line where rain thins,
+  lake-effect snow), never the Cascades or the Sierra again; T4 G8.C4 (the
+  currents) keys the Gulf Stream, the California Current, the Labrador, the
+  Kuroshio and others, never the Humboldt or Benguela beside their deserts
+  again; T3 G7.M1 (great lines across Africa and Asia) keys other crossings of
+  the Tropics.
+- **map-projections (T5)** keys the New York to Tokyo great circle over Alaska:
+  T5 G9.M3 (the grid at full depth) keys other great-circle facts.
+- The **Namib's shipwreck coast** (the Skeleton Coast) is a hook in the T3
+  dry-places unit: T2 great-deserts-of-the-world keys the Namib by its red
+  dunes, not by its wrecks or its fog.

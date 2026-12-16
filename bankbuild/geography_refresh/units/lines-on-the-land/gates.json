@@ -1,0 +1,79 @@
+{
+ "kind": "final",
+ "unit": [],
+ "questions": {
+  "14ffb12ad5": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "c3afa20695": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "37a7b09163": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "30da1286a3": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "8c492ef4cb": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.40 > 1.30"
+   ],
+   "info": [
+    "voice: long(72>70)"
+   ],
+   "flag": []
+  },
+  "01adbb0cdf": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ae62b4e2da": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "9ce98a8736": {
+   "fail": [],
+   "warn": [
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Green Bay\" without geographic anchor"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "d7c15e78f2": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "e25b000f3e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [
+    "voice: long(73>70)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

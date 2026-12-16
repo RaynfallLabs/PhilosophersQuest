@@ -1,0 +1,93 @@
+{"unit": "lines-on-the-land",
+ "questions": {
+  "14ffb12ad5": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the Land Ordinance of 1785 reserved Section 16 (lot No. 16) of every township for public schools ('for the maintenance of public schools within the said township')", "result": "ok", "source": "https://grokipedia.com/page/Land_Ordinance_of_1785", "note": ""},
+    {"claim": "Townships six miles square, each of 36 sections of one square mile (640 acres); passed 20 May 1785", "result": "ok", "source": "https://grokipedia.com/page/Land_Ordinance_of_1785", "note": ""},
+    {"claim": "Wrong choices (county courthouse, grazing the town's cattle, a frontier fort): none was the purpose of Section 16; the ordinance's other reservations were sections 8, 11, 26 and 29 for Congress to dispose of, which no choice names", "result": "ok", "source": "https://grokipedia.com/page/Land_Ordinance_of_1785", "note": ""},
+    {"claim": "Iowa and Kansas are PLSS states (Fifth and Sixth Principal Meridians); roads typically laid along section lines one mile apart", "result": "ok", "source": "https://en.wikipedia.org/wiki/Public_Land_Survey_System", "note": ""},
+    {"claim": "Context: many school sections were sold (or leased) to pay for schools", "result": "ok", "source": "https://grokipedia.com/page/Land_Ordinance_of_1785", "note": ""},
+    {"claim": "Context: the nations of the Ohio country ceded land at Greenville in 1795 (3 August) after losing the Battle of Fallen Timbers (20 August 1794)", "result": "ok", "source": "https://grokipedia.com/page/Treaty_of_Greenville", "note": ""}
+   ]},
+  "63897ed0ee": {"verdict": "error",
+   "checks": [
+    {"claim": "Key: the jogs exist because meridians (lines of longitude) converge toward the North Pole, so a square grid must be restarted along correction lines", "result": "ok", "source": "https://en.wikipedia.org/wiki/Public_Land_Survey_System", "note": ""},
+    {"claim": "Wrong choices (each county its own grid; old wagon trails kept; roads bent to river ferries) are not the cause of correction-line jogs; the PLSS was one federal survey", "result": "ok", "source": "https://en.wikipedia.org/wiki/Public_Land_Survey_System", "note": ""},
+    {"claim": "Correctionville, Woodbury County, western Iowa, beside the Little Sioux River, named for a surveyors' correction line; a north-south street jogs there (5th Street)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Correctionville,_Iowa ; https://www.iowapbs.org/education/findiowa/media/12961/correctionville", "note": ""},
+    {"claim": "Stem: correction lines are 'drawn every 24 miles across the Midwest's grid'; context: 'Every 24 miles the surveyors started the squares afresh'", "result": "error", "source": "https://en.wikipedia.org/wiki/Public_Land_Survey_System ; https://www.iagenweb.org/history/annals/1929-Jan.htm ; https://pubs.lib.uiowa.edu/palimpsest/article/25075/galley/133444/view", "note": "The 24-mile spacing is the later manuals' rule, not a Midwest-wide fact: Wikipedia gives standard parallels as 'commonly 24 or 30 miles' apart 'depending on the year and location'. In Iowa itself, where Correctionville lies, the early survey ran its correction lines about ten townships (about 60 miles) apart: the Palimpsest account of William Burt's 1836 survey has him mark the meridian some sixty miles between the first and second correction lines (townships 79 to 89 north), and Iowa PBS counts only two lines across the state (Scott to Harrison County; Dubuque to Sioux City). Fix: drop the number from the stem ('Along such lines, found across the Midwest's grid of square-mile sections, ...') and in the context write 'At each correction line the surveyors started the squares afresh'."}
+   ]},
+  "f77217fb30": {"verdict": "error",
+   "checks": [
+    {"claim": "Key: the Mason-Dixon Line divided Pennsylvania and Maryland (the Penn-Calvert dispute) and still forms their border", "result": "ok", "source": "https://grokipedia.com/page/Mason–Dixon_line", "note": ""},
+    {"claim": "Mason and Dixon, English astronomers and surveyors, surveyed 1763-1767", "result": "ok", "source": "https://grokipedia.com/page/Mason–Dixon_line ; https://en.wikipedia.org/wiki/Mason–Dixon_line", "note": "Wikipedia calls Dixon a surveyor, Grokipedia both men astronomers and surveyors; Dixon observed the 1761 transit of Venus with Mason, so 'two English astronomers' stands."},
+    {"claim": "Crownstones every fifth mile carved with the Penn arms on one face and the Calvert arms on the other; milestones marked P and M", "result": "ok", "source": "https://grokipedia.com/page/Mason–Dixon_line", "note": ""},
+    {"claim": "Stem: 'running its long, straight line west across hills and forest. They set a stone at every mile' (read as the whole line)", "result": "error", "source": "https://www.waymarking.com/waymarks/WM1ANG_USCGS_West_Line_Stone_142_1902_Pennsylvania_Maryland", "note": "Minor. Stones were set only as far as Sideling Hill, about mile 132 of the roughly 230-mile West Line: 'They did not set any stone monuments west of Sideling Hill' for want of wagon roads (Mason's journal: 'Here we could proceed no farther with the waggons'); farther west they marked the miles with cairns and posts. Fix: 'They set a stone at every mile as far as wagons could haul them and, at every fifth mile, a crownstone...' or 'They set a stone at every mile of its eastern stretch'."},
+    {"claim": "Wrong choices: Maryland-Virginia (Potomac), Virginia-North Carolina and New York-Pennsylvania were not divided by the Mason-Dixon Line", "result": "ok", "source": "https://grokipedia.com/page/Mason–Dixon_line", "note": "No 'Pennsylvania and Virginia' or Delaware pair is offered, either of which would be partly true."},
+    {"claim": "Later stood for the divide between North and South (free and slave states from the early 19th century, never a legal slavery line)", "result": "ok", "source": "https://grokipedia.com/page/Mason–Dixon_line", "note": ""},
+    {"claim": "Context: Virginia lies south of Maryland across the Potomac", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mason–Dixon_line", "note": ""}
+   ]},
+  "13dbfc44cf": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the accepted monument is the legal corner ('the location of the physical monument is the ultimate authority in delineating a boundary')", "result": "ok", "source": "https://geodesy.noaa.gov/INFO/fourcorners.shtml", "note": ""},
+    {"claim": "Wrong choices (where the written laws put it; where satellites would put it; midway) are each wrong under the monument rule", "result": "ok", "source": "https://geodesy.noaa.gov/INFO/fourcorners.shtml", "note": ""},
+    {"claim": "Tribal park run by the Navajo Nation (Parks and Recreation Department), on Navajo land; the only US quadripoint", "result": "ok", "source": "https://grokipedia.com/page/Four_Corners_Monument", "note": ""},
+    {"claim": "Chandler Robbins, contracted by the General Land Office, marked the corner in 1875", "result": "ok", "source": "https://geodesy.noaa.gov/INFO/fourcorners.shtml", "note": ""},
+    {"claim": "NGS: the offset from the intended spot is 'only about 1800 feet, or less' (stem: 'up to about 1,800 feet')", "result": "ok", "source": "https://geodesy.noaa.gov/INFO/fourcorners.shtml", "note": ""},
+    {"claim": "Context: in 1925 (New Mexico v. Colorado, 267 U.S. 30) the Supreme Court upheld the 1868 Darling survey line between Colorado and New Mexico over New Mexico's later Carpenter line", "result": "ok", "source": "https://www.law.cornell.edu/supremecourt/text/267/30 ; https://grokipedia.com/page/Four_Corners_Monument", "note": ""},
+    {"claim": "Arizona, Colorado, New Mexico and Utah meet at the monument", "result": "ok", "source": "https://grokipedia.com/page/Four_Corners_Monument", "note": "The monument has been rebuilt several times (1899, 1931, 1962, 1992, 2010); sources differ on details of the rebuilds, but none says the legal corner moved."}
+   ]},
+  "4a5b1b4a69": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the Northwest Angle belongs to Minnesota (Angle Township, Lake of the Woods County)", "result": "ok", "source": "https://grokipedia.com/page/Northwest_Angle", "note": ""},
+    {"claim": "Northernmost land of the contiguous (lower 48) states; farther north than any part of Maine", "result": "ok", "source": "https://grokipedia.com/page/Northwest_Angle ; https://en.wikipedia.org/wiki/Northwest_Angle", "note": ""},
+    {"claim": "Reached by land only through Manitoba (two border crossings); report to customs at the unstaffed booth at Jim's Corner", "result": "ok", "source": "https://grokipedia.com/page/Northwest_Angle", "note": "Jim's Corner is an unmanned booth with a phone (CBSA) and a device for CBP self-declaration."},
+    {"claim": "Forest and islands in Lake of the Woods", "result": "ok", "source": "https://grokipedia.com/page/Northwest_Angle", "note": ""},
+    {"claim": "The 1783 treaty's line came from the Mitchell Map, which drew Lake of the Woods (and the Mississippi's source) wrongly", "result": "ok", "source": "https://grokipedia.com/page/Northwest_Angle", "note": ""},
+    {"claim": "Wrong choices Maine, Michigan, North Dakota do not own it", "result": "ok", "source": "https://grokipedia.com/page/Northwest_Angle", "note": ""}
+   ]},
+  "01adbb0cdf": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the Kentucky Bend is an exclave of Fulton County, Kentucky, in an oxbow loop of the Mississippi", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kentucky_Bend", "note": ""},
+    {"claim": "River on three sides, Tennessee to the south; mainly farmland (corn, soybeans, wheat)", "result": "ok", "source": "https://grokipedia.com/page/Kentucky_Bend", "note": ""},
+    {"claim": "New Madrid, Missouri, directly across the river (to the north)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kentucky_Bend", "note": ""},
+    {"claim": "The only road in is from Tennessee (Tennessee State Route 22)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kentucky_Bend", "note": ""},
+    {"claim": "Kentucky's because the river's course was not known when the Kentucky-Tennessee line was set; later surveys showed the line crossing the loops", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kentucky_Bend", "note": ""},
+    {"claim": "Wrong choices Illinois, Indiana, Mississippi do not own it", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kentucky_Bend", "note": ""}
+   ]},
+  "ae62b4e2da": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: in 1846 Congress returned the District's land west of the Potomac (Alexandria County: Alexandria and today's Arlington) to Virginia", "result": "ok", "source": "https://grokipedia.com/page/District_of_Columbia_retrocession", "note": ""},
+    {"claim": "Forty sandstone markers (from near Aquia Creek) about a mile apart, Virginia stones 1791, Maryland stones 1792, outlining a square ten miles on a side", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boundary_Markers_of_the_Original_District_of_Columbia", "note": ""},
+    {"claim": "'Oldest federal monuments' (Wikipedia: 'oldest federally placed monuments in the United States')", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boundary_Markers_of_the_Original_District_of_Columbia", "note": ""},
+    {"claim": "Most still stand where they were set; some now lie outside the District", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boundary_Markers_of_the_Original_District_of_Columbia", "note": "36 survive; in 2016 four were not in or near their original spots; 13 now stand in Virginia."},
+    {"claim": "Wrong choices: no land was returned to Maryland; the line did not move with the Potomac; the stones were not found on a wrong line", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boundary_Markers_of_the_Original_District_of_Columbia", "note": ""},
+    {"claim": "Context: the District now lies wholly on the Maryland (east) side of the Potomac, abutting Maryland and the river", "result": "ok", "source": "https://grokipedia.com/page/District_of_Columbia_retrocession", "note": ""}
+   ]},
+  "4f130c87c7": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the French laid out Louisiana's long lots (1716 edict: two to four arpents front by 40 to 60 deep) and Detroit's ribbon farms", "result": "ok", "source": "https://64parishes.org/arpents-ligas-and-acres ; https://detroithistorical.org/learn/encyclopedia-of-detroit/ribbon-farms", "note": ""},
+    {"claim": "Detroit: Cadillac granted ribbon farms from 1707, narrow river fronts running far inland; many streets running back from the river follow the old farm lines", "result": "ok", "source": "https://detroithistorical.org/learn/encyclopedia-of-detroit/ribbon-farms", "note": ""},
+    {"claim": "Long lots still show along False River and south Louisiana's bayous", "result": "ok", "source": "https://64parishes.org/arpents-ligas-and-acres", "note": ""},
+    {"claim": "Wrong choice 'The Spanish': Spain ruled Louisiana later and kept the French lots (its own ranch grants were sitios in the south-west); Spain never held Detroit, so it did not first draw the pattern in both places. English and Dutch did not either.", "result": "ok", "source": "https://64parishes.org/arpents-ligas-and-acres", "note": ""},
+    {"claim": "Context: Spain ruled Louisiana for a time later and kept the French lots", "result": "ok", "source": "https://64parishes.org/arpents-ligas-and-acres", "note": ""}
+   ]},
+  "d7c15e78f2": {"verdict": "ok",
+   "checks": [
+    {"claim": "Key: the border is the low-water mark on the Ohio's northern side as it was in 1792", "result": "ok", "source": "https://www.law.cornell.edu/supremecourt/text/444/335", "note": ""},
+    {"claim": "Wrong choices (south bank, middle of the river, deepest channel) are each rejected; the Court denied Ohio's middle-of-the-river claim in 1973 (410 U.S. 641)", "result": "ok", "source": "https://www.law.cornell.edu/supremecourt/text/444/335", "note": ""},
+    {"claim": "The Ohio runs about 665 miles along Kentucky ('more than 600 miles'), with Ohio, Indiana and Illinois across it", "result": "ok", "source": "https://kyatlas.com/ky-ohio-river.html", "note": ""},
+    {"claim": "Fixed at statehood in 1792; upheld more than once (Handly's Lessee v. Anthony 1820, Indiana v. Kentucky 1890, Ohio v. Kentucky 1980)", "result": "ok", "source": "https://www.law.cornell.edu/supremecourt/text/444/335", "note": ""},
+    {"claim": "Context: Ohio asked for the middle of the river and lost; the Court confirmed the north-bank line in 1980", "result": "ok", "source": "https://www.law.cornell.edu/supremecourt/text/444/335", "note": "Compressed but true: the middle claim fell in 1973, the 1792 north-bank line was confirmed in 1980."}
+   ]},
+  "f845018625": {"verdict": "error",
+   "checks": [
+    {"claim": "Key: the Missouri River divides Iowa from Nebraska and jumped its bed at Carter Lake", "result": "ok", "source": "https://en.wikipedia.org/wiki/Carter_Lake,_Iowa", "note": ""},
+    {"claim": "Carter Lake: 3,791 people in 2020 ('about 3,800'); Omaha on three sides, the river on the fourth; wraps around Eppley Airfield", "result": "ok", "source": "https://en.wikipedia.org/wiki/Carter_Lake,_Iowa", "note": "The population will drift; 'about 3,800' holds for now, and the question does not depend on it."},
+    {"claim": "March 1877 flood shifted the river about 1.25 miles south-east; the Supreme Court (Nebraska v. Iowa, 1892; reaffirmed 1972) held the border stays on the old channel after an avulsion", "result": "ok", "source": "https://en.wikipedia.org/wiki/Carter_Lake,_Iowa ; https://grokipedia.com/page/Carter_Lake,_Iowa", "note": ""},
+    {"claim": "Stem: the 1877 flood 'left the town behind'", "result": "error", "source": "https://grokipedia.com/page/Carter_Lake,_Iowa", "note": "Minor. There was no town in 1877: the stranded land was resettled as farmland after the flood and Carter Lake was incorporated as a city on 5 July 1930. Fix: 'A flood in 1877 cut the river a new channel and left the land where the town now stands on the far side'."},
+    {"claim": "Wrong choices: the Mississippi is Iowa's eastern border; the Platte crosses Nebraska and joins the Missouri south of Omaha; the Big Sioux divides Iowa from South Dakota", "result": "ok", "source": "https://en.wikipedia.org/wiki/Carter_Lake,_Iowa ; https://grokipedia.com/page/Platte_River ; https://grokipedia.com/page/Big_Sioux_River", "note": ""},
+    {"claim": "Context: the abandoned bend became the oxbow lake that named the town", "result": "ok", "source": "https://grokipedia.com/page/Carter_Lake,_Iowa", "note": "The lake was named Carter Lake in 1909 for Levi Carter, an Omaha industrialist; the town took the lake's name."}
+   ]}
+ },
+ "unit_notes": "All ten keys are right. Three wording errors, each fixed in a phrase: the 24-mile correction-line spacing (not Iowa's, where the early lines ran about 60 miles apart), the Mason-Dixon stones (only as far as Sideling Hill; cairns and posts beyond), and Carter Lake's 'town' in 1877 (incorporated 1930). The Iowa 60-mile figure rests on one Palimpsest account (Burt's survey) plus Iowa PBS's two-line count and the 1929 Annals' third line near the northern border; the fix (drop the number) holds whatever the exact spacing. No latitude or longitude number is keyed."
+}

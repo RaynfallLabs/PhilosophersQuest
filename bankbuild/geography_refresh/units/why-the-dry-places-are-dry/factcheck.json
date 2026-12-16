@@ -1,0 +1,578 @@
+{
+ "unit": "why-the-dry-places-are-dry",
+ "questions": {
+  "c37e74afac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Arabia is the largest peninsula on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arabian_Peninsula",
+     "note": ""
+    },
+    {
+     "claim": "Red Sea on one side (west), Arabian Sea on another (south), Persian Gulf on a third (north-east)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arabian_Peninsula",
+     "note": ""
+    },
+    {
+     "claim": "Desert covers almost all of it (over 90% of the land)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arabian_Peninsula",
+     "note": ""
+    },
+    {
+     "claim": "Most of the Arabian Desert gets less than 100 mm of rain a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arabian_Desert",
+     "note": "Grokipedia: 'most areas receiving less than 100 mm annually'."
+    },
+    {
+     "claim": "Key: it lies on the dry belt along the Tropic of Cancer (the Tropic crosses central Saudi Arabia; subtropical high, sinking air)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropic_of_Cancer",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Tropic of Capricorn (southern hemisphere; Arabia lies wholly north of the equator)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropic_of_Capricorn",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: rain shadow of the Himalaya (far to the east, not upwind of Arabia; Arabia's dryness is put down to the subtropical high)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arabian_Desert",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the cold Benguela Current (runs off south-western Africa)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Namib",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Tropic of Cancer crosses central Saudi Arabia and, beyond the Red Sea, the Sahara; sinking air keeps clouds from forming; Capricorn the matching southern belt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropic_of_Cancer",
+     "note": ""
+    }
+   ]
+  },
+  "3a3c6fb903": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Washington grows more apples than any other state",
+     "result": "ok",
+     "source": "https://www.historylink.org/file/21288",
+     "note": "HistoryLink: 'the nation's leading apple-growing state'."
+    },
+    {
+     "claim": "Most orchards stand in dry valleys such as the Yakima and the Wenatchee, east of the Cascades",
+     "result": "ok",
+     "source": "https://www.historylink.org/file/21288",
+     "note": "WSU extension (via search): the Yakima Valley grows almost half the state's apples, the Wenatchee district about a quarter."
+    },
+    {
+     "claim": "Less than 12 inches of rain a year there",
+     "result": "ok",
+     "source": "https://www.currentresults.com/Weather/Washington/average-yearly-precipitation.php",
+     "note": "NOAA 1991-2020 normals: Yakima about 8.0 in, Wenatchee about 9.0 in; the state pamphlet quoted by HistoryLink says 'less than 12 inches'."
+    },
+    {
+     "claim": "Growers water the trees from rivers fed by mountain snow",
+     "result": "ok",
+     "source": "https://irrigation.wsu.edu/Content/Washington-Irrigation.php",
+     "note": "Irrigation from snowmelt-fed rivers (Yakima, Wenatchee, Columbia)."
+    },
+    {
+     "claim": "Key: the Cascade Range rises along the western edge of these valleys and keeps the Pacific's rain off them",
+     "result": "ok",
+     "source": "https://www.historylink.org/file/21288",
+     "note": "Pamphlet: 'The Cascade Range protects this region from the damp coastal winds and keeps the air dry.'"
+    },
+    {
+     "claim": "Wrong: the Rocky Mountains (lie east of the orchard valleys)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rocky_Mountains",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Olympic Mountains (on the coast west of Puget Sound, not along the valleys' western edge; their own rain shadow is the Sequim area)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rain_shadow",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Sierra Nevada (California)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rain_shadow",
+     "note": ""
+    },
+    {
+     "claim": "Context: some western Cascade ridges get more than 4,000 mm a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_Cascades",
+     "note": "Wikipedia: the North Cascades' western slope gets 60 to 250 inches (1.5 to 6.4 m); Grokipedia: 'exceeds 4,000 mm on western ridges'. Style only (not a fact error): 'The Cascade Range catches ... on their western slopes ... and leave' mixes singular and plural; read 'its western slopes ... and leaves'."
+    }
+   ]
+  },
+  "f6341c5676": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Giant sequoias are the largest trees on Earth by volume",
+     "result": "ok",
+     "source": "https://www.nps.gov/seki/learn/nature/bigtrees.htm",
+     "note": ""
+    },
+    {
+     "claim": "Giant sequoias 'grow only in groves on the western slopes of the Sierra Nevada'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Sequoiadendron_giganteum",
+     "note": "True only of their wild range (about 75 groves on the Sierra's west slope). Grokipedia: they 'have been planted globally, including in the United Kingdom and New Zealand', and are widely grown as ornamentals. Fix: 'grow wild only in groves on the western slopes of the Sierra Nevada' (or 'grow naturally only')."
+    },
+    {
+     "claim": "Pacific storms drop rain and deep winter snow on the western slopes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sequoiadendron_giganteum",
+     "note": "Winter precipitation of about 900-1,400 mm, largely as snowpack."
+    },
+    {
+     "claim": "Key: the Great Basin begins at the foot of the Sierra's eastern side",
+     "result": "ok",
+     "source": "https://www.nps.gov/grba/planyourvisit/the-great-basin.htm",
+     "note": "NPS: bounded 'by the Wasatch Mountains to the east, the Sierra Nevada to the west'; dry in the rain shadow of the Sierra Nevada and Cascades."
+    },
+    {
+     "claim": "Wrong: the Central Valley (at the Sierra's western foot)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Central_Valley_(California)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Great Plains (east of the Rockies)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Plains",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Colorado Plateau (Utah, Colorado, New Mexico, Arizona; far east of the Sierra)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Colorado_Plateau",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Great Basin covers most of Nevada and half of Utah",
+     "result": "ok",
+     "source": "https://www.nps.gov/grba/planyourvisit/the-great-basin.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 5 to 12 inches of rain a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Basin",
+     "note": "Grokipedia: valleys 'averaging 5 to 12 inches across much of the area'; mountains get more."
+    },
+    {
+     "claim": "Context: sends no river to the sea",
+     "result": "ok",
+     "source": "https://www.nps.gov/grba/planyourvisit/the-great-basin.htm",
+     "note": "NPS: 'Creeks, streams, or rivers find no outlet to either the Gulf of Mexico or the Pacific Ocean.'"
+    }
+   ]
+  },
+  "898e97762e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sheep ranches spread across the Patagonian steppe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Patagonian_Desert",
+     "note": "Wikipedia also: a sheep-farming boom around 1900; the region a major exporter of sheep products."
+    },
+    {
+     "claim": "Patagonia is the largest desert in Argentina",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patagonian_Desert",
+     "note": "Wikipedia: 'the largest desert in Argentina', about 673,000 km2."
+    },
+    {
+     "claim": "Windswept land of low shrubs and bunchgrass; less than 200 mm of rain in most years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Patagonian_Desert",
+     "note": "Grokipedia: under roughly 200 mm; low shrubs and bunchgrasses; strong westerlies. Wikipedia: 'Winds are constant and very strong'."
+    },
+    {
+     "claim": "Key: the Andes, which catch the Pacific's rain first (rain shadow)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patagonian_Desert",
+     "note": "Wikipedia: the Andes block Pacific moisture, a rain shadow; Grokipedia rain shadow: 'westerlies unload moisture over the Chilean Andes'."
+    },
+    {
+     "claim": "Wrong: the Brazilian Highlands (central and south-eastern Brazil, far north; they catch Atlantic rain on their own east side)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brazilian_Highlands",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the dry belt along the Tropic of Capricorn (Patagonia lies roughly 39-52 degrees south, far south of the Tropic; the Tropic crosses northern Chile and Argentina)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropic_of_Capricorn",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the great distance from any open sea (the steppe is bounded by the Atlantic on its east)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patagonian_Desert",
+     "note": ""
+    },
+    {
+     "claim": "Context: the cold Falkland Current adds a little to the dryness",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patagonian_Desert",
+     "note": "Wikipedia: 'the cold Falkland Current ... also contributes to the area's aridity'."
+    }
+   ]
+  },
+  "fb2202dc3c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The name 'is often said to mean' the place of no return",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taklamakan_Desert",
+     "note": "Wikipedia: 'In folk etymology, it is said to mean' Place of No Return; the stem's 'often said' keeps it a popular gloss, not a derivation. Grokipedia: 'most commonly translated as the place of no return'."
+    },
+    {
+     "claim": "In western China; a sea of shifting dunes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taklamakan_Desert",
+     "note": "Grokipedia: shifting dunes cover about 85% of it."
+    },
+    {
+     "claim": "Thousands of kilometres from any open sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taklamakan_Desert",
+     "note": "Wikipedia: 'thousands of kilometres from any open body of water'. My own reckoning from the map: about 2,000 km from its centre to the Bay of Bengal or the Arabian Sea."
+    },
+    {
+     "claim": "Key: the Himalaya and the Tibetan Plateau stand between the Indian Ocean's moist air and the desert",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taklamakan_Desert",
+     "note": "Wikipedia: 'Because it lies in the rain shadow of the Himalayas'. The Kunlun on its south edge is the Tibetan Plateau's northern rim; Grokipedia puts the dryness to surrounding mountains blocking the Indian monsoon's moisture."
+    },
+    {
+     "claim": "Wrong: the Tian Shan and the Altai (the Tian Shan on its north side, the Altai farther north / north-east; neither lies between it and the Indian Ocean)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Altai_Mountains",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Urals and the Caucasus (far to the west and north-west)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ural_Mountains",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Zagros and the Iranian Plateau (far to the west, in Iran; not between India and the Tarim Basin)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zagros_Mountains",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Tian Shan rises on the north side, the Altai farther north-east; the Urals, Caucasus and Zagros far to the west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taklamakan_Desert",
+     "note": "The Altai lies mostly north of the Taklamakan and runs off to the north-east; 'farther north-east' is a fair reading."
+    }
+   ]
+  },
+  "41f3d1ba38": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Some weather stations in Chile's Atacama have never received rain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atacama_Desert",
+     "note": "Wikipedia: 'some weather stations in the Atacama have never received rain'."
+    },
+    {
+     "claim": "The desert runs right down to the Pacific shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atacama_Desert",
+     "note": "Wikipedia: 'located on the Pacific coast of South America'."
+    },
+    {
+     "claim": "A cold current offshore chills the sea air: fog but almost no rain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Humboldt_Current",
+     "note": "Grokipedia: the current cools coastal air into cloud and fog and adds to the Atacama's aridity."
+    },
+    {
+     "claim": "Key: the Humboldt Current (also the Peru Current), flowing north along Chile and Peru",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Humboldt_Current",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Benguela (south-western Africa, beside the Namib)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boundary_current",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: California Current (western North America)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boundary_current",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Canary Current (eastern North Atlantic, off north-west Africa)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boundary_current",
+     "note": ""
+    },
+    {
+     "claim": "Context: the sea fog is called the camanchaca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atacama_Desert",
+     "note": "Wikipedia: 'a marine fog known locally as the camanchaca'."
+    }
+   ]
+  },
+  "955056befc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Fog rolls in off the cold Benguela Current on more than 180 days a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Namib",
+     "note": "Wikipedia: 'Coastal regions can experience more than 180 days of thick fog a year'; Grokipedia: 'over 180 days per year in coastal regions'."
+    },
+    {
+     "claim": "Ship wrecks scattered among the dunes on that shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Namib",
+     "note": "Wikipedia: 'More than a thousand wrecks litter the Skeleton Coast'; Grokipedia: shipwrecks 'amid the fog-shrouded dunes'."
+    },
+    {
+     "claim": "Most years bring no more than about 20 mm of rain on that shore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Namib",
+     "note": "Grokipedia: coastal rainfall typically 2 to 20 mm a year; Wikipedia: western Namib about 5 mm."
+    },
+    {
+     "claim": "Key: the Namib",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Namib",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Atacama (beside the Humboldt Current on the Pacific, not the Benguela)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atacama_Desert",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Kalahari (inland, does not meet the sea)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kalahari_Desert",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Sahara (north Africa; its Atlantic shore faces the Canary Current, not the Benguela)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boundary_current",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 2,000 km along the Atlantic, mostly in Namibia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Namib",
+     "note": "Wikipedia: 'more than 2,000 kilometres' along the coasts of Angola, Namibia and north-west South Africa (Grokipedia gives about 1,900 in one place, 2,000 in another)."
+    },
+    {
+     "claim": "Context: 'the cold Benguela Current beside it has helped keep it dry for over 55 million years'",
+     "result": "error",
+     "source": "https://www.nature.com/articles/ngeo2249",
+     "note": "The two halves are each in the sources, but joined they are wrong: the Namib is said to have been arid or semi-arid for 55-80 million years (Wikipedia), while the Benguela system only began to form in the Oligocene and its cold upwelling set in about 10 million years ago (Late Miocene; Grokipedia Namib dates the upwelling to the Oligocene-Miocene transition). The current has not been helping for 55 million years. Fix: 'and the cold Benguela Current beside it helps keep it dry' (drop the age), or keep the age apart: 'it has been dry for tens of millions of years, and the cold Benguela Current beside it keeps it so'."
+    },
+    {
+     "claim": "Context: its northern shore, the Skeleton Coast, is famous for its wrecks; the Atacama its twin beside the Humboldt; the Kalahari inland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Namib",
+     "note": "The Skeleton Coast is northern NAMIBIA's shore (Grokipedia: a 500-km stretch in northern Namibia); the Namib runs on into Angola, so 'its shore in northern Namibia' would be more exact. Not an error at this grade."
+    }
+   ]
+  },
+  "e64c98021a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Chungungo is a fishing village on Chile's dry northern coast near the southern end of the Atacama",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atacama_Desert",
+     "note": "Chungungo lies at about 29.4 degrees south in Coquimbo Region; Wikipedia puts the Atacama's southern end near La Serena (29 degrees 55 minutes south), just south of it."
+    },
+    {
+     "claim": "For years its water came by truck, stored in old oil drums",
+     "result": "ok",
+     "source": "https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/",
+     "note": "FogQuest: 'bringing in water by truck and storing it in old oil drums'."
+    },
+    {
+     "claim": "From 1992, for some years, a new source",
+     "result": "ok",
+     "source": "https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/",
+     "note": "Tests 1987-1991; the village system inaugurated in May 1992."
+    },
+    {
+     "claim": "Key: mesh nets that combed water out of the fog",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fog_collection",
+     "note": "Wikipedia: expanded to 94 nylon mesh collectors."
+    },
+    {
+     "claim": "Wrong: deep wells; a desalination plant; a pipeline of Andes snowmelt",
+     "result": "ok",
+     "source": "https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/",
+     "note": "None of these was the 1992 source; the 7 km pipe carried fog water from El Tofo, not snowmelt."
+    },
+    {
+     "claim": "Context: about 100 nets on El Tofo, a 7 km pipe, an average of 15,000 litres a day; the camanchaca off the Humboldt Current",
+     "result": "ok",
+     "source": "https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/",
+     "note": "FogQuest: about 100 collectors, 'seven kilometer buried pipeline', 'An average of 15,000 L of potable water was provided each day'. (A Chilean source gives the pipe as 6 km; FogQuest, the project's own group, is preferred.)"
+    },
+    {
+     "claim": "Context: the nets fell into disrepair after about ten years",
+     "result": "ok",
+     "source": "https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/",
+     "note": "Upkeep stopped about 2000; about 25 collectors in early 2002, none in 2003."
+    },
+    {
+     "claim": "Context: 'and trucks bring the water again' (present tense)",
+     "result": "uncertain",
+     "source": "https://fogquest.org/projects/past-projects/chile-el-tofo-chungungo/",
+     "note": "FogQuest (undated page) says water 'is now trucked to a reservoir on the ridge' and piped down; I found no current (2020s) source for the village's supply today, and Chile's rural water programme may have changed it. Fix: past tense, 'and the village went back to water brought by truck'."
+    }
+   ]
+  },
+  "bce2a54850": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Herders drive flocks across the Gobi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gobi_Desert",
+     "note": "'Nomadic pastoralism dominates land use' in the Mongolian Gobi: sheep, goats, camels, horses."
+    },
+    {
+     "claim": "In southern Mongolia and northern China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gobi_Desert",
+     "note": ""
+    },
+    {
+     "claim": "Plains of bare gravel and rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gobi_Desert",
+     "note": "Mostly gravel plains, rocky mountains and dry grassland; dunes only about 5%."
+    },
+    {
+     "claim": "Winter nights can fall to about -40 C",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rain_shadow",
+     "note": "Grokipedia: 'ranging from -40 C in winter to 40 C in summer'."
+    },
+    {
+     "claim": "Key: an interior desert, far from any sea",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/desert/",
+     "note": "National Geographic: 'Interior deserts ... exist because no moisture-laden winds reach them'; 'The Gobi Desert, in China and Mongolia, lies hundreds of kilometers from the ocean.' Its rain-shadow side (Himalaya, Altai) is not among the choices, so no second right answer."
+    },
+    {
+     "claim": "Wrong: a coastal desert beside a cold current (the Gobi has no coast)",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/desert/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a subtropical desert near a Tropic (the Gobi lies about 37-50 degrees north, far from the Tropic of Cancer)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gobi_Desert",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a polar desert (a cold desert, but polar deserts are Antarctica and parts of the Arctic)",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/desert/",
+     "note": ""
+    },
+    {
+     "claim": "Context: hundreds of km from the ocean; mountains to its south and west shut out more; polar deserts cover nearly all of Antarctica and parts of the Arctic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rain_shadow",
+     "note": "Wikipedia: the Himalayas and connecting ranges contribute to the aridity of Central Asia, including the Gobi. National Geographic: 'Almost the entire continent of Antarctica is a polar desert'."
+    }
+   ]
+  },
+  "1a27dc318f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The red sands of the Kalahari cover much of Botswana",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kalahari_Desert",
+     "note": "Up to 70% of Botswana; reddish from iron oxide coatings. The stem calls it 'dry country', not a desert, which suits its semi-arid savanna."
+    },
+    {
+     "claim": "Alice Springs stands in Australia's dry Red Centre, across the Indian Ocean from the Kalahari",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deserts_of_Australia",
+     "note": ""
+    },
+    {
+     "claim": "Key: the Tropic of Capricorn runs across the Kalahari and passes just north of Alice Springs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropic_of_Capricorn",
+     "note": "Grokipedia: crosses 'portions of the vast Kalahari Desert' in Botswana; crosses the Stuart Highway about 30 km north of the town, Alice Springs just south of the line."
+    },
+    {
+     "claim": "Wrong: Tropic of Cancer (northern hemisphere)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropic_of_Cancer",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the equator (runs through the Congo and the Amazon, far north of both)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropical_rainforest",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the prime meridian (0 degrees, through Greenwich and West Africa; the Kalahari lies about 20-26 degrees east, Alice Springs about 134 degrees east)",
+     "result": "ok",
+     "source": "https://www.exploroz.com/places/14500/nt+tropic-of-capricorn-marker-stuart-hwy",
+     "note": ""
+    },
+    {
+     "claim": "Context: crosses the highway about 30 km north of Alice Springs",
+     "result": "ok",
+     "source": "https://www.exploroz.com/places/14500/nt+tropic-of-capricorn-marker-stuart-hwy",
+     "note": "The Tropic of Capricorn marker on the Stuart Highway, 30 km north of Alice Springs (one listing says 29 km)."
+    },
+    {
+     "claim": "Context: the air sinks along it, as over the Sahara on the Tropic of Cancer; the equator runs through the Congo and Amazon rainforests",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropic_of_Capricorn",
+     "note": "Grokipedia: subsidence 'promoting arid conditions on the poleward side of the Tropic'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 questions: 7 ok, 2 error, 1 uncertain. Errors are small and in one phrase each: f6341c5676 (sequoias 'grow only' on the Sierra's west slope: true of the wild groves only; they are planted worldwide) and 955056befc (context ties the Benguela Current to the Namib's 55 million years of dryness; the current's upwelling is about 10 million years old). Uncertain: e64c98021a's context says in the present tense that trucks bring Chungungo's water again; no 2020s source found, so put it in the past tense. Style only: 3a3c6fb903's context mixes singular and plural ('The Cascade Range catches ... their western slopes ... and leave'). No latitude or longitude number is keyed; the Tropics are named, not given by degree. Every key was checked against the stem's own frame; no wrong choice is defensible."
+}
