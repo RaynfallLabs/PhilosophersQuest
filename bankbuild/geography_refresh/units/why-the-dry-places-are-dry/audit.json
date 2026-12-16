@@ -1,0 +1,22 @@
+{
+ "unit": "why-the-dry-places-are-dry",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "df257c7fb5",
+   "rule": 6,
+   "severity": "low",
+   "what": "The Arabian Peninsula has the Red Sea on one side, the Arabian Sea on another and the Persian Gulf on a third.",
+   "fix": "The Arabian Peninsula has the Red Sea on one side, the Arabian Sea on another and the Persian Gulf, which the Arab states call the Arabian Gulf, on a third."
+  },
+  {
+   "where": "6e39195cf1",
+   "rule": 6,
+   "severity": "low",
+   "what": "context: The cold Falkland Current off its Atlantic coast adds a little to the dryness, while the Tropic of Capricorn lies far to the north.",
+   "fix": "The cold Falkland Current, called the Malvinas Current in Argentina, runs off its Atlantic coast and adds a little to the dryness, while the Tropic of Capricorn lies far to the north."
+  }
+ ],
+ "note": "Pilot audit (T3), questions and card read. Both flags are names that differ (the curriculum map's naming cautions list the Persian or Arabian Gulf and the Falklands or Malvinas as two-name places). Neither name is keyed, so the map's 'give both names or avoid keying the name' is met as written, and the flags are low; but each sits in a passage about the very country that uses the other name (a stem about Arabia, a context about Argentina's Patagonia), so the lead's Denali and Gulf of Mexico pattern, both names once and no comment, reads better. If the extra clause weighs on the Arabia stem, describing works as well: 'and the gulf between Arabia and Iran on a third'. Otherwise clean. Climate is descriptive throughout, with no alarm and no politics. People: the Gobi's herders (5cf040fff1) are a way of life told plainly; Chungungo (75ab33f783) is told with respect, the oil drums a plain detail, and the nets' end ('Upkeep stopped') blames no one. The Taklamakan's 'place of no return' is hedged as a popular gloss and the Namib's wrecks are scenery, neither grim nor menacing read cold. Every stem carries a hook.",
+ "applied": "lead 2026-12-16: all five low flags applied (both gulf names, both current names, first European settlers, the grid on ceded lands; the Four Corners card line follows the recheck)"
+}

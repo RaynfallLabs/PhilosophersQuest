@@ -1,0 +1,29 @@
+{
+ "unit": "lines-on-the-land",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "9ce98a8736",
+   "rule": 6,
+   "severity": "low",
+   "what": "context: Green Bay's first settlers were French-Canadian families,",
+   "fix": "Green Bay's first European settlers were French-Canadian families,"
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "At Green Bay, Wisconsin, the first settlers were French-Canadian families, who laid out long lots:",
+   "fix": "At Green Bay, Wisconsin, the first European settlers were French-Canadian families, who laid out long lots:"
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "Roads follow the section lines a mile apart, ruling Midwestern farm country into a checkerboard.",
+   "fix": "Roads follow the section lines a mile apart, ruling Midwestern farm country into a checkerboard. The grid spread over lands that Native nations had ceded in treaties, often under pressure or after a war."
+  }
+ ],
+ "note": "Pilot audit (T4), questions and card read. All three flags are low and are one framing point: who was on the land first. 'First settlers' at Green Bay passes over the Menominee and Ho-Chunk who lived there before the French, and one word ('European') fixes it; the card's teaches line for 9ce98a8736 repeats the sentence, so it takes the same word. The card's Land Ordinance paragraph cuts 'the western lands' into townships with no word on whose lands they were. The question's context (14ffb12ad5) does say it, plainly and in one clause, as the framing note asks, so the card only needs the same one sentence. Otherwise clean. The Navajo Nation is named as a living nation that runs the Four Corners park (30da1286a3), and the stem also names the Ute Mountain Ute Reservation (the card says only 'on Navajo Nation land': a simplification, not a tone problem). Mason-Dixon's 'free North and slave South' is plain fact in the context and card. No Gulf of Mexico, no Denali, no contested border given a verdict. Every stem carries a hook.",
+ "applied": "lead 2026-12-16: all three low flags applied"
+}

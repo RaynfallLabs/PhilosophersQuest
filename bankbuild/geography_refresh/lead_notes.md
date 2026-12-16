@@ -189,3 +189,13 @@ keys that later map lines would otherwise reach again:
 - The **Namib's shipwreck coast** (the Skeleton Coast) is a hook in the T3
   dry-places unit: T2 great-deserts-of-the-world keys the Namib by its red
   dunes, not by its wrecks or its fog.
+
+## More names that differ (pilot tone audit, 2026-12-16)
+
+The Denali rule (give both names once, key neither, no comment) also covers:
+the **Persian Gulf**, also called the Arabian Gulf; the **Falkland Current /
+Falkland Islands**, called the Malvinas in Argentina (the islands' sovereignty
+is T5 contested-places ground: claims attributed, no verdict); the **Sea of
+Japan**, called the East Sea in Korea. A place's own people come first when a
+stem tells who settled it: "the first European settlers", never "the first
+settlers", where Native nations lived before.
