@@ -1,0 +1,109 @@
+{
+ "unit": "southern-europe-and-the-mediterranean",
+ "questions": {
+  "bfc0eeb561": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c8d1897359": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "42426f7933": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'a strip of steep coast on the French Riviera' kills two choices: Vatican City and San Marino have no coast, and this unit's own stems teach that Rome surrounds the one and Italy rings the other on Mount Titano. 'French Riviera' then points at the one choice that sits beside France, so only Monaco and Malta stay live.",
+     "fix": "Move the coast and the Riviera into the context and swap Vatican City for Liechtenstein: 'Tall apartment towers crowd one tiny country, and each year Formula One cars race through its streets. About 38,000 people live in its 2 square kilometres, more people for its size than in any other country. Which country is it?' Choices: Monaco, San Marino, Liechtenstein, Malta. San Marino (about 34,000 people) and Liechtenstein (about 40,000) stay live on the head count, and only the 2 square kilometres and the crowding decide."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context's 'Vatican City, the smallest country, has fewer than a thousand people in all' gives the key and the stem facts of bfc0eeb561 in this same unit.",
+     "fix": "Drop that clause, or say only 'Vatican City has far fewer people'."
+    }
+   ]
+  },
+  "42ecfa0489": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Pyrenees are the weakest choice. 'Down the length of Italy' rules them out for a 6th grader, and this unit's Andorra stem places them 'between France and Spain'. The Alps and the Dolomites stay live, and M4 names the Pyrenees as a real mix-up.",
+     "fix": "Acceptable as it stands. If a stronger fourth choice turns up, use a range a child could place in Italy."
+    }
+   ]
+  },
+  "31b4afaeda": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'Italy's four active volcanoes' rests on one source's count. The factcheck found other counts (Grokipedia's Volcanism of Italy).",
+     "fix": "'... and is by far the largest of Italy's active volcanoes.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Most 6th graders cannot place Hekla. Its context line 'Hekla is in Iceland' also sits beside the northern unit's Iceland key (a different fact, so no leak).",
+     "fix": "Optional: swap Hekla for Vulcano, the small Aeolian island volcano off Sicily's north coast whose name gave us the word volcano (check its height and distance). It is a real 'island near Sicily' mix-up, like Stromboli."
+    }
+   ]
+  },
+  "7281fe38fa": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Names rule: the US Board on Geographic Names' form for the island (Thíra or Santorini) was not checked on the GEOnet Names Server (the fact sheet's N1). Trivia keys Thera = Santorini by its Bronze Age eruption, and no stem here touches that, so the lane is clear.",
+     "fix": "Confirm on GNS before ship. If the approved name is Thíra, write it per the names rule."
+    }
+   ]
+  },
+  "4d71e42e1b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The hook is thin: Madrid's height of about 650 m is the only picture before the plateau is named.",
+     "fix": "Optional: add a stable picture of the plateau itself, such as 'a plateau that covers about two-fifths of Spain' (Grokipedia's 'approximately 40 percent')."
+    }
+   ]
+  },
+  "34590694c1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Madrid is a dead choice. 'At the mouth of a wide river on the Atlantic' rules it out for any 6th grader, and this unit's Meseta stem sets Madrid 'near the centre of the Iberian Peninsula'. That leaves Lisbon against Porto (and Seville).",
+     "fix": "Replace Madrid with Barcelona and drop 'on the Atlantic': '... Beside it, at the mouth of a wide river, a suspension bridge painted the same orange as San Francisco's Golden Gate Bridge ...'. The bridge still decides; Porto's is an iron arch."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'Seville and Madrid lie far inland' overstates Seville, which is Spain's inland seaport about 80 km up the Guadalquivir (factcheck).",
+     "fix": "'Seville lies about 80 km up the Guadalquivir from the sea' (and Barcelona on the Mediterranean, if it replaces Madrid)."
+    }
+   ]
+  },
+  "66c6c6db33": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two wrong choices, Greece and Italy, are keys of T1 famous-countries-of-the-world (crosskeys --names). Greece is an honest lure, because T1 hooks it by 'more than a thousand islands'; 'on the Adriatic' and Dubrovnik decide.",
+     "fix": "The lead decides, as with Greenland. If he wants one, swap Italy for Slovenia or Albania (other Adriatic coasts)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key repeats a fact of another final unit, of another bank, or of the northern and Australia units. Microstates weigh heavily: Vatican City, Andorra and Monaco are keyed and San Marino is the Apennines hook (4 of 9), and the same tiny states recycle through three choice lists. That is within scope, but the Iberian Peninsula, the Pyrenees, Sicily, Crete and Malta appear only as hooks or choices. Cross-batch: the Meseta stem's 'near the centre of the Iberian Peninsula' kills the Iberian Peninsula choice in the northern unit's Jutland question (flagged there). The Etna context's 'Hekla is in Iceland' touches the northern unit's Iceland key only lightly (a different fact). Lisbon (yellow trams) and Australia's Melbourne (largest tram network) are both cities keyed with trams in the hook, which is repetitive but not the same fact. The factcheck's two context fixes (Etna's 'four', Seville 'far inland') are carried above. Grade fit, hooks and framing are sound: Vatican City is told as a place, with no faith verdict."
+}

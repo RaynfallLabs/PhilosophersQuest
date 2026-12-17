@@ -1,0 +1,103 @@
+{
+ "unit": "northern-and-eastern-europe",
+ "questions": {
+  "72a1d86144": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "60bf54c99f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The gate's no_toddler_recall FLAG on Stockholm is cleared: the fact (fourteen islands where Lake Mälaren meets the Baltic) is G6.P5's, and the stem does not ask for Sweden's capital. One mild pull remains: T1 living-with-the-land's final context calls Stockholm a 'Venice of the North for their canals or islands'.",
+     "fix": "None needed. It is a mild leak like those the lead let stand on 2026-12-17."
+    }
+   ]
+  },
+  "8972fcc2b4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'has hurled water as high as 70 m' reads as Geysir's top height, but it reached about 122 m for two days in 2000 (fact sheet F5; factcheck: an understatement).",
+     "fix": "'... a spring in the Haukadalur valley that has hurled water 70 m into the air.'"
+    }
+   ]
+  },
+  "12a4c2cfe3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem states '46 towers', but the writer's own F8 says no tower count goes in a stem, because Grokipedia gives both 46 and 66. The factcheck found Estonian Wikipedia's 45 to 46, with 28 whole.",
+     "fix": "Either 'with many of its old towers still standing', or keep 46 and add the Estonian Wikipedia source to F8."
+    }
+   ]
+  },
+  "2a8b055ee2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7e3b26979e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'The Danube flows past Vienna and Budapest' gives half of T1 great-rivers-of-the-world's final key, the Danube by its four capitals (Vienna, Bratislava, Budapest, Belgrade). The factcheck flagged it too.",
+     "fix": "'The Danube never touches Czechia, and the Vistula is Poland's river.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Thirty statues of saints': two of the thirty groups centre on Christ (the Calvary crucifix and the Pietà).",
+     "fix": "'Thirty statues, most of them saints, line Charles Bridge ...'"
+    }
+   ]
+  },
+  "7a517da5ba": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "high",
+     "what": "Lead ruling (1). The key 'the largest country wholly in Europe' is true only by the borders the UN recognises, and those borders are contested. About 19% of that land is occupied, and a settlement on the terms pressed in the 2026 talks would make France the largest (factcheck). The key therefore leans on one side of a contested border and could be flipped by a treaty (lead_notes, Records that may change). The unit's CONTESTED framing forbids both.",
+     "fix": "Re-key Ukraine by a stable fact and name no size rank or area: 'Kyiv, the capital of one country of eastern Europe, is famous for its golden-domed churches and for the Kyiv Pechersk Lavra, a monastery whose monks dug cave passages into the hills above its wide river. Across the country's plains, fields of sunflowers grown for their oil stretch to the horizon. Which country is it?' Choices: Ukraine, Poland, Romania, Belarus. Avoid the black earth as the key (T5 farming-and-resources' scope keys Ukraine's chernozem), grain or 'breadbasket' (history's Holodomor stems) and Crimea (T5 contested-places). If the context speaks of size, name the borders plainly with no comment: 'one of Europe's largest countries, by the borders most countries recognise'. Check the river's GNS form (Dnieper or Dnipro) before naming it."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'sunflowers ... have long been the most profitable crop' has one source: Wikipedia, marked citation needed (factcheck). Grokipedia and the other pages do not say it.",
+     "fix": "'... where sunflowers grown for their oil are the main oilseed crop' (sourced: the main oil crop in Ukraine), as in the re-key above."
+    }
+   ]
+  },
+  "b87a9d320b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'Some of its families still follow their reindeer': 'still' frames a living way of life as a leftover.",
+     "fix": "'Some Sámi families follow their reindeer between summer and winter pastures ...'"
+    }
+   ]
+  },
+  "7ee2ecd246": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The Iberian Peninsula is a dead choice. Every 6th-grade Europe unit sets Spain and Portugal on it (G6.L2; the southern unit's Meseta stem puts Madrid at its centre), so 'the peninsula that forms mainland Denmark' rules it out. Only three choices are live, and the Kola Peninsula is the weakest of those.",
+     "fix": "Replace it with a peninsula a child could place near Denmark, on the North Sea or the Baltic: for example Brittany (north-west France) or the Hel Peninsula on Poland's Baltic coast (check the form and the facts)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No two units in this batch key the same fact, and no key repeats another bank's. Ukraine is re-keyed per the lead's ruling. Do not use the black earth: T5 farming-and-resources' scope keys Ukraine's chernozem. Cross-unit leaks: the Vltava context gives half of T1 great-rivers' Danube key (fixed above). T1 living-with-the-land's final context calls Stockholm a Venice of the North for its islands, and names the Sámi and the Chukchi as reindeer herders; both are mild and may stand, because the T2 stems' places decide. The southern unit's Meseta stem kills the Iberian choice in the Jutland question (fixed above). Scope: the Danube (T1's key, and T5's many-countries record), the Carpathians, Budapest's Buda and Pest, Finland's lakes and Vatnajökull are not keyed. That is within a 9-question unit, and the Vatnajökull record was rightly left out as contradictory. The Sámi are told as a living people with their own parliaments, with no 'Lapp' or 'Lapland', and nothing in the unit is dated or partisan once Ukraine is re-keyed."
+}

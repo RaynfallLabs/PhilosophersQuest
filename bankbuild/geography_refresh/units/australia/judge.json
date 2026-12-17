@@ -1,0 +1,101 @@
+{
+ "unit": "australia",
+ "questions": {
+  "dc4a3bf4cb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only two choices are live. 'Why was the nation's capital built there?' contradicts 'It was already the largest city in the land' (a city built for the purpose was not already the largest), and the lake 'made by damming a river' sets Canberra inland, which undercuts 'Its harbour was the safest on the whole coast'. The key is also the only choice that names places, which a test-wise child picks.",
+     "fix": "Key: 'As a compromise between rivals Sydney and Melbourne'. Wrong: 'To stand at the very centre of the continent' (M1), 'To stand where the first British colony began' (Sydney's own story: the capital-is-the-oldest-city mix-up), 'To be near the gold fields that made the colonies rich'. Ask: 'Why was Australia's capital built on this spot?'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The present key gives a premise ('each wanted to be the capital'), not the reason for the site (a compromise between them), so the reader has to make the last step.",
+     "fix": "The compromise wording above."
+    }
+   ]
+  },
+  "4a25ce0ad8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "88644b5c9a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'When other Australian cities tore up their tram tracks ... one city kept its trams': Adelaide, a choice here, kept its Glenelg line the whole time, so the wrong choice is partly true. The 250 km and the world record still decide. The context's 'Sydney, Adelaide and Brisbane had given theirs up' has the same slip.",
+     "fix": "'... one city kept its whole tram network'. Context: '... Sydney and Brisbane had given theirs up, and Adelaide kept only one line.'"
+    }
+   ]
+  },
+  "01dc010e7d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "This is a within-unit pointer only, since the T1 contexts no longer place the reef in Queensland (lead ruling 3). The Great Dividing Range stem's 'from Queensland's far north into Victoria' and the Arnhem Land context's 'Cape York is the northern tip of Queensland' set Queensland in the north-east. A child who has met those questions, and T1's 'off the north-east coast', can reason to the key.",
+     "fix": "In the range stem, say 'from the far north of the continent into Victoria'. The Arnhem Land context may say 'Cape York is the continent's northern tip'."
+    }
+   ]
+  },
+  "1fdf320e3b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only grand name ('the Great ...') among three local ranges, a mild pull toward a stem about a chain more than 3,500 km long. Mount Kosciuszko is T1's key, used here rightly as the hook.",
+     "fix": "Acceptable. Also take 'Queensland' out of the stem, as noted under 01dc010e7d."
+    }
+   ]
+  },
+  "ef5d0181cc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer stands out: 'Kati Thanda-Lake Eyre' is the only dual name and nearly twice as long as the others (the gate's length parity is 1.75). A child who has heard of none of the four can pick the distinctive one.",
+     "fix": "Print the choice as 'Lake Eyre', parallel to Lake Torrens, Lake Gairdner and Lake Callabonna, and teach 'Kati Thanda-Lake Eyre, its official name since 2012' in the context. Check the GEOnet Names Server's form per the names rule first."
+    }
+   ]
+  },
+  "f24f84c947": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a3a93fdb6b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'about 240 km south of the Australian mainland' rules out two of the three wrong choices. New Guinea and Melville Island both lie north of Australia (G6.P7 places Papua New Guinea in Melanesia, and this unit's Perth context sets Darwin on the north coast). That leaves Tasmania against Kangaroo Island.",
+     "fix": "Use islands that also lie south of the mainland: Tasmania, Kangaroo Island, Phillip Island (off Melbourne), and New Zealand's South Island (the real mix-up, M6: Tasmania taken for part of New Zealand). Check each."
+    }
+   ]
+  },
+  "b98feb5122": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Lead ruling (2). T1 natural-wonders-of-the-world's final Uluru stem closes the climb 'Out of respect for the Anangu people, to whom it is sacred', and its card calls them 'the Aboriginal owners of the land'. That stays as it is, so this key (Uluru-Kata Tjuta's traditional owners) is handed over by a lower tier.",
+     "fix": "Re-key another people fact, with Uluru and the Anangu out of the stem. For example: the Torres Strait Islands, between Cape York and New Guinea, home of the Torres Strait Islanders, Australia's other Indigenous people, who fly a flag of their own (check; choices such as the Tiwi Islands, Kangaroo Island, Fraser Island (K'gari)). If so, trim the Tasmania context's 'across the Torres Strait'. Or: the Tiwi Islands off Darwin, home of the Tiwi people (check). The lead adds the chosen place to the unit's places."
+    }
+   ]
+  },
+  "b5218f818b": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Within the batch, no fact is keyed twice and no key repeats another bank's: the didgeridoo, Glenn's lights, Hobart and the Indian Pacific are hooks no other bank keys, and animal's Tasmanian devil is not used. The Anangu question is re-keyed per the lead's ruling. Ruling (3) holds: no final T1 context now places the reef in Queensland, so only the within-unit pointer noted at 01dc010e7d remains. Cross-unit: keying Melbourne gives two final T1 questions a second wrong choice keyed elsewhere (famous-countries a52fe46b29: Sydney and Melbourne; wonders-people-built e21d625ab1: Canberra and Melbourne; crosskeys --names). The lead decides, as with Greenland. T1 famous-countries' Canberra context ('Sydney and Melbourne are Australia's two biggest cities, and Parliament met in Melbourne ...') hints at the rivalry the Canberra question keys, but does not state it, so let it stand. The Nullarbor stem's 'Between Adelaide and Perth' does not give Perth's west-coast key. The strands (4 places, 4 land, 2 people) match the plan. Aboriginal Australians are told as living peoples, and no sacred story is told. No factcheck.json is in the unit yet: the numbers (240 km, 478 km, 15 m, 250 km of track, 1931, 1985) are for the fact-checker."
+}

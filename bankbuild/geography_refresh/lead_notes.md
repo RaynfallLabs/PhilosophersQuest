@@ -419,3 +419,7 @@ stays the place. T4 stays about 72% US ("keep it").
   so Australia's people question is re-keyed. Queensland was trimmed from
   the T1 natural-wonders and natural-regions contexts and card. Melbourne
   as a second keyed wrong choice in T1 (Canberra, Sydney) is let stand.
+- **T2 New Zealand and Pacific keys:** Polynesia, Wellington, Auckland, the
+  Southern Alps, Milford Sound, Rotorua, Tuvalu (low atolls), the Maori,
+  Papua New Guinea. Easter Island's country (Chile) stays unkeyed: the
+  South America cities unit's context names it.
