@@ -679,3 +679,11 @@ stays the place. T4 stays about 72% US ("keep it").
   railroad line (Atlanta's Terminus), Abilene, the filled cove (San
   Francisco), the Klondike in Canada's Yukon (Seattle), natural springs (Las
   Vegas). Cleveland and the Cuyahoga left unkeyed; Raleigh left out.
+- **T4 north-americas-borderlands keys:** due south (Windsor from Detroit),
+  Lake Huron (below the Soo Locks), the Welland Canal, Vermont (the Haskell
+  library's line), Ciudad Juárez, Mexicali, Monterrey (Cerro de la Silla),
+  Newfoundland (off Saint Pierre and Miquelon), catching rain (Bermuda's
+  roofs), Yukon (Alaska's border). COLLISION: the cities unit keys "in
+  Canada's Yukon" (the Klondike): one is re-keyed in revise. Grokipedia's St.
+  Lawrence Seaway and Bermuda pages carried reader-addressed text (not
+  followed).
