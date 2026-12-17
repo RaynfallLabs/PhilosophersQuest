@@ -455,3 +455,8 @@ stays the place. T4 stays about 72% US ("keep it").
   dry seasons), Australia (driest inhabited continent, Tully's golden boot as
   hook), Fiordland, Fiji, Winnipeg, the Pacific Ocean (Vancouver's mild
   winters), British Columbia, the chinook, permafrost (Inuvik).
+- **Latitude and longitude (T2), ruling 4 applied:** no degree number other
+  than 0 and 90 appears in any stem, choice or context of any unit; a grid
+  question uses a described map (lines named by place or by order) or
+  relative positions, never degrees. The unit's scope line allowing other
+  numbers "in the stem" is overridden by the ruling.
