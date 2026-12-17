@@ -1,0 +1,83 @@
+{
+ "unit": "climates-of-the-united-states",
+ "questions": {
+  "8d135701f5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a715ad54e5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: the Great Plains 'reaches from Canada into northern Texas'. The plains run well down into Texas (the Llano Estacado and beyond), the fact-check marked it UNCERTAIN, and it contradicts the land unit's final context ('from Canada south into Texas'). Two units would teach two different southern edges.",
+     "fix": "'...the wide, flat grassland east of the Rocky Mountains that reaches from Canada south into Texas.'"
+    }
+   ]
+  },
+  "2ccd9f41ac": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Economics T1 has a stem with 'the Mount Washington Hotel in Bretton Woods, New Hampshire'. It ties the mountain's name to the state, which is only an association and not economics' key.",
+     "fix": "None needed; note for the lead."
+    }
+   ]
+  },
+  "0c2d9644af": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Flagstaff' is nearly dead: it is a snowy mountain town in pine forest, as the-southwest's final Phoenix context says outright, and it is plainly not a 3-inch-rain desert.",
+     "fix": "Swap 'Flagstaff' for a hot desert town such as 'Lake Havasu City', or keep it as is."
+    }
+   ]
+  },
+  "4b0d3d9f87": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1d522d5025": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "acb9d56f47": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: Kauai is 'the oldest of Hawaii's main islands'. The fact-check marked it UNCERTAIN: Niihau, also counted among the main islands, is about as old. That makes it a disputed superlative in the teaching text.",
+     "fix": "'...near the center of Kauai, one of the oldest of Hawaii's main islands, about 73 miles north-west of Oahu.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The land unit's FINAL Big Island question prints its choices with nicknames, 'Kauai (the Garden Isle)', so this stem's clue 'The island calls itself the Garden Isle' has already been shown beside the answer.",
+     "fix": "Move 'The island calls itself the Garden Isle' into the context and let Mount Waialeale carry the stem, or have the lead trim the nickname labels in the land unit's final choices."
+    }
+   ]
+  },
+  "2a086c501f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "dcf84dc706": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'In which state, the coldest in the country' restates the key fact, so the -80°F record does no work. A student who knows only that Alaska is cold answers without reading the hook.",
+     "fix": "End the stem 'In which state does Prospect Creek lie?' The record carries it, and Montana (the context's record for the 48 joined states) stays a live lure."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, all in the climate strand. They cover hurricanes, Tornado Alley, Mount Washington's wind, Yuma's sun, Seattle's drizzle, California's dry summer, Waialeale's rain, the redwoods' fog strip and Alaska's cold, and they stay clear of the not-here list (no Death Valley, no rain-shadow causes, no Southeast warm-and-wet). The framing is descriptive: storms, records and seasons are told as facts, with no alarm or change story. Cross-unit, each multi-unit answer keys a different fact. The Great Plains here is Tornado Alley; the land unit's final keys sod houses. Seattle here is the drizzle; the-west's final keys the Space Needle and capital. Alaska here is the coldest state; the regions pilot keys the largest state and McKinley, and map-projections keys the great circle. Kauai is an island key, and hot-places keys the state of Hawaii. No fact is keyed twice across the three units. The Hoh Rain Forest context is in lane, since T4 climates-explained's not-here list gives it to this unit. Two context facts need softening (the plains' Texas edge; Kauai as 'the oldest'). For the lead: the land unit's final choice label 'Kauai (the Garden Isle)' shows this stem's nickname clue. No stem or context here hands over a final unit's key."
+}

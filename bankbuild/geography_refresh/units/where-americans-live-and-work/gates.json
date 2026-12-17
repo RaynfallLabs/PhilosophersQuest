@@ -1,0 +1,95 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "3dfee81e59": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.75 > 1.30"
+   ],
+   "info": [
+    "voice: long(53>45)"
+   ],
+   "flag": []
+  },
+  "b1054cc44a": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=77 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "94582f6b76": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.25 > 1.30",
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Lake Michigan\" without geographic anchor"
+   ],
+   "info": [
+    "voice: long(51>45)"
+   ],
+   "flag": []
+  },
+  "bbd659ca0a": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "f300ece96e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   ],
+   "info": [
+    "voice: long(55>45)"
+   ],
+   "flag": []
+  },
+  "a7bc8e5bcd": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(51>45)"
+   ],
+   "flag": []
+  },
+  "1a63b2fc59": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.73 > 1.30"
+   ],
+   "info": [
+    "voice: long(48>45)"
+   ],
+   "flag": []
+  },
+  "28849b9724": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.73 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "6c2e28bf0e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(56>45)"
+   ],
+   "flag": []
+  },
+  "d67ff74fba": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

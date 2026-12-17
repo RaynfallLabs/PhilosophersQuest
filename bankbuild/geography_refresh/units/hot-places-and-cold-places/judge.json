@@ -1,0 +1,103 @@
+{
+ "unit": "hot-places-and-cold-places",
+ "questions": {
+  "901bba48a6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Lies about 137 kilometres north of the equator' kills 'the polar zone' outright and leaves 'the temperate zone' weak, so only 'the subtropical zone' tests anything. The lures also break the unit's own naming: this question offers 'the temperate zone' and 'the polar zone' while the next two split them north and south.",
+     "fix": "Move the distance to the context and place Singapore by name only ('an island city at the tip of the Malay Peninsula in Southeast Asia'), with choices that match the other zone questions: ['the tropical zone', 'the subtropical zone', 'the north temperate zone', 'the south temperate zone']."
+    }
+   ]
+  },
+  "ba1594e47a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The question gives itself away. The stem restates the temperate zone's own definition ('this pattern of warm summers and cold winters'). Snow kills 'the tropical zone' and long, hot, humid summers kill 'the north polar zone' on their everyday meanings, and 'most of the United States and of Europe' settles north against south. A 5th grader who has never met the word 'temperate' picks the one middle choice in the north. Two of the three wrong choices are dead and the third falls to the hemisphere alone.",
+     "fix": "Key a temperate zone through a place where the zone takes knowledge and the lure is a real mix-up. For example: 'Cape Town, South Africa, spreads around the foot of flat-topped Table Mountain near the southern tip of Africa. In which climate zone does it lie?' Use ['the south temperate zone', 'the north temperate zone', 'the tropical zone', 'the south polar zone'] (the live lure is the belief that all of Africa is tropical). Then let the context say that the north temperate zone, its mirror, holds most of the United States and Europe. Check that no other unit keys Table Mountain. If the north temperate key must stay, at least cut the second sentence's restatement and keep the trait in the context."
+    }
+   ]
+  },
+  "3d7117bdfb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'About 20 billion tonnes of icebergs' each year is a sharpened figure. The fact-check found sources giving about 20 to 35 billion tonnes or more, and the glacier's output changes from year to year, so 'about 20' is at the low edge and could be called wrong.",
+     "fix": "Write 'Each year billions of tonnes of icebergs break off one glacier...' or 'more than 20 billion tonnes'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Icebergs kill both temperate lures, so the live test is only whether Greenland lies in the north or the south. That is still real knowledge at T1, but it is thin.",
+     "fix": "Optional: put the line in the stem ('about 250 km (155 miles) north of the Arctic Circle') so the Arctic Circle, the unit's own lesson, carries some of the weight beside the ice."
+    }
+   ]
+  },
+  "7edd8ec617": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'the prime meridian runs through Europe and West Africa'. It also crosses Algeria, in North Africa.",
+     "fix": "'...and the prime meridian runs through Europe and Africa.'"
+    }
+   ]
+  },
+  "0acbe071f2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "'Nicknamed the Land of Drizzle' is stapled on. São Paulo's drizzle has nothing to do with the Tropic of Capricorn, the fact being keyed, so the stem's wonder sits on the wrong fact and the line itself has no hook.",
+     "fix": "Tie the hook to the line. Option A: 'A tall spire beside the highway at Rockhampton, Australia, marks where an imaginary line on the globe crosses the town. The same line runs across the middle of Australia and through the north of São Paulo, Brazil's biggest city. Which line is it?' (check the spire; Alice Springs must stay out, since the dry-places pilot's context uses it). Option B: keep São Paulo and give what the line does there ('it roughly divides Brazil's tropical north from its cooler south'), and move or drop the drizzle nickname."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The International Date Line' is a weak lure for a line through a Brazilian city and Australia.",
+     "fix": "Optional: use 'the prime meridian' as the fourth choice, which kids confuse with the tropics more often, or keep it as is."
+    }
+   ]
+  },
+  "b22d5dfe9c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Context: 'The Arctic Circle crosses northern Finland at Rovaniemi'. The stem rightly puts the painted line at Santa Claus Village, 'near Rovaniemi', a few km north of the town centre, so the two disagree slightly.",
+     "fix": "'The Arctic Circle crosses northern Finland at Santa Claus Village, just outside Rovaniemi, and runs on around the top of the world...'"
+    }
+   ]
+  },
+  "ba7eff2e7b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7cf916ed58": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Hawaii is the only state south of the Tropic of Cancer'. The north-western Hawaiian islands (Kure Atoll among them) lie north of the line. The stem's 'has land in the tropics' is exact; the context is not.",
+     "fix": "'Hawaii is the only state with land south of the Tropic of Cancer...'"
+    }
+   ]
+  },
+  "14a6b18f47": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions, all in the climate strand, and they cover the scope: the tropical, temperate and polar zones, the four lines (each placed, never keyed by its number), Hawaii as the only tropical state, and Mauna Kea's snow. Nothing keys the cause of the seasons, latitude numbers or Kilimanjaro. The framing is descriptive, with no alarm. Cross-unit: Hawaii keys the only state in the tropics, while the land unit keys the Big Island by Kilauea and the regions pilot keys Oahu, so the facts differ, and the Mauna Kea context keeps Kilauea off the Big Island, as the lead asked. The Tropic of Capricorn also keys the T3 dry-places pilot, which the lead notes allow (different place, different grade). The Arctic Circle context lists Alaska but does not hand over the climates unit's coldest-state key. I found no stem or context here that hands over a final unit's key. The structural weakness is the zone questions: when the hook describes the climate (snow and hot summers, icebergs), the 'tropical' and 'polar' lures fall to their everyday meanings, and the question reduces to north against south. Prefer hooks where knowing the place is the test, with the climate in the context. Name the zones the same way in all three (north and south split). Judge's checks were against the fact-check file; I did no web research."
+}

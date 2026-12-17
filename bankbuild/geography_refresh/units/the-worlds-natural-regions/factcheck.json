@@ -1,0 +1,417 @@
+{
+ "unit": "the-worlds-natural-regions",
+ "questions": {
+  "4b5c05e872": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The Congo Basin lies in central Africa and straddles the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Congo_Basin",
+     "note": ""
+    },
+    {
+     "claim": "The heart of the basin is hot and steamy in every month (rain every month, no real dry season)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mbandaka",
+     "note": "Mbandaka, on the equator in the central basin: Koppen Af, driest month (January) still 68 mm; Grokipedia gives humidity 80-90 percent all year."
+    },
+    {
+     "claim": "Trees grow in layers; the tallest (emergents) exceed 50 m (165 ft); the forest floor gets little light",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropical_rainforest",
+     "note": "Congo_Basin: 'layered canopies with emergent trees exceeding 50 meters'; Tropical_rainforest: canopy filters up to 99% of sunlight. 50 m = 164 ft, so 'over 50 m (165 ft)' is fine."
+    },
+    {
+     "claim": "Key: the heart of the basin is rainforest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Congolian_rainforests",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: savanna (only at the basin's drier edges, not its heart)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Congolian_rainforests",
+     "note": "To the north, south and south-west the forest gives way to a 'drier forest-savanna mosaic'; the stem says the heart, so savanna is wrong."
+    },
+    {
+     "claim": "Wrong: temperate forest, taiga (lands with cold winters, far north)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taiga",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'the Amazon of South America is THE OTHER great rainforest near the equator'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Tropical_rainforest",
+     "note": "'The other' says there are only two. Grokipedia lists Southeast Asia's rainforests at about 1 million km2 (Indonesia, Malaysia, the Philippines) and New Guinea's at about 0.3 million km2 beside the Amazon (5.5 million) and the Congo (1.8 million). Fix: 'the Amazon of South America is another great rainforest near the equator' (no rank: the Amazon as the largest is natural-wonders' key, the Congo's rank is T3's)."
+    },
+    {
+     "claim": "Context: the basin's drier northern and southern edges thin into savanna; temperate forest and taiga lie far north with cold winters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Congolian_rainforests",
+     "note": ""
+    }
+   ]
+  },
+  "099158527e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The name Serengeti is often said to come from a Maasai word meaning 'the place where the land runs on forever'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Serengeti_National_Park",
+     "note": "Wikipedia: 'often attributed to a Maasai word siringet', meaning 'the place where the land runs on forever' or 'endless plains', and the word is not in Maa dictionaries; the stem's 'it is often said' hedges this correctly."
+    },
+    {
+     "claim": "The Serengeti is in Tanzania (reaching into Kenya)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serengeti",
+     "note": ""
+    },
+    {
+     "claim": "Umbrella thorn trees (flat-topped) dot its plains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serengeti",
+     "note": "Grokipedia: 'Acacia-dominated savannas and woodlands', dominant trees 'Vachellia tortilis' (the umbrella thorn) with 'umbrella-shaped canopies'. The far southern short-grass plains are nearly treeless, but 'dot its plains' holds for the savanna as a whole."
+    },
+    {
+     "claim": "Warm all year; green in the rainy months; dry from June to October",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serengeti",
+     "note": "'Temperatures remain warm year-round, with daily highs averaging 25-30 C'; 'a shorter dry period from June to October'; Wikipedia agrees on June to October."
+    },
+    {
+     "claim": "Key: the savanna",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serengeti",
+     "note": "'an expansive protected savanna reserve'; 'tropical savanna climate'."
+    },
+    {
+     "claim": "Wrong: steppe and prairie (temperate grasslands of Eurasia and North America, cold winters); desert (too dry)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temperate_grasslands,_savannas,_and_shrublands",
+     "note": "Temperate grasslands lack a year-round warm climate; the Serengeti is tropical."
+    },
+    {
+     "claim": "Context: herds of wildebeest and zebras follow the fresh grass",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serengeti",
+     "note": "Migration 'driven by spatio-temporal rainfall patterns that dictate forage availability'; no number given, good (counts differ)."
+    }
+   ]
+  },
+  "94e6c97ffa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The Red Centre is part of Australia's Outback (Central Australia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_Centre",
+     "note": ""
+    },
+    {
+     "claim": "School of the Air: lessons by radio from 1951, now by internet, for children too far from any school",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/School_of_the_Air",
+     "note": "First lessons 8 June 1951 from the RFDS base in Alice Springs; shortwave radio 1951-2009; then wireless internet. 'Ranches' is the US word for Australia's stations: acceptable."
+    },
+    {
+     "claim": "Summer days often hotter than 95 F (35 C); some winter nights below freezing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alice_Springs",
+     "note": "Alice Springs mean daily maxima 35.7 (Dec), 37.1 (Jan), 35.8 (Feb) C; 'an average of 12.4 nights below freezing every year'."
+    },
+    {
+     "claim": "Key: desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Central_Australia",
+     "note": "'a hot desert climate classified as BWh'."
+    },
+    {
+     "claim": "Wrong: savanna (Australia's tropical north), rainforest (Queensland's wet north-east coast), temperate forest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Australia",
+     "note": "Writer's F12 quotes; consistent with the context."
+    },
+    {
+     "claim": "Context: 'only about 6 inches (150 mm) of rain falls there in an average year'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Central_Australia",
+     "note": "Wikipedia's Red_Centre gives 150 mm (6 in), but Grokipedia's Central_Australia gives '150 to 250 mm', and Alice Springs, the Red Centre's town, averages about 275-286 mm (11 in) by Wikipedia's own climate table. 150 mm is the dry end, not the average. Fix: 'only about 6 to 10 inches (150 to 250 mm) of rain falls there in most years' or simply 'very little rain falls there'. (Note T2 great-deserts keys a desert as under about 10 inches: avoid a figure that puts the Red Centre's own town above it.)"
+    }
+   ]
+  },
+  "4db747d42d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tallgrass prairie once covered about four-fifths of Iowa",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iowa",
+     "note": "'covered approximately 80 percent of the state's 35.9 million acres'."
+    },
+    {
+     "claim": "Farmers plowed it up in the 1800s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tallgrass_prairie",
+     "note": "Steel plow from 1833; 'Between 1800 and 1930, the vast majority was destroyed'; Grokipedia Iowa: settlement converted nearly all prairie by plowing and drainage."
+    },
+    {
+     "claim": "Wildflowers among the grass, few trees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tallgrass_prairie",
+     "note": "Forbs (wildflowers) a large share; tree cover under 5-11 percent; Iowa's woods only along rivers (Grokipedia Iowa)."
+    },
+    {
+     "claim": "Iowa: hot, humid summers and cold, snowy winters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iowa",
+     "note": ""
+    },
+    {
+     "claim": "Key: the prairie; wrong: steppe (Eurasia), pampas (South America), savanna (tropics)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temperate_grasslands,_savannas,_and_shrublands",
+     "note": "'known as prairie in North America, pampas in South America, veld in Southern Africa and steppe in Asia'; Grokipedia Prairie notes North American usage avoids 'steppe'. Iowa's grassland is tallgrass prairie, so no wrong choice is defensible."
+    },
+    {
+     "claim": "Context: prairie from the French word for meadow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prairie",
+     "note": ""
+    },
+    {
+     "claim": "Context: Iowa's neighbour Illinois is nicknamed the Prairie State",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Illinois",
+     "note": "Infobox nicknames: 'Land of Lincoln, Prairie State'."
+    },
+    {
+     "claim": "Context: corn and soybeans now cover most of it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iowa",
+     "note": "Iowa first in corn, second in soybeans; the two dominate its cropland."
+    }
+   ]
+  },
+  "341c65caed": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Soyuz capsules land by parachute on the steppe of Kazakhstan, and have for decades",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Soyuz_(spacecraft)",
+     "note": "Multi-stage parachutes plus braking engines; 'a soft landing in the steppes of Kazakhstan'. Soyuz 33 landed near Jezkazgan in 1979 (Wikipedia Jezkazgan); Soyuz MS-25's landing site 'Kazakh Steppe', 23 September 2024 (Wikipedia Soyuz_MS-25)."
+    },
+    {
+     "claim": "Wide, flat grassland with few trees; little rain; hot summers, bitterly cold winters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eurasian_Steppe",
+     "note": "Largely treeless, about 200-500 mm of rain, hot summers, January -10 to -20 C; Jezkazgan is BSk (cold semi-arid), 24.4 C in July to -13 C in January."
+    },
+    {
+     "claim": "Key: the steppe; wrong: prairie (North America), taiga (forest), tundra (far north)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temperate_grasslands,_savannas,_and_shrublands",
+     "note": "The prairie is the same kind of grassland but is North America's name; the stem places it in Kazakhstan."
+    },
+    {
+     "claim": "Context: the steppe runs about 8,000 km (5,000 miles) from Hungary and Ukraine across Russia and Kazakhstan to Mongolia and China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eurasian_Steppe",
+     "note": "'approximately 8,000 kilometers', from Hungary and the Danube basin toward Manchuria and Mongolia (8,000 km = about 4,970 mi)."
+    }
+   ]
+  },
+  "252fa57a24": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Vermont is often called the fall foliage capital of the United States",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leaf_peeping",
+     "note": "'considered the fall foliage capital of the United States, where forests cover most of the state'."
+    },
+    {
+     "claim": "Hillsides of maples and birches turn scarlet and yellow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Autumn_leaf_color",
+     "note": "Maples 'dominate scarlet displays'; birches 'favor bright yellows'. Grokipedia Vermont: northern hardwoods dominated by sugar maple, with yellow birch and beech."
+    },
+    {
+     "claim": "Warm summers, cold and snowy winters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vermont",
+     "note": "'cold, snowy winters and warm, humid summers'."
+    },
+    {
+     "claim": "Key: temperate forest covers most of Vermont",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vermont",
+     "note": "About 75-80 percent forest; maple-beech-birch groups 71 percent of forest land."
+    },
+    {
+     "claim": "Wrong: taiga, tundra, tropical rainforest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taiga",
+     "note": "Vermont's forest is broadleaf northern hardwood, not boreal conifer forest; no tundra or rainforest."
+    },
+    {
+     "claim": "Context: temperate forest covers much of the eastern US and Europe; taiga mostly needle-leaved evergreens; tundra treeless; tropical rainforest near the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taiga",
+     "note": "Grokipedia: taiga 'dominated by coniferous trees with needle-like evergreen leaves' (the larch, which drops its needles, is the exception, so 'mostly' is right)."
+    }
+   ]
+  },
+  "2b79d56c6c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Siberia is the vast Asian (northern) part of Russia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siberia",
+     "note": "'the Asiatic portion of Russia', about 77 percent of its land."
+    },
+    {
+     "claim": "Long, harsh winters; in much of it the temperature often drops below -40 F (-40 C)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siberia",
+     "note": "'often dropping below -40 C in much of its territory'; -40 F equals -40 C."
+    },
+    {
+     "claim": "Summers short and mild",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siberia",
+     "note": "Subarctic: 'brief summers of +10-18 C in July'."
+    },
+    {
+     "claim": "Key: taiga covers most of Siberia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siberia",
+     "note": "'Vegetation in Siberia mostly consists of taiga'; Grokipedia: taiga 'covers the majority of Siberia's land area'."
+    },
+    {
+     "claim": "Wrong: tundra (only a northern belt), steppe (only in the south), ice cap (none)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siberia",
+     "note": "'a tundra belt on the northern fringe'; grasslands 'an extension of the Kazakh Steppe' in the south of the West Siberian Plain."
+    },
+    {
+     "claim": "Context: taiga of spruce, pine, fir and larch, also across Canada and Alaska",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taiga",
+     "note": ""
+    },
+    {
+     "claim": "Context: tundra a belt along the Arctic coast; grassy steppe reaches into the south-west; -40 reads the same on both scales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siberia",
+     "note": "The steppe lies in the south of the West Siberian Plain, i.e. Siberia's south-west. Not keyed: taiga as the largest land biome (T2), so the lane holds."
+    }
+   ]
+  },
+  "fd3c9f5381": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Yamal Peninsula is in Russia's far north (north-west Siberia, on the Kara Sea)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yamal_Peninsula",
+     "note": ""
+    },
+    {
+     "claim": "Yamal means 'the end of the land' in Nenets",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yamal_Peninsula",
+     "note": "'End of the Land'."
+    },
+    {
+     "claim": "Nenets families herd reindeer across it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yamal_Peninsula",
+     "note": "Nomadic reindeer herding, herds travel up to 1,000 km a year; Wikipedia: nomadic reindeer husbandry 'best preserved' here."
+    },
+    {
+     "claim": "Hardly a tree grows; mosses, lichens, grasses, low shrubs; long bitter winters, short cool summers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yamal_Peninsula",
+     "note": "Sparse tundra vegetation of mosses, lichens and shrubs; trees only at the southern forest-tundra edge; January -20 to -25 C, July 5 to 10 C. Grasses from Grokipedia Tundra."
+    },
+    {
+     "claim": "Key: tundra; wrong: taiga (farther south), ice cap, steppe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tundra",
+     "note": "'a treeless biome'; plants 'low shrubs, sedges, grasses, mosses, and lichens'."
+    },
+    {
+     "claim": "Context: tundra also stretches across northern Alaska and Canada; cold and windy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tundra",
+     "note": "Arctic tundra spans 'northern Alaska, Canada, Greenland, Scandinavia, and Siberia'; strong winds."
+    },
+    {
+     "claim": "Context: Nenets live in tents of reindeer hide called chum",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yamal_Peninsula",
+     "note": "'portable conical tents called chum, constructed from reindeer hides stretched over wooden poles'."
+    },
+    {
+     "claim": "Context: the ice cap of Antarctica and most of Greenland is too cold for any plant",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ice_cap_climate",
+     "note": "'No vascular vegetation survives'; the ice cap here means the ice itself, so true at grade level."
+    }
+   ]
+  },
+  "fb8ab4dc7e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The warmest day ever recorded at the South Pole stayed far below freezing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+     "note": "Record high -12.3 C (9.9 F), 22 F below freezing; ice cap climate (EF)."
+    },
+    {
+     "claim": "'No plant of any kind grows there' (at the South Pole)",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+     "note": "The station keeps a greenhouse where vegetables and herbs are grown hydroponically all winter, so plants of some kind do grow at the South Pole. True only of wild plants: Grokipedia South_Pole, 'no native macroscopic flora or fauna'. Fix: 'and no wild plant of any kind grows there' (or 'no plant grows there in the open')."
+    },
+    {
+     "claim": "The ice sheet buries about 98 percent of Antarctica",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antarctic_ice_sheet",
+     "note": "'about 98 percent of the Antarctic continent's surface'."
+    },
+    {
+     "claim": "Key: the ice cap covers nearly all of the continent",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ice_cap_climate",
+     "note": "Warmest month below 0 C; 'dominate the vast ice sheets of Greenland and Antarctica'."
+    },
+    {
+     "claim": "Wrong: tundra, taiga, steppe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tundra",
+     "note": "Antarctica has small ice-free patches with mosses, but 'nearly all of the continent' rules tundra out."
+    },
+    {
+     "claim": "Context: Antarctica and most of Greenland lie in the ice cap region; warmest month below freezing; vast sheets of ice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greenland_ice_sheet",
+     "note": "Ice sheet about 81 percent of Greenland."
+    },
+    {
+     "claim": "Context: tundra with mosses and low shrubs grows on ice-free Arctic land such as Greenland's coasts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tundra",
+     "note": "Arctic tundra spans Greenland; it can only be on the ice-free land (about 410,000 km2 round the coast, Grokipedia Greenland_ice_sheet)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two small wording errors and one uncertain figure; every key and every wrong choice holds. 4b5c05e872: the context's 'the other great rainforest' omits South-East Asia's and New Guinea's rainforests (fix: 'another'). fb8ab4dc7e: the South Pole station grows vegetables in a greenhouse (fix: 'no wild plant'). 94e6c97ffa: 150 mm is the dry end of the Red Centre's rainfall (Grokipedia 150-250 mm; Alice Springs about 280 mm). WebSearch's allowance ran out at the start of this check; every source was read directly with WebFetch."
+}

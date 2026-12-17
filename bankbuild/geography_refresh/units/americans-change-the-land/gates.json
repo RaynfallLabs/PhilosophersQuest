@@ -1,0 +1,86 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "ea6e33cef0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(53>45)"
+   ],
+   "flag": []
+  },
+  "37aafdf9c1": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [
+    "voice: long(53>45)"
+   ],
+   "flag": []
+  },
+  "2102997d71": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.58 > 1.30"
+   ],
+   "info": [
+    "voice: long(53>45)"
+   ],
+   "flag": []
+  },
+  "c068db1b95": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30",
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Lake Okeechobee\" without geographic anchor"
+   ],
+   "info": [
+    "voice: long(51>45)"
+   ],
+   "flag": []
+  },
+  "a8450a32e6": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.35 > 1.30"
+   ],
+   "info": [
+    "voice: long(50>45)"
+   ],
+   "flag": []
+  },
+  "216b545bfd": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=128 jaccard=1.00",
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Chicago River\" without geographic anchor"
+   ],
+   "info": [
+    "voice: long(55>45)"
+   ],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"mississippi river\""
+   ]
+  },
+  "c841e50fbf": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
+   ],
+   "info": [
+    "voice: long(55>45)"
+   ],
+   "flag": []
+  },
+  "e8bd59e373": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

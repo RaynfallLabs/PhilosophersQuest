@@ -1,0 +1,502 @@
+{
+ "unit": "americans-change-the-land",
+ "questions": {
+  "ea6e33cef0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hoover Dam is a curved (arch-gravity) concrete dam 726 feet tall (726.4 ft)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hoover_Dam",
+     "note": "Grokipedia: 'a concrete arch-gravity dam'; 'rises 726.4 feet high'. USBR FAQ gives 726.4 ft foundation rock to crest roadway."
+    },
+    {
+     "claim": "It holds back the Colorado River on the Arizona-Nevada border",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hoover_Dam",
+     "note": "Black Canyon on the Colorado, forming the Nevada-Arizona border."
+    },
+    {
+     "claim": "Its power plant sends electricity to three states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hoover_Dam",
+     "note": "'electricity distributed across Nevada, Arizona, and California'."
+    },
+    {
+     "claim": "Key: Lake Mead, when full the largest reservoir in the country by volume",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Mead",
+     "note": "Grokipedia: 'the largest reservoir in the United States by volume'; Wikipedia: 'the largest reservoir in the US in terms of water capacity' (about 26.1-28.9 million acre-feet by survey). Lake Powell, the runner-up, is 24.3-25.16 million acre-feet ('trailing only Lake Mead', Grokipedia Lake_Powell). 'When full' keeps the claim true in drought years."
+    },
+    {
+     "claim": "Wrong: Lake Powell (behind Glen Canyon Dam, upstream, mainly Utah)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Powell",
+     "note": "Impounded by Glen Canyon Dam near the Arizona-Utah border; Powell's releases fill Lake Mead downstream; second-largest, trailing only Lake Mead."
+    },
+    {
+     "claim": "Wrong: Lake Havasu (behind Parker Dam, downstream)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Havasu",
+     "note": "'formed by Parker Dam' on the Colorado, on the Arizona-California line; fed by releases from Lake Mead upstream."
+    },
+    {
+     "claim": "Wrong: Lake Tahoe, a natural lake",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Tahoe",
+     "note": "Tectonic (fault-block) basin on the California-Nevada border; a small outlet dam regulates the Truckee but the lake is natural and not behind Hoover Dam."
+    },
+    {
+     "claim": "Context: Lake Mead stretches about 110 miles up the Colorado",
+     "result": "ok",
+     "source": "https://www.usbr.gov/lc/hooverdam/faqs/lakefaqs.html",
+     "note": "USBR: 'Lake Mead extends approximately 110 miles upstream toward the Grand Canyon' (Wikipedia gives 112)."
+    },
+    {
+     "claim": "Context: its water serves cities and farms in Nevada, Arizona, California and Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Mead",
+     "note": "'provides water to the states of Arizona, California, and Nevada as well as some of Mexico'; Grokipedia names the Lower Basin states and Mexico's 1944 treaty share."
+    },
+    {
+     "claim": "Context: a white band of minerals shows when the water is low; the ruins of St. Thomas, drowned by the lake, reappear",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Mead",
+     "note": "'The high-water mark is white because of the deposition of minerals'; 'As of December 2025, the ruins of St. Thomas remain exposed'. Grokipedia: St. Thomas's 'foundations and artifacts reappeared'."
+    }
+   ]
+  },
+  "37aafdf9c1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Thousands of miles of earthen levees line the Mississippi and its tributaries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Levee",
+     "note": "Wikipedia: 'over 5,600 km (3,500 mi) of levees'; Grokipedia Mississippi_River: 'a 3,500-mile network of compacted earth barriers' (elsewhere 'exceeding 2,000 miles'; Grokipedia Levee 3,700 miles federal). All are thousands of miles."
+    },
+    {
+     "claim": "Many are 20 to 30 feet high",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River",
+     "note": "Grokipedia: 'averaging 20-30 feet high'; Wikipedia Levee: averaged 24 ft by the mid-1980s, some about 50 ft."
+    },
+    {
+     "claim": "Key: levees, walls along the banks that hold floods back from farms and towns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Levee",
+     "note": "A human-made embankment, usually compacted earth, along a river to hold back floodwater."
+    },
+    {
+     "claim": "Wrong: dams (cross a river, not line its banks); seawalls (on a seacoast); canals (dug waterways)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dam",
+     "note": "Dam: 'a man-made barrier constructed across a watercourse'; Seawall (grokipedia.com/page/Seawall): a shore-parallel coastal structure; Canal (grokipedia.com/page/Canal): an artificial waterway. None fits walls of earth along river banks."
+    },
+    {
+     "claim": "Context: 'levee' from a French word meaning raised",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Levee",
+     "note": "From French levée, past participle of lever 'to raise'."
+    },
+    {
+     "claim": "Context: levees stop floods spreading fresh mud; coastal Louisiana lost about 2,000 square miles of marsh since the 1930s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Coastal_erosion_in_Louisiana",
+     "note": "USGS: about 2,006 square miles of wetlands lost 1932-2016; 'Levees interrupted this process by channeling the river's flow directly to the Gulf'. The context says 'one reason', which is accurate (subsidence, canals and dams also cited). A newer total could grow; 'about 2,000' 'since the 1930s' stays true."
+    }
+   ]
+  },
+  "2102997d71": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 3 inches of rain a year in the Imperial Valley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imperial_Valley",
+     "note": "Grokipedia 2.76 in; Wikipedia 85-year average 2.93 in."
+    },
+    {
+     "claim": "A California desert valley, much of it below sea level",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imperial_Valley",
+     "note": "'lies largely below sea level'; Wikipedia 'almost entirely below sea level'."
+    },
+    {
+     "claim": "Fields of lettuce, carrots and onions",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imperial_Valley",
+     "note": "'Lettuce, onions, and alfalfa' and 'lettuce, carrots, and other leafy greens' named among major crops."
+    },
+    {
+     "claim": "Water from the Colorado River through the All-American Canal, the largest irrigation canal in the country",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/All-American_Canal",
+     "note": "Grokipedia: 'the largest-capacity irrigation canal in the United States'; Wikipedia (citing NASA): 'the largest irrigation canal in the world'; 'the Imperial Valley's only water source'."
+    },
+    {
+     "claim": "Key: the Imperial Valley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/All-American_Canal",
+     "note": "The canal 'conveys water from the Colorado River into the Yuma Project, the Imperial Valley, and to nine cities'."
+    },
+    {
+     "claim": "Wrong: Death Valley (lower, drier, no farms, no canal)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Death_Valley",
+     "note": "Badwater 282 ft below sea level; about 1.94 in of rain at Furnace Creek; 1850s-60s ranches failed; no farming today. Not watered by the All-American Canal."
+    },
+    {
+     "claim": "Wrong: the Central Valley (Sierra rivers, CVP, SWP, groundwater; no Colorado water; not desert below sea level)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Central_Valley_(California)",
+     "note": "Water sources named are Sierra Nevada rivers and snowmelt, the CVP, the SWP and groundwater; no Colorado River water."
+    },
+    {
+     "claim": "Wrong: the Salinas Valley (lettuce, but cool foggy coast, 10-16 in of rain, near or above sea level, groundwater and the Salinas River)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salinas_Valley",
+     "note": "'Salad Bowl of the World'; marine fog; 10 to 16 inches; elevation from near sea level to 200-500 ft; Salinas River and groundwater, no Colorado water."
+    },
+    {
+     "claim": "Context: the canal runs about 80 miles west beside the Mexican border to the Imperial Valley in California's south-east corner",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/All-American_Canal",
+     "note": "80 miles (Wikipedia 82); 'For much of its length, the canal parallels the U.S.-Mexico international border'; from Imperial Dam north-east of Yuma westward."
+    },
+    {
+     "claim": "Context: a major source of the nation's winter vegetables",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imperial_Valley",
+     "note": "'a primary supplier of winter vegetables to the U.S. market'."
+    },
+    {
+     "claim": "Context: the Colorado's floodwaters broke through the valley's canals in 1905 and filled a low desert basin, making the Salton Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imperial_Valley",
+     "note": "The flooding Colorado overtopped the canal's weak headgates and 'poured unchecked into the topographic low of the Salton Sink'; Wikipedia: 'Floodwaters in 1905-07 destroyed the irrigation channels and created the Salton Sea'. (Strictly the breach was at the canal intake near the river, but the canal was the valley's; fine at grade 5.)"
+    },
+    {
+     "claim": "Context: Death Valley lower and drier with no farms; Central Valley watered by Sierra Nevada rivers; Salinas Valley a lettuce valley near the cool, foggy coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Death_Valley",
+     "note": "As above (Death_Valley, Central_Valley_(California), Salinas_Valley Grokipedia pages). The Central Valley also draws on groundwater and the Sacramento, which rises north of the Sierra; 'watered by rivers from the Sierra Nevada' is a fair grade-5 simplification."
+    }
+   ]
+  },
+  "c068db1b95": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "South of Lake Okeechobee in Florida, sugarcane grows on land that shallow water once covered",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "'The Everglades Agricultural Area (EAA), located immediately south of Lake Okeechobee'; 'Sugarcane dominates EAA agriculture, occupying roughly 400,000 acres'; the land was the Everglades' shallow sheet-flow marsh."
+    },
+    {
+     "claim": "Canals dug from the late 1800s on",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "Drainage began in 1881 under Hamilton Disston's contract with Florida's Internal Improvement Fund, launching canal construction."
+    },
+    {
+     "claim": "Drained about half of a vast wetland for farms and cities",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "'Historically covering around 11,000 square miles, the Everglades has been diminished by more than half'; Wikipedia: 'Approximately 50 percent of the original Everglades has been developed as agricultural or urban areas'."
+    },
+    {
+     "claim": "Florida and the nation now spend billions to send water back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "CERP, authorized by Congress in 2000, cost estimate over $23 billion, '50-50 federal-state cost-sharing arrangement'."
+    },
+    {
+     "claim": "Key: the Everglades",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "As above."
+    },
+    {
+     "claim": "Wrong: the Okefenokee (mostly south-eastern Georgia)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Okefenokee_Swamp",
+     "note": "Across the border of south-eastern Georgia and north-eastern Florida, most of it in Georgia; far north of Lake Okeechobee."
+    },
+    {
+     "claim": "Wrong: the Atchafalaya (south-central Louisiana)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atchafalaya_Basin",
+     "note": "'occupies south-central Louisiana'; 'the largest river swamp in the United States'."
+    },
+    {
+     "claim": "Wrong: the Great Dismal Swamp (Virginia and North Carolina)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Dismal_Swamp",
+     "note": "'straddling the border between southeastern Virginia and northeastern North Carolina'."
+    },
+    {
+     "claim": "Context: water once spilled south from Lake Okeechobee into the Everglades across much of southern Florida",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "'A vast, shallow sheet flow of freshwater extending southward from Lake Okeechobee'; about 11,000 square miles originally."
+    },
+    {
+     "claim": "Context: draining opened land for sugarcane farms and cities such as Miami",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "Drainage-enabled development; Miami's population surged from about 5,500 in 1910."
+    },
+    {
+     "claim": "Context: Congress approved a plan in 2000 to restore the flow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Everglades",
+     "note": "The Comprehensive Everglades Restoration Plan, authorized by Congress in 2000 (Water Resources Development Act)."
+    },
+    {
+     "claim": "Context: the Okefenokee mostly in Georgia, the Atchafalaya in Louisiana, the Great Dismal Swamp in Virginia and North Carolina",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Okefenokee_Swamp",
+     "note": "Confirmed on the three Grokipedia pages above."
+    }
+   ]
+  },
+  "a8450a32e6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Lines of cars waiting for the ferry between Michigan's two peninsulas once stretched for miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mackinac_Bridge",
+     "note": "'Traffic backups could stretch as long as 16 miles (26 km)'; Grokipedia: ferries troubled by ice, weather and growing demand."
+    },
+    {
+     "claim": "A suspension bridge about five miles long opened there in 1957",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mackinac_Bridge",
+     "note": "'26,372-foot-long (4.995 mi)'; 'The bridge opened on November 1, 1957'."
+    },
+    {
+     "claim": "Each Labor Day thousands walk across it, led by the governor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mackinac_Bridge",
+     "note": "'Michigan's governor traditionally leads the walk'; about 33,000 walked in 2025 (up to 60,000 in peak years); held every year since 1959 except 2020 (COVID). Wikipedia: 'Thousands of people, traditionally led by the governor of Michigan'."
+    },
+    {
+     "claim": "Key: the Straits of Mackinac, between the Upper and Lower Peninsulas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mackinac_Bridge",
+     "note": "The bridge 'spans the Straits of Mackinac to connect Michigan's Upper and Lower Peninsulas', St. Ignace to Mackinaw City."
+    },
+    {
+     "claim": "Wrong: the St. Marys River (Michigan-Ontario border, Lake Superior to Lake Huron)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Marys_River_(Michigan–Ontario)",
+     "note": "Forms the international boundary between Michigan and Ontario; Sault Ste. Marie International Bridge (1962). Not between the two peninsulas."
+    },
+    {
+     "claim": "Wrong: the Detroit River (Michigan-Ontario border)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Detroit_River",
+     "note": "Connects Lake St. Clair to Lake Erie; demarcates the Michigan-Ontario boundary; Ambassador Bridge (1929), Gordie Howe International Bridge (opening 2026)."
+    },
+    {
+     "claim": "Wrong: the St. Clair River (Michigan-Ontario border)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Clair_River",
+     "note": "Drains Lake Huron into Lake St. Clair; the Ontario-Michigan boundary; the Blue Water Bridge at Port Huron."
+    },
+    {
+     "claim": "Context: nicknamed Mighty Mac; the Straits join Lake Michigan to Lake Huron and part the Lower from the Upper Peninsula",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mackinac_Bridge",
+     "note": "'also referred to as the Mighty Mac or Big Mac'; the Straits are 'a body of water connecting Lake Michigan and Lake Huron'."
+    },
+    {
+     "claim": "Context: the St. Marys, Detroit and St. Clair rivers have bridges but run between Michigan and Canada",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Detroit_River",
+     "note": "All three form the Michigan-Ontario boundary and are bridged (see the three Grokipedia pages)."
+    }
+   ]
+  },
+  "216b545bfd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Each St. Patrick's Day crews dye the Chicago River bright green downtown",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicago_River",
+     "note": "Dyed green each year for St. Patrick's Day, 'still sponsored by the local plumbers union'; began 1961 (Wikipedia) or 1962 (Grokipedia); no year is stated in the question."
+    },
+    {
+     "claim": "It once flowed into Lake Michigan, the city's drinking water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicago_River",
+     "note": "Originally 'flowed sluggishly into Lake Michigan'; Lake Michigan 'is the source of drinking water'."
+    },
+    {
+     "claim": "Engineers turned it backward in 1900 to carry the city's sewage away",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chicago_River",
+     "note": "The Sanitary District 'completely reversed the flow of the main stem and South Branch' in 1900 through the new Chicago Sanitary and Ship Canal (Wikipedia); Grokipedia: it 'directed sewage away from Lake Michigan' to protect drinking water."
+    },
+    {
+     "claim": "Key: its water now reaches the Mississippi River",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicago_River",
+     "note": "Through the canal into the Des Plaines, then the Illinois and the Mississippi, 'eventually reaching the Gulf of Mexico'. The Illinois joins the Mississippi at Grafton (grokipedia.com/page/Illinois_River)."
+    },
+    {
+     "claim": "Wrong: the St. Lawrence River (the old way, before 1900)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Lawrence_River",
+     "note": "The 'primary drainage outlet for the Great Lakes system', from Lake Ontario to the Gulf of St. Lawrence; the reversed river no longer drains there."
+    },
+    {
+     "claim": "Wrong: the Ohio River",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ohio_River",
+     "note": "The Ohio flows INTO the Mississippi near Cairo, Illinois, far downstream; the Chicago water never enters it."
+    },
+    {
+     "claim": "Wrong: the Missouri River",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Missouri_River",
+     "note": "The Missouri joins the Mississippi about 18 miles north of St. Louis, downstream of the Illinois's mouth at Grafton; the Chicago water passes its mouth but never enters it."
+    },
+    {
+     "claim": "Context: a canal carries the water to the Des Plaines and Illinois, the Illinois into the Mississippi, to the Gulf of America (Gulf of Mexico)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Illinois_River",
+     "note": "The Illinois forms from the Des Plaines and Kankakee and discharges into the Mississippi at Grafton; the Gulf named under the lead's naming rule."
+    },
+    {
+     "claim": "Context: before 1900 the water went through the Great Lakes and down the St. Lawrence to the Atlantic",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Lawrence_River",
+     "note": "Lake Michigan drains through the lower lakes to the St. Lawrence and the Gulf of St. Lawrence, an arm of the Atlantic."
+    },
+    {
+     "claim": "Context: after the change the city's wastes flowed downstream toward the towns along the Illinois",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chicago_River",
+     "note": "'effectively flushing pollutants downstream via the Des Plaines and Illinois Rivers'; 'Legal challenges from states like Missouri' followed."
+    }
+   ]
+  },
+  "c841e50fbf": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Taos and Santa Fe stand in New Mexico's high desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taos,_New_Mexico",
+     "note": "Taos: 'the high desert of northern New Mexico', about 6,960 ft, day-night swings of 30 F or more; Santa Fe (grokipedia.com/page/Santa_Fe,_New_Mexico): 7,199 ft, a 'semi-arid high-desert environment'."
+    },
+    {
+     "claim": "Thick walls soak up the day's heat and give it back slowly at night, so rooms stay cool by day and warm after dark",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Adobe",
+     "note": "'the high thermal mass of adobe mediates the high and low temperatures of the day'; 'the warm wall will continue to transfer heat to the interior for several hours'."
+    },
+    {
+     "claim": "Key: adobe (many old houses of Taos and Santa Fe)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santa_Fe,_New_Mexico",
+     "note": "Santa Fe's architecture centres on adobe, 'a technique inherited from pre-colonial Pueblo Native American dwellings'; Taos's historic core and Taos Pueblo are adobe (Grokipedia Taos)."
+    },
+    {
+     "claim": "Wrong: sod",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sod_house",
+     "note": "Sod houses belong to the treeless Great Plains, not Taos and Santa Fe. But see the stone check: sod walls had the same property ('maintained cooler interiors during scorching summers and warmer conditions in harsh winters')."
+    },
+    {
+     "claim": "Wrong: logs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santa_Fe,_New_Mexico",
+     "note": "The old houses are adobe; logs serve only as roof beams (vigas)."
+    },
+    {
+     "claim": "Wrong: stone, given the stem asks 'What are walls LIKE THESE built of?'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Pueblo_architecture",
+     "note": "The place makes adobe the key, but 'walls like these' reads as any thick wall that stores the day's heat, and thick stone walls do exactly that (Pueblo builders used stone 'where available, for instance at Chaco Canyon'); sod walls did too. Fix: end the stem 'What are these walls built of?' so the Taos and Santa Fe houses, not the property, decide the answer."
+    },
+    {
+     "claim": "Context: 'Adobe is bricks of clay, sand and straw, shaped in molds and dried in the sun, a way of building the Pueblo peoples used long before Spanish settlers came'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Adobe",
+     "note": "The Pueblo peoples built with adobe long before the Spanish, but not with molded bricks: Wikipedia Adobe says 'Puebloan peoples built their adobe structures with handfuls or basketsful of adobe' until 'the Spanish introduced them to making bricks', and that 'wooden forms used to make individual bricks were introduced by the Spanish'; Wikipedia Pueblo_architecture: the Pueblo people 'adopted some of the Spanish innovations, including the manufacturing of sun-baked adobe bricks'. (Grokipedia Adobe is vague: 'adobe bricks' for the Ancestral Puebloans, and 'puddled adobe' at Taos Pueblo.) Fix: 'Adobe is earth, sand and straw mixed with water and dried in the sun. The Pueblo peoples built thick adobe walls by hand long before Spanish settlers came, and the Spanish brought wooden molds that shape it into bricks; since 1957 ...'"
+    },
+    {
+     "claim": "Context: since 1957 Santa Fe's rules have kept its old town low and earth-coloured",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santa_Fe,_New_Mexico",
+     "note": "The 1957 ordinance 'regulated design harmony in historic districts' and 'aimed to safeguard low-slung, earth-colored buildings'."
+    },
+    {
+     "claim": "Context: sod houses were built on the treeless Great Plains, where there was little wood for log walls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sod_house",
+     "note": "'constructed primarily from blocks of prairie sod in the treeless Great Plains', peak 1880s to early 1900s. True, but see unit_notes: this sentence hands over the-land-of-the-united-states's Great Plains key."
+    }
+   ]
+  },
+  "e8bd59e373": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Shrimp boats bring their catch to Gulf Coast fishing towns on the marshy shores of Louisiana and Texas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_Coast_of_the_United_States",
+     "note": "Gulf shrimp fishery landed $329 million in 2023; low coastal plain with estuaries and marshes in Louisiana and Texas."
+    },
+    {
+     "claim": "Key: more and more houses there are being raised high on stilts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stilt_house",
+     "note": "'more and more houses along the Gulf Coast are being built as or converted to stilt houses' (tied to rising hurricane damage); 'common in the bayou parts of the Southern United States'. Grokipedia Stilt_house: post-Katrina New Orleans homes raised 'on reinforced pilings to protect against storm surges'; Grokipedia Gulf_Coast: policy 'incentivize[s] elevated foundations'."
+    },
+    {
+     "claim": "Wrong: dug partly underground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_Coast_of_the_United_States",
+     "note": "On land often under 3 m (10 ft) above the sea, a dug-in house would flood; no source shows such building there."
+    },
+    {
+     "claim": "Wrong: walled with blocks of sod",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sod_house",
+     "note": "Sod houses belong to the treeless Great Plains of the late 1800s."
+    },
+    {
+     "claim": "Wrong: walled with thick stone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stilt_house",
+     "note": "No source names thick stone as the Gulf Coast's flood answer; raising the house is the trend."
+    },
+    {
+     "claim": "Context: land near the Gulf of America (Gulf of Mexico) often lies less than 10 feet above the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_Coast_of_the_United_States",
+     "note": "'Elevations along the immediate coast often fall below 3 meters'. The Gulf's name follows the lead's naming rule."
+    },
+    {
+     "claim": "Context: a big storm can push seawater far inland; a house on tall pilings lets water and waves pass beneath",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hurricane-proof_building",
+     "note": "'If waves can reach the building site, the building should be elevated on steel, concrete, or wooden pilings'; Grokipedia Stilt_house: elevation allows 'water to pass beneath without impacting the inhabited space'."
+    },
+    {
+     "claim": "Context: a house dug into the ground would flood on so low a shore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_Coast_of_the_United_States",
+     "note": "Follows from the low elevation and storm surge described there."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error. The error is the adobe question's context (c841e50fbf): the Pueblo peoples built with adobe long before the Spanish, but by hand (handfuls, baskets, puddled layers); the Spanish brought the wooden molds and the sun-dried brick (Wikipedia Adobe; Wikipedia Pueblo architecture). The same question's stem should end 'What are these walls built of?' so that stone and sod, whose thick walls also hold the day's heat, are not defensible. Cross-unit, not facts (for the lead): (1) c841e50fbf's context line 'Sod houses were built on the treeless Great Plains, where there was little wood' hands over the-land-of-the-united-states's Great Plains key (its stem: nearly treeless grassland, sod homes because wood was scarce); say 'on the treeless prairie' or drop the place. (2) where-americans-live-and-work's Central Valley context says 'the Imperial Valley grows winter vegetables in the desert', which hands over this unit's Imperial Valley key. (3) 216b545bfd's key, the Mississippi River, is also the-land-of-the-united-states's key (a different fact: the Chicago River's reversal), the gate's answer_collision warning. WebSearch's allowance ran out at the first search; every check here was made with WebFetch on Grokipedia, Wikipedia and USBR pages."
+}

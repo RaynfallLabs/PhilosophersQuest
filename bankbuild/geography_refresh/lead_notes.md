@@ -286,3 +286,14 @@ stays the place. T4 stays about 72% US ("keep it").
   Tropic of Capricorn through the Kalahari as the dry belt's line, a 7th-grade
   lesson. Both stand: different places, different grades. No third unit keys
   "which line runs through X" for a Tropic.
+- **Alaska, the largest state,** is the regions pilot's key: no other unit's
+  stem, context or card says Alaska is the largest (where-the-united-states-
+  lies' Texas context and card trimmed 2026-12-16). Alaska as the coldest
+  state is climates-of-the-united-states' key.
+- **Kauai** is keyed in climates-of-the-united-states (Mount Waialeale's
+  rain); its stem does not lean on "the Garden Isle", which the land unit's
+  final choices print beside Kauai.
+- **The Imperial Valley** is americans-change-the-land's key (the All-American
+  Canal); where-americans-live-and-work's Central Valley context does not name
+  it. **Sod houses on the Great Plains** are the land unit's key;
+  americans-change-the-land's adobe context does not name them.

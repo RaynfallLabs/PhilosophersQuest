@@ -1,0 +1,105 @@
+{
+ "unit": "where-americans-live-and-work",
+ "questions": {
+  "3dfee81e59": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'About 25 miles east of Manhattan, where many of its people went to work' is the definition of a suburb, and it kills the good 'company town' lure (rows of identical houses for workers).",
+     "fix": "End the clause at '...about 25 miles east of Manhattan.' and move the commute into the context."
+    }
+   ]
+  },
+  "b1054cc44a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'Alaska is the largest state and the most thinly spread'. Alaska as the largest state is the FINAL regions-of-the-united-states key, and this context hands it over. The land unit's McKinley context was flagged the same way.",
+     "fix": "'Alaska is the most thinly spread state, but it has more people than Wyoming or Vermont, and Montana has nearly twice as many.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The cowboy-and-rodeo hook makes 'Alaska', the real mix-up lure, look wrong without any knowledge of who has fewest people. 'North Dakota' is weaker than the true runner-up.",
+     "fix": "Use ['Wyoming', 'Vermont', 'Alaska', 'Montana']: Vermont is the state with the second-fewest people, so the population fact becomes the live test."
+    }
+   ]
+  },
+  "94582f6b76": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'Milwaukee, Green Bay and Gary stand on Lake Michigan too'. The FINAL great-lakes-of-the-world unit keys Lake Michigan from 'Green Bay... stands at the end of a long bay that opens into one of the Great Lakes', and this sentence gives that answer away. The choice set (Green Bay beside 'Ships on Lake Michigan') points the same way.",
+     "fix": "Drop Green Bay from the choices and the context. Choices: ['Chicago', 'Milwaukee', 'Gary', 'Cleveland']. Context: 'Milwaukee and Gary stand on Lake Michigan too, and Gary, a steel town, was founded only in 1906; Cleveland, another lake port, stands on Lake Erie.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Beside 'nearly 1.7 million by 1900' and a skyline, Green Bay and Gary are small towns, which leaves Milwaukee as the only live lure.",
+     "fix": "The swap above (Cleveland, a big lake-and-rail city) fixes it."
+    }
+   ]
+  },
+  "bbd659ca0a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f300ece96e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The railroad' and 'the elevator' are dead: neither keeps a crowd cool, and the stem says the invention 'kept its baseball crowds comfortable' through steamy summers. That leaves only 'the electric fan' against the key.",
+     "fix": "Make every wrong choice a way of cooling: ['air conditioning', 'the electric fan', 'the swamp cooler', 'blocks of ice']. Add to the context: 'A swamp cooler cools air by letting water evaporate into it, which works in dry Phoenix but not in steamy Houston, and before air conditioning some theatres cooled their crowds by blowing fans over blocks of ice' (check)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'by the late 1960s most new American houses had it'. This looks overstated: Census counts of new single-family houses seem to reach about half with air conditioning only in the early 1970s. Flag for the fact-checker; this unit has no factcheck.json yet.",
+     "fix": "'...and over the next twenty years it spread into most new American houses, so people moved in great numbers to hot cities...'"
+    }
+   ]
+  },
+  "a7bc8e5bcd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1a63b2fc59": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "28849b9724": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6c2e28bf0e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'the Fruit Belt's oranges and grapes grow in Florida and California'. The name 'Fruit Belt' usually means the orchards of south-western Michigan along Lake Michigan (and western New York), not Florida's and California's citrus. As a distractor's explanation, it teaches a wrong region. Flag for the fact-checker.",
+     "fix": "Swap the choice 'the Fruit Belt' for 'the Wheat Belt', and end the context: 'The Cotton Belt and the Rice Belt lie in the South, and the Wheat Belt spreads across the drier Great Plains, from Kansas to the Dakotas.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The Rice Belt' is weak beside 'tall green rows' (rice grows in flooded fields).",
+     "fix": "The Wheat Belt swap gives one more live lure; the Rice Belt can stay."
+    }
+   ]
+  },
+  "d67ff74fba": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions in the people-and-work strand. They cover the scope: cities and suburbs, Wyoming's few people, Chicago, Pittsburgh, air conditioning in Houston and Phoenix, Detroit, Silicon Valley, the Corn Belt, the Central Valley and Gloucester. They stay clear of the not-here list: Pittsburgh's context names St. Louis only as a Mississippi city, with no Arch, and there is no Wisconsin dairy, Hollywood, founding dates or car-industry story. Wyoming keys the fewest people; the-west's final keys Old Faithful, a different fact. The lead notes give Detroit as the Motor City to this unit, and no other bank keys Motown, Levittown, Field of Dreams or Gloucester. No fact is keyed twice across the three units. Two contexts hand over FINAL units' keys and must be trimmed: Alaska as the largest state (regions) and Green Bay on Lake Michigan (great lakes). Two further context facts are flagged for the fact-checker, since this unit has no factcheck.json yet: the share of new houses with air conditioning and the 'Fruit Belt'. For the lead, outside this unit: where-the-united-states-lies' final Texas context ('Texas is the second-largest state, after Alaska') also hands over regions' Alaska key. why-the-dry-places-are-dry's final context places the Central Valley at the Sierra's western foot, half of this unit's Central Valley hook; that overlap is mild and can stand."
+}

@@ -1,0 +1,446 @@
+{
+ "unit": "where-americans-live-and-work",
+ "questions": {
+  "3dfee81e59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Levittown was built on Long Island potato fields between 1947 and 1951",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Levittown,_New_York",
+     "note": "Built by Levitt & Sons 1947-1951 on 'onion and potato fields'; Grokipedia: 'former potato fields in Nassau County'."
+    },
+    {
+     "claim": "More than 17,000 houses, nearly all alike",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Levittown,_New_York",
+     "note": "'By 1951, it and surrounding regions included 17,447 homes'; the models were 'effectively identical'."
+    },
+    {
+     "claim": "About 25 miles east of Manhattan, where many of its people worked",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Levittown,_New_York",
+     "note": "'approximately 25 miles east of Manhattan'; 1950 residents 'predominantly commuters to Manhattan jobs'."
+    },
+    {
+     "claim": "Most of its first buyers were soldiers home from World War II",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Levittown,_New_York",
+     "note": "First residents 'primarily World War II veterans utilizing GI Bill benefits'. The very first houses were rented to veterans before sales began, so 'first families' would be more exact than 'first buyers', but veterans were also the bulk of the buyers; acceptable."
+    },
+    {
+     "claim": "Key: a suburb; wrong: farm town, company town, port town",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Levittown,_New_York",
+     "note": "'the first truly mass-produced suburb' and archetype of postwar suburbs. Built by one firm but sold to commuters, so not a company town; inland, not a port; built over farms, not a farm town."
+    },
+    {
+     "claim": "Context: about four Americans in five live in urban areas, about one in five in the countryside",
+     "result": "ok",
+     "source": "https://www.census.gov/newsroom/press-releases/2022/urban-rural-populations.html",
+     "note": "2020 census: urban 80.0 percent, rural 20.0 percent."
+    },
+    {
+     "claim": "Context: a company town such as Gary, Indiana is built by one employer for its own workers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gary,_Indiana",
+     "note": "Founded 1906 by U.S. Steel, incorporated 'as a company town to house mill workers'."
+    }
+   ]
+  },
+  "b1054cc44a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "A cowboy on a bucking horse has been on the state's license plates since 1936",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Wyoming",
+     "note": "Plates 'have included an image of a Bucking Horse and Rider since 1936', on every passenger design since."
+    },
+    {
+     "claim": "Its capital holds what is called the world's largest outdoor rodeo each summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cheyenne_Frontier_Days",
+     "note": "Held in Cheyenne in the last full week of July; the festival's own billing is 'World's Largest Outdoor Rodeo', so the stem's 'what is called' is the right hedge."
+    },
+    {
+     "claim": "Fewer people live in it than in any other state (key Wyoming)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "Wyoming 576,851 (2020), 588,753 (2025 est.), the least of all; the gap to Vermont (644,663) is wide, so the key survives coming estimates."
+    },
+    {
+     "claim": "Wrong: Alaska, Montana, North Dakota all have more people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "Alaska 733,391; North Dakota 779,094; Montana 1,084,225 (2020)."
+    },
+    {
+     "claim": "Context: Wyoming a land of high plains and the Rocky Mountains; about 577,000 in 2020; capital Cheyenne holds Frontier Days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wyoming",
+     "note": "576,851 in 2020; capital and largest city Cheyenne; high prairies, the Rockies and arid basins."
+    },
+    {
+     "claim": "Context: Alaska is the largest state and the most thinly spread, but has more people than Wyoming or Vermont",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wyoming",
+     "note": "Wyoming has 'the second-lowest population density in the country (behind Alaska)'."
+    },
+    {
+     "claim": "Context: 'and Montana has nearly twice as many'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "True only if read as twice Wyoming's (1,084,225 / 576,851 = 1.88). The nearest antecedent is 'Wyoming or Vermont' after Alaska, and Montana is not nearly twice Vermont (1.69) or Alaska (1.48). Fix: 'and Montana has nearly twice as many people as Wyoming'."
+    }
+   ]
+  },
+  "94582f6b76": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Chicago grew where ships on Lake Michigan met the railroads",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_Chicago",
+     "note": "'a commanding position in the emerging inland transportation network, based on lake traffic and railroads'."
+    },
+    {
+     "claim": "A few hundred people in 1833",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_Chicago",
+     "note": "Incorporated as a town in 1833 'with a population of 350'; Wikipedia Chicago says 'about 200'. Either is 'a few hundred'."
+    },
+    {
+     "claim": "Nearly 1.7 million by 1900",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_Chicago",
+     "note": "'nearly 1.7 million' in 1900 (1,698,575)."
+    },
+    {
+     "claim": "In 1900 it was the nation's railroad hub",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicago",
+     "note": "'In the 1800s, Chicago became the nation's railroad hub'."
+    },
+    {
+     "claim": "The Bean: a giant mirror-polished steel sculpture reflecting the skyline",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cloud_Gate",
+     "note": "Cloud Gate, stainless steel, 'seamless, mirror-polished surface', nicknamed 'The Bean', in Millennium Park; reflects the skyline."
+    },
+    {
+     "claim": "Wrong: Milwaukee, Green Bay, Gary",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Milwaukee",
+     "note": "Milwaukee had 285,315 people in 1900; Green Bay is far smaller; Gary was founded in 1906. None has the Bean."
+    },
+    {
+     "claim": "Context: its region is still the largest railroad hub in North America; one of the five biggest US cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicago",
+     "note": "'the region is also the largest railroad hub in North America'; 'the third-most populous city in the United States'. 'One of the five biggest' is safe against rank changes."
+    },
+    {
+     "claim": "Context: Milwaukee, Green Bay and Gary stand on Lake Michigan too; Gary a steel town founded 1906",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_Bay,_Wisconsin",
+     "note": "Green Bay stands 'where the Fox River empties into Green Bay, an arm of Lake Michigan', so 'on Lake Michigan' holds at grade level; Milwaukee on its south-western shore; Gary on its southern shore, founded 1906 by U.S. Steel."
+    }
+   ]
+  },
+  "bbd659ca0a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "At the tip of the city's downtown, the Allegheny and Monongahela meet and become the Ohio",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Point_State_Park",
+     "note": "The park 'sits at the tip of downtown Pittsburgh', where the two rivers form the Ohio."
+    },
+    {
+     "claim": "A fountain shoots water about 150 feet high",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Point_State_Park",
+     "note": "'up to 150 feet (46 m)'; Grokipedia's Point State Park says typically about 150 feet. 'About' covers both."
+    },
+    {
+     "claim": "446 bridges, more than any other American city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pittsburgh",
+     "note": "'446 bridges, more than any other in the United States'; Wikipedia gives the 446 and the City of Bridges nickname."
+    },
+    {
+     "claim": "Key: Pittsburgh; wrong: Cincinnati, Louisville (downstream on the Ohio), St. Louis (on the Mississippi)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ohio_River",
+     "note": "The Ohio forms at Pittsburgh; Cincinnati and Louisville lie downstream."
+    },
+    {
+     "claim": "Context: the Ohio begins at Pittsburgh in south-western Pennsylvania and flows about 981 miles to the Mississippi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ohio_River",
+     "note": "About 981 miles to Cairo, Illinois. Naming its end at the Mississippi does not hand over kinds-of-land-and-water's key (the word 'tributary')."
+    },
+    {
+     "claim": "Context: St. Louis lies on the Mississippi near where the Missouri joins it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Louis",
+     "note": "'It lies near the confluence of the Mississippi and the Missouri rivers'. Does not hand over regions-of-the-united-states' key (the Gateway Arch)."
+    },
+    {
+     "claim": "Context: Pittsburgh is called the Steel City for its mills",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pittsburgh",
+     "note": "'known as the Steel City for its dominant role in the history of the U.S. steel industry'."
+    }
+   ]
+  },
+  "f300ece96e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The Astrodome opened in Houston in 1965 as the world's first multi-purpose domed stadium, keeping baseball crowds comfortable",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Astrodome",
+     "note": "Opened 9 April 1965 (Astros v Yankees); 'the world's first multi-purpose domed stadium'; first fully enclosed, air-conditioned sports venue, built against Houston's heat, humidity, rain and insects."
+    },
+    {
+     "claim": "Houston's summers are long, hot and steamy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Houston",
+     "note": "90 F or more on about 106 days a year, mostly June to September; summer mornings over 90 percent humidity."
+    },
+    {
+     "claim": "Stem's timeline: an invention that SOON (after 1965) spread into homes and offices and let Houston and Phoenix grow",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Air_conditioning",
+     "note": "Air conditioning reached offices, factories and shops by the early 1950s (Grokipedia Air_conditioning), and the hot cities' booms came first: Houston's Wikipedia page says air conditioning drew companies there from 1950, and Phoenix grew from 106,818 (1950) to about 439,000 (1960) (Grokipedia Phoenix,_Arizona), all before the Astrodome. Only homes fit 'soon' (central air standard in most new homes by the late 1960s). Fix: '...kept its baseball crowds comfortable with an invention that was spreading through homes and offices after World War II and let Houston and Phoenix grow into two of the biggest cities in the country.'"
+    },
+    {
+     "claim": "Key: air conditioning; Houston and Phoenix are two of the biggest US cities",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phoenix,_Arizona",
+     "note": "Phoenix fifth-most populous (2024 est. 1,673,164); Houston fourth (Wikipedia). 'Two of the biggest' survives rank changes."
+    },
+    {
+     "claim": "Wrong: the electric fan (older, only moves air), the railroad, the elevator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fan_(machine)",
+     "note": "Wheeler's electric table fan 1886, Diehl's ceiling fan 1882 (or 1889: the page gives both); fans 'circulate air to lower perceived temperatures'. None cooled the dome."
+    },
+    {
+     "claim": "Context: air conditioning cools the air and dries it; by the late 1960s most new American houses had it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Air_conditioning",
+     "note": "'cooling, dehumidifying, and purifying indoor air'; 'By the late 1960s, central air conditioning became standard in most new U.S. homes'."
+    },
+    {
+     "claim": "Context: 'hot cities such as humid Houston and Phoenix, where summer days often pass 110 F'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Houston",
+     "note": "True of Phoenix (Grokipedia: summer temperatures 'often exceed 110 F'), never of Houston, whose all-time record is 109 F (2000, 2011, 2023). The clause can be read as covering both cities. Fix: 'to hot cities such as humid Houston, and Phoenix, where summer days often pass 110 F' or 'such as Phoenix, where summer days often pass 110 F, and humid Houston'."
+    },
+    {
+     "claim": "Context: electric fans are older, from the 1880s, but only stir the air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fan_(machine)",
+     "note": ""
+    }
+   ]
+  },
+  "a7bc8e5bcd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Detroit is nicknamed the Motor City",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Detroit",
+     "note": "The nickname dates to the early 1900s, when Detroit was 'the center of the U.S. automotive industry'."
+    },
+    {
+     "claim": "The Big Three carmakers have their headquarters in and around it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Big_Three_(automobile_manufacturers)",
+     "note": "'All three have their headquarters in the Detroit metro area' (GM in Detroit, Ford in Dearborn, Chrysler/Stellantis North America in Auburn Hills; Stellantis's world headquarters is in the Netherlands, but the American Big Three is Chrysler's US arm). The stem's 'because' simplifies the nickname's origin (the city's historic role in the industry) but stays true."
+    },
+    {
+     "claim": "A record company founded there in 1959 took the name Motown, for Motor Town",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motown",
+     "note": "Berry Gordy founded it as Tamla Records on 12 January 1959 in Detroit; Motown Record Corporation from April 1960; 'Motown' = 'motor' + 'town'. 'Founded in 1959 ... took the name' does not claim the name came in 1959, so it holds."
+    },
+    {
+     "claim": "Motown made stars of the Supremes and Stevie Wonder",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Motown",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Cleveland, Milwaukee, Buffalo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Milwaukee",
+     "note": "None is the Motor City; Milwaukee on Lake Michigan's south-western shore (Grokipedia); Cleveland and Buffalo on Lake Erie (writer's F23 quotes, consistent with every map)."
+    },
+    {
+     "claim": "Context: Detroit, Michigan's biggest city, on the Detroit River between Lake St. Clair and Lake Erie; car industry centre from the early 1900s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Detroit",
+     "note": "Michigan's largest city; the Detroit River 'strait that links Lake St. Clair and Lake Erie'. 'Great Lakes city' in the stem is fair: Detroit stands on the Great Lakes waterway."
+    }
+   ]
+  },
+  "1a63b2fc59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Thousands of acres of fruit trees, apricots and cherries among them, once bloomed there; called the Valley of Heart's Delight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silicon_Valley",
+     "note": "Orchards over 50,000 acres by the early 1900s, supplying 'much of the nation's prunes, apricots, and cherries'; Wikipedia Santa_Clara_Valley: 'The Valley of Heart's Delight' for 'thousands of acres of blooming fruit trees'."
+    },
+    {
+     "claim": "Apple and Google have their headquarters there among many computer and internet companies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silicon_Valley",
+     "note": "Apple in Cupertino, Alphabet (Google) in Mountain View; also Meta, Nvidia, Intel, Netflix."
+    },
+    {
+     "claim": "Key: Silicon Valley; wrong: Central Valley, Napa Valley, Imperial Valley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Napa_Valley_AVA",
+     "note": "Napa: wine grapes; Imperial: desert vegetable valley; Central Valley: farm valley; none holds Apple or Google or was the Valley of Heart's Delight."
+    },
+    {
+     "claim": "Context: southern San Francisco Bay Area around San Jose; named for the silicon chips its companies made; orchards gave way after World War II",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silicon_Valley",
+     "note": "Name from 'silicon semiconductor manufacturing', popularized 1971; 'After World War II, urbanization displaced most of this agriculture' (Wikipedia stresses the 1960s; the post-war wording holds)."
+    },
+    {
+     "claim": "Context: the Central Valley and the Imperial Valley are still great farm valleys; Napa famous for wine grapes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imperial_Valley",
+     "note": ""
+    }
+   ]
+  },
+  "28849b9724": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Nearly every almond grown in the US comes from the Central Valley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Central_Valley_(California)",
+     "note": "'nearly 100 percent of domestic production'; Grokipedia 'exceed 99% of national supply'."
+    },
+    {
+     "claim": "A long valley between the Sierra Nevada and the Coast Ranges",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Central_Valley_(California)",
+     "note": "'bounded by the Coast Ranges to the west and the Sierra Nevada to the east'; about 450 miles long."
+    },
+    {
+     "claim": "More than 230 crops; much of the nation's fruit and vegetables",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Central_Valley_(California)",
+     "note": "'More than 230 crops'; 'more than half of the fruits, vegetables, and nuts' (Grokipedia gives 40 percent of fruits and nuts and a third of vegetables; 'much of' covers both)."
+    },
+    {
+     "claim": "Wrong: Salinas Valley, Imperial Valley, Napa Valley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salinas_Valley",
+     "note": "Salinas: lettuce, strawberries, broccoli, no almonds, and it lies on the Central Coast, not between the Sierra and the Coast Ranges; Imperial: desert vegetables in the south-east; Napa: wine."
+    },
+    {
+     "claim": "Context: Sacramento Valley north, San Joaquin Valley south; one of the most productive farm regions on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Central_Valley_(California)",
+     "note": ""
+    },
+    {
+     "claim": "Context: Salinas Valley the Salad Bowl of the World for its lettuce; Imperial Valley winter vegetables in the desert; Napa wine grapes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Imperial_Valley",
+     "note": "Imperial: hyper-arid, about 2.8 inches of rain; lettuce, onions, carrots; much of the nation's winter vegetables. Salinas nickname from Grokipedia Salinas_Valley."
+    }
+   ]
+  },
+  "6c2e28bf0e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The Field of Dreams diamond in Dyersville, Iowa, was carved out of a farm field; ghostly players walk out of the corn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Field_of_Dreams",
+     "note": "Built on the Lansing farm in Dyersville; production plowed under part of a cornfield; the ghost players emerge from the corn and return into it."
+    },
+    {
+     "claim": "Key: Iowa lies at the heart of the Corn Belt, named for its crop",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corn_Belt",
+     "note": "Core states 'Iowa, Illinois, Indiana, Missouri, and Ohio'; 'renowned for its dominant production of corn'."
+    },
+    {
+     "claim": "Wrong: Cotton Belt, Rice Belt, Fruit Belt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Belt_regions_of_the_United_States",
+     "note": "Cotton Belt and Rice Belt are Southern; no Fruit Belt takes in Iowa. None is named for corn."
+    },
+    {
+     "claim": "Context: deep, dark prairie soils, hot rainy summers; from Ohio west to Iowa and Nebraska",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corn_Belt",
+     "note": "Mollisols with 'thick, dark A-horizons'; 'hot, humid summers' with thunderstorm rain. Nebraska is in the extended belt and is the third-largest producer (Wikipedia Corn_production_in_the_United_States)."
+    },
+    {
+     "claim": "Context: Iowa and Illinois grow the most",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Illinois",
+     "note": "Iowa first (Grokipedia Iowa); Illinois 'the second-largest producer of corn and soybeans' (2.276 billion bushels in 2023). A drought year can reorder them (2012: Illinois fourth), so keep it out of any key."
+    },
+    {
+     "claim": "Context: 'the Fruit Belt's oranges and grapes grow in Florida and California'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Fruit_Belt",
+     "note": "Only the one-line gloss on Wikipedia's Belt_regions list says this. Wikipedia's own Fruit_Belt article defines it as an area 'where the microclimate provides good conditions for fruit growing' and names West Michigan (the Fruit Ridge and the Lake Michigan shore), the southern shore of Lake Erie and central Washington, not Florida or California. Fix: 'and the Fruit Belt is the fruit-growing country along the shores of Lake Michigan and Lake Erie' (or say only that the Cotton and Rice Belts lie in the South and leave the Fruit Belt as an unexplained wrong choice)."
+    }
+   ]
+  },
+  "d67ff74fba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A bronze fisherman in oilskins grips a ship's wheel above the harbor, in memory of the thousands of the town's fishermen lost at sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gloucester_Fisherman%27s_Memorial",
+     "note": "Bronze fisherman in 'oilskins' at a ship's wheel gazing over Gloucester Harbor; memorializes the 'thousands of fishermen lost at sea'."
+    },
+    {
+     "claim": "Fishing boats have sailed from its harbor for about 400 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gloucester,_Massachusetts",
+     "note": "Settled 1623 by the Dorchester Company's fishermen; fishing continues today. (Plymouth, 1620, and Salem, 1626, also fished from the start, so this line alone does not single out Gloucester; the memorial does, and no wrong choice has it.)"
+    },
+    {
+     "claim": "Key: Gloucester; wrong: Plymouth, Salem, Nantucket",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plymouth,_Massachusetts",
+     "note": "The Fisherman's Memorial stands only in Gloucester."
+    },
+    {
+     "claim": "Context: Gloucester on rocky Cape Ann north-east of Boston; settled 1623 for its fishing; calls itself America's oldest seaport; memorial put up in 1925",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gloucester,_Massachusetts",
+     "note": "About 26 miles north-east of Boston on Cape Ann; settled 1623 'mainly to exploit its rich fisheries'; reputation as 'America's oldest seaport' (the city's own slogan, so 'calls itself' is right); statue unveiled 24 August 1925 (Wikipedia: erected 1925)."
+    },
+    {
+     "claim": "Context: Plymouth the Pilgrims' town of 1620; Salem known for its witch trials; Nantucket the great whaling island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nantucket",
+     "note": "Plymouth founded December 1620 by the Mayflower's Pilgrims (Grokipedia Plymouth); Salem witch trials 1692 (Grokipedia Salem); Nantucket 'whaling capital of the world' in the 1700s and early 1800s."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key holds and no wrong choice is defensible. Two errors, one uncertain: f300ece96e's stem says air conditioning 'soon' spread into homes and offices after the 1965 Astrodome and let Houston and Phoenix grow, but offices had it by the early 1950s and both cities boomed in the 1950s (and its context can be read as putting Houston above 110 F; its record is 109 F); 6c2e28bf0e's context puts the Fruit Belt in Florida and California, while Wikipedia's Fruit_Belt article places it in West Michigan, Lake Erie's shore and central Washington; b1054cc44a's 'Montana has nearly twice as many' needs 'as Wyoming'. Cross-unit: no context hands over a sibling's key (the Ohio's run to the Mississippi does not give away kinds-of-land-and-water's 'tributary'; St. Louis by its rivers does not give away the Gateway Arch; Wyoming is keyed by its population, the-west by Old Faithful). WebSearch's allowance was spent before this check; every source was read directly with WebFetch."
+}
