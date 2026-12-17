@@ -560,3 +560,12 @@ stays the place. T4 stays about 72% US ("keep it").
 - Grokipedia's Drakensberg page also carried instructions to the reader
   (not followed). Five Grokipedia pages so far: Colorado River (Texas),
   Niger River, Inner Niger Delta, Khyber Pass, Drakensberg.
+- **Naming rule applied to transliterated names (lead, 2026-12-17):**
+  Brandon's rule is "the US government's name first, the other in brackets".
+  Where the BGN lists a conventional English name (name type C in GNS), or
+  the State Department writes the city that way in English (Samarkand,
+  Bukhara, Tashkent), that IS the US government's English name and stands
+  alone. Where the BGN has only a standard (approved) name, it goes first
+  with the familiar name in brackets: Kashi (Kashgar), Shache (Yarkand),
+  Kuqa (Kucha). GNS refuses connections from here; geographic.org mirrors
+  its records with the name type. Listed for Brandon in the report.
