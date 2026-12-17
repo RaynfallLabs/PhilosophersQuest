@@ -140,3 +140,15 @@ F23. The New Seven Wonders, announced in Lisbon on 7 July 2007 after a worldwide
 - "The oldest of the Seven Wonders of the Ancient World" (the scope's wording): Grokipedia calls the Great Pyramid "the sole surviving" Wonder and the oldest of the three Giza pyramids, but no page read calls it the oldest of the Seven; not used.
 - Visitor counts (they differ by source and year, and are records that change): only "millions" is said.
 - That the Great Wall is THE longest structure ever built: no source read says so; only "one of the longest".
+
+## Added in the revision (2026-12-17)
+
+F24. The Giza Plateau, where the Great Pyramid stands, is a raised limestone plateau about 60 m above the Nile valley, and Cairo's spreading city has crept up to it (F2). Source: https://grokipedia.com/page/Giza_pyramid_complex ("The site's raised limestone plateau, an Eocene formation rising approximately 60 meters above the surrounding Nile valley"; "Urban encroachment from Cairo's expanding population has reduced buffer zones around the site")
+
+F25. Mexico lies in North America, so the step pyramids of the Maya, such as El Castillo at Chichén Itzá (F15), rise in North America. Source: https://grokipedia.com/page/Mexico ("Mexico occupies the southern extent of North America")
+
+F26. Christ Blessing (Yesus Memberkati) is a statue of Christ with both arms outstretched in blessing, a 30 m figure on a 20 m pedestal, at the top of a residential estate on a hillside overlooking the city of Manado, North Sulawesi, Indonesia. Sources: https://grokipedia.com/page/Christ_Blessing ("Christ Blessing (Indonesian: Yesus Memberkati ...)"; in Manado, North Sulawesi, Indonesia, "situated at the peak of the Citraland Winangun residential estate", on a hillside overlooking the city; "both arms outstretched in a gesture of blessing"; 50 m in all, a 20 m pedestal under a 30 m figure) ; https://en.wikipedia.org/wiki/Christ_Blessing ("Statue in Manado, Indonesia"; "50 metres (158.3 feet) tall and consists of 20 metres of pedestal and 30 metres of statue")
+
+F27. The walls counted in the 2012 survey (F4) reach beyond the Ming wall's western end at Jiayu Pass in Gansu: the Great Wall's fortifications stretch from Liaodong in the east to Lop Lake (Lop Nur), in Xinjiang, in the far west. Sources: https://en.wikipedia.org/wiki/Great_Wall_of_China ("The collective fortifications constituting the Great Wall stretch from Liaodong in the east to Lop Lake in the west"; "The Jiayu Pass, located in Gansu province, is the western terminus of the Ming Great Wall") ; https://grokipedia.com/page/Great_Wall_of_China (the Han-era western extension reached Lop Nur in Xinjiang, as the fact-checker quoted)
+
+F28. Christ of the Ozarks is a statue of Christ about 65.5 ft (20 m) high, with its arms outstretched straight, on Magnetic Mountain near Eureka Springs, Arkansas, completed in 1966. Source: https://en.wikipedia.org/wiki/Christ_of_the_Ozarks ("located near Eureka Springs, Arkansas", atop Magnetic Mountain; "stands 65.5 feet (20.0 meters) high"; arms "outstretched straight"; "completed in 1966")

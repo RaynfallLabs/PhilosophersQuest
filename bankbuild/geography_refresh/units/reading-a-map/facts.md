@@ -90,3 +90,7 @@ F21. Kansas has been called the Wheat State (once on its license plates) and lea
 - The Four Corners as a political-map hook (T4 lines-on-the-land keys it); the US-Canada border as the longest between two countries (T4 north-americas-borderlands); Venice's canals and the Overseas Highway to Key West (T1 living-with-the-land and the-southeast key them); Paris, the Seine and the Louvre (T2 and T4 units key Paris).
 - Route 66's nickname, the Mother Road: the word "Road" would print the road map key's word in the stem.
 - The cause of any map colour misreading (not sourced: see Misconceptions).
+
+## Added in the revision (2026-12-17)
+
+F22. The border between the United States and Canada runs over lakes (about 1,300 miles of it through the Great Lakes system), along rivers such as the St. Croix and the St. Lawrence, and across mountains, the Rockies and the Cascade and Coast Ranges among them. Source: https://grokipedia.com/page/Canada%E2%80%93United_States_border ("The central portion incorporates the Great Lakes system, where approximately 1,300 miles of the boundary run over freshwater"; "rivers like the St. Croix and Pigeon"; "the St. Lawrence River, which marks the boundary between Ontario and New York"; "into the Rocky Mountains, where peaks surpass 3,000 meters"; "the Cascade and Coast Ranges")

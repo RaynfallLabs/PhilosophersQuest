@@ -1,11 +1,12 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "159829d9e2": {
+  "5a5850c839": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.31 > 1.30"
+    "length_parity: length_parity: max/min ratio 3.25 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=11 jaccard=1.00"
    ],
    "info": [],
    "flag": []
@@ -64,12 +65,12 @@
    "info": [],
    "flag": []
   },
-  "73ae000980": {
+  "a7740744c7": {
    "fail": [],
-   "warn": [],
-   "info": [
-    "voice: long(55>45)"
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
    ],
+   "info": [],
    "flag": []
   },
   "fe9f0364cd": {
