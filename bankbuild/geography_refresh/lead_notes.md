@@ -700,3 +700,8 @@ stays the place. T4 stays about 72% US ("keep it").
   skyline lies south to south-south-east of Detroit); no current border
   gates; the Welland context must not say "at Buffalo". Grokipedia's Falls of
   the Ohio Conservation Area page carried reader-addressed text (not followed).
+- **Generic words are translated, specific names follow the BGN:** "Guanabara
+  Bay" for Baía de Guanabara and "the Kubqi Desert (Kubuqi)" for Kubqi Shamo
+  (the specific name differs, so the familiar one follows in brackets);
+  Brugge (Bruges) and Gent (Ghent) by the same rule (Antwerp is conventional
+  and stands alone).
