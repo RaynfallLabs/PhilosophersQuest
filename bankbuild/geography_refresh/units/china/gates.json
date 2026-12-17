@@ -1,0 +1,88 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "79ca897c57": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "5a0f571c22": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "6ab3a67771": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "3f068a21b0": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.53 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "8e0b8ba798": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "81e305940b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.83 > 1.30"
+   ],
+   "info": [
+    "voice: short(39<40)"
+   ],
+   "flag": []
+  },
+  "2b08edcdbf": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "365d22492f": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.83 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "5a770f80c0": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 16.1% > 15%",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=90 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"beijing\""
+   ]
+  },
+  "b33cfc1fe5": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.80 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

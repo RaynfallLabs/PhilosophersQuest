@@ -502,3 +502,8 @@ stays the place. T4 stays about 72% US ("keep it").
   kinds-of-land-and-water's strait context and card no longer name it),
   Switzerland (Basel's Rhine port as hook), Paraguay (the Trinidad ruins),
   the Furka/Gotthard, the Strait of Dover; Sicily is "Italy's largest island".
+- **T3 china keys:** the Huangpu (at the Bund), Hong Kong, Xi'an's wall,
+  the Loess Plateau, the Three Gorges, Zhangye's striped hills, the Huang He
+  (its loop round the Ordos; history keys its yellow silt and its raised
+  bed), Ulaanbaatar (coldest capital), Beijing (spring dust), Xinjiang. The
+  North China Plain is left to the crowding unit.
