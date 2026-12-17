@@ -1,33 +1,524 @@
-{"unit": "australia",
+{
+ "unit": "australia",
  "questions": {
-  "dc4a3bf4cb": {"verdict": "ok", "checks": [
-   {"claim": "Key: Canberra was built as the capital because Sydney and Melbourne each wanted to be it (a compromise between the two rivals)", "result": "ok", "source": "https://grokipedia.com/page/Canberra ; https://en.wikipedia.org/wiki/Canberra", "note": "Grokipedia: 'a pragmatic compromise to resolve rivalry between Sydney and Melbourne proponents'; Wikipedia: 'a compromise between Sydney and Melbourne, Australia's two largest cities'."},
-   {"claim": "Stem: Canberra spreads around a lake made by damming a river", "result": "ok", "source": "https://en.wikipedia.org/wiki/Canberra", "note": "The Molonglo River 'has been dammed to form ... Lake Burley Griffin'."},
-   {"claim": "Stem: Parliament House set into a hilltop beneath a giant flagpole", "result": "ok", "source": "https://en.wikipedia.org/wiki/Parliament_House,_Canberra", "note": "Opened on Capital Hill 9 May 1988; walls 'sunken into the hill'; 'surmounted by an 81-metre (266 ft) flagpole'."},
-   {"claim": "Wrong choice: 'It stands at the very centre of the continent' is false", "result": "ok", "source": "https://grokipedia.com/page/Canberra", "note": "Canberra is 'in southeastern Australia', about 150 km inland from the Pacific coast."},
-   {"claim": "Wrong choice: 'It was already the largest city in the land' is false", "result": "ok", "source": "https://en.wikipedia.org/wiki/Canberra", "note": "The site was chosen in 1908 and built as a new city; Sydney and Melbourne were the two largest cities."},
-   {"claim": "Wrong choice: 'Its harbour was the safest on the whole coast' is false", "result": "ok", "source": "https://en.wikipedia.org/wiki/Canberra", "note": "Canberra lies about 150 km (93 mi) inland and has no harbour."},
-   {"claim": "Context: the constitution of 1901 put the capital in New South Wales but at least 160 km (100 miles) from Sydney", "result": "ok", "source": "https://en.wikipedia.org/wiki/Section_125_of_the_Constitution_of_Australia", "note": "Section 125: 'shall be in the State of New South Wales, and be distant not less than one hundred miles from Sydney'. The Constitution came into force on 1 January 1901."},
-   {"claim": "Context: Parliament met in Melbourne until Canberra was ready in 1927", "result": "ok", "source": "https://en.wikipedia.org/wiki/Canberra ; https://en.wikipedia.org/wiki/Section_125_of_the_Constitution_of_Australia", "note": "Section 125: 'The Parliament shall sit at Melbourne until it meet at the seat of Government'; moved to Canberra 9 May 1927 (Provisional Parliament House)."},
-   {"claim": "Context: Canberra lies in the south-east, about 150 km from the sea", "result": "ok", "source": "https://grokipedia.com/page/Canberra ; https://en.wikipedia.org/wiki/Canberra", "note": "Both: approximately 150 km inland from the east (Pacific) coast."},
-   {"claim": "Context: Sydney and Melbourne are Australia's two largest cities", "result": "ok", "source": "https://en.wikipedia.org/wiki/Melbourne", "note": "Melbourne 'the second-most populous city in Australia' (Sydney the first)."}
-  ]},
-  "4a25ce0ad8": {"verdict": "ok", "checks": [
-   {"claim": "Key: Perth's people lit house lights and streetlights for John Glenn in Friendship 7 in 1962", "result": "ok", "source": "https://en.wikipedia.org/wiki/Perth ; https://en.wikipedia.org/wiki/Mercury-Atlas_6", "note": "Perth: 'city residents lit their house lights and streetlights as American astronaut John Glenn passed overhead' on Friendship 7; Mercury-Atlas 6: 'many people in Perth turned on their lights so as to be visible to Glenn'. Flight 20 February 1962. No other Australian city is credited."},
-   {"claim": "Stem: Perth stands far out on the west coast, one of the most isolated big cities in the world", "result": "ok", "source": "https://en.wikipedia.org/wiki/Perth", "note": "Swan Coastal Plain 'between the Indian Ocean and the Darling Scarp'; 'one of the most isolated major cities in the world'. Grokipedia has no Perth page (two addresses, 404)."},
-   {"claim": "Wrong choices Adelaide, Brisbane, Darwin: none is on the west coast and none lit up for Glenn", "result": "ok", "source": "https://grokipedia.com/page/Adelaide ; https://grokipedia.com/page/Brisbane ; https://grokipedia.com/page/Darwin,_Northern_Territory ; https://en.wikipedia.org/wiki/Mercury-Atlas_6", "note": "Adelaide on Gulf St Vincent (south coast), Brisbane on Moreton Bay (east coast), Darwin on the Timor Sea (north coast), per the writer's sources; the Mercury-Atlas 6 account names only Perth (and its satellite town Rockingham as a guess at the lights)."},
-   {"claim": "Context: Perth, capital of Western Australia, called the City of Light ever since; lit up again for Glenn in 1998", "result": "ok", "source": "https://en.wikipedia.org/wiki/Perth", "note": "'capital and largest city of the state of Western Australia'; nickname 'City of Light'; 'The city repeated the act as Glenn passed overhead on the Space Shuttle in 1998.'"},
-   {"claim": "Context: the nearest city of more than 100,000 people is Adelaide, over 2,100 km away on the south coast", "result": "ok", "source": "https://en.wikipedia.org/wiki/Perth", "note": "'The nearest city with a population of more than 100,000 is Adelaide, over 2,100 km (1,305 mi) away.'"}
-  ]},
-  "88644b5c9a": {"verdict": "uncertain", "checks": [
-   {"claim": "Key: Melbourne kept its trams; about 250 km of double track; the largest tram network in the world", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne ; https://grokipedia.com/page/Trams_in_Melbourne", "note": "Wikipedia: 250 km of double track, 'the largest operational urban tram network in the world' (the Belgian light railways, now closed, were bigger once); Grokipedia: 'the world's largest operational urban tramway system, featuring 250 kilometres of double track'. The stem's 'largest tram network in the world' is a fair grade-level form of 'largest operating urban network'."},
-   {"claim": "Wrong choice: Sydney did not keep its trams / has not the world's largest network", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne", "note": "'By the 1970s Melbourne was the only Australian city with a major tram network.' Sydney's light rail today is far smaller."},
-   {"claim": "Wrong choice: Adelaide", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trams_in_Adelaide", "note": "Wrong in the stem's situation (250 km, world's largest), but see the context check: Adelaide never lost all its trams."},
-   {"claim": "Wrong choice: Brisbane", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne", "note": "Brisbane gave up its trams; only Melbourne kept a major network into the 1970s."},
-   {"claim": "Context: Melbourne kept its trams thanks to wide streets, union resistance and the cost of tearing up the tracks", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne ; https://grokipedia.com/page/Trams_in_Melbourne", "note": "Wikipedia gives exactly these three reasons; Grokipedia credits chiefly the tramways chairman Sir Robert Risson. Both stand; the context follows Wikipedia."},
-   {"claim": "Context: rides in the city centre are free", "result": "ok", "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne ; https://grokipedia.com/page/Trams_in_Melbourne", "note": "Free Tram Zone since January 2015 (CBD, Docklands, Queen Victoria Market)."},
-   {"claim": "Context: Melbourne, Australia's second-largest city", "result": "ok", "source": "https://en.wikipedia.org/wiki/Melbourne", "note": "'the second-most populous city in Australia' (Greater Melbourne about 5.44 million, June 2025). A number that will change: Wikipedia says Melbourne 'is projected to overtake Sydney ... sometime between 2032 and 2046'. Survives for now; the question does not depend on it (the card may say 'Sydney's old rival' to be safe)."},
-   {"claim": "Context: by the 1970s Melbourne was the only Australian city with a big tram network left; Sydney, Adelaide and Brisbane had given theirs up", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Trams_in_Adelaide ; https://en.wikipedia.org/wiki/Trams_in_Melbourne", "note": "True of a BIG network, but Adelaide never gave up all its trams: 'All street tramways were closed in 1958 ... except for the Glenelg tramline', 'the only route to survive the closures', still running today. A child from Adelaide would object. Fix: 'Sydney and Brisbane had given theirs up, and Adelaide kept only its one line to Glenelg.'"}
-  ]}
+  "dc4a3bf4cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Canberra was built as the capital because Sydney and Melbourne each wanted to be it (a compromise between the two rivals)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Canberra ; https://en.wikipedia.org/wiki/Canberra",
+     "note": "Grokipedia: 'a pragmatic compromise to resolve rivalry between Sydney and Melbourne proponents'; Wikipedia: 'a compromise between Sydney and Melbourne, Australia's two largest cities'."
+    },
+    {
+     "claim": "Stem: Canberra spreads around a lake made by damming a river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canberra",
+     "note": "The Molonglo River 'has been dammed to form ... Lake Burley Griffin'."
+    },
+    {
+     "claim": "Stem: Parliament House set into a hilltop beneath a giant flagpole",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Parliament_House,_Canberra",
+     "note": "Opened on Capital Hill 9 May 1988; walls 'sunken into the hill'; 'surmounted by an 81-metre (266 ft) flagpole'."
+    },
+    {
+     "claim": "Wrong choice: 'It stands at the very centre of the continent' is false",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Canberra",
+     "note": "Canberra is 'in southeastern Australia', about 150 km inland from the Pacific coast."
+    },
+    {
+     "claim": "Wrong choice: 'It was already the largest city in the land' is false",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canberra",
+     "note": "The site was chosen in 1908 and built as a new city; Sydney and Melbourne were the two largest cities."
+    },
+    {
+     "claim": "Wrong choice: 'Its harbour was the safest on the whole coast' is false",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canberra",
+     "note": "Canberra lies about 150 km (93 mi) inland and has no harbour."
+    },
+    {
+     "claim": "Context: the constitution of 1901 put the capital in New South Wales but at least 160 km (100 miles) from Sydney",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Section_125_of_the_Constitution_of_Australia",
+     "note": "Section 125: 'shall be in the State of New South Wales, and be distant not less than one hundred miles from Sydney'. The Constitution came into force on 1 January 1901."
+    },
+    {
+     "claim": "Context: Parliament met in Melbourne until Canberra was ready in 1927",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canberra ; https://en.wikipedia.org/wiki/Section_125_of_the_Constitution_of_Australia",
+     "note": "Section 125: 'The Parliament shall sit at Melbourne until it meet at the seat of Government'; moved to Canberra 9 May 1927 (Provisional Parliament House)."
+    },
+    {
+     "claim": "Context: Canberra lies in the south-east, about 150 km from the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Canberra ; https://en.wikipedia.org/wiki/Canberra",
+     "note": "Both: approximately 150 km inland from the east (Pacific) coast."
+    },
+    {
+     "claim": "Context: Sydney and Melbourne are Australia's two largest cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Melbourne",
+     "note": "Melbourne 'the second-most populous city in Australia' (Sydney the first)."
+    }
+   ]
+  },
+  "4a25ce0ad8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Perth's people lit house lights and streetlights for John Glenn in Friendship 7 in 1962",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perth ; https://en.wikipedia.org/wiki/Mercury-Atlas_6",
+     "note": "Perth: 'city residents lit their house lights and streetlights as American astronaut John Glenn passed overhead' on Friendship 7; Mercury-Atlas 6: 'many people in Perth turned on their lights so as to be visible to Glenn'. Flight 20 February 1962. No other Australian city is credited."
+    },
+    {
+     "claim": "Stem: Perth stands far out on the west coast, one of the most isolated big cities in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perth",
+     "note": "Swan Coastal Plain 'between the Indian Ocean and the Darling Scarp'; 'one of the most isolated major cities in the world'. Grokipedia has no Perth page (two addresses, 404)."
+    },
+    {
+     "claim": "Wrong choices Adelaide, Brisbane, Darwin: none is on the west coast and none lit up for Glenn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Adelaide ; https://grokipedia.com/page/Brisbane ; https://grokipedia.com/page/Darwin,_Northern_Territory ; https://en.wikipedia.org/wiki/Mercury-Atlas_6",
+     "note": "Adelaide on Gulf St Vincent (south coast), Brisbane on Moreton Bay (east coast), Darwin on the Timor Sea (north coast), per the writer's sources; the Mercury-Atlas 6 account names only Perth (and its satellite town Rockingham as a guess at the lights)."
+    },
+    {
+     "claim": "Context: Perth, capital of Western Australia, called the City of Light ever since; lit up again for Glenn in 1998",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perth",
+     "note": "'capital and largest city of the state of Western Australia'; nickname 'City of Light'; 'The city repeated the act as Glenn passed overhead on the Space Shuttle in 1998.'"
+    },
+    {
+     "claim": "Context: the nearest city of more than 100,000 people is Adelaide, over 2,100 km away on the south coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perth",
+     "note": "'The nearest city with a population of more than 100,000 is Adelaide, over 2,100 km (1,305 mi) away.'"
+    }
+   ]
+  },
+  "88644b5c9a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Melbourne kept its trams; about 250 km of double track; the largest tram network in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne ; https://grokipedia.com/page/Trams_in_Melbourne",
+     "note": "Wikipedia: 250 km of double track, 'the largest operational urban tram network in the world' (the Belgian light railways, now closed, were bigger once); Grokipedia: 'the world's largest operational urban tramway system, featuring 250 kilometres of double track'. The stem's 'largest tram network in the world' is a fair grade-level form of 'largest operating urban network'."
+    },
+    {
+     "claim": "Wrong choice: Sydney did not keep its trams / has not the world's largest network",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne",
+     "note": "'By the 1970s Melbourne was the only Australian city with a major tram network.' Sydney's light rail today is far smaller."
+    },
+    {
+     "claim": "Wrong choice: Adelaide",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trams_in_Adelaide",
+     "note": "Wrong in the stem's situation (250 km, world's largest), but see the context check: Adelaide never lost all its trams."
+    },
+    {
+     "claim": "Wrong choice: Brisbane",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne",
+     "note": "Brisbane gave up its trams; only Melbourne kept a major network into the 1970s."
+    },
+    {
+     "claim": "Context: Melbourne kept its trams thanks to wide streets, union resistance and the cost of tearing up the tracks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne ; https://grokipedia.com/page/Trams_in_Melbourne",
+     "note": "Wikipedia gives exactly these three reasons; Grokipedia credits chiefly the tramways chairman Sir Robert Risson. Both stand; the context follows Wikipedia."
+    },
+    {
+     "claim": "Context: rides in the city centre are free",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trams_in_Melbourne ; https://grokipedia.com/page/Trams_in_Melbourne",
+     "note": "Free Tram Zone since January 2015 (CBD, Docklands, Queen Victoria Market)."
+    },
+    {
+     "claim": "Context: Melbourne, Australia's second-largest city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Melbourne",
+     "note": "'the second-most populous city in Australia' (Greater Melbourne about 5.44 million, June 2025). A number that will change: Wikipedia says Melbourne 'is projected to overtake Sydney ... sometime between 2032 and 2046'. Survives for now; the question does not depend on it (the card may say 'Sydney's old rival' to be safe)."
+    },
+    {
+     "claim": "Context: by the 1970s Melbourne was the only Australian city with a big tram network left; Sydney, Adelaide and Brisbane had given theirs up",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Trams_in_Adelaide ; https://en.wikipedia.org/wiki/Trams_in_Melbourne",
+     "note": "True of a BIG network, but Adelaide never gave up all its trams: 'All street tramways were closed in 1958 ... except for the Glenelg tramline', 'the only route to survive the closures', still running today. A child from Adelaide would object. Fix: 'Sydney and Brisbane had given theirs up, and Adelaide kept only its one line to Glenelg.'"
+    }
+   ]
+  },
+  "01dc010e7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Great Barrier Reef lies off Queensland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Barrier_Reef ; https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+     "note": "Grokipedia: 'in the Coral Sea off the northeastern coast of Queensland'; Wikipedia: 'in the Coral Sea, off the coast of Queensland'. It runs from Lady Elliot Island (south of it, Fraser Island) north to the Torres Strait: all off Queensland."
+    },
+    {
+     "claim": "Stem: the largest coral reef system on Earth, more than 2,300 km along the coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef ; https://grokipedia.com/page/Great_Barrier_Reef",
+     "note": "'the world's largest coral reef system'; 'over 2,300 kilometres'. (T1 natural-wonders keys the record; here it is only the hook.)"
+    },
+    {
+     "claim": "Stem: visitors set out from Cairns and the Whitsunday Islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+     "note": "'especially in the Whitsunday Islands and Cairns regions' (Grokipedia does not mention tourism bases)."
+    },
+    {
+     "claim": "Wrong choice: New South Wales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+     "note": "The reef's southern end is Lady Elliot Island, off Queensland; no part lies off New South Wales."
+    },
+    {
+     "claim": "Wrong choice: Western Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ningaloo_Coast",
+     "note": "Western Australia's reef is Ningaloo, on the north-west coast, about 260 to 300 km long; not the Great Barrier Reef."
+    },
+    {
+     "claim": "Wrong choice: the Northern Territory",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Queensland",
+     "note": "The Northern Territory borders Queensland to the west; the reef lies off Queensland's Coral Sea coast."
+    },
+    {
+     "claim": "Context: Queensland is Australia's north-eastern state; the reef in the Coral Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Queensland",
+     "note": "'the north-eastern section of the Australian mainland'."
+    },
+    {
+     "claim": "Context: in 2006 the Queensland National Trust named it a state icon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+     "note": "'The Queensland National Trust named it a state icon of Queensland in 2006.'"
+    },
+    {
+     "claim": "Context: Ningaloo is far smaller and hugs the north-west coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ningaloo_Coast",
+     "note": "About 260 to 300 km long (against over 2,300 km), 'rarely exceed[s] 500 meters from the shoreline', on the north-west coast about 1,200 km north of Perth."
+    }
+   ]
+  },
+  "1fdf320e3b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Great Dividing Range runs more than 3,500 km down eastern Australia, from Queensland's far north into Victoria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Dividing_Range ; https://grokipedia.com/page/Great_Dividing_Range",
+     "note": "Wikipedia: 'more than 3,500 kilometres', from Dauan Island in the Torres Strait (Queensland) to rolling hills west of the Grampians (Victoria); Grokipedia: about 3,500 km, Cape York Peninsula to the Grampians."
+    },
+    {
+     "claim": "Stem: Mount Kosciuszko, highest peak on the Australian mainland, in the Snowy Mountains, the range's southern part",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Dividing_Range ; https://grokipedia.com/page/Great_Dividing_Range",
+     "note": "2,228 m, 'in the Snowy Mountains', in the range's southern part. 'Mainland' is right (higher peaks lie in external territories)."
+    },
+    {
+     "claim": "Wrong choice: the MacDonnell Ranges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/MacDonnell_Ranges",
+     "note": "644 km east-west across the southern Northern Territory, centred on Alice Springs: not the east side."
+    },
+    {
+     "claim": "Wrong choice: the Flinders Ranges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flinders_Ranges",
+     "note": "South Australia, over 430 km from near Port Pirie to Lake Callabonna."
+    },
+    {
+     "claim": "Wrong choice: the Hamersley Range",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hamersley_Range",
+     "note": "In the Pilbara of Western Australia."
+    },
+    {
+     "claim": "Context: the mainland's chief range; east-side rivers run quickly to the Pacific, west-side rivers (the Darling, the Murray) wind slowly inland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Dividing_Range ; https://grokipedia.com/page/Great_Dividing_Range",
+     "note": "Wikipedia: 'mainland Australia's most substantial topographic feature'; rivers east drain 'directly eastward into the South Pacific' (those in the far south into Bass Strait), rivers west drain into the Murray-Darling basin; Grokipedia: 'Australia's principal watershed'."
+    }
+   ]
+  },
+  "ef5d0181cc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Kati Thanda-Lake Eyre holds Australia's lowest point, about 15 m below sea level",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kati_Thanda%E2%80%93Lake_Eyre ; https://www.parks.sa.gov.au/parks/kati-thanda-lake-eyre-national-park ; https://grokipedia.com/page/Lake_Eyre",
+     "note": "Wikipedia 'approximately 15 m (49 ft) below sea level'; SA National Parks and Grokipedia 15.2 m."
+    },
+    {
+     "claim": "Stem: a white salt crust most of the time; in rare wet years it floods and becomes the largest lake in Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Eyre ; https://en.wikipedia.org/wiki/Kati_Thanda%E2%80%93Lake_Eyre",
+     "note": "'a vast salt pan for over 95% of the time' (Grokipedia); when full 'the largest lake in Australia, covering an area of up to 9,500 km2' (Wikipedia)."
+    },
+    {
+     "claim": "Wrong choices: Lake Torrens, Lake Gairdner, Lake Callabonna do not hold the lowest point",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kati_Thanda%E2%80%93Lake_Eyre ; https://grokipedia.com/page/Lake_Torrens ; https://en.wikipedia.org/wiki/Lake_Gairdner ; https://en.wikipedia.org/wiki/Lake_Callabonna",
+     "note": "The lowest natural point in Australia is in Kati Thanda-Lake Eyre. Lake Torrens (South Australia, floor 30 to 64 m above sea level), Lake Gairdner (South Australia, surface 121 m) and Lake Callabonna (Far North of South Australia, a dry salt lake) are all South Australian salt lakes, as the context says, and none is the lowest point."
+    },
+    {
+     "claim": "Context: far north of South Australia; Kati Thanda is its Arabana name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kati_Thanda%E2%80%93Lake_Eyre ; https://www.parks.sa.gov.au/parks/kati-thanda-lake-eyre-national-park",
+     "note": "'in the east-central part of the Far North region of South Australia'; dual name since December 2012, Kati Thanda in the Arabana language."
+    },
+    {
+     "claim": "Context: filled to the brim only three times since 1860",
+     "result": "ok",
+     "source": "https://www.parks.sa.gov.au/parks/kati-thanda-lake-eyre-national-park ; https://en.wikipedia.org/wiki/Kati_Thanda%E2%80%93Lake_Eyre ; https://grokipedia.com/page/Lake_Eyre",
+     "note": "SA National Parks: 'filled to capacity only three times in the past 160 years'; Wikipedia: three times 'between 1860 and June 2025'. A count that can change: Grokipedia calls the 2025 flood 'an inland sea for the fourth time in approximately 160 years' but says it reached 80-90% by September, not full. Survives for now; 'only a few times since 1860' would be change-proof."
+    },
+    {
+     "claim": "Context: in the 1989-1990 flood about 200,000 pelicans came",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kati_Thanda%E2%80%93Lake_Eyre",
+     "note": "Wikipedia: about 200,000 pelicans, roughly 80% of Australia's population, in the 1989-1990 flood. Grokipedia gives the same flood's 104,000 eggs and 'up to 200,000' adults for its floods in general: no conflict."
+    }
+   ]
+  },
+  "f24f84c947": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Nullarbor Plain, crossed by the Indian Pacific between Adelaide and Perth, beside the Great Australian Bight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nullarbor_Plain ; https://en.wikipedia.org/wiki/Indian_Pacific",
+     "note": "Nullarbor 'located on the Great Australian Bight coast'; the Indian Pacific is 'a weekly passenger train crossing the Nullarbor from Perth to Sydney via Adelaide'. (Since 1986 the train detours out and back to Adelaide and starts its crossing at Port Augusta; 'between Adelaide and Perth' is still true at grade level.)"
+    },
+    {
+     "claim": "Stem: 478 km, the longest straight stretch of railway in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nullarbor_Plain ; https://en.wikipedia.org/wiki/Indian_Pacific ; https://grokipedia.com/page/Nullarbor_Plain",
+     "note": "Wikipedia: 'the longest straight section of railway in the world (478 km; 297 mi)'; Indian Pacific page: 'the world's longest straight stretch of railway track', 478 km; Grokipedia: 'the world's longest straight railway track at 478 km'."
+    },
+    {
+     "claim": "Stem: a flat, dry land of limestone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nullarbor_Plain ; https://grokipedia.com/page/Nullarbor_Plain",
+     "note": "Flat, almost treeless, arid or semi-arid limestone country."
+    },
+    {
+     "claim": "Wrong choice: the Hay Plains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hay,_New_South_Wales",
+     "note": "Flat, mostly treeless plains round Hay in the western Riverina of south-western New South Wales: far east, not on the Bight or the Adelaide-Perth line."
+    },
+    {
+     "claim": "Wrong choice: the Barkly Tableland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barkly_Tableland",
+     "note": "'a region in the Central East of the Northern Territory, extending into Western Queensland': far north."
+    },
+    {
+     "claim": "Wrong choice: the Darling Downs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Darling_Downs",
+     "note": "Southern Queensland, on the western slopes of the Great Dividing Range: far east and north."
+    },
+    {
+     "claim": "Context: the name from the Latin for 'no tree'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nullarbor_Plain ; https://en.wikipedia.org/wiki/Nullarbor_Plain",
+     "note": "Latin nulla (no) + arbor (tree)."
+    },
+    {
+     "claim": "Context: the largest single sheet of limestone bedrock in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nullarbor_Plain ; https://grokipedia.com/page/Nullarbor_Plain",
+     "note": "Wikipedia: 'the world's largest single exposure of limestone bedrock'; Grokipedia: 'the world's largest contiguous exposure of such rock'."
+    },
+    {
+     "claim": "Context: about 1,100 km along the coast across the South Australia-Western Australia border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nullarbor_Plain",
+     "note": "'about 1,100 kilometres (684 mi) from east to west across the border between South Australia and Western Australia' (Grokipedia: roughly 1,200 km, Norseman to Ceduna; 'about 1,100' stands)."
+    }
+   ]
+  },
+  "a3a93fdb6b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hobart stands on Tasmania, about 240 km south of the mainland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tasmania",
+     "note": "'240 kilometres (150 miles) to the south of the Australian mainland', across Bass Strait; Hobart is the state capital."
+    },
+    {
+     "claim": "Stem: ships of Australia's and France's Antarctic expeditions sail from Hobart",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hobart",
+     "note": "'serving as the home port for both Australian and French Antarctic operations'."
+    },
+    {
+     "claim": "Stem: a harbour city at the foot of a mountain often capped with snow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hobart",
+     "note": "On the Derwent estuary in Tasmania's south-east, its skyline dominated by the 1,271 m kunanyi / Mount Wellington, often snow-capped."
+    },
+    {
+     "claim": "Wrong choice: New Guinea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Guinea",
+     "note": "North of Australia across the Torres Strait (about 150 km wide)."
+    },
+    {
+     "claim": "Wrong choice: Melville Island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Melville_Island_(Australia)",
+     "note": "About 60 km north of Darwin in the eastern Timor Sea, Northern Territory."
+    },
+    {
+     "claim": "Wrong choice: Kangaroo Island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kangaroo_Island",
+     "note": "Off the southern coast of South Australia, about 15 km from the mainland; no Antarctic port."
+    },
+    {
+     "claim": "Context: Tasmania, Australia's only island state, across Bass Strait",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tasmania",
+     "note": "'an island state of Australia', the only state not on the mainland."
+    },
+    {
+     "claim": "Context: Antarctica lies about 2,500 km farther south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tasmania",
+     "note": "Antarctica's George V Coast lies about 2,500 km south of the island."
+    }
+   ]
+  },
+  "b98feb5122": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Anangu are the traditional owners of Uluru-Kata Tjuta, holding title since 1985",
+     "result": "ok",
+     "source": "https://uluru.gov.au/about/joint-management/ ; https://grokipedia.com/page/Ulu%E1%B9%9Fu-Kata_Tju%E1%B9%AFa_National_Park ; https://en.wikipedia.org/wiki/Uluru-Kata_Tjuta_National_Park",
+     "note": "Park site: 'handed back to its Traditional Owners in 1985', 'jointly managed by Aṉangu and the Australian Government'; Grokipedia and Wikipedia: title deeds returned 26 October 1985."
+    },
+    {
+     "claim": "Stem: a World Heritage park honoured for both its landscape and its Aboriginal culture",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ulu%E1%B9%9Fu-Kata_Tju%E1%B9%AFa_National_Park ; https://en.wikipedia.org/wiki/Uluru-Kata_Tjuta_National_Park",
+     "note": "Inscribed 1987 for natural value, extended 1994 for cultural value (criteria v, vi, vii, viii)."
+    },
+    {
+     "claim": "Stem: the owners run the park with the government's parks service and hold most seats on its board",
+     "result": "ok",
+     "source": "https://uluru.gov.au/about/joint-management/ ; https://grokipedia.com/page/Ulu%E1%B9%9Fu-Kata_Tju%E1%B9%AFa_National_Park",
+     "note": "Joint management with Parks Australia; board of 12, eight of them 'Aboriginal members nominated by Traditional Owners'."
+    },
+    {
+     "claim": "Wrong choice: the Arrernte",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arrernte_people ; https://uluru.gov.au/about/joint-management/",
+     "note": "Centred on Mparntwe (Alice Springs) and the East MacDonnell Ranges. (Grokipedia's Arrernte page oddly says their territory reaches 'Mutitjulu', the Anangu community at Uluru, but the park's title-holding owners who sit on its board are the Anangu per the park's own site: the choice is wrong.)"
+    },
+    {
+     "claim": "Wrong choice: the Warlpiri",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Warlpiri_people",
+     "note": "Their country 'spans the Tanami Desert region of the Northern Territory'."
+    },
+    {
+     "claim": "Wrong choice: the Noongar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Noongar",
+     "note": "The 'south-western region of Western Australia'."
+    },
+    {
+     "claim": "Context: the Anangu, mostly Pitjantjatjara and Yankunytjatjara people; title handed back 26 October 1985; park leased back for 99 years; the two run it together",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ulu%E1%B9%9Fu-Kata_Tju%E1%B9%AFa_National_Park ; https://en.wikipedia.org/wiki/Uluru-Kata_Tjuta_National_Park",
+     "note": "Grokipedia: 'comprising primarily Pitjantjatjara and Yankunytjatjara peoples'; both: 99-year lease to the Director of National Parks, joint management with Parks Australia."
+    },
+    {
+     "claim": "Context: the Arrernte around Alice Springs, the Warlpiri in the Tanami, the Noongar in the south-west of Western Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arrernte_people ; https://grokipedia.com/page/Warlpiri_people ; https://grokipedia.com/page/Noongar",
+     "note": "As above."
+    }
+   ]
+  },
+  "b5218f818b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Arnhem Land, home of the Yolngu and the yidaki (didgeridoo)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arnhem_Land ; https://grokipedia.com/page/Didgeridoo ; https://en.wikipedia.org/wiki/Didgeridoo",
+     "note": "'North-east Arnhem Land is home to the Yolngu people'; Yirrkala 'the origin of the yidaki, or didgeridoo'; Grokipedia: 'known as yidaki in the Yolŋu language of northeastern Arnhem Land', 'originated in northern Australia, particularly in the Arnhem Land region'."
+    },
+    {
+     "claim": "Stem: made from branches that termites have hollowed out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Didgeridoo ; https://en.wikipedia.org/wiki/Didgeridoo",
+     "note": "'Traditionally crafted from termite-hollowed branches or trunks of eucalyptus trees'."
+    },
+    {
+     "claim": "Stem: set aside as an Aboriginal reserve in 1931; much of it Aboriginal land today",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arnhem_Land ; https://grokipedia.com/page/Arnhem_Land",
+     "note": "'In 1931, an area of 96,000 km2 ... was proclaimed as an Aboriginal reserve'; freehold Aboriginal land under the Aboriginal Land Rights (Northern Territory) Act 1976 (about 100,000 km2 held by the Land Trust, 2007)."
+    },
+    {
+     "claim": "Wrong choice: the Kimberley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kimberley_(Western_Australia) ; https://en.wikipedia.org/wiki/Didgeridoo",
+     "note": "The northern portion of Western Australia; the didgeridoo was only 'introduced to the Kimberleys in the early 20th century'; not the Yolngu homeland."
+    },
+    {
+     "claim": "Wrong choice: Cape York",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cape_York_Peninsula",
+     "note": "Queensland's northern peninsula, 'the northernmost part of mainland Australia'."
+    },
+    {
+     "claim": "Wrong choice: the Pilbara",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hamersley_Range",
+     "note": "The Pilbara is a region of north-western Western Australia."
+    },
+    {
+     "claim": "Context: about 97,000 square km in the north-east corner of the Northern Territory; a Northern Land Council permit for most of it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arnhem_Land ; https://grokipedia.com/page/Arnhem_Land",
+     "note": "Wikipedia: 'in the north-eastern corner of the territory', 'about 97,000 km2'; Grokipedia: 'permits from the Northern Land Council for entry into most areas'."
+    },
+    {
+     "claim": "Context: rock paintings there show the instrument being played about 1,500 years ago",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Didgeridoo ; https://grokipedia.com/page/Didgeridoo",
+     "note": "Sources disagree. Grokipedia: rock art 'indicates its use dates to approximately 1,500 years ago'. Wikipedia: 'no consensus on the exact age'; the Arnhem Land painting (Ginga Wardelirrhmeng) belongs to a 'freshwater period (that had begun 1500 years ago)', so it is at most about 1,500 years old, and Kakadu rock art suggests use 'for less than 1,000 years' (its lead says 'at least 1,000 years ago'). Fix: 'Old rock paintings there show the instrument being played, perhaps as long as 1,500 years ago', or drop the number."
+    },
+    {
+     "claim": "Context: the Kimberley and the Pilbara lie in Western Australia; Cape York is the northern tip of Queensland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kimberley_(Western_Australia) ; https://grokipedia.com/page/Hamersley_Range ; https://grokipedia.com/page/Cape_York_Peninsula",
+     "note": "As above."
+    }
+   ]
+  }
  },
- "unit_notes": ""}
+ "unit_notes": "All ten keys hold; no myth or renamed place. WebSearch's shared allowance ran out early; every check after the first search was read directly with WebFetch (Grokipedia first, then Wikipedia and Australian government pages: uluru.gov.au, parks.sa.gov.au). Grokipedia has no Perth page (404 at two addresses), so the Glenn story rests on Wikipedia's Perth and Mercury-Atlas 6 pages. Cross-unit, not a fact error: lead_notes.md (T2 Australia keys) says 'The Anangu stay T1 natural-wonders' ... so Australia's people question is re-keyed', but this draft still keys the Anangu (b98feb5122); the reviser should re-key it as the lead ruled. Counts that can change: Melbourne as the second-largest city (projected to pass Sydney between 2032 and 2046) and Kati Thanda-Lake Eyre's three complete fillings since 1860 (the 2025 flood reached 80-90%, per Grokipedia) are context lines only; neither key depends on them. Two context fixes: Adelaide kept its Glenelg tram line (88644b5c9a), and the didgeridoo's rock-art age is not firmly 1,500 years (b5218f818b)."
+}

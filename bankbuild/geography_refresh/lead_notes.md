@@ -423,3 +423,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Southern Alps, Milford Sound, Rotorua, Tuvalu (low atolls), the Maori,
   Papua New Guinea. Easter Island's country (Chile) stays unkeyed: the
   South America cities unit's context names it.
+- **T2 great-deserts keys:** what makes a desert (the Gobi's frost as hook),
+  the Antarctic Desert as largest, the Sahara as mostly rock and gravel, the
+  Rub' al Khali, the Namib (red dunes), the Atacama (NASA rover tests), the
+  Mojave (Death Valley's record; T1 the-land keys Death Valley itself), the
+  Lut, the Thar's countries, the Great Victoria. T3 dry-places' "polar desert"
+  line about Antarctica is a higher-tier mention, let stand.

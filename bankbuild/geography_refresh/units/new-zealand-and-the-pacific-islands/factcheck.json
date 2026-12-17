@@ -1,0 +1,405 @@
+{
+ "unit": "new-zealand-and-the-pacific-islands",
+ "questions": {
+  "145f6541d7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the triangle with Hawaii at the north, New Zealand at the south-west and Easter Island at the south-east is Polynesia (the Polynesian Triangle)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polynesia",
+     "note": "Grokipedia: 'delineated by the Polynesian Triangle with vertices at the Hawaiian Islands to the north, New Zealand to the southwest, and Easter Island to the southeast.'"
+    },
+    {
+     "claim": "Polynesia has more than 1,000 islands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polynesia",
+     "note": "Grokipedia: 'more than one thousand islands dispersed across the central and southern Pacific Ocean.'"
+    },
+    {
+     "claim": "Voyagers in double-hulled canoes steered by the stars, ocean swells and birds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Polynesia",
+     "note": "Grokipedia: 'double-hulled sailing canoes'; wayfinding 'through observation of stellar paths, ocean swells, wind patterns, and avian cues.'"
+    },
+    {
+     "claim": "Wrong choice Melanesia (to the west; Papua New Guinea, Fiji) is not the triangle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Melanesia",
+     "note": "Grokipedia: Melanesia includes Papua New Guinea, the Solomon Islands, Vanuatu and Fiji, bounded to the east by the Andesite Line separating it from Polynesia: it lies west of Polynesia."
+    },
+    {
+     "claim": "Wrong choice Micronesia (north-west; some 2,000 small islands; Guam among them) is not the triangle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Micronesia",
+     "note": "Grokipedia: 'thousands of small islands', infobox 'over 2,000', in the western Pacific north of the equator; includes Guam. North-west of the triangle holds."
+    },
+    {
+     "claim": "Wrong choice Australasia is not the name of the triangle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Australasia",
+     "note": "Australasia always includes Australia and New Zealand, often New Guinea; de Brosses coined it as distinct from Polynesia. It is never the name of the Hawaii-New Zealand-Easter Island triangle, so not defensible as the key."
+    },
+    {
+     "claim": "Context: Australasia is Australia and New Zealand, often with New Guinea, 'but never Hawaii or Easter Island'",
+     "result": "error",
+     "source": "https://www.ahdictionary.com/word/search.html?q=Australasia",
+     "note": "'Never' is too strong. The American Heritage Dictionary gives a second sense, 'Broadly, all of Oceania' (Wikipedia's Australasia page also cites it as loosely covering all of Oceania), which would take in Hawaii and Easter Island; Merriam-Webster's sense takes in all Melanesia. Fix: 'and Australasia means Australia and New Zealand, often with New Guinea, and in its usual sense not Hawaii or Easter Island.' (Or simply drop 'but never Hawaii or Easter Island'.) The key and choices are unaffected."
+    }
+   ]
+  },
+  "2421d5e11b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Wellington is New Zealand's capital, at the southern (south-western) tip of the North Island, across Cook Strait from the South Island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wellington",
+     "note": "Wikipedia: 'at the south-western tip of the North Island on Cook Strait'; Grokipedia: 'southwestern tip of the North Island between the Remutaka Range and Cook Strait'."
+    },
+    {
+     "claim": "One of the windiest cities on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wellington",
+     "note": "Grokipedia: 'commonly known as Windy Wellington'; Wikipedia calls it 'the world's windiest city' (27 km/h average). 'One of the windiest' is safely true and keys no record."
+    },
+    {
+     "claim": "Cabinet meets in the Beehive, a round, tiered building",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beehive_(New_Zealand)",
+     "note": "Wikipedia: 'Cabinet meets on the top floor'; Spence's design was 'a round building rising in steps', circular footprint, ten storeys."
+    },
+    {
+     "claim": "No other independent country has its capital farther south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_national_capitals_by_latitude",
+     "note": "Wellington at 41.28 S is the 'southernmost capital of an independent sovereign state'; only dependent territories' capitals (Stanley 51.68 S, King Edward Point 54.27 S) lie farther south; Canberra is at 35.3 S. Wikipedia's Wellington page agrees."
+    },
+    {
+     "claim": "Context: capital since 1865, when the government moved from Auckland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wellington",
+     "note": "Grokipedia: 'In 1865, New Zealand's government relocated the capital from Auckland to Wellington.'"
+    },
+    {
+     "claim": "Context: the Beehive is named for its shape, like an old woven straw beehive",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beehive_(New_Zealand)",
+     "note": "Wikipedia: 'so-called because its shape is reminiscent of that of a traditional woven form of beehive known as a skep.' A skep is woven straw (or wicker)."
+    },
+    {
+     "claim": "Wrong choices: Auckland (largest city, capital only until 1865), Christchurch and Dunedin (South Island) are not the capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_cities_in_New_Zealand",
+     "note": "Christchurch and Dunedin are South Island cities; Auckland lies far north of Wellington on the North Island and is not on Cook Strait."
+    }
+   ]
+  },
+  "84950e5ae9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Auckland, New Zealand's biggest city, is built over about fifty small volcanoes among its streets and parks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Auckland_volcanic_field",
+     "note": "Wikipedia: 'approximately 53 volcanoes', the field 'covered by much of the metropolitan area of Auckland', 'many of the remaining volcanoes are now preserved as landmarks and parks'. Wikipedia's Auckland page: 'the most populous city of New Zealand'."
+    },
+    {
+     "claim": "Mount Eden is one of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Auckland_volcanic_field",
+     "note": "Listed as Maungawhau / Mount Eden, about 28,000 years old, 196 m."
+    },
+    {
+     "claim": "Rangitoto, an island volcano just offshore, formed in an eruption only about 600 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rangitoto_Island",
+     "note": "Wikipedia: formed 'during two phases of eruptions that may have lasted only 5-10 years, about 600 years ago'; the Auckland University group concluded 'Rangitoto only erupted once, about 600 yrs ago, possibly in two phases'. Grokipedia: 'formed approximately 600 years ago'. 'In an eruption' is a fair child-level simplification."
+    },
+    {
+     "claim": "Context: about 53 volcanoes; Rangitoto the youngest and by far the biggest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rangitoto_Island",
+     "note": "Wikipedia: 'Rangitoto is the youngest and largest of the approximately 50 volcanoes of the Auckland volcanic field'; it makes up '41 per cent of the field's entire volume of erupted material' (Auckland volcanic field page)."
+    },
+    {
+     "claim": "Context: the centre lies on a narrow neck of land between two harbours; nicknamed the City of Sails",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Auckland",
+     "note": "Wikipedia: 'occupies a narrow isthmus between the Manukau Harbour' and the Waitemata Harbour; 'popularly nicknamed the City of Sails or the Queen City'. Grokipedia agrees on both."
+    },
+    {
+     "claim": "Wrong choices Wellington, Christchurch, Hamilton: none is the biggest city or built over a field of about fifty volcanoes with Rangitoto offshore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_cities_in_New_Zealand",
+     "note": "Christchurch has the extinct Banks Peninsula volcanoes to its south, not a field of fifty small ones among its streets; Hamilton and Wellington have none."
+    }
+   ]
+  },
+  "b330c799fa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Aoraki/Mount Cook is New Zealand's highest mountain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook",
+     "note": "Wikipedia: 'the highest mountain in New Zealand', 3,724 m as of 2014. The official form since the Ngai Tahu Claims Settlement Act 1998 is 'Aoraki / Mount Cook' (the Maori name first); writing it without spaces is only typography."
+    },
+    {
+     "claim": "It lost about 10 m from its summit in 1991, when a huge avalanche of snow and rock broke away from its top",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook",
+     "note": "Wikipedia: 'An avalanche of 10 million cubic metres of snow and rock caused 10 metres to be lost off the top of Aoraki' (geology section: 12-14 million cubic metres; height 'reduced by 10 metres')."
+    },
+    {
+     "claim": "Key: the range it stands in is the Southern Alps, long and icy, with glaciers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southern_Alps",
+     "note": "Wikipedia (Aoraki page): 'situated in the Southern Alps, the mountain range that runs the length of the South Island', between the Tasman and Hooker Glaciers. Grokipedia: the range 'hosts over 3,000 glaciers'."
+    },
+    {
+     "claim": "Wrong choices: the Great Dividing Range and the Snowy Mountains are in Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Dividing_Range",
+     "note": "Grokipedia: 'Australia's primary cordillera system along the eastern seaboard', highest point 'Mount Kosciuszko at 2,228 metres in the Snowy Mountains of New South Wales'."
+    },
+    {
+     "claim": "Wrong choice: the Kaikoura Ranges (lower, in the South Island's north-east) do not hold Aoraki",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaik%C5%8Dura_Ranges",
+     "note": "Wikipedia: two parallel ranges 'in the northeast of the South Island', highest peak Tapuae-o-Uenuku 2,885 m; 'can be seen as the northernmost extension of the Southern Alps', but Aoraki is not in them, so the choice stays wrong."
+    },
+    {
+     "claim": "Context: the Southern Alps run about 500 km down the South Island; Aoraki/Mount Cook now about 3,724 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southern_Alps",
+     "note": "Grokipedia: 'approximately 500 kilometres along the length of the South Island'; 3,724 m (Wikipedia: 2013 GPS survey)."
+    },
+    {
+     "claim": "Context: 'more than twenty peaks above 3,000 m'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Southern_Alps",
+     "note": "Sources disagree on the count. Wikipedia's Southern Alps page: Aoraki plus 'sixteen other points that exceed 3,000 metres' (17 in all); Grokipedia: '24 named peaks surpassing 3,000 meters'; Wikipedia's List of mountains of New Zealand by height tables 26 summits over 3,000 m, some of them 'mere shoulders' of Aoraki and Mount Tasman. The number depends on what counts as a peak. Fix: 'with every one of New Zealand's peaks above 3,000 m' (Grokipedia: the range 'encompasses all of the country's peaks exceeding 3,000 metres') or 'with many peaks above 3,000 m'."
+    }
+   ]
+  },
+  "9e22104f95": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mitre Peak is named for its likeness to a bishop's tall pointed hat (a mitre)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mitre_Peak_(New_Zealand)",
+     "note": "Wikipedia: named 'by Captain John Lort Stokes of HMS Acheron', who 'found its shape reminiscent of the mitre headwear of Christian bishops'."
+    },
+    {
+     "claim": "It rises about 1,690 m almost straight out of the water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milford_Sound",
+     "note": "Wikipedia (Milford Sound): 'rises 1,692 m above the sound'; Mitre Peak page body: 1,690 m 'with almost sheer drops to the water' (infobox 1,683 m); Grokipedia: 1,692 m, 'near-vertically from the waters'. 'About 1,690 m' covers all three."
+    },
+    {
+     "claim": "Key: Milford Sound, a fjord in Fiordland National Park, with waterfalls off its cliffs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milford_Sound",
+     "note": "Wikipedia: a fiord 'within Fiordland National Park', officially Milford Sound / Piopiotahi; Grokipedia: 'a fiord in southwestern New Zealand's South Island'."
+    },
+    {
+     "claim": "Often called New Zealand's most famous tourist sight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milford_Sound",
+     "note": "Wikipedia: 'acclaimed as New Zealand's most famous tourist destination'. Grokipedia: 'a global natural icon'."
+    },
+    {
+     "claim": "Context: runs about 15 km in from the Tasman Sea; Lady Bowen Falls and Stirling Falls flow all year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milford_Sound",
+     "note": "Wikipedia: '15 kilometres inland from the Tasman Sea at Dale Point'; 'two permanent waterfalls, Lady Bowen Falls and Stirling Falls' (permanent = flowing all year, against the temporary falls after rain). Grokipedia gives about 16 km."
+    },
+    {
+     "claim": "Wrong choices / context: Doubtful Sound and Dusky Sound are longer, harder-to-reach fjords of Fiordland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Doubtful_Sound_/_Patea",
+     "note": "Doubtful Sound: 40 km, a fiord 'deep within the Fiordland National Park', reached only by boat cruises; Milford is 'the smaller but more famous and accessible'. Dusky Sound (https://en.wikipedia.org/wiki/Dusky_Sound): 40 km, a fiord in Fiordland National Park, 'by sea or air only'. Neither has Mitre Peak."
+    },
+    {
+     "claim": "Wrong choice / context: Queen Charlotte Sound, at the top of the South Island, is a drowned river valley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Queen_Charlotte_Sound_/_T%C5%8Dtaranui",
+     "note": "Wikipedia: 'a drowned river valley (or ria)', one of the Marlborough Sounds; Grokipedia (Marlborough_Sounds): the Sounds lie 'at the northeastern tip of New Zealand's South Island'."
+    }
+   ]
+  },
+  "327c523c8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Rotorua, a New Zealand city beside a lake among hot pools, steam vents and boiling mud, with a rotten-egg smell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rotorua",
+     "note": "Wikipedia: 'a city in the Bay of Plenty Region of New Zealand's North Island', 'on the southern shores of Lake Rotorua'; 'hydrogen sulphide emissions, which gives the city a smell similar to rotten eggs'. (Wikipedia's List of cities notes Rotorua's council is no longer a legal 'city', but the Rotorua page and Grokipedia both call it a city: fine at this level.)"
+    },
+    {
+     "claim": "Pohutu is in the Whakarewarewa valley and is the largest geyser in the Southern Hemisphere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/P%C5%8Dhutu_Geyser",
+     "note": "Wikipedia: 'a geyser in the Whakarewarewa Thermal Valley, Rotorua'; 'the largest in the southern hemisphere and among the most active'. Grokipedia: 'the Southern Hemisphere's largest active geyser'."
+    },
+    {
+     "claim": "It blasts water up to 30 m high as many as twenty times a day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/P%C5%8Dhutu_Geyser",
+     "note": "Wikipedia: 'up to twenty times per day at heights of up to 30 m' (infobox: 'roughly hourly'); Grokipedia: 'up to 20 times daily to heights of 30 meters'. 'Up to' and 'as many as' keep both as maxima."
+    },
+    {
+     "claim": "Context: about 1,500 hot springs, geysers, steam vents and mud pools; hydrogen sulphide; nickname Sulphur City",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rotorua",
+     "note": "Grokipedia: 'Approximately 1,500 surface features ... including hot springs, geysers, fumaroles, and mud pools', gases 'such as hydrogen sulfide, which imparts a characteristic rotten-egg odor'. Wikipedia: 'A common nickname for Rotorua is Sulphur City'."
+    },
+    {
+     "claim": "Wrong choice Queenstown: a South Island lakeside town famous for adventure sports, no geysers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Queenstown,_New_Zealand",
+     "note": "Grokipedia: 'a resort town', on Lake Wakatipu in Otago, South Island, 'the adventure capital of the world'; no geothermal features."
+    },
+    {
+     "claim": "Wrong choice Napier: known for Art Deco buildings, no geysers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Napier,_New_Zealand",
+     "note": "Grokipedia: 'one of the most complete collections of 1930s Art Deco architecture', rebuilt after the 1931 earthquake; no geysers or geothermal fields mentioned."
+    },
+    {
+     "claim": "Wrong choice Dunedin: a South Island city with no geyser field",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_cities_in_New_Zealand",
+     "note": "Dunedin is listed among South Island cities; Pohutu and Whakarewarewa are at Rotorua."
+    }
+   ]
+  },
+  "3d15408b05": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Funafuti is the capital of Tuvalu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tuvalu",
+     "note": "Wikipedia infobox: Funafuti, 'Capital and largest city'; Grokipedia: 'the densely populated capital atoll of Funafuti'."
+    },
+    {
+     "claim": "People play volleyball and other games on the airport's runway when no plane is due",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Funafuti_International_Airport",
+     "note": "Wikipedia: 'the runway is used as a common area for sporting and social activities when not in use', photo caption 'Girls playing volleyball on Funafuti airport'; Grokipedia (Tuvalu): matches 'commonly held on the Funafuti airstrip during late afternoons'. Flights: five a week from Fiji."
+    },
+    {
+     "claim": "The country's nine islands are low banks of coral and sand, most of them atolls ringing lagoons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tuvalu",
+     "note": "Wikipedia: 'three reef islands and six atolls'; Grokipedia: nine islands, five atolls and four reef islands. 'Most of them atolls' holds on either count."
+    },
+    {
+     "claim": "Its land rarely rises more than about 5 m above the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tuvalu",
+     "note": "Grokipedia: 'Elevations across the archipelago rarely exceed 5 meters above sea level'. Wikipedia gives 4.6 m in one section and a 7.2 m high point on Nanumaga in another; 'rarely' covers the one higher spot. No alarm in the wording."
+    },
+    {
+     "claim": "Context: Tuvalu lies about midway between Hawaii and Australia; land about 26 square km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tuvalu",
+     "note": "Wikipedia: 'about midway between Hawaii and Australia'; 'about 26 square kilometres' (infobox 26.26; text also 25.14). Grokipedia: 26 square km."
+    },
+    {
+     "claim": "Wrong choices / context: Samoa, Fiji and Vanuatu are high volcanic islands, each with mountains over 1,000 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samoa",
+     "note": "Samoa: 'all of the islands have volcanic origins', Mount Silisili 1,858 m. Fiji (https://grokipedia.com/page/Fiji): main islands 'rising from volcanic foundations', Mount Tomanivi 1,324 m. Vanuatu (https://grokipedia.com/page/Vanuatu): 'over 80 volcanic islands', Mount Tabwemasana 1,879 m. Fiji also has some low coral islands, but the context speaks of its high main islands: true at this level. None has Funafuti or nine low islands."
+    }
+   ]
+  },
+  "430cb9433b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Voyagers in double-hulled canoes from tropical islands far to the north-east reached New Zealand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/M%C4%81ori_people",
+     "note": "Grokipedia: 'arrived by voyaging canoes from East Polynesia' in 'large double-hulled canoes', routes 'from the Society Islands southward'. Worked from coordinates: Tahiti (about 17.6 S, 149.4 W) and Rarotonga (21.2 S, 159.8 W) lie inside the tropics and north-east of Auckland (36.8 S, 174.8 E)."
+    },
+    {
+     "claim": "About 700 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Zealand",
+     "note": "Wikipedia: settled 'between about 1280 and 1350'; Grokipedia: 'between approximately AD 1250 and 1300'. Both are about 700 years before 2026."
+    },
+    {
+     "claim": "The last large land on Earth, apart from Antarctica, to be settled by people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Zealand",
+     "note": "Wikipedia: 'the last large habitable land to be settled by humans'; Grokipedia: 'No evidence supports prior human habitation'. Note: the stem drops 'habitable'; Arctic Svalbard was settled only in the 1900s, but it is not habitable land in the sense the sources mean, and the standard claim stands."
+    },
+    {
+     "claim": "Their descendants call the country Aotearoa, often translated as 'land of the long white cloud'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Zealand",
+     "note": "Wikipedia: Aotearoa is 'the current Maori name for New Zealand', 'often translated as land of the long white cloud' (originally the North Island only; the stem rightly says the people call the country so today). The quoted words are a translation, not a person's quote."
+    },
+    {
+     "claim": "Key: the Maori; wrong choices the Aboriginal Australians, the Samoans, the Hawaiians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/M%C4%81ori_people",
+     "note": "Grokipedia: Maori are 'the indigenous Polynesian people of New Zealand (Aotearoa)'. Aboriginal Australians are Australia's first peoples; Samoans and Hawaiians are Polynesian cousins whose homelands are Samoa and Hawaii, not New Zealand."
+    },
+    {
+     "claim": "Context: about one New Zealander in six is Maori; te reo Maori an official language; the All Blacks perform a haka, a dance of challenge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/M%C4%81ori_people",
+     "note": "Grokipedia: ethnic Maori 17.1% of the population (mid-2024 estimate); Wikipedia: 17.8% (2023 census): about one in six. 'The Maori Language Act of 1987 declared te reo Maori an official language'; the All Blacks perform the haka, 'a postural dance used in warfare, ceremonies, and challenges'. The share moves slowly; 'about one in six' survives the next census."
+    }
+   ]
+  },
+  "d54cb177a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Papua New Guinea, north of Australia, has about 840 languages, more than any other country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+     "note": "Wikipedia: 'There are 840 known spoken languages, making it the most linguistically diverse country in the world' (infobox 839, Ethnologue); Grokipedia: '840 living indigenous languages', 'the most linguistically diverse nation', 'approximately 150 kilometers north of Australia'. 'About 840' survives small Ethnologue revisions."
+    },
+    {
+     "claim": "Most of its people live in the countryside",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+     "note": "Wikipedia: 'mostly rural, with only 14% living in urban centres in 2023'; Grokipedia: 86% rural."
+    },
+    {
+     "claim": "As late as the 1950s, planes surveying its highlands were still finding inhabited valleys",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+     "note": "Wikipedia: 'Aerial surveys in the 1950s found further inhabited valleys in the highlands.'"
+    },
+    {
+     "claim": "Context: in Melanesia; mountainous ground helps explain the many peoples and languages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+     "note": "Wikipedia: 'offshore islands in Melanesia'; 'The rural and diverse population is a result of highly mountainous geography'."
+    },
+    {
+     "claim": "Wrong choice Indonesia: more than 700 languages, second",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Indonesia",
+     "note": "Wikipedia: 'over 700 living languages', 'the second most linguistically diverse nation globally, following Papua New Guinea'."
+    },
+    {
+     "claim": "Wrong choices the Philippines and the Solomon Islands have far fewer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_the_Philippines",
+     "note": "Philippines: 'Some 130 to 195 languages' (Ethnologue 182). Solomon Islands (https://en.wikipedia.org/wiki/Languages_of_Solomon_Islands): 'Over 70 languages', 72 in its table."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch's allowance ran out at the start; every fact was read directly with WebFetch (Grokipedia first, Wikipedia second; the American Heritage Dictionary for Australasia). The CIA World Factbook was not used. Te Ara refused the fetch (403); nothing rests on it. Two items to fix: the Polynesia context's 'never Hawaii or Easter Island' for Australasia (AHD's second sense is 'Broadly, all of Oceania'), and the Southern Alps context's 'more than twenty peaks above 3,000 m' (Wikipedia 17, Grokipedia 24, the height list 26 summits). Numbers that move: Papua New Guinea's about 840 languages (Ethnologue now 839-840), the Maori share (17.1-17.8%, about one in six), Tuvalu's land (25-26 square km): all worded to survive small changes."
+}
