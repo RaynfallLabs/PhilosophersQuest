@@ -557,3 +557,6 @@ stays the place. T4 stays about 72% US ("keep it").
   Zarafshan, the Khunjerab Pass, the Khyber Pass, Turpan, Kashgar, Khiva,
   the Fergana Valley. Grokipedia's Khyber Pass page also carried
   instructions to the reader (not followed).
+- Grokipedia's Drakensberg page also carried instructions to the reader
+  (not followed). Five Grokipedia pages so far: Colorado River (Texas),
+  Niger River, Inner Niger Delta, Khyber Pass, Drakensberg.
