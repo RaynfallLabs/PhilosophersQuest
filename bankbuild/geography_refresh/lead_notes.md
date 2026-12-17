@@ -595,3 +595,9 @@ stays the place. T4 stays about 72% US ("keep it").
   as English names in US government use (Khiva's State Department form not
   reached: listed for Brandon). Roof of the world re-keyed the Sherpa
   question to the Khumbu; climate regions keys Kuching (Bogor's region).
+- **T3 sacred-places-of-africa-and-asia keys:** the Western Wall, the Holy
+  Sepulchre, Mount Arafat, Prayagraj (the Kumbh Mela at the Ganges-Yamuna
+  meeting; the T3 pilot's context trimmed so it no longer names Prayagraj,
+  b902 re-carded), Amritsar, the Jokhang, Adam's Peak, Ise, Yangon
+  (Shwedagon), Indonesia (most Muslims). Jeddah stands alone (State
+  Department English); the GNS mirror's Jiddah is its standard form.
