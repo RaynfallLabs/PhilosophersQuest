@@ -1,0 +1,393 @@
+{
+ "unit": "the-british-isles-and-western-europe",
+ "questions": {
+  "14a82aa894": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Ben Nevis is the highest mountain in the British Isles, 1,345 m, near Fort William",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ben_Nevis",
+     "note": "Grokipedia: 'the highest mountain in the British Isles', 1,345 m (remeasured 2016), near the town of Fort William. Wikipedia agrees (Lochaber, Scottish Highlands)."
+    },
+    {
+     "claim": "Summit weather observatory kept from 1883 to 1904; its ruins still stand on the summit",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ben_Nevis",
+     "note": "Opened 17 October 1883, staffed until 1904 (closed October 1904 per Grokipedia); 'The ruins of the observatory can still be seen on the summit.'"
+    },
+    {
+     "claim": "Observers found fog almost 80 percent of the time from November to January",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ben_Nevis",
+     "note": "Wikipedia: 'fog was present on the summit for almost 80% of the time between November and January'. Grokipedia gives cloud about 80% of the time in winter."
+    },
+    {
+     "claim": "Context: about 150,000 people visit each year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ben_Nevis",
+     "note": "Wikipedia 'an estimated 150,000 visitors a year'; Grokipedia's intro 'approximately 150,000 hikers annually (as of 2025)' (its body also gives 125,000-130,000 climbers; 'about' covers it)."
+    },
+    {
+     "claim": "Wrong choice Snowdon (Yr Wyddfa): highest in Wales, 1,085 m, lower than Ben Nevis",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Snowdon",
+     "note": "1,085 m (OS 1,084.74 m per Wikipedia); highest in Wales and highest in the British Isles outside Scotland."
+    },
+    {
+     "claim": "Naming rule: 'Snowdon (Yr Wyddfa)', US government name first",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Snowdon",
+     "note": "The GEOnet Names Server (geonames.nga.mil, every path tried) refused the connection (ECONNRESET), and WebSearch's allowance was spent, so the US form could not be read. No formal renaming has happened: the Eryri National Park Authority chose 'Yr Wyddfa' for its own usage in November 2022 (kept in 2024), while statutory documents still carry both names. English-first 'Snowdon (Yr Wyddfa)' is the likely BGN form; the lead may want to confirm on GNS before ship. Not a fact error."
+    },
+    {
+     "claim": "Wrong choice Carrauntoohil: highest in Ireland, about 1,039 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carrauntoohil",
+     "note": "1,038.6 m (intro 1,039 m), MacGillycuddy's Reeks, County Kerry; 'the highest mountain in Ireland'."
+    },
+    {
+     "claim": "Wrong choice Scafell Pike: highest in England, 978 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scafell_Pike",
+     "note": "978 m, Lake District, Cumbria."
+    }
+   ]
+  },
+  "8c09e7586d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Giant's Causeway is in Northern Ireland (north coast of County Antrim)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant's_Causeway",
+     "note": "'a coastal promontory in County Antrim, Northern Ireland'; Wikipedia: north coast of Northern Ireland, about 5 km north-east of Bushmills."
+    },
+    {
+     "claim": "About 40,000 dark (basalt) columns, most six-sided, stepping from the cliff foot into the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+     "note": "'approximately 40,000 interlocking basalt columns', mostly hexagonal (four to eight sides occur); column tops 'form stepping stones that lead from the cliff foot and disappear under the sea'."
+    },
+    {
+     "claim": "Nearly a million visitors in 2019",
+     "result": "ok",
+     "source": "https://www.alva.org.uk/details.cfm?p=610",
+     "note": "ALVA's 2019 table: Giant's Causeway 998,014 visits. (Wikipedia's 'nearly one million visitors in 2019' cites a mis-titled ALVA page; the 2019 table itself confirms it.) A past-year figure, so it survives change."
+    },
+    {
+     "claim": "Wrong choices: the Republic of Ireland, Scotland, England",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giant's_Causeway",
+     "note": "The Causeway is in Northern Ireland (UK), not the Republic; Scotland and England are on Great Britain."
+    },
+    {
+     "claim": "Context: Northern Ireland is the UK's part of the island of Ireland; the rest is the separate country Ireland, often called the Republic of Ireland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom",
+     "note": "UK made of England, Scotland, Wales and Northern Ireland since 1922; Ireland is the state's official name, 'Republic of Ireland' its description."
+    },
+    {
+     "claim": "Context: columns like these wall Fingal's Cave on the Scottish island of Staffa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+     "note": "'identical basalt columns (a part of the same ancient lava flow) at Fingal's Cave' on Staffa; Grokipedia agrees."
+    }
+   ]
+  },
+  "c6a0fad0ac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Wales had about 400 castles, more than 100 still standing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Castles_in_Wales",
+     "note": "'Wales had about 400 castles, of which over 100 are still standing, either as ruins or as restored buildings.' Visit Wales (Welsh government tourism): 'There are over 400 of them'."
+    },
+    {
+     "claim": "Nickname 'the castle capital of the world'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Castles_in_Wales",
+     "note": "'Wales is sometimes called the \"castle capital of the world\"'. Visit Wales says 'castle capital of Europe'; the stem's 'a nickname' is fair since Wikipedia records the world form."
+    },
+    {
+     "claim": "Wales about the size of New Jersey (context: about 21,000 km2, a little less than New Jersey's 22,600)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Jersey",
+     "note": "Wales 20,782 km2 land, about 21,218 km2 total (Grokipedia 20,779); New Jersey 22,591 km2 total (19,047 km2 land). Total to total, Wales is a little smaller: as stated."
+    },
+    {
+     "claim": "Context: Scotland almost four times Wales's size, England more than six times; Wales on the west of Great Britain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom",
+     "note": "Scotland 78,803 / Wales 20,782 = 3.8; England 130,462 / 20,782 = 6.3. Grokipedia: Wales is 'the western portion of the island of Great Britain'."
+    },
+    {
+     "claim": "Wrong choices Scotland, England, Northern Ireland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom",
+     "note": "None is about New Jersey's size (Scotland and England far larger, Northern Ireland 14,333 km2, about two-thirds of it) and none carries the 'castle capital' nickname or the 400 / 100 counts."
+    }
+   ]
+  },
+  "c9beb5cd77": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Ha'penny Bridge is in Dublin, capital of the Republic of Ireland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ha%27penny_Bridge",
+     "note": "A pedestrian bridge over the Liffey in Dublin; Dublin is 'the capital and largest city of Ireland' (Wikipedia, Dublin)."
+    },
+    {
+     "claim": "A cast-iron arch carrying walkers over the Liffey since 1816",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ha'penny_Bridge",
+     "note": "Cast iron (cast at Coalbrookdale), arch bridge, opened 19 May 1816; officially the Liffey Bridge."
+    },
+    {
+     "claim": "'for about a century each of them paid a toll of half a penny to cross'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Ha%27penny_Bridge",
+     "note": "The toll was not half a penny for the whole century. Wikipedia: 'The toll was increased for a time to a penny-ha'penny (1+1/2 pence), but was eventually dropped in 1919'; Grokipedia puts the rise to 1 1/2d in the early 1900s and the end in March 1919. Walsh held the right to a ha'penny toll for 100 years, and a toll ran 1816-1919, but the last years cost three times as much. Fix: 'and until 1919 walkers paid a toll to cross it, at first half a penny' (or 'for most of a century each of them paid a toll of half a penny')."
+    },
+    {
+     "claim": "Context: Dublin on Dublin Bay at the Liffey's mouth; the river splits it into Northside and Southside",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dublin",
+     "note": "'Situated on Dublin Bay at the mouth of the River Liffey'; 'The River Liffey divides the city into two, between the Northside and the Southside.'"
+    },
+    {
+     "claim": "Wrong choice Belfast: on the River Lagan, capital of Northern Ireland (UK)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belfast",
+     "note": "'the capital and largest city of Northern Ireland', on the Lagan where it flows into Belfast Lough."
+    },
+    {
+     "claim": "Wrong choices Cork and Galway: cities of the Republic, neither its capital nor on the Liffey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cork_(city)",
+     "note": "Cork, 'the second-largest city in the Republic of Ireland', on the River Lee; Galway lies on the River Corrib (https://en.wikipedia.org/wiki/Galway)."
+    }
+   ]
+  },
+  "f0a74b3cf7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Thames, whose tide in central London rises and falls twice a day by up to 7 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tideway",
+     "note": "Tideway: 'Depending on the time of year, the river tide rises and falls twice a day by up to 7 m (24 ft)'; Grokipedia gives ranges 'up to 7 meters' on the tidal Thames."
+    },
+    {
+     "claim": "Mudlarks with permits search the shore at low water for Roman coins and Victorian clay pipes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mudlark",
+     "note": "Permit from the Port of London Authority for any searching (Wikipedia: 'a licence is required from the Port of London Authority'); Grokipedia lists 'Roman coins and intaglios' and 'Victorian clay pipes' among finds; searching is at low tide."
+    },
+    {
+     "claim": "Context: tidal up through London to Teddington Lock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/River_Thames",
+     "note": "Teddington Lock marks 'the upstream limit of tidal influence'; the Tideway is downstream of it."
+    },
+    {
+     "claim": "Wrong choice / context: the Severn is the UK's longest river with a bigger estuary tide, not in London",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/River_Severn",
+     "note": "'the longest river in the United Kingdom', 354 km; estuary range up to 14-15 m; runs Wales-Shrewsbury-Worcester-Gloucester to the Bristol Channel."
+    },
+    {
+     "claim": "Wrong choice / context: the Mersey has tides, not in London",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/River_Mersey",
+     "note": "Tidal below Howley Weir; springs up to about 10 m at Liverpool."
+    },
+    {
+     "claim": "Wrong choice / context: the Trent has tides, not in London",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/River_Trent",
+     "note": "Tidal below Cromwell Lock, with the Aegir bore; joins the Humber."
+    }
+   ]
+  },
+  "e7be4a838a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Seine flows through Paris; swimming in it banned in 1923",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seine",
+     "note": "Swimming 'banned since 1923' (Wikipedia; Grokipedia agrees)."
+    },
+    {
+     "claim": "Olympic swimmers raced in it in 2024",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seine",
+     "note": "Marathon swimming (men's and women's) and the triathlon's swim were held in the Seine."
+    },
+    {
+     "claim": "July 2025: public swimming again at three bathing spots, first time in about a century",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seine",
+     "note": "Grokipedia: three sites, Bras Marie, Bercy and Grenelle, opened 5 July 2025; Wikipedia: 'reopened for swimming after a ban lasting almost 100 years'."
+    },
+    {
+     "claim": "Context: about 777 km, from springs north-west of Dijon, through Paris (more than 30 bridges), to the English Channel at Le Havre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seine",
+     "note": "777 km; Source-Seine 30 km north-west of Dijon; 37 bridges in Paris (Grokipedia 'over 30'); English Channel at Le Havre."
+    },
+    {
+     "claim": "Wrong choice / context: the Loire, longest river wholly in France, past Orleans and Tours to the Atlantic",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loire",
+     "note": "'the longest river entirely within France', 1,006 km, to the Atlantic at Saint-Nazaire; does not pass Paris."
+    },
+    {
+     "claim": "Wrong choice / context: the Garonne past Toulouse and Bordeaux",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Garonne",
+     "note": "Passes Toulouse and Bordeaux to the Gironde and the Atlantic."
+    },
+    {
+     "claim": "Wrong choice / context: the Rhone south through Lyon to the Mediterranean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rh%C3%B4ne",
+     "note": "From the Rhone Glacier through Lake Geneva, south through Lyon to the Mediterranean."
+    }
+   ]
+  },
+  "8df56bb4ed": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Germany has more than 83 million people",
+     "result": "ok",
+     "source": "https://www.destatis.de/EN/Themes/Society-Environment/Population/Current-Population/_node.html",
+     "note": "Destatis shows 83.3 million now; Grokipedia about 83.5 million; UN 2025 84.1 million. Germany's count is drifting slightly down, so 'more than 83 million' holds today but would need 'about 83 million' if it dips below; worth the lead's eye at each release."
+    },
+    {
+     "claim": "More people than any other country wholly within Europe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_European_countries_by_population",
+     "note": "UN 2025: Russia 144.0 M and Turkiye 87.7 M (both transcontinental), then Germany 84.1 M, UK 69.6 M, France 66.7 M (with overseas regions), Italy 59.1 M. 'Excluding Turkey, Germany is the second-most populous country on the continent.'"
+    },
+    {
+     "claim": "Land runs from the North Sea and Baltic coasts to the Alps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Germany",
+     "note": "Northern coast on the North Sea and the Baltic; the Bavarian Alps in the south."
+    },
+    {
+     "claim": "Wrong choices France, the United Kingdom, Poland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_European_countries_by_population",
+     "note": "UK 69.6 M, France 66.7 M (official 69.1 M with all overseas parts, and not wholly in Europe), Poland about 38 M: all fewer than Germany."
+    },
+    {
+     "claim": "Context: Berlin capital and biggest city, about 3.7 million",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin",
+     "note": "'capital and largest city of Germany'; 3,700,577 residents on 31 December 2025."
+    },
+    {
+     "claim": "Context: Russia and Turkiye (Turkey) have more people but stretch into Asia; UK about 70 million comes next among countries wholly in Europe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_European_countries_by_population",
+     "note": "Both transcontinental; UK 69.6 M (UN 2025) rounds to about 70 M and sits above France even on France's full official figure. Turkiye (Turkey) follows the lead's naming rule."
+    }
+   ]
+  },
+  "794b28ede0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Rhine passes the Lorelei",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lorelei",
+     "note": "'132-metre-high (433 ft), steep slate rock on the right bank of the River Rhine'; Grokipedia's Rhine page places the Loreley where the Middle Rhine narrows."
+    },
+    {
+     "claim": "Famous poem: a maiden on top combing her golden hair; boatmen gazing up are wrecked",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lorelei",
+     "note": "Heine's 'Die Lorelei' (1824): she, 'combing her golden hair, unwittingly distracted shipmen with her beauty and song, causing them to crash on the rocks.' (Heine's verses name a single boatman in his boat; the plural follows Wikipedia's summary and is fair for the legend.)"
+    },
+    {
+     "claim": "About 40 hilltop castles, many now in ruins, line the gorge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Upper_Middle_Rhine_Valley",
+     "note": "'roughly 40 hilltop castles were built'; the Thirty Years' War 'left many of the castles in ruins'; Grokipedia 'over 40 castles' in the Middle Rhine gorge. UNESCO site since 2002."
+    },
+    {
+     "claim": "Context: rises in the Swiss Alps, about 1,230 km through Germany and the Netherlands to the North Sea; Europe's busiest inland waterway",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rhine",
+     "note": "About 1,230 km (1,233); conventional source Lake Toma in the Swiss Alps; six countries in all (also Liechtenstein, Austria, France along its course: 'through Germany and the Netherlands' is a true simplification); delta in the Netherlands; 'Europe's busiest inland waterway'."
+    },
+    {
+     "claim": "Wrong choice / context: the Moselle joins the Rhine at Koblenz",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moselle_(river)",
+     "note": "Discharges into the Rhine at the Deutsches Eck, Koblenz; France, Luxembourg, Germany; no Lorelei."
+    },
+    {
+     "claim": "Wrong choice / context: the Elbe past Dresden and Hamburg to the North Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elbe",
+     "note": "From the Krkonose Mountains (Czech Republic) past Dresden and Hamburg to the North Sea near Cuxhaven."
+    },
+    {
+     "claim": "Wrong choice / context: the Danube flows to the Black Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Danube",
+     "note": "From the Black Forest (Donaueschingen) to the Black Sea through its delta."
+    }
+   ]
+  },
+  "0cf3cec90e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Matterhorn, 4,478 m, a near-perfect pyramid with four faces turned almost to the four compass points",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matterhorn",
+     "note": "'4,478 metres'; 'a large, near-symmetric pyramidal peak'; 'four faces, each roughly oriented toward one of the four cardinal points'. Grokipedia: 'near-perfect pyramid', faces 'align closely with the cardinal directions'."
+    },
+    {
+     "claim": "Rises above Zermatt; summit on the Swiss-Italian border",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Matterhorn",
+     "note": "Overlooks Zermatt to the north-east; on the 'main watershed and border between Switzerland and Italy' (Wikipedia); Swiss summit 4,478 m, Italian summit 4,477 m."
+    },
+    {
+     "claim": "Zermatt bans cars with fuel-burning engines; most visitors arrive by rack railway from Tasch",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zermatt",
+     "note": "'the entire town is a combustion-engine-car-free zone'; 'Most visitors reach Zermatt by the rack-assisted railway' from Tasch (the Zermatt shuttle); 'Almost all vehicles in Zermatt are battery driven'."
+    },
+    {
+     "claim": "Context: Monte Cervino in Italian; one of the most photographed mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Matterhorn",
+     "note": "Grokipedia 'Monte Cervino in Italian' (Wikipedia gives 'Cervino'; both are used); 'one of the most iconic and frequently photographed peaks worldwide'."
+    },
+    {
+     "claim": "Wrong choice / context: Mont Blanc, the Alps' highest, on the border of France and Italy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mont_Blanc",
+     "note": "4,807 m (2026 survey 4,807.47 m), 'the highest mountain in the Alps and Western Europe', on the France-Italy border. The massif straddles the border; only the summit's exact line is disputed (France holds the summit plateau French, Italy that the watershed splits it). The context says the mountain stands on the border, which is true; it must not say the summit is wholly in either country."
+    },
+    {
+     "claim": "Wrong choices / context: the Eiger and the Jungfrau rise wholly in Switzerland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eiger",
+     "note": "Eiger 3,967 m in the canton of Bern; Jungfrau 4,158 m on the Bern-Valais cantonal line (https://grokipedia.com/page/Jungfrau); both inside Switzerland, far from any national border."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error, 1 uncertain (Ben Nevis: every fact checks; only the US form of Snowdon (Yr Wyddfa) is unverified). The error is a small wording fix in the Ha'penny Bridge stem (the toll was raised to a penny ha'penny in the early 1900s, so not half a penny for the whole century). Snowdon (Yr Wyddfa) naming: the GEOnet Names Server (geonames.nga.mil, every path tried) refused the connection and WebSearch's allowance was spent, so the US government form is unchecked; no formal renaming has happened (the Eryri National Park Authority uses Yr Wyddfa by its own 2022 choice, statutory documents carry both), so English-first 'Snowdon (Yr Wyddfa)' is the likely US form, and the question is marked uncertain only for that. Numbers that may move: Germany 'more than 83 million' (Destatis 83.3 M, drifting down); the UK 'about 70 million' (69.6 M). Giant's Causeway's 2019 figure is ALVA's 998,014 (past year, fixed). Mont Blanc context: the summit's border line is disputed between France and Italy; the context's 'stands on the border' is true and should stay that way. Sources: WebSearch ran out during the check; everything was read with WebFetch on Grokipedia, Wikipedia, ALVA, Visit Wales, Destatis."
+}

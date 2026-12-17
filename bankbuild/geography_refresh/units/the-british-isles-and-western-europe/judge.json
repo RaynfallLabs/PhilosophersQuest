@@ -1,0 +1,128 @@
+{
+ "unit": "the-british-isles-and-western-europe",
+ "questions": {
+  "14a82aa894": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "For the lead: the factcheck could not read the US government form of Snowdon (Yr Wyddfa) on GNS; English-first is the likely form.",
+     "fix": "Confirm on the GEOnet Names Server before ship."
+    }
+   ]
+  },
+  "8c09e7586d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Theology T1 keys 'the Giant's Causeway' from 'some 40,000 basalt columns, mostly hexagonal' that 'march out of the cliff into the sea'. This stem names the Causeway beside that very description ('about 40,000 dark stone columns, most of them six-sided, step down from the foot of the cliffs into the sea'), handing over theology's key.",
+     "fix": "Name the Causeway without its columns' count and shape, in stem and context: 'At the Giant's Causeway, dark stone steps lead from the foot of the cliffs down into the sea, and nearly a million visitors came to walk on them in 2019 ...'; or key Northern Ireland by another wonder of its coast (e.g. the Carrick-a-Rede rope bridge, check)."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'In which part of the British Isles' calls the Republic of Ireland a part of the British Isles, a term the Irish government avoids; the unit's name uses it, but a stem need not.",
+     "fix": "'Where does the Causeway stand?' (the four choices already show what is asked)."
+    }
+   ]
+  },
+  "c6a0fad0ac": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'a land about the size of New Jersey' and 'so small a land' rule out England and Scotland, the two big parts, for any kid who knows the map, leaving Wales against Northern Ireland; the castles and the nickname, the real hooks, carry little.",
+     "fix": "Drop both size phrases: 'Builders raised about 400 castles in one part of the United Kingdom, and more than 100 still stand, earning it a nickname: the castle capital of the world. Which part ...?' (the size stays in the context)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T3's Beaumaris stem says the castle stands 'in Wales'; it gives a single castle, not the count or the nickname, so only a mild pull.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "c9beb5cd77": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'for about a century each of them paid a toll of half a penny to cross' is wrong for the last years: the toll was raised to a penny ha'penny in the early 1900s and ended in 1919 (Wikipedia; Grokipedia; factcheck: error).",
+     "fix": "'... has carried walkers over the River Liffey since 1816, and until 1919 each of them paid a toll to cross, at first half a penny.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T1's final London context ends 'Dublin of Ireland', so the stem's only identifying clue, 'the capital of the Republic of Ireland', is a fact T1 already gave; the bridge and the toll are the new hooks, so it stands.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "f0a74b3cf7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The identifying clue, 'the river in central London', is taught by T1's cards (London spreads along both banks of the Thames; the Royal Observatory above the Thames) and named in passing by history and science stems; no bank keys it, and the tide and the mudlarks are new, so it stands.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "e7be4a838a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Swimming in the river that flows through Paris was banned in 1923' reads as a ban on the whole river; the 1923 order covered Paris.",
+     "fix": "'Swimming in the river within Paris was banned in 1923.'"
+    }
+   ]
+  },
+  "8df56bb4ed": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Dead choice: 'from the coasts of the North Sea and the Baltic Sea in the north to the Alps in the south' cannot fit the United Kingdom, an island with no Alps, so a kid drops it at once; France and Poland at least touch one of the named seas or ranges.",
+     "fix": "Swap 'the United Kingdom' for a mainland lure that reaches the Alps, such as Italy (about 59 million), and keep the UK as the population runner-up in the context."
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The hook is a population number and a span; the Wonder Pattern prefers a named thing.",
+     "fix": "Optional: add one named wonder that does not give the country away by itself, e.g. the Black Forest or Neuschwanstein (check; the Danube's source in the Black Forest is T1's context)."
+    }
+   ]
+  },
+  "794b28ede0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0cf3cec90e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Shared-word tell: 'Zermatt' in the stem and 'the Matterhorn' share 'Matt' (both from the German Matte, a meadow), and no wrong choice carries it; a kid matches the words without knowing the mountain.",
+     "fix": "Drop the town's name from the stem: '... rises 4,478 m above a Swiss resort town where cars with fuel-burning engines are banned.' (Zermatt stays in the context.)"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Its summit lies on the border of Switzerland and Italy' rules out Mont Blanc, which T1 great-mountains keys on the border of France and Italy.",
+     "fix": "Drop the border sentence (the context keeps it), or swap Mont Blanc for another famous peak of the Swiss-Italian Alps that is not a pyramid, such as Monte Rosa (check)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 4 ok, 5 revise, 0 drop; 2 high, 4 medium. No fact here is keyed by canada or climates-of-latin-america, and no stem here hands over either unit's keys (Ben Nevis's fog and the Thames's tide sit beside Lima's garúa and Fundy's tides as different facts). Cross-bank: the Causeway stem hands over theology T1's key (fix above). Coverage: the strand mix is places 3 (Northern Ireland, Dublin, Germany), land 5 (Ben Nevis, Thames, Seine, Rhine, Matterhorn), people 1 (Wales), against the plan's 4 / 4 / 1. Three of nine questions are rivers, two of them 'which river runs through this capital'. The Low Countries (the Netherlands, Belgium, Luxembourg), Austria and Vienna, and the Aletsch Glacier have no question; the lead may replace the Seine or the Thames with one of them (the Netherlands below sea level is T1 living-with-the-land's key, so not that). The Rhine's Lorelei is told as a poem, not as truth: right."
+}

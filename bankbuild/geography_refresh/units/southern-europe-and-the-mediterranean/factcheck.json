@@ -1,0 +1,171 @@
+{
+ "unit": "southern-europe-and-the-mediterranean",
+ "questions": {
+  "bfc0eeb561": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Vatican City is the smallest country in the world",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vatican_City",
+     "note": "Grokipedia: 'the world's smallest independent country by land area', also the smallest by population. Wikipedia: 'both the smallest country by area and the least populous'."
+    },
+    {
+     "claim": "Less than half a square kilometre",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vatican_City",
+     "note": "Grokipedia 44 hectares (0.44 km2); Wikipedia 0.49 km2 (44 ha). Both under 0.5 km2."
+    },
+    {
+     "claim": "Fewer than a thousand people live in it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vatican_City",
+     "note": "About 882 residents (Grokipedia; Wikipedia the same)."
+    },
+    {
+     "claim": "Rome surrounds it on every side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vatican_City",
+     "note": "'enclaved entirely within the city of Rome'."
+    },
+    {
+     "claim": "Swiss Guard keeps watch; striped uniforms of blue, red and yellow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pontifical_Swiss_Guard",
+     "note": "Wikipedia: protects 'the Pope and the Apostolic Palace' within Vatican City; dress uniform 'a tunic striped in red, dark blue, and yellow' (full dress listed as blue, red, orange and yellow). The three colours named are true; orange is a minor fourth."
+    },
+    {
+     "claim": "Context: the Swiss Guard has protected the Pope since 1506; Vatican City is the Pope's home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pontifical_Swiss_Guard",
+     "note": "'Established in 1506 under Pope Julius II' (founded 22 January 1506, Grokipedia); maintained 'to protect the Pope'."
+    },
+    {
+     "claim": "Context and wrong choice Monaco: the second-smallest country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monaco",
+     "note": "'the second smallest sovereign state in the world, after Vatican City' (about 2 km2, about 38,000 people): not the key."
+    },
+    {
+     "claim": "Context and wrong choice San Marino: also ringed by Italy, more than a hundred times larger than Vatican City",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/San_Marino",
+     "note": "61 km2, 'entirely enclaved within the borders of Italy'; 61 / 0.44 = about 139, 61 / 0.49 = about 124: more than a hundred times larger. About 34,000 people, and not inside Rome."
+    },
+    {
+     "claim": "Context and wrong choice Liechtenstein: lies between Switzerland and Austria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+     "note": "'located between Austria to the east and north-east and Switzerland to the north-west, west and south'; just over 160 km2."
+    }
+   ]
+  },
+  "c8d1897359": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Andorra is headed by two co-princes, the President of France and the Bishop of Urgell (a Spanish bishop)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Andorra",
+     "note": "Wikipedia: 'headed by two co-princes: the Bishop of Urgell in Catalonia, Spain, and the president of France'. Grokipedia the same. 'Joint heads of state' is fair: the two together head the co-principality."
+    },
+    {
+     "claim": "High in the Pyrenees, between France and Spain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andorra",
+     "note": "'a small landlocked sovereign state in the Pyrenees mountains', France to the north, Spain to the south (Wikipedia: 'in the eastern Pyrenees')."
+    },
+    {
+     "claim": "Its capital stands at 1,023 m and is the highest capital city in Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andorra_la_Vella",
+     "note": "Grokipedia: 'at an elevation of 1,023 metres', 'Europe's highest capital city'; Wikipedia's Andorra page: 'the highest capital city in Europe, at an elevation of 1,023 metres'."
+    },
+    {
+     "claim": "Skiers crowd its slopes each winter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andorra",
+     "note": "'Ski tourism peaks in winter'; about 8 million visitors a year (Wikipedia)."
+    },
+    {
+     "claim": "Context: the Bishop of Urgell is in Catalonia; Catalan is the only official language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Andorra",
+     "note": "'The sole official language is Catalan' (Grokipedia: 'the sole official language enshrined in the 1993 Constitution')."
+    },
+    {
+     "claim": "Wrong choices Monaco and Liechtenstein: each has a prince as head of state (not co-princes), neither in the Pyrenees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+     "note": "Monaco's head of state is Prince Albert II (Wikipedia Monaco), on the Riviera; Liechtenstein is 'headed by the prince of Liechtenstein' (Hans-Adam II), between Austria and Switzerland."
+    },
+    {
+     "claim": "Wrong choice San Marino: a republic ringed by Italy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/San_Marino",
+     "note": "A 'parliamentary republic', 'entirely enclaved within the borders of Italy', headed by two Captains Regent (not co-princes)."
+    }
+   ]
+  },
+  "42426f7933": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Monaco, on the French Riviera, with tall towers on a steep coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monaco",
+     "note": "'Positioned on the French Riviera (Cote d'Azur)'; terrain 'hilly, rugged, and rocky, with steep gradients'; 'high-rise developments' (Wikipedia: 'the high-rise buildings of La Rousse/Saint Roman')."
+    },
+    {
+     "claim": "Each year Formula One cars race through its streets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monaco",
+     "note": "'hosts the annual Formula One Monaco Grand Prix' on 'a 3.337-kilometer street circuit in Monte Carlo' (Wikipedia: 'one of the original Grands Prix of Formula One'). The 2020 race was cancelled (pandemic), but 'each year' is the normal pattern."
+    },
+    {
+     "claim": "About 38,000 people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monaco",
+     "note": "Grokipedia 38,341 (2025 estimate) and 38,423 (31 Dec 2024); Wikipedia intro 38,423, infobox 2025 census 38,857. 'About 38,000' holds; if the census figure of 38,857 becomes the standard figure, 'about 39,000' would be closer. Slowly rising number: the question survives."
+    },
+    {
+     "claim": "About 2 square kilometres",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monaco",
+     "note": "2.08 km2 (Wikipedia, after Mareterra); 2.02 km2 / '2 square kilometers' (Grokipedia)."
+    },
+    {
+     "claim": "More people for its size than in any other country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+     "note": "Wikipedia's Monaco page: 'the most densely populated country in the world'. The density list ranks Monaco (19,428 per km2) first of all sovereign states, behind only Macau, a dependency of China (not a country); Singapore next at 8,290. Grokipedia says 'among the world's most densely populated nations'. A record unlikely to change."
+    },
+    {
+     "claim": "Context: about 19,000 people per square kilometre",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monaco",
+     "note": "Grokipedia 'over 19,000 inhabitants per square kilometer'; Wikipedia list 19,428; Wikipedia infobox 18,446 (with the enlarged 2.08 km2). 'About 19,000' fits the range at a 6th-grade rounding."
+    },
+    {
+     "claim": "Context: it has made new land by filling in parts of the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monaco",
+     "note": "Fontvieille, 'claimed from the sea in the 1970s' (Wikipedia); Mareterra, 'reclaiming six hectares from the Mediterranean Sea' (Grokipedia)."
+    },
+    {
+     "claim": "Wrong choice and context Malta: crowded, but about a tenth as many people for its size",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Malta",
+     "note": "Malta 316 km2, 574,250 people (end of 2024), about 1,700 to 1,817 per km2 (Wikipedia list 1,686). Against Monaco's 18,400 to 19,400: roughly 9 to 10 percent, 'about a tenth'. Malta is an island south of Sicily, not on the Riviera."
+    },
+    {
+     "claim": "Wrong choice San Marino and Vatican City",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/San_Marino",
+     "note": "San Marino is inland (61 km2, about 34,000 people, far less crowded); Vatican City is inland in Rome with about 882 people (Grokipedia Vatican City). Neither has a Riviera coast or a Grand Prix."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

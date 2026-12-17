@@ -1,0 +1,183 @@
+{
+ "unit": "climates-of-latin-america",
+ "questions": {
+  "cda5534bea": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'divers at La Quebrada leap into the sea from cliffs as high as 35 m' states a maximum that two of three sources exceed (Grokipedia 35 m; Wikipedia's Acapulco page 40 m; its La Quebrada page 30 or 41 m), so the upper bound is wrong by most sources.",
+     "fix": "'... where divers at La Quebrada leap into the sea from cliffs about 35 to 40 m high', or drop the number: '... leap into the sea from high cliffs'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Spanish zone names translate themselves (caliente = hot, templada = mild, fria = cold, helada = frozen), and the stem shows Acapulco on the shore far below Mexico City, so a kid who reads a little Spanish needs no zone knowledge here. It is the easiest of the three zone questions; the cliff divers are decoration rather than part of the climate wonder.",
+     "fix": "Let the height carry it: add Acapulco's height (near sea level) beside Mexico City's 2,240 m and keep the divers as the place's hook; or accept as the scheme's entry question."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context 'averages about 27 °C': sources give 27.5 (Grokipedia) and 27.8 (Wikipedia).",
+     "fix": "'averages about 28 °C over the year'."
+    }
+   ]
+  },
+  "d10ce47531": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Context: 'Veracruz is Mexico's leading grower of coffee' is wrong; Chiapas grows the most (Grokipedia: Chiapas about 37-41 percent, Veracruz about 24; Wikipedia's Chiapas page about 60). Only Wikipedia's Veracruz page claims the lead.",
+     "fix": "'Veracruz is one of Mexico's great coffee states, its coffee grown mostly in its mountains, and it leads the country in sugar cane, a crop of the hot tierra caliente below; the cooler tierra fria lies higher, on the plateau.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Restatement: 'partway between the coast and the high plateau' is the definition of the tierra templada (the middle slopes), and the answer just names it; with templada read as 'temperate', a kid who knows no zone heights can pick it.",
+     "fix": "Cut the clause and let the height and the coffee carry the question: 'The city stands about 1,400 m up on the slopes of the Sierra Madre Oriental, and coffee grows on the hills around it.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Naming the Sierra Madre Oriental on Veracruz's (eastern) slopes tells a student that range lies in the east, which eliminates one wrong choice of the Mexico unit's final Sierra Madre Occidental question (Copper Canyon in the north-west).",
+     "fix": "Optional: 'on the mountain slopes inland from the Gulf coast' in place of the range's name."
+    }
+   ]
+  },
+  "3cc158b66e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'Bogotá, Colombia's capital' hands over a same-tier key: T2 south-americas-countries-and-cities (final) keys Bogotá as 'the capital of Colombia, high on an Andean plateau' (the Gold Museum question). A player who meets this stem first has that answer.",
+     "fix": "'Bogotá lies only about 500 km north of the equator, yet it spreads across a high plateau of the Andes about 2,640 m up, where ...' (no word that it is the capital)."
+    }
+   ]
+  },
+  "a2c864aed8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Sumapaz ... inside the capital's own district' is only partly true: the Sumapaz Páramo spans Cundinamarca, Meta and Huila as well as Bogotá's Sumapaz locality (Spanish Wikipedia; the páramo, about 178,000 ha, is far larger than the 78,000-ha locality).",
+     "fix": "'Its largest stretch, Sumapaz, lies south of Bogotá, and part of it lies inside the city's own district.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'Colombia's Andes ... south of Bogotá, inside the capital's own district' tells the player that Bogotá is Colombia's capital, the same-tier key of south-americas-countries-and-cities (final).",
+     "fix": "Say 'the city's own district' (as in the fix above), never 'the capital's'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Dead choice: 'the steppe' is ruled out by 'Colombia's Andes' and 'foggy' for anyone who did T1 the-worlds-natural-regions, which keys the steppe as the dry grassland of Kazakhstan and Eurasia. Only three choices are live. (The tierra helada cannot replace it: its land includes the páramos.)",
+     "fix": "Swap 'the steppe' for 'the Altiplano' (the high plateau of Bolivia and Peru, another high treeless Andean land; the-andes uses it as a wrong choice too), and in the context say the Altiplano is the high plateau of Peru and Bolivia."
+    }
+   ]
+  },
+  "10bc829ee6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Tortuguero, Corcovado and Manuel Antonio are lowland rainforests beside the sea' is not wholly true of Corcovado, which rises to 782 m and holds premontane and some low cloud forest (Grokipedia; Wikipedia: montane forest over half the park). Corcovado is also the name of Rio's Christ the Redeemer peak, which T2 great-cities-and-built-wonders will key: a needless clash.",
+     "fix": "Swap Corcovado for a wholly lowland seaside park such as Cahuita (check it), or write 'are mostly lowland rainforests beside the sea'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Name tell: 'Monteverde' reads as 'green mountain', the only mountain-named choice, in a stem about 'Costa Rica's Tilarán mountains' and forested ridges. A test-wise kid with a little Spanish picks it without knowing the cloud forest.",
+     "fix": "Give the 'Monte' root a twin among the wrong choices, e.g. swap one lowland park for Montezuma, the beach village on the Nicoya Peninsula (check), so the root no longer points at one choice."
+    }
+   ]
+  },
+  "c63331330b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'The llanos ... spread east from the foot of the Andes across much of Venezuela and eastern Colombia' hands over a same-tier key: T2 south-americas-great-falls-and-plains (final) keys the llanos by exactly that placement ('a vast, flat, grassy plain that stretches east of the Andes through Venezuela and Colombia'; its card says the same).",
+     "fix": "Do not pair the name with that placement in stem or context: name the llanos with a hook of their own (the plain turning into a shallow sea each wet season, ranchers moving herds to high ground; check), or set the scene in a named llanos town (San Fernando de Apure, check) without the word llanos."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context 'The pampas of Argentina have hot summers ...' places the pampas in Argentina, which the lead's ruling bars this unit from doing (lead_notes: climates-of-latin-america does not place the pampas round Buenos Aires or in Argentina).",
+     "fix": "'The pampas, far to the south, have hot summers and cool winters with some frost.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of three wrong choices are dead: 'hot summers, then cool winters with some frost' and 'cold, strong winds and little rain all year round' cannot fit tropical plains in Venezuela and Colombia. Worse, 'great plains of grass and scattered trees' restates T1's definition of the savanna, whose context keys 'a rainy season and a long dry season', so the key is deducible from a T1 fact; only the floods are new.",
+     "fix": "Keep the wrong choices tropical, e.g. 'rain in nearly every month, with no dry season', 'almost no rain in any month of the year', 'two short rainy seasons, each followed by a dry spell' (check none fits the llanos), and make the floods carry the key: 'deep floods for half the year, then months of drought'."
+    }
+   ]
+  },
+  "7137090161": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'Lima, Peru's capital on the Pacific coast' hands over a same-tier key: T2 south-americas-countries-and-cities (final) keys Lima as 'Peru's capital' (Huaca Pucllana in Miraflores).",
+     "fix": "'Lima, on Peru's Pacific coast, is one of the largest desert cities on Earth ...' (Trujillo, a wrong choice there, is coastal too, so the coast hands nothing over)."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem asks for the name of a mist, but all three wrong choices are winds, and two carry direction words a kid can read (norte = north, sudestada = south-easter), so they are not the same kind of thing as the key.",
+     "fix": "Ask 'What do people in Lima call this weather?' so four named kinds of weather stand side by side, or swap the norte and the sudestada for named mists or drizzles of other places with no direction in their names (source each; not the camanchaca or llovizna, which Lima also uses)."
+    }
+   ]
+  },
+  "2c1b6cfc07": {
+   "verdict": "drop",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Root tell: the pampero is named for the pampas, and the stem describes them ('the flat grasslands of eastern Argentina'). Every player who did T1 (natural regions: 'the pampas in South America') or T2 falls-and-plains (the pampas round Buenos Aires) picks 'the pampero' by its root. No rewrite can set the wind anywhere but the pampas, so the root always points at the key.",
+     "fix": "Drop it and put another scope fact in its place, e.g. cold, windy Patagonia told by a named place (F24: the strong westerlies at Punta Arenas or Torres del Paine), keyed in place terms without keying Patagonia (the-andes') or why it is dry (T3's)."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Stem 'Buenos Aires, on the flat grasslands of eastern Argentina' and context 'sweeps across the pampas ... people in Buenos Aires' place the pampas round Buenos Aires and in Argentina, which the lead's ruling bars.",
+     "fix": "Gone with the drop; the replacement must not place the pampas round Buenos Aires or in Argentina."
+    },
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "A named regional wind is not 6th-grade climate content; G6.C1 is climate by latitude and height, and the scope asked for the pampas' seasons, not their winds.",
+     "fix": "As above."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Dead choice: 'the chinook' is the only non-Spanish name in a question asking what Argentines call the wind.",
+     "fix": "As above."
+    }
+   ]
+  },
+  "e4cabd85a7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Cross-unit, for the lead: T1 our-neighbours-canada-and-mexico's final Cuba context says 'Aruba, off the coast of Venezuela', which places Aruba far south and nearly hands over this key (the island south of the hurricane path). The stem itself is sound.",
+     "fix": "The lead trims the T1 context to '... and Aruba is only about 30 km long', or lets it stand as a mild leak from a lower tier."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 1 ok, 7 revise, 1 drop; 3 high, 15 medium. No fact here is keyed by canada or the-british-isles-and-western-europe, and no stem here hands over either unit's keys. Cross-unit leaks (all same tier, T2): Bogotá and Lima named as capitals (south-americas-countries-and-cities keys both as capitals); the llanos paired with their placement (falls-and-plains keys it); the pampas placed in Argentina and round Buenos Aires (lead's ruling). The three zone questions (Acapulco, Xalapa, Bogotá) share one choice set and their contexts teach the whole scheme, which suits the teaching-card design, but the Spanish names translate themselves (caliente, templada, fria, helada), so each stem must make the height, the crop or the temperature do the work, never a description of the zone ('partway between the coast and the plateau'). Scope: the zones, the páramo, Bogotá, Monteverde, the llanos, Lima's garúa and the Caribbean's hurricane season are covered; Mexico City's mild plateau is a hook only (fine: its zone is disputed between sources); the pampas' climate has no question once the pampero goes, and the lead's ruling makes it hard to key, so a Patagonia-climate question told by a named place is the natural ninth. If that question keys Patagonia's cold, strong winds, swap the llanos' wrong choice 'cold, strong winds and little rain all year round' (already marked for replacement). Animal's T5 stem names 'the golden toad of Monteverde, in Costa Rica', which gives Monteverde's country only; the key here stands on the cloud forest and the Quakers."
+}

@@ -1,0 +1,127 @@
+{
+ "unit": "canada",
+ "questions": {
+  "76fabe1107": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'crowns a cliff over the St. Lawrence River' rules out two choices: Halifax lies on an Atlantic harbour, and Ottawa on the Ottawa River (T1's final Ottawa context: 'Parliament stands on a cliff-top hill above the Ottawa River'). Only Montreal stays live beside the key.",
+     "fix": "'Above them the Château Frontenac, a hotel built like a castle, crowns a cliff above the water.' (Ottawa's cliff-top Parliament and Halifax's harbour then stay honest lures; the St. Lawrence moves to the context, which already has it.)"
+    }
+   ]
+  },
+  "cb70e440b9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Context: 'Mount Royal (Mont Réal in French)' gives an old spelling as today's French name; the hill is mont Royal in French now, and Mont Réal is how the name was spelled in Middle French (factcheck: error).",
+     "fix": "'Montreal takes its name from that hill, Mount Royal, once spelled Mont Réal in old French, which rises 233 m.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two stem clauses rule out choices with lower-tier facts: 'Canada's second-largest city' kills Toronto (T1's Ottawa context: 'Toronto is Canada's biggest city'), and 'an island in the St. Lawrence River' kills Ottawa and Toronto and points at Montreal, which T1's final St. Lawrence stem places on that river ('past the city of Montreal') and T1's card places on an island where the Ottawa joins the St. Lawrence. The hill, its lit cross and Olmsted's park, the real hooks, are left with nothing to do.",
+     "fix": "'A wooded hill rises near the heart of one Canadian city, topped by a cross that is lit up at night, and the park on its slopes was laid out by one of the designers of New York's Central Park. Which city is it?' (rank and island to the context)."
+    }
+   ]
+  },
+  "08352e7d4c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Stanley Park ... keeps a forest of cedars and firs hundreds of years old' makes the whole forest old; both sources say it is mostly second and third growth, logged from the 1860s to the 1880s, with only pockets of trees hundreds of years old (factcheck: uncertain).",
+     "fix": "'... keeps a forest of tall cedars and firs, some of them hundreds of years old.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "For the lead: T2 climates-of-australia-the-pacific-and-canada will key Vancouver's mild, rainy coast; this context must not drift into the weather, and that unit's stems should not name Vancouver's port or Stanley Park.",
+     "fix": "None needed here; carry the note to that unit's brief."
+    }
+   ]
+  },
+  "d6450bfb9e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'license plates' is the US spelling where the bank otherwise writes 'harbour'; minor.",
+     "fix": "'its licence plates' (or 'number plates'), matching the bank's spelling."
+    }
+   ]
+  },
+  "a941046dfa": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ad06ab7515": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Context: 'about 37,000 people live there' is the 2021 census (36,858), told in the present tense; the latest estimates are about 40,700 (Grokipedia, 2023) and 43,091 (Wikipedia, 2026), so the number is out of date (factcheck: error).",
+     "fix": "'... and only about 40,000 people live there, fewer than in a small city.'"
+    }
+   ]
+  },
+  "3701ebdafd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'covers about half of Canada' repeats the root of 'the Canadian Shield'; 'curves around Hudson Bay' balances it with 'the Hudson Bay Lowlands', so the pull is weak. All three wrong choices are lowlands or plains, while the stem says bare rock.",
+     "fix": "'covers about half the country'; optionally swap 'the St. Lawrence Lowlands' for a land of rock, such as the Appalachian region (check how Canada's regions are named)."
+    }
+   ]
+  },
+  "a5c9a73256": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'flows north out of Great Slave Lake and empties into the Arctic Ocean' kills the St. Lawrence, which T1's final question keys as the river that carries the Great Lakes' water to the Atlantic, past Montreal. Only the Yukon and the Fraser stay live.",
+     "fix": "Swap the St. Lawrence for another long western or northern river that does not reach the Arctic and is not part of the Mackenzie's own system (not the Peace or the Athabasca), e.g. the Columbia or the Saskatchewan (check lengths and mouths)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "For the lead: T1's final St. Lawrence context says 'the Mackenzie lies far away in Canada's north-west', a mild leak of this key's place from a lower tier.",
+     "fix": "Let it stand, or trim the T1 context to 'the Mackenzie is a river of Canada's far north'."
+    }
+   ]
+  },
+  "f531eaf9bc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Ice caps cover nearly half of the island': Grokipedia says nearly half, Wikipedia 40 percent (factcheck: uncertain).",
+     "fix": "'Ice caps and glaciers cover about two-fifths of the island it stands on' (or 'much of the island')."
+    }
+   ]
+  },
+  "6edc8097aa": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Context: 'Ungava Bay in northern Quebec' puts a bay inside a province's land.",
+     "fix": "'Ungava Bay, off northern Quebec, has tides almost as high'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 5 ok, 5 revise, 0 drop; 2 high, 4 medium. Both highs are context facts the factcheck found (Mont Réal; Nunavut's population). No fact here is keyed by climates-of-latin-america or the-british-isles-and-western-europe, and no stem hands over theirs. Greenland: the Denmark question names Greenland as the largest island and keys its kingdom, a different fact from living-with-the-land's (ice cover, Nuuk on the coast), and nothing here keys the Inuit's snow houses; it stands. The two city medium tells share one cause: a T2 stem leaning on facts T1 already gave (Toronto the biggest city, Montreal on the St. Lawrence, Ottawa above the Ottawa River). After the fixes, Halifax (Quebec City, Vancouver) and Ottawa (Quebec City, Montreal) still each serve twice as wrong choices; acceptable, but the lead may vary one. Strand mix as planned: cities 3, provinces and territories 2 plus Denmark, land and water 4. Saskatchewan's borders and Fundy's tides carry the wonder well."
+}
