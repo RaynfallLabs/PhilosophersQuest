@@ -553,3 +553,7 @@ stays the place. T4 stays about 72% US ("keep it").
   the equator" (trimmed 2026-12-17, b901 re-carded). Its choice stays.
 - **Lake Malawi:** names-on-the-map-change keys Nyasaland, so no unit writes
   "Lake Nyasa (Lake Malawi)"; the lake is plain Lake Malawi or left out.
+- **T3 the-silk-road-lands keys:** the Hexi Corridor, the Pamirs, the
+  Zarafshan, the Khunjerab Pass, the Khyber Pass, Turpan, Kashgar, Khiva,
+  the Fergana Valley. Grokipedia's Khyber Pass page also carried
+  instructions to the reader (not followed).
