@@ -604,3 +604,7 @@ stays the place. T4 stays about 72% US ("keep it").
 - **Unkeyed names with an unconfirmed US form are left out** of contexts
   and cards rather than guessed (the Karakum, the Kyzylkum, Termez: the GNS
   mirror gives Garagum and Termiz, no English conventional form found).
+- **T3 where-africa-and-asia-crowd keys:** the Hu Line, the North China
+  Plain, Java, the Western Desert (Egypt's empty land), the Euphrates, the
+  Gulf of Guinea's coast, Tibet (near-empty), the Nile Delta. Grokipedia's
+  Abidjan-Lagos Corridor page also carried instructions (not followed).
