@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "a3c7243d6d": {
@@ -10,7 +10,7 @@
    "info": [],
    "flag": []
   },
-  "97d80b9b5f": {
+  "87a9452eed": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.44 > 1.30"
@@ -19,9 +19,11 @@
    "flag": []
   },
   "4d4de55f4f": {
-   "fail": [],
+   "fail": [
+    "choice lengths [31, 26, 6, 10] are too uneven (longest over 3.5x the shortest)"
+   ],
    "warn": [
-    "length_parity: length_parity: max/min ratio 3.10 > 1.30"
+    "length_parity: length_parity: max/min ratio 5.17 > 1.30"
    ],
    "info": [
     "voice: short(28<30)"
@@ -52,15 +54,7 @@
    ],
    "flag": []
   },
-  "c94dbd4f17": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.20 > 1.30"
-   ],
-   "info": [],
-   "flag": []
-  },
-  "7e3eb3f0b0": {
+  "409a3ce4d8": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.78 > 1.30"
@@ -68,14 +62,16 @@
    "info": [],
    "flag": []
   },
-  "c899a70b9f": {
+  "7f81f21134": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.38 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: long(64>55)"
+   ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 1
 }

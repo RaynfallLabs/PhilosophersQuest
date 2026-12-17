@@ -1,0 +1,79 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "6d49f27c4c": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "f18dcebc3b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "9c69429fb8": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.36 > 1.30"
+   ],
+   "info": [
+    "voice: long(56>55)"
+   ],
+   "flag": []
+  },
+  "b2828c0499": {
+   "fail": [],
+   "warn": [
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Catatumbo River\" without geographic anchor"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "5fd9901560": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "e7fee5eb01": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "facefc46f8": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.56 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "22882a22d0": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.17 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "2235a7aea1": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.33 > 1.30"
+   ],
+   "info": [
+    "voice: long(63>55)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

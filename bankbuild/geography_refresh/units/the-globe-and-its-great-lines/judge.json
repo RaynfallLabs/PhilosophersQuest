@@ -1,0 +1,89 @@
+{
+ "unit": "the-globe-and-its-great-lines",
+ "questions": {
+  "634ae23354": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem says the rite happens 'When a ship crosses a certain line for the first time'. The line-crossing ceremony marks a SAILOR's first crossing of the equator, not the ship's: a ship that has crossed many times still holds it whenever pollywogs are aboard (the fact-checker found the same).",
+     "fix": "'When sailors cross a certain line for the first time, these pollywogs are dunked and mock-shaved before a shipmate playing King Neptune, and they come out as shellbacks. Which line, halfway between the North and South Poles, do they cross?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context names the Royal Navy as keeping the rite today on Grokipedia's word alone; Wikipedia confirms only the US Navy, Coast Guard and Marines.",
+     "fix": "'the US Navy and many other navies keep the crossing ceremony'."
+    }
+   ]
+  },
+  "94c37ec785": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'one foot in the Eastern Hemisphere and one in the Western' defines the answer (allowed at T1) but also kills the equator and the Tropic of Capricorn for any child who knows they run east and west, so only the prime meridian and the Date Line stay live.",
+     "fix": "Say 'visitors stand astride it, one foot in each half of the world' (the draft's own hook line): the equator, whose Middle of the World line visitors also straddle, stays live, and Greenwich carries the fact."
+    }
+   ]
+  },
+  "2fe081940f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Two measurements in brackets (26 km / 16 miles, 30 metres / 98 feet) clutter a 5th-grade stem whose wonder is the globe-topped monument and the line.",
+     "fix": "'The Middle of the World City, a short drive north of a South American capital, has a tall monument topped by a great globe, beside a line on the ground that visitors stand astride. In which country is it?'"
+    }
+   ]
+  },
+  "8f332ac65b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "924dfddf30": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The stem sets Machu Picchu 'high above the Urubamba River'. the-andes (T2, final) keys the Urubamba as the river that bends around Machu Picchu below its cliffs: a T1 stem met first hands that key over.",
+     "fix": "Drop the river: 'The Inca built Machu Picchu, a city of stone, on a mountain ridge about 2,430 metres (8,000 feet) up in South America. In which hemisphere does all of South America lie?'"
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "Machu Picchu is decoration for a continent-wide question (allowed for a map-skill question, whose hook lives in the places it uses), and its height and ridge nearly copy wonders-people-built's final Peru stem.",
+     "fix": "Keep it short, as above; the 'all' trap (mostly Southern, wholly Western) is the lesson."
+    }
+   ]
+  },
+  "39ce745b2d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f88a85d4dc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "704396206b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'In a Southeast Asian country that the equator crosses' uses the 6th-grade world-region label (G6.P1) at T1 and, with the Philippines, Thailand and Vietnam as the other choices, brands all four as Southeast Asian. T2 regions-of-the-world (in review) keys exactly that: its shaded-block question (Thailand, Cambodia, Malaysia, the Philippines) answers 'Southeast Asia', and its scope lists 'Indonesia ... in Southeast Asia' as a fact to key. A T1 stem met first hands both over.",
+     "fix": "'In an Asian country that the equator crosses, craftspeople draw designs on cloth with dots and lines of hot wax before dyeing it, and this batik is worn regularly to offices and schools. Which country is it?' (Indonesia is still the only Asian country whose land the equator crosses; the choices and context stand, the context saying no region name.)"
+    }
+   ]
+  },
+  "a7e1607c14": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "RULING on '90 degrees south' (f88a85d4dc): the key stands. Brandon's 2026-12-16 ruling (config rulings_2026_12_16; lead_notes, answer 4) bans recall of latitude and longitude numbers EXCEPT the fundamental ones, 0 degrees at the equator and the prime meridian and 90 degrees at the poles. 90 degrees south is the South Pole's own number, asked of the pole itself, so it is inside the exception; the wrong choices 45 and 60 degrees south are never keyed (no child is asked to recall them), and 180 is the honest latitude-for-longitude mix-up the context corrects. T2 latitude-and-longitude must not key a pole's number again (lead_notes already says so). Scope covered: the equator, the prime meridian at Greenwich, Ecuador, Kenya and Indonesia on the equator, the South Pole at 90, the Western and Southern Hemispheres, and the globe against the flat map (Antarctica); all nine are maps, as planned. Not keyed: the North Pole on the Arctic Ocean's ice (continents-and-oceans keys the ocean) and 'a flat map shows the whole world at once' (unsourced): acceptable. Cross-unit, the three units judged together: (1) Ecuador is keyed here by the equator (Middle of the World) and in T2 south-americas-countries-and-cities by the Galapagos: same answer, different facts, as lead_notes allows; neither stem or context hands over the other's. (2) This unit's batik stem hands over regions-of-the-world's Southeast Asia key (704396206b, fix above). (3) The Machu Picchu stem hands over the-andes' final Urubamba key (924dfddf30). (4) Antarctica is keyed again after continents-and-oceans (no native people): a different fact. Minor, let stand unless the lead objects: the South Pole stem's 'ice sheet' and the Eartha context's 'icy continent' brush the-worlds-natural-regions' ice-cap key, which its own South Pole stem already makes plain. No other bank keys the line-crossing rite, Greenwich, the Middle of the World, Nairobi National Park, batik or Eartha (searched every bank)."
+}

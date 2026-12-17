@@ -1,0 +1,76 @@
+{
+ "unit": "south-americas-countries-and-cities",
+ "questions": {
+  "8431a1d97a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Washington' is a dead choice: every US 6th grader knows Washington, D.C. was the capital long before 1960 and was not built in four years, so only three choices are live. ('Washington' alone also reads as the state.)",
+     "fix": "Replace it with Abuja, Nigeria's planned capital, built inland in the 1980s and the seat of government from 1991 (an honest twin: a new inland capital replacing a coastal one). Choices: 'Brasília', 'Canberra', 'Islamabad', 'Abuja'; the context's last clause becomes 'Canberra was laid out from 1913, Islamabad in the 1960s and Abuja in the 1980s.' Source Abuja's dates on the fact sheet first."
+    }
+   ]
+  },
+  "a0afa2fa5a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bb208462b1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'the Río Uruguay', 'the Río Paraná' and 'the Río Orinoco' are not the names a 6th grader meets on an English map (the Uruguay River, the Paraná, the Orinoco).",
+     "fix": "Choices 'the Río de la Plata', 'the Uruguay River', 'the Paraná River', 'the Orinoco River' (the Plata keeps its own name, as English maps write it); the shared word 'Uruguay' stays an honest lure."
+    }
+   ]
+  },
+  "374daf4158": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8d30aa7f30": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "69853c69de": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "The stem never names Colombia, so the only road to the key runs El Dorado, then the Muisca and Lake Guatavita, then Colombia, then Bogotá. That El Dorado's ceremony took place near Bogotá is not a 6th-grade fact; the 6th-grade fact is Bogotá as Colombia's capital, high in the Andes. A student who knows that still cannot get past Quito, Caracas and La Paz.",
+     "fix": "Name the country and keep the legend as the hook: '... A small golden raft showing the ceremony is kept in the Gold Museum of Colombia's capital, which stands on the Muisca's high plateau in the Andes. Which city is it?' (the Lima question's pattern: a capital with its hook)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The legend of El Dorado ... grew from a Muisca ceremony' states as settled what the sources call 'widely thought' to be its basis.",
+     "fix": "'The legend of El Dorado, the golden one, is thought to have grown from a Muisca ceremony: ...'"
+    }
+   ]
+  },
+  "091f5ead30": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c271de1c77": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'while the government sits in La Paz' names the-andes' final key (La Paz as the seat of government; scope: 'a hook only here'). It does not give the height that the-andes' stem turns on, so the leak is slight.",
+     "fix": "'... while the government sits in another city higher in the Andes' (or keep it, as a hook the scope allows)."
+    }
+   ]
+  },
+  "8fee5c6505": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Six places, one land, two people; the plan asked for two land questions (the Valparaíso hills could be tagged land if the lead wants the balance). Rio de Janeiro is rightly left unkeyed. Scope not reached in nine questions (acceptable): Montevideo, Santiago, Colombia's two coasts, Cartagena, São Paulo, French Guiana and Kourou. Cross-unit, the three units judged together: (1) Ecuador is keyed here by the Galápagos and in T1 the-globe-and-its-great-lines by the equator (the Middle of the World): same answer, different facts (lead_notes allows it); no stem here mentions the equator, and the globe's stems never mention the islands. (2) Suriname's Dutch here and Guyana's Caribbean ties in regions-of-the-world are different facts; this unit's English line for Guyana and that unit's Caribbean Community line for Suriname hand over neither key. Final units checked: the-andes' card and La Paz context no longer name Sucre (the lead's trim holds; its card's 'the capital named in Bolivia's constitution, keeps the courts' names no city); no stem here hands over the-andes' keys (La Paz appears only in Q8's context, low), natural-wonders' Rio harbour, wonders-people-built's Peru by Machu Picchu, or famous-countries' Brazil (the Brasília stem names no country). Other banks: the Galápagos question names giant tortoises and sea-swimming iguanas only as the named islands' hook and keys their country, not an animal fact (animal keys the shells and the salt glands, history Darwin): acceptable. Potosí's silver in the Sucre context is history's fact told, not keyed. No bank keys La Boca, the Río de la Plata, Valparaíso, Huaca Pucllana, El Dorado, Sucre, Suriname or Brasília (searched)."
+}

@@ -1,0 +1,114 @@
+{
+ "unit": "regions-of-the-world",
+ "questions": {
+  "a3c7243d6d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The World Bank's lending region is now 'Middle East, North Africa, Afghanistan and Pakistan', so 'Southwest Asia and North Africa' is a wrong choice with one agency's echo. 'On most maps' covers it (the UN, TEKS and the encyclopaedias put Pakistan in South Asia), and it is the honest mix-up.",
+     "fix": "Keep it; or swap it for 'East Asia' if the lead wants no echo at all."
+    }
+   ]
+  },
+  "97d80b9b5f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'ridden by jockeys as young as five' may no longer hold at the national Naadam: the fact-checker found a rule of at least seven and Mongolia's limits on child jockeys since 2016.",
+     "fix": "'and cross-country horse races of 15 to 30 km, ridden by child jockeys.'"
+    }
+   ]
+  },
+  "4d4de55f4f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only two choices are live. The stem has the Nile pour into the Mediterranean, and T1 already teaches that Egypt is in Africa, so 'South Asia' and 'Southeast Asia' are dead for any 6th grader; the question is Southwest Asia and North Africa against Africa south of the Sahara.",
+     "fix": "Swap 'Southeast Asia' for 'Europe', the honest lure for a land on the Mediterranean: choices 'Southwest Asia and North Africa', 'Africa south of the Sahara', 'Europe', 'South Asia'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context's 'it and its northern neighbours' reads as countries north of Egypt, where there is only the sea.",
+     "fix": "'The Sahara divides it and its North African neighbours from Kenya, Nigeria and the rest of Africa south of the Sahara.'"
+    }
+   ]
+  },
+  "04d7300ff8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4355c2b073": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b8292b1f00": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c94dbd4f17": {
+   "verdict": "drop",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The key IS the lists' disagreement: Sudan is chosen because some maps put it in North Africa and others south of the Sahara (UN M49 Northern Africa; the World Bank sub-Saharan; the UNDP neither). The unit's scope says a stem 'never keys one book's map against another's', and the fact sheet's own F2 leaves Sudan out for that reason. The clue that should pick it out does not: 'the country where the Nile crosses the heart of that divide' fits Egypt as well, whose whole Nile runs through the Sahara, so only the contested clause separates the two.",
+     "fix": "Drop it and fill the slot with a fact every list agrees on that no other question keys. The scope's other map form, 'which region lies between two others', is unused: e.g. 'Suppose you look at a map of the eleven world regions with north at the top. One region lies between Europe to the west and East Asia to the east, and reaches north to the Arctic Ocean. Which region is it?' (Russia and its neighbours; choices 'Russia and its neighbours', 'Southwest Asia and North Africa', 'South Asia', 'North America'), with a hook that does not name Russia. Do not key 'Asia holds four of the eleven regions': most of Russia and its neighbours lies in Asia too, so 'four' is shaky. Do not key Africa south of the Sahara or Southwest Asia and North Africa again (Q9, Q3)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context's 'in Africa south of the Sahara by most other lists' overstates a split; Wikipedia says Sudan is only 'sometimes' counted sub-Saharan. The stem's 'a barrier broken only by the Nile' also sharpens its source (caravans crossed the desert for centuries).",
+     "fix": "Goes with the question."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The context hands over Q3's key: 'Egypt, downstream, is grouped with North Africa'.",
+     "fix": "Goes with the question; no replacement context should say where Egypt is grouped."
+    }
+   ]
+  },
+  "7e3eb3f0b0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The key is handed over before T2. famous-countries-of-the-world (T1, final) ends its Japan context with 'the Philippines is an island country of Southeast Asia', one of the four shaded countries; and the globe unit's T1 batik stem ('a Southeast Asian country that the equator crosses', with the Philippines, Thailand and Vietnam as choices) brands two more (fixed in that unit's judge).",
+     "fix": "Either the lead trims famous-countries' context to 'the Philippines is an island country farther south', or swap the Philippines for Laos in the block: 'Thailand, Laos, Cambodia and Malaysia' (Malaysia's Borneo half keeps the islands in view). Keep the context's mainland-and-islands line by naming Indonesia and the Philippines there only after the answer."
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The Songkran sentence is wedged between the described map and the question, so it reads as an aside.",
+     "fix": "Lead with it: 'In Thailand each April, crowds splash water on each other in the streets to welcome the New Year at Songkran. Suppose you look at a map of the world's regions with Thailand shaded green along with Laos, Cambodia and Malaysia. Which region does the green block show?'"
+    }
+   ]
+  },
+  "c899a70b9f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "No named place and no wonder: a country count, the equator and two oceans. Every other question in the unit carries a vivid hook (truck art, Naadam, firewalking, Kaieteur, Songkran); this one is the bare described map Brandon's rule warns against.",
+     "fix": "Add a hook from inside the region that names no region: e.g. '... and the Indian Ocean its eastern coast. Its lands hold the Serengeti's great herds and the snows of Kilimanjaro. Which region is it?' (Both are T1 keys used as hooks at a higher tier, which lead_notes allows.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: the count varies for more than the Sahara line (the UNDP's 46 also leaves out Djibouti and Somalia), and the UN's 44 for Europe takes in Russia, Ukraine, Belarus and Moldova, which this map gives to Russia and its neighbours.",
+     "fix": "'Africa south of the Sahara holds 46 to 49 countries, depending on which list you read ... Europe comes next, with about forty.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Seven places and two maps, as planned. The scope's 'which region lies between two others' map form is missing; Q7's slot should take it (see the fix). Indonesia's region was rightly left to the globe unit's T1 key, but that unit's stem then printed 'Southeast Asian' (flagged there). Cross-unit, the three units judged together: (1) Q8's key is handed over by famous-countries' final context (the Philippines, 'an island country of Southeast Asia') and by the globe draft's batik stem: the lead trims the first, the globe's reviser the second, or Q8 swaps the Philippines for Laos. (2) Guyana is keyed here (Kaieteur, the Caribbean Community, the West Indies); south-americas-countries-and-cities keys Suriname's Dutch and its context gives Guyana's English. Different facts, and neither hands over the other's key, though the English line makes 'West Indies cricket' easier: let stand. (3) Q3's stem sets Cairo's minarets beside the Nile, famous-countries' T1 key, used as a hook at a higher tier, which lead_notes allows. Within the unit, contexts echo keys mildly: Q8's context puts India in South Asia and China and Japan in East Asia (Q1's and Q2's keys), and Q1's and Q2's own contexts do the same. Low; trimming Q8's last sentence to 'Southeast Asia joins mainland countries to island countries between the Indian and Pacific oceans' clears it. No question keys a region for a country the lists dispute once Q7 goes."
+}

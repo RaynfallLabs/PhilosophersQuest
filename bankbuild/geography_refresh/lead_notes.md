@@ -357,3 +357,14 @@ stays the place. T4 stays about 72% US ("keep it").
   Lima, Bogotá, Ecuador by the Galápagos, Sucre (the-andes' context and card
   trimmed: they no longer name it), Valparaíso, Suriname by its Dutch and the
   Río de la Plata. Rio is not keyed in T2.
+- **Mexico, Central America and the Caribbean (T2)** keys Lake Texcoco (the
+  drained bed under Mexico City), the Sierra Madre Occidental, Baja
+  California, the Yucatán, Guatemala, Belize, El Salvador, Hispaniola (the
+  island two countries share: our-neighbours' T1 context and card trimmed so
+  they no longer say so), Havana and Kingston.
+- **Revise notes waiting (globe + regions-of-the-world + South America):**
+  the globe's Machu Picchu stem must not name the Urubamba (the-andes' key);
+  the globe's batik stem must not say "Southeast Asian"; regions-of-the-world
+  swaps the Philippines for Laos in its Southeast Asia question
+  (famous-countries' final context already calls the Philippines an island
+  country of Southeast Asia); the Sudan question is dropped.
