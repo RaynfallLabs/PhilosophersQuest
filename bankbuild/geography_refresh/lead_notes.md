@@ -624,3 +624,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Shenzhen, Bengaluru (Bangalore). NOT keyed here: Ghawar, palm oil, Lake
   Naivasha's flowers (T5 farming-and-resources may key Ghawar and palm oil).
   names-on-the-map-change must not key Bangalore to Bengaluru (shown here).
+- **T3 the-great-lines-across-africa-and-asia keys:** Ghana (where the prime
+  meridian comes ashore; Null Island the hook), Sao Tome and Principe (the
+  equator monument on Ilheu das Rolas), Uganda (Kayabwe), Pontianak,
+  Guangzhou (the Tropic of Cancer), Madagascar (the Tropic of Capricorn by
+  Toliara), the Ob (Salekhard on the Arctic Circle), Philadelphia (Beijing's
+  latitude), North Carolina (Tokyo's). Grokipedia's Toliara page carried
+  instructions (not followed).
