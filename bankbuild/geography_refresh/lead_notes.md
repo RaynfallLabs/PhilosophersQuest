@@ -121,7 +121,7 @@ a 2025 plan to say "Arabian Gulf" was never made formal); **the Falkland
 Islands (Islas Malvinas)** and the Falkland Current (Malvinas Current) (the
 US government's own form; the islands' sovereignty is T5 contested-places
 ground, each claim credited to its side, no verdict); **the Sea of Japan (East
-Sea)**; **Burma (Myanmar)** (the US government's name for the country). **Türkiye (Turkey)**: the US Board on Geographic Names approved Türkiye in 2023 and the State Department uses it. Check
+Sea)**; **Burma (Myanmar)** (the US government's name for the country). **Türkiye (Turkey)**: the US Board on Geographic Names approved Türkiye in 2023 and the State Department uses it. **Lake America (Lake Ontario)**: Executive Order 14422 of 27 August 2026 renamed the lake for US federal use, and GNIS lists it (checked 2026-12-16); Canada keeps Lake Ontario. Names may change again after June 2026: each researcher checks GNIS for every US-touching place it keys. Check
 any other two-name place the same way. Either form may stand in a stem, a
 choice or a key; the renaming itself is never asked. The six pilots were
 brought to this rule on 2026-12-16 (the Alaska question, the Arabia question,
@@ -258,3 +258,11 @@ stays the place. T4 stays about 72% US ("keep it").
   or city. History keys Parliament on the Thames (the Great Stink): London's
   hook is something else. Canada as the second-largest country is
   our-neighbours-canada-and-mexico's key.
+- **great-mountains-of-the-world (T1)** keys Mont Blanc on the France-Italy
+  border and Everest on the Nepal-China (Tibet) border. T2
+  the-british-isles-and-western-europe names Mont Blanc only as a hook and keys
+  something else about the Alps (or another place).
+- **great-lakes-of-the-world (T1)** keys Superior, Michigan, Erie (by Niagara),
+  the Caspian, Baikal, Victoria, Tanganyika and Titicaca. It does NOT key Lake
+  Maracaibo (a wrong choice only), so T2 south-americas-great-falls-and-plains
+  may key Maracaibo and its country after all.

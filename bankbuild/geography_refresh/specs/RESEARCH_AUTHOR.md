@@ -40,7 +40,8 @@ lanes), the map lines your unit names in
   Govt name, with the old name mentioned in brackets." The first time such a
   place appears in a question (stem, choice or key) or a context, write the
   US Board on Geographic Names' name with the other name in brackets: the
-  Gulf of America (Gulf of Mexico), Mount McKinley (Denali), the Persian Gulf
+  Gulf of America (Gulf of Mexico), Mount McKinley (Denali), Lake America
+  (Lake Ontario, renamed in August 2026), the Persian Gulf
   (Arabian Gulf), the Falkland Islands (Islas Malvinas), the Sea of Japan
   (East Sea), Burma (Myanmar). Check any other place with two names in use
   (GNIS for US places, the GEOnet Names Server or the CIA World Factbook for
