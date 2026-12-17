@@ -663,3 +663,10 @@ stays the place. T4 stays about 72% US ("keep it").
   (Wadi as Sirhan's circles), the Toshka Lakes, the Kubuqi, Lake Urmia, open
   savanna (the Mountains of Kong), each alley (Fès (Fez)), Macau (land from the
   sea). africas-countries' context now writes Fès (Fez) (b918 re-carded).
+- **T4 americas-regions-as-geographers-see-them keys:** the Sun Belt (seats
+  gained after 2020), the Rust Belt (Cleveland, Gary), Mississippi (the ARC's
+  Appalachia reaches it), Megalopolis, Florida (Delaware's Census division),
+  Dixie (Utah's, St. George), Cascadia, Yoopers, the Twin Cities. T5
+  cities-and-how-they-grow must not key Megalopolis again; T5
+  where-the-earth-shakes-and-burns must not key Cascadia as a region (the
+  Cascadia subduction zone may be named by its fault, not keyed by the name).
