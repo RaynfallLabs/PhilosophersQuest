@@ -608,3 +608,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Plain, Java, the Western Desert (Egypt's empty land), the Euphrates, the
   Gulf of Guinea's coast, Tibet (near-empty), the Nile Delta. Grokipedia's
   Abidjan-Lagos Corridor page also carried instructions (not followed).
+- **Trims for T3 wet-and-dry-lands (2026-12-17):** T2 climates-of-australia's
+  chinook context and climates-of-europe's sirocco context no longer place
+  the harmattan's dust over West Africa; T1 great-lakes' Tanganyika context
+  no longer calls Lake Chad a shallow lake four countries share (b907, b915,
+  b916 re-carded). The T3 Congo question is re-keyed by its reviser (T1
+  natural-wonders already says the Congo rainforest is second largest).

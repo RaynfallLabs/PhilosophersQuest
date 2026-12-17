@@ -1,0 +1,133 @@
+{
+ "unit": "wet-and-dry-lands-of-the-tropics",
+ "questions": {
+  "5588b2654c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'in the lee of the Ngorongoro highlands' uses a word (lee) a 7th grader has not been taught, and the two rainfall figures do not lead to the answer: what picks the key is only 'its Kenyan end' and the 'spotted' name, so the stem reads padded.",
+     "fix": "Trim to one figure and drop 'lee': 'Tanzania's Serengeti runs north across the border into Kenya, and its rain grows heavier toward the north-west, up to about 1,200 mm a year at its far western edge. That Kenyan end takes its name in part from a local word meaning 'spotted', for the trees that dot its grass. What is it called?' (Do not say 'Maa', which points at 'Masai'.)"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context's 'and it gets two rainy seasons a year' gives away the key of 8719d84a42 (Kenya's two rainy seasons) inside this unit.",
+     "fix": "Cut that clause from this context."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "An association route to the key runs through other stems: T1 the-worlds-natural-regions (final) says the Serengeti is named 'from a Maasai word', and animal T4 keystones-and-engineers puts 'the Mara River in Kenya' on the herds' route, so a player can reach 'Masai Mara' without knowing the fact. Not fatal; this stem rightly keeps the herds and the Maasai out.",
+     "fix": "No change needed beyond keeping the herds and the Maasai out of the stem; noted for the lead."
+    }
+   ]
+  },
+  "8719d84a42": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Hardly at all, in any month of the year' is weak: the stem's own 'safaris on its grassy plains' says grass grows there.",
+     "fix": "Replace it with a real mix-up, e.g. 'Mostly in winter, with dry summers' (the pattern a 7th grader who knows only Mediterranean or US climates may assume)."
+    }
+   ]
+  },
+  "afc6b1c334": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "dc39550f38": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "de3056e784": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two T2 FINAL contexts already hand over this key's clue: climates-of-europe-and-russia's sirocco context ('The harmattan also carries Sahara dust, but it blows over West Africa, far from Italy') and climates-of-australia-the-pacific-and-canada's chinook context ('the harmattan carries Sahara dust across West Africa'). A T2 player meets this stem's identifying clue there.",
+     "fix": "For the lead: trim both T2 contexts so they no longer place the harmattan over West Africa with Sahara dust (e.g. 'the harmattan blows far away in Africa'), as with earlier trims of final units."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "This context restates T2 climates-of-europe-and-russia's sirocco key ('The sirocco carries Sahara dust north across the Mediterranean to Italy').",
+     "fix": "'The sirocco blows north, away from West Africa, the khamsin ...' (no Italy, no Mediterranean dust)."
+    }
+   ]
+  },
+  "585776a687": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem names 'the Sahel', the key of afc6b1c334 in this unit, so a player who meets this question first has been given the band's name.",
+     "fix": "'Four countries meet at one broad lake on the dry southern edge of the Sahara, and on average it is less than 2 m deep. ...'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T1 great-lakes-of-the-world's FINAL Tanganyika context says 'Lake Chad also touches four countries, but it is a shallow lake', which is this stem's opening clue.",
+     "fix": "For the lead: trim that T1 context to 'Lake Chad is far shorter' (the shrinking, this question's real lesson, is untouched)."
+    }
+   ]
+  },
+  "960c21ef0f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "Djibouti, the key, carries no hook of its own: the stem says nothing of what the country is like, only that a plan is meant to end there, so the fact asked is a plan's planned end point (close to the adjacency guard's 'a policy's terms') rather than a fact about the place. A kid would retell the Great Green Wall, not where it stops.",
+     "fix": "Keep the plan as the frame and give Djibouti a stable hook of its own, e.g. '... In which small, hot desert country on the Gulf of Aden, whose capital city bears the country's own name, is the band planned to end?' (check the hook; Eritrea, Somalia and Sudan stay as choices). Or re-key onto the western end, Senegal, by a hook of its own."
+    }
+   ]
+  },
+  "b10c5a73da": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem's hook is the fragile record the lead's note warns of: 'the longest coastline of any country on Africa's mainland, more than 3,000 km' counts Somaliland's Gulf of Aden coast, and one more recognition of Somaliland would flip both the record and the figure (lead's 'records that may change' rule; the fact-check marks it uncertain).",
+     "fix": "Hook Somalia by a stable fact: 'Somalia, on the Horn of Africa, faces the Gulf of Aden and the Indian Ocean, and its capital, Mogadishu, lies close to the equator. What covers most of its land?' (or mainland Africa's easternmost point, Ras Hafun, if sourced)."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The key is a generic land-cover label (and the only three-part choice); the unit's lesson, dry though near the equator, could key the named place instead.",
+     "fix": "Optional: keep the label but make the four parallel in length and parts, or key Somalia itself against wetter countries on the equator."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'The cool, green highlands lie mostly next door in Ethiopia' all but names T3 africas-land-and-waters' key, the Ethiopian Highlands.",
+     "fix": "'Cool, green highland pasture lies inland, beyond Somalia's western border, and only the valleys ...'"
+    }
+   ]
+  },
+  "480da35a34": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Lower tiers already give this fact: T1 natural-wonders-of-the-world's FINAL Amazon context says 'The Congo rainforest of central Africa is the second largest', and T1 the-worlds-natural-regions' FINAL rainforest stem is set 'in the heart of the Congo Basin, on the equator ... hot and steamy in every month' (its context: 'rain in every month'). This stem is that scene plus that rank, so it keys a 5th-grade fact a T1 player has been handed, at 7th grade.",
+     "fix": "Go a grade deeper and key a new place: 'In the heart of the second-largest tropical rainforest on Earth, rain falls in every month, and the Baka and Aka peoples have long hunted and gathered under its trees. The forest spreads across six countries of central Africa, but more than half of it lies in one. Which country?' Key: the Democratic Republic of the Congo; choices: the Republic of the Congo, Gabon, Cameroon (F22). And the lead trims natural-wonders' context to drop the Congo's rank."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only one of its kind: one African basin against three islands of the same Malay and New Guinea region (New Guinea, Borneo, Sumatra), so a test-wise player picks the odd one out.",
+     "fix": "Adopt the re-key above, where all four are countries of the same forest; if the key stays, mix the wrong choices so no one region holds three."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine are climate and together walk the scope from the equator outward (the Congo, Kenya's two rains, the Mara, the Sahel, Niamey's one wet season, the harmattan, Lake Chad, the Great Green Wall, dry Somalia). No answer or fact is keyed twice in the unit, and none of the three units judged together (this one, the-cold-ends-of-the-earth, sacred-places-of-africa-and-asia) keys a fact another keys. No latitude or longitude number appears; Lake Chad is a measured fact with no blame, and the Great Green Wall is a plan and what was planted. Cross-unit hand-overs for the lead to trim in FINAL units: (1) T1 natural-wonders-of-the-world, Amazon context: 'The Congo rainforest of central Africa is the second largest'; (2) T2 climates-of-europe-and-russia (sirocco context) and T2 climates-of-australia-the-pacific-and-canada (chinook context): both place the harmattan over West Africa with Sahara dust; (3) T1 great-lakes-of-the-world, Tanganyika context: 'Lake Chad also touches four countries, but it is a shallow lake'. T1 the-worlds-natural-regions' Congo Basin rainforest stem was let stand by the lead, but beside it this unit's Congo question is a T1 fact: re-key it (the DRC suggestion). Inside the unit: the Mara context gives the Kenya key, and the Lake Chad stem names the Sahel. This unit's own contexts touch others' keys: the harmattan context restates T2's sirocco key; the Somalia context points at T3 africas-land-and-waters' Ethiopian Highlands. The fact-check's two open errors (the Maghreb context line; Somalia joined the Great Green Wall later, so 'not among its eleven founding countries') are separate from these. The refresh cards (b901-b920) were searched and name none of this unit's keys."
+}

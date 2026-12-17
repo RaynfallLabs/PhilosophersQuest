@@ -1,0 +1,102 @@
+{
+ "unit": "the-cold-ends-of-the-earth",
+ "questions": {
+  "5d78ab7d96": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1f2345390a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem opens 'on a rocky point there' before any place has been named, so 'there' has nothing to point back to; and 'fiercest winds' then 'windiest place' says the same thing twice.",
+     "fix": "'On a rocky point of one bay, wooden huts built in 1912 by an Australasian expedition still stand, battered by some of the strongest winds ever recorded. Over a whole year the wind there averages about 70 km/h or more, with gusts past 240 km/h, and it is often called the windiest place on Earth. Which place is it?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Guinness World Records lists it as the windiest place on Earth' could not be confirmed against Guinness itself (fact-check); only Wikipedia reports the listing.",
+     "fix": "Say 'it is often called the windiest place on Earth' (as in the fix above), or attribute the line to Mawson, who called it that."
+    }
+   ]
+  },
+  "1e235e18dc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "13437cc76c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice with a number ('nearly 3 km up') and the most specific of the four, a standout the craft rules forbid ('never the only one with a number'); a test-wise player picks it without knowing why the South Pole is cold.",
+     "fix": "Make all four number-free and parallel: 'It stands high up, on a thick ice sheet' / 'It rests on thin sea ice above a freezing ocean' / 'It lies at the bottom of a deep, sheltered valley' / 'It lies on bare rock, swept clear of snow by wind'. The context keeps the 2,835 m figure."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "T1 hot-places' Mauna Kea context already teaches that high mountains are much colder, so a T1 player brings the principle; the 7th-grade step here, the South Pole's height on its ice against the North Pole's sea ice, is still new.",
+     "fix": "No change needed; noted for the lead."
+    }
+   ]
+  },
+  "1a69ae7468": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "503e9dd808": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'ships often need an icebreaker to reach its harbour' kills Amundsen-Scott South Pole Station for anyone who knows the Pole is far inland, and that choice is the misconception this question is built to correct (M4: the South Pole station is the biggest). With it dead, only Scott Base and Palmer Station stand against the key.",
+     "fix": "Keep the harbour for the context and hook on size alone: 'The largest station is almost a town itself: about 1,000 people stay there in summer, fewer than 300 through the winter, and planes land on two airfields built on the ice nearby. Which station is it?' (Do not use the nickname Mactown, which points at the key.) Or keep the harbour and swap the South Pole station for another coastal one, such as Mirny Station."
+    }
+   ]
+  },
+  "f3962dd0e5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'the seeds of more than 80 countries' gene banks are kept on Svalbard' is not supported by the sources (fact-check).",
+     "fix": "'... but the vault on Svalbard holds seeds from almost every country on Earth.'"
+    }
+   ]
+  },
+  "41952ddda7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says El Alto 'is the highest large city on Earth', a record the fact-check could not confirm as stated, and it gives El Alto as about 4,000 m where a T2 final gives about 4,150 m.",
+     "fix": "'El Alto, beside La Paz and above 4,000 m, is one of the highest big cities on Earth.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The three wrong choices are towns a player meets in other banks and units (Potosí's silver in economics and history, El Alto in T2), so the one unfamiliar name stands out. The 'highest' clue still has to be known, so this is mild.",
+     "fix": "Optional: swap one familiar town for a less famous high Andean town, e.g. Cerro de Pasco stays and Potosí becomes another high mining town of Peru or Bolivia, if sourced."
+    }
+   ]
+  },
+  "bb0f5dc72e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The Clean Air Sector is a thin hook: it says only that the scientists use grid directions, which the first sentence already says; the question's wonder is that every way is north at the Pole.",
+     "fix": "Optional: '... so a visitor who walks straight out from the station along grid north is heading, on the map, toward London. Which line does grid north follow?' (no degree number other than 0)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine sound questions on the coldest, windiest, highest places and the people who live there: Vostok, Commonwealth Bay, the Greenland ice sheet's record, why the South Pole is colder, Erebus, McMurdo, Svalbard's seed vault, La Rinconada and grid north. Facts are measured and attributed with no alarm (the WMO for both records; the Greenland reading is consistent with T2's Oymyakon key, 'about -68°C in 1933'); Antarctica's claims sit only in McMurdo's context, recognised only among some claimants and set aside by the treaty, with no verdict. No latitude or longitude number other than 0 appears (grid north's 'line of 0 degrees'). Strands are climate 5, land 1 (Erebus), places 1 (Svalbard), people 1 (La Rinconada), maps 1 (grid north), against the plan's climate 6 and people 0; minor, and La Rinconada is a good people question. No fact here is keyed by wet-and-dry-lands-of-the-tropics or sacred-places-of-africa-and-asia, and crosskeys shows no shared key. Two revisions: the South Pole question's number-only key, and McMurdo's harbour clue, which kills the South Pole station distractor. The fact-check's three context fixes (Guinness, the 80 countries, El Alto) are folded in above as low. The refresh cards (b901-b920) were searched and name none of this unit's keys."
+}
