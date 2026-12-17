@@ -435,3 +435,8 @@ stays the place. T4 stays about 72% US ("keep it").
   official world record" or hooks the Mojave on Death Valley's heat without
   the figure (it is also North America's lowest point, which T1 the-land
   keys, so not that).
+- **T2 climates-of-europe-and-russia keys:** Murmansk (ice-free port),
+  Labrador (vs. Britain at the same latitude), Bergen (rain), Seville
+  (Mediterranean summer; no stem names it), the mistral, the sirocco, Yakutsk,
+  Oymyakon, Finland (Europe's most forested country). The Gulf Stream and
+  North Atlantic Drift are named only as reasons (T4 currents keys them).
