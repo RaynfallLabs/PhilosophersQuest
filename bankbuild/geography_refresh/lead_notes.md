@@ -574,3 +574,8 @@ stays the place. T4 stays about 72% US ("keep it").
   plateau), Harbin, Yellowknife (subarctic), the humid subtropical pairing,
   Cairo and Venice (different facts from T1's keys). Siberia's taiga stays
   T1's.
+- **T3 wet-and-dry-lands-of-the-tropics keys:** the Masai Mara, Kenya's two
+  rainy seasons, the Sahel, Niamey's one wet season, the harmattan, Lake
+  Chad, Djibouti (the Great Green Wall's eastern end), Somalia's dry land,
+  the Congo Basin (second-largest rainforest). Grokipedia's Serengeti page
+  also carried instructions to the reader (six pages so far; not followed).
