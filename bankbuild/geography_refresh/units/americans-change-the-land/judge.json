@@ -1,0 +1,124 @@
+{
+ "unit": "americans-change-the-land",
+ "questions": {
+  "ea6e33cef0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context places Lake Powell behind Glen Canyon Dam, ground that T4 the-dry-west holds. It is fine here as the reason a lure is wrong.",
+     "fix": "No change. For the lead: T4 the-dry-west keys something new about Lake Powell, not which dam holds it."
+    }
+   ]
+  },
+  "37aafdf9c1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'canals' is a dead choice. The stem asks what these WALLS are called, and a canal is a waterway people dig, which any 5th grader knows from the Erie Canal. Only levees, dams and seawalls are live.",
+     "fix": "Swap 'canals' for 'bluffs': the high natural banks of the Mississippi, which the stem's 'walls of piled earth' rules out only for a child who knows the difference (check). Context: '...a dam crosses a river, a seawall guards a seacoast, and bluffs are natural cliffs along a river.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Animal T4 (genes-and-surroundings) has Louisiana alligators nesting 'on raised banks called levees', so another bank's stem gives the term. That stem only sets a scene, and the levee is G5.H3's own named feature.",
+     "fix": "No change. Noted for the lead."
+    }
+   ]
+  },
+  "2102997d71": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The two units teach each other. the-land-of-the-united-states' final Death Valley question prints 'the Imperial Valley' as a choice and says it 'also dips below sea level'. This context says Death Valley is 'lower', which leans toward that unit's key (the lowest place in North America).",
+     "fix": "'Death Valley is drier still and has no farms; ...' (drop 'lower and')."
+    }
+   ]
+  },
+  "c068db1b95": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'in Florida' and 'South of Lake Okeechobee' give away Florida's one famous wetland. regions-of-the-united-states' final stem already names it ('At its southern tip spreads the Everglades, a vast marsh'). The three lures are out-of-state swamps few 5th graders have heard of. The drainage, the new fact, is never needed to answer.",
+     "fix": "Key what the drainage made, with the Everglades as the hook: 'Canals dug from the late 1800s on drained about half of Florida's Everglades, opening dry land for sugarcane farms and for one city on the south-east coast that grew from about 5,000 people in 1910 into one of the nation's great cities. Which city is it?' ['Miami', 'Tampa', 'Orlando', 'Jacksonville'] (F14; check the 1910 figure). Keep the restoration plan in the context."
+    }
+   ]
+  },
+  "a8450a32e6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only strait among three rivers, and 'the water between Michigan's two peninsulas' describes a strait, a word kinds-of-land-and-water's final teaches at T1. A child can pick it without knowing the bridge.",
+     "fix": "Make the choices one kind: ['the Straits of Mackinac', 'the Strait of Juan de Fuca', 'the Strait of Belle Isle', 'the Strait of Georgia'] (check the names). Context: 'The Straits of Mackinac join Lake Michigan to Lake Huron; the other three straits lie far away, off Washington, Newfoundland and British Columbia.'"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The second sentence opens on a date ('In 1957 a suspension bridge...').",
+     "fix": "'A suspension bridge about five miles long opened there in 1957, and each Labor Day...'"
+    }
+   ]
+  },
+  "216b545bfd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'Before 1900 the water went the other way, through the Great Lakes and down the St. Lawrence to the Atlantic' states our-neighbours-canada-and-mexico's final key: the St. Lawrence carries the Great Lakes' water out to the sea.",
+     "fix": "'Before 1900 the river emptied into Lake Michigan and carried the city's wastes into its own drinking water.'"
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The key is the most famous river in the country, already keyed twice at T1 (the-land-of-the-united-states: 'the Mississippi River'; the-southeast: 'the Mississippi'). From a city in Illinois, 'which great river ... on the way to the sea' lands on the Mississippi with no knowledge of the reversal, and the reversal itself, the wonder, sits in the stem. The gate's no_toddler_recall flag stands.",
+     "fix": "Key the place that was changed: 'Each St. Patrick's Day, crews dye one city's river bright green as it winds between the skyscrapers. Engineers turned the river backward in 1900, so that it flows away from Lake Michigan, the city's drinking water, and carries the city's wastes toward the Mississippi instead. Which river is it?' ['the Chicago River', 'the Milwaukee River', 'the Cuyahoga River', 'the Detroit River']."
+    }
+   ]
+  },
+  "c841e50fbf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'Sod houses were built on the treeless Great Plains, where there was little wood for log walls' gives the-land-of-the-united-states' final key: the nearly treeless grassland where settlers built sod homes because wood was scarce is the Great Plains. The lead's notes bar exactly this.",
+     "fix": "Drop the sentence: the sod choice needs no place. Or: 'Sod walls were cut from thick grassland turf, far from any desert.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Adobe is bricks of clay, sand and straw, shaped in molds and dried in the sun, a way of building the Pueblo peoples used long before Spanish settlers came.' The Pueblo peoples built adobe walls by hand (puddled, in courses) before the Spanish; wooden brick molds came with the Spanish (fact-checker: error).",
+     "fix": "'Adobe is earth, sand and straw mixed with water and dried in the sun. The Pueblo peoples built thick adobe walls by hand long before Spanish settlers came, and the Spanish brought wooden molds that shape it into bricks; since 1957 ...'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'What are walls like these built of?' asks about any thick wall that stores the day's heat. Thick stone or sod walls do that too, so a careful student can defend 'stone' (the fact-checker notes the same).",
+     "fix": "'What are these walls built of?'"
+    }
+   ]
+  },
+  "e8bd59e373": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'marshy shores' lets a child reason to stilts without knowing anything about the Gulf Coast, and 'dug partly underground' is dead on a marsh. 'walled with blocks of sod' is a Great Plains material and is the adobe question's lure too, so at most two choices are live.",
+     "fix": "Drop 'marshy' ('...along the shores of Louisiana and Texas') and use real ways of building from other lands: ['raised high on stilts', 'built over underground storm cellars', 'walled with thick adobe', 'walled with thick stone']. Context: '...Storm cellars suit dry ground inland, and on so low a shore a cellar would flood.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Eight people questions covering G5.H3 and the scope: Hoover Dam and Lake Mead, the Mississippi levees, the Imperial Valley and the All-American Canal, the drained Everglades, the Mackinac Bridge, the reversed Chicago River, adobe, and stilts on the Gulf Coast. The good and the harm are told plainly with no alarm (St. Thomas drowned, the lost marsh, the Salton Sea, the wastes sent downstream), and no answer is keyed twice. No fact is keyed twice across the three units judged together. Three passages hand over FINAL units' keys and must be trimmed: the adobe context's sod houses on the treeless Great Plains (the-land-of-the-united-states), the Chicago context's St. Lawrence carrying the lakes' water to the Atlantic (our-neighbours-canada-and-mexico), and, more mildly, the Imperial context's 'Death Valley is lower'. The Everglades and Chicago keys lean on facts finals already teach: regions' stem names the Everglades as Florida's vast marsh, and the Mississippi is already keyed at T1 by the land unit and the Southeast. Re-key each onto the place that changed. Sod is a lure in two questions (adobe, stilts) and the land unit's hook; the stilts fix removes one. The Mackinac Bridge stands in for the map line's Golden Gate (the-west's key). It is a Michigan-centred example, but its hook (the five-mile bridge and the Labor Day walk) carries it at T1."
+}

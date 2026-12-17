@@ -1,0 +1,83 @@
+{
+ "unit": "living-with-the-land-around-the-world",
+ "questions": {
+  "488ea8b0ab": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History T2 (machu-picchu) keys that Bingham found 'Local families farming and living on the terraces'. This stem's 'Farmers in Peru's Sacred Valley still grow crops on many of them' is a near neighbour of that fact at another site.",
+     "fix": "Move the still-farmed line into the context, and end the stem on the stone-walled staircases."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context defines polders ('low lands won from the water behind banks of earth'), a term units.json gives to T2 people-change-the-land. With the Netherlands stem's 'dikes', T1 now teaches both of T2's terms.",
+     "fix": "No change needed. For the lead: T2 people-change-the-land keys something new about the polders, not the word."
+    }
+   ]
+  },
+  "86c48f70e7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the common-sense default for any crowded island country, and 'crowd onto one kind of land' points at limited flat land. 'high up in the mountains' and 'on its many small outer islands' hold 'most of' 123 million people only for a child who is not thinking, so the question gives way to a logical reply, not to knowing Japan.",
+     "fix": "Stem: '...is home to about 123 million people. Most of them live crowded together on less than a third of the country's land. Where do most people in Japan live?' Choices: ['on plains along the coasts', 'on a high plateau inland', 'in valleys high in the mountains', 'on Hokkaido, its big northern island'] (check Hokkaido's share, about 5 million). Context: add 'Hokkaido is the second-largest island but holds only about one person in twenty-five.'"
+    }
+   ]
+  },
+  "17ac185460": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "All three lures are peoples a US 5th grader has not met, so 'the Inuit' is the only familiar name. natural-regions' tundra question, judged in this batch, also shows the Nenets as reindeer herders in hide tents, which kills that lure for a player who has seen it.",
+     "fix": "Swap 'the Nenets' for a North American Arctic people 5th graders meet in the Native nations unit, such as 'the Aleut', whose winter homes were sod-roofed pit houses (check that none built domed snow houses)."
+    }
+   ]
+  },
+  "b4b4318b9e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'a savanna' is weak beside 'deep in Egypt's Western Desert, part of the Sahara', and 'a wadi' is a word few 5th graders know, so 'a delta' (Egypt's famous green land) is the one strong lure.",
+     "fix": "Swap 'a savanna' for 'a canyon', and give the context a line on it."
+    }
+   ]
+  },
+  "beb98dc821": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "75113eb3f9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "247ca4107f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2c6c20fc01": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "056e5e53be": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The key is a direction that holds for any valley north of the Tropic of Cancer, and the reasoning rests on the Sun's path (5th-grade science's shadow patterns), so the Swiss Alps are only a backdrop. It is fair at T1, and the east lure is a good misconception.",
+     "fix": "Give the place a fact of its own in the stem: 'In Valais, the sunny upper valley of the Rhône in the Swiss Alps, vineyards and farms spread far more widely over...' (F36)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine people questions: the six G5.H5 ways of life (Inca terraces, Japan's coastal plains, the Inuit's snow houses, a Sahara oasis, Venice, the Netherlands) plus the lead's Greenland, Mongolia and Swiss Alps. Each answer is a people, a place or a way of farming or building, with the peoples told as living peoples, not relics, and no answer is keyed twice. Moving the Swiss key from the summer pastures (two economics stems) to the sunny slopes is sound. Egypt's Nile valley is rightly left to history and T3. No fact is keyed twice across the three units judged together. The Greenland question is sound, but natural-regions' tundra and ice-cap contexts give its hook and its coast; those contexts are to be trimmed on that side (see its judge). For the lead: this unit's contexts and stems now teach T2 people-change-the-land's terms (the Netherlands stem defines dikes; the terraces context defines polders), so T2 keys something deeper. History T2's Genghis Khan stem has a 'felt tent on the Mongolian steppe'; the Mongolia question stands because the borders, not the tent, decide it (Kazakh and Kyrgyz herders use yurts too). Cooking's Inuit key (polar-bear liver) is a different fact."
+}

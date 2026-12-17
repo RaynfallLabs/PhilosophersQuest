@@ -307,3 +307,12 @@ stays the place. T4 stays about 72% US ("keep it").
   T4 why-the-worlds-great-cities-stand-where-they-do may key what Singapore's
   site guards (the Strait of Malacca), not "which city stands at the tip of
   the Malay Peninsula", which T1's stem has already said.
+- **The world's natural regions (T1)** keys each biome by a named place: the
+  rainforest (the Congo), savanna (the Serengeti), desert (Australia's Red
+  Centre), prairie (Iowa), steppe (Kazakhstan, the Soyuz landings), temperate
+  forest (Vermont), taiga (Siberia), tundra (the Yamal) and ice cap
+  (Antarctica). Final units trimmed for it on 2026-12-16: natural-wonders'
+  Uluru stem and card say "plains", not "desert"; great-mountains' Urals
+  context says "grasslands", not "steppes". Greenland is living-with-the-
+  land's key, so the natural-regions contexts do not describe Greenland's ice
+  and ice-free coast.

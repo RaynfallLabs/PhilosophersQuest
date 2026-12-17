@@ -1,0 +1,134 @@
+{
+ "unit": "the-worlds-natural-regions",
+ "questions": {
+  "4b5c05e872": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'the Amazon of South America is the other great rainforest near the equator' says there are only two. The rainforests of South-East Asia and New Guinea are great equatorial rainforests too (the fact-checker flags the same line).",
+     "fix": "'...and the Amazon of South America is another great rainforest near the equator.' Give no rank: the Amazon as the largest is natural-wonders-of-the-world's key, and the Congo's rank is T3's."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two final units already print this key. natural-wonders-of-the-world shows 'the Congo rainforest' as a choice, and its context calls it the second largest. T3 why-the-dry-places-are-dry's contexts say 'the rainforests of the Congo' twice (a higher tier may do that).",
+     "fix": "No change here: the scope and T3's not_here give the Congo to this unit. The lead may swap natural-wonders' choice for one that names no place this unit uses (for example 'the New Guinea rainforest'; check it)."
+    }
+   ]
+  },
+  "099158527e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Context: 'The steppe and the prairie ... lie ... in Europe and Asia and in North America' teaches the keys of this unit's prairie and steppe questions. It is allowed for a named set (lead notes, Cards), but it gives away more than this question needs.",
+     "fix": "'The steppe and the prairie are grasslands too, but they lie far from the tropics, where winters are cold, and a desert is far too dry for so much grass.'"
+    }
+   ]
+  },
+  "94e6c97ffa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'only about 6 inches (150 mm) of rain falls there in an average year' is the dry end of the range. Grokipedia's Central Australia gives 150 to 250 mm, and Alice Springs, the Red Centre's own town, averages about 280 mm (11 in) (the fact-checker marks it uncertain). The figure also sets the Red Centre against T2 great-deserts-of-the-world's 'under about 10 inches' key.",
+     "fix": "'The Red Centre is desert, where very little rain falls in most years.' Use no figure."
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The School of the Air hook tells of remoteness, not dryness, and the stem gives no clue about rain. A child picks 'the desert' from the word 'Outback' rather than from anything the stem says about the land.",
+     "fix": "End the temperature sentence '..., yet some winter nights fall below freezing, and little rain falls there in most years.' (F10: 'very dry')."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "natural-wonders-of-the-world's final Uluru stem already calls the middle of Australia 'the flat red desert', which hands over this key.",
+     "fix": "For the lead: trim that stem to '...above the flat red plains in the middle of Australia'."
+    }
+   ]
+  },
+  "4db747d42d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'farms of corn and soybeans now cover most of it' ties Iowa to corn. That hands over where-americans-live-and-work's final key: Iowa at the heart of the Corn Belt, with a Field of Dreams stem and Cotton, Rice and Wheat Belt choices.",
+     "fix": "'...and farm fields now cover nearly all of it.'"
+    }
+   ]
+  },
+  "341c65caed": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "great-mountains-of-the-world's final Urals context says the range runs 'south to the steppes of Kazakhstan', which hands over this key word for word.",
+     "fix": "For the lead: trim that context to '...south to the grasslands of Kazakhstan'. This question can stand as it is."
+    }
+   ]
+  },
+  "252fa57a24": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the tropical rainforest' is ruled out by its own word against 'winters cold and snowy', and any child who knows the tundra is treeless rules it out against 'hillsides of maples and birches'. That leaves the taiga as the only live lure.",
+     "fix": "Choices: ['the temperate forest', 'the taiga', 'the tundra', 'the steppe']. Context: 'The taiga's trees are mostly evergreens with needles, the tundra has no trees, and the steppe is a dry grassland with few trees.'"
+    }
+   ]
+  },
+  "2b79d56c6c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fd3c9f5381": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'the ice cap of Antarctica and most of Greenland is too cold for any plant' gives the hook that living-with-the-land-around-the-world's Greenland question is built on ('Ice covers about four-fifths of one great island of the far north... Which island?', with Iceland as its lure). Both units are in this batch.",
+     "fix": "'...and the ice cap of Antarctica is too cold for any plant.'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The stem and context present the Nenets as reindeer herders in hide tents (chum). living-with's Inuit question uses 'the Nenets' as a lure for snow-house builders, so a player who has seen this question can rule that lure out.",
+     "fix": "Keep this hook. The living-with judge suggests swapping that lure."
+    }
+   ]
+  },
+  "fb8ab4dc7e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'A vast frozen sheet buries about 98 percent of Antarctica' restates 'the ice cap' (frozen sheet = ice cap). 'No plant of any kind grows there' rules out all three wrong choices, each a region of plants. A child who knows only the word 'ice' gets it, so the answer can be worked out from the stem's own words, which the T1 naming allowance does not cover.",
+     "fix": "Drop both clauses and let the warmest-month fact separate the ice cap from the tundra: 'Even on the warmest day ever recorded at the South Pole, the air stayed far below freezing, and even its warmest month averages about -27°C (-17°F). Which natural region covers nearly all of Antarctica?' (F25). Keep the choices; move the 98 percent into the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'No plant of any kind grows there': the South Pole station grows vegetables in a greenhouse, so this is true only of wild plants (the fact-checker marks it an error).",
+     "fix": "The fix above drops the clause. If it stays: 'and no wild plant grows there'."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context gives both halves of living-with's Greenland key in one place: 'Antarctica and most of Greenland lie in the ice cap region' and the tundra 'grows on ice-free Arctic land such as Greenland's coasts' (an island mostly under ice, with its towns on the coast).",
+     "fix": "'Antarctica lies in the ice cap region, where even the warmest month stays below freezing and the land lies under a vast sheet of ice that buries about 98 percent of it. The tundra, with its mosses and low shrubs, grows on ice-free land around the Arctic Ocean.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine climate questions, one for each region in G5.C3 and the scope: rainforest (the Congo), savanna (the Serengeti), desert (the Red Centre), prairie (Iowa), steppe (Kazakhstan), temperate forest (Vermont), taiga (Siberia), tundra (the Yamal) and ice cap (Antarctica). No answer is keyed twice, and no animal or adaptation is keyed. The hooks are strong (School of the Air, Soyuz, the foliage capital, 'the end of the land'), and the Siberia question teaches a real misconception well. No fact is keyed twice across the three units judged together. The cross-unit leak runs from here to living-with: the tundra and ice-cap contexts give Greenland's ice and ice-free coast (fixes above). In the other direction, three final units hand over keys of this unit; the lead can trim them: natural-wonders' Uluru stem ('flat red desert in the middle of Australia', desert), great-mountains' Urals context ('steppes of Kazakhstan', steppe) and natural-wonders' choice 'the Congo rainforest' (rainforest). Within the unit, the prairie and steppe questions are two sides of one fact (the temperate grassland's name by continent), and each context teaches the other's key. That is allowed as a named set, but the savanna context need not add to it. The rainforest and ice-cap answers are close to what a young child knows (the rainforest is hot and wet; Antarctica is ice): keep their stems free of words that restate the label. Other banks name 'the African savanna', 'the Arctic tundra' (animal), 'the remote taiga near the Tunguska River' (trivia) and Great Plains 'prairie' (history, and the land unit's final stem) only as settings; none keys a region, so the lanes hold."
+}
