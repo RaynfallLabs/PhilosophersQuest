@@ -478,3 +478,9 @@ stays the place. T4 stays about 72% US ("keep it").
 - **Map scale:** T2 maps-that-show-one-theme keys "large-scale" (by Rome);
   T3 maps-that-show-change keys what its Fez map shows, never "large-scale"
   or "small-scale" again.
+- **T3 Africa's countries and cities keys:** Abuja (Aso Rock), Lagos
+  (lagoon islands), Algeria (largest by area), Brazzaville (facing
+  Kinshasa), Ethiopia (most populous landlocked), Pretoria (one of three
+  capitals), Lesotho (all above 1,000 m), Marrakesh (Red City), Table
+  Mountain, The Gambia (river-shaped). Madagascar, Nairobi and Fez are
+  left to other units.

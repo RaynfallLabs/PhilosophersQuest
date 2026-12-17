@@ -1,0 +1,96 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "9cd7869b86": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"riyadh\""
+   ]
+  },
+  "7520f1234b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"ankara\""
+   ]
+  },
+  "cab443735e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"damascus\""
+   ]
+  },
+  "bf674b47de": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.50 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "tell:stem_echoes: answer text appears verbatim in the stem"
+   ]
+  },
+  "28989c3832": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.22 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "d41af84668": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "56b30774ad": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=140 jaccard=1.00"
+   ],
+   "info": [
+    "voice: short(38<40)"
+   ],
+   "flag": []
+  },
+  "317fc3a2a3": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "918c4e30d9": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "97fe48f6fd": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(72>70)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
