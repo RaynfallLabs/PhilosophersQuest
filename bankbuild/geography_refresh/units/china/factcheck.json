@@ -342,7 +342,225 @@
      "note": "All three confirmed (Grokipedia pages for each). Guilin's karst is not described, as the lane note requires."
     }
    ]
+  },
+  "2b08edcdbf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Huang He (Yellow River) makes the great loop round the Ordos",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ordos_Loop",
+     "note": "The Ordos Loop is the Yellow River's bend round the Ordos Plateau; Grokipedia Yellow River: 'a dramatic loop around the Ordos Plateau'."
+    },
+    {
+     "claim": "Stem: it flows north for about 640 km into Inner Mongolia, then turns east",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ordos_Loop",
+     "note": "Turns north in Ningxia near Zhongning and 'runs northwards about 640 kilometers'; turns east in Inner Mongolia and runs about 320 km."
+    },
+    {
+     "claim": "Stem: then turns sharply south to form the border between Shanxi and Shaanxi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yellow_River",
+     "note": "'The river then turns sharply southwards to form the border between Shanxi and Shaanxi'; Ordos Loop: the Lüliang Mountains 'force it sharply southwards'."
+    },
+    {
+     "claim": "Stem: inside the loop lies the Ordos Plateau, crossed by the Ming Great Wall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ordos_Loop",
+     "note": "The Ming Great Wall 'cuts southwesterly across the center of the Ordos region'."
+    },
+    {
+     "claim": "Wrong choices: the Yangtze (Chang Jiang), the Amur (Heilong Jiang), the Pearl (Zhu Jiang) make no loop into Inner Mongolia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yangtze",
+     "note": "Yangtze: Chang Jiang, flows east across central China to the sea near Shanghai (Grokipedia); Amur: Heilong Jiang, the border of the Russian Far East and Northeast China (Wikipedia, for part of its course); Pearl: Zhujiang, through Guangzhou to the South China Sea (Wikipedia)."
+    },
+    {
+     "claim": "Context: about 5,464 km long, China's second-longest river",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yellow_River",
+     "note": "'approximately 5,464 kilometers'; 'China's second-longest river and the world's sixth-longest river system'. Wikipedia agrees."
+    },
+    {
+     "claim": "Context: rises in the Bayan Har Mountains of Qinghai, reaches the Bohai Sea in Shandong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yellow_River",
+     "note": "Source in the Bayan Har Mountains, Qinghai (Grokipedia: 'on the Qinghai-Tibet Plateau in Qinghai province'); mouth at Kenli County, Shandong."
+    },
+    {
+     "claim": "Context: the Hukou Waterfall pours on the stretch between Shanxi and Shaanxi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hukou_Waterfall",
+     "note": "'located at the intersection of the provinces of Shanxi and Shaanxi'."
+    },
+    {
+     "claim": "Lane: no stem or context keys the river's yellow silt or its raised bed (history's keys)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yellow_River",
+     "note": "Neither is mentioned; the river is keyed by its course only."
+    }
+   ]
+  },
+  "365d22492f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Ulaanbaatar is the coldest national capital on Earth (checked as of December 2026)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Nuuk",
+     "note": "True of the capitals of sovereign states: Wikipedia, 'the coldest national capital in the world' and 'the coldest capital city in the world by average yearly temperature'; Grokipedia, 'the coldest capital city globally by average temperature'; Astana is second ('the second-coldest national capital in the world after Ulaanbaatar'). But Nuuk, capital of Greenland, averages -0.9 C a year (Wikipedia, 1991-2020), colder than Ulaanbaatar's 0.2 C (Wikipedia, 1991-2020) and level with Grokipedia's -0.8 C. Greenland is still an autonomous territory within the Kingdom of Denmark in late 2026 (Grokipedia Greenland: the 2026 US-Denmark-Greenland security agreement 'recognizes the sovereignty and territorial integrity' of the two), so Nuuk is not a sovereign capital, but a 'national capital' of the Greenlandic nation could be argued. Fix, true for all: 'The coldest capital of any independent country stands...' (the Ulaanbaatar January mean, -21.3 C against Nuuk's -7.5 C, also keeps it the coldest in winter)."
+    },
+    {
+     "claim": "Stem: about 1,350 m up in the valley of the Tuul River, far inland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ulaanbaatar",
+     "note": "'approximately 1,350 meters'; 'in a valley along the Tuul River'. Wikipedia: 1,350 m (its lead says about 1,300 m; its station 1,303 m), 'in a valley on the Tuul River'. Mongolia is landlocked."
+    },
+    {
+     "claim": "Stem: January averages about -20 C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ulaanbaatar",
+     "note": "Wikipedia -21.3 C (1991-2020); Grokipedia -19.4 C (text) and -20.8 C (table). 'About -20 C' holds for all."
+    },
+    {
+     "claim": "Stem: the year as a whole averages about freezing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ulaanbaatar",
+     "note": "Wikipedia 0.2 C (1991-2020); Grokipedia -0.8 C."
+    },
+    {
+     "claim": "Stem: nearly half of its country's people live in the city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ulaanbaatar",
+     "note": "Grokipedia: 'nearly half of Mongolia's total inhabitants' (about 48% of 3.53 million); Wikipedia: 'almost half of the country's total population' (1,796,045 in 2025)."
+    },
+    {
+     "claim": "Wrong choices: Astana, Reykjavík, Ottawa are milder",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Astana",
+     "note": "Annual means (1991-2020, Wikipedia): Astana 3.9 C, Reykjavík 5.1 C, Ottawa 6.5 C; all warmer than Ulaanbaatar."
+    },
+    {
+     "claim": "Context: at the foot of Bogd Khan Mountain; coldest January mornings fall to between -36 and -40 C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ulaanbaatar",
+     "note": "Bogd Khan rises to the south of the city; coldest January temperatures 'are between -36 and -40 C', usually just before sunrise. Grokipedia: minima routinely below -30 C, can reach -40 C."
+    },
+    {
+     "claim": "Context: Astana, Kazakhstan's capital, is the second-coldest, with a year averaging about 4 C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Astana",
+     "note": "'the second-coldest national capital in the world after Ulaanbaatar'; annual mean 3.9 C (1991-2020)."
+    },
+    {
+     "claim": "Context: Reykjavík, the northernmost national capital, averages about 5 C",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+     "note": "5.1 C is right. But Wikipedia says 'the world's northernmost capital of a sovereign state', and Nuuk is farther north (Wikipedia Nuuk: 'the world's northernmost capital, a few kilometres farther north than Reykjavík'). Fix: 'Reykjavík, the northernmost capital of an independent country'."
+    },
+    {
+     "claim": "Context: Ottawa about 6 C",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Ottawa",
+     "note": "Ottawa's annual mean is 6.5 C (1991-2020 normals, Ottawa airport); 'about 6 C' rounds the wrong way. Fix: 'Ottawa about 6.5 C'."
+    }
+   ]
+  },
+  "5a770f80c0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Beijing, onto which spring gales from the north-west sweep dust from the Gobi across the Mongolian steppe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beijing",
+     "note": "Grokipedia: 'frequent gales from the northwest fueling dust storms originating from the Gobi Desert and Mongolian steppes', 'peaking in April'; Wikipedia: 'sandstorms blowing in from the Gobi Desert across the Mongolian steppe'. Descriptive, no alarm."
+    },
+    {
+     "claim": "Stem: in April 2002 a single storm dropped nearly 50,000 tons of dust on it before moving on to Korea and Japan",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Beijing",
+     "note": "Only one source found: Wikipedia ('In April 2002, one dust storm alone dumped nearly 50,000 tons of dust onto the city before moving on to Japan and Korea'), citing CNN, 'More than a dust storm in a Chinese teacup', 4 April 2002. The CNN page could not be opened (timeout, then HTTP 451); Grokipedia's Beijing and Asian Dust pages give neither the storm nor the tonnage; WebSearch's allowance was spent. A story dated 3-4 April 2002 may describe a storm of late March, so even the month is unconfirmed. Fix: drop the 2002 sentence, or say 'a single spring storm can drop tens of thousands of tons of dust on the city' only if a second source is found; the 2006 count and the drift to Korea and Japan can carry the stem."
+    },
+    {
+     "claim": "Stem: in the first four months of 2006 at least eight such storms blew in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beijing",
+     "note": "Wikipedia: 'In the first four months of 2006 alone, there were no fewer than eight such storms', citing BBC News, 'Beijing hit by eighth sandstorm', 17 April 2006 (the headline agrees; the BBC page itself could not be fetched). Grokipedia adds a recent figure: 11 dusty days in Beijing's first four months of 2023."
+    },
+    {
+     "claim": "Wrong choices: Shanghai, Guangzhou, Chengdu are not the city these Gobi dust storms strike",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sichuan_Basin",
+     "note": "Shanghai on the east coast at the Yangtze mouth, Guangzhou on the Pearl River in the far south, Chengdu on the Chengdu Plain in the Sichuan Basin, 'hemmed in by encircling mountain systems' in south-western China."
+    },
+    {
+     "claim": "Context: the dust storms peak in April, and the clouds often drift on east to Korea and Japan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Asian_Dust",
+     "note": "Grokipedia Beijing: 'peaking in April'; Asian Dust: events peak March to May, dust reaches Korea in about 1 to 2 days and Japan in 2 to 3."
+    },
+    {
+     "claim": "Context: Chengdu in the Sichuan Basin, ringed by mountains in the south-west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sichuan_Basin",
+     "note": "'a major lowland sedimentary depression in southwestern China', ringed by the Qinling-Daba ranges, the Tibetan Plateau and the Yungui highlands; Chengdu named in it."
+    }
+   ]
+  },
+  "b33cfc1fe5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Xinjiang, China's largest region, about a sixth of the country, in the far north-west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xinjiang",
+     "note": "'the largest provincial-level division', 1.66 million km2, 'one-sixth of the country's land area'. Named as a region of China without comment, per the framing note."
+    },
+    {
+     "claim": "Stem: it borders eight countries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xinjiang",
+     "note": "Mongolia, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan, Pakistan and India (Grokipedia and Wikipedia). The Pakistan and India borders run through parts of Kashmir that India and China contest; the count of eight holds either way, and the stem names no line."
+    },
+    {
+     "claim": "Stem: within it, not far from the border with Kazakhstan, lies the point on all Earth's land farthest from any ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility",
+     "note": "Wikipedia: 'located in northwestern China, near the Kazakhstan border', in Xinjiang, and 'the farthest possible point on land from the ocean anywhere on Earth'. Grokipedia: EPIA1 near the Kazakhstan border in the Junggar Basin, 'the most remote point on the planet's largest landmass'; its other continental poles are all nearer the sea."
+    },
+    {
+     "claim": "Stem: some 2,500 km from the nearest coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pole_of_inaccessibility",
+     "note": "2007 study (Garcia-Castellanos and Lombardo): 2,510 +/- 10 km and 2,514 km (Wikipedia, Grokipedia); an older calculation gave 2,645 km. 'Some 2,500 km' fits the current figure; 'more than 2,500 km' would hold for the old one too."
+    },
+    {
+     "claim": "Wrong choices: Tibet, Inner Mongolia, Qinghai are smaller and hold no such point",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Autonomous_regions_of_China",
+     "note": "Xinjiang 1,665,000 km2, Tibet 1,228,000, Inner Mongolia 1,183,000; Qinghai 720,000 (Wikipedia Provinces of China). None borders eight countries."
+    },
+    {
+     "claim": "Context: Xinjiang about 1.66 million km2, split by the Tian Shan into Dzungaria (north) and the Tarim Basin (south)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xinjiang",
+     "note": "1,660,001 km2; the Tian Shan 'separates the northern Dzungarian Basin from the southern Tarim Basin'."
+    },
+    {
+     "claim": "Context: its capital, Ürümqi, is the city farthest from any sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi",
+     "note": "'has earned a place in the Guinness Book of Records as the most remote city from any sea in the world', about 2,500 km from the nearest coastline. A fixed geographic record, not one a building boom can break."
+    },
+    {
+     "claim": "Context: Tibet, about 1.23 million km2, is China's second-largest region, with Inner Mongolia close behind; Qinghai about 720,000 km2",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Tibet_Autonomous_Region",
+     "note": "Second-largest is right, and Inner Mongolia (1,183,000 km2) is close behind. But Tibet's area differs: 1,228,400 km2 (Grokipedia lead; Wikipedia 1,228,000) against 1,202,800 km2, a Tibet government figure Grokipedia also cites. Fix, true for both: 'Tibet, about 1.2 million km2'. Qinghai 720,000 km2 is right (Wikipedia Provinces of China)."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "WebSearch's allowance was already spent (no search ran); every check was read on a direct page with WebFetch (Grokipedia first, then Wikipedia, the Hong Kong AFCD, UNESCO's geopark page, TravelChinaGuide). Britannica, BBC and CNN could not be fetched; the CIA World Factbook was not used. Source conflicts: (1) Xi'an's wall: 13.74 km round in Grokipedia, Wikipedia's Fortifications of Xi'an and TravelChinaGuide, but 11.9 km in Wikipedia's Xi'an article; 'nearly 14 km' fails the second, so say 'about 12 to 14 km round' or 'more than 11 km round', or drop the figure. (2) The Three Gorges' length: Grokipedia 'roughly 200 km', 'over 193 km' and 'approximately 120 km'; Wikipedia '193 miles (311 km)' (evidently km mislabelled) and 'about 120 km', its gorges summing to about 119 km. The draft rightly gives no length; if one is wanted: 'the gorges themselves run about 120 km, on a stretch of about 200 km from Baidicheng to Yichang'. (3) Zhangye: 322 km2 (Wikipedia, the national geopark) against about 1,290 km2 (UNESCO's Global Geopark, designated 2020; Wikipedia says 2019). (4) Ulaanbaatar's record holds among sovereign capitals as of December 2026, but Nuuk (Greenland, still an autonomous territory of the Kingdom of Denmark) is colder by yearly mean and farther north than Reykjavík: say 'of any independent country' in both places. (5) Beijing's 2002 storm of nearly 50,000 tons rests on Wikipedia alone (citing a CNN story of 4 April 2002 that could not be opened). Framing: Tibet and Xinjiang are named as regions of China without comment; Taiwan appears nowhere; climate lines are descriptive. Lanes: no stem or context names the Three Gorges Dam, Victoria Harbour, Pudong's 1990 farmland, the Huang He's silt or raised bed, or Guilin's karst."
 }

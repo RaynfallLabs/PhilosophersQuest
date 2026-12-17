@@ -507,3 +507,7 @@ stays the place. T4 stays about 72% US ("keep it").
   (its loop round the Ordos; history keys its yellow silt and its raised
   bed), Ulaanbaatar (coldest capital), Beijing (spring dust), Xinjiang. The
   North China Plain is left to the crowding unit.
+- **T3 japan-and-korea keys:** Sapporo (Snow Festival), Kyoto, Seoul (near
+  the guarded strip), Gyeongju, Honshu, the Seto Inland Sea, Jeju Island
+  (Hallasan), the Yellow Sea, Okinawa (warm enough for coral). T1 keeps
+  Fuji and the coastal plains.
