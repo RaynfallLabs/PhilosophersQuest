@@ -1,0 +1,101 @@
+{
+ "unit": "the-great-plains",
+ "questions": {
+  "7058cd3cf2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2119a9dafd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'the Indiana Dunes' is the weakest choice: the stem gives 'a quarter of one Plains state' and cattle ranches, and the Indiana Dunes are a strip of Lake Michigan shore. It is still a lure by name, so polish.",
+     "fix": "Optional: swap it for a dune field of a Plains state, such as the Monahans Sandhills of Texas (check it is not larger)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The fact-checker could not confirm the official form (Sand Hills or Sandhills). T1 the-midwest's final writes 'Sand Hills'.",
+     "fix": "Keep 'the Sand Hills' to match T1 unless the lead rules otherwise."
+    }
+   ]
+  },
+  "afead85b5c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The opening 'Covered wagons bound for Oregon, California and Utah followed one river' nearly repeats the-dry-west's Humboldt stem ('Wagon trains bound for California followed one river'); both key a river the wagons followed, so the two read as twins.",
+     "fix": "Open on the saying instead: ''A mile wide and an inch deep', the emigrants said of the river their wagons followed west across Nebraska for hundreds of miles. It spreads ...'."
+    }
+   ]
+  },
+  "6d8641f1a2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2f40b672af": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "199ffdef29": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'watered by a long sprinkler arm turning on a pivot at its centre' is almost word for word T3 maps-that-show-change's Wadi as Sirhan stem ('a long sprinkler arm turning round a pivot at its centre'). The two read as twins, and this stem's next sentence (the wells draw water held underground) tells a T3 player what waters such circles, which strikes two of T3's choices (desalinated seawater, Euphrates water).",
+     "fix": "Rewrite the picture in new words and keep the pivot out: 'Seen from an airplane, the farmland of western Kansas, Nebraska and the Texas Panhandle is dotted with thousands of green circles of corn, wheat and cotton. Wells beneath them draw water held in sand and gravel under parts of eight states, from South Dakota to Texas.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the Floridan Aquifer' is a dead choice: its name says Florida, and the stem places the water from South Dakota to Texas. Only three choices are live.",
+     "fix": "Swap it for an aquifer a student could place on the plains or beside them, such as the Trinity Aquifer of Texas (check), never one that also lies under the High Plains."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'the wells draw water faster than rain refills it' echoes T3's slow-refill lesson (fossil water) and leans into science's how-aquifers-fill lane.",
+     "fix": "Write 'In south-western Kansas and the Texas Panhandle the wells have drawn the water down and levels have fallen, while in parts of Nebraska they have risen since 1980.' The farms stay named; no alarm, no verdict."
+    }
+   ]
+  },
+  "8f41b37b51": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7c71651b2b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'the plains at the foot of the Rocky Mountains' is narrower than the land James judged (the fact-checker: from about the middle of the plains west to the foothills).",
+     "fix": "Optional: 'judged the plains east of the Rocky Mountains almost wholly unfit for farming'."
+    }
+   ]
+  },
+  "eba67f4875": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Two sandstone buttes' sharpens the source: the Pawnee Buttes are soft clay-rich rock under a cap of harder sandstone and conglomerate (fact-checker: uncertain).",
+     "fix": "Write 'Two buttes capped with sandstone, each about 300 feet tall, rise over its open land'."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context's 'roughly along a meridian about halfway across the plains' is loose: the dry line lies a third to a half of the way across in Kansas and Nebraska and only about a quarter of the way in places (fact-checker: uncertain). No degree number is printed, so ruling 4 holds.",
+     "fix": "Write 'roughly along a meridian that runs down the plains from the Dakotas to Texas, the rain falls below about 20 inches, and west of it farmers often must water their crops'. Print no number."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, nine keys, none keyed by mountains-gaps-and-passes or americas-coasts-harbors-and-islands, and no stem or context here hands over either unit's keys. The Great American Desert's context names the Great Basin Desert and the Great Salt Lake Desert; the-dry-west (in review) keys the Colorado Plateau, Bryce Canyon, Zion, the Humboldt, the Great Basin Desert's snow, Lake Bonneville, Crater Lake, Lake Powell, the Owens Valley and the Gulf of California, and that line hands over none of them (the-dry-west's own stems name the Great Basin Desert and the Great Salt Lake). The Ogallala near-twin of T3 is flagged at 199ffdef29; its framing holds (falling water told descriptively, farms named, levels rising in parts of Nebraska told too, no alarm, no verdict). The Platte stem twins the-dry-west's Humboldt opening (afead85b5c); with the mountains unit's South Pass there are three 'wagons bound west' openings in T4: vary them. 'Seen from an airplane' opens both the Ogallala stem and the cooking bank's San Francisco Bay salt ponds stem, and americas-coasts' delta stem opens 'Seen from above': vary one. Nebraska is named in five stems of this unit, but the Nebraska question rests on Arbor Day and the hand-planted forest, so none hands it over; 'grass-covered dunes' and the Sand Hills question do not give each other away. Courthouse Rock is a wrong choice in both Chimney Rock and Scotts Bluff questions, and neither names the other's key: fine. Chimney Rock's diary record rests on Grokipedia (NPS unreachable, per the fact-checker): worded as a count of mentions, it holds. Lanes: no question keys the bison, prairie dogs or cranes (animal), Stephen Long or Zebulon Pike as men, the Oregon Trail's people (history), how aquifers fill (science), the Dust Bowl (weather-that-shaped-settlement) or the tallgrass share left (making-a-living). Strands match the plan (land 5, climate 2, people 2). Ruling 4 holds: no latitude or longitude number anywhere. No singular they."
+}

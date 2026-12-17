@@ -742,3 +742,5 @@ stays the place. T4 stays about 72% US ("keep it").
   California (the Colorado's dry mouth). Grokipedia's Great Basin Desert and
   Lake Bonneville pages carried reader-addressed text (not followed).
 - Grokipedia's Assateague Island page carried reader-addressed text (not followed). Fort Jefferson begun 1846 (NPS); 'largest masonry structure in the Americas' only as the NPS's claim (Cholula is larger).
+- **For the dry West's revise:** its Humboldt context ('to South Pass') hands over the mountains unit's South Pass key: drop it (judge of mountains, plains, coasts).
+- Grokipedia's Owens Lake page carried reader-addressed text (not followed). The dry West's Colorado question must key the dry mouth, not the gulf's name (two T1 contexts teach it).

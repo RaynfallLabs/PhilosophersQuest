@@ -2,7 +2,7 @@
  "unit": "the-dry-west",
  "questions": {
   "e19a88c3d9": {
-   "verdict": "ok",
+   "verdict": "uncertain",
    "checks": [
     {
      "claim": "Key: the Colorado Plateau, about 130,000 square miles, a land of canyons, mesas, buttes and arches",
@@ -24,9 +24,9 @@
     },
     {
      "claim": "Monument Valley's sandstone buttes rise from the Colorado Plateau",
-     "result": "ok",
+     "result": "uncertain",
      "source": "https://en.wikipedia.org/wiki/Monument_Valley",
-     "note": "'Monument Valley is part of the Colorado Plateau'; 'a cluster of sandstone buttes'. Its buttes are T1 kinds-of-land-and-water's key; here a hook only."
+     "note": "True ('Monument Valley is part of the Colorado Plateau'; 'a cluster of sandstone buttes'). Lane flag, not a fact error: the stem states that Monument Valley's towers are buttes, which is T1 kinds-of-land-and-water's key (the Mittens: 'a butte'), and units.json not_here gives 'Monument Valley's buttes' to T1. Fix: 'and the red rock towers of Monument Valley rise from it too'."
     },
     {
      "claim": "Context: parts of Utah, Colorado, Arizona and New Mexico; about nine-tenths drained by the Colorado and its branches; nickname Red Rock Country",
@@ -124,9 +124,9 @@
     },
     {
      "claim": "Wrong choices: Arches, Grand Canyon (to the south in Arizona), Capitol Reef",
-     "result": "ok",
+     "result": "uncertain",
      "source": "https://en.wikipedia.org/wiki/Colorado_Plateau",
-     "note": "None holds the Narrows. Hand-over flag (lead's note): the context line 'The Grand Canyon lies to the south in Arizona' states T1 regions-of-the-united-states's key (Arizona, for the Grand Canyon). A T4 context naming a T1 fact is mild; if the lead wants it clean, write 'The Grand Canyon lies to the south'."
+     "note": "None holds the Narrows; true that the Grand Canyon lies to the south in Arizona. Lane flag, not a fact error: units.json not_here gives 'the Grand Canyon in Arizona' to T1 regions-of-the-united-states (key Arizona). Fix: 'The Grand Canyon lies to the south'."
     }
    ]
   },
@@ -355,7 +355,7 @@
    ]
   },
   "7dea5f34ba": {
-   "verdict": "ok",
+   "verdict": "uncertain",
    "checks": [
     {
      "claim": "Rainbow Bridge, about 290 feet high, one of the largest natural bridges known on Earth",
@@ -404,9 +404,133 @@
      "result": "ok",
      "source": "https://en.wikipedia.org/wiki/Flaming_Gorge_Reservoir",
      "note": "'The lake straddles the Utah-Wyoming border.'"
+    },
+    {
+     "claim": "Lane (lead): context names Lake Mead behind Hoover Dam",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/americans-change-the-land/final.json",
+     "note": "True, but the context's 'after Lake Mead downstream behind Hoover Dam' hands over T1 americans-change-the-land's key (Hoover Dam ... Which lake? Lake Mead); not_here gives Hoover Dam and Lake Mead to T1. Fix: 'after Lake Mead downstream'."
+    }
+   ]
+  },
+  "1cfa645415": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Owens Valley, a long, dry valley of eastern California",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Owens_Valley",
+     "note": "'an arid valley of the Owens River' in eastern California, east of the Sierra Nevada, west of the White and Inyo Mountains; 75 miles long."
+    },
+    {
+     "claim": "A steam barge carried silver from the mountain mines in the 1870s across the lake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Owens_Lake",
+     "note": "The Bessie Brady, launched 1872, hauled charcoal to the smelters and returned with silver and lead ingots from the Cerro Gordo mines; Grokipedia: steamers carried silver ingots."
+    },
+    {
+     "claim": "A lake of more than 100 square miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Owens_Lake",
+     "note": "Wikipedia: 'around 280 square kilometres (110 mi2)'; Grokipedia: roughly 108 square miles. (Grokipedia's Owens Lake page carried reader-addressed instructions; not followed.)"
+    },
+    {
+     "claim": "From 1913 an aqueduct about 233 miles long carried the valley's river south to Los Angeles; the lake dried in the 1920s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct",
+     "note": "Opened November 1913 (ceremony 5 November); first aqueduct '233 mi (375 km)'; Owens Lake 'completely emptied by 1926' (https://en.wikipedia.org/wiki/Owens_Valley); Grokipedia gives dates from 1924 to 1926, all in the 1920s."
+    },
+    {
+     "claim": "Los Angeles a fast-growing city short of water; about 100,000 people in 1900, more than 1.2 million in 1930",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Los_Angeles_Aqueduct",
+     "note": "Grokipedia: 1900 'around 100,000'; 1930 1,238,048; 'escalating water shortages', local ditches and wells often failed in dry periods."
+    },
+    {
+     "claim": "Context: runs downhill by gravity alone; still brings about a third of the city's water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Owens_Valley",
+     "note": "Wikipedia (Los Angeles Aqueduct): 'uses gravity alone to move the water'; Wikipedia (Owens Valley): 'the source of one-third of the water for the city'; Grokipedia 35 to 40 percent. The share varies with the Sierra snowpack year to year; 'about a third' survives."
+    },
+    {
+     "claim": "Context: farmers and ranchers lost the river; most sold their land to the city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Owens_Valley",
+     "note": "'Most farmers sold their land between 1905 and 1925'; Grokipedia: the city held about 90% of the valley's acreage by 1926. Each side's need is named, no villain: the framing note is met."
+    },
+    {
+     "claim": "Context: the dry bed became the largest single source of dust pollution in the country; the city now covers large parts with shallow water, plants and gravel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Owens_Lake",
+     "note": "'the largest single source of dust pollution in the United States' (as of 2013); LADWP shallow-floods 27 square miles, with managed vegetation and gravel; Grokipedia: about 48.6 square miles of controls, a 99.4% cut in dust."
+    },
+    {
+     "claim": "Context and wrong choices: the Imperial and Coachella valleys have Colorado River water carried in; Death Valley",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Coachella_Valley",
+     "note": "True (Coachella Canal, 'a branch of the All-American Canal', and groundwater; the Imperial Valley by the All-American Canal). Death Valley has no river taken to Los Angeles. Lane flag, not a fact error: the context's 'The Imperial ... valleys have Colorado River water carried in' hands over T1 americans-change-the-land's key (Colorado water through the All-American Canal: the Imperial Valley). Fix: say where they lie instead, e.g. 'The Imperial and Coachella valleys lie far to the south-east, in the Colorado Desert'."
+    }
+   ]
+  },
+  "e5fe33b477": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Gulf of California, where the Colorado once flowed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_California",
+     "note": "'a marginal sea of the Pacific Ocean that separates the Baja California peninsula from the Mexican mainland'; the Colorado's delta lies at its northern end, now 'a small ephemeral remnant estuary'."
+    },
+    {
+     "claim": "Hand-over (lead's note): the key is the gulf's name alone",
+     "result": "error",
+     "source": "bankbuild/geography_refresh/units/the-land-of-the-united-states/final.json",
+     "note": "The facts are true; the defect is the lead's rule. Two final T1 contexts already teach the key: the-land-of-the-united-states (Mississippi) 'the Colorado River runs toward the Gulf of California' and the-southwest (Rio Grande) 'the Colorado River of the Grand Canyon flows from the Rockies toward the Gulf of California'. The stem gives the dry mouth away and asks only the gulf's name. Fix: key the dry mouth, e.g. stem ends 'Its delta lies at the head of the Gulf of California. What happens to the river there in most years today?' with key 'Its water is used up before it reaches the sea' against honest wrong choices (it pours into the gulf through a wide delta of marshes; it floods the delta each spring; tides carry the gulf far up its channel to fill the marshes)."
+    },
+    {
+     "claim": "Supplies more than 40 million people and their farms in seven US states and Mexico",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Colorado_River",
+     "note": "Grokipedia: 'sustains more than 40 million people'; Wikipedia: 'a vital source of water for 40 million people', drains 'parts of seven U.S. states and two Mexican states' (https://en.wikipedia.org/wiki/Colorado_River). Mexico named only as a hook (the Colorado shared with Mexico is T5's)."
+    },
+    {
+     "claim": "Since the 1960s it has seldom reached the sea; the delta's wide marshes mostly dried",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_River",
+     "note": "Wikipedia: 'has rarely reached the sea since the 1960s'; 'Since 1960' dry or a trickle below San Luis Río Colorado; the delta 'almost entirely dry except for small amounts of agricultural wastewater'; wetlands about 5 percent of their original extent (https://en.wikipedia.org/wiki/Colorado_River_Delta)."
+    },
+    {
+     "claim": "Context: rises in the Rocky Mountains of Colorado; about 1,450 miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_River",
+     "note": "La Poudre Pass, Rocky Mountains, Colorado; 1,450 mi."
+    },
+    {
+     "claim": "Context: in flood years such as 1984, and in a few planned releases since, its water has reached the sea again",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Colorado_River",
+     "note": "1984: 'In 1984, 16.5 million acre-feet ... of excess runoff reached the ocean' (ok). Planned releases: only the 2014 Minute 319 pulse is documented as reaching the sea ('This pulse reached the sea on May 16, 2014', 'the first time in 16 years'). Grokipedia (Colorado River Delta) says engineered pulses 'have periodically propagated to the Gulf of California' but names no release after 2014, and no source found says a Minute 323 flow (2021 to 2024) reached the sea. Fix: 'and in a planned release in 2014'."
+    },
+    {
+     "claim": "Naming: the US form of the Gulf of California",
+     "result": "ok",
+     "source": "https://www.fisheries.noaa.gov/species/vaquita",
+     "note": "NOAA (a US agency) writes 'Gulf of California'. The GNS mirror at geographic.org (Mexico, 'Go...' and 'Gu...' pages) lists Golfo de Mexico and Gulf of Mexico but no record for the Gulf of California, so the BGN's own entry was not reached. Sea of Cortez is a variant, not used. The Gulf of America (Gulf of Mexico) is written in the lead's form, once."
+    },
+    {
+     "claim": "Wrong choice: the Gulf of America (Gulf of Mexico): the Colorado of Texas, a different river, flows there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_River_(Texas)",
+     "note": "Empties 'into the Gulf of Mexico at Matagorda Bay'; T3 texas keys that river."
+    },
+    {
+     "claim": "Wrong choices: San Francisco Bay and Santa Monica Bay on California's coast, far from either river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santa_Monica_Bay",
+     "note": "'a bight of the Pacific Ocean in Southern California'; the Colorado reaches neither bay."
     }
    ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "WebSearch's allowance ran out at the first search; every check was made by WebFetch on direct pages (Grokipedia, Wikipedia, NPS, UGS, NOAA). Grokipedia pages with reader-addressed instructions (not followed): Great Basin Desert, Owens Lake. No latitude or longitude number appears in any question or context. Water quarrels (Owens Valley, the Colorado's dry mouth) are told descriptively, each side's need named, no villain, no alarm. Lane checks: science's processes (carving, Mazama's collapse) appear in contexts only; the dams' building (history) in contexts only; no question touches Las Vegas's springs (T4 why-americas-cities), the Great Basin's rain shadow (T3), the Mojave, the saguaro or Utah by the Great Salt Lake. Hand-overs flagged (lane, not fact): the Colorado key is the gulf's name that two T1 contexts teach (error, per the lead's rule); Monument Valley's buttes in the Colorado Plateau stem (T1 key 'a butte'); 'the Grand Canyon lies to the south in Arizona' (Zion context; T1 key Arizona); 'Lake Mead ... behind Hoover Dam' (Lake Powell context; T1 key Lake Mead); 'The Imperial ... valleys have Colorado River water carried in' (Owens context; T1 key the Imperial Valley). Changing numbers: the Great Salt Lake's area swings (the stem's 'one of the biggest' survives); the aqueduct's share of Los Angeles's water varies by year ('about a third' survives); Lake Powell's level (the dock does not reach the land now; 'toward it' survives)."
 }

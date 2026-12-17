@@ -1,0 +1,114 @@
+{
+ "unit": "mountains-gaps-and-passes",
+ "questions": {
+  "07ae8e9cad": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Long before settlers came' sets the Native travellers apart from 'settlers' without saying whose settlers; the lead's rule asks for settlers named by where they came from.",
+     "fix": "Write 'Long before settlers from the East came, bison and Native travellers wore a trail ...'."
+    }
+   ]
+  },
+  "dc660a5843": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The opening sentence (the crimson carpet and 'red-carpet treatment') is the train's story, not the valley's; the valley's own wonder, a way through the Appalachians with no climb, comes second. It holds together because the valley carried the train, so this is polish.",
+     "fix": "Optional: trim the carpet to a clause and lead with the Water Level Route, e.g. 'The New York Central's luxury trains, which rolled out a crimson carpet for their passengers, ran up the Hudson to Albany and then west beside a river, crossing the Appalachians without climbing over them.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'the Shenandoah Valley runs along the mountains of Virginia' places the valley that T4 the-thirteen-colonies-on-the-land (not yet written) plans to key by the Great Wagon Road.",
+     "fix": "Write 'the Shenandoah Valley runs along the mountains rather than through them'."
+    }
+   ]
+  },
+  "4b4e74b91d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "71fd1349ac": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bccea09d2e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'the trail passes over Mount Washington in New Hampshire' hands over T1 climates-of-the-united-states' key (its stem gives Mount Washington and asks the state: New Hampshire).",
+     "fix": "Write 'On the way the trail passes over Mount Washington, the Northeast's highest peak, while Mount Mansfield ...'."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The context writes the answer short, 'ends on Katahdin'; the lead's ruling is Mount Katahdin in full.",
+     "fix": "Write 'The Appalachian Trail ends on Mount Katahdin, Maine's highest mountain, in Baxter State Park'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'before the path to its summit closes' comes before the reader is told the far end is a mountain, so 'its summit' points at nothing yet.",
+     "fix": "Reorder: 'Most need five to seven months. The trail ends on top of the highest mountain in its state, and hikers must reach the summit before its path closes for the winter in mid-October. Which mountain is it?'"
+    }
+   ]
+  },
+  "c02343c5ab": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Hudson Bay is T1 our-neighbours-canada-and-mexico's key (Canada's inland sea). The stem does not lean on that hook (all four choices are Canadian waters, so 'runs north into Canada' narrows nothing), so the key stands as the lead ruled; but three of the four choices (Hudson Bay, Baffin Bay, the Beaufort Sea) repeat T1's choice set, so the two questions read as twins.",
+     "fix": "Swap Baffin Bay for another northern water a Montana slope could seem to reach, such as the Labrador Sea (check it is not reachable from the peak). Never James Bay, which is part of Hudson Bay."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'in Montana's Glacier National Park' names T1 the-west's key together with the state its stem gives. Yellowstone, also partly in Montana, keeps it from being a full hand-over.",
+     "fix": "Optional: 'on Triple Divide Peak, in Glacier National Park high in the northern Rockies'."
+    }
+   ]
+  },
+  "365438a21a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "69e35718d2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem asks 'Which canyon is it?' and the answer is the only choice called a Gorge; the other three are all 'the ... River Canyon'. A student who does not know the place can pick the odd one out.",
+     "fix": "Give the wrong choices mixed real names so no form stands out, e.g. 'Hells Canyon', 'the Crooked River Gorge', 'the Deschutes River Canyon' (check each; the stem's 'only sea-level route through the Cascade Range' still rules them out). Keep 'the Columbia' out of any wrong choice."
+    }
+   ]
+  },
+  "6cd56dfdd3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context gives Pikes Peak as '14,115 feet high'. The lead rules 'about 14,100 feet': the fact-checker notes the figure moves (to about 14,107) when the new national height datum is adopted, so the exact number will not hold.",
+     "fix": "Write 'Pikes Peak, about 14,100 feet high, rises in the Front Range ...'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Grays Peak the highest point on the Continental Divide' is true of North America's divide; the fact-checker asks for the qualifier.",
+     "fix": "Write 'Grays Peak the highest point on the Continental Divide in North America'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, nine keys, none keyed by the-great-plains or americas-coasts-harbors-and-islands, and no stem or context here hands over either unit's keys (South Pass's context names the trails, not the Platte or Chimney Rock). Hand-overs INTO this unit: the-dry-west (in review) Humboldt context's 'the Sweetwater led the trails across Wyoming to South Pass' gives away this unit's South Pass key; its reviser should cut 'to South Pass'. Rivers (final) already had the Cumberland Gap and Mohawk hand-overs flagged by its own judge. The Columbia is keyed by rivers-as-americas-first-highways (its bar) and the Gorge here is a different fact and answer: fine. Hudson Bay stands as the lead ruled (see c02343c5ab for the twin choice set). Mount Washington and Mount Marcy are wrong choices in both the Mitchell and Katahdin questions: acceptable, but see bccea09d2e's New Hampshire hand-over. Three stems now open on wagons bound west ('Wagon trains bound for Oregon and California crossed' here, 'Covered wagons bound for Oregon, California and Utah followed one river' in the-great-plains, 'Wagon trains bound for California followed one river' in the-dry-west): vary the openings. Strands: plan land 7 / people 1 / places 1, draft land 8 / people 1 / places 0; the Pikes Peak question, told from Colorado Springs, could carry the places strand (low). Ruling 4 holds: no latitude or longitude number. Naming: the Gulf of America (Gulf of Mexico) once, correct form; Mount McKinley not named. No singular they, no exclamation marks. History's people (Boone, Pike, the Oregon Trail's people) and science's processes are not keyed."
+}

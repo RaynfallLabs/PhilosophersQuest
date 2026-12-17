@@ -1,0 +1,102 @@
+{
+ "unit": "americas-coasts-harbors-and-islands",
+ "questions": {
+  "28743e02ec": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'golf carts take the place of cars' is a simplification: the fact-checker notes some islanders keep trucks and cars.",
+     "fix": "Write 'where golf carts do the work of cars'."
+    }
+   ]
+  },
+  "5688d3a383": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Martha's Vineyard' is the weakest choice beside 'about 8 million' people and 'the largest island of the 48 joined states'; Manhattan and Staten Island carry the real test (which island holds Brooklyn and Queens).",
+     "fix": "Optional: keep it, or swap it for Isle Royale, a large but nearly empty island of the 48 states (check its size rank), so the record and the boroughs both have to be known."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The context's 'Staten Island is the city's fifth borough' is true but reads oddly, since the context never names the other boroughs.",
+     "fix": "Write 'Staten Island is another of the city's boroughs'."
+    }
+   ]
+  },
+  "79fbd89d92": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a37cf04ceb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4f6fa4454c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'the largest masonry structure in the Americas' is stated as settled, but the Great Pyramid of Cholula in Mexico, built of adobe brick, is far larger masonry; the NPS's own history page says only 'the largest all-masonry fort in the United States' (fact-checker: uncertain). A record stated past its source.",
+     "fix": "Keep only the bricks: 'Fort Jefferson, built of more than 16 million bricks, rises from a small island ...', or attribute it: 'which the National Park Service calls the largest masonry structure in the Americas'."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'begun in 1847': the National Park Service gives 1846 on both its history pages, and Wikipedia's fort article says December 1846 (fact-checker: error).",
+     "fix": "Write 'begun in 1846', or drop the year."
+    }
+   ]
+  },
+  "8727414fb4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'each a channel lined with low banks of the river's own mud' tells how a delta is built (the river drops its mud), which is science's key (T1 wind-water-and-ice: 'How does a delta form? The river drops the mud and sand it carries').",
+     "fix": "Write 'Seen from above, the mouth of one great river reaches out to sea in a few long, thin fingers of marshy land, each holding a channel that ocean ships follow to reach the river's ports. Geographers call it a bird's-foot delta. Which river is it?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The answer is keyed a third time in geography (T1 the-land-of-the-united-states, T1 the-southeast), and the context's 'below New Orleans' pairs the river with T1 the-southeast's Crescent City (already paired in rivers-as-americas-first-highways' final stem). The fact here is new and of this grade, so it stands.",
+     "fix": "Optional: 'reaches into the Gulf of America (Gulf of Mexico) in southern Louisiana'."
+    }
+   ]
+  },
+  "a327a49378": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'one great bay, for its narrow entrance is often hidden by fog' is T1 the-west's Golden Gate picture ('the mile-wide strait where a great bay opens into the Pacific'). A student who knows only the Golden Gate picks San Francisco Bay without the 1769 finding, the fact the question is for.",
+     "fix": "Drop 'great' and 'narrow' and keep the fog, which Drakes Bay and Monterey Bay share: 'For more than two hundred years, Spanish ships sailed along the coast of California and never found one bay, for summer fog often hid its entrance.' Keep the rest; the climate strand stays."
+    }
+   ]
+  },
+  "3a7f5e3e03": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "03e389d7d6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'sailed with the wind at their backs' half-explains the 'Down' of the answer (downwind). The North Shore still lures a student who reasons 'north of Boston', and the name's why is the wonder, so this stays polish.",
+     "fix": "Optional: none needed; if the reviser wants it quieter, 'sailed before the summer wind to reach Maine's rocky shore'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, nine keys, none keyed by mountains-gaps-and-passes or the-great-plains, and no stem or context here hands over their keys or the-dry-west's (in review). The lead's question on the Mississippi: the bird's-foot delta is G8.L4's own fact, and its only grade-fit key is the river. The other candidates fail: Head of Passes and Venice are too obscure for 8th grade; Louisiana is T1 the-southeast's key; New Orleans sits on the river in T1; and keying 'a bird's-foot delta' would turn the question into a definition and walk into science's delta lane. So the key stays (see 8727414fb4 for the fix to the mud sentence). The gate's no_toddler_recall flag is cleared: the Nile's delta, the textbook delta, is a strong lure, and the question needs the delta's shape, not the river's name. T1's coast keys stay unrepeated: the Chesapeake keyed here by its record as the largest estuary, not its bridge-tunnel; Cape Hatteras by Diamond Shoals, with neither the Outer Banks nor the lighthouse in the stem; Key West only a reference point; Cape Cod not here. The Chesapeake context names Long Island and the Outer Banks; neither hands over a key. 'Graveyard of the Atlantic' sits beside rivers' final 'Graveyard of the Pacific' stem and T2's Cape Horn 'graveyard of ships' context; each is a real name, so it stands. The planned how-the-world-was-first-mapped keys Fremont's naming of the Golden Gate, Vancouver's naming of Puget Sound and Marquette and Jolliet's finding that the Mississippi runs to the Gulf; nothing here keys those, and that unit must not re-ask San Francisco Bay's 1769 finding. Strands match the plan (land 7, places 1, climate 1); the San Francisco Bay fix keeps the fog and so the climate strand. The Gulf of America (Gulf of Mexico) appears once in each of two contexts (Dry Tortugas, Mississippi), correct form. Ruling 4 holds: no latitude or longitude number. Records worded to hold: Long Island (largest of the 48 states, most people), the Chesapeake (largest estuary); Fort Jefferson's record does not (4f6fa4454c). The fact-check covered 5 of 9 when judged (the Mississippi, San Francisco Bay, Puget Sound and Down East not yet checked). No singular they; cooking's Chesapeake oysters and animal's crabs are not keyed; Assateague's shipwreck legend is told as a legend."
+}
