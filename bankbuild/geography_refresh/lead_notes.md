@@ -736,3 +736,8 @@ stays the place. T4 stays about 72% US ("keep it").
   Shoals), Assateague Island (the wild ponies), the Dry Tortugas (Fort
   Jefferson), the Mississippi (bird's-foot delta; under judgement), San
   Francisco Bay (hidden till 1769), Puget Sound (the ferries), Down East.
+- **T4 the-dry-west keys:** the Colorado Plateau, Bryce Canyon, Zion, the
+  Humboldt River (ends in a sink), Lake Bonneville, Crater Lake, Lake Powell,
+  snow (the Great Basin Desert's precipitation), the Owens Valley, the Gulf of
+  California (the Colorado's dry mouth). Grokipedia's Great Basin Desert and
+  Lake Bonneville pages carried reader-addressed text (not followed).
