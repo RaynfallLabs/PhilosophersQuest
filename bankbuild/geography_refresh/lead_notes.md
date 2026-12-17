@@ -534,3 +534,11 @@ stays the place. T4 stays about 72% US ("keep it").
 - **Batch 902 is the T3-T5 pilots:** india-and-the-monsoon,
   why-the-dry-places-are-dry, lines-on-the-land (b901: regions, the-andes,
   map-projections). Always give `cards packet` the unit list by hand.
+- **T3 africas-land-and-waters keys:** Khartoum (the Niles meet),
+  Livingstone Falls, Lake Tana, the Ethiopian Highlands, the Niger (rises
+  near the Atlantic, runs inland), the Inner Niger Delta, the Great Rift
+  Valley, Mount Kenya (just south of the equator, with ice), the Rwenzori,
+  the Drakensberg. T1 great-mountains' and great-rivers' contexts trimmed
+  (2026-12-17) so they no longer place Mount Kenya by the equator or say the
+  Niger arcs through West Africa. Grokipedia's Niger River and Inner Niger
+  Delta pages also carried instructions to the reader (not followed).
