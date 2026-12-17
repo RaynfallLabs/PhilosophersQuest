@@ -584,3 +584,8 @@ stays the place. T4 stays about 72% US ("keep it").
   North (why), Svalbard's seed vault, McMurdo, La Rinconada, Erebus, grid
   north along the prime meridian (the maps question; T2 keeps "every way is
   north" and T5 time-zones keeps the Pole's New Zealand time).
+- **Oymyakon's 1933 reading** is "about -68°C in 1933", no month: the WMO's
+  own pages give January and February (T2 climates-of-europe-and-russia's
+  stem and card changed 2026-12-17; b915 re-carded).
+- Grokipedia's Cape Horn, Seed Vault, La Rinconada and McMurdo Dry Valleys
+  pages also carried reader-addressed text (not followed).

@@ -50,15 +50,6 @@
     "https://grokipedia.com/page/Moscow"
    ]
   },
-  "68459d619f": {
-   "verdict": "pass",
-   "why": "Fixed: the context no longer ranks Yakutsk (the other question's key); Yakutsk, Norilsk and Anadyr are far larger than Oymyakon (462 in 2010, about 560 in 2021) and all milder in January than its -45.7 C. 'About -68 C in February 1933' matches -67.7 C on 6 February 1933 (Wikipedia).",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Oymyakon",
-    "https://en.wikipedia.org/wiki/Pole_of_Cold",
-    "https://en.wikipedia.org/wiki/Yakutsk"
-   ]
-  },
   "8efd83ee5c": {
    "verdict": "pass",
    "why": "Old lane and hook issues fixed: the taiga is now a hook and the key is Finland, highest forest share in Europe in FAO's 2022 data (Finland 73.7%, Sweden 68.7%, Montenegro 61.5%, Slovenia 61.3%, Estonia 57.1%, Norway 33.5%; no microstate higher); Grokipedia: 'the most densely forested nation in Europe', the boreal forest (taiga) dominant, Scots pine and Norway spruce with birch, 187,888 lakes over 500 square metres, so 'more than 150,000' holds. Context shares (Sweden about two-thirds, Estonia a little more than half, Norway about a third) match. Cross-unit check: T1 hot-places names Finland only as where Santa Claus Village sits on the Arctic Circle (its context also runs the circle through Norway and Sweden), and northern-and-eastern-europe's Finland mentions (the Sami, Tallinn, Jutland) say nothing of forest or lakes, so neither hands this key over; this question names no Arctic Circle. The context's taiga across Russia is a higher-tier mention of T1 natural-regions' taiga, used as the lead's 5th-grade rule allows.",
@@ -66,6 +57,15 @@
     "https://en.wikipedia.org/wiki/List_of_countries_by_forest_area",
     "https://grokipedia.com/page/Geography_of_Finland",
     "https://en.wikipedia.org/wiki/Geography_of_Finland"
+   ]
+  },
+  "8b3884717b": {
+   "verdict": "pass",
+   "why": "Fixed: the context no longer ranks Yakutsk (the other question's key); Yakutsk, Norilsk and Anadyr are far larger than Oymyakon (462 in 2010, about 560 in 2021) and all milder in January than its -45.7 C. 'About -68 C in February 1933' matches -67.7 C on 6 February 1933 (Wikipedia).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oymyakon",
+    "https://en.wikipedia.org/wiki/Pole_of_Cold",
+    "https://en.wikipedia.org/wiki/Yakutsk"
    ]
   }
  }

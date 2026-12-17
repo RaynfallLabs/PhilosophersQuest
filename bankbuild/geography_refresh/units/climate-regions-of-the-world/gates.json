@@ -1,17 +1,17 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "82824343bb": {
+  "c6288b540e": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "a86a656792": {
+  "99c2504b7d": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.50 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.79 > 1.30"
    ],
    "info": [],
    "flag": []
@@ -27,7 +27,7 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"cairo\""
    ]
   },
-  "bbd39851b5": {
+  "9b6fe8ddd0": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.83 > 1.30"
@@ -37,9 +37,7 @@
   },
   "08ad140b09": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
@@ -54,13 +52,13 @@
   "320a0c346d": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.75 > 1.30",
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30",
     "answer_collision: Answer collides with 1 other question(s); top match idx=202 jaccard=1.00"
    ],
    "info": [],
    "flag": []
   },
-  "22e041f667": {
+  "47767bd87d": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.83 > 1.30"
@@ -68,9 +66,11 @@
    "info": [],
    "flag": []
   },
-  "a98e158f9b": {
+  "3b711da816": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
+   ],
    "info": [],
    "flag": []
   }
