@@ -618,3 +618,9 @@ stays the place. T4 stays about 72% US ("keep it").
   in Burma (Myanmar) (BGN conventional; the US embassy is in Rangoon); Xigaze
   (Shigatse); Allahabad (Prayagraj) unless a live US source shows Prayagraj
   (the GNS copy after 2019 still lists Allahabad). Listed for Brandon.
+- **T3 making-a-living-in-africa-and-asia keys:** the Mekong Delta (Cai Rang),
+  Assam (tea on the plain), cacao's hot wet band near the equator, the Maasai,
+  Bahrain (pearls), Zambia (the Copperbelt), Johannesburg (the gold reef),
+  Shenzhen, Bengaluru (Bangalore). NOT keyed here: Ghawar, palm oil, Lake
+  Naivasha's flowers (T5 farming-and-resources may key Ghawar and palm oil).
+  names-on-the-map-change must not key Bangalore to Bengaluru (shown here).
