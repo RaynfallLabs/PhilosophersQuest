@@ -475,3 +475,6 @@ stays the place. T4 stays about 72% US ("keep it").
 - **Darwin** is T2 climates-of-australia's key (wet and dry seasons): the
   final Australia unit's contexts no longer name it (Darwin stays a wrong
   choice in its Perth question, let stand).
+- **Map scale:** T2 maps-that-show-one-theme keys "large-scale" (by Rome);
+  T3 maps-that-show-change keys what its Fez map shows, never "large-scale"
+  or "small-scale" again.
