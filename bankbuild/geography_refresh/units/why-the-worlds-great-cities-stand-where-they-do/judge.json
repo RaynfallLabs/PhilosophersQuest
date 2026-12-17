@@ -1,0 +1,176 @@
+{
+ "unit": "why-the-worlds-great-cities-stand-where-they-do",
+ "questions": {
+  "d9cb2241e3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'every ship sailing out of the Black Sea toward the Mediterranean must pass through it' pre-states the Turkish Straits fact that T5 the-worlds-chokepoints plans. T5 is not built yet, and the T3 the-middle-east scope leaves Istanbul's site on the Bosporus to this unit, so this is a note for the lead.",
+     "fix": "Optional: 'and the sea road from the Black Sea to the Mediterranean runs through it'. Keep the strait's choke role for T5."
+    }
+   ]
+  },
+  "b698a437fb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The key, the Strait of Malacca, is T5 the-worlds-chokepoints' key (the lead's note); the T5 scope leaves 'Singapore's site' to this unit and keys the strait's narrows itself.",
+     "fix": "Re-key to Singapore by its site: name the Strait of Malacca in the stem as where the city stands, and ask which city. Move 'Singapura, Lion City' and the Merlion to the context, since they spell the name. Do not reuse T1 hot-places-and-cold-places' stem wording ('an island city and country at the southern end of the Malay Peninsula'). Choices: Singapore with cities off the strait, such as Jakarta, Bangkok and Manila; avoid Melaka (Malacca), Penang and Kuala Lumpur, whose port of Klang lies on the strait."
+    }
+   ]
+  },
+  "badf8871e2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'in the 800s most of Paris crowded onto it' echoes the key's own name, 'island of the city', and 'Cité' reads as 'city' to an English speaker, so the name nudges toward the answer.",
+     "fix": "Optional: 'and in the 800s the townspeople crowded onto it behind its walls'."
+    }
+   ]
+  },
+  "47c0e98740": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Two right answers. The choice 'It was the farthest point upstream the tide could reach' is defensible for AD 50: the Roman-era tidal head lay at or near the site of London Bridge, and the tide reached Teddington only in later centuries. The fact-check also flags this choice.",
+     "fix": "Replace it with a plainly wrong reason, such as 'It was where the river was at its widest'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'until 1729 the bridge on this spot was the only road crossing of the lower Thames' restates the key (the lowest point that could be bridged) before the question is asked.",
+     "fix": "Move the 1729 clause to the context; the stem keeps the houses on the bridge, the Roman bridge of about AD 50 and Londinium within reach of ships."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The tide choice and the context's 'The tide runs on far above it to Teddington Lock' lean on the Thames' tide, which T2 the-british-isles-and-western-europe keys (its context names Teddington Lock). The lead lists the Thames' tide as a key no stem may lean on.",
+     "fix": "Drop the tide choice (above) and the Teddington sentence from the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'houses and shops lined London Bridge from end to end' is not in the sources (the fact-check flags it); the bridge had open stretches and a drawbridge among the buildings.",
+     "fix": "Write 'houses and shops crowded along London Bridge'."
+    }
+   ]
+  },
+  "c02ba3b4bb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Answer deducible: 'the river in the heart of Rome' is the Tiber (T1 famous-countries-of-the-world's context puts Rome on the River Tiber), so 'Tiber Island' names itself, and the three wrong islands lie in Budapest, Prague and Berlin, not Rome.",
+     "fix": "Re-ask the site reason instead of the name: keep the boat-shaped island, the hospital and the bridge of 62 BC, take 'the river could be forded here' out of the stem, and ask what the spot gave the first people on the hills beside it. Key: a ford where the river could be waded. Wrong choices that are plainly false there, such as 'A pass through the hills', 'A spring of hot water', 'A waterfall to turn mills'. Avoid a harbour or river port and the salt road, which were partly true beside the island."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'its southern tip faced in stone like a ship's prow': sources place the travertine prow at the downstream end and differ on the compass point.",
+     "fix": "Write 'one tip faced in stone like a ship's prow' or 'its downstream tip'."
+    }
+   ]
+  },
+  "ad9223e101": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This is T1 natural-wonders-of-the-world's key pair asked the other way round: its stem says Sugarloaf rises 'at the narrow mouth of Guanabara Bay. A great city spreads along the bay's western shore' and keys Rio de Janeiro. Here the stem gives 'a broad bay with a narrow mouth', 'its western shore' and Rio de Janeiro, and keys the bay. Asked either way, it is the same fact, and the lead lists Rio's Sugarloaf among the keys no stem may lean on.",
+     "fix": "Re-key to another city's site, checked against the other units first (for example Belgrade at the meeting of the Sava and the Danube, with its fortress on the ridge between them; T2 has the Danube passing Belgrade only as a listed city). If the bay stays, it is still the same fact; stripping 'narrow mouth' and 'western shore' alone does not cure it."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Brazil's capital until 1960' states the date that T3 south-americas-countries-and-cities keys through Brasília.",
+     "fix": "Drop the clause in any rewrite."
+    }
+   ]
+  },
+  "1c7d130c6d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'Babur, who founded India's Mughal Empire' carries the history bank's material (history T2 states in its stem that Babur founded the Mughal Empire in 1526); the lead's note: history keys founders and empires.",
+     "fix": "Write 'and the emperor Babur asked to be buried in its terraced gardens'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Three stacked giveaways (the Hindu Kush, the Khyber Pass, Babur) leave little to reason; T3 the-silk-road-lands' Khyber context also says 'toward Kabul'.",
+     "fix": "Optional: keep the Grand Trunk Road and the height, and drop either the Hindu Kush or the Khyber clause."
+    }
+   ]
+  },
+  "bcafdaaf47": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The Arkhangelsk set-up rules out two choices: if the old port was on the far northern coast (the White Sea) and the new one replaced it, the White Sea and the Barents Sea, both Arctic, are out, leaving the Baltic against the Black Sea.",
+     "fix": "Drop the Arkhangelsk sentence from the stem and keep the Neva, the capital years and the 'window to Europe'; Arkhangelsk can go in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The contrast with Arkhangelsk's five months of ice implies the new port was free of ice, which the sources do not say: the Neva and the Gulf of Finland freeze over in winter.",
+     "fix": "The fix above removes the contrast; do not add an ice claim for St. Petersburg."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context's 'its foreign trade was steered to the new city in 1722' is not in the sources (the lead's note).",
+     "fix": "Write 'and its trade declined as the Baltic trade grew'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'Murmansk, Russia's ice-free Arctic port' restates T2 climates-of-europe-and-russia's key fact.",
+     "fix": "Write 'Murmansk, Russia's Arctic port, stands on the Barents Sea'."
+    }
+   ]
+  },
+  "2178ec1478": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key follows from the stem's own logic: a route opened in 1914 'far to the north' that ended the voyage round South America is the Panama Canal, which T1 our-neighbours-canada-and-mexico's context ('sparing ships the long voyage around the southern tip of South America') and T2's Cape Horn context already teach. The unit's lesson, Valparaíso's rise and fade, is not what is asked.",
+     "fix": "Key the port, as the unit's scope plans: 'Sailors once called one Pacific port of South America the Jewel of the Pacific, for ships that had rounded Cape Horn or passed the Strait of Magellan stopped there to rest and trade. Its golden age ended after the Panama Canal opened in 1914. Which port?' Choices: Valparaíso, Callao, Guayaquil, Antofagasta. Keep the hills and the ascensores out (T2 south-americas-countries-and-cities' key)."
+    }
+   ]
+  },
+  "e629614f5a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Naming: the lead's rule writes 'Brugge (Bruges)' and 'Gent (Ghent)', and the key, choices and context use only Bruges and Ghent.",
+     "fix": "Key 'Brugge (Bruges)', choice 'Gent (Ghent)', and the same forms in the context. Confirm Antwerp by the same rule."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'one Flemish city' rules out Amsterdam, which is Dutch, not Flemish; the context even says so. Only three choices are live.",
+     "fix": "Swap Amsterdam for a Flemish city that never depended on the Zwin, such as Mechelen or Leuven. Avoid Damme and Sluis, Bruges' outports on the Zwin, which are partly true."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two ok, eight revise, none dropped; 2 high (London's second right answer, Tiber Island naming itself), 12 medium. The gate's FLAG on Kabul ('toddler-banned kabul') is cleared: it is an 8th-grade question about a capital's site on the Grand Trunk Road, not a toddler question. Naming is right for Türkiye (Turkey), the Bosporus and Guanabara Bay; Brugge (Bruges) and Gent (Ghent) are still to do. No latitude or longitude number appears. Lanes the lead named: Cairo, Hong Kong and the Thames' tide are kept out except London's tide line (flagged), Rio's Sugarloaf pair is reversed in the Guanabara question (flagged), and Valparaíso's hills are not used; history's founders (Babur) and sieges stay out once the Kabul clause goes, and Rome's myths are not used. Strand mix after the fixes: straits (Istanbul, Singapore), islands and fords (Paris, Rome), the lowest bridge (London), a mountain road (Kabul), a new port (St. Petersburg), and towns whose reason faded (Valparaíso, Brugge). Cross-unit: no fact here is keyed by the borderlands or rivers units."
+}

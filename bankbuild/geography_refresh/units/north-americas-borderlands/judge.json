@@ -1,0 +1,87 @@
+{
+ "unit": "north-americas-borderlands",
+ "questions": {
+  "b9486da760": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Due south' claims an exact bearing. From the Detroit riverfront Windsor lies south to south-south-east across the bend of the river, so 'Due' is sharper than the sources (the fact-check asks the same). The context's 'directly north' has the same problem.",
+     "fix": "Drop 'Due' from all four choices: 'South', 'North', 'East', 'West'. In the context write 'Detroit lies north of Windsor'."
+    }
+   ]
+  },
+  "6dfe3526a0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8e07d844e8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'to Lake Erie at Buffalo' hands over the key of why-americas-cities-grew-where-they-did (Buffalo, where grain went from lake ships into canal boats bound for the Hudson). The fact-check asks the same.",
+     "fix": "Write: 'The Erie Canal and the Oswego Canal lie in New York State, and the Rideau Canal runs from Ottawa to Kingston.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'runs across New York from the Hudson to Lake Erie' also states the route that tying-the-country-together plans to key for the Erie Canal, and points toward mountains-gaps-and-passes' Mohawk Valley key (the low way west from the Hudson).",
+     "fix": "The rewrite above removes both."
+    }
+   ]
+  },
+  "c3b0cc7a0c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'Streets run across the line between the two villages' reads as a free, open crossing today, which strays toward the border's current rules (the lead's note: no current politics, no border gates).",
+     "fix": "Keep to the buildings and the water: 'A few houses and a factory stand across the line, and the two villages' drinking water is pumped from wells in Canada and stored in a reservoir in the United States.' Or simply drop the streets clause."
+    }
+   ]
+  },
+  "52752e16d1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e319ab2871": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says 'California' twice ('the California border', 'Baja California') and 'Mexico' once, and the key blends the two: Mexi + cali. None of Tijuana, Tecate or Ensenada does, so the name stands out before any knowledge is used. The context even explains the blend.",
+     "fix": "Keep the names out of the stem: 'just south of the border', 'has more Chinese restaurants for its size than any other place in the country', 'The city is the capital of its state.' Keep the blend line in the context."
+    }
+   ]
+  },
+  "4255cc21c5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "467e1c3796": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3a7ff77249": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Gather salt from the sea spray' is a near-silly choice: no roof gathers salt, so the field shrinks to three.",
+     "fix": "Use a plausible but false purpose, such as 'Dry the catch of fish in the sun'. Avoid 'keep the house cool' or 'stand up to hurricane winds', which are partly true of white stone roofs."
+    }
+   ]
+  },
+  "f0bb1364a8": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Six ok, four revise, none dropped; 0 high, 4 medium (Windsor's 'Due', the Welland context's Buffalo, the Mexicali name blend, the Bermuda salt choice). The border is told as geography throughout: no wall, no gates, no verdict, and the Haskell library is told by its line on the floor, not by today's entry rules. The Rio Grande is named in both languages (Juárez), the Gulf of America (Gulf of Mexico) is written once, Lake America (Lake Ontario) is used, and no latitude or longitude number appears (the Yukon stem says 'a long straight line', not the meridian). Cross-unit: no fact here is keyed by the cities or rivers units. The Yukon key stays here by the lead's ruling, and the final why-americas-cities question about the Klondike now keys Seattle, so it does not collide; T4 alaska-and-hawaii plans the Yukon River, which is a different thing. The fact-check's two asks (drop 'Due', drop 'at Buffalo') are carried above. Optional, not keyed: the Peace Arch and San Diego-Tijuana."
+}

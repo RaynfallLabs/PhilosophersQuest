@@ -1,0 +1,109 @@
+{
+ "unit": "rivers-as-americas-first-highways",
+ "questions": {
+  "cc94ee5cfe": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'to the Rocky Mountains in the west' leans a little on T2's Denver-by-the-Rockies key; it is a nudge, not a giveaway, since Salt Lake City also lies under the Rockies' Wasatch Range and the real test is which basin each city drains to.",
+     "fix": "Optional: give the basin's western edge by its states, as facts.md has them, rather than by the Rockies."
+    }
+   ]
+  },
+  "20a869d226": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'a landing about 40 miles below a stretch of five waterfalls' lets a careful reader strike Great Falls, the city named for the falls.",
+     "fix": "Optional: keep it as a lure, or swap Great Falls for another Montana town on the Missouri."
+    }
+   ]
+  },
+  "e00225256d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'The Wilderness Road crossed the Cumberland Gap into Kentucky' hands over mountains-gaps-and-passes' Cumberland Gap key (in review; its stem names the Wilderness Road). The same sentence also states the routes that tying-the-country-together plans for the National Road (west from Cumberland, Maryland) and the-thirteen-colonies-on-the-land for the Great Wagon Road (south from Philadelphia).",
+     "fix": "Write: 'The other three roads carried settlers from the East toward the frontier, far from the lower Mississippi.'"
+    }
+   ]
+  },
+  "9def39fe35": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'boats stopped at St. Paul, just downriver' sets Minneapolis and St. Paul side by side, a small pointer at americas-regions-as-geographers-see-them's Twin Cities key (in review).",
+     "fix": "Optional: 'boats stopped a few miles downriver'."
+    }
+   ]
+  },
+  "032a4dc716": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'a river that drains to Lake Michigan' is in the present tense, but the Chicago River's flow was turned away from the lake in 1900 (T1 americans-change-the-land keys that reversal), so the stem is wrong today.",
+     "fix": "Write 'a low, marshy divide between Lake Michigan's waters and the Des Plaines'. Avoid 'once drained', which points straight at T1's reversed Chicago River."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'the Oneida Carry led from the Mohawk River toward Lake America (Lake Ontario)' tells the reader that the Mohawk is the way west from the Hudson country, which hands over mountains-gaps-and-passes' Mohawk Valley key (in review).",
+     "fix": "Write 'the Oneida Carry crossed central New York toward Lake America (Lake Ontario)'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Lake Michigan' in the stem, with T1's Chicago River flowing to Lake Michigan, points at 'the Chicago Portage'; the Des Plaines and Mud Lake are the real test, so this is minor.",
+     "fix": "None needed beyond the fix above."
+    }
+   ]
+  },
+  "99c6b9d7b7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "593b13d217": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the Missouri' is a dead choice: the stem says the river runs toward Canada, and T1 keys the Missouri running from Montana to the Mississippi. Only three choices are live.",
+     "fix": "Swap it for 'the Rainy', which also flows to Lake Winnipeg's waters and forms a border (Minnesota and Ontario) but does not pass Fargo."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'runs toward Canada and Hudson Bay' in the stem, and 'empties into Lake Winnipeg, whose water flows on to Hudson Bay' in the context, hand over mountains-gaps-and-passes' Triple Divide key (in review): water running north into Canada reaches the sea at Hudson Bay, by way of Lake Winnipeg.",
+     "fix": "Stem: 'The river flows north into Canada, so its upper course thaws first...'. Context: 'empties into Lake Winnipeg, in Manitoba'. The lead rules which unit keeps Hudson Bay; both scopes plan it."
+    }
+   ]
+  },
+  "3adb42577f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6607286f04": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'in Kentucky and the lands to the north' pins the river as Kentucky's northern edge, which lines-on-the-land's final stem teaches ('Kentucky's northern border follows the Ohio River'), and the state of Ohio is one of those lands to the north. The lands north of the river are also the-thirteen-colonies-on-the-land's planned key (the territory from which Ohio, Indiana, Illinois, Michigan and Wisconsin were made).",
+     "fix": "Write 'and drifted downstream to new farms in the West'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Five ok, four revise, none dropped; 0 high, 6 medium. The Native trails and portages are told as the first highways in plain clauses (the Natchez Trace, the Chicago Portage). The Gulf of America (Gulf of Mexico) is written once, Lake America (Lake Ontario) is used, and no latitude or longitude number appears. Lanes the lead named: the T1 keys (the Missouri to the Mississippi, the Crescent City, the Hudson's source, the St. Lawrence) are not asked again; Pittsburgh is kept out of the Ohio question; Louisville and the Falls of the Ohio are not used. Note for the lead: why-americas-cities' final Louisville stem already states that flatboats ran the Ohio, which this unit's Ohio and Natchez questions also tell; the keys differ, so this is shared context, not a double key. History's Lewis and Clark, the Louisiana Purchase and the steamboat's inventors stay out. mountains-gaps-and-passes keys the Columbia River Gorge and names the Columbia in its Triple Divide stem; the Columbia question here keys its bar, a different fact. Cross-unit: no fact here is keyed by the borderlands or cities units (the Yukon among the Columbia's choices is the river, not borderlands' territory)."
+}
