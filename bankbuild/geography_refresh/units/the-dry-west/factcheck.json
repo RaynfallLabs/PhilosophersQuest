@@ -1,0 +1,412 @@
+{
+ "unit": "the-dry-west",
+ "questions": {
+  "e19a88c3d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Colorado Plateau, about 130,000 square miles, a land of canyons, mesas, buttes and arches",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Colorado_Plateau",
+     "note": "Grokipedia: approximately 130,000 square miles (337,000 km2); Wikipedia: about 130,000 sq mi (340,000 km2)."
+    },
+    {
+     "claim": "It holds nine national parks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_Plateau",
+     "note": "Grokipedia intro: 'nine national parks'; Wikipedia lists nine (Grand Canyon, Zion, Bryce Canyon, Capitol Reef, Canyonlands, Arches, Black Canyon, Mesa Verde, Petrified Forest)."
+    },
+    {
+     "claim": "Arches has more than 2,000 natural stone arches",
+     "result": "ok",
+     "source": "https://www.nps.gov/arch/index.htm",
+     "note": "NPS: 'over 2,000 natural stone arches'."
+    },
+    {
+     "claim": "Monument Valley's sandstone buttes rise from the Colorado Plateau",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monument_Valley",
+     "note": "'Monument Valley is part of the Colorado Plateau'; 'a cluster of sandstone buttes'. Its buttes are T1 kinds-of-land-and-water's key; here a hook only."
+    },
+    {
+     "claim": "Context: parts of Utah, Colorado, Arizona and New Mexico; about nine-tenths drained by the Colorado and its branches; nickname Red Rock Country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_Plateau",
+     "note": "Wikipedia: about 90% drains to the Colorado and its main tributaries; nickname 'Red Rock Country'; also a sliver of south-eastern Nevada (leaving it out is fine)."
+    },
+    {
+     "claim": "Context: greatest concentration of NPS units outside the Washington, D.C. area",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_Plateau",
+     "note": "Wikipedia: 'greatest concentration of U.S. National Park Service (NPS) units in the country outside the Washington, DC metropolitan area'."
+    },
+    {
+     "claim": "Wrong choice: the Great Basin (lies west of the plateau; a basin with no outlet, not the arch country)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Basin",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the Columbia Plateau (Washington, Oregon, Idaho; flood basalt)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Columbia_Plateau",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the Edwards Plateau (central Texas)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edwards_Plateau",
+     "note": "Wikipedia: 'the crossroads of Central, South, and West Texas', limestone; 'in central Texas' is a fair simplification."
+    }
+   ]
+  },
+  "f5a512535e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Bryce Canyon; NPS says hoodoos exist on every continent but Bryce has the largest concentration on Earth",
+     "result": "ok",
+     "source": "https://www.nps.gov/brca/index.htm",
+     "note": "NPS: 'Hoodoos (irregular columns of rock) exist on every continent, but here is the largest concentration found anywhere on Earth.' The stem's paraphrase is faithful."
+    },
+    {
+     "claim": "A row of giant natural bowls (amphitheaters) cut into the edge of a high plateau in southern Utah",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park",
+     "note": "Wikipedia: 'not a canyon but a collection of giant natural amphitheaters' along the eastern side of the Paunsaugunt Plateau, in southwestern Utah."
+    },
+    {
+     "claim": "Orange, pink and white rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bryce_Canyon_National_Park",
+     "note": "Wikipedia: red, orange and white; Grokipedia: red, orange and pink."
+    },
+    {
+     "claim": "Context: not a true canyon; Paunsaugunt Plateau; rim 8,000 to 9,000 feet; hoodoos up to 200 feet tall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park",
+     "note": "Wikipedia: 'The rim at Bryce varies from 8,000 to 9,000 feet'; hoodoos 'up to 200 feet (60 m) high'. Grokipedia: 'not a true canyon but a series of natural amphitheaters'."
+    },
+    {
+     "claim": "Wrong choices: Arches, Canyonlands, Capitol Reef (other Utah national parks of the red rock country, none the hoodoo amphitheaters)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_Plateau",
+     "note": ""
+    }
+   ]
+  },
+  "67a649136b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Zion; the Narrows, the narrowest section of Zion Canyon, walls 1,000 feet tall, river sometimes only 20 to 30 feet wide, hiking in the Virgin River, flash floods at any time",
+     "result": "ok",
+     "source": "https://www.nps.gov/zion/planyourvisit/thenarrows.htm",
+     "note": "NPS: 'the narrowest section of Zion Canyon'; 'walls 1000 feet tall and the river sometimes only 20-30 feet wide'; 'you will be hiking in the Virgin River'; 'Flash floods can happen at any time.'"
+    },
+    {
+     "claim": "Context: Zion Canyon cut by the North Fork of the Virgin River, about 15 miles long, in south-western Utah",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zion_National_Park",
+     "note": ""
+    },
+    {
+     "claim": "Context: Zion Canyon 'up to about 2,000 feet deep'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Zion_National_Park",
+     "note": "Sources differ on the maximum: Grokipedia 'up to 2,000 feet'; Wikipedia (Zion National Park) 'up to 2,640 ft (800 m) deep'; Wikipedia (Zion Canyon) 'approaching 2,000 feet deep in places' and the Temple of Sinawava 'nearly 3,000 feet' deep. 'Up to about 2,000 feet' sharpens a maximum two sources put higher. Fix: 'about 2,000 feet deep in places' (true by every source)."
+    },
+    {
+     "claim": "Context: Zion became Utah's first national park in 1919",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zion_National_Park",
+     "note": "Grokipedia: redesignated Zion National Park on November 19, 1919, 'Utah's first national park'. Wikipedia gives 19 November 1919; Utah's other parks came later (Bryce Canyon 1928, Canyonlands 1964, Arches and Capitol Reef 1971: https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States)."
+    },
+    {
+     "claim": "Wrong choices: Arches, Grand Canyon (to the south in Arizona), Capitol Reef",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_Plateau",
+     "note": "None holds the Narrows. Hand-over flag (lead's note): the context line 'The Grand Canyon lies to the south in Arizona' states T1 regions-of-the-united-states's key (Arizona, for the Grand Canyon). A T4 context naming a T1 fact is mild; if the lead wants it clean, write 'The Grand Canyon lies to the south'."
+    }
+   ]
+  },
+  "4ef4ce7447": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Humboldt; the California Trail followed it about 300 miles across northern Nevada",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Humboldt_River",
+     "note": "Grokipedia: the trail followed the river 'approximately 300 miles westward through northern Nevada'; Wikipedia: route of the California Trail from 1841."
+    },
+    {
+     "claim": "Interstate 80 follows the same route",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humboldt_River",
+     "note": "Wikipedia: 'Interstate 80 follows the river's course from its source to its mouth.'"
+    },
+    {
+     "claim": "It never reaches the sea; it spreads out and dries away in a desert sink",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Humboldt_River",
+     "note": "Grokipedia: ends in the Humboldt Sink, a playa where 'its waters evaporate without reaching the sea'; Wikipedia: 'empties into an intermittent lake in the Humboldt Sink'."
+    },
+    {
+     "claim": "Beyond the sink, the Forty Mile Desert, about 40 miles with no water fit to drink",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Forty_Mile_Desert",
+     "note": "Wikipedia: 'about 40 miles (64 km) of desert without usable water'; the trail forked west of the river's end in the Humboldt Sink."
+    },
+    {
+     "claim": "Context: rises near Wells, flows past Elko and Winnemucca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humboldt_River",
+     "note": "Source spring Humboldt Wells just outside Wells, Nevada."
+    },
+    {
+     "claim": "Context: its basin is the largest single watershed of the Great Basin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Basin",
+     "note": "Wikipedia (Great Basin): 'the largest single watershed is the Humboldt River drainage of roughly 17,000 sq mi'; Wikipedia (Humboldt River): 'the largest sub-basin of the Great Basin'."
+    },
+    {
+     "claim": "Context: past the Forty Mile Desert the emigrants reached the Truckee or the Carson",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Forty_Mile_Desert",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the Truckee (Lake Tahoe's outlet to Pyramid Lake, 121 miles; beyond the Forty Mile Desert)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Truckee_River",
+     "note": "The Truckee also ends in an inland lake, but it is 121 miles long and runs from Tahoe, not 300 miles across northern Nevada into a sink before the Forty Mile Desert: not defensible."
+    },
+    {
+     "claim": "Wrong choice: the Sweetwater (led the trails across Wyoming to South Pass)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sweetwater_River_(Wyoming)",
+     "note": "Rises near South Pass; flows into the North Platte."
+    },
+    {
+     "claim": "Wrong choice: the Snake (carried the Oregon Trail across southern Idaho)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snake_River",
+     "note": "The Oregon Trail reached it at Fort Hall and followed it to Three Island Crossing; largest tributary of the Columbia, so it reaches the Pacific."
+    }
+   ]
+  },
+  "662e1532ce": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: most precipitation arrives as snow in the colder months",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Great_Basin",
+     "note": "True of the Great Basin as a whole: Wikipedia (Great Basin) 'Most Great Basin precipitation is snow'; Grokipedia (Great Basin Desert) 6 to 12 inches a year, 'much of it as winter snow at higher elevations', most falling November to March. But the stem narrows it to the VALLEYS ('no more than about 12 inches of precipitation fall on its valleys ... In what form does most of it arrive?'), and a valley station takes less than half as snow: Elko, Nevada averages 9.99 inches of precipitation and 41.2 inches of snowfall (roughly 4 inches of water), its wettest month May (https://en.wikipedia.org/wiki/Elko,_Nevada). Fix: drop the valleys from the precipitation sentence ('In a year, no more than about 12 inches of rain and snow fall on most of the desert') so the key rests on the sources' whole-desert statement; the wrong choices stay truly wrong either way."
+    },
+    {
+     "claim": "Big sagebrush covers the valleys",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Basin_Desert",
+     "note": "Grokipedia: sagebrush steppe dominates the valleys, big sagebrush the main species; NPS: 'The valleys are dominated by sagebrush and shadescale' (https://www.nps.gov/grba/planyourvisit/the-great-basin.htm)."
+    },
+    {
+     "claim": "Spreads across most of Nevada and much of western Utah",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Basin_Desert",
+     "note": "Grokipedia: most of Nevada (about 73 percent) and the western half of Utah. (Grokipedia carried a reader-addressed instruction; not followed.)"
+    },
+    {
+     "claim": "No more than about 12 inches a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Basin_Desert",
+     "note": "Wikipedia: averaging 9 inches in the west and 12 inches in the east; Grokipedia 6 to 12 inches."
+    },
+    {
+     "claim": "Context: cold desert, the coldest of North America's deserts; most valleys above 3,900 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Basin_Desert",
+     "note": "'The desert is the coldest of the deserts in North America'; valleys 'most with elevations above 3,900 feet'."
+    },
+    {
+     "claim": "Context: fierce afternoon thunderstorms common in summer",
+     "result": "ok",
+     "source": "https://www.nps.gov/grba/planyourvisit/weather.htm",
+     "note": "NPS: 'In the summer, fierce afternoon thunderstorms are common.'"
+    },
+    {
+     "claim": "Context: at Great Basin National Park June and July are the driest months of the year",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/grba/planyourvisit/weather.htm",
+     "note": "NPS normals: Jan 0.9, Feb 1.0, Mar 1.4, Apr 1.3, May 1.1, Jun 0.9, Jul 0.9, Aug 1.1, Sep 0.9, Oct 1.0, Nov 1.2, Dec 1.2 inches. June and July tie with January and September for driest; August (1.1) is wetter than five months. Fix: 'June and July are among the driest months there, and March the wettest'."
+    },
+    {
+     "claim": "Wrong choices: summer thunderstorm rain; Pacific fog; autumn tropical storms",
+     "result": "ok",
+     "source": "https://www.nps.gov/grba/planyourvisit/weather.htm",
+     "note": "Summer months are among the driest; the Great Basin lies behind the Sierra Nevada and Cascades rain shadow, far from coastal fog; no source gives tropical storms as a main source. None defensible."
+    },
+    {
+     "claim": "Overlap check (lead): T2 great-deserts and T3 why-the-dry-places-are-dry",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/great-deserts-of-the-world/final.json",
+     "note": "T2's Antarctic context calls the Great Basin a 'cold-winter desert'; T3's Great Basin context says '5 to 12 inches of rain a year' (rain, not snow). Neither hands over the snow key."
+    }
+   ]
+  },
+  "7958e3ee9a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Lake Bonneville; old shorelines as benches on the mountainsides above Salt Lake City",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Bonneville",
+     "note": "Shorelines visible as 'shelves or benches' along the western front of the Wasatch Mountains above Salt Lake City."
+    },
+    {
+     "claim": "An Ice Age lake of nearly 20,000 square miles, almost as much as Lake Michigan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Bonneville",
+     "note": "'almost 20,000 sq mi'; 'covered almost as much area as modern Lake Michigan'. UGS: about 20,000 square miles (https://geology.utah.gov/popular/general-geology/great-salt-lake/)."
+    },
+    {
+     "claim": "The Great Salt Lake is its largest remnant; one of the biggest salt lakes in the Western Hemisphere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Salt_Lake",
+     "note": "Wikipedia: 'a remnant of Lake Bonneville', 'the largest saltwater lake in the Western Hemisphere'; Lake Bonneville page: Great Salt Lake largest of the post-Bonneville lakes. 'One of the biggest' is safe while its area swings. T1 the-west keys Utah by the lake: not keyed here."
+    },
+    {
+     "claim": "Context: western Utah, into Idaho and Nevada; about 30,000 to 13,000 years ago; more than 1,000 feet deep",
+     "result": "ok",
+     "source": "https://geology.utah.gov/popular/general-geology/great-salt-lake/",
+     "note": "UGS: 'maximum depth of over 1,000 feet'; 30,000 to 13,000 years ago; Wikipedia: 'more than 980 ft (300 m)' and reached Idaho and Nevada."
+    },
+    {
+     "claim": "Context: Utah Lake and Sevier Lake smaller remnants; Bonneville Salt Flats on its dried floor; land speed records since 1914",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bonneville_Salt_Flats",
+     "note": "'A remnant of the Pleistocene Lake Bonneville'; 'The first land speed record was set there in 1914 by Teddy Tetzlaff'. UGS names Utah Lake and Sevier Lake as relics."
+    },
+    {
+     "claim": "Wrong choice: Lake Lahontan (north-western Nevada)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Lahontan",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Lake Manly (Death Valley)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Manly",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Lake Agassiz (larger than all the Great Lakes together, far to the north-east)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Agassiz",
+     "note": "'At its peak, the lake's area was larger than all of the modern Great Lakes combined'; Manitoba, Ontario, Minnesota, North Dakota, Saskatchewan."
+    }
+   ]
+  },
+  "8869579ef9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Crater Lake, the deepest lake in the United States, more than 1,900 feet deep",
+     "result": "ok",
+     "source": "https://www.nps.gov/crla/learn/nature/crater-lake.htm",
+     "note": "NPS: 'Crater Lake is the deepest lake in the United States', 1,943 ft; Wikipedia 1,949 ft (https://en.wikipedia.org/wiki/Crater_Lake)."
+    },
+    {
+     "claim": "The Old Man of the Lake: a trunk about 30 feet long floating upright since at least 1896, a few feet above the water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Old_Man_of_the_Lake",
+     "note": "Wikipedia: '30-foot (9 m) tall tree trunk', about 4 feet above the water, 'since at least 1896', bobbing vertically; NPS: 30-foot mountain hemlock log, about three feet above water, first sighted by Joseph Diller in 1896."
+    },
+    {
+     "claim": "Context: Oregon Cascade Range; fills the hollow left when Mount Mazama collapsed about 7,700 years ago; no river in or out, filled by rain and snow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crater_Lake",
+     "note": "'No rivers flow into or out of the lake'; collapse 'around 7,700 (± 150) years ago'. The collapse is science's lane: context only, as here."
+    },
+    {
+     "claim": "Context: its cold water has slowed the log's decay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crater_Lake",
+     "note": "Wikipedia (Crater Lake): 'The low temperature of the water has slowed the decomposition of the wood'; Grokipedia (Old Man of the Lake): cold water slows microbial decay."
+    },
+    {
+     "claim": "Wrong choice: Lake Tahoe, California-Nevada line, second deepest, about 1,645 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Tahoe",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Lake Chelan, Washington, third deepest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Chelan",
+     "note": "1,486 ft; 'the third deepest lake in the United States'."
+    },
+    {
+     "claim": "Wrong choice: Lake Superior, largest of the Great Lakes, about 1,333 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Superior",
+     "note": ""
+    }
+   ]
+  },
+  "7dea5f34ba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rainbow Bridge, about 290 feet high, one of the largest natural bridges known on Earth",
+     "result": "ok",
+     "source": "https://www.nps.gov/rabr/index.htm",
+     "note": "NPS: 'one of the world's largest known natural bridges'; Wikipedia: height 290 feet, span 275 feet (https://en.wikipedia.org/wiki/Rainbow_Bridge_National_Monument)."
+    },
+    {
+     "claim": "Sacred to the Navajo and other nearby nations",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rainbow_Bridge_National_Monument",
+     "note": "Grokipedia: 'sacred to Navajo and other tribes'; NPS: 'neighboring Native American tribes who consider Rainbow Bridge sacred', 'a religious and sacred place' (https://www.nps.gov/rabr/learn/historyculture/index.htm)."
+    },
+    {
+     "claim": "Boats from marinas near Page, Arizona carry visitors toward it in about two hours across Lake Powell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rainbow_Bridge_National_Monument",
+     "note": "'a two-hour boat ride on Lake Powell from either of two marinas near Page, Arizona'. NPS: at current lake levels the dock does not reach the land, so 'toward it' is the right word."
+    },
+    {
+     "claim": "Context: Lake Powell began filling behind Glen Canyon Dam in 1963, drowning Glen Canyon; second-largest reservoir by capacity after Lake Mead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Powell",
+     "note": "Impoundment began March 13, 1963; 'second-largest artificial lake by maximum water storage capacity in the country'; creation submerged Glen Canyon. The dam's building is history's lane: context only."
+    },
+    {
+     "claim": "Context: Rainbow Bridge on the flank of Navajo Mountain in southern Utah",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rainbow_Bridge_National_Monument",
+     "note": "Grokipedia: 'on the northwestern flank of Navajo Mountain'; NPS and Wikipedia: at the base / foot of Navajo Mountain, San Juan County, Utah. Either wording holds."
+    },
+    {
+     "claim": "Wrong choice: Lake Mead (downstream, behind Hoover Dam)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Powell",
+     "note": "T1 americans-change-the-land keys Lake Mead; here a wrong choice only. That T1 context names Lake Powell upstream behind Glen Canyon Dam but not Rainbow Bridge: no hand-over."
+    },
+    {
+     "claim": "Wrong choice: Lake Havasu (Parker Dam, farther down the Colorado)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Havasu",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Flaming Gorge (Green River, Utah-Wyoming line)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flaming_Gorge_Reservoir",
+     "note": "'The lake straddles the Utah-Wyoming border.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

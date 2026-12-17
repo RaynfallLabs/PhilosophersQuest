@@ -741,3 +741,4 @@ stays the place. T4 stays about 72% US ("keep it").
   snow (the Great Basin Desert's precipitation), the Owens Valley, the Gulf of
   California (the Colorado's dry mouth). Grokipedia's Great Basin Desert and
   Lake Bonneville pages carried reader-addressed text (not followed).
+- Grokipedia's Assateague Island page carried reader-addressed text (not followed). Fort Jefferson begun 1846 (NPS); 'largest masonry structure in the Americas' only as the NPS's claim (Cholula is larger).

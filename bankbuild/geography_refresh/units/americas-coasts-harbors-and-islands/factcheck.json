@@ -1,0 +1,576 @@
+{
+ "unit": "americas-coasts-harbors-and-islands",
+ "questions": {
+  "28743e02ec": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Chesapeake Bay is the largest estuary in the United States",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/chesapeake.html ; https://grokipedia.com/page/Chesapeake_Bay ; https://en.wikipedia.org/wiki/Chesapeake_Bay"
+    },
+    {
+     "claim": "Average depth about 21 feet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chesapeake_Bay ; https://en.wikipedia.org/wiki/Chesapeake_Bay"
+    },
+    {
+     "claim": "Tangier Island lies in the Chesapeake; its crabbers are watermen (blue crabs, the bulk of their work)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tangier,_Virginia ; https://en.wikipedia.org/wiki/Tangier,_Virginia"
+    },
+    {
+     "claim": "Tangier is a small island reached by ferry",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tangier,_Virginia ; https://grokipedia.com/page/Tangier,_Virginia",
+     "note": "Holds as worded ('reached by ferry', not 'only by ferry'): ferries run from Crisfield, Onancock and Reedville; there is also a small town airstrip, so 'only by ferry' must never be written."
+    },
+    {
+     "claim": "Golf carts take the place of cars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tangier,_Virginia ; https://en.wikipedia.org/wiki/Tangier,_Virginia",
+     "note": "True as a simplification: town rules effectively ban cars and golf carts are the main way about (Grokipedia), though Wikipedia notes 'some have trucks and cars'. If a reviser wants it airtight: 'where golf carts do the work of cars'."
+    },
+    {
+     "claim": "Islanders speak with an accent all their own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tangier,_Virginia ; https://grokipedia.com/page/Tangier,_Virginia",
+     "note": "A distinctive dialect shaped by isolation (David Shores); the question rightly does not call it Elizabethan English."
+    },
+    {
+     "claim": "Context: about 200 miles long; more than 150 rivers and streams",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chesapeake_Bay ; https://oceanservice.noaa.gov/facts/chesapeake.html"
+    },
+    {
+     "claim": "Context: about half its fresh water from the Susquehanna",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Susquehanna_River ; https://grokipedia.com/page/Chesapeake_Bay"
+    },
+    {
+     "claim": "Context: shoreline about 11,700 miles counting tidal rivers and creeks (11,684 miles including tributaries)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chesapeake_Bay ; https://grokipedia.com/page/Chesapeake_Bay"
+    },
+    {
+     "claim": "Wrong choice Pamlico Sound: not the largest estuary; lies behind the Outer Banks",
+     "result": "ok",
+     "source": "https://apnep.nc.gov/our-estuary ; https://en.wikipedia.org/wiki/Pamlico_Sound"
+    },
+    {
+     "claim": "Context: 'The Albemarle-Pamlico system ... is the second-largest estuary in the country'",
+     "result": "uncertain",
+     "source": "https://apnep.nc.gov/our-estuary ; https://en.wikipedia.org/wiki/Pamlico_Sound ; https://www.epa.gov/puget-sound ; https://grokipedia.com/page/Puget_Sound",
+     "note": "Two records collide: the Albemarle-Pamlico partnership calls its system 'the second largest estuary system in the country' (Wikipedia: second in size to the Chesapeake), but the EPA's Puget Sound page calls Puget Sound 'the second largest estuary in the U.S.' (Grokipedia: by volume). Told flat, one is settled over the other. Fix: 'the Albemarle-Pamlico system ... is second in area only to the Chesapeake' (by area it holds), or 'one of the largest estuaries in the country'."
+    },
+    {
+     "claim": "Wrong choice Delaware Bay: the estuary outlet (mouth) of the Delaware River, smaller",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Delaware_Bay"
+    },
+    {
+     "claim": "Wrong choice Long Island Sound: lies north of Long Island; not the largest estuary",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Long_Island"
+    },
+    {
+     "claim": "Lanes: no hand-over of T1 kinds-of-land-and-water (keys 'a bay' by the bridge-tunnel); stem does not name the bridge-tunnel; cooking keys the oysters, animal the blue crab's moult, neither keyed here",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/kinds-of-land-and-water/final.json ; data/questions/cooking.json ; data/questions/animal.json"
+    }
+   ]
+  },
+  "5688d3a383": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Long Island is the largest island of the 48 joined states (1,401 sq mi; every larger US island is in Alaska, Hawaii or Puerto Rico)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_islands_of_the_United_States_by_area ; https://grokipedia.com/page/List_of_islands_of_the_United_States_by_area ; https://simple.wikipedia.org/wiki/Long_Island",
+     "note": "Holds in two independent compilations (Wikipedia's list cites Britannica for Long Island's area; Grokipedia's list ranks it 11th, first outside Alaska, Hawaii and Puerto Rico) and Simple Wikipedia states it outright. The Census Bureau (QuickFacts, 403), Britannica (blocked) and USGS (no such statement) could not supply a sentence; WebSearch was exhausted. The fact is not in doubt: the next contiguous-state islands (Isle Royale, Padre) are under a sixth of its size."
+    },
+    {
+     "claim": "Most populous island in any US state or territory; about 8 million (2020 census 8,063,232)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long_Island ; https://simple.wikipedia.org/wiki/Long_Island",
+     "note": "Grokipedia gives 'over 7.8 million' (2023 estimates): 'about 8 million' survives the drift."
+    },
+    {
+     "claim": "Brooklyn and Queens form the western end",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Long_Island ; https://en.wikipedia.org/wiki/Long_Island"
+    },
+    {
+     "claim": "Montauk Point Lighthouse at the eastern tip",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long_Island"
+    },
+    {
+     "claim": "Context: about 120 miles east from New York Harbor; splits into North Fork and South Fork",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long_Island ; https://grokipedia.com/page/Long_Island",
+     "note": "Grokipedia: about 118 miles; 'about 120' holds."
+    },
+    {
+     "claim": "Wrong choice Manhattan: about 23 sq mi (22.66 land), across the East River, about 1.7 million (1,694,251)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Manhattan"
+    },
+    {
+     "claim": "Wrong choice Staten Island: 59 sq mi, one of the city's five boroughs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_islands_of_the_United_States_by_area",
+     "note": "Context's 'the city's fifth borough' is true (the least populous of five) but reads oddly, since the context never names the Bronx; optional: 'Staten Island is another of the city's boroughs'."
+    },
+    {
+     "claim": "Wrong choice Martha's Vineyard: off Massachusetts, less than a tenth of Long Island's area (91 sq mi against 1,401)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_islands_of_the_United_States_by_area"
+    }
+   ]
+  },
+  "79fbd89d92": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Diamond Shoals reach out from Cape Hatteras",
+     "result": "ok",
+     "source": "https://www.nps.gov/caha/learn/historyculture/shipwrecks.htm ; https://en.wikipedia.org/wiki/Diamond_Shoals"
+    },
+    {
+     "claim": "Shoals are hidden underwater, always shifting, about 8 miles out",
+     "result": "ok",
+     "source": "https://www.nps.gov/caha/learn/historyculture/shipwrecks.htm ; https://en.wikipedia.org/wiki/Diamond_Shoals",
+     "note": "NPS and Wikipedia: eight miles. Grokipedia's Graveyard page gives 12 or 14 miles (inconsistent with itself); the NPS figure is the one to keep."
+    },
+    {
+     "claim": "Hurricanes and nor'easters; hundreds of ships sunk",
+     "result": "ok",
+     "source": "https://www.nps.gov/caha/learn/historyculture/shipwrecks.htm ; https://en.wikipedia.org/wiki/Diamond_Shoals",
+     "note": "NPS: 'devastating hurricanes and dreaded nor'easters'; Wikipedia: up to 600 wrecks blamed on the shoals; 'hundreds' holds."
+    },
+    {
+     "claim": "Wording: 'in the waters known as the Graveyard of the Atlantic' (the name covers more than one cape)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Graveyard_of_the_Atlantic ; https://en.wikipedia.org/wiki/Cape_Fear_(headland)",
+     "note": "Holds: the stem says the shoals sank ships IN the Graveyard's waters, not that the Graveyard is Hatteras's alone; the key rests on Diamond Shoals, which are Cape Hatteras's only (Cape Lookout and Cape Fear have their own, differently named shoals). Grokipedia also applies the name to Sable Island and Cape Cod; nothing here contradicts that."
+    },
+    {
+     "claim": "Context: NPS reckons more than 1,000 ships lost near Cape Hatteras",
+     "result": "ok",
+     "source": "https://www.nps.gov/caha/learn/historyculture/shipwrecks.htm"
+    },
+    {
+     "claim": "Context: the Monitor sank in a storm about 16 miles off the cape in 1862",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/USS_Monitor ; https://en.wikipedia.org/wiki/Monitor_National_Marine_Sanctuary",
+     "note": "Sank 31 December 1862, swamped in a gale under tow. Grokipedia: 'approximately 16 miles'; Wikipedia: sixteen NAUTICAL miles, about 18 statute miles. 'About 16 miles' passes; 'about 16 nautical miles' or 'less than 20 miles' would be exact."
+    },
+    {
+     "claim": "Context: the Graveyard takes in much of the NC coast; Frying Pan Shoals of Cape Fear part of it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Fear_(headland) ; https://grokipedia.com/page/Graveyard_of_the_Atlantic"
+    },
+    {
+     "claim": "Wrong choice Cape Lookout: southern point of the Core Banks, south of Hatteras",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Lookout_(North_Carolina)"
+    },
+    {
+     "claim": "Wrong choice Cape Fear: juts from Bald Head Island, NC; its shoals are Frying Pan Shoals, not Diamond",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Fear_(headland)"
+    },
+    {
+     "claim": "Wrong choice Cape May: New Jersey, at the mouth of Delaware Bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Delaware_Bay"
+    },
+    {
+     "claim": "Lanes: T1 the-southeast keys the Outer Banks by the Hatteras lighthouse's move; this stem names neither the Outer Banks nor the lighthouse; the currents are not named (the-oceans-great-currents' ground)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-southeast/final.json"
+    }
+   ]
+  },
+  "a37cf04ceb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the ponies live on Assateague Island",
+     "result": "ok",
+     "source": "https://www.nps.gov/asis/learn/nature/horses.htm ; https://en.wikipedia.org/wiki/Chincoteague_pony"
+    },
+    {
+     "claim": "Barrier island about 37 miles long, shared by Maryland and Virginia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Assateague_Island ; https://www.nps.gov/asis/index.htm",
+     "note": "Grokipedia: 'a 37-mile-long barrier island' off Maryland and Virginia; the NPS park spans MD and VA. Grokipedia's Assateague page ended with a block of reader-addressed instructions (not followed)."
+    },
+    {
+     "claim": "Two herds separated by a fence at the state line",
+     "result": "ok",
+     "source": "https://www.nps.gov/asis/learn/nature/horses.htm"
+    },
+    {
+     "claim": "They graze the salt marshes",
+     "result": "ok",
+     "source": "https://www.nps.gov/asis/index.htm ; https://en.wikipedia.org/wiki/Chincoteague_pony",
+     "note": "NPS: 'often be found grazing in salt marshes'; Wikipedia: salt-marsh cordgrass about 80 per cent of their food."
+    },
+    {
+     "claim": "Each July the Virginia herd swims a channel to the next island's town; some foals auctioned",
+     "result": "ok",
+     "source": "https://www.nps.gov/asis/learn/nature/horses.htm ; https://en.wikipedia.org/wiki/Chincoteague_pony",
+     "note": "Last Wednesday of July, across the channel to Chincoteague Island; most young foals auctioned the next day for the fire company."
+    },
+    {
+     "claim": "Context: NPS looks after Maryland's herd; the Chincoteague Volunteer Fire Company owns Virginia's",
+     "result": "ok",
+     "source": "https://www.nps.gov/asis/learn/nature/horses.htm"
+    },
+    {
+     "claim": "Context: Marguerite Henry's Misty of Chincoteague (1947)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chincoteague_pony"
+    },
+    {
+     "claim": "Context: the Spanish-shipwreck story told as a legend; NPS holds horses were brought in the 1600s",
+     "result": "ok",
+     "source": "https://www.nps.gov/asis/learn/nature/horses.htm ; https://en.wikipedia.org/wiki/Chincoteague_pony",
+     "note": "NPS: 'local folklore' of a shipwreck, 'no records yet that confirm it'; the most plausible account is horses brought 'in the late 17th century by mainland owners' (to dodge fencing laws and livestock taxes). 'Farmers ... in the 1600s' is a fair simplification. Both claims are attributed (the fire company favours the shipwreck story), as a disputed origin should be."
+    },
+    {
+     "claim": "Wrong choice Chincoteague Island: the herd swims TO it; it lies wholly in Virginia, not shared",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chincoteague_pony"
+    },
+    {
+     "claim": "Wrong choice Ocracoke Island: part of North Carolina's Outer Banks (its ponies are penned)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ocracoke_Island"
+    },
+    {
+     "claim": "Wrong choice Fire Island: off Long Island's South Shore, New York",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fire_Island"
+    },
+    {
+     "claim": "Lanes: the ponies are a hook, not an animal fact keyed; no animal-bank question keys them",
+     "result": "ok",
+     "source": "data/questions/animal.json"
+    }
+   ]
+  },
+  "4f6fa4454c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Fort Jefferson stands in the Dry Tortugas (Garden Key)",
+     "result": "ok",
+     "source": "https://www.nps.gov/drto/index.htm ; https://en.wikipedia.org/wiki/Fort_Jefferson,_Florida"
+    },
+    {
+     "claim": "'begun in 1847'",
+     "result": "error",
+     "source": "https://www.nps.gov/drto/learn/historyculture/fort-jefferson.htm ; https://www.nps.gov/drto/learn/historyculture/index.htm ; https://en.wikipedia.org/wiki/Fort_Jefferson,_Florida ; https://en.wikipedia.org/wiki/Dry_Tortugas",
+     "note": "The National Park Service gives 1846 on both of its history pages ('Nearly thirty years in the making (1846-1875)'; 'built between 1846 and 1875'), and Wikipedia's Fort Jefferson article says construction 'began on Garden Key in December 1846'. Only Wikipedia's Dry Tortugas article (and the fort infobox) says 1847. Fix: 'begun in 1846' (NPS), or drop the year ('begun in the 1840s and never finished')."
+    },
+    {
+     "claim": "More than 16 million bricks",
+     "result": "ok",
+     "source": "https://www.nps.gov/drto/index.htm ; https://en.wikipedia.org/wiki/Dry_Tortugas"
+    },
+    {
+     "claim": "'the largest masonry structure in the Americas' stated as fact",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/drto/index.htm ; https://www.nps.gov/drto/learn/historyculture/index.htm ; https://en.wikipedia.org/wiki/Fort_Jefferson,_Florida ; https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula",
+     "note": "The NPS home page says exactly this, but its own history page says only 'the largest all-masonry fort in the United States', Wikipedia narrows it to 'brick masonry', and the Great Pyramid of Cholula in Mexico, built of sun-dried adobe bricks at over 4.45 million cubic metres, is far larger masonry in the Americas. As a flat fact it does not hold. Fix: attribute it ('which the National Park Service calls the largest masonry structure in the Americas') or keep only the bricks ('built of more than 16 million bricks')."
+    },
+    {
+     "claim": "Small island about 70 miles west of Key West",
+     "result": "ok",
+     "source": "https://www.nps.gov/drto/index.htm ; https://en.wikipedia.org/wiki/Dry_Tortugas",
+     "note": "NPS: 'almost 70 miles'; Wikipedia: about 68."
+    },
+    {
+     "claim": "No road or bridge; only by boat or seaplane",
+     "result": "ok",
+     "source": "https://www.nps.gov/drto/index.htm"
+    },
+    {
+     "claim": "Context: seven small islands at the far western end of the Florida Keys, in the Gulf of America (Gulf of Mexico)",
+     "result": "ok",
+     "source": "https://www.nps.gov/drto/index.htm ; https://en.wikipedia.org/wiki/Dry_Tortugas",
+     "note": "Wikipedia: 'nominally seven' (storms have made up to eleven); 'seven' holds. Naming form correct (Gulf of America, Gulf of Mexico in brackets, once in this context)."
+    },
+    {
+     "claim": "Context: Ponce de León named them for the sea turtles he caught there in 1513; 'dry' for no surface fresh water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dry_Tortugas"
+    },
+    {
+     "claim": "Wrong choice Marquesas Keys: about 20 miles west of Key West, uninhabited, no fort",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marquesas_Keys"
+    },
+    {
+     "claim": "Wrong choice Ten Thousand Islands: off south-west Florida's Gulf coast, north of the Keys",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ten_Thousand_Islands"
+    },
+    {
+     "claim": "Wrong choice Cedar Keys: island cluster at Cedar Key, Levy County, Florida's Gulf coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cedar_Key,_Florida"
+    },
+    {
+     "claim": "Lanes: Key West (T1 the-southeast) appears only as a reference point; not handed over",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-southeast/final.json"
+    }
+   ]
+  },
+  "8727414fb4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Mississippi's mouth is a bird's-foot delta",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River_Delta ; https://grokipedia.com/page/River_delta ; https://en.wikipedia.org/wiki/Head_of_Passes"
+    },
+    {
+     "claim": "A few long, thin fingers of land, each a channel lined with low banks of the river's mud",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River_Delta",
+     "note": "Grokipedia: 'natural levees and subaqueous shoals create narrow, finger-like projections'; three main passes (Southwest, South, Pass a Loutre). Names the shape only; how deltas form stays science's."
+    },
+    {
+     "claim": "Ocean ships come in along them to reach the river's ports",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River_Delta",
+     "note": "The Corps of Engineers keeps Southwest Pass and South Pass dredged deep for large ships."
+    },
+    {
+     "claim": "Context: into the Gulf of America (Gulf of Mexico) below New Orleans, Louisiana",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River_Delta"
+    },
+    {
+     "claim": "Context: channels split at Head of Passes, from which lower-river miles are counted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Head_of_Passes"
+    },
+    {
+     "claim": "Context: Venice, the last place on the river a car can reach, nicknamed the End of the World",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Venice,_Louisiana",
+     "note": "Venice is an unincorporated community, so 'town' is loose but fair."
+    },
+    {
+     "claim": "Wrong choice the Nile: wave-shaped arcuate delta",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/River_delta"
+    },
+    {
+     "claim": "Wrong choice the Ganges: tide-dominated delta of tidal channels (and mangrove islands)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/River_delta"
+    },
+    {
+     "claim": "Wrong choice the Amazon: ends in a vast estuary (about 340 km wide)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_River",
+     "note": "Some pages also say 'Amazon Delta', but none calls it a bird's foot, so the choice stays wrong."
+    },
+    {
+     "claim": "Lanes: T1 the-southeast keys the Mississippi by New Orleans' crescent and T1 the-land-of-the-united-states by its Ojibwe name; neither hands over the delta",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-southeast/final.json ; bankbuild/geography_refresh/units/the-land-of-the-united-states/final.json"
+    }
+   ]
+  },
+  "a327a49378": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: San Francisco Bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Bay ; https://grokipedia.com/page/San_Francisco_Bay"
+    },
+    {
+     "claim": "Missed by passing ships for more than two hundred years; narrow entrance often hidden by fog",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Bay",
+     "note": "Wikipedia: it 'eluded discovery by passing European mariners for centuries, because its entrance was narrow and often fog-shrouded'. Cabrillo 1542 to 1769 is 227 years. The fog is named as the climate frame; its cause (the California Current) is not, so T4 the-oceans-great-currents keeps its key."
+    },
+    {
+     "claim": "1769 Spanish land expedition marching north saw it from the hills",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Bay ; https://grokipedia.com/page/San_Francisco_Bay ; https://en.wikipedia.org/wiki/Portol%C3%A1_expedition",
+     "note": "Ortega's scouts (2 November, Grokipedia) and Portolá from Sweeney Ridge (4 November, Wikipedia); 'in early November 1769' in the context is right."
+    },
+    {
+     "claim": "First ship sailed in through its mouth in 1775",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Bay ; https://grokipedia.com/page/San_Francisco_Bay",
+     "note": "Juan Manuel de Ayala's San Carlos, 5 August 1775."
+    },
+    {
+     "claim": "Context: Portolá set out from San Diego to find Monterey, failed to recognise Monterey Bay, pushed on north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Portol%C3%A1_expedition"
+    },
+    {
+     "claim": "Context: earlier sailors gave the name San Francisco to Drakes Bay, about 30 miles north-west; Portolá first took the great bay for an arm of it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Bay ; https://en.wikipedia.org/wiki/Portol%C3%A1_expedition ; https://en.wikipedia.org/wiki/Drakes_Bay",
+     "note": "Drakes Bay is the US (BGN) form, no apostrophe: correct."
+    },
+    {
+     "claim": "Context: ships had known San Diego Bay since Cabrillo entered it in 1542",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Diego_Bay"
+    },
+    {
+     "claim": "Context: ships had known Monterey Bay 'since Vizcaíno in 1602'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Monterey_Bay ; https://grokipedia.com/page/Monterey_Bay",
+     "note": "Both sources say Cabrillo saw (Wikipedia: entered) Monterey Bay in November 1542 and named it Bahía de los Pinos; Cermeño crossed it in 1595; Vizcaíno only gave it its present name in 1602. Fix: 'while ships had known San Diego Bay and Monterey Bay since Cabrillo's voyage of 1542 (Vizcaíno named Monterey in 1602)'."
+    },
+    {
+     "claim": "Wrong choices Monterey Bay, San Diego Bay, Drakes Bay: all known to ships before 1769",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monterey_Bay ; https://en.wikipedia.org/wiki/San_Diego_Bay ; https://en.wikipedia.org/wiki/Drakes_Bay"
+    },
+    {
+     "claim": "Lanes: no Golden Gate Bridge (T1 the-west) and no naming of the Golden Gate (T4 how-the-world-was-first-mapped)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-west/final.json"
+    }
+   ]
+  },
+  "3a7f5e3e03": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Puget Sound",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puget_Sound ; https://grokipedia.com/page/Puget_Sound"
+    },
+    {
+     "claim": "'one of the largest fleets in the country' carrying cars and walkers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington_State_Ferries ; https://grokipedia.com/page/Puget_Sound",
+     "note": "Washington State Ferries is called 'the largest ferry system in the United States' (21 vessels carrying passengers and vehicles; 20.1 million riders in 2025); 'one of the largest' holds under any count."
+    },
+    {
+     "claim": "Deep arm of the sea dotted with islands such as Bainbridge and Vashon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puget_Sound ; https://grokipedia.com/page/Puget_Sound ; https://en.wikipedia.org/wiki/Washington_State_Ferries",
+     "note": "Average depth 450 feet; Bainbridge and Vashon named among its islands, both on ferry routes."
+    },
+    {
+     "claim": "Seattle, Tacoma and Olympia (the capital) stand on its shores",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puget_Sound"
+    },
+    {
+     "claim": "Context: about 100 miles from Deception Pass south to Olympia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puget_Sound"
+    },
+    {
+     "claim": "Context: 'more than 150 islands'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Puget_Sound ; https://en.wikipedia.org/wiki/Puget_Sound ; https://en.wikipedia.org/wiki/Salish_Sea",
+     "note": "Only Grokipedia gives 'over 150 islands'; Wikipedia gives no count, the Salish Sea as a whole has 'more than 400', and the Encyclopedia of Puget Sound's fact pages gave none (its fact book is a PDF, not read). The count depends on where the sound is drawn. Fix: 'with dozens of islands', or drop the number."
+    },
+    {
+     "claim": "Context: Lushootseed name Whulge means the sea or salt water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puget_Sound ; https://grokipedia.com/page/Puget_Sound",
+     "note": "x̌ʷəlč, 'sea, salt water, ocean, or sound'; Grokipedia gives the English spelling 'whulge'."
+    },
+    {
+     "claim": "Context and wrong choice: reaches the Pacific through the Strait of Juan de Fuca (via Admiralty Inlet); Seattle does not stand on the strait",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puget_Sound",
+     "note": "US form 'Strait of Juan de Fuca' correct."
+    },
+    {
+     "claim": "Wrong choice Grays Harbor: estuarine bay on Washington's Pacific coast (Aberdeen, Hoquiam)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grays_Harbor",
+     "note": "BGN form without apostrophe: correct."
+    },
+    {
+     "claim": "Wrong choice Willapa Bay: shallow bay on Washington's south-west Pacific coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Willapa_Bay"
+    },
+    {
+     "claim": "Lanes: the naming of Puget Sound (T4 how-the-world-was-first-mapped) is not used; T1 the-west keys Seattle by the Space Needle, not handed over",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-west/final.json"
+    }
+   ]
+  },
+  "03e389d7d6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Down East",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Down_East ; https://grokipedia.com/page/Down_East"
+    },
+    {
+     "claim": "In the days of sail the summer wind blew mostly from the south-west, so Boston ships sailed downwind to Maine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Down_East ; https://grokipedia.com/page/Down_East",
+     "note": "Wikipedia: in warm months southwesterly winds meant ships 'sail downwind to go east'; Grokipedia: 'prevailing southwest winds during the warmer months'."
+    },
+    {
+     "claim": "Mainers still use it, above all for the coast from Penobscot Bay to the Canadian border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Down_East ; https://grokipedia.com/page/Down_East",
+     "note": "Downeast Maine: 'roughly between the Penobscot River and the border' (Wikipedia); 'from roughly Penobscot Bay eastward to the Canadian border' (Grokipedia lead)."
+    },
+    {
+     "claim": "Maine's rocky shore cut by deep bays, more than 3,000 islands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maine",
+     "note": "Grokipedia: 'over 3,000 islands'; other counts run higher (4,600-plus), so 'more than 3,000' holds as a floor."
+    },
+    {
+     "claim": "Context: sailors coming home spoke of going 'up to Boston', though Boston lies south of Maine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Down_East",
+     "note": "Boston is 'around fifty miles to the south of Maine'."
+    },
+    {
+     "claim": "Context: Maine's tidal shoreline 3,478 miles, more than California's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_coastline ; https://grokipedia.com/page/Maine",
+     "note": "NOAA tidal shoreline: Maine 3,478, California 3,427."
+    },
+    {
+     "claim": "Wrong choice the North Shore: Massachusetts's coast between Boston and New Hampshire",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_Shore_(Massachusetts)"
+    },
+    {
+     "claim": "Wrong choice the Lost Coast: rugged stretch of California's North Coast (Humboldt and Mendocino)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lost_Coast"
+    },
+    {
+     "claim": "Wrong choice the Gold Coast: nickname of the Miami metropolitan area",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_Coast_(Florida)"
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch was exhausted from the first query; every check was made with WebFetch on direct pages (Grokipedia, Wikipedia, NPS, NOAA, APNEP, EPA). The Census Bureau (403), Britannica (blocked) and the Chesapeake Bay Program (403) refused the connection, so Long Island's 'largest island of the 48 states' rests on two independent island lists (Wikipedia, citing Britannica; Grokipedia) and Simple Wikipedia: solid, but no Census or NOAA sentence was reachable. Grokipedia's Assateague Island page ended with a block of reader-addressed instructions (not followed). Naming: the Gulf of America (Gulf of Mexico) is written once in each context that names it; Drakes Bay, Grays Harbor and the Strait of Juan de Fuca are the US (BGN) forms. No latitude or longitude number appears. Lanes: no stem hands over a T1 key (the Chesapeake's bridge-tunnel, Cape Cod, the Hatteras lighthouse's move, Key West) or T2's Cape Horn; the 'Graveyard of the Atlantic' wording holds because the key rests on Diamond Shoals, Hatteras's alone. Fixes: 4f6fa4454c (Fort Jefferson begun in 1846 per the NPS, or drop the year; attribute or drop 'the largest masonry structure in the Americas', which Mexico's adobe-brick Great Pyramid of Cholula outsizes); a327a49378 (Monterey Bay was known from Cabrillo's 1542 voyage, not first from Vizcaíno's 1602); 28743e02ec (the Albemarle-Pamlico 'second-largest estuary' competes with the EPA's same claim for Puget Sound: say 'second in area'); 3a7f5e3e03 ('more than 150 islands' single-sourced: say 'dozens of islands')."
+}
