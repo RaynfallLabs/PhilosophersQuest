@@ -569,3 +569,8 @@ stays the place. T4 stays about 72% US ("keep it").
   with the familiar name in brackets: Kashi (Kashgar), Shache (Yarkand),
   Kuqa (Kucha). GNS refuses connections from here; geographic.org mirrors
   its records with the name type. Listed for Brandon in the report.
+- **T3 climate-regions-of-the-world keys:** each region through a place:
+  Kisangani (climograph; tropical wet), Bogor, Konya (steppe on Türkiye's
+  plateau), Harbin, Yellowknife (subarctic), the humid subtropical pairing,
+  Cairo and Venice (different facts from T1's keys). Siberia's taiga stays
+  T1's.

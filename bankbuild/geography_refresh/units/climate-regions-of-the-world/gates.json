@@ -1,0 +1,79 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "82824343bb": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "a86a656792": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.50 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "c453da8830": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=89 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"cairo\""
+   ]
+  },
+  "bbd39851b5": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.83 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "08ad140b09": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "863700deb2": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.42 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "320a0c346d": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.75 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=202 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "22e041f667": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.83 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "a98e158f9b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
