@@ -601,3 +601,6 @@ stays the place. T4 stays about 72% US ("keep it").
   b902 re-carded), Amritsar, the Jokhang, Adam's Peak, Ise, Yangon
   (Shwedagon), Indonesia (most Muslims). Jeddah stands alone (State
   Department English); the GNS mirror's Jiddah is its standard form.
+- **Unkeyed names with an unconfirmed US form are left out** of contexts
+  and cards rather than guessed (the Karakum, the Kyzylkum, Termez: the GNS
+  mirror gives Garagum and Termiz, no English conventional form found).
