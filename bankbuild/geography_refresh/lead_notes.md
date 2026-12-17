@@ -440,3 +440,18 @@ stays the place. T4 stays about 72% US ("keep it").
   (Mediterranean summer; no stem names it), the mistral, the sirocco, Yakutsk,
   Oymyakon, Finland (Europe's most forested country). The Gulf Stream and
   North Atlantic Drift are named only as reasons (T4 currents keys them).
+- **Faith lines are symmetric:** where a faith is the majority (Islam in
+  Albania, Bosnia and Kosovo), it is named as the majority, never as
+  "communities". A shrine's record (Guadalupe) is stated only where it holds
+  against every rival (Aparecida). Basque is theology T1's key; T2
+  languages-and-faiths does not key it.
+- **The chinook, settled:** T2 climates-of-australia-the-pacific-and-canada
+  keys the chinook by Calgary's snow melting in a day; T4
+  climates-of-the-united-states-explained keys Spearfish's 1943 jump (the
+  place, mid-continent swings); T5 what-decides-a-climate keys the reason a
+  wind off mountains comes down warm and dry by another wind (the foehn of
+  the Alps, or the Santa Ana), never the chinook, Calgary or Spearfish again.
+- **T2 climates-of-australia-the-pacific-and-canada keys:** Darwin (wet and
+  dry seasons), Australia (driest inhabited continent, Tully's golden boot as
+  hook), Fiordland, Fiji, Winnipeg, the Pacific Ocean (Vancouver's mild
+  winters), British Columbia, the chinook, permafrost (Inuvik).

@@ -1,0 +1,88 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "2065b9e132": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "443f9dcf07": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.25 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=14 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "72eb27019b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.44 > 1.30"
+   ],
+   "info": [
+    "voice: long(57>55)"
+   ],
+   "flag": []
+  },
+  "f69a7de3f9": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.75 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "b1830a0ab8": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ff0f29dcc8": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=16 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"pacific ocean\""
+   ]
+  },
+  "6f7bd5726f": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.27 > 1.30"
+   ],
+   "info": [
+    "voice: long(59>55)"
+   ],
+   "flag": []
+  },
+  "c29bb08284": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(60>55)"
+   ],
+   "flag": []
+  },
+  "08045e2474": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.71 > 1.30"
+   ],
+   "info": [
+    "voice: long(56>55)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
