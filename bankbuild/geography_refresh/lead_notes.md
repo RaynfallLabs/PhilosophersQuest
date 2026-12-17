@@ -694,3 +694,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Petersburg), the Panama Canal (Valparaíso's fade), Bruges. Cairo, Timbuktu,
   Rotterdam and Hong Kong left unkeyed (taken elsewhere). Grokipedia's Zwin
   page carried reader-addressed text (not followed).
+- **Yukon collision resolved:** the borderlands unit keeps the Yukon (Alaska's
+  border); the cities unit's Klondike question is re-keyed in revise.
+  Borderlands' revise (later): drop "Due" from the Windsor choices (Windsor's
+  skyline lies south to south-south-east of Detroit); no current border
+  gates; the Welland context must not say "at Buffalo". Grokipedia's Falls of
+  the Ohio Conservation Area page carried reader-addressed text (not followed).
