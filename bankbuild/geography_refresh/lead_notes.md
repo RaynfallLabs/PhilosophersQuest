@@ -385,3 +385,7 @@ stays the place. T4 stays about 72% US ("keep it").
   or in Argentina, and the pampas' wheat is making-a-living's. The Yucatán's
   cenotes are the Mexico unit's key; great-cities-and-built-wonders does not
   key them again.
+- **Havana** is keyed in T2 by its pre-1960 American cars; our-neighbours'
+  T1 card no longer mentions Cuba's old cars. **Pampas reminder:**
+  climates-of-latin-america's draft places the pampas round Buenos Aires and
+  in Argentina; its reviser removes both.
