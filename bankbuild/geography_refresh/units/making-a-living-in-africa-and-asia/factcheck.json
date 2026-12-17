@@ -1,54 +1,399 @@
-{"unit": "making-a-living-in-africa-and-asia",
+{
+ "unit": "making-a-living-in-africa-and-asia",
  "questions": {
-  "3ce1e38820": {"verdict": "ok", "checks": [
-   {"claim": "Key: the Mekong Delta grows more than half of Vietnam's rice", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mekong_Delta", "note": "Wikipedia: 23,186,000 t in 2011, 54.8% of Vietnam's output; Grokipedia: 'more than half of Vietnam's total rice output' (no year). Worded 'more than half', it holds; the share has stayed just over half for years. Recheck if a newer national figure falls below 50%."},
-   {"claim": "Often three rice crops a year in the delta", "result": "ok", "source": "https://grokipedia.com/page/Mekong_Delta", "note": "Grokipedia: 'three crops per year' (winter-spring, summer-autumn, autumn-winter)."},
-   {"claim": "Vietnamese call the river the Nine Dragons (Cuu Long)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mekong_Delta", "note": "Đồng bằng Sông Cửu Long, lit. 'Nine Dragon River Delta'."},
-   {"claim": "Cai Rang floating market at dawn, on one of the channels the river divides into near the sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/C%C3%A1i_R%C4%83ng_Floating_Market", "note": "On the Can Tho River, 'a distributary of Hau River'; opens about 2-3 a.m., busiest 4-6 a.m.; fruit and vegetables wholesale. Grokipedia (Mekong Delta): operates 'from dawn' in Can Tho."},
-   {"claim": "Wrong choice and context: the Red River Delta grows about a sixth of Vietnam's rice", "result": "ok", "source": "https://grokipedia.com/page/Red_River_Delta", "note": "Grokipedia gives 'roughly 18%' and 'approximately 15%' (no year); Wikipedia's Red River Delta page gives 20%. 'About a sixth' sits inside the range; well under half either way."},
-   {"claim": "Wrong choice and context: the Chao Phraya's plain grows about a quarter of Thailand's rice", "result": "ok", "source": "https://grokipedia.com/page/Chao_Phraya_River", "note": "'about 25% of Thailand's total rice production' (about 7 million t, 2020/21). Not 'more than half', and its river is not the Nine Dragons."},
-   {"claim": "Wrong choice and context: the Pearl River Delta is now mostly a land of factory cities", "result": "ok", "source": "https://grokipedia.com/page/Pearl_River_Delta", "note": "'a cornerstone of China's manufacturing sector'; urbanisation 'has transformed vast areas of agricultural land' into built-up land. No land-share figure given; 'mostly' is a fair 7th-grade characterisation. Minor: Kowloon (Hong Kong) means 'nine dragons' and lies at this delta's mouth, but the stem gives the Nine Dragons as the river's name and names Cai Rang, so the key stays unique."},
-   {"claim": "Lanes: economics' Mekong farmers' reform; T3 southeast-asia's Red River and Chao Phraya keys", "result": "ok", "source": "bankbuild/geography_refresh/units/southeast-asia/final.json", "note": "No reform or exports named; Red River and Chao Phraya are wrong choices only; southeast-asia leaves the Mekong Delta unkeyed."}
-  ]},
-  "ddb1660872": {"verdict": "error", "checks": [
-   {"claim": "Key: Assam grows about half of India's tea", "result": "ok", "source": "https://grokipedia.com/page/Assam_tea", "note": "Grokipedia: 52% of India's 2024 output; Wikipedia: Assam is 'the world's largest tea-growing region by production'. 'About half' holds."},
-   {"claim": "Assam's tea mostly grows on a hot, steamy plain at or near sea level", "result": "ok", "source": "https://en.wikipedia.org/wiki/Assam_tea", "note": "'mostly grown at or near sea level', in the lowlands of Assam; Grokipedia: below 1,000 m, lowland valleys."},
-   {"claim": "Native tea plant grew wild in its forests; the Singpho brewed its leaves before the first gardens", "result": "ok", "source": "https://grokipedia.com/page/Assam_tea", "note": "var. assamica from 'wild populations in the lowland forests'; the Singpho harvested leaves from forest trees and 'brewed' them into a decoction called phalap; Bruce saw this in 1823; first plantations about 1835 (Chabua)."},
-   {"claim": "Stem: 'in one state most tea bushes grow on a hot, steamy plain' (against West Bengal as a wrong choice); context: 'West Bengal's Darjeeling tea grows 600 to 2,000 m up'", "result": "error", "source": "https://grokipedia.com/page/Dooars", "note": "Most of West Bengal's tea is NOT Darjeeling hill tea: the Dooars and the Terai, 'predominantly flat to gently undulating' land rising from about 90 m, hold 283 gardens on 97,280 ha and make about 226 million kg a year, against Darjeeling's 6 to 7 million kg. So the stem's first sentence fits West Bengal too, and the context implies West Bengal's tea is hill tea. The key still stands on the Singpho clue and 'about half'. Fix: stem, 'Some of India's teas grow high on cool hill slopes, but the state that grows the most tea grows most of it on a hot, steamy plain at or near sea level.' Context: 'West Bengal grows its famous Darjeeling tea 600 to 2,000 m up in the Himalayan foothills, and more on the plains below them, but no other state grows nearly as much tea as Assam.'"},
-   {"claim": "Wrong choices: Kerala and Tamil Nadu are hill-tea states that grow far less", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_tea_in_India", "note": "Munnar (Kerala) and the Nilgiris (Tamil Nadu) are highland teas (Wikipedia: Darjeeling and Nilgiri teas grow in the highlands); with Assam at about half, neither comes near."},
-   {"claim": "Context: monsoon rain can reach 250 to 300 mm in a single day; strong, malty black tea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Assam_tea", "note": "'as much as 250 to 300 mm of rain falls per day' during the monsoon (a peak, as 'can reach' says). Malty taste is context only (cooking keys tea as a drink)."},
-   {"claim": "Lanes: T3 india-and-the-monsoon (Assam a wrong choice, not keyed by tea); T3 cool-highlands keeps Darjeeling as a hill town", "result": "ok", "source": "bankbuild/geography_refresh/units/india-and-the-monsoon/final.json", "note": "No Brahmaputra named. The context gives Darjeeling's elevation: cool-highlands-of-the-tropics has no questions yet; its writer should not key Darjeeling's 600-2,000 m again, or this context should drop the figure."}
-  ]},
-  "107ae4eda7": {"verdict": "ok", "checks": [
-   {"claim": "Cote d'Ivoire grows more cacao than any other country, more than a third of the world's crop", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_countries_by_cocoa_production", "note": "FAO 2024: 1,890,442 t, 36% of world supply (42% the year before); next is Indonesia at 632,702 t. Grokipedia (Cocoa production in Ivory Coast) gives 38.2% for 2023/24 (ICCO). 'More than a third' holds on every count."},
-   {"claim": "With Ghana it grows about half; mostly small family farms", "result": "ok", "source": "https://grokipedia.com/page/Cocoa_bean", "note": "Ghana 530,000 t (FAO 2024): the two together about 46% by FAO 2024, about 52% by ICCO 2023/24 (world 4,365 kt; https://www.icco.org/november-2025-quarterly-bulletin-of-cocoa-statistics/). Grokipedia: 'over half' / 'over 60%' (inconsistent). 'About half' is the safe wording. Over 90% of cacao from smallholders on plots under 5 ha."},
-   {"claim": "Key: cacao grows in a hot, wet band close to the equator", "result": "ok", "source": "https://grokipedia.com/page/Cocoa_bean", "note": "Equatorial band about 20 N to 20 S (number kept out, ruling 4), mean 21-32 C, 1,500-2,500 mm rain spread across the months, humidity above 70-80%, shaded understory. 'Close to the equator' is a fair 7th-grade simplification of the tropical band."},
-   {"claim": "Wrong choices: hot dry band along the Tropics; cool rainy mountains; dry summers and wet winters", "result": "ok", "source": "https://grokipedia.com/page/Cocoa_bean", "note": "Each fails cacao's need for heat and rain spread through the year; none is defensible."},
-   {"claim": "Context: in Cote d'Ivoire the farms lie in the forest zones of the south and centre; shade of taller trees", "result": "ok", "source": "https://grokipedia.com/page/Cocoa_production_in_Ivory_Coast", "note": "'concentrated in the forest zones of the south and center' (writer's source, consistent with the Cocoa bean page's shaded-understory line)."},
-   {"claim": "Name: the US government writes Cote d'Ivoire (no circumflex), Ivory Coast in brackets", "result": "ok", "source": "https://geographic.org/geographic_names/cote_divoire/index.html", "note": "The GNS mirror writes 'Cote d' Ivoire' and lists 'Ivory Coast (Cote d'Ivoire)' as the alternate. state.gov, travel.state.gov and ci.usembassy.gov all refused the connection (403), so the State Department's own page was not read. Other units write 'Côte d'Ivoire' with the circumflex (T2 making-a-living-from-land-and-sea, T3 great-lines draft): the lead should pick one form for the bank."},
-   {"claim": "Lanes: cooking keys cacao's pods, seeds, fermentation, homeland; names-on-the-map-change keys the French-name request", "result": "ok", "source": "data/questions/cooking.json", "note": "Cooking stems set cacao in 'hot, wet forests' as scenery but key no climate; this stem names no plant part. No renaming is asked."}
-  ]},
-  "a5ad5eafaf": {"verdict": "ok", "checks": [
-   {"claim": "Key: the Maasai, herders of the grasslands across the Kenya-Tanzania border, wealth in cattle, moving herds with the rains", "result": "ok", "source": "https://grokipedia.com/page/Maasai_people", "note": "'primarily inhabiting southern Kenya and northern Tanzania'; cattle 'serving as a store of wealth'; seasonal migrations between wet- and dry-season pastures guided by rainfall."},
-   {"claim": "Young warriors wear red shukas and leap straight up in the adumu", "result": "ok", "source": "https://grokipedia.com/page/Maasai_people", "note": "Shuka in 'bold red hues', worn by men and women; adumu 'performed by young warriors (morani) who leap vertically as high as possible'."},
-   {"claim": "Wrong choices: Kikuyu, Chaga, Luo", "result": "ok", "source": "https://grokipedia.com/page/Kikuyu_people", "note": "Kikuyu: 'traditionally agrarian', highlands around Mount Kenya. Chaga: southern and eastern slopes of Kilimanjaro, bananas and coffee, cattle 'supplementary' (https://grokipedia.com/page/Chaga_people). Luo: eastern Lake Victoria basin in Kenya and Tanzania's Mara region, a mixed economy of cattle, farming and fishing, settled homesteads (https://en.wikipedia.org/wiki/Luo_people_of_Kenya_and_Tanzania). The Luo also straddle the border and keep cattle, but not as semi-nomadic grassland herders with shukas and the adumu."},
-   {"claim": "Context: women build homes of branches, mud and dung inside thorn fences; many Maasai now live settled lives; the three peoples' homelands", "result": "ok", "source": "https://grokipedia.com/page/Maasai_people", "note": "Women build the enkangs of branches, mud and dung; 'thorn-bush enclosures'; pressures 'forcing sedentarization'. Told plainly, in the third person."},
-   {"claim": "Lanes: T3 wet-and-dry-lands keys the Masai Mara; T1 natural-regions' Serengeti stem gives 'a Maasai word'; animal keys cattle", "result": "ok", "source": "bankbuild/geography_refresh/units/wet-and-dry-lands-of-the-tropics/draft.json", "note": "Neither the Mara nor the Serengeti is named; cattle stand only as the herders' wealth."}
-  ]},
-  "174da55a85": {"verdict": "uncertain", "checks": [
-   {"claim": "Key: Bahrain's divers brought up pearls counted among the best in the world", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bahrain", "note": "Pearl fisheries 'considered the best in the world into the 19th century'."},
-   {"claim": "Japan's cultured pearls helped end the trade in the 1930s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pearling,_Testimony_of_an_Island_Economy", "note": "UNESCO (quoted there): pearling dominated 'from the 2nd century to the 1930s, when Japan developed cultured pearls'. 'Helped' rightly leaves room for the Depression and oil."},
-   {"claim": "Stem: 'A path of about 3.5 km through the old town of Muharraq, past the houses of pearl merchants, is now a World Heritage Site'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Pearling,_Testimony_of_an_Island_Economy", "note": "The inscribed site, 'Pearling, Testimony of an Island Economy' (2012), is 17 buildings in Muharraq, three offshore oyster beds, a stretch of coast and the Qal'at Bu Mahir fort; the buildings are 'connected by a 3.5 km visitor pathway'. Bahrain markets the whole as the Pearling Path, but the path is the link, not the listed property. Fix: 'The houses of pearl merchants in the old town of Muharraq, linked by a path of about 3.5 km, and three oyster beds offshore are now a World Heritage Site.' (UNESCO's own page refused the connection.)"},
-   {"claim": "Wrong choices: Qatar, Kuwait, Saudi Arabia", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pearl_hunting", "note": "All three pearled too (Wikipedia: the industry 'flourished in Kuwait, UAE, and Qatar, with Bahrain producing the highest export'), so the key rests on Muharraq and the World Heritage listing, which are Bahrain's alone. Qatar's Al Zubarah (also a World Heritage pearling town) is not Muharraq."},
-   {"claim": "Context: Bahrain exported the most pearls; divers went to oil, struck in 1932; the name 'two seas' and the fresh-water springs", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bahrain", "note": "Oil found 1932; most divers moved to the oil sector after the collapse. The name's 'two seas' is disputed; the springs are one of the readings (Grokipedia: 'likely alludes to the freshwater springs'), so 'often explained by' is fair."},
-   {"claim": "Names: the Persian Gulf (Arabian Gulf); Muharraq", "result": "ok", "source": "bankbuild/geography_refresh/lead_notes.md", "note": "Gulf form per the lead's list. Muharraq: the BGN form is likely 'Al Muharraq' (the article only); not checked against GNS. Lane: economics keys oil markets, untouched."}
-  ]},
-  "2e6201cb26": {"verdict": "error", "checks": [
-   {"claim": "Key: Zambia, landlocked, the Copperbelt with Kitwe and Ndola under its north and on across the border", "result": "ok", "source": "https://grokipedia.com/page/Copperbelt", "note": "Spans 'northern Zambia and southern Democratic Republic of the Congo'; Kitwe and Ndola in Copperbelt Province. Zambia is 'a landlocked country in Southern Africa' (Grokipedia, Zambia)."},
-   {"claim": "Copper makes up most of Zambia's exports", "result": "ok", "source": "https://grokipedia.com/page/Copperbelt", "note": "Copper 'generates 80% of export earnings' (Grokipedia, Copperbelt); about 70% (Grokipedia, Zambia); 85% (Wikipedia). 'Most' holds."},
-   {"claim": "Wrong choices: Zimbabwe (gold), Botswana (diamonds), Malawi (tobacco); all landlocked", "result": "ok", "source": "https://grokipedia.com/page/Zimbabwe", "note": "Zimbabwe landlocked, 'Gold remains the dominant export' (about US$2.5 billion, 2024). Botswana landlocked, diamonds 'approximately 80-85%' of exports (https://grokipedia.com/page/Botswana). Malawi landlocked, tobacco 'a third (30%) of export revenue in 2012' (https://en.wikipedia.org/wiki/Economy_of_Malawi). Botswana has copper mines in its own Kalahari Copper Belt, but not Kitwe or Ndola and not most of its exports."},
-   {"claim": "Context: 'The Copperbelt runs across northern Zambia into the DRC, around Lubumbashi and Kolwezi, and mining there began in earnest in the late 1920s'", "result": "error", "source": "https://grokipedia.com/page/Copperbelt", "note": "True for Zambia's side only: on the Congolese side, just named, Union Miniere du Haut-Katanga was 'operational since 1911'; Zambian production began 'by the late 1920s'. Fix: '... around Lubumbashi and Kolwezi; mining on Zambia's side began in earnest in the late 1920s.'"},
-   {"claim": "Lanes: history keys Livingstone dying in Zambia; names-on-the-map-change keys Botswana and Malawi's old names", "result": "ok", "source": "data/questions/history.json", "note": "Neither used; Botswana and Malawi appear under their current names only."}
-  ]}
+  "3ce1e38820": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Mekong Delta grows more than half of Vietnam's rice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mekong_Delta",
+     "note": "Wikipedia: 23,186,000 t in 2011, 54.8% of Vietnam's output; Grokipedia: 'more than half of Vietnam's total rice output' (no year). Worded 'more than half', it holds; the share has stayed just over half for years. Recheck if a newer national figure falls below 50%."
+    },
+    {
+     "claim": "Often three rice crops a year in the delta",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mekong_Delta",
+     "note": "Grokipedia: 'three crops per year' (winter-spring, summer-autumn, autumn-winter)."
+    },
+    {
+     "claim": "Vietnamese call the river the Nine Dragons (Cuu Long)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mekong_Delta",
+     "note": "Đồng bằng Sông Cửu Long, lit. 'Nine Dragon River Delta'."
+    },
+    {
+     "claim": "Cai Rang floating market at dawn, on one of the channels the river divides into near the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/C%C3%A1i_R%C4%83ng_Floating_Market",
+     "note": "On the Can Tho River, 'a distributary of Hau River'; opens about 2-3 a.m., busiest 4-6 a.m.; fruit and vegetables wholesale. Grokipedia (Mekong Delta): operates 'from dawn' in Can Tho."
+    },
+    {
+     "claim": "Wrong choice and context: the Red River Delta grows about a sixth of Vietnam's rice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_River_Delta",
+     "note": "Grokipedia gives 'roughly 18%' and 'approximately 15%' (no year); Wikipedia's Red River Delta page gives 20%. 'About a sixth' sits inside the range; well under half either way."
+    },
+    {
+     "claim": "Wrong choice and context: the Chao Phraya's plain grows about a quarter of Thailand's rice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chao_Phraya_River",
+     "note": "'about 25% of Thailand's total rice production' (about 7 million t, 2020/21). Not 'more than half', and its river is not the Nine Dragons."
+    },
+    {
+     "claim": "Wrong choice and context: the Pearl River Delta is now mostly a land of factory cities",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pearl_River_Delta",
+     "note": "'a cornerstone of China's manufacturing sector'; urbanisation 'has transformed vast areas of agricultural land' into built-up land. No land-share figure given; 'mostly' is a fair 7th-grade characterisation. Minor: Kowloon (Hong Kong) means 'nine dragons' and lies at this delta's mouth, but the stem gives the Nine Dragons as the river's name and names Cai Rang, so the key stays unique."
+    },
+    {
+     "claim": "Lanes: economics' Mekong farmers' reform; T3 southeast-asia's Red River and Chao Phraya keys",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/southeast-asia/final.json",
+     "note": "No reform or exports named; Red River and Chao Phraya are wrong choices only; southeast-asia leaves the Mekong Delta unkeyed."
+    }
+   ]
+  },
+  "ddb1660872": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Assam grows about half of India's tea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Assam_tea",
+     "note": "Grokipedia: 52% of India's 2024 output; Wikipedia: Assam is 'the world's largest tea-growing region by production'. 'About half' holds."
+    },
+    {
+     "claim": "Assam's tea mostly grows on a hot, steamy plain at or near sea level",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Assam_tea",
+     "note": "'mostly grown at or near sea level', in the lowlands of Assam; Grokipedia: below 1,000 m, lowland valleys."
+    },
+    {
+     "claim": "Native tea plant grew wild in its forests; the Singpho brewed its leaves before the first gardens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Assam_tea",
+     "note": "var. assamica from 'wild populations in the lowland forests'; the Singpho harvested leaves from forest trees and 'brewed' them into a decoction called phalap; Bruce saw this in 1823; first plantations about 1835 (Chabua)."
+    },
+    {
+     "claim": "Stem: 'in one state most tea bushes grow on a hot, steamy plain' (against West Bengal as a wrong choice); context: 'West Bengal's Darjeeling tea grows 600 to 2,000 m up'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Dooars",
+     "note": "Most of West Bengal's tea is NOT Darjeeling hill tea: the Dooars and the Terai, 'predominantly flat to gently undulating' land rising from about 90 m, hold 283 gardens on 97,280 ha and make about 226 million kg a year, against Darjeeling's 6 to 7 million kg. So the stem's first sentence fits West Bengal too, and the context implies West Bengal's tea is hill tea. The key still stands on the Singpho clue and 'about half'. Fix: stem, 'Some of India's teas grow high on cool hill slopes, but the state that grows the most tea grows most of it on a hot, steamy plain at or near sea level.' Context: 'West Bengal grows its famous Darjeeling tea 600 to 2,000 m up in the Himalayan foothills, and more on the plains below them, but no other state grows nearly as much tea as Assam.'"
+    },
+    {
+     "claim": "Wrong choices: Kerala and Tamil Nadu are hill-tea states that grow far less",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_tea_in_India",
+     "note": "Munnar (Kerala) and the Nilgiris (Tamil Nadu) are highland teas (Wikipedia: Darjeeling and Nilgiri teas grow in the highlands); with Assam at about half, neither comes near."
+    },
+    {
+     "claim": "Context: monsoon rain can reach 250 to 300 mm in a single day; strong, malty black tea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Assam_tea",
+     "note": "'as much as 250 to 300 mm of rain falls per day' during the monsoon (a peak, as 'can reach' says). Malty taste is context only (cooking keys tea as a drink)."
+    },
+    {
+     "claim": "Lanes: T3 india-and-the-monsoon (Assam a wrong choice, not keyed by tea); T3 cool-highlands keeps Darjeeling as a hill town",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/india-and-the-monsoon/final.json",
+     "note": "No Brahmaputra named. The context gives Darjeeling's elevation: cool-highlands-of-the-tropics has no questions yet; its writer should not key Darjeeling's 600-2,000 m again, or this context should drop the figure."
+    }
+   ]
+  },
+  "107ae4eda7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cote d'Ivoire grows more cacao than any other country, more than a third of the world's crop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_cocoa_production",
+     "note": "FAO 2024: 1,890,442 t, 36% of world supply (42% the year before); next is Indonesia at 632,702 t. Grokipedia (Cocoa production in Ivory Coast) gives 38.2% for 2023/24 (ICCO). 'More than a third' holds on every count."
+    },
+    {
+     "claim": "With Ghana it grows about half; mostly small family farms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cocoa_bean",
+     "note": "Ghana 530,000 t (FAO 2024): the two together about 46% by FAO 2024, about 52% by ICCO 2023/24 (world 4,365 kt; https://www.icco.org/november-2025-quarterly-bulletin-of-cocoa-statistics/). Grokipedia: 'over half' / 'over 60%' (inconsistent). 'About half' is the safe wording. Over 90% of cacao from smallholders on plots under 5 ha."
+    },
+    {
+     "claim": "Key: cacao grows in a hot, wet band close to the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cocoa_bean",
+     "note": "Equatorial band about 20 N to 20 S (number kept out, ruling 4), mean 21-32 C, 1,500-2,500 mm rain spread across the months, humidity above 70-80%, shaded understory. 'Close to the equator' is a fair 7th-grade simplification of the tropical band."
+    },
+    {
+     "claim": "Wrong choices: hot dry band along the Tropics; cool rainy mountains; dry summers and wet winters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cocoa_bean",
+     "note": "Each fails cacao's need for heat and rain spread through the year; none is defensible."
+    },
+    {
+     "claim": "Context: in Cote d'Ivoire the farms lie in the forest zones of the south and centre; shade of taller trees",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cocoa_production_in_Ivory_Coast",
+     "note": "'concentrated in the forest zones of the south and center' (writer's source, consistent with the Cocoa bean page's shaded-understory line)."
+    },
+    {
+     "claim": "Name: the US government writes Cote d'Ivoire (no circumflex), Ivory Coast in brackets",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/cote_divoire/index.html",
+     "note": "The GNS mirror writes 'Cote d' Ivoire' and lists 'Ivory Coast (Cote d'Ivoire)' as the alternate. state.gov, travel.state.gov and ci.usembassy.gov all refused the connection (403), so the State Department's own page was not read. Other units write 'Côte d'Ivoire' with the circumflex (T2 making-a-living-from-land-and-sea, T3 great-lines draft): the lead should pick one form for the bank."
+    },
+    {
+     "claim": "Lanes: cooking keys cacao's pods, seeds, fermentation, homeland; names-on-the-map-change keys the French-name request",
+     "result": "ok",
+     "source": "data/questions/cooking.json",
+     "note": "Cooking stems set cacao in 'hot, wet forests' as scenery but key no climate; this stem names no plant part. No renaming is asked."
+    }
+   ]
+  },
+  "a5ad5eafaf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Maasai, herders of the grasslands across the Kenya-Tanzania border, wealth in cattle, moving herds with the rains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maasai_people",
+     "note": "'primarily inhabiting southern Kenya and northern Tanzania'; cattle 'serving as a store of wealth'; seasonal migrations between wet- and dry-season pastures guided by rainfall."
+    },
+    {
+     "claim": "Young warriors wear red shukas and leap straight up in the adumu",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maasai_people",
+     "note": "Shuka in 'bold red hues', worn by men and women; adumu 'performed by young warriors (morani) who leap vertically as high as possible'."
+    },
+    {
+     "claim": "Wrong choices: Kikuyu, Chaga, Luo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kikuyu_people",
+     "note": "Kikuyu: 'traditionally agrarian', highlands around Mount Kenya. Chaga: southern and eastern slopes of Kilimanjaro, bananas and coffee, cattle 'supplementary' (https://grokipedia.com/page/Chaga_people). Luo: eastern Lake Victoria basin in Kenya and Tanzania's Mara region, a mixed economy of cattle, farming and fishing, settled homesteads (https://en.wikipedia.org/wiki/Luo_people_of_Kenya_and_Tanzania). The Luo also straddle the border and keep cattle, but not as semi-nomadic grassland herders with shukas and the adumu."
+    },
+    {
+     "claim": "Context: women build homes of branches, mud and dung inside thorn fences; many Maasai now live settled lives; the three peoples' homelands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maasai_people",
+     "note": "Women build the enkangs of branches, mud and dung; 'thorn-bush enclosures'; pressures 'forcing sedentarization'. Told plainly, in the third person."
+    },
+    {
+     "claim": "Lanes: T3 wet-and-dry-lands keys the Masai Mara; T1 natural-regions' Serengeti stem gives 'a Maasai word'; animal keys cattle",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/wet-and-dry-lands-of-the-tropics/draft.json",
+     "note": "Neither the Mara nor the Serengeti is named; cattle stand only as the herders' wealth."
+    }
+   ]
+  },
+  "174da55a85": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Bahrain's divers brought up pearls counted among the best in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bahrain",
+     "note": "Pearl fisheries 'considered the best in the world into the 19th century'."
+    },
+    {
+     "claim": "Japan's cultured pearls helped end the trade in the 1930s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearling,_Testimony_of_an_Island_Economy",
+     "note": "UNESCO (quoted there): pearling dominated 'from the 2nd century to the 1930s, when Japan developed cultured pearls'. 'Helped' rightly leaves room for the Depression and oil."
+    },
+    {
+     "claim": "Stem: 'A path of about 3.5 km through the old town of Muharraq, past the houses of pearl merchants, is now a World Heritage Site'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Pearling,_Testimony_of_an_Island_Economy",
+     "note": "The inscribed site, 'Pearling, Testimony of an Island Economy' (2012), is 17 buildings in Muharraq, three offshore oyster beds, a stretch of coast and the Qal'at Bu Mahir fort; the buildings are 'connected by a 3.5 km visitor pathway'. Bahrain markets the whole as the Pearling Path, but the path is the link, not the listed property. Fix: 'The houses of pearl merchants in the old town of Muharraq, linked by a path of about 3.5 km, and three oyster beds offshore are now a World Heritage Site.' (UNESCO's own page refused the connection.)"
+    },
+    {
+     "claim": "Wrong choices: Qatar, Kuwait, Saudi Arabia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearl_hunting",
+     "note": "All three pearled too (Wikipedia: the industry 'flourished in Kuwait, UAE, and Qatar, with Bahrain producing the highest export'), so the key rests on Muharraq and the World Heritage listing, which are Bahrain's alone. Qatar's Al Zubarah (also a World Heritage pearling town) is not Muharraq."
+    },
+    {
+     "claim": "Context: Bahrain exported the most pearls; divers went to oil, struck in 1932; the name 'two seas' and the fresh-water springs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bahrain",
+     "note": "Oil found 1932; most divers moved to the oil sector after the collapse. The name's 'two seas' is disputed; the springs are one of the readings (Grokipedia: 'likely alludes to the freshwater springs'), so 'often explained by' is fair."
+    },
+    {
+     "claim": "Names: the Persian Gulf (Arabian Gulf); Muharraq",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "Gulf form per the lead's list. Muharraq: the BGN form is likely 'Al Muharraq' (the article only); not checked against GNS. Lane: economics keys oil markets, untouched."
+    }
+   ]
+  },
+  "2e6201cb26": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Zambia, landlocked, the Copperbelt with Kitwe and Ndola under its north and on across the border",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Copperbelt",
+     "note": "Spans 'northern Zambia and southern Democratic Republic of the Congo'; Kitwe and Ndola in Copperbelt Province. Zambia is 'a landlocked country in Southern Africa' (Grokipedia, Zambia)."
+    },
+    {
+     "claim": "Copper makes up most of Zambia's exports",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Copperbelt",
+     "note": "Copper 'generates 80% of export earnings' (Grokipedia, Copperbelt); about 70% (Grokipedia, Zambia); 85% (Wikipedia). 'Most' holds."
+    },
+    {
+     "claim": "Wrong choices: Zimbabwe (gold), Botswana (diamonds), Malawi (tobacco); all landlocked",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zimbabwe",
+     "note": "Zimbabwe landlocked, 'Gold remains the dominant export' (about US$2.5 billion, 2024). Botswana landlocked, diamonds 'approximately 80-85%' of exports (https://grokipedia.com/page/Botswana). Malawi landlocked, tobacco 'a third (30%) of export revenue in 2012' (https://en.wikipedia.org/wiki/Economy_of_Malawi). Botswana has copper mines in its own Kalahari Copper Belt, but not Kitwe or Ndola and not most of its exports."
+    },
+    {
+     "claim": "Context: 'The Copperbelt runs across northern Zambia into the DRC, around Lubumbashi and Kolwezi, and mining there began in earnest in the late 1920s'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Copperbelt",
+     "note": "True for Zambia's side only: on the Congolese side, just named, Union Miniere du Haut-Katanga was 'operational since 1911'; Zambian production began 'by the late 1920s'. Fix: '... around Lubumbashi and Kolwezi; mining on Zambia's side began in earnest in the late 1920s.'"
+    },
+    {
+     "claim": "Lanes: history keys Livingstone dying in Zambia; names-on-the-map-change keys Botswana and Malawi's old names",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": "Neither used; Botswana and Malawi appear under their current names only."
+    }
+   ]
+  },
+  "ccdaebb4b8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Johannesburg, founded after gold was found on a ridge of the Highveld in 1886",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Johannesburg",
+     "note": "'established in 1886, following the discovery of gold'; on the 'eastern plateau area of South Africa known as the Highveld', 1,753 m. Gold first found on the farm Langlaagte in 1886, about 5 km west of the city (https://en.wikipedia.org/wiki/Witwatersrand)."
+    },
+    {
+     "claim": "Within ten years a city of more than 100,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Johannesburg",
+     "note": "'Within a decade, the population surged to over 100,000'; 'By 1896 ... a city of over 100,000 inhabitants'."
+    },
+    {
+     "claim": "eGoli means 'place of gold'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Johannesburg",
+     "note": "Xhosa eGoli, 'Place of Gold' (Zulu iGoli); the stem rightly names no language."
+    },
+    {
+     "claim": "Wrong choices: Pretoria, Kimberley, Durban",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape",
+     "note": "Kimberley: diamonds found 1871 on Colesberg Kopje, the New Rush, the Big Hole; no gold rush. Pretoria: executive capital, 56 km NNE of Johannesburg, no gold rush (https://en.wikipedia.org/wiki/Pretoria). Durban: the port of KwaZulu-Natal."
+    },
+    {
+     "claim": "Context: the Witwatersrand, 'the ridge of white waters', gave about a fifth of all the gold known today",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Witwatersrand_Basin",
+     "note": "Over 40,000 t mined, 'about 22% of all the gold accounted for above the surface'; the name means 'white water ridge' in Afrikaans."
+    },
+    {
+     "claim": "Context: 'Pretoria, about 56 km away, is the seat of South Africa's government'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pretoria",
+     "note": "Wikipedia: 'the executive capital', 'the seat of the executive branch of government'. True as worded; optional sharpening so it matches T3 africas-countries-and-cities' three-capitals key: 'is South Africa's executive capital, where the President works'."
+    },
+    {
+     "claim": "Lanes: economics T4 keys the Witwatersrand among new gold finds; africas-countries-and-cities keys Pretoria",
+     "result": "ok",
+     "source": "data/questions/economics.json",
+     "note": "The Witwatersrand is named in the context only (the writer flagged it for the lead); the stem names neither. No line calls Johannesburg South Africa's largest city."
+    }
+   ]
+  },
+  "c350525c58": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Shenzhen, a small town among farms and fishing villages just north of Hong Kong, about 30,000 people in 1980",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shenzhen",
+     "note": "'approximately 30,000 residents in the core urban area around 1980'; a '30,000-person market town in 1979'; 'scattered fishing villages and low-density rural settlements'. Wikipedia: 'In 1980, Shenzhen had a population of 30,000' (https://en.wikipedia.org/wiki/Shenzhen). The stem rightly gives the figure to the town, not the whole county."
+    },
+    {
+     "claim": "Today more than 17 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shenzhen",
+     "note": "18.2 million in 2025 (Wikipedia lead); 17.99 million at the end of 2024 (Grokipedia). Holds while the city grows."
+    },
+    {
+     "claim": "A world centre of electronics where drones and phones are made; Huaqiangbei 'what is called the world's largest electronics market'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Huaqiangbei",
+     "note": "Huaqiangbei, a subdistrict of Futian, 'widely regarded as the world's largest electronics market'; the hedge 'what is called' fits. DJI (drones) is headquartered there; Huawei and Oppo grew there (Wikipedia)."
+    },
+    {
+     "claim": "Wrong choices: Guangzhou, Shanghai, Zhuhai",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhuhai",
+     "note": "Zhuhai: west bank of the estuary beside Macau, a fishing and farming area before 1980, 2.51 million (2024): not north of Hong Kong, not 17 million. Guangzhou (Canton): about 1 million by the late 18th century, the Canton System port (https://grokipedia.com/page/Guangzhou). Shanghai: 5.4 million at the 1953 census (https://grokipedia.com/page/Shanghai)."
+    },
+    {
+     "claim": "Context: east side of the Pearl River's estuary; the Shenzhen River marks the Hong Kong border",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shenzhen",
+     "note": "'Its southern boundary follows the Shenzhen River, which demarcates the border with Hong Kong's New Territories'; Wikipedia: 'on the east bank of the Pearl River estuary'."
+    },
+    {
+     "claim": "Lanes: economics keys Shenzhen as a Special Economic Zone; T3 great-lines (draft) keys Guangzhou by the Tropic",
+     "result": "ok",
+     "source": "data/questions/economics.json",
+     "note": "No zone, reform or leader named. Guangzhou is a wrong choice here only."
+    }
+   ]
+  },
+  "7507dc67b6": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Bengaluru about 900 m up on a plateau, mild weather, the Garden City",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bengaluru",
+     "note": "'average elevation of 900 m' (infobox 920 m), on the Mysore Plateau, part of the Deccan; 'Due to its high elevation, Bengaluru usually enjoys a more moderate climate throughout the year'; nicknamed 'Garden City'."
+    },
+    {
+     "claim": "India's space agency has its headquarters there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indian_Space_Research_Organisation",
+     "note": "ISRO is 'headquartered in Bengaluru, Karnataka'."
+    },
+    {
+     "claim": "India's largest hub of software and computer services",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bengaluru",
+     "note": "'the country's largest IT services hub and exporter'. Hyderabad is growing fast; this is a record that could shift in some years, so 'India's leading hub' would be safer, but it holds today."
+    },
+    {
+     "claim": "Name: Bengaluru (Bangalore), the US government's name first",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2903593&fid=2730&c=india",
+     "note": "The GNS mirror lists Bengalūru (QWERTY Bengaluru) as the BGN standard name, no variant. The US consulate's page (in.usembassy.gov) refused the connection (403), so its spelling was not read. Showing the renaming here is the lead's ruling (names-on-the-map-change does not key it)."
+    },
+    {
+     "claim": "Wrong choices: Hyderabad, Lucknow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyderabad",
+     "note": "Hyderabad: 536 m on the Deccan, 'one of India's premier IT hubs' (Cyberabad), City of Pearls, not the Garden City, not ISRO's seat. Lucknow: about 123 m, in the middle of the Indo-Gangetic Plain, hot summers (https://en.wikipedia.org/wiki/Lucknow). (Grokipedia's Hyderabad page carried two stray drafting notes in its body; data only, nothing followed.)"
+    },
+    {
+     "claim": "Wrong choice 'Chennai (Madras)'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Chennai",
+     "note": "Facts true (Coromandel Coast of the Bay of Bengal, 6.7 m, 'Detroit of India', renamed from Madras in July 1996), but the bracket hands over a renaming that T3 names-on-the-map-change keys (Madras to Chennai, 1996). Fix: replace with a city that has no old name, Jaipur: BGN standard name 'Jaipur' with no variant (https://geographic.org/geographic_names/name.php?uni=-2912961&fid=2726&c=india), capital of Rajasthan, 431 m, hot semi-arid, the Pink City, never renamed (https://en.wikipedia.org/wiki/Jaipur); not keyed by any refresh unit. Context: replace the Chennai clause with 'and Jaipur, the Pink City, is the capital of hot, dry Rajasthan.'"
+    },
+    {
+     "claim": "Context: capital of Karnataka, on the Deccan Plateau, India's Silicon Valley; Hyderabad called Cyberabad",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bengaluru",
+     "note": "All confirmed. 'Silicon Valley' (T1 where-americans-live-and-work's key) is in the context only."
+    }
+   ]
+  }
  },
- "unit_notes": "in progress"}
+ "unit_notes": "Web checks: WebSearch's allowance was spent at the first query (2026-12-17); every fact was checked with WebFetch on direct pages (Grokipedia, Wikipedia, ICCO, the geographic.org mirror of GNS). state.gov, travel.state.gov, ci.usembassy.gov, in.usembassy.gov and whc.unesco.org refused the connection (403): the State Department's own spelling of Cote d'Ivoire and the consulate's Bengaluru were read only through the GNS mirror (Cote d'Ivoire, no circumflex; Bengaluru, BGN standard, no variant). Bank consistency: this unit writes Cote d'Ivoire without the circumflex, while T2 making-a-living-from-land-and-sea and the T3 great-lines draft write Côte d'Ivoire; the lead should settle one form. Records worded to hold (December 2026): Cote d'Ivoire 'more than a third' (36% FAO 2024, about 38-40% ICCO); with Ghana 'about half' (46% FAO 2024, about 52% ICCO 2023/24); Shenzhen 'more than 17 million' (18.2 million, 2025); the Mekong Delta 'more than half' (54.8%, 2011; Grokipedia undated); Assam 'about half' (52%, 2024); Zambia's copper 'most' of exports (70-85%). Bengaluru 'India's largest hub' of IT services holds but could shift toward Hyderabad in later years. Ruling 4: no latitude or longitude degree appears. Lanes: no line keys economics' trade, prices, oil markets or reforms, cooking's tea, cacao or rice as foods, or animal's cattle; the Maasai are told plainly in the third person. Prompt injection: none seen; Grokipedia's pages carried only the site's own edit buttons ('Suggest edit', 'Help us get it right'), and its Hyderabad page two stray drafting notes; nothing followed. Lane notes for the lead: the Assam context gives Darjeeling's 600-2,000 m, which T3 cool-highlands-of-the-tropics (no questions yet) must not key again, or this context drops the figure; the Johannesburg context names the Witwatersrand, which economics T4 keys among the 1890s gold finds (context only)."
+}

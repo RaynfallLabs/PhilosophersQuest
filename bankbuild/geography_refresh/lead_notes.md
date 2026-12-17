@@ -639,3 +639,9 @@ stays the place. T4 stays about 72% US ("keep it").
   wet-and-dry re-keyed the Congo question to the Democratic Republic of the
   Congo and Somalia to Ras Hafun; sacred-places keys Indonesia by "nearly nine
   in ten Muslims" (T5 faiths-across-the-world must not say T3 keys "the most").
+- **Côte d'Ivoire keeps its circumflex** (the GNS mirror's "Cote d'Ivoire"
+  is the same name without the accent; all units write Côte d'Ivoire).
+  making-a-living's fact-check: Assam's stem must shut out West Bengal's
+  Dooars-Terai plains; the Copperbelt's Congo side mined from 1911; Jaipur
+  for "Chennai (Madras)"; Bahrain's World Heritage site is the oyster beds,
+  buildings and fort, the path only links them.
