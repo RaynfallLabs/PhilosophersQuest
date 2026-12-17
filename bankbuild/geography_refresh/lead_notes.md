@@ -490,3 +490,6 @@ stays the place. T4 stays about 72% US ("keep it").
   Kuwait (Mitribah's record), Lebanon (snow near the beaches). The Suez
   Canal's two seas are history's (T1 stem); Sinai, the Zagros and Baghdad
   are unkeyed.
+- **After a lead trim between finalize and carding,** rebuild the batch's
+  packet (`cards packet`) once the card agent is done, so the reader and
+  the save see the trimmed contexts (b917 was rebuilt for this).

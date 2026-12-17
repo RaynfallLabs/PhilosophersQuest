@@ -78,8 +78,8 @@
     {
      "claim": "Naming rule: Türkiye (Turkey) at first mention",
      "result": "ok",
-     "source": "https://geonames.nga.mil/",
-     "note": "BGN form Türkiye first (lead_notes ruling); the old name in brackets."
+     "source": "https://en.wikipedia.org/wiki/Name_of_Turkey",
+     "note": "Türkiye first, Turkey in brackets, per the lead's ruling. Wikipedia: on 5 January 2023 the State Department said it would use Türkiye in most formal contexts, while the BGN 'retained both Turkey and Republic of Turkey' as conventional names. The two-name form covers both."
     },
     {
      "claim": "Türkiye reaches into Europe and Asia; the Anatolian plateau at its heart",
@@ -177,7 +177,336 @@
      "note": "Amman 'across roughly 20 hills' (writer's source); Aleppo 'one of the world's oldest continuously inhabited urban centers'."
     }
    ]
+  },
+  "149d153e6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ararat stands in Türkiye",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "note": "A stratovolcano in easternmost Turkey; 'the highest peak in Turkey'."
+    },
+    {
+     "claim": "Snow-capped volcano 5,137 m high",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "note": "'snow-capped and dormant compound volcano', 5,137 m (Wikipedia notes 5,165 m in some references but 5,137 m as probably more accurate; Grokipedia also gives 5,137 m)."
+    },
+    {
+     "claim": "Near where the borders of Armenia, Azerbaijan, Iran and Türkiye come close together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "note": "Near the meeting of Turkey, Iran, Armenia and Azerbaijan's Nakhchivan exclave; 'come close together' is accurate."
+    },
+    {
+     "claim": "Noah's ark tradition told as tradition",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "note": "'traditionally considered the resting-place of Noah's Ark'; the stem says 'By an old tradition', a hook only."
+    },
+    {
+     "claim": "Armenia's national symbol, on its coat of arms, towering over Yerevan's skyline",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "note": "Main national emblem; on the coat of arms 'continuously since 1918'; 'dominates the skyline of Armenia's capital Yerevan'."
+    },
+    {
+     "claim": "Wrong choices Armenia, Iran, Azerbaijan are not where it stands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "note": "Ararat lies outside modern Armenia; west of the Turkey-Iran border; Nakhchivan is nearby, not under it. No country in the choices disputes the mountain's location; the Armenian symbol is stated without a claim."
+    },
+    {
+     "claim": "Context: about 65 km south of Yerevan; Türkiye's highest mountain; Nakhchivan cut off from the rest of Azerbaijan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Ararat",
+     "note": "'some 65 km south of the city'."
+    }
+   ]
+  },
+  "5c15c8f5c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Shatt al-Arab is the joined river",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shatt_al-Arab",
+     "note": "'forms at the confluence of the Tigris and Euphrates rivers near Al-Qurnah in southern Iraq'."
+    },
+    {
+     "claim": "Both rivers rise in the mountains of eastern Türkiye and flow south-east into Iraq",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Euphrates",
+     "note": "Euphrates: Karasu and Murat in the Armenian Highlands of Turkey, through Syria into Iraq; Tigris: Lake Hazar in the Taurus of south-eastern Turkey (grokipedia.com/page/Tigris)."
+    },
+    {
+     "claim": "They meet near al-Qurna among marshes where people have long built houses of bundled reeds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesopotamian_Marshes",
+     "note": "Central Marshes 'near their confluence at Qurna'; Marsh Arab houses 'constructed from bundled Phragmites reeds', echoing building techniques in cuneiform sources."
+    },
+    {
+     "claim": "About 190 km past Basra to the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shatt_al-Arab",
+     "note": "Grokipedia about 192 km; Wikipedia about 200 km (infobox 204 km). 'About 190 km' fits Grokipedia; 'about 200 km' would fit both (optional). Basra stands on it."
+    },
+    {
+     "claim": "Wrong choices: Shatt al-Gharraf, the Karun, the Orontes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gharraf_River",
+     "note": "The Gharraf is an ancient canal from the Tigris at Kut to the Euphrates near Nasiriyah; the Karun is an Iranian tributary that joins the Shatt; the Orontes rises in Lebanon's Bekaa and flows north to the Mediterranean. None is the joined river."
+    },
+    {
+     "claim": "Context: Iran calls it the Arvand Rud; its lower course is the Iraq-Iran border; it reaches the Persian Gulf (Arabian Gulf)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shatt_al-Arab",
+     "note": "'the southern end of the river constitutes the Iran-Iraq border'; Persian name Arvand Rud; the border is stated as a plain line, with no claim or verdict. Naming rule kept (Persian Gulf first)."
+    }
+   ]
+  },
+  "d41af84668": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Sea of Galilee",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+     "note": ""
+    },
+    {
+     "claim": "Surface about 210 m below sea level, rising and falling a few metres with the rains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+     "note": "'fluctuating between 215 and 209 metres below sea level (depending on rainfall)'."
+    },
+    {
+     "claim": "'no lake of fresh water anywhere on Earth lies lower'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Lake_Vostok",
+     "note": "Wikipedia and Grokipedia call the Sea of Galilee the lowest freshwater lake on Earth, but Lake Vostok, a subglacial lake of fresh water under the Antarctic ice, lies 'approximately 500 m below sea level' (Wikipedia, Lake Vostok). 'Anywhere on Earth' makes the stem literally false. Fix: 'and no freshwater lake on Earth's surface lies lower' (or 'no freshwater lake open to the sky'). The key is unaffected."
+    },
+    {
+     "claim": "About 21 km long; fished for more than 2,000 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+     "note": "About 21 km by 13 km; 'a significant commercial fishery for more than two millennia'."
+    },
+    {
+     "claim": "Wrong choices: the Caspian, Lake Beyşehir, Lake Sevan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caspian_Sea",
+     "note": "Caspian brackish (about 1.2% salt) and only about 29 m below sea level; Beyşehir (about 1,123 m up, Turkey's largest freshwater lake) and Sevan (about 1,900 m up) are high above the sea."
+    },
+    {
+     "claim": "Context: in northern Israel, Tiberias on its western shore; other names Lake Tiberias, the Kinneret (CONTESTED framing)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+     "note": "Wikipedia: a lake in north-east Israel 'between the Golan Heights and the Galilee region'; Tiberias 'founded on its western shore'. Israel is named only as the place on the map; the Golan (Syria held the north-east shore until 1967) is not named, no claim keyed, nothing dated. Passes the framing."
+    },
+    {
+     "claim": "Context: the Caspian lies below sea level 'only by about 29 m'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Caspian_Sea",
+     "note": "True in December 2026 (about -29.4 m in 2025-2026), but the Caspian is falling about 23-30 cm a year and will pass -30 m within a few years, with 5-21 m more projected by 2100. Fix for wording that stays true: 'The Caspian Sea lies below sea level too, but far less deep, and its water is brackish'."
+    },
+    {
+     "claim": "Context: Beyşehir the largest freshwater lake in Türkiye (Turkey); Sevan in Armenia; both more than 1,100 m above the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Sevan",
+     "note": "Beyşehir about 1,123 m (en.wikipedia.org/wiki/Lake_Beyşehir); Sevan about 1,900 m. Naming rule kept."
+    }
+   ]
+  },
+  "56b30774ad": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Dead Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": ""
+    },
+    {
+     "claim": "Fills the bottom of a deep valley; surface more than 400 m below sea level (as of December 2026)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "Grokipedia: about 441.58 m below sea level on 1 December 2026 (Israel Water Authority); Wikipedia: 439.78 m as of 2025. Falling about 1 to 1.15 m a year, so 'more than 400 m' stays true as it falls. In the Jordan Rift Valley."
+    },
+    {
+     "claim": "The resorts and hotels on its shores stand on the lowest dry land on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+     "note": "Shores are 'the lowest land-based elevation on Earth' (Grokipedia: 'lowest continuous land-based elevation'). The hotels (Ein Bokek, Sweimeh) stand some way above the water line, but all of the Dead Sea basin lies far below any other land (the next lowest, Lake Assal, is about 155 m down), so the child-level statement holds."
+    },
+    {
+     "claim": "Wrong choices: the Caspian, Lake Assal, the Salton Sea are all higher",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Assal_(Djibouti)",
+     "note": "Lake Assal about 155 m below sea level, 'lowest point on the African continent'; Salton Sea about 74 m below (October 2025, grokipedia.com/page/Salton_Sea); Caspian about 29.4 m below."
+    },
+    {
+     "claim": "Context: Jordan on its eastern shore, Israel and the West Bank on its western shore (CONTESTED framing)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "Grokipedia: 'bordered by Jordan to the east and Israel and the West Bank to the west' (Wikipedia: Jordan east, the West Bank west, Israel south-west). Israel and the West Bank are named only as shores on the map; no claim keyed, no verdict, nothing dated. Passes."
+    },
+    {
+     "claim": "Context: surface 'about 440 m below sea level'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "True now (441.58 m on 1 December 2026), but the lake falls about 1.15 m a year, so 'about 440' drifts out of true within a few years. Fix: 'its surface more than 430 m below sea level' (stays true as it falls), without saying it is falling (T3 changing-the-land keys that)."
+    },
+    {
+     "claim": "Context: Lake Assal about 155 m down, lowest point in Africa; Salton Sea about 74 m down",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salton_Sea",
+     "note": "Both match current sources. The Salton Sea is also falling (over 20 ft since 2003, about 0.3 m a year); 'about 74 m' holds for some years, 'about 70 m' or 'more than 70 m' would hold longer (optional)."
+    },
+    {
+     "claim": "Context: the Caspian Sea 'less than 30 m' below sea level",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Caspian_Sea",
+     "note": "True today (about -29.4 m in 2025-2026; readings to -29.7 m in 2026), but it falls about 23-30 cm a year and will pass -30 m within about two to three years, making the line false while the bank is in use (5-21 m more drop projected by 2100). Fix: 'and the Caspian Sea only a few tens of metres', or 'and the Caspian Sea far less'."
+    }
+   ]
+  },
+  "a97057e9f9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Hindu Kush",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hindu_Kush",
+     "note": ""
+    },
+    {
+     "claim": "Afghanistan has no coast; high mountains cover more than three-quarters of it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Afghanistan",
+     "note": "'The country is entirely landlocked'; 'over 75 percent of its land dominated by high-elevation ranges'."
+    },
+    {
+     "claim": "About 800 km from the middle of the country north-east into Pakistan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hindu_Kush",
+     "note": "'about 800 km', 'from central and eastern Afghanistan into northwestern Pakistan and far southeastern Tajikistan'."
+    },
+    {
+     "claim": "The main road from the capital to the north tunnels through it about 3,400 m up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salang_Tunnel",
+     "note": "Salang Tunnel 'approximately 3,400 meters' (Wikipedia 3,363 m), the 'primary north-south artery connecting Kabul to the northern provinces'."
+    },
+    {
+     "claim": "Its snow and ice feed rivers that water farms below",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hindu_Kush",
+     "note": "Meltwater feeds the Amu Darya, Helmand and Kabul River systems, supporting irrigation."
+    },
+    {
+     "claim": "Wrong choices: the Pamirs, the Zagros, the Elburz",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zagros_Mountains",
+     "note": "The Pamirs lie mainly in Tajikistan (only the far north-east tip of Afghanistan); the Zagros and Elburz are Iran's ranges. None runs from central Afghanistan into Pakistan (writer's sources grokipedia Pamir_Mountains, Alborz; consistent with the Hindu Kush page)."
+    },
+    {
+     "claim": "Context: Noshaq, about 7,490 m, the highest peak in Afghanistan; Salang Tunnel opened 1964 beneath the Salang Pass",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Noshaq",
+     "note": "Noshaq 7,492 m, 'the highest mountain in Afghanistan' (on the Afghan-Pakistan border); tunnel opened to traffic in 1964 under the pass (Grokipedia, Salang Tunnel)."
+    }
+   ]
+  },
+  "ae02108891": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mitribah is in Kuwait",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mitribah",
+     "note": "'Weather station in northwest Kuwait'."
+    },
+    {
+     "claim": "53.9 C (129 F) in July 2016, accepted by the WMO as the highest temperature ever recorded in Asia (checked December 2026)",
+     "result": "ok",
+     "source": "https://wmo.int/media/news/wmo-verifies-3rd-and-4th-hottest-temperature-recorded-earth",
+     "note": "WMO: 53.9 C (+/- 0.1 C) on 21 July 2016, 'the highest temperature ever recorded for the continental region of Asia'. 53.9 C = 129.0 F. Wikipedia's List of weather records (Asia rows, read December 2026) shows nothing higher in Asia since; the only newer Asian figures are satellite ground-surface readings (the Lut), not air temperatures. The record stays true as worded."
+    },
+    {
+     "claim": "Kuwait is on the Persian Gulf (Arabian Gulf); naming rule",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kuwait",
+     "note": "At the head of the Persian Gulf; Persian Gulf first, Arabian Gulf in brackets."
+    },
+    {
+     "claim": "Wrong choices Saudi Arabia, Oman, Qatar do not hold Mitribah",
+     "result": "ok",
+     "source": "https://wmo.int/media/news/wmo-verifies-3rd-and-4th-hottest-temperature-recorded-earth",
+     "note": ""
+    },
+    {
+     "claim": "Context: north-western Kuwait, at the head of the Gulf between Iraq and Saudi Arabia; summers routinely pass 45 C; about 115 to 150 mm of rain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kuwait",
+     "note": "'bordered by Iraq to the north and Saudi Arabia to the south'; highs 'routinely exceed 45 C'; '115-150 mm annually'."
+    }
+   ]
+  },
+  "97fe48f6fd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Lebanon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lebanon",
+     "note": ""
+    },
+    {
+     "claim": "Snowy range facing the Mediterranean, rising above 3,000 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lebanon",
+     "note": "Qurnat as Sawda' 3,088 m, highest point of the Mount Lebanon range; snow most years; the resorts are on the range that faces the Mediterranean (Wikipedia, Skiing in Lebanon)."
+    },
+    {
+     "claim": "Lifts from about December to April; nearest slopes about an hour from the capital; ski in the morning, the beach by afternoon in spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skiing_in_Lebanon",
+     "note": "Season 'mid-December to April'; nearest resorts 'less than an hour's drive' from Beirut; in spring one can sometimes ski in the morning and reach the coast by afternoon. 'Sometimes' kept in the stem."
+    },
+    {
+     "claim": "A cedar stands on the country's flag",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_Lebanon",
+     "note": "'Centered on the white stripe is a green cedar of Lebanon tree.'"
+    },
+    {
+     "claim": "Wrong choices Cyprus, Jordan, Morocco",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+     "note": "Cyprus: highest point 1,952 m, flag an outline of the island over olive branches; Jordan: no range above 3,000 m facing the sea, flag with a seven-pointed star; Morocco: its 3,000 m+ peaks are in the Atlas, not on the Mediterranean (the Rif stays below 2,500 m), and its flag is a green pentagram. The flag clue alone excludes all three."
+    },
+    {
+     "claim": "Context: Qurnat as Sawda' 3,088 m; the name probably from an old word for 'white' (the snow)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lebanon",
+     "note": "Semitic root l-b-n, 'white', for the snow on the peaks; 'probably' is a fair hedge."
+    },
+    {
+     "claim": "Context: the Cedars of God grow high on the slopes near Bsharri, where Lebanon's first ski lift was built",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cedars_of_God",
+     "note": "Grove in the Kadisha Valley near Bsharri above 2,000 m on Mount Makmel (part of the Mount Lebanon range); the Cedars resort near Bsharri got the country's first ski lift (Wikipedia, Skiing in Lebanon)."
+    },
+    {
+     "claim": "Context: Cyprus's ski slope on Mount Olympus at 1,952 m; its flag a map; Jordan's and Morocco's flags carry stars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Troodos_Mountains",
+     "note": "Ski resort on Mount Olympus, December to March; flags confirmed on Wikipedia (Flag_of_Cyprus, Flag_of_Jordan, Flag_of_Morocco)."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "Checked 2026-12-17. WebSearch's allowance was spent at the first call; every fact was read on direct pages with WebFetch (Grokipedia, Wikipedia, the WMO). The CIA World Factbook was not used. CONTESTED framing passes: Israel appears only as the Sea of Galilee's place (northern Israel) and, with the West Bank, as the Dead Sea's western shore; Jordan the eastern shore. Gaza, Jerusalem and the Golan are not named; nothing is keyed as a claim, no verdict, nothing dated. The Shatt al-Arab's Iraq-Iran border is stated as a plain line. Naming rule holds: Türkiye (Turkey) and the Persian Gulf (Arabian Gulf) at first mention in each question and context. Note for the lead: per Wikipedia (Name of Turkey), the State Department uses Türkiye but the BGN kept 'Turkey' as a conventional name too; the two-name form covers both. Records as of December 2026: Mitribah's 53.9 C is still the WMO's Asian record; the Dead Sea was 441.58 m below sea level on 1 December 2026 and falls about 1.15 m a year, so the stem's 'more than 400 m' stays true, but the Dead Sea context's 'about 440 m' should become 'more than 430 m'. The Caspian (about -29.4 m, falling 23-30 cm a year) will pass -30 m in two or three years: the Dead Sea context's 'less than 30 m' must change, and the Galilee context's 'about 29 m' should lose its number. The Galilee stem's 'no lake of fresh water anywhere on Earth lies lower' is false against Lake Vostok (fresh, about 500 m below sea level under the Antarctic ice): add 'on Earth's surface'. Not a fact matter: the gate's stem_echoes flag on the Ararat question (Türkiye is named in the stem among all four choices). Optional: Riyadh rain is 66 mm in Grokipedia but about 100-108 mm in Wikipedia's climate tables (marked uncertain); Damascus 'about 130 mm' and the Shatt al-Arab 'about 200 km' would match both sources."
 }
