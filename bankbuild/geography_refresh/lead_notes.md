@@ -645,3 +645,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Dooars-Terai plains; the Copperbelt's Congo side mined from 1911; Jaipur
   for "Chennai (Madras)"; Bahrain's World Heritage site is the oyster beds,
   buildings and fort, the path only links them.
+- **Varanasi stands alone** although the GNS mirror lists "Benares" as its
+  conventional name: the State Department's current usage is Varanasi, and
+  where the two differ the State Department's current usage governs (listed
+  for Brandon). Final trims after the b922 recheck: Amritsar's context no
+  longer puts Lahore "just across the border" (south-asia's key);
+  Commonwealth Bay's no longer gives Mount Washington's 1934 gust (T1's key).
