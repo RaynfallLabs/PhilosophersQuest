@@ -135,7 +135,336 @@
      "note": "'Only beyond its southern edge' is false: the North Saharan steppe and woodlands 'forms the northern edge of the Sahara', 1.68 million km2 of 'steppes of grasses, herbs and low shrubs, tall shrublands, and dry woodlands' with thorny Vachellia tortilis and Ziziphus lotus. Grass and scrub ring the desert on both sides. Fix: 'Dry grassland and thorny scrub grow only around its edges, to the north and the south.' (Keep the Sahel unnamed: T3's key.)"
     }
    ]
+  },
+  "acf4a0fb59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Rub' al Khali is the largest unbroken (continuous) sea of sand on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rub%27_al_Khali ; https://en.wikipedia.org/wiki/Rub%27_al_Khali",
+     "note": "Grokipedia: 'the world's largest continuous expanse of sand desert', also the largest continuous sand sea or erg. Wikipedia: 'the largest continuous sand desert on Earth'."
+    },
+    {
+     "claim": "Stem: about 650,000 square km",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rub%27_al_Khali ; https://en.wikipedia.org/wiki/Rub%27_al_Khali",
+     "note": "Both leads give about 650,000 km2. Figures differ inside the pages: Grokipedia also gives a range of 583,000 to 650,000; Wikipedia's Terrain section about 660,000. Optional wording that holds for every figure: 'about 600,000 square km' or 'more than half a million square km'."
+    },
+    {
+     "claim": "Stem: across parts of Saudi Arabia, Oman, Yemen and the United Arab Emirates",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rub%27_al_Khali ; https://grokipedia.com/page/Rub%27_al_Khali",
+     "note": "Wikipedia: 'parts of Saudi Arabia, Oman, the United Arab Emirates, and Yemen'; Grokipedia: mostly south-eastern Saudi Arabia."
+    },
+    {
+     "claim": "Stem: dunes rise up to 250 m; hardly anyone lives there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rub%27_al_Khali ; https://grokipedia.com/page/Rub%27_al_Khali",
+     "note": "Both: dunes 'up to 250 metres'. Grokipedia: resident population 'estimated at fewer than 10,000', mostly temporary workers."
+    },
+    {
+     "claim": "Context: Rub' al Khali is Arabic for the Empty Quarter; it fills most of the south of the peninsula; rain often under 35 mm a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rub%27_al_Khali",
+     "note": "'lit. Empty Quarter'; 'encompassing most of the southern third of the Arabian Peninsula'; 'annual precipitation generally less than 35 millimetres'."
+    },
+    {
+     "claim": "Wrong choice and context: the Nafud, a far smaller desert of brick-red dunes in northern Saudi Arabia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nafud_desert",
+     "note": "'north-central Saudi Arabia', 65,000 km2, 'brick-reddish' sand, large crescent dunes. Far smaller than the Rub' al Khali, so wrong for the record."
+    },
+    {
+     "claim": "Wrong choice and context: the Dahna, a narrow band of red sand linking the Nafud to the Rub' al Khali",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ad-Dahna_desert",
+     "note": "'more than 1,000 km' long, 'does not exceed 80 km' wide, red from iron oxides, 'connects an-Nafud desert in the north to Rub' al-Khali desert in the south'. (The Wikipedia page is tagged as needing citations.) Not the record-holder."
+    },
+    {
+     "claim": "Wrong choice and context: the Syrian Desert, farther north, mostly rock and gravel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Syrian_Desert",
+     "note": "About 500,000 km2 across northern Saudi Arabia, eastern Jordan, southern Syria and western Iraq; 'open, rocky or gravelly desert pavement'. Not a sand sea."
+    }
+   ]
+  },
+  "669fc44d01": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Sossusvlei and its red dunes lie in the Namib",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sossusvlei ; https://en.wikipedia.org/wiki/Sossusvlei",
+     "note": "Both: a salt and clay pan in the southern Namib, in Namib-Naukluft National Park, Namibia."
+    },
+    {
+     "claim": "Stem: Sossusvlei is a pale clay pan ringed by red-orange dunes among the tallest on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sossusvlei ; https://grokipedia.com/page/Sossusvlei",
+     "note": "Wikipedia: 'a salt and clay pan surrounded by high red dunes', 'among the highest in the world'. Grokipedia: 'some of the world's tallest red sand dunes'; a white clay-silt floor."
+    },
+    {
+     "claim": "Stem: some dunes more than 300 m high",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sossusvlei ; https://grokipedia.com/page/Sossusvlei ; https://grokipedia.com/page/Namib",
+     "note": "Sources differ. Wikipedia: many dunes 'higher than 200 metres', the tallest, Big Daddy, about 325 m (so only one dune is named above 300 m). Grokipedia Sossusvlei: 'up to 300 meters' in its intro, Big Daddy 325 m, 'up to 380 m' in another section. Grokipedia Namib: 'rise more than 300 meters' in its intro, 'up to 300 meters' in its Geography section. Fix, a wording that holds for all: 'Red-orange dunes, many more than 200 m high and the tallest more than 300 m, ...'."
+    },
+    {
+     "claim": "Stem: visitors climb Dune 45 to watch the sunrise",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sossusvlei ; https://en.wikipedia.org/wiki/Sossusvlei",
+     "note": "Grokipedia: named for its place 'at the 45th kilometer mark' from the Sesriem gate; climbing it, 'especially at sunrise', is a popular activity. Wikipedia confirms Dune 45 (45 km past Sesriem) but does not mention sunrise."
+    },
+    {
+     "claim": "Context: the Namib lies along the Atlantic coast of south-western Africa, mostly in Namibia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Namib",
+     "note": "'a vast coastal desert in southwestern Africa', across Angola, Namibia and South Africa 'along the Atlantic Ocean's edge'."
+    },
+    {
+     "claim": "Context: a coating of iron oxide turns old sand red; Big Daddy is about 325 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sossusvlei ; https://en.wikipedia.org/wiki/Sossusvlei",
+     "note": "Grokipedia: 'thin coatings of iron oxides, such as goethite and hematite', colour deepening with age. Wikipedia: older dunes redder; Big Daddy 'the highest dune in the Sossusvlei area', about 325 m."
+    },
+    {
+     "claim": "Wrong choice and context: the Kalahari, inland, red sand, low grassy dunes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kalahari_Desert",
+     "note": "Interior of southern Africa (most of Botswana, eastern Namibia); sands 'often reddish due to iron oxide coatings'; 'vegetated dunes up to 20 meters high' with grasses. Sossusvlei is not in it."
+    },
+    {
+     "claim": "Wrong choices and context: the Rub' al Khali (dunes about 250 m) and the Sahara (far to the north)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rub%27_al_Khali ; https://grokipedia.com/page/Sahara",
+     "note": "Rub' al Khali dunes 'up to 250 metres' in Arabia; the Sahara lies in North Africa. Neither holds Sossusvlei."
+    }
+   ]
+  },
+  "b2c02ea353": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: NASA took a rover with a drill to the Atacama each year from 2016 to 2019, 'one of the most Mars-like places on Earth'",
+     "result": "ok",
+     "source": "https://www.nasa.gov/ames/arads",
+     "note": "ARADS (Atacama Rover Astrobiology Drilling Studies): the K-REX2 rover with a drill reaching 'two meters (6.5 feet) down'; 'Each year from 2016 to 2019'; Chile's Atacama, 'one of the most Mars-like places on Earth'."
+    },
+    {
+     "claim": "Stem: no desert outside the polar regions is drier",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atacama_Desert ; https://en.wikipedia.org/wiki/Atacama_Desert",
+     "note": "Grokipedia: 'the driest non-polar desert on Earth'; Wikipedia: 'the driest nonpolar desert in the world, and the second driest overall' (after parts of the McMurdo Dry Valleys)."
+    },
+    {
+     "claim": "Context: the Atacama runs about 1,600 km along the Pacific coast of northern Chile, west of the Andes",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Atacama_Desert ; https://grokipedia.com/page/Atacama_Desert",
+     "note": "Place: ok in both (between the Pacific and the Andes, northern Chile). Length differs: Wikipedia 'about 1,600 km (1,000 mi) long'; Grokipedia 'extending roughly 1,000 kilometers'. Fix, a wording that holds for both: 'runs more than 1,000 km along the Pacific coast of northern Chile'."
+    },
+    {
+     "claim": "Context: its driest core often gets less than 1 mm of rain in a year",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Atacama_Desert ; https://en.wikipedia.org/wiki/Atacama_Desert",
+     "note": "Sources differ. Grokipedia: 'often less than 1 mm annually in the hyperarid core', and also 'core regions receiving less than 5 millimeters'. Wikipedia: average about 15 mm; 'some locations receive only 1 to 3 mm'; some weather stations have never recorded rain; up to four years with none. Fix, a wording that holds for all: 'its driest places get only a few millimetres of rain a year, and some weather stations there have never recorded rain'."
+    },
+    {
+     "claim": "Context: NASA's rover practised drilling and searching for signs of life, as a rover might one day on Mars",
+     "result": "ok",
+     "source": "https://www.nasa.gov/ames/arads",
+     "note": "Tests so that 'roving, drilling and life detection can take place in concert' for future Mars missions."
+    },
+    {
+     "claim": "Wrong choices: the Sahara, the Namib and the Gobi are less dry than the Atacama",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atacama_Desert ; https://en.wikipedia.org/wiki/Gobi_Desert",
+     "note": "The Atacama is the driest non-polar desert; the Gobi averages about 194 mm. The Sahara's driest eastern core is near rainless, but the Atacama as a desert holds the record in both sources."
+    }
+   ]
+  },
+  "10c8b97076": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Death Valley lies in the (northern) Mojave Desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Death_Valley ; https://en.wikipedia.org/wiki/Death_Valley",
+     "note": "Grokipedia: 'in the northern Mojave Desert', 'at the intersection of the Mojave Desert and the Great Basin'. The Great Basin is rightly not a choice."
+    },
+    {
+     "claim": "Stem: highest air temperature ever officially recorded on Earth, 134 F (56.7 C), Furnace Creek, 1913; some experts doubt it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth ; https://www.nps.gov/deva/learn/nature/weather-and-climate.htm ; https://grokipedia.com/page/Death_Valley",
+     "note": "Wikipedia: 56.7 C (134.1 F), 10 July 1913, Furnace Creek Ranch; 'The WMO has stood by the record as official'; Burt and Reid call it 'a myth'; a 2026 BAMS study ('Death Valley Illusion') puts it about 7.8 C too high. NPS: 'The world record highest air temperature of 134F (57C)'. Grokipedia: 'disputed by meteorologists'. 'Officially' plus the doubt is right. If the WMO ever withdraws it, the stem breaks: worth rechecking before ship."
+    },
+    {
+     "claim": "Context: the Mojave spreads across south-eastern California and southern Nevada; Joshua trees; Las Vegas its largest city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mojave_Desert",
+     "note": "'primarily across southeastern California and southern Nevada with extensions into southwestern Utah and northwestern Arizona'; the Joshua tree 'an indicator species'; 'Las Vegas, Nevada, anchors the region's largest urban cluster'."
+    },
+    {
+     "claim": "Wrong choice and context: the Sonoran lies to the Mojave's south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mojave_Desert",
+     "note": "'between the Great Basin Desert to the north and the Sonoran Desert to the south'."
+    },
+    {
+     "claim": "Wrong choice and context: the Chihuahuan, mostly in northern Mexico, Texas and New Mexico",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chihuahuan_Desert",
+     "note": "Over 90% in Mexico; the US part is West Texas, southern New Mexico and south-eastern Arizona. Optional precision: 'mostly in northern Mexico, with parts of Texas and New Mexico'."
+    },
+    {
+     "claim": "Wrong choice and context: the Painted Desert's coloured badlands in north-eastern Arizona",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Painted_Desert_(Arizona)",
+     "note": "'a United States desert of badlands' in the Four Corners area of north-eastern Arizona, coloured by iron and manganese in the Chinle Formation."
+    }
+   ]
+  },
+  "c442fe41f4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: satellites found the hottest land surface on Earth in the Lut in five of the seven years 2003-2009",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/where-is-the-hottest-place-on-earth",
+     "note": "NASA Earth Observatory: 'In five of the seven years (2004, 2005, 2006, 2007, and 2009)' the Lut had the highest land surface temperature; MODIS measures 'land skin temperature', not air."
+    },
+    {
+     "claim": "Stem: about 70.7 C (159 F) in 2005",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/where-is-the-hottest-place-on-earth ; https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+     "note": "NASA: in 2005 'MODIS recorded a temperature of 70.7 C (159.3 F)'. Grokipedia Dasht-e Lut says 2004 and 2005; NASA's own page names 2005. A later 80.8 C reading (2021 BAMS study, Lut and the Sonoran) is outside the stem's 2003-2009 frame, so the stem stays true."
+    },
+    {
+     "claim": "Stem: a desert of dark pebbles in south-eastern Iran",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/where-is-the-hottest-place-on-earth ; https://grokipedia.com/page/Dasht-e_Lut",
+     "note": "NASA: 'Dark pebbles help make Iran's Lut Desert the hottest place on Earth'. Grokipedia: south-eastern Iran (Kerman, Sistan and Baluchestan, South Khorasan); Gandom Beryan 'a vast black pebble plain'."
+    },
+    {
+     "claim": "Context: a basin of dark gravel, wind-carved ridges and great dunes, now a World Heritage Site",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dasht-e_Lut",
+     "note": "Yardangs (kaluts) up to 155 m, star dunes about 475 m; UNESCO 2016."
+    },
+    {
+     "claim": "Context: its record is for the ground's surface; Death Valley keeps the air record",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+     "note": "MODIS land surface temperatures, regional averages; Death Valley's 1913 reading is the official air record."
+    },
+    {
+     "claim": "Wrong choice and context: the Karakum lies to the north in Turkmenistan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karakum_Desert",
+     "note": "'covers roughly seventy percent of Turkmenistan'; Turkmenistan lies north of Iran, the Karakum north of the Lut. Not in Iran. (Karakum means 'black sand', but the stem's 'south-eastern Iran' rules it out.)"
+    },
+    {
+     "claim": "Wrong choice and context: the Thar far to the east",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thar_Desert",
+     "note": "The Thar is in north-western India and Pakistan, east (a little south of east) of the Lut, about 1,200 km or more away."
+    },
+    {
+     "claim": "Wrong choice and context: the Rub' al Khali across the Persian Gulf (Arabian Gulf) in Arabia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rub%27_al_Khali",
+     "note": "The Rub' al Khali fills the south of the Arabian Peninsula, south-west of the Lut beyond the Gulf (the straight line passes near the Strait of Hormuz). Name form follows the lead's BGN ruling."
+    }
+   ]
+  },
+  "f24f5d77a3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Thar spreads across the border of India and Pakistan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thar_Desert ; https://en.wikipedia.org/wiki/Thar_Desert",
+     "note": "Both: north-western India (mostly Rajasthan) and Pakistan's Sindh and Punjab provinces."
+    },
+    {
+     "claim": "Stem: the Thar is one of the most crowded deserts on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thar_Desert ; https://en.wikipedia.org/wiki/Thar_Desert",
+     "note": "Grokipedia: 'the most densely populated desert globally', about 83 a square km. Wikipedia: 'one of the most widely populated deserts' (lead) and 'the most widely populated desert' (body), 83 per km2. 'One of the most crowded' holds for both."
+    },
+    {
+     "claim": "Stem: Jaisalmer, the Golden City, rises from the Thar; its old fort of yellow sandstone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jaisalmer ; https://en.wikipedia.org/wiki/Jaisalmer_Fort",
+     "note": "Wikipedia Jaisalmer: nicknamed 'The Golden City', 'in the heart of the Thar Desert'. Jaisalmer Fort: 'yellow sandstone', Sonar Quila or Golden Fort, 'one of the very few living forts in the world'."
+    },
+    {
+     "claim": "Stem: about 4,000 people still live inside the fort",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Jaisalmer_Fort ; https://en.wikipedia.org/wiki/Jaisalmer_Fort ; https://en.wikipedia.org/wiki/Jaisalmer",
+     "note": "Sources differ and the fact sheet's attribution is wrong: Wikipedia gives no number ('nearly one fourth of the old city's population still resides within the fort'; its Jaisalmer page says 'About a quarter of city's population', with the town at about 78,000). Grokipedia: 'approximately 2,000 to 5,000 residents' in its intro, '4,000 to 5,000' in its Inhabitants section. Fix, a wording that holds for all: 'and a few thousand people still live inside its old fort of yellow sandstone'."
+    },
+    {
+     "claim": "Context: about two-thirds of the Thar lies in north-western India, most of it in Rajasthan",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Thar_Desert ; https://grokipedia.com/page/Thar_Desert",
+     "note": "Rajasthan: ok in both. The share differs: Wikipedia 'About two-thirds of the desert area lies in India' (its own Geography figures make it about 74%); Grokipedia 'About 85% of this area, or roughly 170,000 km2, falls within India'. Fix, a wording that holds for both: 'Most of the Thar lies in north-western India, chiefly in Rajasthan, and the rest in Pakistan's Sindh and Punjab provinces'."
+    },
+    {
+     "claim": "Context: the rest in Pakistan's Sindh and Punjab provinces; about 83 people to the square km",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thar_Desert ; https://en.wikipedia.org/wiki/Thar_Desert",
+     "note": "Both give Sindh and Punjab, and 83 per km2."
+    },
+    {
+     "claim": "Wrong choices: Iran and Afghanistan; India and Bangladesh; Pakistan and Afghanistan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pakistan ; https://en.wikipedia.org/wiki/Thar_Desert",
+     "note": "The Thar touches neither Iran, Afghanistan nor Bangladesh. Pakistan 'shares land borders with India to the east; Afghanistan to the west; Iran to the southwest; and China to the northeast'; Bangladesh is on India's far eastern side. Context directions ok."
+    }
+   ]
+  },
+  "9f5a546182": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Great Victoria is Australia's largest desert",
+     "result": "ok",
+     "source": "https://www.ga.gov.au/scientific-topics/national-location-information/landforms/deserts ; https://en.wikipedia.org/wiki/Great_Victoria_Desert ; https://grokipedia.com/page/Great_Victoria_Desert",
+     "note": "Geoscience Australia ranks it 1st (WA, SA). Wikipedia: 'the largest desert in Australia'; Grokipedia agrees. The Great Sandy is 2nd, the Simpson 4th, the Gibson 5th."
+    },
+    {
+     "claim": "Stem: more than 700 km from west to east, across Western Australia and South Australia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Victoria_Desert ; https://grokipedia.com/page/Great_Victoria_Desert",
+     "note": "Wikipedia: 'over 700 km (430 mi) wide (from west to east)'; Grokipedia: about 700 km. Optional wording that holds for both: 'about 700 km'."
+    },
+    {
+     "claim": "Stem: sandhills, salt lakes and spinifex grass",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Victoria_Desert ; https://grokipedia.com/page/Great_Victoria_Desert",
+     "note": "Wikipedia: 'many small sandhills', 'grassland plains', 'salt lakes', spinifex (Triodia basedowii). Grokipedia: red sand dunes, salt lakes, gibber plains, spinifex."
+    },
+    {
+     "claim": "Context: about 348,750 square km, about 4.5 percent of Australia",
+     "result": "ok",
+     "source": "https://www.ga.gov.au/scientific-topics/national-location-information/landforms/deserts ; https://en.wikipedia.org/wiki/Great_Victoria_Desert ; https://grokipedia.com/page/Great_Victoria_Desert",
+     "note": "Geoscience Australia: 348,750 km2, 4.5%. Other figures exist: Wikipedia's infobox 422,466 km2; Grokipedia's Geography section 418,750 (its intro 348,750). Optional wording that holds for all: 'about 350,000 square km by Geoscience Australia's count, about a twentieth of Australia'."
+    },
+    {
+     "claim": "Wrong choices and context: the Great Sandy and the Gibson are smaller deserts of Western Australia",
+     "result": "ok",
+     "source": "https://www.ga.gov.au/scientific-topics/national-location-information/landforms/deserts",
+     "note": "Great Sandy 267,250 km2 (WA); Gibson 156,000 km2 (WA)."
+    },
+    {
+     "claim": "Wrong choice and context: the Simpson, long parallel red dunes, where the Northern Territory, Queensland and South Australia meet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Simpson_Desert ; https://www.ga.gov.au/scientific-topics/national-location-information/landforms/deserts",
+     "note": "Central Australia across the borders of Queensland, South Australia and the Northern Territory; 'parallel longitudinal dunes of red sand that extend up to 200 kilometers'; 176,500 km2 (NT, QLD, SA)."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "WebSearch's shared allowance was already used up at this unit's first search, so every check was read directly with WebFetch (Grokipedia first, then Wikipedia, NASA, NPS, Geoscience Australia). Britannica refused the fetch; the WMO extremes archive page did not show the record; the CIA World Factbook (retired) was not used. Verdicts: 5 ok, 4 uncertain, 1 error. One error, a context line: the Sahara question says grassland and scrub take over 'only beyond its southern edge', but the North Saharan steppe forms its northern edge too. The uncertain items are all figures where sources differ, each with a wording that holds for every source: the Gobi's rain (194 mm against 30-140 mm; say 'less than about 200 mm in most places'), Sossusvlei's dunes ('some more than 300 m': only Big Daddy, 325 m, is named above 300 m; say 'many more than 200 m, the tallest more than 300 m'), the Atacama's length (1,600 km against 1,000 km; 'more than 1,000 km') and core rain ('less than 1 mm' against '1 to 3 mm'; 'a few millimetres, some stations never recorded rain'), Jaisalmer Fort's residents (2,000-5,000; 'a few thousand'; Wikipedia gives no number, against the fact sheet), and the Thar's Indian share (two-thirds against 85%; 'most'). Ok but variable: the Sahara 9.0 or 9.2 million km2, the Rub' al Khali 583,000-660,000 km2, the Great Victoria 348,750 or about 420,000 km2. Death Valley's 134 F record is still the WMO's official record, but a 2026 BAMS study argues it is about 7.8 C too high: recheck before ship."
 }

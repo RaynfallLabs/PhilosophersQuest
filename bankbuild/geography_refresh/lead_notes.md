@@ -429,3 +429,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Mojave (Death Valley's record; T1 the-land keys Death Valley itself), the
   Lut, the Thar's countries, the Great Victoria. T3 dry-places' "polar desert"
   line about Antarctica is a higher-tier mention, let stand.
+- **Death Valley's 134°F (1913)** is still the official world record (WMO),
+  but a 2026 study disputes it. A record is never a key's only support; the
+  great-deserts reviser either says "the highest air temperature on the
+  official world record" or hooks the Mojave on Death Valley's heat without
+  the figure (it is also North America's lowest point, which T1 the-land
+  keys, so not that).
