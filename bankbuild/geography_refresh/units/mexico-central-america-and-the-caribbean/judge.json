@@ -1,0 +1,113 @@
+{
+ "unit": "mexico-central-america-and-the-caribbean",
+ "questions": {
+  "75071df7e4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The opening clause ('More than half of Mexico's people live on the Mexican Plateau') is a where-people-crowd fact that T2 where-the-worlds-people-live may want (its scope names Mexico City on its high plateau), and it makes the stem two-part when the drained lake is the wonder. The key is a lake, so the people tag rests on that clause alone.",
+     "fix": "'Mexico City, Mexico's capital, stands high on the Mexican Plateau between the two Sierra Madre ranges. Most of the city stands on the bed of a broad lake that people drained, bit by bit, after the Spanish conquest. Which lake was it?' and tag it land (or keep the clause if the lead wants the people strand)."
+    }
+   ]
+  },
+  "4470bdeac2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "The stem never says where Copper Canyon lies, so the only road to the key runs through a fact a 6th grader does not meet (that the canyon is in Chihuahua, in Mexico's north-west). The 6th-grade fact is which Sierra Madre walls the plateau on the west; a student who knows it still cannot place the canyon, and the four Sierra Madres stay a guess.",
+     "fix": "Anchor the canyon: 'The Rarámuri people, famous for running great distances, live in Copper Canyon, in the state of Chihuahua in north-western Mexico, a maze of six canyons cut by six rivers. A train called El Chepe winds through them, passing through 86 tunnels. Which mountain range do the canyons cut through?' The Oriental stays as the east-west mix-up, del Sur and de Chiapas as the southern lures."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'named for the copper-green colour of their walls': the fact-checker found the sources split between the walls' colour and the old copper mines.",
+     "fix": "Drop the naming clause (the rewrite above already does), or hedge it: 'named, many say, for the copper-green colour of their walls'."
+    }
+   ]
+  },
+  "c8354b7c50": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'on the Pacific shore' rules out the Yucatán, which a 6th grader who has met Mexico's map (and T1's 'low, flat land of the Yucatán Peninsula') puts on the Gulf and Caribbean side; 'desert' also rules out the rain-forested Olympic Peninsula, and 'long' the 120 km Nicoya. The whales and the arch are not needed to answer.",
+     "fix": "Keep every choice on the Pacific and drop 'desert' and 'long': 'Each winter, gray whales swim thousands of kilometres south from the Bering Sea to give birth in quiet lagoons on one peninsula's Pacific shore. At its southern tip, a granite rock arch marks Land's End. Which peninsula is it?' Choices: 'the Baja California Peninsula', 'the Nicoya Peninsula', 'the Olympic Peninsula', 'the Azuero Peninsula' (Panama's Pacific peninsula; source it on the fact sheet). The context can still set the Yucatán on the other side of Mexico."
+    }
+   ]
+  },
+  "7e1bfb30ba": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'sinkholes called cenotes' gives the sinkholes their Spanish (Yucatec Maya) name, the craft rule's 'its Spanish name' tell: a test-wise kid sets aside the two US peninsulas, Florida and the Olympic, and of the two Mexican ones only the Yucatán is flat. Florida, the honest twin (flat limestone, thousands of sinkholes and springs), dies on the name alone.",
+     "fix": "Take the name out of the stem and teach it in the context: 'Thousands of round sinkholes, many of them open pools of fresh groundwater, dot one flat limestone peninsula where almost no rivers flow above ground. For centuries its towns drew their water from these pools. Which peninsula is it?' (the context already gives cenote and ts'onot)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "This question and the Baja one mirror each other: each key is the other's wrong choice, and the Olympic Peninsula is a wrong choice in both, so the pair teaches itself.",
+     "fix": "Swap the Olympic Peninsula here for another low, flat peninsula, such as the Delmarva Peninsula on Chesapeake Bay's eastern shore, crossed by rivers (source it)."
+    }
+   ]
+  },
+  "239dd240ac": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: Nicaragua 'has fewer than 7 million people'; the fact-checker found it now over 7 million.",
+     "fix": "'Nicaragua is the largest country by area but has only about 7 million people.'"
+    }
+   ]
+  },
+  "7fd8d4fa88": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "444a684dcd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "130c27eff0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'salty Lake Enriquillo ... lies about 45 m below sea level': the lake's level has risen since 2003 (the fact-checker found a rise of about 10 m), so the stem's figure may be out of date; a changing measure should not sit in a stem.",
+     "fix": "Drop the number: '... and salty Lake Enriquillo, the largest lake in the Caribbean, lies far below sea level.' (or 'at the lowest point of the Caribbean islands', if the fact sheet sources it)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Context: 'the second-largest island in the Caribbean after Cuba' restates T1 our-neighbours' key (Cuba, the largest), and 'Puerto Rico is a US territory' T1 where-the-united-states-lies' key. Both sit a tier above the keys they touch, which the lead has let stand as mild.",
+     "fix": "Optional trim: drop 'after Cuba'; the context needs only that Haiti and the Dominican Republic share the island."
+    }
+   ]
+  },
+  "8f3517a4bb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Havana ... has tens of thousands of these old cars': the estimate of about 60,000 is for all Cuba, and the fact-checker could not pin the embargo year (a partial embargo from 1960, the full one from 1962).",
+     "fix": "'Cuba still runs tens of thousands of these old cars, many of them as taxis in Havana, kept going since a United States embargo cut off new parts.'"
+    }
+   ]
+  },
+  "a456e2f70d": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Six places, three land, one people, as planned (the people question keys a lake on the strength of its plateau clause). Scope not reached in ten (acceptable): Lake Nicaragua and Ometepe, Costa Rica, Panama City, Puerto Rico, the Bahamas, the Lesser Antilles' arc, and the Sierra Madre Oriental (named only). The gate's two toddler-recall flags (Havana, Kingston) are cleared: each fact (the old cars; the harbour, the Blue Mountains and reggae) is the grade's, and the stem carries its hook. The Baja and Yucatán questions mirror each other (low, flagged). Judged with the-amazon and south-americas-great-falls-and-plains: no fact is keyed twice across the three; Lake Nicaragua is only a wrong choice in the falls unit's Maracaibo question, whose 'sailors once steered by its glow' repeats Izalco's lighthouse hook here (low, flagged there). Other units, for the lead: T2 great-cities-and-built-wonders' scope plans Chichén Itzá 'on the flat, riverless Yucatán ... for the great cenote that gave it water'; once this unit keys the Yucatán by cenotes as the water of a riverless land, that unit should key the name's meaning or the Sacred Cenote, never the riverless land's water again. T2 where-the-worlds-people-live names Mexico City on its plateau; the Lake Texcoco stem's first clause gives the plateau's crowding (low, flagged). T1 finals: our-neighbours (Mexico City's height, the Pyramid of the Sun, Panama, Cuba), where-the-united-states-lies (Puerto Rico) and wonders-people-built (the Yucatán as 'low, flat land' in a stem) hand over no key here; the Hispaniola context restates T1's Cuba and Puerto Rico keys (low). Other banks: history names Lake Texcoco as Tenochtitlan's lake in three stems; the lake-bed question keys the drained bed under today's city, as the lane note allows, and rightly keeps the Aztec story out. Economics keys El Salvador by Bitcoin, history Tikal in Guatemala, cooking Guatemala by cardamom and the Yucatán's dishes: different facts. The gray whales and the Blue Hole are hooks, never keys. No bank keys Copper Canyon, the whale lagoons, El Arco, cenotes as the Yucatán's water, Atitlán, Izalco, Pico Duarte, Lake Enriquillo, Havana's old cars or reggae (checked)."
+}

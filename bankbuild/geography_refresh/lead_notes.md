@@ -375,3 +375,13 @@ stays the place. T4 stays about 72% US ("keep it").
   "a capital built from scratch". regions-of-the-world's context names Gabon
   and Somalia as the ends of Africa south of the Sahara; T3's great-lines
   unit does not key either by that.
+- **South America's falls and plains (T2)** keys the Orinoco (Angel Falls'
+  water), the llanos, Mount Roraima, Lake Maracaibo, Iguazú (Argentina and
+  Brazil), the Pantanal, the pampas, Tierra del Fuego and Cape Horn. Trimmed
+  for it: great-mountains' T1 card no longer names Cape Horn as the Andes'
+  end; south-americas-countries' context loses "the Orinoco flows through
+  Venezuela" once its card is written. The pampas: climates-of-latin-america
+  and making-a-living-from-land-and-sea do not place them round Buenos Aires
+  or in Argentina, and the pampas' wheat is making-a-living's. The Yucatán's
+  cenotes are the Mexico unit's key; great-cities-and-built-wonders does not
+  key them again.

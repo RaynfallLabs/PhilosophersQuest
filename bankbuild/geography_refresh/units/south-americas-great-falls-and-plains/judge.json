@@ -1,0 +1,103 @@
+{
+ "unit": "south-americas-great-falls-and-plains",
+ "questions": {
+  "6d49f27c4c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Cross-unit, for the lead: T2 south-americas-countries-and-cities' final Río de la Plata context ends 'while the Orinoco flows through Venezuela'; with T1's Angel Falls in Venezuela that nearly hands over this key. The stem itself rightly names no country.",
+     "fix": "The lead trims the final context to '... while the Orinoco flows far to the north' (or lets it stand as a mild leak)."
+    }
+   ]
+  },
+  "f18dcebc3b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9c69429fb8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Context: 'Auyán-tepui, the source of Angel Falls, and Roraima's neighbour Kukenán-tepui stand in Venezuela' names Angel Falls' country, T1 natural-wonders' key; a tier above it, so mild (the lead has let such leaks stand).",
+     "fix": "'Auyán-tepui, the source of Angel Falls, and Roraima's neighbour Kukenán-tepui each stand inside one country.'"
+    }
+   ]
+  },
+  "b2828c0499": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'sailors once steered by its glow' repeats the hook of the Mexico unit's Izalco question ('its glow guided sailors ... the Lighthouse of the Pacific'), both T2. (The gate's missing-anchor warning is right to leave as it stands: naming Venezuela would kill all three wrong lakes.)",
+     "fix": "Move the sailors to the context and lift the flag into the stem: '... Satellites count more lightning over this lake than anywhere else on Earth, and the lightning shines on the flag of the state around it. Which lake is it?'"
+    }
+   ]
+  },
+  "5fd9901560": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Pair-choice tell: Brazil stands in three of the four pairs, so a test-wise kid keeps Brazil and is left with Argentina against Paraguay; 'Brazil and Venezuela' is the weakest of the four.",
+     "fix": "Balance the pairs so the counts point away from the key: 'Argentina and Brazil', 'Brazil and Paraguay', 'Argentina and Paraguay', 'Paraguay and Bolivia' (Paraguay, the Triple Frontier's honest lure, now stands in three)."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Poor Niagara!' puts an exclamation mark in the stem; the voice bans them.",
+     "fix": "'Eleanor Roosevelt is said to have sighed, Poor Niagara, when she saw them.' (or the words in single quotes with no mark)."
+    }
+   ]
+  },
+  "e7fee5eb01": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "facefc46f8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The hook 'Today they grow more than half of Argentina's wheat, maize and soybeans' is the pampas' wheat that this unit's own not_here gives to T2 making-a-living-from-land-and-sea ('Gauchos and the pampas' cattle and wheat'); that unit's question would be handed over here.",
+     "fix": "Replace the crop sentence with another place hook, sourced first: the pampero, the cold wind that sweeps across the plains from the south-west, or the ombú, the lone giant plant that stands out on the treeless plains."
+    }
+   ]
+  },
+  "22882a22d0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Marajó, the honest size lure, sits at the Amazon's mouth in T1 great-rivers' stem, so 'at the continent's southern end' sets it aside for a kid who met T1; Isla de los Estados and Chiloé stay live because few know them.",
+     "fix": "None needed; noted for the tier audit."
+    }
+   ]
+  },
+  "2235a7aea1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'where the Atlantic meets the Pacific' and the Panama Canal clause rule out the Cape of Good Hope, which a 6th grader knows from the Age of Exploration as Africa's cape between the Atlantic and the Indian Ocean, and Cape Agulhas with it; only Cape Horn and the little-known Cape Froward stay live.",
+     "fix": "Use four capes of South America's tip and move 'on a small island' to the context (it would rule out the mainland capes): '... It stands where the Atlantic meets the Pacific, and until the Panama Canal opened in 1914, clipper ships laden with wool and grain sailed around it. Which headland is it?' Choices: 'Cape Horn', 'Cape Froward', 'Cape Virgenes', 'Cape San Diego' (source each). The Cape of Good Hope and its both-feet rule stay in the context."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Cross-unit, for the lead: T1 great-mountains' card ends the Andes 'at Cape Horn, the cold, wet and windy tip far to the south', and our-neighbours' Panama context speaks of 'the long voyage around the southern tip of South America'; together they nearly give this key at T1.",
+     "fix": "Let stand (a lower tier's card line), or trim the card to 'end at the cold, wet and windy tip far to the south'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Seven land, two places, as planned. Scope reached well: the Paraná and the Paraguay's joining stays in contexts; the Gran Chaco and Patagonia are wrong choices only (Patagonia is the-andes' key); Angel Falls' Pemón name, Auyán-tepui, the Devil's Throat and Ushuaia are hooks. Judged with the Mexico and Amazon units: no fact is keyed twice across the three. The Amazon unit's várzea context ('the pampas the grassland of Argentina') hands over the pampas key here (medium, flagged there); this unit's own llanos and Pantanal contexts place the pampas and the llanos too, inside the unit, which its card will teach anyway. The Maracaibo question's sailors' glow repeats the Mexico unit's Izalco hook (low). Final units: T1 great-lakes uses Maracaibo only as a wrong choice, so keying it here stands (lead_notes); T1 natural-wonders keys Venezuela by Angel Falls, and no stem here names the falls' country (the Roraima context does, low); T1 hot-places names Ushuaia only as an Argentine port, so the Tierra del Fuego key stands; T2 south-americas-countries-and-cities' context 'the Orinoco flows through Venezuela' nearly gives the Orinoco key (low, the lead's trim); T1 great-mountains' card and our-neighbours' Panama context nearly give Cape Horn (low). Future units, for the lead: T2 climates-of-latin-america plans 'the temperate pampas round Buenos Aires' as a hook and T2 making-a-living-from-land-and-sea 'the gauchos ... on Argentina's grassy pampas': either stem would hand over the pampas key here, so they should name the pampas without Buenos Aires or Argentina; making-a-living keeps the pampas' wheat (this unit's pampas stem must drop it, flagged). Other banks: history sets Magellan's strait 'at the tip of South America' in its stems and keys Patagonia's name; this unit names the strait only as the water between the mainland and the island and keys the island. Animal's hoatzin of the Orinoco and Patagonia's fossils, and economics' Venezuela, are untouched. No bank keys Iguazú, Roraima, the Catatumbo lightning, the Pantanal, the llanos, Tierra del Fuego or Cape Horn (checked)."
+}
