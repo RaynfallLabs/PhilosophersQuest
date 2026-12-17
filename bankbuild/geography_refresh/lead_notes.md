@@ -542,3 +542,6 @@ stays the place. T4 stays about 72% US ("keep it").
   (2026-12-17) so they no longer place Mount Kenya by the equator or say the
   Niger arcs through West Africa. Grokipedia's Niger River and Inner Niger
   Delta pages also carried instructions to the reader (not followed).
+- **K2's survey name** is T4's key (the surveying unit): T3 south-asia's and
+  the-roof-of-the-world's contexts and cards may say "K2 in the Karakoram"
+  but never explain the name.

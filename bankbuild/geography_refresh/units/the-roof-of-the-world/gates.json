@@ -1,0 +1,80 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "5a185d4a3a": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "c81b54e6d8": {
+   "fail": [
+    "length_parity: Length-leak risk: correct answer (2 chars) is dramatically shorter than shortest distractor (10)",
+    "choice lengths [2, 10, 12, 12] are too uneven (longest over 3.5x the shortest)"
+   ],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 6.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "09434ccc57": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "f29a70abca": {
+   "fail": [
+    "length_parity: Length-leak risk: correct answer (13 chars) is dramatically longer than longest distractor (7)"
+   ],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.17 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "7223ebbd7d": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.78 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "0454408776": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.86 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "39f6b4b860": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.53 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "5067d14419": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "9264f3d8b0": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 3
+}
