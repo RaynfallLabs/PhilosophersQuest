@@ -719,3 +719,4 @@ stays the place. T4 stays about 72% US ("keep it").
   as Canada's inland sea, a different fact, let stand), South Pass, the
   Columbia River Gorge, Pikes Peak.
 - Trims after the b924 recheck: the Trans-Siberian context no longer puts the Amur on the Russia-China border (T4 borders' plan); the Yoopers context no longer puts Down-Easters on Maine's coast (T4 coasts' plan).
+- **Mount Katahdin** is the US form (BGN, 1893); the mountains unit's contexts write it in full. Pikes Peak's height as 'about 14,100 feet' (the new national datum may move it).
