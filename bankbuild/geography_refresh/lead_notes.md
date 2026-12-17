@@ -579,3 +579,8 @@ stays the place. T4 stays about 72% US ("keep it").
   Chad, Djibouti (the Great Green Wall's eastern end), Somalia's dry land,
   the Congo Basin (second-largest rainforest). Grokipedia's Serengeti page
   also carried instructions to the reader (six pages so far; not followed).
+- **T3 the-cold-ends-of-the-earth keys:** Vostok, Commonwealth Bay, the
+  Greenland ice sheet (its summit station), the South Pole colder than the
+  North (why), Svalbard's seed vault, McMurdo, La Rinconada, Erebus, grid
+  north along the prime meridian (the maps question; T2 keeps "every way is
+  north" and T5 time-zones keeps the Pole's New Zealand time).
