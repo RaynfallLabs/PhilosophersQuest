@@ -673,3 +673,4 @@ stays the place. T4 stays about 72% US ("keep it").
 - **Ahmadabad (Ahmedabad)** as a wrong choice: the BGN standard first; the
   State Department's spelling was not reached (listed for Brandon). Bahrain's
   stem no longer says the path links the oyster beds.
+- Grokipedia pages with reader-addressed text (not followed), cont.: Megalopolis (Greece), Little Free Library.

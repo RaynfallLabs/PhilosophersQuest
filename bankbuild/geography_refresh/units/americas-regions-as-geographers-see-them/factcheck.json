@@ -300,7 +300,148 @@
      "note": "Origin disputed: ok (OED 'remains obscure'; Grokipedia 'no consensus'). But the sources say the notes were ISSUED by a New Orleans bank (the Citizens' Bank of Louisiana); neither says where they were printed. Fix: 'ten-dollar notes issued by a New Orleans bank with the word dix, French for ten'. No origin story is keyed, and no praise or blame is given: framing rule met."
     }
    ]
+  },
+  "4c5ba8e31a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Many people in Oregon, Washington and British Columbia feel their land is one place whatever the border says",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cascadia_(independence_movement)",
+     "note": "The movement centres on Oregon, Washington and British Columbia; a 2020 poll found 66% of British Columbians aged 18-34 identified with Cascadia. No US poll exists, so 'many people' (not a share) is the right wording."
+    },
+    {
+     "claim": "Flag of blue, white and green bearing a lone Douglas fir",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cascadia_(independence_movement)",
+     "note": "The Doug flag, designed by Alexander Baretich in 1994: green forests, blue waters, white snow-capped mountains, a Douglas fir."
+    },
+    {
+     "claim": "Key: Cascadia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cascadia_(bioregion)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Jefferson, a state proposed since 1941 for southern Oregon and northern California",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jefferson_(proposed_Pacific_state)",
+     "note": "The 1941 movement proposed the state 'later named Jefferson'; 1850s plans (Shasta, Klamath) used other names, so 'proposed since 1941' is fair for the name. Its flag is a gold pan with a double X, not a fir."
+    },
+    {
+     "claim": "Wrong: Deseret, the state Latter-day Saint settlers proposed round Utah in 1849",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/State_of_Deseret",
+     "note": "Proposed by Church leaders under Brigham Young; constitution adopted March 1849; nearly all of Utah and Nevada and more."
+    },
+    {
+     "claim": "Wrong: Acadia, the old French land of Maine and Canada's Maritime Provinces",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Acadia",
+     "note": "A colony of New France: parts of the Maritimes, the Gaspé and Maine to the Kennebec."
+    },
+    {
+     "claim": "Context: Cascadia drawn round the lands drained by the Columbia and Fraser; flag designed 1994; blue waters, white snowy mountains, green forests",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cascadia_(bioregion)",
+     "note": "The bioregion: watersheds of the Columbia, Fraser, Snake (a Columbia tributary) and Klamath; naming two is a fair simplification."
+    }
+   ]
+  },
+  "e315c9fa5f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Upper Peninsula holds about 29 percent of Michigan's land and about 3 percent of its people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Upper_Peninsula_of_Michigan",
+     "note": "Wikipedia: 29% of land area, 3% of population; 301,608 people in 2020 (Grokipedia: 'less than 3%'). Against Michigan's 2020 count of just over 10 million (census.gov state story: 'Michigan's Population Topped 10 Million in 2020') that is about 3%. census.gov county figures could not be fetched (QuickFacts 403)."
+    },
+    {
+     "claim": "Forests and old copper and iron mines along Lake Superior",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Upper_Peninsula_of_Michigan",
+     "note": "Copper and iron found in the 1840s; 90% of US copper by the 1860s; last copper mine closed 1995; Lake Superior on the north."
+    },
+    {
+     "claim": "Some have called for a state of their own named Superior",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Upper_Peninsula_of_Michigan",
+     "note": "An 1858 convention proposed 'Ontonagon or Superior'; 1970s campaigns for a 'State of Superior'."
+    },
+    {
+     "claim": "Key: Yoopers, from U.P.; Lower Peninsula people playfully called trolls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Upper_Peninsula_of_Michigan",
+     "note": "'U.P.' plus '-er'; trolls live 'under the bridge' (the Mackinac). Wikipedia's demonym list: 'Yooper/Troll'."
+    },
+    {
+     "claim": "Wrong: Hoosiers (Indiana), Buckeyes (Ohio), Badgers (Wisconsin)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_demonyms_for_U.S._states_and_territories",
+     "note": ""
+    },
+    {
+     "claim": "Context: Wisconsin is the Upper Peninsula's neighbour to the south-west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Upper_Peninsula_of_Michigan",
+     "note": "Wisconsin borders it to the south-west and west."
+    }
+   ]
+  },
+  "bb97202d27": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hudson, Wisconsin, site of the first Little Free Library",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Little_Free_Library",
+     "note": "'In 2009, Todd H. Bol constructed the inaugural Little Free Library in Hudson, Wisconsin.' Wikipedia's Hudson page agrees. Grokipedia's Little Free Library page carried text addressed to the reader (not followed)."
+    },
+    {
+     "claim": "Hudson stands on the St. Croix River, the border with Minnesota",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Croix_County,_Wisconsin",
+     "note": "St. Croix County is named for the river on its western border, with Washington County, Minnesota, across it; Hudson is its seat."
+    },
+    {
+     "claim": "The federal government counts Hudson's county in a metropolitan area tied by commuting (a functional region)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Metropolitan_statistical_area",
+     "note": "OMB delineates MSAs (census.gov metro-micro page confirms OMB); an outlying county joins when 25% of its workers work in the central county or counties; latest delineation July 2023."
+    },
+    {
+     "claim": "Key: the Twin Cities (Minneapolis-St. Paul-Bloomington, MN-WI MSA, with St. Croix and Pierce counties in Wisconsin)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Croix_County,_Wisconsin",
+     "note": "'St. Croix County is part of the Minneapolis-St. Paul-Bloomington, MN-WI Metropolitan Statistical Area' (15 counties, 13 in Minnesota, 2 in Wisconsin)."
+    },
+    {
+     "claim": "Wrong: the Twin Ports (Duluth and Superior on Lake Superior)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Twin_Ports",
+     "note": "Also a Minnesota-Wisconsin metro, but far to the north; St. Croix County is not in it."
+    },
+    {
+     "claim": "Wrong: the Quad Cities (Iowa and Illinois, on the Mississippi)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quad_Cities",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Fox Cities (along the Fox River round Appleton, Wisconsin)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fox_Cities",
+     "note": ""
+    },
+    {
+     "claim": "Context: Minneapolis and St. Paul face each other across the Mississippi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Minneapolis%E2%80%93Saint_Paul",
+     "note": "Minneapolis mostly west of the river, St. Paul mostly east; Grokipedia: they 'straddle the Mississippi River'."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "7 ok, 0 error, 2 uncertain. Census figures reached on census.gov: the 2020 apportionment, Cleveland 1950 (914,808) and Gary 1960 (178,320) from the Bureau's largest-places tables, the four regions and nine divisions. QuickFacts and the data API refused fetches, so Cleveland 2020 (372,624), Gary 2020 (69,093) and the Upper Peninsula's 2020 count rest on Grokipedia and Wikipedia. arc.gov (read 2026-12-17): 423 counties in 13 states, southern New York to northern Mississippi, Mississippi 24 counties; the count last moved 420 to 423 in 2021 and can move again by law, so 'more than 400 counties' would never go stale (the key survives either way). WebSearch's shared allowance ran out at the first search; every check was made with WebFetch on direct pages. Grokipedia's Megalopolis, Greece and Little Free Library pages carried text addressed to the reader; it was not followed. Lead's framing checks: no party in the House-seat question (the Sun Belt context's 'political writer' Kevin Phillips could be 'the writer' to keep politics out altogether; the book's title is not given). Dixie is a place name with no praise, blame or keyed origin. The Rust Belt context gives no reason the factories closed. No Gulf of America or Lake America place appears; no latitude or longitude number appears. One framing point for the judge, not a fact error: the Cascadia and Yooper stems say people feel their region, but the Dixie stem calls it a nickname without saying it is a region people feel (the framing note asks the stem to say so)."
 }

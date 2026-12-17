@@ -1,39 +1,313 @@
-{"unit": "maps-that-show-change",
+{
+ "unit": "maps-that-show-change",
  "questions": {
-  "a399023787": {"verdict": "error",
+  "a399023787": {
+   "verdict": "error",
    "checks": [
-    {"claim": "Nigeria has more than 500 languages", "result": "ok", "source": "https://grokipedia.com/page/Languages_of_Nigeria", "note": "Grokipedia gives 520 living indigenous languages (other counts on the page run 510-563); 'more than 500' holds under every count."},
-    {"claim": "KEY: the Yoruba-speaking region is the language region of Nigeria with a large mix of Muslims and Christians", "result": "ok", "source": "https://grokipedia.com/page/Religion_in_Nigeria", "note": "Of the four choices, only the Yoruba region holds both faiths in large numbers; the key holds."},
-    {"claim": "Stem and context: the faith map shows Muslims and Christians 'in roughly equal numbers' in the Yoruba region ('often divided roughly evenly')", "result": "error", "source": "https://academic.oup.com/afraf/article/115/460/541/2223373", "note": "Roughly equal numbers is the 1963 census figure (46.3% Muslim, 45.5% Christian among Yoruba). The one large modern survey of south-west Nigeria (KEO survey 2012-13; Nolte, Jones, Taiyari and Occhiali, African Affairs 115, 2016) found about 64-68% Christian and 32-36% Muslim, with near parity only in northern Yorubaland (about 51% Muslim, 49% Christian). Grokipedia's 'often divided roughly evenly' is the older view. Fix (stem): 'the faith map shows large numbers of both Muslims and Christians' (or 'many Muslims and many Christians'). Fix (context): 'Yoruba speakers include many Muslims and many Christians, so the two maps laid together show a mixed region there.' Both fixes stay even and warm to neither faith."},
-    {"claim": "A single family often holds members of both faiths, who share each other's festivals", "result": "ok", "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria", "note": "Wikipedia: among the Yoruba it is 'common to find (within one family) Christians and Muslims living happily together and celebrating each other's religious festivals.' Nolte et al. (2016) add that marriages between Muslim men and Christian women are frequent. 'Often' matches 'common'."},
-    {"claim": "Wrong choice: the Hausa-speaking region (mostly Muslim)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria", "note": "The Hausa are 'almost entirely Muslim' (Wikipedia); Grokipedia says Hausa-Fulani about 95% Muslim. Clearly wrong."},
-    {"claim": "Wrong choice: the Igbo-speaking region (mostly Christian)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria", "note": "The Igbo are 'almost entirely Christians' (Wikipedia); Grokipedia: 'predominantly Christian'. Clearly wrong."},
-    {"claim": "Wrong choice: the Kanuri-speaking region (mostly Muslim)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kanuri_people", "note": "The Kanuri are 'predominantly Sunni Muslim' and live in Nigeria's north-east (Borno, Yobe). Clearly wrong."},
-    {"claim": "Context: Nigeria's census has not asked about faith since 1963, so such maps rest on surveys", "result": "ok", "source": "https://grokipedia.com/page/Religion_in_Nigeria", "note": "Grokipedia: no national census including religion since 1963; Wikipedia: the 1963 census was 'the last that asked about religion'."},
-    {"claim": "Even treatment: no line warms to either faith or passes a verdict", "result": "ok", "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria", "note": "The stem and context only describe where each faith is found and that families share festivals; no verdict. Keep it so in the fix."}
-   ]},
-  "d396a8b71d": {"verdict": "ok",
+    {
+     "claim": "Nigeria has more than 500 languages",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Languages_of_Nigeria",
+     "note": "Grokipedia gives 520 living indigenous languages (other counts on the page run 510-563); 'more than 500' holds under every count."
+    },
+    {
+     "claim": "KEY: the Yoruba-speaking region is the language region of Nigeria with a large mix of Muslims and Christians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Religion_in_Nigeria",
+     "note": "Of the four choices, only the Yoruba region holds both faiths in large numbers; the key holds."
+    },
+    {
+     "claim": "Stem and context: the faith map shows Muslims and Christians 'in roughly equal numbers' in the Yoruba region ('often divided roughly evenly')",
+     "result": "error",
+     "source": "https://academic.oup.com/afraf/article/115/460/541/2223373",
+     "note": "Roughly equal numbers is the 1963 census figure (46.3% Muslim, 45.5% Christian among Yoruba). The one large modern survey of south-west Nigeria (KEO survey 2012-13; Nolte, Jones, Taiyari and Occhiali, African Affairs 115, 2016) found about 64-68% Christian and 32-36% Muslim, with near parity only in northern Yorubaland (about 51% Muslim, 49% Christian). Grokipedia's 'often divided roughly evenly' is the older view. Fix (stem): 'the faith map shows large numbers of both Muslims and Christians' (or 'many Muslims and many Christians'). Fix (context): 'Yoruba speakers include many Muslims and many Christians, so the two maps laid together show a mixed region there.' Both fixes stay even and warm to neither faith."
+    },
+    {
+     "claim": "A single family often holds members of both faiths, who share each other's festivals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria",
+     "note": "Wikipedia: among the Yoruba it is 'common to find (within one family) Christians and Muslims living happily together and celebrating each other's religious festivals.' Nolte et al. (2016) add that marriages between Muslim men and Christian women are frequent. 'Often' matches 'common'."
+    },
+    {
+     "claim": "Wrong choice: the Hausa-speaking region (mostly Muslim)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria",
+     "note": "The Hausa are 'almost entirely Muslim' (Wikipedia); Grokipedia says Hausa-Fulani about 95% Muslim. Clearly wrong."
+    },
+    {
+     "claim": "Wrong choice: the Igbo-speaking region (mostly Christian)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria",
+     "note": "The Igbo are 'almost entirely Christians' (Wikipedia); Grokipedia: 'predominantly Christian'. Clearly wrong."
+    },
+    {
+     "claim": "Wrong choice: the Kanuri-speaking region (mostly Muslim)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kanuri_people",
+     "note": "The Kanuri are 'predominantly Sunni Muslim' and live in Nigeria's north-east (Borno, Yobe). Clearly wrong."
+    },
+    {
+     "claim": "Context: Nigeria's census has not asked about faith since 1963, so such maps rest on surveys",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Religion_in_Nigeria",
+     "note": "Grokipedia: no national census including religion since 1963; Wikipedia: the 1963 census was 'the last that asked about religion'."
+    },
+    {
+     "claim": "Even treatment: no line warms to either faith or passes a verdict",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_Nigeria",
+     "note": "The stem and context only describe where each faith is found and that families share festivals; no verdict. Keep it so in the fix."
+    }
+   ]
+  },
+  "d396a8b71d": {
+   "verdict": "ok",
    "checks": [
-    {"claim": "NASA's Earth at night map built from satellite pictures shows the boreal (northern) forests of Russia and Canada nearly dark", "result": "ok", "source": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg", "note": "NASA's caption for 'Earth's City Lights' (DMSP data, 1 Oct 1994 to 31 Mar 1995) lists 'the boreal forests of Canada and Russia' among the dark regions."},
-    {"claim": "KEY: the thread of lights across Russia's Asian lands traces the Trans-Siberian Railway; NASA's caption calls the railway a thin line across Asia", "result": "ok", "source": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg", "note": "Caption: 'In Russia, the Trans-Siberian railroad is a thin line stretching from Moscow through the center of Asia to Vladivostok.' The context's paraphrase (not in quotation marks) is fair."},
-    {"claim": "The line runs east from the Ural Mountains toward the Pacific, through Omsk, Novosibirsk, Krasnoyarsk and Irkutsk", "result": "ok", "source": "https://grokipedia.com/page/Trans-Siberian_Railway", "note": "Grokipedia: stops at Omsk (2,456 km), Novosibirsk (3,306 km), Krasnoyarsk on the Yenisei (4,018 km), Irkutsk (5,189 km); crosses the Urals near Yekaterinburg; ends at Vladivostok on the Pacific coast."},
-    {"claim": "Wrong choice: the coast of the Arctic Ocean", "result": "ok", "source": "https://grokipedia.com/page/Trans-Siberian_Railway", "note": "Omsk, Novosibirsk and Irkutsk lie far inland in southern Siberia; the Arctic coast is thinly peopled and links none of them."},
-    {"claim": "Wrong choice: the line of the Arctic Circle", "result": "ok", "source": "https://grokipedia.com/page/Arctic_Circle", "note": "The Arctic Circle crosses thinly peopled northern Russia, far north of the three cities. No degree number is given anywhere in the question (ruling 4 kept)."},
-    {"claim": "Wrong choice: the course of the Lena River; context: the Lena flows north to the Arctic Ocean", "result": "ok", "source": "https://en.wikipedia.org/wiki/Lena_(river)", "note": "The Lena rises in the Baikal Mountains near Lake Baikal, flows north-east then north past Yakutsk into the Laptev Sea of the Arctic Ocean; it passes none of Omsk, Novosibirsk or Irkutsk."}
-   ]},
-  "c8c59536c3": {"verdict": "ok",
+    {
+     "claim": "NASA's Earth at night map built from satellite pictures shows the boreal (northern) forests of Russia and Canada nearly dark",
+     "result": "ok",
+     "source": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+     "note": "NASA's caption for 'Earth's City Lights' (DMSP data, 1 Oct 1994 to 31 Mar 1995) lists 'the boreal forests of Canada and Russia' among the dark regions."
+    },
+    {
+     "claim": "KEY: the thread of lights across Russia's Asian lands traces the Trans-Siberian Railway; NASA's caption calls the railway a thin line across Asia",
+     "result": "ok",
+     "source": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg",
+     "note": "Caption: 'In Russia, the Trans-Siberian railroad is a thin line stretching from Moscow through the center of Asia to Vladivostok.' The context's paraphrase (not in quotation marks) is fair."
+    },
+    {
+     "claim": "The line runs east from the Ural Mountains toward the Pacific, through Omsk, Novosibirsk, Krasnoyarsk and Irkutsk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trans-Siberian_Railway",
+     "note": "Grokipedia: stops at Omsk (2,456 km), Novosibirsk (3,306 km), Krasnoyarsk on the Yenisei (4,018 km), Irkutsk (5,189 km); crosses the Urals near Yekaterinburg; ends at Vladivostok on the Pacific coast."
+    },
+    {
+     "claim": "Wrong choice: the coast of the Arctic Ocean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trans-Siberian_Railway",
+     "note": "Omsk, Novosibirsk and Irkutsk lie far inland in southern Siberia; the Arctic coast is thinly peopled and links none of them."
+    },
+    {
+     "claim": "Wrong choice: the line of the Arctic Circle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arctic_Circle",
+     "note": "The Arctic Circle crosses thinly peopled northern Russia, far north of the three cities. No degree number is given anywhere in the question (ruling 4 kept)."
+    },
+    {
+     "claim": "Wrong choice: the course of the Lena River; context: the Lena flows north to the Arctic Ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lena_(river)",
+     "note": "The Lena rises in the Baikal Mountains near Lake Baikal, flows north-east then north past Yakutsk into the Laptev Sea of the Arctic Ocean; it passes none of Omsk, Novosibirsk or Irkutsk."
+    }
+   ]
+  },
+  "c8c59536c3": {
+   "verdict": "ok",
    "checks": [
-    {"claim": "Wadi as Sirhan is a long desert valley (basin) of northern Saudi Arabia near the border with Jordan", "result": "ok", "source": "https://grokipedia.com/page/Wadi_Sirhan", "note": "Grokipedia: 'primarily within northern Saudi Arabia and extending into northeastern Jordan', Al Jouf region; MDPI Water 15(2):282 says the basin lies in north-west Saudi Arabia and includes the western border with Jordan. (Lengths differ by source, 140 km to over 300 km; the question gives none.)"},
-    {"claim": "Satellite images show almost no farms in 1986 and thousands of green circles by 2012", "result": "ok", "source": "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-wadi-as-sirhan-basin-saudi-arabia-77300/", "note": "NASA Earth Observatory: 'As recently as 1986, there was little to no agricultural activity in the Wadi As-Sirhan Basin'; MDPI Water 15(2):282: 'The 1986 Landsat image ... reveals almost no evidence of agriculture'. Grokipedia: 'thousands of circular irrigated fields visible by 2012'."},
-    {"claim": "Each circle is a field watered by a long sprinkler arm turning round a pivot at its centre", "result": "ok", "source": "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-wadi-as-sirhan-basin-saudi-arabia-77300/", "note": "NASA: 'center-pivot agriculture', water rotated round a central point; fields about 1 km across."},
-    {"claim": "KEY: most of the water is groundwater stored in rainier times long ago (fossil water)", "result": "ok", "source": "https://grokipedia.com/page/Wadi_Sirhan", "note": "Grokipedia: 'predominantly fossil water accumulated during past pluvial periods with negligible modern recharge' (Tawil-Quaternary aquifer). HESS 26:5757 (2022): the Saq-Ram system was 'mainly recharged under past wet climatic conditions'. MDPI Water 15(2):282: the region's groundwater has 'limited renewability'. NASA: 'water pumped from underground aquifers'."},
-    {"claim": "Wrong choice: groundwater refilled by each winter's rains", "result": "ok", "source": "https://www.mdpi.com/2073-4441/15/2/282", "note": "Recharge is minimal (about 2.3 mm a year) against heavy pumping; it is not the main source. MDPI notes some modern recharge of shallow deposits, but not as the source of most of the water."},
-    {"claim": "Wrong choice: desalinated seawater from the Red Sea; context: its desalination plants make drinking water", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geography_of_Saudi_Arabia", "note": "Deep aquifers gave more than 80% of farm water in the early 1990s; desalination's main use is drinking water. Wadi as Sirhan lies far inland in the north. (Wikipedia's Agriculture page notes some cheap desalinated water went to farms, so 'make drinking water' is the main use, not the only one; the context's wording is fine.)"},
-    {"claim": "Wrong choice: river water piped from the Euphrates; context: Saudi Arabia has no permanent rivers", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geography_of_Saudi_Arabia", "note": "'In the absence of permanent rivers or bodies of water'; no Euphrates pipeline feeds the basin."},
-    {"claim": "Context: refilled today by only about 2.4 mm a year", "result": "ok", "source": "https://www.mdpi.com/2073-4441/15/2/282", "note": "MDPI Water 15(2):282 gives +2.31 +/- 0.24 mm/yr for the wadi (GRACE); HESS 26:5757 gives 2.4 +/- 1.4 mm/yr for the wider Saq-Ram system. 'About 2.4 mm' sits inside both ranges; 'about 2.3 mm' or 'only about 2 mm' would match the wadi's own figure more exactly (optional)."},
-    {"claim": "Context: water tables fell by up to 50 m between 2002 and 2015", "result": "ok", "source": "https://www.mdpi.com/2073-4441/15/2/282", "note": "MDPI: 'The water level in the Wadi As-Sirhan basin fell by 50 m during the period of 2002-2015'."},
-    {"claim": "Context: Saudi Arabia ended wheat growing in 2016 to save water", "result": "ok", "source": "https://en.wikipedia.org/wiki/Agriculture_in_Saudi_Arabia", "note": "Wikipedia: 'in the interest of preserving precious water resources, domestic production of wheat ended' as of 2016; Grokipedia: subsidies ended 2008, production phased out by 2016. Told without blame."},
-    {"claim": "Name: Wadi as Sirhan (BGN standard Wadi as Sirhan, diacritics dropped)", "result": "ok", "source": "https://grokipedia.com/page/Wadi_Sirhan", "note": "Writer read the BGN standard form on the GNS mirror; NASA writes 'Wadi As-Sirhan'. The plain form is the standard name without diacritics; no conventional English form is known."}
-   ]}
+    {
+     "claim": "Wadi as Sirhan is a long desert valley (basin) of northern Saudi Arabia near the border with Jordan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wadi_Sirhan",
+     "note": "Grokipedia: 'primarily within northern Saudi Arabia and extending into northeastern Jordan', Al Jouf region; MDPI Water 15(2):282 says the basin lies in north-west Saudi Arabia and includes the western border with Jordan. (Lengths differ by source, 140 km to over 300 km; the question gives none.)"
+    },
+    {
+     "claim": "Satellite images show almost no farms in 1986 and thousands of green circles by 2012",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-wadi-as-sirhan-basin-saudi-arabia-77300/",
+     "note": "NASA Earth Observatory: 'As recently as 1986, there was little to no agricultural activity in the Wadi As-Sirhan Basin'; MDPI Water 15(2):282: 'The 1986 Landsat image ... reveals almost no evidence of agriculture'. Grokipedia: 'thousands of circular irrigated fields visible by 2012'."
+    },
+    {
+     "claim": "Each circle is a field watered by a long sprinkler arm turning round a pivot at its centre",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-wadi-as-sirhan-basin-saudi-arabia-77300/",
+     "note": "NASA: 'center-pivot agriculture', water rotated round a central point; fields about 1 km across."
+    },
+    {
+     "claim": "KEY: most of the water is groundwater stored in rainier times long ago (fossil water)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wadi_Sirhan",
+     "note": "Grokipedia: 'predominantly fossil water accumulated during past pluvial periods with negligible modern recharge' (Tawil-Quaternary aquifer). HESS 26:5757 (2022): the Saq-Ram system was 'mainly recharged under past wet climatic conditions'. MDPI Water 15(2):282: the region's groundwater has 'limited renewability'. NASA: 'water pumped from underground aquifers'."
+    },
+    {
+     "claim": "Wrong choice: groundwater refilled by each winter's rains",
+     "result": "ok",
+     "source": "https://www.mdpi.com/2073-4441/15/2/282",
+     "note": "Recharge is minimal (about 2.3 mm a year) against heavy pumping; it is not the main source. MDPI notes some modern recharge of shallow deposits, but not as the source of most of the water."
+    },
+    {
+     "claim": "Wrong choice: desalinated seawater from the Red Sea; context: its desalination plants make drinking water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Saudi_Arabia",
+     "note": "Deep aquifers gave more than 80% of farm water in the early 1990s; desalination's main use is drinking water. Wadi as Sirhan lies far inland in the north. (Wikipedia's Agriculture page notes some cheap desalinated water went to farms, so 'make drinking water' is the main use, not the only one; the context's wording is fine.)"
+    },
+    {
+     "claim": "Wrong choice: river water piped from the Euphrates; context: Saudi Arabia has no permanent rivers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Saudi_Arabia",
+     "note": "'In the absence of permanent rivers or bodies of water'; no Euphrates pipeline feeds the basin."
+    },
+    {
+     "claim": "Context: refilled today by only about 2.4 mm a year",
+     "result": "ok",
+     "source": "https://www.mdpi.com/2073-4441/15/2/282",
+     "note": "MDPI Water 15(2):282 gives +2.31 +/- 0.24 mm/yr for the wadi (GRACE); HESS 26:5757 gives 2.4 +/- 1.4 mm/yr for the wider Saq-Ram system. 'About 2.4 mm' sits inside both ranges; 'about 2.3 mm' or 'only about 2 mm' would match the wadi's own figure more exactly (optional)."
+    },
+    {
+     "claim": "Context: water tables fell by up to 50 m between 2002 and 2015",
+     "result": "ok",
+     "source": "https://www.mdpi.com/2073-4441/15/2/282",
+     "note": "MDPI: 'The water level in the Wadi As-Sirhan basin fell by 50 m during the period of 2002-2015'."
+    },
+    {
+     "claim": "Context: Saudi Arabia ended wheat growing in 2016 to save water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agriculture_in_Saudi_Arabia",
+     "note": "Wikipedia: 'in the interest of preserving precious water resources, domestic production of wheat ended' as of 2016; Grokipedia: subsidies ended 2008, production phased out by 2016. Told without blame."
+    },
+    {
+     "claim": "Name: Wadi as Sirhan (BGN standard Wadi as Sirhan, diacritics dropped)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wadi_Sirhan",
+     "note": "Writer read the BGN standard form on the GNS mirror; NASA writes 'Wadi As-Sirhan'. The plain form is the standard name without diacritics; no conventional English form is known."
+    }
+   ]
+  },
+  "b72fd1e813": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Lake Nasser lies on the Nile in southern Egypt and rose after great floods in 1998",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toshka_Lakes",
+     "note": "Wikipedia: after Ethiopian floods in 1998 the reservoir 'reached its highest level of 183 meters above sea level in September'. (Lake Nasser's far south end lies in Sudan as Lake Nubia; 'in southern Egypt' is fine for the Egyptian lake.)"
+    },
+    {
+     "claim": "Its water spilled out through a channel into hollows of the Sahara to the west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Nasser",
+     "note": "Wikipedia (Lake Nasser): 'the overflow empties westward into the Toshka Lakes'; the Toshka spillway and channel (1978) start at Khor Toshka."
+    },
+    {
+     "claim": "Over the next three years satellite images showed a chain of new lakes appear one by one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toshka_Lakes",
+     "note": "First lake November 1998; three more westward by late 1999; westernmost between September 2000 and March 2001 (Wikipedia). Grokipedia: overflows 1998 to 2001. About three years holds."
+    },
+    {
+     "claim": "KEY: the Toshka Lakes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Toshka_Lakes",
+     "note": "Grokipedia and Wikipedia both: lakes in the Toshka Depression filled by Lake Nasser's overflow from 1998. Their present size is not keyed (lead note kept)."
+    },
+    {
+     "claim": "Context: the Toshka Lakes lie about 50 km SOUTH-WEST of Lake Nasser",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Toshka_Lakes",
+     "note": "Worked from coordinates: Wikipedia puts the lakes at about 23.1 N, 30.9 E and Lake Nasser's centre at about 22.5 N, 31.9 E; the lake runs north to Aswan (about 24 N). The lakes lie WEST of Lake Nasser (level with its middle reach, and north-west of the Khor Toshka inlet), not south-west. Wikipedia's caption: Lake Nasser 'lies east of the lakes'; Grokipedia's own body says about 56 km west of Lake Nasser's western edge (its lead's 'southwest' contradicts its own coordinates). Fix: 'in the Toshka Depression, in the desert west of Lake Nasser' (drop the distance, or say 'about 50 km west')."
+    },
+    {
+     "claim": "Context: the first lake formed in November 1998 and the westernmost in 2000-01; Landsat and astronauts watched",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toshka_Lakes",
+     "note": "Wikipedia: astronauts noticed the first, easternmost lake growing in November 1998; the westernmost started forming between September 2000 and March 2001; astronaut photography, Landsat mosaic and MODIS images cited. (Grokipedia's 'between August 1999 and 2000' for the westernmost basin differs; Wikipedia's dated NASA sequence is the stronger source.)"
+    },
+    {
+     "claim": "Wrong choice: the Bitter Lakes; context: they filled with seawater when the Suez Canal was dug",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Bitter_Lake",
+     "note": "A dry salt basin before the canal; Red Sea water entered from 1862 and it was full by the canal's opening in 1869."
+    },
+    {
+     "claim": "Wrong choice: the Wadi ar Rayyan lakes; context: filled with farm drainage water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wadi_El_Rayan",
+     "note": "'man-made lakes from agricultural drainage', two lakes, about 80 km west of the Nile in Faiyum. Not filled by Lake Nasser's 1998 overflow."
+    },
+    {
+     "claim": "Wrong choice: the Nile Delta's lakes; context: old coastal lagoons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nile_Delta",
+     "note": "Manzala, Burullus, Idku and Mariout are coastal lakes or lagoons on the Delta's Mediterranean edge, far north of Lake Nasser."
+    },
+    {
+     "claim": "Name: the Toshka Lakes (no GNS entry; NASA and encyclopedias' form)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toshka_Lakes",
+     "note": "Wikipedia notes the lakes 'are not yet named individually'; no BGN form found to override 'Toshka Lakes'. Flagged by the writer to the lead; nothing to change."
+    }
+   ]
+  },
+  "d524b33c8a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Planters have worked in the desert since 1988 (Elion Resources Group with the government)",
+     "result": "ok",
+     "source": "https://time.com/4851013/china-greening-kubuqi-desert-land-restoration/",
+     "note": "TIME (27 July 2017): 'In 1988, the Chinese firm Elion Resources Group partnered with local people and the Beijing government'. Wikipedia agrees."
+    },
+    {
+     "claim": "Stem: 'willows, licorice and other shrubs'",
+     "result": "uncertain",
+     "source": "https://time.com/4851013/china-greening-kubuqi-desert-land-restoration/",
+     "note": "TIME names willow trees, licorice (grown by local people for medicine) and hedysarum, 'a flowering bush'. Licorice is a perennial herb, not a shrub, and TIME calls the willows trees. Fix: 'willows, licorice and other plants'."
+    },
+    {
+     "claim": "By 2017 they counted about a third of it planted green (the planters' own count)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kubuqi_Desert",
+     "note": "Wikipedia: 'By 2017, one third of the desert has had greenery restored' (citing TIME 2017, UNEP's 2015 review of the project and WAM). TIME: 'one third of Kubuqi has been greened'. The figure comes from the project's reporting; 'they counted' attributes it fairly. UNEP's review could not be read (403)."
+    },
+    {
+     "claim": "Newer satellite images show fields of solar panels across its sand",
+     "result": "ok",
+     "source": "https://www.newsweek.com/nasa-images-reveal-solar-great-wall-china-desert-climate-change-2007554",
+     "note": "Newsweek (30 December 2024): NASA-released Landsat images show 'vast fields of photovoltaic panels now stretching across the dunes'. Wikipedia also describes the solar plants."
+    },
+    {
+     "claim": "It is China's seventh-largest desert; context: about 18,600 km2",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kubuqi_Desert",
+     "note": "Wikipedia: 'the seventh-largest desert in China', 18,600 km2; TIME: about 18,600 sq km."
+    },
+    {
+     "claim": "KEY as written: 'the Kubuqi' (naming rule)",
+     "result": "error",
+     "source": "https://geographic.org/geographic_names/name.php?uni=457311&fid=1045&c=china",
+     "note": "The BGN record (GNS mirror) is 'Kubqi Shamo', name type N (BGN standard), desert, Nei Mongol; no variant and no conventional (C) English name is listed, and no Kubuqi entry exists. Under Brandon's rule the US government's name goes first: write the key and choice 'the Kubqi Desert (Kubuqi)' and the context 'The Kubqi Desert (Kubuqi) covers...'. (Shamo means desert, the same pattern as 'Badain Jaran Shamo', written 'the Badain Jaran'.)"
+    },
+    {
+     "claim": "Context: its planters, a company working with the government, won a United Nations award in 2013",
+     "result": "ok",
+     "source": "https://time.com/4851013/china-greening-kubuqi-desert-land-restoration/",
+     "note": "TIME: the scheme 'won Elion the 2013 Global Dryland Champion Award', given by the UN Convention to Combat Desertification."
+    },
+    {
+     "claim": "Wrong choice: the Gobi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kubuqi_Desert",
+     "note": "The Gobi is the great desert of Mongolia and northern China, far larger than seventh; no third-planted count. Clearly wrong."
+    },
+    {
+     "claim": "Wrong choice: the Taklamakan (naming)",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2682926&fid=1173&c=china",
+     "note": "Clearly wrong as an answer (China's largest wholly Chinese desert, in Xinjiang). But the BGN standard name is 'Taklimakan Shamo' (N); 'Takla Makan' is only a variant (V) and no conventional form is listed. Under the rule the choice would read 'the Taklimakan (Taklamakan)'. Earlier final units write 'the Taklamakan' plainly (the writer followed them): a lead call, applied across units."
+    },
+    {
+     "claim": "Wrong choice: the Badain Jaran; context: China's third-largest desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Badain_Jaran_Desert",
+     "note": "Grokipedia and Wikipedia: 'the third largest desert in China', about 49,000 km2, in Alxa, Inner Mongolia; BGN standard 'Badain Jaran Shamo', so 'the Badain Jaran' is the standard name."
+    },
+    {
+     "claim": "Context: the Badain Jaran is known for dunes about 460 m high with more than a hundred lakes among them",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Badain_Jaran_Desert",
+     "note": "Lakes: 'over 100' (Wikipedia intro; 140 in its Lakes section; Grokipedia 'over 100' and 'more than 140') - ok. Dune height: Grokipedia's intro gives relative heights 'up to 460 meters' but its body and Wikipedia say some dunes reach 'more than 500 meters'. Fix: 'dunes some 500 m high' or 'dunes among the tallest on Earth', with more than a hundred lakes among them."
+    }
+   ]
+  }
  },
- "unit_notes": "In progress."}
+ "unit_notes": "In progress."
+}
