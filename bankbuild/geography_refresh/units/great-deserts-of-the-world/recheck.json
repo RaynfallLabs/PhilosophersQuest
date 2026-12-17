@@ -1,0 +1,86 @@
+{
+ "unit": "great-deserts-of-the-world",
+ "questions": {
+  "e95604d647": {
+   "verdict": "pass",
+   "why": "Context fixed: 'most of the Gobi gets less than about 200 mm (8 inches) a year' holds for Wikipedia's average of about 194 mm and Grokipedia's 30 to 140 mm (about 50 mm in the core, rarely over 200 mm at the edges), mostly in summer. Stem and key unchanged and still true (Wikipedia: frost and occasionally snow on its dunes, -40 C in winter).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gobi_Desert",
+    "https://grokipedia.com/page/Gobi_Desert",
+    "https://grokipedia.com/page/Desert"
+   ]
+  },
+  "5966da5b97": {
+   "verdict": "pass",
+   "why": "Old tell fixed: every wrong choice is now a cold-winter desert (Wikipedia's list types the Gobi, Patagonian and Great Basin 'Cold winter', 1,295,000, 673,000 and 492,000 square km), so 'largest hot desert' and 'almost none of it is sand' rule out none of them; only the size decides. Antarctic Desert 14,200,000 square km against the Sahara's 9.0 to 9.2 million: 'about half as large again' and 'close to 14 million' hold. The Arctic is still never offered. The Patagonian and Great Basin are T3 dry-places' places, used here only as wrong choices with no reason given.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "https://grokipedia.com/page/Sahara",
+    "https://grokipedia.com/page/Antarctica"
+   ]
+  },
+  "0ba1c0c31e": {
+   "verdict": "pass",
+   "why": "Old error fixed: the North Saharan steppe and woodlands 'forms the northern edge of the Sahara' (grasses, low shrubs, dry woodlands), and Grokipedia has the Sahara give way to savanna and grassland in the south, so 'mainly around its edges, to the north and to the south' is true; the Sahel stays unnamed. Key holds (ergs about 20-25%, regs about 70%, hamada). The stem no longer repeats the Antarctic stem's opening and keeps its span (Atlantic to the Red Sea, about ten countries) as hook.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_Saharan_steppe_and_woodlands",
+    "https://grokipedia.com/page/Sahara",
+    "https://en.wikipedia.org/wiki/Hamada"
+   ]
+  },
+  "d038e46020": {
+   "verdict": "pass",
+   "why": "Fixed: Wikipedia has many dunes 'higher than 200 metres' and the tallest, Big Daddy, about 325 m, so 'many rise more than 200 m, and the tallest more than 300 m' is true by every source. Key (Sossusvlei in the southern Namib) and choices unchanged; no fog or wrecks (T3's hooks).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sossusvlei",
+    "https://grokipedia.com/page/Sossusvlei"
+   ]
+  },
+  "b2c02ea353": {
+   "verdict": "pass",
+   "why": "Context fixed: 'more than 1,000 km' holds for Wikipedia's 1,600 km and Grokipedia's roughly 1,000 km; 'a few millimetres of rain a year or less, and some of its weather stations have never recorded rain' matches Wikipedia (1 to 3 mm at some locations; some stations never received rain) and Grokipedia's under 1 mm. NASA's ARADS dates and the non-polar record stand. The stations-never-rained line is T3 dry-places' stem hook, not its key (the Humboldt Current), and no current is named here.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "https://grokipedia.com/page/Atacama_Desert",
+    "https://www.nasa.gov/ames/arads"
+   ]
+  },
+  "7bb0d82735": {
+   "verdict": "pass",
+   "why": "Lead's ruling applied: Wikipedia says the WMO 'has stood by the record as official' while a 2026 BAMS study puts the 1913 reading about 7.8 C too high, and the NPS still gives 'the world record highest air temperature of 134F (57C)' at Furnace Creek on 10 July 1913, so 'still the highest air temperature on the official world record, though some weather experts doubt the reading' is exact and attributed. The record is the hook; the key is the Mojave. No lowest-point mention (T1's key). Chihuahuan wording now 'with parts of' Texas and New Mexico.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+    "https://www.nps.gov/deva/learn/nature/weather-and-climate.htm",
+    "https://grokipedia.com/page/Death_Valley",
+    "https://grokipedia.com/page/Chihuahuan_Desert"
+   ]
+  },
+  "9a76dbb0ce": {
+   "verdict": "pass",
+   "why": "Old tell fixed: the stem now says 'in Asia', true of all four choices (the Lut in Iran, the Karakum in Turkmenistan, the Thar in India and Pakistan, the Rub' al Khali in Arabia), and Iran moves to the context. Facts hold: MODIS found the Lut hottest in 5 of the 7 years 2003-2009, 70.7 C in 2005 (Wikipedia, NASA Earth Observatory); dark pebbles per NASA.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+    "https://science.nasa.gov/earth/earth-observatory/where-is-the-hottest-place-on-earth",
+    "https://grokipedia.com/page/Dasht-e_Lut"
+   ]
+  },
+  "24a1ef0a6f": {
+   "verdict": "pass",
+   "why": "Fixed: 'a few thousand people' inside Jaisalmer Fort holds for Grokipedia's 2,000 to 5,000 and 4,000 to 5,000; 'Most of the Thar lies in north-western India, chiefly in Rajasthan' holds for Grokipedia's 85% and Wikipedia's two-thirds; Sindh and Punjab, about 83 people per square km. Key and choices unchanged.",
+   "sources": [
+    "https://grokipedia.com/page/Jaisalmer_Fort",
+    "https://grokipedia.com/page/Thar_Desert",
+    "https://en.wikipedia.org/wiki/Thar_Desert"
+   ]
+  },
+  "d6bc813afa": {
+   "verdict": "pass",
+   "why": "Hook added and true: every area figure for the Great Victoria (348,750 by Geoscience Australia; up to about 422,000 elsewhere) exceeds the United Kingdom's 244,376 square km. 'About 700 km from west to east' holds for 'over 700 km'; Geoscience Australia ranks it first, 348,750 square km, 4.5% (context). The Great Sandy is also larger than the UK, but the hook is not the discriminator: 'Australia's largest' and 'across Western Australia and South Australia' decide it.",
+   "sources": [
+    "https://www.ga.gov.au/scientific-topics/national-location-information/landforms/deserts",
+    "https://grokipedia.com/page/Great_Victoria_Desert",
+    "https://en.wikipedia.org/wiki/United_Kingdom"
+   ]
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "unit": "new-zealand-and-the-pacific-islands",
+ "questions": {
+  "576059f803": {
+   "verdict": "pass",
+   "why": "Old issues fixed: the count of islands (the poly- tell) is gone, and the context's Australasia now reads 'in its usual sense' (Wikipedia: always Australia and New Zealand, often New Guinea; Hawaii and Easter Island are listed under Polynesia; the AHD's broader all-Oceania sense is covered by 'usual'). Key and wrong choices still right; no new tell.",
+   "sources": [
+    "https://grokipedia.com/page/Polynesia",
+    "https://en.wikipedia.org/wiki/Australasia"
+   ]
+  },
+  "b330c799fa": {
+   "verdict": "pass",
+   "why": "Old issues fixed: the nested Snowy Mountains are replaced by the Tararua Range, a North Island range of the Wellington Region, about 80 km long, top Pukeamoamo / Mitre about 1,570 m, no glaciers named (Wikipedia), so it is wrong for Aoraki/Mount Cook and its glaciers; 'all of New Zealand's peaks above 3,000 m' is Grokipedia's own wording. The context's 'the Great Dividing Range is in Australia' does not hand over T2 australia's key (all its choices are Australian ranges).",
+   "sources": [
+    "https://grokipedia.com/page/Southern_Alps",
+    "https://en.wikipedia.org/wiki/Tararua_Range",
+    "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+   ]
+  },
+  "0739cf6a44": {
+   "verdict": "pass",
+   "why": "Old issues fixed: the country-named Samoans and Hawaiians are replaced by the Rapa Nui (Grokipedia: the indigenous Polynesian people of Easter Island) and the Chamorro (Grokipedia: indigenous people of the Mariana Islands, Guam among them), so no choice stands out by its naming; the opening no longer repeats the Polynesia stem, and the north-east direction that ruled out choices is gone. Note for the lead (not a fail, a higher-tier mention of a T1 key as in the lead's 'mild leaks' ruling): the context's 'the Chamorro the first people of Guam' tells a reader which territory T1 where-the-united-states-lies' stem means by 'Its Chamorro people'; trimming it to 'of the Mariana Islands' would remove even that.",
+   "sources": [
+    "https://grokipedia.com/page/M%C4%81ori_people",
+    "https://grokipedia.com/page/Rapa_Nui_people",
+    "https://grokipedia.com/page/Chamorro_people",
+    "https://en.wikipedia.org/wiki/New_Zealand"
+   ]
+  }
+ }
+}
