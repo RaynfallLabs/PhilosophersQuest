@@ -402,7 +402,7 @@ stays the place. T4 stays about 72% US ("keep it").
   (islands, Dubrovnik). Northern/eastern: the Sognefjord, Stockholm
   (fourteen islands), Iceland (geysers), Tallinn (wall), Kraków (Wieliczka),
   the Vltava (Charles Bridge), Ukraine (largest wholly in Europe), the Sámi,
-  Jutland (Lego, Billund). T3+ units key none of these again; the Danube's
+  Jutland (Lego, Billund; Brittany a wrong choice). Ukraine is keyed by Kyiv's domes, the Lavra and sunflowers. T3+ units key none of these again; the Danube's
   many-countries record is T5 great-river-basins'.
 - **Ukraine (T2 northern-and-eastern-europe):** the fact-check found the
   "largest country wholly in Europe" record rests on the UN-recognised
@@ -415,7 +415,7 @@ stays the place. T4 stays about 72% US ("keep it").
   rivalry), Perth (lights for John Glenn), Melbourne (trams), Queensland
   (the reef), the Great Dividing Range, Kati Thanda-Lake Eyre, the Nullarbor
   (straight railway), Tasmania (Hobart's Antarctic ships), Arnhem Land
-  (yidaki). The Anangu stay T1 natural-wonders' (Uluru is sacred to them),
+  (yidaki), the Torres Strait Islands (people, replacing the Anangu). The Anangu stay T1 natural-wonders' (Uluru is sacred to them),
   so Australia's people question is re-keyed. Queensland was trimmed from
   the T1 natural-wonders and natural-regions contexts and card. Melbourne
   as a second keyed wrong choice in T1 (Canberra, Sydney) is let stand.

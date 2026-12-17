@@ -1,0 +1,141 @@
+{
+ "unit": "great-deserts-of-the-world",
+ "questions": {
+  "e95604d647": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a desert is a place where very little rain or snow falls (most under about 250 mm / 10 inches a year), hot or cold",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Desert ; https://en.wikipedia.org/wiki/Desert",
+     "note": "Grokipedia: 'extremely low annual precipitation, generally less than 250 millimeters (10 inches)'; 'Cold deserts, such as the Gobi'. Grokipedia adds that aridity is precipitation against evaporation (the aridity index), but 'very little rain or snow' is a true child-level simplification."
+    },
+    {
+     "claim": "Wrong choice: 'Its summers are scorching hot' does not make a desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Desert",
+     "note": "Grokipedia names cold deserts 'with freezing winters' and polar deserts; heat is not the defining trait. The Gobi itself does reach about 45 C in summer (Wikipedia), but the stem asks what makes ANY place a desert, so the choice stays wrong."
+    },
+    {
+     "claim": "Wrong choice: 'Sand covers most of its ground' does not make a desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Desert",
+     "note": "'only about 20% consist of sand seas', most desert being gravel plains, rocky plateaus or salt flats."
+    },
+    {
+     "claim": "Wrong choice: 'Few people can live there' does not make a desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thar_Desert",
+     "note": "Not a defining trait; the Thar is called the world's most densely populated desert (about 83 a square km)."
+    },
+    {
+     "claim": "Stem: the Gobi spreads across Mongolia and China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gobi_Desert ; https://en.wikipedia.org/wiki/Gobi_Desert",
+     "note": "Grokipedia: 'southern Mongolia and northern and northwestern China'; Wikipedia: 'southern Mongolia and North China'."
+    },
+    {
+     "claim": "Stem: frost settles on the Gobi's dunes; winter can fall to about -40 C (-40 F)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gobi_Desert ; https://grokipedia.com/page/Gobi_Desert",
+     "note": "Wikipedia: 'reach -40 C (-40 F) in winter', 'frost and occasionally snow occurring on its dunes'. Grokipedia gives -40 C as an average winter low ('average winter temperatures dropping to -40'); it does not mention frost on the dunes. -40 C = -40 F is correct."
+    },
+    {
+     "claim": "Context: the Gobi gets about 194 mm a year, mostly in summer storms",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Gobi_Desert ; https://grokipedia.com/page/Gobi_Desert",
+     "note": "Sources differ. Wikipedia: 'An average of about 194 mm (7.6 in)'. Grokipedia: 'typically ranging from 30 to 140 mm, concentrated primarily during the summer months', 'from around 50 mm in the core Gobi regions of Mongolia to rarely exceeding 200 mm' at the edges, and 'rarely exceeding 10 inches (25 cm), primarily from sporadic summer thunderstorms'. Summer storms: ok. Fix, a wording that holds for both: 'The Gobi gets less than about 200 mm (8 inches) a year in most places, mostly in summer storms'."
+    },
+    {
+     "claim": "Context: only about a twentieth of the Gobi is sand dunes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gobi_Desert ; https://en.wikipedia.org/wiki/Gobi_Desert",
+     "note": "Grokipedia: 'limited sand dunes, only about 5% of the area'. Wikipedia gives no share but agrees: 'Much of the Gobi is not sandy, instead resembling exposed bare rock'."
+    }
+   ]
+  },
+  "c2aa44635f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Antarctic Desert is the largest desert on Earth, close to 14 million square km",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antarctica ; https://en.wikipedia.org/wiki/List_of_deserts_by_area ; https://grokipedia.com/page/Desert",
+     "note": "Grokipedia Antarctica: 'the largest desert on Earth', 14.2 million square km. Wikipedia list: rank 1, Antarctic Desert, 14,200,000 km2. Grokipedia Desert: 13.8 million km2. 'Close to 14 million' holds for all three (13.8 to 14.2)."
+    },
+    {
+     "claim": "Stem: the Sahara, the largest hot desert, covers about 9.2 million square km",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sahara ; https://en.wikipedia.org/wiki/Sahara ; https://grokipedia.com/page/Desert",
+     "note": "Figures differ slightly: Grokipedia Sahara and Wikipedia's lead give 9.2 million km2; Wikipedia's Geography section and Grokipedia's Desert page give 9 million. Optional: 'about 9 million square km' holds for every source. 'Largest hot desert' is in both."
+    },
+    {
+     "claim": "Stem: the largest desert is about half as large again as the Sahara",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+     "note": "14.2 / 9.2 = 1.54; 13.8 / 9.2 = 1.50; 14.2 / 9.0 = 1.58. 'About half as large again' holds on every pairing."
+    },
+    {
+     "claim": "Stem: almost none of the largest desert is sand; context: almost wholly under ice about 1.9 km thick on average, a polar desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antarctica ; https://en.wikipedia.org/wiki/Desert",
+     "note": "Grokipedia: 'Roughly 98% of this land surface remains perpetually ice-covered', 'average thickness of about 1.9 kilometers', 'polar desert climate with minimal precipitation'. Wikipedia Desert: 98% ice sheet, 2% barren rock."
+    },
+    {
+     "claim": "Wrong choices: the Arabian Desert (about 2.3 million km2), the Gobi (about 1.3 million) and the Kalahari (about 0.9 million) are all smaller than the Sahara",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_deserts_by_area ; https://grokipedia.com/page/Gobi_Desert",
+     "note": "Wikipedia list: Arabian 2,330,000; Gobi 1,295,000; Kalahari 900,000. Grokipedia Gobi: 1.3 million km2. The Arctic Desert (Wikipedia rank 2, 13.9 million) is rightly not a choice."
+    }
+   ]
+  },
+  "6d6337645b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: rock plateaus (hamada) and gravel plains (reg) cover most of the Sahara",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sahara ; https://en.wikipedia.org/wiki/Hamada",
+     "note": "Grokipedia: 'Ergs, or sand seas, cover approximately 20-25% of the desert'; regs cover 'about 70% of the Sahara's surface'. Wikipedia Hamada: 'The majority of the Sahara is hamada'. The two disagree on which of rock and gravel leads, which is why the key joins them; joined, the key holds for both."
+    },
+    {
+     "claim": "Wrong choice: rolling dunes in great seas of sand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sahara",
+     "note": "Ergs cover only about 20-25%."
+    },
+    {
+     "claim": "Wrong choice: white salt flats and dry lakebeds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sahara ; https://en.wikipedia.org/wiki/Sahara",
+     "note": "Grokipedia: 'Shallow basins and salt flats punctuate the landscape'; scattered, not most of it."
+    },
+    {
+     "claim": "Wrong choice: dry grassland and thorny scrub",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sahara ; https://en.wikipedia.org/wiki/North_Saharan_steppe_and_woodlands",
+     "note": "Steppe and woodland ecoregions fringe the desert (North Saharan steppe about 1.68 million km2, South Saharan steppe about 1.10 million km2, out of about 7.9 million km2 of Saharan ecoregions in Wikipedia's list), so well short of most of it. Still wrong."
+    },
+    {
+     "claim": "Stem: the Sahara stretches across North Africa from the Atlantic to the Red Sea, over parts of about ten countries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sahara ; https://en.wikipedia.org/wiki/Sahara",
+     "note": "Grokipedia: 'from the Atlantic Ocean in the west to the Red Sea in the east', 'spans ten sovereign countries and the disputed territory of Western Sahara' (its Extent section says eleven). Wikipedia: Algeria, Chad, Egypt, Libya, Mali, Mauritania, Niger, Sudan, with parts of Morocco and Tunisia, plus Western Sahara. 'About ten' holds."
+    },
+    {
+     "claim": "Context: sand seas (ergs) cover only about a fifth to a quarter; most of the rest is hamada and reg; mountains such as the Tibesti; salt flats scattered",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sahara ; https://en.wikipedia.org/wiki/Sahara",
+     "note": "Grokipedia: ergs 20-25%; hamadas 'barren, hard rocky plateaus'; 'the Tibesti Mountains in northern Chad hosting the Sahara's highest peak'; salt flats 'punctuate the landscape'. Wikipedia: Emi Koussi in the Tibesti is the highest peak."
+    },
+    {
+     "claim": "Context: dry grassland and thorny scrub take over only beyond the Sahara's southern edge",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/North_Saharan_steppe_and_woodlands ; https://grokipedia.com/page/Sahara",
+     "note": "'Only beyond its southern edge' is false: the North Saharan steppe and woodlands 'forms the northern edge of the Sahara', 1.68 million km2 of 'steppes of grasses, herbs and low shrubs, tall shrublands, and dry woodlands' with thorny Vachellia tortilis and Ziziphus lotus. Grass and scrub ring the desert on both sides. Fix: 'Dry grassland and thorny scrub grow only around its edges, to the north and the south.' (Keep the Sahel unnamed: T3's key.)"
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}
