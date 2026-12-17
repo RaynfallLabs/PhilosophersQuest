@@ -158,7 +158,152 @@
      "note": "Infobox nickname 'Gateway to the West'. The Arch is not named, as the scope requires."
     }
    ]
+  },
+  "00733e3e3b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Washington, D.C., to Boston is Northeast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boston",
+     "note": "Recomputed from DC (38.90N 77.02W) to Boston (42.36N 71.06W): initial bearing about 51 degrees, constant heading about 53 degrees: plainly northeast. Northwest, Southeast, Southwest wrong."
+    },
+    {
+     "claim": "Washington, D.C., is home of the White House",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/White_House",
+     "note": "Official residence and workplace of the president, 1600 Pennsylvania Avenue NW."
+    },
+    {
+     "claim": "Pedal-powered Swan Boats have carried riders around the Public Garden's lagoon since 1877",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boston_Public_Garden",
+     "note": "'These pedal-powered vessels, a tradition since 1877'; 'a quarter-mile circuit around the lagoon'. swanboats.com: 'family-owned and operated since 1877'; 'pedaled by our driver'."
+    },
+    {
+     "claim": "Context: the 457-mile rail line runs through Baltimore, Philadelphia and New York City",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northeast_Corridor",
+     "note": "Infobox line length '457 mi (735 km)', termini Boston and Washington; stations at Baltimore Penn, Philadelphia 30th Street, New York Penn."
+    },
+    {
+     "claim": "Context: due north from Washington passes far to the west of Boston",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "note": "Boston lies about 6 degrees of longitude (roughly 300 miles at that latitude) east of Washington's meridian."
+    }
+   ]
+  },
+  "3da4d588c4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Florida fills the Southeast corner of the 48 joined states (north up)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": "'a state in the southeastern United States comprising a peninsula'; the southernmost point of the 48 (Ballast Key) is in Florida (Wikipedia, extreme points). Southwest (California), Northeast (Maine), Northwest (Washington) wrong."
+    },
+    {
+     "claim": "Florida is the Sunshine State; millions of visitors come to its beaches and Walt Disney World near Orlando",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": "Nickname 'Sunshine State'; 'drawing millions annually to its beaches and theme parks' (a record 143 million visitors in 2024); Walt Disney World draws tens of millions a year; it lies just southwest of Orlando, so 'near Orlando' is right."
+    },
+    {
+     "claim": "Context: Atlantic to the east, the Gulf to the west, Georgia and Alabama to the north; the peninsula reaches south between them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": "'bordered to the north by Alabama and Georgia'; peninsula 'between the Gulf of Mexico and the Atlantic Ocean'. Optional polish only: the Gulf lies west of the peninsula but south of the panhandle, so 'to its west and south' would be more exact."
+    }
+   ]
+  },
+  "53200a9ccc": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Seattle lies in the Northwest corner of the 48 joined states",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington_(state)",
+     "note": "'Washington is the northwesternmost state of the contiguous United States'; Cape Flattery, Washington, is the 48's northwesternmost point (Wikipedia, extreme points). Northeast, Southwest, Southeast wrong."
+    },
+    {
+     "claim": "Pike Place Market has been a public market since 1907; fish sellers hurl whole salmon across their stall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pike_Place_Market",
+     "note": "Founded 17 August 1907; 'one of the oldest continuously operating public markets in the United States'; Pike Place Fish Market workers 'hurl whole fish, typically salmon or steelhead, across the stall'."
+    },
+    {
+     "claim": "Context: Seattle is Washington State's biggest city; the state has Canada to its north and the Pacific to its west; Washington State is not Washington, D.C.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington_(state)",
+     "note": "'the state's most populous city is Seattle'; borders British Columbia to the north and the Pacific to the west."
+    },
+    {
+     "claim": "Lane: the lead's ruling that this unit keys Northwest by a corner place other than Seattle",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "Every fact here is right, but lead_notes.md says 'the compass unit keys Northwest by another corner place, not Seattle', because the-west's final stem already calls Seattle 'the biggest city in the Pacific Northwest' (and climates-of-the-united-states' final context says 'Seattle, in the Pacific Northwest'), which hands over this key. Fix: re-place the question on another north-west corner place, e.g. Cape Flattery on Washington's Olympic Peninsula, the northwesternmost point of the 48 joined states (Wikipedia, List of extreme points of the United States); no geography final keys Cape Flattery. Lead to rule."
+    }
+   ]
+  },
+  "fa9974a41b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the legend says what a map's lines and symbols stand for",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/map/",
+     "note": "A legend is 'a list of the symbols, lines and colors that appear on a map and what they mean', sometimes called a key. Grokipedia (Map): 'Legends function as interpretive keys, listing symbols with corresponding explanations'."
+    },
+    {
+     "claim": "Wrong choices: the title (says what the whole map shows), the compass rose (directions), the scale bar (distance)",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/map/",
+     "note": "Title 'describes what the map depicts, its purpose and contents'; scale 'is how the size of the map compares to the real world'. None explains symbols."
+    },
+    {
+     "claim": "A hiking map may draw trails as dashed lines; a road atlas may use dashed lines for state borders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Map",
+     "note": "Grokipedia (Map): 'line symbols use patterns like solid, dashed, or dotted lines to differentiate paved roads from trails'; Grokipedia (Cartography): internal administrative divisions use 'thinner or dashed variants'. The stem's 'may' keeps it true. I could not open a Yellowstone map legend itself (the NPS maps page does not describe its symbols), so no claim about a particular NPS map is made or needed."
+    },
+    {
+     "claim": "Yellowstone National Park is home of the geyser Old Faithful",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Old_Faithful",
+     "note": "'a cone geyser located in the Upper Geyser Basin of Yellowstone National Park in Wyoming'."
+    },
+    {
+     "claim": "Context: the legend is also called the key; the same mark can mean different things on different maps; title and compass rose roles",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/map/",
+     "note": ""
+    }
+   ]
+  },
+  "4f17e42f39": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with north pointing to the page's right edge, the Lincoln Memorial (the Mall's west end) lies toward the top edge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Compass_rose",
+     "note": "Worked again: turning a north-up map a quarter-turn clockwise puts north at the right, east at the bottom, south at the left and west at the top. West end = top edge. Bottom, left and right are wrong."
+    },
+    {
+     "claim": "The National Mall stretches about two miles from the Capitol (east end) to the Lincoln Memorial (west end)",
+     "result": "ok",
+     "source": "https://www.nps.gov/nama/index.htm",
+     "note": "NPS: 'A 2 mile stretch view of the National Mall from Lincoln Memorial to US Capitol'; 'Looking East from the Lincoln Memorial'. Grokipedia: 'spanning roughly two miles', runs east from the Lincoln Memorial to the Capitol (one section gives about 1.9 miles)."
+    },
+    {
+     "claim": "Context: most maps put north at the top, but not all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Map",
+     "note": "North-up is 'the dominant convention in modern Western mapping'; medieval mappae mundi put east at the top, al-Idrisi's map south, and some modern maps use south-up."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "All web checks done with WebFetch (WebSearch's allowance ran out after the first lookup). Every direction was recomputed from real coordinates: Mexico City to Chicago about 21 degrees (north), Independence to Oregon City about 287-296 degrees (west), Washington to Boston about 51 degrees (northeast). One lane flag (53200a9ccc): the lead's ruling says the Northwest question must use a corner place other than Seattle; the draft still uses Seattle. For the judge (not a fact error): 3da4d588c4 keys Southeast by Florida's corner while the regions pilot keys 'the Southeast' region by the Everglades at its southern tip; the lead asked that the two not read as one fact. Not sourced: the number of points on the Lisbon pavement rose (the stem does not depend on it)."
 }

@@ -1,0 +1,135 @@
+{
+ "unit": "the-compass-rose-and-directions",
+ "questions": {
+  "8bd1622e45": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A stem about points toward north, east, south and west leads to 'compass' by plain association, so 'a compass rose' is easy to reach; 'a north arrow' is the honest lure (it shows direction and shares 'north'). Naming the map tool is the lesson at T1, so it stands.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "1b539d7860": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "Two hooks (the Zócalo's flag, the Willis Tower's glass boxes) are stapled on, and neither bears on the direction. The config asks map-skill questions to carry hooks on their places, so it stands, but it reads padded.",
+     "fix": "Optional: one short hook per city, e.g. 'A plane leaves Mexico City, whose great square, the Zócalo, flies an enormous flag, for Chicago. In which direction does it mostly fly?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Where-the-united-states-lies' final East context ('Canada lies to the north and Mexico to the south') already states the fact behind this key.",
+     "fix": "Lead: trim that context to 'The Atlantic lies along the east coast ... and the Pacific along the west coast', or accept it as a basic fact. No change here."
+    }
+   ]
+  },
+  "ace9ae2796": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two final contexts already state this key: the-midwest's Lake Itasca context ('from there the river winds south to the Gulf of America') and the-land-of-the-united-states' Mississippi context ('from northern Minnesota to the Gulf').",
+     "fix": "Lead: trim the-midwest's to 'from there the river winds to the Gulf of America (Gulf of Mexico)', or accept the river's direction as basic. No change here."
+    }
+   ]
+  },
+  "466a5ec49f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's last sentence, 'St. Louis, where their steamboats set out, is called the Gateway to the West', hands over the regions pilot's St. Louis key (its stem: 'its city, called the Gateway to the West ... In which city does it stand?'), the very nickname the scope allowed only as a hook for the direction, never the Arch's city.",
+     "fix": "Delete the sentence: 'The Oregon Trail ran west, and a little north, from Independence to Oregon City, its last stop, and some 300,000 to 400,000 pioneers travelled it between the 1840s and the 1860s.'"
+    }
+   ]
+  },
+  "00733e3e3b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A region-name shortcut: the-northeast's final card opens at 'the top right-hand corner of a map of the United States' and names that corner the Northeast, and the regions pilot keys the Northeast, so a student can answer from the region's name without reading the trip from Washington. The question asks a relative direction and is the scope's own example, so it stands.",
+     "fix": "None needed. If the reviser wants it cleaner, a north-eastern trip whose end lies in another region works, e.g. New Orleans to Atlanta (about 50 degrees), with Southeast as the honest lure."
+    }
+   ]
+  },
+  "3da4d588c4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'Which corner does Florida fill?' reads as the same fact the regions pilot keys (the lead asked for this check). The pilot's Southeast stem names the Everglades at the region's southern tip, its context says the Southeast runs 'down to Florida', and two final cards teach it outright (the pilot's 'Down the Atlantic coast, all the way to Florida, lies the Southeast'; the-southeast's 'the Southeast runs down the Atlantic coast to Florida'). A student who has met them answers from the region's name, and the direction skill goes untested.",
+     "fix": "Key Southeast by a trip that ends in no region named for the direction, e.g. 'Suppose you fly from Denver to Dallas ... In which direction do you fly?' (about 134 degrees, plainly south-east; choose hooks no unit keys)."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'Its long peninsula reaches south between the Atlantic and the Gulf' restates kinds-of-land-and-water's final key (Florida as a peninsula: 'a long arm of land reaching south into the sea ... What is land like this called?').",
+     "fix": "Drop that sentence (moot if the question is re-keyed by a trip)."
+    }
+   ]
+  },
+  "53200a9ccc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Northwest is keyed by Seattle, against the lead's ruling. The-west's final keys Seattle as 'the biggest city in the Pacific Northwest', its card says 'in the Pacific Northwest, the country's north-western corner, lies Washington. Seattle is Washington's biggest city', and climates' context says 'Seattle, in the Pacific Northwest': the key is handed over word for word. The context also restates the-west's key ('the biggest city of Washington State').",
+     "fix": "Key Northwest by a trip that touches neither Seattle nor Washington State, e.g. Chicago to Minneapolis (about 309 degrees) or, to leave Chicago to the North question, Louisville to Minneapolis (about 323 degrees), with hooks no unit keys; avoid Indianapolis, whose name points to the-midwest's Indiana key. A corner place, as lead_notes suggests, runs into the-west's card ('the Pacific Northwest, the country's north-western corner') for any place in Washington or Oregon, so a trip is the safer road."
+    }
+   ]
+  },
+  "fa9974a41b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The stem's 'a road atlas may use dashed lines' prints 'atlas' as a kind of map book, which hands reading-a-map's atlas question its key ('What is a book of maps like this called?'), and 'road' leans toward that unit's road-map key.",
+     "fix": "'... while a map of the United States may use dashed lines for the borders between states.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The context's 'and the compass rose shows its directions' states this unit's own first key.",
+     "fix": "'The title says what the whole map shows.'"
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "'Home of the geyser Old Faithful' is decoration with no bearing on the legend; acceptable as a place hook, and it names no state, so the-west's Wyoming key stays safe.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "4f17e42f39": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem prints 'compass rose', the term the unit's first question asks for.",
+     "fix": "'Suppose a visitor's map of the Mall is printed with north pointing to the page's right-hand edge.'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The visitor's map of the National Mall with the Lincoln Memorial also carries reading-a-map's grid question; vary that one (see its judge).",
+     "fix": "None needed here."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, all maps: six directions keyed once each (East and Southwest stay where-the-united-states-lies' keys), the compass rose, the legend and a turned map; every bearing checks (Mexico City to Chicago about 24 degrees, Washington to Boston about 53, Independence to Oregon City west-north-west, north to the right edge puts west at the top). The scope's title and symbols (blue for water is sourced, F8) are taught but not keyed: optional. Choice sets of directions inevitably carry where-the-united-states-lies' Southwest and East and the regions pilot's Northeast and Southeast as wrong choices; where-the-united-states-lies' own final uses the same set, so this is accepted. The lead's checks: the Florida-corner question DOES read as the regions pilot's Southeast fact, and the Seattle question still keys Northwest by Seattle: both want a trip through no region or city already tied to the direction (one trip each, with fresh hooks, and avoid reusing Chicago twice if possible). For the lead, final contexts that state this unit's keys: the-midwest's Lake Itasca and the-land-of-the-united-states' Mississippi contexts (South), where-the-united-states-lies' East context ('Mexico to the south', North): trim or accept as basic. Reading-a-map's scale-bar context and two of its choice sets carry this unit's legend and compass-rose keys (judged there)."
+}

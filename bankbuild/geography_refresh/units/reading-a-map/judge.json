@@ -1,0 +1,95 @@
+{
+ "unit": "reading-a-map",
+ "questions": {
+  "915fed6309": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Two wrong choices, 'the compass rose' and 'the legend', are both keys of the-compass-rose-and-directions; a student who has met that unit strikes both and chooses between the scale bar and the grid. At most one wrong choice should be another unit's key.",
+     "fix": "Keep 'the legend' (the best lure: it seems to explain everything on the map) and replace 'the compass rose' with 'the index' (the atlas context teaches it)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'The legend explains the map's symbols, and the compass rose shows directions' states both of the compass unit's keys outright (its legend question asks where a reader finds what a map's lines and symbols stand for).",
+     "fix": "End the context after '... and read how far apart they really are.'"
+    }
+   ]
+  },
+  "cc7445e47e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Two wrong choices, 'a symbol in the legend' and 'a point of the compass rose', are both the compass unit's keys.",
+     "fix": "Replace 'a point of the compass rose' with 'a page of the atlas', keeping four parallel 'a ... of the ...' choices."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'A statue of the president' does not say which president.",
+     "fix": "'... where a statue of Abraham Lincoln 19 feet tall sits in a great chair ...'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "A visitor's map of Washington, D.C., with the Lincoln Memorial repeats the compass unit's turned-map scene on the National Mall, and the context's 'at the west end of the National Mall' is that question's own premise. The letter-and-number edges in the stem make the grid square the reasoning itself, which is the skill, so that part stands.",
+     "fix": "Move this question to another place, such as the scope's zoo map ('the giant pandas at C-4' in a named city zoo, with its hook), and drop the National Mall from the context."
+    }
+   ]
+  },
+  "ad97d351fd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f01dc81820": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context's second sentence is muddled: 'A physical map shows the land and water instead, such as the forest the border crosses, where the line is marked only by the cleared strip and its markers.'",
+     "fix": "'A physical map shows the land and water instead: the forests, lakes and mountains the border crosses.'"
+    }
+   ]
+  },
+  "f0b7e7727d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "944a3f5189": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "675ec5901b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out from the stem's own words: 'Route 66', 'highways like it', 'shield-shaped signs' and 'the miles between towns' all say road, and the other three choices name no roads, so a student who knows no kinds of map picks 'a road map'. The T1 allowance for naming a map tool from a description holds only when the name cannot be worked out from the description's own words.",
+     "fix": "Either ask a road-map reading skill: 'Route 66 once ran about 2,400 miles from Chicago to Santa Monica, on the Pacific, past diners, motels and neon signs. On a road map of it, what does a small number printed along the line between two towns tell a driver?' Choices: 'the miles between them', 'the height of the land there', 'the number of people in each town', 'the year the road was built'. Or keep the key with a hook that is not a road's own name and a stem that says only what a family needs from the map (which way to turn at each town, how far each day's drive runs), with no highway, route number, sign or road word. Or drop the question; the unit keeps eight."
+    }
+   ]
+  },
+  "61905fd33a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "686904181d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Any reader can reason that a map of one city shows a park best; that reasoning is the scale skill itself (a small area on the same page leaves room for detail), so it stands.",
+     "fix": "None needed."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions cover the scope's nine ideas (scale, detail, grid, atlas and five kinds of map), all maps, each answer keyed once; no fact here is keyed by the compass unit, but the scale-bar and grid questions carry two of its keys as wrong choices and the scale-bar context states them (fixed above); the compass unit's legend stem ('a road atlas') leaks this unit's atlas key (fixed there). Hooks checked against every bank and every final unit: the Iditarod, the US-Canada vista, the Grand Canyon (no state named, so the regions pilot's Arizona key is safe; the gate's place_anchor WARN is cleared), Kansas's pancake and Mount Sunflower (the-midwest keys Kansas by Lebanon's centre-of-the-map monument), Route 66, Idaho's potatoes and Washington's apples (T3 dry-places uses the apples only as a hook), Central Park and the Klencke Atlas hand over no key. Within the unit, contexts teach sibling keys (the political context names the physical map's job; the physical context names the political and road maps'): acceptable as set teaching, as the card rule allows. Physical and relief maps are kept apart in every choice set: keep it so, since a physical map often shows height by colour too. For the lead: T2 maps-that-show-one-theme's scope lists as keyed ideas the physical and political maps, height by colour, resource maps and the city-against-world detail that this T1 unit keys; T2 should key only what is new (thematic maps of climate and population, choropleth and dot maps, the inset, the words large-scale and small-scale)."
+}

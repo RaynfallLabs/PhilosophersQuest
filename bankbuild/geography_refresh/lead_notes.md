@@ -269,8 +269,9 @@ stays the place. T4 stays about 72% US ("keep it").
 - **natural-wonders-of-the-world (T1)** keys Mexico by Paricutin (the volcano
   born in a cornfield) and Rio de Janeiro by its harbour (Sugarloaf). T2's
   Mexico unit may name Paricutin only as a hook and keys a deeper fact; T2's
-  South American cities unit keys Rio by something else (Christ the Redeemer
-  on Corcovado, Carnival, the favelas on its hills), never the harbour again.
+  South American cities unit keys Rio by something else (Carnival, the favelas
+  on its hills; wonders-people-built's stem already sets Christ the Redeemer
+  above Rio, and T2 great-cities keys the peak's name, Corcovado), never the harbour again.
   It also keys Venezuela by Angel Falls, the Zambezi by Victoria Falls, Uluru
   (Ayers Rock), the Dead Sea, the Great Barrier Reef, the Amazon rainforest and
   Scandinavia by the northern lights.
@@ -336,3 +337,7 @@ stays the place. T4 stays about 72% US ("keep it").
   giant trees carry it alone. The dry-places pilot (T3) says "the dry Red
   Centre" and the-andes pilot (T2) says "terraced fields"; both sit at higher
   tiers than the T1 keys they touch.
+- **wonders-people-built (T1)** keys Peru by Machu Picchu (the-andes' card
+  trimmed: it no longer says "In Peru"), India by the Taj Mahal, Mexico by
+  its own wonder, and the Great Pyramid by its continent (history keys it as
+  the last Ancient Wonder standing, trivia its country).
