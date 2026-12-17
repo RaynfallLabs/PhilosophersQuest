@@ -1,0 +1,381 @@
+{
+ "unit": "texas",
+ "questions": {
+  "23a4a33b40": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key El Paso: closer to San Diego than to Beaumont",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "Wikipedia: El Paso 'is closer to San Diego, California, than to the Houston/Beaumont area'. Re-worked from city-centre coordinates (El Paso's from its Wikipedia infobox): great-circle El Paso-San Diego about 627 mi, El Paso-Beaumont about 741 mi, El Paso-Houston about 674 mi. The record holds by more than 100 miles, so it survives any choice of city-centre point."
+    },
+    {
+     "claim": "El Paso is the only big Texas city on Mountain Time, an hour behind Houston and Dallas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Paso,_Texas",
+     "note": "'It is the only major Texas city in the Mountain Time Zone.' Time in Texas: El Paso County, Hudspeth and north-western Culberson keep Mountain Time; most of the state Central (https://en.wikipedia.org/wiki/Time_in_Texas)."
+    },
+    {
+     "claim": "A great lighted star shines over El Paso from the Franklin Mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Star_on_the_Mountain",
+     "note": "A five-pointed star of 459 bulbs on the Franklin Mountains, 459 ft tall, first lit 1940, lit nightly since 1993; Wikipedia's El Paso page calls it 'an informal symbol of El Paso'."
+    },
+    {
+     "claim": "Beaumont lies near the Louisiana line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "Beaumont is in south-east Texas about 25 miles from the Sabine River border; 'near' is fair."
+    },
+    {
+     "claim": "Wrong choices Amarillo, Lubbock, Midland: Central Time, and nearer Beaumont than San Diego",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Texas",
+     "note": "Only El Paso, Hudspeth and NW Culberson counties keep Mountain Time. Great-circle: Amarillo 894 mi to San Diego vs 572 to Beaumont; Lubbock 887 vs 514; Midland 881 vs 489. None fits any of the three clues."
+    },
+    {
+     "claim": "Context: about 630 mi to San Diego and 740 to Beaumont; Mountain Time with Hudspeth County next door; Amarillo, Lubbock, Midland on Central Time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Texas",
+     "note": "Figures match the computed 627 and 741 mi. Hudspeth borders El Paso County on the east. The context leaves out north-western Culberson County's Mountain Time, but it does not say only Hudspeth, so it stands."
+    }
+   ]
+  },
+  "885e140351": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Mountains and Basins is the driest of the four regions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "Wikipedia's regional rainfall: Coastal Plains 20-58 in, North Central Plains about 35-50 in, Great Plains about 15-31 in, Trans-Pecos (Mountains and Basins) less than 12 in. Grokipedia: Trans-Pecos 'below 15 inches', the arid end (https://grokipedia.com/page/Geography_of_Texas)."
+    },
+    {
+     "claim": "Jasper County, East Texas pines, about 60 inches a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "'from 60.57 inches (1,538 mm) in Jasper County, East Texas, to 9.43 inches (240 mm) in El Paso'. Grokipedia: East Texas and the Upper Coast 45-60 in, the Piney Woods' forests."
+    },
+    {
+     "claim": "The desert at the far western tip gets fewer than 10 inches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Paso,_Texas",
+     "note": "El Paso: 8.8 in (El Paso page), 9.43 in (Geography of Texas)."
+    },
+    {
+     "claim": "Four regions named as the TEKS name them (Mountains and Basins, Great Plains, North Central Plains, Coastal Plains)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "Wikipedia's headings use these four; the Texas Almanac's Gulf Coastal Plains, Interior Lowlands, Great Plains, Basin and Range are the same four."
+    },
+    {
+     "claim": "Wrong choices Great Plains, North Central Plains, Coastal Plains are wetter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "Each region's lowest figure (15, 35, 20 in) is above the Trans-Pecos's under-12."
+    },
+    {
+     "claim": "Context: west of the Pecos, under 12 inches in most places, the only part with true mountain ranges; Great Plains to the north-east 15-31 inches; wetter eastward",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "'west of the Pecos River'; 'less than 12 inches'; 'the only part of Texas regarded as mountainous'. Small point: the Great Plains lie north-east (Llano Estacado) and east (Edwards Plateau) of the Trans-Pecos; 'to the north and east' would be more exact, but 'north-east' is not wrong."
+    }
+   ]
+  },
+  "64e4381f56": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key Galveston: struck by a hurricane in September 1900",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+     "note": "Landfall 8 September 1900 as a Category 4."
+    },
+    {
+     "claim": "Between 6,000 and 12,000 people died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+     "note": "'6,000 and 12,000 fatalities; the number most cited in official reports is 8,000'. Grokipedia gives the same range (https://grokipedia.com/page/1900_Galveston_hurricane)."
+    },
+    {
+     "claim": "The deadliest natural disaster in the history of the United States",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/1988%E2%80%931990_North_American_drought",
+     "note": "Wikipedia and Grokipedia both say so (the usual NOAA count). But it does not hold for every source: Wikipedia's 1988 drought page says 'The concurrent heat waves killed 4,800 to 17,000 people in the United States', whose upper estimate passes Galveston's, and Wikipedia's List of natural disasters in the United States puts the 1988 heat wave at 5,000-10,000 and an 1816 famine at 100,000+ (https://en.wikipedia.org/wiki/List_of_natural_disasters_in_the_United_States). Fix, true in every source: 'the deadliest hurricane in the history of the United States' (Maria 2017, about 3,000, and Okeechobee 1928, about 2,500-4,000, are far lower), or 'still counted the deadliest natural disaster in US history' / 'by most counts'. The key is unaffected."
+    },
+    {
+     "claim": "Galveston was then the chief port of Texas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1900_Galveston_hurricane",
+     "note": "Grokipedia: 'Texas's primary port'. Wikipedia: the centre of trade in Texas and 'one of the busiest ports in the nation'."
+    },
+    {
+     "claim": "Wrong choices Corpus Christi, Houston, Port Arthur",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+     "note": "The toll fell on Galveston; Houston is about 50 miles inland and was not the port struck; Port Arthur and Corpus Christi were not hit with this toll."
+    },
+    {
+     "claim": "Context: barrier island about 50 miles south-east of Houston; highest ground under 9 ft; surge over 15 ft swept the whole island; officials most often give 8,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+     "note": "Highest point 8.7 ft; surge 'over 15 feet' that 'washed over the entire island'; 8,000 the official figure most cited. Grokipedia: Houston 'approximately 50 miles northwest of Galveston'. No seawall or grade-raising named (T4's), no Juneteenth (history's)."
+    }
+   ]
+  },
+  "b4d6df72eb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Fort Worth stands in the North Central Plains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cross_Timbers",
+     "note": "The Grand Prairie, 'a fairly narrow strip dividing the Eastern and Western Cross Timbers', 'contains the cities of Fort Worth, Granbury and Denton'. Wikipedia's Geography of Texas lists the Grand Prairie and the Cross Timbers under the North Central Plains, bounded by the Caprock (west), the Edwards Plateau (south) and the Eastern Cross Timbers (east); Grokipedia puts the Grand Prairie and both Cross Timbers in the Interior Lowlands (= North Central Plains)."
+    },
+    {
+     "claim": "Fort Worth's motto 'Where the West begins'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fort_Worth,_Texas",
+     "note": "Infobox motto 'Where the West begins'; Grokipedia: adopted 'to reflect its position as a gateway to the American West'."
+    },
+    {
+     "claim": "Every day cowhands drive a herd of longhorn steers through the old Stockyards",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fort_Worth,_Texas",
+     "note": "Grokipedia: 'twice-daily reenacted cattle drives featuring the Fort Worth Herd of longhorn steers'; Wikipedia: 'the only major city that hosts a daily cattle drive'; Fort Worth Stockyards page: twice daily, weather permitting, except certain holidays (https://en.wikipedia.org/wiki/Fort_Worth_Stockyards). 'Every day' is a fair simplification."
+    },
+    {
+     "claim": "Wrong choices Great Plains, Coastal Plains, Mountains and Basins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "The Great Plains begin at the Caprock far west; the Coastal Plains reach inland only to the Balcones Fault and the Eastern Cross Timbers, east of Fort Worth's Grand Prairie; the Mountains and Basins lie west of the Pecos."
+    },
+    {
+     "claim": "Context: Grand Prairie between two belts of the Cross Timbers; North Central Plains reach west to the Caprock; Great Plains above the Caprock; Coastal Plains east and south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "Matches. The Cross Timbers are a mix of woodland, savanna and prairie (the Eastern belt 'a long, very narrow strip of dense forest'); 'belts of woods' is a fair simplification."
+    }
+   ]
+  },
+  "312d0a115b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key Big Bend: the Rio Grande runs through Santa Elena Canyon, limestone walls 1,500 ft high, Mexico on the other side",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/santa-elena-canyon-overlook.htm",
+     "note": "NPS: 'Santa Elena Canyon is 8 miles (13km) long and 1,500 feet (450 m) deep'; 'ancient limestone formations exposed in the canyon walls'. Wikipedia's photo caption: 'Cañón de Santa Elena, Mexico, on the left and Big Bend National Park, U.S., on the right' (https://en.wikipedia.org/wiki/Big_Bend_National_Park). Grokipedia: 'towering 1,500-foot limestone cliffs'."
+    },
+    {
+     "claim": "Its night skies are the darkest measured at any national park in the lower 48",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+     "note": "'Measurements made by the National Park Service show that Big Bend has the darkest skies in the contiguous United States.' Grokipedia: 'the darkest measured night skies among all national parks in the lower 48' (Gold Tier International Dark Sky Park) (https://grokipedia.com/page/Big_Bend_National_Park). The stem's 'darkest measured' wording holds in both."
+    },
+    {
+     "claim": "A national park of the desert Southwest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Big_Bend_National_Park",
+     "note": "Big Bend lies in the Chihuahuan Desert of far west Texas."
+    },
+    {
+     "claim": "Wrong choices Guadalupe Mountains, Carlsbad Caverns, White Sands: the Rio Grande runs through none",
+     "result": "ok",
+     "source": "https://www.nps.gov/gumo/index.htm",
+     "note": "Guadalupe Mountains NP lies on the New Mexico line east of El Paso, off the river; Carlsbad Caverns is in the Guadalupe Mountains of south-eastern New Mexico and White Sands in New Mexico's closed Tularosa Basin (https://en.wikipedia.org/wiki/Carlsbad_Caverns_National_Park)."
+    },
+    {
+     "claim": "Context: named for the great bend of the Rio Grande; about 118 miles of border with Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
+     "note": "'named after a large bend in the Rio Grande/Río Bravo'; 'approximately 118 miles (190 km) along that boundary'; Grokipedia also 118 miles."
+    },
+    {
+     "claim": "Context: the Chisos are the only mountain range in the country wholly inside a national park",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chisos_Mountains",
+     "note": "Chisos Mountains page: 'the only mountain range in the United States fully contained within a national park'; the Big Bend page says the same. Grokipedia does not state it. A spot check of possible rivals found none described as wholly inside a park (Wrangell Mountains: 'Much of the range' in the park; Death Valley's Cottonwood Mountains: 'found in' the park). It is the standard NPS line; 'often called the only' would make it hold beyond doubt."
+    },
+    {
+     "claim": "Context: Guadalupe Mountains NP far to the north-west; Carlsbad and White Sands in New Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guadalupe_Mountains_National_Park",
+     "note": "Guadalupe Mountains NP lies on the New Mexico line, north-north-west of Big Bend; both other parks are in New Mexico."
+    }
+   ]
+  },
+  "a63b4282bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key Guadalupe Peak: highest point in Texas, 8,751 ft",
+     "result": "ok",
+     "source": "https://www.nps.gov/thingstodo/gumo_hike_guadalupe_peak.htm",
+     "note": "NPS: 'the highest point in the state of Texas (8,751 feet / 2,667 meters)'. Wikipedia: 8,751 ft NAVD 88, 'the highest natural point in Texas' (https://en.wikipedia.org/wiki/Guadalupe_Peak); Grokipedia 8,751 ft; Wikipedia's list of state high points 8,751 ft (NAVD 88). Every source checked agrees; 'about 8,750 feet' would also cover any older-datum figure."
+    },
+    {
+     "claim": "Hikers climb about 3,000 feet up a stony trail",
+     "result": "ok",
+     "source": "https://www.nps.gov/thingstodo/gumo_hike_guadalupe_peak.htm",
+     "note": "NPS: 8.4-mile round trip with a 3,000-foot elevation gain; Wikipedia: 'maintained stony trail', 4.25 miles each way."
+    },
+    {
+     "claim": "Steel pyramid set by American Airlines in 1958 for the Butterfield Overland Mail's centennial",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guadalupe_Peak",
+     "note": "'erected by American Airlines in 1958 to commemorate the 100th anniversary of the Butterfield Overland Mail'; stainless steel. Grokipedia agrees (https://grokipedia.com/page/Guadalupe_Peak)."
+    },
+    {
+     "claim": "Butterfield stagecoaches began running in 1858 along a route south of the peak",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Butterfield_Overland_Mail",
+     "note": "Ran 'from 1858 to 1861' (trips from September 1858); the route 'passed south of the mountain'."
+    },
+    {
+     "claim": "Wrong choices El Capitan, Emory Peak, Mount Livermore are all lower and carry no pyramid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Capitan_(Texas)",
+     "note": "El Capitan 8,064 ft (infobox) or 8,085 ft (text); Emory Peak 7,825-7,835 ft (https://en.wikipedia.org/wiki/Chisos_Mountains); Mount Livermore 8,378 ft (https://en.wikipedia.org/wiki/Mount_Livermore_(Texas)). All below 8,751."
+    },
+    {
+     "claim": "Context: El Capitan about 8,085 ft at the range's south-west tip; Emory Peak 7,825 ft tops the Chisos; Mount Livermore 8,378 ft tops the Davis Mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Capitan_(Texas)",
+     "note": "El Capitan is 'the southern terminus of the Guadalupe Mountains', cliffs on three sides. Sources split slightly on two heights: El Capitan 8,064 (Wikipedia infobox) vs 8,085 (Wikipedia text, Grokipedia); Emory Peak 7,825 (Grokipedia, Chisos page text), 7,832 (Big Bend page), 7,835 (Chisos peak list). Not wrong as written, but 'about 8,100 feet' and 'about 7,800 feet' would hold for every source."
+    }
+   ]
+  },
+  "c80ab480ff": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key the Llano Estacado: a high tableland of about 32,000 square miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Llano_Estacado",
+     "note": "About 32,000 sq mi; 'One of the largest mesas or tablelands on the North American continent'."
+    },
+    {
+     "claim": "It covers about 32,000 square miles 'of the Texas Panhandle and eastern New Mexico'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Texas_Panhandle",
+     "note": "The Llano spans 'parts of eastern New Mexico and northwestern Texas', all or part of 33 Texas counties (Wikipedia, Llano Estacado); Grokipedia: 'across northwest Texas and eastern New Mexico'. The Texas Panhandle is only 'the northernmost 26 counties', ending at Swisher County's southern line, so Lubbock, Midland and Odessa, all on the Llano and named in this question's own context, lie south of it. Fix: 'covers about 32,000 square miles of north-western Texas and eastern New Mexico' (or 'of the Texas Panhandle, the plains south of it and eastern New Mexico')."
+    },
+    {
+     "claim": "Coronado crossed it in 1541 and wrote that he found no end to it anywhere he went",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Llano_Estacado",
+     "note": "Coronado, 1541: 'I reached some plains so vast, that I did not find their limit anywhere I went.' Grokipedia quotes the same letter. The stem paraphrases without quotation marks, which is fine. Coronado's quest itself is history's and is not keyed."
+    },
+    {
+     "claim": "On its eastern side it ends at the Caprock, a steep cliff that canyons such as Palo Duro cut into",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palo_Duro_Canyon",
+     "note": "The Caprock Escarpment on the east is 'a precipitous cliff about 300 feet (100 m) high' (Llano Estacado page); Palo Duro is 'a canyon system of the Caprock Escarpment', cut by headward erosion 'into the caprock escarpment of the Llano Estacado', near Amarillo and Canyon."
+    },
+    {
+     "claim": "Wrong choices Edwards Plateau, Rolling Plains, Colorado Plateau",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Texas",
+     "note": "The Edwards Plateau lies south, where the Llano blends into it; the Rolling Plains lie below the Caprock; the Colorado Plateau is about 130,000 sq mi round the Four Corners (https://en.wikipedia.org/wiki/Colorado_Plateau). None is the Caprock-walled tableland Coronado crossed."
+    },
+    {
+     "claim": "Context: 'Staked Plains' or 'palisaded plains' for the cliffs that wall it like a fort; Amarillo, Lubbock, Midland and Odessa on it; Rolling Plains east below the Caprock; blends south into the Edwards Plateau; Colorado Plateau far north-west round the Four Corners",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Llano_Estacado",
+     "note": "Wikipedia: 'often interpreted as meaning Staked Plains', 'stockaded' or 'palisaded' also proposed; Grokipedia: the palisaded reading reflects escarpments seen as like defensive barriers. Wikipedia names Amarillo, Lubbock, Midland and Odessa as its principal cities, and the southern edge as blending into the Edwards Plateau near Big Spring."
+    }
+   ]
+  },
+  "8ca0a5b5f1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key Padre Island: about 113 miles from near Corpus Christi almost to the mouth of the Rio Grande",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Padre_Island",
+     "note": "'about 113 miles (182 km) long', Corpus Christi to South Padre Island, its southern end at Brazos Santiago Pass with Brazos Island beyond; Grokipedia: 'from Corpus Christi Bay to the Rio Grande', the southern end about 8 miles from the border (https://grokipedia.com/page/Padre_Island). 'Almost to the mouth' is right."
+    },
+    {
+     "claim": "Often called the longest barrier island in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Padre_Island",
+     "note": "Wikipedia: 'the world's longest barrier island'; Grokipedia: 'the longest barrier island system in the world'. The NPS page makes no such claim. The hedge 'often called' holds for every source."
+    },
+    {
+     "claim": "Behind it the Laguna Madre, one of only a handful of lagoons on Earth saltier than the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Laguna_Madre_(United_States)",
+     "note": "'a long, shallow, hypersaline lagoon', 'one of the Earth's six hypersaline lagoons/bays', enclosed by Padre Island to the east; Grokipedia: 'one of only six such systems worldwide', salinity often 1.5 to 3 times seawater; NPS: 'the hypersaline Laguna Madre' (https://www.nps.gov/pais/index.htm)."
+    },
+    {
+     "claim": "Wrong choices Mustang, Matagorda, Galveston islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mustang_Island",
+     "note": "Mustang Island 18 mi, Corpus Christi to Port Aransas; Matagorda Island 38 mi, south of Port O'Connor (https://en.wikipedia.org/wiki/Matagorda_Island); Galveston Island about 27 mi, near Houston. None is 113 mi or backed by the Laguna Madre."
+    },
+    {
+     "claim": "Context: the Gulf of America (Gulf of Mexico); National Seashore keeps 66 miles wild; rangers release hatchling sea turtles each summer",
+     "result": "ok",
+     "source": "https://www.nps.gov/pais/index.htm",
+     "note": "NPS: 'Protecting sixty-six miles of wild coastline along the Gulf of America'; hatchling releases 'a popular activity in the mid-summer'. Naming rule followed (US name first, the old name in brackets)."
+    },
+    {
+     "claim": "Context: Mustang Island about 18 miles reaches north toward Port Aransas; Matagorda and Galveston islands farther up the coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mustang_Island",
+     "note": "'18 miles (29 km) long', 'from Corpus Christi to Port Aransas', its southern end joined by road to Padre Island. Matagorda and Galveston lie to the north-east along the coast."
+    }
+   ]
+  },
+  "994a7c5f01": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key the Colorado River: about 862 miles, the longest river that both rises and reaches the sea inside Texas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_River_(Texas)",
+     "note": "Wikipedia: 'approximately 862-mile-long', 'the longest river with both its source and its mouth within Texas' (USGS figure). Grokipedia: 862 mi, 'the longest such river in the state' (page read as data only; the fetch found only editor interface text, no reader instructions this time) (https://grokipedia.com/page/Colorado_River_(Texas)). The Texas Water Development Board ranks it 'The second longest river in Texas' and the Brazos 'the state's third longest' (https://www.twdb.texas.gov/surfacewater/rivers/river_basins/colorado/index.asp ; https://www.twdb.texas.gov/surfacewater/rivers/river_basins/brazos/index.asp), so the Colorado beats the Brazos by Texas's own count too. The record holds in every source reached (TSHA's Handbook refused the fetch)."
+    },
+    {
+     "claim": "From the dry plains south of Lubbock to the coast at Matagorda Bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_River_(Texas)",
+     "note": "'originates south of Lubbock, on the Llano Estacado near Lamesa' (Dawson County), 'emptying into Matagorda Bay on the Gulf of Mexico'; TWDB: 'flows from Dawson County to Matagorda Bay and the Gulf of Mexico'."
+    },
+    {
+     "claim": "Dams along it hold back the Highland Lakes; it flows through Austin",
+     "result": "ok",
+     "source": "https://www.lcra.org/water/highland-lakes-overview/",
+     "note": "LCRA: 'the six Highland Lakes and dams' (Buchanan, Inks, LBJ, Marble Falls, Travis, Austin); Wikipedia: Lady Bird Lake (once Town Lake) in Austin."
+    },
+    {
+     "claim": "Wrong choices Brazos, Trinity, Guadalupe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trinity_River_(Texas)",
+     "note": "None flows through Austin or holds the Highland Lakes. The Trinity (710 mi) and the Guadalupe (230 mi, https://en.wikipedia.org/wiki/Guadalupe_River_(Texas)) rise and end in Texas but are shorter; the Brazos is ranked below the Colorado by TWDB and, by Wikipedia, has its headwater in New Mexico."
+    },
+    {
+     "claim": "Context: the Colorado of Texas shares only its name, Spanish for 'reddish', with the Grand Canyon's river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colorado_River_(Texas)",
+     "note": "Name 'red' or 'reddish' river in Spanish; a different river from the Colorado of the Grand Canyon."
+    },
+    {
+     "claim": "Context: 'The Brazos, about 1,280 miles from the head of a dry draw in New Mexico, does not rise inside Texas'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Brazos_River",
+     "note": "True only when a river is measured from its farthest headwater: Wikipedia gives 1,280 mi from the head of Blackwater Draw, Roosevelt County, New Mexico. But the Brazos proper begins where the Salt Fork and Double Mountain Fork meet in Stonewall County, Texas, and both forks 'rise on the high plains of the Llano Estacado' (Wikipedia; TWDB: it 'flows from the confluence of its Salt and Double Mountain forks in Stonewall County'), running 840 mi from there. Fix, true for every source: 'The Brazos is longer only when measured from the head of a dry draw in New Mexico (about 1,280 miles); from where its forks meet in Texas it runs about 840 miles.' The key is unaffected either way."
+    },
+    {
+     "claim": "Context: the Trinity flows through Fort Worth and Dallas; the Guadalupe winds through the Hill Country to San Antonio Bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trinity_River_(Texas)",
+     "note": "Trinity: West Fork through Fort Worth, forks join at Dallas, empties into Trinity Bay. Guadalupe: rises in Kerr County in the Texas Hill Country, empties into San Antonio Bay."
+    }
+   ]
+  }
+ },
+ "unit_notes": "6 ok, 1 error (Llano Estacado: the stem puts its 32,000 sq mi in 'the Texas Panhandle and eastern New Mexico', but the Texas part runs south past Lubbock to Midland and Odessa; say 'north-western Texas'), 2 uncertain (Galveston: 'deadliest natural disaster in US history' is the usual NOAA/Wikipedia/Grokipedia line, but Wikipedia's 1988 heat-wave estimate of 4,800 to 17,000 dead passes it, so 'the deadliest hurricane in US history' or 'by most counts' holds for every source; Colorado River: the context's 'the Brazos does not rise inside Texas' is true only by the farthest-headwater measure, TWDB and Wikipedia have the Brazos proper begin at its forks in Texas). Records checked: El Paso nearer San Diego (627 mi) than Beaumont (741 mi) by great-circle; Guadalupe Peak 8,751 ft in NPS, Wikipedia (NAVD 88) and Grokipedia; Padre's record is hedged 'often called' and holds; the Colorado as the longest river rising and ending in Texas holds in Wikipedia, Grokipedia and TWDB's ranking. Optional polish: round El Capitan to 'about 8,100' and Emory Peak to 'about 7,800' feet (sources differ by up to 21 ft). No latitude or longitude degrees in any stem, choice or context; the gulf is named the Gulf of America (Gulf of Mexico). WebSearch's shared allowance ran out at the first search, so every check used WebFetch on direct pages; TSHA's Handbook and NOAA/NHC pages refused or were not found, and the CIA World Factbook was not used. Grokipedia pages were read as data only."
+}
