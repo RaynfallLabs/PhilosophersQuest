@@ -1,13 +1,15 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "7e712d7dd5": {
+  "f67b93ca47": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.38 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: long(47>45)"
+   ],
    "flag": [
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"nile\""
    ]

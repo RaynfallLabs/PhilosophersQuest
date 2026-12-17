@@ -1,0 +1,77 @@
+{
+ "unit": "great-mountains-of-the-world",
+ "questions": {
+  "99219c7dff": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'between the plains of India and the high Tibetan Plateau' hands over kinds-of-land-and-water's plateau key: that stem describes Tibet's high, flat land and asks 'What is such a high, flat land called?' This is the lead's precedent (a context must not name another unit's key: Cape Cod not naming Cape Hatteras).",
+     "fix": "'between the plains of India and the high land of Tibet, and Mount Everest is among their peaks.'"
+    }
+   ]
+  },
+  "1ff2e24a51": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "71f9259061": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says 'South America', and two of the three wrong choices are ranges the bank's own T1 final (regions-of-the-united-states) places in the United States: the Rockies (Denver) and the Appalachians (the Smokies). A child who knows only that they are American drops both, leaving the Andes against the Sierra Madre. The gate's toddler FLAG 'andes' stands.",
+     "fix": "Replace 'the Rockies' and 'the Appalachians' with 'the Pyrenees' and 'the Carpathians', ranges a 10-year-old cannot place by sound. Keep 'the Sierra Madre', the Spanish-named lure. Context: 'The Sierra Madre ranges rise in Mexico, the Pyrenees divide Spain from France, and the Carpathians curve across eastern Europe.' Avoid 'the Sierra Nevada' (the Sierra Nevada de Merida is part of Venezuela's Andes) and the Great Dividing Range (T2 australia keys it)."
+    }
+   ]
+  },
+  "24cf730928": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1453aef0c2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'A road tunnel 11.6 km (7 miles) long runs right under it' puts the tunnel beneath Mont Blanc's summit. It runs under the Mont Blanc massif, almost beneath the Aiguille du Midi, about 5 km from the summit (the factcheck logs this as its one error).",
+     "fix": "'A road tunnel 11.6 km (7 miles) long runs deep under the mountains around it, so drivers cross from one country into the other inside the rock.'"
+    }
+   ]
+  },
+  "9cef7b9d4b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2dfabad441": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem puts the range 'in Morocco' and 'across north-west Africa', so 'the Alps', a range nearly every 10-year-old knows is in Europe (famous-countries' final Italy context places them on the boot), drops out at once. That leaves the Atlas against the Hoggar, with the Pyrenees as the only other live lure.",
+     "fix": "Replace 'the Alps' with 'the Tibesti Mountains'. Context: 'The Hoggar and the Tibesti rise inside the Sahara, in Algeria and Chad, and the Pyrenees divide Spain from France.'"
+    }
+   ]
+  },
+  "9a5f9cefc1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'keeps a cap of snow and ice all year' is true today, but the summit ice is shrinking toward loss within decades (T3 africas-land-and-waters keys the shrinking). The lead's ruling on facts that may soon change applies; 'all year' will date first.",
+     "fix": "'Even so, its summit, about 5,900 m (19,300 ft) up, wears a cap of snow and ice.'"
+    }
+   ]
+  },
+  "113b56d966": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions on nine mountains or ranges, one fact each: places 1 and land 8, as planned. Every point of the scope is keyed: the Himalayas, Everest's Nepal-China border, the Andes, Aconcagua's record, Mont Blanc's France-Italy border, the Urals as the Europe-Asia line, the Atlas, Kilimanjaro and Kosciuszko. No answer is keyed twice. not_here is respected: no K2, no first ascents, no Elbrus, Kilimanjaro's shrinking ice not keyed, and nothing on how the Himalaya rose. Every stem has a hook. Mount McKinley (Denali) follows the names ruling. Contested: Everest's border is given as Nepal and China, with 'the Tibet region of China' in the context (the lead's Nepal-China (Tibet) ruling). The Mont Blanc context reports the old summit-line disagreement as a plain fact, with no verdict. Both are neutral. FOUR FIXES, all medium: the Himalaya context naming the Tibetan Plateau (it hands over kinds-of-land-and-water's plateau key); the Andes' American lures; the Atlas' Alps; Mont Blanc's 'right under it' (factcheck error). Cross-unit: no fact is keyed by two of the three units judged together. T2 the-andes' final stem prints Aconcagua's record ('the highest mountain anywhere outside Asia') while asking its country. The lead sanctioned this, and T2 is met deeper, so it is accepted. The Atlas stem pairs the Sahara with north-west Africa, a clue in continents-and-oceans' final Africa stem, not its key; accepted. For the lead: lead_notes give this unit Mont Blanc's France-Italy border, but T2 the-british-isles-and-western-europe's scope still lists 'Mont Blanc on the French-Italian border' as its own. Strike it there before that unit is drafted. Names: the finals write 'the Himalaya' (india-and-the-monsoon, why-the-dry-places-are-dry, the-andes' Chimborazo stem) and kinds-of-land-and-water's plateau stem does too, while this unit keys 'the Himalayas'. Both forms are standard; keep the key, and let the card say both once. No singular they; no voice slips."
+}

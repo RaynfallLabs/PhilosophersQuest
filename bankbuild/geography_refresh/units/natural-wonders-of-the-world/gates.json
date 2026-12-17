@@ -1,0 +1,87 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "11d7c9f166": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "72b5e3d55b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
+   ],
+   "info": [
+    "voice: long(50>45)"
+   ],
+   "flag": []
+  },
+  "c83b28be3c": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [
+    "voice: long(56>45)"
+   ],
+   "flag": []
+  },
+  "d3a6cea716": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "220f46865b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.55 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ab53697207": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.44 > 1.30"
+   ],
+   "info": [
+    "voice: long(54>45)"
+   ],
+   "flag": []
+  },
+  "5c293a0970": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.64 > 1.30"
+   ],
+   "info": [
+    "voice: long(52>45)"
+   ],
+   "flag": []
+  },
+  "a977228431": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.25 > 1.30"
+   ],
+   "info": [
+    "voice: long(58>45)"
+   ],
+   "flag": []
+  },
+  "27ba08870b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.75 > 1.30"
+   ],
+   "info": [
+    "voice: long(47>45)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

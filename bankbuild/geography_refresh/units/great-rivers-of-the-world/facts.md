@@ -121,3 +121,6 @@ F26. Pakistan's name does not come from the river: Choudhry Rahmat Ali coined it
 - "More than the next seven largest rivers combined" (Grokipedia) is borderline on Wikipedia's own figures (the Ganges-Brahmaputra counted as one river and the Rio de la Plata change the sum): the context says "about five times the Congo's" instead.
 - Any exact length is never keyed: every river's length differs between surveys (the Nile 6,650 to 7,088 km; the Yangtze 6,236 to 6,380 km).
 - Shanghai's port as the world's busiest: true now (F10) but a record that can change; not used.
+
+## Added in the revision (2026-12-16)
+F27. New York and London lie about 5,570 km (about 3,460 miles) apart as the crow flies: 5,570 km by the great-circle (haversine) formula on Wikipedia's city coordinates (New York 40.71 N, 74.01 W; London 51.51 N, 0.13 W), and 5,540 to 5,567 km between the JFK and Heathrow airports by air-distance calculators (via search summary). So the Nile, about 6,650 km by the usual measure and longer by every survey (F1), laid out straight would reach farther than from New York to London. Sources: https://en.wikipedia.org/wiki/New_York_City (coordinates) ; https://en.wikipedia.org/wiki/London (coordinates) ; https://www.airmilescalculator.com/distance/jfk-to-lhr/ (5,567 km, 3,459 miles, via search summary; the page refused a direct fetch)

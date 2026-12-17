@@ -266,3 +266,11 @@ stays the place. T4 stays about 72% US ("keep it").
   the Caspian, Baikal, Victoria, Tanganyika and Titicaca. It does NOT key Lake
   Maracaibo (a wrong choice only), so T2 south-americas-great-falls-and-plains
   may key Maracaibo and its country after all.
+- **natural-wonders-of-the-world (T1)** keys Mexico by Paricutin (the volcano
+  born in a cornfield) and Rio de Janeiro by its harbour (Sugarloaf). T2's
+  Mexico unit may name Paricutin only as a hook and keys a deeper fact; T2's
+  South American cities unit keys Rio by something else (Christ the Redeemer
+  on Corcovado, Carnival, the favelas on its hills), never the harbour again.
+  It also keys Venezuela by Angel Falls, the Zambezi by Victoria Falls, Uluru
+  (Ayers Rock), the Dead Sea, the Great Barrier Reef, the Amazon rainforest and
+  Scandinavia by the northern lights.
