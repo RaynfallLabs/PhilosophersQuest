@@ -368,3 +368,10 @@ stays the place. T4 stays about 72% US ("keep it").
   swaps the Philippines for Laos in its Southeast Asia question
   (famous-countries' final context already calls the Philippines an island
   country of Southeast Asia); the Sudan question is dropped.
+- **Planned capitals:** T2 south-americas' Brasília question carries
+  Canberra, Islamabad and Abuja as wrong choices (all planned capitals). The
+  units that key those cities key them by another fact (Canberra's lake and
+  parliament, Islamabad below the Margalla Hills, Abuja's Aso Rock), never as
+  "a capital built from scratch". regions-of-the-world's context names Gabon
+  and Somalia as the ends of Africa south of the Sahara; T3's great-lines
+  unit does not key either by that.

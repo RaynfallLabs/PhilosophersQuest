@@ -49,13 +49,13 @@
    "tier": 2,
    "topic": "regions-of-the-world",
    "strand": "places",
-   "question": "The Nile flows north through Egypt, past the minarets of Cairo, and pours into the Mediterranean Sea. On most maps of the world's regions, which region holds Egypt?",
-   "answer": "Southwest Asia and North Africa",
+   "question": "The Nile flows north through Egypt, past the minarets of Cairo, and pours into the Mediterranean Sea. On most maps of the world's regions, where is Egypt grouped?",
+   "answer": "with Southwest Asia and North Africa",
    "choices": [
-    "Southwest Asia and North Africa",
-    "Africa south of the Sahara",
-    "Europe",
-    "South Asia"
+    "with Southwest Asia and North Africa",
+    "with Africa south of the Sahara",
+    "with Europe",
+    "with South Asia"
    ],
    "context": "Egypt stands in the north-east corner of Africa, yet most maps group it with the lands from Morocco to Iraq in Southwest Asia and North Africa, a region spread over two continents. The Sahara divides it and its North African neighbours from Kenya, Nigeria and the rest of Africa south of the Sahara, and Europe lies to the north, across the Mediterranean.",
    "facts": [
@@ -186,9 +186,9 @@
    "old_hash": "97d80b9b5f",
    "why": "Fact-check uncertain, judge low: national Naadam rules now require jockeys of at least seven (Grokipedia), so 'jockeys as young as five' may no longer hold; the stem says 'ridden by child jockeys', true in every source (F33). Key, choices and context unchanged."
   },
-  "4d4de55f4f": {
+  "0df72f4155": {
    "old_hash": "4d4de55f4f",
-   "why": "Judge (medium, tell): with the Nile pouring into the Mediterranean and Egypt known to be in Africa, 'Southeast Asia' was dead; it becomes 'Europe', the honest lure for a land on the Mediterranean (no list puts Egypt in Europe; F34). Context (fact-check uncertain, judge low): 'its northern neighbours' read as lands north of Egypt, where there is only sea; now 'its North African neighbours', plus a line on Europe across the sea. Stem and key unchanged."
+   "why": "Judge (medium, tell): with the Nile pouring into the Mediterranean and Egypt known to be in Africa, 'Southeast Asia' was dead; it becomes Europe, the honest lure for a land on the Mediterranean (no list puts Egypt in Europe; F34). A bare 'Europe' fails the gate's choice-length rule beside the 31-letter key, so the question now asks 'where is Egypt grouped?' and every choice reads 'with ...' (same fact, same region keyed). Context (fact-check uncertain, judge low): 'its northern neighbours' read as lands north of Egypt, where there is only sea; now 'its North African neighbours', plus a line on Europe across the sea."
   },
   "409a3ce4d8": {
    "old_hash": "7e3eb3f0b0",

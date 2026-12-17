@@ -1,0 +1,40 @@
+{
+ "unit": "regions-of-the-world",
+ "questions": {
+  "87a9452eed": {
+   "verdict": "pass",
+   "why": "Old fact issue fixed: 'ridden by child jockeys' is true in every source (Wikipedia: children from 5 to 13 ride; Grokipedia adds a national minimum of seven, which the stem no longer contradicts). Re-checked: the three games of men are wrestling, archery and horse racing; the races are cross-country, 15 to 30 km; the national Naadam fills Ulaanbaatar's stadium from 11 to 13 July (Wikipedia). East Asia includes Mongolia; the only other grouping, Central Asia, is not offered (Wikipedia), so one answer. The context's 'between Russia and China' restates T1 living-with-the-land's hook in a T2 context, met after T1: not a handover.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Naadam",
+    "https://en.wikipedia.org/wiki/East_Asia",
+    "https://grokipedia.com/page/Naadam"
+   ]
+  },
+  "0df72f4155": {
+   "verdict": "pass",
+   "why": "Old tell fixed: dead 'Southeast Asia' is now 'with Europe', the honest lure across the Mediterranean, beside 'Africa south of the Sahara'; since the key region spans two continents, 'with South Asia' is weak but not ruled out by the stem. The 'with ...' form keeps the choices parallel. Re-checked: Egypt is excluded from Sub-Saharan Africa and North Africa is grouped with the Middle East as MENA (Wikipedia); Grokipedia lists Egypt in MENA's North Africa (Nile Valley), also called SWANA, a region spanning two continents. Context's 'North African neighbours' fixes the old misreading, and Europe lies north across the Mediterranean. Cairo's minarets are famous-countries' T1 key used as a hook at T2, which lead_notes allows.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
+    "https://grokipedia.com/page/Middle_East_and_North_Africa"
+   ]
+  },
+  "409a3ce4d8": {
+   "verdict": "pass",
+   "why": "Old lane issue fixed: the Philippines (called Southeast Asian in famous-countries' T1 context) has left the block, and the globe's batik stem no longer says 'Southeast Asian'; Songkran now leads, and the context no longer echoes Q1's and Q2's regions. Re-checked: Thailand, Cambodia and Malaysia are among Southeast Asia's eleven countries; the region joins the Indochina and Malay peninsulas to islands between the Indian and Pacific oceans and 'approaches the Arafura Sea near Australia' (Grokipedia); Songkran is the Thai New Year, 13 to 15 April, with water thrown in the streets. On a map that shows East Asia and Southeast Asia as separate regions, only Southeast Asia fits. Note for the lead (mild, not a fail): other banks still call the block's countries Southeast Asian in passing: economics T1's Sowell context ('the overseas Chinese communities of Southeast Asia', after a stem naming Malaysia and Thailand), cooking T1's pad thai and fish-sauce contexts (Thailand), cooking T2's durian context (Malaysia) and cooking T2's Laos stem ('one small Southeast Asian country', with Thailand and Cambodia as choices). The reviser's reason for refusing Laos applies to Thailand and Cambodia too, but every possible block is touched somewhere, so the leak is let stand.",
+   "sources": [
+    "https://grokipedia.com/page/Southeast_Asia",
+    "https://grokipedia.com/page/Songkran"
+   ]
+  },
+  "7f81f21134": {
+   "verdict": "pass",
+   "why": "Old hook issue fixed: the Serengeti's great herds and Victoria Falls' spray give the region named places; neither T1 key is handed over (natural-wonders' Zambezi and natural-regions' savanna are not named) and no animal fact is keyed. Re-checked: the Serengeti lies in northern Tanzania, home of the largest land-mammal migration (Grokipedia); Victoria Falls lies on the Zambezi between Zambia and Zimbabwe, its spray seen up to about 50 km away (Grokipedia). Old context errors fixed: Wikipedia counts 49 countries and says the count varies from 46 to 48 by organisation (UNDP 46), so 'depending on which list is read' is right; the Europe count is gone. 'More than any other' holds (Europe, without Russia and its neighbours, has about 40). The equator crosses it, the Atlantic washes its west and the Indian Ocean its east; Southwest Asia and North Africa holds no land on the equator; South America's west coast is Pacific. Note for the lead: the context's 'from Gabon on the Atlantic to Somalia' (unchanged in substance) names two equator crossings that T3 the-great-lines-across-africa-and-asia's scope lists to key; trim it if that unit keys either.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
+    "https://grokipedia.com/page/Serengeti",
+    "https://grokipedia.com/page/Victoria_Falls",
+    "https://en.wikipedia.org/wiki/Equator"
+   ]
+  }
+ }
+}
