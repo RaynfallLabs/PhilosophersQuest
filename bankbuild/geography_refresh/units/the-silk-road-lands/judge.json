@@ -1,0 +1,141 @@
+{
+ "unit": "the-silk-road-lands",
+ "questions": {
+  "0c4f149fb0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Context: 'The Wakhan Corridor is a thin strip of Afghanistan reaching east to China' states what a later countries-and-shapes unit may key (the Wakhan as Afghanistan's panhandle).",
+     "fix": "Lead to check the T5 plan; if the Wakhan is keyed there, trim to 'The Wakhan Corridor lies far to the south-west in the Pamirs'."
+    }
+   ]
+  },
+  "d5e190442d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Naming rule: 'Kucha' (choice and context) is the familiar form; the US standard name is Kuqa.",
+     "fix": "'Kuqa (Kucha)' in the choice and in the context ('Kuqa (Kucha) stands on the northern edge of the Tarim Basin')."
+    }
+   ]
+  },
+  "0d7cde8f25": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Naming rule: the key 'Kashgar' is the familiar form, and the context reverses the lead's order ('Kashgar (Kashi)'). The US standard name is Kashi.",
+     "fix": "Key 'Kashi (Kashgar)'; context 'Kashi (Kashgar), one of the westernmost cities of China, ...'."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Naming rule: the choice 'Yarkand' (and the context's 'Yarkand and Hotan') uses the familiar form; the US standard name is Shache.",
+     "fix": "'Shache (Yarkand)' in the choice and the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'watered by a river from the mountains to its south-west'; the fact-checker's sources bring the Kashgar River from the west.",
+     "fix": "'watered by rivers from the mountains to its west'."
+    }
+   ]
+  },
+  "5098bcdd6b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'their highest peak, Kongur Tagh in China, rises about 7,650 m' states as settled a point the fact-checker marks disputed (many count Kongur Tagh in the Kunlun, which makes Ismoil Somoni Peak, about 7,495 m in Tajikistan, the Pamirs' highest).",
+     "fix": "'their highest peaks, Kongur Tagh in China and Ismoil Somoni Peak in Tajikistan, rise above 7,400 m'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Stem: 'the first land ever to bear that name' goes a step past Wood's 1838 report, which records the local name rather than proving it was the first.",
+     "fix": "'the first land known to bear that name', or 'the land that first bore that name in English'."
+    }
+   ]
+  },
+  "c4ef77ab83": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Naming rule: the fact-checker found the US standard name of the river is Zeravshan, with Zarafshan a variant; by the lead's rule the standard name goes first.",
+     "fix": "Key 'the Zeravshan (Zarafshan)', and 'the Zeravshan' in the context (the glacier too), unless the lead rules that Zarafshan stands."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Stem: 'Samarkand, a great oasis city of the Silk Road in Uzbekistan' prints the city's country, which a T2 unit on Russia's neighbours may key.",
+     "fix": "Lead to check when that unit is planned; 'in Central Asia' would serve here."
+    }
+   ]
+  },
+  "5b1d7762c9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "high",
+     "what": "Contested ground stated as settled: the stem's 'from Pakistan into China' and 'crosses the border between Pakistan and China', and the context's 'crosses from Pakistan into China's Xinjiang'. The Hunza valley and the Khunjerab lie in the part of Kashmir that Pakistan administers, so the line is not a settled Pakistan-China border.",
+     "fix": "Stem: 'The Karakoram Highway, which some call the Eighth Wonder of the World, winds about 1,300 km north from the plains of Pakistan up the valleys of the Indus and the Hunza into China's Xinjiang, and hundreds of workers died building it. At its highest point it crosses into China through a pass about 4,700 m up, one of the highest paved border crossings on Earth. Which pass is it?' Context: 'The Khunjerab Pass, about 4,693 m up in the Karakoram, is where the highway enters China's Xinjiang from the part of Kashmir that Pakistan administers; the road was finished in 1979.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'the highest paved border crossing on Earth' (stem and hook) is not safe: the fact-checker found the San Francisco Pass in the Andes, about 4,726 m, is paved and higher.",
+     "fix": "'one of the highest paved border crossings on Earth', in the stem and the hook."
+    }
+   ]
+  },
+  "fa74f92123": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Cross-unit: the context's 'the Salang Pass climbs about 3,900 m over the Hindu Kush north of Kabul' hands over the FINAL the-middle-east key (the Hindu Kush, whose stem says the main road north from the capital tunnels through it).",
+     "fix": "'and the Salang Pass lies far to the north, beyond Kabul.' (no range, no tunnel)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'a railway with 34 tunnels and 92 bridges'; the fact-checker's source counts 92 bridges and culverts.",
+     "fix": "'34 tunnels and 92 bridges and culverts'."
+    }
+   ]
+  },
+  "5c1fa0bcf6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Naming: the fact-checker could not confirm whether the US uses Khiva as a conventional name (like Samarkand and Bukhara) or only the standard Xiva.",
+     "fix": "Lead to check; if Xiva is the only US name, the key becomes 'Xiva (Khiva)'."
+    }
+   ]
+  },
+  "026d5e72d5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Some 15 million people' sits at the low end; sources run from about 15 to 18 million.",
+     "fix": "'More than 15 million people'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine places: two corridors and passes of China's west, three oases, the Pamirs, a river, two passes and a valley; each keys the place with its hook (karez, the Sunday market, Bam-i-Duniah, the spreader of gold, the Eighth Wonder, the Itchan Kala). Overlap with the-roof-of-the-world is clean: this unit keys the Pamirs (the first land called the Roof of the World) and the Khunjerab Pass; the roof unit keys the Karakoram by K2 and the Tibetan Plateau as the Third Pole, never as the Roof of the World, so no fact is keyed twice and no stem hands the other's key over. Naming is the main work: apply the lead's rule to Kashi (Kashgar), Shache (Yarkand), Kuqa (Kucha) and, by the fact-checker's finding, the Zeravshan (Zarafshan); Samarkand, Bukhara, Tashkent, Turpan, Hotan, the Khyber and the Amu Darya stand; Khiva is for the lead to confirm. Contested ground: the Khunjerab question is the only line that breaks the rule and must lose its 'Pakistan and China' border wording; Xinjiang and Tibet are otherwise named without comment. Cross-unit: the Khyber context's Salang line gives away the-middle-east's Hindu Kush key. No degree numbers; no line takes history's lane (caravans and invaders appear only as why the land mattered)."
+}

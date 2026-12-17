@@ -1,0 +1,165 @@
+{
+ "unit": "climate-regions-of-the-world",
+ "questions": {
+  "82824343bb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "The hook (Kisangani, the last port for riverboats coming up the Congo from Kinshasa, beside the Boyoma Falls) appears in neither the stem nor the context, so nothing memorable about the place is taught.",
+     "fix": "Open the context with it: 'Kisangani, where riverboats coming up the Congo from Kinshasa end their run below the Boyoma Falls, lies a little north of the equator ...'."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Cross-unit: the context's 'May to September in Darwin' states the FINAL T2 climates-of-australia-the-pacific-and-canada key, whose stem gives the Dry as 'from about May to September'.",
+     "fix": "Drop Darwin's months: '... about November to March in Kano and December to April in Mumbai, and Darwin has its long Dry each winter.' Or swap Darwin for a city no unit keys."
+    }
+   ]
+  },
+  "a86a656792": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Ruling 3 broken: the stem restates the region's definition (warm near 25°C every month, rain even in the drier months, the City of Rain) and asks its bare label, and 'City of Rain' echoes the key's own word 'wet'. It also repeats Kisangani's lesson (warm all year, no month dry), so the unit keys tropical wet twice.",
+     "fix": "Re-key to a place, on a region the unit has not keyed: give a place's evidence and hook and ask for the city, as the Kisangani and Venice questions do. Best is a place in the marine west coast or the tropical wet and dry region on a fact no unit keys yet. If Bogor is kept, ask the place, not the label, for example Bogor's evidence and 'Which other city of South-East Asia lies in the same climate region?' with Kuala Lumpur against cities with a long dry season (sourced)."
+    }
+   ]
+  },
+  "c453da8830": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Dead choice: 'Lhasa'. The stem says both cities average about 29°C in July; Lhasa, about 3,650 m up (the-roof-of-the-world teaches it at this tier), is far cooler. The context's 'Lhasa, high in Tibet' also points at that unit's Lhasa key.",
+     "fix": "Replace Lhasa with a wet, hot city about as far north as Houston, such as Wuhan or Lahore (sourced), and drop Lhasa from the context."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Within-unit: the Shanghai question prints Shanghai's rain (every month, about 1,340 mm), so a student who met it strikes Shanghai here at once.",
+     "fix": "Replace Shanghai too (the choices become Cairo, New Delhi and two wet cities near the same latitude), and drop Shanghai's figure from the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Naming: the context's 'near the Gulf of Mexico' uses the old name alone; the US government's name goes first.",
+     "fix": "'near the Gulf of America (Gulf of Mexico)'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Within-unit: the context's 'Houston ... lies in the humid subtropical region' tells a reader that the Gulf coast is humid subtropical, a hint for the Shanghai question's New Orleans.",
+     "fix": "End the sentence at 'while Houston, near the Gulf of America (Gulf of Mexico), gets rain in every month'."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The gate's no_toddler_recall flag on 'Cairo' is cleared: the key is the desert-rain contrast with Houston, not the name, and it is a different fact from T1 famous-countries' Cairo key.",
+     "fix": "Let stand."
+    }
+   ]
+  },
+  "bbd39851b5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'whirling dervishes still perform their dance there' makes the sema, a Sufi ceremony of prayer, sound like a show dance.",
+     "fix": "'still perform the sema, their whirling ceremony of prayer, there'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'called the granary of Turkey' uses the familiar name alone.",
+     "fix": "'called the granary of Türkiye'."
+    }
+   ]
+  },
+  "08ad140b09": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Dead choice: 'Phoenix', a desert city, against a stem that has rain in every month and 1,340 mm a year; 'Los Angeles' is nearly as weak (dry summers).",
+     "fix": "Replace Phoenix with a wetter city of the humid continental region, such as Boston or Chicago (sourced: rain in every month, muggy summers, cold winters). Avoid Seattle, two T1 units' key. Context: 'Boston averages about ... in January'."
+    }
+   ]
+  },
+  "863700deb2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Cross-unit: the context's 'Sapporo, on Hokkaido in the far north, has the snowy winters' points at the FINAL japan-and-korea key (Sapporo, its five metres of snow, on Hokkaido).",
+     "fix": "'Japan's far north, on Hokkaido, has the snowy winters of the humid continental region' (no city)."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Within-unit: the context's 'which covers southern Japan, southern China and the south-eastern United States' hands over the Shanghai question's key (an American city in Shanghai's region).",
+     "fix": "'which covers southern Japan and the eastern sides of other continents in the same belt' (no US region)."
+    }
+   ]
+  },
+  "320a0c346d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only northern city among the choices, and the stem's 'snow there is not unusual in winter' points north, so a student can pick Venice by map alone.",
+     "fix": "Replace Palermo or Naples with a northern city of the Mediterranean region, such as Genoa (sourced: dry summers, snow rare), so the choice rests on the rain pattern. Avoid Milan or Trieste, which share Venice's region."
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The canals, the hook, appear only in the context; the stem says only 'One of its famous cities'.",
+     "fix": "Let stand, or 'One of its famous cities, built on islands in a lagoon, gets rain ...' if the stem's budget allows."
+    }
+   ]
+  },
+  "22e041f667": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Dead choice: 'humid subtropical' for a city whose January averages about -17°C.",
+     "fix": "Replace it with 'steppe' (Harbin's winters are dry, so it tempts) or 'marine west coast'."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Within-unit: the context's 'Venice, with its mild winters, lies in the humid subtropical region' hands over the Venice question's key to anyone who knows that region has rain in every season.",
+     "fix": "End the context at '... and from the treeless tundra.'"
+    }
+   ]
+  },
+  "a98e158f9b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The choices' tags decide it: 'Winnipeg, on the prairies' is struck by the stem's forests, and 'Vancouver, on the Pacific coast' by its bitter winters (T2 keys Vancouver's mild Pacific air), leaving a two-way choice.",
+     "fix": "Neutral tags: 'Yellowknife, Northwest Territories', 'Iqaluit, Nunavut', 'Winnipeg, Manitoba', and for the fourth a humid-continental city such as 'Edmonton, Alberta' or 'Ottawa, Ontario' (sourced)."
+    },
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "The stem holds nothing about the city; its hook (the northern lights, the Snowking's snow castle) is only in the context, so the answer rests on the region alone.",
+     "fix": "Add the hook to the stem: '... Which Canadian city, famous for its northern lights, lies within it?' (or the snow castle)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on the world's climate regions by place, as map line G7.C1 asks; no degree numbers, and the tone is descriptive throughout, with no alarm. Ruling 3: Konya, Tokyo and Harbin ask a label from a place's own numbers and hook, which stands; Bogor restates the definition and must be re-keyed (high). Balance: humid subtropical carries three questions (Shanghai to New Orleans, Tokyo, Venice) and Houston's context line, and tropical wet two (Kisangani, Bogor), while marine west coast, tropical wet and dry, Mediterranean (only a contrast), tundra, ice cap and highland are never keyed; Bogor's slot should go to one of these (highland is close to T2 climates-of-latin-america's tierra zones, so marine west coast or tropical wet and dry first). Cross-unit leaks to fix: Darwin's months (T2 Australia), Sapporo (japan-and-korea), Lhasa as a dead choice that also points at the-roof-of-the-world's key. Within-unit leaks: Tokyo's context gives the Shanghai key, Harbin's gives the Venice key, Shanghai's stem kills Shanghai in the Cairo question. The gate's Cairo and Venice answer collisions are different facts from T1's keys and stand, as the lead allows. Naming: the Gulf of America (Gulf of Mexico) and Türkiye throughout."
+}
