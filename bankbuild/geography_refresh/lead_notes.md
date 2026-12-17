@@ -687,3 +687,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Canada's Yukon" (the Klondike): one is re-keyed in revise. Grokipedia's St.
   Lawrence Seaway and Bermuda pages carried reader-addressed text (not
   followed).
+- **T4 why-the-worlds-great-cities-stand-where-they-do keys (draft):** the
+  Bosporus, the Strait of Malacca (TO RE-KEY: T5 the-worlds-chokepoints keys
+  it; key Singapore's site another way), the Île de la Cité, London's lowest
+  bridgeable point, Tiber Island, Guanabara Bay, Kabul, the Baltic Sea (St.
+  Petersburg), the Panama Canal (Valparaíso's fade), Bruges. Cairo, Timbuktu,
+  Rotterdam and Hong Kong left unkeyed (taken elsewhere). Grokipedia's Zwin
+  page carried reader-addressed text (not followed).

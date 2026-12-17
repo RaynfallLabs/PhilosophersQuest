@@ -1,0 +1,165 @@
+{
+ "unit": "maps-that-show-change",
+ "questions": {
+  "a399023787": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The stem's 'Muslims and Christians in roughly equal numbers' and the context's 'often divided roughly evenly' are the 1963 census picture. The one large modern survey of south-west Nigeria (Nolte et al., African Affairs 2016) found about two Christians to one Muslim. This is the fact-check's error, still in the draft.",
+     "fix": "Stem: 'In one great language region the faith map shows large numbers of both Muslims and Christians, and a single family often holds members of both faiths, who share each other's festivals.' Context: 'Yoruba speakers include many Muslims and many Christians, so the two maps laid together show a mixed region there.' Keep the family-and-festivals clause: once 'equal' goes, it is what keeps the key unique, since the Hausa-speaking north also has Christian minorities. Keep both faiths told evenly, as now."
+    }
+   ]
+  },
+  "d396a8b71d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the line of the Arctic Circle' is a weak choice: a line of latitude has no lights of its own. The stem's verb 'linking Omsk, Novosibirsk and Irkutsk' also points at a route that joins towns, which only the railway (and at a stretch a river) is. So a student who reasons only that lights mean towns on a route can pick the key.",
+     "fix": "Write 'through Omsk, Novosibirsk and Irkutsk' for 'linking'. Swap 'the line of the Arctic Circle' for another real line that runs east toward the Pacific but misses the three cities, such as 'the course of the Amur River' (source it)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T2 climates-of-europe-and-russia's final Yakutsk context calls Novosibirsk, Krasnoyarsk and Irkutsk 'Siberian cities'. That is a mild pointer at 'Trans-Siberian' for a player who has met it. The Arctic coast and the Lena are Siberian too, so it decides nothing.",
+     "fix": "Let stand. Keep 'Siberia' out of this stem and context, as now."
+    }
+   ]
+  },
+  "c8c59536c3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The strand is 'maps', but the key (where the water comes from) is not read from the image: the green circles are the hook. Two of the four choices are groundwater, a pair a test-wise student picks from, but the other two stay live (Saudi desalination is famous).",
+     "fix": "Let stand as the lead listed it (fossil groundwater, Wadi as Sirhan's circles), or tag the strand 'people'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T4 the-great-plains (no questions yet) will key the Ogallala under the plains' pivot circles, 'drawn faster than it refills': the same picture and lesson in another place.",
+     "fix": "No change here. The great-plains judge should check that it keys the Ogallala's place, not 'water stored long ago'."
+    }
+   ]
+  },
+  "b72fd1e813": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The context puts the Toshka Lakes 'about 50 km south-west of Lake Nasser'. They lie WEST of it: the fact-check worked it from coordinates and Wikipedia's caption. The error is still in the draft.",
+     "fix": "'The Toshka Lakes formed in the Toshka Depression, in the desert west of Lake Nasser, the first in November 1998 and the westernmost in 2000-01, as Landsat and astronauts watched.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the Nile Delta's lakes' is a dead choice. The stem puts the new lakes in hollows of the Sahara west of a lake in southern Egypt, in bare desert, and every 7th grader knows the delta is the green north where the Nile meets the Mediterranean. Only three choices are live.",
+     "fix": "Swap it for a lake of Egypt's Western Desert that a student could take for a new one, such as 'the lakes of Siwa Oasis' (old salt lakes in a desert hollow; source it)."
+    }
+   ]
+  },
+  "d524b33c8a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The key and choice 'the Kubuqi' break the naming rule. The BGN's name is Kubqi Shamo (standard, with no conventional English form), so the rule writes 'the Kubqi Desert (Kubuqi)'. This is the fact-check's error, still in the draft.",
+     "fix": "Write the key 'the Kubqi Desert (Kubuqi)' and the context 'The Kubqi Desert (Kubuqi) covers...'. A bracketed key among three plain names would stand out, so write the others the same way: 'the Gobi Desert', 'the Taklimakan Desert (Taklamakan)' (BGN standard Taklimakan Shamo) and 'the Badain Jaran Desert'. Then the key is not the only one with brackets."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It is China's seventh-largest desert' rules out the Gobi and the Taklamakan for any student who knows they are China's giants, which leaves a coin toss between two unfamiliar names. A seventh-place rank is also a bare superlative that adds no wonder.",
+     "fix": "Drop the sentence. If a third hook is wanted, use one that rules nothing out, such as the willow cuttings set into the sand with jets of water (F19)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'willows, licorice and other shrubs': licorice is a perennial herb, and TIME calls the willows trees (fact-check, uncertain).",
+     "fix": "'willows, licorice and other plants'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says the Badain Jaran has 'dunes about 460 m high'. Grokipedia's body and Wikipedia give more than 500 m for the tallest.",
+     "fix": "'dunes some 500 m high, with more than a hundred lakes among them'."
+    }
+   ]
+  },
+  "eda20f52a5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The context's 'lost more than nine-tenths of its area between 1995 and 2013' is Grokipedia's VOLUME figure. NASA Earth Observatory measured about 70 percent of the AREA lost in the 14 years to 2016. The error is still in the draft.",
+     "fix": "'satellite measurements show it lost about seven-tenths of its area in the fourteen years to 2016' (or 'more than nine-tenths of its water between 1995 and 2013'). Keep the stem's 'at times to about a tenth of its former size', which the fact-check passed."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'In some summers': NASA's 'Red Lake Urmia' gives spring and early summer.",
+     "fix": "'In some springs and early summers', or 'At times'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context's 'the city of Urmia' breaks the naming rule: the BGN's standard name for the city is Orumiyeh (Urmia is a variant). Lake Urmia, the BGN's conventional name, is fine.",
+     "fix": "'between Tabriz and the lake's western shore', or 'Orumiyeh (Urmia)'."
+    }
+   ]
+  },
+  "adab27be23": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem telegraphs the key. 'atlases went on drawing it for most of a century' says the drawing stopped, which a range found higher or turned would not cause. 'where the range was drawn', after 'drew' and 'labelled', leans on the range being only ink. A test-wise student picks 'no mountain range at all' without knowing Binger's journey (reveal-staging).",
+     "fix": "'James Rennell, a British mapmaker, put a long range of mountains across West Africa on his map of 1798, the Mountains of Kong. Louis-Gustave Binger, a French officer, crossed the Kong country from 1887 to 1889. What did he find there?' Move the century of atlases to the context. ('the Kong country' also fixes 'that country', which can read as a nation.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'the high ground thought to part the Niger, the Senegal and the Volta' rests on Grokipedia's lead alone. Its own Rennell section and both Wikipedias say Rennell parted the Niger from the rivers running south to the Gulf of Guinea.",
+     "fix": "'Rennell had drawn them as the high ground thought to part the Niger from the rivers running south to the Gulf of Guinea'."
+    }
+   ]
+  },
+  "a680297a02": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem states the purpose (find one leather shop) and the key restates it ('each alley on the way to its door'). The three wrong choices are all large regional features, so the key is the only small-detail choice. A student who cannot read 1 to 5,000 against 1 to 5,000,000 still picks it. T1 reading-a-map (a map of one city) and T2 maps-that-show-one-theme (Rome's walking map of every narrow lane) have already taught 'small area, more detail', so the ratio, the one new skill here, is never needed.",
+     "fix": "Centre both maps on the tannery and add a small-detail wrong choice that the 1 to 5,000 map cannot hold because it lies off the page: 'Two maps centred on the old tannery fill pages of the same size, one drawn at 1 to 5,000,000 and one at 1 to 5,000. What can the 1 to 5,000 map show that the other cannot?' Choices: 'each alley on the way to the tannery', 'each alley of Rabat's old town as well', 'the whole road from Fès to Rabat', 'Morocco's coast on the Mediterranean'. Drop 'Suppose you want to find one leather shop'. Keep the donkeys and the car-free lanes as the hook, and keep the words large-scale and small-scale out."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'the Middle Atlas' (choice and context) breaks the naming rule: the BGN's standard name is Moyen Atlas, and Middle Atlas is a variant with no conventional form (fact-check, uncertain).",
+     "fix": "The lead's call: 'the Moyen Atlas (Middle Atlas)', or, if the rewrite above is taken, the choice drops out."
+    }
+   ]
+  },
+  "2f8017badc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "'ruled by Portugal until 1999' hands over the key: a handover date is history's ground. On its own it also rules out Hong Kong (Britain) and Goa (1961). With St. Paul's it turns the maps of 1912 and today, the unit's lesson, into decoration that no student needs to read.",
+     "fix": "Drop 'ruled by Portugal until 1999' from the stem (keep it in the context), so the place is found by its landmark and its changing map: 'One Asian port is famous for the Ruins of St. Paul's, a lone stone church front at the top of 68 steps. Maps from about 1912 show a small peninsula with separate islands to its south; today's maps show those islands joined into one by land built from the sea, and the territory more than twice as large. Which place is it?' Hong Kong (land won from the sea) and Goa (Portuguese churches) then stay live."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, all in the maps strand, cover the scope's kinds of evidence: thematic maps laid together (Nigeria), the night map (the Trans-Siberian), satellite images of change (Wadi as Sirhan, Toshka, the Kubqi, Urmia, Macau), an old map against today's (Kong) and choosing a scale (Fès). Macau replaces Pudong, as the lead allowed. No two questions key one fact, no latitude or longitude number appears, the change questions carry no alarm and no blame, and Nigeria is told evenly. The four high issues are the fact-check's errors still in the draft: Nigeria's 'roughly equal', Toshka's 'south-west', the Kubqi naming and Urmia's area figure. The unit's deeper weakness: three questions can be answered without reading the map or image. Macau falls to its handover date, Fès to the stated purpose and Kong to the staging. The reviser should make the map do the work in each. Cross-unit checks. T2 maps-that-show-one-theme keys 'large-scale' by Rome's walking map, and neither word appears here (good), but the Fès question teaches the same lesson unless the ratio decides it (see its fix). The Toshka stem names Lake Nasser without its dam, so T3 changing-the-land-in-africa-and-asia's key stays clear. The Nigeria stem's 'more than 500 languages' is also a hook in T3 peoples-and-languages-of-africa-and-asia's scope (a shared hook, not a key). The Sea of Galilee (T3 the-middle-east's key) stands only as a wrong choice, with no depth given. Other banks: the economics bank's Gödel on the Trans-Siberian, philosophy's Ibn Khaldun in Fez and the AI bank's Yoruba translator are other facts. No bank keys fossil water, the Toshka Lakes, the Kubqi, Urmia, Kong or Macau's reclamation. The suggested replacement choices (the Amur, Siwa's lakes, Rabat's alleys) are unsourced: the reviser sources them."
+}
