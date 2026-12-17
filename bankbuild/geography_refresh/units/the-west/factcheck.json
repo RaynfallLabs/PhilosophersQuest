@@ -53,6 +53,32 @@
    {"claim": "In 1932 it and a Canadian park next door became the world's first international peace park", "result": "ok", "source": "https://www.nps.gov/glac/learn/management/international-designations.htm", "note": "NPS and UNESCO: in 1932 Waterton Lakes (Alberta) and Glacier (Montana) formed the world's first International Peace Park."},
    {"claim": "Context: Waterton Lakes National Park is in Alberta, Canada", "result": "ok", "source": "https://grokipedia.com/page/Glacier_National_Park_(U.S.)", "note": ""},
    {"claim": "Wrong choices Yellowstone, Grand Teton (north-western Wyoming) and Rocky Mountain (north-central Colorado) all lie far to the south", "result": "ok", "source": "https://grokipedia.com/page/Grand_Teton_National_Park", "note": "Yellowstone's thin northern edge reaches Montana but is far from the Canadian border."}
+  ]},
+  "87e3bb24e5": {"verdict": "ok", "checks": [
+   {"claim": "Key: the Great Salt Lake lies in Utah (northern Utah)", "result": "ok", "source": "https://grokipedia.com/page/Great_Salt_Lake", "note": "'a shallow endorheic saline lake in northern Utah'."},
+   {"claim": "It has no outlet to the sea", "result": "ok", "source": "https://geology.utah.gov/popular/great-salt-lake/commonly-asked-questions/", "note": "Utah Geological Survey: high salt 'a result of the lake not having an outlet'."},
+   {"claim": "Its water is several times saltier than the ocean", "result": "ok", "source": "https://geology.utah.gov/popular/great-salt-lake/commonly-asked-questions/", "note": "UGS: 'typically several times that of the ocean'; Grokipedia: about three to eight times seawater. Salinity swings with lake level, but 'several times' is the survey's own wording."},
+   {"claim": "Swimmers float in it with hardly any effort", "result": "ok", "source": "https://geology.utah.gov/popular/great-salt-lake/commonly-asked-questions/", "note": "UGS: 'You can easily float in Great Salt Lake if the water is salty enough'."},
+   {"claim": "Context: near the capital, Salt Lake City", "result": "ok", "source": "https://grokipedia.com/page/Utah", "note": "Salt Lake City is Utah's capital and largest city, in the Salt Lake Valley near the lake."},
+   {"claim": "Context and wrong choices: Nevada to the west, Idaho to the north, Wyoming to the north-east; the lake is in none of them", "result": "ok", "source": "https://grokipedia.com/page/Utah", "note": "'bordered by Idaho to the north, Wyoming to the north and northeast ... Nevada to the west'."}
+  ]},
+  "6428934016": {"verdict": "ok", "checks": [
+   {"claim": "Key: Seattle, the biggest city in the Pacific Northwest", "result": "ok", "source": "https://en.wikipedia.org/wiki/Seattle", "note": "'the most populous city in the U.S. state of Washington and the Pacific Northwest region of North America' (784,777, 2025); it leads Vancouver BC and Portland by a wide margin, so the record is stable."},
+   {"claim": "The Space Needle is 605 feet tall with a saucer-shaped top holding an observation deck", "result": "ok", "source": "https://grokipedia.com/page/Space_Needle", "note": ""},
+   {"claim": "Built for a world's fair in 1962 (the Century 21 Exposition)", "result": "ok", "source": "https://grokipedia.com/page/Space_Needle", "note": "Built 1961-62 for the city's 1962 World's Fair."},
+   {"claim": "Its outline stands for the city's skyline", "result": "ok", "source": "https://grokipedia.com/page/Space_Needle", "note": "'the visual shorthand for the city's skyline'."},
+   {"claim": "Context: Seattle is not Washington's capital; Olympia is", "result": "ok", "source": "https://grokipedia.com/page/Washington_(state)", "note": ""},
+   {"claim": "Context and wrong choice: Portland is the biggest city in Oregon", "result": "ok", "source": "https://grokipedia.com/page/Portland,_Oregon", "note": ""},
+   {"claim": "Wrong choices Tacoma and Spokane are smaller Washington cities", "result": "ok", "source": "https://grokipedia.com/page/Washington_(state)", "note": "Tacoma 228,400; Spokane about 230,000 in the city core."}
+  ]},
+  "4d841e4885": {"verdict": "ok", "checks": [
+   {"claim": "Key: Juneau is Alaska's capital", "result": "ok", "source": "https://grokipedia.com/page/Juneau,_Alaska", "note": "Capital since 1906 (offices moved from Sitka)."},
+   {"claim": "The only state capital on the North American mainland that no road joins to the rest of the continent", "result": "ok", "source": "https://en.wikipedia.org/wiki/Juneau,_Alaska", "note": "Wikipedia word for word. (Grokipedia's looser 'only state capital without road access to the rest of its state' would also fit Honolulu; the stem's 'mainland' wording avoids that.)"},
+   {"claim": "People arrive by plane or by boat", "result": "ok", "source": "https://en.wikipedia.org/wiki/Juneau,_Alaska", "note": "'all goods coming in and out must be transported by plane or boat'."},
+   {"claim": "The Mendenhall Glacier ends in a lake, a short drive from downtown", "result": "ok", "source": "https://grokipedia.com/page/Mendenhall_Glacier", "note": "Ends at the northern end of Mendenhall Lake; the US Forest Service puts its visitor centre 12 miles from downtown (https://fs.usda.gov/r10/tongass/recreation/mendenhall-glacier-interpretive-visitor-center)."},
+   {"claim": "Context: in Southeast Alaska at the foot of steep mountains; began as a gold-mining camp in 1880", "result": "ok", "source": "https://en.wikipedia.org/wiki/Juneau,_Alaska", "note": "Along the Gastineau Channel at the base of Mount Juneau; town site marked 18 October 1880 and a mining camp sprang up."},
+   {"claim": "Context and wrong choice: Anchorage is Alaska's biggest city, joined to the state by highways, not the capital", "result": "ok", "source": "https://grokipedia.com/page/Anchorage,_Alaska", "note": "Glenn and Seward highways."},
+   {"claim": "Wrong choices Fairbanks and Sitka are not the capital", "result": "ok", "source": "https://en.wikipedia.org/wiki/Juneau,_Alaska", "note": "Fairbanks is Alaska's second city; Sitka was the capital until the offices moved in 1906, but is not today, and it lies on Baranof Island, not the mainland."}
   ]}
  },
- "unit_notes": ""}
+ "unit_notes": "8 ok, 1 uncertain. The one soft spot is a context line (96fb7ee4e4): 'by 1915 film companies such as Universal and Paramount had moved there' is Grokipedia's sentence but loose (Universal's 1915 studio, Universal City, lay just over the Cahuenga Pass outside Hollywood; Paramount was then a New York distributor and the Hollywood studio was Lasky's). The note gives a safe rewording. Time-bound figures: Old Faithful's interval (about 100 minutes, NPS 2025 median 102) drifts slowly; Seattle's lead in the Pacific Northwest is wide and stable."}

@@ -1,0 +1,91 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "e4bb406b6b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.40 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"russia\""
+   ]
+  },
+  "d33db86fc7": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.00 > 1.30"
+   ],
+   "info": [
+    "voice: long(49>45)"
+   ],
+   "flag": []
+  },
+  "248e72fc60": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.25 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "a52fe46b29": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"canberra\""
+   ]
+  },
+  "c5afaad537": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"london\""
+   ]
+  },
+  "0291b485ec": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "0c192239a2": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "05c5b54968": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [
+    "voice: long(51>45)"
+   ],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"cairo\""
+   ]
+  },
+  "d2ac5ba2e1": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+   ],
+   "info": [
+    "voice: long(48>45)"
+   ],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"beijing\""
+   ]
+  }
+ },
+ "n_fail": 0
+}
