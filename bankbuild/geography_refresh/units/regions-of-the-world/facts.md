@@ -24,7 +24,9 @@ of the Sahara, Guyana, Fiji, Suriname and French Guiana):
   Falls. Trivia keys Guyana for a Pokemon fact (Mew), a different fact. History
   keys Fijian chiefs' feasts and Cakobau (not used); history keys trans-Saharan
   trade and Great Zimbabwe (not used). Cooking keys Indonesia's Spice Islands
-  (not used: Indonesia's hook here is batik and the equator). Trivia keys the
+  (not used). T1 the-globe-and-its-great-lines keys Indonesia by its batik
+  and the equator, so no question here names Indonesia or batik (F9, F10 are
+  background for wrong choices only). Trivia keys the
   Great Pyramid's country (not used: Egypt's hook here is the Nile and Cairo's
   minarets, T1 keys used as hooks).
 - Refresh units: T1 famous-countries keys Cairo by its minarets and T1
@@ -42,7 +44,19 @@ of the Sahara, Guyana, Fiji, Suriname and French Guiana):
   Europe, and hands Latin America's name to this unit; T2
   new-zealand-and-the-pacific-islands keys Melanesia and Fiji's place in it
   (here only Fiji's world region); T5 regions-at-world-scale keys the
-  Maghreb, the Levant and "Middle East" as names (not used).
+  Maghreb, the Levant and "Middle East" as names (not used). T2
+  new-zealand-and-the-pacific-islands keys Papua New Guinea by its languages
+  and T5 great-landforms keys New Guinea's size (neither used: here New
+  Guinea is background only). T3 southeast-asia keys the
+  Philippines' islands, Petronas, Ha Long Bay, Tonle Sap and Bangkok, and T3
+  wonders keys Angkor Wat (none used); Songkran is claimed by no unit.
+- The Sahara is the answer of many units already, and every question here
+  that names "Africa south of the Sahara" would give it away, so no question
+  keys "the Sahara": the divide is keyed inside the Africa south of the Sahara
+  question (its northern edge on the desert's southern rim). Central America
+  as the narrow land between the Americas is handed over in T1 stems
+  (our-neighbours-canada-and-mexico, continents-and-oceans), so it is not
+  keyed here.
 
 ## Facts
 
@@ -59,7 +73,7 @@ F5. Pakistani truck art: "the elaborate hand-painted decorations on commercial t
 F6. East Asia "includes" China, Japan, Mongolia, North Korea, South Korea and Taiwan; "Mongolia is sometimes grouped with Central Asian countries" such as Kazakhstan; "Some scholars include Vietnam" (Wikipedia). Grokipedia's geography section calls Mongolia "a landlocked country in East Asia", "situated between Russia to the north and China to the south", with "predominantly steppe, desert, and mountainous terrain"; about half its people live in Ulaanbaatar. No list puts Mongolia in South Asia, Southeast Asia or Southwest Asia and North Africa. Sources: https://en.wikipedia.org/wiki/East_Asia ; https://grokipedia.com/page/Mongolia
 F7. Naadam is Mongolia's national festival, the "three games of men": wrestling, archery and horse racing; the National Naadam is held in Ulaanbaatar from 11 to 13 July; "Children from 5 to 13 are chosen as jockeys"; the horse races are "a cross-country event, with races 15–30 km long"; UNESCO inscribed Naadam on its intangible heritage list in 2010. Sources: https://grokipedia.com/page/Naadam ; https://en.wikipedia.org/wiki/Naadam
 
-### Southeast Asia and Indonesia
+### Southeast Asia (Indonesia as background)
 F8. Southeast Asia is "a subregion of Asia comprising eleven countries": Brunei, Cambodia, Indonesia, Laos, Malaysia, Burma (Myanmar), the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, with "mainland areas bordering China and India and extensive maritime territories" (Grokipedia). Vietnam is sometimes counted in East Asia (F6), so no question puts Vietnam in a block. Source: https://grokipedia.com/page/Southeast_Asia
 F9. Indonesia has "over 17,000 islands across Southeast Asia and Oceania", is "Straddling the equator", "stretching over 5,000 km across the equator", "an archipelagic nation in Southeast Asia between the Indian and Pacific Oceans" (Grokipedia). Because a part of it (New Guinea's west) is sometimes reckoned with Oceania, no question offers "Australia and the Pacific" as a wrong answer for Indonesia alone. The equator crosses the land of eleven states, Indonesia among them (Wikipedia). Sources: https://grokipedia.com/page/Indonesia ; https://en.wikipedia.org/wiki/Equator
 F10. Batik is "a technique of wax-resist dyeing applied to cloth"; its "most elaborate and iconic forms developed in Indonesia", reaching a peak in Java; "In 2009, Indonesian batik was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity." Source: https://grokipedia.com/page/Batik
@@ -89,15 +103,20 @@ F25. Guyana lies "on the northern mainland of South America" and "borders the No
 F26. The Caribbean Community (CARICOM) was established by the Treaty of Chaguaramas, signed on 4 July 1973 by Barbados, Guyana, Jamaica and Trinidad and Tobago; it is "Headquartered in Turkeyen, Greater Georgetown, Guyana"; its fifteen full members are Antigua and Barbuda, the Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Suriname, and Trinidad and Tobago (Grokipedia); Suriname has been a full member "since 1995" (Grokipedia, Suriname). Sources: https://grokipedia.com/page/Caribbean_Community ; https://grokipedia.com/page/Suriname
 F27. The West Indies cricket team represents "a group of mainly English-speaking countries and territories in the Caribbean region"; Guyana is among the sovereign states it represents, and Bourda in Georgetown "was the only Test ground in South America" until Providence was used (Wikipedia). Source: https://en.wikipedia.org/wiki/West_Indies_cricket_team
 F28. Kaieteur Falls is on the Potaro River in Kaieteur National Park, Guyana; its single drop is 226 m (741 ft), "about four and a half times the height of Niagara Falls" (Niagara 51 m), and it is "one of the most powerful single-drop waterfalls in the world" (Wikipedia; Grokipedia gives the same height and calls it "one of the world's most powerful single-drop waterfalls"). Sources: https://en.wikipedia.org/wiki/Kaieteur_Falls ; https://grokipedia.com/page/Kaieteur_Falls
-F29. Guyana's neighbours: Suriname, on "the northeastern Atlantic coast of South America", with Dutch as its official language, a CARICOM member since 1995 but not its seat and not a West Indies cricket nation (F26, F27); French Guiana is "an overseas department and single territorial collectivity of France", not an independent country, between Suriname and Brazil; Venezuela is the country of Angel Falls (T1 natural-wonders' key, named here only as a wrong choice). Sources: https://grokipedia.com/page/Suriname ; https://grokipedia.com/page/French_Guiana
+F29. Guyana's neighbours: Suriname, on "the northeastern Atlantic coast of South America", with Dutch as its official language, a CARICOM member since 1995 but not its seat and not a West Indies cricket nation (F26, F27); French Guiana is "an overseas department and single territorial collectivity of France", not an independent country, between Suriname and Brazil; Venezuela is the country of Angel Falls (T1 natural-wonders' key, named here only as a wrong choice). Belize is a full member of the Caribbean Community (F26) but stands on the Central American mainland (UN M49 "Central America"), not in South America, and does not play for the West Indies (F27). Sources: https://grokipedia.com/page/Suriname ; https://grokipedia.com/page/French_Guiana ; https://unstats.un.org/unsd/methodology/m49/
+F30. (Background, not keyed: T1 keys Indonesia.) Indonesia "is a country in Southeast Asia and Oceania, between the Indian and Pacific oceans" (Wikipedia); "over 17,000 islands across Southeast Asia and Oceania" (Grokipedia; the count is T3's key, not used). New Guinea lies in "Melanesia in the southwestern Pacific Ocean" and is "divided politically into roughly equal halves across a north–south line": Indonesia governs the western half (six provinces) and Papua New Guinea, an independent country, the eastern half (Wikipedia). Melanesia is part of Oceania, the region of Australia and the Pacific (F18). Papua New Guinea is not among Southeast Asia's eleven (F8); the Philippines and Malaysia hold no land on New Guinea. Sources: https://en.wikipedia.org/wiki/Indonesia ; https://en.wikipedia.org/wiki/New_Guinea ; https://grokipedia.com/page/Indonesia
+F31. Songkran is "the traditional Thai New Year festival, celebrated annually from April 13 to 15 across Thailand", "renowned worldwide for its playful water-throwing customs, where participants douse each other with water", rooted in pouring scented water over elders' hands; UNESCO inscribed it in 2023; Laos (Pi Mai), Cambodia (Chaul Chnam Thmey) and Burma (Myanmar) (Thingyan) keep new-year festivals of their own. Source: https://grokipedia.com/page/Songkran
+
+F32. Sudan at the divide: the UN's M49 scheme counts Sudan in "Northern Africa" (F3), while Grokipedia's Sub-Saharan Africa list includes "South Sudan, Sudan" and says "Debates arise over transitional states like Sudan and Mauritania, sometimes categorized variably due to cultural Arab influences or partial desert coverage, yet consistently grouped southward in most frameworks"; its exclusions name only "North African states such as Morocco, Algeria, Tunisia, Libya, and Egypt". Wikipedia: the Sahara is "an effective barrier that is interrupted only by the Nile in Sudan" (F13). Egypt is grouped with North Africa (F11, F12); Ethiopia and South Sudan lie in Africa south of the Sahara (Grokipedia's list; UN M49 "Eastern Africa"). The meeting of the Blue and White Nile at Khartoum is another unit's key and is not used. Sources: https://grokipedia.com/page/Sub-Saharan_Africa ; https://en.wikipedia.org/wiki/Sub-Saharan_Africa ; https://unstats.un.org/unsd/methodology/m49/
 
 ## Misconceptions a 6th grader brings (honest wrong choices)
 M1. Egypt is in Africa, so it must belong with Africa's other countries: most maps group it with Southwest Asia (F11, F12).
 M2. Pakistan, a big Muslim country beside Iran and Afghanistan, belongs to the Middle East; or the "-stan" countries all go together (Kazakhstan, Uzbekistan in Russia and its neighbours): Pakistan is South Asia's (F3, F4).
 M3. Mongolia, a land of nomads and desert, goes with the deserts of Southwest Asia, or with Southeast Asia: it is East Asia's on the common maps (F6). Because some books put it with Central Asia, "Russia and its neighbours" is never offered as a wrong choice for it.
-M4. Island countries all go together: Fiji with Southeast Asia's islands or the Caribbean's (F18, F19); Indonesia and the Philippines with the Pacific (F8, F9).
+M4. Island countries all go together: Fiji with Southeast Asia's islands or the Caribbean's (F18, F19); the Philippines with the Pacific (F8).
 M5. "Latin" America is named for latitude, for Roman rule, for people who speak Latin, or for Italian settlers: it is named for the languages that grew from Latin (F21-F23).
 M6. Every South American country is part of Latin America, and Guyana is a Caribbean island: Guyana stands on the South American mainland facing the Atlantic and is often grouped with the Caribbean (F25-F27). French Guiana is taken for a country (F29).
 M7. Mexico is in South America (F24). (Central America is not offered as the wrong answer: the UN counts Mexico in Central America, F3.)
 M8. The Atlas Mountains, the Nile or the Great Rift Valley divide Africa's north from its south: the Sahara does; the Nile is the one path through it (F13-F15).
 M9. Reading a map backwards: South America has the Atlantic on its east, not its west; Southwest Asia and North Africa reaches the Atlantic on Morocco's coast (F15) but no land of it lies on the equator (F16).
+M10. Every African country has one fixed region: Sudan, where the Nile crosses the Sahara, is counted with North Africa by the UN and with Africa south of the Sahara by most other lists (F32); Egypt, also on the Nile, is taken for the one in doubt (F11).

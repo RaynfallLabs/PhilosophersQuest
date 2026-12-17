@@ -1,0 +1,352 @@
+{
+ "unit": "regions-of-the-world",
+ "questions": {
+  "a3c7243d6d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Pakistan is in South Asia on the common region maps",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/ ; https://en.wikipedia.org/wiki/South_Asia",
+     "note": "UN M49 'Southern Asia'; Wikipedia's South Asia list includes Pakistan."
+    },
+    {
+     "claim": "Wrong: Southwest Asia and North Africa",
+     "result": "ok",
+     "source": "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups",
+     "note": "Wrong on 'most maps'. Note for the reviser: the World Bank's lending region is now 'Middle East, North Africa, Afghanistan and Pakistan', but its very name sets Pakistan apart from the Middle East and North Africa, and the UN, TEKS and the encyclopaedias put Pakistan in South Asia, so the choice stays wrong under the stem's 'most maps'."
+    },
+    {
+     "claim": "Wrong: Russia and its neighbours; Southeast Asia",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/",
+     "note": "No list puts Pakistan in either."
+    },
+    {
+     "claim": "Stem: nearly every heavy truck in Pakistan is hand-painted with flowers and calligraphy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Truck_art_in_South_Asia",
+     "note": "Grokipedia: 'nearly all heavy vehicles bear such embellishments', 'hand-painted decorations', floral motifs (phool patti) and poetic calligraphy."
+    },
+    {
+     "claim": "Stem: chains and pendants dangle from the front bumper and jingle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Truck_art_in_South_Asia",
+     "note": "Wikipedia: 'Chains and pendants often dangle off the front bumper', the source of the jingle."
+    },
+    {
+     "claim": "Context: South Asia between the Himalaya and the Indian Ocean, with India, Bangladesh, Nepal, Bhutan, Sri Lanka and the Maldives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Asia"
+    },
+    {
+     "claim": "Context: truck art spread across the region; American soldiers nicknamed them jingle trucks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Truck_art_in_South_Asia",
+     "note": "Wikipedia: military slang 'coined by American troops serving in Afghanistan'; Grokipedia: the art 'spread throughout the Indian subcontinent'."
+    }
+   ]
+  },
+  "97d80b9b5f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Mongolia is in East Asia on most maps",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/ ; https://en.wikipedia.org/wiki/East_Asia",
+     "note": "UN M49 'Eastern Asia'; sometimes Central Asia, which is not offered."
+    },
+    {
+     "claim": "Wrong: South Asia, Southeast Asia, Southwest Asia and North Africa",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/",
+     "note": "No list puts Mongolia in any of them."
+    },
+    {
+     "claim": "Stem: Naadam's three games are wrestling, archery and horse racing; a summer festival",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naadam",
+     "note": "Held at midsummer, 11 to 13 July."
+    },
+    {
+     "claim": "Stem: cross-country races of 15 to 30 km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naadam",
+     "note": "Wikipedia: 'races 15-30 km long'; Grokipedia gives about 15 km for two-year-olds up to 30 km."
+    },
+    {
+     "claim": "Stem: jockeys as young as five",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Naadam",
+     "note": "Wikipedia and Grokipedia's intro say children from 5 to 13 ride, but Grokipedia also says 'national Naadam regulations require jockeys to be at least seven years old', and Mongolia has restricted child jockeys since a 2016 labour-law amendment and a 2019 resolution. Present tense 'as young as five' may no longer hold at the national Naadam. Fix: 'ridden by child jockeys' (true in every source)."
+    },
+    {
+     "claim": "Context: steppe and desert between Russia and China; grouped with China, Japan and the Koreas, sometimes with Central Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/East_Asia"
+    },
+    {
+     "claim": "Context: the national games in a stadium in Ulaanbaatar, 11 to 13 July",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naadam",
+     "note": "Opening and wrestling at the National Sports Stadium; the horse races run on the Khui Doloon Khudag track about 30 km west of the city (Grokipedia), which the context does not deny."
+    }
+   ]
+  },
+  "4d4de55f4f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Egypt is grouped with Southwest Asia and North Africa",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/ ; https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups ; https://en.wikipedia.org/wiki/North_Africa",
+     "note": "UN M49 'Northern Africa'; African Union North Africa; World Bank's Middle East and North Africa region. The lists agree."
+    },
+    {
+     "claim": "Wrong: Africa south of the Sahara",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
+     "note": "No list puts Egypt there."
+    },
+    {
+     "claim": "Wrong: South Asia; Southeast Asia",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/"
+    },
+    {
+     "claim": "Stem: the Nile flows north through Egypt past Cairo into the Mediterranean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nile"
+    },
+    {
+     "claim": "Context: Egypt in Africa's north-east corner; grouped with the lands from Morocco to Iraq; a region on two continents",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Middle_East_and_North_Africa",
+     "note": "Egypt's Sinai lies in Asia, but 'stands in the north-east corner of Africa' is true for most of the country."
+    },
+    {
+     "claim": "Context: 'The Sahara divides it and its northern neighbours from Kenya, Nigeria...'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
+     "note": "Fact is sound (Kenya and Nigeria lie in Africa south of the Sahara), but 'its northern neighbours' reads as countries to Egypt's north, where there is only the Mediterranean. Fix: 'it and its North African neighbours'."
+    }
+   ]
+  },
+  "04d7300ff8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Fiji is in Australia and the Pacific",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/ ; https://en.wikipedia.org/wiki/Fiji",
+     "note": "UN M49 Melanesia (Oceania); Wikipedia 'in the Melanesia region of Oceania, in the South Pacific Ocean'."
+    },
+    {
+     "claim": "Wrong: Southeast Asia; Central America and the Caribbean; South America",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/"
+    },
+    {
+     "claim": "Stem: more than 330 islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji",
+     "note": "'an archipelago of more than 330 islands'."
+    },
+    {
+     "claim": "Stem: Sawau firewalkers of Beqa walk barefoot over a pit of stones heated for hours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Firewalking ; https://en.wikipedia.org/wiki/Beqa",
+     "note": "Grokipedia: began among the Sawau of Beqa; 'a circular pit lined with large volcanic stones heated for 3 to 4 hours over logs'. Wikipedia (Beqa): five of nine villages noted for fire-walking; still performed for visitors."
+    },
+    {
+     "claim": "Context: about 2,000 km north-north-east of New Zealand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiji"
+    },
+    {
+     "claim": "Context: more than 10,000 islands; Australia about nine-tenths of the land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oceania",
+     "note": "8.5 million km2 of land, Australia 7.7 million (about 90 percent)."
+    }
+   ]
+  },
+  "4355c2b073": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: named for languages that grew from Latin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Latin_America ; https://grokipedia.com/page/Latin_America",
+     "note": "Defined as the region where Romance languages (from Latin) predominate; Grokipedia ties the 1830s coinage to 'Romance-language roots'."
+    },
+    {
+     "claim": "Wrong: Latin itself as their home language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Latin_America",
+     "note": "They speak Spanish, Portuguese, French and others, not Latin."
+    },
+    {
+     "claim": "Wrong: lands once ruled by ancient Rome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_Empire",
+     "note": "Rome never reached the Americas."
+    },
+    {
+     "claim": "Wrong: ancestors who came from Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Italian_diaspora",
+     "note": "Italian descent is large in Argentina and southern Brazil but nowhere near most of about 668 million people."
+    },
+    {
+     "claim": "Stem: Mexico on the North American continent, home of mariachi; grouped with Cuba, Brazil, Argentina; region from Mexico's northern border to South America's tip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Latin_America ; https://grokipedia.com/page/Mariachi"
+    },
+    {
+     "claim": "Context: Spanish, Portuguese and Haiti's French grew from Latin; Rome's empire over Europe, North Africa and Western Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Latin_America ; https://grokipedia.com/page/Roman_Empire"
+    }
+   ]
+  },
+  "b8292b1f00": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Guyana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guyana",
+     "note": "On the northern South American mainland; 'part of the mainland Caribbean region'; hosts the CARICOM headquarters."
+    },
+    {
+     "claim": "Stem: Kaieteur Falls, a 226 m single drop in the rainforest, about four and a half times Niagara",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaieteur_Falls",
+     "note": "'226 metres ... measured from its plunge'; 'about four and a half times the height of Niagara Falls'; in the centre of Guyana's rainforest."
+    },
+    {
+     "claim": "Stem: CARICOM headquarters in the country; its cricketers play for the West Indies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caribbean_Community ; https://en.wikipedia.org/wiki/West_Indies_cricket_team",
+     "note": "Headquartered in Turkeyen, Greater Georgetown; Guyana among the states the West Indies team represents."
+    },
+    {
+     "claim": "Wrong: Suriname",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caribbean_Community ; https://en.wikipedia.org/wiki/West_Indies_cricket_team",
+     "note": "A CARICOM member since 1995 but not its seat, and not a West Indies cricket nation."
+    },
+    {
+     "claim": "Wrong: Venezuela; Belize",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/",
+     "note": "Venezuela is in neither CARICOM nor West Indies cricket; Belize is in Central America (M49), not South America."
+    },
+    {
+     "claim": "Context: north-east coast on the Atlantic; Suriname also in CARICOM; Belize in Central America; Venezuela's Angel Falls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guyana",
+     "note": "Guyana's coast is on the Atlantic in the north-east of the continent (the Guianas)."
+    }
+   ]
+  },
+  "c94dbd4f17": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Sudan, placed in North Africa on some lists and in Africa south of the Sahara on others",
+     "result": "error",
+     "source": "https://unstats.un.org/unsd/methodology/m49/ ; https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups ; https://en.wikipedia.org/wiki/North_Africa ; https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
+     "note": "The region lists disagree on Sudan: UN M49 puts it in 'Northern Africa'; the World Bank puts it in Sub-Saharan Africa; the African Union leaves it out of North Africa; the UNDP leaves it out of sub-Saharan Africa; Wikipedia says it is only 'sometimes' counted sub-Saharan. The stem keys that disagreement itself, which the unit's scope forbids ('never keys one book's map against another's') and which the fact sheet's own F2 says to leave out. Fix: drop Sudan and key a country every list agrees on, e.g. Morocco or Algeria (North Africa in UN M49, the AU and the World Bank's Middle East and North Africa region) or Nigeria or Mali (sub-Saharan in all three). Do not re-key Egypt (Q3's key)."
+    },
+    {
+     "claim": "Context: Sudan counted in Africa south of the Sahara 'by most other lists'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa ; https://en.wikipedia.org/wiki/North_Africa",
+     "note": "Overstated: Wikipedia says Sudan is only 'sometimes' counted sub-Saharan, and the UNDP leaves it out of sub-Saharan Africa. The lists are split, not mostly one way. This sentence goes with the question."
+    },
+    {
+     "claim": "Stem: the Sahara 'a barrier broken only by the Nile'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
+     "note": "Wikipedia says 'interrupted only by the Nile in Sudan' but adds that the Sudd and the cataracts blocked navigation, and camel caravans crossed the desert for centuries. If the hook is kept, soften: 'the Nile is the one river that crosses it'."
+    },
+    {
+     "claim": "Wrong: Egypt; Ethiopia; South Sudan",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/",
+     "note": "Each is placed the same on every list (Egypt North Africa; Ethiopia and South Sudan Eastern Africa, sub-Saharan)."
+    }
+   ]
+  },
+  "7e3eb3f0b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Thailand, Cambodia, Malaysia and the Philippines make Southeast Asia",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/ ; https://grokipedia.com/page/Southeast_Asia",
+     "note": "All four 'South-eastern Asia' in M49 and in Grokipedia's eleven."
+    },
+    {
+     "claim": "Wrong: East Asia; South Asia; Australia and the Pacific",
+     "result": "ok",
+     "source": "https://unstats.un.org/unsd/methodology/m49/"
+    },
+    {
+     "claim": "Stem: Songkran each April, water splashed in the streets to welcome the New Year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Songkran",
+     "note": "Thai New Year, 13 to 15 April; street water fights."
+    },
+    {
+     "claim": "Context: mainland and island countries between the Indian and Pacific oceans; East Asia to the north, India to the west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southeast_Asia"
+    }
+   ]
+  },
+  "c899a70b9f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Africa south of the Sahara, nearly fifty countries, the most of the eleven regions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa ; https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-113-18",
+     "note": "46 to 49 by list; Europe on the eleven-region map (Russia and the Eurasian republics apart) has about 40, the rest far fewer."
+    },
+    {
+     "claim": "Stem: the equator crosses it; Atlantic on the west, Indian Ocean on the east",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Equator ; https://en.wikipedia.org/wiki/Africa",
+     "note": "The equator crosses Sao Tome and Principe, Gabon, Congo, DR Congo, Uganda, Kenya, Somalia."
+    },
+    {
+     "claim": "Wrong: Southwest Asia and North Africa; South America; Southeast Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Equator",
+     "note": "SWANA: no land on the equator, about twenty countries; South America: Pacific on its west; Southeast Asia: Indian Ocean on its west, eleven countries."
+    },
+    {
+     "claim": "Context: 46 to 49 countries 'depending on where its northern line is drawn along the Sahara'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Sub-Saharan_Africa",
+     "note": "The count varies for more than the Sahara line: the UNDP's 46 leaves out Djibouti and Somalia (Horn of Africa, not the Sahara) as well as Sudan. Fix: 'depending on which list you read'."
+    },
+    {
+     "claim": "Context: the equator crosses it from Gabon to Somalia; SWANA wholly north of the equator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Equator"
+    },
+    {
+     "claim": "Context: 'Europe comes next in count, with 44 countries by the United Nations' reckoning'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Europe ; https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-113-18",
+     "note": "The UN's 44 counts Russia, Ukraine, Belarus and Moldova, which the stem's eleven-region map puts in 'Russia and its neighbours' (TEKS 'Russia and the Eurasian republics'). On that map Europe has about 40. Fix: 'Europe comes next, with about forty'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch was spent before this check began; every fact was read by WebFetch on the page cited (Grokipedia, Wikipedia, UN M49, World Bank, TEKS at Cornell LII). The CIA World Factbook was not used. Sudan ruling: the lists disagree (UN M49 Northern Africa; World Bank Sub-Saharan Africa; AU outside North Africa; UNDP outside sub-Saharan Africa), so c94dbd4f17 must key a country every list agrees on (Morocco, Algeria, Nigeria or Mali). Pakistan: the World Bank's region is now 'Middle East, North Africa, Afghanistan and Pakistan'; the Pakistan question stands on 'most maps' but the reviser may prefer a wrong choice with no such echo (e.g. East Asia) in place of 'Southwest Asia and North Africa'."
+}

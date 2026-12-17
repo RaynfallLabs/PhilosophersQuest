@@ -1,0 +1,87 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "60c45be46b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "9950aea8f8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(56>55)"
+   ],
+   "flag": []
+  },
+  "4e0ee9c630": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.45 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "bc5b5f6f19": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "87c21baa0f": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "7fd8d4fa88": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "d4ce631c94": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.83 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "130c27eff0": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.75 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "8f3517a4bb": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.17 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"havana\""
+   ]
+  },
+  "67ed48fdbf": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.33 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"kingston\""
+   ]
+  }
+ },
+ "n_fail": 0
+}

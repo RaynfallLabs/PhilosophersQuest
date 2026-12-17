@@ -1,0 +1,453 @@
+{
+ "unit": "the-globe-and-its-great-lines",
+ "questions": {
+  "634ae23354": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem premise: the ceremony happens 'when a ship crosses a certain line for the first time'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Line-crossing_ceremony",
+     "note": "The ceremony marks a PERSON's first crossing of the equator ('commemorates a person's first crossing of the equator'; Grokipedia: pollywogs are crew members crossing for the first time), not the ship's: a ship that has crossed many times still holds it whenever pollywogs are aboard. Fix the opening: 'When sailors cross a certain line for the first time, these pollywogs are dunked and mock-shaved before a shipmate playing King Neptune, and they come out as shellbacks.'"
+    },
+    {
+     "claim": "Pollywogs (first-timers) become shellbacks; court of King Neptune played by a shipmate; mock shaving and dunking",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Line-crossing_ceremony",
+     "note": "Grokipedia: 'pollywogs or griffins', shellbacks, King Neptune presides, 'mock shavings with oversized razors followed by dunkings'; Wikipedia: Neptune's court, Davy Jones played by a high-ranking shellback."
+    },
+    {
+     "claim": "Key: the equator, halfway between the North and South Poles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Equator",
+     "note": "'equidistant from the North and South Poles at 0 degrees latitude'; the pollywog-to-shellback ceremony is the equator's."
+    },
+    {
+     "claim": "Wrong choice: the prime meridian",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Line-crossing_ceremony",
+     "note": "Not halfway between the poles (it runs pole to pole). The 'Emerald Shellback' is for crossing the EQUATOR at the prime meridian, so the line crossed is still the equator."
+    },
+    {
+     "claim": "Wrong choice: the Tropic of Cancer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Line-crossing_ceremony",
+     "note": "No pollywog/shellback ceremony for it (one 1687 log mentions a ducking 'near the tropic of Cancer' only); not halfway between the poles."
+    },
+    {
+     "claim": "Wrong choice: the Arctic Circle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Line-crossing_ceremony",
+     "note": "Its crossing has a different rite (the Order of the Blue Nose), not pollywogs and shellbacks, and it is not halfway between the poles; the stem's 'halfway' clause rules it out."
+    },
+    {
+     "claim": "Context: equator about 40,075 km (24,901 miles) around",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Equator",
+     "note": "'approximately 40,075 kilometers (24,901 miles)'."
+    },
+    {
+     "claim": "Context: the US Navy, the Royal Navy and other navies keep the ceremony",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Line-crossing_ceremony",
+     "note": "Grokipedia: US Navy events 'persist voluntarily in the 2020s on select vessels'; lists the Royal Navy, Royal Australian, Royal Canadian, French, Portuguese, Polish, Indian and Brazilian navies. Wikipedia confirms the US Navy, Coast Guard and Marines but does not say whether the Royal Navy still holds it, so 'the Royal Navy' rests on Grokipedia alone; 'the US Navy and many other navies' would be safer."
+    },
+    {
+     "claim": "Context: the Tropic of Cancer and the Arctic Circle circle the Earth north of the equator; the prime meridian runs pole to pole",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prime_meridian_(Greenwich)",
+     "note": "'This meridian runs from the North Pole to the South Pole.'"
+    }
+   ]
+  },
+  "94c37ec785": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Royal Observatory stands on a hill in Greenwich Park, London",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+     "note": "'on a hill in Greenwich Park, in south-east London'; Grokipedia: 'on the highest point of Greenwich Park'."
+    },
+    {
+     "claim": "A metal strip runs across the courtyard; visitors stand astride it, one foot in the Eastern and one in the Western Hemisphere",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich",
+     "note": "RMG: the metal line in the courtyard; standing across it puts 'one foot in the east and one in the west'. Wikipedia: a brass strip from 1960, later stainless steel. Grokipedia: visitors 'standing astride the Prime Meridian line'."
+    },
+    {
+     "claim": "Key: the prime meridian",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prime_meridian_(Greenwich)",
+     "note": "'the imaginary line of 0 degrees longitude that passes through the Royal Observatory in Greenwich'. (The strip marks the historic Airy meridian; the modern IERS reference meridian lies about 102 m east, per RMG. That is T5 the-grid-at-full-depth's key and does not unsettle this child-level answer.)"
+    },
+    {
+     "claim": "Wrong choices: the equator, the International Date Line, the Tropic of Capricorn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/International_Date_Line",
+     "note": "None passes through London; the Date Line lies in the Pacific, the equator and Tropic of Capricorn far south."
+    },
+    {
+     "claim": "Context: 0 degrees longitude, pole to pole through Greenwich, divides the Eastern from the Western Hemisphere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prime_meridian_(Greenwich)",
+     "note": "'runs from the North Pole to the South Pole'; divides the globe 'into the Eastern and Western Hemispheres'."
+    },
+    {
+     "claim": "Context: at night a laser beam from the Observatory marks the line across the London sky",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+     "note": "Wikipedia: a green laser since 16 December 1999 'shining north across the London night sky'; Grokipedia's meridian page: 'marked by a laser beam from the Royal Observatory'; RMG: seen from more than 20 km away. No source found saying it has been switched off."
+    },
+    {
+     "claim": "Context: the International Date Line lies roughly opposite, in the Pacific",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/International_Date_Line",
+     "note": "'primarily along the 180th meridian ... through the Pacific Ocean'; 'directly opposite the Prime Meridian at Greenwich'."
+    }
+   ]
+  },
+  "2fe081940f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Middle of the World City (Ciudad Mitad del Mundo) about 26 km (16 miles) north of Quito",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ciudad_Mitad_del_Mundo",
+     "note": "'26 kilometers (16 mi) north of the center of Quito'; Grokipedia: about 26 km north."
+    },
+    {
+     "claim": "Monument 30 m (98 ft) tall, topped by a great globe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ciudad_Mitad_del_Mundo",
+     "note": "Grokipedia: 30 m, topped by a brass globe about 4.5 m across; Wikipedia: '30-meter-tall (98 ft)', globe 4.5 m (15 ft)."
+    },
+    {
+     "claim": "A line on the ground that visitors stand astride",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ciudad_Mitad_del_Mundo",
+     "note": "A line that 'demarcates the equator'; visitors stand with one foot in each hemisphere."
+    },
+    {
+     "claim": "Key: Ecuador",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ciudad_Mitad_del_Mundo",
+     "note": "In San Antonio de Pichincha parish, Pichincha Province, Ecuador."
+    },
+    {
+     "claim": "Context: Ecuador's name is the Spanish word for the equator; Quito its capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ecuador",
+     "note": "'The name Ecuador derives from the Spanish noun ecuador, denoting the equator'; 'the capital is Quito'."
+    },
+    {
+     "claim": "Context: satellite (GPS) measurements place the true equator about 240 m north of the marked line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ciudad_Mitad_del_Mundo",
+     "note": "'the equator actually lies about 240 metres (790 ft) north of the marked line' (WGS84/GPS); Grokipedia agrees."
+    },
+    {
+     "claim": "Wrong choice / context: Peru lies wholly south of the equator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Peru",
+     "note": "'It lies wholly in the Southern Hemisphere'; northernmost point on the Putumayo River about 3 km south of the equator."
+    },
+    {
+     "claim": "Wrong choice / context: Bolivia lies wholly south of the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Bolivia",
+     "note": "'between approximately 9 degrees 40 minutes S and 22 degrees 54 minutes S'."
+    },
+    {
+     "claim": "Wrong choice / context: Venezuela lies wholly north of the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Venezuela",
+     "note": "Southernmost point on the Brazil border in Amazonas State at about 0 degrees 40 minutes N."
+    }
+   ]
+  },
+  "8f332ac65b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Kenya, an East African country the equator crosses, capital Nairobi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Equator",
+     "note": "Kenya is on the equator's list of land crossings (Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, both Congos, Uganda, Kenya, Somalia, Indonesia)."
+    },
+    {
+     "claim": "Nairobi National Park a few km from the city centre (context: about 7 km)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nairobi_National_Park",
+     "note": "'about 7 km (4.3 mi) from Nairobi's centre'; Grokipedia 'approximately 8 kilometers from the central business district'. 'A few kilometres' is a fair child-level phrase; the context's 'about 7 km' matches Wikipedia."
+    },
+    {
+     "claim": "Lions, giraffes and black rhinos roam with the city's skyline behind them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nairobi_National_Park",
+     "note": "'populations of black rhinoceros, lions, giraffes'; 'the stark juxtaposition of untamed wildlife against the urban skyline'; Wikipedia photo: a giraffe 'with Nairobi's skyline in the background'."
+    },
+    {
+     "claim": "Context: the park lies on the edge of Nairobi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nairobi_National_Park",
+     "note": "About 7 km south of the centre."
+    },
+    {
+     "claim": "Wrong choice: Tanzania wholly south of the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Tanzania",
+     "note": "About 0 degrees 59 minutes S to 11 degrees 45 minutes S."
+    },
+    {
+     "claim": "Wrong choice: Rwanda wholly south of the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Rwanda",
+     "note": "'Rwanda extends from 1 degree 03 minutes S to 2 degrees 55 minutes S'."
+    },
+    {
+     "claim": "Wrong choice: Ethiopia wholly north of the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Ethiopia",
+     "note": "'between latitudes 3 degrees N and 15 degrees N'."
+    }
+   ]
+  },
+  "924dfddf30": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Inca built Machu Picchu, a stone city, on a mountain ridge above the Urubamba River in South America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Machu_Picchu",
+     "note": "'mid-15th-century Inca citadel'; on 'a ridge overlooking the Urubamba River'; andesite blocks fitted without mortar."
+    },
+    {
+     "claim": "About 2,430 metres (8,000 feet) up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Machu_Picchu",
+     "note": "'2,430 meters (7,970 feet)'. 'About ... 8,000 feet' is a fair rounding under the stem's 'about'; '(7,970 feet)' would match the sources exactly if the reviser prefers."
+    },
+    {
+     "claim": "Key: all of South America lies in the Western Hemisphere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_America",
+     "note": "'a continent entirely in the Western Hemisphere and mostly in the Southern Hemisphere, with a considerably smaller portion in the Northern Hemisphere'. Holds under the 20 degrees W convention too (the continent's east tip is near 35 degrees W)."
+    },
+    {
+     "claim": "Wrong choice: the Southern Hemisphere (not ALL of South America)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_America",
+     "note": "Only 'mostly' Southern; the stem's 'all' makes it wrong."
+    },
+    {
+     "claim": "Wrong choices: the Northern Hemisphere, the Eastern Hemisphere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hemispheres_of_Earth",
+     "note": "The Eastern Hemisphere holds 'most of Africa, Europe, Asia, and Australia'; South America is listed in the Western and Southern."
+    },
+    {
+     "claim": "Context: Venezuela lies in the Northern Hemisphere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Venezuela",
+     "note": "Southernmost point about 0 degrees 40 minutes N."
+    },
+    {
+     "claim": "Context: most of Colombia lies in the Northern Hemisphere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Colombia",
+     "note": "Spans about 12 degrees 27 minutes N to 4 degrees 14 minutes S; centre about 4 degrees N."
+    },
+    {
+     "claim": "Context: the north of Brazil lies in the Northern Hemisphere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Equator",
+     "note": "The equator crosses Brazil, so its far north lies north of the line."
+    }
+   ]
+  },
+  "39ce745b2d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Eartha, a globe 41 feet (12.5 m) across, turns inside a glass hall in Yarmouth, Maine",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eartha",
+     "note": "'41 feet (12.52 m)'; a three-story glass atrium at 2 DeLorme Drive, Yarmouth, Maine (Garmin since 2016); rotates and revolves; Guinness 'largest revolving globe' (1999); still on display. Wikipedia: 'over 41 feet (12.5 m)', 'several glass walls'."
+    },
+    {
+     "claim": "The globe shows every land at its true size and shape",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Globe",
+     "note": "'A globe is the only representation of the Earth that does not distort either the shape or the size of large features'; Eartha is built at 1:1,000,000."
+    },
+    {
+     "claim": "Key: on many flat wall maps of the world, Antarctica looks stretched the most",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mercator_projection",
+     "note": "Mercator 'inflates the size of lands the farther they are from the equator'; Greenland and Antarctica 'appear far larger'; Antarctica 'appears infinitely large'. NatGeo: on cylindrical world maps 'regions near the poles are the most distorted'; Grokipedia: Robinson enlarges area toward the poles, Web Mercator inflates Greenland and Antarctica. Greenland is not a continent, so Antarctica is the most stretched continent."
+    },
+    {
+     "claim": "Wrong choices: Africa, South America, Australia",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/map/",
+     "note": "'regions near the Equator are the most accurate in size and shape'. (On the Gall-Peters, Africa and South America look stretched tall, but the poles there are stretched sideways without limit, so Antarctica still distorts most; none of the three is defensible as the MOST stretched.)"
+    },
+    {
+     "claim": "Context: a flat map cannot show the round Earth without stretching something",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Map_projection",
+     "note": "'No projection eliminates all distortions globally'; NatGeo: 'some level of distortion is unavoidable'."
+    },
+    {
+     "claim": "Context: Antarctica, the icy continent around the South Pole, spreads far larger than it really is",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mercator_projection",
+     "note": "As above. No projection named, so T5 map-projections' Mercator keys are untouched."
+    }
+   ]
+  },
+  "f88a85d4dc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The ice sheet at the South Pole moves about 10 m (33 ft) a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Pole",
+     "note": "'a rate of roughly 10 m (33 ft) per year'; Grokipedia 'about 10 meters per year'."
+    },
+    {
+     "claim": "Each New Year's Day the people working there set a new marker stake at the true pole",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Pole",
+     "note": "'repositioned each year in a ceremony on New Year's Day'; a new marker stake is 'designed and fabricated each year by staff at the site'. Grokipedia: reset by winter-over staff, 'often on New Year's Day'."
+    },
+    {
+     "claim": "Key: the South Pole lies at 90 degrees south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/South_Pole",
+     "note": "'90 degrees S latitude'; Wikipedia '90 degrees South'. A pole's number, inside Brandon's exception."
+    },
+    {
+     "claim": "Wrong choices: 180, 45 and 60 degrees south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Latitude",
+     "note": "Latitude runs 'from 0 degrees at the equator to 90 degrees at the North and South Poles', so no latitude is 180; 45 and 60 S are open ocean and sub-Antarctic lines, not the pole."
+    },
+    {
+     "claim": "Context: the South Pole is on Antarctica's ice sheet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Pole",
+     "note": "'Situated on the continent of Antarctica'."
+    },
+    {
+     "claim": "Context: the North Pole lies at 90 degrees north on the drifting sea ice of the Arctic Ocean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_Pole",
+     "note": "'situated at 90 degrees N latitude'; 'located in the central Arctic Ocean'; 'atop shifting sea ice'; 'no underlying landmass'."
+    },
+    {
+     "claim": "Context: longitude is the count that runs to 180 degrees",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Longitude",
+     "note": "'ranging from 0 degrees at the Prime Meridian to 180 degrees east or west'."
+    }
+   ]
+  },
+  "704396206b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Craftspeople draw designs on cloth with dots and lines of hot wax before dyeing it",
+     "result": "ok",
+     "source": "https://ich.unesco.org/en/RL/indonesian-batik-00170",
+     "note": "UNESCO: patterns drawn with 'dots and lines of hot wax', which resists the dye; Grokipedia: 'a technique of wax-resist dyeing applied to cloth'."
+    },
+    {
+     "claim": "Batik is worn regularly to offices and schools",
+     "result": "ok",
+     "source": "https://ich.unesco.org/en/RL/indonesian-batik-00170",
+     "note": "'Clothes with everyday designs are worn regularly in business and academic settings' (a fair child-level paraphrase)."
+    },
+    {
+     "claim": "Key: Indonesia, a Southeast Asian country the equator crosses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Equator",
+     "note": "Indonesia is the only Southeast Asian country in the equator's crossing table (Sumatra's provinces, Kalimantan on Borneo, Sulawesi, Halmahera, the Batu, Lingga, Kayoa, Gebe and Kawe islands)."
+    },
+    {
+     "claim": "Wrong choice: the Philippines (wholly north of the equator)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_the_Philippines",
+     "note": "'latitudes from about 4 degrees to 21 degrees north'."
+    },
+    {
+     "claim": "Wrong choice: Thailand (wholly north of the equator)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Thailand",
+     "note": "'from 5 degrees 37 minutes N to 20 degrees 27 minutes N latitude'."
+    },
+    {
+     "claim": "Wrong choice: Vietnam (wholly north of the equator)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_of_Vietnam",
+     "note": "About 8 degrees 10 minutes N to 23 degrees 24 minutes N."
+    },
+    {
+     "claim": "Context: the equator crosses several of Indonesia's islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Equator",
+     "note": "As above."
+    },
+    {
+     "claim": "Context: UNESCO added Indonesian batik to its list of living heritage in 2009",
+     "result": "ok",
+     "source": "https://ich.unesco.org/en/RL/indonesian-batik-00170",
+     "note": "'Inscribed in 2009 (4.COM) on the Representative List of the Intangible Cultural Heritage of Humanity'; Grokipedia agrees."
+    }
+   ]
+  },
+  "a7e1607c14": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hook: Japan, the land of snow-capped Mount Fuji",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Fuji",
+     "note": "'the highest mountain in Japan', 'often snow-capped', snow from October to May or June; 'a global symbol of Japan'."
+    },
+    {
+     "claim": "Japan lies wholly in the Northern and Eastern Hemispheres",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Japan",
+     "note": "'from 20 degrees to 45 degrees north latitude' and 'from 122 degrees to 153 degrees east longitude' (Okinotorishima southernmost, Minami Torishima easternmost)."
+    },
+    {
+     "claim": "Australia lies wholly in the Southern (and Eastern) Hemisphere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Australia",
+     "note": "'lies entirely within the Southern Hemisphere'; about 10 degrees S to 43 degrees 38 minutes S; 113 degrees 09 minutes E to 153 degrees 38 minutes E. Its outlying islands (Norfolk, Macquarie, Heard, Christmas) also lie south of the equator and between the prime meridian and the 180th."
+    },
+    {
+     "claim": "Key: the ship crosses into the Southern Hemisphere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hemispheres_of_Earth",
+     "note": "The Southern Hemisphere 'includes South America, Australia, Antarctica'; a voyage from Japan to Australia crosses the equator."
+    },
+    {
+     "claim": "Wrong choices: the Eastern (both ends already in it), the Western (never entered), the Northern (where it starts)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hemispheres_of_Earth",
+     "note": "The Eastern Hemisphere includes Asia and Australia; a direct voyage through the western Pacific stays between about 122 and 154 degrees E and never reaches the 180th meridian."
+    },
+    {
+     "claim": "Context: both countries lie in the Eastern Hemisphere, so the ship never leaves it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Australia",
+     "note": "As above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error. The one error (634ae23354) is a wording slip in the stem: the line-crossing ceremony marks a SAILOR's first crossing of the equator, not the ship's; the fix rewords the opening ('When sailors cross a certain line for the first time, these pollywogs ...'). Optional softenings: the same question's context names 'the Royal Navy' as keeping the rite today on Grokipedia's word alone (Wikipedia confirms only the US Navy, Coast Guard and Marines), so 'the US Navy and many other navies' is safer; Machu Picchu's '8,000 feet' could read '7,970 feet' to match the sources. WebSearch's allowance was spent before this unit began (one search refused), so every check was made by direct WebFetch on Grokipedia, Wikipedia, UNESCO, Royal Museums Greenwich and National Geographic pages. The CIA World Factbook pages now show only a notice that the Factbook was retired (4 February 2026): later briefs should not list it as a source."
+}

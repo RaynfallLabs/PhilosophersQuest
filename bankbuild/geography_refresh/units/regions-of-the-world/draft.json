@@ -5,7 +5,7 @@
    "tier": 2,
    "topic": "regions-of-the-world",
    "strand": "places",
-   "question": "Nearly every heavy truck on Pakistan's roads is a work of art, covered in hand-painted flowers and calligraphy, with chains and pendants dangling from its front bumper that jingle as it rolls along. On most maps of the world's regions, which region holds Pakistan?",
+   "question": "Nearly every heavy truck on Pakistan's roads is painted by hand, covered in flowers and calligraphy, with chains and pendants dangling from its front bumper that jingle as it rolls along. On most maps of the world's regions, which region holds Pakistan?",
    "answer": "South Asia",
    "choices": [
     "South Asia",
@@ -27,7 +27,7 @@
    "tier": 2,
    "topic": "regions-of-the-world",
    "strand": "places",
-   "question": "Every July, Mongolians gather for Naadam, the festival of three games: wrestling, archery and cross-country horse races of 15 to 30 km, ridden by jockeys as young as five. On most maps of the world's regions, which region holds Mongolia?",
+   "question": "At Naadam, Mongolia's great summer festival, crowds gather for three games: wrestling, archery and cross-country horse races of 15 to 30 km, ridden by jockeys as young as five. On most maps of the world's regions, which region holds Mongolia?",
    "answer": "East Asia",
    "choices": [
     "East Asia",
@@ -48,18 +48,19 @@
    "tier": 2,
    "topic": "regions-of-the-world",
    "strand": "places",
-   "question": "The Nile flows through Egypt, past the minarets of Cairo and on to the Mediterranean Sea, and Egypt itself is a country of Africa. On most maps of the world's regions, which region holds Egypt?",
+   "question": "The Nile flows north through Egypt, past the minarets of Cairo, and pours into the Mediterranean Sea. On most maps of the world's regions, which region holds Egypt?",
    "answer": "Southwest Asia and North Africa",
    "choices": [
     "Southwest Asia and North Africa",
     "Africa south of the Sahara",
-    "Europe",
-    "South Asia"
+    "South Asia",
+    "Southeast Asia"
    ],
-   "context": "Most maps group Egypt with the lands from Morocco to Iraq in Southwest Asia and North Africa, a region that reaches across two continents. Kenya and Nigeria lie in Africa south of the Sahara, and Europe begins across the Mediterranean.",
+   "context": "Egypt stands in the north-east corner of Africa, yet most maps group it with the lands from Morocco to Iraq in Southwest Asia and North Africa, a region spread over two continents. The Sahara divides it and its northern neighbours from Kenya, Nigeria and the rest of Africa south of the Sahara.",
    "facts": [
     "F11",
     "F12",
+    "F13",
     "F2"
    ],
    "hook": "the Nile flowing past Cairo's minarets to the Mediterranean",
@@ -69,13 +70,13 @@
    "tier": 2,
    "topic": "regions-of-the-world",
    "strand": "places",
-   "question": "On Beqa, one of Fiji's more than 330 islands, firewalkers of the Sawau people keep an old ceremony: they walk barefoot across a pit of volcanic stones heated for hours over a fire. On most maps of the world's regions, which region holds Fiji?",
+   "question": "On Beqa, one of Fiji's more than 330 islands, firewalkers of the Sawau people keep an old ceremony: they walk barefoot across a pit of stones heated for hours in a fire. On most maps of the world's regions, which region holds Fiji?",
    "answer": "Australia and the Pacific",
    "choices": [
     "Australia and the Pacific",
     "Southeast Asia",
     "Central America and the Caribbean",
-    "East Asia"
+    "South America"
    ],
    "context": "Fiji lies in the South Pacific about 2,000 km north-north-east of New Zealand, in Australia and the Pacific, a region made of one whole continent and an ocean scattered with more than 10,000 islands. Australia alone holds about nine-tenths of the region's land.",
    "facts": [
@@ -86,29 +87,6 @@
    ],
    "hook": "the Sawau firewalkers of Beqa",
    "grade_note": "TEKS 6 studies 'Australia, and the Pacific realm' as a world region, and 6th graders place its island countries in it."
-  },
-  {
-   "tier": 2,
-   "topic": "regions-of-the-world",
-   "strand": "places",
-   "question": "Most maps of the world's regions split Africa in two: a northern region joined to Arabia, and a southern region of its own. Along the line between them stretches a great natural barrier, reaching from the Atlantic Ocean to the Red Sea. What is it?",
-   "answer": "the Sahara",
-   "choices": [
-    "the Sahara",
-    "the Atlas Mountains",
-    "the Nile",
-    "the Great Rift Valley"
-   ],
-   "context": "The Sahara covers about 9.2 million square km, and its harsh dryness long kept Africa's north and south apart, so the lands beyond it are called Africa south of the Sahara. The Nile is the one break in the barrier, the Atlas Mountains rise on the desert's north-western edge, and the Great Rift Valley runs north to south through East Africa.",
-   "facts": [
-    "F13",
-    "F14",
-    "F15",
-    "F11",
-    "F12"
-   ],
-   "hook": "a barrier reaching from the Atlantic Ocean to the Red Sea",
-   "grade_note": "6th-grade texts teach Africa as two regions, North Africa and Africa south of the Sahara (TEKS's Sub-Saharan Africa), with the desert as the line between them."
   },
   {
    "tier": 2,
@@ -136,15 +114,15 @@
    "tier": 2,
    "topic": "regions-of-the-world",
    "strand": "places",
-   "question": "Kaieteur Falls plunges 226 m from a cliff in the rainforest, about four and a half times the height of Niagara Falls. It lies in a country on the South American mainland that is often grouped with the Caribbean islands: the Caribbean Community has its headquarters in its capital, and its cricketers play for the West Indies. Which country is it?",
+   "question": "Kaieteur Falls plunges 226 m from a cliff in the rainforest, about four and a half times the height of Niagara Falls. Its country stands on the South American mainland, yet it is often grouped with the Caribbean islands: the Caribbean Community has its headquarters there, and its cricketers play for the West Indies. Which country is it?",
    "answer": "Guyana",
    "choices": [
     "Guyana",
     "Suriname",
     "Venezuela",
-    "French Guiana"
+    "Belize"
    ],
-   "context": "Guyana faces the Atlantic on South America's north-east coast, yet its history and culture tie it closely to the Caribbean, and the Caribbean Community's headquarters stand in Greater Georgetown. Suriname next door also belongs to the Caribbean Community, French Guiana is part of France, and Venezuela's great waterfall is Angel Falls.",
+   "context": "Guyana faces the Atlantic on South America's north-east coast, yet its history and culture tie it closely to the Caribbean, and the Caribbean Community's headquarters stand in Greater Georgetown. Suriname next door also belongs to the Caribbean Community, Belize stands in Central America, and Venezuela's great waterfall is Angel Falls.",
    "facts": [
     "F28",
     "F25",
@@ -158,8 +136,31 @@
   {
    "tier": 2,
    "topic": "regions-of-the-world",
+   "strand": "places",
+   "question": "The Sahara has long split Africa's north from its south, a barrier broken only by the Nile. The country where the Nile crosses the heart of that divide is grouped with North Africa on some maps of the world's regions and with Africa south of the Sahara on others. Which country is it?",
+   "answer": "Sudan",
+   "choices": [
+    "Sudan",
+    "Egypt",
+    "Ethiopia",
+    "South Sudan"
+   ],
+   "context": "Sudan, only partly covered by desert, is counted in North Africa by the United Nations and in Africa south of the Sahara by most other lists. Egypt, downstream, is grouped with North Africa, and Ethiopia and South Sudan with the lands south of the desert.",
+   "facts": [
+    "F32",
+    "F13",
+    "F12",
+    "F3",
+    "F2"
+   ],
+   "hook": "the Nile, the one break in the Sahara's barrier",
+   "grade_note": "6th graders learn that people draw the lines between regions, so books differ at the edges (G6.P1), and that the Sahara divides North Africa from Africa south of the Sahara."
+  },
+  {
+   "tier": 2,
+   "topic": "regions-of-the-world",
    "strand": "maps",
-   "question": "Suppose you look at a map of the world's regions with one block of countries shaded green: Thailand, Malaysia, the Philippines, and Indonesia, the land of batik cloth, whose islands straddle the equator. Which region does the green block show?",
+   "question": "Suppose you look at a map of the world's regions with one block of countries shaded green: Thailand, Cambodia, Malaysia and the Philippines. In Thailand each April, crowds splash water on each other in the streets to welcome the New Year at Songkran. Which region does the green block show?",
    "answer": "Southeast Asia",
    "choices": [
     "Southeast Asia",
@@ -167,22 +168,21 @@
     "South Asia",
     "Australia and the Pacific"
    ],
-   "context": "Southeast Asia joins mainland countries such as Thailand to island countries such as the Philippines and Indonesia, between the Indian and Pacific oceans. China and Japan lie in East Asia to the north, and India in South Asia to the west.",
+   "context": "Southeast Asia joins mainland countries such as Thailand and Cambodia to island countries such as the Philippines, between the Indian and Pacific oceans. China and Japan lie in East Asia to the north, and India in South Asia to the west.",
    "facts": [
     "F8",
-    "F9",
-    "F10",
+    "F31",
     "F6",
     "F4"
    ],
-   "hook": "Indonesia's batik cloth and equator islands",
+   "hook": "Songkran, Thailand's New Year of water splashed in the streets",
    "grade_note": "Reading which region a group of shaded countries makes is the 6th-grade region-map skill (TEKS 6.3D); Southeast Asia's mainland and island countries are met together."
   },
   {
    "tier": 2,
    "topic": "regions-of-the-world",
    "strand": "maps",
-   "question": "Suppose you look at a map of the world's eleven regions with north at the top. One region holds nearly fifty countries. The Atlantic Ocean washes its western coast, the Indian Ocean washes its eastern coast, and the equator crosses it. Which region is it?",
+   "question": "Suppose you look at a map of the world's eleven regions with north at the top. One region holds nearly fifty countries, more than any other. The equator crosses it, the Atlantic Ocean washes its western coast, and the Indian Ocean its eastern coast. Which region is it?",
    "answer": "Africa south of the Sahara",
    "choices": [
     "Africa south of the Sahara",
@@ -190,15 +190,15 @@
     "South America",
     "Southeast Asia"
    ],
-   "context": "Africa south of the Sahara holds 46 to 49 countries, depending on who draws its northern line, and the equator crosses its middle. No land of Southwest Asia and North Africa lies on the equator, and South America has the Atlantic on its east and the Pacific on its west.",
+   "context": "Africa south of the Sahara holds 46 to 49 countries, depending on where its northern line is drawn along the Sahara, and the equator crosses it from Gabon to Somalia. Southwest Asia and North Africa lies wholly north of the equator, and Europe comes next in count, with 44 countries by the United Nations' reckoning.",
    "facts": [
     "F12",
     "F16",
     "F17",
-    "F1"
+    "F13"
    ],
-   "hook": "a region of nearly fifty countries between two oceans",
-   "grade_note": "6th graders read a world-regions map by its oceans and the equator to name a region (TEKS 6 map skills with the regions of 6.3D)."
+   "hook": "a region of nearly fifty countries between two oceans, crossed by the equator",
+   "grade_note": "6th graders read a world-regions map by its oceans and the equator to name a region (TEKS 6.3D)."
   }
  ]
 }

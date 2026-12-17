@@ -349,3 +349,11 @@ stays the place. T4 stays about 72% US ("keep it").
   again. Hot-places' two Tropic questions keep the equator and the prime
   meridian as wrong choices (now this unit's keys); the lead lets them stand,
   as with Greenland.
+- **Sources:** a fact-checker reports the CIA World Factbook has been retired
+  (2026-12-17); later briefs source names from the BGN / GEOnet Names Server
+  and country facts from Grokipedia, Wikipedia and the countries' own
+  government pages, not the Factbook.
+- **South America's countries and cities (T2)** keys Brasília, Buenos Aires,
+  Lima, Bogotá, Ecuador by the Galápagos, Sucre (the-andes' context and card
+  trimmed: they no longer name it), Valparaíso, Suriname by its Dutch and the
+  Río de la Plata. Rio is not keyed in T2.
