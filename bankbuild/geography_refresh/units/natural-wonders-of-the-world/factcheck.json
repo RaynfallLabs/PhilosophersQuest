@@ -1,0 +1,495 @@
+{
+ "unit": "natural-wonders-of-the-world",
+ "questions": {
+  "11d7c9f166": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Great Barrier Reef is the largest coral reef system on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Barrier_Reef",
+     "note": "Grokipedia: 'the world's largest coral reef ecosystem'; Wikipedia: 'the world's largest coral reef system'."
+    },
+    {
+     "claim": "More than 2,900 separate reefs and about 900 islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+     "note": "Wikipedia: 'over 2,900 individual reefs and 900 islands'; Grokipedia the same."
+    },
+    {
+     "claim": "Over 2,300 km (about 1,400 miles)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+     "note": "Wikipedia: 'over 2,300 kilometres (1,400 mi)'."
+    },
+    {
+     "claim": "It can be seen from space",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+     "note": "Wikipedia: 'can be seen from outer space'; Grokipedia: 'visible in photographs from orbit'. Not the 'only living thing seen from space' myth."
+    },
+    {
+     "claim": "Wrong choice: the Great Maya Reef (Mesoamerican Barrier Reef) is smaller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesoamerican_Barrier_Reef_System",
+     "note": "About 1,000 km; 'popularly known as the Great Mayan Reef or Great Maya Reef' (Wikipedia)."
+    },
+    {
+     "claim": "Wrong choice: the Great Sea Reef off Fiji is smaller",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Sea_Reef",
+     "note": "Off the northern shore of Vanua Levu, Fiji; about 200 km."
+    },
+    {
+     "claim": "Wrong choice: the Great Florida Reef off the Florida Keys is smaller",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Florida_Reef",
+     "note": "Also known as the Great Florida Reef; a few miles off the Keys."
+    },
+    {
+     "claim": "Context: in the Coral Sea off Queensland, north-eastern Australia; World Heritage Site since 1981",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Barrier_Reef",
+     "note": "'in the Coral Sea off the northeastern coast of Queensland'; inscribed 1981."
+    },
+    {
+     "claim": "Context: the Great Maya Reef 'is the next longest'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/New_Caledonian_barrier_reef",
+     "note": "Sources disagree on which reef is second longest. Grokipedia's and Wikipedia's Mesoamerican pages say the Maya reef (about 1,000-1,126 km) is second longest, but Grokipedia's New Caledonian barrier reef page calls that reef (about 1,500-1,600 km) 'the second-longest barrier reef after Australia's Great Barrier Reef', and Wikipedia's New Caledonia page calls it 'the longest continuous barrier reef in the world'. Fix: drop the ranking and say 'the Great Maya Reef, off Mexico and Central America, is the largest reef of the Americas' (Grokipedia: 'the largest barrier reef in the Western Hemisphere')."
+    }
+   ]
+  },
+  "72b5e3d55b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Victoria Falls is on the Zambezi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Victoria_Falls",
+     "note": "'a waterfall on the Zambezi River ... on the border between Zambia and Zimbabwe'."
+    },
+    {
+     "claim": "Spray seen from as far as 50 km (about 30 miles) away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+     "note": "Wikipedia: 'visible from up to 50 km (30 mi) away'; Grokipedia: 'from up to 50 kilometres away'."
+    },
+    {
+     "claim": "Local name Mosi-oa-Tunya, 'the smoke that thunders'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+     "note": "A Lozi name meaning 'the smoke that thunders'; Grokipedia credits the Tokaleya and Lozi peoples and says 'known locally'."
+    },
+    {
+     "claim": "Wrong choices: the Nile, the Congo and the Niger do not flow over Victoria Falls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Victoria_Falls",
+     "note": "The falls are on the Zambezi alone."
+    },
+    {
+     "claim": "Context: on the Zambia-Zimbabwe border; drops about 108 m; about 1.7 km wide; the largest sheet of falling water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Victoria_Falls",
+     "note": "Width 1,708 m, maximum height 108 m, 'the world's largest sheet of falling water'."
+    },
+    {
+     "claim": "Context: Lake Victoria, which the Nile flows out of on its way north, shares the queen's name and lies far to the north in East Africa",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Victoria",
+     "note": "Speke named the lake after Queen Victoria; the White Nile leaves at its sole outlet near Jinja; 'straddling the equator in East Africa'. Livingstone named the falls after Queen Victoria in 1855 (Wikipedia)."
+    }
+   ]
+  },
+  "c83b28be3c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Angel Falls is in Venezuela",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Angel_Falls",
+     "note": "'on the Churun River in Canaima National Park, southeastern Bolivar State, Venezuela'."
+    },
+    {
+     "claim": "Pours off the flat top of a table mountain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Angel_Falls",
+     "note": "Auyan-tepui, 'a flat-topped sandstone table mountain'."
+    },
+    {
+     "claim": "No road reaches it; visitors come by plane and then by boat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Angel_Falls",
+     "note": "Grokipedia: 'no direct road connections', access by air and river; Wikipedia: a flight to Canaima camp, then river trips."
+    },
+    {
+     "claim": "Drops 979 m (3,212 ft); 807 m in one unbroken plunge, the longest of any waterfall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Angel_Falls",
+     "note": "979 m total, main plunge 807 m; 'the world's tallest uninterrupted waterfall' (Grokipedia, Wikipedia, geology.com)."
+    },
+    {
+     "claim": "Wrong choices: Brazil, Colombia, Guyana",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Venezuela",
+     "note": "Venezuela's neighbours; the falls lie inside Venezuela's Bolivar State (not in the Essequibo area Venezuela disputes with Guyana)."
+    },
+    {
+     "claim": "Context: Canaima National Park in south-eastern Venezuela; much of the water turns to mist on its long fall",
+     "result": "ok",
+     "source": "https://geology.com/records/highest-waterfall.shtml",
+     "note": "geology.com: 'Much of the water vaporizes during the fall, and swirls as a mist'; Grokipedia: 'southeastern Bolivar State'."
+    },
+    {
+     "claim": "Context: Colombia, Brazil and Guyana are Venezuela's neighbours to the west, south and east",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Venezuela",
+     "note": "'borders Colombia to the west, Brazil to the south, Guyana to the east'."
+    }
+   ]
+  },
+  "d3a6cea716": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Amazon rainforest is the largest tropical rainforest on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_rainforest",
+     "note": "'the largest continuous tract of tropical rainforest on Earth'; Wikipedia: 'the largest and most biodiverse tract of tropical rainforest in the world'."
+    },
+    {
+     "claim": "It spreads across parts of nine countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+     "note": "Nine nations: Brazil, Peru, Colombia, Venezuela, Ecuador, Bolivia, Guyana, Suriname and French Guiana (an overseas region of France, so the ninth 'country' is France); both sources count nine."
+    },
+    {
+     "claim": "More than 15,000 kinds of trees grow in it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_rainforest",
+     "note": "Grokipedia's lead: 'more than 15,000 tree species'; Wikipedia: 'about 16,000 species'. It is scientists' estimate: Grokipedia also gives a range of 11,000 to 16,000 and a checklist of 11,676 species actually collected. If a reviser wants a figure no source contests, 'more than 10,000 kinds of trees' is true on every count."
+    },
+    {
+     "claim": "Wrong choice: the Congo rainforest is smaller (second largest)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Congolian_rainforests",
+     "note": "'the second-largest tropical rainforest system globally after the Amazon', in central Africa across six countries."
+    },
+    {
+     "claim": "Wrong choice: the Daintree rainforest is far smaller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daintree_Rainforest",
+     "note": "About 1,200 square km in Far North Queensland, on Australia's north-eastern coast."
+    },
+    {
+     "claim": "Wrong choice: the Borneo rainforest is far smaller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Borneo",
+     "note": "The whole island is 743,330 square km, a small fraction of the Amazon."
+    },
+    {
+     "claim": "Context: covers much of the Amazon basin of South America; about three-fifths in Brazil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+     "note": "Wikipedia: 60% in Brazil (58.4% in its Location section); Grokipedia: 'nearly 60 percent'."
+    },
+    {
+     "claim": "Context: the Congo second largest; the Daintree in north-eastern Australia; Borneo's far smaller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Congolian_rainforests",
+     "note": "As above."
+    }
+   ]
+  },
+  "220f46865b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Norway, Sweden and Denmark make up Scandinavia, a region of northern Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scandinavia",
+     "note": "'a subregion of Northern Europe comprising the sovereign states of Denmark, Norway, and Sweden'."
+    },
+    {
+     "claim": "Northern lights over Tromso on clear nights from September to April",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Troms%C3%B8",
+     "note": "Observable 'over 200 nights per year from September to April', 'positioned under the auroral oval'."
+    },
+    {
+     "claim": "Green curtains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurora",
+     "note": "'The usual color is a pale green'; the light often forms 'arcs and curtain-like rays'."
+    },
+    {
+     "claim": "Tromso is a city in Norway far north of the Arctic Circle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Troms%C3%B8",
+     "note": "'a municipality and city in Troms county, northern Norway', 'roughly 350 kilometres north of the Arctic Circle'."
+    },
+    {
+     "claim": "Wrong choice: the Baltic states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baltic_states",
+     "note": "Estonia, Latvia and Lithuania."
+    },
+    {
+     "claim": "Wrong choice: the British Isles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/British_Isles",
+     "note": "Great Britain, Ireland and about 6,000 smaller islands. (Grokipedia notes the term is disliked in parts of Ireland; as a wrong choice and in a neutral context gloss this is fine.)"
+    },
+    {
+     "claim": "Wrong choice: the Low Countries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Low_Countries",
+     "note": "Belgium, the Netherlands and Luxembourg, in north-western Europe."
+    },
+    {
+     "claim": "Context: the northern lights glow most often in a ring around the far north, over northern Scandinavia, Alaska and northern Canada",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aurora",
+     "note": "'The northern oval crosses Alaska, northern Canada and northern Scandinavia.'"
+    }
+   ]
+  },
+  "ab53697207": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Uluru (Ayers Rock)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uluru",
+     "note": "Named Ayers Rock by William Gosse in 1873; official name 'Uluru / Ayers Rock' since 2002. (No US government form could be read; Uluru is not a US-touching place.)"
+    },
+    {
+     "claim": "A single giant rock rising 348 m (1,142 ft) above the flat desert",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uluru",
+     "note": "Wikipedia: '348 m (1,142 ft) high'; Grokipedia: rises 348 m above the surrounding desert plain, a single inselberg. (Wikipedia's Mount Augustus page cites Geoscience Australia's 345 m; 348 m is the figure Grokipedia, Wikipedia's Uluru page and the park give.)"
+    },
+    {
+     "claim": "In the middle of Australia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uluru",
+     "note": "Southern Northern Territory, about 335 km south-west of Alice Springs, central Australia."
+    },
+    {
+     "claim": "Glows red at sunrise and sunset",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uluru",
+     "note": "'glows red at dawn and sunset'."
+    },
+    {
+     "claim": "Sacred to the Anangu; the climb closed for good in 2019 out of respect",
+     "result": "ok",
+     "source": "https://uluru.gov.au/discover/culture/uluru-climb/",
+     "note": "'closed permanently from 26 October 2019'; 'Uluru has been sacred to Anangu for tens of thousands of years'; the board voted unanimously in November 2017 (safety was a further reason, Grokipedia)."
+    },
+    {
+     "claim": "Wrong choice: Kata Tjuta (the Olgas)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kata_Tjuta",
+     "note": "Not a single rock: 36 domes, about 25 km west of Uluru, once called the Olgas, sacred to the Anangu."
+    },
+    {
+     "claim": "Wrong choice: Mount Augustus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Augustus,_Western_Australia",
+     "note": "About 1,000 km north of Perth in Western Australia, rising about 858 m."
+    },
+    {
+     "claim": "Wrong choice: Wave Rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wave_Rock",
+     "note": "A granite cliff about 15 m high near Hyden, Western Australia."
+    },
+    {
+     "claim": "Context: in the Northern Territory; base about 9.4 km around; Kata Tjuta 36 domes nearby to the west and sacred to the Anangu; Mount Augustus and Wave Rock far away in Western Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uluru",
+     "note": "Base circumference 9.4 km (Grokipedia; Wikipedia perimeter 9.4 km). Kata Tjuta's distance is given as 25 km (and 32 km in one Grokipedia line): the context's 'nearby' avoids the number."
+    }
+   ]
+  },
+  "5c293a0970": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Dead Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "A 'landlocked hypersaline lake' in the Jordan Rift Valley."
+    },
+    {
+     "claim": "Bathers float with no effort",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "'allows humans to float effortlessly on the surface'."
+    },
+    {
+     "claim": "Nearly ten times as salty as the ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+     "note": "Wikipedia: '9.6 times as salty as the ocean'; Grokipedia: 'nearly ten times that of typical ocean water'."
+    },
+    {
+     "claim": "The Jordan River flows into it; no river flows out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+     "note": "'its main tributary is the Jordan River'; endorheic, 'no outlet streams'."
+    },
+    {
+     "claim": "Wrong choice: the Sea of Galilee",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_of_Galilee",
+     "note": "Freshwater; the Jordan flows in and out of it, southward toward the Dead Sea."
+    },
+    {
+     "claim": "Wrong choice: the Red Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_Sea",
+     "note": "'a narrow, elongated seawater inlet of the Indian Ocean'; ocean-salty and open to the sea."
+    },
+    {
+     "claim": "Wrong choice: the Caspian Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caspian_Sea",
+     "note": "Also has no outlet, but its salt is about a third of the ocean's (1.2%) and the Jordan does not reach it."
+    },
+    {
+     "claim": "Context: a salt lake in a deep desert valley; Jordan on the east, Israel and the West Bank on the west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "'bordered by Jordan to the east and Israel and the West Bank to the west'; arid Jordan Rift Valley."
+    },
+    {
+     "claim": "Context: the Jordan flows through the freshwater Sea of Galilee before the Dead Sea; the Red Sea an arm of the Indian Ocean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sea_of_Galilee",
+     "note": "As above."
+    }
+   ]
+  },
+  "a977228431": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Paricutin rose in Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+     "note": "Michoacan state, Mexico, about 29 km west of Uruapan; Grokipedia the same."
+    },
+    {
+     "claim": "Dionisio Pulido, a farmer, at work in his cornfield one February afternoon in 1943",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+     "note": "20 February 1943, 'at about 4:00 pm local time'; Pulido was clearing his cornfield for spring planting. Grokipedia: a farmer tending his cornfield, the ground split that afternoon."
+    },
+    {
+     "claim": "A crack poured out grey smoke with a loud hiss",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+     "note": "Pulido's account: smoke 'grey, like ashes', with a hiss or whistle, loud and continuous."
+    },
+    {
+     "claim": "Within a year it stood more than 300 m (about 1,000 ft) tall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Par%C3%ADcutin",
+     "note": "Grokipedia: about 305 m after the first year; Guinness: 336 m, mostly in the first year; Wikipedia: 365 m after eight months. 'More than 300 metres' holds on every figure."
+    },
+    {
+     "claim": "Wrong choices: Guatemala, Peru, Chile",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Par%C3%ADcutin",
+     "note": "Paricutin is in Michoacan, western Mexico."
+    },
+    {
+     "claim": "Context: erupted until 1952; cone 424 m high",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Par%C3%ADcutin",
+     "note": "20 February 1943 to 4 March 1952; 424 m above its base (Wikipedia: above the valley floor)."
+    },
+    {
+     "claim": "Context: the first volcano whose whole life scientists recorded",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Par%C3%ADcutin",
+     "note": "'the first time that volcanologists were able to fully document the entire life cycle of a volcano'."
+    },
+    {
+     "claim": "Context: CNN named it one of the Seven Natural Wonders of the World",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seven_Natural_Wonders_(CNN)",
+     "note": "CNN's 1997 list: Parícutin, Mexico. Wikipedia's Paricutin page: 'In 1997, CNN named it one of the Seven Natural Wonders of the World'."
+    }
+   ]
+  },
+  "27ba08870b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Rio de Janeiro spreads along Guanabara Bay's western shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guanabara_Bay",
+     "note": "'On its western shore lie the cities of Rio de Janeiro and Duque de Caxias'; the great city of the stem is Rio. Grokipedia's Rio page: on the western side, 'where forested mountains meet the Atlantic Ocean'."
+    },
+    {
+     "claim": "Sugarloaf Mountain, 396 m high, rises straight from the water at the narrow mouth of Guanabara Bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sugarloaf_Mountain",
+     "note": "'396 m (1,299 ft) above the harbor', 'at the mouth of Guanabara Bay'; such mountains 'rise straight from the water's edge'. The mouth is about 1.5 km wide (Wikipedia, Grokipedia)."
+    },
+    {
+     "claim": "Sugarloaf is 'a bare cone of rock'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Sugarloaf_Mountain",
+     "note": "No source read calls it bare. Grokipedia calls it a 'near-conical monolith' with 'steep, sheer faces' but also notes rock-dwelling plants (orchids, bromeliads) and Atlantic Forest; its summit and lower slopes carry trees. Fix: 'a steep cone of rock 396 metres high'."
+    },
+    {
+     "claim": "Beaches curve along the coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rio_de_Janeiro",
+     "note": "Copacabana and Ipanema."
+    },
+    {
+     "claim": "Wrong choices: Belo Horizonte, Sao Paulo, Brasilia are not on Guanabara Bay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/S%C3%A3o_Paulo",
+     "note": "Sao Paulo on a plateau about 70 km inland from Santos; Belo Horizonte about 850 m up in Minas Gerais; Brasilia on the central plateau. Niteroi, the city on the bay's eastern shore, is not a choice."
+    },
+    {
+     "claim": "Context: 'Rio de Janeiro wraps around Guanabara Bay'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Guanabara_Bay",
+     "note": "Rio lies on the western shore only; Niteroi and Sao Goncalo line the eastern shore, and other towns the rest ('On its western shore lie the cities of Rio de Janeiro and Duque de Caxias ... on its eastern shore are the cities of Niteroi and Sao Goncalo'). It also contradicts the stem's own 'western shore'. Fix: 'Rio de Janeiro spreads along the western shore of Guanabara Bay, and its harbour is one of CNN's Seven Natural Wonders of the World.'"
+    },
+    {
+     "claim": "Context: its harbour is one of CNN's Seven Natural Wonders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seven_Natural_Wonders_(CNN)",
+     "note": "'Harbor of Rio de Janeiro', Brazil."
+    },
+    {
+     "claim": "Context: Brasilia, not Rio, is Brazil's capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rio_de_Janeiro",
+     "note": "The capital moved to Brasilia on 21 April 1960."
+    },
+    {
+     "claim": "Context: Sao Paulo, Brazil's biggest city, on a plateau about 70 km inland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/S%C3%A3o_Paulo",
+     "note": "'Brazil's largest urban center'; on the Sao Paulo Plateau, 'roughly 70 kilometers inland from the Atlantic port of Santos'."
+    },
+    {
+     "claim": "Context: Belo Horizonte high among the mountains of Minas Gerais",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belo_Horizonte",
+     "note": "In Minas Gerais at about 850 m; the Serra do Curral to the south rises past 1,500 m."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error, 1 uncertain. Every key holds. The error is a context line (Rio 'wraps around' Guanabara Bay: it lies on the western shore only). The uncertain points are wording: the Great Maya Reef as 'the next longest' reef (Grokipedia's New Caledonian barrier reef page gives that reef, about 1,500-1,600 km, second place), and Sugarloaf as 'bare' rock (no source says bare). Lane note for the reviser: the Amazon context names Brazil with 'about three-fifths' of the forest, and famous-countries-of-the-world keys Brazil by 'most of the Amazon rainforest'; it is a context, not a stem, so it does not break the keying rule, but the fact sheet's own plan was to keep Brazil and the forest apart. WebSearch's allowance ran out after the first search; every check after that was made with WebFetch on Grokipedia, Wikipedia, geology.com, Guinness and the park's own page (uluru.gov.au). Britannica and UNESCO pages refused the fetch."
+}
