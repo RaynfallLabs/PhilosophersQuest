@@ -1,29 +1,405 @@
-{"unit": "northern-and-eastern-europe",
+{
+ "unit": "northern-and-eastern-europe",
  "questions": {
-  "72a1d86144": {"verdict": "ok", "checks": [
-   {"claim": "Key: the Sognefjord is nicknamed the King of the Fjords", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://www.sognefjord.no/", "note": "Wikipedia: 'nicknamed the King of the Fjords'; the Sognefjord region's own Norwegian tourism site heads its page 'The King of the fjords' (Norwegian Wikipedia gives no nickname, so 'Norwegians call' rests on the regional site)."},
-   {"claim": "About 205 km inland, the longest (so farthest-reaching) fjord in Norway", "result": "ok", "source": "https://grokipedia.com/page/Sognefjord ; https://en.wikipedia.org/wiki/Sognefjord", "note": "Both: 205 km; 'Norway's longest and deepest fjord'. Norwegian Wikipedia gives 204-206 km by method."},
-   {"claim": "More than 1,300 m deep; cliffs about 1,000 m", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://no.wikipedia.org/wiki/Sognefjorden", "note": "1,308 m (Nesje); Norwegian Wikipedia 1,303 m; both over 1,300. Cliffs 'to heights of 1,000 metres and more'."},
-   {"claim": "Wrong: the Hardangerfjord (about 180 km, second longest in Norway)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hardangerfjord", "note": "179-180 km, 'the second longest fjord' in Norway; 860 m deep."},
-   {"claim": "Wrong: the Geirangerfjord, a short arm famous for the Seven Sisters", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geirangerfjord", "note": "15 km branch of the Sunnylvsfjorden; Seven Sisters falls; UNESCO 2005 with the Naeroyfjord."},
-   {"claim": "Wrong: the Oslofjord, below the capital, not a fjord in the geologists' sense", "result": "ok", "source": "https://en.wikipedia.org/wiki/Oslofjord", "note": "120 km; 'not a fjord in the geological sense'; runs south from Oslo (so 'below' = south on the map)."},
-   {"claim": "Context: the Sognefjord in western Norway; its arm the Naeroyfjord a World Heritage Site", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://grokipedia.com/page/Sognefjord", "note": "Vestland county, western Norway; Naeroyfjord UNESCO since 2005 (West Norwegian Fjords)."}
-  ]},
-  "60bf54c99f": {"verdict": "ok", "checks": [
-   {"claim": "Key: Stockholm spreads across fourteen islands where Lake Malaren flows into the Baltic", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholm ; https://grokipedia.com/page/Stockholm", "note": "Wikipedia: 'stretches across fourteen islands where Lake Malaren flows into the Baltic Sea'; Grokipedia: 'situated on 14 islands', 'where Lake Malaren meets the Baltic Sea'."},
-   {"claim": "More than fifty bridges", "result": "ok", "source": "https://grokipedia.com/page/Stockholm", "note": "'connected by over 50 bridges'; elsewhere 57."},
-   {"claim": "Medieval old town built on the central island; Gamla Stan from the 1200s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholm ; https://grokipedia.com/page/Stockholm", "note": "'built on the central island next to Helgeandsholmen from the mid-13th century onward' (Stadsholmen)."},
-   {"claim": "Wrong: Copenhagen on Zealand and Amager, no lake meeting the sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Copenhagen", "note": "'mainly on the island of Zealand, with a smaller part on the island of Amager'. Its three city lakes are not an outflow to the sea like Malaren."},
-   {"claim": "Wrong: Helsinki on a peninsula and many islands, not where a lake meets the sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Helsinki", "note": "'at the tip of a peninsula and on 315 islands'; founded at the mouth of the Vantaa, a river, not a lake."},
-   {"claim": "Wrong: Oslo at the head of the Oslofjord", "result": "ok", "source": "https://en.wikipedia.org/wiki/Oslofjord", "note": "The fjord runs north from Bonn to Oslo, its inner end. The stem names Lake Malaren, so Oslo cannot fit."}
-  ]},
-  "8972fcc2b4": {"verdict": "ok", "checks": [
-   {"claim": "Key: Geysir and Strokkur are in Iceland (Haukadalur valley, south-western Iceland, Golden Circle)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir", "note": "Both pages: Haukadalur valley, south-west Iceland, Golden Circle."},
-   {"claim": "Every geyser is named after Geysir; Icelandic verb geysa, to gush", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir", "note": "English 'geyser' derives from Geysir; 'geysa', 'to gush'."},
-   {"claim": "Geysir has hurled water as high as 70 m", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir", "note": "1990s eruptions 'sometimes up to 70 m'; 122 m reported for two days in 2000, so 70 m is a safe, true figure (an understatement, not an error)."},
-   {"claim": "Strokkur spouts every few minutes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir", "note": "'every few minutes' (Wikipedia); 'every 5 to 10 minutes' (Grokipedia); about 50 m from Geysir."},
-   {"claim": "Wrong: Greenland, Ireland, Great Britain", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geyser", "note": "None is among the world's geyser fields; Geysir lies in Iceland."},
-   {"claim": "Context: geysers rare; other great fields Yellowstone, Kamchatka, Chile, New Zealand", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geyser", "note": "'Geysers are quite rare'; major fields: Yellowstone, Kamchatka's Valley of Geysers, El Tatio (Chile), Taupo Volcanic Zone (NZ), Iceland."}
-  ]}
+  "72a1d86144": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sognefjord is nicknamed the King of the Fjords",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://www.sognefjord.no/",
+     "note": "Wikipedia: 'nicknamed the King of the Fjords'; the Sognefjord region's own Norwegian tourism site heads its page 'The King of the fjords' (Norwegian Wikipedia gives no nickname, so 'Norwegians call' rests on the regional site)."
+    },
+    {
+     "claim": "About 205 km inland, the longest (so farthest-reaching) fjord in Norway",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sognefjord ; https://en.wikipedia.org/wiki/Sognefjord",
+     "note": "Both: 205 km; 'Norway's longest and deepest fjord'. Norwegian Wikipedia gives 204-206 km by method."
+    },
+    {
+     "claim": "More than 1,300 m deep; cliffs about 1,000 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://no.wikipedia.org/wiki/Sognefjorden",
+     "note": "1,308 m (Nesje); Norwegian Wikipedia 1,303 m; both over 1,300. Cliffs 'to heights of 1,000 metres and more'."
+    },
+    {
+     "claim": "Wrong: the Hardangerfjord (about 180 km, second longest in Norway)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hardangerfjord",
+     "note": "179-180 km, 'the second longest fjord' in Norway; 860 m deep."
+    },
+    {
+     "claim": "Wrong: the Geirangerfjord, a short arm famous for the Seven Sisters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geirangerfjord",
+     "note": "15 km branch of the Sunnylvsfjorden; Seven Sisters falls; UNESCO 2005 with the Naeroyfjord."
+    },
+    {
+     "claim": "Wrong: the Oslofjord, below the capital, not a fjord in the geologists' sense",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oslofjord",
+     "note": "120 km; 'not a fjord in the geological sense'; runs south from Oslo (so 'below' = south on the map)."
+    },
+    {
+     "claim": "Context: the Sognefjord in western Norway; its arm the Naeroyfjord a World Heritage Site",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://grokipedia.com/page/Sognefjord",
+     "note": "Vestland county, western Norway; Naeroyfjord UNESCO since 2005 (West Norwegian Fjords)."
+    }
+   ]
+  },
+  "60bf54c99f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Stockholm spreads across fourteen islands where Lake Malaren flows into the Baltic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stockholm ; https://grokipedia.com/page/Stockholm",
+     "note": "Wikipedia: 'stretches across fourteen islands where Lake Malaren flows into the Baltic Sea'; Grokipedia: 'situated on 14 islands', 'where Lake Malaren meets the Baltic Sea'."
+    },
+    {
+     "claim": "More than fifty bridges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stockholm",
+     "note": "'connected by over 50 bridges'; elsewhere 57."
+    },
+    {
+     "claim": "Medieval old town built on the central island; Gamla Stan from the 1200s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stockholm ; https://grokipedia.com/page/Stockholm",
+     "note": "'built on the central island next to Helgeandsholmen from the mid-13th century onward' (Stadsholmen)."
+    },
+    {
+     "claim": "Wrong: Copenhagen on Zealand and Amager, no lake meeting the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Copenhagen",
+     "note": "'mainly on the island of Zealand, with a smaller part on the island of Amager'. Its three city lakes are not an outflow to the sea like Malaren."
+    },
+    {
+     "claim": "Wrong: Helsinki on a peninsula and many islands, not where a lake meets the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Helsinki",
+     "note": "'at the tip of a peninsula and on 315 islands'; founded at the mouth of the Vantaa, a river, not a lake."
+    },
+    {
+     "claim": "Wrong: Oslo at the head of the Oslofjord",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oslofjord",
+     "note": "The fjord runs north from Bonn to Oslo, its inner end. The stem names Lake Malaren, so Oslo cannot fit."
+    }
+   ]
+  },
+  "8972fcc2b4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Geysir and Strokkur are in Iceland (Haukadalur valley, south-western Iceland, Golden Circle)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir",
+     "note": "Both pages: Haukadalur valley, south-west Iceland, Golden Circle."
+    },
+    {
+     "claim": "Every geyser is named after Geysir; Icelandic verb geysa, to gush",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir",
+     "note": "English 'geyser' derives from Geysir; 'geysa', 'to gush'."
+    },
+    {
+     "claim": "Geysir has hurled water as high as 70 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geysir",
+     "note": "1990s eruptions 'sometimes up to 70 m'; 122 m reported for two days in 2000, so 70 m is a safe, true figure (an understatement, not an error)."
+    },
+    {
+     "claim": "Strokkur spouts every few minutes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir",
+     "note": "'every few minutes' (Wikipedia); 'every 5 to 10 minutes' (Grokipedia); about 50 m from Geysir."
+    },
+    {
+     "claim": "Wrong: Greenland, Ireland, Great Britain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geyser",
+     "note": "None is among the world's geyser fields; Geysir lies in Iceland."
+    },
+    {
+     "claim": "Context: geysers rare; other great fields Yellowstone, Kamchatka, Chile, New Zealand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geyser",
+     "note": "'Geysers are quite rare'; major fields: Yellowstone, Kamchatka's Valley of Geysers, El Tatio (Chile), Taupo Volcanic Zone (NZ), Iceland."
+    }
+   ]
+  },
+  "12a4c2cfe3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Tallinn is Estonia's capital; its Old Town a World Heritage Site",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tallinn ; https://en.wikipedia.org/wiki/Tallinn_Old_Town",
+     "note": "Capital and largest city of Estonia; Old Town on the UNESCO list since 1997."
+    },
+    {
+     "claim": "About 2 km of medieval wall survives",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tallinn ; https://et.wikipedia.org/wiki/Tallinna_linnamüür",
+     "note": "Grokipedia: 'approximately 2 kilometers of city walls surviving from the 14th to 16th centuries'; Estonian Wikipedia: final length 2.35 km, about 1.85 km survives. 'About 2 km' holds. 'Rings' is fair: Wikipedia, 'The walls and the many gates are still largely extant today.'"
+    },
+    {
+     "claim": "About half of its 46 towers still standing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tallinn ; https://et.wikipedia.org/wiki/Tallinna_linnamüür",
+     "note": "Grokipedia: 'originally featuring 46 defensive towers, of which about half remain intact' (another passage says 66). Estonian Wikipedia: 45-46 towers, 28 survive whole (about 60 percent), so 'about half' is a fair round; 'more than half' would be closer if the writer wants it."
+    },
+    {
+     "claim": "Wrong: Riga (Latvia's capital), Vilnius (Lithuania's), Helsinki (Finland's)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Riga ; https://en.wikipedia.org/wiki/Vilnius_city_wall ; https://en.wikipedia.org/wiki/Helsinki",
+     "note": "None is Estonia's capital, which the stem names."
+    },
+    {
+     "claim": "Context: Tallinn faces Helsinki across the Gulf of Finland about 80 km away; Old Town keeps its medieval street plan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Helsinki ; https://en.wikipedia.org/wiki/Tallinn_Old_Town",
+     "note": "'Helsinki is 80 kilometres north of Tallinn'; the Old Town 'has managed to wholly preserve its structure of medieval and Hanseatic origin', 'an exceptionally intact 13th century city plan'."
+    },
+    {
+     "claim": "Context: most of Vilnius's wall was torn down long ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vilnius_city_wall",
+     "note": "Built 1503-1522; the Russian government 'ordered to tear down most of the wall and all the gates' except the Gate of Dawn."
+    }
+   ]
+  },
+  "2a8b055ee2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Wieliczka mine lies a short ride from Krakow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wieliczka_Salt_Mine ; https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine",
+     "note": "'near Krakow in southern Poland'; Grokipedia: about 12-13 km south-east of Krakow. Warsaw, Gdansk and Wroclaw are hundreds of km away."
+    },
+    {
+     "claim": "Salt dug for about 700 years",
+     "result": "ok",
+     "source": "https://www.wieliczka-saltmine.com/individual-tourist/about-the-mine ; https://pl.wikipedia.org/wiki/Kopalnia_Soli_„Wieliczka”",
+     "note": "Official site: 'Over more than 700 years, 26 shafts were struck'; 13th century to 30 June 1996 (Polish Wikipedia)."
+    },
+    {
+     "claim": "A chapel more than 100 m underground carved from rock salt (floor, walls, pillars) with chandeliers of salt crystals",
+     "result": "ok",
+     "source": "https://pl.wikipedia.org/wiki/Kopalnia_Soli_„Wieliczka” ; https://grokipedia.com/page/Wieliczka_Salt_Mine",
+     "note": "St. Kinga's Chapel '101 metrow pod ziemia'; floor carved in one block of salt; chandeliers 'sporzadzone z solnych krysztalow'. Grokipedia: floor, walls, ceiling and pillars hewn from salt."
+    },
+    {
+     "claim": "Context: about 13 km south-east of Krakow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wieliczka_Salt_Mine",
+     "note": "12-13 km south-east."
+    },
+    {
+     "claim": "Context: Krakow Poland's capital until 1596, when the royal court moved to Warsaw",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kraków ; https://grokipedia.com/page/Kraków",
+     "note": "'the official capital of Poland until 1596'; Sigismund III Vasa moved the court in 1596."
+    },
+    {
+     "claim": "Context: the mine on UNESCO's first list in 1978, Krakow's centre the same year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine ; https://en.wikipedia.org/wiki/Kraków",
+     "note": "'In 1978 the Wieliczka Salt Mine was placed on the original UNESCO list'; Krakow's historic centre 1978 (2nd session)."
+    }
+   ]
+  },
+  "7e3b26979e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Charles Bridge crosses the Vltava",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Bridge ; https://grokipedia.com/page/Charles_Bridge",
+     "note": "Both pages."
+    },
+    {
+     "claim": "Begun in 1357",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Bridge",
+     "note": "Begun 1357 under Charles IV, finished 1402."
+    },
+    {
+     "claim": "Thirty statues of saints line the bridge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Bridge ; https://grokipedia.com/page/Charles_Bridge",
+     "note": "30 statues and statuary groups 'to honor saints and religious figures' (Grokipedia). Two groups centre on Christ (the Calvary crucifix, the Pieta), but each also shows saints (Mary, John, Mary Magdalene), so the round is fair at 6th grade. Optional tightening: 'Thirty statues, most of them saints'."
+    },
+    {
+     "claim": "From the Old Town to the Lesser Town on the opposite bank",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Bridge",
+     "note": "Joins the Old Town with the Lesser Town (Mala Strana)."
+    },
+    {
+     "claim": "Wrong: the Danube, the Elbe, the Vistula",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube ; https://grokipedia.com/page/Vltava",
+     "note": "The Danube's ten countries do not include Czechia; the Elbe takes in the Vltava at Melnik, north of Prague, and does not pass through Prague; the Vistula is Poland's."
+    },
+    {
+     "claim": "Context: the Vltava the longest river wholly inside Czechia, divides Prague, joins the Elbe at Melnik",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vltava",
+     "note": "'the longest river entirely within the Czech Republic' (430 km); 'bisects the capital'; joins the Elbe at Melnik."
+    },
+    {
+     "claim": "Context: 'Czechia (the Czech Republic)' as the US government's form",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Name_of_the_Czech_Republic",
+     "note": "The US government has used Czechia since 2021; the Czech Foreign Ministry told its Czech Centres in July 2026 to use 'Czech Republic', but both names stay official. The State Department page could not be read (403)."
+    },
+    {
+     "claim": "Context: the Danube flows past Vienna and Budapest but never through Czechia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube",
+     "note": "Four capitals: Vienna, Bratislava, Budapest, Belgrade; Czechia only in its drainage basin."
+    }
+   ]
+  },
+  "7a517da5ba": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Ukraine is the largest country wholly within Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ukraine ; https://en.wikipedia.org/wiki/List_of_European_countries_by_area",
+     "note": "Grokipedia: 'the largest country by area entirely within Europe'; Wikipedia: 'the second-largest country in Europe after Russia'. True by Ukraine's internationally recognised borders (603,549 sq km), which still stand in December 2026."
+    },
+    {
+     "claim": "December 2026 status: borders, size, capital not changed by the war; no partisan line in stem or context",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peace_negotiations_in_the_Russo-Ukrainian_war_(2022–present) ; https://grokipedia.com/page/Ukraine",
+     "note": "No ceasefire or peace agreement signed by December 2026; Ukraine has ceded no land; neither the UN, the US nor any major state recognises Crimea or the four annexed oblasts as Russian (talks in Abu Dhabi and Geneva, Jan-Feb 2026, stalled on Russia's demand for the rest of Donbas; Zelenskyy's November 2026 offer to freeze the line was not taken up). Kyiv remains the capital. Stem and context say nothing about the war or Crimea; no partisan wording."
+    },
+    {
+     "claim": "Durability of the size record (spec item 9; lead's 'records that may change' rule)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/List_of_European_countries_by_area",
+     "note": "The record holds only by the recognised borders. Wikipedia's figure 'Includes Crimea (26,945 km2) and other territory annexed by Russia but internationally recognized as part of Ukraine'; 115,440 sq km (19%) was occupied as of 22 July 2025. Government-held land (about 488,000 sq km) is smaller than European France (543,941) and Spain (498,485), and a settlement on Russia's 2026 terms (Crimea plus Donetsk and Luhansk, about 80,000 sq km more) would leave Ukraine at about 523,000 sq km, so France would become the largest country wholly in Europe. Lead decides: keep (true by the UN-recognised borders every atlas uses), or re-hook Ukraine on a fact no settlement can undo, e.g. Kyiv's golden domes and the Kyiv Pechersk Lavra's cave monastery above the river, with the sunflower plains."
+    },
+    {
+     "claim": "Sunflowers grown for their oil have long been the most profitable crop",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Agriculture_in_Ukraine ; https://uk.wikipedia.org/wiki/Соняшник_однорічний ; https://en.wikipedia.org/wiki/Sunflower_oil",
+     "note": "The only source is Wikipedia's 'has long been the most profitable crop', marked 'citation needed'; Grokipedia's Ukraine and Economy of Ukraine pages, Ukrainian Wikipedia's sunflower and agriculture pages do not say it (Britannica and USDA FAS could not be read). Sourced alternatives: sunflower is 'the main oil crop in Ukraine' (Ukrainian Wikipedia); Ukraine made 23 percent of the world's sunflower oil in 2022, second to Russia (Sunflower oil page); Grokipedia: before 2022 Ukraine exported roughly half the world's sunflower oil. Fix: 'where sunflowers grown for their oil are the main oilseed crop' or 'one of the world's two great sunflower-oil lands'."
+    },
+    {
+     "claim": "A land of wide plains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ukraine",
+     "note": "'mostly flat plains'."
+    },
+    {
+     "claim": "Russia the largest country in Europe, stretching far across Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_European_countries_by_area",
+     "note": "European Russia 3,952,550 sq km; 17,035,650 sq km in all."
+    },
+    {
+     "claim": "Wrong: France, Spain, Sweden, and the context's order (France, then Spain, then Sweden, counting European land)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_European_countries_by_area",
+     "note": "European France 543,941; Spain 498,485 (506,009 with Ceuta, Melilla, the Canaries); Sweden 438,574. France and Spain are not wholly in Europe at all (overseas lands; Canaries, Ceuta, Melilla), so they are wrong both ways; the context's 'counting only their land in Europe' is careful and right."
+    },
+    {
+     "claim": "Context: Kyiv, the capital, famous for its golden-domed churches",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kyiv ; https://en.wikipedia.org/wiki/St._Michael%27s_Golden-Domed_Monastery",
+     "note": "'the capital and largest city of Ukraine'; skyline of 'golden-domed cathedrals'; St. Michael's Golden-Domed Monastery (domes destroyed 1935, rebuilt, gilded)."
+    }
+   ]
+  },
+  "b87a9d320b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sami, whose homeland (Sapmi) covers the far north of Norway, Sweden and Finland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sámi",
+     "note": "Sapmi 'encompasses large northern parts of Norway, Sweden, and Finland, and of the Kola Peninsula in Russia'. Grokipedia has no Sami page (writer's note)."
+    },
+    {
+     "claim": "Some families still follow their reindeer between summer and winter pastures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sámi",
+     "note": "'Traditional summer and winter pastures sometimes lie on different sides of these borders'; Mountain Sami travel seasonally with their reindeer."
+    },
+    {
+     "claim": "Camping in cone-shaped tents called lavvus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lavvu",
+     "note": "'a temporary conical tent similar in structure to the tipi' (Sami page); 'still used as a temporary shelter by the Sami'; lets herders 'follow their reindeer herds'."
+    },
+    {
+     "claim": "They elect parliaments of their own in all three countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sámi",
+     "note": "Finland (act of 1973), Norway (first elected 1989), Sweden (1993). Russia recognises no Sami parliament, and the stem says three countries."
+    },
+    {
+     "claim": "Wrong: the Inuit, the Nenets, the Chukchi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Inuit ; https://en.wikipedia.org/wiki/Nenets ; https://grokipedia.com/page/Chukchi_people",
+     "note": "Inuit: Greenland, northern Canada, Alaska (marginally Chukotka); Nenets: Russia's Arctic coast between the Kola and Taymyr peninsulas, reindeer herders; Chukchi: Chukotka, some nomadic reindeer herders. None lives in northern Norway, Sweden or Finland."
+    },
+    {
+     "claim": "Context: about one Sami in ten connected with reindeer herding; the law protects herding as a Sami livelihood in Norway and Sweden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sámi ; https://en.wikipedia.org/wiki/Reindeer_herding",
+     "note": "'about 10% of Sami were connected to reindeer herding' (2007 figure); 'legally protected as an exclusive Sami livelihood' in Norway and Sweden (concession areas aside); not reserved in Finland."
+    },
+    {
+     "claim": "Context: the Inuit live in Greenland, northern Canada and Alaska",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Inuit",
+     "note": "True (not exhaustive: a small presence in Chukotka)."
+    }
+   ]
+  },
+  "7ee2ecd246": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Billund stands on the Jutland Peninsula, mainland Denmark",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Billund,_Denmark ; https://grokipedia.com/page/Jutland",
+     "note": "'a town in Jutland, Denmark'; Jutland comprises 'the continental mainland of Denmark' and Schleswig-Holstein."
+    },
+    {
+     "claim": "First plastic Lego bricks from the Billund factory in 1949; head office still there; Legoland opened 1968",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Billund,_Denmark ; https://en.wikipedia.org/wiki/Lego",
+     "note": "'Plastic Lego bricks were first released from the factory in 1949'; 'the home of the Lego Group's head office'; Legoland Billund 'opened on 7 June 1968'."
+    },
+    {
+     "claim": "Wrong: the Scandinavian Peninsula",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scandinavian_Peninsula",
+     "note": "'roughly comprises the mainlands of Sweden, Norway and the northwestern area of Finland'; Denmark is in cultural Scandinavia but not on the peninsula."
+    },
+    {
+     "claim": "Wrong: the Kola and Iberian Peninsulas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nenets ; https://en.wikipedia.org/wiki/Scandinavian_Peninsula",
+     "note": "Kola is in north-west Russia; Iberia is Spain and Portugal."
+    },
+    {
+     "claim": "Context: Jutland between the North Sea and the Baltic, reaching north from Germany; with the islands (Zealand, Copenhagen) it makes up the country",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jutland ; https://en.wikipedia.org/wiki/Copenhagen",
+     "note": "North Sea west, Skagerrak north, Kattegat and Baltic east; 68 km land border with Germany. Copenhagen on Zealand and Amager. 'Makes up the country' means Denmark proper (Greenland and the Faroes are the Kingdom's self-governing parts); fair at this level."
+    }
+   ]
+  }
  },
- "unit_notes": ""}
+ "unit_notes": "WebSearch's allowance was spent at this agent's first search; every check was read on direct pages with WebFetch (Grokipedia, English, Norwegian, Estonian, Polish and Ukrainian Wikipedia, the Wieliczka mine's site, sognefjord.no). Britannica, UNESCO, the State Department and USDA FAS pages refused the fetch. Ukraine (7a517da5ba): no line is partisan or dated, and in December 2026 the borders, size and capital stand as the stem says (no ceasefire, no cession, no recognition of the annexations). But the size record rests on the recognised borders, and a settlement on the terms Russia pressed in the 2026 talks would make France the largest country wholly in Europe; and 'the most profitable crop' has a single uncited source. Lane note for the judge, not a fact error: Q 7e3b26979e's context says the Danube flows past Vienna and Budapest, which is close to the T1 great-rivers key (the Danube by its capitals)."
+}

@@ -404,3 +404,10 @@ stays the place. T4 stays about 72% US ("keep it").
   the Vltava (Charles Bridge), Ukraine (largest wholly in Europe), the Sámi,
   Jutland (Lego, Billund). T3+ units key none of these again; the Danube's
   many-countries record is T5 great-river-basins'.
+- **Ukraine (T2 northern-and-eastern-europe):** the fact-check found the
+  "largest country wholly in Europe" record rests on the UN-recognised
+  borders, with about 19% occupied and a land cession on the table in the
+  2026 talks. A key that one treaty could flip is fragile, so its reviser
+  re-keys Ukraine by a stable fact (Kyiv's golden domes and the cave
+  monastery of the Lavra, the black earth, or the sunflower as the main
+  oilseed crop), naming the borders plainly with no partisan comment.
