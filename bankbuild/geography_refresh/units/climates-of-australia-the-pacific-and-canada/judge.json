@@ -1,0 +1,126 @@
+{
+ "unit": "climates-of-australia-the-pacific-and-canada",
+ "questions": {
+  "2065b9e132": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'Hobart, in Tasmania' hands over T2 australia's final key: its question gives Hobart's island and asks which island it is (Tasmania), and this context answers it.",
+     "fix": "'... and Hobart, far to the south, is cool, with rain in every season.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'Aboriginal peoples of the region count as many as six seasons' an error: the Larrakia, Darwin's own people, count seven.",
+     "fix": "'... and Aboriginal peoples of the region count six or seven seasons.'"
+    }
+   ]
+  },
+  "443f9dcf07": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "72eb27019b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It is New Zealand's largest national park' singles out the one choice that names a national park (Canterbury, Central Otago and the Marlborough Sounds are not parks). 'Countless short-lived waterfalls pour down its cliffs' repeats T2 new-zealand-and-the-pacific-islands' final Milford stem ('a fjord in New Zealand's Fiordland National Park, while waterfalls pour off the cliffs around it'). A player who met that stem picks Fiordland without knowing anything about its rain.",
+     "fix": "Drop the national-park sentence and the waterfalls clause. Let the rain carry the question and add the region's emptiness: 'New Zealand's climate is mostly mild and damp, but one corner of its South Island is far wetter. Many parts get more than 7 m of rain a year, rain falls on about 200 days, and only about 130 people live in all its mountains and forests (check the count; facts.md F11 gives 132 in 2023). Which region is it?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks two figures in the context uncertain: Milford Sound's 'about 6.7 m' and the Marlborough Sounds' 'well under 1 m'.",
+     "fix": "'Milford Sound, inside it, averages more than 6 m of rain a year' and '... the Marlborough Sounds, at the north-eastern tip, get only a small share of Fiordland's rain.'"
+    }
+   ]
+  },
+  "f69a7de3f9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'One group of tropical islands' fits Fiji and Hawaii, but most 6th graders know Cuba and Puerto Rico as single islands, so only two choices are live. A player who knows that Hawaii's hurricanes come in summer and autumn is then left with Fiji.",
+     "fix": "Make every choice a group of islands north of the equator: replace Cuba and Puerto Rico with 'the Bahamas' and 'the Virgin Islands' (check: wet season and hurricane season June to November for both), and rewrite the context to match."
+    },
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "The stem is weather data only: a temperature range, the trade winds and the months of two seasons. It gives no picture of the islands themselves, so the question is a bare match against a climate table.",
+     "fix": "Add one picture of Fiji's own weather or land, e.g. 'On its largest island, the side facing the trade winds is green with rainforest, while the far side is drier and sunny enough for fields of sugar cane (check).' Do not use 'more than 330 islands': T2 regions-of-the-world's final stem already hooks Fiji by that count. Keep 'great tropical storms' rather than 'cyclones', and do not say which side of the equator the islands lie on."
+    }
+   ]
+  },
+  "b1830a0ab8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ff0f29dcc8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "No wrong choice is live. A player only has to know that Vancouver is on the Pacific coast (T1 knowledge, and T2 canada's final context says 'Vancouver faces the Pacific Ocean'). The Atlantic Ocean, the Gulf Stream and the Great Lakes all lie on the far side of the country. The gate also flags 'the Pacific Ocean' as a toddler-level answer.",
+     "fix": "Phrase the choices as reasons, so that the climate fact decides the answer: 'mild, damp air off the Pacific Ocean', 'warm water carried north by the Gulf Stream', 'warm chinook winds down from the mountains', 'heat stored in the waters of the Great Lakes'. Do not offer 'the Rocky Mountains' or 'the Coast Mountains' as a choice: their shelter from Arctic air is partly true."
+    }
+   ]
+  },
+  "6f7bd5726f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c29bb08284": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'the mistral is a cold wind of southern France' hands over T2 climates-of-europe-and-russia's final key: its stem describes the cold, dry wind of Provence, in southern France, and asks its name.",
+     "fix": "Replace the choice 'the mistral' with 'the zonda' (a warm, dry wind off the Andes in western Argentina, which climates-of-latin-america names only in a context). Then the context reads: 'The Santa Ana blows in southern California, the zonda down the Andes into western Argentina, and the harmattan carries Sahara dust across West Africa.' If the mistral stays as a choice, gloss it only as 'a wind of Europe'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks two claims uncertain. 'Within hours ... melt away snow 30 cm deep' outruns the sources. '30 or more chinook days a year' is not a count for Calgary itself.",
+     "fix": "'Within hours that wind can raise the temperature by 20°C or more, and within a day it can make snow 30 cm deep almost vanish.' This also matches the lead's ruling: the chinook is keyed by Calgary's snow melting in a day. In the context: '... onto Calgary and southern Alberta, where some towns have 30 or more chinook days a year.'"
+    }
+   ]
+  },
+  "08045e2474": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'so the building's warmth cannot thaw the ground' tells the player that the ground itself is frozen, which is the definition of permafrost. Permafrost is also the only choice that is ground (an ice sheet, a glacier and sea ice are bodies of ice), so the stem names the answer.",
+     "fix": "'The round Igloo Church sits on a bed of gravel a metre thick, so the building's warmth cannot reach what lies beneath it. What lies under the town?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Sea ice floats on the ocean, so a 6th grader rules it out at once for a town on land. Only permafrost, an ice sheet and perhaps a glacier stay live.",
+     "fix": "Replace 'sea ice' with 'the bare rock of the Canadian Shield' (check: Inuvik lies on the delta's edge, west of the Shield), and rewrite the context to match."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'a town on the Mackenzie River's delta in Canada's far north' tells the player that the Mackenzie ends in the far north. That hands over T2 canada's final key: Canada's longest river flows north into the Arctic Ocean; which river is it?",
+     "fix": "'In Inuvik, a town about 200 km north of the Arctic Circle in Canada's far north, ...' (the fact-check confirms the distance)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the context's 'about four-fifths of Nunavut' may understate. Grokipedia's Nunavut page says nearly the whole territory.",
+     "fix": "'... it lies under about half of Canada and most of Nunavut ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions; no two of these three units key the same fact (British Columbia, Vancouver and Winnipeg are keyed only here, and the other two units do not touch them). The fixes above clear the stems and contexts that hand over keys of final units: Tasmania (australia), the mistral (climates-of-europe-and-russia) and the Mackenzie (canada). In the other direction, final units that hand over keys of this unit, for the lead to trim: (1) australia's Perth context ends 'and Darwin on the north', which places Darwin in the tropical north beside this unit's monsoon stem; trim it to '... while Brisbane lies on the east coast'. (2) new-zealand-and-the-pacific-islands' Milford stem ('Fiordland National Park', 'waterfalls pour off the cliffs') is why the Fiordland stem must stop echoing it. (3) canada's Vancouver context ('Vancouver faces the Pacific Ocean') is why the Pacific question needs choices phrased as reasons. (4) regions-of-the-world's final stem hooks Fiji by 'more than 330 islands', so the Fiji revise must use another picture. The chinook is keyed by Calgary as the lead settled; the Santa Ana stays a choice only (T5 may use it as the foehn's example). Climate is told descriptively throughout, with no alarm. The scope's core is covered: Darwin's Wet and Dry, the dry continent, Fiordland, a Pacific storm season, Winnipeg, Vancouver, the Great Bear Rainforest, the chinook and permafrost. Sydney's Christmas summer is left unkeyed, which is fine. Apply every fix in factcheck.json; the low 'fact' items above only point to them."
+}

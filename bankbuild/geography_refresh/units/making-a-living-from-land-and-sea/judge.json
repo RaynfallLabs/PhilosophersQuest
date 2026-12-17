@@ -1,0 +1,98 @@
+{
+ "unit": "making-a-living-from-land-and-sea",
+ "questions": {
+  "9f444db775": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0689e46aab": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: 'has been worked as an open pit since 1915' says the pit is still worked, but its digging has been moving underground since 2019.",
+     "fix": "'... was first worked as an open pit in 1915, and since 2019 its digging has been moving underground.'"
+    }
+   ]
+  },
+  "a10a3f3f93": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'named for Panama, the country it was shipped through' lets a player reason that the hats came from beyond Panama, and Ecuador is the only choice south of it. Mexico, Guatemala and Costa Rica all lie to the north, and their goods would not pass through Panama to reach the United States. Ecuador is also the only South American choice.",
+     "fix": "Take the reasoning clue out of the stem: 'The Panama hat, the light straw hat Theodore Roosevelt wore on a visit to the Panama Canal's building site in 1906, is named for Panama, but it has never been made there. Weavers in another country make it by hand ...', and leave the shipping story to the context. Alternatively, swap Guatemala for Chile so that two choices lie south of Panama. Avoid Peru and Colombia, where palm-straw hats are woven from the same plant."
+    }
+   ]
+  },
+  "c9f1e6776e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks the context an error. Commercial cod fishing first reopened in part in 1997 to 1999, and what happened in 2024 was that the northern cod moratorium was lifted. The '15 to 90 m' depths also differ by source.",
+     "fix": "'The Grand Banks are shallow undersea banks on North America's continental shelf, far shallower than the open ocean round them, south-east of Newfoundland, and in 2024 Canada lifted its long ban on fishing the northern cod off Newfoundland's north and east coasts.'"
+    }
+   ]
+  },
+  "0a3cd41268": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'the flat fields around them' describes a prairie, and 'close to half of it in Saskatchewan alone' names one of the Prairie Provinces. T2 canada's final Saskatchewan context says 'with prairie in its south', and T1 natural-regions teaches that the prairie is North America's flat grassland. A player gets 'the Prairie Provinces' from its own name without knowing where Canada's wheat grows.",
+     "fix": "'Rows of tall wooden grain elevators once stood beside the railway tracks in the farm towns of one region of Canada, storing the harvest until trains hauled it away. Most of Canada's wheat grows in this region. Which region is it?' Move Saskatchewan's near-half share to the context."
+    }
+   ]
+  },
+  "0b7ddfd24c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'anchor floating net pens in the sheltered inlets' restates cooking T1's key for how farmed salmon is raised ('A netted pen in a coastal bay'), so this stem answers a cooking question in passing.",
+     "fix": "'Salmon farmers raise fish in the sheltered inlets of one country's long, deeply cut coast until they are grown ...', and keep the pens in the context; or leave the stem if the lead accepts the cooking echo as a hook."
+    }
+   ]
+  },
+  "6a8979398a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T5 industry-development-and-trade's scope plans to key Zollverein's afterlife: closed in 1986, now a World Heritage Site and a design museum. Once that unit is built, this stem's 'is now a museum and a World Heritage Site' would hand its key over.",
+     "fix": "'Zollverein, a coal mine in Essen often called the most beautiful coal mine in the world, sent up coal for more than a century to feed the steel mills of the German region around it, where ...'; or tell T5 to key Zollverein another way."
+    }
+   ]
+  },
+  "61766647bd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'across the lagoon', right beside 'Venice', tells the player that Venice stands in a lagoon. That is T1 living-with-the-land-around-the-world's key: the city on islands in a shallow lagoon. The leak is mild, because Venice's lagoon is widely known.",
+     "fix": "'The glassmakers moved to an island a short boat ride away, where artisans still blow ...' The context already places Murano 1.5 km north of Venice."
+    }
+   ]
+  },
+  "14646e3975": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: 'its miners dig most of the world's gem-quality opal' is not settled across sources, and the context's 'Alice Springs ... lives mostly by tourism' is wrong, since public services lead there.",
+     "fix": "Stem: 'Its miners dig opal, and it calls itself the opal capital of the world.' Context: '... and Alice Springs, near the middle of the continent, is a gateway for travellers and a centre of government services, not a mining town.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions; no two of these three units key the same fact (Chile appears here only as the copper key's setting and as a wrong choice in the salmon question). Lead note (3) is met: no stem, choice or context places the pampas or names Lake Maracaibo, and gauchos, Brazil's coffee, Bordeaux and Venezuela's oil are left out. Each answer keys the trade or the place of the trade, not a fact other T2 units key for the same places: Chile's shape (the-andes), Ecuador's Galápagos (south-americas-countries-and-cities), Panama's canal (our-neighbours), Saskatchewan's straight borders (canada) and Venice's lagoon and piles (living-with-the-land, great-cities) are all different facts. Things the lead should know: (1) T2 canada's final Saskatchewan context ('prairie in its south') makes the Prairie Provinces tell worse, so the stem must drop both 'flat' and Saskatchewan. (2) The-amazon's final context already says 'The cerrado is the savanna of Brazil's central plateau', which hands over T5 the-koppen-climate-map's planned cerrado key before this unit's 'the Cerrado, the vast savanna of central Brazil' does; T5 should key the cerrado by something else. (3) Cooking T3's stem names the Grand Banks as a cod ground of the 1500s. This stem keys the Banks by Newfoundland, fog and icebergs, so it stands. (4) T4 the-oceans-great-currents keys the fog where the currents meet over the Banks; this stem says only that fog hides the Banks, which is fine. Apply every fix in factcheck.json; the low 'fact' items above only point to them."
+}

@@ -1,0 +1,109 @@
+{
+ "unit": "languages-and-faiths-of-the-americas-and-europe",
+ "questions": {
+  "6d1f117713": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks two claims in the context uncertain. Its order (Colombia second) depends on how speakers are counted: counting all speakers puts the United States second. And Spanish is official in 18 countries of the Americas, but it is not the main home language in all of them (Paraguay).",
+     "fix": "Use the fact-check's wording: 'Colombia has about 52 million Spanish speakers and Spain and Argentina about 47 million each. The United States has between about 42 and 58 million, depending on whether only native speakers are counted, still far fewer than Mexico', and 'Spanish is an official language of 18 countries of the Americas.'"
+    }
+   ]
+  },
+  "882264cc8c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'Brazil, the land of samba and of most of the Amazon rainforest' restates T1 famous-countries-of-the-world's final key almost word for word: its stem has most of the Amazon rainforest inside one country's borders and samba dancers at Carnival, and asks which country (Brazil). It is also a stapled hook, since neither fact bears on the language. The question's real wonder, a former colony with fifteen times its old ruler's people, needs no help.",
+     "fix": "'Brazil has more than 200 million people, over fifteen times as many as the European country that ruled it until 1822. Nearly all Brazilians speak that country's language. Which language is it?'"
+    }
+   ]
+  },
+  "51b78dd18e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b2de987718": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'The country even named its money after the language' an error: the currency is named after the Guaraní people. It also marks the Bolivian count of 33,000 as out of date.",
+     "fix": "'Its money even shares the language's name: the guaraní.' In the context: '... but only a few tens of thousands of Bolivians, fewer than one in a hundred, speak it.'"
+    }
+   ]
+  },
+  "227d73f08e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Like Spanish, French and Italian, one language ... grew from Latin' teaches that Spanish and French grew from Latin. That is the premise of T2 regions-of-the-world's final key: Latin America is named for its languages that grew from Latin. (The Latin-to-Rome-to-Romanian root is answered well by the Romani decoy.)",
+     "fix": "'Like Italian, one language of eastern Europe grew from Latin.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks two claims in the context uncertain: the Dacia origin is told as settled though scholars still dispute it, and 'the only Romance language at home in eastern Europe' depends on whether Aromanian counts as a separate language.",
+     "fix": "'... grew from the Latin spoken in the Roman provinces along the lower Danube, Dacia among them', and 'by far the largest Romance language of eastern Europe'."
+    }
+   ]
+  },
+  "788cd32c38": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "74cfea5366": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The context names each Christian branch as 'most numerous' where it leads, but calls Islam only 'Muslim communities' in Albania, Bosnia and Kosovo, where Islam is the largest faith. Lead ruling (1): a majority faith is named as the majority, never as 'communities'.",
+     "fix": "'... and Orthodox Christians in the east and south-east, from Greece and Romania to Russia; Islam is the largest faith in Albania, Bosnia and Kosovo, and Europe's largest Jewish community lives in France.'"
+    }
+   ]
+  },
+  "a9622c69e6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context tells the story at Lourdes: Bernadette Soubirous said she saw the Virgin Mary there in 1858. units.json's not_here gives that story to theology. The clause is attributed and nothing of it is keyed, so it is respectful, but the lane is cleaner without it.",
+     "fix": "'Lourdes lies in south-western France, and Catholics honour its Grotto of Massabielle.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'has hundreds of hotels' uncertain: French Wikipedia now counts 144 hotels.",
+     "fix": "'... and has more than a hundred hotels' (or 'more hotel rooms than any French city but Paris')."
+    }
+   ]
+  },
+  "92adeb5303": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The context states two shrine records that break lead ruling (1). First, 'about twice as many visitors a year as the best-known shrines of Mary elsewhere' fails against Aparecida, which draws about 12 to 13 million a year, on the lower Guadalupe counts. Second, 'Aparecida ... is the largest cathedral in the world' is a record that other churches claim on other measures.",
+     "fix": "'The Basilica of Our Lady of Guadalupe, finished in 1976, is among the most visited Catholic shrines on Earth, drawing more pilgrims than Lourdes or Fátima, with millions in the days around 12 December. Aparecida, in Brazil, is one of the largest churches in the world, Luján is Argentina's great shrine and Copacabana Bolivia's, but none of them stands in Mexico City.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem never says what 'the image hung above it' is, so a 6th grader cannot tell what image is meant.",
+     "fix": "'... for a close view of the famous image of Mary that hangs behind it.' All four choices are shrines of Mary, so this gives nothing away, and 'behind the altar' is the exact form the fact-check gives."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions; no two of these three units key the same fact. Faith lines after the fixes: Islam is named as the majority faith of Albania, Bosnia and Kosovo (Lutheran), and the Guadalupe context keeps only a record that holds against Aparecida. No line says which faith is right, Bernadette's vision and the image are told without any miracle stated or denied, and Basque is not keyed (theology T1's key). The stem that hands over a final unit's key is the Portuguese question's T1 Brazil hooks; the Romanian stem's 'Spanish, French ... grew from Latin' is a lesser echo of regions-of-the-world's key. In the other direction, a mild leak for the lead: the in-review great-cities-and-built-wonders Corcovado context says the peak's 'name is Portuguese for hunchback' and the-amazon's final Madeira context says 'whose name is Portuguese for wood', so both tell a player that Brazil's place names are Portuguese. That leak is minor, because the fix above makes the fifteen-to-one wonder carry the Portuguese question; trimming great-cities to 'its name means hunchback' would clear it. The scope's sacred places are covered by Lourdes and Guadalupe (Canterbury appears as a choice); the Slavic and Germanic families are not keyed, which nine questions allow. Apply every fix in factcheck.json; the low 'fact' items above only point to them."
+}

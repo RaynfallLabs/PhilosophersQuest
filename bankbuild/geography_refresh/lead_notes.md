@@ -472,3 +472,6 @@ stays the place. T4 stays about 72% US ("keep it").
   levelled ridge, the Tower of London (Crown Jewels). A later
   people-change-the-land unit keying Amsterdam's piles never offers Venice
   as a wrong choice and never names Venice's piles.
+- **Darwin** is T2 climates-of-australia's key (wet and dry seasons): the
+  final Australia unit's contexts no longer name it (Darwin stays a wrong
+  choice in its Perth question, let stand).
