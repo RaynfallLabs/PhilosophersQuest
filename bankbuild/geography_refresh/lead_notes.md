@@ -121,7 +121,7 @@ a 2025 plan to say "Arabian Gulf" was never made formal); **the Falkland
 Islands (Islas Malvinas)** and the Falkland Current (Malvinas Current) (the
 US government's own form; the islands' sovereignty is T5 contested-places
 ground, each claim credited to its side, no verdict); **the Sea of Japan (East
-Sea)**; **Burma (Myanmar)** (the US government's name for the country). Check
+Sea)**; **Burma (Myanmar)** (the US government's name for the country). **Türkiye (Turkey)**: the US Board on Geographic Names approved Türkiye in 2023 and the State Department uses it. Check
 any other two-name place the same way. Either form may stand in a stem, a
 choice or a key; the renaming itself is never asked. The six pilots were
 brought to this rule on 2026-12-16 (the Alaska question, the Arabia question,
@@ -252,3 +252,9 @@ stays the place. T4 stays about 72% US ("keep it").
   ruling): another bank's stem that names a capital in passing (economics'
   lawmakers in Sacramento, a grammar stem's "state CAPITOL") does not block the
   key. Another bank's KEY still does.
+- **famous-countries-of-the-world** keys Russia, Japan, Brazil, Italy, Greece,
+  Canberra, London, Cairo and Beijing by their hooks; Tokyo, Rio and the
+  Thames-side Parliament may not stand in a stem that keys their own country
+  or city. History keys Parliament on the Thames (the Great Stink): London's
+  hook is something else. Canada as the second-largest country is
+  our-neighbours-canada-and-mexico's key.

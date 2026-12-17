@@ -1,8 +1,8 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "e4bb406b6b": {
+  "4a0ec5f00b": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.40 > 1.30"
@@ -12,17 +12,15 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"russia\""
    ]
   },
-  "d33db86fc7": {
+  "bddab10567": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.00 > 1.30"
    ],
-   "info": [
-    "voice: long(49>45)"
-   ],
+   "info": [],
    "flag": []
   },
-  "248e72fc60": {
+  "61c3190993": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.25 > 1.30"
@@ -40,10 +38,11 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"canberra\""
    ]
   },
-  "c5afaad537": {
+  "1306a042ce": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.80 > 1.30",
+    "wonder_bias_check: wonder_bias_check: stem lacks wonder signal (no geographic vocab, number, or comparative framing)"
    ],
    "info": [],
    "flag": [
@@ -58,7 +57,9 @@
   },
   "0c192239a2": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.20 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
@@ -74,13 +75,13 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"cairo\""
    ]
   },
-  "d2ac5ba2e1": {
+  "03b31538c6": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.80 > 1.30"
    ],
    "info": [
-    "voice: long(48>45)"
+    "voice: long(52>45)"
    ],
    "flag": [
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"beijing\""

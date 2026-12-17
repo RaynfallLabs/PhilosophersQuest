@@ -1,0 +1,381 @@
+{
+ "unit": "kinds-of-land-and-water",
+ "questions": {
+  "be744472fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most of Florida is a peninsula (water on three sides, joined to the mainland on its north)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": "Grokipedia: 'comprising a peninsula between the Gulf of Mexico and the Atlantic Ocean'; 'bordered to the north by Alabama and Georgia'."
+    },
+    {
+     "claim": "Florida is nicknamed the Sunshine State",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": ""
+    },
+    {
+     "claim": "Florida has more miles of seacoast than any state except Alaska",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_coastline",
+     "note": "Second on both measures: general coastline Alaska 6,640 mi, Florida 1,350, California 840; NOAA tidal shoreline Alaska 33,904, Florida 8,436, Louisiana 7,721."
+    },
+    {
+     "claim": "Wrong choice 'an island' (water all around) is wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": "Florida is joined to Georgia and Alabama on the north."
+    },
+    {
+     "claim": "Wrong choice 'an isthmus' (narrow neck joining two lands) is wrong",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/isthmus/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'an archipelago' is wrong for the long arm of land",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/peninsula/",
+     "note": "The Florida Keys are an island chain, but the stem describes the long arm of land ('most of it'), so the choice is not defensible."
+    },
+    {
+     "claim": "Context: joined on the fourth side to Georgia and Alabama",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": "Strictly, Alabama borders the Panhandle rather than the peninsula proper; at grade level 'Florida is joined to Georgia and Alabama on its north' is true."
+    }
+   ]
+  },
+  "ee935a4c2d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Panama, a narrow strip joining two larger lands between two seas, is an isthmus",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/isthmus/",
+     "note": "NatGeo: 'a narrow strip of land that connects two larger landmasses and separates two bodies of water'; the Isthmus of Panama is its example."
+    },
+    {
+     "claim": "Panama lies between the Caribbean Sea and the Pacific Ocean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Isthmus_of_Panama",
+     "note": ""
+    },
+    {
+     "claim": "Volcán Barú is Panama's highest peak, about 3,475 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Volc%C3%A1n_Bar%C3%BA",
+     "note": "Grokipedia and Wikipedia: 3,475 m (11,401 ft), highest point in Panama and on the isthmus."
+    },
+    {
+     "claim": "From Barú's top both seas can be seen at once on a clear day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Volc%C3%A1n_Bar%C3%BA",
+     "note": "Grokipedia: on clear days, a rare view of both the Pacific and the Atlantic (Caribbean) at once; Wikivoyage and tourismpanama.com agree; Wikipedia's line is tagged citation needed. The stem rightly says only 'on a clear day' and does not claim it is the only such place (Costa Rica's Irazú also offers it)."
+    },
+    {
+     "claim": "Wrong choices: peninsula (joined on one side), strait (water), cape (point of land) are wrong",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/strait/",
+     "note": "NatGeo contrasts the isthmus (land) with the strait (water)."
+    }
+   ]
+  },
+  "ad4531abc4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Monument Valley lies on the Navajo Nation along the Arizona-Utah line",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monument_Valley",
+     "note": "'straddling the border between Arizona and Utah', entirely within the Navajo Nation. (The Mittens themselves stand in Arizona, about 0.6 mi from the line: en.wikipedia.org/wiki/West_and_East_Mitten_Buttes; the stem places the valley, not the Mittens, so it holds.)"
+    },
+    {
+     "claim": "Famous for red rock towers seen in many Western films",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monument_Valley",
+     "note": "Iron-rich red sandstone; Stagecoach and eight more John Ford Westerns, over 100 productions."
+    },
+    {
+     "claim": "Key: the Mittens are buttes, look like a pair of mittens",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/butte/",
+     "note": "NatGeo: 'a pair of buttes in Monument Valley'; their official names are West Mitten Butte and East Mitten Butte."
+    },
+    {
+     "claim": "Rising hundreds of feet over the desert",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/West_and_East_Mitten_Buttes",
+     "note": "Prominence 856 ft (West) and 1,026 ft (East); Grokipedia: formations rise 400 to 1,000 ft above the valley floor."
+    },
+    {
+     "claim": "Context: Monument Valley holds the most famous collection of buttes in the world",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/butte/",
+     "note": "NatGeo's own words; a judgement of fame, not a measured record."
+    },
+    {
+     "claim": "Context: a butte is taller than it is wide; a mesa is a broader flat-topped hill named for the Spanish word for table",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/butte/",
+     "note": "NatGeo hedges it: 'Most geographers say a butte is taller than it is wide' and 'the only difference between a mesa and a butte is its size'. The Mittens' main blocks only loosely fit a strict taller-than-wide test; a reviser may write 'usually taller than it is wide' to stay safe. Mesa = Spanish 'table': education.nationalgeographic.org/resource/mesa/."
+    },
+    {
+     "claim": "Wrong choices mesa, plateau, canyon are wrong",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/butte/",
+     "note": "The stem's 'lone, narrow hill' and the formations' official names (Mitten Butte) rule out mesa; plateau and canyon do not fit."
+    }
+   ]
+  },
+  "ad5924c265": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Tibetan Plateau is a plateau, a broad high flat land; Tibet lies on it, north of the Himalaya",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tibetan_Plateau",
+     "note": "Bounded on the south by the Himalayas; 'mostly a broad, high plain', though crossed by internal east-west ranges, so 'mostly flat' is a fair child-level simplification."
+    },
+    {
+     "claim": "Average elevation more than 4,500 m (about 14,800 ft)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tibetan_Plateau",
+     "note": "'average altitude exceeding 4,500 meters (about 14,800 feet)'. 4,500 m = 14,764 ft."
+    },
+    {
+     "claim": "Called the Roof of the World",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tibetan_Plateau",
+     "note": "Wikipedia: often called 'the Roof of the World'; NatGeo's plateau page: 'rooftop of the world'."
+    },
+    {
+     "claim": "Higher on average than the tallest Rocky peak; context: Mount Elbert, highest of the Rockies, 14,440 ft",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Elbert",
+     "note": "Wikipedia 14,440 ft (4,400 m, NAVD88); Grokipedia gives 14,438 ft (4,399 m); either way below 4,500 m (14,764 ft)."
+    },
+    {
+     "claim": "Wrong choices plain (low), mesa (single hill), mountain range (line of peaks) are wrong",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/plateau/",
+     "note": "NatGeo: a plateau is a flat, elevated landform rising sharply above the area around it on at least one side."
+    },
+    {
+     "claim": "Contested place framing: Tibet named only as a region",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tibetan_Plateau",
+     "note": "No sovereignty claim is made or keyed; neutral."
+    }
+   ]
+  },
+  "a0b875c17f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A road 17.6 miles long crosses the mouth of the Chesapeake in Virginia, on low bridges and through two tunnels so big ships pass over",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chesapeake_Bay_Bridge%E2%80%93Tunnel",
+     "note": "Grokipedia (Chesapeake Bay Bridge-Tunnel): about 17.6 miles; spans the bay's mouth in Virginia; two tunnels about a mile long under the major shipping channels so deep-draft ships pass above; about 12 miles of low trestle. A parallel Thimble Shoal tunnel is due about 2027-28; each direction's road will still dive through two tunnels, so the stem survives it."
+    },
+    {
+     "claim": "The bay reaches about 200 miles north into Maryland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chesapeake_Bay",
+     "note": "'approximately 200 miles (320 km) long'; 'its northern portion in Maryland and the southern part in Virginia'; mouth between Cape Henry and Cape Charles, Virginia (Grokipedia's 'Cape Henlopen, Delaware' is wrong; not used)."
+    },
+    {
+     "claim": "Key: the Chesapeake is a bay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chesapeake_Bay",
+     "note": "Grokipedia also calls it the largest US estuary; that record is T4's and is not stated here."
+    },
+    {
+     "claim": "Context: famous for its blue crabs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chesapeake_Bay",
+     "note": "'well known for its seafood, especially blue crabs'."
+    },
+    {
+     "claim": "Wrong choices strait, canal, lake are wrong",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/bay/",
+     "note": "The bay is open to the ocean (not a lake), natural (not a canal), and a broad inlet, not a passage joining two seas."
+    }
+   ]
+  },
+  "381e5f6356": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Gulf of America (Gulf of Mexico) is a gulf, a large part of the ocean reaching deep into the land, usually bigger than a bay",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/gulf/",
+     "note": "NatGeo: 'a portion of the ocean that penetrates land', 'generally larger and more deeply indented than bays'. No 'a bay' choice stands beside it, so the inconsistent bay/gulf naming does not bite."
+    },
+    {
+     "claim": "Salt water nearly 1,000 miles across",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_of_Mexico",
+     "note": "Grokipedia and the EPA Gulf of Mexico Program fact page: about 1,600 km (995 miles) east-west at its widest; Wikipedia: the basin about 930 miles wide. One secondary summary credits Britannica with more than 1,100 miles (Britannica could not be fetched). 'Nearly 1,000' holds on the main sources; 'about 1,000 miles across' would cover them all."
+    },
+    {
+     "claim": "Five US states, Texas to Florida, line its northern shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Mexico",
+     "note": "Florida, Alabama, Mississippi, Louisiana and Texas on the northern coast."
+    },
+    {
+     "claim": "Mexico curves around its western and southern sides",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_of_Mexico",
+     "note": "Tamaulipas south through Veracruz, Tabasco, Campeche and the Yucatán Peninsula."
+    },
+    {
+     "claim": "Ships sail in from the Atlantic between the tip of Florida and Cuba",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_of_Mexico",
+     "note": "The Straits of Florida, between Florida and Cuba, link it to the Atlantic."
+    },
+    {
+     "claim": "Context name: the Gulf of America (Gulf of Mexico), US name first; the renaming not asked",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_of_Mexico",
+     "note": "Executive Order 14172 (20 January 2025) renamed it for US federal use; follows the lead's naming ruling; neither name is keyed."
+    },
+    {
+     "claim": "Wrong choices strait, lake, canal are wrong",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/gulf/",
+     "note": "It is open to the ocean (not a lake), natural (not a canal), and a broad basin, not a narrow passage."
+    }
+   ]
+  },
+  "4623affe69": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Europe and Africa come closest between Spain and Morocco, at the Strait of Gibraltar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Strait_of_Gibraltar",
+     "note": "Grokipedia: 'the closest point between the two continents'; Spain north, Morocco south (narrowest between Spain's Point Marroquí / Punta Oliveros and Morocco's Point Cires)."
+    },
+    {
+     "claim": "Less than 15 km (under 10 miles) apart",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+     "note": "Wikipedia 14.3 km (8.9 mi; infobox 14.2 km); Grokipedia 13 km. Both under 15 km and 10 miles."
+    },
+    {
+     "claim": "From a lookout in Spain the African shore can be seen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mirador_del_Estrecho",
+     "note": "The Mirador del Estrecho near Tarifa overlooks the strait and the African coast opposite; Ceuta, Jebel Musa and Tanger-Med visible on clear days."
+    },
+    {
+     "claim": "Ships pass from the Atlantic into the Mediterranean; key: a strait",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/strait/",
+     "note": "NatGeo: a strait is a narrow body of water connecting two larger bodies of water; Gibraltar is its example and the only link between the Mediterranean and the Atlantic."
+    },
+    {
+     "claim": "Context: ferries cross between the two continents every day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+     "note": "'Ferries cross between the two continents every day in as little as 35 minutes'; Grokipedia lists over 25 daily sailings."
+    },
+    {
+     "claim": "Wrong choices isthmus (land), canal (dug), bay are wrong",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/strait/",
+     "note": "The strait is natural water joining two seas, not land, not dug, not an inlet."
+    }
+   ]
+  },
+  "33f8c7eace": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Ohio flows about 981 miles to Cairo, Illinois, where it meets the Mississippi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ohio_River",
+     "note": "Grokipedia and Wikipedia: 981 miles (1,579 km) from Pittsburgh; joins the Mississippi at Cairo."
+    },
+    {
+     "claim": "At the meeting it pours in more water than the Mississippi brings from the north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ohio_River",
+     "note": "Mean flow: Ohio at Cairo 281,500 cu ft/s; Mississippi at Thebes (above the confluence) 208,200; 'The Ohio River flow is greater than that of the Mississippi River'."
+    },
+    {
+     "claim": "The river below keeps the Mississippi's name; key: the Ohio is a tributary",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ohio_River",
+     "note": "'the largest tributary by volume of the Mississippi River'. NatGeo's tributary page: a stream that feeds into a larger stream or river."
+    },
+    {
+     "claim": "Context: it adds more water than any other river that joins it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ohio_River",
+     "note": "Largest tributary by volume. NatGeo calls the Missouri 'the largest tributary' (by length and basin); the context rightly says 'more water', not 'largest'."
+    },
+    {
+     "claim": "Wrong choices delta, strait, reservoir are wrong; their glosses true",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/tributary/",
+     "note": "Delta glossed as land at a river's mouth (no process stated, so science's key is untouched)."
+    }
+   ]
+  },
+  "821cb7171f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mount Fuji is Japan's highest mountain, 3,776 m (about 12,400 ft)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Fuji",
+     "note": "Grokipedia 3,776 m (12,388 ft); Wikipedia 3,776.24 m (12,389 ft)."
+    },
+    {
+     "claim": "A near-perfect cone capped with snow for months each year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Fuji",
+     "note": "'exceptionally symmetrical cone', snow 'about five months of the year'; Grokipedia: 'near-perfect symmetrical cone', snow October to May or June."
+    },
+    {
+     "claim": "Each summer hundreds of thousands of people climb it",
+     "result": "ok",
+     "source": "https://www.env.go.jp/park/fujihakone/data/files/fujihakone_shosai_R7.pdf",
+     "note": "Japan's Ministry of the Environment (via search summary of its 2025 report): about 205,000 climbers in 2025, about 204,000 in 2024, about 221,000 in 2023 (the 2024 preliminary count reported by AFP was 178,000). 'Hundreds of thousands' holds at about 205,000 but is at its floor since the fees and daily caps of 2024; if a season falls below 200,000 it stretches. A safer hook: 'some 200,000 people'."
+    },
+    {
+     "claim": "Many climb through the night to watch the sunrise from the summit",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Fuji",
+     "note": "Many climb at night to reach the summit for sunrise (goraikō); Grokipedia: most ascents are overnight hikes timed for sunrise."
+    },
+    {
+     "claim": "Key: Mount Fuji is a volcano; context: last erupted in 1707, still counted as active",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Fuji",
+     "note": "Active stratovolcano; the Hōei eruption began 16 December 1707 and ran into early January 1708 (Wikipedia '1707 to 1708'); 'last erupted in 1707' is the usual short form."
+    },
+    {
+     "claim": "Context: its summit held sacred since ancient times",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Fuji",
+     "note": "Wikipedia: the summit 'regarded as sacred since ancient times'; UNESCO cultural site 2013."
+    },
+    {
+     "claim": "Wrong choices mountain range, butte, plateau are wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Fuji",
+     "note": "A single cone, not a line of peaks; its top is a crater, not a flat top."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys and every wrong choice check out; no errors. Three soft spots a reviser may tighten (none is wrong today): (1) Monument Valley context says flatly 'A butte is taller than it is wide'; NatGeo hedges it ('most geographers say'), and the Mittens fit it only loosely, so 'usually taller than it is wide' is safer. (2) The gulf's 'nearly 1,000 miles across' matches Grokipedia and the EPA (995 mi) and Wikipedia (930 mi); a Britannica-credited 1,100 mi exists, so 'about 1,000 miles' covers all. (3) Fuji's 'hundreds of thousands' climbers each summer: the Ministry of the Environment counted about 205,000 (2025) and 204,000 (2024); true, but at its floor under the new caps. No overlap with another unit's key found (grep of every final and draft). Tibet named only as a region; no contested claim made."
+}

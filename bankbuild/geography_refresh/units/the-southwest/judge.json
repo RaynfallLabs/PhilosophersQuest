@@ -1,0 +1,146 @@
+{
+ "unit": "the-southwest",
+ "questions": {
+  "764c8b6430": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'it is the biggest state capital in the country' can be read by area as well as by people, and the-west's own fact sheet (F25) says Juneau is the largest state capital by land area. The '1.6 million people' clause points the right way, but 'biggest' is the loose word.",
+     "fix": "'With more than 1.6 million people, it is the state capital with the most people in the country.'"
+    }
+   ]
+  },
+  "69ecec1309": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Inside the unit: this context says 'Nevada's is the sagebrush' (its state flower), and the Nevada question (5b0d588f64) opens 'The driest state in the country, a land of sagebrush and mountains'. A player who has read this context can answer the Nevada question from the sagebrush alone.",
+     "fix": "Cut Nevada's flower from this context: 'New Mexico's state flower is the yucca flower and Colorado's is the blue columbine.' Or cut 'sagebrush' from the Nevada stem ('a land of desert basins and mountain ranges'). One of the two is enough."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Colorado is the weakest choice for a giant cactus: the regions pilot teaches it as the Rockies' state (Denver, fifty peaks over 14,000 feet), so a 5th grader drops it at once.",
+     "fix": "Swap Colorado for Utah (state flower the sego lily, F6), a desert and red-rock neighbour of Arizona."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Gate answer_collision checked: the other 'Arizona' is the regions pilot's Grand Canyon key. A different fact (here the saguaro blossom as state flower), so it stands, but Arizona is now keyed twice at T1.",
+     "fix": "None needed. Keep the stem off the Grand Canyon, as it is."
+    }
+   ]
+  },
+  "f898995eb4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'founded ... about 1610, so it is the oldest state capital' reads as if the date alone proves the record.",
+     "fix": "'The Spanish founded New Mexico's capital about 1610, which makes it the oldest state capital in the country.'"
+    }
+   ]
+  },
+  "269f3498b5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'Mammoth Cave in Kentucky is the longest known cave system on Earth' hands over the-southeast's final key. Its question (Mammoth Cave, 'the longest known cave system on Earth', asks the state) is answered by this one sentence. The lead named this one.",
+     "fix": "Name no state for Mammoth Cave: 'Mammoth Cave, far to the east, is the longest known cave system on Earth, and Wind Cave and Jewel Cave lie far to the north, in the Black Hills.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The same context's 'Wind Cave and Jewel Cave lie in the Black Hills of South Dakota' puts the Black Hills in South Dakota. The lead ruled that the-midwest's Badlands context must not do this, because its Mount Rushmore question keys South Dakota. That stem's 'pine-forested hills that the Lakota people hold sacred' are the Black Hills, which the Badlands context teaches as pine-forested mountains.",
+     "fix": "Drop the state, as in the fix above ('in the Black Hills', with no state), or say 'far to the north, on the Great Plains'."
+    }
+   ]
+  },
+  "7bd84e5cb3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'and Austin is the state's capital' hands over the regions pilot's final key. Its question gives Texas's Lone Star flag and the Live Music Capital, then asks which city is Texas's capital (Austin).",
+     "fix": "End the context at the ranking: 'Houston is the biggest city in Texas; San Antonio is second and Dallas third.' Austin needs no sentence: it is smaller than all three."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem's present tense 'guide the astronauts who live and work aboard the International Space Station' goes stale when the station is retired (planned for about 2030). This is not a long-lived fact.",
+     "fix": "'Flight controllers in Mission Control, at the Johnson Space Center of the National Aeronautics and Space Administration (NASA), guide American astronauts in orbit.'"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'NASA' is not spelled out the first time it appears in the stem (the craft rule spells out every acronym).",
+     "fix": "As in the fix above: 'the National Aeronautics and Space Administration (NASA)', or 'the US space agency, NASA'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two leads to this key come from elsewhere. History's Apollo stems and keys tie Mission Control to Houston ('in Houston Charlie Duke, the Capsule Communicator'; 'Houston, Tranquility Base here'). The regions pilot's final Austin context already says 'Houston is the biggest city in Texas'. The scope and map line G5.P7 name both hooks on purpose, so this stands as the lead ruled. It is noted only so nobody leans on these hooks again.",
+     "fix": "None needed if the lead's scope stands."
+    }
+   ]
+  },
+  "8687f3157e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "26b4cb8d7a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context's 'the Colorado River flows from the Rockies to the Gulf of California' is false in the present tense: diversions keep the river from reaching the sea in most years (the writer's own F22 says 'historically emptied'). Config tier_rule makes 'why the Colorado no longer reaches the sea in most years' an 8th-grade fact, and T4 the-dry-west plans to key it, so this T1 context would teach the opposite.",
+     "fix": "'... and the Colorado River of the Grand Canyon flows from the Rockies toward the Gulf of California.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Texas has its own Colorado River, which flows through Austin to the Gulf. T3 texas plans to key it ('not the Grand Canyon's Colorado'). The bare choice 'the Colorado River' could mean either one. Neither forms the Mexican border, so the key is still unique, but the context should say which river it means.",
+     "fix": "Name it in the context as above ('the Colorado River of the Grand Canyon')."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'The Red River forms much of the border between Texas and Oklahoma' states a key that T3 texas plans: 'the Red River, the border with Oklahoma, named for its red clay'. That unit is not final, so this is a note.",
+     "fix": "Either trim it to 'the Red River lies far to the north-east' or let T3 key the red clay and use the border only as its hook. The lead decides."
+    }
+   ]
+  },
+  "88996a16d8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "History's T3 Irish-famine question places 'one Native American nation in what is now Oklahoma' and keys 'The Choctaw Nation', so a player who knows it links Choctaw to Oklahoma at once. The etymology and the nearly 40 nations are geography's own facts, and the lead's lane note weighed this. Noted only.",
+     "fix": "None needed. Keep 'Choctaw Nation' and the Irish gift out of the stem and context, as they are."
+    }
+   ]
+  },
+  "5b0d588f64": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem's 'a land of sagebrush' meets the saguaro context's 'Nevada's is the sagebrush' (logged as medium on 69ecec1309). Fixing either side clears it.",
+     "fix": "See 69ecec1309."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts; no answer keyed twice inside the unit. Every point of the scope is keyed: Phoenix, Arizona by the saguaro, Santa Fe, Carlsbad Caverns, Houston, San Antonio, the Rio Grande, Oklahoma, and Nevada for the Spanish names. Strands are places 5, land 2, people 2 (the plan was 5/3/1; the Nevada name question is the scope's own 'people question', so this is fine). Every stem carries a hook; no latitude or longitude is keyed; the Gulf is named the Gulf of America (Gulf of Mexico). Framing is good: the Native nations are living peoples with their own governments, and the Spanish heritage is told plainly. Lanes: I searched every other bank for each key and hook. None keys an answer here. Animal's saguaro stem (bat pollinator) is not touched, Carlsbad's bats are not used, and no cave or canyon process is keyed. History has no Alamo question (only Los Alamos and Alamogordo). CROSS-UNIT, the three units judged together: (1) the Carlsbad context hands over the-southeast's Kentucky (Mammoth Cave), as the lead noted, and puts the Black Hills in South Dakota against the lead's Badlands ruling (269f3498b5, two mediums); (2) the Houston context hands over the regions pilot's Austin key (7bd84e5cb3, medium); (3) inside the unit, the saguaro context's Nevada sagebrush answers the Nevada stem (69ecec1309, medium); (4) nothing in the-west or famous-countries-of-the-world hands over a key here, and nothing here hands over one of theirs. The Nevada context names the Sierra Nevada as mostly in California, and the-west names it only in its Yosemite context. Arizona is keyed here and in the regions pilot on different facts, so the gate's collision is cleared. FOR THE LEAD (later units): where-americans-live-and-work plans 'Phoenix and Houston, which boomed once air conditioning made their summers bearable'. Both cities are keyed here, so that unit should key the air conditioning (its scope allows 'the thing that let a place grow') and must not re-key either city or use Mission Control or the Valley of the Sun as a hook. T3 texas plans the Red River as the Oklahoma border and the Colorado River of Texas, so see the two lows on 26b4cb8d7a. T2 great-deserts-of-the-world must not key the Sonoran by the saguaro: this unit's saguaro context names the Sonoran as its only home, as scoped."
+}

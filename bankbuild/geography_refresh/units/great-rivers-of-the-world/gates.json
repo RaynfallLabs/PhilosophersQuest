@@ -1,0 +1,77 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "7e712d7dd5": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"nile\""
+   ]
+  },
+  "19460a9e8b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.88 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"amazon\""
+   ]
+  },
+  "7c33e9f287": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "3d7407d374": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "438ebfeeaa": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "72eb2c5694": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ba7aae587a": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.78 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ee77ea06a9": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.75 > 1.30"
+   ],
+   "info": [
+    "voice: long(53>45)"
+   ],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"india\""
+   ]
+  }
+ },
+ "n_fail": 0
+}
