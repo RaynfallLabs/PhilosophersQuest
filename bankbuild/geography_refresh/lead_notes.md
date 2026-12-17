@@ -411,3 +411,11 @@ stays the place. T4 stays about 72% US ("keep it").
   re-keys Ukraine by a stable fact (Kyiv's golden domes and the cave
   monastery of the Lavra, the black earth, or the sunflower as the main
   oilseed crop), naming the borders plainly with no partisan comment.
+- **T2 Australia keys:** Canberra (built to end the Sydney-Melbourne
+  rivalry), Perth (lights for John Glenn), Melbourne (trams), Queensland
+  (the reef), the Great Dividing Range, Kati Thanda-Lake Eyre, the Nullarbor
+  (straight railway), Tasmania (Hobart's Antarctic ships), Arnhem Land
+  (yidaki). The Anangu stay T1 natural-wonders' (Uluru is sacred to them),
+  so Australia's people question is re-keyed. Queensland was trimmed from
+  the T1 natural-wonders and natural-regions contexts and card. Melbourne
+  as a second keyed wrong choice in T1 (Canberra, Sydney) is let stand.

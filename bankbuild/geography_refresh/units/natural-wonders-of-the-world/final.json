@@ -13,7 +13,7 @@
     "the Great Sea Reef",
     "the Great Florida Reef"
    ],
-   "context": "The Great Barrier Reef lies in the Coral Sea off Queensland, in north-eastern Australia, and has been a World Heritage Site since 1981. The Great Maya Reef, off Mexico and Central America, is the largest barrier reef in the Americas; the Great Sea Reef lies off Fiji, and the Great Florida Reef off the Florida Keys.",
+   "context": "The Great Barrier Reef lies in the Coral Sea off north-eastern Australia, and has been a World Heritage Site since 1981. The Great Maya Reef, off Mexico and Central America, is the largest barrier reef in the Americas; the Great Sea Reef lies off Fiji, and the Great Florida Reef off the Florida Keys.",
    "facts": [
     "F1",
     "F2",
@@ -198,10 +198,6 @@
   }
  ],
  "revised": {
-  "11d7c9f166": {
-   "old_hash": "11d7c9f166",
-   "why": "Fact-check uncertain: the context's 'the Great Maya Reef is the next longest' is disputed (New Caledonia's barrier reef is also ranked second); it now says the Maya reef is the largest barrier reef in the Americas (F27). Judge low (hook), not taken: naming the Coral Sea in the stem drew a gate warning (a sea named with no anchor), and saying 'off Australia' would rule out the Florida and Maya reefs, so the stem stays and the context places the reef. Context only: stem, key and choices unchanged."
-  },
   "72b5e3d55b": {
    "old_hash": "72b5e3d55b",
    "why": "Judge medium (lane): the context's 'Lake Victoria, which the Nile flows out of' handed over great-lakes-of-the-world's key (the lake the Nile leaves near Jinja); the context now says only that the lake, named for the same queen, lies far to the north (F28), and says why the other three rivers are wrong. Context only: stem, key and choices unchanged."
@@ -221,6 +217,10 @@
   "e5f2396707": {
    "old_hash": "27ba08870b",
    "why": "Fact-check error: the context's 'Rio de Janeiro wraps around Guanabara Bay' was wrong (Rio is on the western shore; Niteroi and Sao Goncalo hold the eastern) and contradicted the stem; it now says 'spreads along the western shore' (F32). Fact-check uncertain: no source calls Sugarloaf bare, so it is 'a steep cone of rock' (F32). Judge low (tell): all three wrong choices were inland cities, ruled out by the bay and beaches; Brasília (the capital mix-up, not a harbour one) is replaced by Salvador, a city on a great bay of its own with beaches (F31); Belo Horizonte stays, so the key is not the one longest choice. Same key."
+  },
+  "11d7c9f166": {
+   "old_hash": "11d7c9f166",
+   "why": "Fact-check uncertain: the context's 'the Great Maya Reef is the next longest' is disputed (New Caledonia's barrier reef is also ranked second); it now says the Maya reef is the largest barrier reef in the Americas (F27). Judge low (hook), not taken: naming the Coral Sea in the stem drew a gate warning (a sea named with no anchor), and saying 'off Australia' would rule out the Florida and Maya reefs, so the stem stays and the context places the reef. Context only: stem, key and choices unchanged. lead: T2 australia keys Queensland by the reef lead: T2 australia keys Queensland by the reef"
   }
  },
  "added": {},
