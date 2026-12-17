@@ -1,8 +1,8 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "a942c3e4e7": {
+  "7263f3c8e1": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.31 > 1.30"
@@ -27,11 +27,9 @@
    "info": [],
    "flag": []
   },
-  "90c7fc8f55": {
+  "c274942e43": {
    "fail": [],
-   "warn": [
-    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Lake Erie\" without geographic anchor"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
@@ -43,12 +41,14 @@
    "info": [],
    "flag": []
   },
-  "5b702bc018": {
+  "e647d2f158": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.43 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: short(35<40)"
+   ],
    "flag": []
   },
   "9fa750d150": {
@@ -65,19 +65,18 @@
    "info": [],
    "flag": []
   },
-  "56a25aa4eb": {
+  "59c8d89921": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.65 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.86 > 1.30",
+    "answer_collision: Answer collides with 2 other question(s); top match idx=80 jaccard=1.00"
    ],
    "info": [],
    "flag": []
   },
-  "b43a9efad7": {
+  "2fa8ab68bf": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   }

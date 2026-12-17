@@ -705,3 +705,10 @@ stays the place. T4 stays about 72% US ("keep it").
   (the specific name differs, so the familiar one follows in brackets);
   Brugge (Bruges) and Gent (Ghent) by the same rule (Antwerp is conventional
   and stands alone).
+- **T4 rivers-as-americas-first-highways keys:** Denver (rain there reaches
+  the Gulf), Fort Benton (head of steamboats on the Missouri), the Natchez
+  Trace, St. Anthony Falls, the Chicago Portage, Troy (the Hudson's tide), the
+  Red (Fargo-Moorhead floods), the Columbia (its bar), the Ohio (La Belle
+  Riviere, the road west). Grokipedia's Saint Anthony Falls, Chicago Portage
+  and Red River of the North pages may have carried reader-addressed text
+  (not followed).

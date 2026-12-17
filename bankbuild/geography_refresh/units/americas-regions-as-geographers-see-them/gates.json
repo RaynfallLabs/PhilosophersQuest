@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "b95f09e13b": {
@@ -10,11 +10,13 @@
   },
   "3ac1f8844c": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
-  "40fa1d9187": {
+  "6ee5c37479": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.57 > 1.30"
@@ -32,23 +34,25 @@
    "info": [],
    "flag": []
   },
-  "4e40927507": {
+  "4930826300": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.71 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
    ],
    "info": [],
    "flag": []
   },
-  "4dd15ef090": {
+  "9f58a0591d": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.20 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: long(84>70)"
+   ],
    "flag": []
   },
-  "4c5ba8e31a": {
+  "1e51ea7976": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.50 > 1.30"
@@ -58,13 +62,17 @@
   },
   "e315c9fa5f": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
-  "bb97202d27": {
+  "c71270a5f4": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Croix River\" without geographic anchor"
+   ],
    "info": [],
    "flag": []
   }
