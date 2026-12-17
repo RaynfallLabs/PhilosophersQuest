@@ -1,0 +1,84 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "9f444db775": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "0689e46aab": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "a10a3f3f93": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30",
+    "answer_collision: Answer collides with 2 other question(s); top match idx=226 jaccard=1.00"
+   ],
+   "info": [
+    "voice: long(58>55)"
+   ],
+   "flag": []
+  },
+  "c9f1e6776e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.42 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "0a3cd41268": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "0b7ddfd24c": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "6a8979398a": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.29 > 1.30"
+   ],
+   "info": [
+    "voice: long(61>55)"
+   ],
+   "flag": []
+  },
+  "61766647bd": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "14646e3975": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 15.6% > 15%"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

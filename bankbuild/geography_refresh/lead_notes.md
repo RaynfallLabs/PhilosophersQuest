@@ -456,7 +456,13 @@ stays the place. T4 stays about 72% US ("keep it").
   hook), Fiordland, Fiji, Winnipeg, the Pacific Ocean (Vancouver's mild
   winters), British Columbia, the chinook, permafrost (Inuvik).
 - **Latitude and longitude (T2), ruling 4 applied:** no degree number other
-  than 0 and 90 appears in any stem, choice or context of any unit; a grid
+  than 0 and 90 for latitude or longitude (temperatures are not affected)
+  appears in any stem, choice or context of any unit; a grid
   question uses a described map (lines named by place or by order) or
   relative positions, never degrees. The unit's scope line allowing other
   numbers "in the stem" is overridden by the ruling.
+- **T2 making-a-living keys:** Brazil (soybeans of the Cerrado), copper
+  (Chuquicamata), Ecuador (the Panama hat), the Grand Banks, the Prairie
+  Provinces (wheat), Norway (farmed salmon), the Ruhr (Zollverein), Murano
+  (glass), Coober Pedy (opal). Gauchos, Brazil's coffee, Bordeaux and
+  Venezuela's oil are left to cooking, history and the falls unit.
