@@ -674,3 +674,8 @@ stays the place. T4 stays about 72% US ("keep it").
   State Department's spelling was not reached (listed for Brandon). Bahrain's
   stem no longer says the path links the oyster beds.
 - Grokipedia pages with reader-addressed text (not followed), cont.: Megalopolis (Greece), Little Free Library.
+- **T4 why-americas-cities-grew-where-they-did keys:** the Fall Line,
+  Richmond, Louisville (the Falls of the Ohio), Buffalo, Duluth, the end of a
+  railroad line (Atlanta's Terminus), Abilene, the filled cove (San
+  Francisco), the Klondike in Canada's Yukon (Seattle), natural springs (Las
+  Vegas). Cleveland and the Cuyahoga left unkeyed; Raleigh left out.
