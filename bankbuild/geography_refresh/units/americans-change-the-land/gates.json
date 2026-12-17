@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "ea6e33cef0": {
@@ -30,52 +30,43 @@
    ],
    "flag": []
   },
-  "c068db1b95": {
+  "e5d83adc1c": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.57 > 1.30",
-    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Lake Okeechobee\" without geographic anchor"
+    "length_parity: length_parity: max/min ratio 2.40 > 1.30"
    ],
-   "info": [
-    "voice: long(51>45)"
-   ],
+   "info": [],
    "flag": []
   },
-  "a8450a32e6": {
+  "67707d396b": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.35 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.37 > 1.30"
    ],
    "info": [
     "voice: long(50>45)"
    ],
    "flag": []
   },
-  "216b545bfd": {
+  "1eba4fd2ff": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.57 > 1.30",
-    "answer_collision: Answer collides with 1 other question(s); top match idx=128 jaccard=1.00",
-    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Chicago River\" without geographic anchor"
-   ],
+   "warn": [],
    "info": [
-    "voice: long(55>45)"
+    "voice: long(48>45)"
    ],
-   "flag": [
-    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"mississippi river\""
-   ]
+   "flag": []
   },
-  "c841e50fbf": {
+  "a170ef430b": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.67 > 1.30"
    ],
    "info": [
-    "voice: long(55>45)"
+    "voice: long(54>45)"
    ],
    "flag": []
   },
-  "e8bd59e373": {
+  "3e1a54c262": {
    "fail": [],
    "warn": [],
    "info": [],

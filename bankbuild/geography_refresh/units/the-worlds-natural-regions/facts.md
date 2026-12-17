@@ -145,3 +145,6 @@ F26. The North Pole lies on drifting sea ice over about 4,000 m of ocean, with n
 - The size of the Serengeti migration (sources differ fourfold: F8; no number).
 - The share of Earth's trees in the taiga (the old bank's "about one in three" was not re-sourced; not used).
 - Soyuz landings after the International Space Station retires (the stem says only that capsules have landed there for decades).
+
+## Added at the revision (2026-12-16)
+F27. Re-checked for the revised ice-cap stem: at the Amundsen-Scott South Pole Station, which has an ice cap climate (EF), the warmest month is December, with a daily mean of −27.3 °C (−17.1 °F); the record high is −12.3 °C (9.9 °F), and the yearly mean −49.1 °C. So "even the warmest month averages about -17°F (-27°C)" and "on the warmest day ever recorded the air stayed far below freezing" both hold. Source: https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station (climate table: record high "−12.3 °C (9.9 °F)"; December daily mean "−27.3 °C (−17.1 °F)"; January "−28.1 °C"; year "−49.1 °C"; "experiences an ice cap climate (EF)")

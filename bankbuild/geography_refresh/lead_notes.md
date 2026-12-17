@@ -316,3 +316,23 @@ stays the place. T4 stays about 72% US ("keep it").
   context says "grasslands", not "steppes". Greenland is living-with-the-
   land's key, so the natural-regions contexts do not describe Greenland's ice
   and ice-free coast.
+- **Greenland** became living-with-the-land's key after continents-and-oceans,
+  where-the-united-states-lies and map-projections were final; each of those
+  now carries Greenland as a second keyed wrong choice. The gate passes them
+  and the lead lets them stand (a wrong choice another unit keys is a
+  judgement guideline, not a rule). The tier audit may revisit.
+- **americans-change-the-land** keys Miami (by the Everglades' edge) and the
+  Chicago River (reversed in 1900); later units key Miami by something else
+  (Little Havana, the Art Deco district, the cruise port).
+- **The compass rose and directions (T1)** keys the eight directions by US
+  journeys and corners. The-west's final stem already calls Seattle the
+  Pacific Northwest's biggest city, so the compass unit keys Northwest by
+  another corner place, not Seattle. Its Southeast question (Florida's
+  corner) asks a direction, not the region the regions pilot keys; the judge
+  checks the two do not read as one fact.
+- **Mild leaks let stand (2026-12-17):** natural-wonders' Amazon question
+  names "the Congo rainforest" (choice and context), and the natural-regions
+  rainforest question is set in the Congo Basin; its stem's equator, heat and
+  giant trees carry it alone. The dry-places pilot (T3) says "the dry Red
+  Centre" and the-andes pilot (T2) says "terraced fields"; both sit at higher
+  tiers than the T1 keys they touch.

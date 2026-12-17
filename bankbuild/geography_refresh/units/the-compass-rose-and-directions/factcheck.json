@@ -1,0 +1,164 @@
+{
+ "unit": "the-compass-rose-and-directions",
+ "questions": {
+  "8bd1622e45": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the drawing showing N, E, S, W and the four directions between is a compass rose",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Compass_rose",
+     "note": "Grokipedia: a circular figure on maps, charts and compasses showing the cardinal directions; intercardinal points bisect the angles between them."
+    },
+    {
+     "claim": "Wrong choice 'a north arrow' is wrong (shows only north, not eight points)",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/map/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'a map legend' and 'a scale bar' are wrong (a legend explains symbols; a scale bar measures distance)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Map",
+     "note": ""
+    },
+    {
+     "claim": "The Lisbon pavement rose is beside the Tagus, 50 metres across, in black and red stone (lioz limestone), with a world map (planisphere) inside",
+     "result": "ok",
+     "source": "https://padraodosdescobrimentos.pt/en/compass-rose/",
+     "note": "Official site: '50 m diameter', 'black and red lioz limestone', '14 m-wide planisphere'. Wikipedia: the monument stands on the northern bank of the Tagus (Tejo) estuary; the rose is in the square in front of it."
+    },
+    {
+     "claim": "Its points reach toward the four cardinal and four intermediate directions",
+     "result": "ok",
+     "source": "https://padraodosdescobrimentos.pt/en/compass-rose/",
+     "note": "No source reached gives the exact number of points (it may show more than eight); the stem does not say 'only eight', so it stays true either way."
+    },
+    {
+     "claim": "Context: laid in 1960 in front of the Monument to the Discoveries as a gift from South Africa; world map 14 metres wide",
+     "result": "ok",
+     "source": "https://padraodosdescobrimentos.pt/en/compass-rose/",
+     "note": "'bestowed by the Republic of South Africa'; 'Inaugurated on 5 August 1960'; also pt.wikipedia: offered by South Africa in 1960, planisphere 14 m wide."
+    },
+    {
+     "claim": "Context: a compass rose shows the four main directions and often the four between; a north arrow shows only north",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/map/",
+     "note": "NatGeo: orientation is shown by 'a compass rose or simply an arrow'; 'if only one arrow is used, the arrow usually points north'."
+    }
+   ]
+  },
+  "1b539d7860": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mexico City to Chicago mostly North",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City",
+     "note": "Recomputed from coordinates (Mexico City 19.43N 99.13W; Chicago 41.88N 87.63W): initial great-circle bearing about 21 degrees, constant heading about 24 degrees, i.e. north-northeast, mostly north. South, East and West are plainly wrong; with only cardinal choices North is the one answer."
+    },
+    {
+     "claim": "An enormous flag is raised and lowered each day over the Zócalo, Mexico City's great square",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Z%C3%B3calo",
+     "note": "'In the centre is a flagpole with an enormous Mexican flag ceremoniously raised and lowered each day.'"
+    },
+    {
+     "claim": "Chicago's Willis Tower has glass boxes jutting from the 103rd floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Willis_Tower",
+     "note": "Skydeck on the 103rd floor, 1,353 ft; the Ledge's glass boxes extend about 4.3 ft from the facade (Wikipedia: about 4 ft; five boxes since May 2022)."
+    },
+    {
+     "claim": "Context: the Zócalo is one of the largest city squares in the world",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zócalo",
+     "note": "'ranks among the world's largest urban plazas'; Wikipedia: can hold more than 100,000 people. Phrased 'one of', so it survives any ranking dispute."
+    },
+    {
+     "claim": "Context: the glass boxes hang 1,353 feet above the street; Mexico lies south of the United States",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Willis_Tower",
+     "note": "'Located on the 103rd floor, 1,353 feet (412.4 m) above ground level.'"
+    }
+   ]
+  },
+  "ace9ae2796": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Mississippi flows South",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River",
+     "note": "Rises at Lake Itasca in northwestern Minnesota and 'flows generally southward' to the Gulf near New Orleans. North, East, West wrong."
+    },
+    {
+     "claim": "Strings of grain barges ride the river from the farm states to ports near the Gulf, where grain goes onto ocean ships",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River",
+     "note": "'Approximately 90% of grain exported through Gulf ports travels via Mississippi River barges'; towboats push 'strings of barges'; grain 'transferred to ocean vessels near New Orleans'. ('Ride the current' is loose, since towboats push them, but downriver tows do travel with the current.)"
+    },
+    {
+     "claim": "Name: the Gulf of America (Gulf of Mexico), US name first",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_of_Mexico",
+     "note": "Executive Order 14172 (2025); follows the lead's names ruling."
+    },
+    {
+     "claim": "Context: the Mississippi flows from northern Minnesota to the Gulf along the southern coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mississippi_River",
+     "note": "Source in Clearwater County, northwestern Minnesota: 'northern Minnesota' is true."
+    },
+    {
+     "claim": "Context: Florida's St. Johns River flows north for 310 miles to the Atlantic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Johns_River",
+     "note": "'310 miles (500 km) long'; 'flows north'; meets the Atlantic at Duval County (Jacksonville); Grokipedia agrees."
+    }
+   ]
+  },
+  "466a5ec49f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the wagons rolled mostly West",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oregon_City,_Oregon",
+     "note": "Recomputed from Independence (39.09N 94.41W) to Oregon City (45.36N 122.61W): great-circle bearing about 296 degrees, constant heading about 287 degrees: west, a little north. North, East, South wrong."
+    },
+    {
+     "claim": "Pioneers rode steamboats from St. Louis to Independence, Missouri, and set out from there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oregon_Trail",
+     "note": "Independence had 'riverine transport from St. Louis'; pioneers 'disembarked from steamboats at Upper Independence Landing'. Wikipedia (Independence): the farthest point west on the Missouri steamboats could reach; a point of departure for the Oregon, California and Santa Fe trails."
+    },
+    {
+     "claim": "About 2,000 miles to Oregon's Willamette Valley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oregon_Trail",
+     "note": "'a 2,170-mile wagon road stretching from Independence, Missouri, to Oregon's Willamette Valley'; 'about 2,000' is a fair round figure for 5th grade."
+    },
+    {
+     "claim": "Context: Oregon City was the trail's last stop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oregon_City,_Oregon",
+     "note": "'the last stop on the trail'; nickname 'End of the Oregon Trail'; Wikipedia's Oregon Trail page: 'nominal termination point was Oregon City'."
+    },
+    {
+     "claim": "Context: some 300,000 to 400,000 pioneers travelled it between the 1840s and 1860s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oregon_Trail",
+     "note": "Grokipedia: 'Between the 1840s and 1860s, an estimated 300,000 to 400,000 pioneers used the trail'. Wikipedia gives 'about 400,000 settlers' for the trail and its offshoots (California, Mormon), heaviest 1846-1869. The range is within sourced estimates (it counts those bound for California and Utah on the shared road)."
+    },
+    {
+     "claim": "Context: St. Louis is called the Gateway to the West",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Louis",
+     "note": "Infobox nickname 'Gateway to the West'. The Arch is not named, as the scope requires."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}
