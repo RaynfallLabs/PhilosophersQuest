@@ -165,7 +165,355 @@
      "note": "San Marino is inland (61 km2, about 34,000 people, far less crowded); Vatican City is inland in Rome with about 882 people (Grokipedia Vatican City). Neither has a Riviera coast or a Grand Prix."
     }
    ]
+  },
+  "42ecfa0489": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "San Marino: a tiny republic ringed by Italy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/San_Marino",
+     "note": "61 km2, a 'parliamentary republic', 'entirely enclaved within the borders of Italy'."
+    },
+    {
+     "claim": "The Three Towers crown the three peaks of Mount Titano",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monte_Titano",
+     "note": "'The mountain has three peaks, on each of which is one of The Three Towers of San Marino'; 739 m."
+    },
+    {
+     "claim": "Key: Mount Titano belongs to the Apennines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monte_Titano",
+     "note": "'a mountain of the Apennines and the highest point in the country of San Marino'; Grokipedia's San Marino page: in 'the Apennine Mountains'."
+    },
+    {
+     "claim": "The range runs about 1,200 km down the length of Italy like a backbone, from the north-west to the Strait of Messina",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Apennine_Mountains",
+     "note": "Grokipedia: 'approximately 1,200 kilometers (750 miles) from northwest to southeast', 'begins near the Cadibona Pass in Liguria', 'terminating at the Strait of Messina near Reggio Calabria', 'the central spine of the Italian Peninsula'. Wikipedia: 'c. 1,200 km the length of peninsular Italy', ending at Reggio di Calabria at the tip of the peninsula (the Sicilian Apennines continue across the strait)."
+    },
+    {
+     "claim": "Context: highest peak Corno Grande in the Gran Sasso, 2,912 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apennine_Mountains",
+     "note": "Corno Grande, 2,912 m, in the Gran Sasso massif (Grokipedia and Wikipedia agree)."
+    },
+    {
+     "claim": "Wrong choice the Alps: curve across the north of Italy, not down its length",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alps",
+     "note": "'a crescent-shaped arc across central Europe' through eight countries, Italy among them; its southern edge meets the Po valley. It also measures about 1,200 km, but it does not run to the Strait of Messina and Mount Titano is not in it, so the stem excludes it."
+    },
+    {
+     "claim": "Wrong choice the Dolomites: part of the Alps in north-eastern Italy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dolomites",
+     "note": "'a prominent mountain range in northeastern Italy', 'forming part of the Southern Limestone Alps'; highest peak Marmolada, 3,343 m."
+    },
+    {
+     "claim": "Wrong choice and context the Pyrenees: divide France from Spain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pyrenees",
+     "note": "'forms a natural border between France and Spain', about 430 km; nowhere in Italy."
+    }
+   ]
+  },
+  "31b4afaeda": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Sicily is the largest island in the Mediterranean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sicily",
+     "note": "'the largest island in the Mediterranean Sea, with an area of 25,711 square kilometers' (Wikipedia: 'both the largest and most populous island in the Mediterranean Sea')."
+    },
+    {
+     "claim": "Key: Mount Etna, about 3,400 m high",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Etna",
+     "note": "Wikipedia: 'a current height (September 2024) of 3,403 m'. Grokipedia body: about 3,400 m as of 2024 (its intro says about 3,357 m, an older figure). 'About 3,400 m' holds, and the stem itself says the height changes."
+    },
+    {
+     "claim": "The tallest peak in Italy south of the Alps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Etna",
+     "note": "Wikipedia and Grokipedia both: 'the tallest peak in Italy south of the Alps'."
+    },
+    {
+     "claim": "One of the most active volcanoes on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Etna",
+     "note": "Grokipedia: 'one of the most active volcanoes on Earth'; Wikipedia: 'one of the world's most active volcanoes'."
+    },
+    {
+     "claim": "Its height changes as eruptions add rock to its top or carry it away",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Etna",
+     "note": "Grokipedia: the height 'fluctuates slightly due to ongoing eruptive activity that can add or remove material from the cone'; Wikipedia: height 'varies with summit eruptions'."
+    },
+    {
+     "claim": "Context: Etna rises over Sicily's east coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Etna",
+     "note": "'on the east coast of Sicily, Italy, in the Metropolitan City of Catania, between the cities of Messina and Catania'."
+    },
+    {
+     "claim": "Context: 'by far the largest of Italy's four active volcanoes'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Volcanism_of_Italy",
+     "note": "Wikipedia's Etna page does say 'by far the largest of the four active volcanoes in Italy', but the count is not settled: Grokipedia's Volcanism of Italy gives 'at least 13 Holocene volcanoes' and treats Etna, Stromboli, Vulcano, Campi Flegrei and Marsili as showing activity, with Vesuvius dormant since 1944; Wikipedia's List of volcanoes in Italy gives no count (Etna and Stromboli erupting now; Campi Flegrei, Ischia, Vesuvius, Vulcano, Pantelleria with recorded eruptions). Etna being by far the largest active volcano in Italy is safe; the number four is one source's count. Fix: 'is by far the largest of Italy's active volcanoes' (drop 'four')."
+    },
+    {
+     "claim": "Wrong choice and context Vesuvius: on the mainland beside the Gulf of Naples",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+     "note": "'located on the Gulf of Naples in Campania, Italy', 'about 9 km east of Naples', 1,281 m, on Europe's mainland. Not on Sicily and far lower than 3,400 m."
+    },
+    {
+     "claim": "Wrong choice and context Stromboli: a small island volcano about 50 km off Sicily",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stromboli",
+     "note": "'approximately 50 kilometers northeast of Sicily', 924 m, about 12.6 km2, in the Aeolian Islands. Not on Sicily itself and far lower than 3,400 m."
+    },
+    {
+     "claim": "Wrong choice and context Hekla: in Iceland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hekla",
+     "note": "'situated in southern Iceland', about 1,490 m."
+    }
+   ]
+  },
+  "7281fe38fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Santorini, a Greek island whose cliff-top towns stand about 300 m above the bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santorini",
+     "note": "Wikipedia: the inner caldera coast is 'a sheer precipice of more than 300 m drop at its highest', with 'the main towns perched on the crest'. Grokipedia: cliffs 'rising up to 300 meters' (its topography section 150 to 350 m)."
+    },
+    {
+     "claim": "White houses and blue-domed churches line the cliff tops",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santorini",
+     "note": "'whitewashed cubic houses with narrow facades and blue-domed churches'; Wikipedia: 'low-lying cubical houses, made of local stone and whitewashed'."
+    },
+    {
+     "claim": "The island and two smaller ones form a broken ring round the bay, the flooded crater of a volcano, with small volcanic islands at its centre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santorini",
+     "note": "Wikipedia: Thera, with 'Aspronisi and Therasia making up the rest of the caldera ring'; 'a large water-filled caldera'; Nea Kameni and Palea Kameni in the centre. Grokipedia: 'the central volcanic islets of Palea Kameni and Nea Kameni'."
+    },
+    {
+     "claim": "Context: southernmost of the Cyclades, in the Aegean Sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santorini",
+     "note": "'It is the southernmost member of the Cyclades group of islands' (Grokipedia the same)."
+    },
+    {
+     "claim": "Context: a drowned crater about 12 km long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santorini",
+     "note": "'a largely submerged caldera measuring approximately 12 km north-south by 7 km east-west'."
+    },
+    {
+     "claim": "Context: Fira and Oia perched on the rim; some old homes are caves dug into soft volcanic rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santorini",
+     "note": "Fira and Oia are cliffside towns on the caldera rim; 'cave dwellings carved into volcanic tuff'; Wikipedia: house extensions 'dug sideways or downwards into the surrounding pumice'."
+    },
+    {
+     "claim": "Wrong choice and context Crete: the largest Greek island, no flooded crater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crete",
+     "note": "'the largest island belonging to Greece', about 8,336 km2; a limestone and karst island, no caldera."
+    },
+    {
+     "claim": "Wrong choice and context Mykonos: known for its windmills, no flooded crater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mykonos",
+     "note": "'the historic windmills of Chora'; 'primarily composed of granite intrusions'; no caldera."
+    },
+    {
+     "claim": "Wrong choice and context Rhodes: known for its walled medieval town, no flooded crater",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rhodes",
+     "note": "'the Medieval Old Town, fortified by the Knights Hospitaller', UNESCO 1988; largest of the Dodecanese; not volcanic."
+    },
+    {
+     "claim": "Name: Santorini as the island's English name (Thira / Thera the main island)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santorini",
+     "note": "Santorini is the common English name of the island and its group (Wikipedia and Grokipedia title it so; the main island is Thira). The BGN's GEOnet form could not be read (no web search left); no renaming is involved, so not an error."
+    }
+   ]
+  },
+  "4d71e42e1b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Madrid, Spain's capital, stands about 650 m above the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madrid",
+     "note": "Wikipedia: 'an average altitude of 650 metres' (infobox 660 m); Grokipedia's Meseta Central page: about 646 m."
+    },
+    {
+     "claim": "Madrid lies near the centre of the Iberian Peninsula",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madrid",
+     "note": "'Madrid lies in the centre of the Iberian peninsula on the southern Meseta Central'."
+    },
+    {
+     "claim": "Key: the Meseta, a vast high plateau rimmed by mountains that fills the heart of Spain, round Madrid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meseta_Central",
+     "note": "Grokipedia: 'vast highland plateau constituting the geographic core of peninsular Spain', 'rimmed by surrounding mountain ranges' (Cantabrian Mountains, Sistema Iberico, Sierra Morena), 'covering approximately 40 percent of Spain's land area', Madrid 'situated at its approximate center'. Wikipedia Geography of Spain: 'Rimmed by mountains'."
+    },
+    {
+     "claim": "Context: the Meseta Central lies mostly between about 610 and 760 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Spain",
+     "note": "'elevations that range from 610 to 760 m' (Grokipedia the same, as its average range)."
+    },
+    {
+     "claim": "Context: the Douro, the Tagus and the Guadiana drain it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meseta_Central",
+     "note": "Drainage 'chiefly by the Duero (Douro), Tagus (Tajo), and Guadiana rivers'; Wikipedia lists the Duero, the Tagus and the Guadiana as the major rivers flowing west across it."
+    },
+    {
+     "claim": "Wrong choice and context the Altiplano: high in the Andes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Altiplano",
+     "note": "'a vast high-elevation plateau in west-central South America' within the Andes (southern Peru and western Bolivia), about 3,650 m. Not in Spain."
+    },
+    {
+     "claim": "Wrong choice and context the Massif Central: in south-central France",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Massif_Central",
+     "note": "'a vast highland region occupying south-central France'."
+    },
+    {
+     "claim": "Wrong choice and context the Anatolian Plateau: in Türkiye (Turkey)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anatolian_Plateau",
+     "note": "It 'occupies most of Turkey's surface area', about 600 to 2,000 m. Name written Türkiye (Turkey) per the lead's BGN ruling."
+    }
+   ]
+  },
+  "34590694c1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Lisbon, a hilly city with old yellow trams on steep, narrow streets",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lisbon",
+     "note": "Wikipedia: 'These distinctive yellow trams are one of the tourist icons of modern Lisbon'; 'their size is well suited to the steep hills and narrow streets of the central city'. Grokipedia: hilly terrain traversed by 'iconic' yellow trams; Tram 28E since 1914; the historic 'Remodelados' are still in service (Wikipedia, Trams in Lisbon)."
+    },
+    {
+     "claim": "At the mouth of a wide river on the Atlantic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lisbon",
+     "note": "Wikipedia: 'situated at the mouth of the Tagus River'; Grokipedia: on the northern bank of the Tagus estuary, about 13 to 15 km from the open Atlantic, 'through this wide estuary'."
+    },
+    {
+     "claim": "A suspension bridge painted the same orange as the Golden Gate Bridge carries traffic to the far shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/25_de_Abril_Bridge",
+     "note": "A 'suspension bridge' over the Tagus linking Lisbon with Almada 'on the left (south) bank'; 'the same International Orange color as the famous Golden Gate Bridge'."
+    },
+    {
+     "claim": "Context: Lisbon is Portugal's capital at the mouth of the Tagus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lisbon",
+     "note": "'Lisbon is the capital and largest city of Portugal'."
+    },
+    {
+     "claim": "Context: the 25 de Abril Bridge opened in 1966, built by the company that built San Francisco's Bay Bridge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/25_de_Abril_Bridge",
+     "note": "'inaugurated on 6 August 1966'; builder the American Bridge Company; 'Both the Bay Bridge and the 25 de Abril Bridge were built by the same company'."
+    },
+    {
+     "claim": "Wrong choice and context Porto: Portugal's second city, hills and old trams too, its famous bridge over the Douro an iron arch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Porto",
+     "note": "'Portugal's second-largest city'; 'steep hills and slopes that descend toward the Douro'; two heritage tram lines with restored 1920s-30s cars; the Dom Luis I Bridge, 'a double-deck wrought iron arch bridge' (1886); no suspension bridge. Porto is also near a river mouth (about 3 km from the Douro's outlet), so the bridge is what rules it out, as the context says."
+    },
+    {
+     "claim": "Context: Seville and Madrid lie far inland",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Seville",
+     "note": "Madrid is far inland (centre of the peninsula). Seville is 'approximately 80 kilometers from the Atlantic Ocean' but is 'Spain's sole inland maritime port', reached by ocean-going ships up the Guadalquivir; 'far inland' overstates it and could teach a child that Seville has no way to the sea. Not at a river mouth either way, so the choice stays wrong. Fix: 'Seville lies about 80 km up the Guadalquivir from the sea, and Madrid far inland' (or 'Seville and Madrid lie inland')."
+    }
+   ]
+  },
+  "66c6c6db33": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Croatia, with more than a thousand islands strung along its Adriatic coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Croatia",
+     "note": "Wikipedia: 'The Croatian archipelago contains over 1,000 islands and islets'; Grokipedia: 'over 1,000 islands and islets', '1,244 islands, islets, and reefs in the Adriatic'."
+    },
+    {
+     "claim": "In its south stands Dubrovnik",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dubrovnik",
+     "note": "'a coastal city in southern Croatia on the Dalmatian coast of the Adriatic Sea'."
+    },
+    {
+     "claim": "Old town wrapped in stone walls nearly 2 km around",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik",
+     "note": "'an uninterrupted course of approximately 1,940 metres'; Wikipedia's Dubrovnik page: 'almost 2 kilometres around the city'; Grokipedia: 'nearly two kilometers'."
+    },
+    {
+     "claim": "About 25 m high at their tallest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik",
+     "note": "'reach a maximum height of about 25 metres'; Grokipedia's Walls of Dubrovnik page: 'a maximum of 25 meters' (its Dubrovnik page says 'up to 24 meters'; 'about 25' covers both)."
+    },
+    {
+     "claim": "Visitors walk along the top",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Walls_of_Dubrovnik",
+     "note": "Visitors 'walk their 2-kilometer circuit'; the walls are open to the public daily, about 1.2 to 1.3 million visitors a year (Wikipedia)."
+    },
+    {
+     "claim": "Context: Croatia's coast holds most of the Adriatic's islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+     "note": "More than 1,300 islands, 'most along the Adriatic's eastern coast, especially in Croatia, with 1,246 counted'."
+    },
+    {
+     "claim": "Context: Dubrovnik's old town a World Heritage Site since 1979",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walls_of_Dubrovnik",
+     "note": "The old city, with much of the walls, joined the World Heritage list in 1979 (Grokipedia the same)."
+    },
+    {
+     "claim": "Context and wrong choice Montenegro: lies just to the south-east",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Croatia",
+     "note": "Wikipedia: Croatia borders 'Bosnia and Herzegovina and Montenegro to the southeast' (Grokipedia says 'to the south'; from Dubrovnik, Montenegro is to the south-east). Montenegro has an Adriatic coast but few islands and no Dubrovnik."
+    },
+    {
+     "claim": "Context and wrong choice Italy: across the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Croatia",
+     "note": "Croatia 'shares a maritime border with Italy to the west'; Italy's Adriatic islands are 'smaller and less numerous' (Wikipedia Adriatic Sea)."
+    },
+    {
+     "claim": "Context and wrong choice Greece: its many islands lie in the Aegean and Ionian seas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+     "note": "Greece is not among the Adriatic's coastal countries (Albania, Bosnia and Herzegovina, Croatia, Italy, Montenegro, Slovenia). The IHO line puts Corfu's northern shore on the Adriatic, but the context only says Greece's islands lie in the Aegean and Ionian, which stays true."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "WebSearch's allowance was spent at the first search; every check was made with WebFetch on Grokipedia and Wikipedia pages. Two uncertain items, both in contexts and both one-phrase fixes: Etna's 'Italy's four active volcanoes' (the count is one source's; drop 'four') and Lisbon's 'Seville and Madrid lie far inland' (Seville is a seaport 80 km up the Guadalquivir). No key is in doubt. Numbers that may drift: Monaco's people (38,341 to 38,857 across 2024-2025 figures; 'about 38,000' holds), its density (18,400 to 19,400 per km2 by area used; 'about 19,000' holds), Etna's height (3,357 to 3,403 m across sources; the stem already says it changes). Lane note for the judge: the Croatia stem's 'more than a thousand islands' is the same hook T1 famous-countries uses for Greece (a wrong choice here); 'on the Adriatic' and Dubrovnik decide it, so it is fair, not an error."
 }

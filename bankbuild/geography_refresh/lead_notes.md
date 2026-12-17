@@ -389,3 +389,18 @@ stays the place. T4 stays about 72% US ("keep it").
   T1 card no longer mentions Cuba's old cars. **Pampas reminder:**
   climates-of-latin-america's draft places the pampas round Buenos Aires and
   in Argentina; its reviser removes both.
+- **T2 Canada keys:** Quebec City (ramparts), Montreal (island, Mount
+  Royal), Vancouver (port), Saskatchewan (no natural border), Denmark
+  (Greenland's kingdom), Nunavut (1999), the Canadian Shield, the Mackenzie,
+  Ellesmere Island (Alert), the Bay of Fundy (Hopewell Rocks).
+- **T2 European keys:** British Isles: Ben Nevis, Northern Ireland (the
+  columns, not named Giant's Causeway), Wales (castles), Dublin (Ha'penny
+  Bridge), the Thames (tide), the Seine (swimming), Germany (most populous
+  wholly in Europe), the Rhine (Lorelei), the Matterhorn. Southern: Vatican
+  City, Andorra (co-princes), Monaco (crowded), the Apennines, Etna,
+  Santorini (cliff villages), the Meseta (Madrid), Lisbon (trams), Croatia
+  (islands, Dubrovnik). Northern/eastern: the Sognefjord, Stockholm
+  (fourteen islands), Iceland (geysers), Tallinn (wall), Kraków (Wieliczka),
+  the Vltava (Charles Bridge), Ukraine (largest wholly in Europe), the Sámi,
+  Jutland (Lego, Billund). T3+ units key none of these again; the Danube's
+  many-countries record is T5 great-river-basins'.

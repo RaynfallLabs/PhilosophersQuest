@@ -133,3 +133,7 @@ M7. France or the United Kingdom has more people than Germany (F22).
 M8. Scotland, not Wales, is the castle land; Scotland is almost four times Wales's size (F9, F10).
 M9. The Matterhorn and Mont Blanc are mixed up (F27, F29).
 M10. The Lorelei and the castle gorge belong to the Danube, Germany's other great river (F24, F26).
+
+### Added in revision (2026-12-17)
+F30. The Ha'penny Bridge's toll: William Walsh, who had run the ferries it replaced, held "the right to extract a ha'penny toll from anyone crossing it for 100 years", the charge set to match the ferry fares; the toll was raised "for a time to a penny-ha'penny" (1½ pence) and "was eventually dropped in 1919". The bridge "was opened in May 1816"; cast-iron arch, wooden deck. Source: https://en.wikipedia.org/wiki/Ha%27penny_Bridge
+F31. Italy: "The northern Alps ... form a natural barrier rising to elevations exceeding 4,000 meters", and the peninsula extends "from the southern margin of the Alps"; "Italy's resident population stood at 58,949,500 as of 31 July 2026" (about 59 million; UN 2025 59.1 million, F22). Italy has no coast on the North Sea or the Baltic. Sources: https://grokipedia.com/page/Italy ; https://en.wikipedia.org/wiki/List_of_European_countries_by_population

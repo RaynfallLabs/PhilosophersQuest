@@ -1,0 +1,29 @@
+{"unit": "northern-and-eastern-europe",
+ "questions": {
+  "72a1d86144": {"verdict": "ok", "checks": [
+   {"claim": "Key: the Sognefjord is nicknamed the King of the Fjords", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://www.sognefjord.no/", "note": "Wikipedia: 'nicknamed the King of the Fjords'; the Sognefjord region's own Norwegian tourism site heads its page 'The King of the fjords' (Norwegian Wikipedia gives no nickname, so 'Norwegians call' rests on the regional site)."},
+   {"claim": "About 205 km inland, the longest (so farthest-reaching) fjord in Norway", "result": "ok", "source": "https://grokipedia.com/page/Sognefjord ; https://en.wikipedia.org/wiki/Sognefjord", "note": "Both: 205 km; 'Norway's longest and deepest fjord'. Norwegian Wikipedia gives 204-206 km by method."},
+   {"claim": "More than 1,300 m deep; cliffs about 1,000 m", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://no.wikipedia.org/wiki/Sognefjorden", "note": "1,308 m (Nesje); Norwegian Wikipedia 1,303 m; both over 1,300. Cliffs 'to heights of 1,000 metres and more'."},
+   {"claim": "Wrong: the Hardangerfjord (about 180 km, second longest in Norway)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hardangerfjord", "note": "179-180 km, 'the second longest fjord' in Norway; 860 m deep."},
+   {"claim": "Wrong: the Geirangerfjord, a short arm famous for the Seven Sisters", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geirangerfjord", "note": "15 km branch of the Sunnylvsfjorden; Seven Sisters falls; UNESCO 2005 with the Naeroyfjord."},
+   {"claim": "Wrong: the Oslofjord, below the capital, not a fjord in the geologists' sense", "result": "ok", "source": "https://en.wikipedia.org/wiki/Oslofjord", "note": "120 km; 'not a fjord in the geological sense'; runs south from Oslo (so 'below' = south on the map)."},
+   {"claim": "Context: the Sognefjord in western Norway; its arm the Naeroyfjord a World Heritage Site", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sognefjord ; https://grokipedia.com/page/Sognefjord", "note": "Vestland county, western Norway; Naeroyfjord UNESCO since 2005 (West Norwegian Fjords)."}
+  ]},
+  "60bf54c99f": {"verdict": "ok", "checks": [
+   {"claim": "Key: Stockholm spreads across fourteen islands where Lake Malaren flows into the Baltic", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholm ; https://grokipedia.com/page/Stockholm", "note": "Wikipedia: 'stretches across fourteen islands where Lake Malaren flows into the Baltic Sea'; Grokipedia: 'situated on 14 islands', 'where Lake Malaren meets the Baltic Sea'."},
+   {"claim": "More than fifty bridges", "result": "ok", "source": "https://grokipedia.com/page/Stockholm", "note": "'connected by over 50 bridges'; elsewhere 57."},
+   {"claim": "Medieval old town built on the central island; Gamla Stan from the 1200s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Stockholm ; https://grokipedia.com/page/Stockholm", "note": "'built on the central island next to Helgeandsholmen from the mid-13th century onward' (Stadsholmen)."},
+   {"claim": "Wrong: Copenhagen on Zealand and Amager, no lake meeting the sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Copenhagen", "note": "'mainly on the island of Zealand, with a smaller part on the island of Amager'. Its three city lakes are not an outflow to the sea like Malaren."},
+   {"claim": "Wrong: Helsinki on a peninsula and many islands, not where a lake meets the sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Helsinki", "note": "'at the tip of a peninsula and on 315 islands'; founded at the mouth of the Vantaa, a river, not a lake."},
+   {"claim": "Wrong: Oslo at the head of the Oslofjord", "result": "ok", "source": "https://en.wikipedia.org/wiki/Oslofjord", "note": "The fjord runs north from Bonn to Oslo, its inner end. The stem names Lake Malaren, so Oslo cannot fit."}
+  ]},
+  "8972fcc2b4": {"verdict": "ok", "checks": [
+   {"claim": "Key: Geysir and Strokkur are in Iceland (Haukadalur valley, south-western Iceland, Golden Circle)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir", "note": "Both pages: Haukadalur valley, south-west Iceland, Golden Circle."},
+   {"claim": "Every geyser is named after Geysir; Icelandic verb geysa, to gush", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir", "note": "English 'geyser' derives from Geysir; 'geysa', 'to gush'."},
+   {"claim": "Geysir has hurled water as high as 70 m", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir", "note": "1990s eruptions 'sometimes up to 70 m'; 122 m reported for two days in 2000, so 70 m is a safe, true figure (an understatement, not an error)."},
+   {"claim": "Strokkur spouts every few minutes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geysir ; https://grokipedia.com/page/Geysir", "note": "'every few minutes' (Wikipedia); 'every 5 to 10 minutes' (Grokipedia); about 50 m from Geysir."},
+   {"claim": "Wrong: Greenland, Ireland, Great Britain", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geyser", "note": "None is among the world's geyser fields; Geysir lies in Iceland."},
+   {"claim": "Context: geysers rare; other great fields Yellowstone, Kamchatka, Chile, New Zealand", "result": "ok", "source": "https://en.wikipedia.org/wiki/Geyser", "note": "'Geysers are quite rare'; major fields: Yellowstone, Kamchatka's Valley of Geysers, El Tatio (Chile), Taupo Volcanic Zone (NZ), Iceland."}
+  ]}
+ },
+ "unit_notes": ""}
