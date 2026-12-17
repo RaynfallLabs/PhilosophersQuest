@@ -726,3 +726,8 @@ stays the place. T4 stays about 72% US ("keep it").
   forest), the Great American Desert, the shortgrass prairie. Grokipedia's
   Sandhills (Nebraska) and perhaps Arbor Day pages carried reader-addressed
   text (not followed).
+- **Revised T4 keys (2026-12-17):** world cities now keys Singapore (not the
+  Strait of Malacca), Valparaíso (its fade after the Panama Canal; T2 keys its
+  hills), Belgrade (the Sava meets the Danube), Brugge (Bruges); Tiber Island
+  and Guanabara Bay dropped. Rivers no longer names the Cumberland Gap, the
+  Mohawk or Hudson Bay (the mountains unit's keys).

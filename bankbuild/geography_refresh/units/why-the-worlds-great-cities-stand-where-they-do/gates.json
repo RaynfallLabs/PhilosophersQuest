@@ -1,8 +1,8 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "d9cb2241e3": {
+  "7e2f508385": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.92 > 1.30"
@@ -10,13 +10,15 @@
    "info": [],
    "flag": []
   },
-  "b698a437fb": {
+  "b0379573fe": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.31 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
    ],
    "info": [],
-   "flag": []
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"singapore\""
+   ]
   },
   "badf8871e2": {
    "fail": [],
@@ -24,29 +26,21 @@
    "info": [],
    "flag": []
   },
-  "47c0e98740": {
+  "38caf4ce17": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "c02ba3b4bb": {
+  "ec254f853f": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max deviation 15.4% > 15%"
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
    ],
    "info": [],
    "flag": []
   },
-  "ad9223e101": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.62 > 1.30"
-   ],
-   "info": [],
-   "flag": []
-  },
-  "1c7d130c6d": {
+  "2db627714f": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.80 > 1.30"
@@ -56,16 +50,17 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"kabul\""
    ]
   },
-  "bcafdaaf47": {
+  "f291d100cb": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "2178ec1478": {
+  "858e9e61b7": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.64 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.20 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=264 jaccard=1.00"
    ],
    "info": [],
    "flag": []
@@ -73,7 +68,7 @@
   "e629614f5a": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.80 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.29 > 1.30"
    ],
    "info": [],
    "flag": []
