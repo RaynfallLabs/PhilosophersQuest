@@ -1,0 +1,132 @@
+{
+ "unit": "why-americas-cities-grew-where-they-did",
+ "questions": {
+  "a942c3e4e7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem defines the Fall Line and then asks for its name. 'where ocean ships ... could go no farther, and where the river's power turned the first mills' leads a student who has never heard the term to falling water, and only one choice is about rivers dropping ('Fall'). This is the define-then-label restatement, at T4.",
+     "fix": "Drop both function clauses (move them to the context) and place the cities by the landform edge, which does not spell 'fall': 'Suppose you draw a line on a map of the East through Trenton, Philadelphia, Baltimore, Columbia, Augusta and Macon, old cities that each stand where the rolling hills of the Piedmont meet the flat Coastal Plain. Along which line do the cities stand?' Do not borrow Interstate 95 or U.S. Route 1 as the hook: Megalopolis's context and fact sheet use them."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Each of these old cities grew where ocean ships sailing up its river could go no farther' is sharper than its sources, which say the falls were 'generally the head of navigation' and that cities 'initially formed along the fall line'. Philadelphia grew as a seaport on the Delaware, which ships climbed past it to Trenton, and Baltimore grew as a harbour on the Patapsco, below its falls.",
+     "fix": "The rewrite above removes the claim. In the context say: 'Many grew where boats from the sea had to stop, and the falling water ran their first mills.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'the Mason-Dixon Line runs east and west between Pennsylvania and Maryland' hands over T4 lines-on-the-land's final key (Pennsylvania and Maryland).",
+     "fix": "'the Mason-Dixon Line is a surveyed border running straight east and west, so it cannot join cities strung from New Jersey to Georgia.'"
+    }
+   ]
+  },
+  "462505e3d4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Williamsburg' is the weakest choice: a small colonial town with no downtown skyscrapers, and not on the falls. Lynchburg and Norfolk stay live.",
+     "fix": "Optionally swap it for 'Petersburg', a Fall Line city at the falls of the Appomattox near Richmond, which is wrong because the stem names the James (source it)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The gate's soft-warn on 'James River' is cleared: 'one Virginia city' anchors it.",
+     "fix": "None."
+    }
+   ]
+  },
+  "aacc973fad": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "90c7fc8f55": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the Erie Canal, which met Lake Erie at the city' locates the city by the canal's western end. That is the fact T4 tying-the-country-together keys from the canal's side (its scope: the canal 'joining the Hudson at Albany to Lake Erie at Buffalo'), so the canal is more than the hook the lead allowed. The clause also kills Chicago (on Lake Michigan, known to every 8th grader) and Rochester (not on Lake Erie), leaving Buffalo against Cleveland.",
+     "fix": "End the canal clause at the hook: 'The first steam-powered elevator was built there in the 1840s, to lift grain out of lake ships into canal boats bound east for the Hudson.' The elevators' record then does the work, and Chicago, a great grain city, comes back to life. Optionally swap Chicago for another Lake Erie grain port such as Toledo (source it)."
+    }
+   ]
+  },
+  "22a981e6fe": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'the steel mills of Ohio and Indiana' are the Rust Belt's mills (the regions unit keys the Rust Belt by Cleveland and Gary). It is a shared hook, and no key is handed over. The regions unit's Twin Cities context also names the Twin Ports, Duluth and Superior, on Lake Superior; that is harmless, since all four choices here are Lake Superior cities.",
+     "fix": "Let stand."
+    }
+   ]
+  },
+  "5b702bc018": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'stands high on a ridge' rules out 'A landing for river steamboats' (no river landing on a ridge-top). The airport hook ('one of the busiest in the world') primes a transport answer, so 'The end of a railroad line' stands out among the choices left.",
+     "fix": "Swap the steamboat landing for a wrong origin that fits a ridge, such as 'A new army fort' (check it is not partly true of the spot). Or keep the steamboat choice and move the ridge to the context."
+    }
+   ]
+  },
+  "9fa750d150": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Wichita and Ellsworth were later Chisholm Trail cow towns too, and only '1867' separates Abilene from them. That is fair but easy to miss.",
+     "fix": "'to the first stockyards on a Kansas railroad, built in 1867 beside new tracks at one Kansas town'."
+    }
+   ]
+  },
+  "21693f2174": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "56a25aa4eb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The setup is why Seattle grew (the outfitting port), but the key is where another place lies (the Klondike): two places in one question. The unit's answer rule (a city, or the feature of its site that made it grow) is not met. The misconception (the Klondike in Alaska) is a good one, but the Seattle story is a stapled hook.",
+     "fix": "Either make the journey one wonder, with Seattle as its first step: 'Gold seekers bound for the Klondike bought a year's food and gear in Seattle, sailed north to Skagway or Dyea in Alaska, and hauled their loads over the Chilkoot or the White Pass. Where were the gold fields that lay beyond?' The context then tells why Seattle boomed. Or key Seattle itself by a sourced fact of its site or situation."
+    }
+   ]
+  },
+  "b43a9efad7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Natural springs' is the only choice that is not a named body of water. The stem's 'green grassland... the meadows... in the middle of the Mojave Desert' already says the water rose on the spot, so the key is the logical reply.",
+     "fix": "Make all four choices kinds of water source for a desert railroad stop: 'Natural springs', 'Water hauled in by tank car', 'Rain caught in cisterns', 'A canal from the Colorado River'. Lake Mead and the Virgin River can stay in the context."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'Lake Mead, made by Hoover Dam on the Colorado' restates T1 americans-change-the-land's final key (Lake Mead behind Hoover Dam). It is a higher-tier mention.",
+     "fix": "'Lake Mead, on the Colorado, began to fill only in 1935...'."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'the green grassland a Mexican scout found there in 1829': Southern Paiute people knew the springs long before, and the lead's tone rule puts a place's own people first.",
+     "fix": "'a Mexican scout reached', and in the context note that Southern Paiute people camped at the springs (source it)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions spread well over the scope's sites. The Fall Line and Richmond stand on the Fall Line; Louisville at the falls of the Ohio; Buffalo and Duluth on the lakes; Atlanta and Abilene on the railroad; San Francisco and Seattle from the gold rushes; Las Vegas at its springs. No answer is keyed twice. The lead's checks hold. Atlanta, San Francisco and Seattle are keyed by new facts. Philadelphia stands only in the Fall Line's list of cities. Pittsburgh and Chicago are not keyed (Chicago is a wrong choice). Cleveland and the Cuyahoga are left unkeyed, and Raleigh is left out. History's lanes are kept: the forty-niners and the cowboys only set scenes. No degree number appears. The strand mix has drifted to people 5, places 4, land 1, against the plan's 6, 3, 1 (low). Cross-unit hand-overs: the Fall Line context gives lines-on-the-land's key (the Mason-Dixon Line between Pennsylvania and Maryland). The Buffalo stem locates the city by the Erie Canal's end on Lake Erie, the fact tying-the-country-together keys from the canal's side. The Las Vegas context restates T1 americans-change-the-land's key, Lake Mead behind Hoover Dam (a higher-tier mention, low). With americas-regions-as-geographers-see-them: no shared key. The Rust Belt question keys the region by Cleveland and Gary, and this unit's Buffalo context agrees ('Cleveland is on Lake Erie but not on the canal'). Duluth's 'steel mills of Ohio and Indiana' is a shared hook. Megalopolis and the Fall Line cities share ground (Trenton, Philadelphia, Baltimore) but neither stem names the other's key; keep it so when the Fall Line stem is rewritten (no Interstate 95 or U.S. Route 1). Seattle's question keys a fact about the Klondike, not Seattle's site. The suggested replacement choices (Petersburg, Toledo, an army fort, the tank-car and cistern sources) are unsourced: the reviser sources them."
+}
