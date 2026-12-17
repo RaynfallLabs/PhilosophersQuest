@@ -79,7 +79,7 @@
     "a colour halfway between dark and light",
     "no colour, since cities are left blank"
    ],
-   "context": "A map shaded state by state, called a choropleth map, gives each whole state one colour, so Anchorage takes the same pale shade as the rest of Alaska; at the 2020 census only Vermont and Wyoming had fewer people than Alaska. A dot map, with one dot set down for every thousand people where they live, would show Anchorage as a thick cluster.",
+   "context": "A map shaded state by state, called a choropleth map, gives each whole state one colour, so Anchorage takes the same pale shade as the rest of Alaska; at the 2020 census only two states had fewer people than Alaska. A dot map, with one dot set down for every thousand people where they live, would show Anchorage as a thick cluster.",
    "facts": [
     "F9",
     "F10",
@@ -167,7 +167,7 @@
     "a cartouche",
     "a title box"
    ],
-   "context": "An inset is a small map placed inside a bigger one, for a place too far off to fit, as Alaska and Hawaii often are on maps of the United States, or for a crowded corner drawn larger. It is placed for room, not where the islands really lie, and it often has a scale of its own. The legend, often boxed in a corner too, lists what the map's colours and symbols mean, and a title box, or the decorated cartouche of an old map, holds the map's name.",
+   "context": "An inset is a small map placed inside a bigger one, for a place too far off to fit, as Alaska and Hawaii often are on maps of the United States, or for a crowded corner drawn larger. It is placed for room, not where the islands really lie, and it often has a scale of its own. The legend, often boxed in a corner too, lists what the map's colours and symbols mean, and a title box holds the map's name.",
    "facts": [
     "F6",
     "F7",
@@ -210,10 +210,6 @@
    "old_hash": "29a220c3dd",
    "why": "Fact-check and judge low: Anna Creek is 7.1 times King Ranch, so 'about seven times'. Judge low: 'a political map' (a T1 key, and dead: borders show no grazing) replaced by 'a population map'."
   },
-  "353c31fd4f": {
-   "old_hash": "1268d22cc0",
-   "why": "Judge medium (lead point 3): the stem's map of 'how crowded each state is', with big, empty Alaska palest, and the context's 'spreads each state's people over all of its land' half-showed 0ce239382b's key (a map of population density). The map is now shaded by each state's number of people, so this item teaches only the choropleth's one shade per state, never density. Judge medium: the key echoed 'each state' and two wrong choices were unbelievable; the item now asks what colour Anchorage gets, and every choice is a colour a reader could expect, none sharing the stem's words. Fact-check uncertain: the density figure (1.3 or 1.1 a square mile) is gone; Alaska is 48th of 50 by the 2020 count."
-  },
   "b73360cf14": {
    "old_hash": "0ce239382b",
    "why": "Judge medium: no wrong choice survived (the stem's 'twice as many people' killed total population, and forest and snow plainly fit Russia). The stem no longer gives the population count (it moves to the context), so total population is ruled out only by knowing Russia's numbers; Suriname, pale on a density map, rules out yearly rainfall and forest cover only for a reader who knows it is a wet rainforest land (rainfall would otherwise fit Russia and the United Kingdom). Winter snow is dropped. Judge low (lead point 3): the context gives figures only and never calls the United Kingdom or Europe crowded, nor says where in Russia its people live."
@@ -226,13 +222,17 @@
    "old_hash": "f3b78ca7a7",
    "why": "Judge medium: 'a political map' and 'a thematic map' were dead, leaving a coin-flip. Balanced pair set (each half appears twice), with the sheet of the same size making 'both' believable to a reader who thinks scale names the paper; large-scale stays keyed here only. Fact-check uncertain (lead point 4): the Trevi's '3,000 euros each day' becomes 'more than a million euros a year'."
   },
-  "3c3e91d4e1": {
-   "old_hash": "3c3e91d4e1",
-   "why": "Judge medium: 'a grid square' and 'a scale bar' (T1 keys) hold no map of a place, so only the legend stood against the key. They are replaced by boxed parts of a map that are not insets and are keyed nowhere: a cartouche (Wikipedia: holds the title, scale and legends, never an inset) and a title box; the context says what each holds. Stem and key unchanged."
-  },
   "78c3df8e55": {
    "old_hash": "1433b270f7",
    "why": "Judge medium: the stem's ranking (only Russia, Canada, the United States and China larger) told the player the whole United States outsizes Brazil and cued the twist. Re-hooked on a picture of Brazil's reach that gives no size or rank, and not T1 famous-countries' 'largest in South America, almost half the continent'. Fact-check uncertain (lead point 4): 'about 431,000 more' depends on the measure, so 'over 400,000 square km'."
+  },
+  "353c31fd4f": {
+   "old_hash": "1268d22cc0",
+   "why": "Judge medium (lead point 3): the stem's map of 'how crowded each state is', with big, empty Alaska palest, and the context's 'spreads each state's people over all of its land' half-showed 0ce239382b's key (a map of population density). The map is now shaded by each state's number of people, so this item teaches only the choropleth's one shade per state, never density. Judge medium: the key echoed 'each state' and two wrong choices were unbelievable; the item now asks what colour Anchorage gets, and every choice is a colour a reader could expect, none sharing the stem's words. Fact-check uncertain: the density figure (1.3 or 1.1 a square mile) is gone; Alaska is 48th of 50 by the 2020 count. lead: T1 where-americans-live keys Wyoming (recheck note)"
+  },
+  "3c3e91d4e1": {
+   "old_hash": "3c3e91d4e1",
+   "why": "Judge medium: 'a grid square' and 'a scale bar' (T1 keys) hold no map of a place, so only the legend stood against the key. They are replaced by boxed parts of a map that are not insets and are keyed nowhere: a cartouche (Wikipedia: holds the title, scale and legends, never an inset) and a title box; the context says what each holds. Stem and key unchanged. lead: history keys the cartouche (recheck note)"
   }
  },
  "added": {},

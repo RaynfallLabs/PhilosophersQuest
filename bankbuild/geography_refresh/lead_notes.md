@@ -484,3 +484,9 @@ stays the place. T4 stays about 72% US ("keep it").
   capitals), Lesotho (all above 1,000 m), Marrakesh (Red City), Table
   Mountain, The Gambia (river-shaped). Madagascar, Nairobi and Fez are
   left to other units.
+- **T3 the-middle-east keys:** Riyadh, Ankara, Damascus, Ararat (in
+  Türkiye), the Shatt al-Arab, the Sea of Galilee (lowest freshwater lake),
+  the Dead Sea shore (lowest dry land; T1 keys its salt), the Hindu Kush,
+  Kuwait (Mitribah's record), Lebanon (snow near the beaches). The Suez
+  Canal's two seas are history's (T1 stem); Sinai, the Zagros and Baghdad
+  are unkeyed.
