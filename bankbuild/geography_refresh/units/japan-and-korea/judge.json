@@ -1,0 +1,121 @@
+{
+ "unit": "japan-and-korea",
+ "questions": {
+  "d49d7131e4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'about two million visitors' looks low: recent festivals report roughly 2.4 to 2.7 million (flag for the fact-checker; not researched here).",
+     "fix": "'more than two million visitors'."
+    }
+   ]
+  },
+  "b8ec33f9d2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'more than 1,600 temples and shrines' holds, but it blurs a split count. Sources give about 1,600 Buddhist temples plus some 400 Shinto shrines, about 2,000 together. sacred-places' NOT_HERE gives this count to this unit, so it should be exact.",
+     "fix": "'about 1,600 Buddhist temples and 400 Shinto shrines' or 'some 2,000 temples and shrines' (fact-checker to confirm)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Nara, the capital before it' skips Nagaoka-kyo, the capital from 784 to 794.",
+     "fix": "'Nara, capital for most of the 700s'."
+    }
+   ]
+  },
+  "6c83270527": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Seoul, the capital of South Korea since 1394' is anachronistic. Seoul (Hanyang) became the Joseon kings' capital in 1394, and South Korea dates from 1948. A reader learns a wrong date for a modern state.",
+     "fix": "'Seoul, the capital of Korea's Joseon kings from 1394 and of South Korea today, has Gyeongbokgung Palace at its heart...'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Nearly ten million people' rounds up: the city's registered population is about 9.4 million (flag for the fact-checker).",
+     "fix": "'More than nine million people live on both banks...'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'the truce village in the guarded strip', and the context's Panmunjom and 4 km-wide Demilitarized Zone, sit beside history T5's Panmunjom key (the armistice, 'technically still at war') and T4 borders-around-the-world's planned DMZ item. The wording is plain geography and makes no comment on either government, as the lead requires. It leans a little toward history's answer.",
+     "fix": "Keep the stem. In the context, say 'the border village of Panmunjom' and drop the strip's width, which T4 will key."
+    }
+   ]
+  },
+  "df805d30f6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The three wrong choices are Korea's three best-known cities, so the one unfamiliar name stands out to a test-wise player. Seoul, which this unit keys, and Pyongyang are ruled out by 'nearly a thousand years' for anyone who knows they were later capitals.",
+     "fix": "Swap Busan and Pyongyang for Gongju and Buyeo, the Baekje kingdom's old capitals, which also hold royal tombs."
+    }
+   ]
+  },
+  "2e685e1833": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9b0d78a21c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem describes the feature the answer names. A sea between two of Japan's main islands, reached through 'narrow outlets to the Pacific', is an inland sea. Only one choice lies between Japan's own islands. The Yellow Sea, keyed by this unit off Korea's west coast, and the East China Sea are open seas off the mainland. At most the Sea of Japan (East Sea) stays live for a non-knower.",
+     "fix": "Replace the East China Sea and the Yellow Sea with waters a non-knower could place among Japan's islands, for example the Ariake Sea (enclosed, in Kyushu) and the Tsushima Strait (off Kyushu, with islands), and ask 'Which waters are these?'."
+    }
+   ]
+  },
+  "8196eaeb4b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0c8e3f77c8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only one wrong choice is live. The Philippine Sea is dead by its name, far south of Korea. This unit's own Okinawa stem places the Sea of Okhotsk at Japan's far northern end, and a 7th grader would not put it beside Korea anyway. That leaves the East China Sea against the key.",
+     "fix": "the Yellow Sea | the East China Sea | the Bohai Sea | the South China Sea. The Bohai is the gulf west of the Yellow Sea, beside Beijing, and touches no Korean shore."
+    }
+   ]
+  },
+  "c42f4feda1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem removes every wrong choice. It puts Hokkaido at the drift-ice end itself, and its 'coral reefs ring small islands' rules out Honshu and Shikoku, which are main islands. This unit's own Sapporo and Honshu stems call Hokkaido and Honshu 'main islands', and most 7th graders know all three are. The answer is the only choice that is a group of small islands.",
+     "fix": "Use small southern or western island groups as the wrong choices: Okinawa | the Goto Islands | the Izu Islands | Tsushima. All are small islands with far cooler Januaries, where snow does fall, so the student must know where Japan's warm south-west end lies. Keep 'Which part of Japan has those reefs?'."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'snow at sea level is unheard of' looks overstated. The Japan Meteorological Agency recorded sleet, which it counts as snowfall, on Kume Island in 1977 and on Okinawa Island in January 2016, reported as its first in decades (flag for the fact-checker; not researched here).",
+     "fix": "'where January afternoons reach about 20 °C and snow almost never falls'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Context: 'a chain of 160 small islands'. Okinawa Island itself covers about 1,200 km², so 'small' does not fit it. If the stem keeps 'small islands', the context should not repeat the overstatement.",
+     "fix": "'a chain of about 160 islands'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No factcheck.json exists for this unit yet. The flags above (Okinawa's snow, Seoul's population, Kyoto's count, Sapporo's visitors) were not researched and need the fact-checker. The keys match the lead's list: Sapporo, Kyoto, Seoul, Gyeongju, Honshu, the Seto Inland Sea, Jeju, the Yellow Sea and Okinawa. No answer is keyed twice, and every item has a real hook (the Snow Festival, the Golden Pavilion, Gyeongbokgung and Bukhansan, Silla's mounds, the Tateyama snow walls, the Shimanami Kaido and Naruto's whirlpools, the haenyeo and Hallasan, the mudflats, the reefs against the drift ice). FRAMING: every 'Sea of Japan (East Sea)' puts the US government's name first (the Honshu stem, the Seto choice, the Yellow Sea stem and context). Korea's division appears as plain geography (a truce village, a guarded strip), with no comment on either government; North Korea appears only as Pyongyang, a wrong choice, and in one context line. Jeju's 'highest mountain in South Korea' rightly avoids Baekdu. No lat-long numbers; the reefs are told plainly, with no bleaching alarm. LANES (other banks): history's Okinawa battle, Perry, the shoguns and the Korean War; theology's Shinto and Buddhist stories; cooking's sushi, kimchi and Okinawa's Blue Zone diet; and the AI bank's AlphaGo in Seoul are all untouched. History T3's 'Nara and Kyoto in Japan, Gyeongju in Korea' (capitals copied from Chang'an) is not used. The Gyeongju item keys Silla's tombs and the Kyoto item the Golden Pavilion. CROSS-UNIT: T1 finals key Japan (cherry blossoms, bullet trains), Fuji as a volcano and Japan's coastal plains. The living-with-the-land context naming Honshu the largest island does not give this unit's Honshu key (the Alps). INSIDE THE UNIT: the Okinawa stem's Sea of Okhotsk weakens the Yellow Sea item's choices, and the Yellow Sea key weakens the Seto item's choices (both are fixed above). Among the three units judged together, no fact is keyed twice and no stem hands over another's key. Planned units list this unit's facts in their NOT_HERE (sacred-places: Kyoto's temple count; borders-around-the-world: Seoul's nearness to the border). Those units must not key them back. Note for the lead: where-the-earth-shakes-and-burns (T5) lists 'Japan's volcanoes and Mount Fuji (T3 japan-and-korea)' as NOT_HERE, but this unit keys no Japanese volcano, and Fuji as a volcano is T1 kinds-of-land-and-water's key, so that line should be corrected."
+}

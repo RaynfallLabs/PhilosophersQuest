@@ -1,0 +1,93 @@
+{
+ "unit": "china",
+ "questions": {
+  "79ca897c57": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5a0f571c22": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6ab3a67771": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'a rectangle nearly 14 km round': the sources conflict. Grokipedia, Wikipedia's Fortifications of Xi'an and TravelChinaGuide give 13.74 km, but Wikipedia's main Xi'an article gives 11.9 km, and under that figure 'nearly 14' is false (factcheck.json).",
+     "fix": "'It is a rectangle more than 11 km round and 12 m high' (true under both figures), or drop the length."
+    }
+   ]
+  },
+  "3f068a21b0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8e0b8ba798": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "81e305940b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Zhangye National Geopark covers about 322 km² ... and is a UNESCO Global Geopark' ties the 322 km² national park to a status UNESCO gives a larger geopark of about 1,290 km² (factcheck.json).",
+     "fix": "'The striped hills lie in Zhangye's UNESCO Global Geopark, near the city of Zhangye.' Drop the area."
+    }
+   ]
+  },
+  "2b08edcdbf": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "365d22492f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The coldest national capital on Earth' is true only of sovereign states' capitals. Nuuk, Greenland's capital, averages about -0.9 °C a year, colder than Ulaanbaatar, and many readers count Greenland as a country. The keyed record needs the qualifier (factcheck.json).",
+     "fix": "'The coldest capital of any independent country stands about 1,350 m up...'. Match the hook field."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: Nuuk also makes 'Reykjavík, the northernmost national capital' loose, and Ottawa's yearly mean is 6.5 °C, which 'about 6 °C' rounds the wrong way (factcheck.json).",
+     "fix": "'Reykjavík, the northernmost capital of an independent country, averages about 5 °C, and Ottawa about 6.5 °C.'"
+    }
+   ]
+  },
+  "5a770f80c0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'In April 2002 a single storm dropped nearly 50,000 tons of dust on it' rests on one source: Wikipedia, citing a CNN story of 2002 that the fact-checker could not open. Grokipedia's Beijing and Asian Dust pages give neither the storm nor the tonnage (factcheck.json). An unconfirmed figure should not stand in the stem.",
+     "fix": "'Spring gales from the north-west sweep dust from the Gobi across the Mongolian steppe and onto one of China's great cities, turning its sky yellow; in the first four months of 2006 alone at least eight such storms blew in, and the clouds often drift on to Korea and Japan.' Then drop 'and the same clouds often drift on east to Korea and Japan' from the context, which would repeat it."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Gate FLAG no_toddler_recall (Beijing), and famous-countries T1 keys Beijing by the Great Wall. The lead approved a second key on a different fact (the dust). Beijing is still the one Chinese city a guesser knows best, so the climate clue carries less weight than it seems.",
+     "fix": "None needed beyond the fix above. Shanghai, Guangzhou and Chengdu each stand clearly far from the Gobi, which is the knowledge asked."
+    }
+   ]
+  },
+  "b33cfc1fe5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Tibet, about 1.23 million km²': sources give 1,228,400 and 1,202,800 km² (factcheck.json).",
+     "fix": "'Tibet, about 1.2 million km²'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The keys match the lead's list: the Huangpu (the Bund), Hong Kong (the Peak Tram, country parks), Xi'an's Ming wall, the Loess Plateau (cave homes), the Three Gorges (trackers and Li Bai's monkeys), Zhangye's striped hills, the Huang He's Ordos loop, Ulaanbaatar (coldest capital), Beijing (spring dust) and Xinjiang (the pole of inaccessibility). No answer is keyed twice. The hooks are strong throughout, and nothing is asked bare. FRAMING: Tibet and Xinjiang are named only as regions of China, with no comment. Taiwan appears nowhere, and no Kashmir line appears; Xinjiang's 'borders eight countries' is the standard neutral count. The dust, cold and loess lines are plain climate, with no alarm. Ruling 4 holds: no latitude or longitude number appears. LANES (other banks): history keys the Huang He's yellow silt and its raised bed (T2), Chang'an's grid and the capitals copied from it (T3), and Li Bai's nickname, poems and death legend. None is used here. The Huang He item keys the loop, the Loess item keys cave homes and does not say the plateau feeds the river, and the Three Gorges item quotes Li Bai's Baidicheng poem, which no other bank keys. The Great Wall appears only as a landmark inside the Ordos loop (history and the wonders unit key it). The AI bank's Xinjiang surveillance item is untouched, and cooking's Peking duck and dim sum are unused. CROSS-UNIT: famous-countries T1 keys Beijing (lead approved, different fact). Great-rivers T1's Yangtze-at-Shanghai key makes the Yangtze a strong lure in the Huangpu item, as it should be, and gives no second right answer. Planned units list this unit's facts in their NOT_HERE (silk-road-lands: Xi'an's walls; climate-regions: Ulaanbaatar's cold; changing-the-land: the Three Gorges as a canyon; maps-that-show-change: the Bund as Shanghai's hook). Those units must not hand these keys back. Note for the lead: where-africa-and-asia-crowd's NOT_HERE says 'T3 china keys the Huang He's colour'. It does not (history keys the colour; china keys the loop), so that line should read 'the Huang He's loop'. Between the three units judged together, no fact is keyed twice, and no stem or context hands over another's key (the Beijing context's 'Korea and Japan' names no japan-and-korea key). Every factcheck.json conflict is folded in above (Xi'an's length, Zhangye, the Nuuk qualifier, Ottawa, the 2002 storm, Tibet's area). The Three Gorges item rightly gives no length."
+}
