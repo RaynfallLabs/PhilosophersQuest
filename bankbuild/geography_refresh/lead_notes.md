@@ -108,16 +108,25 @@ overlap file is still the last word for its own places.
 A named person is he or she. A ship may be she when the stem is about sailors'
 usage; otherwise it. A country is it. Never singular "they".
 
-## Names that differ (2026-12-16, from the T1 fact-check)
+## Names that differ: Brandon's ruling at the pilot stop (2026-12-16)
 
-- **Denali / Mount McKinley; the Gulf of Mexico / the Gulf of America.** Since
-  2025 the US federal government uses Mount McKinley and the Gulf of America;
-  Alaska, the National Park Service's park name and most of the world use Denali
-  and the Gulf of Mexico. Never key either name, and never make the naming a
-  question. A stem may name the place once with both names ("Denali, also
-  called Mount McKinley"; "the Gulf of Mexico, which the US government calls
-  the Gulf of America"), or describe it without a name ("the tallest mountain in
-  North America"). Cards say both names once, plainly, with no comment.
+"Use the US Govt name, with the old name mentioned in brackets." This
+REPLACES the pilot rule (give both names, key neither). A place the US
+government names differently is written with the US Board on Geographic
+Names' name first and the other or older name in brackets, the first time it
+appears in a question or a context: **the Gulf of America (Gulf of Mexico)**
+and **Mount McKinley (Denali)** (GNIS since 2025; Denali National Park keeps
+its name); **the Persian Gulf (Arabian Gulf)** (the BGN's conventional name;
+a 2025 plan to say "Arabian Gulf" was never made formal); **the Falkland
+Islands (Islas Malvinas)** and the Falkland Current (Malvinas Current) (the
+US government's own form; the islands' sovereignty is T5 contested-places
+ground, each claim credited to its side, no verdict); **the Sea of Japan (East
+Sea)**; **Burma (Myanmar)** (the US government's name for the country). Check
+any other two-name place the same way. Either form may stand in a stem, a
+choice or a key; the renaming itself is never asked. The six pilots were
+brought to this rule on 2026-12-16 (the Alaska question, the Arabia question,
+the Patagonia context).
+
 - **Glacier counts and ages of landforms**: use the current survey's figure (the
   USGS's, about 27,000 glaciers in Alaska, 2011) or drop the number; never an
   old round figure.
@@ -190,12 +199,18 @@ keys that later map lines would otherwise reach again:
   dry-places unit: T2 great-deserts-of-the-world keys the Namib by its red
   dunes, not by its wrecks or its fog.
 
-## More names that differ (pilot tone audit, 2026-12-16)
+## Who settled a place (pilot tone audit, 2026-12-16)
 
-The Denali rule (give both names once, key neither, no comment) also covers:
-the **Persian Gulf**, also called the Arabian Gulf; the **Falkland Current /
-Falkland Islands**, called the Malvinas in Argentina (the islands' sovereignty
-is T5 contested-places ground: claims attributed, no verdict); the **Sea of
-Japan**, called the East Sea in Korea. A place's own people come first when a
-stem tells who settled it: "the first European settlers", never "the first
-settlers", where Native nations lived before.
+A place's own people come first when a stem tells who settled it: "the first
+European settlers", never "the first settlers", where Native nations lived
+before.
+
+## Culture as flavor (Brandon at the pilot stop, 2026-12-16)
+
+The 127 old topics no curriculum line reaches (archaeology, the music and
+crafts of places, earth processes) get no questions of their own: "leave the
+questions to other topics". But a place's culture "can be included as flavor
+to teach kids about these otherwise meaningless names and cultures": jazz in
+New Orleans, Persian carpets in Iran, kente cloth in Ghana, tango in Buenos
+Aires, a famous ruin or festival, in a stem's hook and in the card. The key
+stays the place. T4 stays about 72% US ("keep it").

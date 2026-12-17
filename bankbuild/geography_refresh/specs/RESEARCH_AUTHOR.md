@@ -35,6 +35,25 @@ lanes), the map lines your unit names in
   and the poles (90 degrees). The Tropics and the Arctic Circle may be named
   and placed, never keyed by their numbers.
 
+## Brandon's rulings at the pilot stop (2026-12-16)
+- **Names: the US government's name, the other in brackets.** "Use the US
+  Govt name, with the old name mentioned in brackets." The first time such a
+  place appears in a question (stem, choice or key) or a context, write the
+  US Board on Geographic Names' name with the other name in brackets: the
+  Gulf of America (Gulf of Mexico), Mount McKinley (Denali), the Persian Gulf
+  (Arabian Gulf), the Falkland Islands (Islas Malvinas), the Sea of Japan
+  (East Sea), Burma (Myanmar). Check any other place with two names in use
+  (GNIS for US places, the GEOnet Names Server or the CIA World Factbook for
+  foreign ones). The renaming itself is never asked. Denali National Park
+  keeps its name.
+- **Culture as flavor.** A place's culture is welcome in the HOOK and the
+  context, so a strange name means something: jazz in New Orleans, Persian
+  carpets in Iran, kente cloth in Ghana, tango in Buenos Aires, a famous
+  ruin, a festival, a craft. The question still keys the place (where it is,
+  what it is like, why it is so), never the art form's own facts: the music,
+  the crafts and the archaeology have no questions of their own here
+  (they belong to history and trivia).
+
 ## Step 1: research, then write the fact sheet
 Write `bankbuild/geography_refresh/units/<id>/facts.md`.
 - Number every fact: `F1`, `F2`, ... One fact per line, in plain words, then
@@ -53,9 +72,9 @@ Write `bankbuild/geography_refresh/units/<id>/facts.md`.
   your source gives, name the source, and prefer a rounded figure a student
   will meet ("about 6,650 km"). Records that are disputed (the Nile against
   the Amazon) are said to be disputed.
-- Use CURRENT names and capitals (Eswatini, Czechia, Turkiye's own spelling
-  where the grade's sources use it, Kyiv, Nur-Sultan was renamed Astana again
-  in 2022, etc.); check each one.
+- Use CURRENT names and capitals as the US government writes them (Eswatini,
+  Czechia, Kyiv, Burma (Myanmar); Nur-Sultan was renamed Astana again in
+  2022; the Gulf of America (Gulf of Mexico)); check each one.
 - Note the common MISCONCEPTIONS and mix-ups a student of this grade has about
   the unit's places (Sydney is Australia's capital; Africa is a country;
   Greenland is as big as Africa; New York City is New York State's capital;

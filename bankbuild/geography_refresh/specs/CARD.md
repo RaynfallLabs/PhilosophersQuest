@@ -26,7 +26,12 @@ grade how maps and borders are made.
    Arch) beats a definition.
 4. **Every place keeps its hook** (Brandon, 2026-12-16): the card tells what
    each place is famous for or what it is like, so a name never arrives bare.
-   That is how a player remembers it.
+   That is how a player remembers it. A place's culture is welcome flavor
+   here (Brandon, 2026-12-16): the jazz of New Orleans, the carpets of Iran,
+   the kente cloth of Ghana, a famous ruin or festival, so a strange name
+   means something. A place the US government names differently is written
+   with the US government's name and the other in brackets, once: the Gulf
+   of America (Gulf of Mexico), Mount McKinley (Denali).
 5. **Show how we know where the grade allows it:** at T1-T2 a thing a kid can
    see on a map or a globe (the compass rose, the equator); at T3-T5 the
    survey, the satellite or the explorer's record and what it showed.
