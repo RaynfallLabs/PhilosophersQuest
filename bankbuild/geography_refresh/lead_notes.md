@@ -589,3 +589,9 @@ stays the place. T4 stays about 72% US ("keep it").
   stem and card changed 2026-12-17; b915 re-carded).
 - Grokipedia's Cape Horn, Seed Vault, La Rinconada and McMurdo Dry Valleys
   pages also carried reader-addressed text (not followed).
+- **Silk Road names as written (2026-12-17):** Kashi (Kashgar), Shache
+  (Yarkand), Kuqa (Kucha), the Zeravshan (Zarafshan), the Murgap (Murghab),
+  the Surxondaryo (Surkhan Darya); Samarkand, Bukhara and Khiva stand alone
+  as English names in US government use (Khiva's State Department form not
+  reached: listed for Brandon). Roof of the world re-keyed the Sherpa
+  question to the Khumbu; climate regions keys Kuching (Bogor's region).
