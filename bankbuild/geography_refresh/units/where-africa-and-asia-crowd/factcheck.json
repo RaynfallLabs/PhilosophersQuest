@@ -1,0 +1,304 @@
+{
+ "unit": "where-africa-and-asia-crowd",
+ "questions": {
+  "461e0912ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Hu Line (Heihe-Tengchong Line) splits China's people: more than nine in ten on less than half of the land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heihe%E2%80%93Tengchong_Line ; https://zh.wikipedia.org/wiki/%E8%83%A1%E7%84%95%E5%BA%B8%E7%BA%BF",
+     "note": "Hu's 1935 count: 96% of the people on 36% of the land; 1982 census 94.4% on 42.9%; 2000 census 94.1% on 43.8%; English Wikipedia 94% on 43% (2002, repeated 'as of 2015'). The wording 'more than nine in ten ... less than half' has held at every count since 1935 and survives a new census."
+    },
+    {
+     "claim": "The east is plains and river valleys; the west high plateaus, deserts and mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Heihe%E2%80%93Tengchong_Line ; https://en.wikipedia.org/wiki/Heihe%E2%80%93Tengchong_Line",
+     "note": "West: the Tibetan Plateau, the Gobi and Taklamakan, the Qilian and Hengduan ranges (Grokipedia); east: the Yangtze and Yellow River basins, fertile land (Wikipedia)."
+    },
+    {
+     "claim": "Context: runs from Heihe on the Amur across from Russia to Tengchong near the Burma (Myanmar) border; named for Hu Huanyong, who drew it in the 1930s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heihe ; https://en.wikipedia.org/wiki/Tengchong ; https://en.wikipedia.org/wiki/Heihe%E2%80%93Tengchong_Line",
+     "note": "Heihe faces Blagoveshchensk across the Amur; Tengchong borders Burma for 151 km; Hu 1935 (one source 1934), so 'the 1930s' is safe."
+    },
+    {
+     "claim": "Context: roughly follows the edge of land that gets about 400 mm of rain a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heihe%E2%80%93Tengchong_Line",
+     "note": "'partly approximates the 400 mm annual rainfall isohyet'. A rainfall figure, not a degree: ruling 4 is not touched."
+    },
+    {
+     "claim": "Wrong choices: the Qinling-Huaihe Line divides north from south; the Great Wall runs along the edge of the Mongolian steppe; the Tropic of Cancer crosses only China's far south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qinling%E2%80%93Huaihe_Line ; https://en.wikipedia.org/wiki/Great_Wall_of_China ; https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+     "note": "Qinling-Huaihe separates northern and southern China (Zhang Xiangwen, 1908); the Wall's arc 'roughly delineates the edge of the Mongolian steppe'; the Tropic crosses Yunnan, Guangxi and Guangdong. None splits east from west by population."
+    }
+   ]
+  },
+  "30c595d5ee": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the North China Plain, a vast flat lowland, most of it below 50 m, between the Taihang Mountains (west) and the Bohai and Yellow Seas (east), built of river silt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_China_Plain ; https://grokipedia.com/page/North_China_Plain",
+     "note": "'most of which is less than 50 metres above sea level'; Taihang to the west, Yellow Sea and Bohai to the east; Yellow River silt, with the Hai, Huai and Luan."
+    },
+    {
+     "claim": "Winter wheat followed each summer by maize",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_China_Plain",
+     "note": "'winter wheat-summer maize double-cropping system'."
+    },
+    {
+     "claim": "Hundreds of millions crowd it; one of the most densely populated regions on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_China_Plain ; https://grokipedia.com/page/North_China_Plain",
+     "note": "Wikipedia: 'one of the most densely populated regions in the world'; Grokipedia's figures run from over 200 million to about 400 million, so 'hundreds of millions' holds."
+    },
+    {
+     "claim": "Context: about 409,500 square km; Beijing on its north-east edge, Tianjin near its coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_China_Plain",
+     "note": "Beijing is 'located on the northeast edge of the plain'; Tianjin near its north-east coast."
+    },
+    {
+     "claim": "Wrong choices: the Northeast China Plain (largest, colder, black soil); the Middle-Lower Yangtze Plain (rice and fish); the Sichuan Basin (inland, ringed by mountains)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northeast_China_Plain ; https://en.wikipedia.org/wiki/Yangtze_Plain ; https://en.wikipedia.org/wiki/Sichuan_Basin",
+     "note": "'China's largest plain', chernozem, 'much colder and prolonged' winters; 'land of fish and rice'; 'surrounded by mountains on all sides'. None lies between the Taihang and the Bohai."
+    }
+   ]
+  },
+  "bf1e64fa3c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Java, the world's most populous island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Java ; https://grokipedia.com/page/Java",
+     "note": "'the world's most populous island'. Java is the BGN conventional name (type C, GNS mirror), so it stands alone."
+    },
+    {
+     "claim": "About 150 million at the 2020 census, more than half of all Indonesians, on about 7 percent of the land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Java",
+     "note": "2020 census: 147.6 million on Java itself, 151.6 million with Madura; Indonesia 270.2 million, so 55-56%; 'only 7% of the country's land area'."
+    },
+    {
+     "claim": "A chain of volcanoes runs along its length; its rice lands are among the richest in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Java",
+     "note": "'A chain of volcanic mountains forms the east-west spine'; 'the rice lands of Java are among the richest in the world'."
+    },
+    {
+     "claim": "Context: more than 1,100 people per square km; two or three rice crops a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Java ; https://grokipedia.com/page/Java",
+     "note": "About 1,140-1,160 per square km in 2020 (my arithmetic from the census and area), 1,192 in 2025; Grokipedia: two to three harvests a year."
+    },
+    {
+     "claim": "Context: Sumatra more than three times Java's size, about 59 million in 2020; Sulawesi about 20 million; Bali about 4 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sumatra ; https://en.wikipedia.org/wiki/Sulawesi ; https://en.wikipedia.org/wiki/Bali",
+     "note": "Sumatra 482,287 square km, 58,557,211; Sulawesi 19,896,951; Bali 4,317,404 (2020 census)."
+    }
+   ]
+  },
+  "97bd92308d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Western Desert, part of the Sahara, about two-thirds of Egypt, empty except for a chain of oases",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Western_Desert_(Egypt)",
+     "note": "680,650 square km, 'two-thirds of the land area of the country', 'barren and uninhabited save for a chain of oases' (Siwa to Kharga). 'Western Desert' is the BGN conventional name (type C, GNS mirror)."
+    },
+    {
+     "claim": "Egypt about one and a half times the area of Texas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Egypt ; https://en.wikipedia.org/wiki/Texas",
+     "note": "Egypt 1,001,450-1,010,408 square km against Texas 695,662: 1.44-1.45 times."
+    },
+    {
+     "claim": "Nearly all of its more than 100 million people live beside the Nile, on about a twentieth of the land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Egypt ; https://grokipedia.com/page/Geography_of_Egypt",
+     "note": "Wikipedia: the valley and delta, 'only about 5% of the total area', support 'about 99% of the population' (Grokipedia: about 95% on 5.5%). About 108 million people (2025). Both soft figures survive growth."
+    },
+    {
+     "claim": "Context: about 680,000 square km; the New Valley takes in nearly half of Egypt with fewer than 1 person per square km; a project begun there in 1959 set out to settle the oases and draw people from the crowded Nile",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Valley_Governorate ; https://grokipedia.com/page/New_Valley_Governorate",
+     "note": "440,098 square km ('roughly half of Egypt's area', 44%), 270,854 people (2024), 0.6 per square km, the largest and most sparsely populated governorate; Grokipedia: the project was 'initiated in 1959 ... under President Gamal Abdel Nasser', aiming at 'alleviating overpopulation pressures in the Nile Delta and Valley'."
+    },
+    {
+     "claim": "Wrong choices: the Eastern Desert between the Nile and the Red Sea; the Nubian Desert mostly in Sudan; the Sinai, Egypt's corner of Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_Desert ; https://en.wikipedia.org/wiki/Nubian_Desert ; https://en.wikipedia.org/wiki/Sinai_Peninsula",
+     "note": "Eastern Desert: the Sahara east of the Nile to the Red Sea, 223,000 square km; Nubian Desert: north-eastern Sudan and northern Eritrea, about 400,000 square km; Sinai: Egypt's only land in Asia. None covers two-thirds of Egypt. Nubian Desert is the BGN standard (Sudan); Sinai Peninsula is the BGN conventional name."
+    },
+    {
+     "claim": "Naming rule: 'the Eastern Desert'",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-470788&fid=1606&c=egypt ; https://geographic.org/geographic_names/name.php?uni=-451877&fid=1590&c=egypt",
+     "note": "In the GNS mirror the same feature (UFI -302060) carries 'Arabian Desert' as its conventional name (type C) and 'Eastern Desert' only as a variant (type V). Wikipedia calls 'Arabian Desert' an archaic name for it and warns it is not the Arabian Peninsula's desert. By the lead's rule the US form would be 'the Arabian Desert (Eastern Desert)', which most children would read as Arabia's desert. Lead's call: write 'the Arabian Desert (Eastern Desert)' in the choice and context, or replace the choice with a desert outside Egypt whose name is plain (not the Libyan Desert, which is the Western Desert's other name)."
+    }
+   ]
+  },
+  "f4d84626c4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Euphrates is the edge of the desert west of Iraq's crowded river plains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Iraq",
+     "note": "The desert lies 'west and southwest of the Euphrates', so the Euphrates is its eastern edge and the Tigris lies farther east."
+    },
+    {
+     "claim": "Most of Iraq's people live on the green plains along its rivers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Iraq ; https://grokipedia.com/page/Geography_of_Iraq",
+     "note": "Settlement 'almost invariably clusters near the rivers, streams, and irrigation canals'; Grokipedia: 'primarily along the Tigris and Euphrates river valleys'."
+    },
+    {
+     "claim": "Rocky desert covers almost two-fifths of the country, runs on into Syria, Jordan and Saudi Arabia; Bedouin herders; few people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Iraq ; https://en.wikipedia.org/wiki/Syrian_Desert",
+     "note": "About two-fifths (168,000 square km of 438,317); part of the Syrian and Arabian deserts reaching Syria, Jordan and Saudi Arabia; 'sparsely inhabited by pastoral Bedouins'."
+    },
+    {
+     "claim": "Context: the Euphrates flows in from Syria and runs south-east; the Tigris farther east past Mosul and Baghdad; the two join far to the south; the Diyala and the Great Zab flow into the Tigris from the mountains to the east and north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diyala_River ; https://en.wikipedia.org/wiki/Great_Zab ; https://grokipedia.com/page/Euphrates",
+     "note": "Diyala rises near Hamadan in Iran's Zagros, joins the Tigris below Baghdad; the Great Zab rises in Türkiye east of Lake Van, joins the Tigris south of Mosul. Neither is a desert's edge. The Shatt al-Arab is not named (the-middle-east's key)."
+    },
+    {
+     "claim": "Naming rule: 'Basra' in the stem",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-4382737&fid=3199&c=iraq",
+     "note": "The GNS mirror lists 'Basra' only as a variant (type V) and no conventional English form was found; the standard record (probably 'Al Basrah') was not reached, and state.gov could not be read. By the lead's practice for unconfirmed forms, the simplest fix is to name only Baghdad (BGN listed) and drop Basra: 'where farms and great cities such as Baghdad stand'. Diyala: the GNS gives 'Diyala River' as a variant (its standard is the Arabic 'Nahr Diyala', the same name with the Arabic word for river), and the Great Zab River is conventional (type C); both may stand."
+    },
+    {
+     "claim": "Stance: Iraq told as plain geography",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Iraq",
+     "note": "No current events, no conflict wording."
+    }
+   ]
+  },
+  "9204972a85": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Gulf of Guinea, which the Abidjan-Lagos coast faces",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Guinea",
+     "note": "The gulf runs from Cape Palmas in Liberia to Cape Lopez in Gabon, so the whole coast from Abidjan to Lagos (the Bight of Benin) faces it."
+    },
+    {
+     "claim": "A chain of port cities about 1,000 km long through Côte d'Ivoire, Ghana, Togo, Benin and Nigeria; tens of millions of people, growing fast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abidjan%E2%80%93Lagos_Corridor",
+     "note": "About 965 km; the five countries named; about 27 million people in 2016, 'experiencing rapid growth', nearly 50 million expected by 2035. 'Tens of millions' holds across that range."
+    },
+    {
+     "claim": "Context: the arm of the Atlantic along West Africa's southern coast; the Niger and the Volta flow into it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Guinea",
+     "note": "The north-easternmost part of the tropical Atlantic; the Niger the main river, the Volta named too."
+    },
+    {
+     "claim": "Wrong choices: the Gulf of Aden off the Horn of Africa; the Gulf of Sidra off Libya's Mediterranean coast; the Mozambique Channel between Mozambique and Madagascar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Sidra ; https://en.wikipedia.org/wiki/Gulf_of_Aden ; https://en.wikipedia.org/wiki/Mozambique_Channel",
+     "note": "Gulf of Sidra: 'a body of water in the Mediterranean Sea on the northern coast of Libya'. None touches West Africa."
+    }
+   ]
+  },
+  "5f282056f0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Tibet covers about an eighth of China's land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tibet_Autonomous_Region",
+     "note": "1,228,400 square km of about 9.6 million: 12.8%."
+    },
+    {
+     "claim": "Most of it a cold, high plateau more than 4,000 m above the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tibet_Autonomous_Region ; https://grokipedia.com/page/Tibet_Autonomous_Region",
+     "note": "Grokipedia: averages over 4,000 m (one section over 4,500 m); Wikipedia: northern Tibet averages over 4,572 m."
+    },
+    {
+     "claim": "2020 census about 3.6 million; about 3 per square km; fewer than 3 in every 1,000 Chinese",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2020_Chinese_census ; https://en.wikipedia.org/wiki/Tibet_Autonomous_Region",
+     "note": "3,648,100 of 1,411,778,724 = 2.6 per 1,000 (my arithmetic); density 2.97, ranked last (33rd)."
+    },
+    {
+     "claim": "Context: the most thinly peopled of China's provinces and regions; Qinghai nearly three times as many people for its size; Xinjiang and Inner Mongolia each about 25 million in 2020",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Chinese_administrative_divisions_by_population_density ; https://en.wikipedia.org/wiki/2020_Chinese_census",
+     "note": "Qinghai 5,923,957, 8.2-8.6 per square km (2.8-2.9 times Tibet's); Xinjiang 25,852,345; Inner Mongolia 24,049,155."
+    },
+    {
+     "claim": "Stance: Tibet named as a region of China without comment",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tibet_Autonomous_Region",
+     "note": "'One region of China'; no status or political wording."
+    }
+   ]
+  },
+  "cc247ad565": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Nile Delta, about the size of New Jersey, holding several times as many people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nile_Delta ; https://en.wikipedia.org/wiki/Nile_Delta ; https://en.wikipedia.org/wiki/New_Jersey",
+     "note": "Delta about 22,000 square km against New Jersey's 22,591; delta about 50 million (Grokipedia, 2023) or about 70 million (Wikipedia) against New Jersey's 9.5 million (2025): five to seven times. Nile Delta is the BGN standard name."
+    },
+    {
+     "claim": "New Jersey is the most crowded (densely populated) US state",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Jersey",
+     "note": "'most densely populated U.S. state'."
+    },
+    {
+     "claim": "Even in its countryside 1,000 or more people per square km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nile_Delta",
+     "note": "Outside major cities density 'averages 1,000 per km2 or more'."
+    },
+    {
+     "claim": "Fields of rice, wheat and cotton grow more than half of Egypt's food",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nile_Delta ; https://grokipedia.com/page/Nile_Delta",
+     "note": "Wikipedia: more than half of Egypt's food production; Grokipedia: about 60%; crops rice, wheat and cotton rotated with maize and clover."
+    },
+    {
+     "claim": "Context: about 22,000 square km; about 240 km of coast from Alexandria to Port Said; Upper Egypt a strip often only 10 to 20 km wide; the Faiyum a small basin watered by a canal from the Nile",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nile_Delta ; https://en.wikipedia.org/wiki/Geography_of_Egypt ; https://en.wikipedia.org/wiki/Faiyum_Oasis",
+     "note": "240 km of coast from Alexandria to Port Said; the valley's farmland widens to about 20-22 km; the Faiyum is a 'depression or basin' watered by the Bahr Yussef, 1,270-1,700 square km."
+    },
+    {
+     "claim": "Context: the Sinai, about 60,000 square km of dry mountains, holds only about 600,000 people",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sinai_Peninsula",
+     "note": "60,000 square km is right. The 600,000 is the two Sinai governorates in January 2013; counting the parts of Port Said, Ismailia and Suez governorates east of the canal it is about 1.4 million. Fix: 'and the Sinai, about 60,000 square km of dry mountains, is thinly peopled', or 'whose two governorates hold only about 600,000 people'."
+    },
+    {
+     "claim": "Naming rule: 'the Faiyum Oasis'",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-455799&fid=1608&c=egypt",
+     "note": "The GNS mirror lists the depression as 'Fayyum' only as a variant (type V); its standard (Arabic) record and any conventional English form were not reached. Listed for the lead; the precedent for unconfirmed forms is to leave them out, which here would mean swapping the choice."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Population shares hold as worded: the Hu Line's 'more than nine in ten on less than half' has held at every count from 1935 to the 2000 census and in the 2015-2020 restatements; Egypt's 'nearly all on about a twentieth' rests on Wikipedia's 99% on about 5% (Grokipedia 95% on 5.5%); Java's 'more than half' (55-56% at the 2020 census) and Tibet's 2020 census figures check out. Ruling 4: no latitude or longitude degree appears (the Hu Line is placed by its end towns, the 400 mm line is rainfall). Tibet is plain geography; Iraq is plain geography. Naming: Java, the Western Desert, the Sinai Peninsula, and the Great Zab River are BGN conventional names and stand alone; the Nile Delta and the Nubian Desert are BGN standards. Three forms are open for the lead: Egypt's 'Eastern Desert' is only a GNS variant of the conventional 'Arabian Desert' (same feature); 'Basra' and 'Fayyum' are GNS variants whose standard or conventional forms were not reached. WebSearch's allowance was used up before this unit; every check was made with WebFetch on direct pages. The live GNS refused connections; the geographic.org mirror of it was used."
+}

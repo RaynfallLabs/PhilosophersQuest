@@ -1,0 +1,428 @@
+{
+ "unit": "sacred-places-of-africa-and-asia",
+ "questions": {
+  "95882666c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Western Wall is an ancient limestone retaining wall on the western side of the platform Jews call the Temple Mount (the platform of the Second Temple); Jews pray beside it; Jews call it the Kotel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Wall ; https://en.wikipedia.org/wiki/Western_Wall",
+     "note": "Grokipedia: 'ancient limestone retaining wall on the western side of the Temple Mount platform'; Wikipedia: 'enormous meleke limestone blocks'."
+    },
+    {
+     "claim": "More than a million paper prayer notes pressed into the cracks each year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Western_Wall",
+     "note": "Wikipedia: 'More than a million notes are placed each year.' Grokipedia gives no yearly count. 'More than a million' is a soft figure that survives growth."
+    },
+    {
+     "claim": "Context: notes gathered twice a year and buried",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Wall",
+     "note": "Grokipedia: collected twice a year and buried as sacred refuse."
+    },
+    {
+     "claim": "Context: Herod the Great's builders raised it round the Temple platform about 2,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Western_Wall",
+     "note": "Begun about 19 BCE, unfinished at his death in 4 BCE; about 2,040 years ago."
+    },
+    {
+     "claim": "Platform carries both names (Temple Mount, Noble Sanctuary); the Dome of the Rock and al-Aqsa stand on it today; political status unkeyed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Old_City_(Jerusalem)",
+     "note": "Stance check passed: both names, each credited to its faith ('Jews call ... Muslims ...'); no sovereignty or status wording."
+    },
+    {
+     "claim": "Wrong choices: the Damascus Gate and the Jaffa Gate are gates of the Old City's 16th-century walls; the Tower of David is the citadel beside the Jaffa Gate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jaffa_Gate ; https://en.wikipedia.org/wiki/Damascus_Gate ; https://grokipedia.com/page/Tower_of_David",
+     "note": "Jaffa Gate inaugurated 1538 under Suleiman; Damascus Gate completed 1537 under Suleiman; the Tower of David is 'adjacent to the Jaffa Gate', an ancient citadel. None held up the Temple platform."
+    }
+   ]
+  },
+  "73bf190742": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Immovable Ladder, a wooden ladder resting on a ledge below an upper (second-tier, right-hand) window of the Church of the Holy Sepulchre's facade, since at least the 1720s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Immovable_Ladder",
+     "note": "'since at least the 1720s'; Elzear Horn's engraving of 1728 is perhaps the oldest depiction."
+    },
+    {
+     "claim": "Six Christian denominations agreed none may move, repair or alter anything without the consent of all six",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Immovable_Ladder ; https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+     "note": "Wikipedia: 'not to move, repair, or alter anything in the church without the consent of all six denominations'."
+    },
+    {
+     "claim": "Two Muslim families have long kept its key (Joudeh, Nuseibeh)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+     "note": "Saladin entrusted the Joudeh family with the key after 1187; the Nuseibeh family are the doorkeepers (documented from the 12th century)."
+    },
+    {
+     "claim": "Context: Christian Quarter; over the places Christians honour as where Jesus was crucified and buried; Catholic, Greek Orthodox and Armenian keep most, three smaller churches share the rest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+     "note": "Main custodians Roman Catholic, Greek Orthodox, Armenian Apostolic; minor rights Syriac, Coptic, Ethiopian Orthodox. Belief is attributed ('Christians honour'), so the stance check passes."
+    },
+    {
+     "claim": "Wrong choice: the Church of the Nativity in Bethlehem is shared by three churches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Church_of_the_Nativity",
+     "note": "Greek Orthodox, Catholic and Armenian Apostolic administer it (Copts and Syriacs hold minor worship rights). No ladder, not six."
+    },
+    {
+     "claim": "Wrong choice: the Church of All Nations, at the foot of the Mount of Olives, is Catholic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Church_of_All_Nations",
+     "note": "On the Mount of Olives beside Gethsemane; Catholic, held in trust by the Franciscan Custody."
+    },
+    {
+     "claim": "Wrong choice: the Basilica of the Annunciation in Nazareth is Catholic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Basilica_of_the_Annunciation",
+     "note": "Under the Franciscans, used by the Latin parish."
+    }
+   ]
+  },
+  "6ad5c3bea4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Mount Arafat (Jabal ar-Rahmah, the Mountain of Mercy), a hill about 70 m high topped by a pillar, about 20 km south-east of Mecca, on the Plain of Arafat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Arafat ; https://grokipedia.com/page/Mount_Arafat",
+     "note": "Both: about 70 m, top about 454 m; about 20 km south-east; a white pillar on top; plain about 33 square km."
+    },
+    {
+     "claim": "The Day of Arafah is the most important day of the hajj; pilgrims stand in prayer from noon until sunset",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Arafat ; https://en.wikipedia.org/wiki/Day_of_Arafah",
+     "note": "Wikipedia: 'considered to be the most important day of the Hajj'; the standing lasts 'from noon through sunset'."
+    },
+    {
+     "claim": "Stem: 'In the middle of the plain rises a rocky hill'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Arafat",
+     "note": "Wikipedia: the hill is 'surrounded by' the Plain of Arafat; neither source puts it in the exact middle. Safer wording: 'From the plain rises a rocky hill'."
+    },
+    {
+     "claim": "Context: 'a pilgrim who misses the afternoon there has not completed the hajj'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Day_of_Arafah ; https://en.wikipedia.org/wiki/Mount_Arafat",
+     "note": "Too strong. Grokipedia's Day of Arafah page reports the narration that 'reaching Arafat before dawn on the following night fulfills the Hajj obligation', and Islamic law holds that the time for the standing runs to dawn. A pilgrim who arrives after sunset still completes the hajj, so missing only the afternoon does not void it. Wikipedia Mount Arafat says 'Failure to be present in the plain of Arafat on the required day invalidates the pilgrimage'. Fix: 'and a pilgrim who misses the standing at Arafat has not completed the hajj.'"
+    },
+    {
+     "claim": "Context: Mount Hira and Mount Thawr rise only about 4 km from Mecca's Grand Mosque",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Jabal_al-Nour ; https://grokipedia.com/page/Jabal_Thawr ; https://en.wikipedia.org/wiki/Jabal_Thawr",
+     "note": "Grokipedia says about 4 km (Thawr '3 to 4 km' in one section), but Grokipedia's own coordinates put Hira about 5.2 km and Thawr about 5.6 km from the Kaaba in a straight line (my arithmetic), and Wikipedia puts Thawr about 8 km from Mecca. Fix: 'Mount Hira and Mount Thawr rise on the edge of Mecca itself, a few km from the Grand Mosque'."
+    },
+    {
+     "claim": "Context: Mount Hira has its cave; Mount Uhud stands just north of Medina",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jabal_al-Nour ; https://en.wikipedia.org/wiki/Mount_Uhud",
+     "note": "Cave of Hira near the top; Uhud is north of Medina. None of the three is where the hajj stands at noon."
+    },
+    {
+     "claim": "Stance: the rite told as what pilgrims do, in the third person; no Kaaba rite keyed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Arafat",
+     "note": "Plain voice; 'which Muslims also call the Mountain of Mercy' is attributed."
+    }
+   ]
+  },
+  "9ec3ba3c38": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Prayagraj stands where the Ganges meets the Yamuna, at the Triveni Sangam (the meeting of three rivers, the third the unseen Sarasvati as Hindus hold)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Triveni_Sangam ; https://en.wikipedia.org/wiki/Prayagraj",
+     "note": "'Triveni Sangam' is Sanskrit for 'confluence of three'; the Sarasvati is said to join underground."
+    },
+    {
+     "claim": "The pale, muddy Ganges meets the clearer, greener Yamuna",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Triveni_Sangam",
+     "note": "Ganga 'white, sediment-laden'; Yamuna 'clearer, greenish'."
+    },
+    {
+     "claim": "Every twelve years the Kumbh Mela turns its banks into a vast city of tents; by its organisers' count the largest gathering of people on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kumbh_Mela ; https://en.wikipedia.org/wiki/Prayagraj",
+     "note": "Full Kumbh at each site every 12 years; about 160,000 tents on 4,000 ha in 2025; figures are 'government-reported estimates rather than independently audited headcounts'. No number keyed; 'by its organisers' count' is the right frame."
+    },
+    {
+     "claim": "Context: Allahabad until 2018",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prayagraj",
+     "note": "Renamed by the Uttar Pradesh government on 16 October 2018."
+    },
+    {
+     "claim": "Naming rule: does the US government write Prayagraj or Allahabad?",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2900310&fid=2689&c=india ; https://geographic.org/geographic_names/india/p/pr.html ; https://geographic.org/geographic_names/ukraine/k/ky.html",
+     "note": "The live GNS (geonames.nga.mil) refused the connection and state.gov, travel.state.gov and the US Embassy pages returned 403. The geographic.org mirror of the NGA GNS lists 'Allahabad' as the BGN standard name (type N, modified 2007-04-13) with no Prayagraj variant, and has no Prayagraj record. The mirror snapshot is later than mid-2019 (it carries the BGN's 2019 'Kyiv'), so at that snapshot, months after India's renaming, the US government still wrote Allahabad (it likewise still has Gurgaon, not Gurugram). By Brandon's rule that makes the first mention 'Allahabad (Prayagraj)'. Recommend the lead confirm on the live GNS from another network; if BGN has since approved Prayagraj, the draft's form stands as written."
+    },
+    {
+     "claim": "Wrong choices: Haridwar (where the Ganges leaves the mountains, a Kumbh site in its own turn), Varanasi (downstream on the Ganges), Mathura (on the Yamuna, far upstream; one of the seven holy cities)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kumbh_Mela ; https://en.wikipedia.org/wiki/Varanasi ; https://en.wikipedia.org/wiki/Mathura",
+     "note": "Haridwar is where the Ganges 'descends from the mountains'; Varanasi lies 121 km downstream of Prayagraj; Mathura is on the Yamuna, about 162 km south-east of Delhi, one of the Sapta Puri. None stands at the Ganges-Yamuna meeting. Haridwar is the BGN standard form (geographic.org mirror, type N)."
+    }
+   ]
+  },
+  "e309b62574": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Amritsar's Golden Temple (Harmandir Sahib), the holiest place of the Sikhs, stands in the middle of a sacred pool",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Temple ; https://grokipedia.com/page/Golden_Temple",
+     "note": "Wikipedia: 'the pre-eminent spiritual site of Sikhism and its holiest site'; Grokipedia: on a square platform amid the Amrit Sarovar."
+    },
+    {
+     "claim": "'A shrine covered in gold'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Temple",
+     "note": "Upper storeys and dome gilded (gold on gilded copper plates), the ground floor white marble: 'covered in gold' is the usual child-level picture and holds for what the visitor sees above the pool."
+    },
+    {
+     "claim": "A door on each of its four sides as a sign that all are welcome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Golden_Temple",
+     "note": "Four entrances signify 'openness to individuals from all castes, creeds, social statuses, and directions'. Tone: this is the tradition's own reading; to keep it in the plain third-person voice used elsewhere, the reviser may write 'which Sikhs explain as a sign that all are welcome'."
+    },
+    {
+     "claim": "Volunteers serve free meals to tens of thousands of visitors a day, who sit side by side on the floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Golden_Temple ; https://en.wikipedia.org/wiki/Golden_Temple",
+     "note": "Grokipedia 50,000-100,000 daily, unpaid sewadars, diners 'cross-legged on the floor in orderly rows'; Wikipedia 'Over 100,000 vegetarian meals ... every day'. 'Tens of thousands' is a safe floor."
+    },
+    {
+     "claim": "The city takes its name from the pool (Amrit Sarovar, 'pool of nectar'); in India's state of Punjab",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Golden_Temple",
+     "note": "First called Ramdaspur, later renamed Amritsar after the pool."
+    },
+    {
+     "claim": "Context: Maharaja Ranjit Singh had it covered in gold leaf in 1830",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Temple",
+     "note": "'overlaid the sanctum with gold leaf in 1830' (Grokipedia mostly 1830, one section 1809-1830)."
+    },
+    {
+     "claim": "Wrong choices: Lahore just across the border in Pakistan, capital of Ranjit Singh's Sikh Empire; Patna honours the birthplace of Guru Gobind Singh; Chandigarh is the capital of both Punjab and Haryana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lahore ; https://en.wikipedia.org/wiki/Takht_Sri_Patna_Sahib ; https://en.wikipedia.org/wiki/Chandigarh",
+     "note": "Lahore was capital of the Sikh state 1799-1849; Takht Sri Patna Sahib marks Guru Gobind Singh's birthplace (1666); Chandigarh, a union territory, is the shared capital. None has a gold shrine in a pool."
+    }
+   ]
+  },
+  "b847b6fe88": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Jokhang, counted the holiest temple in Tibet, in the old heart of Lhasa on Barkhor Square",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jokhang",
+     "note": "'the most sacred in Tibet', 'remains the holiest shrine in Tibet'; located in Barkhor Square."
+    },
+    {
+     "claim": "Pilgrims walk clockwise round it along the Barkhor, a ring of streets about 1 km round, and many bow full length",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barkhor",
+     "note": "Ring of four streets, roughly 1,000 m round; walked clockwise (the street is one-way for it); many prostrate along the way."
+    },
+    {
+     "claim": "Inside stands the Jowo, a gilded statue of the Buddha",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jokhang",
+     "note": "Jowo Shakyamuni, a 'gilded bronze statue' about 1.5 m tall."
+    },
+    {
+     "claim": "Context: oldest halls built for the Tibetan king Songtsen Gampo in the 600s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jokhang",
+     "note": "Lead c. 640; oldest part 652."
+    },
+    {
+     "claim": "Wrong choices: the Potala was the Dalai Lamas' palace; Tashilhunpo the great monastery of Shigatse; Samye the first Buddhist monastery in Tibet, in a valley south of Lhasa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Potala_Palace ; https://en.wikipedia.org/wiki/Tashilhunpo_Monastery ; https://en.wikipedia.org/wiki/Samye",
+     "note": "Potala: Dalai Lamas' winter palace 1649-1959, now a museum, never called the holiest temple. Tashilhunpo: in Shigatse, seat of the Panchen Lama, founded 1447. Samye: 'first ... monastery built in Tibet', south of Lhasa in the Chimpu valley. All three are truly wrong."
+    },
+    {
+     "claim": "Naming rule: 'Shigatse' in the context",
+     "result": "error",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2696931&fid=1164&c=china ; https://geographic.org/geographic_names/name.php?uni=-2675984&fid=1132&c=china",
+     "note": "The GNS (geographic.org mirror) has 'Xigaze' (Xigazê) as the BGN standard name (type N) and 'Shigatse' only as a variant (type V); no conventional English form. By the lead's Kashi (Kashgar) ruling the first mention is 'Xigaze (Shigatse)'. Fix: 'Tashilhunpo is the great monastery of Xigaze (Shigatse)'."
+    },
+    {
+     "claim": "Stance: Tibet named as a region without comment",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Potala_Palace",
+     "note": "No status wording; 'the Tibetan king' is a plain historical title."
+    }
+   ]
+  },
+  "2e42ef0c1d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Adam's Peak (Sri Pada), a steep cone, climbed by thousands of steps by night to reach the summit at sunrise, by pilgrims of four faiths",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Adam%27s_Peak ; https://grokipedia.com/page/Adam's_Peak",
+     "note": "Conical, 2,243 m; thousands of steps; lit trails for night ascents; most aim for the summit at sunrise; season December to May."
+    },
+    {
+     "claim": "A footprint-shaped hollow in the summit rock; Buddhists honour it as the Buddha's, Hindus as Shiva's, many Muslims and Christians as a figure from their own scriptures (Adam)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Adam%27s_Peak",
+     "note": "Buddhists: the Buddha; Sri Lankan Hindus: Shiva; 'some' Muslims and Christians: Adam; some Christians: St Thomas. Both sources say 'some', not 'many'; the reviser may write 'some' to match, though 'many' is not false. Each faith is told on the same plane (stance check passed)."
+    },
+    {
+     "claim": "Context: Sri Pada means 'the sacred footprint'; 2,243 m; hills of south-central Sri Lanka",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Adam%27s_Peak",
+     "note": "Wikipedia 'sacred foot', Grokipedia 'sacred footprint'; southern part of the Central Highlands, about 40 km north-east of Ratnapura."
+    },
+    {
+     "claim": "Context: Adam's Bridge is a different place, a chain of shoals far to the north-west between Sri Lanka and India",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/sri_lanka/a/ad.html",
+     "note": "Shoals between Pamban and Mannar islands, north-west of the central highlands."
+    },
+    {
+     "claim": "Wrong choices: Mount Sinai and Mount Fuji are climbed for their sunrises too; Mount Kailash is never climbed, pilgrims walk round it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Sinai ; https://en.wikipedia.org/wiki/Mount_Fuji ; https://en.wikipedia.org/wiki/Mount_Kailash",
+     "note": "Sinai: ascents 'often at dawn ... to witness the sunrise'; Fuji: 'Most Japanese climb the mountain at night' for the sunrise; Kailash: no recorded ascent, climbing prohibited, a 53 km kora. None has a summit footprint honoured by Buddhists and Hindus."
+    }
+   ]
+  },
+  "fd40bc27df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ise Grand Shrine, Shinto's holiest place, honouring the sun goddess Amaterasu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ise_Grand_Shrine",
+     "note": "'Shinto's holiest and most important site'; the Inner Shrine (Naiku) is dedicated to Amaterasu."
+    },
+    {
+     "claim": "Every twenty years the main halls are built anew, same size, on a plot beside the old ones, from Japanese cypress",
+     "result": "ok",
+     "source": "https://www.isejingu.or.jp/en/ritual/index.html ; https://en.wikipedia.org/wiki/Ise_Grand_Shrine",
+     "note": "Ise Jingu: 'Every twenty years, a new divine palace with the same dimensions ... at an alternate site which is adjacent'; Wikipedia: Naiku 'constructed of Japanese cypress'. The cycle was sometimes delayed by war, which 'every twenty years' as the custom does not deny."
+    },
+    {
+     "claim": "First rebuilding in 690; more than sixty since",
+     "result": "ok",
+     "source": "https://www.isejingu.or.jp/en/ritual/index.html",
+     "note": "First Shikinen Sengu of Naiku in 690; the 2013 one was the 62nd, so 61 after 690: 'more than sixty since' holds."
+    },
+    {
+     "claim": "Context: in Ise, Mie Prefecture; 62nd rebuilding finished 2013; the Uji Bridge renewed on the same cycle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ise_Grand_Shrine ; https://www.isejingu.or.jp/en/ritual/index.html",
+     "note": "Uji Bridge 'rebuilt every 20 years' like the shrine buildings."
+    },
+    {
+     "claim": "Wrong choices: Izumo Grand Shrine (Okuninushi) rebuilt only every sixty years or so; Meiji Shrine dates from 1920; Nikko Toshogu honours Tokugawa Ieyasu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Izumo-taisha ; https://en.wikipedia.org/wiki/Meiji_Shrine ; https://en.wikipedia.org/wiki/Nikk%C5%8D_T%C5%8Dsh%C5%8D-g%C5%AB",
+     "note": "Izumo: 'rebuilt every 60 to 70 years' (its present hall dates from 1744, so 'renewed' would be the more exact word); Meiji Shrine dedicated November 1920, no rebuilding cycle; Toshogu is dedicated to Tokugawa Ieyasu, no 20-year cycle."
+    }
+   ]
+  },
+  "a15cb29115": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Shwedagon Pagoda stands in Yangon, on Singuttara Hill; the most sacred pagoda in Burma (Myanmar)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda",
+     "note": "'the most sacred Buddhist pagoda in Myanmar', built on the 51 m Singuttara Hill."
+    },
+    {
+     "claim": "Covered stairways; brick spire covered in plates of gold; pilgrims buy gold leaf to offer; barefoot and clockwise; crown tipped with thousands of diamonds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shwedagon_Pagoda ; https://en.wikipedia.org/wiki/Shwedagon_Pagoda",
+     "note": "Grokipedia: 'four covered stairways'; brick base covered with gold plates; vendors sell gold leaf offered at shrines; 'no footwear or socks'; clockwise. Diamonds: 5,448 (Wikipedia, citation needed) or 4,531 (Grokipedia): 'thousands' holds either way."
+    },
+    {
+     "claim": "Naming rule: the city's US government name",
+     "result": "error",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-639104&fid=715&c=burma ; https://geographic.org/geographic_names/name.php?uni=-654394&fid=673&c=burma ; https://en.wikipedia.org/wiki/Embassy_of_the_United_States,_Yangon",
+     "note": "The GNS (geographic.org mirror) lists 'Rangoon' as the conventional name (type C) and 'Yangon' as the BGN standard (type N), and the State Department's mission is the 'Embassy of the United States of America in Rangoon'. By the lead's 2026-12-17 ruling a conventional English name or the State Department's English form is the US government's name, so the first mention must be 'Rangoon (Yangon)', just as the country is 'Burma (Myanmar)'. Fix: key 'Rangoon (Yangon)' (or key 'Rangoon' with the context opening 'The Shwedagon crowns Singuttara Hill in Rangoon (Yangon), the largest city of Burma (Myanmar)'). state.gov itself returned 403, so the State Department form is confirmed through the GNS record and the embassy's own name as quoted on Wikipedia."
+    },
+    {
+     "claim": "Context: Yangon is the largest city of Burma (Myanmar); Mandalay the second city and last royal capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mandalay",
+     "note": "Mandalay is 'the second-largest city in Myanmar, after Yangon' and the final royal capital before 1885."
+    },
+    {
+     "claim": "Context: nearly nine in ten people in Burma are Buddhists",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Religion_in_Myanmar",
+     "note": "2014 census 87.9% (nearly nine in ten); the 2024 census, with partial coverage, gives 91.3% (more than nine in ten). 'About nine in ten' holds under both."
+    },
+    {
+     "claim": "Context: Bangkok and Phnom Penh are the capitals of Thailand and Cambodia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mandalay",
+     "note": "Standard; neither holds the Shwedagon."
+    }
+   ]
+  },
+  "24a331ee12": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Indonesia has more Muslims than any other country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country ; https://grokipedia.com/page/Islam_in_Indonesia",
+     "note": "'The country with the single largest population of Muslims is Indonesia'; about 250 million (87%)."
+    },
+    {
+     "claim": "The Istiqlal Mosque, one of the largest mosques on Earth, designed by a Christian architect, opposite the city's Catholic cathedral, joined to it by a tunnel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta ; https://grokipedia.com/page/Istiqlal_Mosque,_Jakarta",
+     "note": "Largest in Southeast Asia, ninth in the world by capacity; architect Friedrich Silaban, a Protestant Christian; opposite Jakarta Cathedral; the Tunnel of Friendship, inaugurated 12 December 2024."
+    },
+    {
+     "claim": "Stem 'In one country's capital' and context 'Jakarta, the capital'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Nusantara_(city)",
+     "note": "True today: the move to Nusantara has not been completed. But the law of 2022 names Nusantara as the next capital, and Presidential Regulation No. 79 of 2025 sets 2028 as its target, so the line may go out of date within a few years (the lead's rule on things a project under way could undo). Fix: stem 'In one country's largest city'; context 'the Istiqlal stands in Jakarta, its largest city'."
+    },
+    {
+     "claim": "Context: 'Indonesia's 2020 census counted about 235 million Muslims, 87 percent of its people'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Islam_in_Indonesia ; https://en.wikipedia.org/wiki/Islam_in_Indonesia",
+     "note": "Grokipedia credits 235 million / 87.02% to the 2020 census (its own sections disagree: 239 million, 86.9%); Wikipedia gives 87.15% 'based on civil registry data in 2025' (251 million) and does not say any census recorded religion. Fix: 'About 87 percent of Indonesians, more than 240 million people, are Muslims'."
+    },
+    {
+     "claim": "Context: Pakistan has the second-largest Muslim population",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country",
+     "note": "Pakistan 11.1% of the world's Muslims against India's 10.9%: true on current estimates but a near tie that India's next census could flip. Fix: 'Pakistan and India each have more than 200 million Muslims'."
+    },
+    {
+     "claim": "Context: Saudi Arabia, home of Mecca, and Egypt have far fewer people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country",
+     "note": "Egypt about 85-90 million Muslims; Saudi Arabia about 31.5 million (facts.md; not shown in the part of the page read). Both well below Indonesia."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Stance: every site is told in the same plain third-person voice, what stands there and what pilgrims do; beliefs are credited to their holders ('Christians honour', 'Hindus hold', 'Buddhists honour ... Hindus as ...'); Jerusalem's platform carries both names, credited ('which Jews call the Temple Mount and Muslims the Noble Sanctuary'), and no line touches the city's status; the Kumbh Mela is 'by its organisers' count' only, with no number. The Golden Temple's four doors 'as a sign that all are welcome' is the one line that gives a tradition's meaning in the narrator's own voice; attributing it ('which Sikhs explain as') would match the rest. Tibet is plain geography. Naming: Mecca and Medina are BGN conventional names (stand alone); Haridwar is the BGN standard; no stem names Jeddah; Burma (Myanmar) is correct; the city must be Rangoon (Yangon) (GNS conventional Rangoon, the State Department's Embassy Rangoon); Shigatse is only a GNS variant (the BGN standard is Xigaze), so 'Xigaze (Shigatse)' in the Jokhang context. Prayagraj: the live GNS and state.gov could not be reached; the GNS mirror (a snapshot after mid-2019, since it carries Kyiv) still has Allahabad as the BGN standard with no Prayagraj record, so the US government form, as far as could be checked, is Allahabad and the first mention would be 'Allahabad (Prayagraj)'. Listed for the lead and Brandon to confirm on the live GNS. WebSearch's allowance was used up; every check was made with WebFetch on direct pages."
+}

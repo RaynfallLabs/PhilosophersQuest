@@ -614,3 +614,7 @@ stays the place. T4 stays about 72% US ("keep it").
   no longer calls Lake Chad a shallow lake four countries share (b907, b915,
   b916 re-carded). The T3 Congo question is re-keyed by its reviser (T1
   natural-wonders already says the Congo rainforest is second largest).
+- **More US forms (sacred-places fact-check, 2026-12-17):** Rangoon (Yangon)
+  in Burma (Myanmar) (BGN conventional; the US embassy is in Rangoon); Xigaze
+  (Shigatse); Allahabad (Prayagraj) unless a live US source shows Prayagraj
+  (the GNS copy after 2019 still lists Allahabad). Listed for Brandon.
