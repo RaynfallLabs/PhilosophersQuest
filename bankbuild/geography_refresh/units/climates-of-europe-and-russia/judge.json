@@ -1,0 +1,96 @@
+{
+ "unit": "climates-of-europe-and-russia",
+ "questions": {
+  "b4f94f2760": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1562599815": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Across the ocean' puts the land on North America's Atlantic side, which rules out British Columbia, on the Pacific, before the ice fact is used.",
+     "fix": "'In North America, one coastal land lies about as far from the equator as Britain, yet sea ice...'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Cooking's Birdseye questions mention 'the icy Labrador coast', so a cooking player has met Labrador as icy.",
+     "fix": "No change needed; noted for the overlap log."
+    }
+   ]
+  },
+  "63effe8a85": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "382605f479": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'Seville, in southern Spain' hands over 'a Mediterranean climate' by its name alone: a player who knows only that Spain lies on the Mediterranean picks it. The stem then spells out the climate's definition (hot, dry summers; rain from October to April) before asking for its label. The question tests the word, not the place.",
+     "fix": "Key the place instead. Describe the climate and keep the Guadalquivir's 'frying pan' and Triana's flamenco, but do not name Seville, and ask which city it is. Use wrong choices from the wet-summer Atlantic side of Iberia and France: 'Bilbao', 'Santiago de Compostela', 'Bordeaux'. Keep oranges out of the hook (cooking keys the Seville orange). The Mediterranean climate stays the lesson, taught in the context."
+    }
+   ]
+  },
+  "d66c0e289f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two wrong choices are warm winds, so 'cold, dry' rules them out. The sirocco is also keyed by the next question, so a player who has met it drops it here.",
+     "fix": "Replace 'the sirocco' with a cold wind, e.g. 'the tramontane', the cold north wind of France's Languedoc coast just west of the Rhône (check)."
+    }
+   ]
+  },
+  "81ae52c6e3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'it blows south across West Africa toward the Gulf of Guinea' is the planned key of T3 wet-and-dry-lands-of-the-tropics (the harmattan reaching the Gulf of Guinea), which is not built yet.",
+     "fix": "Trim to: 'The harmattan also carries Sahara dust, but it blows over West Africa, far from Italy, while the mistral and the bora are cold winds.'"
+    }
+   ]
+  },
+  "a907e0a89a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'London's January averages about 5°C' repeats the Labrador stem word for word.",
+     "fix": "Let Moscow alone stand for the west: 'Winters grow colder the farther east one goes: Moscow's January averages about -6°C.'"
+    }
+   ]
+  },
+  "cb6af45d82": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "709f0bc787": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "This re-keys T1 the-worlds-natural-regions. T1 keys 'the taiga' by Siberia with the same wrong choices (the tundra, the steppe), and the T1 card teaches that the taiga 'covers most of Siberia... and stretches across Canada and Alaska too'. So 'a great belt, more than half of it in Russia' hands the answer to anyone who has played T1. The lead's rule applies: a higher tier never re-keys a lower grade's fact.",
+     "fix": "Make the taiga the hook and key another climate place of the scope. For example: Finland, Europe's most forested country, about three-quarters forest of spruce, pine and birch, dotted with some 188,000 lakes (check both figures; northern-and-eastern-europe keys no Finnish fact), with Sweden, Norway and Estonia as wrong choices. Or: Moscow's continental winter (T5 what-decides-a-climate leaves 'Moscow's continental winters' to this unit), taking Moscow's figure out of the Yakutsk stem. The taiga's record can stay in the context and card as teaching."
+    },
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "As written, the stem is a bare record with an area figure (17 million square km). It gives no picture of the place: no trees, no cold, no named spot.",
+     "fix": "Fixed by the re-key above: give the new place its own picture."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Lead note 1: the T1 natural-regions card does hand the taiga over (quoted above), so the taiga question is marked revise to key another climate place. Lead note 2: the North Atlantic Drift appears only as the reason in the Murmansk and Labrador stems, and the Gulf Stream appears in no stem. T4 the-oceans-great-currents leaves 'the North Atlantic Drift warming Britain and Norway, and Britain as far north as Labrador' to this unit, and no stem or context names the Labrador Current (T4's key). Framing is descriptive throughout, with no alarm. The Mediterranean climate, a core fact of the scope, must stay taught after the Seville revise (keyed by its place). Siberia already takes Yakutsk and Oymyakon, so a re-keyed taiga question is better set away from Siberia. The steppe and tundra are keyed at T1 (Kazakhstan, Yamal), so teach them on the card only. No fact is keyed twice with NZ or great-deserts, and no stem or context hands over a key of another final unit: - The sirocco context's Venice flood does not give away T1 living-with-the-land's Venice (lagoon, islands, canals). - Bergen's rain is this unit's by northern-and-eastern-europe's not_here (science T4 names Bergen's meteorologists and keys fronts). - Yakutsk's frozen ground is a hook only (T5 keeps the piles)."
+}

@@ -1,0 +1,81 @@
+{
+ "unit": "new-zealand-and-the-pacific-islands",
+ "questions": {
+  "145f6541d7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says Australasia is 'never Hawaii or Easter Island'. That is too absolute: some dictionaries (the American Heritage among them, as the fact-check found) use Australasia for all of Oceania.",
+     "fix": "Write: 'and Australasia, in its usual sense, means Australia and New Zealand, often with New Guinea, not the islands of the far Pacific.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'found its more than 1,000 islands' points a reader who knows the prefix poly- ('many') to Polynesia. The triangle of Hawaii, New Zealand and Easter Island already carries the question.",
+     "fix": "Drop the count: '...found and settled its scattered islands.'"
+    }
+   ]
+  },
+  "2421d5e11b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "84950e5ae9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b330c799fa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Snowy Mountains are part of the Great Dividing Range. The two wrong choices are nested, so if one were right the other would be too, and a test-wise player drops both. That leaves the Southern Alps against the Kaikoura Ranges.",
+     "fix": "Replace 'the Snowy Mountains' with another New Zealand range, e.g. 'the Tararua Range' (North Island) or 'the Remarkables' (above Queenstown), and change the context's last sentence to match."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'more than twenty peaks above 3,000 m' is a count the sources do not agree on (lists give anywhere from 17 to 24).",
+     "fix": "Write 'with every one of New Zealand's peaks above 3,000 m' (Ruapehu, the North Island's highest, is under 2,800 m), or simply 'many peaks above 3,000 m'."
+    }
+   ]
+  },
+  "9e22104f95": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "327c523c8a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3d15408b05": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "430cb9433b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Every wrong choice is a people named for another land: 'the Samoans' and 'the Hawaiians' are named for their own islands, and 'the Aboriginal Australians' for the neighbouring country. None reads as 'New Zealand's first people', so the one name that belongs to no other country stands out. The stem's 'from tropical islands to the north-east' gives the Samoans and the Hawaiians a little pull, but not enough.",
+     "fix": "Keep 'the Aboriginal Australians', a real misconception. Replace the other two with Pacific peoples whose names do not announce a country, e.g. 'the Rapa Nui' and 'the Chamorro' (T1 where-the-united-states-lies only names the Chamorro in a stem; it keys Guam). Never 'the Moriori': the old story that they settled New Zealand first is a discredited legend."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Voyagers in double-hulled canoes' opens both this stem and the Polynesia stem.",
+     "fix": "Vary one of them, e.g. 'Seafarers from tropical islands far to the north-east reached New Zealand...'"
+    }
+   ]
+  },
+  "d54cb177a4": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Keys match the lead's plan: Polynesia, Wellington, Auckland, the Southern Alps, Milford Sound, Rotorua, Tuvalu, the Maori and Papua New Guinea. Lead note 4 holds: Easter Island's country stays unkeyed, and no stem or context names Chile. Wellington's gates FLAG ('toddler-banned') can be cleared. The capital is a G6.P7 fact, and the stem hooks it on the Beehive, the wind and the southernmost capital. No fact here is keyed by great-deserts-of-the-world or climates-of-europe-and-russia, and no stem or context hands over another unit's key: - The Polynesia context names Guam only as Micronesian (T1 keys Guam by its clocks). - The Wellington context names Auckland only as the old capital. - The PNG context does not mention New Guinea's split with Indonesia (T5 great-landforms). - Tuvalu's .tv (T5) and New Zealand's climate (T2 climates-of-australia-the-pacific-and-canada) stay out. The 'stars, swells and birds' wording is the G6.H6 scope's own. History keys the specific wayfinding methods (terns, lagoon glow, star paths, stick charts), so keep those out of stems and the card. Tuvalu is told without alarm."
+}
