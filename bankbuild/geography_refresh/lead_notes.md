@@ -713,3 +713,8 @@ stays the place. T4 stays about 72% US ("keep it").
   and Red River of the North pages may have carried reader-addressed text
   (not followed).
 - **why-americas-cities' Klondike question now keys Seattle** as the outfitting port (not the Yukon); maps-that-show-change offers the Wadi an Natrun lakes (Wadi El Natrun) for Siwa (T1's key).
+- **T4 mountains-gaps-and-passes keys:** the Cumberland Gap, the Mohawk
+  Valley, the Blue Ridge, Mount Mitchell, Mount Katahdin (the Appalachian
+  Trail's end), Hudson Bay (Triple Divide Peak's third sea; T1 keys Hudson Bay
+  as Canada's inland sea, a different fact, let stand), South Pass, the
+  Columbia River Gorge, Pikes Peak.
