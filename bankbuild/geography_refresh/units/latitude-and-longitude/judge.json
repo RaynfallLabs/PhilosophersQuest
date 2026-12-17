@@ -1,0 +1,108 @@
+{
+ "unit": "latitude-and-longitude",
+ "questions": {
+  "ecf72348b0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Farther east' points straight at the east-west line, and 'Its elevation' has no bearing on east or west, so the item is a pick between latitude and longitude, with 'Its hemisphere' half-alive. The surprising fact, Santiago lying east of New York City, is given away in the stem, and nothing asks the player to know it.",
+     "fix": "Ask for the city and the line together: 'Santiago, Chile's capital, spreads across a valley below the high Andes on the Pacific side of South America, while New York City faces the Atlantic. Which city lies farther east, and which line shows it?' Choices: 'Santiago, by its line of longitude' / 'New York City, by its line of longitude' / 'Santiago, by its line of latitude' / 'New York City, by its line of latitude'. Each half appears twice, so nothing converges on the key; no degree numbers (ruling 4)."
+    }
+   ]
+  },
+  "781727bc9f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the race is held around Christmas, not always on Christmas Day.",
+     "fix": "'Each Christmas, people who work at the South Pole hold a race ...'"
+    }
+   ]
+  },
+  "da9f1799af": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'Heated by water warmed by the island's volcanic heat' teaches that hot water comes out of Iceland's ground, which half-shows T2 northern-and-eastern-europe's final key (28758c0696: Geysir and Strokkur, 'On which island do they lie?', key Iceland). The unit also hooks Iceland in 5a2aaed5d4, so the country repeats.",
+     "fix": "Re-hook on two places that no other item of this unit uses, with no hot springs or volcanoes, e.g. two cities on different lines of latitude (no degree numbers; check that neither place is a key elsewhere). Keep the choices, which are good."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: 'Every building in Reykjavík' is not supported; nearly all are heated this way.",
+     "fix": "If any of the hook stays: 'Nearly every building ...'."
+    }
+   ]
+  },
+  "3aa10cfe5c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5a2aaed5d4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The choices converge on the key: 'North of the equator' opens three of the four and 'west of the prime meridian' closes two, and only the key holds both majority halves, so a test-wise reader picks it without knowing where Iceland lies. 'On both sides of the prime meridian' is also the odd shape out.",
+     "fix": "Balance the set: 'North of the equator, west of the prime meridian' (key) / 'North of the equator, east of the prime meridian' / 'North of the Arctic Circle, west of the prime meridian' / 'North of the Arctic Circle, east of the prime meridian'. Each half then appears twice; the context's line on the Arctic Circle already explains why the whole island is not north of it."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the context's 'The Arctic Circle crosses only Grímsey' is true today, but the circle drifts north and is expected to leave Grímsey around 2047.",
+     "fix": "'The Arctic Circle reaches only small islands off Iceland's north coast, so the mainland lies south of it.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Volcanoes' in the stem is a second Iceland-is-volcanic clue beside northern-and-eastern-europe's Geysir key; glaciers and black-sand beaches are hook enough.",
+     "fix": "'Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe.'"
+    }
+   ]
+  },
+  "ecae83942f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "factcheck.json error: 'Belgium and the Netherlands lie east of the line' is not true of the whole Netherlands. Bonaire, Sint Eustatius and Saba, part of the Netherlands itself, lie in the Caribbean, west of the prime meridian. In a lesson on which side of the line a country lies, the slip teaches a wrong rule.",
+     "fix": "'... Belgium and the European part of the Netherlands lie east of the line, and Portugal west of it.'"
+    }
+   ]
+  },
+  "02c27a1511": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8a0b8473cd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The choices converge on the key: 'middle' appears in the key and in both mixed choices, and 'Both in the low latitudes' is dead for a medieval French fortress and a New Zealand lake town famous for bungee jumping. A test-wise reader picks the key without placing either city.",
+     "fix": "Balance the bands: 'Both in the middle latitudes' (key) / 'Both in the high latitudes' / 'Carcassonne in the middle, Queenstown in the high' / 'Carcassonne in the high, Queenstown in the middle'. Each city then reads middle twice and high twice."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The lesson, a middle band on each side of the equator, sits close to T1 hot-places-and-cold-places' north and south temperate zones (8ceed710da, Cape Town; its context says the north temperate zone holds most of Europe). A higher tier may build on it.",
+     "fix": "Keep the context on the bands of latitude, and do not call them temperate zones."
+    }
+   ]
+  },
+  "bf9c4bfcd6": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ruling 4 holds: the only degree words are the scope's '0 at the equator' and '90 at each pole' in bf9c4bfcd6's stem; no other latitude or longitude number appears in any stem, choice or context. Coverage is good: parallels never meet, meridians meet at the poles, one line is not an address, Iceland's quarter of the globe, the prime meridian across the Channel, flying along a meridian, the bands, and higher latitude south of the equator. 'Absolute location' is rightly not keyed here: T2 where-a-place-is (draft in progress) keys it (326ba348eb, coordinates sent by Switzerland's Rega air rescue). That item and 3aa10cfe5c (a call to Australia's flying doctors) tell the same rescue-call story with different keys; the lead may want one re-hooked so two T2 units do not repeat it. Iceland appears twice (da9f1799af, 5a2aaed5d4); the fix moves da9f1799af elsewhere. Two choice sets converge on the key (5a2aaed5d4, 8a0b8473cd): build each as a balanced 2x2, as 02c27a1511 already does. bf9c4bfcd6's Ushuaia hook echoes T1 hot-places' Antarctic Circle stem (ba7eff2e7b) without handing over its key, and Quebec City, T2 canada's key by its ramparts, is named here only with its ice palace, which hands nothing over. No fact is keyed by two of the three units judged together. The factcheck's items (Reykjavík, the race, the Netherlands) are folded in."
+}

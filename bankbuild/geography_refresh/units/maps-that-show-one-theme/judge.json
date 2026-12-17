@@ -1,0 +1,147 @@
+{
+ "unit": "maps-that-show-one-theme",
+ "questions": {
+  "05448654e2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'the Sahara gets about 76 mm in an average year' uncertain: Grokipedia gives about 76 mm, while Wikipedia says most of the Sahara gets less than 20 mm.",
+     "fix": "'... most of the Sahara gets less than 100 mm of rain in a year, and the Amazon rainforest 2,000 to 3,000 mm.'"
+    }
+   ]
+  },
+  "29a220c3dd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A physical map' and 'a political map' are both T1 reading-a-map keys (a second keyed wrong choice is a judgement guideline, not a rule), and 'a political map' is dead: no reader expects borders to show grazing. Only 'a climate map' tempts.",
+     "fix": "Replace 'a political map' with another thematic map, e.g. 'a population map' (check it is keyed nowhere else)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the margin over King Ranch is 7.1 times; 'more than seven times' is thin.",
+     "fix": "'... about seven times the size of the biggest ranch in the United States.'"
+    }
+   ]
+  },
+  "da5203d427": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A relief map' and 'a political map' are both T1 reading-a-map keys, and 'a political map' is dead: borders show nothing of winter cold.",
+     "fix": "Replace 'a political map' with another thematic map, e.g. 'a population map' (check)."
+    }
+   ]
+  },
+  "1268d22cc0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Lead's point (2), judged: a real half-show. The stem calls the shading 'how crowded each state is' and makes the biggest, emptiest state the palest; the context adds that the map spreads each state's people over all its land, at about one person a square mile. That is the lesson 0ce239382b keys ('a map of population density'): a player who meets this item first knows that a big, thinly peopled land shows pale on a map of how crowded places are, and picks density for Russia at once.",
+     "fix": "Move this item's averaging lesson off population, so that only 0ce239382b teaches density: e.g. a map of the 48 joined states shaded state by state by yearly rainfall, on which one state comes out in one middling shade though it holds both a rainforest and a desert (check a real case, and check it against the climate units' keys), with a map of smaller areas as the contrast. Or keep this item on population and re-key 0ce239382b to the scope's unkeyed language map."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key echoes the stem's 'coloured ... by how crowded each state is' and is the only choice about shading by state; 'It counts only the people of each capital' and 'It leaves out the cities of the far north' have nothing in the stem to make them believable.",
+     "fix": "Give wrong choices that each name a real habit of maps a reader could suspect, none of them partly true here (check each)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'about 1.3 people a square mile' uncertain (1.3 over land area, 1.1 over total area).",
+     "fix": "'... and Alaska, with little more than one person a square mile, comes out palest.'"
+    }
+   ]
+  },
+  "0ce239382b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "No wrong choice survives a moment's thought. The stem kills 'total population' by design (twice as many people, yet pale), and forest and winter snow are things Russia plainly has more of (T1 the-worlds-natural-regions keys Siberia as taiga), so both would make Russia the darker. The key falls to elimination without knowing what a density map is, and with 1268d22cc0 as it stands, a player has already been shown the answer.",
+     "fix": "Keep one live wrong choice and add a clue it must fail: e.g. keep 'a map of yearly rainfall' (the UK is wetter than most of Russia, so with only the two countries it would be a second right answer) and add that rain-soaked Guyana is as pale as Russia (check: about 4 people a square km; Guyana is T2 regions-of-the-world's key by Kaieteur Falls, so hook it only by its rainforest). Never 'farmland' without such a clue."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 285 people a square km in the UK touches T2 where-the-worlds-people-live, whose scope keys 'Europe is one of the most crowded parts of the world' and 'most Russians live west of the Ural Mountains' (units.json gives that unit tier 2, not 3; it has no questions yet).",
+     "fix": "Keep the figures, but do not call the UK or Europe crowded in the bank's voice and do not say where in Russia its people live."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the context moves from 'the United Kingdom' to 'Britain' for the forest share.",
+     "fix": "'... but only about an eighth of the United Kingdom.'"
+    }
+   ]
+  },
+  "33de672f87": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out from the stem: 'That night you draw a sketch map of the city' after a day of sightseeing makes 'Paris as you remember it' the only possible choice. A map drawn from memory at night is plainly not a surveyor's, a satellite's or an atlas's, so the three wrong choices are dead and the item tests no map knowledge.",
+     "fix": "Ask why a sketch map looks as it does, without saying it was drawn from memory: 'A visitor's sketch map of Paris shows the Eiffel Tower and the glass pyramid of the Louvre side by side, though they stand about 3 km apart (check), and leaves whole districts blank. Why?' Key: 'It shows what its maker remembers, not what was measured'. Wrong choices from the unit's own ideas: 'It was drawn at a small scale', 'It shows the city as seen from the top of the tower', 'It squeezes the centre into an inset' (check that none is partly true). Never offer 'a mental map', which some curricula use for the same drawing."
+    }
+   ]
+  },
+  "f3b78ca7a7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A political map' and 'a thematic map' are dead for a street-by-street walking map, so the item is a coin-flip between large-scale and small-scale. That confusion is the scope's point (the words run against most people's guess), but two dead choices leave nothing else to weigh.",
+     "fix": "Use a balanced pair set: 'What do mapmakers call the walking map of Rome, and a map of all of Italy?' Choices: 'The walking map large-scale, the map of Italy small-scale' (key) / 'The walking map small-scale, the map of Italy large-scale' / 'Both large-scale' / 'Both small-scale'. Each half appears twice. Large-scale stays keyed here only (lead_notes: T3 maps-that-show-change never keys it again)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'About 3,000 euros are tossed into the Trevi Fountain each day' uncertain (sources differ by year: 1.4 million to nearly 2 million euros a year).",
+     "fix": "'More than a million euros a year are tossed into the fountain, and the coins go to a charity.'"
+    }
+   ]
+  },
+  "3c3e91d4e1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'A grid square' and 'a scale bar' are not boxes that hold a map of a place, so the item is a pick between 'an inset' and 'a legend'. All three wrong choices are keys of T1 units (the legend of the-compass-rose-and-directions; the scale bar and the square of the grid of reading-a-map; crosskeys.py missed them because the wording differs).",
+     "fix": "Keep 'a legend', the live confusion the context already corrects; replace the other two with boxed parts of a map that are not insets and are keyed nowhere, e.g. 'a title box' and 'a cartouche' (if a cartouche is used, the context says what it is: the framed panel that holds an old map's title)."
+    }
+   ]
+  },
+  "1433b270f7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's ranking ('only Russia, Canada, the United States and China cover more land') tells the player that the whole United States is larger than Brazil, so 'about twice as large' is dead, and asking about the 48 joined states right after that ranking cues the twist, 'a little larger'.",
+     "fix": "Drop the ranking and hook Brazil by a picture that gives no size or rank (check that it hands over no key). Do not use 'the largest country in South America' or 'almost half the continent' (T1 famous-countries-of-the-world's Brazil stem, 61c3190993)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'about 431,000 more' uncertain: the margin is 431,000 or 435,000 square km total against total, and about 800,000 land against land.",
+     "fix": "'Brazil covers about 8.5 million square km, more than 400,000 more than the 48 joined states, ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Lead's point (2), judged: the Anchorage stem does half-show the Russia key, since both items teach that a big, thinly peopled land shows pale on a map of how crowded places are. The fix moves one of them off population (1268d22cc0) and gives 0ce239382b a wrong choice that needs thought. 0ce239382b's UK figure touches where-the-worlds-people-live ('Europe is one of the most crowded parts of the world'); units.json gives that unit tier 2, not 3, and its scope keys the pattern a density map shows, this unit only the kind of map, so this unit's contexts keep to the map and its numbers. The scope's language map is unkeyed (a candidate if 0ce239382b or 1268d22cc0 is re-keyed; check languages-and-faiths-of-the-americas-and-europe's keys first). The T1 kinds of map recur as wrong choices: 29a220c3dd and da5203d427 carry two each (crosskeys.py flags them), 3c3e91d4e1 three (missed by crosskeys.py). The lead treats a second keyed wrong choice as a guideline, so only 3c3e91d4e1, where two of the three are also dead, is medium. Ruling 4 holds: only temperatures carry degrees. The factcheck (written while I judged) finds no wrong key; its four uncertain context figures (the Sahara's rain, Alaska's density, the Trevi coins, Brazil's margin) are folded in as lows with its wording. No fact is keyed by two of the three units judged together."
+}

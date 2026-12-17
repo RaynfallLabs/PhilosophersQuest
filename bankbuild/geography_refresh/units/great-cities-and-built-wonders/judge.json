@@ -1,0 +1,147 @@
+{
+ "unit": "great-cities-and-built-wonders",
+ "questions": {
+  "85df4ed1aa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'its name is Portuguese for hunchback' hands over T2 languages-and-faiths-of-the-americas-and-europe's final key (485dd6c659 asks which language nearly all Brazilians speak: Portuguese). A player who has read this card knows that a peak above Rio carries a Portuguese name.",
+     "fix": "'... and its name means hunchback.' Name no language in the stem, choices or context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the replanting began in 1861 and ran on to 1887 (more than 100,000 trees), so 'in the 1860s' is narrower than the sources.",
+     "fix": "'... through a forest replanted by hand from the 1860s on slopes cleared for coffee and firewood.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'Sugarloaf ... rises at the mouth of Guanabara Bay' restates T1 natural-wonders' Rio stem (e5f2396707), which keys Rio by Sugarloaf at the bay's mouth. A higher tier may use a lower tier's key, and the stem already names Rio, so it may stand.",
+     "fix": "Optional: 'Sugarloaf, only 396 m, is reached by cable car, while ...'."
+    }
+   ]
+  },
+  "b471b3b763": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Iron cages packed with heavy stones' is the weakest choice: no reader pictures iron cages under a city of marble palaces centuries old.",
+     "fix": "Try 'a bed of concrete poured into the lagoon', a modern-sounding guess that a 6th grader could believe."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the piles go only some metres down (3 to 5 m into the clay), so 'far below' overstates a little.",
+     "fix": "'... only soft lagoon bottom over a hard layer of clay deeper down.'"
+    }
+   ]
+  },
+  "2577e591a4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks two claims uncertain: 'More than 5 million visitors a year' may be a pre-2020 figure, and the sources differ on the floor the builders had reached in 1178 (the second floor in one, the third storey in another).",
+     "fix": "'Millions of visitors a year come to see ...' and '... when its builders had raised only its lowest few storeys.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Strong winds off the sea pushed it' is weak: Pisa's tower stands inland, and no wind tilts a stone tower.",
+     "fix": "Try 'one side was built of heavier stone' (check that it is not partly true of the tower)."
+    }
+   ]
+  },
+  "34f9ababe3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'the range's name is Spanish for snow-covered mountains' hands over T1 the-southwest's final key (5b0d588f64: the driest state, 'a name taken from a Spanish word meaning snow-covered', key Nevada). A player who meets this card first learns that 'Nevada' means snow-covered.",
+     "fix": "Delete the clause, and do not describe the range as snowy or snow-capped beside its name: 'The Alhambra stands on the Sabika hill, an outcrop of the Sierra Nevada, whose peak Mulhacén reaches 3,479 m.'"
+    }
+   ]
+  },
+  "64ad389a13": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'And they are still at work on it' will go stale (factcheck.json: the remaining work is planned to end about 2034), and the scope warns never to lean on the basilica being unfinished.",
+     "fix": "Drop the clause: 'Builders began the Sagrada Família, Antoni Gaudí's great basilica, in 1882. In 2026 its central tower reached 172.5 m, making it the tallest church in the world. In which city does it stand?'"
+    }
+   ]
+  },
+  "e9565a451d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: 'central Greece' is loose, since Central Greece is also the name of another region, and Meteora lies in Thessaly.",
+     "fix": "'Monks in mainland Greece built monasteries on the tops of giant pillars of rock that rise from the plain of Thessaly.'"
+    }
+   ]
+  },
+  "734468e1dc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "All four choices are local Sydney names that a 6th grader in the United States cannot tell apart, and nothing in the stem ties the key to its name: a tidal island, a fort and a tram depot could belong to any of the four points. The memorable fact, that the point is named for Bennelong, a Wangal man, sits only in the context, so the item is a guess for anyone who has not read the card, and the card gives no story to fix the name.",
+     "fix": "Carry the name's story into the stem without the name: 'The white shell roofs of the Sydney Opera House rise on a point of land in Sydney Harbour that bears the name of a Wangal man. British colonists seized him in 1789 to speak for them with his people, and in the early 1790s the governor had a brick hut built for him on the point. Which point is it?' Keep the four choices."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: the date of Bennelong's hut is given as 1790 in some sources and later in others.",
+     "fix": "'In the early 1790s Governor Arthur Phillip had a brick hut built for him there.'"
+    }
+   ]
+  },
+  "2abcb3e1d3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'How did that ridge top come to be so flat?' in a unit of built wonders, after a stem that has already set a plaza and pyramids on the ridge, points to the human answer. 'An old volcano's crater' is a hollow, not a flat ridge top, so only 'flat by nature' and 'wind and rain wore it smooth' stand against the key.",
+     "fix": "Ask 'What made that ridge top flat?' and offer natural causes a reader could believe of a mountain top: replace the crater with 'an old lava flow cooled into a flat sheet' and 'it was flat by nature' with 'it is a natural tableland, like a mesa'; check that none is partly true of Monte Albán's ridge."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json marks 'for nearly a thousand years' uncertain (Grokipedia: over a millennium).",
+     "fix": "'The Zapotec people ruled from Monte Albán for many centuries.'"
+    }
+   ]
+  },
+  "a43b0bfb8b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'the old fortress on the north bank of the Thames' hands over T2 the-british-isles-and-western-europe's final key (f0a74b3cf7: the tidal river in central London, key the Thames).",
+     "fix": "'... kept in the Jewel House of the Tower of London, the old royal fortress at the edge of the City of London.' Name no river."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: Buckingham Palace is the monarch's official London home; the King has lived mostly at Clarence House during its long renovation.",
+     "fix": "'... and Buckingham Palace is the monarch's official London home.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, nine keys, matching lead_notes' list (Corcovado, Venice's wooden piles, Pisa's soft ground, the Sierra Nevada behind the Alhambra, Barcelona, Meteora, Bennelong Point, Monte Albán's levelled ridge, the Tower of London). Lead's point (3): every key is a wonder's setting, its place or the land under it; Gaudí, the Zapotec and the dates 1178, 1882 and 1669 appear only as hooks, so no key is who built a wonder, when or why. Not keyed from the scope: Teotihuacan, Chichén Itzá (its cenote is the Mexico unit's key), Tikal, Tulum, the Acropolis, Florence's dome, Mont-Saint-Michel and the Houses of Parliament: acceptable at nine. Cross-unit: three contexts hand over keys of final units (Portuguese, Nevada's 'snow-covered', the Thames), fixed above; the Corcovado context's Sugarloaf and the Venice stem's lagoon use T1 keys as hooks, which the lead allows. No fact is keyed by two of the three units judged together, and crosskeys.py finds no key shared with any other unit. No latitude or longitude number appears (ruling 4); Pisa's 4 and 5.5 degrees are angles of tilt, which the ruling does not touch. The factcheck's uncertain items (Pisa, Monte Albán) and its suggested rewordings are folded in as lows. No other bank keys any of the nine; trivia uses 'Corcovado Hill' only as a wrong choice in an unrelated item."
+}
