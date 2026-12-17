@@ -214,3 +214,24 @@ to teach kids about these otherwise meaningless names and cultures": jazz in
 New Orleans, Persian carpets in Iran, kente cloth in Ghana, tango in Buenos
 Aires, a famous ruin or festival, in a stem's hook and in the card. The key
 stays the place. T4 stays about 72% US ("keep it").
+
+## Who keys what in T1 (the full build, 2026-12-16)
+
+- **continents-and-oceans** keys Australia as the one country that covers a
+  whole continent (and the smallest continent), Antarctica's lack of native
+  people, Europe's 40-plus countries, the Pacific, Indian and Arctic oceans by
+  their traits. famous-countries-of-the-world may use "a country that is a
+  whole continent" only as a hook for another key (Canberra, the outback).
+- **our-neighbours-canada-and-mexico** keys Panama by its canal (the narrow
+  land the canal crosses). continents-and-oceans' South America question must
+  not name Panama or its canal in its stem: it describes the narrow neck of
+  land without the name (its reviser fixes this). Teotihuacan's country is
+  history's (its stems say "central Mexico"); geography keys only which
+  pyramid is the giant one.
+- **Facts a shop or a census can undo** (the-northeast, 2026-12-16): Montpelier
+  as "the only state capital with no McDonald's" can end with one shop; prefer
+  a hook that will stay true (the smallest state capital by people, its gold
+  dome). The same goes for "more than one American in nine" (say "about").
+- **the-southeast** keys the Outer Banks (North Carolina's barrier islands, Cape
+  Hatteras). the-northeast's Cape Cod context must not name Cape Hatteras or
+  the Outer Banks (its reviser fixes this).

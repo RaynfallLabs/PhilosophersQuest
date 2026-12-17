@@ -1,0 +1,429 @@
+{
+ "unit": "where-the-united-states-lies",
+ "questions": {
+  "791e30ea4f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Canada lies between Alaska and the other 48 states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaska",
+     "note": "Grokipedia: Alaska is 'separated from the contiguous states by Canada'."
+    },
+    {
+     "claim": "Stem: Alaska, a land of thousands of glaciers",
+     "result": "ok",
+     "source": "https://www.usgs.gov/faqs/how-many-glaciers-currently-exist-alaska",
+     "note": "USGS FAQ (via search; the page refused the fetch): about 27,000 glaciers in the 2011 survey; Grokipedia's Alaska page says 100,000-plus. 'Thousands' is true under either figure, and no number is keyed."
+    },
+    {
+     "claim": "Stem: Alaska is not joined to the other 48 states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaska",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a family driving from Seattle follows the long Alaska Highway across another land (Canada) before reaching Alaska",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaska_Highway",
+     "note": "The highway runs 1,387 miles from Dawson Creek, British Columbia, through British Columbia and Yukon to Delta Junction, Alaska, 'primarily through Canada'."
+    },
+    {
+     "claim": "Wrong choice Russia: across the Bering Strait to Alaska's west, not between Alaska and the 48",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bering_Strait",
+     "note": "Chukotka (Russia) lies west of the strait, Alaska's Seward Peninsula east."
+    },
+    {
+     "claim": "Wrong choices Mexico and Greenland lie nowhere between Alaska and the 48 states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Contiguous_United_States",
+     "note": "Mexico borders the 48 on the south; Greenland lies far to the north-east between the Arctic and North Atlantic."
+    },
+    {
+     "claim": "Context: the Alaska Highway begins in the Canadian province of British Columbia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaska_Highway",
+     "note": "Mile 0 is Dawson Creek, British Columbia."
+    },
+    {
+     "claim": "Context: Russia lies across the Bering Strait to Alaska's west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bering_Strait",
+     "note": ""
+    },
+    {
+     "claim": "Context: many maps draw Alaska in a small box beside the other states, far from where it lies",
+     "result": "ok",
+     "source": "https://www.esri.com/arcgis-blog/products/product/mapping/location-of-alaska-on-usa-maps",
+     "note": "Via search summary (Esri): the traditional US map rescales Alaska and Hawaii and tucks them, usually, into the bottom-left corner."
+    }
+   ]
+  },
+  "fde8451f25": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: on a north-up map Hawaii lies south-west of California",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hawaii",
+     "note": "Grokipedia: 'about 2,300 miles southwest of the continental United States'. Worked from coordinates: the main islands (about 19 to 22 N, 155 to 160 W) lie wholly south of California's southern border (about 32.5 N) and far west of its coast (about 124 W); great-circle bearings from California to the islands run 241 to 265 degrees (west-south-west to south-west). Of the four choices only Southwest is right."
+    },
+    {
+     "claim": "Wrong choices Southeast, Northwest, Northeast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hawaii",
+     "note": "Hawaii is both south and west of every part of California, so none of the three is defensible."
+    },
+    {
+     "claim": "Stem: Hawaii is the only state made up entirely of islands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hawaii",
+     "note": "'the only state composed entirely of islands located in the central Pacific Ocean'."
+    },
+    {
+     "claim": "Stem: more than 2,000 miles from the mainland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hawaii",
+     "note": "Grokipedia about 2,300 miles; Wikipedia about 2,000. Worked from coordinates: the nearest main-island point (Hilo side of the Big Island) is about 2,300 miles from California's nearest coast (Point Reyes / Cape Mendocino); Honolulu to San Francisco about 2,400. 'More than 2,000' holds."
+    },
+    {
+     "claim": "Stem: Hawaiians rode its waves on wooden boards centuries ago, long before surfing spread round the world",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Surfing",
+     "note": "He'e nalu on boards of koa and wiliwili; evidence back to the 12th century (the page also says about the 4th century CE); Duke Kahanamoku's 1914-15 tours carried it to Australia and helped bring it to California. The stem does not claim Hawaii invented surfing, which is Polynesian: good."
+    },
+    {
+     "claim": "Context: Hawaii lies south-west of California in the middle of the Pacific; many US maps put it in a small box near the bottom of the page",
+     "result": "ok",
+     "source": "https://www.esri.com/arcgis-blog/products/product/mapping/location-of-alaska-on-usa-maps",
+     "note": "Grokipedia: 'central Pacific Ocean'. Inset practice via Esri search summary."
+    }
+   ]
+  },
+  "5f47d96b8f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Atlantic lies on the east side of the 48 joined states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Contiguous_United_States",
+     "note": "The Atlantic forms the eastern coastline, the Pacific the western."
+    },
+    {
+     "claim": "Stem: the Atlantic washes about 2,000 miles of the country's coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/East_Coast_of_the_United_States",
+     "note": "Grokipedia: the East Coast extends about 2,000 miles from Maine to Florida and has about 2,069 miles of general coastline (the NOAA general-coastline measure: Maine to Georgia plus Florida's Atlantic 580, with Connecticut at 0). The tidal shoreline is far longer (tens of thousands of miles), but 'about 2,000 miles of coast' is the standard general-coastline figure."
+    },
+    {
+     "claim": "Stem: from the rocky shore of Maine to the sandy beaches of Florida",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/East_Coast_of_the_United_States",
+     "note": "'rocky headlands in the north transitioning to sandy beaches and extensive barrier island systems southward'."
+    },
+    {
+     "claim": "Wrong choice West: the Pacific lies to the west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Contiguous_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice North: Canada lies to the north of the 48",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Contiguous_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice South",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gulf_of_Mexico",
+     "note": "Mexico and the Gulf of America (Gulf of Mexico) lie to the south. Strictly the Gulf is 'an oceanic basin and marginal sea of the Atlantic Ocean', but every map names it as the Gulf, and the stem's hook (Maine to Florida) fixes the open Atlantic coast, so South is not a fair second answer. No change needed."
+    },
+    {
+     "claim": "Context: the Atlantic along the east coast, the Pacific along the west; Canada to the north and Mexico to the south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Contiguous_United_States",
+     "note": ""
+    }
+   ]
+  },
+  "b594107e67": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Maryland and Virginia border Washington, D.C.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "note": "'It is bordered on three sides by Maryland and by Northern Virginia to its southwest'; its neighbours are Montgomery and Prince George's counties (Maryland), Arlington County and Alexandria (Virginia). Grokipedia: 'bordering Arlington County, Virginia, to the southwest'."
+    },
+    {
+     "claim": "Stem: the capital stands beside the Potomac River",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "note": "'The city stands on the northeast bank of the Potomac River, across from the state of Virginia.'"
+    },
+    {
+     "claim": "Stem: it belongs to no state at all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "note": "'not part of any state or territory'; Grokipedia: 'a federal district established as the seat of the national government'."
+    },
+    {
+     "claim": "Stem: the White House, the domed Capitol and the Washington Monument are there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "note": "All three stand in the District (the Capitol dome and the Washington Monument named on the page)."
+    },
+    {
+     "claim": "Wrong choices: Maryland and Delaware; Virginia and North Carolina; Delaware and Pennsylvania",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "note": "Only Maryland and Virginia touch the District; Delaware, North Carolina and Pennsylvania do not. Each wrong pair has at least one non-neighbour, so none is defensible."
+    },
+    {
+     "claim": "Context: Maryland wraps around three sides; Virginia lies across the Potomac to its south-west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "note": ""
+    },
+    {
+     "claim": "Context: a federal district, not even in the state of Washington in the far north-west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Washington_(state)",
+     "note": "Washington State lies in the Pacific Northwest, with Canada to its north and the Pacific to its west."
+    }
+   ]
+  },
+  "1614861738": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Puerto Rico is an island in the Caribbean Sea and a US territory",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Puerto_Rico",
+     "note": "'an unincorporated territory of the United States' 'in the northeastern Caribbean Sea'."
+    },
+    {
+     "claim": "Stem: its people are US citizens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puerto_Rico",
+     "note": "'U.S. citizens since 1917' (Jones-Shafroth Act)."
+    },
+    {
+     "claim": "Stem: El Yunque, the only tropical rain forest in the national forests of the United States, grows on its mountains",
+     "result": "ok",
+     "source": "https://www.fs.usda.gov/elyunque",
+     "note": "USDA Forest Service: 'the only tropical rainforest within the national forest system'; Grokipedia's El Yunque page: on the slopes of the Sierra de Luquillo in north-eastern Puerto Rico."
+    },
+    {
+     "claim": "Stem: El Morro, an old Spanish fort, guards its capital's harbor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Castillo_San_Felipe_del_Morro",
+     "note": "Castillo San Felipe del Morro, 'known as El Morro', begun by Spain in 1539, at the entrance to San Juan Bay. Note for the reviser: Havana's Morro Castle is also an old Spanish fort called El Morro guarding a capital's harbour (https://en.wikipedia.org/wiki/Morro_Castle_(Havana)), so this hook alone also fits Cuba; the stem's US-territory, US-citizen and El Yunque clues decide it, so no change is needed."
+    },
+    {
+     "claim": "Wrong choices Cuba, Jamaica, Hispaniola: none is a US territory",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greater_Antilles",
+     "note": "Cuba, Jamaica, Haiti and the Dominican Republic (the two countries of Hispaniola) are sovereign; Puerto Rico alone is a US territory."
+    },
+    {
+     "claim": "Context: Puerto Ricans have been US citizens since 1917",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puerto_Rico",
+     "note": ""
+    },
+    {
+     "claim": "Context: they still debate its future, whether statehood, independence or staying as it is",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Puerto_Rico",
+     "note": "Grokipedia names these three primary options (statehood, independence, the current commonwealth status); Wikipedia calls the status 'an ongoing debate'. A fourth, free association, has also been on ballots (2012); the three named are the main sides, so the child-level list stands. Neutral, no side taken, no date: fits the OPEN framing."
+    },
+    {
+     "claim": "Context: Cuba, Jamaica and Hispaniola, its big neighbours, are home to independent countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puerto_Rico",
+     "note": "'Puerto Rico is the smallest of the Greater Antilles', so the three are all bigger; each holds a sovereign country (Hispaniola two)."
+    }
+   ]
+  },
+  "26c6f8bb4e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Guam's motto is 'Where America's Day Begins'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guam",
+     "note": "De facto motto, from its closeness to the International Date Line. The stem's 'calls itself' fits a de facto slogan; the quoted words are documented."
+    },
+    {
+     "claim": "Stem: its clocks reach each new day before those of any of the fifty states",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
+     "note": "Guam keeps Chamorro Standard Time, UTC+10; the fifty states run from Eastern (UTC-5) to Hawaii-Aleutian (UTC-10), and no state keeps a zone east of UTC-5. (Wake Island at UTC+12 is earlier still, but the stem compares only with the states.)"
+    },
+    {
+     "claim": "Stem: the Chamorro people once built their houses on stone pillars called latte, found nowhere but their own island chain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Latte_stone",
+     "note": "Pillar (haligi) and capstone (tasa) that held up elevated thatched houses, 'unique to the ancient Chamorro people of the Mariana Islands' (Latte Period, about AD 900-1700); Wikipedia's Guam page: 'found only in the Mariana Islands', the Chamorro its indigenous people."
+    },
+    {
+     "claim": "Wrong choice Midway: a US territory but east of the Date Line at UTC-11, with no Chamorro or any indigenous people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Midway_Atoll",
+     "note": "Unorganized, unincorporated territory about 140 nautical miles east of the Date Line, Samoa Time (UTC-11), 'no indigenous inhabitants'."
+    },
+    {
+     "claim": "Wrong choice American Samoa: just east of the Date Line, UTC-11",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_Samoa",
+     "note": "Its day comes after the states', and its people are Samoan, not Chamorro."
+    },
+    {
+     "claim": "Wrong choice Puerto Rico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
+     "note": "In the Caribbean; no Chamorro and no motto. Note: at UTC-4 all year, Puerto Rico's clocks do pass midnight an hour before the Eastern states in winter (equal in summer), so the 'because' clause alone is partly true of it; the motto and the latte stones decide the question, so it is not a fair second answer."
+    },
+    {
+     "claim": "Context: Guam lies far out in the western Pacific, west of the Date Line, its new day many hours before Hawaii's or Maine's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guam",
+     "note": "Western Pacific, Micronesia; UTC+10 is 20 hours ahead of Hawaii and 15 (14 in summer) ahead of Maine."
+    },
+    {
+     "claim": "Context: American Samoa and Midway, just east of the line, are among the last US places to reach a new day; Puerto Rico is in the Caribbean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
+     "note": "Both keep UTC-11; only the uninhabited Baker and Howland Islands (UTC-12) are later, so 'among the last' holds."
+    }
+   ]
+  },
+  "98db8153b7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Rhode Island is the smallest of the fifty states",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+     "note": "Smallest by total area (1,545 sq mi) and by land area; 'smallest U.S. state by area' (Wikipedia, Rhode Island)."
+    },
+    {
+     "claim": "Stem: nicknamed the Ocean State because Narragansett Bay and many smaller bays and inlets cut deep into its land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhode_Island",
+     "note": "The nickname refers to its roughly 400 miles of coastline and the large bays and inlets that make up about 14 percent of its area; Narragansett Bay is the chief of them."
+    },
+    {
+     "claim": "Stem: grand mansions that rich families built as summer homes in the late 1800s still stand in 'its town of Newport'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Newport,_Rhode_Island",
+     "note": "The mansions are right: Gilded Age summer 'cottages' of the Vanderbilts, Astors and others along Bellevue Avenue, such as The Breakers (1895). But Newport is legally a city ('Newport is a seaport city'; Rhode Island's municipalities are cities and towns, and Newport is one of its cities). Fix: 'still stand in its city of Newport' (or 'in Newport, by the sea')."
+    },
+    {
+     "claim": "Wrong choices Delaware, Connecticut, New Jersey are all larger",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+     "note": "Delaware 2,489 sq mi, Connecticut 5,543, New Jersey 8,723; none is nicknamed the Ocean State and none holds Newport."
+    },
+    {
+     "claim": "Context: most of Rhode Island lies on the mainland, not on an island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhode_Island",
+     "note": "Despite its name, most of the state is on the mainland."
+    },
+    {
+     "claim": "Context: Delaware is the second smallest and Connecticut the third",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+     "note": "Same order by total and by land area."
+    }
+   ]
+  },
+  "be5c228b52": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: California has more people than any other state",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/California",
+     "note": "'a population of 39,431,263 as of 2024, making it the most populous U.S. state'; July 2025 estimate 39,355,309 (Wikipedia list). The record has a wide margin over Texas (31.7 million) and will hold for many years."
+    },
+    {
+     "claim": "Stem: Disneyland, opened by Walt Disney in 1955, stands in Anaheim",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Disneyland",
+     "note": "At the Disneyland Resort in Anaheim, California; opened 17 July 1955; Walt Disney conceived it, drove its building and hosted the opening."
+    },
+    {
+     "claim": "Stem: about 39 million people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "39.36 million (2025 estimate); California has stayed near 39 million for a decade."
+    },
+    {
+     "claim": "Stem: more than one American in nine",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "True today: 39,355,309 of 341,784,857 (2025) is 11.5 percent, and one in nine is 11.1 percent. But the share is falling about 0.08 to 0.09 points a year (11.95 percent in the 2020 census, 11.6 in 2024, 11.5 in 2025), so at this pace it drops below one in nine around 2030. Fix so the stem survives: 'about one American in nine' (or drop the fraction and keep 'about 39 million')."
+    },
+    {
+     "claim": "Wrong choices Florida, Texas, New York have fewer people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "Texas 31.7 million, Florida 23.5 million, New York 20.0 million (2025); none holds Disneyland (Florida's is Walt Disney World, a different resort)."
+    },
+    {
+     "claim": "Context: Walt Disney World is a different resort, in Florida",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Walt_Disney_World",
+     "note": "In Bay Lake, Florida, about 21 miles south-west of Orlando; opened 1 October 1971."
+    },
+    {
+     "claim": "Context: Texas second, Florida third, New York fourth in people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "2025 estimates; the order is stable for years (Florida passed New York in 2014)."
+    }
+   ]
+  },
+  "895a7c4b04": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Texas is the second-largest state (only Alaska is larger)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+     "note": "268,596 sq mi (695,662 km2) total, second by total and by land area after Alaska."
+    },
+    {
+     "claim": "Stem: bluebonnets, blue wildflowers, are Texas's state flower and carpet roadsides and hills each spring",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bluebonnet_(plant)",
+     "note": "State flower since 7 March 1901 (widened to Lupinus texensis and the other bluebonnets in 1971); blooms in spring, about March to May; prairies, hillsides and 'along roadsides', where TxDOT sows them; predominantly deep blue."
+    },
+    {
+     "claim": "Stem: Texas is bigger than the whole country of France",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/France",
+     "note": "France with its overseas regions: 643,801 km2 (Grokipedia, CIA figure) or 632,702 km2 (Wikipedia, excluding Adelie Land); metropolitan France about 544,000 to 549,000. Even adding the overseas collectivities and New Caledonia (about 31,000 km2) France stays under Texas's 695,662 km2 total (676,587 km2 of land). Only France's suspended Antarctic claim, which no one counts in a country's area, would change it."
+    },
+    {
+     "claim": "Wrong choices California, Montana, New Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+     "note": "Third, fourth and fifth (163,695; 147,040; 121,590 sq mi); each is smaller than France and has at least two larger states; none has the bluebonnet as its state flower."
+    },
+    {
+     "claim": "Context: Alaska is more than twice the size of Texas; California third, Montana fourth, New Mexico fifth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+     "note": "Texas has 40 percent of Alaska's area (Alaska about 2.5 times Texas)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions checked on the web (Grokipedia first; Wikipedia, the USDA Forest Service and coordinates worked by hand for the rest). One error: Q7 calls Newport, Rhode Island a 'town'; it is a city (one-word fix). One uncertain: Q8's 'more than one American in nine' is true today (11.5 percent) but California's share falls about 0.08 points a year and would pass below one in nine around 2030: say 'about one American in nine'. Notes for the reviser, no change needed: Q3's 'South' choice: the Gulf of America (Gulf of Mexico) is strictly a marginal sea of the Atlantic, but the stem's Maine-to-Florida hook fixes the open Atlantic coast. Q5's El Morro hook also fits Havana's Morro Castle; the US-territory and El Yunque clues decide it. Q6: Puerto Rico at UTC-4 passes midnight an hour before the Eastern states in winter, but the motto and the latte stones rule it out. Lanes: the regions pilot states 'Canada lies between Alaska and the lower 48' only in its Alaska context (it keys Alaska as the largest); this unit's Q1 keys that fact, and Q9's context names Alaska as the largest, which the pilot keys; both are context-level overlaps, not double keys. Puerto Rico's status is named plainly as a US territory and the debate is given without a side or a date (OPEN framing met). No latitude or longitude number is keyed."
+}

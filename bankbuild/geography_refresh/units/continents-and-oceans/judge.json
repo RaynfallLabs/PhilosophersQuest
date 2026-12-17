@@ -1,0 +1,90 @@
+{
+ "unit": "continents-and-oceans",
+ "questions": {
+  "1ab50759b7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "993d1dd203": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'and the Nile River winds through it': 'it' can be read as the Sahara or as the continent. Both are true, but a 10-year-old may stop on it.",
+     "fix": "'The Sahara, a desert about as big as the whole United States, spreads across the north of one continent, and the same continent holds the Nile River. Which continent is it?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T1 great-rivers-of-the-world will key the Nile by its course north through the desert of Egypt. Naming the Nile as Africa's hook is the scope's, but 'winds through it' (through the Sahara) already gives part of that course.",
+     "fix": "Name the Nile without its course, as in the clarity fix above."
+    }
+   ]
+  },
+  "e09909973f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Only one continent is smaller than this one' rules out Africa and Asia, the two largest continents. This unit's own Asia question keys Asia as the largest, and the Africa question's context calls Africa the second-largest. Africa (54 countries) and Asia (48) are there as the many-countries lures, as the context admits, but the size clause rules both out. That leaves Europe against South America.",
+     "fix": "Swap Africa and Asia for North America and Australia, and take North America out of the stem: 'Only one continent is smaller than this one, yet more than 40 countries crowd onto it. Which continent is it?' Choices: Europe, North America, South America, Australia. North America (23 countries) and South America (12; F7: the Americas 35 less North America's 23) stay live on both clauses for a student who does not know the counts. Australia is the real 'small continent' mix-up. Move the comparison to the context: 'Europe holds 44 countries by the United Nations' count; North America, more than twice its size, holds 23, and South America 12.' Do not name Australia in the stem, because the Australia question keys it as the smallest."
+    }
+   ]
+  },
+  "3c201d1026": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The stem names Panama and its canal ('in Panama, it is so thin that a canal carries ships right across it from one ocean to the other'). That is exactly how our-neighbours-canada-and-mexico keys Panama: the country the canal crosses. The lead's notes rule that this stem must describe the narrow neck of land without the name. It also leans on T2 where-a-place-is's key: Panama as the narrowest land between the Atlantic and the Pacific. (The reverse handover is in our-neighbours' Panama stem, judged there.)",
+     "fix": "'Canada, the United States and Mexico share one continent. Past Mexico the land narrows to a thin neck between the Caribbean Sea and the Pacific Ocean (F10). Where that neck of land ends, another continent begins. Which continent is it?' No Panama, no canal, no width figure, and no 'isthmus' (T1 kinds-of-land-and-water keys the word). After the answer, the context may still say that many maps draw the line at Panama's border with Colombia."
+    }
+   ]
+  },
+  "651df5f556": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Australia is the only choice that is also the name of a country, and the stem asks which continent one country covers. A student who knows only that Australia is a country (every 5th grader does) gets the answer without knowing the fact the question teaches. Europe and South America are also dead for anyone who can name two countries on either.",
+     "fix": "Ask for the country, so the choices no longer pair the two names for the student: 'The smallest of the seven continents is the only one that a single country covers from coast to coast. Which country is it?' Choices: Australia, New Zealand, Indonesia, Madagascar. New Zealand is the classic mix-up. Source each wrong choice as a country that covers no continent. The key is still Australia, so the unit's rule (each answer a continent or an ocean) holds, and a student must now know Australia's name among the seven continents. Do not add 'so the two share one name', which hands the answer back."
+    }
+   ]
+  },
+  "81794b8d0b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'has no countries' leaves no live wrong choice. A 5th grader knows countries in Africa (Egypt), in South America (Brazil) and in Australia, which is itself a country (this unit's Australia question keys it). So the question is a one-choice pick, close to what a much younger child knows ('nobody lives in Antarctica'). The fact is the unit's own (no native people). The trouble is that the wrong choices cannot be continents: every other continent has countries and people.",
+     "fix": "Keep the key and the fact, and make the wrong choices other frozen lands a child imagines empty: 'One great frozen land has no native people of its own. Its only people are scientists and the workers who help them, from dozens of nations, who come for a summer or stay through the winter. Which land is it?' Choices: Antarctica, Greenland, Siberia, Alaska. The Inuit of Greenland, the native peoples of Siberia and the Alaska Natives are the honest surprise; source each on Grokipedia. Move 'no countries' to the context. Do not use Iceland or Svalbard, which had no native people and would be partly true, and do not name the South Pole (T1 the-globe-and-its-great-lines)."
+    }
+   ]
+  },
+  "29de052c68": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ca80a8fec5": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6be7e02e77": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The ice hook also fits the Southern Ocean, the strongest wrong choice: it too freezes widely each winter around Antarctica, as the context's 'icy ring of water' says. Only 'the smallest and shallowest' rules it out, so the hook does no work against it.",
+     "fix": "Optional: add a trait only the Arctic has, from F18: 'The smallest and shallowest of the five oceans is almost ringed by the northern shores of North America, Europe and Asia, and each winter floating sea ice covers almost all of it. Which ocean is it?' Name the continents, not the countries (T3 the-cold-ends-of-the-earth keys which countries ring the Arctic), and leave out the North Pole (T1 the-globe-and-its-great-lines)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Cross-unit (the brief's pair): the South America stem names Panama and its canal, which is our-neighbours-canada-and-mexico's key. In the other direction, our-neighbours' Panama stem ('joins Mexico to South America', 'without sailing around South America') hands this unit's South America key back. Both are medium; fix the two together. No fact is keyed twice across the three units. Inside the unit, the keys knock out each other's wrong choices. Asia as the largest (Q1) and Africa as the second-largest (Q2's context) let the Europe question's size clause rule out its two lures. Australia as one country (Q5) and Europe's 40-plus countries leave the Antarctica question no live wrong choice. Choose wrong choices that survive the unit's own keys. Gate FLAGs on Asia, Antarctica and the Pacific are cleared as familiar answers: each is the grade's fact with a hook. The Antarctica question fails on its wrong choices, not on its answer. Coverage: six continents and three oceans are keyed. North America, the Atlantic and the Southern Ocean are not keyed here. The Atlantic's side is keyed by where-the-united-states-lies, and the Southern Ocean is taught in contexts and stands as a wrong choice three times, which fits the scope. For later units: T1 great-rivers-of-the-world keys the Nile by its course. T1 kinds-of-land-and-water keys 'isthmus' with Panama between North and South America, so its stem must not name South America as the land beyond Panama, or it hands this unit's key over in reverse."
+}

@@ -1,0 +1,85 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "6b4b4f8dd6": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.40 > 1.30"
+   ],
+   "info": [
+    "voice: long(47>45)"
+   ],
+   "flag": []
+  },
+  "b03564d155": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [
+    "voice: long(60>45)"
+   ],
+   "flag": []
+  },
+  "e9f6921f81": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.75 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "fa00fd95dd": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "498568a8ec": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "a98c97f82a": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=90 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "10ff2d3274": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 16.9% > 15%"
+   ],
+   "info": [
+    "voice: too_long(63>60)"
+   ],
+   "flag": []
+  },
+  "143c5c943d": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "4ad86d17a8": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.88 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"mississippi\""
+   ]
+  }
+ },
+ "n_fail": 0
+}

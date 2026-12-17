@@ -1,0 +1,81 @@
+{
+ "kind": "final",
+ "unit": [],
+ "questions": {
+  "5526cbb06f": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=28 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "bea92595bc": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "5f47d96b8f": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "b594107e67": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "9b8670f1b7": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.75 > 1.30"
+   ],
+   "info": [
+    "voice: long(51>45)"
+   ],
+   "flag": []
+  },
+  "26c6f8bb4e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.50 > 1.30"
+   ],
+   "info": [
+    "voice: long(49>45)"
+   ],
+   "flag": []
+  },
+  "b65131e034": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30",
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Narragansett Bay\" without geographic anchor"
+   ],
+   "info": [
+    "voice: long(49>45)"
+   ],
+   "flag": []
+  },
+  "a6fba02fca": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "895a7c4b04": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

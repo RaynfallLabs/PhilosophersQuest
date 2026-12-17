@@ -1,0 +1,111 @@
+{
+ "unit": "where-the-united-states-lies",
+ "questions": {
+  "791e30ea4f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'the other 48 states', used twice: fifty less Alaska is 49, so a 10-year-old may stop on the count. The unit's own East question says 'the 48 joined states'.",
+     "fix": "'Alaska, a land of thousands of glaciers, is not joined to the 48 states below it. ... Which land lies between Alaska and the 48 joined states?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A family driving there from Seattle' leaves Russia and Greenland, both across the sea, weak for a child who knows they lie overseas. Mexico, the inset-map mix-up, is the real lure and stays live, so the question works.",
+     "fix": "No change needed. Optional: replace Greenland with a land a child might wrongly put on the drive north, sourced."
+    }
+   ]
+  },
+  "fde8451f25": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'lies far out in the Pacific Ocean' rules out two wrong choices: a 5th grader who knows the Pacific lies west of California drops Southeast and Northeast, which leaves Southwest against Northwest. Southeast is the mistake the inset map teaches, and it is the one this question exists to catch, so the clause kills its best lure. Also, 'On a map with north at the top' could be read as the classroom US map, whose Hawaii box sits below Arizona, south-east of California.",
+     "fix": "Drop the ocean from the stem and say which map: 'Hawaii, the only state made up entirely of islands, lies more than 2,000 miles from the mainland. Hawaiians rode its waves on wooden boards centuries ago, long before surfing spread round the world. On a globe, in which direction does Hawaii lie from California?' The context already places it in the Pacific and explains the box."
+    }
+   ]
+  },
+  "5f47d96b8f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The coast 'from the rocky shore of Maine to the sandy beaches of Florida' runs north to south, so North and South are weak. A child who knows either state is on the East Coast reads the answer off the hook. The fact (the Atlantic on the east) is first met in 2nd grade (TEKS 2.4) and reviewed in 5th, so it sits at the easy edge of T1. It is acceptable as the scope's assigned map question. Maine's rocky coast is also the regions pilot's Northeast hook: a shared hook, not a key.",
+     "fix": "Optional: hook the Atlantic without tracing the coast from end to end, with a sourced landmark that is not a corner state's, so West stays the live mistake. Otherwise accept as is."
+    }
+   ]
+  },
+  "b594107e67": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Maryland and Virginia each appear in two choices, so a test-wise child who picks the pair built from the most-repeated names lands on the key (Maryland and Delaware ties on that count).",
+     "fix": "Optional: balance the names: 'Maryland and Virginia', 'Maryland and Delaware', 'Virginia and Delaware', 'Delaware and Pennsylvania'. Delaware then repeats most and the key no longer stands out."
+    }
+   ]
+  },
+  "1614861738": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'the only tropical rain forest in the national forests of the United States' reads awkwardly; the Forest Service's own phrase (F15) is the national forest system.",
+     "fix": "'El Yunque, the only tropical rain forest in the US National Forest System, grows on its mountains ...'"
+    }
+   ]
+  },
+  "26c6f8bb4e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'its clocks reach each new day before those of any of the fifty states' is also true in winter of Puerto Rico, a wrong choice. Puerto Rico keeps Atlantic time all year, an hour ahead of Eastern Standard Time. The slogan and the latte stones still make Guam the only right answer, but as written this clause does not separate Guam from Puerto Rico.",
+     "fix": "'... because its clocks run about 15 hours ahead of New York's in winter, so each new day reaches it long before any of the fifty states' (F19: UTC+10 against Eastern UTC-5)."
+    }
+   ]
+  },
+  "98db8153b7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'the Ocean State' and its bays lean a child who does not know the record toward the one choice with 'Island' in its name. This is the same kind of name-lean the regions pilot's judge rated low for Lake Michigan and Michigan.",
+     "fix": "Optional: lead with a hook that does not say 'ocean' and keep the nickname for the context: 'The smallest of the fifty states would fit inside Alaska more than 400 times (F24: 665,384 against 1,545 square miles). Grand mansions ... in its town of Newport. Which state is it?'"
+    }
+   ]
+  },
+  "be5c228b52": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'about 39 million' will date. The record itself (most people) is safe for years.",
+     "fix": "Optional: keep 'more than one American in nine' and drop the raw figure, or say 'nearly 40 million'."
+    }
+   ]
+  },
+  "895a7c4b04": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'only one of the fifty states is larger' tells a player that Texas is not the largest. That removes Texas, the best wrong choice, from regions-of-the-united-states' final Alaska question ('The largest of the fifty states ...'). The regions pilot's judge cut the same clause from that unit's Austin stem. Here it is this unit's assigned key (Texas, the second-largest), so the effect cannot vanish entirely.",
+     "fix": "Optional: let 'bigger than the whole country of France' carry the stem (of the four choices only Texas is; F24, F28) and teach 'second only to Alaska' in the context: 'Each spring, blue wildflowers called bluebonnets, the state flower, carpet the roadsides and hills of one state. It is bigger than the whole country of France. Which state is it?' The lead decides whether the record must stay in the stem."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Does not pass: 0 high, 1 medium (the Hawaii stem names the Pacific, which rules out Southeast and Northeast), plus low notes for polish. Across the batch: Canada is keyed here (the land between Alaska and the 48) and in our-neighbours-canada-and-mexico (most lakes, second-largest). Those are two different facts, and neither stem gives the other's, so the gate's answer_collision warning is cleared. This question's context names 'the Canadian province of British Columbia'; that is teaching, not a key. Puerto Rico is keyed here and stands as a wrong choice in our-neighbours' Cuba question. Cuba, Jamaica and Hispaniola appear here only as wrong choices. No conflict either way. With the regions-of-the-united-states pilot (final): its Alaska question keys the largest state with Texas as its lure, and this unit's Texas stem tells a player Texas is not the largest (low; optional fix on the Texas question). Both units hook the Atlantic coast with Maine's rocky shore: a shared hook, not a key. Strands are as planned (places 7, maps 2). Every point of the scope is covered: the 48 joined states and the two apart, the capital in no state, both territories, the three records and the Atlantic's side. The Pacific's side is given in a context. Puerto Rico's open status is told neutrally in the context (framing OPEN): good."
+}

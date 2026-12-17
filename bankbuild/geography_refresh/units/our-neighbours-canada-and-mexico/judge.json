@@ -1,0 +1,96 @@
+{
+ "unit": "our-neighbours-canada-and-mexico",
+ "questions": {
+  "e77d759505": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Canada is the second-largest country by total area, counting its lakes; by land area alone it ranks lower on some tables. The stem gives the school fact (total area), so it is true. The two hooks could be joined so the point teaches itself.",
+     "fix": "Optional: 'Counting all its lakes, it is the second-largest country in the world ...'"
+    }
+   ]
+  },
+  "3c75857b71": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5fa5bd10e3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5acd88dbb2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'past the city of Montreal' rules out the Hudson and the Mississippi for a child who knows Montreal is in Canada, and Niagara Falls rules out the Niagara for ocean ships. A guesser is left with the one unfamiliar name.",
+     "fix": "Optional: swap the Mississippi for a Canadian river a child might place past Montreal, such as the Mackenzie (sourced; as a wrong choice only, since T2 canada keys where it flows). Never the Ottawa River, which meets the St. Lawrence at Montreal (F11)."
+    }
+   ]
+  },
+  "a9c11c307b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "acc29d2530": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'one of the biggest cities in the world' does the work the height should do. Guatemala City, Panama City and Belize City are small beside it, so a child who knows only that Mexico City is huge, or who knows no other name on the list, picks it. The real wonder, the height above Denver and the ring of volcanoes, is never needed.",
+     "fix": "Either drop the size clause: 'A nation's capital stands about 2,240 metres (7,350 feet) above sea level, higher even than Denver, the Mile High City, in a valley ringed by mountains and volcanoes. Which city is it?' Or keep a size clause ('one of the biggest cities in the Americas') and make two wrong choices big capitals that stand low: Mexico City, Guatemala City, Lima, Buenos Aires. Then size keeps two lures live, and only the height and the volcanoes decide. Source Lima's and Buenos Aires's heights. Avoid Bogota and Quito, which also stand higher than Denver."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Belize City is not Belize's capital (Belmopan has been since 1970, F20), so 'A nation's capital' quietly rules it out, and the context does not say why it is wrong.",
+     "fix": "If Belize City stays, the context adds: 'Belize City is Belize's biggest city, but its capital is Belmopan.'"
+    }
+   ]
+  },
+  "d720bdddae": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The real mix-up, Teotihuacan's own Pyramid of the Moon, is missing. El Castillo is the pyramid T1 wonders-people-built keys at Chichen Itza, so a player who has met that question rules it out. The stem's word 'pyramid' is shared only by the key and the Pyramid of the Magician.",
+     "fix": "Swap El Castillo for the Pyramid of the Moon (F17: about 43 m, at the north end of the great avenue) and end 'What is it called?'. Choices: the Pyramid of the Sun, the Pyramid of the Moon, the Temple of the Feathered Serpent, the Pyramid of the Magician."
+    }
+   ]
+  },
+  "e15f584b0f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'the narrow land of seven countries that joins Mexico to South America' and 'without sailing around South America' state continents-and-oceans' key: that South America begins beyond Central America (its question asks which continent begins past the narrow land). Each of the two stems hands over the other's key. The lead's notes fix the continents side, and this side must change too.",
+     "fix": "'Seven small countries share Central America, the narrow land south-east of Mexico. Across one of them runs a canal about 80 km (50 miles) long, so ships can pass between the Atlantic and the Pacific without the long voyage round the stormy southern tip of the Americas. Which country is it?' The context may name South America after the answer."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context's 'where Central America is at its narrowest' teaches T2 where-a-place-is's key: Panama as the narrowest land between the Atlantic and the Pacific.",
+     "fix": "Context: 'The Panama Canal crosses Panama. A canal across Nicaragua has been planned more than once but never built.'"
+    }
+   ]
+  },
+  "aea88e9599": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Aruba, about 30 km long, is a weak lure for the largest island. The real runner-up, Hispaniola, is missing, though the context names it.",
+     "fix": "Swap Aruba for Hispaniola: Cuba, Hispaniola, Jamaica, Puerto Rico, the four Greater Antilles (F24). The stem's 'island' keeps Hispaniola, one island shared by two countries, the same kind of choice as the others."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Cross-unit (the brief's pair): this unit's Panama stem names South America as the land Central America joins and as the voyage the canal spares. That is continents-and-oceans' South America key. In the other direction, the continents South America stem names Panama and its canal, this unit's key. Both are medium; change them together. Canada is keyed here and in where-the-united-states-lies on different facts: fine. The contexts here teach three keys that belong to sibling or higher-tier units. Contexts may teach, but the lead should know so the later units ask something new. 'Only Russia is larger': T1 famous-countries-of-the-world keys Russia as the largest country. 'Hispaniola, shared by Haiti and the Dominican Republic': T2 mexico-central-america-and-the-caribbean keys Hispaniola as one island shared by two countries. 'Where Central America is at its narrowest': T2 where-a-place-is keys Panama as the narrowest land between the oceans; see the Panama question. The stems themselves stay off the other banks' keys: no polar bears or geese at Hudson Bay, no 90 miles from Florida for Cuba, no country, avenue or city size for Teotihuacan, and no sap-boiling for the maple hook. Gate FLAGs: Ottawa is cleared (a capital with its hook, under the capitals ruling). Mexico City fails on its size clause, not on being familiar. Strands are as planned (places 5, land 2, people 2). Shared hook: Denver, the Mile High City, also hooks the regions pilot's Rockies stem. That is a hook, not a key."
+}

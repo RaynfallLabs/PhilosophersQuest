@@ -1,0 +1,447 @@
+{
+ "unit": "the-northeast",
+ "questions": {
+  "4c5d2fb258": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island and Connecticut are the six states of New England",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_England",
+     "note": ""
+    },
+    {
+     "claim": "Leaf peepers: visitors who travel to see autumn leaves, mainly associated with New England; leaves turn red, orange and yellow/gold",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leaf_peeping",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'the Mid-Atlantic' is wrong: it is New York, New Jersey and Pennsylvania (Census Middle Atlantic division), not these six states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mid-Atlantic_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'the Midwest' and 'the Southeast' are wrong for these six states",
+     "result": "ok",
+     "source": "https://www.census.gov/programs-surveys/popest/about/glossary/geo-terms.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: New England is in the country's north-eastern corner, famous for rocky coasts and autumn leaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_England",
+     "note": "Grokipedia says 'rugged coastlines' and 'vibrant autumn foliage, a major draw for tourism'; rocky is a fair child-level word."
+    },
+    {
+     "claim": "Context: New York, New Jersey and Pennsylvania make up the Mid-Atlantic, and with New England they make up the Northeast",
+     "result": "ok",
+     "source": "https://www.census.gov/programs-surveys/popest/about/glossary/geo-terms.html",
+     "note": "True of the Census Northeast (New England + Middle Atlantic divisions) and the five-region map. Wider Mid-Atlantic definitions add Delaware, Maryland and D.C. (Grokipedia), so the sentence is true under the definition the unit uses; no change needed."
+    }
+   ]
+  },
+  "c5e558aa10": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Acadia National Park is in Maine",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Acadia_National_Park",
+     "note": ""
+    },
+    {
+     "claim": "Granite mountains rise straight out of the Atlantic in Acadia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Acadia_National_Park",
+     "note": "Grokipedia: granite mountains 'rise directly from the Atlantic Ocean'."
+    },
+    {
+     "claim": "Cadillac Mountain is the first place in the country to see sunrise from October into early March",
+     "result": "ok",
+     "source": "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm",
+     "note": "NPS: 'From October 7 to March 6, Cadillac Mountain is the first place in the country you can see the sun rise.' 'The fifty states' is right: Guam (a territory) sees the day earlier, and Alaska's and Hawaii's sunrise on the same date comes later. Wikipedia says 'continental U.S.'."
+    },
+    {
+     "claim": "Cadillac Mountain is the highest point on the Atlantic coast of the United States",
+     "result": "ok",
+     "source": "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm",
+     "note": "NPS: 'the highest point on the eastern seaboard of the U.S.'; Wikipedia's narrower form is the highest within 25 miles of North America's Atlantic shore."
+    },
+    {
+     "claim": "Context: Cadillac Mountain is 1,530 feet high",
+     "result": "ok",
+     "source": "https://www.nps.gov/acad/planyourvisit/cadillac-mountain.htm",
+     "note": "NPS: 'The summit is 1530 ft (466m).'"
+    },
+    {
+     "claim": "Context: for the rest of the year other spots in Maine catch the first sunrise",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cadillac_Mountain",
+     "note": "West Quoddy Head (Lubec) around the equinoxes, Mars Hill in spring and summer; both in Maine."
+    },
+    {
+     "claim": "Context: Acadia lies on Mount Desert Island on the coast of Maine, the state at the far north-eastern corner",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maine",
+     "note": "Acadia is mainly on Mount Desert Island (with outlying parts on the Schoodic Peninsula and Isle au Haut); 'lies on' is a fair child-level simplification. Grokipedia: Maine is 'at the northeastern extremity of the country'."
+    },
+    {
+     "claim": "Wrong choices New Hampshire, Massachusetts, New York hold no Acadia National Park",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Acadia_National_Park",
+     "note": ""
+    }
+   ]
+  },
+  "67f39c888e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Montpelier is Vermont's capital and the smallest state capital by population",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montpelier,_Vermont",
+     "note": "Grokipedia: 'the smallest state capital by population'; 8,074 in the 2020 census (next smallest, Pierre, South Dakota, has about 14,000)."
+    },
+    {
+     "claim": "A city of only about 8,000 people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montpelier,_Vermont",
+     "note": "8,074 in 2020; recent estimates about 7,500 to 8,000. 'About 8,000' survives small changes."
+    },
+    {
+     "claim": "The only state capital with no McDonald's",
+     "result": "uncertain",
+     "source": "https://www.foxnews.com/food-drink/state-capital-mcdonalds",
+     "note": "True today: Fox News (2019), Tasting Table (March 2026) and Daily Passport (October 2026) all say Montpelier is the only state capital with no McDonald's inside its city limits (the nearest are in Barre and Berlin). But one shop can end it, and lead_notes.md ('Facts a shop or a census can undo', the-northeast) rules to prefer a hook that stays true. Fix: drop the McDonald's clause, e.g. 'Vermont's capital is the smallest state capital in the country, a city of only about 8,000 people. On the gold dome of its State House stands a statue of Ceres, the Roman goddess of farming. Which city is it?' and drop 'with no McDonald's' from the hook field."
+    },
+    {
+     "claim": "A statue of Ceres, the Roman goddess of farming, stands on the State House's gold dome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vermont_State_House",
+     "note": "Dome first gilded with gold leaf in 1906; Ceres, 'the Roman goddess of agriculture'; the present statue, by Chris Miller and Jerry Williams, was set up in November 2018 (https://vtdigger.org/2018/11/30/the-goddess-of-agriculture-again-graces-the-golden-dome/)."
+    },
+    {
+     "claim": "Wrong choice Burlington: Vermont's biggest city, not its capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vermont",
+     "note": "Burlington, about 44,700 people, the largest city."
+    },
+    {
+     "claim": "Wrong choices Concord and Augusta: capitals of New Hampshire and Maine, not of Vermont",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Hampshire",
+     "note": "Concord is New Hampshire's capital (Grokipedia New Hampshire); Augusta is Maine's (https://grokipedia.com/page/Maine). Both are larger than Montpelier, so neither is defensible as the smallest capital."
+    },
+    {
+     "claim": "Context: Montpelier sits on the Winooski River among Vermont's Green Mountains; 8,074 people in 2020",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montpelier,_Vermont",
+     "note": ""
+    }
+   ]
+  },
+  "ac4e16c836": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Boston is the capital and biggest city of Massachusetts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boston",
+     "note": "Grokipedia: 'the capital and most populous city of the Commonwealth of Massachusetts'."
+    },
+    {
+     "claim": "The Freedom Trail is a red-brick line in the sidewalks, 2.5 miles, past 16 sites",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Freedom_Trail",
+     "note": "Grokipedia: a '2.5-mile-long path', 16 sites, 'a continuous red line of bricks embedded in the sidewalk' (red paint in places). The Freedom Trail Foundation (https://www.thefreedomtrail.org/about) also says a 2.5-mile red line to 16 sites."
+    },
+    {
+     "claim": "The trail starts at the oldest public park in the country (Boston Common, 1634)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Freedom_Trail",
+     "note": "'originates at Boston Common', 'the oldest public park in the United States, established in 1634'."
+    },
+    {
+     "claim": "'Sites from the days when the nation began' as the hook, no battle or date keyed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boston",
+     "note": "Boston 'a cradle of the American Revolution'; nothing keyed by an event, so history's lane is kept."
+    },
+    {
+     "claim": "Wrong choice Worcester: Massachusetts's second-biggest city, not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Worcester,_Massachusetts",
+     "note": "206,518 in 2020, 'second-most populous municipality in the state after Boston'."
+    },
+    {
+     "claim": "Wrong choice Springfield: third-biggest city, where basketball was invented",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Springfield,_Massachusetts",
+     "note": "'third-largest city in Massachusetts', 155,929 in 2020; basketball invented there by James Naismith in 1891."
+    },
+    {
+     "claim": "Wrong choice Salem: neither capital nor biggest city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salem,_Massachusetts",
+     "note": ""
+    },
+    {
+     "claim": "Context: Boston Common a public park since 1634; Worcester second, Springfield third",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Freedom_Trail",
+     "note": "City ranks are 2020-census ranks; Cambridge (about 118,000) is well behind Springfield, so the ranks are stable."
+    }
+   ]
+  },
+  "7ad2936e2a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the New York State Capitol stands in Albany, the state capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albany,_New_York",
+     "note": ""
+    },
+    {
+     "claim": "The Capitol took 32 years to build",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_York_State_Capitol",
+     "note": "Built 1867 to 1899, 'about 32 years'. The state's own page (https://empirestateplaza.ny.gov/capitol-building): ground broken 1867, declared complete by Governor Theodore Roosevelt in 1899. The 32 years is the building's, not the staircase's (the staircase's carving took about 14 years from 1884), and the stem says the building's."
+    },
+    {
+     "claim": "The Great Western Staircase, carved with faces of famous people, is nicknamed the Million Dollar Staircase for its cost",
+     "result": "ok",
+     "source": "https://empirestateplaza.ny.gov/virtual-visit-million-dollar-staircase",
+     "note": "The state's page: 'The cost of the staircase was $1.5 million dollars'; 77 carved faces, now 78 with Ruth Bader Ginsburg added in 2023."
+    },
+    {
+     "claim": "Wrong choice New York City: far bigger, not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_York_City",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Buffalo: the state's second-biggest city, not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Buffalo,_New_York",
+     "note": "278,349 in 2020, 'the second-most populous city in New York State after New York City'."
+    },
+    {
+     "claim": "Wrong choice Rochester: not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rochester,_New_York",
+     "note": ""
+    },
+    {
+     "claim": "Context: Albany is on the west bank of the Hudson, about 150 miles north of New York City",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albany,_New_York",
+     "note": "'on the west bank of the Hudson River', 'roughly 150 miles (240 km) north of New York City'."
+    }
+   ]
+  },
+  "29737a2aec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Liberty Bell is on show in Philadelphia",
+     "result": "ok",
+     "source": "https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm",
+     "note": "Liberty Bell Center, 526 Market Street, Independence National Historical Park, Philadelphia."
+    },
+    {
+     "claim": "The bell weighs 2,080 pounds, more than a ton",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liberty_Bell",
+     "note": "Grokipedia: '2,080 pounds, excluding the 44½-pound clapper'; NPS fact sheet: 2,080 lbs. More than a US (short) ton of 2,000 pounds, the ton a US 5th grader learns; it is a little under a metric tonne (2,205 pounds), which the stem does not claim."
+    },
+    {
+     "claim": "On show in its own hall with the red-brick Independence Hall in view just behind it",
+     "result": "ok",
+     "source": "https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm",
+     "note": "NPS caption: 'The Liberty Bell appears in the foreground with Independence Hall visible behind it.' Independence Hall's red-brick front: https://grokipedia.com/page/Independence_Hall."
+    },
+    {
+     "claim": "One of the country's best-known symbols of freedom",
+     "result": "ok",
+     "source": "https://www.nps.gov/inde/index.htm",
+     "note": "NPS: 'symbols of freedom and democracy, including Independence Hall and the Liberty Bell'."
+    },
+    {
+     "claim": "Wrong choices Boston, Washington, D.C., New York City do not hold the Liberty Bell",
+     "result": "ok",
+     "source": "https://www.nps.gov/inde/learn/historyculture/stories-libertybell.htm",
+     "note": "Replicas exist elsewhere, but the stem's 'its own hall with Independence Hall behind it' fixes the original in Philadelphia."
+    },
+    {
+     "claim": "Context: Independence National Historical Park in Philadelphia, Pennsylvania's biggest city, beside the Delaware River; Washington, D.C., is the nation's capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philadelphia",
+     "note": "'the most populous city in Pennsylvania', at the confluence of the Delaware and Schuylkill rivers; the park is in downtown Philadelphia (https://grokipedia.com/page/Independence_National_Historical_Park)."
+    }
+   ]
+  },
+  "882383b6b3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Cape Cod is a narrow, sandy peninsula of Massachusetts jutting into the Atlantic, shaped like a crooked arm",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/geologic-history-cape-cod-massachusetts",
+     "note": "USGS: 'a sandy peninsula ... juts into the Atlantic Ocean like a crooked arm'. Grokipedia: 'a narrow, sandy peninsula in southeastern Massachusetts', hook-shaped (https://grokipedia.com/page/Cape_Cod)."
+    },
+    {
+     "claim": "It juts more than 60 miles into the Atlantic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Cod",
+     "note": "Wikipedia: 'extends 65 miles (105 km) into the Atlantic Ocean'; Grokipedia about 70 miles from the canal to Race Point; NASA 'about 60 miles' (https://science.nasa.gov/earth/earth-observatory/hooked-on-cape-cod-151427). 'More than 60' holds on two of three; the 60-plus miles is the whole arm, the northward forearm included, which the stem's wording allows."
+    },
+    {
+     "claim": "Then curls north",
+     "result": "ok",
+     "source": "https://www.chatham-ma.gov/406/Geography",
+     "note": "The upper arm runs east to the elbow at Chatham, and the forearm runs north toward Provincetown, where the fist curls round (Chatham's town page and Wikipedia's Chatham page put the elbow there)."
+    },
+    {
+     "claim": "Near its tip rise sand dunes more than 100 feet high",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Cape_Cod",
+     "note": "Grokipedia: parabolic dunes 'reaching heights of over 100 feet, as seen in the Provincetown area' (secondary sources); other sources give the Province Lands dunes as 30 to 100 feet, and an NPS history puts the highest at about 80 feet; Wikipedia gives Provincetown's highest elevation as 100 feet. The NPS sand-dunes page gives no height. Fix: 'Near its tip rise great sand dunes, some about 100 feet high' or simply 'tall sand dunes'."
+    },
+    {
+     "claim": "Wrong choice Cape Ann: a small rocky cape about 30 miles north-east of Boston, not a 60-mile sandy arm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cape_Ann",
+     "note": "'a rocky peninsula in northeastern Massachusetts', about 33 square miles. Context's 'north of Boston' is fair (it is on the North Shore, north-east of the city)."
+    },
+    {
+     "claim": "Wrong choice Cape May: the southern tip of New Jersey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cape_May,_New_Jersey",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Cape Hatteras: on North Carolina's Outer Banks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cape_Hatteras",
+     "note": ""
+    },
+    {
+     "claim": "Context: Cape Cod has about 14 historic lighthouses",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Cape_Cod",
+     "note": "Counts disagree: tourism pages say 14; Grokipedia says about 14 'on the peninsula and nearby islands'; Wikipedia's list has 19 on the Cape; the Lighthouse Directory (https://www.ibiblio.org/lighthouse/macape.htm) lists 22. Fix: 'more than a dozen lighthouses', true on every count."
+    },
+    {
+     "claim": "Context: the Cape Cod National Seashore protects about 40 miles of beaches",
+     "result": "ok",
+     "source": "https://www.nps.gov/caco/index.htm",
+     "note": "NPS: 'Forty miles of pristine sandy beach, marshes, ponds, and uplands'."
+    },
+    {
+     "claim": "Context: Cape Cod is in south-eastern Massachusetts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Cod",
+     "note": "'from the southeastern corner of Massachusetts'."
+    }
+   ]
+  },
+  "c1249607e7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Hudson, whose source is often named as Lake Tear of the Clouds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hudson_River",
+     "note": "Wikipedia: Lake Tear of the Clouds 'is more conventionally cited in popular culture as the source of the Hudson' (official start Henderson Lake; USGS's longest source the Opalescent River). The stem's 'often named as the source' is exactly right."
+    },
+    {
+     "claim": "Lake Tear of the Clouds is a tiny pond on the slopes of Mount Marcy, New York's tallest peak, in the Adirondacks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Marcy",
+     "note": "Mount Marcy, 5,344 feet, New York's highest; Lake Tear of the Clouds, a pond at 4,293 feet on its southern slopes, the 'purported farthest headwater source of the Hudson'."
+    },
+    {
+     "claim": "The river flows south for more than 300 miles and meets the sea at New York City",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hudson_River",
+     "note": "315 miles, flowing generally north to south, ending at New York Bay between New York City and Jersey City (Grokipedia gives 306 in places; 'more than 300' holds on both)."
+    },
+    {
+     "claim": "Wrong choice the Delaware: begins in New York's Catskills, ends at Delaware Bay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Delaware_River",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the Susquehanna: begins at Otsego Lake near Cooperstown, New York, ends at Chesapeake Bay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Susquehanna_River",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the Connecticut: begins in New Hampshire, ends at Long Island Sound",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Connecticut_River",
+     "note": "Not on Mount Marcy and not ending at New York City."
+    },
+    {
+     "claim": "Context: Adirondack Park is bigger than Yellowstone, Glacier and Grand Canyon national parks put together",
+     "result": "ok",
+     "source": "https://apa.ny.gov/about/park.html",
+     "note": "APA: 'greater in size than Yellowstone, Everglades, Glacier, and Grand Canyon National Park combined' (about 6 million acres), so bigger than the three named."
+    },
+    {
+     "claim": "Context: the Hudson ends in the harbor between New York City and Jersey City, New Jersey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hudson_River",
+     "note": ""
+    }
+   ]
+  },
+  "2d590f61e2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Statue of Liberty stands in New York City's harbor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Statue_of_Liberty",
+     "note": "On Liberty Island in Upper New York Bay, part of New York Harbor. Wikipedia: Liberty Island is 'an exclave of the New York City borough of Manhattan' (https://en.wikipedia.org/wiki/Liberty_Island), though its surrounding waters are New Jersey's; the stem asks only the harbor's city."
+    },
+    {
+     "claim": "A gift from the people of France; holds her torch high on a small island",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/index.htm",
+     "note": "NPS: 'A gift of friendship from the people of France to the United States'; torch held aloft in her right hand (Grokipedia)."
+    },
+    {
+     "claim": "For millions of immigrants arriving by steamship, she was one of their first sights of America",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/liberty.htm",
+     "note": "NPS: immigrants on steamships 'got their first glances of America, the Statue of Liberty, and Ellis Island'; 'one of' keeps it true."
+    },
+    {
+     "claim": "Wrong choices Boston, Philadelphia, Baltimore: immigrant ports, but the statue is not in their harbors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Context: Liberty Island in New York Harbor, a little over a mile from Manhattan, in the biggest city in the United States",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/liberty.htm",
+     "note": "NPS: 'slightly over one mile from Lower Manhattan' (Wikipedia measures about 1.6 miles from the Battery). New York City the most populous US city (https://grokipedia.com/page/New_York_City); the island is legally part of Manhattan."
+    },
+    {
+     "claim": "Context: more than 12 million immigrants entered through Ellis Island, 1892 to 1954",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/liberty.htm",
+     "note": "NPS: 'From 1892 to 1954, more than 12 million immigrants entered the United States through Ellis Island.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 0 error, 2 uncertain. The Montpelier question (67f39c888e) still carries 'the only state capital with no McDonald's': true today (reports to October 2026) but lead_notes.md rules it out as a fact a shop can undo; drop the clause. The Cape Cod question (882383b6b3) has two soft numbers: dunes 'more than 100 feet' (sources say 30 to 'over 100', an NPS history about 80; say 'some about 100 feet high' or 'tall') and 'about 14 historic lighthouses' in the context (counts run 14 to 22; say 'more than a dozen'). No lane clash found with regions-of-the-united-states' keys or the other units on these places; nothing keyed by an event, a dish or an animal."
+}
