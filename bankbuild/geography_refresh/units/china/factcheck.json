@@ -4,42 +4,343 @@
   "79ca897c57": {
    "verdict": "ok",
    "checks": [
-    {"claim": "Key: the Huangpu River flows between the Bund (west bank, Puxi) and Pudong (east bank)", "result": "ok", "source": "https://grokipedia.com/page/Huangpu_River", "note": "Grokipedia: 'delineating the historic Puxi (west bank) from the modern Pudong (east bank)'; 'On the western (Puxi) bank, the Bund stands'."},
-    {"claim": "Stem: the Bund has 52 old buildings along a riverside walk about 1.5 km long", "result": "ok", "source": "https://grokipedia.com/page/The_Bund", "note": "Grokipedia: 'a 1.5-kilometer-long waterfront stretch', 'a row of 52 preserved buildings'; Wikipedia: 'one mile (1.6 km)', '52 buildings of various architectural styles'."},
-    {"claim": "Stem: most built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers", "result": "ok", "source": "https://en.wikipedia.org/wiki/The_Bund", "note": "Grokipedia: 'mostly between 1890 and 1930', banks and trading firms 'from Britain, the United States, and other powers'; Wikipedia: banks and trading houses 'from the United Kingdom, France, the United States, Italy' and others, plus the consulates of Russia and Britain."},
-    {"claim": "Stem: Pudong's skyscrapers face the Bund across the water, among them the 632 m Shanghai Tower", "result": "ok", "source": "https://grokipedia.com/page/Shanghai_Tower", "note": "632 m, in Lujiazui, Pudong; China's tallest building (not stated as a record in the stem, so the question survives a taller tower)."},
-    {"claim": "Wrong choice: the Yangtze does not flow between the Bund and Pudong", "result": "ok", "source": "https://grokipedia.com/page/Huangpu_River", "note": "The Huangpu joins the Yangtze estuary at Wusong (Wusongkou) in Baoshan District, north of the city centre; the Bund faces the Huangpu."},
-    {"claim": "Wrong choice and context: the Qiantang reaches the sea at Hangzhou Bay, south of Shanghai", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hangzhou_Bay", "note": "Grokipedia Qiantang River: mouth at Hangzhou Bay, an arm of the East China Sea, past Hangzhou; Wikipedia: the bay is bordered by Zhejiang to the west and south and 'the municipality of Shanghai to the north'."},
-    {"claim": "Wrong choice and context: the Pearl River flows through Guangzhou in the far south", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pearl_River_(China)", "note": "'famed as the river that flows through Guangzhou'; reaches the South China Sea through the Pearl River Delta."},
-    {"claim": "Context: the Huangpu flows north through Shanghai, dividing Puxi from Pudong, and joins the Yangtze's estuary at the city's northern edge", "result": "ok", "source": "https://grokipedia.com/page/Huangpu_River", "note": "'flowing northward through 11 districts of Shanghai'; 'discharging into the Yangtze River estuary at Wusong in Baoshan District' (Baoshan is the north of the city)."},
-    {"claim": "Context: Pudong's name means 'east of the Huangpu'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pudong", "note": "Wikipedia: literally 'The East Bank of the Huangpu River'; infobox 'East of the Pu [River]'. Grokipedia's Pudong page gives no meaning but places it on the east bank opposite Puxi."}
+    {
+     "claim": "Key: the Huangpu River flows between the Bund (west bank, Puxi) and Pudong (east bank)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Huangpu_River",
+     "note": "Grokipedia: 'delineating the historic Puxi (west bank) from the modern Pudong (east bank)'; 'On the western (Puxi) bank, the Bund stands'."
+    },
+    {
+     "claim": "Stem: the Bund has 52 old buildings along a riverside walk about 1.5 km long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Bund",
+     "note": "Grokipedia: 'a 1.5-kilometer-long waterfront stretch', 'a row of 52 preserved buildings'; Wikipedia: 'one mile (1.6 km)', '52 buildings of various architectural styles'."
+    },
+    {
+     "claim": "Stem: most built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Bund",
+     "note": "Grokipedia: 'mostly between 1890 and 1930', banks and trading firms 'from Britain, the United States, and other powers'; Wikipedia: banks and trading houses 'from the United Kingdom, France, the United States, Italy' and others, plus the consulates of Russia and Britain."
+    },
+    {
+     "claim": "Stem: Pudong's skyscrapers face the Bund across the water, among them the 632 m Shanghai Tower",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shanghai_Tower",
+     "note": "632 m, in Lujiazui, Pudong; China's tallest building (not stated as a record in the stem, so the question survives a taller tower)."
+    },
+    {
+     "claim": "Wrong choice: the Yangtze does not flow between the Bund and Pudong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Huangpu_River",
+     "note": "The Huangpu joins the Yangtze estuary at Wusong (Wusongkou) in Baoshan District, north of the city centre; the Bund faces the Huangpu."
+    },
+    {
+     "claim": "Wrong choice and context: the Qiantang reaches the sea at Hangzhou Bay, south of Shanghai",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hangzhou_Bay",
+     "note": "Grokipedia Qiantang River: mouth at Hangzhou Bay, an arm of the East China Sea, past Hangzhou; Wikipedia: the bay is bordered by Zhejiang to the west and south and 'the municipality of Shanghai to the north'."
+    },
+    {
+     "claim": "Wrong choice and context: the Pearl River flows through Guangzhou in the far south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearl_River_(China)",
+     "note": "'famed as the river that flows through Guangzhou'; reaches the South China Sea through the Pearl River Delta."
+    },
+    {
+     "claim": "Context: the Huangpu flows north through Shanghai, dividing Puxi from Pudong, and joins the Yangtze's estuary at the city's northern edge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Huangpu_River",
+     "note": "'flowing northward through 11 districts of Shanghai'; 'discharging into the Yangtze River estuary at Wusong in Baoshan District' (Baoshan is the north of the city)."
+    },
+    {
+     "claim": "Context: Pudong's name means 'east of the Huangpu'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pudong",
+     "note": "Wikipedia: literally 'The East Bank of the Huangpu River'; infobox 'East of the Pu [River]'. Grokipedia's Pudong page gives no meaning but places it on the east bank opposite Puxi."
+    }
    ]
   },
   "5a0f571c22": {
    "verdict": "ok",
    "checks": [
-    {"claim": "Key: Hong Kong, whose steep slopes cover most of the land and whose flat ground is scarce", "result": "ok", "source": "https://grokipedia.com/page/Hong_Kong", "note": "'steep, rugged hills and mountains dominating approximately 80% of the land'; 'Natural flatland is scarce, confined mostly to narrow coastal strips and river valleys'. Wikipedia: 'hilly and mountainous with steep slopes', 'very little flat land'."},
-    {"claim": "Stem: since 1888 a cable railway, the first in Asia, has hauled riders up to the Peak", "result": "ok", "source": "https://grokipedia.com/page/Peak_Tram", "note": "Opened 30 May 1888; a funicular (two cars on one steel cable) from Central to Victoria Peak; 'recognized as Asia's first funicular railway'. It was shut June 2021 to August 2022 for an upgrade; 'since 1888' still holds as a running service with a pause."},
-    {"claim": "Stem: about two-fifths of the land is kept as country parks", "result": "ok", "source": "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_cou/cou_vis_cou.html", "note": "AFCD: 25 country parks, 43,997 ha (as at 1 March 2024); Hong Kong's land is 1,114.57 km2 (Wikipedia, Oct 2025), so about 39.5%. Wikipedia: 'About 40 per cent of the remaining land area is country parks and nature reserves'."},
-    {"claim": "Wrong choices: Singapore, Macau and Shanghai have no 1888 cable railway to a Peak and are not mostly steep hills", "result": "ok", "source": "https://grokipedia.com/page/Macau", "note": "Macau's page names no 1880s funicular (its Guia Hill cable car is modern); Singapore and Shanghai are mostly low and flat; none fits the Peak Tram of 1888."},
-    {"claim": "Context: steep hills and mountains cover about four-fifths of the land; towers on narrow flats and reclaimed land", "result": "ok", "source": "https://grokipedia.com/page/Hong_Kong", "note": "About 80% (Grokipedia); reclamation over 70 km2, about a quarter of developed space (Wikipedia Geography of Hong Kong)."},
-    {"claim": "Context: 25 country parks cover about 440 km2", "result": "ok", "source": "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_cou/cou_vis_cou.html", "note": "43,997 ha = 440 km2, 25 parks (as at 1 March 2024)."},
-    {"claim": "Context: Hong Kong on the east side of the Pearl River estuary, Macau across it to the west", "result": "ok", "source": "https://grokipedia.com/page/Macau", "note": "Macau 'located on the western side of the Pearl River estuary', about 62 km south-west of Hong Kong; Wikipedia: Hong Kong 'on the east side of the mouth of the Pearl River estuary' (one later line in that article says the reverse, an evident slip)."}
+    {
+     "claim": "Key: Hong Kong, whose steep slopes cover most of the land and whose flat ground is scarce",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hong_Kong",
+     "note": "'steep, rugged hills and mountains dominating approximately 80% of the land'; 'Natural flatland is scarce, confined mostly to narrow coastal strips and river valleys'. Wikipedia: 'hilly and mountainous with steep slopes', 'very little flat land'."
+    },
+    {
+     "claim": "Stem: since 1888 a cable railway, the first in Asia, has hauled riders up to the Peak",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Peak_Tram",
+     "note": "Opened 30 May 1888; a funicular (two cars on one steel cable) from Central to Victoria Peak; 'recognized as Asia's first funicular railway'. It was shut June 2021 to August 2022 for an upgrade; 'since 1888' still holds as a running service with a pause."
+    },
+    {
+     "claim": "Stem: about two-fifths of the land is kept as country parks",
+     "result": "ok",
+     "source": "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_cou/cou_vis_cou.html",
+     "note": "AFCD: 25 country parks, 43,997 ha (as at 1 March 2024); Hong Kong's land is 1,114.57 km2 (Wikipedia, Oct 2025), so about 39.5%. Wikipedia: 'About 40 per cent of the remaining land area is country parks and nature reserves'."
+    },
+    {
+     "claim": "Wrong choices: Singapore, Macau and Shanghai have no 1888 cable railway to a Peak and are not mostly steep hills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Macau",
+     "note": "Macau's page names no 1880s funicular (its Guia Hill cable car is modern); Singapore and Shanghai are mostly low and flat; none fits the Peak Tram of 1888."
+    },
+    {
+     "claim": "Context: steep hills and mountains cover about four-fifths of the land; towers on narrow flats and reclaimed land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hong_Kong",
+     "note": "About 80% (Grokipedia); reclamation over 70 km2, about a quarter of developed space (Wikipedia Geography of Hong Kong)."
+    },
+    {
+     "claim": "Context: 25 country parks cover about 440 km2",
+     "result": "ok",
+     "source": "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_cou/cou_vis_cou.html",
+     "note": "43,997 ha = 440 km2, 25 parks (as at 1 March 2024)."
+    },
+    {
+     "claim": "Context: Hong Kong on the east side of the Pearl River estuary, Macau across it to the west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Macau",
+     "note": "Macau 'located on the western side of the Pearl River estuary', about 62 km south-west of Hong Kong; Wikipedia: Hong Kong 'on the east side of the mouth of the Pearl River estuary' (one later line in that article says the reverse, an evident slip)."
+    }
    ]
   },
   "6ab3a67771": {
    "verdict": "uncertain",
    "checks": [
-    {"claim": "Key: Xi'an, an old capital ringed by a Ming wall begun in 1370", "result": "ok", "source": "https://grokipedia.com/page/Fortifications_of_Xi'an", "note": "Begun 1370 under the Hongwu Emperor, finished 1378; 'the wall fully connected by 2005'. Wikipedia's Xi'an article: built 1370, 'remains intact to this day'."},
-    {"claim": "Stem: a rectangle nearly 14 km round", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Xi%27an", "note": "Sources conflict. 13.74 km: Grokipedia (Fortifications of Xi'an), Wikipedia's Fortifications of Xi'an and TravelChinaGuide. 11.9 km: Wikipedia's main Xi'an article ('measures 11.9 km (7.4 mi) in circumference'). Britannica could not be read. 'Nearly 14 km' is false under the 11.9 km figure. Fix, true under both: 'a rectangle about 12 to 14 km round' or 'a rectangle more than 11 km round'; or drop the figure and keep the bicycle ride as the hook ('so long that a bicycle ride round its top takes two hours or more')."},
-    {"claim": "Stem: 12 m high", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an", "note": "12 m in Grokipedia, both Wikipedia articles and TravelChinaGuide."},
-    {"claim": "Stem: top so broad that visitors rent bicycles and ride the whole circuit", "result": "ok", "source": "https://www.travelchinaguide.com/attraction/shaanxi/xian/citywall.htm", "note": "Top 12 to 14 m wide; nine bicycle rental spots on the wall; Grokipedia: bike paths 'span its full circuit'."},
-    {"claim": "Stem: among the best-preserved city walls in China", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an", "note": "'one of the oldest, largest, and best preserved Chinese city walls'; Grokipedia: 'the most iconic and best-preserved element'."},
-    {"claim": "Wrong choice and context: Nanjing's Ming wall is longer; about 25 km of its 35 km stand", "result": "ok", "source": "https://grokipedia.com/page/City_Wall_of_Nanjing", "note": "Inner wall about 35.267 km, preserved 25.091 km; begun 1366 (before the Ming dynasty's founding in 1368), irregular, not a rectangle. So Nanjing fails the stem's 1370, rectangle and full ring."},
-    {"claim": "Wrong choice and context: Beijing pulled down nearly all its walls in the 1950s and 1960s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Fortifications_of_Beijing", "note": "Outer wall gone in the 1950s; inner wall torn down from 1953, most of the rest in 1965 for the 2nd Ring Road and subway, gates into 1969; about 1.5 km and a few gates and towers remain."},
-    {"claim": "Wrong choice and context: Luoyang's walls survive only as ruins", "result": "ok", "source": "https://grokipedia.com/page/Luoyang", "note": "Excavated 'remnants of city walls' at the Han-Wei city site and the Sui-Tang Dingding Gate site; no standing ring. Capital of 'thirteen consecutive dynasties'."},
-    {"claim": "Context: Xi'an the capital of Shaanxi, on the Guanzhong Plain south of the Wei River", "result": "ok", "source": "https://en.wikipedia.org/wiki/Xi%27an", "note": "Guanzhong Plain in south-central Shaanxi, the Wei River to the north; Shaanxi's capital."},
-    {"claim": "Context: a ride round the wall takes about two to three hours", "result": "ok", "source": "https://www.travelchinaguide.com/attraction/shaanxi/xian/citywall.htm", "note": "'It takes about 2 to 3 hours to finish the cycling.' Walking takes about four hours (Wikipedia)."}
+    {
+     "claim": "Key: Xi'an, an old capital ringed by a Ming wall begun in 1370",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fortifications_of_Xi'an",
+     "note": "Begun 1370 under the Hongwu Emperor, finished 1378; 'the wall fully connected by 2005'. Wikipedia's Xi'an article: built 1370, 'remains intact to this day'."
+    },
+    {
+     "claim": "Stem: a rectangle nearly 14 km round",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Xi%27an",
+     "note": "Sources conflict. 13.74 km: Grokipedia (Fortifications of Xi'an), Wikipedia's Fortifications of Xi'an and TravelChinaGuide. 11.9 km: Wikipedia's main Xi'an article ('measures 11.9 km (7.4 mi) in circumference'). Britannica could not be read. 'Nearly 14 km' is false under the 11.9 km figure. Fix, true under both: 'a rectangle about 12 to 14 km round' or 'a rectangle more than 11 km round'; or drop the figure and keep the bicycle ride as the hook ('so long that a bicycle ride round its top takes two hours or more')."
+    },
+    {
+     "claim": "Stem: 12 m high",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an",
+     "note": "12 m in Grokipedia, both Wikipedia articles and TravelChinaGuide."
+    },
+    {
+     "claim": "Stem: top so broad that visitors rent bicycles and ride the whole circuit",
+     "result": "ok",
+     "source": "https://www.travelchinaguide.com/attraction/shaanxi/xian/citywall.htm",
+     "note": "Top 12 to 14 m wide; nine bicycle rental spots on the wall; Grokipedia: bike paths 'span its full circuit'."
+    },
+    {
+     "claim": "Stem: among the best-preserved city walls in China",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an",
+     "note": "'one of the oldest, largest, and best preserved Chinese city walls'; Grokipedia: 'the most iconic and best-preserved element'."
+    },
+    {
+     "claim": "Wrong choice and context: Nanjing's Ming wall is longer; about 25 km of its 35 km stand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/City_Wall_of_Nanjing",
+     "note": "Inner wall about 35.267 km, preserved 25.091 km; begun 1366 (before the Ming dynasty's founding in 1368), irregular, not a rectangle. So Nanjing fails the stem's 1370, rectangle and full ring."
+    },
+    {
+     "claim": "Wrong choice and context: Beijing pulled down nearly all its walls in the 1950s and 1960s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fortifications_of_Beijing",
+     "note": "Outer wall gone in the 1950s; inner wall torn down from 1953, most of the rest in 1965 for the 2nd Ring Road and subway, gates into 1969; about 1.5 km and a few gates and towers remain."
+    },
+    {
+     "claim": "Wrong choice and context: Luoyang's walls survive only as ruins",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Luoyang",
+     "note": "Excavated 'remnants of city walls' at the Han-Wei city site and the Sui-Tang Dingding Gate site; no standing ring. Capital of 'thirteen consecutive dynasties'."
+    },
+    {
+     "claim": "Context: Xi'an the capital of Shaanxi, on the Guanzhong Plain south of the Wei River",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xi%27an",
+     "note": "Guanzhong Plain in south-central Shaanxi, the Wei River to the north; Shaanxi's capital."
+    },
+    {
+     "claim": "Context: a ride round the wall takes about two to three hours",
+     "result": "ok",
+     "source": "https://www.travelchinaguide.com/attraction/shaanxi/xian/citywall.htm",
+     "note": "'It takes about 2 to 3 hours to finish the cycling.' Walking takes about four hours (Wikipedia)."
+    }
+   ]
+  },
+  "3f068a21b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Loess Plateau, a high land in north-central China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loess_Plateau",
+     "note": "'north-central China', across the middle and upper Yellow River basin."
+    },
+    {
+     "claim": "Stem: soft, fine earth about 100 m deep in many places",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loess_Plateau",
+     "note": "Grokipedia: deposits average about 100 m (a later section: mean about 106 m), up to 200 m or more; Wikipedia: around 100 m near the Yellow River, 200 to 300 m near the Liupan Mountains. 'About 100 m deep in many places' holds."
+    },
+    {
+     "claim": "Stem: families dig homes called yaodong straight into its hillsides",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yaodong",
+     "note": "'a traditional earth-sheltered dwelling dug horizontally into the soft loess hillsides of China's Loess Plateau'."
+    },
+    {
+     "claim": "Stem: in the early 2000s some 30 to 40 million people still lived in them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yaodong",
+     "note": "'As of the early 2000s, between 30 and 40 million people in northern China still lived in yaodongs.' Grokipedia gives the same range. The stem dates the figure, so it survives the falling numbers since."
+    },
+    {
+     "claim": "Stem: warm in winter and cool in summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yaodong",
+     "note": "'keeping the interior warm in winter and cool in summer'; Grokipedia about 10 to 15 (or 20) C all year."
+    },
+    {
+     "claim": "Wrong choices: the Tibetan, Mongolian and Yunnan-Guizhou plateaus are not the plateau of deep loess and yaodong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mongolian_Plateau",
+     "note": "The Mongolian Plateau is steppe, grassland and the Gobi, with no loess or cave homes named; the Yunnan-Guizhou Plateau is limestone karst in the south-west (Grokipedia); the Tibetan Plateau is the high plateau of the west."
+    },
+    {
+     "claim": "Context: about 640,000 km2 of Shaanxi, Shanxi, Gansu, Ningxia and Inner Mongolia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loess_Plateau",
+     "note": "Grokipedia 640,000 km2 (Wikipedia 635,000 km2), these five plus parts of Henan and Qinghai."
+    },
+    {
+     "claim": "Context: Yan'an in Shaanxi is its best-known town of cave homes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yaodong",
+     "note": "Wikipedia: 'The most famous yaodongs in China are perhaps those in Yan'an'; Grokipedia: 'dense clusters of yaodong' at Yan'an."
+    },
+    {
+     "claim": "Context: the Mongolian Plateau to the north is mostly steppe grassland; the Yunnan-Guizhou Plateau in the south-west is mostly limestone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yunnan%E2%80%93Guizhou_Plateau",
+     "note": "Mongolian Plateau: 'rolling steppe and vast grasslands, with the Gobi in the south' (Grokipedia); Yunnan-Guizhou: 'limestone karst is the dominant rock type and landform', in south-western China."
+    }
+   ]
+  },
+  "8e0b8ba798": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Three Gorges lie between Baidicheng in Chongqing and Yichang in Hubei",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three_Gorges",
+     "note": "'from Baidicheng in Fengjie County, Chongqing, to Nanjin Pass at Yichang, Hubei'; Wikipedia agrees."
+    },
+    {
+     "claim": "Stem: cliffs so sheer they look cut with an axe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges",
+     "note": "At Kuimen: 'The cliffs on both sides appear to some as having been cut by knives or axes.' Not in quotation marks in the stem."
+    },
+    {
+     "claim": "Stem: for centuries teams of trackers on shore paths hauled boats upstream with ropes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three_Gorges",
+     "note": "'laborers hauled junks against the current using ropes anchored to shore paths'; teams of '50-100 trackers'; Wikipedia: cargo 'manually towed upstream' by the late 1700s."
+    },
+    {
+     "claim": "Stem: Li Bai, setting out downstream from Baidicheng, wrote of monkeys crying from both banks as his boat sped past",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges",
+     "note": "'Setting out from Baidicheng': 'While monkeys keep howling at both sides of the river, the boat has swiftly passed thousands of mountains'; Grokipedia: 'The apes on both shores cry endlessly'. A paraphrase, not a quotation. The voyage is downstream (to Jiangling)."
+    },
+    {
+     "claim": "Stem and context: the stretch's length",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three_Gorges",
+     "note": "No length is given, rightly: Grokipedia says 'roughly 200 kilometers', 'over 193 km' and 'approximately 120 kilometers in total'; Wikipedia says '193 miles (311 km)' (evidently miles for km) and 'about 120 km', its own gorge lengths (8 + 45 + 66) summing to about 119 km. Wording that holds for all, if a length is ever wanted: 'the three gorges themselves run about 120 km, on a stretch of about 200 km from Baidicheng to Yichang'."
+    },
+    {
+     "claim": "Wrong choice: Tiger Leaping Gorge is on the Jinsha in Yunnan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tiger_Leaping_Gorge",
+     "note": "On the Jinsha, the upper Yangtze, in north-western Yunnan; not between Chongqing and Yichang."
+    },
+    {
+     "claim": "Wrong choice: the Yarlung Tsangpo Grand Canyon is in south-eastern Tibet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yarlung_Tsangpo_Grand_Canyon",
+     "note": "Nyingchi, Tibet Autonomous Region; cut by the Yarlung Tsangpo (the Brahmaputra)."
+    },
+    {
+     "claim": "Wrong choice: the Nu River's gorges are in Yunnan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salween_River",
+     "note": "The Salween is the Nu (Nujiang) in China; it carves deep canyons in Yunnan's Nujiang prefecture."
+    },
+    {
+     "claim": "Context: the Qutang, the Wu and the Xiling lie one after another on the Yangtze",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges",
+     "note": "West to east: Qutang, Wu, Xiling."
+    },
+    {
+     "claim": "Context: in places boats were still towed up them by hand until the 1970s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges",
+     "note": "'manual labor was still used to some extent until the 1970s'. Grokipedia gives no end date; 'in places' keeps the claim within Wikipedia's 'to some extent'."
+    }
+   ]
+  },
+  "81e305940b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Zhangye's striped hills at the foot of the Qilian Mountains in Gansu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhangye_National_Geopark",
+     "note": "Sunan and Linze counties of Zhangye, Gansu, in the northern foothills of the Qilian Mountains."
+    },
+    {
+     "claim": "Stem: in China's dry north-west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhangye_National_Geopark",
+     "note": "North-western China; 'semi-arid continental climate', 'warm, arid summers'. UNESCO calls its Danxia 'arid-region'."
+    },
+    {
+     "claim": "Stem: bare ridges several hundred metres tall, striped in red, orange and yellow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhangye_National_Geopark",
+     "note": "Wikipedia: 'several hundred meters tall', 'unusual colors'; Grokipedia: red and yellow bands among others (also green and purple), 'up to 300 meters high'. Red, orange and yellow are the main bands; the stem does not say 'only'."
+    },
+    {
+     "claim": "Stem: visitors walk along boardwalks built among the hills",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhangye_National_Geopark",
+     "note": "'A series of boardwalks and access roads have been built to help visitors'."
+    },
+    {
+     "claim": "Wrong choices: Zhangjiajie, Guilin, Huangshan are not striped hills in Gansu",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhangjiajie_National_Forest_Park",
+     "note": "Zhangjiajie: Hunan, over 3,000 quartz-sandstone pillars; Huangshan: southern Anhui, granite peaks, pines, cloud seas (Grokipedia); Guilin: Guangxi, on the Li River (Grokipedia)."
+    },
+    {
+     "claim": "Context: Zhangye National Geopark covers about 322 km2 near the city of Zhangye and is a UNESCO Global Geopark",
+     "result": "uncertain",
+     "source": "https://www.unesco.org/en/iggp/zhangye-unesco-global-geopark",
+     "note": "322 km2 is Wikipedia's figure for the national geopark; UNESCO's own page gives the Zhangye UNESCO Global Geopark as 128,971 ha (about 1,290 km2), designated 2020, centred on Sunan County; Grokipedia gives both 322 and about 1,290 km2. So the sentence ties a 322 km2 park to a status that UNESCO gives a 1,290 km2 geopark. Fix: drop the area ('The striped hills lie in Zhangye's UNESCO Global Geopark, near the city of Zhangye'), or say 'part of a UNESCO Global Geopark of about 1,290 km2'. The designation year differs too (Wikipedia 2019; UNESCO and Grokipedia 2020): give none."
+    },
+    {
+     "claim": "Context: Zhangjiajie in Hunan for its tall stone pillars, Huangshan in Anhui for granite peaks and pines, Guilin on the Li River in Guangxi, far to the south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Huangshan",
+     "note": "All three confirmed (Grokipedia pages for each). Guilin's karst is not described, as the lane note requires."
+    }
    ]
   }
  },
