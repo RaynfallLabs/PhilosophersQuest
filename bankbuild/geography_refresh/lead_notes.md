@@ -718,3 +718,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Trail's end), Hudson Bay (Triple Divide Peak's third sea; T1 keys Hudson Bay
   as Canada's inland sea, a different fact, let stand), South Pass, the
   Columbia River Gorge, Pikes Peak.
+- Trims after the b924 recheck: the Trans-Siberian context no longer puts the Amur on the Russia-China border (T4 borders' plan); the Yoopers context no longer puts Down-Easters on Maine's coast (T4 coasts' plan).
