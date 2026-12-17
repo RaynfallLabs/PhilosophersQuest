@@ -290,9 +290,9 @@
     },
     {
      "claim": "Wrong choice: the Taklamakan (naming)",
-     "result": "uncertain",
+     "result": "ok",
      "source": "https://geographic.org/geographic_names/name.php?uni=-2682926&fid=1173&c=china",
-     "note": "Clearly wrong as an answer (China's largest wholly Chinese desert, in Xinjiang). But the BGN standard name is 'Taklimakan Shamo' (N); 'Takla Makan' is only a variant (V) and no conventional form is listed. Under the rule the choice would read 'the Taklimakan (Taklamakan)'. Earlier final units write 'the Taklamakan' plainly (the writer followed them): a lead call, applied across units."
+     "note": "Clearly wrong as an answer (China's largest wholly Chinese desert, in Xinjiang, not seventh). Naming, for the lead: the BGN standard is 'Taklimakan Shamo' (N); 'Takla Makan' is only a variant (V) and no conventional form is listed, so the strict rule gives 'the Taklimakan (Taklamakan)'. The final why-the-dry-places-are-dry and where-africa-and-asia-crowd units write 'the Taklamakan' plainly; left as a cross-unit lead call."
     },
     {
      "claim": "Wrong choice: the Badain Jaran; context: China's third-largest desert",
@@ -307,7 +307,249 @@
      "note": "Lakes: 'over 100' (Wikipedia intro; 140 in its Lakes section; Grokipedia 'over 100' and 'more than 140') - ok. Dune height: Grokipedia's intro gives relative heights 'up to 460 meters' but its body and Wikipedia say some dunes reach 'more than 500 meters'. Fix: 'dunes some 500 m high' or 'dunes among the tallest on Earth', with more than a hundred lakes among them."
     }
    ]
+  },
+  "eda20f52a5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Lake Urmia, a great lake of West Asia, crossed by a highway on a long causeway and bridge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Urmia",
+     "note": "Wikipedia: a 15 km causeway with a gap closed by the 1.5 km Urmia Lake Bridge (completed November 2008). NASA Earth Observatory (2016) also shows the highway causeway. BGN: 'Lake Urmia' is a conventional name (C), so it stands alone."
+    },
+    {
+     "claim": "Images show it shrinking after the 1990s, at times to about a tenth of its former size",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Urmia",
+     "note": "Grokipedia: area from about 5,000 km2 in the 1990s (maximum about 6,100 km2) to under 1,000 km2 by 2023, about 646 km2 in 2023 (about a tenth to an eighth); Wikipedia: 10% of its former size by late 2017; near-dry in September 2025 (NASA imagery), with a partial rise in 2019 and early 2026. 'At times to about a tenth' holds as a description of what the images measured; told without blame."
+    },
+    {
+     "claim": "In some summers the images show its water turned red by tiny algae and bacteria",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/red-lake-urmia-88395/",
+     "note": "NASA Earth Observatory, 'Red Lake Urmia' (26 July 2016; images 20 April to 18 July 2016): microscopic organisms periodically turn the water red and orange; the alga Dunaliella salina turns red with protective carotenoids and Halobacteriaceae release a red pigment; 'The color changes have become common in the spring and early summer'. 'Some summers' fits; 'some springs and summers' would be exact (optional)."
+    },
+    {
+     "claim": "Context: images show it lost more than nine-tenths of its AREA between 1995 and 2013",
+     "result": "error",
+     "source": "https://science.nasa.gov/earth/earth-observatory/red-lake-urmia-88395/",
+     "note": "Grokipedia's 'over 90% loss between 1995 and 2013' is a VOLUME figure (its sentence: 'volume reductions exceeding 30 km3 ... equivalent to over 90% loss between 1995 and 2013'), not area. NASA Earth Observatory (2016, Tourian's satellite study) measured area: 'the lake has lost about 70 percent of its surface area over the last 14 years'. Fix: 'satellite measurements show it lost about seven-tenths of its area in the fourteen years to 2016, and by 2023 it covered under a fifth of its size in the 1990s' or simply 'images show it lost more than nine-tenths of its water between 1995 and 2013'."
+    },
+    {
+     "claim": "Context: a very salty lake in north-western Iran between Tabriz and the city of Urmia; once the largest lake in the Middle East",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Urmia",
+     "note": "Hypersaline with no outlet (Grokipedia); 'a major barrier between Urmia and Tabriz'; once 'the largest lake in West Asia' and the sixth-largest saltwater lake on Earth (Wikipedia, citing Britannica). Fine at grade level."
+    },
+    {
+     "claim": "Name: 'the city of Urmia'",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-4331221&fid=2738&c=iran",
+     "note": "BGN record for the city: 'Orumiyeh' (with diacritics), name type N (standard); 'Urmia' for the city is only a variant (V) (uni=-4353408). Under the naming rule the context would write 'the city of Orumiyeh (Urmia)', unless the State Department's English usage is 'Urmia' (not checked). The lake keeps 'Lake Urmia' (C). Lead call; simplest fix is to drop the city: 'between Tabriz and the lake's western shore'."
+    },
+    {
+     "claim": "Wrong choice: Lake Van (in Türkiye (Turkey))",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Van",
+     "note": "Türkiye's largest lake, a soda lake; no highway causeway, no shrinking to a tenth. Clearly wrong. 'Lake Van' is BGN conventional (C); 'Türkiye (Turkey)' follows the rule."
+    },
+    {
+     "claim": "Wrong choice: Lake Sevan (in Armenia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Sevan",
+     "note": "Freshwater; its level fell about 20 m in Soviet times and has risen since the 2000s, not shrinking to a tenth after the 1990s; no highway causeway. Clearly wrong. Naming, for the lead: the BGN standard is 'Sevana Lich' (N; uni=-3208597) with no conventional form; the final the-middle-east unit already prints 'Lake Sevan' plainly as a choice, so it is a cross-unit call."
+    },
+    {
+     "claim": "Wrong choice: the Sea of Galilee (in Israel)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+     "note": "A freshwater lake in north-east Israel; no causeway, no red water, no shrinking to a tenth. Clearly wrong. Naming: the BGN standard is 'Yam Kinneret' (N; uni=-1120625); 'Sea of Galilee' is a variant (V). The final the-middle-east unit already keys 'the Sea of Galilee' plainly, so this is a cross-unit lead call, not a fix for this unit alone."
+    }
+   ]
+  },
+  "adab27be23": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "James Rennell, a British mapmaker, drew a long range across West Africa in 1798 and labelled it the Mountains of Kong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mountains_of_Kong",
+     "note": "Grokipedia: Rennell introduced the range in 1798 on 'A Map Shewing the Progress of Discovery & Improvement', printed with Mungo Park's Travels (1799), an east-west range from near the Fouta Djallon. Wikipedia: 'the English cartographer James Rennell' first showed the west-to-east range."
+    },
+    {
+     "claim": "Atlases went on drawing it for most of a century",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountains_of_Kong",
+     "note": "Bassett and Porter identified 40 maps showing the range between 1798 and 1892 (Wikipedia, Grokipedia); French Wikipedia records a last map appearance in 1905 (Trampler's school atlas). About 90 years: 'most of a century' holds."
+    },
+    {
+     "claim": "Louis-Gustave Binger, a French officer, travelled through that country from 1887 to 1889",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Louis-Gustave_Binger",
+     "note": "'a French officer and explorer'; travelled from Senegal to the Niger in 1887 and reached Grand-Bassam in 1889; reached Kong on 20 February 1888 (French Wikipedia)."
+    },
+    {
+     "claim": "KEY: he found open savanna, with no mountain range at all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mountains_of_Kong",
+     "note": "Grokipedia: Binger 'documented flat savanna terrain instead'; Wikipedia (Binger): he 'discovered that the Mountains of Kong did not exist'; French Wikipedia: the mountains 'n'avaient aucune existence reelle'. Wikipedia (Kong, Ivory Coast) places Kong in a belt of grasslands with trees (savanna)."
+    },
+    {
+     "claim": "Wrong choices: a range far higher; a range running north to south; a great lake where the maps put mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountains_of_Kong",
+     "note": "There was no range and no great lake; all three are wrong."
+    },
+    {
+     "claim": "Context: most maps dropped them by the mid-1890s; one atlas still listed Kong in its index in 1928",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mountains_of_Kong",
+     "note": "Grokipedia: cartographers excised the feature by the mid-1890s, gone from reputable maps by 1900; Bartholomew's Oxford Advanced Atlas still indexed Kong in 1928 (Grokipedia: the name, without drawing; Wikipedia: 'still listed them in its index'). Either way 'listed Kong in its index' is true."
+    },
+    {
+     "claim": "Context: some 40 maps copied the range between 1798 and 1892",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountains_of_Kong",
+     "note": "Bassett and Porter's count (Journal of African History, 1991): forty maps, 1798-1892, out of 292 examined."
+    },
+    {
+     "claim": "Context: Rennell drew them as the high ground thought to part the Niger, the Senegal and the Volta",
+     "result": "uncertain",
+     "source": "https://fr.wikipedia.org/wiki/Monts_de_Kong",
+     "note": "Only Grokipedia's lead names the Senegal and the Volta. Grokipedia's own Rennell section, French Wikipedia and English Wikipedia say Rennell drew the range as the watershed between the Niger basin to the north and the rivers running south to the Gulf of Guinea, to back his theory of the Niger's inland course. Fix: 'Rennell had drawn them as the high ground thought to part the Niger from the rivers running south to the Gulf of Guinea'."
+    },
+    {
+     "claim": "Told as a respectable old error of its day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountains_of_Kong",
+     "note": "Neutral wording; no mockery of Rennell."
+    }
+   ]
+  },
+  "a680297a02": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Fès (Fez) in Morocco keeps a walled old town of thousands of narrow lanes, many of them dead ends",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fes_el_Bali",
+     "note": "Wikipedia: mostly enclosed by a long circuit of walls; narrow winding alleys; local lanes (derbs) 'many of them leading to dead-ends'. Grokipedia: 'over 9,000' (also 'about 9,400') narrow streets; 'thousands' is safe."
+    },
+    {
+     "claim": "No cars pass, and donkeys carry the loads",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fes_el_Bali",
+     "note": "Grokipedia: 'one of the world's largest car-free urban areas, where donkeys and hand carts handle all transport of goods'. Wikipedia: 'a large car-free urban area (approximately 300 hectares)'; one road enters from the south for buses and emergency vehicles. Donkeys are single-sourced (Grokipedia; Wikipedia silent, UNESCO refused reading), but widely documented."
+    },
+    {
+     "claim": "One leather shop beside its old tannery",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chouara_Tannery",
+     "note": "Grokipedia: 'adjacent leather merchant shops surrounding the tannery pits', with viewing terraces. No age is given in the question (good: Wikipedia calls the tannery's age unclear)."
+    },
+    {
+     "claim": "Scale arithmetic: at 1 to 5,000 each centimetre stands for 50 m; at 1 to 5,000,000 each centimetre stands for 50 km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scale_(map)",
+     "note": "Worked again: 5,000 cm = 50 m; 5,000,000 cm = 50 km. The old town (about 220-300 ha, about 2 km across) is about 0.4 mm at 1 to 5,000,000: a dot. Wikipedia's table gives 1:5,000 for a walking map of a town."
+    },
+    {
+     "claim": "KEY: the 1 to 5,000 map can show each alley on the way to the shop's door",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scale_(map)",
+     "note": "A town walking map at 1:5,000 shows each lane; the 1:5,000,000 map cannot. The words large-scale and small-scale are not used (T2's key kept clear)."
+    },
+    {
+     "claim": "Wrong choice: the whole road from Fès to Rabat (Morocco's capital)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fez,_Morocco",
+     "note": "Rabat has been the capital since 1912-13 (Wikipedia). The road of about 200 km would need some 40 m of paper at 1 to 5,000; only the second map fits it. Wrong as an answer to 'what can the first map show'."
+    },
+    {
+     "claim": "Wrong choice: the Middle Atlas south-east of Fès",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fez,_Morocco",
+     "note": "Wikipedia: Fez lies 'Northwest of the Middle Atlas mountains', so the range lies south-east of Fès: direction correct; only the second map can show it."
+    },
+    {
+     "claim": "Name: 'the Middle Atlas' (choice and context)",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-64707&fid=3935&c=morocco",
+     "note": "BGN record: 'Moyen Atlas' is the standard name (N); 'Middle Atlas' is only a variant (V) (uni=-63934); no conventional form listed. Under the naming rule the choice would read 'the Moyen Atlas (Middle Atlas) south-east of Fès' and the context 'the Moyen Atlas (Middle Atlas)'. Lead call (the English exonym may be judged acceptable as with other units)."
+    },
+    {
+     "claim": "Wrong choice: Morocco's coast on the Mediterranean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Morocco",
+     "note": "Morocco faces the Mediterranean to the north; the coast lies far beyond a 1 to 5,000 sheet. Only the second map fits it."
+    },
+    {
+     "claim": "Name: Fès (Fez)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-52968&fid=3964&c=morocco",
+     "note": "BGN record: 'Fès', name type N (standard); 'Fès (Fez)' follows the rule."
+    }
+   ]
+  },
+  "2f8017badc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "An Asian port ruled by Portugal until 1999",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Macau",
+     "note": "Grokipedia: Portuguese settlement from 1557; handover at midnight on 20 December 1999, ending 442 years of Portuguese administration."
+    },
+    {
+     "claim": "The Ruins of St. Paul's, a lone stone church front at the top of 68 steps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ruins_of_Saint_Paul%27s",
+     "note": "Wikipedia: the ruins 'now consist of the stone frontispiece', reached by '68 stone steps'; built 1602-1640, burned in a typhoon fire on 26 January 1835; part of the Historic Centre of Macau World Heritage Site (2005)."
+    },
+    {
+     "claim": "Maps from about 1912 show a small peninsula with separate islands to its south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Land_reclamation_in_Macau",
+     "note": "The Macau Peninsula plus Taipa (then still in parts, united by 1919 reclamation) and Coloane (separate island, 5.61 km2 in 1910)."
+    },
+    {
+     "claim": "Today's maps show those islands joined into one by land built from the sea, and the territory more than twice as large",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Land_reclamation_in_Macau",
+     "note": "11.6 km2 in 1912 to 30.4 km2 after the projects to 2005 (Wikipedia), 33.3 km2 as of 2023 (Grokipedia): 2.6 to 2.9 times. Cotai 'systematically reclaimed from 1989 until 2005' between Taipa and Coloane (a 1968 causeway road had linked them before)."
+    },
+    {
+     "claim": "KEY: Macau (naming)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=6016510&fid=3825&c=macau",
+     "note": "BGN: 'Macau Special Administrative Region' is a conventional name (C); GNS also lists 'Macau' as the first-order division and capital; the US government writes Macau. Stands alone."
+    },
+    {
+     "claim": "Context: about 11.6 km2 in 1912 to about 30 km2; Cotai built from the sea between 1989 and 2005 joined Taipa and Coloane; great resort hotels stand there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cotai",
+     "note": "Wikipedia (Land reclamation in Macau): 1912 11.6 km2, 30.4 km2 after the projects, Cotai reclaimed 1989-2005; Wikipedia (Cotai): connected the two islands since 2005; the Cotai Strip is the hotel-casino area (The Venetian Macao, 2007)."
+    },
+    {
+     "claim": "Wrong choice and context: Hong Kong, ruled by Britain until 1997",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hong_Kong",
+     "note": "Ceded in stages from 1842; transferred to China on 1 July 1997. Not Portuguese, so wrong."
+    },
+    {
+     "claim": "Wrong choice and context: Goa, ruled by Portugal until 1961",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Goa",
+     "note": "Portuguese from 1510 until India's annexation in December 1961; the 1999 date and the Ruins of St. Paul's exclude it."
+    },
+    {
+     "claim": "Wrong choice and context: Xiamen, a treaty port where Europeans settled on Gulangyu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xiamen",
+     "note": "Opened by the Treaty of Nanjing (1842); 'European settlement in the port was concentrated on Gulangyu Island'; never ruled by Portugal."
+    }
+   ]
   }
  },
- "unit_notes": "In progress."
+ "unit_notes": "3 ok, 4 error, 2 uncertain. WebSearch's allowance was spent before this check began; every fact was read with WebFetch on direct pages (Grokipedia, Wikipedia, NASA Earth Observatory at its new science.nasa.gov address, TIME, Newsweek, MDPI Water, HESS, African Affairs, the GNS mirror at geographic.org). UNESCO and UNEP refused reading (403). Lead's checks: (1) Lake Urmia's red water and shrinking read on NASA Earth Observatory's 'Red Lake Urmia' (science.nasa.gov/earth/earth-observatory/red-lake-urmia-88395/): red in spring and early summer from Dunaliella and halobacteria, about 70% of its area lost in 14 years to 2016; the context's 'nine-tenths of its area 1995-2013' is a volume figure (error). The Kubuqi's third is the project's count as TIME reports it; the Toshka Lakes are keyed by their appearance only, but the context puts them south-west of Lake Nasser when they lie west (error); Wadi as Sirhan's fossil water and 1986 baseline hold on NASA and MDPI; Macau's land from the sea holds. (2) Nigeria: the one large modern survey of south-west Nigeria (Nolte et al., African Affairs 2016) found about two Christians to one Muslim, so 'roughly equal numbers' (the 1963 census) is out of date (error); the mixed region and mixed families hold, and the fix stays even. (3) Kong: Rennell 1798, 40 maps to 1892, Binger 1887-89 (at Kong February 1888), dropped by the mid-1890s, Kong still in a 1928 index: all hold; only 'the Senegal and the Volta' in the context is shaky. (4) Names: 'Kubqi Shamo' is BGN standard (N) with no conventional form, so 'the Kubqi Desert (Kubuqi)' (error on the key as written); Macau is BGN conventional (C); Wadi as Sirhan is the BGN standard without diacritics; Fès is BGN standard (N). For the lead, names the GNS mirror gives otherwise with no conventional form: Moyen Atlas (N) for the Middle Atlas (V); Orumiyeh (N) for the city of Urmia (V; Lake Urmia is C); Taklimakan Shamo (N) for the Taklamakan; Sevana Lich (N) for Lake Sevan; Yam Kinneret (N) for the Sea of Galilee (V). The last three already stand plainly in final units. (5) No latitude or longitude degree number appears in any stem, choice or context. Grokipedia's Toshka Lakes and Chouara Tannery pages were reported by the reading tool as carrying reader-addressed text (not followed; it may have been the tool echoing the request)."
 }
