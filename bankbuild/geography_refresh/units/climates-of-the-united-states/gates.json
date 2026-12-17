@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "8d135701f5": {
@@ -33,7 +33,7 @@
   "0c2d9644af": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.25 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.75 > 1.30"
    ],
    "info": [],
    "flag": []
@@ -54,15 +54,13 @@
    "info": [],
    "flag": []
   },
-  "acb9d56f47": {
+  "5feb23a78d": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.50 > 1.30",
     "place_anchor_check: soft-warn: place_anchor_check: stem names \"Mount Waialeale\" without geographic anchor"
    ],
-   "info": [
-    "voice: long(46>45)"
-   ],
+   "info": [],
    "flag": []
   },
   "2a086c501f": {
@@ -73,7 +71,7 @@
    "info": [],
    "flag": []
   },
-  "dcf84dc706": {
+  "ecd69381c5": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.00 > 1.30",

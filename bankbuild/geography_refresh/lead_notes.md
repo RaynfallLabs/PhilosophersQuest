@@ -297,3 +297,13 @@ stays the place. T4 stays about 72% US ("keep it").
   Canal); where-americans-live-and-work's Central Valley context does not name
   it. **Sod houses on the Great Plains** are the land unit's key;
   americans-change-the-land's adobe context does not name them.
+- **Singapore:** T1 hot-places-and-cold-places' stem names it as "an island
+  city and country at the southern end of the Malay Peninsula" to key the
+  tropical zone. T3 southeast-asia therefore keys Singapore by something else
+  (Marina Bay Sands, the Merlion, the Strait of Malacca's port, Changi), never
+  its place on the peninsula. **Cape Town** keys the south temperate zone in
+  T1 by the Bo-Kaap; T3's Africa unit keeps Table Mountain and the three
+  capitals.
+  T4 why-the-worlds-great-cities-stand-where-they-do may key what Singapore's
+  site guards (the Strait of Malacca), not "which city stands at the tip of
+  the Malay Peninsula", which T1's stem has already said.

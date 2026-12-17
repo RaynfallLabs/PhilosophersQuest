@@ -1,0 +1,97 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "159829d9e2": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.31 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "919bba6476": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.93 > 1.30"
+   ],
+   "info": [
+    "voice: long(52>45)"
+   ],
+   "flag": []
+  },
+  "2ff6dffd3d": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.75 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "188507c9ec": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "af350e0f5b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.50 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=107 jaccard=1.00"
+   ],
+   "info": [
+    "voice: long(50>45)"
+   ],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"india\""
+   ]
+  },
+  "c7e5b1294c": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.75 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "c84baab568": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=141 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "73ae000980": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(55>45)"
+   ],
+   "flag": []
+  },
+  "fe9f0364cd": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.56 > 1.30"
+   ],
+   "info": [
+    "voice: long(49>45)"
+   ],
+   "flag": []
+  },
+  "e21d625ab1": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [
+    "voice: long(47>45)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
