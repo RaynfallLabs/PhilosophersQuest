@@ -712,3 +712,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Riviere, the road west). Grokipedia's Saint Anthony Falls, Chicago Portage
   and Red River of the North pages may have carried reader-addressed text
   (not followed).
+- **why-americas-cities' Klondike question now keys Seattle** as the outfitting port (not the Yukon); maps-that-show-change offers the Wadi an Natrun lakes (Wadi El Natrun) for Siwa (T1's key).
