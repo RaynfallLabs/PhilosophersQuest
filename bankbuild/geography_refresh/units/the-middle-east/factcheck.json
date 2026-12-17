@@ -1,0 +1,183 @@
+{
+ "unit": "the-middle-east",
+ "questions": {
+  "9cd7869b86": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Riyadh is the capital (and largest city) of Saudi Arabia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Riyadh",
+     "note": ""
+    },
+    {
+     "claim": "Saudi Arabia fills most of the Arabian Peninsula",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saudi_Arabia",
+     "note": ""
+    },
+    {
+     "claim": "Riyadh grew from a walled oasis town on the Najd plateau, in the heart of the peninsula",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Riyadh",
+     "note": "Grokipedia: 'coalesced in the 18th century as a fortified oasis town', 'a modest walled settlement'; 'in the heart of the Arabian Peninsula'. Wikipedia: 'eastern part of the Najd plateau'."
+    },
+    {
+     "claim": "The Masmak, a fort of sun-dried mud brick, still stands in the old centre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Masmak_fort",
+     "note": "'historic clay and mudbrick fort' in ad-Dirah, the old city; Grokipedia: 'constructed in 1865 from sun-dried mud bricks'."
+    },
+    {
+     "claim": "The name means 'the gardens', for date orchards outside the walls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Riyadh",
+     "note": "Wikipedia: 'Outside its walls were orchards of date trees, hence the name Riyadh or gardens'. Grokipedia gives no etymology."
+    },
+    {
+     "claim": "Wrong choices Jeddah, Mecca, Dammam are not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jeddah",
+     "note": "None is the capital; Jeddah is the second city and Red Sea port, Mecca the holy city, Dammam the Eastern Province's capital."
+    },
+    {
+     "claim": "Context: about 600 m up, summer days often pass 40 C",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Riyadh",
+     "note": "About 600 m; 'daytime highs frequently exceeding 40 C'."
+    },
+    {
+     "claim": "Context: only about 66 mm of rain falls in a year",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Riyadh",
+     "note": "Grokipedia says 66 mm, but Wikipedia's climate tables give 99.9 mm (old station) and 107.6 mm (new station) a year. Sources disagree by half. Fix: 'only about 100 mm of rain, or less, falls in a year', or drop the figure ('almost no rain falls in summer')."
+    },
+    {
+     "claim": "Context: Jeddah the second-largest city, the great port on the Red Sea coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jeddah",
+     "note": "'the second-largest city after Riyadh', 'the kingdom's principal Red Sea port'."
+    },
+    {
+     "claim": "Context: Dammam stands on the Persian Gulf (Arabian Gulf) coast; naming rule (BGN name first)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dammam",
+     "note": "On the western shore of the Gulf; Persian Gulf written first with Arabian Gulf in brackets."
+    }
+   ]
+  },
+  "7520f1234b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ankara is the capital of Türkiye",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ankara",
+     "note": ""
+    },
+    {
+     "claim": "Naming rule: Türkiye (Turkey) at first mention",
+     "result": "ok",
+     "source": "https://geonames.nga.mil/",
+     "note": "BGN form Türkiye first (lead_notes ruling); the old name in brackets."
+    },
+    {
+     "claim": "Türkiye reaches into Europe and Asia; the Anatolian plateau at its heart",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turkey",
+     "note": "About 97% in Anatolia (Asia), 3% in East Thrace (Europe)."
+    },
+    {
+     "claim": "Ankara on the plateau about 940 m up; winters cold and often snowy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ankara",
+     "note": "'average elevation of 938 meters'; 'Winters are cold and often snowy'."
+    },
+    {
+     "claim": "Anıtkabir, Atatürk's tomb, on one of its hills; Atatürk founder and first president",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/An%C4%B1tkabir",
+     "note": "On the hill Anıttepe (formerly Rasattepe), 906 m; Atatürk listed as the 1st President of Turkey and its founder."
+    },
+    {
+     "claim": "Wrong choices Istanbul, İzmir, Konya are not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Konya",
+     "note": "Konya is also on the plateau (about 1,016-1,030 m) but is a provincial capital and holds no Anıtkabir; the tomb clue excludes it."
+    },
+    {
+     "claim": "Context: Ankara became capital in 1923 in place of Istanbul, the old imperial capital, still the largest city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Istanbul",
+     "note": "Designated capital 13 October 1923, supplanting Istanbul; Istanbul is the most populous city."
+    },
+    {
+     "claim": "Context: İzmir the great city on the Aegean coast; Konya on the plateau, a province's capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/%C4%B0zmir",
+     "note": "İzmir on the Aegean at the head of the Gulf of İzmir (writer's source, consistent); Konya capital of Konya Province."
+    }
+   ]
+  },
+  "fc6abede18": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Damascus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Damascus",
+     "note": "'Damascus is the capital and largest city of Syria.'"
+    },
+    {
+     "claim": "About 680 m up at the foot of the Anti-Lebanon Mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Damascus",
+     "note": "'on a plateau 680 metres above sea level'; 'eastern foothills of the Anti-Lebanon mountain range'."
+    },
+    {
+     "claim": "A dry, semi-desert land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Damascus",
+     "note": "Grokipedia: 'otherwise semi-desert environment'; Wikipedia: cool arid climate (BWk). 'Dry' holds either way."
+    },
+    {
+     "claim": "The Barada waters the Ghouta oasis",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Damascus",
+     "note": "'The Barada River flows through Damascus'; 'surrounded by the Ghouta, irrigated farmland'."
+    },
+    {
+     "claim": "Often called the oldest capital in the world, lived in without a break for thousands of years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Damascus",
+     "note": "Wikipedia: 'It is the oldest capital city in the world'; 'one of the oldest continuously inhabited cities in the world'. 'Often called' is the right hedge."
+    },
+    {
+     "claim": "Wrong choices Aleppo, Amman, Baghdad",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aleppo",
+     "note": "Aleppo is old but not the capital; Amman is not on the Barada or under the Anti-Lebanon; Baghdad is on the Tigris at low elevation."
+    },
+    {
+     "claim": "Context: about 80 km inland from the Mediterranean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Damascus",
+     "note": "'80 kilometres inland from the eastern shore of the Mediterranean'."
+    },
+    {
+     "claim": "Context: only about 134 mm of rain a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Damascus",
+     "note": "Grokipedia 134 mm; Wikipedia 'around 130 mm', table 124.7 mm. Close enough; 'about 130 mm' would match both sources better (optional)."
+    },
+    {
+     "claim": "Context: Aleppo in the north-west, also one of the oldest; Amman, Jordan's capital, over some twenty hills; Baghdad Iraq's capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amman",
+     "note": "Amman 'across roughly 20 hills' (writer's source); Aleppo 'one of the world's oldest continuously inhabited urban centers'."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

@@ -1,0 +1,141 @@
+{
+ "unit": "where-a-place-is",
+ "questions": {
+  "326ba348eb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only one wrong choice is live. 'Its place name' is dead (coordinates sent by an app are numbers, not a name), and 'its region' is weak (nothing in the stem speaks of an area). So the item is a two-way pick between absolute and relative location, and a guesser has a coin toss.",
+     "fix": "Keep the stem. Choices: 'its absolute location' / 'its relative location' / 'its region' / 'its distance from the nearest hut'. The last is a relative-style description a guesser can take for the coordinates, and anyone who knows the pair rejects it with 'relative location'."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The rescue-call frame echoes the final latitude-and-longitude item on the Royal Flying Doctor Service (a call that gives only a line of latitude). The keys differ (absolute location here, 'anywhere along that line' there), so it stands, but the two read alike.",
+     "fix": "None needed; if the reviser wants variety, a ship's or a plane's position report would serve the same idea."
+    }
+   ]
+  },
+  "4b76a63614": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "Decoration mismatch: the Jesuit missions sentence has nothing to do with what is asked. The question is about how a guide describes Paraguay's position by its neighbours; the missions are stapled on in front.",
+     "fix": "Make the hook the thing whose location is described: 'A travel guide tells visitors that Trinidad, a ruined Jesuit mission of the 1700s and a World Heritage Site, stands on a hilltop near Encarnación, a Paraguayan city on the Paraná River across from Argentina. What does the guide give for the mission?' (check the distance and side from Encarnación before writing a number)."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Its elevation' is dead (the guide says nothing about height) and 'its latitude' is weak, so this too is a two-way pick, and the unit's first item (absolute location) teaches the mirror answer.",
+     "fix": "With the hilltop stem above: 'its relative location' / 'its absolute location' / 'its elevation' / 'its region'. The hilltop makes elevation a live lure; the guide gives no height, so it stays wrong."
+    }
+   ]
+  },
+  "4d7253e928": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Northwest' is the weakest choice: few readers send a ship from the Caribbean side to the Pacific side by going north. The live lures are West and Southwest, which is the point of the item.",
+     "fix": "Swap 'Northwest' for 'South' (the Pacific end lying straight south is a real guess)."
+    }
+   ]
+  },
+  "92de865cf5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "factcheck.json (error): the context says Malta and Sicily lie 'south of Italy'. Sicily is part of Italy, about 3 km from the mainland; a child reads it as a separate land.",
+     "fix": "'Sicily, Italy's largest island, and Malta, south of it, lie in the middle of the Mediterranean, and Monaco stands on its northern shore beside France; none has wild monkeys.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: 'the strait below it is only about 14 km wide at its narrowest' places the 14 km gap at the Rock; the narrowest point lies about 25 km west, near Tarifa.",
+     "fix": "'... and the strait it guards is only about 14 km wide at its narrowest, a little to the west.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A limestone rock' leans on the famous phrase 'the Rock of Gibraltar'. It is knowledge rather than deduction, so it stands.",
+     "fix": "Optional: 'A limestone mountain 426 m high ...'."
+    }
+   ]
+  },
+  "144d13d9a4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "high",
+     "what": "The key is Basel, which is not among the unit's places, and which Swiss city holds the Rhine port is not a fact a typical 6th grader meets. G6.M3 teaches Switzerland as a country with no coast. The good hook (a coastless country's door to the sea) is spent on a city name the grade never learns.",
+     "fix": "Key the country and keep Basel as the hook: 'One country of central Europe has no coast, yet ocean ships sail under its flag with Basel, a city on the Rhine, as their home port. At Basel's river harbours, goods go onto barges that float down the Rhine to ocean ships at Rotterdam, and a monument in the river marks where this country, France and Germany meet. Which country is it?' Choices: 'Switzerland' / 'Austria' / 'Liechtenstein' / 'Czechia' (all coastless; only Switzerland meets both France and Germany). Re-tag the strand as places."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "factcheck.json (uncertain): 'one Swiss city has the country's only cargo port'. The Swiss Rhine Ports lie partly in Basel and partly in Birsfelden and Muttenz, in the next canton.",
+     "fix": "Say 'Basel's river harbours' or 'the Swiss Rhine ports at Basel', as in the rewrite above, never 'the only cargo port'."
+    }
+   ]
+  },
+  "23dca5233a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "factcheck.json: Paraguay, the other coastless country, keeps a river navy too, and the context's 'South America's other landlocked country is Paraguay' leaves a child thinking it has none. The Bolivian navy also works on the Paraguay River, which does not flow toward the Amazon. Paraguay is not a choice, so the key stands.",
+     "fix": "Context: '... on rivers that flow toward the Amazon and the Paraguay. Paraguay, South America's other country with no coast, keeps a river navy too.'"
+    }
+   ]
+  },
+  "f80434ce9b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "factcheck.json (uncertain): 'the lowest major crossing of the main chain of the Eastern Alps' goes past its sources. Grokipedia's own introduction says 'one of the lowest', English Wikipedia only 'the lowest of the area', and lower passes cross the main chain farther east (the Schober Pass carries a motorway).",
+     "fix": "'The Brenner Pass, about 1,370 m up, is one of the lowest of the great passes over the main chain of the Alps.'"
+    }
+   ]
+  },
+  "6222346c71": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The Brenner Pass' is a dead choice. The stem says 'High in the Swiss Alps', and the unit's own Brenner item (f80434ce9b) keys the Brenner as the Austria-Italy pass, so anyone who has met it drops the choice at once. The two pass items also share the frame 'one of the main/shortest routes between northern and southern Europe'.",
+     "fix": "Replace 'the Brenner Pass' with another Swiss pass that does not lead down to Airolo or Ticino, such as 'the Furka Pass' (Uri to Valais) or 'the Grimsel Pass' (Bern to Valais). Never the Nufenen or the Lukmanier, which both lead into Ticino. Change the context's Brenner sentence to match. Optionally recast one of the two 'north-south route' phrases."
+    }
+   ]
+  },
+  "d77f6faccb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem rules the wrong choices out by their own names. The swim runs from 'England's south-east coast' to France, between Great Britain and mainland Europe. 'The Irish Sea' says Ireland, 'the North Channel' says north, and 'the Bristol Channel' names a city in western England, while Dover is the famous south-east port facing France. A reader who knows none of the waters can still pick the key.",
+     "fix": "Use real narrow seas whose names do not point away: 'the Strait of Dover' / 'the Solent' / 'the Strait of Messina' / 'the Skagerrak'. The Solent is the strait off England's south coast, by the Isle of Wight, so it is the live lure. Rewrite the context's last sentence to place them."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The context's 'by 2023 more than 1,800 people had swum it alone' is a count that dates; Matthew Webb's 1875 swim is fine as flavor.",
+     "fix": "'... and since then well over a thousand people have swum it alone.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The scope's two keyed ideas, absolute and relative location, are both keyed (326ba348eb, 4b76a63614), but each is a near two-way pick, and each item's answer is the other's main wrong choice. Strengthen the wrong choices as above. Corridors through barriers get two pass items in the same frame, Brenner (countries) and Gotthard (name), and the Gotthard item loses its Brenner choice to the Brenner item. Waterways as corridors appear only as hooks (the Panama direction item); the St. Lawrence Seaway is rightly left to T1 and T4. Basel lies outside the unit's places (see 144d13d9a4); keying Switzerland instead puts a third of the coastless four in the keys, with Bolivia, while Austria (context) and Paraguay (stem) are named. Cross-unit, judged with africas-countries-and-cities and the-middle-east: no fact is keyed twice. All three units use 'no coast': Bolivia's lake navy here, Ethiopia's population record there, and the Middle East's Afghanistan only stated in a stem (it stays a live landlocked lure in the Ethiopia item, which is right). No stem or context here hands over another unit's key. Checked against final units: T1 kinds-of-land-and-water (the strait's width is only restated in the Gibraltar context, not keyed), our-neighbours (the canal's length, not its direction), great-lakes and the-andes (Titicaca only as a hook), great-mountains ('Austria and Italy' is only a wrong choice there), cooking's chalk cliffs (not used). Gate WARN answer_collision on 'Southeast' (the compass unit's Nassau item) is a direction keyed for a different trip: cleared. Ruling 4 holds: no degree number anywhere. Framing holds: Gibraltar's sovereignty and Bolivia's lost coast are nowhere mentioned. factcheck.json's error and three uncertain items are folded in above."
+}
