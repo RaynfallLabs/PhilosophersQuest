@@ -1,0 +1,321 @@
+{
+ "unit": "great-cities-and-built-wonders",
+ "questions": {
+  "85df4ed1aa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Corcovado, the granite peak under Christ the Redeemer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corcovado",
+     "note": "Grokipedia: 710 m, gneissic granite (a granite peak/dome), inside Tijuca National Park, the statue on its summit; Wikipedia: '710-metre granite peak' in the Tijuca Forest national park (https://en.wikipedia.org/wiki/Corcovado)."
+    },
+    {
+     "claim": "A little mountain train has climbed 3.8 km up it since 1884",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Corcovado",
+     "note": "Rack railway opened 1884 (Grokipedia: 9 October 1884), refurbished 1980, 3.8 km long."
+    },
+    {
+     "claim": "Through a forest replanted by hand in the 1860s on slopes cleared for coffee and firewood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tijuca_Forest",
+     "note": "Wikipedia: cleared 'for fuel, coffee growing, and livestock'; replanting from 1861 under Major Manuel Gomes Archer by enslaved workers, 'over 100,000 trees' from 1861 to 1887. Grokipedia (https://grokipedia.com/page/Tijuca_National_Park): cleared for sugarcane, logging for shipbuilding and construction, then coffee; manual labour, more than 100,000 trees in the first 13 years. The work began in the 1860s but ran on to 1887, and Grokipedia names logging rather than fuel. Wording that holds for both (optional): 'a forest replanted by hand from the 1860s on slopes cleared for coffee and timber'."
+    },
+    {
+     "claim": "Wrong choices Sugarloaf, Pedra da Gávea, Pico da Tijuca carry no statue",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sugarloaf_Mountain",
+     "note": "Sugarloaf 396 m, where Guanabara Bay meets the sea, cable car from 1912; the page places Christ the Redeemer 'atop Corcovado'. Pedra da Gávea 844 m, a dome rising from the ocean; Pico da Tijuca 1,022 m, 'The park's highest elevation' (https://grokipedia.com/page/Tijuca_National_Park). Context's figures and placements right."
+    },
+    {
+     "claim": "Context: name is Portuguese for 'hunchback'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corcovado",
+     "note": "Both Grokipedia and Wikipedia."
+    }
+   ]
+  },
+  "b471b3b763": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Venice's buildings stand on wooden posts driven into the mud",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Venice",
+     "note": "'driving closely spaced piles consisting of the trunks of alder trees' 'into the mud and sand' until they 'reached a much harder layer of compressed clay'; foundations on 'plates of Istrian limestone'. Grokipedia: piles 'driven 3 to 5 meters into the lagoon's clay substratum', capped with wooden rafts and Istrian stone slabs, no bedrock reached."
+    },
+    {
+     "claim": "Stem: no solid rock, only soft lagoon bottom over a hard layer of clay 'far below'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Venice",
+     "note": "True in substance. The piles go only some metres down (Grokipedia: 3 to 5 m into the clay), so 'far below' overstates a little; 'deeper down' would be exact (optional)."
+    },
+    {
+     "claim": "Wrong choices: rafts floating, stone pillars from the seabed, iron cages of stones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Venice",
+     "note": "Neither source describes any of these as Venice's foundation; Grokipedia's 'wooden rafts' are caps laid on the driven piles, not floating rafts, so the 'floating on the water' choice stays wrong."
+    },
+    {
+     "claim": "Context: close-set trunks, mostly alder; Istrian stone on top; airless mud keeps them from rotting",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Venice",
+     "note": "Grokipedia: piles 'primarily from alder trees', with oak and larch also used; anaerobic, oxygen-poor mud keeps the timber from rotting. Wikipedia names alder only."
+    },
+    {
+     "claim": "Context: Santa Maria della Salute, the great domed church, stands on about a million piles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+     "note": "'a platform made of 1,000,000 wooden piles'; the church has two domes. Grokipedia gives no count. 'About a million' is right."
+    }
+   ]
+  },
+  "2577e591a4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: soft ground gave way under one side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+     "note": "A foundation only about 3 m deep in 'weak, unstable subsoil'; Grokipedia: 'compressible layers of sand, clay, and seashells atop a high water table'."
+    },
+    {
+     "claim": "Wrong choices: an earthquake, built to lean on purpose, sea winds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leaning_Tower_of_Pisa",
+     "note": "Neither source gives any of these as the cause; the tower has ridden out at least four strong earthquakes (Grokipedia names 1282, 1632, 1741, 1976) thanks to the same soft soil."
+    },
+    {
+     "claim": "More than 5 million visitors a year",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Leaning_Tower_of_Pisa",
+     "note": "Wikipedia: 'over 5 million visitors each year'; Grokipedia: 'over 5 million visitors annually in the pre-COVID era', so the figure may be dated. Wording that holds for all: 'Millions of visitors a year come to see ...'."
+    },
+    {
+     "claim": "It began to tilt in 1178, when its builders had reached only the second floor",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+     "note": "Sources differ: Wikipedia says it began to sink in 1178 'after construction reached the second floor'; Grokipedia says the tilt emerged 'after the third story was completed around 1178'. Wording that holds for both: 'when its builders had raised only its lowest few storeys'."
+    },
+    {
+     "claim": "White marble bell tower of Pisa's cathedral; tilts about 4 degrees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+     "note": "'white marble campanile'; 3.97 degrees after stabilisation (Grokipedia 3.97, its intro about 3.99)."
+    },
+    {
+     "claim": "Context: foundation about 3 m deep in sand, clay and shells; eased back from 5.5 to about 4 degrees between 1993 and 2001; at least four strong earthquakes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leaning_Tower_of_Pisa",
+     "note": "5.5 degrees by 1990; Wikipedia's lead and Grokipedia give 1993-2001 for the main work (Wikipedia's body 1990-2001); four earthquakes since 1280 in both."
+    }
+   ]
+  },
+  "34f9ababe3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sierra Nevada; the Alhambra's hill is an outcrop of it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alhambra",
+     "note": "'built on Sabika hill, an outcrop of the Sierra Nevada', 'on a narrow promontory overlooking the Vega or Plain of Granada'; its Arabic name means 'the red one', for its rammed-earth walls; courtyards with fountains."
+    },
+    {
+     "claim": "The range rises behind the city and holds the highest peak in mainland Spain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sierra_Nevada_(Spain)",
+     "note": "Mulhacén, 3,479 m, 'highest point of continental Spain' (Teide in the Canaries is Spain's highest overall, so 'mainland' is needed and present); Granada lies 'at its foothills'."
+    },
+    {
+     "claim": "Wrong choice the Pyrenees: on the French border, Aneto 3,404 m, lower",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aneto",
+     "note": "Aneto 3,404 m, highest in the Pyrenees, second in mainland Spain."
+    },
+    {
+     "claim": "Wrong choices the Sierra Morena and the Cantabrian Mountains lie farther north",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sierra_Morena",
+     "note": "Sierra Morena: southern edge of the Meseta, northern Andalusia, highest point Bañuela 1,332 m (about 38 degrees N, north of Granada). Cantabrian Mountains: northern Spain along the Bay of Biscay, Torre de Cerredo 2,648 m (https://grokipedia.com/page/Cantabrian_Mountains)."
+    },
+    {
+     "claim": "Context: the range's name is Spanish for 'snow-covered mountains'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sierra_Nevada_(Spain)",
+     "note": "'snow-covered mountain range'. True. Lane note only: the fact sheet says T1 the-southwest keys the state of Nevada by this Spanish meaning, so it kept 'snow' out of the stem; the context still carries it, which the judge may weigh."
+    }
+   ]
+  },
+  "64ad389a13": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Barcelona",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sagrada_Família",
+     "note": "Gaudí's basilica in Barcelona; Barcelona is the capital of Catalonia on the Mediterranean (fact sheet's Grokipedia Barcelona page)."
+    },
+    {
+     "claim": "Builders began in 1882 and are still at work on it (state checked as of December 2026)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sagrada_Família",
+     "note": "Construction began 19 March 1882. Wikipedia's infobox: 'Under construction', with a photo captioned November 2026; spire interior expected 2028. Grokipedia: 'still under construction', interior tower work through 2027-2028, full completion 'projected for around 2034'. The key is the city, not 'unfinished', so the question survives completion, but the stem's 'they are still at work on it' must be revisited when the basilica is finished (about 2034)."
+    },
+    {
+     "claim": "In 2026 its central tower reached 172.5 m, making it the tallest church in the world",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sagrada_Família",
+     "note": "Tower of Jesus Christ reached its full 172.5 m on 20 February 2026 (cross raised); it passed Ulm Minster on 30 October 2025; both sources: 'the tallest church in the world'. No rival church project is under way, so the record is stable."
+    },
+    {
+     "claim": "Context: tallest tower blessed in June 2026, a hundred years after Gaudí's death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sagrada_Família",
+     "note": "Pope Leo XIV blessed and inaugurated the completed tower on 10 June 2026, the centenary of Gaudí's death (10 June 1926)."
+    },
+    {
+     "claim": "Wrong choices Madrid, Seville, Valencia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sagrada_Família",
+     "note": "The basilica is in Barcelona's Eixample; none of the others holds it. Madrid is Spain's capital (context right)."
+    }
+   ]
+  },
+  "e9565a451d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Meteora, monasteries on top of rock pillars rising from the plain of Thessaly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Meteora",
+     "note": "'at the northwestern edge of the Plain of Thessaly', between Kalabaka and Kastraki; 24 monasteries on 'the giant natural pillars', six extant."
+    },
+    {
+     "claim": "'Monks in central Greece'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meteora",
+     "note": "Grokipedia: 'the Thessaly region of central Greece'; Wikipedia: 'in Thessaly, in northwestern Greece'. Thessaly is commonly called central Greece, but Central Greece is also the name of a different region; 'in the middle of mainland Greece' or simply 'in Thessaly' would avoid the clash (optional)."
+    },
+    {
+     "claim": "Rope ladders or hauled up in nets until steps were cut into the rock in the 1920s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meteora",
+     "note": "'retractable ladders, nets, and winches'; 'rope ladders and nets'; Varlaam's 195 steps carved in 1923, the Great Meteoron's in the 1920s, Holy Trinity's in 1925. Wikipedia: steps cut in the 1920s."
+    },
+    {
+     "claim": "Context: once 24 monasteries, six survive; name means 'lofty' or 'suspended in the air'; beside Kalambaka",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Meteora",
+     "note": "Wikipedia 'lofty', 'elevated'; Grokipedia 'suspended in the air' or 'lofty'."
+    },
+    {
+     "claim": "Wrong choices: Mount Athos (peninsula reached only by boat), Delphi (Apollo's sanctuary on Parnassus), Mount Olympus (highest in Greece)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Athos",
+     "note": "Athos: a 50 km peninsula, 20 ruling monasteries, entry 'solely via maritime routes' from Ouranoupoli and Ierissos. Delphi: sanctuary of Apollo on the southern slopes of Mount Parnassus (https://grokipedia.com/page/Delphi). Olympus: 'the highest point in the country at 2,918 meters' (https://grokipedia.com/page/Mount_Olympus). None on rock pillars."
+    }
+   ]
+  },
+  "734468e1dc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Bennelong Point, the Opera House's point on the east side of Sydney Cove",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bennelong_Point",
+     "note": "The point 'forms the eastern flank of Sydney Cove' and is the Opera House's site; Grokipedia: 'immediately east of Sydney Cove'."
+    },
+    {
+     "claim": "Once a little island at high tide; a fort and then a tram depot stood on it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bennelong_Point",
+     "note": "'a tidal island at high tide', joined to the mainland 1818-1821; Fort Macquarie built 1817-1821, demolished about 1890-1901; tram depot from 1902, demolished 1958. Wikipedia the same ('a small tidal island', Fort Macquarie, the Fort Macquarie Tram Depot demolished 1958)."
+    },
+    {
+     "claim": "Wrong choices: Dawes Point and Milsons Point at the bridge's two ends; Kirribilli Point across the harbour on the North Shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge",
+     "note": "'The southern end of the bridge is located at Dawes Point'; 'the northern end at Milsons Point on the lower North Shore'. Kirribilli is on the Lower North Shore, its tip 'directly north of the Sydney Opera House', Admiralty House at Kirribilli Point (https://en.wikipedia.org/wiki/Kirribilli,_New_South_Wales). None is east of Sydney Cove under the Opera House."
+    },
+    {
+     "claim": "Context: named for Woollarawarre Bennelong, a Wangal man whom the British colonists seized in 1789 to speak for them with his people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bennelong",
+     "note": "Wangal clan; seized with Colebee on 25 November 1789 on Phillip's orders 'as part of Phillip's plan to learn the language and customs of the local people'; Grokipedia: so the British could communicate with local Aboriginal groups; Wikipedia's Bennelong Point: 'a cultural interlocutor'. 'To speak for them with his people' is a fair gloss of go-between; a closer wording (optional): 'seized in 1789 so that they could learn his people's language and talk with them'."
+    },
+    {
+     "claim": "Context: in 1790 Governor Arthur Phillip had a brick hut built for him there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bennelong",
+     "note": "Wikipedia's Bennelong page: 'In 1790, Phillip built a hut for him'; Grokipedia: 1790 (other sections 1791); Wikipedia's Bennelong Point page: 'In the early 1790s' a brick hut. Wording that holds for every source (optional): 'in the early 1790s'."
+    }
+   ]
+  },
+  "2abcb3e1d3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: its builders levelled the ridge top",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monte_Albán",
+     "note": "Main Plaza 'was created through artificial levelling of the mountaintop' and covered in white plaster; Grokipedia: 'an artificially leveled ridge, spanning approximately 18 hectares'."
+    },
+    {
+     "claim": "Wrong choices: flat by nature, an old volcano's crater, worn smooth by wind and rain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monte_Albán",
+     "note": "Both sources call the flat top artificial; neither mentions a crater."
+    },
+    {
+     "claim": "'The Zapotec people ruled from Monte Albán for nearly a thousand years'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Monte_Albán",
+     "note": "Sources differ: Wikipedia says the pre-eminent Zapotec centre for 'nearly one thousand years' (founded about 500 BC, largely abandoned by AD 900-1000); Grokipedia says the capital 'for over a millennium', about 500 BCE to 850 CE. 'Nearly' contradicts Grokipedia's 'over'. Wording that holds for both: 'for many centuries' or 'for more than nine hundred years'."
+    },
+    {
+     "claim": "Great plaza about 300 m long; ridge top about 400 m above the valley of Oaxaca, where three valleys meet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monte_Albán",
+     "note": "Plaza about 300 x 150 m (Wikipedia) or 300 x 200 m (Grokipedia): '300 m long' holds for both. About 400 m above the valley floor (both); where the valley's northern, eastern and southern arms meet (Wikipedia; Grokipedia 'the convergence point of the Y-shaped Valley of Oaxaca')."
+    },
+    {
+     "claim": "Context: white plaster; hundreds of terraces down its slopes; Oaxaca City about 9 km to the east; one shared World Heritage listing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monte_Albán",
+     "note": "'several hundred artificial terraces'; the state capital 'about 9 km east of the site' (Grokipedia: the site lies about 9 km west of Oaxaca City, 10 km in its tourism section); joint 1987 listing 'Historic Centre of Oaxaca and Archaeological Site of Monte Albán'."
+    }
+   ]
+  },
+  "a43b0bfb8b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Tower of London; the Crown Jewels are kept there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crown_Jewels_of_the_United_Kingdom",
+     "note": "'kept in the Jewel House at the Tower of London'; Grokipedia: 'Housed securely in the Jewel House at the Tower of London since the 17th century'."
+    },
+    {
+     "claim": "First went on show to paying visitors in 1669",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tower_of_London",
+     "note": "Tower of London: in 1669 the jewels moved into Martin Tower and 'were displayed here for viewing by the paying public'; Crown Jewels page: 'In 1669, the Jewels went on public display for the first time in the Jewel House at the Tower of London', shown 'for a small fee'. Grokipedia's page gives no year (not a contradiction)."
+    },
+    {
+     "claim": "Wrong choices: Westminster Abbey (used, not kept), Buckingham Palace, Hampton Court Palace",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crown_Jewels_of_the_United_Kingdom",
+     "note": "Westminster Abbey has been the 'venue of coronations since 1066' (the medieval Abbey kept the holy relics until the 17th century, but not today, so 'kept there still' rules it out); Buckingham Palace is the sovereign's official London residence and holds no Crown Jewels; Hampton Court is a historic royal palace in Richmond upon Thames (fact sheet's Grokipedia pages). Windsor, where the jewels went in the Second World War, is rightly not a choice."
+    },
+    {
+     "claim": "Context: the Jewel House of the Tower, the old fortress on the north bank of the Thames; monarchs crowned with them in Westminster Abbey; Buckingham Palace the monarch's London home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tower_of_London",
+     "note": "'on the north bank of the River Thames in London'. 'London home' is fair for the official residence (the King has lived mostly at Clarence House during Buckingham Palace's long renovation); 'the monarch's official London home' would be exact (optional)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions checked. WebSearch's allowance was spent (shared per-turn limit), so every fact was read directly with WebFetch: Grokipedia first, then Wikipedia. The Sagrada Família, as of December 2026: still under construction (Wikipedia's infobox, a November 2026 photo; Grokipedia: interior tower work to 2027-2028, full completion about 2034); the Tower of Jesus Christ reached 172.5 m on 20 February 2026 and was blessed by Pope Leo XIV on 10 June 2026; it is the world's tallest church. The question keys Barcelona, never 'unfinished'; its stem's 'they are still at work on it' should be revisited at completion. Figures that differ by source and the wording that holds for all: Pisa's visitors, 'over 5 million' (Wikipedia) or 'over 5 million ... pre-COVID' (Grokipedia), so 'millions of visitors a year'; Pisa's tilt began at the second floor (Wikipedia) or after the third storey (Grokipedia), so 'only its lowest few storeys'; Monte Albán's rule 'nearly one thousand years' (Wikipedia) or 'over a millennium' (Grokipedia), so 'many centuries' or 'more than nine hundred years'; Bennelong's hut 1790 (Wikipedia's Bennelong, Grokipedia) or 'the early 1790s' (Wikipedia's Bennelong Point; Grokipedia also 1791), so 'the early 1790s' if a year is kept; the Monte Albán plaza 300 x 150 m (Wikipedia) or 300 x 200 m (Grokipedia), so '300 m long' as drafted. No errors found. Lane note: the Alhambra context gives the Sierra Nevada's meaning, 'snow-covered', which the fact sheet says T1 the-southwest keys for Nevada; it is not in the stem."
+}

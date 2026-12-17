@@ -466,3 +466,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Provinces (wheat), Norway (farmed salmon), the Ruhr (Zollverein), Murano
   (glass), Coober Pedy (opal). Gauchos, Brazil's coffee, Bordeaux and
   Venezuela's oil are left to cooking, history and the falls unit.
+- **T2 great-cities-and-built-wonders keys:** Corcovado, Venice's wooden
+  piles, Pisa's soft ground, the Sierra Nevada behind the Alhambra,
+  Barcelona (Sagrada Família), Meteora, Bennelong Point, Monte Albán's
+  levelled ridge, the Tower of London (Crown Jewels). A later
+  people-change-the-land unit keying Amsterdam's piles never offers Venice
+  as a wrong choice and never names Venice's piles.

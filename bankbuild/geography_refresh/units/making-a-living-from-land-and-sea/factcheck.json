@@ -1,0 +1,357 @@
+{
+ "unit": "making-a-living-from-land-and-sea",
+ "questions": {
+  "9f444db775": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: soybeans; Brazil grows more soybeans than any other country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Soybean",
+     "note": "FAOSTAT 2019: Brazil 122 Mt (34.6%), US 113, Argentina 49; Brazil the largest producer since 2020 (131 Mt). Grokipedia Agriculture_in_Brazil: 'Brazil leads global soybean production'."
+    },
+    {
+     "claim": "About half of Brazil's soybean harvest grows in the Cerrado",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cerrado",
+     "note": "Grokipedia: about 50% of Brazil's soybean planted area and over half of output (table: >50%). 'About half' holds for both measures. Wikipedia's Cerrado page gives no share (only 'a major production center of grains, mainly soya'); WebSearch allowance was spent, so no third source was read."
+    },
+    {
+     "claim": "Lime spread over the sour (acidic) soil opened the Cerrado, a vast savanna of central Brazil, to large-scale farming",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cerrado",
+     "note": "Wikipedia: 'a vast ecoregion of tropical savanna in central Brazil'; Embrapa found the soil fit for crops with 'appropriate additions of phosphorus and lime'; low pH soils; 25 million tons of lime a year by 2003-04. Grokipedia: lime-based soil correction 'to overcome the Cerrado's acidic, nutrient-poor soils'."
+    },
+    {
+     "claim": "Wrong choices wheat, rice, cocoa: Brazil not the top grower, and none is the Cerrado's half-of-harvest crop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wheat",
+     "note": "Wheat 2024 FAOSTAT: China 140 Mt first, Brazil not in top 7; Brazil imports wheat (Grokipedia). Rice 2023: India and China 207 Mt each (https://en.wikipedia.org/wiki/Rice). Cocoa 2022: Ivory Coast 2.23 Mt first, Brazil 7th (https://en.wikipedia.org/wiki/Cocoa_bean)."
+    },
+    {
+     "claim": "Context: Mato Grosso grows more soybeans than any other Brazilian state",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agriculture_in_Brazil",
+     "note": "'Mato Grosso is the largest producer of soy in Brazil, with 26.9% of the total produced in 2020'."
+    },
+    {
+     "claim": "Context: Cote d'Ivoire grows the most cocoa; India and China the most rice; China the most wheat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cocoa_bean",
+     "note": "All three hold on the FAOSTAT tables (cocoa 2022, rice 2023 with India and China tied at 207 Mt, wheat 2024). 'India and China' names no order, so it survives either leading."
+    }
+   ]
+  },
+  "0689e46aab": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: copper; Chile mines more copper than any other country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Copper_mining_in_Chile",
+     "note": "'Chile is the world's largest producer of copper and has been so uninterruptedly since 1983'. Mine production 2022-24: Chile 5.3 Mt, DR Congo 3.3 Mt (https://en.wikipedia.org/wiki/Lists_of_countries_by_mineral_production); China leads refined copper (12 Mt), so 'mines' is the right verb."
+    },
+    {
+     "claim": "Chuquicamata lies high in the Atacama Desert of northern Chile",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chuquicamata",
+     "note": "Grokipedia: 'situated in the Atacama Desert of northern Chile', about 2,850 m above sea level (Wikipedia the same)."
+    },
+    {
+     "claim": "One of the largest open-pit mines on Earth, more than 4 km long and about 3 km wide",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chuquicamata",
+     "note": "Sources differ on size: Wikipedia 4.3 km long, 3 km wide, 850 m deep (lead) or over 900 m (body); Grokipedia 4.3 km x 3 km x over 850 m (intro) but 4.5 km x 3 km x over 1.1 km (Geographical Setting). 'More than 4 km long and about 3 km wide' holds for all; no depth is keyed (good). Wikipedia calls it the largest by excavated volume ([citation needed]) and second deepest after Bingham Canyon; 'one of the largest' holds."
+    },
+    {
+     "claim": "Wrong choices silver, gold, tin: led by other countries, not Chile",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lists_of_countries_by_mineral_production",
+     "note": "Silver 2024: Mexico 6,300 t, China 3,300 t. Gold 2024: China 380 t, Russia 310 t. Tin 2022/24: China 69,000 t, Indonesia 50,000 t. Context's 'Mexico leads the world in silver, and China in gold and tin' is right."
+    },
+    {
+     "claim": "Context: Chile the leader since 1983, about a quarter of the world's supply",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Copper_mining_in_Chile",
+     "note": "Wikipedia: share fell from 36% (2005) to 24% (2024); Grokipedia: 27% (2021). 'About a quarter' holds for both."
+    },
+    {
+     "claim": "Context: Chuquicamata, beside the town of Calama",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chuquicamata",
+     "note": "Wikipedia 'just outside Calama'; Grokipedia about 15 km north of Calama. 'Beside' is loose for 15 km; 'near the town of Calama' would be tighter (optional)."
+    },
+    {
+     "claim": "Context: 'has been worked as an open pit since 1915'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Chuquicamata",
+     "note": "Open-pit production began in 1915 (both sources). But block-caving underground mining began in 2019 (Grokipedia: 'the formal transition from the historic open pit'; its outlook calls the pit 'exhausted'); Wikipedia says above-ground mining 'remained in place' in May 2021 because of delays and gives no current status. The present perfect implies the pit is still worked today, which no source confirms for 2026. Fix: 'was first worked as an open pit in 1915, and since 2019 its digging has been moving underground'."
+    }
+   ]
+  },
+  "a10a3f3f93": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ecuador; Panama hats are woven there by hand from toquilla straw",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_hat",
+     "note": "Wikipedia: 'the hat has its origin in Ecuador'; Grokipedia: 'produced exclusively in Ecuador, primarily in areas like Montecristi and Cuenca'."
+    },
+    {
+     "claim": "Toquilla straw is cut from a palm-like plant that grows on that country's coast",
+     "result": "ok",
+     "source": "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729",
+     "note": "UNESCO: 'a palm tree characteristic of the Ecuadorian coast'; Grokipedia: Carludovica palmata, a herbaceous plant (Cyclanthaceae) called the toquilla palm, so 'palm-like' is exact. The stem does not say it grows only there (it ranges from Mexico to northern South America), good."
+    },
+    {
+     "claim": "Roosevelt wore one on his 1906 visit to the Panama Canal's building site",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panama_hat",
+     "note": "'in 1906, U.S. President Theodore Roosevelt visited the construction site and was photographed wearing a Panama hat' (Wikipedia the same)."
+    },
+    {
+     "claim": "Named for Panama, the country it was shipped through",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panama_hat",
+     "note": "'The misnomer arose in the 19th century due to the hats' export route through the Isthmus of Panama.' In the 1850s Panama was a province of Colombia (New Granada), a country only from 1903, so 'the country' is true of today's Panama, not of the Panama of the Gold Rush. A child-level simplification that stays true; 'named for Panama, the isthmus it was shipped across' would be exact (optional)."
+    },
+    {
+     "claim": "Wrong choices Mexico, Guatemala, Costa Rica are not the hat's home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_hat",
+     "note": "No source places Panama-hat weaving in any of them; all sources say Ecuador."
+    },
+    {
+     "claim": "Context: Montecristis named after the town of Montecristi; UNESCO 2012; traders sent the hats out through Panama in the 1800s and Gold Rush travellers bought them there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_hat",
+     "note": "'The best quality hats are known as Montecristis, after the town of Montecristi, Ecuador'; added to UNESCO's Intangible Cultural Heritage Lists on 5 December 2012; 'sold to gold prospectors traveling through Panama to California'."
+    }
+   ]
+  },
+  "c9f1e6776e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Grand Banks; shallow waters off south-eastern Newfoundland, among the richest fishing grounds on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grand_Banks_of_Newfoundland",
+     "note": "'a series of underwater plateaus south-east of the island of Newfoundland'; 'one of the world's richest fishing grounds' (Grokipedia: 'a premier global fishing ground')."
+    },
+    {
+     "claim": "Fog often hides them, and icebergs drift through them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Banks_of_Newfoundland",
+     "note": "Grokipedia: 'frequent and dense fog', peaking June to August; roughly 400 to 800 icebergs reach Newfoundland's vicinity each season (April to August). Wikipedia: mixing currents 'often causing extreme foggy conditions'."
+    },
+    {
+     "claim": "Canada stopped cod fishing there in 1992, when the cod had almost disappeared",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Banks_of_Newfoundland",
+     "note": "Moratorium on northern cod announced 2 July 1992 (NAFO divisions 2J3KL, which take in the northern Grand Banks, 3L); northern cod at 1% of historic levels (Wikipedia, Collapse of the Atlantic northwest cod fishery). Wikipedia's Grand Banks lead gives the closure as 1992 to 2024, though its history section says 1993. A fair child-level simplification of the moratorium year."
+    },
+    {
+     "claim": "Wrong choices Georges Bank, the Dogger Bank, the Scotian Shelf are elsewhere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Georges_Bank",
+     "note": "Georges Bank off New England (Cape Cod to Nova Scotia), the Scotian Shelf off Nova Scotia, the Dogger Bank in the southern North Sea off north-east England (fact sheet's sources; none lies off south-eastern Newfoundland). The context's placements are right."
+    },
+    {
+     "claim": "Context: 'only about 15 to 90 m deep'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Grand_Banks_of_Newfoundland",
+     "note": "Sources differ: Wikipedia 15 to 91 m; Grokipedia 'generally between 50 and 300 meters' (intro), 25 to 100 m elsewhere, and 51 to 100 m 'not exceeding 200 meters across most areas' (geology). Fix: drop the figures and say 'shallow undersea banks on North America's continental shelf, far shallower than the open ocean round them', a wording that holds for every source."
+    },
+    {
+     "claim": "Context: 'commercial fishing for cod off Newfoundland opened again only in 2024'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Collapse_of_the_Atlantic_northwest_cod_fishery",
+     "note": "Wikipedia: 'In 1997, the Minister for DFO partly lifted the ban on Canadian cod fishing'; Grokipedia (Collapse page): a 9,000-tonne northern cod TAC in 1999 was 'the first limited reopening' (another section says 1998). What happened in 2024 is that Canada lifted the northern cod moratorium off Newfoundland and Labrador's north and east coasts (Wikipedia: 'lifted the fishing ban for cod off the north and east coasts'; Grokipedia Grand Banks: an 18,000-tonne quota). Fix: 'and in 2024 Canada lifted its long ban on fishing the northern cod off Newfoundland's north and east coasts.'"
+    }
+   ]
+  },
+  "0a3cd41268": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Prairie Provinces; most of Canada's wheat grows there, close to half in Saskatchewan",
+     "result": "ok",
+     "source": "https://www.thecanadianencyclopedia.ca/en/article/wheat",
+     "note": "'Close to half of all Canadian wheat is grown in Saskatchewan, followed by Alberta and Manitoba.' Saskatchewan 16.5 Mt in 2024 (https://grokipedia.com/page/Saskatchewan) of Canada's 35.9 Mt (FAOSTAT 2024, https://en.wikipedia.org/wiki/Wheat), about 46%. Grokipedia's Canadian Prairies page gives only an odd 'over 20% ... by the 1980s' figure; the Encyclopedia and the 2024 tonnages settle 'most'."
+    },
+    {
+     "claim": "Rows of tall wooden grain elevators once stood beside the railway tracks in prairie farm towns, storing the harvest until trains hauled it away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grain_elevator",
+     "note": "Elevator row: 'a row of four or more wood-crib prairie grain elevators', which 'all stood in a row along the railway tracks'; thousands of 'prairie sentinels' torn down from the mid-1990s; two rows survive (Inglis, Manitoba; Warner, Alberta), so 'once stood' is right."
+    },
+    {
+     "claim": "Context: the Prairie Provinces are Alberta, Saskatchewan and Manitoba, Canada's breadbasket",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Canadian_Prairies",
+     "note": "'consist of the provinces of Manitoba, Saskatchewan, and Alberta'; 'Canada's primary breadbasket'."
+    },
+    {
+     "claim": "Context: after Saskatchewan, Alberta and Manitoba grow the most wheat; Ontario far less",
+     "result": "ok",
+     "source": "https://www.thecanadianencyclopedia.ca/en/article/wheat",
+     "note": "Order as the Encyclopedia gives it. Ontario's 'far less' rests on the fact sheet's 2.9 Mt estimate (Grokipedia Central_Canada), not re-read here; it is well under Saskatchewan's 16.5 Mt by any measure."
+    },
+    {
+     "claim": "Wrong choices: the Maritime Provinces, Central Canada, Northern Canada",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_regions_of_Canada",
+     "note": "Central Canada is Ontario and Quebec; the Maritimes New Brunswick, Nova Scotia and Prince Edward Island; Northern Canada the three territories. None grows most of Canada's wheat or holds Saskatchewan."
+    }
+   ]
+  },
+  "0b7ddfd24c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Norway raises more farmed salmon than any other country, more than half of all farmed Atlantic salmon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aquaculture_of_salmonids",
+     "note": "Grokipedia: Norway 'the leading producer', about 1.5 million t of Atlantic salmon in 2023, 'more than 50% of global supply'; Chile second at about 27%. Wikipedia's older figure is for all farmed salmonids (trout included, FAO 2008): Norway 33%, Chile 31% (https://en.wikipedia.org/wiki/Aquaculture_of_salmonids); it still puts Norway first, and the stem's 'more than half' is for Atlantic salmon only, so both hold."
+    },
+    {
+     "claim": "Floating net pens anchored in the sheltered inlets of a long, deeply cut coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aquaculture_of_salmonids",
+     "note": "'floating sea cages or net pens anchored in sheltered bays or fjords along a coast'; the producers' coasts have 'many areas well protected from storms'."
+    },
+    {
+     "claim": "Wrong choices Chile, Scotland, Canada raise less",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aquaculture_of_salmonids",
+     "note": "Chile second (about 27%), Scotland about 200,000 t and Canada over 150,000 t in 2023, against Norway's 1.5 million t. Context's 'Chile comes second' and 'Scotland and Canada ... far less' are right."
+    },
+    {
+     "claim": "Context: Norway's coast about 25,000 km long as it winds in and out of its fjords",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Norway",
+     "note": "Figures vary by what is counted: Wikipedia and Grokipedia give the continental coastline as 25,148 km; with islands 83,281 km (Wikipedia, and the CIA column of https://en.wikipedia.org/wiki/List_of_countries_by_length_of_coastline); the World Resources Institute 53,199 km. 'About 25,000 km ... in and out of its fjords' matches the mainland figure. A wording that holds for every source: 'more than 25,000 km long' (optional)."
+    },
+    {
+     "claim": "Context: Norway pumps oil and gas from under the North Sea, where the Ekofisk field was found in 1969",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ekofisk_oil_field",
+     "note": "Discovered in 1969 by Phillips Petroleum in the Norwegian sector of the central North Sea; production from 1971. (Norway's first find was Balder in 1967, but the context dates only Ekofisk, so it holds.)"
+    }
+   ]
+  },
+  "6a8979398a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Ruhr; more than 5 million people in cities grown into one another",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruhr",
+     "note": "About 5.1 million (5,162,812 in a 2023-era figure); 'seamless merger of over 50 municipalities', polycentric. Wikipedia: cities 'have grown together into a large complex'."
+    },
+    {
+     "claim": "Zollverein, a coal mine in Essen often called the most beautiful coal mine in the world, now a museum and a World Heritage Site; its coal fed the region's steel mills for more than a century",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "Mined 1851 to 23 December 1986 (135 years), over 200 million t of hard coal, mostly for the Ruhr's steel industry; often called 'the most beautiful coal mine in the world'; World Heritage Site since 14 December 2001; the Ruhr Museum opened in its coal washery in 2010."
+    },
+    {
+     "claim": "Context: named for the river along its southern edge; Europe's leading centre of coal and steel; last coal mines closed in 2018",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruhr",
+     "note": "The Ruhr River bounds the region 'to the south and southeast'; 'the continent's premier hub for coal extraction, steel manufacturing, and heavy engineering'; the last underground mines stopped in 2018 (Wikipedia, Coal in Germany: the 2018 end of subsidies 'ended hard coal mining in Germany', https://en.wikipedia.org/wiki/Coal_in_Germany)."
+    },
+    {
+     "claim": "Wrong choice the Saar: near France, coal and steel, about a million people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saarland",
+     "note": "About 992,666 to 1,012,000 people; borders France and Luxembourg; coal and steel dominated until the 1970s (Völklingen Ironworks). 'About a million' holds; well under 5 million, so wrong."
+    },
+    {
+     "claim": "Wrong choices Bavaria (Munich, car factories) and the Black Forest (woods, cuckoo clocks)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black_Forest",
+     "note": "Per the fact sheet's Grokipedia pages (Bavaria: Munich, BMW, Audi; Black Forest: forested range, cuckoo clocks, forestry, tourism); neither is a coal-and-steel region and Zollverein's Essen lies in neither. Not re-read beyond the sheet's quotes: these are well-known, low-risk characterisations."
+    }
+   ]
+  },
+  "61766647bd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Murano; in 1291 Venice's rulers ordered the glass furnaces out of the city for fear of fire to its mostly wooden buildings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Murano",
+     "note": "'In 1291 ... fearing fire and the destruction of the city's mostly wooden buildings'. Grokipedia adds a second reason (guarding the trade's secrets); the stem's 'for fear of fire' is true as one reason."
+    },
+    {
+     "claim": "An island a short boat ride across the lagoon where artisans still blow chandeliers and art glass",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Murano",
+     "note": "About 1.5 km north of Venice; 'glassmaking is still the island's main industry'; known for chandeliers."
+    },
+    {
+     "claim": "Context: Murano a group of small islands joined by bridges about 1.5 km north of Venice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Murano",
+     "note": "'a series of islands linked by bridges in the Venetian Lagoon'; 'about 1.5 km (1 mi) north of Venice'."
+    },
+    {
+     "claim": "Wrong choice Burano: farther out, lace and painted houses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burano",
+     "note": "About 7 to 8 km north-east of Venice, beyond Murano on the vaporetto line; handmade lace and brightly coloured houses."
+    },
+    {
+     "claim": "Wrong choice Torcello: old mosaics of its cathedral",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Torcello",
+     "note": "Byzantine mosaics of the Cathedral (Basilica) of Santa Maria Assunta, a bishop's seat until 1689/1818; no glassmaking."
+    },
+    {
+     "claim": "Wrong choice the Lido: beaches and the Venice Film Festival",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lido_di_Venezia",
+     "note": "Sandy beaches; 'famous for being the seat' of the Venice Film Festival; no glassmaking."
+    }
+   ]
+  },
+  "14646e3975": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Coober Pedy; summer days often past 40 C; dugouts carved into hillsides stay cool all year; some churches underground",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coober_Pedy",
+     "note": "Summer days 'often exceed 40 C'; homes built into hillsides keep a constant temperature (Grokipedia: about 20 to 25 C year-round); underground churches, among them the Serbian Orthodox Church of St Elijah, hewn from the rock in 1991."
+    },
+    {
+     "claim": "'Its miners dig most of the world's gem-quality opal'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Opal",
+     "note": "Wikipedia's Coober Pedy page says it 'supplies most of the world's gem-quality opal', but the sources do not agree on a share: Wikipedia's Opal page gives Australia 95-97% of precious opal and South Australia (several fields, not Coober Pedy alone) about 80%, then says that with Ethiopia's output 'it is difficult to accurately state what proportion of the global supply of opal comes from either country'; Grokipedia's Coober Pedy page gives an ambiguous 'approximately 95% of global opal supply' and says South Australia's output was about half of Australia's in the 1990s (https://grokipedia.com/page/Coober_Pedy). Fix, a wording that holds for every source: 'Its miners dig opal, and it calls itself the opal capital of the world.' (The stem's heat, dugouts and churches already single it out.)"
+    },
+    {
+     "claim": "Wrong choices Broken Hill (silver, lead, zinc) and Kalgoorlie (gold)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Broken_Hill",
+     "note": "Broken Hill: 'one of the world's largest and richest lead-zinc-silver systems', the Line of Lode, far-western NSW; no opal or dugouts. Kalgoorlie: gold since 1893, the Super Pit, Western Australia (https://grokipedia.com/page/Kalgoorlie)."
+    },
+    {
+     "claim": "Context: 'Alice Springs, near the middle of the continent, lives mostly by tourism'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Alice_Springs",
+     "note": "Location right ('near the geographic center of the Australian continent'). But Grokipedia says 'Public sector employment dominates', health care and social assistance is the largest employer (4,842 jobs), Pine Gap employs about 800; tourism is 'substantial' and relied on heavily, never called the main living. Fix: 'and Alice Springs, near the middle of the continent, is a gateway for travellers and a centre of government services, not a mining town.'"
+    },
+    {
+     "claim": "Context: far north of South Australia, about 846 km from Adelaide; calls itself the opal capital of the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coober_Pedy",
+     "note": "About 846 km by road via the Stuart Highway, in the Far North region of South Australia; 'sometimes called the opal capital of the world'. 'Calls itself' is a fair gloss of the town's own slogan."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions checked; WebSearch's allowance was spent at the first query, so every fact was read directly with WebFetch (Grokipedia first, then Wikipedia, UNESCO, The Canadian Encyclopedia). Figures that differ by source and the wording that holds for all: Chuquicamata's pit 4.3 km (Wikipedia, Grokipedia intro) or 4.5 km (Grokipedia body) long, 3 km wide, 850 m, 900 m or 1.1 km deep, so 'more than 4 km long and about 3 km wide' with no depth (as drafted); Chile's copper share 24% (2024, Wikipedia) or 27% (2021, Grokipedia), so 'about a quarter' (as drafted); Grand Banks depths 15-91 m (Wikipedia) or 50-300, 25-100, 51-100 m (Grokipedia), so drop the numbers; Norway's coast 25,148 km mainland, 53,199 km (WRI), 83,281 km with islands, so 'more than 25,000 km'; Coober Pedy's opal share is not settled across sources, so key the town by 'opal capital of the world'. Fixes: the Grand Banks context's 'commercial fishing for cod ... opened again only in 2024' (partial reopenings came in 1997-99; 2024 lifted the northern cod moratorium); Coober Pedy's context 'Alice Springs lives mostly by tourism' (public sector dominates); Chuquicamata's 'has been worked as an open pit since 1915' (underground since 2019; say 'was first worked as an open pit in 1915')."
+}
