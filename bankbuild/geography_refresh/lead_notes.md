@@ -493,3 +493,12 @@ stays the place. T4 stays about 72% US ("keep it").
 - **After a lead trim between finalize and carding,** rebuild the batch's
   packet (`cards packet`) once the card agent is done, so the reader and
   the save see the trimmed contexts (b917 was rebuilt for this).
+- **T3 south-asia-beyond-india keys:** Islamabad (Margalla Hills, Faisal
+  Mosque), Lahore, Nepal (flag; eight of the ten highest peaks), Bhutan
+  (Tiger's Nest), Kandy, the Maldives (lowest country), Bangladesh (delta
+  land, not crowding), the Palk Strait (Adam's Bridge), the Terai. Sri
+  Lanka itself is cooking's key (cinnamon, Ceylon).
+- **T2 where-a-place-is keys:** Gibraltar (Barbary macaques; T1
+  kinds-of-land-and-water's strait context and card no longer name it),
+  Switzerland (Basel's Rhine port as hook), Paraguay (the Trinidad ruins),
+  the Furka/Gotthard, the Strait of Dover; Sicily is "Italy's largest island".
