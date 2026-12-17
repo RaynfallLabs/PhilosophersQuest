@@ -1,0 +1,92 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "ea8867220b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.00 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=231 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "1fa9e3774e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "f853bd3453": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.56 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "84c2d729b3": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "e373ff780a": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "8a51fe5046": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.17 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"kuala lumpur\""
+   ]
+  },
+  "c94e1af627": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"bangkok\""
+   ]
+  },
+  "6e805e44cb": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.70 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "36490b1b7c": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.44 > 1.30"
+   ],
+   "info": [
+    "voice: long(71>70)"
+   ],
+   "flag": []
+  },
+  "a3a238da11": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

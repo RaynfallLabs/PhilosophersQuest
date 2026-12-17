@@ -1,0 +1,127 @@
+{
+ "unit": "south-asia-beyond-india",
+ "questions": {
+  "f87e9cdc38": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The city spread across the plain below those hills': Islamabad sits on the northern edge of the Pothohar Plateau, not on a plain (factcheck.json agrees).",
+     "fix": "'The city spread out below those hills is Pakistan's capital.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'the government worked for a few years from Rawalpindi'. The sources give roughly seven to ten years.",
+     "fix": "'for some years from Rawalpindi'."
+    }
+   ]
+  },
+  "dd52c9e642": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d2d09f0fa8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The stem's 'a low, flat plain laid down by the Ganges and the Brahmaputra on their way to the sea', and the context's 'the Brahmaputra the Jamuna', give away india-and-the-monsoon's final key. That item asks which second great river joins the Ganges near its end so that 'together the two build the largest river delta on Earth' (the Brahmaputra). Anyone who meets this stem first has that answer.",
+     "fix": "Stem: 'About four-fifths of one country is a low, flat plain of river mud, laid down where the Ganges and other great Himalayan rivers near the Bay of Bengal. Some 700 rivers lace its land...' Context: 'Bangladesh lies almost wholly on the delta, where the Ganges is called the Padma; only the hills of the south-east rise to about 1,000 m.' (drop the Jamuna clause). The reverse leak is in unit_notes for the lead."
+    }
+   ]
+  },
+  "ccb3ac06ea": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "high",
+     "what": "Context: 'The other two of the ten, K2 and Nanga Parbat, stand in Pakistan.' Both rise in Gilgit-Baltistan, which Pakistan administers and India claims. The sentence settles Kashmir in the bank's own voice, which the unit's CONTESTED framing note and the lead's ruling forbid (factcheck.json marks it an error). It also hands the-roof-of-the-world's K2 item (on the border of Pakistan and China) a side.",
+     "fix": "'None of the ten stands in Bhutan; the other two, K2 and Nanga Parbat, rise far to the west, in the Karakoram and the western Himalaya.' If a place must be named: '...in the mountain region of Kashmir, which India, Pakistan and China each administer in part.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Context: 'Nepal holds Everest... several of them on its borders with China and India.' This sits on T1 great-mountains' key (Everest on the Nepal-China border): it narrows that item's four choices to the two Nepal pairs. It is a higher-tier mention like those the lead has let stand.",
+     "fix": "List the eight without the border clause: 'Nepal's eight include Everest, Kangchenjunga, Lhotse, Makalu, Cho Oyu, Dhaulagiri, Manaslu and Annapurna.'"
+    }
+   ]
+  },
+  "c7edd0a24f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'since malaria was wiped out there in the 1950s'. Sources say DDT brought malaria near elimination over the 1950s and 1960s; it was not wiped out (factcheck.json marks it an error).",
+     "fix": "'and since DDT spraying drove malaria back in the 1950s and 1960s, it has become Nepal's main farming land.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two wrong choices are thin for a student who has done the same tier's india-and-the-monsoon unit. Its context calls the Deccan a plateau, which the stem's 'lowland' rules out, and it puts the Sundarbans on the sea, not on Nepal's border. Only the Punjab stays fully live.",
+     "fix": "Optional: swap the Deccan for the Thar (a dry lowland of the north-west; it is a T2 stem's place, not a key), so that two wrong choices stay live."
+    }
+   ]
+  },
+  "8cfaa23b38": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "62b0708cc0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'a lake dug in 1807': Wikipedia's infobox gives 1807-1812 (factcheck.json).",
+     "fix": "'beside a lake begun in 1807'."
+    }
+   ]
+  },
+  "3390554a2a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'runs about 48 km across the sea from an island off India almost to an island off Sri Lanka'. Both sources run the chain from Pamban Island to Mannar Island, so 'almost to' puts the gap in the wrong place (factcheck.json).",
+     "fix": "'runs about 48 km across the sea from an island off India to an island off Sri Lanka, almost joining the two countries, in water so shallow that big ships cannot cross it.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Context: 'Ram Setu, the bridge built by Rama's army in the Ramayana' restates history T2's key: how the monkey army gets Rama's men over the water ('They build a bridge across the sea'). It is attributed to tradition and respectful, but it prints another bank's answer.",
+     "fix": "'Hindu tradition links it with the Ramayana and calls it Ram Setu.'"
+    }
+   ]
+  },
+  "35865ef109": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Its land averages only about 1.5 m above the sea, lower than any other country's' states the record as settled. Sources differ: Grokipedia gives a 2 m mean and says only 'one of the lowest', and Wikipedia's list puts Tuvalu at 1.8 m (factcheck.json).",
+     "fix": "'Its land averages only about 1.5 m above the sea, by most counts the lowest of any country.' The wrong choices, all with hills or mountains, stay plainly wrong. Match the hook field."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'its capital crowds onto one island of about 2 square km'. Malé City now spans several islands, Hulhumalé among them, and the item's own context says a new island was built to give it room, so the stem contradicts its context (factcheck.json marks it an error).",
+     "fix": "'and the main island of its capital, Malé, covers only about 2 square km.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'grouped in 26 atolls' uses 'atoll' without teaching it to a 7th grader.",
+     "fix": "'grouped in 26 atolls, rings of coral islands round lagoons'. In the context, 'highest natural ground stands only a few metres above the sea' holds for every source (2.4 m against 5.1 m)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The keys match the lead's list: Islamabad (Margalla Hills, Faisal Mosque), Lahore, Nepal (flag; eight of the ten), Bhutan (Tiger's Nest), Kandy, the Maldives, Bangladesh (delta land, not crowding), the Palk Strait (Adam's Bridge) and the Terai. No answer is keyed twice, and the strands follow the plan (places 6, land 2, climate 1). FRAMING: no stem names Kashmir. The one breach is the Nepal context's 'K2 and Nanga Parbat stand in Pakistan' (high). The India-Pakistan border near Lahore is the settled Punjab line. Sea level (the Maldives) and the floods (Bangladesh) are told plainly, with no alarm. Ruling 4 holds: no latitude or longitude number appears. CROSS-UNIT: (1) The Bangladesh stem and context hand india-and-the-monsoon its Brahmaputra key, and the reverse also holds: india-and-the-monsoon's FINAL contexts give this unit's Bangladesh key, with the Brahmaputra item saying 'Their shared delta covers more than 105,000 square km, mostly in Bangladesh' and the Sundarbans item 'about 60 percent of it lies in Bangladesh'. The lead should trim those two final contexts (for example, 'mostly downstream of the Indian border'). (2) The Nepal context sits close to T1 great-mountains' Everest key (low). (3) The africas-countries Lesotho context says Nepal and Bhutan run down to lowlands below 100 m but does not name the Terai: let stand. (4) South-americas' Brasília context gives Islamabad only as a planned capital laid out from the early 1960s. No stem here says 'built from scratch'. Among the three units judged together, no fact is keyed twice, and neither china nor japan-and-korea hands over a key of this unit. OTHER BANKS: history's Maldive cowries and Ibn Battuta, cooking's cinnamon and Ceylon (no stem ties Sri Lanka to either), economics' Bhutan Bitcoin, animal's Vakkaru parrotfish and the gharial are all unused. The only touch is the Palk context's Ram Setu line (history T2's monkey-army bridge, low). Lahore's Mughal builders and Kandy's Tooth relic appear as hooks only, as the lane note allows. Gate FLAG no_toddler_recall (Islamabad): cleared, since it is a 7th-grade capital carried by its hook, with Karachi and Rawalpindi as the classic mix-ups. SCOPE: Karachi, Dhaka, Kathmandu, Colombo and Malé appear only as hooks or wrong choices. That is acceptable at 9 items, one per country. factcheck.json's errors (the Kashmir line, malaria, Malé) and its wording notes (the Maldives record, Adam's Bridge's reach, Rawalpindi's years, Kandy Lake) are all folded into the issues above."
+}
