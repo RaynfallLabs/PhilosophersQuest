@@ -1,0 +1,417 @@
+{
+ "unit": "climates-of-latin-america",
+ "questions": {
+  "cda5534bea": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Acapulco (a coastal city about 30 m up, Pacific coast of Guerrero) lies in the tierra caliente, the hot lowlands from sea level to about 900 m (3,000 ft), mostly coastal plains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_caliente ; https://en.wikipedia.org/wiki/Acapulco",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: tierra templada (750-1,850 m), tierra fria (about 2,000-3,500 m), tierra helada (tree line to snow line) are all far above a sea-level city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_templada ; https://en.wikipedia.org/wiki/Tierra_fr%C3%ADa ; https://en.wikipedia.org/wiki/Tierra_helada",
+     "note": ""
+    },
+    {
+     "claim": "Mexico City about 2,240 m up, in a highland basin on the central Mexican plateau; averages about 16 C",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mexico_City",
+     "note": ""
+    },
+    {
+     "claim": "A highway runs about 400 km south from Mexico City to Acapulco",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Acapulco ; https://en.wikipedia.org/wiki/Acapulco",
+     "note": "Grokipedia: the Autopista del Sol toll highway runs about 400 km from Mexico City; Wikipedia: Acapulco is 380 km south of Mexico City. Worked from coordinates (19.4N 99.1W to 16.9N 99.9W): south, a little west. Fine."
+    },
+    {
+     "claim": "La Quebrada's divers leap from cliffs 'as high as 35 m'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Acapulco ; https://en.wikipedia.org/wiki/Acapulco ; https://en.wikipedia.org/wiki/La_Quebrada_Cliff_Divers",
+     "note": "Sources disagree on the top height: Grokipedia says platforms up to 35 m; Wikipedia's Acapulco page says dives from 40 m; Wikipedia's La Quebrada Cliff Divers page says 30 or 41 m. 'As high as 35 m' is an upper bound two of three sources exceed. Fix: drop the number ('leap into the sea from high cliffs') or say 'from cliffs about 35 to 40 m high'."
+    },
+    {
+     "claim": "Context: Acapulco averages about 27 C over the year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Acapulco ; https://en.wikipedia.org/wiki/Acapulco",
+     "note": "Grokipedia: about 27.5 C; Wikipedia's table: 27.8 C. 'About 27' passes; 'about 28 C' would match both sources better."
+    },
+    {
+     "claim": "Context: tierra caliente is the hot lowlands where bananas and sugar cane grow; Acapulco at the foot of the mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_caliente ; https://grokipedia.com/page/Acapulco",
+     "note": "Grokipedia: elevations start at sea level and ascend sharply inland."
+    },
+    {
+     "claim": "Context: tierra templada on the middle slopes; tierra helada the highest land, above the last trees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_templada ; https://en.wikipedia.org/wiki/Tierra_helada",
+     "note": ""
+    }
+   ]
+  },
+  "d10ce47531": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Hook: the jalapeno takes its name from Xalapa (Jalapa), Veracruz",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jalape%C3%B1o",
+     "note": "Nahuatl xalapenoh, 'from Xalapa'."
+    },
+    {
+     "claim": "Xalapa is the capital of Veracruz, about 1,400 m up in the Sierra Madre Oriental, amid coffee-growing hills",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xalapa",
+     "note": ""
+    },
+    {
+     "claim": "Key: Xalapa lies in the tierra templada (750-1,850 m near the equator, coffee a main cash crop)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_templada",
+     "note": "Wikipedia names Xalapa as its example city of the tierra templada."
+    },
+    {
+     "claim": "Wrong choices: tierra caliente (below about 900 m), tierra fria (about 2,000-3,500 m), tierra helada (above the tree line) do not fit a city at 1,400 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_caliente ; https://en.wikipedia.org/wiki/Tierra_fr%C3%ADa ; https://en.wikipedia.org/wiki/Tierra_helada",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Veracruz is Mexico's leading grower of coffee'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Veracruz ; https://grokipedia.com/page/Chiapas ; https://en.wikipedia.org/wiki/Chiapas ; https://en.wikipedia.org/wiki/Veracruz",
+     "note": "Chiapas, not Veracruz, grows the most coffee in Mexico. Grokipedia: Chiapas about 37-41% of Mexico's output, Veracruz about 24%; Wikipedia's Chiapas page: Chiapas about 60%. (Only Wikipedia's Veracruz page claims Veracruz leads, and its own coffee page calls Chiapas the major coffee region.) Fix: 'Veracruz is one of Mexico's great coffee states, its coffee raised mostly in its mountains, and it leads the country in sugar cane, a crop of the hot tierra caliente below'."
+    },
+    {
+     "claim": "Context: Veracruz leads Mexico in sugar cane, a crop of the hot lowlands; most of its coffee is grown in the mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Veracruz ; https://en.wikipedia.org/wiki/Veracruz",
+     "note": "Grokipedia: sugarcane dominates the coastal plains, where Veracruz leads national production."
+    },
+    {
+     "claim": "Context: the cooler tierra fria lies higher, on the plateau",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_fr%C3%ADa ; https://grokipedia.com/page/Mexico_City",
+     "note": ""
+    }
+   ]
+  },
+  "3cc158b66e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Bogota lies about 500 km north of the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bogot%C3%A1",
+     "note": "About 4.6 degrees N x 111 km = about 510 km (worked out again)."
+    },
+    {
+     "claim": "Bogota is about 2,640 m up on a high plateau of the Andes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bogot%C3%A1",
+     "note": ""
+    },
+    {
+     "claim": "The average temperature stays near 14 C in every month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bogot%C3%A1",
+     "note": "El Dorado 1991-2020 monthly means 13.6 to 14.3 C (year 13.9); the national observatory 14.1 to 15.0 C (year 14.5)."
+    },
+    {
+     "claim": "Key: Bogota lies in the tierra fria (about 2,000-3,500 m; potatoes, wheat, barley)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_fr%C3%ADa",
+     "note": "Wikipedia names Bogota (2,640 m) as the zone's most notable city."
+    },
+    {
+     "claim": "Wrong choices: tierra templada (750-1,850 m), tierra caliente (below about 900 m), tierra helada (above the tree line, about 3,500 m) do not fit 2,640 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_templada ; https://en.wikipedia.org/wiki/Tierra_helada",
+     "note": ""
+    },
+    {
+     "claim": "Context: its height, not its distance from the equator, keeps it cool; coffee slopes of the tierra templada below, the treeless tierra helada above",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_fr%C3%ADa ; https://en.wikipedia.org/wiki/Tierra_templada",
+     "note": ""
+    }
+   ]
+  },
+  "a2c864aed8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the paramo, the cold, foggy grassland of the northern Andes above the continuous tree line and below the permanent snow line, with frost year-round, mostly at night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/P%C3%A1ramo",
+     "note": ""
+    },
+    {
+     "claim": "Frailejones (Espeletia) have dense spirals of hairy leaves and grow in the paramos",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Espeletia ; https://grokipedia.com/page/P%C3%A1ramo",
+     "note": "Wikipedia: 'succulent hairy leaves disposed in a dense spiral pattern'."
+    },
+    {
+     "claim": "Sumapaz is the largest paramo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sumapaz_P%C3%A1ramo ; https://es.wikipedia.org/wiki/P%C3%A1ramo_de_Sumapaz ; https://en.wikipedia.org/wiki/Bogot%C3%A1",
+     "note": "'Considered the largest paramo ecosystem in the world' (English Wikipedia); 'el paramo mas grande del mundo' (Spanish Wikipedia)."
+    },
+    {
+     "claim": "Stem: Sumapaz 'lies south of Bogota, inside the capital's own district'",
+     "result": "error",
+     "source": "https://es.wikipedia.org/wiki/P%C3%A1ramo_de_Sumapaz ; https://en.wikipedia.org/wiki/Sumapaz ; https://en.wikipedia.org/wiki/Sumapaz_P%C3%A1ramo",
+     "note": "Only part of it does. The Sumapaz Paramo spans the departments of Cundinamarca, Meta and Huila as well as the Sumapaz locality of the Capital District (Spanish Wikipedia); the paramo is about 178,000 ha (English Wikipedia; Spanish gives 333,420 ha), while the whole Sumapaz locality is about 78,000 ha (781 km2), with the paramo covering most of the locality. Fix: 'Its largest stretch, Sumapaz, lies south of Bogota and reaches into the capital's own district' (or 'part of it lies inside the capital's own district')."
+    },
+    {
+     "claim": "Wrong choice: the puna is the drier high grassland of the central Andes (southern Peru, western Bolivia, northern Chile, north-western Argentina), not in Colombia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Puna_grassland",
+     "note": "Cold, arid to semi-arid; about 15 to 25 degrees south. Not defensible for Colombia's foggy heights with frailejones."
+    },
+    {
+     "claim": "Wrong choice: the tierra fria lies lower, below the last trees (about 2,000-3,500 m)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tierra_fr%C3%ADa",
+     "note": "Wikipedia: beyond the tierra fria lie the suni, puna or paramos, between the tree line and the snow line."
+    },
+    {
+     "claim": "Wrong choice: the steppe is a temperate dry grassland, the largest the Eurasian Steppe from Eastern Europe through Central Asia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Steppe",
+     "note": ""
+    },
+    {
+     "claim": "Context: the paramo spreads over the northern Andes of Colombia, Ecuador and Venezuela, with fog and night frosts all year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/P%C3%A1ramo",
+     "note": "Grokipedia adds northern Peru; the context's list is not exclusive, so it stands."
+    },
+    {
+     "claim": "Context: paramo streams such as Chingaza's give Bogota most of its water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/P%C3%A1ramo",
+     "note": "'Paramo catchments such as Chingaza provide 70-80% of the city's water supply'."
+    }
+   ]
+  },
+  "10bc829ee6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Monteverde; Quaker families (11) from Fairhope, Alabama, settled there in 1951 and protected a watershed of forest on their land, which later helped found the reserve (1972)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monteverde_Cloud_Forest_Reserve ; https://en.wikipedia.org/wiki/Monteverde_Cloud_Forest_Reserve",
+     "note": ""
+    },
+    {
+     "claim": "Monteverde lies in Costa Rica's Tilaran mountains (Cordillera de Tilaran); north-east trade winds carry moisture from the Caribbean up over the mountains as persistent cloud",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monteverde_Cloud_Forest_Reserve",
+     "note": ""
+    },
+    {
+     "claim": "Orchids crowd the branches; epiphytes make up almost a third of the flora",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monteverde_Cloud_Forest_Reserve ; https://grokipedia.com/page/Monteverde_Cloud_Forest_Reserve",
+     "note": "Epiphytes 29% of the flora (878 species); over 450-500 orchid species."
+    },
+    {
+     "claim": "Context: about 1,250 to 1,660 m up along the Continental Divide; visitors cross on hanging bridges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monteverde_Cloud_Forest_Reserve ; https://en.wikipedia.org/wiki/Monteverde_Cloud_Forest_Reserve",
+     "note": "Suspension bridges on the reserve's trails."
+    },
+    {
+     "claim": "Wrong choices: Tortuguero (Caribbean coast, lowland rainforest, up to about 119 m) and Manuel Antonio (central Pacific coast, lowland forest, up to about 160 m) are lowland forests beside the sea; none of the three is in the Tilaran mountains or Quaker-settled",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tortuguero_National_Park ; https://grokipedia.com/page/Manuel_Antonio_National_Park",
+     "note": ""
+    },
+    {
+     "claim": "Context: Corcovado is a lowland rainforest beside the sea",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Corcovado_National_Park ; https://en.wikipedia.org/wiki/Corcovado_National_Park",
+     "note": "Mostly true, but not wholly: Grokipedia lists among its 13 ecosystems 'low-altitude cloud forests' and premontane forest (it rises to 782 m); Wikipedia lists montane forest (more than half the park) and cloud forest. Corcovado is still no defensible answer (Osa Peninsula, Pacific side, no Quakers, not Tilaran). Fix the context: 'Tortuguero, Corcovado and Manuel Antonio are mostly lowland rainforests beside the sea', or swap Corcovado for a purely lowland park (e.g. Cahuita, after checking it)."
+    }
+   ]
+  },
+  "c63331330b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The llanos are grassland savanna with scattered trees east of the Andes in eastern Colombia and Venezuela",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Llanos ; https://en.wikipedia.org/wiki/Llanos",
+     "note": "About 570,000 km2 across eastern Colombia and central-northern Venezuela."
+    },
+    {
+     "claim": "Key: floods in the wet season, then months of dry weather",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Llanos ; https://en.wikipedia.org/wiki/Llanos",
+     "note": "Wet May (Wikipedia: April) to November with widespread flooding; dry December to April (Wikipedia: March)."
+    },
+    {
+     "claim": "Wrong choices: rain every month (there is a pronounced dry season); hot summers and cool frosty winters (temperatures vary only 1-2 C through the year, mean about 27 C); cold strong winds with little rain (it is hot and wet half the year)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Llanos ; https://en.wikipedia.org/wiki/Llanos",
+     "note": ""
+    },
+    {
+     "claim": "Context: warm all year; rains from about April or May to November; parts flood up to about a metre; dry from December to about March",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Llanos ; https://grokipedia.com/page/Llanos",
+     "note": "Wikipedia: 'parts of the Llanos can flood up to a meter'."
+    },
+    {
+     "claim": "Context: the pampas have hot summers and cool winters with some frost; Patagonia stays cold, windy and dry",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pampas ; https://en.wikipedia.org/wiki/Pampas ; https://grokipedia.com/page/Patagonia",
+     "note": "See the pampero question's checks; true as stated (lane point in unit_notes: the context places the pampas in Argentina)."
+    }
+   ]
+  },
+  "7137090161": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Lima is Peru's capital on the Pacific coast and one of the largest desert cities on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lima",
+     "note": "'Lima is the world's third largest desert city, after Karachi, Pakistan, and Cairo, Egypt.' The stem's 'one of the largest' survives a change of rank."
+    },
+    {
+     "claim": "Almost no rain falls there in most years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lima ; https://en.wikipedia.org/wiki/Lima",
+     "note": "Grokipedia: under 10 mm a year; Wikipedia: 10-30 mm on the coast, 10-60 mm inland."
+    },
+    {
+     "claim": "Key: the garua, the grey mist and drizzle under months of overcast sky",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lima ; https://grokipedia.com/page/Lima",
+     "note": "Wikipedia: 'Persistent morning drizzle (garua) frequently occurs from June through September'; long 10-15-day stretches of dark overcast skies. Grokipedia: a persistent stratocumulus fog layer; overcast up to 90% of the time in winter."
+    },
+    {
+     "claim": "Wrong choice: the norte is a cold northerly winter wind on the Veracruz (Gulf) coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Veracruz_(city)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the zonda is a hot, dry foehn wind off the Andes' eastern slope in western Argentina (La Rioja, San Juan, northern Mendoza)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zonda_wind",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the sudestada is a stormy south-east wind of the Rio de la Plata (Argentina and Uruguay)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sudestada",
+     "note": ""
+    },
+    {
+     "claim": "Context: the garua hangs over Lima from about June to September; only a few millimetres to a few centimetres of rain a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lima ; https://grokipedia.com/page/Lima",
+     "note": "Grokipedia also gives May-October or May-November in other sections; 'about June to September' matches the climate sections of both."
+    }
+   ]
+  },
+  "2c1b6cfc07": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Buenos Aires stands on flat grassland (the pampas) in eastern Argentina; summers hot and humid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Buenos_Aires",
+     "note": "Summer highs 28-30 C, humidity often above 70%; 'flat, low-lying terrain within the Pampas plains, a vast grassland region'. (Lane point on naming the pampas round Buenos Aires: see unit_notes.)"
+    },
+    {
+     "claim": "Key: the pampero, a burst of cold polar air from the west, south-west or south, often arriving as a squall line, followed by a marked drop in temperature",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pampero_(wind) ; https://grokipedia.com/page/Buenos_Aires",
+     "note": "Grokipedia: gusts up to 100 km/h, drops of 10-15 C within hours."
+    },
+    {
+     "claim": "Context: people in Buenos Aires welcome its summer storms for ending the heat and humidity",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pampero_(wind)",
+     "note": "'A welcome feature' near Buenos Aires, ending long stretches of high humidity and extreme heat."
+    },
+    {
+     "claim": "Wrong choice: the zonda is a hot, dry wind off the Andes (not cold, not from the south-west behind storms)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zonda_wind",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the sudestada is a wet south-east wind of the Rio de la Plata, not a south-west wind behind a squall line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sudestada ; https://grokipedia.com/page/Buenos_Aires",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the chinook is a warm wind of western North America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chinook_wind",
+     "note": ""
+    }
+   ]
+  },
+  "e4cabd85a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Aruba, a hot, semi-arid island with cactus forests (mondi) and divi-divi trees",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aruba ; https://en.wikipedia.org/wiki/Aruba",
+     "note": ""
+    },
+    {
+     "claim": "The divi-divi is contorted by the trade winds on exposed sites; trade winds blow steadily over Aruba",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Libidibia_coriaria ; https://grokipedia.com/page/Aruba",
+     "note": "Wikipedia's 'very common on Aruba' line is tagged citation needed, but Grokipedia's Aruba page names divi-divi (watapana) among the island's plants."
+    },
+    {
+     "claim": "The Caribbean hurricane season runs June to November",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atlantic_hurricane_season",
+     "note": "Officially 1 June to 30 November; the Atlantic basin includes the Caribbean Sea."
+    },
+    {
+     "claim": "Hurricanes seldom strike Aruba, which lies south of the main hurricane belt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aruba",
+     "note": "'South of the main Caribbean hurricane belt'; significant damage about once a century."
+    },
+    {
+     "claim": "Wrong choices: Jamaica (Gilbert landfall 12 September 1988), Dominica (Maria, Category 5, 18 September 2017 local time) and Puerto Rico (Maria, Category 4, 20 September 2017) lie in the storms' path",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hurricane_Gilbert ; https://en.wikipedia.org/wiki/Hurricane_Maria",
+     "note": "The context's order (Dominica, then Puerto Rico) is right."
+    },
+    {
+     "claim": "Context: Aruba lies about 20 to 30 km off Venezuela's coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aruba ; https://en.wikipedia.org/wiki/Aruba",
+     "note": "Grokipedia: 19.5 or about 25 km from the Paraguana Peninsula; Wikipedia: 29 km."
+    },
+    {
+     "claim": "Context: Aruba gets well under 700 mm of rain a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aruba ; https://en.wikipedia.org/wiki/Aruba",
+     "note": "Grokipedia: 450-650 mm (other sections 426-678 mm); Wikipedia: about 500 mm."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Facts: 9 questions, 5 ok, 2 errors (Veracruz is not Mexico's leading coffee grower, Chiapas is; Sumapaz lies only partly inside Bogota's district), 2 uncertain (La Quebrada's cliff height, 35 m against 40-41 m in Wikipedia; Corcovado called lowland though it holds some cloud and montane forest). Lane point for the reviser (not a fact error): lead_notes (falls-and-plains ruling) say this unit does not place the pampas round Buenos Aires or in Argentina. The llanos context says 'The pampas of Argentina', and the pampero question's stem puts Buenos Aires 'on the flat grasslands of eastern Argentina' with a context in which the pampero 'sweeps across the pampas'. Fix: drop 'of Argentina' in the llanos context (e.g. 'The pampas farther south have hot summers...') and in the pampero context say 'sweeps across the plains' (or keep 'pampas' but not beside Buenos Aires). WebSearch's allowance was used up at this check's first search; every claim was checked by WebFetch on direct Grokipedia and Wikipedia pages (Britannica refused fetches). The CIA World Factbook was not used."
+}

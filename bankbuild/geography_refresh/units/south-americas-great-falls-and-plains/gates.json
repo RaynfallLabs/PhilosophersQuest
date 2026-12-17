@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "6d49f27c4c": {
@@ -26,7 +26,7 @@
    ],
    "flag": []
   },
-  "b2828c0499": {
+  "012331dcda": {
    "fail": [],
    "warn": [
     "place_anchor_check: soft-warn: place_anchor_check: stem names \"Catatumbo River\" without geographic anchor"
@@ -34,7 +34,7 @@
    "info": [],
    "flag": []
   },
-  "5fd9901560": {
+  "3a279b5cc2": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -48,12 +48,14 @@
    "info": [],
    "flag": []
   },
-  "facefc46f8": {
+  "92e2343734": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.56 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: long(56>55)"
+   ],
    "flag": []
   },
   "22882a22d0": {
@@ -64,13 +66,13 @@
    "info": [],
    "flag": []
   },
-  "2235a7aea1": {
+  "6ca353ce92": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.33 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.11 > 1.30"
    ],
    "info": [
-    "voice: long(63>55)"
+    "voice: long(58>55)"
    ],
    "flag": []
   }
