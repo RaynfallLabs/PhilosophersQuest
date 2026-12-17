@@ -1,0 +1,70 @@
+{
+ "unit": "the-southeast",
+ "questions": {
+  "6b4b4f8dd6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "b03564d155": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e9f6921f81": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The wrong choices 'Cape Cod' and 'Cape May', with the context's 'Cape Cod is in Massachusetts', hand over the-northeast's key: 882383b6b3 describes a narrow, sandy arm of land jutting from the coast of Massachusetts and asks its name (Cape Cod). The two units also share two of their four cape choices, so each cape question teaches the other's lures.",
+     "fix": "Draw the wrong choices from southern capes no unit keys, each sourced first: keep 'Cape Fear' and add 'Cape Sable' (the southern tip of mainland Florida) and 'Cape Romain' (South Carolina). Context: 'Cape Canaveral juts into the Atlantic from the middle of Florida's east coast, with the Kennedy Space Center beside it on Merritt Island. Cape Sable is the southern tip of mainland Florida, Cape Romain lies on the coast of South Carolina, and Cape Fear is in North Carolina.' Avoid Cape Hatteras and Cape Lookout: both stand on the Outer Banks this unit keys."
+    }
+   ]
+  },
+  "fa00fd95dd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The whole hook is a drink's origin (Coca-Cola first sold there in 1886), which is cooking's kind of fact (a food and its origins). It is allowed, because cooking keys no Coca-Cola or Atlanta fact (I searched), but the config lets a food be only a city's minor hook, and here it carries the question alone.",
+     "fix": "Lead with a place hook and keep Coca-Cola second: 'Georgia's capital, also its biggest city, stands in the rolling Piedmont hills of the state's north. Coca-Cola was first sold at a drugstore there in 1886, and the company still has its headquarters in the city. Which city is it?' (F12, F13)"
+    }
+   ]
+  },
+  "498568a8ec": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a98c97f82a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "10ff2d3274": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "143c5c943d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The bayou hook alone fits all four choices (the context itself says Mississippi, Alabama and Florida have bayous too), so the parish clause decides the question. The scope chose the bayous as Louisiana's hook, and what is really tested is a county-name fact. It works: exactly one choice is right.",
+     "fix": "No change needed. Optional: keep both clues but make the parishes the second, plainer hook, as now."
+    }
+   ]
+  },
+  "4ad86d17a8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Gate FLAG checked and cleared: 'the Mississippi' is a famous name, but that New Orleans stands on it is the G5.P5 line's own fact, the stem carries the Crescent City hook, and the Missouri, the Ohio and the Tennessee are the real mix-ups. One caution: the regions pilot's final Gateway Arch context says 'Memphis, New Orleans and Minneapolis are Mississippi River cities too', so a player who has read it can answer from it.",
+     "fix": "No change needed here. The pilot's context is the lead's to trim if it is reopened."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts, no answer keyed twice; strand mix matches the plan (places 6, land 2, people 1); every point of the scope is keyed (Tallahassee, Key West, Cape Canaveral, Atlanta, Nashville, Mammoth Cave's Kentucky, the Outer Banks with Cape Hatteras, Louisiana's bayous, New Orleans on the Mississippi). Every stem carries a hook; no keyed latitude or longitude; no alarm in the moved-lighthouse question. Lanes: no other bank keys or gives in a stem any key here. History keys the Wright brothers at Kitty Hawk and Apollo 11's Florida launch, and neither is used beyond 'the Moon rockets rose'; cooking's gumbo stems mention a Cajun cook 'on the bayou' but never key Louisiana by it. CROSS-UNIT, the three units judged together: (1) the Canaveral question's Cape Cod and Cape May choices and its context hand over the-northeast's Cape Cod key (e9f6921f81, medium); (2) the-northeast's Cape Cod question names Cape Hatteras and the Outer Banks, this unit's key, flagged there (882383b6b3); (3) nothing in the-midwest names New Orleans, so its Mississippi stems (Lake Itasca, Iowa) do not hand over 4ad86d17a8; (4) Augusta is a wrong choice here while the-northeast's context names Augusta as Maine's capital: two real cities, an honest lure. The gate's Kentucky collision is with T4 lines-on-the-land's Kentucky Bend, a different fact. FOR THE LEAD (higher tiers, not this reviser's to fix): T4 north-americas-borderlands plans to key Cuba as 'about 90 miles south of Key West', but history's Cuban Missile Crisis stem ('Cuba, only 90 miles off Florida') and this unit's Key West hook already give it, so that unit needs another Cuba fact. T4 americas-coasts-harbors-and-islands plans the Florida Keys 'strung on the Overseas Highway', which this unit's Key West stem and context already teach, so it should key the Seven Mile Bridge or another new fact. The fact-checker's two context errors (Key West 'at the end of' the Keys; Mammoth's one-and-a-half-times ratio) are in factcheck.json, not repeated here."
+}

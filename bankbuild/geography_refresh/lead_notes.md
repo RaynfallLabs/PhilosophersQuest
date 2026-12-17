@@ -235,3 +235,20 @@ stays the place. T4 stays about 72% US ("keep it").
 - **the-southeast** keys the Outer Banks (North Carolina's barrier islands, Cape
   Hatteras). the-northeast's Cape Cod context must not name Cape Hatteras or
   the Outer Banks (its reviser fixes this).
+- **Carter Lake (T4 lines-on-the-land) stands** beside the Midwest's Iowa
+  question (2026-12-16): T1 keys Iowa as the state framed by the Mississippi
+  and the Missouri; T4 keys the Missouri as the river that jumped its bed while
+  the border stayed. A higher tier may key what a lower tier only names in a
+  stem when the lesson is new. Cross-unit keys the region judge found: the
+  Southeast's Canaveral context must not name Cape Cod (the Northeast keys it);
+  the Midwest's Badlands context must not put the Black Hills in South Dakota
+  (its Rushmore question keys the state); Detroit as the Motor City is
+  where-americans-live-and-work's, Ellis Island's numbers are T5
+  why-people-move's (name the island as a hook only).
+- **the-southeast** keys Kentucky by Mammoth Cave: the-southwest's Carlsbad
+  context must not name Kentucky as Mammoth Cave's state (its reviser fixes
+  this).
+- **State capitals are geography's own at T1** (G5.P8, Brandon's capitals
+  ruling): another bank's stem that names a capital in passing (economics'
+  lawmakers in Sacramento, a grammar stem's "state CAPITOL") does not block the
+  key. Another bank's KEY still does.

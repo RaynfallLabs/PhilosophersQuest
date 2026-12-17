@@ -1,0 +1,96 @@
+{
+ "unit": "the-northeast",
+ "questions": {
+  "4c5d2fb258": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices are near-dead. The stem names all six states, every one of them in the country's north-eastern corner, so a 5th grader who knows where Maine or Massachusetts lies drops 'the Midwest' and 'the Southeast' at once (the regions pilot, already final, keys Maine and Vermont as the Northeast). They are also a different kind of choice: two of the five big regions set against two sub-regions of the Northeast. Only 'the Mid-Atlantic' stays live, so the question is a coin toss between two names.",
+     "fix": "Ask which state is one of the six, with the Mid-Atlantic as the lure: 'Each fall, crowds of visitors called leaf peepers drive the back roads of New England's six states to see the hillsides blaze red, orange and gold. Which of these states is one of the six?' Key 'New Hampshire' (or 'Connecticut') against 'New York', 'New Jersey' and 'Pennsylvania', the three Mid-Atlantic states and the real mix-up (F1, F3). Key neither Maine nor Vermont: the regions pilot's final context already names both as New England states. If the key stays 'New England', replace the Midwest and the Southeast with choices a child could place in the north-east."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context's last clause, 'the two groups together make up the Northeast', restates the regions pilot's key (Maine and Vermont in the Northeast). It is hard to avoid in a Northeast unit, but it is not needed here.",
+     "fix": "End the context at '... make up the Mid-Atlantic.'"
+    }
+   ]
+  },
+  "c5e558aa10": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The first-sunrise clause lets a child answer from Maine's place at the north-eastern corner alone (the regions pilot's final context says so), so whether Acadia is in Maine is barely tested. It is acceptable: the corner is a 5th-grade fact, and the sunrise is the memorable part.",
+     "fix": "No change needed."
+    }
+   ]
+  },
+  "67f39c888e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'the only state capital with no McDonald's' is the exact clause the lead's notes rule out ('Facts a shop or a census can undo'): it is true today, but one new shop ends it. The question has two lasting hooks without it.",
+     "fix": "'Vermont's capital, a city of only about 8,000 people among the Green Mountains, is the smallest state capital in the country. On the gold dome of its State House stands a statue of Ceres, the Roman goddess of farming. Which city is it?' (F7, F9)"
+    }
+   ]
+  },
+  "ac4e16c836": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7ad2936e2a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "29737a2aec": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'the red-brick Independence Hall in view just behind it' gives a second, better-known way to Philadelphia: many 5th graders know Independence Hall's city from the Revolution before they know the bell's. The bell's own fame then matters less.",
+     "fix": "Describe the building without its name in the stem: '... with a red-brick hall and its tall white tower in view just behind it' (F28), and name Independence Hall in the context, which already does."
+    }
+   ]
+  },
+  "882383b6b3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The wrong choice 'Cape Hatteras' and the context's 'Cape Hatteras lies on North Carolina's Outer Banks' hand over the-southeast's key: 10ff2d3274 names the Cape Hatteras Lighthouse and asks which chain of islands it stands on. The lead's notes rule this out by name. The choice list also shares Cape May with the-southeast's Cape Canaveral question, so each cape question teaches the other's lures (see e9f6921f81 in the-southeast).",
+     "fix": "Replace 'Cape Hatteras' with a real cape no unit keys, sourced first, such as 'Cape Henlopen' (Delaware, across the mouth of Delaware Bay from Cape May) or 'Cape Elizabeth' (Maine). Context: '... Cape Ann is a small rocky cape north of Boston, Cape May is the southern tip of New Jersey, and Cape Henlopen faces it across the mouth of Delaware Bay.' Name neither Cape Hatteras nor the Outer Banks anywhere in this unit."
+    }
+   ]
+  },
+  "c1249607e7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2d590f61e2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's second sentence, 'Nearby Ellis Island was the station where more than 12 million immigrants entered the country between 1892 and 1954', states the key that T5 why-people-move plans for its places question (units.json: 'Ellis Island in New York harbour, through which about 12 million immigrants passed between 1892 and 1954'). That writer's overlap check lists other units' keys, not their contexts, so the repeat would go unseen.",
+     "fix": "Drop the sentence: 'The statue stands on Liberty Island in New York Harbor, a little over a mile from Manhattan, in the biggest city in the United States.' If a second sentence is wanted, use one about the statue itself (F18: copper sheeting, 151 feet from base to torch)."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "The Statue of Liberty's city is one of the best-known facts a young child has (K-2 symbols units teach the statue with New York), so nearly every player gets it. It is acceptable at T1 as the scope's people question, because the immigrant hook teaches something and Boston, Philadelphia and Baltimore are honest harbor-city lures.",
+     "fix": "No change needed. Do not move the key to Ellis Island: that is T5's."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts, no answer keyed twice; strand mix matches the plan (places 6, land 2, people 1); every point of the scope is keyed (New England's six, Maine by Acadia, Montpelier, Boston, Albany, Philadelphia by the Liberty Bell, Cape Cod, the Hudson, New York City by the Statue). Every stem carries a hook; no keyed latitude or longitude; no framing problem. No other bank keys or gives in a stem any of these facts: I searched every other bank's stems, answers and choices for the Statue, the Liberty Bell, Independence Hall, the Freedom Trail, Acadia, Cadillac Mountain, Montpelier, Albany's Capitol, Lake Tear of the Clouds, the Adirondacks and Cape Cod (history's Franklin question names Independence Hall only for its lightning rod; economics keys Maine by lobster gangs, which no stem here uses). CROSS-UNIT, the three units judged together: (1) the Cape Cod question's Cape Hatteras choice and context hand over the-southeast's Outer Banks key (882383b6b3, medium); (2) the-southeast's Cape Canaveral context, 'Cape Cod is in Massachusetts', hands over this unit's Cape Cod key, flagged there (e9f6921f81); (3) Springfield, Massachusetts, is a wrong choice in the Boston question while the-midwest keys Springfield, Illinois: two real cities, an honest lure, not a leak; (4) Augusta (Maine's capital, named in the Montpelier context) is a wrong choice in the-southeast's Atlanta question as Georgia's Augusta: also honest. FINAL UNITS' CONTEXTS that already state keys of this unit (the lead's call, not this reviser's): the regions pilot's Northeast context names Maine and Vermont as 'two of New England's six states' (so the fix for 4c5d2fb258 keys neither) and Maine as the north-eastern corner; our-neighbours-canada-and-mexico's St. Lawrence context says 'The Hudson flows south to New York', close to c1249607e7's key. The Statue context's Ellis Island line is T5 why-people-move's planned key (2d590f61e2, medium). The fact-checker's soft numbers on Cape Cod (dune height, lighthouse count) are in factcheck.json, not repeated here."
+}

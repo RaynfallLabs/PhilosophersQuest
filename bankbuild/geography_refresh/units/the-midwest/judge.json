@@ -1,0 +1,82 @@
+{
+ "unit": "the-midwest",
+ "questions": {
+  "6e788cf2b4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ae06a88038": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0203b2998e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6448813c0f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "328d6f01ca": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'Detroit in Michigan is the Motor City' states a planned key of T1 where-americans-live-and-work (its scope: 'Detroit, the Motor City, where America's car companies grew'; the writer's own F20 says that unit keys it). Detroit is not one of this unit's places, so that writer's overlap check will not show this context, and the repeat would go unseen.",
+     "fix": "'The Indianapolis 500 is run near Indianapolis, Indiana's capital, on a track paved with 3.2 million bricks in 1909; a strip one yard wide still shows at the finish line. Michigan, Ohio and Illinois are Indiana's neighbours, but the 500 belongs to Indiana.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The track lies a few miles west of the downtown of the state's capital city' adds nothing the question uses, and 'the downtown of the state's capital city' reads awkwardly to a 10-year-old.",
+     "fix": "Cut the sentence, or write 'The track stands just outside the state's capital city.' (F17)"
+    }
+   ]
+  },
+  "abc6c98a92": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Ohio is the weakest choice: it touches neither river the stem names and lies far east of both. Nebraska, whose eastern edge beside Iowa is the Missouri (F16), is the real mirror mix-up and is also Midwest.",
+     "fix": "Replace 'Ohio' with 'Nebraska'; in the context: 'Nebraska has the Missouri along its eastern edge, but not the Mississippi.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem's 'the Missouri along its western border' states the key of T4 lines-on-the-land's final Carter Lake question (f845018625: which river divides Iowa from Nebraska and jumped its bed; key 'The Missouri'). That unit's own judge called its key 'a basic map fact'. By the lead's rule the lower grade owns a 5th-grade fact, and this unit's scope names it, so this question stands.",
+     "fix": "No change here. The T4 question is the lead's to revisit."
+    }
+   ]
+  },
+  "7de8845726": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "93144b3cd2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The context's 'The Black Hills, also in South Dakota' hands over 870984123b's key. That stem says Mount Rushmore rises in the pine-forested Black Hills and asks its state, so a player who has read this context needs nothing more.",
+     "fix": "Context: 'Badlands National Park protects these striped spires and the mixed-grass prairie around them. The Black Hills are mountains covered in pine forest, and the Painted Desert's colored rocks lie far away in Arizona.' Do not add a direction between the two places: facts.md lists it as unsourced."
+    }
+   ]
+  },
+  "870984123b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The regions pilot's final Smokies context says 'the Black Hills rise from the Great Plains of South Dakota', so naming the Black Hills in this stem lets a player who has read it answer without knowing where Mount Rushmore is.",
+     "fix": "Optional: 'The mountain rises in a range of pine-forested hills that the Lakota people hold sacred', and name the Black Hills in the context. That still says the sacredness plainly, as the framing note asks."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts, no answer keyed twice; strand mix matches the plan (places 6, land 2, people 1); every point of the scope is keyed (Minnesota, Lake Itasca, Wisconsin, Springfield, Indiana by the 500, Iowa, Kansas, the Badlands, South Dakota by Mount Rushmore). Every stem carries a hook. The Lakota clause is plain and respectful, with no verdict on the land, and neither the presidents nor the carving is named. Lanes: no other bank keys or gives in a stem any key here. Philosophy's stems put Lincoln at both Springfield and Peoria, and both are choices, so the Lincoln hook does not single out the key. History's Custer stem names the Black Hills but not their state. CROSS-UNIT, the three units judged together: (1) no stem or context here names New Orleans, so the Mississippi in the Itasca and Iowa stems does not hand over the-southeast's key; (2) Springfield, Illinois, is keyed here while Springfield, Massachusetts, is a wrong choice in the-northeast's Boston question: two real cities, an honest lure; (3) inside this unit, the Badlands context hands over the Rushmore key (93144b3cd2, medium). Other units: the Indiana context names Detroit as the Motor City, which is where-americans-live-and-work's planned key (328d6f01ca, medium). The Itasca context's 'winds south to the Gulf' matches a direction the T1 compass unit plans to use, but that is map reading, not a recalled fact, so it is noted only. The gate's Minnesota collision is with T4 lines-on-the-land's Northwest Angle, a different fact. Nothing here says Lake of the Woods lies in Minnesota, so that T4 key is not handed over. Michigan is a wrong choice in three questions (Minnesota, Wisconsin, Indiana): each is a real lure, but a player may learn that 'Michigan is never the answer here'. The lead may swap one for Illinois or North Dakota. FOR THE LEAD: T4 lines-on-the-land's Carter Lake question re-keys the Iowa-Nebraska river that this unit's Iowa stem states (see abc6c98a92)."
+}

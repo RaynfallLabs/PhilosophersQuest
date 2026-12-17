@@ -122,3 +122,12 @@ F25. Names: the Gulf is written the Gulf of America (Gulf of Mexico) the first t
 - Georgia as "the Peach State" (not checked; the crops are another unit's and the foods cooking's).
 - Atlanta's airport as the world's busiest (a record that could change; not used).
 - Whether cavers still find new passages in Mammoth Cave every year (not checked; the stem gives only the mapped length).
+
+## Added at the revision (2026-12-16)
+F26. Cape Sable forms the south-western tip of the Florida peninsula, in Everglades National Park (Monroe County); its East Cape is the southernmost point of the mainland United States. (A wrong choice for Cape Canaveral, in place of Cape Cod, which the-northeast keys.) Source: https://grokipedia.com/page/Cape_Sable ("forming the southwestern tip of the Florida peninsula"; "the southernmost point of the continental United States mainland"; "located within Everglades National Park in Monroe County, Florida")
+
+F27. Cape San Blas is a cape that juts westward into the Gulf of America (Gulf of Mexico) from the Florida Panhandle, in Gulf County near Port St. Joe, on Florida's Gulf Coast. (A wrong choice for Cape Canaveral, in place of Cape May, which the-northeast uses.) Source: https://grokipedia.com/page/Cape_San_Blas ("extending westward into the Gulf of Mexico from the Florida Panhandle"; "located in Gulf County near Port St. Joe"; "in the northwestern part of the state along the Gulf Coast")
+
+F28. The Florida Keys run on past Key West: Dry Tortugas National Park lies almost 70 miles west of Key West, so Key West stands NEAR the end of the chain, not at it (it is the end of the Overseas Highway, F7). Sources: https://www.nps.gov/drto/planyourvisit/basicinfo.htm ("Almost 70 miles west of Key West, Florida") ; https://en.wikipedia.org/wiki/Florida_Keys (Key West "the westernmost of the inhabited islands", per the fact-check)
+
+F29. F16's "more than one and a half times the length of the second-longest" is out of date (it compared Mammoth with Sac Actun, now fourth; Mexico's Sistema Ox Bel Ha is now second, per the fact-check), so no ratio is used: the context says only that no other known cave has as many miles of mapped passages, which is the National Park Service's "world's longest known cave system". Sources: https://www.nps.gov/maca/index.htm ("the world's longest known cave system") ; https://en.wikipedia.org/wiki/List_of_longest_caves (Mammoth first, per the fact-check) ; https://grokipedia.com/page/Sistema_Ox_Bel_Ha (second only to Mammoth, per the fact-check)

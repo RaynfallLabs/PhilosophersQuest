@@ -1,0 +1,58 @@
+{"unit": "the-west",
+ "questions": {
+  "e3f02661c6": {"verdict": "ok", "checks": [
+   {"claim": "Key: Sacramento is the capital of California", "result": "ok", "source": "https://grokipedia.com/page/Sacramento,_California", "note": ""},
+   {"claim": "Sacramento is nicknamed the City of Trees", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sacramento,_California", "note": "Wikipedia: long known as the 'City of Trees' for its urban forest (first recorded 1855; Arbor Day Foundation 1978). Boise, Idaho shares the nickname, but the stem names California's capital, so no ambiguity."},
+   {"claim": "It grew up where two rivers meet (the American River flows into the Sacramento River)", "result": "ok", "source": "https://grokipedia.com/page/Sacramento,_California", "note": ""},
+   {"claim": "A busy trading town for the miners of the Gold Rush", "result": "ok", "source": "https://grokipedia.com/page/Sacramento,_California", "note": "Grokipedia: prosperity hinged on supplying the rush; merchants sold picks, shovels and provisions to miners; a bustling entrepot."},
+   {"claim": "The cobbled streets of its old town (Old Sacramento)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sacramento,_California", "note": "Wikipedia: Old Sacramento 'consists of cobbled streets and many historic buildings'."},
+   {"claim": "Context: inland, about 90 miles north-east of San Francisco", "result": "ok", "source": "https://smud.org/Corporate/Careers-at-SMUD/Working-at-SMUD/The-Sacramento-Area", "note": "Sources give 87 to 90 miles north-east; 'about 90' is fair. Direction re-worked: Sacramento is north and east of San Francisco."},
+   {"claim": "Wrong choices Los Angeles, San Francisco, San Diego are not the capital", "result": "ok", "source": "https://grokipedia.com/page/Sacramento,_California", "note": ""}
+  ]},
+  "96fb7ee4e4": {"verdict": "uncertain", "checks": [
+   {"claim": "Key: Hollywood is part of Los Angeles", "result": "ok", "source": "https://grokipedia.com/page/Hollywood,_Los_Angeles", "note": ""},
+   {"claim": "Los Angeles is the second-largest city in the US and the largest in California", "result": "ok", "source": "https://grokipedia.com/page/Los_Angeles", "note": "3,878,704 (July 2024 Census estimate); a stable rank."},
+   {"claim": "The Hollywood Sign's letters are each 45 feet tall, on a hillside above Hollywood", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hollywood_Sign", "note": "Infobox and the Hollywood Sign Trust's chairman give 45 ft (one Wikipedia history line says 44 ft); on Mount Lee in the Hollywood Hills."},
+   {"claim": "Hollywood is where America's film studios grew up more than a century ago", "result": "ok", "source": "https://grokipedia.com/page/Hollywood,_Los_Angeles", "note": "First studio 1911 (Nestor); Universal's production centred in the Hollywood area by the end of 1912."},
+   {"claim": "Context: Hollywood joined Los Angeles in 1910", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hollywood,_Los_Angeles", "note": "Consolidated 7 February 1910, for water."},
+   {"claim": "Context: by 1915 film companies such as Universal and Paramount had moved there", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Universal_Pictures", "note": "Grokipedia says it, but it is loose: Universal was producing in the Hollywood area by 1912, yet in March 1915 it moved its main studio OUT to Universal City, 'just over the Cahuenga Pass from Hollywood'; and in 1915 'Paramount' was a New York film distributor, while the studio in Hollywood was the Jesse L. Lasky Feature Play Company (its barn), which merged into Paramount's line later (https://en.wikipedia.org/wiki/Paramount_Pictures). Fix: 'it joined Los Angeles in 1910, and within a few years film companies such as Universal were making films there.'"},
+   {"claim": "Wrong choices San Diego, San Francisco, Las Vegas do not contain Hollywood", "result": "ok", "source": "https://grokipedia.com/page/Hollywood,_Los_Angeles", "note": ""}
+  ]},
+  "1587eeec46": {"verdict": "ok", "checks": [
+   {"claim": "Key: San Francisco stands at the bridge's southern end", "result": "ok", "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge", "note": "Links San Francisco, the northern tip of the peninsula, to Marin County to the north; so San Francisco is the south end."},
+   {"claim": "Painted a red-orange called International Orange", "result": "ok", "source": "https://grokipedia.com/page/Golden_Gate_Bridge", "note": "Wikipedia: 'an orange vermilion called international orange'."},
+   {"claim": "Crosses the mile-wide strait where a great bay opens into the Pacific", "result": "ok", "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge", "note": ""},
+   {"claim": "Opened in 1937 as the longest and the tallest suspension bridge in the world", "result": "ok", "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge", "note": "Wikipedia lead: 'both the longest and the tallest suspension bridge in the world' at opening (27 May 1937); Grokipedia confirms the longest span until 1964."},
+   {"claim": "Wrong choice Oakland: across the bay to the east, reached by the Bay Bridge", "result": "ok", "source": "https://en.wikipedia.org/wiki/San_Francisco%E2%80%93Oakland_Bay_Bridge", "note": ""},
+   {"claim": "Wrong choices Los Angeles and San Diego are far to the south", "result": "ok", "source": "https://grokipedia.com/page/Golden_Gate_Bridge", "note": ""}
+  ]},
+  "a251305d80": {"verdict": "ok", "checks": [
+   {"claim": "Key: Yosemite National Park holds El Capitan, Half Dome and the great falls", "result": "ok", "source": "https://grokipedia.com/page/Yosemite_National_Park", "note": ""},
+   {"claim": "El Capitan is a granite cliff whose face rises about 3,000 feet from the valley floor", "result": "ok", "source": "https://en.wikipedia.org/wiki/El_Capitan", "note": "Grokipedia: vertical face about 3,000 feet from the valley floor; Wikipedia: granite monolith, about 3,000 ft base to summit."},
+   {"claim": "Expert rock climbers come from around the world to scale it", "result": "ok", "source": "https://en.wikipedia.org/wiki/El_Capitan", "note": "Wikipedia: 'a world-famous location for big wall climbing'; Grokipedia: attracts elite athletes."},
+   {"claim": "Half Dome looks like a giant dome cut in half", "result": "ok", "source": "https://en.wikipedia.org/wiki/Half_Dome", "note": "'making it appear like a dome cut in half'; at the eastern end of Yosemite Valley."},
+   {"claim": "In late spring a waterfall drops more than 2,400 feet in all (Yosemite Falls, 2,425 ft)", "result": "ok", "source": "https://www.nps.gov/yose/planyourvisit/waterfalls.htm", "note": "NPS: 2,425 feet; peak flow in May; peak runoff May or June."},
+   {"claim": "Context: Yosemite lies in California's Sierra Nevada", "result": "ok", "source": "https://grokipedia.com/page/Yosemite_National_Park", "note": ""},
+   {"claim": "Wrong choice Zion: in Utah, cliffs of red and pink (Navajo) sandstone, not granite", "result": "ok", "source": "https://grokipedia.com/page/Zion_National_Park", "note": ""},
+   {"claim": "Wrong choices Yellowstone (geysers, Wyoming) and Grand Canyon (Arizona, layered rock) hold no El Capitan or Half Dome", "result": "ok", "source": "https://grokipedia.com/page/Grand_Canyon", "note": ""}
+  ]},
+  "8312c7bdbc": {"verdict": "ok", "checks": [
+   {"claim": "Key: Old Faithful erupts in Wyoming", "result": "ok", "source": "https://grokipedia.com/page/Old_Faithful", "note": "Upper Geyser Basin, Yellowstone, Wyoming."},
+   {"claim": "Its fountain reaches more than 100 feet", "result": "ok", "source": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm", "note": "NPS: 106 to more than 180 feet, average 130."},
+   {"claim": "So regular that park rangers predict the next eruption", "result": "ok", "source": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm", "note": "'one of six that park rangers currently predict'."},
+   {"claim": "Yellowstone is the world's first national park", "result": "ok", "source": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm", "note": "NPS: 'Yellowstone is the world's first national park', established 1 March 1872."},
+   {"claim": "Context: 96 percent of Yellowstone is in Wyoming; thin edges in Montana and Idaho", "result": "ok", "source": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm", "note": "96% Wyoming, 3% Montana, 1% Idaho."},
+   {"claim": "Context: explorers named the geyser in 1870 for its regularity", "result": "ok", "source": "https://grokipedia.com/page/Old_Faithful", "note": "Washburn-Langford-Doane Expedition, 18 September 1870, for its 'consistent performance'."},
+   {"claim": "Context: the wait between eruptions is about 100 minutes today", "result": "ok", "source": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm", "note": "NPS (January 2025): median 102 minutes +/- 10, range 54 to 118. The interval drifts (about 30 minutes longer over 30 years); 'about 100' holds for now, and 'today' dates it."},
+   {"claim": "Wrong choices Montana, Colorado, Utah: Old Faithful is in none of them", "result": "ok", "source": "https://www.nps.gov/yell/planyourvisit/parkfacts.htm", "note": "Montana holds 3% of the park but not the Upper Geyser Basin."}
+  ]},
+  "b58d9c1a93": {"verdict": "ok", "checks": [
+   {"claim": "Key: Glacier National Park, on Montana's border with Canada", "result": "ok", "source": "https://grokipedia.com/page/Glacier_National_Park_(U.S.)", "note": "North-western Montana, adjacent to the Canada-US border."},
+   {"claim": "Montana is nicknamed Big Sky Country", "result": "ok", "source": "https://grokipedia.com/page/Montana", "note": "Widely used since 1961-62 (from A. B. Guthrie's The Big Sky); Treasure State is the older nickname. The stem says 'nicknamed', not 'official nickname', so it stands."},
+   {"claim": "Crossed by the Going-to-the-Sun Road, about 50 miles of road over the peaks", "result": "ok", "source": "https://en.wikipedia.org/wiki/Going-to-the-Sun_Road", "note": "About 50 miles (NHL nomination: 48.7); crosses the Continental Divide at Logan Pass; completed 1932."},
+   {"claim": "In 1932 it and a Canadian park next door became the world's first international peace park", "result": "ok", "source": "https://www.nps.gov/glac/learn/management/international-designations.htm", "note": "NPS and UNESCO: in 1932 Waterton Lakes (Alberta) and Glacier (Montana) formed the world's first International Peace Park."},
+   {"claim": "Context: Waterton Lakes National Park is in Alberta, Canada", "result": "ok", "source": "https://grokipedia.com/page/Glacier_National_Park_(U.S.)", "note": ""},
+   {"claim": "Wrong choices Yellowstone, Grand Teton (north-western Wyoming) and Rocky Mountain (north-central Colorado) all lie far to the south", "result": "ok", "source": "https://grokipedia.com/page/Grand_Teton_National_Park", "note": "Yellowstone's thin northern edge reaches Montana but is far from the Canadian border."}
+  ]}
+ },
+ "unit_notes": ""}

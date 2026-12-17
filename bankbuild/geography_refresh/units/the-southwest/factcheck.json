@@ -1,0 +1,507 @@
+{
+ "unit": "the-southwest",
+ "questions": {
+  "764c8b6430": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Phoenix is Arizona's capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phoenix,_Arizona",
+     "note": "'the capital and largest city of Arizona'."
+    },
+    {
+     "claim": "Phoenix sits in a desert valley nicknamed the Valley of the Sun",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+     "note": "The metro area in the Salt River Valley is 'known as the Valley of the Sun' (Grokipedia the same)."
+    },
+    {
+     "claim": "100 F or more on over a hundred days in an average year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+     "note": "'On average, there are 111 days annually with a high of at least 100 F'. Grokipedia: 113 consecutive days above 100 F in 2024."
+    },
+    {
+     "claim": "More than 1.6 million people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phoenix,_Arizona",
+     "note": "1,608,139 at the 2020 census; 1,673,164 estimated July 2024. Survives a change (the city is growing)."
+    },
+    {
+     "claim": "The biggest state capital in the country (by people)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+     "note": "'the most populous state capital'. Austin, the next, passed about 1.0 million in 2024-25, far behind, so the record is safe. 'Biggest' is tied to people in the stem (by land area Juneau is bigger), so it reads correctly."
+    },
+    {
+     "claim": "Wrong: Tucson is not the capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+     "note": "Second-most populous city; territorial capital 1867-1877 only."
+    },
+    {
+     "claim": "Wrong: Prescott is not the capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
+     "note": "'The territorial capital moved from Prescott to Phoenix in 1889'."
+    },
+    {
+     "claim": "Wrong: Flagstaff is not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flagstaff,_Arizona",
+     "note": "A mountain city, never the capital."
+    },
+    {
+     "claim": "Context: capital since 1889; Prescott and Tucson each a turn as territorial capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tucson,_Arizona",
+     "note": "Tucson 'served as the capital of the Arizona Territory from 1867 to 1877'; Prescott 1864-67 and 1877-89; Phoenix from 1889 (territorial, then state capital at statehood 1912)."
+    },
+    {
+     "claim": "Context: Tucson Arizona's second-biggest city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tucson,_Arizona",
+     "note": "'the second-most populous city in Arizona'."
+    },
+    {
+     "claim": "Context: Flagstaff high in cool pine forests with deep winter snow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flagstaff,_Arizona",
+     "note": "About 7,000 ft, ponderosa pine forests, 'winter snowfall exceeding 100 inches'."
+    }
+   ]
+  },
+  "69ecec1309": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the saguaro blossom is Arizona's state flower",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saguaro",
+     "note": "'designated as Arizona's state flower since 1931'; NPS: 'the Saguaro's white blossoms are the Arizona state flower'."
+    },
+    {
+     "claim": "The saguaro can live 150 years or more",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/sagu-saguaro-cacti-plant-story.htm",
+     "note": "'The average age of Saguaro Cacti is 150 years, with some occasionally reaching 200'; Grokipedia 150 to 200."
+    },
+    {
+     "claim": "First arms at about 50 to 100 years old",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saguaro",
+     "note": "Grokipedia: 'after 50 to 100 years of age' (also 60 to 100 in its lead); NPS: about 70 years. The range covers both."
+    },
+    {
+     "claim": "White blossom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saguaro",
+     "note": "'large, white nocturnal flowers'."
+    },
+    {
+     "claim": "Wrong: New Mexico (yucca flower), Nevada (sagebrush), Colorado (blue columbine)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._state_and_territory_flowers",
+     "note": "New Mexico yucca flower 1927; Nevada sagebrush 1967; Colorado blue columbine 1899. The context names them correctly."
+    },
+    {
+     "claim": "Context: grows wild only in the Sonoran Desert, which covers much of southern Arizona, a small corner of California and Mexico",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/sagu-saguaro-cacti-plant-story.htm",
+     "note": "NPS: the Sonoran Desert 'covers most of southern Arizona, a small segment of California' and extends into Mexico; Grokipedia: saguaro native only to the Sonoran Desert."
+    }
+   ]
+  },
+  "f898995eb4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Santa Fe is New Mexico's capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santa_Fe,_New_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "Founded by the Spanish about 1610",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+     "note": "Grokipedia: founded 1610 by Pedro de Peralta; Wikipedia: a city founded 1607, made capital in 1610. 'About 1610' holds."
+    },
+    {
+     "claim": "Oldest state capital in the country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+     "note": "'Santa Fe is the oldest state capital in the United States'."
+    },
+    {
+     "claim": "Highest state capital, about 7,000 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico",
+     "note": "'the highest state capital in the United States'; 6,998 ft (infobox) and 7,199 ft (geography section); Grokipedia about 7,000 ft."
+    },
+    {
+     "claim": "Wrong: Albuquerque, Las Cruces, Taos are not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albuquerque,_New_Mexico",
+     "note": "Albuquerque most populous city; Las Cruces second; Taos a small town. None the capital."
+    },
+    {
+     "claim": "Context: name means 'holy faith'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santa_Fe,_New_Mexico",
+     "note": "'the Spanish phrase meaning Holy Faith'."
+    },
+    {
+     "claim": "Context: higher than Denver, the Mile High City",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Denver",
+     "note": "Denver's official elevation 5,280 ft; Santa Fe about 7,000 ft."
+    },
+    {
+     "claim": "Context: Palace of the Governors built about 1610, in use ever since",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/palace-of-the-governors-nm.htm",
+     "note": "NPS: built c. 1610 by Peralta, the oldest continuously occupied public building in the US. A state historian (Rick Hendricks) argues for about 1618; 'about 1610' is the NPS wording and stands."
+    },
+    {
+     "claim": "Context: Albuquerque is New Mexico's biggest city, not the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albuquerque,_New_Mexico",
+     "note": "'the most populous city in New Mexico'."
+    }
+   ]
+  },
+  "269f3498b5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Carlsbad Caverns, a national park in south-eastern New Mexico",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carlsbad_Caverns_National_Park",
+     "note": "'located in the foothills of the Guadalupe Mountains in southeastern New Mexico'."
+    },
+    {
+     "claim": "An elevator ride of 750 feet underground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carlsbad_Caverns_National_Park",
+     "note": "'a direct drop of 750 feet (229 m)' from the visitor center; an NPS release (2007) also says the elevators take visitors down 750 feet."
+    },
+    {
+     "claim": "750 feet is as deep as a 75-story building is tall",
+     "result": "ok",
+     "source": "https://www.nps.gov/cave/planyourvisit/selfguided_tours.htm",
+     "note": "NPS: 'about 750 feet (229 m), equivalent to walking up or down a 75-story building' (said of the Natural Entrance Trail, which spans the same depth). The NPS FAQ says 'about 79 stories' for that trail; 75 is the NPS's own figure for 750 feet and stands."
+    },
+    {
+     "claim": "The Big Room, the largest cave chamber in North America that visitors can easily reach",
+     "result": "ok",
+     "source": "https://www.nps.gov/cave/learn/news/interesting-facts-about-carlsbad-caverns.htm",
+     "note": "'the largest, readily accessible cave chamber in North America'; the narrow wording is the safe one."
+    },
+    {
+     "claim": "Wrong: Mammoth Cave (Kentucky)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mammoth_Cave_National_Park",
+     "note": "In south-central Kentucky, not New Mexico; no Big Room."
+    },
+    {
+     "claim": "Wrong: Wind Cave and Jewel Cave (South Dakota)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wind_Cave_National_Park",
+     "note": "Wind Cave 'in the southern Black Hills of southwestern South Dakota'; Jewel Cave 'in the Black Hills of southwestern South Dakota' (https://grokipedia.com/page/Jewel_Cave_National_Monument)."
+    },
+    {
+     "claim": "Context: in the Guadalupe Mountains under the Chihuahuan Desert",
+     "result": "ok",
+     "source": "https://www.nps.gov/cave/learn/news/interesting-facts-about-carlsbad-caverns.htm",
+     "note": "NPS: in the Guadalupe Mountains; the surface ecosystem is the Chihuahuan Desert."
+    },
+    {
+     "claim": "Context: the Big Room's floor covers about 8 acres",
+     "result": "ok",
+     "source": "https://www.nps.gov/cave/learn/news/interesting-facts-about-carlsbad-caverns.htm",
+     "note": "8.2 acres (3.3 ha)."
+    },
+    {
+     "claim": "Context: Mammoth Cave in Kentucky is the longest known cave system on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mammoth_Cave_National_Park",
+     "note": "'the longest known cave system on Earth with 426 miles ... of surveyed passageways as of 2025'. A record, but with a huge lead; safe."
+    },
+    {
+     "claim": "Context: Wind Cave and Jewel Cave lie in the Black Hills of South Dakota",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wind_Cave_National_Park",
+     "note": ""
+    }
+   ]
+  },
+  "7bd84e5cb3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Houston is the biggest city in Texas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Houston",
+     "note": "'the most populous city in Texas and the fourth-largest in the United States' (2,304,580 in 2020; almost 2.4 million in 2024)."
+    },
+    {
+     "claim": "NASA's Mission Control at the Johnson Space Center, in Houston, guides the astronauts aboard the International Space Station",
+     "result": "ok",
+     "source": "https://www.nasa.gov/johnson/",
+     "note": "NASA: 'Lyndon B. Johnson Space Center in Houston', home to the Mission Control Center, whose team 'enables the men and women living and working aboard the space station'. Wikipedia: MCC-H 'currently directs American activities aboard the International Space Station'. Time note: the station is planned to be retired about 2030; after that the stem's present tense goes stale and needs rewording."
+    },
+    {
+     "claim": "Wrong: Dallas, San Antonio, Austin are not the biggest city",
+     "result": "ok",
+     "source": "https://census.gov/newsroom/press-releases/2025/vintage-2024-popest.html",
+     "note": "2024 estimates: San Antonio about 1.5 million (2nd), Dallas about 1.3 million (3rd), Austin about 0.99 million (behind Fort Worth)."
+    },
+    {
+     "claim": "Context: JSC in the Clear Lake area of Houston, south-east of downtown",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Johnson_Space_Center",
+     "note": "'a 1,620-acre campus southeast of downtown Houston, Texas, in the Clear Lake area'; Houston annexed Clear Lake City in 1977 (https://en.wikipedia.org/wiki/Clear_Lake_City,_Houston)."
+    },
+    {
+     "claim": "Context: America's astronauts train there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Johnson_Space_Center",
+     "note": "Candidates undergo 'a comprehensive two-year basic training program at JSC'; NASA: 'home to America's astronaut corps'."
+    },
+    {
+     "claim": "Context: San Antonio second, Dallas third, Austin the capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Antonio",
+     "note": "San Antonio 'the second-most populous city in Texas (after Houston)'; Dallas third (https://grokipedia.com/page/Dallas); Austin the capital. Ranks hold in the 2024 estimates."
+    }
+   ]
+  },
+  "8687f3157e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: San Antonio has the River Walk and the Alamo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Antonio_River_Walk",
+     "note": ""
+    },
+    {
+     "claim": "The River Walk is a path lined with restaurants and shops, one level below the streets, along a winding river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Antonio_River_Walk",
+     "note": "'one level down from the automobile street'; two parallel sidewalks lined with restaurants and shops; it winds under bridges along the San Antonio River."
+    },
+    {
+     "claim": "The Alamo, an old Spanish mission, a short walk away",
+     "result": "ok",
+     "source": "https://www.nps.gov/saan/learn/historyculture/world-heritage-site.htm",
+     "note": "Mission San Antonio de Valero (the Alamo); the 1981 Paseo del Alamo links Alamo Plaza to the River Walk (Wikipedia)."
+    },
+    {
+     "claim": "Wrong: Austin, El Paso, Dallas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Antonio_River_Walk",
+     "note": "None has the River Walk or the Alamo; both are in San Antonio."
+    },
+    {
+     "claim": "Context: the River Walk follows the San Antonio River through the heart of the city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/San_Antonio_River_Walk",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Alamo first built as Mission San Antonio de Valero, one of five Spanish missions in San Antonio named a World Heritage Site in 2015",
+     "result": "ok",
+     "source": "https://www.nps.gov/saan/learn/historyculture/world-heritage-site.htm",
+     "note": "'Mission San Antonio de Valero (the Alamo) is one of the five missions within San Antonio Missions World Heritage Site'; 'In 2015, a group of five Spanish colonial missions'."
+    }
+   ]
+  },
+  "26b4cb8d7a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Rio Grande",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rio_Grande",
+     "note": ""
+    },
+    {
+     "claim": "Begins in Colorado's San Juan Mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rio_Grande",
+     "note": "'the San Juan Mountains of southern Colorado'."
+    },
+    {
+     "claim": "Flows south through New Mexico, past Albuquerque",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rio_Grande",
+     "note": "Through the Rio Grande Gorge near Taos and the Albuquerque Basin to El Paso; Albuquerque 'spanning the Rio Grande river valley' (https://grokipedia.com/page/Albuquerque,_New_Mexico)."
+    },
+    {
+     "claim": "Albuquerque, where hundreds of hot-air balloons rise each October",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Albuquerque_International_Balloon_Fiesta",
+     "note": "Held the first full week of October; about 600 balloons (537 in 2025). 'Hundreds' survives the yearly count."
+    },
+    {
+     "claim": "From El Paso to the Gulf of America (Gulf of Mexico) it forms the whole Texas-Mexico border",
+     "result": "ok",
+     "source": "https://www.dshs.texas.gov/regional-local-health-operations/texas-border-health/tx-mx-border",
+     "note": "Texas's border with Mexico runs about 1,254 miles from the Gulf to El Paso along the Rio Grande; Grokipedia: the boundary from the Gulf to El Paso for 1,255 miles. The US name first, the old name in brackets, per Brandon's ruling."
+    },
+    {
+     "claim": "Wrong: the Colorado River",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Colorado_River",
+     "note": "Rises in Rocky Mountain National Park, northern Colorado, and runs to the south-west; never through Albuquerque or along Texas. (The Colorado River of Texas also fails every clue.)"
+    },
+    {
+     "claim": "Wrong: the Red River",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_River_of_the_South",
+     "note": "Rises on the High Plains of eastern New Mexico and the Texas Panhandle; the Texas-Oklahoma line, not the Mexican border."
+    },
+    {
+     "claim": "Wrong: the Pecos River",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pecos_River",
+     "note": "Rises in the Sangre de Cristo Mountains of New Mexico (not Colorado), does not pass Albuquerque, and joins the Rio Grande about 20 miles north-west of Del Rio, Texas."
+    },
+    {
+     "claim": "Context: Mexicans call it the Rio Bravo del Norte",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rio_Grande",
+     "note": "'known in Mexico as Rio Bravo del Norte', also Rio Bravo."
+    },
+    {
+     "claim": "Context: about 1,900 miles long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rio_Grande",
+     "note": "About 1,896 miles."
+    },
+    {
+     "claim": "Context: the Red River forms much of the Texas-Oklahoma border",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_River_of_the_South",
+     "note": "The state line for roughly 640 miles."
+    },
+    {
+     "claim": "Context: the Pecos joins the Rio Grande inside Texas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pecos_River",
+     "note": "Near Del Rio, Texas."
+    },
+    {
+     "claim": "Context: 'the Colorado River flows from the Rockies to the Gulf of California'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Colorado_River",
+     "note": "Told in the present tense this is no longer true: Grokipedia says the river was 'historically emptying into the Gulf of California, though diversions often prevent it from reaching the sea' and it 'frequently terminates in the arid delta before reaching the sea'. units.json also gives 'the Colorado no longer reaching the sea' to T4 the-dry-west, so this T1 context must not teach the opposite. Fix: 'the Colorado River flows from the Rockies toward the Gulf of California.'"
+    }
+   ]
+  },
+  "88996a16d8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Oklahoma's name comes from two Choctaw words said to mean 'red people'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oklahoma",
+     "note": "From Choctaw 'okla', people, and 'humma', red; Choctaw Nation: 'The state belonging to Red People' (https://www.choctawnation.com/news/iti-fabvssa/choctaw-place-names-in-oklahumma/). 'Said to mean' covers the reading of humma as an honour."
+    },
+    {
+     "claim": "Nearly 40 Native American nations, each with its own government, have their headquarters there",
+     "result": "ok",
+     "source": "https://oklahoma.gov/libraries/digital-resources/oklahoma-native-american-tribes.html",
+     "note": "'There are 38 federally recognized tribes headquartered in Oklahoma', plus one (the Yuchi) not federally recognized; Grokipedia gives 38 and 39. 'Nearly 40' holds for either count."
+    },
+    {
+     "claim": "Wrong: Kansas, Arkansas, Nebraska",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_state_and_territory_name_etymologies_of_the_United_States",
+     "note": "Kansas: Kansa via French (the Kaw people); Arkansas: a Miami-Illinois name for the Quapaw via French; Nebraska: Chiwere 'flattened water'. None from Choctaw 'red people'."
+    },
+    {
+     "claim": "Context: a Choctaw leader proposed the name in 1866, from okla 'people' and humma 'red'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oklahoma",
+     "note": "'first proposed in 1866 by Choctaw Principal Chief Allen Wright'; the Choctaw Nation page credits delegate Allen Wright after the Civil War."
+    },
+    {
+     "claim": "Context: only Alaska and California are home to more federally recognized Native nations",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_federally_recognized_tribes_by_state",
+     "note": "Alaska about 229-231, California about 109, Oklahoma 38, Washington 29 next. Grokipedia: 'the third-highest number in the U.S.'"
+    },
+    {
+     "claim": "Context: Kansas, Arkansas and Nebraska take their names from other Native words",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_state_and_territory_name_etymologies_of_the_United_States",
+     "note": "Each from a Native word, two of them by way of French."
+    }
+   ]
+  },
+  "5b0d588f64": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Nevada is the driest state",
+     "result": "ok",
+     "source": "https://statesummaries.ncics.org/chapter/nv/",
+     "note": "NOAA State Climate Summary: 'Nevada is the Nation's driest state'."
+    },
+    {
+     "claim": "A land of sagebrush and mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nevada",
+     "note": "Basin and Range Province, 'the most topographically rugged in the contiguous United States'; sagebrush a foundational species (also the state flower)."
+    },
+    {
+     "claim": "Name from a Spanish word meaning 'snow-covered'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nevada",
+     "note": "'derives from the Spanish adjective nevada, meaning snowy or snow-covered', after the Sierra Nevada."
+    },
+    {
+     "claim": "Wrong: Colorado, Montana, Arizona",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_state_and_territory_name_etymologies_of_the_United_States",
+     "note": "Colorado 'ruddy or red'; Montana 'mountain'; Arizona disputed (Basque or O'odham via Spanish), never 'snow-covered'. None is the driest state."
+    },
+    {
+     "claim": "Context: named after the snowy Sierra Nevada, which rises mostly in California",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sierra_Nevada",
+     "note": "'The vast majority of the range lies in the state of California'; the Carson Range spur in Nevada."
+    },
+    {
+     "claim": "Context: only about 10 inches of rain and snow a year",
+     "result": "ok",
+     "source": "https://statesummaries.ncics.org/chapter/nv/",
+     "note": "'Statewide annual average (1895-2024) precipitation is only 10.2 inches'."
+    },
+    {
+     "claim": "Context: Colorado means 'colored red'",
+     "result": "ok",
+     "source": "https://kids.nationalgeographic.com/geography/states/article/colorado",
+     "note": "'Colorado, meaning colored red, for its muddy, red hue' (first the river's name)."
+    },
+    {
+     "claim": "Context: Montana from the word for 'mountain'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Montana",
+     "note": "'comes from the Spanish word montana, which in turn comes from the Latin word montanea, meaning mountain'."
+    },
+    {
+     "claim": "Context: El Paso means 'the pass'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Paso,_Texas",
+     "note": "'the route' or 'the pass'; Grokipedia: the Pass of the North."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 error (a context line only). Not fact errors, for the reviser: (1) the saguaro context names Nevada's state flower, the sagebrush, and the Nevada stem calls it 'a land of sagebrush', a small cross-hint if both are seen; (2) the Houston stem's present tense about the International Space Station goes stale when the station is retired (planned about 2030); (3) the Phoenix record (most populous state capital) is safe: Austin, next, is about 1.0 million against Phoenix's 1.67 million. The writer's F3 says Austin passed one million in 2024-25; the Census Bureau's Vintage 2024 figure is 993,588, so that caution line in facts.md is itself shaky, though no question uses it."
+}
