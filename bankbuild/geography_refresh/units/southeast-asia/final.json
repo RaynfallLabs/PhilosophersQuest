@@ -146,9 +146,9 @@
     "Bangkok",
     "Phnom Penh",
     "Vientiane",
-    "Yangon"
+    "Rangoon (Yangon)"
    ],
-   "context": "King Rama I made Bangkok his capital in 1782, and it stands on the delta of the Chao Phraya, where boats still carry riders along some of its khlongs, or canals. Phnom Penh, the capital of Cambodia, and Vientiane, the capital of Laos, stand on the Mekong, and Yangon, the largest city of Burma (Myanmar), stands in the Irrawaddy Delta.",
+   "context": "King Rama I made Bangkok his capital in 1782, and it stands on the delta of the Chao Phraya, where boats still carry riders along some of its khlongs, or canals. Phnom Penh, the capital of Cambodia, and Vientiane, the capital of Laos, stand on the Mekong, and Rangoon (Yangon), the largest city of Burma (Myanmar), stands in the Irrawaddy Delta.",
    "facts": [
     "F22",
     "F23",
@@ -248,10 +248,6 @@
    "old_hash": "e373ff780a",
    "why": "Judge medium (lane): the context's 'New Guinea, the second-largest island, is shared by Indonesia and Papua New Guinea' handed over T5 great-landforms' planned key. The clause is gone: New Guinea is now placed only as lying far to the east, with no part in Malaysia or Brunei. Stem unchanged."
   },
-  "c94e1af627": {
-   "old_hash": "c94e1af627",
-   "why": "Judge and fact-check low: the city stood before King Rama I, who made it his capital in 1782; the context now says so. Stem unchanged."
-  },
   "a3a238da11": {
    "old_hash": "a3a238da11",
    "why": "Judge medium (lane): two wrong choices were keyed elsewhere (Indonesia here and in T1; Papua New Guinea in T2). Papua New Guinea is swapped for Malaysia (the judge's choice, keyed nowhere), and Thailand, a mainland country, for the Solomon Islands, an island country keyed nowhere (a wrong choice only in two T2 units), which also clears the gate's length-leak FAIL. Stem and context unchanged."
@@ -259,6 +255,10 @@
   "63387846ea": {
    "old_hash": "36490b1b7c",
    "why": "Judge medium (tell): the key was the only choice without 'Lake'; it is now 'Tonle Sap Lake', the form Wikipedia uses. Fact-check uncertain counts reworded to hold for every source: dry season 'about 2,500 to 3,000 square km' and 'a metre or two deep' (1 m in Wikipedia, 1-2 m in Grokipedia), 'several times its dry-season size' (3.3 to 6.4 times by the sources' extremes), and the context's top area 16,000 square km; the reversal starts 'from about June or July' in most years. lead: sources give May-June or June-July; no month (recheck note)"
+  },
+  "c94e1af627": {
+   "old_hash": "c94e1af627",
+   "why": "Judge and fact-check low: the city stood before King Rama I, who made it his capital in 1782; the context now says so. Stem unchanged. lead: naming rule, the US government's name (Rangoon) first lead: naming rule"
   }
  },
  "added": {},

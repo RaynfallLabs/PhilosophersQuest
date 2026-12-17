@@ -631,3 +631,11 @@ stays the place. T4 stays about 72% US ("keep it").
   Toliara), the Ob (Salekhard on the Arctic Circle), Philadelphia (Beijing's
   latitude), North Carolina (Tokyo's). Grokipedia's Toliara page carried
   instructions (not followed).
+- **Naming rule carried back (2026-12-17):** southeast-asia's Bangkok choice
+  and context now write Rangoon (Yangon); the roof of the world's Lhasa choice
+  and context Xigaze (Shigatse); the T3 pilot's Varanasi choice Prayagraj
+  became Patna (Prayagraj is sacred-places' key). b902, b920, b921 re-packeted
+  (restem.py now swaps a choice: `restem.py <uid> choice <old> <new>`).
+  wet-and-dry re-keyed the Congo question to the Democratic Republic of the
+  Congo and Somalia to Ras Hafun; sacred-places keys Indonesia by "nearly nine
+  in ten Muslims" (T5 faiths-across-the-world must not say T3 keys "the most").
