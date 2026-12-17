@@ -1,0 +1,87 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "7251bce97b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.10 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "48e210aff1": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.44 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "1b29741784": {
+   "fail": [
+    "choice lengths [31, 26, 6, 10] are too uneven (longest over 3.5x the shortest)"
+   ],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 5.17 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "c6baeeca62": {
+   "fail": [
+    "choice lengths [25, 14, 33, 9] are too uneven (longest over 3.5x the shortest)"
+   ],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.67 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "01d897c242": {
+   "fail": [
+    "subject_named: subject_named: non-identify question asks \"what is it?\" without naming the subject of analysis"
+   ],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.62 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"sahara\""
+   ]
+  },
+  "4355c2b073": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "7707c95bbb": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.17 > 1.30"
+   ],
+   "info": [
+    "voice: long(61>55)"
+   ],
+   "flag": []
+  },
+  "a36d67c4ba": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.78 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "d243321c6b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.38 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 3
+}

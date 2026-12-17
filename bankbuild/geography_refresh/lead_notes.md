@@ -341,3 +341,11 @@ stays the place. T4 stays about 72% US ("keep it").
   trimmed: it no longer says "In Peru"), India by the Taj Mahal, Mexico by
   its own wonder, and the Great Pyramid by its continent (history keys it as
   the last Ancient Wonder standing, trivia its country).
+- **The globe and its great lines (T1)** keys the equator, the prime
+  meridian, Ecuador, Kenya (the equator), the Western and Southern
+  Hemispheres, Antarctica (by the South Pole), the South Pole as 90 degrees
+  south (a pole's number, inside the ruling's exception) and Indonesia. T2
+  latitude-and-longitude teaches the 0-to-90 frame but keys no pole's number
+  again. Hot-places' two Tropic questions keep the equator and the prime
+  meridian as wrong choices (now this unit's keys); the lead lets them stand,
+  as with Greenland.

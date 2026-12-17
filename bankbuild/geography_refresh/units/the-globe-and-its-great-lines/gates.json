@@ -1,0 +1,76 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "634ae23354": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.82 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "94c37ec785": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.45 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "2fe081940f": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.25 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "8f332ac65b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "924dfddf30": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "39ce745b2d": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.17 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=15 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"antarctica\""
+   ]
+  },
+  "f88a85d4dc": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "704396206b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.14 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "a7e1607c14": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
