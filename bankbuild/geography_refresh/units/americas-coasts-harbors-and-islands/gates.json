@@ -1,0 +1,82 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "28743e02ec": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.42 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "5688d3a383": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.89 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "79fbd89d92": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.62 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "a37cf04ceb": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.73 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "4f6fa4454c": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.71 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "8727414fb4": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.88 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=54 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"mississippi\""
+   ]
+  },
+  "a327a49378": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.70 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "3a7f5e3e03": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.36 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "03e389d7d6": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

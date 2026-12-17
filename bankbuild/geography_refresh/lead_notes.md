@@ -731,3 +731,8 @@ stays the place. T4 stays about 72% US ("keep it").
   hills), Belgrade (the Sava meets the Danube), Brugge (Bruges); Tiber Island
   and Guanabara Bay dropped. Rivers no longer names the Cumberland Gap, the
   Mohawk or Hudson Bay (the mountains unit's keys).
+- **T4 americas-coasts-harbors-and-islands keys:** Chesapeake Bay (Tangier
+  Island's watermen; the largest estuary), Long Island, Cape Hatteras (Diamond
+  Shoals), Assateague Island (the wild ponies), the Dry Tortugas (Fort
+  Jefferson), the Mississippi (bird's-foot delta; under judgement), San
+  Francisco Bay (hidden till 1769), Puget Sound (the ferries), Down East.
