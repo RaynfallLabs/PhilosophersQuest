@@ -651,3 +651,15 @@ stays the place. T4 stays about 72% US ("keep it").
   for Brandon). Final trims after the b922 recheck: Amritsar's context no
   longer puts Lahore "just across the border" (south-asia's key);
   Commonwealth Bay's no longer gives Mount Washington's 1934 gust (T1's key).
+- **Revised T3 keys (2026-12-17):** where-africa-and-asia-crowd now keys the
+  Sichuan Basin (not the Gulf of Guinea's coast) and "west of the Euphrates";
+  making-a-living-in-africa-and-asia keys Côte d'Ivoire by its cacao (not the
+  band) and offers Ahmadabad (Ahmedabad) for Chennai. Trims to match: T3
+  china's dust-storm context no longer puts Chengdu in a basin ringed by
+  mountains (b919 re-carded); T2 making-a-living-from-land-and-sea no longer
+  says Côte d'Ivoire grows the most cocoa (b916 re-carded).
+- **T3 maps-that-show-change keys:** the Yoruba-speaking region (mixed
+  faiths), the Trans-Siberian Railway (lights at night), fossil groundwater
+  (Wadi as Sirhan's circles), the Toshka Lakes, the Kubuqi, Lake Urmia, open
+  savanna (the Mountains of Kong), each alley (Fès (Fez)), Macau (land from the
+  sea). africas-countries' context now writes Fès (Fez) (b918 re-carded).
