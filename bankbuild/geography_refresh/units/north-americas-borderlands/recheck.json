@@ -1,0 +1,18 @@
+{"unit": "north-americas-borderlands",
+ "questions": {
+  "b9486da760": {"verdict": "pass",
+   "why": "Fixed: 'Due' is gone from all four choices and the context says 'north of'. From the downtown riverfront, looking across at Windsor's skyline is about south-south-east, so South is the only defensible choice of the four (East is far off). No gates or crossing policy; the tunnel is a hook only (no Motor City key).",
+   "sources": ["https://en.wikipedia.org/wiki/Detroit_River", "https://en.wikipedia.org/wiki/Windsor,_Ontario", "https://en.wikipedia.org/wiki/Detroit–Windsor_Tunnel"]},
+  "8e07d844e8": {"verdict": "pass",
+   "why": "Fixed: the context no longer says 'at Buffalo' or 'from the Hudson', so neither why-americas-cities' Buffalo nor mountains-gaps' Mohawk Valley is handed over. Lake America (Lake Ontario) is written in full in the stem and again in the context (the August 2026 order is on Wikipedia's Lake Ontario page). Niagara Falls and Lake Erie stand only as a hook at this higher tier; the key is the canal.",
+   "sources": ["https://en.wikipedia.org/wiki/Welland_Canal", "https://greatlakes-seaway.com/en/the-seaway/", "https://en.wikipedia.org/wiki/Lake_Ontario", "https://en.wikipedia.org/wiki/Rideau_Canal"]},
+  "c3b0cc7a0c": {"verdict": "pass",
+   "why": "Fixed: the 'streets run across the line' clause is gone. The context keeps only the village's county and the shared water supply: no gates, no entry rules, no verdict. All four choices border Quebec, so only Derby Line's state settles it.",
+   "sources": ["https://en.wikipedia.org/wiki/Haskell_Free_Library_and_Opera_House", "https://en.wikipedia.org/wiki/Derby_Line,_Vermont", "https://en.wikipedia.org/wiki/Geography_of_Quebec"]},
+  "86c988cf37": {"verdict": "pass",
+   "why": "Fixed: the stem no longer names California or Mexico, so the Mexi + cali blend no longer stands out; the blend is told only in the context. Facts hold: the workers came for the Colorado River Land Company's irrigation system, and La Chinesca 'boasts more Chinese restaurants per capita than any other place in Mexico' (Wikipedia). All four choices are Baja California cities and only Mexicali is the capital. The Imperial Valley is not named.",
+   "sources": ["https://en.wikipedia.org/wiki/La_Chinesca", "https://grokipedia.com/page/Mexicali", "https://en.wikipedia.org/wiki/Tijuana"]},
+  "3a7ff77249": {"verdict": "pass",
+   "why": "Fixed: the salt choice is now 'Dry the fishermen's daily catch', a plausible but false use (the roofs are designed to catch water). None of the wrong choices is partly true: the eaves are kept shallow against hurricanes, so the roofs do not shade the walls, and snow never reaches the ground there. The four choices are of even length.",
+   "sources": ["https://en.wikipedia.org/wiki/Architecture_of_Bermuda", "https://en.wikipedia.org/wiki/Bermuda", "https://en.wikipedia.org/wiki/Climate_of_Bermuda"]}
+ }}
