@@ -1,0 +1,123 @@
+{
+  "unit": "texas",
+  "questions": {
+    "23a4a33b40": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "low",
+          "what": "T1 the-southwest's Rio Grande stem and card ('From El Paso to the Gulf', 'At El Paso, Texas, it turns south-east') already place El Paso at Texas's western end. T1 8687f3157e also prints El Paso as a wrong choice. The San Diego distance and Mountain Time still carry this key, and the lead has let it stand.",
+          "fix": "None needed."
+        }
+      ]
+    },
+    "885e140351": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "The stem teaches the answer before it asks: 'Rain thins across Texas from east to west... the desert at the state's far western tip gets fewer than 10.' The question then shrinks to 'which region is farthest west', and the fact this unit is meant to key (rain thinning across Texas, which T4 climates-of-the-united-states-explained leaves here) is given away rather than asked.",
+          "fix": "'Jasper County, among the pine forests of East Texas, gets about 60 inches of rain in an average year. On the map of four natural regions that Texas schools use, which region gets the least, under 12 inches a year in most places?' Put the east-to-west thinning in the context."
+        },
+        {
+          "axis": "lane",
+          "severity": "low",
+          "what": "The wrong choices 'the Great Plains' and 'the Coastal Plains' match T1 keys (30c1833356, and close to 37da2d60d9). That cannot be avoided with the four TEKS regions.",
+          "fix": "None needed."
+        }
+      ]
+    },
+    "64e4381f56": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "hook",
+          "severity": "low",
+          "what": "The city is reached through the storm alone; the place's own geography (a low barrier island) appears only in the context.",
+          "fix": "Optional: 'A hurricane swept over one city on a low barrier island of the Texas coast in September 1900, when it was the chief port of Texas.' Keep the seawall and the raising of the city out; they are T4's."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The fact-check marks 'the deadliest natural disaster in the history of the United States' uncertain. It is the usual official line, but still a record.",
+          "fix": "Take the fact-check's hedge: 'by most counts the deadliest natural disaster in US history', or 'the deadliest hurricane in US history'."
+        }
+      ]
+    },
+    "b4d6df72eb": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "low",
+          "what": "Same region choices as 885e140351, and the T1 Great Plains and Coastal Plain keys again. This cannot be avoided.",
+          "fix": "None needed."
+        }
+      ]
+    },
+    "312d0a115b": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The context says the Chisos 'are the only mountain range in the country that lies wholly inside a national park'. That is a record; the fact-check asks for a hedge.",
+          "fix": "'are often called the only mountain range...'."
+        }
+      ]
+    },
+    "a63b4282bb": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The context's exact heights for El Capitan (8,085 ft) and Emory Peak (7,825 ft) are sharper than the sources agree on (the fact-check's polish).",
+          "fix": "'about 8,100 feet'; 'about 7,800 feet'."
+        }
+      ]
+    },
+    "c80ab480ff": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "high",
+          "what": "'covers about 32,000 square miles of the Texas Panhandle and eastern New Mexico' is wrong. The context itself puts Lubbock, Midland and Odessa on the Llano, and they lie south of the Panhandle. The fact-check marks it ERROR.",
+          "fix": "'covers about 32,000 square miles of north-western Texas and eastern New Mexico'."
+        }
+      ]
+    },
+    "8ca0a5b5f1": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'Behind it lies the Laguna Madre' in the stem echoes the key 'Padre Island' (Madre, Padre). A test-wise reader pairs them, and no other choice has an echo.",
+          "fix": "'Behind it lies a long lagoon, one of only a handful on Earth saltier than the sea.' Name the Laguna Madre in the context."
+        }
+      ]
+    },
+    "994a7c5f01": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The context says the Brazos 'does not rise inside Texas'. That holds only by its farthest headwater draw in New Mexico (the fact-check).",
+          "fix": "'The Brazos, about 1,280 miles from the head of its longest draw in New Mexico, ...'."
+        },
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "The key text 'the Colorado River' is the same as the Grand Canyon river's, which T1 the-southwest prints as a wrong choice (26b4cb8d7a). A reader who knows only that river may doubt the key. 'Flows through Austin, the capital' settles it, and the context explains.",
+          "fix": "None needed; the context's 'The Colorado of Texas shares only its name...' covers it."
+        }
+      ]
+    }
+  },
+  "unit_notes": "No stem or context calls Texas the largest state. T1 keys appear only as hooks: Austin, the capital, in the Colorado stem, and the Rio Grande in Big Bend's. The Galveston storm is told as plain fact with its toll, without dwelling, and the seawall and the raising of the city are left to T4. No degree numbers and no climate alarm. No other final, card or bank hands over a key of this unit. History keys Juneteenth at Galveston and Coronado's Cibola and Quivira; the Llano stem uses Coronado's 1541 crossing only as a hook. Cooking's brisket is not touched. T4 north-americas-borderlands, the-great-plains, americas-coasts-harbors-and-islands and weather-that-shaped-settlement all leave these keys here, and none of their scopes hands them back. The Red River border, the Balcones Escarpment and Hill Country, and Dallas stay unkeyed."
+}

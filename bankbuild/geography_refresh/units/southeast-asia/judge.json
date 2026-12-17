@@ -1,0 +1,139 @@
+{
+  "unit": "southeast-asia",
+  "questions": {
+    "ea8867220b": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "The stem states 'more than 17,000 islands' flatly, while its own context says the counts run from about 13,500 to more than 18,000 depending on how small an island is counted (the fact-check also marks it uncertain). The stem settles a count that the context calls unsettled.",
+          "fix": "Hedge it in the stem: 'Its thousands of islands, some 17,000 by one count, would stretch about 5,100 km...'. Keep the range in the context."
+        },
+        {
+          "axis": "lane",
+          "severity": "low",
+          "what": "Indonesia is also keyed by T1 the-globe-and-its-great-lines (75b2d0146e, the equator). That is a different fact, and the lead has accepted it.",
+          "fix": "None needed."
+        }
+      ]
+    },
+    "1fa9e3774e": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'blew itself apart' overstates it: the context says the blasts tore away more than two-thirds of the island.",
+          "fix": "'blew most of itself apart'."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "'the loudest sound in recorded history' is the usual claim, but a record all the same.",
+          "fix": "'often called the loudest sound in recorded history'."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The context says Tambora's first blasts were 'heard about 1,600 km away'; the fact-check marks that uncertain. The stem's key is 'Krakatoa' but the context writes 'Anak Krakatau'. US agencies (USGS, the Smithsonian's volcano program) write 'Krakatau'.",
+          "fix": "Follow the fact-check's wording for Tambora ('not heard nearly so far away'). The fact-checker should confirm whether the naming rule wants 'Krakatau (Krakatoa)' or the familiar 'Krakatoa'."
+        }
+      ]
+    },
+    "f853bd3453": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "'rises 2,462 m': sources give 2,462 to 2,463 m.",
+          "fix": "'about 2,460 m'."
+        }
+      ]
+    },
+    "84c2d729b3": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "'More than 1,600 islands' is marked uncertain by the fact-check: sources say about 1,600, or 1,969.",
+          "fix": "'Some 1,600 islands' or 'nearly 2,000', whichever the fact-checker confirms."
+        }
+      ]
+    },
+    "e373ff780a": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "medium",
+          "what": "The context says 'New Guinea, the second-largest island, is shared by Indonesia and Papua New Guinea'. That is the fact T5 great-landforms-and-their-records plans to key ('New Guinea, the second-largest island, is split between Indonesia in the west and Papua New Guinea in the east'), so a lower tier hands over a higher tier's key.",
+          "fix": "Drop the New Guinea clause from the context: 'Timor is shared by Indonesia and Timor-Leste (East Timor), while Sumatra lies wholly in Indonesia; New Guinea lies far to the east.'"
+        }
+      ]
+    },
+    "8a51fe5046": {
+      "verdict": "ok",
+      "issues": []
+    },
+    "c94e1af627": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The context says 'King Rama I founded it in 1782', but the city stood before him (the fact-check).",
+          "fix": "'Thailand's capital since King Rama I made it his capital in 1782'."
+        }
+      ]
+    },
+    "6e805e44cb": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "hook",
+          "severity": "low",
+          "what": "The opening sentence (1,150 km by air from Ho Chi Minh City) is long. It belongs here, because T5 countries-shapes-and-sizes leaves Vietnam's two great cities to this unit, and it places Hanoi in the north, away from the Mekong. The water puppetry carries the wonder.",
+          "fix": "Optional: trim it to 'Hanoi, Vietnam's capital, lies in the far north, a long way from Ho Chi Minh City in the south.'"
+        },
+        {
+          "axis": "lane",
+          "severity": "low",
+          "what": "The key text 'the Red River' is the same as a wrong choice in T1 the-southwest (26b4cb8d7a), which means the US Red River. That is a text collision only.",
+          "fix": "Optional: have the context name it once as 'the Red River (Song Hong)'."
+        }
+      ]
+    },
+    "36490b1b7c": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "The key 'the Tonle Sap' is the only choice without the word 'Lake' ('Inle Lake', 'Lake Toba', 'Lake Lanao'), so it stands out by form in a question that asks 'Which lake is it?'.",
+          "fix": "Make the forms parallel: 'Tonle Sap Lake', 'Inle Lake', 'Lake Toba', 'Lake Lanao'."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The fact-check flags the stem's 'only about 2 m deep' (the depth falls to about 1 m) and the context's 'to 10,000 to 15,000 square km' (the top figure is about 16,000).",
+          "fix": "'only a metre or two deep'; '10,000 to 16,000 square km'."
+        }
+      ]
+    },
+    "a3a238da11": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "medium",
+          "what": "Two wrong choices are keyed by other units: Indonesia (T1 the-globe 75b2d0146e, and this unit's own ea8867220b) and Papua New Guinea (T2 new-zealand-and-the-pacific-islands d54cb177a4). Crosskeys rule 1 allows one.",
+          "fix": "Swap Papua New Guinea for Malaysia or Vietnam (neither is keyed anywhere): 'the Philippines', 'Indonesia', 'Thailand', 'Malaysia'."
+        }
+      ]
+    }
+  },
+  "unit_notes": "Every question has a real hook, no degree number appears, and no climate alarm. No other final, card or bank hands over a key of this unit. Others name these places only as hooks: cooking's pad thai at a Bangkok stall, trivia's MH370 leaving Kuala Lumpur, animal's Borneo orangutans. Science T4 keys Tambora's cooling in its stem, and Krakatoa's question uses Tambora only as a wrong choice. Science T5 keys Pinatubo, and Mayon's question uses it only as a wrong choice. None of these contexts hand over the T3 sacred-places key (Indonesia's Muslims), the where-africa-and-asia-crowd key (Java), the making-a-living keys (Mekong Delta rice, palm oil) or the T5 cities key (Bangkok as a primate city). The naming rule is met: Burma (Myanmar) in two contexts, Timor-Leste (East Timor) in one. The lead should settle one thing: T3 names-on-the-map-change plans to key 'Burma renamed', but the rule prints both names everywhere, so that unit needs another angle. Singapore, the Mekong Delta and Malaysia's two halves stay unkeyed, as the lead accepted."
+}

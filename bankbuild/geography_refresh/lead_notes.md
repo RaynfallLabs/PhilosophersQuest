@@ -545,3 +545,11 @@ stays the place. T4 stays about 72% US ("keep it").
 - **K2's survey name** is T4's key (the surveying unit): T3 south-asia's and
   the-roof-of-the-world's contexts and cards may say "K2 in the Karakoram"
   but never explain the name.
+- **T3 the-roof-of-the-world keys:** the Karakoram (K2 as hook), Nanga
+  Parbat, the Baltoro Glacier, Kangchenjunga, Gangkhar Puensum, Annapurna,
+  the Tibetan Plateau (the Third Pole), the Sherpa, Lhasa.
+- **Mount Kenya, settled:** T3 africas-land-and-waters keys it by the
+  equator; T2 the-andes' Chimborazo context no longer says it "stands near
+  the equator" (trimmed 2026-12-17, b901 re-carded). Its choice stays.
+- **Lake Malawi:** names-on-the-map-change keys Nyasaland, so no unit writes
+  "Lake Nyasa (Lake Malawi)"; the lake is plain Lake Malawi or left out.

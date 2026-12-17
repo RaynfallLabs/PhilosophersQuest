@@ -1,0 +1,138 @@
+{
+  "unit": "africas-land-and-waters",
+  "questions": {
+    "fca00f4309": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'Above it the river drops toward the coast' uses 'above' in its river sense (upstream), which a 7th-grader may read as 'north of it'.",
+          "fix": "'Upstream of Matadi the river drops toward the coast...'."
+        }
+      ]
+    },
+    "c620bf1102": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The context calls Khartoum 'the capital of Sudan' while the government has worked from Port Sudan during the war. The fact-check confirms Khartoum is still the capital.",
+          "fix": "None needed. Say it timelessly, as the context does now."
+        }
+      ]
+    },
+    "51200ee9c3": {
+      "verdict": "ok",
+      "issues": []
+    },
+    "0292e66e78": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "Two questions of this unit rest on the same link. The stem names 'the Blue Nile'. This unit's Lake Tana question sends the Blue Nile out of Lake Tana, and its context opens 'Lake Tana is the largest lake in Ethiopia'. Anyone who has met that card answers this one from the river's name alone, and the Khartoum stem adds 'from the mountains to the south-east'.",
+          "fix": "Cut 'the Blue Nile and' from the stem: 'Rivers rush off it toward the Nile, the Atbara among them, and they bring most of the Nile's summer flood and nearly all of its rich silt.' The summer rains, the Roof of Africa and the flood-and-silt fact carry the key, and the Rwenzori (the White Nile's mountains) stays a live wrong choice. Keep the Blue Nile in the context."
+        },
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'sometimes called the Roof of Africa' is also said of Kilimanjaro and of Lesotho (africas-countries keys Lesotho as the Kingdom in the Sky). Neither is a choice, so the line is safe.",
+          "fix": "None needed."
+        }
+      ]
+    },
+    "3ec7a3ed1b": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "medium",
+          "what": "History T2 songhai-empire-askia-the-great keys 'The Niger River' as the great river of West Africa that 'carried its trade canoes past the Sahara's southern edge'. This stem's 'great river of West Africa... north-east toward the Sahara. At the desert's edge it bends' lets that history fact hand the place over.",
+          "fix": "Key the boomerang course without the Sahara: 'One great river rises in hills only about 240 km from the Atlantic, yet it turns its back on the nearby ocean and runs inland for more than 1,500 km before it swings round in a great arc and reaches the Atlantic at last, about 4,200 km from its source. Which river is it?' Put the Sahara's edge in the context."
+        },
+        {
+          "axis": "lane",
+          "severity": "low",
+          "what": "The wrong choice 'the Gambia' matches africas-countries' key The Gambia (the country). That is one keyed wrong choice, which rule 1 allows. The context's line that European geographers linked the river with the Nile touches history's explorers, but as context only.",
+          "fix": "None needed."
+        }
+      ]
+    },
+    "0ae4022450": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'in West Africa' rules out the Okavango Delta (Botswana) and the Sudd (South Sudan) at once. 'just south of the Sahara' then rules out the coastal Niger Delta, and the key's word 'Inner' matches the inland setting. The question can be parsed, not known.",
+          "fix": "Drop 'in West Africa' so the Okavango and the Sudd, both great inland floods, stay live: 'Each year a great river's flood spills over a flat basin just south of the Sahara, and from about September to December...'. Diafarabé and the flood season carry the key; West Africa and Mali go in the context."
+        }
+      ]
+    },
+    "6088962193": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "medium",
+          "what": "The context's 'Lake Nyasa (Lake Malawi)' sets the two names side by side, which hands over T3 names-on-the-map-change's planned key (Nyasaland became Malawi). It also raises the lead's open naming question: Tanzania says Nyasa, Malawi says Malawi, and the US form is unconfirmed (the CIA World Factbook has long written 'Lake Nyasa'; the fact-checker should confirm). On the lead's question: if the lake must be named, plain 'Lake Malawi' is the name a 7th-grader meets in atlases and serves him best. The naming rule, though, would put the US form first, and that brings back the pairing.",
+          "fix": "The lake is a passing name in a context, so drop it: 'The Great Rift Valley holds lakes from Turkana in the north to Tanganyika and beyond in the south; Lake Victoria lies on the plateau between its two branches, not in the rift.'"
+        },
+        {
+          "axis": "tell",
+          "severity": "low",
+          "what": "'wall in a great trench' echoes the key 'the Great Rift Valley'.",
+          "fix": "'wall in a long trench'."
+        }
+      ]
+    },
+    "3ad7ab1e07": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "wonder",
+          "severity": "medium",
+          "what": "The wonder is ice near the equator, which T1 great-mountains-of-the-world (7a1a9ca800) keys for Kilimanjaro with exactly this choice set (Kilimanjaro, Kenya, Meru, Elgon). This unit's own Rwenzori question (50cd682b49) rests on glaciers almost on the equator too. A higher tier re-asks a lower tier's wonder, and the unit repeats itself.",
+          "fix": "Lead with what is Mount Kenya's own: 'The Kikuyu people believed that God, Ngai, lived on one great mountain when he came down from the sky, and they once built their houses with the doors facing it. Its jagged twin peaks make it the second-highest mountain in Africa. Which mountain is it?' (T3 cool-highlands-of-the-tropics leaves Mount Kenya's height to this unit.) Move the 16 km from the equator and the ice to the context."
+        },
+        {
+          "axis": "lane",
+          "severity": "medium",
+          "what": "T2 the-andes (7fb5f8a9bc) has the context line 'Cotopaxi, Kilimanjaro and Mount Kenya stand near the equator too', so a lower tier hands this key over. It is the same leak the lead already trimmed from T1 great-mountains and great-rivers.",
+          "fix": "Lead: trim Mount Kenya from the-andes 7fb5f8a9bc's context (and its card, if the card names Mount Kenya), for example 'Cotopaxi and Kilimanjaro stand near the equator too'."
+        },
+        {
+          "axis": "tell",
+          "severity": "low",
+          "what": "With '16 km south of the equator' in the stem, T1 the-globe's key that the equator crosses Kenya (8f332ac65b) points at the one choice named Kenya. The fix above removes the equator from the stem.",
+          "fix": "As above."
+        }
+      ]
+    },
+    "50cd682b49": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Spelling: the stem writes 'Rwenzori' and the context adds 'also spelled Ruwenzori'.",
+          "fix": "The fact-checker should confirm the US (BGN) form under the naming rule and lead with it."
+        },
+        {
+          "axis": "wonder",
+          "severity": "low",
+          "what": "This shares the ice-on-the-equator wonder with Mount Kenya's question. The fix there clears it, and this question should keep the wonder.",
+          "fix": "None here."
+        }
+      ]
+    },
+    "9dbc3856bf": {
+      "verdict": "ok",
+      "issues": []
+    }
+  },
+  "unit_notes": "No earth process is keyed (the context says nothing of how the Rift formed, science's key) and no explorer is keyed. The Nile's floods appear only as the Ethiopian Highlands' gift of water and silt, never as Egypt's flood history (history's Kemet and nilometer keys). The Rwenzori's shrinking glaciers are a measured fact since 1906, with no forecast. No degree numbers. The naming rule is open only for Lake Nyasa / Lake Malawi (see 6088962193) and Rwenzori / Ruwenzori. Cross-unit flags for the lead: (1) T2 the-andes 7fb5f8a9bc's context names Mount Kenya near the equator (see 3ad7ab1e07); (2) T1 great-mountains 7a1a9ca800 uses the same four choices as 3ad7ab1e07; (3) T3 names-on-the-map-change's Nyasaland key versus the Rift context. Scope pointers to check: T1 great-mountains and T5 how-climates-vary leave 'Kilimanjaro's measured ice' to this unit, and T1 natural-wonders leaves 'Victoria Falls and the Zambezi in depth' here, but this unit keys neither (the Rwenzori carry the measured ice, and Victoria Falls is only a wrong choice). Either key them or point those not_here notes elsewhere. T1 great-lakes leaves 'Tanganyika's depth' and T1 great-rivers 'the Congo's depth' here, and both are given in stems rather than keyed, which is fine as hooks."
+}
