@@ -1,0 +1,110 @@
+{
+ "unit": "natural-wonders-of-the-world",
+ "questions": {
+  "11d7c9f166": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The stem never says where the reef is (the scope: 'each with what makes it a wonder and where it is'); the wonder is all count and size. The three 'Great ... Reef' choices are real but unknown to a 5th grader, so the question works by the famous name, which is fine at T1.",
+     "fix": "'...strung out for over 2,300 km (about 1,400 miles) of the Coral Sea.' (the sea's name places it without killing a choice; the context already says Queensland, Australia)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T2 australia's scope plans to key the reef 'lying off Queensland's coast (check its length, more than 2,000 km)'; this stem gives the length and the context gives Queensland.",
+     "fix": "Lead: tell the T2 australia builder to key something new about the reef, not its length or its coast."
+    }
+   ]
+  },
+  "72b5e3d55b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'Lake Victoria, which the Nile flows out of on its way north' hands over great-lakes-of-the-world's key (Q6: the lake the Nile flows out of near Jinja), judged in this same batch. lead_notes' rule: a context never states another unit's key.",
+     "fix": "'Victoria Falls lies on the Zambezi River, on the border of Zambia and Zimbabwe, where the river drops about 108 metres over a cliff about 1.7 km wide, the largest sheet of falling water on Earth. The Nile, the Congo and the Niger are great rivers of Africa too, but none of them flows over the falls, and Lake Victoria, which shares the queen's name, lies far to the north in East Africa.'"
+    }
+   ]
+  },
+  "c83b28be3c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d3a6cea716": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'about three-fifths of it lies in Brazil' hands over famous-countries-of-the-world's FINAL key (Brazil, keyed by 'most of the Amazon rainforest grows inside its borders'). The fact sheet kept Brazil out of the stem for this reason, but the context breaks the same rule.",
+     "fix": "'The Amazon rainforest covers most of the great basin of the Amazon River in South America, from the foot of the Andes to the Atlantic. The Congo rainforest of central Africa is the second largest, while the Daintree in north-eastern Australia and the rainforest of Borneo are far smaller.'"
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The largest rainforest is the most famous name a 5th grader knows, and the hook is two numbers (nine countries, 15,000 kinds of trees). It is a fair T1 basic, but thin.",
+     "fix": "Optional: add one picture of the place, e.g. that in many parts of it rivers are the only roads and people travel by boat (source it)."
+    }
+   ]
+  },
+  "220f46865b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The northern-lights hook is stapled on: the answer is settled wholly by the second sentence's definition ('Norway, Sweden and Denmark together make up one region'), and the lights play no part. lead_notes say this unit keys Scandinavia BY the northern lights (the scope: where to see them). The definition is also the first half of what T5 regions-at-world-scale keys (Scandinavia against the Nordic countries).",
+     "fix": "Let the lights lead to the place: 'The northern lights glow most often in a ring of sky around the far north: over Alaska, northern Canada and the north of one region of Europe, whose land reaches far beyond the Arctic Circle. On many clear nights from September to April they ripple in green curtains over Tromsø, a city on its northern coast. Which region is it?' Keep the three countries in the context ('Scandinavia is the region of Denmark, Norway and Sweden; Norway and Sweden reach far north of the Arctic Circle...'). The choices stay live: the British Isles, the Baltic states and the Low Countries all lie south of the Arctic Circle."
+    }
+   ]
+  },
+  "ab53697207": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Naming rule: the US government's form for Uluru is not confirmed. The fact sheet could not read the GEOnet Names Server entry, and this judge could not either (the server did not answer and the web-search allowance was spent). 'Uluru (Ayers Rock)' follows Australia's official order (Uluru / Ayers Rock, Northern Territory register, 2002), so it is very likely right. The two bracketed choices are also the two longest (gate WARN 2.44), but the key is not alone in that.",
+     "fix": "Lead: check the GNS entry for Uluru before ship; if the US name is 'Ayers Rock', write 'Ayers Rock (Uluru)' in the choice and the context."
+    }
+   ]
+  },
+  "5c293a0970": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The hook repeats the-west's FINAL Great Salt Lake stem almost point for point ('swimmers float in it with hardly any effort', 'several times saltier than the ocean', 'no outlet'). The keys differ (Utah there, the Dead Sea here) and the Jordan settles this one, but two T1 stems with one picture read like a template. The context names Jordan, Israel and the West Bank as plain geography, which is neutral.",
+     "fix": "Optional: lead with something the Great Salt Lake lacks: 'Bathers on the shores of one salty lake smear themselves with its black mud, and when they wade in they float with no effort at all; its water is nearly ten times as salty as the ocean. The Jordan River flows into it, but no river flows out. Which body of water is it?' (source the mud on the fact sheet)."
+    }
+   ]
+  },
+  "a977228431": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The stem opens on a named man, Dionisio Pulido, a discovery-story shape the T1 craft avoids; he is not asked about and the key is the place, so it stands. The cornfield is the story's defining detail, but cooking keys corn's homeland in southern Mexico and science's teosinte stem calls it 'a wild grass of Mexico', a weak pointer to the key.",
+     "fix": "Optional: 'A farmer was at work in his cornfield one February afternoon in 1943 when a crack in the ground...' (keep Pulido's name for the context)."
+    }
+   ]
+  },
+  "27ba08870b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "All three wrong choices are inland cities (Brasília, São Paulo, Belo Horizonte), so the stem's bay, sea and beaches rule them out for anyone who knows where they lie; Brasília is the right mix-up for a capital question, not for a harbour. Few 5th graders know those cities' sites, so the question still tests Sugarloaf and Rio's harbour.",
+     "fix": "Replace Belo Horizonte with Salvador, a city on a great bay of its own, the Bay of All Saints, with beaches (source it), so a bay city stays live beside Rio."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, land 5 and places 4, as planned, and every wonder of the scope keyed once: the Great Barrier Reef (largest reef), the Zambezi (by Victoria Falls, Mosi-oa-Tunya), Venezuela (by Angel Falls), the Amazon rainforest (largest), Scandinavia (by the northern lights, after the fix), Uluru (Ayers Rock) (sacred to the Anangu, the climb closed in 2019), the Dead Sea (floating, Jordan in, none out), Mexico (by Paricutin) and Rio de Janeiro (by Sugarloaf and Guanabara Bay). No answer is keyed twice, and no fact is keyed by two of the three units judged together. FIXES (3 medium): the Victoria Falls context hands over great-lakes-of-the-world's Lake Victoria key; the Amazon context hands over famous-countries' final Brazil key; the Scandinavia question's lights are stapled to a definition. Framing: Uluru is told plainly and respectfully (the Anangu, the closure), no sacred story told; the Dead Sea's shores are named as plain geography; no climate alarm. Naming: no Gulf, McKinley or Lake America mention; Uluru's US form is unconfirmed (see that question). Lanes: no animal in any stem (the reef's spawning and the melomys left out); how auroras glow, how reefs grow and how volcanoes rise stay science's; the floating is stated beside the saltiness, never as its cause; Christ the Redeemer, the tepui and its Pemon name, Paricutin's buried church, and the Dead Sea's lowest shore and falling level are left to their units. Notes for the lead on other units' entries: T3 africas-land-and-waters' and T3 names-on-the-map-change's not_here say T1 keys Victoria Falls' local name and border, but this unit (per lead_notes) keys the Zambezi and only names both, which still keeps them off those units; T5 great-landforms-and-their-records' not_here credits the Grand Canyon to this unit, but regions-of-the-united-states keys it; T2 australia must not key the reef's length or its Queensland coast (this unit gives both); T5 regions-at-world-scale keys Scandinavia against the Nordic countries, and after the fix this unit leaves Scandinavia's three countries to the context. Gate: no FLAG; length-parity WARNs cleared (the key is the longest choice only beside Kata Tjuta's equally long bracketed name)."
+}

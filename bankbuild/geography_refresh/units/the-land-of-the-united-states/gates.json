@@ -1,14 +1,14 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "14027c7ab4": {
+  "df472a9ab2": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.47 > 1.30"
    ],
    "info": [
-    "voice: long(48>45)"
+    "voice: long(46>45)"
    ],
    "flag": []
   },
@@ -20,13 +20,13 @@
    ],
    "flag": []
   },
-  "a2f59e784c": {
+  "37da2d60d9": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.42 > 1.30"
    ],
    "info": [
-    "voice: long(46>45)"
+    "voice: long(48>45)"
    ],
    "flag": []
   },
@@ -40,10 +40,10 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"mississippi river\""
    ]
   },
-  "6c149c6517": {
+  "514b31f60c": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max deviation 15.2% > 15%"
+    "length_parity: length_parity: max/min ratio 1.31 > 1.30"
    ],
    "info": [],
    "flag": []
@@ -51,7 +51,7 @@
   "b3b2c4ca36": {
    "fail": [],
    "warn": [
-    "answer_collision: Answer collides with 1 other question(s); top match idx=145 jaccard=1.00"
+    "answer_collision: Answer collides with 1 other question(s); top match idx=154 jaccard=1.00"
    ],
    "info": [
     "voice: long(46>45)"
@@ -66,19 +66,17 @@
    "info": [],
    "flag": []
   },
-  "f97422081c": {
+  "4275aab40f": {
    "fail": [],
    "warn": [],
-   "info": [
-    "voice: long(48>45)"
-   ],
+   "info": [],
    "flag": []
   },
-  "ff0ab8d5e8": {
+  "b67d761089": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(50>45)"
+    "voice: long(53>45)"
    ],
    "flag": []
   }

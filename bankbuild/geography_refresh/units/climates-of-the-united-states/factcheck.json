@@ -1,0 +1,62 @@
+{"unit": "climates-of-the-united-states",
+ "questions": {
+  "8d135701f5": {"verdict": "ok", "checks": [
+   {"claim": "A hurricane has (sustained) winds of at least 74 miles an hour", "result": "ok", "source": "https://www.weather.gov/mob/tropical_definitions", "note": ""},
+   {"claim": "Hurricanes can strike from June to November (the season runs June 1 to November 30; US landfalls fall between June 9 and November 24 on record)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Atlantic_hurricane_season ; https://en.wikipedia.org/wiki/List_of_United_States_hurricanes", "note": ""},
+   {"claim": "Most come ashore in August and September (about 25% and 40% of US landfalls; activity peaks mid-September)", "result": "ok", "source": "https://grokipedia.com/page/List_of_United_States_hurricanes ; https://www.weather.gov/mob/tropical_definitions", "note": ""},
+   {"claim": "Key: the Atlantic and Gulf coasts are struck most often", "result": "ok", "source": "https://grokipedia.com/page/List_of_United_States_hurricanes ; https://en.wikipedia.org/wiki/List_of_United_States_hurricanes", "note": ""},
+   {"claim": "Wrong choices: Pacific and Great Lakes; Atlantic and Pacific; Gulf and Great Lakes are not the most-struck coasts (the 1858 San Diego storm is the only known hurricane-force Pacific storm in California; the Great Lakes see no hurricane landfalls)", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_United_States_hurricanes", "note": ""},
+   {"claim": "Context: Florida has been hit more often than any other state, and has both an Atlantic and a Gulf coast", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_United_States_hurricanes ; https://grokipedia.com/page/List_of_United_States_hurricanes", "note": ""},
+   {"claim": "Context: hurricanes almost never reach California's Pacific coast; a few have struck Hawaii (six Pacific hurricanes)", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_United_States_hurricanes", "note": ""},
+   {"claim": "Context: the Gulf of America (Gulf of Mexico) written by the naming rule", "result": "ok", "source": "bankbuild/geography_refresh/lead_notes.md", "note": ""}
+  ]},
+  "a715ad54e5": {"verdict": "uncertain", "checks": [
+   {"claim": "Tornado Alley stretches from Texas north through Oklahoma and Kansas into Nebraska (its core)", "result": "ok", "source": "https://grokipedia.com/page/Tornado_Alley ; https://en.wikipedia.org/wiki/Tornado_Alley", "note": ""},
+   {"claim": "Tornado Alley is where tornadoes strike most often in the US", "result": "ok", "source": "https://grokipedia.com/page/Tornado_Alley ; https://www.nssl.noaa.gov/education/svrwx101/tornadoes/", "note": ""},
+   {"claim": "The US has more tornadoes than any other country (Canada second)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tornado_Alley", "note": ""},
+   {"claim": "Most of the Alley's tornadoes come from April to June", "result": "ok", "source": "https://grokipedia.com/page/Tornado_Alley ; https://www.nssl.noaa.gov/education/svrwx101/tornadoes/", "note": "NSSL gives May into early June for the southern Plains, June or July for the northern Plains; April to June stands for the Alley as a whole (Grokipedia)."},
+   {"claim": "Key: the Alley stretches across the Great Plains", "result": "ok", "source": "https://grokipedia.com/page/Tornado_Alley ; https://grokipedia.com/page/Great_Plains", "note": ""},
+   {"claim": "Wrong choices: the Coastal Plain, the Great Basin and the Colorado Plateau are not the Alley's region", "result": "ok", "source": "https://grokipedia.com/page/Tornado_Alley", "note": ""},
+   {"claim": "Context: the Great Plains are the wide, flat grassland east of the Rocky Mountains", "result": "ok", "source": "https://grokipedia.com/page/Great_Plains", "note": ""},
+   {"claim": "Context: the Great Plains reach from Canada into northern Texas", "result": "uncertain", "source": "https://grokipedia.com/page/Great_Plains ; https://en.wikipedia.org/wiki/Great_Plains", "note": "Sources disagree on the southern end. Grokipedia's intro says 'southern reaches into northern Texas', but its own terminology section ends them at the Balcones fault zone in central Texas, and Wikipedia (USGS sections: the Edwards Plateau in south-central Texas, the Central Texas section) says the plains run 'northward from the Mexican boundary'. 'Into northern Texas' reads as the southern end and is too short. Fix: 'that reaches from Canada south into Texas' (or 'deep into Texas')."},
+   {"claim": "Context: Tornado Alley is a nickname, not on any official map (never officially defined by the National Weather Service)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tornado_Alley ; https://www.nssl.noaa.gov/education/svrwx101/tornadoes/", "note": ""}
+  ]},
+  "2ccd9f41ac": {"verdict": "ok", "checks": [
+   {"claim": "Mount Washington is 6,288 feet tall and the highest peak in the Northeast", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mount_Washington ; https://grokipedia.com/page/Mount_Washington", "note": ""},
+   {"claim": "Observers on the summit measured a 231 mph gust in April 1934 (April 12)", "result": "ok", "source": "https://mountwashington.org/the-big-wind/ ; https://en.wikipedia.org/wiki/Mount_Washington", "note": ""},
+   {"claim": "It was the fastest wind measured at Earth's surface until 1996 (Barrow Island, Australia)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mount_Washington ; https://grokipedia.com/page/Mount_Washington_Observatory", "note": ""},
+   {"claim": "Key: New Hampshire (Presidential Range of the White Mountains, Coos County)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mount_Washington ; https://mountwashington.org/the-big-wind/", "note": ""},
+   {"claim": "Wrong choices: Massachusetts, Vermont, New York do not hold this 6,288-foot peak", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mount_Washington", "note": "A small town called Mount Washington lies in Massachusetts, but the stem's 6,288-foot peak and its record gust settle it."},
+   {"claim": "Context: the observatory calls it the home of the world's worst weather (its slogan, not a measured claim)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mount_Washington", "note": ""},
+   {"claim": "Context: about 280 inches of snow fall on the summit in an average winter (281.8 in, 1991-2020)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mount_Washington", "note": ""},
+   {"claim": "Context: the 1934 gust is still the fastest wind recorded at a weather station with people on duty (staffed, non-automated station)", "result": "ok", "source": "https://mountwashington.org/the-big-wind/", "note": ""}
+  ]},
+  "0c2d9644af": {"verdict": "ok", "checks": [
+   {"claim": "Guinness World Records names Yuma, Arizona, the sunniest place (city) on Earth", "result": "ok", "source": "https://grokipedia.com/page/Yuma,_Arizona ; https://en.wikipedia.org/wiki/Yuma,_Arizona", "note": "The Guinness record page itself could not be read (404 at guinnessworldrecords.com/world-records/sunniest-place); both encyclopedias credit the Guinness title to Yuma."},
+   {"claim": "The sun shines for about 90 percent of daylight hours (91%, about 4,000 hours a year)", "result": "ok", "source": "https://grokipedia.com/page/Yuma,_Arizona ; https://en.wikipedia.org/wiki/Yuma,_Arizona", "note": ""},
+   {"claim": "Only about 3 inches of rain fall in an average year (3.09 to 3.36 in)", "result": "ok", "source": "https://grokipedia.com/page/Yuma,_Arizona ; https://en.wikipedia.org/wiki/Yuma,_Arizona", "note": ""},
+   {"claim": "Key: Yuma", "result": "ok", "source": "https://en.wikipedia.org/wiki/Yuma,_Arizona", "note": ""},
+   {"claim": "Wrong choices: Phoenix, Tucson, Flagstaff do not hold the Guinness title", "result": "ok", "source": "https://en.wikipedia.org/wiki/Yuma,_Arizona", "note": ""},
+   {"claim": "Context: Yuma lies in the Sonoran Desert in Arizona's south-western corner, beside the Colorado River, California to the west and Mexico to the south", "result": "ok", "source": "https://en.wikipedia.org/wiki/Yuma,_Arizona ; https://grokipedia.com/page/Yuma,_Arizona", "note": ""},
+   {"claim": "Context: afternoons average more than 100 F from June through September", "result": "ok", "source": "https://en.wikipedia.org/wiki/Yuma,_Arizona", "note": "1991-2020 mean highs: June 103.3, July 106.7, August 106.4, September 101.4 (Grokipedia rounds September to 100); May 94.3 and October 90.2 stay below."}
+  ]},
+  "4b0d3d9f87": {"verdict": "ok", "checks": [
+   {"claim": "Seattle is famous for grey skies and drizzle; much of its rain is light", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_Seattle ; https://grokipedia.com/page/Climate_of_Seattle", "note": ""},
+   {"claim": "Rain falls on about 150 days of an average year (150 to 156 days with at least 0.01 in)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_Seattle ; https://grokipedia.com/page/Climate_of_Seattle", "note": ""},
+   {"claim": "New York City and Miami each get more rain in a year than Seattle", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_Seattle ; https://grokipedia.com/page/Climate_of_New_York_City", "note": ""},
+   {"claim": "Key: Seattle", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_Seattle", "note": ""},
+   {"claim": "Wrong choices: Chicago, Boston, Denver are not famed for grey drizzle and do not have about 150 rainy days (Denver is semi-arid)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_Seattle", "note": "Chicago and Boston also get less rain than New York City, but the drizzle and the 150 days single out Seattle."},
+   {"claim": "Context: Seattle gets about 39 inches of rain a year (39.3 in, 1991-2020)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_Seattle ; https://grokipedia.com/page/Climate_of_Seattle", "note": ""},
+   {"claim": "Context: most of it falls from November to March, and the summers are dry", "result": "ok", "source": "https://grokipedia.com/page/Climate_of_Seattle ; https://en.wikipedia.org/wiki/Climate_of_Seattle", "note": "About 70 percent falls November through March (Grokipedia); June to September is among the driest of any large US city (Wikipedia)."},
+   {"claim": "Context: Seattle is in the Pacific Northwest", "result": "ok", "source": "https://grokipedia.com/page/Pacific_Northwest", "note": ""},
+   {"claim": "Context: the mossy Hoh Rain Forest lies to Seattle's west, on the Olympic Peninsula, and gets about 140 inches", "result": "ok", "source": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm", "note": "NPS: 'the yearly average of 140 inches' of precipitation; the Hoh lies on the west side of Olympic National Park; mosses and ferns blanket it."}
+  ]},
+  "1d522d5025": {"verdict": "ok", "checks": [
+   {"claim": "California's coast is mild, kept cooler in summer and warmer in winter by the ocean", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_California", "note": "'The influence of the ocean generally moderates temperature extremes, creating warmer winters and substantially cooler summers in coastal areas.'"},
+   {"claim": "Key: dry summers and rainy winters", "result": "ok", "source": "https://grokipedia.com/page/Climate_of_California ; https://en.wikipedia.org/wiki/Climate_of_California", "note": ""},
+   {"claim": "Wrong choices: rainy summers and dry winters; rainy all year; dry all year are all wrong for the coast", "result": "ok", "source": "https://grokipedia.com/page/Climate_of_California", "note": ""},
+   {"claim": "Context: about three-quarters of the rain falls from November to March; July and August pass with almost none", "result": "ok", "source": "https://grokipedia.com/page/Climate_of_California", "note": "'approximately 75 percent of annual totals falling between November and March'; 'negligible amounts in July and August in most regions outside the Sierra Nevada'."},
+   {"claim": "Context: in summer cool fog often drifts in from the sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Climate_of_California ; https://grokipedia.com/page/Climate_of_California", "note": ""}
+  ]}
+ },
+ "unit_notes": ""}

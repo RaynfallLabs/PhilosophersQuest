@@ -1,0 +1,87 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "8d135701f5": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "a715ad54e5": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=126 jaccard=1.00"
+   ],
+   "info": [
+    "voice: long(48>45)"
+   ],
+   "flag": []
+  },
+  "2ccd9f41ac": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.86 > 1.30",
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Mount Washington\" without geographic anchor"
+   ],
+   "info": [
+    "voice: long(48>45)"
+   ],
+   "flag": []
+  },
+  "0c2d9644af": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.25 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "4b0d3d9f87": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=80 jaccard=1.00"
+   ],
+   "info": [
+    "voice: long(47>45)"
+   ],
+   "flag": []
+  },
+  "1d522d5025": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "acb9d56f47": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.50 > 1.30",
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Mount Waialeale\" without geographic anchor"
+   ],
+   "info": [
+    "voice: long(46>45)"
+   ],
+   "flag": []
+  },
+  "2a086c501f": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "dcf84dc706": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30",
+    "answer_collision: Answer collides with 2 other question(s); top match idx=3 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

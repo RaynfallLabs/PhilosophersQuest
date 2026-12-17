@@ -1,0 +1,122 @@
+{
+ "unit": "the-land-of-the-united-states",
+ "questions": {
+  "14027c7ab4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'wind and rain have worn its peaks' names the wrong main agents loosely: the fact-check notes the wearing was done mostly by rain, frost and running water. The erosion is only the stem's description (science keys the process), so a simpler, truer phrase is enough.",
+     "fix": "'The range is so old that ages of rain, frost and rivers have worn its peaks into low, rounded, forested ridges, and not one of them reaches 7,000 feet.'"
+    }
+   ]
+  },
+  "30c1833356": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'a wide, nearly treeless grassland' leans toward the word 'Plains'; the Coastal Plain choice keeps 'Plain' from deciding alone, and the location (east of the Rockies, Canada into Texas) does the work, which is the grade's map knowledge. regions-of-the-united-states' final Denver context ('Denver sits where the Great Plains meet the Rocky Mountains') also pre-teaches a little of this.",
+     "fix": "Keep. If the lead wants it tighter: 'East of the Rocky Mountains, a land of prairie grass with hardly a tree stretches from Canada south into Texas...'"
+    }
+   ]
+  },
+  "a2f59e784c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Restatement: 'one low, flat land region' restates 'Plain', and 'stretches from Massachusetts to the border of Mexico' plus all of Florida tells any child who knows Florida is a coast state that the region runs along the coast. So a 5th grader who has never met the Coastal Plain can build its name from the stem (config: a landform may be named from a description at T1 only when the name cannot be worked out from the description's own words). The scope keys this self-describing name, so some of the tell cannot be removed, but the stem should not add the description on top of it.",
+     "fix": "Cut the description and let the record carry the question: 'Britton Hill, the highest point in Florida, rises only 345 feet above sea level, lower than the highest point of any other state. All of Florida lies in one of the country's big land regions, which reaches from Massachusetts to the border of Mexico. Which region is it?' Keep 'the flattest land region of the country' in the context, where it already is."
+    }
+   ]
+  },
+  "d9c17077db": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Gate FLAG (toddler 'mississippi river') cleared: the source-to-Gulf run past ten states, with the Ojibwe name as its hook, is the scope's 5th-grade key (TEKS 5.6D). Still, of the four choices only the Mississippi itself reaches the Gulf of America (the Missouri and the Arkansas feed it, the Colorado runs to the Gulf of California), so 'reach the Gulf' alone decides for a child who knows that. 'The Colorado River' is also ambiguous: Texas has a Colorado River that does reach the Gulf of America (the Ojibwe name and the ten states still rule it out).",
+     "fix": "Optional: swap 'the Colorado River' for another long river of the same basin that a 5th grader may confuse with it, such as 'the Tennessee River' (it flows into the Ohio; source its course and name on the fact sheet), so the Gulf clue is not the only one at work."
+    }
+   ]
+  },
+  "6c149c6517": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says the Missouri 'winds across the Great Plains' after rising in the Rockies of Montana and passing the capitals of the Dakotas. That hands over Q2's key in this same unit (the grassland east of the Rockies from Canada to Texas is the Great Plains) to any player who meets this question first.",
+     "fix": "'...rises among the Rocky Mountains of Montana and winds east and south across the grasslands of the Dakotas, past Bismarck and Pierre, their capitals. At last it pours into the Mississippi. Which river is it?' (name the Great Plains only in the context, or not at all)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context's 'the Ohio joins the Mississippi far to the east', read right after 'joins the Mississippi about 18 miles north of St. Louis', misplaces the Ohio's mouth: Cairo, Illinois lies about 110 miles south and only about 55 miles east of St. Louis, downstream (fact-check).",
+     "fix": "'...the Platte flows across Nebraska into the Missouri, and the Ohio flows in from the east to join the Mississippi at Cairo, Illinois, well downstream of St. Louis.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'the Ohio River' is the weakest choice: its name is a state of the East, so 'rises among the Rocky Mountains of Montana' rules it out for any 5th grader.",
+     "fix": "Optional: replace it with 'the Yellowstone River' (it rises in the Rockies and crosses Montana, but joins the Missouri near the North Dakota line and passes neither capital; source it on the fact sheet), and name the Ohio in the context as above."
+    }
+   ]
+  },
+  "b3b2c4ca36": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'runs about 800 miles' rests on Grokipedia's intro; Wikipedia's infobox and Grokipedia's own body give about 700 miles. Gate WARN answer_collision with T3 why-the-dry-places-are-dry is cleared: that unit keys the Cascades' rain shadow, this one the chain of volcanoes, as lead_notes rule.",
+     "fix": "'The Cascade Range runs more than 700 miles, and Mount Rainier, about 14,410 feet, is its highest peak.'"
+    }
+   ]
+  },
+  "8d7bc5bb91": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f97422081c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Less than 100 miles from the lowest place in North America' rules out two wrong choices with facts this unit itself teaches: Q7 puts the lowest place in a California valley, and Q6 puts Mount Rainier in Washington, so Mount Rainier and Mount Elbert (Colorado), the two real misconceptions, drop out and only Whitney and Shasta stay live.",
+     "fix": "Move the nearness to the context: stem 'The highest peak in the 48 joined states rises 14,505 feet. So many hikers want to climb it that permits to hike its main trail in summer are handed out by lottery. Which mountain is it?' Context: 'Mount Whitney stands on the crest of the Sierra Nevada in California, less than 100 miles from the lowest place in North America. Mount Elbert, the highest of the Rocky Mountains, falls 65 feet short, and Mount Rainier and Mount Shasta are lower still.' (Do not name Death Valley there: Q7 keys it.)"
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'Mount McKinley (Denali) is taller, but it is in Alaska' hands over regions-of-the-united-states' FINAL key (the largest state holds Mount McKinley (Denali): Alaska), and this unit's not_here bars Mount McKinley. The naming form itself is correct.",
+     "fix": "Drop the clause; the stem's 'in the 48 joined states' already says what the record covers (see the context above)."
+    }
+   ]
+  },
+  "ff0ab8d5e8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Many Native Hawaiians honour it' shares the root 'Hawaii' with the key 'Hawaii (the Big Island)' and with no wrong choice, a stem-to-answer echo a test-wise child can follow.",
+     "fix": "Keep the first sentence, then: 'Pele, the volcano goddess of the islands' old faith, is said to live in its crater, and many islanders honour it as her home. On which isle does Kilauea rise?'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Not this question's fault: regions-of-the-united-states' FINAL Honolulu context ('The Big Island ... has the active volcanoes Kilauea and Mauna Loa') hands over this key. The sacred site is told respectfully and attributed, with no sacred story keyed.",
+     "fix": "Lead: trim regions' Honolulu context to 'The Big Island, whose real name is Hawaii, is the largest of the eight main islands, but the capital is not there.' No change here beyond the fix above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, land 8 and places 1, as planned, covering the scope east to west: the Appalachians (old, worn low; West Virginia wholly within them), the Great Plains (sod houses), the Coastal Plain (Florida, Britton Hill), the Mississippi (Ojibwe name, Gulf, ten states), the Missouri (from Montana's Rockies past the Dakotas' capitals), the Cascades (Rainier, St. Helens), Death Valley (Badwater), Mount Whitney (the lottery) and Kilauea on the Big Island. No answer is keyed twice, and no fact is keyed by two of the three units judged together. FIXES (6 medium): the Coastal Plain's restatement; the Missouri stem naming the Great Plains (Q2's key) and its context's misplaced Ohio; the Whitney stem's nearness clause and its context's Mount McKinley (Denali) (regions' final key, and this unit's not_here); Kilauea's 'Native Hawaiians' echo of the key. Naming: the Gulf of America (Gulf of Mexico) is written correctly at its first mention in Q2's and Q3's contexts and Q4's stem; Mount McKinley (Denali) is in the right form but must leave Q8's context. Gate: the answer_collision WARN on the Cascade Range and the toddler FLAG on the Mississippi are cleared (see each question). Cross-unit, for the lead: regions-of-the-united-states' FINAL Honolulu context names Kilauea on the Big Island (this unit's key): trim it there. Regions' Denver context ('where the Great Plains meet the Rocky Mountains') pre-teaches Q2 a little (low). Within the unit, Q2's context ('the Coastal Plain along the Atlantic and the Gulf of America (Gulf of Mexico)') pre-teaches Q3 a little (low; the card teaches every rung anyway). Lanes: science's 1980 St. Helens eruption and the Appalachians' erosion stay hooks, never keys; the Dust Bowl, the bison, Kansas City, Lake Itasca, Mount Mitchell, Denver and the Smokies, Death Valley's heat and Mauna Kea are left out; Bismarck and Pierre are no other unit's keys. Strand: the Kilauea question is tagged places as the scope asks."
+}

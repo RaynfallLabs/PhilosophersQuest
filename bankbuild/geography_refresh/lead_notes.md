@@ -274,3 +274,15 @@ stays the place. T4 stays about 72% US ("keep it").
   It also keys Venezuela by Angel Falls, the Zambezi by Victoria Falls, Uluru
   (Ayers Rock), the Dead Sea, the Great Barrier Reef, the Amazon rainforest and
   Scandinavia by the northern lights.
+- **Final units trimmed for later keys (2026-12-16):** our-neighbours' St.
+  Lawrence context no longer says the Niagara joins Erie (great-lakes keys
+  Erie by Niagara); the regions pilot's Oahu context and card no longer tie
+  Kilauea to the Big Island (the-land-of-the-united-states keys it). A later
+  unit that finds a final unit's context or card handing over its key tells
+  the lead, who trims the final unit.
+- **The Tropics:** T1 hot-places-and-cold-places places the Tropics by named
+  places (Cancer through a Bahamas beach and Mexico; Capricorn through São
+  Paulo and Australia), a 5th-grade skill. The T3 dry-places pilot keys the
+  Tropic of Capricorn through the Kalahari as the dry belt's line, a 7th-grade
+  lesson. Both stand: different places, different grades. No third unit keys
+  "which line runs through X" for a Tropic.

@@ -1,0 +1,112 @@
+{
+ "unit": "great-lakes-of-the-world",
+ "questions": {
+  "49a58e0be9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem stacks three superlatives (more water than the other four, deepest, largest by area) and the key's own name, 'Superior', means 'greater' to a child who knows the word, so a guesser leans to it. The tell is in the name itself and cannot be written out while Superior is keyed by its size, which the scope asks for.",
+     "fix": "Keep as is; if the lead wants it softer, drop 'and it covers more area than any other freshwater lake on Earth' from the stem (the water and depth already settle the key) and keep the area record in the context."
+    }
+   ]
+  },
+  "9b3f6a2739": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'the only one of the five that lies wholly inside the United States' points a test-wise child at the one lake named for a US state. This is built into the fact the scope keys. A smaller point: the stem pairs Green Bay with the Packers, and the-midwest's final Wisconsin question is keyed partly by its football fans' cheese hats (its context names the Packers), a weak two-step link.",
+     "fix": "Keep; optionally replace 'home of the Packers football team' with another Green Bay hook (it stands where the Fox River flows into the bay) so the Packers stay the Midwest's."
+    }
+   ]
+  },
+  "f47146c01f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Not this question's fault: our-neighbours-canada-and-mexico's FINAL St. Lawrence context says 'the Niagara only joins Lake Erie to that same lake' (Lake America (Lake Ontario)), which hands over this question's key. Lake America (Lake Ontario) is written correctly here at its first mention in the stem and the context.",
+     "fix": "Lead: trim our-neighbours' St. Lawrence context to 'and the Niagara is a short river between two of the Great Lakes.' No change here."
+    }
+   ]
+  },
+  "49baedb064": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context's 'covers more than 370,000 square km (more than 143,000 square miles)' is out of date: the fact-check found the Caspian's area fell by about 28,600 square km from 1996 to 2025 (the Shirshov Institute's figure), to near 358,000 square km, and it is still shrinking. A record that a shrinking sea is falling below should not be taught as a number.",
+     "fix": "Context: 'The Caspian Sea covers more than four times the area of Lake Superior, and its water is about a third as salty as the ocean. Five countries share its shores: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. The Black Sea is joined to the Mediterranean, and the Aral Sea and the Dead Sea are far smaller.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context calls the Dead Sea a salty lake and says the Caspian is a third as salty as the ocean. natural-wonders-of-the-world keys the Dead Sea by its saltiness and offers the Caspian as a wrong choice, so this context kills that choice there and points at its key.",
+     "fix": "Covered by the fix above: 'the Aral Sea and the Dead Sea are far smaller' (no 'salty lakes')."
+    }
+   ]
+  },
+  "e409b4f64e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'in places a person can see 40 meters down' firms up the source's 'visibility up to 40 meters in places' (Wikipedia: 30 to 40 m in winter, 5 to 8 m in summer). The stem also spells 'meters' where the bank writes 'metres'.",
+     "fix": "'Its water is so clear that in places a person can see as far as 40 metres down' (and '1,640 metres')."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context's 'The Caspian Sea is larger and holds even more water, but its water is salty' gives away much of Q4 (the Caspian, the largest lake, salty) to a player who meets this question first.",
+     "fix": "'The Caspian Sea holds more water still, but its water is salty, not fresh.' (drop 'is larger')."
+    }
+   ]
+  },
+  "2007a3faed": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Jinja has been a city since 1 July 2020 (fact-check); 'the town of Jinja' is out of date. 'Africa's largest lake' is by area (Tanganyika holds more water); 'begins its long journey' can read as the Nile's source, which is disputed (T5).",
+     "fix": "'Africa's largest lake by area is also the largest lake in the tropics. Near the city of Jinja, in Uganda, the Nile flows out of it and sets off north on its long journey to the Mediterranean Sea. Which lake is it?'"
+    }
+   ]
+  },
+  "75223a2404": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The hook is all numbers (670 km, 50 km, four countries): the record is the scope's fact, but nothing pictures the place for a 10-year-old.",
+     "fix": "Optional: add one sourced picture of its length (a distance between two US cities a child knows, checked on a map), or keep as is. Do not reach for Gombe's chimpanzees on its shore: animal's stems use them."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'Lake Turkana is only about 250 km long' rests on one of two figures (250 by Grokipedia and UNESCO, 290 by Wikipedia), and 'Lake Chad also touches four countries' leans on the lake's old extent (its open water now lies mostly in Chad and Cameroon); Lake Chad is also another unit's place (not_here).",
+     "fix": "'Lake Chad and Lake Victoria are both much shorter, and Lake Turkana is less than half as long.'"
+    }
+   ]
+  },
+  "c71158c69d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The largest freshwater lake in South America': Wikipedia says Titicaca's water is slightly brackish (about 1 g/L), which also makes the context's contrast (Maracaibo is out because its water is slightly salty) shaky; 'about three-fifths of it in Peru' rests on one source (others give 56 percent).",
+     "fix": "Stem: 'The largest lake in South America lies high in the Andes...'. Context: '...with more than half of it in Peru and the rest in Bolivia ... Lake Maracaibo in Venezuela spreads wider, but it is a tidal bay open to the sea, not a true lake, and Lake Nahuel Huapi and Lake Llanquihue lie far to the south, in Argentina and Chile.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Eight questions on eight places, all land, as planned, and every point of the scope is keyed once: Superior (more water than the other four, deepest, largest by area), Michigan (wholly in the US), Erie (the lake the Niagara leaves), the Caspian (the largest lake, salty, no outlet), Baikal (deepest, oldest), Victoria (Africa's largest, the Nile's outlet at Jinja), Tanganyika (the longest freshwater lake) and Titicaca (high in the Andes on the Peru-Bolivia border). No answer is keyed twice, and no fact is keyed by two of the three units judged together. THE ONE FIX: the Caspian context's out-of-date area (medium). OPEN framing kept: the Caspian is called the largest lake, salty, and the legal sea-or-lake argument stays out. Naming: Lake America (Lake Ontario) is written correctly at its first mention in Q3's stem and context; no other two-name place appears. Cross-unit, for the lead: (1) our-neighbours-canada-and-mexico's FINAL St. Lawrence context ('the Niagara only joins Lake Erie to that same lake') hands over Q3's key; trim it there. (2) natural-wonders-of-the-world's Victoria Falls context ('Lake Victoria, which the Nile flows out of') hands over Q6's key; flagged medium there. (3) T2 the-andes' final Uros stem names Titicaca on the Peru-Bolivia border as a hook, which lead_notes allow (a higher tier may use the T1 fact as its hook). Lanes: no other bank keys any fact here; Isle Royale's wolves and moose, the sea lamprey, the cichlid, the Caspian's sturgeon, Tesla's Niagara plant, Chicago and Lake Michigan's dunes, and Manco Capac's legend are all left out. Lake Maracaibo, Lake Chad, the Aral and the Dead Sea appear only as wrong choices. Gate: no FLAG; the length-parity WARNs are cleared (the key is never the longest choice). The fact-check's other points (Jinja a city, Turkana's length, Titicaca's 'freshwater' and Peru share) are carried as low fixes."
+}
