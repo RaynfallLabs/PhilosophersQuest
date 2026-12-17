@@ -720,3 +720,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Columbia River Gorge, Pikes Peak.
 - Trims after the b924 recheck: the Trans-Siberian context no longer puts the Amur on the Russia-China border (T4 borders' plan); the Yoopers context no longer puts Down-Easters on Maine's coast (T4 coasts' plan).
 - **Mount Katahdin** is the US form (BGN, 1893); the mountains unit's contexts write it in full. Pikes Peak's height as 'about 14,100 feet' (the new national datum may move it).
+- **T4 the-great-plains keys:** the Flint Hills, the Sand Hills (largest in
+  the United States), the Platte, Chimney Rock, Scotts Bluff, the Ogallala
+  Aquifer (the USGS's High Plains aquifer), Nebraska (Arbor Day's planted
+  forest), the Great American Desert, the shortgrass prairie. Grokipedia's
+  Sandhills (Nebraska) and perhaps Arbor Day pages carried reader-addressed
+  text (not followed).
