@@ -1,0 +1,306 @@
+{
+ "unit": "americas-regions-as-geographers-see-them",
+ "questions": {
+  "b95f09e13b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "2020 apportionment: Texas +2; Florida and North Carolina +1 each; New York, Pennsylvania, Ohio and Michigan -1 each",
+     "result": "ok",
+     "source": "https://www.census.gov/library/stories/2021/04/2020-census-data-release.html",
+     "note": "census.gov: Texas gains two; Colorado, Florida, Montana, North Carolina, Oregon gain one; California, Illinois, Michigan, New York, Ohio, Pennsylvania, West Virginia lose one. The stem's selection is accurate (it omits California's loss and the non-Sun Belt gains, which is fine)."
+    },
+    {
+     "claim": "Key: the Sun Belt is the band across the Southeast and Southwest, Carolinas to southern California, where people and jobs moved after about 1950",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sun_Belt",
+     "note": "Grokipedia: core Florida to southern California, the Carolinas frequent inclusions; growth from WWII on. Wikipedia: 'substantial population growth post-World War II'; core includes South Carolina and southern North Carolina, about two-thirds of California."
+    },
+    {
+     "claim": "Wrong: the Bible Belt (churchgoing South and parts of the Midwest; not to southern California)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bible_Belt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Cotton Belt (old cotton South, Southeast Virginia to East Texas)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cotton_Belt",
+     "note": "Mid-1800s extent 'from Southeast Virginia to East Texas'; the context's 'old Cotton Belt' qualifier keeps it true."
+    },
+    {
+     "claim": "Wrong: the Rust Belt (Great Lakes factory region, losing people)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rust_Belt",
+     "note": ""
+    },
+    {
+     "claim": "Context: name first used by Kevin Phillips in 1969",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sun_Belt",
+     "note": "Wikipedia: political analyst Kevin Phillips, The Emerging Republican Majority (1969); Grokipedia: journalist and political strategist. 'political writer' is fair. The context does not name the book, so no party enters the question."
+    },
+    {
+     "claim": "Context: retirees above all to Florida and Arizona; new jobs after WWII",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sun_Belt",
+     "note": "Wikipedia: retirees 'especially to Florida and Arizona'."
+    }
+   ]
+  },
+  "3ac1f8844c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cleveland 1950: about 915,000 (914,808)",
+     "result": "ok",
+     "source": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab18.txt",
+     "note": "Census Bureau table of the 100 largest urban places, 1950: Cleveland 914,808 (7th)."
+    },
+    {
+     "claim": "Cleveland 2020: about 373,000 (372,624)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cleveland",
+     "note": "372,624 on Grokipedia and Wikipedia; census.gov QuickFacts and the API refused the fetch (403 / key required), so the 2020 count rests on those two."
+    },
+    {
+     "claim": "Cleveland on the shore of Lake Erie",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cleveland",
+     "note": "Southern shore of Lake Erie at the Cuyahoga's mouth."
+    },
+    {
+     "claim": "Gary founded 1906 by U.S. Steel on Lake Michigan's sandy shore, named for the company's chairman (Elbert H. Gary)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gary,_Indiana",
+     "note": "Wikipedia: founded 1906 by U.S. Steel for Gary Works, named for Elbert Henry Gary, 'founding chairman'; soil mostly sand. Grokipedia: planned company town, first stake driven April 1906, site chosen partly for its sand."
+    },
+    {
+     "claim": "Gary lost about three in five of its people since 1960",
+     "result": "ok",
+     "source": "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab19.txt",
+     "note": "1960: 178,320 (census.gov table); 2020: 69,093 (Wikipedia, Grokipedia); down 61%."
+    },
+    {
+     "claim": "Key: both are Rust Belt cities",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rust_Belt",
+     "note": "Both named as Rust Belt cities (Grokipedia; Wikipedia's list and table)."
+    },
+    {
+     "claim": "Wrong: Appalachia (Cuyahoga County not an ARC county; no Indiana county in ARC)",
+     "result": "ok",
+     "source": "https://www.arc.gov/appalachian-counties-served-by-arc/",
+     "note": "Ohio's 32 ARC counties do not include Cuyahoga; Indiana is not one of the 13 states."
+    },
+    {
+     "claim": "Wrong: the Sun Belt; Megalopolis",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northeast_megalopolis",
+     "note": "Neither reaches Ohio or Indiana."
+    },
+    {
+     "claim": "Context: once called the Steel Belt or Factory Belt; old manufacturing country round the Great Lakes; mills closed in the late 1900s; name spread in the 1980s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rust_Belt",
+     "note": "Wikipedia: earlier the Steel Belt, Factory Belt or Manufacturing Belt; 'gained popularity in the U.S. beginning in the 1980s'; sharp decline late 1970s-early 1980s. No price reason is given (economics' lane respected)."
+    }
+   ]
+  },
+  "40fa1d9187": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "ARC set up in 1965",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Appalachian_Regional_Commission",
+     "note": "Appalachian Regional Development Act signed by Lyndon B. Johnson on 9 March 1965."
+    },
+    {
+     "claim": "423 counties in 13 states",
+     "result": "ok",
+     "source": "https://www.arc.gov/about-the-appalachian-region/",
+     "note": "arc.gov (read 2026-12-17): '423 counties across 13 states'; per-state counts on the counties page add to 423. The count moved from 420 to 423 in November 2021 (Public Law 117-58, per Grokipedia) and can move again by law; no 2026 change found. The key survives any change; for durability the writer may say 'more than 400 counties' instead."
+    },
+    {
+     "claim": "The map was drawn round hard times as well as hills, reaching beyond the mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Appalachia",
+     "note": "Grokipedia: the ARC boundary targets 'economic distress, isolation ... rather than strictly following physiographic features'; the range 'excludes some peripheral ARC counties not directly on the mountain axis'."
+    },
+    {
+     "claim": "Key: from southern New York to northern Mississippi",
+     "result": "ok",
+     "source": "https://www.arc.gov/about-the-appalachian-region/",
+     "note": "arc.gov: 'from Southern New York to Northern Mississippi'."
+    },
+    {
+     "claim": "Wrong: Florida, Arkansas, Louisiana have no ARC counties",
+     "result": "ok",
+     "source": "https://www.arc.gov/appalachian-counties-served-by-arc/",
+     "note": "None of the three is among the 13 states."
+    },
+    {
+     "claim": "Context: Mississippi has 24 ARC counties",
+     "result": "ok",
+     "source": "https://www.arc.gov/appalachian-counties-served-by-arc/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the mountains run north beyond the map into Canada",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Appalachia",
+     "note": "The physiographic province 'exceeds it northward into Canada'."
+    },
+    {
+     "claim": "Hook: coal mines and old-time fiddle and banjo music",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Appalachia",
+     "note": ""
+    }
+   ]
+  },
+  "07dd142e99": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Jean Gottmann, a French geographer; his book of 1961 named the region",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Northeast_megalopolis",
+     "note": "Both Grokipedia and Wikipedia: Megalopolis: The Urbanized Northeastern Seaboard of the United States (1961)."
+    },
+    {
+     "claim": "Key: the name's form is Megalopolis (one word, capitalised, as Gottmann used it)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northeast_megalopolis",
+     "note": "Gottmann's title and usage is 'Megalopolis'; the region is also called the Northeast megalopolis or BosWash."
+    },
+    {
+     "claim": "Almost unbroken string of cities and suburbs from Boston to Washington, D.C., along the Atlantic seaboard",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Northeast_megalopolis",
+     "note": "Greater Boston to the Washington metro area, roughly 450-500 miles."
+    },
+    {
+     "claim": "More than 50 million people on less than 2 percent of the nation's land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northeast_megalopolis",
+     "note": "Wikipedia: over 53 million (2024) on 'less than 2% of the nation's land area'; Grokipedia: exceeding 50 million (2020), about 55 million, 'less than 2 percent'. 'More than 50 million' survives growth."
+    },
+    {
+     "claim": "Wrong: the Metroplex (Dallas-Fort Worth, Texas)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dallas%E2%80%93Fort_Worth_metroplex",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Inland Empire (inland Southern California)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Inland_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Research Triangle (North Carolina)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Research_Triangle",
+     "note": ""
+    },
+    {
+     "claim": "Context: Megalopolis, a town in southern Greece; the name means great city; founders hoped it would become the largest of the Greek cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Megalopolis,_Greece",
+     "note": "Town in Arcadia, southern Greece; name means 'large/great city'. Wikipedia's Northeast megalopolis page says the Greek town aimed to 'become the largest of the Greek cities'."
+    },
+    {
+     "claim": "Context: founded in 371 BC",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Megalopolis,_Greece",
+     "note": "Wikipedia: founded 'between 371 and 368 BC'; Grokipedia: 'between 371 and 368 BC', intro 'around 370 BCE'. A single year of 371 is not what the sources give. Fix: 'whose founders, about 370 BC, hoped...' (or drop the year). Grokipedia's Megalopolis, Greece page carried text addressed to the reader (not followed)."
+    },
+    {
+     "claim": "Context: Interstate 95 and the Northeast Corridor, the country's busiest passenger railway, tie the string together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northeast_megalopolis",
+     "note": "'the country's busiest passenger rail line'."
+    }
+   ]
+  },
+  "4e40927507": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Delaware, the First State, on the Atlantic coast; New Jersey across the water to its north-east; Pennsylvania along its northern edge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Delaware",
+     "note": "Maryland south and west, Pennsylvania north, New Jersey north-east (across the Delaware River and Bay), Atlantic east; First State for ratifying the Constitution first, 7 December 1787."
+    },
+    {
+     "claim": "The Census Bureau's map: four regions, nine divisions, in use since 1950",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_regions_of_the_United_States",
+     "note": "Wikipedia: 'Since 1950, the United States Census Bureau defines four statistical regions, with nine divisions.' Grokipedia adds that the nine divisions themselves date from the 1910 census and the regions grouped them in the mid-1900s, so 'in use since 1950' is true but not 'first drawn in 1950'; the stem does not claim the latter. If the reviser wants no doubt, 'used for more than seventy years' also holds."
+    },
+    {
+     "claim": "Key: Florida shares Delaware's South Atlantic division",
+     "result": "ok",
+     "source": "https://www.census.gov/programs-surveys/economic-census/guidance-geographies/levels.html",
+     "note": "census.gov: South Atlantic = Delaware, District of Columbia, Florida, Georgia, Maryland, North Carolina, South Carolina, Virginia, West Virginia."
+    },
+    {
+     "claim": "Wrong: New Jersey, Pennsylvania, New York (Middle Atlantic division of the Northeast)",
+     "result": "ok",
+     "source": "https://www.census.gov/programs-surveys/economic-census/guidance-geographies/levels.html",
+     "note": "census.gov: Middle Atlantic = New Jersey, New York, Pennsylvania."
+    },
+    {
+     "claim": "Context: the South Atlantic list and 'the official map counts Delaware and Maryland as the South'",
+     "result": "ok",
+     "source": "https://www.census.gov/programs-surveys/economic-census/guidance-geographies/levels.html",
+     "note": "The context's list matches census.gov exactly."
+    }
+   ]
+  },
+  "4dd15ef090": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "St. George in Utah's far south-western corner, among red sandstone cliffs, winters much milder than the rest of the state",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._George,_Utah",
+     "note": "Grokipedia: valley bordered by 'red sandstone cliffs, mesas, and buttes', near the Arizona border; Wikipedia Dixie (Utah): 'winters are significantly milder than the rest of Utah'."
+    },
+    {
+     "claim": "Brigham Young sent pioneer families there in 1861 to grow cotton",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dixie_(Utah)",
+     "note": "Wikipedia: in 1861 he selected 300 families to settle what became St. George and grow cotton; Grokipedia: about 309 families, late 1861, the Cotton Mission."
+    },
+    {
+     "claim": "Key: Dixie, named for warmth, cotton and the Southern roots of some settlers; still used there today",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dixie_(Utah)",
+     "note": "Named for 'the warmer climate, the importance of cotton, and the Southern origins of some early settlers'. Still in local use (Dixie Technical College, Dixie Power: Grokipedia St. George), though some institutions dropped it (Dixie State University became Utah Tech in 2022); 'still used there today' holds."
+    },
+    {
+     "claim": "Wrong: Downeast (coastal Maine), Lowcountry (South Carolina's coast), Heartland (the farm country of the middle)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Down_East",
+     "note": "Down East / Downeast: coastal Maine and the Maritimes; Lowcountry: 'along South Carolina's coast, including the Sea Islands' (https://en.wikipedia.org/wiki/Lowcountry); none fits St. George."
+    },
+    {
+     "claim": "Context: Dixie is a name for the South with no official edges; a song of 1859 spread it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dixie",
+     "note": "Wikipedia: no official definition. Grokipedia: Emmett's 1859 'Dixie' spread through minstrel troupes and print and made the term everyday speech. Wikipedia credits songs in general, with this one the first popular one, so 'a song of 1859 spread it' is fair."
+    },
+    {
+     "claim": "Context: origin disputed; Mason-Dixon line; ten-dollar notes 'printed in New Orleans' with dix",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Dixie",
+     "note": "Origin disputed: ok (OED 'remains obscure'; Grokipedia 'no consensus'). But the sources say the notes were ISSUED by a New Orleans bank (the Citizens' Bank of Louisiana); neither says where they were printed. Fix: 'ten-dollar notes issued by a New Orleans bank with the word dix, French for ten'. No origin story is keyed, and no praise or blame is given: framing rule met."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

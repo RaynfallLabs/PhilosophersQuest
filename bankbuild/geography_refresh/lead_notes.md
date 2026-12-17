@@ -670,3 +670,6 @@ stays the place. T4 stays about 72% US ("keep it").
   cities-and-how-they-grow must not key Megalopolis again; T5
   where-the-earth-shakes-and-burns must not key Cascadia as a region (the
   Cascadia subduction zone may be named by its fault, not keyed by the name).
+- **Ahmadabad (Ahmedabad)** as a wrong choice: the BGN standard first; the
+  State Department's spelling was not reached (listed for Brandon). Bahrain's
+  stem no longer says the path links the oyster beds.
