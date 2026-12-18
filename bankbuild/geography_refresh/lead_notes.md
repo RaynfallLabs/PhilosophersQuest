@@ -924,3 +924,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Scoresby Sund and Kangertittivaq both standard. Grokipedia's Danakil
   Depression and West Siberian Plain pages carried reader-addressed text.
 - Great landforms fact-check: Puncak Jaya's glaciers worded to hold (expected gone by the early 2030s); Arabia's 'hyper-desert nine-tenths' and 'not one river all year' softened; the Yarlung stem must not say it becomes the Brahmaputra (T3 key); Dallol is a ghost town (its heat record from 1960-66); the Scoresby context repeats the Sognefjord's T2 key; the Stone Forest choices made parallel (no lone long English one), and no 'laid down' wording.
+- **T5 earth-shakes keys:** the Ring of Fire (no other bank keys it), the
+  North Anatolian Fault, Thingvellir, Silfra, the Campi Flegrei, Mount
+  Nyiragongo, the coast of Oregon and Washington (the orphan tsunami), Tohoku
+  (Aneyoshi's stone), Phuket (Tilly Smith), Lituya Bay. For Brandon's report:
+  GNS shows "Tohoku" without a macron and no type for Thingvellir; Aneyoshi's
+  distance (50, 70 or 90 m) left out. Grokipedia's Tilly Smith (and perhaps
+  Nyiragongo) page carried reader-addressed text.
