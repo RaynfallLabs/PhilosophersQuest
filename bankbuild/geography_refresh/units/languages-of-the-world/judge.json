@@ -1,0 +1,111 @@
+{
+ "unit": "languages-of-the-world",
+ "questions": {
+  "4d41ec8dbd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'a British judge' hints at a classically schooled man who would set Sanskrit beside Greek and Latin. The hint is mild. Across the unit, 'Chinese and Tibetan' is the pair 401c8d20b4's stem names as Sino-Tibetan, and Tamil and Malayalam are 5ab2b5b2a1's Dravidian choices, so a player who met those questions can drop two choices here. Still fair, since each is a real family a 9th grader mixes up.",
+     "fix": "Optional: 'William Jones, a judge in Bengal' (no nationality)."
+    }
+   ]
+  },
+  "7fb980b735": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "401c8d20b4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "The hook (Chinese and Tibetan's range from China's coast to Tibet) belongs to the frame, and the key arrives bare: nothing says what Burmese or its land is like, so the kid meets 'just a weird name'. The three wrong choices also form an obvious set (the languages that took Chinese characters or words), which leaves Burmese the odd one out.",
+     "fix": "Give the key its wonder in the stem without naming it, from F9: '... One more language of the family is written in rounded letters built almost wholly from circles. Which language is it?' Do not add 'Southeast Asian', which would rule out Japanese and Korean."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Which of these languages also belongs ...' is the banned 'Which of the following' in other words.",
+     "fix": "'Which language is it?' or 'Which language also belongs to it?'"
+    }
+   ]
+  },
+  "f96d3e9d31": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Weighed as the lead asked: 'a nation of poets' rests on one source (Wikipedia's Somali poetry page, crediting the Canadian writer Margaret Laurence). 'has been called' attributes it, which is enough, and Grokipedia confirms that poetry holds the highest prestige among Somali arts. The poetry hook is about Somali itself, the language that sets the family, so it reads as culture-as-flavor rather than a stapled fact.",
+     "fix": "Optional: 'a Canadian writer called their land a nation of poets'."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Which of these languages also belongs ...' (as in 401c8d20b4).",
+     "fix": "'Which language also belongs to it?'"
+    }
+   ]
+  },
+  "385b4b6a3d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Weighed as the lead asked: Borneo is T3 southeast-asia's key (three countries share it), and this keys it again by a new, deeper fact (Malagasy's nearest kin, Ma'anyan). The unit rule allows that, as Bangladesh is keyed at T3 and T5, and the gate's answer_collision warning is this case. The Taiwan rule holds: the spread is told east and west from no named origin. The Polynesian triangle's corners are named without 'Polynesia' (T2's key), and no lemur appears (animal's).",
+     "fix": "None."
+    }
+   ]
+  },
+  "348fa16abe": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Italian' simplifies the Venetian and Genoese that the context names. It is true at the grade's level (Grokipedia: about 58 per cent Italo-Romance). The 'Franks' trap toward French is a fair misconception, and Spanish is rightly not offered.",
+     "fix": "None."
+    }
+   ]
+  },
+  "44d5140645": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'a full language that grew up on the plantations of colonial times, where people of many tongues met' gives away the West African half (plantations worked by enslaved Africans of many peoples). That kills both Taíno choices, and Haiti as a French colony is then common knowledge, so the stem does most of the work.",
+     "fix": "Move the plantations clause to the context and let the stem say only 'a full language born in colonial times'. The island's first people (the Taíno) and its first colonisers (the Spanish) then stay live, which is misconception M8."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The lead's question: Haitian Creole has a handful of Taíno loanwords (and some Spanish ones), so 'grew from' leaves the Taíno and Spanish choices arguable. With 'mainly' they are fairly wrong: French gave about nine-tenths of the words and West African languages shaped the grammar.",
+     "fix": "'Which languages did it mainly grow from?'"
+    }
+   ]
+  },
+  "5ab2b5b2a1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'the most widely spoken language of the Dravidian family' can be read as 'spread most widely', and Tamil, spoken in Sri Lanka, Singapore and Malaysia too, is spread wider. The source's record is by number of speakers.",
+     "fix": "'the Dravidian language with the most speakers'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Sriramulu's fast and death are an event (history's). The key is the language map's fact, the first state drawn around a language, so it stands with the event as its hook. Madras is rightly not named, and 'Mysore' in the context touches no names-on-the-map-change key.",
+     "fix": "None."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 6 ok, 2 revise, 0 drop; 0 high and 2 medium (Burmese's bare key, Haitian Creole's plantation clue). Scope covered: Indo-European (Jones), Icelandic kept by isolation, Sino-Tibetan, Afro-Asiatic, Austronesian (Malagasy and Borneo), the lingua franca, a creole, and India's language states (the maps question). Not keyed: Niger-Congo, the family with the most languages (Swahili appears only as a wrong choice, with Niger-Congo in its context); worth a key if the unit grows. English's second-language majority appears in a context only. The Taiwan rule binds and is kept: Taiwan appears in no stem, choice or context, and the Austronesian spread has no origin. Kolkata (Calcutta) and Madras are kept out ('Bengal' and 'a larger southern state' stand instead). Mandarin's record and Tamil's age are untouched (T3). T3 peoples-and-languages plans keys on Hebrew's revival, Persian and Turkish: here Hebrew is keyed by its family and Persian and Turkish are wrong choices only, so T3's Hebrew stem must not lean on the Afro-Asiatic family. Ruling 4 is kept, and no singular they was found."
+}

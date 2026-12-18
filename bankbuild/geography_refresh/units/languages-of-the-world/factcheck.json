@@ -1,0 +1,165 @@
+{
+ "unit": "languages-of-the-world",
+ "questions": {
+  "4d41ec8dbd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "William Jones was a British judge in Bengal (puisne judge of the Supreme Court of Judicature at Fort William in Bengal)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Jones_(philologist)",
+     "note": ""
+    },
+    {
+     "claim": "He founded the Asiatic Society there (first meeting 15 January 1784, Jones its first president)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Jones_(philologist)",
+     "note": ""
+    },
+    {
+     "claim": "In 1786 (Third Anniversary Discourse, 2 February 1786) he said Sanskrit, Greek and Latin must have 'sprung from some common source, which, perhaps, no longer exists'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Jones_(philologist)",
+     "note": "He added Gothic, Celtic and Old Persian only tentatively, so 'two other languages' (Greek and Latin) is the fair reading."
+    },
+    {
+     "claim": "Key: Greek and Latin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indo-European_languages",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Arabic and Hebrew (Semitic, Afro-Asiatic), Chinese and Tibetan (Sino-Tibetan), Tamil and Malayalam (Dravidian): none is Sanskrit's kin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sino-Tibetan_languages",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Indo-European family has more native speakers than any other (over 3.4 billion, 42%, 'by far the most of any language family')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indo-European_languages",
+     "note": ""
+    },
+    {
+     "claim": "Context: native from Iceland to northern India; carried by settlers to the Americas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indo-European_languages",
+     "note": "Wikipedia: native to most of Europe, Greater Iran and the north of the Indian subcontinent; spread by colonialism to the Americas. Iceland is its native north-west end. The context names Iceland, which is the next question's answer by a different hook: the lead may prefer 'from Ireland to northern India' if contexts are shown in sequence."
+    },
+    {
+     "claim": "Context: Tamil and Malayalam belong to the Dravidian family of the south",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dravidian_languages",
+     "note": ""
+    },
+    {
+     "claim": "Names: Bengal stands; Calcutta / Kolkata kept out (T3 names-on-the-map-change)",
+     "result": "ok",
+     "source": "",
+     "note": ""
+    }
+   ]
+  },
+  "7fb980b735": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Modern Icelanders can read the sagas, written about 800 years ago, with little difficulty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Icelandic_language",
+     "note": "Wikipedia: 'Modern speakers can understand the original sagas and Eddas which were written about eight hundred years ago.'"
+    },
+    {
+     "claim": "Icelanders prefer making new words from old native ones over borrowing; sími, an old word for 'long thread', now means 'telephone'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Linguistic_purism_in_Icelandic",
+     "note": "'the word sími, an old word for \"long thread\", was brought back with a new meaning: \"telephone\"'. Loanwords still enter the language, so 'prefer' (not 'never borrow') is right."
+    },
+    {
+     "claim": "Key: Icelandic",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Icelandic_language",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Norwegian, Danish, Swedish (their speakers do not read the Old Norse sagas with little difficulty)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Icelandic_language",
+     "note": "Icelandic is 'more conservative than most other Germanic languages'. Faroese, its nearest kin, is not offered."
+    },
+    {
+     "claim": "Context: Icelandic grew from the Old Norse that settlers from Norway brought",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Icelandic_language",
+     "note": "Grokipedia: 'the Old West Norse dialect brought by Viking settlers from Norway and other Nordic regions'; Wikipedia adds that many came by way of the Norse settlements round the Irish Sea. 'Settlers from Norway' holds at grade level."
+    },
+    {
+     "claim": "Context: on its far North Atlantic island it met few outside influences, so it changed less than most Germanic kin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Icelandic_language",
+     "note": "Grokipedia: 'Iceland's geographic isolation from mainland Europe minimized external linguistic influences'."
+    },
+    {
+     "claim": "Context: centuries of Danish rule, which changed Norwegian far more, left Icelandic little touched",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Icelandic_language",
+     "note": "Wikipedia: Danish rule 'had little effect on the evolution of Icelandic (in contrast to the Norwegian language)'. Danish loanwords did enter and were later weeded out by the purists, so 'little touched' is the outer edge; 'changed Icelandic far less' would be safer."
+    }
+   ]
+  },
+  "401c8d20b4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sino-Tibetan is second only to Indo-European in native speakers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sino-Tibetan_languages",
+     "note": "'second only to Indo-European languages in number of native speakers'."
+    },
+    {
+     "claim": "Chinese and Tibetan spoken from China's eastern coast to the Tibetan plateau, both Sino-Tibetan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sino-Tibetan_languages",
+     "note": "Taiwan not named or implied; Tibet named without comment."
+    },
+    {
+     "claim": "Key: Burmese is Sino-Tibetan (Tibeto-Burman)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sino-Tibetan_languages",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Japanese (Japonic, no demonstrated link to another family)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Japonic_languages",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Korean (Koreanic: Korean and Jeju; no demonstrated link)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Koreanic_languages",
+     "note": "Sino-Korean words make up more than half the Korean lexicon: borrowing, not kinship, as the context says."
+    },
+    {
+     "claim": "Wrong: Vietnamese (Austroasiatic / Mon-Khmer; Benedict excluded it from Sino-Tibetan)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sino-Tibetan_languages",
+     "note": ""
+    },
+    {
+     "claim": "Context: Burmese the national language of Burma (Myanmar), first language of some 33 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sino-Tibetan_languages",
+     "note": "'Burmese is the national language of Myanmar, and the first language of some 33 million people.' Burma (Myanmar) is the US form."
+    },
+    {
+     "claim": "Context: Japanese and Korean stand in small families of their own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Koreanic_languages",
+     "note": "Japonic (Japanese and the Ryukyuan languages) and Koreanic (Korean and Jeju) are both small families."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

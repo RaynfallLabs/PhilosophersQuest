@@ -1043,3 +1043,15 @@ stays the place. T4 stays about 72% US ("keep it").
   Arba'een walk starts; history keys the gathering as the largest). For
   Brandon's report: the US standard form is "An Najaf al Ashraf" (written
   Najaf); Basra unconfirmed.
+- Judge (hard climates / cities / languages), for the revise: the
+  windcatcher stem "What were the towers built to do?"; the yakhchal's food
+  choices replaced by non-food goods; the tent choices parallel ("What are the
+  tents made of?"); Norilsk's gravel and "warmed" cellar choices replaced, the
+  key plain; the Underground City question may key Montreal itself (a T5
+  restatement of T2's key: allowed, since T2 asks by Mount Royal), or keep the
+  walkway names; Halley VI asked how it was moved, no skis in the stem; the
+  floating gardens "for generations", no Uros sentence; the primate-city stem
+  defines the term and keys a place (no Wat Arun staple); Burgess's choices by
+  position only; Burmese given its round letters as the hook; Haitian
+  Creole's plantation clause moved to the context. The two bracketed names of
+  four (Rangoon (Yangon), Bago (Pegu)) stand.

@@ -1,0 +1,86 @@
+{
+ "unit": "cities-and-how-they-grow",
+ "questions": {
+  "0ef1c8dd78": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "Decoration mismatch. Wat Arun's porcelain spire says nothing about Bangkok's size, so the hook is stapled onto a definition question (the config's catacombs-then-river case). The key is a term's meaning, the bottom rung of the answer hierarchy, where a place-anchored application was available.",
+     "fix": "Define the term in the stem and key the place: 'The geographer Mark Jefferson, in 1939, called a country's leading city primate when it is far bigger than any other city in that country. Which country's leading city fits his idea best?' Choices: 'Bangkok, in Thailand' / 'Sydney, in Australia' / 'São Paulo, in Brazil' / 'Toronto, in Canada' (each wrong one has a second city close behind it; source the sizes). Wat Arun can stay in the context. T3 southeast-asia keys Bangkok by Krung Thep, so this keys it by a new fact (the lead to weigh). Alternatively, keep the definition question but give a hook that bears on the city's place in Thailand without restating the key."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context 'nearly nine times as many as Chiang Mai': the ratio runs from about 9 to 14 times depending on the measure (fact-check: uncertain; lead's note).",
+     "fix": "'many times as many as Chiang Mai, Thailand's next city, with about 1.2 million'."
+    }
+   ]
+  },
+  "b8939c02a1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Weighed as the lead asked. Two of the four choices carry brackets, Rangoon (Yangon) and Bago (Pegu), and both are wrong; the key and Mandalay are plain. No bracketed name stands alone, and the bracket pattern points at no choice, so the rule holds. Mandalay as 'the last royal capital' is a fine mix-up for 'abode of kings'.",
+     "fix": "None. (For Brandon's report: Nay Pyi Taw's current US form is unconfirmed: the GNS 2007 copy has Naypyidaw as provisional, and US Treasury notices write Nay Pyi Taw.)"
+    }
+   ]
+  },
+  "97c6924343": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The place clues (foothills, near Kyrgyzstan, almost 1,000 km away) fit Taraz as well. The key holds on the capital's move, and Almaty is the one Kazakh city a guesser may know. The Bayterek hook is coherent, since the tower marks the move.",
+     "fix": "None needed. Add 'still the country's largest city' only if the reviser wants the description alone to rule out Taraz."
+    }
+   ]
+  },
+  "4d6605fef4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "028ddebf9b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: Cidade de Deus 'began in 1960'. English Wikipedia gives 1960 and Portuguese Wikipedia 1966 (fact-check: uncertain; lead's note).",
+     "fix": "'Cidade de Deus began in the 1960s as government housing on marshy flat land far to the west'."
+    }
+   ]
+  },
+  "027cc3c4d8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "84e0dd6d5f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The wrong choices rule themselves out by their own labels. Newcomers, many of them immigrants, are not 'middle-class', and 'among the offices and shops' is no place for homes. The key is the only ring with no label against it, so only the outermost ring stays live as a mix-up.",
+     "fix": "Give all four by position only: 'In the ring just outside the Loop' / 'In the middle ring' / 'In the outermost ring' / 'In the Loop itself'. The misconception that newcomers settle on the cheap outer edge (M6) keeps the outer rings live, and the context then names the zone in transition and the commuters' zone."
+    }
+   ]
+  },
+  "a7f6992e60": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "A Washington suburb is niche for a 9th-grade world course, but the edge city is the course's pattern (AP Human Geography) and Tysons is its classic case. The fruit stand turned office towers carries the wonder, and 'west' with 'about 11 miles' separates the choices for a student who knows the area.",
+     "fix": "None."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 6 ok, 2 revise, 0 drop; 0 high and 2 medium (the primate city's stapled hook, Burgess's self-ruling labels). Scope covered: the primate city, two capitals planned or moved (Nay Pyi Taw, Almaty), two informal settlements told with respect as working neighbourhoods (Dharavi, Rocinha), the chain of cities along the Tokaido, Burgess's rings and the edge city. Rightly not keyed: Megalopolis (T4's key), the urban majority (the UN's 2025 revision moves the date), the megacity count, Islamabad as a 'forward capital' (unsourced), and Kibera, a wrong choice only (T4 maps-today names it). No verdict is given on any capital's move: each reason is credited to the government or officials. Lower keys untouched: Bangkok (T3, Krung Thep) appears only as a stem name, Rio as a stem name, Chicago and the Loop as the model's setting, and Mumbai only in a context. Rangoon (Yangon) and Bago (Pegu) are the US forms with the old names bracketed, balanced two and two. Ruling 4 is kept, and no singular they was found."
+}
