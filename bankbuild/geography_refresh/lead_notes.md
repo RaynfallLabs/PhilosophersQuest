@@ -999,3 +999,10 @@ stays the place. T4 stays about 72% US ("keep it").
   (sources differ on the fourth). For Brandon's report: Grokipedia's Mussomeli
   page carried reader-addressed text (not followed); the UN's pages refused
   every fetch.
+- **T5 living-with-hard-climates keys:** what Yazd's windcatchers do, the ice
+  the yakhchals kept, the Bedouin tent's goat hair, Dubai (its indoor ski
+  slope), Israel (about 86% of drinking water from the sea, 2022), the piles
+  under Norilsk's blocks, Montreal's Underground City, Halley VI towed on its
+  skis, Bangladesh's floating gardens. For Brandon's report: BGN Noril'sk and
+  Dubayy (kept Norilsk and Dubai); Grokipedia's Floating agriculture page (and
+  perhaps Ski Dubai) carried reader-addressed text (not followed).
