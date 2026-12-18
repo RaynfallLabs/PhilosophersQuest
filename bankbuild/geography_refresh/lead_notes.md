@@ -1056,3 +1056,11 @@ stays the place. T4 stays about 72% US ("keep it").
   Creole's plantation clause moved to the context. The two bracketed names of
   four (Rangoon (Yangon), Bago (Pegu)) stand.
 - Recheck dropped Köppen's Mediterranean-side question (map knowledge still gave it) and climates-vary's Rhône Glacier (for Brandon's report: SRF, 5 Sept 2026: the Valais government closed the ice grotto and the covers came off). Köppen stands at 8, climates-vary at 9.
+- Fact-check (languages / faiths), for the revise: Somalia's constitution
+  names Somali the official language and Arabic its "second language";
+  Haitian Creole's French speakers "only a minority"; Canada's Sikhs "most
+  estimates" (not "US estimates run lower"); the Bali context must not say
+  "across a strait" (T4's Lombok Strait key); Najaf's shrine ranking worded to
+  hold. For Brandon's report: Basra's US standard name is "Al Başrah"
+  (unconfirmed for "Basra"); Grokipedia's Lingua Franca page carried
+  reader-addressed text (not followed).

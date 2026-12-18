@@ -324,7 +324,113 @@
      "note": "'Old Malay served as the lingua franca of traders ... across the region'."
     }
    ]
+  },
+  "44d5140645": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Haiti's 1987 constitution declares all Haitians united by one common language, Creole",
+     "result": "ok",
+     "source": "https://www.constituteproject.org/constitution/Haiti_2012",
+     "note": "Article 5: 'All Haitians are united by a common language: Creole. Creole and French are the official languages of the Republic.' The text in force is the 1987 constitution as revised in 2012; Article 5 carries no amendment. A project for a new constitution was cancelled in October 2025 and relaunched in February 2026 (Wikipedia, 2021-25 Haitian constitutional referendum attempt), with no outcome reported: the stem's dated wording ('constitution of 1987') holds today but should be rechecked before ship."
+    },
+    {
+     "claim": "Nearly all Haitians speak Haitian Creole from birth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haitian_Creole",
+     "note": "'the native language of the vast majority of the population'; Languages of Haiti: 'spoken by virtually the entire population'."
+    },
+    {
+     "claim": "A full language that grew on colonial plantations where people of many tongues met",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haitian_Creole",
+     "note": "'emerged from contact between French settlers and enslaved Africans'; the sugar economy from about 1690 needed a far larger labour force."
+    },
+    {
+     "claim": "Key: French and West African languages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haitian_Creole",
+     "note": "'its vocabulary largely derives from 18th-century French'; 'its grammar is that of a West African Volta-Congo language branch, particularly the Fongbe and Igbo languages'."
+    },
+    {
+     "claim": "Wrong: Spanish and West African languages; Spanish and the Taino language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haitian_Creole",
+     "note": "Spanish left only minor influence ('influences ... from Spanish, English, Portuguese and Taino')."
+    },
+    {
+     "claim": "Wrong: French and the Taino language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haitian_Creole",
+     "note": "Fairly wrong: Taino gave only a handful of loanwords (kannot 'canoe', kasav 'cassava', mayi 'maize', lanbi 'conch'; Wikipedia's lead lists Taino among minor influences), not the grammar. But the choice is partly true on its French half, so the context should say so honestly: add 'a few Taino words, such as kasav for cassava, survive in it' (or similar), so the reader is not told Taino gave nothing."
+    },
+    {
+     "claim": "Context: most words from the French of Saint-Domingue, much grammar from West African languages such as Fon, spoken by enslaved Africans on sugar and coffee plantations",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haitian_Creole",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Taino had nearly all died under Spanish rule long before the French plantations",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ta%C3%ADno",
+     "note": "80-90% died within 30 years; Spanish documents declared them extinct as early as 1550; French Saint-Domingue dates from 1697."
+    },
+    {
+     "claim": "Context: 'today only a small share of Haitians speak French'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Haiti",
+     "note": "Sources disagree: Wikipedia's Haitian Creole page says 'French is spoken by only a small percentage of citizens', but its Languages of Haiti page says French is 'spoken by 42% of Haitians' (the Francophonie's count), and Grokipedia's own figures run from 5-10% to 18%. 42% is not 'a small share'. Fix, true on every count: 'and only a minority of Haitians speak French, the other official language'."
+    }
+   ]
+  },
+  "5ab2b5b2a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Potti Sriramulu fasted 58 days in 1952 for a state for Telugu speakers and died without breaking his fast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Potti_Sriramulu",
+     "note": "Fast began 19 October 1952 in Madras; '58-day hunger strike'; died on the night of 15-16 December 1952 (the page gives both dates). Madras is not named in the question, as the lead requires."
+    },
+    {
+     "claim": "Telugu is the most widely spoken Dravidian language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Telugu_language",
+     "note": "'Telugu is the most widely spoken member of the Dravidian language family'; 83 million L1 (2011 census)."
+    },
+    {
+     "claim": "Within days the government gave way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Potti_Sriramulu",
+     "note": "Nehru announced a separate Andhra state on 19 December 1952, three or four days after the death."
+    },
+    {
+     "claim": "Andhra State, formed in 1953, the first state of independent India drawn around a language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Andhra_State",
+     "note": "Formed 1 October 1953 from the Telugu-speaking districts of Madras State; 'the first time a state was formed in independent India for linguistic reason' (Odisha was formed before independence, which 'of independent India' rightly shuts out). The 1953 date is Andhra State's; Andhra Pradesh dates from 1956, as the context says."
+    },
+    {
+     "claim": "Key: Telugu; wrong: Tamil, Kannada, Malayalam (Dravidian languages whose states came in 1956 or not at all from this fast)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Andhra_State",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 1956 India redrew many borders by language: Kerala for Malayalam speakers, Mysore for Kannada speakers, Andhra Pradesh joining the Telugu lands of Hyderabad State to Andhra",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/States_Reorganisation_Act,_1956",
+     "note": "In force 1 November 1956, 'organising them along linguistic lines'; Mysore enlarged with Kannada-speaking districts; Andhra Pradesh 'formed by the merger of Andhra State with the Telugu-speaking areas of Hyderabad State'; Kerala's page: the Act 'unified the country's Malayalam-speaking regions into a single state'."
+    },
+    {
+     "claim": "Context: Telugu, with over 80 million speakers, is the largest Dravidian language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Telugu_language",
+     "note": "83 million L1 (2011 census), about 100 million in all."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "Checked 2026-12-18 with WebFetch on direct pages (WebSearch's allowance was spent at the first search). Taiwan is named nowhere in the unit (the Austronesian spread is told from the Pacific and Indian Ocean sides); Tibet is named without comment; Kolkata (Calcutta), Madras and Chennai are kept out (Bengal and 'a larger southern state' stand instead). No latitude or longitude number appears. Burma (Myanmar) is the US form. Hand-overs: Borneo is T3 southeast-asia's key by another fact (three countries), re-keyed here by Malagasy's kin as the lead's notes allow; Zanzibar (a wrong choice) is named in T3 names-on-the-map-change's planned Tanzania key only as a place, so no hand-over; Hawaii, New Zealand and Easter Island stand in the Madagascar stem as the Austronesian reach, without keying Polynesia (T2). The language-families context of the Jones question names Iceland, the next question's answer: let stand, or say 'from Ireland to northern India'. For Brandon's report: 'a nation of poets' rests only on Wikipedia (two pages) crediting Margaret Laurence; it stands unattributed in the stem as 'has been called'. Grokipedia's Mediterranean Lingua Franca page carried a block of instructions to the reader (not followed). Haiti relaunched a new-constitution project in February 2026: recheck the 1987 constitution's Article 5 stem before ship."
 }

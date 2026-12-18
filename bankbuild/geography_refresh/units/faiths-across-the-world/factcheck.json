@@ -1,0 +1,412 @@
+{
+ "unit": "faiths-across-the-world",
+ "questions": {
+  "c95b5d989d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Christianity spread from Jerusalem across the Roman world (hearth and spread, no belief claimed)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/curriculum_map.json (G9.H4, TEKS WG 17B: 'Christianity from Jerusalem and Bethlehem across the Roman world')",
+     "note": "Told as a place and a spread, in the same plain voice as the Islam stem ('a faith that seeks followers among all peoples' in both)."
+    },
+    {
+     "claim": "In 1910 about two in three of the world's Christians lived in Europe",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/",
+     "note": "'In 1910, about two-thirds of the world's Christians lived in Europe' (Pew, from the Center for the Study of Global Christianity's estimates)."
+    },
+    {
+     "claim": "Key: Africa, 'by many counts', the continent with the most Christians",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "note": "Pew (2020 figures, published 2025): 'Sub-Saharan Africa is now home to the largest number of Christians, surpassing Europe'; 31% against Latin America-Caribbean 24% and Europe 22%. Wikipedia (Christianity in Africa), citing Gordon-Conwell's 2018 study: 'more Christians live in Africa than in Latin America or Europe'. Two independent counts agree, so 'by many counts' holds."
+    },
+    {
+     "claim": "Wrong: Europe (22%), South America (part of Latin America-Caribbean's 24%), North America",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+     "note": "Pew gives no North America share for Christians, but the whole continent (the US, Canada, Mexico, Central America and the Caribbean) holds well under the roughly 700 million of Africa south of the Sahara alone; Latin America's 24% already includes Mexico, Central America and the Caribbean, so South America alone is smaller still."
+    },
+    {
+     "claim": "Context: Pew 2020: 31% in Africa south of the Sahara, 24% Latin America, 22% Europe; Gordon-Conwell 2018 put Africa ahead of both",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christianity_in_Africa",
+     "note": ""
+    },
+    {
+     "claim": "Context: Africa held only about 10 million Christians in 1900",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christianity_in_Africa",
+     "note": "Wikipedia gives 'about 10 million in 1900' in its introduction and 'only nine million' in another section; Pew: fewer than 9 million in sub-Saharan Africa in 1910. 'About 10 million' holds; 'about 9 or 10 million' would match both."
+    }
+   ]
+  },
+  "8ce509a6d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Islam began in Mecca, in a narrow valley among the mountains of western Arabia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mecca",
+     "note": "'located in a narrow valley of the Sirat Mountains'; 'a narrow corridor between the Hejaz Mountains'. Mecca is named only as the hearth (history keys the hajj; no stem says Muslims pray toward it)."
+    },
+    {
+     "claim": "Muslims everywhere recite the Quran in Arabic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quran",
+     "note": "'During prayers, the Quran is recited only in Arabic.'"
+    },
+    {
+     "claim": "Key: South Asia, by many counts the region with the most Muslims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country",
+     "note": "'South Asia has the largest population of Muslims in the world'; Islam in South Asia: 'about one-third of all Muslims', c. 652.8 million (2023)."
+    },
+    {
+     "claim": "Wrong: Southwest Asia (Iran, Turkiye, Iraq, Arabia and the Levant)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country",
+     "note": "The whole Middle East-North Africa region holds 23% of Muslims (Iran about 86 million is its largest), so Southwest Asia alone is well under South Asia's third. If Afghanistan is counted in Southwest Asia (about 37 million) the answer does not change."
+    },
+    {
+     "claim": "Wrong: Southeast Asia (Indonesia about 250 million, Malaysia and the rest)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country",
+     "note": "Southeast Asia's Muslims 'constitute the world's third-largest population of Muslims'; Indonesia's 249.8 million plus its neighbours is well under South Asia's 650 million. Indonesia's own record is T3 sacred-places' key; no stem here names it."
+    },
+    {
+     "claim": "Wrong: North Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country",
+     "note": "Egypt (85-90 million) is its largest; the whole of MENA holds 23%."
+    },
+    {
+     "claim": "Context: about a third in South Asia, most in Pakistan, India and Bangladesh, about 590 million between them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_in_South_Asia",
+     "note": "Pakistan 243.5 million (2024), India 200 million, Bangladesh 150.8 million (Islam by country's table): about 594 million."
+    },
+    {
+     "claim": "Context: only about one Muslim in five lives in the Arab lands of Southwest Asia and North Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Islam_by_country",
+     "note": "'Only about 20% of Muslims live in the Arab world'; MENA, with Iran and Turkiye, 23%. The context speaks only of the Arab lands; adding 'and fewer than a quarter in all the Middle East and North Africa' would cover the Southwest Asia choice outright (optional)."
+    }
+   ]
+  },
+  "9e76b7d717": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Poland held Europe's largest Jewish community in 1939, about 3.3 million, one Pole in ten",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/History_of_the_Jews_in_Poland",
+     "note": "'By 1939, estimates placed the figure at around 3.3 million, making it the largest Jewish community in Europe and comprising about 10% of Poland's inhabitants.'"
+    },
+    {
+     "claim": "Judaism, a faith tied mostly to one people, began in the land of Israel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ethnic_religion",
+     "note": "Grokipedia: 'Notable examples encompass Judaism (tied to Jewish ethnicity via covenantal descent and observance)', against 'universalizing faiths like Christianity or Islam, which actively seek converts'; Wikipedia (Ethnic religion) draws the same line ('which actively seek new members') but names only Shinto as its example. 'The land of Israel' as the hearth is the TEKS WG 17B wording in the curriculum map (G9.H4). It does lean the reader toward the two choices with Israel, a mild clue only (the US and France still split them)."
+    },
+    {
+     "claim": "Key: Israel and the United States hold more than four in five of the world's Jews",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/",
+     "note": "Pew: 'Nearly half of all Jews live in Israel' (46%); 'Four-in-ten Jews worldwide live in the U.S.'; '85% of Jews worldwide live in one of these two countries.' Wikipedia: 'Roughly 85% ... concentrated in two countries'."
+    },
+    {
+     "claim": "Wrong: Israel and France; the United States and Russia; France and Russia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jewish_population_by_country",
+     "note": "France about 440,000 (about 3%) and Russia about 132,000-155,000 (about 1%): no pair but the key reaches four in five."
+    },
+    {
+     "claim": "Context: Pew 2020: about 46% in Israel, about four in ten in the US, 85% in all",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/",
+     "note": ""
+    },
+    {
+     "claim": "Context: France has the next-largest community, about 440,000; Russia's far smaller",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jewish_population_by_country",
+     "note": "Wikipedia calls France 'the world's third largest Jewish community'; its introduction gives France 438,500, Canada 398,000, Russia 132,000 (DellaPergola). Its 2020 table gives France 550,000, so 'about 440,000' is the newer count; not Pew's figure (the context's Pew attribution stops before this sentence, which is right)."
+    }
+   ]
+  },
+  "a1a0fb0b09": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Sikhism began about five centuries ago in the Punjab, the 'land of five rivers', now divided between India and Pakistan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Punjab",
+     "note": "'land of five rivers'; 'divided in 1947 during the Partition of British India'; Sikhism 'originated in the region in the 15th century' (Guru Nanak, born 1469). No event is keyed (history keys Partition)."
+    },
+    {
+     "claim": "Most Sikhs still live in India",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sikhism_by_country",
+     "note": "India 20,833,116 at the 2011 census."
+    },
+    {
+     "claim": "Brampton: about one person in four is a Sikh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brampton",
+     "note": "163,260 Sikhs of 656,480 people, 25.11% (2021 census)."
+    },
+    {
+     "claim": "Key: Canada, by most counts the largest Sikh community outside India",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sikhism_by_country",
+     "note": "'Canada has the largest Sikh population outside India': 771,790 (2021 census). 'By most counts' is needed and present: see the US note below."
+    },
+    {
+     "claim": "Wrong: the United Kingdom (524,529, 2021 census), Australia (210,400, 2021 census)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sikhism_by_country",
+     "note": "The UK figure is England, Wales and Northern Ireland's 2021 census; Scotland counted in 2022 (about 11,000 more). 'The United Kingdom's 2021 census' follows Wikipedia's table; 'the censuses of the United Kingdom counted about 535,000' would be exact."
+    },
+    {
+     "claim": "Wrong: the United States",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sikhism_in_the_United_States",
+     "note": "Estimates: 280,000 (World Religion Database, 2012), 200,000 (Pew, 2012), 200,000-300,000 (2021), 500,000 'the most cited'; but the Sikh Coalition and the American Sikh Congressional Caucus give 'as high as 1,000,000', without sources. So the key holds only 'by most counts', as the stem says."
+    },
+    {
+     "claim": "Context: Canada's 2021 census counted about 770,000 Sikhs, about one Canadian in fifty",
+     "result": "ok",
+     "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/221026/dq221026b-eng.htm",
+     "note": "'About 770,000 people reported Sikhism as their religion in the 2021 Census'; 2.1%."
+    },
+    {
+     "claim": "Context: Brampton lies in the Toronto area of Ontario",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brampton",
+     "note": "Part of the Greater Toronto Area, Ontario."
+    },
+    {
+     "claim": "Context: 'estimates for the United States run lower than Canada's count'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Sikhism_in_the_United_States",
+     "note": "Not every estimate does: Sikh American groups (the Sikh Coalition, the American Sikh Congressional Caucus) put the US figure 'as high as 1,000,000' (unsourced), and the infobox range runs to 500,000-plus. Fix: 'and most estimates for the United States run lower than Canada's count'."
+    }
+   ]
+  },
+  "a7837f1386": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "At dawn Thai monks walk the streets with alms bowls and people give them food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Buddhism_in_Thailand",
+     "note": "'monks traversing neighborhoods at dawn, typically between 5:00 and 7:00 a.m., to receive modest portions'; Wikipedia's page shows monks on pindapata (alms round) receiving food."
+    },
+    {
+     "claim": "Many young Thai men live as monks for a few weeks or months",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Buddhism_in_Thailand",
+     "note": "'short-term ordination, often 1 to 3 months during the rainy season'; 'often lasting weeks to months'. Wikipedia: 'a common practice for Thai boys'."
+    },
+    {
+     "claim": "Most Buddhists in Sri Lanka and Burma (Myanmar) follow the same branch as the Thais",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Theravada",
+     "note": "Theravada 'remains the majority faith' in Sri Lanka, Myanmar, Thailand, Cambodia and Laos. Burma (Myanmar) is the US form."
+    },
+    {
+     "claim": "Key: Theravada",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Buddhism_in_Thailand",
+     "note": "'The Theravada branch is practiced by most Buddhists' (92.5% of Thais Buddhist, 2021)."
+    },
+    {
+     "claim": "Wrong: Mahayana (East Asia), Vajrayana (Tibet, Bhutan, Mongolia), Zen (a school of Mahayana)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Schools_of_Buddhism",
+     "note": "None is the main branch in Thailand, Sri Lanka or Burma."
+    },
+    {
+     "claim": "Context: Theravada, 'the doctrine of the elders', main in Sri Lanka, Burma, Thailand, Cambodia and Laos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Theravada",
+     "note": "'doctrine of the elders'."
+    },
+    {
+     "claim": "Context: Mahayana main in China, Korea, Japan and Vietnam; Zen one of its schools; Vajrayana in Tibet, Bhutan and Mongolia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Schools_of_Buddhism",
+     "note": "East Asian Mahayana 'a major religion in China, Japan, ..., Vietnam, Korea'; Vajrayana 'the dominant form of Buddhism in Tibet, Bhutan, Sikkim' and Mongolia; Zen (Chan) within East Asian Mahayana. The one land the sources list beside China is left out, as the lead's Taiwan rule requires; Tibet is named without comment."
+    },
+    {
+     "claim": "Context: Buddhism began in India, yet fewer than one Indian in a hundred is a Buddhist",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Religion_in_India",
+     "note": "2011 census: Buddhists 0.7% (8 million); India 'the cradle of Hinduism, Buddhism, Jainism, and Sikhism'."
+    }
+   ]
+  },
+  "414d851b2c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Nyepi, the Day of Silence, opens the Balinese new year; the island goes still for a whole day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nyepi",
+     "note": "Observed 6 a.m. to 6 a.m."
+    },
+    {
+     "claim": "Its airport closes, no one may go out on streets or beaches, lights and fires kept off",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nyepi",
+     "note": "The airport 'remains closed for the entire day'; 'no one is allowed onto beaches or streets'; fire and artificial lighting restricted."
+    },
+    {
+     "claim": "Most of its people are Hindus, though most Indonesians are Muslims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bali",
+     "note": "'Bali is the only Hindu-majority province in Indonesia, with 86.40% of the population adhering to Balinese Hinduism' (2024). No fraction for Indonesia (T3 sacred-places keys 'nearly nine in ten')."
+    },
+    {
+     "claim": "Key: Bali",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bali",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Java (96-97% Muslim), Sumatra (87% Muslim), Lombok (about 96% Muslim, Hindus under 3%)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lombok",
+     "note": "Java: Grokipedia 'Approximately 96-97%'; Sumatra: Grokipedia 'a demographic majority of Muslims (87 percent)'. Java and Sumatra are T5 ocean-floor's key only as a set with Borneo (the Sunda Shelf): nothing here touches that fact."
+    },
+    {
+     "claim": "Context: Bali the only province where most are Hindus, more than eight in ten; thousands of temples",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bali",
+     "note": "86.40% (2024, Wikipedia); Grokipedia 'approximately 87 percent' and 83.7% for 2020: 'more than eight in ten' holds on all. Grokipedia: 'over 20,000 Hindu temples (puras)'."
+    },
+    {
+     "claim": "Context: Java and Sumatra mostly Muslim; so is Lombok, though a few Balinese Hindus live in its west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lombok",
+     "note": "Hindus 'concentrated among Balinese descendants primarily in West Lombok Regency'."
+    },
+    {
+     "claim": "Context: Lombok lies 'across a strait from Bali' (lane rule)",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Lombok",
+     "note": "Lane, not fact: the lead's rule lets Lombok stand as a wrong choice only with no strait in the context, since T5 the-worlds-chokepoints keys the Lombok Strait (the water between Bali and Lombok). Fix: 'and so is Lombok, Bali's neighbour to the east, though a few Balinese Hindus live in its west'."
+    }
+   ]
+  },
+  "33588dbe16": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Pilgrims in white with sedge hats and staffs walk a loop of about 1,200 km to 88 Buddhist temples, one to two months on foot",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shikoku_Pilgrimage",
+     "note": "'a multi-site pilgrimage of 88 temples'; 'approximately 1,200 kilometres (750 mi) long'; 'anywhere from 30 to 60 days'; 'white clothing, sedge hats, and kongo-zue or walking sticks'."
+    },
+    {
+     "claim": "People along the way give small gifts, often food, called osettai",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shikoku_Pilgrimage",
+     "note": "Osettai 'frequently given to pilgrims by Shikoku's residents'; Grokipedia: hospitality 'like food or encouragement'."
+    },
+    {
+     "claim": "Key: Shikoku, one of Japan's four main islands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shikoku",
+     "note": "'the smallest and least populous of Japan's four main islands'. T3 japan-and-korea names Shikoku only as a choice and by its bridges: no unit says the 88 temples stand on it."
+    },
+    {
+     "claim": "Wrong: Kyushu, Honshu, Hokkaido",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shikoku_Pilgrimage",
+     "note": "The 1,200 km, 88-temple circuit is Shikoku's alone."
+    },
+    {
+     "claim": "Context: honours Kukai, a Buddhist monk born on the island in 774",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shikoku_Pilgrimage",
+     "note": "'born at Zentsu-ji (Temple 75) in 774'."
+    },
+    {
+     "claim": "Context: temples in all four of Shikoku's prefectures; many pilgrims now go by car or bus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shikoku_Pilgrimage",
+     "note": "Tokushima 1-23, Kochi 24-39, Ehime 40-65, Kagawa 66-88; 'modern pilgrims use cars, taxis, buses, bicycles, or motorcycles'."
+    },
+    {
+     "claim": "Context: Honshu's Kumano Kodo winds through the mountains of the Kii Peninsula",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kumano_Kod%C5%8D",
+     "note": "'crisscrossing the mountainous Kii Peninsula', which extends south from Honshu."
+    }
+   ]
+  },
+  "6ed755e804": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Shia pilgrims walk to Husayn's shrine at Karbala for Arba'een; many set out from a holy city about 80 km away, about three days on foot",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arba%27een_Pilgrimage",
+     "note": "'some eighty kilometers away, which takes about three days on foot'; pilgrims 'first travel to Najaf and then walk from there to Karbala'. No record is stated (history keys the gathering as the largest)."
+    },
+    {
+     "claim": "People along the road put up tents giving free food, drink and a place to sleep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arba%27een_Pilgrimage",
+     "note": "Mawakib offer 'accommodation, food and beverage and medical services', free."
+    },
+    {
+     "claim": "Ali, Husayn's father, lies under a golden dome in the city they leave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Najaf",
+     "note": "Grokipedia: 'a prominent golden-domed mausoleum in Najaf, Iraq, enshrining the tomb of Ali ibn Abi Talib'. Wikipedia frames it as belief ('Shia and Sunni Muslims believe contains the tomb of Ali'); a local tradition at Mazar-i-Sharif in Afghanistan also claims his grave. In the unit's plain voice, 'the golden-domed shrine of Ali, Husayn's father, stands in the city they leave' would state the place without the burial claim (optional)."
+    },
+    {
+     "claim": "Key: Najaf",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Najaf",
+     "note": "The walk's 'starting point for an approximately 80-kilometer walk to Karbala's Husayn Shrine'. BGN standard: 'An Najaf al Ashraf' (GNS mirror, 2009), written Najaf."
+    },
+    {
+     "claim": "Wrong: Samarra (al-Askari shrine: the tenth and eleventh imams), Baghdad (al-Kadhimiya: the seventh and ninth), Basra",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Holiest_sites_in_Shia_Islam",
+     "note": "Samarra's al-Askari shrine holds Ali al-Hadi, also called Ali, which the stem's 'Husayn's father' rightly shuts out. Baghdad lies about 100 km from Karbala (Wikipedia, Karbala) and also has golden domes: the Ali clue, not the distance, decides between them."
+    },
+    {
+     "claim": "Context: Najaf's Imam Ali Shrine 'counted the holiest shrine of Shia Muslims'; Karbala's 'the second holiest'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Imam_Ali_Shrine",
+     "note": "Sources rank it differently: Wikipedia's Holiest sites in Shia Islam says it 'is considered the holiest' Shia shrine and Karbala's 'the second holiest site', but Wikipedia's Imam Ali Shrine page says it is 'considered by all Shia Muslims as the fourth holiest Islamic site', and a quoted tradition lists Najaf third after Mecca and Medina. A ranking the sources do not agree on should not stand; it also ranks sites in the bank's own voice. Fix: 'Najaf's Imam Ali Shrine is among the holiest places of Shia Muslims, and the walk to Husayn's shrine at Karbala sets out from it'."
+    },
+    {
+     "claim": "Context: Iraq's state media and others have counted the walkers in their millions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arba%27een_Pilgrimage",
+     "note": "22 million in 2015 'according to Iraq's state-run media'; about 22 million in 2016 per the al-Khoei Foundation. Attributed, no record."
+    },
+    {
+     "claim": "Context: Baghdad's al-Kadhimiya and Samarra's al-Askari shrines hold later imams",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Holiest_sites_in_Shia_Islam",
+     "note": ""
+    },
+    {
+     "claim": "Context: Basra is Iraq's great port in the far south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Basra",
+     "note": "'Basra is Iraq's main port, although it does not have deep water access, which is handled at the port of Umm Qasr'; on the Shatt al-Arab near the Gulf. Name: the GNS mirror's BGN standard is 'Al Başrah' (two PPL records, 1995 and 1998); 'Basra' and 'Basrah' are listed only as variants, and no conventional English form was found. By the Najaf precedent (article dropped) the US-government spelling would be 'Basrah'; the State Department's pages refused the fetch, so its form is unconfirmed: for Brandon's report. Samarra: BGN standard 'Samarra'' (diacritics only)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked 2026-12-18 with WebFetch on direct pages (WebSearch's allowance was spent). Symmetry: Christianity and Islam are both 'a faith that seeks followers among all peoples', Judaism 'a faith tied mostly to one people'; every faith is told by its hearth and where its people live, with no ranking of faiths and no truth claim; the one ranking left is the Najaf context's 'holiest' / 'second holiest', which the sources do not agree on (fix given). Taiwan is named nowhere (left out of the Mahayana list); Tibet is named without comment. No latitude or longitude number appears. Hand-overs checked: no stem or context names Amritsar or the Golden Temple, Ise, the Holy Sepulchre, Varanasi, Lourdes or Vatican City; Indonesia's record is not stated (the Bali stem says only 'most Indonesians are Muslims'); Jerusalem and Mecca are named only as hearths; Java and Sumatra stand as wrong choices without the Sunda Shelf; the Bali context's 'across a strait from Bali' must go (the chokepoints unit's Lombok Strait key). The Arba'een count is attributed to Iraq's state media and others, with no record (history keys it). For Brandon's report: Najaf is the BGN's 'An Najaf al Ashraf' (written Najaf); Basra is a GNS variant only, the BGN standard being 'Al Başrah' (the State Department's spelling not reached: 'Basrah' would follow the Najaf precedent); Samarra is 'Samarra'' with diacritics; the US Sikh count runs from about 200,000 to an unsourced 1,000,000 (Sikh groups), so Canada's lead holds 'by most counts' only; the UK's 2021 census figure is England, Wales and Northern Ireland (Scotland counted in 2022). No reader-addressed text was found on the pages read for this unit."
+}
