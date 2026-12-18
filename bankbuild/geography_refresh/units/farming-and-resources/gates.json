@@ -1,8 +1,8 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "1dee87340f": {
+  "15aedd8de2": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -14,21 +14,21 @@
    "info": [],
    "flag": []
   },
-  "5438c3fd10": {
+  "0d897c6b90": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
    ],
    "info": [],
    "flag": []
   },
-  "d2074c305f": {
+  "b14f2a93ed": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.40 > 1.30"
    ],
    "info": [
-    "voice: long(79>70)"
+    "voice: long(80>70)"
    ],
    "flag": []
   },
@@ -46,14 +46,13 @@
    "info": [],
    "flag": []
   },
-  "ec3642afd0": {
+  "d5d3c9bab7": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.71 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.71 > 1.30",
+    "place_anchor_check: soft-warn: place_anchor_check: stem names \"Athabasca River\" without geographic anchor"
    ],
-   "info": [
-    "voice: long(77>70)"
-   ],
+   "info": [],
    "flag": []
   },
   "9ee495f1da": {
@@ -62,7 +61,7 @@
    "info": [],
    "flag": []
   },
-  "0ffa0ea2fc": {
+  "f5966d0830": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.00 > 1.30"

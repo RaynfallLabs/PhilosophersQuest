@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "3d2be47dfb": {
@@ -8,27 +8,31 @@
    "info": [],
    "flag": []
   },
-  "22ba1f08ce": {
+  "25c15bdec0": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.48 > 1.30"
+    "wonder_bias_check: wonder_bias_check: stem lacks wonder signal (no geographic vocab, number, or comparative framing)"
    ],
-   "info": [],
+   "info": [
+    "voice: short(36<40)"
+   ],
    "flag": []
   },
-  "078429dba1": {
+  "29aee4f6a1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: short(37<40)"
+   ],
+   "flag": []
+  },
+  "f47ceaac4c": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "74e6c91cf2": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "6520af7058": {
+  "65a68d4d15": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -42,7 +46,7 @@
    "info": [],
    "flag": []
   },
-  "408773ef21": {
+  "73a62459ec": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.00 > 1.30",
@@ -51,7 +55,7 @@
    "info": [],
    "flag": []
   },
-  "44ff56a330": {
+  "473cd53b5a": {
    "fail": [],
    "warn": [],
    "info": [],
