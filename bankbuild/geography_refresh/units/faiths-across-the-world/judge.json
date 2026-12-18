@@ -1,0 +1,111 @@
+{
+ "unit": "faiths-across-the-world",
+ "questions": {
+  "c95b5d989d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Reveal-staging. The stem gives Europe's 1910 share ('about two in three of the world's Christians lived in Europe') and then asks about 'today', which tells a test-wise reader that the answer has moved away from Europe. Europe is set up as the trap and drops out, leaving three live choices.",
+     "fix": "Move the 1910 figure to the context and let the stem carry the hearth and the spread only: 'Christianity, a faith that seeks followers among all peoples, spread out from Jerusalem across the Roman world and then, by ship and by mission, to every inhabited continent. By many counts, which continent is home to the most Christians?' Keep Africa / Europe / South America / North America; the context keeps the 1910 and Pew figures, so the turn is still taught."
+    }
+   ]
+  },
+  "8ce509a6d0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The same shape as the Christianity stem, less sharply: the hearth (Mecca, the Quran in Arabic) and 'today' cast Southwest Asia as the trap. No past count is given, and North Africa and Southeast Asia (Indonesia) stay live, so the question holds.",
+     "fix": "Optional: drop 'today'. Optionally add to the context 'and fewer than a quarter in all the Middle East and North Africa', which covers the Southwest Asia choice outright (fact-check note)."
+    }
+   ]
+  },
+  "9e76b7d717": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'France and Russia' is all but dead. The stem names the land of Israel as Judaism's hearth, and every 9th-grader knows Israel as the Jewish state, so no reader picks a pair without it, and 'the United States and Russia' is weakened the same way. That leaves Israel and the United States against Israel and France, which an American student settles from everyday knowledge rather than from the map fact.",
+     "fix": "Key one country and give Israel in the stem: '... Today nearly half of the world's Jews live in Israel, where Judaism began, and about four in ten in one other country, so that the two hold more than four in five. Which country is it?' Choices: 'the United States' / 'France' / 'Russia' / 'the United Kingdom' (each wrong one is a real community, all far smaller; source the UK figure). Or keep the pairs, drop the hearth clause and replace 'France and Russia' with a pair a reader could defend, keeping each country in exactly two choices."
+    }
+   ]
+  },
+  "a1a0fb0b09": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context's 'estimates for the United States run lower than Canada's count' overclaims. Sikh American groups put the US figure as high as 1,000,000 (unsourced), and the published range runs to 500,000 and more (fact-check: error; the lead's note asks for 'most estimates').",
+     "fix": "'... and most estimates for the United States run lower than Canada's count.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The United Kingdom's 2021 census counted about 525,000 Sikhs': the 2021 census covered England, Wales and Northern Ireland only; Scotland counted in 2022.",
+     "fix": "'the censuses of the United Kingdom counted about 535,000' (check Scotland's 2022 figure), or name England and Wales."
+    }
+   ]
+  },
+  "a7837f1386": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem asks 'which branch', and Zen is a school within Mahayana, not a branch, so a reader who knows the difference can set it aside by category. It is still the most familiar name to a 9th-grader and a fair lure; the context explains it.",
+     "fix": "Optional: 'Which tradition of Buddhism is it?'"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The context writes 'Burma' alone. The naming rule brackets the other name the first time a place appears in a question or a context, and the context is read apart from the stem on the card (T3's Rangoon context writes 'Burma (Myanmar)').",
+     "fix": "Context: 'the main branch in Sri Lanka, Burma (Myanmar), Thailand, Cambodia and Laos'."
+    }
+   ]
+  },
+  "414d851b2c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context's 'Lombok, across a strait from Bali' hands over T5 the-worlds-chokepoints' key: its final stem asks for the deep strait 'that runs east of the island of Bali', keyed the Lombok Strait (fact-check and the lead's note). The fact-check's own fix, 'Bali's neighbour to the east', still points at that strait: a strait east of Bali with Lombok as Bali's eastern neighbour is the Lombok Strait.",
+     "fix": "Say nothing of where Lombok lies: 'Java and Sumatra are mostly Muslim, and so is Lombok, though a few Balinese Hindus live in its west.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'its airport closes' (one airport) quietly favours a small island over Java and Sumatra, each of which has many airports.",
+     "fix": "'flights stop for the day' or 'its airport and harbours close'."
+    }
+   ]
+  },
+  "33588dbe16": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6ed755e804": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context ranks shrines in the bank's own voice, and the sources do not agree on the ranking: 'counted the holiest shrine of Shia Muslims ... Karbala's shrine, the second holiest' (Wikipedia's Imam Ali Shrine page calls it the fourth holiest Islamic site; a quoted tradition puts Najaf third). It also says 'the walk ... sets out from it', dropping the stem's 'many' (walkers also set out from Basra, from Iran and elsewhere). The lead's note asks for the shrine ranking worded to hold.",
+     "fix": "'Najaf's Imam Ali Shrine is among the holiest places of Shia Muslims, and many walkers set out from it for Husayn's shrine at Karbala; Iraq's state media and others have counted the walkers in their millions.'"
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'Ali, Husayn's father, lies under a golden dome in the city they leave' states the burial as fact; a rival tradition places Ali's grave at Mazar-i-Sharif, and the unit's plain voice presents the site and its meaning rather than a claim.",
+     "fix": "'The golden-domed shrine of Ali, Husayn's father, stands in the city they leave.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Symmetry holds. Christianity and Islam are both 'a faith that seeks followers among all peoples', and Judaism 'a faith tied mostly to one people'. Each faith is told by where it began and where its people live now, in the same plain voice. The two pilgrimages are told alike: who walks, how far, how long, what the people along the way give, and the place keyed. No faith is ranked and none is called true; the only slips are the Najaf context's shrine ranking and the stem's burial claim (fixes given). Taiwan is named nowhere. Tibet appears once, in the Theravada context, without comment. No latitude or longitude number, no singular they, and no bracketed choice at all. Lanes: history's keys (the hajj, Bodh Gaya, Ashoka, the battle at Karbala, the Arba'in as the largest gathering) are untouched. Karbala and the Arba'een are only the setting of the Najaf key, and the context gives the walkers' numbers with no record. Indonesia's T3 key is not stated: the Bali stem says only that most Indonesians are Muslims. Scope gaps, not faults: the universalizing and ethnic terms and South Asia as the hearth of four faiths frame stems but are keyed nowhere; with eight questions there is no room for more. Answer collisions (Africa, South Asia, Canada are keyed in T1-T2 units) are new facts at a higher grade. Two stems (Christianity, and less sharply Islam) share one shape, the old centre set against today. The Christianity fix keeps the unit from teaching that pattern as a tell."
+}

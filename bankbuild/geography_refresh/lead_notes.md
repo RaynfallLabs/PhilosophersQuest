@@ -1094,3 +1094,17 @@ stays the place. T4 stays about 72% US ("keep it").
   m east of the Greenwich strip, France's Paris meridian (1911 clocks, 1914
   sea charts). Grokipedia's History of longitude page carried reader-addressed
   text (not followed).
+- Judge (faiths / farming / industry), for the revise: faiths: the Christian
+  stem's 1910 share to the context; the Jewish question keys one country (the
+  United States) with Israel given in the stem; Canada's Sikhs "most
+  estimates"; the Bali context says nothing of where Lombok lies; Najaf "among
+  the holiest", the count attributed to Iraq's state media and others.
+  farming: the shifting-cultivation stem without "sow their crops in the ash"
+  and a second soil-content wrong choice; the herders "in the summer rains";
+  the transhumance stem asks "What do geographers call this way of herding?"
+  with a herding term in place of shifting cultivation; lithium "about half";
+  Mountain Pass's two facts parted. industry: the HDI choices echo alike; the
+  South Korea question asks how its workers are divided today (four live
+  splits, the 1970 line to the context); the Zollverein stem without World
+  Heritage or the visitor count; the Belt and Road's dead "through China's
+  own provinces" choice replaced by an overland route abroad.
