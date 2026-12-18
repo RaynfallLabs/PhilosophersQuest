@@ -1,0 +1,417 @@
+{
+ "unit": "regions-at-world-scale",
+ "questions": {
+  "6ccc9f419f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: al-Maghrib means 'the west' (the place where the sun sets)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maghreb",
+     "note": "Grokipedia: 'literally meaning \"the West\" or \"the place of sunset\"', root gh-r-b; Wikipedia: 'the western place/land' and 'the place where the sun sets'."
+    },
+    {
+     "claim": "Morocco's own Arabic name is al-Maghrib; official name al-Mamlakah al-Maghribiyah, roughly 'the western kingdom'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Name_of_Morocco",
+     "note": "Name of Morocco: local name from al-Maghrib, 'the land of the sunset; the west'; official name rendered 'the kingdom of sunset; the western kingdom'. Wikipedia Maghreb: the term 'also denotes simply Morocco'."
+    },
+    {
+     "claim": "Stem: the region medieval Arab geographers named = Morocco, Algeria and Tunisia, 'with Libya and Mauritania often counted in'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Maghreb",
+     "note": "As worded, the sentence gives the medieval geographers' region Mauritania. Wikipedia: the traditional Maghreb 'always excluded what is now considered modern Mauritania' and 'was expanded in recent decades to today include Mauritania and the disputed territory of Western Sahara'; it 'often also included the territory of eastern Libya'. Grokipedia: Morocco, Algeria and Tunisia universally included in MODERN definitions; Libya 'frequently incorporated'; Mauritania's inclusion 'varies'; medieval geographers (al-Bakri, al-Idrisi) used it for regions 'from Libya westward' (some medieval writers also counted al-Andalus). Fix: split old from new, e.g. '...the name Arab geographers of the Middle Ages gave the lands west of Egypt. Today the Maghreb means Morocco, Algeria and Tunisia, with Libya and Mauritania often counted in.' Or drop Mauritania: 'the lands of today's Morocco, Algeria and Tunisia, with Libya often counted in'."
+    },
+    {
+     "claim": "Wrong choice 'the east' is the Mashriq's meaning, not the Maghreb's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mashriq",
+     "note": "Mashriq = 'the east', 'Place of Sunrise'."
+    },
+    {
+     "claim": "Wrong choices 'the shore' (Sahel, Arabic sahil) and 'the desert' (Sahara, plural of sahra') are other names' meanings, not al-Maghrib's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sahel",
+     "note": "Sahel from al-sahil, 'coast, shore'; Sahara a broken plural of sahra', 'desert' (https://en.wikipedia.org/wiki/Sahara). Context's 'Sahara is Arabic for deserts' holds (plural)."
+    },
+    {
+     "claim": "Context: the westernmost lands the Arab conquests reached",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maghreb",
+     "note": "Grokipedia: medieval texts used al-Maghrib for 'the westernmost territories incorporated into the Islamic caliphates'."
+    },
+    {
+     "claim": "Context: the Arab lands from Egypt eastward are the Mashriq",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mashriq",
+     "note": "Mashriq lists Egypt, Sudan, the Levant's countries, Iraq and Arabia; eastern Libya (Cyrenaica) is also counted Mashriq, which 'from Egypt eastward' does not contradict."
+    }
+   ]
+  },
+  "f56669af55": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Anatolia (Greek anatole) and the Levant (French levant, from Italian Levante) both mean the sunrise / the east",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anatolia",
+     "note": "Grokipedia Anatolia: from Greek anatole, the rising sun and the direction east as seen from Greece. Grokipedia Levant (https://grokipedia.com/page/Levant): French levant 'rising', the east from a Western European viewpoint, borrowed from Italian Levante, from Latin levare. Wikipedia Anatolia: 'the East', 'the direction where the sun rises'."
+    },
+    {
+     "claim": "Anatolia is the great peninsula that makes up most of Türkiye (Turkey)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anatolia",
+     "note": "'a peninsula in West Asia that makes up the majority of the land area of Turkey'. Türkiye (Turkey) is the lead's naming form."
+    },
+    {
+     "claim": "Cappadocia's rock towers in the heart of Anatolia; hot-air balloons rise at dawn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cappadocia",
+     "note": "'a historical region in Central Anatolia, Turkey'; 'fairy chimneys'; 'balloon flights typically occur at dawn'. The page carried a block addressed to the reader: not followed."
+    },
+    {
+     "claim": "The Levant: the lands along the eastern Mediterranean coast from the Taurus Mountains south to the Sinai",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Levant",
+     "note": "Traditional definitions run about 800 km 'from the Taurus Mountains or Cilicia' to the Sinai Peninsula or Wadi el-Arish, the Mediterranean its western limit."
+    },
+    {
+     "claim": "Wrong choices: 'the sunset' (the Maghreb's sense), 'the shore' (Sahel), 'the middle land' (Mediterranean, Latin mediterraneus)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+     "note": "mediterraneus 'in the middle of land, inland', medius + terra. None of the three is defensible for Anatolia or the Levant."
+    },
+    {
+     "claim": "Context: both lands named by peoples who lived to their west (Greece; Italy and France)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Levant",
+     "note": "Levant 'an exonym', the east from Western Europe; anatole 'as seen from Greece' (Grokipedia Anatolia)."
+    }
+   ]
+  },
+  "18466b655e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and quotation: Menzies, 'What Great Britain calls the Far East is to us the near north.'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Far_East",
+     "note": "Now two sources: Wikipedia Far East cites the primary document, DFAT Historical Documents vol. 2 no. 73, 'Broadcast Speech by Mr R. G. Menzies, Prime Minister', 26 April 1939; Wikiquote (https://en.wikiquote.org/wiki/Robert_Menzies) gives the same words from a 1939 speech, quoted by C. Hartley Grattan, 'An Australian-American Axis?', Harper's Magazine vol. 180 (May 1940), p. 562. The DFAT page itself refused the fetch (HTTP 403, then a timeout)."
+    },
+    {
+     "claim": "Menzies became prime minister in April 1939 and spoke by radio the same day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robert_Menzies",
+     "note": "Sworn in 26 April 1939 (Wikipedia; Grokipedia: commissioned 26 April 1939). The broadcast's date (26 April 1939) rests on the DFAT document's date as Wikipedia cites it; Wikiquote says only '1939, a policy speech'. Holds as worded; if the lead wants it proof against the one citation, 'spoke to the country by radio in April 1939' says no more than both sources."
+    },
+    {
+     "claim": "Stem paraphrase: the problems of the Pacific are different for Australia; Far East = East and Southeast Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Far_East",
+     "note": "Paraphrase without quotation marks; the Far East covers East and Southeast Asia (and the Russian Far East)."
+    },
+    {
+     "claim": "Wrong choices: the far north, the near east, the far west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Far_East",
+     "note": "None is Menzies's phrase. 'The far west' is Fairbank and Reischauer's hypothetical American name, not the Australian one; the Near East was Europe's name for the Ottoman lands."
+    },
+    {
+     "claim": "Context: Mahan, an American naval strategist, spread the name Middle East in an article of 1902",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Middle_East",
+     "note": "Wikipedia: 'Mahan first used the term in his September 1902 article' 'The Persian Gulf and International Relations' (National Review); the term 'may have originated with the India Office' in the 1850s. Grokipedia Middle East instead says Mahan gave it 'broader prominence' in his 1900 book The Problem of Asia; it does not deny the 1902 article (Grokipedia's Mahan page lists the 1902 article). 'Spread ... in an article of 1902' is not denied by either. Safest form if wanted: 'helped spread the name Middle East in the early 1900s'."
+    },
+    {
+     "claim": "Context: two American historians said Americans crossing the Pacific could as well have called East Asia the Far West",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Far_East",
+     "note": "Fairbank and Reischauer, East Asia: The Great Tradition: Americans 'could, with equal logic, have called that area the \"Far West\"'."
+    },
+    {
+     "claim": "Context: Near East, Middle East and Far East named for how far east of Europe they lie",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Far_East",
+     "note": "'a Eurocentric worldview, prioritizing continental Europe as the reference point'; Wikipedia: pre-1914 Near, Middle and Far East by distance from Europe."
+    }
+   ]
+  },
+  "9a339d08fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: El Djem's amphitheatre is in Tunisia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amphitheatre_of_El_Jem",
+     "note": "Oval amphitheatre in El Djem, Tunisia (Roman Thysdrus); Grokipedia: Mahdia Governorate, about 200 km south-east of Tunis."
+    },
+    {
+     "claim": "Built about 238 AD; some 35,000 spectators",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amphitheatre_of_El_Jem",
+     "note": "Grokipedia: 'around 238 AD' (likely inaugurated about 240), 'approximately 35,000 spectators'; Wikipedia: 'built around 238 AD', about 35,000; Wikipedia El Djem: 'could seat 35,000'."
+    },
+    {
+     "claim": "One of the largest the Romans ever built",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amphitheatre_of_El_Jem",
+     "note": "Grokipedia: third largest of the Roman world after the Colosseum and Capua; Wikipedia: 'one of the biggest amphitheatres in the world'."
+    },
+    {
+     "claim": "Small town of El Djem",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Djem",
+     "note": "Population 21,544 (2014 census); 'a town'."
+    },
+    {
+     "claim": "Tunisia in Africa, the Arab world, the Maghreb and on the Mediterranean shore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tunisia",
+     "note": "North African country, Mediterranean to the north and east (1,148 km coast); Arab League member from 1 October 1958 (https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League); Morocco, Algeria and Tunisia are in every definition of the Maghreb (https://grokipedia.com/page/Maghreb)."
+    },
+    {
+     "claim": "Wrong choice Egypt: in the Mashriq, not the Maghreb",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mashriq",
+     "note": "Mashriq lists Egypt; Wikipedia Maghreb: Egypt today generally placed in the Mashriq (Ibn Khaldun already excluded it)."
+    },
+    {
+     "claim": "Wrong choice Mauritania: only an Atlantic coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mauritania",
+     "note": "Borders 'the Atlantic Ocean to the west', 754 km shoreline; no Mediterranean coast. Arab League member since 1973, so the context's line rests on the coast, which holds."
+    },
+    {
+     "claim": "Wrong choice Malta: counted in Europe, not in the Arab League",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Member_states_of_the_Arab_League",
+     "note": "Malta is neither a member nor an observer (observers: Armenia, Brazil, Chad, Eritrea, Greece, India, Venezuela)."
+    }
+   ]
+  },
+  "35cef37f5d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Nordic countries add Finland and Iceland to Denmark, Norway and Sweden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scandinavia",
+     "note": "'Nordic countries' 'is used unambiguously for Denmark, Norway, Sweden, Finland and Iceland'; Grokipedia Scandinavia: the three-state definition 'excludes Finland and Iceland'; the Nordic countries add them."
+    },
+    {
+     "claim": "Stem: 'Scandinavia, in its strict sense, is only Denmark, Norway and Sweden'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Scandinavia",
+     "note": "No source calls the three-kingdom sense the 'strict' one. Grokipedia: 'In contemporary usage, Scandinavia refers to the three sovereign states of Denmark, Norway, and Sweden'; Wikipedia: 'most commonly comprises Denmark, Norway, and Sweden', used by Scandinavian-language speakers 'in the narrow meaning', but it 'may also refer to the Scandinavian Peninsula (which excludes Denmark but includes part of northern Finland)', which a student could call the stricter sense. Fix: 'Scandinavia, as the word is most often used (and as the Scandinavians themselves use it), means Denmark, Norway and Sweden.'"
+    },
+    {
+     "claim": "Stem: 'Every Nordic country flies a flag with an off-centre cross'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Nordic_cross_flag",
+     "note": "Wikipedia: 'All independent Nordic countries have adopted such flags', but 'The Flag of Greenland is the only national flag of a Nordic country or territory without a Nordic Cross'. Fix: 'Each of the five Nordic countries flies a flag with an off-centre cross...' (the context already says 'all five')."
+    },
+    {
+     "claim": "The design first seen on Denmark's flag in the Middle Ages; cross shifted toward the hoist",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nordic_cross_flag",
+     "note": "First in the Dannebrog, 'in the first half of the 13th century'; 'the centre of the cross shifted towards the hoist'."
+    },
+    {
+     "claim": "Wrong choices Estonia and Latvia, Ireland and Scotland, the Netherlands and Belgium are not Nordic countries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nordic_countries",
+     "note": "The Nordic countries are Denmark, Finland, Iceland, Norway and Sweden with the Faroe Islands, Greenland and Aland; none of the six is among them."
+    },
+    {
+     "claim": "Context: Finland's language unlike Danish, Norwegian and Swedish; 'Scandinavia' sometimes stretched in English to all five",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scandinavia",
+     "note": "Holds ('sometimes used as a synonym for the Nordic countries'). Minor: Finland has two official languages, Finnish and Swedish, so 'Finnish, Finland's main language, is unlike...' is more exact than 'Finland's language'."
+    }
+   ]
+  },
+  "2a55abed2a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Slovenia declared independence from Yugoslavia in June 1991",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slovenia",
+     "note": "'declared independence from Yugoslavia' in June 1991 (25 June 1991); one of the six constituent republics from 1945. Grokipedia Breakup of Yugoslavia: 25 June 1991."
+    },
+    {
+     "claim": "Lake Bled below the Julian Alps; pletna boats rowed by standing oarsmen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Bled",
+     "note": "'at the foot of the Julian Alps'; oarsmen propel the pletna while standing. Wikipedia Lake Bled: 'stehruder (standing rowing) technique', two oars."
+    },
+    {
+     "claim": "Slovenia's only natural island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Bled",
+     "note": "Grokipedia: 'Slovenia's only natural island'. Wikipedia's Lake Bled and Bled Island pages neither say nor deny it; no second source reached (WebSearch exhausted). Holds; 'to the little island in the lake' would need no source if the lead prefers."
+    },
+    {
+     "claim": "Church bell said to grant a wish to anyone who rings it three times",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Bled",
+     "note": "Grokipedia: visitors ring the bell three times to make a wish. Wikipedia gives ringing the bell and making a wish, with no count. Told as a saying ('is said to'), so it holds; 'grant the wish of anyone who rings it' would rest on both sources."
+    },
+    {
+     "claim": "Wrong choices: Czechoslovakia, the Soviet Union, Austria-Hungary",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slovenia",
+     "note": "Slovenia was never Soviet or Czechoslovak; it left Austria-Hungary's ruins in 1918 (State of Slovenes, Croats and Serbs, 29 October 1918), not in June 1991."
+    },
+    {
+     "claim": "Context: six republics, all became countries (Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro, North Macedonia); Kosovo declared independence from Serbia in 2008, recognised by some, not by others, Serbia among them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Breakup_of_Yugoslavia",
+     "note": "Six republics; Macedonia 1991, Bosnia 1992, Montenegro 2006 (Serbia then alone); Kosovo 2008, 'Serbia does not recognize Kosovo, and it is only partially recognized'. Worded with no verdict, as the framing note asks."
+    },
+    {
+     "claim": "Context: the Soviet Union broke into fifteen countries in 1991",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dissolution_of_the_Soviet_Union",
+     "note": "Fifteen republics; dissolved December 1991. A count only; history's keys (the August coup, the end) untouched."
+    },
+    {
+     "claim": "Context: Czechoslovakia split peacefully into Czechia and Slovakia at the end of 1992",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia",
+     "note": "Took effect 31 December 1992, the 'Velvet Divorce'. Czechia is the US government's short name since 2021 (https://en.wikipedia.org/wiki/Name_of_the_Czech_Republic)."
+    },
+    {
+     "claim": "Context: Austria-Hungary held most of Slovenia's land and broke up in 1918",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slovenia",
+     "note": "Most of the land a Habsburg hereditary land until 1918 (Prekmurje was Hungarian)."
+    }
+   ]
+  },
+  "51cd6d44a1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Switzerland is in the Schengen Area but not an EU member",
+     "result": "ok",
+     "source": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+     "note": "European Commission: non-EU members are Iceland, Norway, Switzerland and Liechtenstein. Switzerland's first implementation 12 December 2008 (Wikipedia Schengen Area table; Grokipedia: referendum 5 June 2005, full implementation 12 December 2008). No member count keyed."
+    },
+    {
+     "claim": "Schengen: a wine village on the Moselle in Luxembourg holding the Luxembourg-Germany-France tripoint",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Schengen,_Luxembourg",
+     "note": "'a wine-making village and commune in far south-eastern Luxembourg' on the Moselle; the commune's border includes the tripoint."
+    },
+    {
+     "claim": "1985 agreement signed on a boat on the river nearby",
+     "result": "ok",
+     "source": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+     "note": "Commission: 14 June 1985, 'on board of a vessel on the River Mos[e]lle'; Grokipedia Schengen Area: 'on a riverboat on the Moselle near the village of Schengen, Luxembourg'."
+    },
+    {
+     "claim": "Stem: the Schengen Area 'lets travellers cross most of Europe's borders with no passport check'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Schengen_Area",
+     "note": "The rule holds (checks at internal borders abolished), but 'most of Europe's borders' is a count no source gives, and members may reintroduce internal checks: Grokipedia lists eight keeping them as of November 2026 (Austria, Denmark, France, Germany, Italy, Norway, Poland, Sweden). Holds better as: 'was built so that travellers cross the borders between its members with no passport check'."
+    },
+    {
+     "claim": "Wrong choice the United Kingdom; context 'The United Kingdom never took part'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Schengen_Area",
+     "note": "The choice is right to be wrong (the UK opted out and kept border controls; Wikipedia: it 'opted out of the Agreement'). But the context's 'never took part' is too strong: Grokipedia says the UK 'took part selectively in some cooperation' before Brexit (it also used the Schengen Information System). Fix: 'The United Kingdom never joined the passport-free area'."
+    },
+    {
+     "claim": "Wrong choices Serbia and Albania: EU candidates, not Schengen members",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Schengen_Area",
+     "note": "Both have visa-free short stays only; full membership depends on EU accession; no timeline."
+    },
+    {
+     "claim": "Context: Norway, Iceland and Liechtenstein belong too, none of the four in the EU; Ireland, an EU member, stays outside",
+     "result": "ok",
+     "source": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+     "note": "Ireland has an opt-out under the Schengen Protocol (it takes part in some Schengen cooperation but keeps its own border policy); 'stays outside' the passport-free area holds."
+    }
+   ]
+  },
+  "e46d577884": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Brandt Line loops south to put Australia and New Zealand in the 'North'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brandt_Report",
+     "note": "Grokipedia: 'The line bends south to place Australia and New Zealand in the North', drawn by wealth and development, not latitude. Wikipedia Brandt Report: dips south to take in 'Japan, Australia, and New Zealand above the line'. (Grokipedia's Global North page words it as 'south of the line but aligned with the North'; the loop is the usual depiction on both Brandt pages.) No degree figure used, per ruling 4."
+    },
+    {
+     "claim": "Willy Brandt, once chancellor of West Germany, chaired the commission; report of 1980",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brandt_Report",
+     "note": "Independent Commission on International Development Issues, chaired by Willy Brandt, former West German Chancellor; North-South: A Programme for Survival, 1980."
+    },
+    {
+     "claim": "'North' and 'South' are the report's own terms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brandt_Report",
+     "note": "The report uses 'North' for affluent industrialised nations and 'South' for poorer ones; attributed in the stem with quotation marks around the terms only."
+    },
+    {
+     "claim": "Line runs mostly well north of the equator; the report drew it (context)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Global_North_and_Global_South",
+     "note": "'passing between the United States and Mexico, north of Africa and the Middle East', then bending south for Japan, Australia and New Zealand. Grokipedia: the report popularised the line, which appears on its cover map."
+    },
+    {
+     "claim": "Wrong choices Argentina and Chile, South Africa and Botswana, Brazil and Uruguay all fall in the 'South'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Global_North_and_Global_South",
+     "note": "Latin America lies below the US-Mexico stretch and all Africa below the line."
+    },
+    {
+     "claim": "Context: criticised as out of date, still used to show inequality",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Global_North_and_Global_South",
+     "note": "'criticised for being outdated' yet 'a helpful way to visualise global inequalities'. Grokipedia's Brandt page: the line 'endures as a lens for global inequality'."
+    }
+   ]
+  },
+  "3a01284759": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: some geographers draw the Mediterranean world's edge at the olive tree's limit",
+     "result": "ok",
+     "source": "https://de.wikipedia.org/wiki/Mittelmeerraum",
+     "note": "Now two sources, both outside English: German Wikipedia, in the narrower sense the region is bounded by 'das natuerliche und potenzielle Verbreitungsgebiet des Olivenbaums', equated with the Mediterranean climate (the Oelbaumgrenze page, https://de.wikipedia.org/wiki/%C3%96lbaumgrenze, cites geography works); French Wikipedia (https://fr.wikipedia.org/wiki/Climat_m%C3%A9diterran%C3%A9en): 'Bien souvent, la limite de la culture de l'olivier correspond a la zone d'extension de ce climat'. English Wikipedia's Mediterranean Basin and Mediterranean climate pages and Grokipedia's Olive page do not state the line. The stem's 'Some geographers' attribution is the right hold."
+    },
+    {
+     "claim": "Olive needs mild wet winters and hot dry summers; hard frost harms it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Olive",
+     "note": "'require a Mediterranean climate with mild, wet winters and hot, dry summers'; prolonged cold below about -10 C damages wood. French Wikipedia Olivier: does not withstand below -15 C, an isotherm that bounds its growing area."
+    },
+    {
+     "claim": "Its line runs close to the coasts of the sea, from Spain round to Greece and Türkiye (Turkey)",
+     "result": "ok",
+     "source": "https://de.wikipedia.org/wiki/%C3%96lbaumgrenze",
+     "note": "'in geringem Abstand der Kuesten des Mittelmeerraums' (a short way from the coasts). A simplification (olives reach well inland in southern Spain), as the source itself puts it."
+    },
+    {
+     "claim": "Wrong choices: grapevine and fig grow far north; cork oak only in the west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/German_wine",
+     "note": "German wine regions 'some of the most northerly in the world', the Mosel among them; fig grown as far north as Hungary and Moravia, about 80,000 fig trees in the Palatinate (https://en.wikipedia.org/wiki/Common_fig); cork oak 'native to southwest Europe and northwest Africa' (https://en.wikipedia.org/wiki/Quercus_suber)."
+    },
+    {
+     "claim": "Context: the cork oak grows wild only in south-western Europe and north-western Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quercus_suber",
+     "note": "Wikipedia's own words; it adds a natural reach to Italy's Adriatic shore and the Dalmatian coast. 'grows wild mainly round the western Mediterranean' would be exact if the lead wants it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All checks by WebFetch on direct pages: WebSearch's budget was spent on the first call. Errors: Q1 stem gives the medieval geographers' Maghreb Mauritania (the traditional Maghreb always excluded it; split old from today's usage); Q5 'in its strict sense' is unsourced (say 'as the word is most often used') and 'Every Nordic country' meets Greenland's crossless flag (say 'Each of the five'); Q7 context 'The United Kingdom never took part' (it took part in some Schengen cooperation; say 'never joined the passport-free area'), and the stem's 'most of Europe's borders' is better as 'the borders between its members'. Lead's items: Menzies's 'near north' now has a second source (Wikiquote: Grattan, Harper's, May 1940); the same-day broadcast rests on the DFAT document's date as Wikipedia cites it (DFAT refused the fetch). Mahan 'spread the name ... in an article of 1902' is denied by neither source (Grokipedia credits the 1900 book for prominence). The olive line has a second source (French Wikipedia, Climat mediterraneen), still not English: 'Some geographers' holds. Bled's 'only natural island' and 'three times' are Grokipedia's alone (Wikipedia silent). Kosovo worded with no verdict; no degree numbers anywhere; Türkiye (Turkey) and Czechia (US short name since 2021) as the lead's rule wants. Grokipedia's Cappadocia page carried a block addressed to the reader (not followed). Grokipedia's Mauritania page calls Mauritania an Arab Maghreb Union observer (it was a founder); nothing here rests on it."
+}

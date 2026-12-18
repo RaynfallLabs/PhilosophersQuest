@@ -1,0 +1,54 @@
+{"unit": "maps-today",
+ "questions": {
+  "467989302e": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'Seen together through a viewer' all but names a stereoscope, so 'in three dimensions' is the natural reply. Two wrong choices are dead: 'changes since the day before' is ruled out by the stem itself (the prints come from one run, each overlapping the one before), and 'beneath the cloud and smoke' asks a viewer to do what no lens can. Only 'in motion, like a short film' stays live beside the key.",
+     "fix": "Drop the viewer cue ('Seen as a pair, what did two overlapping prints show the mapmakers?') and replace the two dead choices with mix-ups the stem leaves open, in the same 'The ground in ...' form: 'The ground in sharper detail than either print' and 'The ground in colour rather than grey'. Keep 'The ground in motion, like a short film'. The viewer, one print to each eye, stays in the context."},
+    {"axis": "hook", "severity": "low",
+     "what": "Nadar's balloon sentence is a separate fact riding in front of a question about war photographs. It is related, and the brief asked for Nadar in the stem, so it stands, but the two halves do not yet read as one story.",
+     "fix": "Join them: 'Fifty-odd years after Nadar ... took the first photographs from the air, fliers of the First World War photographed the trenches straight down...'."}
+   ]},
+  "55a3c3c6ba": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'a series that has photographed all the world's continents and islands' restates the name Landsat (land + satellite): against Seasat (sea) and Nimbus (cloud), the description points at the land word, leaving Terra as the only rival.",
+     "fix": "Describe the series without its land: 'It is named for the American satellites that took the pictures, a series that NASA and the US Geological Survey have run since 1972. Which series?' Move the whole-land coverage to the context."},
+    {"axis": "fact", "severity": "low",
+     "what": "'all the world's continents and islands' is broader than the fact sheet (F8 says Earth's land; the orbit's reach near the poles should be checked).",
+     "fix": "Context: 'has pictured nearly all of Earth's land ever since', unless the fact-check confirms full coverage."}
+   ]},
+  "fa7ae90fb7": {"verdict": "ok",
+   "issues": [
+    {"axis": "tell", "severity": "low",
+     "what": "'At least eight' is the weakest choice; the live ones are three (one per dimension, M1) and four.",
+     "fix": "Optional: 'At least six'."}
+   ]},
+  "58fa28dc31": {"verdict": "ok",
+   "issues": [
+    {"axis": "tell", "severity": "low",
+     "what": "'so that planners could judge what each stretch of land suited best' leans toward stacking (every fact about one stretch at once), and 'It fixes their places by satellite signals' is out for a student who knows GPS came long after 1963. The key is still the grade's core GIS idea (G8.M6), so it stands.",
+     "fix": "Optional: end the second sentence at 'across Canada's countryside' and put the planners' purpose in the context."}
+   ]},
+  "07efcdeea1": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "high",
+     "what": "The stem defines the cone before asking for it: 'their town lay within the forecast's margin of error. The National Hurricane Center draws that margin on its maps as a cone.' The margin of error of where the storm would come ashore is the key's meaning. The key is also the only hedged choice ('may travel' against 'will reach', 'will fall', 'will fall'), so the size and damage mix-ups (M3) are dead before the student reaches them.",
+     "fix": "'...struck farther south, near Punta Gorda, as a Category 4 storm, catching many people there unprepared, though Punta Gorda lay inside the cone on the National Hurricane Center's forecast map. What does that cone show?' Hedge all four alike: 'Where the storm's centre may travel', 'How far the storm's winds may reach', 'Where the storm's damage may fall', 'Where the storm's heaviest rain may fall'. The margin of error goes in the context."}
+   ]},
+  "f11687229f": {"verdict": "revise",
+   "issues": [
+    {"axis": "hook", "severity": "medium",
+     "what": "The only question in the unit with no place: 'a street' in an unnamed city, and the answer is the prop in an artist's prank. The voice rule makes the place the anchor even for a map-use question ('carry a hook in the places they use'); as it stands it reads as tech trivia, not geography.",
+     "fix": "Name the street's city with what it is like once a source confirms it (news reports put the walk in Berlin; the fact sheet could not confirm it). If no source places it, replace the question with another sourced use of phone maps tied to a named place (the scope's route planning, wildfire edge or school siting)."}
+   ]},
+  "636163c1c3": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'a world map that Steve Coast began at University College London in 2004' rules out Google Maps and Google Earth for any student who knows they are Google's, and the two are a twin pair that falls together. With residents mapping their own streets, 'OpenStreetMap' then stands out against Wikimapia by its name alone.",
+     "fix": "Cut the founder clause ('...and their work went onto a world map that anyone may add to, begun in London in 2004. Which map is it?') and swap Google Earth for another map whose users add to it (sourced), so Google Maps is the only company map and the other two wrong choices are maps of the same kind as the key."}
+   ]},
+  "2118573bb7": {"verdict": "ok",
+   "issues": []}
+ },
+ "unit_notes": "Eight questions, 7 maps and 1 people as planned, covering the scope: aerial photographs and their depth, Landsat, GPS's four satellites, GIS layers, the hurricane cone, phone traffic maps, OpenStreetMap and the census's centre of population. The wildfire map and school siting are left unkeyed for want of a source, which is right. The lead's question: Missouri as the census centre does not lean on T4 lines-on-the-land's Carter Lake key, which keys the Missouri River (a different thing and a different fact), and the Ozark clue keeps Arkansas, Kansas and even Illinois live. The Landsat question keys the series by an island found, not satellite views of change, so T3 maps-that-show-change is untouched; T5 seeing-the-earth-from-above keeps Landsat's record. Q3's stem restates T1 regions-of-the-united-states' hook (Mount McKinley (Denali), 20,310 feet, tallest in North America) without naming Alaska, the key there: a higher tier restating a lower hook, let stand. No other bank keys any fact here (the AI bank's Planet Labs question names Landsat only in its stem). No degree number, no singular they; Mount McKinley (Denali) written as ruled."}

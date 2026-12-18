@@ -1,0 +1,79 @@
+{"unit": "time-zones",
+ "questions": {
+  "7b13801f73": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "The 'two minute hands' rule out both hour choices: if Bristol ran a whole hour off London, its minute hand would sit on London's, so a second minute hand only makes sense for a gap of minutes. Q2's stem says it again ('each a few minutes off its neighbours'). Only the direction is left to know, a 50/50 between ten minutes behind and ten minutes ahead.",
+     "fix": "Write 'has a clock on its front that shows two times at once: London time, which the railways brought, and Bristol's own time, set by the Sun over the city as every town's clock once was' (no 'minute hands'; the two hands can go in the context), and in Q2 write 'each keeping its own time' for 'each a few minutes off its neighbours'. Keep the four choices: the hour choices then stay live for a student who thinks neighbouring towns once differed by whole hours, as zones do (M2)."}
+   ]},
+  "07796c46b9": {"verdict": "ok",
+   "issues": [
+    {"axis": "wonder", "severity": "low",
+     "what": "The key is an agent ('Who set up the zones?'), not a place. The unit's scope allows 'the event that set the zones', the lead lists it as a key and no other bank keys it, so it stands; it is the one answer in the unit that is not about a place.",
+     "fix": "None needed."},
+    {"axis": "clarity", "severity": "low",
+     "what": "'on the eve of 18 November 1883, remembered as the Day of Two Noons' reads at first as if the eve were the Day of Two Noons.",
+     "fix": "'...grumbled that 'the sun is no longer to boss the job' the day before 18 November 1883. That day, remembered as the Day of Two Noons, many towns reset their clocks to four standard time zones. Who set up the zones?'"}
+   ]},
+  "80ab567c6a": {"verdict": "ok",
+   "issues": [
+    {"axis": "lane", "severity": "low",
+     "what": "The stem gives France keeping Paris time until 1911. T5 the-grid-at-full-depth's scope plans to key 'France kept its own prime meridian through Paris for its maps until 1911', so this T4 stem hands over a planned T5 key (the same pattern as Nadar and seeing-the-earth-from-above). No key of this question is touched.",
+     "fix": "Lead: move that line off T5 the-grid-at-full-depth's scope. Or drop 'and kept Paris time until 1911' here (France holding out for Paris is hook enough)."}
+   ]},
+  "225de191a2": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'The line between two of the country's time zones crosses Florida's panhandle ... so the state keeps two clocks' sets up a choice between Florida's main zone and the next one: Mountain (never next to Eastern) and Atlantic (east of Eastern, while Pensacola is in the far west) are dead, and a student who knows Miami and Orlando keep Eastern Time is left with Central alone.",
+     "fix": "Ask a clock reading that keeps four choices live: 'Pensacola, in the far north-west of Florida, is famous for its sugar-white beaches and as the home base of the Navy's Blue Angels flying team. Tallahassee, the state capital, lies about 200 miles to its east. When the clocks in Tallahassee show noon, what time do the clocks in Pensacola show?' Choices: '11 in the morning' (key), 'Noon' (one state, one clock: M6), '1 in the afternoon' (west taken for ahead: M3), 'Half past 11'. The Apalachicola line and Central Time go in the context."},
+    {"axis": "fact", "severity": "medium",
+     "what": "Context: 'Pensacola and the rest of the panhandle west of the Apalachicola keep Central Time' is false as worded (fact-check): the line leaves the river for the Jackson River and the Intracoastal Waterway, so Port St. Joe and the town of Apalachicola, west of the river's mouth, keep Eastern Time.",
+     "fix": "'Pensacola and most of the panhandle west of the Apalachicola keep Central Time, like neighbouring Alabama, an hour behind Tallahassee and Miami on Eastern Time.'"},
+    {"axis": "fact", "severity": "low",
+     "what": "'crosses Florida's panhandle along the Apalachicola River' is true for most of the line only (49 CFR 71.5).",
+     "fix": "Wherever the line is described, say 'mostly along the Apalachicola River'."}
+   ]},
+  "4db637187e": {"verdict": "revise",
+   "issues": [
+    {"axis": "fact", "severity": "medium",
+     "what": "'changes the calendar on the bridge at once' is unsourced and not how ships work: the fact-check found ships change their date at a chosen time, typically midnight.",
+     "fix": "'A ship that crosses one line on the globe must change the calendar on its bridge by a whole day: sailing west, Monday becomes Tuesday, and sailing east, the same day comes round twice.'"},
+    {"axis": "lane", "severity": "medium",
+     "what": "The key, the date line's place down the Pacific opposite Greenwich, is already taught in finished lower-tier text: T1 the-globe-and-its-great-lines' context ('The International Date Line lies roughly opposite it, out in the Pacific Ocean'), T3 the-cold-ends-of-the-earth's context ('the opposite line, the one the date line follows across the Pacific') and its wrong choice 'Along the date line, toward the Pacific', and T1 hot-places-and-cold-places' draft context ('the International Date Line runs down the Pacific Ocean'). A player who met any of them gets this free. The curriculum map puts the line's place at G8.M5, so the key belongs here and the lower texts are the ones to trim.",
+     "fix": "Lead trims: the globe context loses its last sentence; the cold-ends context ends '...as grid north, and the opposite line as grid south' and its choice becomes 'Along the date line'; the hot-places context drops its date-line clause. This question then stands with the stem fix above. If the trims are refused, re-key to why the line was set in the mid-Pacific (it crosses mostly open ocean where few people live, F20), with the place given in the stem."},
+    {"axis": "clarity", "severity": "low",
+     "what": "Context: 'so the date changes in few towns' reads oddly (the date changes everywhere at midnight).",
+     "fix": "'so few places are split between two dates'."}
+   ]},
+  "d15c536f6a": {"verdict": "revise",
+   "issues": [
+    {"axis": "lane", "severity": "medium",
+     "what": "'the Navajo Nation, reaching into Utah and New Mexico' hands over T4 the-lands-of-americas-first-nations' planned key (the Navajo Nation spread across parts of three states round the Four Corners; units.json puts 'the Navajo Nation's land' in this unit's not_here). The clock fact does not need it.",
+     "fix": "Drop the phrase: '...but the Navajo Nation, in the state's north-east, moves its clocks ahead each summer.'"},
+    {"axis": "fact", "severity": "low",
+     "what": "'as its hot desert evenings need no extra sunlight' states the cause flatly; the sources say the heat is 'widely cited' as the reason.",
+     "fix": "'largely because its hot desert evenings need no extra sunlight'."},
+    {"axis": "tell", "severity": "low",
+     "what": "After the Navajo, the Hopi are the best-known people of the four, so a student who has heard only one of the names picks it.",
+     "fix": "Optional: swap one wrong choice for another well-known Pueblo or Southwest people's land that lies outside the Navajo Nation (sourced), so the Hopi name is not the only familiar one."},
+    {"axis": "fact", "severity": "low",
+     "what": "Context: 'its villages set on three mesas' (fact-check: Moenkopi lies well west of Third Mesa).",
+     "fix": "'most of its villages set on three mesas'."}
+   ]},
+  "77eac51704": {"verdict": "revise",
+   "issues": [
+    {"axis": "fact", "severity": "medium",
+     "what": "Context: 'All of China sets its clocks to Beijing's time' overstates (fact-check): many in Xinjiang keep an unofficial local time two hours behind, which is T5 time-zones-and-the-date-line's key; as worded the context also contradicts that key.",
+     "fix": "'All of China officially keeps Beijing's time, one zone since about 1949, though the land spans about five zones' worth of the globe and once used five.'"}
+   ]},
+  "23822cca4b": {"verdict": "ok",
+   "issues": [
+    {"axis": "framing", "severity": "low",
+     "what": "'Each evening' holds only while the ceremony runs: the fact-check found it paused in May 2025 and resumed in a reduced form, and a new pause would date the stem.",
+     "fix": "'...Pakistani and Indian guards lower their flags at sunset in a show of stamping boots and high kicks...' (no 'each evening'). The watch question holds whatever the crossing's state."},
+    {"axis": "other", "severity": "low",
+     "what": "Wagah's US Board on Geographic Names form was not reached (Wagha and Wahga are variants).",
+     "fix": "Brandon's naming list, as the fact-check says."}
+   ]}
+ },
+ "unit_notes": "Eight questions on eight different facts, 7 maps and 1 places as planned, covering the scope's core: sun time (Bristol), the railroads' zones of 1883, Greenwich chosen in 1884, a zone line bending through a state (Pensacola), the date line, Arizona and the Hopi, China's one zone, India's half hour. The T5 split holds: no stem, choice or context keys or hands over Nepal's quarter hour, Xinjiang's late sunrise or local time (once Q7's context says 'officially'), France's zone count, Kiribati, Samoa, the Diomedes' dates, UTC, Spain, the South Pole or 1916. Ruling 4 holds (no degree number anywhere); no singular they; no bracketed names. Russia's eleven zones (T2's key) is a hook in Q7, as the scope allows; Lahore and Amritsar are named only as the road's ends; no other bank keys a time-zone fact. For the lead: (1) the date line's place is taught in the T1 globe and T3 cold-ends finals and the T1 hot-places draft: trim them (Q5); (2) Q3's stem names France keeping Paris time until 1911, which T5 the-grid-at-full-depth's scope plans to key: move it off T5's scope; (3) Q6's 'reaching into Utah and New Mexico' is the first-nations unit's key: drop it; (4) inside the unit, Q2's 'a few minutes off its neighbours' helps Q1: both fixes are in Q1."}

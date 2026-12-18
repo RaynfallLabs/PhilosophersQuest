@@ -1,0 +1,66 @@
+{"unit": "regions-at-world-scale",
+ "questions": {
+  "6ccc9f419f": {"verdict": "ok",
+   "issues": [
+    {"axis": "hook", "severity": "low",
+     "what": "The stem lists the region's countries but says nothing of what the Maghreb is like; the Morocco-name link carries the hook, thinly.",
+     "fix": "Add a picture of the land, e.g. 'the lands between the Atlas Mountains, the Mediterranean and the Sahara', with no 'north-west', which would point at the key."},
+    {"axis": "tell", "severity": "low",
+     "what": "'the shore' is a wrong choice here and in RQ2, and T3 wet-and-dry-lands-of-the-tropics' final context teaches Sahel as 'shore' or 'coast', so a player who met it drops that choice.",
+     "fix": "Swap 'the shore' for another plain region word, e.g. 'the mountains' (the Atlas)."}
+   ]},
+  "f56669af55": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "high",
+     "what": "The hook hands over the key: 'Hot-air balloons rise at dawn' puts 'rise' and 'dawn' in the stem against the choice 'the sunrise', and 'the Mediterranean's eastern coast' points the same way. A student who knows neither Greek nor French picks the sunrise from the stem's words.",
+     "fix": "'Hot-air balloons drift over the rock towers of Cappadocia, in the heart of Anatolia...' (no 'rise', no 'dawn') and 'The Levant, the lands along the Mediterranean coast from the Taurus Mountains south to the Sinai...' (no 'eastern'). Swap 'the shore' for 'the high land' (Anatolia is a plateau, so the wrong guess is real); keep 'the sunset' and 'the middle land'."},
+    {"axis": "lane", "severity": "low",
+     "what": "T4 the-oceans-great-currents' final context calls the Levanter 'an east wind', a lower-tier hint at the Levant's meaning.",
+     "fix": "Lead: trim it to 'a wind of the Strait of Gibraltar and the western Mediterranean', or let it stand as a passing hint."}
+   ]},
+  "18466b655e": {"verdict": "ok",
+   "issues": [
+    {"axis": "fact", "severity": "low",
+     "what": "The quote rests on one secondary page (Wikipedia's 'Far East', citing the speech in the Department of Foreign Affairs and Trade's Historical Documents); the DFAT page refused the fetch. The quote is widely cited and nothing in it looks wrong. The phrase itself is not US curriculum, but the stem's viewpoint reasoning (Asia lies north of Australia, and near) makes it fair at 9th grade.",
+     "fix": "Fact-check: corroborate with a second source (the DFAT volume itself, the National Archives of Australia or the Australian Dictionary of Biography). Keep it if found; if not, keep it on the cited primary document and list it for Brandon."}
+   ]},
+  "9a339d08fa": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "RQ1's stem lists the Maghreb's lands (Morocco, Algeria, Tunisia, with Libya and Mauritania) and its context puts Egypt in the Mashriq, so a player who met RQ1 strikes Egypt and Malta at once and needs only Mauritania's Atlantic coast. While the Maghreb stays in this list, no other wrong choice is possible: Morocco, Algeria and Libya lie in all four regions too.",
+     "fix": "Drop the Maghreb from this stem: 'Its country lies in three regions at once: Africa, the Arab world and the lands on the Mediterranean shore.' Swap Egypt, which lies in all three, for Lebanon (Arab and Mediterranean, but in Asia); keep Mauritania (Atlantic coast only) and Malta (in Europe). The context can add the Maghreb as a fourth region."}
+   ]},
+  "35cef37f5d": {"verdict": "ok",
+   "issues": [
+    {"axis": "tell", "severity": "low",
+     "what": "'the Netherlands and Belgium' is a weak choice: few students would file the Low Countries as Nordic. Estonia and Latvia carry the real mix-up (M2).",
+     "fix": "Optional: a pair a student might place in the north, e.g. 'Germany and Poland', on the Baltic's southern shore."}
+   ]},
+  "2a55abed2a": {"verdict": "revise",
+   "issues": [
+    {"axis": "tell", "severity": "medium",
+     "what": "'Austria-Hungary' is ruled out by the stem's 'June 1991' for any student who knows Austria and Hungary are two countries today (the context itself says it broke up in 1918), leaving three live choices.",
+     "fix": "Swap it for 'Austria', the Alpine neighbour whose lands Slovenia once shared, never its country in 1991; the context says Slovenia's lands were Austrian until 1918."}
+   ]},
+  "51cd6d44a1": {"verdict": "ok",
+   "issues": [
+    {"axis": "fact", "severity": "low",
+     "what": "Schengen membership is a political arrangement that can change, and several members have run temporary checks at internal borders in recent years; 'most of Europe's borders' and Switzerland's membership hold today but need confirming at build time.",
+     "fix": "Fact-check both. If Switzerland's standing ever wavers, Norway is an equally good key."},
+    {"axis": "lane", "severity": "low",
+     "what": "Switzerland is also T2 where-a-place-is' answer (Basel's Rhine port), a different fact. The gate flags the collision.",
+     "fix": "Let stand, as with Albany, Santa Fe and Sacramento."}
+   ]},
+  "e46d577884": {"verdict": "ok",
+   "issues": []},
+  "3a01284759": {"verdict": "ok",
+   "issues": [
+    {"axis": "fact", "severity": "low",
+     "what": "The olive-tree line as the Mediterranean's edge rests on German Wikipedia (Mittelmeerraum, Ölbaumgrenze). The idea is a classic of geography and nothing looks wrong, but the claim needs an English source.",
+     "fix": "Fact-check: add an English source (Fernand Braudel's The Mediterranean draws the region from the olive tree's northern limit) or another geography text."},
+    {"axis": "grade", "severity": "low",
+     "what": "The olive is the iconic Mediterranean plant, and T2 climates-of-europe-and-russia's context names olives among the Mediterranean lands' crops, so the key is near-guessable. The 9th-grade lesson (a region drawn by a plant's line) is new, and the grapevine is a fair foil.",
+     "fix": "None needed."}
+   ]}
+ },
+ "unit_notes": "Nine questions, 5 places, 2 maps, 1 people and 1 climate as planned, covering the scope: names that tell where the namer stood (the Maghreb, Anatolia and the Levant, Menzies's 'near north' against the Far East), one country in several regions (Tunisia), Scandinavia against the Nordic countries, a region that came apart (Yugoslavia, with the Soviet Union's fifteen in a context only), a functional region across borders (Schengen), a line that makes a region (Brandt) and a region drawn by climate (the olive). The OPEN framing holds: Kosovo appears only in RQ6's context, named as recognised by some states and not by others, Serbia among them, with no verdict; the Brandt Report's 'North' and 'South' are in quotation marks as its own terms and its critics are attributed. Mahan 'spread the name Middle East in an article of 1902' is accurate as worded and sits in a context, keyed nowhere. Menzies's quote is single-sourced on a page that cites the primary document: keep it if the fact-check corroborates. Switzerland's second key is a different fact: let stand. The olive line needs an English source. RQ1 to RQ3 are three name-meaning questions on one idea, each a different name: acceptable, but RQ1's context ('the Mashriq, the east'; 'Sahel for shore') warms RQ2, and RQ1's country list feeds RQ4 (fixed in RQ4). Cross-unit for the lead: T4 the-oceans-great-currents' Levanter context ('an east wind') hints RQ2's key; T3 wet-and-dry's Sahel context teaches 'shore', a wrong choice in RQ1 and RQ2; its Maghreb context was already trimmed of 'the west'. No singular they, no degree number, and Türkiye (Turkey) written as ruled wherever it first appears."}

@@ -850,3 +850,14 @@ stays the place. T4 stays about 72% US ("keep it").
   'the west'". Grokipedia's Mediterranean climate page carried reader-addressed
   text (not followed).
 - Maps-today revise (from its fact-check): Nimbus satellites were launched from 1964 to 1978 (Nimbus 7 worked until 1994), so no 'studied the weather from 1964 to 1978'; Landsat 'nearly all the world's land', not 'all the continents and islands'; the census centre's route passed through Virginia too (1810-1850).
+- **Revise list for time-zones / maps-today / world regions (from the judge):**
+  time-zones: the date line's place is taught in T1 globe and T3 cold-ends,
+  so re-key that question to what crossing does (sailing west, the calendar
+  jumps a day ahead), drop "at once"; drop "France kept Paris time until
+  1911" from the Greenwich stem (T5 grid-at-full-depth's planned key); "most
+  of the panhandle"; China "officially keeps"; trim the Navajo Nation's reach
+  into Utah and New Mexico. maps-today: the hurricane-cone stem must not
+  explain the cone, and no choice alone says "may"; Nimbus launch years only;
+  Landsat "nearly all the world's land"; Virginia in the census route.
+  regions: the Anatolia stem's "balloons rise at dawn" and "eastern coast"
+  hand over "the sunrise".
