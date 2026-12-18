@@ -1,0 +1,428 @@
+{
+ "unit": "what-decides-a-climate",
+ "questions": {
+  "765bed27a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key Guayaquil: Ecuador's main seaport, almost at sea level, mean about 26°C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guayaquil",
+     "note": "Wikipedia: seaport 'the largest in Ecuador', 'Ecuador's most important commercial port'; elevation 4 m; daily mean 26.4°C (1991-2020), every month 25.0-27.5°C, humidity 73-81% each month. Grokipedia: 'the nation's principal seaport', 6 m, mean about 25°C, high temperatures year-round. 'Hot and steamy all year' in the context holds."
+    },
+    {
+     "claim": "About 444 steps in Las Peñas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guayaquil",
+     "note": "Wikipedia: 'the Las Peñas neighbourhood, where approximately 444 steps lead up to a viewpoint'. (Grokipedia names Las Peñas as the historic quarter, no step count.)"
+    },
+    {
+     "claim": "Quito about 2,850 m up, about 25 km from the equator, averages about 14°C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quito",
+     "note": "Wikipedia: 2,850 m; table daily mean 14.1°C (text gives 15.6°C; Grokipedia about 13°C), so 'about 14°C' sits inside the sources. Grokipedia: about 25 km south of the equator; Wikipedia coordinates give about 24 km. Quito's height is T2 the-andes' key: restated here as the stem's frame, which the unit scope allows (key is Guayaquil)."
+    },
+    {
+     "claim": "Guayaquil 'a little farther from the equator' than Quito",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guayaquil",
+     "note": "Coordinates: Quito about 0.2 degrees south, Guayaquil about 2.2 degrees south (worked from the pages; no number printed in the question)."
+    },
+    {
+     "claim": "Wrong choices Cuenca, Loja, Ambato: highland cities about 2,000-2,600 m, about 15-16°C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cuenca,_Ecuador",
+     "note": "Cuenca 2,560 m, table mean 15.7°C; Loja 2,060 m, 'average temperature is 16 °C' (https://en.wikipedia.org/wiki/Loja,_Ecuador); Ambato 2,577 m, daily mean 16.1°C (https://en.wikipedia.org/wiki/Ambato,_Ecuador). None is a seaport or near 26°C."
+    },
+    {
+     "claim": "Name Guayaquil (US form)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-1372619&fid=1586&c=ecuador",
+     "note": "GNS mirror: 'Guayaquil', N (BGN Standard name), Guayas."
+    }
+   ]
+  },
+  "89d2e7736b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key Tórshavn: records 22°C high and -11°C low; warmest month about 7°C above coldest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+     "note": "Wikipedia: record high 22.0°C, record low -11.0°C (extremes 1961-present), 'a mere 33 °C difference'; February 4.0°C, August 11.2°C (7.2°C apart). Grokipedia: January 3.5°C, July 10.5°C (7°C apart)."
+    },
+    {
+     "claim": "Tinganes: turf-roofed wooden houses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+     "note": "Wikipedia: 'still made up of small wooden houses covered with turf roofs'."
+    },
+    {
+     "claim": "Tinganes is a point 'where an assembly has met since Viking times'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/T%C3%B3rshavn",
+     "note": "The assembly no longer meets there and did not meet there without a break. Wikipedia: the Norse established their parliament on Tinganes about AD 850, but the Løgting 'was relocated to the town square, Vaglið, in 1856'; Tinganes now holds government offices (the Prime Minister's office). Grokipedia: gatherings there ran 'until 1816' and resumed in 1852. Fix: 'a small point of land in a North Atlantic capital where the islands' assembly first met in Viking times'."
+    },
+    {
+     "claim": "Context: the Faroe Islands about halfway between Iceland and Norway; ocean keeps winters mild and summers cool",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Faroe_Islands",
+     "note": "Wikipedia: 'about halfway between Iceland and Norway'; subpolar oceanic, winters mild, summers cool."
+    },
+    {
+     "claim": "Wrong choices: Reykjavík about 11°C range, Nuuk about 16°C, Oslo about 20°C; all below -24°C on record",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+     "note": "Reykjavík: January 0.7°C, July 11.6°C, record low -24.5°C (1918). Nuuk: February -8.6°C, July 7.4°C, record low -32.5°C (https://en.wikipedia.org/wiki/Nuuk). Oslo: January -2.3°C, July 17.6°C, record low -26.0°C (https://en.wikipedia.org/wiki/Oslo). None fits 22°C/-11°C."
+    },
+    {
+     "claim": "Name Tórshavn (US form)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-3820462&fid=1828&c=faroe_islands",
+     "note": "BGN standard, as the lead's note records."
+    }
+   ]
+  },
+  "49c1b11b6a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key Vladivostok: about as far from the equator as Marseille; January about -12°C vs about 8°C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vladivostok",
+     "note": "Wikipedia: coordinates about 43.1 degrees north; Marseille about 43.3 degrees north (https://en.wikipedia.org/wiki/Marseille). Vladivostok January daily mean -11.9°C, winters cold under the Siberian High; Marseille January 7.7°C (Marignane 1991-2020)."
+    },
+    {
+     "claim": "The shallow bays beside it ice over each winter",
+     "result": "ok",
+     "source": "https://ru.wikipedia.org/wiki/Амурский_залив",
+     "note": "Russian Wikipedia (Amur Bay): ice appears in Uglovoy and Novik bays by late November and goes in late March or early April; fast ice 'completely covers the northern part of the bay' in February; wide shallows at its head (a section flagged as thinly sourced). English Wikipedia (https://en.wikipedia.org/wiki/Peter_the_Great_Gulf): the bays' harbours are limited by freezing from about early December to mid-April. Grokipedia says Golden Horn Bay itself stays ice-free, so the stem rightly says 'the bays beside it', not its harbour. 'in winter' would be safer than 'each winter' (no source says every year without fail)."
+    },
+    {
+     "claim": "Russky Bridge: longest cable-stayed span in the world when it opened in 2012",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Russky_Bridge",
+     "note": "Central span 1,104 m; opened July 2012; longest cable-stayed span from 2012 (after Sutong); second-longest as of 2025, so 'had ... when it opened' is the right tense."
+    },
+    {
+     "claim": "Context: Sea of Japan (East Sea); cold dry air from Siberia in winter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vladivostok",
+     "note": "On Golden Horn Bay on the Sea of Japan; the naming follows the lead's ruling. Siberian High named as the cause (Grokipedia: continental air masses from Siberia)."
+    },
+    {
+     "claim": "Context: Arkhangelsk as cold a January but far to the north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
+     "note": "January -11.6°C; about 64.5 degrees north. Spelling Arkhangelsk for the BGN standard Arkhangel'sk accepted in other final units."
+    },
+    {
+     "claim": "Context: 'Murmansk and Kaliningrad, also far to the north, keep ice-free ports'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Kaliningrad",
+     "note": "Two problems. (1) Kaliningrad: Wikipedia now gives the ice-free claim to Baltiysk, 'the only Russian Baltic Sea port said to be \"ice-free\" all year round', not to the city of Kaliningrad. (2) Murmansk's ice-free port is T2 climates-of-europe-and-russia's key, and T4 world-cities' context was trimmed for exactly this. Fix: 'Arkhangelsk, by the White Sea, has as cold a January, but it lies far to the north, as do Murmansk and Kaliningrad.'"
+    },
+    {
+     "claim": "Wrong choices Murmansk, Arkhangelsk, Kaliningrad all much farther from the equator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaliningrad",
+     "note": "Kaliningrad about 54.7 degrees north, January -1.2°C; Arkhangelsk about 64.5; Murmansk north of the Arctic Circle. None lies near Marseille's distance from the equator or has the Russky Bridge."
+    },
+    {
+     "claim": "Name Vladivostok (US form)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-4253128&fid=5166&c=russia",
+     "note": "GNS mirror: 'Vladivostok', N (BGN Standard name), Primorskiy Kray."
+    }
+   ]
+  },
+  "af055ae156": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Glarus fire of 10/11 May 1861 fanned by the Föhn through the Linth valley; about two-thirds, 593 buildings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Glarus",
+     "note": "Wikipedia: 'fanned by a violent Föhn or south wind, rushing down from the high mountains through the natural funnel formed by the Linth valley'; 'About two-thirds of Glarus (593 buildings) were destroyed'. (Grokipedia, per the writer, says about 600; 593 with 'about two-thirds' holds.)"
+    },
+    {
+     "claim": "Key the foehn: German Föhn also means hair dryer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Foehn_wind",
+     "note": "Grokipedia: the word 'denotes a hairdryer in German'; Wikipedia: 'The German word Föhn ... also means \"hairdryer\"' (https://en.wikipedia.org/wiki/Foehn_wind)."
+    },
+    {
+     "claim": "Context: warm dry wind down the far side of a range, famous in the Alps; name from Favonius, the Romans' mild west wind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Foehn_wind",
+     "note": "Wikipedia: 'dry, relatively warm downslope wind in the lee of a mountain range'; from Latin favonius, 'a mild west wind'. Grokipedia agrees."
+    },
+    {
+     "claim": "Context: 'the chinook of North America is a wind of the same kind'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Foehn_wind",
+     "note": "True (Wikipedia lists the chinook east of the Rockies as a regional foehn), but it hands over T2 climates-of-australia-the-pacific-and-canada's key: its chinook question describes a warm, dry wind down the Rockies onto Calgary, and this sentence tells the reader the chinook is the North American warm downslope wind. The lead trimmed T2's 'the foehn a warm wind of the Alps' for the mirror reason. Fix: drop the clause, or 'and the same name is now given to such winds on other mountains' with no wind named."
+    },
+    {
+     "claim": "Wrong choices: mistral and bora cold, sirocco out of the Sahara",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mistral_(wind)",
+     "note": "Mistral: 'a strong, cold, northwesterly wind'; bora: 'a northerly to north-easterly katabatic wind', cold (https://en.wikipedia.org/wiki/Bora_(wind)); sirocco: 'a Mediterranean wind that comes from the Sahara' (https://en.wikipedia.org/wiki/Sirocco). None is a warm wind down the Linth valley, none is German for a hair dryer."
+    },
+    {
+     "claim": "Name Glarus (US form)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-3514307&fid=6031&c=switzerland",
+     "note": "GNS mirror: 'Glarus', N (BGN Standard name)."
+    }
+   ]
+  },
+  "39a3f11020": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key Ticino: Sonnenstube (sun porch), more than 2,300 hours of sun vs about 1,700 in Zurich",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ticino",
+     "note": "Wikipedia: 'Sonnenstube (sun porch), owing to the more than 2,300' sunshine hours, 'compared to 1,700 for Zurich'."
+    },
+    {
+     "claim": "Palm trees grow beside its lakes; the Alps shelter it from northern weather",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ticino",
+     "note": "Grokipedia: climate 'supports palm trees, olive groves, and viticulture' around Lakes Maggiore and Lugano; 'the protective barrier of the Alps that moderates cold northern air masses'. Wikipedia: 'the Alps protecting it from north European weather'."
+    },
+    {
+     "claim": "Its shore of Lake Maggiore is the lowest ground in Switzerland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Maggiore",
+     "note": "Wikipedia: the lake is the lowest point of Switzerland, 193 m (Ticino's infobox 195 m); the stem's 'its shore' is right."
+    },
+    {
+     "claim": "Context: Italian-speaking canton south of the Alps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ticino",
+     "note": "Wikipedia: 'almost entirely south of the Alps', the only canton with Italian as sole official language."
+    },
+    {
+     "claim": "Context: windmill palms from China run wild in the south of Switzerland, an invasive species",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trachycarpus_fortunei",
+     "note": "Wikipedia: 'naturalised in southern regions of Switzerland, and has become an invasive species of concern'; the 'Chinese windmill palm', native to parts of China (and Japan, Burma, India)."
+    },
+    {
+     "claim": "Context: 'Lake Maggiore, the country's lowest point, lies in Ticino'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Lake_Maggiore",
+     "note": "Most of the lake lies in Italy (its western shore in Piedmont, its eastern in Lombardy); only 'the most northerly section extends 13 kilometres ... into the canton of Ticino'. Fix: 'Switzerland's end of Lake Maggiore, the country's lowest ground, lies in Ticino, not in Bern, Geneva or Lucerne.'"
+    },
+    {
+     "claim": "Wrong choices Bern, Geneva, Lucerne",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ticino",
+     "note": "All north of the Alps; none touches Lake Maggiore or is called the Sonnenstube."
+    }
+   ]
+  },
+  "bd6d1afad5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key the Roaring Forties: Brouwer, 1611, south from the Cape, east across the Indian Ocean, north-east to Java",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brouwer_Route",
+     "note": "Wikipedia: 'devised by the Dutch navigator Hendrik Brouwer in 1611', south from the Cape into the Roaring Forties, east across the Indian Ocean, then north-east to Java. Grokipedia (https://grokipedia.com/page/Roaring_Forties) agrees on 1611 and the route."
+    },
+    {
+     "claim": "'The voyage from the Cape fell from almost 12 months to about 6'",
+     "result": "error",
+     "source": "https://nl.wikipedia.org/wiki/Hendrik_Brouwer",
+     "note": "English Wikipedia's Brouwer Route says the Cape-to-Java leg fell from almost 12 to about 6 months, but the same article says it halved the Europe-to-Java journey, and Dutch Wikipedia gives the whole trip to the Indies: 'from sometimes more than a year to five to six months'. Brouwer himself left the Netherlands on 28 December 1610 and was at Bantam by August 1611, so his leg from the Cape took far less than 6 months. Grokipedia says only that the route 'cut weeks'. Fix: 'The whole voyage to Java, which had sometimes taken more than a year, now took about six months.'"
+    },
+    {
+     "claim": "Context: Roaring Forties strong westerlies of the far Southern Hemisphere, little land in their way (no degrees given)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roaring_Forties",
+     "note": "Grokipedia: 'persistently strong westerly winds in the Southern Hemisphere', strengthened by 'the absence of continental barriers'. Ruling 4 kept: the context names the winds and never gives their degrees."
+    },
+    {
+     "claim": "Context: the Company 'soon' made the road compulsory",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brouwer_Route",
+     "note": "English Wikipedia: 'By 1616'; Grokipedia and Dutch Wikipedia: 1617. 'soon' holds for both."
+    },
+    {
+     "claim": "Context and wrong choices: the older road waited on the monsoon; trade winds from the east nearer the equator; polar easterlies round the poles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brouwer_Route",
+     "note": "Earlier route was the monsoon route up the East African coast (Wikipedia; Dutch Wikipedia via Mauritius and Ceylon). Trade winds blow from the north-east and south-east near the equator (https://en.wikipedia.org/wiki/Trade_winds); polar easterlies blow round the polar highs (https://en.wikipedia.org/wiki/Polar_easterlies). None carried ships east across the far southern Indian Ocean."
+    }
+   ]
+  },
+  "c59bd3ac28": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key Tromsø: largest city of northern Norway",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troms%C3%B8",
+     "note": "Wikipedia: 'the largest city in Northern Norway'; Grokipedia agrees."
+    },
+    {
+     "claim": "Midnight sun from about the third week of May to late July",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troms%C3%B8",
+     "note": "Wikipedia: 'from about 18 May to 26 July' (sunshine section 19 May-27 July); Grokipedia: 20 May-25 July."
+    },
+    {
+     "claim": "Polar night from late November to mid-January, a bluish twilight for a couple of hours around midday",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troms%C3%B8",
+     "note": "Wikipedia: polar night 'from about 26 November to 15 January', with 'some daylight for a couple of hours even around midwinter, often with bluish light'; Grokipedia: 27 November-15 January."
+    },
+    {
+     "claim": "Midnight Sun Marathon each June",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troms%C3%B8",
+     "note": "Wikipedia: 'arranged every year in June'."
+    },
+    {
+     "claim": "Context: more than 300 km north of the Arctic Circle; Arctic Cathedral built 1965, really a parish church",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troms%C3%B8",
+     "note": "Wikipedia: 'over 300 kilometres ... north of the Arctic Circle' (Grokipedia about 350 km); 'a modern church built in 1965', 'in reality a parish church and not a cathedral'."
+    },
+    {
+     "claim": "Wrong choices Bergen, Trondheim, Oslo south of the circle, sun rises and sets every day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arctic_Circle",
+     "note": "All three lie well south of the Arctic Circle (Trondheim about 63.4 degrees north, the farthest north of them), so none has midnight sun or polar night. The stem keys the place, not the tilt (science's lane)."
+    }
+   ]
+  },
+  "cfd7181cd0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Verkhoyansk about 115 km north of the Arctic Circle; 38°C on 20 June 2020, WMO's highest at or north of the Arctic Circle",
+     "result": "ok",
+     "source": "https://wmo.int/media/news/wmo-recognizes-new-arctic-temperature-record-of-380c",
+     "note": "WMO: 38°C on 20 June 2020; new category 'highest recorded temperature at or north of ... the Arctic Circle'; 'about 115 kilometres north of the Arctic Circle'."
+    },
+    {
+     "claim": "'In 1885 the same town fell to about -68°C'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Verkhoyansk",
+     "note": "Wikipedia: -67.8°C 'recorded on January 15, 1885, and both February 5 and 7, 1892'; Grokipedia lists the same three dates, -67.8°C (https://grokipedia.com/page/Verkhoyansk). 1885 holds on both; the WMO's past Northern Hemisphere record used 1892, so 'In 1885' is true but a reader may meet 1892 elsewhere (optional: 'In the 1880s and 1890s')."
+    },
+    {
+     "claim": "Key 'It lies far inland'",
+     "result": "ok",
+     "source": "https://wmo.int/media/news/wmo-recognizes-new-arctic-temperature-record-of-380c",
+     "note": "WMO: 'an extreme very harsh dry continental climate (very cold winter and hot summer)'; Grokipedia ties the swing to its 'far-inland location, which limits maritime moderation'. Grokipedia's 'over 1,000 kilometers from the nearest ocean' is wrong for the frozen Laptev Sea coast (some 400 km north by the coordinates) and is rightly not used."
+    },
+    {
+     "claim": "Wrong choices: very high up, cold current, sea winds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Verkhoyansk",
+     "note": "Elevation 127 m; inland on the Yana River, so no current or sea wind explains it."
+    },
+    {
+     "claim": "Context: Sakha Republic (Yakutia); about 127 m; swing about 106°C among the widest on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Verkhoyansk",
+     "note": "Wikipedia: 127 m; 'a temperature range of 105.8 °C'. 'Among the widest' is suitably hedged. The question does not call it the Pole of Cold (T2's Oymyakon context) and names neither Oymyakon nor Yakutsk."
+    },
+    {
+     "claim": "Name Verkhoyansk (US form)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Verkhoyansk",
+     "note": "BGN standard, as the lead's note records."
+    }
+   ]
+  },
+  "c915c5d4fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key the doldrums: calm belt near the equator, ships stuck for days or weeks, bands of thunderstorms",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/doldrums.html",
+     "note": "NOAA: 'near the equator', ships 'becalmed' for weeks, 'persistent bands of showers and storms'; Wikipedia: 'Calm periods within the doldrums could strand ships for days or weeks', 'typically thunderstorms' (https://en.wikipedia.org/wiki/Doldrums)."
+    },
+    {
+     "claim": "Coleridge's Rime of the Ancient Mariner, 1798, describes a ship becalmed there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Doldrums",
+     "note": "Wikipedia: 'The doldrums are notably described in Samuel Taylor Coleridge's poem The Rime of the Ancient Mariner (1798).'"
+    },
+    {
+     "claim": "Context: where the trade winds of the two hemispheres meet; the Intertropical Convergence Zone",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/doldrums.html",
+     "note": "NOAA: the Inter-Tropical Convergence Zone, which sailors call the doldrums; Wikipedia: where the north-east and south-east trades converge. Not keyed in science (checked data/questions/science.json)."
+    },
+    {
+     "claim": "Wrong choice the horse latitudes: calm too, but farther from the equator under sunny dry skies",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/horse-latitudes.html",
+     "note": "NOAA: 'calm winds, sunny skies, and little or no precipitation', ships stalled for days or weeks, well away from the equator (NOAA's degree figure left out per ruling 4). The stem's 'near it' and 'thunderstorms' shut it out."
+    },
+    {
+     "claim": "Wrong choices trade winds, westerlies: steady winds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trade_winds",
+     "note": "Both are steady prevailing winds, not a calm belt."
+    }
+   ]
+  },
+  "8811d48195": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key Marseille: founded about 600 BC by Greek settlers from Phocaea; the oldest city in France",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marseille",
+     "note": "Wikipedia: 'Founded c. 600 BC by Greek settlers, Marseille is the oldest city in France', settlers from Phocaea; Grokipedia: 'the oldest city in the country with continuous habitation'. Béziers is only 'one of the oldest' (575 BC, https://en.wikipedia.org/wiki/B%C3%A9ziers)."
+    },
+    {
+     "claim": "'today it is the country's largest port'",
+     "result": "uncertain",
+     "source": "https://fr.wikipedia.org/wiki/HAROPA_Port",
+     "note": "English Wikipedia ('the first French port') and Grokipedia ('France's largest seaport', 72 Mt in 2023) say yes, but since 2021 Le Havre, Rouen and Paris form one port, HAROPA, which French Wikipedia gives 84.7 million tonnes in 2025 and calls the first port establishment in France, against Marseille-Fos's 74 Mt in 2025 (https://fr.wikipedia.org/wiki/Grand_port_maritime_de_Marseille). Le Havre is a wrong choice, so the record is fragile (lead rule on records). Fix: 'and today it is France's largest port on the Mediterranean'."
+    },
+    {
+     "claim": "'more sunshine than any other French city, about 2,900 hours a year'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Toulon",
+     "note": "Wikipedia: 'Marseille receives the most sunlight of any French city, 2,897.6 hours'. But Toulon's climate table (Infoclimat, 1991-2020) gives 2,920.2 hours, while its text (Météo-France) gives 2,854.1 and calls Toulon second 'in metropolitan France'; overseas French cities are not compared. Fix: 'one of the sunniest cities in France, with about 2,900 hours of sun a year' (or 'in mainland France')."
+    },
+    {
+     "claim": "Context: Massalia; hot-summer Mediterranean climate; January about 8°C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marseille",
+     "note": "Wikipedia: Massalia; 'hot-summer mediterranean climate'; January 7.7°C (Marignane 1991-2020), 8.4°C (Longchamp)."
+    },
+    {
+     "claim": "Context: Nice founded about 350 BC by Greeks from Marseille; about 2,760 hours of sun",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nice",
+     "note": "Wikipedia: Greeks of Marseille founded Nikaia, 'probably ... around 350 BC'; 2,760.5 hours (1991-2020)."
+    },
+    {
+     "claim": "Wrong choices Bordeaux, Le Havre: not Greek foundations, far less sun",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marseille",
+     "note": "Neither fits the Greek founding or the sunshine; Le Havre's only claim is the port record above."
+    },
+    {
+     "claim": "Name Marseille (US form)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2076832&fid=1923&c=france",
+     "note": "GNS mirror: 'Marseille', N (BGN Standard name); 'Marseilles' is a variant."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ruling 4 kept: no latitude or longitude degree number in any stem, choice or context (the Roaring Forties and the horse latitudes are named, never placed by degrees). Climate told descriptively, no forecast or alarm. US forms: GNS mirror confirms Guayaquil, Vladivostok, Marseille and Glarus as BGN standard names (Marseilles a variant); Arkhangel'sk is the BGN standard, written Arkhangelsk as in other final units. Hand-overs: (1) the foehn context names the chinook as the same kind of wind (T2 key, uncertain above); (2) the Vladivostok context restates Murmansk's ice-free port (T2 key, the same trim T4 made); (3) the Guayaquil stem and context restate Quito's height (T2 the-andes' key), as the unit scope allows. No question names Spearfish, Calgary, Oymyakon, Yakutsk, Utqiagvik, the Pole of Cold or humid continental. Science's keys (the tilt behind the midnight sun, sea breezes, air masses, how winds arise) are not keyed: Tromsø keys the place, the doldrums the belt's name. WebSearch's allowance ran out at the start; every check was made with WebFetch on direct pages."
+}

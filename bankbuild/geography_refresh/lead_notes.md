@@ -952,3 +952,11 @@ stays the place. T4 stays about 72% US ("keep it").
   Moskenstraumen"; no GNS entry for Zealandia, Point Nemo or the Sirena Deep.
 - **T5 what-decides-a-climate keys:** Guayaquil, Tórshavn, Vladivostok, the foehn (Glarus 1861), Ticino, the Roaring Forties, Tromsø, the doldrums, Marseille, 'It lies far inland' (Verkhoyansk). T3 climates-of-europe context trimmed of 'the foehn a warm wind of the Alps'. For Brandon's report: BGN confirmed Tórshavn, Verkhoyansk, Lugano, Tromsø; Ticino the GNS region name.
 - Ocean-floor fact-check: the nodules' authority is contested since the US opened its own permits in 2025 (key the exploration licences, date 'none yet mined for sale'); France's and the US's zones 'the two largest' (Australia close too); take Lombok out of the Sunda Shelf context (the chokepoints' Lombok Strait key).
+- Climate fact-check (for the revise): Tórshavn's assembly "first met in
+  Viking times" on Tinganes (moved to Vaglið in 1856); Vladivostok's context
+  drops Kaliningrad (Baltiysk is the ice-free port) and Murmansk (a T2 key);
+  Ticino "Switzerland's end of Lake Maggiore"; Brouwer's "12 months to about
+  6" was the whole voyage to Java; the foehn context must not name the
+  chinook (T3 key); Marseille "the largest port on the Mediterranean" and
+  "one of the sunniest". BGN confirms Guayaquil, Vladivostok, Marseille,
+  Glarus.
