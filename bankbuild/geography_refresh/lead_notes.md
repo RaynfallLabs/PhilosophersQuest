@@ -1188,3 +1188,13 @@ stays the place. T4 stays about 72% US ("keep it").
   Kuwait, Qatar, Saudi Arabia (the UAE in the context); the Diomedes "21
   hours"; Germany 1916 re-keyed to Thunder Bay (Port Arthur, 1908, "is said to
   have been"; Germany in the context); France's old prime meridian (grid).
+- **T2 where-the-worlds-people-live keys:** Canada's southern border (about
+  four in five within reach of it), Australia's east and south-east coasts
+  (a dot map), Brazil's Atlantic coast, European Russia (west of the Urals),
+  the Netherlands (crowded; more bicycles than people), the Swiss Plateau,
+  Ukrainians (Vegreville's egg), Brazil's Northeast (the sertão's droughts),
+  the Northern Territory (Kakadu). The Brazil stem repeats T1's Brazil clues
+  (the Amazon, Carnival): to the judge. For T4 how-the-world-was-first-mapped
+  (not yet built): T5 maps-as-arguments keys McArthur's map as "South at the
+  top", so T4 keys al-Idrisi's map by another fact (who he drew it for, or
+  where), not its orientation.

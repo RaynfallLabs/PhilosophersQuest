@@ -1,0 +1,360 @@
+{
+ "unit": "russia-and-its-neighbours",
+ "questions": {
+  "169c0e5956": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Red Square, the great open square in Moscow along the Kremlin's walls (its eastern side)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red_Square",
+     "note": "Grokipedia: 'immediately adjacent to the eastern wall of the Kremlin'; Wikipedia: 'along the eastern walls of the Kremlin'."
+    },
+    {
+     "claim": "St. Basil's Cathedral closes the square's southern end",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saint_Basil's_Cathedral",
+     "note": "Grokipedia: 'located at the southern end of Red Square'; Wikipedia: it 'delimits the square on its southern side'."
+    },
+    {
+     "claim": "St. Basil's onion domes painted in bright patterns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saint_Basil's_Cathedral",
+     "note": "Domes first gilded; multicoloured patterns from about 1670 (Grokipedia). Present tense description holds."
+    },
+    {
+     "claim": "Wrong choice Palace Square: the central square of St. Petersburg, not Moscow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palace_Square",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Pushkin Square: central Moscow, about 2 km north-west of the Kremlin, not beside it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pushkin_Square",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Theatre Square: central Moscow, named for the Bolshoi, Maly and Youth theatres; not beside the Kremlin or St. Basil's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Theatre_Square_(Moscow)",
+     "note": ""
+    },
+    {
+     "claim": "Context: krasnaya once meant 'beautiful' and now means 'red'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_Square",
+     "note": "Wikipedia: 'Archaically, the Russian word krasnaya meant beautiful, but now means red'; Grokipedia agrees."
+    },
+    {
+     "claim": "Context: Palace Square is the great square of 'another Russian city' (does not name St. Petersburg, so it does not hand over the next question)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palace_Square",
+     "note": ""
+    },
+    {
+     "claim": "Lanes: names no builder or date (history keys the tsars; history keys the Kremlin's spires in 1941, which 'walls and towers' does not hand over)",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": ""
+    }
+   ]
+  },
+  "c2e1b47815": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: St. Petersburg, with the Hermitage in the Winter Palace on the Neva's Palace Embankment",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hermitage_Museum",
+     "note": "The museum occupies a complex of six historic buildings (Grokipedia: five) along the Palace Embankment, including the Winter Palace."
+    },
+    {
+     "claim": "Bridges raised every night 'from spring to late autumn', 'for a few hours' so ships can pass",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_bridges_in_Saint_Petersburg",
+     "note": "'Every night during the navigation period from April to November, 22 bridges across Neva and main canals are drawn'; Grokipedia: from about 1:10 a.m., up to five hours. Minor: the Big Obukhovsky Bridge across the Neva is fixed (no opening times in the list), so 'the bridges' means its drawbridges; 'its bridges' or 'the drawbridges' would be exact, but the child-level reading holds."
+    },
+    {
+     "claim": "The Hermitage is 'one of the largest art museums in the world'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hermitage_Museum",
+     "note": "Grokipedia: 'one of the world's largest collections'; Wikipedia: 'holds the largest collection of paintings in the world'. 'One of the largest' holds."
+    },
+    {
+     "claim": "Wrong choices Moscow, Volgograd, Yekaterinburg hold neither the Hermitage nor the Winter Palace",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palace_Square",
+     "note": "The Winter Palace stands on St. Petersburg's Palace Square."
+    },
+    {
+     "claim": "Context: Russia's second-largest city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Saint_Petersburg",
+     "note": "'Russia's second-largest city after Moscow'."
+    },
+    {
+     "claim": "Context: 22 bridges over the Neva and its main canals, April to November",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_bridges_in_Saint_Petersburg",
+     "note": "Grokipedia also: '22 drawbridges employ bascule mechanisms', April to November."
+    },
+    {
+     "claim": "Context: the Hermitage holds more than three million works of art and other treasures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hermitage_Museum",
+     "note": "'over three million items', about a third coins and medals (so 'and other treasures' is right). Grokipedia: 'over three million works'."
+    },
+    {
+     "claim": "Context: Volgograd stands on the Volga",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Volgograd",
+     "note": "'The city lies on the western bank of the Volga.' Names the Volga only as a place, not T1's record."
+    },
+    {
+     "claim": "Context: Yekaterinburg on the eastern side of the Urals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yekaterinburg",
+     "note": ""
+    },
+    {
+     "claim": "Lanes: no sea named (T4 keys the Baltic by St. Petersburg); the Winter Palace placed in its city does not hand over history's 1917 keys (women's battalion, the Aurora's blank, Eisenstein)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/why-the-worlds-great-cities-stand-where-they-do/final.json",
+     "note": ""
+    }
+   ]
+  },
+  "984ccb93db": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Vladivostok, the Trans-Siberian's eastern end",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+     "note": "Termini: Moscow Yaroslavsky and Vladivostok."
+    },
+    {
+     "claim": "The Trans-Siberian is the longest railway line in the world",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trans-Siberian_Railway",
+     "note": "Grokipedia: 'the world's longest continuous railway line'; Wikipedia: 'the longest railway line in the world'. No rival project under way."
+    },
+    {
+     "claim": "About 9,300 km east from Moscow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trans-Siberian_Railway",
+     "note": "9,288.2 / 9,289 km (Wikipedia 9,289 km)."
+    },
+    {
+     "claim": "About a week's ride on the through train",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trans-Siberian_Railway",
+     "note": "Rossiya 144 to 146 hours (Grokipedia); Wikipedia's timetable for train 002M: 6 days 4 hours."
+    },
+    {
+     "claim": "Stem: 'Russia's largest port on the Pacific Ocean'",
+     "result": "error",
+     "source": "https://ru.wikipedia.org/wiki/Восточный_(порт)",
+     "note": "Sources disagree and cargo figures go against it. English Wikipedia's Vladivostok page says 'the largest Russian port on the Pacific Ocean', but Russian Wikipedia calls the Port of Vostochny (Nakhodka) 'the largest port on the Pacific coast' and third in Russia, at 87.7 million tonnes in 2024; Vladivostok's port handled about 11.8 million tonnes in 2011. English Wikipedia's Port of Vostochny page also says it is 'the largest port in the Russian Far East' (citation needed). Grokipedia makes no 'largest port' claim for Vladivostok, only 'a major seaport'. Fix: drop 'largest port'. Write 'the largest Russian city on the Pacific coast' or 'a great port, home of Russia's Pacific Fleet' (Wikipedia, Pacific Fleet (Russia): 'The Pacific Fleet's headquarters is located in Vladivostok')."
+    },
+    {
+     "claim": "Name means 'Ruler of the East'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vladivostok",
+     "note": "Wikipedia: 'Lord of the East' or 'Ruler of the East'; Grokipedia: 'to rule the East', 'ruler of the East'."
+    },
+    {
+     "claim": "Wrong choice Magadan: not on the line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Magadan",
+     "note": "'There is currently no operating railway in Magadan' (a 1941-1956 line is gone); the Kolyma Highway reaches it."
+    },
+    {
+     "claim": "Wrong choice Khabarovsk: on the line, inland, not its end; context 'about 800 km to the north' on the line",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trans-Siberian_Railway",
+     "note": "Khabarovsk at km 8,493 and Vladivostok at km 9,289 (Grokipedia, Wikipedia's route table): 796 km along the line. Khabarovsk lies north-north-east; 'to the north' holds."
+    },
+    {
+     "claim": "Wrong choice Murmansk: an inlet of the Barents Sea in the far north-west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Murmansk",
+     "note": "Kola Bay, 'an estuarine inlet of the Barents Sea'. Murmansk is T2 climates-of-europe-and-russia's key (ice-free port): a keyed wrong choice, and the context does not say ice-free, so no hand-over."
+    },
+    {
+     "claim": "Context: Golden Horn Bay, on the Sea of Japan (East Sea)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vladivostok",
+     "note": "Name written by Brandon's ruling."
+    },
+    {
+     "claim": "Context: clocks seven hours ahead of Moscow's; eleven time zones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Russia",
+     "note": "11 zones; Moscow UTC+3, Vladivostok UTC+10 (MSK+7). Says 'eleven', never 'the most' (T5 keys France's twelve)."
+    },
+    {
+     "claim": "Lanes: no lights, Omsk, Novosibirsk or Irkutsk (T3 maps-that-show-change); no climate or Russky bridge (T5 what-decides-a-climate, which also keys Vladivostok: the gate's answer collision, different facts)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/what-decides-a-climate/final.json",
+     "note": ""
+    }
+   ]
+  },
+  "b394e10596": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Caucasus, a mountain wall between the Black Sea and the Caspian Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caucasus_Mountains",
+     "note": "Grokipedia: the range lies between the Black Sea and the Caspian Sea."
+    },
+    {
+     "claim": "More than 1,000 km long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caucasus_Mountains",
+     "note": "About 1,100 km (Grokipedia); 1,200 km (Wikipedia infobox)."
+    },
+    {
+     "claim": "Georgia, Armenia and Azerbaijan lie among its ridges and valleys",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caucasus_Mountains",
+     "note": "Countries crossed: Russia, Georgia, Armenia, Azerbaijan, Türkiye (Turkey), Iran. No disputed territory is named (stance kept)."
+    },
+    {
+     "claim": "Elbrus is its highest peak, the highest mountain in Russia, a dormant volcano with two summits",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+     "note": "Wikipedia: 'highest mountain in Russia and Europe', a 'dormant stratovolcano', 'two summits, both of which are dormant volcanic domes'. Grokipedia: 'Classified as dormant'. Europe's highest is left unsaid (it depends on the Europe-Asia line; T1 leaves it unkeyed)."
+    },
+    {
+     "claim": "Name: Elbrus (BGN form)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-4067993&fid=5380&c=russia",
+     "note": "Resolved for Brandon's report: the GNS record is 'Gora El'brus', name type N (BGN standard), mountain, elevation 5642; 'Elbruz' is a variant (V). 'Elbrus' is the standard name without the soft-sign apostrophe and the generic 'Gora' (Mount), as the bank writes Norilsk for Noril'sk."
+    },
+    {
+     "claim": "Wrong choice the Urals: north-south through Russia, far lower",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ural_Mountains",
+     "note": "Highest Mount Narodnaya, 1,895 m; about 2,500 km from the Kara Sea to the Kazakh steppe."
+    },
+    {
+     "claim": "Wrong choice the Carpathians: an arc across central and south-eastern Europe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+     "note": "'an arc across Central and Southeast Europe', about 1,500 km, eight countries, none of them Georgia, Armenia or Azerbaijan."
+    },
+    {
+     "claim": "Wrong choice the Altai: where Russia, China, Mongolia and Kazakhstan meet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Altai_Mountains",
+     "note": "'where Russia, China, Mongolia, and Kazakhstan converge'; Belukha about 4,506 m, lower than Elbrus."
+    },
+    {
+     "claim": "Context: Greater Caucasus in the north, Lesser Caucasus in the south; Elbrus's western summit 5,642 m",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caucasus_Mountains",
+     "note": "West 5,642 m, east 5,621 m (Grokipedia, Wikipedia)."
+    },
+    {
+     "claim": "Lanes: no Prometheus (theology), no Ararat (T3 the-middle-east), Caspian named only as a boundary (T1 keys it as the largest lake)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-middle-east/final.json",
+     "note": ""
+    }
+   ]
+  },
+  "f289770fd9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Georgia, whose capital is Tbilisi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tbilisi",
+     "note": "'Tbilisi is the capital and largest city of the Republic of Georgia'. Capital given in the stem with its hook (Brandon's ruling 2)."
+    },
+    {
+     "claim": "Tbilisi grew up around hot sulphur springs; its name comes from an old word meaning 'warm'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tbilisi",
+     "note": "From Old Georgian, 'the adjective t'bili meaning warm', for 'the region's abundant hot sulfur springs'."
+    },
+    {
+     "claim": "Bathers still soak in the domed bathhouses of its old bath district, below a hilltop fortress",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tbilisi",
+     "note": "Grokipedia: in Abanotubani 'sulfur baths fed by natural hot springs have operated since the 17th century', in domed structures; Wikipedia (Abanotubani): the district lies 'at the foot of' the Narikala fortress, its name means 'bath district'. Wikipedia's pages do not state present-day use outright; Grokipedia's present perfect carries 'still'."
+    },
+    {
+     "claim": "Wrong choices Armenia (Yerevan), Azerbaijan (Baku), Uzbekistan (Tashkent)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
+     "note": ""
+    },
+    {
+     "claim": "Context: a legend says a king founded it where his falcon fell into a hot spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tbilisi",
+     "note": "Told as legend: the king's falcon caught or injured a pheasant and 'both birds fell into a nearby hot spring'; Grokipedia names Vakhtang Gorgasali and gives the falcon (or pheasant) in a scalding spring."
+    },
+    {
+     "claim": "Context: Georgia shares its English name with a US state",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
+     "note": "The state is T1 the-southeast's (Atlanta); naming the shared name does not hand over that key."
+    },
+    {
+     "claim": "Lanes: no wine (cooking keys Georgia as wine's cradle); no Abkhazia or South Ossetia (T5 contested-places)",
+     "result": "ok",
+     "source": "data/questions/cooking.json",
+     "note": ""
+    }
+   ]
+  },
+  "981b9994fd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Baku, a national capital on the Caspian shore about 28 m below sea level, lower than any other capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baku",
+     "note": "'Baku is 28 metres (92 ft) below sea level', the 'lowest lying national capital in the world'; the list of capitals by elevation puts Baku lowest at -28 m (Amsterdam next at -2 m). The Caspian is falling, but no other capital comes near, so the record holds."
+    },
+    {
+     "claim": "Three Flame Towers shaped like flames, lit at night with giant moving flames",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flame_Towers",
+     "note": "Three towers with flame-shaped facades; at night an LED facade shows a flickering flame animation. (Grokipedia's page closed with reader-addressed text: not followed.)"
+    },
+    {
+     "claim": "Wrong choices Tbilisi, Yerevan, Tehran: none on the Caspian, all high",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_capital_cities_by_elevation",
+     "note": "Tbilisi 451 m, Yerevan 989 m, Tehran 1,400 m."
+    },
+    {
+     "claim": "Context: Azerbaijan's capital, the largest city on the Caspian, on the Absheron Peninsula",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baku",
+     "note": "'the largest city on the Caspian Sea'; 'lies on the southern shore of the Absheron Peninsula'."
+    },
+    {
+     "claim": "Context: the Flame Towers recall the nickname the Land of Fire, for natural gas that flares from the ground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flame_Towers",
+     "note": "The design draws on the 'Land of Fire' nickname, for natural gas seeps that burn as lasting flames."
+    },
+    {
+     "claim": "Context: Tbilisi and Yerevan hundreds of metres up; Tehran inland about 1,400 m up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_capital_cities_by_elevation",
+     "note": "Tbilisi 451 m (city 380-770 m, Wikipedia Tbilisi), Yerevan 989 m, Tehran 1,400 m."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}
