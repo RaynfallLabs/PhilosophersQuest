@@ -898,3 +898,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Halaib, Bir Tawil, Ilemi, Abyei, Natuna, the Kurils, Abkhazia, South
   Ossetia, Transnistria; Western Sahara's UN mission ended October 2026 (per
   the researcher); no formal US recognition of Crimea found.
+- **T5 states-nations keys:** a nation-state (Japan as hook), a nation
+  without a state (the Kurds), England (no devolved parliament), Quebec (the
+  1995 vote), Abuja's reason (neutral ground near the middle), Kenya
+  (Somalia's flag star), Hadrian's Wall wholly in England, Timor-Leste (East
+  Timor) (ASEAN's eleventh). T1 wonders' Hadrian line changed to "northern
+  Britain" (context and card; b910 re-scored and saved). Grokipedia's
+  Timor-Leste page carried reader-addressed text (not followed).
