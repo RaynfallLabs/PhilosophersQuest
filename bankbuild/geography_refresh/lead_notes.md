@@ -1087,3 +1087,10 @@ stays the place. T4 stays about 72% US ("keep it").
   shape of the ground beneath the trees (the Guatemala lidar), Galileo,
   Singapore (the brightest night sky, 2016 atlas), Port-au-Prince (mapped by
   volunteers in 2010), the Amazon's southern and eastern edges (PRODES).
+- **T5 the-grid-at-full-depth keys:** the nautical mile, the Isles of Scilly
+  (1707), H4 comparing noon with home time, the equator as the only
+  great-circle parallel, New Zealand (Spain's antipodes), London (the
+  Antipodes Islands), Siberia (the magnetic pole's drift), GPS zero about 100
+  m east of the Greenwich strip, France's Paris meridian (1911 clocks, 1914
+  sea charts). Grokipedia's History of longitude page carried reader-addressed
+  text (not followed).
