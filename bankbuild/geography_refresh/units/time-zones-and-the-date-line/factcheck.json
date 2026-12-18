@@ -1,0 +1,375 @@
+{
+ "unit": "time-zones-and-the-date-line",
+ "questions": {
+  "eece24dab0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: noon Tuesday in Honolulu is noon Wednesday on Kiritimati (Honolulu UTC-10, no daylight saving; Kiritimati UTC+14, all year: 24 hours apart, same clock time)",
+     "result": "ok",
+     "source": "https://www.timeanddate.com/time/zone/usa/honolulu ; https://www.timeanddate.com/time/zones/lint",
+     "note": "Worked again: 12:00 Tue HST = 22:00 Tue UTC = 12:00 Wed LINT. timeanddate: Honolulu UTC-10 with no clock change 2020-2029; Line Islands Time UTC+14 all year round, used in Kiritimati. Offsets are current."
+    },
+    {
+     "claim": "Wrong choices: noon Tuesday, noon Monday, 11:00 Wednesday morning are all wrong",
+     "result": "ok",
+     "source": "https://www.timeanddate.com/time/zones/lint",
+     "note": ""
+    },
+    {
+     "claim": "Kiritimati (Christmas Island) often called the largest coral atoll by land area",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kiritimati ; https://en.wikipedia.org/wiki/Kiritimati",
+     "note": "Grokipedia: 'the largest coral atoll in the world by land area'; Wikipedia: 'often cited as' the largest (largest with a lagoon; third overall after the raised atolls Lifou and Rennell). 'Often called' holds."
+    },
+    {
+     "claim": "About 2,160 km south of Honolulu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kiritimati",
+     "note": "Wikipedia: '2,160 km (1,340 mi) south of Honolulu' (very slightly east of due south)."
+    },
+    {
+     "claim": "Until 1995 the date line ran through Kiribati, the eastern islands nearly a day behind the capital's; Kiribati then moved them onto the capital's date",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Kiribati ; https://en.wikipedia.org/wiki/International_Date_Line ; https://grokipedia.com/page/International_Date_Line",
+     "note": "Line Islands were UTC-10 and Phoenix UTC-11 against the Gilberts' UTC+12 (22 and 23 hours behind); effective 1 January 1995."
+    },
+    {
+     "claim": "Context: Kiribati dropped Saturday 31 December 1994 from its eastern islands' calendar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Date_Line ; https://grokipedia.com/page/International_Date_Line",
+     "note": "Wikipedia: Friday 30 December 1994 was followed by Sunday 1 January 1995 (one Grokipedia section misdates it; its dated sentence agrees)."
+    },
+    {
+     "claim": "Context: UTC+14 the world's most advanced zone; UTC the reference zones count from; Honolulu 10 hours behind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Kiribati ; https://www.timeanddate.com/time/zone/usa/honolulu",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Line Islands among the first places to greet the year 2000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Kiribati ; https://grokipedia.com/page/Kiritimati",
+     "note": "Wikipedia: started the year 2000 'before any other country'; 'among the first' is safely worded."
+    }
+   ]
+  },
+  "efedaf74bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Samoa skipped Friday 30 December 2011, Thursday to Saturday",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Date_Line ; https://grokipedia.com/page/International_Date_Line ; https://www.timeanddate.com/news/time/samoa-dateline.html",
+     "note": "timeanddate: at midnight on 29 December 2011 straight into 31 December."
+    },
+    {
+     "claim": "119 years on the Americas' date, chosen in 1892 to suit American traders based in California",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samoa",
+     "note": "Wikipedia: the zone 'implemented on 4 July 1892, operated in line with American traders based in California'; 1892 to 2011 is 119 years. Grokipedia says only 'influenced by U.S. commercial interests'."
+    },
+    {
+     "claim": "Reason: a full working week with Australia and New Zealand, its biggest trading partners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Date_Line ; https://www.timeanddate.com/news/time/samoa-dateline.html",
+     "note": "Wikipedia: 'Australia and New Zealand have become its biggest trading partners'; only four shared workdays. PM: 'losing out on two working days a week'."
+    },
+    {
+     "claim": "Samoa's islands are volcanic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samoa",
+     "note": "Samoa hotspot volcanism. ('Volcanic' also shuts out Tokelau, the coral atolls that crossed with Samoa; not a choice.)"
+    },
+    {
+     "claim": "Wrong choice American Samoa: stayed on the east (American) side, did not skip the day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Date_Line ; https://grokipedia.com/page/International_Date_Line",
+     "note": "Fairly wrong. Note: T1 where-the-united-states-lies' Guam context says American Samoa lies just east of the line; that helps rule out this wrong choice but does not hand over the key."
+    },
+    {
+     "claim": "Wrong choices Tonga and Fiji: already west of the line, neither kept the Americas' date nor skipped 30 December 2011",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Date_Line",
+     "note": "Wikipedia lists Fiji and Tonga among places west of the line with the same date as Samoa and Tokelau. Each fairly wrong."
+    },
+    {
+     "claim": "Context: UTC-11 to UTC+13; American Samoa about 64 km east, a calendar day apart",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Date_Line ; https://en.wikipedia.org/wiki/Samoa",
+     "note": "Standard offsets (Samoa was then on summer time, -10 to +14; the standard figures are the ones Wikipedia gives). Wikipedia: 64 km west of American Samoa; timeanddate says 30 miles. 'About 64 km' holds."
+    }
+   ]
+  },
+  "324cecda44": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Big Diomede almost a day ahead of Little Diomede",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diomede_Islands ; https://grokipedia.com/page/Diomede_Islands",
+     "note": "Wikipedia: 'Big Diomede is 21 hours ahead of Little Diomede (20 in summer)'. Worked again: Kamchatka Time UTC+12 (Russia has no daylight saving since 2014) against Alaska UTC-9 / UTC-8."
+    },
+    {
+     "claim": "Wrong choices: almost a day behind; about an hour ahead or behind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diomede_Islands",
+     "note": ""
+    },
+    {
+     "claim": "Iñupiat village of Diomede on Little Diomede; less than 4 km to Big Diomede; date line in the gap",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Little_Diomede_Island ; https://en.wikipedia.org/wiki/Diomede_Islands",
+     "note": "3.8 km at their closest; the village is on the western shore, facing Big Diomede. T4 alaska-and-hawaii keys the islands by their closeness (about 2.4 miles): a higher-tier restatement in a stem; T4's context says nothing of dates, so it hands nothing over to this question."
+    },
+    {
+     "claim": "Bush planes once landed on a runway carved in the winter ice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Little_Diomede_Island",
+     "note": "'locals carved a runway into the thick ice sheet so that bush planes could deliver vital products'; ended as the ice thinned."
+    },
+    {
+     "claim": "Context: Big Diomede keeps Kamchatka Time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Big_Diomede ; https://en.wikipedia.org/wiki/Time_in_Russia",
+     "note": "Wikipedia's Time in Russia: Kamchatka Time (UTC+12) covers 'Chukotka and Kamchatka Krai'. Grokipedia calls it Anadyr Time (the same offset); 'Kamchatka Time' is the official name."
+    },
+    {
+     "claim": "Context: nicknamed Tomorrow Island and Yesterday Island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diomede_Islands ; https://grokipedia.com/page/Diomede_Islands",
+     "note": "Both sources write 'Tomorrow Island' and 'Yesterday Island' (not 'Isle')."
+    }
+   ]
+  },
+  "a689fa5b59": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Nepal a quarter hour ahead of India (UTC+5:45 against UTC+5:30)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nepal_Standard_Time ; https://en.wikipedia.org/wiki/Nepal_Standard_Time",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a quarter hour behind; half an hour ahead or behind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nepal_Standard_Time",
+     "note": ""
+    },
+    {
+     "claim": "Nepal sets its clocks by the line of longitude through the SUMMIT of Gauri Sankar",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Nepal_Standard_Time ; https://grokipedia.com/page/Nepal_Standard_Time ; https://en.wikipedia.org/wiki/Gauri_Sankar",
+     "note": "Wikipedia says the standard meridian 'passes through the peak of Gaurishankar mountain', Grokipedia 'passes through Gaurishankar'. But the meridian of UTC+5:45 lies about 8 km west of the summit by Wikipedia's own coordinates for the peak, so 'the summit' is too exact. Fix: 'by a line of longitude through Gauri Sankar' or 'through the Gauri Sankar range' (drop 'the summit of')."
+    },
+    {
+     "claim": "Gauri Sankar: twin-peaked; about 100 km north-east of Kathmandu; name linked by Hindus with Shiva and his consort Gauri",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gauri_Sankar",
+     "note": "Two summits (Shankar north, Gauri south); 'about 100 kilometres (62 mi) northeast of Kathmandu' (the NST pages say 'east'; worked from coordinates it lies east-north-east, about 100 km); Gauri a form of Parvati, Shankar of Shiva. Gauri Sankar is the US spelling per the lead."
+    },
+    {
+     "claim": "India keeps one zone (setting only; T4's key)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nepal_Standard_Time",
+     "note": "Higher-tier restatement of T4 time-zones' Wagah context; let stand."
+    },
+    {
+     "claim": "Context: Nepal kept India's time until 1986, then set its clocks forward 15 minutes; one of very few zones 45 minutes off the hour",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nepal_Standard_Time ; https://grokipedia.com/page/Nepal_Standard_Time",
+     "note": "Local solar time until 1920, UTC+5:30 from 1920, UTC+5:45 from 1 January 1986. Grokipedia counts two 45-minute zones, Wikipedia three (one unofficial): 'very few' holds."
+    }
+   ]
+  },
+  "6208b0f40d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Xinjiang Time two hours behind Beijing (UTC+6 against UTC+8)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_in_China ; https://en.wikipedia.org/wiki/Time_in_China",
+     "note": "Wikipedia: 'two hours behind [Beijing], and is shared with neighbouring Kyrgyzstan'."
+    },
+    {
+     "claim": "Wrong choices: one, three, half an hour behind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_China",
+     "note": ""
+    },
+    {
+     "claim": "Beijing time the one official clock for all China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_in_China",
+     "note": "Restates T4 time-zones' key (One) in a T5 stem: a higher-tier restatement, let stand."
+    },
+    {
+     "claim": "Xinjiang, the vast region at China's far west, named without comment",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_China",
+     "note": "T3 china keys Xinjiang as China's largest region 'in the far north-west'; 'vast region at China's far west' is a higher-tier restatement, let stand."
+    },
+    {
+     "claim": "Winter sun can rise as late as about 10 in the morning by Beijing's clock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_in_China ; https://en.wikipedia.org/wiki/Time_in_China",
+     "note": "Grokipedia: 'sunrises to occur as late as 10 a.m. during winter months on official clocks'; Wikipedia's table: Akto daylight 10:16-19:44 Beijing Time on 1 January."
+    },
+    {
+     "claim": "Many people there keep an unofficial local time",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_in_China",
+     "note": "Grokipedia: 'persists among segments of the population, particularly Uyghurs and Kazakhs'."
+    },
+    {
+     "claim": "Context: some local offices and television channels use it, while government offices keep Beijing's time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_China ; https://grokipedia.com/page/Time_in_China",
+     "note": "Wikipedia: 'Some local Xinjiang authorities now use both time standards side by side'; Xinjiang TV's Uyghur and Kazakh channels run on it. Grokipedia: government offices adhere to Beijing time. Optional tightening: 'some local offices post both times'."
+    },
+    {
+     "claim": "Context: Sun highest over Urumqi when Beijing's clocks read about 2 in the afternoon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_in_China",
+     "note": "Grokipedia: solar noon at Urumqi 'roughly 2:10 PM clock time'. The draft writes Ürümqi as T3 china's final does."
+    }
+   ]
+  },
+  "7fa5f6bc24": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: France has the most time zones (twelve)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_France ; https://grokipedia.com/page/Time_in_France ; https://en.wikipedia.org/wiki/List_of_time_zones_by_country",
+     "note": "Wikipedia: 'With its overseas territories, France uses 12 different time zones (13 including its claim in Antarctica)', 'more than any other country in the world'."
+    },
+    {
+     "claim": "Stem: 'Counting ALL its lands overseas, its clocks run in twelve time zones'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Time_in_France ; https://grokipedia.com/page/Time_in_France",
+     "note": "Adélie Land, France's Antarctic claim (UTC+10), is administered as part of the French Southern and Antarctic Lands, so a reader may count it among 'all its lands overseas', which makes thirteen (the context itself says so). Fix: drop 'all' and say 'Counting its lands overseas, but not its claim in Antarctica, its clocks run in twelve time zones', or 'in twelve time zones, thirteen with its claim in Antarctica'. The key stands either way."
+    },
+    {
+     "claim": "10 in the evening in Paris is already the next morning on some of its Pacific islands and the same morning on others",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_France",
+     "note": "Worked again: 22:00 CET = 21:00 UTC = 09:00 next day on Wallis and Futuna (UTC+12), 08:00 next day in New Caledonia (UTC+11), 11:00 same day on Tahiti (UTC-10). In summer (CEST) 08:00 next day and 10:00 same day: holds all year."
+    },
+    {
+     "claim": "Wrong choices: Russia (11), the United States (11), Britain (9 with its overseas territories)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_time_zones_by_country",
+     "note": "Counts exclude Antarctic claims except France's 13; no country but France reaches 12."
+    },
+    {
+     "claim": "Context: French Polynesia 10 hours behind UTC, Wallis and Futuna 12 ahead, Paris on Central European Time; Russia and the US eleven, Britain nine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_France ; https://grokipedia.com/page/Time_in_France ; https://en.wikipedia.org/wiki/List_of_time_zones_by_country",
+     "note": "French Polynesia's Society Islands are UTC-10 (the Marquesas -9:30, Gambier -9); 'from French Polynesia, 10 hours behind' is the western end, fine."
+    }
+   ]
+  },
+  "4874e5d054": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the midsummer sun sets latest by the clock in Galicia",
+     "result": "ok",
+     "source": "https://www.timeanddate.com/sun/spain/vigo?month=6&year=2026 ; https://www.timeanddate.com/sun/spain/huelva?month=6&year=2026 ; https://www.timeanddate.com/sun/spain/barcelona?month=6&year=2026 ; https://www.timeanddate.com/sun/spain/palma?month=6&year=2026",
+     "note": "21 June 2026: Vigo 22:14, Huelva 21:51, Seville 21:48, Barcelona 21:28, Palma 21:20. Galicia lies farthest west and farthest north of the four, so even its eastern edge sets later than Andalusia's far west."
+    },
+    {
+     "claim": "Wrong choices Andalusia, Catalonia, the Balearic Islands each set earlier",
+     "result": "ok",
+     "source": "https://www.timeanddate.com/sun/spain/sevilla?month=6&year=2026",
+     "note": "Each fairly wrong. US names: the GNS mirror lists Andalusia (region), Catalonia (region) and Balearic Islands (islands) as BGN Conventional names (name type C); the ADM1 standard forms are Andalucia, Cataluna, Baleares. Sources: https://geographic.org/geographic_names/name.php?uni=-552605&fid=5846&c=spain ; https://geographic.org/geographic_names/name.php?uni=-563137&fid=5817&c=spain ; https://geographic.org/geographic_names/name.php?uni=-554397&fid=5818&c=spain (for Brandon's report: confirmed)."
+    },
+    {
+     "claim": "Spain on Central European Time since 1940, an hour ahead of Britain and Portugal; Franco set it to match Germany's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Spain ; https://grokipedia.com/page/Time_in_Spain",
+     "note": "Grokipedia: adopted in 1940 under Franco 'to facilitate coordination with Nazi Germany'; Wikipedia: made permanent in 1942 'to be in line with German-occupied Europe'. The Canary Islands (an hour behind) are the exception; the context says so."
+    },
+    {
+     "claim": "By the Sun all of mainland Spain belongs in Greenwich's zone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Spain",
+     "note": "'the nearest mean solar time zone is Greenwich Mean Time for all of mainland Spain'."
+    },
+    {
+     "claim": "Dinner often begins at 9 or 10 at night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_in_Spain",
+     "note": "'dinners commencing around 9 to 10 p.m. or later'."
+    },
+    {
+     "claim": "Context: Galicia farthest west, clocks furthest ahead of the Sun; sunsets about 10:15 Vigo, 9:50 Seville and Huelva, 9:30 Barcelona, 9:20 Palma; Canaries an hour behind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Spain ; https://www.timeanddate.com/sun/spain/vigo?month=6&year=2026",
+     "note": "Wikipedia: Galicia's official time about two and a half hours ahead of mean solar time in summer; Vigo sunset around 22:15 at the solstice. All four figures match timeanddate."
+    }
+   ]
+  },
+  "68c7c7b6e6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the South Pole station keeps New Zealand time",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amundsen%E2%80%93Scott_South_Pole_Station ; https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+     "note": "Wikipedia: 'uses New Zealand time' because 'all flights to McMurdo station depart from Christchurch'."
+    },
+    {
+     "claim": "Wrong choices: Chilean time, US Eastern time, Greenwich Mean Time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+     "note": ""
+    },
+    {
+     "claim": "Run by the United States; stilts that can be jacked up as snow piles; sun rises and sets once a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station ; https://grokipedia.com/page/Amundsen%E2%80%93Scott_South_Pole_Station",
+     "note": "NSF through the US Antarctic Program; 'hydraulic jacking system on the stilts'; 'the entire building can be jacked up a full floor level'; 'sees the Sun rise and set only once a year'."
+    },
+    {
+     "claim": "Context: New Zealand time with summer daylight saving; people and supplies fly in through McMurdo from Christchurch, on the South Island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station ; https://grokipedia.com/page/Amundsen%E2%80%93Scott_South_Pole_Station",
+     "note": "UTC+12, UTC+13 in daylight saving (Grokipedia: late September to early April)."
+    },
+    {
+     "claim": "Context: 'Its grid north follows the prime meridian toward Greenwich' (hand-over)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/the-cold-ends-of-the-earth/final.json",
+     "note": "True, but it is word for word T3 the-cold-ends-of-the-earth's key ('Along the prime meridian, toward Greenwich'). Fix: drop the sentence or end the context 'Its clocks follow the planes, not any line of longitude.'"
+    }
+   ]
+  },
+  "a985c66cdd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Germany moved its clocks ahead on 30 April 1916 to save coal, one of the first two nations to keep daylight saving across the whole land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daylight_saving_time ; https://en.wikipedia.org/wiki/Daylight_saving_time",
+     "note": "Wikipedia: 'The first nation-wide implementations were by the German and Austro-Hungarian Empires, both starting on 30 April 1916', to conserve coal."
+    },
+    {
+     "claim": "Wrong choices: Britain (21 May 1916, third), the United States (1918), New Zealand (Hudson's 1895 idea not adopted then)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Daylight_saving_time",
+     "note": "None was among the first two. Port Arthur and Fort William (Ontario, 1908) were cities, not a nation."
+    },
+    {
+     "claim": "Context: Austria-Hungary the same day; Britain 21 May after Willett's campaign; US 1918; Hudson's 1895 proposal in New Zealand; farmers myth, farmers among its strongest opponents",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Daylight_saving_time ; https://grokipedia.com/page/Daylight_saving_time",
+     "note": "Willett campaigned from 1907 until his death in 1915; 'It is a common myth in the United States that DST was first implemented for the benefit of farmers'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ruling 4: no latitude or longitude degree figure in any stem, choice or context. Taiwan named nowhere. No singular they. US forms: Kiribati, Kiritimati, Big and Little Diomede as the lead gives them; Andalusia, Catalonia and the Balearic Islands confirmed as BGN Conventional names in the GNS mirror (geographic.org), for Brandon's report. 'Yesterday Island' and 'Tomorrow Island' are the forms Wikipedia and Grokipedia both use. Hand-overs: (1) the South Pole context's grid-north sentence is T3 the-cold-ends-of-the-earth's key verbatim (fix above). (2) T4 time-zones keys 'Set the date one day ahead' sailing west, and its context says the zones either side of the line keep the same clock a day apart: that principle answers this unit's Kiritimati question and gives the direction of its Diomede key. The lead's split gives Kiribati and the Diomedes' dates to T5, so this is noted, not flagged. (3) T1 Guam's context names American Samoa as just east of the line: it helps rule out one wrong choice in the Samoa question, no more. (4) The Xinjiang stem restates T4's one-zone key and T3 china's 'vast far west' Xinjiang; the Diomede stem restates T4 alaska-and-hawaii's closeness: higher-tier restatements, let stand; none of those lower units' contexts hands this unit a key. WebSearch's allowance was spent; every check used WebFetch on direct pages. Grokipedia pages read (International Date Line, Kiritimati, Diomede Islands, Nepal Standard Time, Time in China, Time in France, Time in Spain, Amundsen-Scott South Pole Station, Daylight saving time): no AI-addressed instructions reported; the Time in France reader noted only site editing text ('Change only what's wrong and keep the rest as it was'), not followed."
+}
