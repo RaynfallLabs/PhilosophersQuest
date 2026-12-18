@@ -861,3 +861,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Landsat "nearly all the world's land"; Virginia in the census route.
   regions: the Anatolia stem's "balloons rise at dawn" and "eastern coast"
   hand over "the sunrise".
+- World regions fact-check: the medieval Maghreb never included Mauritania (separate the old name from today's use); Scandinavia 'as the word is most often used'; 'each of the five' Nordic countries flies a cross flag (Greenland's has none); the UK 'never joined the passport-free area'; 'most of Europe's borders' unsourced. Grokipedia's Cappadocia page carried reader-addressed text (not followed).
