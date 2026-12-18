@@ -57,7 +57,7 @@
     "the Kalahari",
     "the Ogaden"
    ],
-   "context": "The Sahel, from the Arabic sahil, 'shore' or 'coast', lies between the Sahara to the north and the wetter savanna to the south. The Maghreb, Arabic for 'the west', is Africa's north-west, from the Mediterranean coast south into the Sahara; the Kalahari is a sandy savanna in southern Africa, and the Ogaden is a dry plateau in eastern Ethiopia.",
+   "context": "The Sahel, from the Arabic sahil, 'shore' or 'coast', lies between the Sahara to the north and the wetter savanna to the south. The Maghreb is Africa's north-west, from the Mediterranean coast south into the Sahara; the Kalahari is a sandy savanna in southern Africa, and the Ogaden is a dry plateau in eastern Ethiopia.",
    "facts": [
     "F1",
     "F2",
@@ -203,10 +203,6 @@
    "old_hash": "5588b2654c",
    "why": "Judge low and lead: the context's 'it gets two rainy seasons a year' gave away the Kenya question's key in this unit; that clause is cut. Context only; the stem and its hash are unchanged."
   },
-  "afc6b1c334": {
-   "old_hash": "afc6b1c334",
-   "why": "Fact-check error: the context said the Maghreb 'lies north of the Sahara'; it reaches from the Mediterranean coast south into the Sahara (F29). Context only; the hash is unchanged."
-  },
   "de3056e784": {
    "old_hash": "de3056e784",
    "why": "Judge low and lead: the context restated T2 climates-of-europe-and-russia's sirocco key (Sahara dust across the Mediterranean to Italy); the sirocco is now only said to blow north, away from West Africa. Context only; the hash is unchanged."
@@ -226,6 +222,10 @@
   "d1a26e4eff": {
    "old_hash": "480da35a34",
    "why": "Judge medium (lane) and lead: T1 already gives the Congo rainforest's rank and sets the rainforest in the Congo Basin, so the question is re-keyed a grade deeper to the country holding more than half of it, the Democratic Republic of the Congo (F28), as the judge suggested. Judge medium (tell): the old key was one basin against three islands; now four countries of the same forest. The stem no longer prints 'Congo', so the name does not narrow the choices; the two Congos are the real mix-up. The answer is the longest choice by its official name only; Equatorial Guinea replaces Cameroon to keep the 3.5x parity. lead: about 60 percent of the forest (recheck note)"
+  },
+  "afc6b1c334": {
+   "old_hash": "afc6b1c334",
+   "why": "Fact-check error: the context said the Maghreb 'lies north of the Sahara'; it reaches from the Mediterranean coast south into the Sahara (F29). Context only; the hash is unchanged. lead: T5 regions-at-world-scale keys the name's meaning"
   }
  },
  "added": {},

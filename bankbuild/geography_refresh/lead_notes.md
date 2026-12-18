@@ -842,3 +842,10 @@ stays the place. T4 stays about 72% US ("keep it").
   of population. T5 seeing-the-earth-from-above's scope was moved off Nadar,
   the four satellites and Tomlinson (Boston 1860, Galileo/GLONASS/BeiDou, GIS
   findings instead); T5 keeps Landsat's record and OpenStreetMap's Haiti map.
+- **T5 regions-at-world-scale keys:** the Maghreb's meaning (the west),
+  Anatolia's (the sunrise), Menzies's "near north", Tunisia (El Djem),
+  Finland and Iceland (Nordic beyond Scandinavia), Yugoslavia (Bled),
+  Switzerland (Schengen but not the EU), Australia and New Zealand (the
+  Brandt Line), the olive tree. T3 wet-and-dry context trimmed of "Arabic for
+  'the west'". Grokipedia's Mediterranean climate page carried reader-addressed
+  text (not followed).
