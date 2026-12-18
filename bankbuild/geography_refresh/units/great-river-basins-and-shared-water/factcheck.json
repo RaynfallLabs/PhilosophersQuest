@@ -1,39 +1,348 @@
-{"unit": "great-river-basins-and-shared-water",
+{
+ "unit": "great-river-basins-and-shared-water",
  "questions": {
-  "9d5fe469a1": {"verdict": "uncertain",
+  "9d5fe469a1": {
+   "verdict": "uncertain",
    "checks": [
-    {"claim": "Key: the Amazon's basin is nearly as big as Australia (about 6.1 to 7.1 million km2 against Australia's 7,741,220 km2)", "result": "ok", "source": "https://grokipedia.com/page/Amazon_basin ; https://en.wikipedia.org/wiki/Amazon_basin ; https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area", "note": "Grokipedia gives 6.1 to 7.1 million km2 (6.3 in its lead, 7.0 in its extent section); Wikipedia about 7,000,000 km2 (table total 6,923,000); Amazon River infobox 6,925,674 km2. At 6.1 million the basin is about 79 per cent of Australia, at 7 million about 90 per cent: still far closer to Australia than to any wrong choice."},
-    {"claim": "Wrong choices: nearly as big as Mexico (1,964,375 km2), India (3,287,263 km2), Russia (17,098,246 km2)", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area", "note": ""},
-    {"claim": "The Amazon's basin is the largest drainage basin on Earth", "result": "ok", "source": "https://grokipedia.com/page/Amazon_basin", "note": "Grokipedia: 'the world's largest river drainage system by area'."},
-    {"claim": "Stem: the basin 'reaches into eight countries and French Guiana'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Brazil–Suriname_border ; https://en.wikipedia.org/wiki/Amazon_basin ; https://grokipedia.com/page/Amazon_basin", "note": "Grokipedia and Wikipedia's lead both count eight countries (with Suriname) and French Guiana, but Wikipedia's own country table of the drainage basin lists only seven (Bolivia, Brazil, Colombia, Ecuador, Guyana, Peru, Venezuela), and Wikipedia's Brazil-Suriname border page says the 1906 treaty line IS 'the line of the watershed' with the Amazon basin to the south, so Suriname's land drains to the Atlantic, not the Amazon. The eight-plus-French-Guiana count fits Amazonia (the rainforest region) better than the drainage basin. Fix: drop the count ('reaches into most of the countries of northern South America') or name the seven of the table."},
-    {"claim": "Stem places: the snowy Andes of Peru, Colombia, Ecuador, the lowlands of Bolivia, northern Brazil; one mouth on the Atlantic", "result": "ok", "source": "https://en.wikipedia.org/wiki/Amazon_basin", "note": "All four countries hold parts of the basin (table: Peru 14.0%, Bolivia 10.4%, Colombia 5.0%, Ecuador 2.1%)."},
-    {"claim": "Context: about 6 to 7 million km2, 'a little smaller than Australia's 7.7 million'", "result": "ok", "source": "https://grokipedia.com/page/Amazon_basin", "note": "Holds; 'a little smaller' is loose at the 6.1 million figure (about a fifth smaller): 'smaller than' would be safer."},
-    {"claim": "Context: between a third and two-fifths of South America", "result": "ok", "source": "https://en.wikipedia.org/wiki/Amazon_basin ; https://grokipedia.com/page/Amazon_basin", "note": "Wikipedia 35.5 per cent, Grokipedia about 40 per cent."},
-    {"claim": "Context: Brazil holds almost two-thirds of it", "result": "ok", "source": "https://grokipedia.com/page/Amazon_basin ; https://en.wikipedia.org/wiki/Amazon_basin", "note": "Grokipedia 63.9 per cent; Wikipedia's table 67.5 per cent (just over two-thirds). 'About two-thirds' covers both."},
-    {"claim": "Context: India about 3.3 million km2, Mexico about 2 million, Russia about 17 million", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area", "note": ""}
-   ]},
-  "aeb272cc9c": {"verdict": "ok",
+    {
+     "claim": "Key: the Amazon's basin is nearly as big as Australia (about 6.1 to 7.1 million km2 against Australia's 7,741,220 km2)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_basin ; https://en.wikipedia.org/wiki/Amazon_basin ; https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+     "note": "Grokipedia gives 6.1 to 7.1 million km2 (6.3 in its lead, 7.0 in its extent section); Wikipedia about 7,000,000 km2 (table total 6,923,000); Amazon River infobox 6,925,674 km2. At 6.1 million the basin is about 79 per cent of Australia, at 7 million about 90 per cent: still far closer to Australia than to any wrong choice."
+    },
+    {
+     "claim": "Wrong choices: nearly as big as Mexico (1,964,375 km2), India (3,287,263 km2), Russia (17,098,246 km2)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+     "note": ""
+    },
+    {
+     "claim": "The Amazon's basin is the largest drainage basin on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_basin",
+     "note": "Grokipedia: 'the world's largest river drainage system by area'."
+    },
+    {
+     "claim": "Stem: the basin 'reaches into eight countries and French Guiana'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Brazil–Suriname_border ; https://en.wikipedia.org/wiki/Amazon_basin ; https://grokipedia.com/page/Amazon_basin",
+     "note": "Grokipedia and Wikipedia's lead both count eight countries (with Suriname) and French Guiana, but Wikipedia's own country table of the drainage basin lists only seven (Bolivia, Brazil, Colombia, Ecuador, Guyana, Peru, Venezuela), and Wikipedia's Brazil-Suriname border page says the 1906 treaty line IS 'the line of the watershed' with the Amazon basin to the south, so Suriname's land drains to the Atlantic, not the Amazon. The eight-plus-French-Guiana count fits Amazonia (the rainforest region) better than the drainage basin. Fix: drop the count ('reaches into most of the countries of northern South America') or name the seven of the table."
+    },
+    {
+     "claim": "Stem places: the snowy Andes of Peru, Colombia, Ecuador, the lowlands of Bolivia, northern Brazil; one mouth on the Atlantic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_basin",
+     "note": "All four countries hold parts of the basin (table: Peru 14.0%, Bolivia 10.4%, Colombia 5.0%, Ecuador 2.1%)."
+    },
+    {
+     "claim": "Context: about 6 to 7 million km2, 'a little smaller than Australia's 7.7 million'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_basin",
+     "note": "Holds; 'a little smaller' is loose at the 6.1 million figure (about a fifth smaller): 'smaller than' would be safer."
+    },
+    {
+     "claim": "Context: between a third and two-fifths of South America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_basin ; https://grokipedia.com/page/Amazon_basin",
+     "note": "Wikipedia 35.5 per cent, Grokipedia about 40 per cent."
+    },
+    {
+     "claim": "Context: Brazil holds almost two-thirds of it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amazon_basin ; https://en.wikipedia.org/wiki/Amazon_basin",
+     "note": "Grokipedia 63.9 per cent; Wikipedia's table 67.5 per cent (just over two-thirds). 'About two-thirds' covers both."
+    },
+    {
+     "claim": "Context: India about 3.3 million km2, Mexico about 2 million, Russia about 17 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+     "note": ""
+    }
+   ]
+  },
+  "aeb272cc9c": {
+   "verdict": "ok",
    "checks": [
-    {"claim": "Key: the Casiquiare splits from the upper Orinoco and carries part of its water south to the Rio Negro and the Amazon, joining two basins", "result": "ok", "source": "https://en.wikipedia.org/wiki/Casiquiare_canal ; https://grokipedia.com/page/Casiquiare_canal", "note": "Wikipedia: 'a natural distributary of the upper Orinoco flowing southward into the Rio Negro'; Grokipedia: a bifurcation of the upper Orinoco linking the Orinoco and Amazon drainage basins."},
-    {"claim": "In the rainforest of southern Venezuela", "result": "ok", "source": "https://grokipedia.com/page/Casiquiare_canal", "note": "Grokipedia: lowland tropical rainforest in southern Venezuela, Amazonas state."},
-    {"claim": "Alexander von Humboldt and Aimé Bonpland explored it in 1800", "result": "ok", "source": "https://en.wikipedia.org/wiki/Casiquiare_canal ; https://grokipedia.com/page/Casiquiare_canal", "note": "The stem does not call Humboldt the first (Acuña described it in 1639): correct as worded."},
-    {"claim": "Wrong choices: the Caroní, the Apure, the Guaviare are Orinoco tributaries that stay in its basin", "result": "ok", "source": "https://en.wikipedia.org/wiki/Orinoco", "note": "Caroní the largest (joins at Puerto Ordaz), the Guaviare the main tributary, the Apure a left-bank tributary of the eastern llanos. None links to another basin."},
-    {"claim": "Context: in Venezuela's Amazonas state, more than 300 km long", "result": "ok", "source": "https://en.wikipedia.org/wiki/Casiquiare_canal ; https://grokipedia.com/page/Casiquiare_canal", "note": "Lengths given: 320 km (Wikipedia text), 340 km (infobox), 326 or 356 km (Grokipedia): 'more than 300 km' holds."},
-    {"claim": "Context: the largest river on Earth that links two major river systems", "result": "ok", "source": "https://en.wikipedia.org/wiki/Casiquiare_canal", "note": "Wikipedia: 'the world's largest river of the kind that links two major river systems'. BGN form of 'Casiquiare' not checkable here (GNS unreachable): for Brandon's report."}
-   ]},
-  "a15af05f2b": {"verdict": "ok",
+    {
+     "claim": "Key: the Casiquiare splits from the upper Orinoco and carries part of its water south to the Rio Negro and the Amazon, joining two basins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Casiquiare_canal ; https://grokipedia.com/page/Casiquiare_canal",
+     "note": "Wikipedia: 'a natural distributary of the upper Orinoco flowing southward into the Rio Negro'; Grokipedia: a bifurcation of the upper Orinoco linking the Orinoco and Amazon drainage basins."
+    },
+    {
+     "claim": "In the rainforest of southern Venezuela",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Casiquiare_canal",
+     "note": "Grokipedia: lowland tropical rainforest in southern Venezuela, Amazonas state."
+    },
+    {
+     "claim": "Alexander von Humboldt and Aimé Bonpland explored it in 1800",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Casiquiare_canal ; https://grokipedia.com/page/Casiquiare_canal",
+     "note": "The stem does not call Humboldt the first (Acuña described it in 1639): correct as worded."
+    },
+    {
+     "claim": "Wrong choices: the Caroní, the Apure, the Guaviare are Orinoco tributaries that stay in its basin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orinoco",
+     "note": "Caroní the largest (joins at Puerto Ordaz), the Guaviare the main tributary, the Apure a left-bank tributary of the eastern llanos. None links to another basin."
+    },
+    {
+     "claim": "Context: in Venezuela's Amazonas state, more than 300 km long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Casiquiare_canal ; https://grokipedia.com/page/Casiquiare_canal",
+     "note": "Lengths given: 320 km (Wikipedia text), 340 km (infobox), 326 or 356 km (Grokipedia): 'more than 300 km' holds."
+    },
+    {
+     "claim": "Context: the largest river on Earth that links two major river systems",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Casiquiare_canal",
+     "note": "Wikipedia: 'the world's largest river of the kind that links two major river systems'. BGN form of 'Casiquiare' not checkable here (GNS unreachable): for Brandon's report."
+    }
+   ]
+  },
+  "a15af05f2b": {
+   "verdict": "ok",
    "checks": [
-    {"claim": "Key: the (Grand Ethiopian) Renaissance Dam, the largest hydroelectric power plant in Africa", "result": "ok", "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam ; https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam", "note": "Wikipedia: 'the largest hydroelectric power plant in Africa'; Grokipedia: 'Africa's largest hydropower facility' (5,150 MW). Wikipedia's caption uses 'Renaissance dam' as a short form."},
-    {"claim": "Inaugurated in 2025", "result": "ok", "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam ; https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam", "note": "Inaugurated 9 September 2025 (both). Its completion is dated inconsistently (PM said complete October 2024; government confirmed full completion February 2026), so the stem rightly says only 'inaugurated'."},
-    {"claim": "On the Blue Nile just upstream of the Sudanese border", "result": "ok", "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam", "note": "Main dam about 14 km from the border (Wikipedia; Grokipedia says about 30 km): 'just upstream' holds."},
-    {"claim": "Ethiopia's stated position: millions of its people need the power", "result": "ok", "source": "https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam ; https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam", "note": "Wikipedia: to 'relieve Ethiopia's acute energy shortage'; Grokipedia: 'chronic energy shortages', about 44 per cent with electricity early in 2025 (so tens of millions without). Attributed paraphrase."},
-    {"claim": "Egypt draws nearly all its water from the Nile and sees the dam as a threat to its very existence", "result": "ok", "source": "https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam ; https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam ; https://grokipedia.com/page/Nile", "note": "Water share: about 90 per cent (Wikipedia), over 95 or 97 per cent (Grokipedia): 'nearly all' holds. Grokipedia: Egypt views the dam as 'an existential risk to its water security'; 'an existential threat' would track the source a little more closely than 'a threat to its very existence', but the paraphrase is fair and attributed."},
-    {"claim": "Sudan, between the two, hopes for a steadier river but wants assurances on the dam's safety", "result": "ok", "source": "https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam", "note": "Grokipedia: Sudan 'seeking assurances on dam safety and coordinated operations', with 'regulated Blue Nile flows' a possible benefit. Wikipedia: Sudan's position 'varied over time'. No verdict keyed."},
-    {"claim": "Wrong choice: the Aswan High Dam holds back the main Nile in southern Egypt", "result": "ok", "source": "https://grokipedia.com/page/Nile", "note": "Near Aswan, completed 1970, Lake Nasser behind it. Not on the Blue Nile, not inaugurated 2025."},
-    {"claim": "Wrong choice: the Merowe Dam on the main Nile in northern Sudan", "result": "ok", "source": "https://en.wikipedia.org/wiki/Merowe_Dam", "note": "Near Merowe, about 350 km north of Khartoum (below the Niles' meeting), at the Fourth Cataract; inaugurated 2009, 1,250 MW."},
-    {"claim": "Wrong choice and context: the Roseires Dam on the Blue Nile inside Sudan, finished in 1966", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roseires_Dam", "note": "At Ad Damazin; completed 1966, raised 2013; 280 MW."},
-    {"claim": "Context: in Ethiopia's Benishangul-Gumuz Region; turbines 5,150 MW", "result": "ok", "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam", "note": "5.15 GW installed."},
-    {"claim": "Context: eleven countries share the Nile's basin", "result": "ok", "source": "https://grokipedia.com/page/Nile", "note": "Burundi, DR Congo, Egypt, Eritrea, Ethiopia, Kenya, Rwanda, South Sudan, Sudan, Tanzania, Uganda."}
-   ]}
+    {
+     "claim": "Key: the (Grand Ethiopian) Renaissance Dam, the largest hydroelectric power plant in Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam ; https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam",
+     "note": "Wikipedia: 'the largest hydroelectric power plant in Africa'; Grokipedia: 'Africa's largest hydropower facility' (5,150 MW). Wikipedia's caption uses 'Renaissance dam' as a short form."
+    },
+    {
+     "claim": "Inaugurated in 2025",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam ; https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam",
+     "note": "Inaugurated 9 September 2025 (both). Its completion is dated inconsistently (PM said complete October 2024; government confirmed full completion February 2026), so the stem rightly says only 'inaugurated'."
+    },
+    {
+     "claim": "On the Blue Nile just upstream of the Sudanese border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam",
+     "note": "Main dam about 14 km from the border (Wikipedia; Grokipedia says about 30 km): 'just upstream' holds."
+    },
+    {
+     "claim": "Ethiopia's stated position: millions of its people need the power",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam ; https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam",
+     "note": "Wikipedia: to 'relieve Ethiopia's acute energy shortage'; Grokipedia: 'chronic energy shortages', about 44 per cent with electricity early in 2025 (so tens of millions without). Attributed paraphrase."
+    },
+    {
+     "claim": "Egypt draws nearly all its water from the Nile and sees the dam as a threat to its very existence",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam ; https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam ; https://grokipedia.com/page/Nile",
+     "note": "Water share: about 90 per cent (Wikipedia), over 95 or 97 per cent (Grokipedia): 'nearly all' holds. Grokipedia: Egypt views the dam as 'an existential risk to its water security'; 'an existential threat' would track the source a little more closely than 'a threat to its very existence', but the paraphrase is fair and attributed."
+    },
+    {
+     "claim": "Sudan, between the two, hopes for a steadier river but wants assurances on the dam's safety",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Ethiopian_Renaissance_Dam",
+     "note": "Grokipedia: Sudan 'seeking assurances on dam safety and coordinated operations', with 'regulated Blue Nile flows' a possible benefit. Wikipedia: Sudan's position 'varied over time'. No verdict keyed."
+    },
+    {
+     "claim": "Wrong choice: the Aswan High Dam holds back the main Nile in southern Egypt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nile",
+     "note": "Near Aswan, completed 1970, Lake Nasser behind it. Not on the Blue Nile, not inaugurated 2025."
+    },
+    {
+     "claim": "Wrong choice: the Merowe Dam on the main Nile in northern Sudan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Merowe_Dam",
+     "note": "Near Merowe, about 350 km north of Khartoum (below the Niles' meeting), at the Fourth Cataract; inaugurated 2009, 1,250 MW."
+    },
+    {
+     "claim": "Wrong choice and context: the Roseires Dam on the Blue Nile inside Sudan, finished in 1966",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roseires_Dam",
+     "note": "At Ad Damazin; completed 1966, raised 2013; 280 MW."
+    },
+    {
+     "claim": "Context: in Ethiopia's Benishangul-Gumuz Region; turbines 5,150 MW",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam",
+     "note": "5.15 GW installed."
+    },
+    {
+     "claim": "Context: eleven countries share the Nile's basin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nile",
+     "note": "Burundi, DR Congo, Egypt, Eritrea, Ethiopia, Kenya, Rwanda, South Sudan, Sudan, Tanzania, Uganda."
+    }
+   ]
+  },
+  "f14aa8caa7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the treaty gave three of the six rivers to each country, as whole rivers (eastern Ravi, Beas, Sutlej to India; western Indus, Jhelum, Chenab to Pakistan)",
+     "result": "ok",
+     "source": "https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank ; https://grokipedia.com/page/Indus_Waters_Treaty",
+     "note": "World Bank: 'allocates the Western Rivers (Indus, Jhelum, Chenab) to Pakistan and the Eastern Rivers (Ravi, Beas, Sutlej) to India', and 'allows each country certain uses on the rivers allocated to the other'. 'Whole' reads as whole rivers rather than split flows; the context's limited uses keep it honest."
+    },
+    {
+     "claim": "Wrong choices: half of every river's flow; upper reaches to India and lower to Pakistan; shares set by farmland",
+     "result": "ok",
+     "source": "https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank",
+     "note": "None describes the treaty: it divides rivers, not flows or reaches. India's run-of-river use on the western rivers is a limited use, not an allocation of the upper reaches."
+    },
+    {
+     "claim": "Nine years of talks, with the World Bank's help; signed by India and Pakistan in 1960",
+     "result": "ok",
+     "source": "https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank ; https://grokipedia.com/page/Indus_Waters_Treaty",
+     "note": "Signed 19 September 1960 at Karachi (Grokipedia); 'after nine years of negotiations' with World Bank help (World Bank)."
+    },
+    {
+     "claim": "The rivers flow down from Tibet, the Himalaya and the mountains of Kashmir",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indus_River ; https://en.wikipedia.org/wiki/Sutlej ; https://en.wikipedia.org/wiki/Jhelum_River",
+     "note": "The Indus ('ultimate source ... in Tibet') and the Sutlej (near Lake Rakshastal in Tibet) rise in Tibet; the Jhelum rises at Verinag in the Kashmir Valley; the Chenab, Ravi and Beas in the Himalaya."
+    },
+    {
+     "claim": "Kashmir, a region that three countries each administer in part",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kashmir",
+     "note": "Wikipedia: 'now administered by three countries: China, India, and Pakistan'. Neutral wording as the lead's notes require."
+    },
+    {
+     "claim": "The Punjab's Persian name means 'five waters'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Punjab",
+     "note": "From Persian panj 'five' and ab 'water'; the five rivers the Jhelum, Chenab, Ravi, Sutlej and Beas (as the context lists)."
+    },
+    {
+     "claim": "Context: the western rivers carry about four-fifths of the system's water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_Waters_Treaty",
+     "note": "Grokipedia: Pakistan's share about 80 per cent of the system's flow (Wikipedia gives 80, elsewhere 84)."
+    },
+    {
+     "claim": "Context: each country allowed some uses of the other's rivers, such as power stations that let the water run on",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_Waters_Treaty ; https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank",
+     "note": "Grokipedia: limited Indian use of the western rivers 'such as run-of-river hydropower'."
+    },
+    {
+     "claim": "No stem or context depends on the treaty's present standing; nothing reads as a verdict",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_Waters_Treaty",
+     "note": "India has held the treaty 'in abeyance' since April 2025 and arbitration rulings followed in 2025 (Grokipedia). The stem asks how the treaty, signed in 1960, shared out the rivers (past tense) and the context speaks only of what it gave: it survives any change in the treaty's standing and takes no side."
+    }
+   ]
+  },
+  "8fc1e213de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Atatürk Dam is the centrepiece of the Southeastern Anatolia Project",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atatürk_Dam ; https://en.wikipedia.org/wiki/Southeastern_Anatolia_Project",
+     "note": "Wikipedia: 'the centerpiece' of GAP; GAP's own article labels it 'Centerpiece of the project' (2,400 MW). Grokipedia calls it Türkiye's largest hydroelectric plant. Note: Wikipedia says its reservoir is only 'the third largest in Turkey', so no stem or context should call its lake the largest (none does)."
+    },
+    {
+     "claim": "The Euphrates crosses south-eastern Türkiye (Turkey) and flows on into Syria and Iraq",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atatürk_Dam",
+     "note": "Name form Türkiye (Turkey) as the lead's notes write it, bracketed at first use."
+    },
+    {
+     "claim": "Türkiye planned 22 dams in the Euphrates and Tigris basins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southeastern_Anatolia_Project",
+     "note": "'22 dams and 19 power plants'; 14 on the Euphrates, 8 on the Tigris."
+    },
+    {
+     "claim": "Two tunnels, each about 26 km long, carry its water to the cotton fields of the Harran plain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atatürk_Dam ; https://grokipedia.com/page/Atatürk_Dam",
+     "note": "Şanlıurfa tunnels, each 26.4 km (Wikipedia) or 26.5 km (Grokipedia); cotton on about 90 per cent of the irrigated area (Wikipedia), over 96 per cent by 2002 (Grokipedia)."
+    },
+    {
+     "claim": "Stated positions: Türkiye says its dams steady the rivers for everyone downstream; Syria and Iraq accuse it of cutting the flow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atatürk_Dam ; https://en.wikipedia.org/wiki/Atatürk_Dam",
+     "note": "Grokipedia: Turkey maintains regulated releases prevent seasonal floods and droughts, benefiting all riparian states; Syria and Iraq say Turkish dam operations have reduced the Euphrates' flow. Each attributed, no verdict."
+    },
+    {
+     "claim": "Wrong choices: the Keban, Karakaya and Birecik dams are other dams on the Euphrates in Türkiye (not the centrepiece; no Harran tunnels)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Keban_Dam ; https://en.wikipedia.org/wiki/Karakaya_Dam ; https://en.wikipedia.org/wiki/Birecik_Dam",
+     "note": "Keban (Elazığ, 1966-1974, built before GAP, now part of it); Karakaya (completed 1987); Birecik (2000). All on the Euphrates in Turkey."
+    },
+    {
+     "claim": "Context: finished in 1990; its lake covers about 817 square km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atatürk_Dam",
+     "note": "Built 1983-1990; reservoir 817 km2."
+    },
+    {
+     "claim": "Context: as the lake began to fill in January 1990, Türkiye held back the whole river for a month, and Syria and Iraq protested",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atatürk_Dam ; https://grokipedia.com/page/Atatürk_Dam",
+     "note": "Wikipedia: Turkey stopped the Euphrates' flow for about a month to fill the reservoir; Syria and Iraq 'protested vehemently'. Grokipedia gives the cut inconsistently (about 75 per cent in one section), so 'about a month' and 'held back the river' are safe; 'the whole river' rests on Wikipedia."
+    }
+   ]
+  },
+  "f682bf6b72": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: dams across the Mekong's main stream stand only in China and Laos",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mekong ; https://grokipedia.com/page/Mekong ; https://www.mrcmekong.org/our-work/topics/hydropower/",
+     "note": "Wikipedia: 'Of the Mekong's HPPs, 15 are located on the Mekong mainstream. Of these, 13 are in China, and two in Laos.' MRC: 12 operational mainstream dams in China. Neither source names a mainstream dam in Thailand or Burma (Myanmar) (Thailand's Pak Mun is on the Mun, a tributary)."
+    },
+    {
+     "claim": "The Mekong flows through or along six countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mekong",
+     "note": "China (Lancang), Myanmar, Laos, Thailand, Cambodia, Vietnam."
+    },
+    {
+     "claim": "China (upstream) says it has let out extra water to help its neighbours through droughts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mekong",
+     "note": "Grokipedia: Foreign Minister Wang Yi's February 2020 claim of increased outflows to aid neighbours (which Grokipedia says 2019 data contradict). Attributed as China's claim: no verdict keyed."
+    },
+    {
+     "claim": "Laos sells most of its power abroad and is called the battery of Southeast Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Energy_in_Laos ; https://grokipedia.com/page/Mekong",
+     "note": "Wikipedia: '75% of the electricity generated in Laos is exported', hence 'battery of Southeast Asia' (elsewhere 'an estimated two-thirds of its hydropower'): 'most' holds."
+    },
+    {
+     "claim": "Cambodia and Vietnam, downstream, complained about the first dam on the lower river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xayaburi_Dam",
+     "note": "Xayaburi is 'the first of the 11 dams planned on the lower Mekong'; work was suspended in 2012 'after complaints from downstream Cambodia and Vietnam'."
+    },
+    {
+     "claim": "Wrong choices: China and Thailand; Burma (Myanmar) and Laos; Burma (Myanmar) and Thailand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mekong",
+     "note": "Each includes a country with no mainstream dam. (Not a fact error: two of the three wrong choices carry the only bracketed names; the lead flagged a lone bracketed choice as a tell elsewhere, so the judge may weigh it.)"
+    },
+    {
+     "claim": "Context: China's first dam across it, Manwan, opened in 1995; about a dozen more since",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Manwan_Dam ; https://grokipedia.com/page/Mekong",
+     "note": "Wikipedia: opening date 1995, 'the first dam to be built across the Lancang (Mekong) River'; Grokipedia gives 1996 for completion. 13 Chinese mainstream dams (Wikipedia) or 12 operational (MRC): 'about a dozen more' holds."
+    },
+    {
+     "claim": "Context: Laos opened the Xayaburi Dam in 2019, and Thailand buys nearly all its power",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xayaburi_Dam",
+     "note": "Commercial operation 29 October 2019; Thailand's EGAT agreed to buy 95 per cent of its electricity."
+    },
+    {
+     "claim": "Context: Burma (Myanmar) and Thailand border stretches of the river but have built no dam across its main stream",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mekong ; https://grokipedia.com/page/Mekong",
+     "note": "Neither page names a mainstream dam in either country."
+    }
+   ]
+  }
  },
- "unit_notes": ""}
+ "unit_notes": ""
+}
