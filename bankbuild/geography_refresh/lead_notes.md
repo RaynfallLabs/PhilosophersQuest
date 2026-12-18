@@ -1064,3 +1064,4 @@ stays the place. T4 stays about 72% US ("keep it").
   hold. For Brandon's report: Basra's US standard name is "Al Başrah"
   (unconfirmed for "Basra"); Grokipedia's Lingua Franca page carried
   reader-addressed text (not followed).
+- Revise (hard climates/cities/languages): the Underground City question now keys Montreal (no Mount Royal); the primate city keys Bangkok (against Sydney, São Paulo, Shanghai; no Krung Thep). Grokipedia's Primate city page carried reader-addressed text (not followed).

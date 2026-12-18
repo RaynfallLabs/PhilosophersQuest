@@ -1,12 +1,17 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "0ef1c8dd78": {
+  "733a50cd46": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=509 jaccard=1.00"
+   ],
    "info": [],
-   "flag": []
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"bangkok\""
+   ]
   },
   "b8939c02a1": {
    "fail": [],
@@ -46,7 +51,7 @@
    "info": [],
    "flag": []
   },
-  "84e0dd6d5f": {
+  "6dbf2497c9": {
    "fail": [],
    "warn": [],
    "info": [],
