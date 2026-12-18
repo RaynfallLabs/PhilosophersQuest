@@ -1,0 +1,134 @@
+{
+ "unit": "the-grid-at-full-depth",
+ "questions": {
+  "c4fdcb4066": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'bound down Australia's coast and across the stormy Bass Strait to Tasmania' beside the Sydney to Hobart race hands over T2 australia's key (the island Hobart stands on: Tasmania).",
+     "fix": "'bound down Australia's south-east coast and across the stormy Bass Strait' (no Tasmania), as the fact-check proposes."
+    }
+   ]
+  },
+  "a1a847d339": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The hook (a subtropical garden, flower farms) partly fits two wrong choices too (the Isle of Wight's Ventnor Botanic Garden; the Channel Islands' growers), so a student who knows those may stray; the wreck decides, so the key holds. The stem claims no proven cause, as the dispute requires.",
+     "fix": "Optional: name the garden so the hook is Scilly's own: 'known today for Tresco Abbey Garden's subtropical plants and for farms that pick scented narcissi from late autumn'."
+    }
+   ]
+  },
+  "4f32744f04": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'By measuring how high the Sun stood at noon' is ruled out by the stem's own question ('How could a watch like H4 tell ...?'): a watch cannot measure the Sun's height. Only three choices stay live, and the key is the only one that brings in a second, far-off clock, which the 'five seconds out' setup already points to.",
+     "fix": "Stem ends: 'Navigators could already find their latitude at sea. What did a sea watch like H4 let them compare to find their longitude?' Choices, all comparisons: 'The ship's noon with the time at home' (key), 'The noon Sun's height with its height at home', 'The ship's hours of daylight with those at home', 'The ship's speed with the speed of the current'. Adjust the context's last sentence to match."
+    }
+   ]
+  },
+  "01bee85114": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'None, not even the equator' is dead: the stem has just defined a great circle as one centred on the Earth's centre, and the equator plainly is.",
+     "fix": "Replace it with 'The equator and the Arctic and Antarctic Circles' (named 'Circles', a real mix-up)."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "With the definition in the stem, a reader who pictures the globe can reason to the key; that reasoning is the 9th-grade grid skill itself, so it may stand. Great-circle routes stay map-projections' keys: nothing here touches New York to Tokyo.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "3bfb2fc373": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Within the unit, the Antipodes Islands question (0948eaac07) primes this one for a player who meets it first: its stem puts islands south-east of New Zealand opposite a European city, and its context says the British call Australia and New Zealand 'the Antipodes'.",
+     "fix": "Drop the last context sentence of 0948eaac07 ('The British call far-off Australia and New Zealand ...')."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Spain's antipodes fall in and around New Zealand'; the Canary Islands' antipodes lie in the open Pacific near Norfolk Island (fact-check).",
+     "fix": "'Mainland Spain's antipodes fall in and around New Zealand'."
+    }
+   ]
+  },
+  "0948eaac07": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "London stands out to a guesser as the capital of the country whose sailors charted New Zealand's seas; Lisbon is the live trap (Iberia's antipodes lie by New Zealand). The key holds.",
+     "fix": "None needed beyond the context trim noted at 3bfb2fc373."
+    }
+   ]
+  },
+  "3c3047e62b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the pole has wandered north and west' from Canada's Arctic coast rules out Norway and Iceland, which lie east of Canada on the Atlantic side, so the pick is Alaska or Siberia.",
+     "fix": "Stem: 'Since then the pole has wandered across Canada's Arctic islands and out over the frozen Arctic Ocean. Toward which land has it been drifting this century?' Swap Norway for Greenland, Canada's Arctic neighbour (choices: Siberia, Alaska, Greenland, Iceland)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'in 2013 the two lay about 800 km apart'. NOAA's own pole model puts them about 450 km apart in 2013; 800 km was around 2004-05 (fact-check).",
+     "fix": "'in 2025 the two lay about 470 km apart' (NOAA), or no figure ('several hundred kilometres apart')."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'the spot that compass needles point toward' sharpens a simplification: needles point only roughly toward it.",
+     "fix": "'the spot that compass needles roughly point toward'."
+    }
+   ]
+  },
+  "6e445cf3bb": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "'along the prime meridian that a steel strip marks across the courtyard' hands over T1 the-globe-and-its-great-lines' key (which line the Greenwich strip marks).",
+     "fix": "'along the line that a steel strip marks across the courtyard'; 'zero longitude' in the next sentence carries the meaning."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: the telescope 'George Airy set up in 1851'; it was installed in 1850 and first used in 1851 (fact-check).",
+     "fix": "'the telescope George Airy installed in 1850' (or 'put to work in 1851')."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'has shone ... since 1999': the laser's present operation was not confirmed (fact-check).",
+     "fix": "'A green laser first shone north across the London night sky in 1999 from the Royal Observatory at Greenwich, along the line ...'."
+    }
+   ]
+  },
+  "f917e8930f": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nine questions, maps 7 and places 2 as planned, each on a different fact across the scope (minutes and the nautical mile, Scilly, H4, the equator as the one great-circle parallel, two antipodes, the magnetic pole, the GPS zero, the Paris meridian). Ruling 4 holds: no latitude or longitude degree figure anywhere ('each degree is divided into sixty minutes' numbers no line). The Scilly stem claims no proven cause; the Longitude Act sits in a context only; great-circle routes stay map-projections'. The two antipodes questions are different facts but lean on each other: trim the London question's last context sentence. The lead's fixes ride on the fact-check: no 'to Tasmania', the poles about 470 km apart in 2025 or no figure, compass needles 'roughly', Airy's telescope 1850, the GPS stem not naming the strip's line. No singular they; the banned island named nowhere; no bracketed choices."
+}

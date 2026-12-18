@@ -13,7 +13,7 @@
     "Ash from the burned trees slowly poisons its soil",
     "The hot sun turns its soil too salty for crops"
    ],
-   "context": "Rainforest soils are mostly old and poor: much of the forest's store of nutrients is held in its plants, the ash of the burned trees feeds the first crops, and the heavy rains soon leach what is left out of the soil. Salt builds up in the soils of dry lands, where more water evaporates than rain brings, and rain washes it out. In the hills of north-east India this way of farming is called jhum.",
+   "context": "Rainforest soils are mostly old and poor: much of the forest's store of nutrients is held in its plants, the ash of the burned trees feeds the first crops, and the heavy rains soon leach what is left out of the soil. Salt builds up in the soils of dry lands, where more water evaporates than rain brings, while in rainy lands the rain washes it out. In the hills of north-east India this way of farming is called jhum.",
    "facts": [
     "F1",
     "F2",
@@ -192,10 +192,6 @@
   }
  ],
  "revised": {
-  "15aedd8de2": {
-   "old_hash": "1dee87340f",
-   "why": "Judge (medium) and the lead: 'sow their crops in the ash' undercut the ash choice, and the floods choice was weak. The stem now says 'plant their crops'; the floods choice is replaced by a second false story about what is in the soil, salt (salt builds up where evaporation exceeds rain, F24), so the key is not the lone choice about the soil's make-up. Key unchanged."
-  },
   "a993aa4ac6": {
    "old_hash": "a993aa4ac6",
    "why": "Judge (medium, lane), fact-check note and the lead: 'from about June to October' sat beside T3 wet-and-dry-lands' keyed 'June to September'; the context now says 'in the summer rains', and the Cure Salée line names no month. The gathering place is still not called an oasis (judge low). Stem, key and choices unchanged."
@@ -219,6 +215,10 @@
   "f5966d0830": {
    "old_hash": "0ffa0ea2fc",
    "why": "Fact-check error, judge (medium) and the lead: the context ran Mountain Pass's two facts together; they are now parted (70 percent until the early 1980s; it led the world's output into the late 1980s, F27). Judge low: 'In which region of China' (two autonomous regions against two provinces) became 'In which part of China'. Key and choices unchanged."
+  },
+  "15aedd8de2": {
+   "old_hash": "1dee87340f",
+   "why": "Judge (medium) and the lead: 'sow their crops in the ash' undercut the ash choice, and the floods choice was weak. The stem now says 'plant their crops'; the floods choice is replaced by a second false story about what is in the soil, salt (salt builds up where evaporation exceeds rain, F24), so the key is not the lone choice about the soil's make-up. Key unchanged. recheck: the washing happens in wet lands, not dry ones"
   }
  },
  "added": {},

@@ -5,7 +5,7 @@
    "tier": 5,
    "topic": "industry-development-and-trade",
    "strand": "people",
-   "question": "Norway, which pumps oil and gas from under the North Sea, stands near the top of the Human Development Index, and Niger, a land mostly of Sahara, stands near the bottom. A team led by the Pakistani economist Mahbub ul Haq built the index for the United Nations Development Programme in 1990, scoring every country from 0 to 1. Which three things does it measure?",
+   "question": "Norway, which pumps oil and gas from under the North Sea, stands near the top of the Human Development Index, and Niger, a land mostly of Sahara, stands near the bottom. A team led by the Pakistani economist Mahbub ul Haq built the index for the United Nations Development Programme in 1990, scoring nearly every country from 0 to 1. Which three things does it measure?",
    "answer": "Health, schooling and income",
    "choices": [
     "Health, schooling and income",
@@ -176,10 +176,6 @@
   }
  ],
  "revised": {
-  "3d2be47dfb": {
-   "old_hash": "3d2be47dfb",
-   "why": "Judge (medium) and the lead: the wrong choices converged on the key ('income' in three, 'schooling' in two) and 'Health' stood only in the key. Now every word of the key and of 'Income, happiness and freedom' stands in exactly two choices, so counting shared words finds no single choice, and 'Health' appears in a wrong choice too; the context lists what the index leaves out (F2). Stem and key unchanged."
-  },
   "25c15bdec0": {
    "old_hash": "22ba1f08ce",
    "why": "Judge (medium, reveal-staging), fact-check error and the lead: the 1970 farm line moved to the context; the question now asks how the workers are divided today, with four live splits, two leaning to services and two to industry, mirror images of one another; the context's farm share is 'about one in twenty' (ILO 5.2%, 2024; F33), not 'under'. Same fact keyed: services about seven in ten."
@@ -203,6 +199,10 @@
   "473cd53b5a": {
    "old_hash": "44ff56a330",
    "why": "Judge (medium) and the lead: 'By highway through China's own provinces' was dead beside a project list abroad; it is replaced by an overland route abroad, the highway over the Karakoram to Pakistan, one of the belt's six corridors (F36), so it stays wrong for the road. Judge low (framing): 'more than 150 countries', a count that moves with the news, became 'many countries'. Key unchanged."
+  },
+  "dbb594253f": {
+   "old_hash": "3d2be47dfb",
+   "why": "Judge (medium) and the lead: the wrong choices converged on the key ('income' in three, 'schooling' in two) and 'Health' stood only in the key. Now every word of the key and of 'Income, happiness and freedom' stands in exactly two choices, so counting shared words finds no single choice, and 'Health' appears in a wrong choice too; the context lists what the index leaves out (F2). Stem and key unchanged. recheck: a few countries, such as Monaco, are not scored"
   }
  },
  "added": {},

@@ -1,0 +1,109 @@
+{
+ "unit": "time-zones-and-the-date-line",
+ "questions": {
+  "eece24dab0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer is worked out by arithmetic from the stem, not known. The stem says Kiritimati was nearly a day behind the capital's islands until Kiribati moved it onto the capital's date, and that it lies due south of Honolulu, so 'same hour, a day later' follows from the stem's own words (and from T4 time-zones' context: the zones either side of the line keep the same clock time a day apart). The unit's own fact, Kiribati's 1995 move, is handed over rather than tested.",
+     "fix": "Move the 1995 move to the context and let the reader supply it: 'Kiritimati (Christmas Island), in Kiribati, often called the largest coral atoll on Earth by land area, lies about 2,160 km south of Honolulu, in the middle of the Pacific. When it is noon on a Tuesday in Honolulu, what time is it on Kiritimati?' 'Noon on Tuesday' then becomes the live trap."
+    }
+   ]
+  },
+  "efedaf74bc": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "American Samoa, the natural trap, is weakened for some readers: T1 where-the-united-states-lies' Guam context says American Samoa lies just east of the line, and a US territory is unlikely to call Australia and New Zealand its biggest partners. Tonga and Fiji stay live, so the key holds.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "324cecda44": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Re-asks T4 time-zones' key: T4 keys that crossing the date line westward sets the date a day ahead (its context: the zones either side keep the same clock time a day apart). Big Diomede is Russia's, so plainly the western island, and T4's fact gives 'ahead' at once; the T5 depth (the gap is 21 hours, not 24) never decides.",
+     "fix": "Let the gap decide, with a winter day in the stem: 'On a winter's day, how far ahead of Little Diomede's clocks do Big Diomede's run?' Choices: '21 hours', '24 hours', '23 hours', '12 hours'. Context: Big Diomede keeps Kamchatka Time, 12 hours ahead of world time, and Alaska's clocks run 9 hours behind world time, so 21 hours (20 in summer); hence Tomorrow Island and Yesterday Island (F13, F14)."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The two 'About an hour' choices are dead once the stem says the International Date Line runs between the islands: the line's own name says the date changes there.",
+     "fix": "As above: four choices of hours near a full day."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem restates T4 alaska-and-hawaii's key (two islands under 4 km apart in the Bering Strait, the border between them, an Iñupiat village on the American one); a higher tier restating a lower key, as the lead lets stand.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "a689fa5b59": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6208b0f40d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the winter sun can rise as late as about 10 in the morning by that clock' lets a reader work out the gap: a winter sunrise normally comes near 8, so about two hours, and the half-hour and one-hour choices die.",
+     "fix": "Keep the 10 o'clock sunrise for the context; the stem says only 'the sun rises and sets far later by that clock than in Beijing'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Beijing's time is the one official clock for all of China' states T4 time-zones' key (China keeps one zone), and 'the vast region at China's far west' leans on T3 china's Xinjiang key. Both are higher-tier restatements the lesson needs; Xinjiang is named as a region of China with no comment, as the lead asks.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "7fa5f6bc24": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Counting all its lands overseas' rules out Russia, the strongest wrong choice (eleven zones, none overseas), for a careful reader; and 'the Pacific islands it governs' sits close to T5 the-ocean-floor's France stem (islands across the oceans), though no island is named and the United States and Britain govern Pacific islands too.",
+     "fix": "'Counting every land it governs, its clocks run in twelve time zones, more than any other country's.'"
+    }
+   ]
+  },
+  "4874e5d054": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "68c7c7b6e6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Every line of longitude meets at the pole' states T2 latitude-and-longitude's key (the South Pole race crosses all of them): a higher-tier restatement the question needs.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "a985c66cdd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The payload is a wartime law and its date (who first kept daylight saving across a nation, 30 April 1916, to save coal): history's lane under the adjacency guard, and the stem carries no hook about Germany as a place; the country is reached only through the event.",
+     "fix": "Re-key onto a place whose clock rule is the wonder, with its hook: the first towns anywhere to set their clocks ahead for summer, Port Arthur and Fort William on Lake Superior's north shore (1 May 1908, F31), now one city, Thunder Bay, Ontario (source the merger and the BGN form). Or drop the question and let the unit stand at eight."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, maps 7 and places 2 as planned; each scope oddity has a question (Kiribati's move inside the Kiritimati one; UTC in contexts only, as the lead allowed). Ruling 4 holds: no degree figure anywhere, clock offsets only. Xinjiang is named as a region of China with no comment; the banned island named nowhere; no singular they; no bracketed choice (Kiritimati (Christmas Island) stands in a stem only). The T4 split is the weak point: the Kiritimati and Diomede questions both fall to T4 time-zones' key (west across the line is a day ahead at the same clock time, which T4's context says outright), so each needs its T5 depth to decide (Kiribati's bent line; the 21-hour gap). Samoa's context ('a calendar day apart') also primes the Diomede question. The Germany question is a law-and-date payload with no place hook."
+}

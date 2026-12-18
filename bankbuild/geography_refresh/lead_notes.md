@@ -1135,3 +1135,7 @@ stays the place. T4 stays about 72% US ("keep it").
   (Steinberg's cover), Agloe (the copyright trap), Sandy Island, the
   international body's 2020 decision to mark seas by number. GNIS "Beaver
   Kill" unchecked.
+- Recheck (faiths / farming / industry): all 20 revised pass. Lead trims: the
+  HDI stem "nearly every country" (Monaco and North Korea unscored); the
+  salt context's washing moved to rainy lands. The Zollverein's 1.7 million
+  visitors rests on Grokipedia alone (in the context only).
