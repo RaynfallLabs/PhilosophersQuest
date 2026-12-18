@@ -752,3 +752,14 @@ stays the place. T4 stays about 72% US ("keep it").
   different places (judge to weigh). Grokipedia's Tug Hill and Dixie Alley
   pages carried reader-addressed text (not followed).
 - **For the US climates judge/revise:** T3 climate-regions keys humid subtropical (Tokyo's tsuyu) and humid continental (Harbin's ice festival) as type names; T4 should re-key its Atlanta and Chicago questions to the place or region (the Southeast, the Midwest), or ask the reason, so the same type-name answer is not drilled twice.
+- **T4 alaska-and-hawaii keys:** Hubbard Glacier, the Brooks Range, Valdez,
+  the Aleutian Islands, the Diomede Islands, Utqiaġvik (Barrow), Mauna Kea (by
+  its height from the sea floor), Mauna Loa, Haleakalā, Waimea (Canyon).
+  Utqiaġvik's dark winter moved off T5 what-decides-a-climate's scope.
+  Grokipedia's Brooks Range, Denali and Diomede pages carried reader-addressed
+  text (not followed).
+- **Hawaiian marks (for the sweep and Brandon's report):** GNIS writes
+  Haleakalā, Kīlauea, Kauaʻi, Island of Hawaiʻi, Utqiaġvik; the T1-T2 units
+  write Kauai, Kilauea, Hawaii without marks. The live bank already carries
+  the ʻokina (23 lines), so the font draws it. Decide one form at the sweep:
+  the GNIS form for features (the state stays Hawaii, its legal name).
