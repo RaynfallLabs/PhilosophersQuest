@@ -944,3 +944,9 @@ stays the place. T4 stays about 72% US ("keep it").
 - Earth-shakes fact-check: the 2023 quakes did not 'begin' on the East Anatolian Fault (say it broke along hundreds of km); Aneyoshi's stone stands below the houses, up from the harbour; Tilly Smith saw the froth and the sea coming in (no 'draw back'); Lituya Bay's length dropped or ranged; Silfra worded cautiously (the park calls 'Silfra is the plates' rift' a misconception).
 - River-basins fact-check: drop the Amazon basin's country count; the Okavango's flood spreads 'two or three times' its usual size.
 - For Brandon's report (landforms/earth revise): GNIS unreachable for Tracy Arm and Resurrection Bay; GNS lists Hvalfjörður as 'Hvalfjordhur'; Independence Fjord's length conflicts (unused).
+- **T5 ocean-floor keys:** the Challenger Deep, Zealandia, Sumatra, Java and
+  Borneo (the Sunda Shelf), a deep canyon (Nazaré), the Saltstraumen, the
+  high seas' nodules, the Gulf of Corryvreckan, Point Nemo, France (its
+  exclusive economic zone). For Brandon's report: BGN standard names for the
+  Saltstraumen, the Gulf of Corryvreckan, the Nazaré Canyon and "the
+  Moskenstraumen"; no GNS entry for Zealandia, Point Nemo or the Sirena Deep.
