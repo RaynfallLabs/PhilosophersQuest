@@ -878,3 +878,5 @@ stays the place. T4 stays about 72% US ("keep it").
   Caprivi Strip and Wakhan Corridor are GNS variant names only, for
   Brandon's report.
 - time-zones Greenwich stem trimmed of France's Paris zero line (T5 grid keys it). Recheck notes let stand: T1 Guam's new day hints the date line's direction (different key); T4 currents' Levanter 'an east wind'; T3 wet-and-dry's Maghreb 'Africa's north-west'. Olive line: English Wikipedia's Olive page quotes Georges Duhamel.
+- Chokepoints fact-check: drop the Suez 'tens of centimetres' figure; the Yellow Fleet's two ships 'are said to have reached home under their own power' (all fifteen are named); the Ever Given: 'more than 400 ships waited' (some in the Bitter Lakes). For Brandon's report: Wikipedia says Hormuz was declared closed on 2 March 2026; the stem gives the EIA's 2024 share as a dated figure and mentions no closure.
+- **Taiwan:** named only in T5 contested-places (the stop page told Brandon it names Taiwan with each claim attributed); no other unit names or implies it.
