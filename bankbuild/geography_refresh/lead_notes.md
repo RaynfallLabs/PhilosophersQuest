@@ -830,3 +830,4 @@ stays the place. T4 stays about 72% US ("keep it").
   the Hopi Reservation (Arizona's rule), one zone (China), half an hour
   (India from Pakistan). Grokipedia's Time in Florida page carried
   reader-addressed text (not followed).
+- b928's card writer noted T4 stems naming lower-tier answers (Galveston with the 1900 hurricane, Bar Harbor beside Acadia, Omaha on the Missouri): higher tier restating lower keys, let stand.
