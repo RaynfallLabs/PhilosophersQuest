@@ -834,3 +834,11 @@ stays the place. T4 stays about 72% US ("keep it").
 - Time zones revise (from its fact-check): 'most of the panhandle' keeps Central; China 'officially keeps' Beijing time; drop 'at once' at the date line; the date line's place is already said in T1 globe and T3 cold-ends contexts (weigh the key); the Hopi stem's Navajo Nation reach into Utah and New Mexico is the first-nations unit's planned key; Wagah's US spelling unconfirmed.
 - Cochabamba's statue is 'the Cristo de la Concordia' everywhere (T1 wonders context changed from 'Christ of Peace'). Borders: Musandam re-asked as the road's route ('Through ...' choices); Lake Constance re-keyed to its three shore countries; Pheasant Island to how Spain and France share it. Surveying: Kangchenjunga dropped (T3's ranking gave it away); Ordnance re-keyed to Kent; Gauri Sankar is the US spelling.
 - Recheck trims (b929): Lake Constance border agreed 'only off Konstanz and in the smaller Untersee'; the Ordnance Survey's first map (Kent, with part of Essex), so Devon replaces Essex as a wrong choice; T1 wonders context 'Christ of Peace (the Cristo de la Concordia)' since its choice is 'Christ of Peace'.
+- **T4 maps-today keys:** depth from overlapping war photographs (Nadar's
+  1858 balloon picture in the stem), Landsat (Landsat Island), at least four
+  satellites (McKinley's 2015 survey), GIS layers (Tomlinson's Canadian
+  system in the stem), the hurricane cone's meaning (Charley), Weckert's
+  second-hand phones, OpenStreetMap (Kibera), Missouri as the census centre
+  of population. T5 seeing-the-earth-from-above's scope was moved off Nadar,
+  the four satellites and Tomlinson (Boston 1860, Galileo/GLONASS/BeiDou, GIS
+  findings instead); T5 keeps Landsat's record and OpenStreetMap's Haiti map.
