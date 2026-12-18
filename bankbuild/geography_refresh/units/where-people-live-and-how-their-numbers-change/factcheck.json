@@ -1,0 +1,286 @@
+{
+ "unit": "where-people-live-and-how-their-numbers-change",
+ "questions": {
+  "b1cfeefda7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Bangladesh has more people per square km than any other country of over ten million people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Population_density",
+     "note": "Grokipedia: Bangladesh 'achieves 1,350 people per square kilometer among countries with populations exceeding 10 million'. Wikipedia's 2025 density table (UN data): Bangladesh 1,362 by land area, 9th of all places; every place above it (Macau, Monaco, Singapore, Hong Kong, Gibraltar, Bahrain, the Maldives, Malta) has under 7.5 million people; Taiwan 656, Rwanda 578, South Korea 530 (https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density). A record, but it holds by any year's figures (the next large country is at half the density)."
+    },
+    {
+     "claim": "Iowa about 146,000 square km; half the US in Iowa would be about as crowded as Bangladesh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iowa",
+     "note": "Iowa 145,747 square km total. US 331.4 million (2020 census), 341.8 million (2025 estimate; https://en.wikipedia.org/wiki/Demographics_of_the_United_States): half is about 171 million, so about 1,170 to the square km of Iowa. Bangladesh: 1,165 (Wikipedia infobox, total area 148,460 square km) to 1,362 (land only). 'About as crowded' holds."
+    },
+    {
+     "claim": "Wrong: India (about 440), the Netherlands (about 540), Japan (about 340)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+     "note": "India 441, Netherlands 541, Japan 340 (2025 table, UN data, by land area); all far below Bangladesh."
+    },
+    {
+     "claim": "Context: 'about 170 to 180 million people into about 148,000 square km, some 1,300 or more to each square km'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Bangladesh",
+     "note": "The parts are each sourced (169.8 million at the 2022 census, 179.3 million in 2026; 148,460 square km total; 1,350-1,362 per square km by land area, 130,170 square km), but together they do not divide: 170-180 million in 148,000 square km is about 1,150 to 1,220 (Wikipedia's infobox gives 1,165). Fix: 'some 1,150 to 1,350 to each square km (the higher figure counts dry land only)', or 'about 130,000 square km of land, some 1,300 or more to each'."
+    },
+    {
+     "claim": "Context: only small places such as Singapore and Bahrain are more crowded",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+     "note": "Singapore 8,290 (6.1 million people), Bahrain 2,034 (1.6 million). Monaco (T2 southern-europe's key) is not named: good."
+    }
+   ]
+  },
+  "9db878d0ec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mongolia, fewer people per square km than any other independent country (about two)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongolia",
+     "note": "Wikipedia: 'the world's most sparsely populated sovereign state'; Grokipedia Population density: 'the lowest density among sovereign states at about 2.1'; Wikipedia's 2025 table: 2.2. Western Sahara also shows 2.2 but is a disputed territory, not an independent country; Greenland (0.026) is part of the Kingdom of Denmark, as the context says."
+    },
+    {
+     "claim": "A country of grassland, mountains and desert; about half its people live in its capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongolia",
+     "note": "'grassy steppe, mountains to the north and west, and the Gobi Desert to the south'; Ulaanbaatar 'home to roughly half of the country's population'. (T3 china's final Ulaanbaatar stem also says 'nearly half of its country's people live in the city'; no key is handed over, since T3 keys the city as the coldest capital.)"
+    },
+    {
+     "claim": "Wrong: Kazakhstan (nearly eight), Australia (about three and a half), Namibia (about three)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+     "note": "2025 table: Kazakhstan 7.6, Australia 3.5, Namibia 3.3; all above Mongolia's 2.2."
+    },
+    {
+     "claim": "Context: about 3.5 million people on some 1.56 million square km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mongolia",
+     "note": "Area 1,564,116 square km; 3,591,120 (2025 estimate; the density table's UN figure 3,475,540). 'About 3.5 million' holds."
+    }
+   ]
+  },
+  "6c7cd37e00": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about eleven years from the seventh billion to the eighth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Day_of_Eight_Billion",
+     "note": "UNFPA marked 31 October 2011 as the Day of Seven Billion (https://en.wikipedia.org/wiki/Day_of_Seven_Billion) and the UN 15 November 2022 as the Day of Eight Billion: 11 years; Wikipedia's table gives 11. Grokipedia's Day of Eight Billion page says 'just 11 years' in its intro and 'about 12 years' in its body, and the UN's own 2022 summary (which may say 12) refused every fetch (403). The other choices (5, 25, 50) are far from either, so the question holds. To be safe the reviser may ask 'How long after the United Nations' Day of Seven Billion did this day come?', which is 11 years by the two marked dates."
+    },
+    {
+     "claim": "One billion around 1804; the second 123 years later, in 1927",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/World_population",
+     "note": "Milestones table (Worldometers estimates): 1804, 1927, 123 years elapsed; Grokipedia: one billion 'around 1804'."
+    },
+    {
+     "claim": "The UN marked 15 November 2022 as the day the world passed 8 billion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Day_of_Eight_Billion",
+     "note": "'designated by the United Nations as the approximate day when the world population reached eight billion people'; UNFPA's 8 billion page: 'On 15 November ... the world population reaches 8 billion' (https://www.unfpa.org/8billion)."
+    },
+    {
+     "claim": "The Philippines named a baby girl born in Manila that day its symbolic eight billionth person",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Day_of_Eight_Billion",
+     "note": "Wikipedia: the Philippines' Commission on Population and Development chose Vinice Mabansag, a baby girl born in Manila. Grokipedia: born 1:59 a.m., 15 November 2022, in Manila's Tondo district."
+    },
+    {
+     "claim": "Context: billions came faster through the 1900s; growth slowing; ninth billion expected about 2037",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/World_population",
+     "note": "Gaps 123, 33, 14, 13, 12, 12, 11 years; 'because the growth rate is slowing, it will take another 15 years to reach around 9 billion by 2037'. Grokipedia: 'nine billion around 2037'."
+    }
+   ]
+  },
+  "22fe627a64": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: India's death rate fell fast while its birth rate stayed high (1951-1981)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_India",
+     "note": "UN estimates (WPP 2024) in Wikipedia's table: crude death rate 22.7 (1950) to 13.8 (1980); crude birth rate 44.2 to 37.1. Grokipedia Demographics of India: 'death rate falls outpaced birth rate reductions'; fertility 'averaging over five children per woman into the 1970s'. Grokipedia's Demographic transition gives India's mortality '27 per 1,000 in 1951 to 16 per 1,000 by 1981' (another series; same picture)."
+    },
+    {
+     "claim": "Census: about 361 million (1951) and about 683 million (1981)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_India",
+     "note": "361,088,000 and 683,329,097; Grokipedia's table agrees (361 and 683 million)."
+    },
+    {
+     "claim": "India and China the only two countries of more than a billion people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/World_population",
+     "note": "India 1,445 million, China 1,417 million, then the United States at 346 million. Stated without saying which is larger (T3's key)."
+    },
+    {
+     "claim": "Wrong: 'Its birth rate and its death rate both fell fast'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_India",
+     "note": "The birth rate eased by about a sixth (44 to 37) while the death rate fell by about two-fifths (23 to 14); the birth rate stayed high. Fairly wrong."
+    },
+    {
+     "claim": "Wrong: birth rate rose fast; far more people moved in than out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_India",
+     "note": "The birth rate fell; the UN net migration rate stayed between about -0.4 and +0.5 per 1,000."
+    },
+    {
+     "claim": "Context: deaths fall first, births follow later; the second stage of the demographic transition",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Demographic_transition",
+     "note": "'Stage two ... is marked by a substantial decline in mortality rates while fertility rates remain high, leading to rapid population expansion'; 'death rates fall before birth rates adjust downward'."
+    }
+   ]
+  },
+  "a753f696ab": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Niger, the youngest country (half its people under about 15), with the broadest-based pyramid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_median_age",
+     "note": "Median age 15.2 (CIA 2024; UN 2020 also 15.2), the lowest of any country in every column. Grokipedia Demographics of Niger: about 46% under 15, fertility about 6.7-6.8, 'the highest worldwide', and 'a population pyramid characterized by a wide base ... and a rapid narrowing at higher ages' (it says 'one of the youngest'; the median-age table makes it the youngest). 'Broadest base of any' follows from the youngest median age and highest fertility; acceptable."
+    },
+    {
+     "claim": "Pyramid definition: bars by age, males on one side and females on the other, youngest at the bottom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Population_pyramid",
+     "note": "'arranged from the youngest groups at the bottom to the oldest at the top'; 'males typically on the left and females on the right'. Wikipedia Population pyramid agrees on the sexes and the expansive (wide-based) shape of high-birth-rate countries."
+    },
+    {
+     "claim": "Agadez, an old caravan town in Niger's desert north, around a mud-brick minaret some 27 m tall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agadez_Mosque",
+     "note": "Minaret 'some 27 meters (89 feet) tall', 'the tallest ever constructed of mud brick'. Wikipedia Agadez: 'lies in the Sahara desert', grew around trans-Saharan trade, salt caravans from Bilma; Grokipedia: north-central Niger, 27 m, banco (mud brick). The 'tallest' claim is not keyed: good."
+    },
+    {
+     "claim": "Wrong: Mali, Chad, Nigeria; context: Mali and Chad median ages between 16 and 17, Nigeria about 18 to 19, its larger neighbour to the south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_median_age",
+     "note": "Mali 16.4 (UN 16.3), Chad 16.7 (UN 16.6), Nigeria 19.3 (UN 18.1). Wikipedia Niger: bordered by Nigeria to the south (https://en.wikipedia.org/wiki/Niger)."
+    },
+    {
+     "claim": "Context: 'Niger, on the southern edge of the Sahara'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Niger",
+     "note": "Wikipedia: 'Over 80% of its land area lies in the Sahara'; its people live mostly in the south and west. Only its southern strip lies on the Sahara's southern edge, and the stem itself places Agadez in the desert north, so 'on the southern edge' misleads. Fix: 'Niger, more than four-fifths of it Sahara, with most of its people in the south,'."
+    }
+   ]
+  },
+  "c187a49ac7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: South Korea; in 2023 its women had on average about 0.72 children, the lowest of any country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_South_Korea",
+     "note": "Vital statistics table: 0.721 (2023); Grokipedia: '0.72 in 2023, the lowest globally'; Wikipedia: the world's lowest TFR as of 2024 (0.75). Dated to 2023, so it holds whatever later years bring (0.748 in 2024, 0.80 in 2025): the brief's timeless wording is met."
+    },
+    {
+     "claim": "About half its people live in and around its capital, on about an eighth of its land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seoul_Capital_Area",
+     "note": "Seoul metropolitan area: 50.002% of the people in 2020 (another passage 48.2%), 'about 12% of the country's area'. Grokipedia gives 50.9% at the 2025 census (fact sheet F19)."
+    },
+    {
+     "claim": "Context: first below one child per woman in 2018; deaths first outnumbered births in 2020; about 2.1 keeps a population steady",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_South_Korea",
+     "note": "TFR 1.052 (2017), 0.977 (2018); 'in 2020 the country recorded more deaths than births' (272,337 births, 304,948 deaths). Replacement about 2.1: Grokipedia's Demographic transition (stage four near replacement)."
+    },
+    {
+     "claim": "Wrong: Japan (context: about 1.15 in 2024), North Korea, Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_Japan",
+     "note": "Japan 1.20 (2023), 1.147 (2024). Neither North Korea, Japan nor Italy has half its people round its capital or a rate as low as 0.72. Framing: numbers only, no verdict on any policy."
+    }
+   ]
+  },
+  "31bafc94fc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Mussomeli stands in Sicily",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mussomeli",
+     "note": "'a town and comune in the province of Caltanissetta, Sicily, Italy'."
+    },
+    {
+     "claim": "A hill town below a castle of the 1300s perched on a crag of rock",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mussomeli",
+     "note": "Chiaramonte Castle (Castello Manfredonico) 'built in 1370', on 'a high crag, elevation 778 metres', 2 km outside the town (town at 650 m). Italian Wikipedia: inaugurated by Manfredi Chiaramonte in 1370."
+    },
+    {
+     "claim": "Losing people for decades as families move away; offers empty old houses for one euro to buyers who restore them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mussomeli",
+     "note": "Emigration 'created a depopulation problem'; 11,354 people in 2004, 9,705 on 31 August 2026 (ISTAT, https://it.wikipedia.org/wiki/Mussomeli); the town has sought buyers for empty homes in its centre (Telegraph, 'An Italian house for less than 1 euro'); listed under Sicilia on Case a 1 euro."
+    },
+    {
+     "claim": "Wrong: Sardinia, Calabria, Abruzzo",
+     "result": "ok",
+     "source": "https://casea1euro.it/",
+     "note": "Mussomeli is listed under Sicilia, not under those regions."
+    },
+    {
+     "claim": "Context: 'about thirty of the ninety or so towns on the one-euro scheme's own website in 2026 are Sicilian, more than in any other region'",
+     "result": "error",
+     "source": "https://casea1euro.it/chi-siamo/",
+     "note": "The counts hold (91 towns listed, 30 in Sicily, the most of any region: https://casea1euro.it/), but the site is not the scheme's own: it is a private, commercial portal run by its editor and developer as a personal project, and there is no single national scheme (each town runs its own). Fix: 'about thirty of the ninety or so towns listed on Case a 1 euro, a website that gathers them, in 2026 are Sicilian'. The count rests on this one site."
+    },
+    {
+     "claim": "Context: Sardinia, Calabria and Abruzzo have 'a handful' of such towns each",
+     "result": "ok",
+     "source": "https://casea1euro.it/",
+     "note": "On that site: Calabria 8, Sardinia 6, Abruzzo 6 (Campania 7). 'A handful' is loose for Calabria's eight; 'several' would fit all three."
+    }
+   ]
+  },
+  "b9b5003296": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Japan; adult nappies outselling babies' nappies by the mid-2010s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aging_of_Japan",
+     "note": "'Sales of adult diapers surpassed diapers for babies in 2014', citing Nippon.com (26 August 2014). The often-quoted 2011 (one maker's own sales) could not be checked; 'by the mid-2010s' holds on either date."
+    },
+    {
+     "claim": "The oldest people of any large country; half older than about 49",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_median_age",
+     "note": "Japan 49.9 (CIA 2024; UN 2020: 48.4, the highest in the UN column); only Monaco (56.9) is higher. Wikipedia Demographics of Japan: 'the second-highest median age in the world, behind Monaco'."
+    },
+    {
+     "claim": "Numbers falling since about 2010",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_Japan",
+     "note": "Peak 128.1 million in October 2008 (annual estimates) or 2010 (the lead); 'net population loss ... since 2010'. 'About 2010' holds."
+    },
+    {
+     "claim": "Context: nearly three in ten 65 or older; Italy about 48, Germany and Spain about 47",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aging_of_Japan",
+     "note": "29.4% aged 65 and over in 2025 (Statistics Bureau). Median ages (CIA 2024): Italy 48.4, Germany 46.8, Spain 46.8 (https://en.wikipedia.org/wiki/List_of_countries_by_median_age)."
+    },
+    {
+     "claim": "Wrong: Italy, Germany, Spain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_median_age",
+     "note": "All younger than Japan; the 'oldest large country' clue rules each out."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 5 ok, 1 error (Sicily: the context calls Case a 1 euro 'the one-euro scheme's own website'; it is a private portal), 2 uncertain (Bangladesh's context density does not divide from its own population and area; Niger 'on the southern edge of the Sahara' though over 80% of it is Sahara). Hand-overs (brief item 3): Bangladesh is keyed by crowding, with no delta named (T3 south-asia keys the delta); Mongolia is not keyed by its herders (T1) and its context names Ulaanbaatar only as holding half the people (T3 china keys it as the coldest capital, and its own stem already says nearly half live there); Japan (T1 by cherry blossoms and bullet trains) is keyed by its age; Italy is named only as Mussomeli's country, Sicily keyed by the one-euro town, not as Italy's island (T1, T2); Monaco (T2's crowding key) is named only for its median age. Framing OPEN: numbers and patterns only; no alarm and no verdict on any policy (South Korea's and Japan's figures are dated). The 7-to-8-billion gap: 11 years by the UN's two marked days (31 October 2011 and 15 November 2022); Grokipedia also says 'about 12 years' and the UN's own pages refused every fetch (403); the choices (5, 11, 25, 50) leave no doubt, and asking 'after the United Nations' Day of Seven Billion' would make it exact. No latitude or longitude number appears; no singular they. WebSearch's allowance was spent; every fact was read by WebFetch on Grokipedia, Wikipedia, UNFPA and the Case a 1 euro site."
+}

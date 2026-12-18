@@ -1021,3 +1021,12 @@ stays the place. T4 stays about 72% US ("keep it").
   Beringia and keys what covered it; the Rhône Glacier stem drops the river
   clause. The languages unit must never name Taiwan (the Austronesian spread
   told from the Pacific side).
+- Fact-check (hard climates / where people live), for the revise: the
+  yakhchal's wrong choices must be non-food (yakhchals stored food too);
+  Norilsk's "packed gravel" choice too close to the standard alternative
+  (T3 Inuvik teaches a gravel bed); Halley VI's iceberg/summer-only order
+  checked; the floating gardens not "nearly two centuries" old (water
+  hyacinth reached Bengal about 1900), and their context must not hand over
+  the T2 Uros key; Sicily's one-euro site is a private portal; Bangladesh's
+  density figure must match its population and area; Niger mostly Sahara,
+  not "on its southern edge".
