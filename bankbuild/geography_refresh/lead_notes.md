@@ -1174,3 +1174,12 @@ stays the place. T4 stays about 72% US ("keep it").
 - where-the-worlds-people-live (T2) brief steered off: the density map type
   (T2), the Netherlands below sea level (T1), Mexico City (T1), Brasília (T2),
   Italians in Buenos Aires (La Boca's card names the Genoese), Monaco (T2).
+- **T2 russia-and-its-neighbours keys:** Red Square (St. Basil's), St.
+  Petersburg (raised bridges, the Hermitage), Vladivostok (the
+  Trans-Siberian's end), the Caucasus, Georgia, Baku, Kazakhstan (the
+  largest landlocked country), Samarkand (the Registan), Turkmenistan
+  (Darvaza), Belarus. Lead trim: T3 africas-countries' Ethiopia context and
+  card (b918) no longer say Kazakhstan has the most land of any landlocked
+  country ("only about 20 million people"). For Brandon's report: Darvaza is
+  the BGN standard name and still burns, dimmed (2026); Elbrus's standard form
+  unconfirmed (GNS lists "Elbruz" as a variant); no GNS entry for Białowieża.
