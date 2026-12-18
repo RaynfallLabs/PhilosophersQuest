@@ -802,3 +802,9 @@ stays the place. T4 stays about 72% US ("keep it").
   rule (Baarle), Lake Constance (form under check), Pheasant Island, the
   Netherlands (the Vaalserberg). Grokipedia's Pheasant Island and perhaps
   Baarle-Nassau pages carried reader-addressed text (not followed).
+- **T4 surveying-and-height-on-a-map keys:** triangulation (working out
+  distances from angles), Kangchenjunga (once thought the highest; T3 keys it
+  by another fact), Chomolungma, K2's label (second on Montgomerie's list),
+  the Ordnance Survey's name (the forces' guns and supplies), sea level (the
+  sea's average at Newlyn), the theodolite (trig pillars), equal height
+  (contour lines, Schiehallion), a sheer cliff (Half Dome's contours).
