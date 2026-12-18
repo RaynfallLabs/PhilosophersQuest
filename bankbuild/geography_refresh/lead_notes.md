@@ -880,3 +880,11 @@ stays the place. T4 stays about 72% US ("keep it").
 - time-zones Greenwich stem trimmed of France's Paris zero line (T5 grid keys it). Recheck notes let stand: T1 Guam's new day hints the date line's direction (different key); T4 currents' Levanter 'an east wind'; T3 wet-and-dry's Maghreb 'Africa's north-west'. Olive line: English Wikipedia's Olive page quotes Georges Duhamel.
 - Chokepoints fact-check: drop the Suez 'tens of centimetres' figure; the Yellow Fleet's two ships 'are said to have reached home under their own power' (all fifteen are named); the Ever Given: 'more than 400 ships waited' (some in the Bitter Lakes). For Brandon's report: Wikipedia says Hormuz was declared closed on 2 March 2026; the stem gives the EIA's 2024 share as a dated figure and mentions no closure.
 - **Taiwan:** named only in T5 contested-places (the stop page told Brandon it names Taiwan with each claim attributed); no other unit names or implies it.
+- Countries-shapes revise (from its fact-check): Caprivi is "most of" today's
+  Zambezi Region; drop "no usable road crosses into China" (a road opened in
+  October 2026); Cabinda's oil "at its peak, by some estimates, as much as 60
+  per cent"; Dahlak "more than a hundred islands"; Ethiopia's share dated or
+  dropped; Sokh: no "1920s", the Alay unconfirmed, and its stem must not lean
+  on the Fergana Valley's clue (T3's key); Nauru's context gives away Tuvalu
+  and Vatican City (T1-T2 answers); Vietnam: replace "Burma (Myanmar)" as the
+  only bracketed choice, "the Annamite Mountains" for Truong Son.

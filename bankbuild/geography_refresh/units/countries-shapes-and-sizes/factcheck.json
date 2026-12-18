@@ -1,0 +1,429 @@
+{
+ "unit": "countries-shapes-and-sizes",
+ "questions": {
+  "d2f1ebd6f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 193 UN member states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Member_states_of_the_United_Nations ; https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+     "note": "Grokipedia: '193 sovereign member states as of October 2025'; Wikipedia: 193 sovereign states. Survives unless a new state is admitted; the stem asks for the members' flags, so a new admission would need the number changed."
+    },
+    {
+     "claim": "Flagpoles just inside the perimeter fence, flags of 193 members and 2 observer states flown in English alphabetical order",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations",
+     "note": "'Just inside the perimeter fence of the complex stands a line of flagpoles where the flags of all 193 UN member states, 2 observer states, plus the UN flag, are flown in English alphabetical order.'"
+    },
+    {
+     "claim": "Order from Afghanistan to Zimbabwe; observer flags beside the members'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+     "note": "The alphabetical member table runs from Afghanistan to Zimbabwe; 'Since 2015, the flags of the two observer states are raised alongside those of the 193 member states.' No source read gives the north-south direction, and the stem does not claim one."
+    },
+    {
+     "claim": "Two observer states, the Holy See and the State of Palestine, may speak in the General Assembly but not vote",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations ; https://grokipedia.com/page/Member_states_of_the_United_Nations",
+     "note": "Wikipedia: observers 'participate and speak in General Assembly meetings, but not vote'; the 2024 resolution gave Palestine more rights, but 'in its capacity as an observer state, [it] does not have the right to vote'. Names as the UN lists them (Holy See; State of Palestine); no verdict on status."
+    },
+    {
+     "claim": "Wrong choices 176, 211, 246",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+     "note": "None is the member count (211 is FIFA's membership, not a UN figure; no reading makes any of them the member states' flags)."
+    },
+    {
+     "claim": "Context: 193 plus 2 observers give the usual count of about 195; Kosovo declared independence from Serbia in 2008, recognised by some and not by others, Serbia among them, not a member",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Member_states_of_the_United_Nations ; https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+     "note": "Grokipedia: Kosovo declared independence on 17 February 2008, 117 UN members recognised it as of 2024; Wikipedia: 'The Republic of Kosovo is not a member of the UN.' Worded without a verdict. Taiwan is neither named nor implied (lead's rule)."
+    }
+   ]
+  },
+  "5d52e5735a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Zambezi as the strip's purpose",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caprivi_Strip ; https://grokipedia.com/page/Caprivi_Strip",
+     "note": "Wikipedia: Germany wanted 'access to the Zambezi River' and a route to Africa's east coast; Grokipedia: 'free access' to the Zambezi."
+    },
+    {
+     "claim": "About 450 km long, 32 to 105 km wide; reaches east between Angola and Botswana",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caprivi_Strip ; https://en.wikipedia.org/wiki/Caprivi_Strip",
+     "note": "Grokipedia: about 450 km long and 32 to 105 km wide, Angola to the north and Botswana to the south (Zambia also lies north of its eastern half; the stem's wording still holds)."
+    },
+    {
+     "claim": "Leo von Caprivi, Germany's chancellor, won it from Britain in 1890",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caprivi_Strip ; https://en.wikipedia.org/wiki/Caprivi_Strip",
+     "note": "Heligoland-Zanzibar Treaty of 1 July 1890, negotiated by Chancellor Caprivi (Bismarck's successor that year); Germany gave up its interest in Zanzibar for the strip and Heligoland."
+    },
+    {
+     "claim": "Elephants and hippos in its parks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caprivi_Strip ; https://en.wikipedia.org/wiki/Caprivi_Strip",
+     "note": "Grokipedia names elephants and common hippos; Bwabwata, Mudumu and Nkasa Rupara national parks lie there (Wikipedia)."
+    },
+    {
+     "claim": "Wrong choices: the Orange (Namibia's southern border), the Limpopo (along South Africa's northern edge), the Congo (meets the Atlantic far to the north-west)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orange_River ; https://grokipedia.com/page/Limpopo_River ; https://en.wikipedia.org/wiki/Geography_of_the_Democratic_Republic_of_the_Congo",
+     "note": "Orange: the boundary with Namibia for much of its lower course, mouth at Alexander Bay; Limpopo: the South Africa-Botswana and South Africa-Zimbabwe border, mouth in Mozambique; the Congo's mouth lies far north-west of the strip. None is reached by the strip."
+    },
+    {
+     "claim": "Context: 'the land is now Namibia's Zambezi Region'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Caprivi_Strip",
+     "note": "Wikipedia: the strip 'is divided between the Kavango East and Zambezi regions' (Grokipedia: renamed Zambezi Region in 2013, with the Kavango side as the land bridge). Fix: 'and most of it is now Namibia's Zambezi Region'."
+    },
+    {
+     "claim": "Context: Victoria Falls about 65 km east of the strip, other falls downstream, the river unnavigable to the coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caprivi_Strip ; https://grokipedia.com/page/Caprivi_Strip",
+     "note": "Wikipedia: Victoria Falls 'about 65 kilometres (40 miles) east of the Caprivi Strip'; Grokipedia: shallow, rapid-filled river, the falls blocked the route."
+    },
+    {
+     "claim": "Hand-over (lead's item): T1 natural-wonders keys the Zambezi by Victoria Falls",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/natural-wonders-of-the-world/final.json",
+     "note": "The key here is a different fact (the strip's purpose), and the stem names no falls. The context does tie Victoria Falls to the Zambezi, but T3 africas-land-and-waters' final context already says 'Victoria Falls is on the Zambezi'; a higher-tier restatement, let stand by the lead's b928 ruling (or trim to 'great falls' if the judge prefers)."
+    }
+   ]
+  },
+  "869c4b86f4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: to keep the Russian and British empires apart",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wakhan_Corridor ; https://grokipedia.com/page/Wakhan_Corridor",
+     "note": "Wikipedia: made 'so that the Russian Turkestan dominion, now Tajikistan, would not touch British dominion, now Pakistan'; Grokipedia: to keep the Russian and British Indian empires from sharing a border."
+    },
+    {
+     "claim": "About 350 km long, as little as 13 km wide; between Tajikistan and Pakistan; 92 km border with China; in the Pamirs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wakhan_Corridor ; https://grokipedia.com/page/Wakhan_Corridor",
+     "note": "Wikipedia: 'about 350 km long and 13-65 km wide'; 'The boundary with China is 92 km'. Grokipedia: Tajikistan north, Pakistan south, where the Pamir and Hindu Kush meet."
+    },
+    {
+     "claim": "Diplomats settled its lines in agreements of 1893 and 1895",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wakhan_Corridor ; https://grokipedia.com/page/Pamir_Mountains",
+     "note": "Wikipedia: the 1893 Durand Line Agreement formed the corridor and the 1895 Pamir Boundary Commission protocols also helped form it; Grokipedia's Pamir page: the 1895 settlement fixed the line from Lake Victoria (Zorkul) east to China. Worded to hold."
+    },
+    {
+     "claim": "Wakhi villagers and Kyrgyz herders with their yaks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wakhi_people ; https://grokipedia.com/page/Wakhan_Corridor",
+     "note": "Wikipedia: the Wakhi depend on yak and horse herding; Grokipedia: Wakhi in the Panj valley, Kyrgyz herders on the high Pamir plateaus."
+    },
+    {
+     "claim": "Wrong choices: a road of its own to China; keeping the Wakhi in one country; a Russian road to India",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wakhi_people ; https://en.wikipedia.org/wiki/Wakhan_Corridor",
+     "note": "None was the purpose: the lines split the Wakhi (Wikipedia: boundaries 'separated the large body of the Wakhis into living in four countries'), and the buffer kept Russia from India."
+    },
+    {
+     "claim": "Context: the lines split the Wakhi among what are now four countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wakhi_people",
+     "note": "Afghanistan, Tajikistan, Pakistan and China."
+    },
+    {
+     "claim": "Context: 'even now no usable road crosses the corridor into China'",
+     "result": "error",
+     "source": "https://www.aa.com.tr/en/asia-pacific/afghanistan-inaugurates-wakhan-corridor-road-linking-country-to-china/4077721 ; https://en.wikipedia.org/wiki/Wakhan_Corridor",
+     "note": "Anadolu Agency, 4 October 2026: Afghanistan officially opened a 121 km unpaved road through the corridor that 'connects Afghanistan to China's Xinjiang region'; Wikipedia's lead now says the Wakhjir Pass 'connects by road Afghanistan with ... China'. Whether the crossing is open to traffic is not stated, and the claim dates the bank either way. Fix: drop the clause (end at 'four countries'), or 'and for more than a century no road ran through it to China'."
+    }
+   ]
+  },
+  "a8555848a0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Uzbekistan (So'x, Sokh, an exclave ringed by Kyrgyzstan)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sokh_District ; https://grokipedia.com/page/Sokh_District",
+     "note": "Wikipedia: an Uzbek exclave 'entirely contained within Kyrgyzstan' (Batken Region). Until June 2026 the district had two parts; Chongara was handed to Kyrgyzstan for equal land and Sokh is the only part still Uzbek. Grokipedia: the 2022 delimitation 'confirmed Sokh's status as an Uzbek exclave'. Holds as of now; the border is settled by treaty."
+    },
+    {
+     "claim": "About 80,000 people; almost all Tajiks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sokh_District ; https://grokipedia.com/page/Sokh_District",
+     "note": "Wikipedia: 80,600 (2022), '99 percent Tajik'; Grokipedia: 84,633 (2024), about 99% Tajik. 'About 80,000' holds."
+    },
+    {
+     "claim": "Southern rim of the Fergana Valley, a river from the Alay Mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sokh_District",
+     "note": "Grokipedia: the Sokh River 'originates on the northern slopes of the Alay Mountains at elevations exceeding 3,000 meters'; the Alay bounds the valley on the south (T3 silk-road facts F23)."
+    },
+    {
+     "claim": "Name: 'the Alay Mountains' (lead's naming rule)",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-3217186&fid=3321&c=kyrgyzstan ; https://geographic.org/geographic_names/name.php?uni=-3217166&fid=3321&c=kyrgyzstan",
+     "note": "GNS mirror: the range (UFI -2331193) has 'Alayskiy Khrebet' as its BGN standard name (N) and 'Alai Mountains' only as a variant (V); no conventional English form. T3 the-silk-road-lands' final writes 'the Alay range' unchecked. Fix: say 'where a river comes down from high mountains to the south' (unnamed), or the lead rules one form for both units (for Brandon's report)."
+    },
+    {
+     "claim": "Wrong choices: Tajikistan, Kyrgyzstan, Kazakhstan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sokh_District ; https://en.wikipedia.org/wiki/Shohimardon",
+     "note": "Kyrgyzstan is the ringing country; Tajikistan's exclave Vorukh is not a district of about 80,000 below the Alay (and Tajikistan is the misconception the stem sets up); Kazakhstan does not reach the valley."
+    },
+    {
+     "claim": "Context: 'Soviet planners drew these lines in the 1920s'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sokh_District ; https://grokipedia.com/page/Sokh_District",
+     "note": "Grokipedia: the Sokh valley was assigned to the Uzbek SSR in the 1924-25 division; Wikipedia: the district 'was created in 1955' (infobox 1942), with a card-game legend. The decade is contested. Fix: 'Soviet planners drew these lines when the lands on both sides lay inside the Soviet Union' (no decade)."
+    },
+    {
+     "claim": "Context: Sokh one of several pockets of Uzbekistan inside Kyrgyzstan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shohimardon ; https://en.wikipedia.org/wiki/Sokh_District",
+     "note": "Shohimardon's page lists four Uzbek exclaves (Sokh, Shohimardon, Chon-Qora (Qalacha), Jangail); with Chon-Qora/Chongara handed over in June 2026, three remain: 'several' holds, 'a few' is safer."
+    },
+    {
+     "claim": "Hand-over (lead's item): the valley's key (T3 the-silk-road-lands)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/the-silk-road-lands/final.json",
+     "note": "T3 keys the Fergana Valley by 'Uzbekistan, Kyrgyzstan and Tajikistan each hold part of it' (choices Chu, Panjshir, Alay valleys). This stem prints the valley's name in Central Asia, and the context's 'when all three lands lay inside one country' ties it to the three countries: together they hand over T3's main clue. Fix: open 'Suppose you look at a map of Central Asia' (no valley name) and drop 'all three lands' (see the fix above); or the lead lets it stand as a higher-tier mention (b928). The other way is clean: T3's stem, context and card never name Sokh or an enclave."
+    }
+   ]
+  },
+  "4869b1fe15": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Liechtenstein, with Uzbekistan the only doubly landlocked countries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Landlocked_country ; https://en.wikipedia.org/wiki/Landlocked_country",
+     "note": "Both name only Liechtenstein and Uzbekistan (Grokipedia's own page slips elsewhere on Lesotho and San Marino, which its definition excludes). The stem's 'none of its five neighbours has an ocean coast' sidesteps the Caspian caveat Wikipedia notes."
+    },
+    {
+     "claim": "Uzbekistan one of the world's ten biggest cotton growers; five neighbours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uzbekistan ; https://en.wikipedia.org/wiki/Cotton",
+     "note": "Grokipedia: 'one of the world's top 10 cotton producers'; Wikipedia's FAOSTAT table (2022): Uzbekistan 5th. Neighbours: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Afghanistan."
+    },
+    {
+     "claim": "Named after the princely family that rules it; no army since 1868",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liechtenstein",
+     "note": "'named after the ruling family rather than the territories'; on 24 February 1868 Prince Johann II 'disbanded the standing army entirely'."
+    },
+    {
+     "claim": "Wrong choices: Andorra, San Marino, North Macedonia (landlocked once)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Landlocked_country ; https://en.wikipedia.org/wiki/Enclave_and_exclave",
+     "note": "Andorra (France, Spain), San Marino (Italy), North Macedonia (Greece, Albania, Bulgaria) all touch coastal neighbours."
+    },
+    {
+     "claim": "Context: Switzerland and Austria have no coast; doubly landlocked when Austria-Hungary, with its Adriatic coast, broke up after the First World War",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Landlocked_country",
+     "note": "'Liechtenstein bordered the Austro-Hungarian Empire, which had an Adriatic coastline'; no doubly landlocked country from 1871 to the end of the war (1938-45, beside Germany, it was not; the sentence still holds as when it first became so)."
+    },
+    {
+     "claim": "Hand-overs (lead's items)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/southern-europe-and-the-mediterranean/final.json",
+     "note": "'Andorra borders France and Spain' repeats a clue T2's own Andorra stem prints ('between France and Spain'); T2 keys Andorra by its co-princes, so nothing new is handed over. Lower tiers name Liechtenstein's neighbours (T2 Vatican context, T2 where-a-place-is context), not this key's princely family or 1868."
+    }
+   ]
+  },
+  "12416c7118": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Nauru, about 21 square km, third-smallest country",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nauru ; https://en.wikipedia.org/wiki/Nauru",
+     "note": "Grokipedia: 'a land area of 21 square kilometers', 'third-smallest country by area after Vatican City and Monaco'; Wikipedia: 'third-smallest country in the world'."
+    },
+    {
+     "claim": "A single raised coral island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nauru",
+     "note": "Grokipedia: a 'raised coral atoll', one island with a fringing reef and coral cliffs round a central plateau."
+    },
+    {
+     "claim": "Phosphate from seabird droppings, mined for about a century from the central plateau; jagged pinnacles across about four-fifths of the island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nauru ; https://en.wikipedia.org/wiki/Nauru",
+     "note": "Grokipedia: 'formed from ancient bird guano', mining began 1906; over 80% of the land stripped, 'jagged limestone pinnacles'; Wikipedia: 'strip-mined for about a century starting in 1900', 'about 80 per cent of Nauru's land area'."
+    },
+    {
+     "claim": "For a time among the richest in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nauru",
+     "note": "'made Nauruans among the richest people in the world'."
+    },
+    {
+     "claim": "Wrong choices: Tuvalu, Tonga, Samoa",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/new-zealand-and-the-pacific-islands/final.json ; https://en.wikipedia.org/wiki/Tonga",
+     "note": "None is a single raised coral island of 21 square km (Tuvalu 26 square km, nine low islands; Tonga 171 islands; Samoa volcanic)."
+    },
+    {
+     "claim": "Context: just south of the equator; Topside covers most of the island; Tonga many islands; Samoa volcanic",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nauru",
+     "note": "About 53 km south of the equator; Topside 'covers over 70%' of the island."
+    },
+    {
+     "claim": "Hand-over: 'Tuvalu, about 26 square km, is nine low coral islands' and 'Samoa's high islands were built by volcanoes'",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/new-zealand-and-the-pacific-islands/final.json",
+     "note": "T2 new-zealand-and-the-pacific-islands keys Tuvalu by exactly this ('nine islands are low banks of coral and sand'; its context: 26 square km; Samoa high and volcanic). Fix: 'Tuvalu, about 26 square km, is a little larger, Tonga is a group of many islands, and Samoa's islands are far larger and higher.'"
+    },
+    {
+     "claim": "Hand-over: 'smaller than any country but Vatican City and Monaco'",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/southern-europe-and-the-mediterranean/final.json",
+     "note": "T2 southern-europe keys Vatican City as 'the smallest country in the world' (Monaco a wrong choice, its context 'Monaco is the second-smallest'). The stem's 'third-smallest' needs no names. Fix: drop the clause ('Nauru, just south of the equator, has a mined-out plateau, called Topside, that covers most of the island')."
+    }
+   ]
+  },
+  "935d75142b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Angola (Cabinda an exclave cut off by a narrow strip of the DRC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cabinda_Province ; https://grokipedia.com/page/Cabinda_Province",
+     "note": "Wikipedia: 'an exclave and province of Angola', separated by 'a narrow strip of territory belonging to the Democratic Republic of the Congo'."
+    },
+    {
+     "claim": "Stem: offshore oil fields 'that by some estimates yield close to 60 per cent of its country's oil' (present tense)",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Cabinda_Province ; https://en.wikipedia.org/wiki/Cabinda_Province",
+     "note": "Grokipedia: the fields 'have historically accounted for up to 60% of Angola's total crude oil output at peak periods'; Block 0 averaged 85,000 bpd net in 2015, and Blocks 0 and 14 'peaked at 550,000 bpd in gross terms' (late 1990s). Wikipedia's 'close to 60%' is undated and tied to '900,000 barrels per day', far more than Cabinda yields now. The share today is much lower. Fix: 'offshore oil fields that at their peak yielded, by some estimates, as much as 60 per cent of its country's oil' (or 'a large share of its country's oil')."
+    },
+    {
+     "claim": "Tropical forest on the Atlantic coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cabinda_Province",
+     "note": "'largely of tropical forest'; Atlantic to the west."
+    },
+    {
+     "claim": "The strip meets the sea just north of the Congo River's mouth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Banana,_Democratic_Republic_of_the_Congo ; https://en.wikipedia.org/wiki/Geography_of_the_Democratic_Republic_of_the_Congo",
+     "note": "The DRC's port of Banana stands 'on the north bank of the Congo River's mouth'; its shore runs from there to Cabinda's border."
+    },
+    {
+     "claim": "Wrong choices: Gabon, Cameroon, Namibia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cabinda_Province",
+     "note": "None owns Cabinda or has an exclave cut off by a neighbour's land."
+    },
+    {
+     "claim": "Context: DRC Africa's second-largest country, its only coast about 40 km; Republic of the Congo borders Cabinda on the north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_the_Democratic_Republic_of_the_Congo ; https://en.wikipedia.org/wiki/Cabinda_Province",
+     "note": "'2nd in Africa', 'smaller than Algeria'; coast 37 km in the data box and 'about 40 kilometres' in the text; 'bounded on the north by the Republic of the Congo'. Grokipedia's DRC page calls it landlocked (wrong; not used)."
+    }
+   ]
+  },
+  "022b97db7b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Eritrea, whose people voted in 1993 to leave Ethiopia, leaving Ethiopia with no coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eritrea ; https://grokipedia.com/page/Ethiopia",
+     "note": "UN-supervised referendum 23-25 April 1993, 99.83% for separation; independence 24 May 1993. Grokipedia (Ethiopia): 'The country has no coastline, having become landlocked after Eritrea's independence in 1993'."
+    },
+    {
+     "claim": "Stem: the Dahlak Archipelago, 'more than 200 islands', in the Red Sea off Massawa",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Dahlak_Archipelago ; https://grokipedia.com/page/Dahlak_Archipelago ; https://grokipedia.com/page/Eritrea",
+     "note": "Sources disagree: Wikipedia, 'two larger and 124 smaller islands' (126); Grokipedia's Dahlak page gives 'approximately 126 islands' in its geography section and 'more than 200 islands and islets' elsewhere; Grokipedia's Eritrea page 'over 200'. Off Massawa (about 58 km) ok. Fix: 'more than a hundred islands', which holds on every count."
+    },
+    {
+     "claim": "Wrong choices: Djibouti, Somalia, Sudan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Djibouti ; https://en.wikipedia.org/wiki/Sudan ; https://grokipedia.com/page/South_Sudan",
+     "note": "None voted to leave Ethiopia in 1993: Djibouti voted for independence from France (1977); Somalia was never part of Ethiopia; Sudan kept its Red Sea coast when South Sudan left it in 2011."
+    },
+    {
+     "claim": "Context: 99.8 per cent in April 1993",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eritrea",
+     "note": "99.83%."
+    },
+    {
+     "claim": "Context: 'Ethiopia now sends over 95 per cent of its foreign trade through the port of Djibouti'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Port_of_Djibouti ; https://grokipedia.com/page/Eritrea",
+     "note": "Wikipedia's 'over 95% of landlocked Ethiopia's foreign trade' cites a 2016 AP story; Grokipedia's Eritrea page says about 90% of imports. A dated share told as 'now'. Fix: 'Ethiopia sends most of its foreign trade through the port of Djibouti'."
+    },
+    {
+     "claim": "Context: Djibouti independent from France since 1977; South Sudan split from Sudan in 2011, Sudan kept its Red Sea coast, South Sudan has none",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Djibouti ; https://en.wikipedia.org/wiki/Sudan ; https://grokipedia.com/page/South_Sudan",
+     "note": "27 June 1977; South Sudan independent 9 July 2011 and 'a landlocked sovereign state'; Sudan borders 'the Red Sea to the east'."
+    },
+    {
+     "claim": "Names: Massawa, Dahlak Archipelago (lead's naming rule)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/countries-shapes-and-sizes/facts.md (F36, GNS mirror)",
+     "note": "The writer's GNS records (Massawa conventional, Dahlak Archipelago standard) were not re-fetched; T3 Ethiopia key (most populous landlocked) is not handed over, since its wrong choices are all landlocked."
+    }
+   ]
+  },
+  "0e07a5da86": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Vietnam",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North%E2%80%93South_railway_(Vietnam) ; https://en.wikipedia.org/wiki/Geography_of_Vietnam",
+     "note": "Every clue fits Vietnam alone."
+    },
+    {
+     "claim": "Railway 1,726 km, following the coast for most of its length, about 30 hours end to end",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North%E2%80%93South_railway_(Vietnam)",
+     "note": "'a total length of 1,726 km'; for the most part it 'follows the coastline of Vietnam'; 'Typical journeys from one end of the line to the other last about 30 hours' (the timetable's fastest express shows 33 hours)."
+    },
+    {
+     "claim": "About 1,650 km north to south, a long S; about 50 km wide at its narrowest, between the sea and the mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Vietnam ; https://grokipedia.com/page/Geography_of_Vietnam",
+     "note": "Wikipedia: 'a north-to-south distance of 1,650 km', 'elongated roughly S shaped', 'about 50 km wide at its narrowest point'; Grokipedia: 'the narrow central waist near Dong Hoi in Quang Binh Province'."
+    },
+    {
+     "claim": "Wrong choices: Thailand, Burma (Myanmar), Malaysia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Vietnam",
+     "note": "Facts: none has a 1,726 km coastal main line or an S shape 50 km wide at its waist (Thailand's Kra isthmus is far narrower)."
+    },
+    {
+     "claim": "Construction: 'Burma (Myanmar)' the only bracketed choice among plain names (lead's item 3)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "The bracket marks it out as the odd choice. Fix: replace it with a plain-name country, e.g. 'Cambodia' (or 'Laos'), keeping four plain names."
+    },
+    {
+     "claim": "Context: the Reunification Express joins Hanoi in the north and Ho Chi Minh City in the south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North%E2%80%93South_railway_(Vietnam)",
+     "note": "Trains 'sometimes referred to as the Reunification Express' (no train officially carries the name). T3 southeast-asia keys the Red River by Hanoi; naming the two cities hands over nothing it keys."
+    },
+    {
+     "claim": "Context: 'the Truong Son mountains, along whose ridges runs the border with Laos' (naming rule)",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=10470550&fid=6648&c=vietnam ; https://en.wikipedia.org/wiki/Geography_of_Vietnam",
+     "note": "Fact ok (Wikipedia: the Annamite Range (Day Truong Son) 'forms Vietnam's border with Laos'). But the GNS mirror lists 'Annamite Mountains' as the BGN conventional name (C), which by the lead's rule stands alone. Fix: 'the Annamite Mountains, along which runs the border with Laos'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 questions: 2 ok, 3 error, 4 uncertain. WebSearch's allowance was spent at the first call; every check was made by WebFetch on direct pages (Grokipedia, Wikipedia, Anadolu Agency, the GNS mirror on geographic.org); un.org refused the fetch (403). Errors: Caprivi context 'the land is now Namibia's Zambezi Region' (the strip is split with Kavango East: 'most of it'); Wakhan context 'even now no usable road crosses into China' (Afghanistan opened a 121 km road to Xinjiang on 4 October 2026: drop the clause); Cabinda's 'yield close to 60 per cent' is a peak-period figure told in the present (say 'at their peak yielded ... as much as 60 per cent'). Uncertain: Dahlak's 'more than 200 islands' (Wikipedia 126; say 'more than a hundred'), Ethiopia's 'now ... over 95 per cent' (a 2016 figure: 'most'); Sokh's '1920s' (1924-25 vs 1955), its unnamed-form Alay (GNS standard Alayskiy Khrebet, Alai Mountains a variant) and the Fergana hand-over (the stem's valley name plus 'all three lands' give T3's three-country clue); Nauru's context hands over T2's Tuvalu key (nine low coral islands) and T2's Vatican key (smallest, with Monaco); Vietnam's lone bracketed 'Burma (Myanmar)' and 'Truong Son' (BGN conventional: the Annamite Mountains). Ruling 4: no latitude or longitude degree number anywhere. Taiwan is not named or implied; Kosovo and Palestine are worded without a verdict. Hand-overs checked clean: Lesotho, The Gambia, Ethiopia (T3's wrong choices are all landlocked), Indonesia, the Philippines, Norway, Chile, Kaliningrad, Monaco's crowding, Andorra's co-princes; the Zambezi is keyed by a different fact from T1's Victoria Falls (the context's falls line is a higher-tier mention T3 already makes); no history question keys Heligoland, the Caprivi, the Wakhan, the Durand Line or Eritrea, and the draft does not touch the Berlin Conference; regions-at-world-scale's Yugoslavia and Soviet fifteen are not touched."
+}
