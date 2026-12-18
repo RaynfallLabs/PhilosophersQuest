@@ -933,3 +933,11 @@ stays the place. T4 stays about 72% US ("keep it").
   Nyiragongo) page carried reader-addressed text.
 - Chokepoints re-keys (revise): the Goodwin Sands (Dover's lanes now context only), Copenhagen's airport (Øresund), no locks (Suez).
 - Judge (states / landforms / earth-shakes): Japan stem gives 'a nation-state' away; Kurds' dead 'A state...' choices; Scoresby Sound the lone English name beside 'a British whaler'; the Stone Forest describes the stem; Arabia's and the Yarlung's weak choices; four earth-shakes stems rule out a wrong choice (North Anatolian, Silfra, the orphan tsunami, Lituya).
+- **T5 river-basins keys:** the Amazon basin's size (nearly as big as
+  Australia), the Casiquiare, the Renaissance Dam (full name in context), the
+  Indus treaty (three whole rivers each), the Atatürk Dam, China and Laos
+  (Mekong dams), ten countries (the Danube; no "more than any river" record),
+  Angola's rain (the Okavango's late flood), in neither ocean (the Great
+  Divide Basin). No stem gives the Indus treaty's present standing. For
+  Brandon's report: GNIS/GNS unreachable for these forms. Grokipedia's
+  Okavango Delta page carried reader-addressed text.
