@@ -942,3 +942,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Brandon's report: GNIS/GNS unreachable for these forms. Grokipedia's
   Okavango Delta page carried reader-addressed text.
 - Earth-shakes fact-check: the 2023 quakes did not 'begin' on the East Anatolian Fault (say it broke along hundreds of km); Aneyoshi's stone stands below the houses, up from the harbour; Tilly Smith saw the froth and the sea coming in (no 'draw back'); Lituya Bay's length dropped or ranged; Silfra worded cautiously (the park calls 'Silfra is the plates' rift' a misconception).
+- River-basins fact-check: drop the Amazon basin's country count; the Okavango's flood spreads 'two or three times' its usual size.

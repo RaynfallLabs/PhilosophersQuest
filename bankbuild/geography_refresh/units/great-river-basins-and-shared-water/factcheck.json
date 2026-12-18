@@ -342,7 +342,166 @@
      "note": "Neither page names a mainstream dam in either country."
     }
    ]
+  },
+  "7e40ec0923": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Danube flows through or along ten countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube ; https://grokipedia.com/page/Danube",
+     "note": "Wikipedia: 'passes through or touches the borders of 10 countries'; Grokipedia: 'traverses or borders ten countries'. No stem or context claims a 'more than any other river' record (neither page makes it; Wikipedia's 'more than any other river' line is about its four capitals, T1's key)."
+    },
+    {
+     "claim": "Wrong choices: six, eight, twelve countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube",
+     "note": "All wrong for the river itself (ten); twelve is not the basin count either (19)."
+    },
+    {
+     "claim": "It begins where two small streams meet in Germany's Black Forest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube ; https://grokipedia.com/page/Danube",
+     "note": "The Brigach and the Breg meet at Donaueschingen in the Black Forest. (T1 great-rivers' Danube stem also says it rises in the Black Forest: a hook restated at a higher tier, not its key.)"
+    },
+    {
+     "claim": "It ends in a great delta on the Black Sea, the largest river delta in the European Union",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube ; https://en.wikipedia.org/wiki/Danube_Delta",
+     "note": "Danube page: 'the largest river delta in the European Union'; Danube Delta page: second largest in Europe after the Volga Delta (outside the EU): consistent."
+    },
+    {
+     "claim": "Moldova's whole share of its bank is only about 480 metres",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giurgiulești",
+     "note": "'Moldova has access to the Danube for only about 480 metres'; Giurgiulești is its only Danube port."
+    },
+    {
+     "claim": "Context: the ten countries listed (Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, Ukraine)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube",
+     "note": "Matches the infobox and flow table."
+    },
+    {
+     "claim": "Context: its basin reaches into nine more, among them Slovenia, Switzerland and Poland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danube ; https://grokipedia.com/page/Danube",
+     "note": "Wikipedia: 'nine more countries' (Bosnia and Herzegovina, Czech Republic, Slovenia, Montenegro, Switzerland, Italy, Poland, North Macedonia, Albania), noting Kosovo would make ten; Grokipedia: 19 basin countries in all."
+    },
+    {
+     "claim": "Context: the Rhine touches six",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhine",
+     "note": "Switzerland, Liechtenstein, Austria, Germany, France and the Netherlands (none named in the context, so no T2/T4 Rhine key is handed over)."
+    }
+   ]
+  },
+  "3757d540f2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the flood water is rain that fell months earlier on Angola's highlands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Okavango_Delta ; https://en.wikipedia.org/wiki/Okavango_River ; https://grokipedia.com/page/Okavango_Delta",
+     "note": "The river forms from the Cubango and Cuito in Angola's highlands; summer rains there (Wikipedia: mainly January-February; Grokipedia: November to April) send a surge that takes about a month down the river and about four more months through the delta."
+    },
+    {
+     "claim": "Wrong choices: groundwater rising under the Kalahari; Atlantic winter storms; Drakensberg snowmelt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Okavango_Delta",
+     "note": "None feeds the delta's flood; water is lost to evapotranspiration and recharge, not gained from below. The Drakensberg (T3 africas-land-and-waters' key) stands only as a wrong choice: no hand-over."
+    },
+    {
+     "claim": "The Okavango never reaches the sea; it spreads across the Kalahari in Botswana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Okavango_Delta",
+     "note": "Interior delta that does 'not flow into a sea or ocean', in the endorheic Kalahari basin in Botswana."
+    },
+    {
+     "claim": "The thousandth site on the World Heritage List",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Okavango_Delta ; https://grokipedia.com/page/Okavango_Delta",
+     "note": "Inscribed 22 June 2014 as the 1,000th site."
+    },
+    {
+     "claim": "Almost all its water is lost to the sun and the plants",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Okavango_Delta ; https://grokipedia.com/page/Okavango_Delta",
+     "note": "About 96 to 98 per cent lost to evaporation and transpiration."
+    },
+    {
+     "claim": "Floods spread widest from June to August, in Botswana's dry winter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Okavango_Delta ; https://grokipedia.com/page/Okavango_Delta",
+     "note": "Both: peak between June and August, Botswana's dry winter."
+    },
+    {
+     "claim": "Context: rains fall from about November to April in central Angola",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Okavango_Delta",
+     "note": "Grokipedia: peaks November to April (elsewhere November to March); Wikipedia stresses January-February. 'About' holds."
+    },
+    {
+     "claim": "Context: the delta swells to about three times its usual size",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Okavango_Delta ; https://en.wikipedia.org/wiki/Okavango_River ; https://grokipedia.com/page/Okavango_Delta",
+     "note": "Wikipedia's delta page: 'roughly three times its permanent size' at peak; its river page: three times 'in a wet year'; Grokipedia: 'nearly double' (about 6,000 km2 permanent to 12,000-15,000 km2). Fix: 'swells to two or three times its usual size' or 'up to about three times'."
+    },
+    {
+     "claim": "Context: the flood creeps slowly downriver and through the delta; the delta's water sinks into the sand rather than rising from it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Okavango_River",
+     "note": "About a month for the first 1,000 km, then about four months through the last 250 km of the delta. Grokipedia's page carried only its usual editing prompts on this fetch (no instructions followed)."
+    }
+   ]
+  },
+  "a1b105c711": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: water falling inside the Great Divide Basin reaches neither ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Divide_Basin ; https://grokipedia.com/page/Great_Divide_Basin",
+     "note": "Wikipedia: 'none of the water falling as rain to the ground drains into any ocean, directly or indirectly'; Grokipedia: no surface outlet; runoff gathers in playas and small lakes and evaporates or soaks in."
+    },
+    {
+     "claim": "Wrong choices: both oceans; the Pacific by the Green River; the Atlantic by the North Platte",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Green_River_(Colorado_River_tributary) ; https://en.wikipedia.org/wiki/North_Platte_River",
+     "note": "The basin drains to neither river. The Green's headwaters are in the Wind River Range 'on the western side of the Continental Divide' (chief tributary of the Colorado); the North Platte flows north from Colorado into Wyoming, past Casper, then east to the Platte, the Missouri and the Mississippi."
+    },
+    {
+     "claim": "Nearly 4,000 square miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Divide_Basin ; https://grokipedia.com/page/Great_Divide_Basin",
+     "note": "3,959 sq mi (Wikipedia); about 4,000 or 3,920 sq mi (Grokipedia)."
+    },
+    {
+     "claim": "Sand dunes, bluffs and alkali flats in the Red Desert of southern Wyoming",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Divide_Basin",
+     "note": "'a high desert dominated by sand dunes, bluffs and alkali flats'."
+    },
+    {
+     "claim": "The little town of Wamsutter stands there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Divide_Basin",
+     "note": "Its only incorporated community (203 people, 2020)."
+    },
+    {
+     "claim": "It lies right on the Continental Divide; context: the Divide splits in two and runs round the basin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Divide_Basin ; https://en.wikipedia.org/wiki/Great_Divide_Basin",
+     "note": "Grokipedia: the Divide forms a closed loop round the basin. Wikipedia: the Divide carries its western rim and its exact path across or round the basin is disputed; the split-and-loop description is the usual one and holds at grade level. No T4 key (South Pass, Denver, Pikes Peak) is named or handed over."
+    },
+    {
+     "claim": "US names (GNIS forms of the Great Divide Basin, Wamsutter, the Green River, the North Platte)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Divide_Basin",
+     "note": "The forms match Wikipedia and Grokipedia; GNIS could not be read from here to confirm them, so they are listed for Brandon's report (not a fact error)."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "WebSearch's shared allowance was used up at the start of this check, so every fact was checked with WebFetch on direct pages (Grokipedia, Wikipedia, the World Bank, the MRC; Britannica, UNESCO and FAO refused or gave nothing). Lead's points: the Amazon basin's size holds ('nearly as big as Australia', 6.1 to 7.1 million km2), but its 'eight countries and French Guiana' is doubtful for the drainage basin (Suriname's border with Brazil is the Amazon watershed; Wikipedia's basin table lists seven): drop the count. The Casiquiare, the Nile's eleven basin countries, the Renaissance Dam (largest hydro plant in Africa, inaugurated 9 September 2025; completion dated inconsistently, so only 'inaugurated' is said) and the three positions (attributed, no verdict) all hold. The Indus treaty question depends on nothing about the treaty's present standing (India's 2025 'abeyance' is not mentioned) and takes no side; Kashmir appears only as a region three countries administer in part. The Atatürk Dam is keyed as the project's centrepiece, not by a size record (Wikipedia calls its reservoir only the third largest in Turkey). Mekong mainstream dams: 13 in China and 2 in Laos (Wikipedia), 12 operational in China (MRC); each country's view attributed. The Danube's ten countries hold, with no 'more than any river' record anywhere. The Okavango's late flood holds; only its 'three times' swelling needs softening. No Arctic-river ice-jam fact is used in the draft (F39 is a spare). No latitude or longitude number appears. Hand-overs: none found. Stems name lower-tier keys only as hooks (the Danube's Black Forest source, the Rio Negro, the Orinoco, the Blue Nile, the Euphrates in Türkiye, the Kalahari, the North Platte); no context names Khartoum, Lake Tana, the Ethiopian Highlands, the Tonle Sap, the Mekong Delta, the Ganges, the Ob, the Platte's saying or any Okavango animal. Names: Türkiye (Turkey) and Burma (Myanmar) as the lead writes them; GNIS/GNS forms of the Casiquiare, the Great Divide Basin, Wamsutter, the Green River and the North Platte unconfirmed (GNIS unreachable): for Brandon's report. Mekong question: two of its three wrong choices carry the only bracketed names (Burma (Myanmar)); the judge may weigh it as a tell. Grokipedia's Okavango Delta, Casiquiare and Great Divide Basin pages showed only the site's editing prompts on these fetches; nothing on any page was followed."
 }
