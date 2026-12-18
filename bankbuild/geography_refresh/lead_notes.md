@@ -1219,3 +1219,13 @@ stays the place. T4 stays about 72% US ("keep it").
   context defines it), Amsterdam's piles (T1 Venice's piles), Lake Texcoco
   (T2), the Panama Canal's 2016 locks and the Dutch works (T5), where in the
   Amazon the clearing lies (T5).
+- People fact-check (for the revise): the Vegreville egg "about 9 m (31 ft)
+  tall", the settlers on the parkland, not the open prairies; Canada's share
+  "most Canadians" (72 to over 80% by source); Brazil's wrong choice "across
+  the middle of the country" replaced (the Federal District is the densest
+  unit), and its hook not T1's; the Russia stem and choices must not say the
+  Urals mark the line between Europe and Asia, nor name the Urals in the key
+  (T1 great-mountains' question): key "the European part, in the west"; the
+  Swiss lowland as "the Mittelland (Swiss Plateau)" (BGN has only
+  Mittelland); the Northeast's migrants "to the cities of the south-east",
+  not millions to São Paulo city.

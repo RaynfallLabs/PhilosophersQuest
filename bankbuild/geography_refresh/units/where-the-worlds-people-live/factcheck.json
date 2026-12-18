@@ -1,0 +1,387 @@
+{
+ "unit": "where-the-worlds-people-live",
+ "questions": {
+  "fe0e19ddbf": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: its southern border (the border with the United States) is the line most Canadians live near",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canada",
+     "note": "Wikipedia: 'About 80 percent of the population lives within 150 kilometres (93 mi) of the border with the contiguous United States.' Grokipedia (Demographics of Canada): 'over 80% of the population residing within 160 kilometres of the United States border'. Every source agrees on the pattern."
+    },
+    {
+     "claim": "Stem figure: 'About four Canadians in five live within about 160 km (100 miles)'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Demographics_of_Canada",
+     "note": "Sources disagree and none is dated: Wikipedia's Canada page 80 percent within 150 km; Grokipedia 'over 80%' within 160 km; Wikipedia's Geography of Canada page '72.0 per cent ... within 150 kilometres', credited to Statistics Canada but citing a 2001 urban/rural table that does not measure distance to the border; Wikipedia's Demographics of Canada only 'the vast majority ... within approximately 300 km'. Statistics Canada's pages refused every fetch (HTTP 403), so no official dated figure was reached. Fix (worded to hold on every source, 72 to 80-plus percent): 'Most Canadians live within about 160 km (100 miles) of one line on its map', or attribute: 'by one common estimate, about four Canadians in five'."
+    },
+    {
+     "claim": "Stem: Canada reaches from the Atlantic to the Pacific and north to islands deep in the Arctic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Canada",
+     "note": "Canada spans Atlantic to Pacific with the Arctic Archipelago to the north."
+    },
+    {
+     "claim": "Wrong choices: its Atlantic coast, its Pacific coast, the shore of Hudson Bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quebec_City%E2%80%93Windsor_Corridor",
+     "note": "About half of Canadians live in the Quebec City-Windsor Corridor, inland along the St. Lawrence, Lake Ontario and Lake Erie, far from both oceans and from Hudson Bay; none of the three lines is defensible."
+    },
+    {
+     "claim": "Context: about half of all Canadians live in the Quebec City-Windsor Corridor, along the St. Lawrence River and the Great Lakes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quebec_City%E2%80%93Windsor_Corridor",
+     "note": "'contains about half of the country's population' (2006 Census: 'About half of Canada's total population live between Quebec City and Windsor'); it runs 'north of the Saint Lawrence River, Lake Ontario and Lake Erie'. Population of Canada: 'nearly 50 percent'."
+    },
+    {
+     "claim": "Context: the three northern territories hold fewer than one Canadian in two hundred; lands of tundra, forest and mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Population_of_Canada_by_province_and_territory",
+     "note": "2021 census: Yukon 40,232, Northwest Territories 41,070, Nunavut 36,858, together about 0.32 percent of 36,991,981. Grokipedia: 'less than 0.5% combined', and 'extensive regions of tundra, boreal forest, and mountainous terrain'."
+    },
+    {
+     "claim": "Lanes: St. Lawrence, Quebec City and Hudson Bay",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/our-neighbours-canada-and-mexico/final.json",
+     "note": "Hudson Bay is T1 our-neighbours' key (a keyed wrong choice, let stand). The context ties the St. Lawrence to the Great Lakes, a mild hint toward T1's St. Lawrence question (ships from the Atlantic to the Great Lakes); T2 canada's final contexts already name the St. Lawrence at Montreal and Quebec City. For the judge: 'in southern Quebec and Ontario' would avoid it. No Lake Ontario named, so the Lake America form is not triggered; Windsor given no direction from Detroit."
+    }
+   ]
+  },
+  "6aa32d8ead": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: on a dot map Australians crowd near the east and south-east coasts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Demographics_of_Australia",
+     "note": "Grokipedia: the population 'clusters predominantly along the eastern and southeastern coastlines'; about 87 percent within 50 km of the coast (2019). ABS at 30 June 2025: Greater Sydney 5,638,830, Greater Melbourne 5,435,590 (both east / south-east), with Brisbane also on the east coast."
+    },
+    {
+     "claim": "Wrong choices: north and north-west coasts; west and south-west coasts; the dry heart of the Outback",
+     "result": "ok",
+     "source": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release",
+     "note": "ABS 30 June 2026: the Northern Territory 270,200 people in all; Western Australia 3,110,200 (about 11 percent, Perth one cluster, not the thickest). Interior densities 'below 0.1 persons per square kilometre' (Grokipedia). None defensible."
+    },
+    {
+     "claim": "Stem hook: Australia, the one country that covers a whole continent",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/continents-and-oceans/final.json",
+     "note": "True. It is T1 continents-and-oceans' key; T1 famous-countries' Canberra stem already uses the same line as a hook, which the lead's notes allow. For the judge only."
+    },
+    {
+     "claim": "Context: about two Australians in three live in the eight capital cities",
+     "result": "ok",
+     "source": "https://www.abs.gov.au/statistics/people/population/regional-population/latest-release",
+     "note": "ABS: 18,750,888 people in the greater capital cities at 30 June 2025, about 68 percent of Australia; Grokipedia 'approximately 68%'."
+    },
+    {
+     "claim": "Context: Sydney and Melbourne each hold more than five million people",
+     "result": "ok",
+     "source": "https://www.abs.gov.au/statistics/people/population/regional-population/latest-release",
+     "note": "5,638,830 and 5,435,590 at 30 June 2025."
+    },
+    {
+     "claim": "Context: the dry interior has fewer than one person for every 10 square km",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Demographics_of_Australia",
+     "note": "Grokipedia: 'densities below 0.1 persons per square kilometre' in the continental interior (one source); consistent with ABS and Geoscience Australia: the whole Northern Territory, Darwin included, averages only about 0.2 per square km (270,200 on 1,347,791 square km)."
+    }
+   ]
+  },
+  "a0640a4772": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the darkest shades run along the Atlantic coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_Brazil",
+     "note": "Wikipedia: 'The majority of Brazilians live within 300 km (190 mi) of the coast.' State densities 2022 (Wikipedia list): Rio de Janeiro 387, São Paulo 176, Alagoas 126, Pernambuco 104, Sergipe 98, Espírito Santo 81, Paraíba 79, all coastal."
+    },
+    {
+     "claim": "Wrong choice: across the middle of the country",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/List_of_Brazilian_states_by_population_density",
+     "note": "On a state-by-state density map the single darkest unit is the Distrito Federal (Brasília), in the middle of the country: 493 people per square km in 2022, denser than Rio de Janeiro (387). The rest of the middle is pale (Goiás 18, Tocantins 6, Mato Grosso 4), so a dark band 'across the middle' is still wrong, but a child who knows Brasília could argue for it. Fix: replace with a plainly empty line, e.g. 'along the borders with Venezuela and Guyana' (Roraima 2.5 per square km), or ask where 'the darkest band' runs."
+    },
+    {
+     "claim": "Wrong choices: along the Amazon River; along the borders with Bolivia and Peru",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_Region,_Brazil",
+     "note": "North Region 4.5 people per square km; Amazonas 2.6, Pará 7.0, Acre 6.3, Rondônia 7.3 (2022). Manaus and Belém show only as dots."
+    },
+    {
+     "claim": "Stem: most of the Amazon rainforest grows inside Brazil; samba dancers parade at Carnival",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+     "note": "'The majority of the forest, 60%, is in Brazil' (Location section: 58.4%). Carnival's samba parades as in T1 famous-countries' checked context."
+    },
+    {
+     "claim": "Context: most Brazilians within about 300 km of the coast; the Southeast holds about two Brazilians in five; the North covers about 45 percent of the land and holds fewer than one in ten",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Demographics_of_Brazil",
+     "note": "2022 census (Grokipedia, IBGE figures): Southeast 41.8 percent, North 8.5 percent of 203,062,512. Wikipedia North Region: '45.27% of the national territory'. Coast line from Wikipedia."
+    },
+    {
+     "claim": "Lanes: the stem repeats T1 famous-countries' Brazil clues",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/famous-countries-of-the-world/final.json",
+     "note": "T1's stem: 'most of the Amazon rainforest grows inside its borders ... samba dancers parade through its cities in the famous festival of Carnival' (key Brazil). This stem says both nearly word for word beside the name Brazil, so it answers T1's question outright. For the judge: hook Brazil another way (e.g. 'Brazil, the largest country in South America' is also T1's; perhaps São Paulo's size or Brasília named only as the inland capital)."
+    }
+   ]
+  },
+  "4753863e99": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: most Russians live west of the Urals, in European Russia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/European_Russia",
+     "note": "Grokipedia: about 109.5 million in 2024, 'roughly 75% of Russia's total population'; Wikipedia: 'European Russia accounts for 80% of Russia's total population' (undated)."
+    },
+    {
+     "claim": "Context: roughly three Russians in four; European Russia covers only about a quarter of the country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/European_Russia",
+     "note": "'Roughly three in four' holds on 75 percent (Grokipedia, 2024) and 80 percent (Wikipedia). Area: Grokipedia 'about one-quarter'; Wikipedia c. 23 percent. Dating it '(2024)' would meet the lead's note; the share is stable."
+    },
+    {
+     "claim": "Stem: Russia spans two continents from the Baltic Sea to the Pacific; the Urals mark the line between its European and far larger Asian parts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/European_Russia",
+     "note": "Wikipedia: the parts 'are divided by the Ural Mountains, the Ural River, and the Miass River' (the Urals alone is a fair grade-6 simplification). Asian part about three-quarters of the land (Grokipedia Siberia: 'about 77 percent of Russia's land area')."
+    },
+    {
+     "claim": "Context: Moscow, the capital, stands in European Russia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/European_Russia",
+     "note": "European Russia is the land west of the Urals; Moscow lies there (also T1 famous-countries' checked context)."
+    },
+    {
+     "claim": "Context: Siberia's winters often fall below -40°C",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siberia",
+     "note": "'prolonged frigid winters with temperatures often dropping below -40°C in much of its territory'. A temperature, not a latitude number."
+    },
+    {
+     "claim": "Wrong choices: east of the Urals in Siberia; the Pacific coast in the Far East; the Arctic coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siberia",
+     "note": "Siberia (Urals to the Pacific) holds roughly 36 to 40 million of about 146 million; the Siberian Federal District about 3.9 people per square km. None defensible."
+    },
+    {
+     "claim": "Lanes: the stem says the Urals mark the line between Europe and Asia",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/great-mountains-of-the-world/final.json",
+     "note": "T1 great-mountains keys the Ural Mountains as the range where 'Geographers usually draw the line between Europe and Asia'. This stem states that fact beside the name, so it answers T1's question (the key 'west of the Urals, in European Russia' teaches it too). For the judge: a higher tier restating a T1 key; the stem could drop the clause and let the choices carry the Urals."
+    }
+   ]
+  },
+  "07aa1ee559": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Netherlands, more than 500 people a square km, more than twice Germany's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+     "note": "UN World Population Prospects 2025 figures: the Netherlands 541 per square km (18,080,943 on 33,670 square km of land); Germany 242. 541 is about 2.2 times 242."
+    },
+    {
+     "claim": "Key: more bicycles than people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cycling_in_the_Netherlands",
+     "note": "'over 22.8 million bicycles in circulation, more than one per resident' (citing government.nl); the stem says 'one European country', not 'the only'."
+    },
+    {
+     "claim": "Wrong choices: Belgium, Denmark, the United Kingdom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+     "note": "Belgium 385, United Kingdom 287, Denmark 149 per square km (2025): none above 500, none more than twice Germany's."
+    },
+    {
+     "claim": "Context: about 18 million people, about 541 a square km; in Europe only a few tiny countries, each under a million people, are more crowded",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+     "note": "Denser European countries: Monaco 19,428 (38,857 people), Vatican City 924 (882), Malta 1,686 (539,607), San Marino 560 (33,581): all under a million. Monaco not named (T2 southern-europe's key)."
+    },
+    {
+     "claim": "Lanes: T1 living-with-the-land keys the Netherlands (below sea level) with the same four choices",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/living-with-the-land-around-the-world/final.json",
+     "note": "Nothing here says the land lies below the sea, so no hand-over; a T2 key by a new fact. The identical choice set (the Netherlands, Belgium, Denmark, the United Kingdom) is for the judge."
+    }
+   ]
+  },
+  "2c3d7b75b2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Swiss Plateau; the Alps about three-fifths of Switzerland; about two in three Swiss on about three-tenths of the land between the Alps and the Jura",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Switzerland",
+     "note": "'the Alps constitute about 60% of the country, the plateau 30% and the Jura 10%'; 'about two thirds of the population live in this area'. Swiss Plateau page: 'more than two-thirds'; Grokipedia 'over two-thirds' (2025)."
+    },
+    {
+     "claim": "Stem: Zurich and Geneva stand on the Plateau",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Swiss_Plateau",
+     "note": "'Bern, Geneva, Lausanne, and Zürich all lie on the plateau'; the Jura bounds it to the north-west, Lake Geneva to the south-west."
+    },
+    {
+     "claim": "Wrong choices: the Bernese Oberland, the Valais, the Engadine are Alpine lands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Switzerland",
+     "note": "All three lie in the Alps; 'The rugged terrain of the Jura and the Alps are very sparsely populated, except for some large valleys such as the Valais.' None lies between the Alps and the Jura."
+    },
+    {
+     "claim": "Context: called the Mittelland in German; about half its land is farmed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Swiss_Plateau",
+     "note": "German 'Schweizer Mittelland' (Wikipedia). Grokipedia: 'Agriculture utilizes about half of the land for intensive farming' (one source; Wikipedia gives no share)."
+    },
+    {
+     "claim": "Names: the US government's forms",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/switzerland/s/sc.html",
+     "note": "The GNS mirror lists the region only as 'Mittelland' and 'Schweizer Mittelland' (no 'Swiss Plateau' entry), 'Berner Oberland' (no 'Bernese Oberland'), 'Engadin' and 'Engadine' (one feature), and the canton as 'Wallis', 'Canton du Valais' and 'Canton Valais'; the mirror shows no name types. By the lead's rule (a standard-only BGN name first, the familiar one in brackets) the key might read 'the Mittelland (Swiss Plateau)' and a choice 'the Berner Oberland (Bernese Oberland)'; if so, balance the brackets so the key is no tell. For the lead and Brandon's report. T1 living-with-the-land's final already writes 'Valais'."
+    }
+   ]
+  },
+  "97a67d1c0a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Ukrainians settled the land round Vegreville; the giant pysanka",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vegreville_egg",
+     "note": "The egg is 'a nod at Ukrainian culture in Canada', specifically the early Ukrainian settlements east of Edmonton; it stands in Elk's Park on the north side of Alberta Highway 16A."
+    },
+    {
+     "claim": "Stem: the egg is 'about 9 m long'",
+     "result": "error",
+     "source": "https://vegreville.com/worlds-largest-pysanka",
+     "note": "The town's own page: 'The Pysanka measures 25.7 feet long, 18 feet wide, and stands 31 feet high'; Grokipedia the same (7.8 m long, 5.5 m wide, 9.4 m high). Wikipedia's '31 ft (9 m) long' gives the height as the length. Fix: 'a giant painted Easter egg about 9 m (31 ft) tall', or 'taller than a three-storey house'."
+    },
+    {
+     "claim": "Stem: it celebrates the farmers who settled the land round the town",
+     "result": "ok",
+     "source": "https://vegreville.com/worlds-largest-pysanka",
+     "note": "Built for the RCMP's 1975 centennial 'to symbolize Vegreville's rich Ukrainian culture' and 'the peace and security that the RCMP offered the area's pioneers and their descendants'. 'Honours the pioneers who settled...' would be closer still. No record keyed (the town says the world's largest; Wikipedia second, after Kolomyia's)."
+    },
+    {
+     "claim": "Stem: settled from the 1890s; onion-domed churches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ukrainian_Canadians",
+     "note": "Pylypow and Eleniak arrived in 1891 and brought families in 1892 to the Edna-Star Settlement east of Edmonton; 'Ukrainian Canadian churches are also famous for their onion domes'."
+    },
+    {
+     "claim": "Wrong choices: Russians, Germans, Icelanders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vegreville_egg",
+     "note": "The pysanka is a Ukrainian Easter egg, and the first-wave settlers came from Galicia and Bukovina in Austria-Hungary; none of the three is defensible for Vegreville."
+    },
+    {
+     "claim": "Context: about 170,000 Ukrainians came between 1891 and 1914, most from Austria-Hungary",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ukrainian_Canadians",
+     "note": "'Approximately 170,000 Ukrainians from the Austro-Hungarian Empire arrived in Canada from September 1891 to August 1914', 'largely from Galicia and Bukovina'."
+    },
+    {
+     "claim": "Context: they 'settled across the prairies of Manitoba, Saskatchewan and Alberta'; 'before the settlers' farms spread across the prairies'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Ukrainian_Canadians",
+     "note": "Wikipedia: block settlements 'in the parkland belt', 'in the wooded aspen parklands' rather than the open prairies farther south. Fix: 'settled in Manitoba, Saskatchewan and Alberta, most of them in the wooded parkland along the prairies' northern edge' (avoid 'the Prairie Provinces', T2 making-a-living's key)."
+    },
+    {
+     "claim": "Context: the Cree and other First Nations lived there first; their leaders signed treaties with Canada in the 1870s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_6",
+     "note": "Treaty 6 was signed in August and September 1876 at Fort Carlton and Fort Pitt by the Plains and Wood Cree, the Assiniboine and others; it covers most of central Saskatchewan and Alberta, Edmonton within it. Told plainly both ways, no verdict (the framing note)."
+    }
+   ]
+  },
+  "4406dd0914": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Northeast holds the sertão",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sert%C3%A3o",
+     "note": "'a semi-arid region in northeastern Brazil', across Alagoas, Bahia, Pernambuco, Paraíba, Rio Grande do Norte, Ceará, Maranhão, Piauí and Sergipe, and into northern Minas Gerais (the Southeast is not a choice)."
+    },
+    {
+     "claim": "Wrong choices: the North, the South, the Central-West",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sert%C3%A3o",
+     "note": "None holds the semi-arid, drought-struck sertão."
+    },
+    {
+     "claim": "Stem: long droughts 'drove millions of its country people to find work in the city of São Paulo between the 1940s and the 1980s'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Northeast_Region,_Brazil",
+     "note": "Grokipedia: 'Between the 1940s and 1980s, millions relocated southward', the causes 'chronic poverty, recurrent droughts in the semi-arid interior' and few local jobs, the peak tied to industrialization; the destination is the Southeast as a whole (6.8 million North-east-born there in 2022). Wikipedia (São Paulo): migration from the Northeast 'since the 19th century', which 'grew enormously in the 1930s and remained huge in the next decades'. No source gives a count for São Paulo city alone or makes drought the only cause. Fix: 'Long droughts and poverty in the sertão ... helped send millions of its country people to the growing cities of the south-east, above all São Paulo, from the 1940s to the 1980s.'"
+    },
+    {
+     "claim": "Context: about 400 to 700 mm of rain in most years; long, unpredictable droughts keep the land poor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sert%C3%A3o",
+     "note": "'average annual rainfall between 400 and 700 mm, in some places reaching 300 mm per year or even less'; 'Due to lengthy and unpredictable droughts, the region is economically poor.' (Grokipedia: 300 to 800 mm.)"
+    },
+    {
+     "claim": "Context: millions moved to the Southeast, above all São Paulo, where Northeasterners had been arriving since the 1800s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+     "note": "'Since the 19th century people began migrating from northeastern Brazil into São Paulo.'"
+    }
+   ]
+  },
+  "334d2d0b59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Northern Territory covers about a sixth of Australia and holds about one Australian in a hundred",
+     "result": "ok",
+     "source": "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories",
+     "note": "Geoscience Australia: 1,347,791 square km, 17.5 percent. ABS at 30 June 2026: 270,200 of 27,990,860, about 0.97 percent."
+    },
+    {
+     "claim": "Stem: Kakadu National Park, a World Heritage site of wide wetlands and famous Aboriginal rock art, lies in the Northern Territory",
+     "result": "ok",
+     "source": "https://kakadu.gov.au/discover/culture/",
+     "note": "Parks Australia: 'dual-listed on the UNESCO World Heritage List for its outstanding natural and cultural values'. Grokipedia: inscribed 1981, extended 1992; 'over 20,000 recorded Aboriginal rock art sites'; floodplain wetlands; in the Northern Territory east of Darwin. (UNESCO's page refused the fetch.)"
+    },
+    {
+     "claim": "Wrong choices: the Australian Capital Territory, Western Australia, South Australia",
+     "result": "ok",
+     "source": "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories",
+     "note": "ACT 2,358 square km (under 1 percent), WA 32.9 percent, SA 12.8 percent of the area; ABS 2026: ACT 490,200, WA 3,110,200, SA 1,920,500 people. None both a sixth of the land and one in a hundred."
+    },
+    {
+     "claim": "Context: about three in ten Territorians are Aboriginal or Torres Strait Islander, far higher than anywhere else",
+     "result": "ok",
+     "source": "https://www.abs.gov.au/statistics/people/aboriginal-and-torres-strait-islander-peoples/estimates-aboriginal-and-torres-strait-islander-australians/latest-release",
+     "note": "ABS, 30 June 2021: Northern Territory 30.8 percent, the highest; Tasmania next at 6.0."
+    },
+    {
+     "claim": "Context: Western Australia about a third, South Australia about an eighth; the ACT tiny",
+     "result": "ok",
+     "source": "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories",
+     "note": "32.9 and 12.8 percent; ACT under 1 percent."
+    },
+    {
+     "claim": "Aboriginal owners named plainly (lead's note)",
+     "result": "ok",
+     "source": "https://kakadu.gov.au/discover/culture/",
+     "note": "The question names no owners. If the card does: 'Aboriginal people are called Bininj in the north of the park and Mungguy in the south'; the park is jointly managed by its traditional owners and Parks Australia (Grokipedia)."
+    },
+    {
+     "claim": "Lanes",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/australia/final.json",
+     "note": "No Uluru (T1 natural-wonders' context), no Darwin (T2 climates' key), no crocodile (animal bank), no Arnhem Land (T2 australia's key)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "1 error, 5 uncertain, 3 ok. ERROR 97a67d1c0a: the Vegreville egg is about 7.8 m (25.7 ft) long and 9.4 m (31 ft) tall (the town's own page; Grokipedia): say 'about 9 m (31 ft) tall'; its context's 'across the prairies' should be the parkland. UNCERTAIN fe0e19ddbf: Canada's share near the border varies by source (72 to over 80 percent, 150 to 160 km, undated; Statistics Canada refused fetches): 'Most Canadians live within about 160 km (100 miles)' holds on all. a0640a4772: the Distrito Federal (493 a square km, 2022) is Brazil's darkest unit, in the middle, so replace 'across the middle of the country'; and the stem repeats T1 famous-countries' Amazon and Carnival clues near word for word (answers T1). 4753863e99: facts hold; the stem's 'the Ural Mountains mark the line between its European part and its far larger Asian part' answers T1 great-mountains' Urals question (judge). 2c3d7b75b2: facts hold; the GNS mirror has 'Mittelland' / 'Schweizer Mittelland', 'Berner Oberland', 'Engadin'/'Engadine', 'Wallis' / 'Canton du Valais', no 'Swiss Plateau' or 'Bernese Oberland': naming for the lead and Brandon's report. 4406dd0914: 'droughts drove millions to the city of São Paulo' overstates the sources (poverty and droughts pushed, industry pulled, the Southeast's cities as a whole): 'helped send millions ... to the cities of the south-east, above all São Paulo'. Hand-overs also noted, let stand for the judge: Australia 'the one country that covers a whole continent' (T1 continents' key, used as a hook as famous-countries does); the Netherlands question repeats T1 living-with-the-land's four choices (no below-sea-level wording); Q1's context ties the St. Lawrence to the Great Lakes (mild, T1 our-neighbours). Checked clean: no Taiwan; no latitude or longitude number (only -40°C, a temperature); no singular they; no banned verdict words; settlement told both ways (the Cree and Treaty 6 before the farms); no Monaco, Mexico City, Buenos Aires, Brasília's plan, Darwin, Uluru, crocodiles or the Prairie Provinces' wheat. WebSearch's allowance was used up at the first call; every check was made with WebFetch on direct pages (Grokipedia, Wikipedia, ABS, Geoscience Australia, Parks Australia's Kakadu site, the town of Vegreville, the GNS mirror). Statistics Canada and UNESCO refused fetches (403); Britannica refused. No page text addressed to the reader was seen."
+}
