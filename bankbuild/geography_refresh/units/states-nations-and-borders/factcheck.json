@@ -1,0 +1,322 @@
+{
+ "unit": "states-nations-and-borders",
+ "questions": {
+  "dcfdc37046": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Japan, with Iceland, is the classic example of a nation-state",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nation_state",
+     "note": "Grokipedia: 'prototypical cases like Iceland or Japan'."
+    },
+    {
+     "claim": "Stem: about 97 in every 100 people in Japan are ethnic Japanese",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Japan",
+     "note": "Wikipedia: 'the Japanese people forming 97.4% of the country's population'; Demographics of Japan infobox 97.5% (CIA). Grokipedia gives 'over 98%'. 'About 97 in 100' holds."
+    },
+    {
+     "claim": "Stem: Japanese the first language of nearly all its more than 120 million people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demographics_of_Japan",
+     "note": "122,690,000 in October 2026 and falling (about 123.4 million in April 2025); Japanese the primary language of most people. 'More than 120 million' holds for a few more years only; 'about 120 million' or 'some 120 million' would outlast the decline."
+    },
+    {
+     "claim": "Stem: the Ainu of Hokkaido and the Ryukyuans of Okinawa are peoples of their own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ainu_people",
+     "note": "Ainu: 'the native people of Hokkaido, southern Sakhalin, and the Kurils'. Ryukyuans: indigenous to the Ryukyu Islands, more than 1.4 million in Okinawa Prefecture (https://en.wikipedia.org/wiki/Ryukyuan_people). Wikipedia's Japan page names both as minority ethnic groups."
+    },
+    {
+     "claim": "Wrong choices and context: not a multinational state (Belgium is one); a unitary state with 47 prefectures, not a federation; a stateless nation (the Basques) has no country of its own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Japan",
+     "note": "'Unitary parliamentary constitutional monarchy'; 'divided into 47 administrative prefectures'. Belgium: 'a classic example of a state that is not a nation-state' (https://en.wikipedia.org/wiki/Nation_state). The Basques are listed as a stateless nation (https://en.wikipedia.org/wiki/Stateless_nation)."
+    }
+   ]
+  },
+  "19c80a7f10": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Kurds are a nation without a state of its own (a stateless nation)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stateless_nation",
+     "note": "'A stateless nation is an ethnic group or nation that does not possess its own sovereign state'; the Kurds 'one of the largest stateless nations'."
+    },
+    {
+     "claim": "Stem: some 30 to 45 million Kurds share a language and a long history in Kurdistan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kurds",
+     "note": "'Consisting of 30-45 million people'; Kurdistan spans Turkey, Iran, Iraq and Syria. Kurdish is a group of closely related varieties (Kurmanji, Sorani and others); 'share a language' is a fair 9th-grade simplification."
+    },
+    {
+     "claim": "Stem: each March Kurds light bonfires and leap across the flames to welcome Newroz, their New Year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Newroz_as_celebrated_by_Kurds",
+     "note": "Usually 21 March; fires lit on the evening of 20 March are 'the main symbol of Newroz'; 'It is a tradition to jump across a fire at Newroz'."
+    },
+    {
+     "claim": "Stem and context: the Kurdistan Region has a parliament of its own in Erbil; a self-governing region inside Iraq, not an independent state",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kurdistan_Region",
+     "note": "'a semi-autonomous federal region of the Republic of Iraq'; 'The Kurdistan Region Parliament is based in Erbil, the capital'. After the 2024 election a government-formation deadlock reached 675 days in August 2026; the parliament exists but has sat little, so 'which sits in Erbil' or 'based in Erbil' is safer than 'which meets in'. Optional."
+    },
+    {
+     "claim": "Context: homeland split among Türkiye (Turkey), Iraq, Iran and Syria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kurds",
+     "note": "South-east Turkey, north-west Iran, north Iraq, north-east Syria. Türkiye (Turkey) per the lead's naming ruling."
+    },
+    {
+     "claim": "Wrong choices: a nation with a state of its own; a state made up of many nations; a state without a nation of its own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kurdistan_Region",
+     "note": "The region is not sovereign (the 2017 independence vote was rejected and the KRG accepted the court's no-secession ruling), so 'a nation with a state of its own' is truly wrong; the others misdescribe a people."
+    }
+   ]
+  },
+  "2e89112a31": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: England has no devolved parliament or assembly of its own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Devolution_in_the_United_Kingdom",
+     "note": "'England does not have its own devolved legislature or government'; no English parliament created by 2026 (only proposals; devolution to city and regional bodies)."
+    },
+    {
+     "claim": "Stem: the UK sends four teams to football's World Cup qualifiers; one state of four nations",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Home_Nations",
+     "note": "'the Home Nations field distinct squads in major FIFA World Cup and UEFA European Championship tournaments', each with its own association. Wikipedia (Nation state): the UK is 'formed by the union of England, Scotland, Wales and Northern Ireland'. NOTE: Grokipedia's Home Nations page carried text after 'Draft saved' giving instructions to the reader; not followed."
+    },
+    {
+     "claim": "Stem: in 1999 the UK Parliament began handing powers to elected parliaments or assemblies in three nations",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scottish_Parliament",
+     "note": "Acts of 1998; the Scottish Parliament first met 12 May 1999 and powers were transferred 1 July 1999; the Welsh Assembly began 12 May 1999 (https://en.wikipedia.org/wiki/Senedd); Northern Ireland's Assembly received full powers 2 December 1999."
+    },
+    {
+     "claim": "Context: the Scottish Parliament and the Welsh assembly, now the Senedd, first met in May 1999; the Northern Ireland Assembly took up its powers that December and has been suspended more than once",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northern_Ireland_Assembly",
+     "note": "NI Assembly first met in shadow form 1 July 1998, full powers 2 December 1999; suspensions 2000, 2001, 2002-2007, 2017-2020, 2022-2024; sitting in 2026. Renamed Senedd 6 May 2020."
+    },
+    {
+     "claim": "Wrong choices: Scotland, Wales and Northern Ireland each have a devolved parliament or assembly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Devolution_in_the_United_Kingdom",
+     "note": "All three truly wrong."
+    }
+   ]
+  },
+  "bbcf361982": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Quebec (30 October 1995)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1995_Quebec_referendum",
+     "note": ""
+    },
+    {
+     "claim": "Stem: nearly 94 in 100 registered voters turned out; 'No' won by 54,288 votes out of more than 4.7 million cast, little more than one percentage point",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1995_Quebec_referendum",
+     "note": "Turnout 93.52% of 5,087,009 registered; 4,757,509 votes cast; No 2,362,648 (50.58%), Yes 2,308,360 (49.42%); margin 54,288 (1.16 points)."
+    },
+    {
+     "claim": "Stem: the second time in fifteen years, on becoming sovereign after offering a new partnership",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1980_Quebec_referendum",
+     "note": "First vote 20 May 1980 (No 59.56 to 40.44); the 1995 question asked whether Quebec should become sovereign after a formal offer to Canada of a new economic and political partnership."
+    },
+    {
+     "claim": "Wrong choice and context: Scotland voted in 2014 to stay in the UK by about 55 to 45",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2014_Scottish_independence_referendum",
+     "note": "18 September 2014: No 55.3%, Yes 44.7%, turnout 84.6%: not 1995, not one point."
+    },
+    {
+     "claim": "Wrong choice and context: Wales's close vote of 1997, 50.3 to 49.7, was on an assembly, not on leaving",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1997_Welsh_devolution_referendum",
+     "note": "18 September 1997, 'Do you agree that there should be a Welsh Assembly...?' Yes 50.30%, No 49.70%, margin 6,721."
+    },
+    {
+     "claim": "Wrong choice: Catalonia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2017_Catalan_independence_referendum",
+     "note": "Its votes (2014 non-binding, 2017) came out Yes on low turnout (about 43% in 2017, per facts F10); no 'No' win, no 94% turnout. Truly wrong. No verdict on any region's leaving is given."
+    }
+   ]
+  },
+  "703eaf9a49": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Abuja's site was chosen near the middle of Nigeria, on ground neutral among its largest peoples",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abuja",
+     "note": "'positioned at the geographic midpoint of the country to facilitate balanced representation among Nigeria's diverse ethnic and regional groups'; criteria included 'minimal ethnic dominance'. Wikipedia: a site no major ethnic group could claim, which 'signified neutrality and national unity' (https://en.wikipedia.org/wiki/Abuja)."
+    },
+    {
+     "claim": "Stem: the government moved from Lagos in 1991; Lagos crowded, long the capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abuja",
+     "note": "Abuja replaced Lagos on 12 December 1991; Lagos had grown 'overcrowded and conditions squalid'."
+    },
+    {
+     "claim": "Stem: Aso Rock, a granite monolith some 400 m high",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abuja",
+     "note": "'a 400-meter granite monolith overlooking the city'; Wikipedia: a 400-metre monolith left by water erosion."
+    },
+    {
+     "claim": "Stem: site chosen in 1976 after a committee led by a judge weighed places across the country",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abuja",
+     "note": "Committee on the Location of the Federal Capital, chaired by Justice Akinola Aguda (set up 9 August 1975), surveyed 33 sites; Decree No. 6 of 4 February 1976 designated Abuja (also Wikipedia)."
+    },
+    {
+     "claim": "Context: more than 250 peoples; the Hausa-Fulani of the north, the Yoruba of the south-west, the Igbo of the south-east the three largest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nigeria",
+     "note": "Grokipedia: 'over 250 groups'; 'the Hausa-Fulani in the north', 'Yoruba in the southwest', 'Igbo in the southeast'. Wikipedia (Ethnic groups in Nigeria): Hausa 30.0, Yoruba 15.5, Igbo 15.2 per cent (2018), 'home to 250 ethnic groups' (counts vary by source)."
+    },
+    {
+     "claim": "Wrong choice and context: the Niger and the Benue meet at Lokoja, about 165 km to the south-west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lokoja",
+     "note": "Lokoja 'lies at the confluence of the Niger and Benue rivers', 'about 165 km southwest of Abuja as the crow flies'. Worked from coordinates (Abuja about 9.06 N 7.49 E, Lokoja 7.80 N 6.74 E): about 160 km at a bearing near 210 degrees, south-south-west to south-west: 'south-west' holds."
+    },
+    {
+     "claim": "Wrong choices: beside the Niger Delta's oil; in the northern Hausa heartland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abuja",
+     "note": "Abuja lies in the centre (the Federal Capital Territory, cut from surrounding states, thinly settled by the Gbagyi); the Delta is far south and the Hausa heartland far north. Both truly wrong."
+    }
+   ]
+  },
+  "60a5d6c958": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Kenya holds one of the five Somali lands (its north-east, the old Northern Frontier District)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+     "note": "The five: Djibouti (former French colony), Somaliland (former British protectorate), the Somali region of Ethiopia, 'the North Eastern Province in formerly British Kenya', and Somalia (former Italian colony)."
+    },
+    {
+     "claim": "Stem: white star on a light-blue flag adopted in 1954, five points, one for each land where Somalis form most of the people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+     "note": "Adopted 12 October 1954; sky blue and white; the star represents 'the five areas where Somalis form the main indigenous population'; blue honoured the UN."
+    },
+    {
+     "claim": "Stem: Britain, France and Italy each ruled some of those lands; a treaty of 1897 gave the Ogaden to Ethiopia's emperor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greater_Somalia",
+     "note": "British Somaliland (1880s), French Somaliland (formalised 1884), Italian Somaliland (by 1889); the Anglo-Ethiopian Treaty of 1897 'granted the Ethiopian Empire sovereignty over the Ogaden and Haud regions' (Menelik II); the NFD came from British-held Jubaland."
+    },
+    {
+     "claim": "Wrong choices: Tanzania, Sudan, Eritrea hold none of the five",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+     "note": "None appears among the five lands. Truly wrong."
+    },
+    {
+     "claim": "Context: the other lands are Djibouti, Ethiopia's Somali Region, and the former British and Italian Somalilands (neutral on Somaliland)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Somaliland",
+     "note": "Somaliland is de facto independent, regarded by Somalia as its own, and recognised by one UN member (Israel, 26 December 2025). The context's 'the former British and Italian Somalilands' and the stem's 'Besides Somalia itself' take no side: keep that wording."
+    },
+    {
+     "claim": "Context: lines agreed by outside powers cut across more than 170 of Africa's peoples, and independent Africa kept them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Border",
+     "note": "'These lines bisected over 170 ethnic groups'; keeping colonial borders 'endorsed by the Organization of African Unity in 1964' (Grokipedia's Berlin Conference page dates the OAU principle to 1963; the context gives no year, so it holds)."
+    }
+   ]
+  },
+  "a48ba4a491": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hadrian's Wall lies wholly in England, south of the border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall",
+     "note": "'lies entirely within England and has never formed the Anglo-Scottish border'. It comes within about 1 km of the border at Bowness-on-Solway and is up to 109 km from it in the east (https://en.wikipedia.org/wiki/Anglo-Scottish_border), so 'south of the border' holds."
+    },
+    {
+     "claim": "Stem: begun about AD 122; some 117 km from the River Tyne to the Solway Firth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall",
+     "note": "'begun in AD 122'; '80 Roman miles, equivalent to 73 modern miles or 117 kilometres'; Wallsend on the Tyne to Bowness-on-Solway. (T1 wonders-people-built's final context and card say 'about 118 km': both round 117.5; the lead may align them.)"
+    },
+    {
+     "claim": "Stem: to guard the empire's north-west frontier",
+     "result": "ok",
+     "source": "https://www.english-heritage.org.uk/visit/places/hadrians-wall/",
+     "note": "English Heritage: 'Marching 73 miles from coast to coast, Hadrian's Wall was built to guard the wild north-west frontier of the Roman Empire.'"
+    },
+    {
+     "claim": "Context: the border runs farther north along the River Tweed and the Cheviot Hills, from the Solway Firth to Marshall Meadows Bay; a relic border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anglo-Scottish_border",
+     "note": "96 miles (154 km) from Marshall Meadows Bay to the Solway Firth; Tweed and Cheviots; 'a common misconception that Hadrian's Wall marks the Anglo-Scottish border'. Relic border: Grokipedia (Border) names Hadrian's Wall as an example (https://grokipedia.com/page/Border)."
+    },
+    {
+     "claim": "Wrong choices: along the border; wholly in Scotland; partly in each",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall",
+     "note": "All false. Hand-over checked: T1 wonders-people-built's final context and card now say 'northern Britain', not 'northern England' (its draft still says England but is superseded)."
+    }
+   ]
+  },
+  "6dd3e2729b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Timor-Leste (East Timor) joined ASEAN in October 2025 as its eleventh member",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/ASEAN",
+     "note": "'Timor-Leste became the eleventh member on 26 October 2025' (also Wikipedia, Member states of ASEAN: 11 members, one observer). Grokipedia's ASEAN page carried no reader-addressed text."
+    },
+    {
+     "claim": "Stem: ASEAN began in Bangkok in 1967 with five members",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/ASEAN",
+     "note": "8 August 1967 in Bangkok: Indonesia, Malaysia, the Philippines, Singapore, Thailand."
+    },
+    {
+     "claim": "Stem: 'a country of about 1.3 million people'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Timor-Leste",
+     "note": "1,341,737 at the 2022 census, but the 2026 figure is about 1.43 to 1.44 million (infobox estimate 1,434,991; the lead says 'over 1.44 million at the 2026 census'). 'About 1.3 million' is out of date. Fix: 'a country of about 1.4 million people', or 'fewer than one and a half million people', which outlasts growth longer."
+    },
+    {
+     "claim": "Stem: nearly all Catholics; became the first new sovereign state of the 21st century in 2002",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Timor-Leste",
+     "note": "About 97.6% Catholic (2015 census); on 20 May 2002 it 'became the first new sovereign state of the 21st century'."
+    },
+    {
+     "claim": "Context: on the eastern half of the island of Timor; joined 26 October 2025; the union then held all eleven countries of Southeast Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Timor-Leste",
+     "note": "'comprises the eastern half of the island of Timor' (with the Oecusse exclave and Atauro). With Timor-Leste, ASEAN has all eleven Southeast Asian states."
+    },
+    {
+     "claim": "Wrong choices: Burma (Myanmar) joined 1997; the Philippines, mostly Catholic, a founding member; Papua New Guinea, mostly Protestant, an observer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Member_states_of_ASEAN",
+     "note": "Myanmar 23 July 1997; Philippines founding member, 78.8% Catholic (2020, https://en.wikipedia.org/wiki/Religion_in_the_Philippines), not 'nearly all' and not eleventh; PNG observer since 1976, Protestant majority by the 2011 census (about 64%; Catholics 26%) (https://en.wikipedia.org/wiki/Religion_in_Papua_New_Guinea). All truly wrong."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked 2026-12-17 with WebFetch (WebSearch's shared allowance was used up). One error: the ASEAN stem's 'about 1.3 million people' is out of date (Timor-Leste had about 1.43 to 1.44 million in 2026): write 'about 1.4 million'. Statuses checked current: Northern Ireland Assembly sitting since February 2024; no English parliament; Kurdistan Region a federal region of Iraq (its parliament based in Erbil, government formation deadlocked into 2026); ASEAN eleven members, PNG observer; Somaliland recognised by Israel since December 2025 (the Somali question's wording stays neutral). Reader-addressed text: Grokipedia's Home Nations page carried instructions after 'Draft saved' (not followed). Hand-overs: no other unit keys the nation-state, the stateless nation, the Kurds, devolution, Quebec's 1995 vote, Abuja's reason, the Somali star, Hadrian's Wall as a border or ASEAN. T3 africas-countries keys Abuja by Aso Rock; this stem restates both as given (higher tier restating, as the lead allows). T1 wonders-people-built's final now says 'northern Britain' for Hadrian's Wall. For the judge, not a fact error: the Japan question's context defines 'a stateless nation ... has no country of its own', which hands over the Kurds question's key; consider dropping that clause or the 'A stateless nation' choice's gloss. Population note: Japan's 'more than 120 million' (122.7 million in October 2026, falling) holds for a few years; 'about 120 million' lasts longer. No latitude or longitude degree number appears in any stem, choice or context."
+}

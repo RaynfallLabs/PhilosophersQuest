@@ -913,3 +913,4 @@ stays the place. T4 stays about 72% US ("keep it").
   the Radcliffe Line wrong choice's context fixed for Bengal (now Bangladesh's
   border); the Spratly stem attributes building to China and Vietnam both (or
   names no builder).
+- Contested fact-check: Radcliffe's Bengal part is now India-Bangladesh; the Line of Control 'still roughly follows' the 1949 line; the Spratly stem credits China alone though Vietnam had built about 70% as much by March 2025 (give both). States fact-check: Timor-Leste 'about 1.4 million'. Grokipedia's Home Nations page carried reader-addressed text (not followed).
