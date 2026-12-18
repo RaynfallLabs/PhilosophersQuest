@@ -1072,3 +1072,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Atacama and Los Baños are US standard names; "Inner Mongolia" is the
   conventional short form (standard Nei Mongol); Grokipedia's IR8, Chernozem,
   Alluvium and Laterite pages carried reader-addressed text (not followed).
+- For Brandon's report: Haiti's 1987 constitution is in a languages stem; a new-constitution project was relaunched in February 2026 with no vote reported (recheck before shipping). Somalia's 2024 amendments not confirmed to leave the language article unchanged.
