@@ -1,0 +1,141 @@
+{
+ "unit": "weather-that-shaped-settlement",
+ "questions": {
+  "5556b9088e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets up the answer: 'low barrier island', 'highest ground ... less than 9 feet above the sea' and 'buildings were lifted' all point at raising the ground, and the key's 'raise the ground' echoes them. 'Storm cellars were dug' is dead on an island less than 9 feet high, and 'Rollers ... to move them inland' fights the stem's own 'rebuilt ... on its low barrier island'.",
+     "fix": "Make all four choices ways the ground could be raised, so the question asks HOW: 'Sand was pumped in by dredges from the channel' (key) / 'Dirt was hauled over from the mainland by train' / 'Rubble from the storm was packed in' / 'Shell and gravel were carted up from the beach'. Each wrong one must be sourced false (the ASCE page says the fill was sand dredged at the harbour entrance and carried up a canal dug through the town)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Wrong choice 'Tall wooden pilings were set in place' is partly true: while the fill went in, the buildings stood on hand-turned jackscrews and temporary stilts (factcheck, Grokipedia), so a careful reader can defend it.",
+     "fix": "Replace it (see the fix above), or, if kept in some form, make it plainly false: 'They were left standing for good on tall wooden stilts' (they were set down on the new fill)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'raising the ground by as much as 17 feet beside the seawall'. ASCE gives the fill as 'from a few inches to eleven feet thick', with the ground behind the seawall reaching about 17 feet in height; Wikipedia's 'as much as 17 ft' is the height reached, not the amount raised (factcheck: uncertain).",
+     "fix": "'... into about 500 city blocks, in places up to about 11 feet deep, raising the ground highest beside the seawall, almost to the top of the wall, and sloping it down toward the bay ...'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The setting (Galveston, the 1900 storm, 'less than 9 feet') repeats T3 texas's key context for Galveston. The key here is the fill, a new lesson, so it stands (factcheck agrees).",
+     "fix": "None needed; keep Galveston as setting only."
+    }
+   ]
+  },
+  "b0f8984b5f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "T3 texas's final context teaches that Galveston stands 'about 50 miles south-east of Houston'; this stem's 'A city about 50 miles inland' with a channel 'through Galveston Bay' hands the city back, and the key's name carries the city. 'Through Galveston Bay' also shuts out the Sabine-Neches Waterway (Beaumont, near Louisiana) and the Corpus Christi Ship Channel by their own names for any reader who knows the coast.",
+     "fix": "Drop the distance from the stem: 'A city up the bay answered by dredging a deep channel for ocean ships across Galveston Bay and up a winding bayou ...'. Keep the 50 miles in the context. Optionally trade the Corpus Christi Ship Channel for a waterway on Galveston Bay itself, such as the Texas City Channel, if sourced, so one more wrong choice lives inside the stem's bay."
+    }
+   ]
+  },
+  "0bcc280668": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: the Cherokee Outlet 'belonged to the Cherokee Nation until the land run of 1893' skips the sale Congress approved in March 1893 (factcheck: fair simplification).",
+     "fix": "'... belonged to the Cherokee Nation until it was sold and opened in the land run of 1893.'"
+    }
+   ]
+  },
+  "a30448ac1e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The key, California, is a T1 answer (where-the-united-states-lies keys it by its people), and here it is the default guess: Dust Bowl families 'drove west' for 'farm fields' to 'the state where the highway ended' is the best-known migration in US history. Oregon and Nevada die for anyone who knows Route 66 ends at Los Angeles, so the question is answered from common knowledge, not taught.",
+     "fix": "Re-key to a place inside California that the migrants reached, sourced first: e.g. the Arvin Federal Government Camp (Weedpatch Camp) in Kern County, the camp Steinbeck visited, or the town of Bakersfield; never the Central Valley (T1 where-americans-live-and-work's key). If California is kept, at least make the wrong choices Route 66 states (Arizona, New Mexico, Texas), so 'where the highway ended' is the whole test."
+    }
+   ]
+  },
+  "9f8dbf76a9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The question asks 'What did they say plowing would bring?', and the same promoters did claim the land would grow 'more fertile' and temperatures milder (factcheck: Wikipedia, Grokipedia), so 'Richer soil' and arguably 'Warmer winters' can be defended.",
+     "fix": "Ask what the four words said: 'What did Wilber's four words say would follow the plow?' (key 'Rain'), and replace 'Richer soil' with something no promoter claimed, e.g. 'Fewer grasshoppers' or 'Cheaper railroad freight', once checked."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A run of good years' and the hook's 'wet 1880s' lean toward rain before the reader reaches the choices.",
+     "fix": "'A run of years with good harvests in the late 1870s and 1880s ...' (the context can say the years were wet)."
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The key is an idea, not a place; the scope allows it, and the place anchor (western Kansas and Nebraska) is in the stem.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "c524191cac": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'The lake now bears the family name of the party's elected captain' makes the answer deducible: Tahoe, Pyramid and Mono are not family names, so Donner is the only surname among the four choices.",
+     "fix": "Drop the sentence; let the context say the lake and the pass carry the party's name. Ask: 'Beside which lake did they spend that winter?'. The no-deaths telling is right and should stay."
+    }
+   ]
+  },
+  "b442bddd5f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "City Creek is a local street-level name that no 8th-grade text teaches and few adults outside Utah know, so the question tests luck, not geography; and its name leans the guess ('City' = the stream the city grew beside), which the stem's story of the town's start invites.",
+     "fix": "Re-key to something an 8th grader can learn and hold: the range the valley's streams run down from, the Wasatch Range (no unit keys it), with the Oquirrh Mountains across the valley, the Uinta Mountains and the Wind River Range as wrong choices, once sourced: 'Within a day of making camp beside a mountain stream ... the start of the irrigated farms. From which mountain range, rising just east of the valley, did that stream and the others that watered the farms come down?' City Creek moves to the context."
+    }
+   ]
+  },
+  "5875b6a624": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Ohio Fever drew families from Maine and the rest of New England'. The sources reached use the name only for Maine's exodus (factcheck: uncertain).",
+     "fix": "'Ohio Fever drew families from Maine across the mountains in 1816 and 1817, and the cold year sent many more from all over New England to Ohio, western New York and the lands beyond; Vermont alone ...'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Lead's question: Kentucky, Tennessee and Louisiana Fever are not sourced as names of any exodus; the stem's 1816 Maine setting shuts them out, so they stand as plainly-not-the-answer choices. Louisiana, on the Gulf, is a weak choice for 'beyond the Appalachian Mountains'.",
+     "fix": "Leave the three as they are; keep the 1816 Maine frame explicit in the stem so none of them can be defended."
+    }
+   ]
+  },
+  "71904dd6b9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The Long Winter tells the true story' overstates a novel that changes some details.",
+     "fix": "'... is based on the true story of ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, history of place told plainly: no deaths, no gore, the Donner Party's suffering left out, measured facts throughout; Gulf of America (Gulf of Mexico) written once; no latitude or longitude number; no singular they. Wonder is strong (No Man's Land, a whole city lifted, Rain Follows the Plow, the Long Winter). Fix list: the Donner question's captain's-name clause gives the key (high); Galveston's choices and its two fact points; the Houston channel's 50 miles (T3 texas context); California, a T1 key and the default guess; the plow question's ask; City Creek's grade. The scope line's Valley Forge, the 1888 blizzard, the Delaware crossing and Mesa Verde's drought are unused, which is fine (history keys the battles). Two questions lean on people and land more than weather (the Houston channel, the Donner lake); both tie to a storm or a snow, so they hold."
+}
