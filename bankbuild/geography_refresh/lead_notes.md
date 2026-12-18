@@ -1139,3 +1139,23 @@ stays the place. T4 stays about 72% US ("keep it").
   HDI stem "nearly every country" (Monaco and North Korea unscored); the
   salt context's washing moved to rainy lands. The Zollverein's 1.7 million
   visitors rests on Grokipedia alone (in the context only).
+- Judge (seeing from above / grid / time zones), for the revise:
+  seeing: the Blue Marble stem names the photograph and keys another fact
+  (which way is up); the SRTM's dead equator choice replaced; Galileo's
+  choices all European space names, "first working satellites" from French
+  Guiana; the night-sky choices Singapore, Kuwait, Qatar, the UAE (the
+  atlas's next countries); the Iron Market stem without "made in Paris".
+  grid: the nautical-mile stem without "to Tasmania"; H4's stem asks what a
+  sea watch let navigators compare (all choices comparisons); the
+  great-circle choice "None, not even the equator" replaced (the Arctic and
+  Antarctic Circles); the magnetic pole stem names no direction that rules
+  out choices, "about 470 km apart in 2025"; the GPS stem says "the line that
+  a steel strip marks" (T1's prime-meridian key). time zones: Kiritimati's
+  1995 move to the context (not worked out by arithmetic); the Diomedes keyed
+  by the hours between their clocks (T4 keys the westward day); Xinjiang's
+  10 o'clock sunrise to the context; Germany 1916 re-keyed to a place (the
+  judge proposes Port Arthur and Fort William, Ontario, 1908, fact F31).
+- Russia-and-its-neighbours (T2) brief steered off: Ararat's country (T3),
+  the Zeravshan (T3), the Trans-Siberian's lights (T3), the Baltic at St.
+  Petersburg, Uzbekistan doubly landlocked and Sokh (T5), Almaty to Astana
+  (T5), "most time zones" (France, T5).
