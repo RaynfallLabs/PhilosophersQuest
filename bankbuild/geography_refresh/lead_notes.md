@@ -1031,3 +1031,9 @@ stays the place. T4 stays about 72% US ("keep it").
   density figure must match its population and area; Niger mostly Sahara,
   not "on its southern edge".
 - Cities fact-check (for the revise): Bangkok 'many times as many as Chiang Mai' (9-14 times by measure); Cidade de Deus 'began in the 1960s'. Rangoon and Bago are the US forms (Pegu the old name, replaced 1989).
+- **T5 languages-of-the-world keys:** Greek and Latin (Jones's Sanskrit),
+  Icelandic, Burmese (Sino-Tibetan), Hebrew (Afro-Asiatic), Borneo (Malagasy's
+  kin; re-keys T3 southeast-asia's Borneo by a new fact), Italian (the first
+  lingua franca), French and West African languages (Haitian Creole), Telugu
+  (Andhra Pradesh). Kolkata (Calcutta) and Madras kept out for T3
+  names-on-the-map-change. Taiwan named nowhere.
