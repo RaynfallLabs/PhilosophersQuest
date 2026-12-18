@@ -871,3 +871,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Passage left unkeyed. Grokipedia's Bab-el-Mandeb and Strait of Dover pages
   carried reader-addressed text (not followed); a Grokipedia page claims
   Hormuz closed in 2026 (to the fact-check).
+- **T5 countries-shapes keys:** 193 (UN members), the Zambezi (Caprivi),
+  the Russian and British empires kept apart (Wakhan), Uzbekistan (Sokh),
+  Liechtenstein (doubly landlocked), Nauru, Angola (Cabinda), Eritrea,
+  Vietnam (elongated). No shape term keyed (no reachable definition page).
+  Caprivi Strip and Wakhan Corridor are GNS variant names only, for
+  Brandon's report.
