@@ -1,0 +1,175 @@
+{
+  "unit": "how-climates-vary",
+  "questions": {
+    "c1890c7923": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'where El Niño's rains strike hardest' is stated flat.",
+          "fix": "'where El Niño's rains often strike hardest in Peru'. The Atacama stays a strong live lure, since the stem never places the desert in Peru."
+        }
+      ]
+    },
+    "42ffb8186d": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'Ordinary, steady rains' is dead: the stem says these years 'are felt far across the Pacific', so nothing ordinary happens.",
+          "fix": "Replace it with a live wrong answer, e.g. 'More cyclones on their coasts' (source that El Niño years bring fewer to eastern Australia)."
+        },
+        {
+          "axis": "tell",
+          "severity": "low",
+          "what": "The key is the only dry choice against three wet ones.",
+          "fix": "With the new choice, consider one more dry-side lure so the key is not the odd one out."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'Floods there come in La Niña years instead' is absolute.",
+          "fix": "'Floods there come more often in La Niña years'."
+        }
+      ]
+    },
+    "6b47e4395c": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "'a name often translated 'plateau of rivers'' rests on a single source; lead_notes asks to drop it.",
+          "fix": "Drop the translation: 'a sandstone highland ... where no river flows now'; the rock forests, arches and paintings carry the hook."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'the Tibesti Mountains and the Ennedi Plateau stand in Chad': the Tibesti reaches into Libya.",
+          "fix": "'stand mostly in Chad'."
+        }
+      ]
+    },
+    "937589d0f5": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "voice",
+          "severity": "low",
+          "what": "'which appears in the film The English Patient' is flat.",
+          "fix": "'which the novel and the film The English Patient made famous'."
+        }
+      ]
+    },
+    "0948df4d24": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "Lake Mega-Chad is the only choice built on a lake a 9th-grader knows, and 'at the southern edge of the Sahara' is how T3 wet-and-dry-lands-of-the-tropics places Lake Chad; the key is reachable from the familiar name alone.",
+          "fix": "Give Lake Mega-Chad in the stem and key something the student must know: the Bodélé itself (against other Saharan hollows, e.g. the Qattara Depression), or the forest its dust feeds (the Amazon, against other rain forests). Or drop the Sahara-edge location and give the wrong choices names as familiar as the key's."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context tells Lake Tritonis as a real lake ('was a lake of North Africa described by Greek writers').",
+          "fix": "'a lake of North Africa that Greek writers such as Herodotus describe'."
+        }
+      ]
+    },
+    "a2174faf2e": {
+      "verdict": "ok",
+      "issues": []
+    },
+    "5da91cf0f8": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "high",
+          "what": "'the shallow floor between Siberia and Alaska' points straight at the Bering Strait (T1 where-the-united-states-lies' context names it), and 'Beringia' is the only choice built on that name; with 'people first came from Asia into the Americas' the key needs no 9th-grade knowledge.",
+          "fix": "Name Beringia in the stem and key what covered it (dry grassland of grasses and herbs, against an ice sheet, spruce forest and marsh); then take the grasses and grazers out of the stem."
+        },
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'Zealandia' is dead: a drowned land named for New Zealand cannot lie between Siberia and Alaska.",
+          "fix": "Goes away with the re-key above; if the key stays, replace Zealandia with a lure that could sit in the north."
+        },
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "Context: 'Sundaland joined Sumatra, Java and Borneo to Asia' hands over T5 the-ocean-floor-and-the-law-of-the-sea's Sunda key ('Sumatra, Java and Borneo').",
+          "fix": "'Sundaland is the drowned land of Southeast Asia', as the Doggerland context says, with no island list."
+        },
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "Context: 'Zealandia is a continent drowned around New Zealand' hands over T5 the-ocean-floor-and-the-law-of-the-sea's Zealandia question (the sunken continent).",
+          "fix": "Take Zealandia out of the context (and out of the choices)."
+        },
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "'a land up to about 1,000 km wide': lead_notes asks to drop or range Beringia's width, which sources give differently.",
+          "fix": "Drop the width, or give the sources' range."
+        },
+        {
+          "axis": "voice",
+          "severity": "low",
+          "what": "'A Swedish botanist named this land in 1937' is padding.",
+          "fix": "Cut it, or name him if it stays."
+        }
+      ]
+    },
+    "ff1c3c0601": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "'Their larger colony had about 500 farms' counts the farm ruins found.",
+          "fix": "'the ruins of about 500 farms are known from their larger colony', or let stand."
+        }
+      ]
+    },
+    "d3a33a6229": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "high",
+          "what": "'the source of the great river that flows through Lake Geneva and on across France to the Mediterranean' names the Rhône, which lower tiers teach (T2 the-british-isles-and-western-europe's context, T2 climates-of-europe-and-russia's mistral down the Rhône valley, T1 living-with-the-land-around-the-world's upper Rhône valley); the key is 'the Rhône Glacier'.",
+          "fix": "Drop the river clause (and name no Furka Pass or Valais in the stem); hook by the white blankets and the ice grotto, or re-key."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "'Visitors have walked through an ice grotto cut into this glacier since about 1870' implies an unbroken run.",
+          "fix": "'for most summers since about 1870' (the grotto is cut anew each year)."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'a Swiss report of 2025' for the 60 per cent loss.",
+          "fix": "'a Swiss news report of 2025', or name the source."
+        }
+      ]
+    },
+    "715a46a1eb": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "'the largest passenger ship to make the voyage' is a record a later ship may break.",
+          "fix": "'then the largest passenger ship to make the voyage'."
+        }
+      ]
+    }
+  },
+  "unit_notes": "Five of ten stand; five need revision, two of them for high tells (Beringia, the Rhône Glacier). Avercamp's Little Ice Age, the Walker seesaw and Kiritimati are in scope but unkeyed; the line is still covered by El Niño, the green Sahara, the drowned lands, the Norse farms and the glacier. Climate is told descriptively throughout (no forecast, no alarm, no blame) and no physics is keyed (science's lane). No degree number and no singular they found."
+}

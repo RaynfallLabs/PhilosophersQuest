@@ -1014,3 +1014,10 @@ stays the place. T4 stays about 72% US ("keep it").
   report: Nay Pyi Taw's US form unconfirmed (GNS 2007 copy has "Naypyidaw" as
   provisional; Treasury writes "Nay Pyi Taw"); Astana, Almaty, Kibera
   confirmed.
+- Judge (Köppen / climates vary / where people live), for the revise: Köppen's
+  cerrado question dropped (unit at nine); the Mediterranean stem must not name
+  California or "south-western" (it hands over the west side); the taiga stem
+  drops the Southern Hemisphere clause; climates-vary's Beringia stem names
+  Beringia and keys what covered it; the Rhône Glacier stem drops the river
+  clause. The languages unit must never name Taiwan (the Austronesian spread
+  told from the Pacific side).

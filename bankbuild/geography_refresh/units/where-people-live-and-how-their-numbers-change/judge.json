@@ -1,0 +1,124 @@
+{
+  "unit": "where-people-live-and-how-their-numbers-change",
+  "questions": {
+    "b1cfeefda7": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "The context contradicts itself: 'about 170 to 180 million people into about 148,000 square km' divides to about 1,150-1,220 a square km, not 'some 1,300 or more' (that figure counts the land without its rivers).",
+          "fix": "'some 1,200 people to each square km, and more than 1,300 counted on its land alone, without its rivers' (or give one basis only)."
+        },
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'Iowa would then be about as crowded as one whole country' reads oddly, and an American 9th-grader knows Iowa in square miles.",
+          "fix": "'as crowded as one whole country' -> 'as crowded as a whole country'; 'about 56,000 square miles (146,000 square km)'."
+        }
+      ]
+    },
+    "9db878d0ec": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "'About half of all its people live in its capital' is the very clue of T3 china's Ulaanbaatar question ('nearly half of its country's people live in the city'), and the context names Ulaanbaatar with that half: together they hand the T3 question its answer, and a T3 learner can answer this one without knowing the density.",
+          "fix": "Drop the capital sentence from stem and context, so the density is what is tested."
+        },
+        {
+          "axis": "hook",
+          "severity": "low",
+          "what": "Without the capital sentence the stem is only numbers ('grassland, mountains and desert' echoes T1's 'grassy steppe and desert').",
+          "fix": "Add a sourced picture of the emptiness (e.g. how much land each person would have if spread evenly, about 45 hectares, from the sourced figures), not the herders or gers (T1's key)."
+        }
+      ]
+    },
+    "6c7cd37e00": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "The UN's 2022 prospects are often quoted as 'about 12 years' from seven to eight billion (re-dated seventh billion); the key holds because the stem counts by the UN's marked days and the wrong choices (five, twenty-five, fifty) lie far from both.",
+          "fix": "Let stand; optionally the context can add 'about eleven or twelve years, by different reckonings'."
+        },
+        {
+          "axis": "framing",
+          "severity": "low",
+          "what": "Context: 'the ninth billion is expected to take longer, until about 2037' is a projection without a source.",
+          "fix": "'the United Nations expects the ninth billion about 2037'."
+        }
+      ]
+    },
+    "22fe627a64": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "Centroid: 'death rate fell' appears in the key and one other choice, 'stayed high' in the key and another, and the migration choice is the odd one out with no rates; a test-wise student can pick the key blind.",
+          "fix": "Replace 'Far more people moved into India than moved out' with 'Its birth rate and its death rate both stayed high', so each half-clause appears twice."
+        }
+      ]
+    },
+    "a753f696ab": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'Niger, on the southern edge of the Sahara' - most of Niger lies inside the Sahara; its people live mostly along its southern edge.",
+          "fix": "'Niger, whose people live mostly along the Sahara's southern edge'."
+        },
+        {
+          "axis": "grade",
+          "severity": "low",
+          "what": "The maps question explains the pyramid in the stem but keys the country, so reading a pyramid is not itself tested.",
+          "fix": "Let stand (the scope asks for the pyramid as context); a later revision could ask what Niger's pyramid looks like."
+        }
+      ]
+    },
+    "c187a49ac7": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'In 2023 its women had, on average, about 0.72 children each' misstates the measure (a rate per woman over a lifetime, not children born that year).",
+          "fix": "'In 2023 its birth rate fell to about 0.72 children for each woman, the lowest of any country'. Dated, it stays true (the scope's 'say it timelessly')."
+        },
+        {
+          "axis": "tell",
+          "severity": "low",
+          "what": "South Korea and North Korea make a pair, and the key is one of the pair.",
+          "fix": "Let stand; North Korea is a fair lure."
+        }
+      ]
+    },
+    "31bafc94fc": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'the one-euro scheme's own website' implies one national scheme; each town runs its own, and Case a 1 euro lists them.",
+          "fix": "'on Case a 1 euro, the best-known list of these towns, in 2026'."
+        }
+      ]
+    },
+    "b9b5003296": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'nappies' may puzzle an American 9th-grader.",
+          "fix": "Use 'diapers', or 'nappies (diapers)' once."
+        }
+      ]
+    }
+  },
+  "unit_notes": "Five of eight stand; three need revision (Bangladesh's context arithmetic, Mongolia's capital clue from T3 china, the India choices' centroid). The OPEN framing holds: births, deaths and leaving are told as numbers and patterns, with no alarm and no verdict on any policy. Bangladesh's, Mongolia's and Niger's records are long-standing, and South Korea's figure is dated, so the records rule holds. No lower context teaches Bangladesh's or Mongolia's density. The four great clusters are left unkeyed (facts F25). No degree number and no singular they found."
+}

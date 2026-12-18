@@ -1,0 +1,170 @@
+{
+  "unit": "the-koppen-climate-map",
+  "questions": {
+    "b8072e57ae": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "voice",
+          "severity": "low",
+          "what": "The Geiger sentence ('Rudolf Geiger revised it after Köppen died, so it is sometimes called the Köppen-Geiger map') is padding the question never uses.",
+          "fix": "Move it to the context, or cut it. The Wegener tie can stay: science's Wegener unit names Köppen only as his father-in-law, so it hands over no science key."
+        }
+      ]
+    },
+    "450932e07e": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "high",
+          "what": "The stem names California, central Chile and 'south-western Australia' (the word 'western' is in the stem), so 'western side' is given away; 'mild, wet winters' then rules out the tropics and the polar circles. The key falls out of the stem with no 9th-grade knowledge.",
+          "fix": "Name the scrublands without the places that give the side (keep the maquis, matorral, fynbos and kwongan; leave out California and 'south-western'), so the student must know where on a continent this climate lies."
+        },
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "Centroid: three choices say 'western side' and two say 'a third to half of the way'; the key is the only choice that shares both, so a test-wise student can pick it blind.",
+          "fix": "Make the four a balanced 2x2: western/eastern side by 'a third to half of the way to the pole'/'in the tropics near the equator'; drop the polar-circle choice."
+        },
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "Lower questions handed over: 'the Mediterranean climate, with dry summers and mild, wet winters' beside 'the chaparral of California' answers T4 climates-of-the-united-states-explained (chaparral on California's coastal ranges, key Mediterranean) and T1 climates-of-the-united-states (California's coast: dry summers, rainy winters).",
+          "fix": "Leave the chaparral and California out of the stem (the other four scrub names carry the hook)."
+        },
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "Context: 'together they cover only about 1.5 per cent of Earth's land' rests on one figure; lead_notes asks for 'about 2 per cent or less'.",
+          "fix": "Say 'only about 2 per cent of Earth's land, or less'."
+        }
+      ]
+    },
+    "f8e4870f20": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "The key 'Cape Town, below Table Mountain' answers T3 africas-countries-and-cities, which asks for the tallest height above Cape Town (Table Mountain).",
+          "fix": "Key 'Cape Town, on the Atlantic coast' (parallel to 'Durban, on the Indian Ocean coast'), and keep Table Mountain out of the context."
+        }
+      ]
+    },
+    "923f74f044": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "'the humid subtropical type, with Shanghai and Atlanta' tells that Shanghai shares the climate of the US South, which answers T3 climate-regions-of-the-world's question that gives Shanghai's climate and asks for the American city (New Orleans, against Los Angeles, Milwaukee and Minneapolis). The context repeats Shanghai.",
+          "fix": "Drop Shanghai from stem and context: e.g. 'with Atlanta far to the north' or 'a type found on three other continents'."
+        },
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "Context: 'Darwin, in the far north, a tropical savanna climate with a wet season and a dry one' answers T2 climates-of-australia-the-pacific-and-canada's Darwin question (the capital with the Wet and the Dry).",
+          "fix": "Say only 'Darwin, in the far north, is tropical', or cut the Darwin clause."
+        },
+        {
+          "axis": "hook",
+          "severity": "low",
+          "what": "'one of the two cities where the tango was born' brushes T2 south-americas-countries-and-cities' La Boca key (its context has tango growing in Buenos Aires and Montevideo); mild, since no neighbourhood is named.",
+          "fix": "Let stand, or hook Buenos Aires by the River Plate instead."
+        }
+      ]
+    },
+    "a94466d795": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "The key 'Tasmania, south of mainland Australia' with the context's 'like Hobart its capital' answers T2 australia's question (the island of Hobart, about 240 km south of the mainland).",
+          "fix": "Key 'Tasmania, in Australia' (the other three keep their country tags) and take Hobart out of the context."
+        }
+      ]
+    },
+    "45a6572955": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "high",
+          "what": "'almost missing from the Southern Hemisphere' eliminates the polar group (Antarctica) and the dry group (Australia's deserts), and 'long, bitter winters' eliminates the temperate group: the key falls out of the stem by elimination.",
+          "fix": "Keep the key and drop the Southern Hemisphere clause from the stem (teach it in the context), so the student must place the taiga among Köppen's groups (polar stays a live lure); or re-key to why the south lacks the group, with hedged wrong reasons."
+        },
+        {
+          "axis": "other",
+          "severity": "low",
+          "what": "'spreads across Canada, Scandinavia and Siberia' restates T1 the-worlds-natural-regions' taiga-by-Siberia key; a mild leak of the kind lead_notes lets stand.",
+          "fix": "Optionally 'across the far north of North America, Europe and Asia'."
+        },
+        {
+          "axis": "tell",
+          "severity": "low",
+          "what": "Length parity 1.62: 'the continental group' is the longest choice.",
+          "fix": "No change needed if the stem is fixed; otherwise 'the polar group' could become 'the polar (tundra and ice) group'."
+        }
+      ]
+    },
+    "aebff04856": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'What happens on the land close to that 10°C line?' rules out 'The sea stays frozen through the summer' by its own wording.",
+          "fix": "Ask 'What happens near that 10°C line?', or replace the sea choice with a land one, e.g. 'The rivers stay frozen all summer long'."
+        },
+        {
+          "axis": "other",
+          "severity": "low",
+          "what": "'treeless tundra' restates T1 the-worlds-natural-regions' tundra key ('hardly a tree'); mild.",
+          "fix": "Let stand."
+        }
+      ]
+    },
+    "81f0d58ebf": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'its thermometer fell to -53.0°C' follows Beiji in the sentence, so 'its' could be read as the village's rather than Mohe's.",
+          "fix": "'Mohe's thermometer fell to ...', or move Beiji after the record."
+        }
+      ]
+    },
+    "414aa7f19f": {
+      "verdict": "drop",
+      "issues": [
+        {
+          "axis": "other",
+          "severity": "high",
+          "what": "The key is given away below: T2 the-amazon's context ('The cerrado is the savanna of Brazil's central plateau') and T2 making-a-living-from-land-and-sea's stem and card ('the Cerrado, the vast savanna of central Brazil'). The stem's Darwin months (wet about December to March, dry May to September) also answer T2 climates-of-australia-the-pacific-and-canada's Darwin question.",
+          "fix": "No rewrite keeps the cerrado keyed; lead_notes lets the unit stand at nine. If a tenth is wanted, take another G9.C2 facet keyed by a place no lower tier keys (e.g. the tropical rainforest belt)."
+        },
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'the Amazon rainforest' and 'the pampas' are dead to anyone who knows T1 the-worlds-natural-regions (rainforest; pampas as temperate grassland); only the caatinga is a live lure.",
+          "fix": "Goes with the drop."
+        }
+      ]
+    },
+    "39f7990b7b": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "other",
+          "severity": "medium",
+          "what": "'Mexico City stands about 2,240 m up' is the figure T1 our-neighbours-canada-and-mexico's Mexico City question gives (about 2,240 metres, 7,350 feet); the stem hands that question over.",
+          "fix": "'Mexico City stands high on the Mexican Central Plateau', with no figure. Bogotá's 2,640 m can stay: T2 climates-of-latin-america keys the zone (tierra fría), which this question never names."
+        }
+      ]
+    }
+  },
+  "unit_notes": "Nine questions can stand after revision; the cerrado question is dropped (lead_notes lets the unit stand at nine). Three of the nine still ask 'which place shares type X' (Cape Town, Sydney, Tasmania): vary one if there is room. G9.C2's tropical rainforest belt is not taught here (the steppes are T3's). Ruling 4 is kept (no latitude or longitude degree number), climate is told descriptively with no forecast or blame, no physics is keyed, and no singular they was found."
+}
