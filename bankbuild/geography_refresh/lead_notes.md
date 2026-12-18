@@ -961,3 +961,11 @@ stays the place. T4 stays about 72% US ("keep it").
   "one of the sunniest". BGN confirms Guayaquil, Vladivostok, Marseille,
   Glarus.
 - Revise (rivers/ocean/climate): Grokipedia's Gulf of Corryvreckan page carried reader-addressed text (not followed).
+- **T5 the-koppen-climate-map keys:** plant cover (what Köppen built on),
+  the west side a third to half of the way to the pole, Cape Town (a
+  climograph), Sydney (humid subtropical), Tasmania (marine west coast), the
+  continental group (missing in the south), the forest giving way to tundra
+  (the 10°C line), rain mostly in summer (dry-winter continental), the
+  cerrado, the temperate group (Mexico City and Bogotá). Grokipedia's
+  Köppen, Tree line and Cerrado pages carried reader-addressed text (not
+  followed); Sakhalin and Mohe unchecked in the GNS.
