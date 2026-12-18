@@ -981,3 +981,13 @@ stays the place. T4 stays about 72% US ("keep it").
   1,600 km: drop or range it); the Beringia context must not name "Sumatra,
   Java and Borneo" or Zealandia (T5 ocean-floor keys). Grokipedia's Eastern
   Settlement page carried reader-addressed text (not followed).
+- Köppen fact-check (for the judge and revise): the Mediterranean's share of
+  land "about 2 per cent or less"; the cerrado is taught as a savanna in T2
+  the-amazon's context and in T4 making-a-living's stem, and the llanos as a
+  tropical savanna in T3 climates-of-latin-america, so the savanna question
+  must be re-keyed to another facet or dropped (the unit may stand at nine);
+  the chaparral beside "Mediterranean" in the stem answers T4; Darwin's wet
+  and dry months answer T2; "Mexico City ... 2,240 m" answers T1; Cape Town
+  "below Table Mountain" and Tasmania with Hobart restate T2 keys (allowed if
+  nothing lets a lower question be answered). Beiji's GNS entry sits 15-20 km
+  off its Wikipedia place (for Brandon's report).
