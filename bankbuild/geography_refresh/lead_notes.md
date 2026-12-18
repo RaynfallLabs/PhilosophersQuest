@@ -1055,3 +1055,4 @@ stays the place. T4 stays about 72% US ("keep it").
   position only; Burmese given its round letters as the hook; Haitian
   Creole's plantation clause moved to the context. The two bracketed names of
   four (Rangoon (Yangon), Bago (Pegu)) stand.
+- Recheck dropped Köppen's Mediterranean-side question (map knowledge still gave it) and climates-vary's Rhône Glacier (for Brandon's report: SRF, 5 Sept 2026: the Valais government closed the ice grotto and the covers came off). Köppen stands at 8, climates-vary at 9.

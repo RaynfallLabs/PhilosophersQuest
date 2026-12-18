@@ -1,0 +1,60 @@
+{
+ "unit": "the-koppen-climate-map",
+ "questions": {
+  "b66bf059ab": {
+   "verdict": "fail",
+   "why": "The tropics half of the 2x2 is still dead, so the old tell (a stem that rules out the tropics) is not fixed: the stem places the maquis 'round the Mediterranean Sea' and the fynbos at 'South Africa's Cape', which no 9th-grader puts 'in the tropics near the equator', and the climate is named for the Mediterranean itself. That leaves western against eastern, and the same two places settle it by map knowledge alone (the Mediterranean at Eurasia's western end, the Cape on the Atlantic side, as this unit's own Cape Town key and T1's Cape Town stem say), so the key falls out with no knowledge of where the climate lies. The revision note's 'no choice is ruled out' does not hold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mediterranean_climate",
+    "https://en.wikipedia.org/wiki/Mediterranean_forests,_woodlands,_and_scrub"
+   ]
+  },
+  "f8e4870f20": {
+   "verdict": "pass",
+   "why": "Airport 1991-2020 normals: January 23.1°C (warmest), July 12.7°C, June 92.3 mm and July 84.8 mm, January 9.4 and February 9.6 mm, 492.8 mm a year; the metro coast is on the Atlantic. No Table Mountain.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Town"
+   ]
+  },
+  "e9fb17ed7b": {
+   "verdict": "pass",
+   "why": "Buenos Aires Cfa, hot humid summers with frequent thunderstorms, frost about twice a year, rain every month on average; Sydney Cfa. No Shanghai; Darwin only 'tropical'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Climate_of_Buenos_Aires",
+    "https://en.wikipedia.org/wiki/Climate_of_Sydney"
+   ]
+  },
+  "a94466d795": {
+   "verdict": "pass",
+   "why": "Oceanic (Cfb) climate found in Tasmania, New Zealand and southern Chile; 'marine west coast' is another name. No Hobart.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oceanic_climate"
+   ]
+  },
+  "cb0e307934": {
+   "verdict": "pass",
+   "why": "Taiga is subarctic, Köppen group D; group D is extremely rare in the Southern Hemisphere, only in some highlands (the context's 'a few patches high in the mountains' holds). The Southern Hemisphere clause and Siberia are out of the stem.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taiga",
+    "https://en.wikipedia.org/wiki/Köppen_climate_classification"
+   ]
+  },
+  "c2b9e53cbf": {
+   "verdict": "pass",
+   "why": "The northernmost tree line roughly follows the 10°C warmest-month isotherm; polar group = warmest month below 10°C. With 'close to that 10°C line' the sea choice is live again.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arctic",
+    "https://en.wikipedia.org/wiki/Köppen_climate_classification",
+    "https://en.wikipedia.org/wiki/Tree_line"
+   ]
+  },
+  "dd69caa2db": {
+   "verdict": "pass",
+   "why": "Mexico City is 'in the Valley of Mexico on the high Mexican Central Plateau', Cwb (subtropical highland, temperate group); tropical group needs every month at least 18°C. No height figure for Mexico City; tierra fría not named.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mexico_City",
+    "https://en.wikipedia.org/wiki/Köppen_climate_classification"
+   ]
+  }
+ }
+}

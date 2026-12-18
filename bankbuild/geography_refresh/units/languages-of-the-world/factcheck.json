@@ -159,6 +159,171 @@
      "note": "Japonic (Japanese and the Ryukyuan languages) and Koreanic (Korean and Jeju) are both small families."
     }
    ]
+  },
+  "f96d3e9d31": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Somalis prize spoken poetry above every other art",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Somali_language",
+     "note": "Grokipedia: 'poetry, regarded as the paramount art form'; 'poetry holding the highest prestige'."
+    },
+    {
+     "claim": "Somalia 'has been called a nation of poets'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Culture_of_Somalia",
+     "note": "Held as worded (passive, no attribution in the stem). Wikipedia's Culture of Somalia and Somali poetry pages: 'has often been referred to as a \"Nation of Poets\"', credited to the Canadian novelist Margaret Laurence ('among others'); Grokipedia's Somali language page does not use the phrase, and Britannica refused the fetch, so no independent second source was reached (WebSearch spent). Do not attribute it to Laurence in the stem or context."
+    },
+    {
+     "claim": "Somali is Afro-Asiatic (Cushitic); the family is spoken from the Horn of Africa and North Africa to south-west Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Afroasiatic_languages",
+     "note": "'spoken predominantly in West Asia, North Africa, the Horn of Africa, and parts of the Sahara and Sahel'."
+    },
+    {
+     "claim": "Key: Hebrew is Afro-Asiatic (Semitic, Canaanite)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Afroasiatic_languages",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Persian (Indo-European, Iranian branch, many Arabic loanwords)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Persian_language",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Turkish (Turkic, Oghuz; Arabic and Persian loanwords)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Turkish_language",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Swahili (Bantu, Atlantic-Congo / Niger-Congo; many Arabic loanwords)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Swahili_language",
+     "note": "'a Bantu language of the Atlantic-Congo language family'; Atlantic-Congo is the core of Niger-Congo, so 'Niger-Congo family' holds."
+    },
+    {
+     "claim": "Context: Arabic is 'Somalia's other official language'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Somalia",
+     "note": "The 2012 Provisional Constitution: 'The official language of the Federal Republic of Somalia is Somali (Maay and Maxaa-tiri), and Arabic is the second language.' Wikipedia's Somalia page: 'The official and national language of the country is Somali, and Arabic is recognised as a second language.' Fix: 'Hebrew and Arabic, which Somalia's constitution names its second language, belong to ...'."
+    },
+    {
+     "claim": "Context: Hebrew and Arabic in the Semitic branch, Somali in the Cushitic branch",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Afroasiatic_languages",
+     "note": ""
+    }
+   ]
+  },
+  "385b4b6a3d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Madagascar is the world's fourth-largest island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madagascar",
+     "note": ""
+    },
+    {
+     "claim": "It lies about 400 km off the south-east coast of Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mozambique_Channel",
+     "note": "The Mozambique Channel is 419 km across at its narrowest: 'about 400 km' holds."
+    },
+    {
+     "claim": "Malagasy is Austronesian; the family's seafarers spread east across the Pacific to Hawaii, New Zealand and Easter Island and west to Madagascar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Austronesian_languages",
+     "note": "'It ranges from Madagascar to Easter Island in the eastern Pacific'; Hawaiian and Maori are Austronesian. Taiwan, the family's homeland, is rightly not named."
+    },
+    {
+     "claim": "Key: Borneo (Malagasy's nearest kin, Ma'anyan, is spoken in southern Borneo)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malagasy_language",
+     "note": "'most closely related to the Ma'anyan language, still spoken on Borneo'; Grokipedia: 'Ma'anyan language, spoken in southern Borneo'; Wikipedia's Ma'anyan page: native to Central and South Kalimantan, East Barito branch. Borneo is T3 southeast-asia's key by another fact (three countries); this is the new fact the lead's notes allow."
+    },
+    {
+     "claim": "Wrong: Sri Lanka (Sinhala, Indo-European; Tamil, Dravidian), New Guinea, Zanzibar (Swahili, Bantu)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Austronesian_languages",
+     "note": "New Guinea's coasts do carry Austronesian (Oceanic) languages, but none is Malagasy's nearest kin, so the choice stays wrong. Zanzibar's Swahili gave Malagasy loanwords, not kinship."
+    },
+    {
+     "claim": "Context: Ma'anyan spoken along the Barito River in southern Borneo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Malagasy_language",
+     "note": "Ma'anyan belongs to the East Barito group in Central and South Kalimantan, the Barito basin."
+    },
+    {
+     "claim": "Context: settlers reached Madagascar more than a thousand years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malagasy_language",
+     "note": "Wikipedia: 'around the 5th century AD or perhaps between the 7th and 13th centuries'; Grokipedia 500-800 CE. Even the latest range (13th century) is over 700 years; the earliest and most-cited dates (5th-10th centuries) are well over a thousand years. Holds as 'more than a thousand years ago' on the main estimates."
+    },
+    {
+     "claim": "Context: later settlers from East Africa added Bantu and Swahili words",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madagascar",
+     "note": "'A wave of Bantu-speaking migrants from southeastern Africa arrived around the year 1000'; Malagasy took Bantu loanwords after c. 1000 (Wikipedia) and Swahili/Sabaki words in the 8th-13th centuries (Grokipedia)."
+    },
+    {
+     "claim": "Context: Malagasy remains the westernmost Austronesian language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malagasy_language",
+     "note": "'Malagasy is the westernmost Austronesian language'."
+    }
+   ]
+  },
+  "348fa16abe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sailors, merchants, pilgrims and captives in Mediterranean ports such as Algiers and Tunis used a trade tongue no one spoke from birth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mediterranean_Lingua_Franca",
+     "note": "Grokipedia: sailors, merchants, pilgrims, corsairs, diplomats and captives; ports Algiers, Tunis, Tripoli; it 'lacked native speakers'. Grokipedia's page carried a block of instructions to the reader (not followed)."
+    },
+    {
+     "claim": "'Franks' meant Western Europeans; lingua franca = 'Frankish language'; the term now means any bridge language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mediterranean_Lingua_Franca",
+     "note": "'the term \"Franks\" was actually applied to all Western Europeans during the late Byzantine Period'."
+    },
+    {
+     "claim": "Key: Italian (most of its words)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mediterranean_Lingua_Franca",
+     "note": "Wikipedia: 'Based mostly on Northern Italy's languages (mainly Venetian and Genoese)'; Grokipedia: about 58% Italo-Romance. Note: the western variety of Algiers later leaned on Spanish ('Ibero-Romance lexical material dominated in the Maghreb'; Grokipedia: the Algiers variant 'centered on Spanish lexicon'). Spanish is not a choice, so the key stands, but the reviser may name Tunis and Tripoli instead of Algiers and Tunis to keep the stem's ports on the Italian side."
+    },
+    {
+     "claim": "Wrong: French (about 4%), Arabic (about 3%), Greek (minor)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mediterranean_Lingua_Franca",
+     "note": ""
+    },
+    {
+     "claim": "Context: built mostly on the Italian of Venice and Genoa, with words from Spanish, French, Arabic and Turkish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mediterranean_Lingua_Franca",
+     "note": ""
+    },
+    {
+     "claim": "Context: English has more second-language than native speakers and is the world's great lingua franca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/English_language",
+     "note": "L1 380 million, L2 1.077 billion (2021); 'a global lingua franca'."
+    },
+    {
+     "claim": "Context: Malay has long been a lingua franca in the islands of Southeast Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malay_language",
+     "note": "'Old Malay served as the lingua franca of traders ... across the region'."
+    }
+   ]
   }
  },
  "unit_notes": ""

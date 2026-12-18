@@ -28,29 +28,6 @@
   {
    "tier": 5,
    "topic": "the-koppen-climate-map",
-   "strand": "climate",
-   "question": "Five far-apart lands share the Mediterranean climate, with a long dry season and a rainy one, and each has its own name for its wild scrubland, such as the maquis round the Mediterranean Sea, the matorral in South America, the fynbos of South Africa's Cape and the kwongan in Australia. Where on its continent does each of these five lands lie?",
-   "answer": "On the western side, a third to half of the way to the pole",
-   "choices": [
-    "On the western side, a third to half of the way to the pole",
-    "On the eastern side, a third to half of the way to the pole",
-    "On the western side, in the tropics near the equator",
-    "On the eastern side, in the tropics near the equator"
-   ],
-   "context": "All five lie on the western side of a continent, between about a third and half of the way from the equator to the pole, where the summers are dry and the rain comes in winter; together they cover only about 2 per cent of Earth's land, or less. At the same distances from the equator the east sides of the continents get rain in every season, while the lands of the tropics near the equator stay warm in every month.",
-   "facts": [
-    "F6",
-    "F16",
-    "F17",
-    "F23",
-    "F38"
-   ],
-   "hook": "five far-apart scrublands with their own names, the maquis, the matorral, the fynbos and the kwongan",
-   "grade_note": "The five Mediterranean regions and their place on western coasts are named in G9.C2's line, the classic pattern of the world climate map in 9th-grade World Geography."
-  },
-  {
-   "tier": 5,
-   "topic": "the-koppen-climate-map",
    "strand": "maps",
    "question": "A climograph charts one southern African city's year, with a line for each month's average temperature and a bar for each month's rain. On one, the line peaks at about 23°C in January and dips to about 13°C in July. The bars are tallest in June and July, close to 90 mm each, while January and February get less than 10 mm apiece. Which city does it show?",
    "answer": "Cape Town, on the Atlantic coast",
@@ -239,6 +216,11 @@
    "old_hash": "414aa7f19f",
    "question": "Darwin, in Australia's tropical north, is warm all year, with a wet season from about December to March and a dry one from May to September. Köppen's map gives it the tropical savanna type, which it shares with Africa's grasslands dotted with trees. Which region of Brazil lies in the same type?",
    "why": "Judge said drop and the lead agrees: T2 the-amazon's context and T2 making-a-living's stem already call the cerrado Brazil's savanna, and the stem's Darwin months answered T2's Darwin question. The unit stands at nine."
+  },
+  {
+   "old_hash": "b66bf059ab",
+   "question": "Five far-apart lands share the Mediterranean climate, with a long dry season and a rainy one, and each has its own name for its wild scrubland, such as the maquis round the Mediterranean Sea, the matorral in South America, the fynbos of South Africa's Cape and the kwongan in Australia. Where on its continent does each of these five lands lie?",
+   "why": "failed the re-check: The tropics half of the 2x2 is still dead, so the old tell (a stem that rules out the tropics) is not fixed: the stem places the maquis 'round the Mediterranean Sea' and the fynbos at 'South Africa's Cape', which no 9th-grader puts 'in the tropics near the equator', and the climate is named for the Mediterranean itself. That leaves western against eastern, and the same two places settle it by map knowledge alone (the Mediterranean at Eurasia's western end, the Cape on the Atlantic side, as this unit's own Cape Town key and T1's Cape Town stem say), so the key falls out with no knowledge of where the climate lies. The revision note's 'no choice is ruled out' does not hold."
   }
  ]
 }

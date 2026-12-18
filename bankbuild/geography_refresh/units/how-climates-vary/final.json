@@ -184,28 +184,6 @@
    "tier": 5,
    "topic": "how-climates-vary",
    "strand": "climate",
-   "question": "White fleece blankets are spread over part of a glacier high in the Swiss Alps in the warm months, and beneath them the ice melts up to about 70 per cent less. Visitors have come since about 1870 to walk through an ice grotto cut into this glacier, its blue walls glistening. Which glacier is it?",
-   "answer": "the Rhône Glacier",
-   "choices": [
-    "the Great Aletsch Glacier",
-    "the Gorner Glacier",
-    "the Morteratsch Glacier",
-    "the Rhône Glacier"
-   ],
-   "context": "The Rhône Glacier, where the Rhône begins, has lost about 60 per cent of its volume since 1850, and its blankets slow the melting only where they lie. The Great Aletsch, the largest glacier in the Alps, feeds the Rhône by a side river, the Gorner lies below Monte Rosa near Zermatt, and at the Morteratsch, which drains to the Inn and the Danube, researchers have worked on covering the ice with machine-made snow instead.",
-   "facts": [
-    "F30",
-    "F31",
-    "F33",
-    "F45"
-   ],
-   "hook": "a Swiss glacier wrapped in white blankets each summer, with an ice grotto visited since about 1870",
-   "grade_note": "A 9th-grade World Geography course teaches how climates change and vary, read in places (El Niño, the green Sahara, the ice-age map, glaciers and passages measured). The curriculum line names the Alps' glaciers measured by surveys."
-  },
-  {
-   "tier": 5,
-   "topic": "how-climates-vary",
-   "strand": "climate",
    "question": "Roald Amundsen's Gjøa, a converted herring boat with a crew of six, took from 1903 to 1906 to make the first voyage through this sea lane by ship, waiting out two winters in the ice at a harbour on King William Island. In 2016 the cruise ship Crystal Serenity, then the largest passenger ship to make the voyage, sailed through it in summer on a cruise of about a month from the Pacific coast to New York. Which sea lane is it?",
    "answer": "the Northwest Passage",
    "choices": [
@@ -255,5 +233,11 @@
   }
  },
  "added": {},
- "dropped": []
+ "dropped": [
+  {
+   "old_hash": "c0e580886b",
+   "question": "White fleece blankets are spread over part of a glacier high in the Swiss Alps in the warm months, and beneath them the ice melts up to about 70 per cent less. Visitors have come since about 1870 to walk through an ice grotto cut into this glacier, its blue walls glistening. Which glacier is it?",
+   "why": "failed the re-check: The stem's present tense no longer holds. On 5 September 2026 SRF reported that the Valais government ordered the Rhône Glacier's ice grotto closed (the tunnel and the plastic covers had no permit, in a protected floodplain area; an appeal is possible) and that the operator has already taken the covers off; German Wikipedia now says the grotto could be visited 'bis 2026' and that laying the covers was ruled not approvable in 2026. So 'White fleece blankets are spread over part of a glacier ... in the warm months' and 'Visitors have come since about 1870 to walk through an ice grotto' describe something that has stopped. The river clause is gone, as asked."
+  }
+ ]
 }
