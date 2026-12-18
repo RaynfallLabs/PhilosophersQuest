@@ -1,0 +1,134 @@
+{
+ "unit": "surveying-and-height-on-a-map",
+ "questions": {
+  "7786059a32": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "51a2cd5f3c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A student can answer from T3 alone, without the survey's story: T3 the-roof-of-the-world teaches Kangchenjunga as the third-highest mountain and Makalu as the fifth, and Nanga Parbat (ninth) and Annapurna are T3 keys too. Of the four choices Kangchenjunga is simply the highest, so 'the one thought highest before Peak XV' is the highest-ranked choice.",
+     "fix": "Swap Makalu (or Annapurna) for K2: K2 is higher than Kangchenjunga, but the survey had not measured it in 1847 (Montgomerie sighted it only in 1856), so the ranking shortcut fails and the T4 fact decides. Never offer Dhaulagiri: it was thought the highest from about 1808 to 1838, so it is partly true."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: Peak XV's sums 'came to exactly 29,000 feet, but the survey published 29,002 so the figure would not look like a rounded guess'. A well-known story, but often told as an anecdote; the fact-check should source it as fact or attribute it.",
+     "fix": "If unsourced as fact: 'the survey is said to have published 29,002...'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Kangchenjunga is also T3 the-roof-of-the-world's key, by a different fact (its name, its sacred summit, the 1955 climbers' promise); this unit keys it as the peak once thought highest, as the lead assigned. Two units, two facts: let stand.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "e31bfd0588": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "Names without a verdict: Chomolungma is the Tibetan name shown on the maps of 1721 and 1733, Sagarmatha is given as Nepal's name today, and Mount Everest stays the RGS's name. Good. The context's Tibet and Nepal on either side touch T1 great-mountains' key (Nepal and China), a higher-tier mention that stands.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "eb7827dd82": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Weak wrong choices. 'Second of his survey stations' is dead: the stem says he stood on one mountaintop and marked each peak in turn, so there was one station. 'Second in height in the range' falls once the stem has said K2 is second-highest on Earth (Everest, the first, is not in the Karakoram), and 'marking each with a K ... and a number' leans toward the list. Only 'Second in height on Earth' is a strong lure.",
+     "fix": "Stem: 'Thomas Montgomerie of the Great Trigonometrical Survey sighted the great peaks of the Karakoram from Kashmir in 1856, about 210 km away, and labelled them with a K, for Karakoram, and a number. The peak he labelled K2 is the second-highest mountain on Earth, and as no local name for it was found, the label stuck. What did his 2 stand for?' Without the single mountaintop the station choice comes alive. 'Second in height in the range' may stay as a reasoning lure for the grade."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'K, for Karakoram' names T3 the-roof-of-the-world's key (K2's range) in the stem: a higher-tier mention of a lower-tier key, and the label's meaning is this question's fact. Kashmir is named only as a region, with no country, as the lead requires.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "68aed35da4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "medium",
+     "what": "The answer is the meaning of a word in an agency's name, not a fact about a place, and the stem's hook is two dates (a 1791 'birthday' and the 1801 map of Kent). The wonder (an army supply board mapping Britain because it feared a French invasion, starting with the county most open to attack) waits in the context, where it must stay while the key is the word's meaning, or it hands the key over.",
+     "fix": "Re-key to the place: 'Britain's Board of Ordnance, which armed the army and navy, set a survey going in 1791 because it feared that revolutionary France might invade. Its first map, published in 1801, covered the county most open to attack across the Channel. Which county was it?' Key 'Kent'; choices e.g. 'Sussex', 'Essex', 'Cornwall' (each to be checked as wrong). Or, keeping the word's meaning, give the stem a non-military hook a student would remember."
+    }
+   ]
+  },
+  "dc43d4a59e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem says the sea's height was recorded 'every 15 minutes'; the context says Newlyn's level 'came from hourly heights'. Both can be true, but a student may read them as a contradiction.",
+     "fix": "Context: '...so it takes years of readings to find: Newlyn's came from the readings of May 1915 to April 1921.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Newlyn, the largest fishing port by tonnage in England' is a record: the fact-check should confirm 'by tonnage' (sources also rank it by value).",
+     "fix": "If unconfirmed: 'one of the largest fishing ports in England'."
+    }
+   ]
+  },
+  "e00c07616d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Each placed so that in clear weather at least two others could be seen from it', with the mapping agency's name, makes the plate a sighting instrument: the rain gauge and the weather vane are dead, and only the compass stays live.",
+     "fix": "Move the 'at least two others could be seen' clause to the context (it belongs with the web of triangles there). Replace 'A rain gauge, for weather records' with 'A sextant, for sighting the Sun and stars' and 'A weather vane, for wind direction' with 'A barometer, for measuring height' (both to be checked as wrong). Avoid a lamp or beacon choice (lamps were used on the pillars) and a levelling choice (benchmarks are levelling marks)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Science's T4 winds-air-masses-and-fronts stem calls a theodolite 'a surveyor's telescope' in passing (its key is the jet stream). Another bank's stem, not its key: it stands.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "74b4ee70ef": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Wrong choice 'The same bearing from the summit' uses 'bearing', a term no stem or card in the unit teaches.",
+     "fix": "'The same compass direction from the summit'."
+    }
+   ]
+  },
+  "f3f4ca0663": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The name answers without the map skill: Half Dome is famous for its sheer face, and T1 the-west teaches that it 'looks like a giant dome cut in half' (card: 'with one side sliced off'). A student who cannot read contours picks 'A sheer cliff' from the name alone.",
+     "fix": "Ask about the other side, so the name lures the wrong way: 'On a topographic map of the dome, the contour lines on its rounded south and east sides lie much farther apart than on its north-west face. What do lines farther apart show?' Key 'A gentler slope'; choices e.g. 'A steeper slope', 'A stream valley', 'A deeper drop'. Keep the cables as the hook."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Half Dome ... above Yosemite Valley' names T1 the-west's key (Yosemite National Park): a higher-tier mention of a lower-tier key, which stands as the lead's practice allows.",
+     "fix": "None needed."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 questions (strands maps 7, land 1, places 1, against a plan of maps 8 and places 1: close enough, as Half Dome's contour question is a map skill on a place). The scope's core is here: the baseline and triangulation, Peak XV and Kangchenjunga, Everest's names, K2's label, the Ordnance Survey, mean sea level, trig pillars and the theodolite, contour lines twice (Hutton's invention and reading steepness). Left out: the USGS, a benchmark as a key, the contour interval and hilltop rings; a reviser replacing the Ordnance question could take the contour interval instead. No latitude or longitude number anywhere. Kashmir is named only as a region; nothing puts K2 or Montgomerie's peaks in Pakistan or India. Everest's local names carry no verdict. Map-reading questions (contours) are answerable from the stem's words. Cross-unit: the three units judged together key no common fact. No stem or context here hands over a key of a unit in review or of a final unit, except higher-tier mentions that stand: T1's Everest as the highest, T3's Karakoram ('K, for Karakoram'), T1's Yosemite. Kangchenjunga is keyed by T3 too, by another fact (weighed and let stand); its question here must not be answerable from T3's rankings (see 51a2cd5f3c). Other banks: history keys the first ascent of Everest (Hillary and Tenzing), and nothing here keys it; science's Hutton is James Hutton, not this unit's Charles Hutton. No fact-check has run yet: the 29,002-feet story and Newlyn's 'by tonnage' are for it."
+}
