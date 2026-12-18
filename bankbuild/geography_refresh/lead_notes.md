@@ -795,3 +795,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Fort Astoria and Tallgrass prairie pages may have carried reader-addressed
   text (not followed).
 - Roads and rails revise (from its fact-check): the Niagara Escarpment runs on south of the Door Peninsula; Independence 'at the western edge of Missouri, then the frontier'; hand-overs: the Pony Express context names Independence, the Independence context names the Santa Fe Trail, the Erie stem's 'at Buffalo'.
+- Making-a-living revise (from its fact-check): Marshall's find at Sutter's Mill set off the Gold Rush (not the first find); Moby-Dick's early chapters set in New Bedford; replace 'the Tidewater' choice (no 'South Carolina' in the stem: T4 americas-regions' context would give it away); 'Carson City has no mines' unsourced; Leadville's silver by 1876; drop 'a mile a day'.
