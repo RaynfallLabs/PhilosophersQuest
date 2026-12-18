@@ -781,3 +781,9 @@ stays the place. T4 stays about 72% US ("keep it").
   follow the plow; Ohio Fever named for Maine, and Kentucky/Tennessee/
   Louisiana Fever unsourced as wrong choices (replace).
 - Grokipedia's Canary Current, Antarctic Circumpolar Current and Sargasso Sea pages carried reader-addressed text (not followed). Currents' revise: the Sargasso 'no land borders it' (Bermuda lies within it); drop the Space Coast/Cape Canaveral clue (T1 key); the Canary map key is given away by T3 dry-places' context and three of this unit's contexts.
+- **T4 tying-the-country-together keys:** Cumberland (Maryland), Albany, the
+  Niagara Escarpment (Lockport), Independence (Missouri), Santa Fe, St.
+  Joseph, Omaha, Sacramento. Albany, Santa Fe and Sacramento are T1 capital
+  answers, keyed here by a new fact; Independence is named in a T1 compass
+  stem (judge to weigh). Grokipedia's Niagara Escarpment, Mount Hood and
+  perhaps Santa Fe Trail pages carried reader-addressed text (not followed).
