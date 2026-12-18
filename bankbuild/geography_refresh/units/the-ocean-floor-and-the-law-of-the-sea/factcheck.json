@@ -1,0 +1,429 @@
+{
+ "unit": "the-ocean-floor-and-the-law-of-the-sea",
+ "questions": {
+  "c5e0462d8c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Challenger Deep, the deepest known point of the sea floor, nearly 11 km (10,935 m, 2021), at the southern end of the Mariana Trench",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Challenger_Deep",
+     "note": "Grokipedia: 'the deepest known point on Earth's seabed', 10,935 m, southern end of the Mariana Trench. Wikipedia agrees (10,935 +/- 6 m)."
+    },
+    {
+     "claim": "Named for HMS Challenger, whose crew sounded it with a weighted line on 23 March 1875; also for HMS Challenger II (record depth, 1951)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Challenger_Deep",
+     "note": "Wikipedia: 4,475 fathoms (8,184 m) at station 225 on 23 March 1875 with a Baillie-weighted marked rope; the name honours HMS Challenger and HMS Challenger II (1950-52). Grokipedia: weighted hemp rope and lead line; Challenger II's echo sounder, 1951. 'Named for a British survey ship' is a fair simplification; the context gives both ships."
+    },
+    {
+     "claim": "Trieste: bathyscaphe; Jacques Piccard and Don Walsh; descent about five hours; 20 minutes on the bottom; a window cracked on the way (1960)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trieste_(bathyscaphe)",
+     "note": "23 January 1960; descent about five hours; about 20 minutes on the bottom; an outer Plexiglas window pane cracked past about 9,000 m."
+    },
+    {
+     "claim": "Context: about 300 km south-west of Guam",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Challenger_Deep",
+     "note": "Wikipedia: Guam about 164 nautical miles (about 304 km) to the north-east. Grokipedia says about 340 km. 'About 300 km' holds on Wikipedia's figure; 'a few hundred km' would cover both."
+    },
+    {
+     "claim": "Wrong: the Horizon Deep (Tonga Trench), real and shallower; context calls it the second deepest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tonga_Trench",
+     "note": "About 10,800 m (Vescovo 10,823 m); 'the second deepest point on Earth, after the Challenger Deep'."
+    },
+    {
+     "claim": "Wrong: the Emden Deep (Philippine Trench), real and shallower",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philippine_Trench",
+     "note": "10,540 m."
+    },
+    {
+     "claim": "Wrong: the Scholl Deep (Kermadec Trench), real and shallower",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kermadec_Trench",
+     "note": "Trench maximum 10,047 m; the 2022 team 'reached the bottom of the Scholl Deep nearly 10 km below the surface'."
+    },
+    {
+     "claim": "Name form: the Challenger Deep (GNS); Guam and the Mariana Islands as hand-overs",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/undersea_features/c/ch.html",
+     "note": "GNS mirror lists Challenger Deep (deep). Guam is named only as a locator (T1 where-the-united-states-lies keys Guam by another fact); the Mariana Islands are not named or keyed, only the trench."
+    }
+   ]
+  },
+  "62ded32b8d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Zealandia, about 4.9 million km2 of continental crust, about 94 per cent under the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zealandia",
+     "note": "Grokipedia: about 4.9 million km2, about 94% below sea level. Wikipedia: 4,900,000 km2, 94%."
+    },
+    {
+     "claim": "More than half the size of Australia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zealandia",
+     "note": "Wikipedia: 'more than half the exposed land area of the Australian continent' (Australia about 7.7 million km2)."
+    },
+    {
+     "claim": "New Caledonia a French island chain famous for its nickel, one of Zealandia's high points (second-largest part above water)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Caledonia",
+     "note": "Sui generis collectivity of France; about 6% of world nickel, about 90% of exports. The 2025 Bougival plan for a 'State of New Caledonia' inside France has not taken effect (Wikipedia: the National Assembly rejected a follow-up bill in 2026); either way it stays French. Archipelago: Grande Terre, the Loyalty Islands and others."
+    },
+    {
+     "claim": "Eleven geologists argued in 2017 that it is a continent ('Zealandia: Earth's Hidden Continent')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zealandia",
+     "note": "GSA Today, 2017, Nick Mortimer with ten co-authors (eleven). Grokipedia notes no wide international consensus; the stem says 'argued', which holds."
+    },
+    {
+     "claim": "Context: Maori name Te Riu-a-Maui",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zealandia",
+     "note": "Te Riu-a-Maui; GNS Science adopted it beside Zealandia in 2019 (Grokipedia)."
+    },
+    {
+     "claim": "Wrong: Sahul, the ice-age land joining Australia and New Guinea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sahul",
+     "note": "A paleocontinent of mainland Australia, Tasmania, New Guinea and the Aru Islands, joined in glacial lowstands; described fairly, and not a drowned slab round New Caledonia."
+    },
+    {
+     "claim": "Wrong: Lemuria, a sunken land in the Indian Ocean proposed in 1864 and dropped once plate tectonics was understood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lemuria",
+     "note": "Philip Sclater, 1864, to explain lemur fossils in Madagascar and India; replaced by plate tectonics and continental drift. Described as a disproved idea, fairly."
+    },
+    {
+     "claim": "Wrong: Mauritia, a small piece of an old continent buried under Mauritius and Reunion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mauritia_(microcontinent)",
+     "note": "A Precambrian microcontinent between India and Madagascar; its crust 'buried under basaltic lavas' on Reunion and Mauritius. Fair."
+    }
+   ]
+  },
+  "40117235a0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ice-age seas about 120 m lower; the whole Sunda Shelf bare as a marshy plain; rivers across it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sundaland",
+     "note": "Wikipedia (Sundaland): sea level fell 'by approximately 120 meters', 'the entire Sunda Shelf was exposed'; Wikipedia (Sunda Shelf): exposed 'as a marshy plain'; drowned rivers (the Molengraaff or North Sunda River). Grokipedia says 'largely exposed' with river valleys, marshy plains and savannas."
+    },
+    {
+     "claim": "Now rarely more than 50 m deep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sunda_Shelf",
+     "note": "'Sea depths over the shelf rarely exceed 50 metres.' Grokipedia agrees."
+    },
+    {
+     "claim": "Key: Sumatra, Java and Borneo joined to mainland Asia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sunda_Shelf",
+     "note": "Grokipedia: the exposed shelf connected the mainland to Borneo, Sumatra, Java (and Palawan); Wikipedia (Sundaland): land bridges connected Borneo, Java and Sumatra to the Malay Peninsula and mainland Asia."
+    },
+    {
+     "claim": "Wrong: Sulawesi, Flores, Timor; Halmahera, Seram, Buru; Lombok, Sumbawa, Sumba never joined to Asia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wallacea",
+     "note": "All in Wallacea (Sulawesi, the Maluku Islands incl. Halmahera, Seram, Buru, and the Lesser Sundas Lombok, Sumbawa, Sumba, Flores, Timor); 'deep-water barriers that have persisted even during Pleistocene low sea levels'; no Wallacean island was joined to Asia."
+    },
+    {
+     "claim": "Context: about 1.85 million km2 under the Java Sea and southern South China Sea; flooding finished some 7,000 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sunda_Shelf",
+     "note": "1.85 million km2 (also under the Gulf of Thailand); Sundaland: submergence continued 'until about 5000 BC'; Grokipedia: near-modern levels 8,000-6,000 years ago."
+    },
+    {
+     "claim": "Hand-over check (context)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wallacea",
+     "note": "Not a fact error. The context's 'Lombok ... lie beyond deep-water straits' describes the Wallace Line's ground (animal's key) without naming it, and tells that Lombok's strait is deep, the reason T5 the-worlds-chokepoints keys the Lombok Strait for the deepest tankers. Mild; the reviser may drop Lombok from that sentence (say 'Sulawesi, Flores, Timor and the Maluku Islands')."
+    }
+   ]
+  },
+  "1d99eca38f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sebastian Steudtner rode a wave about 26 m tall at Praia do Norte in 2020, the largest ever surfed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nazar%C3%A9_Canyon",
+     "note": "26.2 m (86 ft), October 2020; Guinness and the WSL accepted it; Wikipedia says it 'remains the world record as of 2026'. Grokipedia: 26.21 m, Guinness's largest ever surfed by a man. Durability advice: a surf record can fall any winter at Nazare itself; 'a world-record wave about 26 metres tall in 2020' would survive a new record better than 'the largest ever surfed'."
+    },
+    {
+     "claim": "Nazare an old fishing town in Portugal; Praia do Norte beside it; swells there much higher than elsewhere on the coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nazar%C3%A9,_Portugal",
+     "note": "Evolved 'from a fishing village' into a resort on the Silver Coast, Leiria District; the canyon makes Praia do Norte's waves far larger."
+    },
+    {
+     "claim": "Key: a deep canyon cut into the sea floor (the Nazare Canyon) builds the waves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nazar%C3%A9_Canyon",
+     "note": "Grokipedia: the canyon refracts and focuses the swell toward the Nazare headland, about 1.5 to 2 times higher than nearby; Wikipedia (Nazare): the canyon 'increases and converges the incoming ocean swell'."
+    },
+    {
+     "claim": "Context: largest undersea canyon in Europe, about 230 km long, about 5,000 m deep, head about 1 km off Nazare",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nazar%C3%A9_Canyon",
+     "note": "All as stated (Grokipedia: head a few metres off the beach at about 20 m deep; Wikipedia: about 1 km)."
+    },
+    {
+     "claim": "Context: swell runs faster along the deep canyon than over the shelf, so the canyon bends and gathers the waves onto Praia do Norte",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nazar%C3%A9_Canyon",
+     "note": "Grokipedia's refraction and focusing account supports it; Wikipedia's canyon page tags its speed sentence as disputed, so keep the wording at this level (no 'no loss of energy')."
+    },
+    {
+     "claim": "Context: Garrett McNamara's 23.8 m record in 2011",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nazar%C3%A9,_Portugal",
+     "note": "'In November 2011 ... a then-record-breaking giant wave measuring 23.8 m (78 ft)'; Grokipedia: 23.77 m, 1 November 2011."
+    },
+    {
+     "claim": "Wrong: a seamount, a coral reef, a lava reef",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nazar%C3%A9_Canyon",
+     "note": "None is the cause at Nazare; the sources give the canyon alone."
+    },
+    {
+     "claim": "Name: Nazare Canyon as the BGN writes it",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-240253&fid=6437&c=undersea_features",
+     "note": "GNS: 'Nazare Canyon' with the accent, name type N (BGN standard), canyon."
+    }
+   ]
+  },
+  "d57e58890b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Every six hours up to 400 million m3 through a channel 150 m wide and 3 km long; whirlpools up to 10 m across and 5 m deep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saltstraumen",
+     "note": "All quoted on Wikipedia; Grokipedia agrees (width 130-150 m, whirlpool 4-5 m deep)."
+    },
+    {
+     "claim": "Key: the Saltstraumen, one of the strongest tidal currents in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saltstraumen",
+     "note": "Wikipedia's hedge; Grokipedia calls it the strongest. 'One of' holds."
+    },
+    {
+     "claim": "Context: about 10 km south-east of Bodo, crossed by a road bridge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saltstraumen",
+     "note": "'about 10 km south-east of the town of Bodo'; the Saltstraumen Bridge (1978) on County Road 17. (Grokipedia's intro says 33 km, the road distance; its own geography section says 10 km.)"
+    },
+    {
+     "claim": "Wrong: the Moskenstraumen (Moskstraumen), open sea off Lofoten, Poe's maelstrom",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moskstraumen",
+     "note": "'located in the open sea rather than in a strait or channel'; inspired Poe's 'A Descent into the Maelstrom' (1841). Not a 150 m channel."
+    },
+    {
+     "claim": "Wrong: the Naruto Strait, navigable channel 500 m wide",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naruto_Strait",
+     "note": "'the navigational width is only 500m'; between Awaji Island and Shikoku."
+    },
+    {
+     "claim": "Wrong: the Strait of Messina, about 3 km wide between Sicily and mainland Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+     "note": "3.1 km at its narrowest (Sicily and Calabria). No bridge built yet."
+    },
+    {
+     "claim": "Names as the BGN writes them",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-415965&fid=4386&c=norway",
+     "note": "GNS: Saltstraumen and Moskenstraumen both name type N (BGN standard), marine channel; Saltstrommen and Moskenesstraumen are separate entries. 'The Moskenstraumen (Moskstraumen)' follows the naming rule."
+    }
+   ]
+  },
+  "e8ed0383ff": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Abyssal plains among the flattest places on Earth; the CCZ's abyssal hills and plains, about 4.5 million km2, 3,000-6,000 m down, between Hawaii and Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Clarion%E2%80%93Clipperton_zone",
+     "note": "All as stated; Grokipedia (Abyssal plain): 'the smoothest and flattest large-scale terrain on Earth'."
+    },
+    {
+     "claim": "It lies beyond every country's waters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abyssal_plain",
+     "note": "In 'the Area' beyond national jurisdiction (Wikipedia and Grokipedia)."
+    },
+    {
+     "claim": "'An authority set up under the law of the sea decides who may mine it'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Deep_sea_mining",
+     "note": "True under UNCLOS (the ISA), but now contested: an April 2025 US executive order revived permits under the US Deep Seabed Hard Mineral Resources Act, and The Metals Company applied to NOAA for a commercial recovery permit in the CCZ; the ISA says it 'remains the only legal authority' (Wikipedia). Fix: 'an authority set up under the Law of the Sea treaty grants the licences to explore it' (the ISA holds 17 CCZ exploration contracts, June 2025), which stays true either way."
+    },
+    {
+     "claim": "Key: potato-sized lumps holding manganese and nickel (polymetallic nodules)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abyssal_plain",
+     "note": "'potato- to golf ball-sized concretions'; manganese up to 30%, nickel 1-2%, copper, cobalt. Wikipedia: CCZ 'one of the world's largest known fields of polymetallic nodules'."
+    },
+    {
+     "claim": "Context: ISA estimates more than 21 billion tonnes; none yet mined for sale",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Deep_sea_mining",
+     "note": "21 billion tonnes: Wikipedia (CCZ). 'None yet mined for sale': Grokipedia says no commercial exploitation as of October 2025, TMC aiming at Q4 2027; I could not confirm whether NOAA granted a permit in 2026 (WebSearch spent; the Federal Register refused the fetch). Date it: 'though none had been mined for sale by 2025'."
+    },
+    {
+     "claim": "Wrong: vent chimneys holding copper and zinc (on the ridges); sand and gravel; oil and gas (on the shelves)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hydrothermal_vent",
+     "note": "None is the CCZ's prize. Context wording: offshore oil and gas also come from deep water on the continental slopes (Brazil, the Gulf of America), so 'come mostly from the continental margins' would be more exact than 'the shallow continental shelves' (wording, not keyed)."
+    }
+   ]
+  },
+  "771cfc6200": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Orwell finished Nineteen Eighty-Four on Jura",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barnhill,_Jura",
+     "note": "'completed his final novel, Nineteen Eighty-Four, at Barnhill' (lived there 1946 to January 1949); Wikipedia (Orwell): manuscript finished by December 1948."
+    },
+    {
+     "claim": "In 1947 he nearly drowned in the strait between Jura and Scarba when his boat's engine broke off and fell into the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Corryvreckan",
+     "note": "Mid-August 1947 (Orwell page: 19 August); 'the boat's small engine suddenly sheared off from its mounts and dropped into the sea'. Grokipedia's telling (a capsized dinghy; Orwell swam with his son to a rock) names no engine but does not contradict it."
+    },
+    {
+     "claim": "Flood tide races over a deep hole and a rock pinnacle; roar heard 16 km away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Corryvreckan",
+     "note": "'a deep hole and a rising pinnacle', basalt, 70 to 29 m; 'can be heard 10 mi (16 km) away'; 8.5 knots. Grokipedia notes a 2012 survey found a steep rock buttress rather than a pyramid; 'a rock pinnacle' still holds."
+    },
+    {
+     "claim": "Key: the Gulf of Corryvreckan",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/united_kingdom/g/gu.html",
+     "note": "GNS lists 'Gulf of Corryvreckan' (sound); facts.md gives type N."
+    },
+    {
+     "claim": "Context: 'said to be the third largest whirlpool in the world'; stranded on a rock until lobstermen saw the fire",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Corryvreckan",
+     "note": "Hedged correctly (Grokipedia's body says only 'one of the largest'); 'passing lobstermen noticed a fire the party had lit'."
+    },
+    {
+     "claim": "Wrong: the Pentland Firth, the Sound of Islay, the Sound of Mull",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/united_kingdom/s/so.html",
+     "note": "All real GNS names; none lies between Jura and Scarba (Islay-Jura; Mull-mainland; Orkney-Caithness)."
+    }
+   ]
+  },
+  "8cfc97dd8b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Point Nemo, about 2,700 km from the nearest land (2,688 km)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Point_Nemo",
+     "note": "'each roughly 2,688 km (1,670 mi) away'; Grokipedia (Pole of inaccessibility) agrees."
+    },
+    {
+     "claim": "ISS astronauts passing overhead sometimes the nearest people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Point_Nemo",
+     "note": "'sometimes the closest human beings are astronauts aboard the International Space Station'."
+    },
+    {
+     "claim": "Spacecraft sunk around it; the ISS planned to come down near it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Point_Nemo",
+     "note": "A 'spacecraft cemetery'; the ISS 'planned to crash into the ocean near Point Nemo in 2031' (Grokipedia: around 2030). No stem says Mir fell at the point."
+    },
+    {
+     "claim": "Context: three nearest islands (one off Easter Island, one off Antarctica); Lukatela 1992; named for Captain Nemo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pole_of_inaccessibility",
+     "note": "Ducie Island, Motu Nui (Easter Island), Maher Island (off Antarctica); Hrvoje Lukatela, 1992; Captain Nemo."
+    },
+    {
+     "claim": "Wrong: Null Island, where the equator meets the prime meridian, about 570 km from land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Null_Island",
+     "note": "Not an actual island; nearest land a Ghanaian islet about 570 km north. No degree number is written (ruling 4 holds); Ghana (T3's key) is not named."
+    },
+    {
+     "claim": "Wrong: the Sargasso Sea; Bermuda at its edge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sargasso_Sea",
+     "note": "'Bermuda is near the western fringes of the sea'; NOAA: 'only sea without a land boundary'. Matches T4 currents' card ('western edge'), so it does not mislead about T4's key."
+    },
+    {
+     "claim": "Wrong: the Bermuda Triangle, Bermuda one corner",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bermuda_Triangle",
+     "note": "Corners Miami, Bermuda, San Juan."
+    }
+   ]
+  },
+  "808681b30d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: France, EEZ of more than 10 million km2 from islands across the oceans, Tahiti among them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Exclusive_economic_zone",
+     "note": "en.wikipedia and Grokipedia: 11,691,000 km2 (first); fr.wikipedia: 10,186,624 km2 (second). Over 10 million either way."
+    },
+    {
+     "claim": "'Only the United States holds a zone of about the same size'",
+     "result": "uncertain",
+     "source": "https://fr.wikipedia.org/wiki/Zone_%C3%A9conomique_exclusive_de_la_France",
+     "note": "Holds on Grokipedia (France 11.69, US 11.35, Australia 8.2 million) and en.wikipedia (Australia 8.5), but fr.wikipedia gives France 10.19, the US 11.35 and Australia 9.03 million, so Australia is as close to France as the US is. Fix: 'Its zone and the United States' are the two largest on Earth', which every source gives."
+    },
+    {
+     "claim": "The sea where it alone may fish, drill and mine",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exclusive_economic_zone",
+     "note": "Sovereign rights to explore and exploit living and non-living resources; other states keep navigation, overflight and cables."
+    },
+    {
+     "claim": "Context: up to 200 nautical miles; most coasts overseas in three oceans; French Polynesia about 4.8 million km2, more than a hundred islands, Tahiti best known",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/French_Polynesia",
+     "note": "118 islands and atolls, capital Papeete on Tahiti; en.wikipedia: French Polynesia's EEZ 4,766,689 km2, fr.wikipedia 4,793,620 km2 (Grokipedia inconsistent: 'more than 5 million' and '4.5 million'). Clearer wording: 'almost all of it around overseas lands' rather than 'its coasts, most of them overseas'."
+    },
+    {
+     "claim": "Context: the UK's zone the fifth largest, about 6.8 million km2",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exclusive_economic_zone",
+     "note": "Grokipedia and en.wikipedia: fifth, 6.8 million."
+    },
+    {
+     "claim": "Wrong: the United Kingdom, Portugal, the Netherlands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Exclusive_economic_zone",
+     "note": "None holds Tahiti or a 10-million zone."
+    },
+    {
+     "claim": "Context: ships of every country may sail through; the high seas belong to no country",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exclusive_economic_zone",
+     "note": "UNCLOS freedoms in the EEZ; widths not keyed."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked 2026-12-17 by WebFetch on direct pages (WebSearch's shared allowance was spent at the first call). Uncertain: (1) Clarion-Clipperton: 'an authority set up under the law of the sea decides who may mine it' is contested since the US began its own permit process in 2025; key the ISA's exploration licences instead, and date 'none yet mined for sale' (no commercial mining as of October 2025; a 2026 NOAA permit could not be checked). (2) France: 'Only the United States holds a zone of about the same size' fails on French Wikipedia's figures (France 10.19, US 11.35, Australia 9.03 million km2); say France's and the US's are the two largest. Advice, not errors: Nazare's 'the largest ever surfed' is a record that can fall any winter (say 'a world-record wave'); Challenger Deep to Guam 304 km (Wikipedia) or 340 km (Grokipedia); oil and gas also come from deep slopes, not only shelves. Hand-overs: the Sunda context's 'Lombok ... beyond deep-water straits' hints at the chokepoints' Lombok Strait key and describes the Wallace Line's ground unnamed (drop Lombok there); Guam is a locator only (T1 keys it by another fact); the Mariana Islands are never named or keyed; France is keyed in T1 (Mont Blanc) and T2 (the prime meridian) by other facts; the Sargasso Sea and Bermuda as wrong choice and locator agree with T4 currents' card; Null Island carries no degree number and Ghana is unnamed; the Zealandia context's Maori name sits beside T2's Maori key (higher tier, mild). No science or animal key is keyed: no plate mechanism, shelf edge, vent life or Wallace Line by name. Names (GNS mirror): Saltstraumen, Moskenstraumen (type N), Nazare Canyon (type N, with the accent), Gulf of Corryvreckan, Sound of Islay, Sound of Mull, Pentland Firth, Challenger Deep all listed. No latitude or longitude number appears; no singular they. Grokipedia pages read (Challenger Deep, Trieste, Zealandia, New Caledonia, Sunda Shelf, Wallacea, Nazare Canyon, Saltstraumen, Gulf of Corryvreckan, Abyssal plain, Deep sea mining, Pole of inaccessibility, Bermuda Triangle, Exclusive economic zone, French Polynesia): no reader-addressed text reported."
+}

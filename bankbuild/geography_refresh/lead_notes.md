@@ -950,3 +950,5 @@ stays the place. T4 stays about 72% US ("keep it").
   exclusive economic zone). For Brandon's report: BGN standard names for the
   Saltstraumen, the Gulf of Corryvreckan, the Nazaré Canyon and "the
   Moskenstraumen"; no GNS entry for Zealandia, Point Nemo or the Sirena Deep.
+- **T5 what-decides-a-climate keys:** Guayaquil, Tórshavn, Vladivostok, the foehn (Glarus 1861), Ticino, the Roaring Forties, Tromsø, the doldrums, Marseille, 'It lies far inland' (Verkhoyansk). T3 climates-of-europe context trimmed of 'the foehn a warm wind of the Alps'. For Brandon's report: BGN confirmed Tórshavn, Verkhoyansk, Lugano, Tromsø; Ticino the GNS region name.
+- Ocean-floor fact-check: the nodules' authority is contested since the US opened its own permits in 2025 (key the exploration licences, date 'none yet mined for sale'); France's and the US's zones 'the two largest' (Australia close too); take Lombok out of the Sunda Shelf context (the chokepoints' Lombok Strait key).
