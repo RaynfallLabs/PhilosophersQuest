@@ -960,3 +960,4 @@ stays the place. T4 stays about 72% US ("keep it").
   chinook (T3 key); Marseille "the largest port on the Mediterranean" and
   "one of the sunniest". BGN confirms Guayaquil, Vladivostok, Marseille,
   Glarus.
+- Revise (rivers/ocean/climate): Grokipedia's Gulf of Corryvreckan page carried reader-addressed text (not followed).
