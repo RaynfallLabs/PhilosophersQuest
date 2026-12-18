@@ -1,0 +1,388 @@
+{
+ "unit": "industry-development-and-trade",
+ "questions": {
+  "3d2be47dfb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the HDI measures health (life expectancy at birth), schooling (mean years for adults 25+, expected years for children) and income (GNI per person)",
+     "result": "ok",
+     "source": "https://hdr.undp.org/data-center/human-development-index",
+     "note": ""
+    },
+    {
+     "claim": "Introduced by the UNDP in its first Human Development Report, 1990; Mahbub ul Haq (Pakistani) led its making, drawing on Amartya Sen (Indian)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Human_Development_Index",
+     "note": "Grokipedia: Haq 'as project director, spearheaded its development', with Sen; Wikipedia: 'developed by Pakistani economist Mahbub ul-Haq', reports 'launched ... in 1990'. 'A team led by' holds."
+    },
+    {
+     "claim": "Scores from 0 to 1",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Human_Development_Index",
+     "note": ""
+    },
+    {
+     "claim": "Norway near the top, Niger near the bottom (hooks, not keyed)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index",
+     "note": "HDR 2026 (2025 data): Norway 2nd (0.973); Niger 186th of 193 (0.466). Both hold under rank changes as worded."
+    },
+    {
+     "claim": "Niger mostly Sahara; Norway pumps oil and gas from under the North Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Niger",
+     "note": "Lead's note: 'mostly Sahara' (about 80 per cent). Norway's Ekofisk and other fields lie under the North Sea (Grokipedia Norway, per facts F5)."
+    },
+    {
+     "claim": "Wrong choices: happiness, freedom, jobs, housing, trade, factory output are not HDI components",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Human_Development_Index",
+     "note": "Grokipedia notes the index omits political freedoms and subjective well-being."
+    },
+    {
+     "claim": "Context: built so countries are judged by how people live, not income alone",
+     "result": "ok",
+     "source": "https://hdr.undp.org/data-center/human-development-index",
+     "note": "UNDP: created to stress that people and their capabilities, not economic growth alone, should be the criteria."
+    }
+   ]
+  },
+  "22ba1f08ce": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: services employ about seven in ten South Korean workers",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/KR/indicator/SL.SRV.EMPL.ZS?format=json&date=2015:2025",
+     "note": "ILO modelled estimate: 70.7% (2023), 71.1% (2024), 71.5% (2025); Wikipedia infobox 70.6% (2017). Stable; survives change."
+    },
+    {
+     "claim": "In 1970 half of its workers farmed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economy_of_South_Korea",
+     "note": "'the proportion of people employed in agriculture falling from 50% to 8.5% between 1970 and 2000, and to 7% in 2008'."
+    },
+    {
+     "claim": "Wrong choices: manufacturing, farming/fishing/mining, construction are each far below seven in ten",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/KR/indicator/SL.IND.EMPL.ZS?format=json&date=2018:2025",
+     "note": "Industry (manufacturing + construction + mining + utilities) 23.7% (2024); agriculture 5.2%."
+    },
+    {
+     "claim": "Hooks: Samsung memory chips, Hyundai cars, gas tankers (LNG carriers) from Korean yards",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Economy_of_South_Korea",
+     "note": "Samsung ~40-45% of DRAM (2024); Hyundai 4.14 million vehicles (2024); Korean yards lead in LNG carriers."
+    },
+    {
+     "claim": "Context: farm workers fell 'to under one in twenty'",
+     "result": "error",
+     "source": "https://api.worldbank.org/v2/country/KR/indicator/SL.AGR.EMPL.ZS?format=json&date=2018:2025",
+     "note": "The ILO modelled estimate is just OVER one in twenty: 5.0% (2018), 5.3% (2023), 5.2% (2024), 5.1% (2025). Only the CIA's 2017 figure (4.8%) and Grokipedia's undated 'under 5%' put it under. Fix: 'to about one in twenty'."
+    },
+    {
+     "claim": "Context: factories and building about a quarter; the three sectors defined",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three-sector_model",
+     "note": "Industry 23.7-24.6% by year: 'about a quarter' holds."
+    }
+   ]
+  },
+  "078429dba1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Shaft XII's old boiler house holds the Red Dot Design Museum (a museum of modern/contemporary design)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "'Today it houses the Red Dot Design Museum'; Red Dot Design Award page: 'the boiler house of Zollverein coal mine, shaft 12'."
+    },
+    {
+     "claim": "Shaft XII opened in 1932; its winding tower became a symbol of German heavy industry",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "Grokipedia: production began 1 February 1932."
+    },
+    {
+     "claim": "Coal came up until 1986",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "Mining ceased 23 December 1986."
+    },
+    {
+     "claim": "The whole complex, shafts to coking plant, is a World Heritage Site",
+     "result": "ok",
+     "source": "https://de.wikipedia.org/wiki/Kokerei_Zollverein",
+     "note": "Inscribed 14 December 2001; the coking plant was declared World Heritage together with the mine (UNESCO's own page refused the fetch, 403)."
+    },
+    {
+     "claim": "More than 1.7 million visitors a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "'over 1.7 million visitors annually as of 2025'."
+    },
+    {
+     "claim": "Wrong choices: car-parts factory, shopping centre and cinema, data centre",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "No such use of the boiler house (or of the site) is recorded."
+    },
+    {
+     "claim": "Context: rebuilt by Foster + Partners; more than 2,000 exhibits of contemporary design (award winners)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "Grokipedia: museum opened in the boiler house 'following renovations by Foster + Partners'; Wikipedia (Red Dot Design Award): 'more than 2000 exhibits of contemporary design'."
+    },
+    {
+     "claim": "Context: Schupp and Kremmer, Bauhaus style; mining began 1851",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zollverein_Coal_Mine_Industrial_Complex",
+     "note": "Grokipedia: 'a style influenced by the Bauhaus movement'; Wikipedia: New Objectivity, Bauhaus-influenced. First coal 1851."
+    }
+   ]
+  },
+  "74e6c91cf2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Yangshan stands on a cluster of small islands at sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yangshan_Port",
+     "note": "On the Yangshan Islands, about 30 km south-east of Shanghai's mainland, northern Hangzhou Bay / East China Sea; Wikipedia: reclaimed land linking Lesser Yangshan to nearby islands of the Zhoushan archipelago."
+    },
+    {
+     "claim": "Opened in stages from 2005",
+     "result": "ok",
+     "source": "https://zh.wikipedia.org/wiki/洋山深水港",
+     "note": "Phase 1 opened 10 December 2005 (English Wikipedia's text says 2004 but its infobox 2005)."
+    },
+    {
+     "claim": "'its newest terminal, opened in 2017, is fully automated'",
+     "result": "error",
+     "source": "https://zh.wikipedia.org/wiki/洋山深水港",
+     "note": "Phase IV (opened 10 December 2017) is fully automated, but it is no longer the newest: the West Section 1 of the Xiaoyangshan North container terminal went into operation on 10 December 2026 (zh.wikipedia, citing Shangguan News, 2026-12-10: 'Shanghai port's third fully automated terminal'). Fix: 'and a fully automated terminal opened there in 2017' (or 'its first fully automated terminal opened in 2017')."
+    },
+    {
+     "claim": "Donghai Bridge: a road bridge, S-shaped, 32.5 km",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Donghai_Bridge",
+     "note": "'32.5-kilometre-long' cable-stayed road bridge, six lanes, 'S-shaped alignment', opened 10 December 2005, container trucks the majority of traffic (zh.wikipedia's bridge section says 31 km; 32.5 km is the common figure)."
+    },
+    {
+     "claim": "Wrong choices: a large island in the Yangtze's mouth (Chongming); the north shore of the Yangtze's mouth; the far shore of Hangzhou Bay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chongming_Island",
+     "note": "None is Yangshan's site; the port is on offshore islands, not on Chongming or any mainland shore."
+    },
+    {
+     "claim": "Context: old harbour 7 to 9 m deep; Yangshan 15 to 17 m; about 30 km out in the East China Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yangshan_Port",
+     "note": "Huangpu 'average depth is only 7 to 9 meters'; Yangshan 'natural depths' 15 to 17 m."
+    },
+    {
+     "claim": "Context: Chongming, the large farming island in the Yangtze's mouth, is part of Shanghai",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chongming_Island",
+     "note": "Primary landmass of Chongming District, Shanghai; rice and crab farming."
+    }
+   ]
+  },
+  "6520af7058": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Maasvlakte 2 is the Port of Rotterdam's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maasvlakte",
+     "note": "'This project extended the port of Rotterdam by about 2,000 hectares'."
+    },
+    {
+     "claim": "About 2,000 hectares built out into the North Sea from 2008 to 2013",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maasvlakte",
+     "note": "'built between September 2008 and May 2013 by spraying sand on the bottom of the North Sea'; opened 22 May 2013 (Maasvlakte 2 page). Note for the reviser: Dutch Wikipedia counts the 2,000 ha gross (about 1,000 ha net sites, 510 ha of basins and waterways inside it) and dates the first phase 2008-2015, with about 300 ha of sand body still to be prepared in a second phase as customers ask; the stem's wording matches the English sources and the port's usual figure, so it stands."
+    },
+    {
+     "claim": "Sand dredged from the sea floor offshore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maasvlakte",
+     "note": "About 240 million m3 from 'offshore borrow areas' (Dutch Wikipedia: 275 million m3 in the first phase)."
+    },
+    {
+     "claim": "Coast pushed about 3.5 km seaward behind new dunes and a dam of heavy blocks",
+     "result": "ok",
+     "source": "https://nl.wikipedia.org/wiki/Tweede_Maasvlakte",
+     "note": "'de kustlijn plaatselijk bijna 3,5 kilometer verder in zee'; soft defence of beach and a 14 m dune on the south (7.5 km); on the north 'stenig duin gecombineerd met een blokkendam' (3.5 km)."
+    },
+    {
+     "claim": "Driverless vehicles carry containers there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maasvlakte",
+     "note": "APM Terminals Maasvlakte II uses automated guided vehicles (opened 2015)."
+    },
+    {
+     "claim": "Context: made the port about a fifth larger; opened May 2013",
+     "result": "ok",
+     "source": "https://nl.wikipedia.org/wiki/Tweede_Maasvlakte",
+     "note": "'Met dit nieuwe in zee aangelegd gebied ter grootte van 2.000 hectare werd de haven 20% groter.'"
+    },
+    {
+     "claim": "Wrong choices and context: Antwerp by the Scheldt's estuary, Hamburg 110 km up the Elbe, Amsterdam by the North Sea Canal at IJmuiden",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Port_of_Hamburg",
+     "note": "Hamburg '110 kilometres ... from its mouth on the North Sea'; Antwerp linked to the North Sea 'by the river's Westerschelde estuary' (Wikipedia Antwerp); the North Sea Canal runs 'from Amsterdam to the North Sea at IJmuiden' (Wikipedia). Antwerp's port merged with Zeebrugge's in 2022, but none built Maasvlakte 2, which the stem names."
+    }
+   ]
+  },
+  "459e17f631": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Jebel Ali Port (BGN standard 'Mina' Jabal 'Ali'; keyed in its US federal English form per the lead)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Port_of_Jebel_Ali",
+     "note": ""
+    },
+    {
+     "claim": "Queen Elizabeth II opened it in 1979",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Port_of_Jebel_Ali",
+     "note": "Officially opened 26 February 1979; Queen Elizabeth II inaugurated it aboard HMY Britannia."
+    },
+    {
+     "claim": "Then the largest harbour people had ever made; on a desert shore of the Persian Gulf",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Port_of_Jebel_Ali",
+     "note": "'At launch, it was the world's largest man-made harbor'; 'a significant engineering feat in a desert environment'; on the southern coast of the Persian Gulf. The stem's 'then' holds the record to its time."
+    },
+    {
+     "claim": "Free zone: wholly foreign-owned firms store, process and re-ship goods without customs duty; more than 11,000 firms from over 150 countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jebel_Ali_Free_Zone",
+     "note": "Wikipedia: 'As of 2025 ... over 11,000 businesses from more than 150 countries' (its Economy section says 10,500: dated figure, 'more than 11,000' holds on the newer count); Grokipedia: 'duty-free storage, processing, and re-export', '100% foreign ownership incentives'."
+    },
+    {
+     "claim": "Context: Sheikh Rashid ordered it in 1976; about 35 km south-west of Dubai's centre; Jafza opened in 1985 with 19 companies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jebel_Ali_Free_Zone",
+     "note": "'Jafza commenced operations in 1985 with 19 companies'; Grokipedia: decree of 1976, 'about 35 kilometers southwest of Dubai's city center'."
+    },
+    {
+     "claim": "Wrong choice Port Rashid: Dubai's first commercial port, opened 1972, now for cruise ships",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Port_Rashid",
+     "note": "Opened 5 October 1972; converted to a cruise facility; cargo moved to Jebel Ali in 2018."
+    },
+    {
+     "claim": "Wrong choice Khalifa Port: Abu Dhabi, 2012",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Khalifa_Port",
+     "note": "Port island 5 km offshore in Abu Dhabi; inaugurated 12 December 2012."
+    },
+    {
+     "claim": "Wrong choice Hamad Port: near Doha, Qatar, 2017",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hamad_Port",
+     "note": "'located south of Doha' (Umm Al-Houl); 'officially opened in September 2017'."
+    }
+   ]
+  },
+  "408773ef21": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Philippines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philippine_English",
+     "note": "English co-official with Filipino under the 1987 Constitution; the American teachers' clue shuts out India, Singapore and Bangladesh."
+    },
+    {
+     "claim": "'more than a million and a half people work in offices that handle calls, messages and records for companies abroad'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Business_process_outsourcing_in_the_Philippines",
+     "note": "Grokipedia: about 1.7 million at the end of 2023, 1.82 million FTE in 2024; IBPAP's site: a 1.9 million workforce (undated). But English Wikipedia's BPO page says the industry 'employed around 1.3 million workers' in 2024. The stem's figure holds on the industry's own count only. Fix to hold on every source: 'more than a million people' in the stem, and 'about 1.8 million in 2024, by the industry's own count' in the context."
+    },
+    {
+     "claim": "Many work through the night while US customers are awake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philippine_Standard_Time",
+     "note": "Grokipedia alone states shifts 'from 10:00 PM to 6:00 AM to accommodate clients in North America and Europe' (Wikipedia's BPO page says only 'irregular work schedules'); but the clock settles it: Philippine time is UTC+08:00 with no daylight saving, so US working hours fall in the Philippine night. 'Many of them' holds as worded."
+    },
+    {
+     "claim": "English one of two official languages",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philippine_English",
+     "note": "'English holds co-official status alongside Filipino' (1987 Constitution)."
+    },
+    {
+     "claim": "'about 540 American teachers arrived in 1901'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Thomasites",
+     "note": "The count is not settled: Grokipedia's Philippine English page says about 540; its Thomasites page gives about 500, 509, 540 and about 600 in different sections; Wikipedia says 'nearly 500' arrived in August 1901 and elsewhere 600 (about 1,074 in all with the 1902 arrivals). The arrival on 21 August 1901 and English replacing Spanish as the medium of instruction are agreed. Fix: 'after some five hundred American teachers arrived on one ship in 1901' or 'after hundreds of American teachers arrived in 1901'."
+    },
+    {
+     "claim": "Context: centred on Metro Manila, Cebu and Davao; American rule 1898-1946",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Business_process_outsourcing_in_the_Philippines",
+     "note": "'key hubs such as Metro Manila, Cebu, and Davao'; Philippine English page: 'from 1898 to 1946'."
+    },
+    {
+     "claim": "Wrong choices: India's and Singapore's English from British rule; Bangladesh's one official language is Bangla",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Bangladesh",
+     "note": "Bangla the national and official language (Article 3); Singapore has four official languages and English 'gained prominence during the British rule' (Wikipedia); India's English from British rule (Wikipedia Languages of India). India's union government also uses two languages (Hindi and English), so the stem's first sentence and 'two official languages' alone do not shut India out: the American teachers do. Keep that clause in whatever form the fix takes."
+    }
+   ]
+  },
+  "44ff56a330": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the 'road' is the sea route (the 21st-Century Maritime Silk Road) from China's coast to Africa and Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belt_and_Road_Initiative",
+     "note": "The road 'upgrades ports along sea routes from China's eastern coast through Southeast Asia, South Asia, Africa, and the Mediterranean'."
+    },
+    {
+     "claim": "Wrong choices: rail to Europe, highway across Central Asia (both the overland belt), highway through China's provinces",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belt_and_Road_Initiative",
+     "note": "The belt is the overland rail and road network to Central Asia, the Middle East and Europe; none is the road."
+    },
+    {
+     "claim": "Launched 2013; projects in more than 150 countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative",
+     "note": "'includes projects in more than 150 countries' (Grokipedia: MoUs with 149 countries in 2023, about 150 by mid-2025)."
+    },
+    {
+     "claim": "A railway between Kunming and Vientiane, the capital of Laos; opened December 2021",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belt_and_Road_Initiative",
+     "note": "Kunming to Vientiane, operational since 3 December 2021."
+    },
+    {
+     "claim": "Piraeus container docks; COSCO since 2009",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belt_and_Road_Initiative",
+     "note": "35-year concession for Piers II and III in 2009; 67% of the port authority by 2016."
+    },
+    {
+     "claim": "Context: Belt announced at Astana, September 2013; Maritime Silk Road before Indonesia's parliament in Jakarta, October 2013",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belt_and_Road_Initiative",
+     "note": "7 September 2013 at Nazarbayev University, Astana; 3 October 2013, Xi 'addressed Indonesia's People's Representative Council in Jakarta' (Wikipedia: 'a speech in Indonesia')."
+    },
+    {
+     "claim": "Framing: told by what it builds, no verdict",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belt_and_Road_Initiative",
+     "note": "Stem and context carry no verdict."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch's turn allowance was spent; every check was made with WebFetch on direct pages (Grokipedia first). No Grokipedia page read for this unit carried text addressed to the reader. Two errors: South Korea's farm share is a little OVER one in twenty on the ILO's estimate (5.2%, 2024), not under; Yangshan's 2017 automated terminal is no longer its newest (Xiaoyangshan North's west section 1 opened 10 December 2026). One uncertain: the Philippines' '540 teachers' (sources give 500 to 600) and 'more than a million and a half' (Wikipedia 1.3 million in 2024 against the industry's 1.82 million). Framing holds: no HDI rank and no busiest-port ranking keyed; no verdict on any economic system or on the Belt and Road. Taiwan named nowhere; no latitude or longitude number; no singular they. Overlap note for the lead: the Zollverein stem now says the complex 'is now a World Heritage Site' (the facts sheet planned it for the context only); T2's card already says so and it is a hook, not the key, so it may stand. Names: 'Jebel Ali Port' keyed per the lead (BGN standard 'Mina' Jabal 'Ali'); UNESCO's own Zollverein page refused the fetch (403), so the coking plant's World Heritage status rests on German Wikipedia's Kokerei Zollverein page."
+}

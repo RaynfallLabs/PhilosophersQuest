@@ -1,0 +1,163 @@
+{
+ "unit": "seeing-the-earth-from-above",
+ "questions": {
+  "2d449abe09": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Boston, 'Boston, as the Eagle and the Wild Goose See It', the earliest surviving aerial photograph",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aerial_photography",
+     "note": "'The earliest surviving aerial photograph is titled Boston, as the Eagle and the Wild Goose See It', taken by Black and King on 13 October 1860. Grokipedia's own text calls it the first US aerial photograph and cites a Smithsonian article titled 'the World's Oldest Surviving ...'."
+    },
+    {
+     "claim": "Black rose with Samuel Archer King in King's balloon, the Queen of the Air, October 1860; one good print",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_Wallace_Black",
+     "note": "13 October 1860; eight glass negatives, 'One good print resulted.' (The balloon was tethered at about 1,200 feet per Grokipedia; the stem gives no height.)"
+    },
+    {
+     "claim": "Shows streets, rooftops and wharves; context: round Milk Street and the wharves",
+     "result": "ok",
+     "source": "https://commons.wikimedia.org/wiki/File:Boston,_as_the_Eagle_and_the_Wild_Goose_See_It.jpg",
+     "note": "'Depicts area resembling Old South Meeting House; Milk Street; India Wharf, Central Wharf; and vicinity' (Metropolitan Museum of Art)."
+    },
+    {
+     "claim": "Wrong choice Paris: Nadar photographed Paris from a balloon in 1858, none survive",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aerial_photography",
+     "note": "'in 1858 over Paris' ... 'the photographs he produced no longer exist'. New York City and Philadelphia have no earlier surviving aerial photograph."
+    }
+   ]
+  },
+  "3bee3692f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: The Blue Marble, by Apollo 17's crew, December 1972, on the way to the Moon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Blue_Marble",
+     "note": "Taken 7 December 1972 by one of the Apollo 17 astronauts (NASA credits the crew)."
+    },
+    {
+     "claim": "Whole Earth in full daylight; Africa, Arabia, Madagascar, the south polar ice cap photographed for the first time on an Apollo flight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Blue_Marble",
+     "note": "'first mission that had the opportunity to photograph most of the Earth face completely lit in daylight'; 'first time the Apollo trajectory and seasonal timing made it possible to photograph the south polar ice cap'; Mediterranean to Antarctica, Arabian Peninsula, Madagascar."
+    },
+    {
+     "claim": "One of the most reproduced photographs in history",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Blue_Marble",
+     "note": "'one of the most widely reproduced photographs ever taken' (Wikipedia: 'one of the most reproduced images in history')."
+    },
+    {
+     "claim": "Context: about 29,000 km out; taken South Pole at top, printed turned north up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Blue_Marble",
+     "note": "Wikipedia 29,400 km; Grokipedia 'roughly 29,000 km' in most sections (45,000 in one). 'The original photograph was taken with the South Pole facing the top.'"
+    },
+    {
+     "claim": "Wrong choice Earthrise: Apollo 8, 1968, from lunar orbit, Earth partly lit over the Moon's horizon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Earthrise",
+     "note": "William Anders, 24 December 1968, 'from lunar orbit'. The context's 'half-lit' is loose; 'partly lit' would be exact (optional)."
+    },
+    {
+     "claim": "Wrong choices Pale Blue Dot (Voyager 1, 1990) and The Day the Earth Smiled (Cassini at Saturn, 2013) show Earth as a speck",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pale_Blue_Dot",
+     "note": "Voyager 1, 14 February 1990, Earth 'less than a pixel'; Cassini, 19 July 2013, from Saturn, 'a blue dot underneath the rings of Saturn' (Wikipedia The Day the Earth Smiled)."
+    }
+   ]
+  },
+  "eb507e7457": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in the standard near-infrared/red/green false colour, plant-covered land shows red, so the Nile's farms show red",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+     "note": "'plant-covered land appears deep red'; 'Denser plant growth is darker red'."
+    },
+    {
+     "claim": "Wrong choices: the river's water, the towns, the wet mud",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+     "note": "'clear water is black', sediment makes water look blue, 'Cities and exposed ground are gray or tan'. Wet soil absorbs near-infrared and shows dark, not red."
+    },
+    {
+     "claim": "A narrow ribbon winding north through the desert, opening into a wide fan beside the Mediterranean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Egypt",
+     "note": "The cultivated Nile valley strip (at most about 20 km wide) runs north to the delta on the Mediterranean (facts F10)."
+    }
+   ]
+  },
+  "4aaa8bcf22": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Endeavour, eleven days, February 2000; one antenna in the cargo bay, one on a 60 m mast",
+     "result": "ok",
+     "source": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1",
+     "note": "11-22 February 2000, 'the 11-day mission'; second antenna 'at the end of a 60-meter mast'; Grokipedia: one antenna 'fixed in the payload bay'."
+    },
+    {
+     "claim": "Mapped the ground's height over about four-fifths of Earth's land",
+     "result": "ok",
+     "source": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1",
+     "note": "'radar data over 80% of the Earth's land surface' (between 60 N and 56 S; the numbers are not written in the question)."
+    },
+    {
+     "claim": "Key: the land nearest the two poles was left unmapped",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shuttle_Radar_Topography_Mission",
+     "note": "Polar regions beyond the band were excluded ('orbital constraints'; inclination 57 degrees): Antarctica, nearly all of Greenland (its tip lies just south of the band's northern edge), the Arctic shores. Grokipedia also lists open ocean and small remote islands as excluded, which no choice offers."
+    },
+    {
+     "claim": "Wrong choices: cloudy rainforests, land crossed by night, land along the equator were mapped",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shuttle_Radar_Topography_Mission",
+     "note": "'all-weather and day-night operational capability'; the equator lies near the middle of the band."
+    }
+   ]
+  },
+  "503eaa62b4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lidar mapped the shape of the ground beneath the trees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lidar",
+     "note": "Airborne lidar can 'filter out reflections from vegetation from the point cloud model' to show ground surfaces 'concealed by trees', cultural heritage sites among them."
+    },
+    {
+     "claim": "Maya Biosphere Reserve, northern Guatemala; more than 2,100 sq km surveyed; reported 2018",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tikal",
+     "note": "PACUNAM LiDAR survey 'across more than 2,100 square kilometers of the Maya Biosphere Reserve' (2016-2018)."
+    },
+    {
+     "claim": "More than 60,000 houses, palaces, raised roads and defensive walls never charted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maya_Biosphere_Reserve",
+     "note": "'60.000 uncharted structures'; 'Houses, palaces, elevated highways, and defensive fortifications'; Grokipedia: 'over 60,000 previously unknown structures, such as defensive walls, extensive causeways, and agricultural terraces'."
+    },
+    {
+     "claim": "Wrong choices: heat of walls, metal in ruins, colour of soil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lidar",
+     "note": "Lidar measures distance to surfaces (shape), not heat, metal or soil colour."
+    },
+    {
+     "claim": "Context: in the department of El Petén; covers about a fifth of Guatemala",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/guatemala/d/de.html",
+     "note": "GNS mirror lists the first-order division as 'Departamento de El Peten' (and 'Departamento del Peten'); Wikipedia: 21,602 km2, 'one-fifth of the country's total land area'."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

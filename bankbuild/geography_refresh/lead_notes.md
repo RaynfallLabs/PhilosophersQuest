@@ -1108,3 +1108,10 @@ stays the place. T4 stays about 72% US ("keep it").
   splits, the 1970 line to the context); the Zollverein stem without World
   Heritage or the visitor count; the Belt and Road's dead "through China's
   own provinces" choice replaced by an overland route abroad.
+- Grid fact-check (for the revise): the magnetic and geographic poles "about
+  470 km apart in 2025" (NOAA) or no figure, compass needles "roughly"; Airy's
+  telescope 1850; the GPS stem must not say the strip marks the prime meridian
+  as if teaching it (T1's key: restating is allowed, but the stem should not
+  hand T1's question over); the nautical-mile stem drops "to Tasmania" beside
+  Hobart (T2 key). For Brandon's report: BGN "Antipodes Island Group";
+  Grokipedia's Antipodes page carried reader-addressed text (not followed).

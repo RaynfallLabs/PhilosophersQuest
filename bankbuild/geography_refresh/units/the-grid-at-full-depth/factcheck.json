@@ -1,0 +1,363 @@
+{
+ "unit": "the-grid-at-full-depth",
+ "questions": {
+  "c4fdcb4066": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: one minute of latitude is one nautical mile (the nautical mile began as the length of one minute of latitude; each degree divides into 60 minutes)",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html ('one nautical mile equaling one minute of latitude') ; https://grokipedia.com/page/Nautical_mile",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a nautical league (three nautical miles at sea), a cable length (about a tenth of a nautical mile), an ordinary mile (about 1,609 m, shorter than a minute of latitude everywhere): none equals a minute of latitude",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/League_(unit) ('At sea, a league is three nmi') ; https://en.wikipedia.org/wiki/Cable_length ; https://oceanservice.noaa.gov/facts/nautical-mile-knot.html (1 nautical mile = 1.1508 statute miles)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the Sydney to Hobart race leaves Sydney Harbour each Boxing Day and crosses the stormy Bass Strait to Tasmania; navigators measure distance on the chart's latitude scale",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sydney_to_Hobart_Yacht_Race (Boxing Day start in Sydney Harbour; Bass Strait 'a notoriously challenging stretch') ; https://en.wikipedia.org/wiki/Divider_caliper",
+     "note": ""
+    },
+    {
+     "claim": "Context: now fixed at exactly 1,852 m; a knot is one nautical mile an hour, used by ships and aircraft; the race runs 628 nautical miles; a nautical mile a little longer than a land mile; a league at sea three nautical miles; a cable a tenth of one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nautical_mile (exactly 1,852 m, Monaco 1929; knot; flight planning) ; https://grokipedia.com/page/Sydney_to_Hobart_Yacht_Race (628 nautical miles) ; https://en.wikipedia.org/wiki/Cable_length (international cable 185.2 m, one tenth; the US Navy's is 720 ft, so 'a tenth' is the international measure)",
+     "note": ""
+    },
+    {
+     "claim": "No latitude or longitude degree figure in stem, choices or context",
+     "result": "ok",
+     "source": "draft.json",
+     "note": "'each degree is divided into sixty minutes' names no degree of latitude or longitude."
+    },
+    {
+     "claim": "Hand-over: the stem pairs Hobart with Tasmania (T2 australia's key: Hobart's island is Tasmania; its context names Bass Strait)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/australia/final.json",
+     "note": "Hand-over, not a fact error. 'Sydney to Hobart race ... across the stormy Bass Strait to Tasmania' says the whole of T2 australia's Tasmania question (Hobart stands on which island? Tasmania). The lead let the Koppen unit's 'Tasmania with Hobart' restatement stand; if the same is wanted here, nothing to do. Fix if not: drop 'to Tasmania' ('... bound down Australia's coast and across the stormy Bass Strait'); the race name keeps Hobart but no longer names its island."
+    }
+   ]
+  },
+  "a1a847d339": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Shovell's fleet went down off the Isles of Scilly (Association struck the Outer Gilstone Rock off Scilly's Western Rocks at about 8 pm)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the Channel Islands (off Normandy), the Isle of Wight (by Portsmouth, the fleet's destination), the Isle of Man (Irish Sea): no ship of the fleet was lost at any of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707 ; https://en.wikipedia.org/wiki/Channel_Islands",
+     "note": "The hook (a subtropical garden, flower farms) alone would also fit Ventnor on the Isle of Wight or Guernsey's growers in part, but the wreck decides the key, so no wrong choice is defensible."
+    },
+    {
+     "claim": "Stem: October 1707 (22 October, Julian; 2 November Gregorian); a British fleet under Admiral Sir Cloudesley Shovell, homeward bound from Gibraltar; a dark, rainy night; navigators misjudged their position (no claim that longitude was the proven cause)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707 (left Gibraltar for Portsmouth in late September; Daily Courant 1707: 'very hazy and rainy and Night coming on dark'; Sobel's longitude claim 'cannot be sustained', May: latitude and bad charts, compasses)",
+     "note": "The stem keeps to 'misjudged where they were', as the disputed cause requires."
+    },
+    {
+     "claim": "Stem: four warships sank (Association, Eagle, Romney, the fireship Firebrand); estimates of the men lost run from 1,400 to over 2,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707 ('the loss of four warships'; statements 'vary from 1,400 to over 2,000')",
+     "note": "Told plainly, no gore."
+    },
+    {
+     "claim": "Stem hook: the islands known for a subtropical garden and for farms that pick scented narcissi from late autumn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Isles_of_Scilly ('sub-tropical gardens like Tresco Abbey Garden'; scented narcissi 'harvested from late autumn for mainland UK markets') ; https://en.wikipedia.org/wiki/Isles_of_Scilly ('scented Narcissi are grown October through April')",
+     "note": ""
+    },
+    {
+     "claim": "Context: some 200 low granite islands and rocks, about 45 km south-west of Land's End; reefs and fogs wrecked many ships; Tresco Abbey Garden's subtropical plants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Isles_of_Scilly ('approximately 200 low-lying granite islands and rocks'; 'about 45 kilometres southwest of Land's End'; reefs and frequent fog, hundreds of shipwrecks) ; https://en.wikipedia.org/wiki/Isles_of_Scilly (45 km)",
+     "note": "Wikipedia counts the islands differently (5 inhabited plus about 140 islets); 'some 200 islands and rocks' counts rocks too and matches Grokipedia."
+    },
+    {
+     "claim": "Context: the fleet was bound for Portsmouth, near the Isle of Wight; the Channel Islands lie off Normandy; the disaster added to the worry about finding a ship's place at sea that led to the Longitude Act of 1714",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707 (may have raised concern 'which ultimately led to the Longitude Act in 1714') ; https://en.wikipedia.org/wiki/Channel_Islands ('off the French coast of Normandy')",
+     "note": "Wikipedia hedges ('may have'); 'added to the worry' claims only a contribution, which the sources support. US form: the GNS mirror lists 'Isles of Scilly' as the BGN standard name."
+    }
+   ]
+  },
+  "4f32744f04": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a sea watch gives longitude by comparing the ship's local noon with the time kept at home (each hour of difference is a twenty-fourth of the way round the world)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Harrison ('compare local time with the known time at a reference place, such as Greenwich or Paris') ; https://grokipedia.com/page/John_Harrison (a portable clock keeping Greenwich time compared with local time)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the noon Sun's height (gives latitude, not longitude, and needs no watch); timing the ship's speed (dead reckoning, an estimate); timing the hours of daylight (depends on latitude and season, not longitude): all wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Harrison ; https://en.wikipedia.org/wiki/John_Harrison",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Harrison a carpenter who taught himself to make clocks; H4 in silver cases about 13 cm across",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/stories/topics/harrisons-clocks-longitude-problem ('a carpenter by trade who was self-taught in clock making') ; https://en.wikipedia.org/wiki/John_Harrison ('silver pair cases some 5.2 inches (13 cm) in diameter')",
+     "note": ""
+    },
+    {
+     "claim": "Stem: carried aboard HMS Deptford from Portsmouth to Jamaica in 1761 and 1762; only about five seconds out after more than two months at sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Harrison (sailed from Portsmouth 18 November 1761; '81 days and 5 hours of the voyage'; '5 seconds slow compared to the known longitude of Kingston') ; https://grokipedia.com/page/John_Harrison (arrived 21 January 1762, about 64 days; 5.1 seconds slow)",
+     "note": "The two sources differ on the voyage's length (about 64 days against 81 days), but both are 'more than two months', so the stem holds either way."
+    },
+    {
+     "claim": "Context: local noon when the Sun stands highest; the watch keeping home time shows how far noon lags or runs ahead; the Earth turns once a day; five seconds meant an error of about a nautical mile; the noon Sun gives latitude; timed speed gives only an estimate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Harrison ('an error in longitude of 1.25 minutes, or approximately one nautical mile') ; https://grokipedia.com/page/John_Harrison (about 1.3 nautical miles)",
+     "note": "The Earth's one turn a day is science's key, used here only as the reason (not keyed). History keys the Pole Star and the noon Sun's use for latitude by other facts (Polaris; the star sinking below the horizon): this context does not hand over either key."
+    }
+   ]
+  },
+  "01bee85114": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the equator is the only line of latitude that is a great circle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Circle_of_latitude (the equator 'the only great circle' among the parallels; 'All the other parallels are smaller') ; https://grokipedia.com/page/Great_circle",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: every line of latitude; the equator and the Tropics (the Tropics are smaller circles); none, not even the equator: all wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Circle_of_latitude",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Madrid and New York City lie at almost the same latitude, on opposite sides of the Atlantic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madrid ; https://en.wikipedia.org/wiki/New_York_City",
+     "note": "From the two pages' coordinates the cities lie only about 33 km apart in latitude (no degree figure written)."
+    },
+    {
+     "claim": "Stem: the shortest path over a globe follows a great circle, a circle round the globe centred on the Earth's centre",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_circle (intersection with a plane through the centre; the minor arc the shortest path)",
+     "note": ""
+    },
+    {
+     "claim": "Context: other parallels smaller, shrinking toward the poles; flying due west along Madrid's parallel is not the shortest way; every meridian joined to the one opposite makes a great circle, so due north or south follows the shortest path",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Circle_of_latitude ; https://en.wikipedia.org/wiki/Great_circle ('Any meridian and its opposite meridian form a great circle')",
+     "note": "'Due north or due south does follow the shortest path' holds between points on the same meridian, which is what the sentence means. No hand-over: map-projections' great-circle key (New York to Tokyo over Alaska) is not touched, and T2 latitude-and-longitude's keys (parallels never meet; flying due north keeps the longitude) are not stated."
+    }
+   ]
+  },
+  "3bfb2fc373": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a tunnel from the Tower of Hercules through the Earth's centre comes out in New Zealand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tower_of_Hercules (coordinates) ; https://en.wikipedia.org/wiki/Christchurch (coordinates) ; https://en.wikipedia.org/wiki/Antipodes_on_Earth (A Coruña - Christchurch listed as an almost exact pair) ; own computation",
+     "note": "Computed from the pages' coordinates: the tower's antipode lies in inland Canterbury on the South Island, about 86 km west-north-west of Christchurch."
+    },
+    {
+     "claim": "Wrong choices: Australia, Madagascar, Argentina: no part of mainland Spain lies opposite any of them",
+     "result": "ok",
+     "source": "own computation from Wikipedia coordinates ; https://grokipedia.com/page/Antipodes",
+     "note": "Mainland Spain's antipodes all fall far east of Australia's east coast, in and around New Zealand; Argentina's antipodes lie in China and Mongolia."
+    },
+    {
+     "claim": "Stem: the Tower of Hercules on Spain's north-western coast, the only fully preserved Roman lighthouse still guiding ships, nearly two thousand years old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tower_of_Hercules ('the only fully preserved Roman lighthouse still used for maritime signalling'; built in the late 1st century; A Coruña, Galicia, north-western Spain)",
+     "note": ""
+    },
+    {
+     "claim": "Context: Spain's antipodes fall in and around New Zealand; the tower's lies inland from Christchurch on the South Island; Madrid's near Dannevirke on the North Island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antipodes (Madrid's antipode near Dannevirke; A Coruña 'near-exact' with Christchurch) ; https://en.wikipedia.org/wiki/Antipodes_on_Earth (Madrid - Weber, a place near Dannevirke) ; https://en.wikipedia.org/wiki/Dannevirke ; own computation",
+     "note": "Computed: Madrid's antipode about 29 km from Dannevirke. One small looseness: the Canary Islands (Spain) have antipodes in the open Pacific near Norfolk Island, some 900 km from New Zealand; 'mainland Spain's antipodes' would be exact, but 'in and around' is defensible."
+    },
+    {
+     "claim": "Context: land opposite land is rare, since most of the world's land lies opposite ocean; Beijing's far side lies in Argentina",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Antipodes_on_Earth ('Approximately 15% of land territory is antipodal to other land'; Beijing - Bahía Blanca pair) ; https://grokipedia.com/page/Antipodes",
+     "note": "Computed: Beijing's antipode lies inland in Argentina, about 170 km from Bahía Blanca. No degree figure appears anywhere. Grokipedia's Antipodes page carried reader-addressed text (not followed)."
+    }
+   ]
+  },
+  "0948eaac07": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Antipodes Islands are named for lying nearly opposite London",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Antipodes_Islands (first called the Penantipodes, 'next to the antipodes', near London's antipode) ; https://en.wikipedia.org/wiki/Antipodes_on_Earth ('close to the antipode of London')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Lisbon, Vienna, Berlin all lie far from the islands' antipode",
+     "result": "ok",
+     "source": "own computation from Wikipedia coordinates (Antipodes Islands, Berlin; Lisbon and Vienna well clear)",
+     "note": "Computed great-circle distances from the islands' antipode: London about 217 km; Lisbon about 1,370 km, Vienna about 1,290 km, Berlin about 1,070 km. Paris (about 275 km) and Cherbourg are rightly not offered."
+    },
+    {
+     "claim": "Stem: sighted in 1800; cold, windswept, volcanic, far south-east of New Zealand; uninhabited; a castaway depot kept a wrecked French ship's crew alive for sixty days; part of a World Heritage site",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Antipodes_Islands (seen 25 March 1800 by Captain Henry Waterhouse of HMS Reliance; 'inhospitable and uninhabited volcanic islands' 860 km south-east of Stewart Island; President Felix Faure wrecked 1908, sixty days until HMS Pegasus; UNESCO World Heritage List with the other subantarctic islands)",
+     "note": ""
+    },
+    {
+     "claim": "Context: first called the Penantipodes; the point opposite falls in the English Channel just off Normandy, about 220 km from London; Lisbon, Vienna and Berlin more than 1,000 km away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barfleur ('Barfleur is very close to being the exact antipode of New Zealand's Antipodes Islands') ; own computation",
+     "note": "Computed from Wikipedia's and the GNS mirror's coordinates: the antipode lies about 2-3 km off the coast by Barfleur, at the north-east tip of the Cotentin, in the Channel."
+    },
+    {
+     "claim": "Context: the British call Australia and New Zealand 'the Antipodes' for the same reason",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Antipodes ('a principally British term for Australia and New Zealand', 'based on a rough proximity to the antipode of Britain')",
+     "note": ""
+    },
+    {
+     "claim": "US form of the name",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2150402&fid=4469&c=new_zealand",
+     "note": "For Brandon's report: the GNS mirror (1995 record) gives the BGN standard name as 'Antipodes Island Group', with 'Antipodes Island' and 'Antipodes' as variants; 'Antipodes Islands' is not listed. Under the lead's rule (generic words translated, specific names follow the BGN) the specific 'Antipodes' matches, so 'the Antipodes Islands' may stand."
+    },
+    {
+     "claim": "Hand-over / repeat: the key London repeats T1 famous-countries' answer (Big Ben)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/famous-countries-of-the-world/final.json",
+     "note": "Same answer word, a new fact (the gate's answer_collision warning); nothing here answers T1's Big Ben question, and the lead's notes already list London (the Antipodes Islands) as this unit's key."
+    }
+   ]
+  },
+  "3c3047e62b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the north magnetic pole is drifting toward Siberia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_magnetic_pole (2019: 'moving from Canada towards Siberia') ; https://grokipedia.com/page/North_magnetic_pole (since January 2025 drifting 'toward Siberia') ; https://www.ngdc.noaa.gov/geomag/data/poles/NP.xy (NOAA's modelled positions: in the Eastern Hemisphere by 2018, on the Siberian side by 2025)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Alaska, Norway, Iceland: the pole is not heading toward any of them",
+     "result": "ok",
+     "source": "https://www.ngdc.noaa.gov/geomag/data/poles/NP.xy",
+     "note": "It passed north of Alaska's longitudes in the 2010s on its way to Siberia; it was never heading toward Alaska itself."
+    },
+    {
+     "claim": "Stem: James Clark Ross's party reached the north magnetic pole on the Boothia Peninsula in 1831",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_magnetic_pole (Cape Adelaide on the Boothia Peninsula, 1 June 1831) ; https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles",
+     "note": "Boothia Peninsula is in the GNS mirror's Canada list."
+    },
+    {
+     "claim": "Stem: 'the spot that compass needles point toward'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/North_magnetic_pole (a compass needle's direction 'is not exactly the direction of the north magnetic pole (or of any other consistent location)')",
+     "note": "A common simplification (science T4's stem says the same), but not exactly true. Fix: 'the spot that compass needles roughly point toward'. No physics needed."
+    },
+    {
+     "claim": "Stem: since then the pole has wandered north and west across Canada's Arctic islands and out over the Arctic Ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_magnetic_pole ('moving continually northwestward') ; https://www.ngdc.noaa.gov/geomag/data/poles/NP.xy",
+     "note": ""
+    },
+    {
+     "claim": "Context: crossed the date line around 2017; about 55 km a year early this century, about 36 km a year by 2025",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_magnetic_pole (crossed the date line's meridian around 2017; peak about 55 km a year in 2000-2010; 36 km a year in 2025) ; https://www.ngdc.noaa.gov/geomag/data/poles/NP.xy",
+     "note": "NOAA's modelled positions put the crossing between 2017 and 2018 (mid-2017 by interpolation) and give about 52-56 km a year from 2000 to 2017. Rates dated; no physics."
+    },
+    {
+     "claim": "Context: in 2013 the magnetic pole and the geographic pole lay about 800 km apart",
+     "result": "error",
+     "source": "https://www.ngdc.noaa.gov/geomag/data/poles/NP.xy (NOAA's modelled north dip pole positions by year) ; https://en.wikipedia.org/wiki/North_magnetic_pole (states 'approximately 800 kilometres' for 2013)",
+     "note": "Wikipedia gives 800 km for 2013, but NOAA's own modelled position for 2013 puts the dip pole about 450 km from the geographic pole (it was about 800 km away around 2004-2005); for 2025 the distance is about 470 km. Fix: 'in 2025 the two lay about 470 km apart', or drop the figure ('several hundred kilometres apart'). The rest of the sentence (the geographic pole fixed where the axis meets the surface) is fine at grade level."
+    },
+    {
+     "claim": "Hand-overs: science T4 keys the compass and what kind of pole the north magnetic pole is ('A south pole'); T1/T3/T4 key the date line",
+     "result": "ok",
+     "source": "data/questions/science.json ; bankbuild/geography_refresh/units/time-zones/final.json",
+     "note": "Not handed over: no stem or context here says what kind of pole it is, and the date line is only named (not placed, not what crossing does)."
+    }
+   ]
+  },
+  "6e445cf3bb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: GPS's line of zero longitude runs about 100 m east of the Greenwich strip",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich) ('102.478 metres to the east'; 'The indicated longitude is not exactly zero') ; https://grokipedia.com/page/Prime_meridian_(Greenwich) ('about 102 meters east of the original Airy transit circle line')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: about 100 m west; about 1 km east; about 1 km west: all wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a green laser has shone north across the London night sky since 1999 from the Royal Observatory; a steel strip marks the line across the courtyard; a GPS phone on the strip does not read zero",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich) ('since 16 December 1999 ... a powerful green laser shining north across the London night sky'; 'a brass strip in the courtyard, now replaced by stainless steel')",
+     "note": "That the laser still shines rests on Wikipedia's present tense (Grokipedia also says the meridian is marked by a laser); the RMG pages tried returned 404 and WebSearch was used up, so current operation is not independently confirmed."
+    },
+    {
+     "claim": "Context: GPS counts from about 102 m east; the strip follows the telescope George Airy set up in 1851, aligned by the pull of gravity there; satellites reckon from a model of the whole Earth and gravity at Greenwich pulls slightly askew of it",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich) (Airy Transit Circle of 1850, the defining instrument from January 1851; a mercury basin aligned it to the local vertical; Malys et al. 2015: the offset explained by the deflection of the vertical alone) ; https://grokipedia.com/page/Prime_meridian_(Greenwich) ('installed in 1850 and first used for observations in 1851')",
+     "note": "The gravity explanation is right. Minor: the telescope was installed in 1850 and first used in 1851, so 'set up in 1851' is slightly off. Fix: 'the telescope George Airy put to work in 1851'."
+    },
+    {
+     "claim": "Hand-over: the stem states that the courtyard strip marks the prime meridian (T1 the-globe-and-its-great-lines' key; its context also names the laser)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/the-globe-and-its-great-lines/final.json",
+     "note": "Hand-over, not a fact error: 'along the prime meridian that a steel strip marks across the courtyard' is the whole of T1's strip question (which line does the strip mark? the prime meridian). Some restatement is built into the lesson (a zero line that moved), so the lead may let it stand as a higher tier restating a lower key. Fix if not: 'along the line that a steel strip marks across the courtyard', leaving 'zero longitude' in the next sentence to carry the meaning."
+    }
+   ]
+  },
+  "f917e8930f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Arago medallions trace France's old prime meridian (the Paris meridian)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paris_meridian (bronze medallions set 'into the ground along the Paris meridian' across Paris, about 9.2 km)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the first Métro line (runs east and west, opened 1900); an old Roman road; a buried river (the Bièvre): none is what the medallions trace",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_Line_1 (first line, opened 19 July 1900, an east-west route) ; https://en.wikipedia.org/wiki/Paris_meridian",
+     "note": "The old Roman road south (rue Saint-Jacques) runs north-south a few hundred metres from the meridian but is not the line marked; the choice stays wrong."
+    },
+    {
+     "claim": "Stem: medallions 12 cm across, marked ARAGO, in a line across Paris, one near the Louvre's glass pyramid; the Dutch artist Jan Dibbets placed them in 1994 as a memorial to François Arago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paris_meridian (Dibbets, 'a Dutch conceptual artist', commissioned 1994 by the Arago Association and the city; 12 cm; 'ARAGO' with N and S; one near the Louvre Pyramid) ; https://fr.wikipedia.org/wiki/Hommage_%C3%A0_Arago ('Les médaillons sont posés en 1994')",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Paris meridian runs through the Paris Observatory; France set its clocks by Paris time until 1911 and counted longitude on its sea charts from Paris until 1914; Arago, an astronomer, measured the arc anew; the first Métro line opened in 1900 and runs east-west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paris_meridian ('In 1911 the country switched to GMT for timekeeping; in 1914 it switched to the Greenwich meridian for navigation'; Arago recalculated the arc 'with greater precision') ; https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_Line_1",
+     "note": "No hand-over: the context does not name the 1884 conference or say why Greenwich won (T4 time-zones' key), and no degree figure appears."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked 2026-12-18 with WebFetch (WebSearch's allowance ran out after the first call). Ruling 4: no latitude or longitude degree figure other than 0 and 90 appears in any stem, choice or context; every antipode distance was recomputed from the pages' coordinates (haversine) and each holds: the tower's antipode about 86 km inland from Christchurch; Madrid's about 29 km from Dannevirke; Beijing's inland in Argentina; the Antipodes Islands' about 3 km off Barfleur, about 217 km from London, with Paris about 275 km and Lisbon, Vienna and Berlin over 1,000 km. One error: the magnetic pole context's '800 km apart in 2013' (NOAA's own pole model gives about 450 km; Wikipedia's figure is stale). Hand-overs flagged: the Sydney to Hobart stem pairs Hobart with Tasmania (T2 australia's key) and the GPS stem says the courtyard strip marks the prime meridian (T1 globe's key); both are higher-tier restatements the lead may let stand. No singular they; Shovell's losses told plainly. For Brandon's report: the GNS mirror's BGN standard name is 'Antipodes Island Group' ('Antipodes Islands' not listed; the specific name matches); 'Isles of Scilly' is the BGN standard. Grokipedia's Antipodes page carried reader-addressed text (not followed)."
+}
