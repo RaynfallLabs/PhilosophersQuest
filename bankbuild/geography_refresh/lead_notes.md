@@ -794,3 +794,4 @@ stays the place. T4 stays about 72% US ("keep it").
   tallgrass share were researched but not keyed. Grokipedia's Drake Well,
   Fort Astoria and Tallgrass prairie pages may have carried reader-addressed
   text (not followed).
+- Roads and rails revise (from its fact-check): the Niagara Escarpment runs on south of the Door Peninsula; Independence 'at the western edge of Missouri, then the frontier'; hand-overs: the Pony Express context names Independence, the Independence context names the Santa Fe Trail, the Erie stem's 'at Buffalo'.
