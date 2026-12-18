@@ -932,3 +932,4 @@ stays the place. T4 stays about 72% US ("keep it").
   distance (50, 70 or 90 m) left out. Grokipedia's Tilly Smith (and perhaps
   Nyiragongo) page carried reader-addressed text.
 - Chokepoints re-keys (revise): the Goodwin Sands (Dover's lanes now context only), Copenhagen's airport (Øresund), no locks (Suez).
+- Judge (states / landforms / earth-shakes): Japan stem gives 'a nation-state' away; Kurds' dead 'A state...' choices; Scoresby Sound the lone English name beside 'a British whaler'; the Stone Forest describes the stem; Arabia's and the Yarlung's weak choices; four earth-shakes stems rule out a wrong choice (North Anatolian, Silfra, the orphan tsunami, Lituya).
