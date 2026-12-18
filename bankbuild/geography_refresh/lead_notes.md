@@ -769,3 +769,14 @@ stays the place. T4 stays about 72% US ("keep it").
   people: judge to weigh), "more rain" (rain follows the plow), Donner Lake,
   City Creek, Ohio Fever (1816), De Smet. Grokipedia's Mormon pioneers page
   carried reader-addressed text (not followed).
+- **T4 the-oceans-great-currents keys:** the Gulf Stream, the Treasure Coast,
+  the Labrador Current (Iceberg Alley), the California Current, the Kuroshio
+  Current (the Hōjun Maru), the trade winds (Columbus's route), the Canary
+  Current (a current map), the Antarctic Circumpolar Current, the Sargasso
+  Sea, Bermuda (its reefs). Grokipedia's Gulf Stream and 1715 Treasure Fleet
+  pages carried reader-addressed text (not followed).
+- **Weather unit's revise (from its fact-check):** Galveston "raised by as
+  much as 17 feet" vs fill no more than 11 feet: word to hold; the "wooden
+  pilings" choice is partly true; ask what Wilber's four words said would
+  follow the plow; Ohio Fever named for Maine, and Kentucky/Tennessee/
+  Louisiana Fever unsourced as wrong choices (replace).
