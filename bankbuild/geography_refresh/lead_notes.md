@@ -931,3 +931,4 @@ stays the place. T4 stays about 72% US ("keep it").
   GNS shows "Tohoku" without a macron and no type for Thingvellir; Aneyoshi's
   distance (50, 70 or 90 m) left out. Grokipedia's Tilly Smith (and perhaps
   Nyiragongo) page carried reader-addressed text.
+- Chokepoints re-keys (revise): the Goodwin Sands (Dover's lanes now context only), Copenhagen's airport (Øresund), no locks (Suez).
