@@ -137,11 +137,11 @@
    "tier": 4,
    "topic": "the-oceans-great-currents",
    "strand": "maps",
-   "question": "Suppose you study a map of the South Atlantic's currents that draws warm currents as red arrows and cold ones as blue. Off the coast of Argentina, a blue arrow runs north from the cold seas near Cape Horn, and a red arrow comes south from the tropics to meet it. Which current does the red arrow show?",
+   "question": "Suppose you study a map of the South Atlantic's currents that draws warm currents as red arrows and cold ones as blue. Off the coast of Argentina, a blue arrow runs north from the cold far south, and a red arrow comes south from the tropics to meet it. Which current does the red arrow show?",
    "answer": "the Brazil Current",
    "choices": [
     "the Brazil Current",
-    "the Falkland Current",
+    "the Falkland Current (Malvinas Current)",
     "the Agulhas Current",
     "the South Equatorial Current"
    ],
@@ -166,7 +166,7 @@
     "the Agulhas Return Current",
     "the Benguela Current"
    ],
-   "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The cold Humboldt runs north along Chile and Peru and the cold Benguela north along south-western Africa, while the Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current.",
+   "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current.",
    "facts": [
     "F24",
     "F25",
@@ -243,10 +243,6 @@
    "old_hash": "38b178d81d",
    "why": "Judge (medium, tell): the polar easterlies and the monsoon were dead choices; they are replaced by the Levanter (an east wind) and the sirocco (a wind out of Africa), both real and wrong for the crossing (F33). Judge (low, lane): the context no longer names the Canary Islands. Stem unchanged."
   },
-  "6ab53ebf33": {
-   "old_hash": "7a978c893f",
-   "why": "Judge (high, tell): the three-oceans sentence named the circumpolar current outright, and the South Equatorial and East Australian currents died by their names. The sentence moves to the context, and the wrong choices are southern currents (the Humboldt, which starts off southern Chile, the Benguela, and the Agulhas Return Current, which also flows east but south of Africa; F36, F38); the Brazil Current, the judge's suggestion, is now the map's key, so it is not used. Judge (low): 'sail across' becomes 'sail through'."
-  },
   "7a1146c269": {
    "old_hash": "769d87b0f6",
    "why": "Fact-check and judge (high, fact): 'no coastline at all' was wrong, for Bermuda lies within the sea; it is now worded 'No land borders it: its edges are drawn by currents', in the context. Judge (high, tell): that trait killed the Caribbean, Labrador and North seas; the stem now keys the floating weed and the clear blue water, and the wrong choices are North Atlantic seas a reader cannot place by the stem (the Labrador, Irminger and Norwegian seas; F37). Neither Bermuda (another question's key) nor the Canary Current is named."
@@ -254,10 +250,14 @@
   "62e434f160": {
    "old_hash": "e9215ee243",
    "why": "Judge (medium, lane): 'as far north as Charleston, South Carolina' gave the same position as T4 north-americas-borderlands' Bermuda stem; dropped. Judge (medium, lane): the context's 'off Morocco, where the cool Canary Current flows' handed over the old map key; it now says 'off Africa', and the distance from Cape Hatteras is left out."
+  },
+  "6ab53ebf33": {
+   "old_hash": "7a978c893f",
+   "why": "Judge (high, tell): the three-oceans sentence named the circumpolar current outright, and the South Equatorial and East Australian currents died by their names. The sentence moves to the context, and the wrong choices are southern currents (the Humboldt, which starts off southern Chile, the Benguela, and the Agulhas Return Current, which also flows east but south of Africa; F36, F38); the Brazil Current, the judge's suggestion, is now the map's key, so it is not used. Judge (low): 'sail across' becomes 'sail through'. lead: T3 keys the Humboldt Current along Chile (recheck note)"
   }
  },
  "added": {
-  "6dcf7c7f88": "Replaces the dropped Canary Current map question (the unit's one map question, per its scope): reads a described map's legend, keyed to the Brazil Current, which no unit keys or names; wrong choices of the same ocean or the same kind (the cold Falkland, the blue arrow; the South Equatorial; the warm Agulhas). Facts F34, F35, F36."
+  "e541f1083c": "Replaces the dropped Canary Current map question (the unit's one map question, per its scope): reads a described map's legend, keyed to the Brazil Current, which no unit keys or names; wrong choices of the same ocean or the same kind (the cold Falkland, the blue arrow; the South Equatorial; the warm Agulhas). Facts F34, F35, F36. lead: Cape Horn is a T2 answer (recheck note)"
  },
  "dropped": [
   {
