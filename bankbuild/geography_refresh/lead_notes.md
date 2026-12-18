@@ -763,3 +763,9 @@ stays the place. T4 stays about 72% US ("keep it").
   write Kauai, Kilauea, Hawaii without marks. The live bank already carries
   the ʻokina (23 lines), so the font draws it. Decide one form at the sweep:
   the GNIS form for features (the state stays Hawaii, its legal name).
+- **T4 weather-that-shaped-settlement keys:** Galveston's grade raising (pumped
+  sand), the Houston Ship Channel, the Oklahoma Panhandle (No Man's Land),
+  California (the Dust Bowl migrants by Route 66; T1 keys California by its
+  people: judge to weigh), "more rain" (rain follows the plow), Donner Lake,
+  City Creek, Ohio Fever (1816), De Smet. Grokipedia's Mormon pioneers page
+  carried reader-addressed text (not followed).
