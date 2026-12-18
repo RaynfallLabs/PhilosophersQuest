@@ -1,0 +1,64 @@
+{
+ "unit": "seeing-the-earth-from-above",
+ "questions": {
+  "6959065451": {
+   "verdict": "pass",
+   "why": "Fixed: the photograph is named in the stem, and the key is which way was up. Antarctica at the top as the crew took it is confirmed (Wikipedia: 'taken with the South Pole facing the top'; the Commons raw frame AS17-148-22727: 'Antarctica on top and Africa plus the Arabian Peninsula near the bottom'). All four choices are in the picture, and the Mediterranean and Arabia, at the top of the usual print, are live traps. 'As the crew took it' is needed for accuracy. No hand-over of maps-as-arguments' McArthur key: the context names no map, no McArthur and no Australia. 'Antarctic ice cap' restates T1 ice cap / South Pole facts in passing (higher tier, allowed). The gate's toddler flag does not apply, because the fact asked is the frame's orientation.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Blue_Marble",
+    "https://commons.wikimedia.org/wiki/File:Apollo_17_Blue_Marble_original_orientation_(AS17-148-22727).jpg"
+   ]
+  },
+  "944e9b209c": {
+   "verdict": "pass",
+   "why": "Fixed: Landsat is gone from the stem ('a standard false-colour satellite picture'). The key and the choices hold under NASA Earth Observatory's reading guide: plants show red, clear water black, muddy water blue, towns and bare ground grey or tan.",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/"
+   ]
+  },
+  "4aaa8bcf22": {
+   "verdict": "pass",
+   "why": "Fixed: the dead equator choice is replaced. 'The land of countries that forbade it' is fairly wrong and live: no land inside the band was skipped at any country's wish, and only release of the full-resolution data was staged later. The polar key holds (the band ran from about 56 S to 60 N). Minor, not failing: the context's 'no land within the shuttle's reach was left out' passes over SRTM's small no-data voids (at most 0.2% of the area, in steep peaks); those were dropouts, not land left out.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission",
+    "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1",
+    "https://en.wikipedia.org/wiki/Outer_Space_Treaty"
+   ]
+  },
+  "a69232f7c6": {
+   "verdict": "pass",
+   "why": "Fixed: the stem names no country ('two control centres in Europe'), and all four choices are real European space names. Copernicus is the EU's Earth-watching programme, Columbus ESA's laboratory on the ISS, and Ariane Europe's family of rockets. Columbus is a good navigation trap. The context's 'first working satellites rose from French Guiana' holds: the IOV pair was launched from Centre Spatial Guyanais on 21 October 2011; the GIOVE test satellites rose from Baikonur. Services began 15 December 2016, and the control centres are Oberpfaffenhofen and Fucino.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)",
+    "https://en.wikipedia.org/wiki/GIOVE",
+    "https://en.wikipedia.org/wiki/Copernicus_Programme",
+    "https://en.wikipedia.org/wiki/Columbus_(ISS_module)",
+    "https://en.wikipedia.org/wiki/Ariane_(rocket_family)"
+   ]
+  },
+  "d5a976c4dd": {
+   "verdict": "pass",
+   "why": "Fixed: Singapore no longer stands out as the only city-state. Kuwait and Qatar, nearly all-urban, are live, and Saudi Arabia is weaker but fair. The atlas confirms Singapore's entire population, and Kuwait 98%, Qatar 97%, the UAE 93%, Saudi Arabia 83% (the context's figures match). Chad, the Central African Republic and Madagascar are the least affected. The stem's glow map 'worked out from satellite pictures of lights' matches the method (VIIRS data run through propagation software, then laid pixel by pixel over a population raster).",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/"
+   ]
+  },
+  "a34c72219b": {
+   "verdict": "pass",
+   "why": "Fixed: 'made in Paris' and Cairo moved to the context. The Iron Market's two iron-framed halls, the gate with four domed towers and a clock, and the red paint match Wikipedia; it was destroyed in 2010 and reopened in 2011. OpenStreetMap is no longer named or described. The city is still reached through the famous quake (the judge's low note, let stand as a place key with its hook).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iron_Market",
+    "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+    "https://en.wikipedia.org/wiki/OpenStreetMap"
+   ]
+  },
+  "99e6048033": {
+   "verdict": "pass",
+   "why": "Fixed: Landsat is out of the stem ('on satellite pictures'), and the weak 'far from any road' choice is now 'along its smaller rivers', which is fairly wrong. The key and the context are unchanged and were checked before; there is no alarm, no figure and no verdict.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deforestation_of_the_Amazon_rainforest",
+    "https://grokipedia.com/page/Deforestation_of_the_Amazon_rainforest"
+   ]
+  }
+ }
+}

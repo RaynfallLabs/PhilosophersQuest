@@ -1,0 +1,65 @@
+{
+ "unit": "time-zones-and-the-date-line",
+ "questions": {
+  "1cb80ae1bf": {
+   "verdict": "pass",
+   "why": "Fixed: Kiribati's move is now in the context only, and the stem gives the atoll, its country and the bearing from Honolulu. Due south, 'Noon on Tuesday' is a live trap. Key holds: Honolulu UTC-10, Kiritimati UTC+14, the same hour a day apart. The context's move matches Wikipedia (Saturday 31 December 1994 removed: Friday 30 December was followed by Sunday 1 January 1995; the Line Islands went from UTC-10 to +14).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Date_Line",
+    "https://en.wikipedia.org/wiki/Time_in_Kiribati",
+    "https://www.timeanddate.com/time/zones/lint"
+   ]
+  },
+  "ce87e88567": {
+   "verdict": "pass",
+   "why": "Fixed: re-keyed to the clocks' gap, with no direction named, so T4's westward-day key is not re-asked. The dead 'about an hour' choices are gone. Anadyr (Chukotka) is UTC+12 with no clock change (timeanddate), and Alaska is UTC-9 in winter, -8 in summer: 21 hours in winter, as Wikipedia states ('21 hours ahead of Little Diomede (20 in summer)'). 22, 23 and 24 are live. The 3.8 km gap is a restatement of T4 alaska-and-hawaii's key, let stand.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diomede_Islands",
+    "https://www.timeanddate.com/time/zone/russia/anadyr",
+    "https://www.timeanddate.com/time/zone/usa/nome"
+   ]
+  },
+  "53c79b4261": {
+   "verdict": "pass",
+   "why": "Fixed: 'a line of longitude through Gauri Sankar' (not its summit) matches Grokipedia ('passes through Gaurishankar'), and the meridian lies within about 8-9 km of the peak. Key holds: UTC+5:45 against India's +5:30.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nepal_Standard_Time",
+    "https://grokipedia.com/page/Nepal_Standard_Time",
+    "https://en.wikipedia.org/wiki/Gauri_Sankar"
+   ]
+  },
+  "04bf36db04": {
+   "verdict": "pass",
+   "why": "Fixed: the 10 o'clock sunrise is now in the context only, and 'far later' leaves two, three and four hours live (one hour is weaker but not dead). Xinjiang is named as a region of China with no comment. Facts hold: Xinjiang Time is UTC+6, as is Kyrgyzstan, and Ürümqi's solar noon falls about 14:10 Beijing time.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_China",
+    "https://grokipedia.com/page/Time_in_China"
+   ]
+  },
+  "fea836e81b": {
+   "verdict": "pass",
+   "why": "Fixed: the stem gives no count, so it holds with twelve zones or thirteen with Adélie Land, and 'overseas' is gone. The clock check works out: at 22:00 Paris time it is 08:00-09:00 the next day on Wallis and Futuna and New Caledonia, and 10:00-11:00 the same day on Tahiti, in winter and in summer. Russia governs Pacific islands too (the Kurils, the Commander Islands), so it is not ruled out by the stem's words. The context's counts are 12 (13), and 11, 11 and 9 for the others.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_France",
+    "https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+   ]
+  },
+  "68c7c7b6e6": {
+   "verdict": "pass",
+   "why": "Fixed: grid north (T3 cold-ends' key) is gone from the context, which ends 'its clocks follow the planes'. The McMurdo route names T3's McMurdo but not its key fact (the largest station). The key holds: flights to McMurdo leave from Christchurch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station"
+   ]
+  },
+  "6507c147a6": {
+   "verdict": "pass",
+   "why": "Fixed: now a place key with a hook: the Sleeping Giant, the mesas of the Sibley Peninsula in Lake Superior. 'Is said to have been the first' is hedged as the sources require: timeanddate credits Port Arthur on 1 July 1908; Wikipedia gives Port Arthur and Fort William on 1 May 1908, and its Thunder Bay page says 1 July 1908. Thunder Bay formed 1 January 1970 from Fort William, Port Arthur, Neebing and McIntyre. Germany and Austria(-Hungary) went nationwide on 30 April 1916. Duluth, Marquette and Sault Ste. Marie are Lake Superior cities with no first-DST claim. They repeat T4 Duluth's choice set with a different key: no hand-over.",
+   "sources": [
+    "https://www.timeanddate.com/time/dst/history.html",
+    "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "https://en.wikipedia.org/wiki/Daylight_saving_time",
+    "https://grokipedia.com/page/Sleeping_Giant_(Ontario)"
+   ]
+  }
+ }
+}

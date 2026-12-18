@@ -354,7 +354,225 @@
      "note": "Tbilisi 451 m (city 380-770 m, Wikipedia Tbilisi), Yerevan 989 m, Tehran 1,400 m."
     }
    ]
+  },
+  "c2bf4998a1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Kazakhstan, the country with the most land and no coast on the open ocean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kazakhstan",
+     "note": "'the world's largest landlocked country'; Wikipedia's landlocked table: Kazakhstan 2,724,900 square km, Mongolia 1,566,500 second."
+    },
+    {
+     "claim": "The ninth-largest country on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kazakhstan",
+     "note": "'the world's ninth-largest country by land area'."
+    },
+    {
+     "claim": "Several of Russia's neighbours have no ocean coast; wrong choices Mongolia, Belarus, Azerbaijan all border Russia and are smaller",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Landlocked_country",
+     "note": "Mongolia 1,566,500, Belarus 207,600, Azerbaijan 86,600 square km. Azerbaijan's Caspian shore is handled by 'no coast on the open ocean'."
+    },
+    {
+     "claim": "Context: about 2.7 million square km; its only coast on the Caspian, which has no outlet to the ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Landlocked_country",
+     "note": "Caspian coast 1,894 km (Grokipedia). Wikipedia: the Caspian counts as a lake, so 'countries such as Kazakhstan are still considered landlocked'; the Volga-Don Canal links it to the Black Sea but takes no ocean-going ships, so 'no outlet' (natural) holds."
+    },
+    {
+     "claim": "Context: 'Russia rents the Baikonur spaceport there'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome",
+     "note": "2005 agreement extends the rent term to 2050 at US$115 million a year; no change to the lease reported for 2025-2026 (the Site 31 pad damaged 27 November 2025, restoration announced 3 March 2026)."
+    },
+    {
+     "claim": "Context: Baikonur is 'the only one from which its crews fly to the International Space Station'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/SpaceX_Crew-5",
+     "note": "Russia's cosmonauts also fly to the ISS from Florida: under the Soyuz-Dragon seat swap approved in June 2022, Anna Kikina flew on Crew-5 from Kennedy Space Center, and a cosmonaut has flown on each Crew Dragon rotation since. Wikipedia's own wording is narrower: 'the only spaceport from which Russian missions to the ISS are launched'. Fix: 'the only spaceport from which Russia's own rockets carry crews to the International Space Station' (or drop the clause)."
+    },
+    {
+     "claim": "Context: Mongolia, the next largest landlocked country, a little more than half as much land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Landlocked_country",
+     "note": "1,566,500 / 2,724,900 = about 57 percent."
+    },
+    {
+     "claim": "Lanes: Baikonur as a possible hand-over of history's Gagarin keys",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": "History's two Gagarin questions key 'Poyekhali!' and his ejection; one names the Baikonur Cosmodrome in its own stem. No history question keys Baikonur or its country, so the context hands nothing over. The stem names no steppe or Soyuz (T1 natural-regions keys the steppe by the Soyuz landings)."
+    }
+   ]
+  },
+  "d6551453c4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Samarkand, where the Registan stands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Registan",
+     "note": "'a historic public square in the heart of Samarkand'. Samarkand stands alone as the US government's English form (lead's ruling). (Grokipedia's Registan page carried reader-addressed instructions: not followed.)"
+    },
+    {
+     "claim": "Three madrasas frame the square on three sides",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Registan",
+     "note": "'Ulugh Beg on the west, Sher-Dor on the east, and Tilya-Kori on the north' (another Grokipedia section misplaces Ulugh Beg on the east; Wikipedia's photo caption shows the three side by side round the square). Open on the south: three sides holds."
+    },
+    {
+     "claim": "Tall gateways glittering with glazed tiles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Registan",
+     "note": "Facades in glazed tiles, majolica and mosaic."
+    },
+    {
+     "claim": "Over one gateway, striped tigers chasing deer beneath suns with human faces",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Registan",
+     "note": "Grokipedia: 'striped tigers (or lions) pursuing deer', 'with rising suns bearing human faces emerging from their backs'; Wikipedia (Registan): 'tiger mosaics with a rising sun on their back'."
+    },
+    {
+     "claim": "Wrong choice Bukhara: has its own Registan, but not these three madrasas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Registan,_Bukhara",
+     "note": "Bukhara's Registan is 'a historic public square located at the west of the Ark'; the stem's madrasas and tiger mosaic rule it out."
+    },
+    {
+     "claim": "Wrong choices Khiva and Tashkent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
+     "note": "Tashkent is Uzbekistan's capital; neither holds the Registan's madrasas. Khiva is not described here (T3 the-silk-road-lands keys it)."
+    },
+    {
+     "claim": "Context: the madrasas are the Ulugh Beg, the Sher-Dor (named for its tigers) and the Tilya-Kori; part of the city's World Heritage Site",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Registan",
+     "note": "Wikipedia (Registan): the name 'comes from the patterns on the portal ... as the word Sher means tiger'. Wikipedia's Sher-Dor page translates the Persian as 'the Lion-Bearing Madrasa'; the figures are drawn as striped tigers, so 'named for its tigers' holds. World Heritage: 'Samarkand - Crossroad of Cultures', 2001 (Grokipedia)."
+    },
+    {
+     "claim": "Lanes: no Timur, no domes, no river at Samarkand (history keys Timur's Samarkand and the Gur-e-Amir's jade; T3 keys the Zeravshan (Zarafshan)); the Ulugh Beg Madrasa named as a building does not hand over history's jade key",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": ""
+    }
+   ]
+  },
+  "16023bad12": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Turkmenistan, where the Darvaza crater (the 'Door to Hell') lies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+     "note": "In the Karakum Desert, Turkmenistan, about 260 km north of Ashgabat."
+    },
+    {
+     "claim": "'Soviet geologists drilling for gas in 1971'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+     "note": "Sources differ on what was drilled for: Wikipedia says Soviet engineers drilled the site in 1971 'as an oil field'; Grokipedia says geologists of the USSR Ministry of Gas Industry drilled for 'potential hydrocarbon reserves' and punctured a gas cavern. Fix: 'drilling in the desert in 1971' or 'drilling for oil and gas'."
+    },
+    {
+     "claim": "Broke into a cavern, the ground fell in, the crew set the gas alight expecting it to die within weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Darvaza_gas_crater",
+     "note": "Grokipedia: the crew 'punctured a subterranean natural gas cavern', the ground collapsed, and engineers lit the gas, expecting it to 'self-extinguish within days or weeks'. Framed as 'By the common account'."
+    },
+    {
+     "claim": "It burned on for more than half a century (still alight in 2026?)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+     "note": "1971 to 2026 is 55 years. June 2025: fire 'reduced three-fold'; August 2025: 'a few pockets of small fires'; 2026 infrared images show the fires declining, heat down more than 75 percent in three years (Capterio); the page does not say it is out. Past tense 'burned on' holds even if it is put out."
+    },
+    {
+     "claim": "About 70 m across",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Darvaza_gas_crater",
+     "note": "60-70 m (Wikipedia); about 70 m (Grokipedia)."
+    },
+    {
+     "claim": "Wrong choices Uzbekistan, Kazakhstan, Azerbaijan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+     "note": ""
+    },
+    {
+     "claim": "Context: near the village of Darvaza, about 260 km north of Ashgabat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darvaza",
+     "note": "The old town 8 km north was razed in 2004, but a village of that name (renamed from Aeroport in 2016; 2,166 people in 2022) stands today, so 'near the village of Darvaza' holds. GNS: 'Darvaza' is the BGN standard name (N), populated place; Ashgabat is the GNS conventional form."
+    },
+    {
+     "claim": "Context: some local geologists say it fell in during the 1960s and was lit only in the 1980s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+     "note": ""
+    },
+    {
+     "claim": "Context: the president called in 2022 for a way to put it out; in 2025 officials said wells drilled nearby to catch the gas cut its strength to a third",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+     "note": "January 2022 Berdimuhamedow 'announced plans to extinguish the crater' and set up a commission; 2025: 'reduced three-fold', several wells drilled to capture methane (Grokipedia: Turkmengaz, about one-third)."
+    },
+    {
+     "claim": "Context: Azerbaijan, the Land of Fire, has a burning hillside of its own, Yanar Dag",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yanar_Dag",
+     "note": "'burns perpetually on a hillside on the Absheron Peninsula near Baku'; Azerbaijan 'the Land of Fire'. Name: no GNS entry found for Yanar Dag on geographic.org's Azerbaijan list; Wikipedia writes 'Yanar Dagh' (for Brandon's report)."
+    },
+    {
+     "claim": "Stance: the Soviet drilling told as plain fact, attributed ('By the common account'), no loaded words",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units.json",
+     "note": ""
+    }
+   ]
+  },
+  "47722bc980": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Belarus, a western neighbour of Russia, a flat land of forests, lakes and marshes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belarus",
+     "note": "Russia to its east and north-east; mostly flat lowland (average 162 m), forests about 40 percent, wetlands about 23 percent, over 300 lakes in the north."
+    },
+    {
+     "claim": "It holds the larger part of one of the last and largest pieces of the ancient forest of Europe's plains (Białowieża)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Białowieża_Forest",
+     "note": "Grokipedia: about 58 percent (about 870 square km) in Belarus, 42 percent in Poland. Wikipedia: 'one of the last and the largest remaining parts of the immense primeval forest' of the European Plain."
+    },
+    {
+     "claim": "Wrong choices Ukraine, Lithuania, Latvia: Russia's neighbours that hold none of the Białowieża Forest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+     "note": "The World Heritage site is 'Białowieża Forest, Belarus, Poland'. Lithuania borders Russia's Kaliningrad and Latvia borders Russia, so all three are neighbours."
+    },
+    {
+     "claim": "Context: straddles the border of Belarus and Poland, a little more than half in Belarus, a World Heritage Site",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+     "note": "Inscribed 1979, extended 1992 and 2014. Name: no GNS entry found (facts); UNESCO's and Wikipedia's English form stands (for Brandon's report)."
+    },
+    {
+     "claim": "Context: Ukraine to the south of Belarus, Lithuania and Latvia to its north-west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Belarus",
+     "note": "'Ukraine to the south ... Lithuania and Latvia to the northwest'."
+    },
+    {
+     "claim": "Lanes: Kyiv and Ukraine not keyed (T2 northern-and-eastern-europe); no bison (no bank keys them)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/northern-and-eastern-europe/final.json",
+     "note": ""
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "Two errors and one uncertain. (1) 984ccb93db: 'Russia's largest port on the Pacific Ocean' fails: Russian Wikipedia calls the Port of Vostochny (Nakhodka) the largest on Russia's Pacific coast (87.7 million tonnes in 2024); English Wikipedia's Vladivostok page and Grokipedia do not agree with each other. Use 'the largest Russian city on the Pacific coast' or 'home of Russia's Pacific Fleet'. (2) c2bf4998a1 context: Russian cosmonauts also fly to the ISS on Crew Dragon from Florida (seat swap since 2022), so Baikonur is the only spaceport for Russia's own crewed rockets, not for its crews. (3) 16023bad12: 'drilling for gas' (Grokipedia, Ministry of Gas Industry) against 'as an oil field' (Wikipedia); 'drilling in the desert' settles it. Hand-overs checked: none. Baikonur in the Kazakhstan context hands over no history key (history keys 'Poyekhali!' and the ejection, with Baikonur already in its own stem). No Ararat, Zeravshan, Fergana, the Trans-Siberian's lights or its cities, the Baltic, Sokh or double landlock, Almaty or Astana, 'most time zones', Vladivostok's climate or the Russky bridge, Baikal's or the Volga's records (the Volga named only as Volgograd's river), the steppe, the taiga, Yakutsk or Oymyakon. Murmansk is a wrong choice keyed by T2 climates (its context says nothing of the ice-free port); Vladivostok is keyed again by T5 what-decides-a-climate (different facts). No disputed Caucasus border named; no Taiwan; no latitude or longitude number; no singular they; no loaded words. For Brandon's report: Elbrus resolved: the GNS record is 'Gora El'brus', name type N (BGN standard), with 'Elbruz' a variant, so 'Elbrus' is the standard form without the soft sign and 'Gora', as Norilsk is written; Darvaza confirmed as the BGN standard name (N), still burning but much dimmed in 2026; no GNS entry for Yanar Dag (Wikipedia: Yanar Dagh) or the Białowieża Forest. Grokipedia's Registan and Flame Towers pages carried reader-addressed instructions (not followed). WebSearch's shared allowance ran out at the Vladivostok question; every later check was made with WebFetch on direct pages; Britannica and UNESCO's site refused the fetch."
 }

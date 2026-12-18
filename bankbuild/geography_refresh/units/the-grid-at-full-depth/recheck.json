@@ -1,0 +1,71 @@
+{
+ "unit": "the-grid-at-full-depth",
+ "questions": {
+  "409dc7d5ca": {
+   "verdict": "pass",
+   "why": "Fixed: Tasmania is no longer named. 'Across the stormy Bass Strait' does not hand over T2 australia's Tasmania key, since King Island, one of that question's wrong choices, also lies in Bass Strait. Key and choices hold: a minute of latitude is the nautical mile (now 1,852 m), a league at sea is 3 nmi, and a cable is a tenth of one. 'Each degree is divided into sixty minutes' gives no degree of latitude.",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html",
+    "https://en.wikipedia.org/wiki/League_(unit)",
+    "https://en.wikipedia.org/wiki/Cable_length"
+   ]
+  },
+  "815855f8bd": {
+   "verdict": "pass",
+   "why": "Fixed: all four choices are now comparisons, and none is ruled out by the stem's own words. The noon Sun's height gives latitude, day length depends on latitude and season, and speed against the current is dead reckoning: each needs knowledge to strike. Facts hold: H4's silver cases about 13 cm across; HMS Deptford, Portsmouth to Jamaica, 1761-62; about 5 seconds slow after more than two months (81 days per Wikipedia); about a nautical mile of error.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Harrison",
+    "https://www.rmg.co.uk/stories/topics/harrisons-clocks-longitude-problem"
+   ]
+  },
+  "01bee85114": {
+   "verdict": "pass",
+   "why": "Fixed: the dead 'None' choice is replaced by 'the equator and the Arctic and Antarctic Circles', a live mix-up that is truly wrong (every parallel but the equator is smaller). The Circles and the Tropics are named, never numbered. Nothing touches map-projections' New York to Tokyo key. Reasoning from the stem's definition is the grade's skill itself (the judge accepted this).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circle_of_latitude",
+    "https://en.wikipedia.org/wiki/Great_circle"
+   ]
+  },
+  "3bfb2fc373": {
+   "verdict": "pass",
+   "why": "Fixed: the context now says 'mainland Spain's antipodes' (the Canaries' lie in the open Pacific). Mainland Spain's antipodes fall in New Zealand or the sea just east of it, so 'in and around' holds. Galicia, the time-zones unit's key, is not named.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antipodes_on_Earth",
+    "https://en.wikipedia.org/wiki/Tower_of_Hercules"
+   ]
+  },
+  "0948eaac07": {
+   "verdict": "pass",
+   "why": "Fixed: the context's 'the British call Australia and New Zealand the Antipodes' line is gone. The rest stands as checked: the islands were first called the Penantipodes, near London's antipode, off Barfleur in the Channel. The stem's light lean on the New Zealand question is the judge's low note, let stand.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antipodes_Islands",
+    "https://en.wikipedia.org/wiki/Barfleur"
+   ]
+  },
+  "c12d183b74": {
+   "verdict": "pass",
+   "why": "Fixed: the stem names no direction, so Greenland, Alaska and Iceland stay live. Compass needles now point 'roughly'. NOAA's modelled dip pole for 2025 (85.778 N) lies about 470 km from the geographic pole; the 2024-25 step is about 37 km, matching the context's 36 km a year. It crossed the date line in 2017-18 and sat on the Siberian side (138 E) by 2025, so the Siberia key holds. No pole-type or magnetism fact (science's) is keyed.",
+   "sources": [
+    "https://www.ngdc.noaa.gov/geomag/data/poles/NP.xy",
+    "https://en.wikipedia.org/wiki/North_magnetic_pole"
+   ]
+  },
+  "460270a2e6": {
+   "verdict": "pass",
+   "why": "Fixed: the stem says 'the line that a steel strip marks' and does not name the prime meridian. 'Zero longitude' still implies it, a higher-tier restatement of T1's key that the lead and the judge accepted. The laser 'first shone' in 1999 (16 December 1999). Airy's telescope was 'installed in 1850' (Grokipedia; Wikipedia: designed in 1850, defining the meridian from January 1851). The IERS/GPS zero lies about 102 m east, and the offset is the deflection of the vertical.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)",
+    "https://grokipedia.com/page/Prime_meridian_(Greenwich)"
+   ]
+  },
+  "f917e8930f": {
+   "verdict": "pass",
+   "why": "Not revised; checked at the lead's request. The stem's clue is sourced: in 1994 the Arago Association and the City of Paris commissioned Jan Dibbets; the medallions are 12 cm, marked ARAGO, along 9.2 km, one near the Louvre Pyramid, and the line runs through the Paris Observatory. Clocks went to GMT in 1911 and navigation to Greenwich in 1914. Every wrong choice is truly wrong and live: Line 1 (1900) runs east-west and passes the Louvre; the Roman road (rue Saint-Jacques) runs north-south but is not the marked line; the buried Bièvre. No handover of T2's France key or T4's 1884 key.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paris_meridian",
+    "https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_Line_1",
+    "https://fr.wikipedia.org/wiki/Hommage_%C3%A0_Arago"
+   ]
+  }
+ }
+}
