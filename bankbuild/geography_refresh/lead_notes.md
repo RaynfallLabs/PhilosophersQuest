@@ -969,3 +969,10 @@ stays the place. T4 stays about 72% US ("keep it").
   cerrado, the temperate group (Mexico City and Bogotá). Grokipedia's
   Köppen, Tree line and Cerrado pages carried reader-addressed text (not
   followed); Sakhalin and Mohe unchecked in the GNS.
+- **T5 how-climates-vary keys:** the Sechura Desert (El Niño's rain),
+  drought and wildfires, Tassili n'Ajjer, swimming (the Cave of Swimmers),
+  Lake Mega-Chad, Doggerland, Beringia, the Eastern Settlement, the Rhône
+  Glacier, the Northwest Passage. For Brandon's report: BGN "Tassili-n-Ajjer"
+  (kept Tassili n'Ajjer, punctuation only); "the Jilf al Kabir (Gilf Kebir)";
+  Grokipedia's Cave of Swimmers, Doggerland, Beringia, Rhône Glacier and
+  Sechura Desert pages carried reader-addressed text (not followed).
