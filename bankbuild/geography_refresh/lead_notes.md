@@ -744,3 +744,11 @@ stays the place. T4 stays about 72% US ("keep it").
 - Grokipedia's Assateague Island page carried reader-addressed text (not followed). Fort Jefferson begun 1846 (NPS); 'largest masonry structure in the Americas' only as the NPS's claim (Cholula is larger).
 - **For the dry West's revise:** its Humboldt context ('to South Pass') hands over the mountains unit's South Pass key: drop it (judge of mountains, plains, coasts).
 - Grokipedia's Owens Lake page carried reader-addressed text (not followed). The dry West's Colorado question must key the dry mouth, not the gulf's name (two T1 contexts teach it).
+- **T4 climates-of-the-united-states-explained keys:** humid subtropical
+  (Atlanta), humid continental (Chicago), semi-arid steppe (a described map),
+  Mediterranean (chaparral), marine west coast (Ketchikan), Leadville,
+  Fairbanks, the Olympic Mountains (Sequim's blue hole), the Tug Hill Plateau,
+  Spearfish, Dixie Alley. Two type names repeat T3 climate-regions' answers on
+  different places (judge to weigh). Grokipedia's Tug Hill and Dixie Alley
+  pages carried reader-addressed text (not followed).
+- **For the US climates judge/revise:** T3 climate-regions keys humid subtropical (Tokyo's tsuyu) and humid continental (Harbin's ice festival) as type names; T4 should re-key its Atlanta and Chicago questions to the place or region (the Southeast, the Midwest), or ask the reason, so the same type-name answer is not drilled twice.
