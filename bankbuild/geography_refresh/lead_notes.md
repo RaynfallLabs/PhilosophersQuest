@@ -809,3 +809,16 @@ stays the place. T4 stays about 72% US ("keep it").
   sea's average at Newlyn), the theodolite (trig pillars), equal height
   (contour lines, Schiehallion), a sheer cliff (Half Dome's contours).
 - **Revised T4 keys (12-17):** weather now keys Weedpatch Camp (not California) and the Wasatch Range (not City Creek); currents dropped the Canary map question (T3's context gives it away) and added a Brazil Current map question.
+- **Trimmed T3 japan-and-korea (b919) of the Demilitarized Zone** (context:
+  "Panmunjom, where the two Koreas meet"; card: "divided between North Korea
+  and South Korea"); re-packeted, gated 3/3, scored fully covered, saved.
+  T4 borders-around-the-world keys the DMZ.
+- **Borders' revise (from its fact-check):** Kaliningrad's dunes "some of the
+  highest drifting dunes in Europe" (the Dune of Pilat); Musandam's choices as
+  plain names (Saudi Arabia, Qatar, Yemen); Madha "halfway"; Lake Maggiore and
+  Lake Lugano plain (generic word translated); the BGN has no English form for
+  the Bodensee, so "the Bodensee (Lake Constance)" stands, but a bracketed key
+  among plain choices is a tell: re-key or balance; Pheasant Island's only US
+  standard name is "Île de la Conférence": write "Île de la Conférence
+  (Pheasant Island)" and keep the bracket from being a tell (for Brandon's
+  report).
