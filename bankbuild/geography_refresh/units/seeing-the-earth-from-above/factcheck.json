@@ -157,7 +157,189 @@
      "note": "GNS mirror lists the first-order division as 'Departamento de El Peten' (and 'Departamento del Peten'); Wikipedia: 21,602 km2, 'one-fifth of the country's total land area'."
     }
    ]
+  },
+  "027de18263": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Galileo, the European Union's navigation satellites",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)",
+     "note": "Operated by EUSPA with ESA."
+    },
+    {
+     "claim": "Began running in 2016",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)",
+     "note": "Initial services declared 15 December 2016 (Grokipedia the same)."
+    },
+    {
+     "claim": "Control centres in Germany and Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)",
+     "note": "Oberpfaffenhofen (Germany) and Fucino (Italy)."
+    },
+    {
+     "claim": "Built so as not to depend on GPS or GLONASS, which their operators could shut off or blur at any time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)",
+     "note": "'could be disabled or degraded by their operators at any time'."
+    },
+    {
+     "claim": "Wrong choices: Copernicus (EU Earth observation), BeiDou (China), NavIC (India)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Copernicus_Programme",
+     "note": "'Copernicus is the Earth observation component of the European Union Space Programme'; BeiDou-3 fully operational July 2020, named after the Big Dipper (Wikipedia BeiDou); NavIC is India's regional system covering India and about 1,500 km beyond (Wikipedia IRNSS)."
+    },
+    {
+     "claim": "Context: named after Galileo Galilei",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'its early satellites rose from Europe's spaceport in French Guiana'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/GIOVE",
+     "note": "Galileo's first two satellites, the test satellites GIOVE-A (28 December 2005) and GIOVE-B (27 April 2008), rose from Baikonur in Kazakhstan on Soyuz-FG/Fregat rockets. The first working (in-orbit validation) satellites rose from Kourou, French Guiana, on 21 October 2011 and 12 October 2012 (Wikipedia Galileo). Fix: 'its first working satellites rose from Europe's spaceport in French Guiana'."
+    }
+   ]
+  },
+  "f074007b43": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Singapore, where the entire population lives under skies so bright the eye cannot fully dark-adapt",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/",
+     "note": "'The most light-polluted country is Singapore', 'the entire population lives under skies so bright that the eye cannot fully dark-adapt to night vision'."
+    },
+    {
+     "claim": "Published 2016; satellite-based sky map laid over a population map square by square",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/",
+     "note": "Computed 'with our light pollution propagation software using new high-resolution satellite data' (VIIRS DNB), then linked to 'the raster file of global population' in ArcGIS. Optional precision: the sky-glow map was worked out from satellite pictures of lights, not seen directly by the satellite ('a map of the sky's glow worked out from satellite pictures of lights')."
+    },
+    {
+     "claim": "The Milky Way hidden from more than a third of humanity",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/",
+     "note": "'The Milky Way is hidden from more than one-third of humanity'."
+    },
+    {
+     "claim": "Wrong choices Japan, the Netherlands, Belgium: not every person under such skies",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/",
+     "note": "Table 2: population above 3,000 ucd/m2 (extremely bright): Japan 29.9%, Netherlands 26.2%, Belgium 22.2%."
+    },
+    {
+     "claim": "Context: Kuwait and Qatar next with almost everyone; Japan, the Netherlands and Belgium fewer than half; darkest: Chad, the Central African Republic, Madagascar",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/",
+     "note": "Kuwait 98%, Qatar 97%; Chad 78.7%, CAR 78.2%, Madagascar 76.7% under pristine skies ('more than three-quarters')."
+    }
+   ]
+  },
+  "dcdf7f789d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Port-au-Prince, Haiti's capital; earthquake of January 2010",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+     "note": "12 January 2010, Mw 7.0; epicentre about 25 km WSW of Port-au-Prince, so the city lay about 25 km east (east-north-east) of it, as the context says."
+    },
+    {
+     "claim": "Volunteers began within days to trace the streets, damaged buildings and camps from satellite pictures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humanitarian_OpenStreetMap_Team",
+     "note": "'within days of the event, the OSM community used post-event satellite imagery to create detailed maps'; OSM wiki: tracing GeoEye/DigitalGlobe imagery, 'our tagging of damaged buildings and camps'."
+    },
+    {
+     "claim": "More than 600 had joined in within three weeks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/OpenStreetMap",
+     "note": "'more than 600 volunteer mappers' building a basemap 'within three weeks'."
+    },
+    {
+     "claim": "Rescue teams loaded the map into GPS units",
+     "result": "ok",
+     "source": "https://wiki.openstreetmap.org/wiki/WikiProject_Haiti/Earthquake_map_resources",
+     "note": "'Search & rescue teams use OSM garmin data in Haiti'; a Colombian operator installed the maps in GPS units; Fairfax County USAR used the Garmin downloads."
+    },
+    {
+     "claim": "The Iron Market: red, iron, made in Paris; wrecked by the quake; context: meant for a Cairo railway station, shipped 1891, reopened 2011",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iron_Market",
+     "note": "Built in Paris for 'a railway station in Cairo'; shipped to Haiti 1891; 'painted red, with green accents'; 'destroyed in the 2010 Haiti earthquake'; 'reopened in 2011'."
+    },
+    {
+     "claim": "Context: UN and Red Cross worked from the OSM map",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humanitarian_OpenStreetMap_Team",
+     "note": "Primary basemap for search-and-rescue teams, UN agencies and the World Bank (Grokipedia OpenStreetMap names the UN and the Red Cross, per facts F26)."
+    },
+    {
+     "claim": "Wrong choices: Santo Domingo, Kingston, Havana, capitals of the Dominican Republic, Jamaica and Cuba",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+     "note": "None was the quake-struck capital."
+    }
+   ]
+  },
+  "1ca918ea6c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "INPE has measured the Amazon's new clearing every year since 1988 (PRODES)",
+     "result": "ok",
+     "source": "https://pt.wikipedia.org/wiki/PRODES",
+     "note": "'Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite', annual rates for the Legal Amazon since 1988, from clear-cut increments in each satellite image."
+    },
+    {
+     "claim": "By mapping each clearing on Landsat pictures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deforestation_of_the_Amazon_rainforest",
+     "note": "Figures 'based on satellite images captured during the dry season ... by the Landsat satellite'; Grokipedia: 'Landsat imagery at 30-meter pixels'. INPE's own PRODES page could not be reached; if INPE now adds other satellites' images (not confirmed here), 'on satellite pictures such as Landsat's' would hold either way (optional)."
+    },
+    {
+     "claim": "Key: the arc of deforestation lies along the forest's southern and eastern edges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deforestation_of_the_Amazon_rainforest",
+     "note": "'the Arc of Deforestation along Brazil's southern and eastern Amazon borders'; Portuguese Wikipedia: the frontier in parts of the North, Northeast and Centre-West regions."
+    },
+    {
+     "claim": "Wrong choices: northern edge by Venezuela; along the Amazon River through the middle; deep in the heart far from roads",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deforestation_of_the_Amazon_rainforest",
+     "note": "The arc is the primary area of clearing; 95% of clearing lies near roads."
+    },
+    {
+     "claim": "Context: Mato Grosso and Pará; the Belém-Brasília and Cuiabá-Porto Velho highways; cattle and soy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deforestation_of_the_Amazon_rainforest",
+     "note": "Both highways 'central to the arc of deforestation'; Mato Grosso and Pará led in 2017-18; cattle ranching the primary cause; soy and corn from the 1990s (Portuguese Wikipedia Arco do desmatamento). Rondônia not named (T2's key)."
+    },
+    {
+     "claim": "Context: nearly all clearing within a few kilometres of a road",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deforestation_of_the_Amazon_rainforest",
+     "note": "95% within 3.4 miles (5.5 km) of a road (Wikipedia); within 6.4 km (Grokipedia): 'a few kilometres' holds both."
+    },
+    {
+     "claim": "Context: PRODES maps every clearing of more than about six hectares",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deforestation_of_the_Amazon_rainforest",
+     "note": "'clear-cut deforestation exceeding 6.25 hectares'."
+    },
+    {
+     "claim": "Framing: told plainly, no alarm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Deforestation_of_the_Amazon_rainforest",
+     "note": "No figures, trend or verdict in stem or context."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "WebSearch's turn allowance was spent; every check was made with WebFetch on direct pages. One error: the Galileo context's 'early satellites rose from ... French Guiana' (the first two, GIOVE-A and GIOVE-B, rose from Baikonur; say 'first working satellites'). Optional precisions: Earthrise 'partly lit' rather than 'half-lit'; the night-sky atlas's glow map was worked out from satellite pictures of lights; PRODES 'on satellite pictures such as Landsat's' if INPE has added other satellites (INPE's own pages not reached). Names: the GNS mirror lists Guatemala's division as 'Departamento de El Peten' (also 'del Peten'), so 'the department of El Petén' holds. Keys hold against the lead's hand-overs: Nadar, Paris, OpenStreetMap and Landsat are named but never keyed; Singapore is not placed on the peninsula or the strait; Rondônia is not named. No latitude or longitude number appears; Taiwan named nowhere; no singular they. The fetch tool reported a reader-addressed 'Draft saved' block on Grokipedia's Galileo (satellite navigation) page; it looked like my own prompt echoed back (as the researcher saw on The Blue Marble page), and nothing in it was followed."
 }

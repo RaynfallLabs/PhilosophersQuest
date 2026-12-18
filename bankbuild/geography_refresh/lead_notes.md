@@ -1115,3 +1115,10 @@ stays the place. T4 stays about 72% US ("keep it").
   hand T1's question over); the nautical-mile stem drops "to Tasmania" beside
   Hobart (T2 key). For Brandon's report: BGN "Antipodes Island Group";
   Grokipedia's Antipodes page carried reader-addressed text (not followed).
+- Fact-check (industry / seeing from above), for the revise: South Korea's
+  farm share "about one in twenty" (ILO 5.2%, 2024); Yangshan "a fully
+  automated terminal opened there in 2017" (Xiaoyangshan North opened 10
+  December 2026); the Philippines' American teachers "500 to 600" or "several
+  hundred", the call-centre workforce dated and attributed; Galileo's "first
+  working satellites" rose from French Guiana (the test satellites from
+  Baikonur).
