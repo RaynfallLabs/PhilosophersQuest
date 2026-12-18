@@ -1030,3 +1030,4 @@ stays the place. T4 stays about 72% US ("keep it").
   the T2 Uros key; Sicily's one-euro site is a private portal; Bangladesh's
   density figure must match its population and area; Niger mostly Sahara,
   not "on its southern edge".
+- Cities fact-check (for the revise): Bangkok 'many times as many as Chiang Mai' (9-14 times by measure); Cidade de Deus 'began in the 1960s'. Rangoon and Bago are the US forms (Pegu the old name, replaced 1989).
