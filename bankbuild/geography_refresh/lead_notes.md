@@ -824,3 +824,9 @@ stays the place. T4 stays about 72% US ("keep it").
   report).
 - Surveying revise (from its fact-check): K2 lies north-east of Montgomerie's station (or no direction); Hutton, not Maskelyne, worked out the Earth's density (1778); Newlyn 'one of England's busiest fishing ports'; Askole and Gaurishankar US spellings unconfirmed (leave out if unkeyed).
 - **Time zones split (T4 vs T5):** T4 keys the basics (sun time, the day of two noons, 1884, 24 zones bending round borders, the date line's place, US zone names, the Navajo/Hopi rule, China's one zone, India's half hour); T5 keys Nepal's quarter hour, Xinjiang's late sunrise and local time, France's count, Kiribati, Samoa, the Diomedes' dates, UTC, Spain, the South Pole, 1916.
+- **T4 time-zones keys:** sun time (Bristol behind London), the railroad
+  companies (the day of two noons), Greenwich chosen as most sea charts
+  counted from it (1884), Central Time (Pensacola), the date line's place,
+  the Hopi Reservation (Arizona's rule), one zone (China), half an hour
+  (India from Pakistan). Grokipedia's Time in Florida page carried
+  reader-addressed text (not followed).
