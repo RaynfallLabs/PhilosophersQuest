@@ -1,0 +1,559 @@
+{
+ "unit": "climates-of-the-united-states-explained",
+ "questions": {
+  "f71a0fd4c9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Atlanta has a humid subtropical climate (Koppen Cfa)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atlanta",
+     "note": "Grokipedia: 'Atlanta possesses a humid subtropical climate (Koppen Cfa)'; Wikipedia agrees."
+    },
+    {
+     "claim": "Humid subtropical covers most of the Southeast (Florida, the Gulf Coast states, into Virginia and eastern Texas)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Nickname 'the City in a Forest'; one of the leafiest big cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atlanta",
+     "note": "Wikipedia: 'often called City of Trees or The City in a Forest'; 'the densest urban tree coverage of any major city in the United States'."
+    },
+    {
+     "claim": "Trees shade nearly half of it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atlanta",
+     "note": "Canopy about 47.9% (2008 imagery), about 45% by 2023: 'nearly half' holds."
+    },
+    {
+     "claim": "July afternoons average about 89 F",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Atlanta",
+     "note": "Grokipedia gives 89 F; Wikipedia's 1991-2020 table gives a July mean daily maximum of 90.1 F. 'About 89' holds; 'about 90' would match both."
+    },
+    {
+     "claim": "About 2 inches of snow in a usual year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Atlanta",
+     "note": "'a normal of 2.2 inches per winter'."
+    },
+    {
+     "claim": "Wrong: humid continental (cold snowy winters to the north)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": "Midwest, Great Lakes and Northeast; not Atlanta."
+    },
+    {
+     "claim": "Wrong: tropical wet and dry; context 'only the southern tip of Florida is tropical' (within the Southeast)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": "Tropical Am/Aw only in southern Florida and Hawaii."
+    },
+    {
+     "claim": "Wrong: marine west coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": "Pacific Northwest (Cfb)."
+    },
+    {
+     "claim": "Context: summers fed by warm moist Gulf air; Gulf of America (Gulf of Mexico) named once in the US form",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": ""
+    }
+   ]
+  },
+  "e9dab85391": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Chicago is humid continental (Koppen Dfa), shared with most of the Midwest and Northeast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Chicago",
+     "note": "'hot-summer humid continental (Dfa)'; Grokipedia's Climate of the US puts Dfa/Dfb over the Midwest, Great Lakes and Northeast from Ohio to Maine."
+    },
+    {
+     "claim": "'Cooler by the lake' forecast phrase; Lake Michigan keeps the shore cooler in spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Chicago",
+     "note": "'an oft-repeated weather-forecast phrase', from lake breezes."
+    },
+    {
+     "claim": "January days average below freezing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Chicago",
+     "note": "O'Hare 1991-2020: January mean daily maximum 31.6 F, daily mean 25.2 F: true under either reading."
+    },
+    {
+     "claim": "About 38 inches of snow; July afternoons about 84 F",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Chicago",
+     "note": "38.4 in; July mean daily maximum 84.5 F."
+    },
+    {
+     "claim": "Wrong: humid subtropical (is it fair?)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Chicago",
+     "note": "Lakefront spots such as Northerly Island class as Cfa only under Koppen's -3 C winter line, and are continental (Dca) under Trewartha; O'Hare's January mean is -3.8 C. The stem asks the region Chicago shares with most of the Midwest and Northeast, and gives below-freezing January and 38 in of snow: humid subtropical cannot be defended. Fair."
+    },
+    {
+     "claim": "Wrong: subarctic; marine west coast (context: interior Alaska's short summers; mild marine winters)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alaska",
+     "note": ""
+    }
+   ]
+  },
+  "655fef48d6": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a band just east of the Rockies from eastern Montana through western Nebraska and western Kansas to the Texas Panhandle is semi-arid steppe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Plains",
+     "note": "'the High Plains, as well as Southern Alberta, south-western Saskatchewan and Eastern Montana are mainly semi-arid steppe land', 'rangeland or marginal farmland'; Grokipedia: BSk across the Great Plains."
+    },
+    {
+     "claim": "Wrong: desert; highland; humid continental",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": "Deserts (BWh/BWk) lie in the Southwest's basins and the intermountain valleys; highland in the Rockies; humid continental east of the band in the north and centre."
+    },
+    {
+     "claim": "Context: about 31 inches a year in south-eastern Nebraska to about 14 in its Panhandle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nebraska",
+     "note": "'about 31.5 inches in the southeast corner ... to about 13.8 inches in the Panhandle'."
+    },
+    {
+     "claim": "Context: 'The humid continental region begins to the east'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Great_Plains",
+     "note": "True for the northern and central plains only: east of the Texas Panhandle and western Kansas's south (Oklahoma, north Texas) the plains' humid edge is humid subtropical ('falls in the humid subtropical climate zone in the southern areas'). Fix: 'The humid regions begin to the east, humid continental in the north and humid subtropical in the south, where more rain falls'."
+    },
+    {
+     "claim": "Context: highland climate on the Rockies to the west; true deserts in the Southwest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": ""
+    }
+   ]
+  },
+  "b827dd365a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: California's southern and central coast is Mediterranean (Csa/Csb)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": "'Mediterranean (Csa, Csb) aligns with California's coastal ranges, marked by dry summers.'"
+    },
+    {
+     "claim": "Chaparral: thick scrub of evergreen shrubs with small, tough, waxy leaves, on the hills and foothills of California's coastal ranges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chaparral",
+     "note": "'evergreen shrubs with hard, sclerophyllous leaves', 'small, thick leaves with waxy cuticles'; concentrated in the Coast, Transverse and Peninsular Ranges, 'coastal foothills'."
+    },
+    {
+     "claim": "Name from a Spanish word for a dwarf oak",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chaparral",
+     "note": "Diminutive of chaparro, 'denoting a dwarf evergreen oak'."
+    },
+    {
+     "claim": "Many shrubs sprout again from their roots after a wildfire",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chaparral",
+     "note": "Most shrub cover is resprouters, 'via lignotubers or basal burls' / 'root crowns': 'from their roots' is a fair child-level simplification."
+    },
+    {
+     "claim": "Context: Mediterranean named for the lands round the Mediterranean Sea; mild wet winters, long dry summers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chaparral",
+     "note": "'cool, wet winters and warm to hot, arid summers'. The context restates T1's dry-summer pattern only as the type's definition, not as a key."
+    },
+    {
+     "claim": "Wrong: humid subtropical; tropical wet; marine west coast (begins on the rainier coast farther north)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": "Cfa in the Southeast, tropical only in southern Florida and Hawaii, Cfb in the Pacific Northwest. No semi-arid choice is offered (Los Angeles is borderline semi-arid), good."
+    }
+   ]
+  },
+  "e817c78ec6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Leadville is the highest incorporated city in the United States",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+     "note": "'Leadville is the highest incorporated city in the United States'; Grokipedia: 'the highest of any incorporated municipality in the country'. (Alma, a town, is higher but is not a city; Alma is not offered.)"
+    },
+    {
+     "claim": "About 10,150 feet above the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leadville,_Colorado",
+     "note": "Grokipedia 10,152 ft; Wikipedia gives 10,119, 10,154 and 10,158 ft in different places. 'About 10,150' holds."
+    },
+    {
+     "claim": "Old silver-mining city; grew up in 1877 at the start of the silver boom; by 1880 one of the richest silver camps in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+     "note": "'founded in 1877 ...'; 'By 1880, Leadville was one of the world's largest and richest silver camps'."
+    },
+    {
+     "claim": "Below freezing on about 270 mornings a year; frost in any month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+     "note": "'an average of 271.7 mornings annually with freezing temperatures, which can occur in any month of the year'; Grokipedia 'over 270 days of sub-freezing temperatures'."
+    },
+    {
+     "claim": "Nickname the Two-Mile-High City",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leadville,_Colorado",
+     "note": ""
+    },
+    {
+     "claim": "Highland climate on the high Rockies, colder with height",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": "US maps show highland in the Rockies (Koppen puts Leadville itself at Dfc, alpine subarctic; the stem does not key the type, so it holds)."
+    },
+    {
+     "claim": "Wrong: Denver, the Mile High City, 5,280 ft, about half as high",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Denver",
+     "note": "'official elevation is exactly one mile (5280 feet)'."
+    },
+    {
+     "claim": "Wrong: Aspen (just below 8,000 ft, silver-mining town) and Telluride (about 8,750 ft, former silver camp); context 'between about 8,000 and 8,750 feet'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Telluride,_Colorado",
+     "note": "Aspen 'just below 8,000 feet' (https://en.wikipedia.org/wiki/Aspen,_Colorado); Telluride 8,750-8,754 ft. Neither is higher than Leadville."
+    }
+   ]
+  },
+  "5844f149b3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Fairbanks, records 99 F and -66 F",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska",
+     "note": "99 F on 28 July 1919; -66 F on 14 January 1934 (Grokipedia agrees)."
+    },
+    {
+     "claim": "Subarctic climate covers much of Alaska; Fairbanks framed within it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fairbanks,_Alaska",
+     "note": "Wikipedia's Alaska: 'The climate of the interior of Alaska is subarctic'. Fairbanks itself: Grokipedia 'a continental subarctic climate classified as Dfb'; Wikipedia 'humid continental bordering on a subarctic climate'. The stem never says Fairbanks's own type, only that the subarctic covers much of Alaska, so it holds; keep it that way (never key 'subarctic' for Fairbanks)."
+    },
+    {
+     "claim": "Midnight Sun Game: starts after 10 p.m., never used artificial light, played since 1906",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Midnight_Sun_Game",
+     "note": "'starts at about 10:30 at night'; 'Artificial light has never been used'; first game 1906."
+    },
+    {
+     "claim": "Played 'on the night of each summer solstice'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Midnight_Sun_Game",
+     "note": "Wikipedia: 'played every summer solstice', but 'If the solstice falls on a Saturday, the game moves to the Friday night before.' So not every year on the solstice night. Fix: 'on or near the night of the summer solstice each year' (minor wording)."
+    },
+    {
+     "claim": "Context: where the Chena meets the Tanana, in the interior; spruce forests nearby; some of the state's highest and lowest temperatures around it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fairbanks,_Alaska",
+     "note": "'straddling the Chena River near its confluence with the Tanana River'; Grokipedia: black and white spruce; Wikipedia's Alaska: 'Some of the highest and lowest temperatures in Alaska occur around the area near Fairbanks'."
+    },
+    {
+     "claim": "Wrong: Anchorage (90 / -34 F), Juneau (90 / -22 F), Nome (86 / -54 F), all on the coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nome,_Alaska",
+     "note": "Anchorage at the head of Cook Inlet (https://en.wikipedia.org/wiki/Anchorage,_Alaska); Juneau on the Gastineau Channel (https://en.wikipedia.org/wiki/Juneau,_Alaska); Nome on Norton Sound. None has Fairbanks's extremes."
+    }
+   ]
+  },
+  "8069c22541": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ketchikan has a marine west coast climate (Cfb)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ketchikan,_Alaska",
+     "note": "'mild maritime or oceanic climate', Koppen Cfb (= the marine west coast type of US maps)."
+    },
+    {
+     "claim": "On an island in the far south-east of Alaska",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ketchikan,_Alaska",
+     "note": "'in southernmost Southeast Alaska on Revillagigedo Island'."
+    },
+    {
+     "claim": "Calls itself the Salmon Capital of the World; famous for its totem poles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ketchikan,_Alaska",
+     "note": "Civic boosters' 'Salmon Capital of the World'; 'the world's largest collection of standing totem poles'."
+    },
+    {
+     "claim": "About 150 inches of rain on more than 230 days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ketchikan,_Alaska",
+     "note": "149.54 in a year; 232.6 days with 0.01 in or more."
+    },
+    {
+     "claim": "January days average above freezing, about 36 F",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ketchikan,_Alaska",
+     "note": "January 24-hour mean 35.6 F (mean high 39.7 F): above freezing either way."
+    },
+    {
+     "claim": "Context: interior subarctic, Arctic coast tundra, south-east Alaska the wettest and warmest part",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alaska",
+     "note": "'the southeast is both the wettest and warmest part of Alaska'; the far north is ET (tundra). Note only: 'like western Washington and Oregon, mild and wet all year' can read as saying Seattle is wet all year, while T1's Seattle context says its summers are dry; the reviser may reorder: 'Ketchikan, mild and wet all year beside the Pacific, has a marine west coast climate, the type that covers western Washington and Oregon'."
+    },
+    {
+     "claim": "Wrong: subarctic; tundra; humid continental",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alaska",
+     "note": "Ketchikan's January mean is above freezing and it has more than 230 rainy days: none fits."
+    }
+   ]
+  },
+  "a8b6778deb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Olympic Mountains cast Sequim's rain shadow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+     "note": "'lies within the rain shadow of the Olympic Mountains'; Wikipedia's Olympic Mountains: the north-east is 'in a rain shadow cast by the mountain themselves'."
+    },
+    {
+     "claim": "Sequim in north-western Washington beside the Strait of Juan de Fuca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+     "note": "'south of the Strait of Juan de Fuca and north of the Olympic Mountains'."
+    },
+    {
+     "claim": "Nicknamed the Lavender Capital of North America; lavender fields",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sequim,_Washington",
+     "note": "'known as the Lavender Capital of North America, hosts more than a dozen lavender farms'."
+    },
+    {
+     "claim": "The sunny patch of sky is called the blue hole",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sequim,_Washington",
+     "note": "'sometimes called the Blue Hole of Sequim'; Grokipedia agrees."
+    },
+    {
+     "claim": "'Less than 16 inches of rain fall there in a year'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Sequim,_Washington",
+     "note": "Sources disagree: Wikipedia's text says 'less than 16 inches' but its own climate table gives 16.85 in; Grokipedia gives 'approximately 16 inches' and 16.5 in; Wikipedia's Olympic Mountains 'as little as 16 in'. 'Less than 16' is not supported by the normals. Fix: 'Only about 16 inches of rain fall there in a year'."
+    },
+    {
+     "claim": "Rain forests beyond the mountains get 140 to 167 inches",
+     "result": "ok",
+     "source": "https://www.nps.gov/olym/learn/nature/temperate-rain-forests.htm",
+     "note": "'Precipitation in Olympic's rain forest ranges from 140 to 167 inches'."
+    },
+    {
+     "claim": "Context: Mount Olympus gets an estimated 240 inches a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+     "note": "'an estimated 240 inches of snow and rain on Mount Olympus'; Mount Olympus's own page tables give about 232 to 259 in a year."
+    },
+    {
+     "claim": "Wrong: the Cascade Range (far east across Puget Sound)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+     "note": "The Cascades lie east of Puget Sound, downwind of Sequim: they cannot shadow it."
+    },
+    {
+     "claim": "Wrong: the Coast Mountains (British Columbia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coast_Mountains",
+     "note": "Run from south-western Yukon through the Alaska Panhandle and coastal British Columbia to the Fraser River; none in Washington. ('Stand in British Columbia' is a fair simplification.)"
+    },
+    {
+     "claim": "Wrong: the Rocky Mountains (far inland)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Climate_of_the_United_States",
+     "note": ""
+    }
+   ]
+  },
+  "3969ce8cea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Tug Hill Plateau, a forested upland of northern New York east of the lake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tug_Hill",
+     "note": "'east of Lake Ontario, north of Oneida Lake, and west of the Adirondack Mountains'; 'sometimes known as the Tug Hill plateau' (a cuesta); Grokipedia's Climate of the US uses 'New York's Tug Hill Plateau'."
+    },
+    {
+     "claim": "Rises from about 350 feet to more than 2,000 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tug_Hill",
+     "note": "Wikipedia: 'from about 350 feet on the west to over 2,000 feet in the east'. The Tug Hill Commission (https://www.tughill.org/about/tug-hill-region/) says 250 ft at the western edge to 2,100 ft (the lake's surface is 243 ft). The stem's '350 feet near the eastern shore' rests on Wikipedia; 'from near the lake's level' would match both."
+    },
+    {
+     "claim": "Snowmobilers ride its trails all winter",
+     "result": "ok",
+     "source": "https://www.tughill.org/about/tug-hill-region/",
+     "note": "'The abundant snow on Tug Hill has created a large network of snowmobiling trails'."
+    },
+    {
+     "claim": "Lake-effect snow, usually more than 200 inches a winter",
+     "result": "ok",
+     "source": "https://www.tughill.org/about/tug-hill-region/",
+     "note": "'almost always in excess of 200 inches/year', from winds over 'some 150 miles of Lake Ontario waters'; Wikipedia: 'average more than 200 inches per winter'."
+    },
+    {
+     "claim": "Among the heaviest snowfalls east of the Rockies (no single storm's record)",
+     "result": "ok",
+     "source": "https://www.tughill.org/about/tug-hill-region/",
+     "note": "'usually described as the heaviest east of the Rockies', rivalled by Michigan's Upper Peninsula and the White and Green Mountains: 'among the heaviest' holds. Context's attribution to the Commission matches its words. No storm record used."
+    },
+    {
+     "claim": "Name: Lake America (Lake Ontario)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Ontario",
+     "note": "Wikipedia: an executive order of August 2026 directs US federal agencies to call it Lake America (lead's GNIS check 2026-12-16); US form first, old name in brackets, once."
+    },
+    {
+     "claim": "Wrong: the Adirondacks (east, beyond the Black River valley)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tug_Hill",
+     "note": "'the Black River Valley separates the region from the Adirondacks'. They do not rise from the lakeshore."
+    },
+    {
+     "claim": "Wrong: the Catskills (south-eastern New York); the Poconos (Pennsylvania)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tug_Hill",
+     "note": "Neither is near Lake Ontario (writer's sources: Wikipedia Catskill Mountains, Pocono Mountains)."
+    }
+   ]
+  },
+  "b3210e4859": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Spearfish, South Dakota, -4 F to 45 F in two minutes on 22 January 1943",
+     "result": "ok",
+     "source": "https://www.weather.gov/unr/1943-01-22",
+     "note": "NWS Rapid City: 'rose from -4 at 7:32 a.m. to 45 degrees, a rise of 49 degrees, in just two minutes'."
+    },
+    {
+     "claim": "'the fastest rise ever recorded' (a world-record claim); hook 'a world record'",
+     "result": "error",
+     "source": "https://www.weather.gov/unr/1943-01-22",
+     "note": "The NWS page calls the swings only 'the most notable temperature fluctuations' and claims no record. Wikipedia and Grokipedia say 'world record', but cite this NWS page and a local history; the Guinness page could not be reached (404); the WMO keeps no rate-of-rise record. Rival claims muddle it (Wikipedia's Chinook wind page also gives Rapid City 1911 'the world record for the fastest decrease'). By the lead's ruling, reword: 'one of the fastest rises ever recorded' (stem) and drop 'a world record' from the hook."
+    },
+    {
+     "claim": "Drivers could not see through frosted windshields; plate-glass windows cracked",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spearfish,_South_Dakota",
+     "note": "Wikipedia ties it to Spearfish ('glass windows to crack and windshields to instantly frost over'); the NWS page gives it for the event generally."
+    },
+    {
+     "claim": "Northern Great Plains, far from the sea, see some of the wildest swings on Earth (frame)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chinook_wind",
+     "note": "Spearfish sits 'at the northern edge of the Black Hills', rising from the plains; Loma and Browning on Montana's plains. A frame only (T5 keys distance from the sea)."
+    },
+    {
+     "claim": "Context: a couple of hours later, 58 degrees down in 27 minutes; Arctic and Pacific air on either side of the edge rolling back and forth",
+     "result": "ok",
+     "source": "https://www.weather.gov/unr/1943-01-22",
+     "note": "'plunged from 54 back to -4 degrees, a change of 58 degrees in 27 minutes'; 'a frontal boundary separating extremely cold Arctic air from warmer Pacific air'. The context avoids 'chinook' (T2's key), good."
+    },
+    {
+     "claim": "Wrong: Rapid City swung 49 degrees in 20 minutes the same morning",
+     "result": "ok",
+     "source": "https://www.weather.gov/unr/1943-01-22",
+     "note": "Downtown +5 F at 9:20 to 54 F at 9:40. Not the -4 to 45 in two minutes, so not defensible."
+    },
+    {
+     "claim": "Context: 'Loma holds the record for the greatest change in 24 hours and Browning for the greatest drop in 24 hours'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Loma,_Montana",
+     "note": "Loma (-54 F to 49 F, 15 January 1972): the NWS paper is titled 'A National Temperature Record at Loma, Montana'; Wikipedia calls it a world record. Browning (44 F to -56 F, 23-24 January 1916, https://en.wikipedia.org/wiki/Browning,_Montana): Wikipedia says world record. Both hold as US records at least. Fix: 'Loma holds the US record for the greatest change in 24 hours and Browning for the greatest drop'."
+    },
+    {
+     "claim": "Wrong choices Loma and Browning are in Montana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Browning,_Montana",
+     "note": "Browning is the Blackfeet Indian Reservation's headquarters; Loma in Chouteau County, Montana."
+    }
+   ]
+  },
+  "0ea0db38a7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Dixie Alley, where forests, hills and rain hide tornadoes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dixie_Alley",
+     "note": "'often obscured from view by the hilly topography and heavily forested landscape'; more often rain-wrapped."
+    },
+    {
+     "claim": "Many tornadoes strike after dark",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dixie_Alley",
+     "note": "'more likely to happen at night'; instability persists after sunset, 'increasing the frequency of intense nighttime and early morning tornadoes'. Grokipedia: about 28 to 38 percent nocturnal (against 26 in the central Plains). 'Many' holds; no figure used, good."
+    },
+    {
+     "claim": "They come in late autumn and winter as well as in spring; they take many lives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dixie_Alley",
+     "note": "'most active in early spring and late autumn but can continue throughout the winter'; Southeastern states have had 'more tornado-related deaths than any of the Plains states (excluding Texas)'."
+    },
+    {
+     "claim": "Context: Allen Pearson, head of the National Severe Storms Forecast Center, named it in 1971",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dixie_Alley",
+     "note": "Coined by Pearson, its director, after the 21-22 February 1971 outbreak (Grokipedia agrees)."
+    },
+    {
+     "claim": "Context: the outbreak 'killed 121 people across the Mississippi Delta'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/February_1971_Mississippi_Delta_tornado_outbreak",
+     "note": "Figures disagree: the outbreak's own article gives 123 in its lead and table (Mississippi 110, Louisiana 11, North Carolina 2, so 121 in the Delta states) but says in its Impact section it 'may have killed 113-119'; Dixie Alley's page says 121; Grokipedia gives both 121 and 123. Fix: 'after an outbreak killed more than a hundred people across the Mississippi Delta'."
+    },
+    {
+     "claim": "Context: covers the lower Mississippi Valley from Arkansas and Louisiana to Alabama and Georgia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dixie_Alley",
+     "note": "From eastern Texas and Arkansas through Louisiana, Mississippi, Tennessee, Alabama and Georgia (boundaries vary)."
+    },
+    {
+     "claim": "Wrong: Tornado Alley, on the flat open Great Plains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dixie_Alley",
+     "note": "'the flat, open prairies of traditional Tornado Alley'; its storms peak in spring by day. The stem's forests and hills shut it out."
+    },
+    {
+     "claim": "Wrong: Hail Alley, where Colorado, Nebraska and Wyoming meet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hail",
+     "note": "'hail is most common in the area where Colorado, Nebraska, and Wyoming meet, known as Hail Alley'."
+    },
+    {
+     "claim": "Wrong: Hurricane Alley, over the warm Atlantic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hurricane_Alley",
+     "note": "The main development region, 'the area of warm water in the Atlantic Ocean' from north-west Africa to Central America and the Gulf Coast."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch's allowance was spent (shared limit); every fact was read directly with WebFetch (Grokipedia, Wikipedia, NWS Rapid City, NPS Olympic, the Tug Hill Commission). The Grokipedia pages read this time (Atlanta, Climate of the US, Chaparral, Leadville, Fairbanks, Sequim, Spearfish, Dixie Alley) showed no reader-addressed text; page text was treated as data only. No latitude or longitude number appears (ruling 4). Gulf of America (Gulf of Mexico) once (Atlanta context); Lake America (Lake Ontario) once (Tug Hill stem). Fixes: Sequim's rain 'about 16 inches', not 'less than 16'; Spearfish 'one of the fastest rises ever recorded' (NWS calls it notable; no solid world-record source) and the hook's 'world record' dropped; Loma and Browning as US records; the 1971 toll as 'more than a hundred'; the Midnight Sun Game 'on or near' the solstice (it moves to Friday when the solstice is a Saturday); the steppe context's humid edge is humid subtropical in the south. For the judge (not facts): three type-name keys repeat T3 climate-regions answers on other places (humid subtropical: Tokyo; humid continental: Harbin; and 'semi-arid steppe' against T3's 'steppe' at Konya); the Dixie Alley context says Tornado Alley lies on the Great Plains (T1's key, a higher-tier mention); the chaparral context restates California's wet winters and dry summers (T1's key) as the type's definition; Fairbanks is never keyed as subarctic (Wikipedia now classes the city Dfb bordering Dfc), and the stem holds as worded. Science lane: the Spearfish context names the Arctic-Pacific air edge and the Tug Hill stem names lake-effect snow only as frames; no process is keyed. No hand-over of why-americas-cities' Buffalo key (Buffalo is not named)."
+}
