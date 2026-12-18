@@ -1198,3 +1198,8 @@ stays the place. T4 stays about 72% US ("keep it").
   (not yet built): T5 maps-as-arguments keys McArthur's map as "South at the
   top", so T4 keys al-Idrisi's map by another fact (who he drew it for, or
   where), not its orientation.
+- Russia fact-check (for the revise): Vladivostok "the largest Russian city
+  on the Pacific coast" (Vostochny at Nakhodka is the largest port); Baikonur
+  "the only spaceport from which Russia's own rockets carry crews to the
+  space station"; Darvaza's 1971 drilling "in the desert" (oil or gas
+  disputed). For Brandon's report: BGN "Gora El'brus" (Mount Elbrus).
