@@ -780,3 +780,4 @@ stays the place. T4 stays about 72% US ("keep it").
   pilings" choice is partly true; ask what Wilber's four words said would
   follow the plow; Ohio Fever named for Maine, and Kentucky/Tennessee/
   Louisiana Fever unsourced as wrong choices (replace).
+- Grokipedia's Canary Current, Antarctic Circumpolar Current and Sargasso Sea pages carried reader-addressed text (not followed). Currents' revise: the Sargasso 'no land borders it' (Bermuda lies within it); drop the Space Coast/Cape Canaveral clue (T1 key); the Canary map key is given away by T3 dry-places' context and three of this unit's contexts.
