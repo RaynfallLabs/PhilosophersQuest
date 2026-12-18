@@ -1,0 +1,96 @@
+{
+  "unit": "great-river-basins-and-shared-water",
+  "questions": {
+    "9d5fe469a1": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "The stem says the Amazon's basin 'reaches into eight countries and French Guiana'. Fact-check marks it uncertain: that count fits Amazonia, the forest region, better than the drainage basin; Wikipedia's own basin table lists seven countries, and the Brazil-Suriname border is itself the Amazon watershed, so Suriname drains to the Atlantic. The lead also asked for the count to go.",
+          "fix": "Drop the count: 'reaches into most of the countries of northern South America', or name the seven of the basin table. The key (the basin's size) is untouched."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'a little smaller than Australia's 7.7 million' is loose at the 6.1 million figure (about a fifth smaller).",
+          "fix": "Say 'smaller than Australia's 7.7 million'. 'Almost two-thirds' for Brazil's share can be 'about two-thirds' (Wikipedia's table gives 67.5 per cent)."
+        }
+      ]
+    },
+    "aeb272cc9c": {
+      "verdict": "ok",
+      "issues": []
+    },
+    "a15af05f2b": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "framing",
+          "severity": "low",
+          "what": "The three positions are attributed and the stem gives no verdict, as the lead asked. Sudan's stance is put in the present tense ('hopes ... but wants assurances'), which may date as the talks move.",
+          "fix": "Optional: 'Sudan, between the two, has weighed a steadier river against the dam's safety.'"
+        }
+      ]
+    },
+    "f14aa8caa7": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "low",
+          "what": "The key is a treaty's terms, which by the adjacency guard lean toward history; here the terms are a map of which rivers went to which country, so it reads as place. Nothing depends on the treaty's present standing, and Kashmir is named only as a region three countries administer in part, as the lead asked.",
+          "fix": "None needed; keep the key worded as the split of the rivers, never the treaty's later history."
+        }
+      ]
+    },
+    "8fc1e213de": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "low",
+          "what": "The Atatürk Dam is the only choice named for a person, and the founder's name suits a 'centrepiece'. A light pull, not a giveaway: the other three are real dams on the same river in Türkiye.",
+          "fix": "None needed."
+        }
+      ]
+    },
+    "f682bf6b72": {
+      "verdict": "ok",
+      "issues": []
+    },
+    "7e40ec0923": {
+      "verdict": "ok",
+      "issues": []
+    },
+    "3757d540f2": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "The stem sets a puzzle of timing (the flood peaks in the dry winter), and only the key carries a time ('months earlier'), so it answers the puzzle on its face. 'Winter storms blowing in from the Atlantic Ocean' is also weakened by the stem's 'dry winter'.",
+          "fix": "Give every choice the same shape, so a student must know where the water comes from: for example 'Rain that fell months earlier on Zambia's plateau', 'Snow that melted months earlier on the Drakensberg', 'Summer rain stored in the Kalahari's sand' (the reviser to source each as wrong), or drop 'months earlier' from the key and keep it in the context."
+        },
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "Context: 'the delta swells to about three times its usual size'. Fact-check marks it uncertain (Grokipedia gives nearly double; Wikipedia three times at peak or in a wet year), and the lead asked for 'two or three times'.",
+          "fix": "'when the delta swells to two or three times its usual size'."
+        }
+      ]
+    },
+    "a1b105c711": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "The key 'it stays in the basin' echoes the place's own name, the Great Divide Basin, so a student can match the word without knowing that the basin has no outlet.",
+          "fix": "Key: 'In neither ocean: it dries up or soaks in', which the context already teaches ('it gathers in dry lakes and soaks in or dries up')."
+        }
+      ]
+    }
+  },
+  "unit_notes": "Nine questions. The three shared-river questions (the Renaissance Dam, the Atatürk Dam, the Mekong's dams) give each country's position, attributed, with no verdict, and none depends on the Indus treaty's present standing. Keys are the basin's size, the count of countries, the dams and the split, never a lower tier's key: the Nile, the Amazon, the Danube and the Mekong appear only as named rivers, and T2's Danube record ('more countries than any other river') is not stated. Two scope items stay unkeyed (the Rhine's commission and the Arctic rivers' ice jams, both spare facts); that is fine at nine. No singular they; no latitude or longitude number; Türkiye (Turkey) and Burma (Myanmar) follow lead_notes, and the bracketed Burma sits in two choices beside plain China and Laos, never alone. Fixes: drop the Amazon basin's country count, give the Okavango choices one shape and soften 'three times', and take 'basin' out of the Great Divide Basin's key."
+}

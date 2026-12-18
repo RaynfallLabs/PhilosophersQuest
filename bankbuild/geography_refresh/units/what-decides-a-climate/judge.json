@@ -1,0 +1,127 @@
+{
+  "unit": "what-decides-a-climate",
+  "questions": {
+    "765bed27a7": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "Context: 'it stays hot and steamy all year' is loose for a city with a long dry season.",
+          "fix": "Optional: 'it stays hot all year'."
+        }
+      ]
+    },
+    "89d2e7736b": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "clarity",
+          "severity": "medium",
+          "what": "'Ringed by the ocean' rules out Oslo, which stands at the head of a fjord on the mainland, so a student need only weigh three island towns.",
+          "fix": "Replace Oslo with another town ringed by the North Atlantic whose range is wider, such as St. John's on Newfoundland or Lerwick in Shetland (the reviser to source its record high and low and its monthly spread; avoid Douglas on the Isle of Man, whose Tynwald also dates from Viking times)."
+        }
+      ]
+    },
+    "49c1b11b6a": {
+      "verdict": "ok",
+      "issues": []
+    },
+    "af055ae156": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'In German, the name of this wind is also the everyday word for a hair dryer' points at the only German-looking choice: the mistral is Provençal, the bora and the sirocco come through Italian.",
+          "fix": "Move the hair-dryer line into the context; the Glarus fire and the Linth valley carry the stem."
+        },
+        {
+          "axis": "clarity",
+          "severity": "low",
+          "what": "'593 buildings' is more exact than a 9th grader needs.",
+          "fix": "Optional: 'nearly 600 buildings'."
+        }
+      ]
+    },
+    "39a3f11020": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'its shore of Lake Maggiore' gives an Italian name beside palm trees, and Ticino is the only Italian-sounding canton among the choices; 'German-speaking Swiss call one canton' also hints that the canton is not their own. The student can match languages instead of knowing which canton lies south of the Alps.",
+          "fix": "'and its lake shore is the lowest ground in Switzerland', keeping Lake Maggiore in the context; the line 'The Alps stand between it and the weather of northern Europe' then carries the lesson."
+        }
+      ]
+    },
+    "bd6d1afad5": {
+      "verdict": "ok",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "low",
+          "what": "'strong, steady winds' echoes 'Roaring' a little; 'steady' fits the trade winds as well, so it does not give the key away.",
+          "fix": "None needed. The Roaring Forties are named, never explained by degrees, as the lead asked."
+        }
+      ]
+    },
+    "c59bd3ac28": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "medium",
+          "what": "'the largest city of northern Norway' with midnight sun and polar night leaves only Tromsø, since Bergen, Trondheim and Oslo all lie south of the Arctic Circle. The four choices are the same set as T2's Bergen question, where Tromsø was a wrong choice, and T1's northern-lights stem and card already place Tromsø on Norway's far northern coast, so the lower tiers give the key away.",
+          "fix": "Drop 'of northern Norway' (say 'In one city of the far north') and use cities of several countries that lie just south of the circle, where the sun still rises in midwinter: for example Saint Petersburg (its white nights), Reykjavík, Anchorage or Fairbanks. Avoid Murmansk or Norilsk, which are north of the circle and would also fit."
+        }
+      ]
+    },
+    "cfd7181cd0": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "'In 1885 the same town fell to about -68°C': the year of the record low is given differently by different sources (1885 in some tables, February 1892 in others), and there is no fact-check for this unit to settle it.",
+          "fix": "Drop the year: 'Its winters have fallen to about -68°C.'"
+        },
+        {
+          "axis": "fact",
+          "severity": "medium",
+          "what": "'the highest temperature the World Meteorological Organization has accepted for anywhere at or north of the Arctic Circle' is a record in the stem that a hot summer could break (the lead's rule on records).",
+          "fix": "Date it: 'which the World Meteorological Organization accepted in 2021 as the Arctic's highest temperature on record'. The pairing with Tórshavn (the sea against the inland) is a fair contrast, not a repeat."
+        }
+      ]
+    },
+    "c915c5d4fb": {
+      "verdict": "revise",
+      "issues": [
+        {
+          "axis": "tell",
+          "severity": "high",
+          "what": "The stem defines a calm belt and asks for its label, and two choices are dead on the stem's own words: the trade winds and the westerlies are steady winds (T4's currents unit keys the trade winds as the wind that carried Columbus), not belts where the wind dies. That leaves a coin-flip between the horse latitudes and the doldrums, and the everyday idiom 'in the doldrums' tips it. No lower tier keys the doldrums, so it is not a repeat.",
+          "fix": "Keep 'near the equator' (which parts the doldrums from the horse latitudes) and replace the trade winds and the westerlies with names sailors could mistake for a belt of calm, such as 'the Sargasso Sea' and 'the Line' (sailors' name for the equator itself); the reviser to source both and say in the context why each is wrong."
+        }
+      ]
+    },
+    "8811d48195": {
+      "verdict": "drop",
+      "issues": [
+        {
+          "axis": "lane",
+          "severity": "medium",
+          "what": "Off the unit's scope: the question keys Marseille by its Greek founding and its port, which are history and economy, and shows no control of climate; the sunshine line is stapled on. Marseille is also named in this unit's Vladivostok stem as the Mediterranean match.",
+          "fix": "Drop it; the unit stands at nine. A rewrite that kept Marseille would be a new question about a different control."
+        },
+        {
+          "axis": "fact",
+          "severity": "low",
+          "what": "'more sunshine than any other French city' and 'the oldest city in France' are both rivalled claims (Toulon and Ajaccio for sun; Béziers for age).",
+          "fix": "If the question is ever rebuilt, attribute them ('often called')."
+        }
+      ]
+    }
+  },
+  "unit_notes": "Ten drafted, nine after the drop. Every question keys the control named or the place that shows it, never the physics: height (Guayaquil against Quito), the surrounding sea (Tórshavn), the inland (Verkhoyansk), the side of a continent (Vladivostok), mountain winds (the foehn), a mountain wall (Ticino), the wind belts (the Roaring Forties, the doldrums) and the far north (Tromsø). Ocean currents are not shown, which is right since T4 owns them. Climate is described, with no forecast and no alarm; the 2020 Verkhoyansk heat is told as a dated record. The chinook, Oymyakon, Yakutsk and Quito's height appear only as names in stems and contexts, and the T3 trim of the foehn's description holds (T2's mistral context no longer defines it). Lower-tier overlap: Tromsø (T1 stem and card, T2 choice set) needs its choices remade. No singular they; no latitude or longitude number (the Roaring Forties are named only). One high: the doldrums' two dead choices."
+}
