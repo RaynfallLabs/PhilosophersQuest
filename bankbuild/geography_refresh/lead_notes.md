@@ -1183,3 +1183,8 @@ stays the place. T4 stays about 72% US ("keep it").
   country ("only about 20 million people"). For Brandon's report: Darvaza is
   the BGN standard name and still burns, dimmed (2026); Elbrus's standard form
   unconfirmed (GNS lists "Elbruz" as a variant); no GNS entry for Białowieża.
+- Revise (seeing / grid / time zones) re-keys: the Blue Marble now keys
+  Antarctica (which way was up as taken); the night-sky choices Singapore,
+  Kuwait, Qatar, Saudi Arabia (the UAE in the context); the Diomedes "21
+  hours"; Germany 1916 re-keyed to Thunder Bay (Port Arthur, 1908, "is said to
+  have been"; Germany in the context); France's old prime meridian (grid).

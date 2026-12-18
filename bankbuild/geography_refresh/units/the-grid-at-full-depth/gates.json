@@ -1,8 +1,8 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "c4fdcb4066": {
+  "409dc7d5ca": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -14,15 +14,19 @@
    "info": [],
    "flag": []
   },
-  "4f32744f04": {
+  "815855f8bd": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 15.4% > 15%"
+   ],
    "info": [],
    "flag": []
   },
   "01bee85114": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.18 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
@@ -42,13 +46,15 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"london\""
    ]
   },
-  "3c3047e62b": {
+  "c12d183b74": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
-  "6e445cf3bb": {
+  "460270a2e6": {
    "fail": [],
    "warn": [],
    "info": [],
