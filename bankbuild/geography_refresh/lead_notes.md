@@ -1074,3 +1074,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Alluvium and Laterite pages carried reader-addressed text (not followed).
 - For Brandon's report: Haiti's 1987 constitution is in a languages stem; a new-constitution project was relaunched in February 2026 with no vote reported (recheck before shipping). Somalia's 2024 amendments not confirmed to leave the language article unchanged.
 - Farming fact-check (for the revise): Mountain Pass led into the late 1980s (its 70% share ended in the early 1980s); lithium 'about half' of known resources; the herders' context 'in the summer rains', not 'June to October' (T3 keys June to September).
+- **T5 industry-development-and-trade keys:** the HDI's three measures,
+  services (South Korea's share), the Zollverein's design museum, Yangshan on
+  islands at sea, Rotterdam (Maasvlakte 2), Jebel Ali Port, the Philippines
+  (call centres), the Belt and Road's "road" by sea. For Brandon's report: the
+  BGN standard form is "Mina' Jabal 'Ali" (keyed "Jebel Ali Port", the form in
+  US federal documents); no BGN entry for Yangshan port (its island is "Dayang
+  Shan") or Maasvlakte 2.

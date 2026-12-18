@@ -1,0 +1,62 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "3d2be47dfb": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "22ba1f08ce": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.48 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "078429dba1": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "74e6c91cf2": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "6520af7058": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "459e17f631": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "408773ef21": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.00 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=512 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "44ff56a330": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
