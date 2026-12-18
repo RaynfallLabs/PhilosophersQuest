@@ -1,0 +1,90 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "110efc12cb": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.50 > 1.30"
+   ],
+   "info": [
+    "voice: long(74>70)"
+   ],
+   "flag": []
+  },
+  "9fd6ddb182": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.61 > 1.30"
+   ],
+   "info": [
+    "voice: long(73>70)"
+   ],
+   "flag": []
+  },
+  "7e619a0d2a": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "e4c7efc0ec": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.56 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "64e4778168": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=82 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"russia\""
+   ]
+  },
+  "6068c66487": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "475a855ffb": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "dc095abe61": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.64 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "f5d6ad2db8": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.33 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "32773a4b38": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.14 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=203 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
