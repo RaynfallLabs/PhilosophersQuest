@@ -1037,3 +1037,9 @@ stays the place. T4 stays about 72% US ("keep it").
   lingua franca), French and West African languages (Haitian Creole), Telugu
   (Andhra Pradesh). Kolkata (Calcutta) and Madras kept out for T3
   names-on-the-map-change. Taiwan named nowhere.
+- **T5 faiths-across-the-world keys:** Africa (most Christians, by many
+  counts), South Asia (most Muslims), Israel and the United States (the Jewish
+  people), Canada (Sikhs), Theravada, Bali (Nyepi), Shikoku, Najaf (where the
+  Arba'een walk starts; history keys the gathering as the largest). For
+  Brandon's report: the US standard form is "An Najaf al Ashraf" (written
+  Najaf); Basra unconfirmed.
