@@ -787,3 +787,10 @@ stays the place. T4 stays about 72% US ("keep it").
   answers, keyed here by a new fact; Independence is named in a T1 compass
   stem (judge to weigh). Grokipedia's Niagara Escarpment, Mount Hood and
   perhaps Santa Fe Trail pages carried reader-addressed text (not followed).
+- **T4 making-a-living-from-americas-land keys:** New Bedford, the Merrimack
+  (Lowell's falls), the Lowcountry (rice), the Black Belt (its soil's colour),
+  Cincinnati (Porkopolis), Pennsylvania (Drake's well near Titusville),
+  Virginia City, Malakoff Diggins, the Great Black Swamp. Astoria and the
+  tallgrass share were researched but not keyed. Grokipedia's Drake Well,
+  Fort Astoria and Tallgrass prairie pages may have carried reader-addressed
+  text (not followed).
