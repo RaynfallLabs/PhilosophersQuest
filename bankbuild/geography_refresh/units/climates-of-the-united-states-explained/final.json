@@ -13,7 +13,7 @@
     "Lake America (Lake Ontario)",
     "the Pacific Ocean"
    ],
-   "context": "Atlanta and most of the Southeast have a humid subtropical climate. In summer the winds carry warm, moist air north over the region from the Gulf, with more from the Atlantic, so the summers are muggy, while the winters are mild and bring only about 2 inches of snow in a usual year. The Gulf of California and the Pacific lie far to the west, beyond the deserts and the Rocky Mountains, and Lake America lies far to the north.",
+   "context": "Atlanta has a humid subtropical climate. In summer the winds carry warm, moist air north over the city from the Gulf, with more from the Atlantic, and a usual winter brings only about 2 inches of snow. The Gulf of California and the Pacific lie far to the west, beyond the deserts and the Rocky Mountains, and Lake America lies far to the north.",
    "facts": [
     "F1",
     "F2",
@@ -244,10 +244,6 @@
   }
  ],
  "revised": {
-  "dec7f3c29a": {
-   "old_hash": "f71a0fd4c9",
-   "why": "Re-keyed (judge; the lead): 'humid subtropical' is T3 climate-regions' key and T1 regions keys the Southeast's muggy summers, so the question now asks where the moist air comes from: the Gulf of America (Gulf of Mexico), with no 'to the south' in the stem, no description of the gulf (T1 kinds-of-land-and-water's hook), the Atlantic not offered (it plays a part); the type is named in the stem. F32, F33."
-  },
   "d2354e1283": {
    "old_hash": "e9dab85391",
    "why": "Re-keyed (judge; the lead): 'humid continental' is T3 climate-regions' key, so the question asks which city shares Chicago's region: Minneapolis (Dfa); Denver (BSk), Seattle (Csb, marine on US maps) and Memphis (Cfa) are honest wrong choices; the type named in the context. F34, F35."
@@ -283,6 +279,10 @@
   "f2b10bd160": {
    "old_hash": "0ea0db38a7",
    "why": "Judge HIGH: the stem no longer says 'tornado' or 'funnel', so Hail Alley and Hurricane Alley are not ruled out by a word (no other tornado-belt names could be sourced); the belt is singled out by what it is (forests and hills, night, late autumn and winter); 'across the Mississippi Delta' moved to the context; the 1971 toll moved to the context as 'more than a hundred' (with it in the stem, no hailstorm or hurricane fitted an 'outbreak'), so each wrong alley needs knowing; Tornado Alley 'farther west', never on the Great Plains (T1's key). F42."
+  },
+  "dec7f3c29a": {
+   "old_hash": "f71a0fd4c9",
+   "why": "Re-keyed (judge; the lead): 'humid subtropical' is T3 climate-regions' key and T1 regions keys the Southeast's muggy summers, so the question now asks where the moist air comes from: the Gulf of America (Gulf of Mexico), with no 'to the south' in the stem, no description of the gulf (T1 kinds-of-land-and-water's hook), the Atlantic not offered (it plays a part); the type is named in the stem. F32, F33. lead: T1 regions keys the Southeast by its muggy summers and mild winters (recheck note)"
   }
  },
  "added": {},
