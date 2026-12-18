@@ -1081,3 +1081,9 @@ stays the place. T4 stays about 72% US ("keep it").
   BGN standard form is "Mina' Jabal 'Ali" (keyed "Jebel Ali Port", the form in
   US federal documents); no BGN entry for Yangshan port (its island is "Dayang
   Shan") or Maasvlakte 2.
+- **T5 seeing-the-earth-from-above keys:** Boston (the 1860 balloon
+  photograph), the Blue Marble, the farms the Nile waters (red in false
+  colour), the land nearest the two poles (unmapped by the 2000 radar), the
+  shape of the ground beneath the trees (the Guatemala lidar), Galileo,
+  Singapore (the brightest night sky, 2016 atlas), Port-au-Prince (mapped by
+  volunteers in 2010), the Amazon's southern and eastern edges (PRODES).

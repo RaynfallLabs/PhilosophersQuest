@@ -1,0 +1,65 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "c4fdcb4066": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "a1a847d339": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "4f32744f04": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "01bee85114": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "3bfb2fc373": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "0948eaac07": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=86 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"london\""
+   ]
+  },
+  "3c3047e62b": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "6e445cf3bb": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "f917e8930f": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

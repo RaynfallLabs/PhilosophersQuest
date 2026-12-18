@@ -1,0 +1,75 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "2d449abe09": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.60 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=40 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "3bee3692f2": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.67 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "eb507e7457": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "4aaa8bcf22": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "503eaa62b4": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "027de18263": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "f074007b43": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.00 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=662 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"singapore\""
+   ]
+  },
+  "dcdf7f789d": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.33 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "1ca918ea6c": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
