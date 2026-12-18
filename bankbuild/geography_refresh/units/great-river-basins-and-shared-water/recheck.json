@@ -1,0 +1,34 @@
+{
+ "unit": "great-river-basins-and-shared-water",
+ "questions": {
+  "f696b931aa": {
+   "verdict": "pass",
+   "why": "Fixed: the basin's country count is gone from the stem; context 'smaller than' Australia's 7.7 million and Brazil 'about two-thirds' hold (Wikipedia 67.5%, Grokipedia 63.9%). Key (6-7 million km2, nearly Australia) and the three wrong sizes hold. The stem's Colombia does not hand over T2's Leticia key.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amazon_basin",
+    "https://grokipedia.com/page/Amazon_basin",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area"
+   ]
+  },
+  "3757d540f2": {
+   "verdict": "pass",
+   "why": "Fixed: all four choices now one shape (water of one kind from one place), no timing in the key; 'two or three times' covers Wikipedia's three and Grokipedia's nearly double. Congo rainforest and Drakensberg rightly wrong (neither feeds the Okavango; the Drakensberg holds the Orange's and Tugela's sources). Note only: the context's 'the Tugela' echoes T3's Drakensberg clue (Tugela Falls); a higher tier restating, let stand by the lead's precedent.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "https://grokipedia.com/page/Okavango_Delta",
+    "https://en.wikipedia.org/wiki/Congo_Basin",
+    "https://en.wikipedia.org/wiki/Drakensberg"
+   ]
+  },
+  "310ce45da2": {
+   "verdict": "pass",
+   "why": "Fixed: the key no longer echoes 'basin'; 'dries up or soaks in' matches Grokipedia's 'evaporate or infiltrate' and Wikipedia's 'none ... drains into any ocean'; 'alkali flats' out of the stem. The four choices are a parallel set (both, Pacific, Atlantic, neither); the Green River and North Platte routes are rightly wrong. No T4 key (South Pass, Denver, the Platte) handed over.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_Divide_Basin",
+    "https://grokipedia.com/page/Great_Divide_Basin",
+    "https://en.wikipedia.org/wiki/Green_River_(Colorado_River_tributary)",
+    "https://en.wikipedia.org/wiki/North_Platte_River"
+   ]
+  }
+ }
+}

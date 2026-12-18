@@ -1,0 +1,276 @@
+{
+ "unit": "the-koppen-climate-map",
+ "questions": {
+  "b8072e57ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Köppen drew his main group borders to match changes in natural plant cover (his five groups correspond to the five main vegetation groups; he trained as a botanist)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Wladimir_Köppen ; https://grokipedia.com/page/Wladimir_Köppen",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: lines of latitude, the rise of land into mountains, prevailing winds: none is the basis of Köppen's borders (his scheme has no mountain group; the thresholds are temperature and rain set by vegetation)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": ""
+    },
+    {
+     "claim": "Köppen a Russian-born German scientist (born St Petersburg 1846; Grokipedia: 'Russian-born German climatologist')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wladimir_Köppen",
+     "note": ""
+    },
+    {
+     "claim": "His daughter (Else) married Alfred Wegener (1913); Wegener as the champion of drifting continents is a hook only (science's Wegener questions name him in the stem and key details of his idea, not who proposed drift)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wladimir_Köppen ; data/questions/science.json",
+     "note": ""
+    },
+    {
+     "claim": "Five main groups (A tropical, B dry, C temperate, D continental, E polar)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": ""
+    },
+    {
+     "claim": "Rudolf Geiger revised the scheme after Köppen died (1940), in 1954 and 1961; 'sometimes called the Köppen-Geiger classification'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Wladimir_Köppen",
+     "note": ""
+    },
+    {
+     "claim": "Context: Köppen began as a botanist (studied botany at St Petersburg from 1864; doctorate on temperature and plant growth); borders wander across latitude lines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wladimir_Köppen",
+     "note": ""
+    }
+   ]
+  },
+  "450932e07e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the five Mediterranean-climate regions lie on the western side of their continents, a third to half of the way to the pole (sources: western coasts, roughly 30 to 45 degrees, i.e. one third to one half of 90; no degree written)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mediterranean_climate ; https://en.wikipedia.org/wiki/Mediterranean_climate",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: eastern side at the same distance (humid subtropical there); western side in the tropics near the equator; western side near the Arctic or Antarctic Circle: all wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humid_subtropical_climate ; https://en.wikipedia.org/wiki/Mediterranean_climate",
+     "note": ""
+    },
+    {
+     "claim": "Scrubland names: maquis (Mediterranean Basin), chaparral (California), matorral (central Chile), fynbos (South Africa's Cape), kwongan (south-western Australia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mediterranean_forests,_woodlands,_and_scrub ; https://grokipedia.com/page/Mediterranean_climate",
+     "note": ""
+    },
+    {
+     "claim": "Context: together they cover only about 1.5 per cent of Earth's land",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Mediterranean_climate ; https://en.wikipedia.org/wiki/Mediterranean_forests,_woodlands,_and_scrub",
+     "note": "Sources disagree: Grokipedia gives about 1.5% (for the biome), Wikipedia's Mediterranean forests, woodlands and scrub page 'barely 2% of the planet's land surface'. Fix: 'only about 2 per cent of Earth's land, or less', or 'only a sliver of Earth's land'."
+    },
+    {
+     "claim": "Context: east sides at the same distances have the humid subtropical climate, with rain in every season; poleward, the west coasts turn to the rainier marine west coast climate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humid_subtropical_climate ; https://en.wikipedia.org/wiki/Mediterranean_climate",
+     "note": "Humid subtropical lies on the south-east sides (about 25 to 40 degrees, overlapping 30 to 45); 'rain in every season' holds for the Cfa type (the Cwa monsoon variant has drier winters): a fair grade-level simplification. Mediterranean climates lie 'equatorward of oceanic climates'."
+    },
+    {
+     "claim": "Hand-over: the stem pairs 'the chaparral of California' with the Mediterranean climate, which is the whole of T4 climates-of-the-united-states-explained's Mediterranean question (chaparral on California's coast; key 'Mediterranean'). A T5 restatement, but it lets that T4 question be answered: lead to weigh (e.g. name the California scrub without 'chaparral', or keep it and accept the restatement).",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/climates-of-the-united-states-explained/final.json",
+     "note": "Not a factual error; flagged for the lead."
+    }
+   ]
+  },
+  "f8e4870f20": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Cape Town's climograph (airport 1991-2020): daily mean January 23.1°C (the peak), July 12.7°C; June 92.3 mm, July 84.8 mm ('close to 90 mm each', tallest bars); January 9.4 mm, February 9.6 mm (under 10 mm); year 492.8 mm ('about 490 mm'); hot-summer Mediterranean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Town",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Windhoek, the capital of Namibia: means 23.8°C January, 13.7°C July (almost the same), but rain January 91.3, February 96.4, March 79.3 mm (about 70% of 377.8 mm) and July 0.0 mm: summer rain, so wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Windhoek",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Johannesburg on the Highveld (Cwb): January 131.7 mm, July 1.7 mm: summer rain, so wrong; 'up on the Highveld' is right",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Johannesburg",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Durban on the Indian Ocean coast (Cfa bordering Cwa): October to March about 68% of 975.6 mm; June 29.5, July 58.5 mm: warm-season rain, so wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Durban",
+     "note": ""
+    },
+    {
+     "claim": "Context: January the warm month, rain in the cool months; Windhoek's rain mostly January to March, July bone dry; Johannesburg and Durban most rain in the warm months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Windhoek ; https://en.wikipedia.org/wiki/Durban ; https://en.wikipedia.org/wiki/Johannesburg",
+     "note": "Windhoek's warmest month is December (24.1°C), January 23.8°C: 'almost the same' holds."
+    },
+    {
+     "claim": "Hand-over: the key 'Cape Town, below Table Mountain' places Table Mountain above Cape Town, the T3 africas-countries-and-cities key ('the tallest of the heights above Cape Town ... What is it called?'). A T5 restatement in the key: lead to weigh (e.g. 'Cape Town, at the Cape's tip' or 'Cape Town, on Table Bay').",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/africas-countries-and-cities/final.json",
+     "note": "Not a factual error; flagged for the lead."
+    }
+   ]
+  },
+  "923f74f044": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sydney is humid subtropical (Köppen Cfa): summers 'generally warm to hot, and often humid', winters mild, 'no distinct dry or wet season'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Sydney ; https://en.wikipedia.org/wiki/Humid_subtropical_climate",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Perth (Csa, Mediterranean), Adelaide (Csa, 'hot-summer Mediterranean', rain mostly in winter), Darwin (Aw, tropical savanna): none humid subtropical",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mediterranean_climate ; https://en.wikipedia.org/wiki/Adelaide ; https://en.wikipedia.org/wiki/Darwin,_Northern_Territory",
+     "note": ""
+    },
+    {
+     "claim": "Buenos Aires: Cfa; 'Summers are hot and humid with frequent thunderstorms'; winters cool, frosts on average about twice a year ('little frost'); rain in every month (61.5 to 134.4 mm, 7 to 10 days each month, 1,257.6 mm a year)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Buenos_Aires",
+     "note": ""
+    },
+    {
+     "claim": "Tango born in Buenos Aires and Montevideo ('one of the two cities')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tango",
+     "note": "Fact sheet's Grokipedia quote; T2 south-americas' context also says tango grew up in Montevideo as well as La Boca."
+    },
+    {
+     "claim": "Shanghai and Atlanta humid subtropical (Cfa), far to the north (Northern Hemisphere)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humid_subtropical_climate (south-eastern China and the US Gulf and lower Atlantic states, Atlanta named)",
+     "note": "Shanghai is not named on that page; its Cfa class is in T3 climate-regions' checked fact sheet (and its New Orleans question)."
+    },
+    {
+     "claim": "Context: humid subtropical usually lies on the south-east side of continents (Wikipedia: 'southeast side of all continents (except Antarctica)'); Perth on the west coast and Adelaide on the south coast are Mediterranean; Darwin in the far north tropical savanna with a wet and a dry season",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humid_subtropical_climate ; https://en.wikipedia.org/wiki/Darwin,_Northern_Territory",
+     "note": "'No real dry season' fits the Cfa cities named (the Cwa monsoon variant has drier winters): fair simplification."
+    },
+    {
+     "claim": "Hand-over: the context's 'Darwin, in the far north, a tropical savanna climate with a wet season and a dry one' restates T2 climates-of-australia's Darwin key (its two seasons); the stem's 'Buenos Aires, one of the two cities where the tango was born' brushes T2 south-americas' La Boca key. Restatements at T5: lead to weigh (the Darwin clause could simply be cut, since Q9 already uses Darwin).",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/climates-of-australia-the-pacific-and-canada/final.json ; bankbuild/geography_refresh/units/south-americas-countries-and-cities/final.json",
+     "note": "Not a factual error; flagged for the lead."
+    }
+   ]
+  },
+  "a94466d795": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Tasmania lies in the oceanic (marine west coast, Cfb) type: Hobart 'a cool to mild oceanic climate' (Cfb), 'cool summers and mild winters for its latitude', rain spread through the year (37.0 mm March to 63.0 mm August, 565.9 mm a year); Wikipedia's Oceanic climate lists Tasmania",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hobart ; https://en.wikipedia.org/wiki/Oceanic_climate",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Hokkaido: 'Most of the island ... Dfb' (Dfa in some inland lowlands), January about -12 to -4°C, heavy snow; no part called oceanic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hokkaido",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Sakhalin, in Russia's Far East: 'humid continental (Köppen Dfb) in the south to subarctic (Dfc) in the centre and north', snowy winters; part of Sakhalin Oblast, Russia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sakhalin",
+     "note": "Wikipedia's Climate of Ireland itself names Sakhalin as a place at Ireland's latitude with far colder winters."
+    },
+    {
+     "claim": "Wrong choice Prince Edward Island, in Canada: 'more humid continental climate than oceanic', January mean -7°C, 2.85 m of snow a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prince_Edward_Island",
+     "note": ""
+    },
+    {
+     "claim": "Ireland: temperate oceanic (Cfb); 'lush vegetation is a product of its mild climate'; 'winters are milder than expected for such a northerly area, although summers are cooler than those in continental Europe'; 'much milder' than places at the same latitude such as Newfoundland or Sakhalin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ireland ; https://en.wikipedia.org/wiki/Climate_of_Ireland",
+     "note": ""
+    },
+    {
+     "claim": "Context: oceanic also called marine west coast; New Zealand ('the main climate type') and the coast of southern Chile share it; Hokkaido, Sakhalin and Prince Edward Island lie off the east sides of their continents with months below freezing and deep snow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oceanic_climate ; https://en.wikipedia.org/wiki/Hokkaido ; https://en.wikipedia.org/wiki/Sakhalin ; https://en.wikipedia.org/wiki/Prince_Edward_Island",
+     "note": ""
+    },
+    {
+     "claim": "Names: Sakhalin, Hokkaido, Prince Edward Island, Tasmania in their usual English forms",
+     "result": "uncertain",
+     "source": "https://geonames.nga.mil/geonames/GeographicNamesSearch/ (not reached)",
+     "note": "GNS not reachable from here (WebSearch allowance also spent); Sakhalin is the long-standing English form (BGN conventional 'Sakhalin' expected, Russian 'Ostrov Sakhalin'); unconfirmed, for Brandon's report only. Does not change the verdict."
+    },
+    {
+     "claim": "Hand-over: the key 'Tasmania, south of mainland Australia' with the context 'Tasmania, like Hobart its capital' answers T2 australia's Tasmania question ('Hobart stands on an island about 240 km south of the Australian mainland. Which island?'). Lead to weigh (e.g. key plain 'Tasmania' or 'Tasmania, Australia's island state', and say 'Tasmania, its capital among them' without naming Hobart).",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/australia/final.json",
+     "note": "Not a factual error; flagged for the lead."
+    }
+   ]
+  },
+  "45a6572955": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the taiga's subarctic climates (Dfc, Dwc, Dsc, Dfd, Dwd, Dsd) belong to group D, the continental group",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Subarctic_climate ; https://en.wikipedia.org/wiki/Taiga",
+     "note": "A few edges grade to oceanic Cfc and the southern edge to Dfb/Dwb (still D): the key holds."
+    },
+    {
+     "claim": "Group D almost missing from the Southern Hemisphere, apart from a few patches high in the mountains ('extremely rare ... only in some highland locations'; Dfc pockets in the Snowy Mountains, the Southern Alps, the Lesotho Highlands)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Subarctic_climate",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: polar (Antarctica, so not missing in the south), temperate and dry (widespread in the south): all wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": ""
+    },
+    {
+     "claim": "Taiga of larch, spruce and pine across Canada, Scandinavia and Siberia, long bitter winters and short summers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taiga ; https://en.wikipedia.org/wiki/Subarctic_climate",
+     "note": "Taiga covers most of inland Canada, most of Sweden and Finland, much of Norway and much of Siberia; spruce, pine, larch (fir and birch too)."
+    },
+    {
+     "claim": "Context: D needs a coldest month below freezing and a month above 10°C; polar never reaches 10°C; temperate's coldest month above freezing; little southern land at those distances and the sea keeps it mild, so no taiga there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Humid_continental_climate (fact sheet F13)",
+     "note": "Freezing as 0°C leaves out Köppen's alternative -3°C line: fair simplification."
+    },
+    {
+     "claim": "Hand-over: the stem's 'the taiga ... spreads across ... Siberia' restates T1 the-worlds-natural-regions' taiga key (Siberia). Mild T5 restatement.",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-worlds-natural-regions/final.json",
+     "note": "Not a factual error; flagged for the lead."
+    }
+   ]
+  }
+ },
+ "unit_notes": "In progress."
+}
