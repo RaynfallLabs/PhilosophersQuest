@@ -1129,3 +1129,9 @@ stays the place. T4 stays about 72% US ("keep it").
   on New Zealand time, Germany in 1916. UTC only in contexts. For Brandon's
   report: "Yesterday Island" (all sources); US forms of Andalusia, Catalonia,
   the Balearic Islands unconfirmed.
+- **T5 maps-as-arguments keys:** class breaks (two maps of the same
+  figures), McArthur's south-up map, Rose's octopus map, the Pink Map (Angola
+  and Mozambique), Montana against Rhode Island on a cartogram, the Hudson
+  (Steinberg's cover), Agloe (the copyright trap), Sandy Island, the
+  international body's 2020 decision to mark seas by number. GNIS "Beaver
+  Kill" unchecked.
