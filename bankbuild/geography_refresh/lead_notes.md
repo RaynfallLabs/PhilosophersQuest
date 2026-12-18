@@ -863,3 +863,11 @@ stays the place. T4 stays about 72% US ("keep it").
   hand over "the sunrise".
 - World regions fact-check: the medieval Maghreb never included Mauritania (separate the old name from today's use); Scandinavia 'as the word is most often used'; 'each of the five' Nordic countries flies a cross flag (Greenland's has none); the UK 'never joined the passport-free area'; 'most of Europe's borders' unsourced. Grokipedia's Cappadocia page carried reader-addressed text (not followed).
 - For Brandon's report: Punta Gorda inside Charley's cone unsourced (dropped); Weckert's Berlin walk sourced only by German Wikipedia (no city or year given); the olive-tree line's English source.
+- **T5 chokepoints keys:** about one-fifth (Hormuz, EIA, dated), the Lombok
+  Strait (Malacca too shallow), the Gate of Grief (Bab-el-Mandeb), the two
+  seas at nearly the same level (Suez), about eight years (the Yellow Fleet),
+  the Black Sea (Montreux), a bridge would hinder planes and ships (Øresund),
+  one-way lanes (Dover), a container ship stuck (the Ever Given). The Drake
+  Passage left unkeyed. Grokipedia's Bab-el-Mandeb and Strait of Dover pages
+  carried reader-addressed text (not followed); a Grokipedia page claims
+  Hormuz closed in 2026 (to the fact-check).
