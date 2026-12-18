@@ -914,3 +914,12 @@ stays the place. T4 stays about 72% US ("keep it").
   border); the Spratly stem attributes building to China and Vietnam both (or
   names no builder).
 - Contested fact-check: Radcliffe's Bengal part is now India-Bangladesh; the Line of Control 'still roughly follows' the 1949 line; the Spratly stem credits China alone though Vietnam had built about 70% as much by March 2025 (give both). States fact-check: Timor-Leste 'about 1.4 million'. Grokipedia's Home Nations page carried reader-addressed text (not followed).
+- **T5 great-landforms keys:** New Guinea, the Arabian Peninsula, the
+  Yarlung Tsangpo gorge's depth (about three times the Grand Canyon's), the
+  Danakil Depression, Scoresby Sound, the Kras, the Stone Forest, the West
+  Siberian Plain, the Kvarken Archipelago, the Qiantang River (its bore).
+  Unkeyed: Tibet's "largest plateau" (the Iranian plateau is larger), the
+  Colca (figures disagree), Lake Assal (T3 states its record). For Brandon's
+  report: no GNS record found for the Yarlung Tsangpo or the Kvarken;
+  Scoresby Sund and Kangertittivaq both standard. Grokipedia's Danakil
+  Depression and West Siberian Plain pages carried reader-addressed text.
