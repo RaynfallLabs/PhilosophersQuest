@@ -1122,3 +1122,10 @@ stays the place. T4 stays about 72% US ("keep it").
   hundred", the call-centre workforce dated and attributed; Galileo's "first
   working satellites" rose from French Guiana (the test satellites from
   Baikonur).
+- **T5 time-zones-and-the-date-line keys:** Kiritimati against Honolulu
+  (Kiribati's 1995 move), Samoa's skipped Friday, the Diomedes almost a day
+  apart, Nepal a quarter hour off India, Xinjiang two hours behind Beijing,
+  France's twelve zones, Galicia's late sunsets (Spain on CET), the South Pole
+  on New Zealand time, Germany in 1916. UTC only in contexts. For Brandon's
+  report: "Yesterday Island" (all sources); US forms of Andalusia, Catalonia,
+  the Balearic Islands unconfirmed.
