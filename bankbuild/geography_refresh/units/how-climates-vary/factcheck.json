@@ -1,0 +1,431 @@
+{
+ "unit": "how-climates-vary",
+ "questions": {
+  "c1890c7923": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sechura Desert, north-western Peru, flooded in the 1997-98 El Niño; a temporary lake filled the Bayóvar Depression and was for a time the second-largest lake in Peru",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sechura_Desert ; https://grokipedia.com/page/Sechura_Desert",
+     "note": "Both pages give 'second-largest lake in Peru'; Wikipedia dates the lake to 1998 (early in the 1997-98 event), so 'the strong El Niño of 1997-98' holds. Sizes disagree between the pages; the draft rightly gives none."
+    },
+    {
+     "claim": "Sechura is 'one of the driest deserts on Earth'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sechura_Desert",
+     "note": "Wikipedia: 'one of the most arid on Earth'; Grokipedia: hyperarid, under 100 mm a year. Grokipedia keeps the core desert in Peru and does not call it part of the Atacama."
+    },
+    {
+     "claim": "Sailors of Paita named the warm current that came around Christmas El Niño, for the Christ Child",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Niño",
+     "note": "Carrillo (1892) told the Lima geographical society that Peruvian sailors named the current after the Christ Child because it appeared around Christmas; his note says the sailors of Paita call it 'the current of the Boy', most noticeable after Christmas. Paita lies on Peru's north coast (Piura)."
+    },
+    {
+     "claim": "Wrong choice: the Atacama Desert",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sechura_Desert",
+     "note": "Mostly in northern Chile; the stem's Paita, Peru and 'second-largest lake in its country' rule it out. (Chile's Atacama did bloom after rain in 1997, but no such lake formed there.)"
+    },
+    {
+     "claim": "Wrong choices: the Sonoran Desert (Mexico and the US) and the Patagonian Desert (Argentina)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sechura_Desert",
+     "note": "Neither is among the driest deserts on Earth and neither formed a record lake; the Patagonian Desert is mostly in Argentina (a small part in Chile)."
+    },
+    {
+     "claim": "Context: the Sechura lines north-western Peru's coast 'where El Niño's rains strike hardest'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Niño",
+     "note": "Wikipedia: El Niño brings heavy rain and major flooding to the coasts of northern Peru and Ecuador. Holds for Peru; 'where El Niño's rains fall heaviest in Peru' would be tighter, since Ecuador's coast is hit too."
+    },
+    {
+     "claim": "Hand-over check: the Atacama is T2 great-deserts' key (by NASA's rover); this question's context only places it 'mostly in northern Chile', which T2's own context says",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/great-deserts-of-the-world/final.json",
+     "note": "No hand-over of T2's key."
+    }
+   ]
+  },
+  "42ffb8186d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: strong El Niño years usually bring drought and wildfires to Indonesia and eastern Australia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/El_Niño–Southern_Oscillation ; https://en.wikipedia.org/wiki/El_Niño",
+     "note": "Grokipedia: 'regions like Indonesia and Australia often experience drier conditions and increased wildfire risk'; eastern and south-eastern Australia below-average rain and bushfire risk; 2015-16 dry spells in Queensland and NSW. Wikipedia: droughts in Indonesia; reduced rainfall over eastern and northern Australia; a higher bushfire risk in south-eastern Australia after an El Niño."
+    },
+    {
+     "claim": "1982-83, 1997-98 and 2015-16 among the strongest El Niños",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Niño",
+     "note": "Wikipedia writes '2014-16'; NOAA and most sources call the peak event 2015-16. Wikipedia's 1997-98 page now says the 2026-27 event exceeds 1997-98; the stem says only 'strong', so it survives."
+    },
+    {
+     "claim": "Wrong choices: floods and landslides; an early, heavy monsoon; ordinary, steady rains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/El_Niño–Southern_Oscillation ; https://en.wikipedia.org/wiki/El_Niño",
+     "note": "Floods are La Niña's (Grokipedia: La Niña brings heavy rains and floods to Indonesia and eastern Australia); El Niño delays the monsoon's onset in tropical Australia by two to six weeks (Wikipedia)."
+    },
+    {
+     "claim": "Context: in 1997-98 fires burned more than 5 million hectares of Indonesia's forests and peat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/El_Niño–Southern_Oscillation ; https://en.wikipedia.org/wiki/1997_Indonesian_forest_fires",
+     "note": "Grokipedia: 'over 5 million hectares of forest and peatland'; Wikipedia: some 8 million hectares of land in all. 'More than 5 million' holds under both."
+    },
+    {
+     "claim": "Context: the haze spread to Singapore and Malaysia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1997_Southeast_Asian_haze",
+     "note": "Also Brunei, Thailand and the Philippines."
+    },
+    {
+     "claim": "Context: 'Floods there come in La Niña years instead'; El Niño delays the monsoon over tropical Australia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Niño",
+     "note": "True as the pattern; 'Floods there come more often in La Niña years' would avoid implying floods come only then."
+    }
+   ]
+  },
+  "6b47e4395c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Tassili n'Ajjer, a sandstone plateau in south-eastern Algeria at the borders of Libya and Niger, with rock forests and arches",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer ; https://grokipedia.com/page/Tassili_n'Ajjer",
+     "note": "Wikipedia: 'in south-eastern Algeria at the borders of Libya and Niger', largely sandstone, 'rock forests', nearly 300 natural arches."
+    },
+    {
+     "claim": "Name 'often translated plateau of rivers'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer",
+     "note": "Only English Wikipedia gives it ('The literal English translation of Tassili n'Ajjer is plateau of rivers', citing a 1977 congress). Grokipedia and French Wikipedia give no translation, and 'Ajjer' is also the name of the Kel Ajjer Tuareg who live there (Wikipedia, Kel Ajjer). WebSearch was exhausted, so no second source could be found. Fix: 'a name that one translation gives as plateau of rivers', or drop the translation and keep 'though no river flows across it now' with another hook (its 300 stone arches)."
+    },
+    {
+     "claim": "Some 15,000 engravings and paintings, made over thousands of years, of giraffes, hippos and cattle herds with herders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tassili_n'Ajjer ; https://en.wikipedia.org/wiki/Tassili_n%27Ajjer ; https://fr.wikipedia.org/wiki/Tassili_n%27Ajjer",
+     "note": "Grokipedia: more than 15,000 engravings and paintings; giraffes, hippopotamuses, cattle; herding scenes. Wikipedia: 15,000 engravings; cattle herds; communities of herders. French Wikipedia: herds of cattle led by herders."
+    },
+    {
+     "claim": "Context: World Heritage Site since 1982",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+    },
+    {
+     "claim": "Wrong choice: the Ahaggar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hoggar_Mountains",
+     "note": "A highland of southern (central) Algeria near Tamanrasset, mostly metamorphic and volcanic rock, not on the Libyan border; it has rock art too, but the stem's sandstone, arches and Libya-Niger border rule it out. BGN standard 'Ahaggar' (plateau)."
+    },
+    {
+     "claim": "Wrong choices: the Tibesti Mountains and the Ennedi Plateau, both of which also hold green-Sahara rock art",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ennedi_Plateau ; https://en.wikipedia.org/wiki/Tibesti_Mountains",
+     "note": "Fair only because the stem says 'south-eastern Algeria': the Ennedi (north-east Chad) is also sandstone with arches and rock art of cattle and giraffes (no hippos named), and the Tibesti holds rock art throughout. The stem's place carries the question; keep it."
+    },
+    {
+     "claim": "Context: 'the Tibesti Mountains and the Ennedi Plateau stand in Chad'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tibesti_Mountains",
+     "note": "The Tibesti is 'primarily' in northern Chad with a small part in southern Libya; 'stand mostly in Chad' would be exact."
+    },
+    {
+     "claim": "US names (BGN via the GNS mirror): Tassili-n-Ajjer (standard, plateau), Ahaggar, Tibesti, Ennedi (standard)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-658829&fid=243&c=algeria ; https://geographic.org/geographic_names/name.php?uni=-1633798&fid=948&c=chad ; https://geographic.org/geographic_names/name.php?uni=-1620981&fid=942&c=chad",
+     "note": "'Tassili n'Ajjer' differs from the BGN's 'Tassili-n-Ajjer' only in punctuation (lead's ruling)."
+    }
+   ]
+  },
+  "937589d0f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Cave of Swimmers' figures have bent limbs 'as if they were swimming'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+     "note": "Wikipedia: named for 'the depictions of people with their limbs bent as if they were swimming'."
+    },
+    {
+     "claim": "Almásy, a Hungarian explorer, found the shelter in 1933 on the Gilf Kebir, Egypt's far south-west near the Libyan border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+     "note": "Found October 1933; New Valley Governorate, near the Libyan border."
+    },
+    {
+     "claim": "US name: the Jilf al Kabir (Gilf Kebir)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-459546&fid=1602&c=egypt",
+     "note": "BGN standard 'Haḑabat al Jilf al Kabīr' (plateau); generic word translated."
+    },
+    {
+     "claim": "'The shelter, which appears in the film The English Patient'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+     "note": "The novel names it and the film shows it, but Wikipedia says (citation needed) the film's shelter is a set made by an artist, not the original. True as the story's place; 'which the novel and film The English Patient made famous' would be exact."
+    },
+    {
+     "claim": "Painted thousands of years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+     "note": "Wikipedia: as early as 8000 BC; Grokipedia: about 9,000 to 6,000 years ago."
+    },
+    {
+     "claim": "Context: Almásy took them as real life, some scholars read them as symbols",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cave_of_Swimmers",
+     "note": "Almásy: real depictions of life then; Zboray: 'clearly symbolic'; Rhotert and Le Quellec: the dead floating in water. Attributed, no verdict."
+    },
+    {
+     "claim": "Wrong choices and context: camels reached Saharan rock art thousands of years later; horses and chariots long after",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tassili_n'Ajjer",
+     "note": "Horses and chariots about 2000-1000 BC; camels after about AD 200. 'Reaping fields of grain' is plainly not the scene."
+    }
+   ]
+  },
+  "0948df4d24": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Lake Mega-Chad once covered the Bodélé",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bodélé_Depression ; https://en.wikipedia.org/wiki/Bodélé_Depression",
+     "note": "Grokipedia: the Bodélé was Mega-Chad's 'northernmost shallow arm'; Wikipedia: its diatoms come from lakes 'once part of the prehistoric Mega-Lake Chad'."
+    },
+    {
+     "claim": "Mega-Chad about as big as the Caspian Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bodélé_Depression ; https://en.wikipedia.org/wiki/Lake_Mega-Chad",
+     "note": "Grokipedia about 361,000 km²; Wikipedia about 400,000 km² (depth over 180 m); the Caspian about 371,000 km²."
+    },
+    {
+     "claim": "The Bodélé: a great hollow at the Sahara's southern edge, the world's largest single dust source, its dust diatoms from freshwater lakes, carried to the Amazon with minerals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bodélé_Depression ; https://grokipedia.com/page/Bodélé_Depression",
+     "note": "Wikipedia: 'the world's largest dust source'; Grokipedia: 'single largest source of atmospheric mineral dust'. How much reaches the Amazon is disputed (Grokipedia), and the stem's 'some of it' holds under either view."
+    },
+    {
+     "claim": "Wrong choices are real former lakes, none over the Bodélé: Megafazzan (southern Libya), Ptolemy (Darfur), Tritonis (described by Herodotus)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Megafazzan ; https://en.wikipedia.org/wiki/Lake_Ptolemy ; https://en.wikipedia.org/wiki/Lake_Tritonis",
+     "note": "Megafazzan: north of the Tibesti in southern Libya, at most about 100,000 km², about 400,000 years ago. Ptolemy: Wadi Howar, Darfur, about 9,100-2,400 years ago, 8,100-30,750 km². Tritonis: a lake described by Herodotus and Diodorus, placed by some near the Gulf of Boughrara (Tunisia), by others in Sardinia; 'a lake of North Africa described by Greek writers' tells it as the sources do. None was Caspian-sized or over the Bodélé: each is fairly wrong."
+    },
+    {
+     "claim": "Context: 360,000 to 400,000 km² by different reckonings; shrank to today's Lake Chad as the Sahara dried",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Mega-Chad",
+     "note": "Hand-over note: T3 wet-and-dry-lands keys Lake Chad (shared by four countries, shrinking since the 1960s); this context names Lake Chad as Mega-Chad's remnant at the Sahara's edge. A mild mention at a higher tier, not T3's fact."
+    }
+   ]
+  },
+  "a2174faf2e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Doggerland, the drowned land under the southern North Sea joining Britain to mainland Europe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Doggerland",
+     "note": "Linked Britain to northern France, Belgium, the Netherlands, north-west Germany and Jutland."
+    },
+    {
+     "claim": "Drowned between about 10,000 and 7,000 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Doggerland",
+     "note": "Wikipedia: flooded 'between 10,000 and 7,000 years ago'; Britain cut off by about 6500 BC (about 8,500 years ago); the Dogger Bank an island until at least 5000 BC."
+    },
+    {
+     "claim": "Trawlers have hauled up mammoth bones; in 1931 the Colinda brought up peat holding a barbed antler point",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Doggerland",
+     "note": "Colinda hauled up a lump of peat near the Ower Bank with 'a barbed antler point', possibly a harpoon or fish spear; vessels have dredged up mammoth and lion remains and tools."
+    },
+    {
+     "claim": "Low hills, rivers and marshes; Stone Age hunters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Doggerland",
+     "note": "Hills and valleys, rivers, lakes, saltmarshes; Mesolithic hunting, fowling and fishing."
+    },
+    {
+     "claim": "Wrong choices: Lyonesse (legend, Land's End to Scilly), Cantre'r Gwaelod (legend, Cardigan Bay), Sundaland (Southeast Asia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lyonesse ; https://en.wikipedia.org/wiki/Cantre%27r_Gwaelod ; https://en.wikipedia.org/wiki/Sundaland",
+     "note": "Each lies outside the North Sea; the two legends are told as legends in the context."
+    },
+    {
+     "claim": "Hand-over check: the Dogger Bank (a wrong choice in T2 making-a-living and T5 chokepoints) is not named in stem or context",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-worlds-chokepoints/final.json",
+     "note": "Not named; only Doggerland's own name echoes it."
+    }
+   ]
+  },
+  "5da91cf0f8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Beringia, named in 1937 by a Swedish botanist (Eric Hultén)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beringia ; https://grokipedia.com/page/Beringia",
+     "note": "Grokipedia: 'Swedish botanist Eric Hultén in 1937'; Wikipedia: Hultén, 1937, after Vitus Bering."
+    },
+    {
+     "claim": "'A land up to about 1,000 km wide'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Beringia ; https://grokipedia.com/page/Beringia",
+     "note": "Wikipedia: 'up to 1,000 km wide at its greatest extent'; Grokipedia: roughly 1,600 km (1,000 miles) north to south and 1,000 km east to west. The sources disagree on the bridge's north-south breadth. Fix: 'a land as large as British Columbia and Alberta together' (Wikipedia) or 'hundreds of kilometres wide'."
+    },
+    {
+     "claim": "So little snow fell that no ice sheet covered it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beringia",
+     "note": "Wikipedia: 'not glaciated because snowfall was very light'. Mountain glaciers existed, but no ice sheet: 'no ice sheet' is exact."
+    },
+    {
+     "claim": "Grasses and herbs fed mammoths, bison and horses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beringia ; https://en.wikipedia.org/wiki/Beringia",
+     "note": "Grokipedia: woolly mammoth, steppe bison, horses; Wikipedia: steppe-tundra rich in grasses and herbs."
+    },
+    {
+     "claim": "People probably first came from Asia into the Americas across it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beringia",
+     "note": "Hedged; told as belief. (alaska-and-hawaii and first-nations scopes leave 'the Bering land bridge's first Americans' to history; history.json has no such key today, so as a hook it stands.)"
+    },
+    {
+     "claim": "Wrong choices: Sundaland, Sahul, Zealandia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sundaland",
+     "note": "None lies between Siberia and Alaska. Zealandia is the T5 ocean-floor unit's key (a keyed wrong choice: guideline)."
+    },
+    {
+     "claim": "Context: drowned about 11,000 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beringia ; https://grokipedia.com/page/Beringia"
+    },
+    {
+     "claim": "Context: 'Sundaland joined Sumatra, Java and Borneo to Asia ... Zealandia is a continent drowned around New Zealand'",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/the-ocean-floor-and-the-law-of-the-sea/final.json",
+     "note": "True (Wikipedia, Sundaland), but it HANDS OVER two keys of T5 the-ocean-floor-and-the-law-of-the-sea: its Sunda Shelf question keys 'Sumatra, Java and Borneo', and its Zealandia question keys Zealandia as a sunken continent. Fix: 'Sundaland was the ice-age land of Southeast Asia, Sahul joined Australia to New Guinea, and Zealandia lies in the far south-west Pacific' (no 'continent', no island list). Also, Zealandia sank as its crust thinned, not by ice-age seas, so 'drowned' misleads beside Beringia."
+    }
+   ]
+  },
+  "ff1c3c0601": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Eastern Settlement lay near the southern tip, on the west side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_Settlement ; https://grokipedia.com/page/Eastern_Settlement",
+     "note": "Wikipedia: 'on the southwestern tip of Greenland'; Grokipedia: about 200 km of coast toward the southern tip, around Nanortalik, Qaqortoq and Narsaq."
+    },
+    {
+     "claim": "Wrong choices: the east side of the tip; up the west coast near Nuuk (the Western Settlement's place); up the east coast facing Iceland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_Settlement ; https://en.wikipedia.org/wiki/Western_Settlement",
+     "note": "Wikipedia: 'Despite its name, the Eastern Settlement was more south than east of its companion'; the Western Settlement lay at the head of Nuup Kangerlua, inland from Nuuk."
+    },
+    {
+     "claim": "Norse from Iceland came around 985; cattle, sheep and goats; hay for winter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_Settlement ; https://grokipedia.com/page/Eastern_Settlement",
+     "note": "Wikipedia: settled c. 985-1000 by Norsemen from Iceland, mainly sheep and cattle; Grokipedia: cattle, sheep and goats, hay for winter fodder."
+    },
+    {
+     "claim": "The larger colony; about 500 farms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_Settlement ; https://en.wikipedia.org/wiki/Western_Settlement",
+     "note": "About 500 groups of farm ruins (Wikipedia; Grokipedia 400-500 farmsteads); the Western Settlement was about a quarter its size."
+    },
+    {
+     "claim": "No written record after a wedding at the stone church of Hvalsey in 1408; farms empty later in the 1400s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hvalsey_Church ; https://grokipedia.com/page/Eastern_Settlement",
+     "note": "Wedding of Thorstein Olafsson and Sigrid Björnsdóttir, 14 or 16 September 1408, 'the last written record of the Greenlandic Norse'; the church is of granite fieldstones; Grokipedia: fully emptied by about 1450. Told as the sources say."
+    },
+    {
+     "claim": "Context: around today's Qaqortoq; Western Settlement about 400 km farther north near Nuuk; several reasons weighed, none proved",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eastern_Settlement ; https://en.wikipedia.org/wiki/Eastern_Settlement",
+     "note": "Grokipedia: about 400 km north near Nuuk (a straight line from Qaqortoq to Nuuk is nearer 480 km, so 'about 400 km' is a round figure). Causes listed by both pages (Little Ice Age and sea ice, erosion, trade and the Black Death, the Thule Inuit); no single one keyed. Erik the Red and Vinland are not named."
+    }
+   ]
+  },
+  "d3a33a6229": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Rhône Glacier, source of the Rhône, which flows through Lake Geneva and across France to the Mediterranean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhône_Glacier ; https://grokipedia.com/page/Rhône_Glacier",
+     "note": "Source of the Rhône, 'one of the primary contributors to Lake Geneva'; the river flows through Switzerland and France to the Mediterranean."
+    },
+    {
+     "claim": "White fleece blankets in the warm months cut melting by up to about 70 per cent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhône_Glacier ; https://grokipedia.com/page/Rhône_Glacier",
+     "note": "Wikipedia: UV-resistant white fleece over about 2 hectares, 'up to 70%'; Grokipedia: 50-70 per cent locally, since about 2006 or 2008."
+    },
+    {
+     "claim": "Visitors have walked through an ice grotto cut into it since about 1870",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rhône_Glacier ; https://en.wikipedia.org/wiki/Rhône_Glacier",
+     "note": "Grokipedia: excavated near the tongue 'since circa 1870', about 100 m long. Grokipedia also says the 2025 grotto was abandoned as the ice was unstable; the stem's past-to-present wording still holds, but if the grotto is not cut again the reviser may say 'each summer for most of the years since about 1870'."
+    },
+    {
+     "claim": "Context: lost about 60 per cent of its volume since 1850, 'a Swiss report of 2025 found'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhône_Glacier",
+     "note": "Wikipedia cites a 2025 Swissinfo report (a Swiss news service); 'a Swiss news report of 2025' would be exact. Measured, no forecast or blame."
+    },
+    {
+     "claim": "Wrong choices: Great Aletsch (largest in the Alps, feeds the Rhône by the Massa), Gorner (below Monte Rosa near Zermatt), Morteratsch (drains to the Inn and the Danube)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhône_Glacier",
+     "note": "None is the Rhône's source. Note: the Gorner's water also reaches the Rhône (Gornera, Vispa), which the context does not deny."
+    },
+    {
+     "claim": "Hand-over check: the stem does not name the Furka Pass (T2 where-a-place-is context)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/where-a-place-is/final.json"
+    }
+   ]
+  },
+  "715a46a1eb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Northwest Passage; Amundsen's Gjøa, a converted herring boat, crew of six, 1903-1906, first through by ship",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northwest_Passage",
+     "note": "'The first explorer to traverse the Northwest Passage solely by ship'; Gjøa a small converted herring boat; 'a crew of six'."
+    },
+    {
+     "claim": "Two winters in the ice at a harbour on King William Island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northwest_Passage",
+     "note": "Remained 'nearly two years' at today's Gjoa Haven (a third winter came later, off the Yukon coast)."
+    },
+    {
+     "claim": "Crystal Serenity, 2016, the largest passenger ship to make the voyage, about a month, Pacific coast to New York",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crystal_Serenity ; https://en.wikipedia.org/wiki/Northwest_Passage",
+     "note": "From Vancouver, 10 August 2016, 28 days, to New York; 'the largest passenger ship to navigate the Northwest Passage'. A record that a later ship could break: 'then the largest' would make it safe for good."
+    },
+    {
+     "claim": "Wrong choices: the Northeast Passage (Norway and Russia), the Inside Passage (British Columbia and south-east Alaska), the Drake Passage (off Cape Horn)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northwest_Passage",
+     "note": "None runs through Canada's Arctic islands or past King William Island. The context naming Cape Horn does not hand over T2's Cape Horn key (keyed by the sailors' tradition)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch was exhausted for this turn (shared budget), so every check was made by WebFetch on direct pages (Grokipedia, Wikipedia, the GNS mirror); Britannica, UNESCO and the BoM refused connections. Uncertain: Tassili's 'plateau of rivers' (one English source only); Beringia's width (Wikipedia 1,000 km wide vs Grokipedia 1,600 km north-south) and its context handing over T5 ocean-floor's two keys (Sumatra, Java and Borneo; Zealandia). Hand-overs checked: the Dogger Bank, Bering Strait and Diomedes are not named; Greenland is named, not keyed; Lake Chad is named in the Mega-Chad context (mild, higher tier); the Atacama is a wrong choice only; Erik the Red, Vinland, Avercamp, Walker, Kiritimati and the Thames frost fairs are not named in any question. No latitude or longitude number appears. Climate told descriptively throughout. Grokipedia's Eastern Settlement page carried a block of formatting and quoting rules addressed to the reader (not followed)."
+}

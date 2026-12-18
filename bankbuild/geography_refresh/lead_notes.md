@@ -976,3 +976,8 @@ stays the place. T4 stays about 72% US ("keep it").
   (kept Tassili n'Ajjer, punctuation only); "the Jilf al Kabir (Gilf Kebir)";
   Grokipedia's Cave of Swimmers, Doggerland, Beringia, Rhône Glacier and
   Sechura Desert pages carried reader-addressed text (not followed).
+- How-climates-vary fact-check (for the revise): "plateau of rivers" has one
+  English source (drop the translation); Beringia's width differs (1,000 or
+  1,600 km: drop or range it); the Beringia context must not name "Sumatra,
+  Java and Borneo" or Zealandia (T5 ocean-floor keys). Grokipedia's Eastern
+  Settlement page carried reader-addressed text (not followed).
