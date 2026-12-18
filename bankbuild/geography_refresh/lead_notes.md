@@ -831,3 +831,4 @@ stays the place. T4 stays about 72% US ("keep it").
   (India from Pakistan). Grokipedia's Time in Florida page carried
   reader-addressed text (not followed).
 - b928's card writer noted T4 stems naming lower-tier answers (Galveston with the 1900 hurricane, Bar Harbor beside Acadia, Omaha on the Missouri): higher tier restating lower keys, let stand.
+- Time zones revise (from its fact-check): 'most of the panhandle' keeps Central; China 'officially keeps' Beijing time; drop 'at once' at the date line; the date line's place is already said in T1 globe and T3 cold-ends contexts (weigh the key); the Hopi stem's Navajo Nation reach into Utah and New Mexico is the first-nations unit's planned key; Wagah's US spelling unconfirmed.

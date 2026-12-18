@@ -1,0 +1,328 @@
+{
+ "unit": "time-zones",
+ "questions": {
+  "7b13801f73": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Exchange, Bristol: a merchants' hall built in the 1740s (1741-43, John Wood the Elder), 'intended for merchants of all types'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Exchange,_Bristol",
+     "note": ""
+    },
+    {
+     "claim": "Its clock is on the front and has two minute hands: one for Bristol (local) time, one for Greenwich (London) time; the second hand added after the 1822 clock",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Exchange,_Bristol",
+     "note": "Wikipedia: 'At the front of the building is a clock showing both Greenwich Mean Time and local time'; red hand Bristol time, pink hand GMT. London time is the GMT the railways brought (Railway time page)."
+    },
+    {
+     "claim": "KEY: the Bristol hand runs about ten minutes behind London's (wrong choices: ten minutes ahead, an hour behind, an hour ahead)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Railway_time",
+     "note": "Railway time: 'Bristol was ten minutes behind'; Time zone: 'when it is solar noon in London, it is about 10 minutes before solar noon in Bristol'; Exchange article: Bristol noon is 'just after 12:10 p.m. in London'. Worked again: Bristol lies at about 2.6 degrees west (Wikipedia, Bristol), four minutes a degree, so about 10.4 minutes behind Greenwich, about 10 behind central London. Grokipedia's Railway_time page gives both '10 to 11 minutes' and, elsewhere, 'about four minutes' (an internal slip; the longitude rules it out). Ahead and an hour are plainly wrong."
+    },
+    {
+     "claim": "Context: Leeds about six minutes behind London",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Railway_time",
+     "note": "'Leeds time was six minutes behind London'."
+    },
+    {
+     "claim": "Context: Bristol kept its own time beside the railway's London time until 1852",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Railway_time",
+     "note": "'Bristol did not solely recognise railway time until September 1852'; its public clocks 'operated to local time but showed London Time by a second minute hand'."
+    }
+   ]
+  },
+  "07796c46b9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Indianapolis newspaper: 'the sun is no longer to boss the job', on the eve of 18 November 1883",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_time_in_the_United_States",
+     "note": "Indianapolis Sentinel, 17 November 1883, the eve of the change."
+    },
+    {
+     "claim": "18 November 1883 remembered as the Day of Two Noons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_zone",
+     "note": "Wikipedia: 'inaugurated on Sunday, November 18, 1883, also called The Day of Two Noons'; Grokipedia Time_zone the same."
+    },
+    {
+     "claim": "Four standard time zones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_time",
+     "note": "Allen proposed five, but 'only four time zones were actually adopted by American and Canadian railroads in 1883'; History.com and Grokipedia Railway_time also give four."
+    },
+    {
+     "claim": "KEY: the railroad companies set up the zones (not Congress, the states or the Post Office)",
+     "result": "ok",
+     "source": "https://www.history.com/this-day-in-history/railroads-create-the-first-time-zones",
+     "note": "History.com: 'the powerful railroad companies took it upon themselves'; Grokipedia Railway_time: voluntary, 'rather than government mandate'; Wikipedia History of time: no federal role in 1883, law only in 1918. All three wrong choices are wrong."
+    },
+    {
+     "claim": "Context: about fifty different railway times; agreement in Chicago in October 1883; US and Canadian railroads reset together",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_time",
+     "note": "General Time Convention met at the Grand Pacific Hotel, Chicago, 11 October 1883; 'all United States and Canadian railroads would readjust their clocks'; Allen sought to replace 'the 50 railway times' (History of time in the US)."
+    },
+    {
+     "claim": "Context: where clocks were set back, noon came twice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_zone",
+     "note": "Grokipedia: station clocks reset by up to 30 minutes, so noon 'occurred twice or was skipped'. Wikipedia gives only the name. No third source reached (LOC 403, Britannica blocked, timeanddate/History.com silent), but the claim follows from the mechanism itself: a clock set back after striking noon strikes noon again. The context's conditional wording holds."
+    },
+    {
+     "claim": "Context: Congress made the zones law only in 1918",
+     "result": "ok",
+     "source": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-world-time-scales",
+     "note": "NIST: 'made official in the United States by an Act of Congress in March 1918'; Standard Time Act of 19 March 1918."
+    }
+   ]
+  },
+  "80ab567c6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Delegates of more than twenty nations met in Washington, D.C., in October 1884",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+     "note": "41 delegates of 26 countries (Wikipedia) or 25 (Grokipedia); 1-22 October 1884; 'more than twenty' holds under either count."
+    },
+    {
+     "claim": "Chose the meridian through Greenwich, in London, as the world's zero line of longitude",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/International_Meridian_Conference",
+     "note": "Resolution 2, 22-1-2 on 13 October."
+    },
+    {
+     "claim": "France, with its Paris meridian, would not vote for Greenwich and kept Paris time until 1911",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+     "note": "France abstained (with Brazil); 'France kept Paris time until 1911', then 'Paris mean time, retarded by 9 minutes and 21 seconds'. timeanddate: Paris treated as prime meridian until 1911."
+    },
+    {
+     "claim": "KEY: Greenwich won because most sea charts already counted from it",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/royal-observatory/history",
+     "note": "RMG: by the 1880s 'nearly two-thirds of the world's ships used charts based on the Greenwich meridian'; Wikipedia: 'the pragmatic argument for continuity with most nautical charts'; Grokipedia: 65-72% of shipping tonnage."
+    },
+    {
+     "claim": "Wrong choice: its observatory was the oldest in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paris_Observatory",
+     "note": "Paris Observatory 1667, 'the world's oldest observatory still in operation'; Greenwich founded 1675 by Charles II (RMG). Truly wrong."
+    },
+    {
+     "claim": "Wrong choice: Britain's delegates had the most votes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/International_Meridian_Conference",
+     "note": "'Each nation had one vote'. Truly wrong."
+    },
+    {
+     "claim": "Wrong choice: the calendar date already changed there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+     "note": "The conference placed no date line at Greenwich; the date line lies on the far side of the world (NOAA). Truly wrong."
+    },
+    {
+     "claim": "Context: one vote a nation; Paris's observatory older; the date does not change at Greenwich; ships sailed by Greenwich charts",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/royal-observatory/history",
+     "note": "As above. Hand-over check: T1 the-globe keys only the meridian's place at Greenwich; this keys why it won. France's time-zone count (T5) is not touched."
+    }
+   ]
+  },
+  "225de191a2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Pensacola, in the far north-west of Florida; white-sand beaches; home base of the Navy's Blue Angels",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pensacola,_Florida",
+     "note": "In the western panhandle, about 196 miles west of Tallahassee (Escambia, the westernmost county); the Blue Angels are based at Naval Air Station Pensacola; nickname 'World's Whitest Beaches'."
+    },
+    {
+     "claim": "Stem: the Central-Eastern line crosses the panhandle along the Apalachicola River, so Florida keeps two zones",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/49/71.5",
+     "note": "49 CFR 71.5(f): from Georgia's south-west corner down the Apalachicola's main channel to the Jackson River, then west along the Jackson River and the Intracoastal Waterway to Gulf County's west line, then south to the Gulf. 'Along the Apalachicola' is true for most of the line; 'mostly along' would be exact."
+    },
+    {
+     "claim": "KEY: Pensacola keeps Central Time (wrong choices Eastern, Mountain, Atlantic)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pensacola,_Florida",
+     "note": "Infobox: Central (UTC-6). Escambia County is on Central Time (Time in Florida). The three wrong choices are wrong."
+    },
+    {
+     "claim": "Context: Pensacola 'and the rest of the panhandle west of the Apalachicola keep Central Time'",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/cfr/text/49/71.5",
+     "note": "False as stated. The line leaves the river at the Jackson River and runs west along the Intracoastal Waterway to Gulf County's west line, so the coast west of the river's mouth and south of the waterway keeps Eastern Time: Port St. Joe (infobox Eastern, https://en.wikipedia.org/wiki/Port_St._Joe,_Florida) and the city of Apalachicola itself (infobox Eastern; it stands on the west side of the river mouth). Time in Florida lists only the northern part of Gulf County as Central. FIX: 'Pensacola and most of the panhandle west of the Apalachicola keep Central Time' (or 'Pensacola and the western panhandle')."
+    },
+    {
+     "claim": "Context: like neighbouring Alabama, an hour behind Tallahassee and Miami on Eastern Time; zone lines bend along rivers, county lines and borders so places that trade share one clock",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_zone",
+     "note": "Alabama is on Central; Tallahassee (Leon County) and Miami on Eastern. Wikipedia: zones follow boundaries because 'it is convenient for areas in frequent communication to keep the same time'."
+    }
+   ]
+  },
+  "4db637187e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: a ship's officer who crosses the line 'changes the calendar on the bridge at once'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Nautical_time",
+     "note": "Unsourced, and not how ships are said to work: the captain changes ship's time 'at a chosen time', 'typically at midnight' (Nautical time); Wikipedia's date-line page says ships choose their own time for onboard schedules. No source found that the date is changed at the moment of crossing. FIX: drop 'at once' ('...must change the calendar on the bridge by a whole day: sailing west...')."
+    },
+    {
+     "claim": "Stem: sailing west, Monday becomes Tuesday; sailing east, the same day comes round twice",
+     "result": "ok",
+     "source": "https://www.timeanddate.com/time/dateline.html",
+     "note": "'cross the line traveling west, you add a day'; east, subtract a day (NOAA, Wikipedia the same)."
+    },
+    {
+     "claim": "Stem: the line runs from the North Pole to the South Pole",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/international-date-line.html",
+     "note": "NOAA: 'generally runs north to south from pole to pole'."
+    },
+    {
+     "claim": "KEY: down the Pacific, halfway round the world from Greenwich (wrong: the Atlantic, the prime meridian, the Indian Ocean)",
+     "result": "ok",
+     "source": "https://oceanservice.noaa.gov/facts/international-date-line.html",
+     "note": "NOAA: 'passes through the mid-Pacific Ocean', 'located halfway around the world from the prime meridian'. Wrong choices all wrong. No degree number used (ruling 4 kept). The question says nothing about 1884 (sources disagree whether the conference placed it: timeanddate yes, Wikipedia no)."
+    },
+    {
+     "claim": "Context: roughly follows the meridian opposite Greenwich, mostly open ocean where few people live; zigzags round island countries and borders so each keeps one date",
+     "result": "ok",
+     "source": "https://www.timeanddate.com/time/dateline.html",
+     "note": "timeanddate: chosen because it 'mostly runs through the sparsely populated Central Pacific Ocean'; NOAA: 'zigzags around political borders'. Wording: 'so the date changes in few towns' reads oddly (the date changes everywhere at midnight); say 'so few places are split between two dates'."
+    }
+   ]
+  },
+  "d15c536f6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Arizona keeps Mountain Standard Time all year; the heat is the reason",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Arizona",
+     "note": "'Arizona's hot desert climate is widely cited as the primary reason the state remains on standard time year-round' (Grokipedia the same: longer hot evenings)."
+    },
+    {
+     "claim": "The Navajo Nation, reaching into Utah and New Mexico, moves its clocks ahead each summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Arizona",
+     "note": "Lies in north-eastern Arizona, north-western New Mexico and south-eastern Utah, and observes DST across its land."
+    },
+    {
+     "claim": "Heading east from Tuba City on Route 264 in summer: six clock changes in under 100 miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_Arizona",
+     "note": "'six time zone changes in less than 100 miles (160 km)'. Grokipedia's page does not mention Route 264 but confirms a Navajo pocket inside the Hopi land, which the in-and-out count needs."
+    },
+    {
+     "claim": "KEY: the Hopi Reservation lies wholly inside the Navajo Nation and keeps standard time all year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hopi_Reservation",
+     "note": "'surrounded entirely by the Navajo Nation'; does not observe DST, while the surrounding Navajo Nation does."
+    },
+    {
+     "claim": "Wrong choices: the Havasupai, Hualapai and Tohono O'odham lands are not inside the Navajo Nation",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Havasupai_Indian_Reservation",
+     "note": "Havasupai: south-west corner of Grand Canyon National Park, Supai at the bottom of Havasu (Cataract) Canyon, a tributary canyon; Hualapai: along the southern side of the Grand Canyon, Peach Springs (https://en.wikipedia.org/wiki/Hualapai_Indian_Reservation); Tohono O'odham: Sonoran Desert, south central Arizona, on the Mexican border (https://en.wikipedia.org/wiki/Tohono_O%27odham_Nation). All three wrong; the context's descriptions of each hold."
+    },
+    {
+     "claim": "Context: Hopi villages set on three mesas; an hour behind the Navajo land around it in summer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hopi_Reservation",
+     "note": "Wikipedia groups every village under First, Second and Third Mesa (Moencopi counted with Third Mesa, though it lies well west of it); 'most of its villages' would be the safer wording, optional."
+    }
+   ]
+  },
+  "77eac51704": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "China stretches about as far east to west as the 48 joined states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Time_in_China",
+     "note": "China about 5,000 km wide (Grokipedia); the 48 states' longest line 4,509 km (https://en.wikipedia.org/wiki/Contiguous_United_States). By longitude the two spans are nearly equal, which is what matters for zones. 'About' holds."
+    },
+    {
+     "claim": "The 48 states keep four standard zones; Russia, wider, keeps eleven",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_zone",
+     "note": "'In Russia, which has 11 time zones' (cut to nine in 2010, eleven again since 2014, Grokipedia). Russia's eleven is T2's key, used here as a hook only, as the scope allows."
+    },
+    {
+     "claim": "KEY: one standard time zone (wrong: two, four, five)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_China",
+     "note": "One official zone, UTC+8; Hong Kong and Macau also UTC+8. Five is the respectable wrong answer (the pre-1949 zones)."
+    },
+    {
+     "claim": "Context: 'All of China sets its clocks to Beijing's time'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Time_in_China",
+     "note": "Officially true, in practice not: many in Xinjiang, Uyghurs and Kazakhs especially, keep an unofficial Xinjiang Time two hours behind, and 'some local Xinjiang authorities now use both time standards side by side' (Wikipedia; Grokipedia the same). It would also contradict T5 time-zones-and-the-date-line's planned key. FIX: 'All of China officially keeps Beijing's time'."
+    },
+    {
+     "claim": "Context: one zone since about 1949; the land spans about five zones' worth and once used five",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_China",
+     "note": "'spans five geographical time zones'; five zones proposed by 1918, dropped in 1949; Grokipedia: one zone since 1949. 'About 1949' fits Wikipedia's note that Xinjiang and Tibet came later."
+    },
+    {
+     "claim": "Context: at the high pass on the Afghan border clocks jump three and a half hours, the biggest change at any land border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Time_in_China",
+     "note": "Wakhjir Pass: UTC+8 to UTC+4:30, 'the most significant official change of clocks for any international land frontier'."
+    }
+   ]
+  },
+  "23822cca4b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wagah, on the old Grand Trunk Road between Lahore and Amritsar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wagah",
+     "note": "Village in Punjab, Pakistan, on the historic Grand Trunk Road, about 24 km from Lahore and 32 km from Amritsar. Lahore (T3 south-asia) and Amritsar (T3 sacred-places) are named only as the road's ends; Kabul's Grand Trunk Road key (T4 world cities) is not touched."
+    },
+    {
+     "claim": "Each evening Pakistani and Indian guards lower their flags with stamping boots and high kicks before cheering crowds on both sides",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wagah-Attari_border_ceremony",
+     "note": "Daily since 1959, BSF and Pakistan Rangers, high kicks and stomping. Paused 8 May 2025, resumed 20 May 2025 in a limited form (no handshake); 'each evening' holds while it runs, but a new pause would date the stem."
+    },
+    {
+     "claim": "KEY: crossing from Pakistan into India, set the watch ahead half an hour (wrong: ahead an hour, back half an hour, leave it)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pakistan_Standard_Time",
+     "note": "Pakistan UTC+5:00, no DST since 2009; India UTC+5:30, no DST (https://en.wikipedia.org/wiki/Indian_Standard_Time). So India runs 30 minutes ahead all year; the three wrong choices are wrong in every season."
+    },
+    {
+     "claim": "Context: one zone, five and a half hours ahead of Greenwich time; half an hour behind Bangladesh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bangladesh_Standard_Time",
+     "note": "Bangladesh UTC+6:00, no DST; IST observed throughout India."
+    },
+    {
+     "claim": "Context: time reckoned from a line near Mirzapur, in the middle of a land nearly 3,000 km wide",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+     "note": "Reference meridian passes near Vindhyachal in Mirzapur district; India 'more than 2,933 kilometres' wide. The meridian lies near the middle of India's span. No degree figure written (ruling 4 kept)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WebSearch's allowance was already used up at this agent's first call, so every check was made with WebFetch on direct pages (Grokipedia, Wikipedia, NOAA, NIST, timeanddate, Royal Museums Greenwich, History.com, the eCFR at Cornell). Britannica, the Library of Congress and the State Department refused the connection. Two errors (one-phrase context fixes) and one uncertain (a stem hook). HAND-OVERS FOR THE LEAD: (1) Q5's key, the date line's place down the Pacific halfway round from Greenwich, is already taught in finished lower-tier text: T1 the-globe-and-its-great-lines' Greenwich-strip context ('The International Date Line lies roughly opposite it, out in the Pacific Ocean'), and T3 the-cold-ends-of-the-earth's grid-north context and card ('the opposite line, the one the date line follows across the Pacific'). T1 where-the-united-states-lies' Guam context and card put Guam west of the line, with Midway and American Samoa just east of it, and T4 alaska-and-hawaii's Aleutian stem names 'the line halfway round the world from Greenwich' without calling it the date line. Trim the globe and cold-ends lines, or let them stand as lower-tier mentions. (2) Q6's stem describes the Navajo Nation as 'reaching into Utah and New Mexico', and T4 the-lands-of-americas-first-nations plans to key the Navajo Nation by its spread across three states round the Four Corners. Either this stem drops the phrase (the clock fact does not need it) or that unit keys the Navajo Nation by its size. SPLIT WITH T5: no T5 key is touched. France holding out for Paris (Q3) is a hook, not France's zone count. Q7's stem uses Russia's eleven zones (T2's key) as a hook, which its scope allows. Q7's context wording 'All of China sets its clocks to Beijing's time' would contradict T5's Xinjiang local-time key, so it is fixed above. No question names Guam, Indiana, Nepal, UTC, Kiribati, Samoa, the Diomedes, Spain, the South Pole or 1916. No other bank keys time zones (a grep of data/questions/*.json found none), and history's railroad builders and science's spin and Sun's path are not keyed. RULING 4: no latitude or longitude degree number appears in any stem, choice or context. NAMING: every name stands. Wagah's US Board on Geographic Names form was not reached (Wikipedia lists Wagha and Wahga as variants; the GNS and the State Department were refused), so it goes on Brandon's list. DAY OF TWO NOONS: Wikipedia and Grokipedia give the name, and Grokipedia says noon 'occurred twice or was skipped'. No third source could be reached. The context's 'where clocks were set back, noon came twice' follows from the mechanism, so it holds as worded. Grokipedia pages with reader-addressed text (not followed): Standard time and Time in China. Grokipedia's Railway_time page contradicts itself on Bristol (10 to 11 minutes, and elsewhere 'about four'). Bristol's longitude settles it at about ten."
+}
