@@ -1,0 +1,459 @@
+{
+ "unit": "farming-and-resources",
+ "questions": {
+  "1dee87340f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a cleared rainforest patch yields well only a few years because heavy rains wash (leach) the nutrients out of its soil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tropical_rainforest",
+     "note": "Wikipedia: 'the heavy rainfall can quickly leach nutrients from area cleared for cultivation'; Grokipedia (Shifting cultivation) lists leaching in high-rainfall tropics among the losses, with harvest removal and erosion. Worded as geography, not chemistry: fine for grade 9."
+    },
+    {
+     "claim": "Shifting cultivation: clear, burn, sow in the ash, crop a few years, then fallow 10 years or more while forest regrows",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shifting_cultivation",
+     "note": "Cropped '1-5 years' (cycle '1 to 3 years'); fallow 'ideally 10-20 years or longer'. Wikipedia (Slash-and-burn): productivity falls 'after about three to five years'."
+    },
+    {
+     "claim": "Practised in the Amazon and Congo basins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Deforestation_in_the_Democratic_Republic_of_the_Congo",
+     "note": "Grokipedia names the Amazon Basin and parts of Central Africa; the DRC deforestation page cites UNEP calling slash-and-burn farming 'the most pressing issue' of the DRC's forest loss."
+    },
+    {
+     "claim": "Wrong: 'Heavy rains leave its soil too soggy for roots'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shifting_cultivation",
+     "note": "Waterlogging is not given as a cause of the decline in any source read."
+    },
+    {
+     "claim": "Wrong: 'Ash from the burned trees slowly poisons its soil'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shifting_cultivation",
+     "note": "Ash feeds the first crops (burning mobilises 50-80% of the vegetation's nutrients); no source calls it harmful."
+    },
+    {
+     "claim": "Wrong: 'River floods bury its soil under sand and mud'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shifting_cultivation",
+     "note": "Not a cause in any source; the plots are upland forest, and floodplain silt renews soil rather than ending harvests."
+    },
+    {
+     "claim": "Context: rainforest soils old and poor; much of the nutrient store in the plants; ash feeds first crops; rains leach the rest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tropical_rainforest",
+     "note": "Grokipedia: 'highly weathered oxisols and ultisols', 'intense leaching from prolonged high rainfall', nutrient cycling 'recycles 80-90% of essential elements within the standing biomass'."
+    },
+    {
+     "claim": "Context: in the hills of north-east India it is called jhum",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jhum_cultivation",
+     "note": "'known as jhum or jhoom' in India and Bangladesh; Tripura, Arunachal Pradesh, Meghalaya, Mizoram, Nagaland; 'most often practiced on the slopes of thickly-forested hills'."
+    }
+   ]
+  },
+  "a993aa4ac6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the Wodaabe are Fulani cattle herders of the Sahel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wodaabe",
+     "note": "'a subgroup of the Fula ethnic group'; 'cattle-herders and traders in the Sahel'; Grokipedia (Fula people) also names the Wodaabe a subgroup."
+    },
+    {
+     "claim": "Stem: the Gerewol, where young men dance in finery to win young women's favour",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wodaabe",
+     "note": "Young men in makeup, feathers and adornments dance to impress marriageable women, who judge them; Grokipedia: 'male dances ... and costume displays to attract partners'."
+    },
+    {
+     "claim": "Key: in the summer rains they take the herds north, to new grass near the desert's edge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fula_people",
+     "note": "Grokipedia: herders 'move northward during the wet season (June to October)'; Wikipedia (Wodaabe): wet-season travel 'follows the rain from the south to the north'; Wikipedia (In-Gall): the Azawagh's short rains make it 'the northern destination' of the cattle and camel cycle, In-Gall being 'the gateway to the Sahara'."
+    },
+    {
+     "claim": "Wrong: 'South, to the wetter grass of the savanna'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Transhumance",
+     "note": "The southward move to the Guinea savanna is the dry-season leg (Wikipedia, Nigeria section; tsetse flies in the south in the wet season)."
+    },
+    {
+     "claim": "Wrong: 'To the floodplains along the Niger River'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fula_people",
+     "note": "Grokipedia: south 'in the dry season toward riverine corridors, such as those of the Niger River'; Wikipedia (Inner Niger Delta): its edges flood only in October, so its flood grass is dry-season grazing."
+    },
+    {
+     "claim": "Wrong: 'Deep into the Sahara, to its oases'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/In-Gall",
+     "note": "Fairly wrong: the northern goal is the Azawagh at the Sahara's southern edge, not deep in it. Slight nearness only: In-Gall itself is called 'an oasis town', but 'Deep into the Sahara' keeps the choice wrong, and the context does not call In-Gall an oasis."
+    },
+    {
+     "claim": "Context: north in the wet season, 'from about June to October'; south in the dry season to the savanna and river valleys, the Niger's among them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fula_people",
+     "note": "Grokipedia's own months. For the reviser: T3 wet-and-dry-lands keys the Sahel's wet season (Niamey) as June to September and the Wodaabe page puts the dry season from about October; 'from about June to September' or 'in the summer rains' would sit closer to T3's key, but the present wording is sourced."
+    },
+    {
+     "claim": "Context: in September, as the rains end, Wodaabe and Tuareg gather in northern Niger for the Cure Salee; herds refreshed at salt flats and pools before the walk south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cure_Sal%C3%A9e",
+     "note": "Gathering of Tuareg and Wodaabe at In-Gall, northern Niger, 'end of the rainy season', usually the last two weeks of September; herds watered at 'salt flats and pools near In-Gall'; then the trip south for the dry season."
+    }
+   ]
+  },
+  "5438c3fd10": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: transhumance, the yearly move of herds between the valley and the summer mountain pastures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alpine_transhumance",
+     "note": "'a seasonal droving of grazing livestock between the valleys in winter and the high mountain pastures in summer'."
+    },
+    {
+     "claim": "Stem: Swiss and Austrian farmers send cows to high pastures; herdsmen make cheese there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alpine_transhumance",
+     "note": "Austria: over 12,000 sites, about 500,000 cattle (1997); Switzerland: about 380,000 cattle summered on high pastures; the Senn is the chief herdsman 'responsible for the cheese production'."
+    },
+    {
+     "claim": "Stem: herds come back down in late September or early October, often elaborately decorated, to winter in village barns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Almabtrieb",
+     "note": "'late September or early October'; 'decorated elaborately' in many areas if the summer passed without accidents ('often' is fair); cattle go 'to their barns down in the valley'."
+    },
+    {
+     "claim": "Wrong: 'pastoral nomadism'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Transhumance",
+     "note": "Transhumance moves animals between fixed pastures while most people stay in permanent settlements; nomadic pastoralism moves irregularly in search of any pasture. The stem's families keep village homes and barns."
+    },
+    {
+     "claim": "Wrong: 'shifting cultivation'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shifting_cultivation",
+     "note": "A way of growing crops on cleared, burned plots, not of moving herds."
+    },
+    {
+     "claim": "Wrong: 'livestock ranching'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Transhumance",
+     "note": "Ranching is the sedentary form (animals on one fenced ranch), set against transhumance on the same page."
+    },
+    {
+     "claim": "Context: German Alm or Alp 'at first the same word as the name of the Alps'; the decorated drive down is the Almabtrieb",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alpine_transhumance",
+     "note": "'originally identical to the name of the Alps' (origin uncertain, perhaps pre-Roman); Almabtrieb is German for the drive down from the mountain pasture."
+    }
+   ]
+  },
+  "d2074c305f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Borlaug won the Nobel Peace Prize in 1970",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Norman_Borlaug",
+     "note": "Grokipedia and Wikipedia both: 1970."
+    },
+    {
+     "claim": "He bred short, stiff-stemmed wheat in Mexico that did not topple (lodge) under heavy heads",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+     "note": "Wikipedia: 'shorter, stronger stalks that could better support larger seed heads'; Grokipedia: semi-dwarf wheat 'capable of supporting heavy grain loads without lodging', bred in Mexico."
+    },
+    {
+     "claim": "India's wheat harvest rose from about 12 million tonnes (1965) to about 20 million (1970)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+     "note": "Wikipedia: 12.3 million to 20.1 million tons; Grokipedia: '12.3 million metric tons in 1965 to 20 million metric tons by 1970'."
+    },
+    {
+     "claim": "Key: Punjab, where the Green Revolution began, its wheat best where canals and tube wells gave sure water, still called India's breadbasket",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_Revolution_in_India",
+     "note": "Grokipedia: Punjab chosen for 'assured irrigation from canal networks and tubewells'; first wheat rollout in Punjab and Haryana (then one state) from 1965-66. Wikipedia (Agriculture in Punjab, India): 'first introduced in Punjab in the late 1960s', 'India's breadbasket'. Haryana and Uttar Pradesh rightly kept out of the choices."
+    },
+    {
+     "claim": "Wrong: Bihar, Kerala, Gujarat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Green_Revolution_in_India",
+     "note": "None is named an early centre: Bihar appears as a lagging eastern state, Kerala not at all, Gujarat only for Operation Flood (dairy)."
+    },
+    {
+     "claim": "Context: Punjab, about 1.5 percent of India's land, grows about 17 percent of its wheat, watered mainly by canals and tube wells",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agriculture_in_Punjab,_India",
+     "note": "'only 1.53%' of India's area; about 17% of India's wheat (second to Uttar Pradesh, which the text does not deny); 'The main sources of irrigation are canals and tube wells.'"
+    },
+    {
+     "claim": "Context: IR8, the 'miracle rice', released 1966 by the International Rice Research Institute at Los Baños, Philippines; short, sturdy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/IR8",
+     "note": "Grokipedia: 'Dubbed miracle rice by the media', 'released on 28 November 1966', IRRI 'in Los Baños, Philippines', semi-dwarf with 'robust stems that resisted lodging'. Wikipedia: introduced November 1966; IRRI headquarters Los Baños, Laguna. 'Los Baños' is the BGN standard name (GNS mirror)."
+    }
+   ]
+  },
+  "43e5b9c700": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: chernozem, the deep dark soil of the Ukrainian and Russian steppes built by grasses, yielding great wheat harvests",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chernozem",
+     "note": "Grokipedia: forms from 'decomposition of fibrous root systems and aboveground litter from perennial grasses'; the steppe's status as 'a global breadbasket for wheat'. Wikipedia: 'commonly found throughout the steppes of Russia and Ukraine', 'very fertile'."
+    },
+    {
+     "claim": "In places up to 1.5 m thick",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chernozem",
+     "note": "'from several centimetres up to 1.5 metres (60 inches) in Ukraine'."
+    },
+    {
+     "claim": "Vasily Dokuchaev, a Russian scientist, described it in a book of 1883 that introduced the idea that soils change from one climate zone to the next",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chernozem",
+     "note": "Grokipedia credits Russian Chernozem (1883) with introducing the 'zonal soil theory'; Wikipedia (Vasily Dokuchaev): the 1883 work proposed that climatic and topographic factors explain geographic differences in soil type. For the reviser: Grokipedia's Dokuchaev page dates his full zone classification to 1898 (map of 1900), so 'introduced the idea' is the most the 1883 book can carry; do not strengthen it."
+    },
+    {
+     "claim": "Wrong: podzol",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Podzol",
+     "note": "Acid, sandy, poor soil of coniferous and boreal forests in cool, humid climates."
+    },
+    {
+     "claim": "Wrong: laterite",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Laterite",
+     "note": "Rusty-red, iron- and aluminium-rich soil of hot, wet tropical areas, of low fertility."
+    },
+    {
+     "claim": "Wrong: alluvium",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alluvium",
+     "note": "'loose sediments of all types deposited by running water in floodplains or in alluvial fans'; not a grassland soil. (Loess, which a reader could defend, is rightly not a choice.)"
+    },
+    {
+     "claim": "Context: chernozem means 'black earth' in Russian; podzol 'under ash', grey and poor; laterite red and iron-rich; alluvium the silt rivers lay on floodplains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Podzol",
+     "note": "Podzol from Russian pod 'under' + zola 'ash', named for the bleached pale-grey layer under the surface. 'is grey and poor' is a fair simplification; 'with a grey, ash-like layer under its surface' would be more exact if the reviser wants it."
+    }
+   ]
+  },
+  "afde6c0994": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Andean flamingos feed in the lagoons of the Salar de Atacama, Chile's largest salt flat, about 2,300 m up in the Atacama Desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salar_de_Atacama",
+     "note": "Largest salt flat in Chile, about 3,000 km2, about 2,300 m; Andean flamingo (Phoenicoparrus andinus) breeds there, with Chilean and James's flamingos feeding on algae and brine shrimp. 'Salar de Atacama' is the BGN standard name (GNS mirror)."
+    },
+    {
+     "claim": "Stem: brine pumped from beneath the crust dries in shallow ponds for 12 to 18 months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Salar_de_Atacama",
+     "note": "Evaporation stage 'usually 12 to 18 months'; Grokipedia: wells into the halite, lined ponds, 12 to 18 months."
+    },
+    {
+     "claim": "Key: lithium",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Salar_de_Atacama",
+     "note": "'world's largest and purest active source of lithium'. The brine also yields potash and boric acid, but neither is a choice."
+    },
+    {
+     "claim": "Wrong: copper (Chile mines copper in the Atacama too)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salar_de_Atacama",
+     "note": "No source lists copper as a product of the salar's brine; the stem's 'brine pumped from beneath its salt crust' rules it out fairly. Copper is T2 making-a-living's key (Chuquicamata); as a T5 lure it is allowed."
+    },
+    {
+     "claim": "Wrong: cobalt, silver",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salar_de_Atacama",
+     "note": "Not products of the brine (lithium, potash, potassium sulfate, boric acid, magnesium chloride)."
+    },
+    {
+     "claim": "Context: called the world's largest and purest active source of lithium; about 36 percent of the world's lithium carbonate in 2017",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Salar_de_Atacama",
+     "note": "Both as Wikipedia states them, dated 2017."
+    },
+    {
+     "claim": "Context: the Lithium Triangle 'holds more than half of the world's known lithium by most counts'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Lithium_Triangle",
+     "note": "Counts disagree and the newest falls short of 'more than half': Wikipedia gives 'around 54%' of reserves as of 2017; Grokipedia, from the USGS Mineral Commodity Summaries 2025, gives Chile 9.3 + Argentina 4 of 30 Mt reserves (about 44%) and Chile 11 + Argentina 23 + Bolivia 23 of 115 Mt identified resources (about 50%), beside an unsourced 'nearly 60 percent'. Fix: 'which holds about half of the world's known lithium'."
+    },
+    {
+     "claim": "Context: Chile's copper comes from mines in rock, not from brine",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salar_de_Atacama",
+     "note": "Consistent with the salar pages (copper only as regional mining context)."
+    }
+   ]
+  },
+  "ec3642afd0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cree and Dene sealed their canoes with the oil that seeps from the Athabasca's banks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athabasca_oil_sands",
+     "note": "'used by the indigenous Cree and Dene Aboriginal peoples to waterproof their canoes'; heavy oil is easy to see along the Athabasca's banks."
+    },
+    {
+     "claim": "Oil sands under some 142,200 square km of the province",
+     "result": "ok",
+     "source": "https://www.alberta.ca/oil-sands-facts-and-statistics",
+     "note": "'142,200 km2 of land' in northern Alberta."
+    },
+    {
+     "claim": "North of Fort McMurray they lie shallow enough to dig from open pits",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athabasca_oil_sands",
+     "note": "The surface-mineable area lies north of Fort McMurray; Alberta: reserves up to 75 m deep are mineable, only in the Athabasca area."
+    },
+    {
+     "claim": "The province's government counts these proven reserves fourth in the world, after Venezuela, Saudi Arabia and Iran",
+     "result": "ok",
+     "source": "https://www.alberta.ca/oil-sands-facts-and-statistics",
+     "note": "'fourth-largest proven oil reserves in the world', after Venezuela, Saudi Arabia and Iran (about 158.9 billion barrels). Attributed to the government, so it survives other agencies' rankings."
+    },
+    {
+     "claim": "Key: Alberta; wrong: Saskatchewan, Manitoba, Ontario",
+     "result": "ok",
+     "source": "https://www.alberta.ca/oil-sands-facts-and-statistics",
+     "note": "The Athabasca River, Fort McMurray and the 142,200 km2 all lie in Alberta. T2 canada uses Alberta only as a wrong choice; keyed here by a new fact."
+    },
+    {
+     "claim": "Context: three areas (Athabasca, Cold Lake, Peace River), only the Athabasca's mineable, the rest freed underground with steam; largest dump trucks about 400 short tons (360 t), among the world's biggest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athabasca_oil_sands",
+     "note": "Alberta names the three deposits; Wikipedia: SAGD steam for deposits 'too deep for mining'; trucks of '400 short tons; 360 t', which it calls the biggest in the world ('among the biggest' is safe)."
+    }
+   ]
+  },
+  "9ee495f1da": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "By OPEC's count Venezuela holds the largest proven oil reserves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_countries_by_proven_oil_reserves",
+     "note": "OPEC Annual Statistical Bulletin 2025: Venezuela 303,221 million barrels, Saudi Arabia 267,200; the EIA, BP and Eni also put Venezuela first. 'By OPEC's count' kept as the lead asked; no markets or prices."
+    },
+    {
+     "claim": "Most of it is extra-heavy and must be upgraded or thinned with lighter oil to flow through a pipeline",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orinoco_Belt",
+     "note": "'The raw extra-heavy oil requires dilution with lighter hydrocarbons for pipeline transport'; development relies on upgraders."
+    },
+    {
+     "claim": "Key: in a belt just north of the Orinoco River",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orinoco_Belt",
+     "note": "'immediately north of the Orinoco River', across Guárico, Anzoátegui, Monagas and Delta Amacuro; Wikipedia: 'follows the line of the river' in the southern strip of the eastern basin."
+    },
+    {
+     "claim": "Wrong: the highlands just south of the Orinoco",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orinoco_Belt",
+     "note": "The belt is on the north side; the Guiana Highlands south of the river are not where the reserves lie."
+    },
+    {
+     "claim": "Wrong: around Lake Maracaibo, in the north-west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orinoco_Belt",
+     "note": "Venezuela's old producing basin, but the belt held about 74% of proven reserves (2016), so not 'most'. Lake Maracaibo is T2's key (its lightning); a T5 lure is allowed."
+    },
+    {
+     "claim": "Wrong: under the sea off the Caribbean coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orinoco_Belt",
+     "note": "Not where most of the reserves lie."
+    },
+    {
+     "claim": "Context: about 600 km along the north side, some 55,000 km2; by a 2016 count about three-quarters of proven reserves; reserves leapt in the late 2000s when the heavy oil was judged worth producing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Orinoco_Belt",
+     "note": "'roughly 600 km long and 60-90 km wide', about 55,000 km2 (Wikipedia 55,314); about 235 billion barrels in 2016, 'about 74%'; certification audits of 2007-2010 added over 200 billion barrels (a 40.4% rise in 2010)."
+    }
+   ]
+  },
+  "0ffa0ea2fc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Iron ore found in 1927 at the deposit",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bayan_Obo_Mining_District",
+     "note": "'discovered as an iron deposit in 1927' (Grokipedia: Ding Daoheng, July 1927); rare earths in 1936 (not used)."
+    },
+    {
+     "claim": "More than 120 km north of the steel city of Baotou",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bayan_Obo_Mining_District",
+     "note": "Baotou's downtown 'more than 120 kilometres to the south'; Grokipedia about 149 km north. Baotou is the 'City of Steel in the Grasslands' (Wikipedia, Baotou); it became a steel city only from the 1950s, but the stem describes it as it is now."
+    },
+    {
+     "claim": "The largest known store of rare-earth metals on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bayan_Obo_Mining_District",
+     "note": "'the world's largest known rare earth element (REE) resources'; Wikipedia: 'the world's largest known REE deposit'."
+    },
+    {
+     "claim": "These metals go into the strong magnets of wind turbines and electric cars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rare-earth_element",
+     "note": "NdFeB magnets in direct-drive turbines and EV traction motors. Not a science key (science keys the rare earths' X-ray count)."
+    },
+    {
+     "claim": "Key: Inner Mongolia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baotou",
+     "note": "Bayan Obo district is one of Baotou's county-level divisions, in Inner Mongolia. GNS mirror: 'Bayan Obo' BGN standard, in Nei Mongol; 'Inner Mongolia' as the conventional short form, per the lead."
+    },
+    {
+     "claim": "Wrong: Heilongjiang, Xinjiang, Sichuan (Sichuan also mines rare earths)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rare_earth_industry_in_China",
+     "note": "Sichuan is among the 'other provinces producing rare earths', but the stem ties the deposit to Baotou, which lies in Inner Mongolia, so Sichuan is fairly wrong. Xinjiang is named without comment."
+    },
+    {
+     "claim": "Context: Bayan Obo means 'rich ovoo', the stone cairns that serve as shrines in Mongolian folk religion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ovoo",
+     "note": "Bayan Obo infobox: 'rich ovoo mining district'; ovoos are 'cairns used as border markers or shrines in Mongolian folk religious practice'."
+    },
+    {
+     "claim": "Context: more than 80 percent of China's rare-earth reserves; ore processed in Baotou",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rare_earth_industry_in_China",
+     "note": "'approximately over 80% of China's total rare earth reserves'; Wikipedia (Baotou): Bayan Obo's minerals 'are processed in the city'."
+    },
+    {
+     "claim": "Context: China mined about 69 percent of the world's rare earths in 2025",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rare-earth_element",
+     "note": "Grokipedia: 69.2%, 270,000 of 390,000 t REO (estimated); Wikipedia gives China's 270,000 t for 2025. Dated, so it survives later changes. The USGS PDF itself was not opened."
+    },
+    {
+     "claim": "Context: 'until the early 1980s the leading source was Mountain Pass, in California, which gave about 70 percent of the world's supply'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Rare_earth_industry_in_China",
+     "note": "The 70 percent share ran until the early 1980s, but the leadership did not end then: Wikipedia (Mountain Pass) says it 'dominated worldwide REE production from the 1960s to the 1980s' and supplied most of the world's consumption from 1965 to 1995, and China 'overtook the United States in REE production in the 1990s'. Fix: 'and from the 1960s to the 1980s the leading source was Mountain Pass, in California, which gave about 70 percent of the world's supply until the early 1980s.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Web checks by WebFetch on direct pages (WebSearch's allowance ran out after the first call). Hand-overs checked against final.json of the named units: the Atacama (T2 great-deserts, NASA rovers) and the Salar de Uyuni (T2 the-andes, with the Salar de Atacama as a wrong choice and 'far smaller' in its context) are not handed over; Venezuela (T1, Angel Falls) and the Orinoco (T2 falls unit, Angel Falls' water) appear only as setting; Lake Maracaibo (T2, its lightning) and copper (T2, Chuquicamata) appear only as T5 wrong choices; Ukraine (T2, domes, Lavra, sunflowers; its revise left the black earth to this unit) is named only in the chernozem stem; the Ogallala (T4) and the Maasai (T3) are not named; the Sahel (T3, keyed by its Arabic name) is named as setting, but the herding context's 'from about June to October' sits beside T3's keyed 'June to September' for Niamey (sourced, Grokipedia; the reviser may prefer 'in the summer rains'); the steppe (T1 Kazakhstan, T3 Konya) appears only as the chernozem's frame; the Black Belt (T4, its soil's colour) is not named, and its context does not name the chernozem. Other banks: cooking keys no food here (cheese only as setting); economics names OPEC only as the count's source, no markets or prices; science keys lithium's reactivity and the rare earths' X-ray count, neither used. No verdict or alarm on mining, oil or farming policy; no latitude or longitude number; no singular they (Q1 and Q2 'they' are plural). BGN forms confirmed on the GNS mirror: Bayan Obo (standard, Nei Mongol), Salar de Atacama (standard, Antofagasta), Los Baños (standard, Laguna). Grokipedia's Bayan Obo Mining District page perhaps carried reader-addressed text (not followed); the Chernozem page carried a block addressed to an AI (not followed). Britannica refused the fetch."
+}
