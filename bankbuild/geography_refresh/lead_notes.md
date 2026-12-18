@@ -1065,3 +1065,10 @@ stays the place. T4 stays about 72% US ("keep it").
   (unconfirmed for "Basra"); Grokipedia's Lingua Franca page carried
   reader-addressed text (not followed).
 - Revise (hard climates/cities/languages): the Underground City question now keys Montreal (no Mount Royal); the primate city keys Bangkok (against Sydney, São Paulo, Shanghai; no Krung Thep). Grokipedia's Primate city page carried reader-addressed text (not followed).
+- **T5 farming-and-resources keys:** shifting cultivation, the Sahel herders'
+  way, transhumance, the chernozem, lithium brine, the Orinoco Belt, Alberta
+  (oil sands), Inner Mongolia (Bayan Obo), the Punjab (the Green Revolution).
+  The Guarani Aquifer dropped. For Brandon's report: Bayan Obo, Salar de
+  Atacama and Los Baños are US standard names; "Inner Mongolia" is the
+  conventional short form (standard Nei Mongol); Grokipedia's IR8, Chernozem,
+  Alluvium and Laterite pages carried reader-addressed text (not followed).
