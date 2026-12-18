@@ -888,3 +888,4 @@ stays the place. T4 stays about 72% US ("keep it").
   on the Fergana Valley's clue (T3's key); Nauru's context gives away Tuvalu
   and Vatican City (T1-T2 answers); Vietnam: replace "Burma (Myanmar)" as the
   only bracketed choice, "the Annamite Mountains" for Truong Son.
+- b930 card writer: the time-zones stem calls Tallahassee 'the state capital' (T1 key, higher tier restating, let stand); Weckert's walk in Berlin stays (German Wikipedia citing Der Spiegel; for Brandon's report).
