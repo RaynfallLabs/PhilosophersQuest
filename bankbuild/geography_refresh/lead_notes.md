@@ -849,3 +849,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Brandt Line), the olive tree. T3 wet-and-dry context trimmed of "Arabic for
   'the west'". Grokipedia's Mediterranean climate page carried reader-addressed
   text (not followed).
+- Maps-today revise (from its fact-check): Nimbus satellites were launched from 1964 to 1978 (Nimbus 7 worked until 1994), so no 'studied the weather from 1964 to 1978'; Landsat 'nearly all the world's land', not 'all the continents and islands'; the census centre's route passed through Virginia too (1810-1850).
