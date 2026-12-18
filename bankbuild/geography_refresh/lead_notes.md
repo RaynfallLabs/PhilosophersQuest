@@ -991,3 +991,11 @@ stays the place. T4 stays about 72% US ("keep it").
   "below Table Mountain" and Tasmania with Hobart restate T2 keys (allowed if
   nothing lets a lower question be answered). Beiji's GNS entry sits 15-20 km
   off its Wikipedia place (for Brandon's report).
+- **T5 where-people-live keys:** Bangladesh (the most crowded country of over
+  ten million), Mongolia (the most thinly peopled), about eleven years from
+  seven to eight billion, the demographic transition (India's death rate fell
+  first), Niger (its pyramid), South Korea (its birth rate), Sicily (one-euro
+  houses), Japan (the oldest large country). The four clusters are not keyed
+  (sources differ on the fourth). For Brandon's report: Grokipedia's Mussomeli
+  page carried reader-addressed text (not followed); the UN's pages refused
+  every fetch.
