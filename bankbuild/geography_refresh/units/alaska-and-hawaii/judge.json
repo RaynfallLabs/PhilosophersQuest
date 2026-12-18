@@ -1,0 +1,127 @@
+{
+ "unit": "alaska-and-hawaii",
+ "questions": {
+  "0da291919e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Stem: 'flowing down from Canada's Yukon' teaches that Yukon meets Alaska, the key of T4 north-americas-borderlands (final): 'Which part of Canada lies across that line?' Yukon.",
+     "fix": "'... a glacier about 76 miles long, flowing down from the mountains across the Canadian border, drop great blocks of ice into the sea.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'Mendenhall Glacier near Juneau ends in a lake' ties the Mendenhall to Juneau, the key of T1 the-west (final), which is found by the Mendenhall Glacier 'a short drive from downtown'; not_here lists Juneau.",
+     "fix": "'Mendenhall Glacier, in Southeast Alaska, ends in a lake.' The Mendenhall may stay as a wrong choice."
+    }
+   ]
+  },
+  "489d2e676c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Stem: 'runs about 700 miles across northern Alaska and into Canada's Yukon' says outright that Yukon lies across Alaska's line in the north, the key of T4 north-americas-borderlands (final).",
+     "fix": "'... runs about 700 miles across northern Alaska and on into Canada ...'. The context's Mount McKinley (Denali) is written rightly."
+    }
+   ]
+  },
+  "c50d03087f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Which town is it?' with Anchorage, Alaska's largest city, among the choices; a reader may set Anchorage aside as no town.",
+     "fix": "Optional: 'Which port is it?'"
+    }
+   ]
+  },
+  "eb4a5f98ac": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "Ruling 4 holds: 'the line halfway round the world from Greenwich' gives no number, and the Date Line's dates (T5) are not used. The context says 'the Aleut people'; their own name is Unangax.",
+     "fix": "Optional: 'the homeland of the Unangax̂ (Aleut) people', the people's own name first, as the naming rule does for places."
+    }
+   ]
+  },
+  "0f99ba7e80": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The Pribilof and Shumagin Islands are wrong choices here and in the Aleutians question too; a player meets the same two decoys twice in one unit.",
+     "fix": "Optional: swap one for 'the Kuril Islands' (Russian, between Kamchatka and Japan) or 'the Near Islands' (American, the far western group of the Aleutians), so each question has its own decoys."
+    }
+   ]
+  },
+  "395d1483bb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice with a second name in brackets, a format standout that the naming rule forces.",
+     "fix": "None required; if the lead wants it hidden, give one wrong choice its own bracketed old name only where a real one exists."
+    }
+   ]
+  },
+  "8819544d63": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T1 hot-places-and-cold-places keys Mauna Kea as the highest point in Hawaii (by its snow). The stem here does not lean on the snow or the name (the lead's condition holds), but with Mauna Loa left out, a reader who knows T1's fact can still pick the tallest from Haleakalā, Kīlauea and Hualālai, all far lower. Mauna Loa cannot be added: measured from its sunken base the USGS makes it larger, a two-answer risk.",
+     "fix": "Accept as the lead ruled; no better honest choice set exists."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'which makes it the tallest mountain on Earth from base to peak' reads as the bank's own verdict right after NOAA's figure.",
+     "fix": "'..., by the reckoning of the National Oceanic and Atmospheric Administration, which counts it the tallest mountain on Earth from base to peak ...'."
+    }
+   ]
+  },
+  "0b210005d4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Kīlauea stands as a wrong choice for 'one volcano on the Island of Hawaiʻi (the Big Island)', and the context sets it beside Mauna Loa ('Kīlauea ... is far smaller'), so the question places Kīlauea on the Big Island: the key of T1 the-land-of-the-united-states ('On which isle does Kilauea rise?'), listed in not_here. The lead already trimmed the regions pilot for this tie.",
+     "fix": "Swap the Kīlauea choice for 'Kohala' (the island's oldest volcano, long extinct; check with the USGS), and in the context write 'Kohala, at the island's northern tip, is long extinct' in place of the Kīlauea clause."
+    }
+   ]
+  },
+  "6666b30035": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'Mauna Kea, Mauna Loa and Kīlauea are volcanoes of another island' groups Kīlauea with Mauna Loa, which this unit places on the Island of Hawaiʻi: Kīlauea's isle is T1 the-land-of-the-united-states' key (not_here).",
+     "fix": "Swap the Kīlauea choice for 'Hualālai' and write 'Mauna Kea, Mauna Loa and Hualālai rise on the Island of Hawaiʻi.' (the bracketed 'the Big Island' is already given once, in the Mauna Loa stem) or keep the choices and write only 'Mauna Kea, Mauna Loa and Kīlauea do not stand on Maui.'"
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "'the National Park Service makes them book their places ahead' rests on a reservation rule (since 2017) that the Park Service can end.",
+     "fix": "Optional: lean on the lasting hook, 'crowds drive up ... to watch the sun rise over a sea of clouds, in the cold far above the beaches'."
+    }
+   ]
+  },
+  "38755bf383": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Strands: land 6, places 3, climate 1 (plan 5/4/1); acceptable. Naming holds: Mount McKinley (Denali); Hawaiian names in the GNIS form (Haleakalā, Kīlauea, Kauaʻi, the Island of Hawaiʻi) and Utqiaġvik (Barrow), as written in the draft. The sacred clauses for Mauna Kea and Haleakalā are one respectful clause each; no telescope verdict; no Date Line dates (T5). No latitude or longitude number (ruling 4). Hand-overs to fix: Yukon across Alaska's line (T4 north-americas-borderlands, final) in the Hubbard and Brooks stems; Juneau by the Mendenhall (T1 the-west) in the Hubbard context; Kīlauea on the Big Island (T1 the-land-of-the-united-states) through the Mauna Loa choices and the Haleakalā context. Across the three units: Fairbanks, the US-climates unit's key, is only a wrong choice here, and the Utqiaġvik context names it only as south of the circle: no hand-over. Utqiaġvik's polar night and Fairbanks's Midnight Sun Game are different facts on different places. The three Hawaiian volcano questions share their decoys (each key is a wrong choice in another): low, acceptable. Scope items not asked (Mount McKinley's base-to-peak rise, the Inside Passage, the Yukon River, Hawaii's isolation) leave no gap a judge must fill. No web research was needed."
+}

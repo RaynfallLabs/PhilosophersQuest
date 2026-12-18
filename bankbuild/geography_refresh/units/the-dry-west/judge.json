@@ -1,0 +1,144 @@
+{
+ "unit": "the-dry-west",
+ "questions": {
+  "e19a88c3d9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The stem says 'the sandstone buttes of Monument Valley', which hands over T1 kinds-of-land-and-water's key (the Mittens: a butte); units.json not_here gives 'Monument Valley's buttes' to T1. The factcheck flags the same.",
+     "fix": "Stem: 'and the red rock towers of Monument Valley rise from it too'. Hook: 'the red rock towers of Monument Valley'. Keep 'buttes' only in the first list of landforms, not tied to Monument Valley, or drop it there too."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A high land of ... arches' is fine, but 'plateau' sits in three of four choices; the Great Basin is the only non-plateau and a test-wise reader may weigh the stem's 'high land' toward the plateaus.",
+     "fix": "Optional: open 'A land of canyons, mesas, buttes and stone arches...' so 'high' does not lean toward the three plateaus."
+    }
+   ]
+  },
+  "f5a512535e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "67a649136b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: Zion Canyon 'up to about 2,000 feet deep'. Wikipedia (Zion National Park) gives up to 2,640 ft and the Temple of Sinawava nearly 3,000 ft; 'up to' states a maximum that two sources put higher (factcheck: uncertain).",
+     "fix": "'... about 15 miles long and about 2,000 feet deep in places ...' (true by every source)."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'The Grand Canyon lies to the south in Arizona' hands over T1 regions-of-the-united-states' key (In which state does the whole canyon lie? Arizona); not_here lists 'the Grand Canyon in Arizona'.",
+     "fix": "'The Grand Canyon lies to the south, and Arches and Capitol Reef are other national parks of Utah's red rock country.'"
+    }
+   ]
+  },
+  "4ef4ce7447": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'the Sweetwater led the trails across Wyoming to South Pass' hands over T4 mountains-gaps-and-passes' South Pass key (lead's note).",
+     "fix": "'... while the Sweetwater led the trails across Wyoming and the Snake carried the Oregon Trail across southern Idaho.'"
+    }
+   ]
+  },
+  "662e1532ce": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The stem narrows the precipitation to the VALLEYS ('no more than about 12 inches ... fall on its valleys. In what form does most of it arrive?'), but valley stations take less than half as snow: Elko, Nevada averages about 10 in of precipitation and about 41 in of snowfall (about 4 in of water), wettest in May (factcheck). 'Most Great Basin precipitation is snow' (Wikipedia) holds for the basin as a whole, mountains included, not for its valleys, so the key is wrong as the stem frames it.",
+     "fix": "Drop the valleys from the question and ask of the Great Basin as a whole, mountains and valleys together, where Wikipedia's 'Most Great Basin precipitation is snow' holds; e.g. 'Big sagebrush covers the valleys of the Great Basin Desert, across most of Nevada and much of western Utah, and snow caps the ranges between them. Counting mountains and valleys together, in what form does most of the Great Basin's yearly precipitation arrive?' Key kept, sourced to that line. A season key ('mostly in the colder half of the year') is an alternative only if valley normals bear it out: Elko's November to March share is close to half, so check before using it."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'at Great Basin National Park June and July are the driest months of the year'. NPS normals: Jan 0.9, Jun 0.9, Jul 0.9, Sep 0.9 in; June and July only tie for driest with January and September.",
+     "fix": "'... yet at Great Basin National Park June and July are among the driest months, and March the wettest.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'As fog drifting in off the Pacific' and 'As rain from autumn tropical storms' are weak for a desert hundreds of miles inland behind the Sierra; only the summer-thunderstorm choice works hard.",
+     "fix": "If the key stays, consider 'As rain in the spring months' or 'As rain spread evenly through the year' in place of the fog choice."
+    }
+   ]
+  },
+  "7958e3ee9a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Context: 'Lake Bonneville filled much of western Utah' beside the Great Salt Lake brushes T1 the-west's Utah/Great Salt Lake material (not_here: no outlet, saltier than the sea; neither is said). No key is handed over.",
+     "fix": "None needed; keep the no-outlet and saltiness facts out."
+    }
+   ]
+  },
+  "8869579ef9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7dea5f34ba": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'after Lake Mead downstream behind Hoover Dam' hands over T1 americans-change-the-land's key (Hoover Dam ... Which lake? Lake Mead); not_here lists Hoover Dam and Lake Mead.",
+     "fix": "'... the second-largest reservoir in the country by capacity, after Lake Mead downstream.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Flaming Gorge' is the one choice not written as a lake; the context itself calls it Flaming Gorge Reservoir.",
+     "fix": "Write the choice 'Flaming Gorge Reservoir', or swap it for 'Lake Mohave' so all four read alike."
+    }
+   ]
+  },
+  "1cfa645415": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'The Imperial and Coachella valleys have Colorado River water carried in' hands over T1 americans-change-the-land's key (Colorado water through the All-American Canal: the Imperial Valley).",
+     "fix": "'The Imperial and Coachella valleys lie far to the south-east, in the Colorado Desert, and Death Valley lies to the east.' The water quarrel itself is told fairly: the city's need and the valley's loss, no villain."
+    }
+   ]
+  },
+  "e5fe33b477": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The key is only the gulf's name, which two final T1 contexts already teach (the-land-of-the-united-states: 'the Colorado River runs toward the Gulf of California'; the-southwest: 'the Colorado River of the Grand Canyon flows ... toward the Gulf of California'), while the wonder, the river that no longer reaches its sea, is spent in the stem. The lead's note asks to key the dry mouth.",
+     "fix": "Re-key to the dry mouth. Stem, e.g.: 'The Colorado River, which carved the Grand Canyon, waters more than 40 million people and their farms. Its delta at the head of the Gulf of California was once a maze of green marshes. What happens to the river there in most years today?' Key: 'It is used up before it reaches the sea'. Wrong: 'It pours into the gulf through wide green marshes', 'It spreads its spring snowmelt over the delta', 'It reaches the gulf through a canal dug for ships'. Avoid a tides-run-upstream or a Salton Sea choice (partly true). Hook: the great river of the dry West that no longer reaches its sea."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Stem 'in seven US states and Mexico' and hook 'shared by seven states and Mexico' teach the Colorado shared with Mexico, which units.json not_here gives to T5 great-river-basins-and-shared-water.",
+     "fix": "Drop 'and Mexico' from the stem and hook; the delta's place at the head of the gulf is enough."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'and in a few planned releases since, its water has reached the sea again'. Only the 2014 Minute 319 pulse is documented as reaching the sea (factcheck); no source found for any later release reaching it.",
+     "fix": "'... in flood years such as 1984, and in a planned release in 2014, its water reached the sea again.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strands as planned: land 7, climate 1, people 2. No latitude or longitude number (ruling 4). Water quarrels (Owens Valley, the Colorado) are told by each side's need, no villain and no alarm. Hand-overs to fix: Monument Valley's buttes (T1 kinds-of-land-and-water), the Grand Canyon in Arizona (T1 regions), South Pass (T4 mountains-gaps-and-passes), Lake Mead behind Hoover Dam and the Imperial Valley's Colorado water (T1 americans-change-the-land), the Colorado shared with Mexico (T5). The Colorado question must key the dry mouth, not the gulf's name. The Great Basin snow question is wrong as framed (valleys): high. Across the three units judged together no fact is keyed twice. For the lead: T3 why-the-dry-places-are-dry's final context says the Great Basin 'gets only about 5 to 12 inches of rain a year', while most of it falls as snow; 'of rain and snow' would square it with this unit. No web research was needed; facts were weighed from facts.md, factcheck.json and the finals."
+}
