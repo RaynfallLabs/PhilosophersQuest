@@ -57,3 +57,7 @@ Researched 2026-12-17. Grokipedia first, then Wikipedia, the National Park Servi
 - M7. Pikes Peak is Colorado's highest mountain (Mount Elbert is: F30); Zebulon Pike climbed it (he did not: F29).
 - M8. The railroads to Chicago all had to climb the mountains (the New York Central's Water Level Route did not: F8).
 - M9. The Shenandoah Valley is a way through the Appalachians (it runs along them, between the Blue Ridge and the ridges to the west: F9).
+
+## Added in revision (2026-12-17; WebSearch spent, read with WebFetch on direct pages)
+- F31. Hells Canyon lies "along the border of eastern Oregon, western Idaho, and a small section of eastern Washington", carved by the Snake River; about 7,993 feet deep, "North America's deepest river gorge"; "Most of the area is inaccessible by road" and no bridges cross it. Not in the Cascades, so not a way through them (wrong choice for the Columbia River Gorge). Source: https://en.wikipedia.org/wiki/Hells_Canyon
+- F32. The Crooked River is a 125-mile tributary of the Deschutes in Oregon, rising in south-eastern Crook County; the Crooked River Gorge, seen from the Peter Skene Ogden State Scenic Viewpoint on US 97 about 9 miles north of Redmond, is "about 300 feet (90 m) deep and 400 feet (120 m) wide". Like the Deschutes's canyon (F26), it lies on the central Oregon plateau east of the Cascades (its trail looks west to the Cascade Range), so it is no way through the range (wrong choice). Source: https://en.wikipedia.org/wiki/Crooked_River_(Oregon)
