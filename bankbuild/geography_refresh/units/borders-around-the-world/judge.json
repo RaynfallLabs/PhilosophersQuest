@@ -1,0 +1,133 @@
+{
+ "unit": "borders-around-the-world",
+ "questions": {
+  "110efc12cb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The stem names the Rhine, T2's key (by the Lorelei, a different fact). A higher-tier mention of a lower-tier key; T2 says nothing of the French border, so nothing is handed over either way.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "9fd6ddb182": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'where the peaks and the divide parted in Patagonia, Britain's king settled the line in 1902'. The 1902 award settled most of it; the Southern Patagonian Ice Field stretch is still pending, and disputed borders are T5's ground (fact-check, optional precision).",
+     "fix": "'...Britain's king settled most of that line in 1902.'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "Naming across units: T1 wonders-people-built (final) calls the Cochabamba statue 'Christ of Peace' (a wrong choice and its context); this unit writes 'the Cristo de la Concordia'. The bank should use one form.",
+     "fix": "Use one form in both units (the lead to pick); if T1 stays, write 'the Christ of Peace' here."
+    }
+   ]
+  },
+  "7e619a0d2a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e4c7efc0ec": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The T3 japan-and-korea hand-over is now trimmed (final: 'Panmunjom, where the two Koreas meet'). But its card still says 'Panmunjom, the truce village inside that strip', and 'that strip' now has nothing before it to refer to (the card's sentence before it says only 'divided between North Korea and South Korea'). Not a hand-over of the name; a dangling phrase in a final unit's card. History's T5 Korean War context names 'the heavily-mined DMZ': a higher-tier mention in another bank, which stands.",
+     "fix": "For the lead, in T3's card: 'and Panmunjom, the truce village on the border, is only some 50 km away'. Nothing to change in this question; Korea's division is told as a fact, without a verdict."
+    }
+   ]
+  },
+  "64e4778168": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Stem: the Curonian Spit is 'topped by the highest drifting dunes in Europe'. A disputed record stated as settled: the Dune of Pilat in France is taller (about 106 m against about 60 m) and also drifts inland (fact-check, error).",
+     "fix": "'...a long, thin sandbar topped by some of the highest drifting dunes in Europe.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Gate flag (no_toddler_recall: Russia) weighed: Russia is a familiar country, but the fact asked, that the Baltic exclave between Poland and Lithuania is Russia's, is an 8th-grade map fact, and all four choices stay live ('a country whose main territory it does not touch' fits Germany, its owner until 1945, and Belarus and Latvia, which lie near). Keep the key.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "6068c66487": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer stands out by form: the three wrong choices are long official styles ('the Kingdom of Saudi Arabia', 'the State of Qatar', 'the Republic of Yemen') and the key alone is the plain name, so a test-wise student picks the odd one out.",
+     "fix": "Plain short names for all four, as the US government writes them: 'the United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Yemen'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: Madha is 'a smaller piece of Oman nearer the rest of the country'; Wikipedia puts it halfway between Musandam and the Omani mainland (fact-check, uncertain).",
+     "fix": "'...a smaller piece of Oman halfway between Musandam and the rest of the country'."
+    }
+   ]
+  },
+  "475a855ffb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Wrong choice 'The country holding most of its rooms' carries a small partly-true risk: Grokipedia mentions the larger share of a building's area for some questions of jurisdiction. The stem asks only about the address, which follows the front door, so the key stands.",
+     "fix": "Optional: 'The country holding its kitchen' or 'The country its back garden is in', which no source ties to the rule."
+    }
+   ]
+  },
+  "dc095abe61": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Lake names under one rule (the lead's ruling, from the fact-check): Lake Geneva is conventional and stands alone; Lago Maggiore and Lago di Lugano become plain 'Lake Maggiore' and 'Lake Lugano' (generic word translated, same specific name); the BGN has no English form for the Bodensee, so 'the Bodensee (Lake Constance)' stands. Then the key is the only bracketed choice and the only German form, and the only one with 'the': it stands out.",
+     "fix": "Balance the choices: keep 'the Bodensee (Lake Constance)', 'Lake Geneva' and 'Lake Maggiore', and replace 'Lake Lugano' with another border lake whose US form also needs a bracket, e.g. 'the Neusiedler See (Lake Neusiedl)' on the Austria-Hungary border (form to be checked against the GNS). Drop the leading 'the' or give it to two choices. Fix the context's first mentions to the same forms."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The three countries' views of the open water are each attributed and no verdict is given: good, and the lake's undrawn line is a curiosity, not one of T5's disputes.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "f5d6ad2db8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "Naming rule: the US government's only standard name for the island is 'Île de la Conférence' (no English 'Pheasant Island' as a conventional name); the lead has ruled the key must read 'Île de la Conférence (Pheasant Island)'. Two knock-on tells follow: (1) it would be the only bracketed choice; (2) 'Conférence' echoes the stem's 'in 1659 the two kingdoms signed a peace treaty on it', so a student who reads the French can match the name to the treaty.",
+     "fix": "Key 'Île de la Conférence (Pheasant Island)'. Move the 1659 treaty from the stem to the context (the six-month turns stay the hook). Balance the brackets: give at least one wrong choice its US form with a familiar form in brackets where the naming rule calls for one (checked against the GNS), or the lead rules the lone bracket acceptable for Brandon's report."
+    }
+   ]
+  },
+  "32773a4b38": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The highest point in the European part of one of the three' is needed (Saba's Mount Scenery is the Netherlands' highest), but it hints at a country with lands outside Europe: Belgium and Luxembourg have none, and Denmark, which has Greenland, is not one of the three countries meeting at Aachen, so it is weak.",
+     "fix": "'...the highest point on the mainland of one of the three', which hints less; optionally swap Denmark for Germany (one of the three, whose highest point is the Zugspitze), so three choices are countries that meet there."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 questions, 6 places, 2 land, 2 maps as planned; the scope's core is here (a river border, a watershed border, ruler-straight lines, a ceasefire strip, an exclave, enclaves, an undrawn lake line, a shared island, a tripoint). No latitude or longitude number anywhere (Egypt's lines are words). Disputed borders stay T5's: Korea's division is a fact without a verdict, Lake Constance's views are attributed, and only the Christ of the Andes context needs 'most of that line'. Cross-unit: the three units judged together key no common fact. No stem or context here hands over a key of a unit in review (weather-that-shaped-settlement, the-oceans-great-currents, tying-the-country-together) or of a final unit: T2's Rhine is named as a higher-tier mention; T2 and T3 give the Amur as the Russia-China border, but no question here uses the Amur; T3 the-middle-east names Oman's Musandam Peninsula but not the UAE, so it gives nothing away; T3 japan-and-korea's DMZ hand-over is trimmed (only its card's dangling 'that strip' is left, for the lead). T5 the-worlds-chokepoints must not key Musandam's cut-off by the UAE again. Other banks: history's Strasbourg (the Black Death) and Korean War (the armistice) and philosophy's Königsberg (Kant) key other facts. Russia as a familiar answer is weighed and kept. The cross-unit Christ of Peace / Cristo de la Concordia form needs one ruling."
+}
