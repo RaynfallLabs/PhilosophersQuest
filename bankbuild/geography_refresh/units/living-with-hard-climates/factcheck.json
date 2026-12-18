@@ -1,0 +1,417 @@
+{
+ "unit": "living-with-hard-climates",
+ "questions": {
+  "b6a71267ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Yazd's tall towers (windcatchers, badgirs) catch the breeze and send it down into the rooms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Windcatcher",
+     "note": "Grokipedia: the towers 'channel them downward into interior spaces' to cool rooms; they also let warm air rise out (stack effect), which the key does not contradict."
+    },
+    {
+     "claim": "Yazd is a desert city of central Iran, a World Heritage site (Historic City of Yazd, 2017)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yazd",
+     "note": "Grokipedia: 'central Iranian Plateau'; inscribed 7 July 2017. Wikipedia: World Heritage Site since 2017."
+    },
+    {
+     "claim": "Built almost wholly of mud brick",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yazd",
+     "note": "Wikipedia: 'one of the largest cities built almost entirely out of adobe'."
+    },
+    {
+     "claim": "Less than 60 mm of rain a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yazd",
+     "note": "Wikipedia: 'less than 60 millimetres'; 1991-2020 table 52.2 mm; Grokipedia about 53 mm."
+    },
+    {
+     "claim": "Hundreds of towers in Yazd; 'City of Windcatchers'; the tallest at the Dowlatabad Garden, 33 m (context)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Windcatcher",
+     "note": "Grokipedia Windcatcher: 'hundreds', 'the 33-meter tower at Dowlatabad Garden in Yazd'; Grokipedia Yazd: over 400; Wikipedia: nicknamed the 'City of Windcatchers'."
+    },
+    {
+     "claim": "Wrong: 'Store water for the long, dry summer' (water was stored in underground domed cisterns, ab anbars)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ab_anbar",
+     "note": "An ab anbar is 'a traditional roofed underground cistern' with 'a domed roof'; windcatchers over some of them cool the water but the towers themselves store nothing. Context's 'domed cisterns below ground' holds."
+    },
+    {
+     "claim": "Wrong: 'Carry the smoke of kitchen fires away'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Windcatcher",
+     "note": "Windcatchers are ventilation and cooling towers; 'chimney-like' only describes their shape."
+    },
+    {
+     "claim": "Wrong: 'Shelter pigeons kept for their droppings' (Iran's pigeon towers are real, but separate buildings, not towers on the house roofs)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dovecote",
+     "note": "Fairly wrong: Iran's dovecotes ('the domed dovecotes of Iran', over 300 in Isfahan Province) were built to make fertiliser for gardens and do nothing for the rooms under a house's roof. Grokipedia's Dovecote page calls them cylindrical towers with conical roofs; neither page says 'separate' in so many words, but both describe stand-alone towers. Context's 'separate domed buildings' is fair; 'separate towers' would match both sources."
+    }
+   ]
+  },
+  "5df27c703f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the yakhchals kept ice frozen on winter nights through the summer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yakhch%C4%81l",
+     "note": "Grokipedia: qanat water let into shallow pools at night in winter, when it fell below 0C, built up ice that was stored in the pit through summer. Wikipedia says 'night time' and adds that some ice came from nearby mountains; the key is the yakhchal's own ice and is true."
+    },
+    {
+     "claim": "Tall domes of mud brick, walls at least 2 m thick at the base, over a deep pit; a long high shade wall beside shallow pools; still stand in Iran's deserts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yakhch%C4%81l",
+     "note": "Wikipedia: domed shape, subterranean storage, shade walls (often about 10 m) and icy pools; walls 'at least two meters thick at the base'; mostly in the Dasht-e Lut and Dasht-e Kavir. Grokipedia: walls of 'sun-dried mud bricks, known as adobe' bound with sarooj; 'underground storage pits several meters deep'."
+    },
+    {
+     "claim": "Wrong: 'Drinking water for the dry months'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yakhch%C4%81l",
+     "note": "Neither page says yakhchals stored water; drinking water went to the ab anbars (domed underground cisterns), as the context says. The stem's shade wall and pools point to the ice house, not the cistern."
+    },
+    {
+     "claim": "Wrong: 'Dates picked in the palm groves'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Yakhch%C4%81l",
+     "note": "Defensible as also right: Grokipedia says yakhchals preserved food, 'fruits, dairy, and meat', and stored 'fruits, vegetables, and other goods' with the ice; Wikipedia says the yakhchal 'sometimes was used to store food as well as produce ice'. Dates are fruit. Fix: replace with a non-food wrong choice (e.g. 'Wool shorn from the flocks' or 'Salt dug from the desert flats')."
+    },
+    {
+     "claim": "Wrong: 'Grain gathered at the harvest'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Yakhch%C4%81l",
+     "note": "Neither page names grain, but both say food was sometimes kept in the yakhchal, so any food choice is arguable. Safer to replace it too with a non-food item (e.g. 'Charcoal for the winter fires')."
+    },
+    {
+     "claim": "Context: 'yakhchal' is Persian for 'ice pit'; walls of sarooj mortar; the ice cooled food and drinks and made faloodeh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yakhch%C4%81l",
+     "note": "Wikipedia: 'lit. Ice pit'; sarooj, a water-resistant mortar; ice for preserving food, chilling treats, faloodeh."
+    },
+    {
+     "claim": "Context: drinking water kept in other domed buildings, the underground cisterns called ab anbars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ab_anbar",
+     "note": "'a traditional roofed underground cistern designed for storing and cooling drinking water' with 'a domed roof'."
+    }
+   ]
+  },
+  "0a3daee464": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Bedouin tent's cloth is woven goat hair",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bedouin",
+     "note": "Wikipedia: 'black goat-hair tents called bayt al-shar'. Grokipedia Bedouin: 'portable tents made from goat or camel hair', women erecting tents of 'goat-hair fabrics woven on-site'. No claim that the cloth breathes or swells is made (good: unsourced)."
+    },
+    {
+     "claim": "Bedouin of the Arabian and Syrian deserts herded camels, goats and sheep and moved a few times a year between pastures and water, homes carried by camel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bedouin",
+     "note": "Grokipedia: herding of 'dromedary camels, goats, and sheep'; families relocated seasonally, 'typically 2-4 times per year'; Wikipedia: originated in the Syrian and Arabian Deserts (it adds that camps also moved irregularly with the pasture; 'a few times a year' holds)."
+    },
+    {
+     "claim": "Curtains divide the tent into a side for men and guests, a side for the family and a place to cook",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bedouin",
+     "note": "Wikipedia (Al-Naimi): 'divided by cloth curtains into rug-floor areas for males, family and cooking'. 'and guests' is not in that sentence; Grokipedia names the men's guest space (majlis). Fair."
+    },
+    {
+     "claim": "Context: Arabic name bayt al-sha'r means 'house of hair'; women weave the long strips, often on ground looms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Al_Sadu",
+     "note": "Al Sadu: 'Bait al shaar' translates as 'house made from hair as in tents'; practised by Bedouin women; strips 'woven individually on a horizontal ground loom'."
+    },
+    {
+     "claim": "Wrong: 'Felted sheep's wool' (yurts' felt)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yurt",
+     "note": "Yurts are covered with felt 'made from the wool of the flocks of sheep'. Sheep wool can appear in Al Sadu weaving, but felt is pressed, not woven, and the tent cloth is goat hair: fairly wrong."
+    },
+    {
+     "claim": "Wrong: 'Woven palm fronds'; 'Sewn animal hides'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bedouin",
+     "note": "Neither is the tent's cloth on any page read."
+    },
+    {
+     "claim": "Context: Marsh Arabs of southern Iraq build great guest houses of reeds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mudhif",
+     "note": "Mudhif: a reed guest house of the Marsh Arabs in the swamps of southern Iraq."
+    }
+   ]
+  },
+  "0ab1332b20": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Dubai; Ski Dubai opened in 2005 in a shopping mall (the Mall of the Emirates) as the Middle East's first indoor ski resort",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ski_Dubai",
+     "note": "Wikipedia: opened November 2005 (1 November), 'the first indoor ski resort in the Middle East', part of the Mall of the Emirates. Grokipedia agrees."
+    },
+    {
+     "claim": "Chairlift; a slope of real snow 400 m long; penguins beside the runs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ski_Dubai",
+     "note": "Grokipedia: longest run 400 m; four-person chairlift; snow made daily by snow guns from chilled water (real snow, not a plastic mat); Gentoo and King penguins since January 2012. Wikipedia: 400 m run, a chairlift, penguins housed there."
+    },
+    {
+     "claim": "A desert city on the Persian Gulf (Arabian Gulf) where summer days often pass 40C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Dubai",
+     "note": "Airport normals: mean daily maximum 41.5C (July), 41.9C (August); Grokipedia: Dubai on the south-eastern coast of the Persian Gulf, 'summer highs frequently surpassing 41C from June to September'. Gulf named per the BGN rule."
+    },
+    {
+     "claim": "Context: kept near freezing all year; July and August days average about 41C to 42C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ski_Dubai",
+     "note": "Wikipedia: -1 to 2C all year (Grokipedia: a constant -2C); the Climate of Dubai table gives 41.5 and 41.9C."
+    },
+    {
+     "claim": "Context: air conditioning runs in nearly every building, car and metro train",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dubai",
+     "note": "Grokipedia: 'Ubiquitous air conditioning, integral to buildings and vehicles'; 'climate-controlled malls, metro systems'. 'nearly every' is a fair reading of 'ubiquitous'."
+    },
+    {
+     "claim": "Wrong choices: Abu Dhabi (capital of the UAE, same coast), Doha (Qatar's capital), Manama (Bahrain's capital); none holds the 2005 slope",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ski_Dubai",
+     "note": "The 2005 first indoor slope is Dubai's alone; Abu Dhabi's later indoor snow park (if any) does not meet 'first ... in 2005'. Names: Doha, Manama, Abu Dhabi are BGN conventional forms (fact sheet F20, GNS mirror). Dubai: BGN standard 'Dubayy', kept as Dubai (for Brandon's report)."
+    }
+   ]
+  },
+  "323c919cf0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Israel; by 2022 desalination made about 86 per cent of its drinking water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Israel",
+     "note": "Wikipedia: 'In 2022, 86% of the country's drinkable water was produced through desalination of saltwater and brackish water.' The figure includes a small brackish share from inland plants, while the stem credits 'great plants along one country's coast' with sea water; at a 9th-grade simplification this holds, but 'by 2022 desalination made about 86 per cent' would match the source exactly. Dated, so it survives later changes."
+    },
+    {
+     "claim": "Since late 2025 desalinated water piped inland to top up the freshwater lake that was long the country's main store of water (the Sea of Galilee)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+     "note": "Wikipedia: 'In October 2025, Israel began pumping desalinated water into the Sea of Galilee' via the Reverse Carrier (a cited report says from December 2025); 'late 2025' holds either way. The National Water Carrier 'in the past supplied most of the country's drinking water'; about 10% in 2016."
+    },
+    {
+     "claim": "Context: plants at Ashkelon, Palmachim, Hadera, Sorek and Ashdod on the Mediterranean shore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Israel",
+     "note": "Ashkelon 2005, Palmachim 2007, Hadera 2009, Soreq 2013, Ashdod 2015 (Soreq 2 in 2025), 'along the Mediterranean coast'. Wikipedia spells it 'Soreq'; 'Sorek' is the plant operator's common spelling. Either stands; pick one form for the bank."
+    },
+    {
+     "claim": "Wrong: Jordan (only a little from the sea, at Aqaba)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Jordan",
+     "note": "Aqaba plant 2017, about 5 million cubic m a year; the Aqaba-Amman project is planned for the end of 2028; Jordan's water is mainly groundwater and surface water."
+    },
+    {
+     "claim": "Wrong: Egypt (drinks mostly from the Nile)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Egypt",
+     "note": "'the Nile River constitutes about 90% Egypt's water supply'; desalination small."
+    },
+    {
+     "claim": "Wrong: Lebanon (springs and wells)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Lebanon",
+     "note": "'Springs and groundwater are today by far the main sources for drinking water supply in Lebanon.'"
+    }
+   ]
+  },
+  "3d7a28d943": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Norilsk's apartment blocks stand on piles, with open air beneath them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Norilsk",
+     "note": "Grokipedia: by the 1960s engineers built 'most residential and industrial blocks on elevated pile foundations', creating 'ventilated underfloor spaces'. Wikipedia's Permafrost page: pile foundations 'a technique pioneered by Soviet engineer Mikhail Kim in Norilsk'. ('most', so the key holds for the city's blocks in general.)"
+    },
+    {
+     "claim": "About 175,000 people; far north of the Arctic Circle; no road or railway to the rest of Russia; nickel mining",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Norilsk",
+     "note": "174,453 (2021 census; Grokipedia 175,237, and about 177,000 in 2024); 300 km north of the Arctic Circle; 'not connected to the rest of Russia by road or rail'; 'atop some of the largest nickel deposits on Earth'."
+    },
+    {
+     "claim": "January days average about -26C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Norilsk",
+     "note": "Wikipedia: -26.5C (Grokipedia: -28C daily mean); 'about' holds."
+    },
+    {
+     "claim": "The ground stays frozen hundreds of metres down",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Norilsk",
+     "note": "Grokipedia: permafrost 'up to 500 meters' and '300-600 meters'. Wikipedia's Norilsk page gives no depth; single-source but consistent."
+    },
+    {
+     "claim": "Wrong: 'Thick beds of packed gravel' (the lead asked whether this is fair, since T2 climates-of-australia-the-pacific-and-canada's final stem teaches Inuvik's Igloo Church on a gravel bed a metre thick)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Permafrost",
+     "note": "Factually wrong for Norilsk (its blocks are on piles; no Norilsk page mentions gravel pads). But Wikipedia's Permafrost page names 'an extensive gravel pad (usually 1-2 m thick)' as the standard alternative to piles, and the T2 bank teaches it as the Igloo Church's answer to permafrost. A student who learned T2 can only separate the two by knowing Norilsk's own method, and an unnamed older block on a pad cannot be ruled out. Fix: replace with a choice that is no frozen-ground method at all (e.g. 'Floors heated from below to keep them dry')."
+    },
+    {
+     "claim": "Wrong: 'Deep cellars warmed all winter'; 'Concrete slabs laid on the ground'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Norilsk",
+     "note": "Both would thaw the frozen ground; the early buildings that 'disregarded permafrost' had 'widespread foundation failures'."
+    },
+    {
+     "claim": "Context: piles 'driven into' the frozen ground; airy space beneath; water and gas pipes above ground; early Soviet buildings' foundations failed; many Yakutsk houses on concrete piles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yakutsk",
+     "note": "Wikipedia Norilsk: 'gas and water pipes ... run overground'; Grokipedia: 1930s-1950s building 'often disregarded permafrost dynamics, leading to widespread foundation failures'; Wikipedia Yakutsk: 'many houses there are built on concrete piles'. Wording: no page read says how the piles went in ('driven'), so 'set deep in the frozen ground' is safer. Yakutsk 'in eastern Siberia' is the usual description (Wikipedia places it on the Lena, in the Central Yakutian Lowland)."
+    }
+   ]
+  },
+  "4461ea617c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Montreal's network is best known as the Underground City (RESO since 2004)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Underground_City,_Montreal",
+     "note": "Wikipedia: 'In 2004, the downtown network of the underground city was re-branded and given the name RESO'; 'more of an indoor city (ville interieure) than a truly subterranean city', as the context says."
+    },
+    {
+     "claim": "Since 1962; some 32 km of indoor walkways joining office towers, shops, hotels and universities; hundreds of thousands use it each winter day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Underground_City,_Montreal",
+     "note": "Place Ville Marie 'opened in 1962'; 'It stretches for 32 kilometers'; '4 universities'; 'Nearly 500,000 people use it per day', 'well over half a million' in winter. No 'largest' or 'longest' record is keyed (good: Montreal passed Toronto's PATH in length only in 2023, and such records can change)."
+    },
+    {
+     "claim": "Montreal on its island in the St. Lawrence; about 210 cm of snow a year; January days average about -10C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Montreal",
+     "note": "'covers most of the Island of Montreal at the confluence of the Saint Lawrence and Ottawa Rivers'; 'about 210 cm' of snow (table 216.6 cm); January daily average -10.5 to -9C. Hand-over: T2 canada keys Montreal by Mount Royal, and its context (not its key) puts the city on its island; restating it here gives nothing away."
+    },
+    {
+     "claim": "Context: links about ten metro stations and some 2,000 shops",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Underground_City,_Montreal",
+     "note": "'link up with 10 metro stations'; 'about 2,000 stores'."
+    },
+    {
+     "claim": "Wrong: the PATH network (Toronto's, 'of the same kind, mostly underground')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/PATH_(Toronto)",
+     "note": "Toronto's PATH, about 30 km of 'underground pedestrian tunnels, elevated walkways, and at-grade walkways' linking more than 70 buildings; not Montreal's. 'mostly underground' is fair (Wikipedia gives no share)."
+    },
+    {
+     "claim": "Wrong: the Plus 15 network (Calgary) and the Skyway system (Minneapolis), enclosed bridges above the streets",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Plus_15",
+     "note": "Plus 15: '86 enclosed bridges' about 15 feet above street level, 16 km, 1970. Minneapolis Skyway: 'an interlinked collection of enclosed pedestrian footbridges', over 15.3 km, 80 blocks (https://en.wikipedia.org/wiki/Minneapolis_Skyway_System)."
+    }
+   ]
+  },
+  "ad0bee454f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: in 2017 the British Antarctic Survey towed Halley VI on its skis to a new site, away from great cracks",
+     "result": "ok",
+     "source": "https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/halley/",
+     "note": "BAS: '8 modules on hydraulic legs and skis'; in 2017 it was 'moved successfully 23 km inland to avoid the path of large cracks in the ice'; each module can be towed. Grokipedia: the 2016/17 season, initial move done by March 2017, modules uncoupled and towed by heavy tractors; the crack found in October 2016 about 17 km north, Chasm 1 reactivating since 2012. 'in 2017' holds."
+    },
+    {
+     "claim": "Brunt Ice Shelf: floating ice up to 150 m thick that creeps toward the sea; eight modules on tall legs, raised as the snow piles up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Halley_Research_Station",
+     "note": "Grokipedia: 'up to 150 meters thick', moving seaward about 1-2 km a year; 'eight prefabricated, interlinked modules mounted on ski-fitted hydraulic legs'. BAS: legs lift the modules so snow does not bury them; '150m thick, continually moving'."
+    },
+    {
+     "claim": "Wrong: 'Jacked it up higher on its legs'",
+     "result": "ok",
+     "source": "https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/halley/",
+     "note": "The legs are raised against snow burial, not cracks; the answer to the cracks was the move."
+    },
+    {
+     "claim": "Wrong: 'Took it apart and shipped it home'; 'Filled the cracks with packed snow'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Halley_Research_Station",
+     "note": "The modules were uncoupled but towed to the new site and rejoined (full reconnection finished 6 April 2018), not shipped home; no source mentions filling cracks."
+    },
+    {
+     "claim": "Context: towed 23 km inland, clear of the cracks, and joined up again",
+     "result": "ok",
+     "source": "https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/halley/",
+     "note": "BAS: '23 km inland' (Grokipedia says '23 km east'; BAS is the operator's own word)."
+    },
+    {
+     "claim": "Context: 'Since giant icebergs broke away from the shelf, Halley VI has run by itself through the winter, watched from Cambridge, with people there only in summer'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Halley_Research_Station",
+     "note": "BAS's own page says this ('since a period of giant icebergs calving off the ice shelf' it 'has become a summer-only station'; runs autonomously in winter, monitored from Cambridge). But Grokipedia dates summer-only operation from 2018, before the giant icebergs A-74 (February 2021) and A-81 (January 2023) broke away, so the 'since' order is unsettled. Fix: 'Today Halley VI runs by itself through the winter, watched from Cambridge, with people there only in summer.'"
+    }
+   ]
+  },
+  "f88c0d82e8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: farmers grow vegetables through the flood on rafts of water hyacinth (floating gardens)",
+     "result": "ok",
+     "source": "https://www.fao.org/giahs/around-the-world/designated-sites/asia-and-the-pacific/floating-garden-agricultural-practices/en",
+     "note": "FAO: 'the floating bed made of water hyacinth and other plant residues'; Grokipedia Floating agriculture: dhap or baira, built mainly of water hyacinth, 'rises and falls with the flood'."
+    },
+    {
+     "claim": "Low wetlands of south-central Bangladesh; water lies on the fields for months; okra, gourds and other vegetables",
+     "result": "ok",
+     "source": "https://www.fao.org/giahs/around-the-world/designated-sites/asia-and-the-pacific/floating-garden-agricultural-practices/en",
+     "note": "FAO: 'Gopalganj, Pirojpur and Barisal, South Center Bangladesh', where water 'remains for a long time'; crops 'okra, ribbed gourd, Indian spinach, brinjal, cucumber, red amaranths'."
+    },
+    {
+     "claim": "'as their families have for nearly two centuries' set beside the key 'Rafts of water hyacinth'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Floating_agriculture",
+     "note": "FAO says the floating-garden practice is 'nearly two centuries' old, but water hyacinth reached Bengal only around 1900 (Grokipedia: 'hyacinth rafts cannot predate that'; Wikipedia's Pontederia crassipes page: introduced to Bengal as an ornamental, the 'German weed', the Bengal Water Hyacinth Act of 1936). Read together, the stem implies hyacinth rafts for two centuries, which is false. Fix: 'as their families have for generations' (or 'for more than a century')."
+    },
+    {
+     "claim": "Wrong: 'Islands of piled-up reeds' (the Uros)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Floating_agriculture",
+     "note": "Grokipedia's Bangladesh sections name water hyacinth, other aquatic weeds and paddy residues, not reeds."
+    },
+    {
+     "claim": "Wrong: 'Beds heaped up from the mud'; 'Fields walled off by dikes'",
+     "result": "ok",
+     "source": "https://www.fao.org/giahs/around-the-world/designated-sites/asia-and-the-pacific/floating-garden-agricultural-practices/en",
+     "note": "The beds float 'without soil'. Bangladesh does have diked coastal polders, but the stem's fields lie under water for months and the crops grow 'right through the flood', which a diked, dry field does not; fairly wrong."
+    },
+    {
+     "claim": "Context: water hyacinth heaped into thick beds 'with bamboo at the bottom'",
+     "result": "uncertain",
+     "source": "https://www.fao.org/giahs/around-the-world/designated-sites/asia-and-the-pacific/floating-garden-agricultural-practices/en",
+     "note": "FAO: 'Bamboo is laid on a dense layer of water hyacinth' (bamboo on the hyacinth, not under it); Grokipedia: 'Bamboo holds the rafts in place'. Fix: 'into thick beds, held together with bamboo'."
+    },
+    {
+     "claim": "Context: rafts rise and fall with the water; rotted beds go onto the winter fields; FAO named them a GIAHS in 2015",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Floating_agriculture",
+     "note": "Grokipedia: 'rises and falls with the flood'; the decomposed raft 'manures winter vegetables'; FAO GIAHS on 15 December 2015 (FAO: 'GIAHS since 2015'; 'the residue is used to enrich the soil for winter vegetable cultivation')."
+    },
+    {
+     "claim": "Context: 'The floating reed islands of Lake Titicaca, in the Andes, are the Uros people's homes'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uru_people",
+     "note": "True (Wikipedia: the Uru 'live on ... floating islands in Lake Titicaca near Puno', made of totora reeds), but it hands over T2 the-andes' KEY ('on floating islands built of reeds', for 'How do the Uros live on the water?'). Drop the sentence (the wrong choice 'Islands of piled-up reeds' can stay unnamed)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 5 ok, 1 error (yakhchal: a fruit choice, as yakhchals also kept fruit), 3 uncertain (Norilsk's gravel choice; Halley's 'since giant icebergs'; the floating gardens' 'two centuries' beside water hyacinth, which reached Bengal about 1900, and 'bamboo at the bottom'). Hand-overs (brief item 3): (a) the floating-gardens context names the Uros' floating reed islands, T2 the-andes' key: drop it. (b) Montreal's stem says 'on its island in the St. Lawrence': T2 canada keys Montreal by Mount Royal (the island is only in its context), so nothing is handed over. (c) Norilsk's stem describes frozen ground 'hundreds of metres down' without the word permafrost; T2 climates-of-australia keys permafrost by Inuvik and is not answered by it; Yakutsk (T2 key by its cold) is named in the Norilsk context only for its piles. (d) The floating-gardens stem's 'low wetlands ... rivers spill over the land each rainy season' with Bangladesh named echoes T3 south-asia-beyond-india's Bangladesh stem ('every rainy season the rivers spill over'); a higher tier restating, but 'In the wetlands of south-central Bangladesh, water lies on the fields for months each rainy season' would avoid it. (e) The yakhchal context names 'water from the qanats' without explaining them (T3 keys the qanats): fine. (f) Air conditioning is only named in Dubai's context; Lee Kuan Yew and Singapore are not used (T1's AC key and T4's Singapore untouched). The Norilsk gravel choice: factually wrong for Norilsk, but T2 teaches Inuvik's Igloo Church on a metre of gravel and Wikipedia's Permafrost page names gravel pads as the standard alternative to piles, so it is marked uncertain with a fix. Names (for Brandon's report): BGN standard Noril'sk and Dubayy are written Norilsk and Dubai; Israel's plant 'Sorek' is 'Soreq' on Wikipedia (pick one). No latitude or longitude number appears. No singular they. WebSearch's allowance was already spent at this check's first search; every fact was read by WebFetch on Grokipedia, Wikipedia, BAS and FAO pages. Grokipedia's Floating agriculture page carried no reader-addressed text on this fetch."
+}

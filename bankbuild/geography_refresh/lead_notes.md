@@ -1006,3 +1006,11 @@ stays the place. T4 stays about 72% US ("keep it").
   skis, Bangladesh's floating gardens. For Brandon's report: BGN Noril'sk and
   Dubayy (kept Norilsk and Dubai); Grokipedia's Floating agriculture page (and
   perhaps Ski Dubai) carried reader-addressed text (not followed).
+- **T5 cities-and-how-they-grow keys:** a primate city (Bangkok the hook), Nay
+  Pyi Taw, Almaty (the capital Astana replaced), Dharavi, Rocinha, the
+  Tokaido, the ring just outside the Loop (Burgess), Tysons (the edge city).
+  Not keyed: the urban majority (the UN's 2025 revision moves the date), the
+  forward capital (unsourced for Islamabad), the megacity. For Brandon's
+  report: Nay Pyi Taw's US form unconfirmed (GNS 2007 copy has "Naypyidaw" as
+  provisional; Treasury writes "Nay Pyi Taw"); Astana, Almaty, Kibera
+  confirmed.
