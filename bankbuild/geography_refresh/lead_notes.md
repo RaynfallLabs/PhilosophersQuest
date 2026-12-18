@@ -905,3 +905,11 @@ stays the place. T4 stays about 72% US ("keep it").
   Timor) (ASEAN's eleventh). T1 wonders' Hadrian line changed to "northern
   Britain" (context and card; b910 re-scored and saved). Grokipedia's
   Timor-Leste page carried reader-addressed text (not followed).
+- **Revise list for chokepoints / country shapes / contested (judge):**
+  chokepoints: the Dover question re-asked (common sense gives one-way lanes;
+  no dead choice); Hormuz says nothing of 2026; the Lombok key stands but the
+  stem names no Wallace Line (animal's lane). Country shapes: the fact-check's
+  items; a shape term keyed only if a source defines it (else none). Contested:
+  the Radcliffe Line wrong choice's context fixed for Bengal (now Bangladesh's
+  border); the Spratly stem attributes building to China and Vietnam both (or
+  names no builder).

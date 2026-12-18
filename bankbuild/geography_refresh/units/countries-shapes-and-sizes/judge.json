@@ -1,0 +1,140 @@
+{
+ "unit": "countries-shapes-and-sizes",
+ "questions": {
+  "d2f1ebd6f3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "176 and 246 are arbitrary; a player who knows 'about 195 countries' lands on 193 as the only choice near it. That is the knowledge, so it passes, but nearer real figures would test it harder.",
+     "fix": "Optional: replace 176 with 192 (the count from 2006 to 2011, before South Sudan joined) and keep 211 and 246, or 211 and 195 if the lead wants the member-versus-observer trap."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "Palestine is called an 'observer state' and counted in 'the usual count of about 195'; that is the UN's own classification and the scope's wording, and the stem sets it at the UN, so it reads as attributed. Kosovo is worded without a verdict; Taiwan is not named.",
+     "fix": "Optional: 'the two states the UN lists as observers, the Holy See (Vatican City) and the State of Palestine'."
+    }
+   ]
+  },
+  "5d52e5735a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'the land is now Namibia's Zambezi Region': the strip is divided between the Kavango East and Zambezi regions (fact-check error).",
+     "fix": "'...and most of it is now Namibia's Zambezi Region.'"
+    }
+   ]
+  },
+  "869c4b86f4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'even now no usable road crosses the corridor into China' is out of date (Afghanistan opened a 121 km road through the corridor to Xinjiang on 4 October 2026, fact-check) and 'even now' dates the bank either way.",
+     "fix": "End the context at '...among what are now four countries.'"
+    }
+   ]
+  },
+  "a8555848a0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The stem names the Fergana Valley, whose key fact at T3 (the-silk-road-lands) is that Uzbekistan, Kyrgyzstan and Tajikistan each hold part of it; a player who learned it strikes Kazakhstan at once. The lead's note: the stem must not lean on the valley's clue.",
+     "fix": "'Suppose you look at a map of Central Asia. In a valley on the northern slopes of high mountains, where a river comes down toward a broad farming plain, a district of about 80,000 people is ringed on every side by one neighbouring country, yet it wears the colour of a different country, and almost all of its people are Tajiks. Which country does the district belong to?'"
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'the Alay Mountains' is not a US government form: the GNS mirror gives Alayskiy Khrebet as the standard name and 'Alai Mountains' only as a variant; the lead's rule leaves unconfirmed names out.",
+     "fix": "Leave the range unnamed (as in the fix above), and report the Alay to Brandon with T3's 'Alay range'."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Soviet planners drew these lines in the 1920s' is contested (Grokipedia 1924-25; Wikipedia: the district created in 1955), and 'when all three lands lay inside one country' hands over T3's three-country fact.",
+     "fix": "'Soviet planners drew these lines when the lands on both sides lay inside the Soviet Union, and Sokh is one of a few pockets of Uzbekistan inside Kyrgyzstan.'"
+    }
+   ]
+  },
+  "4869b1fe15": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "12416c7118": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context restates two T2 keys: Tuvalu as nine low coral islands of about 26 square km with Samoa's islands high and volcanic (T2 new-zealand-and-the-pacific-islands), and Vatican City and Monaco as the two smallest countries (T2 southern-europe's Vatican key and its context). The lead's note asks for both to go.",
+     "fix": "'Nauru, just south of the equator, has a mined-out plateau, called Topside, that covers most of the island. Tuvalu, about 26 square km, is a little larger, Tonga is a group of many islands, and Samoa's islands are far larger and higher.'"
+    }
+   ]
+  },
+  "935d75142b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Stem: 'offshore oil fields that by some estimates yield close to 60 per cent of its country's oil' gives a peak-period share in the present tense; the share today is much lower (fact-check error).",
+     "fix": "'...has offshore oil fields that at their peak yielded, by some estimates, as much as 60 per cent of its country's oil.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The honest mix-up (M6: Cabinda belongs to its northern neighbour) is not among the choices; Cameroon is the weakest choice, far from the Congo's mouth.",
+     "fix": "Optional: replace 'Cameroon' with 'the Republic of the Congo' (it borders Cabinda on the north; the context already says so)."
+    }
+   ]
+  },
+  "022b97db7b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Stem: 'more than 200 islands': the sources disagree (Wikipedia 126; Grokipedia 126 in one place, over 200 in another).",
+     "fix": "'The Dahlak Archipelago, more than a hundred islands, lies in the Red Sea off the old port of Massawa.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Ethiopia now sends over 95 per cent of its foreign trade through the port of Djibouti' is a 2016 figure told as 'now'.",
+     "fix": "'...and Ethiopia sends most of its foreign trade through the port of Djibouti, independent from France since 1977.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'when their country went' reads oddly.",
+     "fix": "'and when their country left, Ethiopia was left with no coast at all' (or 'when it went its own way')."
+    }
+   ]
+  },
+  "0e07a5da86": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Burma (Myanmar)' is the only bracketed choice among three plain names, so it stands out as the odd one (the lead's rule: a bracketed name never stands alone among plain choices).",
+     "fix": "Replace it with a plain-named coastal country: 'Cambodia' (Laos has no coast, which the stem's railway along the coast would rule out)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'the Truong Son mountains': the BGN's conventional English name is the Annamite Mountains, which by the lead's naming rule stands alone.",
+     "fix": "'At its narrow waist the country lies between the South China Sea and the Annamite Mountains, along which runs the border with Laos.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 revise, 2 ok, 0 drop; 0 high, 11 medium (most are the fact-check's and the lead's items). The scope's core idea, the shapes geographers name, is taught only in plain words: no question names compact, fragmented or perforated, though F5 (LibreTexts) does define compact and fragmented with Indonesia and the Philippines as examples. If a slot opens, a fragmented-state question (by a country other than Indonesia, whose island count is T3's) would cover the gap. Two salients (Caprivi, Wakhan) and two exclaves (Sokh, Cabinda) are four different places and facts, so no answer or fact is keyed twice. Uzbekistan is keyed here (Sokh) and named in the Liechtenstein stem; T2 russia-and-its-neighbours, still unbuilt, must not key it by being doubly landlocked. Framing: Kosovo and Palestine are worded without a verdict, Taiwan is not named or implied, South Sudan appears only in a context and is never called the newest. Ruling 4: no latitude or longitude number. No singular they."
+}
