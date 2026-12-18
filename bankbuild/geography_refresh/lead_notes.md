@@ -1159,3 +1159,18 @@ stays the place. T4 stays about 72% US ("keep it").
   the Zeravshan (T3), the Trans-Siberian's lights (T3), the Baltic at St.
   Petersburg, Uzbekistan doubly landlocked and Sokh (T5), Almaty to Astana
   (T5), "most time zones" (France, T5).
+- b935 and b936 read and saved (living-with-hard-climates, cities,
+  languages, faiths, farming, industry): full coverage. b936's packet was
+  rebuilt after the HDI restem and its card's hash re-keyed (3d2be47dfb ->
+  dbb594253f).
+- Fact-check (time zones / maps as arguments): Nepal's clock line "through
+  Gauri Sankar"; France's count without "all" (Adélie Land makes 13); the
+  South Pole context drops grid north (T3 key). maps-as-arguments, for its
+  revise: McArthur's note "declares", not "ends" (it goes on "Long live
+  Australia, rulers of the Universe"); the IHO agreed in 2020 to develop the
+  numbered standard and adopted it in April 2026 (reword the stem). For
+  Brandon's report: BGN conventional names Andalusia, Catalonia, the Balearic
+  Islands confirmed.
+- where-the-worlds-people-live (T2) brief steered off: the density map type
+  (T2), the Netherlands below sea level (T1), Mexico City (T1), Brasília (T2),
+  Italians in Buenos Aires (La Boca's card names the Genoese), Monaco (T2).

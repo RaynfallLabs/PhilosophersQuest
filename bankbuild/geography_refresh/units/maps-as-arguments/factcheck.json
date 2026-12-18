@@ -1,0 +1,345 @@
+{
+ "unit": "maps-as-arguments",
+ "questions": {
+  "feefb42f70": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the class breaks (the values where one shade turns to the next) make the same figures look different",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Choropleth_map ; https://en.wikipedia.org/wiki/Choropleth_map",
+     "note": "Grokipedia: 'shifting class thresholds may exaggerate gradients or mask transitions'."
+    },
+    {
+     "claim": "Wrong choices: projection, printing scale, the state at the centre do not change which shade a state gets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Choropleth_map",
+     "note": "Same figure, same five shades: only the breaks can move states between classes."
+    },
+    {
+     "claim": "Florida, the Sunshine State, has long drawn retirees from the colder North",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Florida",
+     "note": "Hook only; no record claimed (Maine, not Florida, has the highest share aged 65+, and the stem does not say otherwise)."
+    },
+    {
+     "claim": "Context: Mark Monmonier, a geographer at Syracuse University; How to Lie with Maps (1991); every map one of many possible stories",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/How_to_Lie_with_Maps ; https://en.wikipedia.org/wiki/Mark_Monmonier ; https://press.uchicago.edu/ucp/books/book/chicago/H/bo27400568.html",
+     "note": "Chicago, 1991; Syracuse's Maxwell School from 1973, Distinguished Professor Emeritus since 2021 ('of Syracuse University' would be exact). Publisher: 'every map inevitably presents only one of many possible stories about the places it depicts' (paraphrased, not quoted, in the context). The book gives 'particular attention to choropleth maps and how they can be misleading'; its chapter 11 is 'Data Maps: A Thicket of Thorny Choices'."
+    },
+    {
+     "claim": "Overlap: T2 maps-that-show-one-theme keys the choropleth's one colour per state (Anchorage); T5 map-projections keys the projections",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/maps-that-show-one-theme/final.json",
+     "note": "Class breaks are a new key; neither unit's context names them."
+    }
+   ]
+  },
+  "1e8b3e9dec": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: McArthur's map puts south at the top",
+     "result": "ok",
+     "source": "https://mapdesign.icaci.org/2014/02/mapcarte-38365-mcarthurs-universal-corrective-map-of-the-world-stuart-mcarthur-1979/ ; https://en.wikipedia.org/wiki/South-up_map_orientation",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: east, west, north at the top",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South-up_map_orientation",
+     "note": ""
+    },
+    {
+     "claim": "21-year-old Australian student at the University of Melbourne; launched on Australia Day 1979; Australia close to the centre of the page",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South-up_map_orientation ; https://mapdesign.icaci.org/2014/02/mapcarte-38365-mcarthurs-universal-corrective-map-of-the-world-stuart-mcarthur-1979/",
+     "note": "Wikipedia: 'twenty-one year old'; MapCarte: 'while at Melbourne University', launched 'on Australia day in 1979', Australia at 'just about the visual centre of the page'. The title in single quotes omits the leading 'McArthur's' of the full title, harmless."
+    },
+    {
+     "claim": "Context: first such map at 12, the teacher told him to redo it the right way up; teased by American friends as an exchange student in Japan for coming from 'the bottom of the world'",
+     "result": "ok",
+     "source": "https://mapdesign.icaci.org/2014/02/mapcarte-38365-mcarthurs-universal-corrective-map-of-the-world-stuart-mcarthur-1979/",
+     "note": "MapCarte: friends from the USA called him a boy from 'the bottom of the world' (at 15, per Wikipedia)."
+    },
+    {
+     "claim": "Context: 'the map's printed note ENDS \"South lives. South dominates.\"'",
+     "result": "error",
+     "source": "https://mapdesign.icaci.org/2014/02/mapcarte-38365-mcarthurs-universal-corrective-map-of-the-world-stuart-mcarthur-1979/",
+     "note": "The note's last words are 'South lives. South dominates. Long live Australia, rulers of the Universe', so the quoted words are not its end. Fix: 'the map's printed note declares \"South lives. South dominates.\"' (or quote the whole closing line)."
+    },
+    {
+     "claim": "Context: European maps north up with Greenwich at the centre, North American ones centred on the Americas: habits, not rules of nature",
+     "result": "ok",
+     "source": "https://mapdesign.icaci.org/2014/02/mapcarte-38365-mcarthurs-universal-corrective-map-of-the-world-stuart-mcarthur-1979/",
+     "note": "MapCarte: no particular reason beyond familiarity. Not al-Idrisi's map (T4's planned key): not named here."
+    }
+   ]
+  },
+  "12350da7b8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Rose draws Russia as a giant octopus",
+     "result": "ok",
+     "source": "https://barronmaps.blog/politics-personified-fred-w-rose-and-serio-comic-maps-1877-1880-part-1/ ; https://en.wikipedia.org/wiki/Cartographic_propaganda",
+     "note": "York Herald, 7 June 1877: Russia an octopus 'extending its arms in every direction'. (Grokipedia has no page for the map or Rose.)"
+    },
+    {
+     "claim": "Wrong choices: bear, two-headed eagle, spider",
+     "result": "ok",
+     "source": "https://barronmaps.blog/politics-personified-fred-w-rose-and-serio-comic-maps-1877-1880-part-1/",
+     "note": "Familiar Russian emblems, none Rose's figure for Russia."
+    },
+    {
+     "claim": "Title 'Serio-Comic War Map for the Year 1877'; the rage of London's print shops as war broke out between Russia and the Ottoman Empire",
+     "result": "ok",
+     "source": "https://barronmaps.blog/politics-personified-fred-w-rose-and-serio-comic-maps-1877-1880-part-1/",
+     "note": "Published by G. W. Bacon & Co. 'soon after the final outbreak of War between Russia and Turkey in April 1877'; York Herald: 'the rage of the print sellers' shops in London'."
+    },
+    {
+     "claim": "Italy a girl on skates; Spain a young king lying at his ease",
+     "result": "ok",
+     "source": "https://barronmaps.blog/politics-personified-fred-w-rose-and-serio-comic-maps-1877-1880-part-1/",
+     "note": "'a girl rinking, with a dangling Pope as a puppet'; 'a young King recumbent'."
+    },
+    {
+     "claim": "Context: arms gripping the Ottoman figure's foot in Europe and its head in Asia; Greece a crab on the Ottoman's skirts; Rose wanted Britain to stand by Turkey; copies as far as Persia",
+     "result": "ok",
+     "source": "https://barronmaps.blog/politics-personified-fred-w-rose-and-serio-comic-maps-1877-1880-part-1/",
+     "note": "One figure ('a full-dressed Oriental'): 'the foot of the figure representing Turkey in Europe' and 'the head as representing Turkey in Asia'; Rose 'a dyed-in-the-wool Tory', the Tory line being to support Turkey; Danish, Swedish, Dutch, Portuguese, Spanish, American, Italian, French and Persian editions."
+    },
+    {
+     "claim": "Context: a French map of 1917 made Prussia the octopus; a Vichy poster of 1942 gave it Churchill's face",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cartographic_propaganda",
+     "note": "History keys the Crimean War (Balaclava, Nightingale), not the war of 1877: no overlap."
+    }
+   ]
+  },
+  "d7fa732fd9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Pink Map's band joined Angola and Mozambique",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pink_Map ; https://en.wikipedia.org/wiki/Pink_Map",
+     "note": "Grokipedia: 'linking its existing colonies of Angola on the Atlantic coast to Mozambique on the Indian Ocean'."
+    },
+    {
+     "claim": "Wrong choices with Namibia or Tanzania",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pink_Map",
+     "note": "The claim took in today's Zimbabwe, Zambia and Malawi; Namibia (German South West Africa) and Tanzania (German East Africa) lay outside it. Each fairly wrong."
+    },
+    {
+     "claim": "A Portuguesa began in 1890 as a protest march after Portugal gave way to the British ultimatum",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/A_Portuguesa",
+     "note": "Keil wrote it after the ultimatum was accepted, as 'a patriotic protest march'; anthem from 1910/1911."
+    },
+    {
+     "claim": "Portugal's foreign minister showed the claims on the Pink Map, Atlantic to Indian Ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pink_Map",
+     "note": "Foreign Minister Barros Gomes; prepared 1885, annexed to the 1886 treaties (no date in the stem). Grokipedia garbles his name; Wikipedia's form is the one to follow if he is ever named."
+    },
+    {
+     "claim": "Context: most of Zimbabwe, much of Zambia and Malawi; crossed Britain's Cape-to-Cairo dream; treaty signed in Lisbon in 1891 ended the claim",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pink_Map ; https://grokipedia.com/page/Pink_Map",
+     "note": "Ultimatum 11 January 1890 (Salisbury); Anglo-Portuguese treaty signed in Lisbon 11 June 1891. The Cape-to-Cairo idea was Johnston's (1888), taken up by Rhodes. History keys the Scramble (the Berlin Conference, effective occupation, Leopold's Congo, Ethiopia and Liberia), none of them here."
+    }
+   ]
+  },
+  "8b346a19e6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: on a cartogram by people, Montana and Rhode Island come out about the same size",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": "2020 census: Montana 1,084,225, Rhode Island 1,097,379. Latest estimate (1 July 2026): Montana 1,149,584, Rhode Island 1,116,098, about 3% apart. Survives later counts. By electoral votes too, each has 4."
+    },
+    {
+     "claim": "Wrong choices: three, ten, forty times as big",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+     "note": ""
+    },
+    {
+     "claim": "Big Sky Country for its wide views; northern Rocky Mountains to the plains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montana",
+     "note": "'expansive vistas'; 'primarily encompassing the Northern Rocky Mountains and adjacent plains'."
+    },
+    {
+     "claim": "About 140 times as much land as Rhode Island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+     "note": "Land: 145,546 against 1,034 square miles, 140.8 times. The stem does not call Rhode Island the smallest (T1's key)."
+    },
+    {
+     "claim": "Context: about 1.1 million each (2020 figures); area weights land, cartogram weights people; each a choice of display",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Choropleth_map",
+     "note": "No party, no verdict, as the framing asks."
+    }
+   ]
+  },
+  "1160eec8ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the view looks west across the Hudson River",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/View_of_the_World_from_9th_Avenue ; https://saulsteinbergfoundation.org/essay/view-of-the-world-from-9th-avenue/",
+     "note": "'a westward view from Ninth Avenue'; the Hudson labelled."
+    },
+    {
+     "claim": "Wrong choices: East River (Manhattan's east side), Harlem River (north-east), Delaware River (New Jersey-Pennsylvania)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/View_of_the_World_from_9th_Avenue",
+     "note": ""
+    },
+    {
+     "claim": "New Yorker cover of 29 March 1976; bottom half two avenues and a river; Chicago, Las Vegas and the country a thin strip; China, Japan, Russia low lumps past a narrow Pacific",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/View_of_the_World_from_9th_Avenue ; https://grokipedia.com/page/View_of_the_World_from_9th_Avenue",
+     "note": "Ninth and Tenth Avenues and the Hudson; Pacific 'only slightly wider than the Hudson' (Grokipedia says narrower): 'a narrow Pacific' holds under both."
+    },
+    {
+     "claim": "Context: 'Jersey' strip; Foundation calls it a parody of Manhattanites' provincial view beyond the Hudson; copied for San Francisco, Silicon Valley and more",
+     "result": "ok",
+     "source": "https://saulsteinbergfoundation.org/essay/view-of-the-world-from-9th-avenue/ ; https://grokipedia.com/page/View_of_the_World_from_9th_Avenue",
+     "note": "Foundation: 'A parody of Manhattanites' provincial perception of life beyond the Hudson River' (paraphrased, not quoted). Grokipedia: San Francisco (1978) and Silicon Valley (about 1984, 1986) versions. T1 the-northeast keys the Hudson by its source: a new fact here."
+    }
+   ]
+  },
+  "feb3324c51": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: to catch any rival who copied the map (a copyright trap)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agloe,_New_York ; https://grokipedia.com/page/Agloe,_New_York",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: an abandoned village, a planned town, a landmark for drivers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+     "note": "None was the purpose."
+    },
+    {
+     "claim": "On road maps for decades at a dirt-road crossing in the Catskills, near the Beaver Kill; no village there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agloe,_New_York ; https://grokipedia.com/page/Agloe,_New_York",
+     "note": "NY 206 and Morton Hill Road, Colchester, Delaware County, western Catskills, north of Roscoe; first map 1925, on maps into the 1990s. Wikipedia's coordinates put it about 3 to 4 km north of the Beaver Kill at Roscoe; Grokipedia: 'near the Beaverkill River'."
+    },
+    {
+     "claim": "Beaver Kill one of the most famous trout streams in the United States",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beaver_Kill",
+     "note": "'has long been celebrated as one of the most famous trout streams in the United States'. Name form: Wikipedia's GNIS link (record 969859) is titled 'Beaver Kill'; the live GNIS page would not render here, so the GNIS form is confirmed only through that link (for Brandon's report)."
+    },
+    {
+     "claim": "Otto Lindberg and Ernest Alpers of the General Drafting Company; the name from their initials",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agloe,_New_York ; https://grokipedia.com/page/Agloe,_New_York",
+     "note": "OGL and EA rearranged."
+    },
+    {
+     "claim": "Context: Rand McNally said it had the name from county records of a local business called Agloe, a store or a lodge by account; Paper Towns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Agloe,_New_York",
+     "note": "'Delaware County records showing a business named Agloe'; general store (Brown, Grokipedia) against Agloe Lodge (residents, Wikipedia): told as disputed and not keyed. John Green's Paper Towns (2008)."
+    }
+   ]
+  },
+  "5365208548": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: deep open sea, no land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia ; https://grokipedia.com/page/Sandy_Island,_New_Caledonia",
+     "note": "'The ocean floor didn't ever get shallower than 1300 metres'."
+    },
+    {
+     "claim": "Wrong choices: a reef just under the waves, a small sandbank, the island elsewhere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+     "note": "None was found."
+    },
+    {
+     "claim": "Long, thin island in the Coral Sea between Australia and New Caledonia; reported by a whaling ship in 1876; on charts and maps more than a century; on Google's maps in 2012",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sandy_Island,_New_Caledonia ; https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+     "note": "Charted about 24-25 km by 5 km in the eastern Coral Sea between the Chesterfield Islands and Nereus Reef, north-west of New Caledonia; the whaler Velocity, 1876; Admiralty charts 1895 and 1908."
+    },
+    {
+     "claim": "November 2012, Australian scientists aboard the Southern Surveyor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+     "note": "22 November 2012; University of Sydney team led by Maria Seton."
+    },
+    {
+     "claim": "Context: never shallower than about 1,300 m; France off its charts in 1974, Australia in 1985; Google and National Geographic took it off within days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+     "note": "Google removed it by 26 November (Grokipedia: 22 November), National Geographic on 29 November 2012."
+    }
+   ]
+  },
+  "4c5e6c6da8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: S-130 marks each sea by a number instead of a name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Japan_naming_dispute ; https://grokipedia.com/page/Sea_of_Japan_naming_dispute",
+     "note": "'a system of unique numerical identifiers for oceans and seas, instead of names' (the sea is Sea ID 55)."
+    },
+    {
+     "claim": "Wrong choices: both names, the oldest name, the name most maps use",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Japan_naming_dispute",
+     "note": "No name is used; none of the three holds."
+    },
+    {
+     "claim": "Stem: 'In 2020 the IHO AGREED ON a new digital standard'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Japan_naming_dispute ; https://grokipedia.com/page/Sea_of_Japan_naming_dispute",
+     "note": "In 2020 the IHO's 2nd Assembly decided to replace S-23's names with numbers and to DEVELOP S-130 (Grokipedia: 'approved the development'); Wikipedia says S-130 itself was adopted at the 4th Assembly in Monaco in April 2026. Fix: 'In 2020 the IHO's member states agreed that a new digital standard for the bounds of the world's seas would mark each sea in a new way. How?' (no year of adoption needed)."
+    },
+    {
+     "claim": "Names: Japan 'Sea of Japan', South Korea 'East Sea', North Korea 'East Sea of Korea'; US government maps follow the BGN's 'Sea of Japan'; each credited, the US name first, neither keyed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Japan_naming_dispute ; https://grokipedia.com/page/Sea_of_Japan_naming_dispute",
+     "note": "Grokipedia: the DPRK has used 'East Sea of Korea' since 1948 (Wikipedia writes 'Korean East Sea'). BGN: 'Sea of Japan' without qualification. Framing as the OPEN rule asks."
+    },
+    {
+     "claim": "Squid boats work the middle of the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Japan",
+     "note": "'Squid is mostly caught near the sea center'."
+    },
+    {
+     "claim": "Context: S-23 called it the Japan Sea from its first edition; National Geographic's conventional-name-first style; Virginia's textbook law",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sea_of_Japan_naming_dispute",
+     "note": "First edition 1929 (1928 elsewhere): no year in the context, fine. Virginia HB 11 of 2014: textbooks 'shall note that it is also referred to as the East Sea'."
+    },
+    {
+     "claim": "Context: the Persian Gulf (Arabian Gulf): Persian Gulf to Iran, Arabian Gulf to the Arab governments on its shores",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Persian_Gulf_naming_dispute",
+     "note": "Iran uses only 'Persian Gulf'; Arab governments 'Arabian Gulf' or 'The Gulf'; GNS conventional name 'Persian Gulf'; the May 2025 US idea was dropped, never formal. Written US name first, per the rule."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ruling 4: no latitude or longitude degree figure in any stem, choice or context. Taiwan named nowhere. No singular they. OPEN framing kept: the sea's three names each credited to its users, the US government's name first, none keyed; the election-map question names no party and gives no verdict. Hand-overs checked: T2 maps-that-show-one-theme (the choropleth's one colour per state), T5 map-projections (no projection keyed here), al-Idrisi (not named), T5 seeing-the-earth-from-above's south-up Blue Marble context (does not name McArthur); history keys the Crimean War (Balaclava, Nightingale) and the Scramble (Berlin Conference, Leopold, effective occupation, Ethiopia and Liberia), none of which this unit keys or names. No other unit or bank names McArthur, Rose's octopus, the Pink Map, Steinberg, Agloe, Sandy Island, cartograms, class breaks or S-130. For Brandon's report: GNIS 'Beaver Kill' confirmed only through Wikipedia's GNIS link (record 969859); the live GNIS page would not render. WebSearch's allowance was spent; every check used WebFetch on direct pages. Grokipedia pages read (Choropleth map, Montana, Pink Map, View of the World from 9th Avenue, Agloe, Sandy Island, Sea of Japan naming dispute): no AI-addressed instructions reported."
+}
