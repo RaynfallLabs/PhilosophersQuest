@@ -1,37 +1,34 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "f71a0fd4c9": {
+  "dec7f3c29a": {
    "fail": [],
    "warn": [
-    "answer_collision: Answer collides with 1 other question(s); top match idx=555 jaccard=1.00"
+    "length_parity: length_parity: max/min ratio 2.24 > 1.30"
    ],
    "info": [],
    "flag": []
   },
-  "e9dab85391": {
+  "d2354e1283": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.89 > 1.30",
-    "answer_collision: Answer collides with 1 other question(s); top match idx=557 jaccard=1.00",
+    "length_parity: length_parity: max/min ratio 1.83 > 1.30",
     "place_anchor_check: soft-warn: place_anchor_check: stem names \"Lake Michigan\" without geographic anchor"
    ],
    "info": [],
    "flag": []
   },
-  "655fef48d6": {
+  "d07b1d91c0": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.83 > 1.30"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
-  "b827dd365a": {
+  "2a7df7ac30": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.42 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.83 > 1.30"
    ],
    "info": [],
    "flag": []
@@ -44,7 +41,7 @@
    "info": [],
    "flag": []
   },
-  "5844f149b3": {
+  "f5d89f3905": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.25 > 1.30"
@@ -60,19 +57,23 @@
    "info": [],
    "flag": []
   },
-  "a8b6778deb": {
+  "feba715eb0": {
    "fail": [],
    "warn": [],
+   "info": [
+    "voice: long(72>70)"
+   ],
+   "flag": []
+  },
+  "87004b18ba": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
-  "3969ce8cea": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "b3210e4859": {
+  "2630a81088": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.85 > 1.30"
@@ -80,7 +81,7 @@
    "info": [],
    "flag": []
   },
-  "0ea0db38a7": {
+  "f2b10bd160": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.50 > 1.30"
