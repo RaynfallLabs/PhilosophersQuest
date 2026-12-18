@@ -808,3 +808,4 @@ stays the place. T4 stays about 72% US ("keep it").
   the Ordnance Survey's name (the forces' guns and supplies), sea level (the
   sea's average at Newlyn), the theodolite (trig pillars), equal height
   (contour lines, Schiehallion), a sheer cliff (Half Dome's contours).
+- **Revised T4 keys (12-17):** weather now keys Weedpatch Camp (not California) and the Wasatch Range (not City Creek); currents dropped the Canary map question (T3's context gives it away) and added a Brazil Current map question.

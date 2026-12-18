@@ -1,18 +1,22 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "5556b9088e": {
+  "5cb7d23adb": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.31 > 1.30"
+   ],
    "info": [
-    "voice: long(75>70)"
+    "voice: long(79>70)"
    ],
    "flag": []
   },
-  "b0f8984b5f": {
+  "5690e0fa2c": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.36 > 1.30"
+   ],
    "info": [],
    "flag": []
   },
@@ -24,54 +28,51 @@
    ],
    "flag": []
   },
-  "a30448ac1e": {
+  "5b4a9fc7e7": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.67 > 1.30",
-    "answer_collision: Answer collides with 1 other question(s); top match idx=26 jaccard=1.00"
+   "warn": [],
+   "info": [
+    "voice: long(79>70)"
    ],
-   "info": [],
    "flag": []
   },
-  "9f8dbf76a9": {
+  "cef5f20865": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.56 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
    ],
    "info": [
-    "voice: long(71>70)"
+    "voice: long(76>70)"
    ],
    "flag": []
   },
-  "c524191cac": {
+  "11bafb69f4": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.33 > 1.30"
    ],
    "info": [
-    "voice: long(82>70)"
+    "voice: long(74>70)"
    ],
    "flag": []
   },
-  "b442bddd5f": {
+  "d0dd585139": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
-   ],
-   "info": [],
-   "flag": []
-  },
-  "5875b6a624": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
-   ],
+   "warn": [],
    "info": [
     "voice: long(82>70)"
    ],
    "flag": []
   },
-  "71904dd6b9": {
+  "f85d32cd37": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 15.6% > 15%"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "23bff6956d": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.80 > 1.30"

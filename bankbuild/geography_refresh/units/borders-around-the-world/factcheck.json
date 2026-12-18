@@ -1,42 +1,362 @@
-{"unit": "borders-around-the-world",
+{
+ "unit": "borders-around-the-world",
  "questions": {
-  "110efc12cb": {"verdict": "ok", "checks": [
-   {"claim": "Key: Strasbourg faces Kehl across the Rhine, the France-Germany border", "result": "ok", "source": "https://grokipedia.com/page/Strasbourg", "note": "Grokipedia: the Rhine 'forms the border with Germany', Kehl across the river."},
-   {"claim": "Trams from Strasbourg cross a bridge over the Rhine into Kehl (line D, since 28 April 2017, Beatus Rhenanus Bridge; two more Kehl stops 2018)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Strasbourg_tramway", "note": ""},
-   {"claim": "A garden spreads over both banks (Jardin des Deux Rives, French and German sections)", "result": "ok", "source": "https://grokipedia.com/page/Strasbourg", "note": ""},
-   {"claim": "Official seat of the European Parliament", "result": "ok", "source": "https://grokipedia.com/page/Strasbourg", "note": ""},
-   {"claim": "Red sandstone cathedral, world's tallest building 1647 to 1874", "result": "ok", "source": "https://en.wikipedia.org/wiki/Strasbourg_Cathedral", "note": "Wikipedia: 'reddish-brown sandstone from the Vosges', tallest 1647-1874 (Grokipedia says pink sandstone and the same years). 'red sandstone' is a fair child-level word."},
-   {"claim": "Context: the Rhine is the border from the Swiss corner north to Lauterbourg", "result": "ok", "source": "https://en.wikipedia.org/wiki/France%E2%80%93Germany_border", "note": "Wikipedia: the southern section 'between Saint-Louis at the border with Switzerland and Lauterbourg' follows the Rhine."},
-   {"claim": "Wrong choices: Colmar joined to the Rhine only by a canal; Mulhouse on the Ill near the Swiss border; Metz on the Moselle in Lorraine; none faces Germany across the Rhine", "result": "ok", "source": "https://en.wikipedia.org/wiki/Colmar ; https://en.wikipedia.org/wiki/Mulhouse ; https://en.wikipedia.org/wiki/Metz", "note": "Colmar 'connected to the Rhine in the east by a canal'; Mulhouse on the Doller and the Ill, 'near the border with Switzerland and Germany'; Metz at the Moselle-Seille confluence, Lorraine. Mulhouse has trams but none crosses into Germany."}
-  ]},
-  "9fd6ddb182": {"verdict": "ok", "checks": [
-   {"claim": "Key: the Christ of the Andes, bronze, about 7 m, on the Argentina-Chile border", "result": "ok", "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes ; https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes", "note": "en: 'seven-meter-high bronze statue'; es: 'casi 7 m', 'justo en la linea de la frontera'. Grokipedia contradicts itself (3.5 m in its intro, 7 m in its table): 7 m stands on Wikipedia in both languages."},
-   {"claim": "About 3,800 m up, at the top of the old road between Mendoza and Santiago", "result": "ok", "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes", "note": "3,832 m; La Cumbre pass, 'the highest point on the old road between Mendoza in Argentina and Santiago de Chile' (es: 3,834 m; Grokipedia about 3,800 m)."},
-   {"claim": "Unveiled 1904 to celebrate the peaceful end of the border quarrel", "result": "ok", "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes", "note": "13 March 1904, 'to celebrate the peaceful resolution of the border dispute between the two countries'."},
-   {"claim": "Plaque: the mountains will crumble to dust before the two peoples break the peace (paraphrase, no quotation marks)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes ; https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes", "note": "en: the inscription at its feet, 'Sooner shall these mountains crumble into dust than Chileans and Argentines break the peace...'. es: Bishop Jara's words of 13 March 1904; a 1937 Rotary plaque carries them. A paraphrase, so no quotation issue."},
-   {"claim": "Context: the 1881 treaty set the line on the highest crests that divide the waters; in Patagonia Britain's king settled the line in 1902", "result": "ok", "source": "https://en.wikipedia.org/wiki/Boundary_treaty_of_1881_between_Chile_and_Argentina", "note": "Treaty: 'over the highest summits of the said Cordilleras which divide the waters'; Edward VII 'established the current border in the Patagonia region'. Optional precision: the same page calls the Southern Patagonian Ice Field 'the last still pending issue', so 'settled most of that line in 1902' is safer and keeps the context clear of T5's contested ground."},
-   {"claim": "Wrong choices: Monument to the Army of the Andes on a hill in Mendoza; the Virgin on San Cristobal Hill over Santiago; Cristo de la Concordia over Cochabamba, Bolivia; none on the border", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cerro_de_la_Gloria ; https://en.wikipedia.org/wiki/Cerro_San_Crist%C3%B3bal ; https://en.wikipedia.org/wiki/Cristo_de_la_Concordia", "note": "Cerro de la Gloria in the city of Mendoza (1914); Immaculate Conception statue on Cerro San Cristobal, northern Santiago; Cristo de la Concordia on San Pedro Hill, Cochabamba (1994, about 40 m with pedestal)."}
-  ]},
-  "7e619a0d2a": {"verdict": "ok", "checks": [
-   {"claim": "Key: the straight Libya and Sudan borders follow lines of longitude and latitude", "result": "ok", "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border ; https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border", "note": "Libya: irregular lines from the Gulf of Sallum, then along a meridian south to the Sudan tripoint on Gabal El Uweinat. Sudan: from the tripoint 'eastwards along the 22nd parallel north to Lake Nasser'. No degree number appears in the question (ruling 4 kept)."},
-   {"claim": "'Most of' the Libya border and 'the western part' of the Sudan border are straight for hundreds of km", "result": "ok", "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border ; https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border", "note": "Libya border 1,115 km, only its coastal north irregular; Sudan border 1,276 km, straight from the tripoint to Lake Nasser. 'Western part' wisely avoids the Wadi Halfa salient, Bir Tawil and Halaib (T5)."},
-   {"claim": "They meet at a desert mountain whose rocks are carved with giraffes and lions", "result": "ok", "source": "https://en.wikipedia.org/wiki/Jebel_Uweinat", "note": "Jebel Uweinat, 1,895 m, at the Egypt-Libya-Sudan tripoint; rock art 'engraved in sandstone' showing 'lions, giraffes, ostriches, gazelles, cows'."},
-   {"claim": "Context: the straight Libya line fixed by an Egypt-Italy treaty of 1925; the Sudan line set in 1899", "result": "ok", "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border ; https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border", "note": "Treaty of 6 December 1925 'finalised the border at its current position'; Anglo-Egyptian Sudan (1899) 'divided from Egypt along the 22nd parallel'."},
-   {"claim": "Wrong choices (lines between wells, caravan roads, Roman roads) are wrong", "result": "ok", "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border", "note": "Both sources give the meridian and the parallel as the lines followed; no source ties the straight sections to wells, caravan routes or Roman roads."}
-  ]},
-  "e4c7efc0ec": {"verdict": "ok", "checks": [
-   {"claim": "Key: the Demilitarized Zone, about 4 km wide and some 250 km long, across the peninsula", "result": "ok", "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone ; https://grokipedia.com/page/Korean_Demilitarized_Zone", "note": "Wikipedia: '250 kilometers long and about 4 kilometers wide' (infobox 238 km); Grokipedia: about 250 km (241 km elsewhere), from the Han estuary on the west coast to the east coast near Kosong. 'some 250 km' holds."},
-   {"claim": "Fences and guard posts of two armies along its edges; almost no one has lived inside since 1953", "result": "ok", "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone", "note": "Only two villages allowed inside (Daeseong-dong, Kijong-dong), so 'almost no one' is right."},
-   {"claim": "Red-crowned cranes and Asiatic black bears live there (hook only)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone ; https://grokipedia.com/page/Korean_Demilitarized_Zone", "note": "Both pages list the endangered red-crowned crane and the Asiatic black bear. The animals are a hook; the key is the strip's name (animal's lane kept)."},
-   {"claim": "Context: armistice of July 1953; 2 km each side of the line; edges among the most heavily guarded borders", "result": "ok", "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone", "note": "27 July 1953; '2 kilometers on either side of the Military demarcation line'; 'some of the most heavily militarized borders in the world'. Korea's division told as fact, no verdict."},
-   {"claim": "Context: Civilian Control Zone south of it with villagers; Han estuary a separate Neutral Zone closed to civilian boats; the Zone of Alienation round Chernobyl in Ukraine", "result": "ok", "source": "https://en.wikipedia.org/wiki/Civilian_Control_Line ; https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone ; https://en.wikipedia.org/wiki/Chernobyl_Exclusion_Zone", "note": "CCZ 5-20 km south of the DMZ, 81 villages in 1983, entry controlled at guarded posts. Han estuary 'Neutral Zone' 'off-limits to all civilian vessels' (Wikipedia; Grokipedia notes the armistice's rules in theory allow both sides' civil boats, so 'closed to civilian boats in practice' would be exact). Chernobyl's zone is officially the 'Zone of Alienation', in Ukraine."}
-  ]},
-  "64e4778168": {"verdict": "error", "checks": [
-   {"claim": "Key: Russia (Kaliningrad, a piece of Russia between Poland and Lithuania with no land link to the rest of Russia)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast", "note": "'bordered by Poland to the south, Lithuania to the north and east, and the Baltic Sea to the west'; 'no direct land connection with mainland Russia'."},
-   {"claim": "Most of the world's known amber lies under its ground", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast ; https://grokipedia.com/page/Kaliningrad_Oblast", "note": "'roughly 90% of global amber deposits' (Wikipedia); 'over 90% of global reserves' (Grokipedia)."},
-   {"claim": "It shares with Lithuania a long thin sandbar 'topped by the highest drifting dunes in Europe'", "result": "error", "source": "https://en.wikipedia.org/wiki/Curonian_Spit ; https://grokipedia.com/page/Curonian_Spit ; https://en.wikipedia.org/wiki/Dune_of_Pilat ; https://grokipedia.com/page/Dune_of_Pilat", "note": "The spit (98 km, split with Lithuania) is real and its dunes reach about 60 m, but the record is disputed: the Dune of Pilat in France is 'the tallest sand dune in Europe' (about 106 m) and itself drifts inland 1-5 m a year (Grokipedia). Grokipedia's own Curonian page wavers between 'the highest in Europe' and 'some of Europe's tallest drifting dunes'. Fix: 'topped by some of the highest drifting dunes in Europe' (or 'by drifting dunes up to about 60 m high'). The key is unaffected."},
-   {"claim": "Wrong choices: Germany, Belarus, Latvia do not own it; Belarus and Latvia do not border it", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast ; https://en.wikipedia.org/wiki/Suwa%C5%82ki_Gap", "note": "A 65 km strip of Poland (the Suwalki Gap) separates Kaliningrad from Belarus. Grokipedia's Geography section wrongly adds Belarus as a neighbour (its own intro omits it): Wikipedia governs. Germany held it until 1945 only."},
-   {"claim": "Context: about 15,000 square km; until 1945 the north of Germany's East Prussia; touches only Poland, Lithuania and the sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast ; https://grokipedia.com/page/Kaliningrad_Oblast", "note": "15,125 square km; 'formerly the northern part of East Prussia'; Grokipedia: 'northern portion of Germany's East Prussia until 1945'. Konigsberg (philosophy's key) is not named."}
-  ]}
+  "110efc12cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Strasbourg faces Kehl across the Rhine, the France-Germany border",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Strasbourg",
+     "note": "Grokipedia: the Rhine 'forms the border with Germany', Kehl across the river."
+    },
+    {
+     "claim": "Trams from Strasbourg cross a bridge over the Rhine into Kehl (line D, since 28 April 2017, Beatus Rhenanus Bridge; two more Kehl stops 2018)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strasbourg_tramway",
+     "note": ""
+    },
+    {
+     "claim": "A garden spreads over both banks (Jardin des Deux Rives, French and German sections)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Strasbourg",
+     "note": ""
+    },
+    {
+     "claim": "Official seat of the European Parliament",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Strasbourg",
+     "note": ""
+    },
+    {
+     "claim": "Red sandstone cathedral, world's tallest building 1647 to 1874",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strasbourg_Cathedral",
+     "note": "Wikipedia: 'reddish-brown sandstone from the Vosges', tallest 1647-1874 (Grokipedia says pink sandstone and the same years). 'red sandstone' is a fair child-level word."
+    },
+    {
+     "claim": "Context: the Rhine is the border from the Swiss corner north to Lauterbourg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/France%E2%80%93Germany_border",
+     "note": "Wikipedia: the southern section 'between Saint-Louis at the border with Switzerland and Lauterbourg' follows the Rhine."
+    },
+    {
+     "claim": "Wrong choices: Colmar joined to the Rhine only by a canal; Mulhouse on the Ill near the Swiss border; Metz on the Moselle in Lorraine; none faces Germany across the Rhine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colmar ; https://en.wikipedia.org/wiki/Mulhouse ; https://en.wikipedia.org/wiki/Metz",
+     "note": "Colmar 'connected to the Rhine in the east by a canal'; Mulhouse on the Doller and the Ill, 'near the border with Switzerland and Germany'; Metz at the Moselle-Seille confluence, Lorraine. Mulhouse has trams but none crosses into Germany."
+    }
+   ]
+  },
+  "9fd6ddb182": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Christ of the Andes, bronze, about 7 m, on the Argentina-Chile border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes ; https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes",
+     "note": "en: 'seven-meter-high bronze statue'; es: 'casi 7 m', 'justo en la linea de la frontera'. Grokipedia contradicts itself (3.5 m in its intro, 7 m in its table): 7 m stands on Wikipedia in both languages."
+    },
+    {
+     "claim": "About 3,800 m up, at the top of the old road between Mendoza and Santiago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes",
+     "note": "3,832 m; La Cumbre pass, 'the highest point on the old road between Mendoza in Argentina and Santiago de Chile' (es: 3,834 m; Grokipedia about 3,800 m)."
+    },
+    {
+     "claim": "Unveiled 1904 to celebrate the peaceful end of the border quarrel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes",
+     "note": "13 March 1904, 'to celebrate the peaceful resolution of the border dispute between the two countries'."
+    },
+    {
+     "claim": "Plaque: the mountains will crumble to dust before the two peoples break the peace (paraphrase, no quotation marks)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes ; https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes",
+     "note": "en: the inscription at its feet, 'Sooner shall these mountains crumble into dust than Chileans and Argentines break the peace...'. es: Bishop Jara's words of 13 March 1904; a 1937 Rotary plaque carries them. A paraphrase, so no quotation issue."
+    },
+    {
+     "claim": "Context: the 1881 treaty set the line on the highest crests that divide the waters; in Patagonia Britain's king settled the line in 1902",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boundary_treaty_of_1881_between_Chile_and_Argentina",
+     "note": "Treaty: 'over the highest summits of the said Cordilleras which divide the waters'; Edward VII 'established the current border in the Patagonia region'. Optional precision: the same page calls the Southern Patagonian Ice Field 'the last still pending issue', so 'settled most of that line in 1902' is safer and keeps the context clear of T5's contested ground."
+    },
+    {
+     "claim": "Wrong choices: Monument to the Army of the Andes on a hill in Mendoza; the Virgin on San Cristóbal Hill over Santiago; Cristo de la Concordia over Cochabamba, Bolivia; none on the border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cerro_de_la_Gloria ; https://en.wikipedia.org/wiki/Cerro_San_Crist%C3%B3bal ; https://en.wikipedia.org/wiki/Cristo_de_la_Concordia",
+     "note": "Cerro de la Gloria in the city of Mendoza (1914); Immaculate Conception statue on Cerro San Cristóbal, northern Santiago; Cristo de la Concordia on San Pedro Hill, Cochabamba (1994, about 40 m with pedestal)."
+    }
+   ]
+  },
+  "7e619a0d2a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the straight Libya and Sudan borders follow lines of longitude and latitude",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border ; https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border",
+     "note": "Libya: irregular lines from the Gulf of Sallum, then along a meridian south to the Sudan tripoint on Gabal El Uweinat. Sudan: from the tripoint 'eastwards along the 22nd parallel north to Lake Nasser'. No degree number appears in the question (ruling 4 kept)."
+    },
+    {
+     "claim": "'Most of' the Libya border and 'the western part' of the Sudan border are straight for hundreds of km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border ; https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border",
+     "note": "Libya border 1,115 km, only its coastal north irregular; Sudan border 1,276 km, straight from the tripoint to Lake Nasser. 'Western part' wisely avoids the Wadi Halfa salient, Bir Tawil and Halaib (T5)."
+    },
+    {
+     "claim": "They meet at a desert mountain whose rocks are carved with giraffes and lions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jebel_Uweinat",
+     "note": "Jebel Uweinat, 1,895 m, at the Egypt-Libya-Sudan tripoint; rock art 'engraved in sandstone' showing 'lions, giraffes, ostriches, gazelles, cows'."
+    },
+    {
+     "claim": "Context: the straight Libya line fixed by an Egypt-Italy treaty of 1925; the Sudan line set in 1899",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border ; https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border",
+     "note": "Treaty of 6 December 1925 'finalised the border at its current position'; Anglo-Egyptian Sudan (1899) 'divided from Egypt along the 22nd parallel'."
+    },
+    {
+     "claim": "Wrong choices (lines between wells, caravan roads, Roman roads) are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border",
+     "note": "Both sources give the meridian and the parallel as the lines followed; no source ties the straight sections to wells, caravan routes or Roman roads."
+    }
+   ]
+  },
+  "e4c7efc0ec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Demilitarized Zone, about 4 km wide and some 250 km long, across the peninsula",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone ; https://grokipedia.com/page/Korean_Demilitarized_Zone",
+     "note": "Wikipedia: '250 kilometers long and about 4 kilometers wide' (infobox 238 km); Grokipedia: about 250 km (241 km elsewhere), from the Han estuary on the west coast to the east coast near Kosong. 'some 250 km' holds."
+    },
+    {
+     "claim": "Fences and guard posts of two armies along its edges; almost no one has lived inside since 1953",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone",
+     "note": "Only two villages allowed inside (Daeseong-dong, Kijong-dong), so 'almost no one' is right."
+    },
+    {
+     "claim": "Red-crowned cranes and Asiatic black bears live there (hook only)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone ; https://grokipedia.com/page/Korean_Demilitarized_Zone",
+     "note": "Both pages list the endangered red-crowned crane and the Asiatic black bear. The animals are a hook; the key is the strip's name (animal's lane kept)."
+    },
+    {
+     "claim": "Context: armistice of July 1953; 2 km each side of the line; edges among the most heavily guarded borders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone",
+     "note": "27 July 1953; '2 kilometers on either side of the Military demarcation line'; 'some of the most heavily militarized borders in the world'. Korea's division told as fact, no verdict."
+    },
+    {
+     "claim": "Context: Civilian Control Zone south of it with villagers; Han estuary a separate Neutral Zone closed to civilian boats; the Zone of Alienation round Chernobyl in Ukraine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Civilian_Control_Line ; https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone ; https://en.wikipedia.org/wiki/Chernobyl_Exclusion_Zone",
+     "note": "CCZ 5-20 km south of the DMZ, 81 villages in 1983, entry controlled at guarded posts. Han estuary 'Neutral Zone' 'off-limits to all civilian vessels' (Wikipedia; Grokipedia notes the armistice's rules in theory allow both sides' civil boats, so 'closed to civilian boats in practice' would be exact). Chernobyl's zone is officially the 'Zone of Alienation', in Ukraine."
+    }
+   ]
+  },
+  "64e4778168": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Russia (Kaliningrad, a piece of Russia between Poland and Lithuania with no land link to the rest of Russia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast",
+     "note": "'bordered by Poland to the south, Lithuania to the north and east, and the Baltic Sea to the west'; 'no direct land connection with mainland Russia'."
+    },
+    {
+     "claim": "Most of the world's known amber lies under its ground",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast ; https://grokipedia.com/page/Kaliningrad_Oblast",
+     "note": "'roughly 90% of global amber deposits' (Wikipedia); 'over 90% of global reserves' (Grokipedia)."
+    },
+    {
+     "claim": "It shares with Lithuania a long thin sandbar 'topped by the highest drifting dunes in Europe'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Curonian_Spit ; https://grokipedia.com/page/Curonian_Spit ; https://en.wikipedia.org/wiki/Dune_of_Pilat ; https://grokipedia.com/page/Dune_of_Pilat",
+     "note": "The spit (98 km, split with Lithuania) is real and its dunes reach about 60 m, but the record is disputed: the Dune of Pilat in France is 'the tallest sand dune in Europe' (about 106 m) and itself drifts inland 1-5 m a year (Grokipedia). Grokipedia's own Curonian page wavers between 'the highest in Europe' and 'some of Europe's tallest drifting dunes'. Fix: 'topped by some of the highest drifting dunes in Europe' (or 'by drifting dunes up to about 60 m high'). The key is unaffected."
+    },
+    {
+     "claim": "Wrong choices: Germany, Belarus, Latvia do not own it; Belarus and Latvia do not border it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast ; https://en.wikipedia.org/wiki/Suwa%C5%82ki_Gap",
+     "note": "A 65 km strip of Poland (the Suwałki Gap) separates Kaliningrad from Belarus. Grokipedia's Geography section wrongly adds Belarus as a neighbour (its own intro omits it): Wikipedia governs. Germany held it until 1945 only."
+    },
+    {
+     "claim": "Context: about 15,000 square km; until 1945 the north of Germany's East Prussia; touches only Poland, Lithuania and the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast ; https://grokipedia.com/page/Kaliningrad_Oblast",
+     "note": "15,125 square km; 'formerly the northern part of East Prussia'; Grokipedia: 'northern portion of Germany's East Prussia until 1945'. Konigsberg (philosophy's key) is not named."
+    }
+   ]
+  },
+  "6068c66487": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the United Arab Emirates lies between Musandam and the rest of Oman; no road reaches it without crossing another country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Musandam_Governorate ; https://grokipedia.com/page/Musandam_Governorate",
+     "note": "'separated from the rest of Oman by the United Arab Emirates'; 'accessible by land only from the United Arab Emirates'. A ferry from Muscat and flights to Khasab exist, so 'no road' is the right wording."
+    },
+    {
+     "claim": "Fjord-like inlets visited by dhow; the peninsula is Oman's tip, jutting into the Strait of Hormuz at the mouth of the Persian Gulf (Arabian Gulf)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Musandam_Governorate ; https://en.wikipedia.org/wiki/Musandam_Governorate",
+     "note": "Grokipedia: 'fjord-like coastal inlets'; 'wooden dhow boats offer cruises through dramatic fjords like Khor Najd and Khor Sham'. Names: GNS standard Shibh Jazirat Musandam (UFI -788184, 'Shibh Jazirat' its generic part; Musandam Peninsula a variant), so 'the Musandam Peninsula' follows the generic-translated rule. Persian Gulf (Arabian Gulf) per the lead's ruling."
+    },
+    {
+     "claim": "Choices: 'the Kingdom of Saudi Arabia', 'the State of Qatar', 'the Republic of Yemen' against 'the United Arab Emirates' (the lead's question)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Qatar ; https://en.wikipedia.org/wiki/Oman",
+     "note": "Not a fact error (all three wrong: Saudi Arabia and Yemen border mainland Oman, Qatar's 'sole land border' is Saudi Arabia). But it is a construction tell: three choices share the 'the [style] of [name]' pattern and the key alone does not, so a test-wise student picks the odd one out. Fix: plain short names, 'the United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Yemen' (the length-parity gate only warns), which are also the US government's short forms."
+    },
+    {
+     "claim": "Context: the UAE wraps round Madha, 'a smaller piece of Oman nearer the rest of the country'; Nahwa inside it is Sharjah's; Qatar's only land border is with Saudi Arabia",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Madha ; https://en.wikipedia.org/wiki/Oman ; https://en.wikipedia.org/wiki/Qatar",
+     "note": "Madha is 'entirely surrounded by the United Arab Emirates' and Nahwa is 'a territory belonging to the UAE Emirate of Sharjah': ok. But Wikipedia puts Madha 'halfway between the Musandam Peninsula and the Omani mainland', so 'nearer the rest of the country' can be read as wrong. Fix: 'a smaller piece of Oman halfway between Musandam and the rest of the country'."
+    }
+   ]
+  },
+  "475a855ffb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a house split by the border takes its address from the country its front door is in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baarle",
+     "note": "'their address lies in the country that contains their front door' (the Dutch voordeurregel). Grokipedia says jurisdiction is 'typically' set by the front door or by the larger share of the building, so the stem is right to ask about the ADDRESS: 'most of its rooms' stays wrong for the address."
+    },
+    {
+     "claim": "22 scraps of Belgium inside the Netherlands, some holding scraps of the Netherlands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baarle-Hertog ; https://www.visitbaarle.com/locaties/enclaves-5e43f39e38374665355357fe ; https://grokipedia.com/page/Baarle-Hertog",
+     "note": "Baarle-Hertog: '22 Belgian exclaves fully within the Netherlands', seven holding Dutch counter-enclaves; Visit Baarle: 22 Belgian and 8 Dutch pieces. Wikipedia's separate 'Baarle' page says 16, out of step with the official count; 22 stands."
+    },
+    {
+     "claim": "Marks on the pavement trace the border; it runs through streets, shops and bedrooms; a shared bed in two countries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baarle-Hertog ; https://en.wikipedia.org/wiki/Baarle-Nassau ; https://www.visitbaarle.com/locaties/enclaves-5e43f39e38374665355357fe",
+     "note": "White crosses in roads and pavements (Grokipedia), iron pins on all streets (Wikipedia); boundaries through a liquor store's loading dock, a furniture showroom and two businesses; Visit Baarle: sharing a bed yet sleeping in another country is quite normal there. No Grokipedia text addressed to the reader was seen this time."
+    },
+    {
+     "claim": "Context: house-number plaques with flags; the Loveren house with a Belgian and a Dutch number",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baarle ; https://en.wikipedia.org/wiki/Baarle-Hertog",
+     "note": "'every house number plaque shows a national flag' (the context's 'many' is safe); Loveren 2 (Baarle-Hertog) / Loveren 19 (Baarle-Nassau), front door on the line."
+    },
+    {
+     "claim": "Wrong choices (owner's citizenship, the street's country) are wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baarle",
+     "note": ""
+    }
+   ]
+  },
+  "dc095abe61": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Lake Constance; the Rhine flows in at one end and out at the other; three shore countries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Constance",
+     "note": "Alpine Rhine in near Bregenz, the High Rhine out to the west; Germany, Switzerland, Austria."
+    },
+    {
+     "claim": "The first Zeppelin rose in 1900 from a floating hangar on the lake, near Friedrichshafen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zeppelin_LZ1",
+     "note": "LZ 1, 'first flown from a floating hangar on Lake Constance, near Friedrichshafen', 2 July 1900; 'the first successful experimental rigid airship'."
+    },
+    {
+     "claim": "The three countries never agreed where the borders run across its open water; Switzerland: the middle; Austria: shared by all; Germany: no clear side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Constance ; https://de.wikipedia.org/wiki/Bodensee",
+     "note": "'no legally binding agreement as to where the borders lie'; Switzerland the middle, Austria a condominium, Germany 'ambiguous' (each view attributed, no verdict). Precision: German Wikipedia says a recognised border exists in the Untersee, between Germany and Switzerland; the unagreed water is the main basin (the Obersee). 'its open water' reads as the main basin, but 'across its main basin' would be exact."
+    },
+    {
+     "claim": "Naming of the four lakes (the lead's consistency check)",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=273131&fid=6027&c=switzerland ; https://geographic.org/geographic_names/name.php?uni=-3514225&fid=6027&c=switzerland ; https://geographic.org/geographic_names/name.php?uni=-3515446&fid=6031&c=switzerland ; https://geographic.org/geographic_names/name.php?uni=-3515379&fid=6026&c=switzerland ; https://geographic.org/geographic_names/switzerland/l/la.html",
+     "note": "GNS mirror: Lake Constance's only standard name is Bodensee (N, descriptive part 'See'); 'Lake of Constance', 'Lake Konstanz', 'Lac de Constance', 'Lago di Costanza' are variants; NO conventional 'Lake Constance' in the Swiss list, nor in the German or Austrian lists. Lake Geneva IS conventional (C). Lago Maggiore and Lago di Lugano are standard (N), 'Lake Maggiore' a variant. So Lake Constance does not stand alone; 'the Bodensee (Lake Constance)' is right. But by the lead's 2026-12-17 rule (generic words translated, as in Guanabara Bay), Lago Maggiore and Lago di Lugano become plain 'Lake Maggiore' and 'Lake Lugano' (same specific name), like Lake Geneva. Then the key is the only bracketed choice, a tell: the reviser either accepts it or picks wrong-choice lakes whose US form also needs brackets. The context's 'Lago Maggiore and Lago di Lugano' carry no brackets at their first context mention as written."
+    }
+   ]
+  },
+  "f5d6ad2db8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Pheasant Island, in the Bidasoa between Irun (Spain) and Hendaye (France), about 200 m long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pheasant_Island",
+     "note": "About 200 m long and 40 m wide (January 2018), eroding. Grokipedia's page was not used (the lead reports it carries reader-addressed text)."
+    },
+    {
+     "claim": "The river forms the last stretch of the border before the Bay of Biscay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bidasoa",
+     "note": "Its last 10 km form the France-Spain border; it reaches the Bay of Biscay between Hendaye and Hondarribia."
+    },
+    {
+     "claim": "The two countries take turns, six months each; the 1659 peace treaty signed on it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pheasant_Island",
+     "note": "Condominium, administration alternates every six months (France 1 Aug-31 Jan, Spain 1 Feb-31 Jul); the Treaty of the Pyrenees signed there in 1659."
+    },
+    {
+     "claim": "Context: in practice cared for by the mayors of Irun and Hendaye",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pheasant_Island",
+     "note": "'the mayors of Irun and Hendaye take turns'; officially the naval commanders (Hondarribia; the French side) hold it."
+    },
+    {
+     "claim": "Wrong choices: Märket split Sweden-Finland; Usedom split Germany-Poland; Martín García Island Argentina's in Uruguay's waters; none alternates",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/M%C3%A4rket ; https://en.wikipedia.org/wiki/Usedom ; https://en.wikipedia.org/wiki/Mart%C3%ADn_Garc%C3%ADa_Island",
+     "note": "Märket divided since 1809 (Finland's part in Åland); Usedom about four-fifths German; Martín García an Argentine exclave 'surrounded by Uruguayan waters'. GNS: Isla Martín García (so 'Martín García Island' by the generic rule); Usedom's and Märket's island records not found in the mirror."
+    },
+    {
+     "claim": "US forms: 'Pheasant Island' and 'the Bidasoa River' (the lead's naming check)",
+     "result": "uncertain",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2038638&fid=1844&c=france ; https://geographic.org/geographic_names/name.php?uni=-2044899&fid=1905&c=france ; https://geographic.org/geographic_names/name.php?uni=-556262&fid=5824&c=spain ; https://geographic.org/geographic_names/name.php?uni=-556263&fid=5824&c=spain",
+     "note": "River: GNS has two standard names for one feature (UFI -373583), Río Bidasoa (Spain) and Bidassoa (French form): 'the Bidasoa River' follows the generic-translated rule, ok. Island: the GNS mirror's only standard name is 'Ile de la Conference' (N, UFI -1421414, France primary), with 'Ile de Fasans' a variant; no Spanish record and no English 'Pheasant Island' (C) found in the Spain or France lists. By the rule the key would read 'Ile de la Conference (Pheasant Island)' (with its accents: Île de la Conférence), or 'Conference Island (Pheasant Island)' if the generic is translated. The mirror dates from 1994 and GNS itself was not reached: listed for the lead and Brandon."
+    }
+   ]
+  },
+  "32773a4b38": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Netherlands; the Vaalserberg, about 322 m, highest point of the European Netherlands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vaalserberg ; https://en.wikipedia.org/wiki/List_of_highest_points_of_European_countries",
+     "note": "322.4 m above NAP, 'the highest point in the European part' (Mount Scenery on Saba, 887 m, is higher since 2010). The list gives 321 m; 'about 322 m' holds."
+    },
+    {
+     "claim": "A marker at the one point where three countries meet, at the edge of Aachen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vaalserberg",
+     "note": "Germany, Belgium and the Netherlands meet at the summit (Drielandenpunt), marked by a border post of 1926; 'The German side falls within the city limits of Aachen'."
+    },
+    {
+     "claim": "Context: named for Vaals; Neutral Moresnet touched the point 1830-1919",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vaalserberg",
+     "note": "'Between 1830 and 1919, the summit was a quadripoint'."
+    },
+    {
+     "claim": "Wrong choices: Belgium 694 m (Signal de Botrange), Luxembourg 560 m (Kneiff), Denmark's European high point about 171 m (Møllehøj)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_highest_points_of_European_countries",
+     "note": "All as stated. Not a fact issue: Luxembourg and Denmark are not among the three countries at the point, so a reader who knows the tripoint narrows the choice to Belgium or the Netherlands (Germany is not offered)."
+    }
+   ]
+  }
  },
- "unit_notes": "In progress."}
+ "unit_notes": "10 questions: 6 ok, 1 error, 3 uncertain. WebSearch's allowance was used up at the first search; every fact was checked by WebFetch on direct pages (Grokipedia, Wikipedia in English, Spanish and German, Visit Baarle, the GNS mirror on geographic.org). Britannica refused the fetch. Error: Kaliningrad's stem calls the Curonian Spit's dunes 'the highest drifting dunes in Europe', but the Dune of Pilat (about 106 m) is taller and also drifts inland: say 'some of the highest'. Ruling 4: no degree number appears in any stem, choice or context (Egypt's lines are described in words). Hand-overs (the lead's item 3): T3 japan-and-korea's final Seoul context names 'the Demilitarized Zone that crosses the whole peninsula' (its stem says 'the guarded strip'), which teaches this unit's DMZ key at a lower tier: trim it to 'the truce village of Panmunjom on the border' or let it stand as a lower-tier mention. The Strasbourg question keys the city, with the Rhine only as a hook, so T2's Lorelei key is not touched. No question uses the Amur or Lake Victoria, so the T2/T3 Amur contexts and T1's Lake Victoria key hand nothing over. T3 the-middle-east's context names Oman's Musandam Peninsula but not the UAE, so it gives nothing away. T5 the-worlds-chokepoints must not key Musandam's cut-off by the UAE again. Lane and framing: every border is told as a line in use; Korea's division is a fact without a verdict; the DMZ's cranes and bears are a hook only; Lake Constance's three views are each attributed. Grokipedia's Kaliningrad Oblast page wrongly lists Belarus as a neighbour (Wikipedia and the Suwałki Gap page: it does not border Belarus). No page text addressed to the reader was seen in the pages read here."
+}
