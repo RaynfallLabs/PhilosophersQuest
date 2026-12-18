@@ -889,3 +889,12 @@ stays the place. T4 stays about 72% US ("keep it").
   and Vatican City (T1-T2 answers); Vietnam: replace "Burma (Myanmar)" as the
   only bracketed choice, "the Annamite Mountains" for Truong Son.
 - b930 card writer: the time-zones stem calls Tallahassee 'the state capital' (T1 key, higher tier restating, let stand); Weckert's walk in Berlin stays (German Wikipedia citing Der Spiegel; for Brandon's report).
+- **T5 contested-places keys:** the Line of Control, Chinese Taipei,
+  Nicosia, Morocco (the Berm), Crimea, the Spratly Islands, the Halaib
+  Triangle (Bir Tawil), Argentina, Chile and Britain (the peninsula's
+  overlapping claims), staying a British Overseas Territory (the 2013 vote).
+  The Golan, Jerusalem, the West Bank and Gaza left unkeyed (recognitions and
+  lines changed 2024-2026). For Brandon's report: US spellings unconfirmed for
+  Halaib, Bir Tawil, Ilemi, Abyei, Natuna, the Kurils, Abkhazia, South
+  Ossetia, Transnistria; Western Sahara's UN mission ended October 2026 (per
+  the researcher); no formal US recognition of Crimea found.
