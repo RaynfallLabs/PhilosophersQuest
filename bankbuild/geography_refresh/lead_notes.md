@@ -877,3 +877,4 @@ stays the place. T4 stays about 72% US ("keep it").
   Vietnam (elongated). No shape term keyed (no reachable definition page).
   Caprivi Strip and Wakhan Corridor are GNS variant names only, for
   Brandon's report.
+- time-zones Greenwich stem trimmed of France's Paris zero line (T5 grid keys it). Recheck notes let stand: T1 Guam's new day hints the date line's direction (different key); T4 currents' Levanter 'an east wind'; T3 wet-and-dry's Maghreb 'Africa's north-west'. Olive line: English Wikipedia's Olive page quotes Georges Duhamel.
