@@ -1,0 +1,104 @@
+{
+ "unit": "where-the-worlds-people-live",
+ "questions": {
+  "fe0e19ddbf": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'one line on its map' leans a little toward a drawn border over a coast or a shore, though coasts are lines on a map too.",
+     "fix": "Optional: 'within about 160 km (100 miles) of one of these. Which is it?'"
+    }
+   ]
+  },
+  "6aa32d8ead": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'in the dry heart of the Outback' carries its own reason to be empty ('dry'), which weakens the strongest misconception the question has.",
+     "fix": "'in the Outback, far from the sea'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The hook 'the one country that covers a whole continent' is T1 continents-and-oceans' key. T1 famous-countries' Canberra stem already prints it (the lead let it stand), so nothing new is handed over, but it is a borrowed hook with no bearing on where the dots fall.",
+     "fix": "Optional: a hook tied to the pattern, such as Australia's land set against its people (about 28 million, F6), naming no coastal city (which would point at the key)."
+    }
+   ]
+  },
+  "a0640a4772": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The hook repeats T1 famous-countries' Brazil clues almost word for word ('most of the Amazon rainforest grows inside its borders'; 'samba dancers parade through its cities in the famous festival of Carnival') and names Brazil beside them, so it hands over that T1 key. Carnival is also stapled on: it has nothing to do with where the dark shades run.",
+     "fix": "Hook the map on Brazil's own count of people: 'Brazil's census-takers counted about 203 million people in 2022 (F14). Suppose a map shades each part of Brazil darker where more people live on each square km. Where would the darkest shades run?' Keep the choices. Name no coastal city in the stem (Rio, Salvador or São Paulo would point at the key), and no Portuguese (T2 languages' key), coffee (cooking's) or 'almost half of South America' (T1's)."
+    }
+   ]
+  },
+  "4753863e99": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "07aa1ee559": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The bicycle hook alone names the Netherlands for most players, so the crowding fact does little of the work; Denmark, famous for Copenhagen's cyclists, keeps the choice set partly live, and the density figure settles it.",
+     "fix": "Optional: none needed; check that Denmark has fewer bicycles than people before the card says the Netherlands is unusual in this."
+    }
+   ]
+  },
+  "2c3d7b75b2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem describes a lower land lying between two mountain ranges and asks its name, and 'the Swiss Plateau' is the only choice in plain English and the only one whose word fits the description (T1 kinds-of-land-and-water keys 'a plateau'); the Bernese Oberland, the Valais and the Engadine are foreign names a 6th grader cannot weigh. The region's name is also not 6th-grade content; the pattern (people crowd onto the lower land, not the Alps) is.",
+     "fix": "Ask where, with four lowlands a 6th grader could believe: 'The snowy Alps fill about three-fifths of Switzerland. About two Swiss in three live on about three-tenths of the land, where Zurich and Bern stand. Where is that?' Choices: 'On the plateau between the Alps and the Jura' / 'In the deep valleys of the high Alps' / 'Along the Rhine, by the German border' / 'By the lakes south of the Alps'. Leave Geneva and the Rhône out of stem and choices (Geneva stands on the Rhône)."
+    }
+   ]
+  },
+  "97a67d1c0a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'their onion-domed churches' rules out Germans and Icelanders (Lutheran and Catholic settlers whose churches had no onion domes), leaving only Ukrainians against Russians: two live choices.",
+     "fix": "Move the onion-domed churches to the context and keep the painted Easter egg as the hook: 'Beside a highway east of Edmonton, Alberta, the town of Vegreville shows off a giant painted Easter egg about 9 m long. It celebrates the farmers who settled the land around the town from the 1890s. Who were these settlers?' Germans and Icelanders, real prairie settlers, then stay live."
+    }
+   ]
+  },
+  "4406dd0914": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Long droughts in the sertão ... drove millions of its country people to find work in the city of São Paulo' makes drought the whole cause; the fact sheet's sources set the move in Brazil's industrial growth (F19), with drought keeping the sertão poor (F18).",
+     "fix": "'Long droughts and hard times in the sertão ... helped send millions of its country people to find work in the city of São Paulo ...'."
+    }
+   ]
+  },
+  "334d2d0b59": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the Australian Capital Territory' is dead: the stem's 'covers about a sixth of the country' rules out the tiny capital district for anyone who knows it holds Canberra, so only three choices are live.",
+     "fix": "Replace it with 'New South Wales' (about a tenth of the land and nearly a third of the people) or 'Queensland' (a T2 key, allowed as a wrong choice)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different facts, eight people and one places. The lead's steering is kept: no Mexico City, no Brasília (not even in a context), no Buenos Aires or its Italians, no Monaco, no density-map name keyed (the two map questions read a described dot map and a described shaded map and key the pattern); the Netherlands is keyed by crowding, never below sea level (T1's key). 'the Northeast' (Brazil's region) collides with T1 regions-of-the-united-states' 'the Northeast' by string only: a different fact, let stand. The Urals as the line between Russia's two parts is a T1 key used here as the hook for a new fact, as the map rule allows. STANCE kept: European settlement told plainly both ways (the Cree and other First Nations before the Ukrainian farms, with the treaties; Aboriginal and Torres Strait Islander people named plainly in the Northern Territory context), no verdict; no 'first settlers'. No latitude or longitude number (only temperatures); Taiwan named nowhere; no singular they; no bracketed choice. The scope's Europeans-to-Australia and Spaniards-to-Buenos-Aires migrations go unkeyed (steered off); the unit stands without them. Fixes: the Brazil hook copied from T1, the Swiss Plateau's descriptive name, the Vegreville stem's dead choices, the dead Capital Territory choice (all medium)."
+}

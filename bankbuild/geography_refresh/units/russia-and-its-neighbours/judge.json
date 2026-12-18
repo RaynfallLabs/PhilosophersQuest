@@ -1,0 +1,87 @@
+{
+ "unit": "russia-and-its-neighbours",
+ "questions": {
+  "169c0e5956": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c2e1b47815": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'the bridges across the great river ... are raised' reads as every bridge; one Neva bridge (the Big Obukhovsky) is fixed (fact-check note).",
+     "fix": "'its drawbridges across the great river ... are raised'."
+    }
+   ]
+  },
+  "984ccb93db": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Russia's largest port on the Pacific Ocean' states as settled a record the sources dispute: Russian Wikipedia calls the Port of Vostochny (Nakhodka) the largest on Russia's Pacific coast, at many times Vladivostok's cargo, and Grokipedia makes no such claim (fact-check error).",
+     "fix": "'At its eastern end stands a port on the Pacific where Russia's Pacific Fleet has its headquarters, a city whose name means \"Ruler of the East\". Which city is it?' (F11)."
+    }
+   ]
+  },
+  "b394e10596": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f289770fd9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "981b9994fd": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c2bf4998a1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: Baikonur is 'the only one from which its crews fly to the International Space Station'. Russian cosmonauts also fly to the station on Crew Dragon from Florida under the seat swap of 2022 (fact-check error), and the clause ties the bank to a station due to be retired. The lease itself (to 2050) is what stands there now, hands over no history key (history keys 'Poyekhali!' with Baikonur already in its own stem) and no T1 key (the steppe), so it may stay.",
+     "fix": "End the sentence at the lease: 'and Russia rents the Baikonur Cosmodrome there.' Drop the International Space Station clause."
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "The stem's only picture of Kazakhstan is its record (largest country with no ocean coast, ninth-largest overall). It holds as a hook under the unit's scope, but it is thin; the steppe (T1), Almaty and Astana (T5) and Baikonur (history) are rightly kept out.",
+     "fix": "Optional: nothing to add unless a hook can be found that hands over no other unit's key and rules out none of Mongolia, Belarus or Azerbaijan."
+    }
+   ]
+  },
+  "d6551453c4": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "16023bad12": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Soviet geologists drilling for gas in 1971': Grokipedia says gas, Wikipedia an oil field (fact-check uncertain). 'By the common account' hedges it, but the detail is not needed.",
+     "fix": "'Soviet geologists drilling in the desert in 1971 broke into a cavern ...'."
+    }
+   ]
+  },
+  "47722bc980": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The first sentence ('a flat land of forests, lakes and marshes') fits Latvia and Lithuania as well, so the question rests wholly on an unnamed 'ancient forest' that a 6th grader cannot recall without its name: a thin hook, and in practice a guess between Belarus and the Baltic choices.",
+     "fix": "Give the stem a 6th-grade map fact that only Belarus has among the four, and name the forest: 'One of Russia's neighbours to the west is a flat land of forests, lakes and marshes with no coast at all. It holds the larger part of the Białowieża Forest, one of the last and largest pieces of the ancient forest that once spread across the plains of Europe. Which country is it?' (Lithuania and Latvia have Baltic coasts and Ukraine a Black Sea coast; F32, F33.)"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten questions on ten different keys: six places, two land, two people; the scope is covered (Red Square, St. Petersburg, the Trans-Siberian to Vladivostok, the Caucasus, Georgia, Baku, Kazakhstan, Samarkand's Registan, Darvaza, Belarus), with Armenia and Bukhara as wrong choices only. History's lanes are kept: no tsar, Timur, Genghis Khan or Gagarin in any stem, the Kremlin named only by its walls and towers (history keys its spires in 1941), the Winter Palace only as the Hermitage's home (history never keys its city), Baikonur only in a context, as what stands there now. The lower and higher keys are kept off: no Ararat, no Zeravshan or river at Samarkand, no lights on the Trans-Siberian, no Baltic for St. Petersburg, no Vladivostok climate or Russky bridge, no Almaty or Astana, no 'most time zones' (the Vladivostok context's 'eleven' hands nothing to T5's France question), no steppe, taiga, Oymyakon or Murmansk's ice-free port. Vladivostok collides by name only with T5 what-decides-a-climate (a different fact: let stand). STANCE kept: no disputed Caucasus border named; the Soviet drilling at Darvaza told plainly. No latitude or longitude number; Taiwan named nowhere; no singular they; no bracketed choice. Fixes: the disputed 'largest port' record (high), the Baikonur context's ISS clause (medium), the Belarus hook (medium)."
+}

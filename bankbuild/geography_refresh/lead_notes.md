@@ -1203,3 +1203,19 @@ stays the place. T4 stays about 72% US ("keep it").
   "the only spaceport from which Russia's own rockets carry crews to the
   space station"; Darvaza's 1971 drilling "in the desert" (oil or gas
   disputed). For Brandon's report: BGN "Gora El'brus" (Mount Elbrus).
+- Judge (maps as arguments / Russia / people), for the revise: maps: the
+  class-break choices all believable ("in five shades from pale to dark");
+  McArthur's stem gives the orientation and asks the reading (high: the
+  map's name gave it away); the cartogram choices spread round the key
+  (high); Steinberg's cover not resting on which river runs west of
+  Manhattan (T1); the IHO's member states agreed in 2020, the standard
+  adopted April 2026. Russia: Vladivostok by the Pacific Fleet's
+  headquarters (high); the Baikonur clause ends at the lease; Belarus given a
+  map fact only it has among the four. People: Brazil's hook its 2022 census
+  count (not T1's clues); the Swiss question asks where, four believable
+  lowlands; Vegreville's onion domes to the context; the ACT choice replaced
+  (New South Wales).
+- people-change-the-land (T2) brief steered off: "polder" as a key (T1's
+  context defines it), Amsterdam's piles (T1 Venice's piles), Lake Texcoco
+  (T2), the Panama Canal's 2016 locks and the Dutch works (T5), where in the
+  Amazon the clearing lies (T5).
