@@ -7,7 +7,7 @@
     {
      "claim": "Key: Köppen drew his main group borders to match changes in natural plant cover (his five groups correspond to the five main vegetation groups; he trained as a botanist)",
      "result": "ok",
-     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Wladimir_Köppen ; https://grokipedia.com/page/Wladimir_Köppen",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Wladimir_Köppen ; https://grokipedia.com/page/Wladimir_Köppen ; https://education.nationalgeographic.org/resource/all-about-climate/ ('Köppen observed that the type of vegetation in a region depended largely on climate')",
      "note": ""
     },
     {
@@ -54,7 +54,7 @@
     {
      "claim": "Key: the five Mediterranean-climate regions lie on the western side of their continents, a third to half of the way to the pole (sources: western coasts, roughly 30 to 45 degrees, i.e. one third to one half of 90; no degree written)",
      "result": "ok",
-     "source": "https://grokipedia.com/page/Mediterranean_climate ; https://en.wikipedia.org/wiki/Mediterranean_climate",
+     "source": "https://grokipedia.com/page/Mediterranean_climate ; https://en.wikipedia.org/wiki/Mediterranean_climate ; https://education.nationalgeographic.org/resource/all-about-climate/ (west coasts between 30 and 40 degrees: also 'a third' to under half)",
      "note": ""
     },
     {
@@ -82,15 +82,15 @@
      "note": "Humid subtropical lies on the south-east sides (about 25 to 40 degrees, overlapping 30 to 45); 'rain in every season' holds for the Cfa type (the Cwa monsoon variant has drier winters): a fair grade-level simplification. Mediterranean climates lie 'equatorward of oceanic climates'."
     },
     {
-     "claim": "Hand-over: the stem pairs 'the chaparral of California' with the Mediterranean climate, which is the whole of T4 climates-of-the-united-states-explained's Mediterranean question (chaparral on California's coast; key 'Mediterranean'). A T5 restatement, but it lets that T4 question be answered: lead to weigh (e.g. name the California scrub without 'chaparral', or keep it and accept the restatement).",
-     "result": "ok",
+     "claim": "Hand-over: 'the chaparral of California' in a stem that names the Mediterranean climate (T4 key)",
+     "result": "uncertain",
      "source": "bankbuild/geography_refresh/units/climates-of-the-united-states-explained/final.json",
-     "note": "Not a factual error; flagged for the lead."
+     "note": "Hand-over, not a fact error: the lead's rule allows a T5 restatement but not a stem or context that lets a lower question be answered. The stem pairs 'the chaparral of California' with the Mediterranean climate, which is the whole of T4 climates-of-the-united-states-explained's Mediterranean question (chaparral on California's coast; key 'Mediterranean'). Fix: name California's scrub without its name ('the scrub of California's coastal hills'), or keep 'chaparral' and drop 'Mediterranean' from the stem's first clause."
     }
    ]
   },
   "f8e4870f20": {
-   "verdict": "ok",
+   "verdict": "uncertain",
    "checks": [
     {
      "claim": "Key: Cape Town's climograph (airport 1991-2020): daily mean January 23.1°C (the peak), July 12.7°C; June 92.3 mm, July 84.8 mm ('close to 90 mm each', tallest bars); January 9.4 mm, February 9.6 mm (under 10 mm); year 492.8 mm ('about 490 mm'); hot-summer Mediterranean",
@@ -123,15 +123,15 @@
      "note": "Windhoek's warmest month is December (24.1°C), January 23.8°C: 'almost the same' holds."
     },
     {
-     "claim": "Hand-over: the key 'Cape Town, below Table Mountain' places Table Mountain above Cape Town, the T3 africas-countries-and-cities key ('the tallest of the heights above Cape Town ... What is it called?'). A T5 restatement in the key: lead to weigh (e.g. 'Cape Town, at the Cape's tip' or 'Cape Town, on Table Bay').",
-     "result": "ok",
+     "claim": "Hand-over: the key 'Cape Town, below Table Mountain' (T3 key)",
+     "result": "uncertain",
      "source": "bankbuild/geography_refresh/units/africas-countries-and-cities/final.json",
-     "note": "Not a factual error; flagged for the lead."
+     "note": "Hand-over, not a fact error: the lead's rule allows a T5 restatement but not a stem or context that lets a lower question be answered. The key places Table Mountain above Cape Town, which answers T3 africas-countries-and-cities' question ('the tallest of the heights above Cape Town ... What is it called?'). Fix: 'Cape Town, in South Africa's Western Cape' (balance the other three choices' tags as now)."
     }
    ]
   },
   "923f74f044": {
-   "verdict": "ok",
+   "verdict": "uncertain",
    "checks": [
     {
      "claim": "Key: Sydney is humid subtropical (Köppen Cfa): summers 'generally warm to hot, and often humid', winters mild, 'no distinct dry or wet season'",
@@ -170,15 +170,15 @@
      "note": "'No real dry season' fits the Cfa cities named (the Cwa monsoon variant has drier winters): fair simplification."
     },
     {
-     "claim": "Hand-over: the context's 'Darwin, in the far north, a tropical savanna climate with a wet season and a dry one' restates T2 climates-of-australia's Darwin key (its two seasons); the stem's 'Buenos Aires, one of the two cities where the tango was born' brushes T2 south-americas' La Boca key. Restatements at T5: lead to weigh (the Darwin clause could simply be cut, since Q9 already uses Darwin).",
-     "result": "ok",
+     "claim": "Hand-over: the context's 'Darwin, in the far north, a tropical savanna climate with a wet season and a dry one' (T2 key)",
+     "result": "uncertain",
      "source": "bankbuild/geography_refresh/units/climates-of-australia-the-pacific-and-canada/final.json ; bankbuild/geography_refresh/units/south-americas-countries-and-cities/final.json",
-     "note": "Not a factual error; flagged for the lead."
+     "note": "Hand-over, not a fact error: the lead's rule allows a T5 restatement but not a stem or context that lets a lower question be answered. T2 climates-of-australia-the-pacific-and-canada keys Darwin as the capital with just two seasons, a Wet and a Dry; this context answers it. Fix: '... and Darwin, in the far north, is tropical' or cut the Darwin clause (Darwin is only a wrong choice here). The stem's 'Buenos Aires, one of the two cities where the tango was born' only brushes T2 south-americas' La Boca key (that question still turns on La Boca and Caminito, Montevideo a choice): let stand."
     }
    ]
   },
   "a94466d795": {
-   "verdict": "ok",
+   "verdict": "uncertain",
    "checks": [
     {
      "claim": "Key: Tasmania lies in the oceanic (marine west coast, Cfb) type: Hobart 'a cool to mild oceanic climate' (Cfb), 'cool summers and mild winters for its latitude', rain spread through the year (37.0 mm March to 63.0 mm August, 565.9 mm a year); Wikipedia's Oceanic climate lists Tasmania",
@@ -223,10 +223,10 @@
      "note": "GNS not reachable from here (WebSearch allowance also spent); Sakhalin is the long-standing English form (BGN conventional 'Sakhalin' expected, Russian 'Ostrov Sakhalin'); unconfirmed, for Brandon's report only. Does not change the verdict."
     },
     {
-     "claim": "Hand-over: the key 'Tasmania, south of mainland Australia' with the context 'Tasmania, like Hobart its capital' answers T2 australia's Tasmania question ('Hobart stands on an island about 240 km south of the Australian mainland. Which island?'). Lead to weigh (e.g. key plain 'Tasmania' or 'Tasmania, Australia's island state', and say 'Tasmania, its capital among them' without naming Hobart).",
-     "result": "ok",
+     "claim": "Hand-over: the key 'Tasmania, south of mainland Australia' with the context 'Tasmania, like Hobart its capital' (T2 key)",
+     "result": "uncertain",
      "source": "bankbuild/geography_refresh/units/australia/final.json",
-     "note": "Not a factual error; flagged for the lead."
+     "note": "Hand-over, not a fact error: the lead's rule allows a T5 restatement but not a stem or context that lets a lower question be answered. Together they answer T2 australia's question ('Hobart stands on an island about 240 km south of the Australian mainland. Which island is it?'). Fix: key 'Tasmania, Australia's island state' and write the context without Hobart ('Tasmania has Ireland's oceanic climate ...'); the Hobart figures can stay in the card if the card rule allows."
     }
    ]
   },
@@ -270,7 +270,189 @@
      "note": "Not a factual error; flagged for the lead."
     }
    ]
+  },
+  "aebff04856": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: near the line where the warmest month averages 10°C the forest gives way to treeless tundra (Wikipedia, Arctic: the region where the warmest month (July) is below 10 °C; 'the northernmost tree line roughly follows the isotherm at the boundary of this region')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arctic ; https://grokipedia.com/page/Tree_line (fact sheet F8)",
+     "note": "Wikipedia's Tree line page words it as a growing-season mean of about 6 °C instead; the 10 °C warmest-month line is the standard Arctic definition and the context says 'roughly'."
+    },
+    {
+     "claim": "Wrong choices: snow lying all summer (the ice cap, every month below freezing), the midnight sun beginning (the Arctic Circle, which the tree line does not follow), the sea frozen all summer: none happens at the 10°C line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Tree_line",
+     "note": ""
+    },
+    {
+     "claim": "Churchill: on the west shore of Hudson Bay in northern Manitoba, Canada; 'Polar Bear Capital of the World'; Dfc; July the warmest month at 13.0°C ('about 13°C'); 'at the meeting of three major biomes: marine, boreal forest and tundra'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Churchill,_Manitoba",
+     "note": ""
+    },
+    {
+     "claim": "Köppen's polar group: every month below 10°C (begins farther north of Churchill)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": ""
+    },
+    {
+     "claim": "Context: Churchill well south of the Arctic Circle and its midnight sun; trees grow north of the circle on the West Siberian Plain and in Canada's Northwest Territories ('because of the continental nature of the climate and warmer summer temperatures'); tundra's warmest month above freezing, ice caps below freezing every month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tree_line ; https://en.wikipedia.org/wiki/Churchill,_Manitoba ; https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": "Churchill lies near the 58th parallel, the Arctic Circle near the 66th (background only)."
+    },
+    {
+     "claim": "Hand-over: 'treeless tundra' restates T1 the-worlds-natural-regions' tundra key (the Yamal, where hardly a tree grows)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-worlds-natural-regions/final.json",
+     "note": "Mild: 'treeless' is the tundra's definition and the T1 question turns on the Yamal; let stand unless the lead rules otherwise."
+    }
+   ]
+  },
+  "81f0d58ebf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mohe's precipitation falls mostly in summer, little in winter (1991-2020: January 6.7 mm, February 4.4 mm, July 117.0 mm, August 99.4 mm, year 457.8 mm); Grokipedia: 'predominantly falling as rain during the summer months', July the wettest, winters dry; Köppen Dwc",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mohe_City ; https://grokipedia.com/page/Mohe_City",
+     "note": "Grokipedia gives the year as about 500 to 566 mm, Wikipedia's normals 457.8 mm; the context's 'about 460 mm' follows Wikipedia's 1991-2020 table (not keyed)."
+    },
+    {
+     "claim": "Wrong choices: mostly in winter; evenly through the year; hardly at all (458 mm a year): all wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mohe_City",
+     "note": ""
+    },
+    {
+     "claim": "Mohe the northernmost city in China; Beiji Village ('North Pole Village', 北极村) within it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mohe_City ; https://grokipedia.com/page/Mohe_City",
+     "note": "Grokipedia calls Beiji China's northernmost point and the 'Arctic Village' (北极 means both): 'North Pole Village' is Wikipedia's rendering."
+    },
+    {
+     "claim": "-53.0°C on 22 January 2023, China's lowest recorded temperature; January mean about -28°C (-27.9°C)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mohe_City ; https://grokipedia.com/page/Mohe_City",
+     "note": "The previous record, -52.3°C, was also Mohe's. 'Then the lowest' holds whether or not it is broken later."
+    },
+    {
+     "claim": "Context: cold, dry air spreads from Siberia in winter (the Siberian High) so little snow falls; a 'w' marks a dry winter (at least ten times as much precipitation in the wettest summer month as in the driest winter month; Mohe 117.0 against 4.4 mm)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Subarctic_climate ; https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": ""
+    },
+    {
+     "claim": "Names (US government forms): Mohe; Beiji",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2661031&fid=1064&c=china ; https://geographic.org/geographic_names/name.php?uni=-2661025&fid=1290&c=china ; https://geographic.org/geographic_names/name.php?uni=527159&fid=1263&c=china",
+     "note": "GNS mirror: 'Mohe Xian' (漠河县, BGN standard, record of 2007, still filed as a county; China made it a county-level city in 2018) and a populated place 'Mohe' (BGN standard) near Beiji's position on the Amur; 'Beijicun' (BGN standard, Heilongjiang) about 15-20 km from Wikipedia's position for Beiji Village. So 'Mohe' and 'Beiji ... Village' follow the BGN specific names (generic translated). For Brandon's report: the GNS Beijicun's position does not quite match, and the GNS still calls Mohe a county."
+    }
+   ]
+  },
+  "414aa7f19f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the cerrado is tropical savanna, 'predominantly classified as Aw under the Köppen-Geiger system' (Grokipedia); Wikipedia: 'a vast ecoregion of tropical savanna' in central Brazil",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cerrado ; https://en.wikipedia.org/wiki/Cerrado",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the caatinga: 'typically hot and semi-arid', 20 to 80 cm of rain, a rainy season of about three months: the dry group's semi-arid side, not tropical savanna",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caatinga",
+     "note": "Its wetter edges grade into savanna, but the region as a whole is semi-arid: not defensible as the answer."
+    },
+    {
+     "claim": "Wrong choice the pampas: humid subtropical (Cfa), 'the Pampas of central Argentina', all of Uruguay, southern Brazil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humid_subtropical_climate",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the Amazon rainforest: rainforest climate, over 2,000 mm a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Climate_of_Brazil",
+     "note": "The Amazon's southern fringe grades into savanna climate, but 'the Amazon rainforest' as a region is the tropical rainforest type: fine."
+    },
+    {
+     "claim": "Darwin: tropical savanna (Aw), 'distinct wet and dry seasons', the wet season 'between December and March', the dry about May to September; northern Australia and Africa listed as tropical savanna lands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darwin,_Northern_Territory ; https://en.wikipedia.org/wiki/Tropical_savanna_climate",
+     "note": ""
+    },
+    {
+     "claim": "Context: the cerrado about a fifth of Brazil (21 to 22%); wet season about October to April, dry about May to September; 'thick corky bark' against fire; the caatinga of the north-east semi-arid with a longer dry season; the pampas of the far south humid subtropical; the Amazon rainforest wet nearly all year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cerrado ; https://grokipedia.com/page/Cerrado ; https://en.wikipedia.org/wiki/Caatinga ; https://en.wikipedia.org/wiki/Humid_subtropical_climate",
+     "note": "Wikipedia gives the dry season as about April to September, Grokipedia May to September with the wet from October or November: 'about' covers both."
+    },
+    {
+     "claim": "Hand-over: the stem's 'Darwin ... a wet season from about December to March and a dry one from May to September' (T2 key)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/climates-of-australia-the-pacific-and-canada/final.json",
+     "note": "Hand-over, not a fact error: the lead's rule allows a T5 restatement but not a stem or context that lets a lower question be answered. T2 keys Darwin by exactly these two seasons and these months ('In the Wet, from about December to March ... In the Dry, from about May to September'). Fix: drop the months and the seasons ('Darwin, in Australia's tropical north, is warm all year. Köppen's map gives it the tropical savanna type ...'), or hook northern Australia without naming Darwin. Also for the lead (reverse direction): T2 making-a-living's stem already calls 'the Cerrado, the vast savanna of central Brazil', and T2 the-amazon's context calls the cerrado Brazil's savanna, so a lower tier gives this T5 key away; the 'Africa's grasslands dotted with trees' clause brushes T1 natural-regions' savanna key (the Serengeti), mildly. The context's 'pampas of the far south' brushes T2 falls-and-plains' pampas key (mild)."
+    }
+   ]
+  },
+  "39f7990b7b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: both cities fall in the temperate group: Mexico City 'subtropical highland climate' (Cwb), Bogotá 'subtropical highland climate with uniform precipitation' (Cfb)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City ; https://en.wikipedia.org/wiki/Bogotá",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice tropical: group A needs every month at 18°C or more; Mexico City's December and January average 15.4°C, Bogotá's months 13.6 to 14.3°C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Mexico_City ; https://en.wikipedia.org/wiki/Bogotá",
+     "note": "Mexico City's March to September do pass 18°C (up to 20.4°C in May), so the context's 'coldest months about 15°C' is the right way to put it."
+    },
+    {
+     "claim": "Wrong choice dry: 846.9 mm (Mexico City) and 877.3 mm (Bogotá) a year, well above the dry group's threshold at their temperatures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City ; https://en.wikipedia.org/wiki/Bogotá",
+     "note": "The B threshold is about 20 x mean temperature (+280 for summer rain, +140 for even rain): about 620 mm for Mexico City, about 420 mm for Bogotá."
+    },
+    {
+     "claim": "Wrong choice continental: group D needs a month below freezing; neither city has one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": ""
+    },
+    {
+     "claim": "Mexico City about 2,240 m up 'on the high Mexican Central Plateau'; Bogotá averaging 2,640 m on 'a high plateau known as the Bogotá savanna' in the Eastern Cordillera of the Andes; both in the tropics",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City ; https://en.wikipedia.org/wiki/Bogotá",
+     "note": "Both lie between the Tropic of Cancer and the equator (background only)."
+    },
+    {
+     "claim": "'Many school maps add a highland group for mountains, but Köppen's own scheme has only five main groups'",
+     "result": "ok",
+     "source": "https://education.nationalgeographic.org/resource/all-about-climate/ ; https://grokipedia.com/page/Köppen_climate_classification ; https://en.wikipedia.org/wiki/Köppen_climate_classification",
+     "note": "National Geographic's school resource gives Köppen's 'five climate groups' and adds 'two high elevation climate types: upland and highland'; Grokipedia: 'Some variants incorporate highland (H) zones'; Wikipedia: five primary types, A to E, no H group."
+    },
+    {
+     "claim": "Context: Mexico City's coldest months about 15°C (15.4); Bogotá near 14°C all year (13.6 to 14.3); subtropical highland climates in the temperate group; about 850 to 880 mm of rain a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City ; https://en.wikipedia.org/wiki/Bogotá",
+     "note": ""
+    },
+    {
+     "claim": "Hand-over: 'Mexico City stands about 2,240 m up' (T1 key)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/our-neighbours-canada-and-mexico/final.json",
+     "note": "Hand-over, not a fact error: the lead's rule allows a T5 restatement but not a stem or context that lets a lower question be answered. T1 our-neighbours keys Mexico City as the capital 'about 2,240 metres (7,350 feet) above sea level'; this stem answers it. Fix: 'Mexico City stands high on the Mexican Central Plateau' (no figure). Bogotá's '2,640 m ... high plateau in the Andes' does not name the tierra fría (T2 climates-of-latin-america's key) or the Gold Museum (T2 south-americas'): let stand."
+    }
+   ]
   }
  },
- "unit_notes": "In progress."
+ "unit_notes": "Facts: one uncertain figure (Q2's context '1.5 per cent': Grokipedia 1.5%, Wikipedia 'barely 2%'). Every other key, wrong choice, number and context claim checked out. Hand-overs (the lead asked for them; not fact errors): six places where a T5 stem, key or context answers a lower question are marked uncertain: chaparral with 'Mediterranean' (T4 US climates), 'Cape Town, below Table Mountain' (T3 Africa), the Darwin clause in Sydney's context (T2 climates of Australia), 'Tasmania, south of mainland Australia' with Hobart (T2 Australia), Darwin's Wet and Dry months in the cerrado stem (T2), 'Mexico City ... 2,240 m' (T1 neighbours). Mild restatements let stand: Siberia's taiga (T1), 'treeless tundra' (T1), Buenos Aires and tango (T2), Africa's tree-dotted grasslands (T1 savanna), the pampas of Brazil's far south (T2). Reverse leak for the lead: T2 making-a-living's stem ('the Cerrado, the vast savanna of central Brazil') and T2 the-amazon's context give this unit's cerrado key away. Science keys Wegener's drift with Wegener named in its stems; Q1 uses him only as Köppen's son-in-law: no hand-over. Names (GNS mirror at geographic.org): Sakhalin is the BGN conventional English name (island); Hokkaido conventional; Mohe is BGN standard (GNS still files it as 'Mohe Xian', a county; city since 2018); Beijicun (BGN standard) lies about 15-20 km from Wikipedia's Beiji Village position, and a GNS 'Mohe' populated place sits near Beiji (the village's older name?): for Brandon's report. Ruling 4: no latitude or longitude degree number in any stem, choice or context; temperatures only. Climate is descriptive throughout (no forecast, no alarm). Sources: WebSearch was out of allowance after the first call; every check used WebFetch on direct pages (Wikipedia, Grokipedia, National Geographic Education, the GNS mirror). The fetch summaries for Grokipedia's Mediterranean climate page (already on the lead's list) and Wikipedia's Humid subtropical climate page reported instruction-like text (possibly an echo of the fetch prompt); nothing was followed."
 }
