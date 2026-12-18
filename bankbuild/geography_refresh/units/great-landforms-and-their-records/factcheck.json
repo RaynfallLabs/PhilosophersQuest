@@ -1,0 +1,500 @@
+{
+ "unit": "great-landforms-and-their-records",
+ "questions": {
+  "958fffbda5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: New Guinea is the second-largest island on Earth, after Greenland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Guinea ; https://en.wikipedia.org/wiki/List_of_islands_by_area",
+     "note": "Grokipedia: 'the world's second-largest island' (785,753 km2); Wikipedia's list: Greenland 1, New Guinea 2, Borneo 3, Madagascar 4, Baffin 5, Sumatra 6 (mainland Australia listed as a continental landmass). A settled record."
+    },
+    {
+     "claim": "Puncak Jaya, 4,884 m, the highest mountain on any island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puncak_Jaya",
+     "note": "Wikipedia: 4,884 m (16,024 ft), 'the highest mountain peak of an island on Earth'. Puncak Jaya is the BGN standard name (writer's GNS record, not re-fetched)."
+    },
+    {
+     "claim": "Stem: Puncak Jaya 'holds some of the rare glaciers that lie close to the equator'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Puncak_Jaya",
+     "note": "True today but about to stop being true: Wikipedia cites Ibel et al. (8 December 2025): about 0.165 km2 of ice left in 2024, some 99% lost since 1850, the glaciers 'expected to disappear by the beginning of the 2030s'. The question will not survive that. Fix: 'whose last glaciers, close to the equator, have almost all melted away' (true now and after), or 'held some of the rare glaciers near the equator'."
+    },
+    {
+     "claim": "Stem: a spine of mountains more than 1,600 km long runs the length of the island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Guinea",
+     "note": "Grokipedia: the New Guinea Highlands extend 'over 1,600 km (1,000 mi)' east-west."
+    },
+    {
+     "claim": "Wrong choices Borneo, Madagascar, Sumatra are not second-largest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_islands_by_area",
+     "note": "Third, fourth and sixth. None defensible. Borneo's highest peak (Kinabalu) is far lower than Puncak Jaya."
+    },
+    {
+     "claim": "Context: New Guinea about 785,000 km2, Borneo about 723,000, Madagascar about 593,000; Sumatra sixth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Guinea ; https://en.wikipedia.org/wiki/List_of_islands_by_area",
+     "note": "Mixed sources: 785,753 is Grokipedia's and Wikipedia's article figure, while 723,154 (Borneo) and 592,521 (Madagascar) come from the list, which gives New Guinea 773,751. The order holds either way. Optional: use one source ('about 774,000' with the list's Borneo and Madagascar)."
+    },
+    {
+     "claim": "Context: split roughly in half, the west (with Puncak Jaya) Indonesia's, the east the mainland of Papua New Guinea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/New_Guinea ; https://en.wikipedia.org/wiki/New_Guinea",
+     "note": "Grokipedia: divided into roughly equal halves; eastern half Papua New Guinea, western half Indonesian provinces. Puncak Jaya is in Indonesia's Central Papua. No degree number used (ruling 4 kept)."
+    },
+    {
+     "claim": "Hand-overs (lead's items): Papua New Guinea (T2), Indonesia (three keys), Borneo (T3)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/new-zealand-and-the-pacific-islands/final.json ; units/southeast-asia/final.json ; units/sacred-places-of-africa-and-asia/final.json ; units/the-globe-and-its-great-lines/final.json",
+     "note": "T2 keys Papua New Guinea by its 840 languages; the context only places it on New Guinea's east: nothing handed over. Indonesia's keys (the equator and batik, T1; spanning wider than the 48 states, T3; nearly nine in ten Muslims, T3) are not given by 'the west belongs to Indonesia'. The context's ranking puts Borneo third, the clue T3 southeast-asia's Borneo stem prints ('the third-largest on Earth'); T3 keys Borneo by its three countries and Brunei, so a mild higher-tier mention, let stand."
+    }
+   ]
+  },
+  "595fe0da33": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Arabian Peninsula is the largest peninsula on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arabian_Peninsula ; https://en.wikipedia.org/wiki/Arabian_Peninsula",
+     "note": "Grokipedia: 'The Arabian Peninsula is the world's largest peninsula'; Wikipedia: 'the world's largest peninsula'. No current source disputes it (Labrador 1.4 million km2, Scandinavia 750,000)."
+    },
+    {
+     "claim": "Stem: about 3.2 million km2, roughly the size of India",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arabian_Peninsula ; https://grokipedia.com/page/Arabian_Peninsula",
+     "note": "Wikipedia: 3,237,500 km2, 'roughly comparable in size to India'; Grokipedia 'approximately 3.2 million square kilometers'."
+    },
+    {
+     "claim": "Stem: 'Hyper-desert covers more than nine-tenths of this land'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Arabian_Peninsula ; https://en.wikipedia.org/wiki/Arabian_Desert",
+     "note": "Only Grokipedia says 'hyper-desert conditions covering over 90% of the land'. Wikipedia's Arabian Desert page says the desert 'occupies almost the entire Arabian Peninsula' but has 'only a few hyperarid areas' (contrast: more than half the Sahara is hyperarid). The sources conflict on the technical word. Fix: 'Desert covers almost all of this land'."
+    },
+    {
+     "claim": "Stem: 'not one of its rivers flows all year: the rare rain runs off through stream beds that stay dry most of the time'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Arabian_Peninsula ; https://grokipedia.com/page/Arabian_Peninsula",
+     "note": "Grokipedia: 'the absence of permanent rivers'; Wikipedia hedges: 'no significant permanent rivers', drained by wadis 'dry except in the rainy season'. 'Not one' is absolute, and Wikipedia counts the southern halves of Iraq and Jordan in the peninsula (the lower Euphrates country is at its edge); short spring-fed wadi reaches in Oman and Yemen are not ruled out by either page. Fix: 'it has no large river that flows all year' or 'no river that flows all year across it'."
+    },
+    {
+     "claim": "Stem: sea on three sides",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arabian_Peninsula",
+     "note": "Red Sea (west), Gulf of Aden and Arabian Sea (south), Persian Gulf and Gulf of Oman (east and north-east)."
+    },
+    {
+     "claim": "Wrong choices: the Somali, Sinai and Baja California peninsulas are smaller",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Horn_of_Africa ; https://en.wikipedia.org/wiki/Sinai_Peninsula ; https://en.wikipedia.org/wiki/Baja_California_peninsula",
+     "note": "None defensible. The Sinai also has sea on three sides, but at 60,000 km2 the stem's size rules it out."
+    },
+    {
+     "claim": "Context: the countries (Saudi Arabia, Yemen, Oman, UAE, Qatar, Bahrain, Kuwait, the southern edges of Iraq and Jordan) and the three seas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arabian_Peninsula ; https://grokipedia.com/page/Arabian_Peninsula",
+     "note": "Wikipedia: the seven countries plus 'the southern halves of Iraq and Jordan'. 'Southern edges' is softer than Wikipedia's 'halves' and Grokipedia's 'southern parts'; either is fine. Persian Gulf (Arabian Gulf) follows the lead's naming rule."
+    },
+    {
+     "claim": "Context: Somali Peninsula (the Horn of Africa) about 1.9 million km2; Baja about 143,000; Sinai about 60,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Horn_of_Africa ; https://en.wikipedia.org/wiki/Baja_California_peninsula ; https://en.wikipedia.org/wiki/Sinai_Peninsula",
+     "note": "Horn of Africa ('also known as the Somali Peninsula') 1,882,757 km2 (the region of Djibouti, Eritrea, Ethiopia, Somalia; no separate figure for the peninsula itself); Baja 143,390 km2; Sinai 60,000 km2."
+    },
+    {
+     "claim": "Hand-over: T3 why-the-dry-places-are-dry's stem describes the Arabian Peninsula (three seas, desert almost all of it)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/why-the-dry-places-are-dry/final.json",
+     "note": "T3 keys the dry belt on the Tropic of Cancer, not the peninsula or its record; this stem gives nothing of that. Its own hook (three seas, desert) repeats T3's stem description, but the record keys here."
+    }
+   ]
+  },
+  "e2c0e1507e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: about three times the Grand Canyon's depth, measured from the peaks to the riverbed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon ; https://grokipedia.com/page/Yarlung_Tsangpo_Grand_Canyon ; https://www.nps.gov/grca/faqs.htm",
+     "note": "Neither page states 'three times'; own arithmetic: about 5,000 m (average round Namcha Barwa) or 6,009 m (maximum) against the Grand Canyon's about 1,524 m (South Rim, NPS) or 1,829 m (deepest) gives 2.7 to 3.9, so 'about three times' is the nearest choice on every pairing; 'twice' and 'six times' are wrong on every pairing. Grokipedia gives the measurement as relief 'relative to adjacent summits', matching the stem's 'from the peaks to the riverbed'."
+    },
+    {
+     "claim": "Stem: 'by many measures the deepest canyon on land'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon ; https://grokipedia.com/page/Yarlung_Tsangpo_Grand_Canyon",
+     "note": "Wikipedia: 'the deepest land canyon in the world' (ocean trenches deeper); Grokipedia: 'the deepest canyon on land'. The hedge suits a record that depends on how canyon depth is measured."
+    },
+    {
+     "claim": "Stem: the Yarlung Tsangpo bends round Namjagbarwa (Namcha Barwa), 7,782 m; 'hairpin bend'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon ; https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+     "note": "7,782 m (both pages). Wikipedia's river page calls it 'a horse-shoe bend'; Grokipedia a 'sharp southward turn around Mount Namcha Barwa'. 'Hairpin' is a fair word for it. Name form per the writer's GNS record (Namjagbarwa Feng standard, Namcha Barwa variant)."
+    },
+    {
+     "claim": "Stem: 'In the Tibet region of China'; leaves for India, 'where it becomes the Brahmaputra'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon ; https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+     "note": "Tibet named as a region of China without comment (lead's item 3 kept). Wikipedia: in Arunachal Pradesh it is the Siang, and becomes the Brahmaputra on reaching Assam: 'in India it becomes the Brahmaputra' is a fair simplification."
+    },
+    {
+     "claim": "Hand-over: 'then leaves for India, where it becomes the Brahmaputra'",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/india-and-the-monsoon/final.json",
+     "note": "The T3 pilot keys the Brahmaputra as the river that rises on the Tibetan Plateau, flows east behind the Himalaya and swings south round the range's eastern end into north-east India. This stem tells exactly that route (Tibet, the bend round the Himalaya's eastern peak, into India) and names the river. Fix: 'then leaves China for India' (the bend and the depth carry the question without the name); keep the Brahmaputra out of the context too."
+    },
+    {
+     "claim": "Context: about 5,000 m round the bend, 6,009 m between riverbed and the peaks of Namjagbarwa and Gyala Peri",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon ; https://grokipedia.com/page/Yarlung_Tsangpo_Grand_Canyon",
+     "note": "Wikipedia: about 5,000 m around Namcha Barwa, maximum 6,009 m; Gyala Peri 7,234 m on the far side. Grokipedia measures relative to adjacent summits."
+    },
+    {
+     "claim": "Context: the Grand Canyon about a mile (some 1,500 m) deep at the South Rim, about 1,829 m at its deepest",
+     "result": "ok",
+     "source": "https://www.nps.gov/grca/faqs.htm",
+     "note": "NPS: 'a vertical mile (about 5,000 feet / 1524 m) from rim to river' at the South Rim; 6,000 ft (1,829 m) at its deepest (writer's NPS source; Grokipedia's Grand Canyon page gives the same maximum). T1 keys the Grand Canyon's state, not its depth."
+    },
+    {
+     "claim": "Lead's hand-over items: the Tibetan Plateau and Tibet",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-roof-of-the-world/final.json ; units/where-africa-and-asia-crowd/final.json",
+     "note": "T3 roof-of-the-world keys the Tibetan Plateau as the Third Pole; T3 where-africa-and-asia-crowd keys Tibet as near-empty. 'In the Tibet region of China' gives neither. T3 china's Three Gorges context names the Yarlung Tsangpo Grand Canyon in south-eastern Tibet as a place only, not its depth."
+    }
+   ]
+  },
+  "e308e4c0aa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Danakil Depression (Afar salt cutters, Dalol's springs and heat)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danakil_Depression ; https://grokipedia.com/page/Danakil_Depression",
+     "note": "Wikipedia: across the north of Ethiopia's Afar Region into Eritrea; Grokipedia: salt cut by hand ('hoes and axes') and carried by camel and donkey caravans to the market town of Berahile. 'Danakil Depression' is the BGN standard name (writer's GNS record)."
+    },
+    {
+     "claim": "Stem: a floor more than 100 m below sea level",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danakil_Depression ; https://grokipedia.com/page/Danakil_Depression",
+     "note": "Wikipedia's lead about 125 m (its body says 100 m); Grokipedia 120 to 125 m. 'More than 100 m' holds. The depth does not tell it from the three wrong choices (all more than 100 m down), but the Afar, Dalol and the record do."
+    },
+    {
+     "claim": "Stem: Dalol's hot springs stain the ground yellow, green and orange",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Danakil_Depression ; https://grokipedia.com/page/Dallol_(hydrothermal_system)",
+     "note": "Grokipedia: 'vibrant yellow, green, and orange hues in the pools' (mineral precipitation and metal oxidation). Wikipedia names no colours. Dalol (Dallol): BGN standard Dalol, Dallol a variant (writer's GNS record)."
+    },
+    {
+     "claim": "Stem: 'Dalol holds the record for the highest yearly average temperature of any inhabited place on Earth'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Dallol,_Ethiopia ; https://grokipedia.com/page/Danakil_Depression",
+     "note": "Wikipedia: Dallol 'currently holds the official record for record high average temperature for an inhabited location' (34.6 C, 1960-1966), but the same page gives its population as 0 and calls it 'a ghost town'; Grokipedia's lead hedges: 'among the hottest inhabited places on Earth'. The record rests on one station's seven years (no WMO category for it). Present-tense 'inhabited place' is wrong for a ghost town. Fix: 'and in the 1960s Dalol's weather station logged the highest yearly average temperature known for anywhere people lived' or 'Dalol is by many measures the hottest place people have lived, averaged over the year'."
+    },
+    {
+     "claim": "Wrong choices: the Qattara, Turpan and Caspian depressions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qattara_Depression ; https://en.wikipedia.org/wiki/Turpan_Depression ; https://en.wikipedia.org/wiki/Caspian_Depression",
+     "note": "None in the Afar country, none with Dalol or its record. Qattara's daily means run 6.2 to 36.2 C through the year; Turpan's annual mean 15.7 C; the Caspian Depression semi-arid. None defensible."
+    },
+    {
+     "claim": "Context: Ethiopia's Afar Region into Eritrea; lowest ground about 125 m; Dalol averaged about 34.6 C from 1960 to 1966",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Danakil_Depression ; https://en.wikipedia.org/wiki/Dallol,_Ethiopia",
+     "note": "As Wikipedia (Grokipedia 34.4 C for the same years)."
+    },
+    {
+     "claim": "Context: Qattara 133 m, Turpan about 154 m, Caspian Depression 132 m below sea level; none as hot through the year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qattara_Depression ; https://en.wikipedia.org/wiki/Turpan_Depression ; https://en.wikipedia.org/wiki/Caspian_Depression",
+     "note": "Qattara 'as deep as 133 m'; Ayding Lake about 154 m (154.5); Karagiye -132 m. All far cooler on the year's average than Dalol."
+    },
+    {
+     "claim": "Hand-overs (lead's items): Djibouti (T3), the Dead Sea, Eritrea (T5), Turpan (T3)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/wet-and-dry-lands-of-the-tropics/final.json ; units/the-middle-east/final.json ; units/countries-shapes-and-sizes/draft.json ; units/the-silk-road-lands/final.json",
+     "note": "Djibouti, the Dead Sea and Lake Assal are not named. Eritrea (T5 countries-shapes keys it by its 1993 vote) is named only as where the depression runs. 'China's Turpan Depression to about 154 m' repeats the depth clue T3 the-silk-road-lands prints in its Turpan stem (with the karez and the raisins): a higher-tier mention, let stand, or drop 'to about 154 m'."
+    }
+   ]
+  },
+  "869997a612": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Scoresby Sound, by many measures the largest fjord system on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scoresby_Sound ; https://en.wikipedia.org/wiki/Scoresby_Sound ; https://visitgreenland.com/destinations/ittoqqortoormiit/",
+     "note": "Grokipedia: 'the world's largest fjord system'; Visit Greenland: 'the World's largest fjord system'; Wikipedia hedges: 'one of the largest and longest fjord systems in the world'. The stem's 'by many measures' fits."
+    },
+    {
+     "claim": "Stem: a British whaler charted it in 1822",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scoresby_Sound ; https://en.wikipedia.org/wiki/Scoresby_Sound",
+     "note": "Grokipedia: William Scoresby Jr., 'a British whaler and explorer', mapped it aboard the Baffin on a whaling voyage in 1822; Wikipedia: 'English explorer William Scoresby mapped the fjord area in detail in 1822'."
+    },
+    {
+     "claim": "Stem: longest arm about 350 km inland; water up to about 1,450 m deep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scoresby_Sound ; https://grokipedia.com/page/Scoresby_Sound",
+     "note": "Wikipedia: longest fjord 340-350 km inland; some fjords up to 1,450 m (main basin 400-600 m). Grokipedia gives up to 1,450 m (and 1,500 m for Nordvestfjord)."
+    },
+    {
+     "claim": "Stem: the town at its mouth, a few hundred people, reached at the last by helicopter or boat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scoresby_Sound ; https://visitgreenland.com/destinations/ittoqqortoormiit/",
+     "note": "Ittoqqortoormiit, on the northern side of the mouth: 326 in 2026 (Wikipedia; Grokipedia 325 in January 2025). Visit Greenland: fly from Iceland to Nerlerit Inaat (Constable Point), then the final stretch 'by helicopter, boat, or snowmobile'; 'The most isolated town in Greenland'."
+    },
+    {
+     "claim": "Wrong choices: the Sognefjord, the Hardangerfjord, the Ilulissat Icefjord",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hardangerfjord ; https://en.wikipedia.org/wiki/Ilulissat_Icefjord",
+     "note": "All far smaller (205 km, about 180 km, about 40 km); none charted by Scoresby; Ilulissat, at the icefjord's mouth, is a town of thousands. None defensible."
+    },
+    {
+     "claim": "Context: Kangertittivaq in Greenlandic; opens onto the Greenland Sea on the east coast; Ittoqqortoormiit reached by air from Iceland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scoresby_Sound ; https://visitgreenland.com/destinations/ittoqqortoormiit/",
+     "note": "As Wikipedia and Visit Greenland. Name form: the GNS lists Scoresby Sund and Kangertittivaq as standard (writer's records); the generic Sund is translated by the lead's rule (lead already lists it for Brandon)."
+    },
+    {
+     "claim": "Context: the Hardangerfjord 180 km, Norway's second; the Ilulissat Icefjord about 40 km from the ice sheet to Disko Bay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hardangerfjord ; https://en.wikipedia.org/wiki/Ilulissat_Icefjord",
+     "note": "Hardangerfjord: 180 km (infobox 179), 'the second longest fjord in Norway'. Icefjord: 'runs west 40 km from the Greenland ice sheet to Disko Bay'."
+    },
+    {
+     "claim": "Hand-over: context 'Norway's Sognefjord, 205 km, is the longest fjord in Norway'",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/northern-and-eastern-europe/final.json",
+     "note": "T2 northern-and-eastern-europe keys the Sognefjord by exactly this: 'about 205 km inland from the sea, farther than any other fjord in Norway' (its context: 'the country's longest and deepest fjord', the Hardangerfjord about 180 km second). This context restates T2's key fact and number. Fix: 'Norway's Sognefjord and Hardangerfjord reach less than two-thirds as far inland, while the Ilulissat Icefjord...' (no rank, no 205 km; 205 and 180 against 350 km holds). The Sognefjord as a wrong choice may stand (a guideline)."
+    },
+    {
+     "claim": "Hand-over: Greenland (T1 living-with-the-land, T2 canada, T3 cold-ends)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/living-with-the-land-around-the-world/final.json ; units/canada/final.json",
+     "note": "T1 keys Greenland by its ice and its road-less coast towns (people fly or sail); this stem's helicopter-or-boat town is a different fact in an unnamed place, and the context names Greenland only as the coast. T2's Denmark key is not touched."
+    }
+   ]
+  },
+  "fad060d603": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Kras lent its name to every karst landscape",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karst_Plateau ; https://en.wikipedia.org/wiki/Karst",
+     "note": "Wikipedia (Karst Plateau): 'The region gave its name to karst topography'; Kras in Slovene, Carso in Italian, the 'Classical Karst'. Wikipedia (Karst): English 'karst was borrowed from German Karst in the late 19th century', with Slovene kras among the local forms. 'Kras' is the BGN standard (writer's GNS record)."
+    },
+    {
+     "claim": "Stem: a river sinks into one of the world's largest underground canyons and flows on unseen for 34 km",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves ; https://grokipedia.com/page/%C5%A0kocjan_Caves",
+     "note": "Wikipedia: at the Big Collapse Doline the Reka goes underground and flows about 34 km before resurfacing near Monfalcone, Italy (the Timavo). Grokipedia: the Reka 'has carved out one of the world's largest underground canyons' (34 to 40 km underground). Wikipedia places the caves on the Karst Plateau."
+    },
+    {
+     "claim": "Stem: the bora sweeps the bare fields above",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karst_Plateau ; https://grokipedia.com/page/Karst_Plateau",
+     "note": "Grokipedia: 'Strong bora winds' dominate the winter, gusting across the plateau above 20 m/s, mostly October to April; Wikipedia names the bora (burja) as shaping Karst building. 'Bare fields' is loose (Grokipedia: rocky outcrops, sparse vegetation, but also scrub and forest today); 'stony fields' would be exact. Fine as is."
+    },
+    {
+     "claim": "Wrong choices: the Burren, the Causses, the Nullarbor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karst",
+     "note": "All limestone karst lands (Wikipedia: the Burren 'a karst limestone area'; a doline on the Causse de Sauveterre; the Nullarbor 'the world's largest limestone karst'), none the source of the word. None defensible."
+    },
+    {
+     "claim": "Context: the Kras on Slovenia's border with Italy above the Adriatic; gave German and then English the word; the Reka vanishes at the Škocjan Caves; the three others limestone lands of the same kind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karst_Plateau ; https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves ; https://en.wikipedia.org/wiki/Karst",
+     "note": "Wikipedia: the plateau spans south-west Slovenia and north-east Italy down to the Gulf of Trieste. All as stated. T2 australia keys the Nullarbor by its straight railway; naming it a limestone land repeats a T2 stem clue, not its key."
+    }
+   ]
+  },
+  "87c94ecee2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Stone Forest (Shilin), by the Sani Yi legend of Ashima and the Torch Festival",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stone_Forest ; https://grokipedia.com/page/Stone_Forest",
+     "note": "Wikipedia: Shilin Yi Autonomous County, Yunnan; Ashima, a Yi girl, turned into a stone in the forest that still bears her name; the Torch Festival on the 24th day of the sixth lunar month. Grokipedia: the Sani are a Yi subgroup (about 50,000)."
+    },
+    {
+     "claim": "Stem: Ashima carried off by a landlord's son, fled into the pillars in a storm and became one of them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stone_Forest ; https://en.wikipedia.org/wiki/Stone_Forest",
+     "note": "Grokipedia: Azhi, 'the tyrannical son of a local landlord, kidnapped her'; 'She fled into the forest during a violent storm' and the gods turned her into a limestone pillar. Wikipedia tells a shorter version (forbidden to marry her chosen suitor, turned to stone). Told as the Sani's story, so a legend told as legend. Wording: 'a girl carried off by a landlord's son who fled into a maze...' reads as if the son fled; write 'Ashima, a girl who was carried off by a landlord's son, fled into...'."
+    },
+    {
+     "claim": "Stem: a pillar about 20 m tall bears her name; each summer the Yi light bonfires and parade with torches",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stone_Forest ; https://en.wikipedia.org/wiki/Stone_Forest",
+     "note": "Grokipedia: the Ashima rock about 20 m, in the Minor Stone Forest; bonfires among the stones and torch parades of pine branches. The 24th day of the sixth lunar month falls in July or August: summer holds."
+    },
+    {
+     "claim": "Choices: 'the Stone Forest' against Zhangjiajie, Huangshan, Guilin (lead's item: a choice that gives the answer)",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/great-landforms-and-their-records/gates.json",
+     "note": "Tell: 'the Stone Forest' (16 characters) is more than twice as long as 'Guilin' (6) and is the only English name among three Chinese ones; it also names what the stem describes ('a maze of grey rock pillars', 'became one of them'), so a student can pick it from the stem's words alone. Fix: give all four as place names, 'Shilin', 'Zhangjiajie', 'Huangshan', 'Guilin' (6 to 11 characters), with the context saying 'Shilin, the Stone Forest'; or keep English and choose English-named rivals. Note too: this set repeats T3 china's Zhangye question's choices (Zhangye, Zhangjiajie, Guilin, Huangshan)."
+    },
+    {
+     "claim": "Wrong choices are not the place of Ashima's legend",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park ; https://en.wikipedia.org/wiki/Huangshan ; https://en.wikipedia.org/wiki/Karst",
+     "note": "Zhangjiajie (quartz sandstone, Hunan), Huangshan (granite, Anhui), Guilin (karst towers, Guangxi): none holds Ashima's pillar. None defensible."
+    },
+    {
+     "claim": "Context: in Yunnan about 90 km from Kunming; 'a maze of limestone pillars laid down on a shallow sea floor about 270 million years ago'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Stone_Forest ; https://grokipedia.com/page/Stone_Forest",
+     "note": "About 90 km east of Kunming (Wikipedia; Grokipedia 85 to 90 km south-east); the limestone formed about 270 million years ago under a shallow sea (Early Permian). But the pillars were not laid down on the sea floor: the rock was, and the pillars were carved from it much later by uplift and dissolution (Grokipedia). Fix: 'a maze of pillars cut from limestone that was laid down on a shallow sea floor about 270 million years ago'."
+    },
+    {
+     "claim": "Context: part of the South China Karst World Heritage Site; Zhangjiajie sandstone, Huangshan granite, Guilin's karst towers on the Li River in Guangxi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stone_Forest ; https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park ; https://en.wikipedia.org/wiki/Huangshan ; https://en.wikipedia.org/wiki/Karst",
+     "note": "Wikipedia: since 2007 the Naigu Stone Forest and Suogeyi Village are World Heritage as part of the South China Karst; Zhangjiajie quartz sandstone (Hunan); Huangshan granite (Anhui); Guilin's cone karst part of the South China Karst. T3 china names Guilin on the Li River as a place only (a wrong-choice context): no key handed over either way."
+    }
+   ]
+  },
+  "7e46c6ad2d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the West Siberian Plain, by many measures the largest unbroken lowland on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/West_Siberian_Plain ; https://grokipedia.com/page/West_Siberian_Plain",
+     "note": "Wikipedia: 'the world's largest unbroken lowland'; the writer's Grokipedia quote: 'the world's largest continuous lowland'. The hedge fits (the East European Plain is larger but not a lowland of this kind)."
+    },
+    {
+     "claim": "Stem: the Vasyugan Swamp, about 53,000 km2, larger than Switzerland, the largest swamp in the Northern Hemisphere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vasyugan_Swamp ; https://en.wikipedia.org/wiki/Switzerland",
+     "note": "Wikipedia: 'occupies 53,000 km2', 'the largest swamp in the northern hemisphere', within the Ob and Irtysh watershed (the West Siberian Plain page gives about 51,600 km2). Switzerland is about 41,300 km2, so larger either way."
+    },
+    {
+     "claim": "Stem: more than half of the plain lies less than 100 m above sea level; the swamp only a small part of it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/West_Siberian_Plain",
+     "note": "Wikipedia: 'more than half of it lies below 100 m'; 53,000 of about 2.6 million km2 is about 2%."
+    },
+    {
+     "claim": "Wrong choices: the North European Plain, the Great Plains, the North China Plain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/West_Siberian_Plain",
+     "note": "None holds the Vasyugan; the Great Plains rise to over 6,000 ft (not a lowland), the North China Plain about 409,500 km2. None defensible."
+    },
+    {
+     "claim": "Context: about 2.6 million km2, from the Urals to the Yenisei; the Ob and the Irtysh drain it north to the Arctic Ocean",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/West_Siberian_Plain ; https://en.wikipedia.org/wiki/Ob_River",
+     "note": "Wikipedia: 2.6 to 2.7 million km2, between the Urals and the Yenisei; its main rivers the Irtysh and the Ob, which reach the Arctic through the Gulf of Ob and the Kara Sea (T3 great-lines' context says the same)."
+    },
+    {
+     "claim": "Hand-over (lead's item): the Ob",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-great-lines-across-africa-and-asia/final.json",
+     "note": "T3 the-great-lines-across-africa-and-asia keys the Ob by Salekhard on the Arctic Circle ('western Siberia', 'east of the Ural Mountains'). This context names the Ob as a river of the plain between the Urals and the Yenisei, which leans toward T3's answer; a higher-tier mention in a context, let stand, or write 'its great rivers drain it north to the Arctic Ocean'. No unit's key on taiga (T1, Siberia) is touched."
+    }
+   ]
+  },
+  "20b1db9839": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Kvarken Archipelago, sharing one World Heritage listing with Sweden's High Coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kvarken ; https://en.wikipedia.org/wiki/High_Coast ; https://www.vaasa.fi/sv/varldsarvet-kvarkens-skargard/",
+     "note": "Wikipedia: parts of the archipelago added to the High Coast's site in 2006 ('In 2006, the High Coast was joined with the Finnish Kvarken areas'); the City of Vaasa: Finland's only natural World Heritage site. Name: no GNS record (lead already lists it for Brandon)."
+    },
+    {
+     "claim": "Stem: some 5,600 islands; long ridges of boulders left by the ice sheet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kvarken ; https://grokipedia.com/page/Kvarken ; https://fi.wikipedia.org/wiki/Merenkurkun_saaristo",
+     "note": "Wikipedia: Replot, Björkö and 'over 5,600 smaller islands'; Grokipedia 'approximately 5,600 islands'. Finnish Wikipedia's infobox gives 6,550 for the Finnish site: 'some 5,600' holds on the English sources. De Geer moraines: ridges 1 to 2 km long of boulders and sediment laid at the ice front (Grokipedia)."
+    },
+    {
+     "claim": "Stem: 'the seabed rises almost a centimetre a year' (lead: check the figure)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kvarken ; https://grokipedia.com/page/Kvarken ; https://fi.wikipedia.org/wiki/Merenkurkun_saaristo ; https://en.wikipedia.org/wiki/High_Coast",
+     "note": "Wikipedia: 'almost 10 mm a year'; Grokipedia 8 to 9 mm on average, peaks near 10; Finnish Wikipedia 8 to 8.5 mm today; the High Coast about 8 mm. 'Almost a centimetre' holds on the English sources; 'about 8 to 9 mm' would match every source if the reviser wants exactness."
+    },
+    {
+     "claim": "Stem: gains about 100 hectares of new land each year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kvarken",
+     "note": "Grokipedia: 'approximately 100 hectares of new terrain each year' (with a citation). Single source: English and Finnish Wikipedia give no figure, UNESCO's page refused the fetch (403) and the City of Vaasa's page gives none. Nothing contradicts it."
+    },
+    {
+     "claim": "Wrong choices: the Åland Islands, the Archipelago Sea, the Stockholm Archipelago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%85land ; https://en.wikipedia.org/wiki/Archipelago_Sea ; https://en.wikipedia.org/wiki/Stockholm_archipelago",
+     "note": "None is in the High Coast's listing and none lies at the Kvarken narrows (Wikipedia: Åland 'at the entrance to the Gulf of Bothnia', about 6,500 islands and skerries; the Archipelago Sea and the Stockholm Archipelago placed from the writer's Wikipedia sources, not re-fetched). The land rises there too, so the listing is what decides; it does. None defensible."
+    },
+    {
+     "claim": "Context: on Finland's side; joined in 2006; within about 2,000 years the narrows expected to close and split the Gulf of Bothnia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kvarken ; https://fi.wikipedia.org/wiki/Merenkurkun_saaristo",
+     "note": "Wikipedia: 'Within about 2,000 years' the sea floor is expected to rise above water, splitting the Gulf into a southern gulf and a northern lake. Stated as an expectation, not a fact."
+    },
+    {
+     "claim": "Hand-overs: Stockholm (T2), Finland (T2), the High Coast",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/northern-and-eastern-europe/final.json ; units/climates-of-europe-and-russia/final.json",
+     "note": "T2 keys Stockholm by its fourteen islands at Lake Mälaren's outlet and Finland by its forests; 'east of Sweden's capital' and 'Finland's side' give neither. The High Coast stands in the stem as the hook (the writer did not key it)."
+    }
+   ]
+  },
+  "b68f7838d3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Qiantang River, by many measures the largest tidal bore on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qiantang_River ; https://grokipedia.com/page/Qiantang_River",
+     "note": "Wikipedia: the river and Hangzhou Bay 'are known for the world's largest tidal bore'; Grokipedia: 'recognized as the world's largest tidal bore'. 'Qiantang Jiang' is the BGN standard (writer's GNS record), the generic translated."
+    },
+    {
+     "claim": "Stem: the Silver Dragon; up to 9 m high; up to 40 km an hour",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qiantang_River ; https://grokipedia.com/page/Qiantang_River",
+     "note": "Wikipedia: locals call it the 'Silver Dragon' (sometimes 'Black Dragon'); about 9 m, up to 40 km/h. Grokipedia the same."
+    },
+    {
+     "claim": "Stem: each autumn, around the middle of the eighth lunar month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qiantang_River ; https://grokipedia.com/page/Qiantang_River",
+     "note": "Wikipedia: best around the 15th day of the eighth lunar month; Grokipedia: peaks August to October, around the 18th day, at the Mid-Autumn season. 'Around the middle' covers both."
+    },
+    {
+     "claim": "Stem: 'People have gathered to watch it for some 2,000 years'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qiantang_River ; https://en.wikipedia.org/wiki/Qiantang_River",
+     "note": "Grokipedia: the tide-watching tradition 'dates back over 2,000 years to the Han Dynasty', flourishing under the Tang and Song. Wikipedia gives no start, but documents a tide table of AD 1056 and a Song bore-riding ritual. Not contradicted; if the reviser wants the safer form, 'for more than a thousand years' holds on both."
+    },
+    {
+     "claim": "Wrong choices: the Yangtze, the Pearl, the Huangpu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qiantang_River",
+     "note": "None is famous for a bore. None defensible. Craft note: these are the same four choices as T3 china's Huangpu (Bund) question (the Huangpu, the Yangtze, the Qiantang, the Pearl), with the key moved; the judge may want other rivals."
+    },
+    {
+     "claim": "Context: Hangzhou Bay narrows from about 100 km to about 20 km; Haining the chief place to watch since the Ming",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qiantang_River ; https://en.wikipedia.org/wiki/Qiantang_River",
+     "note": "Grokipedia: about 100 km narrowing to about 20 km (intro: over 60 miles to under 13 miles); Wikipedia: since the Ming dynasty Haining and Hanguan the main resort for watching the tide."
+    },
+    {
+     "claim": "Context: the Yangtze reaches the sea through its wide estuary at Shanghai, where the Huangpu joins it; the Pearl through Guangzhou",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/china/final.json ; units/great-rivers-of-the-world/final.json",
+     "note": "True. Hand-over weighed (lead's item): T1 great-rivers keys the Yangtze as the river that reaches the sea at Shanghai, and T3 china keys the Huangpu at the Bund; T3 china's own final context already says both things, so this higher-tier context adds nothing new. Let stand, or trim to 'The Yangtze, the Huangpu and the Pearl have no bore to match it'. The T3 china context names the Qiantang at Hangzhou Bay but not the bore, so it does not give this key away; this stem names no Hangzhou."
+    }
+   ]
+  }
+ },
+ "unit_notes": "4 ok, 0 error, 6 uncertain; no key is wrong. WebSearch's shared allowance was spent at the first call; every check used WebFetch on direct pages (Grokipedia, English and Finnish Wikipedia, NPS, Visit Greenland, City of Vaasa); UNESCO's site refused (403) and Britannica refused. No Grokipedia page fetched this time (New Guinea, Arabian Peninsula, Yarlung Tsangpo Grand Canyon, Danakil Depression, Scoresby Sound, Skocjan Caves, Karst Plateau, Stone Forest, Kvarken, Qiantang River) showed reader-addressed instructions. Uncertain: Puncak Jaya's glaciers (0.165 km2 in 2024, expected gone by the early 2030s: reword so the stem survives); Arabia's 'hyper-desert more than nine-tenths' (Grokipedia only; Wikipedia: 'only a few hyperarid areas') and 'not one of its rivers flows all year' (Wikipedia: 'no significant permanent rivers'); the Yarlung stem's 'where it becomes the Brahmaputra' hands over the T3 pilot's key; Dalol 'holds the record ... of any inhabited place' though it is now a ghost town (record from 1960-66); the Scoresby context restates T2's Sognefjord key ('205 km, the longest fjord in Norway'); the Stone Forest's choices tell the answer (the one English, self-describing, longest name) and its context says the pillars were 'laid down' on the sea floor. Records checked and hedged where measures differ: New Guinea second (settled), Arabia largest (settled), the Yarlung Tsangpo's 'by many measures' deepest (about three times the Grand Canyon on every pairing of figures), Scoresby Sound 'by many measures' (Wikipedia: 'one of the largest'), the West Siberian Plain 'by many measures', the Qiantang 'by many measures'; the Kras gave the word karst; the Kvarken's rise 8 to 10 mm a year ('almost a centimetre' holds; 100 hectares a year is Grokipedia's alone). Hand-overs weighed and let stand (higher-tier mentions): Papua New Guinea and Indonesia in the New Guinea context (none of their keys given), Borneo ranked third (T3's stem clue), Turpan Depression's 154 m (T3's stem clue), the Ob draining the plain (T3's Salekhard key leans on it), the Yangtze and Huangpu at Shanghai (T1 and T3 keys, already in T3 china's final context), the Nullarbor as limestone (T2's stem clue). Not named at all: Djibouti, the Dead Sea, Ha Long Bay, the Ganges, the Sundarbans, the Tibetan Plateau. T3 china's mentions (the Yarlung Tsangpo Grand Canyon in south-eastern Tibet, Guilin on the Li River, the Qiantang at Hangzhou Bay) give none of this unit's keys. Craft notes for the judge: the Stone Forest and Qiantang questions reuse T3 china's choice sets (Zhangye's and the Huangpu's), and the Qiantang context echoes T3's Huangpu context. Framing: Tibet is 'the Tibet region of China' with no comment; the Persian Gulf (Arabian Gulf) as the lead's rule; no latitude or longitude degree number anywhere (only temperatures in degrees C); science's processes (how canyons, karst and rebounding land form) are named as frames, never keyed. For Brandon's report (already listed by the lead): no GNS record for the Yarlung Tsangpo or the Kvarken Archipelago; Scoresby Sund and Kangertittivaq both standard."
+}

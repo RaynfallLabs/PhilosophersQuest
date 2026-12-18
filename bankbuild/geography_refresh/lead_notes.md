@@ -923,3 +923,4 @@ stays the place. T4 stays about 72% US ("keep it").
   report: no GNS record found for the Yarlung Tsangpo or the Kvarken;
   Scoresby Sund and Kangertittivaq both standard. Grokipedia's Danakil
   Depression and West Siberian Plain pages carried reader-addressed text.
+- Great landforms fact-check: Puncak Jaya's glaciers worded to hold (expected gone by the early 2030s); Arabia's 'hyper-desert nine-tenths' and 'not one river all year' softened; the Yarlung stem must not say it becomes the Brahmaputra (T3 key); Dallol is a ghost town (its heat record from 1960-66); the Scoresby context repeats the Sognefjord's T2 key; the Stone Forest choices made parallel (no lone long English one), and no 'laid down' wording.
