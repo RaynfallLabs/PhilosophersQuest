@@ -1,0 +1,88 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "8dfb1b18c5": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "de98367c17": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "ebb065908e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.50 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"jerusalem\""
+   ]
+  },
+  "3a4ccb8807": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "e0bce4aba1": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.33 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "ef35d764e2": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=1116 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "493db95787": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"china\""
+   ]
+  },
+  "f468c3c7aa": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 15.8% > 15%"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "22a019046c": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "ad28c22f5c": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "54c275019e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.54 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

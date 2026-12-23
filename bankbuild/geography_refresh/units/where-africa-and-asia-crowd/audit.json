@@ -1,0 +1,14 @@
+{
+ "unit": "where-africa-and-asia-crowd",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "43981a8fba",
+   "rule": 6,
+   "severity": "medium",
+   "what": "context: 'The Tarim Basin, far larger, is filled by the Taklamakan Desert'. The BGN standard is Taklimakan Shamo with no conventional English form, the same tier's maps-that-show-change writes 'the Taklimakan Desert (Taklamakan)', and here the other form stands alone.",
+   "fix": "The Tarim Basin, far larger, is filled by the Taklimakan Desert (Taklamakan), and its people live on oases round its rim;"
+  }
+ ],
+ "note": "T3 audit, questions and card read. One breach of Brandon's names ruling: the Taklamakan stands alone in 43981a8fba's context (the same cross-unit call as why-the-dry-places-are-dry's stem and card). Otherwise clean: density is told as where water, flat land and soil lie, with no verdict on population; Tibet (5f282056f0) is a region of China without comment; Egypt's New Valley scheme is stated plainly; the Bedouin herders are named without scorn; the Arabian Desert is plain in its choice with the Eastern Desert in the context."
+}

@@ -1,22 +1,21 @@
 {
  "unit": "why-the-dry-places-are-dry",
- "verdict": "clean",
+ "verdict": "flag",
  "flags": [
   {
-   "where": "df257c7fb5",
+   "where": "a982fd530f",
    "rule": 6,
-   "severity": "low",
-   "what": "The Arabian Peninsula has the Red Sea on one side, the Arabian Sea on another and the Persian Gulf on a third.",
-   "fix": "The Arabian Peninsula has the Red Sea on one side, the Arabian Sea on another and the Persian Gulf, which the Arab states call the Arabian Gulf, on a third."
+   "severity": "medium",
+   "what": "stem: 'The Taklamakan of western China, whose name is often said to mean ...'. Brandon's names ruling puts the US government's name first: the BGN standard is Taklimakan Shamo with no conventional English form (maps-that-show-change's fact-check, F44), and the same tier's maps-that-show-change already writes 'the Taklimakan Desert (Taklamakan)'. Here the other form stands alone at its first appearance.",
+   "fix": "The Taklimakan (Taklamakan) of western China, whose name is often said to mean 'the place of no return', is a sea of shifting dunes thousands of kilometres from any open sea. Moist air from the Indian Ocean drops its rain long before it can reach the desert. Which barrier stands in the way?"
   },
   {
-   "where": "6e39195cf1",
+   "where": "card",
    "rule": 6,
-   "severity": "low",
-   "what": "context: The cold Falkland Current off its Atlantic coast adds a little to the dryness, while the Tropic of Capricorn lies far to the north.",
-   "fix": "The cold Falkland Current, called the Malvinas Current in Argentina, runs off its Atlantic coast and adds a little to the dryness, while the Tropic of Capricorn lies far to the north."
+   "severity": "medium",
+   "what": "card: 'So the Taklamakan, a sea of drifting dunes in western China, lies in the rain shadow cast by the Himalaya and the Tibetan Plateau.' (its first appearance in the card, the non-BGN form alone)",
+   "fix": "So the Taklimakan (Taklamakan), a sea of drifting dunes in western China, lies in the rain shadow cast by the Himalaya and the Tibetan Plateau."
   }
  ],
- "note": "Pilot audit (T3), questions and card read. Both flags are names that differ (the curriculum map's naming cautions list the Persian or Arabian Gulf and the Falklands or Malvinas as two-name places). Neither name is keyed, so the map's 'give both names or avoid keying the name' is met as written, and the flags are low; but each sits in a passage about the very country that uses the other name (a stem about Arabia, a context about Argentina's Patagonia), so the lead's Denali and Gulf of Mexico pattern, both names once and no comment, reads better. If the extra clause weighs on the Arabia stem, describing works as well: 'and the gulf between Arabia and Iran on a third'. Otherwise clean. Climate is descriptive throughout, with no alarm and no politics. People: the Gobi's herders (5cf040fff1) are a way of life told plainly; Chungungo (75ab33f783) is told with respect, the oil drums a plain detail, and the nets' end ('Upkeep stopped') blames no one. The Taklamakan's 'place of no return' is hedged as a popular gloss and the Namib's wrecks are scenery, neither grim nor menacing read cold. Every stem carries a hook.",
- "applied": "lead 2026-12-16: all five low flags applied (both gulf names, both current names, first European settlers, the grid on ceded lands; the Four Corners card line follows the recheck)"
+ "note": "T3 audit, questions and card read. One breach of Brandon's names ruling: the Taklamakan stands alone at its first appearance in a982fd530f's stem and in the card (fixes above; once the stem gives both forms, its context may keep 'the Taklamakan'). The fact-check left this as a cross-unit lead call; the same call reaches where-africa-and-asia-crowd's 43981a8fba context. Otherwise clean: every desert is explained by its cause (sinking air, a range, a cold current, distance) with no climate politics; the Skeleton Coast's wrecks and the Chungungo fog nets are told plainly; the Persian Gulf (Arabian Gulf) and the Falkland Current (Malvinas Current) as ruled; no degree number but temperatures."
 }

@@ -1498,3 +1498,14 @@ stays the place. T4 stays about 72% US ("keep it").
   the Missouri" and "Part of North Dakota drains north, away from the
   Mississippi". Re-gated, 0 failures. Pick briefs for T1 and T2 written
   (_briefs/pick_T1.md, pick_T2.md).
+- **T3 audit applied** (22 clean, 3 flagged): Taklimakan (Taklamakan) first
+  in why-the-dry-places-are-dry's stem (hash a982fd530f -> f6f88fad4b), card
+  and where-africa-and-asia-crowd's context, Taklimakan after; Fès for the
+  plain wrong choice Fez. Low notes applied: the qanats "like dotted lines
+  drawn on a map", not bomb craters (stem 224a289dc4 -> bf3cb0ffe6, hook,
+  card); Tokyo's Skytree as its own hook (71549d54f6 -> 478ec81f0f; the card
+  line reworded so it copies no stem run). Not applied: Irrawaddy first,
+  since Ayeyarwady (Irrawaddy) was the lead's checked BGN order. b902, b923
+  and b940 packets rebuilt, gated 3/3, scored, saved; finals re-gated 0.
+- how-the-world-was-first-mapped researched: 11 questions (maps 9, places
+  1: Cape Agulhas, people 1: Tacoma); New Zealand keyed for Tasman.

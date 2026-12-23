@@ -1,0 +1,21 @@
+{
+ "unit": "changing-the-land-in-africa-and-asia",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "224a289dc4",
+   "rule": 7,
+   "severity": "low",
+   "what": "'cross the dry plains of Iran like strings of bomb craters'. A standard aerial image of qanats, but in a shuffled deck a war image laid over Iran reads cold as a current-events allusion; the hook field and the card repeat it.",
+   "fix": "Seen from the air, lines of round pits, each ringed by a mound of dug earth, cross the dry plains of Iran like dotted lines drawn on a map, running for kilometres toward towns and green fields."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "card: 'so from the air a qanat's shafts look like a string of bomb craters.'",
+   "fix": "so from the air a qanat's shafts look like a dotted line drawn across the plain."
+  }
+ ],
+ "note": "T3 audit, questions and card read. The stance holds: the Aral Sea (bea8d4806f) drained by Soviet planners for cotton, stated as plain fact, with the northern sea's recovery behind the Kokaral Dam; the Three Gorges Dam (d3445b660b) gives its power and flood control and its drowned cities, towns and villages and more than a million people moved; Kariba (the Tonga moved) and Aswan and Abu Simbel (the Nubian villages, in the card) state gains and costs alike; the Dead Sea's sinkholes (0c34435c2d) with the water drawn by Israel, Jordan and Syria alike, no blame. One low note: the qanat 'bomb craters' simile (stem and card; the hook field says the same)."
+}

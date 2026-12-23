@@ -1,0 +1,14 @@
+{
+ "unit": "africas-countries-and-cities",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "922bd6c438",
+   "rule": 6,
+   "severity": "medium",
+   "what": "choices: Marrakesh | Fez | Casablanca | Rabat. 'Fez' stands plain, but the BGN standard is Fès (maps-that-show-change's fact-check) and this question's own context writes 'Fès (Fez)'. When a choice is made plain, it keeps the US government's form (as Burma, Rangoon and Xigaze did in the de-bracketing pass), not the older one.",
+   "fix": "Marrakesh | Fès | Casablanca | Rabat"
+  }
+ ],
+ "note": "T3 audit, questions and card read. One breach of Brandon's names ruling: the wrong choice 'Fez' in 922bd6c438 is the non-BGN form standing alone (fix: 'Fès'; the context's 'the medina of Fès (Fez)' already gives both). Otherwise clean: Africa's cities are told as the modern places they are (Nollywood, Abuja's government quarter round Aso Rock, Pretoria's jacarandas, Congolese rumba), never exotic; Ethiopia's calendar and Lesotho's blanket and mokorotlo are living culture told with respect; Western Sahara is absent; every capital carries its hook."
+}
