@@ -1425,3 +1425,8 @@ stays the place. T4 stays about 72% US ("keep it").
   Cahokia and Chaco keys, cooking's Three Sisters and clambake, T1's
   Rushmore and butte, T4's Hopi Reservation, Four Corners, adobe, Devils
   Tower's state, the Cumberland Gap.
+- **T4 who-settled-where keys:** St. Augustine, El Camino Real, the border
+  between two nations' hunting grounds (Baton Rouge's red stick), a creek
+  (the Dutch "kill"), Germany and Switzerland (the Pennsylvania Dutch), the
+  Scots-Irish, San Francisco (Old Gold Mountain), Chicago (the Great
+  Migration). US growth, colonies and settlers to the judge.
