@@ -1288,3 +1288,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Mandarin, the Kalahari (the San), French in Senegal (Dakar). To the judge:
   T3 why-the-dry-places names the Kalahari covering Botswana in its stem.
   BGN forms of Shiraz, the Taurus and the Zagros (contexts only) unchecked.
+- **T3 changing-the-land-in-africa-and-asia keys:** Abu Simbel, the Aral
+  Sea (Muynak's boats, unnamed), Chongqing (the Yangtze dam's reservoir; the
+  Three Gorges left unnamed), Hangzhou (the Grand Canal), the Ifugao, qanats
+  (yakhchals a wrong choice: no context may say what they kept), the Palm
+  Jumeirah's sea-floor sand, the Dead Sea's sinkholes, Lake Kariba. For
+  Brandon's report: GNS "Abū Sunbul" (kept Abu Simbel, the State Department
+  form); Muynak GNS "Mŭynoq" (not named).
