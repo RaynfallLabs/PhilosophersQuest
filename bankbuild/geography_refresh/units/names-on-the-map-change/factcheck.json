@@ -1,0 +1,464 @@
+{
+ "unit": "names-on-the-map-change",
+ "questions": {
+  "b11fb7d39e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Kolkata was the capital of British India until 1911",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kolkata",
+     "note": "Grokipedia: capital 'from 1772 to 1911'; Wikipedia Kolkata: 'de facto capital of India until 1911... The capital was moved to New Delhi in 1911'. George V announced the move at the Delhi Durbar on 12 December 1911; some sources date the completed transfer to 1912, so 'until 1911' (stem) and 'moved... in 1911' (context) both match the encyclopedias. If a sharper context is wanted: 'the British announced in 1911 that their capital would move to Delhi'."
+    },
+    {
+     "claim": "Key: Durga Puja in autumn, pandals housing images of Durga",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Durga_Puja_in_Kolkata",
+     "note": "Held in the month of Ashwin (September or October); thousands of community pandals serve as temporary temples housing the idols; UNESCO: 'large-scale installations and pavilions'."
+    },
+    {
+     "claim": "Key: added in 2021 to a UN list of living heritage",
+     "result": "ok",
+     "source": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703",
+     "note": "'Inscribed in 2021 (16.COM) on the Representative List of the Intangible Cultural Heritage of Humanity' (UNESCO is a UN agency)."
+    },
+    {
+     "claim": "Key: in 2001 the English name changed to match Bengali",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kolkata",
+     "note": "Wikipedia: 'changed to Kolkata to match Bengali pronunciation' in 2001; Grokipedia: 1 January 2001, West Bengal government, 'align with Bengali orthography and pronunciation'."
+    },
+    {
+     "claim": "Wrong choice Chennai: never British India's capital; renamed 1996 to match Tamil, not Bengali",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chennai",
+     "note": "Madras became Chennai in 1996 (Tamil Nadu government). Not defensible."
+    },
+    {
+     "claim": "Wrong choice Delhi: the city the capital moved TO in 1911",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kolkata",
+     "note": "Factually wrong as a key. Design (judge): the 1911 clause rules Delhi out. The judge's swap Mumbai checks out as a wrong choice: Bombay was the seat of the Bombay Presidency, never British India's capital (Calcutta 1772-1911, then Delhi), and its 1995 rename matched Marathi, not Bengali. Mumbai is T3 india-and-the-monsoon's key (the seven islands); a context line must not mention the seven islands, land reclamation, Bollywood or Bombay's renaming: 'Mumbai, on the Arabian Sea, was never British India's capital' hands nothing over. Name form: the State Department's post is the Consulate General Mumbai, so Mumbai stands."
+    },
+    {
+     "claim": "Wrong choice Lucknow: never British India's capital, never renamed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kolkata"
+    },
+    {
+     "claim": "Context: Kolkata (Calcutta) capital of West Bengal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kolkata",
+     "note": "'the capital and largest city of the Indian state of West Bengal'."
+    },
+    {
+     "claim": "Names (Brandon's rule): Kolkata and Chennai",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=9105966&fid=2730&c=india",
+     "note": "GNS mirror: Kolkata N (BGN standard), Calcutta C (conventional, uni=-2905562); Chennai N (uni=9093558), Madras C (uni=-2919696). State Department posts: Consulate General Kolkata, Consulate General Chennai (travel.state.gov / in.usembassy.gov; the live pages refused automated fetches, confirmed via search results). By the lead's Varanasi rule the State Department's usage governs: 'Kolkata (Calcutta)', 'Chennai (Madras)' as written."
+    }
+   ]
+  },
+  "2acd30413c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'The name the city has carried since 1403'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Nanjing",
+     "note": "Sharper than the record. Sources disagree on the date the name was first given: Wikipedia Nanjing says the name was 'formally established' in 1368, when the Hongwu emperor named it 'Southern Capital' against a 'Northern Capital' at Kaifeng; Grokipedia Nanjing says the city 'officially adopt[ed] Nanjing in 1403'; Wikipedia Names of Beijing says the area around Yingtian 'became known as Nanjing' after the Beijing palace was finished (1420-21). And the city has not carried it ever since: under the Qing (from 1644) it was officially Jiangning, and the Taiping called it Tianjing. Fix (as the judge proposes): 'Its name, first given under the Ming, still tells what the city once was.'"
+    },
+    {
+     "claim": "Key: Nanjing means 'southern capital'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nanjing",
+     "note": "Grokipedia: 'literally Southern Capital'; Wikipedia agrees."
+    },
+    {
+     "claim": "Wrong choices Northern / Eastern / Western capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_Beijing",
+     "note": "Beijing is 'Northern Capital'; none is a meaning of Nanjing. Not defensible."
+    },
+    {
+     "claim": "Stem: first capital of the Ming; founder proclaimed the empire there in 1368",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nanjing",
+     "note": "Grokipedia: 'In 1368, Zhu Yuanzhang... proclaimed the empire from the city'; Wikipedia: 'In 1368, he ascended the throne there as the Hongwu Emperor'; Grokipedia Beijing: Nanjing was the Ming's initial capital."
+    },
+    {
+     "claim": "Stem: his tomb on the slopes of Purple Mountain at the edge of the city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ming_Xiaoling_Mausoleum",
+     "note": "Wikipedia: the tomb 'lies at the southern foot of Purple Mountain, located east of the historical centre of Nanjing'. 'At the foot of Purple Mountain' matches the sources more closely than 'on the slopes'; suggested in the revise."
+    },
+    {
+     "claim": "Stem: a great city on the lower Yangtze",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nanjing",
+     "note": "'on the south bank of the lower reaches of the Yangtze River in Jiangsu Province, eastern China' (the judge's 'a great city of eastern China' is equally true)."
+    },
+    {
+     "claim": "Context: Beijing, the name the Yongle emperor gave his second capital in the north in 1403",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beijing",
+     "note": "Wikipedia Beijing: 'The city of Beiping became Beijing (Northern Capital) or Shuntian in 1403'; Grokipedia Beijing: Yongle 'elevated Beiping... to Beijing' in 1403. Wikipedia Names of Beijing says he renamed the town Shuntian and made it a second capital. A wording that holds on every source: 'Beijing, which the Yongle emperor made a second capital in the north in 1403, means \"northern capital\".'"
+    },
+    {
+     "claim": "Context: the Ming court moved north to Beijing in 1421",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nanjing",
+     "note": "Wikipedia Nanjing: 'In 1421, he relocated the capital... Beijing'; Grokipedia: 'the 1421 capital relocation to Beijing'. (Wikipedia Beijing dates the formal designation to 28 October 1420; 1421 is the move.)"
+    },
+    {
+     "claim": "Names: Nanjing",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2662561&fid=1238&c=china",
+     "note": "GNS standard name Nanjing (writer's record; not re-fetched). No Peking (cooking's key) anywhere."
+    }
+   ]
+  },
+  "0bd28e4921": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: both Myanmar and Burma come from the name of the largest people (the Bamar)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_Myanmar",
+     "note": "Wikipedia: 'Both names derive ultimately from the endonym of the largest ethnic group in Burma'; Grokipedia: both 'originate from the endonym of the dominant Bamar ethnic group'. (The military government claimed Myanmar was more inclusive; Grokipedia notes linguists dispute this. The key holds.)"
+    },
+    {
+     "claim": "Wrong choices: greatest river, first royal city, founding king",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Names_of_Myanmar",
+     "note": "No source derives either name from the Irrawaddy, a royal city or a king. (Wikipedia mentions a possible route of 'Burma' through an Indian word from Bama or Brahma-desh: not among the choices.)"
+    },
+    {
+     "claim": "Stem: thanaka, a pale paste of ground bark worn on the cheeks daily, mostly by women and girls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thanaka",
+     "note": "'yellowish-white cosmetic paste'; ground inner bark, wood or roots; 'often in circular patterns on the cheeks'; 'part of a daily skincare routine in Myanmar'; most commonly women and children."
+    },
+    {
+     "claim": "Stem: military government swapped Burma for Myanmar in English in 1989",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_Myanmar",
+     "note": "Adaptation of Expressions Law, 18 June 1989 (SLORC)."
+    },
+    {
+     "claim": "Stem: the UN uses Myanmar; the US government still writes Burma",
+     "result": "ok",
+     "source": "https://rfa.org/english/myanmar/2026/11/04/myanmar-washington-strategy-strategy-rare-earth-burma/",
+     "note": "UN endorsed the change in 1989; a State Department spokesperson's statement of November 2026 still says 'Burma' (and the GNS mirror files the country as 'Burma (Myanmar)'). True today; the judge's 'while the US government writes Burma' ages better."
+    },
+    {
+     "claim": "Context: Myanmar the formal written form, Bama the spoken form; English Burma comes from the spoken form",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_Myanmar",
+     "note": "Wikipedia: 'Myanmar Pyi is the written, literary name'; 'the English name Burma mirrors the colloquial Burmese name Bama', while calling the exact route of 'Burma' uncertain. Safer verb: 'the English Burma mirrors the spoken form'."
+    },
+    {
+     "claim": "Context: Rangoon became Yangon in the same 1989 change",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_Myanmar",
+     "note": "'Rangoon was changed to Yangon' under the same law. Rangoon is the BGN conventional form (lead's notes); the context names both, and T3 sacred-places' key (the Shwedagon) is not touched."
+    }
+   ]
+  },
+  "d5f0099089": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: the only Southeast Asian country no European power ruled as a colony",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thailand",
+     "note": "Grokipedia: 'the only Southeast Asian state to evade European colonization'; Wikipedia agrees."
+    },
+    {
+     "claim": "Key: Siam, renamed Thailand in 1939",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thailand",
+     "note": "Grokipedia: 23 June 1939, by Prime Minister Plaek Phibunsongkhram; Wikipedia: 24 June 1939. The stem's '1939' and the context's 'June 1939' hold on both."
+    },
+    {
+     "claim": "Stem: the old name came back after the war until 1949",
+     "result": "ok",
+     "source": "https://thailandjourney.bangkokpost.com/timeline/1949/siam-officially-renamed-thailand",
+     "note": "Back to Siam on 7 September 1945 (FRUS records the notification); Thailand again on 11 May 1949 (Bangkok Post; UN notification)."
+    },
+    {
+     "claim": "Stem: a name the outside world had long used",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_Thailand",
+     "note": "'Before 1939, Thailand was known internationally as Siam.' (The stem does not claim only outsiders used it.)"
+    },
+    {
+     "claim": "Wrong choice Annam: French protectorate of central Vietnam",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Annam_(French_protectorate)",
+     "note": "1883 (Treaty of Hue) to 1945; part of French Indochina from 1887."
+    },
+    {
+     "claim": "Wrong choice Malaya: British-ruled states of the Malay Peninsula, now part of Malaysia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/British_Malaya",
+     "note": "True; Singapore (part of British Malaya) is an island, not a peninsula state, so the context's wording holds."
+    },
+    {
+     "claim": "Wrong choice Champa: Cham realm on Vietnam's coast, absorbed in 1832",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Champa",
+     "note": "'from circa 192 CE to 1832 CE'; Panduranga annexed by Minh Mang in 1832."
+    }
+   ]
+  },
+  "4cf901dc8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Zaire, given by Mobutu in 1971, the river renamed too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zaire",
+     "note": "Renamed on 27 October 1971 (authenticite); Grokipedia: 'renaming the Congo River to the Zaire River'."
+    },
+    {
+     "claim": "Stem: from a Portuguese form of a Kongo word, often told as 'the river that swallows all rivers'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zaire",
+     "note": "Grokipedia: 'a Portuguese adaptation of the Kikongo term nzadi or nzere', 'the river that swallows all rivers'; Wikipedia: 'river that swallows rivers'. 'Often told as' covers the variants."
+    },
+    {
+     "claim": "Stem: the old name came back in 1997, when he fell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zaire",
+     "note": "AFDL entered Kinshasa 17 May 1997; Kabila restored the name Democratic Republic of the Congo on 21 May 1997."
+    },
+    {
+     "claim": "Stem: the country was the Democratic Republic of the Congo before 1971",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zaire",
+     "note": "Yes (name from 1964)."
+    },
+    {
+     "claim": "Wrong choices Katanga, Kivu, Ubangi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Provinces_of_the_Democratic_Republic_of_the_Congo",
+     "note": "Never the country's name (Katanga's 1960-63 secession aside, not the country). Kivu split into three in 1988; Katanga split in 2015; Nord-Ubangi and Sud-Ubangi are current provinces."
+    },
+    {
+     "claim": "Hand-over check: the DRC key (T3 wet-and-dry, rainforest)",
+     "result": "ok",
+     "source": "",
+     "note": "No rainforest fact in stem or context."
+    }
+   ]
+  },
+  "8e4730ff7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Nyasaland, from a local word for 'lake'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malawi",
+     "note": "British Central Africa Protectorate 1891, 'renamed Nyasaland in 1907'; 'Nyasa itself means \"lake\" in the Yao language'."
+    },
+    {
+     "claim": "Stem: independence as Malawi in 1964 (context: 6 July 1964)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malawi",
+     "note": "'on 6 July 1964, Nyasaland became independent... and renamed itself Malawi'."
+    },
+    {
+     "claim": "Stem: landlocked, south-eastern Africa; the lake fills most of its eastern border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Malawi",
+     "note": "'landlocked country in Southeast Africa'; the lake makes up 'over three-quarters of Malawi's eastern boundary'."
+    },
+    {
+     "claim": "Stem: hundreds of kinds of bright cichlid fish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Malawi",
+     "note": "800-1,000 fish species, mostly cichlids (Grokipedia; its Lake Malawi page gives 500 to more than 860 cichlids). 'Hundreds' holds."
+    },
+    {
+     "claim": "Context: the name Malawi from the Maravi, read as 'flames'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Malawi",
+     "note": "Grokipedia: 'Maravi' interpreted as 'flames' (interpretive); Wikipedia: malawi means 'flames' in Chewa. 'Read as' is properly hedged."
+    },
+    {
+     "claim": "Wrong choices: Bechuanaland (Botswana, 30 Sept 1966), Basutoland (Lesotho, 4 Oct 1966), Northern Rhodesia (Zambia, 24 Oct 1964)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate",
+     "note": "All dates confirmed; none was Malawi's name. (Design: the judge's trim of the Botswana and Lesotho dates is a leak fix, not a fact fix.)"
+    },
+    {
+     "claim": "Lake left unnamed (lead's rule)",
+     "result": "ok",
+     "source": "",
+     "note": "Lake Malawi / Lake Nyasa named nowhere."
+    }
+   ]
+  },
+  "689d8f51d2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: FESPACO every second year in Ouagadougou; top prize the Golden Stallion of Yennenga",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panafrican_Film_and_Television_Festival_of_Ouagadougou",
+     "note": "'held biennially in Ouagadougou'; 'The most prestigious award of the festival is the Etalon d'or de Yennenga'; founded 1969."
+    },
+    {
+     "claim": "Stem: Thomas Sankara renamed it Burkina Faso in 1984, 'land of upright people'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burkina_Faso",
+     "note": "Renamed 4 August 1984 by President Thomas Sankara; 'translates to \"land of upright people\"' (Moore burkina, Dyula faso)."
+    },
+    {
+     "claim": "Key: Upper Volta, as a colony and for 24 years after independence",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burkina_Faso",
+     "note": "Colony of Upper Volta from March 1919 (dissolved 1932, re-established 1947); independent as Upper Volta 5 August 1960; 1960 to 1984 is 24 years."
+    },
+    {
+     "claim": "Context: named for the upper basin of the Volta, whose Black, White and Red branches rise there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burkina_Faso",
+     "note": "'the Black Volta, White Volta, and Red Volta tributaries that originate within the country'."
+    },
+    {
+     "claim": "Wrong choices: French Sudan (Mali), Dahomey (Benin), French Guinea (Guinea)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/French_West_Africa",
+     "note": "None was this country's name after independence. (Part of Upper Volta's land was attached to French Sudan in 1932-47, but the stem's '24 years after independence' rules it out.) Dahomey named only as a choice and 'became Benin'; history's kingdom of Dahomey facts not touched."
+    },
+    {
+     "claim": "Names: Burkina Faso, Ouagadougou",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/",
+     "note": "GNS mirror files the country as 'Burkina Faso'; Ouagadougou N (writer's record uni=-2414903). State Department: Burkina Faso."
+    }
+   ]
+  },
+  "8a3e1acefd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'as many as 40,000 girls and young women' each year",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Umhlanga_(ceremony)",
+     "note": "Sources give much larger counts: Africanews reported some 98,000 maidens in 2016 (https://www.africanews.com/2016/08/24/over-98000-virgins-participate-in-swaziland-s-reed-dance-ceremony//), a Getty caption 'up to 100,000', Grokipedia's own Umhlanga page '40,000 to 60,000'; Wikipedia says 'tens of thousands'. 'As many as 40,000' states a ceiling the record exceeds. Fix: 'Each year tens of thousands of girls and young women carry cut reeds to the Queen Mother...'"
+    },
+    {
+     "claim": "Stem: reeds carried to the Queen Mother in the Umhlanga, the reed dance",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Umhlanga_(ceremony)",
+     "note": "Unmarried girls and women 'bring them back to the Queen Mother'; late August or early September at Ludzidzini."
+    },
+    {
+     "claim": "Stem: ringed by South Africa except where it meets Mozambique",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eswatini",
+     "note": "'bordered by South Africa on all sides except the east, where it shares a border with Mozambique'."
+    },
+    {
+     "claim": "Key: Eswatini; Mswati III renamed it in 2018, partly to end confusion with Switzerland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eswatini",
+     "note": "Announced 19 April 2018; 'partially intended to prevent confusion with the similarly named Switzerland' (BBC: 'in part... to avoid foreigners confusing it with Switzerland')."
+    },
+    {
+     "claim": "Context: 'on 19 April 2018, the fiftieth anniversary of its independence'",
+     "result": "error",
+     "source": "https://www.npr.org/sections/thetwo-way/2018/04/20/604000612/swaziland-gets-a-name-change-call-it-eswatini-now",
+     "note": "Independence came on 6 September 1968, so 19 April 2018 was not the anniversary: the king announced the change at celebrations marking both his own fiftieth birthday and fifty years of independence. Fix: 'Swaziland became Eswatini, \"land of the Swazis\", on 19 April 2018, at celebrations of fifty years of independence'."
+    },
+    {
+     "claim": "Context: 'land of the Swazis'; absolute monarch, the last in Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eswatini",
+     "note": "'The name Eswatini means \"land of the Swazis\"'; 'an absolute monarchy, the last of its kind in Africa'."
+    },
+    {
+     "claim": "Wrong choices Lesotho (a kingdom), Botswana and Malawi (republics)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Basutoland",
+     "note": "None renamed in 2018 or bordering Mozambique as described. The judge's swap Namibia also checks out: a republic bordering South Africa, never a kingdom; but word its name change with care: the UN General Assembly renamed the territory Namibia in 1968 and it became independent as Namibia on 21 March 1990 (Grokipedia Namibia), so write 'South West Africa became independent as Namibia in 1990', not 'renamed at independence'."
+    },
+    {
+     "claim": "Names: Eswatini",
+     "result": "ok",
+     "source": "https://travel.state.gov/en/international-travel/travel-advisories/eswatini.html",
+     "note": "The State Department writes Eswatini (travel advisory; state.gov/countries-areas/eswatini). The geographic.org GNS mirror is an old copy and still files the country under 'Swaziland'; no current BGN page was reachable."
+    }
+   ]
+  },
+  "9a31181d1b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: Speke reached the lake in 1858 and named it for Queen Victoria",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Victoria",
+     "note": "First sighted the southern shore on 30 July or 3 August 1858 (Grokipedia gives both); Wikipedia: 'renamed after Queen Victoria by... Speke... in 1858'."
+    },
+    {
+     "claim": "Stem: Buganda lines the lake's northern shore in Uganda",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Buganda",
+     "note": "'along the northern shore of Lake Victoria'."
+    },
+    {
+     "claim": "Key: the Baganda call it Nalubaale",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Victoria",
+     "note": "Luganda 'Nnalubaale' (Wikipedia; Grokipedia). Nalubaale is the usual English spelling."
+    },
+    {
+     "claim": "Stem: a name 'tied to the spirits they honoured there'; context: 'often given as home of the spirits'",
+     "result": "uncertain",
+     "source": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/lakes",
+     "note": "The stem's wording holds on every source (the name is built on lubaale, the Ganda spirits or gods; Mukasa, the lubaale of the lake, had his shrine on Bubembe Island). The translation varies: Grokipedia gives 'home of the spirits' or 'home of the gods'; the SAGE Encyclopedia of African Religion gives 'Mother of Gods' (na- a feminine prefix). A context that holds: 'a name built on lubaale, the Baganda's word for their spirits, read as \"home of the spirits\" or \"mother of the gods\"'."
+    },
+    {
+     "claim": "Context: the Luo of Kenya call it Nam Lolwe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Victoria",
+     "note": "Dholuo 'Nam Lolwe'."
+    },
+    {
+     "claim": "Wrong choice Kyoga: another, shallower lake in Uganda",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Kyoga",
+     "note": "'a large, shallow lake system in central Uganda', mean depth 2-4 m. GNS: Lake Kyoga N (Lake Kioga V)."
+    },
+    {
+     "claim": "Wrong choice Kirinyaga: Kikuyu name of Mount Kenya",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Kenya",
+     "note": "True, but T3 africas-land-and-waters' context already teaches it (judge)."
+    },
+    {
+     "claim": "Wrong choice and context Mosi-oa-Tunya, 'the smoke that thunders', Victoria Falls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Victoria_Falls",
+     "note": "True, but the unit's not_here bars 'Victoria Falls' name Mosi-oa-Tunya (T1 natural-wonders-of-the-world)', whose stem gives it; the context repeats T1's stem fact. Follow the judge's swap."
+    },
+    {
+     "claim": "Judge's swaps: Bunyonyi and Mburo as lakes of Uganda",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/uganda/l/la.html",
+     "note": "Lake Bunyonyi: a freshwater lake in south-western Uganda, mainly Kabale District (Grokipedia Lake_Bunyonyi); Lake Mburo: a lake of western Uganda, the largest of five in Lake Mburo National Park, Kiruhura District (Wikipedia List of lakes of Uganda; park page). GNS mirror: Lake Bunyonyi N (uni=-2421303), Lake Mburo N (uni=-2427318), Lake Kyoga N (uni=-2425995): the plain names are the US forms. Neither is a Ganda name for Lake Victoria."
+    },
+    {
+     "claim": "Hand-over check: T1 great-lakes' Lake Victoria key (largest lake in Africa and the tropics, the Nile at Jinja)",
+     "result": "ok",
+     "source": "",
+     "note": "Not in stem or context ('a vast lake' only)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 questions: 6 ok, 2 error (Nanjing 'since 1403'; Umhlanga 'as many as 40,000' and Eswatini's anniversary date), 1 uncertain (Nalubaale's meaning). For Brandon's report (Brandon's naming rule): Kolkata GNS N, Calcutta C; Chennai GNS N, Madras C; the State Department's posts are the Consulates General Kolkata, Chennai and Mumbai, so by the lead's Varanasi rule Kolkata (Calcutta) and Chennai (Madras) stand. Burma: the GNS mirror files 'Burma (Myanmar)' and a State Department statement of November 2026 still says Burma. Eswatini: the State Department writes Eswatini; the geographic.org GNS mirror is an old copy still filed under Swaziland. Burkina Faso: GNS and State Department both 'Burkina Faso' (Ouagadougou N). Ugandan lakes for the swap: Lake Bunyonyi, Lake Mburo and Lake Kyoga are all GNS standard (N). The CIA World Factbook has been retired (its pages now carry a farewell notice) and state.gov refuses automated fetches. Judge's swaps checked: Mumbai (never British India's capital; context must not touch its seven islands), Namibia (South West Africa became independent as Namibia in 1990; the UN had adopted the name in 1968), Bunyonyi and Mburo (lakes of Uganda). Every rename is told plainly with no verdict. No latitude or longitude degree number anywhere in the draft; Taiwan named nowhere; every they is plural. Grokipedia pages read showed only site interface prompts (edit/sign-in), no instructions followed; the Lake Bunyonyi fetch reported instruction-like text, ignored."
+}

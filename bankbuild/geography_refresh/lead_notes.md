@@ -1364,3 +1364,31 @@ stays the place. T4 stays about 72% US ("keep it").
   Fall Line question), the capital on the Potomac (T1, T4 lines-on-the-land,
   T4 tying-the-country's Cumberland), the Shenandoah Valley as a key, Ohio
   Fever, lines-on-the-land's keys.
+- Steering gathered for T4 who-settled-where and the-lands-of-americas-first-
+  nations (not yet launched): "The French" is keyed (T4 lines-on-the-land:
+  Green Bay's long lots; its context names Detroit); St. Anthony Falls and
+  the Chicago Portage (T4 rivers); Harlem in T5 maps-as-arguments' context;
+  adobe (T4 americans-change-the-land: Taos and Santa Fe's thick walls, so
+  Taos Pueblo is not keyed by adobe); South Dakota by Rushmore in hills the
+  Lakota hold sacred, the Six Grandfathers in its context (T1 the-midwest);
+  a butte at Monument Valley on the Navajo Nation (T1); the Hopi
+  Reservation inside the Navajo Nation (time-zones); the Four Corners'
+  marker on Navajo land (T4 lines-on-the-land); Devils Tower named in T2
+  the-great-plains' context; Wind and Jewel Caves in the Black Hills (T1
+  the-southwest's context); the Aleutian Islands (T4 alaska-and-hawaii).
+- Names fact-check (for the revise): Nanjing "first given under the Ming"
+  (1368, 1403 or 1421 in sources; Jiangning under the Qing); the reed dance
+  "tens of thousands"; Eswatini's 2018 rename announced at the fiftieth
+  independence celebrations (independence 6 September 1968) and the king's
+  fiftieth birthday; Nalubaale's two readings. The judge's swaps (Mumbai,
+  Namibia, Lakes Bunyonyi and Mburo) check out.
+- **T4 how-the-united-states-grew-on-the-map keys:** Nebraska (wholly in
+  the Louisiana Purchase), Florida (the 1819 line), Wyoming (the Texas
+  claim), the San Juan Islands, the Gila, Tucson, the Tohono O'odham, Sitka,
+  Hawaii (a country before it joined).
+- **Lead restems:** T1 the-west context "Sitka was Alaska's capital until
+  1906." -> "Sitka, on an island to the south, and Fairbanks, in the
+  interior, are smaller cities." (T4 keys Sitka); T4 time-zones context "the
+  Tohono O'odham in the Sonoran Desert by the Mexican border" -> "the Tohono
+  O'odham Nation far to the south-west, with its seat at Sells" (T4 keys the
+  Tohono O'odham by the Sonoran border). Both re-gated, 0 failures.
