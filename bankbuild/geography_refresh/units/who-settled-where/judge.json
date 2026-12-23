@@ -1,0 +1,123 @@
+{
+ "unit": "who-settled-where",
+ "questions": {
+  "01171df31b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9819eb2547": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'The friars planned the missions about a day's ride apart' is a booster legend told as fact: the missions are spaced at very uneven intervals, and the day-apart story first appeared in 20th-century advertising (the fact-check's error, from Wikipedia's El Camino Real article and PBS SoCal's Lost LA).",
+     "fix": "Drop the clause: 'The missions run from San Diego, founded in 1769, north to Sonoma, founded in 1823.' If the legend is wanted at all, it goes in the context as a later story ('boosters of the 1900s said ...')."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Standout answer: in a question about a chain of Spanish missions, the key is the only choice that is a Spanish name, while the three lures are all English 'the ... Trail' (the Old Spanish Trail keeps some pull, but its form gives it away as English). T4 tying-the-country's context also names 'the Camino Real' as Spain's royal road from Mexico City.",
+     "fix": "Make the choices parallel by putting a second Spanish-named route in place of the Santa Fe Trail: 'El Camino del Diablo' (the desert road from Sonora to Yuma, which links no California missions); source it. Choices: El Camino Real, El Camino del Diablo, the Old Spanish Trail, the California Trail."
+    }
+   ]
+  },
+  "8d6569dc0c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A safe landing for canoes on the great river' is the one choice that does not mention two nations, so it reads as the odd one out beside three 'two nations' choices.",
+     "fix": "'A canoe landing that two nations shared'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-check's polish: Grokipedia says 'heads of fish', Wikipedia 'fish bones'; the people are usually spelled the Bayogoula.",
+     "fix": "'hung with the heads and bones of fish' or keep 'heads' on Grokipedia; spell 'Bayogoula' in the context."
+    }
+   ]
+  },
+  "21070b6a59": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Weighed as asked: not guessable from the stem. 'Catskill Mountains' pulls toward 'A hill' (a strong lure) and nothing in the stem points at water. One cross-tier hint only: T5 maps-as-arguments' Agloe stem calls 'the Beaver Kill, one of the most famous trout streams', which lets a student who met it infer that a kill is a stream.",
+     "fix": "None here. The lead may let T5 stand (it is a higher tier and the name is the stream's real one) or write 'the Beaverkill River' there."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-check's polish: the Catskills were named by Dutch explorers and traders as much as by settlers.",
+     "fix": "'Dutch traders and settlers of the 1600s left one short word ...'."
+    }
+   ]
+  },
+  "45b8ef3881": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Weighed as asked: 'Deutsch' and 'Deitsch' appear only in the context, not the stem, and 'Pennsylvania Dutch' pushes the guesser toward the Netherlands lure, so the key is not plain from the stem.",
+     "fix": "None."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Germany' did not exist as a country in the 1700s, and the context's 'along the Susquehanna' is true of Lancaster County only (the fact-check's polish).",
+     "fix": "Let the key stand as today's names, or 'the German lands and Switzerland'; context: 'They farmed the rich soil of Lancaster County, along the Susquehanna, ...'."
+    }
+   ]
+  },
+  "22fb935d2e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'sailed from Ulster' hands over the key: Ulster is the north of Ireland, and the Scots-Irish is the only choice that names the Irish. Dropping Ulster alone is not enough, because the Pennsylvania Dutch also went down the backcountry from Pennsylvania into the Carolinas (cooking's Carolina Gold question keys exactly that), so that lure turns partly true.",
+     "fix": "Drop 'from Ulster' ('Some 200,000 to 250,000 people sailed to the American colonies between 1717 and 1775, many of them landing at Philadelphia') and replace 'the Pennsylvania Dutch' with 'the Highland Scots' (who came mostly through Wilmington to North Carolina's Cape Fear valley, not from Pennsylvania); source it. Keep the Huguenots and the Puritans, and keep Ulster in the context."
+    }
+   ]
+  },
+  "1d90e82fc0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Its Chinatown, begun in 1848': Wikipedia dates it to the early 1850s; 'in the gold rush' rests on every source (the fact-check's polish).",
+     "fix": "'Its Chinatown, begun in the gold rush, is the oldest in North America.'"
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The only settlement in the unit with no Native-land clause; the place allows one (the Ohlone, the Yelamu of the peninsula).",
+     "fix": "Optional: add to the context 'on the peninsula where the Yelamu, an Ohlone people, had lived'."
+    }
+   ]
+  },
+  "41c1d58f03": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'rode the train straight north' points at Chicago on a map (Detroit, Cleveland and Pittsburgh lie north-east); this is the unit's own lesson, that the migration followed the rail lines, so it counts as map reasoning, and Bronzeville decides for anyone who knows it. Weighed as asked: it does not lean on T4 weather's Ohio Fever (no 'fever' named; that context's Exodusters went to Kansas, not among these choices); T1's railroad hub does not decide, as all four are rail cities.",
+     "fix": "None needed."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Ida Mae Gladney went first to Milwaukee for a short stay, then to Chicago (per the book), so 'Which city did she move to?' is loose.",
+     "fix": "'In which city did she make her home?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "2 revise, 6 ok; 1 high, 2 medium. Each people's settling is its own story (Spain at St. Augustine and the missions, the French at Baton Rouge, the Dutch on the Hudson, the Germans round Lancaster, the Scots-Irish in the backcountry, the Chinese of Gold Mountain, the Great Migration), strands as planned (people 6, places 2). Stance holds: the Timucua at Seloy, the mission peoples with the missions' toll ('not free to leave', disease), the Houma and the Bayougoula, the Lenape, the Susquehannock, the backcountry's Native nations are each said plainly once, and the Great Migration is told plainly ('segregated Mississippi', six million) with no sermon. Only San Francisco lacks a Native clause (optional). The El Camino Real question carries the unit's one broken fact (the day-apart legend) and its one standout; the Scots-Irish question gives its key away through Ulster. Cross-unit: San Francisco and Chicago are keyed by new facts (T1 keys the Golden Gate and the railroad hub); Sacramento, Santa Fe, Detroit and Pittsburgh are only lures; T4 lines-on-the-land's 'The French' is not keyed; Ohio Fever is not leaned on; T1 the-southeast's Tallahassee context names St. Augustine without keying it; the Wagon Road is not named here. No latitude or longitude degree number anywhere; no Gulf mention; Taiwan named nowhere; every they/their is plural; no banned stance words; no bracketed names."
+}

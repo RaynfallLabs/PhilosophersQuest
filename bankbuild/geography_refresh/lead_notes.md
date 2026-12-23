@@ -1439,3 +1439,13 @@ stays the place. T4 stays about 72% US ("keep it").
   Wikipedia and PBS SoCal).
 - Tier audits begin: audit:T1 held in a slot (briefs _briefs/audit_T<n>.md,
   packets _briefs/packet_T<n>.md).
+- Judge (US growth / colonies / settlers): US growth 1 ok, 8 revise (state-
+  map deductions killed lures; Phoenix named in the Gila stem kills the
+  Tucson lure; time-zones places the Navajo and Hopi; Sitka's island clause);
+  colonies 3 ok, 6 revise (frost season high; Oglethorpe gives Savannah away;
+  stone-wall choices dead); settlers 6 ok, 2 revise (the day's-ride legend
+  high; El Camino Real the only Spanish name; "Ulster" gives the Scots-Irish
+  away). To the revise.
+- **Lead restem:** T1 the-west context "Sitka, on an island to the south,
+  and Fairbanks, in the interior, are smaller cities." -> "Sitka and
+  Fairbanks are smaller cities." (no island clue). Re-gated, 0 failures.
