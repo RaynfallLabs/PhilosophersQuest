@@ -1309,3 +1309,10 @@ stays the place. T4 stays about 72% US ("keep it").
   T3), Lake Victoria (T1), Mumbai, Bengaluru, Côte d'Ivoire (T3), the DRC
   (key Zaire), Tanzania (key Zanzibar or Tanganyika), Türkiye by Ararat (T3);
   Burma written Burma (Myanmar) as the US government keeps it.
+- **T3 wonders-and-ancient-cities-of-africa-and-asia keys:** Thebes
+  opposite Luxor on the west bank, Djenné (the replastering), Matmata,
+  Petra's flood dams and cisterns, Persepolis's terrace, Shibam on a rise
+  above a dry valley floor, Derinkuyu, Ellora, Bagan, Mount Merapi
+  (Borobudur). For Brandon's report: GNS standard "Pagan" (Bagan kept, the
+  State Department form), "Djénne", Tombouctou (Timbuktu kept); Kaymakli
+  left out (no US name record).

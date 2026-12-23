@@ -1,0 +1,489 @@
+{
+ "unit": "peoples-and-languages-of-africa-and-asia",
+ "questions": {
+  "eed40672b2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Persian is Iran's official language, used in its schools and government",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persian_language",
+     "note": "Grokipedia: 'the sole official language of Iran', the standard for 'education, media, and administration across Iran'. Constitution Article 15: Persian is the official language and script; official documents and schoolbooks are in it (https://en.wikipedia.org/wiki/Languages_of_Iran)."
+    },
+    {
+     "claim": "Yalda is the longest night of the year; families stay up late with pomegranates and watermelon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yald%C4%81_Night",
+     "note": "Wikipedia: 'celebrated on winter solstice, the longest and darkest night of the year'; families gather to eat and read poetry until after midnight; 'pomegranates and watermelons are particularly significant'."
+    },
+    {
+     "claim": "Families open a book of Hafez's poems at random to read their fortunes on Yalda",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hafez",
+     "note": "Grokipedia: fal-e Hafez, 'a bibliomantic tradition of random selection for divination'; Yalda readings 'accompany feasts of pomegranates and watermelons'. Wikipedia Yalda: 'divination using the Divan of Hafez'."
+    },
+    {
+     "claim": "Hafez wrote more than six centuries ago, in Persian",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hafez",
+     "note": "c. 1320-1390 (died about AH 791 / 1390), about 636 years ago; 'a Persian lyric poet born in Shiraz'."
+    },
+    {
+     "claim": "Wrong choice Arabic: not Iran's official language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Iran",
+     "note": "Constitution Article 16 makes Arabic a compulsory school subject after primary school (the language of the Qur'an), but Article 15 makes Persian alone the official language; the stem's 'official tongue' rules Arabic out. Hafez wrote in Persian with some Arabic loanwords and lines."
+    },
+    {
+     "claim": "Wrong choices Turkish and Urdu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Urdu",
+     "note": "Turkish is Türkiye's language (https://grokipedia.com/page/Turkish_language); Urdu is 'the national language and lingua franca of Pakistan'. Neither is Iran's official tongue."
+    },
+    {
+     "claim": "Context: Iranians call it Farsi; written in a form of the Arabic script",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persian_language",
+     "note": "'known as Farsi in Iran'; 'written in the Perso-Arabic script', a modified Arabic alphabet with four added letters."
+    },
+    {
+     "claim": "Context: Hafez's tomb in Shiraz draws crowds of visitors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hafez",
+     "note": "Buried in Shiraz (Golgasht-e Mosalla); Grokipedia cites heavy visitor numbers. US records spell the city Shīrāz (diacritics only); Shiraz stands."
+    },
+    {
+     "claim": "Context: Arabic the main language from Morocco to Iraq; Turkish of Türkiye (Turkey); Urdu Pakistan's national language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arabic",
+     "note": "Arabic official from Morocco and Mauritania to Iraq and Oman; Türkiye is the BGN form, with Turkey in brackets as the lead's rule asks."
+    }
+   ]
+  },
+  "fc013eedcb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hebrew, now spoken by children in Israel, was for some 1,700 years no one's mother tongue but lived on in prayer and books",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hebrew_language",
+     "note": "Wikipedia: 'Most scholars now date the demise of Hebrew as a spoken language to the end of the Roman period', about 200 CE (the lead also gives 'between 200 and 400 CE'); Wikipedia's Revival page: no mother-tongue use after the 2nd century CE until the revival 'circa 1880'. 200 CE to the 1880s is about 1,680 years: 'some 1,700' holds. Grokipedia: 'by approximately 200 CE ... ceased functioning as a native mother tongue'; it lived on as 'a liturgical and scholarly medium'."
+    },
+    {
+     "claim": "In the 1880s a few families in Jerusalem began raising their children to speak it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Revival_of_the_Hebrew_language",
+     "note": "Ben-Yehuda reached Jerusalem in 1881 and raised his children as native Hebrew speakers; 'ten years after his immigration ... only four families in Jerusalem that used Hebrew exclusively'. 'A few families' fits."
+    },
+    {
+     "claim": "Schools soon taught in it too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Revival_of_the_Hebrew_language",
+     "note": "1886: the school at Rishon LeZion taught 'exclusively in Hebrew', 'the first Hebrew school of modern times'; Ben-Yehuda briefly taught in Hebrew at a boys' school in Jerusalem."
+    },
+    {
+     "claim": "Wrong choices Aramaic, Latin, Coptic",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Neo-Aramaic_languages",
+     "note": "Aramaic never lost its native speakers (Neo-Aramaic: about 500,000-600,000, mostly in villages and enclaves); Latin and Coptic were never revived as the everyday tongue of Israel's children. Coptic: a minority spoken language 'until at least the 17th century', still the liturgical language of the Coptic Orthodox Church (https://grokipedia.com/page/Coptic_language)."
+    },
+    {
+     "claim": "Context: Ben-Yehuda settled in Jerusalem in 1881; his son became the first native speaker of modern Hebrew",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Revival_of_the_Hebrew_language",
+     "note": "Arrived October 1881; Itamar Ben-Avi, born in Jerusalem on 31 July 1882, 'became the first native speaker of Modern Hebrew'."
+    },
+    {
+     "claim": "Context: today the main language of Israel, spoken by some 9 million people; the only revival on such a scale",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hebrew_language",
+     "note": "Infobox: 9 million speakers of Modern Hebrew (2018); 'the only successful large-scale example of linguistic revival'. Grokipedia: spoken by most of Israel's about 9.3 million residents."
+    },
+    {
+     "claim": "Context: Aramaic 'still spoken in a few villages and homes'; Latin in the Catholic Church's documents and worship; Coptic in the prayers of Egypt's Coptic Christians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Neo-Aramaic_languages",
+     "note": "Grokipedia: mostly small 'isolated highland enclaves' and three Syrian villages for Western Neo-Aramaic, plus diaspora homes; 'villages and homes' holds (the writer may prefer 'villages and homes from Syria to Iraq and Iran', since 'a few' undersells half a million speakers). Latin: official language of the Catholic Church (https://en.wikipedia.org/wiki/Ecclesiastical_Latin)."
+    }
+   ]
+  },
+  "a3eddce78e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Tanzania, an East African country of more than 120 peoples and more than 100 languages",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Languages_of_Tanzania",
+     "note": "'more than 120 distinct groups'; 'approximately 126 living languages', 119 of them indigenous (Ethnologue)."
+    },
+    {
+     "claim": "Nearly everyone also speaks Swahili, chosen as the national language soon after independence",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Languages_of_Tanzania",
+     "note": "Spoken by about 93-95%; 'declared Swahili the national language in 1962', shortly after independence in 1961."
+    },
+    {
+     "claim": "Swahili is the language of lessons in most public primary schools",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Languages_of_Tanzania",
+     "note": "'Swahili as the medium of instruction for primary levels (grades 1-7)'; a few government English-medium primary schools exist, so 'most' is exact."
+    },
+    {
+     "claim": "Swahili is the language of most debates in parliament",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Languages_of_Tanzania",
+     "note": "Proceedings 'almost exclusively in Kiswahili since the 1960s'."
+    },
+    {
+     "claim": "Wrong choices Kenya, Uganda, Rwanda",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Kenya",
+     "note": "Kenya: about 68 languages and some 40-odd peoples; Uganda: about 40 languages; Rwanda: Kinyarwanda spoken by nearly all. None has 120-plus peoples or Swahili-medium primary schools and parliament."
+    },
+    {
+     "claim": "Context: secondary schools and universities teach in English",
+     "result": "ok",
+     "source": "https://www.thecitizen.co.tz/tanzania/news/national/author-abdilatif-abdalla-revives-debate-on-kiswahili-in-schools-5423722",
+     "note": "True in practice (English dominates secondary and higher education, April 2026). The 2023 policy lets some secondary schools choose Kiswahili if they meet set criteria, so 'teach mostly in English' would hold through a change."
+    },
+    {
+     "claim": "Context: Kenya and Uganda name Swahili an official language; most of their primary schools move from local languages to English after the first three years",
+     "result": "ok",
+     "source": "https://www.standardmedia.co.ke/world/article/2001449634/uganda-adopts-swahili-as-an-official-language",
+     "note": "Kenya: Swahili official and national under the 2010 constitution, local language in grades 1-3 and English from grade 4. Uganda: cabinet adopted Swahili as an official language in July 2022 (the 2005 constitutional amendment named it the second official language); local language P1-P3, English from P4 in rural government schools."
+    },
+    {
+     "claim": "Context: in Rwanda, where nearly everyone speaks Kinyarwanda, lessons are in English",
+     "result": "ok",
+     "source": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/rwanda_Foundational_Learning_Strategy_2024.pdf",
+     "note": "English replaced Kinyarwanda as the language of instruction from Primary 1 in 2019; a March 2026 evidence brief (https://air.org/sites/default/files/2026-04/BUILD-Rwanda-Evidence-Brief-March-2026.pdf) still describes the English-medium policy in the early grades."
+    }
+   ]
+  },
+  "ba94c0a833": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Tuareg live in the central Sahara, from southern Algeria and Libya to Mali and Niger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tuareg_people",
+     "note": "'inhabit the central Sahara Desert and portions of the Sahel' of Mali, Niger, Algeria, Libya (also Mauritania and Burkina Faso); core lands the Hoggar of southern Algeria and the Fezzan of south-western Libya."
+    },
+    {
+     "claim": "Men wind a long indigo veil around head and face, whose dye can tint the skin blue",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tuareg_people",
+     "note": "The tagelmust, indigo-dyed cotton worn as turban and face veil from puberty; the dye 'yields a durable blue hue that rubs off on the skin' ('blue people')."
+    },
+    {
+     "claim": "Their camel caravans have carried salt across the desert for centuries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tuareg_people",
+     "note": "Tuareg confederations controlled trans-Saharan routes from the late medieval period; 'caravans carrying salt slabs southward'; 30,000 camels in an 1823 salt caravan from Kawar."
+    },
+    {
+     "claim": "They write their language in an old script called Tifinagh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tifinagh",
+     "note": "Traditional Tifinagh is 'still used by the Tuareg people of the Sahara desert', mostly for short messages, games and crafts (Grokipedia: used 'sporadically'; Latin letters dominate schooling). The stem's plain claim holds."
+    },
+    {
+     "claim": "Wrong choices: the Bedouin, the Nubians, the Hausa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hausa_people",
+     "note": "Bedouin: Arabic-speaking herders (no Tifinagh); Nubians: Nile valley of southern Egypt and northern Sudan; Hausa: Sahel and savanna of southern Niger and northern Nigeria, famous for indigo cloth but not of the central Sahara and not Tifinagh writers. The stem's conjunction rules each out."
+    },
+    {
+     "claim": "Context: the Tuareg are an Amazigh (Berber) people who speak Tamasheq; Tuareg women do not veil their faces",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tuareg_people",
+     "note": "Tamasheq, 'a Berber language within the Afroasiatic family'; 'Tuareg women eschew face veiling'."
+    },
+    {
+     "claim": "Context: other Amazigh peoples in the Atlas and across North Africa; Bedouin from North Africa to Arabia; Nubians on the Nile in southern Egypt and northern Sudan; Hausa farmers and traders of the Sahel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bedouin",
+     "note": "Bedouin: 'pastorally semi-nomadic Arab tribes' of North Africa, Arabia, the Levant and Iraq. Nubians: 'from southern Egypt to northern Sudan' (https://en.wikipedia.org/wiki/Nubians). Hausa 'traditionally agriculturists' and long-distance traders (Kano)."
+    }
+   ]
+  },
+  "e0feccad93": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Kurds, tens of millions of people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kurds",
+     "note": "30-45 million (infobox: 30-35 million WKI 2024; 30-40 million CIA 2015; 36.4-45.6 million Kurdish Institute of Paris 2017). 'Tens of millions' holds across every estimate."
+    },
+    {
+     "claim": "Their homeland is one of the most mountainous lands on Earth, where Türkiye (Turkey), Iraq, Iran and Syria meet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kurdistan",
+     "note": "Wikipedia: 'Kurdistan is one of the most mountainous regions in the world'; it takes in the north-western Zagros and the eastern Taurus across south-eastern Turkey, northern Iraq, north-western Iran and northern Syria. Grokipedia: 'a mountainous plateau'."
+    },
+    {
+     "claim": "Latin letters on the Turkish and Syrian side; Arabic-based letters in Iraq and Iran",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kurdish_alphabets",
+     "note": "Hawar (Latin) is 'the primary script for Kurmanji in regions like Turkish Kurdistan, Syrian Rojava'; the Kurdo-Arabic script is official for Sorani in Iraq's Kurdistan Region, and Iranian Kurds use 'a modified Perso-Arabic script'."
+    },
+    {
+     "claim": "Wrong choices: the Armenians, the Pashtuns, the Druze",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Druze",
+     "note": "Armenians write in their own alphabet (Mesrop Mashtots, about 405); Pashtuns live in Afghanistan and Pakistan; the Druze (800,000-1 million) speak Levantine Arabic and live mainly in Syria, Lebanon, Israel and Jordan. None writes in both Latin and Arabic-based letters across the four countries."
+    },
+    {
+     "claim": "Context: 'Most Kurds live in Türkiye (Turkey)'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Kurds",
+     "note": "Türkiye has the largest Kurdish population (14.3-20 million of 30-45 million, about 45-48%; a 1991 figure put 48% there), but not clearly a majority, so 'Most' can read as false. Fix: 'More Kurds live in Türkiye (Turkey) than in any other country, with millions more in Iran, Iraq and Syria...'"
+    },
+    {
+     "claim": "Context: among the eastern Taurus and Zagros; Latin alphabet drawn up in the 1930s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kurdish_alphabets",
+     "note": "Celadet Bedirxan introduced the Hawar alphabet in 1932. Taurus and Zagros are the conventional English names (GNS forms not confirmed)."
+    },
+    {
+     "claim": "Context: Kurds in Iraq and Iran use a Kurdish form of the Arabic script",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kurdish_alphabets",
+     "note": ""
+    },
+    {
+     "claim": "Lane: not the T5 'nation without a state' key",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/states-nations-and-borders/final.json",
+     "note": "T5's stem gives Newroz, '30 to 45 million Kurds share a language and a long history', Erbil; this stem says nothing of a state, Newroz or Erbil. The T5 key is a type, this one the people."
+    }
+   ]
+  },
+  "df24df6768": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "An Indian banknote gives its value in Hindi and English, and in fifteen more languages on a panel on the back (17 in all)",
+     "result": "ok",
+     "source": "https://rbi.org.in/commonman/English/Currency/Scripts/LanguagePanelonNotes.aspx",
+     "note": "RBI: 'Contemporary Currency notes have 15 languages on the panel which appear on the reverse of the note.' Wikipedia (Mahatma Gandhi New Series): 'Each banknote has its amount written in 17 languages', English and Hindi on the front."
+    },
+    {
+     "claim": "Tamil is one of the fifteen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi_New_Series",
+     "note": "Panel: Assamese, Bengali, Gujarati, Kannada, Kashmiri, Konkani, Malayalam, Marathi, Nepali, Odia, Punjabi, Sanskrit, Tamil, Telugu, Urdu. Telugu, Kannada and Sanskrit (the wrong choices) are on it too, so every choice is on the panel."
+    },
+    {
+     "claim": "Key: Tamil is still spoken by tens of millions",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tamil_language",
+     "note": "About 80 million first-language speakers; 69.8 million in India (2011 census)."
+    },
+    {
+     "claim": "Poems written in it some 2,000 years ago are read to this day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tamil_language",
+     "note": "Sangam poetry 'compiled between circa 300 BCE and 300 CE' (Wikipedia: 1st century BCE to 5th century CE); 'one of the world's longest-surviving classical languages with continuous usage'. The stem makes no 'oldest language' claim."
+    },
+    {
+     "claim": "Wrong choice Telugu: no 2,000-year-old poems",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Telugu_language",
+     "note": "First long inscription entirely in Telugu 575 CE; Nannaya's Mahabharata 1022 CE (Telugu words appear in older Prakrit inscriptions, but no Telugu poems of that age)."
+    },
+    {
+     "claim": "Wrong choice Kannada: no 2,000-year-old poems",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kannada_literature",
+     "note": "Halmidi inscription 'usually ... the fifth century', 'the earliest example of written Kannada'; Kavirajamarga c. 850 CE the oldest literary work."
+    },
+    {
+     "claim": "Wrong choice Sanskrit: not spoken by tens of millions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sanskrit",
+     "note": "'there are no known native speakers of Sanskrit' (about 25,000 reported it in the 2011 census); the 'tens of millions' clause rules it out though its poems are old."
+    },
+    {
+     "claim": "Context: Tamil official in Tamil Nadu, Sri Lanka and Singapore; first language India declared classical, in 2004",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tamil_language",
+     "note": "'Recognized as a classical language of India in October 2004, the first to receive this designation'; official in Sri Lanka (1978 constitution) and one of Singapore's four official languages."
+    },
+    {
+     "claim": "Context: oldest writings in Telugu and Kannada about 1,500 years old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Telugu_language",
+     "note": "Telugu 575 CE (about 1,450 years), Kannada fifth century (about 1,550 years). Telugu words in older Prakrit inscriptions (4th century BCE) do not make Telugu writings; 'the oldest texts wholly in Telugu and Kannada' would be still more exact."
+    },
+    {
+     "claim": "Context: Hindi the mother tongue of about 44 in 100 Indians, mostly in the north; English a link language",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Languages_of_India",
+     "note": "2011 census: Hindi 528 million, 43.63% (the census's Hindi group, which takes in many regional mother tongues)."
+    }
+   ]
+  },
+  "ee8d74792b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: close to a billion people speak Mandarin from birth, more than any other language",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
+     "note": "Ethnologue (2026): Mandarin 988 million L1, then Spanish 487 million, English 372 million, Hindi 347 million. Said timelessly ('close to a billion'), it holds; the lead's margin is very wide."
+    },
+    {
+     "claim": "Its standard form's sounds come from the speech of Beijing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Chinese",
+     "note": "'The pronunciation of Standard Chinese is defined as that of the Beijing dialect.'"
+    },
+    {
+     "claim": "Standard form is the language of lessons in schools across China",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Chinese",
+     "note": "In mainland China 'After the second grade, the entire educational system is in Standard Chinese.' Hong Kong and Macau (about 8 million) teach mostly in Cantonese or English; 'across mainland China' would be exact and keeps the mainland-only telling the lead asked for. Taiwan is not named."
+    },
+    {
+     "claim": "Like the other forms of Chinese, written in thousands of characters, not an alphabet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mandarin_Chinese",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Cantonese, Shanghainese, Hakka: none near a billion native speakers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
+     "note": "Yue (Cantonese) 85 million; Wu (Shanghainese is a form of it) 83 million; Hakka about 3.5% of China's first-language speakers."
+    },
+    {
+     "claim": "Context: Mandarin the everyday speech of most of northern and south-western China; about eight in ten of China's people can speak Putonghua",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Chinese",
+     "note": "'over 80%' could speak Standard Chinese as of 2020 (government figure 80.72%)."
+    },
+    {
+     "claim": "Context: Cantonese centred on Guangzhou; Shanghainese a form of Wu; Hakka in the hills of the south-east; speakers often cannot understand one another",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Varieties_of_Chinese",
+     "note": ""
+    }
+   ]
+  },
+  "91494d8b7f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Kalahari, a vast sandy land where the San have lived for thousands of years and many still live",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kalahari_Desert",
+     "note": "'a large semi-arid sandy savanna' of about 900,000 km2; San habitation 'exceeds 20,000 years'. San today about 90,000-100,000, mostly in Botswana and Namibia, in Kalahari lands (https://grokipedia.com/page/San_people)."
+    },
+    {
+     "claim": "The San are one of the oldest peoples of southern Africa",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/San_people",
+     "note": "San 'harbor the most ancient diverging lineages among extant human populations'."
+    },
+    {
+     "claim": "Their languages use clicks as ordinary sounds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/San_people",
+     "note": "San languages are 'rich in click consonants'."
+    },
+    {
+     "claim": "They carried water in empty ostrich eggshells and drew it from wild melons and roots",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kalahari_Desert",
+     "note": "San use 'seasonal water sources like tsamma melons and underground roots' and 'ostrich eggshell storage'; Grokipedia San: 'up to 1 liter per ostrich eggshell'."
+    },
+    {
+     "claim": "Wrong choices: the Namib, the Karoo, the Highveld",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karoo",
+     "note": "Namib: a coastal desert where few people live today; Karoo: a semi-desert of South Africa, rocky rather than sandy, whose |Xam San did not survive as a people there; Highveld: a high grassland plateau. None is the vast sandy home where many San live now."
+    },
+    {
+     "claim": "Context: some 900,000 square km over most of Botswana and parts of Namibia and South Africa; San there some 20,000 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kalahari_Desert",
+     "note": "Covers 'most of Botswana, the eastern third of Namibia' and the northern edge of South Africa's Northern Cape."
+    },
+    {
+     "claim": "Context: the Namib is the coastal desert to its west; the Karoo a semi-desert of South Africa; the Highveld a high grassland plateau around Johannesburg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Highveld",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Xhosa, the language of about 8 million people, most of them in South Africa's Eastern Cape'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/2022_South_African_census",
+     "note": "8 million is the 2011/2013 figure (Wikipedia's Xhosa page still says 'approximately 8 million', citing 2013). South Africa's 2022 census counts 10,073,111 isiXhosa home-language speakers (16.3%), and 81.8% of the Eastern Cape's 7.23 million people speak it at home, about 5.9 million, so 'most of them in the Eastern Cape' still holds. Fix: 'Xhosa, the home language of about 10 million people (2022 census), most of them in South Africa's Eastern Cape' or 'of millions of people'."
+    },
+    {
+     "claim": "Context: Xhosa has some 15 to 21 click sounds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xhosa_language",
+     "note": "'It has 15 to 21 click consonants, depending on speaker and dialect.'"
+    }
+   ]
+  },
+  "5e7fba51d8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Dakar sits on a peninsula that reaches farther west than any other part of mainland Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cap-Vert",
+     "note": "The Cap-Vert peninsula is 'the westernmost point of the continent of Africa and of the Afro-Eurasia mainland'; Pointe des Almadies is its north-western cape; Dakar occupies its southern tip. Wikipedia Senegal: 'the westernmost point of continental Africa'."
+    },
+    {
+     "claim": "The African Renaissance Monument stands on a hill there, a bronze statue 52 m tall",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+     "note": "Bronze, on one of the Collines des Mamelles hills (Ouakam), unveiled 3 April 2010: all ok. The height is disputed: Wikipedia gives 50 m; Grokipedia gives 49 m in its introduction and 52 m in its body (https://grokipedia.com/page/African_Renaissance_Monument); Lonely Planet and Africanews say 49 m. Fix: 'a bronze statue about 50 m tall'."
+    },
+    {
+     "claim": "Most Senegalese speak African languages at home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Senegal",
+     "note": "French is spoken by about 26%, and 'Less than 1% of the population report using French as their main language of communication.'"
+    },
+    {
+     "claim": "Key: French stayed after colonial rule and is still Senegal's only official language (2026), used in government, courts and universities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Senegal",
+     "note": "'French is the only official language of Senegal' (constitution of 2001, revised 2016: 'The official language of the Republic of Senegal is French', https://www.constituteproject.org/constitution/Senegal_2016). A 28 July 2026 article: French remains the language 'des institutions, de la justice, de l'enseignement supérieur' (https://fr.allafrica.com/stories/202607280371.html). President Faye speaks in French and Wolof and pledges more national languages in schools, but no constitutional change was found as of December 2026."
+    },
+    {
+     "claim": "Wrong choices English, Portuguese, Spanish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Senegal",
+     "note": "None is official in Senegal; each belongs to a neighbour or another former colony."
+    },
+    {
+     "claim": "Context: independence from France in 1960",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Senegal",
+     "note": "Independent with the Mali Federation on 20 June 1960; Senegal withdrew on 20 August 1960."
+    },
+    {
+     "claim": "Context: several African languages named national languages and being brought into early school lessons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_Senegal",
+     "note": "National languages since 1978 (expanded 2001); a bilingual-education policy being rolled out (2015 policy, implementation from 2023; 2026 article: bilingual teaching planned to grow)."
+    },
+    {
+     "claim": "Context: English official in The Gambia; Portuguese in Guinea-Bissau to the south; Spanish in Equatorial Guinea, the only African country with Spanish official",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+     "note": "Wikipedia: 'the only sovereign country in Africa where Spanish is an official language' (the partly recognised Sahrawi Republic also uses Spanish; Ceuta, Melilla and the Canaries are Spain). Guinea-Bissau borders Senegal to the south."
+    }
+   ]
+  }
+ },
+ "unit_notes": "2 places, 7 people. No Taiwan; no latitude or longitude numbers; no singular they; no banned stance words; peoples told as living peoples and French in Senegal stated as plain fact. Overlaps checked: the Kurds stem stays off T5 states-nations' key (no state, Newroz, Erbil); Hebrew is not called Afro-Asiatic and Tamil not Dravidian (T5 languages); the Kalahari context names Botswana, as T3 why-the-dry-places' stem does (its key is the Tropic of Capricorn, so nothing is given away); Nigeria's languages are not keyed (the Hausa only a wrong choice); no context says what another unit keys. Names: Shiraz is GNS Shīrāz (diacritics only); the Taurus and Zagros GNS forms were not confirmed. Grokipedia's edit-form text (interface copy) was read as data, never followed."
+}
