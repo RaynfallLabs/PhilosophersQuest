@@ -1449,3 +1449,10 @@ stays the place. T4 stays about 72% US ("keep it").
 - **Lead restem:** T1 the-west context "Sitka, on an island to the south,
   and Fairbanks, in the interior, are smaller cities." -> "Sitka and
   Fairbanks are smaller cities." (no island clue). Re-gated, 0 failures.
+- **T4 the-lands-of-americas-first-nations keys:** Chaco Canyon (its
+  straight roads), Taos Pueblo, the Seneca (Keepers of the Western Door),
+  Devils Tower (Mato Tipila), the Navajo Nation (Canyon de Chelly),
+  Connecticut (its Mohegan name), Tahlequah, Illinois (Cahokia), Mesa Verde
+  (seep springs). Watch: T4 time-zones' stem places the Navajo Nation in
+  Arizona's north-east; T2 the-great-plains' context places Devils Tower in
+  Wyoming and names Courthouse Rock and Shiprock.

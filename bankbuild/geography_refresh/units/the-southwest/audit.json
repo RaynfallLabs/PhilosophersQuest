@@ -1,0 +1,21 @@
+{
+ "unit": "the-southwest",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "88996a16d8",
+   "rule": 6,
+   "severity": "low",
+   "what": "context: A Choctaw leader put forward the name in 1866, from okla, 'people', and humma, 'red'. Only Alaska",
+   "fix": "A Choctaw leader put forward the name in 1866, from okla, 'people', and humma, 'red'. In the 1800s the US government forced many of Oklahoma's Native nations to move there from homelands farther east, onto land it had set aside as Indian Territory. Only Alaska"
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "Today 38 Native American nations make their home base in Oklahoma, and each one runs its own government. Only Alaska and California are home to more.",
+   "fix": "Today 38 Native American nations make their home base in Oklahoma, and each one runs its own government. In the 1800s the US government forced many of them to move there from homelands farther east, onto land it had set aside as Indian Territory. Only Alaska and California are home to more."
+  }
+ ],
+ "note": "T1 audit, questions and card read. Native American nations are named as living peoples with their own governments (88996a16d8) and the Spanish heritage (Santa Fe, the Alamo, the place names) is told plainly, as the framing note asks. Both flags are low and one point: the unit says nearly 40 nations are based in Oklahoma but not why, so a reader may think they were always there; one plain clause (the US government's removal to Indian Territory), in active voice and with no reveal, keeps the colonial record honest. Phoenix's heat and Nevada's dryness are descriptive."
+}

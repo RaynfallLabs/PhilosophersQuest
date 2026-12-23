@@ -1,0 +1,21 @@
+{
+ "unit": "great-mountains-of-the-world",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "24cf730928",
+   "rule": 6,
+   "severity": "medium",
+   "what": "choices: Aconcagua | Mount McKinley (Denali) | Ojos del Salado | Huascarán",
+   "fix": "Aconcagua | Chimborazo | Ojos del Salado | Huascarán"
+  },
+  {
+   "where": "24cf730928",
+   "rule": 6,
+   "severity": "medium",
+   "what": "context: Mount McKinley (Denali), the highest peak of North America, stands about 770 m lower, and Ojos del Salado and Huascarán are other high peaks of the Andes that fall short of it.",
+   "fix": "Mount McKinley (Denali), the highest peak of North America, stands about 770 m lower, and Ojos del Salado, Huascarán and Chimborazo are other high peaks of the Andes that fall short of it."
+  }
+ ],
+ "note": "T1 audit, questions and card read. One breach of Brandon's names ruling: in 24cf730928 'Mount McKinley (Denali)' is the only bracketed name among plain choices. The fix swaps in Chimborazo (Ecuador, about 6,260 m, plain name), keeping four Andean-and-Americas peaks, and the context keeps McKinley's comparison and names the new choice (apply the two together). Otherwise clean: Everest (1ff2e24a51) puts 'the Tibet region of China' on the north side without comment; Mont Blanc's summit line (fbd73b3894, card) is told as a disagreement with each country's claim attributed and no verdict, and the key ('France and Italy') takes no side on the summit. Thin air on Everest is stated without dwelling on danger."
+}

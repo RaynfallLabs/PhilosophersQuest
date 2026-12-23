@@ -1,0 +1,21 @@
+{
+ "unit": "the-globe-and-its-great-lines",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "f88a85d4dc",
+   "rule": 6,
+   "severity": "medium",
+   "what": "choices: 90 degrees south | 180 degrees south | 45 degrees south | 60 degrees south",
+   "fix": "90 degrees south | 90 degrees north | 0 degrees | 90 degrees east"
+  },
+  {
+   "where": "f88a85d4dc",
+   "rule": 6,
+   "severity": "medium",
+   "what": "context: Latitude counts up to 90 degrees at each pole, so the South Pole, on Antarctica's ice sheet, lies at 90 degrees south, and the North Pole, on the drifting sea ice of the Arctic Ocean, at 90 degrees north. Longitude, measured east and west, is the count that runs to 180 degrees.",
+   "fix": "Latitude counts from 0 degrees at the equator up to 90 degrees at each pole, so the South Pole, on Antarctica's ice sheet, lies at 90 degrees south, and the North Pole, on the drifting sea ice of the Arctic Ocean, at 90 degrees north. East and west belong to longitude, which is counted from the prime meridian, so 90 degrees east marks a line of longitude, not a pole."
+  }
+ ],
+ "note": "T1 audit, questions and card read. One breach of Brandon's latitude-longitude ruling (no degree number other than 0 and 90 anywhere, stem, choice or context): f88a85d4dc offers 180, 45 and 60 degrees south as wrong choices, and its context gives longitude's 180 degrees. The fix uses only 0 and 90: the north-south mix-up (90 degrees north), the equator's number (0 degrees) and the latitude-longitude mix-up (90 degrees east), and the context explains each (apply the two together). The card already avoids 180 ('to a line far out in the Pacific Ocean'). Otherwise clean: the equator (0) and prime meridian (0) are the allowed numbers; the line-crossing ceremony (da8633cb02) is told lightly as a sailors' custom, with no hazing detail; batik and Nairobi's park are flavour."
+}

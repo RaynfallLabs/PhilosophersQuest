@@ -1,0 +1,21 @@
+{
+ "unit": "famous-countries-of-the-world",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "0c192239a2",
+   "rule": 6,
+   "severity": "medium",
+   "what": "choices: Greece | Italy | Türkiye (Turkey) | Spain",
+   "fix": "Greece | Italy | France | Spain"
+  },
+  {
+   "where": "0c192239a2",
+   "rule": 6,
+   "severity": "medium",
+   "what": "context: Italy, Türkiye and Spain each have fewer than a thousand islands.",
+   "fix": "Italy, France and Spain are Mediterranean countries too, and Italy and France hold big islands such as Sicily and Corsica, but none of the three has the Acropolis."
+  }
+ ],
+ "note": "T1 audit, questions and card read. One breach of Brandon's names ruling: in 0c192239a2 'Türkiye (Turkey)' is the only bracketed name among three plain choices, which makes it stand out (the ruling: a bracketed name never stands alone among plain choices). The fix swaps in a plain Mediterranean country, and the context follows (apply the two together; the new context makes no island count for the three, so it stays true). Otherwise clean: every capital carries its hook (Big Ben, the Acropolis, the minarets, the Great Wall, Lake Burley Griffin); Cairo's mosques are 'Muslim houses of prayer', and Carnival comes 'before the Christian season of Lent', both plain and symmetric."
+}
