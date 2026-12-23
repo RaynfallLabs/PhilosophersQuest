@@ -1244,3 +1244,10 @@ stays the place. T4 stays about 72% US ("keep it").
   (written Chornobyl (Chernobyl)), "Pripyat" standard with Prypiat in
   brackets, "Lago Gatún" (written Gatún Lake); Grokipedia's Gatun Lake page
   carried reader-addressed text (not followed).
+- Recheck (maps / Russia / people): all 19 pass; 28 questions final. Lead
+  trim: the Swiss question's Basel choice became "On the wooded ridges of the
+  Jura by France" and its context no longer names Basel at the tripoint (T2
+  where-a-place-is keys Switzerland by Basel). Vladivostok is "long the home
+  of Russia's Pacific Fleet" (the headquarters' move to Fokino in 2012 is
+  disputed). Białowieża has no US government form found (for Brandon's
+  report).

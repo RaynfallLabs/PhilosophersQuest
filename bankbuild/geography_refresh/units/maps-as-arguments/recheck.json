@@ -1,0 +1,56 @@
+{
+ "unit": "maps-as-arguments",
+ "questions": {
+  "2e0a6873d9": {
+   "verdict": "pass",
+   "why": "Fixed as the judge proposed: 'in five shades from pale to dark' (no 'same five shades'), and the three wrong choices (each paper's colours, sizing states by land or by people, the projection) are things a student may believe change a map, each defensibly wrong since only class breaks move a state between classes (Wikipedia, Grokipedia choropleth pages). 'The same census figure' keeps one answer. Monmonier at Syracuse, How to Lie with Maps (Chicago, 1991) check. Florida claims no record.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Choropleth_map",
+    "https://grokipedia.com/page/Choropleth_map",
+    "https://en.wikipedia.org/wiki/How_to_Lie_with_Maps"
+   ]
+  },
+  "235ddd9bad": {
+   "verdict": "pass",
+   "why": "Fixed: the stem gives the orientation and asks the reading. Worked again for his layout: a south-up map is a 180-degree rotation, west on the right (Wikipedia); Australia sits at about the page's visual centre (MapCarte), and Milhaud's map history says the ocean his map divides is the Atlantic, not the Pacific, so the map is Pacific-centred and the Americas lie across the Pacific on the east side, which the rotation puts on the left; north-east of Australia becomes lower down and to its left. Four live choices (no flip, up-down only, left-right only, the key). The note 'declares' (MapCarte: it goes on 'Long live Australia...'). Teasing by American friends as an exchange student in Japan, the map at 12 and 21 in 1979 check (MapCarte). No Antarctica, no al-Idrisi.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South-up_map_orientation",
+    "https://mapdesign.icaci.org/2014/02/mapcarte-38365-mcarthurs-universal-corrective-map-of-the-world-stuart-mcarthur-1979/",
+    "https://mapasmilhaud.com/en/propaganda-maps/mcarthurs-universal-corrective-map-1979/"
+   ]
+  },
+  "78a4e92fc3": {
+   "verdict": "pass",
+   "why": "Fixed: 'its claims in Africa', so neither Tanzania choice is ruled out by region; the 2x2 (Angola or Namibia on the Atlantic, Mozambique or Tanzania on the Indian Ocean) stays live. Facts as fact-checked (Pink Map joined Angola and Mozambique; A Portuguesa a protest march after the 1890 ultimatum; Lisbon treaty 1891).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pink_Map",
+    "https://en.wikipedia.org/wiki/A_Portuguesa"
+   ]
+  },
+  "8b346a19e6": {
+   "verdict": "pass",
+   "why": "Fixed: choices now spread round the key ('Rhode Island about twice as big' is live for the crowded-state reasoning), all parallel in form. Populations dated in the context: 1,084,225 and 1,097,379 at the 2020 census; later estimates stay within a few per cent, so 'about the same size' holds. About 140 times the land (145,546 / 1,034 sq mi). No party, no verdict; no 'smallest state'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+    "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area"
+   ]
+  },
+  "3cb26613ca": {
+   "verdict": "pass",
+   "why": "Fixed: the west-pointing clauses (Chicago, Las Vegas, 'beyond the river') are gone, so the East River stays live and the key rests on the cover (or on knowing where Ninth Avenue lies), not on T1's which-river-is-west fact. The Bronx River, a real New York City river that flows into the East River and never touches Manhattan, replaces the dead Delaware. Cover of 29 March 1976, Ninth and Tenth Avenues and the Hudson in the bottom half, Jersey strip, Foundation's 'parody' (paraphrased), copies for San Francisco and Silicon Valley all check.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/View_of_the_World_from_9th_Avenue",
+    "https://saulsteinbergfoundation.org/essay/view-of-the-world-from-9th-avenue/",
+    "https://en.wikipedia.org/wiki/Bronx_River"
+   ]
+  },
+  "6761addbe5": {
+   "verdict": "pass",
+   "why": "Fixed: Wikipedia: at the 2nd Assembly (2020) 'the member states decided to replace the sea area names in S-23 with unique numerical identifiers', and the IHO adopted S-130 at its 4th Assembly, Monaco, 19-23 April 2026. 'digital' and the squid sentence are gone. OPEN framing kept: the stem opens on 'The Sea of Japan (East Sea)', each name credited to its users (North Korea 'Korean East Sea' / 'East Sea of Korea'), the BGN's Sea of Japan for US government maps, no name keyed. No Taiwan, no degree number.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_of_Japan_naming_dispute",
+    "https://grokipedia.com/page/Sea_of_Japan_naming_dispute"
+   ]
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "c1cdc2060c": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"addis ababa\""
+   ]
+  },
+  "e1f562df89": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.86 > 1.30"
+   ],
+   "info": [],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"nairobi\""
+   ]
+  },
+  "7cafd11e9c": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "adcd318ae4": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "3e42ceebae": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "79eb0e4d32": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 3.14 > 1.30"
+   ],
+   "info": [
+    "voice: long(85>70)"
+   ],
+   "flag": []
+  },
+  "019311809e": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.40 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "d4f96bc2da": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "76168538b2": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
