@@ -1316,3 +1316,9 @@ stays the place. T4 stays about 72% US ("keep it").
   (Borobudur). For Brandon's report: GNS standard "Pagan" (Bagan kept, the
   State Department form), "Djénne", Tombouctou (Timbuktu kept); Kaymakli
   left out (no US name record).
+- Peoples and changing-the-land fact-check (for the revises): peoples:
+  Xhosa about 10 million (2022 census); "More Kurds live in Türkiye than in
+  any other country"; the Dakar monument "about 50 m". changing the land:
+  the Aral's boats "more than 100 km" from the water; the Gonabad qanat
+  "more than 2,000 years". People-change, highlands and peoples to the
+  revise.

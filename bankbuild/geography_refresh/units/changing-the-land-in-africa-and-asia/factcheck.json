@@ -1,0 +1,483 @@
+{
+ "unit": "changing-the-land-in-africa-and-asia",
+ "questions": {
+  "257b30856c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Four seated statues of Ramesses II, each about 20 m tall, guard the larger of two temples carved into a mountainside beside the Nile in southern Egypt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abu_Simbel",
+     "note": "'four colossal, 20 m (66 ft) statues, each representing Ramesses II seated on a throne'; Grokipedia: two rock-cut temples 'carved directly into sandstone cliffs overlooking the Nile' (https://grokipedia.com/page/Abu_Simbel). About 230 km south-west of Aswan, near the Sudan border."
+    },
+    {
+     "claim": "In the 1960s, as Lake Nasser rose behind the new Aswan High Dam",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aswan_Dam",
+     "note": "Dam begun 9 January 1960, completed 21 July 1970; the rescue ran from November 1963 to 1968."
+    },
+    {
+     "claim": "Engineers cut both temples into more than 1,000 blocks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abu_Simbel",
+     "note": "'the temples were cut into 1,036 blocks'; Grokipedia 'over 1,000 blocks'."
+    },
+    {
+     "claim": "Rebuilt about 65 m higher, back from the water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abu_Simbel",
+     "note": "Wikipedia: 'vertically 65 m higher' and 208 m inland (another section: about 64 m and 180 m); Grokipedia and its Aswan Dam page: 65 m higher and 200 m back. 'About 65 m' holds."
+    },
+    {
+     "claim": "Wrong choices Philae, Kom Ombo, Medinet Habu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philae",
+     "note": "Philae: moved 1977-80 to Agilkia, about 500 m away and 12.4 m higher, guarded by granite lions, not seated colossi. Kom Ombo: 'about 50 km north of Aswan' (https://en.wikipedia.org/wiki/Kom_Ombo), never moved. Medinet Habu: 'the Mortuary Temple of Ramesses III' opposite Luxor (https://en.wikipedia.org/wiki/Medinet_Habu)."
+    },
+    {
+     "claim": "Context: artificial hill above the lake; reopened in 1968; UNESCO campaign joined by about 50 nations",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Abu_Simbel",
+     "note": "Artificial hill over a concrete dome; inaugurated 22 September 1968; Grokipedia 'around 50 nations' / 'over 50 countries'; Wikipedia 48 countries. 'About 50' holds."
+    },
+    {
+     "claim": "Context: the dam gives Egypt water all year and electricity",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aswan_Dam",
+     "note": "Perennial irrigation in place of the seasonal flood; 2,100 MW installed. Gains and the drowned site are both told plainly, as the stance asks."
+    },
+    {
+     "claim": "Context: Philae moved to a nearby island, no giant seated statues; Kom Ombo about 50 km north of Aswan, below the dam; Medinet Habu opposite Luxor, the temple of Ramesses III",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Medinet_Habu",
+     "note": ""
+    },
+    {
+     "claim": "Names",
+     "result": "ok",
+     "source": "https://geonames.nga.mil",
+     "note": "For Brandon's report (the writer's own note): the GNS standard form is 'Abū Sunbul'; 'Abu Simbel' kept as the State Department form. Ramesses II is named only as a hook (history keys him)."
+    }
+   ]
+  },
+  "ef3a8a3f1a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Rusting fishing boats lie stranded on the desert sand of north-western Uzbekistan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moynaq",
+     "note": "Moynaq's ship graveyard, 'amongst the rusting skeletons of the former fishing fleet', in Karakalpakstan (north-western Uzbekistan). The town is not named (GNS Mŭynoq), as planned."
+    },
+    {
+     "claim": "'tens of kilometres from the nearest water'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Moynaq",
+     "note": "Wikipedia's Moynaq page: 'now 150 km from the water in the Aralkum Desert'; Grokipedia's Moynaq page: 'approximately 150 kilometers from the remaining water bodies' and 'more than 140 km' by 2025. Only older lines (Wikipedia's Aral Sea page, one Grokipedia section: 30-90 km) fit 'tens'. Fix: 'more than 100 km from the nearest water' (or 'far out of sight of any water')."
+    },
+    {
+     "claim": "From the early 1960s Soviet planners turned the Amu Darya and the Syr Darya onto new cotton fields",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aral_Sea",
+     "note": "Wikipedia: in the early 1960s, under the Soviet plan for cotton, the two rivers were diverted. Grokipedia: irrigation expansion from the 1950s, diversions 'escalated in the 1960s' (https://grokipedia.com/page/Aral_Sea). Stated as fact with no verdict, as the stance asks."
+    },
+    {
+     "claim": "Once the fourth-largest lake on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aral_Sea",
+     "note": "'Formerly the fourth-largest lake in the world with an area of 68,000 km2'."
+    },
+    {
+     "claim": "Shrank to about a tenth of its size by 2007",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aral_Sea",
+     "note": "'By 2007, it had declined to 10% of its original size'; Grokipedia 'roughly 10% of its prior extent by 2007'."
+    },
+    {
+     "claim": "Wrong choices Caspian Sea, Lake Balkhash, Lake Baikal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Balkhash",
+     "note": "None touches Uzbekistan or is fed by the Amu Darya and Syr Darya: Balkhash is 'the largest lake wholly in Kazakhstan', fed mainly by the Ili; the Caspian is the largest lake on Earth; Baikal lies in Russia."
+    },
+    {
+     "claim": "Context: on the border of Kazakhstan and Uzbekistan; split in two; far saltier; fishing died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aral_Sea",
+     "note": "Between Kazakhstan to the north and Uzbekistan to the south; salinity from 10 g/L upward; commercial harvests 'to zero by 1987' (Grokipedia)."
+    },
+    {
+     "claim": "Context: in 2014 the eastern basin of its southern part dried out completely",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aral_Sea",
+     "note": "NASA images of August 2014 showed the eastern basin 'had completely dried up'. (Grokipedia also notes it dried in 2009 and again in 2019-20; 'in 2014' is a dated fact and holds.)"
+    },
+    {
+     "claim": "Context: since 2005 the Kokaral Dam has held the Syr Darya's water in the small northern sea, in Kazakhstan, which has risen and holds fish again",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_Aral_Sea",
+     "note": "Dam completed 2005 (Grokipedia: August 2005); level up 12 m from 2003 to 2008; 'Economically significant stocks of fish have returned'."
+    }
+   ]
+  },
+  "d3445b660b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A great dam across the Yangtze, finished in 2006, makes electricity and holds back floods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+     "note": "'The dam's body ... was completed in 2006'; the power plant became fully operational in 2012 (so 'finished in 2006' is right of the dam itself). 22,500 MW; flood storage 22 km3. The dam and the gorges are not named, Hubei and Yichang not given, as the lead asked (T3 china keys the Three Gorges)."
+    },
+    {
+     "claim": "Its reservoir drowned all or part of 13 cities, 140 towns and 1,350 villages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+     "note": "'13 cities, 140 towns and 1,350 villages would be partially or completely flooded'; NASA JPL: 'submerged' (https://www.jpl.nasa.gov/images/pia15655-three-gorges-dam-china/)."
+    },
+    {
+     "claim": "More than a million people had to move",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+     "note": "Estimates 'range from 1.13 million to around 1.4 million'; NASA JPL 'over 1.3 million'. The cost is stated plainly beside the gains, with no verdict."
+    },
+    {
+     "claim": "The lake reaches about 660 km upstream, into Chongqing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three_Gorges_Reservoir_Region",
+     "note": "Reservoir 'about 660 km' long (Wikipedia; NASA JPL 660 km); the reservoir region is 'a lake 667 km long ... from Jiangjin District of Chongqing to Yichang', so it passes through central Chongqing."
+    },
+    {
+     "claim": "A hilly city where a monorail train runs through an apartment block",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liziba_station",
+     "note": "Line 2 of Chongqing's monorail; the station fills the sixth to eighth floors of 'a 19-story residential building' in Yuzhong District."
+    },
+    {
+     "claim": "Wrong choices Wuhan, Chengdu, Nanjing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wuhan",
+     "note": "Wuhan and Nanjing lie downstream of the dam; Chengdu, on the Sichuan plain, is not on the Yangtze's main stream and the reservoir does not reach it."
+    },
+    {
+     "claim": "Context: Chongqing on steep hills where the Jialing joins the Yangtze; Wuhan where the Han meets the Yangtze, downstream",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chongqing",
+     "note": ""
+    }
+   ]
+  },
+  "9e1f9dfba5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Grand Canal is the longest canal ever dug",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Canal_(China)",
+     "note": "Wikipedia: 'the longest artificial waterway in the world'; Grokipedia: 'the longest artificial waterway system in the world'. No rival is near, so the record will hold."
+    },
+    {
+     "claim": "It runs about 1,800 km from Beijing south across the Huang He (Yellow River) and the Yangtze",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Canal_(China)",
+     "note": "'Its core Beijing-Hangzhou segment measures 1,794 kilometers' (Wikipedia: about 1,776 km); it links the Yellow River and the Yangtze (and the Hai, Huai, Qiantang). Huang He (Yellow River) follows the BGN-first rule."
+    },
+    {
+     "claim": "For centuries its barges carried rice paid in taxes by southern farmers north to the emperors' capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Canal_(China)",
+     "note": "The tribute grain system (caoyun) moved southern rice and grain north to the capitals from the Tang onward. Told as a hook; the canal's building (history's key) is not told."
+    },
+    {
+     "claim": "Key: Hangzhou lies at its southern end, famous for West Lake, ringed on three sides by hills, crossed by causeways and praised by poets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/West_Lake",
+     "note": "West Lake is in Hangzhou, 'Surrounded by hills on three sides and the city on the fourth'; the Bai and Su causeways; Bai Juyi and Su Shi wrote of it. The canal is described as 'terminating at Hangzhou'."
+    },
+    {
+     "claim": "Wrong choices Shanghai, Nanjing, Guangzhou",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grand_Canal_(China)",
+     "note": "The Jiangnan Canal runs from Hangzhou north past Jiaxing, Suzhou, Wuxi and Changzhou to Zhenjiang on the Yangtze, and the Inner Canal goes on from Yangzhou: Shanghai and Nanjing are not on its course. Guangzhou lies far south in the Pearl River Delta (https://grokipedia.com/page/Guangzhou)."
+    },
+    {
+     "claim": "Context: Hangzhou the capital of Zhejiang; West Lake a World Heritage Site since 2011; the canal listed in 2014 and still carrying freight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grand_Canal_(China)",
+     "note": "Inscribed 22 June 2014; 'the southern portions remain actively used for freight'. West Lake inscribed 2011 (https://grokipedia.com/page/West_Lake)."
+    }
+   ]
+  },
+  "2e88359a20": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rice terraces climb the steep mountains around Banaue, in northern Luzon in the Philippines, from about 1,000 to 1,500 m up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Banaue_Rice_Terraces",
+     "note": "In the municipality of Banaue, Ifugao province, northern Luzon; 'about 1,000 to 1,500 meters' (introduction: 'up to 1,500 meters')."
+    },
+    {
+     "claim": "Watered by streams from the forests above",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+     "note": "'harvesting water from the forests of the mountain tops'; Grokipedia: water 'from upland forests' (the muyong woodlots)."
+    },
+    {
+     "claim": "Often called the Eighth Wonder of the World",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Banaue_Rice_Terraces",
+     "note": "'Often dubbed the \"Eighth Wonder of the World\" by Filipinos.'"
+    },
+    {
+     "claim": "Long said to be 2,000 years old, though recent studies suggest much of the building began only about 400 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+     "note": "'believed to be older than 2,000 years', but Ifugao Archaeological Project studies find them 'constructed upon Spanish contact about 400 years ago'; Grokipedia: intensive terracing about AD 1500-1600, expansion in the 1600s and 1700s. The dispute is told as a dispute: worded to hold."
+    },
+    {
+     "claim": "Key: the Ifugao built them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ifugao_people",
+     "note": "The Ifugao of Ifugao province; 'extensive rice terraces were built' after 1600-1700; terracing still their main livelihood."
+    },
+    {
+     "claim": "Wrong choices the Ibaloi, the Tagalog, the Moro",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ibaloi_people",
+     "note": "Ibaloi: south-eastern Benguet and parts of Baguio, not Banaue; Tagalog: lowlands of Metro Manila and southern Luzon; Moro: Mindanao, Sulu and Palawan."
+    },
+    {
+     "claim": "Context: the name said to mean 'earth people'; built by hand and still farmed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ifugao_people",
+     "note": "From ipugo, '\"earth people\", \"mortals\" or \"humans\"'; Grokipedia: built 'entirely' by manual labour."
+    },
+    {
+     "claim": "Context: five clusters of their terraces in these mountains became a World Heritage Site in 1995",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+     "note": "Batad, Bangaan (both in Banaue municipality), Hungduan, Mayoyao and Nagacadan, all in Ifugao province, inscribed 1995."
+    },
+    {
+     "claim": "Context: Ibaloi in Benguet to the south-west; Tagalog around Manila; Moro on Mindanao, Sulu and Palawan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ibaloi_people",
+     "note": "Benguet lies west and south-west of Ifugao province. Baguio is not named (T3 cool-highlands' key)."
+    }
+   ]
+  },
+  "07029f7140": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Seen from the air, lines of round pits cross Iran's dry plains like strings of bomb craters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qanat",
+     "note": "Wikipedia: 'From the air, these shafts look like a string of bomb craters.' Tone (the lead's question): a sourced simile, vivid but not violent in effect, and fine for the teen audience; 'like strings of beads' or 'like rows of giant anthills' would carry no war image if the judge prefers."
+    },
+    {
+     "claim": "Each pit is the top of a shaft dug by hand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qanat",
+     "note": "Built by hand by skilled diggers (muqannis); shafts every 20-35 m."
+    },
+    {
+     "claim": "Iranians began these works about 3,000 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qanat",
+     "note": "Wikipedia: qanats originated 'approximately 3,000 years ago' in ancient Iran; Grokipedia: 'possibly as early as 1000-800 BCE', noting some scholars propose earlier origins in southern Arabia (https://grokipedia.com/page/Qanat). The stem says only that Iranians began them then, not that they invented them first: holds."
+    },
+    {
+     "claim": "One at Gonabad still brings water to nearly 40,000 people after some 2,700 years",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Qanats_of_Ghasabeh",
+     "note": "Wikipedia's Qanat page gives 2,700 years and nearly 40,000 people (as does an Iranian heritage brochure); but Wikipedia's own Qanats of Ghasabeh page dates it 700-500 BCE (6th century BCE in its infobox), about 2,500-2,700 years, and Grokipedia dates it 'approximately 2,500 years' and does not give the 40,000. Fix: 'still brings water to nearly 40,000 people after more than 2,000 years' (holds on every dating; the 40,000 rests on Wikipedia and a heritage brochure, so 'to a whole town' is the safer wording if the judge wants a second source)."
+    },
+    {
+     "claim": "Wrong choices stepwells, cisterns, yakhchals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stepwell",
+     "note": "Stepwells lead down to water by steps (most common in western India); cisterns store water in place; yakhchals are domed ice houses. None is a line of shafts over a sloping tunnel. No context says what the yakhchals kept (T5 living-with-hard-climates' key), as the lead required."
+    },
+    {
+     "claim": "Context: gently sloping tunnels carry groundwater downhill with no pumping; shafts every 20 to 35 m let diggers reach and clear the tunnel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qanat",
+     "note": "'gently sloping tunnel'; water flows by gravity, removing 'the need for pumping'; shafts 20-35 m apart."
+    },
+    {
+     "claim": "Context: underground almost none of the water dries up in the sun",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qanat",
+     "note": "'losses less than 1% compared to 20-50% in open canals'."
+    },
+    {
+     "claim": "Context: about 37,000 still worked in Iran in 2015; UNESCO listed eleven as the Persian Qanat in 2016",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qanat",
+     "note": "'only 37,000 remain in use as of 2015'; eleven qanats inscribed in 2016 (Grokipedia gives 37,000-41,000 active)."
+    },
+    {
+     "claim": "Lane: not Turpan's karez (T3 the-silk-road-lands)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-silk-road-lands/final.json",
+     "note": "No karez choice and no Turpan; the stem tells the shafts from the air."
+    }
+   ]
+  },
+  "ff67997122": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Palm Jumeirah juts out from Dubai's coast in a palm shape: a trunk, 17 fronds and a crescent breakwater about 11 km long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Palm_Jumeirah",
+     "note": "'a central trunk, seventeen fronds ... and a protective crescent-shaped breakwater'; the crescent 'spanning 11 kilometers in length'."
+    },
+    {
+     "claim": "Adding about 56 km to the city's coastline",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palm_Islands",
+     "note": "Wikipedia: the island 'would add 56 km (35 miles) to the coastline'; Grokipedia gives 56 km in one section and 78 km in another. 56 km has two sources; it holds."
+    },
+    {
+     "claim": "Work began in 2001; first residents arrived in 2007",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palm_Jumeirah",
+     "note": "'began in June 2001'; first handovers announced 2006 and by October 2007 '500 families already residing on the island'; Grokipedia: 'initial residents arriving in 2007'."
+    },
+    {
+     "claim": "Its outline was checked by satellite as it grew",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palm_Islands",
+     "note": "'The shape of the island was monitored using the global positioning system' (a satellite system); Grokipedia: 'GPS-guided dredgers', 'real-time GPS monitoring', 'satellite-plotted designs'."
+    },
+    {
+     "claim": "Key: built from sand dredged from the sea floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Palm_Jumeirah",
+     "note": "'Approximately 94 million cubic meters of sand were dredged from the seabed of the Persian Gulf', 'up to six nautical miles offshore'; Wikipedia: 'brought from deep sea beds 6 nautical miles from the coast of Dubai'."
+    },
+    {
+     "claim": "Wrong choices: desert sand by truck; concrete over a steel frame; coral from the reefs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palm_Islands",
+     "note": "'built entirely from sand and rocks; no concrete or steel was used'; Grokipedia: 'without structural steel or concrete'. No source gives desert sand or coral."
+    },
+    {
+     "claim": "Context: about 94 million cubic metres from the bed of the Persian Gulf (Arabian Gulf), some 6 nautical miles out, sprayed in arcs ('rainbowing')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Palm_Islands",
+     "note": "The BGN-first form with the other name in brackets, per the lead's rule. Dubai stands for BGN Dubayy (the lead's ruling)."
+    },
+    {
+     "claim": "Context: more than 7 million tonnes of rock built the breakwater; no concrete or steel in the island itself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Palm_Jumeirah",
+     "note": "Grokipedia: 'over 7 million tons of rock', largely from the Hajar Mountains (Wikipedia: 5.5 million cubic metres of rock, which is more than 7 million tonnes, so the claim holds)."
+    }
+   ]
+  },
+  "f71798817f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Dead Sea has been falling by about a metre a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "'an average decline of about 1 meter per year in recent decades'; Wikipedia: 439 m below sea level by 2025, 'a drop of more than 1 m (3 ft) per year' (https://en.wikipedia.org/wiki/Dead_Sea)."
+    },
+    {
+     "claim": "Most of the river water that once flowed in from the north is drawn off upstream for farms and towns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "The Jordan's discharge 'has declined to less than 10% of pre-20th-century levels' through 'upstream agricultural and municipal extractions in Israel, Jordan, and Syria'. The river is not named in the stem (T1 natural-wonders names it)."
+    },
+    {
+     "claim": "A beach on its western shore has closed; the main road beside the shore has buckled",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "'Mineral Beach ... was permanently closed on January 1, 2015'; 'segments of Highway 90 buckling'."
+    },
+    {
+     "claim": "Key: sinkholes have appeared there by the thousands since the 1980s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "'More than 6,000 sinkholes have formed since the 1980s', 'the vast majority concentrated along the western shore'. A 2016 Hydrogeology Journal study (the writer's source) counts more than 4,000 on the western coast: 'by the thousands' holds on either count."
+    },
+    {
+     "claim": "Wrong choices hot springs, mud volcanoes, sand dunes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+     "note": "The Dead Sea has some old hot springs, but none has appeared by the thousands since the 1980s; no source reports mud volcanoes or dunes forming on the shore."
+    },
+    {
+     "claim": "Context: more than 6,000 sinkholes since the 1980s, mostly along the western shore, where Mineral Beach closed in 2015",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "'By some counts' fits, since the counts differ (4,000-plus to 6,000-plus)."
+    },
+    {
+     "claim": "Context: Israel, Jordan and Syria all draw water upstream; mineral works at the southern end evaporate a further share",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea",
+     "note": "Evaporation ponds 'contribute roughly 23% to the annual water depletion'; Wikipedia: the evaporation pans have 'essentially diked the entire southern end'. Measured, with all three states named and no blame, as the stance asks."
+    }
+   ]
+  },
+  "3cdc145d72": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A new lake rose behind a great dam on the Zambezi from 1958",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Kariba",
+     "note": "'filled between 1958 and 1963 following the completion of the Kariba Dam'; Grokipedia: 'impoundment starting in 1958 and reaching full capacity by 1963' (https://grokipedia.com/page/Lake_Kariba)."
+    },
+    {
+     "claim": "Game rangers rescued thousands of animals stranded by the rising water, from antelope to rhinos",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operation_Noah_(Kariba)",
+     "note": "1958-1964, led by Rupert Fothergill (Southern Rhodesia's chief game ranger, https://www.discoverwildlife.com/animal-facts/operation-noah); 'over 6,000' animals, among them antelopes and rhinos (some accounts say over 5,000)."
+    },
+    {
+     "claim": "More than 50,000 Tonga people were moved out of the flooded valley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Kariba",
+     "note": "'approximately 57,000 Gwembe Tonga people' resettled; a 1958 count gives 52,000 (https://sk.sagepub.com/book/edvol/embed/beyond-relocation/chpt/zambia-when-community-resources-are-expropriated). 'More than 50,000' holds on both; the cost is stated as plain fact."
+    },
+    {
+     "claim": "Key: Lake Kariba, on the border of Zambia and Zimbabwe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lake_Kariba",
+     "note": "'spanning the international border between Zambia and Zimbabwe'."
+    },
+    {
+     "claim": "Wrong choices Lake Volta, Lake Malawi, Lake Tanganyika",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Kariba",
+     "note": "Lake Volta is a reservoir in Ghana, not on the Zambezi or the Zambia-Zimbabwe border; Lake Malawi and Lake Tanganyika are natural Rift Valley lakes, not dammed."
+    },
+    {
+     "claim": "Context: full by 1963; more than 220 km along the border; its dam makes much of Zambia's electricity",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Kariba",
+     "note": "'over 223 km (139 mi) long' (Grokipedia: 277-280 km); Grokipedia: the dam supplies 'up to 70% of Zambia's' electricity."
+    },
+    {
+     "claim": "Context: the rescue, led by Rupert Fothergill, was called Operation Noah",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Operation_Noah_(Kariba)",
+     "note": "'The operation was led by Rupert Fothergill.'"
+    },
+    {
+     "claim": "Context: Lake Volta a reservoir in Ghana; Malawi and Tanganyika natural lakes of the Great Rift Valley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Kariba",
+     "note": "Wikipedia lists Lake Volta as 'the largest reservoir by surface area in the world'. The Zambezi is named only as Kariba's river (no Victoria Falls, no Caprivi Strip)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "2 land, 7 people. No Taiwan; no latitude or longitude numbers; no singular they; no banned stance words. Stance holds: the Soviet cotton diversions, the Yangtze dam's drowned towns and 1.1-1.4 million people moved, and the Tonga moved at Kariba are stated as fact, each beside its gains (water, power, flood control, the North Aral's return), with no verdict; the Dead Sea's fall is measured and all three upstream states named. Lead's flags confirmed: the Three Gorges, Hubei and Yichang are named nowhere; Lake Nasser is only a stem hook, never a choice; yakhchals is only a wrong choice and no context says what they kept; the Dead Sea is never the answer and the Jordan is not named; no karez choice. The qanat stem's 'like strings of bomb craters' is Wikipedia's own simile: judged acceptable for teens, with a war-free alternative offered. For Brandon's report: GNS 'Abū Sunbul' (kept Abu Simbel, the State Department form); Muynak's GNS 'Mŭynoq' (not named). GNS forms of Banaue, Gonabad (Gonābād) and Chongqing were not separately checked. Grokipedia's edit-form text (interface copy) was read as data, never followed."
+}
