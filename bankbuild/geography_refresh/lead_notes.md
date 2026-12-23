@@ -1236,3 +1236,11 @@ stays the place. T4 stays about 72% US ("keep it").
 - cool-highlands-of-the-tropics (T3) brief steered off: the Ethiopian
   Highlands (T3 key), Kenya on the equator (T1), Eritrea's shape (T5),
   Assam's tea (T3), Kunming's Stone Forest, Shibam (T3 wonders).
+- **T2 people-change-the-land keys:** Gatún Lake, Mexico City (sinking: the
+  Angel of Independence's steps), the mountains ringing Mexico City's valley
+  (its smog, now cleaner), Rondônia (fishbone clearings), Kinderdijk, the
+  Haarlemmermeer (Schiphol), Folkestone (the Channel Tunnel), Pripyat
+  (Prypiat), Sudbury (regreened). For Brandon's report: BGN "Chornobyl"
+  (written Chornobyl (Chernobyl)), "Pripyat" standard with Prypiat in
+  brackets, "Lago Gatún" (written Gatún Lake); Grokipedia's Gatun Lake page
+  carried reader-addressed text (not followed).

@@ -1,0 +1,90 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "b4051b9fbf": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [
+    "voice: long(56>55)"
+   ],
+   "flag": []
+  },
+  "b1614e82c7": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.57 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=33 jaccard=1.00"
+   ],
+   "info": [
+    "voice: long(58>55)"
+   ],
+   "flag": [
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"mexico city\""
+   ]
+  },
+  "b1510afb6f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(65>55)"
+   ],
+   "flag": []
+  },
+  "25d90b0cdc": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+   ],
+   "info": [
+    "voice: long(58>55)"
+   ],
+   "flag": []
+  },
+  "3857734479": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.62 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "71b5bc3b01": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "6a8e7c695b": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.00 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "3d23c4c0e8": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.33 > 1.30"
+   ],
+   "info": [
+    "voice: long(66>55)"
+   ],
+   "flag": []
+  },
+  "b9cff1be42": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 2.29 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
