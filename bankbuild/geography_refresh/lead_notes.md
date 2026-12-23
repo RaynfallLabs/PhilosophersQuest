@@ -1463,3 +1463,13 @@ stays the place. T4 stays about 72% US ("keep it").
   0 degrees, 90 degrees east, its context with no 180 (ruling 4); the-
   southwest context and card name the removals to Indian Territory. Re-gated
   0 failures; b905 card gate re-run.
+- **Lead scan after the T1 audit** (all tiers, all finals and cards): no
+  latitude or longitude degree number but 0 and 90 (the degree hits are
+  temperatures and Pisa's 4-degree tilt), no Taiwan outside
+  contested-places. Eight lone bracketed choices de-bracketed, the bracket
+  kept in each context: alaska-and-hawaii's KEY Utqiaġvik (Barrow) ->
+  Utqiaġvik (context now "Utqiaġvik (Barrow), the northernmost town ...";
+  b927 packet rebuilt, its judge pick matched, gate, score and save re-run:
+  3/3), the Sea of Japan, the Wadi an Natrun lakes, Burma (context adds
+  "Burma (Myanmar) lies to the east"), Rangoon, the Falkland Current, Xigaze,
+  the Arabian Desert. Re-gated, 0 failures.
