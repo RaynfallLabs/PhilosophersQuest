@@ -1331,3 +1331,14 @@ stays the place. T4 stays about 72% US ("keep it").
 - how-the-united-states-grew-on-the-map (T4) brief steered off: Puerto Rico
   and Guam as keys (T1), alaska-and-hawaii's keys, South Pass (T4),
   lines-on-the-land's keys, texas's, borderlands'; no parallel by number.
+- People-change, highlands and peoples revised (8, 5 and 4 reworded, none
+  dropped); to the recheck.
+- **T3 names-on-the-map-change keys:** Kolkata (capital of British India
+  until 1911; the pandals), "Southern capital" (Nanjing's meaning), the name
+  of its largest people (Burma (Myanmar)), Siam, Zaire, Nyasaland, Upper
+  Volta, Eswatini, Nalubaale. Skipped as keyed elsewhere: Persia, Zimbabwe,
+  Saigon, Zanzibar, Constantinople, Edo, Dahomey. For Brandon's report: GNS
+  lists Calcutta and Madras as conventional names; the State Department's
+  post is Kolkata, so Kolkata stands. Thailand's rename date (23 or 24 June
+  1939) left as 1939.
+- Changing the land, wonders and names to the judge.
