@@ -1432,3 +1432,5 @@ stays the place. T4 stays about 72% US ("keep it").
   Migration). US growth, colonies and settlers to the judge.
 - b940 carded (changing the land, wonders, names): gate PASS. b939 and b940
   to the reader.
+- b939 and b940 read and saved: full coverage. **T1, T2 and T3 are now
+  complete: every unit final, carded and saved.**
