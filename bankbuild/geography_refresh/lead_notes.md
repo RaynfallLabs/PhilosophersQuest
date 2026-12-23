@@ -1358,3 +1358,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Ming"; the Nyasaland context dates no Botswana or Lesotho; Malawi swapped
   for Namibia (Eswatini); Kirinyaga and Mosi-oa-Tunya swapped for two Ugandan
   lakes (Nalubaale).
+- b939 carded (people change the land, highlands, peoples): gate PASS.
+- the-thirteen-colonies-on-the-land (T4) brief steered off: the Proclamation
+  Line as a key (a wrong choice and a context in T4 why-americas-cities'
+  Fall Line question), the capital on the Potomac (T1, T4 lines-on-the-land,
+  T4 tying-the-country's Cumberland), the Shenandoah Valley as a key, Ohio
+  Fever, lines-on-the-land's keys.
