@@ -1,0 +1,325 @@
+{
+ "unit": "cool-highlands-of-the-tropics",
+ "questions": {
+  "c1cdc2060c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Addis Ababa stands about 2,355 m up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addis_Ababa",
+     "note": "Grokipedia and Wikipedia both give 2,355 m (7,726 ft); EBSCO rounds to 2,400 m."
+    },
+    {
+     "claim": "Higher than any other capital on the continent (stem does not claim a world record: La Paz, Quito, Bogota are higher worldwide)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Addis_Ababa",
+     "note": "Wikipedia: 'the fourth-highest capital city in the world and the highest capital in Africa'; WorldAtlas and Wikipedia's Asmara page (Asmara 2,325 m, second-highest in Africa) agree. The stem's wording is limited to the continent, so it holds."
+    },
+    {
+     "claim": "North-east Africa; in the tropics",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Addis_Ababa",
+     "note": "Ethiopia is in the Horn of Africa (north-east Africa); the city lies well inside the tropics (worked from its coordinates; no number keyed)."
+    },
+    {
+     "claim": "Average daytime high between about 21 and 26 °C in every month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Addis_Ababa",
+     "note": "Wikipedia climate table: mean daily maximum 20.9 °C (Aug) to 25.8 °C (Mar); 'about 21' holds for 20.9."
+    },
+    {
+     "claim": "December nights average only about 7 °C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Addis_Ababa",
+     "note": "December mean daily minimum 7.5 °C, the year's lowest."
+    },
+    {
+     "claim": "Its name means 'new flower'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addis_Ababa",
+     "note": "Grokipedia: the Amharic name 'translates to new flower'; Wikipedia: 'lit. new flower'."
+    },
+    {
+     "claim": "Context: on the Ethiopian Highlands; main rains June to September",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Addis_Ababa",
+     "note": "Grokipedia: 'a pronounced rainy season from June to September'; Wikipedia: 'the long wet season is from June to mid-September'. The Ethiopian Highlands are named only as setting (africas-land-and-waters keys them), not keyed."
+    },
+    {
+     "claim": "Wrong choice / context: Khartoum, one of the hottest big cities on Earth, averages more than 40 °C by day in its hottest months; lower",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Khartoum",
+     "note": "Wikipedia: 'one of the hottest major cities on Earth'; mean daily maximum 40.6 (Apr), 42.1 (May), 41.5 (Jun) °C; about 381 m up. Still Sudan's capital in Wikipedia's lead."
+    },
+    {
+     "claim": "Wrong choice / context: Djibouti, on the coast, averages more than 40 °C by day in its hottest months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Djibouti_(city)",
+     "note": "On the Gulf of Tadjoura, 14 m up; mean daily maximum 42.1 (Jul) and 41.5 (Aug) °C; BWh."
+    },
+    {
+     "claim": "Wrong choice / context: Mogadishu lies on the hot Indian Ocean coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mogadishu",
+     "note": "'located in the coastal Banaadir region on the Indian Ocean'; Koppen BSh."
+    }
+   ]
+  },
+  "e1f562df89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Nairobi lies about 140 km south of the equator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nairobi",
+     "note": "Grokipedia: 'roughly 140 kilometers south of the equator'; worked again from Wikipedia's coordinates (just under 1.3 degrees south x about 111 km per degree = about 143 km). No latitude number is keyed. The stem does not say Kenya straddles the equator (T1's key)."
+    },
+    {
+     "claim": "About 1,795 m up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nairobi",
+     "note": "Grokipedia and Wikipedia: 1,795 m (5,889 ft)."
+    },
+    {
+     "claim": "On July evenings the temperature can drop to about 9 °C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nairobi",
+     "note": "Wikipedia: 'evenings may be cool, especially in the June/July season, when the temperature can drop to 9 °C'; Dagoretti July mean low 9.2 °C."
+    },
+    {
+     "claim": "Name from a Maasai phrase meaning 'cool water'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nairobi",
+     "note": "Grokipedia: 'Enkare Nyrobi meaning cool water'; Wikipedia: 'place of cool waters'."
+    },
+    {
+     "claim": "Context: began in 1899 as a depot of the Uganda Railway",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nairobi",
+     "note": "Grokipedia: 'founded in 1899 as a supply depot for the British Uganda Railway'; Wikipedia's infobox gives 1899 and the railway reached Nairobi on 30 May 1899 (its text says the depot was founded in 1898: the common date 1899 stands)."
+    },
+    {
+     "claim": "Context: much of Kenya's cool central highlands reserved by the colonial government for European settlers from 1902 to 1961",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/White_Highlands",
+     "note": "Wikipedia: 'between 1902 and 1961, it was officially reserved for the exclusive use of Europeans'; ended by the Land Control Regulations of 1961; Nairobi listed among the region's cities. Stated plainly, no nostalgia or scorn (stance holds)."
+    },
+    {
+     "claim": "Context: tea estates cover the highland hills of Kericho farther west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kericho",
+     "note": "Kericho lies in 'the highlands west of the Kenyan Rift Valley' (west of Nairobi) and is home to the world's single largest tea plantation. Named as a hook only, tea not keyed (cooking/making-a-living lanes)."
+    },
+    {
+     "claim": "Wrong choices / context: Mombasa and Dar es Salaam on the Indian Ocean coast, averaging about 26 °C through the year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mombasa",
+     "note": "Mombasa annual mean 26.6 °C, along the Indian Ocean; Dar es Salaam annual mean 26.3 °C on the coast (https://en.wikipedia.org/wiki/Dar_es_Salaam)."
+    },
+    {
+     "claim": "Wrong choice / context: Kampala about 1,200 m up, just north of the equator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kampala",
+     "note": "Infobox about 1,200 m; just north of the equator (about 0.3 degrees N, not keyed). Note: T3 the-great-lines keys Uganda on the equator (Kayabwe); this is a context mention only, not a key."
+    }
+   ]
+  },
+  "7cafd11e9c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Italy's colonial rulers built most of Asmara's centre between 1935 and 1941",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Asmara",
+     "note": "Wikipedia: 'Most of central Asmara was built between 1935 and 1941'; Grokipedia says 'primarily between 1936 and 1941' with a 1930s surge. 1935-1941 is the commoner figure and holds."
+    },
+    {
+     "claim": "About 2,325 m up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Asmara",
+     "note": "Grokipedia and Wikipedia: 2,325 m (7,628 ft)."
+    },
+    {
+     "claim": "Cinemas, cafés, villas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Asmara",
+     "note": "Wikipedia names the Cinema Impero and other cinemas, bars and cafés, Italian colonial villas."
+    },
+    {
+     "claim": "A petrol station shaped like an aeroplane (Fiat Tagliero, 1938)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiat_Tagliero_Building",
+     "note": "Completed 1938 by engineer Giuseppe Pettazzi, 'resembled an aeroplane'; Grokipedia: 'mimics an aircraft with freestanding cantilevered wings'."
+    },
+    {
+     "claim": "Concrete wings each about 15 m long, with no pillars beneath them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiat_Tagliero_Building",
+     "note": "Wikipedia: 'huge 15m cantilevered, reinforced concrete wings'; an epigraph quoted there gives 18 m, but 15 m is the main figure in Wikipedia and in the Manchester 'Dialectics of Modernity' essay (seen in search results). The finished wings stand free of support ('the supports were removed and the wings held'). The stem tells only that they stand unsupported, not the disputed removal anecdote, so it holds."
+    },
+    {
+     "claim": "In 2017 its streets joined the World Heritage List as a modernist African city",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Asmara",
+     "note": "Inscribed July 2017 as 'Asmara: A Modernist African City' (Grokipedia; Wikipedia). The UNESCO page refused the fetch (403)."
+    },
+    {
+     "claim": "Context: capital of Italy's colony of Eritrea in 1897",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Asmara",
+     "note": "Governor Ferdinando Martini made it the capital of Italian Eritrea in 1897 (Wikipedia; Grokipedia)."
+    },
+    {
+     "claim": "Context: by 1939 Italians made up more than half its people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Asmara",
+     "note": "1939 census: 98,000 people, 53,000 of them Italian (Wikipedia); Grokipedia 'over 50,000 Italians' of 98,000."
+    },
+    {
+     "claim": "Context: British rule followed in 1941; today Eritrea's capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Asmara",
+     "note": "British forces entered Asmara on 1 April 1941 (Grokipedia); Wikipedia: 'the capital and most populous city of Eritrea'. Eritrea's shape and 1993 independence (T5) are not used. Stance plain both ways."
+    },
+    {
+     "claim": "Wrong choices: Italy built in Tripoli, Benghazi and Mogadishu too, all three on the coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tripoli,_Libya",
+     "note": "Tripoli on the Mediterranean, Italian from 1911, Italianate buildings (Galleria De Bono); Benghazi a seaport on the Gulf of Sidra, about 2 m up, Italian from 1911, Berenice Cinema 1928 (https://en.wikipedia.org/wiki/Benghazi); Mogadishu on the Indian Ocean, capital of Italian Somaliland from 1905 (https://en.wikipedia.org/wiki/Mogadishu). None is a highland city or on the World Heritage List as modernist."
+    }
+   ]
+  },
+  "adcd318ae4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Rwanda is nicknamed the land of a thousand hills",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rwanda",
+     "note": "Wikipedia: nickname 'Pays des mille collines' ('Land of a thousand hills'); Grokipedia agrees."
+    },
+    {
+     "claim": "All of it lies high, its lowest point about 950 m up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rwanda",
+     "note": "'The entire country is at a high altitude: the lowest point is the Rusizi River at 950 metres'; Grokipedia agrees."
+    },
+    {
+     "claim": "Stays mild although it lies just south of the equator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Rwanda",
+     "note": "'lower temperatures than are typical for equatorial countries because of its high elevation'; Rwanda 'lies a few degrees south of the Equator' (wholly south; no number keyed)."
+    },
+    {
+     "claim": "2022 census: about 503 people on each square km",
+     "result": "ok",
+     "source": "https://statistics.gov.rw/node/87",
+     "note": "NISR: density 'rose sharply to 503 habitants per square kilometer, in 2022 Census, from 415 in 2012'. Dated in the stem, so it survives later growth (Grokipedia's 2026 estimate is about 547)."
+    },
+    {
+     "claim": "One of the highest densities in Africa",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_African_countries_by_population_density",
+     "note": "The NISR page itself does NOT say this (the fact sheet's attribution to NISR is wrong), but Wikipedia's list ranks Rwanda third in Africa (after Mayotte and Mauritius), first on the mainland; Demographics of Rwanda: 'among the highest in Sub-Saharan Africa'. The claim holds."
+    },
+    {
+     "claim": "Stem: family homes and farms are spread across its hillsides",
+     "result": "ok",
+     "source": "https://microdata.statistics.gov.rw/index.php/catalog/109/datafile/F2/V306",
+     "note": "Holds loosely (farms climb the hills, and the planned villages stand on them too), but read beside the context it implies scattered homesteads, which is no longer the pattern (see next check). Safer: 'Farms climb its steep hillsides'."
+    },
+    {
+     "claim": "Context: 'Rwanda has few villages: most families live in their own compounds on the hills'",
+     "result": "error",
+     "source": "https://microdata.statistics.gov.rw/index.php/catalog/109/datafile/F2/V306",
+     "note": "OUT OF DATE. The line comes from an old country study quoted on Wikipedia's Demographics page. Since the 1996 National Habitat Policy the government has gathered rural families into planned villages (imidugudu: Wikipedia counts over 14,000). The 2022 census microdata: 66.7% of households live in 'planned rural settlement', only 15.1% in 'dispersed/isolated housing' (NISR thematic report on housing: 65.4%; New Times: about 65% of rural households). Fix: 'Since the 1990s the government has gathered most country families into planned hillside villages (imidugudu), about two in three households by the 2022 census, though about seven in ten Rwandans still live in the countryside and terraces cut into the steep slopes hold the soil against heavy rain.'"
+    },
+    {
+     "claim": "Context: about seven in ten Rwandans live in the countryside",
+     "result": "ok",
+     "source": "https://statistics.gov.rw/node/87",
+     "note": "NISR: '72.1% of the population of Rwanda live in rural areas' (2022)."
+    },
+    {
+     "claim": "Context: terraces cut into steep slopes hold the soil against heavy rain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Rwanda",
+     "note": "'steep slopes and heavy rainfall ... makes those soils vulnerable to soil erosion'; the government answers with 'large-scale reforestation, terracing and wetland restoration programmes'. Grokipedia: 'terraced farming systems'."
+    },
+    {
+     "claim": "Wrong choice / context: Burundi, next door, is crowded too, but the name 'land of a thousand hills' belongs to Rwanda",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Burundi",
+     "note": "Burundi is excluded by the stem's other clues: its lowest point is Lake Tanganyika at about 772 m (not 950 m), and it held no 2022 census. Mainstream sources (Wikipedia, Grokipedia) give the nickname to Rwanda, but a children's encyclopedia and travel pages seen in search results also call Burundi 'the Land of a Thousand Hills'. Softer and safe: 'the name is above all Rwanda's'."
+    },
+    {
+     "claim": "Wrong choices: Uganda, Malawi",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_African_countries_by_population_density",
+     "note": "Uganda (165/sq km, straddles the equator) and Malawi (145/sq km, low Shire valley and lakeshore) fit neither the density, the 950 m floor, nor the nickname."
+    }
+   ]
+  },
+  "3e42ceebae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sanaa, a city of the Arabian Peninsula, about 2,200 m up in the mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sanaa",
+     "note": "Grokipedia: 'an elevation of 2,200 meters'; UNESCO (search-result text): 'Situated in a mountain valley at an altitude of 2,200 m'. Wikipedia's infobox gives 2,250 m, its text 2,300 m: 'about 2,200' holds. The stem does not call it Yemen's capital (contested since 2015), correctly."
+    },
+    {
+     "claim": "The warmest month averages only about 28 °C by day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sanaa",
+     "note": "Wikipedia table: June mean daily maximum 28.2 °C, the highest month; Grokipedia: 'summer highs reach 30°C'."
+    },
+    {
+     "claim": "Frost forms on winter mornings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sanaa",
+     "note": "Wikipedia: 'Frost usually occurs in the early winter mornings'; January mean low 3.0 °C. Grokipedia: winter lows 'occasionally accompanied by frost'."
+    },
+    {
+     "claim": "Old city lived in for more than 2,500 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sanaa",
+     "note": "Grokipedia: 'continuously inhabited for over 2,500 years'; UNESCO: 'inhabited for more than 2,500 years'."
+    },
+    {
+     "claim": "Tower houses of rammed earth and burnt brick trimmed with white gypsum",
+     "result": "ok",
+     "source": "https://whc.unesco.org/en/list/385/",
+     "note": "UNESCO's statement (seen in search results; page refused the fetch): 'an extraordinary density of rammed earth and burnt brick towers rising several stories above stone-built ground floors, strikingly decorated with geometric patterns of fired bricks and white gypsum'. Grokipedia: houses 'built from rammed earth, burnt brick, and stone'."
+    },
+    {
+     "claim": "Context: World Heritage Site since 1986; tower houses rising several storeys above stone ground floors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sanaa",
+     "note": "Wikipedia and Grokipedia: inscribed 1986; UNESCO text as above for the stone-built ground floors."
+    },
+    {
+     "claim": "Wrong choice / context: Riyadh's summer days average about 43 °C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Riyadh",
+     "note": "Mean daily maximum June 42.7-42.8, July 43.4-43.9, August 43.6-43.8 °C (two stations); about 612 m up."
+    },
+    {
+     "claim": "Wrong choice / context: Aden is a port only about 6 m above the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aden",
+     "note": "Infobox 6 m; 'an ancient port city ... on the north coast of the Gulf of Aden'. The context does not call Aden the capital (temporary capital declared 2015)."
+    },
+    {
+     "claim": "Wrong choice / context: Jeddah's old quarter has tall houses with wooden latticed windows, on the Red Sea coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Al-Balad,_Jeddah",
+     "note": "Al-Balad: houses over 30 m tall, wooden roshan windows and mashrabiyas (latticed screens); World Heritage 2014; Jeddah lies on the Red Sea coast."
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}
