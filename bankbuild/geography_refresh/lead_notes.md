@@ -1403,3 +1403,9 @@ stays the place. T4 stays about 72% US ("keep it").
 - Changing the land, wonders and names revised (4, 5 and 6 reworded, none
   dropped); to the recheck (thin sources flagged: Wadi Hadramawt "broad",
   Nalubaale "mother of the gods").
+- **T4 the-thirteen-colonies-on-the-land keys:** open fields and pastures
+  (New England's stone walls), ships reaching each planter's own wharf (the
+  Tidewater), the Great Wagon Road, Charleston (Rainbow Row), Savannah
+  (Oglethorpe's squares), New Castle (the Twelve-Mile Circle), Indiana (the
+  Northwest Territory), flour (New York's seal), about three months longer
+  (Charleston's frost-free season).
