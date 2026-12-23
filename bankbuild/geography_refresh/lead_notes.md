@@ -1430,3 +1430,5 @@ stays the place. T4 stays about 72% US ("keep it").
   (the Dutch "kill"), Germany and Switzerland (the Pennsylvania Dutch), the
   Scots-Irish, San Francisco (Old Gold Mountain), Chicago (the Great
   Migration). US growth, colonies and settlers to the judge.
+- b940 carded (changing the land, wonders, names): gate PASS. b939 and b940
+  to the reader.
