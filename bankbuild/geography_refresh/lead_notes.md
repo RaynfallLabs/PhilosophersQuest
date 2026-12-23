@@ -1346,3 +1346,15 @@ stays the place. T4 stays about 72% US ("keep it").
   (9 + 9 + 9); carding as b939. Recheck: Senegal's June 2026 constitutional
   reform leaves French the only official language; the smog choice "Desert
   winds blow dust in from the north" stays a wrong choice (no source).
+- Judge (changing the land / wonders / names), for the revise: changing:
+  the Aral's boats more than 100 km from water (high); "once one of the four
+  largest lakes" so the Caspian stays live; Gonabad "more than 2,000 years";
+  the Dead Sea's road clause cut, every choice something that opens in the
+  ground. wonders: the Aswan lure "near the great dam at Aswan"; Petra
+  re-asked as storage for the dry months, the river lure swapped for "a
+  broad lake beside the city" (high x2); Shibam "five storeys and more" and
+  its key "a broad valley" (no "dry" echo); Bagan's brick temples only.
+  names: Delhi swapped for Mumbai (Kolkata); Nanjing "first given under the
+  Ming"; the Nyasaland context dates no Botswana or Lesotho; Malawi swapped
+  for Namibia (Eswatini); Kirinyaga and Mosi-oa-Tunya swapped for two Ugandan
+  lakes (Nalubaale).

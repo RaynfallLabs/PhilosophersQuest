@@ -1,0 +1,93 @@
+{
+ "unit": "wonders-and-ancient-cities-of-africa-and-asia",
+ "questions": {
+  "0b91d8e05c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The lure 'Far upriver, by the Nile's rapids at Aswan' states a dated fact in the present: the First Cataract's rapids were drowned by the Aswan dams (the Low Dam from 1902, then the High Dam); only granite islands remain (fact-check).",
+     "fix": "'Far upriver, near the great dam at Aswan'; context: 'and Aswan stands where the Nile's First Cataract once broke the river, farther south.'"
+    }
+   ]
+  },
+  "dd4b2a58bc": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1ebe3137c8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0206cc8bfd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The key misteaches the main supply. Asked 'How did they keep their city supplied with water?', the answer 'caught its flash floods in dams and cisterns' says the floods were Petra's water; the hydraulic study (Ortloff 2020) has piped spring water as the everyday supply and the stored floods as the reserve for the dry months, and the context says the reverse ('A few springs ... supplied the rest').",
+     "fix": "Re-ask as storage for the dry months: 'Petra, the Nabataeans' city in the desert of Jordan, grew rich on the caravan roads that carried incense from southern Arabia to the Mediterranean. Springs piped in from the hills gave it water day to day, but its valley gets only about 100 to 200 mm of rain a year, and a city of perhaps 20,000 people needed more to last through the long dry months. How did the Nabataeans make sure of enough water for those months?' Key unchanged. Context: 'Springs, piped in through clay pipes from as far as about 14 km away, gave the city its everyday flow, and the floods caught by dams, channels more than 30 km long in all and hundreds of rock-cut cisterns carried it through the dry months.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Two defensible answers: the lure 'They drew it from a river that runs there all year' is partly true, since Wikipedia says Petra was 'watered by a perennial stream' and the Ain Mousa spring that fed it flows all year.",
+     "fix": "Replace it with a plainly false supply: 'They drew it from a broad lake beside the city'."
+    }
+   ]
+  },
+  "72edae45de": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Its palaces and great halls do not stand on the open plain below' is an awkward negative, and 'the plain below' makes 'A ledge cut into the wall of a deep canyon' the one setting that cannot sit above a plain.",
+     "fix": "Drop the negative sentence: 'Persepolis, the Persian kings' city of palaces in south-western Iran, still shows carvings of men from 23 nations of their empire climbing its stairways with gifts. What do its palaces and great halls stand on?'"
+    }
+   ]
+  },
+  "f09dd55147": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'from 5 to 11 storeys high' states one source's range as settled; sources disagree (Wikipedia 5-11, Grokipedia up to 7, MIT 4-8).",
+     "fix": "'... packs about 500 tower houses of sun-dried mud brick, many of them five storeys and more, into one small patch of ground ...' (the scope's own wording)."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Shared root: the key is the only choice with 'dry', echoing the stem's 'sun-dried' and 'the Manhattan of the Desert'. A test-wise student matches desert and dried to 'a dry valley' without knowing Shibam, although all three lures are arid Yemeni settings too.",
+     "fix": "Key: 'On a rise above the floor of a broad valley'. The context keeps the lesson ('the flood-prone floor of the Wadi Hadramawt (Hadhramaut), a great dry valley')."
+    }
+   ]
+  },
+  "d7f3f82c70": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "cf08565b5d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c066c0e374": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'more than 10,000 Buddhist temples, pagodas and monasteries of brick' is too broad: the surviving temples and pagodas are brick, but many of the monasteries were timber (fact-check).",
+     "fix": "'... builders raised more than 10,000 Buddhist temples, pagodas and monasteries over about 250 years. More than 2,000 of their brick temples and pagodas still stand, their spires scattered across the plain.'"
+    }
+   ]
+  },
+  "7920a9c3d5": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Ten questions, 1 places, 2 land and 7 people as planned, ten different keys, each a wonder, a city or its setting, never a builder or a date. STANCE holds: the Nabataeans' artificial oasis, Ellora's halls cut by hand, Djenne's townspeople at their mosque and Persepolis's 23 nations are told as the work of great civilizations; nothing primitive or exotic. The lead's weighings: Petra is re-asked as how the water lasted the dry months, with the springs as the daily supply and the river lure swapped (two highs above); the Aswan lure is worded in the past; Shibam is 'five storeys and more'; Bagan's brick is limited to the temples and pagodas. T1's Rose City and the Siq are not used; the Inner Niger Delta is never named (the Djenne stem says only that the town becomes an island in the flood, and its context names the Niger and the Bani); T5's Cappadocia balloons are not used. The Derinkuyu key's length (9 letters against 5 to 7) is not a tell: single Turkish town names give a test-wise student nothing to go on. Other banks: history T2 keys Timbuktu's yearly replastering, but the Djenne stem's 'largest mud-brick building' and its island in the flood keep Timbuktu wrong, and the scope gives Djenne's replastering to this unit; trivia T1 keys Tatooine, and the Matmata stem names neither the planet nor the moisture farm. Unkeyed: Angkor Wat (history keys the Khmer Empire), Sigiriya and Ait Ben Haddou (lures only). No latitude or longitude number, Taiwan nowhere, every they/their/them plural."
+}
