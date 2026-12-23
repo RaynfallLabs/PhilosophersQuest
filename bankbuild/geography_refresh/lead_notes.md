@@ -1342,3 +1342,7 @@ stays the place. T4 stays about 72% US ("keep it").
   post is Kolkata, so Kolkata stands. Thailand's rename date (23 or 24 June
   1939) left as 1939.
 - Changing the land, wonders and names to the judge.
+- People-change, highlands and peoples rechecked (17 pass) and finalized
+  (9 + 9 + 9); carding as b939. Recheck: Senegal's June 2026 constitutional
+  reform leaves French the only official language; the smog choice "Desert
+  winds blow dust in from the north" stays a wrong choice (no source).
