@@ -1,0 +1,115 @@
+{
+ "unit": "cool-highlands-of-the-tropics",
+ "questions": {
+  "c1cdc2060c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two of the three wrong choices, Djibouti and Mogadishu, are ports that 'about 2,355 m up' rules out for any student who can place them on the coast, so the height record is not what decides.",
+     "fix": "Swap Djibouti for a highland capital that is lower (Kigali, about 1,567 m, or Kampala, about 1,200 m; source it), so the student must know which capital is the highest."
+    }
+   ]
+  },
+  "e1f562df89": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Mombasa and Dar es Salaam are well-known Indian Ocean ports that '1,795 m up' rules out, and 'a Maasai phrase' then leaves Kampala (Buganda) weak too.",
+     "fix": "Replace Dar es Salaam with a highland city in Maasai country, such as Arusha, in Tanzania's highlands (source its height and its distance from the equator), so the equator distance and the 'cool water' name must decide."
+    }
+   ]
+  },
+  "7cafd11e9c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "All three wrong choices (Tripoli, Benghazi, Mogadishu) stand on the coast, so 'highland ... about 2,325 m up' alone decides for a student who can place them, and Asmara's modernist centre need not be known.",
+     "fix": "Put one highland city among them, such as Addis Ababa (occupied by Italy 1936-41, about 2,355 m; check that Italian building there was not most of its centre), so the height cannot decide and the Italian-built centre must."
+    }
+   ]
+  },
+  "adcd318ae4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Rwanda has few villages: most families live in their own compounds on the hills' is out of date (an old country study). Since the 1996 National Habitat Policy most country families live in planned villages (imidugudu): about two in three households in the 2022 census. The stem's 'Family homes and farms are spread across its hillsides' leans on the same outdated picture.",
+     "fix": "Stem: 'Farms climb its steep hillsides, and its 2022 census counted about 503 people on each square km, one of the highest densities in Africa.' Context: 'Since the 1990s the government has gathered most country families into planned villages, called imidugudu, about two in three households by the 2022 census; about seven in ten Rwandans still live in the countryside, and terraces cut into the steep slopes hold the soil against heavy rain.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Some sources (a children's encyclopedia, travel pages) also call Burundi a land of a thousand hills; the context says the name 'belongs to Rwanda' outright.",
+     "fix": "'Burundi, next door, is hilly and crowded too, but the name is above all Rwanda's.'"
+    }
+   ]
+  },
+  "3e42ceebae": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c3485a72a7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: Gangtok 'looks out on Kangchenjunga from the east' is wrong: the summit lies north-west of Gangtok, so Gangtok faces it from the south-east (fact-check, from the coordinates).",
+     "fix": "'and Gangtok, which faces the mountain from the south-east, is reached only by road from New Jalpaiguri.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The context ties Kangchenjunga to Sikkim twice (the ridge obtained from Sikkim's ruler; 'Gangtok, Sikkim's capital', facing the peak), and Sikkim is the clue in T3 the-roof-of-the-world's Kangchenjunga stem.",
+     "fix": "Name Gangtok without 'Sikkim's capital' (as in the fix above); the 1835 lease may stay as 'from a neighbouring hill kingdom' if the lead wants it tighter."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem is padded with figures that teach little (2 ft, 610 mm, 100 m, Ghum, 74 km).",
+     "fix": "Drop '2 ft (610 mm) between its rails and' and 'past Ghum, its highest station'; keep the Toy Train, 1881, the climb and Kangchenjunga to the north."
+    }
+   ]
+  },
+  "019311809e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Context: 'Kandy, the last royal capital of the Sinhalese kings' repeats T3 south-asia-beyond-india's Kandy key (the capital of the island's last kingdom) in a context.",
+     "fix": "'Kandy, in the warm hills below, stands only about 500 m up and stays warm all year, Da Lat is a hill town the French built in the highlands of Vietnam, and Mussoorie is a hill station the British founded in northern India in 1825.'"
+    }
+   ]
+  },
+  "4129b5274f": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "76168538b2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'in 1909 it was declared the Summer Capital of the Philippines' is disputed: other sources date the designation to a Philippine Commission resolution of 1903 or its first Baguio session in 1904; 1909 is when it was chartered as a city. 'began building a hill station in 1900' is also a little strong (the sources say set up; the building came later).",
+     "fix": "'The Americans who ruled the Philippines set up a hill station in 1900 at Kafagway ... In 1909 it was chartered as a city, and it was the official Summer Capital of the Philippines until 1976.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T3 changing-the-land-in-africa-and-asia's draft (the Ifugao terraces) says in its context 'The Ibaloi live in Benguet province around Baguio', which hands this key over to a student who meets it first (this stem's clue is 'a village of the Ibaloi people').",
+     "fix": "For the lead: drop Baguio from that draft's context ('The Ibaloi live in Benguet province, in the mountains of northern Luzon'); this stem may stand."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions, strands climate 6, places 1, people 2 as planned. Every question asks 'Which city / town / country is it?' from a height and a climate, and in five of them (Addis Ababa, Nairobi, Asmara, Sanaa, Baguio) the wrong choices are coastal or lowland cities that the stem's height rules out for a student who can place them: each is only a low, but together the unit's own lesson ('the high one is the cool one') does much of the work; the revise could put a highland distractor into two or three of them (suggestions above). The lead's points: the fact-check fixes (imidugudu, Gangtok from the south-east, Baguio chartered in 1909, Kandy cut from the context) are the four mediums. Off other units: the Ethiopian Highlands are named only as Addis Ababa's setting in a context (africas-land-and-waters' key); Kenya on the equator is not keyed (Nairobi is keyed by its height and its 'cool water' name, and the stem never says Kenya straddles the line); nothing on Eritrea's shape, coast or 1993 vote; no tea (Assam's), no Kangchenjunga rank, no Stone Forest, no Shibam, no coffee (cooking's Ethiopia). The science sentence (air cools with height) appears once, in a context. Stance: colonialism told plainly both ways: the East India Company's hill station built by Nepali workers, the British retreat at Nuwara Eliya, Italian Asmara with its Italian majority, Kenya's highlands reserved for Europeans, Baguio and the Ibaloi's lost grazing land; no nostalgia or scorn, no banned words. Kunming and Darjeeling (north of the Tropic of Cancer) are never called tropical. Ruling 4: no latitude or longitude number anywhere (temperatures only). Taiwan named nowhere. Every they/their/them is plural. Bracketed names: Darjiling (Darjeeling) and Udagamandalam (Ooty) stand together, two of four."
+}

@@ -1295,3 +1295,17 @@ stays the place. T4 stays about 72% US ("keep it").
   Jumeirah's sea-floor sand, the Dead Sea's sinkholes, Lake Kariba. For
   Brandon's report: GNS "Abū Sunbul" (kept Abu Simbel, the State Department
   form); Muynak GNS "Mŭynoq" (not named).
+- Judge (people change the land / highlands / peoples), for the revise:
+  people: the smog stem ends "Why did the smog gather so thickly over this
+  city?" with every choice a way air is trapped (high: "instead of blowing
+  away" gave it away); Rondônia's cattle, Kinderdijk's visitors, LeShuttle
+  (fact-check). highlands: Rwanda's stem by its 2022 density and the
+  imidugudu in the context; Gangtok from the south-east; Kandy's royal line
+  cut; Baguio's 1909 charter. peoples: the Hebrew choices all languages spoken
+  in Israel today (Hebrew, Yiddish, Arabic, Aramaic), so the revival decides;
+  the Dakar hook tied to the language (the colonial federation's capital).
+  The judge found the Kalahari stem in why-the-dry-places no hand-over.
+- names-on-the-map-change (T3) brief steered off: Beijing as capital (T1,
+  T3), Lake Victoria (T1), Mumbai, Bengaluru, Côte d'Ivoire (T3), the DRC
+  (key Zaire), Tanzania (key Zanzibar or Tanganyika), Türkiye by Ararat (T3);
+  Burma written Burma (Myanmar) as the US government keeps it.
