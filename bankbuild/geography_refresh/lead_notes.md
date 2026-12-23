@@ -1229,3 +1229,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Swiss lowland as "the Mittelland (Swiss Plateau)" (BGN has only
   Mittelland); the Northeast's migrants "to the cities of the south-east",
   not millions to São Paulo city.
+- 2026-12-23: the weekly usage limit cut off three agents on 12-18 (people
+  research, maps/Russia/people revise, b937 card); all three resumed from
+  their saved work. b937 carded (seeing / grid / time zones; its card says
+  INPE mapped "the new clearings", not every one).
+- cool-highlands-of-the-tropics (T3) brief steered off: the Ethiopian
+  Highlands (T3 key), Kenya on the equator (T1), Eritrea's shape (T5),
+  Assam's tea (T3), Kunming's Stone Forest, Shibam (T3 wonders).
