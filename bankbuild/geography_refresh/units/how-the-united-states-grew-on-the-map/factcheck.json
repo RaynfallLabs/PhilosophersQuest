@@ -1,0 +1,393 @@
+{
+ "unit": "how-the-united-states-grew-on-the-map",
+ "questions": {
+  "f36c3e2b70": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Nebraska lies wholly inside the Louisiana Purchase",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase ; https://publications.newberry.org/ahcb/documents/NE_Consolidated_Chronology.htm",
+     "note": "Wikipedia: 'the entirety of Arkansas, Missouri, Iowa, Oklahoma, Kansas, and Nebraska'. Second source (Newberry Library, Atlas of Historical County Boundaries, Nebraska, 30 April 1803 entry): 'It included all of present Nebraska.' Grokipedia's Louisiana Purchase page gives no state list. Britannica could not be fetched."
+    },
+    {
+     "claim": "Wrong choice Minnesota: only partly inside (land east of the Mississippi outside)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase ; https://publications.newberry.org/ahcb/documents/MN_Consolidated_Chronology.htm",
+     "note": "Wikipedia: 'the portion of Minnesota west of the Mississippi River'; Newberry: the purchase ran from the Mississippi westward. (The Red River of the North basin in the north-west drains to Hudson Bay, so Minnesota is partly outside on that side too; the context's east-of-the-river reason is still true.)"
+    },
+    {
+     "claim": "Wrong choices Colorado and Montana: only the land east of the Rockies' crest inside",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase ; https://publications.newberry.org/ahcb/documents/CO_Consolidated_Chronology.htm ; https://publications.newberry.org/ahcb/documents/MT_Consolidated_Chronology.htm",
+     "note": "Wikipedia: 'the area of Montana, Wyoming, and Colorado east of the Continental Divide'. Newberry: Colorado 'east of the Rocky Mountains'; Montana 'that portion of present Montana east of the Rocky Mountains'."
+    },
+    {
+     "claim": "Stem: the purchase was the land drained by the Mississippi's western branches; eastern edge the Mississippi, far western edge the crest of the Rockies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase ; https://plainshumanities.unl.edu/encyclopedia/doc/egp.pg.043.html",
+     "note": "Wikipedia: 'most of the land in the Mississippi River's drainage basin west of the river'; the US claimed 'the entire western portion of the Mississippi River drainage basin to the crest of the Rocky Mountains'; eastern boundary the Mississippi. Encyclopedia of the Great Plains (UNL): 'the Mississippi River on the east, the Rocky Mountains on the west'. A fair 8th-grade simplification (New Orleans east of the river and the 1819 cut along the Red and Arkansas are left out). Optional tightening: 'was most of the land drained by'."
+    },
+    {
+     "claim": "Context: Nebraska's rivers flow east to the Missouri",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nebraska",
+     "note": "Grokipedia: hydrology 'dominated by eastward-flowing rivers draining to the Missouri River' (Platte, Niobrara, Loup, Republican)."
+    },
+    {
+     "claim": "Context: France sold only its claim to land already home to the Pawnee, Osage, Sioux and many other nations",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Louisiana_Purchase ; https://en.wikipedia.org/wiki/Louisiana_Purchase",
+     "note": "Grokipedia names the Osage, Quapaw, Sauk, Fox, Sioux and Pawnee 'and others'; Wikipedia: France 'only controlled a small fraction', and the US 'bought the preemptive right to obtain Indian lands by treaty or by conquest'. Stance clause plain, one clause, no sermon."
+    },
+    {
+     "claim": "Lane and hand-overs: no doubling of the country, no price or date keyed; Iowa (T1 the-midwest) kept out; no degree number",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "History keys the purchase's doubling of the country (data/questions/history.json); this stem does not."
+    }
+   ]
+  },
+  "a7ea9cc5af": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Florida (East and West Florida) was handed to the US by the same 1819 treaty that drew the line",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Adams–Onís_Treaty ; https://en.wikipedia.org/wiki/Adams–Onís_Treaty",
+     "note": "Spain ceded East Florida and its claims to West Florida; signed 22 February 1819, in force 22 February 1821."
+    },
+    {
+     "claim": "Stem: a straight line of latitude along the tops of California, Nevada and Utah where they meet Oregon and Idaho began as the last stretch of the US-Spain line across the continent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/42nd_parallel_north ; https://grokipedia.com/page/Adams–Onís_Treaty",
+     "note": "The parallel is the northern border of California, Nevada and Utah with Oregon and Idaho, and traces to the 1819 treaty's limit of Spanish territory, run west from the Arkansas's source meridian to the Pacific. No degree number appears in the stem, choices or context (ruling 4 kept)."
+    },
+    {
+     "claim": "Wrong choice Texas: not handed over (the US gave up its claim)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Adams–Onís_Treaty",
+     "note": "The US renounced claims to Texas west of the Sabine."
+    },
+    {
+     "claim": "Wrong choice Louisiana: already American since 1803, not handed over by this treaty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+     "note": "The 1819 treaty only fixed the purchase's western boundary."
+    },
+    {
+     "claim": "Wrong choice California: stayed Spanish (then Mexican) until 1848",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/42nd_parallel_north",
+     "note": "California, Nevada and Utah were 'entirely created from Mexican territory' (Treaty of Guadalupe Hidalgo, 1848)."
+    },
+    {
+     "claim": "Context: the line ran up the Sabine, the Red and the Arkansas before heading west to the Pacific; US gave up Texas; Spain gave up Oregon Country north of the line; Florida home to the Seminole",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Adams–Onís_Treaty ; https://grokipedia.com/page/Seminole",
+     "note": "Course: Sabine north, to the Red, west along the Red, north to the Arkansas, along it to its source, then (north and) west along the parallel to the Pacific; the north leg from the Arkansas's source is skipped, a fair simplification. Spain gave up the Oregon Country north of the line. The Seminole formed in Spanish Florida in the 1700s. No Gulf named."
+    }
+   ]
+  },
+  "57bd0103e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Republic of Texas's claim (Rio Grande to its source, then north) reached into today's Wyoming",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Republic_of_Texas ; https://grokipedia.com/page/Republic_of_Texas ; https://places.wyo.gov/explore-more/places-calendar/december/december29",
+     "note": "Wikipedia: in 1850 Texas dropped claims to 'parts of present-day Colorado, Kansas, Oklahoma, New Mexico, and Wyoming'; Grokipedia: 'parts of present-day New Mexico, Colorado, and Wyoming'; Wyoming State Parks: the Republic 'included a part of Wyoming'. The 1836 act ran the line up the Rio Grande to its source, then due north to the line of 1819; Texas A&M's Charting Texas: between the sources of the Rio Grande and the Arkansas, north to the treaty parallel. That parallel lies north of Wyoming's southern border, so the strip's tip is in Wyoming (worked from the map; the 42nd parallel crosses Wyoming per Wikipedia's 42nd parallel page)."
+    },
+    {
+     "claim": "Wrong choices Nebraska, Utah, Montana: none took in part of the Texas claim",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Republic_of_Texas ; https://publications.newberry.org/ahcb/documents/NE_Consolidated_Chronology.htm",
+     "note": "None is in Wikipedia's or Grokipedia's list of states that got the 1850 land; the strip lay between the Arkansas's source and the Rio Grande's source meridians, well east of Utah, west of Nebraska and far south of Montana; Newberry's Nebraska chronology carries no Texas entry (all of Nebraska came from the Louisiana Purchase)."
+    },
+    {
+     "claim": "Stem: Texas joined as a country of its own; claim ran up the Rio Grande to its source in the Rockies, then north in a narrow strip through Colorado's mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Republic_of_Texas ; https://spotlight.library.tamu.edu/spotlight/charting-texas/feature/shape-of-texas ; https://www.tsl.texas.gov/treasures/earlystate/boundary.html",
+     "note": "Admitted as the 28th state by joint resolution, 29 December 1845. TSLAC: the 1836 act made the whole Rio Grande the boundary; Charting Texas calls the result the 'stovepipe'."
+    },
+    {
+     "claim": "Context: the strip ended at the line of 1819, a little way inside Wyoming; Texas gave up these claims in 1850; land went to parts of New Mexico, Colorado, Kansas, Oklahoma and Wyoming",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Republic_of_Texas ; https://www.tsl.texas.gov/treasures/earlystate/boundary.html",
+     "note": "Matches Wikipedia's 1850 list; TSLAC: Governor Bell signed the act on 25 November 1850."
+    },
+    {
+     "claim": "Context: much of the land Texas claimed was the homeland of the Comanche and other nations",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Republic_of_Texas",
+     "note": "Grokipedia: the Comanchería, 'a vast territory spanning much of central and west Texas'. Stance clause plain."
+    }
+   ]
+  },
+  "a7a16eff66": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the San Juan Islands lie between the two channels (Haro Strait and Rosario Strait), were claimed by both countries, and both camped soldiers there after the pig was shot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pig_War_(1859) ; https://en.wikipedia.org/wiki/Pig_War_(1859) ; https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+     "note": "Haro Strait on the west of the islands, Rosario on the east; the treaty did not say which; on 15 June 1859 Lyman Cutlar shot a Hudson's Bay Company pig that kept eating his potatoes; joint military occupation of San Juan Island (American Camp, English Camp)."
+    },
+    {
+     "claim": "Quotation 'the middle of the channel' is the Oregon Treaty's own wording",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pig_War_(1859)",
+     "note": "Article I: 'the middle of the channel which separates the continent from Vancouver's Island'."
+    },
+    {
+     "claim": "Stem: the border follows a straight line of latitude, then swings south at the sea round Vancouver Island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oregon_Treaty",
+     "note": "Along the parallel from the Rockies to the Strait of Georgia, then the middle of the channel and the Strait of Juan de Fuca to the Pacific. No degree number in the stem, choices or context (ruling 4 kept)."
+    },
+    {
+     "claim": "Wrong choice the Gulf Islands: Canadian, not the disputed cluster between the two channels",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_Islands",
+     "note": "In British Columbia, between Vancouver Island and the mainland; geologically one archipelago with the San Juans but on the Canadian side; not between Haro and Rosario Straits and not what the Pig War was over."
+    },
+    {
+     "claim": "Wrong choices the Thousand Islands and the Channel Islands",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thousand_Islands ; https://en.wikipedia.org/wiki/Channel_Islands_(California)",
+     "note": "The Thousand Islands are in the St. Lawrence; the Channel Islands off southern California (or in the English Channel). Neither fits."
+    },
+    {
+     "claim": "Context: Germany's emperor chose Haro Strait, the western channel, in 1872; the San Juans became part of Washington; the Gulf Islands stayed British; the only death was the pig",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pig_War_(1859) ; https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+     "note": "Wilhelm I was arbitrator and referred the case to a three-man commission, which decided for Haro Strait on 21 October 1872 ('a commission headed by' is loose but fair; 'Germany's emperor, as arbiter,' would be exact). The islands went to Washington Territory (statehood 1889). By 1872 British Columbia had joined Canada (1871), still under the British Crown, so 'stayed British' stands. NPS: 'The only casualty was the pig' (Grokipedia notes soldiers who died of illness or accident during the 12-year occupation, not in fighting)."
+    },
+    {
+     "claim": "Context: the US share, where Oregon, Washington and Idaho now lie, was homeland of the Chinook, Nez Perce, Cayuse and many other peoples",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oregon_Treaty",
+     "note": "Grokipedia: Oregon and Washington plus portions of Idaho, Montana and Wyoming; names the Chinook, Nez Perce, Cayuse, Umatilla and Sahaptin-speaking groups, split 'without consultation'. Stance clause plain."
+    }
+   ]
+  },
+  "61b150a6c4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: after the Mexican War the new border ran west down the Gila to the Colorado at Yuma",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treaty_of_Guadalupe_Hidalgo ; https://en.wikipedia.org/wiki/Gila_River",
+     "note": "Article V: north to the Gila, down the middle of the Gila to the Colorado; Wikipedia: the Gila 'empties into the Colorado at Yuma' and 'served as a part of the border' until the Gadsden Purchase."
+    },
+    {
+     "claim": "Stem: for about five years the land north of the river, where Phoenix stands, was American; south of it Mexican",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gila_River ; https://en.wikipedia.org/wiki/Gadsden_Purchase",
+     "note": "Treaty in force 30 May 1848; Gadsden Purchase signed December 1853, in force June 1854: five to six years, so 'about five years' holds. The Gila enters the valley south-east of Phoenix and passes south and west of it, so Phoenix is on the north side."
+    },
+    {
+     "claim": "Wrong choices the Salt, the San Pedro, the Santa Cruz: none was the border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gila_River",
+     "note": "The Salt is the Gila's main tributary from the north side, joining in the Phoenix area; the San Pedro (at Winkelman) and Santa Cruz (south of Casa Grande) are south-side tributaries rising toward Mexico."
+    },
+    {
+     "claim": "Context: the Gila rises in western New Mexico and flows west across southern Arizona to the Colorado; the Salt, through Phoenix, joins it from the north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gila_River",
+     "note": "Source in Sierra County, western New Mexico; the Salt is a right-bank (north-side) tributary."
+    },
+    {
+     "claim": "Context: the Mexican Cession made California, Nevada and Utah and most of Arizona and New Mexico",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Mexican_Cession ; https://en.wikipedia.org/wiki/Mexican_Cession",
+     "note": "Sources differ on New Mexico: Grokipedia says 'most of Arizona and New Mexico', but Wikipedia's map caption gives 'the western half of New Mexico' (it counts the land east of the Rio Grande as Texas's claim, annexed in 1845). Fix: 'and most of Arizona and much of New Mexico' (true on either reading), or drop New Mexico as the unit scope does ('California, Nevada, Utah and most of Arizona')."
+    },
+    {
+     "claim": "Context: home to the Navajo, Apache, Ute and other nations; stem 'the war that Mexico lost'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mexican_Cession ; https://grokipedia.com/page/Treaty_of_Guadalupe_Hidalgo",
+     "note": "Grokipedia names the Navajo, Apache, Ute, Comanche and Kiowa; the treaty followed a decisive US victory. Stance said plainly in one clause each."
+    }
+   ]
+  },
+  "42059342f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Tucson is the largest city in the Gadsden Purchase",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gadsden_Purchase",
+     "note": "'Tucson is the largest city in the Gadsden Purchase.' (Las Cruces lies east of the Rio Grande, outside the purchase.)"
+    },
+    {
+     "claim": "Stem: the last large piece added to the lower 48, a desert strip along today's Mexican border, bought for a flatter, more direct railroad route to California",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gadsden_Purchase ; https://grokipedia.com/page/Gadsden_Purchase",
+     "note": "Wikipedia: 'the last substantial territorial enlargement of the contiguous United States'; 'a flatter and more direct route'. Grokipedia: 'completed the contiguous continental territory of the United States'; aimed at 'a feasible southern route for a transcontinental railroad'."
+    },
+    {
+     "claim": "Stem: the city grew up round a Spanish fort built in 1775",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/presidio-san-agustin-del-tucson.htm ; https://en.wikipedia.org/wiki/Presidio_San_Agust%C3%ADn_del_Tucs%C3%B3n",
+     "note": "NPS: 'established in 1775' and 'built in 1775'. Wikipedia: Hugo O'Conor chose the site on 20 August 1775; soldiers began building in 1776 and the adobe wall was finished in 1783 (infobox: built 1775-1783). Optional tightening: 'founded in 1775'."
+    },
+    {
+     "claim": "Stem: near the white mission church of San Xavier del Bac",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mission_San_Xavier_del_Bac ; https://en.wikipedia.org/wiki/Tucson,_Arizona",
+     "note": "'White Dove of the Desert' for its 'luminous white exterior'; about 7 mi (11 km) upstream (south) of old Tucson. No founding year keyed (sources say 1692 or 1700)."
+    },
+    {
+     "claim": "Wrong choices Phoenix, Albuquerque, Flagstaff: none in the purchase",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gila_River ; https://en.wikipedia.org/wiki/Mexican_Cession",
+     "note": "All three lie north of the Gila, in the Mexican Cession (Albuquerque in New Mexico's Rio Grande valley, Flagstaff on the plateau far north)."
+    },
+    {
+     "claim": "Context: the purchase made Tucson, Spain's old Presidio San Agustín del Tucsón, American; nicknamed the Old Pueblo; the Southern Pacific reached it in 1880 on the southern line it finished between Los Angeles and New Orleans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tucson,_Arizona ; https://en.wikipedia.org/wiki/Gadsden_Purchase",
+     "note": "Tucson 'sometimes referred to as the Old Pueblo'; the Southern Pacific reached Tucson in March 1880; the Sunset Route was finished 1881-1883."
+    }
+   ]
+  },
+  "5df7264ded": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Gadsden Purchase border cut the Tohono O'odham homeland in two",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gadsden_Purchase ; https://grokipedia.com/page/Gadsden_Purchase",
+     "note": "Wikipedia: the purchase resulted in 'the division of the Tohono Oʼodham Nation and its ancestral lands by the new international border'; nine of its communities are on the Mexican side. Grokipedia: the O'odham 'experienced the delineation as an external imposition'."
+    },
+    {
+     "claim": "Stem: the name means 'desert people'; they live on both sides of the line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tohono_O%CA%BCodham",
+     "note": "Tohono O'odham, 'meaning \"desert people\"'; they live mainly in Arizona and in Sonora. The quoted words are a translation, not a quotation of a person."
+    },
+    {
+     "claim": "Stem: Baboquivari Peak, their most sacred place, home of the creator I'itoi, rises on the American side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baboquivari_Peak",
+     "note": "'the most sacred place to the Tohono Oʼodham people'; 'the home of the creator, I'itoi'; in Pima County, Arizona, about 50 miles south-west of Tucson, at the eastern edge of the Nation's land."
+    },
+    {
+     "claim": "Wrong choices the Southern Paiute, the Navajo, the Hopi: none split by the border",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Southern_Paiute ; https://en.wikipedia.org/wiki/Navajo_Nation",
+     "note": "The Southern Paiute live in the Colorado River basin of southern Nevada, northern Arizona and southern Utah (and a band in south-eastern California), far north of Mexico; the Navajo Nation and the Hopi Reservation (inside it) lie in north-eastern Arizona and beyond. The stem's 'one Native nation' does not claim it was the only nation split (the Cocopah and Kumeyaay farther west were too); the other clues decide."
+    },
+    {
+     "claim": "Context: the reservation is the third-largest in the country; O'odham communities also live in Sonora",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tohono_O%CA%BCodham ; https://en.wikipedia.org/wiki/Gadsden_Purchase",
+     "note": "About 4,453 sq mi, 'the third-largest Indian reservation area in the US' (after the Navajo Nation and Uintah and Ouray)."
+    },
+    {
+     "claim": "Hand-overs: Hopi named only as a wrong choice and in the context (T4 time-zones keys the Hopi Reservation by Arizona's clock rule); the Navajo placed only in north-eastern Arizona (the first-nations unit's planned key of its reach into Utah and New Mexico untouched); time-zones' context now names the Tohono O'odham only by Sells",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/time-zones/final.json ; bankbuild/geography_refresh/lead_notes.md",
+     "note": ""
+    }
+   ]
+  },
+  "70274e86a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the flags changed on Castle Hill in Sitka, then the capital of Russian America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaska_Purchase ; https://grokipedia.com/page/Sitka,_Alaska ; https://en.wikipedia.org/wiki/Castle_Hill_(Sitka,_Alaska)",
+     "note": "Grokipedia: the ceremony took place 'at 3:30 p.m. on October 18, 1867, at Castle Hill in Sitka'; New Archangel 'was designated the capital of Russian America' in 1808 (Wikipedia: 'the informal capital'). Castle Hill commands the city on the edge of Sitka Harbor."
+    },
+    {
+     "claim": "Stem: 'Seward's Icebox' was a critics' nickname",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alaska_Purchase ; https://grokipedia.com/page/Alaska_Purchase",
+     "note": "Wikipedia: 'Some opponents labeled the purchase as \"Seward's Folly\" or \"Seward's Icebox\"'. 'some critics' is properly hedged (Grokipedia: the unpopularity story is overstated; Senate vote 37 to 2). Seward named only inside the nickname, so history's key on Seward the man is untouched."
+    },
+    {
+     "claim": "Stem: the town stands on an island of Alaska's outer coast, on land Tlingit families held before the Russians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sitka,_Alaska ; https://en.wikipedia.org/wiki/Castle_Hill_(Sitka,_Alaska)",
+     "note": "'the western shore of Baranof Island', facing 'the Pacific Ocean along the outer coast'; Castle Hill was 'occupied by families of the Kiksadi clan of Tlingits' before Europeans."
+    },
+    {
+     "claim": "Wrong choices Juneau, Kodiak, Anchorage",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sitka,_Alaska ; https://en.wikipedia.org/wiki/Kodiak,_Alaska",
+     "note": "Juneau is on the mainland and began in 1880; Anchorage began in 1914; Kodiak is an island town but had stopped being the capital in 1804, so 'what was then the capital' in 1867 rules it out (and it is Alutiiq, not Tlingit, land)."
+    },
+    {
+     "claim": "Context: Sitka (New Archangel) stayed the seat of government of American Alaska until 1906, when it moved to Juneau; Kodiak was the Russian capital before Sitka; Noow Tlein; the sale made without asking the Tlingit or any other Alaskan people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sitka,_Alaska ; https://en.wikipedia.org/wiki/Kodiak,_Alaska ; https://en.wikipedia.org/wiki/Castle_Hill_(Sitka,_Alaska) ; https://grokipedia.com/page/Alaska_Purchase",
+     "note": "Wikipedia: 'The seat of government was relocated north to Juneau in 1906'; Kodiak (Paul's Harbor) 'was the capital of Russian Alaska' until the move to Novoarkhangelsk in 1804; Tlingit name 'Noow Tlein'; Grokipedia: the transfer went ahead 'without consultation or consent from indigenous inhabitants'."
+    },
+    {
+     "claim": "Hand-over: T1 the-west's context no longer keys Sitka as the old capital",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-west/final.json",
+     "note": "The context now reads 'Sitka, on an island to the south, and Fairbanks, in the interior, are smaller cities.' (Its 'why' field still says the context names Sitka as capital until 1906: stale text for the lead, no effect on play.) T4 alaska-and-hawaii names only the port of Seward."
+    }
+   ]
+  },
+  "6ad08682fb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Hawaii is the only such state that was a kingdom, whose kings and queens lived in a palace in its capital (ʻIolani Palace, Honolulu)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/ʻIolani_Palace ; https://en.wikipedia.org/wiki/%CA%BBIolani_Palace",
+     "note": "Kalākaua and Queen Kapiʻolani lived there, then Queen Liliʻuokalani; the palace on the same site was the official residence of Kamehameha III-V and Lunalilo. The Kingdom ended in 1893 and the Republic of Hawaii (1894-98) handed the islands over, so 'was a kingdom' holds."
+    },
+    {
+     "claim": "Stem: the palace was lit by electric light a few years before the White House",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/ʻIolani_Palace ; https://www.hawaiinewsnow.com/story/37799970/130-years-ago-iolani-palace-turn-on-its-lights-today-the-feat-is-being-recognized",
+     "note": "Electric light demonstrated July 1886, fully in use early 1887, 'predated the White House's electrification by four years'."
+    },
+    {
+     "claim": "Wrong choices Texas, Vermont, California: each fairly ruled out by 'Only one of them was a kingdom'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Republic_of_Texas ; https://en.wikipedia.org/wiki/Vermont_Republic ; https://en.wikipedia.org/wiki/California_Republic",
+     "note": "All three were republics (Texas 1836-1845; Vermont 15 January 1777 - 4 March 1791, with a governor and a constitution; the Bear Flag Republic 14 June - 9 July 1846). None had a king or a palace, so the kingdom clue decides alone."
+    },
+    {
+     "claim": "Stem: these states were countries 'with their own flags and governments'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Vermont_Republic ; https://en.wikipedia.org/wiki/Flag_of_the_Green_Mountain_Boys",
+     "note": "Texas, California and Hawaii had flags, but no official flag of the Vermont Republic is on record before 1803-04; only the Green Mountain Boys' militia flag was used, unofficially. Fix: 'with governments of their own' (drop 'flags')."
+    },
+    {
+     "claim": "Context: ʻIolani Palace, finished for King Kalākaua in 1882, is the only royal palace on US soil; the American flag raised there at annexation in 1898",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%CA%BBIolani_Palace ; https://grokipedia.com/page/Newlands_Resolution",
+     "note": "Completed November 1882; 'the only royal palace on US soil'; on 12 August 1898 the Hawaiian flag was lowered and the US flag raised at the palace. Optional: the context could say the Republic of Hawaii handed the islands over, so no reader thinks the kingdom itself joined (the queen's overthrow stays history's)."
+    },
+    {
+     "claim": "Context: more than half of adult Native Hawaiians signed petitions against annexation",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/K%C5%AB%CA%BB%C4%93_Petitions ; https://grokipedia.com/page/Newlands_Resolution",
+     "note": "21,269 signatures, 'well over half of the native adult population'. Stance clause plain."
+    },
+    {
+     "claim": "Context: Texas a republic 1836-1845, Vermont 1777-1791, the Bear Flag Republic a few weeks in 1846",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vermont_Republic ; https://en.wikipedia.org/wiki/California_Republic ; https://grokipedia.com/page/Republic_of_Texas",
+     "note": "The Bear Flag Republic lasted 25 days."
+    },
+    {
+     "claim": "Hand-overs: none of Oahu (T1), Mauna Kea, Mauna Loa (T4 alaska-and-hawaii), Puerto Rico or Guam (T1) is keyed or named",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 7 ok, 0 error, 2 uncertain (61b150a6c4 New Mexico in the Mexican Cession; 6ad08682fb Vermont's flag). Ruling 4: no latitude or longitude degree number anywhere in the unit (stems, choices, contexts, hooks); the 1819 line and the Oregon line are only 'a long, straight line of latitude'. No Gulf named; Taiwan named nowhere; every they/their is plural (states, islands, a people); no banned stance words. Stance: Native homelands said in one plain clause in each context (Pawnee, Osage, Sioux; Seminole; Comanche; Chinook, Nez Perce, Cayuse; Navajo, Apache, Ute; Tlingit; the Native Hawaiian petitions) and 'the war that Mexico lost'; no boasting, no sermon. Hand-overs checked: Puerto Rico, Guam, the Diomedes, Utqiaġvik, Mauna Kea, Mauna Loa, the Mason-Dixon Line, Kentucky's Ohio border, the Four Corners' marker, El Paso and the Llano Estacado appear nowhere; the Hopi only as a wrong choice and in a context; T1 the-west's context no longer keys Sitka (its 'why' field still mentions the old 1906 line, stale text only); Tucson appears in T1 the-southwest and T4 tying-the-country contexts, not keyed. Lane: no price, treaty date as key, doubling of the country, or Seward the man is keyed (history.json keys the doubling). Nebraska wholly inside the Louisiana Purchase is confirmed by a second source (Newberry Library Atlas of Historical County Boundaries: 'It included all of present Nebraska'); Britannica could not be fetched. WebFetch reported reader-addressed text on the Grokipedia Adams-Onís and Pig War pages; nothing on any page was followed."
+}

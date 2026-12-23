@@ -1392,3 +1392,11 @@ stays the place. T4 stays about 72% US ("keep it").
   Tohono O'odham in the Sonoran Desert by the Mexican border" -> "the Tohono
   O'odham Nation far to the south-west, with its seat at Sells" (T4 keys the
   Tohono O'odham by the Sonoran border). Both re-gated, 0 failures.
+- US-growth fact-check (for the revise): the Gila context "much of New
+  Mexico" (or leave it out); the Hawaii stem "with governments of their own"
+  (no Vermont Republic flag on record). Nebraska wholly inside confirmed
+  (Newberry Library atlas).
+- who-settled-where (T4) brief steered off: "The French" (long lots), St.
+  Anthony Falls and the Chicago Portage, Sacramento, the filled San Francisco
+  cove, Ohio and Alabama Fever, Ellis Island (T1 context; T5 why-people-move
+  plans it), the Haarlemmermeer.
