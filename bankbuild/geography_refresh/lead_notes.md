@@ -1456,3 +1456,10 @@ stays the place. T4 stays about 72% US ("keep it").
   (seep springs). Watch: T4 time-zones' stem places the Navajo Nation in
   Arizona's north-east; T2 the-great-plains' context places Devils Tower in
   Wyoming and names Courthouse Rock and Shiprock.
+- **T1 audit applied** (23 clean, 3 flagged medium, 1 low): famous-countries
+  Türkiye (Turkey) -> France as a wrong choice (bracketed name alone) and its
+  context; great-mountains Mount McKinley (Denali) -> Chimborazo (same) and
+  its context; the-globe choices 180/45/60 degrees south -> 90 degrees north,
+  0 degrees, 90 degrees east, its context with no 180 (ruling 4); the-
+  southwest context and card name the removals to Indian Territory. Re-gated
+  0 failures; b905 card gate re-run.
