@@ -1473,3 +1473,9 @@ stays the place. T4 stays about 72% US ("keep it").
   3/3), the Sea of Japan, the Wadi an Natrun lakes, Burma (context adds
   "Burma (Myanmar) lies to the east"), Rangoon, the Falkland Current, Xigaze,
   the Arabian Desert. Re-gated, 0 failures.
+- First-nations fact-check (for the revise): drop "about four times the next
+  largest reservation" (the Choctaw reservation upheld in 2021 is about
+  10,864 sq mi); drop or credit "historians still argue" on Connecticut's
+  name; drop Devils Tower's "85%" June climbing fall; Mesa Verde "the mesa
+  has no ..." (the Mancos runs all year at the park's edge). Chaco's roads
+  are not keyed in history. audit:T2 held in a slot.

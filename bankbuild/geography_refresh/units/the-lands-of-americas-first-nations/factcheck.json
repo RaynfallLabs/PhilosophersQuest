@@ -1,0 +1,543 @@
+{
+ "unit": "the-lands-of-americas-first-nations",
+ "questions": {
+  "5e6465aaea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Chaco Canyon's roads are up to about 30 feet wide (canyon roads average about 15 feet, roads toward the outliers about twice that)",
+     "result": "ok",
+     "source": "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm",
+     "note": "Grokipedia gives 8-10 m (26-33 ft) in outlying segments and 20-30 ft elsewhere: 'up to about 30 feet' holds."
+    },
+    {
+     "claim": "The roads run straight for long distances and turn at sharp angles rather than curving",
+     "result": "ok",
+     "source": "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm",
+     "note": "NPS: 'continue for considerable distances with the same alignment' and change direction 'usually' with 'sharp, angled turns rather than gentle curves'. 'turning only at sharp angles' is a fair child-level simplification of 'usually'."
+    },
+    {
+     "claim": "Where a road meets a cliff it climbs on stairs cut into the rock",
+     "result": "ok",
+     "source": "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm",
+     "note": "NPS: 'straight up with stairs carved into the rock' (the Jackson Stairway above Chetro Ketl)."
+    },
+    {
+     "claim": "The roads radiate from Chaco Canyon's great houses; Chaco a center from about 850 to 1250",
+     "result": "ok",
+     "source": "https://www.nps.gov/chcu/index.htm",
+     "note": "NPS: 'a thriving regional center for the ancestral Pueblo people from 850 to 1250 CE'; Grokipedia: roads radiate 'from the canyon'."
+    },
+    {
+     "claim": "History bank does not key Chaco's roads",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": "History's Chaco questions key Pueblo Bonito's logs carried on foot, scarlet macaws, the Sun Dagger and chocolate (theobromine); none keys the roads."
+    },
+    {
+     "claim": "Wrong choice Canyon de Chelly: in north-eastern Arizona, no Chacoan road system",
+     "result": "ok",
+     "source": "https://www.nps.gov/cach/index.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Frijoles Canyon: Bandelier National Monument, dwellings carved into soft rock, Los Alamos",
+     "result": "ok",
+     "source": "https://www.nps.gov/band/index.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Walnut Canyon: cliff dwellings (1125-1250) at Flagstaff, Arizona",
+     "result": "ok",
+     "source": "https://www.nps.gov/waca/index.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Chaco in north-western New Mexico; the roads' purpose still argued",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chaco_Culture_National_Historical_Park",
+     "note": "NPS roads page: some see them as symbolic or religious, others as practical."
+    }
+   ]
+  },
+  "915420f104": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Taos Pueblo, Northern Tiwa-speaking, lived in about 1,000 years (settled about 900, oldest standing building about 1000)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taos_Pueblo",
+     "note": "Grokipedia 'nearly 1,000 years' / 'over 1,000 years'; taospueblo.com: homes built between 1000 and 1450, valley farmed since about 900."
+    },
+    {
+     "claim": "Two many-storied buildings (Hlauuma, North House; Hlaukwima, South House), up to five stories, either side of a plaza, at the base of the Sangre de Cristo Mountains",
+     "result": "ok",
+     "source": "https://taospueblo.com/about/",
+     "note": "taospueblo.com: 'each of the five stories'; Grokipedia: H-shaped round a central plaza, 'at the base of the Sangre de Cristo Mountains'."
+    },
+    {
+     "claim": "A stream from sacred Blue Lake runs between them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+     "note": "Wikipedia: the Rio Pueblo de Taos 'flows through the middle of the pueblo compound', headwaters at Blue Lake (Ba Whyea)."
+    },
+    {
+     "claim": "The old town allows no electricity or running water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taos_Pueblo",
+     "note": "Wikipedia: 'electricity, running water, and indoor plumbing are prohibited'; Grokipedia: the tribal council prohibits them in the historic village."
+    },
+    {
+     "claim": "Context: World Heritage Site; 1970 return of Blue Lake and 48,000 acres",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taos_Pueblo",
+     "note": "WHS 1992 (also taospueblo.com); Public Law 91-550, 15 December 1970, about 48,000 acres."
+    },
+    {
+     "claim": "Wrong choice Acoma: on a sandstone mesa about 60 miles west of Albuquerque, Keresan-speaking, no stream between two houses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Acoma_Pueblo",
+     "note": "Acoma is Keresan, not Tiwa, and has no Blue Lake stream: not defensible."
+    },
+    {
+     "claim": "Wrong choice Zuni: Zuni River valley about 150 miles west of Albuquerque, Zuni language",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zuni_Pueblo,_New_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Pecos: last residents left in 1838 to join Jemez Pueblo",
+     "result": "ok",
+     "source": "https://www.nps.gov/peco/learn/historyculture/pecospueblo.htm",
+     "note": "NPS: 17 (or 20) Towa-speaking survivors went to Jemez in 1838."
+    },
+    {
+     "claim": "Stem avoids adobe (T4 americans-change-the-land keys adobe at Taos and Santa Fe)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/americans-change-the-land/final.json",
+     "note": "The stem never says adobe; the context does not either."
+    }
+   ]
+  },
+  "4bff5b58ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Haudenosaunee pictured their league as one longhouse stretched across New York State",
+     "result": "ok",
+     "source": "https://www.ganondagan.org/bark-longhouse",
+     "note": "Ganondagan: 'an imaginary longhouse that stretched across New York State'."
+    },
+    {
+     "claim": "Key: the Seneca, Keeper of the Western Door, westernmost nation, in the Genesee Valley and Finger Lakes country",
+     "result": "ok",
+     "source": "https://sni.org/culture/history/",
+     "note": "Seneca Nation: 'Keeper of the Western Door' as the westernmost of the Six Nations; 'thrived in the Finger Lakes and Genesee Valley regions'."
+    },
+    {
+     "claim": "Seneca Lake (618 ft) is the deepest Finger Lake and named for the Seneca; Cayuga Lake 435 ft, named for the Cayuga",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Finger_Lakes",
+     "note": "Grokipedia Seneca Lake also gives 618 ft, the deepest of the Finger Lakes."
+    },
+    {
+     "claim": "Wrong choice the Mohawk: kept the Eastern Door",
+     "result": "ok",
+     "source": "https://www.ganondagan.org/bark-longhouse",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices the Cayuga and the Oneida: lay between the doors, not at the western end",
+     "result": "ok",
+     "source": "https://www.ganondagan.org/bark-longhouse",
+     "note": "Onondaga keep the Central Fire; Oneida east of it, Cayuga west of it."
+    },
+    {
+     "claim": "Context: the Tuscarora joined about 1722 to make six nations",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tuscarora_people",
+     "note": "Grokipedia: formally admitted 1722 (the move north began about 1714, the date Ganondagan gives for joining). 'about 1722' holds; 'in the early 1700s' would sidestep the two dates."
+    },
+    {
+     "claim": "Hand-over check: no other unit keys the Western Door; T4 mountains-gaps-and-passes keys the Mohawk Valley and only calls it the Mohawk Nation's homeland",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/mountains-gaps-and-passes/final.json",
+     "note": ""
+    }
+   ]
+  },
+  "3d5caf9512": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The Lakota call it Mato Tipila, Bear Lodge",
+     "result": "ok",
+     "source": "https://www.nps.gov/deto/learn/news/voluntary-climbing-closure-in-june-2024.htm",
+     "note": "NPS writes 'Mato Tipila - Bear Lodge (Devils Tower)'; Wikipedia: Mathó Thípila, 'Bear's Lodge'."
+    },
+    {
+     "claim": "Kiowa and Lakota stories: girls chased by giant bears, saved when the rock rose skyward, the bears' claws scoring its sides",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Devils_Tower",
+     "note": "Told as the nations' stories (attributed), respectfully; theology bank does not key it."
+    },
+    {
+     "claim": "At least 20 tribes hold the rock sacred",
+     "result": "ok",
+     "source": "https://home.nps.gov/deto/learn/historyculture/devils-tower-proposals-to-change-the-name.htm",
+     "note": "NPS pages give 'more than twenty Tribes', 'over two dozen' and 26 affiliated tribes: 'at least 20' holds."
+    },
+    {
+     "claim": "Each June climbers are asked to stay off (voluntary closure, 1995 plan, each June since 1996)",
+     "result": "ok",
+     "source": "https://www.nps.gov/deto/learn/news/voluntary-climbing-closure-in-june-2024.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: Devils Tower is the name on maps (BGN form, no apostrophe; the 2014 Bear Lodge proposal not adopted)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Devils_Tower",
+     "note": ""
+    },
+    {
+     "claim": "Context: 867 feet from base; first national monument, 24 September 1906",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Devils_Tower",
+     "note": ""
+    },
+    {
+     "claim": "Context: since the closure began in 1996, June climbing has fallen by about 85 percent",
+     "result": "uncertain",
+     "source": "https://www.wyomingpublicmedia.org/post/climbers-ignore-native-americans-request-devils-tower",
+     "note": "NPS's own release words it garbled ('the average number of climbers that choose not to climb during June has seen an 85% reduction'); a 2014 NPS release said 'up to 85% of climbers choose not to climb during June'. Counts: more than 1,200 June climbers in 1995, 373 in 2016 (about 69% fewer) and 269 in 2017 (about 78% fewer), with Wyoming Public Media reporting the number 'slowly trending up'. The figure changes year to year. Fix: drop the percentage, e.g. 'since the voluntary June closure began in 1996, far fewer climbers go up in June', or give the sourced counts ('from more than 1,200 in June 1995 to a few hundred')."
+    },
+    {
+     "claim": "Wrong choice Bear Butte: Mato Paha ('Bear Mountain'), near Sturgis on the north-eastern edge of the Black Hills; no Bear Lodge name or girls-and-bears story",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bear_Butte",
+     "note": "A good lure (its Lakota name holds 'bear') but not defensible."
+    },
+    {
+     "claim": "Wrong choice Shiprock: Tsé Bit'a'í on the Navajo Nation, San Juan County, New Mexico",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Shiprock",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Courthouse Rock: five miles south of Bridgeport, Nebraska, a landmark on the Oregon Trail",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/000/courthouse-and-jail-rocks.htm",
+     "note": ""
+    },
+    {
+     "claim": "Hand-over check: T2 the-great-plains keys Chimney Rock; its context places Devils Tower in north-eastern Wyoming and Shiprock on the Navajo Nation",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-great-plains/final.json",
+     "note": "Neither the Lakota name nor the bear story appears there, so the key is not handed over; this stem does not ask the state."
+    }
+   ]
+  },
+  "1bd91ecff1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Families raise livestock and grow crops on the floor of Canyon de Chelly, north-eastern Arizona",
+     "result": "ok",
+     "source": "https://www.nps.gov/cach/index.htm",
+     "note": "NPS: 'This canyon is home to Diné families who raise livestock, grow crops and live here'; 'the park and Navajo Nation work together to manage' it. NPS management page: all land in the monument is Navajo tribal trust land (https://www.nps.gov/cach/learn/management/index.htm)."
+    },
+    {
+     "claim": "Key: the Navajo Nation runs on into Utah and New Mexico; over 27,000 square miles; larger than 10 of the 50 states",
+     "result": "ok",
+     "source": "https://www.navajo-nsn.gov/history",
+     "note": "Nation's site: 'extends into the states of Utah, Arizona and New Mexico, covering over 27,000 square miles'; 'larger than 10 of the 50 states'."
+    },
+    {
+     "claim": "Governed from Window Rock, named for a hole through a red sandstone rock",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Window_Rock,_Arizona",
+     "note": "Wikipedia: seat of the Navajo Nation's government, named for a sandstone formation with a hole through it (Tségháhoodzání); the nation's site: 'the graceful redstone arch for which the capital is named'."
+    },
+    {
+     "claim": "Wrong choices Hopi Reservation (2,533 sq mi) and Tohono O'odham Nation (4,454 sq mi) lie in Arizona alone; Ute Mountain Reservation (901 sq mi) reaches into Colorado, New Mexico and Utah, not Arizona",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Indian_reservations_in_the_United_States",
+     "note": "None reaches Canyon de Chelly or runs from Arizona into Utah and New Mexico: none defensible."
+    },
+    {
+     "claim": "Context: the largest land held by any Native nation in the United States",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Indian_reservations_in_the_United_States",
+     "note": "Navajo Nation 27,451 sq mi, the largest reservation by far."
+    },
+    {
+     "claim": "Context: about four times the size of the next largest reservation",
+     "result": "error",
+     "source": "https://www.choctawnation.com/about/reservation/",
+     "note": "Holds only against the census list (Uintah and Ouray, 6,825 sq mi). Since McGirt v. Oklahoma (2020) and Sizemore v. Oklahoma (2021) the Choctaw Nation Reservation, never disestablished, covers about 10,864 ('nearly 11,000') square miles, which Wikipedia calls the second largest after the Navajo Nation; the Cherokee Nation's reservation is about 7,000. The Navajo Nation is about two and a half times the next largest. Fix: drop the clause, or 'far larger than any other reservation in the country'."
+    },
+    {
+     "claim": "Hand-over weighed: T4 time-zones' stem places the Navajo Nation 'in the state's north-east' and its context says the Hopi Reservation 'lies wholly inside the Navajo Nation' and the Tohono O'odham Nation lies 'far to the south-west'; T4 how-the-united-states-grew's context puts the Tohono O'odham in southern Arizona and 'the Navajo and the Hopi in north-eastern Arizona'; T4 lines-on-the-land's context has Navajo land meeting the Ute Mountain Ute Reservation at the Four Corners",
+     "result": "uncertain",
+     "source": "bankbuild/geography_refresh/units/time-zones/final.json",
+     "note": "No other unit keys Canyon de Chelly, Window Rock or the nation's size, so the KEY fact is not handed over. But a player who has met time-zones knows the Navajo Nation is the land in north-eastern Arizona and that the Hopi land lies wholly inside it (so it cannot run into Utah and New Mexico), and the Tohono O'odham lure is placed in the south twice. For the judge: consider swapping the Hopi and Tohono O'odham lures for reservations no T4 context places (e.g. the Uintah and Ouray Reservation, Utah only; the San Carlos Apache Reservation, Arizona only), or accept the overlap."
+    }
+   ]
+  },
+  "a13ea030b9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Connecticut's name from Mohegan words usually read as 'beside the long tidal river'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Connecticut_River",
+     "note": "Wikipedia (Connecticut River): from Mohegan and Nipmuc words meaning 'beside the long, tidal river'; Wikipedia (Connecticut): a Mohegan-Pequot word for 'long tidal river' or 'upon the long river'; Greenwich Historical Society: Mohegan Quinnitukqut, 'long tidal river'. BIA gives 'Quonoktacut', 'river whose water is driven in waves by tides or winds' (https://www.bia.gov/as-ia/opa/online-press-release/origin-names-us-states). 'usually read as' holds."
+    },
+    {
+     "claim": "English settlers made the words the name of their colony, now a state",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Connecticut",
+     "note": "The colony and state take the river's name (the name appears in the Fundamental Orders of 1639)."
+    },
+    {
+     "claim": "Historians still argue whether the words first meant the Connecticut River or the shorter Thames in the east",
+     "result": "error",
+     "source": "https://greenwichhistory.org/whats-in-a-name-connecticut/",
+     "note": "Only one source found for the Thames: the Greenwich Historical Society says the name 'probably referred to the Thames River' because of where the Mohegan lived, and describes no debate. Wikipedia, American Heritage and the BIA tie the name to the Connecticut River. 'Historians still argue' overstates one local society's guess into an ongoing scholarly dispute. Fix: drop the sentence (the stem stands without it), or attribute it: 'One historical society thinks the words first meant the shorter Thames in the state's east.'"
+    },
+    {
+     "claim": "The Connecticut River runs through the middle of the state; the Thames is shorter and in the east",
+     "result": "ok",
+     "source": "https://greenwichhistory.org/whats-in-a-name-connecticut/",
+     "note": "Thames between New London and Groton."
+    },
+    {
+     "claim": "Context: the Connecticut River, New England's longest, runs about 406 miles to Long Island Sound",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Connecticut_River",
+     "note": "Intro 406 mi (infobox 410)."
+    },
+    {
+     "claim": "Wrong choice Massachusetts: from the Massachusett people, 'at the large hill' / 'near the great hill', for Great Blue Hill near Milton",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Massachusetts",
+     "note": "BIA's gloss differs ('great-hill-small-place', hills round Boston) but agrees on the hill; not a tidal river."
+    },
+    {
+     "claim": "Wrong choice Minnesota: from a Sioux word for its river, 'cloudy water' or 'sky-tinted water'",
+     "result": "ok",
+     "source": "https://www.bia.gov/as-ia/opa/online-press-release/origin-names-us-states",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Mississippi: named for the river along its western edge ('great river')",
+     "result": "ok",
+     "source": "https://www.bia.gov/as-ia/opa/online-press-release/origin-names-us-states",
+     "note": "T1 the-land-of-the-united-states keys the river's Ojibwe 'great river'; this context names no meaning, so no clash."
+    },
+    {
+     "claim": "Hand-over check: T1 the-northeast keys Connecticut as one of New England's six states (a different fact; the gate's answer_collision warning is that pair)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/units/the-northeast/final.json",
+     "note": ""
+    }
+   ]
+  },
+  "743a32ed0d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The United States forced the Cherokee west from their southern Appalachian homeland on the Trail of Tears to Indian Territory",
+     "result": "ok",
+     "source": "https://www.nps.gov/trte/learn/historyculture/index.htm",
+     "note": "NPS: troops and militia 'forcibly evicted more than 16,000 Cherokee' from Tennessee, Alabama, North Carolina and Georgia, May 1838 to March 1839, to 'Indian Territory (in present-day Oklahoma)'. The stem names the actor in the active voice, as the stance asks."
+    },
+    {
+     "claim": "Key: Tahlequah, in the Ozark foothills, made the Cherokee capital in 1839",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry.php?entry=TA002",
+     "note": "OHS: established 'as the Cherokee capital by the Cherokee people in 1839 at the close of the Trail of Tears'; Wikipedia: 'at the foothills of the Ozark Mountains', designated capital 1839, seat moved there by mid-1840."
+    },
+    {
+     "claim": "Their capitol of 1869 still stands on its square",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cherokee_National_Capitol",
+     "note": "Built 1867-69 ('Completed in 1869') in the center of Courthouse Square; a museum since 2019. OHS says first occupied in 1870, which does not clash with 'of 1869'."
+    },
+    {
+     "claim": "Street signs in English and in Sequoyah's syllabary",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tahlequah,_Oklahoma",
+     "note": "Wikipedia: street and business signs in English and Cherokee, in the syllabary Sequoyah created."
+    },
+    {
+     "claim": "Context: Tahlequah still the Cherokee Nation's capital",
+     "result": "ok",
+     "source": "https://health.cherokee.org/residency-program/residency-program/tahlequah/",
+     "note": "Cherokee Nation Health Services calls Tahlequah the capital of the Cherokee Nation. (Wikipedia notes the tribal complex lies by Park Hill with a Tahlequah address; the nation's own usage stands.)"
+    },
+    {
+     "claim": "Context: more than 16,000 driven out in 1838 and 1839; more than a thousand died on the way",
+     "result": "ok",
+     "source": "https://www.nps.gov/trte/learn/historyculture/index.htm",
+     "note": "NPS: 'More than a thousand Cherokee ... died during their trip west', 'perhaps several thousand' more from its effects. Style note only: 'were driven' is passive, but the stem already names the United States."
+    },
+    {
+     "claim": "Wrong choice Okmulgee: the Muscogee (Creek) Nation's capital (Council House capitol 1878-1907; tribal complex in Okmulgee today)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Creek_National_Capitol",
+     "note": "Not in the Ozark foothills, never the Cherokee capital."
+    },
+    {
+     "claim": "Wrong choice Tishomingo: Chickasaw capital 1856-1907, south-central Oklahoma",
+     "result": "ok",
+     "source": "https://www.okhistory.org/publications/enc/entry?entry=TI008",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Wewoka: headquarters of the Seminole Nation of Oklahoma",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seminole_Nation_of_Oklahoma",
+     "note": ""
+    },
+    {
+     "claim": "Hand-over check: history keys the removals as events and the Choctaw gift to Ireland; no bank or unit keys Tahlequah",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": ""
+    }
+   ]
+  },
+  "a06a1e805b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cahokia thrived about 900 years ago (peak about 1100-1200) on the Mississippi's floodplain (the American Bottom), a city of farmers and mound builders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cahokia",
+     "note": "Grokipedia: peak 1050-1350, height about 1100-1200; farmed the alluvial floodplain (maize, beans, squash). NPS: flourished 1000-1350."
+    },
+    {
+     "claim": "About 80 of its earthen mounds still stand (of about 120)",
+     "result": "ok",
+     "source": "https://www.stlmag.com/history/st-louis-sage/cahokia-mounds-north-america%E2%80%99s-largest-archaeological-site/",
+     "note": "Grokipedia: 'nearly 80 survive today (72 within the Cahokia Mounds State Historic Site)'; Google Arts & Culture (the site's own exhibit): about 120, about 80 remain."
+    },
+    {
+     "claim": "Some eight miles north-east of downtown St. Louis, across the river",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cahokia",
+     "note": "Grokipedia: 'about 8 miles (13 km) northeast of downtown St. Louis'; UNESCO's description says 'some 13 km north-east of St Louis' (UNESCO page refused the fetch, 403). Worked from coordinates (Gateway Arch to Monks Mound) it is about 7 miles at a bearing near 70 degrees, east-north-east: 'north-east' is the sources' loose word and the direction is not keyed. 'east-north-east' or 'a few miles east' would be exact."
+    },
+    {
+     "claim": "A World Heritage Site (1982)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cahokia",
+     "note": ""
+    },
+    {
+     "claim": "Key: Illinois (St. Clair County, near Collinsville)",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/cahokia-mounds-state-historic-site-world-heritage-site.htm",
+     "note": "NPS: 'located in Illinois, just several miles east of the Mississippi River and St. Louis, Missouri'."
+    },
+    {
+     "claim": "Wrong choice Missouri: St. Louis stands on the west bank in Missouri; the mound site is across the river",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/cahokia-mounds-state-historic-site-world-heritage-site.htm",
+     "note": "St. Louis's own mounds (Mound City) were nearly all levelled; the stem's '80 mounds across the river' rules Missouri out."
+    },
+    {
+     "claim": "Wrong choices Indiana (farther east) and Kentucky (south-east, across the Ohio)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cahokia",
+     "note": ""
+    },
+    {
+     "claim": "Hand-over check: history keys Monks Mound, Mound 72, Woodhenge, chunkey, the size, the name and the end; its stems say 'near modern St. Louis' and never key the state",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": ""
+    }
+   ]
+  },
+  "7932beb780": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "About 600 cliff dwellings in alcoves in the canyon walls of south-western Colorado (Montezuma County)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesa_Verde_National_Park",
+     "note": "Grokipedia: over 5,000 sites, about 600 cliff dwellings."
+    },
+    {
+     "claim": "Most built between 1180 and 1300",
+     "result": "ok",
+     "source": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm",
+     "note": "NPS: 'built most of the cliff dwellings from 1180 CE to 1300 CE' (Grokipedia 1190-1300)."
+    },
+    {
+     "claim": "Most were set near springs",
+     "result": "ok",
+     "source": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm",
+     "note": "NPS: 'most were built near seep springs, some of the only permanent water sources in Mesa Verde'."
+    },
+    {
+     "claim": "Rain soaked into the sandstone seeps out above a layer of shale",
+     "result": "ok",
+     "source": "https://www.nps.gov/meve/learn/nature/seeps-springs-alcoves.htm",
+     "note": "NPS: rain and snow percolate through porous sandstone; seeps emerge 'directly above a shale layer' (Cliff House sandstone over Menefee shale)."
+    },
+    {
+     "claim": "'The land has no lakes or streams that last all year'",
+     "result": "uncertain",
+     "source": "https://home.nps.gov/im/scpn/meve.htm",
+     "note": "NPS's seeps page says 'Without permanent lakes or streams on Mesa Verde' (the mesa), but the NPS Inventory and Monitoring page calls the Mancos River 'the park's only perennial stream'; it runs about 5 miles along the park's eastern edge, deep in its canyon. And 'the land' in this stem reads as the canyon country of south-western Colorado, which has year-round rivers (the Mancos, the Dolores, the Animas). Fix: 'The mesa has no lakes or streams that last all year', NPS's own wording."
+    },
+    {
+     "claim": "South-facing claim kept out",
+     "result": "ok",
+     "source": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm",
+     "note": "NPS: Balcony House's alcove 'faces northeast'. The stem and context make no claim about which way the alcoves face."
+    },
+    {
+     "claim": "Key: Mesa Verde, Spanish for 'green table'; national park and World Heritage Site (1978)",
+     "result": "ok",
+     "source": "https://www.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm",
+     "note": "NPS: 'Mesa Verde (Spanish for green table)'; WHS 1978 (Grokipedia)."
+    },
+    {
+     "claim": "Context: its seeps and springs still keep plants and animals alive on the dry mesa",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/condition-of-springs-and-seeps-at-mesa-verde-national-park.htm",
+     "note": "NPS: 'Springs, seeps, and hanging gardens provide essential water and wildlife habitat' and 'support unique and high concentrations of Mesa Verde's plants and animals'."
+    },
+    {
+     "claim": "Wrong choice Canyon de Chelly: north-eastern Arizona, not Colorado",
+     "result": "ok",
+     "source": "https://www.nps.gov/cach/index.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Bandelier: dwellings carved into soft rock cliffs, Los Alamos, New Mexico",
+     "result": "ok",
+     "source": "https://www.nps.gov/band/index.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Aztec Ruins: the Aztec West great house near downtown Aztec, New Mexico",
+     "result": "ok",
+     "source": "https://www.nps.gov/azru/index.htm",
+     "note": ""
+    },
+    {
+     "claim": "Hand-over check: history keys Cliff Palace's finding (1888, about 150 rooms; the stone axe), never the springs or the park's name as key",
+     "result": "ok",
+     "source": "data/questions/history.json",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "5 ok, 2 uncertain, 2 error. Checked across the bank: history keys none of the roads, Tahlequah, the Seneca's door, Devils Tower or Cahokia's state; theology does not key the Devils Tower story; cooking's Three Sisters names the Haudenosaunee only as farmers. Hand-overs weighed: (1) T4 time-zones' stem puts the Navajo Nation in Arizona's north-east and its context puts the Hopi Reservation wholly inside it and the Tohono O'odham far to the south-west (T4 how-the-united-states-grew's context places them the same way): the Canyon de Chelly key itself (Window Rock, the size, the reach into Utah and New Mexico) is not handed over, but two of its three lures are deducible from those contexts; for the judge. (2) T2 the-great-plains' context names Devils Tower's state and Shiprock and Courthouse Rock, not the Lakota name or the story: no hand-over. (3) T1 the-northeast keys Connecticut as a New England state (the gate's answer_collision): a different fact. Scans: no singular they; Taiwan named nowhere; no latitude or longitude degree number anywhere in the unit; no banned stance words; the Trail of Tears stem names the United States as the actor. The UNESCO pages refused the fetch (403); UNESCO facts were taken from Grokipedia and the NPS."
+}
