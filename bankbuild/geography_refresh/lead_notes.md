@@ -1268,3 +1268,9 @@ stays the place. T4 stays about 72% US ("keep it").
 - peoples-and-languages (T3) brief steered off: the Kurds as a nation
   without a state (T3), Nigeria's language count and its three peoples'
   homes (T3), Hebrew as Afro-Asiatic (T5), Tamil as Dravidian (T5).
+- b937 and b938 read and saved (seeing, grid, time zones, maps as
+  arguments, Russia, people): full coverage.
+- changing-the-land-in-africa-and-asia (T3) brief steered off: the Dead Sea
+  as an answer (T1, T3), the Three Gorges stretch (T3 china), Lake Nasser's
+  name (T3 maps-that-show-change's Toshka stem), the Renaissance Dam, the
+  Fergana Valley, the yakhchals' ice (T5).

@@ -319,6 +319,154 @@
      "note": "Al-Balad: houses over 30 m tall, wooden roshan windows and mashrabiyas (latticed screens); World Heritage 2014; Jeddah lies on the Red Sea coast."
     }
    ]
+  },
+  "c3485a72a7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Railway 2 ft (610 mm) between its rails, nicknamed the Toy Train",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Darjeeling_Himalayan_Railway",
+     "note": "Grokipedia: 'a 2 ft (610 mm) narrow-gauge railway', 'known as the Toy Train'; Wikipedia agrees."
+    },
+    {
+     "claim": "Has climbed since 1881",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
+     "note": "'The stretch from Siliguri to Darjeeling opened on 4 July 1881' (Grokipedia gives 3 or 4 July 1881)."
+    },
+    {
+     "claim": "From the plains about 100 m up to a hill town over 2,000 m up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
+     "note": "From 'about 100 m above sea level at New Jalpaiguri' to about 2,200 m at Darjeeling; the town's average elevation is 2,045 m (Wikipedia), about 2,040 m (Grokipedia)."
+    },
+    {
+     "claim": "Looping and zig-zagging past Ghum, its highest station",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
+     "note": "'six zig zags and three loops (originally five)'; Ghum, 2,258-2,260 m, is the line's summit (Wikipedia and Grokipedia)."
+    },
+    {
+     "claim": "The British East India Company built the town as a hill station, a retreat from the summer heat of the plains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling",
+     "note": "Wikipedia: identified 'as a potential summer retreat for British officials, soldiers, and their families', developed by the East India Company with Archibald Campbell as superintendent from 1839; Grokipedia: a sanatorium against 'malaria and heat-related ailments' on the plains. Stance plain, no nostalgia."
+    },
+    {
+     "claim": "On clear days the snows of Kangchenjunga rise about 74 km to its north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling",
+     "note": "Wikipedia: 'lies 74.4 kilometres to the north'. Worked again from coordinates (Darjeeling town and the main summit): 74.4 km on a bearing of about 351 degrees, i.e. north (a little west of north). Kangchenjunga's rank (the-roof-of-the-world's key) is not given."
+    },
+    {
+     "claim": "Key form: 'Darjiling (Darjeeling)' as the US government writes it",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-2907699&fid=2679&c=india",
+     "note": "GNS mirror: 'Dārjiling', N (BGN Standard name), populated place, West Bengal; 'Darjeeling' is V (variant) (https://geographic.org/geographic_names/name.php?uni=-2907696&fid=2713&c=india). The key drops the macron. FOR BRANDON'S REPORT: US records give Dārjiling; written Darjiling (Darjeeling)."
+    },
+    {
+     "claim": "Context: the railway about 88 km long, World Heritage Site in 1999",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
+     "note": "Lead: about 88 km (infobox 83.9 km); declared a World Heritage Site on 5 December 1999 (Grokipedia agrees)."
+    },
+    {
+     "claim": "Context: the East India Company obtained the ridge from the ruler of Sikkim in 1835",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling",
+     "note": "'Leased in 1835 from Tsugphud Namgyal, the Chogyal of the Kingdom of Sikkim'; Grokipedia: 'secured the Darjeeling hill tract from the Chogyal of Sikkim' in 1835."
+    },
+    {
+     "claim": "Context: workers largely from Nepal built the town",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Darjeeling",
+     "note": "'Thousands of labourers were recruited chiefly from Nepal to clear the forests, build European-style cottages'; Grokipedia: Campbell 'imported workers from Nepal'."
+    },
+    {
+     "claim": "Wrong choice / context: Udagamandalam (Ooty) has a World Heritage mountain railway of its own, far south in Tamil Nadu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountain_railways_of_India",
+     "note": "Nilgiri Mountain Railway, Mettupalayam to Udagamandalam (Ooty), Tamil Nadu, metre gauge, added to the site in 2005. BGN: 'Udagamandalām', N (https://geographic.org/geographic_names/name.php?uni=-2933916&fid=2717&c=india); written without the macron."
+    },
+    {
+     "claim": "Wrong choice / context: Mussoorie, another British hill station far to the west, reached by road from the railway at Dehradun",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mussoorie",
+     "note": "In Uttarakhand, about 2,001 m; resort established 1825 by Captain Frederick Young; nearest railway Dehradun, about 26 km by road."
+    },
+    {
+     "claim": "Wrong choice / context: Gangtok, Sikkim's capital, 'looks out on Kangchenjunga from the east', reached by road from New Jalpaiguri",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Gangtok",
+     "note": "Road: ok (NJP about 124 km by NH10; the Sevoke-Rangpo line does not reach Gangtok). Direction: worked from coordinates (Gangtok head post office; the main summit at https://en.wikipedia.org/wiki/Kangchenjunga), the summit lies about 62 km from Gangtok on a bearing of about 312 degrees (north-west), so Gangtok faces it from the SOUTH-EAST (bearing from the peak about 132 degrees), not the east. Wikipedia's loose 'visible to the west of the city' is the likely source. Fix: 'which looks out on Kangchenjunga from the south-east'."
+    }
+   ]
+  },
+  "019311809e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Nuwara Eliya, about 1,868 m up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nuwara_Eliya",
+     "note": "Grokipedia and Wikipedia: 1,868 m (6,128 ft)."
+    },
+    {
+     "claim": "Below Pidurutalagala, the highest mountain of its country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nuwara_Eliya",
+     "note": "'overlooked by Pidurutalagala, the tallest mountain in Sri Lanka'; Grokipedia: Sri Lanka's highest mountain, 2,524 m, at whose foot the town lies."
+    },
+    {
+     "claim": "In the tropics; the coolest area of its country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nuwara_Eliya",
+     "note": "Wikipedia: 'the coolest area in Sri Lanka'; Sri Lankan news (Ada Derana, Newsfirst) report it as the country's coldest recorded spot (3.5 °C on 22 January 2026, the lowest in Sri Lanka since 2009). Horton Plains may be colder unofficially but has no official station figure. Sri Lanka lies wholly in the tropics."
+    },
+    {
+     "claim": "Frost can form there on winter nights",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nuwara_Eliya",
+     "note": "'there can be frost at night' in the winter months; record lows below 0 °C in Nov-Mar; Sunday Times (2018): ground frost every year."
+    },
+    {
+     "claim": "British officials and planters made it their retreat; racecourse; a lake built by a British governor; nicknamed Little England",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nuwara_Eliya",
+     "note": "'Nuwara Eliya, called Little England, was a hill country retreat'; 'the prime sanctuary of the British civil servants and planters in Ceylon'; Nuwara Eliya Racecourse (Governor's Cup); Lake Gregory built by Governor Sir William Gregory (Grokipedia)."
+    },
+    {
+     "claim": "Context: founded as a town by the British explorer Samuel Baker in 1846",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nuwara_Eliya",
+     "note": "Wikipedia: 'founded by Samuel Baker, the explorer of Lake Albert and the upper Nile in 1846'; Grokipedia credits Baker with 'the town proper' in 1846 (after John Davy's 1819 visit and Governor Barnes's cottage about 1828). 'Founded as a town' fits."
+    },
+    {
+     "claim": "Context: Lake Gregory named for the governor who built it in 1873",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Gregory_(Nuwara_Eliya)",
+     "note": "Wikipedia (search result text): 'in 1873 Sir William Gregory authorised the damming of the Thalagala stream'; Grokipedia 1873-1874; the provincial tourism page says 1874, Time Out 1872-1877. 1873 is the commonest date; it holds."
+    },
+    {
+     "claim": "Wrong choice / context: Kandy, the last royal capital of the Sinhalese kings, only about 500 m up and warm",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kandy",
+     "note": "'the last capital of the Sinhalese monarchy from 1469 to 1818'; infobox 500 m (text 465 m); Af, annual mean 24.5 °C."
+    },
+    {
+     "claim": "Wrong choice / context: Da Lat, a hill town the French built in the highlands of Vietnam",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Da_Lat",
+     "note": "About 1,500 m on the Langbiang Plateau, Central Highlands; recommended by Yersin in 1893 and developed by French colonial authorities as a hill station. Not below Pidurutalagala, not 'Little England'."
+    },
+    {
+     "claim": "Wrong choice / context: Mussoorie, a hill station the British founded in northern India in 1825",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mussoorie",
+     "note": "'established in 1825 by Captain Frederick Young', Uttarakhand."
+    }
+   ]
   }
  },
  "unit_notes": ""
