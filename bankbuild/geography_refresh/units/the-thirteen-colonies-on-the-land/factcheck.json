@@ -1,51 +1,405 @@
-{"unit": "the-thirteen-colonies-on-the-land",
+{
+ "unit": "the-thirteen-colonies-on-the-land",
  "questions": {
-  "6e35ccc9ba": {"verdict": "ok", "checks": [
-   {"claim": "Robert Thorson, geologist (UConn), estimates some 240,000 miles of New England stone walls, about ten times round the Earth", "result": "ok", "source": "https://northernwoodlands.org/blog/article/stone-walls-robert-thorson", "note": "Thorson: '240,000 to 250,000 miles of stone walls in New England ... around the Earth 10 times'. Boston.com ties 240,000 to an 1871 survey, about 100,000 remaining, so 'once had' holds."},
-   {"claim": "KEY: when the walls were built the land round them was open fields and pastures", "result": "ok", "source": "https://www.boston.com/community/wickedpedia/2026/09/28/why-does-new-england-have-so-many-stone-walls/", "note": "Settlers cleared the forest and farmed; stones were dumped 'along a fence line' at the field's edge; Thorson: walls were 'part of an agroecosystem, and now most are part of a woodland ecosystem'."},
-   {"claim": "Wrong: the same forest as now", "result": "ok", "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/farm-abandonment/", "note": "Today's forest grew back on abandoned pastures and fields."},
-   {"claim": "Wrong: marshes, swamps and bogs; bare rock and gravel", "result": "ok", "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/height-of-forest-clearing-and-agriculture/", "note": "The land was cleared for pasture, tillage, orchards and buildings; neither lure is defensible."},
-   {"claim": "Context: by the mid-1800s, 60 to 80 percent of the land across much of the region cleared for farms", "result": "ok", "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/height-of-forest-clearing-and-agriculture/", "note": "Harvard Forest: peak 1830 to 1880; 'Across much of New England, 60 to 80 percent of the land was cleared for pasture, tillage, orchards and buildings.'"},
-   {"claim": "Context: farming declined from the mid-1800s; abandoned pastures and fields grew back into forest, much of it white pine at first", "result": "ok", "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/farm-abandonment/", "note": "Harvard Forest: decline 'Beginning in the mid-1800s'; 'Abandoned pastures and fields rapidly developed into forests', in central New England 'dominated by white pines' ('much of it' hedges this well)."}
-  ]},
-  "3a93392bcf": {"verdict": "uncertain", "checks": [
-   {"claim": "A tobacco hogshead held about 1,000 pounds", "result": "ok", "source": "https://virginiaplaces.org/transportation/colonialshipping.html", "note": "Virginia Places: '1,000 or so pounds of dried tobacco leaves'; Grokipedia Hogshead: typically 800 to 1,200 pounds."},
-   {"claim": "Much of the tobacco raised by enslaved people; by 1700 enslaved Africans, bound for life, outnumbered the indentured servants", "result": "ok", "source": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/", "note": "Encyclopedia Virginia: 'By 1700, enslaved Africans, bound for life, outnumbered white indentured servants.'"},
-   {"claim": "For about 125 years hardly a town of any size besides the capital", "result": "ok", "source": "https://virginiaplaces.org/transportation/colonialshipping.html", "note": "Virginia Places: 'The only town of significance in Virginia for 125 years was the capital of the colony.' Encyclopedia Virginia: 'Only Norfolk ... contained more than a few hundred citizens'. 'hardly' holds."},
-   {"claim": "KEY: ships could reach each planter's own wharf", "result": "ok", "source": "https://virginiaplaces.org/transportation/colonialshipping.html", "note": "Virginia Places: 'each plantation along the river had direct access to international shipping'; larger plantations had their own docks. True as the reason. Optional safer wording: 'Ships could reach the planters' own wharves' (small planters often sold through local agents, per Encyclopedia Virginia)."},
-   {"claim": "Wrong: London's laws forbade building towns", "result": "ok", "source": "https://virginiaplaces.org/transportation/colonialshipping.html", "note": "The reverse: 'Royal governors were ordered to establish towns in Virginia.'"},
-   {"claim": "Wrong: pirates kept raiding the coastal towns; marshy shores too soft to build on", "result": "ok", "source": "https://www.virginiaplaces.org/chesbay/tidewatershipping.html", "note": "No source gives either as the reason; the sources give the dispersed wharves."},
-   {"claim": "Context: the James, York, Rappahannock and Potomac let ocean ships sail far inland; planters loaded from their own riverside wharves", "result": "ok", "source": "https://www.virginiaplaces.org/chesbay/tidewatershipping.html", "note": "Deep tidal waters of these four rivers let ocean ships sail well inland to wharves dispersed through the Tidewater."},
-   {"claim": "Context: London kept ordering towns built, and 'they grew only after the colony made tobacco pass through inspection warehouses from 1730'", "result": "uncertain", "source": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/", "note": "Overstated. Virginia Places says the 1730s inspection program 'finally provided the economic stimulus for towns', but Encyclopedia Virginia says 'towns grew up at Norfolk, Urbanna, and Yorktown by the early years of the eighteenth century' (before 1730), crediting 'the tobacco trade and the warehouse inspection system'. Fix: 'and they grew mainly after the colony made tobacco pass through inspection warehouses from 1730.'"}
-  ]},
-  "b07d1988af": {"verdict": "uncertain", "checks": [
-   {"claim": "'Tens of thousands of settlers' families' travelled the road in the 1700s", "result": "uncertain", "source": "https://grokipedia.com/page/Great_Wagon_Road", "note": "Grokipedia: 'tens of thousands of European settlers' (people, not families); the Encyclopedia of Greater Philadelphia: 'thousands of Scots Irish, Germans, and others'. No source found counts families. Fix: 'Tens of thousands of settlers travelled one road in the 1700s'."},
-   {"claim": "Route: Philadelphia west through Lancaster and York, across the Potomac, down a long valley between Appalachian ridges, on to Augusta, Georgia", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road", "note": "Wikipedia: through Lancaster and York; entered the Shenandoah Valley near Martinsburg; ended at 'Augusta, Georgia, on the Savannah River'. No length stated: good (sources give 730, 800+ and other figures)."},
-   {"claim": "'then through a gap in the mountains into the Carolina backcountry'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road", "note": "The gap (Maggoty Gap, near Big Lick/Roanoke) is in Virginia and leads 'to the east side of the Blue Ridge Mountains'; the road then ran south through the Piedmont into North Carolina. As written the gap seems to open straight into the Carolinas. Fix: 'then through a gap in the mountains and south into the Carolina backcountry'."},
-   {"claim": "Much of the way it followed an old Native trail between the lands of the Iroquois and the Cherokee", "result": "ok", "source": "https://grokipedia.com/page/Great_Wagon_Road", "note": "Grokipedia: the Warrior's Path, 'linking Iroquois domains in the north with Cherokee settlements in the southeast'; Wikipedia: the Great Warriors' Trail (Indian Road)."},
-   {"claim": "KEY: the Great Wagon Road", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road", "note": ""},
-   {"claim": "Wrong: the King's Highway ran along the coast from Boston to Charleston", "result": "ok", "source": "https://grokipedia.com/page/King's_Highway_(Charleston_to_Boston)", "note": "About 1,300 miles from Boston to Charleston near the coast (some stretches inland); never Philadelphia to Augusta by the valley."},
-   {"claim": "Wrong: the Wilderness Road led west into Kentucky", "result": "ok", "source": "https://en.wikipedia.org/wiki/Wilderness_Road", "note": "Boone's 1775 trail through the Cumberland Gap into Kentucky. The context does not name the Cumberland Gap (T4 mountains' key): good."},
-   {"claim": "Wrong: the Natchez Trace lay far to the west, beyond the Appalachians", "result": "ok", "source": "https://en.wikipedia.org/wiki/Natchez_Trace", "note": "Natchez, Mississippi, to Nashville, Tennessee. Hand-over check: this context gives only its side of the mountains, not its route or the boatmen, so T4 rivers' Natchez Trace question is not answered here."},
-   {"claim": "Context: said to be the busiest road in the colonies after the French and Indian War", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road", "note": "Wikipedia: after the war it 'was said to be the most heavily traveled main road in America' (until the Revolution)."},
-   {"claim": "Context: settlers spread over the backcountry, on lands where Native nations had long lived and hunted (stance clause)", "result": "ok", "source": "https://grokipedia.com/page/Great_Wagon_Road", "note": "Stated plainly in one clause, no sermon. The Shenandoah Valley, Blue Ridge and Cumberland Gap are not named or keyed."}
-  ]},
-  "bb4c0c5282": {"verdict": "ok", "checks": [
-   {"claim": "Rainbow Row: thirteen pastel houses built as merchants' warehouses and homes in the 1700s", "result": "ok", "source": "https://grokipedia.com/page/Charleston,_South_Carolina", "note": "Grokipedia: 'thirteen contiguous pastel-painted houses at 79-107 East Bay Street', 'Built between 1730 and 1753' 'as merchant warehouses and residences with ground-floor shops'. Wikipedia's house-by-house dates put most after the 1778 fire (1778 to 1792) and one (79) about 1845, with stores below and living quarters above; 'in the 1700s' holds for nearly all. Optional: 'merchants' stores and homes'."},
-   {"claim": "Faces the harbour", "result": "ok", "source": "https://en.wikipedia.org/wiki/Rainbow_Row", "note": "It 'originally fronted directly on the riverfront of the Cooper River'; land in front was later filled, but the row still faces the harbour side."},
-   {"claim": "Local lore: the Atlantic begins where the Ashley and Cooper rivers meet at the tip of the peninsula", "result": "ok", "source": "https://www.americanrivers.org/?p=227", "note": "American Rivers: 'Local lore holds that the Atlantic Ocean is formed at the confluence of the Ashley and Cooper rivers in Charleston Harbor.' Told as lore."},
-   {"claim": "Founded in 1670; moved to its peninsula in 1680; the rivers converge at its southern tip to form Charleston Harbor", "result": "ok", "source": "https://grokipedia.com/page/Charleston,_South_Carolina", "note": "Grokipedia: established 1670 as Charles Town; shifted to the peninsula in 1680; the rivers 'converging at the city's southern tip to form Charleston Harbor'."},
-   {"claim": "One of the richest cities of the thirteen colonies", "result": "ok", "source": "https://grokipedia.com/page/Charleston,_South_Carolina", "note": "Grokipedia: 'one of colonial America's wealthiest cities'."},
-   {"claim": "KEY Charleston; wrong Savannah (1733, Savannah River), Annapolis, Baltimore", "result": "ok", "source": "https://grokipedia.com/page/Savannah,_Georgia", "note": "None of the lures stands where the Ashley and Cooper meet or was founded in 1670."},
-   {"claim": "Context: plantations worked by enslaved people made it rich; about two in five of the enslaved Africans brought into British North America came ashore there", "result": "ok", "source": "https://grokipedia.com/page/Charleston,_South_Carolina", "note": "Grokipedia: 'over 40%' of arrivals in British North America by the 1770s. Slavery named plainly."}
-  ]},
-  "3185e56d0b": {"verdict": "ok", "checks": [
-   {"claim": "Oglethorpe laid out the town in 1733 on a bluff above a river", "result": "ok", "source": "https://grokipedia.com/page/Savannah,_Georgia", "note": "Founded 12 February 1733; Oglethorpe and about 114 colonists 'arrived at Yamacraw Bluff along the Savannah River'."},
-   {"claim": "Each ward built round a small open square; more than twenty squares remain under live oaks hung with Spanish moss", "result": "ok", "source": "https://grokipedia.com/page/Squares_of_Savannah,_Georgia", "note": "The plan reached 24 squares by 1851; 22 remain (Liberty and Elbert lost); a 23rd, Yamacraw Square, was named in 2022 (WTOC). 'More than twenty' holds either way. 'live oaks draped in Spanish moss'."},
-   {"claim": "KEY Savannah; wrong Charleston (1670), Augusta (1736), Annapolis", "result": "ok", "source": "https://en.wikipedia.org/wiki/Augusta,_Georgia", "note": "Augusta established 1736 (Oglethorpe founder) about halfway up the Savannah River; not 1733 nor the squares. Annapolis's circles are a 1690s plan."},
-   {"claim": "Context: Georgia's first town on Yamacraw Bluff above the Savannah River, on land that Tomochichi, chief of a Yamacraw town there, gave the colonists", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tomochichi", "note": "Wikipedia: 'In February 1733, he gave land on Yamacraw Bluff to General James Oglethorpe'; 'chief of a Yamacraw town on the site of present-day Savannah'. Grokipedia: 'first settlement in the Province of Georgia'."},
-   {"claim": "Context: each ward set lots for houses and lots for churches and public buildings round its square", "result": "ok", "source": "https://grokipedia.com/page/Squares_of_Savannah,_Georgia", "note": "Tything lots for homes north and south; trust lots east and west for churches, stores and government buildings."},
-   {"claim": "Context: Augusta founded upriver three years later", "result": "ok", "source": "https://en.wikipedia.org/wiki/Augusta,_Georgia", "note": "1736. Hand-over check: T1 the-southeast's Atlanta question (Savannah and Augusta as lures) is not answered here."}
-  ]}
+  "6e35ccc9ba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Robert Thorson, geologist (UConn), estimates some 240,000 miles of New England stone walls, about ten times round the Earth",
+     "result": "ok",
+     "source": "https://northernwoodlands.org/blog/article/stone-walls-robert-thorson",
+     "note": "Thorson: '240,000 to 250,000 miles of stone walls in New England ... around the Earth 10 times'. Boston.com ties 240,000 to an 1871 survey, about 100,000 remaining, so 'once had' holds."
+    },
+    {
+     "claim": "KEY: when the walls were built the land round them was open fields and pastures",
+     "result": "ok",
+     "source": "https://www.boston.com/community/wickedpedia/2026/09/28/why-does-new-england-have-so-many-stone-walls/",
+     "note": "Settlers cleared the forest and farmed; stones were dumped 'along a fence line' at the field's edge; Thorson: walls were 'part of an agroecosystem, and now most are part of a woodland ecosystem'."
+    },
+    {
+     "claim": "Wrong: the same forest as now",
+     "result": "ok",
+     "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/farm-abandonment/",
+     "note": "Today's forest grew back on abandoned pastures and fields."
+    },
+    {
+     "claim": "Wrong: marshes, swamps and bogs; bare rock and gravel",
+     "result": "ok",
+     "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/height-of-forest-clearing-and-agriculture/",
+     "note": "The land was cleared for pasture, tillage, orchards and buildings; neither lure is defensible."
+    },
+    {
+     "claim": "Context: by the mid-1800s, 60 to 80 percent of the land across much of the region cleared for farms",
+     "result": "ok",
+     "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/height-of-forest-clearing-and-agriculture/",
+     "note": "Harvard Forest: peak 1830 to 1880; 'Across much of New England, 60 to 80 percent of the land was cleared for pasture, tillage, orchards and buildings.'"
+    },
+    {
+     "claim": "Context: farming declined from the mid-1800s; abandoned pastures and fields grew back into forest, much of it white pine at first",
+     "result": "ok",
+     "source": "https://harvardforest.fas.harvard.edu/visit/fisher-museum/dioramas/farm-abandonment/",
+     "note": "Harvard Forest: decline 'Beginning in the mid-1800s'; 'Abandoned pastures and fields rapidly developed into forests', in central New England 'dominated by white pines' ('much of it' hedges this well)."
+    }
+   ]
+  },
+  "3a93392bcf": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "A tobacco hogshead held about 1,000 pounds",
+     "result": "ok",
+     "source": "https://virginiaplaces.org/transportation/colonialshipping.html",
+     "note": "Virginia Places: '1,000 or so pounds of dried tobacco leaves'; Grokipedia Hogshead: typically 800 to 1,200 pounds."
+    },
+    {
+     "claim": "Much of the tobacco raised by enslaved people; by 1700 enslaved Africans, bound for life, outnumbered the indentured servants",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/",
+     "note": "Encyclopedia Virginia: 'By 1700, enslaved Africans, bound for life, outnumbered white indentured servants.'"
+    },
+    {
+     "claim": "For about 125 years hardly a town of any size besides the capital",
+     "result": "ok",
+     "source": "https://virginiaplaces.org/transportation/colonialshipping.html",
+     "note": "Virginia Places: 'The only town of significance in Virginia for 125 years was the capital of the colony.' Encyclopedia Virginia: 'Only Norfolk ... contained more than a few hundred citizens'. 'hardly' holds."
+    },
+    {
+     "claim": "KEY: ships could reach each planter's own wharf",
+     "result": "ok",
+     "source": "https://virginiaplaces.org/transportation/colonialshipping.html",
+     "note": "Virginia Places: 'each plantation along the river had direct access to international shipping'; larger plantations had their own docks. True as the reason. Optional safer wording: 'Ships could reach the planters' own wharves' (small planters often sold through local agents, per Encyclopedia Virginia)."
+    },
+    {
+     "claim": "Wrong: London's laws forbade building towns",
+     "result": "ok",
+     "source": "https://virginiaplaces.org/transportation/colonialshipping.html",
+     "note": "The reverse: 'Royal governors were ordered to establish towns in Virginia.'"
+    },
+    {
+     "claim": "Wrong: pirates kept raiding the coastal towns; marshy shores too soft to build on",
+     "result": "ok",
+     "source": "https://www.virginiaplaces.org/chesbay/tidewatershipping.html",
+     "note": "No source gives either as the reason; the sources give the dispersed wharves."
+    },
+    {
+     "claim": "Context: the James, York, Rappahannock and Potomac let ocean ships sail far inland; planters loaded from their own riverside wharves",
+     "result": "ok",
+     "source": "https://sites.radford.edu/~jtso/GeologyofVirginia/VirginiasRivers/Drainage-1.html",
+     "note": "Virginia's four major river systems to the Chesapeake are the Potomac, Rappahannock, York and James (Radford University); Virginia Places (https://www.virginiaplaces.org/chesbay/tidewatershipping.html): ocean ships 'could sail far up the bay and its tributaries' and 'plantations on Tidewater rivers had wharves visited by ships taking tobacco across the Atlantic Ocean'."
+    },
+    {
+     "claim": "Context: London kept ordering towns built, and 'they grew only after the colony made tobacco pass through inspection warehouses from 1730'",
+     "result": "uncertain",
+     "source": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/",
+     "note": "Overstated. Virginia Places says the 1730s inspection program 'finally provided the economic stimulus for towns', but Encyclopedia Virginia says 'towns grew up at Norfolk, Urbanna, and Yorktown by the early years of the eighteenth century' (before 1730), crediting 'the tobacco trade and the warehouse inspection system'. Fix: 'and they grew mainly after the colony made tobacco pass through inspection warehouses from 1730.'"
+    }
+   ]
+  },
+  "b07d1988af": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "'Tens of thousands of settlers' families' travelled the road in the 1700s",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Great_Wagon_Road",
+     "note": "Grokipedia: 'tens of thousands of European settlers' (people, not families); the Encyclopedia of Greater Philadelphia: 'thousands of Scots Irish, Germans, and others'. No source found counts families. Fix: 'Tens of thousands of settlers travelled one road in the 1700s'."
+    },
+    {
+     "claim": "Route: Philadelphia west through Lancaster and York, across the Potomac, down a long valley between Appalachian ridges, on to Augusta, Georgia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road",
+     "note": "Wikipedia: through Lancaster and York; entered the Shenandoah Valley near Martinsburg; ended at 'Augusta, Georgia, on the Savannah River'. No length stated: good (sources give 730, 800+ and other figures)."
+    },
+    {
+     "claim": "'then through a gap in the mountains into the Carolina backcountry'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road",
+     "note": "The gap (Maggoty Gap, near Big Lick/Roanoke) is in Virginia and leads 'to the east side of the Blue Ridge Mountains'; the road then ran south through the Piedmont into North Carolina. As written the gap seems to open straight into the Carolinas. Fix: 'then through a gap in the mountains and south into the Carolina backcountry'."
+    },
+    {
+     "claim": "Much of the way it followed an old Native trail between the lands of the Iroquois and the Cherokee",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Wagon_Road",
+     "note": "Grokipedia: the Warrior's Path, 'linking Iroquois domains in the north with Cherokee settlements in the southeast'; Wikipedia: the Great Warriors' Trail (Indian Road)."
+    },
+    {
+     "claim": "KEY: the Great Wagon Road",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the King's Highway ran along the coast from Boston to Charleston",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/King's_Highway_(Charleston_to_Boston)",
+     "note": "About 1,300 miles from Boston to Charleston near the coast (some stretches inland); never Philadelphia to Augusta by the valley."
+    },
+    {
+     "claim": "Wrong: the Wilderness Road led west into Kentucky",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wilderness_Road",
+     "note": "Boone's 1775 trail through the Cumberland Gap into Kentucky. The context does not name the Cumberland Gap (T4 mountains' key): good."
+    },
+    {
+     "claim": "Wrong: the Natchez Trace lay far to the west, beyond the Appalachians",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Natchez_Trace",
+     "note": "Natchez, Mississippi, to Nashville, Tennessee. Hand-over check: this context gives only its side of the mountains, not its route or the boatmen, so T4 rivers' Natchez Trace question is not answered here."
+    },
+    {
+     "claim": "Context: said to be the busiest road in the colonies after the French and Indian War",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Wagon_Road",
+     "note": "Wikipedia: after the war it 'was said to be the most heavily traveled main road in America' (until the Revolution)."
+    },
+    {
+     "claim": "Context: settlers spread over the backcountry, on lands where Native nations had long lived and hunted (stance clause)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Wagon_Road",
+     "note": "Stated plainly in one clause, no sermon. The Shenandoah Valley, Blue Ridge and Cumberland Gap are not named or keyed."
+    }
+   ]
+  },
+  "bb4c0c5282": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rainbow Row: thirteen pastel houses built as merchants' warehouses and homes in the 1700s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charleston,_South_Carolina",
+     "note": "Grokipedia: 'thirteen contiguous pastel-painted houses at 79-107 East Bay Street', 'Built between 1730 and 1753' 'as merchant warehouses and residences with ground-floor shops'. Wikipedia's house-by-house dates put most after the 1778 fire (1778 to 1792) and one (79) about 1845, with stores below and living quarters above; 'in the 1700s' holds for nearly all. Optional: 'merchants' stores and homes'."
+    },
+    {
+     "claim": "Faces the harbour",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rainbow_Row",
+     "note": "It 'originally fronted directly on the riverfront of the Cooper River'; land in front was later filled, but the row still faces the harbour side."
+    },
+    {
+     "claim": "Local lore: the Atlantic begins where the Ashley and Cooper rivers meet at the tip of the peninsula",
+     "result": "ok",
+     "source": "https://www.americanrivers.org/?p=227",
+     "note": "American Rivers: 'Local lore holds that the Atlantic Ocean is formed at the confluence of the Ashley and Cooper rivers in Charleston Harbor.' Told as lore."
+    },
+    {
+     "claim": "Founded in 1670; moved to its peninsula in 1680; the rivers converge at its southern tip to form Charleston Harbor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charleston,_South_Carolina",
+     "note": "Grokipedia: established 1670 as Charles Town; shifted to the peninsula in 1680; the rivers 'converging at the city's southern tip to form Charleston Harbor'."
+    },
+    {
+     "claim": "One of the richest cities of the thirteen colonies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charleston,_South_Carolina",
+     "note": "Grokipedia: 'one of colonial America's wealthiest cities'."
+    },
+    {
+     "claim": "KEY Charleston; wrong Savannah (1733, Savannah River), Annapolis, Baltimore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Savannah,_Georgia",
+     "note": "None of the lures stands where the Ashley and Cooper meet or was founded in 1670."
+    },
+    {
+     "claim": "Context: plantations worked by enslaved people made it rich; about two in five of the enslaved Africans brought into British North America came ashore there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charleston,_South_Carolina",
+     "note": "Grokipedia: 'over 40%' of arrivals in British North America by the 1770s. Slavery named plainly."
+    }
+   ]
+  },
+  "3185e56d0b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Oglethorpe laid out the town in 1733 on a bluff above a river",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Savannah,_Georgia",
+     "note": "Founded 12 February 1733; Oglethorpe and about 114 colonists 'arrived at Yamacraw Bluff along the Savannah River'."
+    },
+    {
+     "claim": "Each ward built round a small open square; more than twenty squares remain under live oaks hung with Spanish moss",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squares_of_Savannah,_Georgia",
+     "note": "The plan reached 24 squares by 1851; 22 remain (Liberty and Elbert lost); a 23rd, Yamacraw Square, was named in 2022 (WTOC). 'More than twenty' holds either way. 'live oaks draped in Spanish moss'."
+    },
+    {
+     "claim": "KEY Savannah; wrong Charleston (1670), Augusta (1736), Annapolis",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Augusta,_Georgia",
+     "note": "Augusta established 1736 (Oglethorpe founder) about halfway up the Savannah River; not 1733 nor the squares. Annapolis's circles are a 1690s plan."
+    },
+    {
+     "claim": "Context: Georgia's first town on Yamacraw Bluff above the Savannah River, on land that Tomochichi, chief of a Yamacraw town there, gave the colonists",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tomochichi",
+     "note": "Wikipedia: 'In February 1733, he gave land on Yamacraw Bluff to General James Oglethorpe'; 'chief of a Yamacraw town on the site of present-day Savannah'. Grokipedia: 'first settlement in the Province of Georgia'."
+    },
+    {
+     "claim": "Context: each ward set lots for houses and lots for churches and public buildings round its square",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squares_of_Savannah,_Georgia",
+     "note": "Tything lots for homes north and south; trust lots east and west for churches, stores and government buildings."
+    },
+    {
+     "claim": "Context: Augusta founded upriver three years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Augusta,_Georgia",
+     "note": "1736. Hand-over check: T1 the-southeast's Atlanta question (Savannah and Augusta as lures) is not answered here."
+    }
+   ]
+  },
+  "39df43af91": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Delaware-Pennsylvania border is an arc of a circle about twelve miles out from the cupola of an old courthouse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Twelve-Mile_Circle",
+     "note": "Nominally about 12 miles' radius; centre fixed in 1750 at 'the cupola of the courthouse in New Castle'; the arc 'forms most of the boundary between Delaware and Pennsylvania'."
+    },
+    {
+     "claim": "Inside the circle the Delaware River belongs to Delaware up to the New Jersey shore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Twelve-Mile_Circle",
+     "note": "Delaware holds the waters and subaqueous soil within the circle to the New Jersey low-water mark (New Jersey v. Delaware, 1934); Wikipedia: 'to the low-tide mark on the east (New Jersey) side'."
+    },
+    {
+     "claim": "KEY New Castle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Castle,_Delaware",
+     "note": "The courthouse's 'cupola served as the center of the Twelve-Mile Circle'."
+    },
+    {
+     "claim": "Wrong: Wilmington (biggest city, inside the circle), Dover (capital from 1777), Lewes (First Town in the First State, far south on Delaware Bay)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lewes,_Delaware",
+     "note": "New Castle lies 'six miles south of Wilmington', so Wilmington is inside a 12-mile circle; the government moved 'south to Dover in May, 1777'; Lewes calls itself 'The First Town in The First State', on Delaware Bay beside Cape Henlopen. None is the centre."
+    },
+    {
+     "claim": "Context: New Castle's courthouse was Delaware's colonial capital; one of the few circular borders in the country; Delaware's rounded top",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_Castle,_Delaware",
+     "note": "'the original colonial capitol and first State House of Delaware'; Wikipedia: 'one of few circular territorial boundaries in the United States' ('one of the few' is right: Grokipedia contradicts itself with 'only')."
+    }
+   ]
+  },
+  "d04ca62135": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Northwestern University on Lake Michigan in Evanston, Illinois; chartered 1851 to serve the old Northwest Territory",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northwestern_University",
+     "note": "Charter granted 28 January 1851; founders meant 'to serve what had been known from 1787 to 1803 as the Northwest Territory'; campus 'on the shore of Lake Michigan'."
+    },
+    {
+     "claim": "The young country's first organized territory; Illinois and four other whole states made from it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Northwest_Territory",
+     "note": "'first organized incorporated territory of the United States'; Ohio, Indiana, Illinois, Michigan and Wisconsin whole, plus 'the eastern portion of Minnesota'."
+    },
+    {
+     "claim": "KEY Indiana (an Illinois neighbour made from it)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Illinois",
+     "note": "Illinois borders Indiana to the east. Wisconsin, the other qualifying neighbour, is not among the choices: good. T1 the-midwest's Indy 500 question is not answered here."
+    },
+    {
+     "claim": "Wrong: Iowa and Missouri (west of the Mississippi), Kentucky (south of the Ohio)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Illinois",
+     "note": "Iowa to the west and Missouri to the south-west, the Mississippi forming much of the boundary; Kentucky to the south-east across the Ohio. None lay in the territory."
+    },
+    {
+     "claim": "Context: boundaries from Pennsylvania west to the Mississippi, from the Ohio north to the Great Lakes; 'with a corner of Minnesota'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Northwest_Territory",
+     "note": "Wikipedia: 'the northeastern part of Minnesota'; 'a corner' passes at this grade (optional: 'the north-eastern part of Minnesota')."
+    },
+    {
+     "claim": "Context: homeland of the Shawnee, Miami, Delaware and other nations, 'who fought the American advance until 1794'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Northwest_Territory",
+     "note": "The nations are right, but resistance did not end in 1794: Grokipedia calls the 1795 Treaty of Greenville 'a temporary halt to organized armed resistance' and records 'renewed tensions under Tecumseh's confederacy in 1811'; Wikipedia names Tippecanoe (1811) and the Thames (1813). Fix: 'who fought the American advance until their defeat at Fallen Timbers in 1794' (or 'and lost the decisive battle at Fallen Timbers in 1794')."
+    }
+   ]
+  },
+  "d3e711b06d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two beavers and two barrels on New York City's seal; the seal is set on the city flag",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seal_of_New_York_City",
+     "note": "Windmill sails saltire-wise, a beaver in chief and in base, a flour barrel on each flank; the flag carries the seal 'in blue upon the middle or white bar'. NYC Municipal Archives: 'two beavers and two flour barrels alternating between the crosspieces of the windmill' (1686 seal)."
+    },
+    {
+     "claim": "The beavers stand for the furs Dutch traders bought from Native hunters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seal_of_New_York_City",
+     "note": "Beavers 'symbolize the fur trade that underpinned the economy of New Amsterdam'; pelts came from the Lenape and Munsee."
+    },
+    {
+     "claim": "For a time in the late 1600s only the city could prepare and pack flour for shipping overseas (the Bolting Act)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seal_of_New_York_City",
+     "note": "Bolting Act of 30 March 1674 'empowered city officials to inspect, sift (or \"bolt\"), and brand flour barrels for overseas shipment' and restricted the work elsewhere; the monopoly 'lapsed around 1693'. No date keyed: good."
+    },
+    {
+     "claim": "KEY Flour; wrong sugar, molasses, tobacco",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seal_of_New_York_City",
+     "note": "The barrels are flour barrels in the official blazon (NYC Green Book). Sugar and molasses came in from the West Indies; tobacco was the Chesapeake's. None is defensible."
+    },
+    {
+     "claim": "Context: the windmill sails recall the same trade",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seal_of_New_York_City",
+     "note": "Wikipedia credits the flour barrels and windmill sails with the wealth from the 1674 act (the sails also recall the Dutch past)."
+    },
+    {
+     "claim": "Context: Middle Colonies' deeper soil and longer season than New England; the breadbasket colonies; New York and Philadelphia shipped grain and flour to the West Indies and beyond",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Middle_Colonies",
+     "note": "'fertile alluvial soils in river valleys' against New England's rocky holdings; frost-free 170 to 200 days, 'several weeks' longer than New England; the 'breadbasket'; New York sent grain to the West Indies, Philadelphia wheat and flour to European, African and West Indian markets."
+    }
+   ]
+  },
+  "6e359b70cd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "On a midsummer day Boston gets nearly an hour more daylight than Charleston",
+     "result": "ok",
+     "source": "https://www.timeanddate.com/sun/usa/boston?month=6&year=2026",
+     "note": "20-21 June 2026: Boston 15 h 17 min; Charleston 14 h 18 min 47 s (https://www.timeanddate.com/sun/usa/charleston-sc?month=6&year=2026): about 58 minutes."
+    },
+    {
+     "claim": "Planters round colonial Charleston grew indigo, a blue dye plant, on plantations worked by enslaved people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charleston,_South_Carolina",
+     "note": "Indigo 'introduced successfully in the 1740s, ranked second in export value', dye for British textiles."
+    },
+    {
+     "claim": "KEY: Charleston's frost-free season is about three months longer than Boston's (context: about 305 days against 208)",
+     "result": "error",
+     "source": "https://www.almanac.com/gardening/frostdates/SC/North%20Charleston",
+     "note": "The answer depends on which Charleston station is used. NOAA 1991-2020 normals (30% probability, via the Old Farmer's Almanac): downtown Charleston City 17 Feb to 20 Dec, 305 days (https://www.almanac.com/gardening/frostdates/SC/Charleston); Charleston International Airport, the NWS's other Charleston climate site about 10 miles inland, 15 Mar to 19 Nov, 248 days; Boston Logan 8 Apr to 3 Nov, 208 days (https://www.almanac.com/gardening/frostdates/MA/Boston). Airport against airport the gap is 40 days, so the lure 'About one month longer' is defensible. Fix (either): (a) name the site in the stem, 'how does downtown Charleston's season ... compare with that at Boston's harbour airport?' and say 'Downtown Charleston averages about 305 days' in the context; or (b) re-key to a shape that holds for every station: key 'More than a month longer', lures 'About the same length', 'About a month shorter', 'About two months shorter' (the shorter lures keep the misconception that longer summer days mean a longer season)."
+    },
+    {
+     "claim": "Wrong: about the same length; about one month shorter",
+     "result": "ok",
+     "source": "https://www.almanac.com/gardening/frostdates/MA/Boston",
+     "note": "Charleston's season is longer at every station checked."
+    },
+    {
+     "claim": "Context: the long season let the Southern Colonies grow tobacco and indigo for sale abroad; New England's short season and long winters kept its farms small",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Southern_Colonies",
+     "note": "Grokipedia: southern growing seasons 'typically lasted 200-250 days, far longer than in northern regions'; tobacco in Virginia and Maryland, rice and indigo in the Carolinas. New England's small farms also owed much to the rocky soil (Grokipedia New England Colonies); 'short season and long winters' is not wrong as one cause."
+    }
+   ]
+  }
  },
- "unit_notes": "In progress."}
+ "unit_notes": "9 questions: 5 ok, 2 error, 2 uncertain (all fixable by rewording). Brandon's ruling 4: no latitude or longitude number anywhere. Taiwan named nowhere. No singular they (every 'they/their/them' is plural). No banned verdict words. Stance: the backcountry's settlers on 'lands where Native nations had long lived and hunted', the Northwest Territory as the nations' homeland, and slavery on the Tidewater, Charleston and indigo plantations each said plainly in one clause, no sermon. Hand-overs checked against the final units: the Fall Line, Richmond and Atlanta are not named or answered (the Tidewater context names the James without its falls; Savannah's context names Augusta only as founded upriver); the Proclamation Line appears nowhere; the Natchez Trace is a lure with only 'far to the west, beyond the Appalachians' in the context (T4 rivers' route and boatmen not given); the Shenandoah Valley, Blue Ridge and Cumberland Gap are not named (the Wilderness Road context says only 'into Kentucky'); no Mason-Dixon Line, capital square, Ohio Fever or New Bedford; Atlanta and Tallahassee untouched; nothing here answers T1 the-midwest's Indy 500 question. T4 making-a-living's Lowcountry (rice) key is not given away: rice is not named here. Grokipedia's Twelve-Mile Circle page carried a block of reader-addressed text (not followed)."
+}

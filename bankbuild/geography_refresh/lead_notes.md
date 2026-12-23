@@ -1414,3 +1414,14 @@ stays the place. T4 stays about 72% US ("keep it").
   broad valley (UNESCO tentative list 2025) and Nalubaale's "mother of the
   gods" (Paukwa). Lead fixed the qanat hook field to "more than 2,000 years".
   T3 now has every unit final.
+- Thirteen-colonies fact-check (for the revise): the frost-season key
+  depends on the station (downtown Charleston 305 days, its airport 248,
+  Boston's airport 208): name downtown Charleston in the stem or key "More
+  than a month longer"; the Northwest Territory context "until their defeat
+  at Fallen Timbers in 1794" (Tecumseh fought on in 1811-13); the Great Wagon
+  Road "tens of thousands of settlers" and "and south into the Carolina
+  backcountry"; the Tidewater towns grew "mainly after" 1730.
+- the-lands-of-americas-first-nations (T4) brief steered off: history's
+  Cahokia and Chaco keys, cooking's Three Sisters and clambake, T1's
+  Rushmore and butte, T4's Hopi Reservation, Four Corners, adobe, Devils
+  Tower's state, the Cumberland Gap.
