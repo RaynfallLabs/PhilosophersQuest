@@ -1400,3 +1400,6 @@ stays the place. T4 stays about 72% US ("keep it").
   Anthony Falls and the Chicago Portage, Sacramento, the filled San Francisco
   cove, Ohio and Alabama Fever, Ellis Island (T1 context; T5 why-people-move
   plans it), the Haarlemmermeer.
+- Changing the land, wonders and names revised (4, 5 and 6 reworded, none
+  dropped); to the recheck (thin sources flagged: Wadi Hadramawt "broad",
+  Nalubaale "mother of the gods").
