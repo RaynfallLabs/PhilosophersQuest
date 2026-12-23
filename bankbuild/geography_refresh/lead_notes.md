@@ -1282,3 +1282,9 @@ stays the place. T4 stays about 72% US ("keep it").
   report: US records "Dārjiling", "Udagamandalām"; Sanaa's conventional form
   confirmed; Jeddah, Benghazi, Aden are GNS variants standing by the State
   Department rule.
+- **T3 peoples-and-languages-of-africa-and-asia keys:** Persian (Yalda),
+  Hebrew (its revival), Tanzania (Swahili as the shared language), the
+  Tuareg, the Kurds (their mountains), Tamil (its age; the banknote panel),
+  Mandarin, the Kalahari (the San), French in Senegal (Dakar). To the judge:
+  T3 why-the-dry-places names the Kalahari covering Botswana in its stem.
+  BGN forms of Shiraz, the Taurus and the Zagros (contexts only) unchecked.
