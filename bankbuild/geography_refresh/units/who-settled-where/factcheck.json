@@ -1,0 +1,328 @@
+{
+ "unit": "who-settled-where",
+ "questions": {
+  "01171df31b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key St. Augustine: founded in 1565 by Pedro Menéndez de Avilés at Seloy, a Timucua village",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Augustine,_Florida",
+     "note": "Grokipedia: founded 8 September 1565 by the Spanish admiral Menéndez de Avilés, landing at 'the Timucua village of Seloy'. NPS: 'Don Pedro Menéndez de Avilés founded St. Augustine in 1565', 'on Timucan native land' (https://www.nps.gov/places/st-augustine-town-plan-historic-district-st-augustine-florida.htm). 'A Spanish commander' for an admiral holds."
+    },
+    {
+     "claim": "Lived in without a break; the oldest lasting settlement Europeans founded in the lower 48 states",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/st-augustine-town-plan-historic-district-st-augustine-florida.htm",
+     "note": "NPS: 'the oldest continuously occupied European settlement in the continental United States'; Grokipedia the same in its words. San Juan, Puerto Rico (1521) is older but outside the 48 states, so the 'lower 48' limit is needed and present."
+    },
+    {
+     "claim": "Castillo de San Marcos: star-shaped, the oldest masonry fort in the continental United States",
+     "result": "ok",
+     "source": "https://www.nps.gov/casa/index.htm",
+     "note": "NPS: 'the oldest masonry fortification in the continental United States'. Wikipedia: 'a masonry star fort', 'star-shaped design' (https://en.wikipedia.org/wiki/Castillo_de_San_Marcos)."
+    },
+    {
+     "claim": "Context: on Florida's Atlantic coast; the fort begun in 1672, of coquina, a stone of cemented seashells",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Castillo_de_San_Marcos",
+     "note": "Construction began 2 October 1672 (core done 1695); coquina is rock of shells cemented together. Grokipedia: the city is 'on the Atlantic coast of northeastern Florida'."
+    },
+    {
+     "claim": "Wrong choice Pensacola, and context: a colony landed at Pensacola Bay in 1559, a hurricane wrecked its ships, most settlers gone by 1561",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trist%C3%A1n_de_Luna_y_Arellano",
+     "note": "Luna's Santa María de Ochuse was set up in August-September 1559; the storm of 19 September 1559 'destroyed most of the ships'; a 50-man detachment held on through August 1561 and was then taken off; no Europeans resettled until 1698. 'Most settlers were gone by 1561' holds; Pensacola was not lived in without a break, so it is honestly wrong."
+    },
+    {
+     "claim": "Wrong choices Santa Fe and San Antonio: founded later, far inland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Santa_Fe,_New_Mexico",
+     "note": "Santa Fe founded 1610 by Pedro de Peralta (Grokipedia); San Antonio founded 1 May 1718 (https://en.wikipedia.org/wiki/San_Antonio). Both younger, both far from the sea."
+    }
+   ]
+  },
+  "9819eb2547": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key El Camino Real: the name of the roughly 600-mile route linking California's 21 missions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Camino_Real_(California)",
+     "note": "Wikipedia: 'a 600-mile (965-kilometer) commemorative route connecting the 21 Spanish missions in California', San Diego to Sonoma. Grokipedia: 'approximately 600 miles' (one later section says about 650). The stem says the route IS called this today and never that Spain built one road: good."
+    },
+    {
+     "claim": "Bells on posts shaped like shepherd's crooks, the first put up in 1906",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Camino_Real_(California)",
+     "note": "Designed by Mrs. A. S. C. Forbes, each on 'an 11-foot (3.4 m) high shepherd's crook'; the first unveiled in August 1906 at the Plaza Church, Los Angeles (Wikipedia 15 August; Grokipedia and PBS SoCal 14 August), so no day stated is right."
+    },
+    {
+     "claim": "'The friars planned the missions about a day's ride apart'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/El_Camino_Real_(California)",
+     "note": "Told as fact, this is a booster legend. Wikipedia's El Camino Real article: the claim of missions about 30 miles apart for horseback travel 'is not in historical sources', first appeared in 20th-century advertising, and the missions 'are in fact spaced at highly variable intervals and do not reflect any particular planning'. Nathan Masters (PBS SoCal, Lost LA, https://pbssocal.org/shows/lost-la/how-el-camino-real-californias-royal-road-was-invented): boosters 'invented sentimental stories about Franciscan fathers traveling along the road from mission to mission, which were supposedly spaced one day apart'. Grokipedia and Wikipedia's 'Spanish missions in California' (Serra's plan 'a day's travel apart') repeat it, so sources split, and the 'planned' part is the weakest. Fix: drop the clause, e.g. 'The friars founded the missions one by one, from San Diego, founded in 1769, north to Sonoma, founded in 1823.' (If a spacing must stay: 'on average about 30 miles apart', which is only the route's length over 20 gaps, with no planning claimed.)"
+    },
+    {
+     "claim": "San Diego founded 1769; Sonoma 1823, the last",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mission_San_Francisco_Solano",
+     "note": "San Diego de Alcalá founded 16 July 1769 by Junípero Serra (https://en.wikipedia.org/wiki/Mission_San_Diego_de_Alcal%C3%A1); San Francisco Solano, Sonoma, 4 July 1823, 'the 21st, last, and northernmost'. Note it was 'the only mission built in Alta California after Mexico gained independence from Spain', so 'California's 21 Spanish missions' is the conventional name (Wikipedia's own title), true enough at grade level."
+    },
+    {
+     "claim": "Context: El Camino Real means 'the Royal Road'; any road under the king's authority was a camino real; the name revived for the mission route in the early 1900s, when the bells went up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Camino_Real_(California)",
+     "note": "Wikipedia: 'any road under the direct jurisdiction of the Spanish crown and its viceroys was considered to be a camino real'; 'no single road constructed by the Spanish to connect the missions'; revived with 'the Mission Revival movement of the early 20th century' (Anna Pitcher's campaign from 1892, the Women's Clubs 1902, the El Camino Real Association 1904 per PBS SoCal). 'Early 1900s' holds."
+    },
+    {
+     "claim": "Context: missions on the lands of the Kumeyaay, the Chumash, the Ohlone and others; once baptized, not free to leave; disease killed many",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Spanish_missions_in_California",
+     "note": "'A baptized Indian person was no longer free to move about the country'; 'European diseases spread in the close quarters of the missions, causing mass death'; 87,787 baptisms and 63,789 deaths. San Diego 'long inhabited by the Kumeyaay people'. 'They' here is plural (the peoples): allowed."
+    },
+    {
+     "claim": "Wrong choices: Old Spanish Trail (New Mexico to Los Angeles), California Trail (Missouri River to northern California), Santa Fe Trail (never reached California)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Old_Spanish_Trail_(trade_route)",
+     "note": "Old Spanish Trail 'connecting Santa Fe, New Mexico, with Los Angeles'; California Trail from Missouri River jumping-off points to 'central and northern California' (https://grokipedia.com/page/California_Trail); the Santa Fe Trail ran Missouri to Santa Fe (https://www.nps.gov/safe/learn/historyculture/index.htm). None linked the missions."
+    }
+   ]
+  },
+  "8d6569dc0c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the red pole marked the border between two nations' hunting grounds (the Houma and the Bayogoula)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana",
+     "note": "Wikipedia: 'a red pole marking the boundary between the Houma and Bayagoula tribal hunting grounds'; Pénicaut, on the expedition: 'a post painted red that the savages have sunk there to mark the land line between the two nations' (https://en.wikipedia.org/wiki/History_of_Baton_Rouge); Grokipedia and Visit Baton Rouge agree."
+    },
+    {
+     "claim": "Iberville's party going up the lower Mississippi; a bluff on the east bank; no year stated",
+     "result": "ok",
+     "source": "https://wbrparish.org/949/Le-Bton-Rouge",
+     "note": "West Baton Rouge Parish: the pole stood 'on the bluffs of the Mississippi's east bank'. Year differs by source (Wikipedia 1698 in the city article, 1699 in History of Baton Rouge; Grokipedia and Visit Baton Rouge 1699; the parish October 1699, other pages 17 March 1699): right to state none."
+    },
+    {
+     "claim": "The pole 'stained red and hung with the heads of fish'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baton_Rouge,_Louisiana",
+     "note": "Grokipedia: 'a cypress pole painted red with ochre and adorned with fish heads' (another passage of the same page: 'painted red with animal blood and feathers'). Wikipedia: 'adorned with fish bones'; West Baton Rouge Parish: 'stained with a red substance and adorned with fish and bear parts'. Holds on Grokipedia; to rest on every source, 'hung with fish bones' or 'hung with offerings of fish' would be safer. Optional."
+    },
+    {
+     "claim": "Baton Rouge, French for 'red stick', is Louisiana's capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana",
+     "note": "'le bâton rouge' ('the red stick'); capital since the legislature chose it in 1846 (no year is stated: right)."
+    },
+    {
+     "claim": "Wrong choices: a chief's grave, a shared trading ground, a canoe landing",
+     "result": "ok",
+     "source": "https://www.visitbatonrouge.com/plan-your-visit/about-the-area/the-red-stick/",
+     "note": "No source gives any of these; every source gives a hunting-ground boundary. (Iberville's offerings on the pole are not a choice, so no defensible second key.)"
+    },
+    {
+     "claim": "Context: the Houma hunted north of the pole and the Bayougoula south; the French name translates the Native word; a red-stick sculpture on Scott's Bluff at Southern University, where the pole is thought to have stood",
+     "result": "ok",
+     "source": "https://wbrparish.org/949/Le-Bton-Rouge",
+     "note": "Parish: the Houma 'hunted north of the pole, while the Bayougoula stayed south of it'; Grokipedia the same. Wikipedia: the name is 'a translation of a native term rendered as Istrouma'; the pole 'presumably at Scott's Bluff, on what is now the campus of Southern University'; Visit Baton Rouge: Frank Hayden's landmark stands there. Spelling: 'Bayougoula' is the parish's; Wikipedia's article and Visit Baton Rouge write 'Bayogoula', the commoner form. Optional respell."
+    }
+   ]
+  },
+  "21070b6a59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rip Van Winkle falls asleep in the Catskill Mountains and wakes twenty years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rip_Van_Winkle",
+     "note": "'falls deeply asleep in the Catskill Mountains'; 'He awakes 20 years later'. Irving (1819) is not named: good (history keys him)."
+    },
+    {
+     "claim": "Key: 'kill' in Dutch means a creek",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kill_(body_of_water)",
+     "note": "Grokipedia: 'typically denoting a creek, stream, channel, or tidal inlet', from Middle Dutch kille; Wikipedia 'most commonly a creek'. Hill (berg), town and farm are all wrong."
+    },
+    {
+     "claim": "Dutch settlers of the 1600s left the word in names over the Hudson Valley, from the Catskills to the city of Peekskill",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Catskill_Mountains",
+     "note": "Catskills: 'cat creek [kill]' in Dutch, named by 'early Dutch explorers' (Wikipedia), so 'settlers' is loose for this one name; 'The Dutch of the 1600s' would be exact. Optional. Peekskill 'is a city in northwestern Westchester County', on the Hudson (https://en.wikipedia.org/wiki/Peekskill,_New_York)."
+    },
+    {
+     "claim": "Context: from the Dutch word kille; Catskill means 'cat creek'; Peekskill the creek of Jan Peeck, a trader who dealt with the Native people there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peekskill,_New_York",
+     "note": "Peekskill 'derives from a combination of Peeck's surname and the Dutch word for stream, kil or kill'; Jan Peeck of New Amsterdam traded with the local Lenape (the 'Sachoes'), and the creek by his post was Jan Peeck's Kill."
+    },
+    {
+     "claim": "Context: New Netherland on the lands of the Lenape and their neighbours; Harlem for Haarlem, Brooklyn for Breukelen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooklyn",
+     "note": "Brooklyn 'derived from the town of Breukelen in the Dutch province of Utrecht', the area 'largely inhabited by the Lenape'; Harlem 'named after the city of Haarlem in the Netherlands' (https://en.wikipedia.org/wiki/Harlem). Brooklyn is not placed on Long Island (the T4 coasts key): good."
+    }
+   ]
+  },
+  "45b8ef3881": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most Pennsylvania Dutch settlers came from Germany and Switzerland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pennsylvania_Dutch",
+     "note": "Wikipedia: they 'largely originate from the Palatinate region of Germany', with smaller numbers from other German-speaking areas, Switzerland and Alsace-Lorraine; Grokipedia: the Palatinate of south-western Germany, Switzerland and nearby areas (https://grokipedia.com/page/Pennsylvania_Dutch). Netherlands-Belgium, Scotland-Ireland and Sweden-Finland are all wrong."
+    },
+    {
+     "claim": "They came in the late 1600s and the 1700s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pennsylvania_Dutch",
+     "note": "'The bulk of German migration to the American colonies began in 1683 but concentrated on the first half of the 18th century.'"
+    },
+    {
+     "claim": "Hex signs, bright geometric designs, on many barns in the Pennsylvania Dutch Country round Lancaster",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hex_sign",
+     "note": "Painted barn stars are most common in south-eastern Pennsylvania, 'especially in Berks County, Lancaster County, and Lehigh County'; Grokipedia: 'vibrant geometric motifs painted on barns', 19th century, non-Plain settlers. The Amish do not use them, and the stem rightly never says they do."
+    },
+    {
+     "claim": "Amish families round Lancaster still drive horse-drawn buggies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lancaster_County,_Pennsylvania",
+     "note": "Lancaster County 'has the world's largest Amish settlement'; the Amish drive grey-top buggies (Old Order Mennonites black-top). Grokipedia: 'the oldest and most populous Amish settlement'."
+    },
+    {
+     "claim": "Context: most from the Palatinate, fewer from Switzerland and Alsace; older English 'Dutch' meant the German-speaking peoples of the Rhine; their own word is Deitsch; nothing to do with the Netherlands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pennsylvania_Dutch",
+     "note": "Grokipedia: 'the historical English usage of Dutch to denote peoples speaking Germanic dialects along the Rhine Valley'; Deitsch is their own name. Wikipedia: 'nothing to do with the Dutch in the sense of people from the Netherlands'. The context wisely does not say English speakers misheard Deutsch (Grokipedia calls that a folk etymology)."
+    },
+    {
+     "claim": "Context: they farmed the rich soil along the Susquehanna, where the Susquehannock and the Lenape had lived before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lancaster_County,_Pennsylvania",
+     "note": "Lancaster County, bordered by the Susquehanna, drew the Amish ancestors partly by 'the area's rich soil and mild climate'; the Susquehannock (the English called them the Conestoga) and the Lenape lived there. True of the Lancaster settlers the stem is about; the wider Dutch Country also runs east to Reading and Allentown, off the Susquehanna, so 'round Lancaster, by the Susquehanna' would be exact. Optional."
+    }
+   ]
+  },
+  "22fb935d2e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key the Scots-Irish: 200,000 to 250,000 from Ulster to the colonies, 1717 to 1775",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scotch-Irish_Americans",
+     "note": "Grokipedia: migrations 'spanning 1717 to 1775, totaled an estimated 200,000 to 250,000 individuals'. Wikipedia: 'over 200,000 ... between 1717 and 1775' and 'about 250,000 settled in what would become the United States' (https://en.wikipedia.org/wiki/Scotch-Irish_Americans)."
+    },
+    {
+     "claim": "Many landed at Philadelphia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scotch-Irish_Americans",
+     "note": "'the primary points of entry for the Ulster immigrants were Philadelphia, Pennsylvania, and New Castle, Delaware'."
+    },
+    {
+     "claim": "Most pushed into the Appalachian backcountry, Pennsylvania south through Virginia into the Carolinas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scotch-Irish_Americans",
+     "note": "Grokipedia: 'settled predominantly in the Appalachian backcountry', 'from Pennsylvania southward through the Carolinas'; Wikipedia: south through the Shenandoah Valley into Virginia, the Carolinas, Georgia, Kentucky and Tennessee."
+    },
+    {
+     "claim": "Their fiddle tunes and ballads helped shape old-time and bluegrass music",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scotch-Irish_Americans",
+     "note": "Grokipedia: Ulster balladry and fiddle styles became 'foundational elements of old-time music and bluegrass'. Wikipedia's Bluegrass page: roots in 'English and Scottish ballads' and fiddle dance tunes, with African American roots too (https://en.wikipedia.org/wiki/Bluegrass_music); 'helped shape' leaves room for both."
+    },
+    {
+     "claim": "Wrong choices: the Pennsylvania Dutch, the Huguenots (French Protestants), the Puritans (English, New England)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Puritan_migration_to_New_England_(1620%E2%80%931640)",
+     "note": "None came from Ulster: the Pennsylvania Dutch were German-speaking (Q5's sources); Huguenots French Protestants, about 2,500 to 4,000 to British North America after 1685; the Puritans English, about 20,000 to New England 1620-1640."
+    },
+    {
+     "claim": "Context: mostly Protestants whose families had moved from the Scottish Lowlands and northern England to Ulster; backcountry farms on lands Native nations had long held",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scotch-Irish_Americans",
+     "note": "'The origins of the Scotch-Irish lie primarily in the Scottish Lowlands and northern England'; largely Presbyterian. Grokipedia: 'descendants of Protestant settlers'."
+    }
+   ]
+  },
+  "1d90e82fc0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Chinese newcomers in the gold rush called California Gold Mountain; after Australia's gold, California became Old Gold Mountain; the name now means San Francisco alone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_Mountain_(toponym)",
+     "note": "'a historical name for either San Francisco, the State of California', or the wider West; after the Australian rushes (from 1851) Bendigo was 'New Gold Mountain' and California 'Old Gold Mountain' (舊金山); 'Old Gold Mountain now specifically refers to San Francisco'."
+    },
+    {
+     "claim": "Its Chinatown is the oldest in North America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chinatown,_San_Francisco",
+     "note": "Grokipedia: 'the oldest Chinatown in North America'; Wikipedia the same (https://en.wikipedia.org/wiki/Chinatown,_San_Francisco). The record cannot be overtaken."
+    },
+    {
+     "claim": "Chinatown 'begun in 1848'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chinatown,_San_Francisco",
+     "note": "Grokipedia: 'Established in 1848 by the arrival of Chinese immigrants from Guangdong'; History.com and many others give 1848. But Wikipedia dates its establishment to 'the early 1850s', and one account puts a first merchant there in 1847. Holds on Grokipedia; 'begun in the gold rush' would rest on every source. Optional."
+    },
+    {
+     "claim": "Wrong choices Sacramento, Los Angeles, San Diego",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_Mountain_(toponym)",
+     "note": "Old Gold Mountain now names San Francisco only; none of the three carries it or the oldest Chinatown. (Sacramento, a T1 key, appears only as a wrong choice.)"
+    },
+    {
+     "claim": "Context: begun by newcomers from Guangdong; one of the largest Chinese communities outside Asia; after 1906 officials wanted to move it to Hunters Point, the plan failed, rebuilt in place",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chinatown,_San_Francisco",
+     "note": "Early immigrants 'mainly from villages in the Pearl River Delta in Guangdong'; 'one of the largest Chinese enclaves outside Asia'; after the 1906 earthquake and fire officials and developers proposed moving it to Hunters Point; the plan failed and the community rebuilt in its old quarters. Grokipedia: relocation thwarted 'by late May 1906'."
+    }
+   ]
+  },
+  "41c1d58f03": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key Chicago: Ida Mae Gladney left sharecropping in Mississippi in 1937 for Chicago (Isabel Wilkerson's account)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Warmth_of_Other_Suns",
+     "note": "Wikipedia: 'In 1937, Ida Mae Gladney left sharecropping and prejudice in Mississippi behind for Chicago.' LitCharts' timeline of the book: Chickasaw County, late October 1937; Chicago's Twelfth Street Station, October 1937; a short stay with her sister Irene in Milwaukee in November 1937; then 'they end up settling in Chicago', in Bronzeville (https://www.litcharts.com/lit/the-warmth-of-other-suns/characters/ida-mae-brandon-gladney). Milwaukee is not a choice, so the key stands alone."
+    },
+    {
+     "claim": "About six million Black Southerners to the North and West, 1910 to 1970",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Migration_(African_American)",
+     "note": "'the movement of six million Black Americans out of the rural Southern United States' between 1910 and 1970 (Wilkerson's own span is about 1915-1970; 'about six million' holds either way)."
+    },
+    {
+     "claim": "Many from Mississippi rode the train straight north to Chicago; Bronzeville called the Black Metropolis",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Migration_(African_American)",
+     "note": "'many people from Mississippi moved directly north by train to Chicago, Milwaukee and St. Louis'; 'the neighborhood of Bronzeville became known as the Black Metropolis'."
+    },
+    {
+     "claim": "Wrong choices Detroit, Cleveland, Pittsburgh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Warmth_of_Other_Suns",
+     "note": "Real migration cities, but not Ida Mae Gladney's, and Bronzeville is Chicago's."
+    },
+    {
+     "claim": "Context: the Illinois Central ran north from the Deep South to Chicago; many from Mississippi, Louisiana and Alabama settled there",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/great-migration-the/",
+     "note": "Encyclopedia Virginia: Deep South migrants (Mississippi, Alabama, Arkansas, Louisiana) went by Mississippi boats or the Illinois Central to St. Louis, Milwaukee and Chicago. Illinois Central's main line Chicago-New Orleans, lines across Mississippi, 'one means of transport during the African American Great Migration' (https://en.wikipedia.org/wiki/Illinois_Central_Railroad). (Wikipedia sends Alabama mostly to Cleveland and Detroit; 'many' still holds.)"
+    },
+    {
+     "claim": "Context: Georgia, Tennessee and Kentucky families often to Detroit, Cleveland and Pittsburgh; Atlantic-coast states to Philadelphia and New York; Harlem a capital of Black life",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/great-migration-the/",
+     "note": "Encyclopedia Virginia: Georgia, Tennessee, Kentucky and West Virginia migrants by the B&O, the Southern Railway or Ohio River boats to Gary, Cincinnati, Cleveland, Pittsburgh and Detroit; Atlantic-seaboard migrants to Philadelphia, New York, Newark and Boston. Georgia sits in both of its lists (Wikipedia sends Georgia and South Carolina to New York, Baltimore, Washington and Philadelphia), so 'Families from Tennessee and Kentucky' would avoid the overlap. Optional. Harlem 'became a center of Black cultural life' (Wikipedia)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 questions: 7 ok, 1 error (9819eb2547: the friars 'planned the missions about a day's ride apart' is a booster legend told as fact; drop the clause). Optional polish, not errors: Baton Rouge 'heads of fish' (Grokipedia; Wikipedia says fish bones) and the spelling Bayogoula; Catskill named by Dutch explorers rather than settlers; Chinatown 'begun in 1848' (Wikipedia: early 1850s; 'in the gold rush' rests on every source); Georgia in two route lists in the Great Migration context; 'along the Susquehanna' true of Lancaster only. Lead's checks: St. Augustine 1565, Menéndez, Seloy (Timucua) and NPS's 'oldest continuously occupied European settlement in the continental United States' all hold; the bells (shepherd's crooks, first August 1906), about 600 miles and 21 missions hold, and the route is told as a later name (the context says no one road); Baton Rouge's hunting-ground border holds, no year stated; kill = creek holds; Germany and Switzerland, hex signs round Lancaster hold; Scots-Irish numbers and backcountry hold; Old Gold Mountain and the oldest Chinatown in North America hold; Ida Mae Gladney, 1937, Chicago (after a short Milwaukee stay, per the book) and about six million hold. Cross-unit: San Francisco and Chicago are keyed by new facts (T1 keys the Golden Gate and the railroad hub); Sacramento, Santa Fe, Detroit and Pittsburgh appear only as wrong choices; Tallahassee's context names St. Augustine without keying it; T4 tying-the-country's context names the New Mexico Camino Real, consistent with this context; T4 thirteen-colonies' Great Wagon Road (draft) carries backcountry settlers but Q6 never keys the road; cooking's Carolina Gold question has the Scots-Irish only as a wrong choice. No latitude or longitude numbers, no Taiwan, no singular they (every 'they' is plural), no banned stance words. The Chinatown question carries no Native-land clause (the Ohlone, or the Yelamu, of the peninsula); the stance asks for it once 'where the place allows': optional."
+}

@@ -1434,3 +1434,8 @@ stays the place. T4 stays about 72% US ("keep it").
   to the reader.
 - b939 and b940 read and saved: full coverage. **T1, T2 and T3 are now
   complete: every unit final, carded and saved.**
+- Who-settled fact-check (for the revise): drop "the friars planned the
+  missions about a day's ride apart" (a 20th-century booster's story, per
+  Wikipedia and PBS SoCal).
+- Tier audits begin: audit:T1 held in a slot (briefs _briefs/audit_T<n>.md,
+  packets _briefs/packet_T<n>.md).
