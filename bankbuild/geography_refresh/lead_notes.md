@@ -1491,3 +1491,10 @@ stays the place. T4 stays about 72% US ("keep it").
   world's card naming the regions in the other order is by design: the card
   gate bars a whole multi-word choice inside a card (tried and reverted;
   b911 re-gated 3/3, scored, saved). audit:T3 held in a slot.
+- US growth, colonies and settlers rechecked (23 pass) and finalized (9 + 9
+  + 8); carding as b941. **Lead restem before carding:** the Louisiana
+  question's context dropped "the Platte, the Niobrara and the Republican"
+  and "toward Hudson Bay" (T4 keys) for "Nebraska's rivers all drain east to
+  the Missouri" and "Part of North Dakota drains north, away from the
+  Mississippi". Re-gated, 0 failures. Pick briefs for T1 and T2 written
+  (_briefs/pick_T1.md, pick_T2.md).

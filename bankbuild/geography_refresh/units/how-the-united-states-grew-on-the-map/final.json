@@ -13,7 +13,7 @@
     "Texas",
     "Montana"
    ],
-   "context": "Nebraska's rivers, the Platte, the Niobrara and the Republican among them, drain east to the Missouri, so the whole state lies inside the purchase. Part of North Dakota drains north toward Hudson Bay, only northern parts of Texas lay inside it, and Montana west of the Continental Divide lay outside. France sold only its claim to a land already home to the Pawnee, the Osage, the Sioux and many other nations.",
+   "context": "Nebraska's rivers all drain east to the Missouri, so the whole state lies inside the purchase. Part of North Dakota drains north, away from the Mississippi, only northern parts of Texas lay inside it, and Montana west of the Continental Divide lay outside. France sold only its claim to a land already home to the Pawnee, the Osage, the Sioux and many other nations.",
    "facts": [
     "F1",
     "F2",
@@ -205,10 +205,6 @@
   }
  ],
  "revised": {
-  "670789c635": {
-   "old_hash": "f36c3e2b70",
-   "why": "Judge (medium tell): the stem named both edges (the Mississippi, the Rockies' crest), so Minnesota and Colorado fell to the state map. The stem now gives only the drainage rule ('most of the land', the judge's low fix) and no edges, so the rule must be applied; Minnesota and Colorado swapped for North Dakota (part of it drains to Hudson Bay; the context does not name the Red, T4 rivers' key) and Texas (only northern parts inside), Montana kept and now live by knowledge (F2, F32)."
-  },
   "a7ea9cc5af": {
    "old_hash": "a7ea9cc5af",
    "why": "Judge (medium tell): the stem puts California on Spain's side of the line, so the 'California' choice was dead; replaced with New Mexico (Spanish, then Mexican until 1848, F6, F16), and the context says why it is wrong. Stem unchanged."
@@ -240,6 +236,10 @@
   "f8214081f5": {
    "old_hash": "6ad08682fb",
    "why": "Fact-check (uncertain) and judge (medium): no official flag of the Vermont Republic is on record, so 'with their own flags' is gone ('with their own governments'). Judge (low framing): the context now says the Republic of Hawaii, which had replaced the kingdom, handed the islands over in 1898 (F36)."
+  },
+  "670789c635": {
+   "old_hash": "f36c3e2b70",
+   "why": "Judge (medium tell): the stem named both edges (the Mississippi, the Rockies' crest), so Minnesota and Colorado fell to the state map. The stem now gives only the drainage rule ('most of the land', the judge's low fix) and no edges, so the rule must be applied; Minnesota and Colorado swapped for North Dakota (part of it drains to Hudson Bay; the context does not name the Red, T4 rivers' key) and Texas (only northern parts inside), Montana kept and now live by knowledge (F2, F32). recheck: the Platte and Hudson Bay are T4 keys"
   }
  },
  "added": {},
