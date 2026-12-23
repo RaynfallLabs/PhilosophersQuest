@@ -1409,3 +1409,8 @@ stays the place. T4 stays about 72% US ("keep it").
   (Oglethorpe's squares), New Castle (the Twelve-Mile Circle), Indiana (the
   Northwest Territory), flour (New York's seal), about three months longer
   (Charleston's frost-free season).
+- Changing the land, wonders and names rechecked (15 pass) and finalized
+  (9 + 10 + 9); carding as b940. Recheck found more sources for Shibam's
+  broad valley (UNESCO tentative list 2025) and Nalubaale's "mother of the
+  gods" (Paukwa). Lead fixed the qanat hook field to "more than 2,000 years".
+  T3 now has every unit final.
