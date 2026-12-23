@@ -1257,3 +1257,14 @@ stays the place. T4 stays about 72% US ("keep it").
   Baguio (the Americans' hill station). For Brandon's report: US records give
   "Dārjiling" (written Darjiling (Darjeeling)); Sanaa confirmed only from the
   UK names office's factfile.
+- People-change-the-land fact-check (for the revise): Rondônia's cattle
+  "more than 18 million" (IBGE 2023) or "millions"; Kinderdijk "hundreds of
+  thousands" of visitors; the service "LeShuttle" (one word), trucks on their
+  own freight shuttles. BGN forms Pripyat', Chornobyl', Lago Gatún confirmed.
+  Lead trim: T1 our-neighbours' Mexico City stem no longer says "a valley
+  ringed by mountains and volcanoes" ("On clear days a smoking volcano can be
+  seen from its streets"; hash 114d418d6f -> ef52834a04); b903 re-packeted,
+  gated 3/3, scored and saved.
+- peoples-and-languages (T3) brief steered off: the Kurds as a nation
+  without a state (T3), Nigeria's language count and its three peoples'
+  homes (T3), Hebrew as Afro-Asiatic (T5), Tamil as Dravidian (T5).

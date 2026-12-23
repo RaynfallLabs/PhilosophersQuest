@@ -6,7 +6,7 @@
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.40 > 1.30",
-    "answer_collision: Answer collides with 1 other question(s); top match idx=19 jaccard=1.00"
+    "answer_collision: Answer collides with 2 other question(s); top match idx=19 jaccard=1.00"
    ],
    "info": [],
    "flag": []
@@ -24,7 +24,8 @@
   "5fa5bd10e3": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.17 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.17 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=875 jaccard=1.00"
    ],
    "info": [],
    "flag": []
@@ -40,14 +41,15 @@
   "a9c11c307b": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.60 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=703 jaccard=1.00"
    ],
    "info": [
     "voice: long(51>45)"
    ],
    "flag": []
   },
-  "114d418d6f": {
+  "ef52834a04": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.50 > 1.30"

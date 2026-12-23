@@ -1,0 +1,456 @@
+{
+ "unit": "people-change-the-land",
+ "questions": {
+  "b4051b9fbf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Gatun Lake, made by damming the Chagres River with the Gatun Dam; filling began when the spillway gates closed on 27 June 1913",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gatun_Lake"
+    },
+    {
+     "claim": "Locks lift ships about 26 m (85 ft) to the lake; the Gatun Locks are a three-step flight (Pedro Miguel 1 + Miraflores 2 on the Pacific side also make three)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_Canal_locks"
+    },
+    {
+     "claim": "'When constructed, Gatun Lake was the largest artificial lake in the world'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gatun_Lake"
+    },
+    {
+     "claim": "Drowned hilltops became islands (Barro Colorado 'formed when the waters of the Chagres River were dammed'; 'certain hilltops remained as islands')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barro_Colorado_Island"
+    },
+    {
+     "claim": "Context: lake about 26 m above the sea; ships cross 33 km of it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gatun_Lake"
+    },
+    {
+     "claim": "Context: lake water fills the locks by gravity, with no pumps",
+     "result": "ok",
+     "source": "https://www.asme.org/topics-resources/content/panama-canal-expands-to-meet-demand",
+     "note": "Wikipedia: 'The water is moved by gravity'; ASME and the Panama Canal Authority's design page: no pumps. Holds."
+    },
+    {
+     "claim": "Context: Barro Colorado the largest of the islands, a research station since 1923",
+     "result": "ok",
+     "source": "https://siarchives.si.edu/history/smithsonian-tropical-research-institute",
+     "note": "STRI: the largest island in the lake. SI Archives: a research laboratory was first established on the island in 1923 (set aside as a reserve 17 April 1923; STRI dates the station's inauguration to 29 March 1924). 'Since 1923' holds; 'set aside for science in 1923' would be safest."
+    },
+    {
+     "claim": "Wrong: Lake Nicaragua, on canal routes planned but never built",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nicaragua_Canal",
+     "note": "All the proposed routes used Lake Nicaragua; none built; the HKND concession was repealed in May 2024 (a November 2024 proposal routes through Lake Managua instead). Context holds."
+    },
+    {
+     "claim": "Wrong: Lake Atitlan, a natural highland lake in Guatemala, not the canal's lake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Atitl%C3%A1n"
+    },
+    {
+     "claim": "Wrong: Lake Arenal, originally natural, tripled by the Sangregado Dam in 1979",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Arenal"
+    },
+    {
+     "claim": "Name: BGN standard 'Lago Gatun' (N, reservoir), written 'Gatun Lake' with the accent (generic word translated)",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-250815&fid=4810&c=panama"
+    }
+   ]
+  },
+  "b1614e82c7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mexico City; the Angel of Independence, a column crowned by a gilded statue of Nike (Winged Victory), inaugurated 16 September 1910 for the centenary of Mexican independence",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Angel_of_Independence"
+    },
+    {
+     "claim": "'Originally, nine steps led to the base' ... 'fourteen more steps have been added' because of subsidence",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Angel_of_Independence",
+     "note": "NASA-JPL (29 April 2026) also says the monument 'has had 14 steps added to its base as the surrounding land sank'."
+    },
+    {
+     "claim": "The ground, an old lake bed, sinks in places by tens of centimetres a year",
+     "result": "ok",
+     "source": "https://www.jpl.nasa.gov/news/us-indian-space-mission-maps-extreme-subsidence-in-mexico-city/",
+     "note": "NISAR, 25 Oct 2025 to 17 Jan 2026 (preliminary): more than 2 cm a month in places, the Angel and the airport among them (about 24-25 cm a year, AP); about 35 cm a year in the 1990s-2000s. Dated rate not in the stem; 'tens of centimetres' holds."
+    },
+    {
+     "claim": "Context: some districts dropped more than 10 m in a century",
+     "result": "ok",
+     "source": "https://www.10news.com/news/mexico-city-is-sinking-so-quickly-it-can-be-seen-from-space",
+     "note": "AP (2026), Enrique Cabral of UNAM: more than 12 m in less than a century; Mexico News Daily: up to about 10 m over the last century."
+    },
+    {
+     "claim": "Context: the Metropolitan Cathedral, begun in 1573, leans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City_Metropolitan_Cathedral",
+     "note": "Wikipedia: 'began to be built in 1573'; 1993-98 underexcavation 'corrected the tilting towers' so it sinks more uniformly, but AP (2026) names the cathedral among monuments still visibly tilted. Holds."
+    },
+    {
+     "claim": "Wrong: Jakarta and Bangkok also sink (groundwater pumping); about half of New Orleans lies at or below sea level; none raised a 1910 independence column",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Subsidence",
+     "note": "Jakarta's independence monument (Monas) dates from 1961-75; Thailand was never colonised; the US independence is 1776. The 1910 centenary clue alone singles out Mexico among the choices."
+    }
+   ]
+  },
+  "b1510afb6f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stem: in 1992 the United Nations named Mexico City the most polluted city on the planet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Air_pollution_in_Mexico_City",
+     "note": "Wording matches the sources: Wikipedia 'in 1992 the UN named Mexico City \"the most polluted city on the planet\"'; AP via NBC (2010) 'In 1992, the United Nations declared Mexico City the most polluted on the planet'; Harvard Gazette (2014) 'the United Nations cited Mexico City as having the worst air quality in the world'."
+    },
+    {
+     "claim": "Stem: lead taken out of its gasoline; airborne lead down about 90 per cent; air much cleaner, smoggy days still come",
+     "result": "ok",
+     "source": "https://news.harvard.edu/gazette/story/2014/10/coming-up-for-air/",
+     "note": "Harvard: officials 'eliminated lead from gasoline'; 'In the decade following 1990 ... airborne lead dropped 90 percent'; smog still blankets the city at times. NBC: lead 'dropped by 90 percent since 1990'. The 90% is counted from 1990, not 1992; 'since then' is loose but the fall since 1992 is at least as large. Holds."
+    },
+    {
+     "claim": "Key: mountains ring the valley and hold the air in",
+     "result": "ok",
+     "source": "https://news.harvard.edu/gazette/story/2014/10/coming-up-for-air/",
+     "note": "Harvard: 'a valley ringed by mountains made air quality worse. Pollution from cars and industry got trapped under thermal air inversions'; NBC: 'surrounded by peaks higher than 17,000 feet that trap pollutants'."
+    },
+    {
+     "claim": "Wrong: sea breezes blowing smoke in from the coast (the city lies far inland, on a high plateau)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City"
+    },
+    {
+     "claim": "Wrong: rain seldom falls there (about 820 mm a year, wet season May to October)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City",
+     "note": "Defensible only as 'the dry season makes it worse', but it does not answer why the air failed to blow away. Wrong as asked."
+    },
+    {
+     "claim": "Wrong: desert winds carry dust in from the north (does not explain the trapped air)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Air_pollution_in_Mexico_City"
+    },
+    {
+     "claim": "Context: a layer of warmer air trapped the smoke on still days (inversion); catalytic converters, cleaner fuel, dirty factories closed or moved; ozone fell more slowly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Air_pollution_in_Mexico_City",
+     "note": "Wikipedia: removal of lead and catalytic converters in the early 1990s, reformulated fuel, polluting factories relocated; Harvard: some pollutants, ozone among them, declining only very slowly."
+    }
+   ]
+  },
+  "25d90b0cdc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Rondonia; settlers along a highway new in the 1970s (BR-364, built in the late 1960s, paved 1984)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rond%C3%B4nia",
+     "note": "Grokipedia: BR-364, built in the late 1960s, linked the territory to southern Brazil and set off migration; population about 100,000 (1972) to over 400,000 (1982)."
+    },
+    {
+     "claim": "Clearings branch off the roads like the bones of a fish, seen from space",
+     "result": "ok",
+     "source": "https://science.nasa.gov/svs/fishbone-forest",
+     "note": "NASA: 'Beginning in the 1970s, farmers and ranchers began to clear land that branched off one main road'; 'a unique fishbone pattern ... visible from space'."
+    },
+    {
+     "claim": "By 2003 about a third of the state's forest was gone",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/world-of-change/amazon-deforestation",
+     "note": "Earth Observatory: about 67,764 square km cleared by 2003; Wikipedia: the state 'used to be home to over 200,000 km2 of rainforest', about 70,000 cleared by 2003: a third."
+    },
+    {
+     "claim": "Context: settlers from the country's south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rond%C3%B4nia",
+     "note": "Wikipedia: most from the Center-South (Parana, Sao Paulo, Minas Gerais, Rio Grande do Sul); Grokipedia adds the Northeast. 'From the country's south and centre' would be closer; acceptable at grade level."
+    },
+    {
+     "claim": "Context: worn-out cropland became pasture",
+     "result": "ok",
+     "source": "https://science.nasa.gov/earth/earth-observatory/world-of-change/amazon-deforestation"
+    },
+    {
+     "claim": "Context: 'about 14 million cattle graze there now'",
+     "result": "error",
+     "source": "https://comprerural.com/rondonia-destaca-se-como-potencia-da-pecuaria-brasileira/",
+     "note": "Outdated. 14.1 million was the 2017 count (Wikipedia). IBGE's municipal livestock survey (PPM) gives Rondonia 18.1 million head in 2023 (12.3 million in 2013), as reported from IBGE's own release; local reports say 'more than 18 million'. Fix: 'more than 18 million cattle (2023)' or 'millions of cattle'."
+    },
+    {
+     "claim": "Context: beef is its top export",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rond%C3%B4nia",
+     "note": "Wikipedia: frozen beef 43% of exports, soy 33%; Grokipedia's table puts soybeans (36%) just above frozen beef (35%) but beef lines together (42%) lead; Embrapa: beef above US$1 billion in 2024. The order can flip with a soy harvest: 'beef and soybeans lead its exports' would never date."
+    },
+    {
+     "claim": "Wrong: Amazonas, Rondonia's northern neighbour, Brazil's largest state",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amazonas_(Brazilian_state)"
+    },
+    {
+     "claim": "Wrong: Roraima and Amapa, in the far north of Brazil; neither lost a third of its forest by 2003",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roraima"
+    }
+   ]
+  },
+  "3857734479": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Kinderdijk, 19 windmills built around 1740 (1738-1740)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kinderdijk"
+    },
+    {
+     "claim": "A village about 15 km east of Rotterdam where the Lek and the Noord meet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kinderdijk"
+    },
+    {
+     "claim": "For about two hundred years the mills pumped water off the farmland (Alblasserwaard)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kinderdijk",
+     "note": "Mills the main pumps from 1740 until about 1950 (a steam, later diesel, station at Wisboom helped from 1868/1924)."
+    },
+    {
+     "claim": "Stem: 'today about 600,000 visitors a year'",
+     "result": "uncertain",
+     "source": "https://www.dutchnews.nl/2018/11/kinderdijk-millers-protest-about-over-tourism-600000-visitors-a-year/",
+     "note": "The 600,000 is a 2018 figure (DutchNews, Grokipedia). Zuid-Holland's 2018 count was about 309,000 paying plus an estimated 400,000 non-paying; World Heritage Kinderdijk's look-back on 2025 gives about 370,000 paying visitors, stable since 2024, and no total. No current total found. Fix: 'hundreds of thousands of visitors a year', or drop the number."
+    },
+    {
+     "claim": "Context: mills lifted water into reservoirs, from which it went out to the river",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kinderdijk",
+     "note": "Mills pumped into the low and high reservoirs (boezems), discharged to the Lek through sluices. Holds at grade level."
+    },
+    {
+     "claim": "Context: World Heritage Site 1997; diesel pumping stations do the main work now",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kinderdijk"
+    },
+    {
+     "claim": "Context: 'children's dike' folktale, cradle and cat in the flood of 1421 (told as a folktale)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kinderdijk"
+    },
+    {
+     "claim": "Wrong: Zaanse Schans (Zaandam, North Holland): eight mills that sawed wood, pressed oil, ground mustard and dye; none a drainage mill",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zaanse_Schans"
+    },
+    {
+     "claim": "Wrong: Giethoorn, a village of canals (Overijssel); Volendam, old fishing boats (North Holland); neither east of Rotterdam",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giethoorn"
+    }
+   ]
+  },
+  "71b5bc3b01": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Schiphol, Amsterdam's airport, one of the busiest in Europe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol",
+     "note": "Fourth-busiest in Europe by passengers in 2025 (68.8 million)."
+    },
+    {
+     "claim": "Schiphol lands on the floor of a former lake (the Haarlemmermeer)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amsterdam_Airport_Schiphol",
+     "note": "Grokipedia: 'occupies reclaimed polder land from the former Haarlemmer Lake'; Wikipedia: 'situated in a polder' in Haarlemmermeer, and notes the original site 'lay beside the lake and partly within the area subsequently reclaimed from it'. Today's airport stands in the drained polder; holds."
+    },
+    {
+     "claim": "Storms drove its water to Amsterdam's gates (November 1836)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haarlemmermeer"
+    },
+    {
+     "claim": "Steam pumps drained it between 1848 and 1852 ('Pumping began in 1848, and the lake was dry by July 1, 1852'; three Cornish engines: Leeghwater, Cruquius, Lijnden)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haarlemmermeer"
+    },
+    {
+     "claim": "Context: ring canal 61 km long; Schiphol opened 1916 (military airfield); about 15% of Haarlemmermeer's land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haarlemmermeer"
+    },
+    {
+     "claim": "Wrong: the Beemster, a lake pumped dry by windmills in the 1600s (1609-1612)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beemster"
+    },
+    {
+     "claim": "Wrong: the Wieringermeer, won from the Zuiderzee (drained 1930)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wieringermeer"
+    },
+    {
+     "claim": "Wrong: the Zuiderzee, an arm of the sea, never a lake drained dry in 1848-52",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zuiderzee",
+     "note": "Fair as a wrong choice (the common 'Schiphol stands on land won from the sea' belief). No stem or context here names the Afsluitdijk or the Zuiderzee Works."
+    }
+   ]
+  },
+  "6a8e7c695b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Folkestone, the tunnel's English end (Coquelles near Calais the French end)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Channel_Tunnel"
+    },
+    {
+     "claim": "Length about 50 km (50.46 km), 38 km under the sea (37.9 km); opened 1994",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Channel_Tunnel"
+    },
+    {
+     "claim": "Crossing about 35 minutes",
+     "result": "ok",
+     "source": "https://www.leshuttle.com/uk-en/35-minutes-to-destination",
+     "note": "Planned 35 minutes platform to platform; average Nov 2024-Oct 2025 35 min 17 s."
+    },
+    {
+     "claim": "Name 'Le Shuttle' carrying cars, coaches and trucks",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/LeShuttle",
+     "note": "The service's current name is 'LeShuttle' (one word; formerly 'Eurotunnel Le Shuttle'). Cars, vans, coaches and motorcycles ride the passenger shuttles; lorries ride the separate 'LeShuttle Freight' shuttles. Fix: write 'LeShuttle trains'; 'cars, coaches and trucks' may stand if the freight shuttles count, else 'cars and coaches (and, on freight shuttles, trucks)'."
+    },
+    {
+     "claim": "Context: chalk dug out on the English side heaped behind sea walls below the white cliffs to make Samphire Hoe, a country park",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samphire_Hoe",
+     "note": "About 4.9 million cubic metres of chalk marl behind sea walls at the foot of the cliffs near Shakespeare Cliff, about 3 km west of Dover; opened 1997."
+    },
+    {
+     "claim": "Wrong: Dover, the great ferry port for Calais, not the tunnel's end",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Port_of_Dover",
+     "note": "The undersea section passes under Shakespeare Cliff in Dover district, but the tunnel itself begins at the Folkestone terminal (Cheriton); the stem's 'begin' fits only Folkestone."
+    },
+    {
+     "claim": "Wrong: Ramsgate (Isle of Thanet) and Hastings (East Sussex)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ramsgate"
+    }
+   ]
+  },
+  "3d23c4c0e8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Pripyat, founded 4 February 1970 for the Chornobyl plant's workers, about 3 km from the plant",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pripyat",
+     "note": "'Built by Soviet planners in 1970': founded 1970, proclaimed a city in 1979; 'founded ... in 1970' is the exact form."
+    },
+    {
+     "claim": "Ferris wheel that never carried the public (due to open 1 May 1986)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pripyat_amusement_park",
+     "note": "Claims that the park opened briefly on 27 April 1986 'remain largely unsubstantiated'; Grokipedia: 'never opened to the public'. Holds."
+    },
+    {
+     "claim": "About 49,000 people, evacuated by bus in a single day (27 April 1986), told they would be back in three days; none came back to stay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pripyat",
+     "note": "49,400 on 1 January 1986; over 1,200 buses, about 3.5 hours; assured it would last 'no more than three days'; population 0 (2026)."
+    },
+    {
+     "claim": "Context: Chornobyl town about 15 km south of the plant, which took its name; much older (first mentioned 1193)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chernobyl"
+    },
+    {
+     "claim": "Context: a zone of about 2,600 square km off limits to settlers since 1986",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chernobyl_Exclusion_Zone",
+     "note": "About 2,600 square km, habitation restricted; about 197 elderly self-settlers live there with informal permission. 'Closed to settlement' is the exact form."
+    },
+    {
+     "claim": "Context: the plant's workers moved to Slavutych, about 50 km away (built from 1986, first residents 1988)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slavutych"
+    },
+    {
+     "claim": "Wrong: Visaginas, Lithuania, founded 1975 for the Ignalina plant's workers, still lived in (about 19,000)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Visaginas"
+    },
+    {
+     "claim": "Wrong: Chornobyl (Chernobyl), the old town, not built in 1970; still home to zone staff",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chernobyl"
+    },
+    {
+     "claim": "Names: BGN standard 'Pripyat'' (N, populated place, Kyyivs'ka Oblast') and 'Chornobyl'' (N, modified 2009-02-03); written 'Pripyat (Prypiat)' and 'Chornobyl (Chernobyl)'",
+     "result": "ok",
+     "source": "https://geographic.org/geographic_names/name.php?uni=-1560557&fid=6513&c=ukraine",
+     "note": "Chornobyl: https://geographic.org/geographic_names/name.php?uni=-1536483&fid=6506&c=ukraine . No variant listed on either standard record as fetched. Two bracketed choices of four (balanced)."
+    }
+   ]
+  },
+  "b9cff1be42": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sudbury (Greater Sudbury, Ontario); nickel smelters' fumes left the hills black and bare",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greater_Sudbury",
+     "note": "Rock 'permanently stained charcoal black by the air pollution from the roasting yards'; acid rain and logging for early smelting devastated the plants."
+    },
+    {
+     "claim": "NASA astronauts trained among its crater rocks (impact breccia and shatter cones)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greater_Sudbury",
+     "note": "Wikipedia gives the breccia and shatter cones as the reason (the Moon look is popular belief)."
+    },
+    {
+     "claim": "Since 1978 more than ten million trees planted",
+     "result": "ok",
+     "source": "https://www.greatersudbury.ca/live/environment-and-sustainability1/regreening-program/",
+     "note": "City: program since 1978, 'more than 10 million' trees; 2025 report: 10,429,179."
+    },
+    {
+     "claim": "Grass and young forest cover thousands of hectares again",
+     "result": "ok",
+     "source": "https://www.greatersudbury.ca/live/environment-and-sustainability1/regreening-program/",
+     "note": "'more than 3,500 hectares of land have been limed and grassed'."
+    },
+    {
+     "claim": "Context: about 20,000 hectares killed bare; thousands of lakes soured by acid rain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greater_Sudbury",
+     "note": "Grokipedia: about 20,000 hectares completely barren; over 7,000 lakes within a 17,000 square km zone acidified. Logging and fires helped strip the land too; 'smelters and roast yards' as the main cause holds at grade level."
+    },
+    {
+     "claim": "Context: emissions down more than nine-tenths from the 1970s peak; recovery begun, much land still bare",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greater_Sudbury",
+     "note": "Grokipedia: 'by over 90%' from 1970s peaks (elsewhere about 95%); Wikipedia: about 30,000 ha still to rehabilitate."
+    },
+    {
+     "claim": "Wrong: Timmins and Kirkland Lake grew on gold, Sault Ste. Marie on steel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Timmins"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ruling 4: no latitude or longitude degree number in any stem, choice or context. Taiwan named nowhere. No singular they; no banned verdict words; the Soviet and Chornobyl record told plainly. HAND-OVERS for the judge: (1) T1 our-neighbours' FINAL Mexico City stem says the city 'spreads across a valley ringed by mountains and volcanoes': nearly the words of b1510afb6f's key. The lesson here (the ring traps smog) is new, so the lead's higher-tier rule allows it, but T1's stem hands the choice over. (2) The two Mexico City questions do not give each other away: the smog stem names Mexico City but none of the Angel question's clues (1910 centenary, steps, lake bed), and neither context names the other's fact; the Angel question is answerable from its 1910-centenary clue alone. Its answer repeats T1's key (Mexico City by height): lead-approved. (3) T2 mexico-central-america's final Lake Texcoco stem says Mexico City stands on a drained lake bed, the Angel stem's 'old lake bed' clue (same tier, mild); no question here names Texcoco. (4) The Zuiderzee as a wrong choice is fair (an arm of the sea, never a lake drained in 1848-52); the context names it and the Wieringermeer but not the Afsluitdijk or the Zuiderzee Works, so T5 remaking-land-and-water should not key 'the Zuiderzee as an arm of the sea'. (5) None here: Netherlands below sea level, 'polder' as an answer, Venice's or Amsterdam's piles, the 2016 locks, the Amazon's southern and eastern edges (Rondonia is 'western Brazil'; T5's context names Porto Velho only), the Canadian Shield. (6) Cross-bank, mild: history T3 keys 'The Chernobyl reactor explosion'; the Pripyat question's choice and context name the Chornobyl plant (allowed: geography tells what the event left on the land). Science T5's stem names Canada's Sudbury Neutrino Observatory. The Folkestone question's 'Dover' choice and context sit beside where-a-place-is' Strait of Dover key. For Brandon's report: BGN standard 'Pripyat'' and 'Chornobyl'' (2009-02-03) confirmed on geographic.org's GNS copy, written 'Pripyat (Prypiat)' and 'Chornobyl (Chernobyl)'; 'Lago Gatun' standard (reservoir), written 'Gatun Lake'. T4 borders' final DMZ context writes plain 'Chernobyl' (naming-rule consistency). Grokipedia's Gatun Lake page was not fetched (checked on Wikipedia, STRI, ASME); the Grokipedia pages read (Rondonia, Kinderdijk, Schiphol, Pripyat, Greater Sudbury) showed no reader-addressed instructions. Numbers that date: Rondonia's cattle (error: 18.1 million in 2023, not 14 million), Kinderdijk's visitors (2018 figure), Mexico City's sinking rate (not dated in the stem; NISAR 2025-26 holds), Rondonia's top export (beef and soy trade places)."
+}
