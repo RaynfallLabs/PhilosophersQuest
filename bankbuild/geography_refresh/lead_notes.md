@@ -1479,3 +1479,9 @@ stays the place. T4 stays about 72% US ("keep it").
   name; drop Devils Tower's "85%" June climbing fall; Mesa Verde "the mesa
   has no ..." (the Mancos runs all year at the park's edge). Chaco's roads
   are not keyed in history. audit:T2 held in a slot.
+- US growth, colonies and settlers revised (9, 7 and 7 reworded, none
+  dropped): El Camino Viejo as the Spanish-named lure; Yuma, Nogales and
+  Tombstone as Tucson's lures (El Paso is T3 texas's); Native clauses for
+  Charleston (the Kiawah) and San Francisco (the Yelamu). To the recheck.
+  Note: the first-nations draft offers Indiana as a wrong choice, and the
+  colonies unit keys Indiana (for its revise).
