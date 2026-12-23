@@ -1274,3 +1274,11 @@ stays the place. T4 stays about 72% US ("keep it").
   as an answer (T1, T3), the Three Gorges stretch (T3 china), Lake Nasser's
   name (T3 maps-that-show-change's Toshka stem), the Renaissance Dam, the
   Fergana Valley, the yakhchals' ice (T5).
+- Highlands fact-check (for the revise): Rwanda's context: two in three
+  households in planned villages (imidugudu, 2022 census); Gangtok faces
+  Kangchenjunga from the south-east; Baguio "chartered as a city in 1909;
+  official Summer Capital until 1976"; Kandy's "last royal capital" in a
+  context repeats T3 south-asia-beyond-india's key (cut it). For Brandon's
+  report: US records "Dārjiling", "Udagamandalām"; Sanaa's conventional form
+  confirmed; Jeddah, Benghazi, Aden are GNS variants standing by the State
+  Department rule.

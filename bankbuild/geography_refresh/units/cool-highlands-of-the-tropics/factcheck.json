@@ -467,7 +467,131 @@
      "note": "'established in 1825 by Captain Frederick Young', Uttarakhand."
     }
    ]
+  },
+  "4129b5274f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Kunming, on the Yunnan-Guizhou Plateau of south-western China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kunming",
+     "note": "Grokipedia: 'within the Yunnan-Guizhou Plateau'; Wikipedia: 'in the middle of the Yunnan-Guizhou Plateau'. The stem rightly does not say Kunming is in the tropics (it lies north of the Tropic of Cancer)."
+    },
+    {
+     "claim": "About 1,890 m up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kunming",
+     "note": "Grokipedia about 1,895 m; Wikipedia 1,900 m."
+    },
+    {
+     "claim": "Known as the City of Eternal Spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kunming",
+     "note": "Wikipedia and Grokipedia. (Da Lat shares the nickname but is not a choice here.)"
+    },
+    {
+     "claim": "Coldest month averages about 9 °C, warmest only about 21 °C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kunming",
+     "note": "Monthly daily mean '9.3 °C in January to 20.7 °C in June'; Grokipedia 'around 9-10 °C' and '20-22 °C'."
+    },
+    {
+     "claim": "Has passed 30 °C only a handful of times",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kunming",
+     "note": "Wikipedia: 'only exceeding 30 °C on a handful of occasions'; Grokipedia: 'rarely exceeding 30 °C'."
+    },
+    {
+     "claim": "Black-headed gulls from Siberia every winter since 1985, about 44,000 in 2021",
+     "result": "ok",
+     "source": "https://news.cgtn.com/news/2021-12-29/Number-of-black-headed-gulls-in-Spring-City-reaches-record-high-16nUjBYLspq/index.html",
+     "note": "CGTN (29 Dec 2021): 'About 44,000 black-headed gulls are wintering in Kunming', counted by the Kunming Ornithological Society; 'a largely migratory bird from the Siberia region'; an annual gathering since the winter of 1985. Dated, so it survives later counts."
+    },
+    {
+     "claim": "Context: capital of Yunnan, on the northern shore of Lake Dian, Yunnan's largest lake, where many gulls winter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kunming",
+     "note": "Wikipedia: on the northern shore of Lake Dian, 'the largest lake in Yunnan'; CGTN: the area around Dianchi Lake holds the largest population of the gulls. The Stone Forest (T5 key) is not named."
+    },
+    {
+     "claim": "Wrong choice / context: Chongqing, one of the 'Three Furnaces' of the Yangtze",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chongqing",
+     "note": "'Known as one of the Three Furnaces of the Yangtze River, along with Wuhan and Nanjing'; about 244 m up."
+    },
+    {
+     "claim": "Context: Chongqing, Guilin and Nanning, all far lower, average July highs of about 33 to 34 °C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Guilin",
+     "note": "Guilin July mean max 32.8 °C (153 m); Nanning 32.8 °C (152 m, https://en.wikipedia.org/wiki/Nanning); Chongqing Shapingba 33.7 °C (Wushan 34.1, Yubei 32.0). 'About 33 to 34' holds."
+    }
+   ]
+  },
+  "76168538b2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Americans who ruled the Philippines began a hill station in 1900 at Kafagway, an Ibaloi village",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baguio",
+     "note": "Wikipedia: 'established as a hill station by the United States in 1900 at the site of an Ibaloi village known as Kafagway'; Grokipedia agrees on 1900. Most physical building came later (Kennon Road, Burnham's 1904-1905 plan), so 'began building ... in 1900' is a little strong; 'set up a hill station in 1900' matches the sources exactly."
+    },
+    {
+     "claim": "About 1,500 m up among the pine-covered ridges of northern Luzon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baguio",
+     "note": "'approximate elevation of 1,500 meters'; 'nestled within the Cordillera Central mountain range in northern Luzon'; 'Luzon tropical pine forests ecoregion'. Grokipedia about 1,540 m."
+    },
+    {
+     "claim": "Its yearly average is below 20 °C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baguio",
+     "note": "Wikipedia table: yearly mean 19.5 °C; Grokipedia 18.3 °C."
+    },
+    {
+     "claim": "In 1909 it was declared the Summer Capital of the Philippines",
+     "result": "uncertain",
+     "source": "https://newsinfo.inquirer.net/563875/how-the-ibaloi-lost-their-land",
+     "note": "Sources disagree. Inquirer: 'In 1909, Baguio was officially declared the summer capital'; Wikipedia: on 1 September 1909 Baguio was 'declared as a chartered city and nicknamed the Summer Capital'. But other sources (search results: Camp John Hay history, a Sunstar series, Inquirer's marker piece) say the Philippine Commission designated it by resolution in 1903, or that its first Baguio session (22 April to 11 June 1904) marked official use as the summer capital; Grokipedia gives no start date. Fix (uncontested facts only): 'In 1909 it became a chartered city, and it was the official Summer Capital of the Philippines until 1976.'"
+    },
+    {
+     "claim": "A title it kept until 1976",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baguio",
+     "note": "Grokipedia: 'long designated the Summer Capital of the Philippines until 1976'; Wikipedia: 'it ceased to be the official Summer Capital of the Philippines in 1976' (the year of PD 940 naming Manila the capital)."
+    },
+    {
+     "claim": "Context: nicknamed the City of Pines, planned by the American architect Daniel Burnham",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baguio",
+     "note": "'City of Pines' (Wikipedia, Grokipedia); Burnham planned the city in 1904-1905 (Wikipedia; Grokipedia: report of July 1905)."
+    },
+    {
+     "claim": "Context: many Ibaloi families lost their grazing land under the new land laws",
+     "result": "ok",
+     "source": "https://newsinfo.inquirer.net/563875/how-the-ibaloi-lost-their-land",
+     "note": "Inquirer: the Ibaloi 'were forced to sell their landholdings' in the way of government sites and 'lost much more land they needed for grazing cattle' after the government required documentary titles; Wikipedia: lands expropriated from 11 November 1901. Plain, attributed by fact, no scorn (stance holds)."
+    },
+    {
+     "claim": "Wrong choice / context: Manila, the capital, on Manila Bay with a tropical monsoon climate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Manila",
+     "note": "'Located on the eastern shore of Manila Bay'; infobox: 'tropical monsoon climate'."
+    },
+    {
+     "claim": "Wrong choice / context: Vigan, a Spanish colonial town on Luzon's west coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vigan",
+     "note": "'on the western coast of the large island of Luzon, facing the South China Sea'; about 69 m; World Heritage 1999."
+    },
+    {
+     "claim": "Wrong choice / context: Davao on the Davao Gulf of Mindanao, averaging about 28 °C",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Davao_City",
+     "note": "'northwestern shore of Davao Gulf', south-eastern Mindanao; Af; annual mean 28.2 °C."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "Totals: 6 ok, 2 error (adcd318ae4 Rwanda context: 'few villages ... own compounds' is out of date, two in three households now live in planned imidugudu villages per the 2022 census; c3485a72a7 Darjiling context: Gangtok faces Kangchenjunga from the south-east, not the east), 1 uncertain (76168538b2 Baguio: the 1909 'declared Summer Capital' date is disputed, 1903/1904 in other sources). Hand-overs checked: no question keys the Ethiopian Highlands (setting only), Kenya on the equator, Eritrea's shape or 1993 independence, Assam's tea, Kangchenjunga's rank, the Stone Forest, Shibam, Ethiopia as coffee's homeland or Shimla; Uganda appears only as Kampala 'just north of the equator' in a context (the-great-lines keys Uganda by Kayabwe). Science's 'air grows cooler with height' is one plain context clause in c1cdc2060c. LANE NOTE for the lead: the Nuwara Eliya context calls Kandy 'the last royal capital of the Sinhalese kings' about 500 m up, which is T3 south-asia-beyond-india's Kandy key and context; suggest 'Kandy, in the warm hills below, stands only about 500 m up'. Fact-sheet slip: F18 says NISR calls Rwanda's density 'one of the highest in Africa'; the NISR page does not (the claim still holds: third in Africa on Wikipedia's list). Rule 4: no latitude or longitude number appears. Taiwan named nowhere; no singular they (every their/them is plural); stance plain on the British, Italian and American builders and on Kenya's settler highlands, with no banned words. FOR BRANDON'S REPORT (names, GNS mirror at geographic.org): Darjeeling's BGN standard is 'Dārjiling' (N), Darjeeling a variant: written Darjiling (Darjeeling); Ooty's is 'Udagamandalām' (N): written Udagamandalam (Ooty); Sanaa is the BGN conventional name (C, PPLC), now confirmed in GNS itself; Jeddah, Benghazi and Aden are GNS variants (standard Jiddah, Banghāzī, ‘Adan) and stand as plain English by the lead's State Department rule (as for Jeddah in sacred-places); Mogadishu is conventional (C). Sources refused: whc.unesco.org (403) for Asmara and Sanaa (UNESCO text taken from search results)."
 }
