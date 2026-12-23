@@ -1322,3 +1322,12 @@ stays the place. T4 stays about 72% US ("keep it").
   the Aral's boats "more than 100 km" from the water; the Gonabad qanat
   "more than 2,000 years". People-change, highlands and peoples to the
   revise.
+- Wonders fact-check (for the revise): Petra's springs were the main supply
+  and the stored floods a reserve (Ortloff 2020): ask how they stored water
+  for the dry months, swap the river lure; the Aswan rapids drowned since
+  1902 (word the lure in the past or swap it); Shibam "five storeys and
+  more"; Bagan's "of brick" too broad (temples of brick; monasteries were
+  timber). No theology question names these sites; history has stems only.
+- how-the-united-states-grew-on-the-map (T4) brief steered off: Puerto Rico
+  and Guam as keys (T1), alaska-and-hawaii's keys, South Pass (T4),
+  lines-on-the-land's keys, texas's, borderlands'; no parallel by number.

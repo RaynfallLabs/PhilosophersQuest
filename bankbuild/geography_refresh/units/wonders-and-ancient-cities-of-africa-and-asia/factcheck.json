@@ -1,0 +1,506 @@
+{
+ "unit": "wonders-and-ancient-cities-of-africa-and-asia",
+ "questions": {
+  "0b91d8e05c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Valley of the Kings lies opposite Luxor (Thebes), on the Nile's west bank",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valley_of_the_Kings ('a wadi sitting on the west bank of the Nile, opposite Thebes (modern-day Luxor)'); https://grokipedia.com/page/Valley_of_the_Kings ('situated on the west bank of the Nile River near Luxor (ancient Thebes)')",
+     "note": ""
+    },
+    {
+     "claim": "Thebes was the capital of the pharaohs at the height of their power and lies under modern Luxor; Karnak and Luxor temples on the east bank beside the Nile",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thebes,_Egypt (capital through 'the entire New Kingdom (c. 1550-1070 BCE)' and much of the Middle Kingdom; 'ancient Thebes corresponds to the modern city of Luxor'; Karnak and Luxor 'on the east bank')",
+     "note": ""
+    },
+    {
+     "claim": "Kings buried there for nearly 500 years; the valley holds 65 known tombs and chambers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valley_of_the_Kings ('a period of nearly 500 years'; 'known to contain 65 tombs and chambers'); https://grokipedia.com/page/Valley_of_the_Kings ('65 principal tombs'; about 500 years c. 1550-1070 BCE)",
+     "note": "The count may grow with new finds; Thutmose II's tomb found in 2025 lies in the Western Wadis west of the main valley (Grokipedia, Wikipedia), so 65 still stands for the valley itself. Grokipedia's lead says 'over 60'; the stem's '65 known tombs and chambers' matches Wikipedia's wording."
+    },
+    {
+     "claim": "Wrong: 'Behind Luxor's temples, on the east bank'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thebes,_Egypt (east bank = the living city and temples; 'the west bank housed the expansive Theban Necropolis')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Beside the pyramids, on the Giza Plateau'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thebes,_Egypt (Thebes 'roughly 500 km south of Cairo')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Far upriver, by the Nile's rapids at Aswan' (Aswan upriver of Luxor; rapids there)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Cataracts_of_the_Nile (First Cataract 'shallow rocky rapids located just south of Aswan'; its site chosen for the Aswan Low Dam and since 1902 submerged under the reservoir's tailwater); https://grokipedia.com/page/Aswan (the cataract 'a stretch of turbulent rapids and boulders that historically impeded navigation')",
+     "note": "Sound as a lure: Aswan is truly upriver (south) of Luxor and the valley is plainly not there. But 'the Nile's rapids' in the present tense is dated: the First Cataract's rapids were drowned by the Aswan dams (Low Dam 1902, then the High Dam); only granite islands remain. Fix: 'Far upriver, near the great dam at Aswan' (or 'at the old First Cataract by Aswan'). The context's 'Aswan stands at the Nile's First Cataract' can stay (Grokipedia's wording) or read 'where the Nile's First Cataract once broke the river'."
+    },
+    {
+     "claim": "Context: the west bank chosen because the west, where the sun sets, was linked with the journey of the dead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_of_the_Kings (the setting sun in the west 'symbolized the journey to the afterlife')",
+     "note": "Told as the Egyptians' own link, which the sources support."
+    },
+    {
+     "claim": "Context: the Giza pyramids near Cairo far to the north are tombs of much older kings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thebes,_Egypt (Thebes about 500 km south of Cairo); Giza's pyramids are Old Kingdom (c. 2560 BC for Khufu), a thousand years before the New Kingdom",
+     "note": ""
+    }
+   ]
+  },
+  "dd4b2a58bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Djenné, Mali; its Great Mosque replastered by the townspeople once a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9 (annual festival; 'Members of Djenné's masons guild direct the work'); https://grokipedia.com/page/Great_Mosque_of_Djenn%C3%A9 (the crépissage, 'held each April, just before the rainy season')",
+     "note": "Festival's name: the crépissage (French 'plastering'), directed by the masons' guild with the imam; the whole town takes part. Still held (AFP/AP reports of thousands taking part in 2024)."
+    },
+    {
+     "claim": "Before the rains come",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Mosque_of_Djenn%C3%A9 ('each April, just before the rainy season'); https://www.arabnews.com/node/2604511/world (replastering 'ahead of the Sahel region's often violent rainy season')",
+     "note": ""
+    },
+    {
+     "claim": "Often called the largest mud-brick building on Earth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Mosque_of_Djenn%C3%A9 ('the largest mud-brick structure in the world'); https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9 ('the largest adobe brick building in the world')",
+     "note": "Hedged 'often called', hook only: good."
+    },
+    {
+     "claim": "Men climb the palm-wood beams; boys mix the mud; women carry water from the river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9 (men 'climb onto the mosque's built-in scaffolding and ladders made of palm wood'; stirring the plaster 'usually falling to young boys who play in the mixture'; 'Women and girls carry water to the pits'); https://grokipedia.com/page/Great_Mosque_of_Djenn%C3%A9 ('Women haul water from the Bani River'); https://artsandculture.google.com/story/gwXRuIzCugSeHg ('the young girls collect the water by the river')",
+     "note": "Sources differ in detail (Arts and Culture: young girls fetch the water, youths run the mud baskets; Grokipedia: men and boys apply the mud). The stem's split matches Wikipedia; 'women and girls carry water' would hold against every source."
+    },
+    {
+     "claim": "In the flood season the town becomes an island reached by causeways",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Djenn%C3%A9 ('during the annual floods becomes an island that is accessed by causeways')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Timbuktu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Djenn%C3%A9 (trade 'in and out of Timbuktu ... passed through Djenné')",
+     "note": "Timbuktu's mud mosques are also replastered (history keys Timbuktu's mosque), but Timbuktu is not an island in flood and its mosques are not the largest mud-brick building, so the stem shuts it out."
+    },
+    {
+     "claim": "Wrong: Gao; Ségou (on the Niger's banks)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gao ('on the left bank of the Niger River', about 320 km east-southeast of Timbuktu); https://grokipedia.com/page/S%C3%A9gou ('located on the right bank of the Niger River')",
+     "note": "Neither becomes an island; neither has the largest mud-brick mosque."
+    },
+    {
+     "claim": "Context: Djenné on the floodplain between the Niger and the Bani; mosque rebuilt 1907 on a platform about 3 m high that keeps it safe when the Bani floods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Djenn%C3%A9 ('on the floodplain between the Niger and Bani rivers at the southern end of the Inland Niger Delta'; the Bani 5 km south of the town); https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9 (platform about 75 m square, about 3 m above the marketplace; 'The platform prevents damage to the mosque when the Bani River floods'; completed 1907)",
+     "note": "The Inner Niger Delta (africas-land-and-waters' key) is rightly not named."
+    },
+    {
+     "claim": "Context: Djenné's traders sent goods north by way of Timbuktu to cross the Sahara",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Djenn%C3%A9 (15th-17th centuries 'much of the trans-Saharan trade in goods such as salt, gold, and slaves' moving in and out of Timbuktu 'passed through Djenné')",
+     "note": ""
+    }
+   ]
+  },
+  "1ebe3137c8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Matmata, a dry hill village of North Africa (southern Tunisia), Amazigh (Berber) pit homes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Matmata,_Tunisia ('a small Berber-speaking town'; residents 'primarily of Amazigh (Berber) descent'; on the Djebel Dahar plateau about 400 m up, about 40 km south-west of Gabès); https://en.wikipedia.org/wiki/Matmata,_Tunisia",
+     "note": ""
+    },
+    {
+     "claim": "A round open pit several metres deep, rooms carved into its walls, cool in summer and warm in winter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Matmata,_Tunisia (central open pit typically 5 to 10 m across and up to 9 m deep; vaulted rooms 'excavated directly into the surrounding walls'; interiors up to 15 C cooler in summer and warmer in winter); https://en.wikipedia.org/wiki/Matmata,_Tunisia (rooms dug as artificial caves around the pit)",
+     "note": ""
+    },
+    {
+     "claim": "One pit home, now a hotel, filmed as the inside of Luke Skywalker's home in the first Star Wars movie",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matmata,_Tunisia (Hotel Sidi Idriss 'used in 1976 as a filming location in Star Wars Episode IV: A New Hope', 'the home of Luke Skywalker, his Aunt Beru Lars and Uncle Owen Lars'); https://grokipedia.com/page/Matmata,_Tunisia (interior of the Lars homestead in A New Hope, 1977)",
+     "note": "Film fame used as a hook only; Tatooine (trivia's key) is not named. Spelled Sidi Driss (Grokipedia) or Sidi Idriss (Wikipedia): both forms are in use."
+    },
+    {
+     "claim": "Wrong: Aït Ben Haddou (Morocco, fortified earthen village on a hill, a film favourite)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/A%C3%AFt_Benhaddou ('a historic ighrem or ksar (fortified village)'; rammed earth, adobe; 'on the slopes of a hill next to the Ounila River'; Lawrence of Arabia, Gladiator and others; no Star Wars)",
+     "note": "Not pit homes; not a Star Wars set."
+    },
+    {
+     "claim": "Wrong: Ghardaïa (hilltop town of the M'zab Valley, Algeria)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gharda%C3%AFa ('a hilltop city amongst four others'; M'zab Valley a World Heritage Site in 1982; capital of Ghardaïa Province, Algeria)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Timimoun (Algerian oasis of red ochre buildings)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Timimoun ('known for the red ochre color of its buildings'; in the Gourara region, Algeria)",
+     "note": "No pit homes."
+    },
+    {
+     "claim": "Context: Hotel Sidi Driss played the inside of Luke Skywalker's home in 1977",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matmata,_Tunisia (filmed 1976; A New Hope released 1977)",
+     "note": "'in 1977' reads as the film's release year; 'in the 1977 film' would be exact."
+    }
+   ]
+  },
+  "0206cc8bfd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Petra, the Nabataeans' city in the desert of Jordan, grew rich on the incense caravan roads from southern Arabia to the Mediterranean",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petra (the Incense Route carried 'frankincense and myrrh from Yemen's Dhofar region northward to Mediterranean outlets like Gaza'); https://en.wikipedia.org/wiki/Petra ('The Nabataeans invested in Petra's proximity to the incense trade routes')",
+     "note": "'The desert of Jordan' does not repeat T1's 'desert valley in southern Jordan' key (T1 keys Petra by the Siq and rose-red stone)."
+    },
+    {
+     "claim": "About 100 to 200 mm of rain a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petra ('around 100-150 mm' in one section, 'approximately 150-200 mm' in another); https://en.wikipedia.org/wiki/Petra ('About 193 mm ... annually')",
+     "note": "Figures vary by source (Oleson, via search, gives about 40 mm at Petra itself and 177 mm higher up at Wadi Musa); the range holds for the valley."
+    },
+    {
+     "claim": "An oasis for perhaps 20,000 people or more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Petra ('peaked at an estimated 20,000 inhabitants'); https://grokipedia.com/page/Petra (20,000-30,000; 30,000-40,000 elsewhere)",
+     "note": ""
+    },
+    {
+     "claim": "Key: 'They caught its flash floods in dams and cisterns' as the answer to 'How did they keep their city supplied with water?'",
+     "result": "error",
+     "source": "https://www.mdpi.com/2073-4441/12/12/3498 (Ortloff, Water 2020: springs 'supplied water channeled and/or piped into the city to provide the main water supply'; dams, cisterns and reservoirs gave 'additional water storage reserves'; Ain Mousa's pipeline about 14 km, about 1,000-4,000 cubic metres a day); https://en.wikipedia.org/wiki/Petra ('controlled these floods by the use of dams, cisterns, and water conduits')",
+     "note": "The flood-catching is true and famous, but the hydraulic study says piped spring water was the city's MAIN supply and the stored floods a reserve; the Siq entrance dam and tunnel turned floods AWAY from the city. The stem's question invites the main-supply reading. Fix: ask 'How did they store enough water to last through the long dry months?' (key unchanged), or 'How did they make the rare rains last all year?'."
+    },
+    {
+     "claim": "Wrong: 'They dug a canal to bring water from the Jordan River'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petra (water from flash floods, rain and a few springs; no canal from the Jordan)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'They hauled it in by camel caravan from distant oases'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petra",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'They drew it from a river that runs there all year'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Petra (Petra 'Enclosed by towering rocks and watered by a perennial stream'); https://www.mdpi.com/2073-4441/12/12/3498 (the spring-fed 'Wadi Mousa River'; Ain Mousa's year-round flow piped into the city as the main supply)",
+     "note": "Defensible: Wikipedia says Petra was 'watered by a perennial stream', and the Ain Mousa spring that fed the city flows all year. Replace with a choice plainly false, e.g. 'They drew it from a broad lake beside the city'."
+    },
+    {
+     "claim": "Context: rain comes in a few winter storms that send flash floods down its valleys",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petra ('mostly in sporadic winter storms that trigger flash floods in the surrounding wadis'); https://en.wikipedia.org/wiki/Petra ('Most rain falls in the winter'; 'The area is visited by flash floods')",
+     "note": ""
+    },
+    {
+     "claim": "Context: dams, channels over 30 km long, hundreds of rock-cut cisterns",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Petra ('Channels, totaling over 30 km in length'; 'hundreds of rock-cut cisterns'; elsewhere 'exceeding 48 kilometers' for the whole network)",
+     "note": "30 km is the channels' total, not one channel's length. Fix: 'channels more than 30 km long in all'."
+    },
+    {
+     "claim": "Context: 'A few springs, piped in through clay pipes, supplied the rest'",
+     "result": "error",
+     "source": "https://www.mdpi.com/2073-4441/12/12/3498 (springs gave 'the main water supply'; storage gave reserves); https://grokipedia.com/page/Petra ('nine natural springs, including Ain Mousa yielding 1,000 to 4,000 cubic meters daily')",
+     "note": "Backwards: the springs were the main supply. Fix: 'Springs, piped in through clay pipes from as far as about 14 km away, gave the city its everyday flow, and the stored floods carried it through the dry months.'"
+    }
+   ]
+  },
+  "72edae45de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Persepolis's palaces stand on a vast terrace partly cut from a mountain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Persepolis (terrace of 125,000 square metres, 'partly artificially constructed and partly cut out of a mountain', 'with its east side leaning on Rahmat Mountain'); https://grokipedia.com/page/Persepolis ('partially carved from the mountainside and partially built up artificially')",
+     "note": ""
+    },
+    {
+     "claim": "Carvings of men from 23 nations of the empire climbing its stairways with gifts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persepolis ('23 delegations from subject satrapies presenting gifts to the king'); https://smarthistory.org/?p=10627 (the Apadana's north and east stairways show representatives of the 23 subject nations)",
+     "note": ""
+    },
+    {
+     "claim": "Open plain below, in south-western Iran",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persepolis ('located in the Marvdasht Plain of Fars Province in southwestern Iran')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'The flat top of a sheer pillar of rock'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Persepolis",
+     "note": "That is Sigiriya's setting (left out of the unit); not Persepolis."
+    },
+    {
+     "claim": "Wrong: 'A ledge cut into the wall of a deep canyon'; 'The rim of an old volcano's crater'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persepolis (a terrace at the foot of Kuh-e Rahmat on the Marvdasht plain)",
+     "note": ""
+    },
+    {
+     "claim": "Context: terrace about 450 m by 300 m, partly cut, partly built up, east side against a mountain at the plain's edge; Takht-e Jamshid, the Throne of Jamshid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persepolis ('approximately 450 by 300 meters', 125,000 square metres; eastern side abuts the mountain; Takht-e Jamshid 'Throne of Jamshid'); https://en.wikipedia.org/wiki/Persepolis",
+     "note": "The mountain is rightly left unnamed as 'Mountain of Mercy' (sacred-places keys Mount Arafat by that name)."
+    }
+   ]
+  },
+  "f09dd55147": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Shibam stands on a rise above the floor of a dry valley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shibam (the town 'more than 6 meters above the surrounding plain', perhaps on old ruins, perhaps a natural spur); https://grokipedia.com/page/Shibam (a rocky rise above the Wadi Hadramaut, a dry valley, which protects it from seasonal floods)",
+     "note": ""
+    },
+    {
+     "claim": "About 500 tower houses of sun-dried mud brick",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shibam ('about 500 of them are tower blocks'); https://grokipedia.com/page/Shibam (about 500; sun-dried mud bricks)",
+     "note": ""
+    },
+    {
+     "claim": "From 5 to 11 storeys high",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Shibam ('rise 5 to 11 stories high'); https://grokipedia.com/page/Shibam ('up to seven stories'); https://dome.mit.edu/handle/1721.3/109390 (four to eight storeys)",
+     "note": "Sources disagree (Wikipedia 5-11, Grokipedia up to 7, MIT 4-8). Fix: 'many of them five storeys and more' (the unit's scope wording), which holds against all."
+    },
+    {
+     "claim": "Nicknamed the Manhattan of the Desert",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shibam (informally the 'Manhattan of the Desert'); https://fr.unesco.org/silkroad/node/573 (called a 'Manhattan' or 'Chicago' of the desert)",
+     "note": "No coiner named; the stem says 'earned it the name', which holds."
+    },
+    {
+     "claim": "Its people keep the walls sound with fresh coats of mud",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shibam (walls need fresh layers of mud against rain and erosion)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Inside an old volcanic crater by the sea' (Aden's setting)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aden (built largely within the rim of an extinct volcanic crater)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'On a high mountain ridge far above the coast'; 'On a sandy coastal plain by the Red Sea'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shibam (in the Wadi Hadramaut, eastern Yemen)",
+     "note": "Sanaa (T3 cool-highlands' key) is neither named nor offered."
+    },
+    {
+     "claim": "Context: ground more than 6 m above the flood-prone floor of the Wadi Hadramawt (Hadhramaut), a great dry valley of eastern Yemen; floods after a cyclone in 2008 brought some buildings down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shibam; https://en.wikipedia.org/wiki/2008_Yemen_cyclone (Deep Depression ARB 02, tracked by the JTWC as Tropical Cyclone 03A; Shibam 'surrounded by floodwaters', some dwellings collapsed)",
+     "note": ""
+    },
+    {
+     "claim": "Context: Aden, Yemen's great southern port, built largely inside the rim of an old volcano",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aden",
+     "note": "Aden is a GNS variant standing by the State Department rule (lead notes)."
+    }
+   ]
+  },
+  "d7f3f82c70": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Derinkuyu; found in 1963 by a man repairing his house who knocked through a basement wall and found a hidden room",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city ('a resident of the area, while renovating his home, knocked through a basement wall' and 'found a mysterious room behind it'); https://grokipedia.com/page/Derinkuyu_underground_city ('broke through a basement wall and exposed a concealed room')",
+     "note": ""
+    },
+    {
+     "claim": "Carved into soft volcanic rock, about 85 m deep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city ('approximately 85 metres'); https://grokipedia.com/page/Derinkuyu_underground_city (volcanic tuff; 'up to 85 meters'; 18 levels, the upper eight open)",
+     "note": ""
+    },
+    {
+     "claim": "Air shafts, stables, round stone doors that roll shut; room for perhaps 20,000 people and their animals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city ('as many as 20,000 people' with livestock; 'large rolling stone doors'; stables; ventilation shafts); https://grokipedia.com/page/Derinkuyu_underground_city ('over 50 principal vertical ventilation shafts'; circular stone doors)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Göreme; Üçhisar; Ürgüp",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/U%C3%A7hisar (no underground city beneath it); https://en.wikipedia.org/wiki/%C3%9Crg%C3%BCp (a base for visiting 'the underground cities', none beneath the town)",
+     "note": "GNS standard 'Üçhisar' (N, Nevşehir; checked at geographic.org), while Turkish usage and Wikipedia write 'Uçhisar': the GNS form stands under Brandon's rule (for Brandon's report)."
+    },
+    {
+     "claim": "Context: the largest yet dug out in Türkiye; stone doors could seal each floor; tunnels about 8 to 9 km long to a second underground city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city ('the largest excavated underground city in Turkey'; each floor could be sealed; linked to Kaymaklı by '8-9 km ... of tunnels'); https://grokipedia.com/page/Derinkuyu_underground_city (passages 'up to 9 kilometers long')",
+     "note": "Kaymaklı rightly left unnamed (no US name record, per lead notes)."
+    },
+    {
+     "claim": "Context: Göreme's rock-cut churches and cave hotels; Üçhisar's rock castle about 60 m high riddled with rooms; Ürgüp's old cave houses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/U%C3%A7hisar ('dominated by a 60-metre-high castle', 'crisscrossed by numerous underground passageways and rooms'); https://en.wikipedia.org/wiki/%C3%9Crg%C3%BCp ('full of old stone houses', many now hotels)",
+     "note": "Wikipedia stresses Ürgüp's old STONE houses; 'old stone and cave houses' would match it better. No balloons (T5's) here: good."
+    }
+   ]
+  },
+  "cf08565b5d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ellora; 34 temples and monasteries cut into a basalt cliff, Buddhist, Hindu and Jain side by side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellora_Caves ('34 rock-cut monasteries and temples'; 12 Buddhist, 17 Hindu, 5 Jain; basalt cliff of the Charanandri Hills); https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora ('the 34 Hindu, Buddhist, and Jain cave temples and monasteries known collectively as the Ellora Caves')",
+     "note": "Wikipedia's Ellora Caves page counts 'over 100 caves', '34 of which are open to the public'. The 34 is the standard count (UNESCO, Grokipedia); 'its 34 great temples and monasteries' would hold against the 100+ figure too."
+    },
+    {
+     "claim": "Kailasa Temple carved downward from the top of the cliff out of one mass of rock; about 200,000 tonnes chipped away by hand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora ('carvers started at the top of the original rock and excavated downward'; from a single rock); https://en.wikipedia.org/wiki/Ellora_Caves (rock removed 'approximately 200,000 t'); https://grokipedia.com/page/Ellora_Caves (about 200,000 tonnes of basalt, hand tools)",
+     "note": "Grokipedia also gives 200,000-400,000 tons elsewhere; 'about 200,000 tonnes' is the common figure."
+    },
+    {
+     "claim": "Wrong: Ajanta (30 Buddhist caves, wall paintings, about 100 km away)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ajanta_Caves (30 rock-cut Buddhist cave monuments; largest surviving body of ancient Indian wall paintings; about 100 km from Ellora)",
+     "note": "Buddhist only: no Hindu or Jain halls, no Kailasa."
+    },
+    {
+     "claim": "Wrong: Elephanta (cave temples on an island in Mumbai Harbour)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elephanta_Caves (seven caves, five Hindu and two Buddhist, hewn from basalt on Elephanta Island in Mumbai Harbour)",
+     "note": "No Jain halls, seven caves, no Kailasa: shut out."
+    },
+    {
+     "claim": "Wrong: Hampi (ruins among granite boulders in Karnataka)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hampi (on the Tungabhadra in Karnataka; Vijayanagara capital 1336-1565; built temples among granite boulders, not rock-cut caves)",
+     "note": ""
+    },
+    {
+     "claim": "Context: Ellora in Maharashtra; Kailasa's sanctuary about 33 m above its court",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora ('The top of the structure over the sanctuary is 32.6 metres (107 ft) above the level of the court below')",
+     "note": ""
+    }
+   ]
+  },
+  "c066c0e374": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Bagan, an old royal capital on a broad dry plain beside a bend of the Ayeyarwady (Irrawaddy) in Burma (Myanmar)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bagan ('situated on a bend of the Ayeyarwady River in Myanmar's central dry zone'; capital of the Pagan Kingdom); https://en.wikipedia.org/wiki/Bagan ('the vast expanse of plains in Upper Burma on the bend of the Irrawaddy river', in the Dry Zone)",
+     "note": "Names: GNS standard 'Pagan' (N; checked at geographic.org, no variant listed); the State Department wrote 'Bagan' (2004 travel sheet: 'Tourist facilities in Rangoon, Bagan, ... and Mandalay', https://webharvest.gov/peth04/20041108142734/http://travel.state.gov/travel/burma.html). Bagan kept as the State Department form (for Brandon's report)."
+    },
+    {
+     "claim": "More than 10,000 Buddhist temples, pagodas and monasteries built over about 250 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bagan ('more than 10,000 Buddhist temples, pagodas and monasteries were constructed in the Bagan plains alone', 'between the 11th and 13th centuries'); https://grokipedia.com/page/Bagan (11th to 13th centuries, over 10,000)",
+     "note": ""
+    },
+    {
+     "claim": "'... of brick'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Bagan ('fired red bricks as the primary material'); search results (NIU SEAsite, Pagan period: palaces and houses of timber and bamboo, almost entirely perished; wooden monastery buildings once filled the ground between the monuments)",
+     "note": "The surviving temples and pagodas are brick, but many of the 10,000 (monastery buildings above all) were timber. Fix: 'mostly of brick', or move it: 'More than 2,000 of their brick temples and pagodas still stand'."
+    },
+    {
+     "claim": "More than 2,000 still stand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bagan ('2229 temples and pagodas remain'; 'over 2,300' elsewhere; nearly 400 temples badly damaged in 2016; major stupas undamaged in the 2025 earthquake); https://grokipedia.com/page/Bagan (UNESCO records 3,595 surviving monuments)",
+     "note": "'More than 2,000' holds against every count and survives a few more losses."
+    },
+    {
+     "claim": "Wrong: Mandalay; Sagaing; Amarapura",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mandalay ('Burma's final royal capital' before 1885; east bank; 'more than 700 pagodas'); https://en.wikipedia.org/wiki/Sagaing (capital 1315-1364 and 1760s; 20 km south-west of Mandalay on the opposite bank; pagodas crowd its hills, no count near 2,000); https://en.wikipedia.org/wiki/Amarapura (capital 1783-1821 and 1842-1859; about 11 km south of Mandalay)",
+     "note": "None has 10,000 built or 2,000+ standing on a plain: shut out."
+    },
+    {
+     "claim": "Context: capital of the Pagan Kingdom; World Heritage Site 2019",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bagan (inscribed 6 July 2019); https://grokipedia.com/page/Bagan",
+     "note": ""
+    },
+    {
+     "claim": "Context: Mandalay, Amarapura and Sagaing stand on the same river upstream, to the north-east",
+     "result": "ok",
+     "source": "Coordinates from Wikipedia: Bagan 21.1725 N 94.8600 E; Mandalay 21.9831 N 96.0844 E; Sagaing 21.8800 N 95.9817 E; Amarapura 21.900 N 96.050 E (https://en.wikipedia.org/wiki/Bagan, /Mandalay, /Sagaing, /Amarapura)",
+     "note": "Worked out: Mandalay lies about 90 km north and 127 km east of Bagan, Sagaing and Amarapura about the same: north-east, and the Ayeyarwady flows down from them to Bagan, so 'upstream' holds."
+    }
+   ]
+  },
+  "7920a9c3d5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mount Merapi's 2010 eruption left ash about 2.5 cm deep on Borobudur; drains clogged; site closed for days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Borobudur (a 2.5 cm ash layer 'covering the reliefs and clogging the drainage-system'; 'The temple complex was closed from 5 to 9 November to clean up the ashfall'); https://grokipedia.com/page/Borobudur ('the 2010 eruptions blanketed the temple in thick ash layers, necessitating large-scale cleanup')",
+     "note": ""
+    },
+    {
+     "claim": "Borobudur: a huge stepped stone temple crowned with bell-shaped stupas, on a hill in a plain of Java ringed by volcanoes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Borobudur ('Each stupa is bell-shaped'; 'built on a natural hill'; 'in an elevated area between twin volcanoes', Sindoro-Sumbing and Merbabu-Merapi; about 28 km west-southwest of Merapi's crater)",
+     "note": "History T4's stem also names Borobudur's bell-shaped stupas (its key is the Buddha inside); nothing history keys is keyed here."
+    },
+    {
+     "claim": "Merapi the most restless of the four",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Merapi ('Indonesia's most consistently active stratovolcano'; summit 2,911 m; 2010 eruption from 26 October into early December)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Merbabu (last erupted 1797)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Merbabu (3,145 m; last eruption 1797; Merapi directly adjacent on its south-east side)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Sumbing (last erupted about 1730)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Sumbing (3,371 m; 'The only report of historical eruptions is from 1730')",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Sindoro (last erupted 1971)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Sindoro (3,153 m; last eruption 'October to November 1971')",
+     "note": ""
+    },
+    {
+     "claim": "Context: Merapi about 2,900 m, among Indonesia's most active volcanoes; Borobudur between two pairs of volcanoes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Merapi (2,911 m); https://en.wikipedia.org/wiki/Borobudur",
+     "note": "Merapi is a wrong choice in T3 southeast-asia (Krakatoa key; its context places Merapi on Java): a different fact, no clash."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Counts: 6 ok, 3 uncertain, 1 error. OVERLAP (grep of data/questions/*.json for Djenn, Ellora, Kailasa, Borobudur, Bagan, Persepolis, Derinkuyu, Shibam, Matmata, Merapi): theology has NO hit on any of them. History: T4 alexander-the-great stem calls Persepolis 'the ceremonial capital of Persia' (key: Thais); T2/T3/T4 Borobudur stems (largest Buddhist temple, two million blocks of volcanic stone, nine platforms, 72 bell-shaped stupas; keys: no mortar, the journey to Nirvana, a seated Buddha); T2 ghana-1957 wrong choice 'It built the great mud mosque at Djenne'. No bank keys Djenné's mosque, Ellora, Kailasa, Bagan, Derinkuyu, Shibam, Matmata or Merapi. Refresh units: T5 regions-at-world-scale has Cappadocia's balloons in a stem (not used here); T3 southeast-asia offers Merapi (wrong choice) and puts Rangoon (Yangon) in the Irrawaddy Delta (not named here); T3 africas-land-and-waters keys the Inner Niger Delta (not named here); T3 cool-highlands keys Sanaa (not named or offered; Aden only in a context); T1 wonders-people-built keys Petra by the Siq and rose-red stone (not used). No hand-over breached. RULES: no latitude or longitude degree number anywhere in the draft; Taiwan named nowhere; no banned stance words; every they/their/them is plural; builders told as great civilizations, no 'primitive' or 'exotic'. NAMES for Brandon's report: GNS standard 'Pagan' (N, no variant) while the State Department wrote 'Bagan' (2004 travel sheet), so Bagan kept; GNS standard 'Djénne' (N; Djenne its plain form), and no State Department form for Djenné was found (searched state.gov; the travel advisory pages refuse automated fetches); the State Department writes 'Timbuktu' (2004 Mali sheet), a GNS variant (standard Tombouctou); GNS standard 'Üçhisar' although Turkish usage and Wikipedia write 'Uçhisar'; Burma (Myanmar), Türkiye (Turkey) as written. The CIA World Factbook's travel pages are retired and could not be read. Djenné festival (for the card): the crépissage (French 'plastering'), each April before the rains, directed by the masons' guild with the imam; the whole town takes part, a race opens it; Djenné sits on the floodplain between the Niger and the Bani, the Bani about 5 km south, and becomes an island reached by causeways in the flood. WebFetch twice reported 'instructions' on Grokipedia pages (Great Mosque of Djenné, Matmata, Shibam) that matched my own prompt's wording, not page text; nothing was followed."
+}
