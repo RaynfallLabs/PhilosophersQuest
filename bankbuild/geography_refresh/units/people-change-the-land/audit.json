@@ -1,0 +1,14 @@
+{
+ "unit": "people-change-the-land",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "f08896e3c9",
+   "rule": 6,
+   "severity": "medium",
+   "what": "Context: 'Since 1986 a zone of about 2,600 square km round the plant has been closed to settlement' never says why (no reactor explosion, no radioactive fallout), and the stem's 'told they would be back in three days' names no one. The framing note asks for the Soviet record at the Chernobyl zone as plain fact.",
+   "fix": "Replace the whole context with: Pripyat (Prypiat) stood beside the Chornobyl (Chernobyl) power plant, which took its name from the much older town of Chornobyl, about 15 km to the south. On 26 April 1986 one of the plant's reactors exploded and scattered radioactive dust over the land around it, and the next day Soviet officials sent buses to carry Pripyat's people away. Since 1986 a zone of about 2,600 square km round the plant has been closed to settlement, trees grow through Pripyat's streets, and the plant's workers moved to Slavutych, a new city built about 50 km away. Visaginas, in Lithuania, was built in 1975 for another nuclear plant's workers, and people still live there."
+  }
+ ],
+ "note": "T2 audit, questions and card read. The Panama dam, Mexico City's sinking and smog, Rondonia, Kinderdijk, the Haarlemmermeer, the Channel Tunnel and Sudbury each say what followed, good and bad, with no alarm and no verdict. One stance gap: the Pripyat context (f08896e3c9) names the closed zone but never says why it is closed, and the stem's 'told they would be back' names no one. The card does say a reactor exploded, but the question and its context, which are what a player meets in the shuffled deck, do not. The fix keeps the key on the place and gives the cause as plain fact. Pripyat (Prypiat) and Chornobyl (Chernobyl) are both BGN-first (facts.md) and balanced, two bracketed of four."
+}

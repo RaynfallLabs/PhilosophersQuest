@@ -1485,3 +1485,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Charleston (the Kiawah) and San Francisco (the Yelamu). To the recheck.
   Note: the first-nations draft offers Indiana as a wrong choice, and the
   colonies unit keys Indiana (for its revise).
+- **T2 audit applied** (24 clean, 1 flagged): people-change-the-land's
+  Pripyat context now says the reactor exploded on 26 April 1986 and Soviet
+  officials sent buses the next day. The audit's note on regions-of-the-
+  world's card naming the regions in the other order is by design: the card
+  gate bars a whole multi-word choice inside a card (tried and reverted;
+  b911 re-gated 3/3, scored, saved). audit:T3 held in a slot.
