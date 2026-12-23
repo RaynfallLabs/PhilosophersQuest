@@ -1251,3 +1251,9 @@ stays the place. T4 stays about 72% US ("keep it").
   of Russia's Pacific Fleet" (the headquarters' move to Fokino in 2012 is
   disputed). Białowieża has no US government form found (for Brandon's
   report).
+- **T3 cool-highlands-of-the-tropics keys:** Addis Ababa, Nairobi, Asmara
+  (its Italian-built centre), Rwanda (a thousand hills), Sanaa, Darjiling
+  (Darjeeling) (the Toy Train), Nuwara Eliya, Kunming (eternal spring),
+  Baguio (the Americans' hill station). For Brandon's report: US records give
+  "Dārjiling" (written Darjiling (Darjeeling)); Sanaa confirmed only from the
+  UK names office's factfile.
