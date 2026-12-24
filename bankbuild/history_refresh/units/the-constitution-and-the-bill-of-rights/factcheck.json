@@ -1,0 +1,507 @@
+{
+ "unit": "the-constitution-and-the-bill-of-rights",
+ "questions": {
+  "f4e4d4437f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Constitution was signed in 1787 (September 17)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitutional_Convention_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "Delegates came from twelve of the states (Rhode Island sent none) and met in Philadelphia from May 25 to September 17: 'a whole summer'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitutional_Convention_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "'No other nation's written constitution has been in use for so long'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Constitution_of_San_Marino",
+     "note": "The usual claim, and most sources make it: Grokipedia's page on the US Constitution ('the world's oldest continuously operating national written constitution'), the US Senate and Wikipedia ('oldest ... written and codified national constitution in force'). But San Marino's written Statutes of 1600 are still in force, and Grokipedia speaks of 'San Marino's claim to the world's oldest written constitution in continuous use'; Wikipedia says that they 'may be the oldest constitution of any existing nation'. The flat 'no other nation's' can be challenged. FIX: drop the superlative: 'The country still lives by it, more than two hundred years later.' Or limit it: 'and no other large nation has kept one written constitution for so long.'"
+    },
+    {
+     "claim": "Wrong choices: 1620, 1865 and 1920 are not the year of the signing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitutional_Convention_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "Context: eleven years after the Declaration of Independence (1776 to 1787)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Context: the highest law of the land (Article VI, 'the supreme Law of the Land')",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Mayflower came in 1620",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayflower",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Civil War ended in 1865",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_Civil_War",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'an amendment gave women the vote in every state in 1920'",
+     "result": "uncertain",
+     "source": "https://www.archives.gov/milestone-documents/19th-amendment",
+     "note": "The year and the amendment (the 19th) are right. But the National Archives' own page says that 'many women remained unable to vote long into the 20th century' because of discriminatory state laws, so 'gave women the vote in every state' says more than it did. FIX: 'and in 1920 an amendment said that no state could keep a woman from voting because she was a woman.' Shorter: 'and an amendment won women the right to vote in 1920.'"
+    }
+   ]
+  },
+  "8f6a25aaf2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: George Washington was elected president of the Convention",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_514525.asp",
+     "note": ""
+    },
+    {
+     "claim": "'Chosen, by every state there': 'unanimously elected by ballot' on May 25, 1787. Seven states made the quorum that day; 'every state there' is true as worded",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/constitutionalconvention-may25.htm",
+     "note": ""
+    },
+    {
+     "claim": "Franklin had looked 'often and often' at the sun behind the president 'without being able to tell whether it was rising or setting', and said at the signing that he knew that it was 'a rising and not a setting Sun'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_917.asp",
+     "note": "Madison's notes, September 17, 1787: as the last members were signing. The stem reports the words without quotation marks and keeps the sense."
+    },
+    {
+     "claim": "Half a sun carved on the back of the chair that Washington sat in",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/assembly-room-furnishings.htm",
+     "note": "The NPS September 17 article calls it an emblem of a half sun; its furnishings page says carved."
+    },
+    {
+     "claim": "Wrong choice Thomas Jefferson: a diplomat in Europe, not at the Convention",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2025/09/09/absent-and-missed-non-attendance-at-the-constitutional-convention/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice John Hancock: governor of Massachusetts, not at the Convention",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2025/09/09/absent-and-missed-non-attendance-at-the-constitutional-convention/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Alexander Hamilton: a delegate, never its president",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/debates_514525.asp",
+     "note": ""
+    },
+    {
+     "claim": "Context: Washington had led the army that won the Revolution",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Washington",
+     "note": ""
+    },
+    {
+     "claim": "Context: Jefferson was in France that summer as American minister (credentials May 1785, left September 1789)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomas_Jefferson",
+     "note": ""
+    },
+    {
+     "claim": "Context: the chair still stands in Independence Hall ('In the front of the room today'; one of two original pieces in the Assembly Room)",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/assembly-room-furnishings.htm",
+     "note": ""
+    }
+   ]
+  },
+  "f7230adab9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: James Madison, 'popularly acclaimed as the Father of the Constitution'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_Madison",
+     "note": ""
+    },
+    {
+     "claim": "Reached Philadelphia days before the meeting was due to begin (due May 14)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Constitutional_Convention_(United_States)",
+     "note": "Grokipedia: May 5. Wikipedia: eleven days early (May 3). 'Days before' is true of both."
+    },
+    {
+     "claim": "Had a plan for a new government worked out (the Virginia Plan)",
+     "result": "ok",
+     "source": "https://constitutioncenter.org/signers/james-madison",
+     "note": ""
+    },
+    {
+     "claim": "Took a seat at the front, never missed a day, wrote down what was said",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/resource/zvesper/preface/",
+     "note": "Madison's own preface: 'a seat in front of the presiding member'; 'I was not absent a single day'."
+    },
+    {
+     "claim": "Wrong choice George Washington: a delegate and the presiding officer; not the note-taker, not called Father of the Constitution",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitutional_Convention_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices John Adams and Thomas Jefferson: both abroad as diplomats",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2025/09/09/absent-and-missed-non-attendance-at-the-constitutional-convention/",
+     "note": ""
+    },
+    {
+     "claim": "Context: his plan gave the meeting its starting point ('the basis for the convention's deliberations')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_Madison",
+     "note": ""
+    },
+    {
+     "claim": "Context: his notes are the best record ('the most detailed record of proceedings')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/James_Madison",
+     "note": ""
+    },
+    {
+     "claim": "Context: he said that it was the work of many, not of one",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Madison/99-02-02-2952",
+     "note": "Letter to William Cogswell, March 10, 1834: 'the work of many heads & many hands'. The page itself came back empty to WebFetch; the letter and the words were confirmed in search results (Founders Online listing, Monticello, the Starting Points journal). The context only paraphrases."
+    },
+    {
+     "claim": "Context: Jefferson wrote the Declaration (its principal author)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomas_Jefferson",
+     "note": ""
+    },
+    {
+     "claim": "Context: Washington is called the Father of His Country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Legacy_of_George_Washington",
+     "note": "Confirmed in search results, with Mount Vernon's encyclopedia."
+    }
+   ]
+  },
+  "98ae6562e5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Constitution begins 'We the People'",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Jacob Shallus, assistant clerk of the Pennsylvania Assembly, which met in Philadelphia, copied it out",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2023/04/12/engrossing-the-constitution-jacob-shallus/",
+     "note": ""
+    },
+    {
+     "claim": "Paid 30 dollars; a (goose) quill pen; four large sheets of parchment (28 3/4 by 23 5/8 inches)",
+     "result": "ok",
+     "source": "https://csac.history.wisc.edu/2023/04/12/engrossing-the-constitution-jacob-shallus/",
+     "note": ""
+    },
+    {
+     "claim": "The four sheets are on show in Washington, D.C. (the National Archives Rotunda; all four since 2003)",
+     "result": "ok",
+     "source": "https://visit.archives.gov/galleries/constitution-united-states",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'When in the Course' and 'We hold these truths': the Declaration's opening and its second paragraph",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Four score and seven': 'Four score and seven years ago' opens Lincoln's Gettysburg Address, November 19, 1863",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gettysburg_Address",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'We the People of the United States', and what the words mean (government exists to serve its citizens)",
+     "result": "ok",
+     "source": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+     "note": ""
+    }
+   ]
+  },
+  "cd324650e6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Congress makes the nation's laws (Article I, Section 1: 'All legislative Powers herein granted')",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Washington raised a national university on January 8, 1790",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/washs01.asp",
+     "note": ""
+    },
+    {
+     "claim": "He asked again in 1796 (December 7), for 'our youth from every quarter'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/washs08.asp",
+     "note": ""
+    },
+    {
+     "claim": "It was never set up; Congress scarcely debated it and did not act",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Washington/05-21-02-0105",
+     "note": "Editorial note, seen in search results: 'was never realized'. The page itself came back empty to WebFetch."
+    },
+    {
+     "claim": "A president cannot pass a law by himself",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the Supreme Court: Article III gives it the judicial power only",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the cabinet: the president's advisory body, with no collective powers of its own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States",
+     "note": "Each member also runs a department, but the cabinet as a body only advises, so the context's 'only gives the president advice' stands."
+    },
+    {
+     "claim": "Wrong choice the state governors: each heads one state and makes no national law",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitution_of_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Context: Congress is the Senate and the House of Representatives",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    }
+   ]
+  },
+  "44651fa697": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the president (Article II, Section 3)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Congress passed the lighthouse law in the summer of 1789 (approved August 7), calling for a lighthouse 'near the entrance of the Chesapeake Bay'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/1st_Congress/1st_Session/Chapter_9",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the governor of Virginia, the Supreme Court and the Speaker have no duty under the Constitution to carry out national laws",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": "The Speaker leads and presides over the House. The act itself leaves the site and the approval of the contracts to the president."
+    },
+    {
+     "claim": "Context quotation: 'take Care that the Laws be faithfully executed'",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Context: President Washington chose the builder (John McComb Jr.)",
+     "result": "ok",
+     "source": "https://allthingsliberty.com/2024/01/illuminating-the-republic-maritime-safety-and-the-federalist-vision-of-empire/",
+     "note": "'Washington chose New York architect John McComb'. The search results also gave Lear's letter to Hamilton of January 11, 1791: Washington decided that the contract should be made with McComb."
+    },
+    {
+     "claim": "Context: the lamps were first lit in 1792 (November 17)",
+     "result": "ok",
+     "source": "https://allthingsliberty.com/2024/01/illuminating-the-republic-maritime-safety-and-the-federalist-vision-of-empire/",
+     "note": ""
+    },
+    {
+     "claim": "Context: Congress makes the laws, the president carries them out, the courts judge by them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constitution_of_the_United_States",
+     "note": ""
+    }
+   ]
+  },
+  "7c6f35af0f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Supreme Court has the last word on what the Constitution means ('final arbiter of the law'; its judgment on a constitutional issue is 'virtually final')",
+     "result": "ok",
+     "source": "https://www.supremecourt.gov/about/constitutional.aspx",
+     "note": "Only an amendment or a later ruling of the Court changes it. None of the other choices can."
+    },
+    {
+     "claim": "Gideon, too poor for a lawyer, was tried in Florida in 1961, and the judge refused him one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gideon_v._Wainwright",
+     "note": ""
+    },
+    {
+     "claim": "He wrote from prison in pencil, on lined prison paper (January 5, 1962)",
+     "result": "ok",
+     "source": "https://prologue.blogs.archives.gov/2016/12/23/featured-document-a-right-to-a-fair-trial",
+     "note": ""
+    },
+    {
+     "claim": "Florida said that the Constitution had not been broken (its lawyer, Bruce Jacob, defended the rule of Betts v. Brady)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gideon_v._Wainwright",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the president, the Senate and the governor of Florida cannot overrule the Court on what the Constitution means",
+     "result": "ok",
+     "source": "https://www.supremecourt.gov/about/constitutional.aspx",
+     "note": ""
+    },
+    {
+     "claim": "Context: all nine judges agreed, in 1963 (March 18)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gideon_v._Wainwright",
+     "note": ""
+    },
+    {
+     "claim": "Context: a state must give a poor person a lawyer in a serious criminal trial",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gideon_v._Wainwright",
+     "note": ""
+    },
+    {
+     "claim": "Context: at the second trial (August 1963), with a lawyer, the jury found him not guilty",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gideon_v._Wainwright",
+     "note": ""
+    }
+   ]
+  },
+  "bc06444c7a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the first ten amendments, ratified December 15, 1791, are the Bill of Rights",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/United_States_Bill_of_Rights",
+     "note": ""
+    },
+    {
+     "claim": "Many opposed the new Constitution, because it 'lacked a bill of rights'",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/bill-of-rights/how-did-it-happen",
+     "note": ""
+    },
+    {
+     "claim": "It held no promise on churches, newspapers and homes; the First, Third and Fourth Amendments added them",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+     "note": "The Constitution of 1787 bars religious tests for office and keeps habeas corpus and juries, but has no guarantee of free worship, a free press or safety in the home."
+    },
+    {
+     "claim": "Some states agreed only on the understanding that amendments would follow (Massachusetts first; Virginia and New York sent lists)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/bill-of-rights/how-did-it-happen",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the Federalist Papers: 85 essays for the Constitution, 1787-1788",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Federalist_Papers",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the Articles of Confederation: the first constitution, replaced by this one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Articles_of_Confederation",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice the Declaration of Independence: 1776, not amendments",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "note": ""
+    },
+    {
+     "claim": "Context: Madison brought a list to Congress in 1789 (June 8); ten became the Bill of Rights in 1791",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/bill-of-rights/how-did-it-happen",
+     "note": ""
+    }
+   ]
+  },
+  "7e411ae158": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: freedom of speech (the armband was 'closely akin to pure speech')",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/393/503",
+     "note": ""
+    },
+    {
+     "claim": "Mary Beth Tinker was 13 and wore a black armband to school in Des Moines, Iowa, on December 16, 1965",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tinker_v._Des_Moines_Independent_Community_School_District",
+     "note": ""
+    },
+    {
+     "claim": "To mourn the dead of the war",
+     "result": "ok",
+     "source": "https://edweek.org/policy-politics/landmark-case-on-student-free-speech-still-resonates-50-years-later/2019/02",
+     "note": "'a silent protest of the war but also to mourn those who had died and to support a Christmas truce'. The stem gives both the mourning and the protest."
+    },
+    {
+     "claim": "The school had banned armbands and sent her home ('all sent home and suspended')",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/393/503",
+     "note": "The city's principals adopted the ban on December 14."
+    },
+    {
+     "claim": "The Supreme Court ruled in 1969 (February 24, 7 to 2) that the First Amendment protected her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tinker_v._Des_Moines_Independent_Community_School_District",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices religion, the press and assembly: real First Amendment freedoms, but the Court decided the case on speech",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/393/503",
+     "note": ""
+    },
+    {
+     "claim": "Context: the First Amendment also protects religion, the press, peaceful assembly and petition",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 1 uncertain, 0 errors. Every key and every wrong choice holds. The one uncertain question (1787) turns on two side claims, not on its key: the superlative 'no other nation's written constitution' (San Marino's Statutes of 1600 have a rival claim) and 'gave women the vote in every state' in 1920. Two Founders Online pages (Madison to Cogswell, 1834; Washington's 1796 address) came back empty to WebFetch and were confirmed only through search results; the questions paraphrase them and quote nothing from them that is not sourced elsewhere."
+}

@@ -149,3 +149,5 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 ## Rulings during the build
 - `the-ancient-greeks`: the city-state and democracy questions stay as core facts every kid
   should know; mark each as a twin of the philosophy stem that gives it.
+- `jamestown-and-plymouth`: add the tenth question the judge drafted, why the Pilgrims came
+  (to worship God in their own way): a core fact. Take it out of the Mayflower stem then.

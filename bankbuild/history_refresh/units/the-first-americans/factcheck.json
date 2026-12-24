@@ -1,0 +1,376 @@
+{
+ "unit": "the-first-americans",
+ "questions": {
+  "2eb7554cbc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Bering Strait about 50 miles wide, between Asia and Alaska",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bering_Strait",
+     "note": "51 miles (82 km) at its narrowest; the same page also gives 53 (85 km). 'About 50' holds."
+    },
+    {
+     "claim": "Key: the sea was lower and dry land joined the two; the first people came that way in the last Ice Age",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beringia",
+     "note": "The Park Service agrees (https://www.nps.gov/subjects/beringia/about.htm), and calls the land bridge theory still 'viable' (https://www.nps.gov/bela/learn/historyculture/other-migration-theories.htm). The stem says 'scientists think' and 'many of them', which is right."
+    },
+    {
+     "claim": "Wrong choice: a bridge of sea ice",
+     "result": "ok",
+     "source": "https://www.usgs.gov/publications/ice-and-ocean-constraints-early-human-migrations-north-america-along-pacific-coast",
+     "note": "Wrong for the crossing from Asia. A 2023 paper (Praetorius and others) suggests that people may have traveled on winter sea ice, but down the Pacific coast of North America, and as a model without direct evidence. The strait can be crossed on foot on ice today (https://en.wikipedia.org/wiki/Bering_Strait), so the card should say plainly that it was land."
+    },
+    {
+     "claim": "Wrong choices: the lands had not drifted apart; the water was shallow enough to wade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bering_Strait",
+     "note": "The rising sea drowned the land about 11,000 years ago; the strait is about 50 meters deep on average, and the bed was exposed, not shallow."
+    },
+    {
+     "claim": "Context: sea hundreds of feet lower; ice sheets held the water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beringia",
+     "note": "120 to 130 meters (about 390 to 430 feet) by Grokipedia; 'up to 300 feet' by the Park Service. 'Hundreds of feet' covers both."
+    },
+    {
+     "claim": "Context: up to 1,000 miles wide, no great ice sheet on it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beringia",
+     "note": "'Roughly 1,000 miles north to south'; 'remained ice-free due to its arid, continental climate'. The Park Service says 'more than one thousand miles'."
+    },
+    {
+     "claim": "Context: some may have come by boat; the date is still argued",
+     "result": "ok",
+     "source": "https://www.nps.gov/bela/learn/historyculture/other-migration-theories.htm",
+     "note": "'Also along the coast by boat'; 'Evidence is still sparse and often conflicting'."
+    }
+   ]
+  },
+  "a0f7ef7d7c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Elm bark houses in New York, some 200 feet long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iroquois",
+     "note": "'30 to over 200 feet'; 'overlapping sheets of elm or hickory bark'."
+    },
+    {
+     "claim": "As many as twenty families under one roof",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Longhouses_of_the_Indigenous_peoples_of_North_America",
+     "note": "'Up to twenty or more families'."
+    },
+    {
+     "claim": "Haudenosaunee means 'people of the longhouse'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iroquois",
+     "note": "Wikipedia gives 'those who build the longhouse' (https://en.wikipedia.org/wiki/Iroquois). Both renderings are in use."
+    },
+    {
+     "claim": "Key: the Iroquois, the name the French used",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iroquois",
+     "note": "'A French adaptation of an Algonquian-language exonym'. Wikipedia: 'known by the French ... as the Iroquois League'."
+    },
+    {
+     "claim": "Wrong choice: the Huron",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wyandot_people",
+     "note": "They too lived in bark longhouses, but in Ontario, and they call themselves Wendat. New York and the name Haudenosaunee rule them out."
+    },
+    {
+     "claim": "Wrong choices: the Sioux, the Cherokee",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cherokee",
+     "note": "The Sioux were Plains and upper Mississippi peoples (https://grokipedia.com/page/Sioux); the Cherokee lived in the southern Appalachians."
+    },
+    {
+     "claim": "Context: kin through their mothers; a man moved into his wife's longhouse; fires down the middle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iroquois",
+     "note": "'A young couple lived in the longhouse of the wife's family'; Grokipedia: 'a central aisle containing 5-20 hearths', 'matrilocal residences'."
+    },
+    {
+     "claim": "Context: Huron and Sioux are French names too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wyandot_people",
+     "note": "Huron from French 'hure'; Sioux is a French shortening of an Ojibwe word (https://grokipedia.com/page/Sioux), just as Iroquois is a French form of a native word."
+    }
+   ]
+  },
+  "380bdf59cc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The five nations, side by side in New York, had raided and fought one another",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iroquois",
+     "note": "'Had previously fought, raided, and feuded among each other'."
+    },
+    {
+     "claim": "Hiawatha, a fine speaker, and the Peacemaker won the five over",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hiawatha",
+     "note": "'Persuasive orator'. The Confederacy's own page has the two teaching the laws of peace together (https://haudenosauneeconfederacy.com/confederacys-creation)."
+    },
+    {
+     "claim": "Key: one league, with a council of chiefs from all five",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hiawatha",
+     "note": "A Grand Council of 50 chiefs."
+    },
+    {
+     "claim": "Wrong choices: one kingdom, one great town, one ball game",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Law_of_Peace",
+     "note": "No king, each nation kept its own council and lands. No account of the league's founding that was read has a ball game as the plan."
+    },
+    {
+     "claim": "Context: weapons buried under a tall pine, told as the story",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iroquois",
+     "note": "'Weapons of war are buried under the tree'; the tree is the white pine (https://en.wikipedia.org/wiki/Great_Law_of_Peace)."
+    },
+    {
+     "claim": "Context: the leading women of the clans chose the chiefs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iroquois",
+     "note": "'The members of the Grand Council of Chiefs were chosen by the mothers of each clan.'"
+    },
+    {
+     "claim": "Context: date unknown, many scholars say the 1400s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iroquois",
+     "note": "'About 1450' for many archaeologists; Grokipedia (Hiawatha) 1400 to 1450; the Canadian Encyclopedia late 1400s. Others argue for 1142. The hedge is right."
+    }
+   ]
+  },
+  "28c4ab6f80": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Coronado led Spanish soldiers onto the Great Plains in 1541",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_V%C3%A1zquez_de_Coronado",
+     "note": "Spring 1541. Most of his force were native Mexican allies, but the stem does not say otherwise."
+    },
+    {
+     "claim": "He met bison hunters in hide tents who followed the herds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_V%C3%A1zquez_de_Coronado",
+     "note": "The Querechos, nomads of the Texas panhandle, and then the Teyas."
+    },
+    {
+     "claim": "Key: dogs",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/50448/pg50448-images.html",
+     "note": "Three documents of the expedition say so: Coronado's letter, the Relacion Postrera de Sivola and the Relacion del Suceso."
+    },
+    {
+     "claim": "Quotation: 'They have dogs which they load, which carry their tents and poles and belongings.'",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/50448/pg50448-images.html",
+     "note": "Word for word in Winship's translation of Coronado's letter to the king, October 20, 1541."
+    },
+    {
+     "claim": "Context: the ends of the poles dragged behind each dog",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/50448/pg50448-images.html",
+     "note": "Relacion Postrera: 'they have the sticks of their houses dragging along'. Also https://grokipedia.com/page/Travois."
+    },
+    {
+     "claim": "Wrong choices and context: no one on the Plains kept horses, oxen or donkeys yet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Plains_Indians",
+     "note": "True of the peoples of the Plains, who got horses later, from the Spanish in New Mexico. Optional: Coronado's own army rode horses there that year, so 'None of the Plains peoples kept...' is tighter than 'No one on the Plains'."
+    }
+   ]
+  },
+  "6ae59707b2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tlingit and Haida carvers, Pacific coast of Alaska and Canada, single cedar logs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Totem_pole",
+     "note": "'Carved from single cedar logs'. Haida: Haida Gwaii and southeast Alaska (https://grokipedia.com/page/Haida_people); Tlingit: southeast Alaska (https://grokipedia.com/page/Tlingit)."
+    },
+    {
+     "claim": "Ravens, bears and whales",
+     "result": "ok",
+     "source": "https://indigenousfoundations.arts.ubc.ca/totem_poles/",
+     "note": "Raven, grizzly bear and killer whale are all listed as common crests."
+    },
+    {
+     "claim": "Some stood 60 feet tall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Totem_pole",
+     "note": "Ordinary house poles were 20 to 40 feet, mortuary poles 50 to 70; Grokipedia has house poles 'often' 18 to 30 meters. 'Some' is right."
+    },
+    {
+     "claim": "Key: the history of one family or clan",
+     "result": "ok",
+     "source": "https://indigenousfoundations.arts.ubc.ca/totem_poles/",
+     "note": "'Most totem poles display beings, or crest animals, marking a family's lineage'; poles commemorate 'ancestry, histories, people, or events'."
+    },
+    {
+     "claim": "Wrong choice: gods that the village prayed to",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Totem_pole",
+     "note": "'Not worshipped or the subject of spiritual practice'."
+    },
+    {
+     "claim": "Wrong choices: animals hunted most; stars",
+     "result": "ok",
+     "source": "https://indigenousfoundations.arts.ubc.ca/totem_poles/",
+     "note": "No source gives either meaning."
+    },
+    {
+     "claim": "Context: crests; some missionaries took the poles for idols; no one prayed to them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Totem_pole",
+     "note": "Missionaries were 'labeling poles as pagan idols'; poles were not 'objects of religious veneration'. UBC agrees. The context's 'most' leaves room for the other beings on poles."
+    }
+   ]
+  },
+  "4a52137295": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ancestral Puebloans at Mesa Verde, Colorado, more than 700 years ago; stone houses in the canyon walls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesa_Verde_National_Park",
+     "note": "About 1190 to 1300; the Park Service says 1180 to 1300 (https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm)."
+    },
+    {
+     "claim": "They grew corn on the flat land above",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesa_Verde_National_Park",
+     "note": "'Mesa-top fields' of maize, beans and squash."
+    },
+    {
+     "claim": "Key: holes for hands and toes, cut in the rock",
+     "result": "ok",
+     "source": "https://tapestry.cyark.org/content/balcony-house/transcripts",
+     "note": "Ranger Drew Reagan: the hand and toe holds are found all over the mesa, linking cliff dwellings to mesa-top villages and farmland. The Park Service's audio tour also has 'hand-and-toe-hold routes, carved into these steep sandstone walls' (https://www.nps.gov/podcasts/podcasts-mtl-audiotour.htm)."
+    },
+    {
+     "claim": "Wrong choices: a wide road along the cliff, baskets on ropes, a rope bridge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesa_Verde_National_Park",
+     "note": "None is named in any source read."
+    },
+    {
+     "claim": "Context: wooden ladders too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesa_Verde_National_Park",
+     "note": "'Wooden ladders and handholds carved into the sandstone' (Cliff Palace). It is right that ladders are in the context and not among the choices."
+    },
+    {
+     "claim": "Context: left in the late 1200s and moved south; ancestors of the Hopi and the Zuni",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mesa_Verde_National_Park",
+     "note": "Last tree cut 1281, last people gone about 1285, to Arizona and New Mexico. Hopi and Zuni: https://grokipedia.com/page/Mesa_Verde_National_Park."
+    }
+   ]
+  },
+  "9ea3f18d86": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cahokia, near the Mississippi, was the biggest city north of Mexico about 900 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cahokia",
+     "note": "'The largest pre-Columbian Native American city north of Mexico'; at its height about 1100 to 1200, on the eastern side of the river."
+    },
+    {
+     "claim": "100 feet high, about as much ground as the Great Pyramid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monks_Mound",
+     "note": "'Roughly the same size at its base as the Great Pyramid'. 13.8 to 15 acres against 13.1, so 'about as much' holds."
+    },
+    {
+     "claim": "Key: piled up earth, one basket at a time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Monks_Mound",
+     "note": "'Layers of basket-transported soil and clay'; 'carried basket by basket'."
+    },
+    {
+     "claim": "Wrong choices: stone blocks, baked bricks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monks_Mound",
+     "note": "'Without stone, mortar, or other binding agents'. Wikipedia notes a mass of stone found deep inside during repairs; that does not make it a stone building. Its 'adobe' means the clay soil, not baked brick."
+    },
+    {
+     "claim": "Wrong choice: a natural hill cut into steps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monks_Mound",
+     "note": "Man-made from the base up."
+    },
+    {
+     "claim": "Context: millions of baskets; flat top with a large wooden building",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Monks_Mound",
+     "note": "About 15 million basket-loads. The building was over 100 feet long (https://en.wikipedia.org/wiki/Monks_Mound)."
+    },
+    {
+     "claim": "Context: more than a hundred smaller mounds; about 80 still stand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cahokia",
+     "note": "About 120 at first, about 80 now. Grokipedia: 'nearly 80 survive', though a later section of it says about 70."
+    }
+   ]
+  },
+  "931195c60d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Lakota and Comanche hunted bison on horseback with bows in the 1800s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Comanche",
+     "note": "Trained horses and short bows. Plains bows were shortened for use on horseback and stayed in use after guns came (https://en.wikipedia.org/wiki/Plains_Indians)."
+    },
+    {
+     "claim": "Key: the first horses of the Plains peoples came from Spanish herds brought by ship",
+     "result": "ok",
+     "source": "https://www.nsf.gov/science-matters/horses-part-indigenous-cultures-longer-western-historians",
+     "note": "'Primarily of Spanish or Iberian heritage'; 'brought on boats by the Spanish'. The study of 2023 in Science: https://www.eurekalert.org/news-releases/984053"
+    },
+    {
+     "claim": "Wrong choice: herds that English settlers brought",
+     "result": "ok",
+     "source": "https://www.nsf.gov/science-matters/horses-part-indigenous-cultures-longer-western-historians",
+     "note": "British horses came later and mixed in; the stem's 'first' rules them out."
+    },
+    {
+     "claim": "Wrong choices: wild herds native to the Plains; herds led from Asia in the Ice Age",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mustang",
+     "note": "The native horses died out; no people had tame horses in the Ice Age. Keep the word 'native': Plains peoples did catch wild horses, but those were of Spanish stock."
+    },
+    {
+     "claim": "Context: horses once ran wild in America and died out thousands of years before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Horses_in_the_United_States",
+     "note": "About 8,000 to 12,000 years ago; perhaps as late as 5,000 to 6,000 by newer finds (https://www.nsf.gov/science-matters/horses-part-indigenous-cultures-longer-western-historians)."
+    },
+    {
+     "claim": "Context: trade and raids spread them north",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Plains_Indians",
+     "note": "'Trading or stealing them from Spanish colonists in New Mexico'."
+    },
+    {
+     "claim": "Context: 'The wild horses called mustangs come mostly from Spanish horses too.'",
+     "result": "error",
+     "source": "https://www.blm.gov/programs/wild-horse-and-burro/about-the-program/myths-and-facts",
+     "note": "Not true of the mustangs of today, and the sentence is in the present tense. The Bureau of Land Management, which looks after them, says that some ancestors came with Europeans in the 1400s and 1500s, but that most western wild horses now 'have far stronger genetic connections to breeds that were released or escaped captivity in the 19th or 20th centuries'. Blood and DNA tests confirm strong Spanish descent in only a few herds, such as the Cerbat and the Pryor Mountain (https://en.wikipedia.org/wiki/Mustang; https://en.wikipedia.org/wiki/Colonial_Spanish_horse). Grokipedia (Mustang) does say 'primary ancestry' is Iberian, chiefly from the mothers' line, so sources differ; the agency and the herd tests are the better evidence. Fix: 'The first mustangs, the wild horses of the West, came from Spanish horses too, and other breeds mixed in later.' Correct F37 in facts.md and keep the old claim off the card."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All eight keys hold and no wrong choice is defensible. One error, in the context of the horse question (mustangs today). Optional: in the Coronado context, 'None of the Plains peoples kept horses' is tighter than 'No one on the Plains', since the Spanish army had horses there. Fact sheet: the Confederacy's own page does not mention a white pine, or that the Peacemaker had trouble speaking (F12, F14), and neither is keyed. The Park Service brochures on Mesa Verde could be read only in search summaries; the hand and toe holds rest on the CyArk and Park Service audio pages."
+}

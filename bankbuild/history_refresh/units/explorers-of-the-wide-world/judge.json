@@ -1,0 +1,157 @@
+{
+ "unit": "explorers-of-the-wide-world",
+ "questions": {
+  "ef74fef9ce": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the wrong choices are close to dead. The stem says that the king 'wanted more than gold', and silver is worth less than gold, so 'Islands with silver mines' rules itself out. 'Whales to hunt for their oil' has no tie to Africa, to gold or to anything a 5th grader has read about these voyages. That leaves the Nile against 'A way to Asia by sea', which is also the only choice that sounds like a king's great plan.",
+     "fix": "Stem: '... King John II, who ruled from 1481, had a bigger plan than gold. What did he send his captains to find?' Keep the key and the Nile. Replace the other two with aims as large as the key, such as 'A shorter road across the Sahara' and 'New homes for Portugal's farmers' (check both against F1's sources). Do not use Prester John, a lost island or land for sugar: John II sought or settled all three."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The reason behind the whole age, that pepper, cinnamon and cloves were worth fortunes, is in no stem and no key of the unit. It stands only in this context. Cooking T1 a7f9bedaac keys the spices for Columbus, so the unit is right not to key them.",
+     "fix": "Keep the context as it is, and put the spice into one stem as setting, for example in f8f0362ab0: '... on across another ocean to India, where the pepper grew.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "f8f0362ab0 says that da Gama sailed round Africa to India, where no captain had gone by sea before, and that hands this key to a player who meets it first.",
+     "fix": "Acceptable between two core facts. No change needed."
+    }
+   ]
+  },
+  "28425e84de": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the odd one out. All three wrong choices put Henry on board (led one, drew maps on one, died on one), and only the key leaves him ashore. The stem points at it twice: the ships went 'by his order', and it asks for his 'own part'. A kid who has never heard of Henry can see that the joke is on the name 'Navigator'.",
+     "fix": "Put the surprise in the stem and key the core fact, with four deeds done on land: 'Prince Henry of Portugal, who died in 1460, hardly ever went to sea. Writers of a later age still named him Henry the Navigator. What had he done to earn the name?' Key 'Paid for voyages down the coast of Africa'. Wrong choices: 'Drawn the first map of the whole world', 'Invented the compass', 'Built a lighthouse to guide ships home'. Do not use his 'school for sailors': many schoolbooks teach that legend as true, so a student could defend it."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The context says that his captains seized Africans and sold them, and is silent about Henry. The writer's own F5 has him watching the captives divided at Lagos in 1444, with a right to one in five.",
+     "fix": "'His captains brought back gold, and they also seized Africans and sold them as slaves in Portugal, and Henry took a share.'"
+    }
+   ]
+  },
+  "f8f0362ab0": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'They sailed down the whole coast of Africa' is wrong, as the fact-checker found. Da Gama is known for swinging far out into the open Atlantic, out of sight of land for about three months.",
+     "fix": "'Four ships left Lisbon in July 1497. They sailed south through the Atlantic, around the southern end of Africa and on across another ocean to India. No captain had ever sailed there from Europe before. Who led them?' Key and choices stand."
+    }
+   ]
+  },
+  "c953b50252": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Left Spain' works against Francis Drake for any kid who knows that he was English, and 27da8dbc1d says so.",
+     "fix": "'Christopher Columbus' in place of Drake would be livelier: he sailed from Spain, and he is the captain whom 5th graders name for everything. Keep Drake in the context."
+    }
+   ]
+  },
+  "55a3262101": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "A 5th grader has not met Majorca.",
+     "fix": "'A map drawn about 1375 on Majorca, an island off Spain, shows ...'. 'About' also meets the fact-checker's note that some scholars date the map to the late 1370s."
+    }
+   ]
+  },
+  "508f03cf5b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Christopher Columbus crossed the Atlantic first' is false, as the fact-checker found, and it contradicts the Leif Erikson question in vikings-knights-and-castles, in this same tier.",
+     "fix": "The rewrite below removes it. If the stem is kept: 'Christopher Columbus crossed the Atlantic before Amerigo Vespucci did, but ...'"
+    },
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The key can be had with no history. The stem says that the land is America, and every 5th grader knows from a map that America is a continent, not a string of islands, not the coast of Asia and not joined to Africa. All three wrong choices are geography that he or she knows to be false, and naming the land for Vespucci tells the reader that the letter was right.",
+     "fix": "Key the plain T1 fact, the man, and keep the word America out of the stem: 'A German mapmaker printed a map of the world in 1507 and gave a name to the great land across the Atlantic. He named it after an Italian who had sailed along its coast, and whose printed letter called it a new continent and not a part of Asia. Who was the Italian?' (Check that the letter sets the land apart from Asia, or say only 'a new continent'.) Choices by surname, all of them Italians who crossed the Atlantic: 'Vespucci', 'Columbus', 'Cabot', 'Verrazzano'. Do not print 'Amerigo' among the choices, since it gives itself away. Put 'Amerigo Vespucci' and 'America' in the context. Philosophy T3 b6d260c76d keys him only as the voyager behind Utopia, which the lane note allows."
+    }
+   ]
+  },
+  "27da8dbc1d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Had him made a knight on the deck' is clumsy to read aloud.",
+     "fix": "'... went aboard Drake's ship and had him knighted on the deck.'"
+    }
+   ]
+  },
+  "652edafece": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem's own order of events gives the answer. The fleets fought, the Spanish 'gave up and turned for home', and dozens of ships 'never got there'. So these ships were lost after the fighting, which rules out 'English guns in the Channel' and 'Fire ships sent in the night', the two wrong choices that students really believe. Only the weather and a chance explosion are left. The key is also the only choice that names two places, and both lie on a road home.",
+     "fix": "Leave out the retreat, so that the guns and the fire ships stay live: 'King Philip II of Spain sent about 130 ships, called the Armada, to conquer England in 1588. The English fought them for more than a week, with guns by day and with burning ships sent in by night, and England was saved. Spain lost dozens of ships in all. What destroyed the most of them?' Key 'Storms on the way home'. Wrong choices: 'Guns of the English ships', 'Burning ships in the night', 'Gunpowder blowing up on board'. Keep Scotland and Ireland for the context."
+    }
+   ]
+  },
+  "9a735b84b3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Leonardo, Luther and Copernicus are each known for something other than a craft, and Leonardo is keyed in d6f89bcc57, so a kid can strike them out one by one.",
+     "fix": "Acceptable, since they are the names of the age that this grade meets. If one is changed, make it another man of the trade: 'William Caxton', who brought printing to England."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The words every 5th grader learns, 'printing press', appear in neither the stem nor the context.",
+     "fix": "Open the context with them: 'Johannes Gutenberg's printing press made whole pages from metal letters that could be used again. He finished his Bible about 1455 ...'"
+    }
+   ]
+  },
+  "d6f89bcc57": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'The most famous picture in the world' is a superlative in the bank's own voice.",
+     "fix": "'... the Mona Lisa, often called the most famous picture in the world.'"
+    }
+   ]
+  },
+  "1388edc06b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are weak. 'Trade it for fresh fish' leaves out with whom, on a ship at sea, and who would want it. 'Throw it to the sharks' goes against the stem, which says that the sailors lived on this bread. The key then stands out as the one odd, specific act.",
+     "fix": "Use what a hungry crew might really try: 'Use it as bait to catch fish', 'Bake it a second time', 'Pick the maggots out one by one', with the key 'Wait for dark to eat it'. None is in Ferdinand's account (check). Do not use tapping or soaking the biscuit: cooking T4 e8854a02e8 and T3 6100246081 key those."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every name in the scope is touched, the strands match the plan, no key is used twice and no plain date is keyed. The two twins (da Gama, Magellan) are fair: cooking gives both voyages in its stems and keys the port and the cloves. Mansa Musa is keyed only by the map, so the-empires-of-west-africa keeps Cairo and Timbuktu. Three questions carry four highs. Two of the four repeat what the fact-checker found (da Gama's route in f8f0362ab0, 'Columbus crossed first' in 508f03cf5b). The other two are answers that the stem gives away (508f03cf5b and 652edafece). The spices, the reason for the whole age, are only in one context; cooking keys them, so put them in a stem as setting. Style: the lead asks for American usage, and these stems say 'round the world', 'sailed round' and 'map maker' where an American schoolbook says 'around the world', 'sailed around' and 'mapmaker'."
+}

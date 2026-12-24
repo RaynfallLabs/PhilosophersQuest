@@ -82,3 +82,9 @@ Q2 (geography 011fe9c91d gives the Haudenosaunee, the Iroquois and the longhouse
 keys the Seneca). Close neighbors, not twins: geography 1c23836372 gives the cliff dwellings and
 keys Mesa Verde, so Q6 keys how the people climbed; geography 915ecc800e says that Cahokia's
 mounds are earthen and keys Illinois, so Q7 keys the work of building.
+
+## Added in the revision (2026-12-24)
+F41. "The members of the Grand Council of Chiefs were chosen by the mothers of each clan." The clan mothers can also take the office away from a chief who fails his people, and "hereditary leadership passes through the female line of descent". A choice is then confirmed (by the clan's elders in G, by a council of chiefs in W), so never use elders or the sitting chiefs as a wrong choice. The council has 50 chiefs (G, and W's account of the founding). No source gives the choice to warriors, to one nation or to chiefs' wives. https://en.wikipedia.org/wiki/Iroquois ; https://grokipedia.com/page/Iroquois
+F42. Llamas were pack animals of the Andes, in South America, and the Inca used them on their roads. None lived in North America in 1541. https://grokipedia.com/page/Llama
+F43. No ramp is named at Mesa Verde: the ways in were hand and toe holds, wooden ladders, and tunnels at Balcony House. https://grokipedia.com/page/Mesa_Verde_National_Park
+F44. CORRECTS F37. "The original mustangs were Colonial Spanish horses", and many other breeds have mixed in since. The Bureau of Land Management says that most western wild horses today "have far stronger genetic connections to breeds that were released or escaped captivity in the 19th or 20th centuries"; tests show strong Spanish descent in only a few herds. So never say that mustangs today are mostly Spanish. https://www.blm.gov/programs/wild-horse-and-burro/about-the-program/myths-and-facts ; https://en.wikipedia.org/wiki/Mustang

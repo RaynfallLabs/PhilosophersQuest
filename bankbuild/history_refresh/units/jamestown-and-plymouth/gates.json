@@ -1,12 +1,12 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "1d6644a02c": {
+  "d087ddb591": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(60>45)"
+    "voice: long(57>45)"
    ],
    "flag": []
   },
@@ -18,15 +18,15 @@
    ],
    "flag": []
   },
-  "f0b194d7d6": {
+  "ca3d7e8f50": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(60>45)"
+    "voice: too_long(62>60)"
    ],
    "flag": []
   },
-  "a2acca685c": {
+  "2219bcbc82": {
    "fail": [],
    "warn": [],
    "info": [
@@ -34,20 +34,22 @@
    ],
    "flag": []
   },
-  "37c459bff8": {
+  "5f1709c03a": {
    "fail": [],
    "warn": [],
-   "info": [
-    "voice: long(58>45)"
-   ],
+   "info": [],
    "flag": []
   },
-  "4abcd605bb": {
+  "69fec35b51": {
    "fail": [],
    "warn": [],
-   "info": [
-    "voice: long(47>45)"
-   ],
+   "info": [],
+   "flag": []
+  },
+  "0b7c402e5a": {
+   "fail": [],
+   "warn": [],
+   "info": [],
    "flag": [
     "date_key: \"1620\" is an anchor date (keyed once in the whole bank; choices far apart)",
     "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
@@ -59,11 +61,11 @@
    "info": [],
    "flag": []
   },
-  "0f5ca4ebf2": {
+  "ec7e9e3d4a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(58>45)"
+    "voice: long(60>45)"
    ],
    "flag": []
   },

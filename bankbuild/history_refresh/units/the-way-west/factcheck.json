@@ -1,0 +1,519 @@
+{
+ "unit": "the-way-west",
+ "questions": {
+  "3445424480": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: France sold Louisiana to the United States in 1803",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty",
+     "note": "'In this transaction with France, signed on April 30, 1803.' Grokipedia agrees."
+    },
+    {
+     "claim": "Jefferson wanted to buy New Orleans; France offered the whole territory as well",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty",
+     "note": "The envoys could pay 'for the port of New Orleans and the Floridas'. The stem does not say 'only New Orleans', so it holds."
+    },
+    {
+     "claim": "About $15 million, land west of the Mississippi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Louisiana_Purchase",
+     "note": "'approximately 828,000 square miles of land west of the Mississippi River' for $15 million."
+    },
+    {
+     "claim": "It doubled the size of the United States",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty",
+     "note": "'the United States doubled its size'. Grokipedia: 'effectively doubled'; Wikipedia: 'nearly doubling'. Fair at grade 5."
+    },
+    {
+     "claim": "Wrong choices: Spain, Mexico, Great Britain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+     "note": "Spain gave Louisiana back to France by the treaty of October 1, 1800. Mexico was still a Spanish colony. Britain did not own it."
+    },
+    {
+     "claim": "Context: Napoleon ruled France and needed money for his wars in Europe",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Louisiana_Purchase",
+     "note": "'the pressing need for funds to finance ongoing European wars'. The loss of Haiti was a second cause; the context does not say money was the only one."
+    },
+    {
+     "claim": "Context: 'Spain had held the land before France did'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+     "note": "Misleading order. 'The Kingdom of France had controlled the Louisiana territory from 1682 until it was ceded to Spain in 1762'; Spain gave it back in 1800. It is true only of France's second turn, and a reader will take it that Spain was first. Fix: 'France had held the land long before, gave it to Spain, and got it back in 1800.'"
+    },
+    {
+     "claim": "Context: home of many Native nations, such as the Osage and the Pawnee",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Louisiana_Purchase",
+     "note": "'including the Osage, Quapaw, Sauk, Fox, Sioux, Pawnee, and others'."
+    }
+   ]
+  },
+  "ab6e25a1e7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Lewis and Clark led the party",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lewis_and_Clark_Expedition",
+     "note": "Wikipedia and the Park Service agree."
+    },
+    {
+     "claim": "Jefferson gave the job to his own secretary",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/jefferson-and-lewis.htm",
+     "note": "'sought Meriwether Lewis as his private secretary'; Lewis served two years in the post before he took on the expedition. Grokipedia calls him the 'former' secretary."
+    },
+    {
+     "claim": "Lewis asked an old army friend to share the command",
+     "result": "ok",
+     "source": "https://www.nps.gov/lecl/learn/historyculture/meriwether-lewis.htm",
+     "note": "'he met and befriended one of his commanding officers, William Clark'. The Park Service's little-known-facts-5 page: invited 'to join him on equal terms to lead the endeavor'."
+    },
+    {
+     "claim": "Jefferson wanted to know what lay between the Mississippi and the Pacific",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/jefferson-and-lewis.htm",
+     "note": "He wanted to learn about the western country; his orders of June 20, 1803 were to look for a water route up the Missouri to the Pacific (Grokipedia)."
+    },
+    {
+     "claim": "Up the Missouri, over the Rockies, the ocean in 1805, home the next year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lewis_and_Clark_Expedition",
+     "note": "Pacific in November 1805; St. Louis on September 23, 1806."
+    },
+    {
+     "claim": "Wrong choice: Fremont and Carson",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_C._Fr%C3%A9mont",
+     "note": "Fremont was born in 1813 and Carson in 1809; their first expedition was in 1842."
+    },
+    {
+     "claim": "Wrong choice: Pike and Long",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zebulon_Pike",
+     "note": "General Wilkinson sent Pike up the Mississippi (1805-06) and the Arkansas (1806-07); he never reached the Pacific. Long's journey to the Rockies was in 1820 (Wikipedia, Stephen Harriman Long). They did not travel together."
+    },
+    {
+     "claim": "Wrong choice: Boone and Crockett",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daniel_Boone",
+     "note": "Neither man was in the expedition."
+    },
+    {
+     "claim": "Context: Corps of Discovery; nearly 8,000 miles; about 140 maps; journals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition",
+     "note": "'drew about 140 maps'. Grokipedia: 'roughly 8,000 miles' and 'over 140' maps."
+    },
+    {
+     "claim": "Context: Native nations helped them through the winters and the mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lewis_and_Clark_Expedition",
+     "note": "The Mandan and Hidatsa traded food in the winter of 1804-05; the Nez Perce gave 'critical aid' after the Bitterroots. Wikipedia: without help they 'would have risked starvation'."
+    }
+   ]
+  },
+  "97b6c48225": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the young Shoshone woman was Sacagawea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sacagawea",
+     "note": "Wikipedia and the Park Service agree."
+    },
+    {
+     "claim": "They needed horses to cross the Rockies in 1805, and the Shoshone had them",
+     "result": "ok",
+     "source": "https://www.nps.gov/lecl/learn/historyculture/sacagawea.htm",
+     "note": "'without horses the explorers would be unable to get their supplies over the mountains'."
+    },
+    {
+     "claim": "Her baby son was on her back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sacagawea",
+     "note": "'Sacagawea carried young Jean Baptiste on her back in an Indian cradleboard.' He was born in February 1805."
+    },
+    {
+     "claim": "She helped the captains talk with the chief, who was her own brother",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sacagawea",
+     "note": "August 17, 1805: Cameahwait. Lewis wrote that she 'proved to be a sister of the Chief'. Wikipedia notes that Shoshone uses one word for brother and cousin; every source still says brother."
+    },
+    {
+     "claim": "Wrong choice: Pocahontas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pocahontas",
+     "note": "A Powhatan of Virginia, about 1596 to 1617, nearly two centuries earlier."
+    },
+    {
+     "claim": "Wrong choice: Sarah Winnemucca",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sarah_Winnemucca",
+     "note": "Northern Paiute, born about 1844. She was also an interpreter for the army, but the stem's date and names rule her out."
+    },
+    {
+     "claim": "Wrong choice: Nancy Ward",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nancy_Ward",
+     "note": "Cherokee, about 1738 to 1822, of Tennessee."
+    },
+    {
+     "claim": "Context: Hidatsa raiders carried her off at about twelve, some five years before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sacagawea",
+     "note": "'In 1800, when she was about 12 years old'."
+    },
+    {
+     "claim": "Context: the Shoshone sold the party the horses it needed",
+     "result": "ok",
+     "source": "https://lewis-clark.org/people/sacagawea/sacagaweas-story/",
+     "note": "'selling horses, carrying cargo, sharing knowledge'. Wikipedia: 'agreed to barter horses'. Grokipedia: 29 horses."
+    },
+    {
+     "claim": "Context: often called the guide, but her great help was as an interpreter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sacagawea",
+     "note": "She gave direction 'in only a few instances'. The Park Service: the journals 'offer little evidence' that she was the guide."
+    }
+   ]
+  },
+  "7172412d4e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: York, whom William Clark held as a slave, made the whole journey",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/york.htm",
+     "note": "'an enslaved man owned by William Clark'. Grokipedia and Wikipedia agree."
+    },
+    {
+     "claim": "He hunted bison",
+     "result": "ok",
+     "source": "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1805-06-22",
+     "note": "Ordway's journal for June 22, 1805: 'Capt. Clarks Servant York killed one of them.' Clark also had him kill bison on September 9, 1804."
+    },
+    {
+     "claim": "He 'stood guard like the soldiers'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/York_(explorer)",
+     "note": "Only Grokipedia says so ('performed guard duty'), citing an outfitter's web page and the Park Service. Four Park Service pages on York, Wikipedia and two lewis-clark.org pages do not mention it, and web searches found no journal entry. Not disproved, but not well sourced. Fix: 'The man carried a rifle and hunted bison like the soldiers.' (carried a rifle: Encyclopedia of the Great Plains, plainshumanities.unl.edu)"
+    },
+    {
+     "claim": "Congress gave the soldiers double pay and 320 acres each",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/york.htm",
+     "note": "'each member - except York - received double pay and 320 acres of land'. The Park Service's page on wages dates the act to March 3, 1807. The captains got more land; the stem says 'the soldiers', which holds."
+    },
+    {
+     "claim": "York got nothing",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/wages-of-the-lewis-and-clark-expedition.htm",
+     "note": "'York and Sacagawea received nothing.' The stem does not say that he was the only one."
+    },
+    {
+     "claim": "Wrong choices: Colter, Gass, Shannon were soldiers of the party, not slaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Colter",
+     "note": "Colter: a private, with pay and 320 acres. Gass: enlisted as a private, elected sergeant (Grokipedia, Patrick_Gass). Shannon: recruited by Lewis in 1803 (Wikipedia, George_Shannon_(explorer))."
+    },
+    {
+     "claim": "Context: York asked for his freedom and Clark refused",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/york-after-the-expedition.htm",
+     "note": "'When York asked Clark, Clark refused.'"
+    },
+    {
+     "claim": "Context: Clark 'did not free York until years later'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/York_(explorer)",
+     "note": "Told as fact, but it rests on Clark's own word to Washington Irving in 1832. 'No known documents exist confirming that Clark ever freed York'; the historian Darrell Millner thinks it 'much more likely' that he never did. One Park Service page says 'finally freed sometime after 1815'; another (jeff/learn/historyculture/york.htm) says historians 'have been unable to verify this claim'. Fix: 'York asked Clark for his freedom after they came home. Clark refused, and held him as a slave for years more.'"
+    }
+   ]
+  },
+  "854abf47c8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Daniel Boone led the axmen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daniel_Boone",
+     "note": "Hired to 'blaze a trail from Virginia's Holston River settlements through the Cumberland Gap into central Kentucky'. 'Hunter' is right."
+    },
+    {
+     "claim": "About thirty men with axes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daniel_Boone",
+     "note": "'a party of about 30 axmen'. Grokipedia's Wilderness_Road says 30 to 35; Wikipedia says 35. 'About thirty' holds."
+    },
+    {
+     "claim": "The Cumberland Gap is a pass in the Appalachian Mountains",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wilderness_Road",
+     "note": "'through the Cumberland Gap in the Appalachian Mountains'."
+    },
+    {
+     "claim": "Settlers came by the thousand; it became known as the Wilderness Road",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wilderness_Road",
+     "note": "'Over 200,000 pioneers came over the Wilderness Road'."
+    },
+    {
+     "claim": "Wrong choices: Carson, Crockett, Bowie",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kit_Carson",
+     "note": "All born after 1775: Carson 1809, Crockett 1786, Bowie 1796 (Grokipedia pages of each)."
+    },
+    {
+     "claim": "Context: 1775; Cherokee and Shawnee hunting land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daniel_Boone",
+     "note": "'indigenous hunting territories primarily held by the Cherokee and Shawnee'. The work began in March 1775."
+    },
+    {
+     "claim": "Context: a fort called Boonesborough at the end of the road",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daniel_Boone",
+     "note": "'log cabins enclosed by a palisade'."
+    },
+    {
+     "claim": "Context: Crockett was not born until eleven years later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Davy_Crockett",
+     "note": "Born August 17, 1786."
+    }
+   ]
+  },
+  "63512e175d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Alamo",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_the_Alamo",
+     "note": "'at the former mission compound in San Antonio de Bexar'."
+    },
+    {
+     "claim": "Crockett was one of about 200 men there in 1836",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_the_Alamo",
+     "note": "'roughly 200 Texian and Tejano defenders'. Wikipedia: most witnesses counted 182 to 257 dead. Crockett came in February and died there on March 6 (Grokipedia, Davy_Crockett)."
+    },
+    {
+     "claim": "On the thirteenth day the soldiers broke in and killed nearly all of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_the_Alamo",
+     "note": "February 23 to March 6 is thirteen days in a leap year. 'Nearly all Texian combatants were killed.' The stem does not say how Crockett died, which is disputed."
+    },
+    {
+     "claim": "Santa Anna's Mexican army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_the_Alamo",
+     "note": "'commanded by General and President Antonio Lopez de Santa Anna'."
+    },
+    {
+     "claim": "Wrong choice: San Jacinto",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_San_Jacinto",
+     "note": "A Texan victory of April 21, 1836, after Crockett's death."
+    },
+    {
+     "claim": "Wrong choice: Goliad",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Goliad_massacre",
+     "note": "425 to 445 prisoners were marched out to be shot on March 27, 1836. They were Fannin's men, held in a fort, not Crockett's 200."
+    },
+    {
+     "claim": "Wrong choice: Gonzales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Gonzales",
+     "note": "The first fight of the war, October 2, 1835, over a cannon."
+    },
+    {
+     "claim": "Context: about six weeks later Houston's army charged shouting 'Remember the Alamo!'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_San_Jacinto",
+     "note": "April 21 is 46 days after March 6. The shout is documented; many also cried 'Remember Goliad!'"
+    },
+    {
+     "claim": "Context: it captured Santa Anna, and Texas won its independence",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sam_Houston",
+     "note": "He was caught the next day, April 22. The victory 'secured de facto independence'; Mexico later rejected the treaties. Fair at grade 5."
+    }
+   ]
+  },
+  "36f962429c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most travelers walked beside the wagons",
+     "result": "ok",
+     "source": "https://www.blm.gov/learn/interpretive-centers/national-historic-oregon-trail-interpretive-center/explore/wagons",
+     "note": "'travelers only rode in wagons when too ill or tired to walk'. The Park Service (Whitman Mission) says they 'would walk alongside rather than ride in the wagon'."
+    },
+    {
+     "claim": "About 2,000 miles of grassland, desert and mountains",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/traveling-emigrant-trails.htm",
+     "note": "'4 to 6 months to travel the 2,000 miles'. Grokipedia gives 2,170 miles, with plains, 'desert-like terrain' and the Rockies."
+    },
+    {
+     "claim": "Teams of oxen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oregon_Trail",
+     "note": "'Oxen were the predominant draft animals'."
+    },
+    {
+     "claim": "White covers looked like sails, so 'prairie schooners'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Covered_wagon",
+     "note": "'white canvas cover resembled the sails of a ship crossing a sea of prairie grass'."
+    },
+    {
+     "claim": "Wrong choices: bedding inside, horseback ahead, front seat",
+     "result": "ok",
+     "source": "https://www.blm.gov/learn/interpretive-centers/national-historic-oregon-trail-interpretive-center/explore/wagons",
+     "note": "Some did each at times, but the stem asks about most of the travelers. The load 'left little room for passengers'."
+    },
+    {
+     "claim": "Context: packed with flour, bacon and tools",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/traveling-emigrant-trails.htm",
+     "note": "The list there: flour 1,080 pounds, bacon 600 pounds, and a long list of tools."
+    },
+    {
+     "claim": "Context: no springs, a bumpy ride; people rode when sick or worn out",
+     "result": "ok",
+     "source": "https://www.blm.gov/learn/interpretive-centers/national-historic-oregon-trail-interpretive-center/explore/wagons",
+     "note": "'They generally did not have springs.'"
+    },
+    {
+     "claim": "Context: four to six months",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/traveling-emigrant-trails.htm",
+     "note": "'it took 4 to 6 months'."
+    }
+   ]
+  },
+  "6f060ed52a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: forty-niners",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/California_gold_rush",
+     "note": "'known as 'Forty-Niners' after the peak year of 1849'."
+    },
+    {
+     "claim": "Marshall was building a sawmill for Sutter and saw gold in the mill's water channel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_gold_rush",
+     "note": "'found shiny metal in the tailrace of a lumber mill he was building for Sacramento pioneer John Sutter'. Grokipedia: 'shiny yellow flecks'."
+    },
+    {
+     "claim": "The news went around the world and tens of thousands came",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_gold_rush",
+     "note": "'thousands from Latin America, Europe, Australia, and China'; about 300,000 in all."
+    },
+    {
+     "claim": "Wrong choice: Sooners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sooners",
+     "note": "They entered Oklahoma's land before the opening of April 22, 1889."
+    },
+    {
+     "claim": "Wrong choice: homesteaders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Homestead_Acts",
+     "note": "160 acres under the act of 1862. The land was free but for small fees ($10, then $8), so 'free farmland' is fair."
+    },
+    {
+     "claim": "Wrong choice: mountain men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mountain_man",
+     "note": "Fur trappers of the Rockies; the beaver years were 1820 to 1840. Not a name for the gold seekers."
+    },
+    {
+     "claim": "Context: as many as 90,000 came in 1849",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/California_gold_rush",
+     "note": "'approximately 90,000 people arrived in California in 1849'. Grokipedia gives 80,000 to 90,000."
+    },
+    {
+     "claim": "Context: few got rich",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/California_gold_rush",
+     "note": "'fewer than 10% realized substantial wealth'."
+    }
+   ]
+  },
+  "bfddca0c90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the telegraph wire across the country ended the Pony Express",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_transcontinental_telegraph",
+     "note": "'completed October 24, 1861'; the Pony Express 'officially ceased operations two days later'."
+    },
+    {
+     "claim": "Missouri to California in about ten days",
+     "result": "ok",
+     "source": "https://www.nps.gov/poex/learn/historyculture/index.htm",
+     "note": "'More than 1,800 miles in 10 days!', St. Joseph to Sacramento."
+    },
+    {
+     "claim": "A fresh horse every ten or fifteen miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pony_Express",
+     "note": "Stations 'were about 10 to 15 miles' apart, with a fresh horse at each."
+    },
+    {
+     "claim": "Two days later it said it was closing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pony_Express",
+     "note": "'announced its closure on October 26, 1861'. The last letters arrived in November (Park Service)."
+    },
+    {
+     "claim": "Wrong choice: a telephone line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_transcontinental_telephone_call",
+     "note": "Patented in 1876; coast to coast in January 1915. Seen through a search summary, not the page itself."
+    },
+    {
+     "claim": "Wrong choice: a railroad track; context: 1869",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_transcontinental_railroad",
+     "note": "Joined on May 10, 1869."
+    },
+    {
+     "claim": "Wrong choice: a stagecoach road",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Butterfield_Overland_Mail",
+     "note": "Coaches to California had run since September 15, 1858, so it was not new in 1861."
+    },
+    {
+     "claim": "Context: a message could cross the country in less than a day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_transcontinental_telegraph",
+     "note": "Field's message to Lincoln left at 7:40 p.m. on October 24 and arrived at 11:30 the next morning."
+    },
+    {
+     "claim": "Context: it had lasted about eighteen months",
+     "result": "ok",
+     "source": "https://www.nps.gov/poex/learn/historyculture/index.htm",
+     "note": "'In operation for only 18 months between April 1860 and October 1861.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key and no wrong choice is in doubt. The three open points are in the Louisiana context, the York stem and the York context; each has a fix. In facts.md, F17 gives York's freedom as fact (the only source is Clark's word in 1832), and F15's guard duty rests on Grokipedia alone. The card should not repeat either as certain. The Smithsonian, BlackPast and Oregon Encyclopedia pages on York refused WebFetch."
+}

@@ -1,0 +1,103 @@
+{
+ "unit": "jamestown-and-plymouth",
+ "questions": {
+  "1d6644a02c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's clues lead to the key. The houses 'had been taken down', which is what people do when they move, and somebody took the time to cut a word into a post. A sickness would have left graves and standing houses, and settlers with no ship could not have 'set sail for England'. The key is the only choice in which they moved, so a bright kid gets it with no history.",
+     "fix": "Make moving more than one of the choices: 'The settlers had moved to a nearby island', 'The settlers had moved far up a river', 'Spanish soldiers had captured the settlers', 'The settlers had built a ship and sailed home'. Cut 'the houses had been taken down and' from the stem and keep it for the context, where it explains White's hope. Check the river choice against White's own account: he and the settlers had once talked of moving about fifty miles inland, so the stem must ask what he believed when he read the word."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Trivia T1 7ec734d7ca tells the same story and keys the word CROATOAN, which this stem prints; trivia T2 550b1d93a2 keys the granddaughter. This question keys a different fact, what White believed, so it is not a repeat.",
+     "fix": "No change. If the lead would rather have the plain core name, key 'Roanoke' for 'the Lost Colony' (against Jamestown, Plymouth and St. Augustine) and mark it as a twin of trivia:7ec734d7ca."
+    }
+   ]
+  },
+  "d9efe7c46e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f0b194d7d6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'He saw thirty or forty men doing the work while about 150 others sat idle' gives Smith's own angry count as plain fact. He printed it in 1624.",
+     "fix": "'By his own count, thirty or forty men did the work while about 150 others sat idle ...'"
+    }
+   ]
+  },
+  "a2acca685c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "37c459bff8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The most important fact about the Pilgrims, that they came to worship God in their own way, is told in this stem and asked nowhere. The ship's name is core too and should stay.",
+     "fix": "Keep this question. If the lead allows a tenth, use the one drafted in unit_notes."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "4abcd605bb and 8dec9f9c67 both print 'the Mayflower' in their stems, which hands this key to a player who meets them first.",
+     "fix": "The Compact cannot do without the name, but the date can: 'The Pilgrims reached Cape Cod in November, with winter coming on. They began to build their first house at Plymouth on Christmas Day, and about half of them died before the spring was over. In which year did they come to America?'"
+    }
+   ]
+  },
+  "4abcd605bb": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "date",
+     "severity": "low",
+     "what": "1620 is this unit's anchor date and the choices are far enough apart. But the other three are all famous years, each with its own event, so a kid can reach 1620 by striking them out.",
+     "fix": "Swap 1861 for a year with no fame, at least 40 years from the others, such as 1541 or 1700. The FLAG for a bare number is cleared: the date is on the list, and this unit owns it."
+    }
+   ]
+  },
+  "8dec9f9c67": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Compact' is a new word for this grade, and to a 5th grader it means small.",
+     "fix": "Explain it in the context: 'A compact is an agreement.' Do not put that in the stem, where it would lean toward the key."
+    }
+   ]
+  },
+  "0f5ca4ebf2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'An English captain had kidnapped him' leaves the man without a name, though the stem on Pocahontas names Captain Samuel Argall for the same wrong.",
+     "fix": "'... because Captain Thomas Hunt had kidnapped him years before and he had later lived in London.' The context can then drop the name."
+    }
+   ]
+  },
+  "c4f8de16af": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Cooking T2 fc94ccaad5 also keys 'The Wampanoag', from the clambake. The fact here is another one, whom Massasoit led at the feast of 1621, and the lane note allows for it.",
+     "fix": "No change."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is well covered: the Lost Colony, Jamestown, Smith's rule, Pocahontas, the ship, 1620, the Compact, Squanto and the feast. No key is used twice, the doers are named, and Smith's rescue story is told as one that historians doubt. No twin is marked, and none is needed. 1620 is keyed once, here, as the lead's notes ask. The one gap is why the Pilgrims came, which the stem of 37c459bff8 tells and nothing asks. If the lead wants a tenth question: 'The Pilgrims left England for Holland, and about twelve years later they sailed for America. King James's officers had fined and jailed people like them at home. What had they wanted to do that the king would not allow?' Key 'Worship God in their own way'. Wrong choices: 'Print a newspaper of their own', 'Choose members of Parliament', 'Trade with Spain and France' (check each). The stem of 37c459bff8 would then have to drop its reason. The Starving Time stands only in a context, which is right for this grade."
+}
