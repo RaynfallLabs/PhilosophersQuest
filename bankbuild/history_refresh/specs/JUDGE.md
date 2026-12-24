@@ -72,7 +72,8 @@ grade, shape, names and scope.
    among the choices: medium or high.
    Economics, the New Deal and 2009-2016 follow framing (9) to (11): an Austrian key
    is right, a missing word for the other side is not a fault, and a printed verdict
-   on a president or a claim beyond an inquiry's findings is.
+   on a president or an invented fact is (framing the tax agency's story as Obama's administration against
+   his adversaries is right; saying he ordered it is not).
 
 Also flag, at any severity, anything else you notice: a wrong choice that may
 be partly true (a second cause; a general who was also there), a voice slip (second person, a date first, an exclamation mark), or a

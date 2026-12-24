@@ -142,7 +142,7 @@ The card makes the case plainly. It carries no sentence for the other side, does
 
 Brandon's ruling (2026-12-24): the history bank runs through 2016, and Barack Obama's presidency is documented critically. The bank does it with the record: the health law passed without one Republican vote, and the promise that people could keep their plans; diversity made a government-wide program by executive order; rule by order, and the orders the courts stopped; the tax agency's extra scrutiny of Tea Party groups and its apology; the seizure of reporters' phone records; the errors in the FBI's 2016 warrant applications.
 
-Two limits keep it history. **No verdict on the man is printed:** the facts carry it. **Nothing is claimed beyond what an inquiry found:** none found that Obama ordered the tax agency's scrutiny, so no question or card says or hints that he did. The card carries no sentence for the other side. The bank stops with the election of November 2016, named as an event; §9's rule on current political figures stands.
+Two limits keep it history. **No verdict on the man is printed:** the facts carry it. **Nothing is invented:** no inquiry found that Obama ordered the tax agency's scrutiny, so no question or card says that he did. The context is stated plainly all the same (Brandon, 2026-12-24): these were his political adversaries, groups formed in opposition to his spending and his health law, and the agency that held them up was part of his administration. The card carries no sentence for the other side. The bank stops with the election of November 2016, named as an event; §9's rule on current political figures stands.
 
 ## 4. How we treat hard topics
 
