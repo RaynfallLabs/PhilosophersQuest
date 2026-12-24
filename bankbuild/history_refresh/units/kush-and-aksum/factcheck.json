@@ -1,0 +1,399 @@
+{
+ "unit": "kush-and-aksum",
+ "questions": {
+  "fc3dbafc34": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Kush, conquered about 1500 BC and held more than 400 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kingdom_of_Kush",
+     "note": "Thutmose I began about 1504 BC; garrisons left about 1070 BC: about 430 years."
+    },
+    {
+     "claim": "An Egyptian governor ruled it and sent its gold to the pharaoh",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kingdom_of_Kush",
+     "note": "The 'King's Son of Kush'; yearly levies of gold. Tribute went by boat (Wikipedia, Viceroy of Kush)."
+    },
+    {
+     "claim": "When Egypt grew weak its people broke free and built a kingdom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kingdom_of_Kush",
+     "note": "'de facto autonomy around 1070 BC without formal rebellion'. 'Broke free' passes at this grade; 'became free' would be exact."
+    },
+    {
+     "claim": "Wrong choices: Punt, Aksum, Libya",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Land_of_Punt",
+     "note": "Egypt traded with Punt and is not known to have warred with it; Libya lay west; Aksum arose between about 150 BC and AD 150."
+    },
+    {
+     "claim": "Context: Kush lay in Nubia, now Sudan; its kings later ruled Egypt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+     "note": ""
+    },
+    {
+     "claim": "Context: Aksum rose more than 1,000 years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+     "note": ""
+    }
+   ]
+  },
+  "8f7d107d52": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Piye led his army down the Nile about 730 BC and Egypt's rulers submitted",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Piye",
+     "note": "Dated 727 or 728 BC; 'about 730' covers it."
+    },
+    {
+     "claim": "His victory stone tells of the starved horses in the beaten king's stables",
+     "result": "ok",
+     "source": "https://www.attalus.org/egypt/piye.html",
+     "note": "Nimlot of Hermopolis."
+    },
+    {
+     "claim": "Context: the horses pained him more than anything else the king had done",
+     "result": "ok",
+     "source": "https://www.attalus.org/egypt/piye.html",
+     "note": "'how much more painful it is in my heart that my horses have been starved than any other crime that you have committed'"
+    },
+    {
+     "claim": "Wrong choices: Narmer, Taharqa, Ezana",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Twenty-fifth_Dynasty_of_Egypt",
+     "note": "Narmer about 3100 BC; Taharqa 690 to 664 BC; Ezana in the AD 300s."
+    },
+    {
+     "claim": "Context: he became pharaoh, and his family ruled both lands for about 90 years",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Twenty-fifth_Dynasty_of_Egypt",
+     "note": "The 90 years (about 744 to 656 BC) are the whole dynasty, counted from Piye's becoming king, before this conquest. From about 730 BC, the stem's date, to 656 BC is about 74 years. Fix: 'his family ruled both Kush and Egypt for about seventy years more'."
+    },
+    {
+     "claim": "Context: Narmer joined Egypt's two lands more than 2,000 years before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narmer",
+     "note": "'c. 3100 BC'; 'Many scholars consider him the unifier of Egypt.'"
+    }
+   ]
+  },
+  "5bc5cde682": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Assyrians took Memphis in 671 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Assyrian_conquest_of_Egypt",
+     "note": "Esarhaddon 'took and sacked Memphis'."
+    },
+    {
+     "claim": "Captured Taharqa's wife and son",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Assyrian_conquest_of_Egypt",
+     "note": "'captured the Pharaoh's family, including his son and wife'; the victory stone names 'his queen ... Ushanahuru, his heir'."
+    },
+    {
+     "claim": "Taharqa built temples in both lands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taharqa",
+     "note": "'restoring and constructing temples across Nubia and Egypt'"
+    },
+    {
+     "claim": "The family was driven out for good in the years that followed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Twenty-fifth_Dynasty_of_Egypt",
+     "note": "Thebes sacked 663 BC; rule over Egypt over by about 656 BC."
+    },
+    {
+     "claim": "Wrong choices: Persians, Greeks, Romans came later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_ancient_Egypt",
+     "note": "525, 332 and 30 BC."
+    },
+    {
+     "claim": "Context: Ashurbanipal finished the war",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kingdom_of_Kush",
+     "note": ""
+    },
+    {
+     "claim": "Context: Kush's kings ruled at home about 1,000 years more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+     "note": "To about AD 350."
+    }
+   ]
+  },
+  "b1c5de2263": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: iron, smelted at Meroë for centuries",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mero%C3%AB",
+     "note": "'a primary center for iron production in the Kingdom of Kush'"
+    },
+    {
+     "claim": "Heaps of black waste; a railway cut straight through one",
+     "result": "ok",
+     "source": "https://www.zobodat.at/pdf/Wiss-Arbeiten-Burgenland_059_0157-0171.pdf",
+     "note": "Tylecote: one heap 'was cut through by the railway line from Khartoum to Wadi Halfa'. Read as a search extract."
+    },
+    {
+     "claim": "Heaps still stand there",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/B44821E549BB735D365EBFFB974F7F58/core-reader",
+     "note": "'the extensive slagheaps that characterise the site'. Read as a search extract."
+    },
+    {
+     "claim": "Wrong choices: gold, silver, copper",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mero%C3%AB",
+     "note": "The slag is iron slag."
+    },
+    {
+     "claim": "Context: one of the great ironmaking cities of ancient Africa",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mero%C3%AB",
+     "note": "'one of Africa's most extensive ancient iron-production centers'"
+    },
+    {
+     "claim": "Context: wood charcoal as the fuel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mero%C3%AB",
+     "note": "Acacia."
+    },
+    {
+     "claim": "Context: Kush famous for gold too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kingdom_of_Kush",
+     "note": ""
+    }
+   ]
+  },
+  "fc14ba257d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: pyramids, more than 200 in what is now Sudan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nubian_pyramids",
+     "note": "'over 200 such pyramids were built, far exceeding the number constructed in Egypt'; counts run from about 220 to 255."
+    },
+    {
+     "claim": "Smaller and narrower than Egypt's; steep sides",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nubian_pyramids",
+     "note": "'tall, narrow structures inclined at approximately 70 degrees'"
+    },
+    {
+     "claim": "Wrong choices: obelisks, sphinxes, temples",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nubian_pyramids",
+     "note": "Kush built temples too, but not more than 200 of them nor more than Egypt."
+    },
+    {
+     "claim": "Context: over graves of kings, queens and other important people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nubian_pyramids",
+     "note": ""
+    },
+    {
+     "claim": "Context: Egypt has about 118; Sudan about twice as many",
+     "result": "ok",
+     "source": "https://www.livescience.com/archaeology/ancient-egyptians/how-many-ancient-egyptian-pyramids-are-there",
+     "note": "118 'probably in the right ballpark'; some count up to 138. 'About twice' holds for 220 to 255 against 118. Read as a search extract."
+    }
+   ]
+  },
+  "e80a4591e5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Queen Amanirenas's war with Rome about 25 BC; statues of Augustus pulled down",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/strabo/the_geography_of_strabo/book_xvii/chapter_i/54",
+     "note": "'threw down the statues of Caesar'. Strabo calls her Candace, a title; Wikipedia: 'almost certainly' Amanirenas."
+    },
+    {
+     "claim": "Bronze head found at Meroë in 1910, hacked from a statue",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mero%C3%AB_Head",
+     "note": "Garstang, December 1910; 'clearly been hacked off a large statue'"
+    },
+    {
+     "claim": "Key: under the steps of a temple",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mero%C3%AB_Head",
+     "note": "'beneath the flight of steps leading into a small shrine dedicated to Victory'"
+    },
+    {
+     "claim": "Wrong choices: a queen's tomb, the city gate, beside a throne",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mero%C3%AB_Head",
+     "note": ""
+    },
+    {
+     "claim": "Context: a Roman army destroyed Napata; Augustus made peace and gave up the tribute",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/strabo/the_geography_of_strabo/book_xvii/chapter_i/54",
+     "note": "'razed it'; 'Caesar even remitted the tribute which he had imposed'"
+    },
+    {
+     "claim": "Context: Strabo says that the queen was blind in one eye",
+     "result": "ok",
+     "source": "https://biblioteca.scriptorium.ro/strabo/the_geography_of_strabo/book_xvii/chapter_i/54",
+     "note": "'a masculine woman, and who had lost an eye'"
+    }
+   ]
+  },
+  "bbb36de63d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mani, a prophet in the Persian Empire in the 200s, named four great kingdoms",
+     "result": "ok",
+     "source": "https://www.africanhistoryextra.com/p/the-aksumite-empire-between-rome",
+     "note": "Kephalaia, Gardner's translation, p. 197: 'There are four great kingdoms in the world.'"
+    },
+    {
+     "claim": "Key: Aksum was the third",
+     "result": "ok",
+     "source": "https://www.africanhistoryextra.com/p/the-aksumite-empire-between-rome",
+     "note": "'The third is the kingdom of the Aksumites'"
+    },
+    {
+     "claim": "Merchants sold ivory on the Red Sea; its kings made gold coins",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kingdom_of_Aksum",
+     "note": "Endubis, from about AD 270."
+    },
+    {
+     "claim": "Wrong choices: Egypt, Carthage, Kush",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carthage",
+     "note": "None is in Mani's list. Rome took Egypt in 30 BC, and destroyed Carthage in 146 BC and built it again as its own."
+    },
+    {
+     "claim": "Context: highlands of Ethiopia and Eritrea; trade between Rome and India",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kingdom_of_Aksum",
+     "note": ""
+    },
+    {
+     "claim": "Context: most scholars think the other kingdom was China",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+     "note": "The text says 'Silis'; usually read as China, sometimes with a 'possibly'."
+    }
+   ]
+  },
+  "771bdf53ac": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Giant single-block stones, some more than 70 feet tall",
+     "result": "ok",
+     "source": "https://archive.archaeology.org/0905/abstracts/aksum.html",
+     "note": "Stele 3 about 75 feet (79 by Wikipedia), Stele 2 slightly larger, Stele 1 about 108. Ezana's is 69 feet (Wikipedia)."
+    },
+    {
+     "claim": "Carved like buildings of many floors, false doors and rows of false windows",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Obelisk_of_Axum",
+     "note": ""
+    },
+    {
+     "claim": "Key: they most likely marked the tombs of kings",
+     "result": "ok",
+     "source": "https://archive.archaeology.org/0905/abstracts/aksum.html",
+     "note": "'raised to mark the burials of rulers and nobility'"
+    },
+    {
+     "claim": "Wrong choices: palaces, city gates, battle sites",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Obelisk_of_Axum",
+     "note": ""
+    },
+    {
+     "claim": "Context: the dead lay in rooms underground",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/King_Ezana%27s_Stele",
+     "note": ""
+    },
+    {
+     "claim": "Context: the largest about 108 feet and more than 500 tons",
+     "result": "ok",
+     "source": "https://archive.archaeology.org/0905/abstracts/aksum.html",
+     "note": "'about 108 feet and some 550 tons'"
+    },
+    {
+     "claim": "Context: it fell and broke, perhaps while it was being raised",
+     "result": "uncertain",
+     "source": "https://www.metmuseum.org/en/essays/monumental-architecture-and-stelae-of-the-aksumite-empire",
+     "note": "Archaeology magazine says that it fell as it was being raised. The Met's essay (read only as a search extract; the page refused) calls that the earlier belief and says that it was toppled on purpose in the late 500s. Fix: 'It lies broken where it fell. Some think that it fell while it was being raised, and others that it was pulled down later.'"
+    }
+   ]
+  },
+  "9f4fa15cac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Frumentius, a boy from Tyre, lived through an attack on his ship and was taken to the king",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frumentius",
+     "note": "'Their ship was attacked'; Wikipedia: the crew killed, 'sparing the two boys'."
+    },
+    {
+     "claim": "He taught the king's son, Ezana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frumentius",
+     "note": "The queen asked him to help educate the young heir."
+    },
+    {
+     "claim": "First coins: disk and crescent moon, signs of the old gods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ezana_of_Axum",
+     "note": ""
+    },
+    {
+     "claim": "Key: later coins showed a cross in their place",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ezana_of_Axum",
+     "note": "'depict the king with a cross replacing celestial motifs'. Some of his coins bear no symbol at all; the key still holds."
+    },
+    {
+     "claim": "Wrong choices: Buddhist wheel, menorah, fire altar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aksumite_currency",
+     "note": "None is on Aksum's coins; the fire altar is on Persia's (Wikipedia, Sasanian coinage)."
+    },
+    {
+     "claim": "Context: first king of Aksum to become a Christian, in the 300s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ezana",
+     "note": "'the first monarch of the Kingdom of Aksum to embrace Coptic Christianity'"
+    },
+    {
+     "claim": "Context: Frumentius the first bishop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frumentius",
+     "note": "'the first bishop of Axum'"
+    },
+    {
+     "claim": "Context: Rufinus had the story from Frumentius's own brother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frumentius",
+     "note": "Rufinus 'cites Frumentius' brother Edesius as his authority'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No errors in a stem, key or wrong choice. Two contexts need a small change: Piye's 'about 90 years', and how Aksum's largest stone fell."
+}

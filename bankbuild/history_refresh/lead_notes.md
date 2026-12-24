@@ -159,3 +159,5 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `sumer-and-the-first-cities`: keep the schoolboy story (vivid, and it shows school life), and
   add the judge's question on the rivers' flood as a tenth.
 - `babylon-and-assyria`: add the judge's Assyria question as a tenth; keep the others.
+- `the-persian-empire` keys Cyrus as the empire's founder. `ancient-israel` keys the Jews'
+  return as the event, never his name.

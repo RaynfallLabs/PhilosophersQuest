@@ -1,0 +1,411 @@
+{
+ "unit": "egypts-empire",
+ "questions": {
+  "66139f0fce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the horse-drawn chariot came into Egypt in the Hyksos' time, as historians usually say",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hyksos",
+     "note": "Traditionally credited to the Hyksos; Wikipedia's Chariotry page: 'It is thought that chariots came to Egypt with the Hyksos people'. Debated, and the stem hedges it."
+    },
+    {
+     "claim": "The Hyksos came from western Asia and ruled the north of Egypt about 100 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hyksos",
+     "note": "Turin King List: six kings, 108 years; longer estimates exist, but Bietak (2024) defends 108."
+    },
+    {
+     "claim": "Ahmose drove them out about 1550 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ahmose_I",
+     "note": "Later dates, to about 1520 BC, are also proposed; 'about' covers it."
+    },
+    {
+     "claim": "Ahmose had a chariot by then; his soldier (Ahmose son of Ebana) followed on foot when he rode out",
+     "result": "ok",
+     "source": "https://ancientegyptonline.co.uk/ahmoseebana/",
+     "note": "'I followed the sovereign on foot when he rode about on his chariot.'"
+    },
+    {
+     "claim": "Wrong choices: iron sword, war elephant, catapult did not come to Egypt then",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/War_elephant",
+     "note": "Elephants in war: India, by the 6th century BC. Catapults: about the 8th or 7th century BC at the earliest (Wikipedia, Catapult)."
+    },
+    {
+     "claim": "Context: iron swords not common in that part of the world until about 1000 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iron_Age",
+     "note": "Iron weapons spread through the Near East 'by the beginning of the 1st millennium BC'."
+    },
+    {
+     "claim": "Context: later kings' empire reached from Nubia to Syria, with chariots in the army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thutmose_III",
+     "note": ""
+    }
+   ]
+  },
+  "53b82e2a61": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Hatshepsut, stepmother of the boy Thutmose III, regent and then king",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hatshepsut",
+     "note": ""
+    },
+    {
+     "claim": "'Then she took the crown herself and reigned for about twenty years'",
+     "result": "error",
+     "source": "https://www.nationalgeographic.com/culture/article/hatshepsut",
+     "note": "The twenty-one years include her years as regent. National Geographic: 'Her 21-year reign, 15 as principal monarch'. Grokipedia has her crowned about 1473 BC and dead about 1458 BC, so about 15 years after she took the crown. Fix: 'Then she took the crown herself. In all she held power for about twenty years, and many of her statues show her...'"
+    },
+    {
+     "claim": "Statues show her in a king's kilt and false beard",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hatshepsut",
+     "note": "'the traditional false beard, and shendyt kilt'"
+    },
+    {
+     "claim": "Wrong choices: Nefertiti, Cleopatra, Nefertari",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nefertiti",
+     "note": "Some think that Nefertiti ruled briefly, but not twenty years nor for a stepson. Nefertari was Ramesses II's wife and not a ruler; Cleopatra came more than 1,000 years later."
+    },
+    {
+     "claim": "Context: not a disguise, but signs of the office",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hatshepsut",
+     "note": "'These images are seen as symbolic, and not evidence of cross-dressing'"
+    },
+    {
+     "claim": "Context: died about 1458 BC; name cut away some twenty years later by Thutmose III; the reason is argued",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut",
+     "note": "'Two decades after her death, during Thutmose III's forty-second regnal year'. One page (Wikipedia, Thutmose III) says year 46 or 47, about 25 years."
+    }
+   ]
+  },
+  "f77cbe2044": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Five ships to Punt about 1470 BC, by the Red Sea, as trade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Land_of_Punt",
+     "note": ""
+    },
+    {
+     "claim": "Gold, ivory and baboons came home",
+     "result": "ok",
+     "source": "https://www.ancient-egypt.co.uk/deir%20el%20bahri/pages/deir_el_bahri_jul_2006_0048.htm",
+     "note": "Baboons also in Grokipedia, Land of Punt."
+    },
+    {
+     "claim": "Key: living trees, carried to the ships in baskets",
+     "result": "ok",
+     "source": "https://www.ancient-egypt.co.uk/deir%20el%20bahri/pages/deir_el_bahri_jul_2006_0048.htm",
+     "note": "'Antyu trees ... with their root contained within baskets ... being transported to ships'"
+    },
+    {
+     "claim": "Wrong choices: silk, amber and purple dye are not on Punt's list",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Silk",
+     "note": "Oldest silk trace in Egypt is about 1070 BC; amber came from northern Europe; purple dye from the Mediterranean (Wikipedia, Amber Road and Tyrian purple)."
+    },
+    {
+     "claim": "Context: 31 myrrh trees arrived alive",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hatshepsut",
+     "note": "'31 live myrrh trees'"
+    },
+    {
+     "claim": "Context: myrrh is a sweet-smelling gum burned for the gods",
+     "result": "ok",
+     "source": "https://ancientegyptonline.co.uk/khonsu/IN",
+     "note": "Whether 'antyu' was myrrh or another resin is debated; myrrh is the usual reading."
+    },
+    {
+     "claim": "Context: Punt's place unknown; most look in Africa near the southern Red Sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Land_of_Punt",
+     "note": "'The majority opinion places Punt in the Horn of Africa'"
+    }
+   ]
+  },
+  "87d36645f6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Thutmose III, a child king while Hatshepsut held power",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thutmose_III",
+     "note": ""
+    },
+    {
+     "claim": "About seventeen campaigns when he ruled alone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thutmose_III",
+     "note": "17 in about 20 years; Wikipedia: 'at least 16'."
+    },
+    {
+     "claim": "Officers begged for an easier road; he took the narrow Aruna pass, hardly guarded",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)",
+     "note": "'pleaded with him not to take the difficult road'; the enemy 'virtually ignored the Aruna route'."
+    },
+    {
+     "claim": "Wrong choices: Tutankhamun, Ramesses II, Ahmose",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)",
+     "note": "None had a stepmother ruling for him or fought at Megiddo."
+    },
+    {
+     "claim": "Context: about 1457 BC, victory in the field, siege of about seven months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)",
+     "note": "Another page says 'seven or eight months'."
+    },
+    {
+     "claim": "Context: power reached the Euphrates in Syria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thutmose_III",
+     "note": "Crossed it in his year 33."
+    },
+    {
+     "claim": "Context: a scribe's daily record, later carved on a temple wall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)",
+     "note": "Tjaneni; the Hall of Annals at Karnak."
+    }
+   ]
+  },
+  "f605a686fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Akhenaten raised the Aten, the sun disk, above every other god",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Akhenaten",
+     "note": ""
+    },
+    {
+     "claim": "Shut temples; new city in empty desert",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Akhenaten",
+     "note": "'closure of their temples'; 'the barren, previously unsettled site'."
+    },
+    {
+     "claim": "Buildings pulled down after his death; left off later king lists",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akhenaten",
+     "note": "'monuments were dismantled and hidden ... excluded from lists of rulers compiled by later pharaohs'"
+    },
+    {
+     "claim": "Wrong choices: Ramesses II, Khufu, Thutmose III",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akhenaten",
+     "note": "None fits the sun disk, the new city or the missing name."
+    },
+    {
+     "claim": "Context: about 1353 to 1336 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Akhenaten",
+     "note": ""
+    },
+    {
+     "claim": "Context: Nefertiti his queen; her bust one of the most copied works of Egyptian art",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nefertiti",
+     "note": ""
+    },
+    {
+     "claim": "Context: almost forgotten until his city was dug up in the 1800s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akhenaten",
+     "note": "'all but lost to history until the late 19th-century discovery of Amarna'"
+    }
+   ]
+  },
+  "0a648064ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "King about 1332 BC at eight or nine, as Tutankhaten",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tutankhamun",
+     "note": "'between 8 and 9 years of age'"
+    },
+    {
+     "claim": "New name within a few years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tutankhamun",
+     "note": "In his third regnal year."
+    },
+    {
+     "claim": "Key: the name told of the return to the old gods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tutankhamun",
+     "note": "Part of ending the Aten's worship and restoring Amun."
+    },
+    {
+     "claim": "Wrong choices: age, a first war, a king's son",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tutankhamun",
+     "note": "Neither name says any of these. He was probably a king's son, but both names name only a god."
+    },
+    {
+     "claim": "Context: 'living image of the Aten' and 'living image of Amun'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tutankhamun",
+     "note": ""
+    },
+    {
+     "claim": "Context: advisers probably chose; old temples opened again",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tutankhamun",
+     "note": "'likely directed by viziers such as Ay and Horemheb'; 'reopening temples nationwide'"
+    }
+   ]
+  },
+  "4a663700bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Battle of Kadesh about 1274 BC; story on temple walls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Kadesh",
+     "note": "Abydos, Luxor, Karnak, the Ramesseum (and Abu Simbel)."
+    },
+    {
+     "claim": "In it his soldiers run away and he charges 2,500 chariots alone and wins",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/ancient/1294BC-egypt-kadesh.asp",
+     "note": "'my infantry and my chariotry having forsaken me'; '2,500 chariotry surrounding him'"
+    },
+    {
+     "claim": "Key: the enemy's own tablets say that he lost",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+     "note": "'Hittite records from Hattusa tell a different conclusion ... in which Ramesses was forced to depart from Kadesh in defeat'. Grokipedia words it more weakly: a strategic success, without claiming a total victory."
+    },
+    {
+     "claim": "Wrong choices: made after his death; over an older king's name; later weapons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+     "note": "The inscriptions are his own, from his own reign; no source gives these as reasons to doubt them."
+    },
+    {
+     "claim": "Context: Hittites kept Kadesh; most historians call it a draw",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Kadesh",
+     "note": "'widely regarded by historians as a strategic stalemate'"
+    },
+    {
+     "claim": "Context: tablets dug up at the Hittite capital in what is now Turkey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": "Hattusa, now Bogazkale."
+    }
+   ]
+  },
+  "77be96400e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Hittites; treaty about fifteen years after Kadesh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": "About 1259 BC, against about 1274 BC."
+    },
+    {
+     "claim": "Egyptian copy on temple walls; Hittite copy on clay dug up in Turkey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": "Karnak and the Ramesseum; Hattusa, 1906."
+    },
+    {
+     "claim": "Oldest peace treaty that survives from both sides",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": "'the only one from the ancient Near East for which versions from each party have survived'. The older Ebla treaty is not a two-sided survival, so the wording holds."
+    },
+    {
+     "claim": "Wrong choices: Assyrians, Trojans, Babylonians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": "None was the other party."
+    },
+    {
+     "claim": "Context: mutual help and the return of runaways",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": ""
+    },
+    {
+     "claim": "Context: Ramesses later married a Hittite princess",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": "Maathorneferure, in his year 34."
+    },
+    {
+     "claim": "Context: a copy hangs in the UN building in New York",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty",
+     "note": "'prominently displayed on a wall at the Headquarters of the United Nations'"
+    }
+   ]
+  },
+  "63cbf66df0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ineni, official of Thutmose I, about 1500 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_of_the_Kings",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'alone, no one seeing, no one hearing', in his own tomb",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+     "note": "Same words in Grokipedia: 'I supervised the excavation of the cliff-tomb of his majesty, alone, no one seeing, no one hearing.'"
+    },
+    {
+     "claim": "Key: digging the king's tomb in a cliff",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_of_the_Kings",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: buried gold, moving an old king, a secret palace door",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_of_the_Kings",
+     "note": "The words are about the cliff tomb only."
+    },
+    {
+     "claim": "Context: pyramids robbed, so hidden rock tombs in the Valley of the Kings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_of_the_Kings",
+     "note": "'to enhance security against tomb robbers who had plagued earlier pyramid complexes'"
+    },
+    {
+     "claim": "Context: almost all of those robbed too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+     "note": "'Almost all of the tombs seem to have been opened and robbed in antiquity.'"
+    },
+    {
+     "claim": "Context: priests about 3,000 years ago hid more than fifty royal mummies in one cliff tomb, found in the 1800s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Royal_Cache",
+     "note": "'more than 50 kings, queens, and other royal family members'; Grokipedia says 'over 40'. Found by locals by 1871, by officials in 1881."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, in the Hatshepsut stem: about twenty years counts her regency too; she wore the crown about fifteen. Everything else held."
+}
