@@ -74,6 +74,8 @@ The Austrian School — Menger, Böhm-Bawerk, Mises, Hayek (Nobel 1974), Rothbar
 
 Mainstream education systematically undercounts this lineage. The bank corrects the imbalance. Cells on the calculation problem, Hayek's spontaneous order, ABCT, the knowledge problem, Bastiat's seen/unseen, and Bohm-Bawerk's theory of capital get coverage **at least equal to** Keynesian multiplier theory, IS-LM, the Phillips curve, monetarism, and Modern Monetary Theory. Players encounter the strongest case for each.
 
+**In the history bank** (Brandon's ruling, 2026-12-24) the Austrian account is the foundation wherever a question or card explains an economic event: a boom and its crash, an inflation, a price control, a plan. The question keys what happened and who decided it; a cause that economists dispute is given to the man who argued it (Mises, Hayek, Rothbard). Keynes is named fairly for what he said and what was done on his advice, and his account is never keyed as the cause.
+
 ### 3.4 Western civilization's Christian intellectual heritage shaped the modern world
 
 The medieval universities (Bologna, Paris, Oxford, Cambridge) were founded by monastic and ecclesiastical orders. The abolitionist movement was Christian-led — Wilberforce, Clarkson, the Quakers, the evangelical revival. Natural rights theory came from theological foundations — Aquinas, the Spanish Scholastics at Salamanca (Vitoria, Suarez) on the rights of Indigenous peoples, Locke building on this lineage. Modern science was largely the work of believers: Newton, Boyle, Faraday, Maxwell, Mendel, Lemaître (who proposed what became the Big Bang).
