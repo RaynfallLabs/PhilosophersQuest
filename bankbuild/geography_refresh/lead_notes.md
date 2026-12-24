@@ -1634,3 +1634,8 @@ stays the place. T4 stays about 72% US ("keep it").
   plants that heat the capital area's water" (Nesjavellir gives about half),
   and "since 2014 it has pumped much of the gas back underground" (not an
   end to the pollution). Re-gated, 0. Every unit is now final.
+- T4 holds 231 (US 167, 72%), T5 229 (climate 34, one short of 35). Pick
+  briefs: T4 drops places 10, land 6, climate 2, people 6, maps 7 (US kept
+  at about 140-148 of 200); T5 drops places 8, land 4, climate 0, people 12,
+  maps 5 (people keeps 46). Both briefs now ask the agent to run the
+  shipped-card check before finishing. pick:T5 launched.
