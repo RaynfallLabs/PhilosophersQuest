@@ -1573,3 +1573,9 @@ stays the place. T4 stays about 72% US ("keep it").
   "the Yangtze" partly true for the transfer; Virgin Lands key the only
   choice naming land; Iceland's heat follows from T2's geysers. Fact-check
   launched.
+- why-people-move fact-check (3 ok, 4 error, 1 uncertain): Luanda "once"
+  among the costliest cities for foreigners; Gorée's house as the museum's
+  claim, UNESCO's wording beside Curtin's count; Ireland's island total
+  about 7.46 million; Chunyun's trips mostly by car, 2025 worker figures;
+  Qatar's lure "more boys than girls born" literally true. Revise of
+  first-nations, world-mapped and why-people-move launched.
