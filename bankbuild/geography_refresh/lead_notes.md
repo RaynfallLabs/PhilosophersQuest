@@ -1639,3 +1639,5 @@ stays the place. T4 stays about 72% US ("keep it").
   at about 140-148 of 200); T5 drops places 8, land 4, climate 0, people 12,
   maps 5 (people keeps 46). Both briefs now ask the agent to run the
   shipped-card check before finishing. pick:T5 launched.
+- b942 carded (first nations, world-mapped, why-people-move: 3/3 pass);
+  reader for b941 + b942 launched.
