@@ -1,0 +1,483 @@
+{
+ "unit": "the-persian-wars",
+ "questions": {
+  "92136c1f79": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Athens helped the rebels who took and burned Sardis (498 BC), and that is why Darius wanted revenge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ionian_Revolt",
+     "note": "Also Herodotus 5.99-102 and 5.105, and Grokipedia, Battle of Marathon ('to punish Athens and Eretria for their roles in the Ionian Revolt')."
+    },
+    {
+     "claim": "Quotation: 'Master, remember the Athenians', said by a servant three times at every dinner",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 5.105, Macaulay's words exactly. Wikipedia and Grokipedia say 'three times each day'; Herodotus says at dinner."
+    },
+    {
+     "claim": "In 490 BC Darius sent an army to punish Athens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Marathon",
+     "note": "Under Datis and Artaphernes; Darius did not go himself, and the stem does not say that he did."
+    },
+    {
+     "claim": "Wrong choice: sunk his fleet at Salamis",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Salamis",
+     "note": "480 BC, against Xerxes."
+    },
+    {
+     "claim": "Wrong choice: robbed his palace at Persepolis",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persepolis",
+     "note": "Alexander's army looted it in 330 BC; no earlier Greek attack."
+    },
+    {
+     "claim": "Wrong choice: helped Egypt drive out his army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Twenty-seventh_Dynasty_of_Egypt",
+     "note": "Athens helped Inaros's revolt in 460 BC, long after Darius died (486 BC)."
+    },
+    {
+     "claim": "Context: revolt began in 499 BC; Athens sent 20 ships; Sardis burned the next year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ionian_Revolt",
+     "note": "Herodotus 5.97; Eretria sent five more."
+    },
+    {
+     "claim": "Context: Salamis was later, against Darius's son Xerxes; Alexander's army robbed Persepolis",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Persepolis",
+     "note": ""
+    }
+   ]
+  },
+  "4821fe4476": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Spartans would not march until the moon was full, because of their law",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 6.106: 'nor until the circle of the moon should be full'."
+    },
+    {
+     "claim": "Pheidippides, a trained runner, left Athens and reached Sparta the next day",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 6.105-106: 'a runner of long day-courses', by profession."
+    },
+    {
+     "claim": "About 150 miles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pheidippides",
+     "note": "240 km (149 miles); Wikipedia gives 225 km (140 miles). 'About' covers both."
+    },
+    {
+     "claim": "The Persians were coming, he said, and Athens begged for help",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pheidippides",
+     "note": "He said that Eretria had already fallen and asked Sparta not to let Athens be enslaved. A fair paraphrase."
+    },
+    {
+     "claim": "Wrong choices: the new year, an answer from Delphi, the end of the harvest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Marathon",
+     "note": "None is given in Herodotus, Grokipedia or Wikipedia; only the full moon and the Carneia."
+    },
+    {
+     "claim": "Context: probably a holy festival (the Carneia)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Marathon",
+     "note": "Herodotus does not name it, so 'probably' is right."
+    },
+    {
+     "claim": "Context: 2,000 Spartans came after the battle was won, looked over the field, praised the Athenians and went home",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 6.120."
+    },
+    {
+     "claim": "Context: only the men of Plataea fought beside the Athenians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Marathon",
+     "note": "About 1,000 men."
+    },
+    {
+     "claim": "Context: the charge at a run, and the Persians thought them mad",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 6.112. Wikipedia doubts that they ran the whole eight furlongs; the context does not say that they did."
+    }
+   ]
+  },
+  "f53c3cf1fd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Xerxes ordered the Hellespont given 300 lashes",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 7.34 (7.35 in some editions)."
+    },
+    {
+     "claim": "Bridges over the Hellespont, broken up by a storm",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xerxes%27s_pontoon_bridges",
+     "note": ""
+    },
+    {
+     "claim": "A strait nearly a mile wide",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xerxes%27s_pontoon_bridges",
+     "note": "Seven stadia, about 1,300 m, in Herodotus; about 1.4 km (0.87 mile) at the narrowest today; one estimate at Abydos is 2,000 m. The strait is wider elsewhere, so 'nearly a mile wide there' would be exact, but the stem passes."
+    },
+    {
+     "claim": "Wrong choices: 300 jars of wine, 300 loads of stone, 300 fires",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "None is in Herodotus. At the crossing Xerxes did pour an offering from one gold cup and burn incense on the bridges (7.54), so 'pour wine' is safe only because the choice says 300 jars and the stem asks about the time after the storm."
+    },
+    {
+     "claim": "Context: chains thrown in; done to punish the sea",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "A pair of fetters (7.34-35)."
+    },
+    {
+     "claim": "Context: hundreds of warships side by side, with a road of planks and earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xerxes%27s_pontoon_bridges",
+     "note": "360 and 314 ships; planks, brushwood and earth."
+    },
+    {
+     "claim": "Context: seven days and nights to cross, 480 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Xerxes%27s_pontoon_bridges",
+     "note": "Herodotus 7.56."
+    }
+   ]
+  },
+  "1217dd8254": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Themistocles talked the Athenians into building warships with the silver",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Themistocles",
+     "note": "Herodotus 7.144."
+    },
+    {
+     "claim": "Slaves dug the silver at Laurion",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Themistocles",
+     "note": "Also Wikipedia, Mines of Laurion (almost 20,000 slaves by one estimate)."
+    },
+    {
+     "claim": "A rich new vein in 483 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Themistocles",
+     "note": ""
+    },
+    {
+     "claim": "The citizens meant to share out the money",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 7.144: ten drachmas to each man."
+    },
+    {
+     "claim": "Three years later, about half of the fleet that beat Xerxes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Salamis",
+     "note": "About 180 of about 370 ships, 480 BC."
+    },
+    {
+     "claim": "Wrong choice Miltiades: won at Marathon, dead by then",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Themistocles",
+     "note": "Died 489 BC."
+    },
+    {
+     "claim": "Wrong choice Aristides: spoke against the fleet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Themistocles",
+     "note": "Both Grokipedia and Wikipedia say that he opposed it."
+    },
+    {
+     "claim": "Wrong choice Pericles: led Athens a generation later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pericles",
+     "note": "Born about 495 BC; leading man from about 461 BC."
+    },
+    {
+     "claim": "Context: he said that the ships were for the war with Aegina, an island nearby",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 7.144; also Grokipedia, Themistocles."
+    }
+   ]
+  },
+  "d43a774622": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Themistocles said that the wooden wall was the ships",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 7.143."
+    },
+    {
+     "claim": "The oracle at Delphi promised that a wooden wall would keep them safe",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 7.141, 'bulwark of wood'. This was the second answer; the first told them to flee. The stem does not say 'first', so it passes."
+    },
+    {
+     "claim": "Asked as Xerxes came toward them with his army",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus sets it after the march had begun and before the Greeks heard that Xerxes was at Sardis (7.138-145); modern writers say 481 or 480 BC. The stem gives no date for it."
+    },
+    {
+     "claim": "Some old men thought of the thorn fence once round the Acropolis",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 7.142."
+    },
+    {
+     "claim": "Wrong choices: Spartan shields, the northern forests, a new fort at the harbor",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "None is in Herodotus. Themistocles did build up the harbor at Piraeus, but nobody read the oracle that way."
+    },
+    {
+     "claim": "Context: the people believed him and left the city; a few stayed behind planks and doors",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.51: 'with doors and with a palisade of timber'."
+    },
+    {
+     "claim": "Context: the Persians climbed the rock, killed them and burned the temples, 480 BC",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.53; also Grokipedia, Second Persian invasion of Greece."
+    }
+   ]
+  },
+  "0d0afb60b2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he sent word that the Greeks were about to flee",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.75, by Sicinnus; also Grokipedia, Themistocles and Battle of Salamis."
+    },
+    {
+     "claim": "The Greek fleet was badly outnumbered",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Salamis",
+     "note": "About 370 ships against 600 to 800 by modern estimates."
+    },
+    {
+     "claim": "Themistocles wanted the battle in the narrow strait, where numbers would not help; he tricked the king",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Salamis",
+     "note": "In Herodotus the message goes to the commanders; Grokipedia and Wikipedia say to Xerxes."
+    },
+    {
+     "claim": "Wrong choices: old ships shown to spies, half the ships hidden behind an island, his own ships burned",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Salamis",
+     "note": "None is in the sources read. Two near things are not Themistocles's lure: some said that the Corinthians sailed off (other Greeks denied it), and the ships of Aegina waited at the end of the strait for Persians in flight."
+    },
+    {
+     "claim": "Context: a trusted servant carried it; the Persians sent ships in the night to shut the Greeks in",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.75-76. Sicinnus was a slave who taught Themistocles's children."
+    },
+    {
+     "claim": "Context: Persian ships crowded together and lost their order",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Salamis",
+     "note": ""
+    },
+    {
+     "claim": "Context: 200 or more Persian ships lost, about 40 Greek",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Salamis",
+     "note": "Wikipedia: 200 to 300, and 40."
+    },
+    {
+     "claim": "Context: Xerxes watched from a seat on the shore, and soon went home",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.90, below Mount Aigaleos; the return is in Grokipedia, Battle of Salamis."
+    }
+   ]
+  },
+  "439ec5c129": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she rammed and sank a ship of her own side, from Calynda",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.87: 'a ship of her own side manned by Calyndians'."
+    },
+    {
+     "claim": "Queen Artemisia brought five ships of her own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Artemisia_I_of_Caria",
+     "note": "Herodotus 7.99."
+    },
+    {
+     "claim": "She had told Xerxes not to fight at sea",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.68-69."
+    },
+    {
+     "claim": "An Athenian warship chased hers at Salamis",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.87."
+    },
+    {
+     "claim": "Wrong choices: burned her sails, threw her gold in the sea, hid behind an island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Artemisia_I_of_Caria",
+     "note": "None is in any account. Polyaenus's tale of false Greek colors is not among the choices."
+    },
+    {
+     "claim": "Context: the Athenian captain took her for a friend and turned away; Xerxes thought that she had sunk an enemy",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.87-88."
+    },
+    {
+     "claim": "Quotation: 'My men have become women, and my women men'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 8.88, Macaulay's words exactly; 'is said to have cried' is right, for Herodotus reports it as told."
+    }
+   ]
+  },
+  "6ce1876d15": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Pausanias said that the meals showed how foolish MARDONIUS was to rob the poor",
+     "result": "uncertain",
+     "source": "https://laudatortemporisacti.blogspot.com/2024/02/a-tale-of-two-dinners.html?m=0",
+     "note": "The deed and the point of the joke are right (Herodotus 9.82), but he names no one. Macaulay: 'the senselessness of this leader of the Medes'; Godley: 'the foolishness of the leader of the Medes'. That may well mean Mardonius, whose table it was, but the modern translation quoted at this link (Waterfield's) has 'just how stupid the Persian king is', that is Xerxes, whose tent it had been. Fix: key 'How foolish the Persian leader was to rob the poor' and open the context 'The Persian leader had food like this, Pausanias said, and still he came to take the Greeks' poor supper from them.' The wrong choices can stay."
+    },
+    {
+     "claim": "What the leader came to do: take the Greeks' poor fare from them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 9.82: 'came to us who have such sorry fare as ye see here, in order to take it away from us'."
+    },
+    {
+     "claim": "Pausanias of Sparta led the Greeks at Plataea in 479 BC; Mardonius was killed; the invasion ended",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Plataea",
+     "note": "He was regent, not king, and the stem does not call him king."
+    },
+    {
+     "claim": "Xerxes had left the army in Greece",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Plataea",
+     "note": ""
+    },
+    {
+     "claim": "The dead man's cooks made a Persian banquet, his own servants a Spartan supper; he laughed and sent for the Greek commanders",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "Herodotus 9.82."
+    },
+    {
+     "claim": "Wrong choices: soft from rich living, how well the Greeks would eat, more to fight for",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm",
+     "note": "He says none of these in 9.82. 'Soft from rich living' is a moral that a reader might draw, but the stem asks what he said."
+    },
+    {
+     "claim": "Context: Athens gave about half the ships at Salamis the year before",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Salamis",
+     "note": ""
+    },
+    {
+     "claim": "Context: Persia never sent another great army into Greece",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Second_Persian_invasion_of_Greece",
+     "note": "'avoiding further large-scale invasions'"
+    }
+   ]
+  },
+  "c70b521413": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Herodotus, called the father of history by Cicero",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Herodotus",
+     "note": "On the Laws, book 1; Wikipedia, Herodotus and Thucydides, say the same."
+    },
+    {
+     "claim": "A small child when Xerxes marched on Greece",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Herodotus",
+     "note": "Born about 484 BC, so about four in 480 BC."
+    },
+    {
+     "claim": "Traveled widely and asked Greeks and Persians",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Histories_(Herodotus)",
+     "note": "'Persian nobles, Greek veterans'. One modern scholar, Fehling, doubts that some of his informants were real; the stem passes at this grade."
+    },
+    {
+     "claim": "Wrote so that the great deeds of both sides would not be forgotten",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herodotus",
+     "note": "The opening of the Histories."
+    },
+    {
+     "claim": "Wrong choices: Homer (poet, about 700 BC), Thucydides (born about 460 BC), Plutarch (about AD 100)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thucydides",
+     "note": "Thucydides is sometimes called the father of scientific history, but by modern writers, and he was not born in 480 BC. Homer and Plutarch checked on their Wikipedia pages."
+    },
+    {
+     "claim": "Context: born in a Greek city under Persian rule",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Herodotus",
+     "note": "Halicarnassus."
+    },
+    {
+     "claim": "Context: historia, inquiry, is the source of the word history",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History",
+     "note": "Also Wikipedia, Histories (Herodotus)."
+    },
+    {
+     "claim": "Context: he counted 1,700,000 foot soldiers; historians today think far fewer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Histories_(Herodotus)",
+     "note": "Herodotus 7.60; most modern estimates are 300,000 or fewer."
+    },
+    {
+     "claim": "Context: Thucydides wrote about the later war between Athens and Sparta",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thucydides",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Herodotus was read in Macaulay's translation (Project Gutenberg 2456) through a page reader that gives summaries and short quotes; every quotation printed in the unit matched it. Perseus and LacusCurtius could not be opened. The one open point is whom Pausanias mocks in 9.82: no scholarly commentary on it could be opened, only translations that differ."
+}

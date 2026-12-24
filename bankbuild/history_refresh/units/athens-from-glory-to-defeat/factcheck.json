@@ -1,0 +1,500 @@
+{
+ "unit": "athens-from-glory-to-defeat",
+ "questions": {
+  "0b003c52e9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Pericles was elected general about fifteen years in a row",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pericles",
+     "note": "Grokipedia: 'fifteen consecutive terms'; Plutarch: 'no less than fifteen years', re-elected each year. He was put out for a time in 430 BC and chosen again, so 'about' is needed and is there."
+    },
+    {
+     "claim": "He had the city pay its jurors, so that a poor man could afford to serve",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Aristotle/athenian_const.2.2.html",
+     "note": "'Pericles was also the first to institute pay for service in the law-courts.' Aristotle's school gives his motive as winning favor against the rich Cimon; Grokipedia says that the pay let citizens of limited means serve. The stem gives the effect, which is true."
+    },
+    {
+     "claim": "Stem: 'He also had marble temples built on the hill above the city'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Acropolis_of_Athens",
+     "note": "Sources disagree on the plural. In his lifetime one temple went up on the Acropolis, the Parthenon; his other great work there, the Propylaea, is a gateway. Grokipedia has the temple of Athena Nike decreed in 427 BC, after his death, and calls the Erechtheion (421 to 406 BC) 'post-Periclean'. Wikipedia (Acropolis of Athens) says loosely that 'most of the major temples' there were rebuilt by his order, and has work on Athena Nike under way in 449 BC. The key is not affected. Fix: 'He also had a great marble temple built on the hill above the city.'"
+    },
+    {
+     "claim": "Wrong choice and context: Solon gave Athens new laws about 150 years earlier",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Solon",
+     "note": "Archon in 594 BC; Pericles's run as general began about 444 BC."
+    },
+    {
+     "claim": "Wrong choice and context: Themistocles built the fleet that beat the Persians",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Themistocles",
+     "note": "He had the silver spent on triremes; Salamis, 480 BC; ostracized about 471 BC."
+    },
+    {
+     "claim": "Wrong choice: Alcibiades is not the man",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alcibiades",
+     "note": "Made a general only after the Peace of Nicias (421 BC), when Pericles was dead."
+    },
+    {
+     "claim": "Context: led Athens until 429 BC; the years are often called its golden age",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pericles",
+     "note": "'often termed the Golden Age'; died in the autumn of 429 BC."
+    }
+   ]
+  },
+  "29ea96b813": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Parthenon was built in the 440s and 430s BC, and Pericles drove it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Parthenon",
+     "note": "447 to 438 BC, the last details by 432 BC."
+    },
+    {
+     "claim": "Key: rivals complained that the allies' money paid for it, as Plutarch tells it",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/pericles.html",
+     "note": "The 'common treasure of the Greeks' was taken from Delos and spent to dress up the city like 'some vain woman'; it was 'contributed ... for the war'."
+    },
+    {
+     "claim": "'Much of the money' came from the allies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Parthenon",
+     "note": "'Financing came predominantly from the Delian League's treasury.' Some scholars (Kallet-Marx, 1989; Giovannini) dispute how much came straight from tribute and how much through Athena's treasury. 'Much of', given beside Plutarch's report, is safe; never 'all'."
+    },
+    {
+     "claim": "Wrong choices: Persian camps, judges' fines, gifts to Delphi",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/pericles.html",
+     "note": "None is in Plutarch's complaint, and no source read gives any of them as the Parthenon's money."
+    },
+    {
+     "claim": "Context: the league under Athens paid every year for a fleet against Persia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Delian_League",
+     "note": "Formed in 478 BC to go on fighting Persia; yearly tribute first set at 460 talents. Some members gave ships."
+    },
+    {
+     "claim": "Context: Pericles answered that Athens owed no account while it kept them safe",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/pericles.html",
+     "note": "They 'were in no way obliged to give any account of those moneys to their allies', so long as they kept up their defense."
+    },
+    {
+     "claim": "Context: cities that tried to leave were forced back; the league became an empire",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Delian_League",
+     "note": "Naxos and Thasos."
+    }
+   ]
+  },
+  "db7f75181f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Nicias rented out his slaves at Laurion, as Xenophon tells it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1179/1179-h/1179-h.htm",
+     "note": "'owned a thousand men in the silver mines, whom he let out to Sosias, a Thracian'."
+    },
+    {
+     "claim": "Context: a thousand slaves, a small coin a day for each",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1179/1179-h/1179-h.htm",
+     "note": "'a net obol a day ... for every slave of the thousand'."
+    },
+    {
+     "claim": "Laurion's silver helped to pay for Athens's warships",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mines_of_Laurion",
+     "note": "The surplus of 483 BC went into about 200 warships."
+    },
+    {
+     "claim": "Nicias was a rich Athenian general",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nicias",
+     "note": "He inherited a fortune and served as strategos in the war."
+    },
+    {
+     "claim": "Wrong choices: sold bread and oil, lent money, carried silver in his ships",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1179/1179-h/1179-h.htm",
+     "note": "None is in Xenophon's passage or in Wikipedia's page on Nicias. Plutarch adds that he had works at Laurion himself; no choice touches that."
+    },
+    {
+     "claim": "Context: slaves did nearly all the digging, perhaps 10,000 to 20,000",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mines_of_Laurion",
+     "note": "'total mine labor estimated at 10,000-20,000'; Wikipedia: 'almost 20,000'."
+    },
+    {
+     "claim": "Context: often in chains",
+     "result": "ok",
+     "source": "https://www.attalus.org/old/athenaeus6d.html",
+     "note": "Athenaeus: of the Attic slaves 'the greater part worked in the mines, being kept in chains'; Grokipedia: 'often chained'."
+    }
+   ]
+  },
+  "0bff4defc9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a plague broke out in Athens in 430 BC, the year after the war began",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plague_of_Athens",
+     "note": "Summer of 430 BC; Wikipedia: the second year of the war."
+    },
+    {
+     "claim": "Sparta the stronger on land, Athens at sea; war from 431 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Peloponnesian_War",
+     "note": "About 300 Athenian triremes at the start."
+    },
+    {
+     "claim": "Pericles told the country people to come inside the walls, fed by sea",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.2.second.html",
+     "note": "They were 'to carry in their property from the country'; the people then brought in their families."
+    },
+    {
+     "claim": "Wrong choices: earthquake, fire in the ships and grain, slaves opening the gates",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.2.second.html",
+     "note": "None happened at Athens in 430 BC. The quake in this book was at Delos before the war, and the opened gates were Plataea's."
+    },
+    {
+     "claim": "Context: it killed perhaps one Athenian in four",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plague_of_Athens",
+     "note": "25 to 33 percent; Wikipedia: around 25 percent."
+    },
+    {
+     "claim": "Context: it killed Pericles in 429 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Plague_of_Athens",
+     "note": "Plutarch names the plague; Thucydides gives only the time of his death. Both encyclopedias accept it."
+    },
+    {
+     "claim": "Context: the war went on for 25 more years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peloponnesian_War",
+     "note": "429 to 404 BC, counted as one war as Thucydides counts it, with the Peace of Nicias inside it."
+    }
+   ]
+  },
+  "831653c048": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Melos asked to be a friend and fight for neither side",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+     "note": "'we invite you to allow us to be friends to you and foes to neither party'."
+    },
+    {
+     "claim": "Key: a free Melos would make Athens look weak",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+     "note": "'your friendship will be an argument to our subjects of our weakness, and your enmity of our power'."
+    },
+    {
+     "claim": "416 BC; the men killed, the women and children sold",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+     "note": "'put to death all the grown men whom they took, and sold the women and children for slaves'. The talks were in the summer of 416 BC and the surrender the next winter; the stem ties 416 only to the refusal."
+    },
+    {
+     "claim": "Wrong choice: Melos would sell grain to Sparta",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+     "note": "Not in the talks; grain comes only later, in a night raid during the siege."
+    },
+    {
+     "claim": "Wrong choice: Melos had refused to help Greece against Persia",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/8.47.1-8.49.2",
+     "note": "False in fact as well: Herodotus lists two Melian ships in the Greek fleet at Salamis."
+    },
+    {
+     "claim": "Wrong choice: gold mines on Melos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Melos",
+     "note": "No gold in the talks; the page names only sulfur and volcanic materials."
+    },
+    {
+     "claim": "Context: Athens sent 500 settlers",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+     "note": "'sent out five hundred colonists'."
+    }
+   ]
+  },
+  "4800833225": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Alcibiades talked Athens into the fleet against Syracuse, 415 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alcibiades",
+     "note": "His speech for the expedition is in Thucydides, book 6."
+    },
+    {
+     "claim": "Stem: 'After it sailed, he was charged with mocking the secret rites of the gods'",
+     "result": "error",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.6.sixth.html",
+     "note": "Order of events. He was accused BEFORE the fleet sailed: Thucydides says that he 'repelled on the spot the charges in question' and offered to stand trial before going, and that his enemies had him sail first, so as to call him home later. Wikipedia: the fleet sailed 'with the charges unresolved'. Plutarch agrees, and adds that Thessalus laid a formal charge after he had gone. What came after the sailing was the order to come home for trial. Fix: 'One Athenian talked his city into sending a great fleet against Syracuse, in Sicily, in 415 BC. His enemies had charged him with mocking the secret rites of the gods. Called home from the fleet to be tried, he slipped away to Sparta and told the Spartans how to beat Athens. Who was he?'"
+    },
+    {
+     "claim": "He slipped away to Sparta and advised the Spartans",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_6",
+     "note": "He crossed from Thurii in a trading vessel; at Sparta he urged a Spartan commander for Syracuse and a fort at Decelea."
+    },
+    {
+     "claim": "Context: the Spartans sent a commander and built a fort in Athens's countryside",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_6",
+     "note": "Gylippus was named to the command, and they turned to fortifying Decelea."
+    },
+    {
+     "claim": "Context: later left Sparta for the Persians, then Athens took him back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alcibiades",
+     "note": "To Tissaphernes; voted back in 411 BC, home in 407 BC."
+    },
+    {
+     "claim": "Wrong choice: Nicias",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nicias",
+     "note": "He opposed the expedition and was put to death in Sicily."
+    },
+    {
+     "claim": "Wrong choice: Cleon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cleon",
+     "note": "Killed at Amphipolis in 422 BC."
+    },
+    {
+     "claim": "Wrong choice and context: Themistocles had fled to Persia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Themistocles",
+     "note": "Ostracized about 471 BC, served Artaxerxes, died in 459 BC."
+    }
+   ]
+  },
+  "ca7f2e9b41": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: some prisoners won their freedom by teaching lines of Euripides, as Plutarch tells it",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/nicias.html",
+     "note": "'released from their slavery by teaching what they could remember of his poems'."
+    },
+    {
+     "claim": "Stem: 'Athens lost its whole army and fleet in Sicily in 413 BC'",
+     "result": "uncertain",
+     "source": "https://www.usni.org/magazines/naval-history/2022/april/making-naval-disaster",
+     "note": "True of the force in Sicily (Thucydides 7.87: 'their fleet, their army, everything was destroyed'), but it can be read as every soldier and ship that Athens had. About 100 reserve triremes were still at home (search extract of this page), Grokipedia puts the loss at about a third of its naval strength, and this unit's next question has Athens winning a sea battle in 406 BC. Fix: 'In 413 BC Athens lost the whole army and fleet that it had sent to Sicily.'"
+    },
+    {
+     "claim": "Thousands shut in stone quarries, many sold as slaves",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_7",
+     "note": "Not fewer than 7,000; after some seventy days all but the Athenians and the Greeks of Sicily and Italy were sold. Plutarch has Athenians sold and branded too."
+    },
+    {
+     "claim": "Plutarch wrote about 500 years later",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/arts/culture-magazines/parallel-lives",
+     "note": "The Parallel Lives date from the early 100s AD; Plutarch died about AD 120."
+    },
+    {
+     "claim": "Wrong choices: copies of Phidias, vase scenes, warships",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/nicias.html",
+     "note": "None is in Plutarch's story."
+    },
+    {
+     "claim": "Context: Euripides wrote tragedies for Athens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Euripides",
+     "note": "About 480 to 406 BC, so he was alive to be thanked."
+    },
+    {
+     "claim": "Context: the freed men thanked him when they got home",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Plutarch/nicias.html",
+     "note": "The text says that many who got home are said to have thanked him."
+    },
+    {
+     "claim": "Context: few came back",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_7",
+     "note": "'few out of many returned home'."
+    }
+   ]
+  },
+  "2d6775f156": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: blamed for not picking up the men from the wrecked ships",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
+     "note": "Condemned as 'guilty of not rescuing the heroes of the late sea fight'."
+    },
+    {
+     "claim": "Stem: 'The generals came home, and the citizens met in the Assembly and voted to put six of them to death'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Arginusae",
+     "note": "The counts are blurred. Eight generals commanded; two (Protomachus and Aristogenes) never came home. Xenophon says that the vote condemned all eight, and that 'the six who were in Athens were put to death'. As written, all came home and the vote picked out six. The key is not affected. Fix: 'Six of its eight generals came home, and the citizens met in the Assembly and voted to put them to death.'"
+    },
+    {
+     "claim": "A great sea battle won over Sparta in 406 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Arginusae",
+     "note": "Sparta lost 70 to 77 ships, Athens 25."
+    },
+    {
+     "claim": "Wrong choice: letting most of Sparta's ships get away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Arginusae",
+     "note": "Not the charge. About 70 of the 120 to 140 Spartan ships in the battle were lost; the 50 left at Mytilene did escape, but the generals were not tried for it."
+    },
+    {
+     "claim": "Wrong choice: making peace without a vote",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
+     "note": "No such charge."
+    },
+    {
+     "claim": "Wrong choice: losing more ships than Sparta",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Arginusae",
+     "note": "False: 25 against some 70."
+    },
+    {
+     "claim": "Context: the storm, 25 wrecked ships",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
+     "note": "'twenty-five ships, crews and all', except a few; 'the magnitude of the storm alone' stopped the rescue."
+    },
+    {
+     "claim": "Context: judged together with one vote; the Athenians were soon sorry",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
+     "note": "'Not long after, repentance seized the Athenians.'"
+    },
+    {
+     "claim": "Context: two years later Athens lost the war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peloponnesian_War",
+     "note": "404 BC."
+    }
+   ]
+  },
+  "f04893130d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Persia paid for Sparta's ships",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peloponnesian_War",
+     "note": "'Sparta, led by Lysander, built a Persian-financed fleet.' Thucydides 2.65: Cyrus 'furnished the funds for the Peloponnesian navy'."
+    },
+    {
+     "claim": "Sparta strong on land with few good ships at the start",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peloponnesian_War",
+     "note": "Its side was 'almost exclusively land-based', except for Corinth."
+    },
+    {
+     "claim": "405 BC: Lysander captured nearly the whole Athenian fleet",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
+     "note": "171 ships taken; nine escaped with Conon."
+    },
+    {
+     "claim": "Athens lived on grain by sea, starved and gave up the next spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Aegospotami",
+     "note": "No grain could come in; surrender in March or April 404 BC."
+    },
+    {
+     "claim": "Wrong choices: Egypt, Carthage, Macedon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peloponnesian_War",
+     "note": "None paid for Sparta's fleet. Macedon was on Sparta's side only for a time, until 421 BC, and not as a paymaster."
+    },
+    {
+     "claim": "Context: Cyrus, a Persian prince, gave Lysander gold to pay his rowers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lysander",
+     "note": "10,000 darics, to raise the pay from three obols to four."
+    },
+    {
+     "claim": "Context: Sparta and Athens had fought side by side against Persia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Themistocles",
+     "note": "In the war of 480 BC."
+    },
+    {
+     "claim": "Context: the long walls pulled down to the music of flutes, 404 BC",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1174/1174-h/1174-h.htm",
+     "note": "'to the accompaniment of female flute-players'."
+    }
+   ]
+  },
+  "a6c84c140f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: exile let him spend time with both sides",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+     "note": "He says that he was present with both parties, 'and had leisure to observe affairs somewhat particularly'. Grokipedia quotes the same words."
+    },
+    {
+     "claim": "A general who came too late to save a town; banished twenty years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thucydides",
+     "note": "Amphipolis, 424 BC, taken by Brasidas."
+    },
+    {
+     "claim": "He worked on his history in that time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thucydides",
+     "note": "He began when the war broke out and gave himself to it in exile."
+    },
+    {
+     "claim": "Wrong choices: secret letters, no fear of Athens, copying older writers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thucydides",
+     "note": "He claims none of them. He criticized earlier writers for stories that they had not tested."
+    },
+    {
+     "claim": "Context: often among the Spartans and their allies",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+     "note": "More with the Peloponnesians, he says, because of his exile."
+    },
+    {
+     "claim": "Context: eyewitnesses differed, and he tested each report",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1",
+     "note": "He did not trust 'the first source that came to hand'; the work was hard from 'the want of coincidence between accounts of the same occurrences by different eye-witnesses'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys are right and no wrong choice is defensible. The four flags are wording in the stems, each with a one-line fix. If the Alcibiades stem is changed, F19 and F20 of facts.md should say that he was accused before the fleet sailed and called home after it."
+}

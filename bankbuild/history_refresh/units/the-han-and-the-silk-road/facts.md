@@ -50,3 +50,11 @@ Liu Bang, a peasant's son, founded the Han dynasty; Emperor Wu opened a school s
 
 ## Myths and mix-ups
 - Cai Lun as the sole inventor of paper (F26). The dream of the golden man as plain fact (F30). Han officials all chosen by examination (F8). The Silk Road as one road that merchants traveled end to end (F29). Emperor Wu, Liu Bang and the First Emperor run together. Zhang Qian sent out to trade: he was sent to find an ally (F13).
+
+## Added in the revision (2026-12-24)
+- F40. By tradition Confucius (551 to 479 BC) gathered or edited the Five Classics; many modern scholars doubt it. The Book of Rites "describes ancient rites, social forms and court ceremonies", that is, good manners. None of the five is a book of law, of war, or of numbers and trade. https://en.wikipedia.org/wiki/Four_Books_and_Five_Classics
+- F41. The horses of Ferghana "were fast, tough and had high endurance". https://en.wikipedia.org/wiki/Ferghana_horse
+- F42. Ban Zhao (about AD 45 or 49 to about 116 or 120) was the younger sister of the twins Ban Gu and Ban Chao. https://grokipedia.com/page/Ban_Zhao ; https://en.wikipedia.org/wiki/Ban_Zhao
+- F43. Silk is had by boiling the cocoon, finding the loose end of its thread and winding it off onto a reel; the worms eat mulberry leaves, and the work began in China. https://en.wikipedia.org/wiki/Sericulture
+- F44. (Wrong choices for Buddhism) The first Christian mission on record in China, led by the monk Alopen, reached Chang'an in AD 635; Islam came in the 600s, by sea and by the Silk Road. Hindu gods and stories reached China mostly inside Buddhism, and later with merchants by sea. No version of the golden man's dream has any faith but the Buddha's. https://en.wikipedia.org/wiki/Church_of_the_East_in_China ; https://en.wikipedia.org/wiki/Islam_in_China ; https://en.wikipedia.org/wiki/Hinduism_in_China
+- F45. Estimates for the Roman Empire about the time of Augustus: about 45 million (Frier), 54 million (Beloch), 60 million (Harper). The Han count of AD 2 was 57,671,400. The Han held Lelang in northern Korea, and from about 60 BC a protectorate over the states of the Tarim Basin in Central Asia. https://en.wikipedia.org/wiki/Demography_of_the_Roman_Empire ; https://grokipedia.com/page/Han_dynasty

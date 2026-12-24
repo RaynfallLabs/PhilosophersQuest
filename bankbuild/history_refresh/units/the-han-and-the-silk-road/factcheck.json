@@ -1,0 +1,476 @@
+{
+ "unit": "the-han-and-the-silk-road",
+ "questions": {
+  "5794858f52": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Liu Bang, a peasant's son and village officer (tingzhang), led convicts to the First Emperor's tomb, lost many, let the rest go and hid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_Gaozu_of_Han",
+     "note": "Shiji 8: 高祖以亭長為縣送徒酈山，徒多道亡 ... 夜乃解縱所送徒; 隱於芒、碭山澤巖石之閒."
+    },
+    {
+     "claim": "The law would have put him to death for it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han",
+     "note": "'under Qin law, allowing prisoners to escape was punishable by death'. Grokipedia says only 'imperial punishment'."
+    },
+    {
+     "claim": "He ruled all of China by 202 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_Gaozu_of_Han",
+     "note": "Proclaimed emperor on February 28, 202 BC."
+    },
+    {
+     "claim": "Wrong choice and context: Xiang Yu, from a family of generals of Chu, was the rival he beat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Xiang_Yu",
+     "note": "The Xiang clan 'served as generals of the state of Chu for generations'."
+    },
+    {
+     "claim": "Wrong choice and context: Chen Sheng had started the first revolt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chen_Sheng",
+     "note": "A poor farm worker leading conscripts to Yuyang, not to the tomb; revolt of 209 BC; dead by 208 BC, so he never ruled China."
+    },
+    {
+     "claim": "Wrong choice and context: Emperor Wu was a later emperor of Liu Bang's family",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_Wu_of_Han",
+     "note": "Reigned 141 to 87 BC."
+    },
+    {
+     "claim": "Context: his family ruled for most of the next four hundred years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Han_dynasty",
+     "note": "206 BC to AD 220, broken by Wang Mang (AD 9 to 23): 'most of' is right."
+    },
+    {
+     "claim": "Context: more than nine in ten people in China call themselves Han, from the dynasty's name",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Han_Chinese",
+     "note": "91.11 percent in the census of 2020."
+    }
+   ]
+  },
+  "6ec8ac9327": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the students studied old books of poems and history (the Classics)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_Wu_of_Han",
+     "note": "'initially enrolling fifty students to study the Classics under official erudites'."
+    },
+    {
+     "claim": "School opened at the capital in 124 BC with fifty students",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Government_of_the_Han_dynasty",
+     "note": "Date here; the fifty students in Grokipedia and Shiji 121 (置弟子五十人)."
+    },
+    {
+     "claim": "Most officials were recommended by governors or were relatives of high officials",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Government_of_the_Han_dynasty",
+     "note": "'recommended men from the commanderies', 'family relatives of high officials', or graduates of the university."
+    },
+    {
+     "claim": "Wrong choices: war and weapons, laws and crimes, numbers and maps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Four_Books_and_Five_Classics",
+     "note": "None of the Five Classics is a book of war, law, or numbers and maps; Shiji 121 names the Odes, Documents, Rites, Changes and Annals."
+    },
+    {
+     "claim": "Context: the Five Classics hold poems, history, manners and ways to tell the future, and are linked with Confucius",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Four_Books_and_Five_Classics",
+     "note": ""
+    },
+    {
+     "claim": "Context: tested every year; one who knew a single book well could be given a post",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷121",
+     "note": "一歲皆輒試，能通一藝以上，補文學掌故缺."
+    },
+    {
+     "claim": "Context: less than a hundred years earlier the First Emperor had ordered books of poems and history burned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burning_of_books_and_burying_of_scholars",
+     "note": "213 BC, 89 years before 124 BC."
+    }
+   ]
+  },
+  "086021df29": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he was sent to win the Yuezhi as allies in a war on the Xiongnu",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhang_Qian",
+     "note": "'forge an alliance with the Yuezhi against the Xiongnu nomads'; Wikipedia agrees. In 138 BC the war was still being planned (it opened in 133 BC), and the key does not say otherwise."
+    },
+    {
+     "claim": "Left in 138 BC with about a hundred men",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhang_Qian",
+     "note": "Shiji 123: 百餘人."
+    },
+    {
+     "claim": "The Xiongnu held him more than ten years",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷123",
+     "note": "留騫十餘歲. Wikipedia's 'enslaved him for thirteen years' runs the captivity into the whole journey; the Shiji and Grokipedia support the stem."
+    },
+    {
+     "claim": "Came home with only one of his men",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷123",
+     "note": "去十三歲，唯二人得還: he and Ganfu. Wikipedia agrees. Grokipedia says 'about five survivors' in one place; the Shiji is the primary source."
+    },
+    {
+     "claim": "Wrong choices: to sell silk, to find a drug of youth, to find a road to Rome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhang_Qian",
+     "note": "No source gives any of these as his errand; it was diplomatic."
+    },
+    {
+     "claim": "Context: the Xiongnu had driven the Yuezhi from their old home; settled in good land, they said no",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yuezhi",
+     "note": "Beaten about 176 BC; they were living in peace and had no wish for revenge."
+    },
+    {
+     "claim": "Context: his news sent envoys and traders west on the routes we call the Silk Road",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silk_Road",
+     "note": "His report of 126 BC led to a larger mission in 119 BC."
+    }
+   ]
+  },
+  "f3bb35cde2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the emperor wanted Ferghana's fine horses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/War_of_the_Heavenly_Horses",
+     "note": ""
+    },
+    {
+     "claim": "Ferghana (Dayuan) was a land of walled towns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dayuan",
+     "note": "'They have walled cities and houses'; Shiji 123: 有城郭屋室."
+    },
+    {
+     "claim": "They would not sell and had his envoys killed",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷123",
+     "note": "令其東邊郁成遮攻殺漢使: Ferghana ordered its border town to do it."
+    },
+    {
+     "claim": "60,000 soldiers in 102 BC; those who got there besieged the chief city for more than forty days",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷123",
+     "note": "出敦煌者六萬人; 漢兵到者三萬人; 攻之四十餘日. The date (autumn 102 BC) is in Wikipedia and Grokipedia. A smaller army had failed in 104 BC; the stem does not deny it."
+    },
+    {
+     "claim": "Wrong choices: grape wine, white jade, iron swords",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dayuan",
+     "note": "Ferghana did make grape wine, and envoys brought grape seeds home, but the gold, the refusal and the war were over the horses. No source has a demand for jade or swords."
+    },
+    {
+     "claim": "Context: called heavenly horses and said to sweat blood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ferghana_horse",
+     "note": ""
+    },
+    {
+     "claim": "Context: he had offered a thousand pieces of gold and a horse made of gold",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷123",
+     "note": "持千金及金馬; Wikipedia agrees."
+    },
+    {
+     "claim": "Context: the nobles killed their own king and gave up the horses; little more than 10,000 soldiers came home",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷123",
+     "note": "共殺其王毋寡; 軍入玉門者萬餘人. Wikipedia: about 10,000."
+    }
+   ]
+  },
+  "5c534bea13": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he lived to finish a history of China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sima_Qian",
+     "note": "A 'vow to his late father, Sima Tan, to complete the comprehensive historical record'; his letter to Ren An says the same."
+    },
+    {
+     "claim": "He spoke up for a general (Li Ling) who had lost and surrendered, and was sentenced to death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sima_Qian",
+     "note": "99 BC; 'sentenced Sima to death'."
+    },
+    {
+     "claim": "He could live only by a shameful punishment, and a man of honor was expected to choose death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sima_Qian",
+     "note": "A fine was the other way out, but he could not pay it, so 'only' holds for him: 'My family was poor and lacked sufficient funds'."
+    },
+    {
+     "claim": "Wrong choice: to care for his aged mother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sima_Qian",
+     "note": "The letter to Ren An says that he lost his parents early (https://ethicsofsuicide.lib.utah.edu/selections/sima-qian/)."
+    },
+    {
+     "claim": "Wrong choices: to clear the general's name, to win back his post",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sima_Qian",
+     "note": "Neither is given as his reason. He was later given a palace post, but never says that he lived for it."
+    },
+    {
+     "claim": "Context: his father had begun the book and on his deathbed asked his son to complete it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sima_Qian",
+     "note": "Sima Tan 'had begun preliminary work'; 'Tan's deathbed charge'."
+    },
+    {
+     "claim": "Context: about 2,500 years, down to his own day; much of what we know of early China",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sima_Qian",
+     "note": "'Roughly 2,500 years of Chinese history'."
+    }
+   ]
+  },
+  "991e47d754": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the emperor ordered his sister Ban Zhao to complete the book in the palace library",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/後漢書/卷84",
+     "note": "和帝詔昭就東觀臧書閣踵而成之."
+    },
+    {
+     "claim": "Ban Gu worked more than twenty years and died in prison in AD 92 with parts unwritten",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ban_Gu",
+     "note": "From AD 66 to 92; the eight tables and the chapter on the stars were unfinished."
+    },
+    {
+     "claim": "Wrong choice: Ban Chao, his brother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ban_Gu",
+     "note": "Alive in AD 92, but a general in Central Asia; not asked to finish the book."
+    },
+    {
+     "claim": "Wrong choice: Ban Biao, his father",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ban_Gu",
+     "note": "Died in AD 54."
+    },
+    {
+     "claim": "Wrong choice and context: Ban Jieyu, the great-aunt, a poet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Consort_Ban",
+     "note": "About 48 to 6 BC; sister of Ban Biao's father, so great-aunt to Ban Gu and Ban Zhao."
+    },
+    {
+     "claim": "Context: first woman in China known to have written history",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ban_Zhao",
+     "note": "'the first known female historian in China'."
+    },
+    {
+     "claim": "Context: the emperor had her teach the empress and the ladies of the court",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/後漢書/卷84",
+     "note": "帝數召入宮，令皇后諸貴人師事焉."
+    },
+    {
+     "claim": "Context: her father had begun the book",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ban_Zhao",
+     "note": "Ma Xu later finished the chapter on the stars; the stem and key do not say that she wrote all of what was missing."
+    }
+   ]
+  },
+  "089ec02a4d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: old fishing nets, with tree bark, hemp and rags",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cai_Lun",
+     "note": "Hou Hanshu 78: 用樹膚、麻頭及敝布、魚網以為紙."
+    },
+    {
+     "claim": "Books were on bamboo strips (heavy) or silk (dear)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cai_Lun",
+     "note": "'silk being costly and bamboo heavy'."
+    },
+    {
+     "claim": "Cai Lun ran the emperor's workshops and showed the paper in AD 105",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cai_Lun",
+     "note": "Shangfang ling; first year of Yuanxing, AD 105."
+    },
+    {
+     "claim": "Wrong choices: straw sandals, bamboo books, horse blankets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cai_Lun",
+     "note": "None is in the Hou Hanshu's list or in either encyclopedia's. (Bamboo formed the mold's frame, not the pulp.)"
+    },
+    {
+     "claim": "Context: plant fibers cling together when soaked, beaten and dried in a sheet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_paper",
+     "note": ""
+    },
+    {
+     "claim": "Context: rougher scraps more than two hundred years older; he improved paper",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_paper",
+     "note": "Fangmatan, 179 to 141 BC: 246 to 284 years before AD 105."
+    }
+   ]
+  },
+  "1dc8c01558": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Pliny said that they combed it from the leaves of trees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Serica",
+     "note": "Natural History 6.54: after soaking it, they 'comb off the white down of the leaves'. Also https://www.philipharland.com/Blog/?p=15866"
+    },
+    {
+     "claim": "About AD 77",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Natural_History_(Pliny)",
+     "note": "The first ten books came out in AD 77; this is in book 6."
+    },
+    {
+     "claim": "Rich Romans paid high prices; silk was passed from trader to trader",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Silk_Road",
+     "note": "'exponential markups in Rome'; 'Merchants rarely traversed the entire route; instead, a relay mechanism prevailed'."
+    },
+    {
+     "claim": "Wrong choices: clam shells, mountain goats, river reeds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Serica",
+     "note": "Not in Pliny's account of the Seres."
+    },
+    {
+     "claim": "Context: silk comes from cocoons of silkworms raised on mulberry leaves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sericulture",
+     "note": ""
+    },
+    {
+     "claim": "Context: about a hundred years after Pliny, the Greek writer Pausanias knew it came from an insect",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Pausanias6B.html",
+     "note": "6.26.6-8. He dates his fifth book to AD 174 (217 years after Corinth was refounded), 97 years after Pliny."
+    }
+   ]
+  },
+  "72cccd1bff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Buddhism",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/White_Horse_Temple",
+     "note": ""
+    },
+    {
+     "claim": "The story: a tall golden man with light around his head; an adviser names a god in the west",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/後漢書/卷88",
+     "note": "世傳明帝夢見金人，長大，頂有光明; the adviser: 'In the West there is a god called Buddha'. Told as a story, as the source tells it."
+    },
+    {
+     "claim": "Two monks came back, with holy books on white horses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/White_Horse_Temple",
+     "note": "Kasyapa Matanga and Dharmaratna; from the later telling, and the stem says 'an old story'."
+    },
+    {
+     "claim": "Wrong choices and context: Confucianism, Legalism and Daoism grew up in China before the Han",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hundred_Schools_of_Thought",
+     "note": "About 500 to 221 BC. (Daoism's organized church came late in the Han, but the teaching is older.)"
+    },
+    {
+     "claim": "Context: the dream is probably a legend",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/White_Horse_Temple",
+     "note": "'most modern scholars accept it as a Buddhist fable'."
+    },
+    {
+     "claim": "Context: Buddhism began in India; monks from India and Central Asia came with merchants and translated the teachings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chinese_Buddhism",
+     "note": "An Shigao (Parthian, AD 148) and Lokaksema (Kushan). Zhu Foshuo, active about AD 172, was Indian (https://ntireader.org/words/7007048.html)."
+    }
+   ]
+  },
+  "65b9ff26ea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Roman Empire was the one called Great Qin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daqin",
+     "note": "'literally translating to Great Qin'; Daqin 'refers to the Roman Empire'."
+    },
+    {
+     "claim": "Why the name: its people were said to be tall and like the Chinese",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/後漢書/卷88",
+     "note": "其人民皆長大平正，有類中國，故謂之大秦."
+    },
+    {
+     "claim": "The count of AD 2: more than 57 million",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Han_dynasty",
+     "note": "57,671,400 people."
+    },
+    {
+     "claim": "Rome had about as many people at the same time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demography_of_the_Roman_Empire",
+     "note": "Estimates for about AD 14 run from 45 to 60 million (Beloch: 54). Scheidel gives 60 million or more for each empire (https://web.stanford.edu/~scheidel/acme.htm)."
+    },
+    {
+     "claim": "Context: about the same size; hardly anyone went from one to the other",
+     "result": "ok",
+     "source": "https://web.stanford.edu/~scheidel/acme.htm",
+     "note": "About 4 million square kilometers each. Gan Ying turned back in AD 97."
+    },
+    {
+     "claim": "Context: Augustus, the first Roman emperor, was ruling in AD 2",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Augustus",
+     "note": "27 BC to AD 14."
+    },
+    {
+     "claim": "Wrong choices and context: the empires of the Assyrians, the Persians and Alexander had fallen long before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "note": "Assyria 612 to 609 BC (https://en.wikipedia.org/wiki/Neo-Assyrian_Empire); Persia 330 BC; Alexander's broke up after 323 BC. The Parthians held Persia in AD 2, but the Chinese called them Anxi and their empire was about half the size."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No errors found. Chinese passages (Shiji 8, 121, 123; Hou Hanshu 78, 84, 88) were read on zh.wikisource.org. Where Grokipedia or Wikipedia differ on a number (Zhang Qian's survivors and years held), the Shiji supports the draft. The grade_notes' claims about what 6th-grade texts contain were not checked."
+}
