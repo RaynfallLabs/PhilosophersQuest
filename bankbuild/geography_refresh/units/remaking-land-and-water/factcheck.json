@@ -498,7 +498,184 @@
      "note": ""
     }
    ]
+  },
+  "dfcdd8aa55": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Singapore's land area has grown by about a quarter since the 1960s",
+     "result": "ok",
+     "source": "https://data.gov.sg/collections/total-land-area-of-singapore/view",
+     "note": "Singapore Land Authority series: 581.5 square km in 1960; SingStat: about 744.3 square km at the end of December 2025 (https://www.singstat.gov.sg/find-data/explore-data-themes/society/environment/latest-news-data). That is about 28% more: 'About a quarter' is still by far the nearest choice. Wikipedia's Geography of Singapore: about 582 (1960s) to about 745 (2020s). Will drift: the government plans 7-8% more by 2030 (Wikipedia), which takes it toward a third; recheck before shipping in later years. Note: the National Library Board's 'a whopping 25 percent' (fact sheet F34) counts from the first reclamation in 1822, not from the 1960s."
+    },
+    {
+     "claim": "Singapore has been building land out into the sea since the 1960s",
+     "result": "ok",
+     "source": "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/",
+     "note": "About 138 square km reclaimed between 1965 and 2015 (NLB); smaller works go back to 1822."
+    },
+    {
+     "claim": "Changi Airport, the towers around Marina Bay and Jurong Island (merged from seven islets for oil and chemical works) stand on built land",
+     "result": "ok",
+     "source": "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/",
+     "note": "745 hectares reclaimed along the Changi coast for the airport from 1975; the 660-hectare reclaimed site became Marina Bay; JTC merged seven south-western islands into Jurong Island (1993-2003); more than 100 petroleum and chemical firms there (Wikipedia)."
+    },
+    {
+     "claim": "The country bought so much sand that several countries of the region stopped selling it any",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Land_reclamation_in_Singapore",
+     "note": "Malaysia banned sand exports in 1997, Indonesia banned exports to Singapore in 2007, Vietnam in 2009, Cambodia fully in 2017. True in the past tense, but Indonesia reopened sea-sand exports in 2023-24 (Government Regulation 26/2023, Trade Minister Regulation 21/2024; https://globalvoices.org/2024/10/10/indonesia-lifts-sea-sand-export-ban-angering-activists-and-coastal-communities/) and Wikipedia reports Cambodian sand arriving again in 2026. Safer: 'that several countries of the region banned selling sand to it'."
+    },
+    {
+     "claim": "Wrong choices: about a twentieth, about a half, about two-thirds",
+     "result": "ok",
+     "source": "https://www.singstat.gov.sg/find-data/explore-data-themes/society/environment/latest-news-data",
+     "note": "5%, 50% and 67% are all clearly off the 28% figure."
+    },
+    {
+     "claim": "Context: from about 580 square km around 1960 to about 720 in the 2010s and more since, 'so it now has about a quarter more land than it had'",
+     "result": "uncertain",
+     "source": "https://data.gov.sg/collections/total-land-area-of-singapore/view",
+     "note": "The first part holds (581.5 in 1960; 719 in the 2010s). 'Now' it is 744.3 (end 2025), about 28% more. Fix: 'so it now has more than a quarter more land than it had (581.5 square km in 1960, about 744 at the end of 2025)'."
+    },
+    {
+     "claim": "Context: the building buried coral reefs and mangroves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Land_reclamation_in_Singapore",
+     "note": "Reef cover fell from about 100 to 54 square km by 2002; 95% of mangroves lost."
+    },
+    {
+     "claim": "Context: 'since 2016 Singapore has also been diking a polder, dry land behind walls, off Tekong, an island in its north-east'",
+     "result": "error",
+     "source": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2025/singapores-first-polder-at-pulau-tekong-adds-800-hectares-of-land/Annex-1---Media-Factsheet.pdf",
+     "note": "Outdated: HDB and PUB announced on 8 September 2025 that the main construction of the Pulau Tekong polder (about 800 hectares, behind a dike about 10 km long, at the island's north-western tip) was completed at the end of 2024, with testing and handover to follow (Malay Mail, Mothership, 8 September 2025). Fix: 'and from 2016 to 2024 Singapore built a polder, about 800 hectares of dry land behind a dike, at the tip of Pulau Tekong, an island in its north-east'."
+    },
+    {
+     "claim": "Lanes and rules: Singapore given, not keyed (T1/T3/T4/T5 key it by other facts); no Strait of Malacca; T3's 'sand dredged from the sea floor' (the Palm) not handed over; no lat/long number, no Taiwan, no singular they",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": ""
+    }
+   ]
+  },
+  "6a12cfa4fe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: heat from deep underground warms the water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland",
+     "note": "Geothermal water (not a fact error; the judge's logical-reply tell is for the revise)."
+    },
+    {
+     "claim": "In Reykjavík, water that has already warmed the houses runs on through pipes beneath streets and pavements, keeping them clear of snow and ice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland",
+     "note": "Hot water heats homes, then is 'piped into plastic tubing underneath streets and sidewalks at 30 °C (86 °F) to melt snow and ice'. Iceland Review: the busiest downtown streets and pavements, not every street (the stem does not claim all)."
+    },
+    {
+     "claim": "At least nine homes in ten across Iceland are kept warm the same way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland",
+     "note": "'at least 90% of all homes in Iceland are heated with geothermal energy'; Grokipedia: about 90% of domestic heating energy (2020), 97.4% of heat demand (2023)."
+    },
+    {
+     "claim": "Such water also fills more than a hundred outdoor swimming pools",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geothermal_power_in_Iceland",
+     "note": "'over 100 outdoor pools'; Wikipedia gives pools as the second-largest direct use (1,008 GWh in 2020) but no count."
+    },
+    {
+     "claim": "Wrong choices: power from its river dams; oil shipped in by tanker; peat dug from its bogs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geothermal_power_in_Iceland",
+     "note": "None warms the nine-in-ten homes or Reykjavík's street water. Electric heating from hydropower serves most of the remaining homes, which is why the stem's frame (Reykjavík and the nine in ten) matters; it holds."
+    },
+    {
+     "claim": "Context: wells tap water heated by hot rock far below; Reykjavík's district heating began in 1930",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geothermal_power_in_Iceland",
+     "note": "'The first district heating system in Reykjavík commenced in 1930'."
+    },
+    {
+     "claim": "Context: the river dams make about seven tenths of its electricity, but not most of its heat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland",
+     "note": "2020: hydro 13,157 GWh of about 19,120 GWh (about 69%); Grokipedia 73%."
+    },
+    {
+     "claim": "Context: coal once warmed its homes; after the oil price shocks of the 1970s Iceland turned to the ground to cut its oil imports",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geothermal_power_in_Iceland",
+     "note": "'coal dominated household heating' before the expansion; 'Following the 1970s oil crises, Iceland pursued geothermal expansion'; Wikipedia: the 1973 crisis 'subjecting Iceland to highly volatile oil prices'."
+    },
+    {
+     "claim": "Lanes and rules: Iceland given (T2 keys its geysers; T5 Thingvellir, Silfra not named); Reykjavík appears in other units only in stems or contexts, never keyed; no lat/long number, no Taiwan, no singular they",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": ""
+    }
+   ]
+  },
+  "3a84ab9c8c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the 2016 locks save water with basins beside each chamber that store water for reuse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project",
+     "note": "'Each chamber has three lateral water-saving basins'."
+    },
+    {
+     "claim": "Every ship is lifted and lowered by fresh water from the lake at its heart",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panama_Canal",
+     "note": "Gatún Lake is the primary source (Alajuela feeds it). The lake is not named: T2's Gatún Lake key is safe."
+    },
+    {
+     "claim": "One passage through the old locks lets close to 200 million litres run out to the sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panama_Canal",
+     "note": "'about 197 million liters (52 million U.S. gallons)'; 'discharges freshwater directly to the sea'."
+    },
+    {
+     "claim": "In the drought of 2023 the canal cut its daily crossings by more than a third",
+     "result": "ok",
+     "source": "https://pancanal.com/en/?p=43183",
+     "note": "The canal authority cut daily transits from 32 to 24 in November and 22 in December 2023, against a usual 36-38 (Grokipedia): a cut of about 40%. Another El Niño brought new limits in September 2026 (34, then 32); the stem dates its figure to 2023, so it survives."
+    },
+    {
+     "claim": "The larger locks opened in 2016",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project",
+     "note": "Commercial operation began 26 June 2016."
+    },
+    {
+     "claim": "Wrong choices: pumps lifting used water back to the lake; sea water filling the lowest chambers; wells beneath the locks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project",
+     "note": "'filled and emptied by gravity, without the use of pumps'; the water comes from the lake. None is defensible."
+    },
+    {
+     "claim": "Context: three basins beside each chamber, 18 in all; about three-fifths used again; all by gravity, no pumps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project",
+     "note": "'nine basins per lock and 18 basins in total'; 'The other three-fifths is reused'."
+    },
+    {
+     "claim": "Context: Agua Clara on the Atlantic side and Cocolí on the Pacific; 427 m long and 55 m wide; ships about one and a half times the old size",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project",
+     "note": "Chambers 427 x 55 x 18.3 m; New Panamax ships 'about one and a half times larger than the previous Panamax size'."
+    },
+    {
+     "claim": "Lanes and rules: Panama given (T1 key); Gatún Lake not named (T2 key); no lat/long number, no Taiwan, no singular they",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "T2's Gatún context teaches the old locks' gravity filling, so the pumps lure is weaker for a T2 student but still wrong (the judge let it stand)."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "Nine questions: 3 ok (Virgin Lands, Iceland, Panama), 2 uncertain (Oosterschelde, the Han), 4 error (Flevoland, Itaipu, Libya, Singapore). Errors: (1) Flevoland context: the Noordoostpolder (about a third of its land) fell dry in 1942, so not 'drained in the 1950s and 1960s' (say 1942 to 1968); also 'Utrecht, the smallest' is smallest by total area only (Flevoland is smallest by land). (2) Itaipu: the Angel Falls choice and context hand over T1 natural-wonders' Venezuela key (kept in pick_T1) and the choice is dead against 'a chain of 18 waterfalls'; the 26 October date is 27 in Wikipedia (say late October). (3) Libya context: Tripoli's water comes from the Jabal Hasawnah wellfields on the Murzuq Basin aquifer (UNEP), not the Nubian system, which underlies only south-eastern Libya. (4) Singapore context: the Tekong polder's main works were finished at the end of 2024 (HDB/PUB, 8 September 2025), so not 'has been diking'; the land is now 28% larger than in 1960 (581.5 to 744.3 square km, SingStat), so 'more than a quarter' in the context (the key 'About a quarter' still holds as the nearest). Uncertain: Oosterschelde stem 'about 150 places' (Rijkswaterstaat: more than 150; Watersnoodmuseum: 377 breaches), 'fishermen' alone (nature groups led; shellfish growers largely took compensation), context 'less than once a year' (Rijkswaterstaat: about once a year). The Han: 'the Yangtze' loosely defensible (swap for the Wei, as the judge says); 'longest tributary of the Yangtze' disputed (the Yalong is longer on Wikipedia's figures); Beijing's share 70-80% by source and year (say 'more than seven in ten'). Numbers that change: Itaipu's share of Paraguay's electricity (87.6% in 2025, 78% in an earlier year); Singapore's area (7-8% more planned by 2030); Beijing's share; Oosterschelde closure count; Panama's 2026 limits (the 2023 stem survives). For Brandon's report: no GNS/BGN record found for the vanished Guaíra Falls (Portuguese Sete Quedas, Spanish Saltos del Guairá); Oosterschelde, Grevelingen and Haringvliet are BGN standard names (geographic.org mirror); Kaieteur lies in the Essequibo region Venezuela claims ('in Guyana' follows US recognition); NATO's stated reason for the 2011 Brega strike (rockets fired from the plant area) should be given in NATO's name or the clause dropped. Checked: no latitude or longitude number, Taiwan named nowhere, no singular they, no lone bracketed choice, the Huang He (Yellow River) BGN-first. Cross-unit sweep of every final.json: the only hand-over found is Angel Falls/Venezuela (the Kaieteur/Guyana question in regions-of-the-world was dropped in pick_T2; Astana in the Virgin Lands context does not give T5 cities' Almaty key). No reader-addressed instructions surfaced in the Grokipedia pages read this time (Flevoland, Afsluitdijk, Zuiderzee Works, Oosterscheldekering, North Sea flood of 1953, Guaíra Falls, Itaipu, Great Man-Made River, South-North Water Transfer, Virgin Lands, Geothermal power in Iceland, Panama Canal); any page text was treated as data only. Britannica refused fetches."
 }

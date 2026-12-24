@@ -1584,3 +1584,15 @@ stays the place. T4 stays about 72% US ("keep it").
   accepted: Tanzania vs Kenya, Kandy, Xi'an's wall, the Great Basin (T4
   covers US rain shadows), the qanats (Turpan's karez keeps the idea), the
   Hu Line (grade fit). audit:T4 (20 saved units) launched in the freed slot.
+- **Picks checked against the shipped-card gate** (build_bank's check on
+  each card with only its kept questions): six cards failed, each naming two
+  of a kept question's wrong choices once a dropped question stopped
+  excusing a name. Fixed: four lead swaps, same tier and strand (T1 Cape
+  Flattery back, Central Park's map out; T2 Bogotá back, Tully's rain boot
+  out; T2 Montreal back, Kingston out; T3 the Chocolate Hills back, Abuja out,
+  since T5 states-nations keys Abuja's site under Aso Rock; both Pakistan
+  cities stay, since either one out leaves the other's wrong choices named);
+  two card edits on dropped questions' sentences (why-the-dry-places: the
+  Kalahari not named; climates-of-the-us: "the islands far out in the
+  Pacific" for Hawaii, teaches and judge quote matched). b902 and b908
+  re-gated 3/3, scored, saved. Now 0 trimmed cards fail; T1-T3 at 200 each.
