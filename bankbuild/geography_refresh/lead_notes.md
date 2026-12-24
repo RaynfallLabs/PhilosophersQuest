@@ -1509,3 +1509,19 @@ stays the place. T4 stays about 72% US ("keep it").
   and b940 packets rebuilt, gated 3/3, scored, saved; finals re-gated 0.
 - how-the-world-was-first-mapped researched: 11 questions (maps 9, places
   1: Cape Agulhas, people 1: Tacoma); New Zealand keyed for Tasman.
+- Steering gathered for T5 remaking-land-and-water (none of these may be
+  its key): the Netherlands (T1 living-with-the-land, T2 where-the-worlds-
+  people-live, T5 borders), Singapore (T5 seeing-the-earth, T5 why-the-
+  worlds-great-cities: key "about a quarter" or the land built out, never
+  Singapore), Iceland (T2 northern-and-eastern-europe), the Thames (T2: the
+  Thames Barrier may be keyed), Venice (T1, T3: MOSE may be keyed), Beijing
+  (T1, T3), Kazakhstan (T2: the Virgin Lands may be keyed), the Yangtze (T1),
+  Paraguay (T3 languages), Panama (T1), Rotterdam (T5 industry: the
+  Maeslantkering may name it as the port it guards), and no wrong choice
+  or context may hand over T2's Haarlemmermeer, Kinderdijk or Gatún Lake.
+- b941 carded (US growth, colonies, settlers: 3/3 pass); waits for one more
+  card batch before its reader. why-people-move and remaking-land-and-water
+  research launched with the steering above (why-people-move: Ellis Island's
+  count is its key to use; Luanda by its slave-trade record; Gorée but not
+  "French" or Dakar's old role; never Angola, Lebanon, Ukraine or Northern
+  Ireland as keys).
