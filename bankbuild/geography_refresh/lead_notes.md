@@ -1643,3 +1643,17 @@ stays the place. T4 stays about 72% US ("keep it").
   reader for b941 + b942 launched.
 - Reader of b941 + b942: 54 of 54 questions decided by a card sentence;
   all six units saved. pick:T4 launched.
+- b943 read cold (9 of 9); remaking-land-and-water saved. Every unit is
+  now carded and saved.
+- T5 pick (pick_T5.json): 29 dropped, 200 kept (places 35, land 40,
+  climate 34, people 46, maps 45); no unit under 6 (five people units at 6).
+  Unsure drops it named: both faith pilgrimages (Shikoku, Najaf) so each
+  faith keeps one distribution question; Liechtenstein (Nauru kept);
+  Anatolia/Levant; Phuket (one of four tsunami questions); Reykjavík's heat.
+- Stale card hashes found by the pick: the british-isles card (T2, b913)
+  and the ocean-floor card (T5, b933) still keyed a question by its stem's
+  old hash (ffd96a039b -> 108821146e, 9cd91ebbd0 -> 85f8543394). Re-keyed in
+  card.json and the batch's cards and judge files; b913 and b933 repacked,
+  gated 3/3, scored, saved. A scan of every unit: 0 stale. The shipped-card
+  check on all picks so far: {}.
+- audit:late launched (the five newest T4 units and the two newest T5).
