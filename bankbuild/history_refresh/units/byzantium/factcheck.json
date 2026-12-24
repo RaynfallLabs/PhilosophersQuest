@@ -1,0 +1,435 @@
+{
+ "unit": "byzantium",
+ "questions": {
+  "1f4575ff43": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the emperor called himself 'emperor of the Romans' (Nikephoros is styled 'Emperor and Autocrat of the Romans'; his officials raged that 'the universal emperor of the Romans, the august, great, only Nicephorus' had been called 'of the Greeks')",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/liudprand1.asp",
+     "note": ""
+    },
+    {
+     "claim": "968: the pope's messengers brought a letter calling Nikephoros 'emperor of the Greeks' and were thrown into prison",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/liudprand1.asp",
+     "note": "The letter was read in Constantinople while Nikephoros was in Mesopotamia, then sent on to him. Liutprand does not say who opened it, and he is the only witness. Safer: 'Messengers brought a letter from the pope to Constantinople in 968', with Liutprand named in the context."
+    },
+    {
+     "claim": "The letter gave the Roman title to Otto ('august emperor of the Romans'), a German king",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/liudprand1.asp",
+     "note": ""
+    },
+    {
+     "claim": "Emperors before him used the same title; the people called themselves Romans (Romaioi) and spoke Greek",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Byzantine_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Scholars began to say 'Byzantine' in the 1500s, about a century after the empire fell (Hieronymus Wolf, 1557; fall 1453)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Byzantine_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 'of the Byzantines' (a later scholars' name), 'of the Christians', 'of the East' were not his title",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nikephoros_II_Phokas",
+     "note": ""
+    }
+   ]
+  },
+  "ca2d932578": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: his lawyers went through 'nearly three million lines' of old Roman law",
+     "result": "error",
+     "source": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Digeste_Pre2_Scott.gr.html",
+     "note": "Justinian's own preface to the Digest says 'almost two thousand books' and 'MORE than three million lines'. 'Nearly' belongs to the books. Grokipedia's page on the Corpus also says 'over three million' (its Digest page says 'nearly'). Fix: 'more than three million lines'. The judge's rewrite of the stem repeats 'nearly three million': change it there and in F5 too."
+    },
+    {
+     "claim": "Irnerius began to teach law in northern Italy in the 1080s",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Irnerius",
+     "note": "1084 or 1088 is the traditional date (Grokipedia says about 1088), but it is not documented. The University of Bologna's page has him in records only from 1113 to 1125 and says that little is known of him; Anders Winroth doubts much of the received account, and some scholars put the start of Roman law teaching at Bologna in the 1130s. Wikipedia and others also name an earlier teacher, Pepo. Fix: drop the decade: 'By the early 1100s students in northern Italy were learning law from a set of very old books.' The judge's rewrite says 'in the 1080s ... more than five hundred years later': use 'by the early 1100s', and 'more than five hundred years later' still holds. See also https://www.unibo.it/en/university/who-we-are/our-history/famous-people-and-students/Irnerius"
+    },
+    {
+     "claim": "Key: the books were Roman law gathered for Justinian",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corpus_Juris_Civilis",
+     "note": ""
+    },
+    {
+     "claim": "The longest part (the Digest, 50 books) was all but forgotten in the west for centuries, until about 1070",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_law",
+     "note": "'Largely ignored for several centuries until around 1070.' No page read gives the lengths of all the parts side by side, but the Digest's 50 books and 150,000 lines fit 'the longest'."
+    },
+    {
+     "claim": "About 150,000 lines were kept",
+     "result": "ok",
+     "source": "https://droitromain.univ-grenoble-alpes.fr/Anglica/Digeste_Pre2_Scott.gr.html",
+     "note": ""
+    },
+    {
+     "claim": "Students carried it home; it helped to shape the laws of France, Spain and Germany; England mostly kept its common law",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corpus_Juris_Civilis",
+     "note": ""
+    },
+    {
+     "claim": "Justinian ruled 527 to 565; the whole is often called the Code of Justinian",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis",
+     "note": "Strictly the Code is one part; the name is used for the whole as well."
+    },
+    {
+     "claim": "Wrong choices: no Greek law gathered for Alexander, Frankish law for Charlemagne or Church law for the pope was in these books",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis",
+     "note": ""
+    }
+   ]
+  },
+  "e63c288d02": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The stem states as fact that one person said 'royalty is a good burial-shroud'",
+     "result": "uncertain",
+     "source": "https://sourcebooks.fordham.edu/source/procop-wars1.asp",
+     "note": "The words are exact in Dewing's Procopius ('I approve a certain ancient saying that royalty is a good burial-shroud'), but he is the only source, and historians such as J. A. S. Evans think that he may have shaped or invented the speech; Grokipedia says that his speeches are reconstructions. The context admits it, the stem does not. Fix: 'Then, the historian Procopius says, one person in the council ...'. See https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)"
+    },
+    {
+     "claim": "Key: Theodora",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/procop-wars1.asp",
+     "note": ""
+    },
+    {
+     "claim": "January 532; rival fans (Blues and Greens) joined and shouted 'Nika!', 'Win!'; much of the city burned; another man (Hypatius) crowned before the council met",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nika_riots",
+     "note": ""
+    },
+    {
+     "claim": "Ships were ready",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/procop-wars1.asp",
+     "note": "'There is the sea, here the boats.'"
+    },
+    {
+     "claim": "Wrong choices: Belisarius, Narses and Tribonian did not make the speech",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narses",
+     "note": "Tribonian had been dismissed in the riots. For the judge's rewrite ('Narses, his treasurer', to be checked): Wikipedia has him as treasurer (sacellarius) about 530 and as spatharius, commander of the emperor's eunuch bodyguard, about 532. 'Narses, a eunuch of the palace' is safe."
+    },
+    {
+     "claim": "Theodora was a bear-keeper's daughter and had been an actress",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)",
+     "note": ""
+    },
+    {
+     "claim": "Procopius published the speech about twenty years later (the Wars, about 550-551)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Procopius",
+     "note": ""
+    },
+    {
+     "claim": "The generals killed some 30,000 in the racecourse by Procopius's count",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/procop-wars1.asp",
+     "note": "He says 'more than thirty thousand'."
+    }
+   ]
+  },
+  "612c58e125": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "'More than ten thousand people raised a building'",
+     "result": "uncertain",
+     "source": "https://www.medievalists.net/2015/08/how-hagia-sophia-was-built/",
+     "note": "Wikipedia says 'more than ten thousand' and Grokipedia 'about 10,000', but the number goes back to the Patria, a collection of legends of the 900s: a hundred master craftsmen with a hundred men each, 'all together ten thousand' (never 'more than'). The same tale says that the work took sixteen years. No writer of Justinian's day was found giving a count. Fix: use Procopius's own words, 'workmen from every land' (https://sourcebooks.fordham.edu/source/procop-deaed1.asp): 'Workmen from every land raised a building with a dome over 100 feet across.' If the number stays: 'ten thousand workmen, a later legend says'."
+    },
+    {
+     "claim": "Key: Hagia Sophia, built by Justinian after the fire",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+     "note": ""
+    },
+    {
+     "claim": "Burned January 13-14, 532; work began February 23, 532 (within six weeks); dedicated December 27, 537 (less than six years)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+     "note": "Forty days from the fire."
+    },
+    {
+     "claim": "The dome is over 100 feet across",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hagia_Sophia",
+     "note": "About 31 to 32 meters, 102 to 105 feet."
+    },
+    {
+     "claim": "Procopius, a historian of the time, wrote that the dome seemed to hang from heaven on a golden chain",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/procop-deaed1.asp",
+     "note": "'As though it were suspended from heaven by the fabled golden chain.'"
+    },
+    {
+     "claim": "Wrong choices: the Blue Mosque (1609-1617), the Hippodrome and the Great Palace (both older than Justinian) are not the building",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul",
+     "note": ""
+    },
+    {
+     "claim": "The dome fell in 558 after earthquakes (553, 557) and was rebuilt higher",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hagia_Sophia",
+     "note": "Wikipedia: about 6.25 m higher, finished in 562."
+    },
+    {
+     "claim": "Greek for 'Holy Wisdom'; made a mosque by the Ottomans in 1453; the Blue Mosque stands opposite and is more than a thousand years younger",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+     "note": ""
+    }
+   ]
+  },
+  "9bc358823a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the monks brought back silkworm eggs to hatch",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/550byzsilk.asp",
+     "note": "Procopius. The stem gives the monks as plain fact, though Theophanes has a single Persian; 'Procopius says' would match the context. The eggs are in both accounts."
+    },
+    {
+     "claim": "Silk came through Persia, and Justinian did not want the money to go to his Persian enemies",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16764/pg16764-images.html",
+     "note": ""
+    },
+    {
+     "claim": "He asked the king of Aksum (Hellestheaeus) to buy silk in India; Persian merchants were always at the harbors first and bought the whole cargoes",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16764/pg16764-images.html",
+     "note": "Procopius, Wars I.20."
+    },
+    {
+     "claim": "About 552",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smuggling_of_silkworm_eggs_into_the_Byzantine_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no sea route, no weavers led from China, no treaty with China's emperor is in the sources",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/550byzsilk.asp",
+     "note": ""
+    },
+    {
+     "claim": "The eggs hatched, the worms were fed on mulberry leaves, and the empire began to make silk",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/550byzsilk.asp",
+     "note": ""
+    },
+    {
+     "claim": "Theophanes says that one Persian did it, with the eggs in a walking stick",
+     "result": "ok",
+     "source": "https://www.historians.org/resource/legendary-silk-heists/",
+     "note": ""
+    }
+   ]
+  },
+  "1b87fce9a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a liquid fire that burned on water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greek_fire",
+     "note": ""
+    },
+    {
+     "claim": "Kallinikos, a builder (architect) from Heliopolis in Syria, fled to Constantinople about 672",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greek_fire",
+     "note": ""
+    },
+    {
+     "claim": "Arab fleets came in the 670s and in 717, and both times lost many ships",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(674%E2%80%93678)",
+     "note": "The standard account, from Theophanes. Some modern historians move the first siege to 667-669 (Jankowiak) or doubt that it happened (Howard-Johnston). Fine for this grade. For 717-718 see https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)"
+    },
+    {
+     "claim": "An emperor (Constantine VII) warned his son (Romanos II) never to give it to foreigners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greek_fire",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: mirror, black powder and steel ram were not Kallinikos's secret",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greek_fire",
+     "note": ""
+    },
+    {
+     "claim": "Pumped through bronze tubes; called sea fire or Roman fire",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greek_fire",
+     "note": ""
+    },
+    {
+     "claim": "Bulgars captured tubes and a supply and could not use them (812-814)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greek_fire",
+     "note": ""
+    },
+    {
+     "claim": "The recipe was lost; most scholars think it was based on crude oil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greek_fire",
+     "note": ""
+    }
+   ]
+  },
+  "265c56913e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Christianity of Constantinople",
+     "result": "ok",
+     "source": "https://christianitytoday.com/1988/04/primary-source-of-millennium-legendshistorical-events",
+     "note": ""
+    },
+    {
+     "claim": "Vladimir was pagan until about 988; the chronicle was put together in the 1110s, more than a century later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Primary_Chronicle",
+     "note": ""
+    },
+    {
+     "claim": "He sent men to look over the faiths; they 'knew not whether we were in heaven or on earth'",
+     "result": "ok",
+     "source": "https://christianitytoday.com/1988/04/primary-source-of-millennium-legendshistorical-events",
+     "note": "Rightly told as the chronicle's story: historians think it mostly literary (https://en.wikipedia.org/wiki/Conversion_of_Vladimir_the_Great)."
+    },
+    {
+     "claim": "Wrong choices: the chronicle has him turn down the Germans, the Muslim Bulgars and the Jews",
+     "result": "ok",
+     "source": "https://christianitytoday.com/1988/04/primary-source-of-millennium-legendshistorical-events",
+     "note": "The Jews came to him; he sent no men to the Khazars. The stem does not say that he did."
+    },
+    {
+     "claim": "The thunder god's statue (Perun) was thrown into the Dnieper and the people of Kiev were baptized in it",
+     "result": "ok",
+     "source": "https://christianitytoday.com/1988/04/primary-source-of-millennium-legendshistorical-events",
+     "note": ""
+    },
+    {
+     "claim": "He married Anna, sister of Basil II",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vladimir_the_Great",
+     "note": ""
+    },
+    {
+     "claim": "The chronicle says that he turned down Islam because it forbade wine",
+     "result": "ok",
+     "source": "https://christianitytoday.com/1988/04/primary-source-of-millennium-legendshistorical-events",
+     "note": "True but not the whole: the chronicle also names circumcision and the ban on pork. Better: 'partly because it forbade wine'."
+    }
+   ]
+  },
+  "cf125e0e60": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Orthodox",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
+     "note": ""
+    },
+    {
+     "claim": "Cardinal Humbert, sent by the pope (Leo IX), laid the decree against the patriarch on the altar of Hagia Sophia on July 16, 1054",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humbert_of_Silva_Candida",
+     "note": "Leo had died in April; 'sent by the pope' is still true."
+    },
+    {
+     "claim": "The patriarch cast out Humbert in return (synod of July 20)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Humbert_of_Silva_Candida",
+     "note": ""
+    },
+    {
+     "claim": "The break was never healed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism",
+     "note": "The condemnations were lifted in 1965, but the churches are still apart."
+    },
+    {
+     "claim": "Wrong choices: the Coptic and Armenian churches belong to the group that parted after the council of 451; the Protestants broke with Rome in the 1500s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
+     "note": "The page read names the Oriental Orthodox group, not each church in it. The Coptic church also has 'Orthodox' in its full name, but it was not on the patriarch's side, so the key stands."
+    },
+    {
+     "claim": "Few in 1054 thought the break final; the sack of 1204 deepened it; the pope's claim to rule every bishop was the core quarrel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/East%E2%80%93West_Schism",
+     "note": ""
+    }
+   ]
+  },
+  "6b3f5f514e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most likely a Viking in the emperor's guard",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+     "note": "'May have been' or 'probably' Varangian guardsmen in every source read; the stem's 'most likely' is right."
+    },
+    {
+     "claim": "On a marble rail (parapet) in the upper south gallery, found in 1964",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hagia_Sophia",
+     "note": ""
+    },
+    {
+     "claim": "Only the end of the name can be read ('-ftan'); it is taken as Halfdan; the letters are runes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+     "note": "The first letters are supplied by scholars, but no other reading of the name was found."
+    },
+    {
+     "claim": "Wrong choices: a crusader, an Arab sailor or one of Justinian's builders would not have written a Norse name in runes; the marks are dated to the 800s to 1000s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+     "note": "Justinian's builders worked in the 530s."
+    },
+    {
+     "claim": "Basil II took in some 6,000 warriors from Kiev in 988 and made them his bodyguard, not trusting his own guards",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Varangian_Guard",
+     "note": "The dating of the runes (800s to 1000s) means that Halfdan may have come before 988. Do not say that he was one of the 6,000; the draft does not."
+    },
+    {
+     "claim": "Known for their axes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Varangian_Guard",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key is right and no wrong choice is defensible. One error (a context figure) and three doubts, all mended by a few words. Two of them are also in the judge's rewrite of the law question ('nearly three million lines', 'in the 1080s'), so mend them there. Facts.md to mend with the draft: F5 (more than three million), F6 (Irnerius's date is tradition), F13 (the 10,000 workers are from a legend of the 900s). Britannica and LacusCurtius could not be opened; no question rests on them."
+}

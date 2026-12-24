@@ -1,0 +1,435 @@
+{
+ "unit": "columbus-and-the-spanish",
+ "questions": {
+  "1a6e82bba2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the landfall was in 1492 (2 a.m., October 12, 1492)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": ""
+    },
+    {
+     "claim": "Left Spain in August (Palos, August 3, 1492) with the Niña, the Pinta and the Santa María; to October 12 is exactly ten weeks (70 days)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": ""
+    },
+    {
+     "claim": "He meant to reach Asia by sailing west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": ""
+    },
+    {
+     "claim": "A sailor on the Pinta saw land first (Rodrigo de Triana), an island in the Bahamas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rodrigo_de_Triana",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice and context: 1066, William, duke of Normandy, conquered England",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Norman_Conquest",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice and context: 1620, the Mayflower brought the Pilgrims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mayflower",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice and context: 1776, the Declaration of Independence",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-history",
+     "note": ""
+    }
+   ]
+  },
+  "a9ceacbfbc": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: King Ferdinand and Queen Isabella backed the voyage",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": ""
+    },
+    {
+     "claim": "From Genoa; asked King John II of Portugal about 1484 and was refused on his experts' advice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": ""
+    },
+    {
+     "claim": "Kept waiting almost six years (first audience May 1, 1486; agreement April 1492), then sent away and fetched back from the road by a royal guard",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "Wikipedia: 'Isabella then sent a royal guard to fetch Columbus', who had gone toward Córdoba. 'Messenger' is fair."
+    },
+    {
+     "claim": "They paid for the voyage",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Isabella_I_of_Castile",
+     "note": "About 2 million maravedis, mostly advanced by Santángel from royal treasuries. Fair at this grade."
+    },
+    {
+     "claim": "Context: Columbus's brother asked King Henry of England and King Charles of France, 'and both had turned him away'",
+     "result": "uncertain",
+     "source": "https://erenow.org/postclassical/the-race-to-the-new-world-christopher-columbus-john-cabot/7.php",
+     "note": "Charles is safe (Grokipedia: he 'declined to provide ships or financial backing'). Henry is disputed. Grokipedia's Bartholomew page says his council advised against it and the plan was rejected, and Wikipedia says the brother was 'unfavourably received'. But the life of Columbus by his own son Ferdinand says Henry 'accepted the offer with good will and had him sent for', too late, for Columbus had already sailed. Fix that is true either way: 'Columbus's brother had asked King Henry of England and King Charles of France for help too, but neither gave him a ship.'"
+    },
+    {
+     "claim": "Wrong pairs: none of them backed Columbus. William and Mary reigned jointly from 1689 (about 200 years later)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary_II",
+     "note": ""
+    }
+   ]
+  },
+  "1db6e6eac7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the experts are said to have refused to believe that the world is round; the story is a myth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth",
+     "note": ""
+    },
+    {
+     "claim": "Washington Irving's 1828 life of Columbus holds a 'largely fictional account' of the commission's meetings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth",
+     "note": "Grokipedia's Flat Earth page agrees: Irving's novelized account gave the clergy flat-Earth dogma in place of the dispute about the circumference."
+    },
+    {
+     "claim": "Educated Europeans in 1492, and the ancient Greeks, knew that the Earth is a sphere",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flat_Earth",
+     "note": ""
+    },
+    {
+     "claim": "The real objection was that Asia lay much farther away than he thought, and the experts were right",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'spins like a top' and 'goes around the sun': a few Greeks proposed each (Heraclides, Aristarchus), but Europe's experts of 1492 held to an unmoving Earth, so 'the real experts already knew that it was true' rules both out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heliocentrism",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'a new land lay to the west': Columbus claimed Asia, and no one at court knew of America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": ""
+    }
+   ]
+  },
+  "69c8ddacd7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he still said that he had reached Asia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": "Grokipedia: 'he persistently believed until his death that he had reached Asia'. Wikipedia: he 'continued to claim in his later writings that he had reached Asia'. Some historians see doubts in his papers from the third and fourth voyages, so keep the wording at what he SAID, as the draft does."
+    },
+    {
+     "claim": "Four voyages; islands in the Caribbean; ashore in South America (Paria, August 1498) and Central America (Honduras, August 14, 1502)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+     "note": "At Paria he let other captains land first; one of them recorded that he then landed himself to take possession."
+    },
+    {
+     "claim": "Died in Spain in 1506 (Valladolid, May 20)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": ""
+    },
+    {
+     "claim": "Europeans called the far lands of Asia the Indies, hence 'Indians'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Native_American_name_controversy",
+     "note": ""
+    },
+    {
+     "claim": "America was named for Amerigo Vespucci (by a mapmaker, 1507), so 'a continent he named America' is wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naming_of_the_Americas",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Atlantis and Africa: he claimed neither",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": ""
+    }
+   ]
+  },
+  "b71262eb71": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the first people he met were the Lucayans of the Bahamas, a branch of the Taíno",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taíno",
+     "note": "Grokipedia: 'the Lucayan subgroup of the Taíno people'. Wikipedia notes that some scholars class the Lucayans apart; no wrong choice gains by it."
+    },
+    {
+     "claim": "They came in canoes made of a single tree trunk, with parrots and balls of cotton (October 13, 1492)",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+     "note": "On the first day, October 12, they swam out to the boats; the canoes came the next day. The stem gives only the month, so it holds."
+    },
+    {
+     "claim": "'Small island'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rodrigo_de_Triana",
+     "note": "Wikipedia calls it 'a small island'. Columbus's journal calls it 'large and level'. True by any map; 'an island' would be safer still."
+    },
+    {
+     "claim": "'Hammock' and 'hurricane' come from Taíno",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taíno_language",
+     "note": ""
+    },
+    {
+     "claim": "Columbus gave red caps and glass beads, and wrote that they 'would be good servants'",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+     "note": ""
+    },
+    {
+     "claim": "The Carib (Kalinago) lived in the Windwards, Dominica and the southern Leewards, southeast of the Taíno; not in the Bahamas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kalinago",
+     "note": ""
+    },
+    {
+     "claim": "The Taíno lived in the Bahamas, Cuba and Hispaniola; the Aztec and the Maya on the mainland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Taíno",
+     "note": ""
+    }
+   ]
+  },
+  "393585af17": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about 500 captives were shipped to Spain to be sold as slaves, February 1495",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "Wikipedia and Grokipedia give 500; Cuneo, who was there, gives 550. 'About 500' is fair."
+    },
+    {
+     "claim": "About 1,500 rounded up, some of whom had rebelled",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "Wikipedia: 'about 1,500 Arawaks, some of whom had rebelled'. Cuneo gives 1,600. Neither softened nor sharpened."
+    },
+    {
+     "claim": "Columbus was governor of Hispaniola in 1495",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christopher_Columbus",
+     "note": "Viceroy and governor under the agreement of 1492."
+    },
+    {
+     "claim": "About 200 died on the voyage, by the account of a man who sailed with them (Michele da Cuneo)",
+     "result": "ok",
+     "source": "https://erenow.org/postclassical/the-race-to-the-new-world-christopher-columbus-john-cabot/18.php",
+     "note": ""
+    },
+    {
+     "claim": "He had found little gold to send, so he sent people",
+     "result": "ok",
+     "source": "https://erenow.org/postclassical/the-race-to-the-new-world-christopher-columbus-john-cabot/18.php",
+     "note": "The College of Charleston's history page says the same: an attempt to make up for gold 'that was not forthcoming'."
+    },
+    {
+     "claim": "1500: Ferdinand and Isabella ordered the people brought from Hispaniola freed and sent home (Seville, June 20, 1500)",
+     "result": "ok",
+     "source": "https://www.religionenlibertad.com/cultura/170710/ano1500-fecha-historica-isabel-catolica-ordena-devolver-america_44042.html",
+     "note": "The order stands. For balance the card could add that in April 1495 they first allowed the sale and stopped it within days, so the order came five years late for most. The decree's own words were not found online."
+    },
+    {
+     "claim": "Wrong choices (a stone palace, an empty island, sold back for gold) match nothing recorded of these 500",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": ""
+    }
+   ]
+  },
+  "39b89ca4d2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Juan Ponce de León named La Florida, sighted April 2, 1513",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Ponce_de_León",
+     "note": ""
+    },
+    {
+     "claim": "Named for the Easter season, 'Pascua Florida (Festival of Flowers)', and its green land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Ponce_de_León",
+     "note": "Easter fell on March 27 that year, so April 2 is in the Easter season."
+    },
+    {
+     "claim": "Writers tied him to the fountain only after his death (Oviedo, 1535; he died in 1521)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Ponce_de_León",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'No paper from his own time says a word about a magic fountain'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/12425/pg12425.txt",
+     "note": "False as written. Peter Martyr, at the Spanish court, told the pope of an island 'celebrated for a spring whose waters restore youth to old men' (De Orbe Novo, Second Decade, Book X, dated December 1514), while Ponce de León was alive. What is true is that he does not name Ponce de León, and that no paper of the time says Ponce de León was looking for it. Fix: 'No paper from his own time says that he was looking for a magic fountain; he hoped for land and gold.'"
+    },
+    {
+     "claim": "He had sailed on Columbus's second voyage (1493)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Ponce_de_León",
+     "note": ""
+    },
+    {
+     "claim": "He hoped for land and gold",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Ponce_de_León",
+     "note": ""
+    },
+    {
+     "claim": "De Soto landed in Florida in 1539 and went on to the Mississippi (1541)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hernando_de_Soto",
+     "note": ""
+    },
+    {
+     "claim": "Coronado came to the Americas in 1535 and marched through the Southwest in 1540-42, so he is wrong here",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_Vázquez_de_Coronado",
+     "note": ""
+    },
+    {
+     "claim": "Cortés held posts in Cuba in 1513 and conquered the Aztec in 1519-21; he did not name Florida",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+     "note": ""
+    }
+   ]
+  },
+  "5fb24cd5ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Henry Hudson, in the Half Moon, 1609, hired by merchants of the Dutch East India Company",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Henry_Hudson",
+     "note": ""
+    },
+    {
+     "claim": "He hoped for a way through North America to Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Henry_Hudson",
+     "note": ""
+    },
+    {
+     "claim": "About 150 miles up the river",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_Hudson",
+     "note": ""
+    },
+    {
+     "claim": "He turned back where the river was 'too narrow and too shallow for further progress'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Halve_Maen",
+     "note": "The ship stopped near Kinderhook; her boat went ahead to about Albany and found the shallows."
+    },
+    {
+     "claim": "The river is named for him; New York City stands at its mouth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hudson_River",
+     "note": ""
+    },
+    {
+     "claim": "An Englishman; Dutch traders followed (a post near Albany in 1614)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Henry_Hudson",
+     "note": ""
+    },
+    {
+     "claim": "June 1611: mutiny in the bay, set adrift in a small open boat, never seen again",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_Hudson",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Champlain and Cartier sailed for France, Cabot for England in 1497; none sailed the Half Moon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Cabot",
+     "note": ""
+    }
+   ]
+  },
+  "7942cf1623": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: beaver furs were what the French wanted most ('the backbone of the transatlantic fur economy')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_de_Champlain",
+     "note": ""
+    },
+    {
+     "claim": "A wooden fort at Quebec, begun July 3, 1608",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_de_Champlain",
+     "note": ""
+    },
+    {
+     "claim": "Twenty of the 28 men died in the first winter",
+     "result": "ok",
+     "source": "http://www.biographi.ca/en/bio/champlain_samuel_de_1E.html",
+     "note": "Dictionary of Canadian Biography: 'Of the 28 people who wintered there, only 8 remained'. Grokipedia agrees. The Canadian Encyclopedia gives 16 of 25, so 'about twenty' would be safer, but the figure is well sourced."
+    },
+    {
+     "claim": "Traded for metal knives and kettles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_fur_trade",
+     "note": ""
+    },
+    {
+     "claim": "Felt hats; Europe's own beavers had grown scarce",
+     "result": "ok",
+     "source": "https://daily.jstor.org/beavers-hats-fur-trade",
+     "note": ""
+    },
+    {
+     "claim": "Allies: the Huron, the Algonquin and the Innu",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'dried codfish': the French did want cod, but they fished for it themselves off Newfoundland and did not trade kettles for it at Quebec",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_fur_trade",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices gold dust and tobacco: neither was the trade at Quebec",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/North_American_fur_trade",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys hold and no wrong choice is defensible. One error (the Ponce de León context) and one disputed claim (Henry VII in the Ferdinand and Isabella context); both are one-sentence fixes in the context, not the stem. Britannica refused WebFetch. The fact sheet's F24 is right as worded (no paper says that HE looked for a fountain), but the draft's sentence says more than F24 does, and F5 repeats the Henry VII claim. The anchor date 1492 is keyed here as the lead's notes order."
+}

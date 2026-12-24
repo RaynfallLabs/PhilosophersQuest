@@ -47,3 +47,9 @@ Octavian, Caesar's heir, beat Mark Antony and Cleopatra at Actium in 31 BC; as A
 - Never "Rome never crossed the Rhine again" (F17).
 - That Nero was away when the fire began is true, so it is never a wrong choice.
 - Hadrian gave Armenia and one small land to friendly kings, so "gave it to a friendly king" is never a wrong choice.
+
+## Added at the revision (2026-12-24)
+- F35. Wrong choice for F8: Augustus wrote that he was offered the post of "curator of the laws and customs with the highest power" and did not take it (Res Gestae 6). (Suetonius, Augustus 27, says that he was given such a charge; by neither writer was it what he liked to be called.) https://classics.mit.edu/Augustus/deeds.html
+- F36. Why Varus trusted Arminius: he was "a noble who had received Roman military training and citizenship", had been prefect of an auxiliary cohort, and Varus saw him "as a reliable subordinate who had proven loyal through prior service". Wrong choices: Arminius married Thusnelda, daughter of the German chief Segestes, not a daughter of Varus; the pages read tell of no saving of Varus's life and no gift of gold. https://grokipedia.com/page/Battle_of_the_Teutoburg_Forest ; https://en.wikipedia.org/wiki/Arminius
+- F37. Tacitus (Annals 15.38-39): when Nero came back he "threw open to them the Campus Martius and the public buildings of Agrippa, and even his own gardens", put up shelters for "the destitute multitude", had food brought from Ostia and nearby towns, and cut the price of grain. "No one dared to stop the mischief", because men threatened anyone who tried to put the fire out. Tacitus says nothing of Nero shutting the gates, moving the Senate or carrying water. https://classics.mit.edu/Tacitus/annals.11.xv.html
+- F38. Commodus was made co-emperor with his father in AD 177 and ruled alone from AD 180. https://grokipedia.com/page/Commodus ; https://en.wikipedia.org/wiki/Commodus

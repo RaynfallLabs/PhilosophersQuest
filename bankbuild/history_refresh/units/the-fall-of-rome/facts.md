@@ -43,3 +43,8 @@ Soldiers who made and murdered emperors for fifty years; Diocletian sharing out 
 
 ## Myths and mix-ups
 - That Attila sacked Rome: he never reached it (F26). That Rome fell in a day: the west came apart over about two hundred years. That the whole empire ended in 476: the east lived on (F16). That "barbarian" was a people: it was the Romans' word for anyone who was not Roman or Greek. That Rome's rulers still lived in Rome: from 402 the western emperors held court at Ravenna (F22).
+
+## Added at the revision (2026-12-24)
+- F32. Who else made emperors in 235-284 (wrong choices, so the stem says "most"): the Senate elected Pupienus and Balbinus (238); Gordian III was made Caesar in 238 "by popular demand" in Rome; no page read has palace servants raising an emperor. "The troops assassinated Severus Alexander and proclaimed the new emperor to be Maximinus Thrax." https://en.wikipedia.org/wiki/Barracks_emperor
+- F33. North Africa "supplied up to two-thirds of Rome's grain and significant tax revenues"; the loss of Carthage in 439 "deprived the Western Roman Empire of its wealthiest province". Gaiseric's fleet reached the mouth of the Tiber about 31 May 455, and the Vandals entered Rome on 2 June. https://grokipedia.com/page/Vandals
+- F34. In his General Observations Gibbon names one thing that should surprise people about the empire, that it lasted so long (F30). He calls its rise from a city "a singular prodigy", so "how small it began" and "how large it grew" are never wrong choices here. He says nothing there of surprise at a quick fall, at how few fought for it, or at how much still stood. https://sourcebooks.fordham.edu/source/gibbon-fall.asp

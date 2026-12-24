@@ -1,0 +1,572 @@
+{
+ "unit": "the-maya-the-aztec-and-the-inca",
+ "questions": {
+  "20c05ee18f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Maya built the pyramid at Tikal, in the rain forest of Guatemala",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tikal",
+     "note": ""
+    },
+    {
+     "claim": "More than 200 feet high: Temple IV is 65 m (212 ft) in Grokipedia and Smithsonian, 70 m (230 ft) in Wikipedia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tikal",
+     "note": ""
+    },
+    {
+     "claim": "Built more than 1,200 years ago: Temple IV about AD 741",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tikal",
+     "note": ""
+    },
+    {
+     "claim": "The Maya wrote in glyphs, watched the sky and kept interlocking calendars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maya_civilization",
+     "note": ""
+    },
+    {
+     "claim": "The Aztec are wrong: they founded their capital about 1325, in central Mexico",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aztecs",
+     "note": ""
+    },
+    {
+     "claim": "The Inca are wrong: their empire ran along the Andes in South America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Inca_road_system",
+     "note": ""
+    },
+    {
+     "claim": "The Olmec are wrong: they flourished about 1200 to 400 BC in Veracruz and Tabasco, over 1,000 years before Temple IV",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olmecs",
+     "note": ""
+    }
+   ]
+  },
+  "1827d29082": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the shell sign stood for zero",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maya_numerals",
+     "note": ""
+    },
+    {
+     "claim": "Three signs: a dot for one, a bar for five, a shell for zero",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maya_numerals",
+     "note": "Gods' faces for numbers were a rare second system, so 'could write any number with just three signs' holds."
+    },
+    {
+     "claim": "Ten, twenty and fifty are wrong: ten is two bars, twenty is a dot above a shell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maya_numerals",
+     "note": ""
+    },
+    {
+     "claim": "Context: they counted by twenties, and a dot above a shell meant twenty",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maya_numerals",
+     "note": ""
+    },
+    {
+     "claim": "Context: zero was in use hundreds of years before most people in Europe used it (Maya dates with zero from the 200s AD on; western Europe from the 11th century, Fibonacci 1202, common only by the 1500s)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/0",
+     "note": ""
+    }
+   ]
+  },
+  "c1fe0c5684": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key, first half: the Maya who left the cities 'stayed nearby'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Classic_Maya_collapse",
+     "note": "Too tidy. Grokipedia gives a population loss of up to 90% in the affected regions, with people moving north toward Uxmal and Chichén Itzá. The Cambridge review (https://www.cambridge.org/core/product/5C26FB3EA73C1FF38D734B628CFF3751/core-reader) has people and power moving to the northern plains and the east and west coasts, and Wikipedia (Maya civilization) to the northern lowlands and the highlands. The central lowlands were not resettled for centuries (https://news.asu.edu/content/multiple-factors-including-climate-change-led-ancient-maya-collapse). So many died and many moved a good way off, though within the Maya lands. Fix: key only what is certain, e.g. 'Millions of them still live in the region' or 'Many moved away, and millions live in the region today', and add to the context that many died and others moved north, to the coasts or to the highlands."
+    },
+    {
+     "claim": "Key, second half: Maya still live there, descended from the same peoples",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maya_peoples",
+     "note": ""
+    },
+    {
+     "claim": "The cities of the southern rain forest were left more than 1,000 years ago (700s to 900s)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Classic_Maya_collapse",
+     "note": ""
+    },
+    {
+     "claim": "Trees grew over the empty cities: Tikal was 'enveloped by jungle' until 1848",
+     "result": "ok",
+     "source": "https://www.smithsonianmag.com/travel/the-mystery-of-tikal-10974446/",
+     "note": ""
+    },
+    {
+     "claim": "'They died out from hunger and war' is wrong as worded: the Maya did not die out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Classic_Maya_collapse",
+     "note": "True only because of 'out': many did die, and war and drought are leading causes. 'They all died of hunger and war' would be plainly false."
+    },
+    {
+     "claim": "Became the Aztec: wrong. The Mexica traced themselves to Aztlán, in the north",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aztecs",
+     "note": ""
+    },
+    {
+     "claim": "Became the Inca: wrong. No source links the two; ancient DNA shows the Maya people continuing in place",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Classic_Maya_collapse",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than six million Maya today (Grokipedia 6 to 8 million; Wikipedia more than 11 million) and about 30 languages",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maya_peoples",
+     "note": ""
+    },
+    {
+     "claim": "Context: drought, war and too many people for the land are proposed causes, and no single one is agreed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maya_civilization",
+     "note": ""
+    },
+    {
+     "claim": "Context: northern cities (Chichén Itzá, Uxmal, Cobá) went on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Classic_Maya_collapse",
+     "note": ""
+    }
+   ]
+  },
+  "719aa306df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: players struck the ball mostly with the hips",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mesoamerican_ballgame",
+     "note": ""
+    },
+    {
+     "claim": "No hands or feet in the main form of the game",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesoamerican_ballgame",
+     "note": ""
+    },
+    {
+     "claim": "Heads, chests and shoulders are wrong for 'mostly': the other parts named are thighs, elbows, knees and upper arms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesoamerican_ballgame",
+     "note": ""
+    },
+    {
+     "claim": "Two teams, a solid rubber ball, a stone court, played by Maya and Aztec",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mesoamerican_ballgame",
+     "note": ""
+    },
+    {
+     "claim": "Crowds watched: spectators gambled on the Aztec game, and a Maya vase shows noisy viewers",
+     "result": "ok",
+     "source": "https://www.metmuseum.org/essays/the-mesoamerican-ballgame",
+     "note": "Read through search extracts; the page itself refused the fetch."
+    },
+    {
+     "claim": "Context: padding at the hips (leather hip guards, a thick girdle)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mesoamerican_ballgame",
+     "note": ""
+    },
+    {
+     "claim": "Context: a few communities in Sinaloa still play hip ulama, descended from the Aztec game, with a ball of 3 to 4 kg (about 7 to 9 lb)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ulama_(game)",
+     "note": ""
+    }
+   ]
+  },
+  "c0c3c16b08": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the promised sign was an eagle on a cactus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Told as a story: the god Huitzilopochtli promised a sign, and the Mexica wandered before they found it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flag_of_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "The eagle on the cactus is on Mexico's flag today",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Mexico",
+     "note": "Today's eagle also holds a snake, which is not in the oldest codices; the key rightly leaves it out."
+    },
+    {
+     "claim": "Jaguar, condor and quetzal are wrong: none is in the legend or on Mexico's flag",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flag_of_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "The condor is a symbol of Andean countries, not of Mexico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Andean_condor",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 700 years ago (1325 by tradition)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Context: the written accounts are from the 1500s; no Mexica record written before 1521 confirms the event",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flag_of_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "Context: the quetzal is on Guatemala's flag",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_Guatemala",
+     "note": "It is on the state flag; the civil flag has no emblem."
+    }
+   ]
+  },
+  "50507bd3e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Tenochtitlan stood on an island in Lake Texcoco",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Texcoco",
+     "note": ""
+    },
+    {
+     "claim": "Cortés's men reached the city in 1519 (they entered on November 8)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Bernal Díaz wrote later that some of the soldiers asked whether it was a dream",
+     "result": "ok",
+     "source": "https://www.pbs.org/conquistadors/cortes/cortes_e02.html",
+     "note": "His words cover all the towns built on the water and the causeway leading to the capital; the stem's paraphrase is fair."
+    },
+    {
+     "claim": "Perhaps 200,000 people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tenochtitlan",
+     "note": "The usual figure; Wikipedia has 200,000 to 400,000, and a 2022 study only 75,000 to 95,000. 'Perhaps' is needed."
+    },
+    {
+     "claim": "More than in almost any city in Europe: only Paris, Venice and Constantinople might have rivaled it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Ridge, sea cliff and rain forest clearing are wrong: it was on a swampy island in a lake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Context: causeways to the shore, with bridges that could be pulled away to protect the city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Context: Mexico City was built on the ruins",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Context: the lake was drained, and only salt marsh is left",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lake_Texcoco",
+     "note": ""
+    }
+   ]
+  },
+  "5e91c29c49": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the ropes are braided from grass (ichu, or q'oya)",
+     "result": "ok",
+     "source": "https://festival.si.edu/2015/peru/traditional-knowledge/qeswachaka-bridge/smithsonian",
+     "note": ""
+    },
+    {
+     "claim": "Cotton, tree bark and llama wool are wrong: no source names them for this bridge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Q%27eswachaka",
+     "note": ""
+    },
+    {
+     "claim": "Thousands of miles of road (about 30,000 to 40,000 km) and no wheels",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Inca_road_system",
+     "note": ""
+    },
+    {
+     "claim": "Rope bridges hung over gorges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Inca_road_system",
+     "note": ""
+    },
+    {
+     "claim": "Villagers in Peru rebuild one every June",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Q%27eswachaka",
+     "note": "The custom missed 2020, and the bridge fell in March 2021 and was rebuilt; 'every June' is how the Smithsonian puts it too."
+    },
+    {
+     "claim": "Context: four communities, three days, families twisting the fiber into ropes",
+     "result": "ok",
+     "source": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Inca went on foot, with llamas as pack animals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Inca_road_system",
+     "note": ""
+    }
+   ]
+  },
+  "ba59853c49": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hernán Cortés led the conquest of the Aztec",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hern%C3%A1n_Cort%C3%A9s",
+     "note": ""
+    },
+    {
+     "claim": "1519, with about 500 soldiers (about 508)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spanish_conquest_of_the_Aztec_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Moctezuma received him in the capital, and he made Moctezuma his prisoner",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hern%C3%A1n_Cort%C3%A9s",
+     "note": "Some modern scholars doubt that he did it as early as he claimed; the stem gives no date."
+    },
+    {
+     "claim": "He took the city two years later, on August 13, 1521",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Many thousands of native warriors helped (50,000 to 200,000)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "The allies were 'peoples who hated Aztec rule'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tlaxcala_(Nahua_state)",
+     "note": "Fair for the Totonacs and others who paid tribute. The largest group, the Tlaxcalans, fought the Aztec but were never ruled by them. Optional: 'peoples who hated the Aztec' is true of all."
+    },
+    {
+     "claim": "Pizarro is wrong: he conquered the Inca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+     "note": ""
+    },
+    {
+     "claim": "De Soto is wrong: Peru, then what is now the United States (1539 on)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hernando_de_Soto",
+     "note": ""
+    },
+    {
+     "claim": "Ponce de León is wrong: Florida in 1513 and 1521",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Ponce_de_Le%C3%B3n",
+     "note": ""
+    },
+    {
+     "claim": "Context: a siege of about two and a half months, ending August 1521",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Context: tens of thousands of Aztecs died (40,000 to 100,000 in the siege; higher counts exist)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Tenochtitlan",
+     "note": ""
+    }
+   ]
+  },
+  "66afd9de91": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Francisco Pizarro captured Atahualpa at Cajamarca",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Cajamarca",
+     "note": ""
+    },
+    {
+     "claim": "Fewer than 200 soldiers (168; other counts 177 and 180)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+     "note": ""
+    },
+    {
+     "claim": "Pizarro invited Atahualpa to meet him in the square",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+     "note": ""
+    },
+    {
+     "claim": "Atahualpa came with thousands of followers, nearly all unarmed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atahualpa",
+     "note": ""
+    },
+    {
+     "claim": "Hidden Spaniards attacked, killed a great many and took him prisoner",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+     "note": ""
+    },
+    {
+     "claim": "Cortés is wrong: he conquered Mexico, and no source puts him in Peru",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+     "note": ""
+    },
+    {
+     "claim": "Balboa is wrong: he was beheaded in January 1519",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vasco_N%C3%BA%C3%B1ez_de_Balboa",
+     "note": ""
+    },
+    {
+     "claim": "Coronado is wrong: he came to Mexico in 1535 and explored the Southwest in 1540 to 1542",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_V%C3%A1zquez_de_Coronado",
+     "note": "His full name is Francisco Vázquez de Coronado; the short form is common in English."
+    },
+    {
+     "claim": "Context: November 1532, about eleven years after August 1521",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Cajamarca",
+     "note": ""
+    },
+    {
+     "claim": "Context: counts of the dead run from about 2,000 to 7,000",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Atahualpa",
+     "note": ""
+    },
+    {
+     "claim": "Context: Pizarro had Atahualpa put to death in 1533 and entered Cusco that November",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+     "note": ""
+    }
+   ]
+  },
+  "989ce76132": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: smallpox",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_smallpox_in_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "It came in 1520 with Narváez's Spanish expedition",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_smallpox",
+     "note": ""
+    },
+    {
+     "claim": "It was unknown there before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_smallpox_in_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "It killed tens of thousands in the capital (25% to 40% of perhaps 200,000)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spanish_conquest_of_the_Aztec_Empire",
+     "note": ""
+    },
+    {
+     "claim": "The new emperor, Cuitláhuac, died of it",
+     "result": "ok",
+     "source": "https://users.pop.umn.edu/~rmccaa/vircatas/vir6.htm",
+     "note": "Wikipedia's Cuitláhuac page says only 'perhaps'. The historian Robert McCaa cites the Codex Aubin ('died ... of the pustules'), Chimalpahin and Sahagún, and concludes that it was smallpox."
+    },
+    {
+     "claim": "Disease killed far more people than Spanish weapons did",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/science/how-smallpox-devastated-the-aztecs-and-helped-spain-conquer-an-american-civilization-500-years-ago",
+     "note": ""
+    },
+    {
+     "claim": "Measles, malaria and the plague are wrong: every source names the epidemic of 1520 as smallpox",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+     "note": ""
+    },
+    {
+     "claim": "Context: Europeans had known smallpox for centuries (from 581 at the latest)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_smallpox",
+     "note": ""
+    },
+    {
+     "claim": "Context: explorers and colonists often spread disease unknowingly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Native_American_disease_and_epidemics",
+     "note": ""
+    },
+    {
+     "claim": "Context: a quarter to a half of the people of central Mexico, by many estimates",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_smallpox_in_Mexico",
+     "note": ""
+    },
+    {
+     "claim": "Context: the deadliest of the sicknesses from Europe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Native_American_disease_and_epidemics",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "One uncertain question (c1fe0c5684: 'stayed nearby'). An optional wording note is on ba59853c49. Britannica, PNAS and the Met's page refused the fetch; other sources cover those facts."
+}
