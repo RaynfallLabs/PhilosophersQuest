@@ -1540,3 +1540,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Fuji as a volcano, the saguaro, Guam, Australia as one-country continent,
   the Indus (T5 keys the Indus basin), Mont Blanc (the Alps run through T2-T5
   stems), Nevada's name. pick:T2 next.
+- why-people-move researched: 8 questions (people 7, places 1); keys
+  Ravenstein's short-distance law, Luanda (busiest slave port, no count),
+  Gorée, Ireland, Ellis Island, Chunyun's coast-to-inland flow, Qatar's
+  foreign workers, Türkiye (Syria's refugees; T3 the-middle-east keys
+  Türkiye by Ararat, two facts). Judge of first-nations, world-mapped and
+  why-people-move launched; why-people-move's fact-check waits for a slot.
