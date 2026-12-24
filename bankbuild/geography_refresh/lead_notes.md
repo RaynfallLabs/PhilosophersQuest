@@ -1552,3 +1552,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Mexico City's sinking), Sucre, Bogotá's tierra fría, Yakutsk, the Panama
   hat. Unsure drops accepted: the Haarlemmermeer (so T5 remaking is free of
   that hand-over), Perth, Mount Roraima, Tbilisi, the Sognefjord, Guyana.
+- remaking-land-and-water researched: 9 questions (land 5, places 2, people
+  2); keys Flevoland, the Oosterschelde, Guaíra Falls (drowned by Itaipu),
+  Libya, the Han (the transfer's source, so the Huang He stays T3's), the
+  Virgin Lands, "About a quarter" (Singapore), heat from deep underground
+  (Iceland), the Panama locks' water-saving basins. Judge launched; its
+  fact-check waits for a slot.
