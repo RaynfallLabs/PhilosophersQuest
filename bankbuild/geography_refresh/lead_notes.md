@@ -1672,3 +1672,19 @@ stays the place. T4 stays about 72% US ("keep it").
   test_geography_grade_bank.py's degree check now reads a number as a
   latitude or longitude only beside a direction, the word, or a numbered
   parallel (temperatures, swings and Pisa's tilt pass), with a self-test.
+- T4 pick (pick_T4.json): 31 dropped, 200 kept (places 45, land 45,
+  climate 30, people 45, maps 35); US 145 of 200 (72%); no unit under 6
+  (two at 6). The shipped-card check forced two same-strand swaps: the
+  Texas claim reaching Wyoming kept (its drop left the US-growth card naming
+  Texas and New Mexico for the Florida question), the Diomede Islands
+  dropped; Malakoff Diggins kept, the Dutch "kill" dropped. Unsure drops it
+  named: Hawaii as the one kingdom ("kingdom" alone picks it), Delaware's
+  Census division, New York's flour barrels, Mauna Loa, Richmond (repeats
+  the Fall Line lesson).
+- **The bank is built**: build_bank --write, 1,000 questions in 127 units,
+  every strand on target but T5 climate (34; people 46). The old bank (2,826
+  questions, 405 cards) is archived in bankbuild/geography/_pre_refresh_backup/
+  (checked identical to the committed old files). The shipped-card check: {}.
+  Sweep: geography's six index-keyed choice-length baseline entries leave;
+  tests/test_geography_grade_bank.py keeps the shape. The geography and
+  bank-wide content tests: 249 passed, 10 skipped.
