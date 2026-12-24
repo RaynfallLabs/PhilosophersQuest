@@ -1,0 +1,102 @@
+{
+ "unit": "babylon-and-assyria",
+ "questions": {
+  "9837b2a781": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'To teach children to obey their parents' is a weak reason for a king's laws and easy to throw out.",
+     "fix": "'To make every city pay its taxes' or 'To end the feuds between families' (check that he claims neither in the prologue or the epilogue; he does speak of settling disputes, so the taxes are safer)."
+    }
+   ]
+  },
+  "6ed522d027": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f534630d6a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The rule of the question before it answers this one. A kid who has just read 'an eye for an eye' and is told that the house 'killed the man who owned it' gives a life for a life. 'Good reason to make their walls strong' pushes the same way.",
+     "fix": "Ask the half of the law that nobody guesses, now in the context: 'King Hammurabi's laws said what must be done if a badly built house fell down and killed the owner's son. Who was to be put to death for it?' Key 'The builder's son'. Wrong choices: 'The builder', 'The builder's head workman', 'The seller of the bricks'. The obvious answer is then wrong. The context gives the rule for the owner's own death. F8 covers both."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Assyria is never an answer. That its army, with iron weapons, rams and siege towers, built the empire is the first thing a 6th grader learns about it, and it stands only as scenery in 55eb0172e9. Three of the nine questions are on Hammurabi's laws, and this is the weakest of them.",
+     "fix": "Swap this for the Assyrians, or keep the rewrite above and ask the lead for a tenth question: 'Soldiers of one empire fought with iron weapons and broke into walled cities with battering rams and tall towers on wheels. By the 600s BC their kings ruled from Egypt to the hills of Iran, and they had the cities they took carved in stone on their palace walls. Who were they?' Key 'The Assyrians'. Wrong choices: 'The Hittites', 'The Babylonians', 'The Persians'. F16 and F18 cover it; source the wheels."
+    }
+   ]
+  },
+  "afad75a5a1": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "55eb0172e9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The record is softened. 'Settled them in distant parts of the empire' sounds like a kindness, and neither the stem nor the context says that these people were made to go. The framing note asks for Assyria's cruelties to be named by their doers.",
+     "fix": "Key 'Forced them to move to distant lands'. Wrong choices: 'Sold them to slave traders from Egypt', 'Sent them home when the fighting was over', 'Held them until a ransom was paid'. Context: 'Assyria's kings drove whole peoples from their homes for about 250 years, because a people far from its own land was less likely to rebel. Historians think that they moved between 1.5 and 4.5 million.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The families 'walking out of the gate with all they could carry' already look like people being moved.",
+     "fix": "'shows families walking out of the gate past the king's soldiers' (check the carving)."
+    }
+   ]
+  },
+  "a19124385d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "356b1946e1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem gives both halves of the answer: the palaces were burned, and the tablets were clay. Any kid who has seen a pot fired puts them together, and T1 has already taught that the clay dries hard.",
+     "fix": "Leave the fire out, and it becomes the surprise: 'Babylonians and Medes destroyed Nineveh, the capital of Assyria, in 612 BC, and its royal library lay buried for almost 2,500 years. Diggers found it in the 1800s, and scholars can still read thousands of its clay tablets. What had helped the tablets to last?' Key 'A fire that baked them hard'. Wrong choices: 'Jars that were sealed with pitch', 'A vault that was cut in the rock', 'Oil that was rubbed into them'. The context tells who set the fire. Add the date of the find to facts.md."
+    }
+   ]
+  },
+  "690282cf72": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Babylon's Ishtar Gate' leaves only two kings of Babylon among the four, and Ashurbanipal is the answer to another question in the unit.",
+     "fix": "'Nabopolassar', his father, who was also a king of Babylon, in place of Ashurbanipal. F25 credits the son with the gate; check that the father had no part in it."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem lets Herodotus sound like a witness.",
+     "fix": "'The Greek writer Herodotus, more than a century later, claimed ...'"
+    }
+   ]
+  },
+  "af07006875": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "There are two true reasons for the doubt: no writing of the time names the gardens, and no one has found their remains. 'The ruins of Babylon have never been found' is the second one with one word changed. A student who knows it will pick that choice and feel cheated. For anyone who has read the Ishtar Gate question it is dead, since German diggers found the city.",
+     "fix": "Replace it with 'The city of Babylon itself may be only a legend'. The missing remains stay in the context as the second reason."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core of Babylon is well covered: why Hammurabi made his laws, an eye for an eye, a penalty that changed with rank, Nebuchadnezzar's city, the Hanging Gardens as a wonder without proof. Assyria is thinner: two of its three questions are on one library, and what the empire was and how it won is never asked. That is the one core gap (see f534630d6a). No key is used twice, no plain date is keyed, and T1's black stone, theology's dreams and furnace, and the Temple are all left alone. The Hittites have no question here, which is right, because egypts-empire has them. The flood tablet and George Smith stay in a context, since the flood story is theology's. If the Assyrian question is added, keep it apart from 55eb0172e9, whose stem names Assyria and its battering rams. Polish: 'an eye for an eye' is in single quotation marks, while the finished T1 units use double ones."
+}

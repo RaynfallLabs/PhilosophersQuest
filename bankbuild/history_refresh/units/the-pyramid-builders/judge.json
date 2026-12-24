@@ -1,0 +1,83 @@
+{
+ "unit": "the-pyramid-builders",
+ "questions": {
+  "a027c0db7a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The names every 6th-grade book uses, Upper Egypt and Lower Egypt, appear nowhere in the question or its context, and most kids think that Upper Egypt was the north.",
+     "fix": "Add to the context: 'The south was called Upper Egypt and the north Lower Egypt, because the Nile flows from south to north.' Cut 'to show that they ruled both lands' if it runs long."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Akhenaten lived about 1,700 years later, and he is the answer to a question in egypts-empire.",
+     "fix": "Swap him for 'Snefru', a pyramid king like the other two wrong choices."
+    }
+   ]
+  },
+  "77ba9fa248": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem never says that the 'six great steps' were a tomb, nor that this was the first pyramid, which is the fact that makes Imhotep matter. It stands only in the context.",
+     "fix": "'King Djoser's chief minister is usually given the credit for something new, about 2650 BC: a tomb of six great steps of cut stone, about 200 feet high. It was Egypt's first pyramid.'"
+    }
+   ]
+  },
+  "7aa7dcb93a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Raising a steep pyramid' hands over 'a gentler slope'. The trouble is that it is steep and may not hold, so the cure is to make it less steep: a kid with no history gets there.",
+     "fix": "Cut 'steep': 'King Snefru's builders were raising a pyramid at Dahshur about 2600 BC. It stood at nearly half its full height, and cracks had opened in the stone.' The cracks then fit all four choices. The context can say that the lower part is steeper than the upper."
+    }
+   ]
+  },
+  "74861e5ed7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0f0e5c0479": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice that names Egyptians, and 'craftsmen hired from Mesopotamia' is a choice nobody believes. 'Who do historians now think' already warns the player off the slaves of the films, so only the Egyptians are left, and the player never needs to know that the work was owed.",
+     "fix": "Swap the Mesopotamians for a second group of Egyptians: 'Egyptians being punished for crimes' (check that no source claims it). The choices are then 'Captives taken in the king's wars', 'Israelites held as slaves', 'Egyptians being punished for crimes', 'Egyptians who owed the king work'. Do not use hired or paid Egyptians as a wrong choice: some books call the builders paid workers."
+    }
+   ]
+  },
+  "df4623ad21": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "565fc34b5b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The three wrong choices are all about the king or his pyramid, and the key alone is about Merer himself.",
+     "fix": "Make one wrong choice his own too: 'What he paid for each load of stone' in place of 'What the king ordered for his tomb' (check that the logs give no prices)."
+    }
+   ]
+  },
+  "b305126b57": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2ba523e4cc": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "A strong unit with one clear story, from the joining of the two lands to how we know who did the work. The core is all asked: Narmer and one kingdom, Imhotep and the first pyramid, Khufu and the Great Pyramid, and builders who were not gangs of slaves. No key is used twice, no plain date is keyed, and nothing repeats T1 or touches the landmark (geography), the mammoths (animal) or Thales's shadow (philosophy). The trivia twin on Khufu is fair: it is bedrock, and trivia keys only the country. Two questions need work, 7aa7dcb93a and 0f0e5c0479, and both can be mended by a small change. Three things for the card: the words Upper and Lower Egypt; the double crown, which no question asks and only a context tells; and the name Old Kingdom, which every 6th-grade book uses for this age and which appears nowhere in the unit. The fact-checker's 'more than 600 years younger' belongs in the wet-sand context."
+}

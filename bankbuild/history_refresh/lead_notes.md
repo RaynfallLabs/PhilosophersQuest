@@ -156,3 +156,6 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   "Yankee Doodle" (British soldiers sang it to mock the colonists, who took it for their own
   and played it at their victories): source it, and key what the British had meant by it or
   what the Americans did with it. Mount Rushmore's four and the eagle go in the card.
+- `sumer-and-the-first-cities`: keep the schoolboy story (vivid, and it shows school life), and
+  add the judge's question on the rivers' flood as a tenth.
+- `babylon-and-assyria`: add the judge's Assyria question as a tenth; keep the others.

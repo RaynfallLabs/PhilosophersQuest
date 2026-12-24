@@ -1,0 +1,108 @@
+{
+ "unit": "sumer-and-the-first-cities",
+ "questions": {
+  "7cc30d919c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Another stem in the unit (7462a11aae) tells of a 'king of Uruk' and 'the great walls of his city', which points back to this answer.",
+     "fix": "Drop the wall here ('Its people left some of the oldest writing ever found') or say 'came home to his city' there."
+    }
+   ]
+  },
+  "7960f5071c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'In the earliest war between states that is well recorded' is hard to read aloud.",
+     "fix": "'It is the earliest war between states that we have good records of.' Make it its own sentence."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that a field 'was worth nothing without water from a canal', which is too strong for land on the river banks.",
+     "fix": "'Hardly any rain fell in Sumer, so most fields needed water from a canal.'"
+    }
+   ]
+  },
+  "7ba66b67df": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e5b096e48b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8030b1d0d9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The answer is the turn of a plot, what a boy in a story told his father to do. Config keeps plots out of history unless they show something about the age, and this one shows only that teachers like presents. It can also be guessed: the plan is to 'win the teacher over', and of the four only dinner and presents does that.",
+     "fix": "If the story stays, key what it shows about the school: 'A Sumerian story about 4,000 years old tells of a boy at the tablet house, a school for scribes. In one day he was caned for talking, for standing up and for going out. Then the teacher looked at his tablet and caned him again. What was wrong with it?' Key 'His handwriting was bad'. Wrong choices: 'His sums were wrong', 'His clay was too dry', 'His name was missing'. The dinner and the ring go to the context."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "How Sumer's farmers lived with their rivers is a core fact of this topic at this grade (California 6.2.1 and 6.2.2, and the first line of the scope). It is never asked: it appears only in the context of 7960f5071c. This is the unit's weakest question, so this is the place for it.",
+     "fix": "Better than the rewrite above, swap this for the flood, from F5: 'The Tigris and the Euphrates rose in April and May, and the farmers of Sumer built banks of earth to hold the water back. Why could a flood in those months ruin them?' Key 'Their grain was ready to cut'. Wrong choices: 'Their seed was newly planted' (the natural guess for spring), 'Their canals were being dug', 'Their sheep were giving birth'. Check when they planted. The context tells how they led the water back to the fields by canals, and that this shared work helped cities to grow. The caned boy goes in the card."
+    }
+   ]
+  },
+  "ffd9f66b2f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It still helps to tell the time on every clock' leaves 'In twenties' dead.",
+     "fix": "'In fives' in its place: a clock face is marked in fives, so all four stay live."
+    }
+   ]
+  },
+  "7462a11aae": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0748c2e44f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'His neck locked in a stock' uses a word that few 6th graders know in this sense.",
+     "fix": "'with his neck locked in a wooden collar' (check the sources' word)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Until he ruled from the Persian Gulf to Syria' rests on his own boast.",
+     "fix": "'until he claimed to rule from the Persian Gulf to Syria'."
+    }
+   ]
+  },
+  "87896f6748": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two choices end in 'known by name', which marks the pair that holds the key.",
+     "fix": "'The first woman to practice medicine' for the doctor (check that nobody calls her that)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The copies we have were made about 500 years later' drops the 'nearly all' of F29.",
+     "fix": "'Most of the copies we have were made about 500 years later'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A strong unit. Eight of the nine stand, the wrong choices are real rivals of the same kind, and no key is used twice. The core is nearly all here: Uruk, cities with their own rulers and gods that fought over land and water, the ziggurat as a god's house and not a tomb, writing begun as accounts, the count of sixty, Gilgamesh, Sargon's empire, Enheduanna. The one gap is the rivers and the canals, and the schoolboy story is the question to give up for them. Gilgamesh is a character in a poem, but the map line and the grade's standards teach him as history, so there is no breach. 'City-state' stands only in a context, which is right, because T1 the-ancient-greeks teaches the word. Nothing strays into cooking's beer, theology's Ur or T1's wet clay. The wheel is rightly left unkeyed. The royal graves and the Royal Game of Ur can go in the card."
+}
