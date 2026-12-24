@@ -1,0 +1,452 @@
+{
+ "unit": "the-renaissance",
+ "questions": {
+  "d4a3f2edf8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: what was believed reborn was the art and learning of Greece and Rome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Renaissance",
+     "note": ""
+    },
+    {
+     "claim": "Vasari used 'rinascita' in his Lives, 1550; the French word Renaissance (made popular by Michelet, 1855) became the name of the age",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Renaissance",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Vasari called 'what had been happening in Italy' a rinascita",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Renaissance",
+     "note": "Loose. Vasari used the word of ART only, tracing it from Cimabue and Giotto (late 1200s) to his own day; Grokipedia says he did not mean a whole age. He was a painter and architect as well as a writer. Fix: 'Giorgio Vasari, an Italian painter and writer, looked back in 1550 on Italian art since about 1300 and called what he saw a rinascita, a \"rebirth\".' (The judge's 'two centuries' is short: from Giotto to 1550 is about 250 years.)"
+    },
+    {
+     "claim": "Wrong choices (Crusaders, Charlemagne, Silk Road) were not what was held to be reborn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Renaissance",
+     "note": ""
+    },
+    {
+     "claim": "Context: Roman ruins and ancient books studied; Florence and Venice rich on trade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Renaissance",
+     "note": ""
+    }
+   ]
+  },
+  "ffaa4f0f95": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Chrysoloras taught Greek",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Manuel_Chrysoloras",
+     "note": ""
+    },
+    {
+     "claim": "Salutati, chancellor of Florence, invited Chrysoloras of Constantinople; teaching began in 1397",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Manuel_Chrysoloras",
+     "note": ""
+    },
+    {
+     "claim": "Leonardo Bruni was a pupil",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Manuel_Chrysoloras",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Bruni said that no one in NORTHERN Italy had studied it for 700 years",
+     "result": "error",
+     "source": "https://gutenberg.org/files/41924/old/41924-h/41924-h.htm",
+     "note": "'Northern' is not Bruni's word. His Commentaries, in Symonds's translation: 'Through seven hundred years no one in all Italy has been master of Greek letters'. Hankins's translation also has 'no one in Italy'. English Wikipedia's 'northern Italy' is a later writer's correction. Fix: 'said that for 700 years no one in all Italy had mastered it', and add to the context that Greek was in fact still known in parts of the south (Barlaam and Leonzio Pilato, both of Calabria: https://en.wikipedia.org/wiki/Greek_scholars_in_the_Renaissance). Or drop Bruni, as the judge asks."
+    },
+    {
+     "claim": "Wrong choices: Latin was never lost; Hebrew and Arabic were not what Chrysoloras taught",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Manuel_Chrysoloras",
+     "note": ""
+    },
+    {
+     "claim": "Context: more Greek scholars and books came west after 1453, one cause among several",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greek_scholars_in_the_Renaissance",
+     "note": ""
+    }
+   ]
+  },
+  "2e81fe72d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Medici, bankers, led Florence from 1434 without a crown",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/House_of_Medici",
+     "note": ""
+    },
+    {
+     "claim": "Names of guild members were kept in leather bags (borse) and drawn by lot",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Signoria_of_Florence",
+     "note": ""
+    },
+    {
+     "claim": "The Medici controlled which names went in",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/House_of_Medici",
+     "note": "Checked with care (the writer was unsure). Grokipedia: they appointed the accoppiatori, who controlled the leather pouches; candidate pools were cut from about 2,000 names to as few as 74 at times. Its Cosimo page says the same. Encyclopedia.com: Cosimo controlled the offices through a committee of ten electors. They did it through these officials, not by their own hands; the stem's wording is fair."
+    },
+    {
+     "claim": "Sixty years: 1434 to November 1494",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/House_of_Medici",
+     "note": ""
+    },
+    {
+     "claim": "They paid for churches, statues and a library (San Lorenzo, San Marco; the bronze David is 'likely' Cosimo's commission)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cosimo_de'_Medici",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the Sforza ruled Milan, the Borgia were a papal family, the Pazzi were rival Florentine bankers who never ran the city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pazzi_conspiracy",
+     "note": ""
+    },
+    {
+     "claim": "Context: Pazzi attack on Lorenzo in the cathedral, 26 April 1478; Lorenzo lived",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pazzi_conspiracy",
+     "note": "They did kill his brother Giuliano; the context need not say so."
+    },
+    {
+     "claim": "Context: Cosimo, son Piero, grandson Lorenzo in turn",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/House_of_Medici",
+     "note": ""
+    }
+   ]
+  },
+  "c1423ad5b7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Brunelleschi, trained as a goldsmith, won the 1418 competition",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Filippo_Brunelleschi",
+     "note": ""
+    },
+    {
+     "claim": "Built 1420-1436 without wooden centering",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Filippo_Brunelleschi",
+     "note": "The lantern on top was finished only in 1471; 'finished the dome' is how the sources put it."
+    },
+    {
+     "claim": "Cathedral long without its dome; none so wide in living memory",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+     "note": ""
+    },
+    {
+     "claim": "Still the largest brick dome in the world",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/history/history-magazine/article/this-renaissance-superdome-took-more-than-100-years-to-build",
+     "note": "Seen in search results; https://en.wikipedia.org/wiki/Filippo_Brunelleschi says 'the largest brick dome in the world'; https://en.wikipedia.org/wiki/Florence_Cathedral says largest masonry dome."
+    },
+    {
+     "claim": "Wrong choices did not build it: Michelangelo (born 1475), Bramante (born 1444), Donatello (sculptor, who helped with a model)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+     "note": ""
+    },
+    {
+     "claim": "Context: Alberti said the dome could cover all the people of Tuscany with its shadow",
+     "result": "ok",
+     "source": "https://assets.cambridge.org/97811070/00629/excerpt/9781107000629_excerpt.htm",
+     "note": "Confirmed (the writer was unsure). Sinisgalli's translation: 'wide enough to cast its shadow over all the Tuscan people'; Spencer's: 'ample to cover with its shadow all the Tuscan people'. From the 1436 dedication of On Painting to Brunelleschi."
+    },
+    {
+     "claim": "Context: Bramante (from 1506) and Michelangelo worked on Saint Peter's in the next century",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Donato_Bramante",
+     "note": ""
+    }
+   ]
+  },
+  "a015a2ce8d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: nine of the ten numbered points offer tools of war; the tenth is for peace",
+     "result": "ok",
+     "source": "https://www.fromoldbooks.org/R.bak/section-21/item-1340.html",
+     "note": ""
+    },
+    {
+     "claim": "Letter is a draft, about 1482 (Google Arts: about 1485), not in Leonardo's own hand",
+     "result": "ok",
+     "source": "https://artsandculture.google.com/asset/letter-to-ludovico-il-moro-0023/DAEncWvZmqoodA",
+     "note": ""
+    },
+    {
+     "claim": "Ludovico ruled Milan from 1480 (duke only in 1494): 'ruler' is right",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ludovico_Sforza",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no portraits, flying machines or gardens among the points; buildings are only in the tenth",
+     "result": "ok",
+     "source": "https://www.fromoldbooks.org/R.bak/section-21/item-1340.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: light bridges, covered chariots, new kinds of cannon",
+     "result": "ok",
+     "source": "https://www.fromoldbooks.org/R.bak/section-21/item-1340.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: he 'put painting at the very end'",
+     "result": "uncertain",
+     "source": "https://www.fromoldbooks.org/R.bak/section-21/item-1340.html",
+     "note": "Not quite. Painting comes with sculpture after the tenth point's buildings and canals, and one more offer follows it: the great bronze horse in honour of Ludovico's father. Fix: 'and named painting only after all his machines of war'."
+    },
+    {
+     "claim": "Context: Milan was fighting Venice in those years (War of Ferrara, 1482-84)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/War_of_Ferrara_(1482–1484)",
+     "note": ""
+    },
+    {
+     "claim": "Context: engineer as well as artist for Ludovico",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ludovico_Sforza",
+     "note": ""
+    }
+   ]
+  },
+  "cdc5e752a9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Michelangelo's excuse was that painting was not his art",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/19332/pg19332-images.html",
+     "note": "Condivi, section XXXIII: he 'tried with all his power to get out of it, proposing Raffaello and excusing himself, in that it was not his art'."
+    },
+    {
+     "claim": "Julius II ordered the ceiling in 1508 and was rebuilding Saint Peter's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sistine_Chapel_ceiling",
+     "note": ""
+    },
+    {
+     "claim": "Condivi knew Michelangelo; his Life came out in 1553",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ascanio_Condivi",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (eyesight, fear of heights, an oath) are not in Condivi's sentence",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/19332/pg19332-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'he had first come to Rome to carve the pope's own tomb'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Michelangelo",
+     "note": "False. Michelangelo first came to Rome in June 1496, aged 21, and carved the Pieta there in 1498-99. Julius II called him BACK to Rome in 1505 for the tomb (https://en.wikipedia.org/wiki/Michelangelo: 'invited back to Rome'). Fix: 'and Julius had called him to Rome in 1505 to carve the pope's own tomb.' facts.md F19 is right; the context misread it."
+    },
+    {
+     "claim": "Context: saw himself as a sculptor; painted 1508-1512, standing with his head bent back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sistine_Chapel_ceiling",
+     "note": ""
+    }
+   ]
+  },
+  "983b47e34e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Bussi said the gift let even a poor man own books",
+     "result": "ok",
+     "source": "https://www.historyofinformation.com/detail.php?id=1762",
+     "note": "Checked with care (the writer was unsure). Hirsch (1967), p. 1, as quoted there: 'In our time God gave Christendom a gift which enables even the pauper to acquire books.' The Dizionario Biografico degli Italiani backs the sense from Bussi's prefaces: anyone could have a library at small cost, at barely a fifth of the old price (https://www.treccani.it/enciclopedia/giovanni-andrea-bussi_(Dizionario-Biografico)/). The Latin preface itself was not found online: keep it a paraphrase, no quotation marks."
+    },
+    {
+     "claim": "Bussi was a bishop in 1468 and wrote to Pope Paul II",
+     "result": "ok",
+     "source": "https://www.treccani.it/enciclopedia/giovanni-andrea-bussi_(Dizionario-Biografico)/",
+     "note": "Bishop of Accia 1461, of Aleria from July 1466. English Wikipedia's 1469 is wrong."
+    },
+    {
+     "claim": "Wrong choices are in neither the quoted passage nor the Italian summary of his reasons",
+     "result": "ok",
+     "source": "https://www.treccani.it/enciclopedia/giovanni-andrea-bussi_(Dizionario-Biografico)/",
+     "note": "The full letter was not read; if Bussi stays in the stem, 'Which of these did he say' is safe on what is known."
+    },
+    {
+     "claim": "Gutenberg printing with metal type at Mainz by about 1450",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Johannes_Gutenberg",
+     "note": ""
+    },
+    {
+     "claim": "German printers (Sweynheym and Pannartz) took the craft to Subiaco (1465), then Rome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Printing_press",
+     "note": ""
+    },
+    {
+     "claim": "Context: Bussi said prices fell by four-fifths; historians say about two-thirds by 1500",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Johannes_Gutenberg",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than 250 towns (282) and millions of books by 1500",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Printing_press",
+     "note": "Grokipedia gives 8 to 9 million on one page and over 20 million on another. A count question must allow for both."
+    }
+   ]
+  },
+  "a39aa7591f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: monks were the main copiers and keepers of the Latin books",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scriptorium",
+     "note": "'the primary preservers of ancient classical literature'; also https://grokipedia.com/page/Carolingian_Renaissance"
+    },
+    {
+     "claim": "Petrarch found Cicero's letters (to Atticus, Quintus and Brutus) at Verona in 1345",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petrarch",
+     "note": "In the cathedral chapter library, not a monastery; the stem says only 'at Verona'."
+    },
+    {
+     "claim": "Humanists after him found many more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petrarch",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Baghdad and Constantinople kept Greek books; merchants kept none of note",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Transmission_of_the_Greek_Classics",
+     "note": ""
+    },
+    {
+     "claim": "Context: Petrarch called the centuries before him dark",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petrarch",
+     "note": ""
+    },
+    {
+     "claim": "Context: humanists taught grammar, history, poetry, public speaking",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Petrarch",
+     "note": ""
+    }
+   ]
+  },
+  "d08dd63cad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: mirrors, wigs and playing cards were collected",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bonfire_of_the_vanities",
+     "note": ""
+    },
+    {
+     "claim": "7 February 1497, the main square (Piazza della Signoria)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bonfire_of_the_vanities",
+     "note": ""
+    },
+    {
+     "claim": "Hundreds of boys went from door to door",
+     "result": "ok",
+     "source": "https://www.newworldencyclopedia.org/entry/Girolamo_Savonarola",
+     "note": "'They sent boys from door to door'. Grokipedia counts over a thousand children, so 'hundreds' is safe but low."
+    },
+    {
+     "claim": "Savonarola foretold punishment; the Medici were driven out in 1494 and he led opinion after",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Girolamo_Savonarola",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (weapons, bank ledgers, Medici flags) are in no list of what was burned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bonfire_of_the_vanities",
+     "note": ""
+    },
+    {
+     "claim": "Context: dresses, books and paintings burned too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bonfire_of_the_vanities",
+     "note": ""
+    },
+    {
+     "claim": "Context: excommunicated May 1497; hanged and burned in the same square, 23 May 1498",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Girolamo_Savonarola",
+     "note": ""
+    }
+   ]
+  },
+  "ef2cbbb49e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the middle age lay between the fall of Rome and their own day",
+     "result": "ok",
+     "source": "https://historyofinformation.com/detail.php?entryid=3939",
+     "note": "Exact for Flavio Biondo ('a media aetas standing between Antiquity and his own times'). Bruni held that Italy had revived 'in recent centuries' and was entering a new age, so his middle ended somewhat earlier; the judge's 'a new age in Italy' would cover both men. The key is true at this grade."
+    },
+    {
+     "claim": "Italian scholars of the 1400s first set a middle age apart (Bruni 1442, Biondo 1439-53)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "note": "Petrarch had called these centuries dark in the 1330s-40s, but in a scheme of two ages, not three (https://en.wikipedia.org/wiki/Dark_Ages_(historiography))."
+    },
+    {
+     "claim": "Medieval writers called their own times modern",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices are not the scheme of Bruni or Biondo",
+     "result": "ok",
+     "source": "https://historyofinformation.com/detail.php?entryid=3939",
+     "note": ""
+    },
+    {
+     "claim": "Context: about AD 500 to 1500",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "note": ""
+    },
+    {
+     "claim": "Context: historians 'no longer call those centuries dark'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Dark_Ages_(historiography)",
+     "note": "Too absolute. The majority avoid the term, and some still use it. Fix: 'but most no longer call those centuries dark.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The three points the writer was unsure of all hold: Bussi's words (in Hirsch's English, backed by the Italian national biography; the Latin was not read), the Medici and the bags (through the accoppiatori), Alberti's shadow (two published translations). Two errors, neither in a key: Bruni's 'northern Italy' (ffaa4f0f95, stem) and Michelangelo 'first' coming to Rome for the tomb (cdc5e752a9, context). For the judge's rewrites: Petrarch did write to Cicero after the Verona find (Familiares 24.3, dated 16 June 1345, and 24.4), blaming his inconstancy: https://www.uvm.edu/~jbailly/commentaries/letters/PetrarcCicero1InProg.html . Gutenberg's Bible was about 180 copies, about 1455 (https://grokipedia.com/page/Johannes_Gutenberg). The books printed by 1500 run from 8 to over 20 million by source, so that key must be a range. The judge's proposed trade-and-banking question and the scribe's months per Bible were not checked here; new wording needs its own check."
+}

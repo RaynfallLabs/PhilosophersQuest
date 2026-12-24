@@ -1,0 +1,85 @@
+{
+ "unit": "the-roman-republic",
+ "questions": {
+  "7860c29d88": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f6685becbf": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key sits where the choices overlap: 'consul' is in two choices and 'elected for one year' is in two, and the key is the only choice with both. A test-wise player picks it with no Roman history. The stem helps: after 'no man would ever be king of Rome again', one man for ten years is the odd choice, and the next stem (dfe55d5fe3, 'They advised the consuls') hands over the office.",
+     "fix": "Balance the two features so each appears twice and the overlap says nothing: 'Two consuls, elected for one year' / 'Two consuls, elected for ten years' / 'One consul, elected for one year' / 'One consul, elected for ten years'. That tests the real fact (two men, one year). Or use four different offices with 'consul' and 'one year' each appearing once."
+    }
+   ]
+  },
+  "dfe55d5fe3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Until the year ended' and 'Until the next election' come to the same thing in a city that elected its officers every year, so a careful player can cross out both. The key is also a plain length of time, the least memorable answer in the unit.",
+     "fix": "Use four distinct terms: 'For life' / 'For one year' / 'For five years' / 'Until he turned sixty'. The contrast with the one-year consuls in the context is the part worth keeping."
+    }
+   ]
+  },
+  "1ef92c0397": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "06c520a191": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The Edict of Milan was a grant of freedom of worship, not a set of laws, so it is the weak wrong choice. The code a 6th grader really mixes up here is Hammurabi's, also set up in public for all to see.",
+     "fix": "Swap 'The Edict of Milan' for 'The Code of Hammurabi' and adjust the context's last sentence (source it in facts.md first)."
+    }
+   ]
+  },
+  "1128140f53": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem tells the farm scene, the messengers' words and the two-week victory as plain fact. It is Livy's story, written more than 400 years later, and the writer's own fact sheet (F16) says historians doubt some details. The unit's framing note asks for this to be said where it matters, and 1ef92c0397 does say it. Here only the context does.",
+     "fix": "Attribute it in the stem: 'Livy, a Roman historian, told how the Senate's messengers found a man at work on his small farm. An enemy had trapped one of Rome's armies, they said, and he was now dictator, with full power for six months. He won in about two weeks, gave the power back and went home. Who was he?'"
+    }
+   ]
+  },
+  "82b6c9ca96": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2405ad4de3": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5789d8504e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'beat one Roman army after another' is the same phrase, word for word, as in the Hannibal stem (82b6c9ca96).",
+     "fix": "'and for two years they defeated every army Rome sent' only if the sources bear 'every'; otherwise 'and they defeated several Roman armies in two years'."
+    }
+   ]
+  },
+  "86de74b73c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "323e2b7412": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The core is covered: the legend, the kings driven out and the two consuls, the Senate, the tribunes, the Twelve Tables, Cincinnatus, Hannibal, Carthage, Spartacus, the Rubicon, 44 BC. No answer is keyed twice. The 44 BC flag is cleared: it is the lead's anchor date for this unit, its choices are centuries apart, and the philosophy twin only prints the year in its stem. 86de74b73c gives 49 BC for the Rubicon, which helps a player towards 44 BC; that is learning the order, not a tell. 'Veto' is taught only in the context of 1ef92c0397, and the one-step 'why the Republic fell' only in the context of 323e2b7412; both are acceptable at eleven questions."
+}

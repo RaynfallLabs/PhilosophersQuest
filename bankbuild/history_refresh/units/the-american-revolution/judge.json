@@ -1,0 +1,110 @@
+{
+ "unit": "the-american-revolution",
+ "questions": {
+  "e2ddb367a2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem never says what 'the quarrel' was about, and the Stamp Act is named without saying what it was, so a 5th grader who has not met the name has only a tea party and a request for a slogan. 'Which one was it?' also leans on the choices.",
+     "fix": "Optional: 'They had been angry with Parliament in London since the Stamp Act of 1765, and people up and down the colonies repeated one rallying cry against it. What was the cry?' Do not add the word 'tax': it would print the answer."
+    }
+   ]
+  },
+  "ab5c919a68": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6d33aade34": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Saratoga and Yorktown' is a dead pair: the stem has soldiers walk out of Boston in the dark and fight in both towns the same morning, and those two lie in New York and Virginia. The unit's own stems also give two of the three wrong pairs away: 6eb9a5dfd3 puts Trenton on the morning after Christmas in the New Jersey campaign, and 3a53910569 puts Yorktown in Virginia in 1781. A player who has met those is left with one real rival.",
+     "fix": "Keep 'Salem and Plymouth' and 'Trenton and Princeton' (a true neighbouring pair and a real mix-up) and replace 'Saratoga and Yorktown' with a pair of Massachusetts towns, e.g. 'Worcester and Springfield'. Do not use Cambridge or Charlestown: the fighting did reach them that day. Then trim Saratoga and Yorktown from the context."
+    }
+   ]
+  },
+  "ba79322c5d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "535d71be7a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The other four asked one man' comes before the one man has been set apart, so a young reader asks 'other than whom?'.",
+     "fix": "'Four of them asked the fifth to do the writing, and he had a draft ready within seventeen days.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Congress made changes and called it the Declaration of Independence' looks loose: the engrossed title is 'The unanimous Declaration of the thirteen united States of America', and the word 'Declaration' was already in the draft.",
+     "fix": "'Congress made changes and approved it as the Declaration of Independence.'"
+    }
+   ]
+  },
+  "dfd2831ce6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fd0a1ff166": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6eb9a5dfd3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The core fact of this item is that Washington crossed the Delaware, and the name appears in neither the stem nor any choice. The key says 'an icy river', a generic label where the named thing every 5th grader is taught was there to use.",
+     "fix": "Name the place in all four choices so the key does not stand out: 'Crossed the icy Delaware River in boats' / 'Climbed a snowy pass in the Appalachians' / 'Marched over the ice of Lake Champlain' / 'Sailed down the coast from Boston'. Keep the Delaware out of the stem."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'had been driven out of New York and chased across New Jersey' leaves out who did it.",
+     "fix": "'The British had driven George Washington's army out of New York and chased it across New Jersey by the second winter of the war.'"
+    }
+   ]
+  },
+  "59f2f74ef2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3a53910569": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The choice 'the Netherlands' starts in lower case beside three capitalised names.",
+     "fix": "'The Netherlands'."
+    }
+   ]
+  },
+  "5fdcffcfb2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the odd one out. All three wrong choices are people who were there (Washington, Ross, a reporter in the shop), and the key is the one teller who was not; it is also the longest choice. The stem's 'A famous story says' already tells a bright kid that the story is doubtful, so 'long after she had died' can be picked with no history.",
+     "fix": "Give the late or second-hand teller company, with a time on each choice: 'Her grandson, almost a century later' / 'George Washington, in a letter that same year' / 'A Philadelphia newspaper, soon after the war' / 'A schoolbook writer, fifty years later'. Keep them close in length. The context already carries 1870 and the missing record."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'the very first American flag' is hype.",
+     "fix": "'the first American flag'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is covered: the taxes and the Tea Party, Revere, Lexington and Concord, Washington, the Declaration with its writer, year and king, the Delaware, Valley Forge, France and Yorktown, the flag legend. No answer is keyed twice. The Jefferson twin and the 1776 anchor date follow the lead's rulings, and the bare-number flag on dfd2831ce6 is cleared (anchor date, choices at least 85 years apart). The strand mix matches the plan. The name 'Boston Tea Party' is only in a context, which is acceptable. A strong unit: three narrow repairs."
+}

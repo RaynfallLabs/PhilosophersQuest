@@ -1,0 +1,541 @@
+{
+ "unit": "the-road-to-the-civil-war",
+ "questions": {
+  "0674030ab3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Maine came in as a free state paired with slave Missouri, to keep the balance",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/missouri-compromise",
+     "note": ""
+    },
+    {
+     "claim": "Eleven free and eleven slave states, so the Senate was even",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Missouri_Compromise",
+     "note": "Even once Alabama came in, December 1819. Grokipedia's '11 free and 10 slave' leaves Alabama out; Wikipedia and the admission dates give 11 and 11."
+    },
+    {
+     "claim": "Congress quarrelled for more than a year (13 February 1819 to March 1820)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Missouri_Compromise",
+     "note": ""
+    },
+    {
+     "claim": "Henry Clay, Speaker of the House, helped push the bargain through",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Missouri_Compromise",
+     "note": ""
+    },
+    {
+     "claim": "Slavery barred north of a line in the rest of the Louisiana lands; it held 34 years",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/missouri-compromise",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Michigan (1837), California (1850), Kansas (1861) all came in later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Missouri_Compromise",
+     "note": ""
+    },
+    {
+     "claim": "Jefferson: 'like a fire bell in the night', and it filled him with terror (22 April 1820)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Missouri_Compromise",
+     "note": ""
+    },
+    {
+     "claim": "California a free state in the Compromise of 1850",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Compromise_of_1850",
+     "note": ""
+    }
+   ]
+  },
+  "5525ae42ce": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Five laws passed in September 1850 over the lands won from Mexico; California free",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Compromise_of_1850",
+     "note": ""
+    },
+    {
+     "claim": "Key: 'all good citizens are hereby commanded to aid and assist' in executing the law, that is, seizing people who had escaped",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/fugitive.asp",
+     "note": "Section 5."
+    },
+    {
+     "claim": "Fine up to $1,000 and up to six months in prison",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/fugitive.asp",
+     "note": "Section 7; both are maximums, and 'could be' covers it."
+    },
+    {
+     "claim": "Wrong choices (newspapers, guarding settlers, a tax): nothing of the kind is in the act",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/fugitive.asp",
+     "note": ""
+    },
+    {
+     "claim": "No jury, no testimony by the accused; $10 for sending back, $5 for not",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/fugitive.asp",
+     "note": "Sections 6 and 8."
+    },
+    {
+     "claim": "Context: 'After soldiers marched Anthony Burns through Boston to a ship in 1854, the merchant Amos Lawrence wrote ...'",
+     "result": "error",
+     "source": "https://www.salon.com/2017/08/05/we-waked-up-stark-mad-abolitionists",
+     "note": "The order is wrong. Robert Sutton's book on Lawrence dates the letter 1 June 1854, 'the day before Burns was returned to slavery'; the march to the ship was 2 June (Grokipedia, Wikipedia: Anthony_Burns). (A shorter article by the same author says 'shortly after', so the safe wording claims neither.) FIX: 'In 1854, while the government held Anthony Burns in Boston to send him back to slavery, the merchant Amos Lawrence wrote that he and his friends had \"waked up stark mad Abolitionists.\"' If the soldiers matter: 'Soldiers marched Burns to a ship the next day.'"
+    },
+    {
+     "claim": "Quotation 'waked up stark mad Abolitionists', Amos Adams Lawrence, of himself and his fellow Whigs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anthony_Burns",
+     "note": "Wikipedia cites McPherson, Battle Cry of Freedom, p. 120."
+    }
+   ]
+  },
+  "4893cf0503": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Samuel Green was convicted for having Uncle Tom's Cabin; ten years, 14 May 1857",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Green_(freedman)",
+     "note": "The sheriff also found a map, timetables and a letter, but the court acquitted him over those, so 'because ... one book' holds."
+    },
+    {
+     "claim": "Green was free and a minister (a lay minister)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Green_(freedman)",
+     "note": ""
+    },
+    {
+     "claim": "About 300,000 copies in the United States in the first year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uncle_Tom's_Cabin",
+     "note": ""
+    },
+    {
+     "claim": "It turned many Northerners against slavery",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uncle_Tom's_Cabin",
+     "note": ""
+    },
+    {
+     "claim": "A bookseller in Alabama was driven out of town for selling it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uncle_Tom's_Cabin",
+     "note": "Mobile. Grokipedia agrees. A Mobile Bay Magazine column (https://mobilebaymag.com/?p=6192, read in a search extract) says it was one of the books the vigilance committee charged against the firm in 1856; the stem stays true."
+    },
+    {
+     "claim": "Wrong choices: Douglass's Narrative almost 30,000 by 1860; Twelve Years a Slave 30,000; neither fits 300,000 in a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Twelve_Years_a_Slave",
+     "note": "Also https://en.wikipedia.org/wiki/Narrative_of_the_Life_of_Frederick_Douglass,_an_American_Slave"
+    },
+    {
+     "claim": "Written in answer to the Fugitive Slave Act; a book on 20 March 1852",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uncle_Tom's_Cabin",
+     "note": ""
+    },
+    {
+     "claim": "The governor pardoned Green in March 1862 on condition that he leave the state",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Green_(freedman)",
+     "note": ""
+    }
+   ]
+  },
+  "d4904334cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Northern Whigs, disaffected Democrats and Free Soilers formed the Republican Party in 1854 against the act",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kansas%E2%80%93Nebraska_Act",
+     "note": ""
+    },
+    {
+     "claim": "Douglas burned in effigy from Boston to Ohio; 'I could travel from Boston to Chicago by the light of my own effigy'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stephen_A._Douglas",
+     "note": "Burlingame's Lincoln biography gives the line as well (knox.edu, search extract). Versions of the route differ; the stem's is the usual one and is not in quotation marks."
+    },
+    {
+     "claim": "The act ended the Missouri line, which had stood 34 years",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/missouri-compromise",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Free Soil founded 1848 and merged into the Republicans; Know-Nothings older and anti-immigrant; Constitutional Union Party 1860",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Free_Soil_Party",
+     "note": "Many Whigs did pass through the Know-Nothings in 1854-55, but over immigration, and that party was not built against this law."
+    },
+    {
+     "claim": "Context: name taken at Ripon, Wisconsin (20 March 1854) and Jackson, Michigan (6 July 1854); Whigs broke apart; White House in 1860",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_the_Republican_Party_(United_States)",
+     "note": ""
+    }
+   ]
+  },
+  "4aa1464211": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "About 5,000 armed Missourians crossed to vote on 30 March 1855",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bleeding_Kansas",
+     "note": ""
+    },
+    {
+     "claim": "Sumner's speech of 19-20 May 1856 mocked the absent Senator Andrew Butler; caning two days later, 22 May",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caning_of_Charles_Sumner",
+     "note": ""
+    },
+    {
+     "claim": "Brooks was Butler's kinsman (first cousin once removed)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caning_of_Charles_Sumner",
+     "note": ""
+    },
+    {
+     "claim": "Key: Brooks beat Sumner unconscious at his desk with a cane",
+     "result": "ok",
+     "source": "https://www.senate.gov/artandhistory/history/minute/The_Caning_of_Senator_Charles_Sumner.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: he judged a duel unfitting and sent no challenge; no shots; not dragged out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caning_of_Charles_Sumner",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Sumner did not return to the Senate for more than three years'",
+     "result": "error",
+     "source": "https://www.senate.gov/artandhistory/senate-stories/charles-sumner-after-the-caning.htm",
+     "note": "The Senate's own history says he returned 'only intermittently over the next three years' and 'resumed full-time duties in 1859'; Wikipedia's Charles_Sumner has him back in 1857 and again for a few days that December. FIX: 'Sumner needed more than three years before he could take up his full work in the Senate again, and Massachusetts kept his seat for him.'"
+    },
+    {
+     "claim": "Massachusetts kept (and in January 1857 re-elected him to) the seat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caning_of_Charles_Sumner",
+     "note": ""
+    },
+    {
+     "claim": "Brooks resigned and his voters sent him back; canes came by the hundred, one inscribed 'Hit him again'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caning_of_Charles_Sumner",
+     "note": ""
+    },
+    {
+     "claim": "'Bleeding Kansas' soon in the newspapers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bleeding_Kansas",
+     "note": "Greeley's Tribune, from 16 June 1856."
+    }
+   ]
+  },
+  "2a1d9bef40": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "An army surgeon, Dr. Emerson, held Scott in free Illinois (1834-36) and the free Wisconsin Territory (1836-38 and later)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dred_Scott_v._Sandford",
+     "note": ""
+    },
+    {
+     "claim": "Taney read the majority opinion on 6 March 1857",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/dred-scott-v-sandford",
+     "note": ""
+    },
+    {
+     "claim": "A Black man descended from slaves could not be a citizen and so could not sue",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford",
+     "note": ""
+    },
+    {
+     "claim": "Key: Congress 'had no authority to ban slavery from a Federal territory'",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/dred-scott-v-sandford",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the ruling did not deny Congress the power to admit free states, bar the slave trade or set territorial borders",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/dred-scott-v-sandford",
+     "note": ""
+    },
+    {
+     "claim": "Context: the 1820 ban was held unconstitutional; Taney hoped to settle the quarrel; it deepened",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford",
+     "note": ""
+    },
+    {
+     "claim": "It struck at the Republicans' main aim (no slavery in the territories)",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/republican-party-platform-1860",
+     "note": ""
+    }
+   ]
+  },
+  "7959aec3bc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'John Brown led 21 men, Black and white, into Harpers Ferry'",
+     "result": "error",
+     "source": "https://www.nps.gov/articles/john-browns-raid.htm",
+     "note": "His band numbered 21 besides himself, but he left three behind to guard the weapons at the Maryland farm (Owen Brown, Barclay Coppock and Francis Meriam: https://en.wikipedia.org/wiki/John_Brown's_raid_on_Harpers_Ferry). The Park Service: 'Brown and 18 of his men advance towards Harpers Ferry.' FIX: 'John Brown led 18 men, Black and white, into Harpers Ferry, Virginia, one night in October 1859 ...', or 'John Brown and his band of 21 men, Black and white, attacked Harpers Ferry ...'."
+    },
+    {
+     "claim": "Night of 16 October 1859; armory seized; Marines under Colonel Robert E. Lee broke in at 7 a.m. on 18 October (under two days); hanged 2 December",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/john-browns-raid.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: arm enslaved people and carry the fight on along the mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Brown's_raid_on_Harpers_Ferry",
+     "note": "'rapidly southward' through the Appalachians, freeing people as he went. Grokipedia agrees on arming them and on the mountains."
+    },
+    {
+     "claim": "Wrong choices (guns to Kansas, march on Richmond, burn the armory): no source gives any of them as his plan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Brown's_raid_on_Harpers_Ferry",
+     "note": ""
+    },
+    {
+     "claim": "950 pikes ordered; few enslaved people joined",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Brown's_raid_on_Harpers_Ferry",
+     "note": ""
+    },
+    {
+     "claim": "Emerson: 'make the gallows as glorious as the cross'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Brown_(abolitionist)",
+     "note": "Documented in this wording (also theliberatorfiles.com, Tremont Temple lecture). The New-York Tribune's report has 'glorious like the cross'; either may be quoted."
+    },
+    {
+     "claim": "Lincoln: 'John Brown was no Republican' (Cooper Union, 27 February 1860)",
+     "result": "ok",
+     "source": "https://www.digitalhistory.uh.edu/active_learning/explorations/brown/public_lincoln.cfm",
+     "note": ""
+    },
+    {
+     "claim": "Richmond Enquirer, 25 October 1859: 'has advanced the cause of Disunion, more than any other event'",
+     "result": "ok",
+     "source": "https://scholarexchange.furman.edu/secession-editorials/all/editorials/279",
+     "note": ""
+    }
+   ]
+  },
+  "4b0d553d61": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "No ballots for Lincoln in ten Southern states",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1860_United_States_presidential_election",
+     "note": "The ten include South Carolina, where the legislature chose the electors, so no ballots were handed out there at all; the stem's wording holds."
+    },
+    {
+     "claim": "Stephen Douglas and two others (Breckinridge, Bell) ran against him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1860_United_States_presidential_election",
+     "note": ""
+    },
+    {
+     "claim": "Seven slave states left before 4 March 1861",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1860_United_States_presidential_election",
+     "note": ""
+    },
+    {
+     "claim": "Key: the platform denied slavery to the territories (plank 8)",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/republican-party-platform-1860",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: not abolition by Congress; the settlers' vote was Douglas's plan; no purchase of freedom in the platform",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/republican-party-platform-1860",
+     "note": ""
+    },
+    {
+     "claim": "Platform: each state's right 'to order and control its own domestic institutions'",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/republican-party-platform-1860",
+     "note": ""
+    },
+    {
+     "claim": "Inaugural quotation, word for word",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/lincoln1.asp",
+     "note": ""
+    }
+   ]
+  },
+  "452c1f18f7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Voted out on 20 December 1860; declaration adopted 24 December",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Carolina_Declaration_of_Secession",
+     "note": ""
+    },
+    {
+     "claim": "Thirteen Northern states named (Maine, New Hampshire, Vermont, Massachusetts, Connecticut, Rhode Island, New York, Pennsylvania, Illinois, Indiana, Michigan, Wisconsin, Iowa)",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/csa_scarsec.asp",
+     "note": ""
+    },
+    {
+     "claim": "Key: their laws nullified the acts of Congress for returning the fugitive",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/csa_scarsec.asp",
+     "note": "'In many of these States the fugitive is discharged from service or labor claimed'."
+    },
+    {
+     "claim": "Wrong choices (tariff, cotton kept out of mills, soldiers to Kansas) are not in the document as state laws",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/csa_scarsec.asp",
+     "note": ""
+    },
+    {
+     "claim": "Quotation 'an increasing hostility on the part of the non-slaveholding States to the institution of slavery'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/csa_scarsec.asp",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'It [South Carolina] ... made no complaint about tariffs'",
+     "result": "error",
+     "source": "https://civilwarcauses.org/rhett.htm",
+     "note": "True of the declaration of causes only. The same convention issued a second paper, Robert Barnwell Rhett's Address to the People of the Slaveholding States, and it complains at length: 'The people of the South have been taxed by duties on imports, not for revenue ...', and it speaks of 'the tariff and Slavery issues' (also at teachingamericanhistory.org). As written, a reader can refute the line. FIX: 'The declaration blamed \"an increasing hostility ... to the institution of slavery\" and never mentioned a tariff.' (Avalon's text has no 'tariff', 'duties' or 'imposts'.)"
+    },
+    {
+     "claim": "Mississippi, January 1861: 'Our position is thoroughly identified with the institution of slavery'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/csa_missec.asp",
+     "note": "The printed text is dated by the convention in January 1861."
+    }
+   ]
+  },
+  "5df5c47ba4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Savannah, 21 March 1861; printed by the Savannah Republican",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornerstone_Speech",
+     "note": ""
+    },
+    {
+     "claim": "Stephens was vice president of the new Confederacy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornerstone_Speech",
+     "note": ""
+    },
+    {
+     "claim": "Key and quotation: 'corner-stone rests upon the great truth that the negro is not equal to the white man'",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/cornerstone-speech-by-alexander-h-stephens-march-21-1861/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: he speaks of cotton, territory and sovereignty in the speech but calls none of them the corner-stone",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/cornerstone-speech-by-alexander-h-stephens-march-21-1861/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation 'the immediate cause of the late rupture and present revolution'",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/cornerstone-speech-by-alexander-h-stephens-march-21-1861/",
+     "note": ""
+    },
+    {
+     "claim": "Postwar book (A Constitutional View, 1868-70): the war was a strife of Federation against Centralism, or Consolidation",
+     "result": "ok",
+     "source": "https://digfir-published.macmillanusa.com/bdcus/bdcus_ch4_10.html",
+     "note": ""
+    },
+    {
+     "claim": "Postwar: the reporter's notes were 'very imperfect'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cornerstone_Speech",
+     "note": "From his 1865 prison diary, printed in 1910."
+    }
+   ]
+  },
+  "b776b05120": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 85 men; about six weeks of food reported in March 1861",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+     "note": ""
+    },
+    {
+     "claim": "General Scott and five of the seven cabinet officers advised giving the fort up that month",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/showdown-sumter",
+     "note": ""
+    },
+    {
+     "claim": "Key: 'an attempt will be made to supply Fort-Sumpter with provisions only', told to Governor Pickens on 6 April",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/showdown-sumter",
+     "note": "Warships and soldiers stood by in case the Confederates fired; the message said so, and 'food only' is what he decided to send in."
+    },
+    {
+     "claim": "Wrong choices: no secret landing of 2,000; no order to fire first; it was South Carolina that had offered to buy the fort, and the Buchanan government refused",
+     "result": "ok",
+     "source": "https://americancivilwarhighcommand.com/chronology-day-by-day/chronology-1861/1861-january-31st/",
+     "note": ""
+    },
+    {
+     "claim": "Davis ordered Beauregard to demand the fort and, if refused, reduce it before the relief came",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+     "note": ""
+    },
+    {
+     "claim": "Fire opened 12 April 1861; surrender after 34 hours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Fort_Sumter",
+     "note": ""
+    },
+    {
+     "claim": "75,000 volunteers; Virginia, Arkansas, North Carolina and Tennessee followed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All eleven keys are true and no wrong choice is defensible as right. The four errors are in one stem (Brown's 21 men) and three contexts (the date order of Lawrence's letter, Sumner's return, South Carolina and tariffs); each has a one-line fix. The judge raised no doubtful fact in this unit. If 5525ae42ce is re-keyed to the commissioner's fee as the judge suggests, the $10 and $5 are confirmed in section 8 of the act. If the judge's note on John Brown is taken up, five proslavery settlers killed on 24-25 May 1856 is confirmed (https://grokipedia.com/page/Bleeding_Kansas). Read only as a search extract, not as a page: digitalhistory.uh.edu (Lincoln on Brown), scholarexchange.furman.edu (Richmond Enquirer), digfir-published.macmillanusa.com (Stephens's book), americancivilwarhighcommand.com (the offer to buy Sumter), mobilebaymag.com and the Burlingame chapter."
+}

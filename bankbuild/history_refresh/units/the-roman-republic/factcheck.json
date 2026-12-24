@@ -1,0 +1,463 @@
+{
+ "unit": "the-roman-republic",
+ "questions": {
+  "7860c29d88": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a she-wolf, 'attracted by the crying of the children', nursed the twins (Livy 1.4)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_1"
+    },
+    {
+     "claim": "King Amulius ordered them drowned in the Tiber; the water left them on dry land; the shepherd Faustulus found them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Romulus_and_Remus"
+    },
+    {
+     "claim": "Told as a legend, in the stem and the context",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Romulus_and_Remus"
+    },
+    {
+     "claim": "Wrong choices bear, goat, deer: in no version found. The only other animal helper is a woodpecker (Plutarch), which is not a choice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Romulus_and_Remus"
+    },
+    {
+     "claim": "Context: Iron Age huts of the 8th century BC on the Palatine Hill; nothing confirms the twins were real",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Romulus_and_Remus"
+    },
+    {
+     "claim": "Context: the story was written down centuries after the events",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Romulus_and_Remus"
+    }
+   ]
+  },
+  "f6685becbf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: two consuls, elected for one year, took over the king's power (Livy 2.1)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2"
+    },
+    {
+     "claim": "Tarquin the Proud, seventh and last king, driven out by tradition in 509 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lucius_Tarquinius_Superbus"
+    },
+    {
+     "claim": "The people swore they 'would not suffer any man to reign in Rome'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2"
+    },
+    {
+     "claim": "Context: each consul could block the other",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_consul"
+    },
+    {
+     "claim": "Wrong choice ten generals: that was Athens, which elected ten strategoi a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Strategos"
+    },
+    {
+     "claim": "Wrong choice one judge by lot: choosing yearly officers by lot was Athens' way with its archons",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Archon"
+    },
+    {
+     "claim": "Wrong choice one consul for ten years: there were always two, for one year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_consul"
+    }
+   ]
+  },
+  "dfe55d5fe3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: senators served for life",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_Senate"
+    },
+    {
+     "claim": "About 300 members in the Republic",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_Senate"
+    },
+    {
+     "claim": "Advised the consuls, oversaw the treasury, handled foreign affairs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_Senate"
+    },
+    {
+     "claim": "Context: the censors could remove a senator for misconduct",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_Senate"
+    },
+    {
+     "claim": "Wrong choices (a year, the next election, age sixty): no such limit on a senator's seat is given",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_Senate"
+    },
+    {
+     "claim": "Context: SPQR, 'the Senate and People of Rome', names the Senate first",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/SPQR"
+    }
+   ]
+  },
+  "1ef92c0397": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in Livy (2.32-33) the plebeians withdrew to the Sacred Mount, three miles from the city, and camped there",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2"
+    },
+    {
+     "claim": "The Sacred Mount is a hill outside Rome",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tribune_of_the_plebs"
+    },
+    {
+     "claim": "Tribunes about 494 BC (the first took office in 493 BC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tribune_of_the_plebs"
+    },
+    {
+     "claim": "Debtors could be held or locked up by a creditor (Livy 2.23)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2"
+    },
+    {
+     "claim": "Context: the plebeians were the bulk of the army, which gave them their leverage",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Secessio_plebis"
+    },
+    {
+     "claim": "Context: a tribune could veto acts of a consul or of the Senate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tribune_of_the_plebs"
+    },
+    {
+     "claim": "Wrong choices (burned the Senate's hall, hostages, a yearly tax): none is in Livy's account, where the plebs did no violence",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2"
+    }
+   ]
+  },
+  "06c520a191": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Twelve Tables, about 450 BC (451-449), Rome's earliest known written code",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Twelve_Tables"
+    },
+    {
+     "claim": "The law had been unwritten and interpreted only by upper-class priests, the pontifices",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Twelve_Tables"
+    },
+    {
+     "claim": "Engraved on bronze and set up in the Forum",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Twelve_Tables"
+    },
+    {
+     "claim": "Livy 3.57: 'engraved in brass and publicly exhibited' (Pomponius alone says ivory)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_3"
+    },
+    {
+     "claim": "Wrong choice Laws of Solon: Athens, about 594 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Solon"
+    },
+    {
+     "claim": "Wrong choice Edict of Milan: AD 313, the emperors Constantine and Licinius",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edict_of_Milan"
+    },
+    {
+     "claim": "Wrong choice Code of Justinian: AD 529 and 534, the emperor Justinian",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corpus_Juris_Civilis"
+    }
+   ]
+  },
+  "1128140f53": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Cincinnatus, found by the Senate's envoys 'either digging out a ditch or ploughing' on a four-acre field (Livy 3.26)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_3"
+    },
+    {
+     "claim": "A Roman army was shut in by the Aequi; he was named dictator for six months in 458 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lucius_Quinctius_Cincinnatus"
+    },
+    {
+     "claim": "He resigned on the sixteenth day ('about two weeks')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_3"
+    },
+    {
+     "claim": "Context: Livy wrote more than 400 years later. Historians doubt many details, and the context rightly gives the story as Livy's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lucius_Quinctius_Cincinnatus"
+    },
+    {
+     "claim": "Context: Washington was compared to him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lucius_Quinctius_Cincinnatus"
+    },
+    {
+     "claim": "Wrong choice Fabius Maximus: dictator in 217 BC against Hannibal; no farm story and no two-week term",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fabius_Maximus"
+    },
+    {
+     "claim": "Wrong choice Cato the Elder: wrote on farming but was never dictator",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cato_the_Elder"
+    },
+    {
+     "claim": "Wrong choice Scipio Africanus: no dictatorship; known for Africa and Zama",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Scipio_Africanus"
+    }
+   ]
+  },
+  "82b6c9ca96": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Hannibal left Spain in 218 BC with a great army and 37 elephants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hannibal"
+    },
+    {
+     "claim": "He lost thousands of men in the Alps (by Polybius, about half the army)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hannibal"
+    },
+    {
+     "claim": "He beat Roman armies at the Trebia, Lake Trasimene and Cannae",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hannibal"
+    },
+    {
+     "claim": "Context: about 15 years in Italy; never took Rome; recalled in 203 BC; beaten by Scipio at Zama in 202 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hannibal"
+    },
+    {
+     "claim": "Context: 'The Roman general Scipio attacked Carthage itself'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Scipio_Africanus",
+     "note": "Scipio landed near Utica in 204 BC, besieged Utica and won battles in the country round it. That threatened Carthage, but he did not attack the city itself; its siege came in the Third Punic War, under Scipio Aemilianus. A reader could mix the two, since the next question is about that siege. Fix: 'The Roman general Scipio took the war to Africa, close to Carthage itself, Hannibal was called home, and Scipio beat him at Zama in 202 BC.'"
+    },
+    {
+     "claim": "Wrong choice Pyrrhus: brought about 20 elephants to Italy in 280 BC, but by sea from Epirus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pyrrhus_of_Epirus"
+    },
+    {
+     "claim": "Wrong choice Hamilcar: Hannibal's father; fought in Sicily and Spain, died 228 BC, never crossed the Alps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hamilcar_Barca"
+    },
+    {
+     "claim": "Wrong choice Alexander the Great: died in 323 BC, never fought Rome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alexander_the_Great"
+    }
+   ]
+  },
+  "2405ad4de3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Carthage; Cato is said to have closed his Senate speeches with the demand (Plutarch)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carthago_delenda_est"
+    },
+    {
+     "claim": "Three Punic Wars, 264-241, 218-201 and 149-146 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carthago_delenda_est"
+    },
+    {
+     "claim": "146 BC: the city was razed and about 50,000 survivors sold as slaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carthago_delenda_est"
+    },
+    {
+     "claim": "Context: no ancient source says the Romans salted Carthage's land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Salting_the_earth"
+    },
+    {
+     "claim": "Wrong choice Syracuse: taken in 212 BC, but rebuilt and lived on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(213%E2%80%93212_BC)"
+    },
+    {
+     "claim": "Wrong choices Athens and Alexandria: neither is Cato's city, nor fought Rome in three wars ending in 146 BC (Corinth, destroyed that same year, is rightly not a choice)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carthago_delenda_est"
+    }
+   ]
+  },
+  "5789d8504e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Spartacus, first of the leaders the escaped gladiators chose",
+     "result": "ok",
+     "source": "https://www.livius.org/sources/content/plutarch/plutarchs-crassus/plutarch-on-spartacus/"
+    },
+    {
+     "claim": "About 70 men (ancient counts run from 'thirty or more' to 78) broke out at Capua in 73 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Servile_War"
+    },
+    {
+     "claim": "'armed with choppers and spits from its kitchen'",
+     "result": "uncertain",
+     "source": "https://www.livius.org/sources/content/plutarch/plutarchs-crassus/plutarch-on-spartacus/",
+     "note": "The choppers and spits are Plutarch's, but he says only that they came 'from some cookhouse' ('a cook's shop' in the Dryden translation), not that it was the school's. Modern retellings differ: Livius.org says 'a kitchen', and Wikipedia's wording implies the school's own. Fix: 'armed with choppers and spits from a kitchen'."
+    },
+    {
+     "claim": "Tens of thousands joined (Appian 70,000; Wikipedia gives some 120,000 with women and children); they beat several Roman armies, 73-71 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Servile_War"
+    },
+    {
+     "claim": "Context and wrong choice Crassus: he beat Spartacus in 71 BC and crucified captives along the Appian Way from Capua to Rome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Licinius_Crassus"
+    },
+    {
+     "claim": "About 6,000 crucified",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Servile_War"
+    },
+    {
+     "claim": "Context: war captives were enslaved, and slaves worked fields and mines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome"
+    },
+    {
+     "claim": "Wrong choice Pompey: the Roman general who caught fugitives and claimed credit",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Licinius_Crassus"
+    },
+    {
+     "claim": "Wrong choice Vercingetorix: led the Gauls in 52 BC, about twenty years later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vercingetorix"
+    }
+   ]
+  },
+  "86de74b73c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Rubicon, crossed about 10-11 January 49 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crossing_the_Rubicon"
+    },
+    {
+     "claim": "The Senate ordered Caesar to give up his army; he had conquered Gaul",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crossing_the_Rubicon"
+    },
+    {
+     "claim": "A small river marking the edge of Italy proper; the law barred a governor from leading troops over it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rubicon"
+    },
+    {
+     "claim": "Context: one legion, about 5,000 men",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crossing_the_Rubicon"
+    },
+    {
+     "claim": "Context: the saying means a step that cannot be taken back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rubicon"
+    },
+    {
+     "claim": "Wrong choice the Po: it lay inside Caesar's own province, north of the Rubicon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rubicon"
+    },
+    {
+     "claim": "Wrong choices the Tiber and the Rhine: the Tiber is Rome's own river (Livy 1.4) and the Rhine is in the north; neither was Italy's legal edge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rubicon"
+    }
+   ]
+  },
+  "323e2b7412": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 15 March 44 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Assassination_of_Julius_Caesar"
+    },
+    {
+     "claim": "About sixty senators, led by Brutus and Cassius (and Decimus Brutus)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+    },
+    {
+     "claim": "Made dictator for life in early 44 BC (February)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Assassination_of_Julius_Caesar"
+    },
+    {
+     "claim": "Stabbed at a Senate meeting (in the Curia of Pompey)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+    },
+    {
+     "claim": "Context: the killers feared one-man rule; civil wars followed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Assassination_of_Julius_Caesar"
+    },
+    {
+     "claim": "Context: Caesar's heir Augustus became the first emperor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Augustus"
+    },
+    {
+     "claim": "Wrong choice 753 BC: Rome's traditional founding (Varro's date)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Founding_of_Rome"
+    },
+    {
+     "claim": "Wrong choice 509 BC: the kings driven out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lucius_Tarquinius_Superbus"
+    },
+    {
+     "claim": "Wrong choice AD 476: Romulus Augustulus deposed, the usual 'last emperor in the West' (the East still recognized Julius Nepos until 480; fine at this grade)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Romulus_Augustulus"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key is right and no wrong choice is defensible. The one error is in a context line and the one uncertain detail is in a stem; neither touches a key. Livy was read in the 1905 Roberts translation on Wikisource."
+}

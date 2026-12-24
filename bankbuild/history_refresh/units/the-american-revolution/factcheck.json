@@ -1,0 +1,453 @@
+{
+ "unit": "the-american-revolution",
+ "questions": {
+  "e2ddb367a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'No taxation without representation' was a colonial rallying cry in use before December 1773 (in Boston by 1765; on banners and in resolutions of the Sons of Liberty)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/No_taxation_without_representation"
+    },
+    {
+     "claim": "Same, second source",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/No_taxation_without_representation"
+    },
+    {
+     "claim": "Three ships (Dartmouth, Eleanor, Beaver) boarded in Boston Harbor on the evening of 16 December 1773; 342 chests ('more than 300') dumped",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boston_Tea_Party"
+    },
+    {
+     "claim": "The dumped tea was cheap (cheaper than smuggled Dutch tea) but still carried Parliament's threepence tax",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boston_Tea_Party"
+    },
+    {
+     "claim": "The Stamp Act was 1765, and the colonists elected no members of Parliament",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/No_taxation_without_representation"
+    },
+    {
+     "claim": "Wrong choice 'Give me liberty, or give me death': Patrick Henry, Richmond, 23 March 1775 (first printed 1817), so after the Tea Party",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Give_me_liberty_or_give_me_death!"
+    },
+    {
+     "claim": "Wrong choice 'Don't tread on me': the Gadsden flag's motto, late 1775; no earlier use found",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gadsden_flag"
+    },
+    {
+     "claim": "Wrong choice 'Victory or death': Washington's password for Trenton, December 1776",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Trenton"
+    },
+    {
+     "claim": "'that night is now called the Boston Tea Party': the name came decades later, so 'now called' is right",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boston_Tea_Party"
+    }
+   ]
+  },
+  "ab5c919a68": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Paul Revere, Boston silversmith; 'two friends rowed me across Charles River'; 'I got a Horse of Deacon Larkin'; 'I alarmed almost every House, till I got to Lexington' (his own letter, about 1798)",
+     "result": "ok",
+     "source": "https://www.masshist.org/database/viewer.php?item_id=99&mode=transcript&img_step=1"
+    },
+    {
+     "claim": "Night of 18 April 1775; the horse was borrowed from John Larkin in Charlestown",
+     "result": "ok",
+     "source": "https://www.paulreverehouse.org/the-real-story/"
+    },
+    {
+     "claim": "William Dawes carried the warning by the land road over Boston Neck",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paul_Revere"
+    },
+    {
+     "claim": "Context: reached Lexington soon after midnight and warned Samuel Adams and John Hancock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paul_Revere"
+    },
+    {
+     "claim": "Context: he said 'The regulars are coming out'; 'The British are coming' is later legend",
+     "result": "ok",
+     "source": "https://www.paulreverehouse.org/the-real-story/"
+    },
+    {
+     "claim": "Context: a British patrol caught him between Lexington and Concord, so he never reached Concord that night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paul_Revere"
+    },
+    {
+     "claim": "Wrong choice Samuel Adams: not a silversmith (malt house, tax collector), and he was in Lexington that night",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_Adams"
+    },
+    {
+     "claim": "Wrong choice Patrick Henry: a Virginian orator, in Virginia that spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Give_me_liberty_or_give_me_death!"
+    },
+    {
+     "claim": "Wrong choice Ethan Allen: a frontiersman of the New Hampshire Grants who took Fort Ticonderoga in May 1775; no part in the Boston alarm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ethan_Allen"
+    }
+   ]
+  },
+  "6d33aade34": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the first shots of the war were at Lexington about 5 a.m. on 19 April 1775, then Concord the same morning (North Bridge)",
+     "result": "ok",
+     "source": "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm"
+    },
+    {
+     "claim": "About 700 British soldiers, sent to seize arms, powder and stores at Concord",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battles_of_Lexington_and_Concord"
+    },
+    {
+     "claim": "'About 700 British soldiers marched out of Boston in the dark'",
+     "result": "error",
+     "source": "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm",
+     "note": "They did not march out of Boston. They gathered on Boston Common about 10 p.m. and were ferried by boat across the Charles River to the Cambridge marsh (nearly three hours); the march began there about 2 a.m. (NPS; Wikipedia says the same). This is the 'by sea' of the lantern signal. The key is not affected. Fix: 'About 700 British soldiers set out from Boston in the dark in April 1775 to seize guns and powder...' (or 'left Boston by boat in the dark')."
+    },
+    {
+     "claim": "Context: no one knows which side fired first",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battles_of_Lexington_and_Concord"
+    },
+    {
+     "claim": "Context: colonists fought the soldiers at Concord's North Bridge",
+     "result": "ok",
+     "source": "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm"
+    },
+    {
+     "claim": "Wrong choices Trenton and Princeton: December 1776 and January 1777",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Trenton"
+    },
+    {
+     "claim": "Wrong choices Saratoga and Yorktown: October 1777 (Saratoga) and autumn 1781 (Yorktown), later in the war",
+     "result": "ok",
+     "source": "https://www.battlefields.org/learn/revolutionary-war/battles/yorktown"
+    },
+    {
+     "claim": "Wrong choices Salem and Plymouth: the accounts of 19 April name only Lexington, Concord and the road back to Boston",
+     "result": "ok",
+     "source": "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm"
+    }
+   ]
+  },
+  "ba79322c5d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Congress chose George Washington on 15 June 1775 to command the Continental Army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Washington_in_the_American_Revolution"
+    },
+    {
+     "claim": "Quotation: 'I do not think my self equal to the Command I am honoured with', 16 June 1775. The stem modernizes 'my self' and 'honoured', which is fair; the words are his",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/to-the-president-of-the-second-continental-congress/"
+    },
+    {
+     "claim": "'stood up and said': the Washington Papers note that he read it 'standing in his place' in Congress",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Washington/03-01-02-0001"
+    },
+    {
+     "claim": "He led the army until the war was won: resigned 23 December 1783, about eight years on",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Washington_in_the_American_Revolution"
+    },
+    {
+     "claim": "Context: of Virginia; refused the salary and asked only for his expenses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Washington_in_the_American_Revolution"
+    },
+    {
+     "claim": "Wrong choices Franklin and Jefferson: on the committee for the Declaration in 1776, never head of the army; Hancock: president of Congress",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-history"
+    }
+   ]
+  },
+  "535d71be7a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Jefferson wrote the draft; the others 'unanimously pressed on myself alone to undertake the draught' (Jefferson, 1823)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-history"
+    },
+    {
+     "claim": "Committee of Five: Adams, Franklin, Jefferson, Livingston, Sherman",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Committee_of_Five"
+    },
+    {
+     "claim": "'within seventeen days': committee named 11 June, draft before Congress 28 June 1776",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Committee_of_Five"
+    },
+    {
+     "claim": "Congress made changes; its own journal for 2 August calls the paper 'The declaration of independence' (the formal title is 'The unanimous Declaration of the thirteen united States of America'), so 'called it' is defensible",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-history"
+    },
+    {
+     "claim": "Context and wrong choices: Franklin and Adams were on the committee and suggested changes, but did not write the draft",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-history"
+    },
+    {
+     "claim": "Context and wrong choice: Hancock was president of Congress, not on the committee, and signed large and first",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/United_States_Declaration_of_Independence"
+    }
+   ]
+  },
+  "dfd2831ce6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Congress adopted the Declaration on 4 July 1776",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-history"
+    },
+    {
+     "claim": "In Philadelphia; most delegates signed on 2 August 1776",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/United_States_Declaration_of_Independence"
+    },
+    {
+     "claim": "The text says the colonies 'are, and of Right ought to be Free and Independent States'",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript"
+    },
+    {
+     "claim": "Wrong choice 1492: Columbus's first voyage",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Voyages_of_Christopher_Columbus"
+    },
+    {
+     "claim": "Wrong choice 1620: the Mayflower",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mayflower"
+    },
+    {
+     "claim": "Wrong choice 1861: the Civil War began in April 1861",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_Civil_War"
+    }
+   ]
+  },
+  "fd0a1ff166": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'He' is 'the present King of Great Britain', who was George III (king from 1760)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript"
+    },
+    {
+     "claim": "Quotation: 'He has plundered our seas, ravaged our Coasts, burnt our towns, and destroyed the lives of our people.' matches the National Archives transcript word for word",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript"
+    },
+    {
+     "claim": "Many of the complaints open 'He has' (17 or so of 27)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/declaration-transcript"
+    },
+    {
+     "claim": "George III was king in 1776",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_III"
+    },
+    {
+     "claim": "Wrong choices Howe and Cornwallis: British generals, not the 'King' the list names",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_III"
+    },
+    {
+     "claim": "Wrong choice Louis XVI: king of France 1774-1792, who backed the American side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Louis_XVI"
+    }
+   ]
+  },
+  "6eb9a5dfd3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about 2,400 men were ferried across the ice-choked Delaware in boats on the night of 25-26 December 1776",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Washington's_crossing_of_the_Delaware_River"
+    },
+    {
+     "claim": "The army had been driven out of New York and had retreated across New Jersey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Trenton"
+    },
+    {
+     "claim": "Morning after Christmas (about 8 a.m., 26 December); 896 Hessians captured ('about 900')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Trenton"
+    },
+    {
+     "claim": "Hessians: German soldiers whose rulers Britain paid for them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hessian_(soldier)"
+    },
+    {
+     "claim": "'second winter of the war': fighting began in April 1775, so 1775-76 was the first and 1776-77 the second",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battles_of_Lexington_and_Concord"
+    },
+    {
+     "claim": "Context: floating ice, sleet and hail",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/George_Washington's_crossing_of_the_Delaware_River"
+    },
+    {
+     "claim": "Wrong choices (mountain pass, frozen lake, warships): no source has any of them; the route was the river, then a night march to Trenton",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Trenton"
+    }
+   ]
+  },
+  "59f2f74ef2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the 1777-78 winter camp was Valley Forge, 19 December 1777 to 19 June 1778",
+     "result": "ok",
+     "source": "https://www.nps.gov/vafo/learn/historyculture/valley-forge-history-and-significance.htm"
+    },
+    {
+     "claim": "Soldiers built their own log huts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_Forge"
+    },
+    {
+     "claim": "Meat ran out 'for several days at a stretch' (February); 2,898 men unfit for duty for lack of clothing; nearly 2,000 died of disease",
+     "result": "ok",
+     "source": "https://www.nps.gov/vafo/learn/historyculture/valley-forge-history-and-significance.htm"
+    },
+    {
+     "claim": "Context: about 18 miles from Philadelphia, which the British held from 26 September 1777",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_Forge"
+    },
+    {
+     "claim": "Context: disease, not cold, killed most",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valley_Forge"
+    },
+    {
+     "claim": "Wrong choice Morristown: winter camp of 1776-77 and 1779-80, not 1777-78",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Morristown,_New_Jersey"
+    },
+    {
+     "claim": "Wrong choices: Saratoga was two battles in autumn 1777, Bunker Hill a battle of 17 June 1775 (https://grokipedia.com/page/Battle_of_Bunker_Hill)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battles_of_Saratoga"
+    }
+   ]
+  },
+  "3a53910569": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: French soldiers (about 7,800) and de Grasse's French fleet closed the trap at Yorktown",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+    },
+    {
+     "claim": "Cornwallis surrendered on 19 October 1781; the fleet stopped help or escape by sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Yorktown"
+    },
+    {
+     "claim": "'the last big battle of the war was over'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Battle_of_the_Saintes",
+     "note": "True only on land in America. Bigger fights of the same war came later: the Battle of the Saintes, 9-12 April 1782, was a fleet action of nearly 70 ships of the line. The American Battlefield Trust says 'last major land battle' (https://www.battlefields.org/learn/revolutionary-war/battles/yorktown), Wikipedia 'the final major land engagement', and the writer's own F24 says 'last major land battle'. The key is not affected. Fix: 'and the last big land battle of the war was over'."
+    },
+    {
+     "claim": "Context: Congress sent Franklin to France to seek an alliance; the treaty was signed 6 February 1778",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1776-1783/french-alliance"
+    },
+    {
+     "claim": "Wrong choice Spain: at war with Britain from June 1779 and helped raise money in Havana, but 'without direct Spanish combat involvement at Yorktown'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spain_and_the_American_Revolutionary_War"
+    },
+    {
+     "claim": "Wrong choice Russia: neutral",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_League_of_Armed_Neutrality"
+    },
+    {
+     "claim": "Wrong choice the Netherlands: at war with Britain from December 1780, but the besieging armies were American and French",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+    }
+   ]
+  },
+  "5fdcffcfb2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: William Canby, her grandson, told the story to the Historical Society of Pennsylvania in March 1870; no public telling before then is known",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Betsy_Ross"
+    },
+    {
+     "claim": "Same: her grandson's account of the 1870s is where the story first surfaced",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Betsy_Ross"
+    },
+    {
+     "claim": "She died 30 January 1836, so 'long after she had died' holds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Betsy_Ross"
+    },
+    {
+     "claim": "She made flags in Philadelphia during the Revolution; the Pennsylvania Navy Board ordered her paid on 29 May 1777",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Betsy_Ross"
+    },
+    {
+     "claim": "Context: no paper from Washington's time supports the story; historians call it legend",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Betsy_Ross"
+    },
+    {
+     "claim": "Context: 'almost a century after the Revolution' (1776 to 1870 is 94 years)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Betsy_Ross"
+    },
+    {
+     "claim": "Wrong choices (a letter of Washington's, a newspaper piece by Ross, a reporter): no such record exists. A painting said to be of 1851 is sometimes offered as an earlier trace, but its date is disputed and it matches none of the choices",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Betsy_Ross_flag"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key is right and no wrong choice is defensible. Both errors are wording in a stem, not the key. Washington's words were checked against Teaching American History; Founders Online itself returned an empty page to WebFetch, so its 'standing in his place' note was read through a search result."
+}
