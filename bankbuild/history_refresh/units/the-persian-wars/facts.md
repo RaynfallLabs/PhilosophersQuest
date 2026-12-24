@@ -52,3 +52,9 @@ Why Darius attacked (Athens helped burn Sardis); Marathon, and the runner sent t
 - Wikipedia's article on Homer (F33) was not opened for this sheet; it is cited for a commonplace.
 - HDT 5.105, 7.34, 7.133, 8.88 and 9.82 were read through a page reader that quotes in pieces: check a quotation against the page before printing more of it than is given here.
 - Grokipedia's page on Marathon gives two dates for the battle (August or September 490 BC): print the year alone.
+
+## Added at the revision (2026-12-24)
+- F35. New wrong choice for F13: Wikipedia lists what Xerxes had done to the strait (300 lashes, fetters thrown in, branding with hot irons, the scolding) and has no arrows, stones or wine. NOT safe: branding or burning the water. https://en.wikipedia.org/wiki/Xerxes%27s_pontoon_bridges
+- F36. New wrong choices for F19 and F22: no account read has Themistocles send a false map (Wikipedia gives the message by Sicinnus alone as the trick), and nobody in Herodotus reads the wooden wall as a new fence round the city (the old men's fence was the thorn hedge of the Acropolis). https://en.wikipedia.org/wiki/Battle_of_Salamis ; HDT 7.142-143
+- F37. New wrong choices for F25: no account has Artemisia ram the Athenian ship, swim ashore or pay the captain. Herodotus says that a prize of 10,000 drachmas was offered to whoever took her alive, and that the captain, Ameinias, would have kept after her if he had known that she was aboard. https://en.wikipedia.org/wiki/Artemisia_I_of_Caria
+- F38. For F29: Pausanias names no one. Macaulay has "this leader of the Medes", and at least one modern translation takes him to mean the king, Xerxes, whose tent it had been. Key "the Persian leader", never Mardonius. HDT 9.82 ; https://laudatortemporisacti.blogspot.com/2024/02/a-tale-of-two-dinners.html?m=0 (read by the fact-checker)

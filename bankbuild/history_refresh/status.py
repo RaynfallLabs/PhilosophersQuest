@@ -18,8 +18,8 @@ A unit's steps, read from its files (a step in flight is not "ready"):
   save       scored, no card.json                    (lead's script)
 In-flight agents live in `_inflight.json` (gitignored scratch).
 
-Build order: the units in tier order, the stance units last, so an answer
-from Brandon can still reshape them before they are written.
+Build order: the units in tier order. Brandon answered the stance questions on
+2026-12-24, so stance units are written in their place; only STANCE_LAST waits.
 """
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ def is_stance(u: dict) -> bool:
 
 def build_order(units: list[dict]) -> list[dict]:
     def key(u):
-        return (u['id'] in STANCE_LAST, is_stance(u), u['tier'], units.index(u))
+        return (u['id'] in STANCE_LAST, u['tier'], units.index(u))
     return sorted(units, key=key)
 
 

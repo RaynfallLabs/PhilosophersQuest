@@ -1,0 +1,435 @@
+{
+ "unit": "augustus-and-the-roman-peace",
+ "questions": {
+  "a319df6e77": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Mark Antony was the rival beaten at Actium",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Actium",
+     "note": ""
+    },
+    {
+     "claim": "Octavian, eighteen, son and heir by Caesar's will",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Augustus",
+     "note": ""
+    },
+    {
+     "claim": "Thirteen years later (44 to 31 BC); Actium, off Greece",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Actium",
+     "note": "September 2, 31 BC."
+    },
+    {
+     "claim": "He ruled Rome's eastern lands; three children with Cleopatra",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mark_Antony",
+     "note": "Alexander Helios, Cleopatra Selene and Ptolemy Philadelphus. (Grokipedia agrees, but one line there wrongly calls Caesarion Antony's son.)"
+    },
+    {
+     "claim": "Wrong choice: Crassus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Triumvirate",
+     "note": "Killed by the Parthians in 53 BC."
+    },
+    {
+     "claim": "Wrong choice: Pompey",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pompey",
+     "note": "Killed in Egypt in 48 BC, in his war with Caesar."
+    },
+    {
+     "claim": "Wrong choice: Brutus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Junius_Brutus",
+     "note": "Killed himself after Philippi in 42 BC."
+    },
+    {
+     "claim": "Context: both fled to Egypt and killed themselves the next year; Egypt became Rome's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Actium",
+     "note": "August 30 BC."
+    },
+    {
+     "claim": "Context: the Senate soon named him Augustus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Augustus",
+     "note": "January 27 BC."
+    }
+   ]
+  },
+  "f00cef3d1b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: first citizen (princeps)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Princeps",
+     "note": "Foremost citizen; he claimed the role for forty years."
+    },
+    {
+     "claim": "Romans had hated the word 'king' for almost 500 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Princeps",
+     "note": "'Romans abhorred' kingship since the Tarquins; 509 BC by tradition to 27 BC is 482 years."
+    },
+    {
+     "claim": "Augustus commanded most of Rome's soldiers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Augustus",
+     "note": "About twenty legions in the provinces he kept."
+    },
+    {
+     "claim": "Wrong choices: Friend of the people, Servant of the Senate, Shepherd of Rome",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Augustus/deeds.html",
+     "note": "None was his title. His other honor was 'father of the country', which is not among the choices."
+    },
+    {
+     "claim": "Context: 'prince' comes from princeps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Princeps",
+     "note": ""
+    },
+    {
+     "claim": "Context: on one knee, begged not to be made dictator",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+     "note": "Suetonius, Augustus 52; the refusal itself is in Res Gestae 5."
+    },
+    {
+     "claim": "Context: in AD 14 the elections passed from the people to the Senate under Tiberius",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Tacitus/annals.1.i.html",
+     "note": "Tacitus, Annals 1.15."
+    }
+   ]
+  },
+  "eccc48f995": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the shut doors meant that Rome was at peace",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temple_of_Janus_(Roman_Forum)",
+     "note": "Res Gestae 13 and Plutarch agree."
+    },
+    {
+     "claim": "A small shrine in the middle of Rome",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temple_of_Janus_(Roman_Forum)",
+     "note": "In the Forum, just large enough for the god's statue."
+    },
+    {
+     "claim": "Shut only twice in the 700 years before Augustus was born",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Augustus/deeds.html",
+     "note": "Res Gestae 13: twice since the founding of the city (753 BC by tradition; he was born in 63 BC)."
+    },
+    {
+     "claim": "The Senate had them shut three times while he led Rome",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Augustus/deeds.html",
+     "note": "29 BC, 25 BC and a third date that scholars dispute."
+    },
+    {
+     "claim": "Wrong choices: enemy coming, full treasury, plague",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temple_of_Janus_(Roman_Forum)",
+     "note": "Open doors, not shut ones, marked war."
+    },
+    {
+     "claim": "Context: Pax Romana, about 200 years, with fighting at the edges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pax_Romana",
+     "note": "27 BC to AD 180. There was also one civil war, in AD 69; 'long calm' still holds."
+    }
+   ]
+  },
+  "174a66cb4c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Arminius had been an officer in Rome's army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arminius",
+     "note": "Commanded a Cheruscan detachment of auxiliaries, about AD 4; Grokipedia agrees."
+    },
+    {
+     "claim": "Varus, governor in Germany; three legions destroyed in AD 9 over a few days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_the_Teutoburg_Forest",
+     "note": "Legions XVII, XVIII and XIX, over about three days."
+    },
+    {
+     "claim": "Arminius had often dined with Varus",
+     "result": "ok",
+     "source": "https://lexundria.com/dio/56.19/cy",
+     "note": "Dio 56.19: he 'often shared his mess'."
+    },
+    {
+     "claim": "Varus would not listen to a warning about him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_the_Teutoburg_Forest",
+     "note": "Segestes warned him; Dio agrees."
+    },
+    {
+     "claim": "Wrong choices: slave of Varus, trader, gladiator",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arminius",
+     "note": "He was a chief's son with Roman citizenship and equestrian rank."
+    },
+    {
+     "claim": "Quotation: 'Quintilius Varus, give me back my legions!'; head against a door",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm",
+     "note": "Suetonius, Augustus 23; rightly given as Suetonius's account."
+    },
+    {
+     "claim": "Context: Romans crossed the Rhine again, the next emperor called them home, the river stayed the border there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_the_Teutoburg_Forest",
+     "note": "Germanicus, AD 14 to 16; Tiberius recalled him."
+    }
+   ]
+  },
+  "d8b9d2c222": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Boudica",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boudica",
+     "note": ""
+    },
+    {
+     "claim": "The king of the Iceni died about AD 60 and left a share to Nero",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Tacitus/annals.10.xiv.html",
+     "note": "Annals 14.31: the emperor was heir along with the king's two daughters."
+    },
+    {
+     "claim": "Officials took all of it and had his widow flogged",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Tacitus/annals.10.xiv.html",
+     "note": ""
+    },
+    {
+     "claim": "She burned London and two other Roman towns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Boudica",
+     "note": "Colchester and St Albans (Camulodunum and Verulamium)."
+    },
+    {
+     "claim": "Wrong choice: Cartimandua",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cartimandua",
+     "note": "Queen of the Brigantes, about AD 43 to 69, and Rome's ally."
+    },
+    {
+     "claim": "Wrong choice: Zenobia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zenobia",
+     "note": "Palmyra; fought Rome AD 270 to 272."
+    },
+    {
+     "claim": "Wrong choice: Amanirenas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amanirenas",
+     "note": "Kush; fought Rome 25 to 22 BC."
+    },
+    {
+     "claim": "Context: Tacitus's 70,000 dead and the poison",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Tacitus/annals.10.xiv.html",
+     "note": "Annals 14.33 and 14.37. Dio says about 80,000, and that she fell ill; the context names Tacitus for both."
+    }
+   ]
+  },
+  "0161b8265e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the fiddle had not been invented",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Fire_of_Rome",
+     "note": "Told as a myth, as it should be."
+    },
+    {
+     "claim": "A great fire burned the city for days in AD 64",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Fire_of_Rome",
+     "note": "Six days, then three more."
+    },
+    {
+     "claim": "Wrong choices: Nero dead, hated music, fiddle banned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Fire_of_Rome",
+     "note": "He was alive and came back to Rome; he sang and played the lyre; no fiddle existed to ban."
+    },
+    {
+     "claim": "Context: first fiddles in Europe more than 800 years after Nero",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fiddle",
+     "note": "10th century, from the Byzantine lira. Grokipedia's '16th century' means the violin; both fit 'more than 800'."
+    },
+    {
+     "claim": "Context: about 35 miles away; came back and opened his gardens",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Fire_of_Rome",
+     "note": "At Antium."
+    },
+    {
+     "claim": "Context: a rumor that he had sung while the city burned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Fire_of_Rome",
+     "note": "Rightly called a rumor."
+    }
+   ]
+  },
+  "928abca706": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Trajan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trajan%27s_Column",
+     "note": ""
+    },
+    {
+     "claim": "Marble; winds 23 times; more than 2,600 figures",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trajan%27s_Column",
+     "note": "'2,662 figures and 155 scenes'. Another line there, and Grokipedia, say about or over 2,500; 2,662 is the usual count."
+    },
+    {
+     "claim": "The figures march, build and fight; the Dacian wars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trajan%27s_Column",
+     "note": ""
+    },
+    {
+     "claim": "The empire at its largest under him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trajan",
+     "note": "By his death in AD 117."
+    },
+    {
+     "claim": "Wrong choices: Hadrian, Augustus, Marcus Aurelius",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Column_of_Marcus_Aurelius",
+     "note": "Marcus's column shows the Danube wars; Hadrian gave land up; Augustus's empire was smaller."
+    },
+    {
+     "claim": "Context: ruled AD 98 to 117; ashes in the base",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trajan",
+     "note": ""
+    },
+    {
+     "claim": "Context: took Dacia's gold; many thousands sent to Rome as slaves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trajan%27s_Dacian_Wars",
+     "note": "That page says 100,000; an ancient 500,000 is doubted. 'Many thousands' is safe."
+    }
+   ]
+  },
+  "ca666cdc6d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hadrian pulled his armies out of Mesopotamia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hadrian",
+     "note": "'the full abandonment of Mesopotamia and Assyria'. Wikipedia agrees."
+    },
+    {
+     "claim": "Emperor in AD 117, when Rome ruled more land than ever; Trajan had just conquered Mesopotamia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trajan",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: moved the capital, settled veterans, attacked India",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hadrian",
+     "note": "He gave the land up, so none can be true."
+    },
+    {
+     "claim": "Context: borders that Rome could hold; the Euphrates the edge again",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hadrian",
+     "note": ""
+    },
+    {
+     "claim": "Context: the wall, 73 miles, coast to coast, built by his soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall",
+     "note": "Three legions, from AD 122."
+    },
+    {
+     "claim": "Context: more than half his reign away from Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hadrian",
+     "note": ""
+    }
+   ]
+  },
+  "a97dc03e74": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Commodus, son of Marcus Aurelius",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Commodus",
+     "note": ""
+    },
+    {
+     "claim": "Four emperors in a row with no living son, each adopting the next ruler",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nerva%E2%80%93Antonine_dynasty",
+     "note": "Nerva, Trajan, Hadrian and Antoninus Pius, whose two sons had died before AD 138. Trajan's deathbed adoption of Hadrian was disputed even then; fair at this grade."
+    },
+    {
+     "claim": "Dressed as Hercules; fought in the arena",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Commodus",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Nero, Caligula, Caracalla",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caracalla",
+     "note": "Caracalla was the son of Septimius Severus; Caligula of Germanicus (AD 37 to 41); Nero ruled AD 54 to 68."
+    },
+    {
+     "claim": "Context: 'Commodus became emperor in AD 180'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Commodus",
+     "note": "He was made co-emperor with his father in AD 177; in 180 his father died and he ruled alone (Wikipedia agrees). Fix: 'Commodus ruled alone from AD 180, and historians often end the Pax Romana there.'"
+    },
+    {
+     "claim": "Context: historians often end the Pax Romana in AD 180",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pax_Romana",
+     "note": ""
+    },
+    {
+     "claim": "Context: Cassius Dio chewed leaves from his garland to hide his laughter",
+     "result": "ok",
+     "source": "https://dcc.dickinson.edu/tr/eutropius/8-15",
+     "note": "Dio was there; laurel leaves."
+    },
+    {
+     "claim": "Context: strangled by his wrestling partner in AD 192; civil war followed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Commodus",
+     "note": "Narcissus, December 31, 192."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, a date in the context of the Commodus question; its key is sound. All keys and wrong choices hold."
+}

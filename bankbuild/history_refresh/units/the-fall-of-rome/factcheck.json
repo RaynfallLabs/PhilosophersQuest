@@ -1,0 +1,560 @@
+{
+ "unit": "the-fall-of-rome",
+ "questions": {
+  "a534d72dbe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: soldiers put most of these emperors on the throne and killed many of them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crisis_of_the_Third_Century",
+     "note": "Maximinus, Decius, Aemilian, Aurelian, Carus and others were raised by legions; Maximinus, Aemilian, Aurelian, Probus killed by their own men or officers. Also Wikipedia, Barracks emperor: 'often killed by their own troops'."
+    },
+    {
+     "claim": "Severus Alexander was murdered in 235 and about fifty years of trouble followed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Severus_Alexander",
+     "note": "Killed in March 235 in a mutiny near Mainz; 'nearly fifty years of civil war'; ends with Diocletian, November 284."
+    },
+    {
+     "claim": "About twenty-five emperors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crisis_of_the_Third_Century",
+     "note": "'approximately 26 claimants' in the lead, 'over 25 emperors and claimants' in the overview; over 50 people claimed the title in all (Wikipedia, Barracks emperor)."
+    },
+    {
+     "claim": "Hardly one died a natural death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barracks_emperor",
+     "note": "Claudius Gothicus (plague, 270) is the usual exception; Tacitus and Carus are disputed, so 'hardly one' is right and 'only one' would not be."
+    },
+    {
+     "claim": "Wrong choice: Rome's richest senators",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crisis_of_the_Third_Century",
+     "note": "The Senate chose Pupienus and Balbinus (238) and, by tradition, Tacitus (275): a few, so 'most' in the stem holds."
+    },
+    {
+     "claim": "Wrong choice: the emperors' own sons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barracks_emperor",
+     "note": "Sons were made co-emperors and usually died with their fathers."
+    },
+    {
+     "claim": "Wrong choice: the chiefs of the Goths",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barracks_emperor",
+     "note": "Goths killed Decius in battle (251) and enthroned no one."
+    },
+    {
+     "claim": "Context: Maximinus, a peasant's son from Thrace, raised by the army in 235, killed by his own men three years later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Maximinus_Thrax",
+     "note": "Killed near Aquileia, spring 238."
+    },
+    {
+     "claim": "Context: a general who wanted the throne had to promise his soldiers money; enemies crossed the frontiers",
+     "result": "ok",
+     "source": "https://www.worldhistory.org/Barracks_Emperors/",
+     "note": "Maximinus offered his men rewards in 235; Goths, Franks, Alamanni and Persians invaded in these years."
+    }
+   ]
+  },
+  "8e27b74485": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wheat in Roman Egypt cost much the same for about a hundred years",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/50D27EAD5045D12C1573DFFB5D5C029C",
+     "note": "Harper 2016: average 17.2 drachmas an artaba in 166-249 and 16.6 in about 250-275, range 12-24 in both. Grokipedia's 8 drachmas is the price before 166."
+    },
+    {
+     "claim": "In the 270s prices leaped about tenfold",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/50D27EAD5045D12C1573DFFB5D5C029C",
+     "note": "'there is no doubt that ~AD 274 prices were marked by a ten-fold increase'."
+    },
+    {
+     "claim": "Key: emperors had put less silver in the coins",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/50D27EAD5045D12C1573DFFB5D5C029C",
+     "note": "The debasement is fact: the silver in the antoninianus fell 'from ca. 1.5 g in AD 250 to virtually nil by AD 270'. The cause is keyed by the Austrian account (config framing 11), so the dispute over it is not reported."
+    },
+    {
+     "claim": "Wrong choice: merchants had hidden the wheat in barns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices",
+     "note": "Blaming profiteers is the claim of Diocletian's edict of 301, not a finding about the 270s."
+    },
+    {
+     "claim": "Wrong choice: Goths had burned Egypt's wheat fields",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crisis_of_the_Third_Century",
+     "note": "No source; the Goths raided the Balkans, Greece and Asia Minor."
+    },
+    {
+     "claim": "Wrong choice: emperors had sold the wheat to Persia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crisis_of_the_Third_Century",
+     "note": "No source; Persia was the enemy of Rome in these years."
+    },
+    {
+     "claim": "Context: by about 270 a 'silver' coin had almost no silver in it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edict_on_Maximum_Prices",
+     "note": "'less than 5 percent silver' by about 270; Harper: 'virtually nil'."
+    },
+    {
+     "claim": "Context: cheap metal mixed in and far more coins made, to pay the soldiers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crisis_of_the_Third_Century",
+     "note": ""
+    },
+    {
+     "claim": "Context: Diocletian blamed greedy merchants, set top prices by law, and goods grew scarcer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edict_on_Maximum_Prices",
+     "note": "Edict of 301. The scarcity is from Lactantius, who lived then: 'men were afraid to expose anything to sale, and the scarcity became more excessive and grievous than ever.'"
+    }
+   ]
+  },
+  "9cc813c35c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Diocletian; a soldier of humble birth who took the throne in 284",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Diocletian",
+     "note": "'Born Diocles to a family of low status'; hailed by the troops on November 20, 284."
+    },
+    {
+     "claim": "He judged the empire too big for one man",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diocletian",
+     "note": "'It was too much for one person to control, and Diocletian needed a lieutenant.'"
+    },
+    {
+     "claim": "Four rulers shared it, two in the east and two in the west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tetrarchy",
+     "note": "Diocletian and Galerius in the east, Maximian and Constantius in the west, from March 293."
+    },
+    {
+     "claim": "'Twenty years later he gave up his power'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Tetrarchy",
+     "note": "Twenty years is right from his taking the throne (November 284 to May 1, 305), but the sentence follows 'four rulers shared it', and the rule of four began in 293, twelve years before he stepped down. As written it dates the abdication from the wrong event. Fix: 'After twenty years on the throne he gave up his power and, as the story goes, went home to grow cabbages.'"
+    },
+    {
+     "claim": "'As the story goes', he went home to grow cabbages",
+     "result": "ok",
+     "source": "https://keytoumbria.com/Umbria/Diocletian_%28died_311_AD_%29.html",
+     "note": "Epitome de Caesaribus 39.6: 'If you could see at Salona the cabbages raised by our hands...'. A late source, and the stem rightly tells it as a story."
+    },
+    {
+     "claim": "Wrong choice: Constantine",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantine_the_Great",
+     "note": "Son of an emperor; ended the shared rule in 324; died in office."
+    },
+    {
+     "claim": "Wrong choice: Marcus Aurelius",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Marcus_Aurelius",
+     "note": "Of a wealthy senatorial family; reigned 161-180, before the fifty years; died in office."
+    },
+    {
+     "claim": "Wrong choice: Theodosius",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Theodosius_I",
+     "note": "Son of a high-ranking general; reigned 379-395; died in office."
+    },
+    {
+     "claim": "Context: emperor in 284, stepped down in 305, the first Roman emperor to do so by his own choice",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Diocletian",
+     "note": "'the first voluntary abdication by a Roman emperor', May 1, 305."
+    },
+    {
+     "claim": "Context: the next rulers fought one another until Constantine beat the last of his rivals in 324",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantine_the_Great",
+     "note": "Licinius, at Chrysopolis."
+    }
+   ]
+  },
+  "2f7a722142": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Goths were running from the Huns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Huns",
+     "note": "'fleeing Hunnic conquests ... petitioned Emperor Valens for asylum' (376). Also Wikipedia, Gothic War (376-382)."
+    },
+    {
+     "claim": "376, the Danube, Valens, begged to cross",
+     "result": "ok",
+     "source": "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+     "note": "Ammianus 31.4.1: they 'humbly entreated to be received by him as his subjects'. They asked by envoys; the stem does not say that Valens was there."
+    },
+    {
+     "claim": "A people of mounted archers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Huns",
+     "note": "Ammianus 31.2.6 also has them living on horseback."
+    },
+    {
+     "claim": "Wrong choices: the Persians, the Vandals, the Franks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gothic_War_(376%E2%80%93382)",
+     "note": "None of them drove the Goths to the Danube. Persia was Valens's own enemy in Armenia; the Vandals and Franks were on other frontiers."
+    },
+    {
+     "claim": "Context: Valens let them in and they promised him soldiers",
+     "result": "ok",
+     "source": "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+     "note": "Ammianus 31.4.1: auxiliary troops if he needed them."
+    },
+    {
+     "claim": "Context: about seventy years later Attila led the Huns against the empire itself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Attila",
+     "note": "The east in 441 and 447, Gaul in 451, Italy in 452: 65 to 76 years after 376."
+    },
+    {
+     "claim": "Context: Attila died in 453, his sons quarreled, the Huns' power soon broke up",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Attila",
+     "note": "Defeat at the Nedao about a year later."
+    }
+   ]
+  },
+  "75444c1556": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Roman officers had starved and cheated the Goths",
+     "result": "ok",
+     "source": "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+     "note": "Ammianus 31.4.9-11 names Lupicinus and Maximus. Also Grokipedia, Battle of Adrianople: officials 'systematically exploited them by withholding promised food supplies'."
+    },
+    {
+     "claim": "They promised to live in peace",
+     "result": "ok",
+     "source": "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+     "note": "Ammianus 31.4.1."
+    },
+    {
+     "claim": "378, near Adrianople, they killed Valens and most of his army",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Adrianople",
+     "note": "August 9, 378; about two-thirds of the army; Ammianus 31.13: scarcely a third escaped. Valens's body was never found."
+    },
+    {
+     "claim": "Wrong choice: Valens had ordered them back over the river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gothic_War_(376%E2%80%93382)",
+     "note": "No such order. Another Gothic people, the Greuthungi, was refused leave to cross in 376, but was not sent back after crossing."
+    },
+    {
+     "claim": "Wrong choice: Roman priests had burned down their temples",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gothic_War_(376%E2%80%93382)",
+     "note": "No source."
+    },
+    {
+     "claim": "Wrong choice: Persia had paid their chiefs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gothic_War_(376%E2%80%93382)",
+     "note": "No source; Persia's part was only to keep Valens busy in the east."
+    },
+    {
+     "claim": "Context: one person taken as a slave for each dog",
+     "result": "ok",
+     "source": "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+     "note": "31.4.11: dogs exchanged for an equal number of slaves, some of them sons of chiefs."
+    },
+    {
+     "claim": "Context: Ammianus was a Roman soldier who wrote the history of those years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ammianus_Marcellinus",
+     "note": "Served from about 350 on the staff of Ursicinus and on Julian's Persian campaign of 363; wrote in Rome in the 380s and early 390s."
+    },
+    {
+     "claim": "Context: only Cannae was as bloody, almost 600 years before",
+     "result": "ok",
+     "source": "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+     "note": "Ammianus 31.13.19. 216 BC to AD 378 is 593 years."
+    }
+   ]
+  },
+  "244cc5883b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Alaric; August 410; looted for three days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaric_I",
+     "note": "Entered on August 24, 410; 'The ensuing sack lasted three days'. Also Wikipedia, Sack of Rome (410)."
+    },
+    {
+     "claim": "He had fought on Rome's side in an earlier war",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alaric_I",
+     "note": "He led Goths in Theodosius's army at the Frigidus, 394."
+    },
+    {
+     "claim": "He asked the emperor for land for his people, and the emperor refused",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+     "note": "Honorius 'refused' and later 'rejected the offer'."
+    },
+    {
+     "claim": "'His men broke into the city'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+     "note": "Most accounts say that the Salarian Gate was opened to them, by treachery or by starving slaves. Orosius (7.39), who lived then, does write 'irrumpit', he breaks in, so the words stand; 'got into the city' would fit every source."
+    },
+    {
+     "claim": "Wrong choice: Attila",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Attila",
+     "note": "Invaded Italy in 452 and never reached Rome."
+    },
+    {
+     "claim": "Wrong choice: Gaiseric",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sack_of_Rome_(455)",
+     "note": "Looted Rome in June 455, for two weeks."
+    },
+    {
+     "claim": "Wrong choice: Odoacer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Odoacer",
+     "note": "Took power in Italy in 476."
+    },
+    {
+     "claim": "Context: king of the Visigoths; no foreign enemy had taken Rome in almost 800 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+     "note": "'the first time in almost 800 years that Rome had fallen to a foreign enemy' (since the Gauls, 390 BC)."
+    },
+    {
+     "claim": "Context: Honorius was safe in Ravenna, where the western emperors now lived",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+     "note": "The court moved there from Milan in 402."
+    },
+    {
+     "claim": "Context: Attila invaded Italy in 452 and turned back before Rome",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Attila",
+     "note": ""
+    }
+   ]
+  },
+  "b6c89d370e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Vandals; their road over the Rhine, Gaul, Spain, North Africa, Carthage",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vandals",
+     "note": "Rhine 405 or 406, Spain 409, Africa 429, Carthage 439. Gaiseric became king in 428, and the stem says 'King Gaiseric's people', which is right for the whole road."
+    },
+    {
+     "claim": "In 455 they came by sea and looted Rome for two weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sack_of_Rome_(455)",
+     "note": "June 2 to 16; the fleet landed at Portus."
+    },
+    {
+     "claim": "They pulled bronze tiles off a temple roof",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/History_of_the_Wars/Book_III",
+     "note": "Procopius, Wars 3.5: they tore off half the roof of the temple of Jupiter Capitolinus, 'of bronze of the finest quality', laid over with gold."
+    },
+    {
+     "claim": "Wrong choices: the Huns, the Franks, the Goths",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vandals",
+     "note": "None of them took Carthage or sailed to Rome in 455; the Visigoths' sack was in 410 and by land."
+    },
+    {
+     "claim": "Context: they sailed home with the empress and thousands of captives",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sack_of_Rome_(455)",
+     "note": "Licinia Eudoxia and her two daughters."
+    },
+    {
+     "claim": "Context: the loss of North Africa had cost the west much of its grain and tax money",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_the_Western_Roman_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'vandalism' made in 1794 by a French bishop, about the smashing of works of art",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vandalism",
+     "note": "Henri Gregoire, bishop of Blois."
+    }
+   ]
+  },
+  "e91594d099": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: AD 476",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Odoacer",
+     "note": "Romulus Augustulus deposed on September 4, 476. Julius Nepos still claimed the western throne from Dalmatia until 480; the convention is 476 and 480 is not a choice."
+    },
+    {
+     "claim": "Odoacer led the hired soldiers who were supposed to defend Italy and turned them on their masters",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Odoacer",
+     "note": "He commanded the foederati in Italy and led their revolt against Orestes over land."
+    },
+    {
+     "claim": "He ruled as king without naming a new emperor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Odoacer",
+     "note": "Proclaimed king by his troops; sent the regalia to Zeno."
+    },
+    {
+     "claim": "Wrong choices: 44 BC, AD 79, AD 1453, as the context explains them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantinople",
+     "note": "Caesar killed March 15, 44 BC (worldhistory.org/article/803); Vesuvius buried Pompeii in AD 79 (Wikipedia, Pompeii); Constantinople fell May 29, 1453."
+    },
+    {
+     "claim": "Context: Odoacer spared the boy and gave him a pension",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Romulus_Augustulus",
+     "note": "6,000 solidi a year."
+    },
+    {
+     "claim": "Context: sent him to live by the sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Castel_dell%27Ovo",
+     "note": "The Castellum Lucullanum, on the shore and islet at Naples."
+    },
+    {
+     "claim": "Context: historians use 476 as the end of the Roman Empire in the West",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Romulus_Augustulus",
+     "note": ""
+    }
+   ]
+  },
+  "751ff1451b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Constantinople, once the Greek town of Byzantium",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantinople",
+     "note": "Founded by colonists from Megara in the 600s BC."
+    },
+    {
+     "claim": "An emperor rebuilt it and gave it his own name",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantinople",
+     "note": "Dedicated May 11, 330. It was also called New Rome at first; the name from Constantine is the one that stuck, so the stem holds."
+    },
+    {
+     "claim": "The eastern half lived on for almost a thousand years more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantinople",
+     "note": "476 to 1453 is 977 years."
+    },
+    {
+     "claim": "Wrong choice: Alexandria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alexandria",
+     "note": "Named for Alexander the Great, no Roman emperor; never the eastern capital."
+    },
+    {
+     "claim": "Wrong choice: Adrianople",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edirne",
+     "note": "An emperor, Hadrian, did rebuild it and give it his name, but the old town was Orestias, not Byzantium, and it was never the eastern Roman capital. The stem shuts it out twice."
+    },
+    {
+     "claim": "Wrong choice: Caesarea",
+     "result": "ok",
+     "source": "https://www.worldhistory.org/Caesarea_Maritima/",
+     "note": "Built by King Herod and named for Augustus."
+    },
+    {
+     "claim": "Context: opened in 330; easy to defend; on the strait between Europe and Asia; trading ships",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantinople",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Ottoman Turks took it in 1453; today it is Istanbul",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantinople",
+     "note": ""
+    }
+   ]
+  },
+  "00c601c56a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: that Rome had lasted so long",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/gibbon-fall.asp",
+     "note": "'instead of inquiring why the Roman empire was destroyed, we should rather be surprised that it had subsisted so long.'"
+    },
+    {
+     "claim": "Gibbon sat among the ruins of Rome in 1764 and got the idea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edward_Gibbon",
+     "note": "His Memoirs: October 15, 1764, 'musing amid the ruins of the Capitol'."
+    },
+    {
+     "claim": "The book filled six volumes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+     "note": "1776 to 1788."
+    },
+    {
+     "claim": "Wrong choices: grown so large, begun so small",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/gibbon-fall.asp",
+     "note": "Close: just before, Gibbon calls 'the rise of a city, which swelled into an Empire' a 'singular prodigy'. But the stem quotes the 'instead of asking why' sentence, which has one ending only."
+    },
+    {
+     "claim": "Wrong choice: fallen so fast",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/gibbon-fall.asp",
+     "note": "The opposite of what he wrote."
+    },
+    {
+     "claim": "Context: Gibbon thought it too big to hold together, public spirit lost, the Church partly to blame",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/gibbon-fall.asp",
+     "note": "'immoderate greatness'; 'the last remains of the military spirit were buried in the cloister'."
+    },
+    {
+     "claim": "Context: Peter Heather and Bryan Ward-Perkins put the invasions first",
+     "result": "ok",
+     "source": "https://blog.oup.com/2005/12/the_fall_of_rom/",
+     "note": "Heather: 'the roots of collapse have to be sought in the outside world, among the barbarians'; Ward-Perkins agrees, and reviews of his book say the same."
+    },
+    {
+     "claim": "Context: Ludwig von Mises put first the thinned coins and price controls that ruined trade",
+     "result": "ok",
+     "source": "https://fee.org/articles/how-mises-explained-the-fall-of-rome/",
+     "note": "Human Action: 'The alien aggressors merely took advantage of an opportunity.' Small point: he follows 'Historians still argue', and he was an economist; 'the economist Ludwig von Mises' would be exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One thing to mend: the Diocletian stem's 'Twenty years later' counts from the wrong event. Two optional touches, marked ok: 'got into' for 'broke into' (Alaric), 'the economist' before Ludwig von Mises. Wheat: Harper (2016) also calls about 250-275 a time of 'distinct instability', though the average price did not move; the leap came about 274, when Aurelian's new coins were not trusted. No question keys why the west fell, so the unit's OPEN question is kept."
+}

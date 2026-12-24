@@ -164,3 +164,5 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `baghdad-and-cordoba` (T3) does not key that Europe learned the ten digits from Arab books:
   the stem of `ancient-india`'s numerals question already says so. Al-Khwarizmi's name in
   "algorithm" stays open to it.
+- `athens-from-glory-to-defeat`: add the judge's question on why Athens and Sparta went to war
+  (Thucydides 1.23) as an eleventh, sourced; keep the generals of Arginusae, mended.

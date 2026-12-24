@@ -1,0 +1,139 @@
+{
+ "unit": "athens-from-glory-to-defeat",
+ "questions": {
+  "0b003c52e9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Marble temples' on the hill: in his own lifetime Pericles saw one temple go up there, the Parthenon (see factcheck.json).",
+     "fix": "'He also had a great marble temple built on the hill above the city.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "29ea96b813 opens with 'Pericles had the Parthenon, a great marble temple, built above Athens', which hands over this answer.",
+     "fix": "Nothing has to change: the general and the jurors are the better clues, and a player who knows the builder has learned it."
+    }
+   ]
+  },
+  "29ea96b813": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The rivals 'complained', so the money was wrongly taken, and loot from Persian camps is nothing to complain of.",
+     "fix": "'Money that the city kept for dead soldiers' sons' in its place (check that nobody made that charge)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Whose money was it?' does not fit four choices that begin 'Money that ...'.",
+     "fix": "'What money was it?'"
+    }
+   ]
+  },
+  "db7f75181f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key can be worked out, and it is the only cruel choice of the four. An ancient mine, a rich man who made money there 'without going underground', and three harmless trades beside it: a bright kid picks the slaves. The Persian Wars unit's stem 1217dd8254 even says 'Slaves dug silver for Athens in the mines at Laurion.'",
+     "fix": "Say plainly in the stem who dug and who owned them, and ask how it paid: 'Slaves, often in chains, dug the silver of Athens in the tunnels at Laurion. Nicias, a rich Athenian general, owned a thousand of them, the Greek writer Xenophon says. How did they bring him money every day?' Key 'He rented them out, at a small coin each'. Wrong choices, all things that an owner might do: 'He made them pay him for their bread', 'He let them work in town and took their pay', 'He had them strike coins for other cities' (check each against Xenophon and Plutarch). F10 and F11 cover it. Do not use a share of the silver or a mine of his own (F12)."
+    }
+   ]
+  },
+  "0bff4defc9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem never says why the country people had to come inside.",
+     "fix": "'... to leave their farms to Sparta's army and move inside the walls of Athens, where ships could bring them grain.'"
+    }
+   ]
+  },
+  "831653c048": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'In the war' and 'Thucydides's account' both lean on other questions: this stem does not say which war it was or who Thucydides was.",
+     "fix": "'... to fight for neither side in its war with Sparta' and 'By the account of Thucydides, an Athenian of the time, why did the Athenians refuse the offer?'"
+    }
+   ]
+  },
+  "4800833225": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The order of events is wrong. 'After it sailed, he was charged': he was accused before the fleet sailed, and asked to be tried at once, but his enemies let him sail and had him called back later (Thucydides 6.28-29 and 6.61; see factcheck.json).",
+     "fix": "'One Athenian talked his city into sending a great fleet against Syracuse, in Sicily, in 415 BC. His enemies said that he had mocked the secret rites of the gods, and the city called him back from the fleet to be tried. He slipped away to Sparta and told the Spartans how to beat Athens. Who was he?' Mend F20 to match."
+    }
+   ]
+  },
+  "ca7f2e9b41": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'By sharing something from Athens that the Sicilians loved' points at the key. Warships are not something they loved, so that choice is dead, and 'sharing' fits teaching lines better than carving or painting.",
+     "fix": "Cut the hint and give captives' work that a city would pay for: '... Plutarch, a Greek who wrote about 500 years later, says that some of them earned their freedom. How did they do it?' Key as it stands. Wrong choices: 'They carved statues for the city's temples', 'They built warships for the city's fleet', 'They trained the city's young men to fight'. The context then says that the Sicilians loved Euripides more than any other poet."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Athens lost its whole army and fleet in Sicily' can be read as every ship that Athens had, and 2d6775f156 has the fleet winning seven years later.",
+     "fix": "'Syracuse and its allies destroyed the whole fleet and army that Athens had sent to Sicily, in 413 BC.' This names who did it as well."
+    }
+   ]
+  },
+  "2d6775f156": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The generals came home, and the citizens ... voted to put six of them to death' says that all came home and the vote picked out six. Eight had commanded, two never came back, and the vote condemned all eight (F27; see factcheck.json).",
+     "fix": "'Six of its eight generals came home, and the citizens met in the Assembly and voted to put them to death. What did the Athenians blame them for?'"
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Why Athens and Sparta went to war is one of the five or six things every 6th-grade text teaches about this topic, and no question asks it; no context gives a reason either. This is the unit's weakest question by grade: neither map line names the battle, and few 6th graders meet it.",
+     "fix": "Swap this for the cause, or let the lead add it as an eleventh and keep the generals: 'Athens and Sparta each complained of small quarrels when they went to war in 431 BC. The Athenian Thucydides lived through the war and wrote its history. He said that the real cause was one that people hardly spoke of. What was it?' Key 'Sparta feared how strong Athens had grown'. Wrong choices: 'Sparta wanted the silver of Laurion', 'Sparta had made a secret promise to Persia', 'Sparta hoped to win back a lost city'. Source it from Thucydides 1.23 (facts.md does not have it yet) and check the choices against book 1."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Losing more ships than Sparta had lost' does not go with 'won a great sea battle'.",
+     "fix": "'Fighting on a day that was holy to Athena' (check that nobody charged them with it)."
+    }
+   ]
+  },
+  "f04893130d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a6c84c140f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'His history of the war' does not say which war, and 'both sides' in the key needs it.",
+     "fix": "'... he worked on his history of the war between Athens and Sparta.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "A good story, told by its people's own decisions, as the framing note asks: the citizens vote for Sicily, the men sent to Melos give their reason, Nicias has his slaves. Asked: Pericles, the allies' money, the mines, the plague, Melos, Alcibiades, Sicily, the generals, Persian gold and how Thucydides knew. One core fact is missing, why Sparta and Athens went to war at all, and it is set against 2d6775f156. Four questions need work: one for a wrong order of events (4800833225), two for tells (db7f75181f, ca7f2e9b41) and one for its count and the missing cause (2d6775f156). No key is used twice and no plain date is keyed. The twin on Pericles is fair: philosophy names him in a stem, and he is bedrock. Melos stands in the stem and its fate is not the key, so theology's question is left alone; Socrates and his vote are nowhere, as they should be. The words 'Delian League', 'golden age' and 'Peloponnesian War' are in every 6th-grade book. The second is in one context and the other two are nowhere in the unit, so the card must teach all three. The theater appears only by way of the quarries, so the card should also tell the festival, its contests and Sophocles."
+}

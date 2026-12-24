@@ -1,0 +1,96 @@
+{
+ "unit": "the-persian-wars",
+ "questions": {
+  "92136c1f79": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "4821fe4476": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f53c3cf1fd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that hurts the sea, and 'Light 300 fires along its shore' is not a thing done to the sea at all, so the stem's 'what the king ordered his men to do to the sea' does not fit it. The wine also sits close to the truth: at the crossing Xerxes did pour wine into the water from a gold cup (F15).",
+     "fix": "Swap the fires, or better the wine, for a second attack: 'Shoot 300 arrows into it' (check that Herodotus has no such thing)."
+    }
+   ]
+  },
+  "1217dd8254": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d43a774622": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A new fort at the harbor' is the one choice with nothing of wood in it, and Themistocles really had begun to wall the harbor at Piraeus, though nobody read the oracle that way.",
+     "fix": "'A new fence around the city' (it is wooden, and it is the natural guess after the thorn fence)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The answer said that a wooden wall ...': a 6th grader may look for whose answer.",
+     "fix": "'The oracle's reply said that a wooden wall would keep them safe.'"
+    }
+   ]
+  },
+  "0d0afb60b2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He burned some of his own ships to look weak' is thin, because the stem has just said that he was badly outnumbered. 'Behind a small island' is also a wrong choice in 439ec5c129.",
+     "fix": "'He sent the king a false map of the strait' in place of the burned ships (check that no account tells it)."
+    }
+   ]
+  },
+  "439ec5c129": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the wrong choices are not live. Nobody gets away from a warship by setting fire to her own sails, and throwing gold into the sea is hardly better. That leaves the island and the key, and the key is the bold one.",
+     "fix": "Give her things that a captain in trouble might do: 'She turned and rammed the Athenian ship' (the natural guess), 'She jumped into the sea and swam ashore', 'She slipped behind a small island', and the key as it stands. Never a Greek flag (F26). Check that no account has her do any of the three."
+    }
+   ]
+  },
+  "6ce1876d15": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The key puts a name in Pausanias's mouth that the source does not give. Herodotus has him mock 'the leader of the Medes', and at least one modern translation takes that to be Xerxes (see factcheck.json). 'To rob the poor' also sounds like robbing beggars, when he meant that the Greeks had little worth taking.",
+     "fix": "Key: 'How foolish the Persian leader was to rob poor men'. The three wrong choices can stay. Begin the context: 'The Persian leader had food like this, Pausanias said, and still he came to take the Greeks' poor supper from them.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem carries four names (Pausanias, Plataea, Xerxes, Mardonius) in 73 words before the two meals come in.",
+     "fix": "With the key changed, Mardonius can wait for the context: 'The Greeks beat the army that King Xerxes had left in Greece, at Plataea in 479 BC, killed its general and ended the invasion. Pausanias of Sparta, who led them, had the dead man's cooks make a grand Persian banquet, the Greek writer Herodotus says, and set a plain Spartan supper beside it. Then he laughed and called in the other Greek leaders. What did he say the two meals showed?'"
+    }
+   ]
+  },
+  "c70b521413": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Five other stems in the unit say 'the Greek writer Herodotus tells' about these same wars, so a player who has met any of them holds this answer.",
+     "fix": "Nothing needs to change here. Drop his name from the stems that can spare it (92136c1f79 and 4821fe4476) and let their contexts name him."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A strong unit, with one clear story from Sardis to Plataea. The core is asked: why Darius came, the run to Sparta, Xerxes's crossing, the silver that became a fleet, the wooden wall, the trap at Salamis, the end at Plataea and the father of history. Two questions need work, 439ec5c129 for its choices and 6ce1876d15 for its key; both are small changes. No key is used twice, no plain date is keyed, and nothing repeats T1 (the 300, the run to Athens, Persia as the invader) or a fact of theology's or philosophy's. Herodotus's count of the army is given as his, with the doubt stated, as the framing note asks. One thin spot: the battle of Marathon itself, and how a smaller army won it by charging at a run across the open plain, stands only in the context of 4821fe4476. T1 keys that Athens won, so this is no gap in the core, but F11 is there if the lead wants a tenth question or a swap for the two meals. The card should tell the charge, Thermopylae and its mountain path, and that Sparta led on land while Athens led at sea, which is what California 6.4.6 asks for. Several contexts run to four or five sentences where the spec asks for one to three."
+}
