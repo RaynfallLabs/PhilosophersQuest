@@ -1,0 +1,110 @@
+{
+ "unit": "the-lands-of-americas-first-nations",
+ "questions": {
+  "5e6465aaea": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context lists Walnut Canyon among the Ancestral Puebloan sites, and facts.md F4 calls it Ancestral Puebloan; the Park Service gives its cliff dwellings to the Sinagua. The question text makes no claim, so this only touches the context and fact sheet.",
+     "fix": "If the context names Walnut Canyon's builders, call them the Sinagua; otherwise leave the context as it is."
+    }
+   ]
+  },
+  "915420f104": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Pecos Pueblo has been a ruin since 1838, as the context says. A reader who knows that rules it out against the present-tense stem ('have lived', 'still allows').",
+     "fix": "Swap Pecos Pueblo for a living pueblo whose people do not speak Tiwa, such as Jemez Pueblo or San Ildefonso Pueblo. Avoid Picuris and Isleta, which are Tiwa."
+    }
+   ]
+  },
+  "4bff5b58ce": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The past tense ('pictured', 'was called', 'kept the Western Door') tells a living confederacy as if it belonged to the past. The Seneca Nation still holds the title, and the stance calls for Native nations told as living nations.",
+     "fix": "Use the present tense where it is true: 'The Haudenosaunee (Iroquois) picture their league as one great longhouse...', 'is called the Keeper of the Western Door', 'Which nation keeps the Western Door?'"
+    }
+   ]
+  },
+  "3d5caf9512": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Courthouse Rock is the weakest lure. It is neither sacred nor a climbing rock, and T2 the-great-plains (q3, q4) teaches it as an Oregon Trail butte in Nebraska. The 85 percent figure is already lead-noted.",
+     "fix": "Optional: swap it for another rock that is sacred to Plains peoples, or keep it as is."
+    }
+   ]
+  },
+  "1bd91ecff1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Other units' texts hand over the key and kill two lures. The stem's 'in north-eastern Arizona, on a land that runs on into Utah and New Mexico' matches T4 time-zones (stem: 'the Navajo Nation, in the state's north-east'), T1 kinds-of-land-and-water (Monument Valley 'on the Navajo Nation along the Arizona-Utah line') and T2 the-great-plains (context: Shiprock 'on the Navajo Nation in New Mexico'). The time-zones context also says the Hopi Reservation 'lies wholly inside the Navajo Nation' and puts the Tohono O'odham 'far to the south-west' with its seat at Sells, and T4 how-the-united-states-grew keys the Tohono O'odham. So the Hopi and Tohono O'odham lures fall to the three-state clause.",
+     "fix": "Take 'in north-eastern Arizona' and 'on a land that runs on into Utah and New Mexico' out of the stem and put them in the context. Keep Window Rock, the farms on the canyon floor and the size in the stem. Keep the Hopi lure, which the size alone then rules out, as the grade fact should. Replace 'the Tohono O'odham Nation' with an Arizona reservation that no other T4 text places, such as 'the San Carlos Apache Reservation' or 'the Fort Apache Reservation', and fix the context to match."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'its 27,000 square miles' reads as an exact figure; the Navajo Nation covers a little over 27,000. The 'four times the next largest' error in the context is already lead-noted.",
+     "fix": "Write 'its more than 27,000 square miles' or 'about 27,000 square miles'."
+    }
+   ]
+  },
+  "a13ea030b9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'English settlers made them the name of their colony, now a state' kills Mississippi and Minnesota, which were never English colonies; an 8th grader rules both out. 'Tidal' also kills inland Minnesota. T1 the-land-of-the-united-states keys the Mississippi as the Ojibwe 'great river', so a T1 player rules Mississippi out on that alone. That leaves Connecticut against Massachusetts. 'Historians still argue' is already lead-noted.",
+     "fix": "Drop 'of their colony' (for example: 'and the words became the name of a river and then of a state'). Replace Minnesota and Mississippi with two states that stay live, such as Delaware (named for a long tidal river and bay, though for the English Lord De La Warr) and Alabama (named for a Native people and its river). Source each new name in the context."
+    }
+   ]
+  },
+  "743a32ed0d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a06a1e805b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'some eight miles north-east of downtown St. Louis and across the river from it' leaves only Illinois. St. Louis is in Missouri (T1 regions keys St. Louis, Missouri, by the Gateway Arch), so 'across the river' kills Missouri. T1 the-midwest's context says 'Illinois has the Mississippi on its west'. Indiana and Kentucky are nowhere within eight miles of St. Louis. The question can be worked out from the stem, and Indiana is also T4 the-thirteen-colonies-on-the-land's key.",
+     "fix": "Take St. Louis, 'north-east' and 'across the river' out of the stem and put them in the context. Make the choices Illinois, Missouri, Iowa and Louisiana, all states on the Mississippi; the context can set Iowa's Effigy Mounds and Louisiana's Poverty Point earthworks beside Cahokia. Do not name the 'American Bottom' in the stem, since the name points to the east bank."
+    }
+   ]
+  },
+  "7932beb780": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'of south-western Colorado' kills all three lures from the unit's own texts. The Navajo stem and the Chaco and Mesa Verde contexts put Canyon de Chelly in north-eastern Arizona, and the Chaco context puts Bandelier near Los Alamos. Aztec Ruins is in New Mexico and is a great house, not cliff dwellings. The context's 'The land has no lakes' is already lead-noted.",
+     "fix": "Either move 'south-western Colorado' into the context and replace Aztec Ruins with another Ancestral Puebloan cliff-dwelling site (for example Navajo National Monument, with Betatakin and Keet Seel), or keep Colorado and use Colorado rivals (Hovenweep, Canyons of the Ancients, Ute Mountain Tribal Park)."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The strand is 'climate', but the key is the park and the springs are only the hook. Canyon de Chelly also appears in three questions of this unit (Chaco's and Mesa Verde's choices, and the Navajo stem).",
+     "fix": "Relabel the strand as 'places', or key the springs. Vary one of the Canyon de Chelly lures."
+    }
+   ]
+  }
+ },
+ "unit_notes": "9 questions on 9 different facts; strands as planned. Tahlequah's removal is in the active voice, and Native nations are named as nations. No singular they, no Taiwan, no degree numbers; the bracket rule is kept (Haudenosaunee (Iroquois) appears only in a stem). Fact-check points already lead-noted stand for the reviser: Navajo 'four times', Connecticut 'historians still argue', Devils Tower's 85 percent, Mesa Verde 'the mesa'. Main fixes: take the location clauses out of the Cahokia, Navajo and Mesa Verde stems, and choose lures that no stem clause or other unit's text kills."
+}

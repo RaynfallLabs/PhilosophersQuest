@@ -1558,3 +1558,12 @@ stays the place. T4 stays about 72% US ("keep it").
   Virgin Lands, "About a quarter" (Singapore), heat from deep underground
   (Iceland), the Panama locks' water-saving basins. Judge launched; its
   fact-check waits for a slot.
+- Judge of first-nations, world-mapped and why-people-move (for the
+  revise): high, the Cahokia stem's "across the river" from St. Louis leaves
+  only Illinois; medium, the Navajo stem names its three states, Connecticut's
+  "their colony", Mesa Verde's "south-western Colorado", al-Idrisi's Palermo
+  answers cooking's Sicily question, "Atlantic and Indian" rules out Cape
+  Horn, Marquette re-asks T1's where the Mississippi ends, Powell's Grand
+  Canyon stands out among obscure canyons, weak lures for Ravenstein and
+  Qatar, "millions emigrated" rules out Iceland, Ellis Island too easy for
+  T5. pick:T3 launched in the freed slot.
