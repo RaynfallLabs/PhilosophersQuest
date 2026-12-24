@@ -1,14 +1,14 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "f469afc87f": {
+  "0b43823a88": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "d1fc250cb6": {
+  "e493e50355": {
    "fail": [],
    "warn": [],
    "info": [
@@ -28,11 +28,11 @@
    "info": [],
    "flag": []
   },
-  "739c7f91ea": {
+  "af7b71dbef": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(50>45)"
+    "voice: long(60>45)"
    ],
    "flag": [
     "date_key: \"December 7, 1941\" is an anchor date (keyed once in the whole bank; choices far apart)"
@@ -46,7 +46,7 @@
    ],
    "flag": []
   },
-  "b3e52f257a": {
+  "b0bef3f92b": {
    "fail": [],
    "warn": [],
    "info": [
@@ -62,19 +62,19 @@
    ],
    "flag": []
   },
-  "9f87c85dde": {
+  "21bbc8a98f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(55>45)"
+    "voice: long(57>45)"
    ],
    "flag": []
   },
-  "2df46eadfc": {
+  "797697fff4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(59>45)"
+    "voice: too_long(66>60)"
    ],
    "flag": []
   }

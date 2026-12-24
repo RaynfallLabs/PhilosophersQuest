@@ -1,0 +1,548 @@
+{
+ "unit": "to-the-moon-and-after",
+ "questions": {
+  "49e7910076": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Cold War, the long rivalry of the United States and the Soviet Union, about 1947 to 1991",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cold_War",
+     "note": "More than forty years by any usual start and end."
+    },
+    {
+     "claim": "Allies against Hitler before it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cold_War",
+     "note": "From June and December 1941 to 1945."
+    },
+    {
+     "claim": "The Communist Party alone ruled the Soviet Union and jailed its critics",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Soviet_Union",
+     "note": ""
+    },
+    {
+     "claim": "Both built thousands of nuclear bombs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cold_War",
+     "note": "\"tens of thousands of warheads\" by the 1980s."
+    },
+    {
+     "claim": "The two armies never met in battle; context: never an open war with each other",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cold_War",
+     "note": "Soviet pilots secretly fought American aircraft in Korea; \"armies\" and \"open war\" keep both sentences true."
+    },
+    {
+     "claim": "Context: opposite sides in other wars; it lasted until the Soviet Union broke apart in 1991",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cold_War",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Iron Curtain: the line that divided Europe, not the rivalry",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Iron_Curtain",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Red Scare: fear of communists at home (1917-1920, 1940s-1950s)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red_Scare",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Space Race: one part of the Cold War, 1957-1975",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Space_Race",
+     "note": ""
+    }
+   ]
+  },
+  "9e0ce91efd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Sputnik, launched by the Soviet Union on October 4, 1957",
+     "result": "ok",
+     "source": "https://www.nasa.gov/history/sputnik/index.html",
+     "note": ""
+    },
+    {
+     "claim": "\"the first satellite ever to circle the Earth\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+     "note": "Every source says the first ARTIFICIAL satellite; the Moon is a natural satellite of the Earth, and fifth-grade science teaches it so. The key is not in doubt. Fix: \"the first man-made satellite ever to circle the Earth\"."
+    },
+    {
+     "claim": "About the size of a beach ball; Americans were caught off guard",
+     "result": "ok",
+     "source": "https://www.nasa.gov/history/sputnik/index.html",
+     "note": "58 cm (22.8 inches)."
+    },
+    {
+     "claim": "People with the right radios could hear it beeping; many worried",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sputnik_1",
+     "note": "Amateur radio operators picked it up. Surveys found little panic: \"worried\" is the right word."
+    },
+    {
+     "claim": "Context: it beeped for 22 days until its batteries ran out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+     "note": "To October 26, 1957. Grokipedia prints both 21 and 22."
+    },
+    {
+     "claim": "Context: Sputnik 2 with Laika a month later; Explorer 1 in January 1958",
+     "result": "ok",
+     "source": "https://www.nasa.gov/history/sputnik/index.html",
+     "note": "November 3, 1957; January 31, 1958."
+    },
+    {
+     "claim": "Wrong choice Vostok: 1961",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vostok_1",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Soyuz: first flown 1966",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Soyuz_(spacecraft)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Mir: space station, 1986",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mir",
+     "note": ""
+    }
+   ]
+  },
+  "86cf37475a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: John F. Kennedy, to a joint session of Congress, May 25, 1961",
+     "result": "ok",
+     "source": "https://www.nasa.gov/history/60-years-ago-president-kennedy-proposes-moon-landing-goal-in-speech-to-congress/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation \"before this decade is out\"",
+     "result": "ok",
+     "source": "https://www.nasa.gov/history/60-years-ago-president-kennedy-proposes-moon-landing-goal-in-speech-to-congress/",
+     "note": "Exact."
+    },
+    {
+     "claim": "Only one American had been to space, for about 15 minutes",
+     "result": "ok",
+     "source": "https://www.nasa.gov/history/60-years-ago-president-kennedy-proposes-moon-landing-goal-in-speech-to-congress/",
+     "note": "Alan Shepard, less than three weeks before."
+    },
+    {
+     "claim": "Context: Kennedy killed in 1963; Lyndon B. Johnson was his vice president",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_F._Kennedy",
+     "note": ""
+    },
+    {
+     "claim": "Context and wrong choice Nixon: president at the landing; spoke with the astronauts from the White House",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apollo_11",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Eisenhower and Johnson: neither was president in May 1961",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_F._Kennedy",
+     "note": "Kennedy held the office from January 1961 to November 1963."
+    }
+   ]
+  },
+  "c49a6e728f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Katherine Johnson checked the computers' numbers for Glenn's flight of 1962",
+     "result": "ok",
+     "source": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+     "note": "NASA tells it as fact. Grokipedia reports two NASA engineers (Young, Beck) who doubt it; Wikipedia supports it."
+    },
+    {
+     "claim": "Quotation \"If she says they're good, then I'm ready to go\", as she remembered it",
+     "result": "ok",
+     "source": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+     "note": "NASA gives it as her memory of his words, and the stem says so."
+    },
+    {
+     "claim": "Glenn was the first American to circle the Earth, 1962; three times around",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mercury-Atlas_6",
+     "note": "February 20, 1962."
+    },
+    {
+     "claim": "Context: she worked on a desk calculator; hired in 1953",
+     "result": "ok",
+     "source": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+     "note": "\"desktop mechanical calculating machine\"."
+    },
+    {
+     "claim": "Context: Black women mathematicians worked apart from white ones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+     "note": "The separate pool ended in 1958."
+    },
+    {
+     "claim": "Context and wrong choice Dorothy Vaughan: led that group from 1949",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dorothy_Vaughan",
+     "note": ""
+    },
+    {
+     "claim": "Context and wrong choice Mary Jackson: the agency's first Black woman engineer",
+     "result": "ok",
+     "source": "https://www.nasa.gov/people/mary-w-jackson-biography/",
+     "note": "1958."
+    },
+    {
+     "claim": "Wrong choice Margaret Hamilton: Apollo software at MIT from 1964",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Margaret_Hamilton_(software_engineer)",
+     "note": ""
+    }
+   ]
+  },
+  "6d108aa434": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Neil Armstrong, first person on the Moon",
+     "result": "ok",
+     "source": "https://www.nasa.gov/mission/apollo-11/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation \"That's one small step for man, one giant leap for mankind\"",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+     "note": "As it is heard on the recording."
+    },
+    {
+     "claim": "Hundreds of millions watching on television",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apollo_11",
+     "note": "Estimates: 530, 600 and 650 million."
+    },
+    {
+     "claim": "Climbed down a ladder; gray dust",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Apollo_11",
+     "note": "The soil is \"medium-dark gray\" and fine-grained."
+    },
+    {
+     "claim": "Context and wrong choice Buzz Aldrin: followed about twenty minutes later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apollo_11",
+     "note": "19 minutes in Wikipedia, about 20 in Grokipedia."
+    },
+    {
+     "claim": "Context and wrong choice Michael Collins: stayed in orbit in Columbia, which brought all three home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apollo_11",
+     "note": ""
+    },
+    {
+     "claim": "Context: he said later that he had meant \"for a man\"",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice John Glenn: orbited the Earth in 1962, never went to the Moon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mercury-Atlas_6",
+     "note": ""
+    }
+   ]
+  },
+  "baf3310992": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: 1969; the Eagle landed on July 20, 1969",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apollo_11",
+     "note": ""
+    },
+    {
+     "claim": "Flag; about 47 pounds of rock and dust",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apollo_11",
+     "note": "21.55 kg, 47.5 pounds."
+    },
+    {
+     "claim": "The sign: \"We came in peace for all mankind\"",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Apollo_11",
+     "note": "Exact, from the plaque, which also carries the date July 1969."
+    },
+    {
+     "claim": "Context: the crew was back on Earth four days later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Apollo_11",
+     "note": "July 24, 1969."
+    },
+    {
+     "claim": "Context: twelve astronauts, all American, 1969 to 1972",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Apollo_astronauts",
+     "note": "All were NASA astronauts of the Apollo flights."
+    },
+    {
+     "claim": "Wrong choice 1945: end of the Second World War",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cold_War",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 1989: the Berlin Wall opened",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_the_Berlin_Wall",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 2001: the September 11 attacks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/September_11_attacks",
+     "note": ""
+    }
+   ]
+  },
+  "f31f0c656d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Sally Ride, first American woman in space, Challenger, June 18, 1983",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sally_Ride",
+     "note": ""
+    },
+    {
+     "claim": "A physics student at Stanford, in California, who read of it in the student newspaper",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sally_Ride",
+     "note": "An article in Wikipedia, a notice in Grokipedia: \"read in her college newspaper\" fits both."
+    },
+    {
+     "claim": "More than 8,000 applied, 35 were chosen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sally_Ride",
+     "note": "8,079; Grokipedia also prints about 8,400."
+    },
+    {
+     "claim": "Context: reporters asked if she wept when things went wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sally_Ride",
+     "note": "\"Do you weep when things go wrong on the job?\""
+    },
+    {
+     "claim": "Context: Valentina Tereshkova, first woman in space, twenty years before",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Valentina_Tereshkova",
+     "note": "June 16, 1963."
+    },
+    {
+     "claim": "Context: Challenger lost in 1986 with seven aboard, Resnik and McAuliffe among them; Ride helped to find out why",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Space_Shuttle_Challenger_disaster",
+     "note": "She sat on the Rogers Commission."
+    },
+    {
+     "claim": "Wrong choice Judith Resnik: second American woman in space, August 1984",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Judith_Resnik",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Mae Jemison: flew in September 1992",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mae_Jemison",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Christa McAuliffe: a teacher, killed in 1986 on the Challenger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Space_Shuttle_Challenger_disaster",
+     "note": ""
+    }
+   ]
+  },
+  "7a8c14f777": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Berlin; closed overnight on August 13, 1961",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin_Wall",
+     "note": ""
+    },
+    {
+     "claim": "Twenty-eight years; guards had orders to shoot people who tried to cross",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin_Wall",
+     "note": ""
+    },
+    {
+     "claim": "The gates opened one November night; crowds climbed on top",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+     "note": "November 9, 1989."
+    },
+    {
+     "claim": "People broke off pieces with hammers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin_Wall",
+     "note": "\"hammers, chisels, and picks\". The German government says that the first were at work before that night was out (https://www.bundesregierung.de/breg-en/service/the-day-berlin-wall-fell-in-november-1989-404490)."
+    },
+    {
+     "claim": "Context: East Germany's government built it to stop its people from leaving",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin_Wall",
+     "note": ""
+    },
+    {
+     "claim": "Context: people from the two sides hugged each other",
+     "result": "ok",
+     "source": "https://www.bundesregierung.de/breg-en/service/the-day-berlin-wall-fell-in-november-1989-404490",
+     "note": ""
+    },
+    {
+     "claim": "Context and wrong choice Vienna: shared by four powers 1945 to 1955, with no wall",
+     "result": "ok",
+     "source": "https://brilliantmaps.com/allied-occupation-of-austria/",
+     "note": "\"Vienna never developed a permanent physical barrier\". Wikipedia (Allied-occupied Austria) confirms the four powers."
+    },
+    {
+     "claim": "Wrong choices Warsaw and Moscow: the wall of 1961 to 1989 divided Berlin only",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Berlin_Wall",
+     "note": ""
+    }
+   ]
+  },
+  "86a307ea13": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: September 11, 2001",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/September_11_attacks",
+     "note": ""
+    },
+    {
+     "claim": "Nineteen al-Qaeda terrorists; two airliners into the towers, one into the Pentagon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/September_11_attacks",
+     "note": "A fourth came down in Pennsylvania; the stem does not say that there were only three."
+    },
+    {
+     "claim": "Nearly 3,000 killed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/September_11_attacks",
+     "note": "2,977, not counting the hijackers."
+    },
+    {
+     "claim": "Context: Osama bin Laden led al-Qaeda and sent the men",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/September_11_attacks",
+     "note": "He approved the plot and paid for it."
+    },
+    {
+     "claim": "Context: the dead are remembered every September 11",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Patriot_Day",
+     "note": ""
+    },
+    {
+     "claim": "Context and wrong choice December 7, 1941: Pearl Harbor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+     "note": ""
+    },
+    {
+     "claim": "Context and wrong choice November 22, 1963: Kennedy killed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_F._Kennedy",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice January 28, 1986: the loss of Challenger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Space_Shuttle_Challenger_disaster",
+     "note": ""
+    }
+   ]
+  },
+  "e069b5c5c2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: most firefighters went up on foot, by the stairs",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch9.htm",
+     "note": "Climbing from about 9:07."
+    },
+    {
+     "claim": "Each tower was 110 floors high",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/World_Trade_Center_(1973%E2%80%932001)",
+     "note": ""
+    },
+    {
+     "claim": "They came within minutes",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch9.htm",
+     "note": "First companies at the North Tower at about 8:52, six minutes after it was struck."
+    },
+    {
+     "claim": "About 100 pounds of clothing, air tanks and tools each",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch9.htm",
+     "note": "\"laden with about 100 pounds of heavy protective clothing\"."
+    },
+    {
+     "claim": "Wrong choice 'by elevator, to the top'; context: most elevators had stopped",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch9.htm",
+     "note": "All 99 in the North Tower appeared to be out. A few crews found one to the 16th floor (north) or the 40th (south): \"most\" is right in both places."
+    },
+    {
+     "claim": "Wrong choice 'by helicopter'; context: helicopters could not land on the roofs",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch9.htm",
+     "note": "A pilot reported that they could not land for flames and smoke; at 9:06 the police chief forbade landing on either tower."
+    },
+    {
+     "claim": "Wrong choice 'by ladder'; context: fire trucks reach only about 100 feet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/New_York_City_Fire_Department",
+     "note": "100-foot aerial ladders; the tower ladders reach 75 or 95 feet."
+    },
+    {
+     "claim": "Context: they climbed past a steady line of people coming down",
+     "result": "ok",
+     "source": "https://govinfo.library.unt.edu/911/report/911Report_Ch9.htm",
+     "note": "\"a steady and heavy stream of descending civilians\""
+    },
+    {
+     "claim": "Context: 343 members of the department killed, its worst day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/September_11_attacks",
+     "note": "The Commission: the largest loss of life of any emergency response agency in history."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No errors. The one uncertain question needs a single added word (\"man-made\" satellite). The Katherine Johnson story rests on NASA's biography and on her own memory, and two retired engineers doubt it: keep \"She remembered him saying\" in the stem, and tell it the same way in the card."
+}

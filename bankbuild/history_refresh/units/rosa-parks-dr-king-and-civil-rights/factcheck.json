@@ -1,0 +1,466 @@
+{
+ "unit": "rosa-parks-dr-king-and-civil-rights",
+ "questions": {
+  "b40659798d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Rosa Parks, arrested on a Montgomery city bus on the evening of December 1, 1955; the driver was James F. Blake",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rosa_Parks",
+     "note": "Boarding time is given as about 5:30 or 5:45 p.m.: \"one evening\" fits both."
+    },
+    {
+     "claim": "Blake told four Black riders in one row to stand; three did, Parks refused",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/rosa-parks",
+     "note": "The Archives: \"Mrs. Parks and the other three passengers seated in that row\"."
+    },
+    {
+     "claim": "They were told to stand so that one white man could sit",
+     "result": "ok",
+     "source": "https://www.thehenryford.org/explore/stories-of-innovation/what-if/rosa-parks/",
+     "note": "\"so a white man could sit\"; Grokipedia and Wikipedia also have one man standing."
+    },
+    {
+     "claim": "A seamstress (Montgomery Fair department store) on her way home from work; the police arrested her",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/rosa-parks",
+     "note": ""
+    },
+    {
+     "claim": "Context: she sat just behind the rows kept for white people",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/rosa-parks",
+     "note": "First row behind the ten reserved front seats."
+    },
+    {
+     "claim": "Context: Alabama's lawmakers made segregation laws",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+     "note": "The suit challenged \"Alabama state statutes and Montgomery, Alabama, city ordinances\"."
+    },
+    {
+     "claim": "Quotation: \"the only tired I was, was tired of giving in\", written by Parks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rosa_Parks",
+     "note": "Rosa Parks: My Story, with Jim Haskins, 1992, p. 116. Wording exact."
+    },
+    {
+     "claim": "Wrong choice Coretta Scott King: lived in Montgomery then, a pastor's wife; not the woman on the bus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coretta_Scott_King",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Fannie Lou Hamer: worked on a Mississippi plantation until 1962",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fannie_Lou_Hamer",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Mahalia Jackson: a singer, not a Montgomery seamstress",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/I_Have_a_Dream",
+     "note": ""
+    }
+   ]
+  },
+  "866558f152": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Supreme Court ruling (Browder v. Gayle, affirmed November 13, 1956) ended separate seats on the buses",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+     "note": "The order reached Montgomery on December 20; buses were integrated the next day."
+    },
+    {
+     "claim": "Boycott called for one day, December 5, 1955; King, 26, chosen that day to lead the new association",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+     "note": ""
+    },
+    {
+     "claim": "381 days; people walked and shared cars (about 300 in the car pool)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montgomery_bus_boycott",
+     "note": "Wikipedia prints 382; the King Institute, the National Archives and Grokipedia give 381."
+    },
+    {
+     "claim": "Wrong choice 'A vote by the city's leaders': the commission refused, then appealed the ruling",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montgomery_bus_boycott",
+     "note": "A search for a city ordinance of December 1956 that opened the seats found none."
+    },
+    {
+     "claim": "Wrong choice 'A deal with the bus company': no deal ended it; the company's own try in spring 1956 was stopped by a judge",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/judge-walter-b-jones-orders-montgomery-city-lines-enforce-segregation",
+     "note": "May 9, 1956: Jones ordered the company to drop its new policy of not enforcing segregation."
+    },
+    {
+     "claim": "Wrong choice 'An order from the president': none; the end came by the court's order",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+     "note": ""
+    },
+    {
+     "claim": "Context: when the company tried to stop separating riders, the city took it to court",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/montgomery-officials-seek-injunction-against-bus-company",
+     "note": "Suit filed May 1, 1956."
+    },
+    {
+     "claim": "Context: Black women of Montgomery brought the suit",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+     "note": "Browder, McDonald, Colvin and Smith (Reese withdrew)."
+    },
+    {
+     "claim": "Context: Black riders came back in December 1956",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+     "note": ""
+    }
+   ]
+  },
+  "b0d317426b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Martin Luther King Jr., \"I have a dream\", Lincoln Memorial, August 28, 1963",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/I_Have_a_Dream",
+     "note": ""
+    },
+    {
+     "claim": "About 250,000 people; the march asked for jobs and equal rights",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom",
+     "note": "Estimates run from 200,000 to 300,000; 250,000 is the most cited."
+    },
+    {
+     "claim": "\"One of the last to speak\"",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom",
+     "note": "He was the final main speaker; Rustin and Randolph closed the event after him."
+    },
+    {
+     "claim": "His four children, not judged by the color of their skin; \"the content of their character\"",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/I_Have_a_Dream",
+     "note": ""
+    },
+    {
+     "claim": "Context: the dream part was not in the written speech; near the end he left his text",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/I_Have_a_Dream",
+     "note": ""
+    },
+    {
+     "claim": "Context: Mahalia Jackson called out \"Tell them about the dream, Martin!\" just before",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/I_Have_a_Dream",
+     "note": "Wikipedia prints \"Tell 'em\". King later said that he did not know whether he had heard her; the context claims only the order of events, which is right."
+    },
+    {
+     "claim": "Context: John Lewis, 23, spoke that day (born February 21, 1940)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Lewis",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Malcolm X: called it the \"farce on Washington\"; not a speaker",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices John Lewis and Thurgood Marshall: Lewis gave another speech, earlier; Marshall is not among the speakers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom",
+     "note": ""
+    }
+   ]
+  },
+  "66cc2e959c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Jackie Robinson; Branch Rickey, president and general manager of the Dodgers, asked him not to fight back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jackie_Robinson",
+     "note": "August 28, 1945: \"with guts enough not to fight back\"."
+    },
+    {
+     "claim": "April 1947, first base, Brooklyn (April 15, Ebbets Field)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jackie_Robinson",
+     "note": ""
+    },
+    {
+     "claim": "\"He was the first Black player in the major leagues in more than sixty years\"",
+     "result": "uncertain",
+     "source": "https://www.pbs.org/newshour/arts/mlb-reclassifies-negro-leagues-as-major-league",
+     "note": "True in the usual sense (no Black man since Moses Fleetwood Walker in 1884, https://en.wikipedia.org/wiki/Jackie_Robinson). But in December 2020 Major League Baseball ruled that seven Negro Leagues of 1920-1948 were major leagues too, and about 3,400 of their players now count as major leaguers, Satchel Paige (a wrong choice here) among them. The key stands because of Rickey, Brooklyn and April 1947. Fix: \"No Black man had played for a white major league team in more than sixty years.\""
+    },
+    {
+     "claim": "Context: \"White team owners had kept Black players out of the major leagues since the 1880s\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Baseball_color_line",
+     "note": "The exclusion and its date are right. The same 2020 ruling touches \"the major leagues\". Fix: \"White team owners had kept Black players off their teams since the 1880s.\""
+    },
+    {
+     "claim": "Context: crowds and other teams shouted insults at him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jackie_Robinson",
+     "note": "Ben Chapman's Phillies, April 22, 1947, among the worst."
+    },
+    {
+     "claim": "Context: he kept his promise",
+     "result": "ok",
+     "source": "https://sabr.org/journal/article/jackie-robinson-and-baseball-owners/",
+     "note": "Rickey freed him from it in 1949."
+    },
+    {
+     "claim": "Context: named the best new player of 1947 (first Rookie of the Year)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jackie_Robinson",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Larry Doby: July 5, 1947, Cleveland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baseball_color_line",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Satchel Paige: joined Cleveland, first game July 9, 1948",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Satchel_Paige",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Willie Mays: New York Giants, May 25, 1951",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Willie_Mays",
+     "note": ""
+    }
+   ]
+  },
+  "cbdb32bb40": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Thurgood Marshall led the lawyers in Brown v. Board of Education, decided May 17, 1954",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thurgood_Marshall",
+     "note": ""
+    },
+    {
+     "claim": "All nine justices agreed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+     "note": ""
+    },
+    {
+     "claim": "He became the first Black justice in 1967 (sworn in October 2)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"Thurgood Marshall argued 32 cases before the Supreme Court and won 29 of them\"",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+     "note": "Those are only his civil rights cases. As Solicitor General (1965-1967) he argued 19 more and won 14, so the full count is about 51 argued and 43 won. Fix: \"Thurgood Marshall argued 32 civil rights cases before the Supreme Court and won 29 of them\"."
+    },
+    {
+     "claim": "Context: President Lyndon Johnson chose him (June 13, 1967)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thurgood_Marshall",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Edward Brooke: a lawyer who became a US senator (1967-1979); never a justice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edward_Brooke",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Ralph Bunche: Nobel Peace Prize 1950 for his United Nations mediation",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ralph_Bunche",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Martin Luther King Jr.: a minister, not a lawyer or a judge",
+     "result": "ok",
+     "source": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+     "note": ""
+    }
+   ]
+  },
+  "cd726b9ee0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Ruby spent the year alone in a classroom with her teacher, Barbara Henry",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ruby_Bridges",
+     "note": "Women's History Museum: \"the only student in her class\"."
+    },
+    {
+     "claim": "Six years old, November 14, 1960, first Black child at William Frantz, New Orleans",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruby_Bridges",
+     "note": ""
+    },
+    {
+     "claim": "US marshals took her in past a shouting white crowd",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruby_Bridges",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'principal's office': only the first day",
+     "result": "ok",
+     "source": "https://www.womenshistory.org/education-resources/biographies/ruby-bridges",
+     "note": "\"her entire first day was spent in the principal's office\""
+    },
+    {
+     "claim": "Wrong choices 'at home' and 'back of a crowded classroom': she went to the school, and no other child was in her class",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ruby_Bridges",
+     "note": ""
+    },
+    {
+     "claim": "Context: a judge had ordered the schools opened (J. Skelly Wright, May 1960)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruby_Bridges",
+     "note": ""
+    },
+    {
+     "claim": "Context: most white parents took their children out; only Henry would teach her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruby_Bridges",
+     "note": "From about 570 pupils to about 30 by December."
+    }
+   ]
+  },
+  "3cd28b0ca5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the four kept their seats until closing time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greensboro_sit-ins",
+     "note": "Closing is given as 5:00 p.m. (NC DNCR) or 5:30 p.m. (Grokipedia): the key holds for both."
+    },
+    {
+     "claim": "Four Black students, small purchases, Woolworth's, Greensboro, February 1, 1960; asked for coffee; the waitress refused",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greensboro_sit-ins",
+     "note": ""
+    },
+    {
+     "claim": "The lunch counter seated only white people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greensboro_sit-ins",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'marched with signs' and 'asked shoppers to stay away': picketing and the boycott came later (from April)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greensboro_sit-ins",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'went to a judge': no lawsuit that day in any account",
+     "result": "ok",
+     "source": "https://www.dncr.nc.gov/blog/2024/01/09/sit-ins-j-79",
+     "note": ""
+    },
+    {
+     "claim": "Context: about twenty the next day, hundreds by the end of the week",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greensboro_sit-ins",
+     "note": "Over 20 on February 2; more than 300 on February 4."
+    },
+    {
+     "claim": "Context: dozens of other cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Greensboro_sit-ins",
+     "note": "More than 55 cities in 13 states."
+    },
+    {
+     "claim": "Context: the store served Black customers from July 1960",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Greensboro_sit-ins",
+     "note": "July 25, 1960."
+    }
+   ]
+  },
+  "2b1f4d79a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the act forbade turning people away from restaurants because of race (Title II)",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/civil-rights-act",
+     "note": ""
+    },
+    {
+     "claim": "Johnson signed it on July 2, 1964",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/civil-rights-act",
+     "note": ""
+    },
+    {
+     "claim": "King was at the signing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Civil_Rights_Act_of_1964",
+     "note": "He was given one of the pens."
+    },
+    {
+     "claim": "The march of August 1963 asked Congress for a strong civil rights law",
+     "result": "ok",
+     "source": "https://www.crmvet.org/docs/moworg2.pdf",
+     "note": "First demand, read in a search result: \"Comprehensive and effective civil rights legislation from the present Congress\". The King Institute's march page agrees."
+    },
+    {
+     "claim": "Wrong choice 'separate units' for Black soldiers: Truman's order of July 26, 1948",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/executive-order-9981",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'a tax to vote': the 24th Amendment (January 1964) and the Supreme Court (1966), not this act",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Twenty-fourth_Amendment_to_the_United_States_Constitution",
+     "note": "Grokipedia on the act: Title I does not cover poll taxes."
+    },
+    {
+     "claim": "Wrong choice 'holding slaves': over since 1865, as the context says",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Civil_Rights_Act_of_1964",
+     "note": "The act has no such part; the 13th Amendment did it."
+    },
+    {
+     "claim": "Context: restaurants, hotels and theaters; no large company could refuse to hire for race",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/civil-rights-act",
+     "note": "The act of 1964 set the line at 25 workers (100 in the first year). The fact sheet's \"15 workers or more\" (F30) is not the act's own number: the card must not print it."
+    },
+    {
+     "claim": "Context: the Voting Rights Act of 1965 protected the right to vote",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/voting-rights-act",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "The one error is in a context (Marshall's 32 cases are his civil rights cases only). The uncertain one is a wording point: since 2020 the Negro Leagues of 1920-1948 count officially as major leagues. For the card: F30 of the fact sheet says 15 workers, but the act as passed says 25. Its F7 to F11 (the boycott's end) held up. NPR and MLB.com could not be read; PBS carries the 2020 ruling."
+}

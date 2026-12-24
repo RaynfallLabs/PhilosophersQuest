@@ -183,3 +183,8 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `america-in-two-world-wars`: the card says in one plain line that jobs were still scarce at the
   end of the 1930s, after years of Roosevelt's programs (F10); neither the card nor a context
   says that the programs or the war ended the Depression. T5 tells why.
+- `rosa-parks-dr-king-and-civil-rights`: add the judge's ninth question as mended (the lawmakers
+  are named as the doers in the stem; the key is "Segregation"), sourced; mend F34 (a city's
+  law, not the state's).
+- `america-in-two-world-wars`: take the judge's rewrites of the victory garden and Anne Frank
+  questions. The Depression ruling above stands.
