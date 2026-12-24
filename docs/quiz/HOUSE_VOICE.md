@@ -41,11 +41,11 @@ Words per stem, by tier:
 
 | Tier | Band | Lint |
 |---|---|---|
-| 1 | 25 to 45 | warning outside the band; failure over 60 |
-| 2 | 30 to 55 | warning outside the band; failure over 70 |
-| 3 to 5 | 40 to 70 | warning outside the band; failure over 85 |
+| 1 | 25 to 45 | warning outside the band; a "very long" warning over 60 |
+| 2 | 30 to 55 | warning outside the band; a "very long" warning over 70 |
+| 3 to 5 | 40 to 70 | warning outside the band; a "very long" warning over 85 |
 
-The subject's character budget (stem plus four choices) still applies and is checked by the quizgen gates. Grammar and math are exempt from the band: their stems are short by design.
+**Length is only ever a warning** (Brandon, 2026-12-23). The bands are a guide to the house shape, not a rule; a stem that needs more words to be fair and vivid keeps them. The limit is the subject's character budget (stem plus four choices), which the quizgen gates check, because that is what has to fit on the screen. Grammar and math are exempt from the band: their stems are short by design.
 
 ## 5. Punctuation and tics
 

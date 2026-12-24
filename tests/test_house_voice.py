@@ -53,11 +53,20 @@ def test_tics_and_punctuation():
     assert 'bad_opening' in _fails('Imagine a ship sinking in minutes. What sank it?')
 
 
-def test_length_bands_and_exemptions():
+def _warns(stem, subject='history', tier=2):
+    return [r.split('(')[0] for r in lint_stem(stem, subject, tier)[1]]
+
+
+def test_length_is_only_ever_a_warning():
+    """Brandon, 2026-12-23: a stem's word count is a warning, never a failure
+    (the old 60 / 70 / 85-word cap was never his rule). The character budget,
+    checked by the quizgen gates, is what has to fit on the screen."""
     long = ' '.join(['word'] * 90) + ' and what?'
-    assert 'too_long' in _fails(long, 'history', 3)
+    assert 'too_long' not in _fails(long, 'history', 3)
+    assert 'too_long' in _warns(long, 'history', 3)
+    assert 'too_long' in _warns(' '.join(['word'] * 63) + ' and what?', 'geography', 1)
     assert lint_stem(long, 'math', 3) == ([], [])
-    assert 'too_long' not in _fails(long, 'grammar', 3)
+    assert 'too_long' not in _fails(long, 'grammar', 3) + _warns(long, 'grammar', 3)
 
 
 def test_no_bank_breaks_the_voice_more_than_it_did():

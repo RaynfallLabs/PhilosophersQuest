@@ -8,6 +8,11 @@ rule names, is what `stage check` runs on every new or changed question.
 Quoted text (between quotation marks) is never linted: a stem's example
 sentences, titles and famous lines keep their own words. Math is exempt;
 grammar is exempt from the length band and the closer length.
+
+A stem's length is only ever a warning (Brandon, 2026-12-23: the old hard
+cap of 60 / 70 / 85 words was never his rule). What a screen can hold is
+the subject's character budget (stem plus four choices), checked by the
+quizgen gates.
 """
 from __future__ import annotations
 
@@ -17,7 +22,7 @@ import sys
 EXEMPT = frozenset({'math'})
 NO_BAND = frozenset({'grammar'})
 
-# (warn below, warn above, fail above) words per tier
+# (warn below, warn above, warn 'very long' above) words per tier: warnings only
 BANDS = {1: (25, 45, 60), 2: (30, 55, 70), 3: (40, 70, 85), 4: (40, 70, 85), 5: (40, 70, 85)}
 CLOSER_WARN, CLOSER_FAIL = 20, 30
 
@@ -100,7 +105,7 @@ def lint_stem(stem: str, subject: str, tier: int) -> tuple[list[str], list[str]]
     if subject not in NO_BAND:
         lo, hi, cap = BANDS.get(int(tier or 1), BANDS[3])
         if n > cap:
-            fails.append(f'too_long({n}>{cap})')
+            warns.append(f'too_long({n}>{cap})')
         elif n > hi:
             warns.append(f'long({n}>{hi})')
         elif n < lo:

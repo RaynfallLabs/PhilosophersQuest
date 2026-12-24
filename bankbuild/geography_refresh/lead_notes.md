@@ -1696,3 +1696,8 @@ stays the place. T4 stays about 72% US ("keep it").
   again serially as CI runs it (16.5 minutes). Report for Brandon written
   (GEOGRAPHY_REFRESH_REPORT_2026_12_23.md, in the worktree root; a copy in
   the side-session notes folder). Merge, bump, tag and push wait for him.
+- Brandon, 2026-12-23: the 60 / 70 / 85-word stem cap was never his rule
+  (the October voice pass wrote it). "Make it a warning": the voice lint
+  now only warns on length, never fails; HOUSE_VOICE §4 says so; the
+  ratchet baseline drops philosophy 23 -> 0 and science 1 -> 0 (all theirs
+  were length). The Outer Banks stem stays at 58 words (no fact was lost).
