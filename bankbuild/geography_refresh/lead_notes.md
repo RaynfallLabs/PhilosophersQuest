@@ -1692,3 +1692,7 @@ stays the place. T4 stays about 72% US ("keep it").
   house-voice ratchet found one T1 stem over the 60-word cap (the Outer
   Banks, 63 words). "as the sea crept closer" cut (10ff2d3274 ->
   6ae79b2956); b904 repacked, gated 3/3, scored, saved; bank rebuilt.
+- Full suite after the fix: 12,088 passed, 12 skipped, in parallel and
+  again serially as CI runs it (16.5 minutes). Report for Brandon written
+  (GEOGRAPHY_REFRESH_REPORT_2026_12_23.md, in the worktree root; a copy in
+  the side-session notes folder). Merge, bump, tag and push wait for him.
