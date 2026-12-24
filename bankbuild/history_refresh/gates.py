@@ -36,8 +36,8 @@ Some of stage's checks are information only, a warning or a flag here:
     the ship sweep adds history to anti_rote.GRADE_ALIGNED_LOW_TIERS, this
     file treats a T1-T2 anti_rote hit as information.
 This file adds one gate of its own: a plain DATE as the key is allowed only for
-an event on config.json's `anchor_dates` list (provisional until Brandon
-rules); any other bare year, decade or century keyed is a FAIL at T1-T5 unless
+an event on config.json's `anchor_dates` list (Brandon's ruling,
+2026-12-24); any other bare year, decade or century keyed is a FAIL at T1-T5 unless
 the question is an ORDER question (its strand is `evidence`), which is a FLAG.
 `bankbuild/tellgate.py` adds its telegraph patterns as FLAGS for the
 adversarial judge to confirm or clear (PIPELINE section 6), never as failures.
@@ -77,12 +77,17 @@ DATE_KEY = re.compile(r"^(?:[Ii]n |[Oo]n |[Aa]bout |[Aa]round |[Ff]rom )?(?:(?:[
                       r"(?:(?: to |-)\d{2,4})?(?: (?:BC|AD))?$")
 
 
+def _years(text: str) -> set[str]:
+    """The years in a date, the day of the month left out ('September 11, 2001' -> 2001)."""
+    return set(re.findall(r'\b\d{2,4}\b', re.sub(r'\b[A-Z][a-z]+ \d{1,2}, ', '', text)))
+
+
 def anchor_years() -> set[str]:
     """Every year named in config.json's anchor_dates."""
     from bankbuild.history_refresh.common import HERE, read_json
     cfg = read_json(HERE / 'config.json', {}) or {}
     rows = [r for k, v in (cfg.get('anchor_dates') or {}).items() if k != 'note' for r in v]
-    return {y for r in rows for y in re.findall(r'\b\d{2,4}\b', r)}
+    return {y for r in rows for y in _years(r)}
 
 
 def date_key(q: dict, anchors: set[str]) -> tuple[str, str] | None:
@@ -90,7 +95,7 @@ def date_key(q: dict, anchors: set[str]) -> tuple[str, str] | None:
     a = str(q.get('answer', '')).strip()
     if not DATE_KEY.match(a):
         return None
-    if set(re.findall(r'\b\d{2,4}\b', a)) & anchors:
+    if _years(a) & anchors:
         return ('flag', f'date_key: "{a}" is an anchor date (keyed once in the whole bank; choices far apart)')
     if q.get('strand') == 'evidence':
         return ('flag', f'date_key: "{a}" is a date but not an anchor; fine only as an order or age question')

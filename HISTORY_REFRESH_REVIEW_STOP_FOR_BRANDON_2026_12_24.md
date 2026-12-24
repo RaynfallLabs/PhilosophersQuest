@@ -1,5 +1,7 @@
 # HISTORY REFRESH: STOP FOR BRANDON (map, unit list and 5-unit pilot), 2026-12-24
 
+**ANSWERED by Brandon on 2026-12-24.** His rulings are in `bankbuild/history_refresh/config.json` and `lead_notes.md`; the approved unit list is `bankbuild/history_refresh/unit_list.md`. The page below is as he read it.
+
 ## What I understood
 
 The ask, from the session that started this one: rebuild the history bank grade-aligned, the way science (v3.7.0), philosophy (v3.8.0), animal (v3.9.0) and geography (v3.10.0) were rebuilt. History is the question asked when the hero puts on a ring, an amulet or another accessory. Tier = school grade (T1 5th ... T5 9th). One-tier units come from a grade-by-grade curriculum map, and every unit has a teaching card from which a cold reader can answer every question. The task was to draft the map, the unit list and a small pilot, then stop and ask you. **The full build has not begun.**

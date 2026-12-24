@@ -170,7 +170,7 @@
   "California's standards date from 1998. Some of their words are out of date (an Aryan \"invasion\"; nothing on the killing of California's Native people): the lines say so where it matters. California's 2016 Framework was not read.",
   "Facts no source above states (tolls, dates, firsts, sizes) come from general knowledge and were not each looked up. A unit writer must check every one, as the pipeline requires. Tolls are given as ranges on purpose.",
   "Left out because no source read here asks most US students for it by Grade 9: Southeast Asia and the Khmer (Massachusetts 7.T3 only), Australia and the Pacific before Cook, Canada after 1763, and the Texas-only parts of the TEKS.",
-  "The story stops at 11 September 2001, as the config provides. TEKS 5.5B, US 2B and US 11A go on to 2008: they are cited for what comes before."
+  "The story runs through 2016 by Brandon's ruling of 2026-12-24 (G9.63 and G9.64). TEKS 5.5B, US 2B and US 11A reach to 2008; no standard read here goes further."
  ],
  "grades": {
   "5": {
@@ -889,7 +889,7 @@
       "TEKS 3.11A-B",
       "TEKS 5.5A-C"
      ],
-     "placement_note": "First taught: Grade 3 for Todd Beamer (TEKS 3.11A-B), Grade 5 for the rest (TEKS 5.5A-C, which goes on to the 2008 election; this bank stops at 2001). No other source teaches it by Grade 5. The Cold War in depth starts at G9.39.",
+     "placement_note": "First taught: Grade 3 for Todd Beamer (TEKS 3.11A-B), Grade 5 for the rest (TEKS 5.5A-C, which goes on to the 2008 election; this bank stops at September 11 here; the years after are G9.63 and G9.64). No other source teaches it by Grade 5. The Cold War in depth starts at G9.39.",
      "lane_note": "Geography T5 owns Berlin and borders by place. History keeps the days and the people.",
      "stance": "STANCE: the Cold War as freedom against tyranny"
     }
@@ -3257,7 +3257,7 @@
      ],
      "placement_note": "TEKS US 16 and CA 11.6 at Grade 11; Core Knowledge at Grade 7; TEKS WHS 11 for the world.",
      "lane_note": "Economics owns the causes and the cures as reasoning (Keynes, Mises, the Fed). Geography the Dust Bowl. History keeps the hardship, the programs and the fights over them.",
-     "stance": "OPEN: whether the New Deal shortened the Depression or lengthened it"
+     "stance": "STANCE: (Brandon, 2026-12-24) the New Deal did not end the Depression and left lasting costs; the findings attributed, the other side given one fair sentence"
     },
     {
      "id": "G9.27",
@@ -3833,7 +3833,7 @@
       "CA HSS-10.10.1-2",
       "MA WHII.T7.1"
      ],
-     "placement_note": "TEKS WHS 21D names the Balkans and Rwanda; MA WHII.T7. High school in both. Darfur, which the same standard names, falls after this bank's end in 2001.",
+     "placement_note": "TEKS WHS 21D names the Balkans and Rwanda; MA WHII.T7. High school in both. Darfur, which the same standard names, is left out.",
      "lane_note": "Philosophy why bystanders stand by. History keeps the killers, the warnings and the verdicts.",
      "stance": "STANCE: genocide, with the men who ordered it named"
     },
@@ -3870,9 +3870,35 @@
       "MA WHII.T7.2",
       "TEKS 5.5B"
      ],
-     "placement_note": "TEKS WHS 14 and US 11A at high school; Texas also names the War on Terror at Grade 5 (TEKS 5.5B; G5.44). The config's story stops on this day (provisional): the wars after it are named and not judged.",
+     "placement_note": "TEKS WHS 14 and US 11A at high school; Texas also names the War on Terror at Grade 5 (TEKS 5.5B; G5.44).",
      "lane_note": "Theology owns Islam, which al-Qaeda did not speak for. History keeps the men who planned it, the day and those who helped.",
-     "stance": "STANCE: mass murder, with bin Laden and al-Qaeda named; the wars that followed are outside this bank"
+     "stance": "STANCE: mass murder, with bin Laden and al-Qaeda named"
+    },
+    {
+     "id": "G9.63",
+     "us": true,
+     "era": "2001-2008",
+     "text": "After September 11: the war in Afghanistan from October 2001; the Patriot Act and the Department of Homeland Security; the invasion of Iraq in March 2003 under George W. Bush, Saddam Hussein's fall and trial, the weapons that were not found, and the long fight after; Hurricane Katrina, 2005; cheap money, bad home loans and the crash of September 2008: Lehman Brothers, and the 700 billion dollars Congress voted for the banks.",
+     "standards": [
+      "TEKS US 2B",
+      "TEKS US 11A",
+      "TEKS 5.5B"
+     ],
+     "placement_note": "TEKS US 2B and 11A go on to these years at high school. In this bank by Brandon's ruling of 2026-12-24 (the story goes through 2016).",
+     "lane_note": "Economics owns why the bubble burst. History keeps who decided, what happened and what was found.",
+     "stance": "OPEN: whether the Iraq War was right (both cases attributed, no verdict); that no stockpiles were found is a fact"
+    },
+    {
+     "id": "G9.64",
+     "us": true,
+     "era": "2008-2016",
+     "text": "The Obama years: the first Black president, elected in November 2008; the stimulus of 2009; the Affordable Care Act, passed in March 2010 without one Republican vote, its order to buy insurance, the promise 'if you like your plan, you can keep it', the canceled policies and failed website of 2013, and the Supreme Court cases; diversity made a government-wide program by Executive Order 13583, 2011; DACA and rule by order, and what the courts struck down or stopped; the tax agency's extra scrutiny of Tea Party groups and its apology; the seizure of the Associated Press's phone records; the national debt, from about 11 trillion dollars to about 20; the raid that killed Osama bin Laden, May 2011; Syria and the Islamic State; the FBI's 2016 inquiry into the Trump campaign and the errors in its warrant applications; the election of November 2016.",
+     "standards": [
+      "TEKS US 11A"
+     ],
+     "placement_note": "Past where the standards reach. In this bank by Brandon's ruling of 2026-12-24.",
+     "lane_note": "Economics owns insurance and debt as reasoning; philosophy the argument over identity. History keeps the laws, the orders, the votes, the rulings and the inquiries.",
+     "stance": "STANCE: (Brandon, 2026-12-24; moral_vision 3.12) told critically by the record; every judgement attributed to a named critic; what an inquiry did not find is said too"
     }
    ]
   }

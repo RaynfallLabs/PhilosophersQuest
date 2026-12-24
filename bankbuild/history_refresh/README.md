@@ -6,9 +6,10 @@ school grade (T1 = 5th grade ... T5 = 9th grade), to replace the 4,546-question
 story-ladder bank of 759 topics. The template is `bankbuild/PIPELINE.md` 17 to
 17.3; the scripts are forked from `bankbuild/geography_refresh/`.
 
-**STATUS: PILOT. The full build waits for Brandon's answers** to the decisions in
-`HISTORY_REFRESH_REVIEW_STOP_FOR_BRANDON_2026_12_24.md` (worktree root). The
-`provisional_rulings` in `config.json` are the lead's recommendations.
+**STATUS: FULL BUILD, started 2026-12-24** on Brandon's answers to the pilot stop
+(`HISTORY_REFRESH_REVIEW_STOP_FOR_BRANDON_2026_12_24.md`, worktree root). His rulings
+are in `config.json` `rulings` and `lead_notes.md`; the approved unit list (128 units)
+is `unit_list.md`.
 
 ## What is different from geography
 - **The map's lines are topics of their age** (the American Revolution, Ancient
@@ -25,7 +26,8 @@ story-ladder bank of 759 topics. The template is `bankbuild/PIPELINE.md` 17 to
   asks it; the judge checks for a missing core fact.
 - **Who did it**: the doer named in the active voice is a judged axis.
 - **Stance** is the heaviest of any bank (config `framing`): STANCE units lean in
-  the key, OPEN units key no verdict.
+  the key, OPEN units key no verdict. Two rulings are new: the
+  New Deal and 2009-2016 (moral_vision 3.11, 3.12).
 - **Shared core facts** (`twin`): a bedrock fact another bank also asks may be
   asked from the deed's side, at most two a unit, approved by the lead.
 - **The character budget fails** (stem plus four choices); a word count never does.

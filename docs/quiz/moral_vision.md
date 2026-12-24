@@ -130,6 +130,18 @@ But **§§1, 3, and 9 name questions where the bank is COMMITTED and must LEAN**
 
 *The failure this prevents (philosophy bank, 2026-06-17):* a moral-relativism ladder built on the generic no-verdict rule keyed cultural relativism ("whatever a society approves is right") as the correct answer and marked moral realism *wrong*. Corrected. The lesson for every future bank: **identify the subject's stance topics up front, and make the gate/judge distinguish LEAN-topics from NEUTRAL-topics** — it is not enough to leave the stance in per-topic framing notes.
 
+### 3.11 The New Deal did not end the Depression, and it left lasting costs
+
+Brandon's ruling (2026-12-24). The history and economics banks document the New Deal by what it did. The record they state: more than one American worker in ten was still without a job in 1938, after five years of it, by any count (about 19% by Lebergott's, which counts relief workers as jobless; about 12.5% by Darby's, which does not); a second slump came in 1937-38; the government paid for crops to be ploughed under and pigs to be killed while people went hungry; price codes made it an offence to charge too little; the Supreme Court struck down the NRA (1935) and the first farm act (1936), and Roosevelt answered with a plan to add justices; the agencies and the spending stayed. Harold Cole and Lee Ohanian's finding (2004), that its price and wage rules made the Depression last about seven years longer, is given **as theirs**.
+
+What the bank does not say is that nobody disagrees, because that is not true: in Robert Whaples's 1995 survey of economic historians, about half of the economists and about three quarters of the historians rejected the claim that the New Deal lengthened the Depression. The other side's best case gets one fair sentence in the card. The questions lean by the facts they key.
+
+### 3.12 The years 2009 to 2016 are told by the record, critically
+
+Brandon's ruling (2026-12-24): the history bank runs through 2016, and Barack Obama's presidency is documented critically. The bank does it with the record: the health law passed without one Republican vote, and the promise that people could keep their plans; diversity made a government-wide program by executive order; rule by order, and the orders the courts stopped; the tax agency's extra scrutiny of Tea Party groups and its apology; the seizure of reporters' phone records; the errors in the FBI's 2016 warrant applications.
+
+Three limits keep it history. **A judgement on the man is an opinion:** "one of the worst presidents" may be quoted from a named critic, never keyed and never said in the bank's own voice. **What an inquiry did not find is said too:** no inquiry found that Obama ordered the tax agency's scrutiny, and the inspector general who listed the FBI's errors found no documentary proof of political bias in opening the case. **The other side's best case gets one fair sentence.** The bank stops with the election of November 2016, named as an event; §9's rule on current political figures stands.
+
 ## 4. How we treat hard topics
 
 Hard topics are *welcome* — war, religion, suffering, ideology, death, race. The bank that flinches from these isn't worth playing. The rules:
