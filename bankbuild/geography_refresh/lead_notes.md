@@ -1546,3 +1546,9 @@ stays the place. T4 stays about 72% US ("keep it").
   foreign workers, Türkiye (Syria's refugees; T3 the-middle-east keys
   Türkiye by Ararat, two facts). Judge of first-nations, world-mapped and
   why-people-move launched; why-people-move's fact-check waits for a slot.
+- **T2 pick** (pick_T2.json): 30 out, 200 kept (places 50, land 50,
+  climate 30, people 45, maps 25); no unit under 6 (people-change-the-land at
+  6). Overlaps removed: the Angel of Independence (Lake Texcoco keeps
+  Mexico City's sinking), Sucre, Bogotá's tierra fría, Yakutsk, the Panama
+  hat. Unsure drops accepted: the Haarlemmermeer (so T5 remaking is free of
+  that hand-over), Perth, Mount Roraima, Tbilisi, the Sognefjord, Guyana.
