@@ -1,0 +1,195 @@
+{
+ "unit": "remaking-land-and-water",
+ "questions": {
+  "da50577c3f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says Flevoland 'lies almost wholly on land drained in the 1950s and 1960s', but the province also holds the Noordoostpolder, which fell dry in 1942 (the writer's own F5) and makes roughly a third of its land. The decade span is wrong as written.",
+     "fix": "Context: 'Flevoland, the twelfth and newest province, lies almost wholly on the old sea floor, drained between 1942 and 1968, and its capital, Lelystad, bears Lely's name; ...'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context calls Utrecht 'the smallest, inland'. It is the smallest by total area (Flevoland's land area may be smaller), and its northern edge at Bunschoten-Spakenburg was a Zuiderzee fishing town, so 'inland' is loose.",
+     "fix": "'... and Utrecht, the smallest province by total area, lies in the middle of the country.' (or drop 'the smallest')"
+    }
+   ]
+  },
+  "349f290a64": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Which sea arm does it guard?' 'Sea arm' is a Dutch calque; 'arm of the sea' or 'estuary' reads more naturally to a 9th grader.",
+     "fix": "'Which arm of the sea does it guard?'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two near-twin choices (the Oosterschelde, the Westerschelde) invite a guess between the pair. Both are real Delta waters and the context explains the Westerschelde, so it stands.",
+     "fix": "None needed; optional: the context gives 'the Oosterschelde (Eastern Scheldt)' once, as the naming rule does for a familiar English form (choices stay plain)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem credits only 'fishermen'; F11 says fishermen and environmentalists protested the closed dam.",
+     "fix": "'but fishermen and others fought for the oyster and mussel beds'"
+    }
+   ]
+  },
+  "0686a0a8f9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Angel Falls is a dead choice for anyone who met T1 natural-wonders-of-the-world: that question teaches it as one unbroken plunge from a table mountain in Venezuela, so 'a chain of 18 waterfalls' on the Paraná between Brazil and Paraguay rules it out. With Iguazu also known to T2 players as a living sight, only two choices stay live.",
+     "fix": "Replace Angel Falls with a falls a T1-T2 student cannot place or rule out and that still pours, e.g. 'Tequendama Falls' (Colombia, on the Bogota River; source it). Avoid any falls drowned by another dam (Urubupunga, Salto Grande), which a knowing student could defend."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The context hands over T1 natural-wonders' Venezuela key whole: 'Angel Falls, the tallest unbroken fall on Earth, leap from a table mountain in Venezuela' is that question's hook and answer (kept in pick_T1).",
+     "fix": "Drop the Angel Falls clause with the choice; if Angel Falls stays as a choice, say nothing of its country or its height. (Kaieteur's 'in Guyana' is safe only because T2 regions-of-the-world's Guyana question was dropped in pick_T2; trim it if that question returns.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'close to nine tenths of Paraguay's power': F18 is 88 per cent of the electricity Paraguay consumes; 'power' can be read as all energy.",
+     "fix": "'close to nine tenths of Paraguay's electricity'"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The US form of 'Guaíra Falls' (vs Sete Quedas, Salto del Guairá) is not checked in the GNS in the fact sheet.",
+     "fix": "Check the GNS form and list it for Brandon's report; keep the choices unbracketed."
+    }
+   ]
+  },
+  "571779705e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The clause 'it supplies about seven tenths of all the fresh water the country uses' rules out Egypt and Sudan for any student who knows they live on the Nile (a T1 fact; the context itself says so). Sudan is weak twice over: its Sahara is in the north and its big cities are inland, so 'carry water north ... to one country's coastal cities' fits it badly. That leaves Libya against Algeria.",
+     "fix": "Move the seven-tenths share to the context. Replace Sudan with Tunisia (northern coastal cities with the Sahara behind them; T5 regions-at-world-scale keys Tunisia, but only as a wrong choice here, which the lead's guideline allows). Egypt stays live once the share is gone (its Western Desert lies over the same aquifer)."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'NATO bombed its pipe works at Brega in 2011' gives one side's act with no stated reason; NATO said forces were using the site militarily. A war event also drifts into history's lane.",
+     "fix": "'War since 2011 and neglect have left parts of it broken or unfinished.' (F23), or attribute NATO's stated reason if kept."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'draws on the Nubian Sandstone Aquifer System to supply Tripoli, Benghazi and Sirte': the western wellfields that feed Tripoli tap other basins (Fezzan); F21 is broad.",
+     "fix": "'draws mainly on the Nubian Sandstone Aquifer System ...' (fact-checker to confirm)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Its water is not being replaced' restates T3 maps-that-show-change's fossil-groundwater lesson (Wadi as Sirhan) on another place. Allowed at a higher tier; the context only.",
+     "fix": "Keep it in the context; do not add 'stored in rainier times long ago' to the stem."
+    }
+   ]
+  },
+  "05c4ea74ec": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'the Yangtze' is partly true by the description a 9th grader meets (and the unit's own scope uses): the South-North Water Transfer carries water 'from the Yangtze' to the north, and the Han is a Yangtze tributary inside its basin. A student who knows the textbook fact is marked wrong on a technicality, while the precise key (the Han) is detail few would meet.",
+     "fix": "Swap 'the Yangtze' for 'the Wei' (F29: the Yellow River's largest tributary, past Xi'an), so no choice is the river the scheme is loosely said to tap; the context then teaches that the Han joins the Yangtze at Wuhan, so the water comes from the Yangtze's basin. Choices: the Han, the Wei, the Huai, the Pearl."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'the Han' alone may read as Seoul's Han River (T3 japan-and-korea and T4 borders contexts teach it), which could make the key look misplaced in a Chinese question.",
+     "fix": "Context: 'the Han of central China, the longest tributary of the Yangtze ...'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context 'the central canal crosses the Huai's basin on its way north' is not in the fact sheet (F29 gives only the Huai's course).",
+     "fix": "Source it or write 'the Huai flows east between the Yellow River and the Yangtze'."
+    }
+   ]
+  },
+  "ec3f99288a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Restatement and a shared root: the stem is wholly about ploughing grasslands that had never been farmed (300,000 sent to plough them), and the key 'the Virgin Lands' is the only choice about land, 'virgin' meaning untouched; 'grasslands' and 'Lands' echo. The Corn Campaign, the Great Break and the Seven-Year Plan name no land, so a student who does not know the name can still pick it.",
+     "fix": "Ask the land's name, with land names round it: end the stem 'The newly ploughed grasslands gave the campaign its name. What were they called?' Choices: 'the Virgin Lands', 'the Wild Fields', 'the Hungry Steppe', 'the Kuban' (F33 sources the first two; source the Kuban as southern Russia's grain country). 'Wild' pulls like 'virgin', so the semantic clue no longer decides. Keep 'virgin', 'new' and 'never ploughed' out of the stem. Lead to weigh 'Steppe' in a wrong choice beside T1's steppe key (this stem never calls Kazakhstan's grassland steppe)."
+    },
+    {
+     "axis": "hook",
+     "severity": "low",
+     "what": "As written the key is a campaign's name (an event), not a place; the lead allowed 'the Virgin Lands' as a key, which reads best as the land's own name.",
+     "fix": "The re-ask above makes it the region's name; strand 'land' then fits."
+    }
+   ]
+  },
+  "dfcdd8aa55": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'... all stand on it' (it = the built land, but the nearest noun is 'the sea'); 'stopped selling it any' is colloquial.",
+     "fix": "'Changi Airport, the towers around Marina Bay and Jurong Island ... all stand on that new land. The country bought so much sand that several countries of the region stopped selling it sand.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'About a twentieth' is the weakest choice after a stem listing an airport, a downtown and a seven-islet island; still live for a student with no sense of Singapore's size.",
+     "fix": "Optional: 'About a tenth'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context 'since 2016 Singapore has also been diking a polder' is ongoing; F36 (Grokipedia only) says the Tekong polder was finished in September 2025.",
+     "fix": "'and since 2016 Singapore has diked a polder, dry land behind walls, off Tekong ...'"
+    }
+   ]
+  },
+  "6a12cfa4fe": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Logical reply: the stem names Iceland, and the bank already teaches Iceland's boiling springs (T2 northern-and-eastern-europe keys Iceland by Geysir and Strokkur) and its rift (T5 where-the-earth-shakes: Thingvellir, Silfra). 'Heat from deep underground' is the famous association; dams, tankers and peat lose to it without the heating fact being known. The key is also a heat source, not a place (Wonder Pattern).",
+     "fix": "Re-key to the place and keep the hook: 'In one northern capital, water that has already warmed the houses runs on through pipes beneath the streets and pavements, keeping them clear of snow and ice. At least nine homes in ten across the country are kept warm by such water, and it also fills more than a hundred outdoor swimming pools. Which capital is it?' Choices: Reykjavík, Oslo, Helsinki, Copenhagen. Say nothing of where the heat comes from (the context teaches the hot rock below). Fact-check that no wrong choice fits: Helsinki and Copenhagen heat most city homes by piped hot water, so the 'across the country' clause must exclude them. Strand becomes places."
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The framing note says every work is told with its gains and its costs; this is the one item with gains only.",
+     "fix": "Add one plain, sourced cost to the context (for example the sulphur smell from geothermal plants, or small earthquakes set off when spent water is pumped back underground at Hellisheiði), with no alarm."
+    }
+   ]
+  },
+  "3a84ab9c8c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "T2 people-change-the-land's Gatun Lake context teaches that the locks fill 'by gravity with no pumps', which weakens the pumps choice for a T2-taught student (it speaks of the old locks, so the choice still stands).",
+     "fix": "None needed."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Nine questions on nine different works; no answer keyed twice; no latitude or longitude number; Taiwan named nowhere; no singular they; 'the Huang He (Yellow River)' written BGN-first and no bracketed choice. The steered keys are respected: Iceland, Singapore, the Netherlands, Kazakhstan, Paraguay, Panama and Rotterdam are not keyed; the Yangtze's T1 fact (Asia's longest, Shanghai) and the Huang He's T3 fact (the Ordos loop) are not given; Iguazu's countries (T2) are not given; Gatun Lake is 'the lake at its heart'. The one hand-over found is the Angel Falls context (T1 natural-wonders' Venezuela). No other bank keys any of these works (Afsluitdijk, Delta Works, Itaipu, Guaira, Great Man-Made River, South-North Water Transfer, Virgin Lands, Singapore's reclamation, Iceland's heating, the Panama locks' basins: grepped). STANCE holds: Mao's remark is attributed ('is reported to have remarked') and the transfer is told with the 330,000 moved and its critics' costs; the Virgin Lands with the record harvest, then the worn-out soil and dust storms; each work has its cost except Iceland's (see its note). 'Dutch dikes' and 'the North Sea' in the Oosterschelde and Flevoland stems restate T1 living-with-the-land's Netherlands key; let stand by the lead's precedent for higher tiers. Scope gaps: the Maeslantkering, the Thames Barrier, Venice's MOSE and Kansai Airport are unkeyed, so the 'other sea gates' strand of the scope is missing; if a question is dropped, MOSE (F16: 78 gates on the floor of the lagoon's three inlets, first raised in 2020) or the Thames Barrier (F15) keyed by a place other than Venice or the Thames would fill it. Strand mix is land 5, places 2, people 2 against the plan's 6/1/2 (the Iceland re-key would make places 3): close enough, the lead to weigh."
+}

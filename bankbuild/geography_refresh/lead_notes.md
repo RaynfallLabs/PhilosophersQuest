@@ -1567,3 +1567,9 @@ stays the place. T4 stays about 72% US ("keep it").
   Canyon stands out among obscure canyons, weak lures for Ravenstein and
   Qatar, "millions emigrated" rules out Iceland, Ellis Island too easy for
   T5. pick:T3 launched in the freed slot.
+- Remaking judge (3 ok, 6 revise, 7 medium): Flevoland's drainage dates;
+  Angel Falls a dead lure and its context hands over T1's Venezuela key;
+  Libya's "seven tenths of its fresh water" rules out Egypt and Sudan;
+  "the Yangtze" partly true for the transfer; Virgin Lands key the only
+  choice naming land; Iceland's heat follows from T2's geysers. Fact-check
+  launched.
