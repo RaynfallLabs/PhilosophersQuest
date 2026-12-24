@@ -1,0 +1,447 @@
+{
+ "unit": "chinas-first-dynasties",
+ "questions": {
+  "457fadb8b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in the legend Yu passed his own door three times and did not go in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yu_the_Great",
+     "note": "Also Mencius 3A.4 (三過其門而不入) and Shiji 2 (過家門不敢入)."
+    },
+    {
+     "claim": "The work took thirteen years",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷002",
+     "note": "Sima Qian: 居外十三年. Mencius says eight years and is the one who gives the 'three times'; the popular story joins the two, and Grokipedia and Wikipedia both give thirteen. The key is the same in every version."
+    },
+    {
+     "claim": "Yu cut channels to lead the floods to the sea; his father Gun used banks of earth and failed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yu_the_Great",
+     "note": "Gun: 'earthen dikes to block the rivers'. Yu: dredged and channeled the water to the sea."
+    },
+    {
+     "claim": "Wrong choices: he slept a night, moved his family, took his brothers to dig",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yu_the_Great",
+     "note": "On all three passes he refused to enter; no source has the other three."
+    },
+    {
+     "claim": "Context: he would not rest while the flood left other people without homes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yu_the_Great",
+     "note": "Third pass: the flood was making countless people homeless and he 'could not rest'."
+    },
+    {
+     "claim": "Context: he became king, and his family, the Xia, was said to be China's first dynasty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yu_the_Great",
+     "note": "'traditionally considered China's first dynasty'"
+    },
+    {
+     "claim": "Context: first written down more than a thousand years after its time; nothing proves that Yu was real",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yu_the_Great",
+     "note": "The first vessels that name him are Western Zhou (the Bin Gong xu, 9th century BC), against a traditional date near 2100 to 2000 BC. No find attests him as a man (Grokipedia agrees)."
+    }
+   ]
+  },
+  "db928a1e4a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the bone or shell was heated and the cracks were read",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oracle_bone",
+     "note": ""
+    },
+    {
+     "claim": "The Shang ruled northern China more than 3,000 years ago (about 1600 to 1046 BC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shang_dynasty",
+     "note": ""
+    },
+    {
+     "claim": "Ox shoulder bone or turtle belly shell, scraped smooth; asked about battles and harvests",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone",
+     "note": "'sawing, scraping, smoothing, and even polishing'"
+    },
+    {
+     "claim": "Wrong choices: throwing it, reading smoke, reading stains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone",
+     "note": "No source gives any of these for the Shang bones; the answer was in the cracks."
+    },
+    {
+     "claim": "Context: he pressed a hot rod into small pits cut in the back of the bone",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone",
+     "note": "The pits and the heat are certain; the tool is not. Wikipedia: 'The nature of this heat source is still a matter of debate.' Grokipedia gives 'a heated metal rod or firebrand', JSTOR Daily 'hot brands'. A National Museums Scotland test (seen in a search extract only) found copper only where the heat was applied, which favors a metal tool. Fix: 'He pressed a hot rod or a burning stick into small pits cut in the back of the bone until it cracked on the front'."
+    },
+    {
+     "claim": "Context: the king or his diviner read the cracks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oracle_bone",
+     "note": ""
+    },
+    {
+     "claim": "Context: many of the questions went to the king's dead ancestors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone",
+     "note": "'often directed at ancestors', also at powers of nature and at Di"
+    },
+    {
+     "claim": "Context: one set asks which ancestor was giving King Wu Ding a toothache",
+     "result": "ok",
+     "source": "https://isaw.nyu.edu/publications/newsletters/023/late-shang-health",
+     "note": "'a series of divinations seeking to identify which ancestor was causing King Wu Ding's \"sick tooth\"'"
+    }
+   ]
+  },
+  "49762022af": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most of the writing records questions that the kings asked the spirits",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone_script",
+     "note": "Mainly the results of divinations for the late Shang royal family."
+    },
+    {
+     "claim": "Farmers near Anyang dug the bones up; they were sold as 'dragon bones' and ground up as medicine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone",
+     "note": "Villagers digging in the fields in the 19th century; Grokipedia: many were 'ground into medicine'."
+    },
+    {
+     "claim": "Wang Yirong saw in 1899 that the marks were writing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oracle_bone",
+     "note": "The draft rightly leaves out the malaria story and does not say 'the first'."
+    },
+    {
+     "claim": "The oldest Chinese writing known",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone_script",
+     "note": "'the oldest attested form of written Chinese'; older marks on pots have not been shown to be linked to it"
+    },
+    {
+     "claim": "Wrong choices: taxes, laws, burial songs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone_script",
+     "note": "Some bones note tribute, but 'most of it' rules that out; no laws or songs."
+    },
+    {
+     "claim": "Context: asked about rain, war and sickness; the questions were cut into the bones",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone",
+     "note": ""
+    },
+    {
+     "claim": "Context: today's Chinese characters grew out of these signs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oracle_bone_script",
+     "note": "'direct ancestor' of the Chinese family of scripts"
+    }
+   ]
+  },
+  "f31b583f8f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the vessels were made for offering food and wine to dead ancestors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chinese_ritual_bronzes",
+     "note": "'ritual offerings of food and drink to his or their ancestors and other deities or spirits'"
+    },
+    {
+     "claim": "Bronze poured into clay molds; patterns and masks with staring eyes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Taotie",
+     "note": "Piece-mold casting (Chinese ritual bronzes page); the taotie mask has 'a pair of raised eyes'."
+    },
+    {
+     "claim": "The heaviest one ever found weighs more than 1,800 pounds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Houmuwu_ding",
+     "note": "832.84 kg = 1,836 pounds; 'largest and heaviest ancient bronze vessel ever discovered'"
+    },
+    {
+     "claim": "Wrong choices: storing grain, the army's daily meals, bath water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chinese_ritual_bronzes",
+     "note": "'likely not used for normal eating and drinking'; none of the three is given as a purpose"
+    },
+    {
+     "claim": "Context: the Shang believed that dead ancestors had power over the living",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shang_dynasty",
+     "note": ""
+    },
+    {
+     "claim": "Context: vessels were often buried with their owner",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chinese_ritual_bronzes",
+     "note": "Over 200 in Fu Hao's tomb."
+    },
+    {
+     "claim": "Context: farmers dug up the Houmuwu Ding near Anyang in 1939; it was cast in honor of a king's dead wife",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Houmuwu_ding",
+     "note": "March 1939, Wuguan village; dedicated to Fu Jing, 'Mother Wu', a consort of Wu Ding."
+    }
+   ]
+  },
+  "345112b380": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the oracle bones say that Fu Hao led the king's armies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fu_Hao",
+     "note": ""
+    },
+    {
+     "claim": "A wife of King Wu Ding, died about 1200 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fu_Hao",
+     "note": ""
+    },
+    {
+     "claim": "Zheng Zhenxiang found the tomb at Anyang in 1976; never emptied by robbers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tomb_of_Fu_Hao",
+     "note": "The only royal Shang tomb found unlooted."
+    },
+    {
+     "claim": "More than 400 things of bronze and about 750 of jade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fu_Hao",
+     "note": "468 bronzes, 755 jades (one count on Wikipedia's Fu Hao page gives 775)."
+    },
+    {
+     "claim": "Wrong choices: taught his sons to write, showed him silk, planned his capital",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fu_Hao",
+     "note": "The bones give her war, rites, tribute and land; none of these three."
+    },
+    {
+     "claim": "Context: 13,000 soldiers under her; 130 bronze weapons in the tomb",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fu_Hao",
+     "note": ""
+    },
+    {
+     "claim": "Context: she fought peoples on the borders",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fu_Hao",
+     "note": "Tufang, Yi, Qiang, Ba."
+    },
+    {
+     "claim": "Context: sixteen people were killed to be buried with her, as was done for the kings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tomb_of_Fu_Hao",
+     "note": "Kings' burials had many more (Shang dynasty page: up to a few hundred)."
+    }
+   ]
+  },
+  "269adf32b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Zhou said that Heaven had taken the right to rule from a corrupt king",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mandate_of_Heaven",
+     "note": ""
+    },
+    {
+     "claim": "King Wu of Zhou beat the last Shang king about 1046 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+     "note": "The Battle of Muye."
+    },
+    {
+     "claim": "The Shang had ruled for about five hundred years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shang_dynasty",
+     "note": "About 1600 to 1046 BC; Grokipedia gives 500 to 600 years."
+    },
+    {
+     "claim": "Wrong choices: stolen throne, named heir, vote of the lords",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+     "note": "No source gives any of these as the Zhou claim. Lords joined Wu's march, but there was no vote and it was not the reason given."
+    },
+    {
+     "claim": "Context: Heaven lets a good king rule and takes the right away from a bad one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mandate_of_Heaven",
+     "note": ""
+    },
+    {
+     "claim": "Context: the tales of cruelty and drinking come from the winners and are doubted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Di_Xin",
+     "note": "Mainly the Zhou side; they grew over time; doubted by Wang Chong, Luo Mi and Gu Jiegang."
+    },
+    {
+     "claim": "Context: the Zhou line lasted almost 800 years, longer than any other in China",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+     "note": "About 790 years, 'the longest span of any dynasty in Chinese history'"
+    }
+   ]
+  },
+  "7439b203e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: floods and hunger were read as signs that the Mandate was being lost",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mandate_of_Heaven",
+     "note": "Floods, droughts, famines, earthquakes; also eclipses, comets, revolts, defeats."
+    },
+    {
+     "claim": "Claimed for nearly 3,000 years",
+     "result": "ok",
+     "source": "https://orias.berkeley.edu/mandate-heaven",
+     "note": "From the Zhou (about 1046 BC) to the end of the Qing (1911): about 2,957 years."
+    },
+    {
+     "claim": "A rebel who won the throne was then said to hold it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mandate_of_Heaven",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no son, never led an army, foreign traders at the capital",
+     "result": "ok",
+     "source": "https://orias.berkeley.edu/mandate-heaven",
+     "note": "Not in any of the three lists of signs read (Grokipedia, Wikipedia, ORIAS). ORIAS lists 'invasions', which is not traders."
+    },
+    {
+     "claim": "Context: revolts often followed disasters",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mandate_of_Heaven",
+     "note": ""
+    },
+    {
+     "claim": "Context: the last dynasty to claim it fell in the revolution of 1911",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mandate_of_Heaven",
+     "note": "The Qing; the emperor gave up the throne in February 1912, in that revolution."
+    }
+   ]
+  },
+  "ee8299e410": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in the story he lit the fires to make his queen laugh",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷004",
+     "note": "Shiji 4: the lords all came, there was no enemy, 'Bao Si then laughed greatly', and he lit the fires many times for her."
+    },
+    {
+     "claim": "The lords stopped coming; attackers killed the king in 771 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/King_You_of_Zhou",
+     "note": "The Marquess of Shen and the Quanrong, at Mount Li."
+    },
+    {
+     "claim": "Wrong choices: to test their speed, to scare the enemy, to honor his father",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷004",
+     "note": "The story gives one reason only."
+    },
+    {
+     "claim": "Context: Bao Si was his queen and seldom laughed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bao_Si",
+     "note": "A concubine whom he put in Queen Shen's place."
+    },
+    {
+     "claim": "Context: Sima Qian wrote it down more than 600 years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_crossbows",
+     "note": "The Shiji is dated 94 BC there: about 677 years after 771 BC."
+    },
+    {
+     "claim": "Context: historians doubt the story",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/King_You_of_Zhou",
+     "note": "No warning beacons are known before the Han; Grokipedia agrees that many scholars doubt it."
+    },
+    {
+     "claim": "Context: the next king moved the capital east, and the Zhou kings slowly lost power to their lords",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zhou_dynasty",
+     "note": "King Ping, to Luoyang, 771 or 770 BC."
+    }
+   ]
+  },
+  "ce68d45c0d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the crossbow, quick to learn and able to pierce armor, was given to drafted foot soldiers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Warring_States_period",
+     "note": "Grokipedia: it let less-trained conscripts fire effectively. LibreTexts (Lumen) ties its ease of use to the drafting of more farmers. The University of Washington's page says that 'using one took training' and that Chinese crossbows 'could pierce several layers of iron armor', so 'quick to learn' is true beside a bow, as the question means it."
+    },
+    {
+     "claim": "Seven kingdoms, about 2,300 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Warring_States_period",
+     "note": "Qin, Qi, Chu, Yan, Wei, Han, Zhao; about 475 to 221 BC."
+    },
+    {
+     "claim": "Kings drafted farmers by the hundred thousand to fight on foot",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Warring_States_period",
+     "note": "Armies of 'hundreds of thousands' by conscription. Some historians think the old figures too high, but the order of size stands."
+    },
+    {
+     "claim": "Wrong choice: the longbow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crossbow",
+     "note": "Crossbowmen were ready 'after weeks, versus years for longbow proficiency'."
+    },
+    {
+     "claim": "Wrong choice: the cannon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cannon",
+     "note": "In China from the 12th century AD at the earliest."
+    },
+    {
+     "claim": "Wrong choice: the javelin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_crossbows",
+     "note": "Known in ancient China, but no source read makes it the quick-to-learn, armor-piercing arm of the drafted armies; the crossbow was 'one of the primary military weapons'."
+    },
+    {
+     "claim": "Context: a crossbow holds its string until the trigger is pulled, so he needs far less practice than an archer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crossbow",
+     "note": ""
+    },
+    {
+     "claim": "Context: Sima Qian tells of 'General Sun Bin'",
+     "result": "error",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "The source the question names says the opposite. In Shiji 65 the king of Qi wanted to make Sun Bin the general, and he refused, because he had been maimed as a punishment; Tian Ji was made general and Sun Bin his adviser, who planned from a wagon (臏辭謝曰：「刑餘之人不可。」於是乃以田忌為將，而孫子為師). Wikipedia's Sun Bin page loosely calls him a general, but it too says that he turned down the command and was chief adviser. Fix: 'Sima Qian tells how Sun Bin, who planned the battles for the army of Qi, hid ten thousand crossbowmen by a road ...'. Fact F32 in facts.md ('the general Sun Bin of Qi') and any card need the same change."
+    },
+    {
+     "claim": "Context: ten thousand crossbowmen hidden by a road; the words on the tree; Pang Juan's light was the signal",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷065",
+     "note": "萬弩, 夾道而伏, 龐涓死于此樹之下, 暮見火舉而俱發. All as told. The shooters were the army's best shots (善射者)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error (Sun Bin's rank, in the last question's context) and one uncertain (the tool that heated the bones, in a context). Every key and every wrong choice stands. Not a fact matter, for the judge: the oracle bone question's stem says that the king 'wanted an answer from the spirits', which gives away the key of the Wang Yirong question ('Questions that kings asked the spirits') if a student meets it first. Chinese passages were read on Wikisource (Shiji 2, 4 and 65; Mencius 3A)."
+}

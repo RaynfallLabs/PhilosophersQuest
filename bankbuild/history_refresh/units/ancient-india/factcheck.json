@@ -1,0 +1,417 @@
+{
+ "unit": "ancient-india",
+ "questions": {
+  "490f2f5a6d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: covered, brick-lined drains ran along the main streets and took waste water from the houses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_Valley_Civilisation",
+     "note": "'Covered drains lined with baked bricks ran along major thoroughfares'. Wikipedia, Mohenjo-daro: 'Waste water was channeled to covered drains that lined the major streets.'"
+    },
+    {
+     "claim": "Mohenjo-daro, near the Indus, more than 4,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mohenjo-daro",
+     "note": "About 2600 to 1900 BC."
+    },
+    {
+     "claim": "Straight main streets crossing at right angles; thought to be planned",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mohenjo-daro",
+     "note": "'intersecting at precise right angles'. Some scholars call the grid regular but not perfect; true enough for 'main streets'."
+    },
+    {
+     "claim": "Wrong choice: pipes for clean water from the river",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+     "note": "Clean water came from wells inside the city."
+    },
+    {
+     "claim": "Wrong choices: tombs for rulers; pits for grain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mohenjo-daro",
+     "note": "No royal tombs are known. The so-called granary is one building on the citadel, not pits along the streets."
+    },
+    {
+     "claim": "Context: many houses had a place to bathe, draining to the street; more than 700 wells",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+     "note": "Grokipedia and National Geographic agree."
+    },
+    {
+     "claim": "Context: 'Harappa, another great city of the Indus valley, was planned in the same way.'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Harappa",
+     "note": "Sources disagree. Grokipedia and National Geographic say that both cities had grid streets and brick drains. Wikipedia (in a paragraph that cites Kenoyer, 1997) says the two layouts are 'arranged in a quite dissimilar fashion'. The line also follows the sentence on 700 wells, and by harappa.com's captions only eight wells have been found at Harappa, whose water probably came mostly from the river. Fix: 'Harappa, another great city of the Indus valley, had covered drains too.'"
+    }
+   ]
+  },
+  "afcc641cc5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: most scholars think the Great Bath was for religious washing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Bath,_Mohenjo-daro",
+     "note": "'Most scholars agree that this tank would have been used for special religious functions'. Grokipedia: 'communal bathing or ritual immersion', interpretive. The stem asks what most scholars think, so it holds."
+    },
+    {
+     "claim": "About 39 feet long and 8 feet deep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Bath,_Mohenjo-daro",
+     "note": "12 m by 7 m, up to 2.4 m deep (12 m is 39.4 feet)."
+    },
+    {
+     "claim": "Brick, sealed with natural tar (bitumen); wide stairs at both ends",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Bath,_Mohenjo-daro",
+     "note": "Staircases at the north and south ends."
+    },
+    {
+     "claim": "More than 4,000 years old",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Bath,_Mohenjo-daro",
+     "note": "Built in the third millennium BC."
+    },
+    {
+     "claim": "Wrong choices: swimming for coolness, water stored for dry months, fish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Bath,_Mohenjo-daro",
+     "note": "No source found gives any of these as the scholars' main view."
+    },
+    {
+     "claim": "Context: no record says so; many Hindus still bathe in rivers to be pure",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mohenjo-daro",
+     "note": "'direct evidence of specific ceremonies remains interpretive'. The living custom is common knowledge and is in the fact sheet's source; not separately opened."
+    }
+   ]
+  },
+  "bb8e621e2a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no one can read the Indus signs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_script",
+     "note": "Undeciphered. Wikipedia agrees."
+    },
+    {
+     "claim": "Thousands of small carved stone seals, many with an animal and a short row of signs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_Valley_Civilisation",
+     "note": "The page gives about two thousand in one place and over 3,000 in another; fired steatite; about five signs each; bulls and elephants among the animals."
+    },
+    {
+     "claim": "Historians cannot name one ruler of those cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indus_script",
+     "note": "No names are known from Indus records. One king of Akkad lists a rebel '(..)ibra, man of Meluhha' (Meluhha is probably the Indus land), but the name is broken and no city is given, so the stem holds."
+    },
+    {
+     "claim": "Wrong choices: signs name only gods; worn away; names cut out by later kings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_script",
+     "note": "No reading is accepted, so 'only the gods' cannot be claimed; the signs are clear; no source has names cut out."
+    },
+    {
+     "claim": "Context: more than a hundred tries, none agreed on; no text in two writings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indus_script",
+     "note": "'Over 100 (mutually exclusive) attempts'; 'no known bilingual inscription'."
+    },
+    {
+     "claim": "Context: no royal tomb and no sure palace",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indus_Valley_Civilisation",
+     "note": "'reveals no palaces, royal tombs, or monumental structures indicative of divine kingship'"
+    }
+   ]
+  },
+  "f5fd06ef19": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the hymns were learned by heart and passed on aloud",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rigveda",
+     "note": "'not written but transmitted verbatim via mnemonic techniques'"
+    },
+    {
+     "claim": "Aryans (their own name) moved into northern India after the Indus cities had begun to empty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Indo-Aryan_migrations",
+     "note": "A slow movement after 2000 BC, in the Late Harappan period; the cities declined from about 1900 BC. 'Moved', not 'invaded', is right."
+    },
+    {
+     "claim": "They spoke Sanskrit; over a thousand hymns, more than 3,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rigveda",
+     "note": "1,028 hymns in Vedic Sanskrit, about 1500 to 1000 BC."
+    },
+    {
+     "claim": "Wrong choices: pillars, clay, monks with palm leaves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vedas",
+     "note": "Writing came to India about 300 BC. Palm-leaf copies are medieval, and the stem asks about the first hundreds of years."
+    },
+    {
+     "claim": "Context: pairs of words forward and backward, to catch mistakes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vedas",
+     "note": "Jata-patha: word1-word2, word2-word1, word1-word2. Wikipedia, Vedic chant: the methods 'acted as a cross check'."
+    },
+    {
+     "claim": "Context: old before they were written; still chanted today",
+     "result": "ok",
+     "source": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062",
+     "note": "UNESCO lists the living tradition."
+    }
+   ]
+  },
+  "4517874fc5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the boy of the highest rank (a Brahmin) had a priest for a father",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+     "note": "Manu 2.135: 'Know that a Brahmana of ten years and Kshatriya of a hundred years stand to each other in the relation of father and son; but between those two the Brahmana is the father.'"
+    },
+    {
+     "claim": "Four ranks, and a boy born into his father's rank",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/india/manu-full.asp",
+     "note": "Manu 10.4 (four, 'there is no fifth') and 10.5 (children of a wife of equal rank belong to the father's rank). Mixed marriages were treated apart; fine at this grade."
+    },
+    {
+     "claim": "Wrong choices: king, farmer, merchant",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Varna_(Hinduism)",
+     "note": "Kings belonged to the Kshatriyas; farmers and merchants to the Vaishyas."
+    },
+    {
+     "claim": "Context: order of the four ranks; called the caste system",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Varna_(Hinduism)",
+     "note": ""
+    },
+    {
+     "claim": "Context: some people were held to be below all four",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caste_system_in_India",
+     "note": "Chandalas and others outside the varnas."
+    },
+    {
+     "claim": "Context: a Chinese traveler, about AD 400, on striking a piece of wood",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm",
+     "note": "Faxian (traveled AD 399 to 414), chapter 16: 'they strike a piece of wood to make themselves known, so that men know and avoid them, and do not come into contact with them.'"
+    }
+   ]
+  },
+  "d28de1c499": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Chandragupta faced Seleucus at the Indus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chandragupta_Maurya",
+     "note": "War of about 305 to 303 BC."
+    },
+    {
+     "claim": "Seleucus had been a general of Alexander and marched to win back lands in the east",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Seleucus_I_Nicator",
+     "note": "He commanded the royal hypaspists; he 'sought to recover the eastern territories'."
+    },
+    {
+     "claim": "Peace: Seleucus gave up lands and got 500 war elephants",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+     "note": "Strabo's number."
+    },
+    {
+     "claim": "The first empire to hold most of India",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chandragupta_Maurya",
+     "note": "'the first polity to unify most of the Indian subcontinent'. How far south he ruled is debated."
+    },
+    {
+     "claim": "Wrong choices: Porus, Kautilya, Ashoka",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Porus",
+     "note": "Porus fought Alexander in 326 BC and was dead by about 315 BC; Ashoka ruled from about 268 BC; Kautilya was never king."
+    },
+    {
+     "claim": "Context: throne about 321 BC; Ashoka his grandson; Porus fought Alexander about twenty years before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chandragupta_Maurya",
+     "note": "Dates given run from 324 to 319 BC."
+    },
+    {
+     "claim": "Context: the elephants helped win a great battle in what is now Turkey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Ipsus",
+     "note": "Ipsus, 301 BC."
+    },
+    {
+     "claim": "Context: 'Kautilya was Chandragupta's adviser'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Chanakya",
+     "note": "Told as fact, but it is tradition: no record of the time names him, the Greek accounts of the court leave him out, the stories were written centuries later, and scholars are divided on whether he lived then. The writer's F25 says 'by tradition'. Fix: 'Kautilya, by tradition, was Chandragupta's adviser'."
+    }
+   ]
+  },
+  "3c08d545bd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ashoka counted the people killed in his war",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
+     "note": "Rock Edict 13: 'One hundred and fifty thousand were deported, one hundred thousand were killed and many more died (from other causes).'"
+    },
+    {
+     "claim": "He conquered Kalinga, on the east coast, about 260 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kalinga_War",
+     "note": "261 or 260 BC."
+    },
+    {
+     "claim": "The words can still be seen on rocks in far parts of his old empire",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Major_Rock_Edicts",
+     "note": "Edict 13 is at Girnar, Kalsi, Shahbazgarhi, Mansehra and Erragudi."
+    },
+    {
+     "claim": "Wrong choices: cities burned, gold taken, elephants captured",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
+     "note": "None is in Edict 13."
+    },
+    {
+     "claim": "Context: 100,000 killed, 150,000 carried off, many more died, and he was sorry",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
+     "note": "The context says that these are his message's own figures; no other record confirms them."
+    },
+    {
+     "claim": "Context: the rocks in Kalinga leave this message out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Major_Rock_Edicts",
+     "note": "Dhauli and Jaugada have edicts 1 to 10 and 14 and two separate ones; 11, 12 and 13 are missing."
+    },
+    {
+     "claim": "Context: some historians think he did not want to open fresh wounds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ashoka",
+     "note": "He 'did not consider it politically appropriate to make such a confession to the people of Kalinga'; historyofodisha.in has the 'fresh wounds' wording. Other explanations exist, so 'some' is right."
+    }
+   ]
+  },
+  "08dd34af52": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in the chronicles the teacher was Mahinda, Ashoka's son and a monk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mahinda_(Buddhist_monk)",
+     "note": "Another tradition makes him a brother; the stem says 'as the chronicles tell it', and 'brother' is not a choice."
+    },
+    {
+     "claim": "The king was chasing a deer on a hill when he was called by name",
+     "result": "ok",
+     "source": "https://ancient-buddhist-texts.net/English-Texts/Asokan-Missions/14-01.htm",
+     "note": "Mahavamsa 14: 'Tissa, Tissa, come hence!' This translation says elk; Grokipedia says deer."
+    },
+    {
+     "claim": "The king soon became a Buddhist",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mahinda_(Buddhist_monk)",
+     "note": ""
+    },
+    {
+     "claim": "Ashoka sent Buddhist teachers far beyond his empire",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ashoka",
+     "note": "His edicts speak of envoys of dhamma, the chronicles of monks."
+    },
+    {
+     "claim": "Wrong choices: a general, a Greek prince, a pupil of the Buddha",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mahinda_(Buddhist_monk)",
+     "note": "None is in the story; the Buddha had died a century or more before."
+    },
+    {
+     "claim": "Context: written about 600 years later; historians doubt parts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mahavamsa",
+     "note": "Dipavamsa 3rd or 4th century AD, Mahavamsa 5th: about 550 to 750 years after 250 BC. Good enough; '600 to 700 years later' would fit both better."
+    },
+    {
+     "claim": "Context: Ashoka's carved words say that his teaching had reached the island",
+     "result": "ok",
+     "source": "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
+     "note": "Edict 13: 'as far as Tamraparni', which the notes identify as Sri Lanka."
+    },
+    {
+     "claim": "Context: about seven in ten people there are Buddhists",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Buddhism_in_Sri_Lanka",
+     "note": "69.8 percent in 2024."
+    }
+   ]
+  },
+  "a2817cf4ae": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the ten digits came to the Arab world from India",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hindu%E2%80%93Arabic_numeral_system",
+     "note": "Taken to Baghdad in the 700s."
+    },
+    {
+     "claim": "Stem: 'People in Europe learned them long ago from the books of Arab scholars'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Al-Khwarizmi",
+     "note": "Not true as stated. The book that carried the digits into Latin (about 1120) was by al-Khwarizmi, who wrote in Arabic but was a Persian; calling him an Arab is a common mistake. The key is not affected. Fix: 'People in Europe learned them long ago from books written in Arabic, and so they are still called Arabic numerals. Where had the writers of those books learned them?' In the context, 'Arab scholars called it Indian arithmetic' could become 'In Arabic the method was called Indian arithmetic'."
+    },
+    {
+     "claim": "Ten signs are enough to write any number, however large",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system",
+     "note": "True of whole numbers, which 'however large' implies. 'Any whole number' would be exact."
+    },
+    {
+     "claim": "Wrong choices: Babylon, Egypt, China",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system",
+     "note": "A few writers argue for an older Chinese root of the system, but the Arabic books themselves name India as their source, and that is what the stem asks."
+    },
+    {
+     "claim": "Context: written this way in the time of the Gupta kings, with place value and a zero",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gupta_Empire",
+     "note": "Zero 'as a placeholder in positional notation'; Aryabhata, AD 499. The oldest undisputed dated zero sign in stone is later (AD 876), so do not sharpen this."
+    },
+    {
+     "claim": "Context: the Guptas ruled the north about AD 320 to 550",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gupta_Empire",
+     "note": ""
+    },
+    {
+     "claim": "Context: called Indian arithmetic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system",
+     "note": "al-hisab al-hindi"
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys hold and no wrong choice is defensible. The one error and the two uncertain points are wording: one phrase in the numerals stem and two context lines. Britannica, harappa.com and worldhistory.org refused WebFetch, so harappa.com's captions were read only through search results."
+}
