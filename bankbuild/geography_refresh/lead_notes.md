@@ -1618,3 +1618,8 @@ stays the place. T4 stays about 72% US ("keep it").
   b931, b933, b935, b936, b938 re-gated 3/3, scored, saved; finals 0.
 - Sweep begun: geography joins anti_rote's GRADE_ALIGNED_LOW_TIERS ({1, 2});
   tests/test_geography_grade_bank.py drafted (runs once the bank is built).
+- remaking-land-and-water revised (8 reworded): Moconá Falls for Angel
+  Falls; Tunisia for Sudan; the Wei for the Yangtze; the Virgin Lands among
+  four land names; Iceland unnamed in the stem, with the hydrogen sulphide
+  cost. For Brandon: no BGN form found for Guaíra or Moconá Falls. To the
+  recheck.
