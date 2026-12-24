@@ -30,7 +30,7 @@ from bankbuild.cards.common import batch_path
 from bankbuild.history_refresh.common import HERE, ROOT, SUBJECT, UNITS_DIR, load_units, read_json, state, write_json
 
 INFLIGHT = HERE / '_inflight.json'
-STANCE_LAST: tuple[str, ...] = ('boom-and-crash', 'roosevelts-new-deal', 'september-11-and-after', 'the-obama-years')
+STANCE_LAST: tuple[str, ...] = ('whom-to-believe', 'boom-and-crash', 'roosevelts-new-deal', 'september-11-and-after', 'the-obama-years')
 STEPS = ('research', 'judge', 'factcheck', 'revise', 'recheck', 'finalize', 'card', 'reader', 'save', 'done')
 
 

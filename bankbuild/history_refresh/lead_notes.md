@@ -129,3 +129,19 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - **T5:** the first strike (Deir el-Medina); inflation made by thinning the coin (the Austrian account, before Weimar and the 1970s).
 - India's digits and zero stay in T2 `ancient-india`; Baghdad keeps how they traveled.
 - Ashoka: T2 keys only what he had carved in stone (the count); the remorse is philosophy's.
+
+## Between the tiers: T3 (2026-12-24)
+- **T1:** nothing T1 keys is asked again. Close neighbors: T1 has Mansa Musa on the map of 1375, T3 what his gold did in Cairo; T1 has the
+  Black Death's "at least a third", T3 what followed; T1 has Joan's voices, T3 Orléans, Reims and the second trial; T1 has smallpox as the
+  killer, T3 the native allies; T1 has Magellan's one ship, T3 Elcano and the lost day; T1 has the Armada's defeat, T3 why it was sent.
+- **T2:** the silkworm eggs (T2 leaves them here); the great examinations; how India's digits traveled. T2 owns that the east outlived the west by
+  almost 1,000 years, so `byzantium` uses it only as setting.
+- **T4:** the English Bill of Rights of 1689 and the Habeas Corpus Act; Magna Carta's words.
+- **T5:** Equiano's capture and the doubt about his birthplace, and the count of the trade (T5 has his book and freedom, and the Brookes
+  plan); the Tokugawa closing of Japan (T5 has Perry); Voltaire and the Calas case; the partitions of Poland.
+- **Between T3 units:** the sack of Baghdad is in `baghdad-and-cordoba`, not `the-mongols`; 1204 is in `the-crusades`, 1453 in
+  `the-gunpowder-empires`; Jews expelled from England are in `the-church-and-the-kings`, from Spain in `baghdad-and-cordoba`, and murdered in
+  the plague in `plague-and-the-hundred-years-war`; slaves carried across the Sahara are in `the-empires-of-west-africa`.
+- `whom-to-believe` is written after the other T3 units and takes only what they leave.
+- `new-science-new-ideas` may stop at seven questions; never borrow science's or philosophy's facts.
+- Paper money in China: one question, a twin of economics.
