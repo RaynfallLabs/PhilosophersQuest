@@ -1688,3 +1688,7 @@ stays the place. T4 stays about 72% US ("keep it").
   Sweep: geography's six index-keyed choice-length baseline entries leave;
   tests/test_geography_grade_bank.py keeps the shape. The geography and
   bank-wide content tests: 249 passed, 10 skipped.
+- Full suite (parallel): 12,087 passed, 12 skipped, 1 failed: the
+  house-voice ratchet found one T1 stem over the 60-word cap (the Outer
+  Banks, 63 words). "as the sea crept closer" cut (10ff2d3274 ->
+  6ae79b2956); b904 repacked, gated 3/3, scored, saved; bank rebuilt.
