@@ -42,6 +42,11 @@ not trust).
 8. **Causes:** when a question asks why something happened, is the key what the
    named source says, or a cause historians agree on? Is any wrong choice also a
    real cause that a careful historian would defend? (error)
+   **Economic causes are the exception** (Brandon's ruling, config `framing` (9)
+   and (11)): the key is the Austrian answer. That other economists dispute it, or
+   would defend a wrong choice, is NOT an error and is not reported. Check instead
+   that the events, figures, dates and quotations are true, and that the man named
+   really argued what the question says he argued.
 9. **Counts:** an army's size, a death toll, a sum: is the figure inside the
    range historians give now, is it said whose it is when they differ, and is it
    the right thing counted (killed, or killed and wounded)? In a STANCE unit check

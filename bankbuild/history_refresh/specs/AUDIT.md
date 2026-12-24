@@ -29,6 +29,8 @@ stems, keys, wrong choices, contexts and card). The unit files are
    give. (high)
 2. **A verdict in an OPEN question**, or a contested judgement in the bank's own
    voice that config `framing` does not give it. (high)
+   Not flags (Brandon's rulings, config `framing` (9) to (11)): an Austrian answer keyed
+   as the cause; no sentence for the other side on the New Deal or 2009-2016.
 3. **A sermon or a reveal.** A judging adjective in the bank's own voice
    ("evil", "heroic", "shameful"), a moral drawn for the reader, "secretly bad",
    "we now know better". (medium)

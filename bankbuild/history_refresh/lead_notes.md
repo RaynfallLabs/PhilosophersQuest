@@ -19,7 +19,7 @@ older not_here line in units.json.
 - The story runs through 2016. `the-obama-years` (T5) follows config framing (10) and
   moral_vision 3.12; `roosevelts-new-deal` (T5) follows (9) and 3.11.
 - Economics in history: the Austrian account is the foundation (config framing (11));
-  events and decisions keyed, a disputed cause given to the man who argued it.
+  the key is the Austrian answer, taught as the explanation; no sentence for the other side.
 - No verdict: the atomic bombs, empire's balance, who was most to blame for 1914, the
   Arab-Israeli wars (and the Iraq War: both cases).
 
