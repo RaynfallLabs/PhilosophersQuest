@@ -1533,3 +1533,10 @@ stays the place. T4 stays about 72% US ("keep it").
   Tacoma's meaning as sources differ; al-Idrisi's disc "destroyed"; portolan
   charts later carried latitude lines; Ptolemy "the same kind of grid".
   pick:T1 launched in the freed slot.
+- **T1 pick** (pick_T1.json): 33 out, 200 kept (places 60, land 50,
+  climate 25, people 40, maps 25), US 82 of 200 (41%); no unit under 6
+  (great-rivers and climates-of-the-us at 6). Unsure drops accepted: the
+  Smokies (West Virginia keeps the Appalachians), the gulf by the Rio Grande,
+  Fuji as a volcano, the saguaro, Guam, Australia as one-country continent,
+  the Indus (T5 keys the Indus basin), Mont Blanc (the Alps run through T2-T5
+  stems), Nevada's name. pick:T2 next.

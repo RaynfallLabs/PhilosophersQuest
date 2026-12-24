@@ -1,0 +1,63 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "64cb6265bf": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "437421403e": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "61f3d209da": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.73 > 1.30"
+   ],
+   "info": [
+    "voice: long(76>70)"
+   ],
+   "flag": []
+  },
+  "02e0a624e8": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "aff67d63bc": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "b186520fda": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "1a4a2adf86": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "2436c6d6d9": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=496 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
