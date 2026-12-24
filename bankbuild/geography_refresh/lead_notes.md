@@ -1641,3 +1641,5 @@ stays the place. T4 stays about 72% US ("keep it").
   shipped-card check before finishing. pick:T5 launched.
 - b942 carded (first nations, world-mapped, why-people-move: 3/3 pass);
   reader for b941 + b942 launched.
+- Reader of b941 + b942: 54 of 54 questions decided by a card sentence;
+  all six units saved. pick:T4 launched.
