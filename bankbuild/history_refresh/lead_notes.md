@@ -180,3 +180,6 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   cowboys of Mexico, the vaqueros), sourced from F43 to F46; check each wrong choice.
 - `the-famous-founders`: the card says that Jefferson held more than 600 people in slavery over
   his life (F24), beside Washington's and his will.
+- `america-in-two-world-wars`: the card says in one plain line that jobs were still scarce at the
+  end of the 1930s, after years of Roosevelt's programs (F10); neither the card nor a context
+  says that the programs or the war ended the Depression. T5 tells why.

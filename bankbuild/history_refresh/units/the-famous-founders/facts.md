@@ -56,3 +56,9 @@ Washington the first president (Q1) who went home (Q2); Franklin of Philadelphia
 the Treasury and the duel (Q6); July 4, 1826 (Q7); the burning of the White House
 and the portrait (Q8); Fort McHenry and the anthem (Q9). Slaveholding: Washington
 in Q2's context (F7); Jefferson is for the card (F24).
+
+## Added at the revision (2026-12-24)
+F34. LIMITS F16. Abigail Adams's letter of March 31, 1776 does not ask for the vote, but it says that women "will not hold ourselves bound by any Laws in which we have no voice, or Representation". So never "only for fairer laws"; write "her letter did not ask for the vote; it asked for laws that were fairer to wives". https://housedivided.dickinson.edu/sites/teagle/texts/abigail-and-john-adams-letters-1776/ ; https://www.pbs.org/wgbh/americanexperience/features/adams-remember-ladies
+F35. LIMITS F26. That Dolley Madison would not leave until the picture was safe rests on her own letter, known only from later copies and perhaps polished; it agrees with a letter of hers from December 1814. Write "by her own account". https://montpelier.org/the-great-portrait-rescue
+F36. LIMITS F32. The words of "America the Beautiful" are from 1893, but Samuel Ward composed its tune in 1882 for a hymn; the two were first printed together in 1910. So never "all three were written after 1890"; none of the three songs, words or music, existed in 1814. https://en.wikipedia.org/wiki/America_the_Beautiful
+F37. Wrong choices for July 4, 1826: Jefferson was at Monticello in Virginia and Adams at Quincy in Massachusetts, so there was no meeting, no last quarrel (they had been friends again since 1812) and no second signing. https://blogs.loc.gov/headlinesandheroes/2022/07/deaths-of-john-adams-and-thomas-jefferson-on-july-4th/ ; https://grokipedia.com/page/John_Adams

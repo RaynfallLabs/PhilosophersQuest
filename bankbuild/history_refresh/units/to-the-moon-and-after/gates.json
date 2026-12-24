@@ -1,0 +1,90 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "49e7910076": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(62>60)"
+   ],
+   "flag": []
+  },
+  "9e0ce91efd": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(55>45)"
+   ],
+   "flag": []
+  },
+  "86cf37475a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(50>45)"
+   ],
+   "flag": []
+  },
+  "c49a6e728f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(54>45)"
+   ],
+   "flag": []
+  },
+  "6d108aa434": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(47>45)"
+   ],
+   "flag": []
+  },
+  "baf3310992": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(52>45)"
+   ],
+   "flag": [
+    "date_key: \"1969\" is an anchor date (keyed once in the whole bank; choices far apart)",
+    "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
+   ]
+  },
+  "f31f0c656d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(50>45)"
+   ],
+   "flag": []
+  },
+  "7a8c14f777": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(60>45)"
+   ],
+   "flag": []
+  },
+  "86a307ea13": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": [
+    "date_key: \"September 11, 2001\" is an anchor date (keyed once in the whole bank; choices far apart)"
+   ]
+  },
+  "e069b5c5c2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(57>45)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
