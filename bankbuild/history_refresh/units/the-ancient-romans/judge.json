@@ -1,0 +1,127 @@
+{
+ "unit": "the-ancient-romans",
+ "questions": {
+  "d289c26f25": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The Black Sea' is the only choice that repeats the stem's word 'sea', and the Caspian is a weak choice: few 5th graders know it, and those who do know that it is far to the east.",
+     "fix": "Make the four parallel and livelier: 'The Mediterranean Sea', 'The Black Sea', 'The Red Sea', 'The Baltic Sea'. Do not use the Adriatic or the Aegean: Rome ruled every shore of those too. Source for facts.md that Rome held only part of the Red Sea's coast."
+    }
+   ]
+  },
+  "538413ba56": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Won a long civil war' is loose. The fact-checker notes several civil wars, and the last one, against Antony, ran only from 32 to 30 BC.",
+     "fix": "'Rome's first emperor won the last of a long string of civil wars and then ruled for about forty years.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "24f5218903 calls the man of the second month 'his heir, Rome's first emperor' and keys 'July and August', which hands this key to a player who meets it first.",
+     "fix": "Mend it there: 'The next month was later named for the man he had made his heir.'"
+    }
+   ]
+  },
+  "9e0428acda": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ab5aaa59b1": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A 5th grader can reach the key from math class. He or she has learned that a mile is 5,280 feet and 1,760 yards, so 'a thousand feet' and 'a thousand yards' are both out. 'Rome's soldiers' then tips the choice between paces and cubits.",
+     "fix": "Replace the key, as below. If the mile must stay, it belongs in the card."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Roman roads are one of the core facts of the unit, and the stem gives all of it away (long, straight, paved with stone, still in use) to ask for the name of a measure. The key is a word history, not what the Romans did.",
+     "fix": "Ask whose roads they were: 'Builders laid thousands of miles of straight roads paved with stone across Europe, North Africa and western Asia about 2,000 years ago. A tall stone stood beside the main roads at every mile, and people still travel along some of them today. Which people built them?' Key 'The Romans'; wrong choices 'The Greeks', 'The Persians' (they had a Royal Road), 'The Egyptians'. Or use the saying in the scope: '... all roads lead to one city. Which city?' Key 'Rome'; wrong choices 'Athens', 'Babylon', 'Alexandria'. Leave out what the roads were for: T2 has the Appian Way and the army."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Comes from the Latin for a thousand', in a stem about Rome's soldiers, answers 6722469096 (which language the soldiers spoke).",
+     "fix": "The rewrite removes it."
+    }
+   ]
+  },
+  "8376f5f2c9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The lead's notes give T1 'aqueducts by name', and the word comes only in the context.",
+     "fix": "Keep the question; open the context with the name: 'It is part of an aqueduct, a stone channel for water. The bridge is now called the Pont du Gard.'"
+    }
+   ]
+  },
+  "c375e7db83": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out from the stem. 'Some gladiators were free men ... Who were most of the others?' says that the others were not free, and only one choice names people who were not free. Soldiers on leave, noble sons and Greek champions were all free men. A kid who has never heard of Rome gets it.",
+     "fix": "Turn it round and key the fighters, which the lead's notes give to T1 and the lane note asks for: 'Crowds of about 50,000 people filled the Colosseum in Rome to watch men fight one another with swords and other weapons. Many of the fighters were slaves or prisoners of war, trained in special schools. The best became famous, and children drew pictures of them on walls. What were these fighters called?' Key 'Gladiators'; wrong choices 'Centurions', 'Legionaries', 'Charioteers'. Keep the volunteers for the context, and say 'many', since perhaps half were volunteers by the late Republic (F23)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Drew pictures of them' could mean the crowds.",
+     "fix": "The rewrite cures it."
+    }
+   ]
+  },
+  "4e2b7626fb": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "6722469096": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Celtic' is a family of languages, not one language like the other three.",
+     "fix": "'Gaulish', the Celtic language of what is now France (F34), or keep 'Celtic' as the plainer word for this age."
+    }
+   ]
+  },
+  "24f5218903": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-checker found that sources differ on who renamed July: some name the Senate, others a law of Mark Antony.",
+     "fix": "'The Romans gave two months new names.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The four pairs do not overlap, so knowing one half (July for Julius) settles it.",
+     "fix": "'June and July', 'July and August', 'August and September', 'March and April'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Gives 538413ba56 away (see that item).",
+     "fix": "'The next month was later named for the man he had made his heir.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is all touched: the city that came to rule the Mediterranean, Augustus, the legion, the aqueduct, Pompeii, Latin, July and August. Two core facts are given away in their own stems instead of asked: the roads (ab5aaa59b1 asks for a measure) and the gladiators (c375e7db83 can be reasoned out). Both are cured by keying the plain name, which is what the lead's notes claim for T1. No key is used twice, no plain date is keyed, and nothing repeats the-roman-republic: Caesar's murder is only setting in 24f5218903. The twin on 6722469096 is fair: geography asks what gives Latin America its name, this one which language the Romans carried. Roman numerals, the baths and the chariot races are left for the card; that is sound at nine questions, but the card should have them. If the lead wants a tenth question, the numerals are the best known of the three."
+}

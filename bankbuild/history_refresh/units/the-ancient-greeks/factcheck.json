@@ -1,0 +1,105 @@
+{
+ "unit": "the-ancient-greeks",
+ "questions": {
+  "d5f06c1eb6": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: ancient Greece about 500 BC was many independent city-states, each with its own laws", "result": "ok", "source": "https://grokipedia.com/page/Polis", "note": "'a self-governing community of citizens endowed with sovereign institutions'; Wikipedia (Polis): they 'had their own constitutions'."},
+    {"claim": "Athens, Sparta, Corinth and Thebes shared one language and the same gods", "result": "ok", "source": "https://chs.harvard.edu/chapter/1-greek-speakers/", "note": "Herodotus 8.144: common blood, common language, shared shrines and sacrifices."},
+    {"claim": "Athletes from all four cities competed at Olympia about 2,500 years ago", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_ancient_Olympic_victors", "note": "Victors about 520-460 BC are listed for Athens, Sparta, Corinth and Thebes."},
+    {"claim": "Wrong choices: one kingdom under Athens, one republic with a senate at Corinth, small kingdoms under one emperor", "result": "ok", "source": "https://grokipedia.com/page/Ancient_Greece", "note": "All false: 'independent city-states', never unified in this period. The League of Corinth (337 BC) is long after the date in the stem."},
+    {"claim": "Context: more than 1,000 city-states, each a city with the farms around it", "result": "ok", "source": "https://grokipedia.com/page/Polis", "note": "Hansen's inventory lists 1,035 identifiable; Wikipedia says about 1,500 are known. 'More than 1,000' covers both."},
+    {"claim": "Context: when Persia attacked, some cities fought it and others took its side", "result": "ok", "source": "https://en.wikipedia.org/wiki/Thebes,_Greece", "note": "Thebes 'sided with the Persians during the 480 BC invasion'; so did Thessaly (Grokipedia, Greco-Persian Wars)."}
+   ]
+  },
+  "2cbd0c51c7": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: democracy, from demos and kratos, means rule by the people", "result": "ok", "source": "https://en.wikipedia.org/wiki/Athenian_democracy", "note": "demos (people) + kratos (power, rule): 'literally people power'."},
+    {"claim": "Athens was governed in this new way about 2,500 years ago, and the word was new", "result": "ok", "source": "https://grokipedia.com/page/Athenian_democracy", "note": "The system dates from about 508 BC. The word is hinted at in Aeschylus about 470 BC and is used by Herodotus; 'about 2,500 years ago' holds for both."},
+    {"claim": "Wrong choices: freedom for everyone; rule by the wisest; equal laws for all", "result": "ok", "source": "https://en.wikipedia.org/wiki/Athenian_democracy", "note": "None is what the word means. 'Equal laws' is close to a different Greek word, isonomia, and the stem gives demos and kratos, so it is not defensible here."},
+    {"claim": "Context: citizens met on a hill and voted by raising their hands", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pnyx", "note": "The Pnyx; 'Voting was usually by show of hands' (Wikipedia, Athenian democracy). They voted on laws directly in the 400s BC; from 403 BC panels of citizens made the laws, which does not touch the claim for this date."},
+    {"claim": "Context: only free men who were citizens voted; women and slaves did not", "result": "ok", "source": "https://grokipedia.com/page/Athenian_democracy", "note": "'free adult male citizens'; women, slaves and resident foreigners excluded."}
+   ]
+  },
+  "b1b914817c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Spartan boys were being trained to be soldiers", "result": "ok", "source": "https://grokipedia.com/page/Agoge", "note": "'to produce obedient, resilient, and resourceful hoplites'."},
+    {"claim": "Boys left home at seven to live in groups", "result": "ok", "source": "https://classics.mit.edu/Plutarch/lycurgus.html", "note": "'as soon as they were seven years old they were to be enrolled in certain companies and classes'."},
+    {"claim": "They went barefoot, slept on beds of river rushes and learned to bear pain", "result": "ok", "source": "https://classics.mit.edu/Plutarch/lycurgus.html", "note": "'accustomed to go barefoot'; 'beds made of the rushes which grew by the banks of the river Eurotas'; 'endure pain'. Plutarch ties the harder life to the older boys, from about twelve; the stem gives no age for it, so it stands."},
+    {"claim": "Wrong choices: priests, sailors, athletes", "result": "ok", "source": "https://grokipedia.com/page/Agoge", "note": "Exercise was a means; the purpose named by every source is war."},
+    {"claim": "Context: Plutarch, centuries later, says they were taught to obey, to bear pain and to win in battle", "result": "ok", "source": "https://classics.mit.edu/Plutarch/lycurgus.html", "note": "'to teach them to endure pain and conquer in battle', with obedience named beside it. Plutarch lived about AD 46-120."},
+    {"claim": "Context: girls were not in the groups but trained their bodies too", "result": "ok", "source": "https://classics.mit.edu/Plutarch/lycurgus.html", "note": "'he ordered the maidens to exercise themselves with wrestling, running, throwing'."}
+   ]
+  },
+  "73492c0358": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Darius and Xerxes ruled the Persian Empire", "result": "ok", "source": "https://grokipedia.com/page/Achaemenid_Empire", "note": "Darius I 522-486 BC, Xerxes I 486-465 BC."},
+    {"claim": "Darius sent an army across the sea against Athens in 490 BC and the Athenians beat it", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Marathon", "note": "About 10,000 Athenians with about 1,000 Plataeans beat Datis and Artaphernes. 'The Athenians beat it' is fair at this grade."},
+    {"claim": "Ten years later his son Xerxes came with a far larger army, burned Athens and was beaten", "result": "ok", "source": "https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece", "note": "'the throne of Persia passed to his son Xerxes I'; 'Xerxes then ordered Athens to be torched'; defeats at Salamis (480) and Plataea (479)."},
+    {"claim": "Wrong choices: Roman, Egyptian and Babylonian Empires", "result": "ok", "source": "https://grokipedia.com/page/Achaemenid_Empire", "note": "Babylon fell to Persia in 539 BC and Egypt by 525 BC; Rome was a small city-state."},
+    {"claim": "Context: the largest empire the world had yet seen, from Egypt to the edge of India", "result": "ok", "source": "https://grokipedia.com/page/Achaemenid_Empire", "note": "'surpassing all prior ancient states in territorial scale'; 'from the Indus Valley in the east to Thrace and Egypt in the west'."},
+    {"claim": "Context: Rome was still a small city that ruled only the land close by", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_expansion_in_Italy", "note": "About 509 BC its possessions 'did not extend beyond 15 miles from the city'."}
+   ]
+  },
+  "a1151b6f6d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Leonidas and his Spartans stayed and fought until they were killed", "result": "ok", "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm", "note": "Herodotus 7.220-225. Two of the 300, Aristodemus and Pantites, were away from the last fight and lived (7.229-232); the question never says that all 300 died, so it stands. Keep it so."},
+    {"claim": "480 BC, 300 Spartans and a few thousand other Greeks held the pass", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Thermopylae", "note": "About 7,000 Greeks in all, 300 of them Spartans."},
+    {"claim": "For two days they threw back the Persians; then the Persians found a path behind them", "result": "ok", "source": "https://www.gutenberg.org/files/2456/2456-h/2456-h.htm", "note": "Herodotus 7.210-213: Ephialtes 'told him of the path which leads over the mountain' after the second day."},
+    {"claim": "Wrong choices: cut their way out; blocked the path and saved the pass; slipped away by night", "result": "ok", "source": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae", "note": "None happened. The other Greeks were sent away, but the question asks about Leonidas and his Spartans."},
+    {"claim": "Context: he sent most of the Greeks away; about 700 Thespians chose to stay and die", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Thermopylae", "note": "'700 Thespians led by Demophilus who volunteered to fight to the death'. About 400 Thebans also stayed; Herodotus says that they were held there and gave themselves up."},
+    {"claim": "Context: the Persians burned Athens, then lost at sea the same year and on land the next", "result": "ok", "source": "https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece", "note": "Salamis 480 BC, Plataea 479 BC."}
+   ]
+  },
+  "e08d84cd1d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the messenger's news was that Athens had won", "result": "ok", "source": "https://topostext.org/work/273", "note": "Plutarch, On the Glory of Athens 347C; also Lucian's 'Joy, we win!'."},
+    {"claim": "The marathon is named after the plain of Marathon, where Athens fought the Persians in 490 BC", "result": "ok", "source": "https://grokipedia.com/page/Battle_of_Marathon", "note": ""},
+    {"claim": "The distance was about 25 miles; the story may be only a legend", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pheidippides", "note": "'about 40 km (25 mi)'; the run is considered doubtful, and the stem says so."},
+    {"claim": "Wrong choices: Persian ships were coming; Sparta was sending soldiers; the army needed more men", "result": "ok", "source": "https://grokipedia.com/page/Pheidippides", "note": "A different run, to Sparta before the battle, asked for help. The stem's run is from Marathon to Athens and ends in the runner's death, so none is defensible."},
+    {"claim": "Context: the story gave the modern race its name in 1896", "result": "ok", "source": "https://en.wikipedia.org/wiki/Marathon", "note": "Michel Bréal's idea, first run at the 1896 Olympics."},
+    {"claim": "Context: Herodotus, who wrote the first history of the war, says nothing of this run", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pheidippides", "note": "'Herodotus's silence on the evidently dramatic incident of a herald running from Marathon to Athens'."},
+    {"claim": "Context: the oldest telling we still have is Plutarch's, nearly 600 years after the battle", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pheidippides", "note": "'first-known written account'; Plutarch lived 46-120 AD, so about 550 to 600 years later. He cites an older book by Heraclides that is lost, and 'that we still have' covers it."}
+   ]
+  },
+  "e5cb63b379": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a winner at Olympia received a crown of olive leaves", "result": "ok", "source": "https://en.wikipedia.org/wiki/Olive_wreath", "note": "'only one winner per event, crowned with an olive wreath'."},
+    {"claim": "Every four years, in honor of Zeus, with running, wrestling and chariot races, from all over the Greek world", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games", "note": "'held every four years'; 'in honor of the Greek god Zeus'; athletes 'from any Greek city-state and kingdom'."},
+    {"claim": "Wrong choices: gold medal, silver coins, bronze helmet", "result": "ok", "source": "https://en.wikipedia.org/wiki/Olive_wreath", "note": "'there were no gold, silver, or bronze medals'. Money came from the winner's home city, not at Olympia ('receive there')."},
+    {"claim": "Context: the leaves came from a sacred olive tree, and there was no other prize at Olympia", "result": "ok", "source": "https://grokipedia.com/page/Ancient_Olympic_Games", "note": "'an olive crown from a sacred tree'. The IOC's page says that a winner was also handed a palm branch and had ribbons tied on him as marks of victory; these were tokens, not the prize."},
+    {"claim": "Quotation: a Persian nobleman cried out that the Greeks competed 'not for money, but for honor'", "result": "ok", "source": "https://classics.mit.edu/Herodotus/history.8.viii.html", "note": "Herodotus 8.26, Rawlinson: Tritantaechmes, on 'men who contend with one another, not for money, but for honour!' Words exact but for the American spelling."}
+   ]
+  },
+  "55e0e6b5ac": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: an actor put on a different mask to become somebody else", "result": "ok", "source": "https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece", "note": "Masks 'enabled an actor to appear and reappear in several different roles'. He changed his costume too, which is not among the choices."},
+    {"claim": "Thousands of people sat on a hillside in Athens to watch", "result": "ok", "source": "https://en.wikipedia.org/wiki/Theatre_of_Dionysus", "note": "On the south slope of the Acropolis; 14,000-17,000 by a careful estimate for the 300s BC."},
+    {"claim": "No more than three actors, all men, spoke every part", "result": "ok", "source": "https://grokipedia.com/page/Theatre_of_ancient_Greece", "note": "'limiting speaking roles to three male performers per play'; Wikipedia: 'never used more than three actors'. True as the rule for tragedy, which the kings, gods and messengers point to. Scholars think that some comedies of Aristophanes needed a fourth, and the leader of the chorus could speak too. Optional tightening: 'a serious play' for 'a play'."},
+    {"claim": "Wrong choices: painted sign, higher step, bronze bell", "result": "ok", "source": "https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece", "note": "No source gives any of these as the way to mark a change of character."},
+    {"claim": "Context: masks covered the face and showed a kind of person; changed behind the stage, so one man played several parts", "result": "ok", "source": "https://grokipedia.com/page/Theatre_of_ancient_Greece", "note": "'quick changes behind the skene'; masks marked sex, age and rank. They covered the whole head, so 'covered the face' is true."}
+   ]
+  },
+  "5d3812b862": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Alexander the Great", "result": "ok", "source": "https://grokipedia.com/page/Alexander_the_Great", "note": ""},
+    {"claim": "A bodyguard murdered the king in 336 BC and the son took the throne at twenty", "result": "ok", "source": "https://grokipedia.com/page/Philip_II_of_Macedon", "note": "'Pausanias of Orestis, a member of the royal bodyguard'; 'proclaimed 20-year-old Alexander king'."},
+    {"claim": "Within about ten years he conquered the Persian Empire and led his army as far as India", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexander_the_Great", "note": "Crossed in 334 BC, Darius III dead in 330 BC, the Hydaspes in 326 BC: ten years from 336."},
+    {"claim": "He died at thirty-two", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexander_the_Great", "note": "June 323 BC, aged 32."},
+    {"claim": "Wrong choices: Philip, Julius Caesar, Cyrus", "result": "ok", "source": "https://grokipedia.com/page/Philip_II_of_Macedon", "note": "Philip is the murdered king; Cyrus founded the Persian Empire; Caesar was a Roman of the first century BC."},
+    {"claim": "Context: king of Macedon in the north of Greece; never lost a major battle", "result": "ok", "source": "https://grokipedia.com/page/Alexander_the_Great", "note": "'undefeated in major pitched battles'."},
+    {"claim": "Context: founded more than twenty cities, many named after himself", "result": "ok", "source": "https://grokipedia.com/page/Alexander_the_Great", "note": "'He founded over twenty cities, many bearing his name'; Wikipedia agrees. The same Grokipedia page adds that stricter modern counts accept ten to twenty; 'about twenty' would suit both."},
+    {"claim": "Context: Cyrus founded the Persian Empire about 200 years before", "result": "ok", "source": "https://en.wikipedia.org/wiki/Achaemenid_Empire", "note": "550 BC, 214 years before 336 BC."}
+   ]
+  }
+ },
+ "unit_notes": "Nine questions checked, all ok. Three optional tightenings, none an error: 55e0e6b5ac (the three-actor rule is firm for tragedy; some comedies seem to need a fourth actor), 5d3812b862 ('about twenty cities' suits the stricter modern counts too), a1151b6f6d (never let a card say that all 300 Spartans died: two were away from the last fight). The two Herodotus passages were read in the Rawlinson (MIT Classics) and Macaulay (Gutenberg) translations. LacusCurtius would not open (expired certificate)."
+}

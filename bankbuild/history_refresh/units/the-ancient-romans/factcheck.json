@@ -1,0 +1,77 @@
+{"unit": "the-ancient-romans",
+ "questions": {
+  "d289c26f25": {"verdict": "ok", "checks": [
+   {"claim": "Rome began as small villages on the hills beside the Tiber", "result": "ok", "source": "https://grokipedia.com/page/Ancient_Rome", "note": ""},
+   {"claim": "Key: Rome ruled every shore of the Mediterranean, by about AD 100", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_Empire", "note": "'Completely circled the Mediterranean.' Grokipedia (Mare Nostrum) is more careful for Trajan's reign: 'nearly the entire sea'. The last large stretch, Mauretania, was annexed about AD 44 (https://en.wikipedia.org/wiki/Mauretania), so the date holds."},
+   {"claim": "Roman writers called it 'our sea' (mare nostrum)", "result": "ok", "source": "https://grokipedia.com/page/Mare_Nostrum", "note": "Caesar, Sallust, Livy, Pliny and Tacitus used it. The phrase is rare, and the stem does not say otherwise."},
+   {"claim": "No other country has ever held the whole coast of that sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mare_Nostrum", "note": "'The only state in history to have controlled the entire Mediterranean coast.' Wikipedia gives no citation for it."},
+   {"claim": "Wrong choice: the Black Sea (Rome ruled only part of the shore)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bosporan_Kingdom", "note": "The Crimean and Taman coast was a client kingdom, a province only in AD 63-68."},
+   {"claim": "Wrong choices: the Caspian and the Baltic lay beyond Rome's borders", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gobustan_Rock_Art", "note": "One inscription under Domitian shows a temporary presence of a legion by the Caspian, not rule. The Baltic lay beyond the Rhine and Danube frontier (https://en.wikipedia.org/wiki/Roman_Empire)."}
+  ]},
+  "538413ba56": {"verdict": "uncertain", "checks": [
+   {"claim": "Key: Augustus was Rome's first emperor", "result": "ok", "source": "https://grokipedia.com/page/Augustus", "note": ""},
+   {"claim": "He 'won a long civil war'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/War_of_Actium", "note": "He fought several civil wars between 44 and 30 BC (Mutina, Philippi, Sicily, Actium). The one that he won for himself, against Antony, ran only from 32 to 30 BC, so one 'long civil war' is loose. Fix: 'Rome's first emperor won the last of a long string of civil wars and then ruled for about forty years.'"},
+   {"claim": "He ruled for about forty years (27 BC to AD 14)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Augustus", "note": "16 January 27 BC to 19 August AD 14, about 40 years."},
+   {"claim": "Suetonius: he could boast that he found Rome built of brick and left it in marble", "result": "ok", "source": "https://lexundria.com/suet_aug/26-35/r", "note": "Augustus 28: 'he could justly boast that he had found it built of brick and left it in marble.'"},
+   {"claim": "Wrong choice: Julius Caesar", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_emperor", "note": "Modern historians, with Plutarch, Tacitus and Dio, count Augustus first. Suetonius himself, whom the stem names, counted Caesar first; the forty years and the marble fit Augustus alone, so the key is safe."},
+   {"claim": "Wrong choices: Nero and Constantine were later emperors", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_emperor", "note": "Follows from Augustus being the first."},
+   {"claim": "Context: great-nephew and heir of Caesar; named Augustus by the Senate in 27 BC; died AD 14; Caesar a dictator, killed first", "result": "ok", "source": "https://grokipedia.com/page/Augustus", "note": "Caesar as dictator, killed 15 March 44 BC: https://grokipedia.com/page/Julius_Caesar"}
+  ]},
+  "9e0428acda": {"verdict": "ok", "checks": [
+   {"claim": "Key: a legion, about 5,000 foot soldiers", "result": "ok", "source": "https://grokipedia.com/page/Roman_legion", "note": "Roughly 5,200 to 5,280 infantry on paper in the early empire."},
+   {"claim": "About thirty legions", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_legion", "note": "28 under Augustus, 25 after AD 9, about 30 later."},
+   {"claim": "Each marched behind a metal eagle on a pole; losing it was a terrible disgrace", "result": "ok", "source": "https://grokipedia.com/page/Roman_legion", "note": "'A gilded eagle standard mounted on a staff'; Wikipedia: 'the greatest dishonor a legion could endure.'"},
+   {"claim": "Wrong choices: a cohort (about 480 men) and a century (about 80) are parts of a legion", "result": "ok", "source": "https://grokipedia.com/page/Roman_legion", "note": ""},
+   {"claim": "Wrong choice and context: the phalanx was the Greeks' tight block of spearmen", "result": "ok", "source": "https://en.wikipedia.org/wiki/Phalanx", "note": "A formation with no fixed size. Very early Romans used it too; the context does not deny that."},
+   {"claim": "Context: ten cohorts; centuries of about 80 led by a centurion", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_legion", "note": ""}
+  ]},
+  "ab5aaa59b1": {"verdict": "ok", "checks": [
+   {"claim": "Rome's soldiers built long, straight, stone-paved roads, some still traveled", "result": "ok", "source": "https://grokipedia.com/page/Roman_roads", "note": "'Often built by soldiers themselves'; 'many segments remain in use today.' About 50,000 miles were stone-paved (https://en.wikipedia.org/wiki/Roman_roads)."},
+   {"claim": "A tall stone at every mile beside the main roads", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_roads", "note": "Columns about 5 feet tall; Grokipedia: 'placed every Roman mile.'"},
+   {"claim": "Key: a thousand paces; 'mile' comes from the Latin for a thousand", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mile", "note": "mille passus, 'a thousand paces'."},
+   {"claim": "Wrong choices: feet, yards, cubits", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mile", "note": "The Roman mile was 5,000 Roman feet, so 'feet' is wrong for a thousand."},
+   {"claim": "Context: a pace was two steps; 5,000 Roman feet", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mile", "note": "The left foot hitting the ground 1,000 times; a pace of 5 Roman feet."},
+   {"claim": "Context: the old saying 'All roads lead to Rome'", "result": "ok", "source": "https://en.wikipedia.org/wiki/All_roads_lead_to_Rome", "note": "Medieval (Alain de Lille, 1175). The context says 'old saying', not a Roman one."}
+  ]},
+  "8376f5f2c9": {"verdict": "ok", "checks": [
+   {"claim": "Key: the Pont du Gard carried water to a town (Nîmes)", "result": "ok", "source": "https://grokipedia.com/page/Pont_du_Gard", "note": ""},
+   {"claim": "Southern France, almost 2,000 years ago, about 160 feet, three rows of arches", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pont_du_Gard", "note": "Built about AD 40-60; 48.8 m (160 ft); three tiers."},
+   {"claim": "Wrong choices: stone, soldiers, grain", "result": "ok", "source": "https://grokipedia.com/page/Pont_du_Gard", "note": "Built as part of the Nîmes aqueduct; no source gives another purpose."},
+   {"claim": "Context: spring water, about 30 miles, for fountains, baths and houses", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pont_du_Gard", "note": "50 km (31 miles), from springs near Uzès."},
+   {"claim": "Context: Rome had eleven aqueducts in the end", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_aqueduct", "note": "Eleven by the late 3rd century AD."}
+  ]},
+  "c375e7db83": {"verdict": "ok", "checks": [
+   {"claim": "Crowds of about 50,000 in the Colosseum", "result": "ok", "source": "https://grokipedia.com/page/Colosseum", "note": "Estimates run from 50,000 to 80,000; 50,000 is the low end."},
+   {"claim": "Roman children drew gladiators on walls", "result": "ok", "source": "https://www.theartnewspaper.com/2024/05/29/newly-discovered-drawings-in-pompeii-indicate-children-saw-bloody-gladiators-in-action", "note": "Charcoal drawings at Pompeii, judged by the park to be by children of five to seven. They show gladiators in general, not the Colosseum's (it opened in AD 80, after Pompeii was buried). The stem's 'them' means gladiators, so it holds."},
+   {"claim": "Some gladiators were free men who signed up for pay", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gladiator", "note": "Volunteers were perhaps half by the late Republic, so the stem is right to set them aside first."},
+   {"claim": "Key: most of the others were slaves and prisoners of war", "result": "ok", "source": "https://www.livius.org/articles/concept/gladiator/", "note": "'The majority of them were slaves or prisoners of war.' Grokipedia (Colosseum) agrees. Condemned criminals were a third source and are not among the choices."},
+   {"claim": "Wrong choices: soldiers on leave, noble sons, champions of the Greek games", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gladiator", "note": "A few men of high rank did fight, but as rare volunteers, never 'most of the others'."},
+   {"claim": "Context: captives were sold and some were sent to gladiator schools", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gladiator", "note": ""},
+   {"claim": "Context: about four in five beaten gladiators were spared in the early empire, by one historian's estimate", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gladiator", "note": "Risk of death for the defeated 1/5, later 1/4, cited to Futrell 2006, in the passage on Georges Ville. Grokipedia (Colosseum) gives about 9.5% per participant, which agrees. Ville's own book was not seen."}
+  ]},
+  "4e2b7626fb": {"verdict": "ok", "checks": [
+   {"claim": "Key: Pompeii, buried by Vesuvius in AD 79 under as much as 20 feet", "result": "ok", "source": "https://grokipedia.com/page/Pompeii", "note": "'Up to 6 meters (20 feet)'; Wikipedia: 13 to 20 feet of ash and pumice."},
+   {"claim": "Digging began in 1748", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pompeii", "note": "The site was identified as Pompeii in 1763."},
+   {"claim": "Painted walls, snack shops, dozens of loaves still in a baker's oven", "result": "ok", "source": "https://nunc.ch/en/can-pompeiis-bread-be-recreated/", "note": "81 loaves in the oven of Modestus's bakery; Grokipedia: over 80 from one bakery. Nearly 100 snack bars (https://en.wikipedia.org/wiki/Pompeii)."},
+   {"claim": "Wrong choice: Naples was not buried", "result": "ok", "source": "https://grokipedia.com/page/Mount_Vesuvius", "note": "Refugees resettled there."},
+   {"claim": "Wrong choices: Ostia (abandoned slowly, covered by sand) and Capua (burned in AD 840)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ostia_Antica", "note": "Capua: https://en.wikipedia.org/wiki/Capua"},
+   {"claim": "Context: more than a thousand died; Herculaneum was buried too", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pompeii", "note": "About 1,150 bodies found; Grokipedia estimates 2,000 dead."}
+  ]},
+  "6722469096": {"verdict": "ok", "checks": [
+   {"claim": "amigo, amico and ami come from Latin amicus, 'friend'", "result": "ok", "source": "https://en.wiktionary.org/wiki/amicus", "note": "The page gives ami through Old French."},
+   {"claim": "Key: Spanish, Italian and French grew from Latin, carried by soldiers and settlers", "result": "ok", "source": "https://grokipedia.com/page/Romance_languages", "note": ""},
+   {"claim": "Wrong choices: Etruscan and Celtic", "result": "ok", "source": "https://en.wikipedia.org/wiki/Etruscan_language", "note": "Etruscan died out with no known descendant. Gaulish, a Celtic language, was replaced by Latin and left French only some words (https://en.wikipedia.org/wiki/Gaulish)."},
+   {"claim": "Wrong choice: Greek", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_Empire", "note": "The empire's other main language, not the parent of these three."},
+   {"claim": "Context: Portuguese and Romanian grew from Latin too", "result": "ok", "source": "https://grokipedia.com/page/Romance_languages", "note": ""},
+   {"claim": "Context: 'E pluribus unum' is Latin for 'out of many, one' and is still on American coins", "result": "ok", "source": "https://grokipedia.com/page/E_pluribus_unum", "note": "Required on coins by federal law (31 U.S.C. 5112)."}
+  ]},
+  "24f5218903": {"verdict": "uncertain", "checks": [
+   {"claim": "Key: July for Julius Caesar and August for Augustus", "result": "ok", "source": "https://grokipedia.com/page/August", "note": ""},
+   {"claim": "The Roman Senate gave both months their new names", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Roman_calendar", "note": "August is safe: a decree of the Senate, 8 BC (https://en.wikipedia.org/wiki/Sextilis). For July the sources differ. Grokipedia and Wikipedia (July) name the Senate, but Macrobius credits a law carried by the consul Mark Antony (quoted at https://wordinfo.info/unit/3194), and Wikipedia (Roman calendar) names Antony. Fix: 'The Romans gave two months new names.'"},
+   {"claim": "July was named in the year that a group of senators murdered Caesar (44 BC)", "result": "ok", "source": "https://grokipedia.com/page/July", "note": "Sources differ on whether it came before or after March 15 (Attalus lists it early in the year), so 'in the year that' is the right wording."},
+   {"claim": "The next month was named later for his heir, the first emperor", "result": "ok", "source": "https://grokipedia.com/page/August", "note": "8 BC."},
+   {"claim": "Wrong choices: no other pair is named for the two men", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_calendar", "note": "January and March honor Janus and Mars."},
+   {"claim": "Context: Caesar was born in July; Quintilis 'fifth' and Sextilis 'sixth'; the year once began in March", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roman_calendar", "note": "Born July 12 or 13, 100 BC (https://grokipedia.com/page/Julius_Caesar). The March start is what the Romans and modern historians infer from the month names."}
+  ]}
+ },
+ "unit_notes": "No errors; two small wording fixes (538413ba56, 24f5218903). No key changes. Not reachable: LacusCurtius (expired certificate, so Macrobius was read only as quoted elsewhere), Grokipedia 'Gladiator' (404)."}

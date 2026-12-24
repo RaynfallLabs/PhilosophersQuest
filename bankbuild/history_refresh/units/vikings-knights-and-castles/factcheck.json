@@ -1,0 +1,469 @@
+{
+ "unit": "vikings-knights-and-castles",
+ "questions": {
+  "41b4ab3045": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Vikings came from Norway, Denmark and Sweden",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vikings",
+     "note": ""
+    },
+    {
+     "claim": "Longships crossed the open sea",
+     "result": "ok",
+     "source": "https://www.vikingeskibsmuseet.dk/en/visit-the-museum/exhibitions/the-five-reconstructions/the-sea-stallion-from-glendalough-skuldelev-2",
+     "note": "The copy of Skuldelev 2 sailed from Roskilde to Dublin and back in 2007-2008. The original was built near Dublin and sunk at Roskilde."
+    },
+    {
+     "claim": "Raised from the sea floor in Denmark; nearly 100 feet long; oars for sixty men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skuldelev_ships",
+     "note": "Skuldelev 2: about 30 m (98 ft), 60 oars, salvaged from the bottom of Roskilde Fjord by the Danish National Museum, 1957-1962. The Viking Ship Museum also gives 60 oars."
+    },
+    {
+     "claim": "Key: about three feet of water floated it, so deep enough to cover a man's legs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skuldelev_ships",
+     "note": "Draft of 'just 1 m (3 ft 3 in)', which is waist-deep. https://grokipedia.com/page/Longship gives 0.5 to 1 m for longships."
+    },
+    {
+     "claim": "Wrong choices (a house, a church tower, a man on a horse) are all far deeper than 1 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skuldelev_ships",
+     "note": ""
+    },
+    {
+     "claim": "Context: rowed up shallow rivers, run onto a beach, raids by surprise",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Longship",
+     "note": "Also https://en.wikipedia.org/wiki/Viking_ships: shallow draft, beach landings, sailing up rivers."
+    }
+   ]
+  },
+  "72a516c86f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Leif Erikson, about the year 1000, in the Icelandic sagas",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leif_Erikson",
+     "note": ""
+    },
+    {
+     "claim": "He sailed west from Greenland to a land of wild grapes in North America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Leif_Erikson",
+     "note": "This is the Saga of the Greenlanders. In the Saga of Erik the Red he is blown off course on the way from Norway to Greenland. Both tell of the grapes, so the stem holds."
+    },
+    {
+     "claim": "Columbus came almost 500 years later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/L'Anse_aux_Meadows",
+     "note": "About 1000 to 1492."
+    },
+    {
+     "claim": "Wrong choice: Erik the Red stayed behind",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Erik_the_Red",
+     "note": "The saga: he fell from his horse on the way to the ship and did not go."
+    },
+    {
+     "claim": "Wrong choices: Harald Bluetooth (king of Denmark, about 958-986) and Ivar the Boneless (invaded England in 865)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harald_Bluetooth",
+     "note": "Ivar: https://en.wikipedia.org/wiki/Ivar_the_Boneless. No voyage to America is told of either."
+    },
+    {
+     "claim": "Context: Erik led the first Viking settlers to Greenland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Erik_the_Red",
+     "note": "He brought colonists in 985. A lost saga told of an earlier try by Snaebjorn galti that failed, so 'settlers' who stayed is right."
+    },
+    {
+     "claim": "Context: in 1960 Helge and Anne Stine Ingstad found the houses at L'Anse aux Meadows, which proved Vikings reached North America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/L'Anse_aux_Meadows",
+     "note": "Grokipedia credits both in 1960. Parks Canada (https://parks.canada.ca/lhn-nhs/nl/meadows/culture) and Wikipedia say that George Decker showed Helge the mounds in 1960, and that the couple's digs of 1961-1968 proved them Norse. Optional, more exact: 'In the 1960s Helge Ingstad and Anne Stine Ingstad dug up the remains of Viking houses ...'"
+    }
+   ]
+  },
+  "01767f5c37": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the horns on the helmets were made up in the 1800s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vikings",
+     "note": "Also https://en.wikipedia.org/wiki/Horned_helmet: 'a modern association starting in the 1800s'. The National Museum of Denmark allows that a few may have worn horns for display or cult, which the stem's 'warrior' picture does not contradict."
+    },
+    {
+     "claim": "Context: no horned helmet has ever been found from Viking times",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/weapons/helmets/",
+     "note": "The preserved helmet from Gjermundbu has no horns. The Danish horned helmets from Vekso are Bronze Age."
+    },
+    {
+     "claim": "Context: a costume designer put horns on the warriors in a famous German opera in 1876",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carl_Emil_Doepler",
+     "note": "Doepler, for Wagner's Ring at Bayreuth, 1876."
+    },
+    {
+     "claim": "Wrong choice: round wooden shields were real",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vikings",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: shirts of iron rings were real",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vikings",
+     "note": "Rare, for the rich. Mail was found at Gjermundbu: https://en.wikipedia.org/wiki/Gjermundbu_helmet"
+    },
+    {
+     "claim": "Wrong choice: dragon heads on ships were real",
+     "result": "ok",
+     "source": "https://vikingemuseetladby.dk/the-ships-grave/?lang=en",
+     "note": "The Ladby ship's prow kept the iron curls of a dragon's mane; the wood has rotted away. The Viking Ship Museum says 'probably' a dragon's head (https://www.vikingeskibsmuseet.dk/en/professions/education/the-longships/findings-of-longships-from-the-viking-age/ladby). A monk described such prows about 1040 (https://en.wikipedia.org/wiki/Viking_ships). Not an invention of the 1800s."
+    }
+   ]
+  },
+  "9542d05260": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a squire; page from about seven, squire from about fourteen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squire",
+     "note": "Also https://en.wikipedia.org/wiki/Squire and https://grokipedia.com/page/Page_(servant)."
+    },
+    {
+     "claim": "A squire cleaned the armor, cared for the horses and trained to fight",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squire",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: herald (messenger), steward (ran the household), vassal (held land for service)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herald",
+     "note": "Steward: https://en.wikipedia.org/wiki/Medieval_household . Vassal: https://en.wikipedia.org/wiki/Vassal . None is the stage after page."
+    },
+    {
+     "claim": "Context: squire comes from an old French word for a shield carrier",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squire",
+     "note": "Old French esquier."
+    },
+    {
+     "claim": "Context: might be made a knight at about twenty-one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Squire",
+     "note": "Many never were; 'might' is right."
+    }
+   ]
+  },
+  "1bce7c914d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Prince Edward of England captured the king of France in battle in 1356",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edward_the_Black_Prince",
+     "note": "Poitiers, September 19, 1356. King John II gave himself up to Denis de Morbecque, a knight on the prince's side, and was brought to the prince; histories credit the prince as commander. Optional: 'Prince Edward's army captured ...'"
+    },
+    {
+     "claim": "Froissart: that night the prince served the king at supper and would not sit at his table",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/source/froissart1.asp",
+     "note": "The night of the battle. The stem gives it as Froissart's report, which is right."
+    },
+    {
+     "claim": "Key: the knights' code was chivalry (brave, loyal, courteous)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chivalry",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: heraldry, cavalry, feudalism",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heraldry",
+     "note": "Coats of arms; soldiers on horseback; land held for service (https://en.wikipedia.org/wiki/Feudalism). None is a code of conduct."
+    },
+    {
+     "claim": "Context: protect the Church and the weak; many knights broke the code",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chivalry",
+     "note": "'Largely aspirational'; mercy went to high-status captives, not commoners."
+    },
+    {
+     "claim": "Context: chivalry and cavalry both come from French words for soldiers on horseback",
+     "result": "ok",
+     "source": "https://merriam-webster.com/dictionary/cavalry",
+     "note": "Chivalry from Old French chevalerie ('horse soldiery', https://en.wikipedia.org/wiki/Chivalry); cavalry from Middle French cavalerie, which French took from Italian."
+    }
+   ]
+  },
+  "2173a43460": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "King John attacked Rochester Castle in 1215; his men dug under the great tower and a corner fell",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rochester_Castle",
+     "note": "The mine was under the south-east corner of the keep. Also https://grokipedia.com/page/Rochester_Castle."
+    },
+    {
+     "claim": "Armies rolled wooden siege towers up to castle walls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Castle",
+     "note": ""
+    },
+    {
+     "claim": "Key: a moat full of water made both towers and tunnels much harder",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Moat",
+     "note": "It kept siege towers from the walls and made mining 'very difficult as well'. Also https://en.wikipedia.org/wiki/Castle and https://grokipedia.com/page/Moat. Attackers could fill or drain a moat; 'much harder' allows for that."
+    },
+    {
+     "claim": "Wrong choices: iron-bar gate, drawbridge, arrow slits do not stop a tunnel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Castle",
+     "note": "The portcullis closes the gate, the drawbridge crosses the moat, the slits are for shooting. The only other defense against mining named there is a stone skirt at the wall's foot, which is not offered."
+    },
+    {
+     "claim": "Context: a castle was the lord's home as well as his fortress",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Castle",
+     "note": ""
+    }
+   ]
+  },
+  "c2daf3ea52": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: serfs were tied to the land, worked the lord's fields and their own plots, and needed his consent to leave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Serfdom",
+     "note": "Also https://en.wikipedia.org/wiki/Serfdom."
+    },
+    {
+     "claim": "Wrong choices: yeoman (free farmer), burgher (townsman), vassal (held land from a greater lord)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yeoman",
+     "note": "Burgher: https://en.wikipedia.org/wiki/Burgess_(title) . Vassal: https://en.wikipedia.org/wiki/Vassal . None was tied to the land."
+    },
+    {
+     "claim": "Context: 'the lord could not sell them away from their land'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Serfdom",
+     "note": "Too absolute. It is the general rule (https://grokipedia.com/page/Serfdom), but in England some were sold without land: Wikipedia names 'villeins in gross', the 1911 Britannica cites Glastonbury Abbey's sale of Philipp Hardyng for 20 shillings and calls such sales rare (https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Villenage), and surviving English deeds include 'transfers of villeins alone, without lands' (https://www.cambridge.org/core/books/medieval-english-conveyances/villeins-and-their-lands/0460A52440128ECE28683E6E3393EF7A). Fix: 'in most places the lord could not sell them away from their land'."
+    }
+   ]
+  },
+  "45665b8942": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In 1095 the pope (Urban II) called on the knights of Europe to take a city from its Muslim rulers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Crusade",
+     "note": "He also called for help to the Byzantine Empire, and not every version of the sermon names Jerusalem; his later preaching does (https://en.wikipedia.org/wiki/First_Crusade)."
+    },
+    {
+     "claim": "Thousands sewed cloth crosses to their clothes and went",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Crusade",
+     "note": "Estimates run from 60,000 to over 100,000 people."
+    },
+    {
+     "claim": "The Crusades went on for almost two hundred years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crusades",
+     "note": "1095 to 1291."
+    },
+    {
+     "claim": "Key: Jerusalem",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crusades",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Constantinople was Christian until 1453",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Constantinople",
+     "note": "The Fourth Crusade sacked it in 1204, but had not set out for it, and it had no Muslim rulers."
+    },
+    {
+     "claim": "Wrong choices: Mecca and Baghdad were not the goal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crusades",
+     "note": "Neither is named as the aim of any Crusade."
+    },
+    {
+     "claim": "Context: taken in 1099, many Muslims and Jews killed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Crusade",
+     "note": "July 15, 1099. Also https://en.wikipedia.org/wiki/Jerusalem_during_the_Crusader_period."
+    },
+    {
+     "claim": "Context: a Muslim army won it back 88 years later; wars until 1291",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Crusades",
+     "note": "Saladin, October 1187; Acre fell May 18, 1291."
+    }
+   ]
+  },
+  "68006d1712": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ships brought the plague to Sicily in October 1347",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black_Death",
+     "note": "Genoese ships, at Messina."
+    },
+    {
+     "claim": "Within about six years it had spread as far as Russia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_Death",
+     "note": "Northern Russia 1352, Moscow 1353. Grokipedia dates Russia 1349-1351, still within six years."
+    },
+    {
+     "claim": "By most counts at least one in three people in Europe died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death",
+     "note": "Usual range one third to one half; Daileader 45-50%, Benedictow 60%, Gottfried 25-45%. 'By most counts' is fair."
+    },
+    {
+     "claim": "Key: the Black Death",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black_Death",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Spanish flu (1918), smallpox, yellow fever",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yellow_fever",
+     "note": "Yellow fever's first recorded outbreaks in the Americas are from 1647. The flu: https://en.wikipedia.org/wiki/Spanish_flu . None is the sickness of 1347."
+    },
+    {
+     "claim": "Context: people then called it the Great Pestilence; today's name came much later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_Death",
+     "note": "'Great pestilence'; 'Black Death' in English from 1755 (Grokipedia: 1823)."
+    },
+    {
+     "claim": "Context: no one then knew what caused it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Black_Death",
+     "note": "They blamed God's anger, bad air, the planets and the Jews."
+    }
+   ]
+  },
+  "e37a961e1a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Joan of Arc, a farmer's daughter of about seventeen in 1429, told Prince Charles that God had sent her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Joan_of_Arc",
+     "note": ""
+    },
+    {
+     "claim": "He gave her armor and sent her with an army to Orleans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "note": "Charles had plate armor made for her and sent her with a relief army."
+    },
+    {
+     "claim": "Orleans was 'a city the English had surrounded'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Siege_of_Orl%C3%A9ans",
+     "note": "Not true as stated: the English had too few men for a full ring and left the north-east open, and Joan herself rode in from the east. Grokipedia: 'a full encirclement proved challenging'. Wikipedia (https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)): 'the northeast basically left open'. Fix: 'to Orléans, a city the English were besieging' (or 'had been attacking for six months')."
+    },
+    {
+     "claim": "'Nine days later the English gave up and marched away'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "note": "Nine days is right only from her arrival (April 29 to May 8, 1429). As written it can be read as nine days after the prince sent her, but the army left Blois about April 26. Fix: 'Nine days after she got there, the English gave up and marched away.'"
+    },
+    {
+     "claim": "Wrong choices: Eleanor of Aquitaine (died 1204), Catherine of Siena (died 1380), Margaret of Anjou (born 1430)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Margaret_of_Anjou",
+     "note": "None was alive in 1429. https://grokipedia.com/page/Eleanor_of_Aquitaine ; https://grokipedia.com/page/Catherine_of_Siena"
+    },
+    {
+     "claim": "Context: never taught to read or write; from a small village",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "note": ""
+    },
+    {
+     "claim": "Context: captured the next year; put to death in 1431 at about nineteen by a court on the English side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Joan_of_Arc",
+     "note": "Captured May 23, 1430; burned May 30, 1431; tried by Bishop Cauchon's court under English influence."
+    }
+   ]
+  },
+  "e2ac64a809": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: samurai",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samurai",
+     "note": ""
+    },
+    {
+     "claim": "Armor of many small plates laced with silk cord",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Japanese_armour",
+     "note": "Small iron or leather scales laced with silk or leather cords; larger plates came in from the 1500s."
+    },
+    {
+     "claim": "They wore two swords and shot arrows from horseback",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samurai",
+     "note": "Both are true of samurai. The archery is the early centuries' way of war, and the pair of swords became the legal mark in the 1600s."
+    },
+    {
+     "claim": "'Each was sworn to serve a lord'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/R%C5%8Dnin",
+     "note": "'Each' is too strong: a ronin was 'a samurai who had no lord or master', and still a samurai. Fix: 'and most were sworn to serve a lord'."
+    },
+    {
+     "claim": "Wrong choices: ninja, shoguns, daimyo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samurai",
+     "note": "Daimyo and shoguns belonged to the warrior class but 'were not called samurai'. Ninja were covert agents (https://grokipedia.com/page/Ninja)."
+    },
+    {
+     "claim": "Context: samurai comes from an old Japanese word that means to serve",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samurai",
+     "note": "Saburau."
+    },
+    {
+     "claim": "Context: daimyo were the lords, the shogun the chief general over them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Daimyo",
+     "note": ""
+    },
+    {
+     "claim": "Context: ninja were hired as spies",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ninja",
+     "note": "'Frequently hired by daimyo' for espionage."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All 11 keys are right and no wrong choice is defensible. The error and the uncertain points are in single phrases of a stem or context, each with a small fix. Britannica could not be read (blocked), so the second source was mostly Wikipedia or a museum."
+}

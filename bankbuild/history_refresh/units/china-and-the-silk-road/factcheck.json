@@ -1,0 +1,120 @@
+{
+ "unit": "china-and-the-silk-road",
+ "questions": {
+  "53e20f6bb2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Qin Shi Huang joined China into one country and took a title meaning First Emperor", "result": "ok", "source": "https://grokipedia.com/page/Qin_Shi_Huang", "note": "'First Emperor of Qin'; Wikipedia glosses Shi Huangdi as 'First Emperor'."},
+    {"claim": "King at thirteen, of one of seven warring kingdoms; the other six conquered by 221 BC", "result": "ok", "source": "https://grokipedia.com/page/Qin_Shi_Huang", "note": "'ascended the throne in 246 BCE at age 13'; 'eliminated the remaining six Warring States'."},
+    {"claim": "Wrong choices: Liu Bang, Kublai Khan, Genghis Khan", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han", "note": "Liu Bang founded the Han after the Qin fell; the two khans lived about 1,400 years later."},
+    {"claim": "Context: Qin was his kingdom's name; Liu Bang began the Han in 202 BC", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han", "note": "'the founding emperor of the Han dynasty of China from 202 BC'."},
+    {"claim": "Context: Kublai Khan, a Mongol, conquered China about 1,500 years after the First Emperor", "result": "ok", "source": "https://grokipedia.com/page/Kublai_Khan", "note": "Completed in 1279; 221 BC to 1279 is 1,499 years."}
+   ]
+  },
+  "97ee1d4cf2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the wall was meant above all to keep out horsemen from the northern grasslands", "result": "ok", "source": "https://grokipedia.com/page/Great_Wall_of_China", "note": "'primarily to defend against invasions by nomadic tribes from the steppes'; Wikipedia: 'various nomadic groups from the Eurasian Steppe'."},
+    {"claim": "Guards signaled with fire or smoke from tower to tower", "result": "ok", "source": "https://grokipedia.com/page/Great_Wall_of_China", "note": "'controlled fires at night or smoke signals'."},
+    {"claim": "One dynasty after another built it over about two thousand years", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "note": "First walls 7th century BC; the Ming built until 1644."},
+    {"claim": "Wrong choices: pirates from the eastern sea, Roman soldiers, armies from India", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "note": "The wall runs across the north, and no source gives any of these as its purpose."},
+    {"claim": "Context: the Xiongnu, and later the Mongols, raided and invaded from the north", "result": "ok", "source": "https://grokipedia.com/page/Great_Wall_of_China", "note": "'nomadic tribes such as the Xiongnu and Mongols'."},
+    {"claim": "Context: many walls; it cannot be seen from the Moon with the naked eye", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "note": "'cannot be seen by the naked human eye from the Moon'. Told as a myth, rightly."}
+   ]
+  },
+  "7776d72698": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: thousands of clay soldiers were buried in the pits", "result": "ok", "source": "https://en.wikipedia.org/wiki/Terracotta_Army", "note": "'more than 8,000 soldiers' by estimate."},
+    {"claim": "Farmers digging a well in a drought in March 1974", "result": "ok", "source": "https://grokipedia.com/page/Terracotta_Army", "note": "March 29, 1974, 'during a severe drought'."},
+    {"claim": "Deep pits near the First Emperor's tomb", "result": "ok", "source": "https://en.wikipedia.org/wiki/Terracotta_Army", "note": "About 1.5 km east of the burial mound; Grokipedia gives 6.5 meters for Pit 1."},
+    {"claim": "Wrong choices: gold coins, bamboo books, jade dragons", "result": "ok", "source": "https://grokipedia.com/page/Terracotta_Army", "note": "No such find in the pits."},
+    {"claim": "Context: the farmers found parts of a life-size clay soldier; about 8,000 were buried with clay horses and chariots to guard him", "result": "ok", "source": "https://grokipedia.com/page/Terracotta_Army", "note": "A clay head and bronze arrowheads came up first. The 8,000 is an estimate; most are still in the ground."},
+    {"claim": "Context: more than 2,000 years ago; the tomb itself is still unopened", "result": "ok", "source": "https://en.wikipedia.org/wiki/Terracotta_Army", "note": "Buried 210-209 BC; 'The tomb remains unopened'."}
+   ]
+  },
+  "bb5c5f5896": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: silk", "result": "ok", "source": "https://dsr.nii.ac.jp/toyobunko/VIII-5-B2-7/V-1/page/0283.html.en", "note": "Aurel Stein's summary of Xuanzang: mulberry seeds and silkworms' eggs."},
+    {"claim": "China's rulers guarded the secret for many centuries", "result": "ok", "source": "https://grokipedia.com/page/History_of_silk", "note": "'For over two millennia, China guarded sericulture as a state secret'."},
+    {"claim": "Legend: a Chinese princess, sent to marry a king far to the west, hid eggs and seeds in her headdress, which the guards did not dare to search", "result": "ok", "source": "https://dsr.nii.ac.jp/toyobunko/VIII-5-B2-7/V-1/page/0283.html.en", "note": "'concealing them in the lining of her headdress, which the chief of the frontier guards did not dare to examine'. The king was Khotan's. Told as a legend, rightly."},
+    {"claim": "Wrong choices: tea, paper, porcelain", "result": "ok", "source": "https://www.britishmuseum.org/collection/object/A_1907-1111-73", "note": "Read through the search result. Only silk needs both eggs and tree seeds."},
+    {"claim": "Context: silkworms eat mulberry leaves and spin the cocoons that silk comes from", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_silk", "note": ""},
+    {"claim": "Context: the monk Xuanzang wrote it down in the 600s; no one knows whether she was real", "result": "ok", "source": "https://www.britishmuseum.org/collection/object/A_1907-1111-73", "note": "Read through the search result: the museum cites Xuanzang's Da Tang xiyu ji, chapter 12 (finished 646)."}
+   ]
+  },
+  "7fc0997fee": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the web of routes is called the Silk Road", "result": "ok", "source": "https://grokipedia.com/page/Silk_Road", "note": "'a decentralized network of caravan paths linking China to Central Asia, Persia, and the Mediterranean basin'."},
+    {"claim": "Camels carried Chinese goods west; glass, gold and fine horses came back", "result": "ok", "source": "https://grokipedia.com/page/Silk_Road", "note": "'Glassware, textiles, wool, and precious metals like gold and silver flowed eastward'; horses 'were imported to China in large numbers'."},
+    {"claim": "Goods were passed from town to town and few made the whole trip", "result": "ok", "source": "https://grokipedia.com/page/Silk_Road", "note": "'Merchants rarely traversed the entire route; instead, a relay mechanism prevailed.'"},
+    {"claim": "Wrong choices and context: the Royal Road crossed the Persian Empire", "result": "ok", "source": "https://en.wikipedia.org/wiki/Royal_Road", "note": "Susa to Sardis. Some stretches in Iran later served the Silk Road too, but it was one road and never the name of the web from China."},
+    {"claim": "Wrong choices and context: the Incense Road crossed Arabia; the Amber Road ran from the Baltic to Italy", "result": "ok", "source": "https://en.wikipedia.org/wiki/Amber_Road", "note": "Aquileia in Italy is 'near one end of the road'. For incense: https://en.wikipedia.org/wiki/Incense_trade_route (southern Arabia to the Mediterranean)."},
+    {"claim": "Context: a German geographer made the name popular in 1877", "result": "ok", "source": "https://en.wikipedia.org/wiki/Silk_Road", "note": "'first popularized in 1877 by Ferdinand von Richthofen'; the term is a little older, so 'made popular' is the right verb."}
+   ]
+  },
+  "576c4390e6": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: the chemists had hoped to make a drug to make people live forever", "result": "ok", "source": "https://grokipedia.com/page/History_of_gunpowder", "note": "'an elixir of immortality'; Wikipedia (Gunpowder): 'an accidental byproduct from experiments seeking to create the elixir of life'."},
+    {"claim": "Saltpeter, sulfur and charcoal, more than a thousand years ago", "result": "ok", "source": "https://grokipedia.com/page/History_of_gunpowder", "note": "Mid-9th century."},
+    {"claim": "An old Chinese book warned of burned hands and faces and a burned house", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gunpowder", "note": "Zhenyuan miaodao yaolüe: 'their hands and faces have been burnt, and even the whole house where they were working burned down'. The mix was sulfur, realgar and saltpeter with honey, so 'a mix like it' is right."},
+    {"claim": "Wrong choices: a weapon, a powder to light the sky, a fuel", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gunpowder", "note": "Weapons and fireworks came afterwards."},
+    {"claim": "Context: the Chinese name still means 'fire medicine'", "result": "ok", "source": "https://grokipedia.com/page/History_of_gunpowder", "note": "huoyao."},
+    {"claim": "Context: Chinese soldiers were using it in war by the year 904", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/History_of_gunpowder", "note": "Too firm. The record of 904 says only that troops at Yuzhang were to 'let fire' fly at a gate; a later writer explained the words as firebombs and fire arrows, and this page calls it 'the first possible reference'. Grokipedia and Wikipedia's Gunpowder page do give 904 as the first recorded use. Gunpowder arrows are well recorded from 969 to 975. Fix: 'Chinese soldiers were using it in war in the 900s'."},
+    {"claim": "Context: it reached Europe in the 1200s", "result": "ok", "source": "https://grokipedia.com/page/History_of_gunpowder", "note": "'arrived in Europe during the 13th century'; Roger Bacon, about 1267."}
+   ]
+  },
+  "08bd968c02": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: the Chinese made paper first", "result": "ok", "source": "https://grokipedia.com/page/History_of_paper", "note": "Oldest piece, from Fangmatan, about 179-141 BC."},
+    {"claim": "Europe's writers were still copying books onto animal skins in the year 1000", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_paper", "note": "Parchment; the oldest paper document known in Europe is of the 11th century, from Spain."},
+    {"claim": "Plant fibers and old rags beaten to pulp and dried in thin sheets for about a thousand years by then", "result": "ok", "source": "https://grokipedia.com/page/History_of_paper", "note": "'mulberry tree bark, hemp fibers, old rags, and fishnets' about AD 105, with plainer paper two centuries before."},
+    {"claim": "Wrong choices: Egyptians, Romans, Arabs", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_paper", "note": "Egypt's papyrus is laminated strips, not pulp; the Arabs came to paper in the 700s; the Romans had none."},
+    {"claim": "Context: papyrus was strips of a water plant pressed together", "result": "ok", "source": "https://grokipedia.com/page/History_of_paper", "note": "'produced from the aquatic sedge plant'."},
+    {"claim": "Context: the Arabs learned to make paper from the Chinese in the 700s", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/History_of_paper", "note": "The date is right; the teachers are disputed. The old story is that Chinese prisoners taught it after the battle of Talas in 751. Jonathan Bloom calls that 'unlikely to be factual', because paper was already in use in Samarkand, in Central Asia, decades earlier (also https://en.wikipedia.org/wiki/Samarkand_paper, 'likely apocryphal'). Fix: 'The craft spread west from China across Asia, reached the Arabs in the 700s, and reached Spain by the 1100s.'"},
+    {"claim": "Context: the craft reached Spain by the 1100s", "result": "ok", "source": "https://grokipedia.com/page/History_of_paper", "note": "The mill at Xàtiva is dated 1056 or 1151; 'by the 1100s' covers both."}
+   ]
+  },
+  "090da5b856": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Genghis Khan", "result": "ok", "source": "https://grokipedia.com/page/Genghis_Khan", "note": ""},
+    {"claim": "He joined the feuding tribes of herders into a single army in 1206", "result": "ok", "source": "https://grokipedia.com/page/Genghis_Khan", "note": "The assembly of 1206 was 'formally unifying the Mongol tribes under Temüjin'; the tribes became one force in units of ten."},
+    {"claim": "He, his sons and grandsons built the largest empire of connected land in history", "result": "ok", "source": "https://grokipedia.com/page/Genghis_Khan", "note": "'the largest contiguous land empire in history, completed under his successors'."},
+    {"claim": "Wrong choices: Attila, Tamerlane, Kublai Khan", "result": "ok", "source": "https://en.wikipedia.org/wiki/Timur", "note": "Tamerlane was born in the 1320s or 1330s; Attila died in 453; Kublai was born in 1215."},
+    {"claim": "Context: from the Sea of Japan to eastern Europe", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mongol_Empire", "note": "'stretched from the Sea of Japan to Eastern Europe'."},
+    {"claim": "Context: his armies killed enormous numbers, perhaps millions", "result": "ok", "source": "https://en.wikipedia.org/wiki/Genghis_Khan", "note": "'The Mongol army under Genghis killed millions of people.' The usual 20 to 40 million counts the whole conquest and is thought too high (Grokipedia). True as written, but a little soft; 'millions of people' without 'perhaps' is supported."},
+    {"claim": "Context: Kublai was his grandson; Attila led the Huns more than 700 years earlier", "result": "ok", "source": "https://en.wikipedia.org/wiki/Attila", "note": "434 to 453; 753 years before 1206."}
+   ]
+  },
+  "069cf0c8aa": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Marco Polo", "result": "ok", "source": "https://grokipedia.com/page/Marco_Polo", "note": ""},
+    {"claim": "Left Venice with his father and uncle, merchants, and traveled for years to Kublai Khan's court", "result": "ok", "source": "https://grokipedia.com/page/Marco_Polo", "note": "Three and a half years, arriving in 1275."},
+    {"claim": "He said that he served the Khan for seventeen years", "result": "ok", "source": "https://grokipedia.com/page/Marco_Polo", "note": "Rightly given as his own claim: his name is not in the Yuan records, though most scholars accept that he was there."},
+    {"claim": "His book was read all over Europe", "result": "ok", "source": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo", "note": "'a rare popular success in an era before printing'; about 150 manuscripts survive in many languages."},
+    {"claim": "Wrong choices: Columbus, Vespucci, Cabot", "result": "ok", "source": "https://en.wikipedia.org/wiki/Marco_Polo", "note": "All lived about two centuries later. Cabot was a citizen of Venice, but he never met Kublai Khan, who died in 1294."},
+    {"claim": "Context: about seventeen in 1271, home after twenty-four years", "result": "ok", "source": "https://en.wikipedia.org/wiki/Marco_Polo", "note": "'They returned to Venice in 1295, after 24 years'."},
+    {"claim": "Context: Columbus, about two hundred years later, owned a copy and wrote notes in it", "result": "ok", "source": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo", "note": "'A heavily annotated copy of Polo's book was among the belongings of Columbus.' Scholars see more than one hand in the notes, Columbus's among them; he may have got this copy only in 1497, so no card should say that he carried it in 1492."}
+   ]
+  },
+  "554c99b224": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a giraffe was taken for the qilin", "result": "ok", "source": "https://grokipedia.com/page/Zheng_He", "note": "'giraffes delivered from East Africa in 1414 and interpreted as auspicious qilin'."},
+    {"claim": "Zheng He's fleets crossed the Indian Ocean between 1405 and 1433, as far as Africa", "result": "ok", "source": "https://grokipedia.com/page/Zheng_He", "note": "'seven large-scale maritime expeditions between 1405 and 1433'."},
+    {"claim": "Wrong choices: zebra, ostrich, hippopotamus", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ming_treasure_voyages", "note": "Zebras and ostriches reached the court too (1419), but every source ties the qilin to the giraffe."},
+    {"claim": "Context: it came to the emperor in 1414", "result": "ok", "source": "https://en.wikipedia.org/wiki/Qilin", "note": "The 12th year of the Yongle Emperor. It was a gift from Bengal, so 'reached the emperor's court' is right and 'Zheng He brought it' would not be."},
+    {"claim": "Context: the qilin appeared when a good man ruled; the court welcomed it as a lucky sign", "result": "ok", "source": "https://metmuseum.org/art/collection/search/51649", "note": "Read through the search result: a beast 'said to appear under a virtuous ruler'. The emperor himself played it down; 'the court' is right."},
+    {"claim": "Context: an artist painted its picture", "result": "ok", "source": "https://www.worldhistory.org/image/10024/giraffe-tribute-to-emperor-yongle/", "note": "Read through the search result: Shen Du, at the emperor's order. The scroll in Philadelphia is now dated to the 1500s, a later copy; the context names neither, so it stands."},
+    {"claim": "Context: about 300 ships and more than 27,000 men in the first fleet, by the usual count", "result": "ok", "source": "https://grokipedia.com/page/Zheng_He", "note": "'317 ships' and 'over 27,000 personnel'."}
+   ]
+  }
+ },
+ "unit_notes": "Ten questions checked: 8 ok, 2 uncertain, no error. Every key and every wrong choice holds; both doubts are one sentence of a context. 576c4390e6: 904 is only the first POSSIBLE use of gunpowder in war; write 'in the 900s'. 08bd968c02: who taught the Arabs to make paper is disputed (the story of the Chinese prisoners is probably a legend); write that the craft spread west and reached them in the 700s. Optional: 090da5b856, 'perhaps millions' can be 'millions'. Encyclopaedia Iranica refused WebFetch, and Bloom's own article would not open as text, so his view rests on Wikipedia and search summaries; the British Museum, Metropolitan Museum and World History Encyclopedia pages were read through search results only."
+}

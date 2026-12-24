@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "9b73905806": {
@@ -10,15 +10,13 @@
    ],
    "flag": []
   },
-  "df47f133e6": {
+  "482a3e13f5": {
    "fail": [],
-   "warn": [
-    "history_named_anchor: history_named_anchor: stem contains no named person, no specific date/year, and no specific moment phrase -- voice rule violation"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
-  "6727f17d26": {
+  "3195cfb400": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -32,33 +30,35 @@
     "date_key: \"The 18th century\" is a date but not an anchor; fine only as an order or age question"
    ]
   },
-  "58f5c104d1": {
+  "782d76c274": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "6fe830718c": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "c12b800813": {
+  "b8342de450": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(49>45)"
+    "voice: long(54>45)"
    ],
    "flag": []
   },
-  "f6e7bea9dd": {
+  "cbeb9cb9cc": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(47>45)"
+   ],
+   "flag": []
+  },
+  "779a55e35e": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "842058396f": {
+  "58674b3d05": {
    "fail": [],
    "warn": [],
    "info": [],

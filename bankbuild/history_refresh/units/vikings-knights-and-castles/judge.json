@@ -1,0 +1,130 @@
+{
+ "unit": "vikings-knights-and-castles",
+ "questions": {
+  "41b4ab3045": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Who the Vikings were is the first core fact of the unit. T3 leaves it to this unit, and the stem gives it away. The key is a depth of water in disguise, a bare number, when what matters is what the shallow ship let them do.",
+     "fix": "Key the people and keep the ship: 'Raiders from Norway, Denmark and Sweden crossed the open sea in long, narrow ships more than a thousand years ago. The ships needed only about three feet of water, so the crews could row far up a river and surprise a town. What do we call these people?' Key 'Vikings'; wrong choices 'Franks', 'Huns', 'Saxons'. Not 'Normans', who came from them."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three choices are deep and one is shallow, and a stem that dwells on so great a ship signals a surprise, so the smallest wins. A ship that needs water as deep as a church tower is not a live choice. 'Deep enough to cover' four times over is hard to read aloud.",
+     "fix": "The rewrite cures it."
+    }
+   ]
+  },
+  "72a516c86f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The three wrong men all carry nicknames (the Red, Bluetooth, the Boneless) and the key is the only plain name.",
+     "fix": "Swap 'Ivar the Boneless' for 'Olaf Tryggvason', king of Norway at the time (add him to facts.md). Not Bjarni Herjolfsson: one saga says that he saw the land first."
+    }
+   ]
+  },
+  "01767f5c37": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem asks about the picture of 'a Viking warrior', but one choice is part of a ship.",
+     "fix": "'Cartoons and football teams have their own picture of the Vikings.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "For the fact-checker: the dragon heads rest on the iron curls of a mane at Ladby, and not every ship had one (F9).",
+     "fix": "In the context: 'Some Viking ships did carry dragon heads.'"
+    }
+   ]
+  },
+  "9542d05260": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "1bce7c914d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Would not sit down at his table' leaves open whose table.",
+     "fix": "'... served the king at supper and would not sit down at the king's table.'"
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "Poitiers and Froissart are above this grade. The fact asked is not, and the stem can be followed without them.",
+     "fix": "If it is shortened, drop the writer's name: 'That night, one writer said, the prince served the king at supper ...' and name Froissart in the context."
+    }
+   ]
+  },
+  "2173a43460": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key can be reasoned out with no history. Asked what stops both a tunnel and a rolling tower, a kid sees that a gate, a drawbridge and arrow slits do nothing about a tunnel, and 'full of water' finishes it. It is also the longest choice and the only one that says how it works.",
+     "fix": "Key the name: 'Castle builders often dug a wide, deep ditch all the way round the walls and let water into it. Attackers could not roll a wooden tower across it, and a tunnel dug beneath it could flood. The people inside crossed it by a drawbridge. What was this ditch called?' Key 'A moat'; wrong choices 'A keep', 'A dungeon', 'A portcullis'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Two stories are joined: King John's tunnel at Rochester, and 'other armies' with towers. 'One corner of it' could be a corner of the tunnel.",
+     "fix": "Move Rochester to the context or the card."
+    }
+   ]
+  },
+  "c2daf3ea52": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "45665b8942": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'The pope' has no name in the stem.",
+     "fix": "'Pope Urban II called on the knights of Europe in 1095 ...'"
+    }
+   ]
+  },
+  "68006d1712": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The Spanish flu is known by its year, 1918, so 'October 1347' weakens it.",
+     "fix": "'Cholera' is as well known and carries no date."
+    }
+   ]
+  },
+  "e37a961e1a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "'Nine days later the English gave up' is the fact that T3 `plague-and-the-hundred-years-war` plans to use; the lead gives T1 the voices and T3 Orléans.",
+     "fix": "'... told their prince that saints had spoken to her and that God had sent her. He gave her armor and sent her with an army, and the French began to win. Who was she?' Orléans can stay in the context."
+    }
+   ]
+  },
+  "e2ac64a809": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Eleven questions, eleven different keys, no plain date keyed. Leif Erikson, the horned helmets, the squire, chivalry, serfs, Jerusalem, the Black Death, Joan and the samurai are all asked at the plain level that the lead's notes set for T1. The gap is the first core fact, who the Vikings were: it is only setting, in the unit's weakest question (41b4ab3045). The gate's warning on 9542d05260 (no named person) is cleared: a squire is a kind of person, and the stem is concrete. L'Anse aux Meadows is only in a context, so the card should tell how the Ingstads found it. The Crusades context names the killing of Muslims and Jews in 1099 plainly and without dwelling on it. The twin on e37a961e1a is fair: philosophy keys the news that made a poet laugh, this one the girl herself. The unit had no factcheck.json when it was judged."
+}

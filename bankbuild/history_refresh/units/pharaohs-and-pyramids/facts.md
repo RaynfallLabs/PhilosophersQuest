@@ -59,3 +59,8 @@ F38. The embalmers took out the stomach, intestines, liver and lungs and left th
 The Nile's flood (Q1); the pharaoh, a god on earth (Q2); the pyramids as tombs (Q3);
 the Sphinx (Q4); the mummy (Q5); hieroglyphs (Q6); papyrus (Q7); Tutankhamun, Carter
 and 1922 (Q8); Cleopatra and Rome (Q9); Sumer's writing on clay (Q10); Hammurabi (Q11).
+
+## Added at the revision (2026-12-24)
+F39. 'Kemet' is formed from the hieroglyphs for 'black' and 'likely refers to the fertile black soils of the Nile floodplains, distinct from the deshret', the 'red land' of the desert. https://en.wikipedia.org/wiki/Names_of_Egypt
+F40. CORRECTS F16: the oldest mummies known are not Egyptian (smoke-dried bodies in southern China and Southeast Asia, then the Chinchorro of Chile), and an Egyptian body of about 3600 BC once thought to be dried by sand had been embalmed. True and safe: in early Egypt some bodies buried in hot, dry sand were dried by accident, before the pyramids. https://grokipedia.com/page/Mummy ('preserved accidentally by burial in hot, rainless sands') ; https://www.cbsnews.com/news/oldest-mummies-smoke-dried-found-asia-study ; https://www.york.ac.uk/news-and-events/news/2018/research/mummy-embalming-turin/ (the last two from the fact-check)
+F41. Kanji are characters taken from Chinese writing and used to write Japanese, in real use in Japan from about the 400s AD. https://en.wikipedia.org/wiki/Kanji
