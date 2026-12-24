@@ -1657,3 +1657,18 @@ stays the place. T4 stays about 72% US ("keep it").
   gated 3/3, scored, saved. A scan of every unit: 0 stale. The shipped-card
   check on all picks so far: {}.
 - audit:late launched (the five newest T4 units and the two newest T5).
+- Late audit (the five newest T4 units, the two newest T5): all seven
+  clean, 63 questions. One low, applied (active voice): the Hawaii context
+  and card now say the Republic of Hawaii, "whose leaders had overthrown
+  Queen Liliʻuokalani in 1893", handed the islands over. b941 re-gated 3/3,
+  scored, saved; final 0. Kept as checked: the Trail of Tears "more than a
+  thousand died on the way" (the Park Service's words); Gorée's two
+  attributed counts. Every unit is now audited.
+- Sweep so far (not the bank yet): unit titles take the house Title Case
+  ("As" in three: America's Regions As Geographers See Them, Rivers As
+  America's First Highways, Maps As Arguments); topic_titles.json carries
+  geography's 127 unit titles; anti_rote.py, moral_vision §6 and a test in
+  test_quizgen_deterministic.py name geography grade-aligned at T1-T2;
+  test_geography_grade_bank.py's degree check now reads a number as a
+  latitude or longitude only beside a direction, the word, or a numbered
+  parallel (temperatures, swings and Pisa's tilt pass), with a self-test.

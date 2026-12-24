@@ -1,0 +1,21 @@
+{
+ "unit": "how-the-united-states-grew-on-the-map",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "f8214081f5",
+   "rule": 6,
+   "severity": "low",
+   "what": "context: 'when the Republic of Hawaii, which had replaced the kingdom, handed the islands over'. The agentless 'which had replaced the kingdom' hides who ended the kingdom; the unit's stance is colonialism honest both ways, said plainly in one clause. One clause naming the overthrow leaves the key on the place (the overthrow itself is still never asked).",
+   "fix": "when the Republic of Hawaii, whose leaders had overthrown Queen Liliʻuokalani in 1893, handed the islands over"
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "card: 'In 1898 the Republic of Hawaii, which had replaced the kingdom, handed the islands over there,' (the same agentless clause as f8214081f5's context).",
+   "fix": "In 1898 the Republic of Hawaii, whose leaders had overthrown Queen Liliʻuokalani in 1893, handed the islands over there,"
+  }
+ ],
+ "note": "T4 audit, all nine questions and the card read. Clean, with one optional low pair: Hawaii's republic is said to have 'replaced the kingdom' with no one doing it (context of f8214081f5 and the card); the fix names the overthrow in one clause. Otherwise the stance holds in every question: each piece is named as already home to Native nations (the Pawnee, Osage and Sioux; the Seminole; the Comanche; the Chinook, Nez Perce and Cayuse; the Navajo, Apache and Ute; the Tlingit, with the sale 'made without asking'), the Mexican Cession follows 'the war that Mexico lost' with no boast, and the Tohono O'odham's Baboquivari Peak is told as their belief with respect. The Pig War's 'only casualty was the pig' is the plain record, not a wink. Lines of latitude carry no numbers; no Taiwan; no singular they."
+}
