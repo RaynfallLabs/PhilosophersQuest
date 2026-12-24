@@ -59,3 +59,27 @@ older not_here line in units.json.
   millions"), exactly as a stem must.
 - A quotation is never cut just before the words that matter (Stephens goes on to
   name slavery).
+
+## Between the tiers: what T1 claims (ruled 2026-12-24)
+T1 keys the plain name or the plain fact; the higher tier keeps the how, the why and
+the cost, and never asks the T1 fact again.
+- **T2:** what a mummy, a pharaoh and papyrus are; the Sphinx's lion body; whose tomb was opened in 1922; writing on
+  clay; "democracy" as Athens' word; Sparta's boys leaving home at seven; Persia as the invader; the 300 at
+  Thermopylae; the runner and the race; the olive crown; Alexander by name; Augustus as the first emperor (ruled T1); gladiators;
+  aqueducts; Pompeii by name; Latin's daughter languages; Qin Shi Huang by name; the clay army; paper and silk as China's.
+- **T3:** Genghis Khan, Marco Polo and Zheng He by name; squire, serf and chivalry; what the Crusades were for; the Black Death and
+  Joan of Arc by name; the samurai; the eagle on the cactus; Tenochtitlan as an island city; Inca rope bridges; Cortés and Pizarro by
+  name; smallpox as the great killer; da Gama; Magellan's death and his one ship; Vespucci; Drake; the Armada's defeat; Prince Henry;
+  the first press. (T3 has no Maya unit, so the Maya are all here.)
+- **T4:** Penn; Roger Williams; Elizabeth Freeman; Madison as "Father"; the three branches; the first ten amendments;
+  Washington giving up power after two terms (ruled T1); "remember the ladies"; Hamilton's duel; July 4, 1826; Dolley Madison;
+  the anthem; France as the seller of Louisiana; Sacagawea; the Alamo; forty-niners; Sequoyah; Tecumseh by name; the Trail of Tears by
+  name; Little Bighorn; Chief Joseph's words; the golden spike; how Douglass learned to read; Truth's lawsuit; Tubman's trips
+  and the Combahee raid; the cotton gin; Lee and Grant; the closing words at Gettysburg; Booth and Ford's Theatre; what the 13th
+  Amendment did; Juneteenth; Morse, Bell, Edison, the Wrights, Ford; Anthony's arrest; Barton; Dix; Hull House; Ellis Island.
+- **T5:** why Veterans Day is November 11; Hitler by name; Rosie; the code talkers; what D-Day was; Anne Frank; Rosa Parks; the boycott; "I have a dream"; Ruby Bridges; Thurgood Marshall; the sit-in; what the act of 1964 did; Sputnik;
+  Kennedy's promise; the Berlin Wall's opening (its year is T5's); the 19th Amendment; Earhart.
+- Dix, Addams and Chief Joseph: T1 keys who each was and what for; T4 keys a second fact.
+- The atomic bomb is T5's whole (`the-war-against-japan`, OPEN); T1 does not ask it.
+- Mansa Musa: T1 `explorers-of-the-wide-world` keys the king with the gold on the map of
+  1375; T3 `the-empires-of-west-africa` keys what his journey did and what he built.
