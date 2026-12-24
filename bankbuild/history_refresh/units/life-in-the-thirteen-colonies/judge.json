@@ -1,0 +1,92 @@
+{
+ "unit": "life-in-the-thirteen-colonies",
+ "questions": {
+  "da8d36a894": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem carries five facts about one man, and 'he paid' has two owners: the king pays the debt, and then the son pays the Lenape.",
+     "fix": "'King Charles II owed a lot of money to an admiral who had died. In 1681 the king settled the debt by giving the admiral's son a huge piece of land in America. The son, a Quaker, had once been locked in the Tower of London for a book about his beliefs. He paid the Lenape people for land and let settlers of many faiths worship freely. Who was he?'"
+    }
+   ]
+  },
+  "0a9bffaf29": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0d0861e400": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "A 5th grader must get through Sir Edmund Andros, James II, a limit of one meeting a year and the rising of 1689 to be asked what a town meeting was. Andros is 8th-grade matter. The hedge 'this one among them' and the vague 'do it' make the stem harder still, and the core fact is buried.",
+     "fix": "Ask it plainly, from F11: 'A New England town in the 1700s needed money to look after its poorest families. The king ruled the colonies from London, and his governor sat in Boston. Who decided how much tax the people of the town would pay?' Key: 'The men of the town, by voting'. Wrong: 'The king's governor in Boston', 'The minister of the town's church', 'The man who owned the most land'. The context then names the town meeting. (Check that the place was a Massachusetts town with a royal governor.)"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The story gives the key away. A king's governor sent 'to govern them' cuts the gatherings to one a year and the colonists lock him up, so the gatherings must have been about ruling themselves. 'Traded goods with other towns' does not fit at all.",
+     "fix": "The rewrite above removes it. There the likely guess, the governor, is wrong."
+    }
+   ]
+  },
+  "8cccf43249": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says that the boy 'moved into a master's house', and the key is 'food, clothes and a bed', so it half restates the stem. The two choices that begin 'No wages, but' also point to each other and narrow the field to two.",
+     "fix": "Key the core word instead, in the pattern of the squire question: 'A boy in colonial Boston who wanted to be a silversmith left home at about fourteen. He lived in a silversmith's house, worked in his shop without wages and learned the trade there for about seven years. What was he called?' Key: 'An apprentice'. Wrong: 'A journeyman', 'A clerk', 'A peddler'. Do not offer 'An indentured servant': an apprentice was bound by an indenture too. The food, clothes and bed go in the context."
+    }
+   ]
+  },
+  "03e930828a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'King James had written a booklet against it' gives the answer away. Nobody writes a booklet against cotton or rice, and every 10-year-old has been told that tobacco is bad for people. The key can be picked with no history at all.",
+     "fix": "Cut the clause and tell it in the context: 'The English settlers of Virginia had hoped to find gold, and there was none. Some planters grew rich instead on a crop that sold well in England. People in the colony even used it as money, and a planter could pay his taxes with it. What was the crop?' The choices can stay."
+    }
+   ]
+  },
+  "42ab1457a0": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "af445ff74c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The sale is softened. 'Gave it to him. In return they took more than twenty people off his ship' never says that the governor and the merchant bought them, though Rolfe's own word is 'bought' (F23). 'Who were these people?' then stages the start of slavery in Virginia as a reveal.",
+     "fix": "Say it with the doers named: 'Captain John Jope needed food when he stopped his ship, the White Lion, at Point Comfort, Virginia, in August 1619. Governor George Yeardley and a merchant, Abraham Peirsey, bought more than twenty people from him and paid him in food. Who were these people?' The choices can stay: poor children and convicts were handed over to planters for money too, so 'bought' does not give the key away."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The Middle Passage is in the scope's core and in map line G5.22, and it is a word every 5th-grade unit on slavery teaches. It stands only in this question's context, and nothing asks it.",
+     "fix": "Add a ninth question (drafted in unit_notes) and shorten this context to match. If the lead keeps the unit at eight, swap it for 8cccf43249."
+    }
+   ]
+  },
+  "c5d5974449": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem leads to the key. She hears the words of a constitution, which is a law, and the question is what she did about it, so 'took Ashley to court' is the logical reply. The other three have nothing to do with what she heard.",
+     "fix": "Move the constitution to the context and ask how she got free: 'Colonel John Ashley of Massachusetts held a woman named Bett as a slave. By the end of August 1781 she was free, and so was Brom, a man Ashley had also held. Bett went to work for pay and chose a new name, Elizabeth Freeman. How did she become free?' Key: 'She took Ashley to court'. Wrong: 'She ran away to Canada', 'She paid Ashley a sum of money', 'She escaped to the British army'. All three were ways that other people did get free. Do not key her name instead: 'free' in the stem would give 'Freeman' away."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Five of the eight need work, one of them badly (tobacco). The topics are the right ones, no key is used twice, and the twin is fair: the geography question gives tobacco in its stem and keys why Virginia had few towns. MISSING CORE: the Middle Passage. Drafted as a ninth question, strand events, from F26: 'Captains from Europe sailed to West Africa and bought people there from African kings and merchants. The captains chained them below deck for the voyage across the ocean to the Americas, which often took six to eight weeks. What is that voyage called?' Key: 'The Middle Passage'. Wrong: 'The Northwest Passage', 'The Trail of Tears', 'The Underground Railroad'. It names every doer and keeps the plain name for T1. The reserve question in facts.md (from whom the captains bought) should stay out, since T3 the-atlantic-slave-trade has that fact; the lead should tell T3 that the name is keyed here. The STANCE is sound in the choice of facts: Freeman's owner lived in Massachusetts, the servant and the slave are told apart, and the African captors and sellers and the European captains are all named. The one soft spot is the sale at Point Comfort. The card should say that Penn owned slaves (F5), and that servants and slaves did the work behind Virginia's tobacco."
+}

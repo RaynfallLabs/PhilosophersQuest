@@ -1,0 +1,484 @@
+{
+ "unit": "life-in-the-thirteen-colonies",
+ "questions": {
+  "da8d36a894": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: William Penn, the admiral's son, given land in America by Charles II in 1681 to settle the debt to his dead father",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Penn",
+     "note": "Charter of March 4, 1681; claim of 16,000 pounds; the admiral died in 1670. Wikipedia agrees."
+    },
+    {
+     "claim": "A Quaker, once locked in the Tower of London for a book about his beliefs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Penn",
+     "note": "December 1668, for The Sandy Foundation Shaken. Wikipedia calls it a pamphlet; \"book\" is fair for the grade."
+    },
+    {
+     "claim": "Paid the Lenape for the land where they lived",
+     "result": "ok",
+     "source": "https://philadelphiaencyclopedia.org/essays/native-american-pennsylvania-relations-1681-1753/",
+     "note": "From 1682, for cloth, guns, powder, alcohol and other goods. The Lenape chiefs understood it as sharing the use of the land; \"paid\" stays true."
+    },
+    {
+     "claim": "Let settlers of many faiths worship freely; context: anyone who believed in one God could worship in peace",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/18th_century/pa07.asp",
+     "note": "Charter of Privileges (1701), article I: all who \"confess and acknowledge One almighty God\". Office was for Christians only; the context claims worship only."
+    },
+    {
+     "claim": "Context: Pennsylvania named in honor of Penn's father",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Penn",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice and context: Lord Baltimore began Maryland as a safe place for Catholics",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Province_of_Maryland",
+     "note": "Cecil Calvert, charter from Charles I, 1632; a Catholic, not a Quaker, and no debt to an admiral."
+    },
+    {
+     "claim": "Wrong choice and context: James Oglethorpe began Georgia for the poor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/James_Oglethorpe",
+     "note": "Charter of 1732; for debtors, poor families and persecuted Protestants. His father was not an admiral."
+    },
+    {
+     "claim": "Wrong choice: John Winthrop",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Winthrop",
+     "note": "Puritan governor of Massachusetts; died in 1649, long before 1681."
+    }
+   ]
+  },
+  "0a9bffaf29": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the town grew into Rhode Island",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roger_Williams",
+     "note": "Providence, 1636. Wikipedia and the National Park Service agree."
+    },
+    {
+     "claim": "He said that rulers had no right to punish people for what they believed about God",
+     "result": "ok",
+     "source": "https://www.nps.gov/rowi/learn/historyculture/rw1631-1636.htm",
+     "note": "The first four commandments were for the individual conscience, not the government."
+    },
+    {
+     "claim": "The court ordered him to leave in 1635",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roger_Williams",
+     "note": "General Court, October 9, 1635."
+    },
+    {
+     "claim": "He slipped away through deep snow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roger_Williams",
+     "note": "Grokipedia: a journey \"through deep snow and frozen terrain\", January 1636."
+    },
+    {
+     "claim": "Stem: he left three days before THE SHERIFF came for him",
+     "result": "error",
+     "source": "https://www.masshist.org/beehiveblog/2014/01/a-long-winter-walk-the-banishment-of-roger-williams/",
+     "note": "The three days are right, the sheriff is not. The Massachusetts Historical Society says the court \"sent armed soldiers led by Captain John Underhill\" to arrest him, and he \"had been gone three days\". Wikipedia's article on Underhill (captain of the colony's militia) agrees; only Wikipedia's article on Williams says \"sheriff\". Fix: \"three days before soldiers came to arrest him.\""
+    },
+    {
+     "claim": "The next spring he got land from the Narragansett people and started a town",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roger_Williams",
+     "note": "Spring 1636 in Wikipedia; Grokipedia puts the arrival in June 1636. The first spring land, on the Seekonk, came from Massasoit of the Wampanoag; the Narragansett land across the river became Providence (NPS). \"Got\" fits every account. \"In 1636 he got land\" would be safer still."
+    },
+    {
+     "claim": "People of every faith were welcome in the town",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roger_Williams",
+     "note": "He took in Jews and other dissenters without asking them to share his beliefs."
+    },
+    {
+     "claim": "Wrong choice and context: Connecticut; Thomas Hooker, a minister who left Massachusetts, led his people there",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thomas_Hooker",
+     "note": "June 1636, about 100 of his congregation from Newtown to Hartford."
+    },
+    {
+     "claim": "Wrong choice: New Hampshire",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Wheelwright",
+     "note": "Exeter was begun in 1638 by Wheelwright, banished in 1637."
+    },
+    {
+     "claim": "Wrong choice: Maryland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Province_of_Maryland",
+     "note": "Lord Baltimore's colony, chartered in 1632."
+    },
+    {
+     "claim": "Context: he named the town Providence to thank God for helping him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roger_Williams",
+     "note": "For \"God's merciful providence\"."
+    },
+    {
+     "claim": "Context: Rhode Island took in Quakers and Jews",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Colony_of_Rhode_Island_and_Providence_Plantations",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"there was no test of a person's faith\"",
+     "result": "error",
+     "source": "https://smallstatebighistory.com/?p=1624",
+     "note": "Not true of the colony as a whole. Its printed laws of 1719 denied the vote to Catholics and Jews (the ban on Catholics was lifted in 1783), and in 1762 its Superior Court refused to naturalize the Jewish merchants Aaron Lopez and Isaac Elizer, citing a law that only Christians could become citizens (https://en.wikipedia.org/wiki/Aaron_Lopez). What is true: the charter of 1663 says that no one shall be \"molested, punished, disquieted\" for his opinions in religion (https://avalon.law.yale.edu/17th_century/ri04.asp). Fix: \"Rhode Island took in Quakers and Jews, and its charter said that no one there could be punished for his religion.\""
+    }
+   ]
+  },
+  "0d0861e400": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: at the town meeting the men voted on how to run the town",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Town_meeting",
+     "note": "Taxes, land, bylaws, officers. Grokipedia agrees."
+    },
+    {
+     "claim": "They used to gather whenever there was need",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Early_government_of_Dedham,_Massachusetts",
+     "note": "No source uses the phrase, but no law fixed the number: Dedham met about twice a year when its selectmen called it, and Dorchester ordered a regular Monday meeting in 1633. Fair as a contrast with one meeting a year."
+    },
+    {
+     "claim": "James II sent Sir Edmund Andros to govern them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edmund_Andros",
+     "note": "Commission of June 3, 1686."
+    },
+    {
+     "claim": "Andros ordered that they could meet only once a year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dominion_of_New_England",
+     "note": "One annual meeting, only to elect officers. Barnes, The Dominion of New England, and Dow's History of Hampton agree."
+    },
+    {
+     "claim": "One complaint among many; the colonists locked him up in 1689",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1689_Boston_revolt",
+     "note": "April 18, 1689; held about ten months. Taxes, land titles and the trade laws were other complaints."
+    },
+    {
+     "claim": "Wrong choice: judged people accused of crimes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Town_meeting",
+     "note": "That was the work of the courts."
+    },
+    {
+     "claim": "Wrong choice: practiced with muskets",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Town_meeting",
+     "note": "Militia training was separate, and Andros's once-a-year order was about town meetings."
+    },
+    {
+     "claim": "Wrong choice: traded goods with other towns",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Town_meeting",
+     "note": ""
+    },
+    {
+     "claim": "Context: set taxes, chose officers, made rules on fences and farm animals",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Town_meeting",
+     "note": "Dorchester's orders on fences and livestock: https://www.dorchesteratheneum.org/project/town-government-by-selectmen/"
+    },
+    {
+     "claim": "Context: women, servants and slaves had no vote",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Town_meeting",
+     "note": "The vote was for men, with church, age or property rules that changed over time."
+    },
+    {
+     "claim": "Context: many New England towns still hold town meetings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Town_meeting",
+     "note": "Over 200 towns in Massachusetts alone."
+    }
+   ]
+  },
+  "8cccf43249": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no wages, but food, clothes and a bed",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/apprenticeship-in-the-united-states/",
+     "note": "Masters pledged to \"raise, feed, lodge, educate, and train\"; pay for apprentices came in the 1800s. Clothing is named in a Plymouth indenture of 1653 (meat, drink, apparel, washing and lodging: https://peterfollansbeejoinerswork.substack.com/p/apprenticeship-records-17th-century, seen in search only). \"Usually\" covers exceptions."
+    },
+    {
+     "claim": "Began at about fourteen, for about seven years, living in the master's house",
+     "result": "ok",
+     "source": "https://www.paulreverehouse.org/paul-reveres-apprenticeships/",
+     "note": "\"typically lasted for seven years\"; the master would \"house, feed, train, and discipline\". EH.net: boys of 14 to 17, until twenty-one."
+    },
+    {
+     "claim": "Wrong choice: a shop of his own at the end",
+     "result": "ok",
+     "source": "https://www.paulreverehouse.org/paul-reveres-apprenticeships/",
+     "note": "The parting gift was tools or clothes, never a shop."
+    },
+    {
+     "claim": "Wrong choices: a weekly wage; a share of each sale",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/apprenticeship-in-the-united-states/",
+     "note": ""
+    },
+    {
+     "claim": "Context: Franklin learned printing in his brother's shop as an apprentice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+     "note": "Bound at 12 to his brother James. He ran away before his years were up; the context does not say otherwise, but its next sentence (\"When his years were up, an apprentice...\") should not be read as his story."
+    },
+    {
+     "claim": "Context: often a gift such as new clothes or a set of tools at the end",
+     "result": "ok",
+     "source": "https://www.paulreverehouse.org/paul-reveres-apprenticeships/",
+     "note": ""
+    }
+   ]
+  },
+  "03e930828a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: tobacco",
+     "result": "ok",
+     "source": "https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm",
+     "note": "It made Virginia the wealthiest of the thirteen colonies by the Revolution."
+    },
+    {
+     "claim": "The settlers had hoped to find gold",
+     "result": "ok",
+     "source": "https://virginiaplaces.org/geology/gold.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: \"and there was none\" (gold in Virginia)",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Gold_mining_in_Virginia",
+     "note": "False as stated: the settlers found none, but Virginia has gold. Jefferson described a gold-bearing rock from the Rappahannock in 1782, mining in the Piedmont began about 1804, and the state was once the third largest gold producer. (The NPS page loosely says \"nonexistent\".) Fix: \"had hoped to find gold, but they found none.\""
+    },
+    {
+     "claim": "King James wrote a booklet against it in 1604",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/A_Counterblaste_to_Tobacco",
+     "note": "A Counterblaste to Tobacco, a pamphlet of about 28 pages."
+    },
+    {
+     "claim": "People used it as money, and a planter could pay taxes with it",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/",
+     "note": "Local taxes and tithes; notes payable in tobacco passed as currency."
+    },
+    {
+     "claim": "Wrong choice: cotton; context: it became the South's great crop after the gin of 1793",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cotton_gin",
+     "note": "Prototype 1793, patent 1794; 1.5 million pounds in 1790, over 2 billion by 1860."
+    },
+    {
+     "claim": "Wrong choices: sugar cane, rice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tobacco_in_the_American_colonies",
+     "note": "Neither was Virginia's money crop, and James's booklet of 1604 was against tobacco."
+    },
+    {
+     "claim": "Context: first mostly poor servants from England, later mostly enslaved Africans",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/tobacco-in-colonial-virginia/",
+     "note": "By 1700 enslaved Africans outnumbered white servants."
+    }
+   ]
+  },
+  "42ab1457a0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the servants had a date when they would go free",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indentured_servitude",
+     "note": "Slavery was for life and inherited."
+    },
+    {
+     "claim": "Servants signed a paper in return for the voyage and worked without pay",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/indentured-servants-in-colonial-virginia/",
+     "note": "A few skilled men were paid (Buckland, 1755); not the late 1600s planters' field servants."
+    },
+    {
+     "claim": "A planter could have people in either group whipped",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indentured_servitude",
+     "note": "\"Whipping was a common penalty, administered by masters or under judicial warrant.\""
+    },
+    {
+     "claim": "Wrong choice: a right to leave for a better master",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/indentured-servants-in-colonial-virginia/",
+     "note": "Laws forbade servants to hire themselves out to new masters without a certificate. They could complain of cruelty in court, which is not among the choices."
+    },
+    {
+     "claim": "Wrong choice: a house of their own",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/indentured-servants-in-colonial-virginia/",
+     "note": "They were lodged by the master, often in rough quarters."
+    },
+    {
+     "claim": "Wrong choice: a vote in the colony's elections",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/house-of-burgesses/",
+     "note": "From 1670 only men who owned land voted."
+    },
+    {
+     "claim": "Context: \"An indentured servant worked for four to seven years\"",
+     "result": "uncertain",
+     "source": "https://encyclopediavirginia.org/entries/indentured-servants-in-colonial-virginia/",
+     "note": "True of most adults, not all: \"Adults usually served for four to seven years\", children \"sometimes for much longer\", some contracts ran three, and a runaway had time added. Fix: \"An indentured servant usually worked for four to seven years\"."
+    },
+    {
+     "claim": "Context: enslaved people kept for life, and their children owned too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Indentured_servitude",
+     "note": "Hereditary by Virginia's law of 1662."
+    }
+   ]
+  },
+  "af445ff74c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Africans taken from a Portuguese ship",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/africans-virginias-first/",
+     "note": "From the Sao Joao Bautista, out of Luanda. Grokipedia and Wikipedia agree."
+    },
+    {
+     "claim": "Captain John Jope, the White Lion, Point Comfort, August 1619",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Africans_in_Virginia",
+     "note": "John Colyn Jope; \"the latter end of August\" (Rolfe)."
+    },
+    {
+     "claim": "He said that he needed food; Governor Yeardley and a merchant gave it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Africans_in_Virginia",
+     "note": "Rolfe: \"the Governor and Cape Marchant bought for victualle\", the captain being \"in greate need\". The merchant was Abraham Peirsey."
+    },
+    {
+     "claim": "More than twenty people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Africans_in_Virginia",
+     "note": "\"20. and odd\"."
+    },
+    {
+     "claim": "Wrong choice: children from London's streets",
+     "result": "ok",
+     "source": "https://www.british-history.ac.uk/cal-state-papers/colonial/america-west-indies/vol1/p23",
+     "note": "A real scheme (the City of London, 100 children, 1619-20), but not on the White Lion."
+    },
+    {
+     "claim": "Wrong choices: prisoners from English jails; sailors from a Spanish ship",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/africans-virginias-first/",
+     "note": "Rolfe: Jope \"brought not any thing but\" the Africans."
+    },
+    {
+     "claim": "Context: Portuguese soldiers and African allies captured them in Angola",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/africans-virginias-first/",
+     "note": "Governor Vasconcelos with the Imbangala, against Ndongo, 1618-19; historians infer it from the dates and the port."
+    },
+    {
+     "claim": "Context: the first Africans known to have been sold in Virginia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/First_Africans_in_Virginia",
+     "note": ""
+    },
+    {
+     "claim": "Context: African kings and merchants sold millions more to European captains; the crossing is called the Middle Passage",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Middle_Passage",
+     "note": "About 12.5 million put aboard in all."
+    },
+    {
+     "claim": "Context: the captains \"chained them below deck\"",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Middle_Passage",
+     "note": "True of the men, who were shackled in pairs; the same page says women were not chained but kept in separate areas, and children had more freedom to move. Fix: \"who chained the men and crowded everyone below deck\"."
+    }
+   ]
+  },
+  "c5d5974449": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: she took Ashley to court",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elizabeth_Freeman",
+     "note": "Brom and Bett v. Ashley, 1781; Theodore Sedgwick was her lawyer."
+    },
+    {
+     "claim": "Colonel John Ashley of Massachusetts held Bett as a slave; she later chose the name Elizabeth Freeman",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elizabeth_Freeman",
+     "note": ""
+    },
+    {
+     "claim": "The words \"All men are born free and equal\" are in the state constitution",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elizabeth_Freeman",
+     "note": "Article I of the constitution of 1780; the sentence goes on after a comma."
+    },
+    {
+     "claim": "Stem: in 1780 she heard these words from the new constitution",
+     "result": "uncertain",
+     "source": "https://boston1775.blogspot.com/2022/08/the-memory-of-mumbett.html?m=1",
+     "note": "The usual account (Wikipedia, PBS, Mass Moments, Harriet Martineau in 1838), but told as plain fact it is firmer than the record. Catharine Sedgwick, her lawyer's daughter, wrote in 1853 that Bett heard the Declaration of Independence read; the Trustees, who own the Ashley House, say that her reason for suing is unknown; no source fixes the hearing to 1780. Fix: \"People who knew her said that she heard some words from the new constitution of her state\", with 1780 moved to the constitution (\"the state's new constitution of 1780\")."
+    },
+    {
+     "claim": "Wrong choices: ran away to Canada; paid Ashley; left for the British army",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/aia/part2/2p39.html",
+     "note": "PBS says that she walked out of the house and refused to return, then sued. None of the three happened."
+    },
+    {
+     "claim": "Context: a jury decided in August 1781 that Ashley did not own her",
+     "result": "ok",
+     "source": "https://www.massmoments.org/moment-details/jury-decides-in-favor-of-elizabeth-mum-bett-freeman.html",
+     "note": "Great Barrington, August 22, 1781 (some give August 21)."
+    },
+    {
+     "claim": "Context: \"he had to pay her thirty shillings\"",
+     "result": "uncertain",
+     "source": "https://www.pbs.org/wgbh/aia/part2/2p39.html",
+     "note": "Sources split. PBS (\"pay them thirty shillings and costs\"), Mass Moments and Wikipedia give one sum for Bett and Brom together; Grokipedia and the Trustees say thirty shillings each. Fix: name Brom first, then \"Ashley had to pay them thirty shillings\"."
+    },
+    {
+     "claim": "Context: Brom, another of Ashley's slaves, won with her",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elizabeth_Freeman",
+     "note": ""
+    },
+    {
+     "claim": "Context: cases like theirs helped to end slavery in Massachusetts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Quock_Walker",
+     "note": "With the Quock Walker cases of 1781-83."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All eight keys are true and every wrong choice is wrong. The three errors are details in stems and a context: the sheriff and \"no test of a person's faith\" (Roger Williams), \"there was none\" (gold in Virginia). The uncertain items are one-word or one-clause fixes. Pages that refused WebFetch: amrevmuseum.org (the text of the 1781 verdict), the pressbooks copy of Sedgwick's article and a Brandeis paper on Rhode Island's Jews. Winthrop's own journal entry on the arrest was not reached; the Massachusetts Historical Society's account was used."
+}

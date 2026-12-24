@@ -166,3 +166,13 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   "algorithm" stays open to it.
 - `athens-from-glory-to-defeat`: add the judge's question on why Athens and Sparta went to war
   (Thucydides 1.23) as an eleventh, sourced; keep the generals of Arginusae, mended.
+- `life-in-the-thirteen-colonies`: add the judge's ninth question, the Middle Passage (a core
+  fact), sourced; shorten the Point Comfort context to match. Leave the reserve question (from
+  whom the captains bought) out. T3 `the-atlantic-slave-trade` therefore never keys the NAME
+  "Middle Passage"; the crossing itself, who captured, sold and carried, and the count stay open
+  to it.
+- `columbus-and-the-spanish` keys that educated people already knew the world was round. T3's
+  voyages unit keys only Columbus's wrong sums, if anything, never the round world.
+- `the-maya-the-aztec-and-the-inca`: the judge passes it whole; the fact-check's wording on what
+  became of the Maya wins (many died, many moved away, millions live in the region today). The
+  card must tell Aztec sacrifice once, plainly, and Machu Picchu.

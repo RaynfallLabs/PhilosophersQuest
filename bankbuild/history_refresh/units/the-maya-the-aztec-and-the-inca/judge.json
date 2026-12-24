@@ -1,0 +1,101 @@
+{
+ "unit": "the-maya-the-aztec-and-the-inca",
+ "questions": {
+  "20c05ee18f": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stems of 1827d29082 ('A Maya scribe') and c1fe0c5684 ('The Maya left one great stone city after another in the rain forest of Guatemala') print this key beside the same clues, so a player who meets either one first has the answer.",
+     "fix": "No change needed: both stems need the name. If c1fe0c5684 is touched, drop 'of Guatemala and southern Mexico' from it."
+    }
+   ]
+  },
+  "1827d29082": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Ten, Twenty and Fifty are all round tens, and Zero is the one choice of another kind, so it catches the eye. The natural guess after one and five is ten, so the question still works.",
+     "fix": "Swap 'Fifty' for 'Fifteen' (three bars, so truly wrong), which breaks up the row of tens."
+    }
+   ]
+  },
+  "c1fe0c5684": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The Maya left one great stone city after another' reads at first as 'left behind', meaning built. The reader has to go back when the squares turn out to be empty.",
+     "fix": "'The Maya moved out of one great stone city after another in the rain forest more than 1,000 years ago, and trees grew over the empty squares.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'They stayed nearby' is neater than the fact sheet. F6 says only that the southern cities were left and the northern ones went on, and many families may have moved a long way within Maya country.",
+     "fix": "Key 'They stayed in the region and live there today', or 'They lived on, and millions live there today'. Keep it no longer than the other three."
+    }
+   ]
+  },
+  "719aa306df": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c0c3c16b08": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem names Mexico, and a cactus stands in one choice only. A kid who links cactuses with Mexico leans to the key without the story. The jaguar is also weak, since wanderers in empty country would not find a pyramid.",
+     "fix": "Swap 'A jaguar on a pyramid' for 'A jaguar beside a cactus'."
+    }
+   ]
+  },
+  "50507bd3e4": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Geography T2 0f1d607632 keys Lake Texcoco as the drained lake under Mexico City. This question keys another fact, the city on an island, which the lead's notes give to T1.",
+     "fix": "No change. Do not add the lake's name to the stem."
+    }
+   ]
+  },
+  "5e91c29c49": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The question asks what villagers use today, and nothing in the stem or the context says that the Inca used the same grass. That is the history in it.",
+     "fix": "Open the context with 'The Inca made their ropes the same way.' F19 supports it."
+    }
+   ]
+  },
+  "ba59853c49": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "66afd9de91": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'The captain's hidden men rushed out' does not say who gave the order, and the framing note asks for the man who gave it.",
+     "fix": "'At his signal, his hidden men rushed out, killed a great many of them and took the emperor prisoner.' (Check the signal in the F24 sources.)"
+    }
+   ]
+  },
+  "989ce76132": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The unit passes: 0 high, 0 medium. Every fact that the lead's notes claim for T1 is asked once: the Maya, their zero, that they live on, the ball game, the eagle on the cactus, the island city, the grass bridges, Cortés, Pizarro and smallpox. No key is used twice and no other bank's key is repeated. The STANCE is kept: the native allies, the unarmed crowd at Cajamarca and the sickness carried without knowing are told plainly. Aztec sacrifice stands in no question, as the framing note asks, so the card must say it once (F29). The Inca get one question on their own life against four that touch the Maya. Machu Picchu is in the scope and in no question: geography T1 has it twice, so the card is the right place for it and for the size of the empire along the Andes. ba59853c49 and 66afd9de91 share a pattern ('A Spanish captain ... Who was he?'), and each has the other's key as a wrong choice. That is the real mix-up of the grade and should stay."
+}

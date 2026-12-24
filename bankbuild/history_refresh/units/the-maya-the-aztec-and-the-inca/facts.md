@@ -47,3 +47,8 @@ F30. Machu Picchu, a town on a mountain ridge in Peru, was built for the Inca em
 Who the Maya were (Q1); their zero (Q2); they are still there (Q3); the ball game (Q4);
 the eagle on the cactus (Q5); the island city (Q6); the Inca roads and grass bridges
 (Q7); Cortés and the Aztec (Q8); Pizarro and the Inca (Q9); smallpox (Q10).
+
+## Added at the revision (2026-12-24)
+F31. CORRECTS any reading of F6 as "they stayed nearby". When the southern cities emptied (mostly AD 750 to 900), the population there fell by up to 90 percent; many died, and many moved, north toward Uxmal and Chichén Itzá and to the east and west coasts. The Maya did not die out: ancient DNA shows them continuing in the region, and more than 6 million live there today. https://grokipedia.com/page/Classic_Maya_collapse ; https://www.cambridge.org/core/product/5C26FB3EA73C1FF38D734B628CFF3751/core-reader ; https://grokipedia.com/page/Maya_peoples
+F32. At Cajamarca Pizarro had his men stay "silent and hidden until the guns were fired" (W). G has him fire a gun himself as the signal agreed beforehand; W says that the sources differ on what set off the attack. So say that he ordered the men to hide and wait for a signal, never who gave it. https://en.wikipedia.org/wiki/Battle_of_Cajamarca ; https://grokipedia.com/page/Battle_of_Cajamarca
+F33. The largest group of Cortés's allies, the Tlaxcalans, were at "perpetual war" with the Aztec but were never ruled by them. Say "peoples who hated the Aztec", not "who hated Aztec rule". https://en.wikipedia.org/wiki/Tlaxcala_(Nahua_state)

@@ -1,0 +1,103 @@
+{
+ "unit": "columbus-and-the-spanish",
+ "questions": {
+  "1a6e82bba2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "date",
+     "severity": "low",
+     "what": "1492 is on the anchor list and belongs to this unit, and the choices are far enough apart, so both FLAG lines are cleared. All three wrong years are famous for another event, so a kid can reach 1492 by striking them out.",
+     "fix": "Swap one, best 1066, for a year with no fame at least 40 years from the others, such as 1350, and drop the last sentence of the context."
+    }
+   ]
+  },
+  "a9ceacbfbc": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only pair of its kind. Henry and Elizabeth, Charles and Anne, and William and Mary all sound like English monarchs to a 10-year-old, and Ferdinand and Isabella alone sound like southern Europe, where the stem has just placed the story (Genoa, Portugal). William and Mary also ruled two centuries later.",
+     "fix": "Swap 'King William and Queen Mary' for a real Spanish pair, 'King Philip and Queen Juana' (Isabella's daughter and her husband, who ruled Castile after her; source it), and rewrite the last sentence of the context to match. Keep 'Spain' out of the stem, as now."
+    }
+   ]
+  },
+  "1db6e6eac7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "Two wrong choices say 'The Earth' and the key says 'The world', a small mark of difference.",
+     "fix": "'The Earth is round'."
+    }
+   ]
+  },
+  "69c8ddacd7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'On the lost island of Atlantis' is a storybook place to a 5th grader and is struck out at once, so only three choices are live.",
+     "fix": "Use 'On the edge of Australia', which no European knew of but which a 5th grader finds as likely as Africa. The set is then the edge of Asia, of Africa, of Australia, and a continent he named America."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Where did he still say that he had been?' is hard to read aloud: 'still' has no time to lean on once the sentence about his death has ended.",
+     "fix": "'He died in Spain in 1506. Where did he say, to the end of his life, that his ships had taken him?' The choices then begin with 'To'."
+    }
+   ]
+  },
+  "b71262eb71": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem prints 'in October 1492', which hands over the key of 1a6e82bba2, the one question in the bank on that date. The first sentence is also tangled.",
+     "fix": "'The first people Columbus met across the ocean lived on a small island in the Bahamas. They came out to his ships in canoes, ...' with no date."
+    }
+   ]
+  },
+  "393585af17": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The obvious guess is right. The stem has a governor rounding up 1,500 captives, and only the key does what a kid expects next. The stone palace, the empty island and the sale back to the chiefs have no source in facts.md, and they read as made up.",
+     "fix": "Use what the Spanish really did or wanted on Hispaniola: 'Sent them to the hills to dig for gold', 'Made them build a fort for his men', 'Held them until their chiefs paid in gold', beside the key 'Shipped them to Spain to be sold as slaves'. Check that each is false of these 500. The gold is the live one, since he did force other Taíno to bring it (F21)."
+    },
+    {
+     "axis": "doer",
+     "severity": "medium",
+     "what": "'Some of the Taíno people there had fought back' never says against what. In a STANCE unit the round-up then reads as the answer to a revolt, and what the Spanish had done first is hidden.",
+     "fix": "Say it in one clause with its doer, sourced: 'Columbus was governor of the island of Hispaniola in 1495. His men had taken the Taíno people's food and used them roughly, and some of the Taíno had fought back.' F19 to F21 do not cover this yet, so add a fact for what the settlers did in 1494."
+    }
+   ]
+  },
+  "39b89ca4d2": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "5fb24cd5ae": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "7942cf1623": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A deadly Canadian winter in the stem leans toward furs, the one choice that keeps a man warm.",
+     "fix": "If it is touched, move the first winter's deaths to the context and say in the stem that the fort stood beside the St. Lawrence River."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three questions need work: the royal pair, where Columbus said he had been, and the 500 Taíno. The core is all asked: 1492, who paid, the flat-world story, Asia, the Taíno, what Columbus did to them, Florida, the Hudson and the French furs. The three ships stand in a stem. No key is used twice, and the two twins are fair: neither cooking question keys the same fact. The STANCE holds in the keys: the deed to the Taíno is asked as a deed, with Columbus's name on it, and the daring of the voyage is told as plainly. Why Columbus called the people 'Indians' is a core line of the grade and stands only in the context of 69c8ddacd7. That is right, since 'Indies' would give it away as a key, but the card must tell it. De Soto at the Mississippi and St. Augustine are left for the card, which suits the target of nine."
+}
