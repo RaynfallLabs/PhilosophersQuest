@@ -19,7 +19,7 @@ A draft: titles, map lines and contents only. Full scopes, and which old questio
 | 8 | Explorers of the Wide World |  | G5.16, G5.15 | da Gama, Magellan's ship, Prince Henry, Drake and the Armada; the age of Leonardo and Gutenberg |
 | 9 | The First Americans | US | G5.13 | the land bridge, Mesa Verde, Cahokia, the Iroquois league, the peoples of the Plains and the Northwest |
 | 10 | Columbus and the Spanish *(leans)* | US | G5.17, G5.18 | 1492, the three ships, Ferdinand and Isabella, what he thought he had found, what followed for the Taíno; Ponce de León, de Soto, Hudson, Champlain |
-| 11 | Jamestown and Plymouth | US | G5.19, G5.20 | 1607 and 1620, Roanoke's lost colony, John Smith, Pocahontas, the Mayflower Compact, Tisquantum, the 1621 feast |
+| 11 | Jamestown and Plymouth | US | G5.19, G5.20 | 1607 and 1620, Roanoke's lost colony, John Smith, Pocahontas, the Mayflower Compact, Squanto, the 1621 feast |
 | 12 | Life in the Thirteen Colonies *(leans)* | US | G5.21, G5.22 | William Penn, Roger Williams, apprentices, town meetings, tobacco; 1619 and the slave ships |
 | 13 | The American Revolution | US | G5.23, G5.24, G5.25 | **pilot, written in full below** |
 | 14 | The Constitution and the Bill of Rights | US | G5.26 | 1787, We the People, three branches, the First Amendment, Madison |
@@ -43,7 +43,7 @@ A draft: titles, map lines and contents only. Full scopes, and which old questio
 | 2 | Coming to America | US | G5.37 | the Irish famine, Ellis Island and Angel Island, Chinese railroad crews (at 1,000: waits for T4) |
 | 3 | Hard Times and the Roosevelts | US | G5.39 | Teddy's bear and his parks, the crash of 1929, bread lines, fireside chats, Eleanor, Amelia Earhart (at 1,000: waits for T5) |
 
-**Only at about 1,500:** The Golden Kingdoms of Africa; Samurai and Shoguns; The Vikings.
+**Only at about 1,400:** The Golden Kingdoms of Africa; Samurai and Shoguns; The Vikings.
 
 ### T2: 6th grade
 
@@ -79,7 +79,7 @@ A draft: titles, map lines and contents only. Full scopes, and which old questio
 
 **Added at 1,250:** nothing; this tier stays at 200.
 
-**Only at about 1,500:** The First Farmers; The Phoenicians; Ashoka and the Guptas; The Silk Road; The Peloponnesian War; The First Civilizations of the Americas.
+**Only at about 1,400:** The First Farmers; The Phoenicians; Ashoka and the Guptas; The Silk Road; The Peloponnesian War; The First Civilizations of the Americas.
 
 ### T3: 7th grade
 
@@ -121,7 +121,7 @@ A draft: titles, map lines and contents only. Full scopes, and which old questio
 | 2 | The Wars of Religion *(no verdict)* |  | G7.30 | its own unit; at 1,000 it shares one with Luther |
 | 3 | The Maya |  | G7.24 | Tikal, the glyphs and who cracked them, the empty cities (at 1,000: T1 only) |
 
-**Only at about 1,500:** Ming China; The Swahili Coast and Great Zimbabwe; Mughal India.
+**Only at about 1,400:** Ming China; The Swahili Coast and Great Zimbabwe; Mughal India.
 
 ### T4: 8th grade
 
@@ -222,4 +222,4 @@ A draft: titles, map lines and contents only. Full scopes, and which old questio
 | 18 | America from Kennedy to Reagan *(no verdict)* | US | G9.53, G9.49, G9.56 | Dallas, the Great Society, Watergate, Reagan (at 1,000: left out) |
 | 19 | The Road to September 11 *(leans)* | US | G9.62 | Afghanistan, al-Qaeda, the day (at 1,000: T1 only) |
 
-**Only at about 1,500:** Latin America in the Twentieth Century; America in the First World War; Behind the Iron Curtain; Apartheid; Rwanda and Srebrenica; How the World Was Wired Together.
+**Only at about 1,400:** Latin America in the Twentieth Century; America in the First World War; Behind the Iron Curtain; Apartheid; Rwanda and Srebrenica; How the World Was Wired Together.

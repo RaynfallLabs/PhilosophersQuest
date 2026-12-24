@@ -5,7 +5,7 @@
    "tier": 4,
    "topic": "the-road-to-the-civil-war",
    "strand": "events",
-   "question": "Missouri asked to join the Union as a slave state, and Congress quarrelled over it for more than a year. Eleven states were free and eleven allowed slavery, so each side held half the Senate. Henry Clay, the Speaker of the House, helped push a bargain through in 1820. Missouri could keep slavery, slavery was barred from the western lands north of a line, and one free state came in to keep the Senate even. Which state was it?",
+   "question": "Missouri asked to join the Union as a slave state, and Congress quarreled over it for more than a year. Eleven states were free and eleven allowed slavery, so each side held half the Senate. Henry Clay, the Speaker of the House, helped push a bargain through in 1820. Missouri could keep slavery, slavery was barred from the western lands north of a line, and one free state came in to keep the Senate even. Which state was it?",
    "answer": "Maine",
    "choices": [
     "Vermont",
@@ -78,7 +78,7 @@
     "The Constitutional Union Party",
     "The Republican Party"
    ],
-   "context": "Douglas's idea of letting the settlers decide was called \"popular sovereignty.\" Opponents of his act took the name Republican at meetings in Wisconsin and Michigan in 1854, the old Whig Party broke apart, and six years later the new party won the White House. The Free Soil Party had been founded in 1848, and most of its members joined the Republicans.",
+   "context": "Letting the settlers decide was called \"popular sovereignty.\" Opponents of his act took the name Republican at meetings in Wisconsin and Michigan in 1854, the old Whig Party broke apart, and six years later the new party won the White House. The Free Soil Party had been founded in 1848, and most of its members joined the Republicans.",
    "facts": [
     "F14",
     "F15",
@@ -178,7 +178,7 @@
    "tier": 4,
    "topic": "the-road-to-the-civil-war",
    "strand": "ideas",
-   "question": "South Carolina's convention voted to leave the Union on December 20, 1860, and published its reasons four days later. It accused thirteen Northern states, by name, of breaking the Constitution's bargain with laws they had passed themselves. What did South Carolina say those state laws did?",
+   "question": "South Carolina's convention voted to leave the Union on December 20, 1860, and published its reasons four days later. It accused more than a dozen Northern states, by name, of breaking the Constitution's bargain with laws they had passed themselves. What did South Carolina say those state laws did?",
    "answer": "Kept escaped slaves from being sent back",
    "choices": [
     "Put a tariff on goods the South bought",
@@ -208,7 +208,7 @@
     "That Black people were not equal to white people",
     "That cotton made the South too strong to conquer"
    ],
-   "context": "Stephens said the new government's \"corner-stone rests upon the great truth that the negro is not equal to the white man.\" The Founders had thought slavery wrong, he said, because they assumed \"the equality of races,\" and he called that an error. After the war he said the reporter's notes had been \"very imperfect.\"",
+   "context": "Stephens said the new government's \"corner-stone rests upon the great truth that the negro is not equal to the white man,\" and that slavery was \"his natural and normal condition.\" The Founders had thought slavery wrong, he said, because they assumed \"the equality of races,\" and he called that an error. After the war he said the reporter's notes had been \"very imperfect.\"",
    "facts": [
     "F36",
     "F37",
@@ -241,17 +241,9 @@
   }
  ],
  "revised": {
-  "0674030ab3": {
-   "old_hash": "0674030ab3",
-   "why": "Judge medium (tell): California and Kansas were ruled out by date and by the unit's own stems. Now Vermont and Wisconsin, both free northern states with other dates (F44). Stem unchanged, so the hash is the same."
-  },
   "9fd69fe522": {
    "old_hash": "5525ae42ce",
    "why": "Judge medium (tell): the key could be reasoned out as a manhunt. The citizens' duty is now in the stem and the key is the commissioner's fee (F7, F45), in words so that no choice stands out by its numbers. Fact-check error in the context: Lawrence wrote before Burns was marched to the ship, so the line now says 'while the government held Anthony Burns' (F9)."
-  },
-  "74e0ed9fae": {
-   "old_hash": "d4904334cb",
-   "why": "Judge low (core): popular sovereignty was missing. The stem now says the act let settlers vote slavery in, and the context names the idea (F14). Key and choices unchanged."
   },
   "4aa1464211": {
    "old_hash": "4aa1464211",
@@ -265,13 +257,21 @@
    "old_hash": "4b0d553d61",
    "why": "Judge medium: the key all but repeated the Dred Scott key (slavery kept out of the territories). That half is now in the stem, and the key is Lincoln's pledge about the states that had slavery (F30, F48), fixed to his inaugural speech so that his later offers to pay owners cannot make a wrong choice right."
   },
-  "452c1f18f7": {
+  "99455ca72b": {
    "old_hash": "452c1f18f7",
-   "why": "Fact-check error in the context: the same convention's second paper did complain of import duties, so the line now speaks only of the declaration (F49). Stem and choices unchanged, so the hash is the same."
+   "why": "Fact-check error in the context: the same convention's second paper did complain of import duties, so the line now speaks only of the declaration (F49). Stem and choices unchanged, so the hash is the same. The re-checker counted fourteen states, New Jersey named later in the text."
+  },
+  "74e0ed9fae": {
+   "old_hash": "d4904334cb",
+   "why": "Judge low (core): popular sovereignty was missing. The stem now says the act let settlers vote slavery in, and the context names the idea (F14). Key and choices unchanged. The phrase was Lewis Cass's before it was Douglas's."
   },
   "5df5c47ba4": {
    "old_hash": "5df5c47ba4",
-   "why": "Judge low (tell): the secession choice matched the book in the stem and dropped out. It is now a claim about the Founders that the speech itself contradicts (F50), and the context says so. Stem unchanged, so the hash is the same."
+   "why": "Judge low (tell): the secession choice matched the book in the stem and dropped out. It is now a claim about the Founders that the speech itself contradicts (F50), and the context says so. Stem unchanged, so the hash is the same. The audit: Context. The quotation stops just before Stephens names slavery, so the unit's best witness that the war came over slavery no longer says so. His sentence goes on: 'that slavery subordination to the superior race is his natural and normal condition' (en.wikipedia.org/wiki/Cornerstone_Speech)."
+  },
+  "f5852cb4f7": {
+   "old_hash": "0674030ab3",
+   "why": "Judge medium (tell): California and Kansas were ruled out by date and by the unit's own stems. Now Vermont and Wisconsin, both free northern states with other dates (F44). Stem unchanged, so the hash is the same. American spelling."
   }
  },
  "added": {},

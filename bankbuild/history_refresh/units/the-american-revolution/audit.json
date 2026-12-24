@@ -1,0 +1,23 @@
+{
+ "unit": "the-american-revolution",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 2,
+   "severity": "low",
+   "what": "so no one there spoke for them, or represented them.",
+   "fix": "so they said that no one there spoke for them, or represented them.",
+   "why": "The colonists' own claim, told as plain fact. Grenville answered that Parliament represented them all the same, and William Pitt did speak for them there. Attribute it."
+  },
+  {
+   "where": "card",
+   "rule": 5,
+   "severity": "low",
+   "what": "a silversmith (a man who makes things out of silver)",
+   "fix": "a silversmith (someone who makes things out of silver)",
+   "why": "The gloss defines the trade as a man's. This phrase is inside the teaches sentence for ab5c919a68: change it there too."
+  }
+ ],
+ "note": "T1 pilot audit, questions and card read. Clean: two low wording points in the card. The questions are gentle (Valley Forge's dead are one plain number), the colonists' case is attributed to them in the contexts, King George's wrongs are the Declaration's list, and the Revere and Ross legends are told as legends. No singular they; dates and capitals are right."
+}

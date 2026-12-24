@@ -1,0 +1,87 @@
+{
+ "unit": "stalins-soviet-union",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Millions of its people died, of hunger, in prison camps or by shooting, and witnesses kept the record.",
+   "fix": "His orders killed millions of its people, by hunger, in camps and by shooting, and witnesses kept the record.",
+   "why": "The card's opening gives the unit's dead with no doer, the very 'lives were lost' form the voice rule bans."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "The Great Terror, a wave of arrests, soon spread far beyond the party.",
+   "fix": "The Great Terror, Stalin's mass arrests and shootings, soon reached far beyond the party.",
+   "why": "A wave that spreads has no doer, and arrests alone softens a campaign that shot 681,692 people."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "All sixteen were shot.",
+   "fix": "Stalin's police shot all sixteen.",
+   "why": "Hides a doer that 25774c0abb's stem names."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "for plotting to murder him. It was a show trial, one staged for the public.",
+   "fix": "accused of plotting to murder him. It was a show trial, staged for the public.",
+   "why": "'On trial for plotting' repeats Stalin's false charge as if it were so."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "whose son had been arrested, wrote of the long wait outside the prisons",
+   "fix": "whose son Stalin's police had arrested, wrote of the wait outside the prisons",
+   "why": "Hides a doer that d6e5889589's stem names. ('long' goes to keep the word count.)"
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "and villages that gave too little were cut off from trade.",
+   "fix": "and officials cut off trade with villages that gave too little.",
+   "why": "Hides a doer that ed1ad1e750's stem names."
+  },
+  {
+   "where": "ed1ad1e750",
+   "rule": 1,
+   "severity": "medium",
+   "what": "The Kazakhs, who lost more than a million people to famine in the same years, call theirs the Asharshylyk.",
+   "fix": "Stalin's government also took the animals of the Kazakhs, a herding people, and forced them onto collective farms; more than a million of them died in the famine that followed, which they call the Asharshylyk.",
+   "why": "Context. 'Lost to famine' reads as bad luck. Forced settlement and the seizure of herds caused it (grokipedia.com/page/Kazakh_famine_of_1930%E2%80%931933)."
+  },
+  {
+   "where": "429a67278d",
+   "rule": 1,
+   "severity": "medium",
+   "what": "about 1.5 to 1.8 million who died there. Most were not political prisoners,",
+   "fix": "about 1.5 to 1.8 million who died there; some argue for more, because the camps freed dying prisoners. Most of the 18 million were not political prisoners,",
+   "why": "Context. The fact sheet (F31) says some scholars argue for more; the context leaves that out, so the count reads as settled at the low end (en.wikipedia.org/wiki/Gulag: Alexopoulos, Nakonechnyi)."
+  },
+  {
+   "where": "429a67278d",
+   "rule": 1,
+   "severity": "low",
+   "what": "He was sentenced to eight years in the Gulag, the labor camps of Stalin's police.",
+   "fix": "Stalin's secret police sentenced him in his absence to eight years in the Gulag, their labor camps.",
+   "why": "Stem (its hash will change). The NKVD's Special Council sentenced him in his absence on 7 July 1945 (en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn)."
+  },
+  {
+   "where": "334547fbca",
+   "rule": 1,
+   "severity": "low",
+   "what": "An earlier decree, of August 1932, had already set prison or death",
+   "fix": "Stalin's decree of August 1932 had already set prison or death",
+   "why": "Context. A decree with no author; Stalin proposed it and edited it by hand (grokipedia.com/page/Law_of_Spikelets)."
+  }
+ ],
+ "note": "T5 pilot audit, questions and card read. The stems are plain and name their doers; the card and a few contexts slip into passives over the dead. The six card fixes together make 750 words and pass the card gate. Counts are ranges with their counters, the genocide question is told by who has recognized it, Khrushchev's own part is stated, nothing is gory, no singular they. Style, not a flag: 334547fbca's stem writes '22 January 1933' where T1 to T4 write 'April 18, 1775'."
+}

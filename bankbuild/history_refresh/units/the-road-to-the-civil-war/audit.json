@@ -1,0 +1,53 @@
+{
+ "unit": "the-road-to-the-civil-war",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "5df5c47ba4",
+   "rule": 1,
+   "severity": "medium",
+   "what": "\"corner-stone rests upon the great truth that the negro is not equal to the white man.\" The Founders",
+   "fix": "\"corner-stone rests upon the great truth that the negro is not equal to the white man,\" and that slavery was \"his natural and normal condition.\" The Founders",
+   "why": "Context. The quotation stops just before Stephens names slavery, so the unit's best witness that the war came over slavery no longer says so. His sentence goes on: 'that slavery subordination to the superior race is his natural and normal condition' (en.wikipedia.org/wiki/Cornerstone_Speech)."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "told a crowd that the \"corner-stone\" of the new government was the belief that Black people were not the equals of white people.",
+   "fix": "told a crowd that the new government's \"corner-stone\" was the belief that Black people were not the equals of white people and belonged in slavery.",
+   "why": "The same cut in the card. This is the teaches sentence for 5df5c47ba4: change it there too."
+  },
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "In October 1859 John Brown and his men seized a government armory, where weapons were made, at Harpers Ferry, Virginia.",
+   "fix": "In 1859 John Brown, whose men had killed five proslavery settlers in Kansas, seized a government armory, a weapons factory, at Harpers Ferry, Virginia.",
+   "why": "The card says only that in Kansas 'the voting led to killing' and never that Brown's men killed anyone, though 6215b29c38's context and F19 do. The framing note wants Brown told by what he did."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "The guns opened fire on April 12, 1861",
+   "fix": "Confederate guns opened fire on April 12, 1861",
+   "why": "Say whose guns began the war."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "each new piece of land raised the same question",
+   "fix": "each new land raised the same question"
+  },
+  {
+   "what": "Taney hoped to end the quarrel, but he made it worse.",
+   "fix": "Taney hoped to end the quarrel but made it worse."
+  },
+  {
+   "what": "was still in Union hands but running out of food",
+   "fix": "was in Union hands but running out of food"
+  }
+ ],
+ "note": "T4 pilot audit, questions and card read. The three card flags add words and the card stands at 748 of 750, so apply these trims with them (card_trims); the result is 750 words and passes the card gate. Otherwise the stance holds: the seceding states' own words, the states'-rights case attributed to Stephens after the war, Taney's and Lincoln's words attributed, Black actors named (Green, Scott, Brown's men). The word 'negro' stands only inside Stephens's quotation. The bookseller 'driven out of town' in 4893cf0503 stays: no source found names who did it. No singular they. Spelling, not a flag: 'quarrelled' in 0674030ab3's stem is British; the rest of the unit and T1 write 'quarreled'."
+}

@@ -82,7 +82,8 @@ reshape LAST, and audit every one against moral_vision 3 and 3.10.
   geography (the Louisiana Purchase, the Erie Canal) and theology (the founders of
   the faiths).
 - A `twin` (a shared core fact) is approved by the lead, at most two a unit; the
-  ship sweep writes the approved pairs into `data/question_twins.json`.
+  ship sweep lists the approved pairs in the report. (`data/question_twins.json`
+  works inside ONE subject only, so it cannot hold a history-philosophy pair back.)
 - A fact about one person or event belongs to ONE unit. When two units share a
   name, the lead writes who keys what into `lead_notes.md` before the second
   unit's brief.

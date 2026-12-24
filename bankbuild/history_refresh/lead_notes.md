@@ -34,3 +34,13 @@ older not_here line in units.json.
   rested on confessions.
 - **The Gulag's prisoners**: never "most were ordinary criminals" without what
   Stalin's laws counted as a crime.
+- **Pope Leo X's order of 1515** (every book checked by a bishop before it was
+  printed) is keyed by `the-renaissance`. The T3 Reformation unit does not key it.
+
+## Style the pilot's audit settled (2026-12-24)
+- Dates are written the American way in questions and cards: "April 18, 1775",
+  never "18 April 1775". American spelling ("quarreled").
+- A card's opening and its numbers of dead name the doer ("His orders killed
+  millions"), exactly as a stem must.
+- A quotation is never cut just before the words that matter (Stephens goes on to
+  name slavery).
