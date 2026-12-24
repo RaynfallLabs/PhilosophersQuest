@@ -1,0 +1,96 @@
+{
+ "unit": "augustus-and-the-roman-peace",
+ "questions": {
+  "a319df6e77": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "f00cef3d1b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The three wrong choices are titles that nobody in Rome used. 'Shepherd of Rome' sounds like a church, so few players will weigh it.",
+     "fix": "Swap 'Shepherd of Rome' for 'Guardian of the Republic' (check that he never used it). Do not use 'Father of his country': he held that title from 2 BC."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem never says who Augustus was by then, and the Actium stem calls him Octavian. A player who meets this one alone cannot join the two.",
+     "fix": "'Augustus, Caesar's heir, commanded most of Rome's soldiers, and no one could stand against him.'"
+    }
+   ]
+  },
+  "eccc48f995": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem's own numbers rule out two choices. Something that happened only twice in 700 years cannot be a plague or an approaching enemy: Rome had both far more often. That leaves a full treasury against peace, and the Senate marking it three times under Augustus points at peace.",
+     "fix": "Keep the stem and the key. Make the wrong choices good things that could also be rare: 'Rome's prisons were empty', 'Rome's treasury was full', 'Rome's granaries were full'. All four then fit the numbers and have the same shape."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "'Pax Romana', the name every 6th-grade text gives this peace, and its 200 years are only in the context.",
+     "fix": "Keep both in the context and put them in the first lines of the card."
+    }
+   ]
+  },
+  "174a66cb4c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Had often dined with Varus' rules out the slave and the gladiator: neither sat at a Roman governor's table. Only the officer and the trader are left, and a man who can destroy three legions is not the trader.",
+     "fix": "Name the trust in the stem and ask for its reason: 'Varus, Rome's governor in Germany, led three legions through a forest there in AD 9. German warriors were waiting among the trees, and in a few days they destroyed all three. Varus had been warned about their leader, Arminius, but he trusted him and would not listen. Why did he trust Arminius?' Key: 'Arminius was an officer in Rome's army'. Wrong choices: 'Arminius had married his daughter', 'Arminius had once saved his life', 'Arminius had sent him gifts of gold' (check each against F14 to F16). The dinners go in the context."
+    }
+   ]
+  },
+  "d8b9d2c222": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0161b8265e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The obvious guess is the right one. 'How can they be so sure?' needs a reason that makes the story impossible. A ban does not (an emperor could break it) and neither does disliking music, so only the key and 'Nero had died before the fire' answer the question, and the stem has just called him the emperor of the fire. A bright kid with no history gets it.",
+     "fix": "Give the fiddle away and ask what the record says instead: 'The emperor Nero fiddled while Rome burned, an old story says. But no one had a fiddle in AD 64, and Nero was about 35 miles away when the great fire began. What did he do when he came back, as the Roman historian Tacitus tells it?' Key: 'He opened his gardens to the homeless'. Wrong choices: 'He sailed away to Greece until it was out', 'He shut the city's gates to keep people in', 'He moved the Senate to another city' (check each against Annals 15.38-44). Leave out the singing and the watching from a tower: they are the rumor. F22 covers it, the story is still the fiddle, as the lane note asks, and no bank keys the gardens. The context keeps the rumor."
+    }
+   ]
+  },
+  "928abca706": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ca666cdc6d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The one thing a 6th grader is taught about Hadrian is his wall, and it is only in the context. The key is a good one all the same (it cannot be guessed, and geography T5 keys where the wall lies).",
+     "fix": "Leave the question. Put the wall and what it was for in the card, beside the withdrawal."
+    }
+   ]
+  },
+  "a97dc03e74": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'Commodus became emperor in AD 180' is wrong. His father made him co-emperor in AD 177 (see factcheck.json).",
+     "fix": "'Commodus ruled alone from AD 180, and historians often end the Pax Romana there.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "A good unit, told in order, with real people in it. The core is asked: Actium, first citizen, the peace, the empire at its widest, Hadrian's turn, the adopted heirs and Commodus. Three questions need work, all for tells, and all three keep their place and their story. No key is used twice, no plain date is keyed, and T1's facts (Augustus as first emperor, Cleopatra as last queen, July and August) are not asked again. No other bank keys these facts. The price of the peace is told as the framing note asks, though only in contexts: Dacia's slaves, the elections taken from the people in AD 14. The card should say it too. The unit has no 'life' question: what the peace meant to ordinary people (safe seas, trade, the sailors' thanks to Augustus in F13) is a fair spare if one is wanted."
+}

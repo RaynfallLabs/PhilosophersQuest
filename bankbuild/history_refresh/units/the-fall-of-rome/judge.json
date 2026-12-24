@@ -1,0 +1,120 @@
+{
+ "unit": "the-fall-of-rome",
+ "questions": {
+  "a534d72dbe": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are dead. Sons do not put their own fathers on the throne, and nobody believes that Gothic chiefs chose Rome's emperors. That leaves senators and soldiers, and killing twenty-five rulers is soldiers' work.",
+     "fix": "Use people inside Rome who could make or break a ruler: 'Rome's senators', 'Rome's soldiers', 'The crowds of Rome', 'The palace servants'. Drop 'own' from the key: no choice is foreign any more. Do not use the palace guards: they were soldiers."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem never says that Severus Alexander was an emperor, the year has no AD, and 'was murdered' hides who did it (his own troops, which would give the key away).",
+     "fix": "'The emperor Severus Alexander was murdered in AD 235, and fifty years of trouble began for Rome.' Name his killers in the context."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The strand is 'ideas', but the question asks who did it.",
+     "fix": "Tag it 'events' or 'people', if the unit's strand count allows."
+    }
+   ]
+  },
+  "8e27b74485": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the odd one out: the three wrong choices are about the wheat, and only the key is about the coins.",
+     "fix": "If it is touched again, give one wrong choice about money or law, such as 'A new law had set the price of wheat' (check it: the edict came in 301)."
+    }
+   ]
+  },
+  "9cc813c35c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Twenty years later' follows 'four rulers shared it', so it dates the abdication from the sharing. The rule of four began in 293, twelve years before he stepped down; the twenty years run from his taking the throne in 284 (see factcheck.json).",
+     "fix": "'After about twenty years on the throne he gave up his power and, as the story goes, went home to grow cabbages.'"
+    }
+   ]
+  },
+  "2f7a722142": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "75444c1556": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The detail a kid would retell, a dog to eat for each person taken as a slave, waits for the context. The key is the broadest of the four choices.",
+     "fix": "Nothing has to change: it is the one-step why that this grade needs, and the wrong choices are all real grievances. Keep the dogs in the context and the card."
+    }
+   ]
+  },
+  "244cc5883b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'One leader' is a vague opening, and the stem leaves out what made the day famous.",
+     "fix": "'... In August AD 410 his men broke into the city of Rome, which no foreign enemy had taken for almost 800 years, and looted it for three days.' Open with 'A war leader had fought on Rome's side ...'"
+    }
+   ]
+  },
+  "b6c89d370e": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The English word gives the answer away. A people who 'looted' Rome and 'even pulled bronze tiles off a temple roof' are the Vandals to any kid who knows what a vandal does, with no history at all.",
+     "fix": "Take the looting and the tiles out of the stem and tell the journey and what it cost: 'King Gaiseric's people crossed the Rhine, marched through Gaul and Spain, and sailed to North Africa, where they took Carthage. Rome had lived on the grain and taxes of that land. In 455 their fleet came to the city of Rome itself. Who were they?' Same key and choices. The context then tells of the two weeks of looting, the tiles and the word 'vandalism' (F24, F25)."
+    }
+   ]
+  },
+  "e91594d099": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "751ff1451b says that the western half came apart 'in the 400s', which gives a player this date.",
+     "fix": "Nothing has to change: that is learning the order. The gate's date flag is cleared: AD 476 is this unit's anchor date, and the choices are centuries apart."
+    }
+   ]
+  },
+  "751ff1451b": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "00c601c56a": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem sets up the reply. 'Instead of asking why Rome was destroyed, people should be surprised by something else' can only be turned round to 'that it had lasted so long'. 'Fallen so fast' is the same question again, and 'grown so large' and 'begun so small' have nothing to do with being destroyed.",
+     "fix": "Ask for his view of the cause, with his name on it: 'Edward Gibbon, an English writer, sat among the ruins of Rome in 1764 and got the idea for a book about the empire's fall. It filled six volumes, and people still argue over it. He wrote that Rome's decline was the natural result of one thing about the empire. What was it?' Key: 'Its great size'. Wrong choices: 'Its many gods', 'Its cruel games', 'Its long roads' (check each against Gibbon). F30 has his words, 'the natural and inevitable effect of immoderate greatness'; quote them in the context, with his line about its lasting so long. The key is what Gibbon held, so the unit's OPEN question stays open."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "No 6th grader has met Gibbon, and the stem does not say who he was.",
+     "fix": "'Edward Gibbon, an English writer, ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is covered: the soldier-emperors, the thinned coins, Diocletian, the Huns and the Goths, Adrianople, 410, 455, the anchor date, Constantinople and the east that lived on. Four questions need work: three for tells, one for a misdated clause. No key is used twice. AD 476 is keyed once, as the lead ruled. OPEN kept: no question keys why the west fell, and the Gibbon context names three views and their owners with no verdict; the rewrite keeps to that. The coin question follows config framing (11) and the lead's ruling, and its economics twin is right to mark (economics keys whom the edict blamed; this keys the coins). Economics T3 (6880189fd9) says in its stem that Diocletian gave up the throne; that is a clue here, not the key, so it is no overlap. If 'Its great size' is keyed, 'too big for one man' in 9cc813c35c helps a player towards it, which is fair. The hired German soldiers are only in the stem of e91594d099, and Attila only in contexts (theology keys his name): a line on each in the card."
+}
