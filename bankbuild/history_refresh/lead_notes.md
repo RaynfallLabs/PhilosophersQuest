@@ -176,3 +176,7 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `the-maya-the-aztec-and-the-inca`: the judge passes it whole; the fact-check's wording on what
   became of the Maya wins (many died, many moved away, millions live in the region today). The
   card must tell Aztec sacrifice once, plainly, and Machu Picchu.
+- `native-nations-and-the-moving-frontier`: add the judge's cowboys question as a tenth (key: the
+  cowboys of Mexico, the vaqueros), sourced from F43 to F46; check each wrong choice.
+- `the-famous-founders`: the card says that Jefferson held more than 600 people in slavery over
+  his life (F24), beside Washington's and his will.

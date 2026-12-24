@@ -1,0 +1,436 @@
+{
+ "unit": "harriet-tubman-and-the-fight-against-slavery",
+ "questions": {
+  "3e8aa38aaf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Harriet Tubman escaped from Maryland in 1849 and reached Philadelphia alone",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harriet_Tubman",
+     "note": "Left Dorchester County September 17, 1849; brothers Ben and Henry turned back and she went on alone. NPS agrees."
+    },
+    {
+     "claim": "About thirteen trips and some seventy people, many of them her own family",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/harriet-tubman-and-the-underground-railroad.htm",
+     "note": "'about thirteen separate trips', 'approximately 70 people'. visitmaryland.org: 'about 70 people - family and friends'."
+    },
+    {
+     "claim": "'In the next ten years'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harriet_Tubman",
+     "note": "Trips ran between 1850 and 1860 (the last in December 1860); NPS says 'about a decade'. Fair for the grade."
+    },
+    {
+     "claim": "She said later that she had never lost one of them",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/harriet-tubman-and-the-underground-railroad.htm",
+     "note": "1896 suffrage meeting: 'I never ran my train off the track and I never lost a passenger.' The stem paraphrases without quotation marks."
+    },
+    {
+     "claim": "Wrong choice: Ellen Craft",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellen_and_William_Craft",
+     "note": "Escaped from Macon, Georgia, December 1848, with her husband; no trips back to lead others out."
+    },
+    {
+     "claim": "Wrong choice: Sojourner Truth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sojourner_Truth",
+     "note": "Enslaved in New York; left in 1826."
+    },
+    {
+     "claim": "Wrong choice: Harriet Jacobs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harriet_Jacobs",
+     "note": "Enslaved in Edenton, North Carolina; escaped in 1842; no trips back before the war."
+    },
+    {
+     "claim": "Context: traveled by night and followed the North Star",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/bradford/bradford.html",
+     "note": "Bradford (1869): 'by night she traveled'; 'to follow the north star, till it led her to liberty'. Wikipedia and Grokipedia agree."
+    },
+    {
+     "claim": "Context: called Moses, after the Bible's leader out of slavery in Egypt",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/bradford/bradford.html",
+     "note": "Bradford: 'in allusion to her being the leader and guide to so many of her people in their exodus from the Land of Bondage'."
+    },
+    {
+     "claim": "Context: old books say nineteen trips and 300 people, but her own count was much smaller",
+     "result": "ok",
+     "source": "https://www.visitmaryland.org/article/myths-facts-about-harriet-tubman",
+     "note": "Bradford printed nineteen trips and 'near three hundred'. Tubman said in 1858-59: 50 to 60 people in 8 or 9 trips (before her last trip). Grokipedia agrees."
+    }
+   ]
+  },
+  "b87eca818f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the Underground Railroad was the chain of helpers and safe houses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Underground_Railroad",
+     "note": "'an informal system of secret routes, safe houses, and assistance'."
+    },
+    {
+     "claim": "Levi and Catharine Coffin hid more than a thousand people in their Indiana years",
+     "result": "ok",
+     "source": "https://www.indianamuseum.org/historic-sites/levi-catharine-coffin-house/",
+     "note": "'more than 1,000 freedom-seekers' in 20 years at Newport (now Fountain City). Other counts are higher (Wikipedia and Grokipedia about 2,000), so 'more than a thousand' holds."
+    },
+    {
+     "claim": "They fed them and sent them on by wagon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Levi_Coffin",
+     "note": "Meals, clothing and shelter; 'two wagons were required to transport them further north'."
+    },
+    {
+     "claim": "Other families, Black and white, did the same all the way to Canada",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Underground_Railroad",
+     "note": "Free Black, white and Native American helpers; Canada a chief destination. Grokipedia agrees."
+    },
+    {
+     "claim": "Context: 'The Underground Railroad had no trains and no tunnels'",
+     "result": "error",
+     "source": "https://housedivided.dickinson.edu/sites/ugrr/thematic-essays/myths-of-the-underground-railroad-bordewich/",
+     "note": "WRONG as a flat statement. It was not a real railroad, but its helpers did use real trains: Bordewich says that they used 'steamboats and, yes, railroads', that railway workers hid people on their trains, and that Tubman bought some of hers train tickets to Albany; Wikipedia (Underground Railroad) says that people 'sometimes traveled on boat or train'. Grokipedia's 'no tunnels or trains' means the metaphor only. 'No tunnels' is also too flat: historians find none that is proven to have been dug for it, but the Milton House in Wisconsin, a National Historic Landmark, shows one that by family tradition hid people escaping. It also jars with this unit's Box Brown context, where Douglass escapes by train. FIX: 'The Underground Railroad was not a real railroad, and it did not run under the ground.' The next sentence ('Its helpers used railroad words...') can stay. The card must not repeat 'no trains'."
+    },
+    {
+     "claim": "Context: a hiding place was a 'station' and a guide a 'conductor'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Underground_Railroad",
+     "note": "Wikipedia agrees."
+    },
+    {
+     "claim": "Wrong choice: the Sons of Liberty",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sons_of_Liberty",
+     "note": "Colonists against the Stamp Act, from 1765."
+    },
+    {
+     "claim": "Wrong choice and context: the Freedmen's Bureau helped freed people after the Civil War",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Freedmen%27s_Bureau",
+     "note": "Made by Congress March 3, 1865."
+    },
+    {
+     "claim": "Wrong choice and context: the Pony Express carried mail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pony_Express",
+     "note": "April 1860 to October 1861, Missouri to California."
+    }
+   ]
+  },
+  "749f9564d7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Henson escaped to Canada in 1830 with his wife and four children",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/josiah-henson.htm",
+     "note": "Reached Canada October 28, 1830, with 'their four children'. He fled from Kentucky; the stem places only the auction in Maryland, which is right."
+    },
+    {
+     "claim": "He carried the two smallest in a knapsack",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/henson49/henson49.html",
+     "note": "'large knapsack, big enough to hold the two smallest children', carried on his back."
+    },
+    {
+     "claim": "He was about five; the owner had died and the heirs sold the farm and the slaves",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/henson49/henson49.html",
+     "note": "'it became necessary to sell the estate and the slaves, in order to divide the property among the heirs'. He was five or six."
+    },
+    {
+     "claim": "Key: his mother and the children went to different buyers",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/henson49/henson49.html",
+     "note": "'My brothers and sisters were bid off one by one'; Isaac R. (Riley) bought his mother, and 'I was bought by a stranger'. Grokipedia leaves out the auction; Henson's own book is the source."
+    },
+    {
+     "claim": "Wrong choices: one trader bought all for Georgia; the mother taken and the children left; a neighbor kept them together",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/henson49/henson49.html",
+     "note": "None happened: all were sold, 'scattered over various parts of the country'."
+    },
+    {
+     "claim": "Context: he fell sick and his buyer sold him cheaply to the man who had his mother",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/henson49/henson49.html",
+     "note": "Offered to R. 'at such a trifling rate that it could not be refused'."
+    },
+    {
+     "claim": "Context: owners often sold husbands, wives and children apart",
+     "result": "ok",
+     "source": "https://www.battlefields.org/learn/articles/slavery-united-states",
+     "note": "'Husbands, wives, and children were frequently sold away from one another.'"
+    }
+   ]
+  },
+  "63a181b99f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sophia Auld began to teach Douglass his letters in Baltimore and Hugh Auld stopped her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frederick_Douglass",
+     "note": "Narrative (1845), chapter VI, agrees."
+    },
+    {
+     "claim": "Quotation: 'forever unfit him to be a slave'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "Narrative, chapter VI: 'It would forever unfit him to be a slave.' Word for word."
+    },
+    {
+     "claim": "Key: he gave bread to white boys who taught him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/202/202-h/202-h.htm",
+     "note": "My Bondage and My Freedom: 'I generally paid my tuition fee to the boys, with bread, which I also carried in my pocket.' Narrative, chapter VII, agrees."
+    },
+    {
+     "claim": "Wrong choices: swept a schoolroom; paid a printer's helper; chopped wood for a teacher",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/202/202-h/202-h.htm",
+     "note": "None is in his account of how he got his reading lessons."
+    },
+    {
+     "claim": "Quotation in the context: 'bread of knowledge'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "'hungry little urchins, who, in return, would give me that more valuable bread of knowledge'."
+    },
+    {
+     "claim": "Context: escaped in 1838, wrote a book about his life, became one of the most famous antislavery speakers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frederick_Douglass",
+     "note": "September 1838; Narrative published 1845; speaker from 1841."
+    }
+   ]
+  },
+  "8d7fb561a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sojourner Truth walked away from the New York farmer who held her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sojourner_Truth",
+     "note": "Late 1826, from John Dumont, with her baby daughter Sophia."
+    },
+    {
+     "claim": "She learned after leaving that Solomon Gedney had sold Peter, five years old, to a planter in Alabama",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/truth50/truth50.html",
+     "note": "Dumont sold Peter to Dr. Gedney, who passed him to his brother Solomon, who sold him to Fowler, 'a wealthy planter' in Alabama. 'This illegal and fraudulent transaction had been perpetrated some months before Isabella knew of it.'"
+    },
+    {
+     "claim": "State law forbade the sale",
+     "result": "ok",
+     "source": "https://history.nycourts.gov/sojourner-truth-first-african-american-woman-to-win-a-lawsuit/",
+     "note": "New York's law of 1817, chapter 137, made it illegal to sell a New York slave out of the state."
+    },
+    {
+     "claim": "She went to court and got him back; context: in 1828",
+     "result": "ok",
+     "source": "https://www.newyorkalmanack.com/2025/03/sojourner-truth-1828-court-case/",
+     "note": "People v. Solomon Gedney, 1828. Sources differ on the season, not the year; the draft gives only the year."
+    },
+    {
+     "claim": "She traveled the country speaking against slavery and for women's rights",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sojourner_Truth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Phillis Wheatley",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phillis_Wheatley",
+     "note": "Boston poet, book of 1773, died in 1784; no such case."
+    },
+    {
+     "claim": "Wrong choice and context: Harriet Tubman was held in Maryland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harriet_Tubman",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice and context: Elizabeth Freeman went to court in Massachusetts for her own freedom",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elizabeth_Freeman",
+     "note": "1781, against Colonel John Ashley of Sheffield. The draft rightly does not call Truth the first Black woman to win a case."
+    },
+    {
+     "claim": "Context: called Isabella; chose her new name in 1843 when she set out to travel and preach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sojourner_Truth",
+     "note": "June 1, 1843."
+    }
+   ]
+  },
+  "23ab59675f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Henry Brown was a slave in Richmond; his wife and children had been sold to a man in North Carolina",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/brown-henry-box-1815-or-1816-1897/",
+     "note": "August 1848: 'Nancy Brown's enslaver sold her and their three children to another enslaver in North Carolina.' Brown's own book has them sold at auction to a Methodist minister; Wikipedia agrees on the minister."
+    },
+    {
+     "claim": "March 1849, to Philadelphia, about 27 hours",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_Box_Brown",
+     "note": "27 hours in Grokipedia, Wikipedia and the 1849 narrative; 26 in one account. Days differ (March 23-24 or 29-30), so the month alone is right."
+    },
+    {
+     "claim": "Key: he had himself shipped in a wooden box",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/brownbox/brownbox.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: took over a ship; hid under hay in a wagon; rode the train dressed as a sailor",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/brownbox/brownbox.html",
+     "note": "None is Brown's escape. The box went part of the way by train and steamboat, but he was inside it, not dressed as a sailor."
+    },
+    {
+     "claim": "Context: two friends nailed him into a box about three feet long",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/brownbox/brownbox.html",
+     "note": "'my friends nailed down the lid'; 'three feet one inch long'. James C. A. Smith and Samuel A. Smith."
+    },
+    {
+     "claim": "Context: sent to an antislavery office in Philadelphia",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/brown-henry-box-1815-or-1816-1897/",
+     "note": "Pennsylvania Anti-Slavery Society office, received by J. Miller McKim."
+    },
+    {
+     "claim": "Context: upside down for part of the way",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/brownbox/brownbox.html",
+     "note": "'twice put with his head downward'."
+    },
+    {
+     "claim": "Context: called Box Brown ever after",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/brown-henry-box-1815-or-1816-1897/",
+     "note": "Named at the Boston antislavery convention in May 1849; he used it from then on."
+    },
+    {
+     "claim": "Context: Frederick Douglass took a train dressed as a sailor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frederick_Douglass",
+     "note": "September 1838."
+    }
+   ]
+  },
+  "deab02c5bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Eli Whitney, just out of Yale College, built the cotton gin on a Georgia plantation in 1793",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cotton_gin",
+     "note": "Finished Yale in 1792; Mulberry Grove, near Savannah. Wikipedia agrees; the patent came in March 1794."
+    },
+    {
+     "claim": "About one pound a day by hand, about fifty with the gin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cotton_gin",
+     "note": "Up to 50 pounds against about 1. Wikipedia says up to 55; 'about fifty' holds."
+    },
+    {
+     "claim": "Key: planters bought more slaves to grow cotton",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/cotton-gin-patent",
+     "note": "'The most significant effect of the cotton gin, however, was the growth of slavery.' The American Battlefield Trust agrees (a larger trade in slaves inside the country)."
+    },
+    {
+     "claim": "Wrong choices: freed the slaves; hired paid workers instead; sold their slaves to northern mills",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/cotton-gin-patent",
+     "note": "All the reverse of the record."
+    },
+    {
+     "claim": "Context: the gin only cleaned the cotton; slaves still planted and picked it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cotton_gin",
+     "note": "Field work stayed manual: 'planting, weeding, and especially hand-picking bolls'."
+    },
+    {
+     "claim": "Context: about 700,000 slaves in 1790, nearly four million by 1860",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cotton_gin",
+     "note": "Census: 697,624 and 3,953,760."
+    }
+   ]
+  },
+  "5e7db74a9f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tubman worked for the Union army in South Carolina, first as a nurse and then as a scout and spy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+     "note": "'first as a cook and nurse and then as an armed scout and spy'. NPS agrees."
+    },
+    {
+     "claim": "One night in June 1863",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/combahee-river-ferry-harriet-tubman-bridge.htm",
+     "note": "Night of June 1-2: left Beaufort about 9 p.m. and reached the river's mouth about 3 a.m. (Grokipedia, Raid on Combahee Ferry); people were still coming aboard on the morning of June 2. Fair for the grade; 'on the night of June 1' or 'in a raid that began one night in June 1863' would be exact."
+    },
+    {
+     "claim": "She helped Black soldiers set more than 700 people free from the plantations",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/combahee-river-ferry-harriet-tubman-bridge.htm",
+     "note": "About 300 men, mostly of the 2nd South Carolina Volunteers. Counts run from 727 to about 800, so 'more than 700' holds."
+    },
+    {
+     "claim": "Key: she guided gunboats up a river",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/combahee-river-ferry-harriet-tubman-bridge.htm",
+     "note": "'Tubman directed three steamships from Saint Helena Sound up the Combahee River.' History.com: she guided the ships to points near shore and away from torpedoes. Grokipedia calls her a guide and adviser with local pilots aboard, not the commander; the draft does not call her the commander."
+    },
+    {
+     "claim": "Wrong choices: led the people north on foot; rang a bell; drove a wagon of guns",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/we-called-ourselves-combee.htm",
+     "note": "None is in the record. The signal was the boats' steam whistles, and the people went by boat to Beaufort."
+    },
+    {
+     "claim": "Context: she had learned about the river from people who lived there",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/we-called-ourselves-combee.htm",
+     "note": "Her network of scouts and local men (Plowden's trip up the Combahee; Francis Izzard on the mines)."
+    },
+    {
+     "claim": "Context: guided the boats up it in the dark",
+     "result": "ok",
+     "source": "https://constitutioncenter.org/media/files/Following-Tubmans-Trail-Unveiling-Stories-of-the-African-American-Quest-for-Freedom-LANCC-transcript.pdf",
+     "note": "Historian Edda Fields-Black (seen in a search extract of this transcript): the boats reached the first plantation at about 4 a.m., 'pitch black'. Another account has a full moon; it was still night."
+    },
+    {
+     "claim": "Context: Colonel James Montgomery commanded the soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Raid_on_Combahee_Ferry",
+     "note": "Grokipedia agrees."
+    },
+    {
+     "claim": "Context: families ran to the riverbank and small boats carried them to the ships",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/bradford/bradford.html",
+     "note": "Bradford tells of the crowded banks and the small boats; Wikipedia and History.com (rowboats) agree."
+    }
+   ]
+  }
+ },
+ "unit_notes": "7 ok, 1 error (the context of b87eca818f only; its stem, key and choices are right). facts.md F11 ('no railroad and had no tunnels') and the card should use the same fix: not a real railroad, not under the ground, never 'no trains'. F9's advice holds: say 'gunboats' with no number. Never call Tubman the raid's commander, and never call Truth the first Black woman to win a lawsuit (the New York courts' page does; Freeman won in 1781)."
+}

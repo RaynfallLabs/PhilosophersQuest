@@ -1,0 +1,94 @@
+{
+ "unit": "the-famous-founders",
+ "questions": {
+  "929403def7": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "8f098311e9": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem kills the one wrong choice that matters. 'George Washington was president for eight years' is two terms and no more, so 'He began a third term', the honest mistake, is dead before the question is asked. That leaves the farm against two odd jobs (senator, chief justice), and the farm is the easy guess.",
+     "fix": "Drop the total and leave the third term open: 'George Washington's second term as president ended in March 1797. The Constitution at that time set no limit on how often one man could be elected. What did he do next?' The four choices can stay. Give the eight years in the context."
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "The context's 'More than 300 enslaved people lived and worked at Mount Vernon' does not say who held them.",
+     "fix": "'Washington kept more than 300 people in slavery at Mount Vernon, and his will freed the 123 whom he owned himself.'"
+    }
+   ]
+  },
+  "a2f6a7ae2e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d84a90a154": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fdf5cfe1ae": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'She was not asking for women to vote, only for fairer laws' is too flat, as the fact-checker found: the same letter says that women will not be bound by laws 'in which we have no voice, or Representation'.",
+     "fix": "'Her letter did not ask for the vote. It asked for laws that were fairer to wives.'"
+    }
+   ]
+  },
+  "a3e28b6dde": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0ead43aac7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'What happened to the two men' fits only a fate. Nobody says that leading a parade or signing a paper 'happened to' a man, so the grammar points at the key. The key is also the only choice that is not a cheerful birthday gathering: the other three all put the two old friends together that day.",
+     "fix": "Ask it neutrally and mix the choices: 'What happened on July 4, 1826, the day the Declaration turned fifty?' Key: 'The two men died a few hours apart'. Wrong: 'The two men met for the last time', 'The two men quarreled once more', 'The two men signed a second copy'. Do not offer that they refused to come to the party: both did turn down invitations."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "A philosophy T1 stem (2f2e78551b) says that Jefferson wrote a letter 'ten days before he died', turning down an invitation to the Declaration's fiftieth birthday. It half gives his death, but not the day and not Adams, so this is not a repeat.",
+     "fix": "No change. The key must go on resting on both men and the same day."
+    }
+   ]
+  },
+  "d95ec60b63": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "That she would not leave until the picture was safe rests on her own account, in a copy she made in 1836.",
+     "fix": "Add 'By her own account' ('By her own account, she would not leave until one more thing was safe'). There is room."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Dolley Madison' in the first sentence becomes 'the president's wife' in the second, and a 10-year-old may take them for two women.",
+     "fix": "'... and Dolley Madison, the president's wife, could hear the cannons from the White House. She had sent off a wagon full of silver, but by her own account she would not leave until one more thing was safe.'"
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "Context: 'a boy of 15 held in slavery there' leaves out who held him.",
+     "fix": "'Paul Jennings, a boy of 15 whom the Madisons held as a slave, later wrote ...'"
+    }
+   ]
+  },
+  "020ee14f67": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "Nearly there: two of the nine need a small rewrite, and both faults are in the stem, not the fact. The core is all asked: Washington first and unanimous, the third term he did not take, Franklin of Philadelphia, Adams in the White House, Abigail, Hamilton and Burr, July 4, 1826, the burning of the White House, the anthem. No key is used twice, no plain date is keyed, and nothing takes what T4 keeps (the Farewell Address, the debt plan, 1800). George Washington is also the key in the-american-revolution (the commander) and in the-constitution-and-the-bill-of-rights (the chair of the meeting, 'without one vote against him'): three different facts, and each stem stands alone. Philosophy T1 also has Franklin as a key (the almanac), from a different deed. STANCE: Washington's slaveholding is in a context and Jennings's in another, stated and not staged. Jefferson's more than 600 people held in slavery (F24) are nowhere in the questions, so the card must say so. For the card too: 'Father of His Country', that Washington's will freed people only after Martha's death, and that nobody is sure Franklin was the first to make split lenses."
+}
