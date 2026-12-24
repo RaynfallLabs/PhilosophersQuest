@@ -1,0 +1,89 @@
+{
+ "unit": "the-persian-empire",
+ "questions": {
+  "a71af32856": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "2cb189d690": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Herodotus comes into this stem, and into two others in the unit, with no word on who he was.",
+     "fix": "'The Greek writer Herodotus told how Cyrus put animals in his front line ...'. Do the same in d408430c0d and 9d1a8b89d5, since the questions are met in any order."
+    }
+   ]
+  },
+  "9497c5ea54": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer can be worked out. The stem says that the last king had carried off other cities' gods, and then asks what the new king did with them in 'his own account': he put the wrong right. Two of the wrong choices are a robber's deeds (prizes for Persia, gold for another god), so for a careful reader only the great temple is left beside the key.",
+     "fix": "Leave out where the statues came from, and make all four deeds ones that a king would boast of: 'Cyrus the Great took Babylon in 539 BC and had his own account of it written on a clay barrel, now called the Cyrus Cylinder. He had found the statues of many gods gathered in the city. What did he say he had done with them?' Key 'Sent them back to their own temples'. Wrong choices: 'Set them all up in one great temple', 'Carried them to Persia to honor them', 'Covered them with gold from the palace' (check the last against the translation). The context then tells that Babylon's last king had brought them in from other cities."
+    }
+   ]
+  },
+  "0d3c0ef024": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d408430c0d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The clause about Darius points at the key. He 'fixed what every province had to pay him', and only one of the four names has to do with money. It is also the only humble trade beside three grand titles, so it stands out twice.",
+     "fix": "Move the payments to the context and use plain callings throughout: 'The Persians had a name for each of three kings, wrote Herodotus, a Greek. They called Cyrus the father, because he was gentle, and Cambyses the master, because he was harsh. What did they call Darius?' Key 'The shopkeeper'. Wrong choices: 'The shepherd', 'The judge', 'The soldier'. A student who knows that Darius fixed the taxes and struck the coins can still reason to it, and one who does not cannot. F13 covers it."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "In the context, 'Darius counted everything, they said' is more than Herodotus wrote.",
+     "fix": "The fact-checker's wording: 'Darius ran all his affairs, they said, the way a man runs a shop.' Begin the context with the fixed yearly payments, which are the reason for the name."
+    }
+   ]
+  },
+  "e586ef8b85": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0aebe4bbd7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Carvers covered its stairs with people from 23 nations' sounds odd read aloud.",
+     "fix": "'... and its stairs are carved with figures of people from 23 nations of his empire.'"
+    }
+   ]
+  },
+  "a609365032": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem leads to the key. It has just talked of women workers, and a special ration of food after that means a new baby to a bright kid with no history. A wedding or an illness is a weaker reason for extra grain. The fact that nobody would guess is left for the context.",
+     "fix": "Put the birth in the stem and ask the surprise: 'Clerks at Persepolis wrote on clay tablets what the workers of King Darius were given in grain and wine, women as well as men. A woman who had just had a baby got a special ration, and some mothers got twice as much as others. What made the difference?' Key 'Whether the baby was a boy or a girl'. Wrong choices: 'Whether the baby was her first', 'Whether the father was a soldier', 'Whether the mother was a weaver'. F24 covers it. That some women drew more than any man in their group moves to the context (F23)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'As many women as men' rests on one citation, as the fact-checker notes.",
+     "fix": "'women as well as men', as in the new stem."
+    }
+   ]
+  },
+  "9d1a8b89d5": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "A strong unit. Persia is told from its own records (the cylinder, the stairs, the tablets) as well as from Herodotus, as the framing note asks. The core is asked: Cyrus the founder, his way with conquered peoples, the satraps, the road and its riders, Persepolis. Darius's fixed tribute is in the satrap stem, so it can leave d408430c0d without a gap. Three questions need work, all for tells and all on facts already in facts.md. No key is used twice and no plain date is keyed. The unit keeps clear of Croesus and the oracle, the Jews' return, the copying at Behistun, the wars with Greece and Zoroaster's teaching. For the card: the King's Eye, the gold coins with the archer, Babylon taken almost without a fight, and 'paradise'."
+}

@@ -161,3 +161,6 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `babylon-and-assyria`: add the judge's Assyria question as a tenth; keep the others.
 - `the-persian-empire` keys Cyrus as the empire's founder. `ancient-israel` keys the Jews'
   return as the event, never his name.
+- `baghdad-and-cordoba` (T3) does not key that Europe learned the ten digits from Arab books:
+  the stem of `ancient-india`'s numerals question already says so. Al-Khwarizmi's name in
+  "algorithm" stays open to it.

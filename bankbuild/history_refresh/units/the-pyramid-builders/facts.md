@@ -50,3 +50,8 @@ Two lands made one kingdom under Narmer (Menes), and the double crown (Q1); Djos
 ## Added while writing
 - F34. Herodotus lived about 484 to 425 BC and probably went to Egypt soon after 454 BC, some 2,100 years after the Great Pyramid. https://en.wikipedia.org/wiki/Herodotus ; Napoleon was born on August 15, 1769. https://en.wikipedia.org/wiki/Napoleon
 - F35. The pyramids' blocks were hauled on sledges, likely with water to ease them. https://en.wikipedia.org/wiki/Egyptian_pyramid_construction_techniques ; https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html
+
+## Added at the revision (2026-12-24)
+- F36. The Nile flows from south to north, so the south, up the river, was Upper Egypt and the north, down the river, Lower Egypt. Snefru (wrong choice for F1) ruled about 2600 BC, some 500 years after Narmer. https://grokipedia.com/page/Upper_and_Lower_Egypt ; https://en.wikipedia.org/wiki/Bent_Pyramid
+- F37. WRONG CHOICE checked: no source found says that criminals or convicts built the pyramids; all of them describe Egyptians from the north and the south called up in turns. https://phys.org/news182335053.html ; https://grokipedia.com/page/Giza_pyramid_complex ; https://www.harvardmagazine.com/2003/07/who-built-the-pyramids.html
+- F38. WRONG CHOICE checked: Merer's logs list what his crew did day by day and record no payment or price for stone. (Other rolls of the same find hold accounts, some not yet published, so never use food or bread as a wrong choice.) https://en.wikipedia.org/wiki/Diary_of_Merer
