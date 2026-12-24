@@ -1607,3 +1607,14 @@ stays the place. T4 stays about 72% US ("keep it").
   reworded): Marquette and Jolliet now key the Arkansas; Ellis Island keys
   "about 2 in every 100" turned away; Cahokia's lures four Mississippi
   states. To the recheck.
+- **T5 audit applied** (24 saved units: 23 clean, 1 flagged): the Indus
+  Waters Treaty card line in the past tense ("The treaty also allowed ...";
+  India has held the treaty in abeyance since April 2025). Low notes
+  applied: Kashmir "administered in three parts, by India, Pakistan and
+  China" (stem 753bd60e7e -> ccad418e26; the card line reworded so it copies
+  no stem run); "China's Tibet region" (context and card); the Holocaust
+  named as why Poland's Jewish map changed; Norilsk begun as Norillag, a
+  Gulag camp (card); "stand by the Ottoman Empire" (context and card).
+  b931, b933, b935, b936, b938 re-gated 3/3, scored, saved; finals 0.
+- Sweep begun: geography joins anti_rote's GRADE_ALIGNED_LOW_TIERS ({1, 2});
+  tests/test_geography_grade_bank.py drafted (runs once the bank is built).

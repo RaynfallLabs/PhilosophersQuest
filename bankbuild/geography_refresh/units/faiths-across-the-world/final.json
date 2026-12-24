@@ -58,7 +58,7 @@
     "France",
     "Canada"
    ],
-   "context": "By the Pew Research Center's count for 2020, about 46 per cent of the world's Jews live in Israel and about four in ten in the United States, 85 per cent in all. France, Canada and the United Kingdom each have a few hundred thousand.",
+   "context": "In the Holocaust, Nazi Germany murdered about nine in ten of Poland's Jews, and most of the survivors later left Poland. By the Pew Research Center's count for 2020, about 46 per cent of the world's Jews live in Israel and about four in ten in the United States, 85 per cent in all. France, Canada and the United Kingdom each have a few hundred thousand.",
    "facts": [
     "F1",
     "F11",
@@ -104,7 +104,7 @@
     "Vajrayana",
     "Zen"
    ],
-   "context": "Theravada, 'the doctrine of the elders', is the main branch in Sri Lanka, Burma (Myanmar), Thailand, Cambodia and Laos. Mahayana is the main branch in China, Korea, Japan and Vietnam, and Zen is one of its schools, while Vajrayana is followed in Tibet, Bhutan and Mongolia. Buddhism began in India, yet fewer than one Indian in a hundred is a Buddhist today.",
+   "context": "Theravada, 'the doctrine of the elders', is the main branch in Sri Lanka, Burma (Myanmar), Thailand, Cambodia and Laos. Mahayana is the main branch in China, Korea, Japan and Vietnam, and Zen is one of its schools, while Vajrayana is followed in China's Tibet region, in Bhutan and in Mongolia. Buddhism began in India, yet fewer than one Indian in a hundred is a Buddhist today.",
    "facts": [
     "F2",
     "F18",
@@ -187,17 +187,9 @@
    "old_hash": "c95b5d989d",
    "why": "Judge (medium, reveal-staging) and the lead: the stem gave Europe's 1910 share and asked about 'today', so Europe was staged as the trap. The stem now carries only the hearth and the spread (Pew: 'truly a global faith', F33), with no 'today'; the 1910 share moved to the context; the 1900 count dropped. Key and choices unchanged."
   },
-  "8d05028bfc": {
-   "old_hash": "9e76b7d717",
-   "why": "Judge (medium) and the lead: 'France and Russia' was dead beside the hearth clause. The question now keys one country, the United States, with Israel's share given in the stem; the wrong choices are three real communities of a few hundred thousand each (F34), two in Europe and one in North America, so the 1939 Poland line stages no continent. Russia dropped (it would leave the key the lone long name)."
-  },
   "a1a0fb0b09": {
    "old_hash": "a1a0fb0b09",
    "why": "Fact-check error and the lead: 'estimates for the United States run lower' now 'most estimates' (Sikh groups claim up to 1,000,000, unsourced); judge low: the UK figure now counts Scotland's 2022 census too (about 535,000, F35). Stem, key and choices unchanged."
-  },
-  "a7837f1386": {
-   "old_hash": "a7837f1386",
-   "why": "Judge low (naming rule): the context, read apart from the stem on the card, now writes 'Burma (Myanmar)'. Stem, key and choices unchanged."
   },
   "62c4627134": {
    "old_hash": "414d851b2c",
@@ -206,6 +198,14 @@
   "c892612030": {
    "old_hash": "6ed755e804",
    "why": "Judge (medium) and fact-check (uncertain) and the lead: the context ranked shrines in the bank's own voice ('the holiest', 'the second holiest'), which the sources do not agree on; it now says 'among the holiest places of Shia Muslims', 'many walkers', and the count stays attributed to Iraq's state media and others, with no record. Judge low (framing): the stem no longer states the burial as fact ('The golden-domed shrine of Ali ... stands'), and the context says 'shrines of later imams'. Key and choices unchanged."
+  },
+  "a7837f1386": {
+   "old_hash": "a7837f1386",
+   "why": "Judge low (naming rule): the context, read apart from the stem on the card, now writes 'Burma (Myanmar)'. Stem, key and choices unchanged. T5 audit low: Tibet as a region of China"
+  },
+  "8d05028bfc": {
+   "old_hash": "9e76b7d717",
+   "why": "Judge (medium) and the lead: 'France and Russia' was dead beside the hearth clause. The question now keys one country, the United States, with Israel's share given in the stem; the wrong choices are three real communities of a few hundred thousand each (F34), two in Europe and one in North America, so the 1939 Poland line stages no continent. Russia dropped (it would leave the key the lone long name). T5 audit low: why the map changed"
   }
  },
  "added": {},

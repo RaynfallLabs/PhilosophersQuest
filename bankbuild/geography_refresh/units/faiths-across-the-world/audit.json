@@ -1,0 +1,28 @@
+{
+ "unit": "faiths-across-the-world",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "a7837f1386",
+   "rule": 6,
+   "severity": "low",
+   "what": "while Vajrayana is followed in Tibet, Bhutan and Mongolia.",
+   "fix": "while Vajrayana is followed in China's Tibet region, in Bhutan and in Mongolia."
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "Tibet, Bhutan and Mongolia follow a third branch.",
+   "fix": "China's Tibet region, Bhutan and Mongolia follow a third branch."
+  },
+  {
+   "where": "8d05028bfc",
+   "rule": 6,
+   "severity": "low",
+   "what": "context: By the Pew Research Center's count for 2020, about 46 per cent of the world's Jews live in Israel and about four in ten in the United States, 85 per cent in all. France, Canada and the United Kingdom each have a few hundred thousand.",
+   "fix": "In the Holocaust, Nazi Germany murdered about nine in ten of Poland's Jews, and most of the survivors later left Poland. By the Pew Research Center's count for 2020, about 46 per cent of the world's Jews live in Israel and about four in ten in the United States, 85 per cent in all. France, Canada and the United Kingdom each have a few hundred thousand."
+  }
+ ],
+ "note": "T5 audit, questions and card read. Faiths are told in one plain voice: Christianity and Islam share the same framing line ('a faith that seeks followers among all peoples'), Judaism is 'tied mostly to one people', and the universalizing/ethnic sort is the standard geographers' term; pilgrimages (Shikoku, Arba'een) and Nyepi are described with their meaning, neither advertised nor dismissed. Three low notes: Tibet stands in a list with two countries (Bhutan, Mongolia) in a context and the card, where the bank elsewhere writes it as a region of China; and the Judaism stem sets Poland's 3.3 million Jews of 1939 beside today's map while nothing in the context says why the map changed, so the hook gestures at the Holocaust without naming it."
+}
