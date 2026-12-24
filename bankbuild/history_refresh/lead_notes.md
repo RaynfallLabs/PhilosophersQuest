@@ -83,3 +83,49 @@ the cost, and never asks the T1 fact again.
 - The atomic bomb is T5's whole (`the-war-against-japan`, OPEN); T1 does not ask it.
 - Mansa Musa: T1 `explorers-of-the-wide-world` keys the king with the gold on the map of
   1375; T3 `the-empires-of-west-africa` keys what his journey did and what he built.
+
+## Between the tiers: T4 and T5 (2026-12-24)
+- **T1:** `ud_t1.json` was finished while this was being written, so T4 gave up everything it keys: Elizabeth Freeman's name, Box
+  Brown's crate, the Combahee raid, the Hamilton duel, the Homestead Act's terms, Joseph's march and words, Anthony's unpaid fine, what
+  Hull House was, Ellis Island as the first stop. T4 keeps a second, deeper fact on Dix (the vetoed bill), Addams (the garbage carts)
+  and Joseph (the broken promise), as T1's notes ask.
+- **T3** `the-atlantic-slave-trade`: T4 claims the American laws of 1662 to 1740 and the ban of 1808.
+- **T5** `boom-and-crash`: T4 claims the Federal Reserve Act (1913) and what it made possible; T5 keeps what the Fed did after.
+  `china-japan-and-the-west`: the Open Door is left to T5. `roosevelts-new-deal`: T4 has Frances Perkins at the Triangle fire only.
+  `the-civil-rights-movement`: T4 claims Plessy, Harlan, Wells and the NAACP's founding.
+- T2, T3 and T5 drafts did not exist when this was checked. Re-run the name comparison when they do.
+- **Between T5 units:** the 444 days are in `israel-iran-and-the-middle-east`, not with Carter; Lemkin is in `the-holocaust`, not
+  with the Armenians; the Hall of Mirrors is in `the-peace-that-failed`, not with Bismarck; Truman's order 9981 is in
+  `the-civil-rights-movement`; the bin Laden raid is in `the-obama-years`; Hoover's relief of Russia is in the Lenin unit.
+- **T3** was not drafted when this was checked: compare `the-atlantic-slave-trade` (Equiano, the Brookes), `samurai-and-shoguns`
+  (Perry) and `the-gunpowder-empires` (Clive) with T5's claims.
+
+## The old economics bank and history (ruled 2026-12-24)
+Brandon gave history what HAPPENED (config lanes, ruling 5); economics keeps why when it
+is rebuilt. So an old economics key does not bar a history question on a deed, a decision
+or an event, in new wording, and the Austrian cause may be keyed here (framing (11)). Mark
+each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-new-deal`.
+
+## Limits the T5 writers must keep
+- **The FBI's applications:** seven significant errors and omissions in the first (October 2016), seventeen across all four. Never
+  "seventeen in 2016". The finding is from the inspector general's report of December 2019, the one source later than 2016.
+- **The tax agency:** other groups were in the queue too, so never "only". The Justice Department closed the case in 2015
+  without charges. No inquiry found that the president ordered it, and nothing says that he did.
+- **The phone records:** the reporters were not a party. The scope says that they had published what the administration wanted kept
+  secret. "Adversaries" fits Fox News better than the Associated Press.
+- **DACA** was a department's memorandum, not an executive order. **1920-21:** the spending cuts began under Wilson, and Harding
+  also raised tariffs. **1923** did not bring Hitler to power; the slump did.
+- **Rwanda:** the court did not convict Bagosora of planning the genocide; name Kambanda, who pleaded guilty.
+
+## Between the tiers: T2 (2026-12-24)
+- **T1:** nothing T1 keys is asked again. Close neighbors: T1 has the runner and the race, T2 what Herodotus says he ran for (help from
+  Sparta); T1 has wet clay, T2 what the first tablets counted; T1 has silk's secret, T2 what Romans thought silk was; T1 has
+  Augustus as first emperor, T2 what he called himself; T1 has aqueducts by name, T2 how the water ran.
+- **T3:** the founding of Constantinople by name, and that the east outlived the west by almost 1,000 years (`byzantium`); the digits as
+  India's (`baghdad-and-cordoba` keeps how they traveled); officials chosen for learning under Emperor Wu (`china-from-tang-to-ming` keeps the great
+  examinations); Buddhism's road into China; Ezana; Ambrose and Theodosius as the first emperor to do penance before a bishop (`the-church-and-the-kings`
+  has Canossa); the Diaspora; the catacombs; "vandal".
+- **T4:** direct democracy against choosing representatives; the accuser's burden of proof.
+- **T5:** the first strike (Deir el-Medina); inflation made by thinning the coin (the Austrian account, before Weimar and the 1970s).
+- India's digits and zero stay in T2 `ancient-india`; Baghdad keeps how they traveled.
+- Ashoka: T2 keys only what he had carved in stone (the count); the remorse is philosophy's.

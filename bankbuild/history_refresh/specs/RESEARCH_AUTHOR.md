@@ -65,6 +65,11 @@ it), `ideas` (laws, governments, documents, beliefs, causes), `life` (how people
 lived, worked, built, invented and made art), `evidence` (dates, order, ages,
 sources, legends told apart from the record).
 
+**The scope is a menu.** It often holds more facts than you have questions.
+Keep the core sentence and the anchor date; of the rest, take the facts that are
+best sourced and most worth knowing, and leave the others for the card or out. A
+fact marked "(check)" or "shared with economics" is a suggestion, never an order.
+
 **The core first.** Before you write, list the five or six things a kid MUST
 know about this topic at this grade, and make sure each one is asked. Then add
 the vivid ones. A unit on the Revolution that asks about Molly Pitcher but not
