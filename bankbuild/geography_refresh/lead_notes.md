@@ -1525,3 +1525,11 @@ stays the place. T4 stays about 72% US ("keep it").
   count is its key to use; Luanda by its slave-trade record; Gorée but not
   "French" or Dakar's old role; never Angola, Lebanon, Ukraine or Northern
   Ireland as keys).
+- World-mapped fact-check (for the revise): Frémont named the Golden Gate in
+  1846, before gold was found in January 1848 (the "older than the Gold
+  Rush" reason fixed); "Powell and five of his nine men", the trip ended at
+  the Virgin's mouth; Cape Agulhas's name told both ways or left out; for
+  Marquette the wrong choice "the Atlantic Ocean" -> "the coast of Virginia";
+  Tacoma's meaning as sources differ; al-Idrisi's disc "destroyed"; portolan
+  charts later carried latitude lines; Ptolemy "the same kind of grid".
+  pick:T1 launched in the freed slot.

@@ -1,0 +1,415 @@
+{
+ "unit": "how-the-world-was-first-mapped",
+ "questions": {
+  "8dfb1b18c5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Ptolemy, a Greek scholar in Alexandria, Egypt, wrote the Geography about AD 150",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_(Ptolemy) ; https://en.wikipedia.org/wiki/Geography_(Ptolemy)"
+    },
+    {
+     "claim": "Some 8,000 places listed (Grokipedia ~8,000 localities; Wikipedia some 8000 toponyms)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_(Ptolemy) ; https://en.wikipedia.org/wiki/Geography_(Ptolemy)"
+    },
+    {
+     "claim": "No map from his own hand survives; maps redrawn from the coordinates more than a thousand years later (Planudes, c. 1295-1300)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_(Ptolemy)"
+    },
+    {
+     "claim": "KEY: each place set down by latitude and longitude",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_(Ptolemy) ; https://en.wikipedia.org/wiki/Geography_(Ptolemy)"
+    },
+    {
+     "claim": "Wrong choices: days of travel from Alexandria; distance and direction from Rome; order along each coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Geography_(Ptolemy)",
+     "note": "All wrong as the way each place was fixed. For the judge only: the Geography does run its coastal places in sequence (Grokipedia: entries go generally west to east and north to south within each region), so \"by giving its order along each coast\" echoes the book's layout; it still cannot place an inland city or let a map be redrawn. Optional swap if the judge finds it too close: \"by giving its days of sailing from the nearest port\"."
+    },
+    {
+     "claim": "Context: \"the same grid used today\"",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Geography_(Ptolemy) ; https://en.wikipedia.org/wiki/Geography_(Ptolemy)",
+     "note": "Ptolemy counted longitude from the Fortunate Isles (the Canaries), not Greenwich, and wrote fractions of a degree, so his numbers are not today's grid. Fix: \"the same kind of grid used today\" (no degree number needed)."
+    },
+    {
+     "claim": "Context: Greek text reached Florence from Constantinople about 1400; Latin translation (Jacopo Angeli, about 1406); first printed edition with maps, Bologna 1477",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_(Ptolemy) ; https://grokipedia.com/page/Geography_(Ptolemy)"
+    }
+   ]
+  },
+  "de98367c17": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Al-Idrisi worked at Roger II's Norman court in Palermo about fifteen years (c. 1138-1154)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tabula_Rogeriana ; https://grokipedia.com/page/Tabula_Rogeriana"
+    },
+    {
+     "claim": "He questioned travellers and kept only what they agreed on (Wikipedia: \"only that part ... on which there was complete agreement\"; Roger sometimes joined the interviews)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+    },
+    {
+     "claim": "Finished 1154; seventy sectional maps (7 climes x 10 sections) joining into one world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tabula_Rogeriana ; https://grokipedia.com/page/Tabula_Rogeriana"
+    },
+    {
+     "claim": "KEY: the world map engraved on a great disc of silver (planisphere)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tabula_Rogeriana ; https://grokipedia.com/page/Tabula_Rogeriana"
+    },
+    {
+     "claim": "Wrong choices: globe of gold, plate of bronze, slab of marble",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tabula_Rogeriana",
+     "note": "All wrong. Wikipedia mentions a later silver globe with the same map and Grokipedia a silver celestial globe; \"globe of gold\" stays wrong by its metal. No orientation is told (T5 maps-as-arguments' lane): good."
+    },
+    {
+     "claim": "Context: \"it was broken up in a rebellion in 1160, a few years after Roger died\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Tabula_Rogeriana ; https://grokipedia.com/page/Tabula_Rogeriana",
+     "note": "Sources say only that the disc was destroyed or lost in the 1160 revolt of Matthew Bonnellus (Grokipedia says a palace fire melted it); \"broken up\" is not sourced. Fix: \"it was destroyed in a rebellion in 1160\". Roger died February 1154: \"a few years after\" holds."
+    },
+    {
+     "claim": "Context: only the book survives, in copies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+    }
+   ]
+  },
+  "ebb065908e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hereford Cathedral, England; drawn about 1300 on a single calfskin (vellum), ink and colour",
+     "result": "ok",
+     "source": "https://www.herefordcathedral.org/mappa-mundi ; https://grokipedia.com/page/Hereford_Mappa_Mundi"
+    },
+    {
+     "claim": "About 500 drawings: cities, beasts, Bible scenes",
+     "result": "ok",
+     "source": "https://www.herefordcathedral.org/mappa-mundi"
+    },
+    {
+     "claim": "East at the top, the Garden of Eden at the top of the round world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hereford_Mappa_Mundi ; https://grokipedia.com/page/Hereford_Mappa_Mundi",
+     "note": "True of the world circle. Note for the reviser: Christ at the Last Judgement sits at the very top of the whole map, above the circle; the stem's \"sits at the very top\" reads as the top of \"its round world\", which is right. Optional: \"at the top of its round world\"."
+    },
+    {
+     "claim": "KEY: Jerusalem at the centre",
+     "result": "ok",
+     "source": "https://www.herefordcathedral.org/mappa-mundi ; https://en.wikipedia.org/wiki/Hereford_Mappa_Mundi"
+    },
+    {
+     "claim": "Wrong choices Rome, Constantinople, Babylon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hereford_Mappa_Mundi"
+    },
+    {
+     "claim": "Context: Jerusalem-centred, east-up as on other church maps of the Middle Ages",
+     "result": "ok",
+     "source": "https://www.herefordcathedral.org/mappa-mundi ; https://grokipedia.com/page/Hereford_Mappa_Mundi"
+    },
+    {
+     "claim": "Context: \"orient\" from Latin oriens, the rising sun and the east; the verb first meant to set something facing east",
+     "result": "ok",
+     "source": "https://www.merriam-webster.com/dictionary/orient ; https://en.wiktionary.org/wiki/orient ; https://www.etymonline.com/word/orient (via search)"
+    }
+   ]
+  },
+  "3a4ccb8807": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Portolan charts made in Genoa, Venice and Majorca (Palma); ink on vellum; Mediterranean and Black Sea coasts; names written along (perpendicular to) the shore",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Portolan_chart ; https://en.wikipedia.org/wiki/Portolan_chart"
+    },
+    {
+     "claim": "Lines fan out from wind roses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Portolan_chart",
+     "note": "Wikipedia: lines radiate from wind roses; painted compass roses on them appear from the Catalan Atlas (1375); fine at grade level."
+    },
+    {
+     "claim": "KEY: the lines were for finding the heading to sail between ports",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Portolan_chart ; https://mdl.library.utoronto.ca/node/55719 ; https://www.rmg.co.uk/stories/blog/library-archive/all-about-portolans",
+     "note": "Grokipedia: navigators used them to read bearings and plot courses between ports. Wikipedia notes debate on how the network was constructed (and prefers \"windrose lines\"), not a rival use."
+    },
+    {
+     "claim": "Wrong choices: latitude/longitude lines; currents; which city ruled each stretch of sea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Portolan_chart ; https://grokipedia.com/page/Portolan_chart"
+    },
+    {
+     "claim": "Context: \"Portolan charts carry no grid of latitude and longitude at all\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Portolan_chart ; https://grokipedia.com/page/Portolan_chart",
+     "note": "True of the medieval Mediterranean charts the stem describes, but Portuguese chartmakers later added latitude lines to portolans (partial grids by the late 15th century, e.g. the Cantino planisphere of 1502). Fix: \"These medieval charts carry no grid of latitude and longitude\"."
+    },
+    {
+     "claim": "Context: the Carta Pisana, the oldest surviving, about 1280",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Portolan_chart",
+     "note": "Wikipedia 1280; Grokipedia 1270/1275-1300: \"about 1280\" holds."
+    }
+   ]
+  },
+  "e0bce4aba1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: named the Cape of Needles \"for around 1500 their compass needles there pointed straight to true north\" (told as fact)",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Cape_Agulhas ; https://science.nasa.gov/earth/earth-observatory/the-treacherous-and-productive-seas-of-southern-africa-89535/ ; https://sahistory.org.za/place/cape-agulhas-western-cape",
+     "note": "Sources differ. Wikipedia and Grokipedia give the compass reason; NASA Earth Observatory says \"Historians think the name may be a reference to the needle-like rock formations and reefs along its coast\"; SA History Online hedges (\"is said to have been given because the compass needle was seen to point due north\"). Fix: \"Portuguese navigators named one headland the Cape of Needles, by one account because their compass needles there pointed true north, by another for its needle-sharp reefs.\" Keep \"true north\" without any degree."
+    },
+    {
+     "claim": "Scores of ships wrecked off it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Agulhas",
+     "note": "Wikipedia: about 150 believed sunk; Grokipedia 80 to 250. No number used: good."
+    },
+    {
+     "claim": "Southernmost point of Africa; traditional Atlantic-Indian ocean boundary (IHO) starts there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Agulhas ; https://grokipedia.com/page/Cape_Agulhas"
+    },
+    {
+     "claim": "KEY: Cape Agulhas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Agulhas"
+    },
+    {
+     "claim": "Wrong choices: Cape of Good Hope, Cape Point (not the tip), Cape Horn (South America; Atlantic-Pacific; named by the Dutch)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Agulhas",
+     "note": "Cape Horn is T2 south-americas-great-falls' key, here only a wrong choice (a guideline, not a hand-over)."
+    },
+    {
+     "claim": "Context: Cabo das Agulhas; about 55 km farther south than the Cape of Good Hope; boundary drawn south from it; lighthouse since 1849",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cape_Agulhas ; https://grokipedia.com/page/Cape_Agulhas",
+     "note": "Grokipedia: first lit 1 March 1849."
+    }
+   ]
+  },
+  "ef35d764e2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tasman sailed from Batavia (now Jakarta) for the VOC, 14 August 1642",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abel_Tasman ; https://grokipedia.com/page/Abel_Tasman"
+    },
+    {
+     "claim": "Sighted a high coast (13 Dec 1642), named it Staten Landt, writing it might join Le Maire's Staten Landt off South America (\"it is possible that this land joins to the Staten Landt but it is uncertain\")",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abel_Tasman"
+    },
+    {
+     "claim": "Dutch mapmakers renamed it after the province of Zeeland (Nova Zeelandia; Blaeu's Nieuw Zeeland)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Name_of_New_Zealand ; https://en.wikipedia.org/wiki/Abel_Tasman"
+    },
+    {
+     "claim": "KEY: New Zealand; wrong choices Tasmania (Van Diemen's Land), the Fiji Islands (sighted 1643, not so named), New Guinea (Spanish name)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abel_Tasman",
+     "note": "Three wrong choices are other units' keys (Tasmania T2/T5, Fiji T2, New Guinea T5): a guideline only; the context hands none of their keys over (no Hobart, no climate)."
+    },
+    {
+     "claim": "Context: Brouwer 1643 showed the South American Staten Landt a small island; Maori canoes came out (no single Maori name claimed); Tasman named Van Diemen's Land; sailing round Australia at a distance he showed it was not joined to a larger southern continent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Name_of_New_Zealand ; https://en.wikipedia.org/wiki/Abel_Tasman",
+     "note": "Wikipedia: Maori \"had no known name for the islands collectively\"; the context rightly gives none."
+    }
+   ]
+  },
+  "493db95787": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Rapids on the St. Lawrence beside the island of Montreal stopped Cartier in 1535",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lachine_Rapids"
+    },
+    {
+     "claim": "\"The story goes\" that La Salle, owner of the seigneury above the rapids (granted 1667), was mocked with \"la Chine\" for seeking a way to China/Asia (1669)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lachine,_Quebec ; https://grokipedia.com/page/Lachine_Rapids",
+     "note": "Wikipedia also gives an alternative (Champlain); the stem's \"the story goes\" hedges it, and both accounts give China."
+    },
+    {
+     "claim": "KEY: China; wrong India, Japan, Persia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lachine,_Quebec"
+    },
+    {
+     "claim": "Context: Lachine Canal opened 1825; Kahnawake across the rapids; Jolliet capsized there 1674 and lost his map",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lachine,_Quebec ; https://grokipedia.com/page/Lachine_Rapids ; https://www.historymuseum.ca/virtual-museum-of-new-france/?p=2376",
+     "note": "Small note: Lachine has been a borough of Montreal since 2002; \"the town beside them\" could read \"the borough beside them\". Sources differ on whether anyone drowned in 1674; the context rightly does not say."
+    }
+   ]
+  },
+  "f468c3c7aa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Jolliet and Marquette portaged from the Fox to the Wisconsin in 1673 and reached the Mississippi (17 June)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Louis_Jolliet ; https://en.wikipedia.org/wiki/Jacques_Marquette"
+    },
+    {
+     "claim": "Hoping it ran west to the Pacific (Marquette: it would have been \"more agreeable\" had it gone to the South Sea or Gulf of California)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Louis_Jolliet ; https://encyclopediaofarkansas.net/entries/Marquette-Joliet-Expedition-2208"
+    },
+    {
+     "claim": "Turned back near the Arkansas's mouth among the Quapaw (Kappa / Akansea), mid-July 1673",
+     "result": "ok",
+     "source": "https://encyclopediaofarkansas.net/entries/Marquette-Joliet-Expedition-2208 ; https://en.wikipedia.org/wiki/Jacques_Marquette"
+    },
+    {
+     "claim": "KEY: the Gulf of America (GNIS/BGN name since 2025, still current per the CRS report of 15 Sept 2026); bracket form in the context",
+     "result": "ok",
+     "source": "https://www.usgs.gov/news/featured-story/directed-president-gulf-america-enters-usgs-official-place-names-database ; https://www.everycrsreport.com/reports/IF12881.html"
+    },
+    {
+     "claim": "Wrong choices: the Pacific Ocean, the Gulf of California",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_California"
+    },
+    {
+     "claim": "Wrong choice: \"the Atlantic Ocean\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_Mexico",
+     "note": "Defensible as also right: the Gulf is \"an oceanic basin and a marginal sea of the Atlantic Ocean\", so the river does reach the Atlantic through it. Fix: \"the coast of Virginia\" (the third outlet the explorers weighed: California, the Gulf, or Virginia, per American Heritage)."
+    },
+    {
+     "claim": "Context: the Gulf of California was called the Vermilion Sea; they turned back without reaching the mouth, wary of the Spanish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gulf_of_California ; https://www.historymuseum.ca/virtual-museum-of-new-france/?p=2376"
+    }
+   ]
+  },
+  "22a019046c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Frémont, an Army captain, named the strait in 1846 (1 July), before gold was found (\"two years before\", per the bridge district)",
+     "result": "ok",
+     "source": "https://www.goldengate.org/bridge/history-research/statistics-data/whats-in-a-name/ ; https://en.wikipedia.org/wiki/Golden_Gate"
+    },
+    {
+     "claim": "Quotation \"a golden gate to trade with the Orient\"",
+     "result": "ok",
+     "source": "https://www.goldengate.org/bridge/history-research/statistics-data/whats-in-a-name/ ; https://en.wikipedia.org/wiki/Golden_Gate",
+     "note": "Both attribute the words to Frémont (the bridge district: he \"said 'it is a golden gate to trade with the Orient.'\"). No primary text was reached; the Memoir's own wording is the Chrysopylae/Chrysoceras sentence."
+    },
+    {
+     "claim": "Named Chrysopylae, Greek for Golden Gate, on the same principle as Byzantium's Chrysoceras, the Golden Horn; shown on Preuss's 1848 map",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Gate ; https://www.goldengate.org/bridge/history-research/statistics-data/whats-in-a-name/ ; https://oldworldauctions.com/catalog/lot/122/231"
+    },
+    {
+     "claim": "KEY: the Golden Horn of Istanbul; wrong: Golden Gate of Jerusalem, Golden Gate of Kyiv, Golden House (Domus Aurea) of Rome",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Gate"
+    },
+    {
+     "claim": "Context: \"the name first appeared in his Geographical Memoir and on Charles Preuss's map of 1848, so it is older than the Gold Rush\"",
+     "result": "error",
+     "source": "https://www.goldengate.org/bridge/history-research/statistics-data/whats-in-a-name/ ; https://grokipedia.com/page/Golden_Gate",
+     "note": "The Memoir went to the Senate on 5 June 1848, after gold was found at Sutter's Mill (24 January 1848) and as the Gold Rush (1848-1855) began, so the 1848 printing does not make the name older than the rush; the 1846 naming does. Fix: \"Frémont gave the name in 1846, before gold was found; it first appeared in print in his Geographical Memoir and on Charles Preuss's map of 1848.\""
+    },
+    {
+     "claim": "Context: the Ohlone (south) and Coast Miwok (north) on either side of the strait for thousands of years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Golden_Gate ; https://grokipedia.com/page/Golden_Gate"
+    }
+   ]
+  },
+  "ad28c22f5c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Vancouver named the peak in May 1792 (8 May) for his friend Peter Rainier, then a post-captain, who never visited that coast",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mount_Rainier ; https://en.wikipedia.org/wiki/Mount_Rainier"
+    },
+    {
+     "claim": "Lushootseed-speaking peoples had names of their own; one, in English spelling, became Tacoma",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Rainier ; https://en.wikipedia.org/wiki/Tacoma,_Washington",
+     "note": "Wikipedia: təqʷubəʔ anglicized as Tacoma; Theodore Winthrop wrote \"Tacoma\" in 1862; McCarver named his project Tacoma City."
+    },
+    {
+     "claim": "KEY: Tacoma; wrong: Seattle (Chief Seattle, Duwamish and Suquamish), Spokane (the Spokane tribe), Yakima (the Yakama people)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chief_Seattle ; https://en.wikipedia.org/wiki/Spokane,_Washington ; https://en.wikipedia.org/wiki/Yakima,_Washington"
+    },
+    {
+     "claim": "Context: \"a Lushootseed word meaning 'snow-covered mountain'\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Mount_Rainier ; https://grokipedia.com/page/Mount_Rainier ; http://www.puyalluptriballanguage.org/history/mountain.php",
+     "note": "Sources differ on the meaning: Wikipedia \"snow-covered mountain\"; Grokipedia \"snowy mountain\" or \"mother of waters\"; the Puyallup Tribal Language Program lists \"white mountain\", \"any snow-capped mountain\", \"get or fetch water\" and \"woman's breast that feeds\". Also the mountain had several names. Fix: \"Tacoma takes its name from one of the mountain's Lushootseed names, written in English as Tacoma or Tahoma; it is often translated 'snow-covered mountain', though tribal sources give other meanings too, such as 'mother of waters'.\""
+    },
+    {
+     "claim": "Context: in 1890 the US Board on Geographic Names chose Rainier; Tacoma's people wanted Mount Tacoma",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mount_Rainier"
+    }
+   ]
+  },
+  "54c275019e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Powell, a geologist, lost his right arm at Shiloh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Wesley_Powell"
+    },
+    {
+     "claim": "Four wooden boats launched at Green River (Station), Wyoming, 24 May 1869; canyon country a blank on maps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Powell_Geographic_Expedition_of_1869 ; https://www.nps.gov/grca/learn/historyculture/explorers.htm ; https://ilovehistory.utah.gov/1869-powells-first-colorado-river-expedition"
+    },
+    {
+     "claim": "Stem: \"Ninety-eight days later six of his ten men came out\"",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Powell_Geographic_Expedition_of_1869 ; https://www.gutenberg.org/ebooks/74466",
+     "note": "The party of ten included Powell (Wikipedia's list: Powell and nine men; Kephart: Powell emerged \"with five of the nine men he had started with\"). Six came through, Powell among them, so \"six of his ten men\" overcounts his men. Fix: \"Ninety-eight days later Powell and five of his nine men came out below the last great canyon of the trip, about a mile deep.\" (98 days to the Virgin's mouth on 30 August: right; Grokipedia says 99.)"
+    },
+    {
+     "claim": "KEY: the Grand Canyon, about a mile deep; wrong: Canyon of Lodore, Cataract Canyon, Flaming Gorge (all upstream, shallower)",
+     "result": "ok",
+     "source": "https://www.nps.gov/grca/learn/historyculture/explorers.htm ; https://en.wikipedia.org/wiki/Powell_Geographic_Expedition_of_1869"
+    },
+    {
+     "claim": "Context: \"first recorded journey through the whole Grand Canyon, coming out at the mouth of the Virgin River\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Powell_Geographic_Expedition_of_1869 ; https://www.nps.gov/parkhistory/online_books/geology/publications/inf/powell/sec9.htm",
+     "note": "They left the Grand Canyon on 29 August, where the country opened at the Grand Wash Cliffs, and reached the Virgin's mouth on 30 August. Fix: \"ending at the mouth of the Virgin River\". \"First recorded\" holds (Wikipedia: \"first recorded passage of white men through the entirety\")."
+    },
+    {
+     "claim": "Context: upstream they named Flaming Gorge, the Gates of Lodore and Cataract Canyon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Powell_Geographic_Expedition_of_1869 ; https://en.wikipedia.org/wiki/Cataract_Canyon"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Rules swept: no Taiwan or Formosa; no latitude or longitude degree number (Ptolemy's grid and true north told without degrees); every they/their is plural; no bracketed choice (the Gulf bracket only in a context). Waldseemüller's 'America' is not in the draft (history's lane, as not_here says). The Maori are given no single name for New Zealand. Cross-unit: no stem, choice or context names Puget Sound, Lake Powell, Lake Mead, Lisbon, Mercator, the south-up map, the Hudson, the Chicago Portage, Troy, San Francisco or San Francisco Bay; al-Idrisi's orientation is not told. Let-stand notes for the judge: the Lachine stem's 'St. Lawrence River beside the island of Montreal' restates T1 our-neighbours' St. Lawrence key (higher tier restating); the Fremont stem's Golden Gate strait is T1 the-west's hook but never names San Francisco; the Marquette stem's Fox-Wisconsin portage of 1673 sits beside T4 rivers' Chicago Portage question (whose context says French explorers crossed the Chicago Portage in 1673 and offers the Fox-Wisconsin as a wrong choice): no hand-over, but the two 1673 portages may blur for a reader; the Tasman question's three wrong choices and the Agulhas question's Cape Horn are other units' keys (guideline only). No Grokipedia page fetched carried instructions to the reader."
+}
