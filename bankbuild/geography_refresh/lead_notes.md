@@ -1629,3 +1629,8 @@ stays the place. T4 stays about 72% US ("keep it").
   River of the North as plain "the Red"), its context to match; US growth's
   Tohono O'odham reservation "one of the largest" (not third-largest: the
   2021 Oklahoma rulings changed the ranking). Re-gated, 0.
+- remaking-land-and-water rechecked (8 pass) and finalized (9); carding as
+  b943. Lead restem from the recheck: Hellisheiði "one of the geothermal
+  plants that heat the capital area's water" (Nesjavellir gives about half),
+  and "since 2014 it has pumped much of the gas back underground" (not an
+  end to the pollution). Re-gated, 0. Every unit is now final.
