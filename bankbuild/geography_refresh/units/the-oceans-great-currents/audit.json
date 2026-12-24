@@ -1,0 +1,28 @@
+{
+ "unit": "the-oceans-great-currents",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "8aa70c42fa",
+   "rule": 6,
+   "severity": "low",
+   "what": "context: 'and divers have raised gold and silver coins there as recently as 2025.' A recency timestamp that will date the bank (moral_vision §5).",
+   "fix": "and divers still raise gold and silver coins there."
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "'Divers were still raising those coins in 2025, and the stretch of shore where the fleet was lost is called the Treasure Coast.' (also the teaches line for 8aa70c42fa) The same dated timestamp.",
+   "fix": "Divers still raise those coins from the sea floor, and the stretch of shore where the fleet was lost is called the Treasure Coast."
+  },
+  {
+   "where": "card",
+   "rule": 6,
+   "severity": "low",
+   "what": "'and the Kuroshio bore her away from Japan. Some fourteen months later she reached the coast of what is now Washington State with three of her crew alive, one of them Otokichi, a boy who had been fourteen when she sailed. Dozens of Japanese ships are known to have drifted to North America on it.' The config voice_rule makes a ship 'it'; the stem already says 'it'.",
+   "fix": "and the Kuroshio bore it away from Japan. Some fourteen months later the ship reached the coast of what is now Washington State with three of its crew alive, one of them Otokichi, a boy who had been fourteen when it sailed. Dozens of Japanese ships are known to have drifted to North America on the Kuroshio."
+  }
+ ],
+ "note": "T4 audit, questions and card read. Clean (three lows). Currents are told as places that shape shores and sailing, no alarm. The 1715 fleet (8aa70c42fa) is told by its treasure and its coast, not its drowned; the Hojun Maru's three survivors are stated plainly; the Falkland Current (Malvinas Current) is BGN-first and the Gulf of America (Gulf of Mexico) too. The lows: a 2025 timestamp twice (context and card), and the card calls the Hojun Maru 'she' where the voice rule makes a ship 'it'."
+}

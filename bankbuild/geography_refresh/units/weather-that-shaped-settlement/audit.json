@@ -1,0 +1,14 @@
+{
+ "unit": "weather-that-shaped-settlement",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "0bcc280668",
+   "rule": 6,
+   "severity": "low",
+   "what": "context: 'the Cherokee Outlet, in northern Oklahoma, belonged to the Cherokee Nation until it was sold and opened in the land run of 1893.' The passive hides who sold it and why (the United States cut off the nation's grazing leases and pressed it to sell, 1890-1893).",
+   "fix": "the Cherokee Outlet, in northern Oklahoma, belonged to the Cherokee Nation until the United States pressed the nation to sell it, and it was opened in the land run of 1893."
+  }
+ ],
+ "note": "T4 audit, questions and card read. Clean (one low). The Dust Bowl (0bcc280668, 9bf8d8be95) is a drought made far worse by plowing up the native grass, descriptive, as the framing note asks; 'Okies' is attributed to Californians as the label of the day, not used in the bank's voice. The Donner Party (11bafb69f4) is told by the snow and the rescue, with no gore. Galveston's hurricane is told by the rebuilding, not the dead. 'Rain follows the plow' is a respectable wrong idea told honestly. The one low: the Cherokee Outlet gloss says 'was sold' with no seller and no pressure; one clause makes it active and honest."
+}

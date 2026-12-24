@@ -1596,3 +1596,14 @@ stays the place. T4 stays about 72% US ("keep it").
   Kalahari not named; climates-of-the-us: "the islands far out in the
   Pacific" for Hawaii, teaches and judge quote matched). b902 and b908
   re-gated 3/3, scored, saved. Now 0 trimmed cards fail; T1-T3 at 200 each.
+- **T4 audit applied** (20 saved units: 19 clean, 1 flagged): borders-
+  around-the-world's context "Chornobyl (Chernobyl)". Low notes applied:
+  the Treasure Coast's coins with no 2025 date (context and card); the Hōjun
+  Maru an "it" on the card (judge quote matched); the Cherokee Outlet "until
+  the United States pressed the nation to sell it"; the Black Belt card
+  names the Creek, Choctaw and Chickasaw lands ceded by treaty. b928 and
+  b929 re-gated 3/3, scored, saved; finals re-gated 0.
+- First-nations, world-mapped and why-people-move revised (7, 9, 7
+  reworded): Marquette and Jolliet now key the Arkansas; Ellis Island keys
+  "about 2 in every 100" turned away; Cahokia's lures four Mississippi
+  states. To the recheck.

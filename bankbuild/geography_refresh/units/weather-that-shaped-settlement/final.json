@@ -60,7 +60,7 @@
     "the Nebraska Panhandle",
     "the Cherokee Outlet"
    ],
-   "context": "The Oklahoma Panhandle was left over when Texas gave up its western land claims in 1850 and Kansas's southern border was set farther north, and in 1890 it became part of Oklahoma Territory. The Dust Bowl struck hardest in its three counties and in the Texas Panhandle, with western Kansas, eastern Colorado and north-eastern New Mexico beside them; the Cherokee Outlet, in northern Oklahoma, belonged to the Cherokee Nation until it was sold and opened in the land run of 1893.",
+   "context": "The Oklahoma Panhandle was left over when Texas gave up its western land claims in 1850 and Kansas's southern border was set farther north, and in 1890 it became part of Oklahoma Territory. The Dust Bowl struck hardest in its three counties and in the Texas Panhandle, with western Kansas, eastern Colorado and north-eastern New Mexico beside them; the Cherokee Outlet, in northern Oklahoma, belonged to the Cherokee Nation until the United States pressed the nation to sell it, and it was opened in the land run of 1893.",
    "facts": [
     "F9",
     "F10",
@@ -212,10 +212,6 @@
    "old_hash": "b0f8984b5f",
    "why": "Judge (medium, lane): 'a city about 50 miles inland' handed back T3 texas's context (Galveston about 50 miles from Houston). The stem now says 'a city up the bay'; the 50 miles stays in the context. The Corpus Christi Ship Channel, shut out by the stem's bay, is traded for the Texas City Channel, a waterway on Galveston Bay itself (F35)."
   },
-  "0bcc280668": {
-   "old_hash": "0bcc280668",
-   "why": "Judge (low) and fact-check: the Cherokee Outlet was sold before the run of 1893; the context now says 'until it was sold and opened in the land run of 1893' (F13). Stem unchanged."
-  },
   "cef5f20865": {
    "old_hash": "9f8dbf76a9",
    "why": "Judge and fact-check (medium): promoters also claimed richer soil and milder temperatures, so 'Richer soil' and 'Warmer winters' could be defended. The ask is now what Wilber's four words promised, and the wrong choices are things no backer claimed (gentler winds, fewer grasshoppers, cheaper freight; F38). Judge (low): 'a run of good years' became 'a run of years with good harvests', and the hook drops 'wet'."
@@ -239,6 +235,10 @@
   "9bf8d8be95": {
    "old_hash": "a30448ac1e",
    "why": "Judge (medium, lane) and lead: the key, California, is T1 where-the-united-states-lies's answer and the default guess for the Dust Bowl migration. Re-keyed, as the judge proposed, to the place inside California the migrants reached: Weedpatch Camp (the Arvin Federal Government Camp, the camp of The Grapes of Wrath), with three other real federal migrant camps as wrong choices (F36, F37). The Central Valley (T1's key) is not named. lead: sources give 1935 or 1936 (recheck note) lead: sources give 1935 or 1936"
+  },
+  "0bcc280668": {
+   "old_hash": "0bcc280668",
+   "why": "Judge (low) and fact-check: the Cherokee Outlet was sold before the run of 1893; the context now says 'until it was sold and opened in the land run of 1893' (F13). Stem unchanged. T4 audit low: who sold it, in the active voice"
   }
  },
  "added": {},

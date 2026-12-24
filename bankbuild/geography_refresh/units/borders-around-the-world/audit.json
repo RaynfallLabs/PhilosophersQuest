@@ -1,0 +1,14 @@
+{
+ "unit": "borders-around-the-world",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "e4c7efc0ec",
+   "rule": 6,
+   "severity": "medium",
+   "what": "context: 'and the Zone of Alienation surrounds the wrecked Chernobyl power plant in Ukraine.' The BGN standard name is Chornobyl (Chernobyl' is a variant; people-change-the-land facts.md), and T2's people-change-the-land writes Chornobyl (Chernobyl); here the other form stands alone, a breach of the names ruling.",
+   "fix": "and the Zone of Alienation surrounds the wrecked Chornobyl (Chernobyl) power plant in Ukraine."
+  }
+ ],
+ "note": "T4 audit, questions and card read. One medium: Chernobyl stands alone in e4c7efc0ec's context against the BGN's Chornobyl. Otherwise clean: Korea's division (e4c7efc0ec) is named as a fact with no verdict; the Bodensee (Lake Constance) gives each country's claim by name with no verdict, as plain geography of an undrawn line; Egypt's straight borders follow 'a line of longitude' and 'a line of latitude' with no numbers; the Persian Gulf (Arabian Gulf) and the Ile de la Conference (Pheasant Island) are BGN-first; Kaliningrad's past as East Prussia is plain. No Taiwan."
+}

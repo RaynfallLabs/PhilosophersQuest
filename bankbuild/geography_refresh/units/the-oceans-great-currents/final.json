@@ -35,7 +35,7 @@
     "the Space Coast",
     "the First Coast"
    ],
-   "context": "The Treasure Coast, in Indian River, St. Lucie and Martin counties, takes its name from the 1715 fleet, whose eleven ships were lost between about Sebastian Inlet and Fort Pierce, and divers have raised gold and silver coins there as recently as 2025. The Gold Coast lies to its south, from Palm Beach County to Miami-Dade, the Space Coast to its north, in Brevard County, and the First Coast around Jacksonville.",
+   "context": "The Treasure Coast, in Indian River, St. Lucie and Martin counties, takes its name from the 1715 fleet, whose eleven ships were lost between about Sebastian Inlet and Fort Pierce, and divers still raise gold and silver coins there. The Gold Coast lies to its south, from Palm Beach County to Miami-Dade, the Space Coast to its north, in Brevard County, and the First Coast around Jacksonville.",
    "facts": [
     "F5",
     "F6",
@@ -223,10 +223,6 @@
    "old_hash": "f052868d90",
    "why": "Judge (high, tell): the Brazil, Labrador and Canary currents died by their own place names against a stem set between Florida and Cuba. Wrong choices are now warm currents of the same waters (the Antilles, Caribbean and North Equatorial currents; F30), and the context no longer names the Labrador or Canary currents (the old map key) or the Brazil Current (the new map key). Stem unchanged."
   },
-  "8aa70c42fa": {
-   "old_hash": "b0c1212031",
-   "why": "Judge (medium, tell): 'gold and silver coins' led straight to 'Treasure' and left the Space and First coasts dead; the stem now says 'the fleet's lost cargo' and the coins move to the context. Judge (medium, lane): the context's 'around Cape Canaveral' handed over T1 the-southeast's key; it now says 'in Brevard County'."
-  },
   "76045b1306": {
    "old_hash": "f56c04c2fb",
    "why": "Judge (medium, tell): 'the coast of eastern Canada' pointed at the one Canadian name, and the warm North Atlantic Drift and Gulf Stream were dead. The phrase is dropped (the ask is now the current that carries them south past the town), and the warm pair is replaced by the West Greenland and Irminger currents of the same waters (F31)."
@@ -254,6 +250,10 @@
   "6ab53ebf33": {
    "old_hash": "7a978c893f",
    "why": "Judge (high, tell): the three-oceans sentence named the circumpolar current outright, and the South Equatorial and East Australian currents died by their names. The sentence moves to the context, and the wrong choices are southern currents (the Humboldt, which starts off southern Chile, the Benguela, and the Agulhas Return Current, which also flows east but south of Africa; F36, F38); the Brazil Current, the judge's suggestion, is now the map's key, so it is not used. Judge (low): 'sail across' becomes 'sail through'. lead: T3 keys the Humboldt Current along Chile (recheck note)"
+  },
+  "8aa70c42fa": {
+   "old_hash": "b0c1212031",
+   "why": "Judge (medium, tell): 'gold and silver coins' led straight to 'Treasure' and left the Space and First coasts dead; the stem now says 'the fleet's lost cargo' and the coins move to the context. Judge (medium, lane): the context's 'around Cape Canaveral' handed over T1 the-southeast's key; it now says 'in Brevard County'. T4 audit low: no date to age"
   }
  },
  "added": {
