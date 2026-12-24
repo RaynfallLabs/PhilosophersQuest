@@ -1,0 +1,441 @@
+{
+ "unit": "reading-the-past",
+ "questions": {
+  "9b73905806": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a coin struck in 50 BC could not carry \"BC\", since no one then counted years from a birth still to come",
+     "result": "ok",
+     "source": "https://puzzleprime.com/?p=463",
+     "note": ""
+    },
+    {
+     "claim": "The scene is an old riddle told as a riddle, not as an event",
+     "result": "ok",
+     "source": "https://puzzleprime.com/?p=463",
+     "note": "The riddle is told in several forms (a \"51 B.C.\" coin on this page, and a 300 B.C. coin in a geometry textbook). No source was found with these exact details (a stranger, worn silver, Roman, 50 BC); they are the writer's version of it, and nothing in them is false."
+    },
+    {
+     "claim": "Wrong: coins had not been invented in 50 BC (first coins: Lydia, late 600s BC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coin",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Romans put no writing on silver coins (ROMA / ROMANO, and moneyers' names from about 150 BC)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_currency",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: silver that old would have rusted away (silver tarnishes at the surface, and hoards of silver denarii as old as 194 BC survive)",
+     "result": "ok",
+     "source": "https://warwick.ac.uk/fac/arts/classics/warwickclassicsnetwork/publicengagement/museums/coins/",
+     "note": ""
+    },
+    {
+     "claim": "Context: BC stands for \"before Christ\"",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anno_Domini",
+     "note": ""
+    },
+    {
+     "claim": "Context: Romans named each year after its two consuls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_calendar",
+     "note": ""
+    },
+    {
+     "claim": "Context: the count was worked out more than 500 years later (Dionysius Exiguus, about AD 525)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anno_Domini",
+     "note": ""
+    }
+   ]
+  },
+  "df47f133e6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 500 BC is the earliest of the four dates (500 BC, 100 BC, AD 100, AD 900)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anno_Domini",
+     "note": ""
+    },
+    {
+     "claim": "A painted Greek vase of 500 BC is an ordinary date for its kind (red-figure from about 520 BC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Red-figure_pottery",
+     "note": ""
+    },
+    {
+     "claim": "A Roman coin of 100 BC is an ordinary date for its kind (denarius from about 211 BC)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_currency",
+     "note": ""
+    },
+    {
+     "claim": "A Roman helmet of AD 100 is an ordinary date for its kind (Imperial Gallic and Italic types)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galea_(helmet)",
+     "note": ""
+    },
+    {
+     "claim": "A Viking sword of AD 900 is an ordinary date for its kind (made 8th to 11th centuries)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Viking_sword",
+     "note": ""
+    },
+    {
+     "claim": "Context: 500 BC came 400 years before 100 BC; there was no year 0",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anno_Domini",
+     "note": ""
+    },
+    {
+     "claim": "Context: Alexander the Great was born in 356 BC and died in 323 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Alexander_the_Great",
+     "note": ""
+    }
+   ]
+  },
+  "6727f17d26": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: two centuries lay between the two flights",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Montgolfier_brothers",
+     "note": "Right as a count of years (1783 to 1983), but by the calendar the gap is 199 years and 9 months (November 21, 1783 to August 30, 1983), and the stem asks for the time between the two flights themselves. No other choice is near. Fix: \"About how much time lay between the two flights?\""
+    },
+    {
+     "claim": "Stem: two Frenchmen (Pilatre de Rozier and the Marquis d'Arlandes) flew over Paris in 1783",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Montgolfier_brothers",
+     "note": ""
+    },
+    {
+     "claim": "Stem: it was the first free (untethered) balloon flight with people aboard",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montgolfier_brothers",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Guion Bluford flew on the shuttle in 1983 (STS-8, August 30) and was the first African American in space",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Guion_Bluford",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 20 years, 2,000 years and 50 years are all wrong",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Century",
+     "note": ""
+    },
+    {
+     "claim": "Context: the balloon was built by the Montgolfier brothers and stayed up about 25 minutes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Montgolfier_brothers",
+     "note": ""
+    }
+   ]
+  },
+  "cd0f030698": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 1706 to 1790 lies inside the 18th century (1701 to 1800)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Century",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the 16th, 17th and 19th centuries do not hold these years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Century",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Franklin was born in Boston in 1706 (January 17, New Style)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Benjamin_Franklin",
+     "note": "The Old Style date is January 6, 1705; every standard account gives 1706, and 1705 is in the same century."
+    },
+    {
+     "claim": "Stem: he died in Philadelphia in 1790, aged 84",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+     "note": ""
+    },
+    {
+     "claim": "Context: the first century was the years 1 to 100; the 1700s are the 18th century, the 1900s the 20th",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Century",
+     "note": "Everyday usage; by strict count the 18th century is 1701 to 1800. Fine at this grade."
+    }
+   ]
+  },
+  "58f5c104d1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a letter written by a survivor on the rescue ship is a primary source",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Primary_source",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a movie, a textbook chapter and a historian's book made later from others' accounts are secondary for the night itself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Primary_source",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the Titanic hit an iceberg (April 14, 11:40 p.m.) and sank (April 15, about 2:20 a.m.) in April 1912",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sinking_of_the_Titanic",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the Carpathia picked up about 700 people from the lifeboats",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sinking_of_the_Titanic",
+     "note": "Counts run from 705 to 712; \"about 700\" covers them."
+    },
+    {
+     "claim": "Choice: a movie rebuilt the ship almost full size (1997 film, 90 percent scale)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Titanic_(1997_film)",
+     "note": ""
+    },
+    {
+     "claim": "Choice: a historian wrote a book from survivors' stories (Walter Lord, 1955, 63 survivors)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/A_Night_to_Remember_(book)",
+     "note": ""
+    },
+    {
+     "claim": "Choice: the ship made only one voyage",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Titanic",
+     "note": ""
+    },
+    {
+     "claim": "Context: Marion Wright wrote to her father from the Carpathia on April 16, 1912, the day after the sinking",
+     "result": "ok",
+     "source": "https://rmg.co.uk/collections/objects/rmgc-object-489565",
+     "note": ""
+    }
+   ]
+  },
+  "6fe830718c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: an artifact is a thing that people made or used long ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Artifact_(archaeology)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a bone or shell turned to stone is a fossil",
+     "result": "ok",
+     "source": "https://www.nps.gov/subjects/fossils/paleontology-and-archeology.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a museum copy is a replica, and a story told for generations is not an object",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Artifact_(archaeology)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: \"William Kelso's team began to dig at Jamestown, Virginia, in 1994\"",
+     "result": "uncertain",
+     "source": "https://www.neh.gov/project/jamestown-rediscovery",
+     "note": "He began alone: the National Endowment for the Humanities says he started as \"a crew of one\", and the 1994 field report has Nicholas Luccketti and Elliott Jordan joining in May and June (seen in a search summary). The start was April 4, 1994. Fix: \"William Kelso began to dig at Jamestown, Virginia, in 1994, looking for the fort the first English settlers built there. He and his team have found more than four million artifacts since then.\" (If the count should run past his own years in charge: \"The diggers there have found ...\")"
+    },
+    {
+     "claim": "Stem: he was looking for the fort of the first settlers (James Fort, 1607)",
+     "result": "ok",
+     "source": "https://historicjamestowne.org/archaeology/history-of-jamestown-rediscovery/",
+     "note": ""
+    },
+    {
+     "claim": "Stem: more than four million artifacts have been found",
+     "result": "ok",
+     "source": "https://historicjamestowne.org/archaeology/history-of-jamestown-rediscovery/",
+     "note": "The project's own current count. Grokipedia says over 3 million and Wikipedia 1.5 to 2 million."
+    },
+    {
+     "claim": "Context: pipes, broken pots and pieces of armor were found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jamestown_Rediscovery",
+     "note": ""
+    },
+    {
+     "claim": "Context: archaeologists do not look for dinosaurs",
+     "result": "ok",
+     "source": "https://www.nps.gov/subjects/fossils/paleontology-and-archeology.htm",
+     "note": ""
+    }
+   ]
+  },
+  "c12b800813": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: stories told by Inuit for generations directed the search that found the Erebus",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/stories/maritime-history/how-inuit-oral-history-helped-locate-erebus-terror",
+     "note": "Parks Canada agrees: the southern zone was chosen because \"Inuit had said they had seen a ship\" there, and the wreck lay near where Inukpujijuk told Charles Francis Hall that it sank. A ship's fitting found on an island on September 1, 2014 then moved the boat closer to shore; it refined the search and does not unseat the key."
+    },
+    {
+     "claim": "Wrong choice: \"A note that the officers had left in a pile of stones\"",
+     "result": "error",
+     "source": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/recherche-search",
+     "note": "Defensible as the stem is worded. Parks Canada chose TWO zones in 2008: a southern one from Inuit accounts, and a northern one \"near the ships' abandonment point\". That point is known from the officers' note of April 25, 1848 (\"deserted on the 22nd April, 5 leagues N.N.W. of this\", https://canadianmysteries.ca/sites/franklin/archive/text/FranklinVictoryPoint_en.htm). So the note did show the team some of the waters to search, only not the ones where the Erebus lay. Fix the stem's last sentence so that it asks about the place of the find: \"What had told the team that a ship lay in those waters?\" The context's last sentence can then say: \"The officers did leave a note, but it told only where they had left the ships, far to the north.\""
+    },
+    {
+     "claim": "Wrong: a map by a whaling captain (whalers last saw the ships in Baffin Bay in July 1845, far from the wreck)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Franklin's_lost_expedition",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a sailor's letter from Greenland (the last letters home were written at Disko Bay in 1845, before the whalers saw the ships)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Franklin's_lost_expedition",
+     "note": ""
+    },
+    {
+     "claim": "Stem: two ships, 129 men, lost in the ice in the 1840s (134 sailed in 1845, five were sent home)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Franklin's_lost_expedition",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the wrecks were lost for more than 160 years; a Canadian team found the Erebus on the sea floor in 2014",
+     "result": "ok",
+     "source": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/recherche-search",
+     "note": "Deserted in April 1848, found in September 2014 (166 years); the Terror was found in 2016."
+    },
+    {
+     "claim": "Context: Inuit had passed down stories of a big ship that sank there",
+     "result": "ok",
+     "source": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/inuit/qaujimajatuqangit",
+     "note": ""
+    },
+    {
+     "claim": "Context: Louie Kamookak spent more than 30 years collecting the stories",
+     "result": "ok",
+     "source": "https://www.rmg.co.uk/stories/maritime-history/how-inuit-oral-history-helped-locate-erebus-terror",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"History kept by telling it aloud is called oral history\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Oral_history",
+     "note": "Parks Canada and Royal Museums Greenwich do call these Inuit accounts oral history, and schools use the word so. But historians usually keep \"oral history\" for recorded interviews with people about their own lives, and call stories handed down over generations \"oral tradition\". Fix, true either way: \"Stories of the past that are told aloud and handed down like this are often called oral history.\""
+    },
+    {
+     "claim": "Context: the note did not say where a ship had sunk",
+     "result": "ok",
+     "source": "https://canadianmysteries.ca/sites/franklin/archive/text/FranklinVictoryPoint_en.htm",
+     "note": ""
+    }
+   ]
+  },
+  "f6e7bea9dd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: pyramid, Colosseum, castle, statue is the right order",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Pyramid_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: each puts at least one of the four out of order",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Colosseum",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Great Pyramid (finished about 2560 BC) was more than 2,600 years old when the Colosseum opened in AD 80",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Pyramid_of_Giza",
+     "note": "2560 BC to AD 80 is 2,639 years, with no year 0."
+    },
+    {
+     "claim": "Context: the Colosseum opened in AD 80",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Colosseum",
+     "note": ""
+    },
+    {
+     "claim": "Context: castles came about 800 years later (9th and 10th centuries)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Castle",
+     "note": ""
+    },
+    {
+     "claim": "Context: in the 1100s one Roman family (the Frangipani) made the Colosseum a fortress",
+     "result": "ok",
+     "source": "https://colosseo.it/en/opere/the-frangipane-fortress/",
+     "note": "The Colosseum's own site dates the first evidence to 1133, and Grokipedia says the 12th century. Wikipedia's Colosseum page says \"around 1200\", but its page on the family says no later than 1130."
+    },
+    {
+     "claim": "Context: the Statue of Liberty was unveiled in 1886 (October 28)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Statue_of_Liberty",
+     "note": ""
+    }
+   ]
+  },
+  "842058396f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the first Moon walk (1969) is the closest of the four to Cleopatra (69 to 30 BC): 1,998 years after her death",
+     "result": "ok",
+     "source": "https://www.nasa.gov/mission/apollo-11/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Great Pyramid (about 2580 to 2560 BC) is about 2,530 years before her death and about 2,490 before her birth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Pyramid_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Great Sphinx (about 2558 to 2532 BC) is about 2,500 years before her death",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Sphinx_of_Giza",
+     "note": "A minority view makes the Sphinx much older still, which would not change the answer."
+    },
+    {
+     "claim": "Wrong: the first iPhone (June 29, 2007) is 2,036 years after her death, later than the Moon walk",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/IPhone_(1st_generation)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Cleopatra was queen of Egypt until she died in 30 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cleopatra",
+     "note": ""
+    },
+    {
+     "claim": "Context: pyramid and Sphinx about 2,500 years old at her death; the Moon walk about 2,000 years after her",
+     "result": "ok",
+     "source": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key is true. One wrong choice (the officers' note, Franklin question) is defensible as the stem is worded; three small wording points are marked uncertain. Not opened: the Smithsonian and CBC pages on Franklin (403) and the 1994 Jamestown field report and the 300 B.C. textbook riddle (search summaries only)."
+}

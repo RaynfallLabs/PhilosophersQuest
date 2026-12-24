@@ -1,0 +1,109 @@
+{
+ "unit": "the-ancient-greeks",
+ "questions": {
+  "d5f06c1eb6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Philosophy T2 (bbd725cf68) says in its stem that Aristotle lived in 'a world of Greek city-states', each of which 'governed itself under its own laws', almost this key's words. It is the first fact of the topic and the lead's own scope names it, so the question should stay, but it is not marked.",
+     "fix": "Add \"twin\": \"philosophy:bbd725cf68\" and let the lead confirm it."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What was ancient Greece in those days?' is vague for a 10-year-old.",
+     "fix": "'How was ancient Greece ruled in those days?'"
+    }
+   ]
+  },
+  "2cbd0c51c7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Philosophy T1 (8135f4ec77) describes Athens in its stem as 'a democracy, where the citizens ran the city themselves', which gives the sense of the word. Bedrock, and ruled a T1 key, but not marked.",
+     "fix": "Add \"twin\": \"philosophy:8135f4ec77\" (the unit's second and last)."
+    }
+   ]
+  },
+  "b1b914817c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out from the stem. Boys who leave home at seven, live in groups, go barefoot, sleep on rushes and 'learn to bear pain' are plainly being made into soldiers; priests and sailors are not live. A bright kid with no history gets it at once.",
+     "fix": "Turn it round and key the city, which is the real mix-up at this age: 'Boys in one Greek city left home at seven to live in groups and train as soldiers. They went barefoot, slept on beds of river rushes and learned to bear pain. Which city was it?' Key 'Sparta'; wrong choices 'Athens', 'Corinth', 'Thebes'."
+    }
+   ]
+  },
+  "73492c0358": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Three other stems in the unit print this key: a1151b6f6d (a huge Persian army in 480 BC), e08d84cd1d (Athens fought the Persians in 490 BC, with the same date) and 5d3812b862 (the whole Persian Empire).",
+     "fix": "Cut what is not needed: 'a huge invading army' and 'the invaders found a path' in a1151b6f6d, and 'where Athens fought a great battle in 490 BC' in e08d84cd1d. 'The Persian Empire' must stay in 5d3812b862."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "In the other direction, 'the Athenians beat it' in 490 BC gives away e08d84cd1d.",
+     "fix": "'King Darius sent an army across the sea against Athens. Ten years later his son, King Xerxes, came with a far larger one and burned the city, but the Greeks beat him in the end.'"
+    }
+   ]
+  },
+  "a1151b6f6d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e08d84cd1d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Persian ships were on the way' is partly true. After the battle the Persian fleet did sail for Athens, and the Athenian army hurried home to meet it (Herodotus); some modern tellings have the runner carry that very warning. A well-read kid could defend it. FLAG for the fact-checker.",
+     "fix": "Swap it for news that no telling gives: 'The king of Persia was dead'. 'Sparta was sending soldiers' is a good mix-up with the run to Sparta and should stay."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "73492c0358 says of the same year that 'the Athenians beat it', which is this key.",
+     "fix": "Mend it there (see that item)."
+    }
+   ]
+  },
+  "e5cb63b379": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only one of its kind. The three wrong choices are gold, silver and bronze, today's three medal metals in order, and the fourth is a crown of leaves. A kid sees the set and the one that is outside it.",
+     "fix": "Keep the gold medal, the real myth, and break the set with prizes other Greek games did give: 'A jar of fine oil' (Athens' own games) and 'A thick woolen cloak' (Pellene). Source both in facts.md first. If the oil sits too near the olive leaves, use 'A bronze cauldron'."
+    }
+   ]
+  },
+  "55e0e6b5ac": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the logical reply. A painted sign, a higher step and a small bell are not things anyone thinks an actor would do, so 'He put on a different mask' wins by common sense, with the comedy and tragedy masks on every school theater to help.",
+     "fix": "Key the part that surprises, with the mask inside it: 'Thousands of people sat on a hillside in Athens to watch a play about a proud queen. Who spoke the queen's part?' Key 'A man in a mask'; wrong choices 'The wife of an actor', 'A priestess of the god', 'A girl trained to sing'. Or ask what an actor had on his face: 'White paint', 'A false beard', 'A thin veil', 'A mask'. Keep the three actors for the context."
+    }
+   ]
+  },
+  "5d3812b862": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The core is covered: city-states, democracy, Sparta, Persia, Thermopylae, the runner, the olive crown, the theater, Alexander. No key is used twice, the legend of the runner is told as a legend, and Aristotle, the gods, Homer and the film's shout are all left alone. That citizens voted on the laws themselves, and that women and slaves had no vote, is in the context of 2cbd0c51c7, as the scope asks. For the lead: two bedrock facts here (d5f06c1eb6, 2cbd0c51c7) appear in philosophy stems and carry no twin mark; I kept them at low because the scope and the rulings name both. The pattern to fix is the wrong choices: four of the nine give the key to common sense, to the odd one out, or to a second reading. The Persian Wars items also answer one another (73492c0358, a1151b6f6d, e08d84cd1d), so revise those stems together. The unit had no factcheck.json when it was judged."
+}

@@ -1,0 +1,117 @@
+{
+ "unit": "pharaohs-and-pyramids",
+ "questions": {
+  "5e89f32bdd": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is close to the logical reply. Asked what a river leaves on a field that makes crops grow, most kids say mud with no Egypt at all. 'Pools that lasted all year' is ruled out by the stem ('the water had drained away'), so only seeds and fish compete.",
+     "fix": "Come at the same core fact from its surprising side, the name now in the context: 'Most of Egypt is desert, but the Egyptians called their country Kemet, the Black Land. What was the black in its name?' Key 'The mud the river left on their fields'; wrong choices 'The dark stone of the hills by the river', 'The deep water of the river', 'The shade of the palm groves'. Put the summer flood and the hungry years in the context. If the stem is kept instead, replace the pools at least."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two geography T3 stems (1bc10dc4f8, c620bf1102) mention the silt of the Nile's flood. They ask where it comes from, so this is no real clash.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "4f5ed52c68": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fad05172b5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem says 'Three kings of Egypt each had one built', and two choices end in 'for the kings', so the storehouses and the temple drop back and it is tombs against palaces.",
+     "fix": "Strip the choices to 'Storehouses', 'Temples', 'Tombs', 'Palaces'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Beside the Nile' for 4,500 years: the river now runs some miles to the east.",
+     "fix": "'near the Nile'."
+    }
+   ]
+  },
+  "2c1bf35f4a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Trivia T1 (9033ea3b13) gives 'a lion's body' in its stem for the Greek Sphinx of the riddle. The overlap file missed it. It is another creature, and the lead has ruled the Sphinx's lion body a T1 key, so it can stand.",
+     "fix": "None needed; the context already tells the two apart."
+    }
+   ]
+  },
+  "dc86eca5d3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A natural kind of salt' reads like a dictionary entry beside sand, ashes and spices.",
+     "fix": "'A salt from dry lake beds', with 'Hot sand from the desert' and 'Ashes from a wood fire' beside it."
+    }
+   ]
+  },
+  "daa130b181": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Calligraphy is a way of writing beautifully, not a kind of writing, so it is not the same kind of thing as the other three.",
+     "fix": "'Kanji' (Japan's characters, which also began as little pictures) is a livelier wrong choice."
+    }
+   ]
+  },
+  "4f4e744797": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Our word \"paper\"' slips into the first person.",
+     "fix": "'The English word \"paper\" comes from its name.'"
+    }
+   ]
+  },
+  "893b03e1e9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "e564c870d5": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "842058396f in reading-the-past prints 'Cleopatra', 'queen of Egypt' and '30 BC' in one stem, so a player who has met it has this one.",
+     "fix": "None needed here; if anything changes, take the year out of the other stem."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Egypt had queens again in the twentieth century.",
+     "fix": "'The last queen of ancient Egypt'."
+    }
+   ]
+  },
+  "9c7eb6e214": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "3edbba93ec": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "The core is all here: the flood, the pharaoh as a god on earth, the pyramids as tombs, the Sphinx, the mummy, hieroglyphs, papyrus, Tutankhamun and Carter, Cleopatra, writing on clay, Hammurabi. No key is used twice, the wrong choices are mostly real rivals of the same kind (four queens, four kings of Mesopotamia, four writing materials), and nothing strays into the T2 units: no Khufu by name, no reason for mummies, no law of Hammurabi's quoted beyond the stone's closing words. The trivia twin on fad05172b5 is a true bedrock fact. The slave-builders myth is rightly left to T2. A strong unit with one repair: the Nile question can be answered without Egypt. Stems run long for T1 (six are over 50 words) but all are clear and inside the budget."
+}

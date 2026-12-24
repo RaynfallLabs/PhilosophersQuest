@@ -1,0 +1,547 @@
+{
+ "unit": "pharaohs-and-pyramids",
+ "questions": {
+  "5e89f32bdd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the flood left a fresh layer of dark, fertile silt that fed the crops",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flooding_of_the_Nile",
+     "note": ""
+    },
+    {
+     "claim": "The river rose every summer (June to September) and had drained off by late October in central Egypt, mid-November in the Delta: 'by late fall'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flooding_of_the_Nile",
+     "note": ""
+    },
+    {
+     "claim": "Low floods brought hunger (food shortages, famine)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flooding_of_the_Nile",
+     "note": ""
+    },
+    {
+     "claim": "Egypt is mostly desert (valley and delta about 5% of the land)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geography_of_Egypt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (seeds, dead fish, year-round pools): neither article names any of them as left by the flood to feed the crops; silt is the one cause given",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flooding_of_the_Nile",
+     "note": ""
+    },
+    {
+     "claim": "Context: the silt came from far to the south (Ethiopian Highlands); wheat and barley sown when the water left",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flooding_of_the_Nile",
+     "note": ""
+    },
+    {
+     "claim": "Context: Kemet, 'black land', named for the dark soil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_Egypt",
+     "note": "Wikipedia says 'likely refers to' the black soils; this is the standard reading and fine at this grade."
+    }
+   ]
+  },
+  "4f5ed52c68": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'pharaoh' comes from Egyptian words for 'great house', first the name of the royal palace",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pharaoh",
+     "note": ""
+    },
+    {
+     "claim": "The word came to mean the king himself only in the New Kingdom, more than 1,500 years after the first kings: 'after many centuries'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pharaoh",
+     "note": ""
+    },
+    {
+     "claim": "The king was held to be a god on earth (Horus)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pharaoh",
+     "note": ""
+    },
+    {
+     "claim": "Context: historians use the title for all of Egypt's ancient kings, back to the First Dynasty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pharaoh",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: the vizier was the highest official under the pharaoh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vizier_(Ancient_Egypt)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: Caesar was a title of Rome's emperors, from Julius Caesar's name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caesar_(title)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: sultan is an Arabic word, a Muslim ruler's title from about AD 1000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sultan",
+     "note": ""
+    }
+   ]
+  },
+  "fad05172b5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the pyramids were built as tombs for the kings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian_pyramids",
+     "note": ""
+    },
+    {
+     "claim": "Three great pyramids at Giza, one each for three kings, about 2580 to 2510 BC: about 4,500 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+     "note": ""
+    },
+    {
+     "claim": "Thousands of workers, many years (20,000 to 30,000 workers; 20 to 27 years for the Great Pyramid)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+     "note": ""
+    },
+    {
+     "claim": "Giza is 'beside the Nile'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+     "note": "The pyramids stand about 7 to 9 km (over 4 miles) west of the river today (Wikipedia: about 9 km; PNAS 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9477388: more than 7 km). A branch of the Nile, now gone, did run close to them when they were built, but the stem says that they 'have stood' beside it for 4,500 years. Cheap fix: 'near the Nile'."
+    },
+    {
+     "claim": "Wrong choice: grain storehouses is the old Joseph's granaries belief, rejected because the pyramids are nearly solid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joseph%27s_Granaries",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: temples to the sun god (sun temples were separate buildings, of the next dynasty) and palaces are not what the Giza pyramids were",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian_pyramids",
+     "note": ""
+    },
+    {
+     "claim": "Context: some travelers believed the granary story for more than a thousand years (Egeria, 381-384, to Greaves, 1646)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joseph%27s_Granaries",
+     "note": ""
+    },
+    {
+     "claim": "Context: temples stood beside the pyramids (each had a mortuary temple and a valley temple)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+     "note": ""
+    }
+   ]
+  },
+  "2c1bf35f4a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Great Sphinx has a lion's body",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Sphinx_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "240 feet long and 66 feet high (about six stories)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "Cut from the solid bedrock, about 2600 to 2500 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "A man's head in a king's striped headcloth (the nemes)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Sphinx_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (crocodile, jackal, bull): both articles give a lion's body only",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "Context: the lion's body with a king's head stood for royal power; it faces east to the sunrise",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Sphinx_of_Giza",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Greek sphinx has a woman's head and wings and asks a riddle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sphinx",
+     "note": ""
+    }
+   ]
+  },
+  "dc86eca5d3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the body was dried with natron, a natural mixture of salts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Natron",
+     "note": ""
+    },
+    {
+     "claim": "The whole work took about 70 days, with about 40 (35 to 40) of them under natron",
+     "result": "ok",
+     "source": "https://www.sydney.edu.au/museum/education/learning-resources/mummification.html",
+     "note": ""
+    },
+    {
+     "claim": "Stomach and other organs removed; wrapped in linen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mummy",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: embalmers did not use sand, ash or spices to dry the body; early burials dried in sand by themselves, with no workers and no removed organs, so 'hot sand' does not fit the stem",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mummy",
+     "note": ""
+    },
+    {
+     "claim": "Context: natron was gathered from dry lake beds and draws out water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Natron",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The very oldest mummies were made by accident, when hot sand dried bodies buried in it'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Mummy",
+     "note": "False as stated. The oldest mummies known are not Egyptian and were not dried by sand: bodies smoke-dried over fires in southern China and Southeast Asia, up to about 12,000 years old (PNAS 2025; https://www.cbsnews.com/news/oldest-mummies-smoke-dried-found-asia-study), then the Chinchorro mummies of Chile, about 5050 BC, made on purpose. Even 'Egypt's oldest' is unsafe: a body in Turin of about 3600 BC, long given as the example of drying by sand, proved to have been embalmed (https://www.york.ac.uk/news-and-events/news/2018/research/mummy-embalming-turin/). What is true: some early Egyptian bodies were dried by accident in hot sand. Fix: 'Long before the pyramids, hot desert sand sometimes dried a buried body by accident.'"
+    }
+   ]
+  },
+  "daa130b181": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Egypt's picture writing is called hieroglyphs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian_hieroglyphs",
+     "note": ""
+    },
+    {
+     "claim": "The owl (G17) stands for m and the ripple of water (N35) for n",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Egyptian_hieroglyphs",
+     "note": ""
+    },
+    {
+     "claim": "Other signs stand for whole words (logograms)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian_hieroglyphs",
+     "note": ""
+    },
+    {
+     "claim": "Context: from Greek words meaning 'sacred carving'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs",
+     "note": ""
+    },
+    {
+     "claim": "Context: carved in stone and also written on papyrus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Egyptian_hieroglyphs",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: runes were the letters of the Germanic peoples of northern Europe, from the 1st or 2nd century AD",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: cuneiform was Mesopotamia's wedge-shaped writing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuneiform",
+     "note": ""
+    }
+   ]
+  },
+  "4f4e744797": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: papyrus was made from the stem (the inner pith) of the papyrus plant, a wetland sedge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papyrus",
+     "note": ""
+    },
+    {
+     "claim": "Sheets pasted edge to edge into rolls; used for records and literary works",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Papyrus",
+     "note": ""
+    },
+    {
+     "claim": "'Paper' comes, through Latin, from 'papyrus'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paper",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: goat skins (parchment), palm bark and linen rags (later paper) are not what papyrus is made from",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papyrus",
+     "note": ""
+    },
+    {
+     "claim": "Context: strips laid in two crossed layers, pressed and dried; the plant grows 3 to 5 meters tall in the Nile's wetlands",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Papyrus",
+     "note": ""
+    },
+    {
+     "claim": "Context: parchment, from animal skins, later took its place in Europe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papyrus",
+     "note": ""
+    }
+   ]
+  },
+  "893b03e1e9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the tomb Carter opened in November 1922 was Tutankhamun's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tomb_of_Tutankhamun",
+     "note": ""
+    },
+    {
+     "claim": "On November 26, 1922 Carter put a candle through a hole in the second sealed doorway and saw 'everywhere the glint of gold' (his own words)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
+     "note": ""
+    },
+    {
+     "claim": "Almost all the tombs in the valley were robbed in ancient times; this one was entered twice but kept most of its goods, so 'still full of treasure' holds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+     "note": ""
+    },
+    {
+     "claim": "King at about nine, dead at about nineteen",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tutankhamun",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Ramesses II became king at 25 and reigned about 66 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ramesses_II",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Thutmose III was a child king too, but he reigned almost 54 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thutmose_III",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Akhenaten reigned about 17 years and died at about 38; first buried at Amarna, not in this valley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akhenaten",
+     "note": ""
+    },
+    {
+     "claim": "Context: Carter had dug in the valley for years (for Carnarvon from 1917)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Howard_Carter",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than 5,000 objects (5,398); the innermost coffin is 110.4 kg of solid gold",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
+     "note": ""
+    }
+   ]
+  },
+  "e564c870d5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Cleopatra (VII), of the Greek (Macedonian) family of the Ptolemies, died in August 30 BC as Octavian's army took Egypt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cleopatra",
+     "note": ""
+    },
+    {
+     "claim": "'The last queen of Egypt'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Narriman_Sadek",
+     "note": "She was the last queen of ANCIENT Egypt. Modern Egypt was a kingdom again from 1922 to 1953, and Wikipedia calls Narriman, wife of King Farouk (queen 1951-52), 'the last queen of Egypt'. The date in the stem keeps the answer certain, so only the wording is loose. Cheap fix: 'The last queen of ancient Egypt'."
+    },
+    {
+     "claim": "The family had ruled for almost 300 years (305 to 30 BC, about 275; from 323 BC as governor)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cleopatra",
+     "note": ""
+    },
+    {
+     "claim": "Plutarch: 'the kings of Egypt before her had not even made an effort to learn the native language' (Life of Antony 27)",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0007%3Achapter%3D27",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: Nefertiti was the wife of Akhenaten, 1300s BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nefertiti",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: Nefertari was the wife of Ramesses II, died about 1255 BC, more than 1,000 years before Cleopatra",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nefertari",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: Hatshepsut was a pharaoh herself, 1400s BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hatshepsut",
+     "note": ""
+    },
+    {
+     "claim": "Context: Octavian made Egypt a Roman province and had her son Caesarion killed; no pharaoh of Egypt's own followed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cleopatra",
+     "note": ""
+    }
+   ]
+  },
+  "9c7eb6e214": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sumerians wrote on tablets of moist clay with a reed stylus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuneiform",
+     "note": ""
+    },
+    {
+     "claim": "Writing at Uruk from about 3300 to 3200 BC, more than 5,000 years ago, with Egypt's at about the same time or just after: 'before almost anyone else'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cuneiform",
+     "note": ""
+    },
+    {
+     "claim": "Sumer lay in southern Mesopotamia, along the Tigris and Euphrates, now Iraq",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sumer",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: papyrus was Egypt's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Papyrus",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice / context: bamboo strips were China's (oldest left are of the 400s BC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bamboo_and_wooden_slips",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: goatskins are not among the surfaces named for Sumer's writing (clay, stone, wax boards, metal)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuneiform",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'cuneiform' from Latin cuneus, wedge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuneiform",
+     "note": ""
+    },
+    {
+     "claim": "Context: about half a million tablets and pieces found",
+     "result": "ok",
+     "source": "https://cdli.earth/about",
+     "note": "CDLI: more than 500,000 in collections. Estimates of all that were dug up run from 500,000 to 2 million (Wikipedia, Cuneiform), so 'at least half a million' would be safer still."
+    }
+   ]
+  },
+  "3edbba93ec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hammurabi, king of Babylon about 1792 to 1750 BC, had the laws carved",
+     "result": "ok",
+     "source": "https://www.louvre.fr/en/the-code-of-hammurabi",
+     "note": ""
+    },
+    {
+     "claim": "282 laws, black stone (basalt), about 2.25 m (7 feet 4.5 inches) tall, about 1750 BC",
+     "result": "ok",
+     "source": "https://www.louvre.fr/en/the-code-of-hammurabi",
+     "note": ""
+    },
+    {
+     "claim": "The epilogue: 'let the oppressed, who has a case at law, come and stand before this my image'",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Nebuchadnezzar II reigned 605 to 562 BC, more than 1,100 years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nebuchadnezzar_II",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Sargon of Akkad reigned about 2334 to 2279 BC; known as a conqueror, no law code named",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sargon_of_Akkad",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: Ashurbanipal of Assyria reigned 669 to 631 BC; known for his library",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ashurbanipal",
+     "note": ""
+    },
+    {
+     "claim": "Context: earlier law collections (Ur-Nammu, Lipit-Ishtar, Eshnunna); his is the longest and best preserved of the ancient Near East",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+     "note": ""
+    },
+    {
+     "claim": "Context: the stone is in the Louvre in Paris",
+     "result": "ok",
+     "source": "https://www.louvre.fr/en/the-code-of-hammurabi",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, in a context (the oldest mummies). All 11 keys are true and every wrong choice is wrong. Two loose wordings in stems, each a one-word fix: 'beside the Nile' (near) and 'the last queen of Egypt' (ancient Egypt). facts.md F16 has the same error as the context and should not be reused by the card."
+}

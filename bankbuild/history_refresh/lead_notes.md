@@ -145,3 +145,7 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `whom-to-believe` is written after the other T3 units and takes only what they leave.
 - `new-science-new-ideas` may stop at seven questions; never borrow science's or philosophy's facts.
 - Paper money in China: one question, a twin of economics.
+
+## Rulings during the build
+- `the-ancient-greeks`: the city-state and democracy questions stay as core facts every kid
+  should know; mark each as a twin of the philosophy stem that gives it.
