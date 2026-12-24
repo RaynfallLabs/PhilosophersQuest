@@ -1,0 +1,504 @@
+{
+ "unit": "remaking-land-and-water",
+ "questions": {
+  "da50577c3f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the province made in 1986 from most of the Zuiderzee polders is Flevoland (twelfth province, 1 January 1986)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Provinces_of_the_Netherlands",
+     "note": ""
+    },
+    {
+     "claim": "Cornelis Lely drew the plan in 1891",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Afsluitdijk",
+     "note": "'In 1891 he designed the first plan for the closure and reclamation of the Zuiderzee.' Grokipedia agrees."
+    },
+    {
+     "claim": "In 1932 the Afsluitdijk, 32 km long, shut the Zuiderzee off from the North Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Afsluitdijk",
+     "note": "Last gap closed 28 May 1932 (Wikipedia; Grokipedia's lead agrees, its ecology section once says 28 February). Strictly the dam faces the Wadden Sea, which Wikipedia calls 'a part of the North Sea': fine at grade level."
+    },
+    {
+     "claim": "Its rivers soon made the shallow inlet a freshwater lake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Afsluitdijk",
+     "note": "Still salty at first; fed by rivers, chiefly the IJssel; Grokipedia: predominantly fresh 'within a few years'."
+    },
+    {
+     "claim": "In 1986 MOST of those polders became a province",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zuiderzee_Works",
+     "note": "Four polders were drained: the Wieringermeer (1930) stayed in North Holland; the Noordoostpolder (1942), Eastern Flevoland (1957) and Southern Flevoland (1968) form Flevoland. Three of four: 'most' holds."
+    },
+    {
+     "claim": "The province holds the largest island ever made by people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flevoland",
+     "note": "Eastern and Southern Flevoland together are 'the world's largest artificial island'."
+    },
+    {
+     "claim": "Context: Flevoland 'lies almost wholly on land drained in the 1950s and 1960s'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/Flevoland",
+     "note": "The Noordoostpolder, about 480 square km of Flevoland's roughly 1,410 square km of land (about a third), fell dry in 1942 (Grokipedia; Wikipedia's Zuiderzee Works: 'sufficiently drained in September 1942'). Only the Flevopolder (Eastern 1957, Southern 1968) was drained in the 1950s and 1960s. Fix: 'lies almost wholly on old sea floor drained between 1942 and 1968'."
+    },
+    {
+     "claim": "Context: twelfth and newest province; its capital Lelystad bears Lely's name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flevoland",
+     "note": "Lelystad is 'named after Cornelis Lely'."
+    },
+    {
+     "claim": "Context: the closing ended the old herring catch; Urk, an island now joined to the land, turned to the open sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Zuiderzee_Works",
+     "note": "Herring fell from about 8,987,000 kg (1925) to zero by 1934; Urk pivoted to offshore trawling (Grokipedia). Wikipedia's Urk page: 'the Urkers moved their fishing operations to the North Sea'; a dike from Lemmer joined Urk to the mainland in 1939."
+    },
+    {
+     "claim": "Wrong choice Zeeland: 'the sea land', a province of old islands in the south-west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zeeland",
+     "note": "Truly wrong: not the Zuiderzee province."
+    },
+    {
+     "claim": "Wrong choice Groningen: in the far north-east",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Groningen_(province)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Utrecht: 'the smallest, inland'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Provinces_of_the_Netherlands",
+     "note": "Utrecht is the smallest by TOTAL area (1,560 square km), but Flevoland is the smallest by LAND area (1,410 against Utrecht's 1,484), so 'the smallest' bare is ambiguous in the very question that keys Flevoland. Fix: 'Utrecht, the smallest by total area, lies inland' or drop 'the smallest'."
+    },
+    {
+     "claim": "Lanes and rules: no lat/long number, no Taiwan, no singular they; 'the Dutch' and 'the North Sea' only restate T1's Netherlands key as a frame",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "No other unit's key handed over found."
+    }
+   ]
+  },
+  "349f290a64": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the 62-gate barrier first planned as a solid dam guards the Oosterschelde",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oosterscheldekering",
+     "note": "'initially designed, and partly built, as a closed dam'; 'the largest of the Delta Works' (lead). BGN: Oosterschelde, name type N (standard), marine channel (geographic.org GNS mirror), so the plain Dutch form stands."
+    },
+    {
+     "claim": "Storm surge on the night of 31 January 1953",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953",
+     "note": "Night of 31 January to 1 February 1953."
+    },
+    {
+     "claim": "Broke Dutch dikes 'in about 150 places'",
+     "result": "uncertain",
+     "source": "https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/watersnoodramp-1953",
+     "note": "Rijkswaterstaat: 'Op meer dan 150 plaatsen ... braken de dijken' (more than 150 places); the Watersnoodmuseum counts 377 breaches, 96 of them deep tidal gaps (https://watersnoodmuseum.nl/en/kennisbank/stroomgaten). 'About 150' undersells it. Fix: 'in more than 150 places'."
+    },
+    {
+     "claim": "Drowned 1,836 people (in the Netherlands)",
+     "result": "ok",
+     "source": "https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/watersnoodramp-1953",
+     "note": "Rijkswaterstaat and Wikipedia: 1,836 (the Delta Commission later gave 1,835)."
+    },
+    {
+     "claim": "'fishermen fought for their oysters and mussels', so the dam became an open barrier",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Delta_Works",
+     "note": "Wikipedia: 'Environmentalists and fishermen combined their efforts to prevent the closure' (the saltwater life and the oyster harvest). The Watersnoodmuseum says the shellfish trade at Yerseke was mostly persuaded to take compensation or move to the Wadden Sea, and that nature groups (Oosterschelde Open, then SOS) led the protest; Rijkswaterstaat gives the aim as 'to preserve the natural environment and protect the fishing industry'. Crediting fishermen alone is one-sided. Fix: 'but fishermen and nature groups fought to keep the salt tide and its oyster and mussel beds'."
+    },
+    {
+     "claim": "62 steel gates stand open to the tide and drop only when a storm is coming",
+     "result": "ok",
+     "source": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/eastern-scheldt-barrier",
+     "note": "62 gates between 65 piers, normally open (Rijkswaterstaat, Wikipedia, Watersnoodmuseum)."
+    },
+    {
+     "claim": "Context: about 9 km long between Schouwen-Duiveland and Noord-Beveland, opened in 1986",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oosterscheldekering",
+     "note": "Queen Beatrix opened it 4 October 1986."
+    },
+    {
+     "claim": "Context: shuts when the sea is expected to rise 3 m above its usual level",
+     "result": "ok",
+     "source": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/eastern-scheldt-barrier",
+     "note": "3 m above NAP; Wikipedia 'three metres above regular sea level'."
+    },
+    {
+     "claim": "Context: 'on average less than once a year'",
+     "result": "uncertain",
+     "source": "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-barrier",
+     "note": "Rijkswaterstaat ('Gemiddeld gaat de kering één keer per jaar dicht') and the Watersnoodmuseum both say about once a year; only Wikipedia's count (28 closures 1986-2022) gives slightly under one. Fix: 'on average about once a year'."
+    },
+    {
+     "claim": "Context and wrong choices: the Haringvliet and the Grevelingen were closed off by dams",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Delta_Works",
+     "note": "Haringvlietdam (1971, a dam with discharge sluices) and Brouwersdam (1971). Neither is a 62-gate open tidal barrier: truly wrong."
+    },
+    {
+     "claim": "Context and wrong choice: the Westerschelde, the shipping lane to Antwerp, left open, its dikes raised",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Western_Scheldt",
+     "note": "'could not be closed off from the sea by a dam as part of the Delta Works ... Instead, the dykes around it have been heightened and reinforced.' Truly wrong."
+    },
+    {
+     "claim": "Lanes and rules: no lat/long number, no Taiwan, no singular they; no other unit's key named",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "Rotterdam, the Maeslantkering, Kinderdijk and the Haarlemmermeer are not named."
+    }
+   ]
+  },
+  "0686a0a8f9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Guaíra Falls lie beneath the Itaipu lake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gua%C3%ADra_Falls",
+     "note": "Drowned by the Itaipu reservoir in 1982. GNS/BGN form for the vanished falls not found (no geographic.org record reached): for Brandon's report."
+    },
+    {
+     "claim": "Itaipu, a dam on the Paraná between Brazil and Paraguay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Itaipu_Dam",
+     "note": ""
+    },
+    {
+     "claim": "Set a world record for electricity made in a year in 2016",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+     "note": "103.1 TWh in 2016, the record until the Three Gorges made 111.8 TWh in 2020. The stem's past tense holds."
+    },
+    {
+     "claim": "Supplies close to nine tenths of Paraguay's power",
+     "result": "ok",
+     "source": "https://www.abc.com.py/economia/2026/06/17/itaipu-cubrio-casi-el-88-del-consumo-paraguayo-segun-informe-anual-2025/",
+     "note": "87.6% of Paraguay's electricity consumption in 2025 (Itaipu's annual report, via ABC Color); 88% in 2023 (gov.br). An earlier year gave 78%, so the share moves; 'electricity' is plainer than 'power' (all energy is far less)."
+    },
+    {
+     "claim": "Its lake filled in two weeks of 1982",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+     "note": "Filling began 13 October 1982; the water reached the spillway on 27 October; Wikipedia's falls page: 'took only 14 days'."
+    },
+    {
+     "claim": "A chain of 18 waterfalls whose flow was among the greatest on Earth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gua%C3%ADra_Falls",
+     "note": "'18 cataracts clustered in seven groups'; 'among the greatest of any then-existing falls on Earth' (Grokipedia's lead says nineteen, its body 18: the stem's 18 holds). No volume record is keyed: right, since sources disagree (Boyoma)."
+    },
+    {
+     "claim": "Hundreds gathered to mourn them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gua%C3%ADra_Falls",
+     "note": "'hundreds of people' at a quarup, an Indigenous remembrance ritual, held for the falls."
+    },
+    {
+     "claim": "Context: Sete Quedas, 'Seven Falls', in Portuguese",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gua%C3%ADra_Falls",
+     "note": "Salto das Sete Quedas; Saltos del Guairá in Spanish."
+    },
+    {
+     "claim": "Context: under water 'by 26 October 1982'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Guaíra_Falls",
+     "note": "Grokipedia: complete by 26 October; Wikipedia: the falls had vanished by 27 October, and the Itaipu page has the water reaching the spillway on 27 October. Fix: 'by late October 1982' (or 'within two weeks', already in the stem)."
+    },
+    {
+     "claim": "Context: building the dam moved about 10,000 families",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+     "note": "Wikipedia: about 10,000 families (Grokipedia gives 40,000-65,000 people: consistent in scale)."
+    },
+    {
+     "claim": "Context and wrong choice: Iguazú Falls still pour on the Iguazú River, which meets the Paraná a short way below the dam",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+     "note": "'drains into the Paraná River ... a short distance downstream from the Itaipu Dam'. Its two countries (T2's key) are not stated: good."
+    },
+    {
+     "claim": "Context and wrong choice: Kaieteur Falls drop 226 m in Guyana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kaieteur_Falls",
+     "note": "226 m to the first break, on the Potaro River. Note: Kaieteur lies in the Essequibo region that Venezuela claims; 'in Guyana' follows the US government's recognition. Safe as a wrong choice's aside."
+    },
+    {
+     "claim": "Context and wrong choice: Angel Falls, the tallest unbroken fall on Earth, leap from a table mountain in Venezuela",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Angel_Falls",
+     "note": "True ('the world's tallest uninterrupted waterfall', 979 m, from Auyán-tepui, Venezuela), but it hands over T1 natural-wonders-of-the-world's Venezuela key whole (lead_notes: T1 natural-wonders keys Venezuela by Angel Falls), and the stem's 'chain of 18 waterfalls' on the Paraná rules out a single plunge in Venezuela for any T1-taught student (dead choice). Fix: drop the Angel Falls clause and replace the choice with a still-pouring falls a student cannot place by the stem (the judge suggests Tequendama Falls, Colombia; source it), saying nothing of Venezuela."
+    },
+    {
+     "claim": "Lanes and rules: no lat/long number, no Taiwan, no singular they; Paraguay stands in the stem as given, not keyed; no bracketed choice",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": ""
+    }
+   ]
+  },
+  "571779705e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Libya (the Great Man-Made River)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": ""
+    },
+    {
+     "claim": "Buried pipes, more than 2,800 km of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": "The project gives 2,820 km; Grokipedia gives 'over 2,800' in its pipeline section and up to about 4,000 km with laterals. 'More than 2,800' holds."
+    },
+    {
+     "claim": "From over 1,300 wells deep in the Sahara, north to the coastal cities",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": "'more than 1,300 wells', most deeper than 500 m."
+    },
+    {
+     "claim": "The ruler who launched it in 1983 called it the Eighth Wonder of the World",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Man-Made_River",
+     "note": "Gaddafi's 'Eighth Wonder of the World' (both sources). Funding approved 3 October 1983; foundation stone 28 August 1984 (Wikipedia): 'launched in 1983' holds."
+    },
+    {
+     "claim": "Guinness named it the world's largest irrigation project",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": "Wikipedia cites Guinness World Records 2008. Grokipedia does not mention it."
+    },
+    {
+     "claim": "It supplies about seven tenths of all the fresh water the country uses",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": "Wikipedia: '70% of all fresh water used in Libya'; Grokipedia's body also 70% (its lead says 'over 90% of urban water needs', a different measure). A pre-war figure: war damage may have lowered it; acceptable as the project's share."
+    },
+    {
+     "claim": "Context: it 'draws on the Nubian Sandstone Aquifer System to supply Tripoli, Benghazi and Sirte'",
+     "result": "error",
+     "source": "https://na.unep.net/geas/hotspots/alert_2010_09.php",
+     "note": "Tripoli is fed by the Jabal Hasawnah (Hasouna) wellfields (Grokipedia: Phase II 'supplying Tripoli and the Jafara plain'), and UNEP names those wellfields as drawing on the Murzuq Basin aquifer; the Nubian system underlies only south-eastern Libya (https://en.wikipedia.org/wiki/Nubian_Sandstone_Aquifer_System). UNEP lists three aquifer systems for the project (Nubian, North-Western Sahara, Murzuq). Fix: 'draws on deep desert aquifers, the Nubian Sandstone in the east and the Murzuq Basin in the south-west, to supply Tripoli, Benghazi and Sirte', and then 'Egypt and Sudan, which lie over the Nubian aquifer'."
+    },
+    {
+     "claim": "Context: its water is not being replaced; estimates of how long it will last run from 60 years to a thousand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": "About a thousand years at 2007 rates by one estimate; 'as early as 60 to 100 years' by others (Grokipedia's 200-350 years falls inside the range)."
+    },
+    {
+     "claim": "Context: NATO bombed its pipe works at Brega in 2011",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": "True (Wikipedia: 22 July 2011; Grokipedia: 7 July). Stance: NATO said rockets were fired from the plant area and rocket launchers were stored there; give that reason in NATO's name or use 'War since 2011 and neglect have left parts of it broken or unfinished' (no month)."
+    },
+    {
+     "claim": "Context and wrong choices: Egypt and Sudan lie over the same aquifer and take most of their water from the Nile",
+     "result": "ok",
+     "source": "https://carnegieendowment.org/middle-east/diwan/2017/10/river-of-discontent",
+     "note": "The Nubian system spans north-western Sudan, north-eastern Chad, south-eastern Libya and most of Egypt (Wikipedia). The Nile gives Egypt about 97% of its fresh water (UN figure, Carnegie); FAO: Sudan's water use comes almost entirely from surface sources (https://www.fao.org/4/v8260B/V8260B1k.htm)."
+    },
+    {
+     "claim": "Wrong choices truly wrong: Egypt, Algeria, Sudan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+     "note": "None has a buried-pipe network of this scale or name; the Eighth Wonder, Guinness and 1983 clues fit Libya alone. (Algeria is T3's key; a wrong choice only.)"
+    },
+    {
+     "claim": "Lanes and rules: no lat/long number, no Taiwan, no singular they; the fossil-water idea (T3 maps-that-show-change) only restated in the context",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "Tunisia not used."
+    }
+   ]
+  },
+  "05c4ea74ec": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the central route's reservoir (Danjiangkou) lies on the Han",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South%E2%80%93North_Water_Transfer_Project",
+     "note": "'the Danjiangkou Reservoir on the Han River, a Yangtze tributary'. The Han of central China (not Seoul's Han, which T3/T4 contexts teach): the context should say 'the Han of central China' once."
+    },
+    {
+     "claim": "Mao Zedong is reported to have remarked in 1952 that the south had plenty of water and the north little",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South%E2%80%93North_Water_Transfer_Project",
+     "note": "'reportedly said, there's plenty of water in the south, not much water in the north' (1952); Grokipedia gives the fuller wording. Attributed as reported: good."
+    },
+    {
+     "claim": "Since 2014 the central route has carried water more than 1,200 km to Beijing",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/South–North_Water_Transfer_Project",
+     "note": "Completed 12 December 2014; about 1,264 km (Wikipedia) or 1,432 km (Grokipedia, IWHR). 'More than 1,200 km' holds on both."
+    },
+    {
+     "claim": "Passing under the Huang He (Yellow River) in two tunnels",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South%E2%80%93North_Water_Transfer_Project",
+     "note": "'building two tunnels under the Yellow River to carry the canal's flow' (central route); Grokipedia's infrastructure section: two 4.25 km tunnels (other sections inconsistent). gov.cn: the water crosses 'beneath the Yellow River'."
+    },
+    {
+     "claim": "It begins at a reservoir whose dam was raised, moving about 330,000 people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/South–North_Water_Transfer_Project",
+     "note": "Wikipedia: around 330,000 resettled; Grokipedia's resettlement section: 180,000 in Hubei and 150,000 in Henan (other passages 300,000-345,000)."
+    },
+    {
+     "claim": "Wrong choice 'the Yangtze' is truly wrong",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Han_River_(Hubei)",
+     "note": "Strictly wrong (the reservoir is on the Han, which joins the Yangtze at Wuhan), but the scheme is widely described as taking 'Yangtze water' and the reservoir lies inside the Yangtze's basin, so a student who knows the textbook line can defend it. Fix as the judge proposes: swap in 'the Wei' (the Yellow River's largest tributary, past Xi'an) and let the context teach that the Han joins the Yangtze at Wuhan."
+    },
+    {
+     "claim": "Wrong choices the Huai and the Pearl",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Huai_River",
+     "note": "Neither holds the Danjiangkou Reservoir."
+    },
+    {
+     "claim": "Context: 'the Han, the longest tributary of the Yangtze'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Yalong_River",
+     "note": "Wikipedia's Han page says 'the longest tributary of the Yangtze system' (1,532 km), but its Yalong page gives the Yalong, 'a major tributary river of the Yangtze', 1,571-1,597 km; a Shaanxi government page gives the Han 1,577 km. Sources disagree. Fix: 'the Han of central China, one of the Yangtze's longest tributaries'."
+    },
+    {
+     "claim": "Context: the dam was raised from 162 m to 176.6 m",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South%E2%80%93North_Water_Transfer_Project",
+     "note": "Crest 'from 162 m to 176.6 m above sea level' (Grokipedia agrees)."
+    },
+    {
+     "claim": "Context: the route now fills 'about seven in ten' of Beijing's taps",
+     "result": "uncertain",
+     "source": "https://english.www.gov.cn/news/202412/13/content_WS675c18a5c6d0868f4e8edee0.html",
+     "note": "Grokipedia: about 70%; CGTN (2023): about three quarters; Xinhua via gov.cn (December 2024): 'nearly 80 percent of the water consumed in Beijing's urban areas'. Fix: 'more than seven in ten of the city's taps, by Chinese official figures' (or 'about three-quarters')."
+    },
+    {
+     "claim": "Context: critics count the cost, over 500 billion yuan, and the water taken from the Han",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/South–North_Water_Transfer_Project",
+     "note": "Initial phases of the eastern and central routes exceed 500 billion yuan; the middle route takes about 35% of the Han's flow (Grokipedia). Wikipedia's 500 billion is tagged citation needed but agrees."
+    },
+    {
+     "claim": "Context: the eastern route draws on the lower Yangtze itself",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South%E2%80%93North_Water_Transfer_Project",
+     "note": "Drawn from the Yangtze at Jiangdu."
+    },
+    {
+     "claim": "Context: the central canal crosses the Huai's basin on its way north",
+     "result": "ok",
+     "source": "https://english.www.gov.cn/news/202412/13/content_WS675c18a5c6d0868f4e8edee0.html",
+     "note": "The project 'stretches across four of China's major river basins, namely, the Yangtze, Huaihe, Yellow and Haihe'; the central route runs through Henan's Huai basin between the Han and the Yellow River."
+    },
+    {
+     "claim": "Context: the Pearl flows far to the south",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pearl_River",
+     "note": ""
+    },
+    {
+     "claim": "Lanes and rules: no lat/long number, no Taiwan, no singular they; 'the Huang He (Yellow River)' BGN-first as T3 china writes it; the Yangtze (T1 key) only a wrong choice; Beijing (T1/T3) only given",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": "The Ordos loop (T3 key) is not named."
+    }
+   ]
+  },
+  "ec3f99288a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the campaign is the Virgin Lands",
+     "result": "ok",
+     "source": "https://soviethistory.msu.edu/1954/virgin-lands-campaign/",
+     "note": "Not a fact matter but noted: the judge's tell (the only choice naming land) stands for the revise."
+    },
+    {
+     "claim": "Khrushchev sent more than 300,000 volunteers, most of them from Russia and Ukraine",
+     "result": "ok",
+     "source": "https://soviethistory.msu.edu/1954/virgin-lands-campaign/",
+     "note": "'More than 300,000 people, primarily from Ukraine and the RSFSR, were recruited by the Komsomol'; Grokipedia: 'the majority hailing from the Russian SFSR and Ukrainian SSR'."
+    },
+    {
+     "claim": "To plough the grasslands of northern Kazakhstan and the Altai region of Siberia from 1954",
+     "result": "ok",
+     "source": "https://soviethistory.msu.edu/1954/virgin-lands-campaign/",
+     "note": "'mainly in northern Kazakhstan and the Altai region of the RSFSR'; Wikipedia: 'southern Western Siberia and northern Kazakhstan'. At least 19 million hectares ploughed in 1954."
+    },
+    {
+     "claim": "The harvest of 1956 was the largest in Soviet history to that time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Virgin_Lands_campaign",
+     "note": "'the largest harvest in Soviet history up to that point' (both sources)."
+    },
+    {
+     "claim": "By the early 1960s single cropping had worn out the soil and dust storms carried millions of tons away",
+     "result": "ok",
+     "source": "https://soviethistory.msu.edu/1954/virgin-lands-campaign/",
+     "note": "'By the early 1960s, reliance on single-crop cultivation had taken its toll on the fertility of the soil'; 'millions of tons of soil simply blowing away'. Grokipedia: post-1960 dust storms; in 1963 erosion hit 2 million hectares in Pavlodar alone."
+    },
+    {
+     "claim": "Context: the Virgin Lands were land never ploughed before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Virgin_Lands_campaign",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 1961 Akmolinsk was renamed Tselinograd, City of Virgin Lands; it is now Astana",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Astana",
+     "note": "Renamed Tselinograd under Khrushchev in 1961; Akmola 1991, Astana 1998, Nur-Sultan 2019, Astana again 2022. The context does not say Astana is the capital or name Almaty (T5 cities' key): no hand-over."
+    },
+    {
+     "claim": "Context: Kazakhstan is still one of the world's great wheat growers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Virgin_Lands_campaign",
+     "note": "'one of the world's largest producers of wheat'."
+    },
+    {
+     "claim": "Wrong choice: Khrushchev's Corn Campaign pushed maize as fodder",
+     "result": "ok",
+     "source": "https://soviethistory.msu.edu/1961/corn-campaign/",
+     "note": "Begun 1954, maize as livestock fodder; not the grassland ploughing: truly wrong."
+    },
+    {
+     "claim": "Wrong choice: Stalin's Great Break of 1928 and 1929 forced farms into collectives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Break_(USSR)",
+     "note": "'from 1928 to 1929'; named for Stalin's article of 7 November 1929; collectivisation imposed by the state."
+    },
+    {
+     "claim": "Wrong choice: the Seven-Year Plan ran from 1959 to 1965",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/21st_Congress_of_the_Communist_Party_of_the_Soviet_Union",
+     "note": "Adopted by the 21st Congress, 5 February 1959, for 1959-1965 (also the State Department's FRUS note)."
+    },
+    {
+     "claim": "Lanes and rules: no lat/long number, no Taiwan, no singular they; Kazakhstan's land called grassland, not steppe (T1 key); no black earth (T5 farming's chernozem)",
+     "result": "ok",
+     "source": "bankbuild/geography_refresh/lead_notes.md",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": ""
+}

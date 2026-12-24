@@ -1579,3 +1579,8 @@ stays the place. T4 stays about 72% US ("keep it").
   about 7.46 million; Chunyun's trips mostly by car, 2025 worker figures;
   Qatar's lure "more boys than girls born" literally true. Revise of
   first-nations, world-mapped and why-people-move launched.
+- **T3 pick** (pick_T3.json): 33 out, 200 kept (places 40, land 50, climate
+  40, people 40, maps 30); smallest unit 7; texas keeps 9. Unsure drops
+  accepted: Tanzania vs Kenya, Kandy, Xi'an's wall, the Great Basin (T4
+  covers US rain shadows), the qanats (Turpan's karez keeps the idea), the
+  Hu Line (grade fit). audit:T4 (20 saved units) launched in the freed slot.
