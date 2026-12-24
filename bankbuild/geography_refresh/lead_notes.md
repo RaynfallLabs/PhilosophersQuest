@@ -1623,3 +1623,9 @@ stays the place. T4 stays about 72% US ("keep it").
   four land names; Iceland unnamed in the stem, with the hydrogen sulphide
   cost. For Brandon: no BGN form found for Guaíra or Moconá Falls. To the
   recheck.
+- First-nations, world-mapped and why-people-move rechecked (23 pass) and
+  finalized (9 + 11 + 8); carding as b942. Lead restems from the recheck's
+  notes: Marquette's lure "the Red" -> "the Yazoo" (T4 rivers keys the Red
+  River of the North as plain "the Red"), its context to match; US growth's
+  Tohono O'odham reservation "one of the largest" (not third-largest: the
+  2021 Oklahoma rulings changed the ranking). Re-gated, 0.
