@@ -1,0 +1,108 @@
+{
+ "unit": "inventors-who-changed-daily-life",
+ "questions": {
+  "d1a9a9d215": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the receiver spelled the words in dots and dashes on paper", "result": "ok", "source": "https://grokipedia.com/page/Samuel_Morse", "note": "A stylus 'indented a continuously moving paper tape driven by clockwork'. Wikipedia (Morse code) agrees: made 'to make indentations on a paper tape'. The Library of Congress holds the tape of this message."},
+    {"claim": "Morse sent it from the Capitol in Washington in May 1844", "result": "ok", "source": "https://www.senate.gov/artandhistory/senate-stories/morses-telegraph-in-the-capitol.htm", "note": "May 24, 1844. The exact room is disputed (old Supreme Court chamber, or a room in the Senate wing), so 'in the Capitol' is the right wording. Do not name the room in the card."},
+    {"claim": "Four words from the Bible: 'What hath God wrought'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Baltimore%E2%80%93Washington_telegraph_line", "note": "From the Book of Numbers; Annie Ellsworth chose them."},
+    {"claim": "His partner was in Baltimore, about 40 miles away", "result": "ok", "source": "https://grokipedia.com/page/Samuel_Morse", "note": "Alfred Vail. Grokipedia says 40 miles, Wikipedia and the Senate 38."},
+    {"claim": "Baltimore sent the words back moments later", "result": "ok", "source": "https://www.senate.gov/artandhistory/senate-stories/morses-telegraph-in-the-capitol.htm", "note": "Vail sent the same words back; 'moments later' is the Library of Congress wording (seen in a search summary)."},
+    {"claim": "Wrong choice: needles that pointed to letters belonged to a British telegraph of the same years", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cooke_and_Wheatstone_telegraph", "note": "Cooke and Wheatstone, patented May 1837: two needles together pointed to one letter on a board."},
+    {"claim": "Wrong choices: a bell for each letter; a pen that copied his writing", "result": "ok", "source": "https://en.wikipedia.org/wiki/Morse_code", "note": "Neither describes Morse's receiver. His stylus marked code, not handwriting."},
+    {"claim": "Every letter had its own group of dots and dashes, now called Morse code", "result": "ok", "source": "https://en.wikipedia.org/wiki/Morse_code", "note": "The 1844 code is now called American or landline Morse. (E and T are a single mark: fine at this grade.)"}
+   ]
+  },
+  "cfb7d6601b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Alexander Graham Bell made the call to Watson in March 1876", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell", "note": "March 10, 1876."},
+    {"claim": "Quotation: 'Mr. Watson, come here, I want to see you.'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell", "note": "Bell's notebook: 'Mr. Watson - come here - I want to see you'. Watson remembered 'I want you'; the draft rightly follows Bell."},
+    {"claim": "Watson listened in another room and heard the voice from the instrument", "result": "ok", "source": "https://blog.oup.com/2012/03/alexander-graham-bell-first-telephone-call/", "note": "'heard the words in another room over the receiver'."},
+    {"claim": "It was the world's first telephone call", "result": "ok", "source": "https://en.wikipedia.org/wiki/Invention_of_the_telephone", "note": "Called the first successful transmission of clear speech. Reis (1861) sent tones and scraps of speech, and Meucci's claims rest on testimony from 1885; the Supreme Court said Reis 'discovered how to reproduce musical tones, but he did no more'. True at this grade."},
+    {"claim": "The patent came three days before", "result": "ok", "source": "https://grokipedia.com/page/Alexander_Graham_Bell", "note": "No. 174,465, granted March 7, 1876."},
+    {"claim": "Bell was a teacher of the deaf", "result": "ok", "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell", "note": "He called himself 'a teacher of the deaf'."},
+    {"claim": "Watson came in and said that he had heard and understood", "result": "ok", "source": "https://webarchive.library.unt.edu/eot2008/20090111023907/http:/memory.loc.gov/ammem/today/mar10.html", "note": "From Bell's notebook, seen through a search summary; the archived page itself came back empty."},
+    {"claim": "Wrong choice: Elisha Gray worked on a telephone too, but the courts upheld Bell's patent", "result": "ok", "source": "https://en.wikipedia.org/wiki/The_Telephone_Cases", "note": "Gray filed a notice on February 14, 1876. The Supreme Court upheld Bell in 1888. No source reports a call by Gray before March 1876."},
+    {"claim": "Wrong choices: Thomas Edison, Cyrus McCormick", "result": "ok", "source": "https://en.wikipedia.org/wiki/Invention_of_the_telephone", "note": "Edison's carbon transmitter came in 1877-78; McCormick made reapers."}
+   ]
+  },
+  "e3924037f8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Thomas Edison ran the Menlo Park, New Jersey, workshop", "result": "ok", "source": "https://grokipedia.com/page/Thomas_Edison", "note": "Opened in 1876."},
+    {"claim": "October 1879, a burnt cotton thread, more than thirteen hours", "result": "ok", "source": "https://grokipedia.com/page/Thomas_Edison", "note": "'glowing continuously for more than 13 hours'. The Park Service says cotton thread, carbonized, 'at least 13 hours'; Wikipedia says October 22 and 13.5 hours. The Park Service says the old date of October 21 is false: keep 'October 1879' and give no day."},
+    {"claim": "Inventors had made electric lamps for years, and most soon burned out", "result": "ok", "source": "https://www.nps.gov/edis/learn/kidsyouth/the-electric-light-system-phonograph-motion-pictures.htm", "note": "'These bulbs burned out after a few minutes.' Swan's lamp of 1879 lasted about 40 hours, so 'most' is needed."},
+    {"claim": "Edison did not invent the first light bulb", "result": "ok", "source": "https://grokipedia.com/page/Thomas_Edison", "note": "Over 20 inventors showed lamps before him."},
+    {"claim": "His team then invented the switches, wiring and meters", "result": "ok", "source": "https://www.nps.gov/edis/learn/kidsyouth/the-electric-light-system-phonograph-motion-pictures.htm", "note": "'Light switches, electric meters, wiring--all these had to be invented too.'"},
+    {"claim": "Wrong choice: Tesla worked for Edison's company, but not until the 1880s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Nikola_Tesla", "note": "Continental Edison in Paris from 1882, the Edison Machine Works in New York in 1884. The fact sheet's F39 gives 1884 only; the context's '1880s' is right."},
+    {"claim": "Wrong choices: Westinghouse, Bell", "result": "ok", "source": "https://en.wikipedia.org/wiki/George_Westinghouse", "note": "Westinghouse began on electric light in 1884; Bell had no part in Menlo Park."}
+   ]
+  },
+  "9ced03054f": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the machine asked them how they were", "result": "ok", "source": "https://mail.phonozoic.net/primtexts/n0027.htm", "note": "Scientific American, December 22, 1877: the machine 'inquired as to our health'."},
+    {"claim": "A magazine's office in New York, December 1877", "result": "ok", "source": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm", "note": "The Scientific American offices in New York, December 7, 1877 (some accounts say the 6th; the stem gives no day)."},
+    {"claim": "He set a little machine on a desk and turned a crank; a dozen or more people gathered around", "result": "ok", "source": "https://mail.phonozoic.net/primtexts/n0027.htm", "note": "'placed a little machine on our desk, turned a crank'; 'a dozen or more persons gathered around'. Batchelor and Johnson came with him: the stem does not say that he was alone."},
+    {"claim": "It said that it was very well and wished them good night", "result": "ok", "source": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm", "note": "'informed us that it was very well, and bid us a cordial good night'."},
+    {"claim": "The phonograph was the first that could record a voice and play it back", "result": "ok", "source": "https://grokipedia.com/page/Phonograph", "note": "Scott's phonautograph (1857) only traced sound, and Cros's plan of 1877 was never built. The Park Service agrees."},
+    {"claim": "Wrong choices: light, moving picture, photograph; the bulb and moving pictures came later", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kinetoscope", "note": "The bulb is 1879; the Kinetoscope was first shown in 1891."}
+   ]
+  },
+  "b9d8961975": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Orville and Wilbur Wright, who ran a bicycle shop", "result": "ok", "source": "https://grokipedia.com/page/Wright_brothers", "note": "The shop was in Dayton, Ohio."},
+    {"claim": "December 17, 1903, 12 seconds, near Kitty Hawk, North Carolina", "result": "ok", "source": "https://en.wikipedia.org/wiki/Wright_Flyer", "note": "Near Kill Devil Hills, about four miles south, so 'near' is right."},
+    {"claim": "Cloth wings; the pilot lay on the lower wing", "result": "ok", "source": "https://en.wikipedia.org/wiki/Wright_Flyer", "note": "Cotton muslin; the pilot lay face down on the lower wing."},
+    {"claim": "The windy sands", "result": "ok", "source": "https://grokipedia.com/page/Wright_brothers", "note": "'consistent winds and soft sands ideal for landings'."},
+    {"claim": "The first controlled flight of an airplane with an engine", "result": "ok", "source": "https://en.wikipedia.org/wiki/Wright_Flyer", "note": "In full, the first sustained, controlled, powered flight with a person aboard. The claim for Whitehead in 1901 lacks verifiable evidence (Grokipedia)."},
+    {"claim": "Orville first, 120 feet, Wilbur running beside; four flights, the longest 59 seconds", "result": "ok", "source": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm", "note": "'Orville takes off with Wilbur running beside'; the last flight was 852 feet in 59 seconds, by Wilbur."},
+    {"claim": "Wrong choice: the Montgolfiers flew hot-air balloons in 1783", "result": "ok", "source": "https://en.wikipedia.org/wiki/Montgolfier_brothers", "note": "First public flight June 4, 1783; no engine."},
+    {"claim": "Wrong choices: the Duryeas and the Dodges are remembered for cars", "result": "ok", "source": "https://en.wikipedia.org/wiki/Charles_Duryea", "note": "Both pairs also made bicycles, but neither flew, and the stem's flight rules them out. Dodge: https://en.wikipedia.org/wiki/Horace_Elgin_Dodge"}
+   ]
+  },
+  "143d6c696e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the car moved past workers who stayed in place", "result": "ok", "source": "https://grokipedia.com/page/Highland_Park_Ford_Plant", "note": "About 140 workers stood at fixed points and added parts as the chassis passed."},
+    {"claim": "The Model T sold for $825 in 1908", "result": "ok", "source": "https://grokipedia.com/page/Ford_Model_T", "note": "October 1, 1908, base price $825 (the touring car was $850). Wikipedia (Henry Ford) also gives $825 in 1908."},
+    {"claim": "The new way began in 1913", "result": "ok", "source": "https://en.wikipedia.org/wiki/Assembly_line", "note": "October 7, 1913 (Grokipedia also gives December 1 for the full line)."},
+    {"claim": "The price was $260 by 1925", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ford_Model_T", "note": "'By 1925 it had been lowered to $260' (the cheapest body, as was the $825)."},
+    {"claim": "From about twelve and a half hours to about an hour and a half", "result": "ok", "source": "https://en.wikipedia.org/wiki/Assembly_line", "note": "12.5 man-hours before, 1 hour 33 minutes after. 'The work of putting a car together' is the right wording."},
+    {"claim": "Wrong choice: machines took the place of most of the workers", "result": "ok", "source": "https://www.industryweek.com/innovation/process-improvement/article/21961364/ford-launched-the-modern-assembly-line-a-century-ago-and-changed-society", "note": "False: search results give about 14,000 workers in 1913 and about 13,000 in 1914. Labor per car fell, but the work force was not mostly replaced."},
+    {"claim": "Wrong choices: one small team built each car; the workers walked from one car to the next", "result": "ok", "source": "https://corporate.ford.com/articles/history/moving-assembly-line/", "note": "Both are the OLD way: the line took 'the work to be taken to workers rather than the workers moving to and around the vehicle'."},
+    {"claim": "Ford did not invent the car, but made one that ordinary families could buy", "result": "ok", "source": "https://en.wikipedia.org/wiki/Henry_Ford", "note": "A pioneer in making cars 'affordable for middle-class Americans'. The Duryeas had a car on the road in 1893."}
+   ]
+  },
+  "70c6f5850b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: George Washington Carver, the scientist at Tuskegee who taught farmers to change crops", "result": "ok", "source": "https://en.wikipedia.org/wiki/George_Washington_Carver", "note": "'alternating cotton crops with plantings of sweet potatoes or legumes'."},
+    {"claim": "Cotton year after year had worn out the soil", "result": "ok", "source": "https://grokipedia.com/page/George_Washington_Carver", "note": "Cotton grown alone had used up the nitrogen."},
+    {"claim": "He helped design a school on wheels, pulled by mules", "result": "ok", "source": "https://encyclopediaofalabama.org/article/tuskegee-institute-movable-school/", "note": "The Jesup wagon, 1906: Washington told 'a committee led by George Washington Carver to design a wagon', and Jesup paid for the mules. Grokipedia says 'horse-drawn', but a review of Campbell's book of 1936 says two big mules pulled it. 'Helped design' is right."},
+    {"claim": "Born into slavery in Missouri about 1864", "result": "ok", "source": "https://grokipedia.com/page/George_Washington_Carver", "note": "Diamond, Missouri; the exact date is unknown."},
+    {"claim": "Cowpeas and peanuts put back what cotton had taken out", "result": "ok", "source": "https://grokipedia.com/page/George_Washington_Carver", "note": "They are legumes and fix nitrogen. The context rightly leaves out sweet potatoes, which do not."},
+    {"claim": "Booker T. Washington headed the school and brought Carver there in 1896", "result": "ok", "source": "https://en.wikipedia.org/wiki/George_Washington_Carver", "note": "Carver arrived on October 8, 1896 (National Park Service)."},
+    {"claim": "Wrong choices: Washington, Du Bois, Morgan", "result": "ok", "source": "https://encyclopediaofalabama.org/article/tuskegee-institute-movable-school/", "note": "The wagon was Washington's idea, but he was the school's head, not its scientist, and the stem says 'a scientist at the school'. Du Bois was a historian and sociologist; Morgan was an inventor in Cleveland."}
+   ]
+  },
+  "9906b34bb7": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: Morgan had invented a hood that kept out smoke", "result": "ok", "source": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution", "note": "Patented in 1914."},
+    {"claim": "Stem: 'Two groups of rescuers went in after them and did not come back'", "result": "error", "source": "https://www.carnegiehero.org/behind-the-scenes-shedding-light-on-the-complicated-case-of-black-inventor-garrett-morgan/", "note": "Not true as stated: several came back before Morgan was sent for. Of the first party (seven men) five died, but Johnston was dragged out alive and a sixth man ran back. Of the second (ten men) Kehoe and Nelson stumbled out, and a third party found Sullivan and McCormick alive. Biography.com also has survivors from both. (Lemelson-MIT says that the parties 'never came out again', which the detailed accounts contradict.) In all, 10 rescuers died (Case Western's Encyclopedia of Cleveland History; Cleveland Historical). Fix: 'Two groups of rescuers went in after them, and ten of those men died.'"},
+    {"claim": "An explosion trapped workers in a tunnel under Lake Erie one night in July 1916", "result": "ok", "source": "https://www.biography.com/inventors/a46820069/garrett-morgan-safety-hood-cleveland-tunnel-disaster", "note": "July 24, 1916, about 9:30 p.m. The whole crew in the tunnel died."},
+    {"claim": "Someone sent for Morgan, a Cleveland inventor, in the middle of the night", "result": "ok", "source": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution", "note": "The police woke him early on July 25; a policeman who had seen the hood shown suggested it. Scientific American alone puts the call about 11 hours after the blast."},
+    {"claim": "Context: deadly gas; the hood brought in cleaner air through a long tube", "result": "ok", "source": "https://grokipedia.com/page/Garrett_Morgan", "note": "The intake hung low, where the air was cleaner."},
+    {"claim": "Context: Morgan and his brother Frank went in and 'brought men out alive'", "result": "uncertain", "source": "https://case.edu/ech/articles/w/waterworks-tunnel-disasters", "note": "True of two men by the careful local accounts (Encyclopedia of Cleveland History, Biography.com), eight by the Patent Office and Grokipedia. But after a stem about trapped workers it reads as if the workers were saved. All of them died: the living men were earlier RESCUERS, such as Van Duzen. Two volunteers went in as well. Fix: 'Garrett Morgan and his brother Frank put on hoods, went in with two other men and helped bring out rescuers who were still alive.' The card should say the same and give no count, or say that accounts differ."},
+    {"claim": "Morgan's parents had been slaves", "result": "ok", "source": "https://grokipedia.com/page/Garrett_Morgan", "note": "Both 'had been enslaved prior to the American Civil War'."},
+    {"claim": "A traffic signal patented in 1923 that could stop cars in every direction at once", "result": "ok", "source": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution", "note": "November 20, 1923; a middle position stopped traffic in all directions."},
+    {"claim": "Wrong choices: a rock drill, an underwater lamp, a pump", "result": "ok", "source": "https://en.wikipedia.org/wiki/Garrett_Morgan", "note": "None is among Morgan's inventions, and all accounts say that he was called for the hood."}
+   ]
+  }
+ },
+ "unit_notes": "Checked on 2026-12-24. 7 ok, 1 error. The Library of Congress and the Smithsonian archives refused WebFetch, so the return message 'moments later' and Watson's 'heard and understood' rest on search summaries of the Library's pages. For the card: name no room in the Capitol for Morse, give no day for the bulb test (the Park Service calls October 21 false), and do not say that Morgan saved the trapped workers (all of them died). facts.md F34 repeats 'two by one account, eight by another' without saying that the living were rescuers."
+}

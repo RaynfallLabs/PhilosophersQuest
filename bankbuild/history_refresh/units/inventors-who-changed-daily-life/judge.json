@@ -1,0 +1,79 @@
+{
+ "unit": "inventors-who-changed-daily-life",
+ "questions": {
+  "d1a9a9d215": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The invention is never named. The stem says 'Morse's machine', and the context uses the word 'telegraph' only for the British rival, so a kid can finish the question without learning that Morse made a telegraph.",
+     "fix": "Begin the context: 'Morse's machine was the telegraph. Every letter had its own group of dots and dashes, which people now call Morse code.'"
+    }
+   ]
+  },
+  "cfb7d6601b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Cyrus McCormick, a reaper man, is the weakest of the wrong choices. The real mix-up at this grade is Morse, the other man who sent words down a wire.",
+     "fix": "Swap McCormick for 'Samuel Morse'. (He died in 1872, which no 5th grader will know; the context can say it.)"
+    }
+   ]
+  },
+  "e3924037f8": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "9ced03054f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only one of its kind. The three wrong choices are all about light or pictures (lit up the room, showed a moving picture, took a picture); the key is the only one about sound, and the only one that is odd and funny. A kid who has never heard of the phonograph picks it as the surprise the scene is building to.",
+     "fix": "Keep the key and give it rivals that deal in words: 'It wrote down what they said', 'It asked them how they were', 'It let them talk to a man across town', 'It showed them a moving picture'. The context can say that the telephone was Bell's, from the year before."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "'A magazine's office' hides a good name that the source gives.",
+     "fix": "'Thomas Edison walked into the New York office of the magazine Scientific American in December 1877 ...'"
+    }
+   ]
+  },
+  "b9d8961975": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "143d6c696e": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "70c6f5850b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Most 5th graders have not met the word 'cowpeas'.",
+     "fix": "'... to plant sweet potatoes or cowpeas, a kind of bean, some years instead ...'"
+    }
+   ]
+  },
+  "9906b34bb7": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key can be reasoned out. There has been an explosion, and two groups of rescuers have walked in and not come back, so what stopped them was in the air: a drill or a lamp would not have saved them, and the hood 'kept out smoke'. 'A lamp that burned underwater' is a dead choice in any case, since nobody in the story is under water.",
+     "fix": "Hold the explosion back for the context, and give the other dangers of a tunnel under a lake an equal chance: 'Workers were trapped in a tunnel deep under Lake Erie one night in July 1916. Two groups of rescuers went in after them and did not come back. Someone then sent for Garrett Morgan, a Cleveland inventor, in the middle of the night. What had he invented that they needed?' Choices: 'A drill that cut fast through rock', 'A hood that kept out smoke', 'A pump that emptied flooded tunnels', 'A telephone that worked underground'. The context then opens: 'An explosion had filled the tunnel with deadly gas ...' If it still reads as a riddle, key the man instead: tell of the hood and the traffic signal and ask who he was, against Elijah McCoy, Lewis Latimer and Granville Woods."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is covered: the telegraph's dots and dashes, the telephone, the bulb, the phonograph, the airplane, the assembly line, Carver and Morgan. No key is used twice and no date is keyed. Edison has two questions, as the scope asks, on two machines. The stems are honest about who came first (others made bulbs before Edison, Ford did not invent the car). Both twins are fair: cooking e48560ddfe has the assembly line in its stem and cooking 9e86a4f1dd has Carver's advice to the cotton farmers; both are bedrock facts asked from the deed, 'peanut' is kept out of the question, and two is the limit. One thing is thin: the title promises how daily life changed, and only the Ford question shows it. The card should say what a day was like before and after the telegraph, the telephone and the light bulb, and give McCormick's reaper its line."
+}

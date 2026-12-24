@@ -81,3 +81,9 @@ The Purchase and its seller (Q1); Lewis and Clark (Q2); Sacagawea (Q3); York (Q4
 Boone (Q5); the Alamo (Q6); the Oregon Trail (Q7); the forty-niners (Q8); the Pony
 Express and the wire that ended it (Q9). The card should say whose land it was (F5,
 F21) and carry the name Corps of Discovery, San Jacinto and F33.
+
+## Added at the revision (2026-12-24)
+F43. The order of owners, set right (F4 starts too late): France held Louisiana first, gave the land west of the Mississippi to Spain in 1762 (Treaty of Fontainebleau), and got it back by the treaty of October 1, 1800. https://en.wikipedia.org/wiki/Louisiana_(New_France) ; https://en.wikipedia.org/wiki/Louisiana_Purchase
+F44. York, corrected (F15, F17): he was allowed to use a rifle, which slaves ordinarily were not, and the journals often mention his hunting (buffalo, deer, geese). That he stood guard rests on Grokipedia alone: do not use it. Clark refused to free him and held him for at least five more years. Clark said in 1832 that he had freed him, but no document confirms it, and the historian Darrell Millner thinks it more likely that he never did: do not say that York was freed. https://en.wikipedia.org/wiki/York_(explorer) ; https://www.nps.gov/articles/000/york-after-the-expedition.htm
+F45. Wrong choice for Sacagawea: Kateri Tekakwitha (1656 to 1680), a Mohawk of what is now New York, who became the first Native American saint of the Catholic Church (2012). https://grokipedia.com/page/Kateri_Tekakwitha
+F46. Wrong choices for the trail: most travelers walked beside the wagons and "only rode in wagons when too ill or tired to walk" (BLM). Oxen, and less often mules, pulled the wagons; no page read says that most people rode horses or mules. https://www.blm.gov/learn/interpretive-centers/national-historic-oregon-trail-interpretive-center/explore/wagons ; https://www.nps.gov/places/reconstructed-oregon-trail-at-whitman-mission.htm

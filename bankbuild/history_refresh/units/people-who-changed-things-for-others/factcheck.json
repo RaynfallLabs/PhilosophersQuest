@@ -1,0 +1,496 @@
+{
+ "unit": "people-who-changed-things-for-others",
+ "questions": {
+  "ffe173e79c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Susan B. Anthony was arrested at her home in Rochester on November 18, 1872, for voting on November 5",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Susan_B._Anthony",
+     "note": "A deputy United States marshal made the arrest; Grokipedia agrees."
+    },
+    {
+     "claim": "She was 52 (born February 15, 1820)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Susan_B._Anthony",
+     "note": ""
+    },
+    {
+     "claim": "She was arrested 'because she had voted for president'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/18281/18281-h/18281-h.htm",
+     "note": "She did vote for president: the inspector testified that she voted the Electoral, Congressional, State and Assembly tickets. But the indictment charges only that she did 'vote for a Representative in the Congress of the United States', so the vote for president was not the stated offence. Fix: 'because she had voted in the election for president' (or 'because she had voted')."
+    },
+    {
+     "claim": "New York law let only men vote",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Susan_B._Anthony",
+     "note": "The trial record also has the objection that New York's constitution did not allow women to vote."
+    },
+    {
+     "claim": "The fine was $100, and the quotation 'I shall never pay a dollar of your unjust penalty' is hers, said to the judge",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/18281/18281-h/18281-h.htm",
+     "note": "Both are in the printed trial record."
+    },
+    {
+     "claim": "She never paid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Susan_B._Anthony",
+     "note": "A marshal found no property to seize; the court let it drop."
+    },
+    {
+     "claim": "Wrong choice Stanton: tried to vote only in 1880, ballot refused, no arrest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elizabeth_Cady_Stanton",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Sojourner Truth, and the context: tried to vote in Michigan on Election Day 1872 and was turned away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sojourner_Truth",
+     "note": "Grokipedia agrees. 'On the same day' means the day of the vote, as the context's first sentence sets it."
+    },
+    {
+     "claim": "Wrong choice Lucretia Mott: not the woman of the 1872 trial, whose defendant is named in the record",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/18281/18281-h/18281-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: fourteen other women of her ward voted too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trial_of_Susan_B._Anthony",
+     "note": "Grokipedia and the National Archives also say 14 others. The 1874 record's preface counts fourteen in all, but the modern count is fifteen."
+    },
+    {
+     "claim": "Context: she spoke for the vote until she died in 1906",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Susan_B._Anthony",
+     "note": "She spoke at her 86th birthday in February 1906 and died on March 13, 1906."
+    }
+   ]
+  },
+  "f28b919bea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the 19th Amendment bars any state from refusing the vote on account of sex",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/amendments-11-27",
+     "note": ""
+    },
+    {
+     "claim": "Harry Burn was the youngest member of Tennessee's legislature",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harry_T._Burn",
+     "note": ""
+    },
+    {
+     "claim": "He changed his mind in August 1920 and his vote decided it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harry_T._Burn",
+     "note": "August 18, 1920. He had voted twice to table the amendment; his 'aye' broke a 48-48 tie."
+    },
+    {
+     "claim": "Tennessee was the thirty-sixth state, and that was enough",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/19th-amendment",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, Black men's vote: that is the 15th Amendment (1870)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/amendments-11-27",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, voting age of eighteen: that is the 26th (1971)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/amendments-11-27",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, liquor: that is the 18th (1919)",
+     "result": "ok",
+     "source": "https://www.archives.gov/founding-docs/amendments-11-27",
+     "note": ""
+    },
+    {
+     "claim": "Context: his mother's letter was in his pocket and told him to vote for it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harry_T._Burn",
+     "note": "In his coat pocket: 'Hurrah and vote for Suffrage and don't keep them in doubt.'"
+    },
+    {
+     "claim": "Context: women could already vote in some states",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/19th-amendment",
+     "note": "Nine western states by 1912, New York in 1917."
+    },
+    {
+     "claim": "Context: Southern states kept most Black women from voting until the 1960s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nineteenth_Amendment_to_the_United_States_Constitution",
+     "note": "Poll taxes, literacy tests and violence until the Voting Rights Act of 1965."
+    }
+   ]
+  },
+  "c6f9538ec6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Clara Barton founded the American Red Cross in 1881",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/American_Red_Cross",
+     "note": "May 21, 1881, in Washington."
+    },
+    {
+     "claim": "She had been a clerk in the Patent Office",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/clara-barton.htm",
+     "note": "From 1854."
+    },
+    {
+     "claim": "She took wagons of bandages, food and lanterns to the battlefields",
+     "result": "ok",
+     "source": "https://www.nps.gov/anti/learn/historyculture/clarabarton.htm",
+     "note": "Bandages, lanterns and food prepared for the wounded at Antietam."
+    },
+    {
+     "claim": "An army surgeon likened her to an angel, and the name 'Angel of the Battlefield' followed",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/clara-barton.htm",
+     "note": "Dr. James Dunn wrote 'the angel of the battlefield': https://www.nps.gov/anti/learn/historyculture/clarabarton.htm"
+    },
+    {
+     "claim": "Wrong choice Florence Nightingale: English, served in the Crimean War",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Dorothea Dix: the asylum reformer, no part in founding the Red Cross",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dorothea_Dix",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Elizabeth Blackwell: the sources name Barton alone as the clerk and founder",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clara_Barton",
+     "note": ""
+    },
+    {
+     "claim": "Context: she learned of the Red Cross in Switzerland after the war",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clara_Barton",
+     "note": "Geneva, autumn 1869."
+    },
+    {
+     "claim": "Context: under her it helped after floods and storms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Clara_Barton",
+     "note": "Johnstown flood 1889, Sea Islands hurricane 1893, Galveston hurricane 1900."
+    },
+    {
+     "claim": "Context: Nightingale was an English nurse of British soldiers in an earlier war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+     "note": "Crimean War, from November 1854."
+    }
+   ]
+  },
+  "69094edaf0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the women were locked up because they were mentally ill",
+     "result": "ok",
+     "source": "https://www.massmoments.org/moment-details/dorothea-dix-begins-her-crusade.html",
+     "note": "Their only 'crime' was mental illness."
+    },
+    {
+     "claim": "March 1841, a jail near Boston, to teach a Sunday school class for the women",
+     "result": "ok",
+     "source": "https://www.massmoments.org/moment-details/dorothea-dix-begins-her-crusade.html",
+     "note": "March 28, 1841, East Cambridge. Grokipedia agrees."
+    },
+    {
+     "claim": "A bare, foul room with no heat",
+     "result": "ok",
+     "source": "https://www.massmoments.org/moment-details/dorothea-dix-begins-her-crusade.html",
+     "note": "'Bare, foul-smelling, unheated'. Wikipedia: cells dark and bare, air stagnant and foul."
+    },
+    {
+     "claim": "Wrong choices (debt, escape from slavery, smallpox): every source gives mental illness and none of these",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dorothea_Dix",
+     "note": "'Had committed no crime' and the sources' plain statement leave one answer."
+    },
+    {
+     "claim": "Context: thirteen hospitals for the mentally ill in 1843",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dorothea_Dix",
+     "note": "13 in 1843, 123 by 1880; Mass Moments agrees."
+    },
+    {
+     "claim": "Context: she visited jails and poorhouses and told lawmakers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dorothea_Dix",
+     "note": ""
+    },
+    {
+     "claim": "Context: she helped to start more than thirty hospitals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dorothea_Dix",
+     "note": "Thirty-two in Wikipedia, Mass Moments and VCU; Grokipedia says over 30 founded or enlarged."
+    }
+   ]
+  },
+  "233e65f5a2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Hull House gave new immigrants help and classes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hull_House",
+     "note": "It 'opened to serve recently arrived European immigrants'."
+    },
+    {
+     "claim": "Addams and Starr moved in in September 1889",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/addams/hullhouse/hullhouse-05.html",
+     "note": "September 18, 1889."
+    },
+    {
+     "claim": "An old mansion between a saloon and an undertaker's",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/addams/hullhouse/hullhouse-05.html",
+     "note": "'Between an undertaking establishment and a saloon.'"
+    },
+    {
+     "claim": "Named for the man who had built it",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/addams/hullhouse/hullhouse-05.html",
+     "note": "Charles J. Hull, 1856."
+    },
+    {
+     "claim": "Wrong choices (old soldiers' home, school for the blind, women's medical college): none is what they made of it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hull_House",
+     "note": "The mansion had once held a home for the aged, before Addams came; that is not the soldiers' home of the choice."
+    },
+    {
+     "claim": "Context: 'Most of the neighbors had just come from countries such as Italy, Germany and Russia'",
+     "result": "uncertain",
+     "source": "https://digital.library.upenn.edu/women/addams/hullhouse/hullhouse-05.html",
+     "note": "The three countries are right, but 'just come' does not fit the Germans: Addams writes of 'the withdrawal of the more prosperous Irish and Germans, and the slow substitution of Russian Jews, Italians, and Greeks'. Fix: 'Most of the neighbors were immigrants from countries such as Italy, Germany and Russia.'"
+    },
+    {
+     "claim": "Context: a kindergarten, English classes and a playground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hull_House",
+     "note": "The playground opened in 1893 (Wikipedia, Hull House)."
+    },
+    {
+     "claim": "Context: baths, since few homes nearby had a bathtub",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/addams/hullhouse/hullhouse-14.html",
+     "note": "Three baths in the basement; 'but three bathtubs' in the third of a square mile in 1892. This is chapter 14, not 13 as the fact sheet says (F22)."
+    },
+    {
+     "claim": "Context: about 2,000 people a week by its second year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hull_House",
+     "note": ""
+    }
+   ]
+  },
+  "3ea4dfd231": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Sullivan spelled w-a-t-e-r into Helen's other hand",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/keller/life/part-I.html",
+     "note": "Keller's own book, chapter 4; Sullivan's letter of April 5, 1887, agrees."
+    },
+    {
+     "claim": "April 1887, Helen six years old",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Helen_Keller",
+     "note": "April 5, 1887; born June 27, 1880."
+    },
+    {
+     "claim": "An illness left her deaf and blind as a baby",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Helen_Keller",
+     "note": "At 19 months."
+    },
+    {
+     "claim": "One hand held in the stream at a pump, after weeks of teaching",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/keller/life/part-I.html",
+     "note": "Sullivan came on March 3, 1887. In Sullivan's letter Helen held her mug under the spout and the water ran over her hand."
+    },
+    {
+     "claim": "Wrong choices (raised dots, throat, drawing): not what happened at the pump",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/keller/life/part-III.html",
+     "note": "Braille and feeling a speaker's throat are real but separate skills: https://en.wikipedia.org/wiki/Helen_Keller"
+    },
+    {
+     "claim": "Context: she understood that everything has a name",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/keller/life/part-I.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: about thirty more words that day",
+     "result": "ok",
+     "source": "https://digital.library.upenn.edu/women/keller/life/part-III.html",
+     "note": "'Thirty new words' in a few hours."
+    },
+    {
+     "claim": "Context: finished college and wrote books",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Helen_Keller",
+     "note": "Radcliffe, 1904; 14 books."
+    },
+    {
+     "claim": "Context: Sullivan stayed almost fifty years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anne_Sullivan",
+     "note": "1887 to her death on October 20, 1936."
+    }
+   ]
+  },
+  "5cc44901e2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Eleanor Roosevelt traveled for the president and reported to him",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/eleanor-roosevelt.htm",
+     "note": ""
+    },
+    {
+     "claim": "She rode down into a coal mine",
+     "result": "ok",
+     "source": "https://www.hmdb.org/m.asp?m=272289",
+     "note": "Willow Grove mine, Ohio, 1935, read in search results only; a 1935 photograph shows her riding a cart into it. Sources differ on April or May, and the stem rightly gives no date."
+    },
+    {
+     "claim": "She visited poor families in the Depression",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eleanor_Roosevelt",
+     "note": "Over 200 inspection tours; Arthurdale's mining families."
+    },
+    {
+     "claim": "After he died she led the United Nations group that wrote down the rights of every person",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eleanor_Roosevelt",
+     "note": "Chair from 1946; the Universal Declaration was adopted on December 10, 1948."
+    },
+    {
+     "claim": "Wrong choice Edith Wilson, and the context: she helped Woodrow Wilson after his stroke of October 1919",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edith_Wilson",
+     "note": "Before the Depression and the United Nations."
+    },
+    {
+     "claim": "Wrong choice Lou Hoover: First Lady 1929 to 1933, died in January 1944, before the United Nations",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lou_Henry_Hoover",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Jacqueline Kennedy: the stem's Depression travels and United Nations post are Eleanor Roosevelt's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eleanor_Roosevelt",
+     "note": ""
+    },
+    {
+     "claim": "Context: called his eyes, ears and legs",
+     "result": "ok",
+     "source": "https://www.nps.gov/people/eleanor-roosevelt.htm",
+     "note": "'The President's eyes, ears and legs.'"
+    },
+    {
+     "claim": "Context: the 1933 cartoon and its caption",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+     "note": "The New Yorker, June 3, 1933: 'For gosh sakes, here comes Mrs. Roosevelt!'"
+    }
+   ]
+  },
+  "2ec2bf1dba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Amelia Earhart, first woman to fly the Atlantic alone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+     "note": ""
+    },
+    {
+     "claim": "From Newfoundland, May 1932, in a bright red plane",
+     "result": "ok",
+     "source": "https://airandspace.si.edu/collection-objects/lockheed-vega-5b-amelia-earhart/nasm_A19670093000",
+     "note": "Harbor Grace, May 20, 1932."
+    },
+    {
+     "claim": "Ice on the wings; flames from a crack in the exhaust",
+     "result": "ok",
+     "source": "https://airandspace.si.edu/collection-objects/lockheed-vega-5b-amelia-earhart/nasm_A19670093000",
+     "note": "A cracked manifold 'spewed flames out the side of the engine cowling'."
+    },
+    {
+     "claim": "About fifteen hours; a farmer's field in Northern Ireland",
+     "result": "ok",
+     "source": "https://airandspace.si.edu/collection-objects/lockheed-vega-5b-amelia-earhart/nasm_A19670093000",
+     "note": "14 hours 56 minutes; Culmore, near Londonderry."
+    },
+    {
+     "claim": "Wrong choice Bessie Coleman: died April 30, 1926",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bessie_Coleman",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Harriet Quimby: died July 1, 1912; she flew the English Channel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harriet_Quimby",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Jacqueline Cochran: first crossed in June 1941",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jacqueline_Cochran",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 1928 two men did the flying",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Amelia_Earhart",
+     "note": "Wilmer Stultz, with Louis Gordon as co-pilot and mechanic. Earhart said that Stultz 'did all the flying'."
+    },
+    {
+     "claim": "Context: quotation 'just baggage, like a sack of potatoes'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+     "note": ""
+    },
+    {
+     "claim": "Context: disappeared over the Pacific in 1937 trying to fly around the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+     "note": "July 2, 1937."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key and no wrong choice failed. Two wordings need a small fix: 'because she had voted for president' (Anthony) and 'had just come' (Hull House context). Fact sheet slip: the bathtub passage of Twenty Years at Hull-House is in chapter 14, not 13. The page for the Willow Grove mine marker was read in search results, not opened."
+}

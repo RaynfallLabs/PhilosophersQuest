@@ -1,0 +1,489 @@
+{
+ "unit": "symbols-songs-and-holidays",
+ "questions": {
+  "9f8da1f6ae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the thirteen stripes stand for the thirteen colonies that became the first states",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flag_of_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Congress resolved on June 14, 1777 that the flag have thirteen stripes, alternate red and white",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "The design has been changed more than twenty times",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+     "note": "Wikipedia counts 26 changes, Grokipedia 27; 'more than twenty' holds for both."
+    },
+    {
+     "claim": "Context: fifteen stripes after Vermont and Kentucky joined (act of 1794, from May 1, 1795); back to thirteen by the act of April 4, 1818, with a star for each new state",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flag_of_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Context: fifty stars today",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Flag_of_the_United_States",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (battles, signers of the Constitution, years of the war): no source gives any of them as the meaning",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+     "note": ""
+    }
+   ]
+  },
+  "4afe9309a8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Memorial Day honors Americans who died in military service",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Memorial_Day",
+     "note": ""
+    },
+    {
+     "claim": "It falls on the last Monday in May",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Memorial_Day",
+     "note": ""
+    },
+    {
+     "claim": "It began in the years after the Civil War and was long called Decoration Day",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/memorial-day-history.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'ever served in uniform' is Veterans Day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Memorial_Day",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'serving in uniform today' is Armed Forces Day, third Saturday in May",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Armed_Forces_Day",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'led the country as president': not what Memorial Day is for",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Memorial_Day",
+     "note": ""
+    },
+    {
+     "claim": "Context: General John Logan's order of May 5, 1868 asked for flowers on the graves of Union dead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Memorial_Day",
+     "note": "The order's own words: 'strewing with flowers or otherwise decorating the graves of comrades who died in defense of their country during the late rebellion'."
+    },
+    {
+     "claim": "Context: Logan's request of 1868 'is where the old name came from'",
+     "result": "uncertain",
+     "source": "https://home.nps.gov/articles/000/john-logan-war-hero-public-servant-founder-of-memorial-day.htm",
+     "note": "The name comes from decorating graves with flowers, but the sentence gives it to Logan's request. The text of his General Order No. 11 never uses the words 'Decoration Day' (https://www.presidency.ucsb.edu/documents/general-order-no-11), and the Park Service says that grave decorating in the South 'evolved into an annual event called Decoration Day', which Logan then 'formalized' in 1868. No source found settles who used the name first. Fix: 'The old name came from decorating soldiers' graves with flowers, and General John Logan asked people everywhere to do it for the Union dead in 1868.'"
+    },
+    {
+     "claim": "Context: the day now honors the dead of all the country's wars; Veterans Day, in November, honors all who served",
+     "result": "ok",
+     "source": "https://www.cem.va.gov/history/Memorial-Day-History.asp",
+     "note": ""
+    }
+   ]
+  },
+  "6886ba9915": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the statue was a gift from the people of France",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Copper sheets were hammered into shape",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Taken apart and packed into 214 crates, carried across the ocean by ship",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Dedicated in New York Harbor on October 28, 1886",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (Great Britain, Germany, Italy): none gave the statue",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Context: Laboulaye 'had the idea in 1865'",
+     "result": "uncertain",
+     "source": "https://www.nps.gov/stli/learn/historyculture/black-statue-of-liberty.htm",
+     "note": "Sources disagree. Grokipedia, Wikipedia's page on Laboulaye and other Park Service pages give 1865. The Park Service's published research report calls the 1865 dinner story 'a legend' that goes back to one source, a fund-raising pamphlet Bartholdi wrote in 1885, and says 'All available evidence points to its conception in 1870 or 1871'; Wikipedia's Statue of Liberty page repeats this. Fix: drop the year: 'Édouard de Laboulaye, a Frenchman who had worked against slavery, had the idea after America's Civil War, and Auguste Bartholdi was the sculptor.' That is true under either date."
+    },
+    {
+     "claim": "Context: Laboulaye worked against slavery (cofounder and president of the French Anti-Slavery Society)",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/abolition.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Auguste Bartholdi was the sculptor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Context: people all over France gave (schoolchildren, ordinary citizens, 181 towns); Americans paid for the pedestal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "note": ""
+    },
+    {
+     "claim": "Context: a broken shackle and chain lie at her feet",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/abolition.htm",
+     "note": ""
+    }
+   ]
+  },
+  "32ecce452a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Emma Lazarus wrote 'The New Colossus' in 1883",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm",
+     "note": ""
+    },
+    {
+     "claim": "She was a New York poet and had helped Russian Jewish refugees before she wrote it (from 1881)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emma_Lazarus",
+     "note": ""
+    },
+    {
+     "claim": "Quotation 'Give me your tired, your poor, / Your huddled masses yearning to breathe free', spoken by the statue",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/colossus.htm",
+     "note": "The words match; the poem has a comma after 'free', where the stem closes its sentence with a period."
+    },
+    {
+     "claim": "The plaque is inside the pedestal today",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm",
+     "note": "The original is in the pedestal; the museum has a replica."
+    },
+    {
+     "claim": "Context: written to help raise money for the pedestal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_New_Colossus",
+     "note": ""
+    },
+    {
+     "claim": "Context: she was Jewish; the refugees were Jews who had fled pogroms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emma_Lazarus",
+     "note": ""
+    },
+    {
+     "claim": "Context: the plaque went up in 1903, sixteen years after her death on November 19, 1887",
+     "result": "ok",
+     "source": "https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Julia Ward Howe: wrote the words of 'Battle Hymn of the Republic', not this poem",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Julia_Ward_Howe",
+     "note": "Born in New York City, but the poem and the refugee work are Lazarus's alone."
+    },
+    {
+     "claim": "Wrong choice Katharine Lee Bates: wrote the words of 'America the Beautiful'; lived in Massachusetts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Katharine_Lee_Bates",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Emily Dickinson: lived in Amherst, Massachusetts; did not write it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emily_Dickinson",
+     "note": ""
+    }
+   ]
+  },
+  "fe615178a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Ellis Island, January 1, 1892 to November 1954",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellis_Island",
+     "note": ""
+    },
+    {
+     "claim": "More than twelve million people came through",
+     "result": "ok",
+     "source": "https://www.statueofliberty.org/ellis-island/overview-history/",
+     "note": ""
+    },
+    {
+     "claim": "Doctors looked newcomers over; inspectors asked name, work and money carried",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ellis_Island",
+     "note": ""
+    },
+    {
+     "claim": "The newcomers were largely from Europe (north and west first, then south and east)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellis_Island",
+     "note": ""
+    },
+    {
+     "claim": "Context: most were let in after a few hours; about two in a hundred were turned away",
+     "result": "ok",
+     "source": "https://www.statueofliberty.org/ellis-island/overview-history/",
+     "note": "Grokipedia: 3 to 5 hours, about 2 percent."
+    },
+    {
+     "claim": "Wrong choice Angel Island and context: San Francisco Bay, 1910 to 1940, chiefly people from across the Pacific",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Angel_Island_Immigration_Station",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Liberty Island: holds the statue; Bedloe's Island until 1956; no immigration station",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liberty_Island",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Coney Island: an amusement ground, not a station",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Coney_Island",
+     "note": ""
+    }
+   ]
+  },
+  "01c6acc709": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: abolitionists first called it the Liberty Bell; the earliest known use is in the Anti-Slavery Record, 1835",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/inde-liberty-bell-anti-slavery-record-1835.htm",
+     "note": "Encyclopedia.com gives 1839 (The Liberator) as the first use; that is a later abolitionist paper, so the key stands either way."
+    },
+    {
+     "claim": "Pennsylvania's Assembly ordered the bell from London in 1751",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liberty_Bell",
+     "note": ""
+    },
+    {
+     "claim": "Inscription wording and capitals, Leviticus 25:10",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liberty_Bell",
+     "note": ""
+    },
+    {
+     "claim": "It hung in the State House and was called the State House Bell",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Liberty_Bell",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (soldiers of the Revolution, signers): the name is not recorded before 1835",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/inde-liberty-bell-anti-slavery-record-1835.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, women marching for the vote: their Justice Bell copy dates from 1915, long after the name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Liberty_Bell",
+     "note": ""
+    },
+    {
+     "claim": "Context: no evidence that it rang on July 4, 1776; the tale comes from George Lippard's story of 1847",
+     "result": "ok",
+     "source": "https://www.nps.gov/inde/learn/historyculture/stories-libertybell.htm",
+     "note": ""
+    }
+   ]
+  },
+  "66c233948e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Samuel Wilson of Troy, New York, was a meat packer who supplied the army in the War of 1812",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_Wilson",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Flagg 'painted an army poster in 1917'",
+     "result": "uncertain",
+     "source": "https://time.com/4725856/uncle-sam-poster-history/",
+     "note": "The army poster is of 1917, but the picture was not painted then: Flagg made it for the cover of Leslie's Weekly of July 6, 1916 ('What Are You Doing for Preparedness?'), and it was adapted for the army poster in 1917 (Time; https://en.wikipedia.org/wiki/James_Montgomery_Flagg: 'Flagg had first created the image for the July 6, 1916, cover'). Fix: 'James Montgomery Flagg's army poster of 1917 showed Uncle Sam pointing straight out above the words \"I Want You.\"'"
+    },
+    {
+     "claim": "Uncle Sam points at the viewer above the words 'I Want You'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/James_Montgomery_Flagg",
+     "note": ""
+    },
+    {
+     "claim": "The name was about a hundred years old in 1917 (first known use 1810)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uncle_Sam",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (letters, uniforms, maps): Wilson was a brickmaker, meat packer and meat inspector; none of the three is recorded",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Wilson",
+     "note": ""
+    },
+    {
+     "claim": "Context: barrels of beef and pork stamped 'U.S.'; soldiers' joke about 'Uncle Sam', his nickname",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samuel_Wilson",
+     "note": "The full stamp was 'E.A.-U.S.', for the contractor Elbert Anderson and the United States; the shortened form is fair for the grade."
+    },
+    {
+     "claim": "Context: Isaac Mayo, a 16-year-old midshipman, wrote 'uncle Sam, as they call him' in his journal on March 24, 1810",
+     "result": "ok",
+     "source": "https://ussconstitutionmuseum.org/collection-items/isaac-mayos-private-journal-at-sea-from-1809-to-1819/",
+     "note": ""
+    },
+    {
+     "claim": "Context: historians doubt the Wilson story, partly because of the 1810 use",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uncle_Sam",
+     "note": ""
+    }
+   ]
+  },
+  "63d166d625": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Roosevelt had refused to shoot a bear tied to a tree (Mississippi, November 14, 1902)",
+     "result": "ok",
+     "source": "https://www.nps.gov/thrb/learn/historyculture/storyofteddybear.htm",
+     "note": ""
+    },
+    {
+     "claim": "Morris and Rose Michtom of Brooklyn; candy shop; 'Teddy's Bear'",
+     "result": "ok",
+     "source": "https://www.nps.gov/thrb/learn/historyculture/storyofteddybear.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'saved a bear cub from a forest fire': that is Smokey Bear, New Mexico, 1950",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smokey_Bear",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'shot the biggest bear in the Rockies' and 'signed a law against hunting bears': no source gives either as the reason for the name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Teddy_bear",
+     "note": ""
+    },
+    {
+     "claim": "Context: his men tied up the bear; he refused as unsporting; the Michtoms saw Berryman's cartoon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Teddy_bear",
+     "note": "He had the hurt bear put down; the context rightly does not say that he set it free."
+    },
+    {
+     "claim": "Context: Mount Rushmore carries Washington, Jefferson, Theodore Roosevelt and Lincoln",
+     "result": "ok",
+     "source": "https://www.nps.gov/moru/learn/historyculture/why-these-four-presidents.htm",
+     "note": ""
+    }
+   ]
+  },
+  "ff447b69eb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Thanksgiving; Lincoln's proclamation of October 3, 1863 after Hale's letter of September 28",
+     "result": "ok",
+     "source": "https://www.nps.gov/liho/learn/historyculture/lincoln-and-thanksgiving.htm",
+     "note": ""
+    },
+    {
+     "claim": "Hale wrote 'Mary Had a Little Lamb' (1830)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb",
+     "note": "The rival claim for John Roulstone rests on one woman's memory in 1876."
+    },
+    {
+     "claim": "Letters to one president after another from 1846; seventeen years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sarah_Josepha_Hale",
+     "note": "Taylor, Fillmore, Pierce, Buchanan, Lincoln; Grokipedia adds Polk."
+    },
+    {
+     "claim": "Context: the last Thursday of November, during the Civil War",
+     "result": "ok",
+     "source": "https://www.archives.gov/legislative/features/thanksgiving",
+     "note": ""
+    },
+    {
+     "claim": "Context: the country has kept the day every year since",
+     "result": "ok",
+     "source": "https://www.nps.gov/liho/learn/historyculture/lincoln-and-thanksgiving.htm",
+     "note": "True of the holiday; the date has been the fourth Thursday since the law of December 26, 1941."
+    },
+    {
+     "claim": "Context: the Pilgrims' feast was more than 200 years earlier (1621)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thanksgiving_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Labor Day: a national holiday in 1894",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Labor_Day",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Mother's Day: set by Congress and Wilson in May 1914",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mother%27s_Day_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Flag Day: proclaimed by Wilson in 1916",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Flag_Day_(United_States)",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine keys are true and every wrong choice is wrong. The three uncertain marks are one phrase each (two contexts, one stem), each with a fix that needs no new fact. The Library of Congress pages on Flagg's poster refused the fetch (403); its 1916 date rests on Time and Wikipedia."
+}

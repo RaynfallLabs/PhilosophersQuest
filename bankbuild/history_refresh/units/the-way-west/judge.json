@@ -1,0 +1,90 @@
+{
+ "unit": "the-way-west",
+ "questions": {
+  "3445424480": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "ab6e25a1e7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stems of 97b6c48225 and 7172412d4e print this key ('Lewis and Clark'; 'William Clark ... and Meriwether Lewis led their party to the Pacific').",
+     "fix": "Sacagawea's stem can do without the names: 'President Jefferson's explorers needed horses to cross the Rocky Mountains in 1805 ...'. York's needs Clark's name; leave it."
+    }
+   ]
+  },
+  "97b6c48225": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Sarah Winnemucca' and 'Nancy Ward' carry English first names, and a 5th grader has met neither, so for most the choice is between Pocahontas and the key.",
+     "fix": "Swap Nancy Ward for 'Kateri Tekakwitha', the Mohawk saint of the 1600s, whose name belongs with the other two (add her to the fact sheet)."
+    }
+   ]
+  },
+  "7172412d4e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'William Clark brought along a man' sounds like an invitation. York had no choice (F15).",
+     "fix": "'William Clark took with him a man whom he held as a slave when he and Meriwether Lewis led their party to the Pacific and back.'"
+    }
+   ]
+  },
+  "854abf47c8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem has no year, so nothing tells a reader that this came before the Revolution and before Lewis and Clark.",
+     "fix": "'About thirty men with axes followed a hunter through the Cumberland Gap in 1775 ...' No wrong choice falls to the year at this grade."
+    }
+   ]
+  },
+  "63512e175d": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "'Where did the 200 make their stand?' asks for a venue after a stem full of drama. The Alamo is the name of the event as well as the place, and every kid should know it, so the key can stand.",
+     "fix": "Ask for the name: 'What was the mission called?', with 'The Alamo', 'San Jacinto', 'Goliad', 'Gonzales'. Or key the cry, which also brings in how it ended: 'Six weeks later Sam Houston's Texans charged his army at San Jacinto. What were they shouting?' with four real war cries: 'Remember the Alamo!', 'Remember the Maine!', 'Remember the Lusitania!', 'Remember Pearl Harbor!'. Goliad must not be a choice there, since they shouted that too."
+    }
+   ]
+  },
+  "36f962429c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two wrong choices are weak. 'On the front seat' cannot be how most of the travelers went, since a wagon has one seat for a driver or two. 'On the bedding inside' is an odd way to say the thing that kids really believe, that the families rode inside the wagon, so the honest mistake is not plainly there to be made.",
+     "fix": "Say the real belief plainly and keep all four the same shape: 'In the wagon, with their things', 'On foot, beside the wagon', 'On horseback, ahead of the wagon', 'On mules, behind the wagon'."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The name every kid should know, the Oregon Trail, is in neither the stem nor the context.",
+     "fix": "In the context: 'The walk along the Oregon Trail took four to six months.'"
+    }
+   ]
+  },
+  "6f060ed52a": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bfddca0c90": {
+   "verdict": "ok",
+   "issues": []
+  }
+ },
+ "unit_notes": "A sound unit: the Purchase, Lewis and Clark, Sacagawea, York, Boone, the Alamo, the trail, the gold seekers and the Pony Express are each asked once, on nine different keys, and the wrong choices are mostly the true mix-ups of this grade (Spain, Crockett for Boone, the railroad for the telegraph). No date is keyed. Nothing repeats geography: its Pony Express stem (T4 c29f3b83f1) gives the dates of the service but not what ended it, and its Alamo question (T1 8687f3157e) keys the city. France is also a key in the-american-revolution, on a different fact. For the card: whose land was bought and crossed, the Oregon Trail by name, and that disease, not attacks, killed most who died on it."
+}

@@ -1,79 +1,79 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "f4e4d4437f": {
+  "b3c4d3118b": {
    "fail": [],
    "warn": [],
-   "info": [
-    "voice: long(55>45)"
-   ],
+   "info": [],
    "flag": [
     "date_key: \"1787\" is an anchor date (keyed once in the whole bank; choices far apart)",
     "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
    ]
   },
-  "8f6a25aaf2": {
+  "21882aeb0c": {
    "fail": [],
    "warn": [
-    "answer_collision: Answer collides with 1 other question(s); top match idx=90 jaccard=1.00"
+    "answer_collision: Answer collides with 1 other question(s); top match idx=91 jaccard=1.00"
    ],
+   "info": [
+    "voice: too_long(76>60)"
+   ],
+   "flag": []
+  },
+  "07f2d02c74": {
+   "fail": [],
+   "warn": [],
    "info": [
     "voice: too_long(66>60)"
    ],
    "flag": []
   },
-  "f7230adab9": {
+  "f971a8124f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(58>45)"
+    "voice: long(48>45)"
    ],
    "flag": []
   },
-  "98ae6562e5": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "cd324650e6": {
+  "ec46f4b38c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(57>45)"
+    "voice: long(54>45)"
    ],
    "flag": []
   },
-  "44651fa697": {
+  "3f4fac4f88": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(55>45)"
+    "voice: long(53>45)"
    ],
    "flag": []
   },
-  "7c6f35af0f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(63>60)"
-   ],
-   "flag": []
-  },
-  "bc06444c7a": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: long(58>45)"
-   ],
-   "flag": []
-  },
-  "7e411ae158": {
+  "d285c26cff": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(62>60)"
+   ],
+   "flag": []
+  },
+  "c7b6311fd0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(61>60)"
+   ],
+   "flag": []
+  },
+  "a392ab20dc": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(66>60)"
    ],
    "flag": []
   }
