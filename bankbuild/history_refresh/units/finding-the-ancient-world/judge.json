@@ -1,0 +1,127 @@
+{
+ "unit": "finding-the-ancient-world",
+ "questions": {
+  "0f294f81c2": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the odd one out: the three wrong choices are all work done with the hands (farm, make tools, build), and many 6th graders know that Stonehenge is older than the Romans.",
+     "fix": "Swap 'Build tombs of stone' for 'Trade with other lands' (check that Britons did so before AD 43; tin is the usual case)."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'Historians say ... they say' is a dry way in, with no person or scene.",
+     "fix": "'Prehistory ended in Egypt about 3100 BC, historians say, but in Britain it went on until the Roman army landed in AD 43, more than 3,000 years later. What had ...?'"
+    }
+   ]
+  },
+  "2cdc211aaf": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It gave the sounds of the signs' could be defended by a student who has read further: scholars got their first sounds from the kings' names on this stone.",
+     "fix": "Replace it with the real mix-up on the writer's own list: 'It gave a list of what each sign means'. Then change 'a picture for each word', which would be close to it, to something such as 'It gave the alphabet of the priests'."
+    }
+   ]
+  },
+  "e49909d269": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the four are dead. 'September 1822' rules out Howard Carter, whom T1 and 148e3b1947 place in 1922, and Heinrich Schliemann, whom c871ccbb73 has digging for Troy in the 1870s (he was a baby in 1822). Only Thomas Young is live.",
+     "fix": "Keep Young and use two more men of that time who were busy with Egypt: 'Giovanni Belzoni', who opened tombs and temples there, and 'Silvestre de Sacy', a French scholar who had tried to read the stone. Check that both were alive in 1822 and add them to facts.md. Do not just cut the year: the unit's other stems would still rule out Carter and Schliemann."
+    }
+   ]
+  },
+  "dff096de3c": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "c871ccbb73": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem works the whole answer out for the player. Nine cities are 'each built on top of the last', the gold was 'near the bottom', and it was 'about 1,000 years too old', so he had gone too deep. 'Stopped just above' contradicts that, and 'a graveyard' contradicts the nine cities. No history is needed.",
+     "fix": "Move the layers, the depth and the age to the context: 'Heinrich Schliemann took an old poem, Homer's Iliad, as his guide to the lost city of Troy. He dug into a hill in Turkey in the 1870s, found gold and announced that it had belonged to Troy's King Priam. Scholars later showed that he was wrong. What had he done?' Key 'Dug right past the Troy he wanted'. Wrong choices: 'Dug in a hill far from the real Troy', 'Dug into the grave of a later king', 'Taken a Roman town for the real Troy'. Open the context with the nine cities and the rule that what lies deeper is usually older."
+    }
+   ]
+  },
+  "148e3b1947": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'For about 3,000 years' rules out two choices by arithmetic. A camp of Roman soldiers would have stood there for less than 2,000 years, and so would a church of early Christians. Any 6th grader who knows when Rome was can see it. Only the statue and the huts are left.",
+     "fix": "Use choices from the right age: 'The statue of a later king', 'The shrine of a desert god', 'The stables of a temple' (check that none stood there). Make the key 'The huts of the tomb builders', since 'ancient' marks it. Or keep the four choices and end 'What had hidden it from robbers all that time?', with no number in the stem."
+    }
+   ]
+  },
+  "5b09415146": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem leads to the key by common sense. The bodies left hollows, and Fiorelli 'found a way to show how those people had looked', so he filled them, as anyone would fill a mold. Only one choice fills them. Drawing by lamplight and measuring with rods are weak, and the famous mix-up, that the shapes are the bodies themselves, is only in the context.",
+     "fix": "Ask what the shapes are and let the mix-up be a choice: 'Visitors to Pompeii see the shapes of people lying just as they were when Mount Vesuvius killed them in AD 79. Giuseppe Fiorelli, who was in charge of the digging, showed the first of these shapes in 1863. What are they?' Key 'Plaster poured into hollows in the ash'. Wrong choices: 'Bodies that the heat turned to stone', 'Statues carved where the dead had lain', 'Bodies dried hard by the hot ash'. The context tells how the hollows came to be there. Check 'showed the first' against F29."
+    }
+   ]
+  },
+  "a2e6341353": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice that belongs to the place. The cave is by the Dead Sea, and the wrong choices come from Greece, Babylon and Rome. T1 also taught that Babylon's laws were cut in stone or pressed in clay, not written on leather. A kid who knows only that the Dead Sea is in the land of the Bible gets it.",
+     "fix": "Use things that could have been hidden there, the common mix-up with the New Testament first: 'The oldest known letters of the apostles', 'The oldest known laws of King Herod', 'The oldest known diary of a Roman soldier'. Check that nothing like them was found in these caves. Do not use letters of a Jewish rebel leader: real ones were found in other caves near the Dead Sea."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The oldest known books' can be read as the books that were written first. The find is the oldest known copies.",
+     "fix": "'The oldest known copies of the Hebrew Bible' would claim whole Bibles, so keep 'books' in the key and say 'copies' in the first line of the context."
+    }
+   ]
+  },
+  "424f3554d9": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Half a million scraps would not fit in a tomb or in jars under a floor, so those two are weak for a careful reader. The library is a strong wrong choice.",
+     "fix": "'In the storerooms of a temple' and 'In the cellars of the tax office' in place of the tomb and the jars, or move the number to the context."
+    },
+    {
+     "axis": "grade",
+     "severity": "low",
+     "what": "No 6th-grade standard names Oxyrhynchus, Grenfell or Hunt. What the find shows, that garbage tells of ordinary people, does belong to the grade, and the names are only setting.",
+     "fix": "'Two English scholars, Bernard Grenfell and Arthur Hunt, ...' would help this reader. Keep Theon's letter."
+    }
+   ]
+  },
+  "7a9704eef6": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Had ended almost 1,900 years before Columbus sailed' makes the reader do a sum to find out when these people lived.",
+     "fix": "'... had built Mexico's first great civilization, which ended about 400 BC. Who were they?'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is touched: prehistory, the Rosetta Stone, Champollion, cuneiform, Troy, how Carter's tomb lay hidden, Pompeii's shapes, the Dead Sea Scrolls, and then Oxyrhynchus and the Olmec. No key is used twice, no plain date is keyed, and nothing repeats T1, which has whose tomb it was, Pompeii by name and hieroglyphs by name. No other bank keys any of these facts. The unit's weakness is its choices: in five of the ten a date, a number, a place or the stem's own story does the player's work, and all five can be mended on the same fact. The first line of the scope, that what lies deeper is usually older, is asked only through Schliemann, where the draft gives it away. After the rewrite it stands in that context, which is right, because it is close to science's rock layers. The unit's stems name Carter, Schliemann, Champollion and Rawlinson, so none of the four makes a good wrong choice in another of its questions. Oxyrhynchus is the furthest from a 6th-grade textbook, and it is the one to give up if the lead wants the room."
+}

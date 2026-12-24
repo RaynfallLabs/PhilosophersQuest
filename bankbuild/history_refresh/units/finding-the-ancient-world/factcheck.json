@@ -1,0 +1,476 @@
+{
+ "unit": "finding-the-ancient-world",
+ "questions": {
+  "0f294f81c2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: prehistory is the time before written records, so it ended when Egyptians began to write",
+     "result": "ok",
+     "source": "https://www.english-heritage.org.uk/learn/story-of-england/prehistory/introduction/",
+     "note": "'Prehistory is the time before written records.'"
+    },
+    {
+     "claim": "Egypt about 3100 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prehistory",
+     "note": "Hieroglyphic writing about 3200-3100 BC; 'about 3100 BC' is inside the range."
+    },
+    {
+     "claim": "Britain: prehistory runs to the Roman invasion of AD 43; more than 3,000 years later",
+     "result": "ok",
+     "source": "https://www.english-heritage.org.uk/learn/story-of-england/prehistory/introduction/",
+     "note": "3100 BC to AD 43 is about 3,140 years."
+    },
+    {
+     "claim": "'Hardly anyone in Britain' wrote before the Romans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_Britain",
+     "note": "No written language of the pre-Roman people is known; late coins carried chieftains' names, so 'hardly anyone' is right."
+    },
+    {
+     "claim": "Wrong choice, farming: Britons farmed from about 4000 BC (context: about 4,000 years before the Romans)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_Britain",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, metal tools: bronze from about 2150 BC, iron from about 750 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_Britain",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, stone tombs: Neolithic long barrows and chamber tombs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prehistoric_Britain",
+     "note": ""
+    }
+   ]
+  },
+  "2cdc211aaf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the same decree in hieroglyphs, demotic and Greek, and scholars could read the Greek",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rosetta_Stone",
+     "note": ""
+    },
+    {
+     "claim": "French soldiers working on an old fort (Fort Julien, Rosetta), July 1799; broken dark slab",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rosetta_Stone",
+     "note": "Sources differ on the exact work; 'working on an old fort' covers them."
+    },
+    {
+     "claim": "No one could read hieroglyphs for more than 1,300 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts",
+     "note": "Last hieroglyphs AD 394, last demotic AD 452: 1,405 and 1,347 years before 1799."
+    },
+    {
+     "claim": "Wrong choices: no list of sounds, no king list, no picture dictionary on the stone; it is one priestly decree",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rosetta_Stone",
+     "note": ""
+    },
+    {
+     "claim": "Context: one order of 196 BC, three times; more than twenty years to work out (1799 to 1822)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rosetta_Stone",
+     "note": ""
+    }
+   ]
+  },
+  "e49909d269": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Champollion, September 1822: some signs for sounds, others for words or ideas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts",
+     "note": ""
+    },
+    {
+     "claim": "As a boy he learned Latin, Greek, Hebrew and Arabic",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion",
+     "note": "School from age 11 to 13: Latin, Greek, Hebrew, Arabic, Syriac, Chaldean."
+    },
+    {
+     "claim": "He dreamed of reading hieroglyphs",
+     "result": "ok",
+     "source": "https://rsc.byu.edu/1820/je-tiens-mon-affaire",
+     "note": "The Fourier visit is doubted, but the draft does not use it; his letter to his parents in 1806 puts the Egyptians first in his heart."
+    },
+    {
+     "claim": "The faint and the cry, told as a story ('The story goes')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts",
+     "note": "'Je tiens mon affaire!' or 'Je tiens l'affaire!' is given in English as 'I've got it!' or 'I've done it!'."
+    },
+    {
+     "claim": "Context: 'The tale of the faint was written down in full more than eighty years later'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts",
+     "note": "Misleading. The cry AND the faint are already in Adolphe Rochas's account of 1856, 34 years after the event, and a nephew, Aime Champollion-Figeac, repeated it a few years later; the brother may have been the source. Hartleben (1906) added only the date, September 14, and the link to Huyot's drawings. Fix: 'The tale of the faint was first printed in 1856, more than thirty years later.' (Correct F13 in facts.md too, and do not carry 'eighty years' into the card.)"
+    },
+    {
+     "claim": "Context: Coptic, language of Egypt's Christians, grew out of ancient Egyptian",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jean-Fran%C3%A7ois_Champollion",
+     "note": ""
+    },
+    {
+     "claim": "Context and wrong choice: Thomas Young read some signs in the king's name Ptolemy, not the script as a whole",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Young_(scientist)",
+     "note": "Young also knew Latin, Greek, Hebrew and Arabic by 14, so the languages alone do not rule him out; September 1822, the discovery and the brother do."
+    },
+    {
+     "claim": "Wrong choices: Schliemann (born 1822) and Carter (born 1874) impossible in 1822",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heinrich_Schliemann",
+     "note": ""
+    }
+   ]
+  },
+  "dff096de3c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Behistun text, in three languages all in cuneiform, helped scholars to read cuneiform",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Behistun_Inscription",
+     "note": "The page adds that 'the Rosetta Stone of cuneiform' overstates it; the draft does not say that."
+    },
+    {
+     "claim": "Darius's deeds, about 520 BC; more than 2,300 years later (1835 to 1847)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Behistun_Inscription",
+     "note": "About 2,354 to 2,366 years."
+    },
+    {
+     "claim": "Henry Rawlinson, a British officer, climbed up to copy it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Henry_Rawlinson,_1st_Baronet",
+     "note": "Officer of the East India Company's army."
+    },
+    {
+     "claim": "He could not reach the highest part; a Kurdish boy did",
+     "result": "ok",
+     "source": "https://www.lindahall.org/about/news/scientist-of-the-day/henry-rawlinson/",
+     "note": "'The Babylonian inscription at the top was inaccessible, at least to Rawlinson.' It sits on an overhanging block beside the relief, above the Elamite text."
+    },
+    {
+     "claim": "The boy hung from ropes and took a paper cast",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/9060DE36551D7123391F7267B616099F/core-reader",
+     "note": "Rawlinson 1851: 'a wild Kurdish boy'; pegs, rope, a ladder as a swinging seat, 'the paper cast of the Babylonian translation'. Autumn 1847. Wet paper: Grokipedia, Behistun Inscription."
+    },
+    {
+     "claim": "Wrong choices: hieroglyphs (Champollion 1822), Phoenician (Barthelemy 1758), Indus script (still unread)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Undeciphered_writing_systems",
+     "note": "Phoenician: https://en.wikipedia.org/wiki/Jean-Jacques_Barth%C3%A9lemy"
+    },
+    {
+     "claim": "Context: Persian first (1846), then Babylonian with other scholars",
+     "result": "ok",
+     "source": "https://inference-review.com/article/the-riddle-of-the-mountain",
+     "note": "The others: Hincks, Oppert, Talbot."
+    }
+   ]
+  },
+  "c871ccbb73": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he dug down through the layers of the likely Homeric city (Troy VI or VII) to Troy II",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heinrich_Schliemann",
+     "note": ""
+    },
+    {
+     "claim": "Used the Iliad as a guide; dug at Hisarlik from 1870",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Heinrich_Schliemann",
+     "note": ""
+    },
+    {
+     "claim": "Nine cities, each built on the ruins of the last",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troy",
+     "note": ""
+    },
+    {
+     "claim": "Gold near the bottom (Troy II), announced as Priam's, 1873",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Priam's_Treasure",
+     "note": ""
+    },
+    {
+     "claim": "About 1,000 years too old",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Heinrich_Schliemann",
+     "note": "Troy II about 2500-2300 BC against about 1300-1180 BC: 'more than a thousand years'; 'about 1,000' stands."
+    },
+    {
+     "claim": "Wrong choices: the hill is accepted as Troy; he went below, not short of, the later city; it is a city mound, not a graveyard",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troy",
+     "note": ""
+    },
+    {
+     "claim": "Context: Frank Calvert owned part of the hill and told him to dig there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frank_Calvert",
+     "note": "Grokipedia says 'adjacent' land; the Calvert page says the family farm took in part of the mound, about half of it."
+    },
+    {
+     "claim": "Context: great trench through the later cities; deeper is usually older",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Troy",
+     "note": ""
+    }
+   ]
+  },
+  "148e3b1947": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the first step lay beneath the remains of ancient workmen's huts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Discovery_of_the_tomb_of_Tutankhamun",
+     "note": ""
+    },
+    {
+     "claim": "Years of search with little found; Carnarvon paid and agreed to one last season",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
+     "note": "From 1917 for Carnarvon in the valley."
+    },
+    {
+     "claim": "November 1922; first of sixteen steps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
+     "note": "November 4, 1922; 'It originally consisted of sixteen steps.'"
+    },
+    {
+     "claim": "Covered for about 3,000 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/KV9",
+     "note": "Huts of the time of Ramesses VI (about 1140 BC) to 1922: about 3,060 years."
+    },
+    {
+     "claim": "Wrong choices: no later king's statue, Roman camp or church stood over the steps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
+     "note": ""
+    },
+    {
+     "claim": "Context: huts of the workmen on Ramesses VI's tomb; huts and rubble hid the entrance",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/KV9",
+     "note": "Begun for Ramesses V and taken over by Ramesses VI; the simplification is fair, and Carter's own notes say the same. Flood debris helped to bury it too."
+    },
+    {
+     "claim": "Context: robbed twice soon after the burial, not again once the huts and rubble covered it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
+     "note": ""
+    }
+   ]
+  },
+  "5b09415146": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: hollows filled with plaster, Fiorelli, 1863",
+     "result": "ok",
+     "source": "https://the-past.com/review/museum/the-plaster-casts-of-pompeii/",
+     "note": ""
+    },
+    {
+     "claim": "Stem: ash 'buried the people of Pompeii in AD 79'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Pompeii",
+     "note": "Reads as if the whole town died. Most of the 10,000 or more people got away in the first hours; about 1,150 to 1,300 bodies have been found. Fix: 'Ash from Mount Vesuvius buried more than 1,000 people at Pompeii in AD 79 and set hard around them.'"
+    },
+    {
+     "claim": "Bodies rotted and left hollows with bones inside",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/1F0C97208BF820BFAAF58C5BC3018A68",
+     "note": "True of the hollows. Scans in 2015 showed that bones were often taken out before casting, so a card must not say that every cast holds a skeleton."
+    },
+    {
+     "claim": "Fiorelli in charge of the digging in 1863",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giuseppe_Fiorelli",
+     "note": "Director 1860-75."
+    },
+    {
+     "claim": "Wrong choices (drawn, cut out in blocks, measured): not his method",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Giuseppe_Fiorelli",
+     "note": ""
+    },
+    {
+     "claim": "Context: more than 100 casts; one of a dog",
+     "result": "ok",
+     "source": "https://archaeology.org/issues/200-1601/features/3963-pompeii-casts-family-history",
+     "note": "103 or 104 counts human victims; the dog (1874) is extra. Tidier: 'More than 100 people have been cast at Pompeii, and a dog too.'"
+    }
+   ]
+  },
+  "a2e6341353": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: oldest known copies of books of the Hebrew Bible",
+     "result": "ok",
+     "source": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
+     "note": ""
+    },
+    {
+     "claim": "Shepherd, stray goat, stone, breaking jar, 1947, told as the usual story",
+     "result": "ok",
+     "source": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication",
+     "note": "Other accounts date it from November 1946 to February 1947; 'as the story is usually told' covers it."
+    },
+    {
+     "claim": "Leather scrolls wrapped in linen; hundreds more in caves nearby",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dead_Sea_Scrolls",
+     "note": "Ten more caves; 900 to 1,000 manuscripts in all."
+    },
+    {
+     "claim": "Wrong choices: no Greek plays, Babylonian laws or Roman maps among them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 1,000 years older than the copies known before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Isaiah_Scroll",
+     "note": "The older Nash Papyrus is a single sheet, not a copy of a book."
+    },
+    {
+     "claim": "Context: whole Book of Isaiah, most differences small",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Isaiah_Scroll",
+     "note": "All 66 chapters, a few small damaged spots; more than 2,600 variants, most minor."
+    },
+    {
+     "claim": "Context: every book but Esther",
+     "result": "ok",
+     "source": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
+     "note": "Ezra-Nehemiah counts as one book in the Hebrew Bible."
+    }
+   ]
+  },
+  "424f3554d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the town's garbage dumps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oxyrhynchus",
+     "note": ""
+    },
+    {
+     "claim": "Grenfell and Hunt, winter of 1896, for ten years or so",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oxyrhynchus",
+     "note": "1896 to 1907, six seasons."
+    },
+    {
+     "claim": "About half a million scraps",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oxyrhynchus",
+     "note": ""
+    },
+    {
+     "claim": "Tax bills and lost lines by great poets",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oxyrhynchus",
+     "note": "Tax papers: https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri . Sappho: P. Oxy. 1787."
+    },
+    {
+     "claim": "Theon's letter scolds his father for going to the city without him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Papyrus_Oxyrhynchus_119",
+     "note": "'It was a fine thing of you not to take me with you to the city!'"
+    },
+    {
+     "claim": "Wrong choices: not a library, a scribe's tomb or a temple floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Oxyrhynchus",
+     "note": ""
+    },
+    {
+     "claim": "Context: heaps up to thirty feet deep; thrown out for hundreds of years",
+     "result": "ok",
+     "source": "https://oxyrhynchus.web.ox.ac.uk/waste-paper-city",
+     "note": "Oxford: 'heaped thirty feet deep' (read in a search extract). Parsons says twenty feet, Grokipedia four to nine meters; 'up to' is right."
+    },
+    {
+     "claim": "Context: hardly any rain",
+     "result": "ok",
+     "source": "https://the-past.com/ancient-egypt/150/feature/the-oxyrhynchus-papyri-from-ancient-trash-to-historical-treasure/",
+     "note": ""
+    }
+   ]
+  },
+  "7a9704eef6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Olmec carved the head at Tres Zapotes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olmecs",
+     "note": ""
+    },
+    {
+     "claim": "Farm worker clearing forest for a field, 1850s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olmecs",
+     "note": "'late 1850s'; Melgar says a few years before 1862."
+    },
+    {
+     "claim": "Bottom of a great iron kettle, upside down",
+     "result": "ok",
+     "source": "https://mexicounexplained.com/?p=1102",
+     "note": "Melgar's report of 1869 in translation; a popular page is the only place found with the full quote."
+    },
+    {
+     "claim": "Mexico's first great civilization; ended almost 1,900 years before Columbus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olmecs",
+     "note": "About 400 BC to 1492 is 1,891 years."
+    },
+    {
+     "claim": "Wrong choices: Maya Classic AD 250-900, Toltec about AD 900-1200, Tenochtitlan 1325",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mesoamerican_chronology",
+     "note": "The Maya were neither first nor gone 1,900 years before Columbus."
+    },
+    {
+     "claim": "Context: about 1200 to 400 BC on the Gulf coast; seventeen heads; portraits of rulers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olmec_colossal_heads",
+     "note": ""
+    },
+    {
+     "claim": "Context: their own name is lost",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Olmecs",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys are true and no wrong choice is defensible. One error (a context sentence on Champollion's faint) and one uncertain (the stem on Pompeii reads as if everyone died). Britannica could not be fetched. Several Wikipedia pages were read only in their first 100,000 characters."
+}

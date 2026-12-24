@@ -1,0 +1,483 @@
+{
+ "unit": "sumer-and-the-first-cities",
+ "questions": {
+  "7cc30d919c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Uruk, tens of thousands of people about 3100 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uruk",
+     "note": "40,000 to 80,000 residents about 3100 BC; Wikipedia says up to 50,000; OpenStax says perhaps fifty thousand."
+    },
+    {
+     "claim": "Probably the largest city on Earth about 3100 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uruk",
+     "note": "'the largest urban area in the world at the time'; the list of largest cities has Uruk at 40,000 to 45,000 and Memphis at about 20,000 to 30,000. 'Probably' is right."
+    },
+    {
+     "claim": "Its people later built a brick wall about six miles long",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uruk",
+     "note": "9 km (5.6 miles) in Wikipedia, put at about 3000 BC; 9 to 10 km in Grokipedia, by the Early Dynastic period. Both are after 3100 BC."
+    },
+    {
+     "claim": "Some of the oldest writing ever found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uruk",
+     "note": "'Eanna during period IVa contains the earliest examples of writing.'"
+    },
+    {
+     "claim": "Wrong choice Ur: largest only about 2030-1980 BC (another list says about 2100 BC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ur",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Babylon: first mentioned as a small town about 2200 BC; largest about 1770-1670 BC and 612-320 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babylon",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice Nineveh: largest for about fifty years until 612 BC",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nineveh",
+     "note": ""
+    },
+    {
+     "claim": "Context: Uruk near the Euphrates, in Sumer, southern Iraq",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uruk",
+     "note": "On an active channel of the river in ancient times."
+    },
+    {
+     "claim": "Context: its potters used a turning wheel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Uruk",
+     "note": "Potter's wheel at Uruk by the 4000s to 3000s BC. The context does not claim that Uruk invented it, which is right: a wheel from Ukraine may be older."
+    },
+    {
+     "claim": "Context: some of the first known pictures of wagons",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wheel",
+     "note": "Uruk pictographs about 3500-3350 BC; the Bronocice pot from Poland is as old. 'Some of the first' is right."
+    }
+   ]
+  },
+  "7960f5071c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a fertile plain (the Gu'edena) and its water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+     "note": "'a contested strip of agricultural land, the Gu'edena'; rivalry 'for fertile land and water'. Grokipedia (Umma): 'competing claims to canal water rights and cultivable land'."
+    },
+    {
+     "claim": "Neighbors, each with its own ruler, army and god",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lagash",
+     "note": "Ningirsu of Lagash, Shara of Umma; Eannatum's phalanx beat Umma's army; separate lines of rulers."
+    },
+    {
+     "claim": "On and off for about 150 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gu-Edin",
+     "note": "'Argument over the territory continued for around 150 years' (citing Flannery and Marcus 2012); the war article calls it intermittent."
+    },
+    {
+     "claim": "The earliest well-recorded war between states",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+     "note": "'the earliest well-documented case of a war between states'."
+    },
+    {
+     "claim": "Wrong choices: gold mine, temple treasure, river harbor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Umma",
+     "note": "None is named as the cause in any source. Lugalzagesi did plunder Lagash's temples at the end, but that was not what the quarrel was about."
+    },
+    {
+     "claim": "Context: hardly any rain fell in Sumer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sumer",
+     "note": "About 100 to 200 mm a year."
+    },
+    {
+     "claim": "Context: 'a field was worth nothing without water from a canal'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Irrigation_in_Mesopotamia",
+     "note": "Too strong: without irrigation, farming was still possible along the banks of the two rivers ('limited to the banks of the two great rivers'). Fix: 'Hardly any rain fell in Sumer, so most fields needed water from a canal.'"
+    },
+    {
+     "claim": "Context: the canal that watered the land was part of the quarrel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gu-Edin",
+     "note": "Mesilim's peace set 'the terms of use of a canal used to irrigate the land'."
+    },
+    {
+     "claim": "Context: each city ruled itself and the land around it, so 'city-states'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sumer",
+     "note": ""
+    }
+   ]
+  },
+  "7ba66b67df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: historians think a shrine for the god stood on top",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ziggurat",
+     "note": "The idea rests on Herodotus and no shrine survives, so 'What do historians think' is the right wording. OpenStax and Grokipedia also put a shrine or cult chamber there."
+    },
+    {
+     "claim": "King Ur-Nammu, Ur, about 2100 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ziggurat",
+     "note": "'Constructed around 2100 BCE under the patronage of King Ur-Nammu.' His son Shulgi finished it; the stem says only that Ur-Nammu ordered it."
+    },
+    {
+     "claim": "Solid mud-brick core faced with baked brick",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur",
+     "note": "'mud brick faced with burnt bricks set in bitumen'."
+    },
+    {
+     "claim": "Long stairs up the front",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ziggurat",
+     "note": "Three monumental staircases on the northeastern face."
+    },
+    {
+     "claim": "Wrong choice, a tomb: no ziggurat of Ur was a tomb",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ziggurat",
+     "note": "No source calls it a tomb. Ur's royal graves are in a separate cemetery."
+    },
+    {
+     "claim": "Wrong choices: throne, beacon for ships",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ziggurat",
+     "note": "No source found gives either use (a search for a beacon found nothing)."
+    },
+    {
+     "claim": "Context: Nanna the moon god; priests climbed it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ziggurat",
+     "note": "'Only priests were permitted on the ziggurat'; Nanna was the patron god of Ur."
+    },
+    {
+     "claim": "Context: part of Ur's ziggurat still stands in Iraq",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur",
+     "note": "The Sumerian lower part survives; the facade and stairs were rebuilt in modern times."
+    }
+   ]
+  },
+  "e5b096e48b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: counts of grain and sheep",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+     "note": "About 85 in 100 are accounts (grain, livestock, beer, workers); about 15 in 100 are word lists. Grokipedia (Uruk): 'allocations of barley, sheep, and labor'. A fair short form."
+    },
+    {
+     "claim": "About 5,000 tablets, most from one city",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+     "note": "'around 5,000 clay tablets'; about 5,060 listed for Uruk and about 700 from other sites."
+    },
+    {
+     "claim": "More than 5,000 years ago, when writing was new",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+     "note": "About 3350-3000 BC."
+    },
+    {
+     "claim": "Wrong choices: prayers, tales, laws",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Proto-cuneiform",
+     "note": "No literary, religious or legal text is named among them. OpenStax says 'early cuneiform' recorded laws and religious tracts, but that is cuneiform in general, centuries later."
+    },
+    {
+     "claim": "Context: stories came centuries later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cuneiform",
+     "note": "Simple narratives about 2500 BC."
+    },
+    {
+     "claim": "Context: Kushim on a tablet of about three years of barley",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kushim_(Uruk_period)",
+     "note": "37 months; 28,086 or 29,086 measures (the context gives no figure, which is safe)."
+    },
+    {
+     "claim": "Context: a man or a job title; one of the first names ever written",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Kushim_(Uruk_period)",
+     "note": "Person, office or institution is unsettled and the context hedges it. No source states Kushim's sex, so 'a person and not a job title' would be a little safer than 'a man' (optional)."
+    }
+   ]
+  },
+  "8030b1d0d9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: give the teacher dinner and presents",
+     "result": "ok",
+     "source": "https://archive.org/stream/Kramer1956HistoryBeginsAtSumer/Kramer_1956_History_Begins_at_Sumer_djvu.txt",
+     "note": "Kramer: the boy suggests that his father invite the teacher home and win him over with presents; the father 'wined and dined him'."
+    },
+    {
+     "claim": "The story is about 4,000 years old",
+     "result": "ok",
+     "source": "https://archive.org/stream/Kramer1956HistoryBeginsAtSumer/Kramer_1956_History_Begins_at_Sumer_djvu.txt",
+     "note": "Composed about 2000 BC."
+    },
+    {
+     "claim": "Tablet house, a school for scribes",
+     "result": "ok",
+     "source": "https://archive.org/stream/Kramer1956HistoryBeginsAtSumer/Kramer_1956_History_Begins_at_Sumer_djvu.txt",
+     "note": "Kramer uses 'tablet-house'. Wikipedia prefers 'house where tablets are passed out' for edubba; the common translation is fine for this grade."
+    },
+    {
+     "claim": "Caned in one day for talking, standing up, going out and bad handwriting",
+     "result": "ok",
+     "source": "https://cyh.rrchnm.org/primary-sources/408.html",
+     "note": "All four are in the text ('Your hand is not good'), with several other canings."
+    },
+    {
+     "claim": "Wrong choices: extra lessons, report to the king, beg for a second chance",
+     "result": "ok",
+     "source": "https://cyh.rrchnm.org/primary-sources/408.html",
+     "note": "None is in the text."
+    },
+    {
+     "claim": "Context: food, wine, new clothes and a ring",
+     "result": "ok",
+     "source": "https://cyh.rrchnm.org/primary-sources/408.html",
+     "note": "Date-wine, a new garment, a gift and a band or ring are in the text. Food for the teacher is not in the surviving lines, but Kramer's 'wined and dined' and the site's annotation give it."
+    },
+    {
+     "claim": "Context: 'the teacher said that the boy would be the best of all the pupils'",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/Kramer1956HistoryBeginsAtSumer/Kramer_1956_History_Begins_at_Sumer_djvu.txt",
+     "note": "The teacher makes a wish, not a forecast: 'may you rank the highest of the schoolboys'. Fix: 'and the teacher wished him the highest place among all the pupils'."
+    },
+    {
+     "claim": "Context: pupils spent years copying hundreds of signs",
+     "result": "ok",
+     "source": "https://archive.org/stream/Kramer1956HistoryBeginsAtSumer/Kramer_1956_History_Begins_at_Sumer_djvu.txt",
+     "note": "'devoted many years to his studies', from early youth to young manhood; the script had about 600 signs or more (https://en.wikipedia.org/wiki/Cuneiform)."
+    }
+   ]
+  },
+  "ffd9f66b2f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sumerians counted in sixties",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sexagesimal",
+     "note": "'originated with the ancient Sumerians in the 3rd millennium BC'. Ten was a step inside the system, but ten is not among the choices."
+    },
+    {
+     "claim": "Egyptians counted in tens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Decimal",
+     "note": "'Egyptian hieroglyphs ... used a purely decimal system.'"
+    },
+    {
+     "claim": "Star-watchers in Babylon, then Greece, kept using it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sexagesimal",
+     "note": "Babylonian astronomers, Hipparchus, Ptolemy's Almagest."
+    },
+    {
+     "claim": "Wrong choice, in twelves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Duodecimal",
+     "note": "The page says that the Sumerians used sixty. That sixty grew from twelve finger joints times five is only a theory. Twelves are on a clock, but the stem asks how the Sumerians counted."
+    },
+    {
+     "claim": "Wrong choices, twenties and twenty-fours",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hour",
+     "note": "Neither was a Sumerian count; the 24 hours come from Egypt and the Greeks."
+    },
+    {
+     "claim": "Context: astronomers split the hour into 60 minutes and the minute into 60 seconds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hour",
+     "note": "'Medieval astronomers such as al-Biruni and Sacrobosco', from Babylonian astronomy. The context rightly does not say that the Sumerians did it."
+    },
+    {
+     "claim": "Context: 360 degrees is six sixties",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sexagesimal",
+     "note": "'360 (six sixties) in a circle'."
+    },
+    {
+     "claim": "Context: the Egyptians divided the night into twelve parts and then the day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hour",
+     "note": "The night first; 'the later division of the day into 12 hours'."
+    }
+   ]
+  },
+  "7462a11aae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Gilgamesh, king of Uruk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+     "note": ""
+    },
+    {
+     "claim": "Lost his friend, feared death, sought eternal life, failed, came home to the walls",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epic_of_Gilgamesh",
+     "note": "All in the epic: 'I fear death, and now roam the wilderness'; the serpent takes the plant; the walls and their brickwork at the end."
+    },
+    {
+     "claim": "One of the oldest long stories in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+     "note": "'the world's oldest surviving example of narrative literature'; 'one of the oldest' is safe."
+    },
+    {
+     "claim": "Wrong choices: Sargon of Akkad, Hammurabi of Babylon, Ashurbanipal of Assyria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hammurabi",
+     "note": "None was the hero of this poem and none ruled from Uruk (Ashurbanipal's capital was Nineveh, where a copy was kept)."
+    },
+    {
+     "claim": "Context: most historians think he was a real king",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gilgamesh",
+     "note": "'Most historians agree that Gilgamesh was a historical king of the Sumerian city-state of Uruk.' Grokipedia says that scholars debate it; the hedge 'most' fits."
+    },
+    {
+     "claim": "Context: poems written down by about 2100 BC",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epic_of_Gilgamesh",
+     "note": "'approximately 2100 BCE', under the Third Dynasty of Ur."
+    }
+   ]
+  },
+  "0748c2e44f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Sargon of Akkad",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sargon_of_Akkad",
+     "note": ""
+    },
+    {
+     "claim": "Defeated the king of Uruk about 2300 BC and led him to a temple gate in a neck stock",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sargon_of_Akkad",
+     "note": "'captured Lugal-zage-si, king of Uruk ... led him off to the gate of the god Enlil in a neck stock'; 'occurred around 2300 BC'."
+    },
+    {
+     "claim": "Took the other cities of Sumer one by one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sargon_of_Akkad",
+     "note": "Ur, Eninmar, Lagash and Umma, in this campaign or later ones."
+    },
+    {
+     "claim": "Stem: 'until he ruled from the Persian Gulf to Syria'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sargon_of_Akkad",
+     "note": "Sargon's own inscriptions claim it (the god Dagan 'gave' him Mari and Ebla), but the page says that he did not make Syria part of his kingdom and that lasting control came under his successors. Grokipedia also says that scholars debate how much was direct rule. Fix: 'until he claimed to rule from the Persian Gulf to Syria'."
+    },
+    {
+     "claim": "Many historians call it the first empire",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+     "note": "'often seen as the first empire in world history'; OpenStax: 'the first-known empire'."
+    },
+    {
+     "claim": "Wrong choices: Hammurabi (about 1792-1750 BC), Ashurbanipal (669-631 BC), Cyrus (took Babylon in 539 BC)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+     "note": "All ruled centuries after 2300 BC: Hammurabi about 500 years, the others more than 1,600."
+    },
+    {
+     "claim": "Context: his family held them for about 150 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sargon_of_Akkad",
+     "note": "'ending Sargon's lineage after roughly 150 years'. Sargon to Shar-kali-sharri is 2334-2193 BC; the last two kings, to 2154, were probably not of his family."
+    },
+    {
+     "claim": "Context: the ruins of Akkad have never been found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+     "note": "'still unknown'."
+    }
+   ]
+  },
+  "87896f6748": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: often called the first author known by name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Enheduanna",
+     "note": "'celebrated as the earliest known named author in world history'; Grokipedia and Archaeology magazine agree."
+    },
+    {
+     "claim": "Sargon's daughter, made high priestess of the moon god at Ur by her father, about 2300 BC",
+     "result": "ok",
+     "source": "https://archaeology.org/issues/november-december-2022/features/akkadians-enheduanna-poet-politician/",
+     "note": "Sargon named her. Wikipedia's page on her adds 'or one of her brothers'; its page on Ur, and Grokipedia, say Sargon."
+    },
+    {
+     "claim": "Rebels are said to have driven her out; she came back",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/history/article/enheduanna-princess-first-author",
+     "note": "Lugal-Ane drove her out; she 'returns triumphant' in the poem. 'Are said to' is the right hedge."
+    },
+    {
+     "claim": "A carved stone disk still shows her at a ceremony",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Enheduanna",
+     "note": "Alabaster disk found at Ur in 1927, a ritual scene, now in the Penn Museum."
+    },
+    {
+     "claim": "Wrong choices: queen ruling alone, first doctor, first woman to lead an army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Enheduanna",
+     "note": "She was a priestess: no source makes her a ruler, a doctor or a commander."
+    },
+    {
+     "claim": "Context: her name stands in the temple hymns and in a poem of her exile and return",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Enheduanna",
+     "note": "'The compiler of the tablets (is) Enheduanna'; the Exaltation of Inanna."
+    },
+    {
+     "claim": "Context: 'The copies we have were made about 500 years later'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Enheduanna",
+     "note": "Not true of all. The 'vast majority' are Old Babylonian (1700s BC, about 500 years later), but a copy of a hymn to Nanna that names her is from the Ur III period (21st century BC, about 200 years later), and Grokipedia says that one manuscript of the Temple Hymns is from Ur III too; the latest copy is from the 1300s BC (National Geographic). Fix: 'Most of the copies we have were made about 500 years later'."
+    },
+    {
+     "claim": "Context: some scholars doubt that she wrote them all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Enheduanna",
+     "note": "Civil, Black and Delnero doubt it; Hallo sees little reason to."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key is true and no wrong choice is defensible. The one error and the three uncertain points are single phrases (three in contexts, one in the Sargon stem), each with a fix. Britannica could not be opened; the Morgan Library, Smarthistory, the Penn Museum page and World History Encyclopedia refused the fetch, so none of them is cited. fact sheet F29 already says 'nearly all' of Enheduanna's copies; the context dropped it."
+}

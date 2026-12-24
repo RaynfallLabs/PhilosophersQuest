@@ -151,3 +151,8 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   should know; mark each as a twin of the philosophy stem that gives it.
 - `jamestown-and-plymouth`: add the tenth question the judge drafted, why the Pilgrims came
   (to worship God in their own way): a core fact. Take it out of the Mayflower stem then.
+- `symbols-songs-and-holidays`: the Statue of Liberty as France's gift stays, as a twin of
+  geography's (a core fact). Add a tenth question so that the title's "songs" is true:
+  "Yankee Doodle" (British soldiers sang it to mock the colonists, who took it for their own
+  and played it at their victories): source it, and key what the British had meant by it or
+  what the Americans did with it. Mount Rushmore's four and the eagle go in the card.

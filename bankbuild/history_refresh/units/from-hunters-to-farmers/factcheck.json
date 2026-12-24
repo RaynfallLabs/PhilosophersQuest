@@ -1,0 +1,453 @@
+{
+ "unit": "from-hunters-to-farmers",
+ "questions": {
+  "2957d41444": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "People like us (Homo sapiens) have lived about 300,000 years",
+     "result": "ok",
+     "source": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+     "note": ""
+    },
+    {
+     "claim": "Key: farming at about 11,000 to 12,000 years old falls at about 11:02 to 11:07 at night on a one-day clock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Neolithic_Revolution",
+     "note": "Arithmetic checked: 12,000/300,000 of 24 hours is 58 minutes. Smithsonian also says 'within just the past 12,000 years'."
+    },
+    {
+     "claim": "Wrong choices (6 a.m., noon, 6 p.m. = 225,000, 150,000 and 75,000 years ago) are far too early",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
+     "note": "Even the small trial planting claimed at Ohalo II, about 23,000 years ago, falls after 10 at night, so eleven is still the nearest choice."
+    },
+    {
+     "claim": "Context: for nearly all the human story people hunted and gathered, and most were nomads",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hunter-gatherer",
+     "note": "'At least 90 percent of human history'; 'fully or semi-nomadic'."
+    },
+    {
+     "claim": "Context: every farm, town and city belongs to the last hour",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Neolithic_Revolution",
+     "note": ""
+    }
+   ]
+  },
+  "34a41ddec8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the hand axe, flaked on both faces to a point and sharp edges",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hand_axe",
+     "note": ""
+    },
+    {
+     "claim": "Good for cutting up animals",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hand_axe",
+     "note": "Wear on the Boxgrove hand axes: 'primarily if not exclusively used for animal butchery'."
+    },
+    {
+     "claim": "Made for more than a million years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hand_axe",
+     "note": "About 1.7 million to between 250,000 and 100,000 years ago."
+    },
+    {
+     "claim": "'longer than any other tool'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Hand_axe",
+     "note": "Sources disagree. Wikipedia says 'the longest-used tool in human history'; Grokipedia says only 'one of the longest-used tool types'. The Smithsonian (humanorigins.si.edu, early-stone-age-tools) dates hammerstones and sharp flakes from at least 2.6 million years ago and says the basic toolkit went on being made beside the hand axe, which would make those simpler tools older and longer-lived. Fix: 'longer than almost any other tool', or drop the phrase; 'for more than a million years' is enough to fix the key."
+    },
+    {
+     "claim": "Wrong choices: arrowhead, sickle blade, spear point were not made for a million years by early humans",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arrowhead",
+     "note": "Oldest known arrowheads about 74,000 years old (Ethiopia)."
+    },
+    {
+     "claim": "Context: first hand axes about 1.7 million years old",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hand_axe",
+     "note": "Olduvai Gorge, about 1.7 million; Smithsonian 1.76 million; Wikipedia 1.6 million."
+    },
+    {
+     "claim": "Context: gripped in the palm, no handle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hand_axe",
+     "note": "'Handheld use without hafting'; Wikipedia: few specimens show any hafting."
+    },
+    {
+     "claim": "Context: arrowheads came more than a million and a half years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arrowhead",
+     "note": "1.7 million less 74,000 is about 1.63 million."
+    }
+   ]
+  },
+  "bc52c169d3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Chauvet Cave, France: Ice Age paintings of lions, rhinos and horses",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chauvet_Cave",
+     "note": ""
+    },
+    {
+     "claim": "They drew no whole person",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chauvet_Cave",
+     "note": "'No paintings of complete human figures'; only partial female figures."
+    },
+    {
+     "claim": "Key: paint blown around a real hand",
+     "result": "ok",
+     "source": "https://artsandculture.google.com/asset/negative-hand-chauvet-cave/iAGJ4OszqSAbIA?hl=en",
+     "note": "Five negative hands, in the red chambers, made by 'la technique du soufflé'. Wikipedia says the same; France's Ministry of Culture says the paint was spat, which the context allows for."
+    },
+    {
+     "claim": "Red paint around the hand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chauvet_Cave",
+     "note": "Hand prints and stencils in red ochre."
+    },
+    {
+     "claim": "Wrong choices: brushed, pressed with mud, scraped from clay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Chauvet_Cave",
+     "note": "No source gives any of these for the Chauvet stencils. Brushing is recorded for other paintings in the cave, not for the hands."
+    },
+    {
+     "claim": "Context: such hands in Europe, Asia, Australia and South America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hand_stencil",
+     "note": ""
+    }
+   ]
+  },
+  "c081ead5a3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Farmers of the Fertile Crescent were the first to plant wheat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
+     "note": "Emmer and einkorn in the Levant after about 9500 BC."
+    },
+    {
+     "claim": "People in Mexico were growing corn by about 9,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Neolithic_Revolution",
+     "note": "Balsas valley, 'around 9000 years ago'. The oldest direct remains (Xihuatoxtla, Piperno 2009) are about 8,700 years old, so 'about' is needed and is there."
+    },
+    {
+     "claim": "Key: farming in Mexico began on its own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_agriculture",
+     "note": "At least 11 separate centers of origin, Mexico among them."
+    },
+    {
+     "claim": "Wrong choices: brought from Asia, Chinese sailors, Middle Eastern traders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas",
+     "note": "The first Americans were hunter-gatherers who came by 14,000 years ago or earlier; no such sailors or traders are known."
+    },
+    {
+     "claim": "Context: farming began on its own in the Middle East, China, Mexico and the Andes",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Neolithic_Revolution",
+     "note": ""
+    },
+    {
+     "claim": "Context: the first Americans came 'before anyone in the world had planted a field'",
+     "result": "uncertain",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4511808",
+     "note": "Too absolute. Snir and others (2015) argue for a small trial planting of wild cereals at Ohalo II in Israel about 23,000 years ago, which did not last; that is as old as or older than most dates for the first Americans. Fix: 'but they came as hunters, thousands of years before farming began.'"
+    },
+    {
+     "claim": "Context: the change is called the Neolithic Revolution",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Neolithic_Revolution",
+     "note": ""
+    }
+   ]
+  },
+  "5d88e48f58": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a food surplus let some people do other work",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+     "note": "'Crops yielded surpluses that needed storage'; food production freed people for other activities. Grokipedia agrees."
+    },
+    {
+     "claim": "Wrong choice: farming took less time than hunting",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/news/farmers-have-less-leisure-time-than-hunter-gatherers-study-suggests",
+     "note": "Agta who farm work about ten hours a week longer. Sackett's survey (Wikipedia, Hunter-gatherer): about 6.5 hours a day against 8.8."
+    },
+    {
+     "claim": "Wrong choice: metal tools sped up the work",
+     "result": "ok",
+     "source": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/backbone/ra_1_2.html",
+     "note": "Early native copper was 'not very useful for tools', far below flint and obsidian."
+    },
+    {
+     "claim": "Wrong choice: cities sent food to the villages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uruk",
+     "note": "Cities came long after the first farming villages."
+    },
+    {
+     "claim": "Context: grain could be stored",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+     "note": ""
+    },
+    {
+     "claim": "Context: people who farm often work longer hours than people who hunt and gather",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hunter-gatherer",
+     "note": "'Often' and the present tense are right: the evidence is from living peoples, and the Cambridge authors warn against reading it back into prehistory."
+    },
+    {
+     "claim": "Context: metal tools and cities came thousands of years after the first farms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uruk",
+     "note": "True of useful metal tools and of cities. Small beads and an awl of hammered native copper are as old as about 8000 BC, some 1,500 years after the first farms. A stricter wording, if wanted: 'Useful metal tools and cities...'."
+    }
+   ]
+  },
+  "249ecc5cec": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Çatalhöyük, in what is now Turkey, built by farmers about 9,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Çatalhöyük",
+     "note": "About 7400 to 6000 BC; flourished about 7000 BC."
+    },
+    {
+     "claim": "Mud-brick houses packed side by side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+     "note": ""
+    },
+    {
+     "claim": "Key: most families went in down a ladder from the roof",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Çatalhöyük",
+     "note": "Wikipedia adds that some houses had side doors; 'most families' covers that."
+    },
+    {
+     "claim": "Wrong choices: door from the street, gate from the yard, ladder up from the street",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+     "note": "'No footpaths or streets were used between the dwellings.'"
+    },
+    {
+     "claim": "Context: 'Çatalhöyük had no streets'",
+     "result": "uncertain",
+     "source": "https://www.cambridge.org/core/journals/antiquity/article/surfaces-and-streets-phytoliths-micromorphology-and-changing-use-of-space-at-neolithic-catalhoyuk-turkey/79338936E3D2FCA971ED2779B438429E",
+     "note": "True of the early centuries, which the stem is about, but not of the whole life of the town: this Antiquity study finds streets or courtyards rare or absent early on and present in the later phases. Grokipedia and Wikipedia say 'no streets' without the limit. Fix: 'In those days Çatalhöyük had no streets.'"
+    },
+    {
+     "claim": "Context: people walked over the rooftops and climbed down through a hole",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+     "note": "'The rooftops were effectively streets.'"
+    },
+    {
+     "claim": "Context: most of the dead were buried under the floors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Çatalhöyük",
+     "note": "About 90% of burials."
+    }
+   ]
+  },
+  "74fab4a088": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hikers found the frozen man in the Alps in 1991",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ötzi",
+     "note": "Helmut and Erika Simon, September 19, 1991."
+    },
+    {
+     "claim": "He died more than 5,000 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ötzi",
+     "note": "3350 to 3105 BC."
+    },
+    {
+     "claim": "He had an axe with a copper blade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ötzi",
+     "note": "99.7% pure."
+    },
+    {
+     "claim": "Scientists thought at first that a winter storm killed him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
+     "note": "'Initially believed that Ötzi died from exposure during a winter storm'. The museum in Bolzano says 'an accident in the mountains', which does not conflict."
+    },
+    {
+     "claim": "Key: ten years later (2001) an X-ray showed an arrowhead in his shoulder",
+     "result": "ok",
+     "source": "https://www.iceman.it/en/the-mummy/",
+     "note": "A flint arrowhead in the left shoulder."
+    },
+    {
+     "claim": "Wrong choices: fishbone in throat, bear's tooth in neck, spear tip in leg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
+     "note": "None is among his recorded injuries (shoulder, head, hand, wrists, chest, old rib and nose fractures)."
+    },
+    {
+     "claim": "Context: shot from behind and bled to death",
+     "result": "ok",
+     "source": "https://www.iceman.it/en/the-mummy/",
+     "note": "Entry wound in the back; the subclavian artery was cut. A head injury at about the same time may have played a part."
+    },
+    {
+     "claim": "Context: high in the mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
+     "note": "Found at about 3,210 meters; most researchers hold that he died there. A 2010 paper argued otherwise."
+    },
+    {
+     "claim": "Context: metal beginning while arrowheads were still stone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%96tzi",
+     "note": "Copper axe and flint-tipped arrows in one kit."
+    }
+   ]
+  },
+  "00dd6620ea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Stukeley measured Stonehenge in the 1720s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Stukeley",
+     "note": "Visits from 1719 to 1724, 'undertaking fieldwork to determine their dimensions'."
+    },
+    {
+     "claim": "He told readers that the Druids built it as a temple",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stonehenge",
+     "note": "His book of 1740: 'Stonehenge: A Temple Restor'd to the British Druids'."
+    },
+    {
+     "claim": "Many people believed him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Theories_about_Stonehenge",
+     "note": "He 'greatly popularised' the idea, 'perhaps the most popular' of the theories."
+    },
+    {
+     "claim": "Druids as priests of ancient Britain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Druid",
+     "note": "Also of Gaul; true as stated."
+    },
+    {
+     "claim": "Key: early farmers of Britain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge",
+     "note": "Neolithic farmers descended mainly from Early European Farmers. English Heritage: people in Britain had been farming for over 1,000 years."
+    },
+    {
+     "claim": "Wrong choices: Romans, Saxons, Vikings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Theories_about_Stonehenge",
+     "note": "All were once proposed; radiocarbon dates rule them out."
+    },
+    {
+     "claim": "Context: great stones raised about 2500 BC, near the end of the New Stone Age",
+     "result": "ok",
+     "source": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/",
+     "note": ""
+    },
+    {
+     "claim": "Context: some 2,000 years before anyone wrote about a Druid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Druid",
+     "note": "The earliest notices are of the 4th to 2nd centuries BC, so the gap is about 2,100 to 2,300 years."
+    },
+    {
+     "claim": "Context: smaller stones hauled from Wales, about 140 miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge",
+     "note": "Preseli Hills, 140 to 150 miles; quarries there support hauling, not a glacier. Keep 'the smaller stones': the big Altar Stone is no longer thought to be Welsh."
+    }
+   ]
+  },
+  "f3ac448dbb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Thomsen took charge of the collection in Copenhagen in 1816",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christian_J%C3%BCrgensen_Thomsen",
+     "note": ""
+    },
+    {
+     "claim": "'The people who made them had left no writing'",
+     "result": "uncertain",
+     "source": "https://www.worldhistory.org/image/8938/vimose-comb/",
+     "note": "Too absolute. Thomsen's third age, the Iron Age, takes in people of Denmark who carved runes: the Vimose comb, now in the same museum, is dated to about AD 150 to 200. (I found no source on which runic pieces the collection held in 1816.) Grokipedia's wording is safer: he worked 'without any written historical records to establish their chronology'. Fix: 'No written record told how old they were.' in place of the whole sentence."
+    },
+    {
+     "claim": "He sorted them into three ages, one after another",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three-age_system",
+     "note": ""
+    },
+    {
+     "claim": "'we still use his names'",
+     "result": "uncertain",
+     "source": "https://www.lindahall.org/about/news/scientist-of-the-day/christian-thomsen/",
+     "note": "The names are in use, but Linda Hall says that Thomsen did not invent the terms; he was the first to order a museum by them. Fix: 'and we still use those ages. What is each age named after?'"
+    },
+    {
+     "claim": "Key: what people made their tools from",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three-age_system",
+     "note": "'Defined by the primary materials used for tools and weapons'."
+    },
+    {
+     "claim": "Wrong choices: where dug up, which kings, how people got food",
+     "result": "ok",
+     "source": "https://www.lindahall.org/about/news/scientist-of-the-day/christian-thomsen/",
+     "note": "He ignored where the things were found. Food divides the Old and New Stone Age, a later split."
+    },
+    {
+     "claim": "Context: Stone, Bronze, Iron, in that order",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three-age_system",
+     "note": ""
+    },
+    {
+     "claim": "Context: order worked out from things found together in the same graves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Three-age_system",
+     "note": "'Closed finds', graves or hoards."
+    },
+    {
+     "claim": "Context: Stone Age later split into Old (hunters) and New (farmers)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Three-age_system",
+     "note": "John Lubbock, 1865. He split it by chipped and polished tools; the link to farming is today's usual one."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every key is true and every wrong choice is wrong. The four 'uncertain' verdicts are all over-absolute wording in a stem or context, each with a short fix; none touches a key. Two web sources could not be opened (sapiens.org on hand axes; one page of the French Ministry of Culture's Chauvet site, read only through its search extract)."
+}

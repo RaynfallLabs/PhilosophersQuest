@@ -49,3 +49,8 @@ F35. Elizabeth Blackwell, born in England in 1821, was the first woman to earn a
 - Barton mixed with Florence Nightingale, and the Red Cross with the Civil War years: it came sixteen years after the war (F15, F16).
 - "Helen Keller was born deaf and blind." She was 19 months old (F27).
 - "Earhart was the first person to fly the Atlantic alone" (Lindbergh), or "she flew around the world" (she vanished trying) (F32).
+
+## Added in the revision (2026-12-24)
+F36. The indictment of 1873 charges only that Anthony voted for a member of Congress, though she voted the whole ticket, the president's electors too; so never give the vote for president as the charge. The other fourteen women were of her ward. Printed trial record: https://www.gutenberg.org/files/18281/18281-h/18281-h.htm (found by the fact-check)
+F37. Corrections: the three bathtubs of F22 are in chapter 14 of Twenty Years at Hull-House, not 13 (https://digital.library.upenn.edu/women/addams/hullhouse/hullhouse-14.html). The Germans near Hull House were not newcomers: Addams writes in chapter 5 of "the withdrawal of the more prosperous Irish and Germans, and the slow substitution of Russian Jews, Italians, and Greeks", so never "had just come from Germany" (https://digital.library.upenn.edu/women/addams/hullhouse/hullhouse-05.html).
+F38. The judge asked who shut the women up at East Cambridge (F17). No page opened names the jailer or tells what he did or said, so the stem does not either. https://www.massmoments.org/moment-details/dorothea-dix-begins-her-crusade.html ; https://grokipedia.com/page/Dorothea_Dix
