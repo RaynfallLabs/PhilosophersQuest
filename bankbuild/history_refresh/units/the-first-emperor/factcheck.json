@@ -1,0 +1,447 @@
+{
+ "unit": "the-first-emperor",
+ "questions": {
+  "5b5f68c265": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the dagger was rolled up in the map (圖窮而匕首見)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": "Grokipedia Jing_Ke agrees."
+    },
+    {
+     "claim": "227 BC; sent from Yan (by Crown Prince Dan) to the king of Qin, the later First Emperor; gifts were the map and Fan Yuqi's head",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jing_Ke",
+     "note": ""
+    },
+    {
+     "claim": "The dagger was poisoned (以藥焠之)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": ""
+    },
+    {
+     "claim": "Yan was a small kingdom that Qin meant to conquer (燕小弱)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'grilled fish': that is Zhuan Zhu's dagger, for King Liao of Wu",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": "Same chapter; false for Jing Ke."
+    },
+    {
+     "claim": "Wrong choice 'hollow lute': Gao Jianli put lead in his zhu and struck at the emperor with it later",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": "No dagger in it; false for Jing Ke."
+    },
+    {
+     "claim": "Wrong choice 'box of jade': the box held Fan Yuqi's head; the map had a case of its own; no jade in either",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": ""
+    },
+    {
+     "claim": "Context: the map showed land that Yan offered (Dukang)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": ""
+    },
+    {
+     "claim": "Context: sleeve caught and torn; the king ran around a pillar, drew his long sword and cut Jing Ke down",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": "The king cut his left thigh and wounded him eight times; the attendants then killed him (左右既前殺軻). 'Cut down' holds for struck to the ground, but 'and struck Jing Ke down' would say it more exactly."
+    },
+    {
+     "claim": "Context: five years later he conquered Yan (222 BC)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷086",
+     "note": "後五年，秦卒滅燕; Grokipedia Qin_Shi_Huang gives 222 BC. The capital fell earlier, in 226 BC."
+    }
+   ]
+  },
+  "d4a546340c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: one form of writing for the whole country, 221 BC (書同文字)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": "Grokipedia Qin_dynasty agrees: small seal script, to remove variants that hindered administration."
+    },
+    {
+     "claim": "Seven old kingdoms (Qin and the six it conquered) joined in 221 BC; speech differed from place to place",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/說文解字/15",
+     "note": "分為七國 ... 言語異聲，文字異形."
+    },
+    {
+     "claim": "Wrong choice 'speak in one way': no such order; the spoken languages stayed different",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+     "note": "'A universal written language for all of China' despite the spoken dialects."
+    },
+    {
+     "claim": "Wrong choices 'seven languages' and 'a translator in every town': no source has either",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Context: Li Si did away with the signs that did not match those of Qin",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/說文解字/15",
+     "note": "罷其不與秦文合者."
+    },
+    {
+     "claim": "Context: for more than 2,000 years people who could not understand each other's speech could read the same writing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Written_Chinese",
+     "note": "Literary Chinese was the main written form for over two thousand years, shared by speakers of mutually unintelligible varieties. True of those who could read."
+    }
+   ]
+  },
+  "c5b7ca8d38": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: one axle width let wheels run in the ruts of any road",
+     "result": "ok",
+     "source": "https://digfir-published.macmillanusa.com/mckayworld10e/mckayworld10e_ch7_4.html",
+     "note": "Read in a search excerpt: axle lengths mattered 'because roads became deeply rutted from carts' wheels'. Second source: https://chinasage.info/qin-dynasty.htm. Sima Qian gives only the number six as a reason, so asking how it HELPED is right."
+    },
+    {
+     "claim": "One coin, one set of weights, one width between the wheels (車同軌；輿六尺)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (steep hills, tipping on corners, telling guards his town): no source gives any of them as an effect",
+     "result": "ok",
+     "source": "https://chinasage.info/qin-dynasty.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the old kingdoms' carts had different widths (車涂異軌)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/說文解字/15",
+     "note": ""
+    },
+    {
+     "claim": "Context: round coin with a square hole, strung on a cord; Chinese coins kept the shape for about 2,000 years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ban_Liang",
+     "note": "The shape lasted to the 1910s. It was Qin's own coin before 221 BC; the text does not say that he invented it."
+    }
+   ]
+  },
+  "4b8c9e3201": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: walls of older kingdoms (Qin, Zhao, Yan) were joined",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meng_Tian",
+     "note": "Also https://grokipedia.com/page/Great_Wall_of_China."
+    },
+    {
+     "claim": "Meng Tian drove back the northern horsemen (Xiongnu) in 215 BC with 300,000 men",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": "Year 32 of the reign; Grokipedia Meng_Tian agrees."
+    },
+    {
+     "claim": "Soldiers, prisoners and peasants were forced to build; many died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Great_Wall_of_China",
+     "note": "'A heavy toll in lives due to harsh conditions and forced labor'."
+    },
+    {
+     "claim": "Finished in only a few years (about 214 to 212 or 210 BC)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qin_Shi_Huang",
+     "note": "'Largely complete by about 212 BC'."
+    },
+    {
+     "claim": "Wrong choice 'brick': the Qin wall was packed earth, and stone in the mountains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'horsemen were paid' and 'kings of other lands': no source; the Xiongnu were the enemy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Meng_Tian",
+     "note": ""
+    },
+    {
+     "claim": "Context: no record from the time counts the dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+     "note": "'An unknown number died' at the wall; later totals such as 400,000 are guesses."
+    },
+    {
+     "claim": "Context: little of the Qin wall is left; the brick wall is Ming (1368 to 1644), more than 1,500 years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+     "note": "'Very few sections remain today'. About 214 BC to 1368 is over 1,580 years."
+    }
+   ]
+  },
+  "802c717bae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: they used the past to attack the present (道古以害今；不師今而學古，以非當世)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Li Si, chief minister, 213 BC; the burning of privately held Poems, Documents and histories; medicine, fortune-telling and farming spared (醫藥卜筮種樹之書)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": "Grokipedia Burning_of_books_and_burying_of_scholars agrees."
+    },
+    {
+     "claim": "Wrong choices (old scripts, teaching peasants to read, selling books abroad): not in Li Si's speech",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": "He does complain of private teaching among scholars, not of teaching peasants."
+    },
+    {
+     "claim": "Context: a scholar (Chunyu Yue) had just told the emperor to follow the ways of old",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": "事不師古而能長久者，非所聞也."
+    },
+    {
+     "claim": "Context: using the past to find fault with the government meant death with one's family (以古非今者族)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Context: Sima Qian says that more than 460 scholars were buried alive; some historians doubt it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Burning_of_books_and_burying_of_scholars",
+     "note": "四百六十餘人，皆阬之咸陽. Nylan, Kern, Neininger and Li Kaiyuan doubt it. Whose account it is, is said."
+    },
+    {
+     "claim": "Context: Sima Qian wrote about a century later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burning_of_books_and_burying_of_scholars",
+     "note": ""
+    }
+   ]
+  },
+  "e938089e16": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the carts were loaded with salted fish (車載一石鮑魚，以亂其臭)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": "鮑魚 is salted fish. English Wikipedia says 'rotten fish'; the draft's word is the closer one."
+    },
+    {
+     "claim": "Died in the summer heat of 210 BC at Shaqiu, on a tour far from the capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qin_Shi_Huang",
+     "note": "Modern conversions differ (July 12 or September 10); 'summer' covers both, and Shiji says 會暑."
+    },
+    {
+     "claim": "Almost no one was told; closed carriage; meals brought as before (所至上食)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": "Only Huhai, Zhao Gao and five or six servants knew, with Li Si."
+    },
+    {
+     "claim": "Wrong choices incense, herbs, snow: in no source",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Context: Li Si feared trouble from the princes and the country (恐諸公子及天下有變)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Context: Li Si and Zhao Gao forged a letter ordering Fusu, the eldest son, to die, and he obeyed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qin_Shi_Huang",
+     "note": "The younger son, Huhai, was in the plot too."
+    },
+    {
+     "claim": "Context: Huhai became Second Emperor; the death was announced at the capital (至咸陽，發喪)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    }
+   ]
+  },
+  "d7b41f9cda": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: rivers and seas of mercury, moved by machines (以水銀為百川江河大海，機相灌輸)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "The tomb is unopened; soil above it holds far more mercury than is natural",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mausoleum_of_Qin_Shi_Huang",
+     "note": "Early 1980s survey: peak 1,440 ppb, average 205; about 100 times the natural rate by Wikipedia's Qin_Shi_Huang."
+    },
+    {
+     "claim": "Wrong choice 'lamp oil': Sima Qian has lamps burning 'man-fish' fat, but the rivers are mercury",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mausoleum_of_Qin_Shi_Huang",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices rice wine, gold dust: not in Sima Qian; the soil tests found mercury",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Context: the tests fit Sima Qian but do not prove that the rivers flowed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mausoleum_of_Qin_Shi_Huang",
+     "note": ""
+    },
+    {
+     "claim": "Context: left shut until the contents can be kept from decay in the air",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mausoleum_of_Qin_Shi_Huang",
+     "note": ""
+    },
+    {
+     "claim": "Context: Sima Qian wrote about a century after the burial",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Burning_of_books_and_burying_of_scholars",
+     "note": ""
+    }
+   ]
+  },
+  "0d4332b1d3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: painted in bright colors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+     "note": "Second source: Scholastic, https://scienceworld.scholastic.com/issues/2017-18/091817/standing-guard.html."
+    },
+    {
+     "claim": "Thousands of life-size figures (nearly 8,000 estimated); real bronze weapons",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Terracotta_Army",
+     "note": ""
+    },
+    {
+     "claim": "Faces shaped so that hardly two look alike",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+     "note": "About ten face molds, then features added in clay."
+    },
+    {
+     "claim": "Wrong choices gold leaf and silk robes: no source gives the soldiers either",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+     "note": "Their robes and armor are modeled in the clay."
+    },
+    {
+     "claim": "Wrong choice 'bare gray clay': how they look now, not when new",
+     "result": "ok",
+     "source": "https://scienceworld.scholastic.com/issues/2017-18/091817/standing-guard.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: pink faces, black hair; clothes of red, green, blue and purple",
+     "result": "ok",
+     "source": "https://www.nationalgeographic.com/magazine/article/terra-cotta-warriors",
+     "note": "Read in a search excerpt; TUM's studies agree."
+    },
+    {
+     "claim": "Context: the lacquer (tree sap) dried and curled in the air and most of the paint flaked off with it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Terracotta_Army",
+     "note": "'Can curl in fifteen seconds ... flake off in just four minutes'."
+    }
+   ]
+  },
+  "f4dfbd4bce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: late because of heavy rain (會天大雨，道不通，度已失期)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷048",
+     "note": ""
+    },
+    {
+     "claim": "Nine hundred men bound for Yuyang on the northern border, summer 209 BC, the year after the emperor died",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷048",
+     "note": ""
+    },
+    {
+     "claim": "Two of them said that all would be put to death, so they might as well rebel (失期當斬；舉大計亦死)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷048",
+     "note": ""
+    },
+    {
+     "claim": "The dynasty was gone within three years (surrender at the end of 207 BC, 206 BC in many books)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qin_dynasty",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'prisoners run away': that is Liu Bang's story",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emperor_Gaozu_of_Han",
+     "note": "Liu Bang's convicts deserted on the way to the emperor's tomb; not Chen Sheng's reason in Shiji 48."
+    },
+    {
+     "claim": "Wrong choices swords lost, grain eaten: not in Sima Qian",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷048",
+     "note": ""
+    },
+    {
+     "claim": "Context: Chen Sheng and Wu Guang; 'ten thousand generations' (二世三世至于萬世)",
+     "result": "ok",
+     "source": "https://zh.wikisource.org/wiki/史記/卷006",
+     "note": ""
+    },
+    {
+     "claim": "Context: Qin laws found in a tomb in 1975 only scold or fine lateness for labor duty",
+     "result": "ok",
+     "source": "https://www.thepaper.cn/newsDetail_forward_1273210",
+     "note": "Shuihudi, December 1975: 3 to 5 days scolded, 6 to 10 a shield's price, over 10 a suit of armor's price. The same law calls the work off for rain (水雨，除興). It is the law for labor, not for soldiers, as the context's words allow."
+    },
+    {
+     "claim": "Context: some historians think that the two leaders made the danger sound worse",
+     "result": "ok",
+     "source": "https://www.thepaper.cn/newsDetail_forward_1273210",
+     "note": "Guo Jian, 2014. Chinese Wikipedia also notes that the account does not match the strips."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All nine hold against Sima Qian's own chapters (Shiji 6, 48, 86) and a modern source. Optional wording only: in the Jing Ke context 'struck Jing Ke down', since the guards gave the last blows."
+}

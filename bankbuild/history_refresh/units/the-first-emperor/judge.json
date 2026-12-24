@@ -1,0 +1,104 @@
+{
+ "unit": "the-first-emperor",
+ "questions": {
+  "5b5f68c265": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "d4a546340c": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'He wanted the same orders to be understood everywhere' gives the emperor a motive that no line of the fact sheet supports (F6 and F7 give the order and Li Si's request, not the reason).",
+     "fix": "'An order written in his capital now had to be understood in all of them. What did he do about it?'"
+    }
+   ]
+  },
+  "c5b7ca8d38": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem and the key share their words. The stem has 'wheels' and 'roads', the key has 'wheels' and 'road', and no wrong choice has either. 'Most roads were bare dirt' then hands over the ruts, so the answer can be put together without having met it.",
+     "fix": "Turn it round and key the order, which is the fact that texts teach: 'The First Emperor gave all of China one kind of coin and one set of weights. Drivers who crossed from one old kingdom into another had a hard time, because carts had worn deep ruts in the dirt roads. One of his orders made it easier. What did he order?' Key 'One width between the wheels of every cart'; wrong choices 'One spade in every cart to fill the ruts', 'One layer of flat stones on every road', 'One horse and no more to pull every cart'. It says that the order helped, never that this was his reason (F9). F7, F9 and F10 cover it."
+    }
+   ]
+  },
+  "4b8c9e3201": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the sensible guess. The stem has just driven the horsemen off, so nobody paid them to build; kings of other lands had no reason to send builders; only the brick is a live rival. The stem also holds another true answer to 'how could it be finished so fast', the great number of people forced to work on it.",
+     "fix": "Put the joining in the stem and key what surprises: 'General Meng Tian drove back the horsemen of the north for the First Emperor in 215 BC. The emperor then had him force soldiers, prisoners and peasants to join the old kingdoms' northern walls into one long wall, and many of them died at the work. What was most of that wall made of?' Key 'Packed earth'; wrong choices 'Baked brick', 'Cut stone', 'Wooden logs'. F13 to F15 cover it, and the brick is the real mix-up with the Ming wall. The context stays much as it is."
+    }
+   ]
+  },
+  "802c717bae": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem leads to the key. Books of history are burned and books on medicine, farming and fortune-telling are spared, so the complaint must be about the past. Teaching peasants or selling books abroad would not explain that list. The key is also the only choice with a neat turn of phrase (past against present).",
+     "fix": "Key the books, with the ones that he spared as the wrong choices: 'Li Si, the First Emperor's chief minister, told him in 213 BC that scholars were finding fault with his rule. On Li Si's advice the emperor ordered many of the books that people kept at home to be burned, but he let them keep some kinds. Which of these did he order burned?' Key 'Books of poems'; wrong choices 'Books on farming', 'Books on medicine', 'Books on telling fortunes' (F19). The context opens with the reason, that scholars used the past to attack the present, and that the histories burned too. The rest of it stays."
+    }
+   ]
+  },
+  "e938089e16": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Three choices speak of the carriage and the key speaks of 'the carts', which the stem has not mentioned. A player who looks for the odd one out has it.",
+     "fix": "Match the forms: 'They had salted fish carried along with it' (key), 'They had incense burned all around it', 'They had fresh herbs packed inside it', 'They had mountain snow heaped inside it'."
+    }
+   ]
+  },
+  "d7b41f9cda": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two clauses in the stem strike out the wrong choices. Nobody tests soil for 'far more' rice wine or lamp oil 'than is natural', and gold dust does not flow. Mercury is all that is left.",
+     "fix": "Move the soil test to the context, where it is already explained: 'The historian Sima Qian wrote that the First Emperor's tomb held a model of China, with its great rivers and the sea, and that machines kept them flowing. No one has opened the tomb to look. What did Sima Qian say the rivers were made of?' Key 'Mercury'; wrong choices 'Rice wine', 'Lamp oil', 'Clear water'. The context keeps the scientists and what their test does and does not show, so the question is still one of evidence."
+    }
+   ]
+  },
+  "0d4332b1d3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'Workers made thousands of life-size clay soldiers' leaves out that the emperor forced people to this work, and the framing note asks for the forced labor by name. No question or context in the unit gives a number for it.",
+     "fix": "Add to the context: 'Sima Qian wrote that the emperor sent more than 700,000 convicts to work on his tomb.' (F25)"
+    }
+   ]
+  },
+  "f4dfbd4bce": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key differs in form and kind. Three choices are faults that begin 'They had ...'; the key begins 'They were' and gives an excuse. After a stem about men who are to die and 'might as well rebel', the blameless choice is also the one that the story leads to.",
+     "fix": "Make the four alike, each a plain fault, and leave the rain for the context: 'They had fallen behind and would be late' (key), 'They had lost their swords in a river', 'They had let their prisoners run away', 'They had eaten the army's store of grain'. The context adds that heavy rain had cut the road (F29)."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The two men who began the revolt are named only in the context.",
+     "fix": "Lead with them: 'Chen Sheng and Wu Guang were marching to guard China's northern border with nine hundred men in 209 BC, the year after the First Emperor died. They told the rest that ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The scope's core is covered: one writing, one coin, weights and axle, the wall and its forced labor, the books, the clay army, the tomb and the fall. Jing Ke's map, the writing, the fish and the painted soldiers are good as they stand. Five questions need work, all for tells, and four of the five have the same cause: the stem explains so much that only the key still fits. All can be mended on facts already in facts.md. No key is used twice, no plain date is keyed, and nothing repeats T1 china-and-the-silk-road, T2 the-han-and-the-silk-road or another bank. The cruelties are told as his orders, and the buried scholars as Sima Qian's account with the historians' doubt, as the framing note asks; but the scale of the forced labor is never given, so the card needs it (300,000 men with Meng Tian and more than 700,000 convicts at the tomb, both Sima Qian's figures). For the card as well: the round coin with a square hole, Xu Fu's ships, the walls between the old kingdoms pulled down, and why Sima Qian is read with care. If 4b8c9e3201 is turned to what the wall was made of, it can be tagged 'life'."
+}

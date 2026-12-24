@@ -1,0 +1,126 @@
+{
+ "unit": "ancient-israel",
+ "questions": {
+  "15db2574bd": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context quotes 'his seed is not' and leaves a 6th grader to guess what it means.",
+     "fix": "Add a gloss: '... meaning that Israel had nothing left to grow from again. Pharaohs used the same words of other peoples they had beaten.' (F2)"
+    }
+   ]
+  },
+  "7d5e3a161a": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Theology stems give this fact already ('Pharaoh, king of Egypt, let the Hebrew slaves go', T2 fde7441078; 'enslaved all the Hebrews in Egypt', T1 9249d28826). It is the first fact of the topic, and it is asked here from a new side, the law that remembers it, so it should stay, but it is not marked.",
+     "fix": "Add \"twin\": \"theology:fde7441078\" for the lead to rule on. It would be the unit's only twin."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'As a pledge for a loan' is a hard phrase for a 6th grader.",
+     "fix": "'... and never to take a widow's clothes to make sure she paid back a loan.'"
+    }
+   ]
+  },
+  "344954756d": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0e3d9471b9": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "fa4b599cd3": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key stands out by its form. It is the only choice with a number and the only one that does not begin with 'They'.",
+     "fix": "Key 'Most of them broke away and chose a new king', beside 'They gave in and worked harder than before', 'They drove him out and crowned his brother' and 'They left the land and went back to Egypt'. The ten tribes are already in the context."
+    }
+   ]
+  },
+  "0aaf002a1b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that Cyrus 'sent the Jews home'. He let them go, as the key says, and some stayed.",
+     "fix": "'... the Bible tells how King Cyrus of Persia let the Jews go home.'"
+    }
+   ]
+  },
+  "3196480f82": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "'Made it a crime' is softer than the fact sheet, which says that Antiochus banned the Sabbath on pain of death (F20).",
+     "fix": "'A Greek king, Antiochus, ordered death for Jews who kept the Sabbath, their day of rest, and set up an altar to Zeus in their Temple.'"
+    }
+   ]
+  },
+  "86ecf032ce": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Belief in one God is the first thing this grade learns about the Israelites, and the scope opens with it, but no question keys it. This one is meant to (its own grade_note says so), yet its key is only that a room was empty, and the belief comes afterwards in the context.",
+     "fix": "Keep Pompey and key the belief: 'Pompey, a Roman general, captured Jerusalem in 63 BC and walked into the innermost room of the Temple, where only the high priest could go, on one day of the year. A Roman temple would have had a statue of its god inside. Pompey found none. Why was there no statue?' Key 'They made no image of their one God'; wrong choices 'The priests had hidden it from his army', 'Babylon's army had carried it off', 'They brought it out once a year'. F23 and F24 cover the key; source the statue in a Roman temple."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The key gives a reason, 'the Jews kept it empty', that the sheet does not quite support: the room had held the Ark, and it stood empty because the Ark was lost (F25).",
+     "fix": "The rewrite cures it. Keep the Ark in the context."
+    }
+   ]
+  },
+  "b39352c0ec": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Which treasure can still be seen there?' can be read as the treasure itself still being in Rome.",
+     "fix": "'Which treasure can still be seen in the carving?'"
+    },
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "The stem has the fire and the captives, but nothing in the unit says that the siege killed people.",
+     "fix": "Add to the context, with whose count it is: 'Josephus, a Jewish writer who was there, counted more than a million dead; historians think that number too high.' (F27) If the context grows too long, put it in the card."
+    }
+   ]
+  },
+  "f3950c079d": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem points at the key. Yohanan has 'pupils', the Talmud is a book of 'law and teaching', and only one choice has to do with teachers. A kid who has never heard of him can match a teacher with a town of teachers.",
+     "fix": "Take the hints out: 'Yohanan ben Zakkai's friends carried him out of Jerusalem as if he were dead while the Romans were besieging the city. So the story goes in the Talmud, a great book of Jewish law. ...' Check 'friends' against F31, or write 'Yohanan ben Zakkai was carried out of Jerusalem by his followers ...'. The context then says that he was a teacher and the men were his pupils."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "How a scattered people stayed one people is the end of the scope's core, and the lead's notes have T3 leave the Diaspora to this unit. It is told only in this context, so if T2 does not key it, no unit will.",
+     "fix": "Add an eleventh question (the limit is 11): 'The emperor Hadrian shut the Jews out of Jerusalem after a last revolt, in AD 135. Jews already lived in Babylonia, Egypt, Syria and Rome, and now still more of them made their homes far from their own land. They stayed one people by meeting to read their scriptures. What is this scattering of the Jews called?' Key 'The Diaspora'; wrong choices 'The Exodus', 'The Passover', 'The Covenant'. F34 and F35 cover it. The context teaches 'synagogue' and says that the scattering had begun long before the Romans. If the lead wants ten, this question is the one to swap."
+    }
+   ]
+  }
+ },
+ "unit_notes": "A strong unit, in order and with the evidence set beside the Bible's story as the framing note asks. David, the split, the exile and return, Judah Maccabee, the king's law and the arch are the best of it. Two parts of the core are told only in contexts: belief in one God (86ecf032ce can carry it) and the Diaspora (a new question). Two other faults are tells of form or wording. No key is used twice, no plain date is keyed, and Cyrus is never the key, as the lead ruled. Nebuchadnezzar, Antiochus, Titus and Hadrian are each named for what they did, and the religion is told as its followers tell it. f3950c079d is tagged 'life' but asks what one man chose; call it 'events', and tag the new Diaspora question 'life' or 'ideas'. Abraham, with whom the scope's story begins, is nowhere in the unit: the card must open with him, and tell Moses, the northern kingdom's end in 722 BC, Herod's rebuilding, and Masada in one line with Josephus named."
+}

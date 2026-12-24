@@ -188,3 +188,11 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   law, not the state's).
 - `america-in-two-world-wars`: take the judge's rewrites of the victory garden and Anne Frank
   questions. The Depression ruling above stands.
+- `to-the-moon-and-after`: the firefighters move into the stem of the September 11 question; the
+  judge's Pentagon question takes their place, sourced. The 343 firefighters stay in a context.
+- `ancient-israel`: re-key the Pompey question to the belief in one God with no image, and add
+  the judge's Diaspora question as an eleventh. The Egypt question ("Slaves in Egypt") is a fair
+  twin of theology `fde7441078`: a core fact, mark it. The card opens with Abraham, as the
+  Bible tells it.
+- `the-first-emperor`: take the judge's five rewrites. The card gives the scale of the forced
+  labor as Sima Qian's figures.
