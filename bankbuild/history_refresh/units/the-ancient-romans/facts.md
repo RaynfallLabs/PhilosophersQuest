@@ -62,3 +62,9 @@ One city to an empire around the Mediterranean (Q1); Augustus (Q2); the legion
 (Q3); the roads (Q4); the aqueduct (Q5); the Colosseum's gladiators (Q6);
 Pompeii (Q7); Latin (Q8); July and August (Q9). For the card only: chariot
 races, the baths, Roman numerals (F39-F41).
+
+## Added at the revision (2026-12-24)
+F42. The Red Sea (wrong choice): Rome held only the northern part of its shore, through Egypt (from 30 BC, with the ports of Myos Hormos and Berenice). The southern shores belonged to others: Aksum on the African side, Saba and Himyar in Arabia. https://grokipedia.com/page/Red_Sea ; https://en.wikipedia.org/wiki/Himyarite_Kingdom
+F43. Octavian, later Augustus, fought several civil wars after Caesar's murder (Mutina, Philippi in 42 BC, Sicily). The war against Mark Antony, 32 to 30 BC, was "the last civil war" of the Republic. So "the last of a long string of civil wars". https://en.wikipedia.org/wiki/War_of_Actium ; https://en.wikipedia.org/wiki/Augustus
+F44. Roman roads ran through Britain, Gaul, Spain, the Balkans, North Africa, Egypt, Anatolia and Syria, some 250,000 miles in all, about 50,000 of them paved with stone; the first were built about 300 BC. The Persians' Royal Road (wrong choice) ran from Susa to Sardis, all of it in western Asia, about 1,700 miles; it did not take the shortest way, and it is not described as paved by the Persians. https://en.wikipedia.org/wiki/Roman_roads ; https://en.wikipedia.org/wiki/Royal_Road
+F45. Who renamed July is reported in two ways: the Senate (G and W, "July") or Mark Antony (W, "Roman calendar"; Macrobius). So "the Romans". June probably honors Juno (or comes from a word for "younger"); September comes from the word for seven. https://en.wikipedia.org/wiki/Roman_calendar

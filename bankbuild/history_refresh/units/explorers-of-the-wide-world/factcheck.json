@@ -1,0 +1,132 @@
+{
+ "unit": "explorers-of-the-wide-world",
+ "questions": {
+  "ef74fef9ce": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: John II sent his captains to find a way to Asia by sea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama", "note": "'John II set a new objective for his captains: to find a sea route to Asia by sailing around the African continent.' Grokipedia (John II of Portugal): 'pursue a sea route to India by circumnavigating Africa'."},
+    {"claim": "John II ruled from 1481 and died in 1495, three years before da Gama reached India in 1498", "result": "ok", "source": "https://grokipedia.com/page/John_II_of_Portugal", "note": "Proclaimed August 1481; died October 25, 1495 at Alvor. Da Gama landed on May 20, 1498."},
+    {"claim": "Portugal's captains went farther down Africa in the 1400s and brought home gold", "result": "ok", "source": "https://en.wikipedia.org/wiki/John_II_of_Portugal", "note": "The crown brought in 8,000 ounces of gold a year between 1487 and 1489."},
+    {"claim": "Wrong choice: the place where the Nile began", "result": "ok", "source": "https://en.wikipedia.org/wiki/John_II_of_Portugal", "note": "Not a goal in any source read. Some Portuguese took the Senegal for a branch of the Nile, and John also sought Prester John, but neither is a search for the Nile's source."},
+    {"claim": "Wrong choices: islands with silver mines; whales", "result": "ok", "source": "https://grokipedia.com/page/John_II_of_Portugal", "note": "Neither is named as an aim of his voyages."},
+    {"claim": "Context: pepper, cinnamon and cloves came from Asia through many merchants and sold for high prices", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spice_trade", "note": "Pepper from India, cloves from the Maluku Islands, carried by Arab and then Venetian traders; 'among the most expensive and in-demand products of the Middle Ages'."}
+   ]
+  },
+  "28425e84de": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Henry paid for the voyages and did not go on them", "result": "ok", "source": "https://www.ebsco.com/research-starters/history/prince-henry-navigator-promotes-portuguese-exploration", "note": "'Although Henry financed and directed many expeditions along the coast of Africa, he did not accompany them.' Grokipedia: he 'did not personally lead voyages'. He did go to Morocco with armies (1415, 1437, 1458), but the stem asks only about the voyages down Africa."},
+    {"claim": "Ships set out by his order from about 1420 until he died in 1460", "result": "ok", "source": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator", "note": "Voyages sponsored from the 1410s; Gomes sailed 1458 to 1460; Henry died November 13, 1460."},
+    {"claim": "Wrong choices: led the first one, went along to draw maps, died at sea on the last", "result": "ok", "source": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator", "note": "All false. He employed map makers, and he died in the Algarve, on land."},
+    {"claim": "Context: writers gave him the name 'the Navigator' centuries later", "result": "ok", "source": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator", "note": "Not used in his lifetime; coined by two German historians of the 1800s, Schaefer and de Veer."},
+    {"claim": "Context: his captains brought back gold, and seized Africans and sold them as slaves in Portugal", "result": "ok", "source": "https://grokipedia.com/page/Prince_Henry_the_Navigator", "note": "The 1441 voyage returned with gold dust and captives; in 1444 a fleet brought 235 captives to Lagos."}
+   ]
+  },
+  "f8f0362ab0": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: the ships 'sailed down the whole coast of Africa'", "result": "error", "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama", "note": "Wrong: da Gama is known for NOT doing this. From near Sierra Leone he 'took a course south into the open ocean', and the ships were out of sight of land for over three months and more than 6,000 miles before they sighted southern Africa on November 4, 1497. The journal of the voyage says that they were 'quite 800 leagues out at sea' (https://www.gutenberg.org/cache/epub/46440/pg46440.txt). Earlier captains, such as Dias and Cao, worked down the coast. Fix: 'They sailed south through the Atlantic, round the southern end of Africa and on across another ocean to India.'"},
+    {"claim": "Key: Vasco da Gama led the four ships that left Lisbon in July 1497", "result": "ok", "source": "https://grokipedia.com/page/Vasco_da_Gama", "note": "July 8, 1497; four vessels, about 170 men."},
+    {"claim": "No captain had sailed from Europe to India before", "result": "ok", "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama", "note": "The first to link Europe and Asia by an ocean route."},
+    {"claim": "Wrong choices: Columbus, Magellan, Dias", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias", "note": "Dias sailed with the fleet only as far as the Cape Verde Islands and did not lead it. Columbus and Magellan had no part in it."},
+    {"claim": "Context: reached India in 1498, home the next year with pepper and cinnamon", "result": "ok", "source": "https://grokipedia.com/page/Vasco_da_Gama", "note": "May 20, 1498; home in the summer of 1499 with mostly black pepper and some cinnamon, ginger and cloves."},
+    {"claim": "Context: fewer than half of his men lived to see Portugal again", "result": "ok", "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama", "note": "About 55 returned out of 170 (another count gives 148)."},
+    {"claim": "Context: Dias rounded the end of Africa in 1488 and turned back before India", "result": "ok", "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias", "note": "Farthest point March 12, 1488; his officers were for going home."}
+   ]
+  },
+  "c953b50252": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Five ships and about 270 men left Spain in 1519", "result": "ok", "source": "https://en.wikipedia.org/wiki/Magellan_expedition", "note": "'The five-ship fleet left Spain on 20 September 1519 with about 270 men.' Grokipedia agrees."},
+    {"claim": "One ship came home three years later with 18 men aboard, the first to sail round the world", "result": "ok", "source": "https://grokipedia.com/page/Magellan_expedition", "note": "The Victoria, September 6, 1522, 18 men. (The San Antonio had turned back in 1521 and did not go round; the stem does not say that the other four were lost.)"},
+    {"claim": "Key: Magellan led them out and was killed in a battle in the Philippines", "result": "ok", "source": "https://grokipedia.com/page/Magellan_expedition", "note": "April 27, 1521, Battle of Mactan."},
+    {"claim": "Wrong choices: Drake, Cortes, da Gama", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s", "note": "Cortes was in Mexico from 1519 to 1521 and died in Spain in 1547. Drake sailed from 1577 to 1580. Da Gama sailed for Portugal to India."},
+    {"claim": "Context: Magellan planned the voyage and led it across the Pacific", "result": "ok", "source": "https://en.wikipedia.org/wiki/Magellan_expedition", "note": "'planned and initially led by' Magellan; landfall at Guam on March 6, 1521."},
+    {"claim": "Context: Drake sailed round the world almost sixty years later", "result": "ok", "source": "https://grokipedia.com/page/Francis_Drake", "note": "Home on September 26, 1580, 58 years after the Victoria."}
+   ]
+  },
+  "55a3262101": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "The map was drawn on Majorca in 1375", "result": "ok", "source": "https://catalogue.bnf.fr/ark:/12148/cb40670221g", "note": "The French national library, which owns the Catalan Atlas, dates it 'Majorque, 1375', and the British Library says 'the famous Catalan Atlas of 1375'. Wikipedia thinks the late 1370s likelier and calls 1375 the conventional date, so 'about 1375' would be safer still. Not an error."},
+    {"claim": "Key: the king is Mansa Musa, on a throne, with a gold crown and a round piece of gold in his hand", "result": "ok", "source": "https://www.bl.uk/stories/blogs/posts/african-kings-on-medieval-and-renaissance-maps", "note": "'seated on a throne, wearing a gold crown and holding a sceptre and a round gold object, perhaps an orb, coin or nugget of gold'."},
+    {"claim": "The words beside him call him the richest king of the whole region, because of the gold in his lands", "result": "ok", "source": "https://www.bl.uk/stories/blogs/posts/african-kings-on-medieval-and-renaissance-maps", "note": "'Musse Melly (Musa of Mali) ... the richest and noblest ruler of this whole region'; Wikipedia's translation adds 'due to the abundance of gold'."},
+    {"claim": "Wrong choices: Askia Muhammad, Sundiata, Sunni Ali", "result": "ok", "source": "https://en.wikipedia.org/wiki/Askia_Muhammad_I", "note": "The map names Musa. Sunni Ali (1464 to about 1492) and Askia Muhammad (1493 to 1528) ruled a century later; Sundiata died about 1255."},
+    {"claim": "Context: Musa ruled Mali from about 1312 to 1337", "result": "ok", "source": "https://grokipedia.com/page/Mansa_Musa", "note": "'reigning from 1312 to 1337'. Wikipedia: c. 1312 to c. 1337, with 1332 also proposed for his death; 'about' covers it."},
+    {"claim": "Context: in the next century Portugal's captains went looking for that gold", "result": "ok", "source": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator", "note": "Henry 'was interested in locating the source of the caravans that brought gold'."},
+    {"claim": "Context: Sundiata founded Mali; Sunni Ali and Askia Muhammad ruled Songhai", "result": "ok", "source": "https://grokipedia.com/page/Mansa_Musa", "note": "'the empire's founder, Sundiata Keita (r. c. 1235-1255)'. Songhai rulers: Wikipedia, Askia Muhammad I."}
+   ]
+  },
+  "508f03cf5b": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: 'Christopher Columbus crossed the Atlantic first'", "result": "error", "source": "https://en.wikipedia.org/wiki/Christopher_Columbus", "note": "False as stated: Norsemen were 'the first known Europeans to reach the North American mainland, nearly 500 years before Columbus'. The T1 unit vikings-knights-and-castles keys Leif Erikson as that man, so the bank would contradict itself in one tier. The writer means 'before Vespucci'. Fix: 'Christopher Columbus crossed the Atlantic before Amerigo Vespucci did, but in 1507 a German map maker named the land on the far side America, after Vespucci, an Italian who had sailed along its coast.'"},
+    {"claim": "A German map maker named the land America in 1507 after Vespucci", "result": "ok", "source": "https://en.wikipedia.org/wiki/Waldseem%C3%BCller_map", "note": "Martin Waldseemuller, April 1507, 'the first map to use the name America'."},
+    {"claim": "Vespucci was an Italian who had sailed along its coast", "result": "ok", "source": "https://grokipedia.com/page/Amerigo_Vespucci", "note": "Born in Florence; sailed the coasts of Venezuela (1499) and Brazil (1501 to 1502)."},
+    {"claim": "A letter printed under his name was read all over Europe", "result": "ok", "source": "https://en.wikipedia.org/wiki/Amerigo_Vespucci", "note": "Mundus Novus, 1503: twelve editions within a year, at least 50 by 1550. His own part in the text is doubted, and the stem words that rightly."},
+    {"claim": "Key and context: the letter said it was 'a new world', a continent and not an island", "result": "ok", "source": "https://la.wikisource.org/wiki/Mundus_Novus", "note": "Checked in the Latin, because Wikipedia says that 'continent' was added by modern translators. The Latin has 'Novum Mundum appellare licet' and 'eam terram cognovimus non insulam, sed continentem esse'. English: https://encyclopediavirginia.org/primary-documents/mundus-novus-1503/. Some historians think that Vespucci himself still took it for part of Asia, but the stem asks what the letter said."},
+    {"claim": "Wrong choices: far coast of Asia, string of islands, joined to Africa", "result": "ok", "source": "https://encyclopediavirginia.org/primary-documents/mundus-novus-1503/", "note": "The letter says none of these; it compares the land with 'our Europe or Asia or Africa' and denies that it is an island."},
+    {"claim": "Context: Columbus believed that he had come to the edge of Asia", "result": "ok", "source": "https://en.wikipedia.org/wiki/Christopher_Columbus", "note": "'he never clearly renounced his belief that he had reached the Far East'."},
+    {"claim": "Context: the map maker took Vespucci for the discoverer, and the name stayed", "result": "ok", "source": "https://en.wikipedia.org/wiki/Amerigo_Vespucci", "note": "The book printed with the map derives the name from 'Amerigo, the discoverer'. Waldseemuller himself left the name off his map of 1513, but others kept it."}
+   ]
+  },
+  "27da8dbc1d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Drake robbed Spain's treasure ships in the Pacific and came home round the world in 1580", "result": "ok", "source": "https://grokipedia.com/page/Francis_Drake", "note": "Took the Nuestra Senora de la Concepcion on March 1, 1579; reached Plymouth on September 26, 1580."},
+    {"claim": "The king of Spain's ambassador wanted him punished", "result": "ok", "source": "https://www.british-history.ac.uk/node/74110", "note": "Mendoza, October 23, 1580: whether the queen 'ought not to fitly punish them'. Grokipedia: he demanded 'Drake's arrest and restitution'."},
+    {"claim": "Key: Elizabeth I went aboard and had him knighted on the deck", "result": "ok", "source": "https://grokipedia.com/page/Golden_Hind", "note": "Deptford, April 4, 1581, on the main deck."},
+    {"claim": "Context: a French envoy touched Drake with the sword for her", "result": "ok", "source": "https://en.wikipedia.org/wiki/Francis_Drake", "note": "'Monsieur de Marchaumont' performed the dubbing."},
+    {"claim": "Context: she kept a large share of the treasure", "result": "ok", "source": "https://en.wikipedia.org/wiki/Francis_Drake", "note": "'The queen's half-share of the cargo'."},
+    {"claim": "Wrong choices and context: Mary I her half-sister who ruled before her, Anne Boleyn her mother, Catherine of Aragon; reign 1558 to 1603", "result": "ok", "source": "https://grokipedia.com/page/Elizabeth_I", "note": "Reigned November 17, 1558 to March 24, 1603. The other three were all dead by 1558."}
+   ]
+  },
+  "652edafece": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Philip II sent about 130 ships to conquer England in 1588", "result": "ok", "source": "https://grokipedia.com/page/Spanish_Armada", "note": "'approximately 130 ships'."},
+    {"claim": "The fleets fought for more than a week", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spanish_Armada", "note": "July 31 (off Plymouth) to August 8 (Gravelines): nine days, new style."},
+    {"claim": "Dozens of their ships never got home", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spanish_Armada", "note": "Most modern counts give 44 to 51 lost; the extremes are 35 and 63."},
+    {"claim": "Key: storms off Scotland and Ireland destroyed most of them", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spanish_Armada", "note": "'More ships and sailors were lost to cold and stormy weather than in direct combat'; 28 ships lost in the storms, mostly on the west coast of Ireland. Grokipedia: 24 wrecked off Ireland, with more off Scotland."},
+    {"claim": "Wrong choice: English guns in the Channel", "result": "ok", "source": "https://grokipedia.com/page/Spanish_Armada", "note": "'only 6 were lost directly to English naval action'; Wikipedia gives five at Gravelines."},
+    {"claim": "Wrong choice and context: the fire ships burned none of the fleet, only scattered it", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spanish_Armada", "note": "'No Spanish ships were burnt, but the crescent formation had been broken'."},
+    {"claim": "Wrong choice: gunpowder blowing up on board", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spanish_Armada", "note": "True of one ship only, the San Salvador."},
+    {"claim": "Context: storms wrecked about two dozen ships", "result": "ok", "source": "https://en.wikipedia.org/wiki/Spanish_Armada_in_Ireland", "note": "17 to 24 on the Irish coast; Royal Museums Greenwich says about 19 for Scotland and Ireland, Wikipedia's main article 28. 'About two dozen' sits inside the range."}
+   ]
+  },
+  "9a735b84b3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Gutenberg of Mainz cast metal letters about 1450 and used them again", "result": "ok", "source": "https://grokipedia.com/page/Johannes_Gutenberg", "note": "Developed in the 1440s; reusable type cast in hand-held molds. Wikipedia (Movable type): 'Around 1450'."},
+    {"claim": "Most books in Europe were copied by hand before", "result": "ok", "source": "https://en.wikipedia.org/wiki/Movable_type", "note": "Copied by scribes, or printed from carved wooden blocks; 'most' allows for the blocks."},
+    {"claim": "About 180 Bibles came from his workshop", "result": "ok", "source": "https://grokipedia.com/page/Johannes_Gutenberg", "note": "'Approximately 180 copies'. Wikipedia: about 160 to 185."},
+    {"claim": "Wrong choices: Leonardo, Luther, Copernicus", "result": "ok", "source": "https://en.wikipedia.org/wiki/Martin_Luther", "note": "All born after 1450 (1452, 1483, 1473)."},
+    {"claim": "Context: Bible finished about 1455, the first big book in Europe printed with movable metal letters", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gutenberg_Bible", "note": "'the earliest major book printed in Europe using mass-produced metal movable type'; first copies in 1454 or 1455."},
+    {"claim": "Context: printers in China and Korea used movable letters long before", "result": "ok", "source": "https://en.wikipedia.org/wiki/Movable_type", "note": "Bi Sheng about 1040; Korean metal type in 1234."},
+    {"claim": "Context: Luther's writings were later spread by presses", "result": "ok", "source": "https://en.wikipedia.org/wiki/Martin_Luther", "note": "The Theses were printed in several German towns in 1517 and his writings reached France, England and Italy by 1519."}
+   ]
+  },
+  "d6f89bcc57": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Leonardo, an Italian, filled thousands of notebook pages about 500 years ago", "result": "ok", "source": "https://grokipedia.com/page/Leonardo_da_Vinci", "note": "'Approximately 7,000 surviving pages'."},
+    {"claim": "The notebooks show machines with flapping wings meant to carry a man", "result": "ok", "source": "https://grokipedia.com/page/Leonardo_da_Vinci", "note": "'His ornithopter, a flapping-wing apparatus intended for manned flight'."},
+    {"claim": "He painted the Mona Lisa, the most famous picture in the world, now in the Louvre in Paris", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mona_Lisa", "note": "'considered the most famous painting in the world'; on display at the Louvre since 1797."},
+    {"claim": "Wrong choices: Michelangelo, Raphael, Donatello", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mona_Lisa", "note": "The Mona Lisa is Leonardo's alone, which settles it."},
+    {"claim": "Context: lived 1452 to 1519; none of his flying machines flew", "result": "ok", "source": "https://grokipedia.com/page/Leonardo_da_Vinci", "note": "Born April 15, 1452; died May 2, 1519. The designs 'were never built or flown'."}
+   ]
+  },
+  "1388edc06b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Columbus took his son Ferdinand, aged thirteen, on his last voyage in 1502", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ferdinand_Columbus", "note": "Born August 15, 1488; sailed from Cadiz on May 9, 1502 'at age thirteen'. History.com says 14, which he turned that August, during the voyage."},
+    {"claim": "Key: he saw many men wait for dark to eat the biscuit", "result": "ok", "source": "https://www.history.com/articles/christopher-columbus-ships-caravels", "note": "Ferdinand: 'our ship biscuit had become so wormy that, God help me, I saw many who waited for darkness to eat porridge made of it, that they might not see the maggots'."},
+    {"claim": "Quotation in the context: 'that they might not see the maggots'", "result": "ok", "source": "https://www.history.com/articles/christopher-columbus-ships-caravels", "note": "Word for word in the English translation quoted there."},
+    {"claim": "In the heat and damp the biscuit filled with maggots", "result": "ok", "source": "https://www.history.com/articles/christopher-columbus-ships-caravels", "note": "'What with the heat and dampness'."},
+    {"claim": "Wrong choices: threw it to the sharks, fried it in pork fat, traded it for fish", "result": "ok", "source": "https://www.history.com/articles/christopher-columbus-ships-caravels", "note": "None is in his account; he says that others simply ate it, maggots and all."},
+    {"claim": "Ship's biscuit was baked hard to keep and fed sailors for hundreds of years", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hardtack", "note": "'would stay intact for years if kept dry'; a standard ration of navies from the 17th to the early 20th century, and in use at sea before that."}
+   ]
+  }
+ },
+ "unit_notes": "Two stems need a small wording fix; both keys stand. (1) f8f0362ab0: da Gama did not sail 'down the whole coast of Africa'; he swung out into the open Atlantic for over three months. (2) 508f03cf5b: 'Columbus crossed the Atlantic first' is false as stated and contradicts the Leif Erikson question in vikings-knights-and-castles (same tier); say 'before Vespucci'. Optional: 'about 1375' for the map in 55a3262101, since some scholars date it to the late 1370s; the library that owns it says 1375. Ferdinand Columbus's words were checked in History.com's quotation of the English translation, not in the book itself."
+}

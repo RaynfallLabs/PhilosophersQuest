@@ -1,12 +1,12 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "41b4ab3045": {
+  "0d8f8ef70b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(47>45)"
+    "voice: long(48>45)"
    ],
    "flag": []
   },
@@ -18,7 +18,7 @@
    ],
    "flag": []
   },
-  "01767f5c37": {
+  "6bb0990b1a": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -34,19 +34,21 @@
    ],
    "flag": []
   },
-  "1bce7c914d": {
+  "5697db4fe5": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(54>45)"
+    "voice: long(55>45)"
    ],
    "flag": []
   },
-  "2173a43460": {
+  "90c241a231": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "history_named_anchor: history_named_anchor: stem contains no named person, no specific date/year, and no specific moment phrase -- voice rule violation"
+   ],
    "info": [
-    "voice: long(50>45)"
+    "voice: long(51>45)"
    ],
    "flag": []
   },
@@ -56,11 +58,11 @@
    "info": [],
    "flag": []
   },
-  "45665b8942": {
+  "e5479cd2eb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(57>45)"
+    "voice: long(58>45)"
    ],
    "flag": []
   },
@@ -72,7 +74,7 @@
    ],
    "flag": []
   },
-  "e37a961e1a": {
+  "1351b1df2b": {
    "fail": [],
    "warn": [],
    "info": [
@@ -80,7 +82,7 @@
    ],
    "flag": []
   },
-  "e2ac64a809": {
+  "ff33774ea5": {
    "fail": [],
    "warn": [],
    "info": [

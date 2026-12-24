@@ -1,0 +1,123 @@
+{
+ "unit": "jamestown-and-plymouth",
+ "questions": {
+  "1d6644a02c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: White believed the settlers had moved to a nearby island (Croatoan)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roanoke_Colony", "note": "'White was certain these two inscriptions meant that the colonists had peacefully relocated to Croatoan Island.' Grokipedia and the National Park Service (people/johnwhite.htm) say the same. The island is about 50 miles off by Grokipedia, so 'nearby' holds."},
+    {"claim": "White, the governor, sailed home for supplies in 1587", "result": "ok", "source": "https://grokipedia.com/page/Roanoke_Colony", "note": "He left on August 27, 1587, to secure relief."},
+    {"claim": "A war with Spain kept him away for three years", "result": "ok", "source": "https://www.nps.gov/people/johnwhite.htm", "note": "The queen held every ship for the fight with the Armada in 1588; he landed again in August 1590."},
+    {"claim": "The houses had been taken down, the people were gone, CROATOAN was cut into a post", "result": "ok", "source": "https://en.wikipedia.org/wiki/Roanoke_Colony", "note": "'houses had been dismantled'; the word was carved into the palisade. The Park Service and Encyclopedia Virginia both say a post."},
+    {"claim": "His granddaughter was among the missing", "result": "ok", "source": "https://grokipedia.com/page/Roanoke_Colony", "note": "Virginia Dare, born August 18, 1587, left behind with her mother Eleanor."},
+    {"claim": "Wrong choices: Spanish capture, sickness, sailing for England", "result": "ok", "source": "https://grokipedia.com/page/Roanoke_Colony", "note": "All three are later theories, but the question asks what White believed, and every source gives only the move to Croatoan. He saw no signs of fire or plunder."},
+    {"claim": "Context: they agreed to carve the place's name, and a cross if in danger; White found no cross", "result": "ok", "source": "https://encyclopediavirginia.org/entries/roanoke-colonies-the/", "note": "'if they were under duress, they would carve a cross above the letters'; 'no such cross could be found'."},
+    {"claim": "Context: friendly people lived on Croatoan; a storm kept White from going there; nothing has been proved since", "result": "ok", "source": "https://grokipedia.com/page/Roanoke_Colony", "note": "'the friendly Croatoan tribe'; storms snapped the cables. Encyclopedia Virginia: 'another fierce storm ruined his plans to sail to Manteo's island'."}
+   ]
+  },
+  "d9efe7c46e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Jamestown was the first English settlement in America that lasted", "result": "ok", "source": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm", "note": "'the first permanent English settlement in North America'. Grokipedia and Wikipedia agree."},
+    {"claim": "About a hundred men and boys landed in May 1607 on a riverbank", "result": "ok", "source": "https://grokipedia.com/page/Jamestown,_Virginia", "note": "104 men and boys, on a peninsula in the James River. The site was chosen on May 13 and they landed on May 14 (Historic Jamestowne)."},
+    {"claim": "A fort with three sides", "result": "ok", "source": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm", "note": "'triangle shaped with a bulwark at each corner'."},
+    {"claim": "Hunger and sickness killed most of them within a year", "result": "ok", "source": "https://en.wikipedia.org/wiki/Jamestown,_Virginia", "note": "'Two-thirds of the settlers died before ships arrived in 1608.' Grokipedia: about 70% in the first year."},
+    {"claim": "Wrong choices: Plymouth (1620), Williamsburg (capital from 1699), Roanoke (lost)", "result": "ok", "source": "https://historicjamestowne.org/history/history-of-jamestown/", "note": "None fits May 1607. 'The capital moved to Williamsburg in 1699.'"},
+    {"claim": "Context: named for King James I; Plymouth begun thirteen years after", "result": "ok", "source": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm", "note": "Named for James I. 1607 to 1620 is thirteen years."}
+   ]
+  },
+  "f0b194d7d6": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a man who would not work would get no food", "result": "ok", "source": "https://encyclopediavirginia.org/primary-documents/chapters-10-11-book-3-of-the-generall-historie-of-virginia-new-england-and-the-summer-isles-by-john-smith-1624/", "note": "'you must obey this now for a Law, that he that will not worke shall not eate (except by sicknesse he be disabled)'."},
+    {"claim": "Smith took charge in 1608", "result": "ok", "source": "https://grokipedia.com/page/John_Smith_(explorer)", "note": "Elected president of the council on September 10, 1608."},
+    {"claim": "Thirty or forty working, about 150 idle", "result": "ok", "source": "https://history.hanover.edu/courses/excerpts/161smith-virginia.html", "note": "Smith's own figures: 'the labors of thirty or forty honest and industrious men shall not be consumed to maintain an hundred and fifty idle loiterers'."},
+    {"claim": "Many of the idle were gentlemen who did not want to work with their hands", "result": "ok", "source": "https://grokipedia.com/page/John_Smith_(explorer)", "note": "Grokipedia: the rule was aimed at 'gentlemen' who resisted manual work. The Generall Historie, book 3, chapter 12, lists 'poore Gentlemen, Tradsmen, Serving-men, libertines' among those who 'neuer did know what a dayes worke was'."},
+    {"claim": "Wrong choices: lose his land, be sent home, sit in the stocks", "result": "ok", "source": "https://encyclopediavirginia.org/primary-documents/chapters-10-11-book-3-of-the-generall-historie-of-virginia-new-england-and-the-summer-isles-by-john-smith-1624/", "note": "None is in the text. Smith did threaten to banish a man who gathered no food from the fort, across the river, but not to send him home to England."},
+    {"claim": "Context: the quotation, and the sick excused", "result": "ok", "source": "https://history.hanover.edu/courses/excerpts/161smith-virginia.html", "note": "'he that will not work shall not eat (except by sickness he be disabled)', in modern spelling."},
+    {"claim": "Context: hurt in an accident, sailed for England in 1609", "result": "ok", "source": "https://encyclopediavirginia.org/primary-documents/chapter-12-book-3-of-the-generall-historie-of-virginia-new-england-and-the-summer-isles-by-john-smith-1624/", "note": "'Sleeping in his Boate ... accidentallie, one fired his powder-bag'. Some have suspected sabotage, but his own book calls it an accident. He left in October 1609."},
+    {"claim": "Context: only about sixty at Jamestown lived through the Starving Time", "result": "ok", "source": "https://historicjamestowne.org/history/history-of-jamestown/", "note": "'only 60 settlers survived to the next spring', winter of 1609-10."}
+   ]
+  },
+  "a2acca685c": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem: 'in 1616 they sailed to London'", "result": "error", "source": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/", "note": "Small, and the key is not touched. The ship landed at Plymouth, in the west of England, and the party went to London by land: 'After landing in Plymouth in September 1616, the party traveled overland to London.' Wikipedia also has them land at Plymouth (it says June 12, 1616). Historic Jamestowne loosely says that Dale 'sailed back to London', but the landing place is documented. Fix: 'and in 1616 they sailed to England, where she met King James.' The fact sheet (F16) already says England."},
+    {"claim": "Key: Pocahontas", "result": "ok", "source": "https://grokipedia.com/page/Pocahontas", "note": "Daughter of Wahunsenacawh (Powhatan); captured 1613; married Rolfe April 5, 1614; presented to the king."},
+    {"claim": "Powhatan was chief of about thirty tribes", "result": "ok", "source": "https://grokipedia.com/page/Pocahontas", "note": "'approximately 30 tribes under Powhatan's overlordship'."},
+    {"claim": "She used to bring food to Jamestown when the English were hungry", "result": "ok", "source": "https://www.nps.gov/jame/learn/historyculture/pocahontas-her-life-and-legend.htm", "note": "Powhatan's envoys brought food and 'were usually accompanied by Pocahontas'. Grokipedia: 'delivering corn and provisions'."},
+    {"claim": "Captain Samuel Argall kidnapped her in 1613; a year later she married John Rolfe, a tobacco planter", "result": "ok", "source": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/", "note": "April 1613, and on or about April 5, 1614."},
+    {"claim": "She met King James in London", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pocahontas", "note": "Brought before him at the Banqueting House on January 5, 1617. The stem puts only the sailing in 1616."},
+    {"claim": "Wrong choice: Sacagawea", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sacagawea", "note": "Born about 1788; with Lewis and Clark."},
+    {"claim": "Wrong choice: Malinche", "result": "ok", "source": "https://en.wikipedia.org/wiki/La_Malinche", "note": "Interpreter for Cortés in Mexico from 1519."},
+    {"claim": "Wrong choice: Kateri Tekakwitha", "result": "ok", "source": "https://en.wikipedia.org/wiki/Kateri_Tekakwitha", "note": "A Mohawk, about 1656 to 1680."},
+    {"claim": "Context: about eleven when the English came; died in England in 1617, aged about 21", "result": "ok", "source": "https://www.nps.gov/jame/learn/historyculture/pocahontas-her-life-and-legend.htm", "note": "'about eleven years old' in May 1607; died at Gravesend."},
+    {"claim": "Context: Smith wrote years later that she saved him; his first books on Virginia do not mention it; many historians doubt it", "result": "ok", "source": "https://grokipedia.com/page/Pocahontas", "note": "Missing from the books of 1608 and 1612, told in full in 1624 (and in a letter dated 1616)."}
+   ]
+  },
+  "37c459bff8": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the Mayflower", "result": "ok", "source": "https://grokipedia.com/page/Mayflower", "note": "'totaling about 102 passengers'; 'a 66-day voyage'."},
+    {"claim": "A baby boy born on the way was named Oceanus", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mayflower", "note": "Oceanus Hopkins, born during the crossing."},
+    {"claim": "They wanted to worship in their own way, and the king's officers would not allow it", "result": "ok", "source": "https://grokipedia.com/page/Plymouth_Colony", "note": "Officers fined those who stayed away from church, watched their houses and jailed their leaders. More than half of those aboard were not of the Pilgrims' church, but the stem says only that the Pilgrims set out 'with 102 passengers aboard', which is true."},
+    {"claim": "Wrong choice and context: the Speedwell leaked and was left behind in England", "result": "ok", "source": "https://grokipedia.com/page/Mayflower", "note": "'leaked again, forcing a final return to Plymouth, England'. It never made this crossing."},
+    {"claim": "Wrong choice and context: the Susan Constant carried settlers to Jamestown", "result": "ok", "source": "https://en.wikipedia.org/wiki/Susan_Constant", "note": "The largest of the three ships of 1606-07."},
+    {"claim": "Wrong choice and context: Hudson sailed the Half Moon for the Dutch", "result": "ok", "source": "https://en.wikipedia.org/wiki/Halve_Maen", "note": "For the Dutch East India Company, 1609."},
+    {"claim": "Context: to what is now Massachusetts", "result": "ok", "source": "https://en.wikipedia.org/wiki/Mayflower", "note": "Anchored 'near the tip of Cape Cod'."}
+   ]
+  },
+  "4abcd605bb": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 1620", "result": "ok", "source": "https://avalon.law.yale.edu/17th_century/mayflower.asp", "note": "The Compact is dated at Cape Cod, November 11, 1620. Grokipedia: Cape Cod sighted November 9, 1620."},
+    {"claim": "The first house was begun at Plymouth on Christmas Day", "result": "ok", "source": "https://www.gutenberg.org/files/24950/24950-h/24950-h.htm", "note": "Bradford: 'ye 25. day begane to erecte ye first house for comone use'. By the settlers' own calendar. Wikipedia (Plymouth Colony) starts the building on December 23; Bradford, who was there, is the better source, and Grokipedia agrees with him."},
+    {"claim": "About half of the passengers died before spring was over", "result": "ok", "source": "https://grokipedia.com/page/Plymouth_Colony", "note": "'Of the original 102 passengers, 51 died between December 1620 and May 1621.' Bradford: 'halfe of their company dyed'."},
+    {"claim": "Wrong choices 1492, 1776 and 1861", "result": "ok", "source": "https://en.wikipedia.org/wiki/American_Civil_War", "note": "Columbus's first voyage, the Declaration, the start of the Civil War: none is near 1620."},
+    {"claim": "Context: Columbus crossed 128 years before, in 1492", "result": "ok", "source": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus", "note": "First voyage August 3, 1492, to March 4, 1493. 1620 - 1492 = 128."},
+    {"claim": "Context: Jamestown was thirteen years old; the Declaration was 156 years away", "result": "ok", "source": "https://www.archives.gov/founding-docs/declaration-history", "note": "1620 - 1607 = 13; 1776 - 1620 = 156."}
+   ]
+  },
+  "8dec9f9c67": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: to make fair laws together and obey them", "result": "ok", "source": "https://avalon.law.yale.edu/17th_century/mayflower.asp", "note": "They 'covenant and combine' into 'a civil Body Politick', to make 'just and equal Laws', and promise 'all due Submission and Obedience'."},
+    {"claim": "Forty-one men signed at anchor off Cape Cod, before going ashore to live", "result": "ok", "source": "https://grokipedia.com/page/Mayflower_Compact", "note": "'signed by 41 adult male passengers on November 11, 1620', the day the ship anchored."},
+    {"claim": "Wrong choices: repay the merchants, live in peace with the people nearby, share all their food", "result": "ok", "source": "https://avalon.law.yale.edu/17th_century/mayflower.asp", "note": "The Compact names no merchants, no Native people and no food."},
+    {"claim": "Context: some passengers said that no one could command them on shore", "result": "ok", "source": "https://www.gutenberg.org/files/24950/24950-h/24950-h.htm", "note": "Bradford: 'discontented & mutinous speeches', that 'when they came a shore they would use their owne libertie'."},
+    {"claim": "Context: the quotation 'just and equal laws'", "result": "ok", "source": "https://avalon.law.yale.edu/17th_century/mayflower.asp", "note": "Exact but for the capital letter."},
+    {"claim": "Context: Plymouth lived under it until 1691", "result": "ok", "source": "https://grokipedia.com/page/Mayflower_Compact", "note": "'until the colony's absorption into Massachusetts Bay in 1691'."},
+    {"claim": "Context: money owed to London merchants, and peace made the next spring, were separate agreements", "result": "ok", "source": "https://grokipedia.com/page/Plymouth_Colony", "note": "The investors expected repayment after seven years; the treaty with Massasoit is of March 22, 1621."}
+   ]
+  },
+  "0f5ca4ebf2": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Squanto", "result": "ok", "source": "https://en.wikipedia.org/wiki/Squanto", "note": "Kidnapped by an English captain, lived in London, last of the Patuxet, taught the corn."},
+    {"claim": "About half had died by their first spring", "result": "ok", "source": "https://www.gutenberg.org/files/24950/24950-h/24950-h.htm", "note": "Bradford: 'in 2. or 3. moneths time halfe of their company dyed'."},
+    {"claim": "He had lived in London and spoke English", "result": "ok", "source": "https://grokipedia.com/page/Squanto", "note": "With the merchant John Slany (Slanie)."},
+    {"claim": "His village had stood where they were building", "result": "ok", "source": "https://grokipedia.com/page/Squanto", "note": "Patuxet was on the site of Plymouth. Bradford calls him 'a native of this place'."},
+    {"claim": "He showed them how to plant corn", "result": "ok", "source": "https://www.gutenberg.org/files/24950/24950-h/24950-h.htm", "note": "'showing them both ye maner how to set it, and after how to dress & tend it'."},
+    {"claim": "Wrong choice and context: Samoset greeted them in English a few days earlier, but came from Maine", "result": "ok", "source": "https://en.wikipedia.org/wiki/Samoset", "note": "March 16, 1621, six days before Squanto (March 22). He learned his English from fishermen; no kidnapping, no London, no corn, so he does not fit the stem."},
+    {"claim": "Wrong choices: Massasoit, Powhatan", "result": "ok", "source": "https://en.wikipedia.org/wiki/Massasoit", "note": "Massasoit led the Wampanoag, and Squanto translated when he came to Plymouth (Wikipedia, Plymouth Colony); Powhatan ruled in Virginia."},
+    {"claim": "Context: full name Tisquantum; Captain Thomas Hunt took him to Spain in 1614 to be sold", "result": "ok", "source": "https://grokipedia.com/page/Squanto", "note": "Taken to Málaga 'for sale into slavery'."},
+    {"claim": "Context: home five years later, and everyone in his village dead of sickness", "result": "ok", "source": "https://en.wikipedia.org/wiki/Squanto", "note": "Back in 1619; 'all inhabitants had died'."}
+   ]
+  },
+  "c4f8de16af": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Context: 'the peace held for about forty years, until he died'", "result": "uncertain", "source": "https://grokipedia.com/page/Plymouth_Colony", "note": "It did hold until he died (about 1661), but the words read as if it ended then. Grokipedia (Plymouth Colony) says the agreement lasted 'over 50 years', and its Massasoit page says it held 'for over four decades through his lifetime and successors'; the war came in 1675, under his son Metacom. Fix: 'and he kept it as long as he lived, about forty years.'"},
+    {"claim": "Key: the Wampanoag", "result": "ok", "source": "https://grokipedia.com/page/Massasoit", "note": "Grand sachem of the Wampanoag, from the Pokanoket band."},
+    {"claim": "Three days, about ninety men, five deer", "result": "ok", "source": "https://www.pilgrimhall.org/thanksgiving-national-day-of-mourning/the-first-thanksgiving/", "note": "Winslow: 'Massasoit, with some ninety men, whom for three days we entertained and feasted'; 'they went out and killed five Deer, which they brought to the Plantation'."},
+    {"claim": "Remembered as the first Thanksgiving", "result": "ok", "source": "https://plimoth.org/for-students/homework-help/thanksgiving", "note": "Told as how it is remembered, not as its name then."},
+    {"claim": "Wrong choice: the Cherokee", "result": "ok", "source": "https://en.wikipedia.org/wiki/Cherokee", "note": "The southern mountains."},
+    {"claim": "Wrong choice: the Iroquois", "result": "ok", "source": "https://en.wikipedia.org/wiki/Iroquois", "note": "Mainly in what is now New York."},
+    {"claim": "Wrong choice: the Powhatan", "result": "ok", "source": "https://en.wikipedia.org/wiki/Pocahontas", "note": "Tidewater Virginia."},
+    {"claim": "Context: the Wampanoag lived along the coast around Plymouth", "result": "ok", "source": "https://en.wikipedia.org/wiki/Wampanoag", "note": "Villages along the east coast, Cape Cod and the islands, and Pokanoket in Rhode Island."},
+    {"claim": "Context: peace made in the spring of 1621", "result": "ok", "source": "https://en.wikipedia.org/wiki/Massasoit", "note": "March 22, 1621."},
+    {"claim": "Context: no one called it the first Thanksgiving until the 1800s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)", "note": "Alexander Young was the first, in 1841."}
+   ]
+  }
+ },
+ "unit_notes": "All nine keys are true and no wrong choice is defensible. Two small wording fixes: 'sailed to London' (they landed at Plymouth and went on by land), and the peace with Massasoit, which outlived him. The National Park Service page on White's 1590 voyage was down, so his own narrative was not read directly; Encyclopedia Virginia, Grokipedia, Wikipedia and the Park Service page on White agree on it. Grokipedia's Squanto page also has George Weymouth taking him in 1605; the draft rightly leaves that out."
+}
