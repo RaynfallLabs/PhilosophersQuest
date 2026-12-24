@@ -1,5 +1,5 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
   "49e7910076": {
@@ -10,11 +10,11 @@
    ],
    "flag": []
   },
-  "9e0ce91efd": {
+  "05b4e1f5cf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(55>45)"
+    "voice: long(56>45)"
    ],
    "flag": []
   },
@@ -69,20 +69,20 @@
    ],
    "flag": []
   },
-  "86a307ea13": {
+  "6076b14085": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(55>45)"
+   ],
    "flag": [
     "date_key: \"September 11, 2001\" is an anchor date (keyed once in the whole bank; choices far apart)"
    ]
   },
-  "e069b5c5c2": {
+  "6f61fa5335": {
    "fail": [],
    "warn": [],
-   "info": [
-    "voice: long(57>45)"
-   ],
+   "info": [],
    "flag": []
   }
  },

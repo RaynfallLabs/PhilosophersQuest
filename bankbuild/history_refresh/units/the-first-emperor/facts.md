@@ -54,3 +54,8 @@ He made the conquered kingdoms alike (one writing, one coin, one set of weights,
 - The wall: no page read has the Xiongnu or foreign kings helping to build it (F12 to F15); brick is the Ming wall's (F15).
 - The books: Li Si's speech says nothing of scripts, of teaching peasants to read or of selling books abroad (F18).
 - The smell: no source gives incense, herbs or snow (F23).
+
+## Added in the revision (2026-12-24)
+- F34. WRONG CHOICES for the order about carts (F7, F9): the same passage of Shiji 6 that sets the cart at six feet has six horses to a team (乘六馬), so there was no rule of one horse; no source has every road paved with flat stones (the great roads were of rammed earth, some perhaps topped with gravel) or a separate road for each old kingdom's carts. https://zh.wikisource.org/wiki/史記/卷006 ; https://en.shaanxi.gov.cn/as/hac/ch/201704/t20170427_1595074.html (read in a search summary)
+- F35. The Qin wall was "primarily" rammed earth with some stonework; stone was used in the mountains and rammed earth on the plains. Builders pounded the earth hard in layers with wooden rods. Grokipedia names earth, wood and stone together, so ask what MOST of it was made of. https://www.travelchinaguide.com/china_great_wall/history/qin (read in a search summary) ; https://en.wikipedia.org/wiki/Great_Wall_of_China ; https://grokipedia.com/page/Great_Wall_of_China
+- F36. Owners had to bring the forbidden books to the local officials, who burned them (Shiji 6; Grokipedia). Poetry and history were on the list; books on medicine, farming and fortune-telling were not. https://grokipedia.com/page/Burning_of_books_and_burying_of_scholars ; https://zh.wikisource.org/wiki/史記/卷006
