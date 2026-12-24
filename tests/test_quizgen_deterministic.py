@@ -262,6 +262,18 @@ def test_anti_rote_animal_is_grade_aligned(tier, status):
     assert validate_anti_rote(who, subject="animal").status == GateStatus.FAIL
 
 
+@pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
+                                         (3, GateStatus.FAIL), (5, GateStatus.FAIL)])
+def test_anti_rote_geography_is_grade_aligned(tier, status):
+    """Geography is grade-aligned (2026-12-16): T1-T2 are 5th-6th grade basics
+    (the states and capitals, the continents), and from T3 a bare name lookup
+    still fails. Geography is no attribution bank."""
+    q = make_question(question="What is the capital of Brazil?", tier=tier)
+    assert validate_anti_rote(q, subject="geography").status == status
+    who = make_question(question="Who discovered the source of the Blue Nile?", tier=3)
+    assert validate_anti_rote(who, subject="geography").status == GateStatus.FAIL
+
+
 def test_anti_rote_pattern_list_in_sync_with_moral_vision_doc():
     """The patterns in anti_rote.py must match the spec in moral_vision.md §6.
 

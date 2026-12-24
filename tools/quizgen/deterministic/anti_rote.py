@@ -11,7 +11,7 @@ Math and grammar are exempted (their action mapping in the game is
 explicitly snappy/rote — combat and scroll-reading need immediate
 recall). So are T1-T2 of a grade-aligned bank (science, from the
 2026-11-25 refresh; philosophy, from the 2026-12-06 refresh; animal, from
-the 2026-12-10 refresh): tier is school grade, and 5th- and 6th-grade basics are that tier's subject matter
+the 2026-12-10 refresh; geography, from the 2026-12-16 refresh): tier is school grade, and 5th- and 6th-grade basics are that tier's subject matter
 (Brandon, 2026-11-16 and 11-25). And philosophy may ask "Who wrote ...?"
 at every tier: naming who said or thought what is that bank's point
 (Brandon, 2026-11-26 and 12-06).
@@ -60,6 +60,7 @@ GRADE_ALIGNED_LOW_TIERS: dict[str, frozenset[int]] = {
     "science": frozenset({1, 2}),
     "philosophy": frozenset({1, 2}),
     "animal": frozenset({1, 2}),
+    "geography": frozenset({1, 2}),
 }
 
 # Banks whose point is attribution (who said, wrote or thought what): the

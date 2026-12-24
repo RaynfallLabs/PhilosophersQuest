@@ -4,9 +4,12 @@ date: 2026-05-13
 subject: geography
 in_game_action: equipping armor / shields (threshold mode)
 style_verdict: WONDER-DRIVEN — places as portals to amazement
+status: SUPERSEDED 2026-12-23 — replaced by the grade-aligned bank (bankbuild/geography_refresh/, PIPELINE.md §17.3); this design is history
 ---
 
 # Subject: Geography
+
+> **SUPERSEDED (2026-12-23).** The v2.5.0 story-ladder bank this page describes is retired. Brandon approved on 2026-12-16 a grade-aligned rebuild: tier = school grade (T1 5th ... T5 9th), 1,000 questions, 200 a tier, in 127 one-tier units (a region, or one idea across places) from a grade-by-grade curriculum map. Every question carries a hook and no name is asked bare; capitals come with what the place is like; the US follows the grades (the regions and states at T1, the US in depth at T4); maps and the compass are in, latitude and longitude numbers are out except 0 and 90; the US government's (BGN) name comes first, any other in brackets. The wonder voice of this page carries over as the hook. The live design is `bankbuild/geography_refresh/` (README.md, config.json, specs/) and PIPELINE.md §17.3. The old bank and cards are archived in `bankbuild/geography/_pre_refresh_backup/`.
 
 The geography bank teaches kids that the world is **vast, varied, and full of wonder**. Place names — Paris, Petra, Vienna, Kyoto, Iguazu, Baikal, Cusco, Marrakech — should arrive in their ears already glowing with adventure. The bank is not capitals + countries + flag-ID; it is a **guided tour of the beautiful world we live in**, where every question links a real place to a real wonder: an ancient building, a natural marvel, a cultural birthplace, an earth-process that makes a place uniquely magical.
 
