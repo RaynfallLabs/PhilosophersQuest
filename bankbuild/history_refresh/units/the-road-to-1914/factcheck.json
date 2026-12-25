@@ -1,0 +1,644 @@
+{
+ "unit": "the-road-to-1914",
+ "questions": {
+  "f8386cebae": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: France was the third power in the secret treaty of January 3, 1815",
+     "result": "ok",
+     "source": "https://archive.org/stream/congressofvienna00webs/congressofvienna00webs_djvu.txt",
+     "note": "Webster: signed by Castlereagh, Metternich and Talleyrand for Great Britain, Austria and France. Wikipedia (Secret Treaty of Vienna), Grokipedia and the 1911 Britannica agree."
+    },
+    {
+     "claim": "Wrong: Spain",
+     "result": "ok",
+     "source": "https://archive.org/stream/congressofvienna00webs/congressofvienna00webs_djvu.txt",
+     "note": "Not a party."
+    },
+    {
+     "claim": "Wrong: Sweden",
+     "result": "ok",
+     "source": "https://archive.org/stream/congressofvienna00webs/congressofvienna00webs_djvu.txt",
+     "note": "Not a party."
+    },
+    {
+     "claim": "Wrong: Turkey",
+     "result": "ok",
+     "source": "https://archive.org/stream/congressofvienna00webs/congressofvienna00webs_djvu.txt",
+     "note": "Not a party. Webster names only Bavaria, Hanover and Holland as ready to join later, so none of those three may ever be a wrong choice."
+    },
+    {
+     "claim": "Who wanted what: the czar most of Poland, Prussia's king all of Saxony; Austria and Britain objected",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+     "note": "'Russia wanted most of Poland, and Prussia wanted all of Saxony.'"
+    },
+    {
+     "claim": "They agreed to go to war over it if they had to",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Secret_Treaty_of_Vienna",
+     "note": "A defensive alliance: if one was attacked, each owed 120,000 foot and 30,000 horse. Wikipedia adds that the signers had no real intention of fighting. What set it off (not in the draft): Hardenberg of Prussia said that a refusal of Saxony would be 'tantamount to a declaration of war', and Castlereagh called that 'a most alarming and unheard-of menace' (Webster)."
+    },
+    {
+     "claim": "Metternich was foreign minister and host",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+     "note": ""
+    },
+    {
+     "claim": "Context: Talleyrand offered France's help and won it a place",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Secret_Treaty_of_Vienna",
+     "note": "Wikipedia has Talleyrand propose the treaty; Webster has Castlereagh draft it. The context claims neither, which is right."
+    },
+    {
+     "claim": "Context: the czar heard of the treaty and took less of Poland, and Prussia took less of Saxony",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/congressofvienna00webs/congressofvienna00webs_djvu.txt",
+     "note": "That he HEARD is sound: rumors reached Alexander, and he challenged Castlereagh to his face. Prussia did take less: about two-fifths of Saxony by Webster and the 1911 Britannica, 60 percent by Wikipedia, so go on giving no share. But 'took less of Poland' is loose. The stem says he wanted MOST of Poland, and most is what he got; Webster has him give up only the city of Thorn after the treaty, and he had offered to make Thorn and Cracow free cities before it. FIX: 'Rumors of the treaty reached the czar, the talk of war died down, and by February there was a bargain: he kept most of Poland but not all of it, and Prussia took only part of Saxony.'"
+    }
+   ]
+  },
+  "d7e19e8dbc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the end of forced labor stayed",
+     "result": "ok",
+     "source": "https://austria-forum.org/af/AEIOU/Silvesterpatent/Silvesterpatent_english",
+     "note": "When the patent of December 31, 1851 took back the constitution and the basic rights, what remained was the equality of citizens before the law and the abolition of economic servitude. Grokipedia: the end of serfdom 'outlasted the political defeats of the revolutionaries'."
+    },
+    {
+     "claim": "Wrong: newspapers could print what they liked",
+     "result": "ok",
+     "source": "https://austria-forum.org/af/AustriaWiki/Silvesterpatente",
+     "note": "Ended by the end of 1851, as the stem says: 'Das Silvesterpatent schaffte die Pressefreiheit ebenso ab'. The German Historical Museum's Chronik 1852 says the same. A stricter press law had come on March 13, 1849, and the press order of May 27, 1852 put the new controls in detail. F10 dates the loss by the order of 1852 only: mend it."
+    },
+    {
+     "claim": "Wrong: an elected parliament voted on the laws",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Revolutions_of_1848_in_the_Austrian_Empire",
+     "note": "The parliament at Kremsier was dissolved in March 1849; the constitution given in its place never took effect and was repealed on December 31, 1851."
+    },
+    {
+     "claim": "Wrong: Hungary was ruled by its own ministers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848",
+     "note": "The first ministry (Batthyany) came with the April Laws of 1848; the Hungarian state ended on August 13, 1849."
+    },
+    {
+     "claim": "Second right answer looked for: equality before the law",
+     "result": "ok",
+     "source": "https://austria-forum.org/af/AEIOU/Silvesterpatent/Silvesterpatent_english",
+     "note": "It also stayed. It is not offered and must never be."
+    },
+    {
+     "claim": "Metternich driven out after nearly forty years over foreign affairs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Klemens_von_Metternich",
+     "note": "Grokipedia: in office from August 4, 1809; the draft's fact sheet has October 1809. He resigned on March 13, 1848. Either way a little over 38 years."
+    },
+    {
+     "claim": "Franz Joseph emperor that December, at eighteen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria",
+     "note": "December 2, 1848."
+    },
+    {
+     "claim": "Context: the law of September 1848; Kudlich, a peasant's son; he could not raise the peasants in October",
+     "result": "ok",
+     "source": "https://sites.ohio.edu/chastain/ip/kudlich.htm",
+     "note": "Moved on July 25 and argued on July 26. September 7 by habsburger.net, September 8 here: 'September' is right. The peasants 'rallied to the conservative camp'."
+    },
+    {
+     "claim": "Context: Croats, Serbs and Romanians on the emperor's side; about 200,000 men from the czar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848",
+     "note": "'A 200,000 strong army with 80,000 auxiliary forces.' Grokipedia gives about 190,000 in one place and over 100,000 in another."
+    }
+   ]
+  },
+  "6a80302758": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the royal army was to keep Garibaldi from marching on Rome",
+     "result": "ok",
+     "source": "https://archive.org/stream/garibaldimakingo0000unse/garibaldimakingo0000unse_djvu.txt",
+     "note": "CAVOUR'S OWN WORDS, from his dispatch to his minister in Paris on the talk with Napoleon III at Chambery: 'Not being able to forestall Garibaldi at Naples, we must stop him elsewhere, that is to say, in Umbria and the Marches', and Rome was to be declared 'inviolable' (Trevelyan, 1911). Martinengo-Cesaresco: otherwise Garibaldi would invade from the south, 'and this Cavour was determined to prevent'. Good enough to quote in the context."
+    },
+    {
+     "claim": "Wrong: bring Garibaldi fresh men and guns",
+     "result": "ok",
+     "source": "https://archive.org/stream/garibaldimakingo0000unse/garibaldimakingo0000unse_djvu.txt",
+     "note": "Not the purpose. A few gunners and some companies of regulars did join him on the Volturno, but they came from Naples, not with the army that crossed the pope's lands."
+    },
+    {
+     "claim": "Wrong: arrest Garibaldi for breaking orders",
+     "result": "ok",
+     "source": "https://archive.org/stream/garibaldimakingo0000unse/garibaldimakingo0000unse_djvu.txt",
+     "note": "No such order in the parts of Trevelyan read (June to November 1860). He had crossed the straits against Cavour's wish, so the choice is a fair one."
+    },
+    {
+     "claim": "Wrong: help Garibaldi to capture the pope",
+     "result": "ok",
+     "source": "https://archive.org/stream/garibaldimakingo0000unse/garibaldimakingo0000unse_djvu.txt",
+     "note": "The opposite of 'inviolable'."
+    },
+    {
+     "claim": "Sailed in May 1860 with about a thousand in red shirts; Sicily and Naples by September",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giuseppe_Garibaldi",
+     "note": "May 5, May 11, September 7. Wikipedia counts 1,089 volunteers. The army crossed into the pope's lands on September 11 and won at Castelfidardo on September 18."
+    },
+    {
+     "claim": "Would rather have had a republic, but fought for Victor Emmanuel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giuseppe_Garibaldi",
+     "note": ""
+    },
+    {
+     "claim": "Context: French soldiers guarded the pope; Cavour feared a war with France",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Camillo_Benso,_Count_of_Cavour",
+     "note": "'France in that case would declare war to defend the Pope.'"
+    },
+    {
+     "claim": "Context: what he asked for, what he was offered, the seed corn",
+     "result": "ok",
+     "source": "https://archive.org/stream/garibaldimakingo0000unse/garibaldimakingo0000unse_djvu.txt",
+     "note": "He 'asked to be continued in power for another year as the King's Lieutenant' and for his officers' ranks to be recognized. He was offered an estate for his son Menotti, a post at court for the younger son, a dowry for his daughter, 'a royal castle and a steamer for himself', and 'refused them all'. 'A bag of seed-corn for his farm.' November 9, 1860."
+    },
+    {
+     "claim": "Context: met the king that October",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Giuseppe_Garibaldi",
+     "note": "October 26, 1860, near Teano."
+    }
+   ]
+  },
+  "a6d0ae598d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the officer also brought word that the prince had stepped aside",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/original-and-edited-versions-of-the-ems-dispatch-july-13-1870",
+     "note": "The long form gives the adjutant two things to say: 'His Majesty had now received from the Prince confirmation of the news which Benedetti had already received from Paris', and 'that he had nothing further to say to the Ambassador'. The short form keeps only the second. The adjutant's own report (sent home by the American minister) agrees: he went at about 2 o'clock with word of the Prince's written renunciation."
+    },
+    {
+     "claim": "Wrong: the king's regret for his hard words",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/original-and-edited-versions-of-the-ems-dispatch-july-13-1870",
+     "note": "In neither form, read line by line, nor in the adjutant's report. The king does say in the long form that he had refused somewhat severely; he does not regret it."
+    },
+    {
+     "claim": "Wrong: an offer to talk again the next day",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/original-and-edited-versions-of-the-ems-dispatch-july-13-1870",
+     "note": "The opposite: he had decided 'not to receive the French envoy again'. By the adjutant's report he 'must decline definitively' to say more."
+    },
+    {
+     "claim": "Wrong: a letter to France's own emperor",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1870/d175",
+     "note": "In neither form and not in the report."
+    },
+    {
+     "claim": "The short form still told readers that the prince had withdrawn",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/original-and-edited-versions-of-the-ems-dispatch-july-13-1870",
+     "note": "It opens with 'the renunciation by the hereditary Prince of Hohenzollern'. The stem asks what the OFFICER brought, so this is no second right answer, and the context does not say that Bismarck hid it."
+    },
+    {
+     "claim": "Stopped on a walk at Ems; the promise asked for; the king refused; a long telegram that evening",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/original-and-edited-versions-of-the-ems-dispatch-july-13-1870",
+     "note": "'Intercepted me on the Promenade.'"
+    },
+    {
+     "claim": "Bismarck had beaten Denmark and Austria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Franco-Prussian_War",
+     "note": "1864 and 1866."
+    },
+    {
+     "claim": "'He held that a war with France had to come before Germany could be one country'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Franco-Prussian_War",
+     "note": "The words are from his memoirs, written long after: 'I did not doubt that a Franco-German war must take place before the construction of a United Germany could be realised.' Historians dispute how far he planned the war. FIX: 'and he wrote later that he had never doubted that a war with France must come before Germany could be one country'."
+    },
+    {
+     "claim": "France declared war within a week",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Franco-Prussian_War",
+     "note": "July 19, six days after."
+    },
+    {
+     "claim": "Context: 'The prince had already turned the throne down'",
+     "result": "uncertain",
+     "source": "https://de.wikipedia.org/wiki/Emser_Depesche",
+     "note": "It was his father, Prince Karl Anton, who gave it up in his name on July 12, and it is the father's letter that the long form means. The key may stand. FIX: 'The prince's father had already withdrawn his name, and the king sent the ambassador word of it ...'"
+    },
+    {
+     "claim": "Context: the memoirs, letter for letter",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/bismarck-remembers-the-evening-the-ems-dispatch-was-edited-july-13-1870",
+     "note": "'I reduced the telegram by striking out words, but without adding or altering'; 'will have the effect of a red rag upon the Gallic bull'. The guests were Roon and Moltke. The quotation in the context begins at 'a red rag', which is exact."
+    },
+    {
+     "claim": "Context: south German states joined; emperor in January 1871",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Franco-Prussian_War",
+     "note": "January 18, 1871."
+    }
+   ]
+  },
+  "ceb37c1937": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: to talk over at once what to do",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+     "note": "'If either Government had grave reason to expect an unprovoked attack by a third Power, or something that threatened the general peace, it should immediately discuss with the other whether both Governments should act together ... and, if so, what measures they would be prepared to take in common.'"
+    },
+    {
+     "claim": "Wrong: guard the French coast with British ships",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+     "note": "The letter says that the placing of the fleets 'is not based upon an engagement to co-operate in war'. The promise about the coast came on August 2, 21 months later, and it waited on Parliament's support. The stem's date keeps this choice wrong; do not take the date out."
+    },
+    {
+     "claim": "Wrong: send a British army across the Channel",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+     "note": "The letter says that the talks of the experts were no engagement 'that commits either Government to action'."
+    },
+    {
+     "claim": "Wrong: stay out unless Belgium was attacked",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+     "note": "Belgium is not in it."
+    },
+    {
+     "claim": "The letter's last sentence",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+     "note": "Grey's reading, as Hansard prints it, stops at 'take in common'. The letter had one more sentence, seen here only in a search extract: if the measures involved action, the plans of the General Staffs would at once be taken into consideration, and the Governments would then decide what effect to give them. It promises no army, so the key and the wrong choices stand. OPTIONAL, and good for a card: 'He read out all but its last sentence, which spoke of the generals' plans.' Open a full text first."
+    },
+    {
+     "claim": "Italy: when it had to fight",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/triple-alliance-with-austria-and-italy-may-20-1882",
+     "note": "Article II: France attacks Italy, and both partners help it with all their forces; France attacks Germany unprovoked, and Italy helps Germany. Article III: one or two partners attacked, unprovoked, by two or more outside great powers, and all three fight. Article IV: a partner that begins a war because it is threatened is owed only friendly neutrality. So 'said when each must fight' and 'could bind it to fight' are both right."
+    },
+    {
+     "claim": "Germany and Austria-Hungary, 1879",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/dualalli.asp",
+     "note": "Full help if Russia attacked; friendly neutrality against anyone else unless Russia joined in."
+    },
+    {
+     "claim": "France and Russia: each would fight Germany if Germany attacked the other",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/frrumil.asp",
+     "note": "Article 1. It also covered an attack by Italy or by Austria with Germany's support. Article 2 bound both to call up their armies at once if any power of the Triple Alliance did, which nothing in the draft contradicts."
+    },
+    {
+     "claim": "Britain settled its quarrels with both; Triple Entente",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Triple_Entente",
+     "note": "1904 and 1907; no promise of defense."
+    },
+    {
+     "claim": "Context: Italy stayed out because it held Austria-Hungary to be the attacker",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Triple_Alliance_(1882)",
+     "note": "Given as Italy's own reason, which is right for an OPEN question."
+    },
+    {
+     "claim": "Context: France hoped for more; August 2",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1914/aug/03/statement-by-sir-edward-grey",
+     "note": "The letter itself says that the ambassador had asked whether France 'could in that event depend upon the armed assistance of the other'."
+    }
+   ]
+  },
+  "6fe98d57a4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: eight",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/59794/59794-h/59794-h.htm",
+     "note": "How they were voted: Asquith's bargain of February 1909 was four at once and four more if they were needed; on July 26, 1909 McKenna told Parliament that the second four would be built (Spectator, July 31, 1909). 'In the end' must stay in the stem."
+    },
+    {
+     "claim": "Wrong: four",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anglo-German_naval_arms_race",
+     "note": "Only the first half of the bargain; false of 'in the end'."
+    },
+    {
+     "claim": "Wrong: five",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/59794/59794-h/59794-h.htm",
+     "note": "No source."
+    },
+    {
+     "claim": "Wrong: ten",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/59794/59794-h/59794-h.htm",
+     "note": "No source."
+    },
+    {
+     "claim": "McKenna asked in 1909 for six",
+     "result": "uncertain",
+     "source": "https://gutenberg.org/files/59794/59794-h/59794-h.htm",
+     "note": "Churchill puts it in the spring of 1909; Wikipedia puts the Admiralty's proposal in December 1908. FIX, true of both: 'asked for six new ones for the year 1909'."
+    },
+    {
+     "claim": "The two ministers offered four, and wanted the money for reforms",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/59794/59794-h/59794-h.htm",
+     "note": "'The Chancellor of the Exchequer and I therefore proposed that four ships should be sanctioned for 1909.'"
+    },
+    {
+     "claim": "Context: Churchill's sentence, letter for letter",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/59794/59794-h/59794-h.htm",
+     "note": "'In the end a curious and characteristic solution was reached. The Admiralty had demanded six ships: the economists offered four: and we finally compromised on eight.' Exact, colons and all."
+    },
+    {
+     "claim": "Context: 'We want eight and we won't wait'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anglo-German_naval_arms_race",
+     "note": "A Conservative member of Parliament coined it."
+    },
+    {
+     "claim": "Context: 29 against 17",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Anglo-German_naval_arms_race",
+     "note": "The table is Niall Ferguson's (The Pity of War, page 85). Others count 20 to 13 without battle cruisers, and Grokipedia alone has several different pairs. Say whose it is. FIX: 'By the historian Niall Ferguson's count Britain had 29 ... and Germany 17'."
+    },
+    {
+     "claim": "Context: 'fear of the German fleet had pushed Britain toward France and Russia'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Anglo-German_naval_arms_race",
+     "note": "A cause of the two camps, told flat in the bank's own voice, in a unit where blame is OPEN. Grokipedia gives it, but also historians who make the ships a lesser cause, and the agreement with France (1904) came before the Dreadnought. FIX: 'had helped to push'."
+    },
+    {
+     "claim": "Launched 1906; put every older battleship out of date",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)",
+     "note": "February 10, 1906; ten 12-inch guns; 21 knots."
+    }
+   ]
+  },
+  "6a53aa9186": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: by carrying out reforms, in the trial's own words",
+     "result": "ok",
+     "source": "https://archive.org/stream/derprozessgegend01prin/derprozessgegend01prin_djvu.txt",
+     "note": "THE TRIAL RECORD ITSELF (Pharos, Berlin 1918, from the shorthand notes), page 32. Asked whether he had thought the archduke an able man, Princip said that he took him for a man of work 'der als kuenftiger Herrscher bestimmte Ideen und Reformen durchgefuehrt haette, die uns im Wege standen': who as future ruler would have carried out certain ideas and reforms that stood in our way. The judge at once asked whether he had heard that the archduke meant to grant some of the Slavs' demands, and said, 'So that is why you killed him'; no answer is recorded. Cite this in F36. The form 'prevented our union by carrying out certain reforms' is Clark's English (page 49), which was not opened."
+    },
+    {
+     "claim": "Wrong: by going to war with Serbia",
+     "result": "ok",
+     "source": "https://archive.org/stream/derprozessgegend01prin/derprozessgegend01prin_djvu.txt",
+     "note": "Princip did not say it. All he says of war is that he had not known that war would come (about page 41). It was his companion Grabez who told the court (page 46) that the army's exercises had looked like preparation for an attack on Serbia. So 'He told the court' must stay tied to Princip alone."
+    },
+    {
+     "claim": "Wrong: by giving Bosnia to Hungary",
+     "result": "ok",
+     "source": "https://archive.org/stream/derprozessgegend01prin/derprozessgegend01prin_djvu.txt",
+     "note": "Not in his examination, pages 30 to 41."
+    },
+    {
+     "claim": "Wrong: by winning over Serbia's king",
+     "result": "ok",
+     "source": "https://archive.org/stream/derprozessgegend01prin/derprozessgegend01prin_djvu.txt",
+     "note": "Not in his examination."
+    },
+    {
+     "claim": "The bomb, the car behind, the visit to the wounded, the driver not told, the wrong turn, the stop",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+     "note": "Cabrinovic at about 10:10; it went off under the next car and hurt 16 to 20 people; Potiorek did not tell the drivers; Lojka turned right at the Latin Bridge, was called to stop, and stalled close to Princip."
+    },
+    {
+     "claim": "Princip: Bosnian Serb, nineteen; shot both; wanted the South Slavs in one country",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gavrilo_Princip",
+     "note": "Born July 25, 1894."
+    },
+    {
+     "claim": "Context: 'a comfortable, fair and good life'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand_of_Austria",
+     "note": "His letter to Berchtold, February 1, 1913. In the same letter he gives his reasons for not wanting war with Serbia."
+    },
+    {
+     "claim": "Context: historians disagree about how much that weighed with Princip",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/derprozessgegend01prin/derprozessgegend01prin_djvu.txt",
+     "note": "The doubter (Zametica) could not be opened: the page of the article cited in F36 shows only a table of contents. The record gives a firmer line: page 37, 'das Hauptmotiv ... war: Rache zu nehmen fuer das serbische Volk'; page 31, he is a peasant's son and had seen his people's misery. FIX: 'It was not his only reason: he said that his chief motive was revenge for his people, and that as a peasant's son he had seen how poor they were.'"
+    },
+    {
+     "claim": "Context: under twenty, too young to be hanged; died in prison in 1918",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gavrilo_Princip",
+     "note": "27 days short of twenty; twenty years; April 28, 1918."
+    },
+    {
+     "claim": "Context: the sandwich, 'no further than a Brazilian novel of 2001'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/J%C3%B4_Soares",
+     "note": "The novel is of 1998: O Homem que Matou Getulio Vargas (Companhia das Letras). Only its English translation, Twelve Fingers, is of 2001, which is the date that Mike Dash gives. FIX: 'has been traced back no further than a Brazilian comic novel of 1998'. Mend F38, R3 and the line 'no source before 2001' under Myths."
+    }
+   ]
+  },
+  "ed6ff2e8a9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: hold Serbia's capital until it kept its word",
+     "result": "ok",
+     "source": "https://www.marxists.org/deutsch/archiv/kautsky/1919/krieg/12-ultimatum.html",
+     "note": "The letter of July 28, read in German: every reason for war falls away, but Austria should hold 'ein Faustpfand (Belgrad)', a pledge, to force the promises to be carried out; 'on this basis' he was ready to mediate."
+    },
+    {
+     "claim": "Wrong: call off its army and accept the answer",
+     "result": "ok",
+     "source": "https://www.marxists.org/deutsch/archiv/kautsky/1919/krieg/12-ultimatum.html",
+     "note": "The nearest of the three. On the Serbian answer he wrote that he would never have advised calling up the army after it. But the letter asks for the opposite of a recall: the army must have a visible satisfaction, and that was the condition of his help. Safe because the stem asks what he wanted done NEXT."
+    },
+    {
+     "claim": "Wrong: wait until Serbia had tried the plotters",
+     "result": "ok",
+     "source": "https://www.marxists.org/deutsch/archiv/kautsky/1919/krieg/12-ultimatum.html",
+     "note": "Not in the note or the letter."
+    },
+    {
+     "claim": "Wrong: let the czar judge the quarrel",
+     "result": "ok",
+     "source": "https://www.marxists.org/deutsch/archiv/kautsky/1919/krieg/12-ultimatum.html",
+     "note": "He offered himself. Serbia had offered the court at The Hague or the great powers, never the czar alone."
+    },
+    {
+     "claim": "July 5: full support, even if it meant war with Russia",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/the-blank-check-ladislaus-count-von-szoegyeny-marich-berlin-to-leopold-count-von-berchtold-july-5-1914",
+     "note": "By the ambassador's report; he first had to consult the chancellor."
+    },
+    {
+     "claim": "Ten demands written to be refused",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/July_Crisis",
+     "note": "The ministers in Vienna on July 7 wanted demands so hard as to make a refusal 'almost certain' (Oxford University Press's account of the minutes), so this is what the men said themselves, not a verdict."
+    },
+    {
+     "claim": "Serbia accepted most, some with conditions, and refused one outright",
+     "result": "ok",
+     "source": "https://wwi.lib.byu.edu/index.php/The_Serbian_Response_to_the_Austro-Hungarian_Ultimatum_(English_Translation)",
+     "note": "Read point by point: conditions on 3, 4, 5 and 9; the sixth refused."
+    },
+    {
+     "claim": "Context: Bethmann Hollweg's words, 'that we wish to hold Austria back'",
+     "result": "uncertain",
+     "source": "https://wwi.lib.byu.edu/index.php/The_Pledge_Plan",
+     "note": "Exact, but it is half of the telegram, and the half that tells against him, in a unit where blame is OPEN. The same telegram says that the point was to reach Austria's aim 'without at the same time bringing on a world war', and, if war came, of 'improving the conditions under which we shall have to wage it'. FIX: 'Chancellor Bethmann Hollweg passed the idea on that evening. He wrote that Austria should get what it wanted \"without at the same time bringing on a world war,\" but also that his ambassador must not give the impression \"that we wish to hold Austria back.\"'"
+    },
+    {
+     "claim": "Context: it was late; war declared that morning; Franz Joseph's consent",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/article/58047/wwi-centennial-austria-hungary-declares-war-serbia",
+     "note": "At about 11 in the morning; the idea went to Vienna only in the evening."
+    }
+   ]
+  },
+  "90996c66f9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: 1914",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_lamps_are_going_out",
+     "note": "Monday, August 3, at dusk. The year stands in no other stem and in no context of the draft (searched)."
+    },
+    {
+     "claim": "Wrong: 1815, 1871, 1939",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_lamps_are_going_out",
+     "note": "None fits the chain of declarations."
+    },
+    {
+     "claim": "The remark, letter for letter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_lamps_are_going_out",
+     "note": "'The lamps are going out all over Europe, we shall not see them lit again in our life-time.'"
+    },
+    {
+     "claim": "'By his own later account he said'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/The_lamps_are_going_out",
+     "note": "Not quite. In the memoir it is the FRIEND who remembers: 'My friend recalls that I remarked on this with the words ...', and the friend 'thinks' that it was August 3. FIX: 'As the friend remembered it, he said, ...', and in the context 'Grey printed the words in his memoirs, in 1925, as the friend remembered them.' The friend was the editor J. A. Spender, who said so in 1927."
+    },
+    {
+     "claim": "First printed in 1925",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_lamps_are_going_out",
+     "note": "'First published in Grey's memoirs in 1925.' No earlier print was found."
+    },
+    {
+     "claim": "The chain, and five weeks since Sarajevo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_Kingdom_declaration_of_war_upon_Germany_(1914)",
+     "note": "June 28 to August 3 is five weeks and a day. Belgium the next morning; Britain at war from 11 p.m., midnight in Berlin."
+    },
+    {
+     "claim": "Context: Fischer 'said in 1961 that Germany's leaders had provoked it on purpose'",
+     "result": "uncertain",
+     "source": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=144511&section=9",
+     "note": "Wikipedia sums him up so, but his book of 1961 (English edition, page 88) says it more narrowly: Germany's leaders 'willed and coveted the Austro-Serbian war', 'deliberately faced the risk of a conflict with Russia and France', and 'must bear a substantial share of the historical responsibility'. FIX: 'said in 1961 that Germany's leaders had wanted Austria-Hungary's war on Serbia and had knowingly risked a great one'."
+    },
+    {
+     "claim": "Context: Clark's smoking gun",
+     "result": "ok",
+     "source": "https://historynet.com/mhq-reviews-was-there-a-crime-in-the-tragedy-of-the-great-war/",
+     "note": "'There is no smoking gun in this story; or rather, there is one in the hands of every major character.' The two men stand side by side and neither is made right."
+    }
+   ]
+  },
+  "de667987f4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: France could wait, but Germany could not",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/16331/16331-h/16331-h.htm",
+     "note": "The speech read whole: 'France could wait; we, however, could not, because a French invasion in our lower Rhein flank would have proved fatal.'"
+    },
+    {
+     "claim": "Wrong: Belgium had turned down a fair price",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/16331/16331-h/16331-h.htm",
+     "note": "Not in the speech, which calls Belgium's protest rightful. But know that the German note of August 2 did offer to pay cash for supplies and to make good any damage, and that Belgium did refuse. It is wrong only because the stem asks what he told the Reichstag, so those words must stay."
+    },
+    {
+     "claim": "Wrong: Britain had said that it would stay out",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/16331/16331-h/16331-h.htm",
+     "note": "He did speak of Britain, so F52 is mistaken for the speech as a whole: 'as long as she remains neutral' the fleet would not attack France's northern coast. He never said that Britain had promised to stay out. The choice stands."
+    },
+    {
+     "claim": "Wrong: the generals had marched without asking",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/16331/16331-h/16331-h.htm",
+     "note": "Not said."
+    },
+    {
+     "claim": "Second right answer looked for: France was about to go through Belgium itself",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/16331/16331-h/16331-h.htm",
+     "note": "He did say this ('We knew, however, that France was ready to invade Belgium'). It is not offered and must never be."
+    },
+    {
+     "claim": "Against international law; the wrong made good once the goal was reached",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/16331/16331-h/16331-h.htm",
+     "note": "'This is contrary to international law'; 'We shall try to make good the injustice we have committed as soon as our military goal has been reached.'"
+    },
+    {
+     "claim": "'A scrap of paper', by the ambassador's report, that evening",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/56360/pg56360-images.html",
+     "note": "Goschen: 'just for a scrap of paper, Great Britain was going to make war on a kindred nation'. Between about seven and nine in the evening of August 4."
+    },
+    {
+     "claim": "The treaty of 1839",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_London_(1839)",
+     "note": "Five powers, Prussia among them, guaranteed that Belgium would be neutral."
+    },
+    {
+     "claim": "Context: about six weeks; Liege within days; the way through Belgium",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Schlieffen_Plan",
+     "note": "The six weeks are Moltke's words of May 1914, and Liege was to be seized by the fifth day. Schlieffen's name was given to the plan after the war, and Terence Zuber disputes that there was one plan."
+    },
+    {
+     "claim": "Context: Nicholas II called up the whole army on July 30",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/July_Crisis",
+     "note": "Stated as a fact with its man. STANCE: no man is named for Germany's own march. OPTIONAL FIX: 'Germany's war plan, named for General Schlieffen and carried out by General Moltke, ...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 4, error 1, uncertain 5. NO KEY FAILS AND NO WRONG CHOICE IS A SECOND RIGHT ANSWER. ONE ERROR: the Brazilian novel with the sandwich is of 1998; 2001 is its English translation. FIVE UNCERTAIN, each a clause: (1) Vienna: the czar still got MOST of Poland, so 'took less of Poland' misleads; (2) Ems: the prince's FATHER withdrew him, and Bismarck's view that a war must come first is from his memoirs; (3) the ships: 'for the year 1909', Ferguson's name on 29 to 17, and 'had helped to push'; (4) July 28: Bethmann Hollweg is quoted by half; (5) the lamps: the friend remembered the words, and Fischer in 1961 said something narrower. BLAME: no stem, key or context settles it. Three lines lean and have fixes above: fear of the German fleet (Q6), the half quotation (Q8), Fischer put too strongly (Q9). EACH STEP AND ITS MAN: Wilhelm, Berchtold, Franz Joseph, Bethmann Hollweg, Nicholas and Grey are named. Two gaps: Q9 gives the chain by countries, which is fair in a question on the date, and nobody is named for the march into Belgium (Moltke's plan, the Kaiser's order). Poincare is in no question, so the card should have him. PRINCIP: the trial record of 1918 was read in German. Reforms are on page 32, and 'by carrying out reforms' is what he said. He said nothing of the archduke making war on Serbia; that fear was Grabez's (page 46). His chief motive in his own words (page 37) was revenge for the Serbian people. A historian has asked in the Austrian History Yearbook whether any text of the trial is wholly authentic, so 'by the record of his trial' is a safe phrase for the card. RESERVES. R1 (Fischer's list): USABLE WITH MENDS. Key clear: the list is dated September 9, 1914, and critics answered that it was 'not produced until after the war had begun'. 'The Kaiser had never signed it' MUST GO: no page read shows that he ever approved it, and it is usually called a discussion paper and never adopted policy, so it may be true and is near a real objection. Use 'It said nothing about France' (false: it asks for the Briey ore field and a huge payment). 'Only a copy of it had been found' could not be checked: use 'It had been forged after the war'. 'A general had written it' is false (Kurt Riezler, for the chancellor). Give Fischer's claim as in Q9. R2 (Moltke and the trains): USABLE WITH MENDS. Key clear in Moltke's own memoirs, about page 20: the army's movement cannot be improvised and is 'das Ergebnis einer vollen, muehsamen Jahresarbeit'. He says the arrangements, not the trains by name, so key 'The plans had taken a whole year to make'. 'The troops were already in Belgium' MUST GO: Wikipedia's account has Moltke object that troops were already moving toward Luxembourg and Belgium. Use 'Russia had not declared war'. The votes of the Reichstag and Austria-Hungary's consent are in no source. Moltke gave a second reason, an armed France left behind him, which must never be a wrong choice. The context should add that General von Staab wrote in 1925 that it could have been done. R3 (the sandwich): not beside Q7, whose context gives it away; key sound, date 1998. R4 (Strasbourg): USABLE. The eight cities include Marseille, Lyon and Bordeaux, and only Strasbourg was hung in black crepe and wreaths. R5 (the czar takes back his order): USABLE WITH A MEND. Wikipedia: he ordered the whole army called up, then, after an appeal for peace from Wilhelm, 'cancelled it as a sign of his good faith'. The Oxford account agrees on the night of July 29 and adds his own words, that he would not be responsible for a monstrous slaughter; Grokipedia says that he had approved only a partial call-up. Ask 'What had come that evening?', which leaves his reasons open. The three wrong choices are false: the generals pressed him the other way, and Serbia's promise and a railroad strike are in no source read. R6 (Dreadnought a mistake): NOT USABLE beside Q6, and no page read names a British critic who said it. FACT SHEET TO MEND: F10 (press freedom ended with the patent of December 31, 1851), F16 (the father withdrew him), F28 (December 1908 or spring 1909), F31 (Ferguson), F36 (cite the trial record, page 32), F38 (1998), F46 (the friend's memory), F48 (Fischer's own words), F52 (he did speak of Britain). NOT OPENED: Clark and Albertini; Fischer's book (his sentence read on the Open University's page and in a search extract); a full text of Grey's letter with its last sentence; Ferguson's book; Zametica; Benedetti's own account of the walk; the minutes of July 7."
+}

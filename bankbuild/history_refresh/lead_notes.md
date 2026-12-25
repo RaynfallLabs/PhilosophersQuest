@@ -492,3 +492,9 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   the Brazilian petition, and the judge's swap for its first wrong choice; the rum in Fox's sum. Sharpe's
   trial record goes beside his own account of what he had planned. R6 is usable only with the fact-check's
   new wrong choices.
+- `the-road-to-1914`, after the fact-check: take its mends. Nothing may lean on who was to blame: Bethmann
+  Hollweg's telegram is quoted by both its halves, fear of the German fleet 'had helped to push' Britain, and
+  Fischer is given as his book of 1961 puts it. Princip's reforms and his chief motive (revenge for his people)
+  are by the record of his trial. The sandwich is traced to a Brazilian comic novel of 1998. The friend
+  remembered Grey's words. R4 (Strasbourg) is usable as it stands; R1, R2 and R5 with their mends. Card:
+  Poincare, and who planned and ordered the march into Belgium.
