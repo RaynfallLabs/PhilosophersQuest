@@ -1,0 +1,23 @@
+{
+ "unit": "people-who-changed-things-for-others",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 2,
+   "severity": "medium",
+   "what": "Her group made a list of the rights that belong to every person in the world.",
+   "fix": "Her group wrote a list of the rights that its members thought every person should have.",
+   "why": "The bank's own voice says that everything on the Universal Declaration's list is a right that belongs to everyone. That list includes food, housing and medical care (its Article 25), which moral_vision 3.9 says must never be taught as natural rights. Attribute it."
+  },
+  {
+   "where": "23225d5070",
+   "rule": 2,
+   "severity": "low",
+   "what": "that wrote down the rights that every person should have.",
+   "fix": "that wrote a list of rights for every person in the world.",
+   "why": "Stem. The same point in a milder form: say what the group did, without vouching for the list. (This changes the stem's hash.)"
+  }
+ ],
+ "note": "T1 audit, questions and card read. The rights list needs attribution in the card (medium) and, more mildly, in the stem (low). The rest is clean: real deeds, no sermon."
+}

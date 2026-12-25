@@ -1,0 +1,15 @@
+{
+ "unit": "the-famous-founders",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "More than 300 people were held in slavery at Mount Vernon. Washington owned 123 of them himself",
+   "fix": "Washington kept more than 300 people in slavery at Mount Vernon. He owned 123 of them himself",
+   "why": "Passive just where the doer is Washington. The context of aaa30755d3 says plainly that he kept them."
+  }
+ ],
+ "note": "T1 audit, questions and card read. One medium point in the card. The stance is met otherwise: deeds, not praise, with Washington's and Jefferson's slaves counted and the Madisons' slave Paul Jennings named."
+}

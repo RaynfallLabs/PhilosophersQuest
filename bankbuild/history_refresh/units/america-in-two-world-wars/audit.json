@@ -1,0 +1,15 @@
+{
+ "unit": "america-in-two-world-wars",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "schools where they were not allowed to speak Navajo",
+   "fix": "boarding schools that forbade them to speak Navajo",
+   "why": "Names who forbade it, as the context of 028d44a740 and F32 do."
+  }
+ ],
+ "note": "T1 audit, questions and card read. One low point in the card. The Nazis are named as the murderers, gently; the card says that jobs were still scarce after years of Roosevelt's programs, and nothing credits them with ending the Depression. The atomic bomb and the internment are T5's by units.json, so their absence is not flagged."
+}

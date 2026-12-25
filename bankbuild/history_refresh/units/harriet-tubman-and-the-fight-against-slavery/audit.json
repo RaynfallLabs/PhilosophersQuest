@@ -1,0 +1,23 @@
+{
+ "unit": "harriet-tubman-and-the-fight-against-slavery",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Then she found out that her son Peter had been sold to a man far away in Alabama.",
+   "fix": "Then she found out that Peter, her son, was far away in Alabama: Solomon Gedney had sold him.",
+   "why": "The sale has no doer in the card. The stem of 8d7fb561a2 and F19 name Solomon Gedney. Worded so that it shares no run of six words with that stem."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "His wife and children were sold away from him to North Carolina.",
+   "fix": "The owner of his wife and children had sold them away to North Carolina.",
+   "why": "Passive, with no seller. The stem of 6a3e1b655c and F21 say that their owner sold them."
+  }
+ ],
+ "note": "T1 audit, questions and card read. Two medium points in the card, both sales told with no seller. The questions are clean: the owners are named, those who escaped act, and there is no scene of violence."
+}

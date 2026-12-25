@@ -1,0 +1,15 @@
+{
+ "unit": "symbols-songs-and-holidays",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Jewish families who had been driven out of Russia",
+   "fix": "Jewish families whom mobs had driven out of Russia",
+   "why": "Passive, with no doer. The context of 216b30946f names the mobs (F11)."
+  }
+ ],
+ "note": "T1 audit, questions and card read. One medium point in the card. The tall tales are told as tales, and the abolitionists get the Liberty Bell's name."
+}

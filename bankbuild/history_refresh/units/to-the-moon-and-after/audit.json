@@ -1,0 +1,47 @@
+{
+ "unit": "to-the-moon-and-after",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "and people who spoke against it could be jailed",
+   "fix": "and it jailed people who spoke against it",
+   "why": "STANCE unit: the card softens the stem of 49e7910076, which says that the Communist Party 'jailed its critics'."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "When she was hired in 1953, Black women mathematicians had to work apart from white ones.",
+   "fix": "The laboratory that hired her in 1953 made Black women mathematicians work apart from white ones.",
+   "why": "The wrong has no doer, though it is known: the government's own laboratory at Langley kept the two groups apart until 1958 (F20). The same sentence stands in the card and in the context of c49a6e728f: change both."
+  },
+  {
+   "where": "c49a6e728f",
+   "rule": 1,
+   "severity": "medium",
+   "what": "When she was hired in 1953, Black women mathematicians had to work apart from white ones.",
+   "fix": "The laboratory that hired her in 1953 made Black women mathematicians work apart from white ones.",
+   "why": "Context. The wrong has no doer, though it is known: the government's own laboratory at Langley kept the two groups apart until 1958 (F20). The same sentence stands in the card and in the context of c49a6e728f: change both."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "Kennedy was shot and killed in 1963, so he did not live to see it.",
+   "fix": "Lee Harvey Oswald shot and killed Kennedy in 1963, before anyone had reached the Moon.",
+   "why": "Passive, with a known doer; T1 `abraham-lincoln-and-the-civil-war` (27b871e702) and a T5 stem already name Oswald. No T5 question keys his name."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "343 New York firefighters who had gone in to help",
+   "fix": "343 from New York's fire department who went in to help",
+   "why": "The context of 6076b14085 and F39 count 343 members of the department, not all of them firefighters. With the other fixes the card stays within 750 words."
+  }
+ ],
+ "note": "T1 audit, questions and card read. Three medium and two low points, all missing or softened doers. September 11 names al-Qaeda and blames no faith; the Wall is told by who built it and why."
+}
