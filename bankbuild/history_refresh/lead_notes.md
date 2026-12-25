@@ -796,3 +796,36 @@ All eleven keys hold. Take every mend in factcheck.json as it is written. Beyond
 - LANDA: 'the signs in the list'; the list was lost until the 1860s.
 - DOMESDAY: 'almost twenty years'; merchants for lords.
 - The unit has eleven, so nothing is added. First substitute: the Maya Codex of Mexico (a doubted thing that proved true); second, Valla's coins.
+
+## the-year-the-wall-fell, after the judge
+All five rewrites are taken, and the unit goes to ELEVEN with the Sinatra Doctrine. Every wrong choice in them is the judge's own and has to be cleared.
+- THE DIPLOMAT: 'They had long since grown used to it'. Never offer 'false hopes' or that they were too sophisticated.
+- HAVEL: 'The votes of farms and small towns'. Never offer the party's slander or the Slovaks. The context keeps the free election of June 1990, so that no reader thinks that Havel's side feared the voters for good.
+- THE BALTIC WAY takes the place of the committee: 'Stalin had made a pact with Hitler'. The stem does not say what the pact held (T5 the-war-against-hitler and economics have that). The killing at Vilnius moves to the context with its doers. That Hitler's army came in June 1941 needs a page.
+- YELTSIN: 'Even the rulers in Moscow did not have it'. The sentence on planners without true prices or private owners stands word for word.
+- SREBRENICA: 'Their deaths would have been harder to hide'; the first wrong choice reads 'Mladić's soldiers might have refused the order'. Never the Dutch or the UN.
+- THE ELEVENTH: Gerasimov, October 25, 1989, 'Frank Sinatra'. No place is given. The last sentence of the context is not 'within ten weeks the Communists had lost power' (Honecker had already gone, and Bulgaria's party held on): say that before the year was out the rulers of Bulgaria, Czechoslovakia and Romania had fallen and the Berlin Wall stood open, if the pages bear out each. The 380,000 soldiers stand in one context only.
+- FOR THE CARD: the crowds of 1979, the election of June 4, 1989, the red flag of December 25, 1991, and Gorbachev's whole record: no shots in eastern Europe, and the dead of Tbilisi, Baku and Vilnius.
+
+## whom-to-believe, after the judge
+All seven are taken. Every wrong choice of the judge's own has to be cleared. The unit stays at eleven.
+- THE TAPESTRY: 'landowner', not 'lord', in the fact-check's mend, or the two queens are ruled out.
+- LANDA: the syllables go into the stem and the helper's sentence is keyed, 'I do not want to'. It needs two pages that print the sentence and its meaning. 'Some scholars think that the helper was tired of the questions.' If it does not hold, the judge's fallback.
+- ANNA: 'As monks, in monasteries'; the soldiers stand in the stem.
+- 1099: 'A much older book puts the dead in that mosque at about 3,000. Who wrote it?' The lands of the three wrong choices are looked at once more.
+- SUNDIATA: the traveler 'who met him' is false, since Ibn Battuta came a century later; the context says so.
+- MARCO: one sentence of his false boast at Xiangyang may go into that context, so that a reader learns that a man can be honest and boastful. Say 'engineers from Persia' and no names.
+- 'Who gains is a reason to look harder' may stand once, in Valla's or Great Zimbabwe's context, and no more.
+
+## boom-and-crash, after the judge (the fact-check is still at work: its mends stand over these)
+All eight are taken. The economics stands as ruled. Every wrong choice of the judge's own has to be cleared.
+- CAPONE: 'Traded his jurors with another judge'. The clause 'and no one would swear to it in court' goes unless a page has it. Du Pont's reason, the lost income tax receipts and repeal stay in the context, for that is the economics of it.
+- 1929: 1962 for 1941.
+- CHICAGO 1919: the sentence with its doers, if the fact-check's or another page bears out the 23 and the 15.
+- THE LAW OF 1924: Turkey for Australia.
+- THE WHEAT DUTY: the judge's three rivals, and 'one worker in four' in the context with whose count it is.
+- MACARTHUR: the three that a list could check.
+- THE DUST BOWL: 'Promised a high price for wheat', with the soil sentence of 1909 in the stem. A second page is needed for the link from the promised price to the plowing. 'Fit only for grass' goes unless a page says it: 'dry land that had never been farmed'.
+- THE GREAT DEPRESSION is named in a stem.
+- ROTHBARD: say in the context that the Federal Reserve is the country's central bank and what that means in plain words, and move the count of money behind the story.
+- FOR THE CARD: buying on borrowed money, one worker in four with whose count, what set off the mob in Tulsa, and the Red Scare in a clause if there is room.
