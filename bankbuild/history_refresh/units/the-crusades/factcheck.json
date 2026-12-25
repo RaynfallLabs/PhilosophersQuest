@@ -1,0 +1,572 @@
+{
+ "unit": "the-crusades",
+ "questions": {
+  "c9952c1f4f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: envoys at Piacenza, March 1095, came from Alexios I in Constantinople and asked for soldiers against the Seljuk Turks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Council_of_Clermont",
+     "note": "Wikipedia (Council of Piacenza, First Crusade) agrees: he asked for help \"in the form of Latin knights\"."
+    },
+    {
+     "claim": "The Seljuks had taken much of his land",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Council_of_Clermont",
+     "note": "\"Much of Anatolia\"."
+    },
+    {
+     "claim": "Urban called for the march to Jerusalem at Clermont, in France, that November",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Council_of_Clermont",
+     "note": "Sermon of November 27, 1095."
+    },
+    {
+     "claim": "The journey would count as all the penance they owed",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/cde-privs.asp",
+     "note": "\"the journey itself shall take the place of all penance\" (Munro)."
+    },
+    {
+     "claim": "Wrong choices: the kings of Hungary and Georgia, the emperor of Germany",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Council_of_Piacenza",
+     "note": "No source has envoys from any of them asking for soldiers. Henry IV was denounced at the council. Philip I of France did send envoys, about his marriage, but he is not a choice."
+    },
+    {
+     "claim": "Context: tens of thousands came, most of them not knights",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/First_Crusade",
+     "note": "60,000 to 100,000 in all, 7,000 to 10,000 of them knights."
+    },
+    {
+     "claim": "Context: quotation \"through devotion alone, and not for the sake of honor or gain\"",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/cde-privs.asp",
+     "note": "Word for word in Munro's translation."
+    }
+   ]
+  },
+  "340178deb8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the killers at Mainz in May 1096 were crusaders on their way to Jerusalem",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rhineland_massacres",
+     "note": "May 27, 1096, under Count Emicho. Wikipedia and both Fordham texts agree."
+    },
+    {
+     "claim": "The Jews sheltered in the archbishop's hall; the army broke down the doors and killed men, women and children",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/1096jews.asp",
+     "note": "Albert of Aachen: \"Breaking the bolts and doors, they killed the Jews, about seven hundred in number\"."
+    },
+    {
+     "claim": "Writers of the next fifty years put the dead at 700 to 1,100",
+     "result": "error",
+     "source": "https://ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/bar-nathan",
+     "note": "WRONG AT THE TOP. Albert has about 700 and Solomon bar Simson 1,100, but the third chronicler with a figure, Eliezer bar Nathan (about 1090-1170), says of Mainz on the third of Sivan: \"one thousand three hundred holy souls were slain on a single day\". Grokipedia gives his 1,300 too. The upper figure is softened in a stance unit. His chronicle has no sure date, so \"fifty years\" is not safe either. FIX: \"Writers of the next hundred years put the dead at 700 to 1,300.\" Add his figure to F5."
+    },
+    {
+     "claim": "The Jews of Worms had been killed in the same way that month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhineland_massacres",
+     "note": "At least 800; crusaders broke into the bishop's palace on May 18."
+    },
+    {
+     "claim": "Wrong choices: the emperor's soldiers, raiders from Hungary, the archbishop's guards",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/1096jews-mainz.asp",
+     "note": "The emperor had ordered the Jews protected; the bishop's men fled first; no Hungarian raiders in any source."
+    },
+    {
+     "claim": "Context: Count Emicho, a German noble, led them; townspeople opened the gate",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/1096jews-mainz.asp",
+     "note": "\"the citizens opened it up for him\". Wikipedia, Emicho (crusader): \"certainly led the forces that massacred the Jews of Mainz\"."
+    },
+    {
+     "claim": "Context: the emperor had ordered that the Jews be protected",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rhineland_massacres",
+     "note": "Letters to princes, bishops and counts."
+    },
+    {
+     "claim": "Context: the bishop of Speyer hid many Jews and punished attackers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rhineland_massacres",
+     "note": "He sheltered them and \"had the hands of many attackers cut off\"."
+    },
+    {
+     "claim": "Context: the archbishop of Mainz took money to guard them and then fled",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Rhineland_massacres",
+     "note": "400 pieces of silver; he and his men fled (Wikipedia, Fordham)."
+    },
+    {
+     "claim": "Context: Emicho's army broke up on the border of Hungary and never saw Jerusalem",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Emicho_(crusader)",
+     "note": "True of the army as a body, but survivors \"split up to join the other Crusader armies\": Drogo of Nesle, for one, joined Hugh of Vermandois and then Godfrey of Bouillon (Wikipedia, Drogo of Nesle). Whether any of them reached Jerusalem was not settled. FIX: \"Emicho's army broke up on the border of Hungary, and he went home.\""
+    }
+   ]
+  },
+  "a511b6be6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the letter says they had bought back the holy books of the synagogues",
+     "result": "ok",
+     "source": "https://geniza.princeton.edu/documents/1560/",
+     "note": "Books and scrolls \"pillaged from the synagogues of the Holy Land\", bought back from the Franks."
+    },
+    {
+     "claim": "Jerusalem taken July 15, 1099; thousands of Muslims and Jews killed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Jerusalem_(1099)",
+     "note": ""
+    },
+    {
+     "claim": "Captives held for ransom; the Jews of Ascalon borrowed and bought some back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Letter_of_the_Karaite_elders_of_Ascalon",
+     "note": "About 500 dinars spent, 200 still owed; more than 40 ransomed, others still held."
+    },
+    {
+     "claim": "Written the next year to the Jews of Egypt to ask for help",
+     "result": "ok",
+     "source": "https://geniza.princeton.edu/documents/1560/",
+     "note": "Summer 1100, to Fustat. (Wikipedia's article says Alexandria; both are in Egypt.)"
+    },
+    {
+     "claim": "Wrong choices: the dead, silver lamps, house deeds",
+     "result": "ok",
+     "source": "https://www.posenlibrary.com/node/12688",
+     "note": "None is in the letter. It names captives, books, scrolls and the costs of keeping and moving people."
+    },
+    {
+     "claim": "Context: about 230 volumes of the Bible, a hundred other books, eight Torah scrolls",
+     "result": "ok",
+     "source": "https://www.posenlibrary.com/node/12688",
+     "note": "\"230 codices of the Bible\", 100 unbound books, 8 scrolls."
+    },
+    {
+     "claim": "Context: it lay in the storeroom of a synagogue in Cairo",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Letter_of_the_Karaite_elders_of_Ascalon",
+     "note": "The Cairo Geniza; Goitein found it in 1952."
+    },
+    {
+     "claim": "Context: Ibn al-Qalanisi says a synagogue was burned over the Jews inside",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Jerusalem_(1099)",
+     "note": "\"the Franks burned it over their heads\"."
+    },
+    {
+     "claim": "Context: a later writer said more than 70,000; modern estimates run from 3,000 to 10,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
+     "note": "Wikipedia and Grokipedia both give 3,000 to 10,000; one passage of Grokipedia goes up to 15,000."
+    }
+   ]
+  },
+  "8eff30477f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Templars, his friends, cleared a chapel so that he could pray",
+     "result": "ok",
+     "source": "https://medieval.ucdavis.edu/20B/Usamah.html",
+     "note": "\"my friends\"; the small mosque that the Franks had made a church. The stem's \"chapel\" and the context's \"small church\" both fit."
+    },
+    {
+     "claim": "The Templars were monks and soldiers, guarded pilgrims, had their headquarters in Jerusalem",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Knights_Templar",
+     "note": "Three monastic vows; quarters in the Aqsa mosque."
+    },
+    {
+     "claim": "Usama, a Muslim noble of Syria, visited around 1140 and wrote later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Usama_ibn_Munqidh",
+     "note": "Visits in 1138 and 1140-43; the book dates from the 1180s."
+    },
+    {
+     "claim": "Wrong choices: Arabic lessons, his family's castle, spying",
+     "result": "ok",
+     "source": "https://medieval.ucdavis.edu/20B/Usamah.html",
+     "note": "None is in his account or in either encyclopedia."
+    },
+    {
+     "claim": "Context: a newcomer turned him to face east; the Templars threw the man out and apologized",
+     "result": "ok",
+     "source": "https://medieval.ucdavis.edu/20B/Usamah.html",
+     "note": "\"a stranger who has only recently arrived from the land of the Franks\"."
+    },
+    {
+     "claim": "Context: he cursed the Franks and laughed at their doctors",
+     "result": "ok",
+     "source": "https://medieval.ucdavis.edu/20B/Usamah.html",
+     "note": "The axe and the salted scalp. He also praises one Frankish cure, so \"their doctors\" is a fair summary, not the whole."
+    },
+    {
+     "claim": "Context: the Hospitallers began by nursing sick pilgrims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Knights_Hospitaller",
+     "note": "Took up arms in the 1120s and 1130s. As an order they are older than the Templars (1113), so \"second\" holds only for fighting monks, as the sentence says."
+    }
+   ]
+  },
+  "c09ea0830c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Raymond advised the king to stay by the water and let Tiberias fall",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/1187hattin.asp",
+     "note": "The Libellus: stay \"close to food and water\"; he speaks of \"when they have taken the city\". Ibn al-Athir (Gabrieli) is plainer: if Saladin takes the citadel, my wife and my possessions and goes away, \"I shall be happy enough\". Add him to F15: https://courses.lsa.umich.edu/israel-palestine/wp-content/uploads/sites/142/2013/12/085.-Gabrielli-119-125.pdf (read in a search extract)."
+    },
+    {
+     "claim": "Saladin, sultan of Egypt and Syria, besieged Tiberias in July 1187; Guy had some 20,000 men in camp nearby",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Hattin",
+     "note": "July 2; about 20,000 (Wikipedia: 18,000 to 20,000)."
+    },
+    {
+     "claim": "Raymond said that Tiberias was his city and that his wife was there",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/1187hattin.asp",
+     "note": "\"Tiberias is my city and my wife is there.\""
+    },
+    {
+     "claim": "Wrong choices: march at once, send gold, strike at Damascus",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/source/1187hattin.asp",
+     "note": "Marching was the other lords' advice. No source has gold or Damascus."
+    },
+    {
+     "claim": "Context: good springs at the camp, almost no water on the road",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Hattin",
+     "note": "A waterless plateau; the springs at Turan were too small."
+    },
+    {
+     "claim": "Context: called a coward; the king marched; the army destroyed July 4",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+     "note": "Marched July 3, destroyed July 4."
+    },
+    {
+     "claim": "Context: some 200 captured Templars and Hospitallers killed on Saladin's orders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+     "note": "200; Grokipedia has about 230."
+    },
+    {
+     "claim": "Context: most of the crusaders' towns fell that year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+     "note": "Fifty-two towns and forts; Tyre held out."
+    }
+   ]
+  },
+  "d44ae16cae": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: most of the poor who could not pay were taken as slaves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "note": "15,000 by Imad al-Din's count. Grokipedia agrees and adds that Baha al-Din put the lasting number lower after later releases."
+    },
+    {
+     "claim": "Saladin's army took Jerusalem in October 1187",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Jerusalem_(1187)",
+     "note": "Surrendered October 2."
+    },
+    {
+     "claim": "Ten gold coins for a man, five for a woman, less for a child",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Jerusalem_(1187)",
+     "note": "One or two for a child."
+    },
+    {
+     "claim": "Wrong choice: let go for nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "note": "Wrong for \"most\": the old and al-Adil's thousand went free, and the context says so. Another 7,000 of the poor left for a lump sum of 30,000 dinars from the city's treasury. OPTIONAL: name them in the context, so that \"most\" can be checked."
+    },
+    {
+     "claim": "Wrong choices: put to death; made to become Muslims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "note": "Neither happened after the terms."
+    },
+    {
+     "claim": "Context: Imad al-Din counted 7,000 men and 8,000 women and children; he served Saladin and was there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "note": "His Wikipedia article has him in Jerusalem for the aftermath and the ransoming. No source read shows him present at the surrender itself."
+    },
+    {
+     "claim": "Context: one modern historian says 11,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "note": "Hosler, in the infobox."
+    },
+    {
+     "claim": "Context: the old freed; his brother asked for a thousand and let them go",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "note": ""
+    },
+    {
+     "claim": "Context: Saladin would not destroy the church at the tomb of Jesus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "note": "Closed three days, then reopened."
+    }
+   ]
+  },
+  "14d1863a75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Jerusalem stayed Muslim, open to Christian pilgrims",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Jaffa_(1192)",
+     "note": "September 2, 1192. Grokipedia and Wikipedia (Third Crusade) agree."
+    },
+    {
+     "claim": "Acre won back in July 1191",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Third_Crusade",
+     "note": "July 12."
+    },
+    {
+     "claim": "A ransom was agreed; Richard thought Saladin was stalling and had some 2,700 prisoners killed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Massacre_at_Ayyadieh",
+     "note": "August 20, 1191; 2,700 to 3,000."
+    },
+    {
+     "claim": "Richard beat Saladin that September; the war went on another year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Crusade",
+     "note": "Arsuf, September 7, 1191."
+    },
+    {
+     "claim": "Wrong choices: Christian and open to Muslims; divided; left empty with its walls down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Crusade",
+     "note": "None is in the treaty. The walls to come down were Ascalon's."
+    },
+    {
+     "claim": "Context: pilgrims unarmed; the crusaders kept a strip of coast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Crusade",
+     "note": "Tyre to Jaffa."
+    },
+    {
+     "claim": "Context: marched on Jerusalem twice and turned back twice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Crusade",
+     "note": "Winter 1191-92 and June 1192."
+    },
+    {
+     "claim": "Context: the Templars and Hospitallers warned him that he could not feed an army there or hold the city",
+     "result": "ok",
+     "source": "https://www.crisismagazine.com/2016/crusader-king-richard-not-march-jerusalem",
+     "note": "The January 1192 council: threatened supply lines, a relieving army, too few men to hold it. Neither encyclopedia names the orders here; put this source in F20."
+    },
+    {
+     "claim": "Context: Saladin killed Christian prisoners in answer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Massacre_at_Ayyadieh",
+     "note": ""
+    },
+    {
+     "claim": "Context: he and Richard never met",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Third_Crusade",
+     "note": ""
+    }
+   ]
+  },
+  "ef2df6932e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: at Venice in 1202 they could not pay for their ships",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fourth_Crusade",
+     "note": "51,000 of 85,000 marks paid."
+    },
+    {
+     "claim": "Constantinople broken into in April 1204, looted three days, about 2,000 killed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+     "note": ""
+    },
+    {
+     "claim": "The largest Christian city in Europe",
+     "result": "ok",
+     "source": "https://www.worldhistory.org/article/1188/1204-the-sack-of-constantinople/",
+     "note": "\"the largest and most sophisticated city in Christendom\"."
+    },
+    {
+     "claim": "The plan was to attack Egypt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fourth_Crusade",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: ships burned by Greeks; crusade called off; Venice sided with Egypt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fourth_Crusade",
+     "note": "The pope forbade the attack on Zara and excommunicated those who made it, but never called the crusade off. Venice sailed with it."
+    },
+    {
+     "claim": "Context: about 12,000 of 33,500 came; 34,000 marks still owed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fourth_Crusade",
+     "note": "Grokipedia has the 34,000. Wikipedia's payments (35,000 and then 14,000) would leave about 36,000; 34,000 is the usual figure."
+    },
+    {
+     "claim": "Context: Dandolo had them capture Zara, a Christian town, for Venice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fourth_Crusade",
+     "note": "November 1202."
+    },
+    {
+     "claim": "Context: a Greek prince promised a fortune to restore his father and could not pay it all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fourth_Crusade",
+     "note": "200,000 marks promised, about 100,000 raised."
+    },
+    {
+     "claim": "Context: four bronze horses are still at Saint Mark's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Horses_of_Saint_Mark",
+     "note": "The originals are inside. The metal is mostly copper; \"bronze horses\" is the usual name."
+    }
+   ]
+  },
+  "addc6846d8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Bonaventure's test was to walk into a fire with the sultan's priests",
+     "result": "ok",
+     "source": "https://rorate-caeli.blogspot.com/2014/10/the-glorious-francis-and-true-spirit-of.html",
+     "note": "\"command a great fire to be lighted, and I will go into it with thy priests\"."
+    },
+    {
+     "claim": "Francis crossed to al-Kamil's camp in 1219 to preach",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Francis_of_Assisi",
+     "note": "Wikipedia (Fifth Crusade): September 1219."
+    },
+    {
+     "claim": "A bishop with the crusaders wrote that the sultan heard him and had him taken back safe",
+     "result": "ok",
+     "source": "https://www.neh.gov/humanities/2010/septemberoctober/curio/fast-track-sainthood",
+     "note": "Jacques de Vitry, bishop of Acre. Grokipedia says that he gives no detail of the meeting (it cites a letter); NEH follows his fuller account."
+    },
+    {
+     "claim": "Bonaventure wrote about forty years later and added the test",
+     "result": "ok",
+     "source": "https://www.neh.gov/humanities/2010/septemberoctober/curio/fast-track-sainthood",
+     "note": "About 1260."
+    },
+    {
+     "claim": "Wrong choices: poison, a month's fast, a blind man healed",
+     "result": "ok",
+     "source": "https://rorate-caeli.blogspot.com/2014/10/the-glorious-francis-and-true-spirit-of.html",
+     "note": "None is in Bonaventure's passage."
+    },
+    {
+     "claim": "Context: the sultan answers that none of his priests would try it; no one walks into the fire",
+     "result": "ok",
+     "source": "https://rorate-caeli.blogspot.com/2014/10/the-glorious-francis-and-true-spirit-of.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: James of Vitry knew Francis and wrote nothing of a fire",
+     "result": "ok",
+     "source": "https://www.neh.gov/humanities/2010/septemberoctober/curio/fast-track-sainthood",
+     "note": "NEH says he knew Francis and calls the fire a \"new part of the story\" put out by Bonaventure."
+    },
+    {
+     "claim": "Context: al-Kamil offered Jerusalem that year; the pope's envoy refused; two years later they went home with nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fifth_Crusade",
+     "note": "Pelagius, with the heads of the orders, refused; the army gave up Damietta in September 1221."
+    }
+   ]
+  },
+  "dbfe721f86": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the thousand gold coins had bought Qalawun himself, as a slave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qalawun",
+     "note": "1,000 gold dinars. Wikipedia: \"the Thousander\"."
+    },
+    {
+     "claim": "Khalil stormed Acre in May 1291; those who had not escaped by sea were killed or enslaved",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Acre_(1291)",
+     "note": "May 18. The last Templars left later under a truce, a detail the stem can leave out."
+    },
+    {
+     "claim": "The last mainland towns and castles were lost by the end of that summer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Acre_(1291)",
+     "note": "Tortosa on August 3, Athlit by August 14."
+    },
+    {
+     "claim": "Khalil's father Qalawun was sultan before him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Qalawun",
+     "note": "Reigned 1279-1290."
+    },
+    {
+     "claim": "Wrong choices: release from the crusaders, a truce with the Mongols, a sword",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qalawun",
+     "note": "None explains the name in either article."
+    },
+    {
+     "claim": "Context: Mamluk means one who is owned; bought young, made Muslims, trained and freed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mamluk",
+     "note": ""
+    },
+    {
+     "claim": "Context: many came from the grasslands north of the Black Sea",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Qalawun",
+     "note": "Qalawun was a Kipchak of the Pontic-Caspian steppe, sold through the Black Sea trade."
+    },
+    {
+     "claim": "Context: took the throne in 1250, beat the Mongols in 1260",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mamluk",
+     "note": "Ain Jalut."
+    },
+    {
+     "claim": "Context: almost two hundred years of crusader rule",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Siege_of_Acre_(1291)",
+     "note": "1099 to 1291 is 192 years."
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error: the Mainz count leaves out Eliezer bar Nathan's 1,300. In the same question, the line that Emicho's army 'never saw Jerusalem' needs softening. Two sources to add to facts.md: Ibn al-Athir for Raymond's advice (F15), and the January 1192 council for the Templars' and Hospitallers' warning (F20). facts.md F5 should carry the 1,300."
+}
