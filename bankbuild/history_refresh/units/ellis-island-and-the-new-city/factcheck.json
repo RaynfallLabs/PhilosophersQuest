@@ -1,0 +1,632 @@
+{
+ "unit": "ellis-island-and-the-new-city",
+ "questions": {
+  "efba0cd547": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the Jews, about five left for every hundred who came",
+     "result": "ok",
+     "source": "https://www.jta.org/archive/jews-come-to-america-to-stay-asserts-secretary-davis",
+     "note": "Opened. The Secretary of Labor's figures for 1908-1923: 958,642 Jews arrived and 52,034 departed, 'five percent'. Wikipedia's table (below) gives 4 percent for 1899-1924. Sarna's 5.2 for 1908-1925 was read in a search extract only (his PDF refuses the fetch)."
+    },
+    {
+     "claim": "Italians: more than fifty left for every hundred who came, 1908-1925",
+     "result": "ok",
+     "source": "https://www.brandeis.edu/hornstein/sarna/immigration/themythofnoreturn.pdf",
+     "note": "Search extract of the article: Italians 55.8 in the same years, from Lestschinsky. A second count agrees: Jerome (from the Commissioner General's report, search extract) has net immigration of south Italians at only 44 percent of arrivals in 1908-1923, so 56 left. Over a longer span the rate is lower: 46 percent for 1899-1924 (Archdeacon), and 'about one fourth' for 1880-1920 (encyclopedia.com). The stem keeps the years, so it is right as it stands."
+    },
+    {
+     "claim": "'For every hundred who came' is a fair reading of the figures",
+     "result": "ok",
+     "source": "https://www.jta.org/archive/jews-come-to-america-to-stay-asserts-secretary-davis",
+     "note": "It is departures set against arrivals in the same years, which is just what the words say. It does not trace the same hundred people, so never write 'half of all Italians went back' or 'one Jew in twenty went home'. For the Jews the years matter too: Sarna puts their return before 1900 at perhaps 15 to 20 percent. Safer: 'One people hardly went back at all in those years, only about five for every hundred who came.'"
+    },
+    {
+     "claim": "Wrong: the Greeks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Return_migration",
+     "note": "Opened. Archdeacon, Becoming American, page 139, rates for 1899-1924: Greeks 54 percent. Encyclopedia.com (opened) has about 40 percent for 1908-1931. Either way far from five."
+    },
+    {
+     "claim": "Wrong: the Poles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Return_migration",
+     "note": "Opened. Same table: Poles 33 percent. The writer's 'two in five' (Wyman, by way of a 2018 article) was not found on any page I could open: use 'about one in three' on the card."
+    },
+    {
+     "claim": "Wrong: the Hungarians",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Return_migration",
+     "note": "Opened. Same table: Hungarians 47 percent. The writer's 'two in three' was not found on a page I could open: use 'about half' on the card. In the same table the Irish are 9 percent, so the writer is right never to offer them."
+    },
+    {
+     "claim": "More than 20 million came between 1880 and 1920; most now from central, eastern and southern Europe; earlier ships from northern and western Europe",
+     "result": "ok",
+     "source": "https://www.history.com/articles/u-s-immigration-before-1965",
+     "note": "Opened. All three."
+    },
+    {
+     "claim": "Many meant to work a few years and go home with savings to buy land",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/italian-and-greek-immigration",
+     "note": "Opened. Said of the Greeks outright ('enough money to buy farmland for their families'); of the Italians, that many saw the voyage as a temporary answer to their money troubles."
+    },
+    {
+     "claim": "CONTEXT: 'Most of the Jews had fled the Russian Empire'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/History_of_immigration_to_the_United_States",
+     "note": "Wikipedia does say 'fled the pogroms'. That most came from the Russian Empire is sound (72 percent in 1901-10, search extract of Spitzer's paper). But Yannay Spitzer's work (search extract) finds no evidence that the first wave of mobs started the migration, and economists still ask whether these were refugees or people looking for a better living. FIX: 'Most of the Jews had come from the Russian Empire, and they had little to go back to.' The mobs and the laws that follow then carry the point."
+    },
+    {
+     "claim": "CONTEXT: after revolutionaries killed Alexander II in 1881, mobs attacked Jews in more than 200 places",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anti-Jewish_pogroms_in_the_Russian_Empire",
+     "note": "Opened: 'more than 200 anti-Jewish events' in 1881-1882, set off by the killing. The page also has 166 towns in the south-west, so '200 places' is a shade loose. Better: 'mobs attacked Jews more than 200 times in two years'."
+    },
+    {
+     "claim": "CONTEXT: Alexander III's laws of 1882 barred Jews from settling in the villages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/May_Laws",
+     "note": "Opened. 'Forbidden to settle anew outside of towns and boroughs', May 15, 1882. 'From settling' is right: those already there were not at once put out."
+    },
+    {
+     "claim": "CONTEXT: by the government's count about two in three newcomers stayed",
+     "result": "ok",
+     "source": "https://www.jta.org/archive/jews-come-to-america-to-stay-asserts-secretary-davis",
+     "note": "9,949,740 came and 3,498,185 left, 35 percent. This count is for 1908-1923 only, while the stem speaks of 1880 to 1920: add 'between 1908 and 1923'."
+    }
+   ]
+  },
+  "b25d3084a3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: steerage passengers went to the island; first and second class mostly did not",
+     "result": "ok",
+     "source": "https://www.statueofliberty.org/ellis-island/overview-history/",
+     "note": "Opened. First and second class 'were not required to undergo the inspection process at Ellis Island'; for third class, 'commonly referred to as steerage', it was 'far different'. Wikipedia: they 'typically bypassed' it. American citizens passed too, which 'for most people' covers."
+    },
+    {
+     "claim": "Wrong: could read and write",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ellis_Island",
+     "note": "Wikipedia has a reading test given to newcomers during the inspection itself, with children under 16 let off (the law of 1917; the year is from general knowledge, not a page opened today). No page makes it the rule for who was sent to the island."
+    },
+    {
+     "claim": "Wrong: had paid their own fare",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellis_Island",
+     "note": "Neither Grokipedia, Wikipedia nor the Statue of Liberty foundation gives it as the rule. The rule on every page is the class of travel."
+    },
+    {
+     "claim": "Wrong: family had come to meet them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellis_Island",
+     "note": "Not the rule on any page read. Meeting family mattered, if at all, only to people who were already on the island."
+    },
+    {
+     "claim": "Doctors watched them climb the stairs and chalked letters: H, L, E",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellis_Island",
+     "note": "Opened. Watched 'during the ascent of the station's main stairs'. The Park Service page (people_doctor.htm) has the chalk and H for heart; a second page in the search extracts has H, L for lameness and E for eyes."
+    },
+    {
+     "claim": "As many as one in five were chalked",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellis_Island",
+     "note": "'15 to 20 percent of arrivals'. Another account says 'one in five'. Do not mix it with Wikipedia's 4.4 percent (1909-1930), who were certified as sick or disabled after the closer look."
+    },
+    {
+     "claim": "A ferry from the piers; questions on work and money",
+     "result": "ok",
+     "source": "https://www.statueofliberty.org/ellis-island/overview-history/",
+     "note": "'Placed aboard a ferry or barge'; Wikipedia says that ships unloaded at Manhattan first. Grokipedia has the question about money ($25 to $50)."
+    },
+    {
+     "claim": "CONTEXT: steerage was crowded, near the bottom of the ship; officials took it that the others would not need charity; the sick were sent all the same",
+     "result": "ok",
+     "source": "https://www.statueofliberty.org/ellis-island/overview-history/",
+     "note": "Opened: 'crowded and often unsanitary conditions near the bottom of steamships', and a brief check on board for the others."
+    },
+    {
+     "claim": "CONTEXT: some people wiped the chalk off or turned the coat inside out",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Ellis_Island",
+     "note": "The only page found, and it says 'supposedly'. FIX: 'Some people are said to have wiped the mark off or turned the coat inside out.' Reserve R4 rests on this alone: do not use it."
+    },
+    {
+     "claim": "CONTEXT: most were through in three to five hours",
+     "result": "ok",
+     "source": "https://www.statueofliberty.org/ellis-island/overview-history/",
+     "note": "Opened; true if the papers were in order and health was fair. Grokipedia agrees."
+    }
+   ]
+  },
+  "9333661fca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: clerks of the steamship companies made the lists",
+     "result": "ok",
+     "source": "https://jewishgen.org/InfoFiles/ellismythnames.html",
+     "note": "Opened: 'used by shipping clerks to create the Manifest pages'. Grokipedia: 'created by steamship companies at European ports of embarkation'. The New York Public Library says the same (search extract: 'employees of the steamship companies', before the voyage)."
+    },
+    {
+     "claim": "Wrong: police; the newcomers in their own handwriting; priests and rabbis",
+     "result": "ok",
+     "source": "https://jewishgen.org/InfoFiles/ellismythnames.html",
+     "note": "The page was read for each. The newcomer or a ticket agent gave the answers and the clerk wrote the list; none of the three wrote it."
+    },
+    {
+     "claim": "The names were not changed at Ellis Island; inspectors checked a list and did not write names down",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ellis_Island",
+     "note": "Opened: a 'persistent myth', and inspectors had no authority to do it. JewishGen: evidence is 'basically non-existent'. The library notes that officials did at times correct a mistake on a list, so 'The records do not bear the story out' is the right strength; never write 'not one name was ever changed'."
+    },
+    {
+     "claim": "CONTEXT: filled in in Europe before the ship sailed",
+     "result": "ok",
+     "source": "https://jewishgen.org/InfoFiles/ellismythnames.html",
+     "note": "Yes, for ships from Europe, which the sentence is about."
+    },
+    {
+     "claim": "CONTEXT: a company had to carry home at its own cost anyone refused",
+     "result": "ok",
+     "source": "https://jewishgen.org/InfoFiles/ellismythnames.html",
+     "note": "Opened: 'the cost of the return passage, meals in the U.S., and a fine were the responsibility of the shipping company'. Wikipedia gives the fine as $100 a passenger. 'So it had good reason to ask with care' is a fair inference."
+    },
+    {
+     "claim": "CONTEXT: inspectors with several languages, interpreters, names changed later by the families",
+     "result": "ok",
+     "source": "https://jewishgen.org/InfoFiles/ellismythnames.html",
+     "note": "Opened for the first two. The later changes by choice are in Grokipedia and the library's article (search extract)."
+    }
+   ]
+  },
+  "558288fdee": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the ban was cut from twenty years to ten",
+     "result": "ok",
+     "source": "https://immigrants.harpweek.com/ChineseAmericans/2KeyIssues/ChineseExclusionActOf1882.htm",
+     "note": "Opened: the first bill barred laborers for twenty years, the second for ten. Section 1 of the act has ten years (Avalon). Grokipedia and Wikipedia agree. It was not the only change: the second bill also dropped the passport that the first had asked of Chinese laborers living here. No choice offers that, so the key stands, and no later rewrite may offer it."
+    },
+    {
+     "claim": "Wrong: each ship could still bring fifteen workers",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/chinese_exclusion_act.asp",
+     "note": "The act of May 6, 1882, sets no number of passengers a ship. Fifteen is from the bill of 1879 that President Hayes vetoed on March 1, 1879 (https://www.presidency.ucsb.edu/documents/veto-message-331, opened)."
+    },
+    {
+     "claim": "Wrong: men already here could send for their wives",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/chinese_exclusion_act.asp",
+     "note": "Read for this. The act that Arthur signed has no word on wives, women, children or families, so Congress did not write this in. HarpWeek's comparison of the two bills has nothing on wives either. In 1884 a federal court held that a laborer's wife could not come in on her husband's right (In re Ah Moy, 21 F. 785, search extract). The first bill's own text was not found online; the comparison stands in for it."
+    },
+    {
+     "claim": "Wrong: Chinese people already here could be citizens",
+     "result": "ok",
+     "source": "https://immigrants.harpweek.com/ChineseAmericans/2KeyIssues/ChineseExclusionActOf1882.htm",
+     "note": "The opposite. The first bill 'excluded all Chinese from American citizenship', and under the second they were 'still banned from becoming citizens'. Section 14 says so."
+    },
+    {
+     "claim": "Kearney, from Ireland, ended his speeches with 'The Chinese must go!'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Denis_Kearney",
+     "note": "Opened. Born in County Cork in 1847, in San Francisco from 1868. Wikipedia: he ended with 'And whatever happens, the Chinese must go'; Grokipedia: ended his speeches with 'The Chinese Must Go!'"
+    },
+    {
+     "claim": "California's politicians and many unions demanded it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chinese_Exclusion_Act",
+     "note": "Opened. Names the Knights of Labor and the American Federation of Labor; the bills came from Senator Miller and Representative Page, both of California."
+    },
+    {
+     "claim": "Arthur's veto: it went further than the treaty allowed",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/veto-message-335",
+     "note": "Opened, April 4, 1882. Neither side had 'contemplated the passage of an act prohibiting immigration for twenty years, which is nearly a generation'; 'a breach of our national faith'; 'a shorter experiment'. The quoted 'nearly a generation' is exact."
+    },
+    {
+     "claim": "CONTEXT: no court could make a Chinese immigrant a citizen",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/chinese_exclusion_act.asp",
+     "note": "Section 14: 'hereafter no State court or court of the United States shall admit Chinese to citizenship'."
+    },
+    {
+     "claim": "CONTEXT: Hoar, 'the self-evident truth becomes a self-evident lie'",
+     "result": "ok",
+     "source": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/senator-george-frisbie-hoar-remarks-on-chinese-immigration-march-1-1882-13-cong-rec-151522",
+     "note": "Opened. Exact, March 1, 1882, in the Senate, so against the first bill: 'had told' is right. Just before it: 'A hundred thousand Chinese land in California and everything is changed. God has not made of one blood all the nations any longer.' Wikipedia's 'legalization of racial discrimination' is not in this text: the writer is right to leave it out."
+    },
+    {
+     "claim": "CONTEXT: renewed, permanent in 1902, ended in 1943 with China an ally",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+     "note": "Opened. Geary Act 1892, 'made permanent in 1902', repealed 1943, 105 a year. Grokipedia also gives 1904; the National Archives outweighs it."
+    }
+   ]
+  },
+  "0f99e43d8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: his parents were subjects of China's emperor",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "Opened. The government's own claim, as the opinion gives it: he was no citizen because his parents were 'subjects of the emperor of China', and he was 'also a Chinese person, and a subject of the emperor of China'."
+    },
+    {
+     "claim": "Wrong: he had lost it when he left the country",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "Both halves of the opinion were read. The two sides agreed that he went on 'a temporary visit, and with the intention of returning'. The Court says that his citizenship 'has not been lost or taken away by anything happening since his birth'. The government did not argue it."
+    },
+    {
+     "claim": "Wrong: he had never sworn loyalty to America",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "No such argument. The only oath in the opinion is the one for people becoming citizens, in the dissent."
+    },
+    {
+     "claim": "Wrong: he had taken a wife in China",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_v._Wong_Kim_Ark",
+     "note": "He had married there in 1889, so it is a true fact of his life, but nobody argued from it, and the opinion does not mention a wife."
+    },
+    {
+     "claim": "A cook, born in San Francisco; came home in August 1895 and was refused",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "The opinion: born 1873 at 751 Sacramento Street, 'a laborer', returned 'in the month of August, 1895', refused. Wikipedia: a cook, on the SS Coptic."
+    },
+    {
+     "claim": "Held on ships in the harbor for months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_v._Wong_Kim_Ark",
+     "note": "Opened: 'confined for five months on steamships off the coast of San Francisco'."
+    },
+    {
+     "claim": "The lawyers agreed that he was born in the city",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "'Although born in the city and county of San Francisco', and an agreed statement of facts."
+    },
+    {
+     "claim": "Six to two in 1898",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_v._Wong_Kim_Ark",
+     "note": "March 28, 1898. Justice McKenna took no part."
+    },
+    {
+     "claim": "The 14th Amendment's sentence, as quoted",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "Faithful. The full sentence ends 'and of the State wherein they reside'; the draft stops with a full stop inside the marks after 'United States', which is a cut before harmless words. Fine for the game."
+    },
+    {
+     "claim": "CONTEXT: the holding; Congress could not take it away by the Exclusion Act",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "The acts 'cannot control its meaning, or impair its effect'."
+    },
+    {
+     "claim": "CONTEXT: his parents could never have become citizens",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/169/649",
+     "note": "'Chinese persons born in China cannot be naturalized, like other aliens, by proceedings under the naturalization laws.'"
+    },
+    {
+     "claim": "CONTEXT: Harlan, alone against segregation two years before, was one of the two",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Marshall_Harlan",
+     "note": "Opened. Lone dissenter in Plessy (1896); joined Chief Justice Fuller's dissent here."
+    }
+   ]
+  },
+  "db2b045863": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: poems",
+     "result": "ok",
+     "source": "https://www.nps.gov/places/u-s-immigration-station-angel-island.htm",
+     "note": "Opened: 'hundreds of poems carved into the wooden walls of the barracks'."
+    },
+    {
+     "claim": "Wrong: prayers; practice answers; farewell letters",
+     "result": "ok",
+     "source": "https://festival.si.edu/blog/echoes-of-history-chinese-poetry-and-the-angel-island-immigration-station",
+     "note": "Every page calls the 200 poems. There are hundreds of other marks as well, in several languages (Scholastic, opened: 'over 200 poems and hundreds of other inscriptions'), but the stem ties its number to the poems. Practice answers would have given a paper son away."
+    },
+    {
+     "claim": "CONTEXT: the longest anyone is known to have been held was 22 months",
+     "result": "error",
+     "source": "https://aiisf.org/vault/bythenumbers",
+     "note": "WRONG. The Angel Island foundation (opened): 'Kong Din Quong (756 days/25 months) and Quok Shee (600 days/20 months)'. Time (opened), from the historian Erika Lee: 'the longest detention Lee found was 756 days'. The 22 months is on Wikipedia and Grokipedia only. FIX: 'The longest that anyone is known to have been held was 756 days, more than two years.' Mend F25 and the card too."
+    },
+    {
+     "claim": "A park ranger saw the carvings in 1970; more than 200 recorded",
+     "result": "ok",
+     "source": "https://festival.si.edu/blog/echoes-of-history-chinese-poetry-and-the-angel-island-immigration-station",
+     "note": "Opened. Alexander Weiss, 1970, 'more than 200 have been discovered and documented'. The Park Service and the foundation name him and the year. Grokipedia says 135 in one place and hundreds in another: outweighed."
+    },
+    {
+     "claim": "The fire of 1906 burned the birth records; sons who did not exist; places sold",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paper_sons",
+     "note": "Opened. The fire 'destroyed public birth documents'; the papers could be 'sold to friends, neighbors, and strangers'."
+    },
+    {
+     "claim": "Asked how many steps led to the door, and where the rice bin stood",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Angel_Island_Immigration_Station",
+     "note": "Grokipedia (opened) has the 'location of the rice bin'. Junior Scholastic (opened) has 'How many steps led to his front door?', asked of a boy named Ong."
+    },
+    {
+     "claim": "Locked up for weeks or months",
+     "result": "ok",
+     "source": "https://time.com/5954114/angel-island-aapi-immigration-history",
+     "note": "'It took weeks or months to be released.' The foundation: three weeks to three months for most Chinese newcomers."
+    },
+    {
+     "claim": "CONTEXT: California planned to tear the building down, and the poems helped to save it",
+     "result": "ok",
+     "source": "https://festival.si.edu/blog/echoes-of-history-chinese-poetry-and-the-angel-island-immigration-station",
+     "note": "'Planning to tear down the building and reconstruct the site.'"
+    },
+    {
+     "claim": "CONTEXT: 'I could do nothing but frown and feel angry at Heaven'",
+     "result": "ok",
+     "source": "https://www.aiisf.org/poetryfinder/109n1",
+     "note": "Opened. Exact; the line before is 'I heard I was forbidden to land'. The translation is Lai, Lim and Yung's, Island (2014). One short line may be quoted; do not add a second."
+    },
+    {
+     "claim": "CONTEXT: most people were through Ellis Island in a few hours",
+     "result": "ok",
+     "source": "https://www.statueofliberty.org/ellis-island/overview-history/",
+     "note": "Three to five hours."
+    }
+   ]
+  },
+  "f73b6c68c6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the dirt on the walls put the fires out",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/45502/45502-h/45502-h.htm",
+     "note": "Opened, chapter 4: 'The dirt was so thick on the walls, it smothered the fire!'"
+    },
+    {
+     "claim": "Wrong: rain through the roof; the firehouse next door; buckets by the stairs",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/45502/45502-h/45502-h.htm",
+     "note": "The passage was read for each. The policeman says only: 'Why, don't you know, that house is the Dirty Spoon? It caught fire six times last winter, but it wouldn't burn. The dirt was so thick on the walls, it smothered the fire!' No rain, roof, firehouse or bucket."
+    },
+    {
+     "claim": "The flash set fire to paper and rags in an attic",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/45502/45502-h/45502-h.htm",
+     "note": "'A lot of paper and rags that hung on the wall were ablaze', in an attic room with five blind people."
+    },
+    {
+     "claim": "'He had to beat out the flames himself'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/45502/45502-h/45502-h.htm",
+     "note": "Riis: 'The next was to smother the fire myself, and I did, with a vast deal of trouble.' He does not say that he beat it. FIX: 'he had to put it out himself' (which also keeps 'smother', the policeman's word, out of the stem)."
+    },
+    {
+     "claim": "'A policeman laughed at his fright'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/45502/45502-h/45502-h.htm",
+     "note": "Riis: he 'thought it rather a good joke, and laughed immoderately at my concern', which was that sparks might still be alive in the wall. FIX: 'A policeman laughed when Riis worried that the wall might still be burning.' or 'laughed at his worry'."
+    },
+    {
+     "claim": "From Denmark, homeless for a time, a police reporter, flash powder",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jacob_Riis",
+     "note": "Opened: Ribe, Denmark; homelessness; police reporter in 1877; magnesium flash powder."
+    },
+    {
+     "claim": "CONTEXT: the Dirty Spoon; the book of 1890",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/45502/45502-h/45502-h.htm",
+     "note": "Yes to both; Scribner, 1890 (Grokipedia)."
+    },
+    {
+     "claim": "CONTEXT: the law of 1901: a window in every room, a toilet in every new apartment; Riis helped to bring it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tenement",
+     "note": "Opened: 'required running water and water closets in every apartment and a window in every room'. The Tenement House Act page has Riis's book in the reform, with Lawrence Veiller's exhibit of 1899 leading 'directly' to the law: 'helped to bring' is the right strength."
+    },
+    {
+     "claim": "CONTEXT: about two New Yorkers in three lived in tenements by then",
+     "result": "ok",
+     "source": "https://www.history.com/articles/tenements",
+     "note": "Opened: 2.3 million in 1900, 'a full two-thirds'."
+    }
+   ]
+  },
+  "6b6fc194b2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a pavement",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/chapter-13",
+     "note": "Opened. 'The discovery of a pavement eighteen inches under the surface in a narrow street'."
+    },
+    {
+     "claim": "Wrong: a graveyard; a well; a streetcar track",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/chapter-13",
+     "note": "The chapter has none of them under the street."
+    },
+    {
+     "claim": "It was in the city's own records",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/chapter-13",
+     "note": "'We triumphantly discovered a record of its existence in the city archives.'"
+    },
+    {
+     "claim": "Her bid thrown out; the mayor made her inspector",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/chapter-13",
+     "note": "'I put in a bid for the garbage removal of the nineteenth ward'; 'thrown out on a technicality'; it 'induced the mayor to appoint me the garbage inspector of the ward', at a thousand dollars a year."
+    },
+    {
+     "claim": "Up at six to follow the wagons",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/chapter-13",
+     "note": "'Getting up at six in the morning to see that the men were early at work'."
+    },
+    {
+     "claim": "No year is given",
+     "result": "ok",
+     "source": "https://www.neh.gov/article/jane-addams-hero-our-time",
+     "note": "Right to leave it out: the National Endowment for the Humanities has 1895, the Park Service 1898."
+    },
+    {
+     "claim": "CONTEXT: the three quotations",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/chapter-13",
+     "note": "'Perhaps our greatest achievement' and 'perhaps because they were accustomed to see buried cities exhumed' are exact. She writes that the Italians were 'much interested but displayed little astonishment', so 'were not astonished' would be truer as 'showed little astonishment'."
+    },
+    {
+     "claim": "CONTEXT: landlords in court; not a lady's job; death rate from third to seventh",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house/text/chapter-13",
+     "note": "All three in the chapter. The women who said it were foreign-born neighbors. 'Third in the city' means third highest: say 'from third highest in the city to seventh'."
+    }
+   ]
+  },
+  "750021989a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: a rooster",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emily_Warren_Roebling",
+     "note": "Opened: 'carrying a rooster as a sign of victory'. Also opened and agreeing: Grokipedia (both pages), the Museum of the City of New York's blog (in her lap, a symbol of victory), the National Trust, Mental Floss, Untapped New York. HOW SURE: every page is modern. Only Mental Floss names a source, David McCullough's The Great Bridge, whose text I could not open. No account from 1883 was found, and one page puts the bird in a cage. Good enough to key; never call it 'the newspapers said'."
+    },
+    {
+     "claim": "Wrong: a laurel wreath; a flag; a hammer",
+     "result": "ok",
+     "source": "https://blog.mcny.org/2012/09/11/the-curse-of-the-roeblings-the-construction-of-the-brooklyn-bridge/",
+     "note": "No page has any of them."
+    },
+    {
+     "claim": "First to ride across in a carriage, in May 1883, shortly before the opening",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/science/engineering/emily-warren-roebling-woman-who-helped-build-brooklyn-bridge",
+     "note": "Mental Floss: a week and a half before. History.com: May 23. Wikipedia, the National Trust and Untapped: before the opening, no date. Grokipedia contradicts itself. 'Shortly before it opened' is safe; give no day."
+    },
+    {
+     "claim": "Washington Roebling crippled by caisson disease in 1872",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Emily_Warren_Roebling",
+     "note": "1872; the museum's blog and History.com agree."
+    },
+    {
+     "claim": "She learned the engineering and carried his orders for about ten years; some believed that she had designed it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emily_Warren_Roebling",
+     "note": "'People believed she was behind the bridge's design'. The National Trust: the rumors were untrue, and he stayed chief engineer. The stem's 'some people believed' is right."
+    },
+    {
+     "claim": "CONTEXT: Arthur and about 150,000 others crossed on May 24, 1883",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "note": "150,300 people on the first day. Grokipedia puts that figure on May 25 and has 250,000 in the first 24 hours: 'about 150,000' is fine."
+    },
+    {
+     "claim": "CONTEXT: Hewitt, 'an everlasting monument to the sacrificing devotion of a woman'",
+     "result": "error",
+     "source": "https://gutenberg.org/files/28191/28191-h/28191-h.htm",
+     "note": "MISQUOTED. The printed speech (Opening Ceremonies of the New York and Brooklyn Bridge, May 24, 1883, Gutenberg 28191, opened in two formats): 'It is thus an everlasting monument to the self-sacrificing devotion of woman, and of her capacity for that higher education from which she has been too long debarred.' The draft's words are Wikipedia's. FIX: 'an everlasting monument to the self-sacrificing devotion of woman.' Mend F39 and the card."
+    },
+    {
+     "claim": "CONTEXT: about 27 men had died in building it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "note": "'An estimated 27', and Grokipedia 'at least 27'. At the opening William Kingsley said 'twenty men lost their lives' (Gutenberg 28191). Good for the card: twenty by the builders' count that day, about 27 by historians'."
+    },
+    {
+     "claim": "CONTEXT: longest suspension bridge in the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "note": "Until 1903."
+    }
+   ]
+  },
+  "dc82fbed79": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: most shoppers went on climbing the stairs",
+     "result": "uncertain",
+     "source": "https://www.ebsco.com/research-starters/history/first-passenger-elevator",
+     "note": "Opened: 'still noisy and did not move steadily... leading most customers to climb the trusty old stairs instead'. The article lists its books: Lee Gray's From Ascending Rooms to Express Elevators (2002), Jason Goodwin's Otis (2001), Landau and Condit (1996). Second: CNN (search extract; its page is blocked, but the Spanish version at expansion.mx was opened): closed after three years 'because customers refused to accept it'. Third, an encyclopedia of urban history (search extract): it 'made customers nervous'. No account from 1857 to 1860 was found, and none gives a count. Keep the key, but say whose account it is: 'What did most of the shoppers do, historians say?'"
+    },
+    {
+     "claim": "Wrong: stood in line for hours to ride it",
+     "result": "ok",
+     "source": "https://www.boweryboyshistory.com/?p=15122",
+     "note": "Thousands of the curious came on the opening day (opened), but they came to the store, and no page has a line for the elevator. The question asks about most shoppers, so it stands."
+    },
+    {
+     "claim": "Wrong: kept to the ground floor; rode up and walked down",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/first-passenger-elevator",
+     "note": "Neither is on any page read."
+    },
+    {
+     "claim": "STEM: 'City buildings needed two new things to climb far past five or six floors: a steel frame to hold them up'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Monadnock_Building",
+     "note": "FALSE AS WORDED. The Monadnock Building in Chicago (north half, begun 1891) stands 16 floors high on brick walls six feet thick at the bottom. The elevator was needed; the steel frame made height cheap and the walls thin. FIX: 'Two new things let city buildings climb far past five or six floors: a metal frame that carried their weight, and an elevator that people would trust.' 'Metal' also squares the stem with the Home Insurance Building, whose frame was mostly iron."
+    },
+    {
+     "claim": "Otis rode a hoist at a New York fair in 1854 and had the rope cut",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elisha_Otis",
+     "note": "1854, the Crystal Palace; Wikipedia and the Village Preservation society (May 1854) agree. American Heritage gives 1853 as the year when the hall was built, not the year of the show, so the writer's note of a clash is mistaken."
+    },
+    {
+     "claim": "The brake stopped the fall within inches",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/all-safe-gentlemen-all-safe",
+     "note": "The safety dogs caught the car at once; Grokipedia: it 'dropped momentarily'. No page I opened gives the inches. 'Almost at once' is safer."
+    },
+    {
+     "claim": "Three years later, the first safety elevator for passengers, in Haughwout's on Broadway, five floors, china and glass",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/E._V._Haughwout_Building",
+     "note": "March 23, 1857, a five-story building. Wikipedia (Elisha Otis): 'the first safety elevator for passenger service'."
+    },
+    {
+     "claim": "CONTEXT: given up by 1860",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/first-passenger-elevator",
+     "note": "'By 1860, the elevator had been abandoned altogether.' ElevatorInfo (opened) puts its end 'around 1860' as an estimate, and CNN has three years. Write 'by about 1860'."
+    },
+    {
+     "claim": "CONTEXT: the top floors, once cheapest, became the most expensive",
+     "result": "ok",
+     "source": "https://time.com/4700084/elevator-patent-history-otis-safety",
+     "note": "Opened, from a former head of the Elevator Historical Society."
+    },
+    {
+     "claim": "CONTEXT: Jenney's Home Insurance Building, 1885, ten stories, walls hung on a frame of iron and steel, often called the first skyscraper",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Home_Insurance_Building",
+     "note": "Opened: 1885, ten stories, the outer masonry 'entirely on the iron frame', 'often considered' the first. Grokipedia: cast-iron columns, wrought-iron beams, steel higher up; at the lowest floors stone piers shared the load; and historians now doubt the title. 'It is often called' is the right strength."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 4, uncertain 3, error 3. No key fails. THE ERRORS: (1) Angel Island context: the longest known stay is 756 days (25 months), not 22 months. (2) Brooklyn Bridge context: Hewitt is misquoted; he said 'the self-sacrificing devotion of woman'. (3) Otis stem: tall buildings did not need a steel frame (the Monadnock has 16 floors on brick). UNCERTAIN: 'had fled' (Jews), the coat turned inside out ('supposedly'), 'beat out' and 'fright' (Riis), and the shoppers' stairs (three late sources, none from the time). A fix is given for each.\n\nRESERVE R1 (the windows cut between rooms): PASSES WITH MENDS. KEY 'They cut windows through to the next room': sound. The law itself was opened (chapter 334, Laws of 1901, Fryer's edition, https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t5p84hm8s.txt). Section 79: no room in an existing tenement may be 'occupied for living purposes' unless it has a window on the street, a yard or a court, 'or unless such room has a sash window opening into an adjoining room in the same apartment', at least three feet by five, with fifteen square feet of glass, half of it made to open, and the next room must itself have a window on the street or a yard. Owners had one year (section 164). The Tenement Museum's blog quotes the same section, and Wikipedia says that at 97 Orchard Street 'some of the partition walls were retrofitted with windows'. DO NOT NAME 97 ORCHARD STREET: the museum's own page at Google Arts says that its inside windows 'were added in the 1890s'. Builders had used the same trick after the law of 1867 (search extract of Wikipedia, Old Law Tenement). No count of landlords or of rooms was found, so 'thousands of bedrooms' has no source: write 'many bedrooms'. WRONG CHOICES: 'They painted false windows on the walls': clear, since the law asks for glass that opens. 'They paid a small fine each year': clear only if the stem asks how they MET the law; section 126 has fines of $10 to $100, $250 if wilful, or ten days in jail for each day, so not small and not yearly. 'They rented the rooms as closets': NOT SAFE: the law forbids only LIVING in such a room, so a landlord who turned it into a closet did obey. Use 'They put gas lamps in the dark rooms' (a lamp does not meet section 79). SAFE STEM: 'New York's law of 1901 said that nobody could live in a tenement room that had no window. Many bedrooms lay in the middle of old houses, with no outside wall. How could a landlord obey without pulling the house down?' Key: 'Cut a window through to the next room'; wrong: 'Paint a false window on the wall', 'Pay a small fine each year', 'Put a gas lamp in the room'. The Riis context gives the law's window rule already, so trim it there if R1 comes in.\n\nRESERVE R2 (Plunkitt and the fires): PASSES WITH A MEND. His own talks were opened (Gutenberg 2810). Chapter 6: 'any hour of the day or night I'm usually there with some of my election district captains as soon as the fire engines. If a family is burned out I don't ask whether they are Republicans or Democrats... I just get quarters for them, buy clothes for them if their clothes were burned up'; then 'Who can tell how many votes one of these fires bring me?' Chapter 23, from his diary, at 6 in the morning: awakened by fire engines, he 'hastened to the scene of the fire', took the tenants to a hotel, 'supplied them with clothes, fed them'. The book has nothing on burned lots or on firemen. Chapter 1 has the land: 'I go to that place and I buy up all the land I can in the neighborhood', 'I see my opportunity and I take it'. THE MEND: do not ask WHY he hurried, because he says himself that it was for votes as well. Ask 'What did he do there?' Key: 'Found rooms and clothes for the families'. Wrong: 'Bought the burned lots cheaply', 'Saw that his firemen were at work', 'Put out the fire with his own hands'. Give the votes in the context.\n\nR4 (the coat): do not use; one source, which says 'supposedly'. R3, R5 and R6 were not checked.\n\nSOURCES THAT WOULD NOT OPEN: Sarna's PDF, the New York Public Library on names, CNN, the National Bureau's chapters, the Smithsonian's article on names, FoundSF, the New-York Historical page on Emily Roebling. Where a note says 'search extract', only the extract was read. The text of the bill that Arthur vetoed (Senate bill 71) was not found online; HarpWeek's comparison and the veto message stand for it.\n\nFOR THE CARD: rates of return for 1899-1924 (Archdeacon, on Wikipedia's Return migration page): Jews 4 percent, Irish 9, Poles 33, Italians 46, Hungarians 47, Greeks 54. Do not use the writer's Wyman rates for Poles and Hungarians. Bridge deaths: twenty as Kingsley said that day, about 27 as historians count."
+}
