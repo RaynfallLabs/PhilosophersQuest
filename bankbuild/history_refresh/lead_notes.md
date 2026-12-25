@@ -912,3 +912,5 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 ## THE AUDITS AND THE PICKS
 - TIER 1 AUDIT: 20 of 25 units clean, 8 medium flags, every fix applied (most were wrongs told with no doer). TIER 2 AUDIT: 20 of 25 clean, 9 medium, every fix applied.
 - TIER 1 PICK taken as it came: 37 out, 200 kept, 125 of them on the United States. The Wampanoag, the Navajo code, Daniel Boone, Abigail Adams and Eleanor Roosevelt are no longer keyed in Tier 1; their cards still tell them. FOR THE REPORT: Jackie Robinson can be traded for any of the first four.
+- TIER 3 AUDIT: 21 of 25 units clean, 6 medium flags, every fix applied. The lead sourced and added Landa's torture of 1562, the Qurayza (as Muslim writers tell it, with the judge), American silver in China and the Dutch East India Company's shares.
+- TIER 2 PICK taken as it came: 39 out, 200 kept; no people is hollowed out (Greece gave 13 of 56, Rome 8 of 51, China 6 of 28).
