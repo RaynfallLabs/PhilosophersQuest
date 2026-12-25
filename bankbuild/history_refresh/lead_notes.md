@@ -347,3 +347,7 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   ("To be free"), "the first of the southeastern nations", and the dogs only as the book's story. Worcester
   and Butler: never say that they feared Georgia's joining South Carolina. Ross's names before the vote:
   "about 15,000". The Seminole stem is kept to the far south of Florida.
+- `reformers-and-seneca-falls`: add Wyoming (R1) as the eleventh if the fact-check passes it. R3 (Anthony and
+  Stanton against the 15th Amendment) belongs to `reconstruction` if anywhere: offer it there. Judge Hunt:
+  that he wrote his ruling before the hearing is what Anthony's side believed, not a fact. Card: the churches
+  that opposed the reformers as well as those that sent them, Webster's speller, why some signers withdrew.
