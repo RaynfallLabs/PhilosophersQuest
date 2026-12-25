@@ -391,3 +391,16 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `emancipation-to-appomattox`, after the fact-check: Congress's law of June 1864 asked for no oath; the War
   Department did. Memminger's 'most dangerous of all methods' rests on McPherson's history: keep the key, and
   give the words only as a historian reports them, or drop the quotation.
+- `emancipation-to-appomattox`, after the judge: take the four rewrites (where New York's militia had gone,
+  Forrest among four writers, what Hallowell's oath said, Sherman's boast with new rivals). KEEP THE ELEVEN;
+  both counts of the dead go into the Appomattox context; Hacker's count is the first substitute. Card: the
+  plot against Johnson and Seward, Andersonville and why the prisoner trades stopped, the doubt about
+  Forrest's order.
+- `reconstruction`, after the judge: ADD THE CRASH OF 1873 as the eleventh as the judge mended it (key 'Easy
+  bank loans and gifts of federal land'), with the Freedman's Savings Bank in its context. Take the two
+  rewrites (the 15th Amendment without the ship in its stem; Hayes's order with three live rivals). Card: the
+  Radical Republicans by name, marriages and churches, Blanche Bruce, Peterson's vote, Stanton and Anthony
+  against the 15th Amendment.
+- `jim-crow-and-those-who-fought-it`, after the judge: take the six rewrites, and ADD HOW THE NAACP BEGAN as
+  the eleventh, turned round (key 'Abraham Lincoln had lived there'). The Mississippi question is keyed to the
+  Supreme Court's reason. The Plessy pair says that companies separated riders because the law made them.
