@@ -1,0 +1,133 @@
+{
+ "unit": "baghdad-and-cordoba",
+ "questions": {
+  "69084fa63b": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "It asks a T1 fact again. T1 china-and-the-silk-road (08bd968c02) keys that the Chinese made paper first, and here 'a craft that began in China' that makes books leads a T1 graduate straight back to paper. The 7th-grade fact is how the craft traveled, and that is only in the context.",
+     "fix": "Give paper away and key the road it took: 'Paper was first made in China. Baghdad's workshops were making it from old linen rags by the 790s, and one street there had about a hundred shops that sold paper and books. Christian Europe was still writing on the skins of sheep and calves. From whom did it learn to make paper at last?' Key 'The Muslims of Spain'; wrong choices 'Marco Polo of Venice', 'The monks of Constantinople', 'Merchants from China'. F2, F3 and F5; source each wrong choice as false. Al-Jahiz goes to the context."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Half of the unit's title is missing. The map line names Córdoba's library, lit streets and mosque, but no question asks anything about the city; a line in the context of 95b4b34ff8 is all there is. The note sits here because this is the weakest question as it stands.",
+     "fix": "Add an eleventh question on the library, from F39 (wording in unit_notes)."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Weaving silk' is dead, because the craft 'made so many books possible'.",
+     "fix": "The rewrite cures it."
+    }
+   ]
+  },
+  "680b1271aa": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The stem tells of Greek medicine, a caliph's doctor and books weighed in gold, and then asks for a label that has nothing to do with any of it. To ask a Baghdad scholar's religion at all also hints that it was not Islam.",
+     "fix": "Give the religion in the stem and key the work, which is the core fact: 'Caliphs in Baghdad paid scholars of several faiths to put old books into Arabic in the 800s. The most famous of these men was Hunayn ibn Ishaq, a Christian. A story written down 400 years later says that he was paid each book's weight in gold, so he had them copied in big letters with wide spaces. Whose books did he put into Arabic, most of all?' Key 'The doctors of ancient Greece'; wrong choices 'The poets of ancient Persia', 'The astronomers of ancient India', 'The lawyers of ancient Rome'. F6 to F8; check the wrong ones against the list of his works. Galen and the post of chief doctor go to the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The stem names al-Mutawakkil and then says that Hunayn was paid in gold, so a reader will think that al-Mutawakkil paid it. In the story it was al-Ma'mun (F7).",
+     "fix": "The rewrite cures it."
+    }
+   ]
+  },
+  "81084be8ee": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be worked out. The stem says that the word was used 'for doing sums', and only one choice, the mathematician, has anything to do with sums. A pebble, broken bones and a port sound like riddles to anyone who does not know the words behind them.",
+     "fix": "Turn it round, and use the real mix-up with 'algebra': 'Al-Khwarizmi, a Persian mathematician, worked in Baghdad in the early 800s. His book on sums was put into Latin about 300 years later, with his name spelled in a Latin way. In time the name turned into an English word that people use every day. Which word is it?' Key 'Algorithm'; wrong choices 'Algebra', 'Almanac', 'Alcove'. All four begin alike, so the sound does not settle it. F10 and F11 cover the first two; source the origins of 'almanac' and 'alcove'. The context gives Algoritmi, and al-jabr from his other book."
+    }
+   ]
+  },
+  "a8f9808963": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the fullest choice, with a city and a number of years.",
+     "fix": "Nothing has to change. 'The rebels built their own city and fought on for years' would even it, with the fourteen years in the context."
+    }
+   ]
+  },
+  "2254df18e7": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The first sentence, on 762, does nothing for the story, and nothing says how great the city was that fell.",
+     "fix": "'Baghdad had been the capital of the Abbasid caliphs since 762 and one of the great cities of the world.' (F1)"
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The gate's collision is with T1's question on whom the Great Wall was meant to keep out. It has the same answer but a different fact.",
+     "fix": "No change."
+    }
+   ]
+  },
+  "95b4b34ff8": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Persia is weak: the Abbasids were strongest in the east, and it is next door to the river he swam.",
+     "fix": "'Egypt', which he passed through (F19), is a fairer wrong choice."
+    }
+   ]
+  },
+  "d9b5d64016": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Common sense gives the answer. A mob breaks into a palace where a man is hiding, and a reader who knows nothing of Granada says that it killed him. Exile, sale and forced conversion are not what a mob does in a night. The surprising fact, that a Jew led a Muslim king's army, is given away in the first line.",
+     "fix": "Tell the killing and ask whom the mob killed: 'A scholar and poet rose to be chief minister of Granada, a Muslim kingdom in Spain, and he commanded its army. His son took over the post when he died in 1056. Ten years later a mob of the city's Muslims broke into the palace, killed the son and murdered many of his people in the city. Who were his people?' Key 'Jews'; wrong choices 'Christians', 'Berbers', 'Persians'. F23 and F24 cover it. Samuel's and Joseph's names, which would hint at the answer, go to the context with the count."
+    }
+   ]
+  },
+  "ab267d6694": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "0af21420e0": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context's last sentence is hard to follow: 'hunted for those, and for their children and grandchildren, who still kept Jewish ways in secret'.",
+     "fix": "'Torquemada's judges hunted for any of them, or of their children and grandchildren, who still kept Jewish ways in secret.'"
+    }
+   ]
+  },
+  "bbeb65c987": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Jews had lived in Spain since Roman times' prepares the reader for their leaving, and the key is the only choice with a time limit.",
+     "fix": "Move the Roman times to the context. The key can be 'Leave Spain by the end of July', or stay as it is."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Strong stories, and the framing holds: the Granada mob, the Almohads, Ferdinand and Isabella, Torquemada and Hulagu are named, slavery is called slavery, and the rebels' own massacre at Basra is told. Gerard, the Inquisition, the Mongols and 1492 are the best of it. Four questions need work: one gives its answer away, one asks a T1 fact again, one ends in a label, and one is settled by common sense. No key is used twice, and the digits are left alone as the lead ruled. There was no factcheck.json when this was judged; the checker should look hardest at the bookshops, how paper reached Christian Europe, the story of the gold (al-Ma'mun paid it, F7), the terms given to the Zanj rebels, the 2,000 put to death by 1530, and the separate quarters of 1480. RESERVE: facts.md holds two facts back (F38, F39), with no wording. F39, CÓRDOBA'S LIBRARY, is worth adding as the eleventh (the limit), strand life: 'Al-Hakam II, the caliph at Córdoba in the 900s, sent men to Baghdad, Cairo and Constantinople to buy one thing above all. Chroniclers wrote that he gathered 400,000 of them in his palace, though some historians think that number impossible. What was he collecting?' Key 'Books'; wrong choices 'Gold coins', 'Silk robes', 'Rare plants' (check them). The context says that his successor's minister, Almanzor, had the books of ancient science destroyed (F39). It needs a second source first: F39 rests on one page, which gives 600,000. F38, HARUN'S ELEPHANT, is as memorable and safe (the Franks' own annals tell it), but it would make twelve. Europe-after-rome (T3) has left the elephant to this unit, so if it stays in the card here no unit will ask it. The lead could give it back to that unit, where it fits beside Charlemagne: ask what the caliph's gift was, with other animals as the wrong choices. FOR THE CARD: the House of Wisdom with the historians' doubt (F8), the round city (F1), the tax and lower rank of Jews and Christians at Córdoba (F22), and Hulagu's sack with whose count is whose (F16)."
+}

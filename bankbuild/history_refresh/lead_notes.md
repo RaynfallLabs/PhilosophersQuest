@@ -196,3 +196,13 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   Bible tells it.
 - `the-first-emperor`: take the judge's five rewrites. The card gives the scale of the forced
   labor as Sima Qian's figures.
+- `rome-and-the-first-christians`: add the judge's Nicaea question as a tenth (Constantine named in
+  the stem, key "Whether Jesus was fully God"), a twin of theology `d90aed8976`; Nicaea leaves the
+  Constantine context. The card tells of the nursing of the sick in the plague, Julian's words, the
+  two slave women Pliny had tortured, and Decius's certificates.
+- `the-rise-of-islam`: add the judge's question on Uthman's one text of the Quran as a tenth. The
+  card says what Muslims believe the Quran is, in their own terms.
+- `baghdad-and-cordoba`: add Cordoba's library as an eleventh once a second source is found, with
+  the chroniclers' number given as theirs. Take the judge's rewrites of paper, Hunayn, the
+  algorithm and Granada in 1066. Harun's elephant goes back to T3 `europe-after-rome`, which may
+  key it (units.json is changed); here it is the card's at most.

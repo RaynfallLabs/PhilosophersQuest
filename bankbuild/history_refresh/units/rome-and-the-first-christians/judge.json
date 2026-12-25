@@ -1,0 +1,135 @@
+{
+ "unit": "rome-and-the-first-christians",
+ "questions": {
+  "db3347bc80": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Theology stems already show Pilate as the governor at the crucifixion (T1 ea0183673e, T3 ba89ae7825). The unit's lane note lets history key him once, so the question stands.",
+     "fix": "No change. Keep Pilate out of every other key in the bank."
+    }
+   ]
+  },
+  "091fa4492b": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Theology stems give 'Saul of Tarsus', who hunted Christians and became 'the apostle Paul' (T2 073376506f). Who carried the faith to non-Jews is a core fact of this unit, so it should stay, but it is not marked.",
+     "fix": "Add \"twin\": \"theology:073376506f\" for the lead to rule on."
+    }
+   ]
+  },
+  "3b02bbaaf8": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The answer can be worked out. To prove that a man is not a Christian, a governor needs something that a Christian would refuse, and only one choice is an act of worship. Neighbors and an oath before a judge fit any charge at all.",
+     "fix": "Make the choices real tests of a Christian: keep 'Give the names of other Christians' and the key 'Offer incense to the emperor's statue', and replace the other two with 'Burn a book of the Christians' (Diocletian's officials, 303) and 'Eat meat from a temple sacrifice' (Decius's order, 250). Check both against the letter: it speaks of temple meat on sale, not as a test."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The twin mark is not needed. Theology 30695df521 keys Decius and his order to the whole empire in 250; this keys one governor's test about AD 112.",
+     "fix": "Drop the mark, which leaves the unit's two twins free for Paul and for Nicaea, if Nicaea is added."
+    }
+   ]
+  },
+  "0674ad1bf1": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Two theology stems speak of a tomb or a burial room in a catacomb (T5 2de00e5a24, T3 7f47351059). This question asks what the tunnels were for, against the myth of hiding, and the lead's notes give the catacombs to T2.",
+     "fix": "No change."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What had they made them for?' has 'they' for the Christians and 'them' for the tunnels.",
+     "fix": "'What were the tunnels for?'"
+    }
+   ]
+  },
+  "81432f224f": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The record is softened. This is the unit's one question on the last and widest persecution, and neither its stem nor its context says that Diocletian's officials killed anyone. The context ends on 'Order us to be killed' and leaves it there. The framing note wants Rome's killings named by who ordered them.",
+     "fix": "Add to the context (F19): 'In 304 Diocletian ordered everyone in the empire to sacrifice to the gods, and his officials tortured and killed many Christians who refused. No one knows how many.' Cut the sentence on the empty bookcases if it grows too long."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The readers who kept them' is not explained: a 6th grader does not know that a reader was a man with a post in the church.",
+     "fix": "'... would not name the men who read the books aloud in church and kept them.'"
+    }
+   ]
+  },
+  "a27d332fc3": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context tells what Nicaea was called to settle. If the Nicaea question is added (see unit_notes), this gives its answer away.",
+     "fix": "In that case replace the Nicaea sentence with F25: he gave the Church money and built churches, and he was baptized just before he died in 337."
+    }
+   ]
+  },
+  "a882a12f22": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'Other emperors had ordered churches torn down and had Christians put to death' does not name them, though the framing note asks for the name.",
+     "fix": "'In the ten years before, Diocletian and the emperors who ruled with him had ordered churches torn down and had Christians put to death.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the choice that a modern reader likes best, and 'pray only at home' is thin. The strong mix-up, 'Everyone must become a Christian', keeps the question alive.",
+     "fix": "Nothing has to change. The fact-check's 'for the lands they ruled' in place of 'for the whole empire' is also truer."
+    }
+   ]
+  },
+  "a16f2a8ee4": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The context softens the ban on the old gods, which the framing note wants told as plainly as the persecution. A fine of 25 pounds of gold is given as the price of a sacrifice; the fact-check found that killing an animal in sacrifice was charged like treason, and that burning incense could cost a family its house.",
+     "fix": "Take the fact-check's wording: 'Now it was the followers of the old gods who broke the law when they worshiped: whoever killed an animal for the gods could be charged with treason, and burning incense to them could cost a family its house.' Mend F31. Stem, key and choices stand."
+    }
+   ]
+  },
+  "f5d1e29a6c": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem says that Ambrose wrote the condition to Theodosius, but his letter asks for tears and penitence and never says 'in public'. The key does not follow from the letter. The context's eight months also come from the later story that it goes on to doubt.",
+     "fix": "Take the letter out of the stem: 'A crowd in the city of Thessalonica, in Greece, killed a Roman general in 390. The emperor Theodosius turned his soldiers on the city, and they killed thousands of people. Ambrose, the bishop of Milan, would not give the emperor holy communion, the blessed bread and wine, until he had done one thing. What was it?' Context: 'He came to church without his imperial robes until Christmas, when Ambrose gave him communion again.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Holy communion' is not explained, and some 6th graders have never met it.",
+     "fix": "The gloss in the rewrite above."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Pilate, Paul, Rome's test, the catacombs, Diocletian, Constantine, Milan, Theodosius and Ambrose are all asked, in order, and no key is used twice. Four questions need work; the two on Theodosius need only what the fact-check already found. No plain date is keyed, and the faith is told as its followers tell it. THE RESERVE QUESTION ON NICAEA: worth adding as the tenth, since the map line names the council and only a context has it, but not as written. Its key, 'The Roman emperor', is Constantine a second time (a27d332fc3) under a label, and two choices are dead: a king of Persia would not call Christian bishops, and there had been no high priest since the Temple burned in AD 70 (T2 ancient-israel). Name him in the stem and key what the council was for: 'Constantine called more than 200 bishops to Nicaea, in what is now Turkey, in 325, and he paid for their horses and mules. Some of them, a later Christian writer says, had lost an eye or an arm because officials of earlier emperors had tortured them. A quarrel was splitting the Church, and Constantine wanted it settled. What was the quarrel about?' Key 'Whether Jesus was fully God'; wrong choices 'Which books belonged in the Bible' (the myth in F28), 'Whether non-Jews could be Christians' (the meeting at Jerusalem about AD 49), 'Which bishop should lead them all'. Strand events; F28 and F29. Theology T4 d90aed8976 gives the quarrel in its stem, so mark it as a twin. It keys why the council met, never what the creed says. Then take Nicaea out of the Constantine context. FOR THE CARD: the nursing of the sick in the plague (F17) and Julian's words (F18), which the scope calls core and no question asks. A question on them would give itself away as the one kind choice. The card should also tell of the two slave women whom Pliny had tortured (F9) and Decius's certificates (F12)."
+}

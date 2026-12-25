@@ -1,0 +1,138 @@
+{
+ "unit": "china-from-tang-to-ming",
+ "questions": {
+  "21579d415d": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: historians often compare the Sui with the Qin (both joined a long-divided China, built hugely and fell fast)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sui_dynasty", "note": ""},
+    {"claim": "The Sui took Jiankang and joined China in 589", "result": "ok", "source": "https://grokipedia.com/page/Sui_dynasty", "note": ""},
+    {"claim": "More than a million people in one levy, women among them, for the canal (Yongji Canal, 608: not enough men, so women were put to the work)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emperor_Yang_of_Sui", "note": "Also in the Zizhi Tongjian, chapter 181 (zh.wikisource.org)."},
+    {"claim": "Yang sent others to rebuild the Great Wall", "result": "ok", "source": "https://grokipedia.com/page/Sui_dynasty", "note": ""},
+    {"claim": "Revolts; his own officers killed him in 618; the dynasty ended", "result": "ok", "source": "https://en.wikipedia.org/wiki/Emperor_Yang_of_Sui", "note": ""},
+    {"claim": "Wrong choices: the Shang, the Zhou and the Han each lasted for centuries, so none rose and fell as fast as the Sui", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sui_dynasty", "note": "The Sui page names only the Qin in this comparison."},
+    {"claim": "Context: Qin 221 BC to about 206 BC, some fifteen years", "result": "ok", "source": "https://en.wikipedia.org/wiki/Sui_dynasty", "note": ""},
+    {"claim": "Context: no one knows how many died digging the canal", "result": "ok", "source": "https://grokipedia.com/page/Grand_Canal_(China)", "note": "The page's figures run from tens of thousands to over 2 million, from records that may be exaggerated."},
+    {"claim": "Context: the Tang moved southern grain north on the canal", "result": "ok", "source": "https://grokipedia.com/page/Grand_Canal_(China)", "note": ""}
+   ]
+  },
+  "0b6538897e": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Stem and key together: no other woman in China ever 'took the title of emperor'", "result": "error", "source": "https://en.wikipedia.org/wiki/Chen_Shuozhen", "note": "Not true as worded. Chen Shuozhen, who led a peasant revolt in 653, also took the title huangdi (emperor), 37 years before Wu, and the historian Jian Bozan counted her as China's first woman emperor. An infant girl of the Northern Wei was also put on the throne for some hours in 528 (https://en.wikipedia.org/wiki/Daughter_of_Emperor_Xiaoming_of_Northern_Wei). What is unique to Wu is that she RULED China as emperor in her own name. Fix: stem 'No other woman in China's history is recognized as having done what she did from 690. What was it?'; key 'She ruled China as emperor in her own name' (or 'She ruled as emperor herself')."},
+    {"claim": "Wu is the only woman recognized as having ruled China as emperor in her own right; she took the title in October 690", "result": "ok", "source": "https://grokipedia.com/page/Wu_Zetian", "note": "This is the wording to use."},
+    {"claim": "Entered the palace at about fourteen as a low-ranking consort of Taizong; married his son Gaozong; made empress in 655", "result": "ok", "source": "https://grokipedia.com/page/Wu_Zetian", "note": ""},
+    {"claim": "Two of her sons (Zhongzong, Ruizong) were emperor in turn after Gaozong died in 683", "result": "ok", "source": "https://grokipedia.com/page/Wu_Zetian", "note": ""},
+    {"claim": "Wrong choice 'She ruled for a young son': other women did this, so it does not fit the stem", "result": "ok", "source": "https://en.wikipedia.org/wiki/Empress_L%C3%BC", "note": "Wu did govern for her sons from 683 to 690, but they were grown men, and it was not what she did in 690."},
+    {"claim": "Wrong choices: led an army into Korea; passed the examinations", "result": "ok", "source": "https://grokipedia.com/page/Wu_Zetian", "note": "Generals fought the war in Korea (668). Neither happened in 690."},
+    {"claim": "Context: Empress Lü of the Han ruled in the name of child emperors", "result": "ok", "source": "https://en.wikipedia.org/wiki/Empress_L%C3%BC", "note": ""},
+    {"claim": "Context: put her son off the throne and named a new dynasty (the Zhou); used informers; many put to death; widened the examinations", "result": "ok", "source": "https://en.wikipedia.org/wiki/Wu_Zetian", "note": ""},
+    {"claim": "Context: a palace revolt ended her rule in 705, when she was about eighty", "result": "ok", "source": "https://grokipedia.com/page/Wu_Zetian", "note": ""},
+    {"claim": "Context: the great stone by her tomb was left blank", "result": "ok", "source": "https://en.wikipedia.org/wiki/Qianling_Mausoleum", "note": ""}
+   ]
+  },
+  "86cb73b7fe": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Counts: 52,919,309 people in 755 and about 16,900,000 in 764 (a gap of 36 million)", "result": "ok", "source": "https://en.wikipedia.org/wiki/An_Lushan_rebellion", "note": ""},
+    {"claim": "Key: much of the drop was a breakdown of the count; whole provinces were outside the government's tax system", "result": "ok", "source": "https://en.wikipedia.org/wiki/An_Lushan_rebellion", "note": "Fitzgerald and Bielenstein; several northern provinces, about a quarter of the people, were no longer in the imperial revenue system. Grokipedia agrees (underregistration)."},
+    {"claim": "Rebelled December 16, 755; war ended February 763 (more than seven years)", "result": "ok", "source": "https://grokipedia.com/page/An_Lushan_rebellion", "note": ""},
+    {"claim": "Wrong choice: women and children left out", "result": "ok", "source": "https://en.wikipedia.org/wiki/An_Lushan_rebellion", "note": "Both counts come to nearly six people a household (8.9 million and 2.9 million households), so whole families were counted both times."},
+    {"claim": "Wrong choices: only soldiers counted; the earlier number made up", "result": "ok", "source": "https://en.wikipedia.org/wiki/An_Lushan_rebellion", "note": "No source says either."},
+    {"claim": "Context: families moved south or hid from the tax men", "result": "ok", "source": "https://grokipedia.com/page/An_Lushan_rebellion", "note": ""},
+    {"claim": "Context: An Lushan took both capitals (Luoyang and Chang'an, 756); his son had him killed in 757", "result": "ok", "source": "https://en.wikipedia.org/wiki/An_Lushan_rebellion", "note": ""},
+    {"claim": "Context: Chang'an was probably the largest city on Earth", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_largest_cities_throughout_history", "note": "Listed as the largest for AD 700 and 750 (800,000 to 1,000,000)."},
+    {"claim": "Context: afterwards generals in the north kept their own armies and taxes", "result": "ok", "source": "https://grokipedia.com/page/An_Lushan_rebellion", "note": ""}
+   ]
+  },
+  "05f08b4d9e": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: from 1015 clerks recopied the papers so that no judge could know a man's handwriting", "result": "ok", "source": "https://en.wikipedia.org/wiki/Imperial_examination", "note": "1015 at the capital, 1037 in the prefectures. Columbia's Asia for Educators confirms the recopying."},
+    {"claim": "The names on the papers were hidden from the judges", "result": "ok", "source": "https://afe.easia.columbia.edu/songdynasty-module/confucian-scholar.html", "note": ""},
+    {"claim": "Wrong choices: spoken from behind a screen, printed from blocks, told to a clerk", "result": "ok", "source": "https://en.wikipedia.org/wiki/Imperial_examination", "note": "None is described; the papers were written and then recopied."},
+    {"claim": "Context: more than half of the men who passed in 1148 and 1256 'came from families with no official in the last three generations'", "result": "error", "source": "https://en.wikipedia.org/wiki/Imperial_examination", "note": "The lists record only the direct line: about 57 percent had no father, grandfather or great-grandfather who had held office. The source's next sentence says 'However most did have some sort of relative in the bureaucracy', so 'families with no official' is false. Fix: '...show that more than half had no father, grandfather or great-grandfather who had held office, though most had some relative who did.'"},
+    {"claim": "Context: women could not sit the examinations", "result": "ok", "source": "https://grokipedia.com/page/Imperial_examination", "note": "Grokipedia says so of the Tang system; no source found lets women sit under the Song (the first case Wikipedia gives is 1853)."},
+    {"claim": "Context: most of the men came from families with land", "result": "ok", "source": "https://afe.easia.columbia.edu/songdynasty-module/confucian-scholar.html", "note": ""}
+   ]
+  },
+  "4a5ee147be": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: small clay stamps, 'one for each character'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Movable_type", "note": "Each piece held one character, but he did not make only one piece for each character. Shen Kuo: 'For each character there were several types, and for certain common characters there were twenty or more types each.' A reader can take the key the wrong way. Fix: 'He made small clay stamps, each with one character'."},
+    {"claim": "Bi Sheng, a commoner, in the 1040s (Qingli period, 1041-1048)", "result": "ok", "source": "https://grokipedia.com/page/Bi_Sheng", "note": "Some sources say about 1040."},
+    {"claim": "Song printers cut a block of wood for each page", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_printing_in_East_Asia", "note": ""},
+    {"claim": "About four hundred years before Europe's printers; Gutenberg's metal type about 1450", "result": "ok", "source": "https://en.wikipedia.org/wiki/Movable_type", "note": ""},
+    {"claim": "Wrong choices: bronze plates, stone rubbings, ink through silk", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_printing_in_East_Asia", "note": "Rubbings date from the 6th century, and bronze plates were used for paper money; neither was Bi Sheng's work."},
+    {"claim": "Context: baked clay, set on an iron plate, used again", "result": "ok", "source": "https://grokipedia.com/page/Bi_Sheng", "note": ""},
+    {"claim": "Context: thousands of characters, so most printers in China kept to blocks", "result": "ok", "source": "https://grokipedia.com/page/Bi_Sheng", "note": ""}
+   ]
+  },
+  "7e7f3d23d0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Sichuan's coins were iron", "result": "ok", "source": "https://en.wikipedia.org/wiki/Iron_cash_coins", "note": ""},
+    {"claim": "Wrong choice bronze: the Song government sent Sichuan's bronze coins to the capital and put iron ones in their place", "result": "ok", "source": "https://en.wikipedia.org/wiki/Iron_cash_coins", "note": ""},
+    {"claim": "Wrong choices lead and silver", "result": "ok", "source": "https://en.wikipedia.org/wiki/Jiaozi_(currency)", "note": "Neither is named as Sichuan's coin."},
+    {"claim": "Around the year 1000, deposits and paper receipts (jiaozi) because the coins were hard to move", "result": "ok", "source": "https://grokipedia.com/page/Jiaozi_(currency)", "note": "The page gives 993-1000, about 997 in Chengdu."},
+    {"claim": "The first paper money in the world", "result": "ok", "source": "https://en.wikipedia.org/wiki/Jiaozi_(currency)", "note": ""},
+    {"claim": "Context: the government took over the notes in 1023; far too many printed later", "result": "ok", "source": "https://grokipedia.com/page/Jiaozi_(currency)", "note": "About a tenth of face value by 1107."},
+    {"claim": "Context: Ming notes from 1375, no reserve behind them, no limit on printing", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Ming_Treasure_Note", "note": ""},
+    {"claim": "Context: notes could not be changed for metal and hardly worked as money by 1425", "result": "ok", "source": "https://www.cambridge.org/core/product/D3045EA55D654DCDCDCB3874E481A0B4/core-reader", "note": "'By 1425 they ceased to function as viable currency.' The first emperor died in 1398, so 'the Ming court kept printing more' is a little safer than 'his court'."}
+   ]
+  },
+  "8baf7dea5a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: foot-binding; spread among rich families under the Song, later to poorer ones", "result": "ok", "source": "https://en.wikipedia.org/wiki/Foot_binding", "note": ""},
+    {"claim": "Mothers and other women of the family did it, usually from between four and nine", "result": "ok", "source": "https://grokipedia.com/page/Foot_binding", "note": "Wikipedia adds that a hired binder or an older relative was sometimes preferred to the mother."},
+    {"claim": "Held to be beautiful and needed for a good marriage", "result": "ok", "source": "https://en.wikipedia.org/wiki/Foot_binding", "note": ""},
+    {"claim": "Lasted until the 1900s", "result": "ok", "source": "https://grokipedia.com/page/Foot_binding", "note": "Banned in 1912; last new case reported in 1957 (Wikipedia)."},
+    {"claim": "Wrong choice: blackened teeth", "result": "ok", "source": "https://en.wikipedia.org/wiki/Teeth_blackening", "note": "In China only among some minority peoples, not the Song's rich families. The neck rings and head boards were not checked on their own pages; the foot-binding pages give no such Song custom."},
+    {"claim": "Context: about four inches long; pain and lifelong disability", "result": "ok", "source": "https://en.wikipedia.org/wiki/Foot_binding", "note": "The ideal was three Chinese inches, about 4.3 inches (11 cm)."},
+    {"claim": "Context: 40 to 50 percent of women in the 1800s, by one estimate", "result": "ok", "source": "https://grokipedia.com/page/Foot_binding", "note": ""},
+    {"claim": "Context: forbidden in 1664, dropped in 1668 because few obeyed", "result": "ok", "source": "https://en.wikipedia.org/wiki/Foot_binding", "note": "Grokipedia dates the ban to 1662; both give 1668 for the end."}
+   ]
+  },
+  "1da3e51ce3": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: he had been a monk who begged for his food", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hongwu_Emperor", "note": "'Wandered as a novice monk, begging for alms' for about three years; joined the rebels in 1352. Grokipedia agrees."},
+    {"claim": "Stem: in 1368 his army drove 'the last Mongol emperor' out of what is now Beijing", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Toghon_Tem%C3%BCr", "note": "Toghon Temür was the last Mongol emperor to rule China, not the last Mongol emperor: he went on as the first emperor of the Northern Yuan, and his son succeeded him in 1370. Fix: 'the last Mongol emperor to rule China' (or 'the Mongol emperor')."},
+    {"claim": "Wrong choice: salt smuggler (Zhang Shicheng, beaten 1367)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Zhang_Shicheng", "note": ""},
+    {"claim": "Wrong choice: clerk from a fishing family (Chen Youliang, killed 1363)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Chen_Youliang", "note": "The page says 'a district official', not 'clerk'."},
+    {"claim": "Wrong choice: captain in the Mongol army", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hongwu_Emperor", "note": "He fought against the Yuan, never for it."},
+    {"claim": "The Ming ruled almost three hundred years (1368-1644)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hongwu_Emperor", "note": "276 years."},
+    {"claim": "Context: plague killed his father, mother and brother when he was sixteen", "result": "ok", "source": "https://grokipedia.com/page/Hongwu_Emperor", "note": "Both Grokipedia and Wikipedia say 16, in 1344."},
+    {"claim": "Context: he had tens of thousands put to death", "result": "ok", "source": "https://en.wikipedia.org/wiki/Hongwu_Emperor", "note": "About 100,000 killed in political purges over 30 years; Grokipedia's figures run from 30,000 to over 100,000. The context is not sharpened."}
+   ]
+  },
+  "acedb75cb4": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the Mongol danger in the north is one of the reasons given", "result": "ok", "source": "https://en.wikipedia.org/wiki/Zheng_He", "note": "Land campaigns against the Mongols competed with naval funding. Grokipedia (Ming treasure voyages) also gives it."},
+    {"claim": "Wrong choice: storms wrecked most of the ships", "result": "ok", "source": "https://grokipedia.com/page/Ming_treasure_voyages", "note": "Some crew were lost to storms on one voyage; no source gives this as a reason."},
+    {"claim": "Wrong choice: Portuguese warships", "result": "ok", "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama", "note": "The first Portuguese ships reached India on May 20, 1498."},
+    {"claim": "Wrong choice: Zheng He tried to make himself emperor", "result": "ok", "source": "https://en.wikipedia.org/wiki/Zheng_He", "note": "No source says so."},
+    {"claim": "Fleets reached East Africa; the seventh came home in July 1433 and was the last", "result": "ok", "source": "https://en.wikipedia.org/wiki/Ming_treasure_voyages", "note": ""},
+    {"claim": "The largest ships were far bigger than any Columbus had", "result": "ok", "source": "https://en.wikipedia.org/wiki/Chinese_treasure_ship", "note": "Even the lowest modern estimate (172 ft) is far longer than the Santa María (62 ft)."},
+    {"claim": "Context: scholar-officials resented the eunuchs who led the voyages; cost", "result": "ok", "source": "https://grokipedia.com/page/Ming_treasure_voyages", "note": "Historians weigh both differently (Wikipedia); the stem says 'several reasons' and asks for one, so it holds."},
+    {"claim": "Context: in 1449 the Mongols beat a Ming army and captured the emperor", "result": "ok", "source": "https://en.wikipedia.org/wiki/Tumu_Crisis", "note": ""}
+   ]
+  },
+  "400d4985d8": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: shave the forehead and braid the rest (July 21, 1645), within ten days, on pain of death", "result": "ok", "source": "https://grokipedia.com/page/Queue_(hairstyle)", "note": "Wikipedia's Queue page agrees."},
+    {"claim": "Beijing taken in 1644; the boy Shunzhi enthroned there; his uncle Dorgon ruled for him", "result": "ok", "source": "https://en.wikipedia.org/wiki/Shunzhi_Emperor", "note": ""},
+    {"claim": "Whole cities rose, and tens of thousands were killed in them", "result": "ok", "source": "https://en.wikipedia.org/wiki/Queue_(hairstyle)", "note": ""},
+    {"claim": "Wrong choice: leave the coast", "result": "ok", "source": "https://en.wikipedia.org/wiki/Great_Clearance", "note": "A real Qing order, but of 1661, after Dorgon's death in 1650."},
+    {"claim": "Wrong choices: take Manchu names; burn their books and write in Manchu", "result": "ok", "source": "https://en.wikipedia.org/wiki/Dorgon", "note": "Neither was in the 1645 order."},
+    {"claim": "Context: hair came from the parents and must not be harmed", "result": "ok", "source": "https://en.wikipedia.org/wiki/Dorgon", "note": ""},
+    {"claim": "Context: the saying about keeping the hair and losing the head", "result": "ok", "source": "https://en.wikipedia.org/wiki/Queue_(hairstyle)", "note": ""},
+    {"claim": "Context: Jiangyin held out for 83 days", "result": "uncertain", "source": "https://zh.wikipedia.org/wiki/江陰八十一日", "note": "Sources differ: 83 days in Wikipedia's Queue and Shunzhi pages, 81 days in its Jiangyin page and in the siege's Chinese name ('the eighty-one days of Jiangyin'). Fix: 'held out for about eighty days'."},
+    {"claim": "Context: Dorgon's troops killed 74,000 to 100,000 there, 'by the usual counts'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Shunzhi_Emperor", "note": "The English pages give 74,000 to 100,000, but the Chinese account gives 97,000 dead inside the walls and 75,000 outside, and the Jiangyin page says only 'tens of thousands'. So they are not 'the usual counts'. Fix: 'Qing troops then killed its people; the counts run from 74,000 to more than 100,000.' The besiegers were led by Liu Liangzuo, a Chinese general who had gone over to the Manchus, if the context is to name who carried it out."}
+   ]
+  }
+ },
+ "unit_notes": "Britannica could not be fetched. The writer's fact sheet carries the same faults: F8 is right that Wu is the only woman recognized as having RULED as emperor, but the question turned it into the only woman who took the title; F17 is right about father, grandfather and great-grandfather, but the context turned it into 'families' and left out that most graduates had some relative in office."
+}
