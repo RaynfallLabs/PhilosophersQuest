@@ -908,3 +908,7 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 - PAGE: 'whether people in Donald Trump's campaign were working with Russia'.
 - RESERVES, in order, only if a question falls: R1, R2, R4 with its mends. R3 and R5 are out.
 - Quotation marks are double, as in the other units.
+
+## THE AUDITS AND THE PICKS
+- TIER 1 AUDIT: 20 of 25 units clean, 8 medium flags, every fix applied (most were wrongs told with no doer). TIER 2 AUDIT: 20 of 25 clean, 9 medium, every fix applied.
+- TIER 1 PICK taken as it came: 37 out, 200 kept, 125 of them on the United States. The Wampanoag, the Navajo code, Daniel Boone, Abigail Adams and Eleanor Roosevelt are no longer keyed in Tier 1; their cards still tell them. FOR THE REPORT: Jackie Robinson can be traded for any of the first four.
