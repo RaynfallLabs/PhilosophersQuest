@@ -82,7 +82,7 @@ paid for in good part with new money (the Austrian account, told as fact).
 - F52. TNT turned the skin and hair of British munition workers yellow, and people called them canaries. About 400 cases of toxic jaundice were recorded, about 100 of them fatal. Some of their babies were born with a yellow tinge that faded. https://en.wikipedia.org/wiki/Canary_Girls
 
 ## Myths and mix-ups
-- "The taxis of Paris saved the city." They carried about 6,000 men, a small part of the armies there (F4). It is a wrong choice in Q1.
+- "The taxis of Paris saved the city." They carried from 3,000 (the Army Museum in Paris) to 6,000 men, a small part of the armies there (F4). It is a wrong choice in Q1.
 - "Verdun was planned from the start only to bleed France." The paper that says so was printed after the plan had failed (F9, F10).
 - "The Lusitania brought America into the war." She sank nearly two years before (F21, F26).
 - "The influenza came from Spain" (F51).
