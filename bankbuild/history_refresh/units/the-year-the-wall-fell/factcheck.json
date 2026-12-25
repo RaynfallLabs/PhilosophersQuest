@@ -177,7 +177,420 @@
      "note": "January 1982: nationwide shortages of meat and butter, and a grocery in a Ukrainian mining town with 'almost nothing' but bread; ration coupons in some cities in 1972 (search extracts). The cause is settled by the lead and was not checked."
     }
    ]
+  },
+  "eb103b86ca": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the diplomat said that the city's people had grown used to the Wall.",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2007/summer/berlin.html",
+     "note": "Robinson in the National Archives' magazine, 2007: West Berliners 'had long ago gotten used to the structure that encircled them.' In his Hoover telling: 'Berliners have gotten used to it.' The two versions agree, and so does Stanford's report of 2019."
+    },
+    {
+     "claim": "WRONG CHOICES: it had kept the peace; Gorbachev had agreed to open it; Kennedy had already condemned it.",
+     "result": "ok",
+     "source": "https://www.hoover.org/research/tearing-down-wall",
+     "note": "None is in either telling. What else the diplomat said: the city was left-leaning and 'intellectually and politically sophisticated', so the president must 'watch himself'; no Soviet-bashing; speak of more air routes and of the city's hope for the Olympic Games. That second reason (the city's politics) is not among the choices, so there is one answer."
+    },
+    {
+     "claim": "The diplomat's own reply.",
+     "result": "ok",
+     "source": "https://www.the-american-interest.com/2007/09/01/letters-to-the-editor/",
+     "note": "John Kornblum wrote in 2007 that the reality was 'considerably different', that Robinson was not aware of 'the months of work' that officials had put in, and that the line did not spring from a 'chance meeting with some Berliners'. In what could be read he does not deny saying that people were used to the Wall. 'The diplomat has disputed parts of Robinson's story' and 'by Robinson's account' are fair."
+    },
+    {
+     "claim": "One man said that his sister lived twenty miles TO THE EAST.",
+     "result": "uncertain",
+     "source": "https://www.archives.gov/publications/prologue/2007/summer/berlin.html",
+     "note": "He pointed and said 'twenty miles in that direction'; Robinson names no quarter of the sky. 'more than two decades' is right. MEND: 'One man pointed and said that his sister lived twenty miles away, and that he had not seen her in more than two decades.'"
+    },
+    {
+     "claim": "Ingeborg Elz: 'get rid of this wall'.",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2007/summer/berlin.html",
+     "note": "'If this man Gorbachev is serious with his talk of glasnost and perestroika, he can prove it. He can get rid of this wall.'"
+    },
+    {
+     "claim": "Draft after draft from the State Department and the National Security Council without the line; Reagan kept it.",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/2007/summer/berlin.html",
+     "note": "'no fewer than seven', and 'In each, the call to tear down the wall was missing.' The diplomat's own draft had a softer line, 'One day, this ugly wall will disappear.' Reagan: 'Let's leave it in.'"
+    },
+    {
+     "claim": "June 12, 1987; 'Mr. Gorbachev, tear down this wall!'; Robinson's trip in the spring of 1987.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tear_down_this_wall!",
+     "note": "Robinson gives the trip as April in one telling and May in another, so 'spring' is right. Reagan had called for the Wall to be taken down before, to a German newspaper in 1986; the draft does not say that the thought was new."
+    }
+   ]
+  },
+  "18c5ec2a90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Ceausescu appealed on August 19, 1989 for joint action to stop a Solidarity government.",
+     "result": "ok",
+     "source": "https://www.wilsoncenter.org/publication/did-nicolae-ceausescu-call-for-military-intervention-against-poland-august-1989",
+     "note": "The paper, in translation from the Polish copy: Romania appeals to 'the leaders of many Warsaw Pact countries' to 'act together to prevent the serious situation in Poland'; the socialist states 'must take a stand and insist that Solidarity not be entrusted with the mission of forming a government.' It was handed that night to the envoys of the Soviet Union, Poland, Hungary, East Germany, Czechoslovakia and Bulgaria. The Romanian original has not been found."
+    },
+    {
+     "claim": "WRONG CHOICES: Honecker, Zhivkov, Husak.",
+     "result": "ok",
+     "source": "https://www.wilsoncenter.org/publication/did-nicolae-ceausescu-call-for-military-intervention-against-poland-august-1989",
+     "note": "Their governments RECEIVED the appeal; no page has any of them making one like it in 1989. All three fail the clause on 1968 as well. In another year it was otherwise: in 1980 Honecker pressed Moscow for a meeting of the alliance on Poland, and Husak too wished Solidarity put down (search extracts of Wikipedia's page on the crisis). The stem's dates shut that out."
+    },
+    {
+     "claim": "'act together', with no word of soldiers.",
+     "result": "ok",
+     "source": "https://www.wilsoncenter.org/publication/continuing-debate-ceausescus-appeal-for-joint-warsaw-pact-action-19-august-1989",
+     "note": "Mark Kramer holds that he meant troops if all else failed; Larry Watts and others deny it. The draft takes no side, which is right."
+    },
+    {
+     "claim": "In 1968 he stood before a crowd and condemned the invasion of Czechoslovakia.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ceau%C8%99escu%27s_speech_of_21_August_1968",
+     "note": "August 21, 1968, Palace Square, Bucharest, about 100,000 people: a 'grave error'."
+    },
+    {
+     "claim": "'the death of socialism in Poland'; Moscow would not act against Poland's sovereignty.",
+     "result": "ok",
+     "source": "https://www.wilsoncenter.org/publication/continuing-debate-ceausescus-appeal-for-joint-warsaw-pact-action-19-august-1989",
+     "note": "Both in Kramer's translations. Moscow's answer is of August 21."
+    },
+    {
+     "claim": "June 4, 1989: voters crushed the Communists; Mazowiecki took office.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_Polish_parliamentary_election",
+     "note": "Solidarity won every seat in the lower house that it was free to contest and 99 of 100 in the Senate."
+    },
+    {
+     "claim": "Some 380,000 Soviet soldiers in East Germany, who stayed in their barracks.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/4.php",
+     "note": "Mary Sarotte: 'the roughly 380,000 Soviet troops stationed in the country'. The ambassador, Kochemasov, told their commander on October 9 to keep them in barracks, and Moscow backed him the next day."
+    },
+    {
+     "claim": "Tbilisi, about twenty dead; Baku, more than a hundred.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/April_9_tragedy",
+     "note": "Tbilisi, April 9, 1989: 19 to 21, by troops under General Igor Rodionov. Baku, January 19 to 20, 1990: 133 to 147 by most counts, under a state of emergency that Gorbachev signed (https://en.wikipedia.org/wiki/Black_January). The doers are his soldiers, as the draft says."
+    },
+    {
+     "claim": "Ceausescu had the crowds in Timisoara fired on; tried in about two hours; shot on Christmas Day.",
+     "result": "ok",
+     "source": "https://adevarul.ro/stiri-locale/timisoara/audio-ordinul-lui-ceausescu-pentru-reprimarea-703516.html",
+     "note": "His own voice on the recording of December 17, 1989 orders live ammunition for all the troops, and he told the county's party men that he had ordered them to shoot (Adevarul and Agerpres, read in search extracts). The trial: https://en.wikipedia.org/wiki/Romanian_revolution, 'about two hours', December 25."
+    }
+   ]
+  },
+  "894c15878f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: 1989.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/6.php",
+     "note": "November 9, 1989; two hundred years after 1789."
+    },
+    {
+     "claim": "WRONG CHOICES: 1953, 1968, 2004.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/6.php",
+     "note": "Each is a year of note for these countries, and none can take the clue of the two hundredth birthday."
+    },
+    {
+     "claim": "Some 70,000 marched in Leipzig; armed police ready; no order to fire.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/4.php",
+     "note": "70,000 is the usual figure (the German government's page and the newspaper taz, in search extracts). Counts that night ran from 50,000 to about 100,000. More than 3,000 police and about 1,500 soldiers."
+    },
+    {
+     "claim": "Schabowski had missed most of the meeting.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/6.php",
+     "note": "'had been absent for much of the formal central committee meeting altogether'; he looked in for a short time around 5 p.m. Wikipedia's page on him adds that he was not there when Krenz read the text out, nor when the full committee discussed it."
+    },
+    {
+     "claim": "'Immediately.'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski",
+     "note": "'Das tritt nach meiner Kenntnis ... ist das sofort ... unverzueglich': 'immediately, without delay'. The press conference ran from 6 to 7 p.m., and the Wilson Center's transcript of this part is headed 6:53 to 7:01. Two reporters claim the question; the draft names neither."
+    },
+    {
+     "claim": "Not to be given out until four the next morning; people were still to apply.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/6.php",
+     "note": "'an embargo ... until the next morning, November 10, at 4:00 a.m.'; 'Applications and approvals remained necessary, however.'"
+    },
+    {
+     "claim": "Around 11:30, Harald Jaeger had the gate opened at Bornholmer Street.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/7.php",
+     "note": "'I am going to end all controls and let the people out,' he told his superior, who disagreed. It was his own decision."
+    },
+    {
+     "claim": "Leipzig: the acting party chief telephoned Berlin, was told to wait, and held his men back before the call came.",
+     "result": "ok",
+     "source": "https://erenow.org/modern/collapse-accidental-opening-berlin-wall/4.php",
+     "note": "Helmut Hackenberg and Egon Krenz; about 6:30 p.m. his men were to go over 'to self-defense'. Krenz approved afterward; his claim that he gave the order has no proof."
+    },
+    {
+     "claim": "Germany one country again on October 3, 1990.",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_the_Berlin_Wall",
+     "note": ""
+    }
+   ]
+  },
+  "bf2c607f68": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the Communists demanded that the people elect the president directly.",
+     "result": "ok",
+     "source": "https://vlada.gov.cz/assets/urad-vlady/udalosti/chronologie_en.doc",
+     "note": "The Czech government's own chronology, December 12 and 13, 1989: the Communists and the Socialist Youth Union propose a direct election with several candidates; Civic Forum refuses and holds to election by parliament. The Communist deputies then handed in a bill on referendums that had direct election in it. The Czech history portal gives December 11 for the first demand."
+    },
+    {
+     "claim": "WRONG CHOICES: the party's congress; the trade unions; the two cabinets.",
+     "result": "ok",
+     "source": "https://vlada.gov.cz/assets/urad-vlady/udalosti/chronologie_en.doc",
+     "note": "No page names any of them. The party did hold an extraordinary congress on December 20, but it chose the party's own chairman, not the president."
+    },
+    {
+     "claim": "Why: the villages and small towns would choose Adamec.",
+     "result": "ok",
+     "source": "https://www.moderni-dejiny.cz/clanek/volba-vaclava-havla-prezidentem-v-prosinci-1989/",
+     "note": "They 'hoped that a direct vote could work in favor of their candidate Ladislav Adamec', above all in the country; they had the seats to elect their own man in parliament but feared the crowds."
+    },
+    {
+     "claim": "The street poll of December 6 in Prague: one in a hundred.",
+     "result": "ok",
+     "source": "https://www.moderni-dejiny.cz/clanek/volba-vaclava-havla-prezidentem-v-prosinci-1989/",
+     "note": "An improvised survey in the streets of Prague: Dubcek 11 percent; Adamec, Cisar and Havel 'about 1 percent' each. Adamec did no better, which the context leaves out; if there is room: 'one person in a hundred had named Havel, and one had named Adamec.' By December 19 a poll had Havel at 80 percent."
+    },
+    {
+     "claim": "Calfa, a Communist, met Havel in secret and pressed the deputies hard.",
+     "result": "ok",
+     "source": "https://www.moderni-dejiny.cz/clanek/volba-vaclava-havla-prezidentem-v-prosinci-1989/",
+     "note": "December 15, in the prime minister's office. He also saw to it that the vote was open, so that each deputy's vote could be seen."
+    },
+    {
+     "claim": "December 29: elected without one vote against; free parliament in June 1990.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_Czechoslovak_presidential_election",
+     "note": "323 votes of 323."
+    },
+    {
+     "claim": "Let out of prison in May 1989; plays banned for years.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel",
+     "note": "'After 1968, Havel's plays were banned from the theatre world in his own country.' The release in May 1989: the court ordered him freed on May 17 after half of an eight-month sentence (Christian Science Monitor, May 18, 1989, read in a search extract)."
+    }
+   ]
+  },
+  "a591b0df5c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the committee would not say who its members were.",
+     "result": "ok",
+     "source": "https://www.nybooks.com/articles/1991/03/28/the-baltic-revolt/",
+     "note": "The New York Review, March 1991: 'hastily created by old-line Communists unwilling to give their names'; the report of the Soviet officers' group Shield says that the leaders' identity 'was carefully hidden in order to escape responsibility in case of failure.' UPI, January 13: 'an anonymous group'. Landsbergis: 'We were not told any specific name of a member of this committee.' The Christian Science Monitor of January 14 says that its spokesman named nobody and spoke of security (these two in search extracts)."
+    },
+    {
+     "claim": "WRONG CHOICES: voted out of parliament; a hotel in Moscow; Soviet generals.",
+     "result": "ok",
+     "source": "https://sausio13.lnb.lt/en/chronology-of-events",
+     "note": "None is on any page. The generals in the story (Achalov, Varennikov, Uskhopchik) commanded the soldiers; nobody lists them in the committee. The men tried later, Burokevicius and Jermalavicius, were leaders of the Communist Party in Lithuania. Strictly, a list of members has never been printed on a page that could be opened."
+    },
+    {
+     "claim": "Its spokesman was known by name.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/January_Events_(Lithuania)",
+     "note": "Juozas Jermalavicius, the party's head of ideology, announced it on January 11. The key still stands: he gave no names. If there is room in the context: 'Only the man who announced it, Juozas Jermalavicius, was known.'"
+    },
+    {
+     "claim": "It had announced that it now ruled the country.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/January_Events_(Lithuania)",
+     "note": "The 'only legitimate government in Lithuania' (January 11); its duty was 'to take all of the power in Lithuania into its own hands' (January 12)."
+    },
+    {
+     "claim": "Fourteen killed at the tower, unarmed.",
+     "result": "ok",
+     "source": "https://www.lrt.lt/en/news-in-english/19/1587983/families-of-lithuania-s-january-1991-victims-sue-gorbachev-over-soviet-crackdown",
+     "note": "Lithuania's public broadcaster: 14 civilians, at the tower and the television building. One of them died of a heart attack (Wikipedia, Amnesty), and Amnesty's report of 1991 counts a Soviet soldier among the fourteen. Safest: 'and fourteen of them died.'"
+    },
+    {
+     "claim": "Gorbachev said that he had not ordered the attack.",
+     "result": "ok",
+     "source": "https://proof.csmonitor.com/1991/0124/ofill24a.html",
+     "note": "He denied it, and insisted that 'there was no mythical command from above'. Shield concluded that he 'could not but know'; his aide Chernyaev thought so too (https://lithuaniatribune.com/?p=72616636, an opinion piece). The draft gives his denial with its owner, which is fair; if there is room: 'A group of Soviet officers who looked into it concluded that he must have known.'"
+    },
+    {
+     "claim": "'it was put down to the army's commander in Vilnius' HAS NO DOER.",
+     "result": "uncertain",
+     "source": "https://www.draugas.org/news/thirty-years-ago-lithuania-faced-its-moment-of-truth/",
+     "note": "'The coup plotters settled on the cover story that the attack had been the idea of the military garrison commander in Vilnius.' MEND: 'Gorbachev said that he had not ordered the attack, and the men behind it blamed the army's commander in Vilnius.'"
+    },
+    {
+     "claim": "The Kaunas studio; the court of 2019: 67 convicted, nearly all absent, the old defense minister among them.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/January_Events_(Lithuania)",
+     "note": "March 27, 2019; two of the accused were in custody; Dmitry Yazov, 10 years. A later passage of the same page says 66; Lithuania's broadcaster says 67."
+    },
+    {
+     "claim": "The Baltic Way: about two million, August 23, 1989, some 400 miles.",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baltic_Way",
+     "note": "Given as 600 to 675 kilometers, which is 373 to 420 miles. Two million is the organizers' count."
+    },
+    {
+     "claim": "March 1990: independence declared.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/January_Events_(Lithuania)",
+     "note": "March 11, 1990."
+    }
+   ]
+  },
+  "22114235bf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a grocery store in Texas.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boris_Yeltsin",
+     "note": "Leon Aron's life of him (2000): 'For a long time, on the plane to Miami, he sat motionless, his head in his hands.' The store was the Randalls at Webster, near Houston, on September 16, 1989, and the plane left straight after it."
+    },
+    {
+     "claim": "WRONG CHOICES: a stock exchange in New York; a pig farm in Indiana; a hospital in Minnesota.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_visit_by_Boris_Yeltsin_to_the_United_States",
+     "note": "He DID visit all three on this trip (September 10; about September 13; September 14, the Mayo Clinic, to see Ronald Reagan). None is a second right answer: no page has him silent on a plane after any of them, and the flight of the story is the one from Houston. The Johnson Space Center, which he saw an hour before the store, is rightly not among the choices."
+    },
+    {
+     "claim": "The aide believed that the last of his faith in communism broke there.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_visit_by_Boris_Yeltsin_to_the_United_States",
+     "note": "Lev Sukhanov: on that flight 'the last vestige of Bolshevism collapsed inside' him."
+    },
+    {
+     "claim": "'What have they done to our poor people?'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Boris_Yeltsin",
+     "note": "So Aron. Wikipedia's page on the visit has 'What have they done to our people?', without 'poor'; both are translations."
+    },
+    {
+     "claim": "About 30,000 different goods; he asked the shoppers what they paid.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1989_visit_by_Boris_Yeltsin_to_the_United_States",
+     "note": "He was told 'about 30,000 unique products', and asked customers and workers what they spent on food against what they earned."
+    },
+    {
+     "claim": "The tank, August 1991; Gorbachev shut up in his house by the sea; said to be ill.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1991_Soviet_coup_attempt",
+     "note": "Yeltsin on the tank, August 19. The decree spoke of Gorbachev's 'health', and Yanayev said that he was 'very tired and needs some time to get his health back'."
+    },
+    {
+     "claim": "The coup failed in three days.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1991_Soviet_coup_attempt",
+     "note": "August 19 to 21; Gorbachev had been cut off since August 18."
+    },
+    {
+     "claim": "December 8, 1991, a hunting lodge; December 25, the red flag came down.",
+     "result": "ok",
+     "source": "https://www.click2houston.com/news/world/2021/12/08/ussrs-death-blow-was-struck-30-years-ago-in-a-hunting-lodge/",
+     "note": "Viskuli, in the Belavezha forest: Yeltsin, Kravchuk and Shushkevich. Their prime ministers and Burbulis signed too."
+    },
+    {
+     "claim": "Bare shelves from planning without prices.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economic_calculation_problem",
+     "note": "Settled by the lead; not checked as theory."
+    }
+   ]
+  },
+  "641c2b250d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the deaths of the women and children would have been harder to hide.",
+     "result": "ok",
+     "source": "https://www.icty.org/x/cases/krstic/acjug/en/krs-aj040419e.htm",
+     "note": "Appeals judgment, April 19, 2004, paragraph 34, letter for letter: 'The decision not to kill the women or children may be explained by the Bosnian Serbs' sensitivity to public opinion. In contrast to the killing of the captured military men, such an action could not easily be kept secret, or disguised as a military operation, and so carried an increased risk of attracting international censure.'"
+    },
+    {
+     "claim": "Another reason in the same paragraph.",
+     "result": "ok",
+     "source": "https://www.icty.org/x/cases/krstic/acjug/en/krs-aj040419e.htm",
+     "note": "The judges also say that sending the women and children away 'could be an additional means by which to ensure the physical destruction' of the Muslims of Srebrenica, since it left no chance that they could live there again. It is not among the choices, so there is one answer. The context may add it if there is room: 'Sending them away, the judges added, also made sure that the people of Srebrenica could not form again.'"
+    },
+    {
+     "claim": "WRONG CHOICES against the judgment on trial (August 2, 2001) and on appeal.",
+     "result": "ok",
+     "source": "https://www.icty.org/x/cases/krstic/tjug/en/krs-tj010802e-3.htm",
+     "note": "The trial judgment's part on genocide (paragraphs 593 to 619 and what follows) and the appeal judgment, all but its last pages: no promise to the Dutch, no trade of the women for prisoners and no order of Milosevic's is given as the reason. Two near things. The Dutch commander asked Mladic for assurances that the people could leave (appeal, 89). The appeal judges say that holding the MEN fitted with a plan to exchange them (103); the choice is about the women and children, so it stays wrong. Paragraph 134 of the appeal says of Krstic himself that he 'simply wanted the civilian population out of the area', which is his own aim and not a reason given for the army."
+    },
+    {
+     "claim": "The defense argued that sparing the women and children spoke against genocide.",
+     "result": "ok",
+     "source": "https://www.icty.org/x/cases/krstic/acjug/en/krs-aj040419e.htm",
+     "note": "Paragraph 33; made at the trial too (paragraph 593 there)."
+    },
+    {
+     "claim": "The word 'sparing' in the last sentence of the stem.",
+     "result": "uncertain",
+     "source": "https://www.icty.org/x/cases/krstic/acjug/en/krs-aj040419e.htm",
+     "note": "'had been spared' is the defense's argument and may stand. But the stem then asks in the bank's own voice 'What reason did the judges suggest for sparing them?', of women who were driven from their homes and whose husbands and sons were killed. The judges write 'the decision not to kill'. MEND: 'What reason did the judges suggest for not killing them?'"
+    },
+    {
+     "claim": "Milosevic's government paid for Mladic's army.",
+     "result": "ok",
+     "source": "https://www.rferl.org/a/serbia_unfreezes_mladic_military_pension/24225926.html",
+     "note": "The officers' wages, Mladic's own among them, came through the '30 Personnel Center of the Yugoslav army'. Borisav Jovic, once Milosevic's ally, said that Belgrade fully funded that army (https://en.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87)."
+    },
+    {
+     "claim": "Some eight thousand men and boys; the women and young children sent away on buses.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Srebrenica_massacre",
+     "note": "The court: about 7,000 to 8,000. The memorial's list: 8,372 names. About 25,000 were sent away on buses, old people among them."
+    },
+    {
+     "claim": "The judges ruled in 2004 that it was genocide, since the Muslims of Srebrenica could not live on there without their men.",
+     "result": "ok",
+     "source": "https://www.icty.org/x/cases/krstic/acjug/en/krs-aj040419e.htm",
+     "note": "Paragraphs 28 to 33: the killing would 'inevitably result in the physical disappearance' of the community. Paragraph 40: the law 'calls the massacre at Srebrenica by its proper name: genocide.' The trial judges had so ruled in 2001; 2004 is the appeal."
+    },
+    {
+     "claim": "A United Nations general had told the town in 1993 that it was under his soldiers' protection.",
+     "result": "ok",
+     "source": "https://www.ushmm.org/genocide-prevention/countries/bosnia-herzegovina/safe-area",
+     "note": "Philippe Morillon, March 1993, from the window of the post office: they were now 'under the protection of the UN forces'."
+    },
+    {
+     "claim": "The few hundred Dutch soldiers asked again and again for air strikes and got almost none.",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Srebrenica_massacre",
+     "note": "Asked from July 8 and refused; on July 11 a few planes hit one tank, and the rest was called off when Mladic's side threatened its hostages. 370 to 400 soldiers. That page elsewhere repeats a report that lowers the number of the dead, against the courts and the DNA; the draft does not use it, and the card must not."
+    },
+    {
+     "claim": "Mladic, life in prison, 2017; Milosevic died in 2006 before his trial ended.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slobodan_Milo%C5%A1evi%C4%87",
+     "note": "November 22, 2017, upheld in 2021; March 11, 2006."
+    },
+    {
+     "claim": "No line makes light of the dead.",
+     "result": "ok",
+     "source": "https://www.icty.org/x/cases/krstic/acjug/en/krs-aj040419e.htm",
+     "note": "None does, once 'sparing' is mended."
+    }
+   ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "RESERVES. R1 (Leipzig): true and usable. The six were Masur, the theologian Peter Zimmermann, the cabaret performer Bernd-Lutz Lange and three secretaries of the ruling party's district leadership, Kurt Meyer, Jochen Pommert and Roland Woetzel (https://de.wikipedia.org/wiki/Sechs_von_Leipzig). 'they acted without leave from Berlin' could not be sourced; the pages say that they went over the head of Helmut Hackenberg, the acting chief in Leipzig. MEND: 'The three had not asked Hackenberg, their own acting chief in the city.' R2 (the stamp): true and usable. Sarotte: the stamp made the identity card invalid and ended the holder's citizenship, and the people were not told (https://erenow.org/modern/collapse-accidental-opening-berlin-wall/7.php). The doer of the plan was Colonel Rudi Ziegenhorn of the secret police. R3 (Thatcher): true and usable, letter for letter: 'I would ask you not to record this part of the conversation'; 'Britain and Western Europe are not interested in the unification of Germany' (https://www.chronik-der-mauer.de/material/180974/record-of-conversation-between-mikhail-gorbachev-and-margaret-thatcher-moscow-september-23-1989). In the same passage she says that the West does not want the Warsaw alliance broken up either, so no wrong choice may name that; the four in the draft are clear. The aide was Anatoly Chernyaev. R4 (Hungary's fence): true. Prime Minister Miklos Nemeth judged that Hungary 'could not afford to maintain' it, and new parts had to be bought in the West with Western money (https://en.wikipedia.org/wiki/Pan-European_Picnic). The German agency bpb puts the cost first and says nothing of parts. Better key: 'It could not pay to keep it working'. Gorbachev was told in March and did not object, so 'had ordered it' stays wrong. R5 (ill): true, but the stem of the Yeltsin question already says it, so it cannot be used while that question stands. MENDS THAT MUST BE MADE: the Mass of October 1978 was not his first as pope. MENDS THAT SHOULD BE: 'twenty miles to the east'; 'it was put down to' (no doer); 'for sparing them'; a clause on what Gorbachev blamed in other years. NO DOER ELSEWHERE: none that matters. COULD NOT BE OPENED: Weigel's own page and the Polish original of the memorandum; the Wilson Center's translation of the minutes of December 10, 1981 and the Russian typescript (the speaker was settled from three Russian accounts and Kramer); margaretthatcher.org; the Christian Science Monitor's page of January 14, 1991; a printed list of the Vilnius committee. No judge.json was in the folder when this was written."
 }

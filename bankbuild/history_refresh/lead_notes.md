@@ -777,3 +777,12 @@ Take the ten rewrites on the fact-check's mends, and add NIXON IN CHINA for the 
 - PATCO is keyed on his reason, that government's services have to go on.
 - McCARTHY: what he said of George Marshall may go on the card if a page opens.
 - First substitute: Snow White, mended.
+
+## the-year-the-wall-fell, after the fact-check
+All ten keys hold. Take every mend in factcheck.json as it is written. Beyond them:
+- THE POPE: 'At the Mass that opened his reign'. The party's memorandum rests on Weigel's book as others quote it: the stem may keep it, with no claim beyond what those pages print.
+- CHERNOBYL: the question is tied to his essay of 2006, and the context says that he laid the blame elsewhere in other years.
+- SREBRENICA: 'for not killing them', never 'for sparing them'.
+- VILNIUS: the men behind the attack blamed the commander; that sentence has its doer.
+- RESERVES: R3 (Thatcher on Germany) is the first substitute, R2 (the stamp) the second. R5 is out while the Yeltsin stem stands.
+- The judge is asked to test hardest the pope (the odd one out?), Chernobyl (known to many), the committee (the only strange thing), the grocery store (known to many) and Srebrenica (the most cold-blooded reason).
