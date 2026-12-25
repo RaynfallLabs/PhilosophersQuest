@@ -454,3 +454,14 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   money'); the twin economics:d032237aa5 is accepted. The ten-day week (R2, mended) comes in for the Bastille,
   whose powder and seven prisoners go into the context of the 1789 question, IF Gregoire's words are found on
   a page; if not, R1 as the judge turned it round. Card: Marie Antoinette's death, the Directory, Spain.
+- `the-french-revolution`, after the fact-check: Gregoire's own words are found, so THE TEN-DAY WEEK COMES IN for
+  the Bastille question, with his answer to Romme in the context (Sunday was there before you and will be there
+  after you). 'To match the new weights and measures' is too near what Romme said in public: 'To honor the dead
+  of the Bastille' takes its place, and the counting by tens is told in the context. The debt question keys
+  'Payments on his debts' (interest alone was about a third). The king was first suspended in June 1791; each
+  village chose its men by a vote or a lot; Napoleon marched into Belgium against two armies. R1 (jurors), as
+  the judge turned it round, is the first substitute: the French text does say jurors.
+- `haiti-and-latin-america-go-free`, after the fact-check: take its mends. Petion: the arms and the money are
+  certain, the ships and 'one thing' are not. Bolivar asked for the letter to be TORN UP. The rebels of 1791:
+  add the three free days a week to the context. San Martin's prince for Peru (R1), without 'to win
+  recognition', is a fair eleventh if the judge agrees.
