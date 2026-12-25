@@ -1,0 +1,73 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "c533256fdc": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "ce86923bb9": {
+   "fail": [
+    "stem_answer_overlap: stem_answer_overlap: answer reuses 2/3 (67%) distinctive stem tokens — telegraphing. Shared: ['slave', 'whether']"
+   ],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "5ebf78217d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(71>70)"
+   ],
+   "flag": []
+  },
+  "83cfbabf96": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "829594f035": {
+   "fail": [],
+   "warn": [
+    "answer_collision: Answer collides with 1 other question(s); top match idx=376 jaccard=1.00"
+   ],
+   "info": [],
+   "flag": []
+  },
+  "83b733537c": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "5320da3cbb": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "c0dfffa764": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "83125327b5": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "dfaf723264": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  }
+ },
+ "n_fail": 1
+}
