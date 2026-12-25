@@ -1,0 +1,709 @@
+{
+ "unit": "the-obama-years",
+ "questions": {
+  "9d6c949a1c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: on November 4, 2013 he put the promise as a plan that had not changed",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/remarks-the-organizing-for-action-obamacare-summit",
+     "note": "Read in the transcript (Organizing for Action, Washington). 'Now, if you have or had one of these plans before the Affordable Care Act came into law and you really liked that plan, what we said was, you could keep it if it hasn't changed since the law was passed.' The key holds."
+    },
+    {
+     "claim": "The quotation of June 2009, to the doctors",
+     "result": "uncertain",
+     "source": "https://www.presidency.ucsb.edu/documents/remarks-the-american-medical-association-national-conference-chicago-illinois",
+     "note": "Letter for letter right, and said to the American Medical Association in Chicago on June 15, 2009. But it is cut just before its strongest words. The next sentence is 'No one will take it away, no matter what.' That sentence sets the November version against the June one. PRINT in the stem: 'If you like your health care plan,' he had told the nation's doctors in June 2009, 'you'll be able to keep your health care plan, period. No one will take it away, no matter what.'"
+    },
+    {
+     "claim": "No Republican in Congress had voted for the law signed in March 2010",
+     "result": "ok",
+     "source": "https://clerk.house.gov/Votes/2010165",
+     "note": "Senate, December 24, 2009, 60 to 39, no Republican yes (senate.gov, vote 396). House, March 21, 2010, 219 to 212, Republicans 0 to 178. (One House Republican, Joseph Cao, had voted on November 7, 2009 for an earlier and different House bill (csmonitor.com, November 8, 2009). The stem speaks of the law that was signed, and is right.)"
+    },
+    {
+     "claim": "WRONG: an employer was paying for it; until the day it came up for renewal",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/remarks-the-organizing-for-action-obamacare-summit",
+     "note": "Neither condition is in this speech, in the Boston speech of October 30 (https://www.presidency.ucsb.edu/documents/remarks-faneuil-hall-boston-massachusetts) or in the NBC interview."
+    },
+    {
+     "claim": "WRONG: if it met all of the new rules",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/remarks-the-organizing-for-action-obamacare-summit",
+     "note": "The nearest of the three. He said that when an insurer CHANGED a plan it had to change it 'to a higher standard'. That is a rule for changed plans, not his condition for keeping one, so the choice is wrong."
+    },
+    {
+     "claim": "CONTEXT: 'His own departments had reckoned in June 2010 that 40 to 67 percent of the plans people bought for themselves would end and lose their protection, because people often change such plans'",
+     "result": "error",
+     "source": "https://www.govinfo.gov/content/pkg/FR-2010-06-17/html/2010-14488.htm",
+     "note": "The figure is a YEARLY rate, and the draft prints it as a total. The rule of June 17, 2010 (75 Fed. Reg. 34538) says that 40 to 67 percent of individual policies are in effect for less than one year, that a policy which ends and is replaced loses the protection, and that the true loss 'from one year to the next' would exceed that range. The stated reason is how short such policies last. PRINT: In June 2010 his own departments had reckoned that 40 to 67 percent of the plans people bought for themselves, or more, would lose that protection in any one year, because such plans seldom lasted long and a new one was not protected."
+    },
+    {
+     "claim": "CONTEXT: NBC, three days later, 'finding themselves in this situation, based on assurances they got from me'",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/interview-with-chuck-todd-nbc-news",
+     "note": "November 7, 2013, to Chuck Todd. 'And I am sorry that they, you know, are finding themselves in this situation, based on assurances they got from me.' Letter for letter."
+    },
+    {
+     "claim": "Insurers wrote to millions of people to cancel their plans",
+     "result": "ok",
+     "source": "https://www.factcheck.org/2014/04/millions-lost-insurance/",
+     "note": "The Associated Press counted at least 4.7 million notices from about 31 states; other researchers put it near 2.6 million. 'Millions' is safe under every count."
+    },
+    {
+     "claim": "HealthCare.gov opened in October 2013 and broke down",
+     "result": "ok",
+     "source": "https://oig.hhs.gov/oei/reports/oei-06-14-00350.asp",
+     "note": "The department's own inspector general: website outages and technical malfunctions from October 1, 2013."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'When a law makes every plan pay for more things, every plan costs more.'",
+     "result": "uncertain",
+     "source": "https://www.govinfo.gov/content/pkg/FR-2010-06-17/html/2010-14488.htm",
+     "note": "The reason is not disputed (framing 11), but 'every' says too much: a plan that already paid for those things would not cost more on that account. PRINT: When a law makes a plan pay for more things, the plan costs more."
+    }
+   ]
+  },
+  "c7c3a8e9a0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Congress could govern trade, not force people into it",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "Roberts, Part III-A: 'The Framers gave Congress the power to regulate commerce, not to compel it' (the sentence goes on after a comma). 'The individual mandate, however, does not regulate existing commercial activity.' All parts of the page were read in pieces."
+    },
+    {
+     "claim": "'Absolutely not a tax increase', Barack Obama, 2009",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/interview-with-george-stephanopoulos-abc-news-this-week",
+     "note": "ABC, This Week, September 20, 2009: 'for us to say that you've got to take a responsibility to get health insurance is absolutely not a tax increase.' Letter for letter."
+    },
+    {
+     "claim": "Twenty-six states and the NFIB sued; June 2012; upheld as a tax, five to four",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "June 28, 2012. Roberts with Ginsburg, Breyer, Sotomayor and Kagan in Part III-C."
+    },
+    {
+     "claim": "WRONG: the penalty was too heavy; insurance sold inside one state; doctors and hospitals",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "No opinion rests on any of them. The joint dissent even says: 'We do not doubt that the buying and selling of health insurance contracts is commerce generally subject to federal regulation.'"
+    },
+    {
+     "claim": "CONTEXT: four other justices agreed on commerce; seven struck down the Medicaid threat",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "The joint dissent: 'Seven Members of the Court agree that the Medicaid Expansion, as enacted by Congress, is unconstitutional.' Roberts, with Breyer and Kagan, called the threat 'a gun to the head'."
+    },
+    {
+     "claim": "CONTEXT: 'It is not our job to protect the people from the consequences of their political choices'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "On the page, Roberts."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: KEY 'Congress may govern trade, but not make people take part'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "It is Roberts's reason: the mandate 'compels individuals to become active in commerce'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: WRONG: 'but not the trade in insurance', 'but not inside a single state', 'but not by means of a fine'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "ALL THREE ARE CLEARED against the whole page. Insurance: the dissent's sentence above, and Ginsburg cites the case that lets Congress regulate insurers. Inside one state: Roberts restates the older cases that let Congress reach there. A fine: nobody says that a penalty is a forbidden means under the commerce power."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'In 1942 the Court had let Congress limit the wheat that a farmer grew for himself; but he was growing it already.'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/11-393",
+     "note": "Roberts draws this very line: the farmer in Wickard 'was at least actively engaged in the production of wheat'."
+    }
+   ]
+  },
+  "2ddd35f7f7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY and the order's quotation",
+     "result": "ok",
+     "source": "https://obamawhitehouse.archives.gov/the-press-office/2011/08/18/executive-order-13583-establishing-coordinated-government-wide-initiativ",
+     "note": "Executive Order 13583, August 18, 2011, read whole. 'our greatest accomplishments are achieved when diverse perspectives are brought to bear to overcome our greatest challenges' is letter for letter."
+    },
+    {
+     "claim": "The order's demands: one plan, a plan from each large agency within 120 days after it, regular reports",
+     "result": "ok",
+     "source": "https://obamawhitehouse.archives.gov/the-press-office/2011/08/18/executive-order-13583-establishing-coordinated-government-wide-initiativ",
+     "note": "The plan for the whole government within 90 days; each large agency's plan within 120 days of that; 'a system for reporting regularly on agencies' progress'."
+    },
+    {
+     "claim": "WRONG: the public's trust, past injustice, a share of posts",
+     "result": "ok",
+     "source": "https://obamawhitehouse.archives.gov/the-press-office/2011/08/18/executive-order-13583-establishing-coordinated-government-wide-initiativ",
+     "note": "None is in the order. It sets no quota and says that it is to be carried out 'consistent with merit system principles'. (It does quote the law's aim of 'a work force from all segments of society', which is not a share owed to each group.)"
+    },
+    {
+     "claim": "CONTEXT: the letter of January 2014 to the schools",
+     "result": "ok",
+     "source": "https://cdpsdocs.state.co.us/safeschools/Resources/USED%20US%20Department%20of%20Education/USED%20Dear%20Colleague%20Letter%20Disicipline%201-2014.pdf",
+     "note": "January 8, 2014, READ WHOLE in the copy kept by Colorado (ed.gov refused). Signed by Catherine E. Lhamon (Education) and Jocelyn Samuels (Justice). Page 7: unlawful if a rule 'is neutral on its face' and 'is administered in an evenhanded manner but has a disparate impact, i.e., a disproportionate and unjustified effect on students of a particular race.' It sets no quota; it says that disparities 'may be caused by a range of factors' and that numbers alone 'would not end an inquiry'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: KEY 'That it needed the rule in order to teach'",
+     "result": "uncertain",
+     "source": "https://cdpsdocs.state.co.us/safeschools/Resources/USED%20US%20Department%20of%20Education/USED%20Dear%20Colleague%20Letter%20Disicipline%201-2014.pdf",
+     "note": "Narrower than the letter. Its test is question 2, 'Is the discipline policy necessary to meet an important educational goal?', and it accepts order, attendance and respect for rules as such goals. PRINT AS THE KEY: That an educational goal made the rule necessary."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: WRONG: nobody had meant any harm; the parents had agreed; most other schools had the same rule",
+     "result": "ok",
+     "source": "https://cdpsdocs.state.co.us/safeschools/Resources/USED%20US%20Department%20of%20Education/USED%20Dear%20Colleague%20Letter%20Disicipline%201-2014.pdf",
+     "note": "ALL THREE ARE CLEARED against the whole letter. Intent: page 11 condemns rules 'not adopted with the intent to discriminate'. Parents' consent and other schools' practice appear nowhere as a defense."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: The letter's words were that the school 'must demonstrate that the practice is necessary to meet an important educational goal'",
+     "result": "uncertain",
+     "source": "https://cdpsdocs.state.co.us/safeschools/Resources/USED%20US%20Department%20of%20Education/USED%20Dear%20Colleague%20Letter%20Disicipline%201-2014.pdf",
+     "note": "Letter for letter, but it stands in Example 6 (page 18), a made-up case about officials who set aside their own rules. Quote the general test. PRINT: The letter's test was this: 'Is the discipline policy necessary to meet an important educational goal?'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'Even then the rule was unlawful if another would do as well and fall less heavily on that race'; coming late and cell phones",
+     "result": "ok",
+     "source": "https://cdpsdocs.state.co.us/safeschools/Resources/USED%20US%20Department%20of%20Education/USED%20Dear%20Colleague%20Letter%20Disicipline%201-2014.pdf",
+     "note": "Question 3 and page 12. The letter says that such rules 'can raise' the concern. PRINT: Among the rules that could raise the concern, the letter named suspending every student who came late to class or who carried a cell phone."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'So a school could break the law with a rule that nobody had meant to be unfair'",
+     "result": "uncertain",
+     "source": "https://cdpsdocs.state.co.us/safeschools/Resources/USED%20US%20Department%20of%20Education/USED%20Dear%20Colleague%20Letter%20Disicipline%201-2014.pdf",
+     "note": "Say whose reading of the law it is. PRINT: So, as the letter read the law, a school could break it with a rule that nobody had meant to be unfair."
+    },
+    {
+     "claim": "WHICH OF THE THREE LETTERS BEARS A QUESTION BEST",
+     "result": "ok",
+     "source": "https://cdpsdocs.state.co.us/safeschools/Resources/USED%20US%20Department%20of%20Education/USED%20Dear%20Colleague%20Letter%20Disicipline%201-2014.pdf",
+     "note": "JANUARY 8, 2014, with the judge's three wrong choices. April 4, 2011 (Russlynn Ali: a 'preponderance of the evidence' in cases of sexual violence) turns on a legal standard and on a subject that is hard for this age. May 13, 2016 (Lhamon and Vanita Gupta; bathrooms and gender identity) was blocked by Judge Reed O'Connor on August 21, 2016 for want of public notice and comment, so its question would repeat the DAPA key. The 2011 letter was read in part in Wikisource's copy; the text of the 2016 letter was read in the Justice Department's copy (justice.gov/crt/file/850986/dl); O'Connor's order was read of in the news only."
+    }
+   ]
+  },
+  "b197578f38": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the public had been given no chance to comment",
+     "result": "ok",
+     "source": "https://inns.innsofcourt.org/media/146406/11-17-16%209%20-%20Texas%20v%20US%20-%20District%20Court.pdf",
+     "note": "Texas v. United States, 86 F. Supp. 3d 591, February 16, 2015. DAPA 'should have undergone the notice-and-comment rule making procedure'; the court 'does not rule on the substantive merits'."
+    },
+    {
+     "claim": "The quotation of March 28, 2011",
+     "result": "ok",
+     "source": "https://obamawhitehouse.archives.gov/the-press-office/2011/03/28/remarks-president-univision-town-hall",
+     "note": "Letter for letter. The sentence runs on after 'passed' into the three branches; nothing that matters is cut, and the context keeps his next thought, that he could choose which cases to press."
+    },
+    {
+     "claim": "DACA was put in force by the secretary of homeland security in June 2012",
+     "result": "ok",
+     "source": "https://www.dhs.gov/xlibrary/assets/s1-exercising-prosecutorial-discretion-individuals-who-came-to-us-as-children.pdf",
+     "note": "Memorandum of Janet Napolitano, June 15, 2012. Optional: name her in the stem."
+    },
+    {
+     "claim": "WRONG: the money had not been voted by Congress",
+     "result": "ok",
+     "source": "https://inns.innsofcourt.org/media/146406/11-17-16%209%20-%20Texas%20v%20US%20-%20District%20Court.pdf",
+     "note": "THE LEAD SHOULD KNOW: the judge records that new hiring would be paid from application fees 'rather than appropriated funds'. He records it as a fact and does not call it a fault, and the stem asks for the fault that he found. The choice is wrong and may stay."
+    },
+    {
+     "claim": "WRONG: the president had not signed the order himself",
+     "result": "ok",
+     "source": "https://inns.innsofcourt.org/media/146406/11-17-16%209%20-%20Texas%20v%20US%20-%20District%20Court.pdf",
+     "note": "The same case: the opinion notes that 'there are no executive orders' about DAPA, and does not rest on it. NEVER OFFER 'No law of Congress allowed it': the judge does say that no statute gives the power."
+    },
+    {
+     "claim": "WRONG: the parents would have become citizens",
+     "result": "ok",
+     "source": "https://inns.innsofcourt.org/media/146406/11-17-16%209%20-%20Texas%20v%20US%20-%20District%20Court.pdf",
+     "note": "False of DAPA, and not in the ruling."
+    },
+    {
+     "claim": "26 states, some four million parents, stopped before it began; four to four, June 23, 2016",
+     "result": "ok",
+     "source": "https://www.scotusblog.com/2016/06/opinion-analysis-with-a-tie-vote-court-leaves-in-place-hold-on-president-obamas-immigration-action/",
+     "note": "'The judgment is affirmed by an equally divided Court.'"
+    },
+    {
+     "claim": "CONTEXT: a law of 1946 makes an agency publish a new rule and hear the public",
+     "result": "ok",
+     "source": "https://inns.innsofcourt.org/media/146406/11-17-16%209%20-%20Texas%20v%20US%20-%20District%20Court.pdf",
+     "note": "The Administrative Procedure Act. It has exceptions, and the judge held that none applied."
+    }
+   ]
+  },
+  "280adaf42e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the Senate was meeting every few days, often under a minute",
+     "result": "ok",
+     "source": "https://www.justice.gov/olc/file/2012-01-06-recess-appts/dl",
+     "note": "The Justice Department's own opinion: sessions 'every Tuesday and Friday' that 'typically last only a few seconds'. That of December 30, 2011 ran from 11:00:02 to 11:00:34."
+    },
+    {
+     "claim": "The Court said that the Senate 'is in session when it says it is'",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/supremecourt/text/12-1281",
+     "note": "The five words are right, but the quotation is cut just before its condition, and without it the ruling is overstated: 'provided that, under its own rules, it retains the capacity to transact Senate business.' PRINT (here and in the judge's stem): and the Court said that the Senate 'is in session when it says it is', so long as its own rules leave it able to do business."
+    },
+    {
+     "claim": "Three members named on January 4, 2012; a bottling company; nine justices; June 2014",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/12-1281",
+     "note": "Block, Griffin and Flynn. Noel Canning was a Pepsi-Cola distributor. June 26, 2014; five joined the opinion and four the result."
+    },
+    {
+     "claim": "His lawyers told him that the Senate was in recess",
+     "result": "ok",
+     "source": "https://www.justice.gov/olc/file/2012-01-06-recess-appts/dl",
+     "note": "The written opinion is dated January 6, two days after the appointments, but it says: 'We advised you that he does. This opinion memorializes and elaborates on that advice.' The order of events in the stem holds."
+    },
+    {
+     "claim": "WRONG: telephone votes, one long debate, a small committee",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/12-1281",
+     "note": "None happened."
+    },
+    {
+     "claim": "CONTEXT: one senator was enough",
+     "result": "ok",
+     "source": "https://www.justice.gov/olc/file/2012-01-06-recess-appts/dl",
+     "note": "The sessions 'apparently require the presence of only one Senator'."
+    },
+    {
+     "claim": "CONTEXT: 'more than 700 of the board's decisions'",
+     "result": "uncertain",
+     "source": "https://www.everycrsreport.com/reports/R43032.html",
+     "note": "The Congressional Research Service says 'approximately 700'; a law firm says 'more than 700 published and unpublished decisions' (jdsupra.com); others say hundreds. PRINT: The ruling put about 700 of the board's decisions in doubt."
+    },
+    {
+     "claim": "CONTEXT: 'I've got a pen and I've got a phone', five months earlier, to his cabinet",
+     "result": "ok",
+     "source": "https://obamawhitehouse.archives.gov/the-press-office/2014/01/14/remarks-president-cabinet-meeting/",
+     "note": "January 14, 2014. The sentence goes on '-- and I can use that pen to sign executive orders'. If there is room, add that: it is the plainer half."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: KEY 'Democrats, against George W. Bush'",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/R42329.html",
+     "note": "Harry Reid, November 16, 2007, 'to prevent recess appointments'. The nine seconds are of December 26, 2007 (nbcnews.com)."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: WRONG: Republicans against Obama; Republicans against Clinton; Democrats against George H. W. Bush",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/R42329.html",
+     "note": "ALL THREE ARE CLEARED for the stem's words 'the first to hold'. Republicans in the House forced them in 2011, so they were not first. Under Clinton one Republican senator only spoke of it (1999). Nothing is recorded under the elder Bush. Ronald Reagan must stay out: Robert Byrd threatened it in 1987."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'That winter the Senate had been meeting every few days ... so that it would never be in recess'",
+     "result": "uncertain",
+     "source": "https://www.wilsoncenter.org/publication/congress-takes-recess-pro-formas",
+     "note": "It has no doer, and it reads as if the Senate's own Democratic leaders wanted to stop Obama. PRINT: That winter the Senate had been meeting every few days, often for less than a minute, because Republicans in the House would not agree to a recess."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: The bill passed at such a meeting on December 23, 2011",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/12-1281",
+     "note": "By unanimous consent; it became law."
+    }
+   ]
+  },
+  "8d73de1043": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: most of the 296 were still waiting in December 2012",
+     "result": "ok",
+     "source": "https://www.tigta.gov/sites/default/files/reports/2025-08/201310053fr.pdf",
+     "note": "Report 2013-10-053, May 14, 2013, read. On December 17, 2012: 108 approved, 28 withdrawn, none denied, 160 open. That is 54 percent."
+    },
+    {
+     "claim": "WRONG: approved after a delay; turned down; withdrawn",
+     "result": "ok",
+     "source": "https://www.tigta.gov/sites/default/files/reports/2025-08/201310053fr.pdf",
+     "note": "108, none and 28. None is 'most'."
+    },
+    {
+     "claim": "STEM: 'Lois Lerner, who ran that office'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Lois_Lerner",
+     "note": "The only office named before is the IRS itself, and she did not run it. She was Director of Exempt Organizations. PRINT: In May 2013 Lois Lerner, who ran its office for tax-exempt groups, apologized for it at a lawyers' meeting, in answer to a question that she had asked a lawyer to put to her."
+    },
+    {
+     "claim": "The apology and the arranged question",
+     "result": "ok",
+     "source": "https://talkingpointsmemo.com/livewire/irs-official-lois-lerner-called-lawyer-to-plant-targeting-question",
+     "note": "May 10, 2013, American Bar Association. The lawyer, Celia Roady, said that Lerner telephoned her on May 9 and gave her the question."
+    },
+    {
+     "claim": "Tea Party groups sprang up in 2009 against his spending and his health law",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tea_Party_movement",
+     "note": "From February 2009, against the stimulus and the bailouts, and then the health law. (The bank bailout had been signed by Bush in October 2008; the stem does not say otherwise.)"
+    },
+    {
+     "claim": "'Tea Party' or 'Patriots' in their names",
+     "result": "ok",
+     "source": "https://www.tigta.gov/sites/default/files/reports/2025-08/201310053fr.pdf",
+     "note": "And '9/12'. Of 298 cases counted in May 2012, 96 had one of the three names and 202 had none of them. 'Those of the Tea Party and of others' keeps the limit."
+    },
+    {
+     "claim": "CONTEXT: 206 to 1,138 days, two elections; 27 groups asked for donors; 'inappropriate'; 'ineffective management'",
+     "result": "ok",
+     "source": "https://www.tigta.gov/sites/default/files/reports/2025-08/201310053fr.pdf",
+     "note": "All in the report. 'Inappropriate' is its word for the criteria. It also records that officials said nobody outside the IRS had influenced them."
+    },
+    {
+     "claim": "CONTEXT: the Justice Department closed its case in 2015 without charges",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/politics/criminal-charges-filed-connection-irs-processing-tax-exempt-applications",
+     "note": "October 23, 2015. The letter itself was not opened. As reported, it found 'mismanagement, poor judgment and institutional inertia' and no evidence that any official acted from a political motive. The context does not say that a motive was proved, so no line is false without this; it is told so that the lead knows of it."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'pulled for a closer look' for 'set aside'",
+     "result": "ok",
+     "source": "https://www.tigta.gov/sites/default/files/reports/2025-08/201310053fr.pdf",
+     "note": "True, but the stem uses 'for a closer look' already."
+    }
+   ]
+  },
+  "60bf1614c7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: a law shielded reporters who had no part in a crime",
+     "result": "ok",
+     "source": "https://judiciary.house.gov/sites/evo-subsites/judiciary.house.gov/files/2016-02/Journalists-or-Criminals.pdf",
+     "note": "Proved by Holder's own letter of June 19, 2013, printed at page 30: 'In order to proceed under the Privacy Protection Act, the government was required to establish that there was probable cause to believe that the reporter has committed or was committing a criminal offense'."
+    },
+    {
+     "claim": "STEM: 'An FBI agent swore to a judge that Rosen was at the least ...'",
+     "result": "error",
+     "source": "https://judiciary.house.gov/sites/evo-subsites/judiciary.house.gov/files/2016-02/Journalists-or-Criminals.pdf",
+     "note": "The agent did not swear that Rosen WAS one. He swore that there was PROBABLE CAUSE to believe it, 'at the very least, either as an aider, abettor and/or co-conspirator' (May 28, 2010). PRINT (here and in the judge's stem): An FBI agent swore to a judge that there was probable cause to believe that Rosen had broken the law, at the least as 'an aider, abettor and/or co-conspirator' of the man who told him. The sworn paper came back empty; its words are read in the House report."
+    },
+    {
+     "claim": "WRONG: a judge's ruling on the leaker; the network's refusal; the leaker's silence",
+     "result": "ok",
+     "source": "https://judiciary.house.gov/sites/evo-subsites/judiciary.house.gov/files/2016-02/Journalists-or-Criminals.pdf",
+     "note": "None is in the record. The leaker, Stephen Kim, denied being the source at first, but the request does not rest on that."
+    },
+    {
+     "claim": "He was never charged",
+     "result": "ok",
+     "source": "https://judiciary.house.gov/sites/evo-subsites/judiciary.house.gov/files/2016-02/Journalists-or-Criminals.pdf",
+     "note": "'neither charged nor named as an unindicted co-conspirator'."
+    },
+    {
+     "claim": "STEM: 'two months of Associated Press phone records, from more than 20 lines'",
+     "result": "uncertain",
+     "source": "https://www.timesofisrael.com/us-covertly-siezes-news-agencys-phone-records/",
+     "note": "'More than 20' lines is right. 'Two months' is the Associated Press's phrase; the department's own later report counts about six weeks, April 1 to May 10, 2012. PRINT: the department secretly took Associated Press phone records from April and May 2012, from more than 20 lines."
+    },
+    {
+     "claim": "STEM: the White House said it would treat Fox 'like an opponent'",
+     "result": "ok",
+     "source": "https://www.cjr.org/news_meeting/fox_and_enemies.php",
+     "note": "Anita Dunn, White House communications director, to the New York Times, October 2009: 'We're going to treat them the way we would treat an opponent.'"
+    },
+    {
+     "claim": "CONTEXT: Eric Holder approved the request himself",
+     "result": "ok",
+     "source": "https://judiciary.house.gov/sites/evo-subsites/judiciary.house.gov/files/2016-02/Journalists-or-Criminals.pdf",
+     "note": "His own letter: 'the Department, with my approval, sought a search warrant for a reporter's emails'."
+    },
+    {
+     "claim": "CONTEXT: the Act of 1980 and the promise of July 2013",
+     "result": "ok",
+     "source": "https://www.justice.gov/sites/default/files/ag/legacy/2013/07/15/news-media.pdf",
+     "note": "The report of July 12, 2013 says that the department would not use the exception when the sole purpose was to investigate someone other than the reporter."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: KEY 'The Capitol'",
+     "result": "ok",
+     "source": "https://www.timesofisrael.com/us-covertly-siezes-news-agencys-phone-records/",
+     "note": "'the main number for the AP in the House of Representatives press gallery', in the Associated Press's own report."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: WRONG: the White House, the Pentagon, the Supreme Court",
+     "result": "ok",
+     "source": "https://www.timesofisrael.com/us-covertly-siezes-news-agencys-phone-records/",
+     "note": "CLEARED against that report: it names offices in New York, Washington and Hartford, the press gallery and reporters' own numbers, and no line at any of the three."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'Most were in its own offices or were its reporters' own'",
+     "result": "uncertain",
+     "source": "https://www.timesofisrael.com/us-covertly-siezes-news-agencys-phone-records/",
+     "note": "No page counts them by kind. PRINT the judge's own second form: Some were in its own offices, and some were its reporters' own."
+    },
+    {
+     "claim": "WHICH QUESTION TO KEEP",
+     "result": "ok",
+     "source": "https://judiciary.house.gov/sites/evo-subsites/judiciary.house.gov/files/2016-02/Journalists-or-Criminals.pdf",
+     "note": "Both keys are true. The draft's is the better proved now, by Holder's own letter, and it teaches the point; the judge's cannot be guessed. The two PRINT lines above belong to either."
+    }
+   ]
+  },
+  "12a6061477": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the promise does not call for a court",
+     "result": "ok",
+     "source": "https://irp.fas.org/news/2012/03/ag030512.html",
+     "note": "March 5, 2012, Northwestern University: ''Due process' and 'judicial process' are not one and the same, particularly when it comes to national security. The Constitution guarantees due process, not judicial process.' Letter for letter."
+    },
+    {
+     "claim": "STEM: 'No court had tried him.'",
+     "result": "error",
+     "source": "https://www.aljazeera.com/news/2011/1/17/yemen-sentences-awlaki-in-absentia",
+     "note": "FALSE as it stands. On January 17, 2011 a court in Sanaa, Yemen tried al-Awlaki in his absence and sentenced him to ten years in connection with the killing of a French engineer. PRINT: No American court had tried him."
+    },
+    {
+     "claim": "WRONG: a secret court; a citizen who joins an enemy; the nation's borders",
+     "result": "ok",
+     "source": "https://irp.fas.org/news/2012/03/ag030512.html",
+     "note": "All cleared against the speech. He says that no permission from a court is required, that 'The Constitution's guarantee of due process is ironclad', and that citizenship alone does not make a man 'immune from being targeted'. He never says that the promise ends or stops."
+    },
+    {
+     "claim": "How Holder 'answered that'",
+     "result": "uncertain",
+     "source": "https://irp.fas.org/news/2012/03/ag030512.html",
+     "note": "He spoke of such cases in general and said that he could not 'discuss or confirm any particular program or operation'. ADD TO THE CONTEXT: He spoke of such cases in general and did not say that he meant al-Awlaki's."
+    },
+    {
+     "claim": "CONTEXT: danger near and capture not possible",
+     "result": "ok",
+     "source": "https://irp.fas.org/news/2012/03/ag030512.html",
+     "note": "Two of his three conditions; the third is that the law of war be kept."
+    },
+    {
+     "claim": "Bin Laden, May 2011, Navy SEALs, a walled house at Abbottabad",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Killing_of_Osama_bin_Laden",
+     "note": "Sent by Obama; May 2 in Pakistan."
+    },
+    {
+     "claim": "Al-Awlaki: September 30, 2011, Yemen; born in New Mexico; the bomb on an airliner",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anwar_al-Awlaki",
+     "note": "Born in Las Cruces in 1971. The bomb of December 25, 2009 failed; 'a bomb that failed on an airliner' would be clearer."
+    },
+    {
+     "claim": "CONTEXT: his son Abdulrahman, 16, born in Denver, two weeks later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Killing_of_Abdulrahman_al-Awlaki",
+     "note": "October 14, 2011. Name the doer. PRINT: another American drone killed his son Abdulrahman, 16, born in Denver."
+    }
+   ]
+  },
+  "d59330f8df": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Mosul, on the Tigris in the north",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Mosul",
+     "note": "Fell June 10, 2014; Iraq's second-largest city. The caliph was proclaimed on June 29."
+    },
+    {
+     "claim": "WRONG: Basra, Najaf, Baghdad",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fall_of_Mosul",
+     "note": "The group took none of them."
+    },
+    {
+     "claim": "The words on the jayvee team, and what was put to him",
+     "result": "ok",
+     "source": "https://www.politifact.com/factchecks/2014/sep/07/barack-obama/what-obama-said-about-islamic-state-jv-team/",
+     "note": "January 7, 2014, to David Remnick of The New Yorker, who had spoken of the flag over Fallujah and then said 'But that JV team just took over Fallujah.' The quotation agrees on two pages. The New Yorker's own page could not be opened."
+    },
+    {
+     "claim": "CONTEXT: he had gone on to set apart a group plotting attacks on America",
+     "result": "ok",
+     "source": "https://www.justsecurity.org/5964/potus-view-counts/",
+     "note": "'a distinction between the capacity and reach of a bin Laden and a network that is actively planning major terrorist plots against the homeland versus jihadists who are engaged in various local power struggles'. Letter for letter on this page."
+    },
+    {
+     "claim": "The last soldiers left in December 2011 under Bush's deadline of 2008",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Withdrawal_of_United_States_troops_from_Iraq_(2007%E2%80%932011)",
+     "note": "Signed December 14, 2008; the last convoy left on December 18, 2011."
+    },
+    {
+     "claim": "CONTEXT: 'About 1,500 fighters took Mosul'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Fall_of_Mosul",
+     "note": "The counts run from 800 to 3,000 and more, even on one page. PRINT: By one common count about 1,500 fighters took Mosul, Iraq's second-largest city, on June 10, 2014, when the soldiers holding it fled."
+    },
+    {
+     "claim": "CONTEXT: 'That August he sent American aircraft back over Iraq'",
+     "result": "uncertain",
+     "source": "https://obamawhitehouse.archives.gov/realitycheck/node/293581",
+     "note": "American aircraft had been watching from above since June. What began on August 8, 2014 was the bombing. PRINT: That August he ordered American aircraft to bomb the group in Iraq."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'It already held cities in Syria.'",
+     "result": "uncertain",
+     "source": "https://www.aljazeera.com/news/2014/01/14/isil-recaptures-raqqa-from-syrias-rebels/",
+     "note": "One is proved: it 'took full control of the city of Raqqa' in January 2014. PRINT: It already held the city of Raqqa in Syria."
+    }
+   ]
+  },
+  "1251000d25": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: its credit grade fell from the highest mark",
+     "result": "ok",
+     "source": "https://www.housingwire.com/articles/full-text-sp-downgrades-us-debt-rating/",
+     "note": "Standard and Poor's, August 5, 2011, AAA to AA+, for the first time. Moody's and Fitch kept the top grade."
+    },
+    {
+     "claim": "10.6 trillion on January 20, 2009; 19.9 trillion on January 20, 2017",
+     "result": "ok",
+     "source": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:in:(2009-01-20,2017-01-20,2011-08-02,2011-08-05,2011-07-29)&fields=record_date,tot_pub_debt_out_amt",
+     "note": "$10,626,877,048,913 and $19,947,304,555,212."
+    },
+    {
+     "claim": "WRONG: bonds found no buyers",
+     "result": "ok",
+     "source": "https://www.bloomberg.com/news/articles/2011-08-10/treasuries-rally-as-10-year-note-auction-produces-record-low-yield-in-sale",
+     "note": "The sales of the next week drew buyers; the ten-year notes sold on August 10 at a record low yield (seen as a search result; the page was not opened)."
+    },
+    {
+     "claim": "WRONG: it missed a payment on its bonds",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/R44704.html",
+     "note": "None was missed in 2011. About 4,000 checks, some 122 million dollars, had been paid late in the spring of 1979, so 'never before' shuts this choice out twice."
+    },
+    {
+     "claim": "WRONG: it borrowed more than Congress had allowed",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/R44704.html",
+     "note": "Not in 2011. The two sides agreed in time. (A search result says that the debt stood over its limit for a few days in 1977 and 1979; the report as opened does not show the first, so do not print it.)"
+    },
+    {
+     "claim": "STEM: 'They settled on August 2'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Budget_Control_Act_of_2011",
+     "note": "Passed by the House on August 1, by the Senate on August 2, and signed that day. Better: Their bargain became law on August 2."
+    },
+    {
+     "claim": "CONTEXT: 'The cuts agreed on, it said, fell short of what would steady the debt'",
+     "result": "uncertain",
+     "source": "https://www.housingwire.com/articles/full-text-sp-downgrades-us-debt-rating/",
+     "note": "It said that the PLAN fell short, and it also remarked that the plan raised no new revenue. PRINT: The plan agreed on, it said, fell short of what would steady the debt, and it blamed the quarrel in Washington too."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: CONTEXT 'The debt passed the output of a whole year that same week, as it had once before, after the Second World War'",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/GFDEGDQ188S",
+     "note": "True only against the figure for 2010 output that was printed that week (14.58 against 14.53 trillion, mercopress.com). By the figures as they stand now the debt was 94.5 percent of output in that quarter and first passed 100 percent at the end of 2012. LEAVE THE SENTENCE OUT. The error is the judge's; the draft does not have it."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: WRONG 'Its debt passed the output of a whole year'",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/GFDEGDQ188S",
+     "note": "For the same reason: many books say that it did happen that week. Do not offer it. Take the judge's own substitute, below."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: WRONG 'Its stock market was shut for a whole day' (the substitute)",
+     "result": "ok",
+     "source": "https://www.fool.com/investing/general/2012/10/29/at-a-glance-a-look-at-unusual-nyse-closings.aspx",
+     "note": "CLEARED. It had been shut for days in September 2001 and for a day in 1994, and it was not shut that week."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: WRONG 'It sold bonds in another country's money'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carter_bonds",
+     "note": "CLEARED. Done in 1978 and 1979, in marks and Swiss francs, and not in 2011."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'They settled on August 2, and no payment was missed.'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Budget_Control_Act_of_2011",
+     "note": "True."
+    }
+   ]
+  },
+  "26c9dbce53": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Page had told the CIA about Russian agents he had met",
+     "result": "ok",
+     "source": "https://www.hsgac.senate.gov/imo/media/doc/Testimony-Horowitz-2019-12-18.pdf",
+     "note": "First of the seven: the request left out his 'prior relationship' with 'another U.S. government agency', which had approved him as an 'operational contact' from 2008 to 2013, and that he 'had provided information to the other agency concerning his prior contacts with certain Russian intelligence officers'."
+    },
+    {
+     "claim": "That the agency was the CIA",
+     "result": "ok",
+     "source": "https://www.justsecurity.org/67691/the-crossfire-hurricane-reports-inconvenient-findings/",
+     "note": "The inspector general does not name it. Just Security, PBS with the Associated Press, and Grokipedia do."
+    },
+    {
+     "claim": "WRONG: Page had offered to answer any questions the FBI had",
+     "result": "ok",
+     "source": "https://donohueintellaw.ll.georgetown.edu/sites/default/files/assets/FISA%20Warrant%20Application%20for%20Carter%20Page.pdf",
+     "note": "The first request TOLD the court of it (page 25, his letter of September 2016)."
+    },
+    {
+     "claim": "WRONG: the first tip had come from a friendly government",
+     "result": "ok",
+     "source": "https://donohueintellaw.ll.georgetown.edu/sites/default/files/assets/FISA%20Warrant%20Application%20for%20Carter%20Page.pdf",
+     "note": "TOLD (page 8, 'a friendly foreign government')."
+    },
+    {
+     "claim": "WRONG: the spy's reports had been ordered by a paying client",
+     "result": "ok",
+     "source": "https://donohueintellaw.ll.georgetown.edu/sites/default/files/assets/FISA%20Warrant%20Application%20for%20Carter%20Page.pdf",
+     "note": "TOLD (page 23, note 18: a law firm's hired associate had paid for research into Candidate #1). It did not say which campaign paid. The choice does not say so either, and so it is wrong as worded; keep 'a paying client'."
+    },
+    {
+     "claim": "STEM: 'into whether Donald Trump's campaign was working with Russia'",
+     "result": "uncertain",
+     "source": "https://www.hsgac.senate.gov/imo/media/doc/Testimony-Horowitz-2019-12-18.pdf",
+     "note": "The inspector general says that the inquiry was into whether 'individuals associated with' the campaign were coordinating with Russia. PRINT: into whether people in Donald Trump's campaign were working with Russia."
+    },
+    {
+     "claim": "STEM: paid for, through a law firm, by Hillary Clinton's campaign and the Democratic Party",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Steele_dossier",
+     "note": "Through Perkins Coie and Fusion GPS; the party's part was the Democratic National Committee's."
+    },
+    {
+     "claim": "STEM: July 2016; that October; a central charge resting on the reports; seven in the first request",
+     "result": "ok",
+     "source": "https://www.hsgac.senate.gov/imo/media/doc/Testimony-Horowitz-2019-12-18.pdf",
+     "note": "July 31 and October 21, 2016. For the charge of working with Russia the request 'relied entirely' on those reports."
+    },
+    {
+     "claim": "CONTEXT: seventeen over four; no evidence of bias in the decision; no satisfactory explanation; opened with enough cause",
+     "result": "ok",
+     "source": "https://www.hsgac.senate.gov/imo/media/doc/Testimony-Horowitz-2019-12-18.pdf",
+     "note": "Each as he put it. Optional and true: Page was never charged with a crime (grokipedia.com/page/Carter_Page)."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: 'The inspector general wrote only \"another U.S. government agency\"; it was the CIA.'",
+     "result": "ok",
+     "source": "https://www.hsgac.senate.gov/imo/media/doc/Testimony-Horowitz-2019-12-18.pdf",
+     "note": "True. It may be printed as it stands."
+    }
+   ]
+  }
+ },
+ "unit_notes": "THE VERDICT ON A QUESTION IS THAT OF ITS WORST CHECK. ALL ELEVEN KEYS OF THE DRAFT HOLD. No question has to be dropped. SIX ARE MARKED ERROR for one line each, and each has its mend: 9d6c949a1c (a yearly rate told as a total), 280adaf42e (a quotation cut before its condition), 8d73de1043 (Lerner did not run the IRS), 60bf1614c7 (the agent swore to probable cause), 12a6061477 (a court in Yemen HAD tried al-Awlaki), 1251000d25 (only in the judge's new words; the draft itself has no error there). THE JUDGE'S REWRITES: the new choices of c7c3a8e9a0, 2ddd35f7f7, 280adaf42e and 60bf1614c7 are all cleared; 2ddd35f7f7 wants a wider key; in 1251000d25 take 'Its stock market was shut for a whole day' in place of the debt and the year's output. THE THREE LETTERS: January 8, 2014 bears a question best, with the judge's three wrong choices. See 2ddd35f7f7. LIMITS: no line of the draft or of the rewrites says or hints that Obama ordered any of it, that only conservative groups were held up, or that a motive was proved, and none judges a man now in office. The one place that leaned over was 'Donald Trump's campaign was working with Russia'; it is mended above. FACTS LEFT OUT THAT THE LEAD SHOULD KNOW: the Justice Department's letter of October 2015 reported no evidence that an IRS official acted from a political motive; Holder never named al-Awlaki's case in the speech as the one he was defending. No line is false for want of the first. WRONGS WITH NO DOER: none in the draft. RESERVES. R1 (finishing the health law): SOUND. The House passed the Senate's bill on March 21, 2010; the second bill passed 56 to 43 and 220 to 207 on March 25 (senate.gov, vote 105). Print as it stands. R2 (DACA's paper): SOUND, by the memorandum itself: 'Only the Congress, acting through its legislative authority, can confer these rights.' R3 (Libya): the key is right by the White House report of June 15, 2011, page 25 (operations 'distinct from the kind of \"hostilities\"' that the law means; no 'sustained fighting or active exchanges of fire'; no ground troops). TWO MENDS. The report says 'The President is of the view', and two of his own senior lawyers were reported to disagree, so PRINT: In June Barack Obama gave Congress his reason for going on. And the wrong choice about the United Nations is unsafe, for the same paragraph calls the operations 'legitimated by' its vote. I have no clean fourth choice for it, so take the judge's way (put 'hostilities' in the stem and ask how many days the law allows, 60), or leave R3 out. R4 (the doctor): hepatitis B is right, and workers did go door to door (National Geographic, 2015). Two cautions: other workers had earlier given polio drops to children in that same house (The Guardian, as reprinted by Common Dreams), so keep 'What was HE offering'; and the court named another crime, so PRINT: A Pakistani court put him in prison, officially for helping a banned militant group. The promise was made in a letter of May 16, 2014 by Lisa Monaco of the White House. R5 (the licenses): LEAVE IT. The key is right (at least $130.89 a license), but the judge found a second ground as well, that the government had given up enforcing the law, and under it he counts what schools, hospitals and police cost the states. All three wrong choices can be defended. MENDS TO facts.md: F7 (in any one year), F24 (about 700), F33 (April and May), F34 (probable cause), F36 (Holder's own letter proves it), F39 to F41 (the trial in Yemen), F44 (whose count), F45 (bombing), F48 (the plan). READ WHOLE: the order, the letter of January 2014, the DACA memorandum. READ IN THE PARTS THAT BEAR ON THE KEY: the transcripts of the speeches, each quotation checked letter for letter, the opinions in the health case, Noel Canning and Texas, the Justice Department's opinion of January 6, 2012, the tax report, the first Page request, the inspector general's summary and testimony. NOT OPENED (refused or empty): the Justice Department's letter of October 2015, Judge O'Connor's order of August 2016, the sworn paper of 2010, The New Yorker, and the inspector general's full report of 2019. What rests on them is read in other pages, named above."
+}
