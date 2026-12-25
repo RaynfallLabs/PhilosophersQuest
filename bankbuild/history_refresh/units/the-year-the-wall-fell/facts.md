@@ -165,3 +165,6 @@ No context gives another question's key away, but the new question says that the
 
 Twins: one. The Baltic Way with economics 27f2ac7ec0, which keys what the secret page of the pact did; the stem here does not say what the pact held. The store, the singer, the diplomat and Srebrenica stand in no other bank that is to stay (the old history bank, which this one replaces, keys "My Way" at ac1ff68cc1).
 Strands now: ideas 3, evidence 3, people 2, events 2, life 1.
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. CHARTER 77, January 1977: Havel helped to write it; it asked the government to keep what it had signed in the Helsinki Final Act of 1975. https://nsarchive.gwu.edu/NSAEBB/NSAEBB213/ ; https://www.wikipedia.org/wiki/Charta_77

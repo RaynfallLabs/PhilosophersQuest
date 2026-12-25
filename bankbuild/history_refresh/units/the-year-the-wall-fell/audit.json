@@ -1,0 +1,31 @@
+{
+ "unit": "the-year-the-wall-fell",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "7050c89707",
+   "rule": 1,
+   "severity": "medium",
+   "what": "marched in Kiev's May Day parade",
+   "fix": "marched in Kyiv's May Day parade",
+   "why": "Context. The brief's rule on one name with two spellings: the-holocaust writes Kyiv (e3e2b2ff2a's stem, and its card), and so does the geography bank. (Tiers 2 and 3 write Kiev of the medieval city, in byzantium and the-mongols: the lead may want one line for the whole bank.)"
+  },
+  {
+   "where": "18c5ec2a90",
+   "rule": 1,
+   "severity": "low",
+   "what": "and more than a hundred in Baku the next January",
+   "fix": "and more than 130 in Baku the next January",
+   "why": "Context. The card and F24 have more than 130."
+  },
+  {
+   "where": "1f7988a43b",
+   "rule": 1,
+   "severity": "low",
+   "what": "Mladić was sentenced to life in prison in 2017, and Milošević died in 2006 before his own trial ended.",
+   "fix": "Milošević was put on trial too, and he died in 2006 before it ended.",
+   "why": "Context. The bank's story ends in 2016 (Brandon's ruling), and Mladić's sentence falls after it. If the lead would sooner keep the sentence, as with Roe, it needs the same kind of leave. The nearest rule is named; it is not a softened record."
+  }
+ ],
+ "note": "T5 audit. Questions and card read. Gorbachev's whole record is told: no shots in eastern Europe, and the dead of Tbilisi, Baku and Vilnius with the soldiers who killed them. The planners' failure is told as fact. Srebrenica has its killers, its paymaster and the court's word."
+}

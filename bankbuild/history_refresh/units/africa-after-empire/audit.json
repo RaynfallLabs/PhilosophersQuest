@@ -1,0 +1,41 @@
+{
+ "unit": "africa-after-empire",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "1,819 African civilians. In 1959 guards at Hola,",
+   "fix": "1,819 African civilians. The British hanged over a thousand rebels and tortured prisoners, as London later admitted. In 1959 guards at Hola,",
+   "why": "The card counts everyone whom the Mau Mau killed and gives Britain eleven dead at one camp. 29838c1240's stem and context (and F14, F15) have the thousand hanged and the torture that London admitted. Not a teaches sentence."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "Nelson Mandela of the African National Congress turned to sabotage",
+   "fix": "Nelson Mandela turned to sabotage"
+  },
+  {
+   "what": "built apartheid, the separation of races, by law. A law of 1950",
+   "fix": "built apartheid, the separation of races. A law of 1950"
+  },
+  {
+   "what": "By the early 1980s Ghana's people earned",
+   "fix": "By the early 1980s Ghanaians earned"
+  },
+  {
+   "what": "so people dared to build and invest,",
+   "fix": "so people dared to invest,"
+  },
+  {
+   "what": "seventeen countries in 1960 alone",
+   "fix": "seventeen in 1960 alone"
+  },
+  {
+   "what": "bought the cocoa crop and set its price",
+   "fix": "bought the cocoa and set its price"
+  }
+ ],
+ "note": "T5 audit. Questions and card read. Colonial killers and the rulers who came after are both named, apartheid has its builders, the ANC's own wrongs are told, and Rwanda has its killers, its count and what New York forbade. The fix adds fourteen words to a card at 748, so apply the card_trims with it (Mandela's party is still named two sentences later). Style, not a flag: 29838c1240's stem says that London 'owned to torture'; 'admitted torture' is plainer for a 9th grader."
+}

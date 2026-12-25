@@ -1,0 +1,33 @@
+{
+ "unit": "cuba-vietnam-and-the-bomb",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "Congress was not told, and let Johnson fight. Combat troops",
+   "fix": "Congress was not told, and let Johnson fight; Senator Wayne Morse called that \"a predated declaration of war.\" Combat troops",
+   "why": "Whether America should have fought is OPEN, and the framing note asks for what EACH side said. The card asks 'Why did America fight?' and quotes Eisenhower and Johnson; nobody against the war speaks. Morse's words stand in 78edd58396's context and are what C1 in facts.md set aside for the card. Not a teaches sentence."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "The missiles left by November 9, the last nuclear warheads on December 1.",
+   "fix": "The missiles and warheads were gone by December 1."
+  },
+  {
+   "what": "over 55,000 small shops, then limited bread.",
+   "fix": "over 55,000 small shops."
+  },
+  {
+   "what": "The winners held an estimated 200,000 to 300,000",
+   "fix": "The winners held some 200,000 to 300,000"
+  },
+  {
+   "what": "and some two million men were drafted",
+   "fix": "and some two million were drafted"
+  }
+ ],
+ "note": "T5 audit. Questions and card read. Castro's firing squads, Hue and My Lai, Pinochet and Argentina's generals are all named with their doers and counts, killers of the left and of the right alike. The card has no room for the people who fled Vietnam by sea; 4c0502927a's context tells them with the range of the dead. The fix adds ten words to a card at 749, so apply the card_trims with it."
+}

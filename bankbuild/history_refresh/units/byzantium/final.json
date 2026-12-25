@@ -133,7 +133,7 @@
    "tier": 3,
    "topic": "byzantium",
    "strand": "people",
-   "question": "Prince Vladimir of Kiev prayed to many gods until about 988. His people's chronicle, written more than a century later, says that he sent men to look over his neighbors' faiths. At one service, they told him, they did not know whether they were in heaven or on earth. He took that faith and ordered his people to follow. Which was it?",
+   "question": "Prince Vladimir of Kyiv prayed to many gods until about 988. His people's chronicle, written more than a century later, says that he sent men to look over his neighbors' faiths. At one service, they told him, they did not know whether they were in heaven or on earth. He took that faith and ordered his people to follow. Which was it?",
    "answer": "The Christianity of Constantinople",
    "choices": [
     "The Christianity of the Germans",
@@ -141,7 +141,7 @@
     "The Judaism of the Khazars",
     "The Christianity of Constantinople"
    ],
-   "context": "Vladimir had the statue of his thunder god thrown into the river Dnieper and sent the people of Kiev into the same river to be baptized. He also married Anna, the sister of the emperor Basil II. Most people in Russia and Ukraine still belong, at least in name, to churches that trace their beginning to that baptism.",
+   "context": "Vladimir had the statue of his thunder god thrown into the river Dnieper and sent the people of Kyiv into the same river to be baptized. He also married Anna, the sister of the emperor Basil II. Most people in Russia and Ukraine still belong, at least in name, to churches that trace their beginning to that baptism.",
    "facts": [
     "F22",
     "F23",
@@ -181,7 +181,7 @@
     "Arabs",
     "Turks"
    ],
-   "context": "The name is cut in runes, the writing of the Norsemen, and only its end can still be read; scholars recognized it in 1964. The 6,000 came from Vladimir, the prince of Kiev. The emperor's foreign bodyguards were called the Varangian Guard and were known for their long axes.",
+   "context": "The name is cut in runes, the writing of the Norsemen, and only its end can still be read; scholars recognized it in 1964. The 6,000 came from Vladimir, the prince of Kyiv. The emperor's foreign bodyguards were called the Varangian Guard and were known for their long axes.",
    "facts": [
     "F27",
     "F28",
@@ -203,14 +203,6 @@
    "old_hash": "1b87fce9a7",
    "why": "Judge (low): the order of events was hard to follow; the stem now starts with Kallinikos and runs in time order. Same key and choices."
   },
-  "265c56913e": {
-   "old_hash": "265c56913e",
-   "why": "Judge (low): the context now says what came of it (F37), without the word 'Orthodox', which another question keys. Fact-check: the line that he turned down Islam over wine was only part of the chronicle's reasons, so it is cut. Stem unchanged, so the hash is the same."
-  },
-  "4a1fc57e18": {
-   "old_hash": "6b3f5f514e",
-   "why": "Judge (medium): the stem kept back all the evidence, so nothing in it ruled out the wrong choices. It now gives the guard and the name Halfdan and asks what people they were. By the fact-check, it does not say that Halfdan was one of the 6,000 (the runes may be older)."
-  },
   "c080c5da30": {
    "old_hash": "1f4575ff43",
    "why": "Judge (low) and fact-check: no source says that the officials opened the letter; messengers brought it. The context now names Liutprand, the one witness. Same key and choices. double quotation marks, as in the rest of the bank"
@@ -222,6 +214,14 @@
   "a079c4dcdf": {
    "old_hash": "612c58e125",
    "why": "Fact-check (uncertain): 'more than ten thousand people' comes from a legend of the 900s, so the stem uses Procopius's own 'workmen from every land' (F35). Judge (low): a racecourse has no dome, so Saint Irene's, a domed church burned in the same riots, takes its place (F36; the Dome of the Rock would be a second building of Islam, in another city). The hard sentence is split in two. double quotation marks, as in the rest of the bank"
+  },
+  "4a1fc57e18": {
+   "old_hash": "6b3f5f514e",
+   "why": "Judge (medium): the stem kept back all the evidence, so nothing in it ruled out the wrong choices. It now gives the guard and the name Halfdan and asks what people they were. By the fact-check, it does not say that Halfdan was one of the 6,000 (the runes may be older). one spelling for the whole bank, as in the geography bank"
+  },
+  "7ee37136b6": {
+   "old_hash": "265c56913e",
+   "why": "Judge (low): the context now says what came of it (F37), without the word 'Orthodox', which another question keys. Fact-check: the line that he turned down Islam over wine was only part of the chronicle's reasons, so it is cut. Stem unchanged, so the hash is the same. one spelling for the whole bank, as in the geography bank one spelling for the whole bank, as in the geography bank"
   }
  },
  "added": {},

@@ -177,3 +177,7 @@ The first charge, the wall, Flight 93 and Scowcroft keep their keys and choices.
 No context gives another question's key away.
 Twin: one, as before, the rate with economics:dff485e76d. The new keys (another country, not once, Iran, the arrows) were looked for in every other bank and in the finished history units, and stand in none.
 Strands: events 3, evidence 3, people 2, ideas 2, life 1. The Patriot Act went from ideas to evidence, since a count is keyed.
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. RAMZI YOUSEF planted the bomb of February 26, 1993. https://www.9-11commission.gov/report/911Report_Ch3.htm
+- F-LEAD. FLIGHT 93: passengers and crew members fought back. https://en.wikipedia.org/wiki/United_Airlines_Flight_93

@@ -1,0 +1,49 @@
+{
+ "unit": "mao-and-pol-pot",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "9f5c268c60",
+   "rule": 1,
+   "severity": "medium",
+   "what": "and another, in 1985, gave 10,275. In 2014",
+   "fix": "and another, in 1985, gave 10,275. For all of China the scholar Andrew Walder estimates 1.1 to 1.6 million dead from 1966 to 1971, most of them in the campaigns by which soldiers and officials brought back order. In 2014",
+   "why": "Context. The unit gives the Cultural Revolution no count but Beijing's for two months, so one of the record's great crimes looks like a few thousand dead. facts.md has no line for the whole. Source, read for this audit: the 'Death toll' section of https://en.wikipedia.org/wiki/Cultural_Revolution (Walder, 2014: 1.1 to 1.6 million, 1966-71; most deaths came in the campaigns to restore order; the party's own history office in 1996: 1.728 million); https://grokipedia.com/page/Cultural_Revolution gives the same figures of Walder's. The lead should open the page once and add the line to facts.md."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "and officials had him shot.",
+   "fix": "and officials had him shot. Red Guards, soldiers and officials caused 1.1 to 1.6 million deaths by 1971, Andrew Walder estimates.",
+   "why": "The card tells the Cultural Revolution by one teacher and one dentist and gives no toll at all, where the famine and the Khmer Rouge each have a range. Same source. Not a teaches sentence."
+  },
+  {
+   "where": "e982030da1",
+   "rule": 1,
+   "severity": "low",
+   "what": "It convicted Duch in 2010, and he died in 2020 while serving a life sentence.",
+   "fix": "It convicted Duch in 2010, and in 2012 it gave him life in prison.",
+   "why": "Context. The bank's story ends in 2016 (Brandon's ruling), and no other line of the unit goes past it. F32 has the life sentence of 2012. The nearest rule is named; it is not a softened record."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "decided who ate. China had kept the other three.",
+   "fix": "decided who ate."
+  },
+  {
+   "what": "A French priest, Father François Ponchaud,",
+   "fix": "A French priest, François Ponchaud,"
+  },
+  {
+   "what": "about 150,000 soldiers, who took Phnom Penh on January 7, 1979, and ended Pol Pot's rule.",
+   "fix": "about 150,000 soldiers, who ended Pol Pot's rule in January 1979."
+  },
+  {
+   "what": "surrounded the city of Changchun,",
+   "fix": "surrounded Changchun,"
+  }
+ ],
+ "note": "T5 audit. Questions and card read. Mao, Lin Biao, Pol Pot, Duch, Deng and Li Peng are named with what they ordered, and the famine's cause is told as settled. No method of killing is dwelt on. The killing of landlords after 1949 and the prison camps (laogai) are not in the unit or its facts.md; that is a gap for the lead to weigh, not a flag. The card fix adds sixteen words to a card at 749, so apply the card_trims with it."
+}

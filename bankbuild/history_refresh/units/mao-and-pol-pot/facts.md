@@ -136,3 +136,6 @@ Strands now: people 4, events 2, ideas 2, evidence 2, life 1.
 ## LEAD ENTRIES, after the re-check
 - F-LEAD1. Peng's letter is dated July 14, 1959. Mao had it copied out on the 16th or 17th and answered on the 23rd, nine days after it was WRITTEN.
 - F-LEAD2. The second cable from Britain's ambassador (2,700 to 3,400 dead) is the ambassador's, as Feng Congde reports it; it is not Feng's own.
+- F-LEAD. THE CULTURAL REVOLUTION'S DEAD: Andrew Walder (2014), from county and city annals, 1.1 to 1.6 million, 1966 to 1971, which he holds to be low; most died after the student movement ended, as order was restored. https://en.wikipedia.org/wiki/Cultural_Revolution ; https://sociology.stanford.edu/sites/sociology/files/walder-ssh.pdf
+- F-LEAD. LAND REFORM and the campaign against counterrevolutionaries, 1949-53: from 200,000 to 5 million dead by different counts; Zhou Enlai told Edgar Snow 830,000 before 1954; Meisner 2 million, the Cambridge History 1 to 2 million, Feigon 2 to 5 million. Villagers killed at meetings that the party called. https://en.wikipedia.org/wiki/Land_Reform_Movement
+- F-LEAD. THE LAOGAI: prison farms and labor camps from the 1950s; counts of the dead differ too widely to print. https://en.wikipedia.org/wiki/Laogai

@@ -1,0 +1,23 @@
+{
+ "unit": "the-war-against-japan",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "b1cc1fecdb",
+   "rule": 5,
+   "severity": "low",
+   "what": "The black pilots called the Tuskegee Airmen",
+   "fix": "The Black pilots called the Tuskegee Airmen",
+   "why": "Stem (its hash will change). Every other unit of the tier writes 'Black' for the people."
+  },
+  {
+   "where": "card",
+   "rule": 5,
+   "severity": "low",
+   "what": "black pilots in the Tuskegee Airmen",
+   "fix": "Black pilots in the Tuskegee Airmen",
+   "why": "The same in the card. Not a teaches sentence."
+  }
+ ],
+ "note": "T5 audit. Questions and card read. The army's crimes at Nanjing and on Bataan have their doers, the internment has Roosevelt and DeWitt, and the atomic bombs stay OPEN: Stimson and Leahy each speak once in their own words. 'At home America did a wrong too' is the bank's own voice, but the unit's framing note names the internment as an American wrong, so it is not flagged."
+}

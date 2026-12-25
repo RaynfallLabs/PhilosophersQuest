@@ -1,0 +1,65 @@
+{
+ "unit": "the-obama-years",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "In January 2014 he likened the future Islamic State to \"a jayvee team.\"",
+   "fix": "In January 2014 Obama likened the future Islamic State to \"a jayvee team.\"",
+   "why": "The sentence before it is about Attorney General Eric Holder, so 'he' reads as Holder, and 96ac369cf6 says that Obama said it. No word added. This is in the teaches sentence for 96ac369cf6: change it there too."
+  },
+  {
+   "where": "e51e2e4989",
+   "rule": 1,
+   "severity": "medium",
+   "what": "That September an American drone killed Anwar al-Awlaki in Yemen.",
+   "fix": "That September a drone strike that Obama authorized killed Anwar al-Awlaki in Yemen.",
+   "why": "Stem, so the hash moves. The unit names Obama for the raid on bin Laden and only a machine for the killing of a citizen whom no American court had tried. The doer is known by his own word, on May 23, 2013: 'I would have been derelict in my duty had I not authorized the strike that took him out' (obamawhitehouse.archives.gov/the-press-office/2013/05/23/remarks-president-national-defense-university, read for this audit; not in facts.md yet). The rule that no inquiry found that he ordered it is about the tax office, the phone records and the warrant, not this."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "That fall an American drone killed al-Qaeda's Anwar al-Awlaki,",
+   "fix": "That fall a drone strike Obama authorized killed al-Qaeda's Anwar al-Awlaki,",
+   "why": "The same in the card. Two words more, so apply it with the card_trims. Not in the card's teaches."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "Three times offices of his administration turned their power",
+   "fix": "Three offices of his administration turned their power",
+   "why": "The card then tells four cases (the Tea Party groups, the Associated Press, Rosen, Page) by three offices (the IRS, the Justice Department, the FBI). One word fewer. Not in the card's teaches."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "a former adviser to Donald Trump's campaign, on reports that",
+   "fix": "a former adviser to Donald Trump's campaign, largely on reports that",
+   "why": "As it stands the whole request rested on the paid reports. e846487dd6 and facts F51 say only that its central charge did. One word more. Not in the card's teaches."
+  },
+  {
+   "where": "e846487dd6",
+   "rule": 1,
+   "severity": "low",
+   "what": "it had told the FBI about Page that August.",
+   "fix": "it had told the FBI about Page in August 2016.",
+   "why": "Context. The last date before it, in the stem, is December 2019, so 'that August' can be read as after the request, which would undo the key."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "and after that he often acted without Congress",
+   "fix": "and then he often acted without Congress"
+  },
+  {
+   "what": "provided that its rules let it do business",
+   "fix": "if its rules let it do business"
+  }
+ ],
+ "note": "T5 audit, questions and card read. The card stands at 750; all four card fixes with both trims make 750. Framing (10) and its limits are kept: nothing says or hints that Obama ordered the tax office, the phone records or the warrant, both texts say that the 296 held others beside the Tea Party, what each inquiry found is in its own words, no motive is said to be proved, and there is no verdict word and no line for the other side. Donald Trump is named and not judged. Nothing contradicts the other two units or boom-and-crash. No singular they."
+}

@@ -1,0 +1,71 @@
+{
+ "unit": "the-road-to-1914",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "9f7d14d7ef",
+   "rule": 1,
+   "severity": "low",
+   "what": "The czar of Russia wanted most of Poland",
+   "fix": "The tsar of Russia wanted most of Poland",
+   "why": "Context. Two spellings of one title in the tier: 'czar' here and in china-japan-and-the-west (7c3ee91aca), 'tsar' all through lenin-and-the-russian-revolution (0b2f9ef81c and others) and in tier 3's the-absolute-kings. Changing these few is the smaller job. Low, since either spelling is right."
+  },
+  {
+   "where": "9f7d14d7ef",
+   "rule": 1,
+   "severity": "low",
+   "what": "Rumors of the treaty reached the czar,",
+   "fix": "Rumors of the treaty reached the tsar,",
+   "why": "Context. The same."
+  },
+  {
+   "where": "527e1dfa20",
+   "rule": 1,
+   "severity": "low",
+   "what": "The czar of Russia",
+   "fix": "The tsar of Russia",
+   "why": "The KEY, so change the answer and the choice together. The same."
+  },
+  {
+   "where": "ed6ff2e8a9",
+   "rule": 1,
+   "severity": "low",
+   "what": "Let the czar of Russia judge the quarrel",
+   "fix": "Let the tsar of Russia judge the quarrel",
+   "why": "A wrong choice. The same."
+  },
+  {
+   "where": "3197ad446f",
+   "rule": 1,
+   "severity": "low",
+   "what": "once Czar Nicholas II had called up",
+   "fix": "once Tsar Nicholas II had called up",
+   "why": "Context. The same."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "When Russia's czar wanted most of Poland,",
+   "fix": "When Russia's tsar wanted most of Poland,",
+   "why": "The same. This is the teaches sentence for 9f7d14d7ef: change it there too."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "the czar of Russia, Nicholas I,",
+   "fix": "the tsar of Russia, Nicholas I,",
+   "why": "The same. This is the teaches sentence for 527e1dfa20: change it there too."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "Czar Nicholas II's ministers",
+   "fix": "Tsar Nicholas II's ministers",
+   "why": "The same. Not a teaches sentence."
+  }
+ ],
+ "note": "T5 audit. Questions and card read. Who was to blame for 1914 is OPEN and stays so: Fischer and his critics both speak, and each government's step is told. The flags are one spelling and nothing else."
+}

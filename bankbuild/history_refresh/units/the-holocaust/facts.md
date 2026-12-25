@@ -193,3 +193,6 @@ Strands: people 2, events 3, ideas 2, evidence 3. No twin.
 
 Never offer: any swap that touches the number of the dead (Babyn Yar), that Wallenberg would soon be home, the BBC praising the group (White Rose), "by radio" in Höfle's stem.
 Strands now: people 2, events 3, ideas 2, evidence 4. No twin: no live bank keys Höfle or Korherr, and only the old history bank keys the White Rose.
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. THE UNITED NATIONS: the charter was signed at San Francisco on June 26, 1945 by fifty countries. The Universal Declaration of Human Rights was adopted on December 10, 1948, the day after the genocide treaty; Eleanor Roosevelt chaired the commission. https://www.nps.gov/elro/learn/historyculture/udhr.htm ; https://www.un.org/en/about-us/udhr/history-of-the-declaration

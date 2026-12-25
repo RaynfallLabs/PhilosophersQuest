@@ -1,0 +1,31 @@
+{
+ "unit": "the-war-against-hitler",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "cef7f65ca8",
+   "rule": 1,
+   "severity": "low",
+   "what": "The Germans also starved or shot about three million Soviet prisoners of war.",
+   "fix": "The Germans also starved or shot 2.8 to 3.3 million Soviet prisoners of war.",
+   "why": "Context. the-holocaust (22f6993326's context, and its card) gives around 3.3 million by the count of the United States Holocaust Memorial Museum. Both counts are sourced (F35: 2.8 to 3 million by Pohl, about 3 by Hartmann, 3.3 by Streit), so the range makes the two units agree."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "The Germans starved or shot about three million Soviet prisoners, and",
+   "fix": "The Germans starved or shot 2.8 to 3.3 million Soviet prisoners, and",
+   "why": "The same count in the card (one word longer: 750). Not a teaches sentence."
+  },
+  {
+   "where": "a85667819a",
+   "rule": 1,
+   "severity": "low",
+   "what": "From 150,000 to 200,000 civilians died, and Himmler said",
+   "fix": "The Germans killed from 150,000 to 200,000 civilians, and Himmler said",
+   "why": "Context. The stem names Himmler's men for the first days, but the whole count has no doer. F48's word is 'killed'."
+  }
+ ],
+ "note": "T5 audit. Questions and card read. Hitler's and Stalin's crimes both stand with their orderers (Katyn, the deported peoples, the secret page). Hamburg and Dresden stay OPEN: Harris, Bell and Churchill each speak once and no line decides. The Red Army's rapes stand in one plain clause, as the lead ruled."
+}

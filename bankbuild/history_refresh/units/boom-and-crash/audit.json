@@ -1,0 +1,33 @@
+{
+ "unit": "boom-and-crash",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 5,
+   "severity": "medium",
+   "what": "wrote that Dick Rowland, a young Black man, had tried to attack a white woman. Hundreds",
+   "fix": "wrote that Dick Rowland, a young Black man, had tried to attack a white woman; the charge was dropped. Hundreds",
+   "why": "The newspaper's charge is left standing against him: neither the card nor any question says that nothing came of it. F57: 'The charge against Rowland was dropped.' Not a teaches sentence."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "the Great Depression, came after the crash of 1929",
+   "fix": "the Great Depression, followed the crash of 1929"
+  },
+  {
+   "what": "Armed Black men came to help guard him,",
+   "fix": "Armed Black men came to guard him,"
+  },
+  {
+   "what": "The next morning thousands of white men burned",
+   "fix": "Next morning thousands of white men burned"
+  },
+  {
+   "what": "and that same month the slump ended without a rescue",
+   "fix": "and that month the slump ended without a rescue"
+  }
+ ],
+ "note": "T5 audit. Questions and card read. The economics is told as config framing (11) rules, and nothing in it is flagged. Tulsa and the Klan are named with what they did. The one card fix adds four words to a card at 750, so apply the card_trims with it."
+}

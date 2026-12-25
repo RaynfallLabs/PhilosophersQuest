@@ -1,0 +1,53 @@
+{
+ "unit": "september-11-and-after",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "1b4c94bb2d",
+   "rule": 1,
+   "severity": "medium",
+   "what": "President George W. Bush said that Saddam Hussein had gassed his own people, was hiding poison gas and germs, and could hand a weapon to America's enemies on any day.",
+   "fix": "Saddam Hussein had gassed his own people. President George W. Bush said that Saddam was hiding poison gas and germs and could hand a weapon to America's enemies on any day.",
+   "why": "Stem, so the hash moves. A mass killing that is settled fact is told only as something Bush said, in one breath with the claim that proved wrong, and no text of the unit says that it happened. israel-iran-and-the-middle-east tells it as fact (560d5f6700 and its card: Saddam gassed Halabja and killed thousands). What was only Bush's claim stays his."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Those for the war said Saddam had used gas on his own people",
+   "fix": "Those for the war pointed out that Saddam had used gas on his own people",
+   "why": "The same in the card: the gassing and the shut-out inspectors are both facts, and 'said' leaves them open. Two words more, so apply it with the card_trim. Not in the card's teaches."
+  },
+  {
+   "where": "de41e6ab1c",
+   "rule": 1,
+   "severity": "medium",
+   "what": "So it was the passengers, and nobody else, who kept it from Washington.",
+   "fix": "So it was the passengers and crew, and nobody else, who kept it from Washington.",
+   "why": "Context. 'Nobody else' shuts out the crew, who were killed too and took part: 'passengers and crew members fought back', and the flight attendant Sandra Bradshaw told her husband that she was heating water to throw at the hijackers (en.wikipedia.org/wiki/United_Airlines_Flight_93, read for this audit)."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "The passengers alone kept it from Washington.",
+   "fix": "The passengers and crew alone kept it from Washington.",
+   "why": "The same in the card. Two words more, so apply it with the card_trim. Not in the card's teaches."
+  },
+  {
+   "where": "30f466f724",
+   "rule": 1,
+   "severity": "low",
+   "what": "On February 26, 1993, terrorists did just that,",
+   "fix": "On February 26, 1993, Ramzi Yousef and his men did just that,",
+   "why": "Context. The doer is known: the 9/11 Commission's report calls Ramzi Yousef the man 'who planted the bomb' (www.9-11commission.gov/report/911Report_Ch3.htm, read for this audit). He is not in facts.md yet."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "David Kay, who led the search for the weapons, said afterward",
+   "fix": "David Kay, who led the weapons search, said afterward"
+  }
+ ],
+ "note": "T5 audit, questions and card read. The card stands at 748; both card fixes with the trim make 750. September 11 is told as murder by named men, al-Qaeda is said not to speak for Islam, and Hamdani is told by what he did. The Iraq War stays open: in the card the case for has 81 words and the case against 80, and that is still so after the fixes; neither has the last word by design (the dead close the case against, and Saddam's own account and his trial follow). Kay's two halves, Kerry and Bush all stand in 30f32e0c5a. The boom and bust follow framing (11) and agree with boom-and-crash. No singular they."
+}

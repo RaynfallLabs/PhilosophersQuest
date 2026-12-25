@@ -190,3 +190,6 @@ The case is told by the record, with no sentence for the other side, no verdict 
 
 No context gives another question's key away. The new keys were looked for in every bank under `data/questions` and in the finished history units, and stand in none. No twin.
 Strands: events 5, evidence 3, ideas 2, people 1. (The reporters moved from ideas to events.)
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. AL-AWLAKI: Obama, May 23, 2013: "I would have been derelict in my duty had I not authorized the strike that took him out." https://obamawhitehouse.archives.gov/the-press-office/2013/05/23/remarks-president-national-defense-university

@@ -1,0 +1,25 @@
+{
+ "unit": "the-holocaust",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Most died all the same.",
+   "fix": "Most died there, or the SS sent them on to be murdered.",
+   "why": "The dead of Theresienstadt have no doer. 902d788f2e's context and F20: about 34,000 died there, and the SS sent about 88,000 on, of whom about 3,500 lived. Not a teaches sentence."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "most of them Jews. The killers counted too. In January 1943",
+   "fix": "most of them Jews. In January 1943"
+  },
+  {
+   "what": "and the SS's own statistician gave Himmler",
+   "fix": "and the SS's statistician gave Himmler"
+  }
+ ],
+ "note": "T5 audit. Questions and card read. Hitler, Himmler, Heydrich, Eichmann and the thousands who made it work are named, each count has its counter, and the denier is answered by the judge's finding. Nothing lingers on a killing. The fix adds six words to a card at 748, so apply the card_trims with it. The count of Soviet prisoners (22f6993326 and the card: around 3.3 million) is right; the-war-against-hitler is the one to change."
+}

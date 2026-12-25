@@ -1,0 +1,33 @@
+{
+ "unit": "the-peace-that-failed",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Soldiers, police and gangs killed many on the march, and many more died in the Syrian desert.",
+   "fix": "Soldiers, police and gangs killed many on the march and drove many more into the Syrian desert to die.",
+   "why": "The larger part of the Armenian dead has no doer: 'many more died' reads like thirst and bad luck. 9a766498c2's stem and F3 say that the killers left them there. Not a teaches sentence."
+  },
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "low",
+   "what": "Mustafa Kemal, later Atatürk, drove Greece's army out in 1922.",
+   "fix": "In 1922 Mustafa Kemal, later Atatürk, drove out Greece's army, which burned Turkish towns as it retreated.",
+   "why": "The card tells the burning of Smyrna by Kemal's soldiers and leaves out what the Greek army burned on its way there, which f40a7daec5's context and F59 (Manisa) give. Not a teaches sentence."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "Four empires were falling, and millions would get new rulers.",
+   "fix": "Four empires were falling."
+  },
+  {
+   "what": "where countries would settle their quarrels.",
+   "fix": "where countries would settle quarrels."
+  }
+ ],
+ "note": "T5 audit. Questions and card read. The genocide has its orderer, its killers, a range with its owners and Turkey's denial stated as a denial. Keynes, Foch and Lloyd George are each given as what they said, and none is keyed as right. The two card fixes add words, so apply the card_trims with them."
+}
