@@ -404,3 +404,7 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `jim-crow-and-those-who-fought-it`, after the judge: take the six rewrites, and ADD HOW THE NAACP BEGAN as
   the eleventh, turned round (key 'Abraham Lincoln had lived there'). The Mississippi question is keyed to the
   Supreme Court's reason. The Plessy pair says that companies separated riders because the law made them.
+- `jim-crow-and-those-who-fought-it`, after the fact-check: Oklahoma's VOTERS adopted the reading test in 1910;
+  the NAACP spoke to the Supreme Court for the first time in that case; never offer 'A newspaper in the North'
+  (Plessy) or 'The meetings of his loudest critics' (Washington): the fact-check gives a safe choice for each.
+  In the NAACP question a small group in New York wrote the call and Black and white Americans signed it.
