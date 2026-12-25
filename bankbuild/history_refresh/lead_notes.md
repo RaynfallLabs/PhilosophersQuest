@@ -216,3 +216,15 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `samurai-and-shoguns`: take the judge's rewrites. The eleventh question is the warrior houses' law
   of 1615 (the bow and the horse, and reading and learning) if a translation bears the wording; if
   not, the mended question on how guns reached Japan. The one not used goes in the card.
+- `the-mongols`: take the judge's six rewrites (Merv is keyed on the craftsmen, the count goes to the
+  context) and add both core questions, Kublai's rule of China and the feigned retreat (eleven). The
+  bow to the khan's image stands beside Pliny's test. The card has the silver tree of Karakorum,
+  Ogedei's death with the doubt, and Khutulun as Marco Polo's tale, if there is room.
+- `the-gunpowder-empires`: Orban's offer replaces the Roman Empire question, with the sack and its
+  doer in the context; Babur is keyed on Genghis Khan; the Aurangzeb question keeps the event, with
+  the tax in the stem and Akbar as the key; Nadir Shah and the Peacock Throne is the eleventh. The
+  card has Lepanto, the Armenians of Julfa, and how the Ottomans ruled their Christians and Jews
+  (sourced).
+- `europe-after-rome`: take the judge's three rewrites and add Rollo (key "Normandy") as the
+  eleventh. Danegeld, the bad Latin and Charlemagne's schools are for the card; the Althing only if
+  a source is found.

@@ -157,6 +157,32 @@ question sentence at the end, ending in "?". BC and AD.
   the fact that surprises.
 - An answer picked from grammar, length or wording alone.
 
+**What the judge sends back most (measured over the first 65 units; about a third
+of all drafts).** Fix these before you hand in:
+1. GUESSABLE: a bright kid with no history picks the key because it is what
+   common sense says next (the mob killed him; the prince needed the khan's
+   leave; the small army had guns; the hostages were the wife and the heir).
+   The repair that works: FLIP IT. Put the guessable fact in the stem, where it
+   makes the story, and key the surprising one that stood in your context.
+   (Merv: the stem tells the killing; the key is whom the Mongols kept alive:
+   craftsmen.)
+2. ODD ONE OUT: the key is the only choice of its kind (one craft among three
+   buildings, one wind among three words that are not winds, the only choice
+   about people, the only one with writing on it). Make two choices like the key
+   and two unlike it, or all four alike.
+3. DEAD CHOICES: a wrong choice that the stem has already ruled out, or that
+   belongs to another thousand years. Read the stem again with each wrong choice
+   in turn and ask whether it could still be true.
+4. A LABEL AT THE END: a vivid story that then asks for something that has
+   nothing to do with it (a doctor's religion, a church membership). Key what
+   the story is about.
+5. CORE NOT ASKED: go through the unit's scope clause by clause and write beside
+   each which question asks it. A core clause with no question needs one, in
+   place of your weakest question or as one more (never more than eleven).
+6. ASKED BEFORE: a fact that a finished unit of this bank already keys, or the
+   same thing under another name (one empire's tax on unbelievers, then
+   another's). Key a different side of it.
+
 **Context** (shown after the player answers): 1-3 sentences in this grade's
 words saying why the answer is right and what came of it, and where useful why
 the tempting wrong choice is wrong. No URLs, no "Source:", no quiz talk.

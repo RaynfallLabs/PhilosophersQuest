@@ -1,0 +1,112 @@
+{
+ "unit": "europe-after-rome",
+ "questions": {
+  "cec7385682": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Frankish' has not been explained to a reader who meets this question first.",
+     "fix": "Key 'Monks in France and Germany'; the others can stay, or drop their buildings to match ('Scholars in Baghdad', 'Clerks in Constantinople', 'Teachers in Italy')."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "F4 says that the oldest manuscript of each FAMILY of Caesar's text is of the 800s. That is not quite 'the oldest two that we have'.",
+     "fix": "'The oldest that we have were written out by hand in the 800s, letter by letter.'"
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "That Charlemagne ordered schools opened (map line and scope, F27) is said nowhere.",
+     "fix": "One sentence in this context: 'Charlemagne had ordered schools opened at monasteries and cathedrals in 789.'"
+    }
+   ]
+  },
+  "7a7a65ccf6": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "A 7th grader will not follow it the first time. The stem says that the other kings were Christians already, then asks what set Clovis apart, and the key speaks of 'the Church of the Romans he ruled' though no Romans have been mentioned. The one thing that explains it, that the other kings were Arians, comes only afterward. The key is also the longest choice.",
+     "fix": "Tell the difference in the stem and ask what came of it: 'Clovis, king of the Franks, was losing a battle when he promised to be baptized if his wife's God gave him the victory. So wrote Bishop Gregory of Tours, some eighty years later. Clovis won and kept his word, and he joined the Church of Rome. The Goths and Vandals had kings who were Christians too, but of a kind that the Church of Rome called false. What did Clovis gain from his choice?' Key 'The support of the Church's bishops'; wrong choices 'The title of emperor from the pope', 'A share of the taxes the Church collected', 'An army sent from the city of Rome'. F10 and F12 cover it; check the wrong choices. The context names the Arians and says that most of the people Clovis ruled in Gaul already followed the Church of Rome."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The stem has a battle, a vow and a wife's God, and the key is a church membership.",
+     "fix": "The rewrite at least keys what the vow won him, which is the consequence that the standards want."
+    }
+   ]
+  },
+  "6bdb539391": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "59318eb35e": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'One king of the Franks' is a stiff way to begin, and it makes the reader wait for a name.",
+     "fix": "'A king of the Franks took the crown of the Lombards in Italy and joined ...' The twin (theology 08d8cb527d) is a fair shared core fact."
+    }
+   ]
+  },
+  "fd2c7545be": {
+   "verdict": "ok",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Any one of them who refused to do a certain thing was to die' is clumsy, and the stem does not say who Charlemagne was.",
+     "fix": "'Charlemagne, king of the Franks, fought the Saxons ... He also gave the Saxons a law, and it set death for any Saxon who refused one thing. What was it?'"
+    }
+   ]
+  },
+  "397a323e73": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "a9810d78a2": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the only choice about people; the other three are things. A reader also reasons that a king can bring back captives sooner than bones or bells.",
+     "fix": "Two and two: 'The boys taken captive', 'The scribes taken captive', 'The bones of Saint Cuthbert', 'The painted book of Gospels'. Check that the letter names no scribes."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'When the king came home from his wars, Alcuin said, he would try to get help for the bishop, and he named one loss' has two men who may be 'he'.",
+     "fix": "'Vikings came ashore on the holy island of Lindisfarne, off the coast of England, in June 793. They killed monks and plundered the church. Alcuin, an English scholar at Charlemagne's court, wrote to the island's bishop. In his letter he named one loss that he hoped Charlemagne could help with. What was it?' Key 'The boys taken captive'; wrong choices 'The scribes taken captive', 'The bones of Saint Cuthbert', 'The painted book of Gospels'."
+    }
+   ]
+  },
+  "8ed15a55d6": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "bd11c45e06": {
+   "verdict": "ok",
+   "issues": []
+  },
+  "367aabb5e5": {
+   "verdict": "revise",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "It can be answered from a map. Wine and olive oil do not come from Sweden, silk and spices come from the east, and furs come from the north. The stem also gives away the better surprise, that the coins were not loot.",
+     "fix": "Key that surprise, which corrects the myth that Vikings only raided: 'People on Gotland, an island of Sweden, have dug up tens of thousands of silver coins that Vikings buried there about a thousand years ago. The writing on them is Arabic, and many were made in Muslim lands as far off as Central Asia. How had the Vikings gotten most of them?' Key 'By selling furs and slaves to Muslim traders'; wrong choices 'By raiding the rich Muslim cities of Spain', 'By guarding the caliph's palace in Baghdad', 'By robbing pilgrims on the road to Mecca'. F43 to F45 cover it. The raid on Spain is a real event and a fair wrong choice, since the stem says 'most'; the palace guard is the mix-up with Constantinople's. Source all three."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The best made of the three units: the elephant, the oaths of 842, Alfred's books and the monks' copies are each worth retelling, and Verden and the slave-taking are stated plainly beside what Charlemagne and the Vikings built. There was no factcheck.json when this was judged. The checker should look hardest at 'the oldest two' copies of Caesar, the terms of the Saxon law, what Alcuin's letter names, and the count and origin of the Gotland coins. THE CAPTIVES: Lindisfarne and Gotland both turn on Vikings taking slaves. As mended they ask different things, so both may stay. RESERVE FACTS (the unit has ten questions and may hold one more). F47, ROLLO: worth adding as the eleventh. Normandy is in the scope and the map line, no question asks it, and england-learns-to-bind-its-kings needs it for 1066. The question suggested in facts.md, 'to keep other Vikings out', can be reasoned out, so give the bargain and key the land, strand events: 'King Charles the Simple of the Franks gave a Viking chief named Rollo some land near the mouth of the river Seine in 911. In return Rollo was to stop raiding, be baptized and keep other Vikings out of the river. The land is still called after his people. What is it called?' Key 'Normandy'; wrong choices 'Brittany', 'Burgundy', 'Flanders'. Brittany and Burgundy are named after peoples too; source that. The stem must not say 'Northmen'; the context explains the word. F48, DANEGELD: not as a question while Rollo is asked, because 'they paid the Vikings to go away' is easily guessed. Give it a sentence in the card: the sums rose from 10,000 pounds in 991 to 48,000 in 1012, and a Swedish runestone says that Ulf took it three times. If the lead ever drops Lindisfarne, the runestone would make a good evidence question. F46, LOWERCASE: no; theology's stem already gives it, and the unit has its twin. F49, THE BAD LATIN: no; it is an amusing line for the card beside Charlemagne's schools. THE ALTHING is in the scope and was dropped for want of a source. That is the right call; the card may have one line if a source is found. FOR THE CARD: Charlemagne's schools, that the Abd al-Rahman killed near Tours in 732 is not the prince who fled to Spain later (baghdad-and-cordoba), Danegeld and the Rus. STRAND: the elephant is tagged 'life' and is nearer to 'events'."
+}
