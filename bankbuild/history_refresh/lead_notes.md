@@ -423,3 +423,8 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   what historians say. Card: Pearl Street, the two in a hundred, work at home, both Annie Moores.
 - FOR THE TIER 4 AUDIT: the Buffalo Soldiers, Geronimo, the Oklahoma land rush and Turner's frontier are in no
   T4 question.
+- `tycoons-and-workers`, after the fact-check: keep the solder, told as Rockefeller's own story ('by his own
+  account', Ron Chernow's Titan, pages 180 to 181); the gasoline is the fallback. FARMERS and the smaller
+  companies that the trusts undersold pressed for the law of 1890: say both. 'A packed jury' is the
+  petitioners' charge, which Altgeld upheld. No state set a lowest wage for PRIVATE employers until 1912.
+  DiLorenzo's trade-by-trade figures (F12) stay off the card.

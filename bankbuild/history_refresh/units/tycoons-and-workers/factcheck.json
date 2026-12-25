@@ -1,0 +1,823 @@
+{
+ "unit": "tycoons-and-workers",
+ "questions": {
+  "e73901c913": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a town had to promise to pay for running the library every year",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carnegie_library",
+     "note": "Towns had to 'annually provide ten percent of the cost of the library's construction to support its operation' and 'draw from public funds to run the library'. Grokipedia (Carnegie_library) agrees: free site, at least 10% of the grant each year."
+    },
+    {
+     "claim": "Wrong: to carve his name over the door",
+     "result": "ok",
+     "source": "https://encyclopediaofarkansas.net/entries/carnegie-libraries-6466/",
+     "note": "'Using the Carnegie name was not a prerequisite, although roughly a third did.' Wikipedia: 'nor was it necessary to put Andrew Carnegie's name on the building.'"
+    },
+    {
+     "claim": "Wrong: to pay back half within ten years; to open a school for workers beside it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carnegie_library",
+     "note": "Neither is among the conditions in Grokipedia, Wikipedia or the Encyclopedia of Arkansas (need, site, tenth a year, free to all)."
+    },
+    {
+     "claim": "Weaver's son from Scotland; first job in a cotton mill near Pittsburgh at $1.20 a week",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andrew_Carnegie",
+     "note": ""
+    },
+    {
+     "claim": "Undersold his rivals; sold the company in 1901 for $480 million",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andrew_Carnegie",
+     "note": "'In 1901, he sold the company to J.P. Morgan for $480 million'; history.com gives the same sum."
+    },
+    {
+     "claim": "'Captains of industry' and 'robber barons' were the admirers' and the critics' names",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gilded_Age",
+     "note": ""
+    },
+    {
+     "claim": "Gave most of his money away; it built more than 2,500 libraries",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carnegie_library",
+     "note": "2,509 built 1883-1929 (about $350 million given in all, roughly nine-tenths). The Encyclopedia of Arkansas counts 2,811 funded; 'more than 2,500' is safe with both."
+    },
+    {
+     "claim": "Context: the town found the land and put up a tenth of the gift every year from taxes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carnegie_library",
+     "note": ""
+    },
+    {
+     "claim": "Context: many towns put his name there",
+     "result": "ok",
+     "source": "https://encyclopediaofarkansas.net/entries/carnegie-libraries-6466/",
+     "note": "About a third did, so 'many' holds. A Cardiff University paper says that most did not: never write 'most'. Optional: 'though about a third of the towns used it'."
+    },
+    {
+     "claim": "Context quote: 'After working 12 hours, how can a man go to a library?'",
+     "result": "ok",
+     "source": "https://www.history.com/articles/andrew-carnegie-unions-homestead-strike",
+     "note": "Given there as the words of an unnamed steelworker."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: wrong choice 'To let him choose the books'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Carnegie_library",
+     "note": "Not among his terms in any source read. Grokipedia: the town had to provide the books itself."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: sold the company to J. P. Morgan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andrew_Carnegie",
+     "note": ""
+    }
+   ]
+  },
+  "856d5568d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the railroads would also pay the group on the barrels that their rivals shipped",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/60692/60692-h/60692-h.htm",
+     "note": "The contract of January 18, 1872 (Tarbell, vol. 1, appendix no. 5), Article Second: on its own oil rebates, and 'on all transported for others, drawbacks'; clause 4: 'on all transported for other parties, drawbacks of like amounts, as the rebates from the gross rates'. Wikipedia gives $1.06 a barrel on oil that the company did not produce."
+    },
+    {
+     "claim": "Wrong: rivals that they bought up; pipelines left unbuilt; barrels stored for winter",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/60692/60692-h/60692-h.htm",
+     "note": "The contract was read for each. The company was to provide tanks and pipes, but no clause pays it for storage, for pipelines not built or for buying rivals; its only money is rebates and drawbacks."
+    },
+    {
+     "claim": "Kerosene about 26 cents a gallon in 1870 and about 8 cents in 1885",
+     "result": "ok",
+     "source": "https://fee.org/articles/witch-hunting-for-robber-barons-the-standard-oil-story/",
+     "note": "Credited there to D. T. Armentano, The Myths of Antitrust, p. 70. Grokipedia fits it: 26 cents by 1870, 9 by 1880, 6 by 1890. Tarbell's yearly average for 1871 is 24 1/4 cents."
+    },
+    {
+     "claim": "By 1880 Standard refined nine-tenths of the country's oil",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+     "note": "'90 percent of American refining capacity in 1880'; Grokipedia (John_D._Rockefeller): 90-95% by 1880."
+    },
+    {
+     "claim": "Secret rebates from railroads",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+     "note": ""
+    },
+    {
+     "claim": "Early in 1872, he and a few other big refiners, with three railroads",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Improvement_Company",
+     "note": "The Pennsylvania, the Erie and the New York Central; planned late in 1871, contracts signed in January 1872."
+    },
+    {
+     "claim": "Context: producers stopped selling to the group; the railroads dropped the pact in March 1872",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_History_of_the_Standard_Oil_Company/Volume_1/Chapter_3",
+     "note": "Boycott from March 1. The railroads gave the pact up at the meeting of March 25 (Grokipedia, Wikipedia); Tarbell has them annul the contracts on March 28. 'In March' is right for both."
+    },
+    {
+     "claim": "Context: before any oil had moved under it",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-south/",
+     "note": "Ended 'before it completed a single transaction'; Wikipedia: never shipped any oil."
+    },
+    {
+     "claim": "Context: bought out 22 of his 26 rivals in Cleveland in those same weeks",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-south/",
+     "note": "PBS and Grokipedia: 22 of 26, February to March 1872. Tarbell says 'at least twenty-one' of twenty-six; Wikipedia's page on the company counts 18 refineries. The usual figure stands."
+    },
+    {
+     "claim": "Context: other refiners got rebates too",
+     "result": "ok",
+     "source": "https://fee.org/articles/witch-hunting-for-robber-barons-the-standard-oil-story/",
+     "note": "'most all refiners received rebates from railroads'; Wikipedia agrees."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: the drops of solder (New York plant, cans for export, 40, 38, 39, $2,500 in the first year)",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/archives/2013/01/great_moments_i_6.html",
+     "note": "The page bears out every detail, in Ron Chernow's words (Titan, 1998, pp. 180-81), with the $2,500 as Rockefeller's own figure. Four searches found no second telling; the page says that Reksulak and Shughart (Review of Industrial Organization, 2011) print it in a footnote, but that was not read. By the judge's own rule use the gasoline instead, or keep the solder told as Rockefeller's story: 'By his own account the answer saved $2,500 in the first year'. The three wrong choices are false by the story."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: fallback key: he burned the gasoline to run his refinery",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_D._Rockefeller",
+     "note": "Other refiners dumped what was not kerosene 'in rivers and massive sludge piles', while 'Rockefeller used the gasoline to fuel the refinery' and sold the rest as lubricating oil, petroleum jelly and paraffin wax. So selling the REST as grease, jelly or wax must never be a wrong choice."
+    }
+   ]
+  },
+  "db3c137711": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: most of the accused trades had made far more goods and charged less",
+     "result": "ok",
+     "source": "https://cdn.mises.org/rae6_2_3_5.pdf",
+     "note": "Boudreaux and DiLorenzo (1993) sum up the 1985 article: the accused industries 'were in fact dropping prices and expanding output faster than the rest of the economy'. DiLorenzo in Reason (February 1985): output rose in all but two of 17 trades (matches and castor oil)."
+    },
+    {
+     "claim": "Wrong: the other three pairs",
+     "result": "ok",
+     "source": "https://reason.com/1985/02/01/competition-except-where-prohi",
+     "note": "Each contradicts his figures for most of the trades."
+    },
+    {
+     "claim": "'advance the cost to the consumer' are the words of Sherman's bill",
+     "result": "ok",
+     "source": "https://www.appliedantitrust.com/02_early_foundations/3_sherman_act/sherman_bill_s_1_amended__1_14_1890.pdf",
+     "note": "The printed bill S. 1 (December 4, 1889; reported January 14, 1890) was read: combinations 'intended to advance the cost to the consumer of any such articles' are unlawful. The Senate's text of March 18, 1890 keeps the words. They are the BILL's words, as the stem says; never give them as words from his speech."
+    },
+    {
+     "claim": "Sherman spoke in the Senate against the trusts",
+     "result": "ok",
+     "source": "https://www.appliedantitrust.com/02_early_foundations/3_sherman_act/cong_rec/21_cong_rec_2455_2474.pdf",
+     "note": "The debate on S. 1 opened on Sherman's motion on March 21, 1890 (21 Cong. Rec. 2455 on); Wikipedia cites his remarks at 2457. The page could not be read as text, so no sentence from the speech is confirmed: do not quote one."
+    },
+    {
+     "claim": "Congress passed the act in 1890 and it bears his name",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sherman_Antitrust_Act",
+     "note": "Signed July 2, 1890."
+    },
+    {
+     "claim": "Thomas DiLorenzo, an economist, 1985",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/irlaec/v5y1985i1p73-90.html",
+     "note": "'The Origins of Antitrust: An Interest-Group Perspective', International Review of Law and Economics 5 (1985), 73-90. The article itself is behind a paywall; his own account in Reason was read."
+    },
+    {
+     "claim": "Context: about 175 percent more in 1890 than in 1880, against 24 percent for the country",
+     "result": "ok",
+     "source": "https://reason.com/1985/02/01/competition-except-where-prohi",
+     "note": "Trades with figures for real output rose about 175 percent on average, real GNP about 24 percent. 'Where there were figures' is right and should stay."
+    },
+    {
+     "claim": "Context: most prices fell, and faster than prices in general",
+     "result": "ok",
+     "source": "https://reason.com/1985/02/01/competition-except-where-prohi",
+     "note": "Steel rails $58 to $32, sugar 9 to 7 cents, zinc and lead also down by more than the 7 percent fall in the general price level."
+    },
+    {
+     "claim": "Context: 'Smaller companies that could not match those prices had pressed for the law'",
+     "result": "uncertain",
+     "source": "https://reason.com/1985/02/01/competition-except-where-prohi",
+     "note": "True but it leaves out the main group, by DiLorenzo's own count: the petitions to Congress 'were almost exclusively from farm groups', with small business organizations beside them. Boudreaux and DiLorenzo (1993) say that the push came from farm lobbies, cattlemen and local butchers undersold by the Chicago packers. Encyclopedia.com does say that small companies 'lobbied heavily'. Fix: 'Farmers and smaller companies that the big ones undersold had pressed for the law, and it answered them, not the buyers whom the trusts served.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: William Mason's words, the oil at one cent a barrel, and the key 'They had driven rivals out of business'",
+     "result": "ok",
+     "source": "https://reason.com/1985/02/01/competition-except-where-prohi",
+     "note": "DiLorenzo quotes him: 'trusts have made products cheaper, have reduced prices', but if oil 'were reduced to one cent a barrel it would not right the wrong done to the people of this country by the \"trusts\" which have destroyed legitimate competition and driven honest men from legitimate business enterprises'. The key is the wrong that the sentence itself names. Only DiLorenzo's quotation was found; the Congressional Record would not open."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: Mason was of Illinois and in the House in 1890",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_E._Mason_(American_politician)",
+     "note": "In the House March 1887 to March 1891."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: not one member of the House voted against it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sherman_Antitrust_Act",
+     "note": "242 to 0."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: wrong choices: paid their workers too little; bought the votes of lawmakers; let their goods grow worse",
+     "result": "ok",
+     "source": "https://reason.com/1985/02/01/competition-except-where-prohi",
+     "note": "None is in the sentence that the stem gives. The rest of his speech was not read, so the stem must keep asking what wrong he meant in THAT sentence."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: context: 'smaller companies that could not match their prices, and such companies had pressed for the law'",
+     "result": "uncertain",
+     "source": "https://reason.com/1985/02/01/competition-except-where-prohi",
+     "note": "The same gap as in the draft: farm groups sent nearly all the petitions. Write 'farmers and smaller companies had pressed for the law'."
+    }
+   ]
+  },
+  "0907cc16a2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: more and better machines for each worker",
+     "result": "ok",
+     "source": "https://fee.org/articles/the-economic-role-of-saving-and-capital-goods/",
+     "note": "The Austrian account, as config framing (11) asks. Lebergott (econlib) also names output per hour as 'the fundamental cause' of rising living standards."
+    },
+    {
+     "claim": "Wrong: laws that set a lowest wage",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/law/massachusetts-adopts-first-minimum-wage-law-united-states",
+     "note": "The first such law for private employers is Massachusetts, June 4, 1912, for women and minors."
+    },
+    {
+     "claim": "Wrong: strikes that the unions had won; fewer men looking for work in the cities",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gilded_Age",
+     "note": "Few were in unions (3 in 100 in 1900), and about 12 million immigrants came between 1870 and 1900."
+    },
+    {
+     "claim": "About ten hours a day, six days a week, in 1900 much as in 1870",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": "Factory week: 61.1 or 63.0 hours in 1870, 59.6 in the census of 1900. Lebergott (econlib) on 1900: 'men worked ten hours a day, six days a week'."
+    },
+    {
+     "claim": "A year's pay bought about half as much again",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gilded_Age",
+     "note": "Workers off the farm: $375 (1870) to $573 (1900) in even dollars, a gain of 53 percent. Wikipedia credits Clarence Long, but the 1900 figure stands in Stanley Lebergott's own table (econlib), so the series is most likely his: if the card names anyone, name Lebergott. It fits factory hands too: Long's table has their real yearly earnings at 267 in 1870 and 434 in 1890, or near 400 once officers are taken out, about half as much again (search extracts of NBER c2497, the page itself refused)."
+    },
+    {
+     "claim": "Context: 'No state had a law on the lowest wage until 1912'",
+     "result": "uncertain",
+     "source": "https://supreme.justia.com/cases/federal/us/191/207",
+     "note": "Too broad (read in search extracts of the case; the page itself refused). Kansas's law of 1891 (upheld in Atkin v. Kansas, 1903) said that men on public work must have not less than the current rate of daily wages where the work was done. Fix: 'No state set a lowest wage for private employers until 1912'."
+    },
+    {
+     "claim": "Context: about 3 workers in 100 in a union in 1900",
+     "result": "ok",
+     "source": "https://www.nber.org/system/files/chapters/c1707/c1707.pdf",
+     "note": "Search extract: union membership rose 'from three per cent of the labor force' at the start of the century."
+    },
+    {
+     "claim": "Context: millions of newcomers had come looking for work",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gilded_Age",
+     "note": ""
+    },
+    {
+     "claim": "Context quote: Mises, 'There is no other method to make wage rates rise than by investing more capital per worker'",
+     "result": "ok",
+     "source": "https://fee.org/articles/the-economic-role-of-saving-and-capital-goods/",
+     "note": "Word for word. It is from an article, 'The Economic Role of Saving and Capital Goods', August 1, 1963 (FEE). The page names no book, so the card should not either."
+    }
+   ]
+  },
+  "c2ca27f5a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the officials were said to take him for a kidnapper of children",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,743405-3,00.html",
+     "note": "Time: arrested at Vigo on the charge of 'kidnapping two American children', identified by a Spanish policeman from an old Nast cartoon of the Boss collaring two small ragamuffins. Peterson (dailycartoonist.com) tells the same story. It is a report and not a proved fact: Grokipedia credits the American consul's posters and descriptions and does not mention kidnapping. The stem's 'were said to' is needed and must stay."
+    },
+    {
+     "claim": "Wrong: robbing a bank; shooting a policeman; forging money",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,743405-3,00.html",
+     "note": "No account gives any of these."
+    },
+    {
+     "claim": "The ring stole tens of millions of dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_M._Tweed",
+     "note": "The aldermen's committee of 1877: $25 million to $45 million. Historian Alexander Callow: near $60 million (Grokipedia). Later guesses run to $200 million."
+    },
+    {
+     "claim": "Nast's cartoons in Harper's Weekly; voters who could not read could look at pictures",
+     "result": "ok",
+     "source": "https://www.history.com/articles/thomas-nast-boss-tweed-cartoons",
+     "note": ""
+    },
+    {
+     "claim": "Jailed, escaped in 1875, fled as far as Spain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_M._Tweed",
+     "note": "December 4, 1875, by way of Cuba; taken at Vigo in September 1876."
+    },
+    {
+     "claim": "Context: the drawing showed Tweed holding two ragged boys",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,743405-3,00.html",
+     "note": "'Tweed-le-dee and Tilden-dum', Harper's Weekly, July 1, 1876, printed again October 7."
+    },
+    {
+     "claim": "Context: some newspapers doubted the story",
+     "result": "ok",
+     "source": "https://www.dailycartoonist.com/?p=65998",
+     "note": "The Rutland Weekly Herald and Globe doubted the report; the Richmond Dispatch passed on doubt from the New York World."
+    },
+    {
+     "claim": "Context: Spain handed him over; he died in a New York jail in 1878",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_M._Tweed",
+     "note": "Ludlow Street Jail, April 12, 1878."
+    },
+    {
+     "claim": "Context: Tammany won poor immigrants' votes with jobs, food and coal",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_M._Tweed",
+     "note": ""
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: $100,000 raised to $500,000 and refused; KEY 'A trip to Europe'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Nast",
+     "note": "Wikipedia: Tweed's emissary, a gift from rich benefactors so that he could study art in Europe. The Museum of the City of New York's blog tells the same, and history.com has one of Tweed's lawyers and a tour of Europe. All rest on Nast's own account: 'by Nast's own account' belongs in the stem or the context."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: wrong choices: a newspaper of his own; a run for Congress; a painting of the courthouse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Nast",
+     "note": "In none of the four accounts read (Wikipedia, history.com, the museum's blog, Grokipedia)."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: context: he meant to put some of those fellows behind bars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Nast",
+     "note": "'I made up my mind not long ago to put some of those fellows behind the bars.'"
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: if the kidnapping stays: robbing a church; poisoning a rival; burning a ship",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,743405-3,00.html",
+     "note": "In no account."
+    }
+   ]
+  },
+  "defc65ada4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Altgeld's reason was that the jury had been picked to convict them",
+     "result": "ok",
+     "source": "https://pzacad.pitzer.edu/Anarchist_Archives/haymarket/reasons.html",
+     "note": "The first of the grounds in his message of June 26, 1893. After the section 'Was the jury packed?' he writes, 'These facts alone would call for executive interference'. He then finds the jurors not impartial and the guilt not proved, and pardons 'for the reasons already given'."
+    },
+    {
+     "claim": "Wrong: they had been in prison long enough",
+     "result": "ok",
+     "source": "https://pzacad.pitzer.edu/Anarchist_Archives/haymarket/reasons.html",
+     "note": "That was the plea of most petitioners ('they have been punished enough'). He sets it aside: after a fair trial 'there ought to be no executive interference'."
+    },
+    {
+     "claim": "Wrong: a new witness had cleared them",
+     "result": "ok",
+     "source": "https://pzacad.pitzer.edu/Anarchist_Archives/haymarket/reasons.html",
+     "note": "He cites affidavits (Otis Favor on the bailiff who chose the jurors; two men on police pressure), but none that cleared the men."
+    },
+    {
+     "claim": "Wrong: the court had refused them a lawyer",
+     "result": "ok",
+     "source": "https://pzacad.pitzer.edu/Anarchist_Archives/haymarket/reasons.html",
+     "note": "They had counsel throughout; he describes counsel's objections and challenges."
+    },
+    {
+     "claim": "Context: 'Altgeld called it \"a packed jury selected to convict\"'",
+     "result": "error",
+     "source": "https://theanarchistlibrary.org/library/john-p-altgeld-reasons-for-pardoning-fielden-neebe-schwab-the-haymarket-anarchists",
+     "note": "The words are in his message, but he gives them as the charge made by some of the men who asked for the pardon: 'They assert: First, That the jury which tried the case was a packed jury selected to convict.' He then examines the charge and upholds it. Fix: 'Some who asked for the pardon said that it was \"a packed jury selected to convict,\" and Altgeld agreed. He wrote that the state had \"never discovered who it was that threw the bomb.\"'"
+    },
+    {
+     "claim": "Context quote: the state had 'never discovered who it was that threw the bomb'",
+     "result": "ok",
+     "source": "https://pzacad.pitzer.edu/Anarchist_Archives/haymarket/reasons.html",
+     "note": "'The State has never discovered who it was that threw the bomb which killed the policeman'."
+    },
+    {
+     "claim": "Context: Judge Gary held them guilty for urging large numbers of people to murder",
+     "result": "ok",
+     "source": "https://pzacad.pitzer.edu/Anarchist_Archives/haymarket/reasons.html",
+     "note": "Gary's words, quoted by Altgeld: they 'had generally, by speech and print, advised large classes of the people, not particular individuals, but large classes, to commit murder'. The instructions to the jury (chicagohistoryresources.org, vol. O) agree: 'whether the identity of the person throwing the bomb be established or not'."
+    },
+    {
+     "claim": "Strikes in many cities in May 1886 for eight hours; police were breaking up the meeting when the bomb was thrown",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haymarket_affair",
+     "note": "At about 10:30 pm the police marched up and ordered the crowd to go."
+    },
+    {
+     "claim": "Seven officers and at least four other people died",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haymarket_affair",
+     "note": "Grokipedia: the same counts."
+    },
+    {
+     "claim": "Thrower never proved; eight found guilty, four hanged, three pardoned in 1893",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Haymarket_affair",
+     "note": "Fielden, Schwab and Neebe, June 26, 1893."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: the Knights of Labor fell from about 700,000 members to about 100,000 in the years after",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Knights_of_Labor",
+     "note": "About 700,000 in 1886 and under 100,000 by 1890. Keep 'in the years after', not 'because of Haymarket'."
+    }
+   ]
+  },
+  "5dfca38d09": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Frick's reason was that new machines let the men make more steel",
+     "result": "ok",
+     "source": "https://battleofhomestead.org/?p=9926",
+     "note": "Pittsburgh Post, July 8, 1892: 'the reduction in tonnage rates in those departments in the mills where the improvements have been made', which 'enable the workingmen to increase the output and consequently their earnings'. In the George Mason University copy (historymatters.gmu.edu/d/5349, search extract) he adds that the company asked no reduction where the output 'had not been greatly increased by reason of our expensive improvements since the scale of 1889'."
+    },
+    {
+     "claim": "Wrong: rival mills had newer machines than his",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/42589/42589-h/42589-h.htm",
+     "note": "He told the committee of Congress that Homestead's RATES were higher than at any other mill (Burgoyne, Homestead, 1893), never that its machines were older: he boasted of the improvements."
+    },
+    {
+     "claim": "Wrong: the men had let too much steel spoil",
+     "result": "ok",
+     "source": "https://battleofhomestead.org/?p=9926",
+     "note": "Not in the interview, the EBSCO analysis or Burgoyne's account of his testimony."
+    },
+    {
+     "claim": "Wrong: the men worked shorter days than others",
+     "result": "uncertain",
+     "source": "https://www.encyclopedia.com/history/united-states-and-canada/us-history/homestead-strike",
+     "note": "No source found has Frick give this reason, but the thing itself was partly true: skilled men at Homestead worked eight-hour turns while most mills worked twelve ('the average workday rose from eight to twelve hours' in the ten years after the strike). A reader who knows this can defend the choice, and the committee's printed record could not be opened to rule it out. Fix, swap in: 'The men had made less steel than before'. It is false by his own words, since he said that the output had risen."
+    },
+    {
+     "claim": "Carnegie away in Scotland; Frick ran the mill and meant to end the union there",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/carnegie-strike-homestead-mill/",
+     "note": "'I will never recognize the Union, never, never!' (as PBS quotes him)."
+    },
+    {
+     "claim": "Lower pay per ton for some of the men; the gates locked",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/analysis-fricks-fracas-henry-frick-makes-his-case",
+     "note": "He said about 325 of 3,800 men. Locked out June 28 and 29."
+    },
+    {
+     "claim": "Three hundred Pinkerton guards on barges; hours of shooting; about ten dead",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Homestead_strike",
+     "note": "About 300 men, July 6, about 12 hours. Usual count seven strikers and three guards; others run from 9 to 16, so 'about ten' and 'by the usual count' should stay."
+    },
+    {
+     "claim": "Context: steel was selling for less",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/carnegie-strike-homestead-mill/",
+     "note": "From $35 to $22 a ton. Newspapers of July 1892 have Frick give the fall in the price of blooms, billets and slabs as a reason, so it must never become a wrong choice."
+    },
+    {
+     "claim": "Context: the union's leaders would give way on most things but not on ending the union",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/carnegie-strike-homestead-mill/",
+     "note": ""
+    },
+    {
+     "claim": "Context: no one knows who fired first; a crowd beat the guards after they gave up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Homestead_strike",
+     "note": ""
+    },
+    {
+     "claim": "Context: about 8,500 militiamen; the union gave up in November",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Homestead_strike",
+     "note": "About 8,500 under General Snowden; the vote of November 20 was 101 to 91."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: KEY 'Militiamen sent by the governor' opened the mill to Frick again",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/carnegie-strike-homestead-mill/",
+     "note": "'the state militia took over the plant' and 'Within 20 minutes, the guardsmen had secured the mill'."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: wrong choices: soldiers sent by the president; marshals sent by a federal judge; more guards sent by the Pinkertons",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/carnegie-strike-homestead-mill/",
+     "note": "None is in PBS, Wikipedia or Grokipedia. Sheriff McCleary's 11 deputies were sent to the mill on or about July 4 and were put on a boat back to Pittsburgh (Wikipedia), so the sheriff's men are too near to be a wrong choice."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: Governor Robert Pattison; 1,700 new men at work by the middle of August",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/carnegie-strike-homestead-mill/",
+     "note": "The 1,700 is PBS's. Governor Robert E. Pattison is named in https://en.wikipedia.org/wiki/Homestead_strike."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: context on Pullman, Debs and Cleveland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pullman_Strike",
+     "note": "See the Pullman question's checks."
+    }
+   ]
+  },
+  "c32860df6b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the law was chiefly meant to stop companies joining to control a trade",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/158/564",
+     "note": "In re Debs (1895): 'the act of July 2, 1890 ... upon which the circuit court relied mainly to sustain its jurisdiction'. That is the Sherman Act; the order came on July 2, 1894, four years later to the day."
+    },
+    {
+     "claim": "Wrong: unions holding up the mail; companies cutting pay without warning; crowds damaging railroad property",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/158/564",
+     "note": "The act of 1890 deals with contracts, trusts and conspiracies in restraint of trade. The mails were part of the government's case and of the Supreme Court's own grounds, not the aim of that law, so 'chiefly meant to stop' must stay."
+    },
+    {
+     "claim": "Pay cut by about a quarter, rents left alone",
+     "result": "ok",
+     "source": "https://museum.state.il.us/exhibits/athome/1850/voices/curtis/strike.htm",
+     "note": "The Strike Commission: cuts 'averaged about 25 per cent' between September 1893 and May 1894."
+    },
+    {
+     "claim": "Struck in May 1894; Debs's union would not handle trains with Pullman cars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pullman_Strike",
+     "note": "May 11; the boycott from June 26."
+    },
+    {
+     "claim": "A federal court ordered him to stop, and Cleveland sent soldiers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pullman_Strike",
+     "note": "Order July 2, soldiers July 3. Cleveland's reasons: the mail and trade between the states."
+    },
+    {
+     "claim": "Context: Debs went to jail for six months for disobeying the order",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pullman_Strike",
+     "note": "The others had three months."
+    },
+    {
+     "claim": "Context: Pullman took orders at a loss and held rents to be a separate matter",
+     "result": "ok",
+     "source": "https://museum.state.il.us/exhibits/athome/1850/voices/curtis/strike.htm",
+     "note": "'at prices which averaged less than shop cost'; 'Wages and rents were to it separate matters.'"
+    },
+    {
+     "claim": "Context: rents 20 to 25 percent above those nearby",
+     "result": "ok",
+     "source": "https://museum.state.il.us/exhibits/athome/1850/voices/curtis/strike.htm",
+     "note": "For similar rooms, with the looks and the drains of the town left out of the comparison."
+    },
+    {
+     "claim": "Context: Debs told his members to commit no violence; rioters burned railroad cars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pullman_Strike",
+     "note": "'Commit no violence.'"
+    },
+    {
+     "claim": "Context: at least 12 people shot dead around Chicago",
+     "result": "ok",
+     "source": "https://museum.state.il.us/exhibits/athome/1850/voices/curtis/crime.htm",
+     "note": "The Commission: 'Number shot and fatally wounded', 12. Counts for the whole country run from 30 to 70."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: R1 MENDED: Guiteau, Garfield, Arthur; KEY 'The Pendleton Act'; the Dawes, Sherman and Interstate Commerce Acts wrong",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/pendleton-act",
+     "note": "Approved January 16, 1883. The Dawes Act and the Interstate Commerce Act are of 1887 and the Sherman Act of 1890, and none gives jobs by a test. As mended it no longer has the unsafe wrong choice of R1."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: Senator George Pendleton of Ohio; about one job in ten, about four in ten by the late 1890s; no forced gifts to a party",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pendleton_Civil_Service_Reform_Act",
+     "note": "Ohio: https://en.wikipedia.org/wiki/George_H._Pendleton. The ban on 'assessments': Wikipedia on the act."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: Hayes put Arthur out of the New York Custom House in 1878; his signing surprised the reformers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chester_A._Arthur",
+     "note": "July 1878. 'came as a surprise to reformers who held a negative opinion of Arthur'; Grokipedia agrees."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: Guiteau hoped to be a consul in Paris and was hanged in June 1882",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charles_J._Guiteau",
+     "note": "He asked for Paris and also for Vienna; hanged June 30, 1882."
+    }
+   ]
+  },
+  "18d856b8fc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: working men should win the lowest wage without a law",
+     "result": "ok",
+     "source": "https://gompers.umd.edu/quotes.htm",
+     "note": "The Samuel Gompers Papers, University of Maryland, print it from the letter to Maud Younger of May 17, 1912: 'We want a minimum wage established, but we want it established by the solidarity of the working men themselves'; and 'We must not, we cannot, depend upon legislative enactments to set wage standards.' This is the papers' own project, better than the blog."
+    },
+    {
+     "claim": "Wrong: Congress should pass it within the year; employers should offer it without a law; strike until it passed",
+     "result": "ok",
+     "source": "https://gompers.umd.edu/quotes.htm",
+     "note": "He wanted no law on it for working men, and looked to the unions and not to the employers' goodwill."
+    },
+    {
+     "claim": "Cigar maker born in London; led the federation for nearly forty years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Samuel_Gompers",
+     "note": "1886 to 1924 but for 1895."
+    },
+    {
+     "claim": "'We do want more', 1890",
+     "result": "ok",
+     "source": "https://gompers.umd.edu/quotes.htm",
+     "note": "Louisville Courier-Journal, May 2, 1890."
+    },
+    {
+     "claim": "Told the socialists that they were wrong",
+     "result": "ok",
+     "source": "https://gompers.umd.edu/quotes.htm",
+     "note": "November 1903: 'Economically you are unsound; socially, you are wrong; industrially, you are an impossibility.'"
+    },
+    {
+     "claim": "Maud Younger had led a waitresses' union in San Francisco",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maud_Younger",
+     "note": "President of Waitresses' Union Local 48."
+    },
+    {
+     "claim": "Context: he warned that lawmakers who could set wages could pass laws that hurt workers",
+     "result": "ok",
+     "source": "https://www.dailykos.com/stories/2008/8/25/574779/-",
+     "note": "The blog copies it from a printed book (it links to Google Books, id 5IYsQ_8fSIoC, p. 382): 'by the same process of reasoning, there may be other laws placed upon the stature books that will be extremely detrimental to working people.' No second copy was found, and the blog gives no date: keep it as a paraphrase, with no quotation marks, and do not date it to May 17. His letter to Gertrude McCarthy of December 15, 1913 takes the same stand (snaccooperative.org, search extract)."
+    },
+    {
+     "claim": "Context: he supported laws on child labor and on hours for government workers",
+     "result": "ok",
+     "source": "https://gompers.umd.edu/AFL%20EC%20Legislation%201912.htm",
+     "note": "He pressed for the eight-hour law on government work and wrote 'we do not ask' for it in private employment; to Indiana's legislature in 1911, 'The children must be protected' (quotes page)."
+    }
+   ]
+  },
+  "4e6a6a3b3f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he measured a child by the buttons on his vest",
+     "result": "ok",
+     "source": "https://vnews.com/2018/09/05/the-searing-photos-that-helped-end-child-labor-in-america-19896915/",
+     "note": "He could measure children discreetly against the 'buttons on his vest', and judged their ages from it. Hyperallergic says the buttons of his jacket (search extract). Both agree on the buttons."
+    },
+    {
+     "claim": "Wrong: rows of bricks; marks on the camera's legs; notches on a walking stick",
+     "result": "ok",
+     "source": "https://vnews.com/2018/09/05/the-searing-photos-that-helped-end-child-labor-in-america-19896915/",
+     "note": "No source found gives any of these."
+    },
+    {
+     "claim": "About 1.75 million children between 10 and 15 at work in 1900",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lewis_Hine",
+     "note": ""
+    },
+    {
+     "claim": "A schoolteacher; photographed for the National Child Labor Committee from 1908",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lewis_Hine",
+     "note": "He left teaching for it in 1908, so 'who had been a schoolteacher' is a shade better."
+    },
+    {
+     "claim": "Came as a fire inspector or a Bible salesman; wrote notes with a hand hidden in his pocket",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/hine-photos",
+     "note": "The National Archives: he 'scribbled his notes with his hand hidden inside his pocket'. The two disguises: Wikipedia and Grokipedia."
+    },
+    {
+     "claim": "Caption: 'Sadie Pfeifer, 48 inches high'",
+     "result": "ok",
+     "source": "https://history.iowa.gov/history/education/educator-resources/primary-source-sets/industrial-revolution/sadie-pfeifer-child",
+     "note": "'Sadie Pfeifer, 48 inches high, has worked half a year', November 30, 1908, Lancaster, South Carolina (Library of Congress)."
+    },
+    {
+     "claim": "Context: more than 5,000 pictures",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lewis_Hine",
+     "note": ""
+    },
+    {
+     "claim": "Context: law of 1916, struck down two years later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lewis_Hine",
+     "note": "The Keating-Owen Act, September 1, 1916; the Supreme Court, 1918."
+    }
+   ]
+  },
+  "0e2311a218": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the jury had to be sure that both men knew the door was locked",
+     "result": "ok",
+     "source": "https://famous-trials.com/trianglefire/979-trianglenyt1228",
+     "note": "The charge as printed in the New York Times, December 28, 1911: 'it is proper for me to charge that they must have had personal knowledge of the fact that it was locked.' Encyclopedia.com prints the rest: 'it is not sufficient that the evidence should establish that the door was locked'."
+    },
+    {
+     "claim": "Wrong: meant to do harm; locked it themselves; been warned of fire",
+     "result": "ok",
+     "source": "https://famous-trials.com/trianglefire/979-trianglenyt1228",
+     "note": "He asked for three things: the door locked, both men knowing it, and the locked door as the cause of Margaret Schwartz's death. None of the wrong choices is among them. The third must never become a wrong choice."
+    },
+    {
+     "claim": "March 25, 1911; 146 dead, most of them young immigrant women",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire",
+     "note": "123 women and girls and 23 men."
+    },
+    {
+     "claim": "Ladders reached only the sixth floor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Triangle_Shirtwaist_Factory_fire",
+     "note": "Wikipedia says the sixth in one place and the seventh in another; the sixth is the usual figure."
+    },
+    {
+     "claim": "Workers on the ninth found a door locked",
+     "result": "ok",
+     "source": "https://trianglefire.ilr.cornell.edu/story/investigationTrial.html",
+     "note": "The survivors' testimony; the owners denied it."
+    },
+    {
+     "claim": "Frances Perkins saw the fire and went on to work for safety laws",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frances_Perkins",
+     "note": ""
+    },
+    {
+     "claim": "Max Blanck and Isaac Harris tried for manslaughter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Triangle_Shirtwaist_Factory_fire",
+     "note": ""
+    },
+    {
+     "claim": "Context quote: 'it will be your duty to acquit the defendants'; both let go",
+     "result": "ok",
+     "source": "https://abajournal.com/magazine/article/december_27_1911_owners_acquitted_in_triangle_fire",
+     "note": "Acquitted December 27, 1911."
+    },
+    {
+     "claim": "Context: $75 for each life; Blanck fined $20 in 1913 for locking a door",
+     "result": "ok",
+     "source": "https://trianglefire.ilr.cornell.edu/story/investigationTrial.html",
+     "note": "Suits settled March 11, 1914; the fine followed a charge of August 1913."
+    },
+    {
+     "claim": "Context: more than thirty safety laws; Perkins led inspections for the state",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Triangle_Shirtwaist_Factory_fire",
+     "note": "36 by Grokipedia, 38 by Wikipedia. She was the state commission's chief investigator."
+    },
+    {
+     "claim": "JUDGE'S NEW WORDS: an expert on fires urged fire drills in 1909, and a letter offering help was never answered",
+     "result": "ok",
+     "source": "https://trianglefire.ilr.cornell.edu/primary/testimonials/tf_warnings.html",
+     "note": "P. J. McKeon urged the drills; H. F. J. Porter wrote on June 19, 1909, and 'never received a reply to his letter'. Two men: the judge's sentence keeps them apart well enough."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The verdicts are on the DRAFT. judge.json came in at the end, and every new claim and wrong choice that it marks is checked under its question as JUDGE'S NEW WORDS: all clear but two, the solder story (one page only; the gasoline is safer) and who pressed for the law of 1890 (add the farmers). R1 as the judge mended it is checked under Pullman and is clear. R2 as the judge would mend it: the strike won nothing on pay ('without any reversal of the prior wage reductions', grokipedia.com/page/Great_Railroad_Strike_of_1877), but a settlement at Cleveland in August 1877 gave some old pay back, so ask it of the Baltimore and Ohio's men only; no source has a ten-hour day or a law on notice. RESERVE R1 (Garfield, the Pendleton Act, Arthur): AS DRAFTED, usable with ONE SWAP. Stem ok: Guiteau believed he was owed a consul's post for a speech he wrote for Garfield, was refused, shot him on July 2, 1881; Garfield died September 19 (grokipedia.com/page/Assassination_of_James_A._Garfield); Congress passed the act in December 1882 and January 1883 and Arthur signed it on January 16, 1883; it covered about one job in ten (archives.gov/milestone-documents/pendleton-act). Key ok: Arthur ran the New York Custom House as Collector of the Port from 1871 until President Hayes removed him in July 1878, with about a thousand jobs handed out by the party (Grokipedia and Wikipedia, Chester_A._Arthur). The surprise IS sourced: his stand 'surprised reformers who had anticipated continued spoilsmanship' (Grokipedia) and his signing 'came as a surprise to reformers who held a negative opinion of Arthur as a Stalwart and product of Conkling's organization' (Wikipedia). Wrong choices: 'He had once failed a test for a job' ok (no source has it). 'He had given Guiteau his first job' ok (Guiteau clerked in a Chicago law firm; no post came from Arthur). 'He had spoken against it in Congress' is UNSAFE: he never sat in Congress, but his first annual message to Congress (December 6, 1881) set out doubts about examinations before promising his 'earnest support', and the American Presidency Project says that he had opposed reform. Swap in 'He had been Guiteau's own lawyer' (false: Arthur was a lawyer, but never his). F53's date for his removal is Hayes, 1878; one Grokipedia page says 1879. FOR THE CARD: Mises's sentence is from an article of August 1963, not a book. The real-pay series is most likely Lebergott's, though Wikipedia credits Long. F13's fall in steel rails, $58 to $32, is about 45 percent, not the 53 that Reason prints. Not confirmed: any sentence of Sherman's speech of March 21, 1890, and Frick's own testimony in the committee's printed record. DiLorenzo's article is behind a paywall, so his trade-by-trade figures (steel 258, zinc 156, coal 153, rails 142, petroleum 79, sugar 75) were not confirmed: F12 cites the PDF at cdn.mises.org for them, and that PDF, read in full, does not hold them. Leave them off the card."
+}
