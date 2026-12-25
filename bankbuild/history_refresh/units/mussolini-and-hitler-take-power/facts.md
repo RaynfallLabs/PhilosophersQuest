@@ -168,3 +168,7 @@ Eleven questions in final.json. Lines F2, F10, F14, F22, F27, F37, F39, F46, F48
 
 ### For the card, by the lead's rulings
 - F67. EVERY OTHER PARTY IN GERMANY WAS GONE WITHIN SIX MONTHS of Hitler's becoming chancellor (January 30, 1933). His government shut out and jailed the Communists from March; it banned the Social Democrats on June 22; and it frightened the rest into dissolving themselves: the German National People's Party, Hitler's own partner in the government, on June 27, the State Party on June 28, the Catholic Centre Party on July 3 (some pages say July 5), the Bavarian People's Party and the German People's Party on July 4. A law of July 14, 1933, said: "The only political party in Germany is the National Socialist German Workers' Party." To keep up or start another was a crime with up to three years in prison. https://en.wikipedia.org/wiki/Law_Against_the_Formation_of_Parties ; https://encyclopedia.ushmm.org/content/en/article/law-against-the-founding-of-new-parties
+
+## LEAD ENTRIES, after the re-check (these override the lines above)
+- F-LEAD-1. THE GHETTOS. The first, at Piotrkow in October 1939, was an open one, marked by signs and with no wall. Lodz was closed off in the spring of 1940, and Warsaw's brick wall was closed in November 1940. So: "walled districts in occupied Poland from 1940".
+- F-LEAD-2. THE JEWISH VETERANS. In 1933 Hindenburg made Hitler let Jewish veterans of the war keep their government posts. The decree of November 14, 1935 retired every Jewish official by December 31, the veterans too.
