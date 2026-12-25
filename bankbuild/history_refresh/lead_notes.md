@@ -248,3 +248,15 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   Castillon, the flagellants and John Ball (his rhyme as the chronicler's).
 - `the-aztec-and-the-inca`: take the judge's one rewrite and add the Inca stones as a tenth. The girl
   of Llullaillaco and the runners go on the card.
+- `the-reformation-and-the-wars-of-religion`: take the judge's three rewrites and add the Peace of
+  Augsburg as an eleventh, with 1648 in its context. If the treaty's article on selling up and leaving
+  cannot be sourced, use the Jesuits' schools (R3) in its place. Luther's words on the Jews (1523 and
+  1543) stay in the peasants' context and go on the card, with the witch trials in one sentence.
+- `tudor-england`: take the judge's four rewrites and the fact-check's fixes, and add July 1540 as a
+  tenth, worded as the judge mended it ("burned as heretics", no trial). Tilbury, Lady Jane Grey and
+  Edward VI go on the card.
+- `the-voyages`: take the judge's four rewrites and the fact-check's fixes, and add Balboa as a ninth,
+  worded as the judge mended it. No tenth (Tier 3 is already over its writing target): Magellan's claim,
+  the gifts at Calicut, the astrolabe, and gold, souls and an ally go on the card, each sourced first.
+  Da Gama's own reason is keyed only with Cabral's guns in the context and Lopes's judgment in the stem,
+  so that it never stands as an excuse.

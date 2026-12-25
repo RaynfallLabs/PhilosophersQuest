@@ -1,0 +1,472 @@
+{
+ "unit": "the-voyages",
+ "questions": {
+  "8f0497c67e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "STEM: 'It is the oldest globe that survives'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Celestial_globe",
+     "note": "Not as stated. Globes of the sky are far older: the Farnese Atlas (2nd century AD) and an Arab globe made in Valencia about 1080. Behaim's is the oldest surviving globe of the EARTH ('oldest extant terrestrial globe', Grokipedia and Wikipedia, Erdapfel). FIX: 'It is the oldest globe of the Earth that survives.'"
+    },
+    {
+     "claim": "KEY: the note gives the cuts of merchants and rulers on the way as the reason",
+     "result": "ok",
+     "source": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0103/ocr",
+     "note": "Ravenstein's translation: spices 'pass through several hands' before they reach Europe; customs duties and merchants' profits are 'levied twelve times upon the spices'. The next page: 'it need not be wondered that they are worth with us as much as gold'."
+    },
+    {
+     "claim": "The spices are worth as much as gold, and nobody should wonder",
+     "result": "ok",
+     "source": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0104/ocr",
+     "note": ""
+    },
+    {
+     "claim": "Behaim had lived in Portugal; the globe was made for Nuremberg in 1492",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Martin_Behaim",
+     "note": "Moved to Lisbon in 1484, back in Nuremberg in 1490; globe 1492. Grokipedia (Erdapfel) agrees, with a building span of 1491 to 1493."
+    },
+    {
+     "claim": "WRONG CHOICES: storms; one small island; rot on the road",
+     "result": "ok",
+     "source": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0103/ocr",
+     "note": "None is in the note. It even says that very great quantities must grow in the East, against the one small island."
+    },
+    {
+     "claim": "CONTEXT: twelve steps, from Java by Cairo and Venice to Germany, France and England; about one pound in ten each time",
+     "result": "ok",
+     "source": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0103/ocr",
+     "note": "Steps read one by one: Java, Ceylon, Aurea Chersonesus, Taprobana, Aden, Cairo, Venice, Germans, Frankfurt and Bruges, England and France, retail traders, users. 'one pound out of every ten'."
+    }
+   ]
+  },
+  "3619a1aa39": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: three-cornered (lateen) sails let the caravel work against the wind",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caravel",
+     "note": "Triangular lateen sails on two or three masts, close-hauled sailing and tacking. Wikipedia (Caravel) agrees: noted for its ability to sail upwind."
+    },
+    {
+     "claim": "Coming home was the hard part, with the wind in their faces",
+     "result": "ok",
+     "source": "https://brewminate.com/prince-henry-the-navigator-and-the-beginning-of-the-portuguese-slave-trade/",
+     "note": "READ IN FULL TEXT this time, not in an extract (it reprints World History Encyclopedia, which refused the fetch): ships had to 'make it back to Europe against the prevailing north winds and unfavourable currents'. A second page read: https://encyclopedia.com/history/news-wires-white-papers-and-books/exploring-atlantic-portuguese-and-spanish-voyages-columbus (easy down the coast; the same way back was 'nearly impossible' because of the northeast trade winds)."
+    },
+    {
+     "claim": "The caravel could work its way home against the wind",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prince_Henry_the_Navigator",
+     "note": "'capable of beating against headwinds'. True but not the whole of it: captains also learned to swing far out to the northwest for a kinder wind (Wikipedia, Prince_Henry_the_Navigator). Worth one line on the card; the stem need not change."
+    },
+    {
+     "claim": "Taken up in Prince Henry's time; small and light",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator",
+     "note": "'a new, lighter ship' developed under his direction."
+    },
+    {
+     "claim": "WRONG CHOICE: long rows of oars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Caravel",
+     "note": "The caravel was made for sail alone, unlike the oared galleys."
+    },
+    {
+     "claim": "WRONG CHOICE: big square sails",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caravel",
+     "note": "Some later caravels, and Columbus's Nina, carried square sails, but for running before the wind, never to beat against it. Still false."
+    },
+    {
+     "claim": "WRONG CHOICE: a heavy iron keel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caravel",
+     "note": "No source gives the ship one."
+    },
+    {
+     "claim": "CONTEXT: Mediterranean sailors, Arabs among them, had used the sail for hundreds of years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lateen",
+     "note": "In the Mediterranean from the 2nd century AD, common by the 5th; Arab sailors took it up later. The wording claims no Arab invention, which is right."
+    },
+    {
+     "claim": "CONTEXT: many ships before it relied on rowers or on one square sail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Caravel",
+     "note": "Oars, fixed sails or both; the square-rigged barca was the usual ship. Portuguese_nautical_science: only one mast."
+    }
+   ]
+  },
+  "f9ab6865ed": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Bartolomeu Dias rounded the foot of Africa in 1488 without seeing it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias",
+     "note": "He first saw the Cape in May 1488, on the way home."
+    },
+    {
+     "claim": "Lost sight of the coast; a storm for thirteen days; east, no land; then north",
+     "result": "ok",
+     "source": "https://www.newadvent.org/cathen/04775b.htm",
+     "note": "'driven by a violent storm, which lasted thirteen days'; then east, and when no land appeared, north. Encyclopedia.com (Bartolomeu Dias de Novais) also has 13 days with no land in sight. Barros is the chief source for the voyage; I could not open his own text, so 'a chronicler wrote' rests on these. Some historians doubt the storm, and the stem's 'a chronicler wrote' covers that."
+    },
+    {
+     "claim": "Land again in February 1488",
+     "result": "ok",
+     "source": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0035/ocr",
+     "note": "February 3, 1488 (Ravenstein, Grokipedia, History.com); Wikipedia has February 4. 'February 1488' is safe."
+    },
+    {
+     "claim": "Twelve years later a storm near the same cape sank his ship, and he was lost",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias",
+     "note": "May 1500; four ships lost. WORDING ONLY: the stem has named no cape yet ('the foot of Africa'), so 'the same cape' points at nothing. Better: 'a storm near the same place sank his ship'."
+    },
+    {
+     "claim": "WRONG CHOICE: Diogo Cao",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diogo_C%C3%A3o",
+     "note": "Never passed Cape Cross; died about 1486."
+    },
+    {
+     "claim": "WRONG CHOICES: da Gama, Cabral",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+     "note": "Da Gama rounded it in 1497. Cabral led the fleet of 1500 and got home."
+    },
+    {
+     "claim": "CONTEXT: he wanted to go on; his officers would not",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias",
+     "note": "The officers 'unanimously favored returning'."
+    },
+    {
+     "claim": "CONTEXT: Cape of Storms, changed by John II to Good Hope, told as a tradition",
+     "result": "ok",
+     "source": "https://www.newadvent.org/cathen/04775b.htm",
+     "note": "From Barros. Encyclopedia.com cites a contemporary who says that Dias himself gave the name Good Hope, so 'It is told' is needed and is there."
+    },
+    {
+     "claim": "CONTEXT: Cao had come as far as the desert coast of today's Namibia a few years before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diogo_C%C3%A3o",
+     "note": "Cape Cross; the stone is dated 1485."
+    }
+   ]
+  },
+  "1340d2db8a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he took al-Farghani's miles for Italian miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "He did not see that the figure was in the longer Arabic mile, 'not the shorter Roman or Italian mile'. IEEE Spectrum and Wikipedia (Alfraganus) agree. (Grokipedia's Al-Farghani page has the two miles the wrong way round; its Christopher_Columbus page has it right.)"
+    },
+    {
+     "claim": "He reckoned about 2,800 miles from the Canaries to Japan: WHICH miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "2,400 NAUTICAL miles = 4,400 km = 2,760 ordinary (statute) miles, given there as 2,800. A second source, https://press-files.anu.edu.au/downloads/press/p66561/html/ch01s02.html : 4,445 km, 'well under a quarter of the true distance'. Grokipedia has 2,400 nautical miles, and in another place '2,400 leagues', which is its own slip."
+    },
+    {
+     "claim": "By that road it is about 12,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "10,600 nautical = 12,200 ordinary miles. My own sum west along latitude 28: 10,700 to 11,300 nautical, 12,400 to 13,000 ordinary miles, by where in Japan one lands. Both figures in the stem are in ordinary miles, so they may stand side by side."
+    },
+    {
+     "claim": "An Earth a quarter too small",
+     "result": "ok",
+     "source": "https://spectrum.ieee.org/columbuss-geographical-miscalculations",
+     "note": "'an error of 25 percent'. My sum: 56 2/3 x 360 = 20,400 miles; at 1,480 m each, 30,190 km against 40,008, or 75 percent."
+    },
+    {
+     "claim": "Al-Farghani, an astronomer in Baghdad in the 800s, gave the miles in one degree; the number was good",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Al-Farghani",
+     "note": "56 2/3 Arabic miles, from al-Mamun's survey. The length of the Arabic mile is disputed (1,800 to 2,160 m), which puts a degree at 102 to 122 km against the true 111."
+    },
+    {
+     "claim": "WRONG CHOICE: he left the unknown oceans out of his sum",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "False here: miles in a degree times 360 gives the whole circle, oceans and all. The hidden ocean and continent spoiled his idea of what lay on the way, not the size he gave the Earth."
+    },
+    {
+     "claim": "WRONG CHOICE: he counted 300 degrees, not 360",
+     "result": "ok",
+     "source": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0025/ocr",
+     "note": "False: 56 2/3 miles gave 20,400 miles around, which is 360 degrees. 300 would also make the Earth a sixth too small, not a quarter."
+    },
+    {
+     "claim": "WRONG CHOICE: he measured at Baghdad, not at the equator",
+     "result": "ok",
+     "source": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0025/ocr",
+     "note": "False: Columbus was never at Baghdad. (A note in his book claims a measurement of his own that bore the number out; it was not made there.) The caliph's men measured on the plains of Iraq or Syria, and their number was good."
+    },
+    {
+     "claim": "CONTEXT: Arab miles were far longer than the miles of Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alfraganus",
+     "note": "7,091 feet against 4,856; on the lowest estimate 1,800 m against 1,480."
+    },
+    {
+     "claim": "CONTEXT: he believed writers who stretched Asia much too far east",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "Marinus of Tyre: 225 degrees of land."
+    },
+    {
+     "claim": "CONTEXT: the king of Portugal's experts judged that Japan was much farther, and they were right",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+     "note": "Rejected, correctly, since his figure was only a quarter of the true one; Grokipedia agrees. (Barros, writing later, says only that they thought his words were 'founded on imagination'.)"
+    }
+   ]
+  },
+  "81c6f25b52": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Brazil lay on Portugal's side of the line agreed in 1494",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+     "note": "The easternmost part of Brazil fell to Portugal. Grokipedia agrees; on Pinzon's page, Castile 'could make no claim'."
+    },
+    {
+     "claim": "Pinzon, sailing for Spain, reached the coast before Cabral, early in 1500",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vicente_Y%C3%A1%C3%B1ez_Pinz%C3%B3n",
+     "note": "January 26, 1500; Wikipedia (Cabral) has him there between January and March. A visit by Duarte Pacheco Pereira in 1498 'has since been dismissed'. SAFER WORDING, not a must: 'had reached its coast before him', since who was the very first is still argued."
+    },
+    {
+     "claim": "Cabral, on his way to India, came upon it that April and claimed it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+     "note": "April 22, 1500. The stem rightly does not say that it was an accident."
+    },
+    {
+     "claim": "Brazil speaks Portuguese, most of its neighbors Spanish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Languages_of_South_America",
+     "note": "Seven of ten: Argentina, Bolivia, Colombia, Paraguay, Peru, Uruguay, Venezuela."
+    },
+    {
+     "claim": "WRONG CHOICE: Portugal had bought it from Spain for gold",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treaty_of_Tordesillas",
+     "note": "The payment (350,000 ducats, 1529) was for the Moluccas, not Brazil."
+    },
+    {
+     "claim": "WRONG CHOICE: a wedding gift to Portugal's king",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral",
+     "note": "No source has such a gift."
+    },
+    {
+     "claim": "WRONG CHOICE: Spain had traded it for islands in Asia",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(13_January_1750)",
+     "note": "False for the land of 1500. A distant neighbor: in the treaty of 1750 Portugal recognized Spain's claim to the Philippines, and Spain accepted Brazil's growth westward. That is 250 years later and about the inland west, and no source I read calls it a trade. If the lead wants no such echo: 'The pope had sold it to Portugal's king'."
+    },
+    {
+     "claim": "CONTEXT: signed 1494; west to Spain, east to Portugal; the people there not asked",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Treaty_of_Tordesillas",
+     "note": "June 7, 1494; 'without consultation or recognition of native land rights'."
+    },
+    {
+     "claim": "CONTEXT: Francis I is said to have asked to see the clause in Adam's will",
+     "result": "ok",
+     "source": "https://shc.stanford.edu/arcade/publications/rofl/issues/volume-5-issue-3/islands-ocean-sea-requerimiento-and-european",
+     "note": "Told of him to the Spanish ambassador; Wikipedia (Treaty_of_Tordesillas) has it too. No first-hand source found, so 'is said to' must stay."
+    }
+   ]
+  },
+  "e245f23f66": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "CONTEXT: 'Accounts put the number aboard at anything from about 240 to more than 400'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "The wrong thing is counted, and it softens the toll. Lopes's 240 is MEN ONLY, 'not counting women and children'. The page's note 86: Bergamo and an unnamed Portuguese sailor, 200 men; Lopes, 240 men, besides women and children; Barros, 270 fighting men, many women and 50 children; Castanheda, 300 men, with many women and children besides; the Flemish sailor, 380 men, many women and children (his words read at https://archive.org/stream/calcoendutchnarr00berjuoft/calcoendutchnarr00berjuoft_djvu.txt); Gois, more than 300 in all; Correia, 700. FIX: 'Lopes counted 240 men, besides the women and children. Other accounts run from 200 men to 380, and one chronicler wrote of 700 dead.'"
+    },
+    {
+     "claim": "STEM: 'about 300 men, women and children aboard'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "Inside the range (Gois: more than 300; the page says that estimates of the dead 'hover around 300'), but at its low end: Lopes's 240 men and the women and children besides already come to 300 or more. BETTER, with the fix above: 'with 300 people or more aboard, men, women and children'."
+    },
+    {
+     "claim": "KEY: the man who wrote that he would never forget that day was a clerk in the Portuguese fleet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thom%C3%A9_Lopes",
+     "note": "Thome Lopes, a clerk (escrivao) from Porto, on a ship in Estevao da Gama's squadron; an eyewitness. The words: he would 'never forget for the rest of my days' (4th Armada page); a day he remembers 'every day of my life' (his own page). His Portuguese text is lost, and we have it through the Italian of 1550."
+    },
+    {
+     "claim": "WRONG CHOICES: a pilgrim who swam ashore; an envoy of the sultan of Egypt; a merchant of Calicut",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "The eyewitness accounts listed (Lopes, Bergamo, the Flemish sailor, an unnamed Portuguese sailor) all come from the fleet. Wikipedia (Vasco_da_Gama) puts an Egyptian ambassador aboard, but he was burned with the others and wrote nothing."
+    },
+    {
+     "claim": "Da Gama came back in 1502 with warships and stopped a ship bringing pilgrims home from Mecca",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "Seen September 29, burned about October 3, 1502; a fleet of 20 ships. The chronicles disagree on whether the pilgrims were going or coming; Lopes and most have them coming home."
+    },
+    {
+     "claim": "They offered their riches for their lives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+     "note": "Wealth enough to 'ransom all the Christian slaves in the Kingdom of Fez and much more'."
+    },
+    {
+     "claim": "He had the ship robbed and then burned with the people in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "Plundered, the passengers shut in the hold, then burned."
+    },
+    {
+     "claim": "CONTEXT: Lopes wrote that da Gama acted with great cruelty and without any mercy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "'with great cruelty and without any mercy whatsoever'."
+    },
+    {
+     "claim": "CONTEXT: da Gama called it vengeance for the Portuguese killed at Calicut two years before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "The killing was in December 1500."
+    },
+    {
+     "claim": "CONTEXT: some say that he kept twenty of the children to be raised as Christians",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/4th_Portuguese_India_Armada_(Gama,_1502)",
+     "note": "The Portuguese chroniclers and Bergamo; Lopes and the Flemish sailor do not say so."
+    }
+   ]
+  },
+  "f24f103cfa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Juan Sebastian Elcano",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Sebasti%C3%A1n_Elcano",
+     "note": ""
+    },
+    {
+     "claim": "A ship's master who joined the mutiny of 1520",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Sebasti%C3%A1n_Elcano",
+     "note": "Master of the Concepcion in most accounts; the pages differ on the ship and on master or boatswain. The stem names no ship, which is right."
+    },
+    {
+     "claim": "Magellan spared his life and kept him in chains for months",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano",
+     "note": "'five months in chains'. Wikipedia (Magellan_expedition): in chains for much of the winter, at hard labor. Grokipedia says only spared, pardoned and demoted."
+    },
+    {
+     "claim": "Brought one ship home, the first to sail around the world, two years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano",
+     "note": "September 6, 1522."
+    },
+    {
+     "claim": "QUOTATION: arms with a globe and 'You were the first to encircle me'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Juan_Sebasti%C3%A1n_Elcano",
+     "note": "Primus circumdedisti me. Pages put it as 'first encircled me' or 'first to circumnavigate me'; the stem's English is a fair translation."
+    },
+    {
+     "claim": "WRONG CHOICE: Juan de Cartagena; CONTEXT: he led the mutiny and was left on a small island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Magellan_expedition",
+     "note": "Marooned with a priest on August 11, 1520."
+    },
+    {
+     "claim": "WRONG CHOICE: Gonzalo Gomez de Espinosa; CONTEXT: stayed with the other ship, which the Portuguese captured",
+     "result": "ok",
+     "source": "https://es.wikipedia.org/wiki/Gonzalo_G%C3%B3mez_de_Espinosa",
+     "note": "He fought AGAINST the mutiny and was a prisoner until 1527. He too got a motto for his arms, in 1528; no page I could read gives its words. The mutiny and the one ship rule him out anyway."
+    },
+    {
+     "claim": "WRONG CHOICE: Antonio Pigafetta; CONTEXT: he kept the diary",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Antonio_Pigafetta",
+     "note": ""
+    },
+    {
+     "claim": "CONTEXT: from a small port on the Basque coast; his men chose him as captain of the Victoria",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano",
+     "note": "Getaria. The sailors put Carvalho out and elected Elcano in September 1521."
+    }
+   ]
+  },
+  "ab548c17fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: it was a day later than he had counted",
+     "result": "ok",
+     "source": "https://philippinediaryproject.com/1522/07/09/9th-of-july-1522/",
+     "note": "Thursday on the island, Wednesday aboard."
+    },
+    {
+     "claim": "Nearly home in July 1522; hunger; the Cape Verde Islands; rice",
+     "result": "ok",
+     "source": "https://philippinediaryproject.com/1522/07/09/9th-of-july-1522/",
+     "note": "Santiago, July 9 by the ship's count; two boatloads of rice."
+    },
+    {
+     "claim": "Pigafetta was more surprised than anyone",
+     "result": "ok",
+     "source": "https://historyweblog.com/2013/04/around-the-cape-of-good-hope",
+     "note": "'I was more surprised than the others', since he had written down every day."
+    },
+    {
+     "claim": "Away for almost three years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Magellan_expedition",
+     "note": "Sailed September 20, 1519."
+    },
+    {
+     "claim": "Victoria was one of Magellan's five ships",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Magellan_expedition",
+     "note": ""
+    },
+    {
+     "claim": "WRONG CHOICES: another ship round the world; the king dead; Spain and Portugal at war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Magellan_expedition",
+     "note": "None is so. Charles lived until 1558. (Manuel of Portugal had died in December 1521, but he sent no one: the stem's 'who had sent them' is what keeps this choice false, so keep those words.)"
+    },
+    {
+     "claim": "CONTEXT: following the sun west they had seen one sunrise fewer",
+     "result": "ok",
+     "source": "https://webspace.science.uu.nl/~gent0113/idl/idl_discovery.htm",
+     "note": "As Pigafetta was told, and as Contarini explained in Spain."
+    },
+    {
+     "claim": "CONTEXT: the Portuguese seized thirteen men, and the ship hurried on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Magellan_expedition",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Reserve R1 (the gifts at Calicut): OK. Stem and key are in the journal of the voyage (https://sourcebooks.web.fordham.edu/mod/1497degama.asp ; Ravenstein's text, https://www.gutenberg.org/files/46440/46440-h/46440-h.htm): Tuesday, May 29, 1498; striped cloth (lambel), four hoods, six hats, four strings of coral, six basins, sugar, oil, honey. The men who laughed were the king's Moorish factor and the bale (the head of his guards), so 'the king's officers' is right; they said that 'the poorest merchant from Mecca, or any other part of India, gave more', and that a gift should be in gold. The three wrong choices are false: a gift was expected, and neither guns nor gifts from Muslims alone come into it. Reserve R4 (Balboa): the key is right, but MEND THE STEM before use. (1) 'Who had really seen it?' lets two wrong choices in: Pizarro was with Balboa and saw it after him (https://grokipedia.com/page/Vasco_N%C3%BA%C3%B1ez_de_Balboa), and Cortes may have seen the Pacific himself years later (https://en.wikipedia.org/wiki/On_First_Looking_into_Chapman%27s_Homer). Ask 'Who was that captain?', and say that Keats 'put the wrong man on that hill'. (2) 'Four days later' holds only for a first sight on September 25 (Grokipedia, Wikipedia); some sources say 25 or 27, and all say that he waded in on September 29. Write 'Days later'. The rest is sourced: he went ahead of his men, the sword and the banner, the claim for Spain, first European to see it from America, Keats in October 1816. Ponce de Leon is false. R2 and R3 were not checked. Pages that refused the fetch: World History Encyclopedia, Britannica. Barros's own text was not read."
+}

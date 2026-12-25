@@ -229,13 +229,20 @@ the unit, and again as one who has:
 4. Is the fact one this grade meets, and is the core of the topic covered?
 5. Does the stem say who did it?
 **Write the check down (required).** End `facts.md` with a section
-`## Self-check`: one table row for each question, with (a) what a bright
-12-year-old who knows no history would guess from the stem alone, the key
-covered, and (b) which wrong choices the stem's own words rule out. If (a) is
-the key, or (b) lists two or more, rewrite the question before you hand in: put
-the guessable fact in the stem and key the surprising one from the context. The
-first unit written with this table had 8 of its 9 questions pass the judge; the
-two units judged beside it, written without it, had 7 of 21.
+`## Self-check`: one table row for each question, with
+(a) what a bright 12-year-old who knows no history would guess from the stem
+alone, the key covered;
+(b) which wrong choices the stem's own words rule out;
+(c) what the key has that no wrong choice has: a word it shares with the stem
+(a London merchant, the bishop of London), or a kind of its own (three friends
+of the queen and one enemy; three ways to stage a play and one fact about the
+actors; three things and one deed).
+If (a) is the key, (b) lists two or more, or (c) lists anything, rewrite the
+question before you hand in: put the guessable fact in the stem and key the
+surprising one from the context, or give the key a rival of its own kind.
+In Tier 3 the judge passed 74 of 145 questions (51%) written without this table
+and 24 of 36 (67%) in the first four units written with (a) and (b). About half
+of the twelve sent back failed on (c), so it was added.
 
 Fix what fails. Then re-run the gate.
 
