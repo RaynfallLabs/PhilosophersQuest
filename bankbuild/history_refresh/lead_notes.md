@@ -628,3 +628,31 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   many certificates are lost. Babyn Yar: 'the Soviet authorities'. For the judge: weigh Höfle's radio message
   (reserve 2, as mended: 'sent a count by radio') for the eleventh, since how the number is known is the unit's
   best answer to denial; and say whether any question is too full (the first carries two stories).
+
+## the-war-against-japan, after the judge
+Take the seven rewrites, each built on the fact-check's mends, and add OKINAWA (R1 as the judge wrote it) for the eleventh. Hoover stays the first substitute.
+- RABE: keyed on the Nazi Party badge. Read the diary line on a page that prints it, with its date (December 17, 1937). The stem says 'a German' and never that he was a Nazi. The soldiers' rapes stand in one plain clause with no number.
+- TSUJI: keyed on Japan's parliament. The date of his return and of the election need two pages. 'By his own account' stays with Imai.
+- MIDWAY: keyed on the false report about the fresh water plant. Look in the other banks (trivia first) for the same key; if one has it, put it in `twin` and say so.
+- THE LAW OF 1988: the four choices as the judge wrote them. The growers only if a page is found.
+- THE GASOLINE RULE: clear the three new wrong choices against Baruch's report, for a purpose that it names second is a second right answer. The order of cause stands: Roosevelt's government held prices down by order, and at those prices goods ran short.
+- THE EMPEROR'S MESSAGE: four true events of that year, and the stem asks which one THIS message gave. The message must be read whole. Stimson and Leahy each keep the reason with the line. No line weighs whether the bombs were needed.
+- OKINAWA: the key says 'the local language'. Clear English, the radio and the food. Never the leaflet.
+
+## the-holocaust, after the judge
+Take the four rewrites on the fact-check's mends, and add HOEFLE'S MESSAGE (R2) for the eleventh. The first substitute is the judge's question on who warned the Danes.
+- HOEFLE: 'codes' are not messages, and 'message' would echo the stem. So the stem says 'The count lay unnoticed until Stephen Tyas, a researcher, came upon it in 2000. Where was it?' and the key is 'Among German signals that Britain had decoded'. The stem never says how it was sent. Open Korherr's report for the total before the words 'the very same total' are printed; if the two differ by five, say 'almost the same total' and give both in the context.
+- BABYN YAR: the judge's three wrong choices. No choice ever touches the number of the dead.
+- THE WHITE ROSE: keyed on the students who cheered the caretaker. It needs a page beyond Wikipedia (a German archive, the White Rose foundation, a university page, a newspaper). If none can be had, keep the draft with the judge's Swedish papers, cleared first.
+- WALLENBERG: 'That he was helping it feed the city' is to be cleared against the Swedish inquiry.
+- 'A GREAT DAY': Szlama Winer must have reached Warsaw well before June 1942, by a page.
+- FOR THE CARD, sourced in facts.md: that thousands of clerks, policemen and railwaymen made the murder work, in one plain sentence; Elie Wiesel, Primo Levi, Le Chambon and Eichmann's trial, a clause each, as room allows.
+
+## the-iron-curtain, after the judge (the fact-check comes next)
+Take the four rewrites once the fact-check has cleared their new words. NO ELEVENTH unless one falls; then the 38th parallel as the judge mended it.
+- YALTA: keyed on Molotov's reason, that it would offend the Poles. CZECHOSLOVAKIA: keyed on the Marshall Plan's talks in Paris. THE AIRLIFT: keyed on coal; the stem must not say 'food and coal'. THE WALL: the first two sentences say that East Germany was losing its people, and the context says that it was built to keep them in.
+- ERHARD is settled economics and stands. The day and whether General Clay gave leave are to be made exact, and nothing else in it is softened.
+- Name the Hungarian Revolution by that name in its stem. The two Koreas since 1953, with the Kims' camps, get two sourced sentences in a context, and the card tells it.
+- FOR THE CARD: what Radio Free Europe let Hungarians hope; the workers' rising in East Berlin in 1953; the sixteen Poles seized under a promise of safety.
+
+FOR THE TIER 5 AUDIT, more: the founding of the United Nations and Eleanor Roosevelt's Universal Declaration, the Soviet bomb, and the Helsinki Accords: see whether any later T5 unit has them.
