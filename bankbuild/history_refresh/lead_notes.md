@@ -228,3 +228,13 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `europe-after-rome`: take the judge's three rewrites and add Rollo (key "Normandy") as the
   eleventh. Danegeld, the bad Latin and Charlemagne's schools are for the card; the Althing only if
   a source is found.
+- `lords-serfs-and-townspeople`: take the judge's six rewrites (the three fields and the Hanseatic
+  League are keyed by name) and add the fairs of Champagne and the banker's letter as a tenth. The
+  shoemaker with new tools must be on the card: guilds kept out new methods.
+- `the-church-and-the-kings`: take the judge's five rewrites (1290 is keyed on the expulsion) and add
+  Innocent III shutting the churches of France as a tenth. Cambridge goes in the Bologna context.
+  The Fulda sentence says "a mob", never crusaders, since Mainz is keyed in `the-crusades`.
+- `the-crusades`: take the judge's rewrites (1099 is keyed on the Jews among the defenders; the
+  Ascalon letter moves to its context) and add what came of the Crusades, the Italian cities'
+  streets in the ports, as an eleventh, sourced. The card tells the Children's Crusade with the
+  historians' doubt, and al-Kamil's offer and the treaty of 1229.
