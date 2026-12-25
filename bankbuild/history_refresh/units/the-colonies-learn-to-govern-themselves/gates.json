@@ -1,11 +1,13 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "5b3992105e": {
+  "025e411696": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(72>70)"
+   ],
    "flag": []
   },
   "a21e0ec8a1": {
@@ -24,15 +26,15 @@
    ],
    "flag": []
   },
-  "3c81e64836": {
+  "0fc20b70f1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(88>85)"
+    "voice: long(78>70)"
    ],
    "flag": []
   },
-  "b084360a07": {
+  "d07eb2e404": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -72,6 +74,12 @@
    "info": [
     "voice: long(72>70)"
    ],
+   "flag": []
+  },
+  "0e33fcd6f8": {
+   "fail": [],
+   "warn": [],
+   "info": [],
    "flag": []
   }
  },
