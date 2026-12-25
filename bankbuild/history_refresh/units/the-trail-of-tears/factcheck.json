@@ -1,0 +1,506 @@
+{
+ "unit": "the-trail-of-tears",
+ "questions": {
+  "5b06fef77c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: by August 1832 Boudinot thought the Cherokee should sign a treaty and move west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elias_Boudinot_(Cherokee)",
+     "note": "Wikipedia: he favored 'making a binding treaty of removal, as he believed it was inevitable'. The New Georgia Encyclopedia says that he had come to support removal. In his own reply of October 2, 1832, he set out three courses (fight, live under the oppressor's laws, or 'Avoid the two first by a removal') and rejected the first two."
+    },
+    {
+     "claim": "Ross would not let him print it, and he gave up the paper for that in August 1832",
+     "result": "ok",
+     "source": "https://dlg.usg.edu/record/dlg_zlna_pam012",
+     "note": "His letter to Ross is dated August 1, 1832: 'I could not consent to be the conductor of the paper without having the right and privilege of discussing' the nation's dangers. He gave other reasons too (the paper had done its work, the nation was short of money, he wished to retire), but this is the one that Wikipedia, the New Georgia Encyclopedia ('forced to resign in August 1832') and the Oklahoma Historical Society give. Wikipedia's 'spring of 1832' and Grokipedia's 1831 and 1834 are wrong against the letter."
+    },
+    {
+     "claim": "Wrong: take up arms; become citizens of Georgia; let miners in",
+     "result": "ok",
+     "source": "https://dlg.usg.edu/record/dlg_zlna_pam012",
+     "note": "He called fighting certain annihilation, and living under the oppressor's rule a 'moral death'. Nothing anywhere on miners. None is true in any part."
+    },
+    {
+     "claim": "Constitution by 1827; the Phoenix the next year, in Cherokee and English, at New Echota",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/cherokee-phoenix/",
+     "note": "First number February 21, 1828, in side-by-side columns."
+    },
+    {
+     "claim": "Ross answered that printing both sides would divide the people",
+     "result": "ok",
+     "source": "https://dlg.usg.edu/record/dlg_zlna_pam012",
+     "note": "Message to the council, August 4, 1832: 'The toleration of diversified views to the columns of such a paper would not fail to create fermentation and confusion among our citizens.'"
+    },
+    {
+     "claim": "Boudinot thought that Georgia would ruin the Cherokee and that Jackson would do nothing",
+     "result": "ok",
+     "source": "https://dlg.usg.edu/record/dlg_zlna_pam012",
+     "note": "He wrote that he could not tell his readers that their rights would be restored 'when I have no such hope'."
+    },
+    {
+     "claim": "Georgia's guard carried off the press in 1835",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/cherokee-phoenix/",
+     "note": "The Georgia Guard took it in 1835. Grokipedia's 'suppressed in 1834' is the date the paper stopped."
+    }
+   ]
+  },
+  "b7c89de72b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the act let Jackson offer the nations western land in trade for their own",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Indian_Removal_Act",
+     "note": "Sections 1 to 3: he may mark off districts west of the Mississippi for 'such tribes or nations of Indians as may choose to exchange the lands where they now reside', trade them, and guarantee them forever. The House historian: only after a nation agreed by treaty."
+    },
+    {
+     "claim": "Wrong: send the army; set a day; put it to a vote",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Indian_Removal_Act",
+     "note": "The text has no troops, no date and no vote. Section 6 lets him protect a nation 'at their new residence', which is not marching it there. Single treaties set dates later; the act did not."
+    },
+    {
+     "claim": "'choose to exchange'; no treaty already made was to be broken",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Indian_Removal_Act",
+     "note": "Both exact: section 1, and section 7 ('the violation of any existing treaty')."
+    },
+    {
+     "claim": "Evarts helped run a missionary society and filled the newspapers with essays",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jeremiah_Evarts",
+     "note": "Secretary of the American Board, 1821 to 1831. 24 'William Penn' essays of 1829, first in the National Intelligencer; the Cherokee Phoenix and many other papers reprinted them."
+    },
+    {
+     "claim": "Women joined together to petition Congress for the first time",
+     "result": "ok",
+     "source": "https://daily.jstor.org/the-women-who-tried-to-prevent-the-trail-of-tears",
+     "note": "'the first time groups of American women appealed collectively to the federal government'; more than 1,400 signed. Keep 'joined together': single women had petitioned before."
+    },
+    {
+     "claim": "Passed in May 1830",
+     "result": "ok",
+     "source": "https://history.house.gov/Historical-Highlights/1800-1850/1830_05_26_Indian_Removal_Act/",
+     "note": "House May 26, signed May 28."
+    },
+    {
+     "claim": "Jackson told them that he would not shield them from the states",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/first-annual-message-3",
+     "note": "December 8, 1829: he told them that their government 'would not be countenanced by the Executive', and to 'emigrate beyond the Mississippi or submit to the laws of those States'. In the same message: 'This emigration should be voluntary'."
+    },
+    {
+     "claim": "Nearly 70 treaties, some with men who had no right to sign",
+     "result": "ok",
+     "source": "https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal",
+     "note": "National Archives: 'almost 70 removal treaties' by the end of his presidency. New Echota is the plain case of the second half."
+    },
+    {
+     "claim": "The Choctaw first, winter of 1831; the army for the Cherokee in 1838",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Dancing_Rabbit_Creek",
+     "note": "The Choctaw treaty was 'the first removal treaty which was carried into effect under the Indian Removal Act'. This sentence goes if R1 is used."
+    }
+   ]
+  },
+  "6b4cfae946": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Crockett alone of the Tennesseans voted no",
+     "result": "ok",
+     "source": "https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol3/no09/cherokee-phoenix-page-3-column-1a-3a.html",
+     "note": "The Cherokee Phoenix of June 19, 1830, lists the House by states. Tennessee, yes: Bell, Blair, Desha, Isacks, Johnson, Lea, Polk, Standifer (8). No: Crockett (1). Wikipedia and Grokipedia both say that he was the only one of the delegation against the act."
+    },
+    {
+     "claim": "102 to 97",
+     "result": "ok",
+     "source": "https://history.house.gov/Historical-Highlights/1800-1850/1830_05_26_Indian_Removal_Act/",
+     "note": "May 26, 1830. The Phoenix's report of that day gives the same for 'Shall the bill pass?'. Voteview's 101 to 97 is one short of the House's own figure: do not follow it."
+    },
+    {
+     "claim": "Wrong: Polk and Bell voted yes; Houston was not in Congress",
+     "result": "ok",
+     "source": "https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol3/no09/cherokee-phoenix-page-3-column-1a-3a.html",
+     "note": "Houston sat in the House from 1823 to 1827, was governor until April 1829, and was with the western Cherokee in 1830 (https://en.wikipedia.org/wiki/Sam_Houston)."
+    },
+    {
+     "claim": "'a wicked, unjust measure'; 'let the cost to myself be what it might'",
+     "result": "ok",
+     "source": "https://kellscraft.com/NarrativeDavidCrockett/NarrativeDavidCrockettCh17.html",
+     "note": "Both are in his Narrative of 1834, the second in what he says he told his colleagues."
+    },
+    {
+     "claim": "Lost his seat at the next election; won in 1833; lost in 1835; Texas",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Davy_Crockett",
+     "note": "1831 to William Fitzgerald; beat him in 1833; lost to Adam Huntsman in August 1835; left for Texas on November 1, 1835. Grokipedia's Alexander (1831) and Kennedy (1835) are wrong."
+    },
+    {
+     "claim": "John Bell had brought the bill to the House",
+     "result": "ok",
+     "source": "https://voteview.com/rollcall/RH0210149",
+     "note": "Bell led the House committee that wrote and reported the removal bill, and Voteview lists him as sponsor. The bill that passed was the Senate's (S. 102), so 'John Bell's committee had brought a removal bill to the House' would be exact. Optional."
+    },
+    {
+     "claim": "Houston had lived among the Cherokee",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sam_Houston",
+     "note": "As a boy with John Jolly's people, and again from 1829."
+    }
+   ]
+  },
+  "8a54f691b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Carter won the place in the state lottery",
+     "result": "ok",
+     "source": "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/",
+     "note": "Stephen Carter of Fayette County drew lot 244, where Ross's house stood, on January 18, 1833, the sixty-first day of the drawing."
+    },
+    {
+     "claim": "Wrong: auction; soldier's pay; a debt",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/land-lottery-system/",
+     "note": "The land went by lottery. War service gave a man more chances in the drum, never the land. No source has a debt."
+    },
+    {
+     "claim": "Ross came home from Washington in the spring of 1835",
+     "result": "ok",
+     "source": "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/",
+     "note": "The agent William Bishop recorded on March 17, 1835, that he had put the lot's claimant in possession, and Ross came back 'later in the month'. One caption on the page says January 1835, and an Arkansas study says spring 1834: neither can be right for the return, since Ross's memorial to the Senate was printed at Washington on January 21, 1835, and Bishop was made agent only in December 1834. Late March is spring."
+    },
+    {
+     "claim": "Georgians in the house; his wife ordered to leave; the Coosa River",
+     "result": "ok",
+     "source": "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/",
+     "note": "Bishop had Quatie Ross sign a pledge 'to give the house up in ten days'. Ross's own letter of 1836 says that he found 'a stranger in his own house' and his family driven out 'some days before' (https://dlg.usg.edu/record/dlg_zlna_pam017). Wikipedia has Carter himself at the door."
+    },
+    {
+     "claim": "Georgia's legislature had declared the Cherokee government's laws void",
+     "result": "ok",
+     "source": "https://thegagenweb.com/gacherokee/GaLaws.htm",
+     "note": "PAGE FOUND for the law read only in an extract. Act of December 19, 1829, section 7: all laws made by the Cherokee 'be, and the same are hereby declared to be null and void and of no effect', after the first day of June next. The same section is printed in the Supreme Court's own report of Worcester v. Georgia (https://www.law.cornell.edu/supremecourt/text/31/515)."
+    },
+    {
+     "claim": "More than 50,000 lots; two drums",
+     "result": "ok",
+     "source": "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/",
+     "note": "More than 18,000 lots of 160 acres and 35,000 of 40 acres. The New Georgia Encyclopedia describes the two drums."
+    },
+    {
+     "claim": "Ross moved his family into Tennessee",
+     "result": "ok",
+     "source": "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/",
+     "note": "Quatie and the children had gone ahead, and he followed."
+    }
+   ]
+  },
+  "aed7a6ff0c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: he called off his lawyers and the governor let him go",
+     "result": "ok",
+     "source": "https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol5/no17/cherokee-phoenix-page-3-column-2b.html",
+     "note": "The letters are printed in the Phoenix. January 8, 1833: Worcester and Butler told William Wirt and John Sergeant to go no further, and told Governor Lumpkin so. January 14: Lumpkin remitted the sentence and ordered 'that they be forthwith discharged'."
+    },
+    {
+     "claim": "Wrong: Jackson's soldiers; the Court's marshals; served four years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Worcester_v._Georgia",
+     "note": "No soldier or marshal was ever sent. He was held about 16 months, from September 1831 to January 1833. None is true in any part. (Jackson's friends privately pressed Lumpkin to free the men, but he sent nobody.)"
+    },
+    {
+     "claim": "Four years at hard labor; refused Georgia's leave; March 1832; no force in the Cherokee Nation",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/31/515",
+     "note": "The opinion: territory 'in which the laws of Georgia can have no force', and 'hard labour, in the penitentiary ... for four years'. March 3, 1832."
+    },
+    {
+     "claim": "Georgia's judges would not obey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Worcester_v._Georgia",
+     "note": "On March 17, 1832, the men's lawyers asked the Georgia court to free them, and it refused."
+    },
+    {
+     "claim": "Told their lawyers in January 1833; freed within a week",
+     "result": "ok",
+     "source": "https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol5/no17/cherokee-phoenix-page-3-column-2b.html",
+     "note": "January 8 to January 14: six days. The Cherokee Phoenix of today gives January 8 for the release, wrongly."
+    },
+    {
+     "claim": "The two men feared what might come if Georgia joined South Carolina",
+     "result": "uncertain",
+     "source": "https://www.wcu.edu/library/DigitalCollections/CherokeePhoenix/Vol5/no25/indians-page-2-column-1b.html",
+     "note": "South Carolina's defiance (November 1832) is true, and historians tie the release to it, but on the GOVERNMENT's side: Jackson's men wanted Georgia kept apart from South Carolina (Wikipedia, Worcester v. Georgia). The two men's own published reasons never name South Carolina or say that Georgia might join it. They feared war if the ruling were forced on Georgia: 'it were better to suffer unjustly, than to seek redress at the hazard of civil war'. FIX: 'South Carolina was defying the government over a tariff that winter, and the two men wrote that they would not seek their rights \"at the hazard of civil war.\"'"
+    },
+    {
+     "claim": "Jackson did nothing to enforce it; Georgia went on taking land",
+     "result": "ok",
+     "source": "https://www.fjc.gov/history/administration/executive-enforcement-judicial-orders",
+     "note": "He 'took no action to force Georgia's compliance'."
+    }
+   ]
+  },
+  "9bce0f95f3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: first printed during the Civil War",
+     "result": "ok",
+     "source": "https://listserv.linguistlist.org/pipermail/ads-l/2025-March/166659.html",
+     "note": "Stephen Goranson found it in the New York Tribune of November 27, 1861, as 'now let him enforce it if he can!', told 'As we recollect'. Horace Greeley's book of 1864 is the date most historians give. Both fall in the war. Four searches for a printing before 1861 (1850s papers, Congress, Dred Scott, the American Dialect Society's thread to its end) found none. An item of December 15, 1832, has only 'let him enforce the laws for the protection of Indian rights', a plea to Jackson and not his words."
+    },
+    {
+     "claim": "Wrong: the month of the ruling; when his letters came out; the march west",
+     "result": "ok",
+     "source": "https://www.fjc.gov/history/administration/executive-enforcement-judicial-orders",
+     "note": "No record from the time has it. It is in none of his letters, which came out in 1926 to 1935. Nothing from 1838-39."
+    },
+    {
+     "claim": "Dead for more than fifteen years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Andrew_Jackson",
+     "note": "Died June 8, 1845: sixteen years before November 1861."
+    },
+    {
+     "claim": "Greeley, 1864, had it from a man in Congress in 1832",
+     "result": "ok",
+     "source": "https://listserv.linguistlist.org/pipermail/ads-l/2025-March/166659.html",
+     "note": "George N. Briggs of Massachusetts, a congressman in 1832."
+    },
+    {
+     "claim": "To John Coffee that April: 'has fell still born'",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/government-politics/worcester-v-georgia-1832/",
+     "note": "'The decision of the supreme court has fell still born, and they find that it cannot coerce Georgia to yield to its mandate.' Wikiquote dates the letter April 7, 1832."
+    },
+    {
+     "claim": "Jackson did nothing to make Georgia obey",
+     "result": "ok",
+     "source": "https://www.fjc.gov/history/administration/executive-enforcement-judicial-orders",
+     "note": "As stated."
+    }
+   ]
+  },
+  "df37674c7f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: approved with not a vote to spare",
+     "result": "ok",
+     "source": "https://voteview.com/rollcall/RS0240133",
+     "note": "May 18, 1836: 31 to 15. Two-thirds of 46 is 30.67, so 31 was the least that would do. One more no (31 to 16) needs 31.33 and fails, and so does one yes turned round (30 to 16). The Park Service: 'It passed by a single vote.' Its other page says May 17, and Wikipedia says May 23, which is the day it was proclaimed. 'May 1836' is safe."
+    },
+    {
+     "claim": "Wrong: hardly a vote against; voted down; put off",
+     "result": "ok",
+     "source": "https://voteview.com/rollcall/RS0240133",
+     "note": "15 voted no, the treaty passed, and there was no Cherokee vote."
+    },
+    {
+     "claim": "Protests with more than 12,000 names, before the vote",
+     "result": "uncertain",
+     "source": "https://dlg.usg.edu/record/dlg_zlna_pam017",
+     "note": "True but too low: it counts one of two. Ross, July 2, 1836: 'two protests, the one signed by twelve thousand two hundred and fifty persons'. The other was the North Carolina Cherokee's, 3,250 by a later account; the National Archives holds one of 1836 from two districts with 3,352 names (https://docsteach.org/document/cherokee-petition-protest-new-echota-treaty/). His memorial of June 21, 1836: 'Upwards of fifteen thousand of those people have protested against it'. Wikipedia has about 13,000, Grokipedia over 15,000. FIX: 'Chief John Ross took protests to Washington with about 15,000 names.'"
+    },
+    {
+     "claim": "Another protest in 1838 with 15,665 names; the Senate set it aside",
+     "result": "ok",
+     "source": "https://www.nps.gov/peri/planyourvisit/stop-1-trail-of-tears.htm",
+     "note": "February 1838. The Gilcrease Museum's papers say that the Senate tabled it. The writer's '36 to 10' was not found, and the question does not use it. If the stem takes 15,000, begin the last sentence 'He brought a new protest in 1838, with 15,665 names'."
+    },
+    {
+     "claim": "About 400 came out of some 16,000; twenty signed, none elected leaders",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/cherokee-resistance-and-relocation.htm",
+     "note": "'300 to 500'; 'Twenty Cherokee men, none of them elected officials of the tribe, signed the treaty.'"
+    },
+    {
+     "claim": "All the land in the East; $5 million; two years",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/cherokee-removal/",
+     "note": "As stated."
+    },
+    {
+     "claim": "Jackson's agent called the council, December 1835",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_New_Echota",
+     "note": "John Schermerhorn. Signed December 29, 1835."
+    }
+   ]
+  },
+  "53eb5648d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the road groups were led by Cherokee leaders whom Ross picked",
+     "result": "ok",
+     "source": "https://www.nps.gov/fosm/learn/historyculture/nunahi-duna-dlo-hilu-i-trail-where-they-cried.htm",
+     "note": "Each was headed by 'a conductor and an assistant conductor appointed by John Ross'. The Park Service's lesson: 12 groups of about 1,000, each 'led by a respected Cherokee leader'. Among them: Elijah Hicks, Jesse Bushyhead, Situwakee, John Benge, Richard Taylor, George Hicks, James Brown."
+    },
+    {
+     "claim": "Wrong: army officers picked by Scott",
+     "result": "ok",
+     "source": "https://www.nps.gov/fosm/learn/historyculture/nunahi-duna-dlo-hilu-i-trail-where-they-cried.htm",
+     "note": "Wrong for the twelve. Army officers did take the three June groups, which the stem keeps apart. ONE road group was not Ross's: about 660 of the treaty's friends left on October 11, 1838, conducted by John A. Bell and 'administered by' Lieutenant Edward Deas of the army. It is outside the 12,000 and the groups of 1,000, so the key holds. To make 'those groups' exact, write 'in twelve groups of about 1,000'."
+    },
+    {
+     "claim": "Wrong: agents sent by Van Buren; Cherokee from the West",
+     "result": "ok",
+     "source": "https://www.nps.gov/trte/learn/historyculture/index.htm",
+     "note": "Neither is in any account. Scott put Ross in charge of the later groups."
+    },
+    {
+     "claim": "Scott, about 7,000 soldiers, May 1838, camps",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cherokee_removal",
+     "note": "Grokipedia agrees on 7,000 regulars and militia."
+    },
+    {
+     "claim": "Three groups in June; heat, drought and sickness; the rest waited until fall",
+     "result": "ok",
+     "source": "https://nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm",
+     "note": "Three groups left in the summer, mostly by water. Drought turned back the first overland groups, and the delay was granted. (Wikipedia names four officers for June; the Park Service counts three groups twice.)"
+    },
+    {
+     "claim": "About 12,000 by road",
+     "result": "ok",
+     "source": "https://nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm",
+     "note": "Twelve groups of about 1,000 in October and November."
+    },
+    {
+     "claim": "Ross asked, and Scott agreed",
+     "result": "ok",
+     "source": "https://nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm",
+     "note": "The army granted his request that the Cherokee manage their own removal."
+    },
+    {
+     "claim": "Butler, who traveled with them, put the dead at about 4,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cherokee_removal",
+     "note": "About 2,000 in the camps and 2,000 on the road, given as his own estimate and not as a count. The Park Service calls him a missionary doctor who went with them."
+    },
+    {
+     "claim": "Later counts from about 2,000 to 8,000",
+     "result": "ok",
+     "source": "https://www.nps.gov/fosm/learn/historyculture/nunahi-duna-dlo-hilu-i-trail-where-they-cried.htm",
+     "note": "A study of 1973 has 2,000, one of 1984 has 6,000 (Wikipedia, Cherokee removal); the Park Service has 'approximately 8,000' for the removal and its aftermath, and Wikipedia's table has 4,000 to 8,000. Neither softened nor sharpened. 'Later estimates' would be truer than 'later counts': nobody counted."
+    },
+    {
+     "claim": "Some held slaves and took them west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cherokee_removal",
+     "note": "1,592 in the count of 1835; about 1,500 taken."
+    }
+   ]
+  },
+  "83473438f4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Major Ridge helped to kill Doublehead in 1807",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Major_Ridge",
+     "note": "August 1807, with Alexander Sanders, on the council's order. Mooney too names Ridge as executioner. The day is given as August 7 or 9. Grokipedia's 1808 is wrong."
+    },
+    {
+     "claim": "Because Doublehead had taken bribes to sign away land",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Major_Ridge",
+     "note": "Bribed by speculators to cede land without the council's leave. The Wikipedia page on Doublehead gives old quarrels as well. Fine at this grade."
+    },
+    {
+     "claim": "Wrong: Ross, Boudinot, Watie",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elias_Boudinot_(Cherokee)",
+     "note": "Boudinot signed and was killed the same day, but he was born about 1802 to 1804, a small child in 1807. Watie was born in 1806 and lived until 1871. Ross never signed. None fits the stem."
+    },
+    {
+     "claim": "Put his mark on the treaty; 'I have signed my death warrant'",
+     "result": "ok",
+     "source": "https://nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm",
+     "note": "The Park Service says that he is reported to have said it, and Wikipedia has 'Reportedly'. No record from the day was found, so 'he is supposed to have said' is exactly right: keep it."
+    },
+    {
+     "claim": "Killed by other Cherokee for it, June 1839",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/major-ridge-ca-1771-1839/",
+     "note": "June 22, 1839."
+    },
+    {
+     "claim": "Fought removal for years; by 1835 thought that only a treaty would save the nation",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/cherokee-resistance-and-relocation.htm",
+     "note": "'There is but one path of safety, one road to future existence as a Nation.'"
+    },
+    {
+     "claim": "Ross: 'a few unauthorized individuals'",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/protest-treaty-of-new-echota.htm",
+     "note": "Letter to Congress, September 28, 1836."
+    },
+    {
+     "claim": "John Ridge and Boudinot, signers, killed the same day; no one tried",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/major-ridge-ca-1771-1839/",
+     "note": "'never officially identified or prosecuted'. John Ridge put his name to the treaty later, at Washington. He signed all the same."
+    }
+   ]
+  },
+  "c4724e53b3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: the last few hundred were allowed to stay behind",
+     "result": "ok",
+     "source": "https://fcit.usf.edu/florida/docs/s/semwar05.htm",
+     "note": "In the spring of 1842 Worth wrote that 'only about three hundred Indians remained in the Territory' and advised that they be 'allowed to live below Peace River'; the government agreed, and 'the war was at last ended'. Worth counted about 300 still there in November 1843."
+    },
+    {
+     "claim": "Wrong: caught and shipped west as well",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Second_Seminole_War",
+     "note": "Partly true. After Worth called the war over on August 14, 1842, the bands still in the NORTH of Florida (Tiger Tail's and Octiarche's) were seized from November 1842 and shipped west, and that August he had offered each warrior a rifle, money and a year's food to go. Those who kept to the southwest stayed. A reader who knows this could defend the choice. FIX the last line of the stem: 'What became of the few hundred who were still in the far south of Florida when the war ended in 1842?' Then all four choices are clean."
+    },
+    {
+     "claim": "Wrong: Spanish Cuba; signed a treaty and went west",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Second_Seminole_War",
+     "note": "No treaty was signed, and no account sends the last of them to Cuba."
+    },
+    {
+     "claim": "Nearly seven years; nearly 4,000 shipped west",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Second_Seminole_War",
+     "note": "December 1835 to August 1842. 3,824 by the end of 1843, about 800 of them Black Seminole."
+    },
+    {
+     "claim": "Osceola seized under a white flag, October 1837, by Jesup's order; died three months later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Osceola",
+     "note": "October 21, 1837, near St. Augustine; General Hernandez did it on Jesup's orders. Died January 30, 1838, at Fort Moultrie."
+    },
+    {
+     "claim": "About 1,500 soldiers dead, most of disease",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Second_Seminole_War",
+     "note": "1,466 in the army's record: 328 in combat, about 1,138 of disease."
+    },
+    {
+     "claim": "Many in Congress condemned it; no treaty; today's Seminole of Florida descend from those who stayed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Seminole_Tribe_of_Florida",
+     "note": "As stated; 'possibly fewer than 500' stayed."
+    }
+   ]
+  }
+ },
+ "unit_notes": "RESERVE R1 (Tocqueville and the Choctaw): PASSES WITH TWO MENDS. (1) OK: they were Choctaw. Democracy in America, volume 1, chapter 18: at the end of 1831 at Memphis, 'a numerous band of Choctaws'; 'the cold was unusually severe', with ice in the river (https://www.marxists.org/reference/archive/de-tocqueville/democracy-america/ch18.htm). His letter to his mother of December 25, 1831, calls them 'Chactas (or Tchactaws)' (https://hudsonreview.com/2013/03/letters-from-america/). (2) MEND the dogs. The book (1835) says that they were left on the bank, howled, jumped into the icy water and swam after the boat. The letter, written on that same boat within days, says that the dogs would not go aboard, yelped, and 'Their masters dragged them aboard.' His two accounts disagree, so the stem must not tell the swim as a fact: give it as what his book says, or leave it out. (3) MEND 'the first people to be sent west under the Indian Removal Act'. The Choctaw treaty was the first carried out under the act (https://en.wikipedia.org/wiki/Treaty_of_Dancing_Rabbit_Creek), and the National Library of Medicine says that the act 'affects Choctaw first' (https://www.nlm.nih.gov/nativevoices/timeline/279.html), but the Seneca of Sandusky, Ohio, went aboard at Cincinnati on November 5, 1831, the same autumn (https://www.cincinnati-oh.gov/cincyparks/news/1830s-indian-removal-act-in-cincinnati/). Write 'the first of the southeastern nations': the Oklahoma Historical Society has the Choctaw as the first of the Five Tribes to be forcibly removed (https://www.okhistory.org/research/airemoval). (4) OK: no wrong choice fits. The Creek went in 1836, the Chickasaw from 1837, the Cherokee in 1838. (5) Date OK: December 1831, about Christmas. He went down the river on the same boat, so 'watched' is true but not the whole of it. SUGGESTED STEM, all of it sourced: 'Alexis de Tocqueville, a French traveler, was at Memphis at the end of 1831 when a band of people came to the Mississippi in bitter cold to be taken west. He asked one of them, who knew English, why they were leaving their land. \"To be free,\" the man said. They were the first of the southeastern nations to be sent west under the Indian Removal Act. Which nation were they?' The dogs can go in the context as the book's story. THE GIFT TO IRELAND: page found. March 23, 1847, a meeting at the Agency Building in Skullyville, $170 (https://www.irishtimes.com/culture/heritage/what-the-irish-did-for-and-to-the-choctaw-tribe-1.3423873; the Choctaw Nation also gives $170, https://www.choctawnation.com/about/history/irish-connection/). The Smithsonian page would not open. GEORGIA'S LAW OF 1829: page found, see question 4. NOT READ BY ME: the Arkansas study (ARK) is a PDF that WebFetch could not turn into text, so nothing here rests on it. The dates it gives for Ross's return (1834) and the Senate's 36 to 10 of 1838 are not confirmed. FOR THE CARD: 'The act did not order the army to march anyone' holds. Give the dead as Butler's estimate with the range. Do not say that the missionaries feared Georgia's joining South Carolina. Boudinot's own letter gives four reasons for leaving the paper, and the ban is one of them."
+}
