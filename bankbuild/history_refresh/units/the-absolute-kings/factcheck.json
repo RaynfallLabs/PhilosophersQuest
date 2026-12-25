@@ -1,0 +1,120 @@
+{
+ "unit": "the-absolute-kings",
+ "questions": {
+  "84a1ccd533": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: Louis XIV kept the great nobles at his palace, waiting on him, to tame them", "result": "ok", "source": "https://grokipedia.com/page/Louis_XIV", "note": "Calls the move of the court 'a cornerstone of Louis's strategy to subdue the nobility', turning 'potential rebels into courtiers'. Wikipedia (Louis XIV) agrees: he compelled many nobles to live at Versailles."},
+    {"claim": "As a boy he saw nobles raise armies (the Fronde) and had to flee from Paris", "result": "ok", "source": "https://grokipedia.com/page/Louis_XIV", "note": "Armed rebellion of the princes; the royal family fled Paris twice."},
+    {"claim": "Wrong choices: held their eldest sons, took their land for farmers, sent them to rule colonies", "result": "ok", "source": "https://grokipedia.com/page/Louis_XIV", "note": "No such policy found for the great nobles as a group."},
+    {"claim": "Context: the honor of the king's candlestick at bedtime", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/17stsimon.asp", "note": "Saint-Simon: a distinction, given to a courtier whom the king named after his prayers."},
+    {"claim": "Context: 'I do not know him', of a noble who stayed away", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/17stsimon.asp", "note": "The words are documented. They were his answer when someone asked a favor for a man who seldom or never came to court. Optional: 'When someone asked a favor for a noble who stayed at home, Louis would say ...'"}
+   ]
+  },
+  "7e4e000014": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the other Protestants were forbidden to leave, on pain of the galleys for men", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/1685revocation.asp", "note": "Article X: men to the galleys, women to prison and loss of goods. Article XII lets them remain if they do not practice their religion."},
+    {"claim": "Wrong choice: they must go, or row in the galleys", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/1685revocation.asp", "note": "Article IV says just this of the MINISTERS (leave within a fortnight on pain of the galleys). The stem sets the ministers apart ('other Protestants', 'these people'), so the choice is wrong here. Keep that wording in any rewrite."},
+    {"claim": "Wrong choice: they might stay and worship at home", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/1685revocation.asp", "note": "Article II forbids worship 'in any place or private house, under any pretext whatever'."},
+    {"claim": "Wrong choice: they might go once they had paid a tax", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/1685revocation.asp", "note": "No article allows it."},
+    {"claim": "Fifteen days for the ministers", "result": "ok", "source": "https://grokipedia.com/page/Edict_of_Fontainebleau", "note": "True of ministers who would not convert."},
+    {"claim": "About 200,000 left, to England, Holland and Prussia, weavers and craftsmen among them", "result": "ok", "source": "https://grokipedia.com/page/Edict_of_Fontainebleau", "note": "The page gives 150,000 to 200,000, 200,000 to 300,000 and 200,000 to 400,000 in different places; 'about 200,000' is inside the range."},
+    {"claim": "Context: the ruler of Prussia invited them within weeks: land, timber, years without taxes", "result": "ok", "source": "https://en.wikipedia.org/wiki/Edict_of_Potsdam", "note": "October 29, 1685 in the old calendar; free building timber; six years without property tax; about 20,000 came."}
+   ]
+  },
+  "733f64f721": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: in 1694 the king ordered a fine for anyone who wore cloth buttons", "result": "ok", "source": "https://archive.org/stream/recueilgnral20fran/recueilgnral20fran_djvu.txt", "note": "Isambert no. 1551, Fontainebleau, September 25, 1694: 'toutes personnes' forbidden to wear them from January 1, 1695, 'à peine de trois cents livres d'amende'. The BnF catalogue has the printed order: https://catalogue.bnf.fr/ark:/12148/cb33820060f"},
+    {"claim": "Context: 300 livres for wearing, 500 for making", "result": "ok", "source": "https://archive.org/stream/recueilgnral20fran/recueilgnral20fran_djvu.txt", "note": "Tailors and all others: 'à peine de cinq cents livres d'amende'."},
+    {"claim": "Wrong choices: a tax on each cloth button; at least one silk button; cloth buttons for poor men's coats only", "result": "ok", "source": "https://archive.org/stream/recueilgnral20fran/recueilgnral20fran_djvu.txt", "note": "SETTLED: the text has no tax, no order to use a silk button and no exemption for the poor."},
+    {"claim": "Tailors made buttons of the coat's own cloth, silk buttons suffered, and the king's reason was the silk workers", "result": "ok", "source": "https://archive.org/stream/recueilgnral20fran/recueilgnral20fran_djvu.txt", "note": "The preamble says that buttons had mostly been silk and gave much work, above all in Languedoc."},
+    {"claim": "In 1667 Colbert doubled the tax on cloth from Holland and England", "result": "ok", "source": "https://www.gutenberg.org/files/27215/27215-h/27215-h.htm", "note": "Clement's table: 'Draps de Hollande et d'Angleterre', 40 livres in 1664, 80 in 1667."},
+    {"claim": "Colbert was dead by 1694", "result": "ok", "source": "https://grokipedia.com/page/Jean-Baptiste_Colbert", "note": "Died September 6, 1683."}
+   ]
+  },
+  "f2a8eaa3ee": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: the lists were sent so that monks would pray for the dead", "result": "ok", "source": "https://ru.wikipedia.org/wiki/Синодик_опальных", "note": "Made to commemorate those who suffered in his reign and sent to dozens of monasteries. English Wikipedia (Ivan the Terrible): prayers 'for each by name'."},
+    {"claim": "Wrong choice: 'Priests were to read out the traitors' names'", "result": "error", "source": "https://ru.wikipedia.org/wiki/Синодик_опальных", "note": "Too close to true. The order of 1583 was to commemorate them 'на литиях и на литургиях и на панихидах' (at litanies, liturgies and memorial services), and praying for the dead 'by name' in church means that the clergy say the names. A careful reader can defend this choice. FIX: replace it, for example 'Judges were to try each case again' or 'Nobles were to be warned by the names'."},
+    {"claim": "Context: the lists 'name about 1,500 people killed at Novgorod'", "result": "error", "source": "https://ru.wikipedia.org/wiki/Синодик_опальных", "note": "They COUNT them; they do not name them. The entry is Malyuta Skuratov's figure, 1,490 killed and 15 more shot (1,505), and the article says that the names of these townspeople are not given. (English Wikipedia's '1,505 named victims' is loose.) FIX: 'They count about 1,500 people killed at Novgorod, most of them without a name, and the true number was higher'."},
+    {"claim": "More than 3,000 people on the lists", "result": "ok", "source": "https://booksite.ru/FullText/1/001/008/102/403.htm", "note": "SETTLED: about 3,300 recorded, some 3,200 of them from the case of 1567 to 1571 (Skrynnikov's encyclopedia article; the page refuses WebFetch, so this was read as a search extract). Grokipedia (Ivan the Terrible) also says 'over 3,000 victims'."},
+    {"claim": "Dates 1582 and 1583", "result": "ok", "source": "https://booksite.ru/FullText/1/001/008/102/403.htm", "note": "SETTLED: compiled in 1582-83 on Ivan's order for prayers in the monasteries (search extract). Russian Wikipedia says 'about 1583'. He died in 1584, so 'near the end of his life' holds."},
+    {"claim": "Wrong choices: riders paid for each death; children to get back their fathers' land", "result": "ok", "source": "https://ru.wikipedia.org/wiki/Синодик_опальных", "note": "Neither is given as a purpose of the lists."},
+    {"claim": "First Russian ruler crowned as tsar; riders in black with leave to kill", "result": "ok", "source": "https://grokipedia.com/page/Ivan_the_Terrible", "note": "Crowned 1547; black robes, black horses, 'authority to execute suspects summarily'."},
+    {"claim": "Novgorod, 1570: thousands killed; many historians say 2,000 to 3,000, some many more", "result": "ok", "source": "https://en.wikipedia.org/wiki/Massacre_of_Novgorod", "note": "January 2 to February 12, 1570. Skrynnikov 2,000 to 3,000; other modern figures run to 12,000 or 15,000."}
+   ]
+  },
+  "803bac2efc": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: the beard was to be buried with him in his coffin", "result": "ok", "source": "https://daily.jstor.org/peter-the-greats-beard-tax", "note": "SETTLED, in Perry's own spelling as JSTOR Daily quotes the book: 'he put his Hand in his Bosom and pull'd it out, and shew'd it to me; farther telling me, that when he came home, he would lay it up to have it put in his Coffin and buried along with him, that he might be able to give an Account of it to St. Nicholas, when he came to the other World'. Massie's quotation matches (https://erenow.org/modern/peterthegreat/18.php). The scan of 1716 itself was not reached."},
+    {"claim": "Wrong choices: sold to a wig maker, shown to the tax collector, sent to the tsar as a protest", "result": "ok", "source": "https://daily.jstor.org/peter-the-greats-beard-tax", "note": "Perry gives only the coffin and Saint Nicholas."},
+    {"claim": "Peter worked in a Dutch shipyard and came home in 1698; he shaved his nobles himself", "result": "ok", "source": "https://grokipedia.com/page/Peter_the_Great", "note": "Back in Russia August 25, 1698; 'personally shaved the beards of boyars'."},
+    {"claim": "A man had to shave or pay a tax, and carried a metal token", "result": "ok", "source": "https://en.wikipedia.org/wiki/Beard_tax", "note": "True for townsmen, officials and merchants. Clergy were exempt, and peasants paid only on entering a city. 'Most men in the towns' would be tighter; not an error at this grade."},
+    {"claim": "Many Russians believed that God wanted men to wear beards", "result": "ok", "source": "https://en.wikipedia.org/wiki/Beard_tax", "note": "They held it a religious requirement."}
+   ]
+  },
+  "f6587bec1c": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: in 1714 Peter forbade building in stone in the rest of Russia", "result": "ok", "source": "https://www.rbth.com/history/334647-why-did-peter-ban-stone-houses", "note": "Quotes the decree: 'any stone construction is prohibited throughout the whole state for several years'. 'Stone' meant brick."},
+    {"claim": "Penalty: loss of all he owned and exile", "result": "ok", "source": "https://www.rbth.com/history/334647-why-did-peter-ban-stone-houses", "note": "'Under threat of confiscation of the estate and exile'."},
+    {"claim": "Wrong choices: new roads, summer fairs, hiring for wages", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_Saint_Petersburg", "note": "Only the stone ban is recorded; no source found for any of the three."},
+    {"claim": "Founded 1703 on marshy islands; thousands of peasants forced to work each year; many died of sickness and cold", "result": "ok", "source": "https://en.wikipedia.org/wiki/History_of_Saint_Petersburg", "note": "Yearly levy of 40,000 ordered; deaths 'from disease and exposure'."},
+    {"claim": "Stem: guesses at the dead 'run from about 5,000 to 100,000'", "result": "error", "source": "https://russkiymir.ru/en/publications/222124/", "note": "The top is too low. This article reports the English traveler Francis Dashwood's 300,000 and La Motraye's 30,000 (read as a search extract; the page redirects to a dead link). The lgz.ru article (https://lgz.ru/article/mif-o-gorode-na-kostyakh) also has later figures of 200,000 and 300,000, and Grokipedia (Saint Petersburg) says '30,000 to over 100,000'. The bottom, 4,000 to 5,000 for 1703 to 1717, is one writer's: Andrei Burovsky, author of the lgz.ru article. FIX: 'guesses run from about 5,000 to 300,000'."},
+    {"claim": "Context: the highest guesses came from foreigners repeating what they had heard", "result": "ok", "source": "https://lgz.ru/article/mif-o-gorode-na-kostyakh", "note": "Just Juel's 60,000 is 'as they say'. True once the top of the range is Dashwood's."},
+    {"claim": "Context: 'Some Russian historians today think the number was in the thousands'", "result": "uncertain", "source": "https://lgz.ru/article/mif-o-gorode-na-kostyakh", "note": "Only ONE was found with a total: Burovsky, 4,000 to 5,000 here, and 13,500 to 18,000 for the first ten years as the Russkiy Mir article cites him. Others argue only that death rates were ordinary, or that no total can be known. FIX: 'One Russian writer today puts it at no more than 5,000, and most historians say that no one can know.' If the second half is not wanted, stop at '5,000'."},
+    {"claim": "No one kept a full count", "result": "ok", "source": "https://lgz.ru/article/mif-o-gorode-na-kostyakh", "note": "Mavrodin: the dead were not recorded."}
+   ]
+  },
+  "f2a636698c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key and quotation: 'The satisfaction of seeing my name in the newspapers and later in history has seduced me'", "result": "ok", "source": "https://projekt-gutenberg.org/authors/friedrich-ii-von-preussen/books/briefe/chapter/23", "note": "To Jordan, March 3, 1741, in the German edition: 'Die Genugtuung, meinen Namen in den Zeitungen und später in der Geschichte zu sehen, hat mich verführt.' The English is an exact rendering of that. NOT settled: the French original. The Trier edition (Oeuvres, vol. 17) would not open, and no page reached prints the French. Clark confirms the theme: his desire to 'see his name in the gazettes' recurs in his letters (https://erenow.org/modern/iron-kingdom/9.php)."},
+    {"claim": "Wrong choices: silver mines, thanks of Protestants, a grander crown", "result": "ok", "source": "https://projekt-gutenberg.org/authors/friedrich-ii-von-preussen/books/briefe/chapter/23", "note": "The letter names youth, passion, thirst for glory, curiosity and his name in the papers; none of these three. His own notes of 1740 do not name mines or Protestants either (germanhistorydocs.org)."},
+    {"claim": "King in May 1740; army in Silesia in December; old family claim", "result": "ok", "source": "https://grokipedia.com/page/Frederick_the_Great", "note": "May 31 and December 16, 1740; 'longstanding Hohenzollern claims'."},
+    {"claim": "Maria Theresa, young ruler of Austria, fought for years and never got Silesia back", "result": "ok", "source": "https://grokipedia.com/page/Maria_Theresa", "note": "23 at her accession in October 1740; the peace of 1763 confirmed Prussia's hold. She kept a small southern strip."},
+    {"claim": "Frederick ended most torture and let people worship as they chose", "result": "ok", "source": "https://grokipedia.com/page/Frederick_the_Great", "note": "Judicial torture ended except in treason cases; everyone to seek salvation in his own way."},
+    {"claim": "At eighteen his father made him watch his friend's beheading", "result": "ok", "source": "https://en.wikipedia.org/wiki/Frederick_the_Great", "note": "Katte, November 6, 1730. He was forced to watch and fainted just before the blow, so never write that he SAW it fall."}
+   ]
+  },
+  "968c4771ad": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: in 1767 serfs were forbidden to complain to the empress about their masters", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/18catherine.asp", "note": "The decree of 1767 is printed there."},
+    {"claim": "Context: whipped, hard labor in Siberia for life, the writer of the complaint too, read in the churches", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/18catherine.asp", "note": "'Punished by the knout and forthwith deported to Nerchinsk' for life; read in all the churches."},
+    {"claim": "The book of advice said that all citizens should live under the same laws", "result": "ok", "source": "https://sourcebooks.web.fordham.edu/mod/18catherine.asp", "note": "Article 34."},
+    {"claim": "Men called from all over Russia to Moscow in 1767; no code came of it", "result": "ok", "source": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/legislative-commission-1767-1768", "note": "Opened July 1767 in Moscow; serfs are not among those invited; no code of laws."},
+    {"claim": "Wrong choices: learning to read, buying freedom, working for wages", "result": "ok", "source": "https://en.wikipedia.org/wiki/Catherine_the_Great", "note": "Some serfs paid for their freedom, were sent to learn trades and were put to work for wages; Massie has a serf who was taught to read and write. No ban of 1767 on any of them was found."},
+    {"claim": "Context: serfs sold in the newspapers beside furniture", "result": "ok", "source": "https://erenow.org/biographies/catherinethegreat/47.php", "note": "'For sale, a barber and also four bedposts and other pieces of furniture.'"}
+   ]
+  },
+  "6709fc5474": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: he showed the first Cossacks scars on his chest", "result": "ok", "source": "https://www.ebsco.com/research-starters/biography/yemelyan-ivanovich-pugachev", "note": "SETTLED: 'showed them scars upon his chest, actually from an old illness, which he claimed were czar marks'. Russian Wikipedia (https://ru.wikipedia.org/wiki/Пугачёв,_Емельян_Иванович) agrees: he showed Obolyaev the marks in a bath-house, then the Yaik Cossacks at a later meeting. Not all were convinced; the stem does not say that they were."},
+    {"claim": "Wrong choice: spoke to them in German", "result": "ok", "source": "https://ru.wikipedia.org/wiki/Пугачёв,_Емельян_Иванович", "note": "SETTLED as far as the sources go: the whole article has nothing of the kind, and a search in Russian found none. The rebels later sent out a manifesto WRITTEN in German, traced to a captured officer (EBSCO), so do not change this choice to anything about a German letter."},
+    {"claim": "Wrong choices: read them a letter from Catherine; drew a plan of the palace", "result": "ok", "source": "https://ru.wikipedia.org/wiki/Пугачёв,_Емельян_Иванович", "note": "Neither is told of him. He could not read or write."},
+    {"claim": "Catherine took the throne in 1762 and Peter III died days later in the hands of her friends", "result": "ok", "source": "https://grokipedia.com/page/Catherine_the_Great", "note": "Died eight days after he was deposed, held at Ropsha; Alexei Orlov implicated."},
+    {"claim": "Rising eleven years later; freedom and land promised; great numbers of nobles killed", "result": "ok", "source": "https://grokipedia.com/page/Pugachev's_Rebellion", "note": "September 1773; manifesto of July 31, 1774; deaths of nobles and officials 'in the thousands'."},
+    {"claim": "Beheaded in Moscow in January 1775", "result": "ok", "source": "https://grokipedia.com/page/Pugachev's_Rebellion", "note": "January 10 in the old calendar, 21 in the new."},
+    {"claim": "Many Russians believed that a true tsar had special marks on his body", "result": "ok", "source": "https://www.ebsco.com/research-starters/biography/yemelyan-ivanovich-pugachev", "note": "Almost every earlier pretender claimed such marks."}
+   ]
+  },
+  "ae2e070793": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: in the treaty of 1797 the name of Poland was to be gone 'as from the present and forever'", "result": "ok", "source": "https://en.wikipedia.org/wiki/Third_Partition_of_Poland", "note": "January 26, 1797: 'the name or designation of the Kingdom of Poland, which shall remain suppressed as from the present and forever' (Norman Davies's English)."},
+    {"claim": "What the secret article says", "result": "ok", "source": "https://www.historyatlas.com/events/the-polish-masses-outraged-with-the-further/", "note": "SETTLED from Davies, God's Playground, which this page quotes as a 'secret and separate article'; the treaty itself was not reached. It speaks of 'the necessity to abolish everything which could revive the memory of the existence of the Kingdom of Poland', and the powers undertake 'never to include in their titles' the name. The stem could say 'in a secret part of it'."},
+    {"claim": "Wrong choices: the language, the kings' tombs, the nobles' titles", "result": "ok", "source": "https://www.historyatlas.com/events/the-polish-masses-outraged-with-the-further/", "note": "The article as quoted names none of them. The limits on Polish in schools were separate, later measures."},
+    {"claim": "Stem: Catherine and the rulers of Prussia AND Austria took Poland in three bites, 1772, 1793 and 1795", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Partitions_of_Poland", "note": "It reads as if all three took part each time. In 1793 only Russia and Prussia did (Grokipedia agrees). FIX: add to the context 'Austria took no part in the second.'"},
+    {"claim": "Context: the later bites came after the constitution of 1791", "result": "ok", "source": "https://grokipedia.com/page/Partitions_of_Poland", "note": "May 3, 1791; Russia invaded in 1792."},
+    {"claim": "Context: Poland came back in 1918, after 123 years", "result": "ok", "source": "https://en.wikipedia.org/wiki/Partitions_of_Poland", "note": "Full independence after 123 years. A 'Kingdom of Poland' under the tsar existed from 1815, so 'came back as a free country in 1918' is safer."}
+   ]
+  }
+ },
+ "unit_notes": "Lead's seven points. SETTLED: Ivan's lists (about 3,300 recorded, 1582-83, for prayers in monasteries); Perry's words (through JSTOR Daily and Massie, not the 1716 scan); Pugachev's scars, with no source for any of the three wrong choices; the button order of 1694 (300 livres to wear, 500 to make, none of the three wrong choices in it); the St. Petersburg range (lowest 4,000 to 5,000 by Andrei Burovsky, highest 300,000 by Francis Dashwood); the article of 1797 (through Norman Davies). HALF SETTLED: Frederick's letter of March 3, 1741, read in the German edition only; the French original could not be opened. Several Russian pages were read only as search extracts, and each check says so."
+}
