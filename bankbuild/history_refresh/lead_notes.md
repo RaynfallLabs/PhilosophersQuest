@@ -324,3 +324,18 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
 - `washington-hamilton-and-the-new-government`, Rothbard's figure: KEEP IT. The Adams Papers (Massachusetts
   Historical Society) print "a 72 percent rise in wholesale prices between 1791 and 1796" in an editors'
   note and cite pages 68 to 70 of his History of Money and Banking. That settles it.
+- `the-bill-of-rights-and-how-it-works`: take the judge's rewrites (Madison's lost amendment keyed on the
+  states; the Quartering Act's inns and barns in place of the sheriff; Penn's jurors; Newport) and the
+  fact-check's fixes, and add Gage's offer as an eleventh, keyed as the judge mended it. If one falls,
+  Mercy Otis Warren comes in with the fact-check's mends. Card: all ten amendments in a line each, how a
+  bill becomes law, tax bills begin in the House, The Federalist, Henry and Warren.
+- `jefferson-adams-and-john-marshall`: take the judge's rewrite of the Louisiana question and the
+  fact-check's fixes; SWAP Sacagawea's roots for Decatur and the Philadelphia; add the Kentucky Resolutions
+  as an eleventh if they have two sources and the text bears the words. Do not say that Jefferson wrote
+  "nullify" in 1798 unless it does. Card: the vote at the Pacific with York and Sacagawea in it, Haiti and
+  Napoleon's lost army, the smugglers, that trade between states is for Congress to govern.
+- `the-war-of-1812-and-andrew-jackson`: take the judge's rewrites and the fact-check's fixes, and add New
+  York's rule of 1821 as an eleventh. The economics stands as drafted. The Ghent context says that Britain
+  asked for a country for the Native nations and dropped it. Card: Tippecanoe, Perry, Jackson's broken
+  promise to the free Black soldiers, Jackson's own slaves, how a tariff raises the price of home-made cloth.
+- FOR THE TIER 4 AUDIT: the Eighth Amendment and due process are asked nowhere in the bank.
