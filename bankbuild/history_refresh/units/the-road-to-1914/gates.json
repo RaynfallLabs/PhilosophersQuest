@@ -1,22 +1,18 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "f8386cebae": {
+  "9f7d14d7ef": {
    "fail": [],
-   "warn": [
-    "answer_collision: Answer collides with 4 other question(s); top match idx=125 jaccard=1.00"
-   ],
-   "info": [
-    "voice: too_long(107>85)"
-   ],
+   "warn": [],
+   "info": [],
    "flag": []
   },
-  "d7e19e8dbc": {
+  "527e1dfa20": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(104>85)"
+    "voice: too_long(95>85)"
    ],
    "flag": []
   },
@@ -28,11 +24,11 @@
    ],
    "flag": []
   },
-  "a6d0ae598d": {
+  "0209b756bc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(145>85)"
+    "voice: too_long(150>85)"
    ],
    "flag": []
   },
@@ -44,19 +40,19 @@
    ],
    "flag": []
   },
-  "6fe98d57a4": {
+  "1c2a8170e8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(95>85)"
+    "voice: too_long(97>85)"
    ],
    "flag": []
   },
-  "6a53aa9186": {
+  "833119b380": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>85)"
+    "voice: too_long(126>85)"
    ],
    "flag": []
   },
@@ -68,7 +64,7 @@
    ],
    "flag": []
   },
-  "90996c66f9": {
+  "d6ea798b9e": {
    "fail": [],
    "warn": [],
    "info": [
@@ -79,11 +75,19 @@
     "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
    ]
   },
-  "de667987f4": {
+  "3197ad446f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(94>85)"
+    "voice: too_long(124>85)"
+   ],
+   "flag": []
+  },
+  "9ad30e2f47": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(76>70)"
    ],
    "flag": []
   }
