@@ -351,3 +351,13 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   Stanton against the 15th Amendment) belongs to `reconstruction` if anywhere: offer it there. Judge Hunt:
   that he wrote his ruling before the hearing is what Anthony's side believed, not a fact. Card: the churches
   that opposed the reformers as well as those that sent them, Webster's speller, why some signers withdrew.
+- `the-trail-of-tears`, after the judge: all ten stand; add the Choctaw with the judge's wording ("that
+  President Jackson's government sent west"). Card: the Creek and the Chickasaw were driven out too, Jackson's
+  argument in his own words with an American's answer, the slaves whom some Cherokee took west.
+- `factories-canals-and-railroads`: take the judge's five rewrites and the fact-check's fixes; add the mill
+  girls' wages (R2) as the eleventh; the convent's pupils (R4) go in first if one falls. The telegraph's news
+  stays. If no historian says outright what Whitney's marks told, use the judge's second ending. Card: Clay's
+  American System and Madison's veto of 1817, Fulton, who grew the cotton, the sewing machine and the clock.
+- `reformers-and-seneca-falls`: take the judge's three flips and the fact-check's fixes; Wyoming goes in
+  turned round, on what the lawmakers hoped for. Card: Webster's speller, Lucy Stone, the split of 1869,
+  Rhoda Palmer, the ruling that Anthony's side believed was written beforehand.
