@@ -61,7 +61,7 @@ words were read in a search result: a fact-checker should open it if he can.
 - F37. The Federal Reserve doubled required reserves between August 1936 and May 1937. A tax on undistributed profits came in 1936, was cut in 1938 and ended in 1939. Joblessness by Lebergott's count: 14.3 percent in 1937, 19.0 in 1938. F33's pages ; https://en.wikipedia.org/wiki/Recession_of_1937%E2%80%931938
 
 ### Counting the jobless, and Morgenthau's words
-- F38. 1938: Lebergott 19.0 percent, Darby 12.5. "For Lebergott, persons on work relief are unemployed"; "Darby counts them as employed." It is the only difference between them that Margo gives. Lebergott followed the census of 1940. Robert Margo, https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+- F38. 1938: Lebergott 19.0 percent, Darby 12.5. "For Lebergott, persons on work relief are unemployed"; "Darby counts them as employed." It is the only difference between them that Margo gives. Lebergott followed the census of 1940. Neither differs from the other over pensioners, part-time workers or those who had given up looking. Robert Margo, https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
 - F39. 1929: 3.2 percent in both. 1933: Lebergott 24.9, Darby 20.6. So 1938 is 5.9 times 1929 by Lebergott and 3.9 times by Darby. Darby's article is of 1976 (Journal of Political Economy 84, pp. 1-16). F38's page
 - F40. MORGENTHAU, May 9, 1939. PRIMARY SOURCE FOUND: Morgenthau Diaries, volume 189, part 1, a typed record of a meeting. Present: Doughton, Cooper, Hanes and Mrs. Klotz. "Now, gentlemen, we have tried spending money. We are spending more than we have ever spent before and it does not work." Later: "I say after eight years of this Administration we have just as much unemployment as when we started." MR. DOUGHTON: "And an enormous debt to boot!" Morgenthau repeats it. https://fraser.stlouisfed.org/archival-collection/diaries-henry-morgenthau-jr-6880/volume-189-634762/content/fulltext/morgenthau-diaries-0249 (from about character 283,000 of the text)
 - F41. In the same talk: "The biggest deterrent of all, I think, is that the country does not know when the end is in sight and this unbalancing of the budget, that's the biggest deterrent of all and that's what frightens people." He also says "We have never begun to tax the people in this country the way they should be", so never write that he wanted lower taxes all round. Robert Doughton chaired the House Ways and Means Committee; Jere Cooper led its subcommittee on taxes. F40's page
@@ -79,6 +79,8 @@ words were read in a search result: a fact-checker should open it if he can.
 - F49. The opinion says nothing of eggs or milk crossing a state line, of where the seed came from, or of money paid to Filburn as the link to trade. "It is hardly lack of due process for the Government to regulate that which it subsidizes" answers another complaint. It does say that unsold wheat "overhangs the market", so never offer "he might sell it later". It says too that what he meant to do with this crop "has not been expressly stated": never say that he grew it all for himself. Wheat growers had voted 81 to 19 for the quota. F47's page
 - F50. In 1995 (Lopez) the Court called it "perhaps the most far reaching example" of the power over trade within a state; in 2005 (Raich) it relied on it to uphold the federal ban on home-grown marijuana. F48's second page
 
+- F51. THE WRONG CHOICES of the du Pont question are the rival accounts of the slump: buyers short of money, timid banks, and the cut in federal spending in 1937, which the Federal Reserve's own history also lists. He names none of them; he speaks of taxes, labor, money and the law. F33's first page ; F35's first page
+
 ## Myths and mix-ups
 - "Roosevelt ended the Depression with the New Deal." Nineteen in a hundred were jobless in 1938 by the standard count (F37).
 - "Morgenthau told the whole committee of Congress." Two congressmen, in private. And the line on the debt was Doughton's first (F40).
@@ -88,7 +90,7 @@ words were read in a search result: a fact-checker should open it if he can.
 - "Filburn was not allowed to grow wheat for his own bread." He was fined for growing past his limit; what the extra was for the record does not say (F49).
 
 ## Not used, for want of a page
-- Samuel Rosenman's advice to "deny categorically" the Pittsburgh speech: no page found. Hugh Johnson's "God have mercy" on whoever trifles with the bird: two wordings. Laughter in the Schechter argument: not in the transcript. That Cotton mules balked at plowing under the rows: Time only asks whether they could be driven to.
+- Samuel Rosenman's advice to "deny categorically" the Pittsburgh speech: no page found. Hugh Johnson's "God have mercy" on whoever trifles with the bird: two wordings. Laughter in the Schechter argument: not in the transcript. That mules balked at plowing under the cotton: Time (July 24, 1933) only asks whether they could be driven to it.
 
 ## Reserves
 - R1. THE PROMISE OF 1932 (events). Franklin D. Roosevelt attacked Herbert Hoover at Pittsburgh on October 19, 1932 over the budget. What did he promise to do with the cost of running the government? KEY: Cut it by a quarter. Wrong: Pay for it by a tax on the rich; Hold it where it stood; Double it to make work. "to reduce the cost of current Federal Government operations by 25 percent", save for "starvation and dire need". https://www.presidency.ucsb.edu/documents/campaign-address-the-federal-budget-pittsburgh-pennsylvania ; https://www.presidency.ucsb.edu/documents/1932-democratic-party-platform
@@ -112,12 +114,12 @@ Keys that make the government look worst: Q3 alone. In Q2 and Q11 the folly is i
 |---|---|---|---|---|
 | 1 Bank holiday | To stop trade with an enemy in wartime | To set up the twelve Federal Reserve Banks | None | Nothing: two laws of wartime, two of banking |
 | 2 Wallace | Keep as many tenants as before, old or new | Keep as many tenants as he had work for | None | Nothing: two open "Keep as many", two "Keep any" |
-| 3 Maged | Charged a nickel too little to press a suit | Paid his helper too little, or open too late | None: hours, wages and prices are all named | Nothing: "press" is near to "pressed clothes", but all four fit a pressing shop |
+| 3 Maged | Charged a nickel too little to press a suit | Paid his helper too little, or open too late | None: hours, wages and prices are all named | Nothing: four breaches of a code, two of them by a small sum or time |
 | 4 Schechter | The president had been left free to make laws | The big firms had been left free to crush small ones | None | Nothing: two open alike with "had been left free" |
 | 5 Court-packing | The Court had judges too old to keep up | The Court had struck down laws that voters wanted | None | Nothing: four faults of the Court |
 | 6 Corps | To send most of his pay home | To serve a year in the Army afterward | None | Nothing: two on money, two on what came after |
 | 7 Perkins | The power to raise taxes | The power of a president in an emergency, or trade between states | None | Nothing: four powers |
-| 8 Du Pont | No one could guess what the rules would be | Buyers had too little money left to spend | None | It is the only one about government; the plot of the rich in the stem points at money, and the other three are the usual causes |
-| 9 Jobless | People on government relief jobs | People who had stopped looking | None | It is the only one that names the government; all four are kinds of people at the edge of having work |
+| 8 Du Pont | No one could guess what the rules would be | Buyers had too little money left to spend | None | Nothing: two on what the government did, two on the market. The three wrong ones are the usual causes given for the slump |
+| 9 Jobless | People in jobs made by the government | People who had given up looking for work | None | Nothing: two name the government, two do not |
 | 10 Seven years | About seven years | About three years | None | Nothing: four lengths of time |
 | 11 Filburn | He would buy less from others | He would sell more eggs and milk | "Never sold" weakens nothing: eggs and milk are not wheat | Nothing: four things that he did or would do |
