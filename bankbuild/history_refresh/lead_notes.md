@@ -719,3 +719,16 @@ Take the five rewrites on the fact-check's mends, and add THE RACE LAW OF 1950 (
 - SHARPEVILLE: keyed on the passbooks; clear the rents above all.
 - LUMUMBA: Katanga stands in the stem with a part of its own.
 - FOR THE CARD: Botswana's rise and Ghana's fall told as cause and effect; the job law of 1956; de Klerk's own reason for his change; what the world did while Rwanda's rulers killed.
+
+## israel-iran-and-the-middle-east, after the fact-check
+All ten keys hold. Take every mend in factcheck.json as it is written. Beyond them:
+- THE OPEN MATTER: who is in the right between Israel and the Palestinians, and in each war, stays with no verdict in any stem, choice, context or card. Each people's loss is told with its doer. The places the fact-check found leaning are mended as it says.
+- ZURAYK: the stem as mended names both losses with their doers. The judge weighs whether the key is fair to a reader whose family lost a home in 1948. If it is not, keep the names and key something else in the same story (whom the UN said should be let back, or what Iraq made its Jews give up in order to leave), and never leave either loss out of the unit.
+- SUEZ: 'by his own account', and the loan waited for the withdrawal.
+- MEIR: 'by her memoirs'; both airlifts, with both dates; Egypt still held ground in Sinai.
+- RABIN: his words of 1975, as quoted; both killers of 1994 and 1995 are named, and Hamas with its count.
+- THE COUP: the CIA's sentence runs on to 'as an act of U.S. foreign policy'; the constitution left the closing of parliament to the shah.
+- KHOMEINI: 'is reported to have told'.
+- HALABJA: Washington condemned Iraq first, and then added Iran.
+- RESERVES: R1 (Carter and the shah) is the first substitute, R2 (Bush and Shamir) the second. R4 and R6 are out.
+- FOR THE CARD: what each side said yes and no to in 1947; who made the refugees of both peoples; how Khomeini's courts ruled; the shah's police.
