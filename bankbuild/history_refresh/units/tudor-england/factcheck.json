@@ -1,0 +1,441 @@
+{
+ "unit": "tudor-england",
+ "questions": {
+  "c870639124": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Clement VII refused Henry an end to his marriage with Catherine of Aragon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_VIII",
+     "note": "Proceedings from 1527; the pope 'formally' denied the request in 1530."
+    },
+    {
+     "claim": "Leo X named him Defender of the Faith in 1521 for his book against Luther",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_VIII",
+     "note": "Bull of October 11, 1521, for the Assertio Septem Sacramentorum."
+    },
+    {
+     "claim": "Thirteen years later (1534) Parliament declared him head of the Church in England",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_VIII",
+     "note": "Act of Supremacy, 1534; 1521 + 13 = 1534."
+    },
+    {
+     "claim": "Wrong choices: a say over bishops, a share of taxes, an English Bible",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_VIII",
+     "note": "No source read has Henry asking Clement for any of these and being refused. Church payments went to the crown by the acts of 1534, not after a request to the pope."
+    },
+    {
+     "claim": "Context: the army of Catherine's nephew Charles V had sacked Rome in 1527",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Context: Anne bore Elizabeth and was beheaded in 1536; six marriages",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_VIII",
+     "note": "May 19, 1536."
+    }
+   ]
+  },
+  "d62b51c445": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: before the return to Rome, the owners were promised that they could keep the monasteries' land",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/19213/19213-h/19213-h.htm",
+     "note": "Hume: they had promises 'from the pope as well as the queen' that 'the abbey and church lands should remain with the present possessors' before they agreed. Wikipedia (Reginald Pole; Dissolution of the monasteries; Mary I) has the same dispensation."
+    },
+    {
+     "claim": "Parliament agreed late in 1554",
+     "result": "ok",
+     "source": "https://prod.british-history.ac.uk/node/2978",
+     "note": "The Commons Journal has the supplication on November 29, 1554; the act had royal assent on January 16, 1555."
+    },
+    {
+     "claim": "Wrong: no Protestant would be burned",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Reginald_Pole",
+     "note": "The opposite: Parliament revived the Heresy Acts in January 1555."
+    },
+    {
+     "claim": "Wrong: priests could keep their wives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marian_Restoration",
+     "note": "About 2,000 married clergy were separated from their wives."
+    },
+    {
+     "claim": "Wrong: they could keep their English Bibles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marian_Restoration",
+     "note": "No source read records such a promise; the documented price is the land alone."
+    },
+    {
+     "claim": "Context: some 800 monasteries closed, 1536 to 1541",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dissolution_of_the_monasteries",
+     "note": "'over 800'; Wikipedia 'over eight hundred'."
+    },
+    {
+     "claim": "Context: much of the land was sold, to lords and gentlemen, to pay for Henry's wars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dissolution_of_the_monasteries",
+     "note": "About two-thirds passed to lay hands; campaigns against France and Scotland."
+    },
+    {
+     "claim": "Context: in the same months Parliament brought back the heresy laws",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary_I_of_England",
+     "note": "January 1555."
+    }
+   ]
+  },
+  "5b39303f43": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: most were craftsmen and farmhands",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/martyrs",
+     "note": "SETTLED. Lacey Baldwin Smith (Macmillan Encyclopedia of Death and Dying): of about 288 burned, 'the vast majority were artisans and agricultural laborers'. Grokipedia (Mary I): mostly 'artisans from southeast England'. A tally of the trades in Wikipedia's list drawn from Foxe agrees: weavers about 13, shoemakers 6, many other crafts, about 8 husbandmen and 6 laborers, against about 24 clergy, 9 gentlemen, 2 merchants. OPTIONAL: a husbandman was a small tenant farmer, not a hired hand, so 'Craftsmen and farm workers' is a little more exact."
+    },
+    {
+     "claim": "About 280 burned between 1555 and 1558",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marian_persecutions",
+     "note": "Counts run from 280 to 288; Duffy 'more than 280'."
+    },
+    {
+     "claim": "One had been archbishop of Canterbury (Cranmer)",
+     "result": "ok",
+     "source": "https://spartacus-educational.com/ExAnTEU5.htm",
+     "note": ""
+    },
+    {
+     "claim": "Foxe, a Protestant, wrote down how many of them had earned a living",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Protestant_martyrs_of_the_English_Reformation",
+     "note": "About half the entries have a trade."
+    },
+    {
+     "claim": "Wrong: bishops and priests",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/martyrs",
+     "note": "7.3 percent were clergymen."
+    },
+    {
+     "claim": "Wrong: lords and knights; lawyers and merchants",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Protestant_martyrs_of_the_English_Reformation",
+     "note": "No lord in the list; about 9 gentlemen, 1 or 2 lawyers, 2 merchants."
+    },
+    {
+     "claim": "Context: weavers, shoemakers, butchers and laborers were among the dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_Protestant_martyrs_of_the_English_Reformation",
+     "note": "All four are in the list."
+    },
+    {
+     "claim": "Context: 'at least 56 were women'",
+     "result": "uncertain",
+     "source": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/martyrs",
+     "note": "'AT LEAST' IS NOT SAFE. Most counts give exactly 56 (Ridley; Wikipedia; Grokipedia), but Smith has 51, Wikipedia's Marian Restoration 'around 51', and a thesis 57. 56 is the usual figure, not a floor. FIX: 'and by most counts 56 were women'."
+    },
+    {
+     "claim": "Context: 'Bloody Mary' came later, from Protestants",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mary_I_of_England",
+     "note": "'emerged from Protestant polemics'; in use by the 17th century (Wikipedia)."
+    },
+    {
+     "claim": "Context: Foxe's book was chained in cathedrals and fed anger at Catholics",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Foxe's_Book_of_Martyrs",
+     "note": "Orders of 1570 and 1571; many copies chained to lecterns."
+    }
+   ]
+  },
+  "7b0471dcef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: under the law of 1585, setting foot in England was enough",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/ENGref/er85.html",
+     "note": "It was not lawful for such a priest to 'come into, be, or remain' in the realm; every such offense 'high treason'."
+    },
+    {
+     "claim": "Pius V in 1570 declared Elizabeth no true queen and freed her subjects from obeying her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elizabeth_I",
+     "note": "Regnans in Excelsis."
+    },
+    {
+     "claim": "More than a hundred priests put to death as traitors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elizabeth_I",
+     "note": "About 126 of about 183 Catholics executed."
+    },
+    {
+     "claim": "Wrong choices: speaking against the queen; carrying the pope's letters; saying mass",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/ENGref/er85.html",
+     "note": "None is the test in the law of 1585. Two were treason under OTHER laws, both of 1571 (saying that she ought not to be queen; publishing or bringing in papal bulls), so the stem must keep '1585'."
+    },
+    {
+     "claim": "Context: spared only if he gave himself up within days and swore the oath",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/ENGref/er85.html",
+     "note": "Within three days of coming in, with the oath of the queen's first year."
+    },
+    {
+     "claim": "Context: anyone who hid a priest could be put to death",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/ENGref/er85.html",
+     "note": "'adjudged a felon, without benefit of clergy, and suffer death'."
+    },
+    {
+     "claim": "Context: Cecil said treason, not religion; Allen, who trained them, said that they suffered for their faith",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/humanities/news-wires-white-papers-and-books/debate-elizabeths-catholic-policies",
+     "note": "Both paraphrases match the two pamphlets as summarized there."
+    }
+   ]
+  },
+  "f533adca2f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Stubbs's book told her not to marry the French duke of Anjou",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Stubbs",
+     "note": "The Discovery of a Gaping Gulf, 1579."
+    },
+    {
+     "claim": "His right hand was cut off; he took off his hat with his left, cried 'God save the Queen' and fainted",
+     "result": "ok",
+     "source": "https://www.spartacus-educational.com/TUDstubbsJ.htm",
+     "note": "November 3, 1579. The hat and the words are Camden's; the faint is from another eyewitness there and from Wikipedia. F20 gives all of it to Camden: mend the sheet."
+    },
+    {
+     "claim": "Wrong choices: war with Spain, her cousin's death, naming an heir",
+     "result": "ok",
+     "source": "https://cambridge.org/core/journals/historical-journal/article/abs/counsel-public-debate-and-queenship-john-stubbss-the-discoverie-of-a-gaping-gulf-1579/773B2901E434A4ADF7DA08081BDB79E1",
+     "note": "Mears's account has two lines of attack, both on the marriage. No summary read has him warn her off any of the three. The book itself was not read."
+    },
+    {
+     "claim": "Context: Anjou was the French king's brother and a Catholic; her 'frog'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou",
+     "note": "Brother of Henry III."
+    },
+    {
+     "claim": "Context: she used the talks to win French help against Spain and never married",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elizabeth_I",
+     "note": "She 'leveraged the talks to extract French support for Dutch rebels' until he died in 1584."
+    }
+   ]
+  },
+  "a9c7788a12": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Walsingham had arranged the secret way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots",
+     "note": "'Walsingham had deliberately arranged for Mary's letters to be smuggled out of Chartley.' His agent Gifford and her jailer Paulet set it up with the brewer; neither is a choice."
+    },
+    {
+     "claim": "Prisoner for nineteen years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots",
+     "note": "May 1568 to February 1587."
+    },
+    {
+     "claim": "Letters hidden in beer barrels, 1586",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babington_Plot",
+     "note": "A watertight box in a beer barrel; Grokipedia has the barrel's stopper."
+    },
+    {
+     "claim": "Wrong: Babington, Mendoza, Guise",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Babington_Plot",
+     "note": "Each had a part in the plot or its hopes; none set up the post."
+    },
+    {
+     "claim": "Context: a double agent, the brewer in on it, a codebreaker",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Babington_Plot",
+     "note": "Gifford, a brewer in Walsingham's pay, and Phelippes."
+    },
+    {
+     "claim": "Context: Mary agreed to the plot in a letter",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Babington_Plot",
+     "note": "July 17, 1586: 'then shall it be time to set the six gentlemen to work'."
+    },
+    {
+     "claim": "Context: beheaded in February 1587 on a warrant that Elizabeth had signed; the official sent to the Tower",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots",
+     "note": "Signed February 1; the council sent it off without telling her; Davison was put in the Tower."
+    }
+   ]
+  },
+  "5814b46b02": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Elizabeth sent soldiers in 1585 to the Netherlands, in revolt against Philip",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Nonsuch",
+     "note": "6,400 foot and 1,000 horse, under Leicester; August 1585."
+    },
+    {
+     "claim": "Philip had been called king of England while married to Mary I",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philip_II_of_Spain",
+     "note": "1554 to 1558."
+    },
+    {
+     "claim": "His reasons: religion, the raids and the help to the Dutch",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philip_II_of_Spain",
+     "note": "Grokipedia's Spanish Armada page agrees and adds the execution of Mary, Queen of Scots; the stem does not say that three were all."
+    },
+    {
+     "claim": "Wrong: Portugal, southern Italy, the Philippines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philip_II_of_Spain",
+     "note": "He ruled all three in 1585; the English army of that year went to the Dutch only."
+    },
+    {
+     "claim": "Context: Philip took the treaty as a declaration of war",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Nonsuch",
+     "note": ""
+    },
+    {
+     "claim": "Context: the fleet was to meet his army in the Netherlands and bring it to England",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Spanish_Armada",
+     "note": "Parma's army."
+    },
+    {
+     "claim": "Context: the two quotations from Tilbury",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Speech_to_the_Troops_at_Tilbury",
+     "note": "Word for word in Sharp's text: 'the body but of a weak, feeble woman' and 'the heart and stomach of a king'. Most historians accept it; a few doubt it."
+    }
+   ]
+  },
+  "1d9281738a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: what Coryat had never seen before was women acting",
+     "result": "ok",
+     "source": "https://www.djo.org.uk/all-the-year-round/volume-vi/page-360.html",
+     "note": "SETTLED. This page quotes him: 'For I saw women acte, a thing that I never saw before, though I have heard that it hath beene vsed in London'. The passage was also found in the archive.org scan of the 1905 reprint of the Crudities, vol. 1, in the Venice chapter."
+    },
+    {
+     "claim": "The quotation 'a thing that I never saw before'",
+     "result": "ok",
+     "source": "https://www.djo.org.uk/all-the-year-round/volume-vi/page-360.html",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Venice, 1608; he thought the house poor beside England's",
+     "result": "ok",
+     "source": "https://archive.org/stream/coryatscrudities01coryuoft/coryatscrudities01coryuoft_djvu.txt",
+     "note": "'very beggarly and base' beside the English playhouses."
+    },
+    {
+     "claim": "Wrong: a sung play, painted scenes, candlelight",
+     "result": "ok",
+     "source": "https://archive.org/stream/coryatscrudities01coryuoft/coryatscrudities01coryuoft_djvu.txt",
+     "note": "The passage has a comedy, women acting, masked courtesans and men on stools in the yard; none of the three wrong choices is in it."
+    },
+    {
+     "claim": "A penny to stand in the yard; the Globe built in 1599 from the old playhouse's timbers by Shakespeare's company",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Globe_Theatre",
+     "note": ""
+    },
+    {
+     "claim": "Context: boys played the women's parts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Globe_Theatre",
+     "note": ""
+    },
+    {
+     "claim": "Context: the women did it as well as any man",
+     "result": "ok",
+     "source": "https://www.djo.org.uk/all-the-year-round/volume-vi/page-360.html",
+     "note": "'with as good a grace, action, gesture ... as euer I saw any masculine actor'."
+    },
+    {
+     "claim": "Context: a quarrel with the landlord; the timbers carried across the Thames",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Theatre",
+     "note": "Giles Allen; pulled down December 28, 1598, and later ferried over."
+    }
+   ]
+  },
+  "cd28661f7e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a curved spine, but two sound arms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
+     "note": "Severe scoliosis; 'no evidence of the withered arm'."
+    },
+    {
+     "claim": "Killed at Bosworth in 1485; Henry Tudor took the crown",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+     "note": ""
+    },
+    {
+     "claim": "Writers under the Tudors gave him a crooked back and a withered arm, and Shakespeare used it",
+     "result": "ok",
+     "source": "https://medieval.ucdavis.edu/YORK.DURHAM/Richard.III.html",
+     "note": "More has both ('crooked-backed'; 'a shriveled, withered and small arm'). Wikipedia: Shakespeare has 'a hunch, a limp and a withered arm'."
+    },
+    {
+     "claim": "Skeleton dug up in 2012; DNA from descendants of Richard's sister",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
+     "note": "Michael Ibsen and Wendy Duldig, from Anne of York by the female line."
+    },
+    {
+     "claim": "Wrong choices: a straight spine (two), a withered arm (two)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England",
+     "note": "The bones rule out each."
+    },
+    {
+     "claim": "Context: one shoulder a little higher, nothing to make him limp",
+     "result": "ok",
+     "source": "https://www.cam.ac.uk/research/news/scientists-use-3d-scans-to-uncover-the-truth-about-richard-iiis-spinal-condition",
+     "note": "'his right shoulder a little higher than the left'; 'no evidence' of 'an overt limp'."
+    },
+    {
+     "claim": "Context: the blacker Richard looked, the better for Henry",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Richard_III_of_England",
+     "note": "'it helped to legitimise Henry VII's seizure of the throne'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "RESERVE R1 (Smithfield, July 30, 1540): THE FACTS HOLD; TWO SMALL MENDS. The six: the priests Thomas Abel, Edward Powell and Richard Fetherston, and the preachers Robert Barnes, William Jerome and Thomas Garrard, drawn on hurdles from the Tower, one of each side on each hurdle. The three priests: condemned by Parliament's act for denying the king's supremacy and for holding that his marriage to Catherine was good; hanged, drawn and quartered as traitors. The other three: burned as heretics. Wikipedia calls them Lutheran pastors, and Garrard had also sold Luther's books, so the key 'Preached what Luther taught' is true. But the act named no particular heresy, they had no trial, and the chronicler Hall says that even the sheriffs could not tell why they died; most people put it down to their preaching against Bishop Gardiner. So 'What had they done?' claims a little too much. MEND 1: ask 'He had the other three burned as heretics. What had they done?' and say in the context that Parliament condemned them without a trial and did not name the heresy. MEND 2: nothing in the context should say that only the first three were priests (Barnes had been a friar, from memory; not checked). Wrong choices: none is in any source read. Hiding monks and praying for the pope do not fit men who preached against Rome; no source has them mocking the king's wife. Jerome's own preaching was not sourced separately. Sources: https://en.wikipedia.org/wiki/Robert_Barnes_(martyr) ; https://tudorsociety.com/30-july-1540-executions-of-reformers-and-catholics (Hall's text) ; https://en.wikipedia.org/wiki/Thomas_Garret . THE AUTHOR'S TWO WEAK SOURCES are both settled: see the key checks of 5b39303f43 (Lacey Baldwin Smith) and 1d9281738a (Coryat's own words). FACT SHEET: F11 should add that the count of women runs from 51 to 57; F20 should not give the faint to Camden. NOT REACHED: the John Foxe Project's table of martyrs (dhi.ac.uk) refused the fetch, so the tally of trades is from Wikipedia's list."
+}
