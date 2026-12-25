@@ -1,0 +1,739 @@
+{
+ "unit": "america-overseas",
+ "questions": {
+  "5dcfcd1030": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the law of 1890 let in other countries' raw sugar untaxed",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/tariff-1890-mckinley-tariff-5869/fulltext",
+     "note": "The act's own free list, item 726: sugars 'not above number sixteen Dutch standard in color', from any country. Better sugar still paid half a cent a pound (paragraph 237), so keep the word 'raw' in the key."
+    },
+    {
+     "claim": "Wrong: put the sugar tax on Hawaii as well",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/tariff-1890-mckinley-tariff-5869/fulltext",
+     "note": "The act was read: it does not name Hawaii, and raw sugar was free to all. Its section 3 let a president tax the sugar of a country that taxed American goods unfairly; no source read has it used on Hawaii."
+    },
+    {
+     "claim": "Wrong: set a limit on what Hawaii could sell",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/tariff-1890-mckinley-tariff-5869/fulltext",
+     "note": "No limit on quantity in the act. The law shut out nothing and limited nothing in sugar."
+    },
+    {
+     "claim": "Wrong: shut out sugar grown by contract workers",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/tariff-1890-mckinley-tariff-5869/fulltext",
+     "note": "False as worded. But section 51 did bar goods 'manufactured wholly or in part in any foreign country by convict labor', so NEVER change 'contract' to 'convict' or 'forced'."
+    },
+    {
+     "claim": "Hawaii's sugar free since 1876 while almost everyone else's was taxed; the planters grew rich; many were Americans or their sons",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-part-ii-chapter-v-hawaii/",
+     "note": "Taussig: the planters who took the high profits 'were chiefly Americans, or of American extraction'."
+    },
+    {
+     "claim": "The price was said to have fallen from $100 a ton to $60 in a single day",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-part-ii-chapter-v-hawaii/",
+     "note": "The economist Frank Taussig repeats it as hearsay ('it is said'), citing C. Whitney's book on the islands, page 194. Whitney's own page was not found. The stem's 'was said to' is right and must stay. Grokipedia (McKinley_Tariff) gives the same sums."
+    },
+    {
+     "claim": "The law raised the taxes on many foreign goods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/McKinley_Tariff",
+     "note": "Average duties from 38 to 49.5 percent; signed October 1, 1890."
+    },
+    {
+     "claim": "Context: up to two cents a pound to growers at home, most of them in Louisiana, at the taxpayers' cost",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/tariff-1890-mckinley-tariff-5869/fulltext",
+     "note": "Paragraph 231: 'two cents per pound', paid 'from any moneys in the Treasury', from July 1, 1891; 1.75 cents for lower grades. Taussig names the Louisiana growers, and says that Hawaii's got nothing."
+    },
+    {
+     "claim": "Context: one cause of 1893 beside the quarrel over her powers; the planters did not all want to join",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-part-ii-chapter-v-hawaii/",
+     "note": "'Among the planters themselves there was some division of opinion on the expediency of annexation.' Wikipedia (Overthrow) gives the constitution as the other cause."
+    }
+   ]
+  },
+  "4db1cf6bd7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: she expected the government in Washington to put her back",
+     "result": "ok",
+     "source": "https://libweb.hawaii.edu/digicoll/annexation/protest/liliu2.php",
+     "note": "She yielded 'until such time as the Government of the United States shall', on seeing the facts, 'undo the action of its representatives and reinstate me'."
+    },
+    {
+     "claim": "Quotation in the stem: she gave up her power \"under protest\"",
+     "result": "error",
+     "source": "https://libweb.hawaii.edu/digicoll/annexation/protest/liliu2.php",
+     "note": "The words in quotation marks are not hers. The document reads 'I do, under this protest and impelled by said forces, yield my authority'. FIX: take the quotation marks off (she gave up her power under protest, and only for a time) or quote 'under this protest'."
+    },
+    {
+     "claim": "Wrong: a rising of her own people",
+     "result": "ok",
+     "source": "https://libweb.hawaii.edu/digicoll/annexation/protest/liliu2.php",
+     "note": "She yielded 'to avoid any collision of armed forces, and perhaps the loss of life'. The failed royalist rising came in January 1895."
+    },
+    {
+     "claim": "Wrong: a warship sent from Britain",
+     "result": "ok",
+     "source": "http://digitalarchives.hawaii.gov/item/ark:70111/1Gkx",
+     "note": "False: the protest names only the United States, and no source has her asking for a ship. BUT Hawaii's State Archives hold drafts of January 30 and 31, 1893, to Queen Victoria, the president of France and the German emperor, which the catalog says seek mediation by the British government. So keep 'warship'; never soften the choice to 'Queen Victoria' or 'the British government'."
+    },
+    {
+     "claim": "Wrong: a vote of Hawaii's lawmakers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lili%CA%BBuokalani",
+     "note": "The session had been closed on January 14, 1893; nothing in her protest looks to them."
+    },
+    {
+     "claim": "Men with rifles forced the constitution of 1887 on her brother, and it took most of the crown's power",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1887_Constitution_of_the_Hawaiian_Kingdom",
+     "note": "The Honolulu Rifles; the absolute veto, the choice of nobles and rule without the cabinet all went. Kalakaua was her brother."
+    },
+    {
+     "claim": "She put her own plan off; a committee of lawyers and businessmen set out to overthrow her",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom",
+     "note": "The Committee of Safety, thirteen men."
+    },
+    {
+     "claim": "Stevens landed more than 160 armed sailors and Marines near her palace",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Cleveland%27s_message_to_Congress,_18_December_1893",
+     "note": "Cleveland: 'upwards of 160 in all'. Wikipedia and Grokipedia: 162, on January 16, from the USS Boston. They did not enter the palace grounds or fire."
+    },
+    {
+     "claim": "Context quote: 'undo the action of its representatives and reinstate me'",
+     "result": "ok",
+     "source": "https://libweb.hawaii.edu/digicoll/annexation/protest/liliu2.php",
+     "note": ""
+    },
+    {
+     "claim": "Context: Cleveland took her side, but she never got her throne back",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Cleveland%27s_message_to_Congress,_18_December_1893",
+     "note": ""
+    },
+    {
+     "claim": "Context: a British admiral restored the kingdom in 1843 after one of his own captains had seized it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paulet_affair",
+     "note": "Captain Lord George Paulet, February 25; Admiral Richard Thomas, his superior on the Pacific Station, July 31."
+    }
+   ]
+  },
+  "c051d10190": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Dole answered that the president had no right to interfere",
+     "result": "ok",
+     "source": "https://libweb.hawaii.edu/digicoll/annexation/blount/br1276.php",
+     "note": "December 23, 1893, to Willis: 'We do not recognize the right of the President of the United States to interfere in our domestic affairs.' He goes on that such a right could come by the act of his own government."
+    },
+    {
+     "claim": "Wrong: only Congress could give such an order",
+     "result": "ok",
+     "source": "https://libweb.hawaii.edu/digicoll/annexation/blount/br1277.php",
+     "note": "The whole letter was read (pages 1276 to 1282). He never says it. Page 1277 cites President Jackson's message of 1836, but as American policy, not as a claim for Congress's power. He denies the right to the United States altogether."
+    },
+    {
+     "claim": "Wrong: the queen must pardon his men first",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1894app2/d470",
+     "note": "Not in Dole's letter. The pardon was Cleveland's own term, and she had promised it in writing on December 18, the day before Willis went to Dole."
+    },
+    {
+     "claim": "Wrong: the islanders must vote on it first",
+     "result": "ok",
+     "source": "https://libweb.hawaii.edu/digicoll/annexation/blount/br1282.php",
+     "note": "Not in the letter. He calls the will of the men who backed his government 'the only earthly authority we recognize'."
+    },
+    {
+     "claim": "Blount blamed the minister and the Marines he had landed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Blount_Report",
+     "note": "Report of July 17, 1893: forces landed 'upon false pretexts'. A Senate report of 1894 (Morgan) cleared Stevens; a line for the card."
+    },
+    {
+     "claim": "Cleveland told Congress that 'a substantial wrong' had been done, and would not take the islands",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Cleveland%27s_message_to_Congress,_18_December_1893",
+     "note": "'A substantial wrong has thus been done'; he would not send the treaty to the Senate again."
+    },
+    {
+     "claim": "Dole was the son of American missionaries and head of the new government",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sanford_B._Dole",
+     "note": ""
+    },
+    {
+     "claim": "His government was set up to last only until it could join the United States",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Proclamation_of_the_Committee_of_Safety,_January_17,_1893",
+     "note": "'to exist until terms of union with the United States of America have been negotiated and agreed upon'."
+    },
+    {
+     "claim": "Context: 'Dole wrote, and Cleveland left the matter to Congress'",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/Cleveland%27s_message_to_Congress,_18_December_1893",
+     "note": "The order is turned round. Cleveland handed the matter to Congress in his message of December 18, 1893, five days BEFORE Dole's answer. FIX: 'Dole wrote. Cleveland had already left the matter to Congress, which did nothing for the queen.'"
+    },
+    {
+     "claim": "Context: more than 21,000 Hawaiians signed against joining in 1897; the treaty never won two-thirds of the Senate",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/hawaii-petition",
+     "note": "21,269 names, more than half of the 39,000 Native Hawaiians and part-Hawaiians; only 46 senators would vote for it."
+    },
+    {
+     "claim": "Context: taken in July 1898, during the war with Spain, by a resolution that needed only a majority in each house",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Newlands_Resolution",
+     "note": "House 209 to 91, Senate 42 to 21, signed July 7. The Senate's vote was exactly two-thirds of those voting, so never write that it fell short of two-thirds."
+    }
+   ]
+  },
+  "77bbc2aff1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Rickover decided that a fire in the ship's own coal was the most likely cause",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/How_the_Battleship_Maine_Was_Destroyed",
+     "note": "Wikipedia (both pages) and Grokipedia (USS_Maine) agree."
+    },
+    {
+     "claim": "Wrong: a mine laid by Cuban rebels",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/USS_Maine_(1889)",
+     "note": "He concluded that no mine did it. The board of 1898 blamed a mine but could fix it on no 'person or persons'."
+    },
+    {
+     "claim": "Wrong: a steam boiler that had burst",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/USS_Maine_(1889)",
+     "note": "Not his finding. A search extract of the Navy's documents has the board of 1898 clearing the boilers: only two aft ones were lit, at low pressure, and the forward ones were found in fair condition."
+    },
+    {
+     "claim": "Wrong: a torpedo from a Spanish boat",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/USS_Maine",
+     "note": "Not his finding. The board of 1911 is quoted there as saying 'a mine or a torpedo', so the choice is a live one."
+    },
+    {
+     "claim": "February 15, 1898, Havana; about 260 of her crew died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/USS_Maine",
+     "note": "Counts run from 258 to 268; 'about 260' is right."
+    },
+    {
+     "claim": "Two New York papers called 'yellow'; both pointed at Spain",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1866-1898/yellow-journalism",
+     "note": "True. The name itself came from the comic strip the Yellow Kid, so 'called yellow for their wild stories' is loose. Optional: 'known as the yellow press for their wild stories'."
+    },
+    {
+     "claim": "A Navy board said in March that a mine sank her; war by late April",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/USS_Maine_(1889)",
+     "note": "The Sampson board."
+    },
+    {
+     "claim": "Rickover had engineers study the evidence in the 1970s; the book is of 1976",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/USS_Maine_(1889)",
+     "note": "Begun in 1974; Ib Hansen and Robert Price did the technical part."
+    },
+    {
+     "claim": "Context: his book 'said that nothing had broken in from outside'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/How_the_Battleship_Maine_Was_Destroyed",
+     "note": "True in substance. The engineers' own words are weaker: no compelling evidence that a blast outside began it. Safer: 'found no sign that anything had broken in from outside'. Rickover's own page could not be opened."
+    },
+    {
+     "claim": "Context: a bunker lay beside the gunpowder; the board of 1911 still blamed a blast outside; the study of 1998 could not settle it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/USS_Maine_(1889)",
+     "note": "1911: outside, but weaker and farther aft. 1998 (National Geographic): a coal fire could have done it, and so could a small mine."
+    },
+    {
+     "claim": "Context: Hearst's 'I'll furnish the war' comes from one reporter's book and no telegram has been found",
+     "result": "ok",
+     "source": "https://ajrarchive.org/Article.asp?id=2429",
+     "note": "James Creelman, On the Great Highway, 1901; W. Joseph Campbell calls it a legend. Told as a legend here, which is right."
+    }
+   ]
+  },
+  "7ae7a6244f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: by Holliday's account the men had been sent for food or tools",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11102/11102-h/11102-h.htm",
+     "note": "Two men of the 10th 'were ordered to the rear by Lieutenant Fleming', 'for the purpose of bringing either rations or entrenching tools'."
+    },
+    {
+     "claim": "Wrong: they were looking for their regiments",
+     "result": "error",
+     "source": "https://www.gutenberg.org/files/11102/11102-h/11102-h.htm",
+     "note": "A SECOND RIGHT ANSWER. Holliday himself writes that some of the men, all recruits of under six months, 'often showed their desire to be with their commands' when the firing lulled, and that when they got permission to go to the rear they nearly always came back. It is also the very reason that Roosevelt says the men gave him ('saying that they wished to find their own regiments'). FIX: replace it with 'They had heard a bugle call them back' (no bugle or call to fall back is in the letter)."
+    },
+    {
+     "claim": "Wrong: they had been told the fight was won; they were guarding Spanish prisoners",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11102/11102-h/11102-h.htm",
+     "note": "Neither is in the letter."
+    },
+    {
+     "claim": "Other reasons that Holliday gives, which must never become wrong choices",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11102/11102-h/11102-h.htm",
+     "note": "Carrying the wounded, fetching ammunition, fetching water, losing their way, wanting to be with their own commands, and being relieved (the next day)."
+    },
+    {
+     "claim": "The Rough Riders fought up the hills outside Santiago on July 1, 1898, beside the Buffalo Soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_San_Juan_Hill",
+     "note": ""
+    },
+    {
+     "claim": "Roosevelt praised the Black soldiers after the battle",
+     "result": "ok",
+     "source": "https://www.nps.gov/prsf/learn/historyculture/buffalo-soldiers-and-the-spanish-american-war.htm",
+     "note": ""
+    },
+    {
+     "claim": "The next year he wrote 'drift to the rear' and that he had drawn his revolver",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/13000/pg13000-images.html",
+     "note": "The Rough Riders (1899), read. He says it of 'colored infantrymen' with no officers; Holliday answers for the 10th Cavalry. 'Some of them' covers both."
+    },
+    {
+     "claim": "Holliday, a sergeant of the 10th Cavalry who had been there, answered in a newspaper",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11102/11102-h/11102-h.htm",
+     "note": "Troop B; letter to the editor of the New York Age, dated Fort Ringgold, Texas, April 22, 1899. The day it was printed was not confirmed: give the letter's date only. He answers the statement as an Age editorial of April 13 reported it."
+    },
+    {
+     "claim": "Context: others carried the wounded; Roosevelt came the next day and said that he had seen his mistake",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/11102/11102-h/11102-h.htm",
+     "note": "The colonel 'had seen his mistake and found them to be far different men from what he supposed'."
+    },
+    {
+     "claim": "Context: Rough Riders and Black cavalrymen went up Kettle Hill together, nearly all on foot; the 24th Infantry helped to take San Juan Hill",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_San_Juan_Hill",
+     "note": "Who reached each top first is told in different ways (most reports name Sergeant George Berry of the 10th on Kettle Hill). The context names no first, and should not."
+    },
+    {
+     "claim": "Context: less than four months; about 385 died in battle and about 2,000 of other causes, mostly disease",
+     "result": "ok",
+     "source": "https://www.va.gov/opa/publications/factsheets/fs_americas_wars.pdf",
+     "note": "385 and 2,061 (read as a search extract of the Department of Veterans Affairs' sheet, which dates the war 1898 to 1902)."
+    }
+   ]
+  },
+  "25bae25113": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a pretend battle that Spain would lose",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1898)",
+     "note": "Governor Fermin Jaudenes, with Dewey and General Wesley Merritt, through the Belgian consul Edouard Andre. Grokipedia (Battle_of_Manila) agrees."
+    },
+    {
+     "claim": "Wrong: a night march through an open gate",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1898)",
+     "note": "The attack came by day, with ships and a shelled fort."
+    },
+    {
+     "claim": "Wrong: a sale of the city for $20 million",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/sp1898.asp",
+     "note": "That sum was for the whole Philippines, in the treaty of December 10, 1898; it was no part of the bargain in Manila."
+    },
+    {
+     "claim": "Wrong: a joint attack on Aguinaldo's army",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1898)",
+     "note": "The Filipinos were warned to stay out, not attacked."
+    },
+    {
+     "claim": "Aguinaldo's army had driven the Spanish back into Manila; Dewey sank the ships in May; an American ship brought Aguinaldo home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emilio_Aguinaldo",
+     "note": "The McCulloch, May 19."
+    },
+    {
+     "claim": "Spain's governor feared the Filipinos and sent a secret message to Dewey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1898)",
+     "note": "The suggestion was the governor's; Dewey first refused for want of troops."
+    },
+    {
+     "claim": "Context: an old fort shelled on August 13; the Filipinos ordered to stay out; some men died when part of the show turned real",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1898)",
+     "note": "Fort San Antonio Abad. The dead: 6 Americans and 49 Spaniards in the fight, 19 Americans in all by the same page; Grokipedia's counts do not agree with each other. 'Some men died' is the right way to say it."
+    },
+    {
+     "claim": "Context: the treaty took no account of Aguinaldo's independence; Puerto Rico and Guam; the Philippines for $20 million",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/sp1898.asp",
+     "note": "The text names neither Aguinaldo nor any Filipino government."
+    },
+    {
+     "claim": "Context: February 4, 1899, an American sentry fired on Filipino soldiers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War",
+     "note": "Private William Grayson."
+    }
+   ]
+  },
+  "0c7aa55406": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Waller spoke because Smith swore that he had given no such order",
+     "result": "ok",
+     "source": "https://historynet.com/laws-war-kill-orders/",
+     "note": "Smith, called by the prosecution, swore that he had never given Waller any special instructions; Waller then brought out the orders and called three officers. Wikipedia (Jacob_H._Smith, Littleton_Waller) agrees: April 7, 1902."
+    },
+    {
+     "claim": "Wrong: the court offered to free him if he talked",
+     "result": "ok",
+     "source": "https://historynet.com/laws-war-kill-orders/",
+     "note": "In no source."
+    },
+    {
+     "claim": "Wrong: a New York newspaper printed the order first",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jacob_H._Smith",
+     "note": "The order came out at the trial. The New York Journal's famous cartoon is of May 5, 1902, after it."
+    },
+    {
+     "claim": "Wrong: President Roosevelt ordered him to tell all",
+     "result": "ok",
+     "source": "https://historynet.com/laws-war-kill-orders/",
+     "note": "In no source. Roosevelt acted afterwards."
+    },
+    {
+     "claim": "48 American soldiers killed on Samar in September 1901",
+     "result": "ok",
+     "source": "https://vfw.org/media-and-events/latest-releases/archives/2019/4/the-right-and-honorable-thing-to-do?p=1",
+     "note": "48 of 74, September 28, at Balangiga: the usual count. Wikipedia's Balangiga page alone gives 54."
+    },
+    {
+     "claim": "Smith's order: everyone who could bear arms, down to the age of ten; 'a howling wilderness'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jacob_H._Smith",
+     "note": ""
+    },
+    {
+     "claim": "Waller told his men not to make war on women and children",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jacob_H._Smith",
+     "note": "Said to Captain David Porter."
+    },
+    {
+     "claim": "Tried in 1902 for having eleven Filipino porters shot; silent at first about the order",
+     "result": "ok",
+     "source": "https://historynet.com/laws-war-kill-orders/",
+     "note": "From March 17, 1902. His defense at first was the army's General Orders No. 100."
+    },
+    {
+     "claim": "Context: three officers backed him; the court let him go; another court found Smith guilty and had him only admonished; Roosevelt made him retire",
+     "result": "ok",
+     "source": "https://historynet.com/laws-war-kill-orders/",
+     "note": "11 to 2 for Waller. Smith's charge was 'conduct to the prejudice of good order and military discipline', not murder."
+    },
+    {
+     "claim": "Context: burned villages, torture with water, guarded camps",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/war",
+     "note": "The State Department has the villages, the torture and the camps. It also says that Filipino fighters tortured captives and terrorized those who worked with the Americans: the card should carry it."
+    },
+    {
+     "claim": "Context: about 4,200 Americans, some 20,000 Filipino soldiers, about 200,000 civilians or more, most of hunger and disease",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/war",
+     "note": "State Department: over 4,200, over 20,000, as many as 200,000. Wikipedia: historians mostly say 200,000 to 250,000, a cholera epidemic included. 'By the usual estimates' is fair, neither softened nor sharpened."
+    }
+   ]
+  },
+  "676e12c2fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Twain said that reading the treaty with Spain had changed his mind",
+     "result": "ok",
+     "source": "https://marktwainhouse.org/?p=19859",
+     "note": "'I have read carefully the treaty of Paris': the Mark Twain House gives it as what turned him, with having 'thought some more'."
+    },
+    {
+     "claim": "Wrong: meeting Aguinaldo; hearing from soldiers in Manila; visiting the Philippines",
+     "result": "ok",
+     "source": "https://worldhistory.us/american-history/mark-twain-and-the-anti-imperialist-league.php",
+     "note": "None is in the interview as any page read prints it (four pages, two of them as search extracts)."
+    },
+    {
+     "claim": "'a red-hot imperialist'; the eagle 'screaming into the Pacific'; 'opposed to having the eagle put its talons on any other land'",
+     "result": "ok",
+     "source": "https://twainsgeography.com/DBD/october-16-1900-tuesday",
+     "note": "New York Herald, October 1900, headed 'Mark Twain Home, An Anti-Imperialist'. The Library of Congress dates it October 15; the day-by-day record puts it under October 16. 'October 1900' is safe."
+    },
+    {
+     "claim": "Fighting for more than a year and a half by then",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War",
+     "note": "From February 4, 1899: twenty months."
+    },
+    {
+     "claim": "Vice president of the Anti-Imperialist League, which held to the consent of the governed",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/mod/1899antiimp.asp",
+     "note": "The platform of 1899 has the words. Grokipedia gives him as a vice president."
+    },
+    {
+     "claim": "Context quote: 'we do not intend to free, but to subjugate the people of the Philippines'",
+     "result": "ok",
+     "source": "https://worldhistory.us/american-history/mark-twain-and-the-anti-imperialist-league.php",
+     "note": ""
+    },
+    {
+     "claim": "Context: the treaty left the islanders' rights to Congress",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/19th_century/sp1898.asp",
+     "note": "Article IX."
+    },
+    {
+     "claim": "Context: Carnegie opposed the empire; Sumner's lecture and its meaning",
+     "result": "ok",
+     "source": "https://fee.org/articles/the-conquest-of-the-united-states-by-spain/",
+     "note": "Sumner: 'we are submitting to be conquered by her on the field of ideas and policies'. Carnegie: grokipedia.com/page/American_Anti-Imperialist_League."
+    }
+   ]
+  },
+  "d0ed5e4cac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the beet farmers wanted sugar from the islands to be taxed",
+     "result": "ok",
+     "source": "https://countrystudies.us/philippines/20.htm",
+     "note": "'American sugar beet, tobacco, and dairy farmers feared the competition of low-tariff insular products', and looked for protection in cutting the tie. EBSCO's page (search extract) says outright that the producers wanted independence so that tariffs could follow."
+    },
+    {
+     "claim": "Wrong: to sell their sugar there; to keep their taxes from going there; to buy farmland there",
+     "result": "ok",
+     "source": "https://countrystudies.us/philippines/20.htm",
+     "note": "In no source as the beet growers' reason. The islands sent sugar out; they did not buy it."
+    },
+    {
+     "claim": "Congress promised in 1916 to let the islands go once they had a steady government; no date",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jones_Law_(Philippines)",
+     "note": "August 29, 1916: 'as soon as a stable government can be established'."
+    },
+    {
+     "claim": "Filipino leaders kept coming to Washington to ask for a date",
+     "result": "ok",
+     "source": "https://openresearch-repository.anu.edu.au/handle/1885/111875",
+     "note": "Missions from 1919 to 1933-34 (search extract of Churchill's thesis)."
+    },
+    {
+     "claim": "Law of 1934, about ten years; independence July 4, 1946",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tydings%E2%80%93McDuffie_Act",
+     "note": "Signed March 24, 1934."
+    },
+    {
+     "claim": "Context: island sugar came in free and competed with theirs; Congress could tax it afterwards",
+     "result": "ok",
+     "source": "https://countrystudies.us/philippines/20.htm",
+     "note": "Wikipedia (Hare-Hawes-Cutting Act) also has farmers 'competing against tariff-free Filipino sugar'. The law of 1934 brought the duties in by steps."
+    },
+    {
+     "claim": "Context: tobacco and dairy farmers, and unions that wanted Filipino workers kept out",
+     "result": "ok",
+     "source": "https://countrystudies.us/philippines/20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: an elected assembly since 1907 under an American governor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philippine_Assembly",
+     "note": ""
+    }
+   ]
+  },
+  "97f4bed9f7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: a French engineer signed for Panama",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Philippe_Bunau-Varilla",
+     "note": "Philippe Bunau-Varilla. 'Engineer' is fair: trained at the Ecole Polytechnique, he worked on the French canal; the State Department calls him a French engineer."
+    },
+    {
+     "claim": "Wrong: a New York lawyer",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/strange-affair-taking-panama-canal-zone",
+     "note": "William Nelson Cromwell was the French company's lawyer and had a hand in the affair, but he signed nothing: only Hay and Bunau-Varilla did."
+    },
+    {
+     "claim": "Wrong: a railroad manager",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/strange-affair-taking-panama-canal-zone",
+     "note": "Panama Railroad men, Superintendent Shaler above all, helped the revolt by holding back Colombia's troops. None signed."
+    },
+    {
+     "claim": "Wrong: a Colombian general",
+     "result": "ok",
+     "source": "https://erenow.org/modern/thepathbetweentheseas/15.php",
+     "note": "Two signers only."
+    },
+    {
+     "claim": "Colombia's senate voted the treaty down in August 1903",
+     "result": "ok",
+     "source": "https://iilj.org/wp-content/uploads/2016/08/Panama-Canal-Treaty-of-1903.pdf",
+     "note": "August 12, 1903."
+    },
+    {
+     "claim": "The Nashville helped to keep Colombia's soldiers from crossing",
+     "result": "ok",
+     "source": "https://erenow.org/modern/thepathbetweentheseas/14.php",
+     "note": "Her commander barred troops from the railroad and landed about forty sailors. She let the Colombians land first, so 'helped to keep them from crossing' is exact; never 'from landing'."
+    },
+    {
+     "claim": "Recognized in three days; the treaty twelve days later; the envoys about two hours too late",
+     "result": "ok",
+     "source": "https://erenow.org/modern/thepathbetweentheseas/15.php",
+     "note": "November 3, 6 and 18, 1903. Signed at about seven in the evening; Amador and Boyd came in at about nine."
+    },
+    {
+     "claim": "A strip ten miles wide, forever",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/20th_century/pan001.asp",
+     "note": "Article II: 'in perpetuity', 'of the width of ten miles'. The treaty bears two names, John Hay's and Bunau-Varilla's."
+    },
+    {
+     "claim": "Context: he helped to pay for the revolt in return for the post of envoy",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/strange-affair-taking-panama-canal-zone",
+     "note": "$100,000 promised, sent in two halves; the new government's first act was to be his appointment."
+    },
+    {
+     "claim": "Context: he owned shares in the French company that sold its canal for $40 million",
+     "result": "ok",
+     "source": "https://erenow.org/modern/thepathbetweentheseas/15.php",
+     "note": "His family's firm held a 2,200,000-franc stake in the New Panama Canal Company."
+    },
+    {
+     "claim": "Context: Panama got $10 million and a yearly payment",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1899-1913/panama-canal",
+     "note": "$250,000 a year."
+    },
+    {
+     "claim": "Context quote: \"I took the Isthmus,\" Roosevelt said in a speech in 1911",
+     "result": "uncertain",
+     "source": "https://whitehousehistory.org/off-for-the-ditch",
+     "note": "The words are in doubt. The university's own printing of April 1911 has 'I took the Isthmus, started the canal' (Lowenfeld quotes it, and the Roosevelt Library's site follows it). The New York Times had 'I took the Canal Zone and let Congress debate'. The White House Historical Association, from Richard Collin's book, gives the text of the speech as 'I took a trip to the Isthmus, started the canal', and James Vivian, who studied the paper that Roosevelt read from, held the same (search extract). FIX: drop the quotation: 'Roosevelt said in a speech in 1911 that he had started the canal and left Congress to debate him', which every full version bears out; or give the words 'as his university printed them'."
+    },
+    {
+     "claim": "Context: ten years later the United States agreed to pay Colombia $25 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomson%E2%80%93Urrutia_Treaty",
+     "note": "Signed in 1914; the Senate approved it on April 20, 1921."
+    }
+   ]
+  },
+  "194dab4e16": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: after the order, 'Gold' on a shop meant that it was for white Americans",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": "'officials and employees alike came to equate the terms gold with white and silver with colored'. Harry Franck, 1913: the gold men were 'with a few exceptions' white American citizens."
+    },
+    {
+     "claim": "Wrong: for any skilled worker",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": "True of the pay lists before the order, false after it: supervisors, teachers and clerks of color were on the silver roll, and even Black Americans still on gold were sent to the silver window. The stem's 'after that' is needed."
+    },
+    {
+     "claim": "Wrong: it took American money only",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": "The signs told people which roll a place was for. A collectors' site adds that the shops took coupon books, not cash (search extract)."
+    },
+    {
+     "claim": "Wrong: for men with families",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": "In no source."
+    },
+    {
+     "claim": "Men from Barbados and other islands dug most of it",
+     "result": "ok",
+     "source": "https://pancanal.com/en/work-force/",
+     "note": "19,900 on contract from Barbados."
+    },
+    {
+     "claim": "Two lists; skilled men at first in gold and laborers in silver",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": ""
+    },
+    {
+     "claim": "An order of the chief engineer in 1906 moved men from one list to the other",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": "John Stevens held the post; the page gives the title. It put 'colored men' on gold hourly pay onto silver, 'excepting those from the United States'."
+    },
+    {
+     "claim": "Shops and post office windows marked 'Gold' or 'Silver'",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": ""
+    },
+    {
+     "claim": "Context: Black workers on silver whatever their skill, with few exceptions; housing, schools and pay as well",
+     "result": "ok",
+     "source": "https://www.archives.gov/publications/prologue/1997/summer/panama-canal",
+     "note": "The few Black Americans already on gold were left there and no more were hired for it. Franck says that all common laborers, whatever their color, were paid in silver, so keep 'white Americans' in the key and never 'white people'."
+    },
+    {
+     "claim": "Context: 5,609 dead since 1904; at least 4,500 Black workers; about 350 white Americans",
+     "result": "ok",
+     "source": "https://erenow.org/modern/thepathbetweentheseas/22.php",
+     "note": "McCullough, from the hospital records. The rest were other workers, so the two figures need not add up."
+    },
+    {
+     "claim": "Context: opened in August 1914",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Panama_Canal",
+     "note": "August 15, 1914."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: ok 7, error 2, uncertain 2. No key fails. The one serious error is a second right answer in the Holliday question; the rest are a clause each. ECONOMICS: the act of 1890 was read. It shut out no sugar and limited none; the only bar near it is section 51, on goods made by convicts. EMPIRE'S BALANCE: no line settles it. Harms and benefits both stand as facts. RESERVE R1 (Hawaii by joint resolution): FACTS CLEAR (46 senators for the treaty in the National Archives; House 209 to 91, Senate 42 to 21; signed July 7, 1898). Usable only if the last sentence of the Dole context goes, since it gives the answer. The Senate's 42 to 21 was exactly two-thirds of those voting: say that the TREATY lacked two-thirds, never the resolution. Texas came in the same way in 1845 (texas-mexico-and-the-trails-west, F10): do not key both. RESERVE R2 (what the court did to Smith): FACTS CLEAR. Guilty, and sentenced 'to be admonished by the reviewing authority'. Usable only in the Waller question's place, whose context tells it. Roosevelt retired him, so 'made him retire' may not be a wrong choice unless the stem says 'the court'. RESERVE R6 (Harry Franck): FACTS CLEAR, read in his Zone Policeman 88 (1913): the commission 'dexterously dodged the necessity of lining the Zone with the offensive signs' Black and White, and drew the line between Gold and Silver. Usable only in the gold roll question's place: it is the same fact. R3 (Sumner's title): the quotation is confirmed; the Mark Twain context gives it away, so usable only if that sentence goes. R4 (the Thomas): usable. August 21, 1901; about 500 teachers, though Wikipedia's own counts run to 600. R5 (the Yellow Kid): usable (State Department) if the Maine stem no longer explains 'yellow' by the wild stories. R7 (the envoy kept out): usable. McKinley turned Felipe Agoncillo down in Washington, and the commissioners in Paris would not deal with him. NOT CONFIRMED: the day the New York Age printed Holliday's letter; Rickover's own page (the scan would not open); Whitney's page 194 on the fall in price; Vivian's article itself. FACT SHEET: F8 should read 'under this protest'; F64 needs the doubt about the speech; F41's 54 is one page's alone. FOR THE CARD: the queen's letters of January 1893 to other rulers; the Senate's report of 1894 that cleared Stevens; cruelty on both sides in the Philippine war."
+}

@@ -434,3 +434,8 @@ each as a twin: at most two a unit, three in `boom-and-crash` and `roosevelts-ne
   'A mistake that he would correct' goes. The Garfield question (tycoons-and-workers, judge.json, c32860df6b) is
   to come in here: nothing in it is open. This unit names the Sherman Act in its Northern Securities stem, so
   that wrong choice wants another real law of those years. No unit over eleven: the weakest of the eleven leaves.
+- `america-overseas`, after the fact-check: take its mends. The Holliday question's wrong choice on the men's
+  regiments goes (a second right answer). The queen 'under this protest', or no quotation marks. Cleveland had
+  ALREADY left the matter to Congress when Dole answered. Roosevelt in 1911: he had started the canal and left
+  Congress to debate him; 'I took the Isthmus' stays off the question and the card, since the text is in doubt.
+  R4 (the teachers on the Thomas) and R7 (the envoy kept out) are the usable reserves.
