@@ -29,10 +29,10 @@
      "note": ""
     },
     {
-     "claim": "Wrong: voted to ask France for an alliance (Lee's motion of June 7 spoke of foreign alliances, but the treaty plan was a separate, later step)",
+     "claim": "Wrong: voted to ask France for an alliance",
      "result": "ok",
-     "source": "https://grokipedia.com/page/United_States_Declaration_of_Independence",
-     "note": "The judge drops this choice. If it is kept: Lee's resolution had three parts, and the second urged foreign alliances; only the first was adopted on July 2, so the choice is wrong, but it is the weakest of the four."
+     "source": "https://www.archives.gov/milestone-documents/lee-resolution",
+     "note": "Lee's resolution of June 7 had three parts, and the second called for foreign alliances, but only the first (independence) was adopted on July 2; the treaty plan came in September 1776. Wrong, but close enough that the judge is right to drop it."
     },
     {
      "claim": "Wrong: picked Jefferson to write it (the committee was named on June 11)",
@@ -137,11 +137,328 @@
     {
      "claim": "Context: the Bill of Rights took up churches, newspapers and guns fifteen years later (ratified December 1791)",
      "result": "ok",
-     "source": "https://www.archives.gov/founding-docs/bill-of-rights",
+     "source": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights",
+     "note": ""
+    }
+   ]
+  },
+  "13ddbce9ff": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: Oliver Wolcott's family and neighbors made most of the 42,088",
+     "result": "ok",
+     "source": "https://archive.org/stream/sketcheschronicl00kilb/sketcheschronicl00kilb_djvu.txt",
+     "note": "P. K. Kilbourne's Litchfield history of 1859 prints the account in General Wolcott's own hand. Mrs. Marvin 6,058; Ruth Marvin 11,592; Laura 8,378; Mary Ann 10,790; Frederick 936: together 37,754. Mrs. Beach 2,002 (200 overcharged), 'sundry persons' 2,182, and 350 given to militia and a regiment. Total 42,088. American Heritage: 'family and neighbors (five women and one small boy)'."
+    },
+    {
+     "claim": "Wrong: gunsmiths from camp, British prisoners, the town's blacksmith and his sons",
+     "result": "ok",
+     "source": "https://archive.org/stream/sketcheschronicl00kilb/sketcheschronicl00kilb_djvu.txt",
+     "note": "None is in the account."
+    },
+    {
+     "claim": "Washington had the Declaration read to the troops in New York on July 9, 1776; a crowd of Sons of Liberty, soldiers and sailors pulled the statue down that night",
+     "result": "ok",
+     "source": "https://allthingsliberty.com/2014/09/the-statue-of-george-iii/",
+     "note": "The Park Service page on Bowling Green has the date."
+    },
+    {
+     "claim": "About two tons of lead covered in gold leaf; wagons, a schooner to Norwalk, oxcarts to Litchfield",
+     "result": "ok",
+     "source": "https://allthingsliberty.com/2014/09/the-statue-of-george-iii/",
+     "note": ""
+    },
+    {
+     "claim": "Context: Oliver Wolcott signed the Declaration that fall (ill in the summer, signed about October 1)",
+     "result": "ok",
+     "source": "https://www.nps.gov/parkhistory/online_books/declaration/bio55.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'By his family's count', Mariann made 10,790 and Ruth Marvin 11,592",
+     "result": "ok",
+     "source": "https://archive.org/stream/sketcheschronicl00kilb/sketcheschronicl00kilb_djvu.txt",
+     "note": "Both numbers stand in the general's own account, so 'By the general's own account' is truer than 'his family's count'. He counts cartridges (a ball and its powder rolled in paper), one ball to each."
+    },
+    {
+     "claim": "Context: Ruth Marvin was 'a neighbor's daughter of thirteen'",
+     "result": "uncertain",
+     "source": "https://ledger.litchfieldhistoricalsociety.org/ledger/students/1469",
+     "note": "The SAR page says thirteen. The Litchfield Historical Society gives her birth as December 20, 1763 (read in a search extract; the page refuses WebFetch), so she was twelve when the statue fell and thirteen only from December 20, 1776. The account has no date. FIX: 'a neighbor's daughter of twelve or thirteen'."
+    },
+    {
+     "claim": "Context: Ebenezer Hazard, New York's postmaster, wrote that the king's troops 'will probably have melted Majesty fired at them'",
+     "result": "ok",
+     "source": "https://www.annapolis.org/melted-majesty",
+     "note": "That page misprints him as Howard. Franklin made Hazard postmaster in New York in 1775 (Founders Online, search extract), and Cambridge's book on Hazard has a chapter called 'Melted Majesty'."
+    }
+   ]
+  },
+  "dce6f80e77": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the danger was the French in the Ohio country",
+     "result": "ok",
+     "source": "https://www.history.com/articles/ben-franklin-join-or-die-cartoon-french-indian-war",
+     "note": "Franklin's article of May 9, 1754 opened with the French taking the fort at the Forks of the Monongahela, the head of the Ohio (allthingsliberty.com, search extract). Grokipedia: the conflict over the Ohio River Valley."
+    },
+    {
+     "claim": "Printed in Franklin's Pennsylvania Gazette, Philadelphia, May 1754; eight pieces, New England as one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Join,_or_Die",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: taxes on paper and tea (from 1765), British soldiers lodged in towns (later), slave risings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Join,_or_Die",
+     "note": "The article and the histories of the cartoon name none of these for 1754."
+    },
+    {
+     "claim": "Context: Franklin feared French forts behind the settlements and raids on the frontier",
+     "result": "ok",
+     "source": "https://www.history.com/articles/ben-franklin-join-or-die-cartoon-french-indian-war",
+     "note": ""
+    },
+    {
+     "claim": "Context: used against the Stamp Act in 1765; Revere put it on the Massachusetts Spy, Boston, July 7, 1774",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Join,_or_Die",
+     "note": ""
+    }
+   ]
+  },
+  "57a938017c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Preston said he stood in front of his men's guns, 'between the soldiers and the mob'",
+     "result": "ok",
+     "source": "https://www.digitalhistory.uh.edu/active_learning/explorations/revolution/account1.cfm",
+     "note": ""
+    },
+    {
+     "claim": "Several witnesses backed him (Morton, Cornwall, Murray, Hinkley put him in front or between)",
+     "result": "ok",
+     "source": "https://famous-trials.com/massacre/210-evidence",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: across the street, in the Custom House, at the barracks",
+     "result": "ok",
+     "source": "https://www.digitalhistory.uh.edu/active_learning/explorations/revolution/account1.cfm",
+     "note": ""
+    },
+    {
+     "claim": "Revere advertised the print on March 26, 1770, three weeks after the shooting",
+     "result": "ok",
+     "source": "https://www.paulreverehouse.org/a-glorious-tribute-which-embalms-the-dead-paul-revere-and-henry-pelhams-boston-massacre/",
+     "note": ""
+    },
+    {
+     "claim": "The print: neat row, sword raised, crowd that does nothing",
+     "result": "ok",
+     "source": "https://www.masshist.org/database/2",
+     "note": "The sword: Metropolitan Museum and Colonial Williamsburg (search extract). Williamsburg adds that Preston could not have given the order from where he really stood, in front of the guns."
+    },
+    {
+     "claim": "Context: 'a sacrifice if they fired'",
+     "result": "ok",
+     "source": "https://www.digitalhistory.uh.edu/active_learning/explorations/revolution/account1.cfm",
+     "note": ""
+    },
+    {
+     "claim": "Context: some witnesses swore that he gave the order (Goddard, Wyatt); others told of clubs, ice and snowballs",
+     "result": "ok",
+     "source": "https://famous-trials.com/massacre/210-evidence",
+     "note": "Woodall and Whitehouse swore that he did not, so the judge's line 'and others that he did not' is sourced too."
+    },
+    {
+     "claim": "Context: found not guilty; copied from Pelham, who wrote on March 29",
+     "result": "ok",
+     "source": "https://www.paulreverehouse.org/a-glorious-tribute-which-embalms-the-dead-paul-revere-and-henry-pelhams-boston-massacre/",
+     "note": "Verdict: National Park Service page on the trial, from the writer's sheet; not opened again."
+    }
+   ]
+  },
+  "8b3800d7ed": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: 'he also carried his shoemakers tools, and will probably endeavour to get employment that way'",
+     "result": "ok",
+     "source": "https://historynet.com/online-exclusive-founders-fondness-for-slavery/",
+     "note": "A second full copy of the notice, beside the blog. Both agree."
+    },
+    {
+     "claim": "Wrong: ship, family, the Cherokee: the notice says none of these",
+     "result": "ok",
+     "source": "https://historynet.com/online-exclusive-founders-fondness-for-slavery/",
+     "note": "It names one other thing that Sandy was expected to do: sell the horse ('of which it is expected he will endeavour to dispose'). No choice may ever say that."
+    },
+    {
+     "claim": "Virginia Gazette (Purdie and Dixon), September 7 and 14, 1769; Sandy about 35; 'artful and knavish'; a drinker",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/346hpr-068d545eeba2ae2/",
+     "note": ""
+    },
+    {
+     "claim": "A white horse taken; reward up to ten pounds",
+     "result": "ok",
+     "source": "https://historynet.com/online-exclusive-founders-fondness-for-slavery/",
+     "note": "40 shillings in the county, 4 pounds in the colony, 10 pounds in any other colony."
+    },
+    {
+     "claim": "Context: shoemaker, carpenter's work, horses",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/346hpr-068d545eeba2ae2/",
+     "note": ""
+    },
+    {
+     "claim": "Context: Jefferson got him back and sold him in January 1773 (to Charles Lewis, 100 pounds)",
+     "result": "ok",
+     "source": "https://www.mixedracestudies.org/?p=26112",
+     "note": ""
+    }
+   ]
+  },
+  "cb98b2335c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Frassanito showed in 1975 that the photographers had moved the body to the wall",
+     "result": "ok",
+     "source": "https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: alive and posing (the face and hands show decay)",
+     "result": "ok",
+     "source": "https://historynet.com/behind-barricade-identity-devils-den-sharpshooter/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a Union soldier; two pictures joined",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Home_of_a_Rebel_Sharpshooter",
+     "note": ""
+    },
+    {
+     "claim": "Gardner and his assistant O'Sullivan, July 6, 1863; the book's sharpshooter tale",
+     "result": "ok",
+     "source": "https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter",
+     "note": "A catalog of 1863 credits O'Sullivan with the negative, so the stem's 'Gardner and his helper' is right; do not write that Gardner alone took it."
+    },
+    {
+     "claim": "Context: 40 yards, later 72",
+     "result": "ok",
+     "source": "https://historynet.com/behind-barricade-identity-devils-den-sharpshooter/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the rifle was probably the photographers' own and not a sharpshooter's",
+     "result": "ok",
+     "source": "https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter",
+     "note": ""
+    }
+   ]
+  },
+  "8eb995d6cd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Hamlin 'assumed that I was from the Welfare office, from which she had received aid prior to its closing. I did not correct this impression.'",
+     "result": "ok",
+     "source": "https://historymatters.gmu.edu/mse/oral/interview1test.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: relative of the master, a neighbor listening, an old employer present: none is in the report",
+     "result": "ok",
+     "source": "https://historymatters.gmu.edu/mse/oral/interview1test.html",
+     "note": ""
+    },
+    {
+     "claim": "Jessie Butler was white and Augustus Ladson Black; both met the same woman in Charleston",
+     "result": "ok",
+     "source": "https://activisthistory.com/2020/02/13/nom-i-aint-tellin-no-lies-it-de-gospel-truf-historical-memory-and-the-slave-narrative-collection/",
+     "note": ""
+    },
+    {
+     "claim": "'a good man' in Butler's interview",
+     "result": "ok",
+     "source": "https://historymatters.gmu.edu/mse/oral/interview1test.html",
+     "note": "Butler's is gentler, not gentle: in it Hamlin also tells of children sold from their parents, though 'Mr. Fuller didn't sell none of us'. The stem's 'gentler' is right; the card must not say that Butler heard nothing bad."
+    },
+    {
+     "claim": "Whippings, and husbands and wives sold apart, in Ladson's",
+     "result": "ok",
+     "source": "https://www.historymatters.gmu.edu/mse/oral/interview2test.html",
+     "note": ""
+    },
+    {
+     "claim": "More than 2,000 interviewed; most interviewers white",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/slave-narratives/",
+     "note": ""
+    },
+    {
+     "claim": "Context: a few interviewers came from the families that had owned the people they questioned",
+     "result": "ok",
+     "source": "https://www.slate.com/articles/news_and_politics/history/2016/07/can_wpa_slave_narratives_be_trusted_or_are_they_tainted_by_depression_era.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: in Georgia's interviews whippings are often laid to a neighboring plantation",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/slave-narratives/",
+     "note": ""
+    }
+   ]
+  },
+  "c30b38add7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Weems had it from 'an aged lady, who was a distant relative'",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoflifedea00weem/historyoflifedea00weem_djvu.txt",
+     "note": "Weems's own page. He writes those words about the apple orchard story just before, told to him 'twenty years ago', and then says that the cherry tree came from 'the same excellent lady'. The key holds."
+    },
+    {
+     "claim": "Wrong: Martha, a letter from Washington, a teacher",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoflifedea00weem/historyoflifedea00weem_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "First in the fifth edition, 1806; Washington died on December 14, 1799",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mason_Locke_Weems",
+     "note": "The Park Service agrees on 1806 and the fifth edition."
+    },
+    {
+     "claim": "Weems was a parson and a traveling bookseller",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mason_Locke_Weems",
+     "note": ""
+    },
+    {
+     "claim": "Context: she spent much time with the family as a girl; he gives no name",
+     "result": "ok",
+     "source": "https://archive.org/stream/historyoflifedea00weem/historyoflifedea00weem_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: not in earlier editions; nothing from Washington's lifetime backs it; McGuffey from 1836",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mason_Locke_Weems",
      "note": ""
     }
    ]
   }
  },
- "unit_notes": ""
+ "unit_notes": "PAGES THE AUTHOR COULD NOT READ. Founders Online opens empty for WebFetch every time, and loc.gov item pages refuse it. Read in full elsewhere: Adams's letter (Massachusetts Historical Society; TeachingAmericanHistory), the draft's slave trade passage (TeachingAmericanHistory), Jefferson's notes (tjrs.monticello.org/node/54), Weems (archive.org), and Sandy's notice, whose wording now has a second copy at https://historynet.com/online-exclusive-founders-fondness-for-slavery/ . The Library's exhibit timeline opened: https://www.loc.gov/exhibits/declara/declara2.html . Franklin's article of May 1754 was read only as History.com and search extracts quote it. --- RUTH MARVIN. NUMBER: two sources. General Wolcott's own handwritten account, printed in Kilbourne's Litchfield history of 1859 (https://archive.org/stream/sketcheschronicl00kilb/sketcheschronicl00kilb_djvu.txt, about character 180000 on), has 'Ruth Marvin on former account, 6204' and 5,388 more, 11,592 in all; the SAR page (https://sarpatriots.sar.org/patriot/display/242208) has the same. She made more than anyone else. AGE: the SAR page says thirteen; the Litchfield Historical Society gives her birth as December 20, 1763, so she was twelve until December 20, 1776. The account is undated. SAFE KEY: 'A neighbor's girl of twelve or thirteen'. Plain 'thirteen' is not proved. THE REST OF THE ACCOUNT: Mary Ann (Mariann) Wolcott 10,790, born February 16, 1765, eleven; Laura Wolcott 8,378, born December 15, 1761, fourteen (Kilbourne calls Laura and Mary Ann the general's two daughters; connecticuthistory.org takes Laura for the wife); Mrs. Marvin, Ruth's mother, 6,058, born 1739; Frederick Wolcott 936; Mrs. Beach 2,002, less 200 overcharged; 'sundry persons' 2,182; 350 given out. The Wolcotts' and Ruth's birth dates come from the Society's pages in search extracts. THE JUDGE'S 'general's son of ten' IS WRONG: Frederick was born on November 2, 1767 (the Society's archive), so he was eight, or nine from November. connecticuthistory.org's ten does not fit. Write 'The general's youngest son'. 'The general's wife' and 'The town's blacksmith' are wrong as they should be: she is Laura with 8,378 or is not listed, and no blacksmith is named. Say 'By the general's own account', not 'the family's tally'. It counts cartridges, one ball in each. The account does not say where the lead came from; a note by his son, the later governor, does. --- WASHINGTON'S COMMAND: Congress chose him on June 15, 1775; the commission is dated June 19 (https://home.nps.gov/articles/000/washingtoncommission.htm). True, a year too early, so a sound wrong choice for July 2, 1776. 'Approved the wording' (July 4) and 'Signed' (mostly August 2) are sound too. --- VIRGINIA'S SLAVES: supported. About 1770: Virginia more than 185,000, South Carolina about 75,000, North Carolina 68,000 (alphahistory.com, search extract); about 200,000 in Virginia by 1775; the count of 1790 has Virginia 292,627 and South Carolina 107,094 (https://faculty.weber.edu/kmackay/statistics_on_slavery.htm). No page states the ranking for 1776 in words. By share of the people South Carolina led, so say 'more slaves than any other colony'. In the same rewrite 'Ministers, who had not spoken against it' is false as history: Samuel Hopkins of Newport addressed a pamphlet against slavery to Congress in 1776 (https://en.wikipedia.org/wiki/Samuel_Hopkins_(theologian)). Use 'Marylanders, who also used slave labor': Jefferson's note names only South Carolina, Georgia and the Northerners. --- RIDERS AND TREASON: both supported. 'Couriers on horseback' carried Dunlap's copies, and 'treason was a capital offense' (https://www.history.com/articles/declaration-of-independence-distributed); Wikipedia's page on the document's physical history has 'by horseback'. The National Archives says that the names were kept secret for a time for fear of British reprisals. No signer was hanged for treason. --- R1, GODDARD. KEY 'Who had signed it' is right: Dunlap's copies had only Hancock and Charles Thomson, and hers of January 18, 1777 was the first with the signers' names (55 of 56, no McKean) (https://www.nps.gov/articles/goddard.htm ; National Archives). Her full name at the foot: 'Baltimore, in Maryland: Printed by Mary Katharine Goddard'. ERROR in one wrong choice, 'How each colony had voted'. Her heading is 'The unanimous Declaration of the thirteen United States of America', while Dunlap's was 'A Declaration by the Representatives of the United States of America', and she lists the signers colony by colony (https://en.wikisource.org/wiki/United_States_Declaration_of_Independence_(Goddard_Broadside)). So her copy did tell readers that all thirteen agreed. FIX: 'Which members had voted against it'. 'Who had written it' and 'What Congress had cut' are wrong as they should be: neither printing says. --- WEEMS. His page gives the aged lady as the source of the apple orchard story and 'the same excellent lady' as the source of the cherry tree. The tree was his father's, 'a great favourite', so the judge's 'his father's cherry tree' is right. George 'barked' it with a hatchet and says 'I did cut it'; write 'cutting', never 'chopping down'. --- JUDGE'S OTHER REWRITES. Photograph: 'all the pictures that Gardner had taken' should be 'the pictures that Gardner and his helpers had taken', since O'Sullivan made this one. Hamlin: 'so she had reason to please her visitor' is an inference; 'so she may have wished to please her visitor' is safer. --- FOR THE CARD. The same dead men on two pages: confirmed. Plates 36 and 37 show one group from two sides, called 'rebel' dead on one page and Union dead on the other (https://en.wikipedia.org/wiki/A_Harvest_of_Death). Brady: his studio credited his employees' pictures to him, and that probably helped to drive Gardner away (National Park Service and Metropolitan Museum, search extracts)."
 }

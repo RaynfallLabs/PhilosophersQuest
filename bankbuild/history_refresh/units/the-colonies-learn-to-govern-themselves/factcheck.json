@@ -1,0 +1,530 @@
+{
+ "unit": "the-colonies-learn-to-govern-themselves",
+ "questions": {
+  "5b3992105e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Martin's two burgesses were turned away because his patent exempted him from the colony's laws",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/22594/22594-8.txt",
+     "note": "Pory's record: the clause freed him from the 'equality and uniformity of lawes and orders'; on August 2 Martin would not give it up and the assembly resolved 'that his Burgesses should have no admittance'."
+    },
+    {
+     "claim": "Stem: 'The assembly questioned two men'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/22594/22594-8.txt",
+     "note": "The record does not show anyone putting a question to the two men. The governor said that it 'behooved us to examine' whether they should have a place, and they were ordered to withdraw; it was Captain Martin who was asked, on August 2, if he would give up the clause. 'Questioned' can be read as 'doubted', but a child will read it as an interview. Fix: 'The assembly asked whether two men sent from Captain John Martin's plantation should have a place in it, and it turned them away.'"
+    },
+    {
+     "claim": "Wrong: he had settled without the Company's leave",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/22594/22594-8.txt",
+     "note": "That was Captain Warde, whose burgesses were admitted on condition that he get a commission."
+    },
+    {
+     "claim": "Wrong: he had not paid his share of the tax",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/22594/22594-8.txt",
+     "note": "No such complaint; the levy of a pound of tobacco was laid on August 4, after Martin's men were refused."
+    },
+    {
+     "claim": "Wrong: he had refused an oath to the king",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/22594/22594-8.txt",
+     "note": "No such complaint; every burgess took the oath of supremacy, 'none staggering at it'."
+    },
+    {
+     "claim": "Military law before; the Company allowed an assembly to draw settlers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/House_of_Burgesses",
+     "note": "'To encourage settlers to come to Virginia'. Encyclopedia Virginia: the charter replaced the military government of 1609. Grokipedia: martial law from 1609, ended by the instructions of 1618."
+    },
+    {
+     "claim": "Met in the church at Jamestown on July 30, 1619; grew into the House of Burgesses; first elected lawmaking assembly in English America",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/House_of_Burgesses",
+     "note": "Agrees with Pory ('the Quire of the Churche') and Encyclopedia Virginia ('the first of its kind in English North America')."
+    },
+    {
+     "claim": "Context: the members' reasoning",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/22594/22594-8.txt",
+     "note": "They had offered to help make laws which they and those they stood for 'might chuse whether they would obaye or not'."
+    },
+    {
+     "claim": "Context: Polish craftsmen to be 'as free as any inhabitant', that July, in London",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/polish-settlers-at-early-jamestown/",
+     "note": "Company court, July 21, 1619: 'enfranchized, and made as free as any inhabitant there whatsoever', after some dispute."
+    }
+   ]
+  },
+  "a21e0ec8a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she said that God had spoken to her directly, and it turned the court",
+     "result": "ok",
+     "source": "https://famous-trials.com/hutchinson/2397-the-examination-of-anne-hutchinson-november-1637",
+     "note": "'So to me by an immediate revelation'; the deputy governor: 'How! an immediate revelation.' Wikipedia (Anne Hutchinson): she 'simplified the task of her opponents, whose prosecution had been somewhat shaky', and the revelation was held seditious and in contempt of court."
+    },
+    {
+     "claim": "It was on the second day; the first day went fairly well",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anne_Hutchinson",
+     "note": "'The first day had gone fairly well for Hutchinson'; the revelation came on day two."
+    },
+    {
+     "claim": "Wrong: the king alone could judge her",
+     "result": "ok",
+     "source": "https://famous-trials.com/hutchinson/2397-the-examination-of-anne-hutchinson-november-1637",
+     "note": "The record never mentions the king."
+    },
+    {
+     "claim": "Wrong: women could be ministers too",
+     "result": "ok",
+     "source": "https://famous-trials.com/hutchinson/2397-the-examination-of-anne-hutchinson-november-1637",
+     "note": "She claimed only that elder women may teach the younger (Titus)."
+    },
+    {
+     "claim": "Wrong: no church in Boston was a true one",
+     "result": "ok",
+     "source": "https://famous-trials.com/hutchinson/2397-the-examination-of-anne-hutchinson-november-1637",
+     "note": "Not said. She spoke of 'the falseness of the constitution of the church of England', not of Boston's. Keep the words 'in Boston'."
+    },
+    {
+     "claim": "Winthrop wrote in 1630 'as a city upon a hill', 'the eyes of all people'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/A_Model_of_Christian_Charity",
+     "note": "Words exact. The page now says that the authorship is disputed (McGann); it is still the usual attribution."
+    },
+    {
+     "claim": "Governor in 1637; sixty or more came to her meetings; charged over the ministers and the meetings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anne_Hutchinson",
+     "note": "60 to 80 a meeting; Winthrop presided. The charge in the record names the meeting in her house and what she said of the ministers."
+    },
+    {
+     "claim": "Context quotations: 'an immediate revelation', 'as being a woman not fit for our society', 'the court knows wherefore and is satisfied'",
+     "result": "ok",
+     "source": "https://famous-trials.com/hutchinson/2397-the-examination-of-anne-hutchinson-november-1637",
+     "note": "All three exact."
+    },
+    {
+     "claim": "Context: she went to what is now Rhode Island",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anne_Hutchinson",
+     "note": "Aquidneck, April 1638."
+    }
+   ]
+  },
+  "1acc70c33f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the treaty of 1638 forbade them the name of their people",
+     "result": "ok",
+     "source": "https://humilityandconviction.uconn.edu/wp-content/uploads/sites/1877/2018/09/Treaty-Indian-Papers-Ser-1-Vol-2-Pp-120a-b.pdf",
+     "note": "Read in the old wording (copy of 1743, Connecticut State Library): after they are divided they 'shall no more be called Pequots but Narragansetts and Mohegans'."
+    },
+    {
+     "claim": "The treaty did not also forbid their gods, marriage among themselves, or weapons",
+     "result": "ok",
+     "source": "https://humilityandconviction.uconn.edu/wp-content/uploads/sites/1877/2018/09/Treaty-Indian-Papers-Ser-1-Vol-2-Pp-120a-b.pdf",
+     "note": "Read whole, with the copy of 1665 (British Library, Lansdowne MS 1052) and the University of Connecticut's plain version: nothing on gods, marriage or arms. Of the Pequots it says only: heads of the killers, division, name, yearly wampum, and that they shall not 'live in the Country that was formerly theirs'. The museum's project site (pequotwar.org) lists the same. The copy of 1665 is torn just where the clauses on the Pequots stood, so the copy of 1743 is the witness for them."
+    },
+    {
+     "claim": "Their language is not a wrong choice",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Treaty_of_Hartford_(1638)",
+     "note": "Grokipedia and Wikipedia say that the treaty banned the language; the treaty as read does not. Never offer it as a choice."
+    },
+    {
+     "claim": "'We must burn them,' and he set fire with his own hand",
+     "result": "ok",
+     "source": "https://blog.oup.com/?p=151480",
+     "note": "Read on the full page. Mason's own narrative (quoted in Wikipedia, Mystic massacre): 'entring into a Wigwam, brought out a fire-brand'. Underhill fired the south end."
+    },
+    {
+     "claim": "Mason, with Mohegan and Narragansett allies, at Mystic, May 1637",
+     "result": "ok",
+     "source": "https://pequotwar.org/about/",
+     "note": "May 26, 1637; Uncas's Mohegans and about 200 Narragansetts."
+    },
+    {
+     "claim": "400 to 700 killed; Underhill about 400, Mason 600 to 700",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pequot_War",
+     "note": "Same range in Wikipedia. The Pequot museum's project says 'more than 400'."
+    },
+    {
+     "claim": "Most of the dead were women, children and old men",
+     "result": "ok",
+     "source": "https://pequotwar.org/about/sites/",
+     "note": "The Mashantucket museum's project: 'over 150 warriors and 300 non-combatants'. Grokipedia: 'predominantly women, children, and elders'. NOTE: the museum's page on Google Arts and Culture gives 'more than 150 Pequot women and children and 500 men' for Mystic AND the fight on the English march away together; that is a different count, so 'there' in the stem must stay."
+    },
+    {
+     "claim": "The treaty divided the survivors among the allies; they could not go home",
+     "result": "ok",
+     "source": "https://humilityandconviction.uconn.edu/wp-content/uploads/sites/1877/2018/09/Treaty-Indian-Papers-Ser-1-Vol-2-Pp-120a-b.pdf",
+     "note": "Eighty to Miantonomi and a number to Uncas."
+    },
+    {
+     "claim": "Context: the Mashantucket Pequot live in Connecticut, recognized in 1983",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pequots",
+     "note": "Act signed October 18, 1983; reservation at Ledyard."
+    }
+   ]
+  },
+  "3c81e64836": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the voters could hold the meeting on their own",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/17th_century/order.asp",
+     "note": "If the governor and most magistrates 'neglect or refuse', the freemen petition; if that fails they have the constables call the towns, choose a moderator, and act as any other General Court may."
+    },
+    {
+     "claim": "Stem: 'King Charles I had not called a Parliament in England for almost ten years'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Personal_Rule",
+     "note": "Small slip. He last CALLED a Parliament in 1628, almost eleven years before January 1639; he DISSOLVED it on March 10, 1629, almost ten years before. Fix: 'King Charles I had ruled England without a Parliament for almost ten years.'"
+    },
+    {
+     "claim": "Wrong: fine him for each day",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/17th_century/order.asp",
+     "note": "The only fines are those the deputies may lay on their own disorderly members."
+    },
+    {
+     "claim": "Wrong: pay no taxes until he gave way",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/17th_century/order.asp",
+     "note": "Nothing of the kind; levies are named only as a power of the General Court."
+    },
+    {
+     "claim": "Wrong: take their case to Boston's court",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/17th_century/order.asp",
+     "note": "No other colony's court is named."
+    },
+    {
+     "claim": "Hooker, a minister, at Hartford, 1638: 'the free consent of the people'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Hooker",
+     "note": "May 31, 1638: 'the foundation of authority is laid in the free consent of the people'. Grokipedia agrees."
+    },
+    {
+     "claim": "Hartford and two other towns, January 1639; no king named; two assemblies a year",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/17th_century/order.asp",
+     "note": "Windsor, Hartford and Wethersfield, January 14, 1639; no king, England or Parliament in the text."
+    },
+    {
+     "claim": "Context: petition first; no one governor two years in a row",
+     "result": "ok",
+     "source": "https://avalon.law.yale.edu/17th_century/order.asp",
+     "note": "'No person be chosen Governor above once in two years.'"
+    }
+   ]
+  },
+  "b084360a07": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he bared his chest and dared Bacon to shoot",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/bacons-rebellion-1676-1677/",
+     "note": "June 23, 1676. Wikipedia and the National Park Service agree."
+    },
+    {
+     "claim": "Quotation 'Here shoot me before God, fair mark shoot'",
+     "result": "ok",
+     "source": "https://www.nps.gov/jame/learn/historyculture/bacons-rebellion.htm",
+     "note": "Exact."
+    },
+    {
+     "claim": "Wrong: knelt and begged",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/bacons-rebellion-1676-1677/",
+     "note": "It was Bacon who had knelt, on an earlier day in June, after his capture."
+    },
+    {
+     "claim": "Wrong: barred the doors and rang the bell; rode out alone and ordered the men home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bacon%27s_Rebellion",
+     "note": "He came out into the street and called Bacon a traitor; no horse, no bell, no order to go home in any account read."
+    },
+    {
+     "claim": "Raids on the frontier; planters wanted war on all; Berkeley would keep the friendly ones; no commission",
+     "result": "ok",
+     "source": "https://www.nps.gov/jame/learn/historyculture/bacons-rebellion.htm",
+     "note": "He meant to 'preserve the friendship and loyalty of the subject Indians'; Bacon was refused."
+    },
+    {
+     "claim": "500 armed men, the statehouse, June 1676",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/bacons-rebellion-1676-1677/",
+     "note": "About 500 men."
+    },
+    {
+     "claim": "Berkeley about seventy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bacon%27s_Rebellion",
+     "note": "71 in January 1677."
+    },
+    {
+     "claim": "Context: lawmakers threatened; the Pamunkey, allies; Jamestown burned in September; died of disease in October; twenty-three hanged by Berkeley and the king's officers",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/bacons-rebellion-1676-1677/",
+     "note": "Pamunkey attacked in early September; Jamestown burned September 19; Bacon died October 26; the court with the king's commissioners condemned the last eight of twenty-three."
+    }
+   ]
+  },
+  "c634b08883": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: more than fifty confessed and none who held to it was hanged",
+     "result": "ok",
+     "source": "https://billofrightsinstitute.org/essays/the-salem-witch-trials",
+     "note": "'More than fifty suspects confessed'; 'only those who refused to confess were hanged'. Margo Burns agrees that no confessors were hanged."
+    },
+    {
+     "claim": "Context: 'The nineteen died because they would not say they were witches'",
+     "result": "uncertain",
+     "source": "https://witchesmassbay.com/2021/07/30/confessions-of-accused-witches-part-1",
+     "note": "The 'because' is disputed. Margo Burns, who edited the records: 'the notion that confession somehow spared people is simply not accurate', and the chief judge signed warrants in January 1693 for several who had confessed; the governor reprieved them. The fact is safe, the cause is not. Fix: 'None of the nineteen would say at the end that they were witches; one of them, Samuel Wardwell, had confessed and then taken it back.'"
+    },
+    {
+     "claim": "Wrong: sworn that they were innocent; told the court that the girls were lying",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Salem_witch_trials",
+     "note": "People who kept to their innocence, and doubters such as Martha Corey and John Proctor, were hanged."
+    },
+    {
+     "claim": "Wrong: refused to answer the judges at all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salem_witch_trials",
+     "note": "Only Giles Corey, who was pressed to death; 'more than fifty' shuts it out."
+    },
+    {
+     "claim": "1692, visions of spirits taken as evidence, nineteen hanged",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Salem_witch_trials",
+     "note": "Chief Justice Stoughton admitted it; nineteen hanged."
+    },
+    {
+     "claim": "Context: Samuel Wardwell confessed and took it back",
+     "result": "ok",
+     "source": "https://salem.lib.virginia.edu/n133.html",
+     "note": "Confessed September 1, took it back September 13, hanged September 22, 1692."
+    },
+    {
+     "claim": "Context: Giles Corey pressed to death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Salem_witch_trials",
+     "note": ""
+    },
+    {
+     "claim": "Context: Sewall stood in his church while the minister read; 'the blame and shame of it'",
+     "result": "ok",
+     "source": "https://salem.lib.virginia.edu/diaries/sewall_diary.html",
+     "note": "Read in his own diary: 'Desires to take the Blame and Shame of it'; he gave the paper to Mr. Willard and stood 'at the reading of it'. The same archive's page on Sewall gives January 14, 1697, the South Church in Boston, and Willard as the reader."
+    }
+   ]
+  },
+  "fe5badbe74": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the House named Magna Carta for that right",
+     "result": "ok",
+     "source": "https://nhinet.org/ma-gov-mob.htm",
+     "note": "September 11, 1728: 'the undoubted Right of all English men by Magna Charta to raise and dispose of Moneys for the publick Service of their own free accord without any Compulsion'."
+    },
+    {
+     "claim": "The House did not also name England's Bill of Rights, the Mayflower Compact or the Fundamental Orders",
+     "result": "ok",
+     "source": "https://nhinet.org/ma-gov-mob.htm",
+     "note": "Read twice for this: the only documents named are Magna Charta, the colony's royal charter and the king's instruction. The House's other messages of 1728 could not be read in full, but the stem's quoted word ties the question to this one."
+    },
+    {
+     "claim": "The king's instruction for a fixed salary; the 1,700 pounds",
+     "result": "ok",
+     "source": "https://nhinet.org/ma-gov-mob.htm",
+     "note": "'His Majesties 23d Instruction which relates to a stated Salary'; 'the Sum of Seventeen Hundred Pounds'. This page does not name Burnet; the Cambridge Modern History (Wikisource, vol. VII, ch. II) does, with the 1,700 and a salary of at least 1,000."
+    },
+    {
+     "claim": "Paid by separate grants for years, so governors had to stay on good terms",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Burnet_(colonial_administrator)",
+     "note": "Grants since 1692, which gave local politicians a hold on the governor."
+    },
+    {
+     "claim": "Context: the royal charter too",
+     "result": "ok",
+     "source": "https://nhinet.org/ma-gov-mob.htm",
+     "note": "Never make the charter a wrong choice."
+    },
+    {
+     "claim": "Context: Salem, then Cambridge; died in 1729; the next governor took yearly grants",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Burnet_(colonial_administrator)",
+     "note": "Died September 7, 1729; Belcher was at last allowed 'to receive annual grants'."
+    }
+   ]
+  },
+  "d236a04f46": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hamilton told the court that Zenger had printed the papers",
+     "result": "ok",
+     "source": "https://famous-trials.com/zenger/89-record",
+     "note": "'he both printed and published the two newspapers set forth in the information'; the attorney general then let his witnesses go."
+    },
+    {
+     "claim": "Wrong: no one could prove it; his wife did it; an enemy did it",
+     "result": "ok",
+     "source": "https://famous-trials.com/zenger/89-record",
+     "note": "None was said. Anna Zenger kept the paper going while he was in jail (Grokipedia), but no one at the trial put the charged papers on her."
+    },
+    {
+     "claim": "The jury was to decide only the printing; the judges the rest; truth no defense",
+     "result": "ok",
+     "source": "https://history.nycourts.gov/case/crown-v-zenger/",
+     "note": "The jury was 'limited to deciding whether the person charged was responsible'; the truth was 'immaterial'."
+    },
+    {
+     "claim": "Cosby, royal governor; more than eight months in jail; trial in 1735",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Peter_Zenger",
+     "note": "Arrested November 17, 1734; 'more than eight months in prison'."
+    },
+    {
+     "claim": "Context: De Lancey would not let him prove the truth",
+     "result": "ok",
+     "source": "https://famous-trials.com/zenger/89-record",
+     "note": "'you cannot justify a libel.'"
+    },
+    {
+     "claim": "Context: 'to determine both the law and the fact'; quick verdict",
+     "result": "ok",
+     "source": "https://famous-trials.com/zenger/89-record",
+     "note": "Exact; the jury 'quickly returned'."
+    },
+    {
+     "claim": "Context: no change in the law, but it shaped ideas of a free press",
+     "result": "ok",
+     "source": "https://history.nycourts.gov/case/crown-v-zenger/",
+     "note": "It 'did not establish legal precedent'. Grokipedia agrees."
+    }
+   ]
+  },
+  "e783859bbe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the title says that the ban was to make the colony easier to defend",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/pha/USN/DuBoisAppA.html",
+     "note": "Now read on full pages. Du Bois, Appendix A: 'act for rendering the colony of Georgia more defensible by prohibiting the importation and use of black slaves or negroes into the same'. James Ross McCain, Georgia as a Proprietary Province, gives the same title (https://dlg.usg.edu/record/dlg_zlgb_gb0191/fulltext.text)."
+    },
+    {
+     "claim": "No wrong choice is in the title",
+     "result": "ok",
+     "source": "https://www.ibiblio.org/pha/USN/DuBoisAppA.html",
+     "note": "The title has one aim only: nothing on work, wages or godliness."
+    },
+    {
+     "claim": "What the law's own opening says",
+     "result": "ok",
+     "source": "https://dlg.usg.edu/record/dlg_zlgb_gb0191/fulltext.text",
+     "note": "McCain's summary: slaves hindered the growth of the white population and left such colonies weak against tumults within and enemies without. So the text, too, speaks of defense."
+    },
+    {
+     "claim": "The trustees made the law in 1735",
+     "result": "ok",
+     "source": "https://dlg.usg.edu/record/dlg_zlgb_gb0191/fulltext.text",
+     "note": "One of three acts of the trustees, approved by the king in council on April 3, 1735. The New Georgia Encyclopedia says that the House of Commons passed it; McCain and the charter's rule bear out the stem."
+    },
+    {
+     "claim": "A fresh start for England's poor on small farms",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Province_of_Georgia",
+     "note": "The 'worthy poor'; fifty acres a man."
+    },
+    {
+     "claim": "Context: Spanish Florida's offer; 1742; 1750 and January 1, 1751",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/slavery-in-colonial-georgia/",
+     "note": "All as stated."
+    },
+    {
+     "claim": "Context: 15,000 people or more by the Revolution",
+     "result": "ok",
+     "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/slavery-in-colonial-georgia/",
+     "note": "About 18,000 by 1775; Grokipedia and Wikipedia about 15,000. 'Or more' covers both."
+    }
+   ]
+  },
+  "93aaeec2db": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the governor asked the chiefs of the Iroquois",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/18635/18635-h/18635-h.htm",
+     "note": "Treaty minutes, July 9, 1742: 'we now expect from you, that you will cause these Indians to remove from the Lands in the Forks of Delaware'. PHMC agrees (it says 1741; the minutes are right)."
+    },
+    {
+     "claim": "Wrong: the king's soldiers, the Quaker leaders, the Cherokee",
+     "result": "ok",
+     "source": "https://www.phmc.state.pa.us/portal/communities/documents/1681-1776/walking-purchase.html",
+     "note": "None was asked. The Quakers in the assembly later blamed the Purchase for the raids."
+    },
+    {
+     "claim": "The Penns' claim of 1737 on an old deed; a day and a half",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Walking_Purchase",
+     "note": "An unsigned draft of 1686, 'as far as a man can go in a day and a half'."
+    },
+    {
+     "claim": "A path cleared, fast runners, one man more than sixty miles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Walking_Purchase",
+     "note": "Edward Marshall, about 70 miles; Grokipedia about 60 to 65."
+    },
+    {
+     "claim": "Some Lenape refused to leave",
+     "result": "ok",
+     "source": "https://www.phmc.state.pa.us/portal/communities/documents/1681-1776/walking-purchase.html",
+     "note": "They 'refused to leave'."
+    },
+    {
+     "claim": "Context: Canasatego's words",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/18635/18635-h/18635-h.htm",
+     "note": "'We conquered you; we made Women of you' and 'remove immediately', July 12, 1742."
+    },
+    {
+     "claim": "Context: the colony gave the Iroquois guns, powder and blankets",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/18635/18635-h/18635-h.htm",
+     "note": "True (July 10: 24 guns, 600 pounds of powder, 30 blankets). The governor called it a present for their 'great Miseries and Distresses', and the context's order makes it read as pay for the speech, which came two days later. Optional fix: 'The day after the governor asked, the colony gave the Iroquois guns, powder and blankets.'"
+    },
+    {
+     "claim": "Context: William Penn paid; raids in the 1750s",
+     "result": "ok",
+     "source": "https://www.phmc.state.pa.us/portal/communities/documents/1681-1776/walking-purchase.html",
+     "note": "Raids from the mid-1750s; the page calls the Quakers' blame of the Purchase 'probably valid'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "RESERVE R1 (George Whitefield) CHECKED. The key and Franklin's words are right, but the stem has one error and one invention, and one wrong choice stands too near the truth. (1) KEY ok: Franklin says that the building was for 'any preacher of any religious persuasion', so that even a man sent by the Mufti of Constantinople 'would find a pulpit at his service' (https://ushistory.org/franklin/autobiography/page49.htm). 'More than 30,000' ok (same book, https://www.gutenberg.org/cache/epub/20203/pg20203-images.html). Paid for by gifts, ok. (2) ERROR: the pulpits were not closed 'in 1739'. That November the churches were open to him, and he preached outdoors because of the crowds; the commissary told him that he would lend the church 'to him no more' in the spring of 1740 (Belcher's life of Whitefield, https://gutenberg.org/files/44140/44140-0.txt). Franklin says only 'soon'. (3) UNSOURCED: 'came to judge him for themselves' gives the crowd a motive; write 'came to hear him'. (4) CAUTION: Franklin's account is kinder than the deed. The deed of trust of November 14, 1740 kept the house for Protestant ministers 'sound in their Principles' (Founders Online, note to https://founders.archives.gov/documents/Franklin/01-02-02-0065, read only as a search extract). So 'by Franklin's account' must stay in the stem, the context should say what the deed said, and the wrong choice 'Any Protestant the governor approved' should go: use 'Only ministers of the Church of England'. The other two wrong choices (college; men Whitefield had trained) are false in both accounts. MENDED STEM: 'George Whitefield came to Philadelphia in 1739, and thousands of people stood outdoors to hear him. Benjamin Franklin worked out that more than 30,000 could hear him at once. The city's ministers soon stopped lending him their pulpits, so the people paid for a hall where he could preach. Who else, by Franklin's account, was free to preach in it?' || THE LEAD'S THREE PAGES: Georgia's title was found on two full pages, Mason's 'We must burn them' on one (Oxford University Press's blog), Sewall's 'Blame and Shame' in his own diary at the University of Virginia. || FACT SHEET: F17 may now cite the treaty's old wording (the copy of 1743). F3's second source, history.house.virginia.gov, lists the two burgesses under Martin-Brandon but does not tell the story."
+}
