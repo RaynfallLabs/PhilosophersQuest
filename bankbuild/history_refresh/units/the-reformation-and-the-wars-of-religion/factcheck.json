@@ -1,0 +1,512 @@
+{
+ "unit": "the-reformation-and-the-wars-of-religion",
+ "questions": {
+  "f692324ad9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Luther sent the Theses to the archbishop on October 31, 1517",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ninety-five_Theses",
+     "note": "Wikipedia agrees: sent to Albert of Brandenburg on October 31, 1517; written in Latin; the heading asks scholars to debate, by letter if absent."
+    },
+    {
+     "claim": "Luther was a monk who taught at Wittenberg",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+     "note": "Strictly an Augustinian friar; 'monk' is the usual school word."
+    },
+    {
+     "claim": "The Reformation is counted from that day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ninety-five_Theses",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 1348 (Black Death), 1431 (Joan of Arc), 1648 (Peace of Westphalia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Black_Death",
+     "note": "Joan burned May 30, 1431 (https://en.wikipedia.org/wiki/Joan_of_Arc); Westphalia signed October 24, 1648 (https://en.wikipedia.org/wiki/Peace_of_Westphalia)."
+    },
+    {
+     "claim": "Printers carried the Theses over Germany within weeks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Martin_Luther",
+     "note": "'Within two weeks, copies of the Theses had spread throughout Germany.' Grokipedia: several printings within weeks."
+    },
+    {
+     "claim": "He did not yet mean to leave the Church",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ninety-five_Theses",
+     "note": "He wrote later that he was still a 'papist' then."
+    },
+    {
+     "claim": "The friend who first told of the church door was not there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ninety-five_Theses",
+     "note": "Wikipedia: Melanchthon first mentioned it (1546); he came to Wittenberg in 1518. Rorer's handwritten note may be a few years older, but he was not there either (he came in 1522), so the sentence holds for both men."
+    }
+   ]
+  },
+  "ca5640c97b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the other half went to the bankers who had lent to Archbishop Albert",
+     "result": "ok",
+     "source": "https://www.christianitytoday.com/history/issues/issue-14/selling-forgiveness-how-money-sparked-protestant.html",
+     "note": "Half repaid Jacob Fugger, half went to Rome for St. Peter's. Grokipedia (Johann_Tetzel) and Schaff agree."
+    },
+    {
+     "claim": "An indulgence was said to shorten a soul's punishment after death",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Johann_Tetzel",
+     "note": "Remission of temporal punishment for sins already forgiven, for the living and the dead."
+    },
+    {
+     "claim": "Tetzel, a friar, sold them in Germany in 1517 for St. Peter's",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Johann_Tetzel",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: an army against the Turks",
+     "result": "ok",
+     "source": "https://ccel.org/ccel/schaff/hcc7/hcc7.ii.iii.ii.html",
+     "note": "No source gives this sale to a war on the Turks."
+    },
+    {
+     "claim": "Wrong choice: the princes who let the sellers in",
+     "result": "ok",
+     "source": "https://nasg.journals.qucosa.de/nasg/article/download/16/782/826",
+     "note": "Wrong as an answer for the half, but Albert did promise the emperor Maximilian 3,000 gulden from the takings (October 1515). A small cut, not the other half, so the choice stands; the card should not say that no ruler took a share."
+    },
+    {
+     "claim": "Wrong choice: the friars who did the selling",
+     "result": "ok",
+     "source": "https://ccel.org/ccel/schaff/hcc7/hcc7.ii.iii.ii.html",
+     "note": "No source gives the sellers half; the split is always bank and Rome."
+    },
+    {
+     "claim": "Albert borrowed from the Fugger bank for the pope's fee; Leo X let him repay out of the sale; the bank's agents went along",
+     "result": "ok",
+     "source": "https://ccel.org/ccel/schaff/hcc7/hcc7.ii.iii.ii.html",
+     "note": "Also https://en.wikipedia.org/wiki/Albert_of_Brandenburg."
+    },
+    {
+     "claim": "Luther's prince kept Tetzel out; people from Wittenberg crossed the border to buy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Johann_Tetzel",
+     "note": "They bought at Juterbog in spring 1517."
+    }
+   ]
+  },
+  "23970d905e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Frederick the Wise had planned the abduction",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diet_of_Worms",
+     "note": "He 'sent men to fake a highway attack and abduct Luther'. Schaff agrees."
+    },
+    {
+     "claim": "At Worms in April 1521 Luther said before Charles V that he would take back nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diet_of_Worms",
+     "note": "April 18, 1521: 'I cannot and will not recant anything.'"
+    },
+    {
+     "claim": "Horsemen came out of the woods on his way home, stopped his carriage and took him; some said he was dead",
+     "result": "ok",
+     "source": "https://ccel.org/ccel/schaff/hcc7/hcc7.ii.iv.ii.html",
+     "note": "May 4, 1521. 'Some said, He is dead; others, He is imprisoned.'"
+    },
+    {
+     "claim": "Wrong choices: Charles V, Melanchthon, Leo X",
+     "result": "ok",
+     "source": "https://ccel.org/ccel/schaff/hcc7/hcc7.ii.iv.ii.html",
+     "note": "No source gives any of them a part in it."
+    },
+    {
+     "claim": "That May Charles V made him an outlaw whom anyone might kill",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Diet_of_Worms",
+     "note": "Edict of Worms, May 25, 1521."
+    },
+    {
+     "claim": "Wartburg: beard, the name Knight George, New Testament in about eleven weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Luther_Bible",
+     "note": "'An initial draft in approximately eleven weeks'; beard and name in Schaff."
+    },
+    {
+     "claim": "'Here I stand' was probably added when the speech was printed",
+     "result": "ok",
+     "source": "https://www.christianitytoday.com/history/2008/august/what-luther-said.html",
+     "note": "'Most scholars have believed they were probably not spoken by Luther.'"
+    }
+   ]
+  },
+  "615a41b092": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the peasants asked for an end to serfdom because Christ had redeemed the lowly as well as the great",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525",
+     "note": "Third article of the Twelve Articles; the context's quotation is in this translation."
+    },
+    {
+     "claim": "Wrong choices: an old emperor, Adam and Eve, a payment already made",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525",
+     "note": "None is in the third article or given anywhere in the Twelve Articles as a reason against serfdom."
+    },
+    {
+     "claim": "Some peasants named Luther as a judge they would trust",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Baltringer_Haufen",
+     "note": "List of 14 names, March 15-16, 1525, with Luther, Melanchthon and Zwingli."
+    },
+    {
+     "claim": "The revolt began in 1524; as many as 100,000 were killed by the lords' armies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/German_Peasants%27_War",
+     "note": "'Slaughtered up to 100,000'; Grokipedia 70,000 to 100,000."
+    },
+    {
+     "claim": "In May 1525 he told the lords to strike the rebels down 'secretly or openly'",
+     "result": "uncertain",
+     "source": "https://zimmer.csufresno.edu/~mariterel/against_the_robbing_and_murderin.htm",
+     "note": "The words are his, and the date is right, but this sentence is addressed to everyone: 'let everyone who can, smite, slay and stab, secretly or openly'. He turns to the 'dear lords' only later in the tract. Fix: 'In May 1525 he wrote that everyone who could should strike the rebels down, \"secretly or openly\".'"
+    },
+    {
+     "claim": "Context: Luther had first blamed the lords, 'but then the rebels plundered castles and monasteries'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Baltringer_Haufen",
+     "note": "Order of events is wrong. The peasants looted Schemmerberg castle on March 26 and Heggbach abbey on March 27, 1525; Luther's Admonition to Peace, which blames the lords, came out in April (April 19 in https://en.wikipedia.org/wiki/Against_the_Murderous,_Thieving_Hordes_of_Peasants). He had not yet heard of the violence when he wrote it. Fix: 'Luther had first blamed the lords for the trouble. When he learned that the rebels were plundering castles and monasteries, he said that they used the gospel to cover their crimes.'"
+    },
+    {
+     "claim": "He blamed the princes and lords for the rebellion",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Against_the_Murderous,_Thieving_Hordes_of_Peasants",
+     "note": "'We have no one on earth to thank for this disastrous rebellion except you princes and lords.'"
+    },
+    {
+     "claim": "He said that they used the name of Christ to cover their crimes",
+     "result": "ok",
+     "source": "https://zimmer.csufresno.edu/~mariterel/against_the_robbing_and_murderin.htm",
+     "note": "'They cloak this terrible and horrible sin with the Gospel.' 'The gospel' is closer than 'the name of Christ'."
+    },
+    {
+     "claim": "In 1543 he told rulers to burn synagogues and drive the Jews out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/On_the_Jews_and_Their_Lies",
+     "note": "Addressed to secular rulers; both measures are in his list."
+    }
+   ]
+  },
+  "4771e5f2e8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the buyer was the bishop of London",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/51229/pg51229-images.html",
+     "note": "Hall's chronicle, under 1529. The bishop then was Cuthbert Tunstall (https://en.wikipedia.org/wiki/William_Tyndale)."
+    },
+    {
+     "claim": "The stem tells the debt, the unsold heap and the sale as plain fact",
+     "result": "uncertain",
+     "source": "https://tyndale.org/journals/tsj17/cooper.html",
+     "note": "Hall is the only source for the bargain, and the Tyndale Society's own article says 'there are those today who doubt the truth of the story' (its author defends it). The stem credits Hall only with who the buyer was. That bishops did buy up copies to burn is well attested. Fix: give Hall the whole story, e.g. 'Edward Hall, who lived at that time, told how Tyndale was deep in debt by 1529 ... Who was the buyer in Hall's story?'"
+    },
+    {
+     "claim": "The money paid his debts and printed a better edition",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/51229/pg51229-images.html",
+     "note": "In Hall Tyndale says it will bring him out of debt and let him correct the New Testament and print it again; more copies then reached England. (His corrected edition came out in 1534.)"
+    },
+    {
+     "claim": "Wrong choices: the queen, the pope's envoy, the king's printer",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/51229/pg51229-images.html",
+     "note": "None is in the story."
+    },
+    {
+     "claim": "Tyndale got no leave in England and printed the New Testament in Germany",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Tyndale",
+     "note": "Refused by Tunstall; printed at Worms in 1526."
+    },
+    {
+     "claim": "Quotation: the books, the thanks, the money",
+     "result": "ok",
+     "source": "https://tyndale.org/journals/tsj17/cooper.html",
+     "note": "This text has 'Packington had the thanks'; the Gutenberg reprint of Hall has 'Packington the thanks'. Either will do."
+    },
+    {
+     "claim": "Strangled and burned as a heretic in 1536 by a court in the Low Countries, ruled by Charles V",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Tyndale",
+     "note": ""
+    },
+    {
+     "claim": "Two years later Henry's chief minister ordered an English Bible for every church; much of it was Tyndale's work",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Bible",
+     "note": "Cromwell's order of 1538; 'Coverdale based the Great Bible on Tyndale's work'."
+    }
+   ]
+  },
+  "75c9d43714": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Calvin asked that Servetus be beheaded",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michael_Servetus",
+     "note": "Calvin and other ministers asked for beheading; the council refused. Grokipedia agrees; Schaff has Calvin's letter: 'We endeavored to alter the mode of his death, but in vain.'"
+    },
+    {
+     "claim": "Wrong choices: drown him, send him back to France, banish him",
+     "result": "ok",
+     "source": "https://ccel.org/s/schaff/encyc/encyc10/htm-old/0390=372.htm",
+     "note": "No source has Calvin ask for any of them. It was the court at Vienne that asked to have him back, and Servetus chose Geneva."
+    },
+    {
+     "claim": "Spanish doctor who wrote against the Trinity; sentenced to burn at Vienne, escaped, burned in effigy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michael_Servetus",
+     "note": "Arrested April 4, escaped three days later, sentenced June 17, 1553."
+    },
+    {
+     "claim": "Arrested at Geneva in August 1553; its council sentenced him to burn; burned October 27, 1553",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michael_Servetus",
+     "note": "Arrested August 13. The sentence is dated October 24 or 26; the question gives no date."
+    },
+    {
+     "claim": "Calvin wrote before the trial ended that he hoped for a death sentence, but a less painful one",
+     "result": "ok",
+     "source": "https://ccel.org/s/schaff/encyc/encyc10/htm-old/0390=372.htm",
+     "note": "Letter to Farel, August 20, 1553."
+    },
+    {
+     "claim": "Four other Protestant cities said that he must be stopped; Castellio wrote against the killing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michael_Servetus",
+     "note": "Zurich, Bern, Basel and Schaffhausen, without saying how."
+    }
+   ]
+  },
+  "50b152f61f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: every bishop was to set up a school to train priests",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/trent/ct23ref2.html",
+     "note": "Session 23, chapter 18: 'a perpetual seminary of ministers of God'. Poor dioceses might share one."
+    },
+    {
+     "claim": "Wrong choices: a heresy court, a press, a school for nobles' sons",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Council_of_Trent",
+     "note": "No such order found; the inquisition and the Index came from the popes, and the seminaries put the poor first."
+    },
+    {
+     "claim": "Trent, 1545 to 1563; the pope, the saints and the Latin mass upheld",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Council_of_Trent",
+     "note": "With long breaks between its three periods."
+    },
+    {
+     "claim": "An end to selling indulgences for gain",
+     "result": "ok",
+     "source": "https://www.papalencyclicals.net/councils/trent/twenty-fifth-session.htm",
+     "note": "'All evil gains for the obtaining thereof' to be 'wholly abolished'; indulgences themselves kept."
+    },
+    {
+     "claim": "Many country priests had had little schooling",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Counter-Reformation",
+     "note": "'Many members of the clergy in the rural parishes had been poorly educated.'"
+    },
+    {
+     "claim": "Sons of the poor to be chosen first",
+     "result": "ok",
+     "source": "https://history.hanover.edu/texts/trent/ct23ref2.html",
+     "note": "'The children of the poor be principally selected.'"
+    },
+    {
+     "claim": "Jesuits: founded by Ignatius, once a soldier; approved in 1540; more than 370 schools by 1615",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jesuits",
+     "note": "Bull of September 27, 1540. The count is 373 in 1615 (History of Education Quarterly, https://www.cambridge.org/core/product/DD6F28CA994F2BDD08958B3D6E82BE05)."
+    }
+   ]
+  },
+  "f57529354c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a royal wedding had brought the Protestant nobles to Paris",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Bartholomew's_Day_massacre",
+     "note": "Margaret of Valois and Henry of Navarre, August 18, 1572. Wikipedia agrees."
+    },
+    {
+     "claim": "Wrong choices: a funeral, a peace conference, a debate on religion",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Bartholomew's_Day_massacre",
+     "note": "None took place in Paris that month. (Henry's mother died there on June 9, but that is not what brought the nobles in August.)"
+    },
+    {
+     "claim": "Charles IX had the Protestant leaders killed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
+     "note": "He told his high court on August 26 that he had ordered it."
+    },
+    {
+     "claim": "His guards and Guise's men began it; Catholics of the city then hunted Protestants from house to house for three days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
+     "note": "Swiss troops at the Louvre; Guise led the party to Coligny; 'the common people began to hunt Protestants'; three days. House by house: https://www.worldhistory.org/St._Bartholomew's_Day_Massacre"
+    },
+    {
+     "claim": "2,000 to 3,000 dead in Paris; thousands more in other towns",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/St._Bartholomew's_Day_massacre",
+     "note": "Provinces: 3,000 to 7,000 by most modern counts, in about twelve towns."
+    },
+    {
+     "claim": "Catherine de' Medici arranged the match to make peace; her Catholic daughter married a Protestant prince",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
+     "note": "Henry had been king of Navarre since June 9, 1572; 'prince' is still fair."
+    },
+    {
+     "claim": "Four days later Coligny was shot and wounded; the council feared revenge",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
+     "note": "August 22. 'Fears of Huguenot reprisals grew.'"
+    },
+    {
+     "claim": "Protestants killed dozens of Catholic prisoners in one night at Nimes in 1567",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Michelade",
+     "note": "Night of September 30: 37 victims known by name; Tulchin counts about 75."
+    }
+   ]
+  },
+  "b5f327f229": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: towns held by their own soldiers, for eight years",
+     "result": "ok",
+     "source": "https://museeprotestant.org/en/notice/les-places-de-surete-protestantes-2/",
+     "note": "'Granted for eight years', garrisons paid by the king; renewed until 1620."
+    },
+    {
+     "claim": "Wrong choice: churches of their own in Paris",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
+     "note": "Article 14 bars worship in Paris or within five leagues."
+    },
+    {
+     "claim": "Wrong choice: half of the seats on his council",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edict_of_Nantes",
+     "note": "They got mixed law courts, not seats on the council."
+    },
+    {
+     "claim": "Wrong choice: freedom from the tithe",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
+     "note": "'Protestants gained no exemption from paying the tithe.'"
+    },
+    {
+     "claim": "Henry had led the Protestants in war, turned Catholic in 1593, gave the edict in 1598",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Henry_IV_of_France",
+     "note": "July 25, 1593."
+    },
+    {
+     "claim": "Worship in many towns; any public office",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
+     "note": ""
+    },
+    {
+     "claim": "He promised to pay the soldiers; the money often came late",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/books/french-wars-of-religion-15621629/epilogue-the-last-war-of-religion-16101629/6781C6FB698E3BC7DCF7648888B32395",
+     "note": "180,000 ecus a year; the subsidies were 'well in arrears' and never near the sum promised (read in a search extract)."
+    },
+    {
+     "claim": "The pope said that the edict crucified him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
+     "note": "Clement VIII: 'This crucifies me.'"
+    },
+    {
+     "claim": "The wars had gone on, with pauses, for thirty-six years; Louis XIII took the towns in the 1620s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Edict_of_Nantes",
+     "note": "1562 to 1598; the towns were lost between 1621 and 1629."
+    }
+   ]
+  },
+  "7b975dba2c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they threw the two men out of a window",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+     "note": "May 23, 1618; Slavata and Martinice."
+    },
+    {
+     "claim": "Wrong choices: sent to Vienna, beheaded in the square, locked in a tower",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+     "note": "None happened to these two. Prague's square saw the execution of 27 leaders of the revolt on June 21, 1621 (https://en.wikipedia.org/wiki/Old_Town_Square_execution)."
+    },
+    {
+     "claim": "The emperor had stopped the building of some Protestant churches; the nobles said that a promise was broken",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+     "note": "Ferdinand pressed the emperor (Matthias) to give the order; the promise was the Letter of Majesty of 1609."
+    },
+    {
+     "claim": "They put two of his Catholic governors on trial on the spot and found them guilty",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+     "note": "Four governors were there and two were cleared. A Catholic account of the day says that Slavata asked for a proper hearing and was refused (https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-4394), so it was a trial in their own eyes only; 'on the spot' carries that."
+    },
+    {
+     "claim": "The men and their secretary fell about 70 feet and all lived; Catholics said the Virgin Mary caught them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+     "note": "70 feet (21 m) in Wikipedia and Grokipedia; both also give a lower figure, about 16 to 20 m."
+    },
+    {
+     "claim": "4.5 to 8 million dead, far more from hunger and disease than in battle",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Thirty_Years'_War",
+     "note": "About 450,000 in combat."
+    },
+    {
+     "claim": "Westphalia ended it in 1648 and gave Catholics, Lutherans and Calvinists each a lawful place",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "The error (peasants) and both uncertain points are wording in a stem or context; every key and every wrong choice stands. Read only in search extracts, not on the full page: the Cambridge chapter on the Huguenot garrisons' pay, the emperor Maximilian's 3,000 gulden, and the years Melanchthon and Rorer reached Wittenberg."
+}
