@@ -1,0 +1,715 @@
+{
+ "unit": "slavery-and-the-abolitionists",
+ "questions": {
+  "9455be945c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: most of the people whom Franklin and Armfield sold had been living in Virginia and Maryland",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Franklin_and_Armfield_Office",
+     "note": "G: 'agents purchased enslaved persons primarily from Maryland and Virginia owners'. Publishers Weekly on Rothman's book: thousands 'bought by Armfield and Ballard from declining tobacco plantations in Maryland and Virginia' (https://www.publishersweekly.com/9781541616615). W lists the agents of 1833-34: Richmond, Warrenton and Fredericksburg in Virginia; Frederick, Baltimore, Easton, Port Tobacco and Annapolis in Maryland. Some were bought in Delaware too, so 'most' is right and is needed."
+    },
+    {
+     "claim": "Wrong: Georgia and South Carolina",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
+     "note": "Georgia was a buying state (W lists it first among the 'slave-consuming states'). South Carolina sold people away too, but no source has this firm buying there; every agent named was in Virginia or Maryland."
+    },
+    {
+     "claim": "Wrong: Cuba and Jamaica; Angola and the Congo",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/slave-sales/",
+     "note": "Bringing slaves in from abroad had been against the law since January 1, 1808; the firm's people came from the upper South."
+    },
+    {
+     "claim": "The firm had its own ships, and at the busiest times one sailed for New Orleans every two weeks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Franklin_and_Armfield_Office",
+     "note": "G: 'the firm's private fleet of brigs, such as the Tribune, Uncas, and Isaac Franklin', 'departing every two weeks at peak'. SECOND SOURCE: the firm's own notice, in W: the ships would 'leave this port on the 1st and 15th of each month, throughout the shipping season' (https://en.wikipedia.org/wiki/Franklin_%26_Armfield_Office)."
+    },
+    {
+     "claim": "Armfield did most of the buying and Franklin the selling; one of the biggest firms, in the 1830s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Franklin_%26_Armfield_Office",
+     "note": "Partners from 1828; Franklin began to withdraw in 1835 and Armfield sold the Alexandria building in 1836. G and W both say the largest in the country; 'one of the biggest' is safe. Rice Ballard in Richmond was the third partner and also bought ('most of' covers him)."
+    },
+    {
+     "claim": "Context: 'about a million people were taken south and west in this way, by dealers or by their owners'",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-american-studies/article/slave-trading-in-the-antebellum-south-an-estimate-of-the-extent-of-the-interregional-slave-trade/526EFBC4A7F277B51808BC817B7AEED9",
+     "note": "Michael Tadman (1979): 'more than one million net inter-regional slave movements ... over the period 1820 to 1860', of which the trade was 56 to 69 per cent. W: 'upwards of one million'; Encyclopedia Virginia: more than a million, 1790 to 1860, about two thirds by sale. Lower figures (835,000) also stand in W. 'By dealers or by their owners' is the right care."
+    },
+    {
+     "claim": "Context: 'the trade broke up about one marriage in three'",
+     "result": "error",
+     "source": "https://macmillan.yale.edu/glc/interregional-slave-trade-history-and-myth-making-us-south",
+     "note": "One figure is given where historians differ, and it is the top of their range. Michael Tadman, who made the count, writes on this page that for the slaves of the exporting region the trade meant 'the break-up of one in five marriages and the separation from at least one of their parents of one in three children'. The College of Charleston page that the fact sheet rests on has the two fractions the other way round (one in three marriages, one fifth of children) and names no historian; it looks like a swap. Tera Hunter (Bound in Wedlock, pp. 26-29, in W's page on slave marriages) does give one third of first marriages; a college textbook (Henretta) gives one in four. FIX: 'that the trade broke up from one marriage in five to one in three, by historians' counts'. Or, with the name: 'Michael Tadman, who studied the trade, reckoned that it broke up one marriage in five in the states that it drew from, and parted one child in three from a parent.' Mend F3 and the card to match."
+    },
+    {
+     "claim": "Context: the law gave a slave marriage no standing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Slave_marriages_in_the_United_States",
+     "note": "'Unions involving an enslaved person or people were not legally binding.'"
+    },
+    {
+     "claim": "Context: some preachers had the couple promise 'till death or distance do you part'",
+     "result": "ok",
+     "source": "https://savingplaces.org/stories/antebellum-plantation-weddings-among-enslaved-women-and-men",
+     "note": "PAGE READ: 'In some instances, Black preachers performing the wedding ceremony would intone' 'till distance do you part'. The full form, 'until death or distance do you part', is Tera Hunter's (her own interview and history.com), and PBS quotes Charlotte Jenkins, once a slave: 'Instead of till death do you part they say till death or distance'. The wording varies between 'till', 'til' and 'until'; 'some preachers' is right."
+    },
+    {
+     "claim": "Context: Congress had banned the bringing in of slaves from abroad in 1808",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/slave-sales/",
+     "note": "In force January 1, 1808 (the act was signed in March 1807). 'From 1808' would be a shade more exact."
+    }
+   ]
+  },
+  "4dd37dd96d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Virginia's law of March 1832 forbade every Black person, slave or free, to preach",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/an-act-to-amend-an-act-entitled-an-act-reducing-into-one-the-several-acts-concerning-slaves-free-negroes-and-mulattoes-and-for-other-purposes-1832/",
+     "note": "THE LAW ITSELF, section 1: no slave, free negro or mulatto, 'whether he shall have been ordained or licensed, or otherwise', shall 'undertake to preach, exhort or conduct, or hold any assembly or meeting'; 'not exceeding thirty-nine lashes'. Passed March 15, 1832 (the title of the same document on EV and Grokipedia)."
+    },
+    {
+     "claim": "Wrong: To be baptized",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/an-act-to-amend-an-act-entitled-an-act-reducing-into-one-the-several-acts-concerning-slaves-free-negroes-and-mulattoes-and-for-other-purposes-1832/",
+     "note": "All 14 sections were read for this: no word on baptism. Section 2 lets licensed white ministers preach to and teach Black people by day."
+    },
+    {
+     "claim": "Wrong: To own a horse",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/an-act-to-amend-an-act-entitled-an-act-reducing-into-one-the-several-acts-concerning-slaves-free-negroes-and-mulattoes-and-for-other-purposes-1832/",
+     "note": "No word on horses. What the law took from free Black people was guns, powder and lead (section 4) and the buying of slaves other than a wife, husband or child (section 3). A gun would have been a wrong choice that is right; a horse is safe."
+    },
+    {
+     "claim": "Wrong: To work for wages",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/primary-documents/an-act-to-amend-an-act-entitled-an-act-reducing-into-one-the-several-acts-concerning-slaves-free-negroes-and-mulattoes-and-for-other-purposes-1832/",
+     "note": "No word on wages or hire in the act. NEAR MISS: Encyclopedia Virginia's article on the debate says that the 'police bill' also 'barred free Blacks from participating in trades and handicrafts' if they refused to be sent to Liberia. The act as printed has no such clause, and even so it would not touch every Black person or all paid work. Not defensible as the answer."
+    },
+    {
+     "claim": "The vote of 73 to 58, and what was voted on",
+     "result": "ok",
+     "source": "https://www.natturnerproject.org/votes-in-debate-jan-25-1832",
+     "note": "PAGE READ, January 25, 1832: William Preston's amendment, that it was 'expedient to adopt some legislative enactments for the abolition of slavery', was lost, ayes 58, noes 73. 'A motion to act on it failed, 73 to 58' is exact."
+    },
+    {
+     "claim": "The vote of 65 to 58 (asked for by the lead)",
+     "result": "ok",
+     "source": "https://www.natturnerproject.org/votes-in-debate-jan-25-1832",
+     "note": "No question or context uses it, and this page does not have it, so nothing has to be mended. The day's other vote there is Witcher's motion to put the matter off for good, lost 60 to 71. Do not put 65 to 58 on the card without a page for it."
+    },
+    {
+     "claim": "The House argued for two weeks in January 1832",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/virginia-slavery-debate-of-1831-1832-the/",
+     "note": "January 11 to 25; 'Members give speeches for thirteen days.'"
+    },
+    {
+     "claim": "He led a band of about sixty",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nat_Turner",
+     "note": "G: 'up to 60 rebels at its peak'; W: from fifteen to 'fifty or sixty', and over 70 in all; Encyclopedia Virginia (Patrick Breen): about forty. The band grew as it went. A closer wording: 'led a band that grew to about sixty'."
+    },
+    {
+     "claim": "They killed about 55 white men, women and children",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/turners-revolt-nat-1831/",
+     "note": "'killed fifty-five white men, women, and children'; W: about 55, 'of which 20 to 30 were children'; G: 55, elsewhere 55 to 65."
+    },
+    {
+     "claim": "White mobs and militia killed Black people, 'from about three dozen to more than a hundred by historians' counts'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nat_Turner's_Rebellion",
+     "note": "The low count is Breen's in Encyclopedia Virginia: 'roughly three dozen Black people without trials'. W: modern historians say 'as many as 120'; David Allmendinger reports studies that run from 23 to more than 200. G: 100 to 200, and higher in places, with no historian named. The stem's range is true, but its top is cut short. OPTIONAL, so that it is not softened: 'from about three dozen to 200 or more, by historians' counts'."
+    },
+    {
+     "claim": "Most of those killed had no part in the rising",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nat_Turner",
+     "note": "G: 'many uninvolved'; W and EV agree that they were killed without trial. 'Most' is the usual judgement; 'many' would be the safer word."
+    },
+    {
+     "claim": "Context: Turner was a preacher who said that signs from God told him to rise; hanged in November",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nat_Turner",
+     "note": "The eclipse of February 1831 and others, from his Confessions. Hanged November 11, 1831 (G, W, EV)."
+    },
+    {
+     "claim": "Context: Jefferson's grandson offered a plan to end slavery by slow steps",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/virginia-slavery-debate-of-1831-1832-the/",
+     "note": "Thomas Jefferson Randolph's amendment: a public vote on 'a gradual emancipation and colonization plan'. The plan would have sent the freed people out of the state; the card should say so, since 'end slavery by slow steps' alone is a little kind to it."
+    },
+    {
+     "claim": "Context: the lawmakers did not take the question up again before the Civil War",
+     "result": "ok",
+     "source": "https://encyclopediavirginia.org/entries/virginia-slavery-debate-of-1831-1832-the/",
+     "note": "The legislature 'decided not to consider any abolition scheme and never broached the subject again.'"
+    }
+   ]
+  },
+  "bc69ee11ca": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Mayor Lyman had Garrison locked up in the jail that night",
+     "result": "ok",
+     "source": "https://archive.org/stream/williamlloydgar02garr/williamlloydgar02garr_djvu.txt",
+     "note": "Garrison's own account, printed by his sons: he was 'locked up in a cell' and 'slept tranquilly during the night'. Lyman's own account (Papers Relating to the Garrison Mob, 1870, https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t5v698m2r.txt): Sheriff Parkman said 'that he would commit him as a rioter', 'the usual law paper was made out', and Lyman 'reached the jail before the carriage'. G: held 'overnight in Leverett Street Jail'."
+    },
+    {
+     "claim": "Wrong: Hid him in his own house",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t5v698m2r.txt",
+     "note": "No. From the Old State House (then City Hall) Garrison went straight to the jail by carriage."
+    },
+    {
+     "claim": "Wrong: Fined him and sent him home",
+     "result": "ok",
+     "source": "https://archive.org/stream/williamlloydgar02garr/williamlloydgar02garr_djvu.txt",
+     "note": "No fine. NEAR MISS: he was let go the next day after a short hearing and left the city at the officials' 'earnest entreaty'; that was the next day, and no sum was paid."
+    },
+    {
+     "claim": "Wrong: Put him on a ship for England",
+     "result": "ok",
+     "source": "https://archive.org/stream/williamlloydgar02garr/williamlloydgar02garr_djvu.txt",
+     "note": "No. The sheriff drove him to Canton, Massachusetts, after his release. The Englishman of the story is George Thompson, which makes the choice a fair mix-up."
+    },
+    {
+     "claim": "The Liberator, Boston, 1831, 'I will be heard' in the first number",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Liberator_(newspaper)",
+     "note": "January 1, 1831: 'AND I WILL BE HEARD.'"
+    },
+    {
+     "claim": "October 1835; a women's antislavery meeting; a crowd looking for a speaker from England who was not there",
+     "result": "ok",
+     "source": "https://newenglandhistoricalsociety.com/boston-gentlemen-riot-for-slavery/",
+     "note": "October 21. 'They failed to find George Thompson.' The Boston Public Library: 'Newspapers misreported that' Thompson would speak. 'Had stayed away' is fair."
+    },
+    {
+     "claim": "The rope, and dragged through the streets, until Lyman and others got him away",
+     "result": "ok",
+     "source": "https://bpl.org/blogs/post/the-boston-mob-of-1835",
+     "note": "Round the waist (Boston Public Library) or the neck (an eyewitness, Massachusetts Historical Society; G). 'Around him' is right. MHS: 'saved through the intervention of Mayor Lyman and others, who rushed him into the Old State House'."
+    },
+    {
+     "claim": "Context: arrested for disturbing the peace, to keep him safe, and let go the next day",
+     "result": "ok",
+     "source": "https://www.masshist.org/beehiveblog/2022/07/eyewitnesses-to-history-the-attack-on-william-lloyd-garrison/",
+     "note": "'arrested Garrison for disturbing the peace'; 'the abolitionist was released the following day'."
+    },
+    {
+     "claim": "Context: Garrison 'scratched' on the wall of his cell",
+     "result": "error",
+     "source": "https://archive.org/stream/williamlloydgar02garr/williamlloydgar02garr_djvu.txt",
+     "note": "No source says scratched. His own words are 'I inscribed upon the walls of my cell', and the New England Historical Society says 'wrote'. FIX: 'Garrison wrote on the wall of his cell'. Mend F11."
+    },
+    {
+     "claim": "Context: the words on the wall",
+     "result": "ok",
+     "source": "https://newenglandhistoricalsociety.com/boston-gentlemen-riot-for-slavery/",
+     "note": "'to save him from the violence of a \"respectable and influential\" mob, who sought to destroy him for preaching the abominable and dangerous doctrine that \"all men are created equal\"'. The two quoted pieces are exact."
+    },
+    {
+     "claim": "Context: the paper ran 35 years; in 1834 three-quarters of its subscribers were Black",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Liberator_(newspaper)",
+     "note": "January 1, 1831 to December 29, 1865. The share is C. Peter Ripley's, The Black Abolitionist Papers, vol. III."
+    }
+   ]
+  },
+  "b57d5ef884": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the petition of the twenty-two slaves asked that Adams be thrown out of Congress",
+     "result": "ok",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/john-quincy-adams-to-the-inhabitants-of-the-12th-congressional-district",
+     "note": "Adams's own printed letter: 'praying for my expulsion from the House if I should persevere in presenting abolition petitions'. The 'if' matters: the context has it ('if he went on bringing in petitions'), and the key is a fair short form."
+    },
+    {
+     "claim": "Wrong: That slavery be ended in Washington",
+     "result": "ok",
+     "source": "https://users.wfu.edu/zulick/340/gagrule2.html",
+     "note": "This is what the members took it for (Waddy Thompson's motion called it a petition to end slavery in the District of Columbia). Adams told Lewis that he was 'mistaken, because it was the very reverse of this'."
+    },
+    {
+     "claim": "Wrong: That Adams buy their freedom; that free Black people be sent to Africa",
+     "result": "ok",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/john-quincy-adams-to-the-inhabitants-of-the-12th-congressional-district",
+     "note": "Neither is in the letter or the debate."
+    },
+    {
+     "claim": "Stem: Adams 'held up a paper' in February 1837",
+     "result": "error",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/john-quincy-adams-to-the-inhabitants-of-the-12th-congressional-district",
+     "note": "The source says the opposite. Adams's letter: 'Without therefore presenting or offering to present the petition, I stated to the Speaker that I had such a paper in my possession.' The House record too: 'he had in his possession a paper, upon which he wished to have the decision of the Speaker' (users.wfu.edu/zulick/340/gagrule2.html). FIX: 'In February 1837 he told the Speaker that he had a petition from twenty-two slaves, and he asked whether the rule covered it.' ('Asked if he might hand in' can stay; only the held-up paper has to go.)"
+    },
+    {
+     "claim": "When the House learned what it asked; 'He had not told them what the petition asked for'",
+     "result": "ok",
+     "source": "https://users.wfu.edu/zulick/340/gagrule2.html",
+     "note": "February 6, 1837. When he raised it, he had 'not stated what the object of it was, or what its prayer was'. Later the same day, with the motions to punish him already made, he said only that it was 'the very reverse' of a petition to end slavery. The prayer in full stands in his letter to his voters of March 1837. The stem is right."
+    },
+    {
+     "claim": "Southern members cried that he must be punished",
+     "result": "ok",
+     "source": "https://users.wfu.edu/zulick/340/gagrule2.html",
+     "note": "Dixon Lewis of Alabama: 'punish the member for such an attempt'; cries of 'He ought to be expelled!' and 'Expel him!'."
+    },
+    {
+     "claim": "The House voted in 1836 to set aside every petition about slavery without reading it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gag_rule_(United_States)",
+     "note": "May 26, 1836. G: 'laid on the table without being read, printed, referred to committee, or discussed further'. The words of the resolution itself are 'without being either printed or referred, be laid on the table' (https://www.encyclopedia.com/law/encyclopedias-almanacs-transcripts-and-maps/gag-rule); reading is named in the later version of December 1837. OPTIONAL, closer to the text: 'to set aside every petition about slavery and do nothing about it'."
+    },
+    {
+     "claim": "Adams had been president, sat for Massachusetts and fought the rule for eight years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gag_rule_(United_States)",
+     "note": "May 1836 to December 1844, about eight and a half years."
+    },
+    {
+     "claim": "Context: he suspected that a master had made his slaves sign it",
+     "result": "ok",
+     "source": "https://archive.learningforjustice.org/classroom-resources/texts/john-quincy-adams-to-the-inhabitants-of-the-12th-congressional-district",
+     "note": "'it came really from the hand of a master, who had prevailed upon his slaves to sign it'. 'Had got his slaves to sign it' is a shade closer than 'made'."
+    },
+    {
+     "claim": "Context: the House voted that slaves had no right to petition",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Quincy_Adams_and_abolitionism",
+     "note": "'slaves do not possess the right of petition secured to the people of the United States by the constitution', 'almost unanimously'."
+    },
+    {
+     "claim": "Context: the rule dropped in December 1844 on his motion, 108 to 80",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gag_rule_(United_States)",
+     "note": "December 3, 1844, 108 to 80. SECOND SOURCE for the vote and the mover: https://firstamendment.mtsu.edu/article/gag-rule-in-congress/ ; for the day: https://www.billofrightsinstitute.org/essays/john-quincy-adams-and-the-gag-rule . G's page puts a slaves' petition in 1842 and in Georgia; that is another petition (the House historian's page for February 7, 1842), and the fact sheet is right to set it aside."
+    }
+   ]
+  },
+  "b0fbf8f49d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the boat landed a printing press",
+     "result": "ok",
+     "source": "https://presidentlincoln.illinois.gov/Blog/Posts/41/Illinois-History/2020/11/The-Murder-of-an-Abolitionist/blog-post",
+     "note": "'accepted delivery of his new printing press on November 7, 1837, at 3:00 A.M.' By boat: EBSCO, 'a fourth press was on the way by riverboat' (https://ebsco.com/research-starters/history/elijah-parish-lovejoy). G has it arriving 'at midnight on November 6-7' in one place and about 3:00 A.M. in another. One state marker says November 6. 'In the dark before dawn on November 7' fits all but that one."
+    },
+    {
+     "claim": "Wrong: rifles; a bell for a Black church; a box of antislavery books",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elijah_Parish_Lovejoy",
+     "note": "None is in any account. NEAR MISS: the guards had guns, but they had brought them; the mob asked for the press."
+    },
+    {
+     "claim": "By night it was in a stone warehouse near the river, with Lovejoy, a minister, and armed friends on guard",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/elijah-parish-lovejoy",
+     "note": "'was stored in a stone warehouse near the river', 'guarded by Lovejoy and sixty youths from the surrounding area, all armed'. Other counts of the guards are far lower; the stem gives none."
+    },
+    {
+     "claim": "How he was shot: a man climbed a ladder to fire the roof, Lovejoy went out to stop him, and men in the crowd shot him",
+     "result": "ok",
+     "source": "https://presidentlincoln.illinois.gov/Blog/Posts/41/Illinois-History/2020/11/The-Murder-of-an-Abolitionist/blog-post",
+     "note": "'one of the rioters climbed a ladder and tried to light the roof on fire'; Lovejoy 'emerged from the warehouse and shot at the man'; 'Gunfire rang-out from the mob as well, leaving Lovejoy dead, shot five times'. G has him going out twice to overturn ladders and being hit the second time; W has him opening the door. The stem fits all three."
+    },
+    {
+     "claim": "Context: mobs had already wrecked three of his presses, by most counts, and this was the fourth",
+     "result": "ok",
+     "source": "https://www.library.illinois.edu/rbx/2018/11/07/elijah-p-lovejoy-libertys-martyr/",
+     "note": "'his press was destroyed a fourth and final time'; W: 'a fourth press'. The first fell at St. Louis in July 1836. The Lincoln library counts this as the third at Alton, which with St. Louis makes four. 'By most counts' is right."
+    },
+    {
+     "claim": "Context: the mob threw the press out of a window",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alton_Observer",
+     "note": "'The mob threw the press out the window and into the river.' A search extract from a second account says the same (carried to a window, thrown on to the river bank, broken up). EBSCO's page, read, does not mention the window."
+    },
+    {
+     "claim": "Context: he had begun to write against slavery; no one was convicted of the murder",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elijah_Parish_Lovejoy",
+     "note": "Six of the mob were acquitted of riot on January 19, 1838, and the guards were acquitted too."
+    },
+    {
+     "claim": "Context: John Brown stood up in a church and swore to give his life to the destruction of slavery",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Elijah_Parish_Lovejoy",
+     "note": "'Here, before God, in the presence of these witnesses, from this time, I consecrate my life to the destruction of slavery.' Told years later by people who had been there; the draft gives no direct quotation, so it may stand. OPTIONAL: 'as his brother told it later'."
+    }
+   ]
+  },
+  "c5dd6e96e5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the sisters were reading newspapers from the South",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/12044/12044-h/12044-h.htm",
+     "note": "Weld's own words, in Catherine Birney's The Grimke Sisters (1885): they 'spent six months, averaging more than six hours a day, in searching through thousands upon thousands of Southern newspapers, marking and cutting out facts'."
+    },
+    {
+     "claim": "Wrong: letters from runaway slaves; sermons by Southern ministers; account books from plantations",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/weld/weld.html",
+     "note": "The book's own notice: 'Their testimony is taken, mainly, from recent newspapers, published in the slave states.' NEAR MISS: the book also prints the word of people who had lived in the South, some ministers among them, but none of the three was what the sisters read for six months or what was counted."
+    },
+    {
+     "claim": "What the number 20,000 counts, and who counted",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/12044/12044-h/12044-h.htm",
+     "note": "Newspapers, whole issues, not notices or facts. Weld: 'So we went up to our attic and took an inventory of bundles', until 'our count had reached twenty thousand'. The count was made by the household ('we'), after the work, and they stopped there. OPTIONAL: 'and when they counted the heap afterward, they stopped at 20,000'."
+    },
+    {
+     "claim": "Sarah and Angelina, Charleston, daughters of a judge who held slaves; both moved north and spoke in public; Angelina married Weld",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grimk%C3%A9_sisters",
+     "note": "'a wealthy judge and plantation owner who held numerous enslaved people'; Sarah north in 1821, Angelina in 1829; the marriage was on May 14, 1838."
+    },
+    {
+     "claim": "American Slavery As It Is, 1839, by the three of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_Slavery_As_It_Is",
+     "note": "1839; W names all three."
+    },
+    {
+     "claim": "Context: the notice for George, New Orleans, 1838, 'had on his neck an iron collar'",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/weld/weld.html",
+     "note": "PAGE READ: Mr. Ferdinand Lemos, New Orleans, in the Bee, January 29, 1838: 'Ranaway, the negro George--he had on his neck an iron collar, the branches of which had been taken off.' (The words 'the negro boy Teams' belong to another notice, Natchitoches Herald, March 29, 1837; a search extract runs the two together.)"
+    },
+    {
+     "claim": "Context: most of the newspapers were kept at an office in New York for doubters to see",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/neh/weld/weld.html",
+     "note": "'Most of those papers will be deposited at the office of the American Anti-Slavery Society, 143 Nassau street'. 'Were to be kept' is the exact sense."
+    },
+    {
+     "claim": "Context: 100,000 copies in a year; Stowe drew on it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/American_Slavery_As_It_Is",
+     "note": "About 100,000 within the first year; W on Stowe as well."
+    }
+   ]
+  },
+  "97308ca542": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the Court's ground was that Spain's own laws had banned the slave trade",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/40/518",
+     "note": "OPINION READ. Story: 'it is plain, beyond controversy ... that these negroes never were the lawful slaves of Ruiz or Montez, or of any other Spanish subjects'; under Spain's laws and treaties the African trade is abolished, 'the dealing in that trade is deemed a heinous crime', and those brought in by it 'are declared to be free'."
+    },
+    {
+     "claim": "Wrong: America's laws had banned the slave trade (the most dangerous choice)",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/40/518",
+     "note": "Story sets the American acts aside: 'These negroes were never taken from Africa, or brought to the United States, in contravention of those acts', and he reverses the part of the lower court's order that rested on the act of 1819. True as a fact of 1808, but not the Court's reason. Safe."
+    },
+    {
+     "claim": "Wrong: The Declaration called all men equal",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/40/518",
+     "note": "The Declaration was argued by the Africans' lawyers (Baldwin in this report; Adams too), and the opinion does not name it. NEAR MISS: Story says that the case 'must be decided upon the eternal principles of justice and international law'; that is not the Declaration, and he uses it to decide whose law binds whom."
+    },
+    {
+     "claim": "Wrong: They had landed in a state without slavery",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/40/518",
+     "note": "Baldwin argued it (New York's statute); Story's opinion does not rest on it. Its only mention of a free state is where he sums up the Africans' answer."
+    },
+    {
+     "claim": "If Spain's law had allowed it",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/40/518",
+     "note": "Story says that had they been lawful slaves under Spain's law, he sees no reason why they should not count as 'merchandize' under the treaty. That confirms both the key and the context's last word on slavery itself."
+    },
+    {
+     "claim": "Stem: 'the Spaniards' schooner, the Amistad'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/La_Amistad",
+     "note": "The stem says that two Spaniards bought the Africans and that the Africans took over 'the Spaniards' schooner'. The ship was not theirs. Her captain, Ramon Ferrer, owned her; Ruiz and Montes had paid for passage from Havana toward Puerto Principe. The court record names Ferrer as 'master' and makes no claim to the ship for Ruiz and Montes. FIX: 'The Africans took over the schooner that was carrying them along the coast of Cuba, the Amistad, in July 1839 and tried to sail home, but she came to Long Island instead'. F23 does not say who owned her; add it."
+    },
+    {
+     "claim": "Cinque and fifty-two other Africans, shipped to Cuba and bought by two Spaniards",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/amistad",
+     "note": "Montes and Ruiz bought 53. W: 49 by Ruiz, Cinque among them, and four by Montes."
+    },
+    {
+     "claim": "July 1839; Long Island; seized by the navy; Van Buren took Spain's side",
+     "result": "ok",
+     "source": "https://www.archives.gov/education/lessons/amistad",
+     "note": "The night of July 1 to 2; the brig Washington took her on August 24 (G also gives August 26)."
+    },
+    {
+     "claim": "Adams spoke for more than eight hours; freed in 1841",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_v._The_Amistad",
+     "note": "February 24 and March 1, about eight and a half hours; decided March 9, 1841."
+    },
+    {
+     "claim": "Context: the papers were false; the Court did not say that slavery itself was against the law",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/40/518",
+     "note": "'Fraud will vitiate any, even the most solemn, transactions.' See the 'merchandize' passage above."
+    },
+    {
+     "claim": "Context: abolitionists raised the money; 35 reached Sierra Leone in January 1842",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/La_Amistad",
+     "note": "35 sailed on November 27, 1841 and reached Freetown on January 14, 1842; the Amistad Committee paid. The National Archives and W also give 35."
+    }
+   ]
+  },
+  "bed06c28b9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: she had letters mailed to him from New York",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/fpn/jacobs/jacobs.html",
+     "note": "BOOK READ, chapter 25, 'Competition in Cunning': she wrote one letter to 'Dr. Flint' (Norcom) and one to her grandmother; a trusted seafaring man carried both to New York and put them in the mail there. G agrees ('sending letters postmarked from the North to feign escape')."
+    },
+    {
+     "claim": "Wrong: a friend swore that she had died; her clothes found beside the sea",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/fpn/jacobs/jacobs.html",
+     "note": "Neither is in the chapters on her hiding, which were read, or in the short life of her at Documenting the American South."
+    },
+    {
+     "claim": "Wrong: Had a notice put in a Boston paper",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/fpn/jacobs/jacobs.html",
+     "note": "No notice. NEAR MISS: the letter to her grandmother gave a street in Boston for the reply, and Norcom wrote to the mayor of Boston to ask after her. The newspaper in the story is the scrap of the New York Herald from which she took street names. Not defensible."
+    },
+    {
+     "claim": "The space: nine feet long, seven wide, too low to stand up in",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/fpn/jacobs/jacobs.html",
+     "note": "'The garret was only nine feet long, and seven wide'; three feet at the highest point."
+    },
+    {
+     "claim": "Nearly seven years, 1835 to 1842",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harriet_Jacobs",
+     "note": "'remained undetected for nearly seven years until 1842'. She ran in June 1835 and went into the garret that summer. G gives February in one place and June in another for her leaving; the draft names only the year."
+    },
+    {
+     "claim": "James Norcom, Edenton, her grandmother's storeroom, and his hunt for her",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/fpn/jacobs/jacobs.html",
+     "note": "'made several attempts to locate Jacobs in New York' (https://docsouth.unc.edu/fpn/jacobs/bio.html, which also says that she wrote to him to mislead him about where she was). 'Far and wide' is fair."
+    },
+    {
+     "claim": "Context: the scrap of newspaper, the sailor, the hole in the wall",
+     "result": "ok",
+     "source": "https://docsouth.unc.edu/fpn/jacobs/jacobs.html",
+     "note": "She bored the hole with a gimlet and could see and hear her children through it."
+    },
+    {
+     "claim": "Context: got away by boat in 1842; the book in 1861",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harriet_Jacobs",
+     "note": "1842 to Philadelphia; January 1861."
+    },
+    {
+     "claim": "Context: scholars took it for a novel by a white woman until Yellin proved otherwise in the 1980s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harriet_Jacobs",
+     "note": "The accepted view, John Blassingame's among others, was that Lydia Maria Child had written it as fiction; Yellin's edition of 1987 (Harvard) showed Jacobs's hand and that the story was her own life."
+    }
+   ]
+  },
+  "06d92276cc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: friends in England had bought him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frederick_Douglass",
+     "note": "'British supporters, including Anna Richardson, raised 150 pounds'. W: 'British supporters led by Anna Richardson and her sister-in-law Ellen of Newcastle upon Tyne raised funds'. Douglass's own letter of December 22, 1846 says that 'a few friends' paid Hugh Auld, the agent of Thomas Auld (https://macmillan.yale.edu/glc/letter-henry-c-wright-december-22-1846)."
+    },
+    {
+     "claim": "Wrong: A judge in London had ruled him free",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frederick_Douglass",
+     "note": "No court had any part. The papers were filed in Baltimore on December 12, 1846."
+    },
+    {
+     "claim": "Wrong: He had paid for himself from the book's sales",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/letter-henry-c-wright-december-22-1846",
+     "note": "No. His letter gives the payment to his friends. No source read puts the book's earnings into the price."
+    },
+    {
+     "claim": "Wrong: His owner had read the book and let him go",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+     "note": "No. W: his friends feared that Hugh Auld 'might try to get his property back'; he let him go for the 150 pounds."
+    },
+    {
+     "claim": "Listeners doubted that he had ever been a slave; the Narrative of 1845 answered them and named his holders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+     "note": "'Northerners at the time found it hard to believe that such a great orator had once been enslaved.' The book names Anthony and the Aulds."
+    },
+    {
+     "claim": "Sailed that August; more than a year and a half; home in the spring of 1847",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+     "note": "August 16, 1845 on the Cambria; Liverpool August 28; home April 20, 1847 (G)."
+    },
+    {
+     "claim": "Context: the sums, and who signed when",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anna_Richardson_(abolitionist)",
+     "note": "150 pounds; December 5, 1846 (W); filed December 12 (G). In dollars $711.66 by the Library of Congress timeline (seen in a search extract; the page refused the reader), about $712 in G; Douglass himself said $750. 'About 700 dollars' covers them. Thomas passed him to Hugh Auld, who signed. Agents in Boston and New York (Loring, Lowrie) handled the money."
+    },
+    {
+     "claim": "Context: some abolitionists objected, and his answer",
+     "result": "ok",
+     "source": "https://macmillan.yale.edu/glc/letter-henry-c-wright-december-22-1846",
+     "note": "'submission to injustice, and sanction of injustice, are different things.' Exact. Henry C. Wright's own letter of December 12, 1846 attacks the 'Bill of Sale'."
+    },
+    {
+     "claim": "Context: The North Star a year later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Frederick_Douglass",
+     "note": "December 3, 1847."
+    }
+   ]
+  },
+  "74695b3443": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Calhoun said that slavery made the white man who owned no one an equal of the rich",
+     "result": "ok",
+     "source": "https://constitutingamerica.org/speech-on-the-oregon-bill-by-john-c-calhoun-reprinted-from-the-u-s-constitution-a-reader-published-by-hillsdale-college/",
+     "note": "SPEECH READ: 'With us the two great divisions of society are not the rich and poor, but white and black; and all the former, the poor as well as the rich, belong to the upper class, and are respected and treated as equals, if honest and industrious'. He says 'the poor', where the stem has 'a white man who owned no one'; the sense holds, and the stem avoids 'poor' so as not to give the key away."
+    },
+    {
+     "claim": "The date, 1848, against Wikiquote's 1849",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/speech-on-the-oregon-bill-2/",
+     "note": "1848 IS RIGHT. The Speech on the Oregon Bill, delivered in the Senate on June 27, 1848 (printed by Towers, Washington, 1848). Wikiquote's August 12, 1849 cannot be: the Senate was not sitting then (a special session ended March 23, 1849, and the next began December 3: https://en.wikipedia.org/wiki/31st_United_States_Congress). The Teaching American History page is an abridgement without the passage; the passage is in the fuller reprint at constitutingamerica.org."
+    },
+    {
+     "claim": "Wrong: hope of owning slaves; the price of his crops; the taxes on his land",
+     "result": "ok",
+     "source": "https://constitutingamerica.org/speech-on-the-oregon-bill-by-john-c-calhoun-reprinted-from-the-u-s-constitution-a-reader-published-by-hillsdale-college/",
+     "note": "None is in the speech. NEAR MISS: historians do give the hope of owning slaves as a real reason why such families stood by slavery (OpenStax 12.3: they 'dreamed of owning land and enslaving people'). The question asks what Calhoun said, so it is safe as long as that stays the question."
+    },
+    {
+     "claim": "About three in four white families in the slave states owned no slaves in 1860, by historians' count",
+     "result": "ok",
+     "source": "https://faculty.weber.edu/kmackay/selected_statistics_on_slavery_i.htm",
+     "note": "PAGE READ: 'the total throughout the slave states was almost exactly 26%' of families, from the census figures at the University of Virginia. Joseph Glatthaar's count is 24.9 percent of households, and Eric Foner says 20 to 25 percent (Snopes and PolitiFact). OpenStax's 'two-thirds of White households' owning none fits the states that left the Union. 'About three in four' is right for all the slave states."
+    },
+    {
+     "claim": "Most of them stood by slavery all the same",
+     "result": "ok",
+     "source": "https://openstax.org/books/us-history/pages/12-3-wealth-and-culture-in-the-south",
+     "note": "'Non-slaveholders accepted the rule of the planters as defenders of their shared interest in maintaining a racial hierarchy.'"
+    },
+    {
+     "claim": "Calhoun told the Senate in 1837 that slavery was not an evil but 'a positive good'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/speech-on-abolition-petitions-2/",
+     "note": "February 6, 1837: 'instead of an evil, a good--a positive good'."
+    },
+    {
+     "claim": "Context: his words on the two divisions and 'the upper class'",
+     "result": "ok",
+     "source": "https://constitutingamerica.org/speech-on-the-oregon-bill-by-john-c-calhoun-reprinted-from-the-u-s-constitution-a-reader-published-by-hillsdale-college/",
+     "note": "Exact ('the two great divisions of society are not the rich and poor, but white and black'; 'the upper class')."
+    },
+    {
+     "claim": "Context: nearly four million slaves in 1860",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1860_United_States_census",
+     "note": "PAGE READ: 3,953,760."
+    },
+    {
+     "claim": "Context: Hammond, senator from South Carolina, 'cotton is king', two years before 1860",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/cotton-is-king",
+     "note": "PAGE READ: March 4, 1858: 'No power on earth dares to make war upon it. Cotton is king.' As a quotation inside a sentence, 'cotton is king' in small letters is fine."
+    },
+    {
+     "claim": "Context: cotton more than half of all that the country sold abroad",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/King_Cotton",
+     "note": "57 percent in the 1850s, about 59 in 1860."
+    }
+   ]
+  },
+  "883c841eba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the clerk was William Still, and only he fits",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peter_Still",
+     "note": "Peter 'serendipitously met his youngest brother William Still', 'then serving as a clerk at the Anti-Slavery Office'. National Park Service: Still wrote the book of 1872 and was 'inspired to document their experiences after being reunited with his older brother, Peter' (https://www.nps.gov/articles/000/inde-underground-railroad-wstill-1872.htm)."
+    },
+    {
+     "claim": "Wrong: Robert Purvis (his part)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robert_Purvis",
+     "note": "Purvis was a wealthy free man from Charleston, an officer of the same antislavery society and chairman of the General Vigilance Committee from 1852 to 1857. He was never its clerk; his two brothers were William and Joseph, both free; he published no such book. He also kept a count of those he helped (more than 9,000 by his own reckoning), but the brother, the clerk's post and the book of 1872 fit Still alone."
+    },
+    {
+     "claim": "Wrong: Josiah Henson; Frederick Douglass",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Still",
+     "note": "Henson lived in Canada from October 1830 (https://en.wikipedia.org/wiki/Josiah_Henson), and Douglass was in Rochester with his own newspaper in 1850. Neither had such a brother or wrote the book."
+    },
+    {
+     "claim": "August 1850; a slave in Alabama who had bought his freedom; about forty years lost",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/15263/15263-h/15263-h.htm",
+     "note": "Still's own letter of August 16, 1851 speaks of 'the forty long years which intervened'. Peter bought himself for $500 in April 1850 (W). A letter of Still's dated August 7, 1850 describes the meeting."
+    },
+    {
+     "claim": "He helped hundreds, hid the notes and made a book of them in 1872",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Still",
+     "note": "'He kept his records carefully hidden'; 649 to about 850 people by different counts. G adds that he hid the journal for a time in a cemetery and destroyed some pages before the war."
+    },
+    {
+     "claim": "Context: the mother escaped from Maryland with two daughters and left two boys, before William was born",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Still",
+     "note": "'she brought only her two youngest daughters'; two older sons were left and 'subsequently sold deeper into the South'. William was born in October 1821."
+    },
+    {
+     "claim": "Context: finding Peter showed Still what such records could do; he wrote old names, new names and where each person went",
+     "result": "ok",
+     "source": "https://hsp.org/node/1186",
+     "note": "The journal itself (Historical Society of Pennsylvania) gives 'old name' and 'new name' for people. The Maryland State Archives: the reunion 'sparked William's desire to keep detailed records'. W: he expected them to help reunite families. For 'where each person went' only the fact sheet's pages speak; the search results on the journal show no plain example, so 'where each person came from' would be the safer phrase."
+    },
+    {
+     "claim": "Context: Purvis led the vigilance committee from 1852 to 1857",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robert_Purvis",
+     "note": "'chairman of the General Vigilance Committee from 1852 to 1857'. Still himself chaired its small acting committee (National Park Service: 'later chairman of the Vigilance Committee'), so keep 'General' or 'the whole committee' if there is room."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNT: 7 ok, 4 error, 0 uncertain. No key is wrong and no wrong choice is right; every error is one phrase. (1) 9455be945c context: 'one marriage in three' is the top of a range; Michael Tadman's own page says one in five. (2) bc69ee11ca context: Garrison 'wrote' or 'inscribed' the words, not 'scratched'. (3) b57d5ef884 stem: Adams never held the paper up; he said that he had it. (4) 97308ca542 stem: the Amistad was not the two Spaniards' ship; her captain, Ramon Ferrer, owned her.\n\nSEEN ONLY IN EXTRACTS BEFORE, NOW: the census total (3,953,760), Hammond's speech, Calhoun's speech, the vow and Tadman's figures were each read on a page. The vote of 65 to 58 was NOT found on any page that could be read (the Nat Turner Project page has 58 to 73 and 60 to 71 only); no question or context uses it, so keep it off the card. The Library of Congress pages (the Douglass timeline, Lovejoy) refused the reader; nothing rests on them alone.\n\nRESERVE R1 (secret worship and the wash pot): USABLE, BUT NOT AS WRITTEN. ERROR IN THE FACT SHEET (F43): the words about turning the pot down to the ground are NOT Mingo White's. His interview (Alabama Narratives, Tuscumbia, taken by Levi D. Shelby Jr.; https://www.gutenberg.org/files/36020/36020.txt) was read: slaves were 'lock' in dere cabins prayin' for de Lawd to free dem', and 'De slaves had a way of puttin' a wash pot in de do' of de cabin to keep de soun' in de house'. The pot stood in the cabin's doorway, not upside down in the woods. He goes on to tell how 'ol' Ned White was caught prayin'' and was whipped at the stakes. The other words are Anderson Edwards's, a Baptist preacher once a slave in Rusk County, Texas (Texas Narratives, Part 2, https://www.gutenberg.org/files/30967/30967-h/30967-h.htm, read): 'When we prayed by ourse'ves we daren't let the white folks know it and we turned a wash pot down to the ground to cotch the voice.' The National Humanities Center's sheet prints both men, and an extract of it runs them together. The same Edwards says that he 'had to preach what massa told me', that slaves who obeyed the master would go to Heaven: a source for the first half of the stem. PATROLS, SOURCED: W. L. Bost, once a slave in North Carolina: 'Sometimes the paddyrollers catch us and beat us good but that didn't keep us from tryin'' (https://ldhi.library.cofc.edu/exhibits/show/hidden-voices/enslaved-womens-cultural-lives/enslaved-women-and-religion, read). The woods: 'met deep in the woods and swamps' round 'a large iron pot, inverted to capture the sound' (PBS, https://www.pbs.org/thisfarbyfaith/popup/1_invisible_church.html), and Christian History's 'woods, gullies, ravines, and thickets'. How common: about 58 of the interviews of 1936 to 1938 speak of the pot, nearly all to keep the sound in (https://kumbayacomebyhere.blogspot.com/2019/09/iron-pots.html, a careful blog, not a book). WRONG CHOICES: 'Hide the light of their fire' and 'Warn them of footsteps' are clear. 'Carry their prayers to heaven' is NOT safe: by the same count two of those interviewed (Georgiana Foster and Julia Malone) said that it was done so that the Lord could hear. Use another, such as 'Mark the place for others to find'. MENDED STEM: 'Slaves in many places slipped out at night to pray, because their masters wanted them to hear only what a master approved, and patrols beat those they caught. Anderson Edwards, who had been a slave in Texas, was made to preach that slaves who obeyed would go to heaven. When they prayed by themselves, he said, they turned a big wash pot upside down on the ground. What did he say the pot would do?' Key: 'Catch the sound of their voices'. Context: Mingo White of Alabama told of a pot set in the cabin door for the same reason, and of a man named Ned White who was whipped for praying. These are old people's memories, taken down in the 1930s. VERDICT with these mends: ok. Without them: error.\n\nRESERVE R2 (Solomon Northup and New York's law of 1840): the key is RIGHT; one clause of the stem is wrong. The law was read in the appendix to his book (https://standardebooks.org/ebooks/solomon-northup/twelve-years-a-slave/text/appendix), passed May 14, 1840: when the governor has word that satisfies him, 'it shall be the duty of the said Governor to take such measures as he shall deem necessary' to have the person set free; he may 'appoint and employ such agent or agents', who collect the proof and go; the state pays. It tells no sheriff, family or senator to act, so the three wrong choices are wrong. WHAT WAS DONE: Samuel Bass's letter was posted at Marksville on August 15, 1852 and reached Saratoga in September; Anne Northup's plea to the governor is dated November 19; Governor Washington Hunt named Henry B. Northup, a lawyer, his agent on November 23, 1852; Epps signed him over to New York's agent at Marksville on January 4, 1853 (chapter 21; W also gives January 3). ERROR in the stem: he was not held 'for almost twelve years before a carpenter mailed a letter'. He met the two men late in March 1841 and was in chains within weeks (chapter 2); the letter went in August 1852, a little over eleven years later (chapter 21). FIX: 'He had been a slave in Louisiana for eleven years when a carpenter mailed a letter for him.' (Twelve years, in round numbers, is to January 1853.) 'Two men lured him to Washington in 1841 and sold him' is the usual reading and what Northup came to believe, but he writes 'I know not but they were innocent of the great wickedness of which I now believe them guilty'. The dealer James Birch paid $650 for him (W). Safer: 'Two men lured Solomon Northup, a free man from New York, to Washington in 1841, and he woke in chains there.' ('I found myself alone, in utter darkness, and in chains.') NEAR MISS for 'the state's two senators': Senator Pierre Soule gave Henry Northup an open letter to people in Louisiana (chapter 21), but he sat for Louisiana, and the law told no senator to act. VERDICT with the fix: ok.\n\nOF THE TWO, R1 is the stronger and fills the gap on worship.\n\nFOR THE FACT SHEET: mend F3 (Tadman's one in five marriages and one in three children; the College of Charleston page seems to have the two the wrong way round), F11 (inscribed), F13 (possession, not held up), F23 (Ferrer owned the ship), F36 (the Senate was not sitting in August 1849), F43 (Edwards, not White), F44 (eleven years to the letter). FOR THE CARD: say that Randolph's plan would also have sent the freed people out of Virginia."
+}
