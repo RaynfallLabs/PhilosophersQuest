@@ -191,7 +191,7 @@
      "claim": "Context: he 'sent the first armies into Iraq and Syria'",
      "result": "error",
      "source": "https://en.wikipedia.org/wiki/Battle_of_Mu%27tah",
-     "note": "Not the first into Syria. In September 629 Muhammad himself sent about 3,000 men to Mu'tah, east of the Jordan, where they fought a Byzantine force, and in 632 he ordered Usama's expedition into Syria, which Abu Bakr then sent on. Abu Bakr's armies began the conquest (633-634). Fix: 'and sent armies into Iraq and Syria', dropping 'the first'."
+     "note": "Not the first into Syria. In September 629 Muhammad himself sent about 3,000 men to Mu'tah, east of the Jordan, where they fought a Byzantine force, and in 632 he ordered Usama's expedition into Syria, which Abu Bakr then sent on (https://en.wikipedia.org/wiki/Abu_Bakr). Abu Bakr's armies began the conquest (633-634). Fix: 'and sent armies into Iraq and Syria', dropping 'the first'."
     }
    ]
   },
@@ -343,8 +343,8 @@
     {
      "claim": "Wrong choices: Umar (friend, father-in-law), Husayn (his daughter's young son)",
      "result": "ok",
-     "source": "https://en.wikipedia.org/wiki/Hasan_ibn_Ali",
-     "note": "Neither was named at the pool."
+     "source": "https://en.wikipedia.org/wiki/Umar",
+     "note": "Neither was named at the pool. Husayn, younger brother of Hasan, was a small boy in 632: https://en.wikipedia.org/wiki/Hasan_ibn_Ali"
     },
     {
      "claim": "Wrong choice: Uthman, 'his cousin and son-in-law'",
@@ -479,5 +479,5 @@
    ]
   }
  },
- "unit_notes": "No key and no wrong choice is at fault; the one error is a word in a context, and the two uncertain checks are wording in stems. Notes marked 'Optional' are not needed for truth. Sunni and Shia are each told as they tell it, and the lower rank of Jews and Christians is stated neither softer nor sharper than the sources. Several pages were read only in part because of their length. fact sheet: F17 is right as it stands ('sent armies into Iraq (633) and Syria'); the word 'first' was added in the draft. F12 also says 'square stone shrine' and should say cube-shaped, and F35 gives the count at Karbala as the count at the setting out."
+ "unit_notes": "No key and no wrong choice is at fault; the one error is a word in a context, and the two uncertain checks are wording in stems. Notes marked 'Optional' are not needed for truth. Sunni and Shia are each told as they tell it, and the lower rank of Jews and Christians is stated neither softer nor sharper than the sources. Several pages were read only in part because of their length. Fact sheet: F17 is right as it stands ('sent armies into Iraq (633) and Syria'); the word 'first' was added in the draft. F12 also says 'square stone shrine' and should say cube-shaped, and F35 gives the count at Karbala as the count at the setting out."
 }
