@@ -1,0 +1,92 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "5ad2855232": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(102>85)"
+   ],
+   "flag": []
+  },
+  "28ef82b3de": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(113>85)"
+   ],
+   "flag": [
+    "date_key: \"1939\" is an anchor date (keyed once in the whole bank; choices far apart)",
+    "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
+   ]
+  },
+  "431783dead": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(104>85)"
+   ],
+   "flag": []
+  },
+  "889a22bf80": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(114>85)"
+   ],
+   "flag": []
+  },
+  "1ce2923c90": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
+   "flag": []
+  },
+  "6f9fa5563e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(86>85)"
+   ],
+   "flag": []
+  },
+  "0ceb81a781": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(89>85)"
+   ],
+   "flag": []
+  },
+  "3be9458129": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(104>85)"
+   ],
+   "flag": [
+    "date_key: \"June 6, 1944\" is an anchor date (keyed once in the whole bank; choices far apart)"
+   ]
+  },
+  "a85667819a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
+   "flag": []
+  },
+  "6bcf6ce2b9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(98>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
