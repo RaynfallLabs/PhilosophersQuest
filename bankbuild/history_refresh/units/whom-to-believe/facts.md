@@ -1,0 +1,96 @@
+# Fact sheet: Whom to Believe (T3, 7th grade)
+
+Written 2026-12-25. Grokipedia first, then the sources themselves in translation (Fordham, Avalon, Gutenberg, Hanover),
+museum and university pages, and Wikipedia. G = Grokipedia, W = Wikipedia.
+STANCE told as fact: Africans built Great Zimbabwe, and officials of white-ruled Rhodesia hid it to defend white rule. Landa
+burned the books and wrote down what helped to read them. The Donation was a forgery. Where historians differ (who ordered the
+Tapestry, what Procopius meant, what Marco Polo saw, how many died in 1099) the question asks what the evidence is.
+
+How the pages were read: WebFetch gives a summary with short quotations, not the page itself. Read only through a search
+extract, not the page: F3 (Cambridge chapters), F18 and F19 (the 3,000), F26 (Jackson), F33 (the wording of the 1970 order,
+from an article that quotes Garlake 1973 p. 204 and 1982 p. 64), and R2 in part.
+
+## Facts
+### The Bayeux Tapestry and the Domesday Book
+F1. The Bayeux Tapestry is embroidery in colored wool on linen, about 68 meters (some 225 to 230 feet) long. It shows Harold swearing an oath to Duke William, then the Conquest of 1066, from the winners' side. No document says who ordered it. https://grokipedia.com/page/Bayeux_Tapestry ; https://en.wikipedia.org/wiki/Bayeux_Tapestry
+F2. Most historians think that Bishop Odo of Bayeux, William's half brother by the same mother, ordered it. He appears four times, once at Hastings with the words "Hic Odo episcopus baculum tenens confortat pueros" (Bishop Odo, holding a club, heartens the boys). Mix-up: French legend gave it to Queen Matilda; others have proposed Queen Edith, Harold's sister and King Edward's widow, or Count Eustace of Boulogne. https://en.wikipedia.org/wiki/Bayeux_Tapestry_tituli ; https://en.wikipedia.org/wiki/Odo_of_Bayeux ; https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/the-characters/
+F3. The captions name Wadard and Vital, two men of no great rank. Domesday Book (1086) lists men with these names as tenants of Odo, Vital in Kent and Wadard in Oxfordshire and Kent. Most historians take them for the same men; Hugh Thomas notes that it "remains unproven". https://en.wikipedia.org/wiki/Vital_of_Bayeux ; https://pase.ac.uk/domesday/name/3397 ; https://www.cambridge.org/core/books/bayeux-tapestry-and-its-contexts/prosopography-of-the-bayeux-embroidery-and-the-community-of-st-augustines-canterbury-white/2AAD338CCD15B462CB7444E4E1ADFDC8
+F4. William's men asked in 1086 who held each manor in King Edward's time and now, how many plows and mills it had, and what it was worth in Edward's day, when William gave it, and now. Answers were given on oath. https://sourcebooks.fordham.edu/source/domesday1.asp ; https://en.wikipedia.org/wiki/Inquisitio_Eliensis
+F5. In 18 districts (hundreds) of Cambridgeshire and Hertfordshire the lists of jurors survive: eight in each, "half of them 'French' and half 'English'" (J. H. Round, Feudal England, 1895). "Conquerors and conquered were alike bound by their common sworn verdicts." W gives twelve jurors, half and half, for the country at large, so the question says only "half". https://www.gutenberg.org/files/44021/44021-h/44021-h.htm ; https://en.wikipedia.org/wiki/Domesday_Book
+F6. The royal treasurer Richard FitzNeal wrote about 1179 that the English called the book Domesday, "by metaphor, the day of judgment", because its sentence could not be avoided. https://avalon.law.yale.edu/medieval/excheq.asp
+
+### Procopius
+F7. Procopius was legal adviser to Justinian's general Belisarius from 527. He wrote the Wars, the Buildings (a book of praise) and the Secret History, which was printed only in 1623 from a copy in the Vatican Library. https://grokipedia.com/page/Procopius ; https://en.wikipedia.org/wiki/Procopius
+F8. Buildings I.7: Justinian would pass two days without food, and "rose from his bed at early dawn to watch over the State"; his was "a body dedicated to God". https://www.gutenberg.org/cache/epub/65404/pg65404-images.html
+F9. Secret History, preface and chapters 12 to 13: "hordes of spies" would have found him out and put him to a cruel death. The emperor was "an evil spirit", "who never knew honest satiety of drink or food or sleep"; he and Theodora were "man-demons". https://sourcebooks.fordham.edu/basis/procop-anec.asp
+F10. Historians differ on whether Procopius meant all this (Börm, Kaldellis, Pfeilschifter). https://en.wikipedia.org/wiki/Procopius
+
+### The Donation of Constantine
+F11. The Donation claimed that Constantine gave Pope Sylvester the rule of Rome and the West. It was forged in the 700s; popes leaned on it from the 1000s. https://grokipedia.com/page/Donation_of_Constantine ; https://en.wikipedia.org/wiki/Donation_of_Constantine
+F12. Lorenzo Valla wrote against it in 1440 while he served King Alfonso of Aragon, who was at war with Pope Eugene IV over Naples. Later Pope Nicholas V gave him a post in Rome. Nicholas of Cusa had doubted the Donation in 1433. https://en.wikipedia.org/wiki/Lorenzo_Valla ; https://plato.stanford.edu/entries/lorenzo-valla/
+F13. Valla's proof lay in the text: late, barbarous Latin; satraps ("Whoever heard of satraps being mentioned in the councils of the Romans?"); Constantinople named when it was not yet a city of that name. He worked from the words, not from an original with ink or a seal. https://history.hanover.edu/texts/vallapart2.html ; https://online-collection.historia.europa.eu/en/collection/item/34262
+
+### Anna Komnene
+F14. Anna Komnene, born December 1, 1083, eldest child of the emperor Alexios I, was about thirteen when the crusaders reached Constantinople (1096 to 1097). She finished the Alexiad about 1148 in the convent of Kecharitomene. https://grokipedia.com/page/Anna_Komnene ; https://en.wikipedia.org/wiki/Anna_Komnene
+F15. Alexiad XIV.7: she drew on plain, "strictly truthful" notes and on "a few old men who were soldiers when my father seized the Roman sceptre" and had retired "to the calm life of monasteries". She compared their stories with what she had heard from her father and uncles. "Though I hold him dear, I hold truth dearer still." https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad14.asp
+F16. The book praises her father and calls the crusaders barbarians, though her preface says a historian must blame friends and praise enemies when it is due. https://en.wikipedia.org/wiki/Alexiad ; https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad00.asp
+
+### Jerusalem, 1099
+F17. Raymond of Aguilers, a priest with the crusaders, called the killing "a just and splendid judgment of God". He gave no count. https://sourcebooks.fordham.edu/source/cde-jlem.asp
+F18. Ibn al-Athir (1160 to 1233) wrote of more than 70,000 killed in the Aqsa mosque. Historians call the number a great exaggeration: the city held perhaps 20,000 to 40,000 people. https://sites.uwm.edu/carlin/?p=1017 ; https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099) ; https://en.wikipedia.org/wiki/Ibn_al-Athir
+F19. Abu Bakr Ibn al-Arabi of Seville, a Muslim scholar alive at the time, gave about 3,000 dead in the Aqsa mosque. Benjamin Kedar accepts the figure; Konrad Hirschler doubts it as he doubts the 70,000. https://dialnet.unirioja.es/descarga/articulo/5295079.pdf ; https://www.worldhistory.org/article/1254/the-capture-of-jerusalem-1099-ce/ ; https://www.catholic.com/magazine/online-edition/liberating-jerusalem-the-success-of-the-first-crusade
+F20. He had lived in Jerusalem from 1093 to 1096. Modern estimates of all the dead run from 3,000 to 10,000. https://en.wikipedia.org/wiki/Abu_Bakr_ibn_al-Arabi ; https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)
+
+### The Epic of Sundiata
+F21. The historian D. T. Niane printed the epic in 1960 as the griot Djeli Mamadou Kouyaté told it: "royal griots do not know what lying is". The enemy king, Soumaoro, is a sorcerer in it. https://www.bu.edu/africa/outreach/teachingresources/literature-language-arts/literature/teachinga/sundiata-an-epic/ ; https://en.wikipedia.org/wiki/Epic_of_Sundiata
+F22. Balla Fasséké, Sundiata's griot and a hero of the tale, is held to be the founder of the Kouyaté griots. https://en.wikipedia.org/wiki/Balla_Fasséké ; https://en.wikipedia.org/wiki/Kouyate_family
+F23. Ibn Khaldun, born in Tunis, wrote in the later 1300s of a king of Mali, Mari Jata, who beat the Susu. No tomb is known; Mandinka custom forbids telling where great kings lie. Myth to avoid: that Ibn Khaldun went to Mali himself. https://grokipedia.com/page/Epic_of_Sundiata ; https://en.wikipedia.org/wiki/Sundiata_Keita
+
+### Marco Polo
+F24. Marco Polo told his travels in a Genoese prison in 1298 to Rustichello of Pisa, a writer of King Arthur tales. The welcome at the Khan's court is close to a scene in one of Rustichello's own tales. https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo ; https://en.wikipedia.org/wiki/Rustichello_da_Pisa
+F25. The book leaves out tea, bound feet, chopsticks and Chinese writing. Frances Wood doubted in 1995 that he reached China; most scholars think he did. https://en.wikipedia.org/wiki/Marco_Polo ; https://www.nationalgeographic.com/history/article/marco-polo-in-china-archival
+F26. In 1941 Yang Zhijiu published a government order of 1290, about food for a voyage, that names the envoys Uludai, Abishqa and Khoja. Marco's book gives the same three names in the same order. The order does not mention the Polos. https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fe1bf9ee-966a-4edb-bce8-ee815c4f311a/content ; https://www.sixthtone.com/news/1015007/the-scholar-bringing-marco-polo-back-to-china ; https://www.nationalgeographic.com/history/article/marco-polo-in-china-archival
+F27. Marco says he sailed with them when they took Princess Kökechin to be the bride of Arghun, ruler of Persia. Arghun was dead when they came, and she married his son. No Chinese source is known to name Marco. https://en.wikipedia.org/wiki/Kököchin ; https://en.wikipedia.org/wiki/Marco_Polo
+
+### Ibn Battuta
+F28. Ibn Khaldun heard that Ibn Battuta told of the sultan of Delhi having bags of coins shot over the people from machines on pack animals, and of his feeding the city for six months. The courtiers whispered that he was a liar. https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_16.htm ; https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/delhi-capital-muslim-india-1334-1341 (catapults on elephants)
+F29. The minister Faris ibn Wadrar warned Ibn Khaldun not to reject what he had not seen, and told of a boy raised in a prison who knew only rats and thought a sheep must be a kind of rat. https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_16.htm
+F30. Ibn Battuta traveled from 1325 to about 1354 and told his travels from memory to Ibn Juzayy, who copied pages on Damascus, Mecca and Medina from Ibn Jubayr's book, more than 150 years older. https://en.wikipedia.org/wiki/Ibn_Battuta ; https://grokipedia.com/page/Ibn_Battuta
+
+### Great Zimbabwe
+F31. Great Zimbabwe was built by Africans, forebears of the Shona, about 1100 to 1450. Before 1929 Bent (paid by Cecil Rhodes) and Hall had credited Phoenicians or other foreigners; Hall threw away meters of African remains as rubbish. https://grokipedia.com/page/Great_Zimbabwe ; https://en.wikipedia.org/wiki/Great_Zimbabwe ; https://ancientworldatlas.com/sites/great-zimbabwe
+F32. Gertrude Caton-Thompson dug there in 1929 layer by layer. She found pottery like that of the local people and concluded that the city was African and medieval, as Randall-MacIver had said in 1905. https://en.wikipedia.org/wiki/Gertrude_Caton-Thompson ; https://www.johnhawks.net/p/gertrude-caton-thompson-within-the-history-of-archaeology-in-africa
+F33. In 1970 Rhodesia's government ordered its employees that no official publication might "state unequivocally that Great Zimbabwe was an African creation". https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe/ ; https://files01.core.ac.uk/download/pdf/8766824.pdf
+F34. Peter Garlake, Inspector of Monuments, was told in Parliament's debate to give equal room to the idea that light-skinned people built it. He resigned in 1970 and left the country. http://zimbabwefood.blogspot.com/2011/12/obituary-peter-garlake-1934-2011.html ; https://en.wikipedia.org/wiki/Peter_Garlake
+
+### Landa, Knorozov and the Maya codices
+F35. Diego de Landa burned Maya books at Maní on July 12, 1562, 27 by his own count, as full of "superstition and lies of the devil". The Maya "regretted to an amazing degree". https://en.wikipedia.org/wiki/Diego_de_Landa
+F36. Four Maya codices are known: at Dresden, Madrid and Paris, and the Maya Codex of Mexico in Mexico City. https://en.wikipedia.org/wiki/Maya_codices
+F37. Landa asked Maya helpers for a sign for each Spanish letter. They drew signs for the sounds of the letters' names, so the list is of syllables. For centuries it helped nobody to read the script. https://en.wikipedia.org/wiki/De_Landa_alphabet ; https://en.wikipedia.org/wiki/Diego_de_Landa ; https://exhibits.tulane.edu/?p=11687
+F38. Yuri Knorozov showed this in a paper of 1952 in the Soviet Union, with B, said "be", as an example. Landa's sentence ma in kati means "I do not want to". Myth: that he saved a Maya book from a burning library in Berlin; he denied it. https://en.wikipedia.org/wiki/Yuri_Knorozov ; https://en.wikipedia.org/wiki/Diego_de_Landa
+
+## Reserve
+R1. Marco's book says the Polos built the siege engines that took Xiangyang. The city fell in 1273, before Marco reached China, and Chinese sources credit Muslim engineers. https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo
+R2. The Maya Codex of Mexico, bought from looters in the 1960s, was long called a fake. Tests announced in 2018 found it genuine, made about 1021 to 1154, the oldest book known from the Americas. Edges taken for scissor cuts had been chewed by insects. https://en.wikipedia.org/wiki/Maya_Codex_of_Mexico
+R3. A monk of the Anglo-Saxon Chronicle grumbled that not an ox, a cow or a pig was left out of William's survey. https://avalon.law.yale.edu/medieval/ang11.asp
+R4. Valla asked why nobody had ever dug up a coin of a pope who ruled the West. https://history.hanover.edu/texts/vallapart2.html
+R5. Paul Sinclair, who dug at Great Zimbabwe in the 1970s, said he was not allowed to mention the radiocarbon dates. https://en.wikipedia.org/wiki/Great_Zimbabwe
+R6. Anna Komnene swore that in thirty years no friend of her father's had visited her, some from fear. https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad14.asp
+
+## Self-check
+| Q | Key | (a) The guess | (b) Ruled out | (c) The key alone has |
+|---|---|---|---|---|
+| Tapestry | Bishop Odo, William's half brother | Queen Matilda, the winner's wife (the old legend) | None | Nothing: each has a name, a rank and a tie |
+| Domesday | Half English, half French | Half lords, half villagers | None | Nothing: four halves |
+| Procopius | He hardly ate or slept | He never looked any older, for a demon | None | Nothing: four strange habits |
+| Donation | Its words | Its ink or its seal | None | Nothing: one pattern in all four |
+| Anna Komnene | Monks who had once been soldiers | Crusaders who had settled nearby | None | Nothing: four groups that knew the wars |
+| Jerusalem | A Muslim scholar who had lived in the city | A knight, to make it look smaller | None | Nothing: two Muslims, two crusaders |
+| Sundiata | A history written in North Africa | A tomb or a coin, dug up | None | Nothing: four things a king leaves behind him |
+| Marco Polo | The names of three men he sailed with | His own name | None | Nothing: all four are about him |
+| Ibn Battuta | Shot coins into the crowd from catapults | A road of silver, or the lions | None | Nothing: four royal wonders |
+| Great Zimbabwe | To leave it in doubt who the builders were | To name the Phoenicians | None | Nothing: two choices "leave", two "name" |
+| Landa's list | Syllables | Whole words | None | Nothing |
+
+The key is the most doubting choice twice (the order of 1970, and perhaps the forged words). In five the source turns out right
+or mostly right: Domesday, Anna Komnene, the count of 3,000, Marco Polo, Ibn Battuta.
