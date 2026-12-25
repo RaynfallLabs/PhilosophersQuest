@@ -70,7 +70,7 @@
    "tier": 3,
    "topic": "the-gunpowder-empires",
    "strand": "people",
-   "question": "Suleiman ruled the Ottoman Empire for forty-six years, longer than any other sultan. He took Belgrade and Baghdad, destroyed the army of Hungary and marched as far as Vienna. Europeans, struck by the splendor of his court, called him 'the Magnificent'. The Turks call him by another name. What is it?",
+   "question": "Suleiman ruled the Ottoman Empire for forty-six years, longer than any other sultan. He took Belgrade and Baghdad, destroyed the army of Hungary and marched as far as Vienna. Europeans, struck by the splendor of his court, called him \"the Magnificent\". The Turks call him by another name. What is it?",
    "answer": "The Lawgiver",
    "choices": [
     "The Conqueror",
@@ -100,7 +100,7 @@
     "Charles II of England",
     "John Sobieski of Poland"
    ],
-   "context": "Sobieski had promised the emperor Leopold, whose capital Vienna was, that he would come if it was attacked. He wrote afterward, 'We came, we saw, God conquered.' Louis XIV was Leopold's rival and refused to help. The Ottomans never besieged Vienna again, and by 1699 they had given up most of Hungary.",
+   "context": "Sobieski had promised the emperor Leopold, whose capital Vienna was, that he would come if it was attacked. He wrote afterward, \"We came, we saw, God conquered.\" Louis XIV was Leopold's rival and refused to help. The Ottomans never besieged Vienna again, and by 1699 they had given up most of Hungary.",
    "facts": [
     "F19",
     "F20",
@@ -122,7 +122,7 @@
     "Shia Islam",
     "Zoroastrianism"
    ],
-   "context": "Most Persians had been Sunni Muslims, as the Ottomans were. The change set Persia apart from the Ottomans, and it lasted: most Iranians are Shia today. A later Safavid, Shah Abbas, moved the capital to Isfahan in 1598 and rebuilt it so finely that Persians called it 'half the world'.",
+   "context": "Most Persians had been Sunni Muslims, as the Ottomans were. The change set Persia apart from the Ottomans, and it lasted: most Iranians are Shia today. A later Safavid, Shah Abbas, moved the capital to Isfahan in 1598 and rebuilt it so finely that Persians called it \"half the world\".",
    "facts": [
     "F24",
     "F25",
@@ -143,7 +143,7 @@
     "Genghis Khan",
     "Cyrus the Great"
    ],
-   "context": "Genghis Khan had died about three hundred years before, and the name of Babur's family, Mughal, comes from 'Mongol'. At Panipat the noise of the guns drove the elephants back onto the sultan's own men. Historians call the Ottoman, Safavid and Mughal states the gunpowder empires.",
+   "context": "Genghis Khan had died about three hundred years before, and the name of Babur's family, Mughal, comes from \"Mongol\". At Panipat the noise of the guns drove the elephants back onto the sultan's own men. Historians call the Ottoman, Safavid and Mughal states the gunpowder empires.",
    "facts": [
     "F28",
     "F29",
@@ -245,14 +245,6 @@
    "old_hash": "80e9328a46",
    "why": "Judge (low, framing): the context told what parents did to keep their sons and not what it could cost them (F11). Key and choices unchanged. Stem unchanged, so the hash is the same."
   },
-  "af433cf85f": {
-   "old_hash": "a0c15a86a2",
-   "why": "Judge (medium, tell): 'most people in Iran still follow that faith' killed two choices, so it leaves the stem. Fact-check (error): Iraq and Azerbaijan have Shia majorities too, so Persia is not set apart from all its neighbors; 'about nine in ten' is disputed, so it is 'most' (F48 mends F25). Isfahan was an old city, so Abbas rebuilt it. Key and choices unchanged."
-  },
-  "f049bc9f16": {
-   "old_hash": "666b5e391b",
-   "why": "Judge (high, tell) and lead: a small army that beats a huge one points to guns, and so does the unit's title. The guns are in the stem now and the key is Babur's forefather, which ties this unit to the Mongols (F28, F49). T1 keys Genghis Khan's name from another deed."
-  },
   "a1ab122072": {
    "old_hash": "8dbbbe9f6e",
    "why": "Judge (low, clarity): 'the grandson of Babur' told a new reader neither what Akbar ruled nor where. The tax that he ended leaves the context, because it would now give away the key of the Aurangzeb question. Key and choices unchanged."
@@ -264,6 +256,14 @@
   "f1510e12e1": {
    "old_hash": "809ed49e94",
    "why": "Judge (medium, lane) and lead: the tax is the same one that T3 the-rise-of-islam keys, so it is in the stem now, and the key is the emperor whose policy Aurangzeb undid. The event, its doer and its witness stay. None of the other three ended the tax (F50)."
+  },
+  "af433cf85f": {
+   "old_hash": "a0c15a86a2",
+   "why": "Judge (medium, tell): 'most people in Iran still follow that faith' killed two choices, so it leaves the stem. Fact-check (error): Iraq and Azerbaijan have Shia majorities too, so Persia is not set apart from all its neighbors; 'about nine in ten' is disputed, so it is 'most' (F48 mends F25). Isfahan was an old city, so Abbas rebuilt it. Key and choices unchanged. double quotation marks, as in the rest of the bank"
+  },
+  "f049bc9f16": {
+   "old_hash": "666b5e391b",
+   "why": "Judge (high, tell) and lead: a small army that beats a huge one points to guns, and so does the unit's title. The guns are in the stem now and the key is Babur's forefather, which ties this unit to the Mongols (F28, F49). T1 keys Genghis Khan's name from another deed. double quotation marks, as in the rest of the bank"
   }
  },
  "added": {

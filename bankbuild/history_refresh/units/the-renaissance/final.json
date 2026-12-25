@@ -5,7 +5,7 @@
    "tier": 3,
    "topic": "the-renaissance",
    "strand": "ideas",
-   "question": "Giorgio Vasari, an Italian painter and writer, looked back in 1550 on Italian art since about 1300 and called what he saw a rinascita, a 'rebirth'. The French word for that, Renaissance, became the name of the whole age. Whose art and learning did Italians of that age believe had been born again?",
+   "question": "Giorgio Vasari, an Italian painter and writer, looked back in 1550 on Italian art since about 1300 and called what he saw a rinascita, a \"rebirth\". The French word for that, Renaissance, became the name of the whole age. Whose art and learning did Italians of that age believe had been born again?",
    "answer": "The Greeks and Romans",
    "choices": [
     "The Arabs and Persians",
@@ -138,7 +138,7 @@
     "Sculptor",
     "Goldsmith"
    ],
-   "context": "'I, Michelangelo, sculptor, have received' 500 ducats, he wrote. He said that painting was not his art, and Julius had called him to Rome in 1505 to carve the pope's own tomb. Julius would not take no for an answer, and Michelangelo painted for four years, standing with his head bent back.",
+   "context": "\"I, Michelangelo, sculptor, have received\" 500 ducats, he wrote. He said that painting was not his art, and Julius had called him to Rome in 1505 to carve the pope's own tomb. Julius would not take no for an answer, and Michelangelo painted for four years, standing with his head bent back.",
    "facts": [
     "F18",
     "F19",
@@ -150,7 +150,7 @@
    "tier": 3,
    "topic": "the-renaissance",
    "strand": "events",
-   "question": "Johannes Gutenberg printed his Bible at Mainz in Germany about 1455, and by 1500 presses had worked in more than 250 towns of Europe. Pope Leo X declared in 1515 that printing had been perfected 'with God's assistance'. In the same decree he gave an order about it. What did he order?",
+   "question": "Johannes Gutenberg printed his Bible at Mainz in Germany about 1455, and by 1500 presses had worked in more than 250 towns of Europe. Pope Leo X declared in 1515 that printing had been perfected \"with God's assistance\". In the same decree he gave an order about it. What did he order?",
    "answer": "Bishops to approve each book before it was printed",
    "choices": [
     "Priests to teach the poor of each parish to read",
@@ -179,7 +179,7 @@
     "Wrote a scolding letter to Cicero",
     "Left the worst letters out of his copy"
    ],
-   "context": "Cicero had been dead for nearly 1,400 years. Petrarch ended his letter 'Farewell forever, my Cicero', and he wrote to Livy, Virgil and Homer too. The scholars who followed him, called humanists, read the ancients as living teachers. Monks had copied most of the Roman books they found.",
+   "context": "Cicero had been dead for nearly 1,400 years. Petrarch ended his letter \"Farewell forever, my Cicero\", and he wrote to Livy, Virgil and Homer too. The scholars who followed him, called humanists, read the ancients as living teachers. Monks had copied most of the Roman books they found.",
    "facts": [
     "F23",
     "F25",
@@ -219,7 +219,7 @@
     "The fall of Rome and a new age in Italy",
     "The birth of Christ and a new age in Italy"
    ],
-   "context": "The scholars admired ancient Rome and believed that its greatness was coming back, so everything between became 'the middle'. The name carried their opinion with it. Historians still use it, for about AD 500 to 1500, but most of them no longer call those centuries dark.",
+   "context": "The scholars admired ancient Rome and believed that its greatness was coming back, so everything between became \"the middle\". The name carried their opinion with it. Historians still use it, for about AD 500 to 1500, but most of them no longer call those centuries dark.",
    "facts": [
     "F23",
     "F30",
@@ -230,10 +230,6 @@
   }
  ],
  "revised": {
-  "a11d1bb78d": {
-   "old_hash": "d4a3f2edf8",
-   "why": "Vasari used 'rinascita' of art alone and was a painter as well as a writer; the stem said it of all that had happened in Italy. The corrected stem has to say 'art', which only the old key repeated, so the question now asks WHOSE art and learning, and the four choices are four pairs of peoples. The context no longer says that Italy was rich on trade: the added question keys that."
-  },
   "674a559f17": {
    "old_hash": "ffaa4f0f95",
    "why": "Fact-check error: 'northern Italy' was put in Bruni's mouth, and his words are 'no one in all Italy'. The judge found three unknown names in the stem. Only Chrysoloras stays; the rarity of Greek is told in the bank's own voice for the northern cities, where it is true; the '700 years' that weakened Arabic is gone."
@@ -246,25 +242,29 @@
    "old_hash": "a015a2ce8d",
    "why": "The context said that painting came at the very end of the letter; one more offer, a bronze horse, follows it. The stiff opening of the stem was reworded as the judge asked."
   },
-  "7e23eb8e27": {
-   "old_hash": "cdc5e752a9",
-   "why": "The key repeated the stem's 'paint' and keyed an excuse. It now keys what a 7th grader should carry away, that Michelangelo saw himself as a sculptor, from his own record of the pope's advance. Fact-check error fixed: he had not 'first' come to Rome for the tomb; Julius called him back in 1505."
-  },
-  "9286331608": {
-   "old_hash": "983b47e34e",
-   "why": "'Let even a poor man own books' was the obvious reply and is the 5th-grade fact of G5.15. By the lead's ruling the question now keys an effect no one could guess: the pope's order that every book be approved before it was printed."
-  },
-  "d66917802a": {
-   "old_hash": "a39aa7591f",
-   "why": "The stem's 'Latin books' ruled out two choices, and the monks belong to europe-after-rome (lead's ruling). It now keys what Petrarch did with the same find: he wrote to the dead Cicero."
-  },
   "d37aa49829": {
    "old_hash": "d08dd63cad",
    "why": "The stem named the Medici and gave 1494, which answered the Medici question; swords do not burn; the context hid who hanged Savonarola."
   },
+  "cb49a9803a": {
+   "old_hash": "d4a3f2edf8",
+   "why": "Vasari used 'rinascita' of art alone and was a painter as well as a writer; the stem said it of all that had happened in Italy. The corrected stem has to say 'art', which only the old key repeated, so the question now asks WHOSE art and learning, and the four choices are four pairs of peoples. The context no longer says that Italy was rich on trade: the added question keys that. double quotation marks, as in the rest of the bank"
+  },
+  "7e23eb8e27": {
+   "old_hash": "cdc5e752a9",
+   "why": "The key repeated the stem's 'paint' and keyed an excuse. It now keys what a 7th grader should carry away, that Michelangelo saw himself as a sculptor, from his own record of the pope's advance. Fact-check error fixed: he had not 'first' come to Rome for the tomb; Julius called him back in 1505. double quotation marks, as in the rest of the bank"
+  },
+  "d3e2faca11": {
+   "old_hash": "983b47e34e",
+   "why": "'Let even a poor man own books' was the obvious reply and is the 5th-grade fact of G5.15. By the lead's ruling the question now keys an effect no one could guess: the pope's order that every book be approved before it was printed. double quotation marks, as in the rest of the bank"
+  },
+  "d66917802a": {
+   "old_hash": "a39aa7591f",
+   "why": "The stem's 'Latin books' ruled out two choices, and the monks belong to europe-after-rome (lead's ruling). It now keys what Petrarch did with the same find: he wrote to the dead Cicero. double quotation marks, as in the rest of the bank"
+  },
   "ef2cbbb49e": {
    "old_hash": "ef2cbbb49e",
-   "why": "'Their own day' was not exact for Bruni, who ended the middle age when Italy's cities revived; 'a new age in Italy' is true of Bruni and Biondo both. The context said that historians no longer call those centuries dark; most do not. The stem is unchanged, so the hash is too."
+   "why": "'Their own day' was not exact for Bruni, who ended the middle age when Italy's cities revived; 'a new age in Italy' is true of Bruni and Biondo both. The context said that historians no longer call those centuries dark; most do not. The stem is unchanged, so the hash is too. double quotation marks, as in the rest of the bank"
   }
  },
  "added": {
