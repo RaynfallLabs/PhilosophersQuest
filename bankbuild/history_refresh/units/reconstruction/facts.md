@@ -164,3 +164,6 @@ F62. BLANCHE BRUCE, born a slave near Farmville, Virginia, was chosen for the Se
 Also for the card: the Radical Republicans by name (F50), Peterson's vote (F24), Stanton and Anthony against the 15th Amendment (F47). Of the 14th Amendment: Native people living under their own nations were held to be outside its citizenship (the fact-check's note).
 
 First substitute, the judge's (ideas, F20, F21, F52): Smalls whole, on what he pressed for in the convention of 1868. Key: "Free schools for all its children". Its wrong choices, and "that the state had never had", are not cleared.
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. WHO BROKE THE PROMISES OF 1877: Southern Democrats. https://www.history.com/articles/compromise-of-1877

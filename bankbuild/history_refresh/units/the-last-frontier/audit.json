@@ -1,0 +1,23 @@
+{
+ "unit": "the-last-frontier",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "The soldiers killed 150 to 300 people.",
+   "fix": "The soldiers killed 150 to 300 Lakota, women and children among them.",
+   "why": "The card tells of a search for guns and a shot fired in a struggle, and then gives the dead as 'people', which reads like a fight. b4fd6736e7's stem says that many were women and children (facts F42: the army's own burial party counted 44 women and 18 children). The card says as much of the dead at Sand Creek."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "and two months later he was murdered.",
+   "fix": "and two months later Charles Squier murdered him.",
+   "why": "Passive, with a known doer: Charles Squier, with William Morrow, and no one was punished (facts F19). The stem of 66893159b2 has the same passive ('he was shot dead in a Denver street'); it can stand once the card names him, since a change there would alter its hash. 746 words with both fixes."
+  }
+ ],
+ "note": "T4 audit, questions and card read. Not told: Geronimo, the Buffalo Soldiers in the West, the Oklahoma land rush and Turner's frontier."
+}

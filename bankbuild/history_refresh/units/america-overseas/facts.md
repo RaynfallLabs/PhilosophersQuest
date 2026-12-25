@@ -180,3 +180,6 @@ F79. ADDS TO F39. FELIPE AGONCILLO, a lawyer, was Aguinaldo's envoy. President M
 F80. HOLLIDAY'S LETTER, the whole of his reasons (for the question's wrong choices): men had gone back to carry the wounded, to fetch ammunition, rations and entrenching tools, for water, and some new men to be with their own companies. NEVER offer "They were looking for their regiments": it is a second right answer. No bugle, no order to fall back, no word that the fight was won and no prisoners to guard are in it. https://www.gutenberg.org/files/11102/11102-h/11102-h.htm
 Also for the card: the Senate's report of 1894 cleared John Stevens, while Blount's had blamed him: give both.
 First substitute: R1 (Hawaii by a joint resolution), if Dole's question falls; second, R5 (the Yellow Kid). R2, R4 and R6 are now in the unit.
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. THE BUFFALO SOLDIERS: Congress authorized the six Black regiments in 1866 (four after 1869); in the West they built roads, escorted the mail and fought in the Apache and other wars. https://www.nps.gov/foda/learn/historyculture/buffalo-soldiers.htm ; https://en.wikipedia.org/wiki/Buffalo_Soldier

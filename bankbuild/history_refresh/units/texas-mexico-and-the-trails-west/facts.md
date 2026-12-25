@@ -150,3 +150,6 @@ F58. CORRECTS F41. "All but about $200,000" is what Congress VOTED; it paid abou
 
 - F-LEAD-1. CORRECTS F38 and F57: do NOT say that the tax of 1852 made 'a quarter' of the state's income, in a question or on the card. The counties where it was collected kept half of it from 1853 (Mae Ngai, https://historynewsnetwork.org/article/181031), and published shares run from 10 to 50 percent. China, about $5 million and 1870 all hold.
 - F-LEAD-2. Congress paid California about $1.15 million of the $1.51 million that the state voted for its campaigns, so 'most of it' holds (https://www.militarymuseum.org/MilitiaandIndians.html).
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. THE DONNER PARTY: about half of the survivors had eaten human flesh. https://www.smithsonianmag.com/smart-news/donner-party-survivors-were-rescued-on-this-day-in-1847-after-weeks-of-frigid-conditions-starvation-andeventuallycannibalism-180985983/

@@ -1,0 +1,39 @@
+{
+ "unit": "reconstruction",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 5,
+   "severity": "medium",
+   "what": "White Southerners used violence to break them.",
+   "fix": "Many white Southerners used violence to break them.",
+   "why": "The card's opening charges every white Southerner with the violence. The unit shows otherwise: Amos Akerman, a former Confederate officer, ran the fight against the Klan (eea4525021), and the card names the killers lower down. One word more."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "White Southerners then wrote the Black Codes.",
+   "fix": "The South's white lawmakers then wrote the Black Codes.",
+   "why": "The doers are known and narrower: c607d774d5's stem says that Mississippi's lawmakers passed the first code and other states wrote their own. Two words more; the card is at 747 with all of these fixes."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "White Southerners soon broke their promise to respect Black citizens' rights",
+   "fix": "Southern Democrats soon broke their promise to respect Black citizens' rights",
+   "why": "The promise was made by Wade Hampton and Louisiana's Democrats, as 813513c9f9's context says (facts F40), so 'their promise' has no maker here. F40's own source says 'white Southerners' for those who broke it. That it was the Democrats then in power is my inference, so please check it. Same word count."
+  },
+  {
+   "where": "813513c9f9",
+   "rule": 1,
+   "severity": "low",
+   "what": "but white Southerners soon broke those promises",
+   "fix": "but Southern Democrats soon broke those promises",
+   "why": "The same sentence in the context, with the same check to make (facts F40)."
+  }
+ ],
+ "note": "T4 audit, questions and card read. The Klan, the killers of Colfax and Johnson are named as doers. All the flags are the same phrase, 'white Southerners', used for narrower doers."
+}

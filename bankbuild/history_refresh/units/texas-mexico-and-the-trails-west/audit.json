@@ -1,0 +1,33 @@
+{
+ "unit": "texas-mexico-and-the-trails-west",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "0c8aaf75e7",
+   "rule": 4,
+   "severity": "medium",
+   "what": "The Texans had risen after he threw out Mexico's constitution of 1824.",
+   "fix": "The Texans had gone on killing his soldiers after the battle was won: about 630 Mexicans died, and fewer than a dozen Texans. They had risen after he threw out Mexico's constitution of 1824.",
+   "why": "The unit tells the killing of prisoners at Goliad with its doer, in the stem and on the card, and says of San Jacinto only that the Texans won in eighteen minutes. Facts F7: the fight lasted about 18 minutes, 'the killing went on longer', and 630 to 650 Mexicans and 9 to 11 Texans died. Nothing in the unit says so."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "and many lost land or lives.",
+   "fix": "and Americans took land or lives from many.",
+   "why": "The opening gives the wrong no doer; the lead's rule is that a card's opening names him. The card itself names settlers, volunteers, soldiers and Congress lower down. Two words more, so the two trims bring it back to 750."
+  }
+ ],
+ "card_trims": [
+  {
+   "what": "Many sold land to pay their lawyers.",
+   "fix": "Many sold land to pay lawyers."
+  },
+  {
+   "what": "Texas stood alone for more than nine years,",
+   "fix": "Texas stood alone for over nine years,"
+  }
+ ],
+ "note": "T4 audit, questions and card read. The lead wanted a clause on how the last of the Donner Party lived; it is not on the card, and facts.md has no line for it (F30 to F33 give the numbers, the snow and Hastings only)."
+}

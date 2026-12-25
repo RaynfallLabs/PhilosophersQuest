@@ -185,3 +185,7 @@ F64. FOR THE CARD, JAMES'S LAST NAME. Lafayette wrote a paper in praise of him o
 | the Book of Negroes | Paying the owners, if Britain had to | Land, or proof that they came freely | None | Nothing: another choice has an "if" too |
 | the Treaty of Paris | Another loan of French money | French help to win Canada | None: the British still held New York | Nothing: "French" is in three choices |
 | Newburgh | He put on a pair of glasses | He laid down his sword | None | Nothing new |
+
+## LEAD ENTRIES, after the tone audit
+- F-LEAD. JOHN PAUL JONES: Louis XVI gave him the old merchant ship that became the Bonhomme Richard; on September 23, 1779 he beat HMS Serapis off Flamborough Head, Yorkshire. The famous words are not printed (reported long after). https://history.navy.mil/browse-by-topic/ships/ships-of-sail/bonhomme-richard.html ; https://en.wikipedia.org/wiki/Battle_of_Flamborough_Head
+- F-LEAD. LAFAYETTE was a major general of 23 in Virginia in 1781, and James Armistead reported to him. https://www.nps.gov/york/learn/historyculture/lafayette-and-the-virginia-campaign-1781.htm ; https://www.nps.gov/articles/000/james-lafayette-a-legacy-of-courage-and-espionage.htm
