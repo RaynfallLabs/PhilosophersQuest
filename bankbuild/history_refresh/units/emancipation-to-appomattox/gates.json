@@ -1,0 +1,94 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "cfb977f7a0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(81>70)"
+   ],
+   "flag": []
+  },
+  "8ff5e7dd65": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(81>70)"
+   ],
+   "flag": []
+  },
+  "d0d7d1c60f": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": [
+    "date_key: \"1863\" is an anchor date (keyed once in the whole bank; choices far apart)",
+    "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
+   ]
+  },
+  "bc549b44c0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(93>85)"
+   ],
+   "flag": []
+  },
+  "cdc58d30f4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(76>70)"
+   ],
+   "flag": []
+  },
+  "11cfe2fddf": {
+   "fail": [],
+   "warn": [],
+   "info": [],
+   "flag": []
+  },
+  "2b03bd3853": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(89>85)"
+   ],
+   "flag": []
+  },
+  "5c5ac229b8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(90>85)"
+   ],
+   "flag": []
+  },
+  "a90029a6fe": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(74>70)"
+   ],
+   "flag": []
+  },
+  "157ccc13a3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(80>70)"
+   ],
+   "flag": []
+  },
+  "06522f0c43": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(82>70)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
